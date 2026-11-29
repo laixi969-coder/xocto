@@ -20,17 +20,17 @@ url: https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm
 canonical_url: https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10
 summary: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10
 first_seen: '2026-11-28T03:55:19Z'
-last_seen: '2026-11-28T03:55:19Z'
+last_seen: '2026-11-29T03:03:30Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10/
-  seen_at: '2026-11-28T03:55:19Z'
+  seen_at: '2026-11-29T03:03:30Z'
   metrics:
-    points: 48
-    comments: 11
+    points: 62
+    comments: 15
   kind: news
 ---
 

@@ -21,18 +21,18 @@ canonical_url: https://mymate.homes
 summary: Home Mate — Sovereign, local-first AI voice runtime, multi-room acoustic mesh arbiter, and Vue
   3 console for smart speakers (Xiaomi LX06 & Echo Dot 2)
 first_seen: '2026-11-24T06:03:30Z'
-last_seen: '2026-11-28T03:55:23Z'
+last_seen: '2026-11-29T03:03:34Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://mymate.homes
-  seen_at: '2026-11-28T03:55:23Z'
+  seen_at: '2026-11-29T03:03:34Z'
   metrics:
-    stars: 109
+    stars: 113
     forks: 16
-    open_issues: 1
+    open_issues: 4
   kind: product
 ---
 

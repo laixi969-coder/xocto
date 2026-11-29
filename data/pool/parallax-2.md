@@ -21,16 +21,16 @@ canonical_url: https://github.com/nickvasilescu/parallax
 summary: Open-source AI image, video and audio studio, with an agent chat you can run on your own Hermes
   agent on Orgo.
 first_seen: '2026-11-15T01:56:04Z'
-last_seen: '2026-11-27T04:16:07Z'
+last_seen: '2026-11-29T03:03:34Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/nickvasilescu/parallax
-  seen_at: '2026-11-27T04:16:07Z'
+  seen_at: '2026-11-29T03:03:34Z'
   metrics:
-    stars: 254
+    stars: 255
     forks: 176
     open_issues: 2
   kind: product

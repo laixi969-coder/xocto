@@ -22,18 +22,18 @@ summary: '20 AI testers on 20 different phones, in parallel, on GitHub''s free r
   on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility
   bugs'
 first_seen: '2026-11-23T02:46:00Z'
-last_seen: '2026-11-28T03:55:23Z'
+last_seen: '2026-11-29T03:03:34Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/pierridotite/mobile-agent-testers
-  seen_at: '2026-11-28T03:55:23Z'
+  seen_at: '2026-11-29T03:03:34Z'
   metrics:
-    stars: 2628
-    forks: 271
-    open_issues: 8
+    stars: 2718
+    forks: 284
+    open_issues: 7
   kind: product
 ---
 

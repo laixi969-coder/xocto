@@ -20,16 +20,16 @@ url: https://github.com/YasserShkeir/glossbeam-open
 canonical_url: https://github.com/YasserShkeir/glossbeam-open
 summary: Highlight text on your Mac to see an explanation beside it
 first_seen: '2026-11-28T03:55:19Z'
-last_seen: '2026-11-28T03:55:19Z'
+last_seen: '2026-11-29T03:03:30Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://github.com/YasserShkeir/glossbeam-open
-  seen_at: '2026-11-28T03:55:19Z'
+  seen_at: '2026-11-29T03:03:30Z'
   metrics:
-    points: 5
+    points: 8
     comments: 0
   kind: product
 ---

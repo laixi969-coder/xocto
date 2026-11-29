@@ -20,17 +20,17 @@ url: https://thesoapbox.email/archive/3
 canonical_url: https://thesoapbox.email/archive/3
 summary: I'm Scared of AI
 first_seen: '2026-11-28T03:55:19Z'
-last_seen: '2026-11-28T03:55:19Z'
+last_seen: '2026-11-29T03:03:30Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://thesoapbox.email/archive/3
-  seen_at: '2026-11-28T03:55:19Z'
+  seen_at: '2026-11-29T03:03:30Z'
   metrics:
-    points: 206
-    comments: 244
+    points: 219
+    comments: 255
   kind: news
 ---
 

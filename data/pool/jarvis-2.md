@@ -21,18 +21,18 @@ canonical_url: https://github.com/ankitjha67/JARVIS
 summary: Personal AI desktop assistant for Windows. 231 tools, 8 LLM providers, voice control, cinematic
   HUD. Python + React + Kotlin.
 first_seen: '2026-11-26T04:10:31Z'
-last_seen: '2026-11-28T03:55:23Z'
+last_seen: '2026-11-29T03:03:34Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/ankitjha67/JARVIS
-  seen_at: '2026-11-28T03:55:23Z'
+  seen_at: '2026-11-29T03:03:34Z'
   metrics:
-    stars: 55
-    forks: 7
-    open_issues: 0
+    stars: 68
+    forks: 10
+    open_issues: 2
   kind: product
 ---
 

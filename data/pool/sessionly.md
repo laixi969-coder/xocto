@@ -21,18 +21,18 @@ canonical_url: https://sessionly.dev
 summary: 'Lab-neutral, local-first ledger for Claude Code, Codex, Cursor and Grok sessions: what they
   did, what it cost, what survived.'
 first_seen: '2026-11-24T06:03:30Z'
-last_seen: '2026-11-28T03:55:23Z'
+last_seen: '2026-11-29T03:03:34Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://sessionly.dev
-  seen_at: '2026-11-28T03:55:23Z'
+  seen_at: '2026-11-29T03:03:34Z'
   metrics:
     stars: 189
     forks: 6
-    open_issues: 5
+    open_issues: 4
   kind: product
 ---
 

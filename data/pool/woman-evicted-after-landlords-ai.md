@@ -20,17 +20,17 @@ url: https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai
 canonical_url: https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai
 summary: Woman evicted after landlord's AI assistant told her she could delay rent
 first_seen: '2026-11-28T03:55:19Z'
-last_seen: '2026-11-28T03:55:19Z'
+last_seen: '2026-11-29T03:03:30Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai
-  seen_at: '2026-11-28T03:55:19Z'
+  seen_at: '2026-11-29T03:03:30Z'
   metrics:
-    points: 85
-    comments: 63
+    points: 220
+    comments: 179
   kind: news
 ---
 

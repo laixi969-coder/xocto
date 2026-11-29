@@ -1,0 +1,42 @@
+---
+slug: black-friday-and-beyond-uae-shoppers-are-spending-more-caref
+name: 'Black Friday and beyond: UAE shoppers are spending more carefully, not necessarily less'
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRjY3SnM1SFRSa045U2pHaExqMnFwOFQzekZPeWpyVVhNZUdOTzJKd2NsaXpkdGJCN2VVSmE3WmIxbTI4QnlTd1pnbVJfNGtBdmlTbW5rNUNyVTlCMm1SQlZyeGRvX1loZThTT2pxTDRzcGQxWDc3OUt1WmdxeTY1MjhoSUJ2Vm1JV2FrR1FhMk1VSXc1dUdZN2ZUNXFpVk1FWDdDQjBRcHgyNHF6Q3VPQzlua3A5OTlHR0pDbmhxdTJ1bTl2VjZqZ2hmYlI3dy1CbGQzMVN3RThjZDRNS043cdIB4AFBVV95cUxQRjY3SnM1SFRSa045U2pHaExqMnFwOFQzekZPeWpyVVhNZUdOTzJKd2NsaXpkdGJCN2VVSmE3WmIxbTI4QnlTd1pnbVJfNGtBdmlTbW5rNUNyVTlCMm1SQlZyeGRvX1loZThTT2pxTDRzcGQxWDc3OUt1WmdxeTY1MjhoSUJ2Vm1JV2FrR1FhMk1VSXc1dUdZN2ZUNXFpVk1FWDdDQjBRcHgyNHF6Q3VPQzlua3A5OTlHR0pDbmhxdTJ1bTl2VjZqZ2hmYlI3dy1CbGQzMVN3RThjZDRNS043cQ?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRjY3SnM1SFRSa045U2pHaExqMnFwOFQzekZPeWpyVVhNZUdOTzJKd2NsaXpkdGJCN2VVSmE3WmIxbTI4QnlTd1pnbVJfNGtBdmlTbW5rNUNyVTlCMm1SQlZyeGRvX1loZThTT2pxTDRzcGQxWDc3OUt1WmdxeTY1MjhoSUJ2Vm1JV2FrR1FhMk1VSXc1dUdZN2ZUNXFpVk1FWDdDQjBRcHgyNHF6Q3VPQzlua3A5OTlHR0pDbmhxdTJ1bTl2VjZqZ2hmYlI3dy1CbGQzMVN3RThjZDRNS043cdIB4AFBVV95cUxQRjY3SnM1SFRSa045U2pHaExqMnFwOFQzekZPeWpyVVhNZUdOTzJKd2NsaXpkdGJCN2VVSmE3WmIxbTI4QnlTd1pnbVJfNGtBdmlTbW5rNUNyVTlCMm1SQlZyeGRvX1loZThTT2pxTDRzcGQxWDc3OUt1WmdxeTY1MjhoSUJ2Vm1JV2FrR1FhMk1VSXc1dUdZN2ZUNXFpVk1FWDdDQjBRcHgyNHF6Q3VPQzlua3A5OTlHR0pDbmhxdTJ1bTl2VjZqZ2hmYlI3dy1CbGQzMVN3RThjZDRNS043cQ?oc=5
+summary: 'Black Friday and beyond: UAE shoppers are spending more carefully, not necessarily less Khaleej
+  Times'
+first_seen: '2026-11-29T03:04:19Z'
+last_seen: '2026-11-29T03:04:19Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRjY3SnM1SFRSa045U2pHaExqMnFwOFQzekZPeWpyVVhNZUdOTzJKd2NsaXpkdGJCN2VVSmE3WmIxbTI4QnlTd1pnbVJfNGtBdmlTbW5rNUNyVTlCMm1SQlZyeGRvX1loZThTT2pxTDRzcGQxWDc3OUt1WmdxeTY1MjhoSUJ2Vm1JV2FrR1FhMk1VSXc1dUdZN2ZUNXFpVk1FWDdDQjBRcHgyNHF6Q3VPQzlua3A5OTlHR0pDbmhxdTJ1bTl2VjZqZ2hmYlI3dy1CbGQzMVN3RThjZDRNS043cdIB4AFBVV95cUxQRjY3SnM1SFRSa045U2pHaExqMnFwOFQzekZPeWpyVVhNZUdOTzJKd2NsaXpkdGJCN2VVSmE3WmIxbTI4QnlTd1pnbVJfNGtBdmlTbW5rNUNyVTlCMm1SQlZyeGRvX1loZThTT2pxTDRzcGQxWDc3OUt1WmdxeTY1MjhoSUJ2Vm1JV2FrR1FhMk1VSXc1dUdZN2ZUNXFpVk1FWDdDQjBRcHgyNHF6Q3VPQzlua3A5OTlHR0pDbmhxdTJ1bTl2VjZqZ2hmYlI3dy1CbGQzMVN3RThjZDRNS043cQ?oc=5
+  seen_at: '2026-11-29T03:04:19Z'
+  metrics: {}
+  kind: news
+---
+
+# Black Friday and beyond: UAE shoppers are spending more carefully, not necessarily less
+
+Black Friday and beyond: UAE shoppers are spending more carefully, not necessarily less Khaleej Times
+
+## 笔记
+
+

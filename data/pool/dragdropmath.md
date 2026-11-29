@@ -20,17 +20,17 @@ url: https://dragdropmath.com/
 canonical_url: https://dragdropmath.com
 summary: Learn math by feel
 first_seen: '2026-11-28T03:55:19Z'
-last_seen: '2026-11-28T03:55:19Z'
+last_seen: '2026-11-29T03:03:30Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://dragdropmath.com/
-  seen_at: '2026-11-28T03:55:19Z'
+  seen_at: '2026-11-29T03:03:30Z'
   metrics:
-    points: 113
-    comments: 33
+    points: 171
+    comments: 48
   kind: product
 ---
 

@@ -21,18 +21,18 @@ canonical_url: https://github.com/exilemoulei/pob4agents
 summary: Path of Building for AI agents — import PoE builds via chat, run real PoB calcs, check PoEDB/Wiki,
   search trade & Timeless Jewels. 专为 AI 打造的流放之路1 PoB 工具
 first_seen: '2026-11-25T04:54:21Z'
-last_seen: '2026-11-28T03:55:23Z'
+last_seen: '2026-11-29T03:03:34Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/exilemoulei/pob4agents
-  seen_at: '2026-11-28T03:55:23Z'
+  seen_at: '2026-11-29T03:03:34Z'
   metrics:
-    stars: 133
+    stars: 142
     forks: 17
-    open_issues: 0
+    open_issues: 1
   kind: product
 ---
 

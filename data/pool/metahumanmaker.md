@@ -21,16 +21,16 @@ canonical_url: https://github.com/TREE-Ind/MetahumanMaker
 summary: 'AI-native character authoring for Blender: photo/mesh fitting, agent workflows, source-guided
   skin reconstruction and Unreal MetaHuman delivery.'
 first_seen: '2026-11-19T03:28:05Z'
-last_seen: '2026-11-27T04:16:07Z'
+last_seen: '2026-11-29T03:03:34Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/TREE-Ind/MetahumanMaker
-  seen_at: '2026-11-27T04:16:07Z'
+  seen_at: '2026-11-29T03:03:34Z'
   metrics:
-    stars: 72
+    stars: 73
     forks: 8
     open_issues: 0
   kind: product

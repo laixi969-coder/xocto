@@ -21,16 +21,16 @@ canonical_url: https://wearai.net/ai-video-generator
 summary: 'Agent-native viral video studio: deconstruct scripts, replicate structures, export editable
   projects and costed variants. Website: https://wearai.net/ai-video-generator'
 first_seen: '2026-11-24T06:03:30Z'
-last_seen: '2026-11-28T03:55:23Z'
+last_seen: '2026-11-29T03:03:34Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://wearai.net/ai-video-generator
-  seen_at: '2026-11-28T03:55:23Z'
+  seen_at: '2026-11-29T03:03:34Z'
   metrics:
-    stars: 559
+    stars: 561
     forks: 19
     open_issues: 2
   kind: product

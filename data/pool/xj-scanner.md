@@ -21,17 +21,17 @@ canonical_url: https://github.com/MZULALI/xj-scanner
 summary: Read a 1991-95 Jeep's engine computer from a laptop with a $3 Arduino Nano, and let an AI agent
   do the reading.
 first_seen: '2026-11-28T03:55:23Z'
-last_seen: '2026-11-28T03:55:23Z'
+last_seen: '2026-11-29T03:03:34Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/MZULALI/xj-scanner
-  seen_at: '2026-11-28T03:55:23Z'
+  seen_at: '2026-11-29T03:03:34Z'
   metrics:
-    stars: 385
-    forks: 51
+    stars: 406
+    forks: 54
     open_issues: 0
   kind: product
 ---

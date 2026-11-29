@@ -20,18 +20,18 @@ url: https://github.com/awslabs/codekb
 canonical_url: https://github.com/awslabs/codekb
 summary: Code understanding across every repository, for people and agents
 first_seen: '2026-11-24T06:03:30Z'
-last_seen: '2026-11-28T03:55:23Z'
+last_seen: '2026-11-29T03:03:34Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/awslabs/codekb
-  seen_at: '2026-11-28T03:55:23Z'
+  seen_at: '2026-11-29T03:03:34Z'
   metrics:
-    stars: 299
-    forks: 41
-    open_issues: 47
+    stars: 320
+    forks: 43
+    open_issues: 52
   kind: product
 ---
 

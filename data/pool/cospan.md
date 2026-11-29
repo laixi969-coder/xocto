@@ -21,18 +21,18 @@ canonical_url: https://github.com/keli-wen/cospan
 summary: Unified orchestration across coding agents — connect Antigravity, Codex, Claude Code, and DeepSeek
   Harness through one async delegation protocol.
 first_seen: '2026-11-23T02:46:00Z'
-last_seen: '2026-11-28T03:55:23Z'
+last_seen: '2026-11-29T03:03:34Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/keli-wen/cospan
-  seen_at: '2026-11-28T03:55:23Z'
+  seen_at: '2026-11-29T03:03:34Z'
   metrics:
-    stars: 78
-    forks: 9
-    open_issues: 6
+    stars: 82
+    forks: 10
+    open_issues: 7
   kind: product
 ---
 

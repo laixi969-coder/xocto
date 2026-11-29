@@ -20,16 +20,16 @@ url: https://github.com/zsedrtgyhjn/ai-nsfw-art-generator
 canonical_url: https://github.com/zsedrtgyhjn/ai-nsfw-art-generator
 summary: 'AI NSFW Art Generator: Craft Custom Adult Artwork with Prompt Styles and Visual Workflows'
 first_seen: '2026-11-28T03:55:23Z'
-last_seen: '2026-11-28T03:55:23Z'
+last_seen: '2026-11-29T03:03:34Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/zsedrtgyhjn/ai-nsfw-art-generator
-  seen_at: '2026-11-28T03:55:23Z'
+  seen_at: '2026-11-29T03:03:34Z'
   metrics:
-    stars: 86
+    stars: 212
     forks: 0
     open_issues: 0
   kind: product

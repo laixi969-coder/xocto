@@ -22,18 +22,18 @@ summary: Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We
   grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design,
   so everyone can run their own.
 first_seen: '2026-11-17T04:29:18Z'
-last_seen: '2026-11-28T03:55:23Z'
+last_seen: '2026-11-29T03:03:34Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/simplexai-labs/linger
-  seen_at: '2026-11-28T03:55:23Z'
+  seen_at: '2026-11-29T03:03:34Z'
   metrics:
-    stars: 5124
-    forks: 479
-    open_issues: 178
+    stars: 5293
+    forks: 494
+    open_issues: 188
   kind: product
 ---
 

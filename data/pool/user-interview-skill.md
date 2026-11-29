@@ -20,16 +20,16 @@ url: https://github.com/uxpilot-ai/user-interview-skill
 canonical_url: https://github.com/uxpilot-ai/user-interview-skill
 summary: Free agent skill that writes neutral 1:1 user interview guides for Claude Code, Codex and Cursor
 first_seen: '2026-11-26T04:10:31Z'
-last_seen: '2026-11-28T03:55:23Z'
+last_seen: '2026-11-29T03:03:34Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/uxpilot-ai/user-interview-skill
-  seen_at: '2026-11-28T03:55:23Z'
+  seen_at: '2026-11-29T03:03:34Z'
   metrics:
-    stars: 119
+    stars: 118
     forks: 6
     open_issues: 0
   kind: product

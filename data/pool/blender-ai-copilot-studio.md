@@ -23,17 +23,17 @@ summary: An AI copilot and MCP server for Blender that turns plain-language brie
   · blender-ai-copilot-studio · blender ai · ai for blender · blender copilot · blender ai copilot · blender
   ai assistant · blender mcp server
 first_seen: '2026-11-14T02:27:37Z'
-last_seen: '2026-11-26T04:10:31Z'
+last_seen: '2026-11-29T03:03:34Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/credoksopho1984/blender-ai-copilot-studio
-  seen_at: '2026-11-26T04:10:31Z'
+  seen_at: '2026-11-29T03:03:34Z'
   metrics:
     stars: 518
-    forks: 14
+    forks: 15
     open_issues: 48
   kind: product
 ---

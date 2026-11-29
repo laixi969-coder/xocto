@@ -1,0 +1,41 @@
+---
+slug: sap-weighs-cutting-at-least-10000-positions-in-ai-restructur
+name: SAP Weighs Cutting at Least 10,000 Positions in AI Restructuring
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMizgFBVV95cUxQYlBuWjh1VUh4WlhNX00zX2gxWEh0akFMUXo0YkxMYTBkWlpjdGZSYnBJRDZOcDRkeS1kVjFIa1ZxUU9idUtHbjdQV2RhY19ubTd3OUhzZVd2cXNvWHNrc1lZU2p3QVFHbnY0V1hoUzFLNnNQYzFyZ0c2UmpsaHVBTVFCYjRSVklhbHZVMWtsMzNmTllwX1FFT3FPQ1VENkZZMU1ySm5fMUJqMEFfRlhQYmhnN1BUcHpiQVkzS0JfOUw1bUcwUDUtNGY5SXp5Z9IB0wFBVV95cUxOSnZjdlVJeU5Pb1Y5OHo4QkNhb2VTSktQemE5MzNHc0UyRXFGTUk1c1VoRlNBdnQtbWkzOU9UajB5aE5NTmpWRjNhcF9QcWVwRVpsV1ZMbG44NzJhNTVqc2Jwa0tfcUw3OTBrenFoY3JCa0VVbVNTMWZaLTVBanY2V2xIZWVDZnlBT3NWbmM0MkZPRkNHNzhwN2pXV01HYTBZVE9XSEpNdlZlc2RSQW9LbkU1S0FVUEcyejN5YmZnZG50VFRzdmZKNWd4TGdFOXZQdjE0?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMizgFBVV95cUxQYlBuWjh1VUh4WlhNX00zX2gxWEh0akFMUXo0YkxMYTBkWlpjdGZSYnBJRDZOcDRkeS1kVjFIa1ZxUU9idUtHbjdQV2RhY19ubTd3OUhzZVd2cXNvWHNrc1lZU2p3QVFHbnY0V1hoUzFLNnNQYzFyZ0c2UmpsaHVBTVFCYjRSVklhbHZVMWtsMzNmTllwX1FFT3FPQ1VENkZZMU1ySm5fMUJqMEFfRlhQYmhnN1BUcHpiQVkzS0JfOUw1bUcwUDUtNGY5SXp5Z9IB0wFBVV95cUxOSnZjdlVJeU5Pb1Y5OHo4QkNhb2VTSktQemE5MzNHc0UyRXFGTUk1c1VoRlNBdnQtbWkzOU9UajB5aE5NTmpWRjNhcF9QcWVwRVpsV1ZMbG44NzJhNTVqc2Jwa0tfcUw3OTBrenFoY3JCa0VVbVNTMWZaLTVBanY2V2xIZWVDZnlBT3NWbmM0MkZPRkNHNzhwN2pXV01HYTBZVE9XSEpNdlZlc2RSQW9LbkU1S0FVUEcyejN5YmZnZG50VFRzdmZKNWd4TGdFOXZQdjE0?oc=5
+summary: SAP Weighs Cutting at Least 10,000 Positions in AI Restructuring Business Standard
+first_seen: '2026-11-29T03:04:19Z'
+last_seen: '2026-11-29T03:04:19Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMizgFBVV95cUxQYlBuWjh1VUh4WlhNX00zX2gxWEh0akFMUXo0YkxMYTBkWlpjdGZSYnBJRDZOcDRkeS1kVjFIa1ZxUU9idUtHbjdQV2RhY19ubTd3OUhzZVd2cXNvWHNrc1lZU2p3QVFHbnY0V1hoUzFLNnNQYzFyZ0c2UmpsaHVBTVFCYjRSVklhbHZVMWtsMzNmTllwX1FFT3FPQ1VENkZZMU1ySm5fMUJqMEFfRlhQYmhnN1BUcHpiQVkzS0JfOUw1bUcwUDUtNGY5SXp5Z9IB0wFBVV95cUxOSnZjdlVJeU5Pb1Y5OHo4QkNhb2VTSktQemE5MzNHc0UyRXFGTUk1c1VoRlNBdnQtbWkzOU9UajB5aE5NTmpWRjNhcF9QcWVwRVpsV1ZMbG44NzJhNTVqc2Jwa0tfcUw3OTBrenFoY3JCa0VVbVNTMWZaLTVBanY2V2xIZWVDZnlBT3NWbmM0MkZPRkNHNzhwN2pXV01HYTBZVE9XSEpNdlZlc2RSQW9LbkU1S0FVUEcyejN5YmZnZG50VFRzdmZKNWd4TGdFOXZQdjE0?oc=5
+  seen_at: '2026-11-29T03:04:19Z'
+  metrics: {}
+  kind: news
+---
+
+# SAP Weighs Cutting at Least 10,000 Positions in AI Restructuring
+
+SAP Weighs Cutting at Least 10,000 Positions in AI Restructuring Business Standard
+
+## 笔记
+
+

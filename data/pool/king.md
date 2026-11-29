@@ -20,17 +20,17 @@ url: https://kingminusman.com/
 canonical_url: https://kingminusman.com
 summary: Man + Woman = ?
 first_seen: '2026-11-28T03:55:19Z'
-last_seen: '2026-11-28T03:55:19Z'
+last_seen: '2026-11-29T03:03:30Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://kingminusman.com/
-  seen_at: '2026-11-28T03:55:19Z'
+  seen_at: '2026-11-29T03:03:30Z'
   metrics:
-    points: 30
-    comments: 6
+    points: 44
+    comments: 18
   kind: product
 ---
 

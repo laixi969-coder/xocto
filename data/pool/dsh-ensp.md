@@ -21,16 +21,16 @@ canonical_url: https://github.com/lizi600jin/dsh-ensp
 summary: 'Automate Huawei eNSP labs: generate .topo files, start and stop devices, and push configuration
   one command at a time with per-command error reporting.'
 first_seen: '2026-11-16T02:08:21Z'
-last_seen: '2026-11-28T03:55:23Z'
+last_seen: '2026-11-29T03:03:34Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/lizi600jin/dsh-ensp
-  seen_at: '2026-11-28T03:55:23Z'
+  seen_at: '2026-11-29T03:03:34Z'
   metrics:
-    stars: 287
+    stars: 304
     forks: 0
     open_issues: 0
   kind: product

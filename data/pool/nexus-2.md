@@ -21,16 +21,16 @@ canonical_url: https://github.com/ysunyang4/Nexus
 summary: Connect web AI assistants to local files, terminals, Git, and desktop tools through MCP, with
   user-controlled permissions.
 first_seen: '2026-11-19T03:28:05Z'
-last_seen: '2026-11-28T03:55:23Z'
+last_seen: '2026-11-29T03:03:34Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/ysunyang4/Nexus
-  seen_at: '2026-11-28T03:55:23Z'
+  seen_at: '2026-11-29T03:03:34Z'
   metrics:
-    stars: 510
+    stars: 514
     forks: 88
     open_issues: 5
   kind: product

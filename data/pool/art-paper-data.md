@@ -20,16 +20,16 @@ url: https://github.com/anthropics/art-paper-data
 canonical_url: https://github.com/anthropics/art-paper-data
 summary: Data package for the ART manuscript.
 first_seen: '2026-11-17T04:29:18Z'
-last_seen: '2026-11-26T04:10:31Z'
+last_seen: '2026-11-29T03:03:34Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/anthropics/art-paper-data
-  seen_at: '2026-11-26T04:10:31Z'
+  seen_at: '2026-11-29T03:03:34Z'
   metrics:
-    stars: 2
+    stars: 3
     forks: 2
     open_issues: 0
   kind: product
