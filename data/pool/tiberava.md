@@ -20,7 +20,7 @@ url: https://tiberava.online
 canonical_url: https://tiberava.online
 summary: My vibecoded game got a glow up
 first_seen: '2026-10-23T00:40:52Z'
-last_seen: '2026-10-31T01:36:31Z'
+last_seen: '2026-11-30T03:27:17Z'
 status: pending_filter
 sources:
 - hackernews
@@ -31,6 +31,13 @@ sightings:
   metrics:
     points: 9
     comments: 2
+  kind: product
+- source: hackernews
+  url: https://tiberava.online/
+  seen_at: '2026-11-30T03:27:17Z'
+  metrics:
+    points: 9
+    comments: 3
   kind: product
 ---
 

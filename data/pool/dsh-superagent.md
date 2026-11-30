@@ -20,17 +20,17 @@ url: https://github.com/LittleChenLiya/dsh-superagent
 canonical_url: https://github.com/LittleChenLiya/dsh-superagent
 summary: DeepSeek Harness 超级智能体插件：你给目标，它拆任务、派会话、持续跟进，最后交付一份汇总；支持多会话并行、持久记忆、长周期续跑、定时与事件触发。
 first_seen: '2026-11-28T03:55:23Z'
-last_seen: '2026-11-29T03:03:34Z'
+last_seen: '2026-11-30T03:27:21Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/LittleChenLiya/dsh-superagent
-  seen_at: '2026-11-29T03:03:34Z'
+  seen_at: '2026-11-30T03:27:21Z'
   metrics:
-    stars: 53
-    forks: 1
+    stars: 57
+    forks: 2
     open_issues: 0
   kind: product
 ---

@@ -20,18 +20,18 @@ url: https://github.com/Forward-Future/scarlet
 canonical_url: https://github.com/Forward-Future/scarlet
 summary: Scarlet is an AI video editor for macOS and Windows.
 first_seen: '2026-11-14T02:27:37Z'
-last_seen: '2026-11-29T03:03:34Z'
+last_seen: '2026-11-30T03:27:21Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/Forward-Future/scarlet
-  seen_at: '2026-11-29T03:03:34Z'
+  seen_at: '2026-11-30T03:27:21Z'
   metrics:
-    stars: 917
-    forks: 91
-    open_issues: 2
+    stars: 997
+    forks: 97
+    open_issues: 3
   kind: product
 ---
 

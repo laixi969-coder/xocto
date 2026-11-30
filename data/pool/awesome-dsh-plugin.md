@@ -20,7 +20,7 @@ url: https://awesome-dsh-plugin.com
 canonical_url: https://awesome-dsh-plugin.com
 summary: A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harness 插件精选列表
 first_seen: '2026-08-13T13:55:31Z'
-last_seen: '2026-11-29T03:03:34Z'
+last_seen: '2026-11-30T03:27:21Z'
 status: rejected
 sources:
 - github
@@ -67,9 +67,9 @@ sightings:
   kind: product
 - source: github
   url: https://awesome-dsh-plugin.com/p/gluztm/dsh-chief/
-  seen_at: '2026-11-29T03:03:34Z'
+  seen_at: '2026-11-30T03:27:21Z'
   metrics:
-    stars: 63
+    stars: 83
     forks: 0
     open_issues: 0
   kind: product

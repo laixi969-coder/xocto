@@ -21,17 +21,17 @@ canonical_url: https://github.com/MICAHFANG/agy-swarm-forge
 summary: Heterogeneous Multi-Agent Engineering Methodology & TypeScript AST Graph/Wiki Plugin for Google
   Antigravity
 first_seen: '2026-11-29T03:03:34Z'
-last_seen: '2026-11-29T03:03:34Z'
+last_seen: '2026-11-30T03:27:21Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/MICAHFANG/agy-swarm-forge
-  seen_at: '2026-11-29T03:03:34Z'
+  seen_at: '2026-11-30T03:27:21Z'
   metrics:
-    stars: 43
-    forks: 2
+    stars: 45
+    forks: 3
     open_issues: 0
   kind: product
 ---

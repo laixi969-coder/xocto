@@ -1,0 +1,41 @@
+---
+slug: astrobase-space-technologies-raises-75-million-in-series-a-f
+name: Astrobase Space Technologies raises $75 million in Series A funding
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaVJyclVuVGVGSFNwMzJ5Z3RMVGZpdlVOLW0xcXNzUjZrUjRpRENzNXo5TVptQ0hSTnBrdE1Id2MwQWFoZ3I0YVFYd2RNSmZoUDBrTklPWDlmRjVuTkF0ODhaUnI5RnVrdFBDWVNhaHdhZkhXM1FqbEtVZ2lFRFFJZm9UUU84a1dKaVVadkdJZkk1N0RTWjNGcVN0ZEpUczhzZTVIR08yejZ4TUJ3c1pZZVlTZUlaWU94bk9URk5lQjZGd1doVTEwZ2NrUmZmZEVHVHJITi1QUdIB3AFBVV95cUxQNENXYUNtT1M0N1VBaHNjRzRTUW12MnBNVzBkNDNpTXdDd0kzalhzTFBSVmx6YzJxQ1pKV3IyRUxFdU1GaGNRTmluMDVka2taeGQxTzRSN01JYUp3N21iaHl1TnphQWNiUmt2QWpHdFVEekFNcEdpYlpQV0NwaXRMWC1Qc2NDaHZTS043c0N5eUZFQlFrbnY2YndsOW1sSExhOTVUenF0ZGRmUVpuRHA0b2JWYUR0M3UxSG81LWpJQUpteXU2dGx1MDhlNENiNWdmc00xeTVLY1drdFo3?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaVJyclVuVGVGSFNwMzJ5Z3RMVGZpdlVOLW0xcXNzUjZrUjRpRENzNXo5TVptQ0hSTnBrdE1Id2MwQWFoZ3I0YVFYd2RNSmZoUDBrTklPWDlmRjVuTkF0ODhaUnI5RnVrdFBDWVNhaHdhZkhXM1FqbEtVZ2lFRFFJZm9UUU84a1dKaVVadkdJZkk1N0RTWjNGcVN0ZEpUczhzZTVIR08yejZ4TUJ3c1pZZVlTZUlaWU94bk9URk5lQjZGd1doVTEwZ2NrUmZmZEVHVHJITi1QUdIB3AFBVV95cUxQNENXYUNtT1M0N1VBaHNjRzRTUW12MnBNVzBkNDNpTXdDd0kzalhzTFBSVmx6YzJxQ1pKV3IyRUxFdU1GaGNRTmluMDVka2taeGQxTzRSN01JYUp3N21iaHl1TnphQWNiUmt2QWpHdFVEekFNcEdpYlpQV0NwaXRMWC1Qc2NDaHZTS043c0N5eUZFQlFrbnY2YndsOW1sSExhOTVUenF0ZGRmUVpuRHA0b2JWYUR0M3UxSG81LWpJQUpteXU2dGx1MDhlNENiNWdmc00xeTVLY1drdFo3?oc=5
+summary: Astrobase Space Technologies raises $75 million in Series A funding Business Standard
+first_seen: '2026-11-30T03:27:56Z'
+last_seen: '2026-11-30T03:27:56Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaVJyclVuVGVGSFNwMzJ5Z3RMVGZpdlVOLW0xcXNzUjZrUjRpRENzNXo5TVptQ0hSTnBrdE1Id2MwQWFoZ3I0YVFYd2RNSmZoUDBrTklPWDlmRjVuTkF0ODhaUnI5RnVrdFBDWVNhaHdhZkhXM1FqbEtVZ2lFRFFJZm9UUU84a1dKaVVadkdJZkk1N0RTWjNGcVN0ZEpUczhzZTVIR08yejZ4TUJ3c1pZZVlTZUlaWU94bk9URk5lQjZGd1doVTEwZ2NrUmZmZEVHVHJITi1QUdIB3AFBVV95cUxQNENXYUNtT1M0N1VBaHNjRzRTUW12MnBNVzBkNDNpTXdDd0kzalhzTFBSVmx6YzJxQ1pKV3IyRUxFdU1GaGNRTmluMDVka2taeGQxTzRSN01JYUp3N21iaHl1TnphQWNiUmt2QWpHdFVEekFNcEdpYlpQV0NwaXRMWC1Qc2NDaHZTS043c0N5eUZFQlFrbnY2YndsOW1sSExhOTVUenF0ZGRmUVpuRHA0b2JWYUR0M3UxSG81LWpJQUpteXU2dGx1MDhlNENiNWdmc00xeTVLY1drdFo3?oc=5
+  seen_at: '2026-11-30T03:27:56Z'
+  metrics: {}
+  kind: news
+---
+
+# Astrobase Space Technologies raises $75 million in Series A funding
+
+Astrobase Space Technologies raises $75 million in Series A funding Business Standard
+
+## 笔记
+
+

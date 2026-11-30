@@ -21,16 +21,16 @@ canonical_url: https://github.com/kadaliao/dsh-bots
 summary: 'Bots for DeepSeek Harness: Grok-style bot teams, each bot with its own persona, model, skills
   and memory, and a dispatcher that hands out the work.'
 first_seen: '2026-11-23T02:46:00Z'
-last_seen: '2026-11-29T03:03:34Z'
+last_seen: '2026-11-30T03:27:21Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/kadaliao/dsh-bots
-  seen_at: '2026-11-29T03:03:34Z'
+  seen_at: '2026-11-30T03:27:21Z'
   metrics:
-    stars: 70
+    stars: 73
     forks: 10
     open_issues: 0
   kind: product

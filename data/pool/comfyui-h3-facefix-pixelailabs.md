@@ -21,18 +21,18 @@ canonical_url: https://pixelailabs.com
 summary: Fix melted, blurry far faces in MiniMax H3 videos in ComfyUI. No re-render, original audio kept.
   Workflow + H3 Face Size Fade node by PixelAI Labs.
 first_seen: '2026-11-22T02:14:43Z'
-last_seen: '2026-11-29T03:03:34Z'
+last_seen: '2026-11-30T03:27:21Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://pixelailabs.com
-  seen_at: '2026-11-29T03:03:34Z'
+  seen_at: '2026-11-30T03:27:21Z'
   metrics:
-    stars: 112
+    stars: 114
     forks: 9
-    open_issues: 1
+    open_issues: 2
   kind: product
 ---
 

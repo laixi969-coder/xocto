@@ -21,17 +21,17 @@ canonical_url: https://github.com/diego3g/craft
 summary: 'Design skills for AI agents: /craft-setup writes your design brief, /craft designs screens with
   every state from your design system and reviews them. Works with Paper, pen.dev, Figma or HTML.'
 first_seen: '2026-11-22T02:14:43Z'
-last_seen: '2026-11-29T03:03:34Z'
+last_seen: '2026-11-30T03:27:21Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/diego3g/craft
-  seen_at: '2026-11-29T03:03:34Z'
+  seen_at: '2026-11-30T03:27:21Z'
   metrics:
-    stars: 523
-    forks: 27
+    stars: 528
+    forks: 28
     open_issues: 0
   kind: product
 ---

@@ -28,16 +28,25 @@ summary: "**标题：分享一个完全用 AI coding 开发的数据库 MyDB：�
   \n\r\n也特别想听听正在做 AI Agent 的朋友：\r\n\r\n- 你们目前用什么数据库，遇到了哪些实际问题？\r\n- 业务数据、全文检索和向量检索放在一起，对你有没有价值？\r\n- Agent\
   \ 访问数据库时，最需要哪些接口、权限控制或诊断能力？\r\n\r\n对完全使用 AI coding 开发数据库这件事感兴趣的，也欢迎交流。谢谢大家！"
 first_seen: '2026-11-26T04:10:25Z'
-last_seen: '2026-11-26T04:10:25Z'
+last_seen: '2026-11-30T03:27:21Z'
 status: pending_filter
 sources:
 - v2ex
+- github
 sightings:
 - source: v2ex
   url: https://github.com/yzsind/mydb
   seen_at: '2026-11-26T04:10:25Z'
   metrics:
     comments: 19
+  kind: product
+- source: github
+  url: https://github.com/yzsind/mydb
+  seen_at: '2026-11-30T03:27:21Z'
+  metrics:
+    stars: 253
+    forks: 32
+    open_issues: 26
   kind: product
 ---
 

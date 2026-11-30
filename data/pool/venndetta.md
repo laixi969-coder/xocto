@@ -20,17 +20,17 @@ url: https://trost.co/venndetta/
 canonical_url: https://trost.co/venndetta
 summary: daily Venn diagram puzzles about real-world data
 first_seen: '2026-11-29T03:03:30Z'
-last_seen: '2026-11-29T03:03:30Z'
+last_seen: '2026-11-30T03:27:17Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://trost.co/venndetta/
-  seen_at: '2026-11-29T03:03:30Z'
+  seen_at: '2026-11-30T03:27:17Z'
   metrics:
-    points: 36
-    comments: 19
+    points: 60
+    comments: 23
   kind: product
 ---
 

@@ -22,18 +22,18 @@ summary: 'PopAgent local web UI for your coding agents: watch the reasoning stre
   mid-turn, manage models and tools. Works with pi, Codex, Claude Code, OpenCode and DSH. Sessions stay
   the engine''s own files — no database, no account.'
 first_seen: '2026-11-27T04:16:07Z'
-last_seen: '2026-11-29T03:03:34Z'
+last_seen: '2026-11-30T03:27:21Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://pop.xs25.cn/
-  seen_at: '2026-11-29T03:03:34Z'
+  seen_at: '2026-11-30T03:27:21Z'
   metrics:
-    stars: 158
-    forks: 1
-    open_issues: 1
+    stars: 163
+    forks: 2
+    open_issues: 2
   kind: product
 ---
 

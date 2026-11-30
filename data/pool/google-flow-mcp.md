@@ -21,18 +21,18 @@ canonical_url: https://github.com/abdureda1999-ai/google-flow-mcp
 summary: Unofficial MCP server that lets Claude, ChatGPT and Gemini CLI generate videos in Google Flow
   with your own account and credits.
 first_seen: '2026-11-28T03:55:23Z'
-last_seen: '2026-11-29T03:03:34Z'
+last_seen: '2026-11-30T03:27:21Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/abdureda1999-ai/google-flow-mcp
-  seen_at: '2026-11-29T03:03:34Z'
+  seen_at: '2026-11-30T03:27:21Z'
   metrics:
-    stars: 76
+    stars: 80
     forks: 19
-    open_issues: 3
+    open_issues: 1
   kind: product
 ---
 

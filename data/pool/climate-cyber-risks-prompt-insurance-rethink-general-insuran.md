@@ -1,0 +1,41 @@
+---
+slug: climate-cyber-risks-prompt-insurance-rethink-general-insuran
+name: 'Climate, cyber risks prompt insurance rethink: General Insurance Panel'
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUXcxTmRuTjZIckhpQ2trZmpXV2FaOWlkdkFaN2VIVVJiei1jc21FV1ZxZ3lmdVhqY085YXRtTmJKN2lyaWowZkRMcWctOHR0YmZqa1o3X3U2dlZBSVFnZFRnRXlFaDh2WktqaXpVMWR5X0xzLWJLVWpjWkVlLWNKTWlIaTlhTk5JX1VKcVFSWWwxdF81VzkxNWFTVGlVU0RUdzF1Q1pMMHVrOXNNZVNtTkZEU3BrclYzTnpoaC13THRnQVFGSEI2QjNBMzBTUG5Yc3BSYmZhMNIB3AFBVV95cUxQQ3htUm5MckJqQ0ZLdHRBVUQxUWpPUW4xaGhSNnRCdUtSN2pFVENscXdhODhyTk1kQm9aZTJKU3BsSWx5LXZKekQ3OTVwQ1BYZTRETDlLMXNRSVlLSXhCLUE4bTQ0RzVCcDRaX2hxOXdYb2pTVmMwOFZ1S1JOcEZSSndMdWEtNEFkbHJqZFBWWkxKSlJJVXNQTlhhS3VUVk1qOXBpMmEyemxtTTVLcTRIakxYdDJhTWtnVm5uREpWYVJJM0NLTV9sWlA2MXRhNU1HdWtNeTgwUktBSkhr?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUXcxTmRuTjZIckhpQ2trZmpXV2FaOWlkdkFaN2VIVVJiei1jc21FV1ZxZ3lmdVhqY085YXRtTmJKN2lyaWowZkRMcWctOHR0YmZqa1o3X3U2dlZBSVFnZFRnRXlFaDh2WktqaXpVMWR5X0xzLWJLVWpjWkVlLWNKTWlIaTlhTk5JX1VKcVFSWWwxdF81VzkxNWFTVGlVU0RUdzF1Q1pMMHVrOXNNZVNtTkZEU3BrclYzTnpoaC13THRnQVFGSEI2QjNBMzBTUG5Yc3BSYmZhMNIB3AFBVV95cUxQQ3htUm5MckJqQ0ZLdHRBVUQxUWpPUW4xaGhSNnRCdUtSN2pFVENscXdhODhyTk1kQm9aZTJKU3BsSWx5LXZKekQ3OTVwQ1BYZTRETDlLMXNRSVlLSXhCLUE4bTQ0RzVCcDRaX2hxOXdYb2pTVmMwOFZ1S1JOcEZSSndMdWEtNEFkbHJqZFBWWkxKSlJJVXNQTlhhS3VUVk1qOXBpMmEyemxtTTVLcTRIakxYdDJhTWtnVm5uREpWYVJJM0NLTV9sWlA2MXRhNU1HdWtNeTgwUktBSkhr?oc=5
+summary: 'Climate, cyber risks prompt insurance rethink: General Insurance Panel Business Standard'
+first_seen: '2026-11-30T03:27:56Z'
+last_seen: '2026-11-30T03:27:56Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUXcxTmRuTjZIckhpQ2trZmpXV2FaOWlkdkFaN2VIVVJiei1jc21FV1ZxZ3lmdVhqY085YXRtTmJKN2lyaWowZkRMcWctOHR0YmZqa1o3X3U2dlZBSVFnZFRnRXlFaDh2WktqaXpVMWR5X0xzLWJLVWpjWkVlLWNKTWlIaTlhTk5JX1VKcVFSWWwxdF81VzkxNWFTVGlVU0RUdzF1Q1pMMHVrOXNNZVNtTkZEU3BrclYzTnpoaC13THRnQVFGSEI2QjNBMzBTUG5Yc3BSYmZhMNIB3AFBVV95cUxQQ3htUm5MckJqQ0ZLdHRBVUQxUWpPUW4xaGhSNnRCdUtSN2pFVENscXdhODhyTk1kQm9aZTJKU3BsSWx5LXZKekQ3OTVwQ1BYZTRETDlLMXNRSVlLSXhCLUE4bTQ0RzVCcDRaX2hxOXdYb2pTVmMwOFZ1S1JOcEZSSndMdWEtNEFkbHJqZFBWWkxKSlJJVXNQTlhhS3VUVk1qOXBpMmEyemxtTTVLcTRIakxYdDJhTWtnVm5uREpWYVJJM0NLTV9sWlA2MXRhNU1HdWtNeTgwUktBSkhr?oc=5
+  seen_at: '2026-11-30T03:27:56Z'
+  metrics: {}
+  kind: news
+---
+
+# Climate, cyber risks prompt insurance rethink: General Insurance Panel
+
+Climate, cyber risks prompt insurance rethink: General Insurance Panel Business Standard
+
+## 笔记
+
+

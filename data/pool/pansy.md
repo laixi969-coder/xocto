@@ -20,16 +20,16 @@ url: https://pansyai.dev
 canonical_url: https://pansyai.dev
 summary: A local gateway that lets every coding agent use every provider's models, with a desktop window
 first_seen: '2026-11-26T04:10:31Z'
-last_seen: '2026-11-29T03:03:34Z'
+last_seen: '2026-11-30T03:27:21Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://pansyai.dev
-  seen_at: '2026-11-29T03:03:34Z'
+  seen_at: '2026-11-30T03:27:21Z'
   metrics:
-    stars: 136
+    stars: 139
     forks: 0
     open_issues: 2
   kind: product

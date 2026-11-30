@@ -47,11 +47,12 @@ summary: 'Named to Madrona''s 2026 Intelligent Applications 40 (Late stage). Vib
   with three Nordic-founded companies, ElevenLabs, Legora, and Lovable, reaching multi-billion-dollar
   valuations on the strength of their enterprise and U.S.'
 first_seen: '2026-08-31T15:00:01+00:00'
-last_seen: '2026-11-19T03:28:38Z'
+last_seen: '2026-11-30T03:27:56Z'
 status: pending_filter
 sources:
 - ia40
 - marketfeeds
+- newssearch
 sightings:
 - source: ia40
   url: https://lovable.dev/
@@ -78,6 +79,16 @@ sightings:
 - source: marketfeeds
   url: https://sifted.eu/articles/elevenlabs-lovable-deepl-yann-lecun-eu-ai-open-letter/
   seen_at: '2026-11-19T03:28:38Z'
+  metrics: {}
+  kind: news
+- source: marketfeeds
+  url: https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/
+  seen_at: '2026-11-30T03:27:49Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMinAFBVV95cUxNb0wtV1BhYU5IaUxRbEgxX0RTTGtDZWQxdktMcVJLQXBVZGxOUWM3eEtZWkpjanRpWnNGM1lFSnpmWUxzaThPN2h4M0w4b3NYRmRkWjcyckRPRDBYWWRzQ1pGUUdjdk1PQms3MnBqOUV5d0JwSUdRQ3pIVmY5S0lRYjJxWkEwZlVPc1ZJTW1NZW9jSlkydTFGc2ZjbXk?oc=5
+  seen_at: '2026-11-30T03:27:56Z'
   metrics: {}
   kind: news
 ---

@@ -20,17 +20,17 @@ url: https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things
 canonical_url: https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things
 summary: If AI takes every job who will buy things?
 first_seen: '2026-11-29T03:03:30Z'
-last_seen: '2026-11-29T03:03:30Z'
+last_seen: '2026-11-30T03:27:17Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things
-  seen_at: '2026-11-29T03:03:30Z'
+  seen_at: '2026-11-30T03:27:17Z'
   metrics:
-    points: 54
-    comments: 166
+    points: 67
+    comments: 183
   kind: news
 ---
 

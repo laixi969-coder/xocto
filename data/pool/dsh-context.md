@@ -26,7 +26,7 @@ summary: Best DeepSeek Harness plugin for context insight and management, with c
   how the context is made of, and how it evolves. 一站式 DeepSeek Harness 上下文可视化插件，Context 面板及浏览器与 Context
   命令，透视上下文组成、演进、压缩、剪枝等事件与动作。
 first_seen: '2026-08-14T08:23:28Z'
-last_seen: '2026-11-29T03:03:34Z'
+last_seen: '2026-11-30T03:27:21Z'
 status: queued
 sources:
 - github
@@ -385,9 +385,9 @@ sightings:
   kind: product
 - source: github
   url: https://www.npmjs.com/package/turbo-browser-mcp
-  seen_at: '2026-11-28T03:55:23Z'
+  seen_at: '2026-11-30T03:27:21Z'
   metrics:
-    stars: 153
+    stars: 155
     forks: 6
     open_issues: 0
   kind: product
@@ -409,19 +409,19 @@ sightings:
   kind: product
 - source: github
   url: https://www.npmjs.com/package/@el4cteo/fast-anything
-  seen_at: '2026-11-29T03:03:34Z'
+  seen_at: '2026-11-30T03:27:21Z'
   metrics:
-    stars: 4714
-    forks: 339
-    open_issues: 0
+    stars: 4946
+    forks: 367
+    open_issues: 16
   kind: product
 - source: github
   url: https://www.npmjs.com/package/dsh-compaction-weave
-  seen_at: '2026-11-29T03:03:34Z'
+  seen_at: '2026-11-30T03:27:21Z'
   metrics:
-    stars: 78
-    forks: 3
-    open_issues: 3
+    stars: 80
+    forks: 4
+    open_issues: 8
   kind: product
 - source: github
   url: https://www.npmjs.com/package/@suifei/dsh-ai-team

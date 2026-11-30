@@ -22,16 +22,16 @@ summary: A lightweight DSH plugin for persistent local WARN/ERROR logs in rotati
   bounded buffering, best-effort secret redaction, and automatic log retention. Zero runtime dependencies.
   Supports DSH on Windows x64.
 first_seen: '2026-11-16T02:08:21Z'
-last_seen: '2026-11-29T03:03:34Z'
+last_seen: '2026-11-30T03:27:21Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/WforEvery/dsh-runtime-log
-  seen_at: '2026-11-29T03:03:34Z'
+  seen_at: '2026-11-30T03:27:21Z'
   metrics:
-    stars: 85
+    stars: 91
     forks: 8
     open_issues: 0
   kind: product

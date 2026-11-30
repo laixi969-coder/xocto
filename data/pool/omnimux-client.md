@@ -22,18 +22,18 @@ summary: OmniMux — Local AI content commerce workbench for product videos, ads
   Built-in product & asset library, inspiration teardown, infinite multimodal canvas, and timeline editor
   for macOS & Windows.
 first_seen: '2026-11-25T04:54:21Z'
-last_seen: '2026-11-29T03:03:34Z'
+last_seen: '2026-11-30T03:27:21Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://omnimux.ai
-  seen_at: '2026-11-29T03:03:34Z'
+  seen_at: '2026-11-30T03:27:21Z'
   metrics:
-    stars: 149
-    forks: 4
-    open_issues: 1
+    stars: 154
+    forks: 5
+    open_issues: 4
   kind: product
 ---
 

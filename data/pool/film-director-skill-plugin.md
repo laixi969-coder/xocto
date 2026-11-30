@@ -21,16 +21,16 @@ canonical_url: https://memoryoffish.github.io/film-director-page
 summary: 'Agent as Director: cuts, Blender proxies and sound, from script to film. One skill and one plugin
   for coding agents.'
 first_seen: '2026-11-25T04:54:21Z'
-last_seen: '2026-11-29T03:03:34Z'
+last_seen: '2026-11-30T03:27:21Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://memoryoffish.github.io/film-director-page/
-  seen_at: '2026-11-29T03:03:34Z'
+  seen_at: '2026-11-30T03:27:21Z'
   metrics:
-    stars: 141
+    stars: 142
     forks: 21
     open_issues: 0
   kind: product

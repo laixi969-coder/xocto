@@ -22,18 +22,18 @@ summary: Zero-dependency native Gemini HTTP/2 gateway & in-process Pi extension 
   Gemini subscriptions to OpenAI-compatible coding agents (Cursor, Cline, Codex, Pi) with multi-account
   pooling.
 first_seen: '2026-11-20T03:15:55Z'
-last_seen: '2026-11-29T03:03:34Z'
+last_seen: '2026-11-30T03:27:21Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/ShawTim/gemini-app2api
-  seen_at: '2026-11-29T03:03:34Z'
+  seen_at: '2026-11-30T03:27:21Z'
   metrics:
-    stars: 148
-    forks: 25
-    open_issues: 0
+    stars: 153
+    forks: 26
+    open_issues: 1
   kind: product
 ---
 

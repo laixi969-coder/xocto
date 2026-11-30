@@ -21,16 +21,16 @@ canonical_url: https://mdexa.com/database
 summary: 'Verified license and provenance records for datasets behind medical AI: information cards, JSON
   Schema, decision rules and evidence index (hashes only). Cards CC BY 4.0, scripts MIT.'
 first_seen: '2026-11-17T04:29:18Z'
-last_seen: '2026-11-28T03:55:23Z'
+last_seen: '2026-11-30T03:27:21Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://mdexa.com/database/
-  seen_at: '2026-11-28T03:55:23Z'
+  seen_at: '2026-11-30T03:27:21Z'
   metrics:
-    stars: 203
+    stars: 204
     forks: 11
     open_issues: 0
   kind: product

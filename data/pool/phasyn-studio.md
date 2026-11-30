@@ -21,17 +21,17 @@ canonical_url: https://phasyn.dev
 summary: 'AI filmmaking on your own GPUs: a self-hosted studio that generates short videos with sound
   and still images.'
 first_seen: '2026-11-19T03:28:05Z'
-last_seen: '2026-11-29T03:03:34Z'
+last_seen: '2026-11-30T03:27:21Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://phasyn.dev
-  seen_at: '2026-11-29T03:03:34Z'
+  seen_at: '2026-11-30T03:27:21Z'
   metrics:
     stars: 111
-    forks: 19
+    forks: 20
     open_issues: 0
   kind: product
 ---

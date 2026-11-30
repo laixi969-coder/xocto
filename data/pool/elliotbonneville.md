@@ -20,17 +20,17 @@ url: https://elliotbonneville.com/a-715-painting/
 canonical_url: https://elliotbonneville.com/a-715-painting
 summary: I spent $715 on Fable 5.2 tokens to make this painting from code
 first_seen: '2026-11-29T03:03:30Z'
-last_seen: '2026-11-29T03:03:30Z'
+last_seen: '2026-11-30T03:27:17Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://elliotbonneville.com/a-715-painting/
-  seen_at: '2026-11-29T03:03:30Z'
+  seen_at: '2026-11-30T03:27:17Z'
   metrics:
-    points: 28
-    comments: 28
+    points: 32
+    comments: 30
   kind: product
 ---
 

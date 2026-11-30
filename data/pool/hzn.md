@@ -20,17 +20,17 @@ url: https://hzn.jero.zone
 canonical_url: https://hzn.jero.zone
 summary: I made Horizontal News, a column-based Hacker News reader
 first_seen: '2026-11-29T03:03:30Z'
-last_seen: '2026-11-29T03:03:30Z'
+last_seen: '2026-11-30T03:27:17Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://hzn.jero.zone
-  seen_at: '2026-11-29T03:03:30Z'
+  seen_at: '2026-11-30T03:27:17Z'
   metrics:
     points: 5
-    comments: 2
+    comments: 3
   kind: product
 ---
 

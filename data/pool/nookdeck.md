@@ -21,17 +21,17 @@ canonical_url: https://nookdeck.app
 summary: 'Nookdeck (formerly PhoneDesk): turn an old phone into a Stream Deck-style control panel and
   dashboard for your Mac or Windows PC. No app, no account, no cloud.'
 first_seen: '2026-11-23T02:46:00Z'
-last_seen: '2026-11-29T03:03:34Z'
+last_seen: '2026-11-30T03:27:21Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://nookdeck.app
-  seen_at: '2026-11-29T03:03:34Z'
+  seen_at: '2026-11-30T03:27:21Z'
   metrics:
-    stars: 102
-    forks: 32
+    stars: 105
+    forks: 33
     open_issues: 0
   kind: product
 ---
