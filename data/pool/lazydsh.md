@@ -20,18 +20,18 @@ url: https://github.com/nuskey8/lazydsh
 canonical_url: https://github.com/nuskey8/lazydsh
 summary: A lazier terminal UI for DeepSeek Harness.
 first_seen: '2026-11-16T02:08:21Z'
-last_seen: '2026-11-29T03:03:34Z'
+last_seen: '2026-12-01T10:55:12Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/nuskey8/lazydsh
-  seen_at: '2026-11-29T03:03:34Z'
+  seen_at: '2026-12-01T10:55:12Z'
   metrics:
     stars: 82
     forks: 3
-    open_issues: 0
+    open_issues: 3
   kind: product
 ---
 

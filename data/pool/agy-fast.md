@@ -21,18 +21,18 @@ canonical_url: https://github.com/INK-Q/agy-fast
 summary: 'Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns
   (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.'
 first_seen: '2026-11-21T03:13:53Z'
-last_seen: '2026-11-30T03:27:21Z'
+last_seen: '2026-12-01T10:55:12Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/INK-Q/agy-fast
-  seen_at: '2026-11-30T03:27:21Z'
+  seen_at: '2026-12-01T10:55:12Z'
   metrics:
-    stars: 2753
-    forks: 140
-    open_issues: 24
+    stars: 3031
+    forks: 150
+    open_issues: 17
   kind: product
 ---
 

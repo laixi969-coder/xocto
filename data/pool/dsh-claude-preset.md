@@ -20,18 +20,18 @@ url: https://github.com/killher1/dsh-claude-preset
 canonical_url: https://github.com/killher1/dsh-claude-preset
 summary: ''
 first_seen: '2026-11-28T03:55:23Z'
-last_seen: '2026-11-30T03:27:21Z'
+last_seen: '2026-12-01T10:55:12Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/killher1/dsh-claude-preset
-  seen_at: '2026-11-30T03:27:21Z'
+  seen_at: '2026-12-01T10:55:12Z'
   metrics:
-    stars: 58
-    forks: 4
-    open_issues: 3
+    stars: 70
+    forks: 6
+    open_issues: 5
   kind: product
 ---
 

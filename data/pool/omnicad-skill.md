@@ -20,17 +20,17 @@ url: https://github.com/Haruhi764/OmniCAD-Skill
 canonical_url: https://github.com/Haruhi764/OmniCAD-Skill
 summary: Evidence-driven 2D CAD drafting and QA for editable DXF, AutoCAD DWG, and PDF
 first_seen: '2026-11-30T03:27:21Z'
-last_seen: '2026-11-30T03:27:21Z'
+last_seen: '2026-12-01T10:55:12Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/Haruhi764/OmniCAD-Skill
-  seen_at: '2026-11-30T03:27:21Z'
+  seen_at: '2026-12-01T10:55:12Z'
   metrics:
-    stars: 295
-    forks: 46
+    stars: 309
+    forks: 47
     open_issues: 6
   kind: product
 ---

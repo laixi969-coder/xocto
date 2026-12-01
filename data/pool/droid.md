@@ -21,17 +21,17 @@ canonical_url: https://alexanderdetkov.github.io/droid
 summary: 'An AI agent that uses the apps on your Android phone for you: it brings together what they hold
   and gets the task done.'
 first_seen: '2026-11-29T03:03:34Z'
-last_seen: '2026-11-30T03:27:21Z'
+last_seen: '2026-12-01T10:55:12Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://alexanderdetkov.github.io/droid/
-  seen_at: '2026-11-30T03:27:21Z'
+  seen_at: '2026-12-01T10:55:12Z'
   metrics:
-    stars: 83
-    forks: 5
+    stars: 92
+    forks: 6
     open_issues: 2
   kind: product
 ---

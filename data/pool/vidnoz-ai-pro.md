@@ -22,16 +22,16 @@ summary: Vidnoz AI Pro for Windows 10/11. Generates talking avatar videos, clone
   clips into dozens of languages, helping creators produce training, promo and social media content without
   a camera or studio.
 first_seen: '2026-11-30T03:27:21Z'
-last_seen: '2026-11-30T03:27:21Z'
+last_seen: '2026-12-01T10:55:12Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://sync-north.github.io/vidnoz-ai-pro/
-  seen_at: '2026-11-30T03:27:21Z'
+  seen_at: '2026-12-01T10:55:12Z'
   metrics:
-    stars: 97
+    stars: 203
     forks: 0
     open_issues: 0
   kind: product

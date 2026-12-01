@@ -1,0 +1,19 @@
+- id: ev-573ef80bc7e65fd6
+  project_slug: github-33
+  url: https://www.v2ex.com/t/1261339
+  title: 我把 Codex 接到了手机上：Codex Remote 开源了
+  published_at: '2026-12-01T10:12:42Z'
+  collected_at: '2026-12-01T10:55:07Z'
+  source_kind: product
+  tier: independent
+  fact: "我用 Codex 的方式，越来越像是给它派一个长任务，然后等它自己执行。\r\n\r\n\r\n比如让它改一个跨多个模块的功能，跑测试、修错误、查日志，或者连续处理一批文件。任务启动之后，真正麻烦的往往不是写第一条指令，而是过程中不断出现新的情况：\r\
+    \n\r\n\r\n- 命令需要审批\r\n\r\n- 输出需要查看\r\n\r\n- 上下文需要补充\r\n\r\n- 某个任务执行失败，需要继续追问\r\n\r\n- 想打开终端确认一下现场\r\
+    \n\r\n- 刚离开电脑，任务就停下来等确认\r\n\r\n\r\n最开始我用 SSH、远程桌面或者 Tailscale 解决这些事，但体验都不太对。\r\n\r\n\r\n远程桌面太重，手机上操作整个桌面很别扭；SSH\
+    \ 能看到终端，却看不到 Codex 会话的完整上下文、工具调用和审批界面；而且如果只想在手机上确认一个命令，专门连回电脑的成本太高。\r\n\r\n\r\n于是我开始做 Codex Remote。\r\
+    \n\r\n\r\n它不是一个 AI 聊天客户端，也不是云端的 Agent 编排平台，而是一个自托管的 Codex 远程控制层：让工作机上的 Codex 会话可以被手机或浏览器安全地查看和继续。\r\
+    \n\r\n\r\n架构上分成 Relay 和 Connector：\r\n\r\n\r\n- Relay 负责认证、权限控制、消息路由和事件持久化\r\n\r\n- Connector 运行在工作机上，主动出站连接\
+    \ Relay\r\n\r\n- Connector 通过 stdio JSON-RPC 管理官方的 codex app-server\r\n\r\n- 工作机不需要开放公网入站端口\r\n\r\n\
+    \r\n这个设计解决了我最在意的几个问题。\r\n\r\n\r\n第一，离开电脑以后，Codex 不会再变成一个黑盒。手机上可以看到实时输出、工具调用和最终回复，也可以继续对话、中断任务或处理审批。\r\
+    \n\r\n\r\n第二，不需要为了远程控制去开放电脑端口。Connector 主动连接 Relay，工作机不监听公网入口，适合自托管和受限网络环境。\r\n\r\n\r\n第三，不只是“远程看终端”。它把\
+    \ Codex 的会话、设备、权限、审批和终端放在同一套界面里，并且支持多用户、设备共享和会话共享。\r\n\r\n\r\n第四，任务可以在不同设备之间交接。把一个已有会话整理成交接包，在另一台\
+    \ Connector 上继续，不需要重新解释一遍上下文。\r\n\r\n\r\n目前 Codex Remote 支持：\r\n\r\n\r\n- 手机和浏览器查看"

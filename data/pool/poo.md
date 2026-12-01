@@ -21,17 +21,17 @@ canonical_url: https://poo.morajabi.com
 summary: 'Find and safely free the disk space your dev work eats: builds, caches, simulators and agent
   worktrees. macOS menu bar app, CLI and MCP server.'
 first_seen: '2026-11-18T03:43:16Z'
-last_seen: '2026-11-28T03:55:23Z'
+last_seen: '2026-12-01T10:55:12Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://poo.morajabi.com
-  seen_at: '2026-11-28T03:55:23Z'
+  seen_at: '2026-12-01T10:55:12Z'
   metrics:
-    stars: 121
-    forks: 3
+    stars: 125
+    forks: 4
     open_issues: 0
   kind: product
 ---

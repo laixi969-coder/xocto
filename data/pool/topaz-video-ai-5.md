@@ -21,16 +21,16 @@ canonical_url: https://rituwijaya.github.io/topaz-video-ai-5
 summary: Topaz Video AI 5 for Windows 10/11. Upscales old or low-resolution footage to crisp 4K and 8K,
   removes noise and stabilizes shaky clips, and interpolates frames for smoother motion in a single pass.
 first_seen: '2026-11-30T03:27:21Z'
-last_seen: '2026-11-30T03:27:21Z'
+last_seen: '2026-12-01T10:55:12Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://rituwijaya.github.io/topaz-video-ai-5/
-  seen_at: '2026-11-30T03:27:21Z'
+  seen_at: '2026-12-01T10:55:12Z'
   metrics:
-    stars: 100
+    stars: 213
     forks: 0
     open_issues: 0
   kind: product

@@ -20,17 +20,17 @@ url: https://github.com/weiwenhao/dudu
 canonical_url: https://github.com/weiwenhao/dudu
 summary: 基于 DSH 的多智能体高效协作助手
 first_seen: '2026-11-27T04:16:07Z'
-last_seen: '2026-11-30T03:27:21Z'
+last_seen: '2026-12-01T10:55:12Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/weiwenhao/dudu
-  seen_at: '2026-11-30T03:27:21Z'
+  seen_at: '2026-12-01T10:55:12Z'
   metrics:
-    stars: 60
-    forks: 1
+    stars: 75
+    forks: 4
     open_issues: 0
   kind: product
 ---

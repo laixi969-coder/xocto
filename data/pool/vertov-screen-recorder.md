@@ -20,17 +20,17 @@ url: https://vertov.app
 canonical_url: https://vertov.app
 summary: Open-source screen recorder and video messaging for Show-First Work.
 first_seen: '2026-11-30T03:27:21Z'
-last_seen: '2026-11-30T03:27:21Z'
+last_seen: '2026-12-01T10:55:12Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://vertov.app
-  seen_at: '2026-11-30T03:27:21Z'
+  seen_at: '2026-12-01T10:55:12Z'
   metrics:
-    stars: 234
-    forks: 3
+    stars: 327
+    forks: 4
     open_issues: 0
   kind: product
 ---

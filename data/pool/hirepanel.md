@@ -22,16 +22,16 @@ summary: Multi-agent resume screener where every score needs a verified quote fr
   local open-source models (Ollama). Prompt-injection shield, blind redaction, human approval, n8n + Discord
   + email automation, MCP server, FastAPI, Docker.
 first_seen: '2026-11-27T04:16:07Z'
-last_seen: '2026-11-30T03:27:21Z'
+last_seen: '2026-12-01T10:55:12Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://hirepanel.onrender.com/
-  seen_at: '2026-11-30T03:27:21Z'
+  seen_at: '2026-12-01T10:55:12Z'
   metrics:
-    stars: 87
+    stars: 95
     forks: 0
     open_issues: 0
   kind: product

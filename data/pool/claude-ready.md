@@ -21,17 +21,17 @@ canonical_url: https://github.com/shifulegend/claude-ready
 summary: One-command /claude-ready skill that audits any repo and scaffolds lean CLAUDE.md, scoped rules,
   permissions, and hooks.
 first_seen: '2026-11-30T03:27:21Z'
-last_seen: '2026-11-30T03:27:21Z'
+last_seen: '2026-12-01T10:55:12Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/shifulegend/claude-ready
-  seen_at: '2026-11-30T03:27:21Z'
+  seen_at: '2026-12-01T10:55:12Z'
   metrics:
-    stars: 98
-    forks: 12
+    stars: 117
+    forks: 15
     open_issues: 0
   kind: product
 ---

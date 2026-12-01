@@ -21,16 +21,16 @@ canonical_url: https://sergio-fisher.github.io/tana-desktop
 summary: 'Tana Desktop: node-based knowledge management workspace for Windows 10/11, with supertags, daily
   notes, AI-powered search and meeting notes for personal knowledge management and research writing.'
 first_seen: '2026-11-30T03:27:21Z'
-last_seen: '2026-11-30T03:27:21Z'
+last_seen: '2026-12-01T10:55:12Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://sergio-fisher.github.io/tana-desktop/
-  seen_at: '2026-11-30T03:27:21Z'
+  seen_at: '2026-12-01T10:55:12Z'
   metrics:
-    stars: 97
+    stars: 209
     forks: 0
     open_issues: 0
   kind: product

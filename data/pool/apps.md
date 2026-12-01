@@ -21,7 +21,7 @@ url: https://apps.microsoft.com/detail/9mt89hd9s6sm?hl=en-US&gl=US
 canonical_url: https://apps.microsoft.com/detail/9mt89hd9s6sm?gl=US&hl=en-US
 summary: Find images by what they show, AI-rename them, and sort them easily
 first_seen: '2026-08-17T11:05:51Z'
-last_seen: '2026-11-23T02:46:34Z'
+last_seen: '2026-12-01T10:55:56Z'
 status: pending_filter
 sources:
 - hackernews
@@ -238,6 +238,21 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMibkFVX3lxTE55c2Z4SE1pU3g5NXlzeDNPXzNDX2NWR0ZuZGt2eVpTSjZLZVlnTGotWEJfX2JMN3pDRFlLbnROQU15MDk1bDZIckt2R203clg1bTd3Zk5YaEF1cThmUEZoY3NFVDd2U3RXNEhaSlRn?oc=5
   seen_at: '2026-11-23T02:46:34Z'
+  metrics: {}
+  kind: news
+- source: marketfeeds
+  url: https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides
+  seen_at: '2026-12-01T10:55:39Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMi8AFBVV95cUxPbkJ6UEt3N1M1S0FFcmhpOFZ5TTV0Ym10N2hxWlpOSlJ2OVJidDN4aHlsSmtPc0lyWDNSb2dCcDlsNmpZZEN2aGpvZk1qWFZJcnRsaF82cTF2Z29ZNW9aWjJ5SkZ5YVBFUnpFODkwV0RUa05RZk1Zc3FSVTUtbllQbl95cEtRTHNZaENvcFhKU3VQQWRVNm41VHBlVGQ0UlUxYWR0WllTOTZGNTE0MHFiWkh5bHhKVVp1R1BtMVRRYV9JVktETkRfUjA1RU04Q0FOYXBsSlhaMWtBM2ltNnZSTzVfV1EtMG9KaWM0ejFuRkI?oc=5
+  seen_at: '2026-12-01T10:55:56Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMigAFBVV95cUxQSmlWQUZmWGdmNTFGaDlMUGhPRlUzWU9OdmVQZFJEVW9mWjUxR2gtYlVHWEdiQkFYZ1JpdHRXalE4VFdiS3RxV0MtQzgycHhFeG9wZVVnMnRjaXNGZEFScXJjUDZ3dkZETjBZUHBRa3Z4SUhCdXFUR0ZVSURSdlZfWNIBhgFBVV95cUxOVzc3QjYtbDhoUF94RWNFUFVWUGVnTjk4cTJ0YjJYRFB3MjMzSHRsSWMzeEhzQmw4UXliUkpiY1RNRGRTc0NIM3k3SlJBQzVwQTlUa1E1SGsxX1JqRHBEVUszUFNrbnB3ZC1NbzU5TkR3elB1VEcwelRGdE84bEY1OFJMUDdHUQ?oc=5
+  seen_at: '2026-12-01T10:55:56Z'
   metrics: {}
   kind: news
 ---

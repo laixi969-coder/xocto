@@ -21,17 +21,17 @@ canonical_url: https://github.com/violetkomodolimit/ai--manus2.0
 summary: AI Manus is a general-purpose AI Agent system that supports running various tools and operations
   in a sandbox environment.
 first_seen: '2026-11-15T01:56:04Z'
-last_seen: '2026-11-30T03:27:21Z'
+last_seen: '2026-12-01T10:55:12Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/violetkomodolimit/ai--manus2.0
-  seen_at: '2026-11-30T03:27:21Z'
+  seen_at: '2026-12-01T10:55:12Z'
   metrics:
     stars: 213
-    forks: 114
+    forks: 113
     open_issues: 0
   kind: product
 ---

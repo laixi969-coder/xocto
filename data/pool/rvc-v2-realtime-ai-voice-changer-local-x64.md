@@ -21,17 +21,17 @@ canonical_url: https://github.com/pytestchunk/rvc-v2-realtime-ai-voice-changer-l
 summary: RVC v2 Realtime AI Voice Changer CUDA — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8
   / GGUF inference runner and portable WebUI workspace (v2.3.6).
 first_seen: '2026-11-30T03:27:21Z'
-last_seen: '2026-11-30T03:27:21Z'
+last_seen: '2026-12-01T10:55:12Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/pytestchunk/rvc-v2-realtime-ai-voice-changer-local-x64
-  seen_at: '2026-11-30T03:27:21Z'
+  seen_at: '2026-12-01T10:55:12Z'
   metrics:
-    stars: 239
-    forks: 0
+    stars: 170
+    forks: 11
     open_issues: 0
   kind: product
 ---

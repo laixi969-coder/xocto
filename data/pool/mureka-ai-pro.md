@@ -21,16 +21,16 @@ canonical_url: https://timothyplus95.github.io/mureka-ai-pro
 summary: Mureka AI Pro for Windows 10/11. Generates original songs and instrumental tracks from text prompts,
   letting you write lyrics, pick styles and export finished audio for videos or release.
 first_seen: '2026-11-30T03:27:21Z'
-last_seen: '2026-11-30T03:27:21Z'
+last_seen: '2026-12-01T10:55:12Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://timothyplus95.github.io/mureka-ai-pro/
-  seen_at: '2026-11-30T03:27:21Z'
+  seen_at: '2026-12-01T10:55:12Z'
   metrics:
-    stars: 98
+    stars: 210
     forks: 0
     open_issues: 0
   kind: product

@@ -21,17 +21,17 @@ canonical_url: https://github.com/yb-zhai/agent-memory
 summary: 'Zero-dependency, local-first Agent memory system: 4-arm recall + nebula visualization panel
   + MCP'
 first_seen: '2026-11-25T04:54:21Z'
-last_seen: '2026-11-30T03:27:21Z'
+last_seen: '2026-12-01T10:55:12Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/yb-zhai/agent-memory
-  seen_at: '2026-11-30T03:27:21Z'
+  seen_at: '2026-12-01T10:55:12Z'
   metrics:
-    stars: 66
-    forks: 12
+    stars: 70
+    forks: 13
     open_issues: 1
   kind: product
 ---

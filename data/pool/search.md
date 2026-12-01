@@ -20,7 +20,7 @@ url: https://search.my-yacy-node.org/
 canonical_url: https://search.my-yacy-node.org
 summary: Peer-to-peer web search over the YaCy network
 first_seen: '2026-10-09T01:02:09Z'
-last_seen: '2026-11-28T03:55:57Z'
+last_seen: '2026-12-01T10:55:56Z'
 status: pending_filter
 sources:
 - hackernews
@@ -313,6 +313,16 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMirgFBVV95cUxOam1UTXJWaXVMcGg5eXJDa19PZUxqRmpXUUpmZXFvVjJYLU81dVhVanFDcEVoVi1VVDZzdzVfNy10RVc4d0Z5TTlBUy1LZGpPWTZydnNBWEktWkhGdllMaEhSbk1FbFRndTFNYTlfeVdtem1RU1hKeldnWC1hU3lMcTZlOXQ4WU5ZYjRLT2VHUkpjNFQ0dzJGMDNtVDVtVEVQOTlPclZwQ2RqMVVjMkE?oc=5
   seen_at: '2026-11-28T03:55:57Z'
+  metrics: {}
+  kind: news
+- source: officialfeeds
+  url: https://blog.google/products-and-platforms/products/search/search-services-history-controls/
+  seen_at: '2026-12-01T10:55:38Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMiekFVX3lxTE9FTWxlY1J5am1PenI2Z0N6enN6X0QwUkpLUWFBdDdDVi14WlhnRGdqb21qdWlWWW82RnJYdW93bVBwOU9lNzl5UTl5cG94MExuRHBrd2pnZzZHVDhJU3MyMWNYTFZRZzZhendTWkdFUFJVNTJIaEE1ZGVn?oc=5
+  seen_at: '2026-12-01T10:55:56Z'
   metrics: {}
   kind: news
 ---

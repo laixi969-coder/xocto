@@ -1,0 +1,49 @@
+---
+slug: device
+name: Device
+builder: devicedaw
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://devicedaw.github.io/
+canonical_url: https://devicedaw.github.io
+summary: a free open-source DAW for Mac, Windows and Linux
+first_seen: '2026-12-01T10:55:09Z'
+last_seen: '2026-12-01T10:55:38Z'
+status: pending_filter
+sources:
+- hackernews
+- officialfeeds
+sightings:
+- source: hackernews
+  url: https://devicedaw.github.io/
+  seen_at: '2026-12-01T10:55:09Z'
+  metrics:
+    points: 168
+    comments: 77
+  kind: product
+- source: officialfeeds
+  url: https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/
+  seen_at: '2026-12-01T10:55:38Z'
+  metrics: {}
+  kind: news
+---
+
+# Device
+
+a free open-source DAW for Mac, Windows and Linux
+
+## 笔记
+
+

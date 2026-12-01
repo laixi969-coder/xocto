@@ -22,8 +22,8 @@ canonical_url: https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQmlwbFl6Yk96
 summary: Weekly funding round-up! All of the European startup funding rounds we tracked this week (Aug.
   31 – Sept. 04) EU-Startups
 first_seen: '2026-09-04T15:22:22Z'
-last_seen: '2026-10-03T01:13:03Z'
-status: rejected
+last_seen: '2026-12-01T10:55:56Z'
+status: pending_filter
 sources:
 - newssearch
 sightings:
@@ -35,6 +35,11 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVy1ZOU41QVEtSTJwT0M4TmlrOG1ZbFJ3dmZiTWpZazZNV2VteVRYMWNuVnNKcWlwcHZ6a0tuVm9JcFFidzdFbTdUSFVORFdWT1Bxem5YMjlVeWcwVDlDZGtmYXFHOThpWFZVOWdZMTliaGdISzdDb2VfRTFhTmg4cTUwT3U1V2xNTHFlOXJMamFCc2ZUZTJQazhSS3hHS1FLYlNkbkk3ekxWU1daUHp6OWl1MFVHbkFObW1JZkZFanlZc2dVOFRDM2E0blVIbnI3czlLQlNB?oc=5
   seen_at: '2026-10-03T01:13:03Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYnJiLV84aTVkTUZ3YXk1TVFPRzIxTVNrUTFCUVltazlNWmZ5N295UGtpOU8tS3kwVkx4OWdCclB4QUNheFRMNzRMWDdkbE1PbDJ0NVRrNUF5YkV0OFJFR0FpTkZrWEthQzIzaTdJYXZnRTFGOXNseDF2SGJkT3lLdkstbll4aHVwQV9oNWpSVlN1M3J0TzRuUjhIRkJJd0NJVHVsV29iZFl0dTZubmsxamdvZXkyY3JaRlpsNGRfUkZjQ0ZIc2xGVzlNMGdOUVhuMklMYQ?oc=5
+  seen_at: '2026-12-01T10:55:56Z'
   metrics: {}
   kind: news
 ---

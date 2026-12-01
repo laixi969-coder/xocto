@@ -20,17 +20,17 @@ url: https://github.com/oxydizer/rediwm
 canonical_url: https://github.com/oxydizer/rediwm
 summary: A 300k-line Zig desktop environment with its own compositor,GUI toolkit
 first_seen: '2026-11-30T03:27:17Z'
-last_seen: '2026-11-30T03:27:17Z'
+last_seen: '2026-12-01T10:55:09Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://github.com/oxydizer/rediwm
-  seen_at: '2026-11-30T03:27:17Z'
+  seen_at: '2026-12-01T10:55:09Z'
   metrics:
-    points: 60
-    comments: 26
+    points: 65
+    comments: 29
   kind: product
 ---
 

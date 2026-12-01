@@ -21,18 +21,18 @@ canonical_url: https://kurocat.org
 summary: KuroCat — Free open-source 3D/2D desktop typing cat & AI coding companion (Bongo Cat alternative
   · Tauri v2 + Rust + MCP · Claude/Codex/DeepSeek/OBS · Win/Mac/Linux/Android)｜开源3D桌面打字小黑猫与AI伴侣
 first_seen: '2026-11-27T04:16:07Z'
-last_seen: '2026-11-30T03:27:21Z'
+last_seen: '2026-12-01T10:55:12Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://kurocat.org
-  seen_at: '2026-11-30T03:27:21Z'
+  seen_at: '2026-12-01T10:55:12Z'
   metrics:
-    stars: 2139
-    forks: 299
-    open_issues: 65
+    stars: 2402
+    forks: 329
+    open_issues: 84
   kind: product
 ---
 

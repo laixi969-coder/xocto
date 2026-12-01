@@ -21,18 +21,18 @@ canonical_url: https://trysketchcraft.com
 summary: 'Draw an outline. Pull it up. Open-source push/pull 3D modeler in Rust: desktop app, CLI and
   MCP server.'
 first_seen: '2026-11-22T02:14:43Z'
-last_seen: '2026-11-30T03:27:21Z'
+last_seen: '2026-12-01T10:55:12Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://trysketchcraft.com
-  seen_at: '2026-11-30T03:27:21Z'
+  seen_at: '2026-12-01T10:55:12Z'
   metrics:
-    stars: 221
-    forks: 25
-    open_issues: 44
+    stars: 228
+    forks: 26
+    open_issues: 40
   kind: product
 ---
 

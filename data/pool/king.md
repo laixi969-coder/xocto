@@ -20,10 +20,11 @@ url: https://kingminusman.com/
 canonical_url: https://kingminusman.com
 summary: Man + Woman = ?
 first_seen: '2026-11-28T03:55:19Z'
-last_seen: '2026-11-29T03:03:30Z'
+last_seen: '2026-12-01T10:55:38Z'
 status: pending_filter
 sources:
 - hackernews
+- officialfeeds
 sightings:
 - source: hackernews
   url: https://kingminusman.com/
@@ -32,6 +33,11 @@ sightings:
     points: 44
     comments: 18
   kind: product
+- source: officialfeeds
+  url: https://about.fb.com/news/2026/11/king-shah-rukh-khan-at-house-of-instagram-storytelling-lessons-creative-risk-taking-and-a-new-song-release/
+  seen_at: '2026-12-01T10:55:38Z'
+  metrics: {}
+  kind: news
 ---
 
 # King

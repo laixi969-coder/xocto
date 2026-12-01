@@ -23,16 +23,16 @@ summary: 'AI Video Watermark Remover & Hardcoded Subtitle Remover: remove waterm
   Seedance & YouTube. Open-source self-hosted studio: 31-language video translation & dubbing. | 开源视频去水印工具：AI
   无痕去水印、批量去水印、视频水印去除、抖音去水印，支持视频去字幕、去硬字幕与视频擦除，面向短剧出海'
 first_seen: '2026-11-28T03:55:23Z'
-last_seen: '2026-11-30T03:27:21Z'
+last_seen: '2026-12-01T10:55:12Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://erasevid.com
-  seen_at: '2026-11-30T03:27:21Z'
+  seen_at: '2026-12-01T10:55:12Z'
   metrics:
-    stars: 414
+    stars: 550
     forks: 73
     open_issues: 0
   kind: product

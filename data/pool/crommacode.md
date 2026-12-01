@@ -21,18 +21,18 @@ canonical_url: https://cromma.ai/code
 summary: CrommaCode — the gamified IDE for coding agents. Watch Claude Code, Codex, Gemini CLI, Cursor
   CLI or OpenCode work as a game, and send a swarm of worker agents. Free for macOS, Windows and Linux.
 first_seen: '2026-11-15T01:56:04Z'
-last_seen: '2026-11-30T03:27:21Z'
+last_seen: '2026-12-01T10:55:12Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://cromma.ai/code
-  seen_at: '2026-11-30T03:27:21Z'
+  seen_at: '2026-12-01T10:55:12Z'
   metrics:
-    stars: 145
+    stars: 147
     forks: 17
-    open_issues: 0
+    open_issues: 1
   kind: product
 ---
 

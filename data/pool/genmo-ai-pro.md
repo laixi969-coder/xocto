@@ -21,16 +21,16 @@ canonical_url: https://vaibhaverdogan.github.io/genmo-ai-pro
 summary: Genmo AI Pro for Windows 10/11. Generates short video clips and animations from text prompts
   or still images, letting creators prototype scenes, storyboards and social media content quickly.
 first_seen: '2026-11-30T03:27:21Z'
-last_seen: '2026-11-30T03:27:21Z'
+last_seen: '2026-12-01T10:55:12Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://vaibhaverdogan.github.io/genmo-ai-pro/
-  seen_at: '2026-11-30T03:27:21Z'
+  seen_at: '2026-12-01T10:55:12Z'
   metrics:
-    stars: 98
+    stars: 209
     forks: 0
     open_issues: 0
   kind: product

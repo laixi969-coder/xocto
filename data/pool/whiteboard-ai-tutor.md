@@ -21,18 +21,18 @@ canonical_url: https://molly554.github.io/whiteboard-ai-tutor
 summary: 'Open-source AI tutor that teaches on a whiteboard. Benchmark of 6 LLMs (Claude, Gemini, DeepSeek):
   288 lessons drawn stroke by stroke, blind-reviewed. 白板 AI 导师 / AI 老师讲课评测'
 first_seen: '2026-11-13T02:38:42Z'
-last_seen: '2026-11-29T03:03:34Z'
+last_seen: '2026-12-01T10:55:12Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://molly554.github.io/whiteboard-ai-tutor/
-  seen_at: '2026-11-29T03:03:34Z'
+  seen_at: '2026-12-01T10:55:12Z'
   metrics:
-    stars: 581
-    forks: 25
-    open_issues: 11
+    stars: 587
+    forks: 26
+    open_issues: 12
   kind: product
 ---
 

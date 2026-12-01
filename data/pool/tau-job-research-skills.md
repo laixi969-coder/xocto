@@ -21,17 +21,17 @@ canonical_url: https://get-tau.com
 summary: 'LinkedIn job search skills for AI chat: CV briefs, search plans and evidence-based shortlists.
   Codex guides, optional Apify MCP, and Claude Code setup notes.'
 first_seen: '2026-11-21T03:13:53Z'
-last_seen: '2026-11-30T03:27:21Z'
+last_seen: '2026-12-01T10:55:12Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://get-tau.com
-  seen_at: '2026-11-30T03:27:21Z'
+  seen_at: '2026-12-01T10:55:12Z'
   metrics:
-    stars: 91
-    forks: 3
+    stars: 112
+    forks: 5
     open_issues: 0
   kind: product
 ---

@@ -20,18 +20,18 @@ url: https://github.com/haydardsx/iquji-community-ops
 canonical_url: https://github.com/haydardsx/iquji-community-ops
 summary: iQuji Ops — source-available desktop deployment and server monitoring for Docker Swarm and Jenkins.
 first_seen: '2026-11-29T03:03:34Z'
-last_seen: '2026-11-30T03:27:21Z'
+last_seen: '2026-12-01T10:55:12Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/haydardsx/iquji-community-ops
-  seen_at: '2026-11-30T03:27:21Z'
+  seen_at: '2026-12-01T10:55:12Z'
   metrics:
-    stars: 92
+    stars: 97
     forks: 0
-    open_issues: 0
+    open_issues: 2
   kind: product
 ---
 

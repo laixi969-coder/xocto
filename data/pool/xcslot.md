@@ -20,18 +20,18 @@ url: https://github.com/ertembiyik/xcslot
 canonical_url: https://github.com/ertembiyik/xcslot
 summary: Warm Xcode build slots for parallel coding agents
 first_seen: '2026-11-28T03:55:23Z'
-last_seen: '2026-11-30T03:27:21Z'
+last_seen: '2026-12-01T10:55:12Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/ertembiyik/xcslot
-  seen_at: '2026-11-30T03:27:21Z'
+  seen_at: '2026-12-01T10:55:12Z'
   metrics:
-    stars: 136
-    forks: 7
-    open_issues: 3
+    stars: 142
+    forks: 8
+    open_issues: 0
   kind: product
 ---
 

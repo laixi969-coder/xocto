@@ -21,16 +21,16 @@ canonical_url: https://tolgareed.github.io/podcastle-ai-pro
 summary: Podcastle AI Pro for Windows 10/11. Records and edits podcasts and video with AI noise removal,
   voice cloning and one-click transcription, turning raw recordings into polished episodes ready for publishing.
 first_seen: '2026-11-30T03:27:21Z'
-last_seen: '2026-11-30T03:27:21Z'
+last_seen: '2026-12-01T10:55:12Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://tolgareed.github.io/podcastle-ai-pro/
-  seen_at: '2026-11-30T03:27:21Z'
+  seen_at: '2026-12-01T10:55:12Z'
   metrics:
-    stars: 92
+    stars: 197
     forks: 0
     open_issues: 0
   kind: product

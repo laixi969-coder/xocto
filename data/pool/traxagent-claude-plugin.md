@@ -21,17 +21,17 @@ canonical_url: https://traxagent.io
 summary: Ask Claude, ChatGPT, Claude Code, Cursor or VS Code who spent your AI budget and what to fix.
   TraxAgent's read-only MCP server and Claude Code plugin.
 first_seen: '2026-11-21T03:13:53Z'
-last_seen: '2026-11-29T03:03:34Z'
+last_seen: '2026-12-01T10:55:12Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://www.traxagent.io
-  seen_at: '2026-11-29T03:03:34Z'
+  seen_at: '2026-12-01T10:55:12Z'
   metrics:
-    stars: 171
-    forks: 0
+    stars: 208
+    forks: 1
     open_issues: 0
   kind: product
 ---

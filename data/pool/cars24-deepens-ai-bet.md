@@ -1,0 +1,41 @@
+---
+slug: cars24-deepens-ai-bet
+name: Cars24 deepens AI bet
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGp1UkpoQWttclF0emt1alVSUkxHZzhKOFFnU3BaUnNzOU5ITktGLU9RUDhDb1RJWDhBRXRLWndTVWpRZThHODdBRUI2cTZYM2VnU3dUSXNHcEs3TVVSQkNTdEFGY09HYk9ZejNjX2ZtcGR4VExwaFI5Y2JfWUVSLUFDT3pCWWZRcWJmZjRyNU81V2VEaHRqdWRsbjBWaEdTeWFnZXhQb9IBrAFBVV95cUxPci1yVWZ5bVVnV2tJUDk3QUZ4NDl5Wm5QSlNWd0l6clFMSFVydkhhWG15ejdKc3prNXBaSlBKcmpIWUtLQ2EyVVNJckZxdWJLSW9JcEdRcTVqVWxNME45cTVMc2lIbzNIQzFwZzdkUDRYRVl4S0dXOU9yWjNXVHBVYzJZU1JUeGF1WDh4VGlUMU80Ny1SR29Jd1pzOFoybjYxSGlfeVJsclllNjRf?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGp1UkpoQWttclF0emt1alVSUkxHZzhKOFFnU3BaUnNzOU5ITktGLU9RUDhDb1RJWDhBRXRLWndTVWpRZThHODdBRUI2cTZYM2VnU3dUSXNHcEs3TVVSQkNTdEFGY09HYk9ZejNjX2ZtcGR4VExwaFI5Y2JfWUVSLUFDT3pCWWZRcWJmZjRyNU81V2VEaHRqdWRsbjBWaEdTeWFnZXhQb9IBrAFBVV95cUxPci1yVWZ5bVVnV2tJUDk3QUZ4NDl5Wm5QSlNWd0l6clFMSFVydkhhWG15ejdKc3prNXBaSlBKcmpIWUtLQ2EyVVNJckZxdWJLSW9JcEdRcTVqVWxNME45cTVMc2lIbzNIQzFwZzdkUDRYRVl4S0dXOU9yWjNXVHBVYzJZU1JUeGF1WDh4VGlUMU80Ny1SR29Jd1pzOFoybjYxSGlfeVJsclllNjRf?oc=5
+summary: Cars24 deepens AI bet ET BrandEquity
+first_seen: '2026-12-01T10:55:56Z'
+last_seen: '2026-12-01T10:55:56Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGp1UkpoQWttclF0emt1alVSUkxHZzhKOFFnU3BaUnNzOU5ITktGLU9RUDhDb1RJWDhBRXRLWndTVWpRZThHODdBRUI2cTZYM2VnU3dUSXNHcEs3TVVSQkNTdEFGY09HYk9ZejNjX2ZtcGR4VExwaFI5Y2JfWUVSLUFDT3pCWWZRcWJmZjRyNU81V2VEaHRqdWRsbjBWaEdTeWFnZXhQb9IBrAFBVV95cUxPci1yVWZ5bVVnV2tJUDk3QUZ4NDl5Wm5QSlNWd0l6clFMSFVydkhhWG15ejdKc3prNXBaSlBKcmpIWUtLQ2EyVVNJckZxdWJLSW9JcEdRcTVqVWxNME45cTVMc2lIbzNIQzFwZzdkUDRYRVl4S0dXOU9yWjNXVHBVYzJZU1JUeGF1WDh4VGlUMU80Ny1SR29Jd1pzOFoybjYxSGlfeVJsclllNjRf?oc=5
+  seen_at: '2026-12-01T10:55:56Z'
+  metrics: {}
+  kind: news
+---
+
+# Cars24 deepens AI bet
+
+Cars24 deepens AI bet ET BrandEquity
+
+## 笔记
+
+

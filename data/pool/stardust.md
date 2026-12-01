@@ -20,17 +20,17 @@ url: https://www.xiaoxin666.cn/stardust
 canonical_url: https://xiaoxin666.cn/stardust
 summary: 星尘 Agent — 中文 AI Agent 桌面工作台 / Stardust Agent — a desktop workbench for AI coding agents
 first_seen: '2026-11-28T03:55:23Z'
-last_seen: '2026-11-30T03:27:21Z'
+last_seen: '2026-12-01T10:55:12Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://www.xiaoxin666.cn/stardust
-  seen_at: '2026-11-30T03:27:21Z'
+  seen_at: '2026-12-01T10:55:12Z'
   metrics:
-    stars: 59
-    forks: 11
+    stars: 72
+    forks: 13
     open_issues: 8
   kind: product
 ---
