@@ -21,18 +21,18 @@ canonical_url: https://bitq-m.github.io/awesome-antigravity-plugins
 summary: 🌟 Curated list of awesome Google Antigravity plugins, UI Sidecars, Desktop HUDs, CLI statuslines,
   MCP bundles, Skills & Marketplace extensions (English / 中文)
 first_seen: '2026-12-01T10:55:12Z'
-last_seen: '2026-12-01T10:55:12Z'
+last_seen: '2026-12-02T17:28:29Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://bitq-m.github.io/awesome-antigravity-plugins/
-  seen_at: '2026-12-01T10:55:12Z'
+  seen_at: '2026-12-02T17:28:29Z'
   metrics:
-    stars: 102
-    forks: 29
-    open_issues: 0
+    stars: 114
+    forks: 32
+    open_issues: 1
   kind: product
 ---
 

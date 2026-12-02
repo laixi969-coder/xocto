@@ -27,7 +27,7 @@ url: https://muse.ai/
 canonical_url: https://muse.ai
 summary: Your personal AI agent that gets things done
 first_seen: '2026-09-10T05:13:24Z'
-last_seen: '2026-11-27T04:16:54Z'
+last_seen: '2026-12-02T17:29:11Z'
 status: pending_filter
 sources:
 - producthunt
@@ -648,6 +648,31 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTzBaa3FQeVZ6VzU1bzJuajhwTlVURWN1alFEZGlZUlljSEhTR1AxRUt0ejZQbDZ1c0d6bUx5LXUwdllDemRSd1pyWm1SbUZiMUd1MmoxbzZBLUpWTE9td0N4SjRoYXQ4V3RnMFhIMG9iYTEtNGVLSHBYYlM5R1RDVVpTVmJ1Q0FaZlV6SHRLWWVlTkJJa3hnRDVXUUZIZ2pkLVZuMmtaMVJJdw?oc=5
   seen_at: '2026-11-27T04:16:54Z'
+  metrics: {}
+  kind: news
+- source: marketfeeds
+  url: https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/
+  seen_at: '2026-12-02T17:29:03Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMiywFBVV95cUxNejhGUkNnTWZfWlFfLVM3SXExVFpXSkZhdTJHelBVd1RPX0tpdjd5eW5vNjRPbHJGRkpPUXpFT25aSTZfSm5KTTNnNUdpX1huQzBONGdtYVdyYW93QTB3Rkl6MXZzd0Y0eU1aRTZwbmZSNXVNLU9OTEpGVE9NSzJpNDRHTnFaWDJwWW5NRFZOWVRHaERIbFpFeURQOEl5T3I1Q0pqSUNyYzVuTmhzcUVoMlBzaGhkUU9HclFKQkU3QzdFbzNhc19oeVVORdIBywFBVV95cUxNejhGUkNnTWZfWlFfLVM3SXExVFpXSkZhdTJHelBVd1RPX0tpdjd5eW5vNjRPbHJGRkpPUXpFT25aSTZfSm5KTTNnNUdpX1huQzBONGdtYVdyYW93QTB3Rkl6MXZzd0Y0eU1aRTZwbmZSNXVNLU9OTEpGVE9NSzJpNDRHTnFaWDJwWW5NRFZOWVRHaERIbFpFeURQOEl5T3I1Q0pqSUNyYzVuTmhzcUVoMlBzaGhkUU9HclFKQkU3QzdFbzNhc19oeVVORQ?oc=5
+  seen_at: '2026-12-02T17:29:11Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1jcDV5QTdzZDZGMTJOQWV5MEY4TTR4OG42VmppRjk4Z0lfVlFXd1FYaGhraGNhRllXcVVraXk4ZWhfaXBTUS1wUUw2azRNcVA5U3ZlSXAzNER1c1BDbGVWdjkxOGhrSWc?oc=5
+  seen_at: '2026-12-02T17:29:11Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMiogFBVV95cUxQU042cE9jMVFhVzYwYXR3R1d6UUZ6Y2UzMU1Id01SN2tKSEMyUnlVbENYelA5VUNRMEVlY2ZGUFB4TFFfa3g2czRCN2g1YXc4N2p2SkphaVZqOEhpdHpMdlkyejFfY3BfcVFXUXVtNTZLbzV4bWNpQXZqWW1wMWZQWDNlN0QwanQ3bTFLS3VVTnBkd1NfTjU3SEhITk9WQ0FnMmc?oc=5
+  seen_at: '2026-12-02T17:29:11Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMiuAFBVV95cUxObndUWjhyWXdfdmFGOHVYLWFyVm1zaHRGX3UwZm40Z3N4THF4WUU0bGlJTDVRWmt5bE1CcW00SzJ2bWltVnV6Xzd5TkNaLU10dVRXTkNrZHJsMGkwY09vWGxScm5BYUZ6aHhtc3BvX250RjVZa3NLbmNiV3RkZ3ZsS010Q3lDRnNsLUlZU3JVUkszYi11NlNVTHJPbVI1UC1IcThUemJLeUM0dHZYcWJLbGJCdlpXVUVF?oc=5
+  seen_at: '2026-12-02T17:29:11Z'
   metrics: {}
   kind: news
 ---

@@ -32,7 +32,7 @@ summary: 'Enterprise networks are under severe strain. As companies rush to depl
   approach to routing workloads. Training AI requires server-to-server data center architectures, while
   inference calls for low-latency connectivity close to users. Enterprises may need to'
 first_seen: '2026-11-25T04:54:52Z'
-last_seen: '2026-11-25T04:54:52Z'
+last_seen: '2026-12-02T17:29:03Z'
 status: pending_filter
 sources:
 - marketfeeds
@@ -40,6 +40,11 @@ sightings:
 - source: marketfeeds
   url: https://www.technologyreview.com/2026/11/24/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/
   seen_at: '2026-11-25T04:54:52Z'
+  metrics: {}
+  kind: news
+- source: marketfeeds
+  url: https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/
+  seen_at: '2026-12-02T17:29:03Z'
   metrics: {}
   kind: news
 ---

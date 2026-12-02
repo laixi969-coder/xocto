@@ -22,16 +22,16 @@ summary: 'OfinTech Desk reads your ledger, spreadsheets, documents and inbox, do
   fills in your own Excel and Word files with sources for every figure, and asks a person before it sends
   or changes anything. Bring any model: a cloud provider with your own key, or a local model.'
 first_seen: '2026-11-22T02:14:43Z'
-last_seen: '2026-12-01T10:55:12Z'
+last_seen: '2026-12-02T17:28:29Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://ofintech.ai/
-  seen_at: '2026-12-01T10:55:12Z'
+  seen_at: '2026-12-02T17:28:29Z'
   metrics:
-    stars: 80
+    stars: 82
     forks: 11
     open_issues: 13
   kind: product

@@ -1,7 +1,7 @@
 ---
 slug: code-driven-ai-illustrations-are-more-useful-than-images-fro
 name: Code-driven AI illustrations are more useful than images from dedicated image models
-builder: ''
+builder: gmays
 category: ''
 summary_zh: ''
 inspiration: ''
@@ -31,15 +31,23 @@ summary: 'An interesting trend in frontier LLMs released in the second half of 2
   mistakes without assistance. Make the kakapo a bit more realistic, especially the face (image search
   for references) Then: [IMAGE] The text here doesn''t fit the'
 first_seen: '2026-11-29T03:04:00Z'
-last_seen: '2026-11-29T03:04:00Z'
+last_seen: '2026-12-02T17:28:25Z'
 status: pending_filter
 sources:
 - marketfeeds
+- hackernews
 sightings:
 - source: marketfeeds
   url: https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/
   seen_at: '2026-11-29T03:04:00Z'
   metrics: {}
+  kind: news
+- source: hackernews
+  url: https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/
+  seen_at: '2026-12-02T17:28:25Z'
+  metrics:
+    points: 401
+    comments: 183
   kind: news
 ---
 

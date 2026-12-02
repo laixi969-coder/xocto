@@ -21,18 +21,18 @@ canonical_url: https://github.com/therandomsecurityguy/signet
 summary: 'The seal of approval for agents and skills: a graph-first semantic governance registry with
   signed, transparency-logged publication trust.'
 first_seen: '2026-11-30T03:27:21Z'
-last_seen: '2026-12-01T10:55:12Z'
+last_seen: '2026-12-02T17:28:29Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/therandomsecurityguy/signet#readme
-  seen_at: '2026-12-01T10:55:12Z'
+  seen_at: '2026-12-02T17:28:29Z'
   metrics:
     stars: 233
     forks: 2
-    open_issues: 2
+    open_issues: 1
   kind: product
 ---
 

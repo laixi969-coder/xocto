@@ -20,7 +20,7 @@ url: https://fortune.com/2026/10/30/cisco-president-jeetu-patel-gen-z-27-year-ol
 canonical_url: https://fortune.com/2026/10/30/cisco-president-jeetu-patel-gen-z-27-year-old-unlimited-ai-tokens-rewrite-legacy-code-entry-level-jobs
 summary: Cisco gives engineer unlimited AI tokens to rewrite legacy code
 first_seen: '2026-10-31T01:36:31Z'
-last_seen: '2026-11-17T04:29:14Z'
+last_seen: '2026-12-02T17:28:25Z'
 status: pending_filter
 sources:
 - hackernews
@@ -38,6 +38,13 @@ sightings:
   metrics:
     points: 69
     comments: 67
+  kind: news
+- source: hackernews
+  url: https://fortune.com/2026/11/30/character-ai-auction-chats-2-1-million-minors-42-attorneys-general/
+  seen_at: '2026-12-02T17:28:25Z'
+  metrics:
+    points: 48
+    comments: 5
   kind: news
 ---
 

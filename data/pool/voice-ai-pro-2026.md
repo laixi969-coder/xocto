@@ -21,16 +21,16 @@ canonical_url: https://riverbearfox.github.io/voice-ai-pro-2026
 summary: Voice AI Pro 2026 for Windows 10/11. Clones voices and generates speech from text, letting you
   narrate videos, build audiobooks and create multilingual voiceovers with adjustable tone and pacing.
 first_seen: '2026-11-30T03:27:21Z'
-last_seen: '2026-12-01T10:55:12Z'
+last_seen: '2026-12-02T17:28:29Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://riverbearfox.github.io/voice-ai-pro-2026/
-  seen_at: '2026-12-01T10:55:12Z'
+  seen_at: '2026-12-02T17:28:29Z'
   metrics:
-    stars: 202
+    stars: 309
     forks: 0
     open_issues: 0
   kind: product

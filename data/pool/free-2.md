@@ -20,7 +20,7 @@ url: https://seenshot.app/
 canonical_url: https://seenshot.app
 summary: Fast Screenshot App for macOS with One-Click Screenshot Sharing
 first_seen: '2026-08-31T09:56:22Z'
-last_seen: '2026-11-24T06:04:03Z'
+last_seen: '2026-12-02T17:29:11Z'
 status: pending_filter
 sources:
 - hackernews
@@ -217,6 +217,11 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMidkFVX3lxTE9fWG92eFpBaDBBRlM3WFJxTjY5Q09HcUotaFlTZldtYmdDRnFkT0pZTFJDaVlvNUVKWGxIZTJYOWpha2JYZXJHRHVyNGZJY0Q4NEducWxwOEFuNmNiYThUMWVuc244SUdyYzV3NWFkbmJMWkFuclE?oc=5
   seen_at: '2026-11-24T06:04:03Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UTGUwMXkxRG5FdWUyejZlbl9RR1NVNEdXM0w4a2owM243WWk0M2FsaFd6aXp2Yk91cFk5Mi02bU1HSm1tRDdRTG8zUFJsakhaLWV2NkVnaEFJQ3c?oc=5
+  seen_at: '2026-12-02T17:29:11Z'
   metrics: {}
   kind: news
 ---

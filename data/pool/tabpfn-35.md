@@ -23,7 +23,7 @@ url: https://priorlabs.ai/technical-reports/tabpfn-3-5
 canonical_url: https://priorlabs.ai/technical-reports/tabpfn-3-5
 summary: a Tabular Foundation Model for messy real-world tables
 first_seen: '2026-09-15T16:56:55Z'
-last_seen: '2026-09-16T00:20:36Z'
+last_seen: '2026-12-02T17:28:25Z'
 status: market_context
 sources:
 - hackernews
@@ -34,6 +34,13 @@ sightings:
   metrics:
     points: 9
     comments: 1
+  kind: product
+- source: hackernews
+  url: https://priorlabs.ai/blog-posts/tabpfn-4
+  seen_at: '2026-12-02T17:28:25Z'
+  metrics:
+    points: 6
+    comments: 0
   kind: product
 ---
 

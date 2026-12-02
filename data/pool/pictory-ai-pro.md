@@ -21,16 +21,16 @@ canonical_url: https://ronalde2781.github.io/pictory-ai-pro
 summary: Pictory AI Pro for Windows 10/11. Turns long videos and text scripts into short branded clips
   with AI, auto captions and voiceover, then exports them for social media and presentations.
 first_seen: '2026-12-01T10:55:12Z'
-last_seen: '2026-12-01T10:55:12Z'
+last_seen: '2026-12-02T17:28:29Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://ronalde2781.github.io/pictory-ai-pro/
-  seen_at: '2026-12-01T10:55:12Z'
+  seen_at: '2026-12-02T17:28:29Z'
   metrics:
-    stars: 214
+    stars: 314
     forks: 0
     open_issues: 0
   kind: product

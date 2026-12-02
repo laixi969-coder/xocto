@@ -21,18 +21,18 @@ canonical_url: https://seira.bot
 summary: Your own team of AI agents in one chat app. Run Claude Code, Codex, Gemini, Cursor, Copilot,
   and 25+ more engines as bots, with approvals. Local first, open source.
 first_seen: '2026-11-27T04:16:07Z'
-last_seen: '2026-12-01T10:55:12Z'
+last_seen: '2026-12-02T17:28:29Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://seira.bot
-  seen_at: '2026-12-01T10:55:12Z'
+  seen_at: '2026-12-02T17:28:29Z'
   metrics:
-    stars: 85
+    stars: 90
     forks: 16
-    open_issues: 79
+    open_issues: 67
   kind: product
 ---
 

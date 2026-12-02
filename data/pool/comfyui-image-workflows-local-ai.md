@@ -21,17 +21,17 @@ canonical_url: https://github.com/harvestdell/comfyui-image-workflows-local-ai
 summary: Comfyui Image Workflows Local Ai, Comfyui Image Workflows Local Ai Windows, Comfyui Image Workflows
   Local Ai, ComfyUI Image Workflows
 first_seen: '2026-12-01T10:55:12Z'
-last_seen: '2026-12-01T10:55:12Z'
+last_seen: '2026-12-02T17:28:29Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/harvestdell/comfyui-image-workflows-local-ai
-  seen_at: '2026-12-01T10:55:12Z'
+  seen_at: '2026-12-02T17:28:29Z'
   metrics:
-    stars: 183
-    forks: 16
+    stars: 179
+    forks: 15
     open_issues: 0
   kind: product
 ---

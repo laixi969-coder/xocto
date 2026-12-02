@@ -20,7 +20,7 @@ url: https://chinese.vedranb.com/
 canonical_url: https://chinese.vedranb.com
 summary: I made a game about the 3k-year evolution of Chinese characters
 first_seen: '2026-11-02T01:31:06Z'
-last_seen: '2026-11-30T03:27:56Z'
+last_seen: '2026-12-02T17:29:11Z'
 status: pending_filter
 sources:
 - hackernews
@@ -102,6 +102,11 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSl9Lc081WUQ0WFpXblRad3dsaG93dzVtRHgzVTFrLXh1Z0RnbWtKR3dpM294czFJZlc2OUkwMGhXSDhwNlBHTFlqaUFYSi1fS3VqeldoSUh1M1F4cEpheXhHVWo4NmxCMWlRTFZwUEVoc3RCLXFKN3VLb294UWx5aElMZlkySXU1MUxaa1N5SW5tN0tabDRpS0wxVXlsRnZtVW5KUzBNaTFDQlJ2UE1IWDY0U01TTXZWeFhPTE80aGs?oc=5
   seen_at: '2026-11-30T03:27:56Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMiygFBVV95cUxQcDh0S2U4U3paSlM1OEROdDhoUjUtWnpuNzBJNlFJUE1BWjlxcDhITzIxWkxOT1hwdjdqUXhSMVZVdS1VMDZOMXJORTg4YTV6a2NQdUxidzk3RE1DaUFmbHg1b0c0RjZwVlZFcUNRNFNyODdGR3RLSEcxU2Q4WF9ucTRsMndkRVlDakJqMEdTRUlTZ3E1RjlpTEs0akJmVG9PallhMW1aeW9ibXF1a182Tm5qLXVpbGR0OFNUekkxQWVoLWRwb3ZhajR3?oc=5
+  seen_at: '2026-12-02T17:29:11Z'
   metrics: {}
   kind: news
 ---

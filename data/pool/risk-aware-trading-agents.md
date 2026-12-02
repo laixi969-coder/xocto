@@ -23,34 +23,34 @@ summary: 'AI trading agents for US stocks with news backtesting that can''t see 
   a look-ahead check on every run, LLM agents over MCP, and paper/live trading on 10 brokers. 风险感知美股交易智能体
   · 新闻回测 · LLM 榜单'
 first_seen: '2026-11-22T02:14:43Z'
-last_seen: '2026-12-01T10:55:12Z'
+last_seen: '2026-12-02T17:28:29Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://jackson-cmd.github.io/risk-aware-trading-agents/
-  seen_at: '2026-12-01T10:55:12Z'
+  seen_at: '2026-12-02T17:28:29Z'
   metrics:
-    stars: 513
-    forks: 91
-    open_issues: 0
+    stars: 520
+    forks: 94
+    open_issues: 4
   kind: product
 - source: github
   url: https://jackson-cmd.github.io/claude-multi-desktop/
-  seen_at: '2026-12-01T10:55:12Z'
+  seen_at: '2026-12-02T17:28:29Z'
   metrics:
-    stars: 577
+    stars: 584
     forks: 31
     open_issues: 0
   kind: product
 - source: github
   url: https://jackson-cmd.github.io/zeus-options-terminal/
-  seen_at: '2026-12-01T10:55:12Z'
+  seen_at: '2026-12-02T17:28:29Z'
   metrics:
-    stars: 406
-    forks: 47
-    open_issues: 0
+    stars: 434
+    forks: 48
+    open_issues: 1
   kind: product
 ---
 

@@ -20,16 +20,16 @@ url: https://remielle-motion-study.pages.dev/
 canonical_url: https://remielle-motion-study.pages.dev
 summary: AI-assisted game analysis and reconstruction, working toward one-click workflows for any game.
 first_seen: '2026-11-22T02:14:43Z'
-last_seen: '2026-12-01T10:55:12Z'
+last_seen: '2026-12-02T17:28:29Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://remielle-motion-study.pages.dev/
-  seen_at: '2026-12-01T10:55:12Z'
+  seen_at: '2026-12-02T17:28:29Z'
   metrics:
-    stars: 158
+    stars: 160
     forks: 42
     open_issues: 0
   kind: product

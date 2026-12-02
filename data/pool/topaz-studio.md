@@ -21,16 +21,16 @@ canonical_url: https://poojacruz.github.io/topaz-studio
 summary: 'Topaz Studio: AI-powered photo and image editor for Windows 10/11, with layered effect stacks,
   brush-based selective adjustments, presets and masking tools for photography retouching and print workflows.'
 first_seen: '2026-11-30T03:27:21Z'
-last_seen: '2026-12-01T10:55:12Z'
+last_seen: '2026-12-02T17:28:29Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://poojacruz.github.io/topaz-studio/
-  seen_at: '2026-12-01T10:55:12Z'
+  seen_at: '2026-12-02T17:28:29Z'
   metrics:
-    stars: 211
+    stars: 313
     forks: 0
     open_issues: 0
   kind: product

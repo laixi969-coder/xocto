@@ -20,17 +20,17 @@ url: https://www.hetzner.com/ai/inference-api/
 canonical_url: https://hetzner.com/ai/inference-api
 summary: ''
 first_seen: '2026-12-01T10:55:09Z'
-last_seen: '2026-12-01T10:55:09Z'
+last_seen: '2026-12-02T17:28:25Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://www.hetzner.com/ai/inference-api/
-  seen_at: '2026-12-01T10:55:09Z'
+  seen_at: '2026-12-02T17:28:25Z'
   metrics:
-    points: 159
-    comments: 51
+    points: 555
+    comments: 188
   kind: news
 ---
 

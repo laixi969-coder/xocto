@@ -22,16 +22,16 @@ summary: 'Put thousands of live DOM nodes on an infinite canvas: the GPU draws t
   moves and resizes them, shaders and transitions run on them, and an AI agent can read them and point
   at them.'
 first_seen: '2026-11-16T02:08:21Z'
-last_seen: '2026-12-01T10:55:12Z'
+last_seen: '2026-12-02T17:28:29Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://berkantay.github.io/gpucanvas/
-  seen_at: '2026-12-01T10:55:12Z'
+  seen_at: '2026-12-02T17:28:29Z'
   metrics:
-    stars: 570
+    stars: 572
     forks: 43
     open_issues: 0
   kind: product

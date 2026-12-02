@@ -21,18 +21,18 @@ canonical_url: https://github.com/DeadInternetStudios/100x-engineer-skill
 summary: 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready
   code
 first_seen: '2026-11-28T03:55:23Z'
-last_seen: '2026-12-01T10:55:12Z'
+last_seen: '2026-12-02T17:28:29Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/DeadInternetStudios/100x-engineer-skill
-  seen_at: '2026-12-01T10:55:12Z'
+  seen_at: '2026-12-02T17:28:29Z'
   metrics:
-    stars: 3071
-    forks: 352
-    open_issues: 2
+    stars: 3547
+    forks: 375
+    open_issues: 0
   kind: product
 ---
 

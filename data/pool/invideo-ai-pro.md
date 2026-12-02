@@ -22,16 +22,16 @@ summary: Invideo AI Pro for Windows 10/11. Generates narrated videos from text p
   clips, voiceovers and captions, so you can produce social ads and explainers without editing footage
   by hand.
 first_seen: '2026-12-01T10:55:12Z'
-last_seen: '2026-12-01T10:55:12Z'
+last_seen: '2026-12-02T17:28:29Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://serkanstewart.github.io/invideo-ai-pro/
-  seen_at: '2026-12-01T10:55:12Z'
+  seen_at: '2026-12-02T17:28:29Z'
   metrics:
-    stars: 203
+    stars: 316
     forks: 0
     open_issues: 0
   kind: product

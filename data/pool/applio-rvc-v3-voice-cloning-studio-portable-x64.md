@@ -21,16 +21,16 @@ canonical_url: https://github.com/syscall737/applio-rvc-v3-voice-cloning-studio-
 summary: Applio RVC Voice Cloning, Applio RVC Voice Cloning Windows x64 Portable, Applio RVC Voice Cloning
   Local AI WebUI FP8 CUDA Download, Applio Rvc V3 Voice Cloning
 first_seen: '2026-12-01T10:55:12Z'
-last_seen: '2026-12-01T10:55:12Z'
+last_seen: '2026-12-02T17:28:29Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/syscall737/applio-rvc-v3-voice-cloning-studio-portable-x64
-  seen_at: '2026-12-01T10:55:12Z'
+  seen_at: '2026-12-02T17:28:29Z'
   metrics:
-    stars: 156
+    stars: 150
     forks: 17
     open_issues: 0
   kind: product

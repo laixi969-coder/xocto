@@ -23,16 +23,16 @@ summary: A workflow that uses an AI coding agent (Claude Code or Kiro) to turn e
   verifier agent. Use the specs to reimagine the app through spec-driven development, or to maintain the
   current system.
 first_seen: '2026-11-24T06:03:30Z'
-last_seen: '2026-11-30T03:27:21Z'
+last_seen: '2026-12-02T17:28:29Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/aws-samples/sample-reverse-spec-flow
-  seen_at: '2026-11-30T03:27:21Z'
+  seen_at: '2026-12-02T17:28:29Z'
   metrics:
-    stars: 82
+    stars: 84
     forks: 6
     open_issues: 0
   kind: product

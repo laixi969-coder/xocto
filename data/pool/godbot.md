@@ -21,17 +21,17 @@ canonical_url: https://github.com/renjiegod/godbot
 summary: Run Claude Code, Codex, Antigravity, and DSH as one team. Delegate tasks, review results, and
   take over native agent sessions.
 first_seen: '2026-12-01T10:55:12Z'
-last_seen: '2026-12-01T10:55:12Z'
+last_seen: '2026-12-02T17:28:29Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/renjiegod/godbot
-  seen_at: '2026-12-01T10:55:12Z'
+  seen_at: '2026-12-02T17:28:29Z'
   metrics:
-    stars: 51
-    forks: 1
+    stars: 71
+    forks: 0
     open_issues: 4
   kind: product
 ---

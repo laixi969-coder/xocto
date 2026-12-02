@@ -21,17 +21,17 @@ canonical_url: https://github.com/claynicholson/copper-kicad-mcp
 summary: 'MCP server that lets any AI app design real, orderable KiCad boards: schematic, LCSC parts,
   PCB routing, ERC/DRC, JLCPCB fab files.'
 first_seen: '2026-11-16T02:08:21Z'
-last_seen: '2026-12-01T10:55:12Z'
+last_seen: '2026-12-02T17:28:29Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/claynicholson/copper-kicad-mcp
-  seen_at: '2026-12-01T10:55:12Z'
+  seen_at: '2026-12-02T17:28:29Z'
   metrics:
-    stars: 123
-    forks: 7
+    stars: 130
+    forks: 8
     open_issues: 3
   kind: product
 ---

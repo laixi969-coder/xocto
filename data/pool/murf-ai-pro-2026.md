@@ -21,16 +21,16 @@ canonical_url: https://snowwood1997.github.io/murf-ai-pro-2026
 summary: Murf AI Pro 2026 for Windows 10/11. Generates voiceovers from text using AI voices, tunes pitch
   and pacing, and exports narration for videos, podcasts and e-learning modules.
 first_seen: '2026-11-30T03:27:21Z'
-last_seen: '2026-12-01T10:55:12Z'
+last_seen: '2026-12-02T17:28:29Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://snowwood1997.github.io/murf-ai-pro-2026/
-  seen_at: '2026-12-01T10:55:12Z'
+  seen_at: '2026-12-02T17:28:29Z'
   metrics:
-    stars: 200
+    stars: 306
     forks: 0
     open_issues: 0
   kind: product

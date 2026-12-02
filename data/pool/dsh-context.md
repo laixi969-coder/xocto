@@ -26,7 +26,7 @@ summary: Best DeepSeek Harness plugin for context insight and management, with c
   how the context is made of, and how it evolves. 一站式 DeepSeek Harness 上下文可视化插件，Context 面板及浏览器与 Context
   命令，透视上下文组成、演进、压缩、剪枝等事件与动作。
 first_seen: '2026-08-14T08:23:28Z'
-last_seen: '2026-12-01T10:55:12Z'
+last_seen: '2026-12-02T17:28:29Z'
 status: queued
 sources:
 - github
@@ -409,11 +409,11 @@ sightings:
   kind: product
 - source: github
   url: https://www.npmjs.com/package/@el4cteo/fast-anything
-  seen_at: '2026-12-01T10:55:12Z'
+  seen_at: '2026-12-02T17:28:29Z'
   metrics:
-    stars: 5221
-    forks: 393
-    open_issues: 2
+    stars: 5486
+    forks: 418
+    open_issues: 3
   kind: product
 - source: github
   url: https://www.npmjs.com/package/dsh-compaction-weave
@@ -438,6 +438,14 @@ sightings:
     stars: 506
     forks: 68
     open_issues: 12
+  kind: product
+- source: github
+  url: https://www.npmjs.com/package/dsh-workflow-canvas
+  seen_at: '2026-12-02T17:28:29Z'
+  metrics:
+    stars: 42
+    forks: 6
+    open_issues: 0
   kind: product
 ---
 

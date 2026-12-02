@@ -22,16 +22,16 @@ summary: Synthesia Studio 2026 for Windows 10/11. Generates AI avatar videos fro
   you pick a presenter, add slides or voiceovers and export finished training clips without a camera or
   studio.
 first_seen: '2026-12-01T10:55:12Z'
-last_seen: '2026-12-01T10:55:12Z'
+last_seen: '2026-12-02T17:28:29Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://yildirim-lata1997.github.io/synthesia-studio-2026/
-  seen_at: '2026-12-01T10:55:12Z'
+  seen_at: '2026-12-02T17:28:29Z'
   metrics:
-    stars: 208
+    stars: 306
     forks: 0
     open_issues: 0
   kind: product

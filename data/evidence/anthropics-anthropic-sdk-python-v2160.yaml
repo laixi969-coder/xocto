@@ -1,0 +1,19 @@
+- id: ev-c7027595c54268cd
+  project_slug: anthropics-anthropic-sdk-python-v2160
+  url: https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.16.0
+  title: 'anthropics/anthropic-sdk-python: v2.16.0'
+  published_at: '2026-12-01T16:38:55Z'
+  collected_at: '2026-12-02T17:28:29Z'
+  source_kind: market_signal
+  tier: first_party
+  fact: "### Features\n\n* **api:** add support for Claude Managed Agents on Amazon Bedrock\n* **api:**\
+    \ add the storage_not_ready error code\n* **tools:** add `max_concurrent_calls` to the session tool\
+    \ runner and the environment worker\n\n  With a value above 1, or `None` for no limit, the calls of\
+    \ different session threads run concurrently. Calls still run one at a time by default.\n\n\n### Bug\
+    \ Fixes\n\n* **environments:** claim a work item before serving it and do not stop items whose lease\
+    \ was lost\n\n  - The poller's `auto_stop` now sends a force stop.\n  - `handle_item()` logs a failure\
+    \ instead of raising it if the lease was lost. It raises errors as they are, not in an `ExceptionGroup`.\n\
+    \  - Memory files are also uploaded when the session goes idle, and the skills of subagents are downloaded\
+    \ too. Of two skills with one name, the first is kept (was the last).\n\n* **tools:** kill what the\
+    \ `bash` tool's shell started, and save long output to a file\n\n  - A timeout or a cancellation kills\
+    \ the shell and its ba"

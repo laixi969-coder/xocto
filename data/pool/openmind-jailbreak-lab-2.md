@@ -21,18 +21,18 @@ canonical_url: https://openmind-jailbreak-lab.vercel.app
 summary: Open-source AI security research lab for reproducible adversarial testing, jailbreak resistance
   evaluation, and LLM guardrail validation across multiple model providers.
 first_seen: '2026-11-21T03:13:53Z'
-last_seen: '2026-12-01T10:55:12Z'
+last_seen: '2026-12-02T17:28:29Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://openmind-jailbreak-lab.vercel.app/
-  seen_at: '2026-12-01T10:55:12Z'
+  seen_at: '2026-12-02T17:28:29Z'
   metrics:
-    stars: 46
-    forks: 6
-    open_issues: 5
+    stars: 48
+    forks: 7
+    open_issues: 7
   kind: product
 ---
 

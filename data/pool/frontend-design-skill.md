@@ -21,16 +21,16 @@ canonical_url: https://uxpilot.ai/skills/frontend-design-skill
 summary: 'Free frontend design skill for Claude Code, Codex and Cursor: designs your UI on a UX Pilot
   canvas, then builds it in your code'
 first_seen: '2026-12-01T10:55:12Z'
-last_seen: '2026-12-01T10:55:12Z'
+last_seen: '2026-12-02T17:28:29Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://uxpilot.ai/skills/frontend-design-skill
-  seen_at: '2026-12-01T10:55:12Z'
+  seen_at: '2026-12-02T17:28:29Z'
   metrics:
-    stars: 205
+    stars: 206
     forks: 6
     open_issues: 0
   kind: product

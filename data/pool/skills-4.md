@@ -21,16 +21,16 @@ canonical_url: https://skillland.io/tools/skills
 summary: Agent skills that validate, fix and build SKILL.md files with the Skillland validator. For Claude
   Code, Codex and Cursor.
 first_seen: '2026-11-30T03:27:21Z'
-last_seen: '2026-12-01T10:55:12Z'
+last_seen: '2026-12-02T17:28:29Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://skillland.io/tools/skills
-  seen_at: '2026-12-01T10:55:12Z'
+  seen_at: '2026-12-02T17:28:29Z'
   metrics:
-    stars: 158
+    stars: 162
     forks: 4
     open_issues: 0
   kind: product

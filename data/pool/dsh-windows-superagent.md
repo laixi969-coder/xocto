@@ -21,16 +21,16 @@ canonical_url: https://github.com/HiSeax/dsh-windows-superagent
 summary: 'Windows-friendly multi-agent orchestration for DSH: WeChat channel, ticket board, policy-driven
   accept, eval toolchain'
 first_seen: '2026-11-21T03:13:53Z'
-last_seen: '2026-12-01T10:55:12Z'
+last_seen: '2026-12-02T17:28:29Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/HiSeax/dsh-windows-superagent
-  seen_at: '2026-12-01T10:55:12Z'
+  seen_at: '2026-12-02T17:28:29Z'
   metrics:
-    stars: 140
+    stars: 142
     forks: 1
     open_issues: 0
   kind: product

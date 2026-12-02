@@ -32,10 +32,11 @@ url: https://www.josh.ing/howisee
 canonical_url: https://josh.ing/howisee
 summary: I'm color blind, so I built a way to show people how I see
 first_seen: '2026-10-02T18:05:22Z'
-last_seen: '2026-10-04T00:37:53Z'
-status: watching
+last_seen: '2026-12-02T17:29:03Z'
+status: pending_filter
 sources:
 - hackernews
+- marketfeeds
 sightings:
 - source: hackernews
   url: https://www.josh.ing/howisee
@@ -44,6 +45,11 @@ sightings:
     points: 5
     comments: 5
   kind: product
+- source: marketfeeds
+  url: https://simonwillison.net/2026/Dec/1/josh-dunsterville/
+  seen_at: '2026-12-02T17:29:03Z'
+  metrics: {}
+  kind: news
 ---
 
 # josh

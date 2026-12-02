@@ -20,16 +20,16 @@ url: https://www.commbank.com.au/codecheck
 canonical_url: https://commbank.com.au/codecheck
 summary: Claude Code and Codex plugin that runs an LLM (AI) powered static security review of source code.
 first_seen: '2026-11-25T04:54:21Z'
-last_seen: '2026-12-01T10:55:12Z'
+last_seen: '2026-12-02T17:28:29Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://www.commbank.com.au/codecheck
-  seen_at: '2026-12-01T10:55:12Z'
+  seen_at: '2026-12-02T17:28:29Z'
   metrics:
-    stars: 49
+    stars: 51
     forks: 14
     open_issues: 21
   kind: product

@@ -20,17 +20,17 @@ url: https://github.com/lrahimi24/applio-fp8
 canonical_url: https://github.com/lrahimi24/applio-fp8
 summary: Applio Fp8, Applio Fp8 Windows, Applio Fp8, Applio
 first_seen: '2026-12-01T10:55:12Z'
-last_seen: '2026-12-01T10:55:12Z'
+last_seen: '2026-12-02T17:28:29Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/lrahimi24/applio-fp8
-  seen_at: '2026-12-01T10:55:12Z'
+  seen_at: '2026-12-02T17:28:29Z'
   metrics:
-    stars: 329
-    forks: 11
+    stars: 315
+    forks: 10
     open_issues: 0
   kind: product
 ---

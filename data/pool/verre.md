@@ -1,0 +1,45 @@
+---
+slug: verre
+name: verre
+builder: EveningStudy
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: open_source
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: true
+url: https://github.com/EveningStudy/verre
+canonical_url: https://github.com/EveningStudy/verre
+summary: Lightweight native UI (~14 MB Rust) for 22 built-in coding agents (Claude Code, Codex, Cursor,
+  Antigravity, Gemini & more) + any ACP. Zero injection, zero footprint, mobile remote.
+first_seen: '2026-12-02T17:28:29Z'
+last_seen: '2026-12-02T17:28:29Z'
+status: pending_filter
+sources:
+- github
+sightings:
+- source: github
+  url: https://github.com/EveningStudy/verre
+  seen_at: '2026-12-02T17:28:29Z'
+  metrics:
+    stars: 52
+    forks: 8
+    open_issues: 0
+  kind: product
+---
+
+# verre
+
+Lightweight native UI (~14 MB Rust) for 22 built-in coding agents (Claude Code, Codex, Cursor, Antigravity, Gemini & more) + any ACP. Zero injection, zero footprint, mobile remote.
+
+## 笔记
+
+

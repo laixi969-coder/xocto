@@ -20,7 +20,7 @@ url: https://search.my-yacy-node.org/
 canonical_url: https://search.my-yacy-node.org
 summary: Peer-to-peer web search over the YaCy network
 first_seen: '2026-10-09T01:02:09Z'
-last_seen: '2026-12-01T10:55:56Z'
+last_seen: '2026-12-02T17:29:11Z'
 status: pending_filter
 sources:
 - hackernews
@@ -323,6 +323,41 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMiekFVX3lxTE9FTWxlY1J5am1PenI2Z0N6enN6X0QwUkpLUWFBdDdDVi14WlhnRGdqb21qdWlWWW82RnJYdW93bVBwOU9lNzl5UTl5cG94MExuRHBrd2pnZzZHVDhJU3MyMWNYTFZRZzZhendTWkdFUFJVNTJIaEE1ZGVn?oc=5
   seen_at: '2026-12-01T10:55:56Z'
+  metrics: {}
+  kind: news
+- source: marketfeeds
+  url: https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries
+  seen_at: '2026-12-02T17:29:03Z'
+  metrics: {}
+  kind: news
+- source: marketfeeds
+  url: https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history
+  seen_at: '2026-12-02T17:29:03Z'
+  metrics: {}
+  kind: news
+- source: marketfeeds
+  url: https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report
+  seen_at: '2026-12-02T17:29:03Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMiowFBVV95cUxOTXQ2MUJ4MjYzVmpDa2k2UE9GNGR0dnpxN1FZVjZQM0xtTFJhM0k1VnlTcV8yRTdLdmFaUVNJejF2TnI1d0g2UklqejRucmJiS3pBUGhObWRsai1hTHhlOUM3TllfZklqb2VsS1lfbzFmMkdReURFUmZPaW1YUmJRRHlINmM0R3FYVm1PZ3ozOWlFaXduRzVRWktnSjBZT1RGQXp3?oc=5
+  seen_at: '2026-12-02T17:29:11Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMiowFBVV95cUxNR3FYMVpHOU1YYzRhN19lR21qdFJGRFJaWEdpd2hkM1QxTHpCXzFFa2VtSnc0ZDZodHpWbzhYeU9wUDJKR09rdkUzU1JIem9XNmp6VlZtd1JWYlBTdE5mMFVaRER5dE1RX21jd1lRRXdUZXhtR2NsaWZkOTFUdWo2RDV3SXVtbWU5aTBFblV2Umg4dXJBZ0tIWWNOMlRrMjRGUmdZ?oc=5
+  seen_at: '2026-12-02T17:29:11Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMikAFBVV95cUxNRG5qNXhFX3hERXlhNnYtOTlScUxpb3VsN3JFWDZFNlRxUGhpSEFTdm1zY3hNMTR3bmY2WUpiMmdfSzBuMzROUGlFTUVNV3paeEpKc0NqVFUzOGRxSi1DTklSUjZzUTVfNHZvczFaMG1zUzRCUi1LUmVqa2ZmM3NUQ1dlY2RoSTFkZnBUNkZ3SGw?oc=5
+  seen_at: '2026-12-02T17:29:11Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMidkFVX3lxTE82dlNIWmxfM2VGaklFQ0lXQ3ZCaDBnUG1UM0hlTTdZM2lHcDczUDBYSUYwa2FpNnNoNkVsZVVfVlZ1SW03azd4elB1dW9aN3c4eEhfQVZXLTBqajlydW9RczZ2REdHR2drQ3RmYlRzeGFaRzR1alE?oc=5
+  seen_at: '2026-12-02T17:29:11Z'
   metrics: {}
   kind: news
 ---

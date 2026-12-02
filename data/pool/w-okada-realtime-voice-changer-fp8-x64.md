@@ -21,16 +21,16 @@ canonical_url: https://github.com/deborahschwartz831/w-okada-realtime-voice-chan
 summary: W-Okada Realtime Voice Changer, W-Okada Realtime Voice Changer Windows x64 Portable, W-Okada
   Realtime Voice Changer Local AI WebUI FP8 CUDA Download, W Okada Realtime Voice Changer Fp8
 first_seen: '2026-12-01T10:55:12Z'
-last_seen: '2026-12-01T10:55:12Z'
+last_seen: '2026-12-02T17:28:29Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/deborahschwartz831/w-okada-realtime-voice-changer-fp8-x64
-  seen_at: '2026-12-01T10:55:12Z'
+  seen_at: '2026-12-02T17:28:29Z'
   metrics:
-    stars: 190
+    stars: 182
     forks: 11
     open_issues: 0
   kind: product

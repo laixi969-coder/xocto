@@ -20,7 +20,7 @@ url: https://blog.ycu.de5.net/
 canonical_url: https://blog.ycu.de5.net
 summary: Web AI for local work：让网页版 AI 直接操作你的本地文件和电脑，配套浏览器插件 webagent
 first_seen: '2026-11-18T03:43:16Z'
-last_seen: '2026-12-01T10:55:12Z'
+last_seen: '2026-12-02T17:28:29Z'
 status: pending_filter
 sources:
 - github
@@ -35,9 +35,9 @@ sightings:
   kind: product
 - source: github
   url: https://blog.ycu.de5.net
-  seen_at: '2026-12-01T10:55:12Z'
+  seen_at: '2026-12-02T17:28:29Z'
   metrics:
-    stars: 525
+    stars: 527
     forks: 90
     open_issues: 1
   kind: product

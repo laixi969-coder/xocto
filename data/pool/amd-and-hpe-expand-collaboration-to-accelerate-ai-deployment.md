@@ -1,0 +1,42 @@
+---
+slug: amd-and-hpe-expand-collaboration-to-accelerate-ai-deployment
+name: AMD and HPE Expand Collaboration to Accelerate AI Deployment and Enterprise Modernization
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMi0wFBVV95cUxNU3lNWjhtVDFCZ1FVU21ILWJMZnVuX2thUUpMNU1DVWJlVUNSaTZPakhRR2N1dTBXUnE1ZjdUR1M4UDQ5UGZ6Yy1ab3F5dm5HbG11c28yamJCbGlwYTRpb1VPbGgyR0Y4bUotQVBYVll0cUpFbjdTZEU2YVJVZFYyVmN5XzlaLUhoOFBFZm1neG1GaDJSRXZoaXNsTmxUVVpTb2l3Nm5LcnE2Q050cW94bDFIa2pyY1dITTlMczliQUhnNDljV09wSGJjOUdrdWFFLVdz0gHTAUFVX3lxTE1TeU1aOG1UMUJnUVVTbUgtYkxmdW5fa2FRSkw1TUNVYmVVQ1JpNk9qSFFHY3V1MFdScTVmN1RHUzhQNDlQZnpjLVpvcXl2bkdsbXVzbzJqYkJsaXBhNGlvVU9saDJHRjhtSi1BUFhWWXRxSkVuN1NkRTZhUlVkVjJWY3lfOVotSGg4UEVmbWd4bUZoMlJFdmhpc2xObFRVWlNvaXc2bktycTZDTnRxb3hsMUhranJjV0hNOUxzOWJBSGc0OWNXT3BIYmM5R2t1YUUtV3M?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMi0wFBVV95cUxNU3lNWjhtVDFCZ1FVU21ILWJMZnVuX2thUUpMNU1DVWJlVUNSaTZPakhRR2N1dTBXUnE1ZjdUR1M4UDQ5UGZ6Yy1ab3F5dm5HbG11c28yamJCbGlwYTRpb1VPbGgyR0Y4bUotQVBYVll0cUpFbjdTZEU2YVJVZFYyVmN5XzlaLUhoOFBFZm1neG1GaDJSRXZoaXNsTmxUVVpTb2l3Nm5LcnE2Q050cW94bDFIa2pyY1dITTlMczliQUhnNDljV09wSGJjOUdrdWFFLVdz0gHTAUFVX3lxTE1TeU1aOG1UMUJnUVVTbUgtYkxmdW5fa2FRSkw1TUNVYmVVQ1JpNk9qSFFHY3V1MFdScTVmN1RHUzhQNDlQZnpjLVpvcXl2bkdsbXVzbzJqYkJsaXBhNGlvVU9saDJHRjhtSi1BUFhWWXRxSkVuN1NkRTZhUlVkVjJWY3lfOVotSGg4UEVmbWd4bUZoMlJFdmhpc2xObFRVWlNvaXc2bktycTZDTnRxb3hsMUhranJjV0hNOUxzOWJBSGc0OWNXT3BIYmM5R2t1YUUtV3M?oc=5
+summary: AMD and HPE Expand Collaboration to Accelerate AI Deployment and Enterprise Modernization digital
+  terminal
+first_seen: '2026-12-02T17:29:11Z'
+last_seen: '2026-12-02T17:29:11Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMi0wFBVV95cUxNU3lNWjhtVDFCZ1FVU21ILWJMZnVuX2thUUpMNU1DVWJlVUNSaTZPakhRR2N1dTBXUnE1ZjdUR1M4UDQ5UGZ6Yy1ab3F5dm5HbG11c28yamJCbGlwYTRpb1VPbGgyR0Y4bUotQVBYVll0cUpFbjdTZEU2YVJVZFYyVmN5XzlaLUhoOFBFZm1neG1GaDJSRXZoaXNsTmxUVVpTb2l3Nm5LcnE2Q050cW94bDFIa2pyY1dITTlMczliQUhnNDljV09wSGJjOUdrdWFFLVdz0gHTAUFVX3lxTE1TeU1aOG1UMUJnUVVTbUgtYkxmdW5fa2FRSkw1TUNVYmVVQ1JpNk9qSFFHY3V1MFdScTVmN1RHUzhQNDlQZnpjLVpvcXl2bkdsbXVzbzJqYkJsaXBhNGlvVU9saDJHRjhtSi1BUFhWWXRxSkVuN1NkRTZhUlVkVjJWY3lfOVotSGg4UEVmbWd4bUZoMlJFdmhpc2xObFRVWlNvaXc2bktycTZDTnRxb3hsMUhranJjV0hNOUxzOWJBSGc0OWNXT3BIYmM5R2t1YUUtV3M?oc=5
+  seen_at: '2026-12-02T17:29:11Z'
+  metrics: {}
+  kind: news
+---
+
+# AMD and HPE Expand Collaboration to Accelerate AI Deployment and Enterprise Modernization
+
+AMD and HPE Expand Collaboration to Accelerate AI Deployment and Enterprise Modernization digital terminal
+
+## 笔记
+
+

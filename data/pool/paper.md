@@ -42,7 +42,7 @@ summary: Named to Madrona's 2026 Intelligent Applications 40 (Early stage). Near
   with Cognition, CodeRabbit, and Zed, CRM with Clarify, quote-to-cash with Roadrunner, and design with
   Paper.
 first_seen: '2026-08-31T15:00:01+00:00'
-last_seen: '2026-11-10T04:08:03Z'
+last_seen: '2026-12-02T17:29:03Z'
 status: pending_filter
 sources:
 - ia40
@@ -157,6 +157,11 @@ sightings:
 - source: marketfeeds
   url: https://news.crunchbase.com/ai/building-unicorn-multimarket-cap-table-shazhaev-dizzaract/
   seen_at: '2026-11-10T04:08:03Z'
+  metrics: {}
+  kind: news
+- source: marketfeeds
+  url: https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/
+  seen_at: '2026-12-02T17:29:03Z'
   metrics: {}
   kind: news
 ---

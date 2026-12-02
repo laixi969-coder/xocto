@@ -21,17 +21,17 @@ canonical_url: https://github.com/petrelfuse/gonzalomo-sdxl-workflows-local-ai
 summary: GonzaLomo SDXL Workflows, GonzaLomo SDXL Workflows Download Free Windows x64, GonzaLomo SDXL
   Workflows Pro Portable Studio Setup, Gonzalomo Sdxl Workflows Local AI
 first_seen: '2026-12-01T10:55:12Z'
-last_seen: '2026-12-01T10:55:12Z'
+last_seen: '2026-12-02T17:28:29Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/petrelfuse/gonzalomo-sdxl-workflows-local-ai
-  seen_at: '2026-12-01T10:55:12Z'
+  seen_at: '2026-12-02T17:28:29Z'
   metrics:
-    stars: 225
-    forks: 10
+    stars: 217
+    forks: 9
     open_issues: 0
   kind: product
 ---
