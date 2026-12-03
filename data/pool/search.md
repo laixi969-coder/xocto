@@ -20,7 +20,7 @@ url: https://search.my-yacy-node.org/
 canonical_url: https://search.my-yacy-node.org
 summary: Peer-to-peer web search over the YaCy network
 first_seen: '2026-10-09T01:02:09Z'
-last_seen: '2026-12-02T17:29:11Z'
+last_seen: '2026-12-03T21:34:07Z'
 status: pending_filter
 sources:
 - hackernews
@@ -358,6 +358,11 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMidkFVX3lxTE82dlNIWmxfM2VGaklFQ0lXQ3ZCaDBnUG1UM0hlTTdZM2lHcDczUDBYSUYwa2FpNnNoNkVsZVVfVlZ1SW03azd4elB1dW9aN3c4eEhfQVZXLTBqajlydW9RczZ2REdHR2drQ3RmYlRzeGFaRzR1alE?oc=5
   seen_at: '2026-12-02T17:29:11Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMikAFBVV95cUxOamVwNHVzS3VrdHNEQm1KWEFDcWlGd294Vy11RUpWaVlMbFBMbWkzeUhjWkpqSzdRZTZ1c1RhWnN4MTQzTXNhTWtvUnpKZlo3d2ZVODQ5djg1akpFRmxqTHRzaXBUbTZtZVJldFdkVlZSMzJaU3k2U2lkMjJTdEJRcHNnclBNUHhpbE9xdk9YSE0?oc=5
+  seen_at: '2026-12-03T21:34:07Z'
   metrics: {}
   kind: news
 ---

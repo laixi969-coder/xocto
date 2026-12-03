@@ -21,16 +21,16 @@ canonical_url: https://rohit-nguyen-12.github.io/voicefi-ai-pro
 summary: Voicefi AI Pro for Windows 10/11. Generates realistic AI voiceovers from text, clones custom
   voices and exports finished audio files for videos, podcasts and presentations.
 first_seen: '2026-11-30T03:27:21Z'
-last_seen: '2026-12-02T17:28:29Z'
+last_seen: '2026-12-03T21:33:32Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://rohit-nguyen-12.github.io/voicefi-ai-pro/
-  seen_at: '2026-12-02T17:28:29Z'
+  seen_at: '2026-12-03T21:33:32Z'
   metrics:
-    stars: 304
+    stars: 325
     forks: 0
     open_issues: 0
   kind: product

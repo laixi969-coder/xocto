@@ -20,17 +20,17 @@ url: https://github.com/roan-maverick/tradingview-indicator-for-ai-agents
 canonical_url: https://github.com/roan-maverick/tradingview-indicator-for-ai-agents
 summary: Tradingview IndicatorBuilt for AI agents
 first_seen: '2026-11-25T04:54:21Z'
-last_seen: '2026-12-02T17:28:29Z'
+last_seen: '2026-12-03T21:33:32Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/roan-maverick/tradingview-indicator-for-ai-agents
-  seen_at: '2026-12-02T17:28:29Z'
+  seen_at: '2026-12-03T21:33:32Z'
   metrics:
-    stars: 406
-    forks: 69
+    stars: 407
+    forks: 70
     open_issues: 0
   kind: product
 ---

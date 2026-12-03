@@ -21,17 +21,17 @@ canonical_url: https://github.com/JamesDimachkie/make-the-film
 summary: Agent skill for coding agents making short films and motion pieces with synced picture and sound
   from an open brief
 first_seen: '2026-12-02T17:28:29Z'
-last_seen: '2026-12-02T17:28:29Z'
+last_seen: '2026-12-03T21:33:32Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/JamesDimachkie/make-the-film
-  seen_at: '2026-12-02T17:28:29Z'
+  seen_at: '2026-12-03T21:33:32Z'
   metrics:
-    stars: 309
-    forks: 18
+    stars: 387
+    forks: 26
     open_issues: 0
   kind: product
 ---

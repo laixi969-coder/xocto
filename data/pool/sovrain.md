@@ -20,17 +20,17 @@ url: https://www.sovrain.app
 canonical_url: https://sovrain.app
 summary: single sign on where each company is one file
 first_seen: '2026-12-02T17:28:25Z'
-last_seen: '2026-12-02T17:28:25Z'
+last_seen: '2026-12-03T21:33:28Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://www.sovrain.app
-  seen_at: '2026-12-02T17:28:25Z'
+  seen_at: '2026-12-03T21:33:28Z'
   metrics:
     points: 14
-    comments: 0
+    comments: 1
   kind: product
 ---
 

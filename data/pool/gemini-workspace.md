@@ -20,17 +20,17 @@ url: https://github.com/cunninghamcard-bit/gemini-workspace
 canonical_url: https://github.com/cunninghamcard-bit/gemini-workspace
 summary: Gemini Web AGY MCP server with OAuth 2.1, deterministic local tools, Code Mode, and Skills
 first_seen: '2026-11-30T03:27:21Z'
-last_seen: '2026-12-02T17:28:29Z'
+last_seen: '2026-12-03T21:33:32Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/cunninghamcard-bit/gemini-workspace
-  seen_at: '2026-12-02T17:28:29Z'
+  seen_at: '2026-12-03T21:33:32Z'
   metrics:
-    stars: 87
-    forks: 6
+    stars: 95
+    forks: 7
     open_issues: 0
   kind: product
 ---

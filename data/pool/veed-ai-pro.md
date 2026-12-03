@@ -21,16 +21,16 @@ canonical_url: https://tolgarogers391.github.io/veed-ai-pro
 summary: Veed AI Pro for Windows 10/11. Edits videos with AI assisted tools for trimming, captioning,
   background removal and translation, then exports clips sized for YouTube, TikTok and Instagram.
 first_seen: '2026-12-01T10:55:12Z'
-last_seen: '2026-12-01T10:55:12Z'
+last_seen: '2026-12-03T21:33:32Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://tolgarogers391.github.io/veed-ai-pro/
-  seen_at: '2026-12-01T10:55:12Z'
+  seen_at: '2026-12-03T21:33:32Z'
   metrics:
-    stars: 204
+    stars: 326
     forks: 0
     open_issues: 0
   kind: product

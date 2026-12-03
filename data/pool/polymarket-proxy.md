@@ -21,18 +21,18 @@ canonical_url: https://github.com/dennisyang1986/polymarket-proxy
 summary: 'Polymarket Proxy — a local Polymarket desk inside DeepSeek Harness: deposit address, portfolio,
   market radar and live trading when the official site is unavailable.'
 first_seen: '2026-11-18T03:43:16Z'
-last_seen: '2026-12-02T17:28:29Z'
+last_seen: '2026-12-03T21:33:32Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/dennisyang1986/polymarket-proxy
-  seen_at: '2026-12-02T17:28:29Z'
+  seen_at: '2026-12-03T21:33:32Z'
   metrics:
-    stars: 166
+    stars: 167
     forks: 27
-    open_issues: 0
+    open_issues: 1
   kind: product
 ---
 

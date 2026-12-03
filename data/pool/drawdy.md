@@ -20,17 +20,17 @@ url: https://drawdy.io
 canonical_url: https://drawdy.io
 summary: A fast, extensible whiteboard for people and AI
 first_seen: '2026-12-02T17:28:25Z'
-last_seen: '2026-12-02T17:28:25Z'
+last_seen: '2026-12-03T21:33:28Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://drawdy.io
-  seen_at: '2026-12-02T17:28:25Z'
+  seen_at: '2026-12-03T21:33:28Z'
   metrics:
     points: 5
-    comments: 2
+    comments: 3
   kind: product
 ---
 

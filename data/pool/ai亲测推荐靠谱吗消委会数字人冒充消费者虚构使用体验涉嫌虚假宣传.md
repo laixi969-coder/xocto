@@ -1,0 +1,41 @@
+---
+slug: ai亲测推荐靠谱吗消委会数字人冒充消费者虚构使用体验涉嫌虚假宣传
+name: AI“亲测推荐”靠谱吗？消委会：数字人冒充消费者虚构使用体验涉嫌虚假宣传
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMiaEFVX3lxTFBuSG5oemhlQXpVUTR5RmZMQS1WZml0SEwtd1ZwQnJCcENzRWdZS292dEs2YzVuTzhvbFBXYnVNVGIwNWh2MFZLWXUyRk9MblNCdFQ3dG05Y2VyM3hqZTU5ZGlmbXNycGpX?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMiaEFVX3lxTFBuSG5oemhlQXpVUTR5RmZMQS1WZml0SEwtd1ZwQnJCcENzRWdZS292dEs2YzVuTzhvbFBXYnVNVGIwNWh2MFZLWXUyRk9MblNCdFQ3dG05Y2VyM3hqZTU5ZGlmbXNycGpX?oc=5
+summary: AI“亲测推荐”靠谱吗？消委会：数字人冒充消费者虚构使用体验涉嫌虚假宣传 紫牛新闻
+first_seen: '2026-12-03T21:34:07Z'
+last_seen: '2026-12-03T21:34:07Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMiaEFVX3lxTFBuSG5oemhlQXpVUTR5RmZMQS1WZml0SEwtd1ZwQnJCcENzRWdZS292dEs2YzVuTzhvbFBXYnVNVGIwNWh2MFZLWXUyRk9MblNCdFQ3dG05Y2VyM3hqZTU5ZGlmbXNycGpX?oc=5
+  seen_at: '2026-12-03T21:34:07Z'
+  metrics: {}
+  kind: news
+---
+
+# AI“亲测推荐”靠谱吗？消委会：数字人冒充消费者虚构使用体验涉嫌虚假宣传
+
+AI“亲测推荐”靠谱吗？消委会：数字人冒充消费者虚构使用体验涉嫌虚假宣传 紫牛新闻
+
+## 笔记
+
+

@@ -20,7 +20,7 @@ url: https://devicedaw.github.io/
 canonical_url: https://devicedaw.github.io
 summary: a free open-source DAW for Mac, Windows and Linux
 first_seen: '2026-12-01T10:55:09Z'
-last_seen: '2026-12-01T10:55:38Z'
+last_seen: '2026-12-03T21:34:00Z'
 status: pending_filter
 sources:
 - hackernews
@@ -36,6 +36,16 @@ sightings:
 - source: officialfeeds
   url: https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/
   seen_at: '2026-12-01T10:55:38Z'
+  metrics: {}
+  kind: news
+- source: officialfeeds
+  url: https://huggingface.co/blog/qvac/visionpsy2-blog
+  seen_at: '2026-12-03T21:34:00Z'
+  metrics: {}
+  kind: news
+- source: officialfeeds
+  url: https://www.meta.com/blog/meet-muse-charm-the-first-device-made-for-your-muse/
+  seen_at: '2026-12-03T21:34:00Z'
   metrics: {}
   kind: news
 ---

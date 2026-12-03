@@ -27,7 +27,7 @@ url: https://muse.ai/
 canonical_url: https://muse.ai
 summary: Your personal AI agent that gets things done
 first_seen: '2026-09-10T05:13:24Z'
-last_seen: '2026-12-02T17:29:11Z'
+last_seen: '2026-12-03T21:34:07Z'
 status: pending_filter
 sources:
 - producthunt
@@ -673,6 +673,16 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMiuAFBVV95cUxObndUWjhyWXdfdmFGOHVYLWFyVm1zaHRGX3UwZm40Z3N4THF4WUU0bGlJTDVRWmt5bE1CcW00SzJ2bWltVnV6Xzd5TkNaLU10dVRXTkNrZHJsMGkwY09vWGxScm5BYUZ6aHhtc3BvX250RjVZa3NLbmNiV3RkZ3ZsS010Q3lDRnNsLUlZU3JVUkszYi11NlNVTHJPbVI1UC1IcThUemJLeUM0dHZYcWJLbGJCdlpXVUVF?oc=5
   seen_at: '2026-12-02T17:29:11Z'
+  metrics: {}
+  kind: news
+- source: officialfeeds
+  url: https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/
+  seen_at: '2026-12-03T21:34:00Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMie0FVX3lxTE5qREhNcko3eDNjRGFVWU90djdlZ3Vxbk9vSGU1YzN1alB1aU9QdkNBNjN5ZTd3a3l3VGVNS0tqZ1N5MDBKMHBmVzc0ZC0wN01RR1ZwTGtqdkJXNFBJZ0FxTHY4TVJOSkctX0lrN3oxQUJIdW1ScjVaZWtnRQ?oc=5
+  seen_at: '2026-12-03T21:34:07Z'
   metrics: {}
   kind: news
 ---

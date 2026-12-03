@@ -21,18 +21,18 @@ canonical_url: https://openartifact.net
 summary: Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on,
   and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.
 first_seen: '2026-11-27T04:16:07Z'
-last_seen: '2026-12-02T17:28:29Z'
+last_seen: '2026-12-03T21:33:32Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://openartifact.net/
-  seen_at: '2026-12-02T17:28:29Z'
+  seen_at: '2026-12-03T21:33:32Z'
   metrics:
-    stars: 900
-    forks: 91
-    open_issues: 1
+    stars: 963
+    forks: 96
+    open_issues: 2
   kind: product
 ---
 

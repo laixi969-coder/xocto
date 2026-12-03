@@ -20,17 +20,17 @@ url: https://eneskeremaydin.github.io/SeniorMode/shuffle/
 canonical_url: https://eneskeremaydin.github.io/SeniorMode/shuffle
 summary: Real-world engineering knowledge for AI coding agents.
 first_seen: '2026-12-02T17:28:29Z'
-last_seen: '2026-12-02T17:28:29Z'
+last_seen: '2026-12-03T21:33:32Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://eneskeremaydin.github.io/SeniorMode/shuffle/
-  seen_at: '2026-12-02T17:28:29Z'
+  seen_at: '2026-12-03T21:33:32Z'
   metrics:
-    stars: 214
-    forks: 1
+    stars: 219
+    forks: 2
     open_issues: 0
   kind: product
 ---

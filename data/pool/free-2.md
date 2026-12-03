@@ -20,7 +20,7 @@ url: https://seenshot.app/
 canonical_url: https://seenshot.app
 summary: Fast Screenshot App for macOS with One-Click Screenshot Sharing
 first_seen: '2026-08-31T09:56:22Z'
-last_seen: '2026-12-02T17:29:11Z'
+last_seen: '2026-12-03T21:34:00Z'
 status: pending_filter
 sources:
 - hackernews
@@ -222,6 +222,16 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UTGUwMXkxRG5FdWUyejZlbl9RR1NVNEdXM0w4a2owM243WWk0M2FsaFd6aXp2Yk91cFk5Mi02bU1HSm1tRDdRTG8zUFJsakhaLWV2NkVnaEFJQ3c?oc=5
   seen_at: '2026-12-02T17:29:11Z'
+  metrics: {}
+  kind: news
+- source: officialfeeds
+  url: https://vercel.com/changelog/flint-v1-1-now-available-on-ai-gateway-for-free
+  seen_at: '2026-12-03T21:34:00Z'
+  metrics: {}
+  kind: news
+- source: officialfeeds
+  url: https://vercel.com/changelog/fish-audio-s3-pro-and-transcribe-2-pro-now-available-on-ai-gateway-for-free
+  seen_at: '2026-12-03T21:34:00Z'
   metrics: {}
   kind: news
 ---

@@ -22,16 +22,16 @@ summary: 'Image Line Sytrus: hybrid FM and subtractive synthesizer plugin for Wi
   FM engine, drawable envelope and LFO curves, per-part effect racks and harmonic oscillator editing for
   sound design and electronic music production.'
 first_seen: '2026-12-02T17:28:29Z'
-last_seen: '2026-12-02T17:28:29Z'
+last_seen: '2026-12-03T21:33:32Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://quietbig.github.io/image-line-sytrus/
-  seen_at: '2026-12-02T17:28:29Z'
+  seen_at: '2026-12-03T21:33:32Z'
   metrics:
-    stars: 308
+    stars: 330
     forks: 0
     open_issues: 0
   kind: product

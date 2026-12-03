@@ -20,17 +20,17 @@ url: https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/
 canonical_url: https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory
 summary: The Bitter Lesson Ate Your AI Factory
 first_seen: '2026-12-02T17:28:25Z'
-last_seen: '2026-12-02T17:28:25Z'
+last_seen: '2026-12-03T21:33:28Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/
-  seen_at: '2026-12-02T17:28:25Z'
+  seen_at: '2026-12-03T21:33:28Z'
   metrics:
-    points: 272
-    comments: 230
+    points: 412
+    comments: 295
   kind: news
 ---
 

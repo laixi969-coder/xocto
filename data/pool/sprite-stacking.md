@@ -21,18 +21,18 @@ canonical_url: https://github.com/danielwh2/sprite-stacking
 summary: 'Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude
   Code, Codex, Cursor, OpenCode, Gemini CLI, Pi.'
 first_seen: '2026-11-22T02:14:43Z'
-last_seen: '2026-12-02T17:28:29Z'
+last_seen: '2026-12-03T21:33:32Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/danielwh2/sprite-stacking
-  seen_at: '2026-12-02T17:28:29Z'
+  seen_at: '2026-12-03T21:33:32Z'
   metrics:
-    stars: 1397
-    forks: 114
-    open_issues: 0
+    stars: 1425
+    forks: 119
+    open_issues: 2
   kind: product
 ---
 

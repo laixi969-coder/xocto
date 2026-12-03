@@ -22,17 +22,17 @@ summary: 'Claude Code skills that turn your PC into an animation studio: 3D cart
   + Remotion), word-synced green-screen captions, Minecraft short scripts and multi-agent Minecraft story
   videos. No AI video generator.'
 first_seen: '2026-11-26T04:10:31Z'
-last_seen: '2026-12-02T17:28:29Z'
+last_seen: '2026-12-03T21:33:32Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://www.youtube.com/@UntoldAnimationYT
-  seen_at: '2026-12-02T17:28:29Z'
+  seen_at: '2026-12-03T21:33:32Z'
   metrics:
-    stars: 495
-    forks: 69
+    stars: 518
+    forks: 71
     open_issues: 9
   kind: product
 ---

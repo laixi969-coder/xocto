@@ -21,16 +21,16 @@ canonical_url: https://github.com/Merziller/dsh-video-workbench
 summary: Dual-Engine (HTML/GSAP & Remotion) Video Workbench + Custom Voice Pack & AI Voice Matching for
   DeepSeek Harness (DSH)
 first_seen: '2026-11-19T03:28:05Z'
-last_seen: '2026-11-30T03:27:21Z'
+last_seen: '2026-12-03T21:33:32Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/Merziller/dsh-video-workbench
-  seen_at: '2026-11-30T03:27:21Z'
+  seen_at: '2026-12-03T21:33:32Z'
   metrics:
-    stars: 70
+    stars: 71
     forks: 17
     open_issues: 0
   kind: product

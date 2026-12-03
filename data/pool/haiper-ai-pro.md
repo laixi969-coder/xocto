@@ -21,16 +21,16 @@ canonical_url: https://sidorov67.github.io/haiper-ai-pro
 summary: Haiper AI Pro for Windows 10/11. Generates short AI video clips from text prompts and still images,
   letting creators storyboard scenes, animate concepts and export clips for social posts or client previews.
 first_seen: '2026-12-01T10:55:12Z'
-last_seen: '2026-12-02T17:28:29Z'
+last_seen: '2026-12-03T21:33:32Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://sidorov67.github.io/haiper-ai-pro/
-  seen_at: '2026-12-02T17:28:29Z'
+  seen_at: '2026-12-03T21:33:32Z'
   metrics:
-    stars: 310
+    stars: 329
     forks: 0
     open_issues: 0
   kind: product

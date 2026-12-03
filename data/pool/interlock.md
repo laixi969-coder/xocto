@@ -20,17 +20,17 @@ url: https://gauss.motor.dev/motor/interlock
 canonical_url: https://gauss.motor.dev/motor/interlock
 summary: an open shell command safety classifier
 first_seen: '2026-12-02T17:28:25Z'
-last_seen: '2026-12-02T17:28:25Z'
+last_seen: '2026-12-03T21:33:28Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://gauss.motor.dev/motor/interlock
-  seen_at: '2026-12-02T17:28:25Z'
+  seen_at: '2026-12-03T21:33:28Z'
   metrics:
-    points: 6
-    comments: 1
+    points: 7
+    comments: 5
   kind: product
 ---
 

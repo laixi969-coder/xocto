@@ -21,16 +21,16 @@ canonical_url: https://doi.org/10.5281/zenodo.24417028
 summary: 'Independent philosophical research on the Five Laws of AI Agents, delegated authority, non-entitlement
   and corrigibility. Zenodo DOI: 10.5281/zenodo.24417028'
 first_seen: '2026-11-30T03:27:21Z'
-last_seen: '2026-12-01T10:55:12Z'
+last_seen: '2026-12-03T21:33:32Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://doi.org/10.5281/zenodo.24417028
-  seen_at: '2026-12-01T10:55:12Z'
+  seen_at: '2026-12-03T21:33:32Z'
   metrics:
-    stars: 305
+    stars: 304
     forks: 3
     open_issues: 0
   kind: product

@@ -20,17 +20,17 @@ url: https://anil.recoil.org/notes/ai-prepping
 canonical_url: https://anil.recoil.org/notes/ai-prepping
 summary: AI 'Prepping' for the Medium Term
 first_seen: '2026-12-02T17:28:25Z'
-last_seen: '2026-12-02T17:28:25Z'
+last_seen: '2026-12-03T21:33:28Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://anil.recoil.org/notes/ai-prepping
-  seen_at: '2026-12-02T17:28:25Z'
+  seen_at: '2026-12-03T21:33:28Z'
   metrics:
-    points: 67
-    comments: 52
+    points: 162
+    comments: 185
   kind: news
 ---
 

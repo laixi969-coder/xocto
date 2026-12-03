@@ -1,0 +1,19 @@
+- id: ev-72853dc8340d58ce
+  project_slug: anthropics-anthropic-sdk-python-v2170
+  url: https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.17.0
+  title: 'anthropics/anthropic-sdk-python: v2.17.0'
+  published_at: '2026-12-03T18:31:03Z'
+  collected_at: '2026-12-03T21:33:32Z'
+  source_kind: market_signal
+  tier: first_party
+  fact: "### Features\n\n* **api:** add the beta analytics list of projects in the new projects experience\n\
+    * **api:** add the organization_url_fetch_disabled error code\n\n\n### Bug Fixes\n\n* **client:**\
+    \ do not retry a dropped response body when x-should-retry is false\n\n  If the connection drops or\
+    \ times out while a response body is read, and the response had `x-should-retry: false`, the client\
+    \ now raises the error after one request instead of retrying. The error it raises is unchanged.\n\n\
+    * **client:** name the host, cause and timeout in connection error messages\n* **client:** raise APITimeoutError\
+    \ when a request hook replaces the request's extensions\n* **client:** show middleware the client's\
+    \ default headers, including credentials\n\n  `APIRequest.headers` now holds the SDK's headers, `default_headers`\
+    \ and credentials such as the `authorization` header built from `api_key` or `auth_token`, under the\
+    \ headers of the call. The client's header names are lowercase, and the call's keep their casing.\
+    \ Middlewa"

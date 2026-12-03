@@ -20,17 +20,17 @@ url: https://joisig.com/code-like-a-viking
 canonical_url: https://joisig.com/code-like-a-viking
 summary: Code like a Viking (Hávamál programming language)
 first_seen: '2026-12-02T17:28:25Z'
-last_seen: '2026-12-02T17:28:25Z'
+last_seen: '2026-12-03T21:33:28Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://joisig.com/code-like-a-viking
-  seen_at: '2026-12-02T17:28:25Z'
+  seen_at: '2026-12-03T21:33:28Z'
   metrics:
-    points: 47
-    comments: 14
+    points: 58
+    comments: 15
   kind: product
 ---
 

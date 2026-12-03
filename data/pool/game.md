@@ -20,7 +20,7 @@ url: https://game.commoncrawl.org/
 canonical_url: https://game.commoncrawl.org
 summary: Web Crawl Platformer Game
 first_seen: '2026-11-12T02:59:38Z'
-last_seen: '2026-11-25T04:54:51Z'
+last_seen: '2026-12-03T21:34:01Z'
 status: pending_filter
 sources:
 - hackernews
@@ -52,6 +52,11 @@ sightings:
 - source: officialfeeds
   url: https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/
   seen_at: '2026-11-25T04:54:51Z'
+  metrics: {}
+  kind: news
+- source: marketfeeds
+  url: https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming
+  seen_at: '2026-12-03T21:34:01Z'
   metrics: {}
   kind: news
 ---

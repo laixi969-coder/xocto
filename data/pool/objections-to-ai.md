@@ -20,17 +20,17 @@ url: https://eugenrochko.com/robots
 canonical_url: https://eugenrochko.com/robots
 summary: ''
 first_seen: '2026-12-02T17:28:25Z'
-last_seen: '2026-12-02T17:28:25Z'
+last_seen: '2026-12-03T21:33:28Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://eugenrochko.com/robots
-  seen_at: '2026-12-02T17:28:25Z'
+  seen_at: '2026-12-03T21:33:28Z'
   metrics:
-    points: 379
-    comments: 518
+    points: 489
+    comments: 715
   kind: news
 ---
 

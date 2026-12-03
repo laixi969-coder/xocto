@@ -22,16 +22,16 @@ summary: Wellsaid Labs Pro for Windows 10/11. Generates natural-sounding voiceov
   letting you pick AI voices, adjust pacing and pitch, and export audio for videos, e-learning modules
   and podcasts.
 first_seen: '2026-11-30T03:27:21Z'
-last_seen: '2026-12-02T17:28:29Z'
+last_seen: '2026-12-03T21:33:32Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://abenat1997.github.io/wellsaid-labs-pro/
-  seen_at: '2026-12-02T17:28:29Z'
+  seen_at: '2026-12-03T21:33:32Z'
   metrics:
-    stars: 312
+    stars: 328
     forks: 0
     open_issues: 0
   kind: product

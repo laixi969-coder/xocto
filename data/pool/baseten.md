@@ -24,7 +24,7 @@ summary: Named to Madrona's 2026 Intelligent Applications 40 (Enabler stage). Ba
   capacity and multi-model routing outstrips supply, and although all well-funded there is not yet one
   clear winner pulling away.
 first_seen: '2026-08-31T15:00:01+00:00'
-last_seen: '2026-11-01T01:11:07Z'
+last_seen: '2026-12-03T21:34:07Z'
 status: pending_filter
 sources:
 - ia40
@@ -45,6 +45,21 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMidkFVX3lxTFBNS3VKQXRHWkNIeU5scXR6YkFPYkVESG1sMTZ1dEVHMUNCZVM3S2p6WU9PWHZZbVVBejBxTmhTQkREYk1lMElTeUpMcUtneURRaFoxa2FQc0w1dVpYNXdob0RpNi1vbHRjMDdJTGtjVWE4QkVlX1E?oc=5
   seen_at: '2026-11-01T01:11:07Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMinwFBVV95cUxPZkl2Z2NWVUF0djRhZGVHcXR4ZDM1eTNCNmxNZkJYem9zRGlic2NjQUtoUk50cTFjOXFGY08yYWhLYUdDZ3dma2ZsWTR0emt3aGQyc0dwYldCOHRUMF9LYUlOdEVBNHVQRWIxWWx3NFBXREFvbzZYMnVHbDE4Ym9fdWNBbE1TSDhhTFFKZ050U3NVWFZVdzl5a05QOWhfekk?oc=5
+  seen_at: '2026-12-03T21:34:07Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbXh5TDJrUFBFVEpGMTVJMHBUVWZoR3h2aTZxR204bHhXNENCd0hPYkswZGxOcHBFZ1JBTDZQaGlMeFR0TUtYMnB4bjN2eE9JSzlpRnFxeVdDbjJ5VWdOMGtRX1ZLaTlOdzNYbWVvTjlXLU9kNWlCeGY5Xy16RFYwVWstWnVKYk8yZ3lXWVhWUENaSUNjbm8zTUFCblJJLXBSVmhWbW0wcmVPZw?oc=5
+  seen_at: '2026-12-03T21:34:07Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMirwFBVV95cUxPbUpnS0dVZ3NlR3pnZ2J4WDEyT0dXTi12VG1lMVNqX3BQWDV6LWRScW42dDRnOTNTbThRX2pnX0JmSXJ1NDBxcGpUVUZaOHptMGlWZHBKbS1WU05nSGY5YlVXb0dJMkNtRXJtaVVsb2JGSjJUQTEzYXZnbEtxelBWNDM1X3RDREZjLTJleGFMZkNGS1dHb0EyVEozRnp4TWMyR0VWMEZNRzFIdW1NLXNJ?oc=5
+  seen_at: '2026-12-03T21:34:07Z'
   metrics: {}
   kind: news
 ---

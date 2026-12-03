@@ -1,0 +1,41 @@
+---
+slug: jeff-dean-led-ai-startup-discovery-loop-raises-12-billion-in
+name: Jeff Dean-led AI startup Discovery Loop raises $1.2 billion in seed round
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMi6wFBVV95cUxNd3NTZXd5SmtoR21kZnhpVGJvUmhyeWlTRWVEcmF3TW52cE5Sc2Nnd2JsTHdLY3MtSHdjeXVKeXU5NU1saUJ0QUFOQkV0eERIZDNHbjhReGxQOTlTSklEUzJlWVNEcFVUX1J6bHJwMFRwMDhhRkxtU3R4TnY4Nk13cEZKNUF6Y0s1eEJoQjh5M0tMdDcwSFZaY3FKZzZpbTZNOHpyRUk5bDEwTnRENXROdG85YUpXZml5MS1jMjZ5RmtVWm9ZeVNHRTJRTUhKdGJod0I3V1BGc0JSWHlMSGZWYzV0VnUzWGdjSUtn0gHwAUFVX3lxTE9LR1p3X25ubDNNalNwTXp0YnZhZHZpM24xMFVWRVVpbEZRSF9ObmpSZTR6VUZQcDNSNERiYndGSWVjQTdFM3hzSTZhUlRoU09BU3dOU1NmakJ5VkhGQVZqdDJjekVUM05ocnJxZjhheGJjUHZSR0pSbEU0Z1JZM0NvY25oUFN4a1hlMFhmeEkyZ3NPNy1nMklTakQ0czhMVG13dmVLMW0wWmRhSm9qUEpHUnFucDVWclVGUkZpUVhGTzNIbnQ5Uy1JVnZrcVZmem9xNW5wcmx1bG5wNXJkUS10dnJBWFRoOTM1c1ZVSFJTbg?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMi6wFBVV95cUxNd3NTZXd5SmtoR21kZnhpVGJvUmhyeWlTRWVEcmF3TW52cE5Sc2Nnd2JsTHdLY3MtSHdjeXVKeXU5NU1saUJ0QUFOQkV0eERIZDNHbjhReGxQOTlTSklEUzJlWVNEcFVUX1J6bHJwMFRwMDhhRkxtU3R4TnY4Nk13cEZKNUF6Y0s1eEJoQjh5M0tMdDcwSFZaY3FKZzZpbTZNOHpyRUk5bDEwTnRENXROdG85YUpXZml5MS1jMjZ5RmtVWm9ZeVNHRTJRTUhKdGJod0I3V1BGc0JSWHlMSGZWYzV0VnUzWGdjSUtn0gHwAUFVX3lxTE9LR1p3X25ubDNNalNwTXp0YnZhZHZpM24xMFVWRVVpbEZRSF9ObmpSZTR6VUZQcDNSNERiYndGSWVjQTdFM3hzSTZhUlRoU09BU3dOU1NmakJ5VkhGQVZqdDJjekVUM05ocnJxZjhheGJjUHZSR0pSbEU0Z1JZM0NvY25oUFN4a1hlMFhmeEkyZ3NPNy1nMklTakQ0czhMVG13dmVLMW0wWmRhSm9qUEpHUnFucDVWclVGUkZpUVhGTzNIbnQ5Uy1JVnZrcVZmem9xNW5wcmx1bG5wNXJkUS10dnJBWFRoOTM1c1ZVSFJTbg?oc=5
+summary: Jeff Dean-led AI startup Discovery Loop raises $1.2 billion in seed round The Economic Times
+first_seen: '2026-12-03T21:34:07Z'
+last_seen: '2026-12-03T21:34:07Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMi6wFBVV95cUxNd3NTZXd5SmtoR21kZnhpVGJvUmhyeWlTRWVEcmF3TW52cE5Sc2Nnd2JsTHdLY3MtSHdjeXVKeXU5NU1saUJ0QUFOQkV0eERIZDNHbjhReGxQOTlTSklEUzJlWVNEcFVUX1J6bHJwMFRwMDhhRkxtU3R4TnY4Nk13cEZKNUF6Y0s1eEJoQjh5M0tMdDcwSFZaY3FKZzZpbTZNOHpyRUk5bDEwTnRENXROdG85YUpXZml5MS1jMjZ5RmtVWm9ZeVNHRTJRTUhKdGJod0I3V1BGc0JSWHlMSGZWYzV0VnUzWGdjSUtn0gHwAUFVX3lxTE9LR1p3X25ubDNNalNwTXp0YnZhZHZpM24xMFVWRVVpbEZRSF9ObmpSZTR6VUZQcDNSNERiYndGSWVjQTdFM3hzSTZhUlRoU09BU3dOU1NmakJ5VkhGQVZqdDJjekVUM05ocnJxZjhheGJjUHZSR0pSbEU0Z1JZM0NvY25oUFN4a1hlMFhmeEkyZ3NPNy1nMklTakQ0czhMVG13dmVLMW0wWmRhSm9qUEpHUnFucDVWclVGUkZpUVhGTzNIbnQ5Uy1JVnZrcVZmem9xNW5wcmx1bG5wNXJkUS10dnJBWFRoOTM1c1ZVSFJTbg?oc=5
+  seen_at: '2026-12-03T21:34:07Z'
+  metrics: {}
+  kind: news
+---
+
+# Jeff Dean-led AI startup Discovery Loop raises $1.2 billion in seed round
+
+Jeff Dean-led AI startup Discovery Loop raises $1.2 billion in seed round The Economic Times
+
+## 笔记
+
+

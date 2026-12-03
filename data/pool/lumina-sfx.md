@@ -21,16 +21,16 @@ canonical_url: https://luminabench.com/skills/lumina-sfx
 summary: An offline sound studio for coding agents. Shape a single keypress or layer a coastal storm from
   2,882 editable sound effects. Export WAVs for games, apps and videos.
 first_seen: '2026-11-28T03:55:23Z'
-last_seen: '2026-12-02T17:28:29Z'
+last_seen: '2026-12-03T21:33:32Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://luminabench.com/skills/lumina-sfx/
-  seen_at: '2026-12-02T17:28:29Z'
+  seen_at: '2026-12-03T21:33:32Z'
   metrics:
-    stars: 330
+    stars: 335
     forks: 17
     open_issues: 0
   kind: product

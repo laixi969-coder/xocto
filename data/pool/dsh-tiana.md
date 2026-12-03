@@ -20,17 +20,17 @@ url: https://github.com/tianacloud/dsh-tiana
 canonical_url: https://github.com/tianacloud/dsh-tiana
 summary: 在 DeepSeek Harness 中，无论是网页、数据库还是后端 API，都可以部署到 TianaCloud；也可以从丰富的模板开始开发并发布。
 first_seen: '2026-11-27T04:16:07Z'
-last_seen: '2026-12-02T17:28:29Z'
+last_seen: '2026-12-03T21:33:32Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/tianacloud/dsh-tiana
-  seen_at: '2026-12-02T17:28:29Z'
+  seen_at: '2026-12-03T21:33:32Z'
   metrics:
-    stars: 357
-    forks: 8
+    stars: 414
+    forks: 10
     open_issues: 0
   kind: product
 ---

@@ -21,18 +21,18 @@ canonical_url: https://artex-cc.com
 summary: Autonomous penetration testing platform for Claude Code. 65 MCP tools, dual-graph architecture,
   multi-instance coordination, web UI, recording proxy, and evidence capture.
 first_seen: '2026-11-28T03:55:23Z'
-last_seen: '2026-12-02T17:28:29Z'
+last_seen: '2026-12-03T21:33:32Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://artex-cc.com
-  seen_at: '2026-12-02T17:28:29Z'
+  seen_at: '2026-12-03T21:33:32Z'
   metrics:
-    stars: 428
-    forks: 168
-    open_issues: 51
+    stars: 434
+    forks: 173
+    open_issues: 43
   kind: product
 ---
 

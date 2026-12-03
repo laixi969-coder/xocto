@@ -20,17 +20,17 @@ url: https://planyourlayout.com/
 canonical_url: https://planyourlayout.com
 summary: Floor plans and 3D in the browser, no account, plans stay local
 first_seen: '2026-12-02T17:28:25Z'
-last_seen: '2026-12-02T17:28:25Z'
+last_seen: '2026-12-03T21:33:28Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://planyourlayout.com/
-  seen_at: '2026-12-02T17:28:25Z'
+  seen_at: '2026-12-03T21:33:28Z'
   metrics:
     points: 6
-    comments: 0
+    comments: 2
   kind: product
 ---
 
