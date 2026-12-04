@@ -20,17 +20,17 @@ url: https://mistral.ai/news/mistral-crash-dynamics/
 canonical_url: https://mistral.ai/news/mistral-crash-dynamics
 summary: aka Crashtral
 first_seen: '2026-12-03T21:33:28Z'
-last_seen: '2026-12-03T21:33:28Z'
+last_seen: '2026-12-04T11:04:08Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://mistral.ai/news/mistral-crash-dynamics/
-  seen_at: '2026-12-03T21:33:28Z'
+  seen_at: '2026-12-04T11:04:08Z'
   metrics:
-    points: 104
-    comments: 8
+    points: 164
+    comments: 15
   kind: news
 ---
 

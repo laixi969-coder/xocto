@@ -20,17 +20,17 @@ url: https://docs.didro.ai/sap-ui-automation/
 canonical_url: https://docs.didro.ai/sap-ui-automation
 summary: MCP server, CLI and SDK that let AI agents see and interact with SAP GUI, Web GUI and Fiori screens.
 first_seen: '2026-12-03T21:33:32Z'
-last_seen: '2026-12-03T21:33:32Z'
+last_seen: '2026-12-04T11:04:19Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://docs.didro.ai/sap-ui-automation/
-  seen_at: '2026-12-03T21:33:32Z'
+  seen_at: '2026-12-04T11:04:19Z'
   metrics:
-    stars: 50
-    forks: 11
+    stars: 58
+    forks: 13
     open_issues: 3
   kind: product
 ---

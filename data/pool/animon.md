@@ -20,16 +20,16 @@ url: https://github.com/TobyWang1996/animon
 canonical_url: https://github.com/TobyWang1996/animon
 summary: A character-based AI companion prototype with local memory and optional voice interaction.
 first_seen: '2026-11-21T03:13:53Z'
-last_seen: '2026-12-03T21:33:32Z'
+last_seen: '2026-12-04T11:04:19Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/TobyWang1996/animon
-  seen_at: '2026-12-03T21:33:32Z'
+  seen_at: '2026-12-04T11:04:19Z'
   metrics:
-    stars: 219
+    stars: 224
     forks: 0
     open_issues: 0
   kind: product

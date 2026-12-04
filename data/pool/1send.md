@@ -1,0 +1,41 @@
+---
+slug: 1send
+name: 1send
+builder: Lazar Lekic
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://www.producthunt.com/products/1send
+canonical_url: https://producthunt.com/products/1send
+summary: Let your app, or your AI agent, send email in one call
+first_seen: '2026-12-04T11:04:08Z'
+last_seen: '2026-12-04T11:04:08Z'
+status: pending_filter
+sources:
+- producthunt
+sightings:
+- source: producthunt
+  url: https://www.producthunt.com/products/1send
+  seen_at: '2026-12-04T11:04:08Z'
+  metrics: {}
+  kind: product
+---
+
+# 1send
+
+Let your app, or your AI agent, send email in one call
+
+## 笔记
+
+

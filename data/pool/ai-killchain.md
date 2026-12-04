@@ -20,17 +20,17 @@ url: https://ai-killchain.airwars.org
 canonical_url: https://ai-killchain.airwars.org
 summary: A fictional, and simplified, account of an AI-enabled attack
 first_seen: '2026-12-03T21:33:28Z'
-last_seen: '2026-12-03T21:33:28Z'
+last_seen: '2026-12-04T11:04:08Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://ai-killchain.airwars.org
-  seen_at: '2026-12-03T21:33:28Z'
+  seen_at: '2026-12-04T11:04:08Z'
   metrics:
-    points: 526
-    comments: 395
+    points: 541
+    comments: 432
   kind: news
 ---
 

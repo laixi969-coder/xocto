@@ -36,7 +36,7 @@ url: https://carbon.ms/self-hosted
 canonical_url: https://carbon.ms/self-hosted
 summary: An open-source manufacturing ERP/MES/QMS
 first_seen: '2026-09-24T00:45:17Z'
-last_seen: '2026-11-13T02:39:12Z'
+last_seen: '2026-12-04T11:04:46Z'
 status: pending_filter
 sources:
 - hackernews
@@ -101,6 +101,11 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE9WRzktT1l4ZTB4RnEwYUJUVEM1dEJlYXRHYzEwVXIwTUJZS2xabW1HNVNEajJDM0sySVpxRjVKN0pxMWdndnJDa3VDY0pOX3R5VWphLVN5cUVHNkwyaWlmZA?oc=5
   seen_at: '2026-11-13T02:39:12Z'
+  metrics: {}
+  kind: news
+- source: marketfeeds
+  url: https://tech.eu/2026/12/02/french-eu-carbon-trading-fintech-initiativ-raises-eur4m/
+  seen_at: '2026-12-04T11:04:46Z'
   metrics: {}
   kind: news
 ---

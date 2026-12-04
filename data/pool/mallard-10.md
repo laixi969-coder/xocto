@@ -20,16 +20,16 @@ url: https://huggingface.co/obitresearch/Obit-Mallard-1.0-27B
 canonical_url: https://huggingface.co/obitresearch/Obit-Mallard-1.0-27B
 summary: Qwen 3.8 with 5.2x smaller KV cache, similar performance
 first_seen: '2026-12-03T21:33:28Z'
-last_seen: '2026-12-03T21:33:28Z'
+last_seen: '2026-12-04T11:04:08Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://huggingface.co/obitresearch/Obit-Mallard-1.0-27B
-  seen_at: '2026-12-03T21:33:28Z'
+  seen_at: '2026-12-04T11:04:08Z'
   metrics:
-    points: 7
+    points: 9
     comments: 0
   kind: product
 ---

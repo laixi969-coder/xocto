@@ -21,7 +21,7 @@ canonical_url: https://blotato.com/contentskills
 summary: 'Content Skills for AI Agents: create videos, edit videos, full video editor, write scripts,
   100+ themes & effects, post to social media, and create DM automations to turn views into sales.'
 first_seen: '2026-11-25T04:54:21Z'
-last_seen: '2026-12-03T21:33:32Z'
+last_seen: '2026-12-04T11:04:19Z'
 status: pending_filter
 sources:
 - github
@@ -36,11 +36,11 @@ sightings:
   kind: product
 - source: github
   url: https://www.blotato.com
-  seen_at: '2026-12-03T21:33:32Z'
+  seen_at: '2026-12-04T11:04:19Z'
   metrics:
-    stars: 472
-    forks: 123
-    open_issues: 5
+    stars: 489
+    forks: 125
+    open_issues: 2
   kind: product
 ---
 

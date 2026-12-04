@@ -21,16 +21,16 @@ canonical_url: https://github.com/bhottu/cultiv-tiktok-ai-affiliate-platform
 summary: Platform SaaS berbasis AI untuk riset produk affiliate, analisis peluang, pembuatan konten promosi,
   video generation, dan otomasi workflow affiliate lintas kategori produk.
 first_seen: '2026-11-25T04:54:21Z'
-last_seen: '2026-11-29T03:03:34Z'
+last_seen: '2026-12-04T11:04:19Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/bhottu/cultiv-tiktok-ai-affiliate-platform
-  seen_at: '2026-11-29T03:03:34Z'
+  seen_at: '2026-12-04T11:04:19Z'
   metrics:
-    stars: 90
+    stars: 91
     forks: 25
     open_issues: 0
   kind: product

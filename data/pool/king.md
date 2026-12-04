@@ -20,11 +20,12 @@ url: https://kingminusman.com/
 canonical_url: https://kingminusman.com
 summary: Man + Woman = ?
 first_seen: '2026-11-28T03:55:19Z'
-last_seen: '2026-12-01T10:55:38Z'
+last_seen: '2026-12-04T11:04:46Z'
 status: pending_filter
 sources:
 - hackernews
 - officialfeeds
+- marketfeeds
 sightings:
 - source: hackernews
   url: https://kingminusman.com/
@@ -36,6 +37,11 @@ sightings:
 - source: officialfeeds
   url: https://about.fb.com/news/2026/11/king-shah-rukh-khan-at-house-of-instagram-storytelling-lessons-creative-risk-taking-and-a-new-song-release/
   seen_at: '2026-12-01T10:55:38Z'
+  metrics: {}
+  kind: news
+- source: marketfeeds
+  url: https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress
+  seen_at: '2026-12-04T11:04:46Z'
   metrics: {}
   kind: news
 ---

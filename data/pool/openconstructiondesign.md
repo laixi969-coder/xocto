@@ -21,17 +21,17 @@ canonical_url: https://openconstructiondesign.com
 summary: 'Free, open-source CAD-BIM editor in Rust that your AI can drive: drafts with Apply, IFC in/out,
   MCP, Lua, ERP link.'
 first_seen: '2026-11-25T04:54:21Z'
-last_seen: '2026-12-03T21:33:32Z'
+last_seen: '2026-12-04T11:04:19Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://openconstructiondesign.com
-  seen_at: '2026-12-03T21:33:32Z'
+  seen_at: '2026-12-04T11:04:19Z'
   metrics:
-    stars: 119
-    forks: 22
+    stars: 121
+    forks: 23
     open_issues: 1
   kind: product
 ---

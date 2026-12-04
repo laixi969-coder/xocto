@@ -21,17 +21,17 @@ canonical_url: https://holo.spot
 summary: The holographic materials of holo.spot for your own three.js scenes, made to be handed to an
   AI agent
 first_seen: '2026-11-30T03:27:21Z'
-last_seen: '2026-12-01T10:55:12Z'
+last_seen: '2026-12-04T11:04:19Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://www.holo.spot
-  seen_at: '2026-12-01T10:55:12Z'
+  seen_at: '2026-12-04T11:04:19Z'
   metrics:
-    stars: 245
-    forks: 21
+    stars: 257
+    forks: 23
     open_issues: 0
   kind: product
 ---

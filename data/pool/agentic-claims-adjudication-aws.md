@@ -21,16 +21,16 @@ canonical_url: https://anandapurva55.github.io/agentic-claims-adjudication-aws
 summary: 'Full-stack multi-agent AI for motor claims adjudication on AWS: Bedrock, Strands agents, QLoRA,
   RAG, MCP, AgentCore memory, guardrails, human in the loop. React, FastAPI, CDK.'
 first_seen: '2026-12-01T10:55:12Z'
-last_seen: '2026-12-03T21:33:32Z'
+last_seen: '2026-12-04T11:04:19Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://anandapurva55.github.io/agentic-claims-adjudication-aws/
-  seen_at: '2026-12-03T21:33:32Z'
+  seen_at: '2026-12-04T11:04:19Z'
   metrics:
-    stars: 148
+    stars: 160
     forks: 23
     open_issues: 3
   kind: product

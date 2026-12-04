@@ -22,17 +22,17 @@ summary: Self-hosted code review platform over GitLab, GitHub MRs/PRs. Prioritis
   review workspace, and AI review workflows that post inline findings back to the forge, using any OpenAI-compatible
   model you bring.
 first_seen: '2026-11-26T04:10:31Z'
-last_seen: '2026-11-30T03:27:21Z'
+last_seen: '2026-12-04T11:04:19Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://phonepe.github.io/arnold/
-  seen_at: '2026-11-30T03:27:21Z'
+  seen_at: '2026-12-04T11:04:19Z'
   metrics:
     stars: 49
-    forks: 10
+    forks: 11
     open_issues: 5
   kind: product
 ---

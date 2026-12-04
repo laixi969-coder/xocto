@@ -21,16 +21,16 @@ canonical_url: https://rogersgalih80.github.io/plugin-boutique-carbon-electra
 summary: 'Plugin Boutique Carbon Electra: subtractive synthesis plugin for Windows 10/11, with dual oscillators,
   analog-style filters, modulation matrix and arpeggiator for electronic music production and sound design.'
 first_seen: '2026-11-30T03:27:21Z'
-last_seen: '2026-12-03T21:33:32Z'
+last_seen: '2026-12-04T11:04:19Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://rogersgalih80.github.io/plugin-boutique-carbon-electra/
-  seen_at: '2026-12-03T21:33:32Z'
+  seen_at: '2026-12-04T11:04:19Z'
   metrics:
-    stars: 336
+    stars: 337
     forks: 0
     open_issues: 0
   kind: product

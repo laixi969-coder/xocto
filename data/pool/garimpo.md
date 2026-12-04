@@ -22,18 +22,18 @@ summary: 'Prospecção open source do Google Maps ao Pix: acha negócios no Maps
   o nome de cada um, conversa no WhatsApp e cobra por Pix, Mercado Pago ou Stripe. Pagou, fecha sozinho.
   Roda no seu PC, VPS ou Vercel, com API para agentes (Claude Code, Codex, n8n).'
 first_seen: '2026-11-26T04:10:31Z'
-last_seen: '2026-12-03T21:33:32Z'
+last_seen: '2026-12-04T11:04:19Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://mamaevireidev.com.br
-  seen_at: '2026-12-03T21:33:32Z'
+  seen_at: '2026-12-04T11:04:19Z'
   metrics:
-    stars: 406
-    forks: 118
-    open_issues: 1
+    stars: 415
+    forks: 121
+    open_issues: 8
   kind: product
 ---
 

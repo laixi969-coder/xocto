@@ -20,7 +20,7 @@ url: https://futurism.com/artificial-intelligence/amazon-ai-division-failure-nov
 canonical_url: https://futurism.com/artificial-intelligence/amazon-ai-division-failure-nova
 summary: Amazon Is Gutting Its AI Division After Sustained Failure
 first_seen: '2026-10-28T01:22:30Z'
-last_seen: '2026-10-29T01:48:26Z'
+last_seen: '2026-12-04T11:04:08Z'
 status: pending_filter
 sources:
 - hackernews
@@ -31,6 +31,13 @@ sightings:
   metrics:
     points: 369
     comments: 283
+  kind: news
+- source: hackernews
+  url: https://futurism.com/artificial-intelligence/openai-financial-trouble
+  seen_at: '2026-12-04T11:04:08Z'
+  metrics:
+    points: 231
+    comments: 190
   kind: news
 ---
 

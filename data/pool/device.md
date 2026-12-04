@@ -20,7 +20,7 @@ url: https://devicedaw.github.io/
 canonical_url: https://devicedaw.github.io
 summary: a free open-source DAW for Mac, Windows and Linux
 first_seen: '2026-12-01T10:55:09Z'
-last_seen: '2026-12-03T21:34:00Z'
+last_seen: '2026-12-04T11:04:45Z'
 status: pending_filter
 sources:
 - hackernews
@@ -46,6 +46,11 @@ sightings:
 - source: officialfeeds
   url: https://www.meta.com/blog/meet-muse-charm-the-first-device-made-for-your-muse/
   seen_at: '2026-12-03T21:34:00Z'
+  metrics: {}
+  kind: news
+- source: officialfeeds
+  url: https://huggingface.co/blog/qwen4
+  seen_at: '2026-12-04T11:04:45Z'
   metrics: {}
   kind: news
 ---

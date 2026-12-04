@@ -21,18 +21,18 @@ canonical_url: https://reels.lumtek.net
 summary: 'Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16
   MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents.'
 first_seen: '2026-11-29T03:03:34Z'
-last_seen: '2026-12-03T21:33:32Z'
+last_seen: '2026-12-04T11:04:19Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://reels.lumtek.net
-  seen_at: '2026-12-03T21:33:32Z'
+  seen_at: '2026-12-04T11:04:19Z'
   metrics:
-    stars: 472
-    forks: 181
-    open_issues: 0
+    stars: 508
+    forks: 195
+    open_issues: 1
   kind: product
 ---
 

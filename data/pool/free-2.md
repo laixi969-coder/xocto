@@ -20,7 +20,7 @@ url: https://seenshot.app/
 canonical_url: https://seenshot.app
 summary: Fast Screenshot App for macOS with One-Click Screenshot Sharing
 first_seen: '2026-08-31T09:56:22Z'
-last_seen: '2026-12-03T21:34:00Z'
+last_seen: '2026-12-04T11:04:45Z'
 status: pending_filter
 sources:
 - hackernews
@@ -232,6 +232,11 @@ sightings:
 - source: officialfeeds
   url: https://vercel.com/changelog/fish-audio-s3-pro-and-transcribe-2-pro-now-available-on-ai-gateway-for-free
   seen_at: '2026-12-03T21:34:00Z'
+  metrics: {}
+  kind: news
+- source: officialfeeds
+  url: https://machinelearning.apple.com/research/informative-point-selection
+  seen_at: '2026-12-04T11:04:45Z'
   metrics: {}
   kind: news
 ---

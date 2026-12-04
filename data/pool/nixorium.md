@@ -20,17 +20,17 @@ url: https://github.com/giovantenne/nixorium
 canonical_url: https://github.com/giovantenne/nixorium
 summary: NixOS fleet management, in daily use in my school's labs
 first_seen: '2026-12-03T21:33:28Z'
-last_seen: '2026-12-03T21:33:28Z'
+last_seen: '2026-12-04T11:04:08Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://github.com/giovantenne/nixorium
-  seen_at: '2026-12-03T21:33:28Z'
+  seen_at: '2026-12-04T11:04:08Z'
   metrics:
-    points: 104
-    comments: 38
+    points: 139
+    comments: 52
   kind: product
 ---
 

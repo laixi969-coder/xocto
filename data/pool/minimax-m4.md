@@ -20,17 +20,17 @@ url: https://github.com/MiniMax-AI/MiniMax-M4
 canonical_url: https://github.com/MiniMax-AI/MiniMax-M4
 summary: an open-weight, natively multimodal Mixture-of-Experts (MoE) model
 first_seen: '2026-12-03T21:33:28Z'
-last_seen: '2026-12-03T21:33:28Z'
+last_seen: '2026-12-04T11:04:08Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://github.com/MiniMax-AI/MiniMax-M4
-  seen_at: '2026-12-03T21:33:28Z'
+  seen_at: '2026-12-04T11:04:08Z'
   metrics:
-    points: 336
-    comments: 112
+    points: 510
+    comments: 170
   kind: news
 ---
 

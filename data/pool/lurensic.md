@@ -20,16 +20,16 @@ url: https://lurensic.com
 canonical_url: https://lurensic.com
 summary: Deception-based defence against AI-driven attacks
 first_seen: '2026-11-27T04:16:07Z'
-last_seen: '2026-12-03T21:33:32Z'
+last_seen: '2026-12-04T11:04:19Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://lurensic.com
-  seen_at: '2026-12-03T21:33:32Z'
+  seen_at: '2026-12-04T11:04:19Z'
   metrics:
-    stars: 229
+    stars: 227
     forks: 58
     open_issues: 0
   kind: product

@@ -22,16 +22,16 @@ summary: A deep-dive FinOps guide on protecting metered AI agent workflows again
   and runaway auto-topup charges using CoreGold US-issued virtual cards, USDT (TRC20) funding, and Apple
   Pay / Google Pay tokenization.
 first_seen: '2026-11-25T04:54:21Z'
-last_seen: '2026-12-01T10:55:12Z'
+last_seen: '2026-12-04T11:04:19Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/kristofermeyer9-cloud/coregold-usdt-vcc-agentic-ai-billing-finops-deep-dive
-  seen_at: '2026-12-01T10:55:12Z'
+  seen_at: '2026-12-04T11:04:19Z'
   metrics:
-    stars: 113
+    stars: 120
     forks: 0
     open_issues: 0
   kind: product

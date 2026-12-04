@@ -21,16 +21,16 @@ canonical_url: https://github.com/PROROBLOX43/roblox-devkit-ai
 summary: 'Claude Code toolkit for building Roblox games: 19 skills, 15 agents, a Luau safety hook and
   a local MCP server with Studio MCP and Blender workflows.'
 first_seen: '2026-12-03T21:33:32Z'
-last_seen: '2026-12-03T21:33:32Z'
+last_seen: '2026-12-04T11:04:19Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/PROROBLOX43/roblox-devkit-ai
-  seen_at: '2026-12-03T21:33:32Z'
+  seen_at: '2026-12-04T11:04:19Z'
   metrics:
-    stars: 52
+    stars: 53
     forks: 1
     open_issues: 0
   kind: product

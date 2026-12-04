@@ -20,17 +20,17 @@ url: https://peakcut.haziqqasmi.com
 canonical_url: https://peakcut.haziqqasmi.com
 summary: AI clipping for long videos and live streams. Self-hosted, bring your own AI key.
 first_seen: '2026-12-01T10:55:12Z'
-last_seen: '2026-12-03T21:33:32Z'
+last_seen: '2026-12-04T11:04:19Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://peakcut.haziqqasmi.com
-  seen_at: '2026-12-03T21:33:32Z'
+  seen_at: '2026-12-04T11:04:19Z'
   metrics:
-    stars: 2175
-    forks: 636
+    stars: 2184
+    forks: 638
     open_issues: 78
   kind: product
 ---

@@ -21,16 +21,16 @@ canonical_url: https://github.com/Adjureee/mcp-bench
 summary: Deterministic conformance, security, tool-poisoning, and token-bloat benchmark runner for Model
   Context Protocol (MCP) servers
 first_seen: '2026-12-01T10:55:12Z'
-last_seen: '2026-12-03T21:33:32Z'
+last_seen: '2026-12-04T11:04:19Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/Adjureee/mcp-bench
-  seen_at: '2026-12-03T21:33:32Z'
+  seen_at: '2026-12-04T11:04:19Z'
   metrics:
-    stars: 56
+    stars: 57
     forks: 0
     open_issues: 0
   kind: product

@@ -20,17 +20,17 @@ url: https://arktype.io/docs/blog/3.0
 canonical_url: https://arktype.io/docs/blog/3.0
 summary: Set-theoretic precompiled TS validator
 first_seen: '2026-12-03T21:33:28Z'
-last_seen: '2026-12-03T21:33:28Z'
+last_seen: '2026-12-04T11:04:08Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://arktype.io/docs/blog/3.0
-  seen_at: '2026-12-03T21:33:28Z'
+  seen_at: '2026-12-04T11:04:08Z'
   metrics:
-    points: 26
-    comments: 3
+    points: 44
+    comments: 13
   kind: news
 ---
 

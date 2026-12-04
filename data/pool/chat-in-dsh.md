@@ -21,18 +21,18 @@ canonical_url: https://github.com/YinkaiYu/chat-in-dsh
 summary: 在 DeepSeek Harness 里使用 DeepSeek 网页版聊天 | The authentic DeepSeek web chat inside DeepSeek Harness
   (DSH).
 first_seen: '2026-11-23T02:46:00Z'
-last_seen: '2026-12-03T21:33:32Z'
+last_seen: '2026-12-04T11:04:19Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/YinkaiYu/chat-in-dsh
-  seen_at: '2026-12-03T21:33:32Z'
+  seen_at: '2026-12-04T11:04:19Z'
   metrics:
     stars: 52
-    forks: 4
-    open_issues: 0
+    forks: 5
+    open_issues: 2
   kind: product
 ---
 

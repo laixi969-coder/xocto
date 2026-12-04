@@ -21,18 +21,18 @@ canonical_url: https://github.com/capture0x/redwitness
 summary: 'AI penetration testing platform: find prompt injection, jailbreaks, data leaks and poisoned
   MCP tools in LLM apps, RAG and agents. Signed scopes, replay-verified evidence, client-ready reports.'
 first_seen: '2026-12-01T10:55:12Z'
-last_seen: '2026-12-03T21:33:32Z'
+last_seen: '2026-12-04T11:04:19Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/capture0x/redwitness
-  seen_at: '2026-12-03T21:33:32Z'
+  seen_at: '2026-12-04T11:04:19Z'
   metrics:
-    stars: 122
-    forks: 36
-    open_issues: 0
+    stars: 125
+    forks: 37
+    open_issues: 10
   kind: product
 ---
 

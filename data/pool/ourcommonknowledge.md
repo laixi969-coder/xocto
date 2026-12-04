@@ -20,17 +20,17 @@ url: https://ourcommonknowledge.com
 canonical_url: https://ourcommonknowledge.com
 summary: Free PDF road maps of all of the US, Canada, and Mexico in 3.6 GB
 first_seen: '2026-12-03T21:33:28Z'
-last_seen: '2026-12-03T21:33:28Z'
+last_seen: '2026-12-04T11:04:08Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://ourcommonknowledge.com
-  seen_at: '2026-12-03T21:33:28Z'
+  seen_at: '2026-12-04T11:04:08Z'
   metrics:
-    points: 9
-    comments: 1
+    points: 11
+    comments: 3
   kind: product
 ---
 
