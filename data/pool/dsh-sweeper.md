@@ -21,16 +21,16 @@ canonical_url: https://github.com/Dushiqi1987/dsh-sweeper
 summary: 'DSH plugin: audit and safely clean up what tool execution leaves behind in your sessions. Report-only
   by default, everything removable is restorable.'
 first_seen: '2026-12-01T10:55:12Z'
-last_seen: '2026-12-04T11:04:19Z'
+last_seen: '2026-12-05T03:39:33Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/Dushiqi1987/dsh-sweeper
-  seen_at: '2026-12-04T11:04:19Z'
+  seen_at: '2026-12-05T03:39:33Z'
   metrics:
-    stars: 100
+    stars: 102
     forks: 1
     open_issues: 1
   kind: product

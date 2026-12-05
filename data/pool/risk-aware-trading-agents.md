@@ -23,7 +23,7 @@ summary: 'AI trading agents for US stocks with news backtesting that can''t see 
   a look-ahead check on every run, LLM agents over MCP, and paper/live trading on 10 brokers. 风险感知美股交易智能体
   · 新闻回测 · LLM 榜单'
 first_seen: '2026-11-22T02:14:43Z'
-last_seen: '2026-12-04T11:04:19Z'
+last_seen: '2026-12-05T03:39:33Z'
 status: pending_filter
 sources:
 - github
@@ -38,10 +38,10 @@ sightings:
   kind: product
 - source: github
   url: https://jackson-cmd.github.io/claude-multi-desktop/
-  seen_at: '2026-12-04T11:04:19Z'
+  seen_at: '2026-12-05T03:39:33Z'
   metrics:
-    stars: 588
-    forks: 31
+    stars: 589
+    forks: 32
     open_issues: 0
   kind: product
 - source: github

@@ -21,18 +21,18 @@ canonical_url: https://lastwhisper.dev/en/zen-of-harness-engineering/cospan-intr
 summary: Unified coding agent orchestration — CLI, plugin & MCP for async delegation and programmable
   workflows across Antigravity, Codex, Claude Code, DeepSeek Harness, and Grok.
 first_seen: '2026-12-03T21:33:32Z'
-last_seen: '2026-12-04T11:04:19Z'
+last_seen: '2026-12-05T03:39:33Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://lastwhisper.dev/en/zen-of-harness-engineering/cospan-intro/
-  seen_at: '2026-12-04T11:04:19Z'
+  seen_at: '2026-12-05T03:39:33Z'
   metrics:
-    stars: 175
-    forks: 14
-    open_issues: 6
+    stars: 183
+    forks: 16
+    open_issues: 7
   kind: product
 ---
 

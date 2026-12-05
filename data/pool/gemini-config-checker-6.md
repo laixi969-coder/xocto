@@ -21,16 +21,16 @@ canonical_url: https://github.com/WharfBoulderColander/Gemini-Config-Checker-
 summary: 'Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in
   browser check, anti-DPI, Windows/macOS/Linux/Android)'
 first_seen: '2026-11-16T02:08:21Z'
-last_seen: '2026-11-30T03:27:21Z'
+last_seen: '2026-12-05T03:39:33Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/WharfBoulderColander/Gemini-Config-Checker-
-  seen_at: '2026-11-30T03:27:21Z'
+  seen_at: '2026-12-05T03:39:33Z'
   metrics:
-    stars: 253
+    stars: 252
     forks: 0
     open_issues: 0
   kind: product

@@ -20,7 +20,7 @@ url: https://www.noemamag.com/the-mythology-of-conscious-ai/
 canonical_url: https://noemamag.com/the-mythology-of-conscious-ai
 summary: The Mythology of Conscious AI
 first_seen: '2026-11-23T02:45:56Z'
-last_seen: '2026-12-04T11:04:08Z'
+last_seen: '2026-12-05T03:39:29Z'
 status: pending_filter
 sources:
 - hackernews
@@ -34,10 +34,10 @@ sightings:
   kind: news
 - source: hackernews
   url: https://www.noemamag.com/intellectual-debt-after-generative-ai/
-  seen_at: '2026-12-04T11:04:08Z'
+  seen_at: '2026-12-05T03:39:29Z'
   metrics:
-    points: 180
-    comments: 158
+    points: 507
+    comments: 354
   kind: news
 ---
 

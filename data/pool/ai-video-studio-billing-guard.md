@@ -20,14 +20,14 @@ url: https://app.coregold.io/signup?invite_code=ADvlj9b
 canonical_url: https://app.coregold.io/signup?invite_code=ADvlj9b
 summary: Sora、Runway Gen-3 与 Midjourney 大额订阅专属卡：防跨境风控拦截、多账号渲染连坐与忘记取消续费。
 first_seen: '2026-11-11T01:56:55Z'
-last_seen: '2026-12-04T11:04:19Z'
+last_seen: '2026-12-05T03:39:33Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://app.coregold.io/signup?invite_code=ADvlj9b
-  seen_at: '2026-12-04T11:04:19Z'
+  seen_at: '2026-12-05T03:39:33Z'
   metrics:
     stars: 59
     forks: 0

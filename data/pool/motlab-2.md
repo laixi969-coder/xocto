@@ -21,18 +21,18 @@ canonical_url: https://motlab.dev
 summary: 'Video as code: canvas scenes rendered with WebCodecs in headless Chrome, a review viewer, and
   agent skills that build the video from your references.'
 first_seen: '2026-11-29T03:03:34Z'
-last_seen: '2026-12-04T11:04:19Z'
+last_seen: '2026-12-05T03:39:33Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://motlab.dev
-  seen_at: '2026-12-04T11:04:19Z'
+  seen_at: '2026-12-05T03:39:33Z'
   metrics:
-    stars: 681
+    stars: 682
     forks: 74
-    open_issues: 1
+    open_issues: 0
   kind: product
 ---
 

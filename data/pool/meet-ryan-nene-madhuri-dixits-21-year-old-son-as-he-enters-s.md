@@ -1,0 +1,43 @@
+---
+slug: meet-ryan-nene-madhuri-dixits-21-year-old-son-as-he-enters-s
+name: Meet Ryan Nene, Madhuri Dixit's 21-year-old son, as he enters Silicon Valley, gets Y Combinator
+  backing f
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMikwJBVV95cUxOX0stUjlkeE1yOTdRS2Vqc2xyUTIwci1xVXYwTlZfeVh5Q1NOQ2hjRHdDUWJ3bU9mZkd4c2o0Zl9ETWt3NWUza0ZabjZZUUF5Umo0dUluVURxQUxpYU1tUlVwYm44djI4V0w4bjczMTJVOHM5NlFWM3hOUmwzT2hZSHpULW81bkpma3FwN2Z0UERxVktjQ3ZodVlGc2RDSmxseThpNVFuVGp4Mlc0eHFuYUhhamdJbHcyeEk3WU1TUzFSQWM4VDAxSGpqOFEwNWhRVDJoUXFyNW9iMmRfME5qZzRGMVFqSS1nM210X041SVlKYXZVeUN2WDVXXy1aOWJPeUJoZVAySGJWTFJ0TGtPX1E3MNIBmAJBVV95cUxOM1hFVG5IQ1VOX1JSeXgtUy1MTDhnYXFrMXprS3BVQ09uMkJ2cVdJRVJlSi15azZ6TV9DellxNGFVSjByWE5zOGFock1ETzg4WHhhWXJrTWx0eWpWMG1ybU1TVm52d1VobkFaVmtJYTMyeVpqdGZvZk93MWotWVBNSFBwWld6cE1va1pCSV8xNzcyMzZyM2cxX2JMRXB0bDZIOVoyRFF3U1FoRnJaQmxjeG53bmJhUHlZYXlMQkxMM0NVaVdWbE1YbFRIbmNQQ3FrQXptUk9ieFhGNDc1NWJHWnJMZ2xhZjJLRnZLT2UzLUQ2bkhnOGJvVjF1SjA4Rk1MVGNkYnVQcHBIdG1BRWVMWTlRY2JweXkw?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMikwJBVV95cUxOX0stUjlkeE1yOTdRS2Vqc2xyUTIwci1xVXYwTlZfeVh5Q1NOQ2hjRHdDUWJ3bU9mZkd4c2o0Zl9ETWt3NWUza0ZabjZZUUF5Umo0dUluVURxQUxpYU1tUlVwYm44djI4V0w4bjczMTJVOHM5NlFWM3hOUmwzT2hZSHpULW81bkpma3FwN2Z0UERxVktjQ3ZodVlGc2RDSmxseThpNVFuVGp4Mlc0eHFuYUhhamdJbHcyeEk3WU1TUzFSQWM4VDAxSGpqOFEwNWhRVDJoUXFyNW9iMmRfME5qZzRGMVFqSS1nM210X041SVlKYXZVeUN2WDVXXy1aOWJPeUJoZVAySGJWTFJ0TGtPX1E3MNIBmAJBVV95cUxOM1hFVG5IQ1VOX1JSeXgtUy1MTDhnYXFrMXprS3BVQ09uMkJ2cVdJRVJlSi15azZ6TV9DellxNGFVSjByWE5zOGFock1ETzg4WHhhWXJrTWx0eWpWMG1ybU1TVm52d1VobkFaVmtJYTMyeVpqdGZvZk93MWotWVBNSFBwWld6cE1va1pCSV8xNzcyMzZyM2cxX2JMRXB0bDZIOVoyRFF3U1FoRnJaQmxjeG53bmJhUHlZYXlMQkxMM0NVaVdWbE1YbFRIbmNQQ3FrQXptUk9ieFhGNDc1NWJHWnJMZ2xhZjJLRnZLT2UzLUQ2bkhnOGJvVjF1SjA4Rk1MVGNkYnVQcHBIdG1BRWVMWTlRY2JweXkw?oc=5
+summary: Meet Ryan Nene, Madhuri Dixit's 21-year-old son, as he enters Silicon Valley, gets Y Combinator
+  backing f The Times of India
+first_seen: '2026-12-05T03:40:05Z'
+last_seen: '2026-12-05T03:40:05Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMikwJBVV95cUxOX0stUjlkeE1yOTdRS2Vqc2xyUTIwci1xVXYwTlZfeVh5Q1NOQ2hjRHdDUWJ3bU9mZkd4c2o0Zl9ETWt3NWUza0ZabjZZUUF5Umo0dUluVURxQUxpYU1tUlVwYm44djI4V0w4bjczMTJVOHM5NlFWM3hOUmwzT2hZSHpULW81bkpma3FwN2Z0UERxVktjQ3ZodVlGc2RDSmxseThpNVFuVGp4Mlc0eHFuYUhhamdJbHcyeEk3WU1TUzFSQWM4VDAxSGpqOFEwNWhRVDJoUXFyNW9iMmRfME5qZzRGMVFqSS1nM210X041SVlKYXZVeUN2WDVXXy1aOWJPeUJoZVAySGJWTFJ0TGtPX1E3MNIBmAJBVV95cUxOM1hFVG5IQ1VOX1JSeXgtUy1MTDhnYXFrMXprS3BVQ09uMkJ2cVdJRVJlSi15azZ6TV9DellxNGFVSjByWE5zOGFock1ETzg4WHhhWXJrTWx0eWpWMG1ybU1TVm52d1VobkFaVmtJYTMyeVpqdGZvZk93MWotWVBNSFBwWld6cE1va1pCSV8xNzcyMzZyM2cxX2JMRXB0bDZIOVoyRFF3U1FoRnJaQmxjeG53bmJhUHlZYXlMQkxMM0NVaVdWbE1YbFRIbmNQQ3FrQXptUk9ieFhGNDc1NWJHWnJMZ2xhZjJLRnZLT2UzLUQ2bkhnOGJvVjF1SjA4Rk1MVGNkYnVQcHBIdG1BRWVMWTlRY2JweXkw?oc=5
+  seen_at: '2026-12-05T03:40:05Z'
+  metrics: {}
+  kind: news
+---
+
+# Meet Ryan Nene, Madhuri Dixit's 21-year-old son, as he enters Silicon Valley, gets Y Combinator backing f
+
+Meet Ryan Nene, Madhuri Dixit's 21-year-old son, as he enters Silicon Valley, gets Y Combinator backing f The Times of India
+
+## 笔记
+
+

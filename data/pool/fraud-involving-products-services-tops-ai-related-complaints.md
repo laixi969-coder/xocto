@@ -1,0 +1,41 @@
+---
+slug: fraud-involving-products-services-tops-ai-related-complaints
+name: Fraud involving products, services tops AI-related complaints — CICC
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWFpFNTFyVURMX3ZtVTNrOVltZlhodnpjcWcxdlNubFZSZndVXzRyWmttMGNYNDhxenM3QkVGbVBMa0VXcnczX2lENDNjRzVuYURuOHBheGg5Zl9JeHJYNER3QkhyUVAtMTJrLWdHMjNoMjdRcC1pU1gwNzNVUjZxcGk5Rm1EaDU3N09BMldZZ3BVZ1ZreGMtdFdyNHo4VUJnVXNXVTV5SUlJaVdvcEdNTS1tUkV5dUcxYmtr0gHCAUFVX3lxTE9JX0dQT2xiNWdCT3c2T1NNX3ZQV0FkbGtvQ3pCTFdxVm53UGlzTC10WXNNcnE0Ni1sV1JFVGlKWXVHNG02QWIxbUtJOXlrZ3AyaVQyOVNmSUdKV2VRMlotVFB1MnlURlJndGVUVTkwYlNCT19QcGdMcDYxMVh1UHBjMWJyMW5YOHdhcnA1eklJcnZlbG84bHAzQ0hwdU9zYXFiWVlNakhzRTk2MWRIX0NJdXdKRWtsLVdiWjVzem1VbDhn?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWFpFNTFyVURMX3ZtVTNrOVltZlhodnpjcWcxdlNubFZSZndVXzRyWmttMGNYNDhxenM3QkVGbVBMa0VXcnczX2lENDNjRzVuYURuOHBheGg5Zl9JeHJYNER3QkhyUVAtMTJrLWdHMjNoMjdRcC1pU1gwNzNVUjZxcGk5Rm1EaDU3N09BMldZZ3BVZ1ZreGMtdFdyNHo4VUJnVXNXVTV5SUlJaVdvcEdNTS1tUkV5dUcxYmtr0gHCAUFVX3lxTE9JX0dQT2xiNWdCT3c2T1NNX3ZQV0FkbGtvQ3pCTFdxVm53UGlzTC10WXNNcnE0Ni1sV1JFVGlKWXVHNG02QWIxbUtJOXlrZ3AyaVQyOVNmSUdKV2VRMlotVFB1MnlURlJndGVUVTkwYlNCT19QcGdMcDYxMVh1UHBjMWJyMW5YOHdhcnA1eklJcnZlbG84bHAzQ0hwdU9zYXFiWVlNakhzRTk2MWRIX0NJdXdKRWtsLVdiWjVzem1VbDhn?oc=5
+summary: Fraud involving products, services tops AI-related complaints — CICC Philstar.com
+first_seen: '2026-12-05T03:40:05Z'
+last_seen: '2026-12-05T03:40:05Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWFpFNTFyVURMX3ZtVTNrOVltZlhodnpjcWcxdlNubFZSZndVXzRyWmttMGNYNDhxenM3QkVGbVBMa0VXcnczX2lENDNjRzVuYURuOHBheGg5Zl9JeHJYNER3QkhyUVAtMTJrLWdHMjNoMjdRcC1pU1gwNzNVUjZxcGk5Rm1EaDU3N09BMldZZ3BVZ1ZreGMtdFdyNHo4VUJnVXNXVTV5SUlJaVdvcEdNTS1tUkV5dUcxYmtr0gHCAUFVX3lxTE9JX0dQT2xiNWdCT3c2T1NNX3ZQV0FkbGtvQ3pCTFdxVm53UGlzTC10WXNNcnE0Ni1sV1JFVGlKWXVHNG02QWIxbUtJOXlrZ3AyaVQyOVNmSUdKV2VRMlotVFB1MnlURlJndGVUVTkwYlNCT19QcGdMcDYxMVh1UHBjMWJyMW5YOHdhcnA1eklJcnZlbG84bHAzQ0hwdU9zYXFiWVlNakhzRTk2MWRIX0NJdXdKRWtsLVdiWjVzem1VbDhn?oc=5
+  seen_at: '2026-12-05T03:40:05Z'
+  metrics: {}
+  kind: news
+---
+
+# Fraud involving products, services tops AI-related complaints — CICC
+
+Fraud involving products, services tops AI-related complaints — CICC Philstar.com
+
+## 笔记
+
+

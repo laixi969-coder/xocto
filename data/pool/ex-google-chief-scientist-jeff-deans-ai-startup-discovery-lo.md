@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMixgFBVV95cUxPc2ZGZ3B2LWY0
 summary: Ex-Google chief scientist Jeff Dean's AI startup Discovery Loop raises $1.2 billion in seed round
   Reuters
 first_seen: '2026-12-03T21:34:07Z'
-last_seen: '2026-12-03T21:34:07Z'
+last_seen: '2026-12-05T03:40:05Z'
 status: pending_filter
 sources:
 - newssearch
@@ -34,6 +34,11 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMi-gFBVV95cUxPY0JzdEJZT05PeV9YWUVTOTN1M043YU81YWJMSXFXRTRSY200VnJLc3dFc3ZzYXFYbS1Kbmg1Skp2Zkl0Zm1lWjJ2ZS1GTHZpZFJDbzJjQ3Fvb3N2SlhyeFNuWENhc3hCbnZ0cXpzWUVRa2sxUDJhX3AzWHBNa3hnNXhJeXdFQUM3UWY3SkY3UlctQlJjcnZaaklQbWJpUW05T19QY0dObkE2Nm5GekZjYzNhRkE3YTlFTk9XUGRnV21uMnprZVJUV3FSTmZhQ3g5QmNxa0g5eTQyTlFpRFlDbkNlQ3l1Tm41b2xCX3pVU2lZVE4xb0hBZi1B?oc=5
   seen_at: '2026-12-03T21:34:07Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMikgJBVV95cUxPNE91bnpSSEljSW5XeUsyQmN1R3JrSV9oekZlWUlicGUzd1ZRWU1MOWNMT3FSdDlWWklsaHpoRy0ybk5YcTBoZGNNWXVjSWhVR0IwN1AyamNEWFJqT25wYnhvaEZqaEJVb0xhUEx3QlFRQUQ1UnlQNEJjU2Ryc3JtUDN4ZGVTei13Y0hxeGtXSmoydmhvWkYxRl9yekdsZWdmWWxnRk9TckNwSG14cUF6aThrMjMwdkM5RlpLbmxrcGhESzRjVmZXa1NWZWs1T1JZaC05Ri1MQ2JGN2JaX05SSzRmSEtsTWlIanExcGFxT09TOUlNSU9XMnN0TlY2TWgxN0FGNlR0RWZtVVFpcnV4MFlR?oc=5
+  seen_at: '2026-12-05T03:40:05Z'
   metrics: {}
   kind: news
 ---

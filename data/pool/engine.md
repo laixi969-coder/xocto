@@ -30,7 +30,7 @@ url: https://engine.tastelabs.com/
 canonical_url: https://engine.tastelabs.com
 summary: The Brand API, a taste tool for agents
 first_seen: '2026-09-15T18:45:31Z'
-last_seen: '2026-11-20T03:16:26Z'
+last_seen: '2026-12-05T03:40:05Z'
 status: pending_filter
 sources:
 - hackernews
@@ -123,6 +123,11 @@ sightings:
 - source: marketfeeds
   url: https://news.crunchbase.com/startups/blue-economy-technology-defense-energy-onetti-mind-the-bridge/
   seen_at: '2026-11-20T03:16:26Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMiXkFVX3lxTE5yVVB0VG5RRDNyX24tUU1zLUxaNTI3RnJoZ2hwd0FVYUVIYjA5ZjliYVdBWWxEbk82aDBWeWtlQTVuOTZEVjY3elNsN3FRSTR1bGZpMmlMVXZ1S2NhVlE?oc=5
+  seen_at: '2026-12-05T03:40:05Z'
   metrics: {}
   kind: news
 ---

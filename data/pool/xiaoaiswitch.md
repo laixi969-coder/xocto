@@ -20,17 +20,17 @@ url: https://github.com/SeimoDev/XiaoAiSwitch
 canonical_url: https://github.com/SeimoDev/XiaoAiSwitch
 summary: LSPosed module for switching XiaoAi chat, voice, image, and device-control AI providers
 first_seen: '2026-12-02T17:28:29Z'
-last_seen: '2026-12-02T17:28:29Z'
+last_seen: '2026-12-05T03:39:33Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/SeimoDev/XiaoAiSwitch
-  seen_at: '2026-12-02T17:28:29Z'
+  seen_at: '2026-12-05T03:39:33Z'
   metrics:
     stars: 40
-    forks: 4
+    forks: 5
     open_issues: 0
   kind: product
 ---

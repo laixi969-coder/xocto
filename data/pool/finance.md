@@ -20,17 +20,17 @@ url: https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first
 canonical_url: https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html
 summary: Goldman Sachs is seeing the first signs of AI taking American jobs
 first_seen: '2026-12-03T21:33:28Z'
-last_seen: '2026-12-04T11:04:08Z'
+last_seen: '2026-12-05T03:39:29Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html
-  seen_at: '2026-12-04T11:04:08Z'
+  seen_at: '2026-12-05T03:39:29Z'
   metrics:
-    points: 111
-    comments: 96
+    points: 116
+    comments: 102
   kind: news
 ---
 

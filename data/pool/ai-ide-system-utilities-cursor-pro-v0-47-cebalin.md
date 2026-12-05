@@ -20,16 +20,16 @@ url: https://github.com/abderrahmanefrih51-sys/ai-ide-system-utilities-cursor-pr
 canonical_url: https://github.com/abderrahmanefrih51-sys/ai-ide-system-utilities-cursor-pro-v0-47-cebalin
 summary: Modular utility toolkit for AI-assisted IDE workflows and Cursor Pro environments.
 first_seen: '2026-11-28T03:55:23Z'
-last_seen: '2026-12-03T21:33:32Z'
+last_seen: '2026-12-05T03:39:33Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/abderrahmanefrih51-sys/ai-ide-system-utilities-cursor-pro-v0-47-cebalin
-  seen_at: '2026-12-03T21:33:32Z'
+  seen_at: '2026-12-05T03:39:33Z'
   metrics:
-    stars: 175
+    stars: 174
     forks: 0
     open_issues: 0
   kind: product

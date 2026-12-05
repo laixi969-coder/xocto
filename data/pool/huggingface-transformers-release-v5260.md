@@ -107,16 +107,16 @@ summary: "## New Model additions\r\n\r\n### Qwen4\r\n\r\n<img width=\"4096\" hei
   \ v6 and flash-attn4 v2 (#51587)\r\n* @eustlb\r\n    * Add Liquid Codec (#50987)\r\n    * [ALM] allow\
   \ inputs_embeds + input_features (#51492)"
 first_seen: '2026-12-04T11:04:19Z'
-last_seen: '2026-12-04T11:04:19Z'
+last_seen: '2026-12-05T03:39:33Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/huggingface/transformers/releases/tag/v5.26.0
-  seen_at: '2026-12-04T11:04:19Z'
+  seen_at: '2026-12-05T03:39:33Z'
   metrics:
-    reactions: 7
+    reactions: 8
   kind: news
 ---
 

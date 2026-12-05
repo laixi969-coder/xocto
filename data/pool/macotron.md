@@ -20,16 +20,16 @@ url: https://macotron.statico.io/
 canonical_url: https://macotron.statico.io
 summary: Good-looking Mac menu bar plugins with QuickJS, agent-ready
 first_seen: '2026-12-03T21:33:28Z'
-last_seen: '2026-12-04T11:04:08Z'
+last_seen: '2026-12-05T03:39:29Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://macotron.statico.io/
-  seen_at: '2026-12-04T11:04:08Z'
+  seen_at: '2026-12-05T03:39:29Z'
   metrics:
-    points: 7
+    points: 8
     comments: 0
   kind: product
 ---

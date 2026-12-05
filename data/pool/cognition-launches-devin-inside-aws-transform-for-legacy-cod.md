@@ -1,0 +1,41 @@
+---
+slug: cognition-launches-devin-inside-aws-transform-for-legacy-cod
+name: Cognition launches Devin inside AWS Transform for legacy code modernisation
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMiswFBVV95cUxPdlhucThOaVlQMTNOeUpOYVpJU05Ybk4td3FKb3NiVXpOdWxXMjBvNHQ3c2U4eHcwVjg3dTAxQnRzZ3N2QlkzVHJIQWZhaGNKRV9RanFTSTNOS0JFbnRIUVdvTUFtNnJZUkZobEhkdlVER3NibmhoaDUwT19SWjVseURPTm9TRHpBZVVHMXBJdVV6V3pMZWlfSEx2UEpENnVzcVBOSDhOV2ZBX25FS0UtYmNRMNIBuAFBVV95cUxQcC1rOC1MOTVWdTk4MlY4WHFFTmNlSmo1ZWowd1ppQktXSVdyRXBmMlJwbzlyeVhESVFQNEtnUDNLTnY5MUdpUFhaWjN2MnNrc01kaW5lWWFoWXpvUndob2NPMV9IWjNxTEphZHhDMWZwbS1WVzE5ZHg0dVVIMDZsNUt2R3NNUE9fRlZsdEc3b2VicWtYbWRwa2pfZmpKcnNaYWlfalVDd2J4Xzc5R1R4WTZoTTc4UDRN?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMiswFBVV95cUxPdlhucThOaVlQMTNOeUpOYVpJU05Ybk4td3FKb3NiVXpOdWxXMjBvNHQ3c2U4eHcwVjg3dTAxQnRzZ3N2QlkzVHJIQWZhaGNKRV9RanFTSTNOS0JFbnRIUVdvTUFtNnJZUkZobEhkdlVER3NibmhoaDUwT19SWjVseURPTm9TRHpBZVVHMXBJdVV6V3pMZWlfSEx2UEpENnVzcVBOSDhOV2ZBX25FS0UtYmNRMNIBuAFBVV95cUxQcC1rOC1MOTVWdTk4MlY4WHFFTmNlSmo1ZWowd1ppQktXSVdyRXBmMlJwbzlyeVhESVFQNEtnUDNLTnY5MUdpUFhaWjN2MnNrc01kaW5lWWFoWXpvUndob2NPMV9IWjNxTEphZHhDMWZwbS1WVzE5ZHg0dVVIMDZsNUt2R3NNUE9fRlZsdEc3b2VicWtYbWRwa2pfZmpKcnNaYWlfalVDd2J4Xzc5R1R4WTZoTTc4UDRN?oc=5
+summary: Cognition launches Devin inside AWS Transform for legacy code modernisation TechGig
+first_seen: '2026-12-05T03:40:05Z'
+last_seen: '2026-12-05T03:40:05Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMiswFBVV95cUxPdlhucThOaVlQMTNOeUpOYVpJU05Ybk4td3FKb3NiVXpOdWxXMjBvNHQ3c2U4eHcwVjg3dTAxQnRzZ3N2QlkzVHJIQWZhaGNKRV9RanFTSTNOS0JFbnRIUVdvTUFtNnJZUkZobEhkdlVER3NibmhoaDUwT19SWjVseURPTm9TRHpBZVVHMXBJdVV6V3pMZWlfSEx2UEpENnVzcVBOSDhOV2ZBX25FS0UtYmNRMNIBuAFBVV95cUxQcC1rOC1MOTVWdTk4MlY4WHFFTmNlSmo1ZWowd1ppQktXSVdyRXBmMlJwbzlyeVhESVFQNEtnUDNLTnY5MUdpUFhaWjN2MnNrc01kaW5lWWFoWXpvUndob2NPMV9IWjNxTEphZHhDMWZwbS1WVzE5ZHg0dVVIMDZsNUt2R3NNUE9fRlZsdEc3b2VicWtYbWRwa2pfZmpKcnNaYWlfalVDd2J4Xzc5R1R4WTZoTTc4UDRN?oc=5
+  seen_at: '2026-12-05T03:40:05Z'
+  metrics: {}
+  kind: news
+---
+
+# Cognition launches Devin inside AWS Transform for legacy code modernisation
+
+Cognition launches Devin inside AWS Transform for legacy code modernisation TechGig
+
+## 笔记
+
+

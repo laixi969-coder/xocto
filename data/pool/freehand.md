@@ -23,18 +23,18 @@ summary: 'Freehand is an agent harness that leaves the decisions to the model: a
   it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest
   cost in every setting we ran.'
 first_seen: '2026-12-03T21:33:32Z'
-last_seen: '2026-12-04T11:04:19Z'
+last_seen: '2026-12-05T03:39:33Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://microsoft.github.io/FreeHand/
-  seen_at: '2026-12-04T11:04:19Z'
+  seen_at: '2026-12-05T03:39:33Z'
   metrics:
-    stars: 1440
-    forks: 127
-    open_issues: 72
+    stars: 1762
+    forks: 148
+    open_issues: 73
   kind: product
 ---
 

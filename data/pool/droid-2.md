@@ -21,16 +21,16 @@ canonical_url: https://getdroid.app
 summary: 'An AI agent that uses the apps on your Android phone for you: it brings together what they hold
   and gets the task done.'
 first_seen: '2026-12-03T21:33:32Z'
-last_seen: '2026-12-04T11:04:19Z'
+last_seen: '2026-12-05T03:39:33Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://getdroid.app/
-  seen_at: '2026-12-04T11:04:19Z'
+  seen_at: '2026-12-05T03:39:33Z'
   metrics:
-    stars: 102
+    stars: 104
     forks: 7
     open_issues: 1
   kind: product

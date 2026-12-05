@@ -1,0 +1,31 @@
+- id: ev-8bb91d183dd13f37
+  project_slug: openai-openai-python-v3640
+  url: https://github.com/openai/openai-python/releases/tag/v3.64.0
+  title: 'openai/openai-python: v3.64.0'
+  published_at: '2026-12-05T02:59:33Z'
+  collected_at: '2026-12-05T03:39:33Z'
+  source_kind: market_signal
+  tier: first_party
+  fact: '## [3.64.0](https://github.com/openai/openai-python/compare/v3.63.0...v3.64.0) (2026-12-05)
+
+
+
+    ### ⚠ BREAKING CHANGES
+
+
+    * **api:** Type checkers can flag direct `provider.region` access even for bucket-only callers. At
+    runtime, reading it on a custom endpoint raises `AttributeError`. Check `provider.type != "custom_endpoint"`
+    first. ([#4374](https://github.com/openai/openai-python/issues/4374))
+
+
+    ### Features
+
+
+    * **api:** add memory and history to beta agents ([#4372](https://github.com/openai/openai-python/issues/4372))
+    ([cc52701](https://github.com/openai/openai-python/commit/cc52701034dd9843c84640415604e03a47b2a8d1))
+
+    * **api:** add model and token category to organization costs ([#4365](https://github.com/openai/openai-python/issues/4365))
+    ([43b6ff6](https://github.com/openai/openai-python/commit/43b6ff60b2751dcb25167d6b010e603d31b9b5b0))
+
+    * **api:** add project API key status filters ([#4371](https://github.com/openai/openai-python/issues/4371))
+    ([7adbcba](https://github.com/openai/open'

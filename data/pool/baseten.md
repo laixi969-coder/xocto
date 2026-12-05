@@ -24,7 +24,7 @@ summary: Named to Madrona's 2026 Intelligent Applications 40 (Enabler stage). Ba
   capacity and multi-model routing outstrips supply, and although all well-funded there is not yet one
   clear winner pulling away.
 first_seen: '2026-08-31T15:00:01+00:00'
-last_seen: '2026-12-04T11:04:46Z'
+last_seen: '2026-12-05T03:40:05Z'
 status: pending_filter
 sources:
 - ia40
@@ -66,6 +66,16 @@ sightings:
 - source: marketfeeds
   url: https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/
   seen_at: '2026-12-04T11:04:46Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMipwFBVV95cUxNelFwZmlPSzEyOVhBM2hiQTFsVmJqVmVYWkVwcmF5RmwybnNoWnpxT0tIa3R0UFU3U0FaWmtCX0FiOFRpLXlBYmJpWkV1ME5xS3ZPR2I0aGhVUFo4Zm1EaDRRMHlUNEJ5V2dxWjhSRjNWdXVKalN4US1sNjZ2WXVOc3lrSjZueS1aVUVKaFY3ZzlPNmtpQkR6LUU2eXoxMU00NktvYU5IQQ?oc=5
+  seen_at: '2026-12-05T03:40:05Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMikAFBVV95cUxPTFpkRGZMVUpuM1dCdDY3ZW5zc1MyUzI1dnUxSXhnX2JuXzRWbU9wRTVBYWFBaklHS1AzOGRYVmhISzh1R2pGNGJyUUN1bDZJeXNqOEw2MFhPdFU2aDZuQnhQZC1uLTlZNDA2a3ZxM3lkaDYxT1VUdHg1WDJkdXZaNE1NNEZTSE1sSXhZX0RIaTM?oc=5
+  seen_at: '2026-12-05T03:40:05Z'
   metrics: {}
   kind: news
 ---

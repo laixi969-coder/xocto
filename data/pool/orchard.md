@@ -20,16 +20,16 @@ url: https://orchard.hackclub.com
 canonical_url: https://orchard.hackclub.com
 summary: Open-source, self-hosted Deployment Platform. Deploy from Git to your own server with one command.
 first_seen: '2026-11-20T03:15:55Z'
-last_seen: '2026-12-04T11:04:19Z'
+last_seen: '2026-12-05T03:39:33Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://orchard.hackclub.com
-  seen_at: '2026-12-04T11:04:19Z'
+  seen_at: '2026-12-05T03:39:33Z'
   metrics:
-    stars: 177
+    stars: 179
     forks: 19
     open_issues: 31
   kind: product

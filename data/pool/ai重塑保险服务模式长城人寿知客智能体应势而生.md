@@ -20,7 +20,7 @@ url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVDZWNUJoZ0VsQkhUSUxzT3
 canonical_url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVDZWNUJoZ0VsQkhUSUxzT3ZXek94Q1JhdDFTdDJ2Rm9oNzhza3pRdUpacy02dzJVWDhfSnJ6OGU4bVM4by16ZmZmRWVub2FkRzk4anVuaGttRnNyd21nLWJxV0FpcWMxQ0VnYWxkZ3BWUFRFOEoxbURVNU1oWEJoMGlKM1BqeUNK?oc=5
 summary: AI重塑保险服务模式，长城人寿“知客”智能体应势而生 Sohu
 first_seen: '2026-12-03T21:34:07Z'
-last_seen: '2026-12-03T21:34:07Z'
+last_seen: '2026-12-05T03:40:05Z'
 status: pending_filter
 sources:
 - newssearch
@@ -28,6 +28,11 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVDZWNUJoZ0VsQkhUSUxzT3ZXek94Q1JhdDFTdDJ2Rm9oNzhza3pRdUpacy02dzJVWDhfSnJ6OGU4bVM4by16ZmZmRWVub2FkRzk4anVuaGttRnNyd21nLWJxV0FpcWMxQ0VnYWxkZ3BWUFRFOEoxbURVNU1oWEJoMGlKM1BqeUNK?oc=5
   seen_at: '2026-12-03T21:34:07Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMigwFBVV95cUxPLWRqbVhEeFV2c2dURVJXR3BMVU12dEZRT1lhVkpHaHZ4X2xZb2lOSGNPVHpsTkVJOXdRRjFINFN5XzlBMVJLS1pHSm5DRlJLdzczZlRXZGRhQjQ0R0ExRTNNZE9fS1ZIeVlvb3RURFIzUjhvT1ZnYUZoc0JsNGROeTZybw?oc=5
+  seen_at: '2026-12-05T03:40:05Z'
   metrics: {}
   kind: news
 ---

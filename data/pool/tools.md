@@ -20,7 +20,7 @@ url: https://tools.techtransit.org/nginx-generator
 canonical_url: https://tools.techtransit.org/nginx-generator
 summary: Browser-based Nginx config generator with live preview
 first_seen: '2026-09-09T00:22:27Z'
-last_seen: '2026-12-03T21:34:07Z'
+last_seen: '2026-12-05T03:40:05Z'
 status: pending_filter
 sources:
 - hackernews
@@ -495,6 +495,16 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMinAFBVV95cUxQaVplMXl4MHkwTFp4aUhKSWc1WkpVRnlac0tNaVRLUWZOWDhOYkZGcWF4X3lzZHVLVGlGbklBelNKeGJ0d0hnb2ZtTWZqdFN4TFIyZWd0RmI5bW9RX0c0VDRKZFNfNVMxM0JhSTR3c0Y4Sm9VT21zdzE0YkxZZlhTY2F6YlZ5TDg1aEhVYUlXZVl6M3o5cGpKVkVPc1o?oc=5
   seen_at: '2026-12-03T21:34:07Z'
+  metrics: {}
+  kind: news
+- source: marketfeeds
+  url: https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach
+  seen_at: '2026-12-05T03:39:58Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMijgFBVV95cUxObmw3bnFpVE5EbjdpTzdoYl9JR3JiUkdkR3I1MGFpX3R2WWJVUU56Vll0RjVITWpGYkJSQXhJODdybk1fX2tqbTVFRzBaWGEtakNJa3c0QURJSFh3MVRYd2hpUUd5VUpHd3AzdktoRWpEWmQ4UHVITHoyQzFQSExRR2p0WDZCc2RyTEtPWGhn?oc=5
+  seen_at: '2026-12-05T03:40:05Z'
   metrics: {}
   kind: news
 ---

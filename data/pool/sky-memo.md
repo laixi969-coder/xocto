@@ -20,16 +20,16 @@ url: https://github.com/sunsky007007-tech/sky-memo
 canonical_url: https://github.com/sunsky007007-tech/sky-memo
 summary: SKY — pocket voice note for ESP32-S3 e-paper
 first_seen: '2026-12-03T21:33:32Z'
-last_seen: '2026-12-04T11:04:19Z'
+last_seen: '2026-12-05T03:39:33Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/sunsky007007-tech/sky-memo
-  seen_at: '2026-12-04T11:04:19Z'
+  seen_at: '2026-12-05T03:39:33Z'
   metrics:
-    stars: 130
+    stars: 153
     forks: 0
     open_issues: 0
   kind: product

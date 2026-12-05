@@ -20,7 +20,7 @@ url: https://seenshot.app/
 canonical_url: https://seenshot.app
 summary: Fast Screenshot App for macOS with One-Click Screenshot Sharing
 first_seen: '2026-08-31T09:56:22Z'
-last_seen: '2026-12-04T11:04:45Z'
+last_seen: '2026-12-05T03:39:57Z'
 status: pending_filter
 sources:
 - hackernews
@@ -237,6 +237,11 @@ sightings:
 - source: officialfeeds
   url: https://machinelearning.apple.com/research/informative-point-selection
   seen_at: '2026-12-04T11:04:45Z'
+  metrics: {}
+  kind: news
+- source: officialfeeds
+  url: https://vercel.com/changelog/tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway
+  seen_at: '2026-12-05T03:39:57Z'
   metrics: {}
   kind: news
 ---

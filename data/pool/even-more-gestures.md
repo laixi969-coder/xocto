@@ -20,17 +20,17 @@ url: https://github.com/parterburn/even-more-gestures
 canonical_url: https://github.com/parterburn/even-more-gestures
 summary: Mac trackpad gestures with presets for 60 apps
 first_seen: '2026-12-03T21:33:28Z'
-last_seen: '2026-12-04T11:04:08Z'
+last_seen: '2026-12-05T03:39:29Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://github.com/parterburn/even-more-gestures
-  seen_at: '2026-12-04T11:04:08Z'
+  seen_at: '2026-12-05T03:39:29Z'
   metrics:
-    points: 21
-    comments: 4
+    points: 25
+    comments: 6
   kind: product
 ---
 

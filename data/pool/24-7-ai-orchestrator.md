@@ -21,17 +21,17 @@ canonical_url: https://github.com/SashaMIT/24-7-ai-orchestrator
 summary: 'Blueprint for a hybrid AI lab: one Claude Code session orchestrates frontier AIs and local models
   24/7. Setup, specs, pipeline, lessons, templates.'
 first_seen: '2026-11-29T03:03:34Z'
-last_seen: '2026-12-04T11:04:19Z'
+last_seen: '2026-12-05T03:39:33Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/SashaMIT/24-7-ai-orchestrator
-  seen_at: '2026-12-04T11:04:19Z'
+  seen_at: '2026-12-05T03:39:33Z'
   metrics:
     stars: 76
-    forks: 11
+    forks: 12
     open_issues: 0
   kind: product
 ---

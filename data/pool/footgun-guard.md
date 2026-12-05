@@ -22,17 +22,17 @@ summary: 'GuardList guard for AI coding agents: 72 cross-language footguns cover
   skill, zero-dependency deterministic detector, post-edit feedback hook, and CI gate (SARIF/GitHub).
   Works for C, C++, C#, Java, JS/TS, Python, Go and Rust.'
 first_seen: '2026-12-04T11:04:19Z'
-last_seen: '2026-12-04T11:04:19Z'
+last_seen: '2026-12-05T03:39:33Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/PenglinChina/footgun-guard
-  seen_at: '2026-12-04T11:04:19Z'
+  seen_at: '2026-12-05T03:39:33Z'
   metrics:
     stars: 77
-    forks: 0
+    forks: 1
     open_issues: 0
   kind: product
 ---

@@ -1,0 +1,41 @@
+---
+slug: broken-pumps-and-stubborn-seals-stand-out-when-ai-reads-shop
+name: Broken Pumps and Stubborn Seals Stand Out When AI Reads Shoppers’ Packaging Reviews
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMmVuNExoTUZsRHRTNk4zOHNrZFoyc3JJSXhTU3JnMjNQUjZ0V0JQSVp6VEthMm81XzFGWGNmanZjTnQteFJDRmJtajRHRGR0NXBiRjI2REpQTDJzT0NpTUdyS1JfSW42dW5ncEQtN0tCQ2M2SVpEVncxTGp0Z1hvdHg4emc0cUR3NGQtSWE4OEtzSDFocENrcXVDU1VyZXhIcHhHbGx3REE3b2lyTUJQaDhpVnJKWUJRbEVpWHRfUlhzYjJoUjlPdjNab0hRMVJQWXfSAdcBQVVfeXFMUDJfbW5kWm8wMTk2YUlEdjg0YkFYcl9iaVM1d3JXVnNVWlpaTTRSYm04YjdtX0l6cjFiVlpVSkRFQzJTZmJZX0dfQ3pCLVJDazNIMFVVOFQxekJreDY2MHRUMGJnbkFJWW5paVZnXzBoaDRSYnRYYm04UkFwYUg5TjBrUE9DRUJYSHM5d21STDMtUTgxYkNmTGNTeU9ON2FiOW9nNTJXLU5GazlkRzVBVmlKb1JiTXB1ZW1weE14LVdia2w5eVhOT0VPUXlmbmdfWVpkMzdaUEk?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMmVuNExoTUZsRHRTNk4zOHNrZFoyc3JJSXhTU3JnMjNQUjZ0V0JQSVp6VEthMm81XzFGWGNmanZjTnQteFJDRmJtajRHRGR0NXBiRjI2REpQTDJzT0NpTUdyS1JfSW42dW5ncEQtN0tCQ2M2SVpEVncxTGp0Z1hvdHg4emc0cUR3NGQtSWE4OEtzSDFocENrcXVDU1VyZXhIcHhHbGx3REE3b2lyTUJQaDhpVnJKWUJRbEVpWHRfUlhzYjJoUjlPdjNab0hRMVJQWXfSAdcBQVVfeXFMUDJfbW5kWm8wMTk2YUlEdjg0YkFYcl9iaVM1d3JXVnNVWlpaTTRSYm04YjdtX0l6cjFiVlpVSkRFQzJTZmJZX0dfQ3pCLVJDazNIMFVVOFQxekJreDY2MHRUMGJnbkFJWW5paVZnXzBoaDRSYnRYYm04UkFwYUg5TjBrUE9DRUJYSHM5d21STDMtUTgxYkNmTGNTeU9ON2FiOW9nNTJXLU5GazlkRzVBVmlKb1JiTXB1ZW1weE14LVdia2w5eVhOT0VPUXlmbmdfWVpkMzdaUEk?oc=5
+summary: Broken Pumps and Stubborn Seals Stand Out When AI Reads Shoppers’ Packaging Reviews Devdiscourse
+first_seen: '2026-12-05T03:40:05Z'
+last_seen: '2026-12-05T03:40:05Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMmVuNExoTUZsRHRTNk4zOHNrZFoyc3JJSXhTU3JnMjNQUjZ0V0JQSVp6VEthMm81XzFGWGNmanZjTnQteFJDRmJtajRHRGR0NXBiRjI2REpQTDJzT0NpTUdyS1JfSW42dW5ncEQtN0tCQ2M2SVpEVncxTGp0Z1hvdHg4emc0cUR3NGQtSWE4OEtzSDFocENrcXVDU1VyZXhIcHhHbGx3REE3b2lyTUJQaDhpVnJKWUJRbEVpWHRfUlhzYjJoUjlPdjNab0hRMVJQWXfSAdcBQVVfeXFMUDJfbW5kWm8wMTk2YUlEdjg0YkFYcl9iaVM1d3JXVnNVWlpaTTRSYm04YjdtX0l6cjFiVlpVSkRFQzJTZmJZX0dfQ3pCLVJDazNIMFVVOFQxekJreDY2MHRUMGJnbkFJWW5paVZnXzBoaDRSYnRYYm04UkFwYUg5TjBrUE9DRUJYSHM5d21STDMtUTgxYkNmTGNTeU9ON2FiOW9nNTJXLU5GazlkRzVBVmlKb1JiTXB1ZW1weE14LVdia2w5eVhOT0VPUXlmbmdfWVpkMzdaUEk?oc=5
+  seen_at: '2026-12-05T03:40:05Z'
+  metrics: {}
+  kind: news
+---
+
+# Broken Pumps and Stubborn Seals Stand Out When AI Reads Shoppers’ Packaging Reviews
+
+Broken Pumps and Stubborn Seals Stand Out When AI Reads Shoppers’ Packaging Reviews Devdiscourse
+
+## 笔记
+
+

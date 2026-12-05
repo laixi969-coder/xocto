@@ -20,17 +20,17 @@ url: https://drawsolve.com/blog/building-with-ai
 canonical_url: https://drawsolve.com/blog/building-with-ai
 summary: I quit big tech to build with AI
 first_seen: '2026-12-04T11:04:08Z'
-last_seen: '2026-12-04T11:04:08Z'
+last_seen: '2026-12-05T03:39:29Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://drawsolve.com/blog/building-with-ai
-  seen_at: '2026-12-04T11:04:08Z'
+  seen_at: '2026-12-05T03:39:29Z'
   metrics:
-    points: 617
-    comments: 297
+    points: 841
+    comments: 465
   kind: news
 ---
 

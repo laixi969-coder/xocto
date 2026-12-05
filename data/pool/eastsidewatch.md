@@ -20,17 +20,17 @@ url: https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-
 canonical_url: https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance
 summary: Redmond WA Police secretly implemented AI mass surveillance
 first_seen: '2026-12-04T11:04:08Z'
-last_seen: '2026-12-04T11:04:08Z'
+last_seen: '2026-12-05T03:39:29Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/
-  seen_at: '2026-12-04T11:04:08Z'
+  seen_at: '2026-12-05T03:39:29Z'
   metrics:
-    points: 249
-    comments: 229
+    points: 260
+    comments: 241
   kind: news
 ---
 

@@ -20,7 +20,7 @@ url: https://games.yanisfalaki.com/
 canonical_url: https://games.yanisfalaki.com
 summary: Two browser games set inside one real Gaussian-splat scan
 first_seen: '2026-10-14T01:13:55Z'
-last_seen: '2026-11-27T04:16:32Z'
+last_seen: '2026-12-05T03:39:57Z'
 status: pending_filter
 sources:
 - hackernews
@@ -88,6 +88,11 @@ sightings:
 - source: officialfeeds
   url: https://blogs.nvidia.com/blog/geforce-now-thursday-community-war-thunder-reward/
   seen_at: '2026-11-27T04:16:32Z'
+  metrics: {}
+  kind: news
+- source: officialfeeds
+  url: https://www.meta.com/blog/meta-quest-games-you-might-have-missed-2026/
+  seen_at: '2026-12-05T03:39:57Z'
   metrics: {}
   kind: news
 ---

@@ -24,7 +24,7 @@ url: https://artificialanalysis.ai/optima
 canonical_url: https://artificialanalysis.ai/optima
 summary: Artificial Analysis tool to create custom benchmarks for any use case
 first_seen: '2026-08-13T16:28:02Z'
-last_seen: '2026-11-11T01:56:51Z'
+last_seen: '2026-12-05T03:39:58Z'
 status: pending_filter
 sources:
 - hackernews
@@ -118,6 +118,18 @@ sightings:
   metrics:
     points: 372
     comments: 268
+  kind: news
+- source: hackernews
+  url: https://artificialanalysis.ai/models/minimax-m4
+  seen_at: '2026-12-05T03:39:29Z'
+  metrics:
+    points: 47
+    comments: 19
+  kind: news
+- source: marketfeeds
+  url: https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/
+  seen_at: '2026-12-05T03:39:58Z'
+  metrics: {}
   kind: news
 ---
 

@@ -265,16 +265,16 @@ summary: "## Overview\r\n\r\nllama.cpp v1.1.1 adds Qwen4-35B-A3B, Amazon-FMR/Erg
   \ CUDA: fix ROCm CI, do not pick the tile FA kernel for DKQ 576 with a GQA ratio not divisible by 4\
   \ (#33045)\r\n074f1f3f7 ui: npx llama-chat talks to llama-server on :9931 by default (#33095)"
 first_seen: '2026-12-04T11:04:19Z'
-last_seen: '2026-12-04T11:04:19Z'
+last_seen: '2026-12-05T03:39:33Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1
-  seen_at: '2026-12-04T11:04:19Z'
+  seen_at: '2026-12-05T03:39:33Z'
   metrics:
-    reactions: 14
+    reactions: 58
   kind: news
 ---
 

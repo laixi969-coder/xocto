@@ -20,17 +20,17 @@ url: https://huggingface.co/Qwen/Qwen4-35B-A3B
 canonical_url: https://huggingface.co/Qwen/Qwen4-35B-A3B
 summary: https:&#x2F;&#x2F;artificialanalysis.ai&#x2F;models&#x2F;qwen4-35b-a3b
 first_seen: '2026-12-04T11:04:08Z'
-last_seen: '2026-12-04T11:04:08Z'
+last_seen: '2026-12-05T03:39:29Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://huggingface.co/Qwen/Qwen4-35B-A3B
-  seen_at: '2026-12-04T11:04:08Z'
+  seen_at: '2026-12-05T03:39:29Z'
   metrics:
-    points: 741
-    comments: 166
+    points: 973
+    comments: 239
   kind: news
 ---
 
