@@ -21,16 +21,16 @@ canonical_url: https://byttrade.com
 summary: 'Crypto trading skills for AI assistants on bytx: MCP server + CLI + Claude skills. Paper by
   default, never without your yes.'
 first_seen: '2026-11-20T03:15:55Z'
-last_seen: '2026-11-29T03:03:34Z'
+last_seen: '2026-12-06T03:16:02Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://byttrade.com
-  seen_at: '2026-11-29T03:03:34Z'
+  seen_at: '2026-12-06T03:16:02Z'
   metrics:
-    stars: 87
+    stars: 86
     forks: 23
     open_issues: 0
   kind: product

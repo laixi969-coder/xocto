@@ -22,17 +22,17 @@ summary: 'Detection rules and IOCs for AI agent attack frameworks: ARTEX, Cairn,
   Strix, Hermes Agent, Agent Zero. KQL hunts for Microsoft Sentinel and Defender XDR, Sigma, Suricata,
   Zeek, YARA, Splunk, Elastic, STIX 2.1.'
 first_seen: '2026-11-23T02:46:00Z'
-last_seen: '2026-12-05T03:39:33Z'
+last_seen: '2026-12-06T03:16:02Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://threatdefence.com/article/artex-agentic-attack-framework-detection-hunting
-  seen_at: '2026-12-05T03:39:33Z'
+  seen_at: '2026-12-06T03:16:02Z'
   metrics:
-    stars: 1166
-    forks: 251
+    stars: 1190
+    forks: 253
     open_issues: 3
   kind: product
 ---

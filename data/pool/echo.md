@@ -20,17 +20,17 @@ url: https://echo.ls/dots-cwc/
 canonical_url: https://echo.ls/dots-cwc
 summary: My OpenAI Dot made a discovery without me asking
 first_seen: '2026-12-05T03:39:29Z'
-last_seen: '2026-12-05T03:39:29Z'
+last_seen: '2026-12-06T03:15:58Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://echo.ls/dots-cwc/
-  seen_at: '2026-12-05T03:39:29Z'
+  seen_at: '2026-12-06T03:15:58Z'
   metrics:
-    points: 269
-    comments: 113
+    points: 797
+    comments: 411
   kind: news
 ---
 

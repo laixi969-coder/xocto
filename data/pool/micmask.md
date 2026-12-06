@@ -21,18 +21,18 @@ canonical_url: https://micmask.taocrypt.com
 summary: 安卓端真正的原生实时 AI 变声：无需 Root、无需虚拟机，本地 RVC 推理，低延迟（约 300ms），开源免费 | Real-time on-device AI voice changer
   for Android
 first_seen: '2026-11-29T03:03:34Z'
-last_seen: '2026-12-05T03:39:33Z'
+last_seen: '2026-12-06T03:16:02Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://micmask.taocrypt.com
-  seen_at: '2026-12-05T03:39:33Z'
+  seen_at: '2026-12-06T03:16:02Z'
   metrics:
-    stars: 131
-    forks: 17
-    open_issues: 1
+    stars: 149
+    forks: 19
+    open_issues: 2
   kind: product
 ---
 

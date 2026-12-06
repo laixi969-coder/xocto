@@ -21,16 +21,16 @@ canonical_url: https://jay201368.github.io/codex-castor
 summary: Gemini talks human. Codex shuts up and ships. Zero tokens spent waiting. Zero-dep async MCP server,
   live Monitor app & skill for Antigravity + Codex CLI.
 first_seen: '2026-12-05T03:39:33Z'
-last_seen: '2026-12-05T03:39:33Z'
+last_seen: '2026-12-06T03:16:02Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://jay201368.github.io/codex-castor/
-  seen_at: '2026-12-05T03:39:33Z'
+  seen_at: '2026-12-06T03:16:02Z'
   metrics:
-    stars: 65
+    stars: 72
     forks: 3
     open_issues: 0
   kind: product

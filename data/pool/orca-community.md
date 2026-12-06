@@ -21,17 +21,17 @@ canonical_url: https://github.com/CityChampionBoutique/orca-community
 summary: Community fork of Orca — run a fleet of coding agents (Claude Code, Codex, Grok, Agy) on your
   own subscriptions, across desktop, mobile and remote runtimes.
 first_seen: '2026-12-04T11:04:19Z'
-last_seen: '2026-12-04T11:04:19Z'
+last_seen: '2026-12-06T03:16:02Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/CityChampionBoutique/orca-community
-  seen_at: '2026-12-04T11:04:19Z'
+  seen_at: '2026-12-06T03:16:02Z'
   metrics:
-    stars: 210
-    forks: 155
+    stars: 209
+    forks: 154
     open_issues: 0
   kind: product
 ---

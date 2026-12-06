@@ -20,17 +20,17 @@ url: https://an.dywa.ng/ecc.html
 canonical_url: https://an.dywa.ng/ecc.html
 summary: Did AI rediscover a cryptographic attack NSA had known since 2015?
 first_seen: '2026-12-05T03:39:29Z'
-last_seen: '2026-12-05T03:39:29Z'
+last_seen: '2026-12-06T03:15:58Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://an.dywa.ng/ecc.html
-  seen_at: '2026-12-05T03:39:29Z'
+  seen_at: '2026-12-06T03:15:58Z'
   metrics:
-    points: 804
-    comments: 567
+    points: 983
+    comments: 672
   kind: news
 ---
 

@@ -22,16 +22,16 @@ summary: Self-hosted AI tutor and learning assistant for self-study, e-learning,
   notes, PDFs, and lecture notes into a chapter learning path and a quiz. It only teaches a sentence it
   can quote. Bring your own model key.
 first_seen: '2026-12-05T03:39:33Z'
-last_seen: '2026-12-05T03:39:33Z'
+last_seen: '2026-12-06T03:16:02Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://lynote.ai/learning-path
-  seen_at: '2026-12-05T03:39:33Z'
+  seen_at: '2026-12-06T03:16:02Z'
   metrics:
-    stars: 205
+    stars: 206
     forks: 7
     open_issues: 2
   kind: product

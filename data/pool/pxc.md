@@ -21,16 +21,16 @@ canonical_url: https://github.com/phil-haderer/pxc
 summary: 'Generative AI for PhotoCraft: text to image, expand, fill, remove, edit and upscale with local
   AI models through ComfyUI. Results arrive as new layers. Windows and Linux (tested on Linux Mint).'
 first_seen: '2026-12-01T10:55:12Z'
-last_seen: '2026-12-05T03:39:33Z'
+last_seen: '2026-12-06T03:16:02Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/phil-haderer/pxc
-  seen_at: '2026-12-05T03:39:33Z'
+  seen_at: '2026-12-06T03:16:02Z'
   metrics:
-    stars: 255
+    stars: 258
     forks: 20
     open_issues: 4
   kind: product

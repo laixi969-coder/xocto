@@ -20,17 +20,17 @@ url: https://news.ycombinator.com/item?id=50763837
 canonical_url: https://news.ycombinator.com/item?id=50763837
 summary: Will we need gyms for our brains in the age of AI?
 first_seen: '2026-12-05T03:39:29Z'
-last_seen: '2026-12-05T03:39:29Z'
+last_seen: '2026-12-06T03:15:58Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://news.ycombinator.com/item?id=50763837
-  seen_at: '2026-12-05T03:39:29Z'
+  seen_at: '2026-12-06T03:15:58Z'
   metrics:
-    points: 11
-    comments: 7
+    points: 16
+    comments: 12
   kind: news
 ---
 

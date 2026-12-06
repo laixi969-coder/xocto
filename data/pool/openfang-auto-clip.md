@@ -20,16 +20,16 @@ url: https://github.com/B3D-Makers/openfang-auto-clip
 canonical_url: https://github.com/B3D-Makers/openfang-auto-clip
 summary: 'OpenFang Auto Clip: Visual Media Slicing Streamlined Creative Workflows'
 first_seen: '2026-12-05T03:39:33Z'
-last_seen: '2026-12-05T03:39:33Z'
+last_seen: '2026-12-06T03:16:02Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/B3D-Makers/openfang-auto-clip
-  seen_at: '2026-12-05T03:39:33Z'
+  seen_at: '2026-12-06T03:16:02Z'
   metrics:
-    stars: 119
+    stars: 120
     forks: 0
     open_issues: 0
   kind: product

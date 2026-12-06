@@ -21,18 +21,18 @@ canonical_url: https://pibot.space
 summary: 'Open-source, local-first AI agent team for your desktop: multi-agent group chats, computer use,
   browser, MCP, routines and approvals. macOS, Windows, Linux + Android. Built on pi.'
 first_seen: '2026-11-22T02:14:43Z'
-last_seen: '2026-12-05T03:39:33Z'
+last_seen: '2026-12-06T03:16:02Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://pibot.space
-  seen_at: '2026-12-05T03:39:33Z'
+  seen_at: '2026-12-06T03:16:02Z'
   metrics:
-    stars: 847
-    forks: 125
-    open_issues: 8
+    stars: 860
+    forks: 124
+    open_issues: 12
   kind: product
 ---
 

@@ -20,17 +20,17 @@ url: https://superdurable.io/
 canonical_url: https://superdurable.io
 summary: Lightweight Durable Execution Zero Dependencies
 first_seen: '2026-12-05T03:39:29Z'
-last_seen: '2026-12-05T03:39:29Z'
+last_seen: '2026-12-06T03:15:58Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://superdurable.io/
-  seen_at: '2026-12-05T03:39:29Z'
+  seen_at: '2026-12-06T03:15:58Z'
   metrics:
-    points: 13
-    comments: 9
+    points: 14
+    comments: 12
   kind: product
 ---
 

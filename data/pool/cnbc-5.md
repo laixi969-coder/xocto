@@ -20,7 +20,7 @@ url: https://www.cnbc.com/2026/10/10/ai-lawyers-billable-hour-legal-careers.html
 canonical_url: https://cnbc.com/2026/10/10/ai-lawyers-billable-hour-legal-careers.html
 summary: AI is changing how Lawyers work – and putting the billable hour under pressure
 first_seen: '2026-10-13T03:03:54Z'
-last_seen: '2026-12-05T03:39:29Z'
+last_seen: '2026-12-06T03:15:58Z'
 status: pending_filter
 sources:
 - hackernews
@@ -55,10 +55,10 @@ sightings:
   kind: news
 - source: hackernews
   url: https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html
-  seen_at: '2026-12-05T03:39:29Z'
+  seen_at: '2026-12-06T03:15:58Z'
   metrics:
-    points: 46
-    comments: 29
+    points: 52
+    comments: 33
   kind: news
 ---
 

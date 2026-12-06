@@ -1,0 +1,42 @@
+---
+slug: nvidia-reviews-taiwan-chip-shipments-after-advanced-ai-chips
+name: Nvidia reviews Taiwan chip shipments after advanced AI chips surface in China despite US curbs
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMi5gFBVV95cUxPX0hJaHl3eWtscVVfOHRDM1g1UHlPWHBkNTBrcDhUVXIwQi1id0Rpa2Y1NjcydUM3bHo2ZnVRYkJhZG5Vc0ZtbmVleFRlSmoxb3JjMFVnOWFERlJlSTZ1OVljcUc3bF9idEdFcDFoaW1fd1doZXVBLTJpS25QYnZYUEVFVmhuVTFMcW9ldlJtYkpXbUlITERYemZNRkpGSVRocXJzQVdndUUxRG9HdzRPeUo5V3NKczF0eE5jOVFwS0lCSXV4eVNEanBPaFFrQmdkbS1XaDV5T3g3OEp3MzFhY3VaT2JfZ9IB6wFBVV95cUxQRkx0VHhrVnJVc0ZrVEtJLXpMOEZvT0hHQUtZVERZNjM0LU9jd1UyY0JfRlcxV3hic3d2NW1kQlA1MUs4Qzg1ajJuZW1TN3pNbDF1UlIzR096MUZ0MlN1SGFVSkZ6dUIyUHpWOWxEbjIxalp1SG05NzloSVNwRkJmVlRyZEJUN3JXcTJMbVRucHpoZ0Q3OEpTanlPbW9kUFVzeUxha3V3S3RQOVVmUm5henNVQVc2Z3F4Z25qTXVwWGdZVFRYWWNYSXhNaHlERG1zdWhKUTdXbml4TWdZMEt5aHJRU3h2ckxWR1BF?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMi5gFBVV95cUxPX0hJaHl3eWtscVVfOHRDM1g1UHlPWHBkNTBrcDhUVXIwQi1id0Rpa2Y1NjcydUM3bHo2ZnVRYkJhZG5Vc0ZtbmVleFRlSmoxb3JjMFVnOWFERlJlSTZ1OVljcUc3bF9idEdFcDFoaW1fd1doZXVBLTJpS25QYnZYUEVFVmhuVTFMcW9ldlJtYkpXbUlITERYemZNRkpGSVRocXJzQVdndUUxRG9HdzRPeUo5V3NKczF0eE5jOVFwS0lCSXV4eVNEanBPaFFrQmdkbS1XaDV5T3g3OEp3MzFhY3VaT2JfZ9IB6wFBVV95cUxQRkx0VHhrVnJVc0ZrVEtJLXpMOEZvT0hHQUtZVERZNjM0LU9jd1UyY0JfRlcxV3hic3d2NW1kQlA1MUs4Qzg1ajJuZW1TN3pNbDF1UlIzR096MUZ0MlN1SGFVSkZ6dUIyUHpWOWxEbjIxalp1SG05NzloSVNwRkJmVlRyZEJUN3JXcTJMbVRucHpoZ0Q3OEpTanlPbW9kUFVzeUxha3V3S3RQOVVmUm5henNVQVc2Z3F4Z25qTXVwWGdZVFRYWWNYSXhNaHlERG1zdWhKUTdXbml4TWdZMEt5aHJRU3h2ckxWR1BF?oc=5
+summary: Nvidia reviews Taiwan chip shipments after advanced AI chips surface in China despite US curbs
+  Moneycontrol.com
+first_seen: '2026-12-06T03:16:53Z'
+last_seen: '2026-12-06T03:16:53Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMi5gFBVV95cUxPX0hJaHl3eWtscVVfOHRDM1g1UHlPWHBkNTBrcDhUVXIwQi1id0Rpa2Y1NjcydUM3bHo2ZnVRYkJhZG5Vc0ZtbmVleFRlSmoxb3JjMFVnOWFERlJlSTZ1OVljcUc3bF9idEdFcDFoaW1fd1doZXVBLTJpS25QYnZYUEVFVmhuVTFMcW9ldlJtYkpXbUlITERYemZNRkpGSVRocXJzQVdndUUxRG9HdzRPeUo5V3NKczF0eE5jOVFwS0lCSXV4eVNEanBPaFFrQmdkbS1XaDV5T3g3OEp3MzFhY3VaT2JfZ9IB6wFBVV95cUxQRkx0VHhrVnJVc0ZrVEtJLXpMOEZvT0hHQUtZVERZNjM0LU9jd1UyY0JfRlcxV3hic3d2NW1kQlA1MUs4Qzg1ajJuZW1TN3pNbDF1UlIzR096MUZ0MlN1SGFVSkZ6dUIyUHpWOWxEbjIxalp1SG05NzloSVNwRkJmVlRyZEJUN3JXcTJMbVRucHpoZ0Q3OEpTanlPbW9kUFVzeUxha3V3S3RQOVVmUm5henNVQVc2Z3F4Z25qTXVwWGdZVFRYWWNYSXhNaHlERG1zdWhKUTdXbml4TWdZMEt5aHJRU3h2ckxWR1BF?oc=5
+  seen_at: '2026-12-06T03:16:53Z'
+  metrics: {}
+  kind: news
+---
+
+# Nvidia reviews Taiwan chip shipments after advanced AI chips surface in China despite US curbs
+
+Nvidia reviews Taiwan chip shipments after advanced AI chips surface in China despite US curbs Moneycontrol.com
+
+## 笔记
+
+

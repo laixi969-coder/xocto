@@ -55,16 +55,16 @@ summary: "## What's Changed\r\n* .Net: Improve OpenAPI uri validation by @westey
   \n* @cyh0530 made their first contribution in https://github.com/microsoft/semantic-kernel/pull/13410\r\
   \n\r\n**Full Changelog**: https://github.com/microsoft/semantic-kernel/compare/dotnet-1.82.0...dotnet-1.83.0"
 first_seen: '2026-12-05T03:39:33Z'
-last_seen: '2026-12-05T03:39:33Z'
+last_seen: '2026-12-06T03:16:02Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/microsoft/semantic-kernel/releases/tag/dotnet-1.83.0
-  seen_at: '2026-12-05T03:39:33Z'
+  seen_at: '2026-12-06T03:16:02Z'
   metrics:
-    reactions: 1
+    reactions: 2
   kind: news
 ---
 

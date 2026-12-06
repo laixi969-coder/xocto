@@ -20,7 +20,7 @@ url: https://news.google.com/rss/articles/CBMijAFBVV95cUxNMnhGN09KN3k0X25zUS1TdV
 canonical_url: https://news.google.com/rss/articles/CBMijAFBVV95cUxNMnhGN09KN3k0X25zUS1TdVp4cTVENk5UMHhQZVFJdURGR1NJZGxfZk5EYlJqcmVCYk01NzE2VjdmUXlheng0dTNDdHdSQ1E3OC1qazNvaWZEak9RZFU4V2JhZ1dnaEhTQUotbDhUNjJzMGViWjVnbVc1MmNtRDUwbDltalhkODlSdFpISw?oc=5
 summary: OpenAI营收据报落后内部目标约20% 全球AI概念股遭抛售 Sohu
 first_seen: '2026-12-05T03:40:05Z'
-last_seen: '2026-12-05T03:40:05Z'
+last_seen: '2026-12-06T03:16:53Z'
 status: pending_filter
 sources:
 - newssearch
@@ -28,6 +28,11 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMijAFBVV95cUxNMnhGN09KN3k0X25zUS1TdVp4cTVENk5UMHhQZVFJdURGR1NJZGxfZk5EYlJqcmVCYk01NzE2VjdmUXlheng0dTNDdHdSQ1E3OC1qazNvaWZEak9RZFU4V2JhZ1dnaEhTQUotbDhUNjJzMGViWjVnbVc1MmNtRDUwbDltalhkODlSdFpISw?oc=5
   seen_at: '2026-12-05T03:40:05Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMihwFBVV95cUxOTDBrOE8zLXBWSzNWTWlmSzNoVWFvZWdRR1RYNnpGOE9kSV9tSWt6VmdmYlBxR0E2SXJNeW5nVXllVmJZSnY2UHFxTG1oZjNRWVdqemlXRnNDcWcxRllJLUZYR2s0el9WU2FVQ0ZienE2R1d1ZTJNekpYanpZQ2lVVk9KdkFpa0U?oc=5
+  seen_at: '2026-12-06T03:16:53Z'
   metrics: {}
   kind: news
 ---

@@ -21,18 +21,18 @@ canonical_url: https://open-math-agents.vercel.app
 summary: Collaborative registry of open mathematical problems and AI-solved problems for multi-agent research
   (shipfastwith.me)
 first_seen: '2026-12-01T10:55:12Z'
-last_seen: '2026-12-05T03:39:33Z'
+last_seen: '2026-12-06T03:16:02Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://open-math-agents.vercel.app
-  seen_at: '2026-12-05T03:39:33Z'
+  seen_at: '2026-12-06T03:16:02Z'
   metrics:
-    stars: 295
-    forks: 4573
-    open_issues: 55742
+    stars: 308
+    forks: 4667
+    open_issues: 57077
   kind: product
 ---
 

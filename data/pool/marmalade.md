@@ -21,17 +21,17 @@ canonical_url: https://alexjcomeau.github.io/marmalade
 summary: Stop paying hundreds for AEO / GEO. Open source alternative to Profound, Peec AI and Jam. Find
   out which brands AI recommends to your buyers.
 first_seen: '2026-12-01T10:55:12Z'
-last_seen: '2026-12-05T03:39:33Z'
+last_seen: '2026-12-06T03:16:02Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://alexjcomeau.github.io/marmalade/
-  seen_at: '2026-12-05T03:39:33Z'
+  seen_at: '2026-12-06T03:16:02Z'
   metrics:
     stars: 92
-    forks: 22
+    forks: 26
     open_issues: 5
   kind: product
 ---

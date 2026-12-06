@@ -20,16 +20,16 @@ url: https://github.com/tarqmamdouh/agent-theater
 canonical_url: https://github.com/tarqmamdouh/agent-theater
 summary: Your AI agents, live on a pixel-art stage. Works with Claude Code.
 first_seen: '2026-11-24T06:03:30Z'
-last_seen: '2026-12-04T11:04:19Z'
+last_seen: '2026-12-06T03:16:02Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/tarqmamdouh/agent-theater
-  seen_at: '2026-12-04T11:04:19Z'
+  seen_at: '2026-12-06T03:16:02Z'
   metrics:
-    stars: 316
+    stars: 315
     forks: 31
     open_issues: 0
   kind: product

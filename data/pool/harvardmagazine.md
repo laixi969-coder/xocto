@@ -20,17 +20,17 @@ url: https://www.harvardmagazine.com/ai/ai-legal-responsibility
 canonical_url: https://harvardmagazine.com/ai/ai-legal-responsibility
 summary: Who is accountable for the acts of AI systems?
 first_seen: '2026-12-05T03:39:29Z'
-last_seen: '2026-12-05T03:39:29Z'
+last_seen: '2026-12-06T03:15:58Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://www.harvardmagazine.com/ai/ai-legal-responsibility
-  seen_at: '2026-12-05T03:39:29Z'
+  seen_at: '2026-12-06T03:15:58Z'
   metrics:
-    points: 47
-    comments: 63
+    points: 56
+    comments: 72
   kind: news
 ---
 

@@ -20,18 +20,18 @@ url: https://github.com/poliucode/antigravity-codex-mcp
 canonical_url: https://github.com/poliucode/antigravity-codex-mcp
 summary: Local OpenAI Codex MCP server & live MCP App monitor for Google Antigravity Orchestrator
 first_seen: '2026-12-02T17:28:29Z'
-last_seen: '2026-12-05T03:39:33Z'
+last_seen: '2026-12-06T03:16:02Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/poliucode/antigravity-codex-mcp
-  seen_at: '2026-12-05T03:39:33Z'
+  seen_at: '2026-12-06T03:16:02Z'
   metrics:
-    stars: 77
-    forks: 11
-    open_issues: 2
+    stars: 86
+    forks: 12
+    open_issues: 0
   kind: product
 ---
 

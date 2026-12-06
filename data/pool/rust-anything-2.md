@@ -21,18 +21,18 @@ canonical_url: https://rustanything.ai
 summary: Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with
   TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.
 first_seen: '2026-11-27T04:16:07Z'
-last_seen: '2026-12-05T03:39:33Z'
+last_seen: '2026-12-06T03:16:02Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://rustanything.ai
-  seen_at: '2026-12-05T03:39:33Z'
+  seen_at: '2026-12-06T03:16:02Z'
   metrics:
-    stars: 14074
-    forks: 1186
-    open_issues: 111
+    stars: 14427
+    forks: 1222
+    open_issues: 159
   kind: product
 ---
 

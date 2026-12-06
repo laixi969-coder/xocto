@@ -20,17 +20,17 @@ url: https://offlaneai.com/
 canonical_url: https://offlaneai.com
 summary: AI tools that run in browser via WebGPU with no uploads
 first_seen: '2026-12-05T03:39:29Z'
-last_seen: '2026-12-05T03:39:29Z'
+last_seen: '2026-12-06T03:15:58Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://offlaneai.com/
-  seen_at: '2026-12-05T03:39:29Z'
+  seen_at: '2026-12-06T03:15:58Z'
   metrics:
-    points: 29
-    comments: 10
+    points: 36
+    comments: 18
   kind: product
 ---
 

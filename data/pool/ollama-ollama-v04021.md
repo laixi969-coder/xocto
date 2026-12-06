@@ -27,16 +27,16 @@ summary: "## Qwen4-35B-A3B \r\n\r\nAlibaba's new Qwen4-35B-A3B is now available.
   \n* @sarahwu185 made their first contribution in https://github.com/ollama/ollama/pull/20138\r\n\r\n\
   **Full Changelog**: https://github.com/ollama/ollama/compare/v0.40.20...v0.40.21-rc0"
 first_seen: '2026-12-04T11:04:19Z'
-last_seen: '2026-12-05T03:39:33Z'
+last_seen: '2026-12-06T03:16:02Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/ollama/ollama/releases/tag/v0.40.21
-  seen_at: '2026-12-05T03:39:33Z'
+  seen_at: '2026-12-06T03:16:02Z'
   metrics:
-    reactions: 36
+    reactions: 43
   kind: news
 ---
 

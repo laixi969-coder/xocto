@@ -20,17 +20,17 @@ url: https://dmitryfrank.com/articles/ai_for_coding_in_2026
 canonical_url: https://dmitryfrank.com/articles/ai_for_coding_in_2026
 summary: The spectrum between coding and vibe coding
 first_seen: '2026-12-05T03:39:29Z'
-last_seen: '2026-12-05T03:39:29Z'
+last_seen: '2026-12-06T03:15:58Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://dmitryfrank.com/articles/ai_for_coding_in_2026
-  seen_at: '2026-12-05T03:39:29Z'
+  seen_at: '2026-12-06T03:15:58Z'
   metrics:
-    points: 157
-    comments: 100
+    points: 235
+    comments: 133
   kind: news
 ---
 

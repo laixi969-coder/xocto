@@ -22,16 +22,16 @@ summary: '探索人与 AI 的最佳协作方式 · Exploring the best way for pe
   an open-source plugin for DeepSeek Harness: state a goal in one sentence, it asks what is unclear, runs
   the tasks in parallel, and brings finished work back to you.'
 first_seen: '2026-11-24T06:03:30Z'
-last_seen: '2026-12-05T03:39:33Z'
+last_seen: '2026-12-06T03:16:02Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/hovocope135-tech/DSH-projects
-  seen_at: '2026-12-05T03:39:33Z'
+  seen_at: '2026-12-06T03:16:02Z'
   metrics:
-    stars: 669
+    stars: 685
     forks: 18
     open_issues: 4
   kind: product

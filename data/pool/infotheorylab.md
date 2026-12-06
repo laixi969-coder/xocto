@@ -20,17 +20,17 @@ url: https://infotheorylab.github.io/Covert_Chess/
 canonical_url: https://infotheorylab.github.io/Covert_Chess
 summary: Can AI agents secretly play chess?
 first_seen: '2026-12-05T03:39:29Z'
-last_seen: '2026-12-05T03:39:29Z'
+last_seen: '2026-12-06T03:15:58Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://infotheorylab.github.io/Covert_Chess/
-  seen_at: '2026-12-05T03:39:29Z'
+  seen_at: '2026-12-06T03:15:58Z'
   metrics:
     points: 6
-    comments: 2
+    comments: 3
   kind: product
 ---
 

@@ -20,10 +20,11 @@ url: https://david.alvarezrosa.com
 canonical_url: https://david.alvarezrosa.com
 summary: I hid an easter egg on my homepage
 first_seen: '2026-11-30T03:27:17Z'
-last_seen: '2026-11-30T03:27:17Z'
+last_seen: '2026-12-06T03:16:53Z'
 status: pending_filter
 sources:
 - hackernews
+- newssearch
 sightings:
 - source: hackernews
   url: https://david.alvarezrosa.com
@@ -32,6 +33,11 @@ sightings:
     points: 6
     comments: 2
   kind: product
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMihAFBVV95cUxPaVNiVGZtSnZidlVFT1AxNGVDeEhXZEdvWDl5cHpkVWJqSkNaY3JSejR4dGpxbUFGREJmZGc3UWVieFNCdF9UbkpGZFVBSGt4U0c2dHRZUVhGMm9XdC1mcndCZy13eS1xN2xiZkdNbXJZcDZVQzAxb01SVmt5d0gxQjY5bzI?oc=5
+  seen_at: '2026-12-06T03:16:53Z'
+  metrics: {}
+  kind: news
 ---
 
 # david

@@ -21,16 +21,16 @@ canonical_url: https://github.com/sepiol026-wq/Kestrel
 summary: 'Autonomous AI agent for hacking: penetration testing, red teaming, vulnerability research, reverse
   engineering and systems operations.'
 first_seen: '2026-12-01T10:55:12Z'
-last_seen: '2026-12-05T03:39:33Z'
+last_seen: '2026-12-06T03:16:02Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/sepiol026-wq/Kestrel
-  seen_at: '2026-12-05T03:39:33Z'
+  seen_at: '2026-12-06T03:16:02Z'
   metrics:
-    stars: 65
+    stars: 66
     forks: 6
     open_issues: 0
   kind: product

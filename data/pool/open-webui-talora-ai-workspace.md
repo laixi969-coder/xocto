@@ -20,16 +20,16 @@ url: https://github.com/kenzz-devv/open-webui-talora-ai-workspace
 canonical_url: https://github.com/kenzz-devv/open-webui-talora-ai-workspace
 summary: Streamlined workspace for organizing and running AI workflows in one place.
 first_seen: '2026-11-20T03:15:55Z'
-last_seen: '2026-11-29T03:03:34Z'
+last_seen: '2026-12-06T03:16:02Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/kenzz-devv/open-webui-talora-ai-workspace
-  seen_at: '2026-11-29T03:03:34Z'
+  seen_at: '2026-12-06T03:16:02Z'
   metrics:
-    stars: 46
+    stars: 45
     forks: 0
     open_issues: 0
   kind: product
