@@ -21,16 +21,16 @@ canonical_url: https://github.com/OpenSAE/EverResearch
 summary: Give your AI agent the tools to organize, check, and reproduce research projects. Works with
   Claude Code, Codex, Cursor, Gemini CLI and more.
 first_seen: '2026-11-29T03:03:34Z'
-last_seen: '2026-12-06T03:16:02Z'
+last_seen: '2026-12-07T03:31:14Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/OpenSAE/EverResearch
-  seen_at: '2026-12-06T03:16:02Z'
+  seen_at: '2026-12-07T03:31:14Z'
   metrics:
-    stars: 234
+    stars: 247
     forks: 8
     open_issues: 0
   kind: product

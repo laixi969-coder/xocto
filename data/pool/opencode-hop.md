@@ -21,17 +21,17 @@ canonical_url: https://github.com/TkgJamuKeliling/opencode-hop
 summary: Unofficial opencode build that sets up its own free accounts, rotates them per request, and reconnects
   over a fresh address when the free tier still refuses — no key to bring.
 first_seen: '2026-12-02T17:28:29Z'
-last_seen: '2026-12-05T03:39:33Z'
+last_seen: '2026-12-07T03:31:14Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/TkgJamuKeliling/opencode-hop
-  seen_at: '2026-12-05T03:39:33Z'
+  seen_at: '2026-12-07T03:31:14Z'
   metrics:
-    stars: 123
-    forks: 12
+    stars: 124
+    forks: 13
     open_issues: 0
   kind: product
 ---

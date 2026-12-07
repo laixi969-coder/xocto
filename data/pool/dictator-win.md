@@ -21,16 +21,16 @@ canonical_url: https://diktator.uz
 summary: 'Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app,
   any model, Telegram under your rules.'
 first_seen: '2026-12-05T03:39:33Z'
-last_seen: '2026-12-06T03:16:02Z'
+last_seen: '2026-12-07T03:31:14Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://diktator.uz
-  seen_at: '2026-12-06T03:16:02Z'
+  seen_at: '2026-12-07T03:31:14Z'
   metrics:
-    stars: 759
+    stars: 757
     forks: 5
     open_issues: 0
   kind: product

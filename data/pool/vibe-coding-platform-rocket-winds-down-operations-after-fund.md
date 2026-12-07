@@ -1,0 +1,41 @@
+---
+slug: vibe-coding-platform-rocket-winds-down-operations-after-fund
+name: Vibe-coding platform Rocket winds down operations after funding falls through
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMigAJBVV95cUxPVEExUnU3d3B6M2dXQ0xHd3ZhV0Iydzk5TTFXdV9hQ1RSUmh0c3czcURqdjhMWkJhdzV0YjFRM0xOekF6RGg1OUpmOGtvY0ZDTjE5Q0tLOVdwM0VsbVB3U1NVLW5ZaFp5X1JfdjlOR19abFFHWm9uSm1QMmg3ZlFhVFhMQXhaYzQxVjFhSTdaMTAxdC1rOXJrd2Z3NGVaeXZzT3pmSUJmdUZaMTBmSkhhT2cwMndjM2ZpWC1xNUdBZmt6TEFCdWNNVmkySGxPb2FlSTVsdjFTUmhwQk5ZQ28wczJkYWRqLVJQV0pzRVBuNTdWaGpLWFlJUkhuR1paYlJM0gHKAUFVX3lxTE1TZ0NodDJoenRmM2hCOERDTnlrOWRyUkd4WGU5Vmt1LURSZlhRekNMRVdraWRMdzBFSXF1TkdNZGU4S0dMWjdXbzAxYmk3SUl1LV9UQl9uUER2TUUwTk1QZ1FIbWVZQ2VkLVI2cno4V284aXRlT3FkNkNCaEV5UEg4XzVGMGR6V2NLc2dfTTU3WHJGQUZvcUtOcGFpekpoRG1UYXJnZEFMZUtjQmVZV0hncU50S1JpcDBMczc0Mk1uQ1k3ekZ5cDRza0E?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMigAJBVV95cUxPVEExUnU3d3B6M2dXQ0xHd3ZhV0Iydzk5TTFXdV9hQ1RSUmh0c3czcURqdjhMWkJhdzV0YjFRM0xOekF6RGg1OUpmOGtvY0ZDTjE5Q0tLOVdwM0VsbVB3U1NVLW5ZaFp5X1JfdjlOR19abFFHWm9uSm1QMmg3ZlFhVFhMQXhaYzQxVjFhSTdaMTAxdC1rOXJrd2Z3NGVaeXZzT3pmSUJmdUZaMTBmSkhhT2cwMndjM2ZpWC1xNUdBZmt6TEFCdWNNVmkySGxPb2FlSTVsdjFTUmhwQk5ZQ28wczJkYWRqLVJQV0pzRVBuNTdWaGpLWFlJUkhuR1paYlJM0gHKAUFVX3lxTE1TZ0NodDJoenRmM2hCOERDTnlrOWRyUkd4WGU5Vmt1LURSZlhRekNMRVdraWRMdzBFSXF1TkdNZGU4S0dMWjdXbzAxYmk3SUl1LV9UQl9uUER2TUUwTk1QZ1FIbWVZQ2VkLVI2cno4V284aXRlT3FkNkNCaEV5UEg4XzVGMGR6V2NLc2dfTTU3WHJGQUZvcUtOcGFpekpoRG1UYXJnZEFMZUtjQmVZV0hncU50S1JpcDBMczc0Mk1uQ1k3ekZ5cDRza0E?oc=5
+summary: Vibe-coding platform Rocket winds down operations after funding falls through TechGig
+first_seen: '2026-12-07T03:32:44Z'
+last_seen: '2026-12-07T03:32:44Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMigAJBVV95cUxPVEExUnU3d3B6M2dXQ0xHd3ZhV0Iydzk5TTFXdV9hQ1RSUmh0c3czcURqdjhMWkJhdzV0YjFRM0xOekF6RGg1OUpmOGtvY0ZDTjE5Q0tLOVdwM0VsbVB3U1NVLW5ZaFp5X1JfdjlOR19abFFHWm9uSm1QMmg3ZlFhVFhMQXhaYzQxVjFhSTdaMTAxdC1rOXJrd2Z3NGVaeXZzT3pmSUJmdUZaMTBmSkhhT2cwMndjM2ZpWC1xNUdBZmt6TEFCdWNNVmkySGxPb2FlSTVsdjFTUmhwQk5ZQ28wczJkYWRqLVJQV0pzRVBuNTdWaGpLWFlJUkhuR1paYlJM0gHKAUFVX3lxTE1TZ0NodDJoenRmM2hCOERDTnlrOWRyUkd4WGU5Vmt1LURSZlhRekNMRVdraWRMdzBFSXF1TkdNZGU4S0dMWjdXbzAxYmk3SUl1LV9UQl9uUER2TUUwTk1QZ1FIbWVZQ2VkLVI2cno4V284aXRlT3FkNkNCaEV5UEg4XzVGMGR6V2NLc2dfTTU3WHJGQUZvcUtOcGFpekpoRG1UYXJnZEFMZUtjQmVZV0hncU50S1JpcDBMczc0Mk1uQ1k3ekZ5cDRza0E?oc=5
+  seen_at: '2026-12-07T03:32:44Z'
+  metrics: {}
+  kind: news
+---
+
+# Vibe-coding platform Rocket winds down operations after funding falls through
+
+Vibe-coding platform Rocket winds down operations after funding falls through TechGig
+
+## 笔记
+
+

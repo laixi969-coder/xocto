@@ -21,17 +21,17 @@ canonical_url: https://screenbench.dev
 summary: Multi-Screen UI Design Systems & Local MCP Visual Workbench for Claude Code, Cursor, Codex &
   Antigravity.
 first_seen: '2026-12-04T11:04:19Z'
-last_seen: '2026-12-06T03:16:02Z'
+last_seen: '2026-12-07T03:31:14Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://screenbench.dev
-  seen_at: '2026-12-06T03:16:02Z'
+  seen_at: '2026-12-07T03:31:14Z'
   metrics:
-    stars: 253
-    forks: 38
+    stars: 274
+    forks: 40
     open_issues: 0
   kind: product
 ---

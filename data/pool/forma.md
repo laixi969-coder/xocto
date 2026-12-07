@@ -21,18 +21,18 @@ canonical_url: https://github.com/wrong-nebula/forma
 summary: A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine,
   CLI, and MCP server
 first_seen: '2026-12-03T21:33:32Z'
-last_seen: '2026-12-06T03:16:02Z'
+last_seen: '2026-12-07T03:31:14Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/wrong-nebula/forma
-  seen_at: '2026-12-06T03:16:02Z'
+  seen_at: '2026-12-07T03:31:14Z'
   metrics:
-    stars: 9974
-    forks: 795
-    open_issues: 141
+    stars: 11427
+    forks: 931
+    open_issues: 138
   kind: product
 ---
 

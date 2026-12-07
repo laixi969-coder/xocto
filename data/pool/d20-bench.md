@@ -20,17 +20,17 @@ url: https://d20bench.com
 canonical_url: https://d20bench.com
 summary: Code-Graded Benchmark for LLMs as 5E Game Masters
 first_seen: '2026-12-06T03:15:58Z'
-last_seen: '2026-12-06T03:15:58Z'
+last_seen: '2026-12-07T03:31:03Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://d20bench.com
-  seen_at: '2026-12-06T03:15:58Z'
+  seen_at: '2026-12-07T03:31:03Z'
   metrics:
-    points: 24
-    comments: 1
+    points: 33
+    comments: 2
   kind: product
 ---
 

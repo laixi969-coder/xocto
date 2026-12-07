@@ -21,16 +21,16 @@ canonical_url: https://github.com/PrivateInverter/ComfyUI
 summary: Node-based GUI, API and backend for diffusion models. Build image, video and audio pipelines
   on a graph and run them 100% locally on Windows. Fast, modular, reproducible.
 first_seen: '2026-12-03T21:33:32Z'
-last_seen: '2026-12-06T03:16:02Z'
+last_seen: '2026-12-07T03:31:14Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/PrivateInverter/ComfyUI
-  seen_at: '2026-12-06T03:16:02Z'
+  seen_at: '2026-12-07T03:31:14Z'
   metrics:
-    stars: 212
+    stars: 208
     forks: 153
     open_issues: 0
   kind: product

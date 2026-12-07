@@ -20,16 +20,16 @@ url: https://open-diagram.dev
 canonical_url: https://open-diagram.dev
 summary: Python building blocks for dense architecture diagrams that check their own layout
 first_seen: '2026-11-24T06:03:30Z'
-last_seen: '2026-12-06T03:16:02Z'
+last_seen: '2026-12-07T03:31:14Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://open-diagram.dev
-  seen_at: '2026-12-06T03:16:02Z'
+  seen_at: '2026-12-07T03:31:14Z'
   metrics:
-    stars: 469
+    stars: 472
     forks: 39
     open_issues: 1
   kind: product

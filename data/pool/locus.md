@@ -20,18 +20,18 @@ url: https://github.com/sao-coding/locus
 canonical_url: https://github.com/sao-coding/locus
 summary: A fast, smooth database client for Windows. Built with Rust and GPUI.
 first_seen: '2026-12-04T11:04:19Z'
-last_seen: '2026-12-06T03:16:02Z'
+last_seen: '2026-12-07T03:31:14Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/sao-coding/locus
-  seen_at: '2026-12-06T03:16:02Z'
+  seen_at: '2026-12-07T03:31:14Z'
   metrics:
-    stars: 228
+    stars: 235
     forks: 7
-    open_issues: 2
+    open_issues: 9
   kind: product
 ---
 

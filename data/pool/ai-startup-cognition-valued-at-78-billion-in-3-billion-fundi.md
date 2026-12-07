@@ -20,7 +20,7 @@ url: https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZkdHY2pvbi1kVVQtMVp2NW
 canonical_url: https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZkdHY2pvbi1kVVQtMVp2NWN4VDEtSFV4OHhiX2NqS1hLcHdIaTJUd1QtbVpNRFZYazFKcjhfS3I3bzc3YzllYlRlYnRPWWd5cWUzRElFYTNOWGxERmRQOGlYdElpNWZaWWVDSEdrTk1QUTQxR3phMkEyZnJ1VVo2aWRBZGRPSXNjWGNSSlVpa3pna1p0TnprZVMtdUhNemQwWU9QcjBLUmtQS2c?oc=5
 summary: AI startup Cognition valued at $78 billion in $3 billion funding round Reuters
 first_seen: '2026-12-03T21:34:07Z'
-last_seen: '2026-12-06T03:16:53Z'
+last_seen: '2026-12-07T03:32:44Z'
 status: pending_filter
 sources:
 - newssearch
@@ -53,6 +53,11 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMieEFVX3lxTFBkZ1JYTnRxcU0xcTRneHJuMXhEaUZwRERoYmJvbk9Bdk45NzlIVmN5ZWVpMDlRMUF6ZzlFUjZ6bWZEaEROcU9XRHd5cFhOQ3BOTTRBcjRrSXlLRUtEUXZ6a2pUMjJoQUUwUjVra1k5a1JxSVQ1bzFnTQ?oc=5
   seen_at: '2026-12-06T03:16:53Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQS05eVJ4cElOUHZXcGV6b2VTUXR5NVFaSkVRamtBXzc3SlEzZnJPOTFra3FzbFhHTGI5TFJtUWFxTFBFdjNJbXVhUlVkS0ZKOFlXSnhLS1RHSnJOQngtczdEbnhKWG9OZi0xZnZUcnBOUTZkM3dYUzEtbUhZZnJWcTY0NnVnYk5ZRXlneEhIOVhVUGtJUXVfdzV5b1dmMUJXSDZvSWFtU1dUclJYTEpkUXNZY2tINWxPRVA4b21keVZFWUU5cnNqR0JkU0d5Tzd3UmVQVUdnaHfSAd4BQVVfeXFMTmJrRHJxekJpX3d1a1NOMjNSRU1WWGh1OVFGeXl6T0lySGgxb3BUbnkxRFBPWmNTVTM5NmtlN1A2N18yZjNocjFBVmxwdjhDVktSaU92OUdmV25kRG5WcGREbG1RaFdkbEFUZkc1amFhWnVUb1U1dEh4QmlGNXBhUGgtbHdnbm14QnY5V1NWSHJ2OG90eVZiY2J6QlU5eGxZSUVma3ZUcUlkQ1VGdllfbFNqSzFuWDAxSVJrd0UzdVB1b1NLZEV0QTItNzlLbllIVVpoS05HTE16UHhRNkxn?oc=5
+  seen_at: '2026-12-07T03:32:44Z'
   metrics: {}
   kind: news
 ---

@@ -20,17 +20,17 @@ url: https://mistral.ai/products/vibe/
 canonical_url: https://mistral.ai/products/vibe
 summary: The coding agent for chonky codebases
 first_seen: '2026-12-06T03:15:58Z'
-last_seen: '2026-12-06T03:15:58Z'
+last_seen: '2026-12-07T03:31:03Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://mistral.ai/products/vibe/
-  seen_at: '2026-12-06T03:15:58Z'
+  seen_at: '2026-12-07T03:31:03Z'
   metrics:
-    points: 343
-    comments: 119
+    points: 482
+    comments: 161
   kind: news
 ---
 

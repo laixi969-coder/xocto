@@ -20,18 +20,18 @@ url: https://cybedefend.com
 canonical_url: https://cybedefend.com
 summary: Agentic ASPM, the open source Snyk alternative. A full security audit in one command
 first_seen: '2026-12-02T17:28:29Z'
-last_seen: '2026-12-06T03:16:02Z'
+last_seen: '2026-12-07T03:31:14Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://cybedefend.com
-  seen_at: '2026-12-06T03:16:02Z'
+  seen_at: '2026-12-07T03:31:14Z'
   metrics:
-    stars: 339
-    forks: 32
-    open_issues: 4
+    stars: 429
+    forks: 45
+    open_issues: 5
   kind: product
 ---
 

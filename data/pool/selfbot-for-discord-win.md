@@ -21,16 +21,16 @@ canonical_url: https://denise-works1992.github.io/selfbot-for-discord-win
 summary: 'Selfbot For Discord: Discord automation client for Windows 10/11, with AI chatbot replies, slash
   command handling, context menu actions and status automation for personal account task automation.'
 first_seen: '2026-12-06T03:16:02Z'
-last_seen: '2026-12-06T03:16:02Z'
+last_seen: '2026-12-07T03:31:14Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://denise-works1992.github.io/selfbot-for-discord-win/
-  seen_at: '2026-12-06T03:16:02Z'
+  seen_at: '2026-12-07T03:31:14Z'
   metrics:
-    stars: 68
+    stars: 158
     forks: 0
     open_issues: 0
   kind: product

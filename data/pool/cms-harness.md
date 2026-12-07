@@ -21,17 +21,17 @@ canonical_url: https://github.com/Michaelzhao9/cms-harness
 summary: 'A whole app environment in one Rust binary, built to be run by AI: say what you need, it builds
   the pages, back end and data as drafts, and you publish. 一个让 AI 来搭、由人发布的应用环境。'
 first_seen: '2026-12-03T21:33:32Z'
-last_seen: '2026-12-06T03:16:02Z'
+last_seen: '2026-12-07T03:31:14Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/Michaelzhao9/cms-harness
-  seen_at: '2026-12-06T03:16:02Z'
+  seen_at: '2026-12-07T03:31:14Z'
   metrics:
-    stars: 69
-    forks: 11
+    stars: 83
+    forks: 12
     open_issues: 0
   kind: product
 ---

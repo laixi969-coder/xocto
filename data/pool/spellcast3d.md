@@ -21,18 +21,18 @@ canonical_url: https://github.com/IgorAherne/Spellcast3d
 summary: Generate high-quality 3D assets. Fast "image->3d->retopo->texture" pipeline. For game devs with
   8GB+ vram
 first_seen: '2026-12-02T17:28:29Z'
-last_seen: '2026-12-06T03:16:02Z'
+last_seen: '2026-12-07T03:31:14Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/IgorAherne/Spellcast3d
-  seen_at: '2026-12-06T03:16:02Z'
+  seen_at: '2026-12-07T03:31:14Z'
   metrics:
-    stars: 415
-    forks: 42
-    open_issues: 2
+    stars: 425
+    forks: 43
+    open_issues: 3
   kind: product
 ---
 

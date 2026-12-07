@@ -33,7 +33,7 @@ url: https://github.com/nichochar/ari
 canonical_url: https://github.com/nichochar/ari
 summary: learn stuff with pen + paper + AI
 first_seen: '2026-10-20T01:06:30Z'
-last_seen: '2026-12-06T03:15:58Z'
+last_seen: '2026-12-07T03:31:03Z'
 status: watching
 sources:
 - github
@@ -49,10 +49,10 @@ sightings:
   kind: product
 - source: hackernews
   url: https://github.com/nichochar/ari
-  seen_at: '2026-12-06T03:15:58Z'
+  seen_at: '2026-12-07T03:31:03Z'
   metrics:
-    points: 6
-    comments: 1
+    points: 9
+    comments: 3
   kind: product
 ---
 

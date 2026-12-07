@@ -21,18 +21,18 @@ canonical_url: https://github.com/w1ccc/sap-data-mcp
 summary: Read-only MCP servers that let AI assistants query SAP S/4HANA through RFC/BAPI, private-cloud
   OData and public-cloud released APIs. Every call audited; credentials stay local.
 first_seen: '2026-11-24T06:03:30Z'
-last_seen: '2026-12-06T03:16:02Z'
+last_seen: '2026-12-07T03:31:14Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/w1ccc/sap-data-mcp
-  seen_at: '2026-12-06T03:16:02Z'
+  seen_at: '2026-12-07T03:31:14Z'
   metrics:
     stars: 204
     forks: 1
-    open_issues: 2
+    open_issues: 0
   kind: product
 ---
 

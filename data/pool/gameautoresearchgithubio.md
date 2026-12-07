@@ -21,17 +21,17 @@ canonical_url: https://gameautoresearch.github.io
 summary: Game Autoresearch Bench measures how well AI agents train game-playing policies under a compute
   budget.
 first_seen: '2026-12-03T21:33:32Z'
-last_seen: '2026-12-06T03:16:02Z'
+last_seen: '2026-12-07T03:31:14Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://gameautoresearch.github.io/
-  seen_at: '2026-12-06T03:16:02Z'
+  seen_at: '2026-12-07T03:31:14Z'
   metrics:
-    stars: 465
-    forks: 30
+    stars: 478
+    forks: 33
     open_issues: 0
   kind: product
 ---

@@ -20,17 +20,17 @@ url: https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-
 canonical_url: https://xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa
 summary: Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning
 first_seen: '2026-12-06T03:15:58Z'
-last_seen: '2026-12-06T03:15:58Z'
+last_seen: '2026-12-07T03:31:03Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/
-  seen_at: '2026-12-06T03:15:58Z'
+  seen_at: '2026-12-07T03:31:03Z'
   metrics:
-    points: 56
-    comments: 5
+    points: 60
+    comments: 6
   kind: news
 ---
 

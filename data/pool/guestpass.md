@@ -21,16 +21,16 @@ canonical_url: https://github.com/fengyiqicoder/guestpass
 summary: Let anyone with a browser talk to your AI agent session. One link, no account, nothing to install
   on their side.
 first_seen: '2026-11-28T03:55:23Z'
-last_seen: '2026-12-06T03:16:02Z'
+last_seen: '2026-12-07T03:31:14Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/fengyiqicoder/guestpass
-  seen_at: '2026-12-06T03:16:02Z'
+  seen_at: '2026-12-07T03:31:14Z'
   metrics:
-    stars: 86
+    stars: 87
     forks: 6
     open_issues: 1
   kind: product

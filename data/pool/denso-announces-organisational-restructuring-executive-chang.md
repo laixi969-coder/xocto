@@ -1,0 +1,41 @@
+---
+slug: denso-announces-organisational-restructuring-executive-chang
+name: DENSO Announces Organisational Restructuring, Executive Changes From January 2027
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMiugFBVV95cUxNaEVsQzRsQnZxZmZWaHNESXotN3NtX0h3TkxKel9CQ2hTWTVzSGlHa0l2R1dwYnZVTEtVeW9SZWhOcTZKM0g1UGRWVDZmMU1hbV9JTk1QYm42QTZPZGZIQzJ0Q3N3VmFsY21yUTlFRGFoSVc5Y2h1WDdfSklNWnJwZWhLaVlJMXh0TGNoZ2Y0cFFkejYxOWxzY1J6OWtSTnBlYVMxSy1jRjJFd0c1TENocVdIX2syWjQ4WFHSAcIBQVVfeXFMTm9aWWdUTkVrcWZLdDZXczlxb29SSFJhRkhDTlg2N3I4cEx4cnZxYW9peXk0bk05RzI0eXhOR3dnZjgzY09iQVhkUFhHQ190eHVDVlRRb1Z5cWl2NG5XSnFWRFhmU0NlWWExVVhLcUxFVUtIS3dhd0Z2a0dwX3cyTEtSZ0ZleGxuVVQ3eFN4TDVtYWhNdy1lWXhKdmptLXJIakFDNGlCb09JVmRjaVpJUFNQWHlQVkdYa2FfU0FtcDg0WHc?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMiugFBVV95cUxNaEVsQzRsQnZxZmZWaHNESXotN3NtX0h3TkxKel9CQ2hTWTVzSGlHa0l2R1dwYnZVTEtVeW9SZWhOcTZKM0g1UGRWVDZmMU1hbV9JTk1QYm42QTZPZGZIQzJ0Q3N3VmFsY21yUTlFRGFoSVc5Y2h1WDdfSklNWnJwZWhLaVlJMXh0TGNoZ2Y0cFFkejYxOWxzY1J6OWtSTnBlYVMxSy1jRjJFd0c1TENocVdIX2syWjQ4WFHSAcIBQVVfeXFMTm9aWWdUTkVrcWZLdDZXczlxb29SSFJhRkhDTlg2N3I4cEx4cnZxYW9peXk0bk05RzI0eXhOR3dnZjgzY09iQVhkUFhHQ190eHVDVlRRb1Z5cWl2NG5XSnFWRFhmU0NlWWExVVhLcUxFVUtIS3dhd0Z2a0dwX3cyTEtSZ0ZleGxuVVQ3eFN4TDVtYWhNdy1lWXhKdmptLXJIakFDNGlCb09JVmRjaVpJUFNQWHlQVkdYa2FfU0FtcDg0WHc?oc=5
+summary: DENSO Announces Organisational Restructuring, Executive Changes From January 2027 Autocar Professional
+first_seen: '2026-12-07T03:32:44Z'
+last_seen: '2026-12-07T03:32:44Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMiugFBVV95cUxNaEVsQzRsQnZxZmZWaHNESXotN3NtX0h3TkxKel9CQ2hTWTVzSGlHa0l2R1dwYnZVTEtVeW9SZWhOcTZKM0g1UGRWVDZmMU1hbV9JTk1QYm42QTZPZGZIQzJ0Q3N3VmFsY21yUTlFRGFoSVc5Y2h1WDdfSklNWnJwZWhLaVlJMXh0TGNoZ2Y0cFFkejYxOWxzY1J6OWtSTnBlYVMxSy1jRjJFd0c1TENocVdIX2syWjQ4WFHSAcIBQVVfeXFMTm9aWWdUTkVrcWZLdDZXczlxb29SSFJhRkhDTlg2N3I4cEx4cnZxYW9peXk0bk05RzI0eXhOR3dnZjgzY09iQVhkUFhHQ190eHVDVlRRb1Z5cWl2NG5XSnFWRFhmU0NlWWExVVhLcUxFVUtIS3dhd0Z2a0dwX3cyTEtSZ0ZleGxuVVQ3eFN4TDVtYWhNdy1lWXhKdmptLXJIakFDNGlCb09JVmRjaVpJUFNQWHlQVkdYa2FfU0FtcDg0WHc?oc=5
+  seen_at: '2026-12-07T03:32:44Z'
+  metrics: {}
+  kind: news
+---
+
+# DENSO Announces Organisational Restructuring, Executive Changes From January 2027
+
+DENSO Announces Organisational Restructuring, Executive Changes From January 2027 Autocar Professional
+
+## 笔记
+
+

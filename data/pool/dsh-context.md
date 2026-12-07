@@ -26,7 +26,7 @@ summary: Best DeepSeek Harness plugin for context insight and management, with c
   how the context is made of, and how it evolves. 一站式 DeepSeek Harness 上下文可视化插件，Context 面板及浏览器与 Context
   命令，透视上下文组成、演进、压缩、剪枝等事件与动作。
 first_seen: '2026-08-14T08:23:28Z'
-last_seen: '2026-12-06T03:16:02Z'
+last_seen: '2026-12-07T03:31:14Z'
 status: queued
 sources:
 - github
@@ -441,9 +441,9 @@ sightings:
   kind: product
 - source: github
   url: https://www.npmjs.com/package/dsh-workflow-canvas
-  seen_at: '2026-12-05T03:39:33Z'
+  seen_at: '2026-12-07T03:31:14Z'
   metrics:
-    stars: 45
+    stars: 46
     forks: 5
     open_issues: 0
   kind: product

@@ -1,0 +1,46 @@
+---
+slug: coram-ai-secures-usd-66-million-in-total-funding-for-securit
+name: Coram AI secures USD 66 million in total funding for security software
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQnIwZk9ZM2g4M2RsVy1hSEgzU09JRG1RajBhdW1sR2x0MC13bTJ4UlJIeGtDX2NCbmpCNjBYZDVNWkZRVTkzei0zaWJnWmdsQkt3dWZrMW1CMDE4VjVkS2RXTFZ5MFhKUWdmT3F1R2I1cjVwbEl3aUpsbkFWamIyenIwYnc5RXhmNGJMaE05MGpTcW1pdmIwOEhGRG10dFJURUktcTJOVGlUQ3hOU2hIYkstdVhSOG5sZWdkS2x6MVRpel9sTXBEa0Ribk80ekQwYjR2eGpzdHNaOFU2aFZyNDU5b3pSYzlVZE9DREp0V3dIenVXaHA40gHAAUFVX3lxTFBGLV9DZ1d6YmJqbDNmcm9HWXZzbW5uVFpjWThBcGUzN2NDbUxmMWJWMUdMWFpOVmZUaUFPTnBMUEhiVlR3aWlzcVhscHN6TzRNa3lqbFR1MGc1bjQxa3Q3eUdKVFJERGxFQ2FoUEVEWmFtdlNiOUs3VHhtWmpUcHo3RVNjNDFheFpFY0h6amxQNWM1Sl82ZlBURXl2c0JsZzVuNVZ0Z0dzM0Y0UkpOT2VUWVdMbGNjbTB2eDUwTVRJUA?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQnIwZk9ZM2g4M2RsVy1hSEgzU09JRG1RajBhdW1sR2x0MC13bTJ4UlJIeGtDX2NCbmpCNjBYZDVNWkZRVTkzei0zaWJnWmdsQkt3dWZrMW1CMDE4VjVkS2RXTFZ5MFhKUWdmT3F1R2I1cjVwbEl3aUpsbkFWamIyenIwYnc5RXhmNGJMaE05MGpTcW1pdmIwOEhGRG10dFJURUktcTJOVGlUQ3hOU2hIYkstdVhSOG5sZWdkS2x6MVRpel9sTXBEa0Ribk80ekQwYjR2eGpzdHNaOFU2aFZyNDU5b3pSYzlVZE9DREp0V3dIenVXaHA40gHAAUFVX3lxTFBGLV9DZ1d6YmJqbDNmcm9HWXZzbW5uVFpjWThBcGUzN2NDbUxmMWJWMUdMWFpOVmZUaUFPTnBMUEhiVlR3aWlzcVhscHN6TzRNa3lqbFR1MGc1bjQxa3Q3eUdKVFJERGxFQ2FoUEVEWmFtdlNiOUs3VHhtWmpUcHo3RVNjNDFheFpFY0h6amxQNWM1Sl82ZlBURXl2c0JsZzVuNVZ0Z0dzM0Y0UkpOT2VUWVdMbGNjbTB2eDUwTVRJUA?oc=5
+summary: Coram AI secures USD 66 million in total funding for security software TechGig
+first_seen: '2026-12-07T03:32:44Z'
+last_seen: '2026-12-07T03:32:44Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQnIwZk9ZM2g4M2RsVy1hSEgzU09JRG1RajBhdW1sR2x0MC13bTJ4UlJIeGtDX2NCbmpCNjBYZDVNWkZRVTkzei0zaWJnWmdsQkt3dWZrMW1CMDE4VjVkS2RXTFZ5MFhKUWdmT3F1R2I1cjVwbEl3aUpsbkFWamIyenIwYnc5RXhmNGJMaE05MGpTcW1pdmIwOEhGRG10dFJURUktcTJOVGlUQ3hOU2hIYkstdVhSOG5sZWdkS2x6MVRpel9sTXBEa0Ribk80ekQwYjR2eGpzdHNaOFU2aFZyNDU5b3pSYzlVZE9DREp0V3dIenVXaHA40gHAAUFVX3lxTFBGLV9DZ1d6YmJqbDNmcm9HWXZzbW5uVFpjWThBcGUzN2NDbUxmMWJWMUdMWFpOVmZUaUFPTnBMUEhiVlR3aWlzcVhscHN6TzRNa3lqbFR1MGc1bjQxa3Q3eUdKVFJERGxFQ2FoUEVEWmFtdlNiOUs3VHhtWmpUcHo3RVNjNDFheFpFY0h6amxQNWM1Sl82ZlBURXl2c0JsZzVuNVZ0Z0dzM0Y0UkpOT2VUWVdMbGNjbTB2eDUwTVRJUA?oc=5
+  seen_at: '2026-12-07T03:32:44Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRi1fQ2dXemJiamwzZnJvR1l2c21ublRaY1k4QXBlMzdjQ21MZjFiVjFHTFhaTlZmVGlBT05wTFBIYlZUd2lpc3FYbHBzek80TWt5amxUdTBnNW40MWt0N3lHSlRSRERsRUNhaFBFRFphbXZTYjlLN1R4bVpqVHB6N0VTYzQxYXhaRWNIempsUDVjNUpfNmZQVEV5dnNCbGc1bjVWdGdHczNGNFJKTk9lVFlXTGxjY20wdng1ME1USVDSAcABQVVfeXFMUEYtX0NnV3piYmpsM2Zyb0dZdnNtbm5UWmNZOEFwZTM3Y0NtTGYxYlYxR0xYWk5WZlRpQU9OcExQSGJWVHdpaXNxWGxwc3pPNE1reWpsVHUwZzVuNDFrdDd5R0pUUkREbEVDYWhQRURaYW12U2I5SzdUeG1aalRwejdFU2M0MWF4WkVjSHpqbFA1YzVKXzZmUFRFeXZzQmxnNW41VnRnR3MzRjRSSk5PZVRZV0xsY2NtMHZ4NTBNVElQ?oc=5
+  seen_at: '2026-12-07T03:32:44Z'
+  metrics: {}
+  kind: news
+---
+
+# Coram AI secures USD 66 million in total funding for security software
+
+Coram AI secures USD 66 million in total funding for security software TechGig
+
+## 笔记
+
+

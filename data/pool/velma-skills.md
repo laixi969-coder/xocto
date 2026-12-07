@@ -21,16 +21,16 @@ canonical_url: https://github.com/modulate-ai/velma-skills
 summary: 'Agent Skills for Modulate''s Velma voice AI: deepfake and AI music detection, PII redaction
   and transcription, using curl'
 first_seen: '2026-12-04T11:04:19Z'
-last_seen: '2026-12-06T03:16:02Z'
+last_seen: '2026-12-07T03:31:14Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/modulate-ai/velma-skills
-  seen_at: '2026-12-06T03:16:02Z'
+  seen_at: '2026-12-07T03:31:14Z'
   metrics:
-    stars: 55
+    stars: 57
     forks: 1
     open_issues: 11
   kind: product

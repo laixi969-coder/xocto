@@ -27,7 +27,7 @@ url: https://muse.ai/
 canonical_url: https://muse.ai
 summary: Your personal AI agent that gets things done
 first_seen: '2026-09-10T05:13:24Z'
-last_seen: '2026-12-06T03:16:53Z'
+last_seen: '2026-12-07T03:32:44Z'
 status: pending_filter
 sources:
 - producthunt
@@ -688,6 +688,16 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa29CYlFqRGhlVHFyZnUzcWloSzdFVFJyeTF0c3RBeU8xR3JiRHVLYjRTbmpfNTRPTEh1c25TTms5WXB1dFZjT0Q4bkJubjZKQjQyVmkwY2FrTHlBSENEMGE1SjFBN3ptWXNwV2daWUJ2aFh4U2EtdWZDelpzTzcxUHotVkZ3S3VuOUlrdUVlQng4ajJUR2c0MHRrZEswaDlFeWVvcU5QVGoxa3pSVjNGamJKVmxOcERlQ2FN?oc=5
   seen_at: '2026-12-06T03:16:53Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMizgFBVV95cUxQTVZZWTA5SXJYSnRTWFpIYTlySktuR1dwZXZIWXdhSnZrQlg2UF9vMC0wVURvblpJMzhpMzF3NVhXbnpYMHhpU252eVVPWDhNVmhhVmFxUExGWjV2V2xJMGMzVnlPWmt0M2JPWEpQT0czZmdiNU43ZUpwcFpicDI2eG15R3czdXp3S2FqMjFmS2ZZdm5hYS1PSk03YXpMeExCcXJITDJkNk9GSXRFWDdjMUpwZHpYWkdEYWNpR1FxQWNsQUxmaF9jSmlETkFRZ9IB0wFBVV95cUxPcFRWdkdkclFDaDBkdTJKbnFTRm1Xb0h1eGpvSlQyOW9jRXA2dGpCTHp2akhBT3NmZGxHNDUwVE9JZjhPX2ZvakRtZW5LNjRVRi0wb1J2WDl6OTIyR0VCZl9PU0hpUFNaRHlmbmt0LUNBaXVaaGdzT0ZRUUlZVHBNdkF0blRyRjZmejBOQVA2U19FbzdtclRsNmM5OFp4S3F0LVQwYm1wdjIwb3B4dVVnMUJ2Sm9BZ0gxYkhpOVBBLVFZdDlaU0FhVlkwaWUtRl9UYWRR?oc=5
+  seen_at: '2026-12-07T03:32:44Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMi7gFBVV95cUxQeExma3FJYzN6bHJkelhfdEFnY290dTJ3QVo5M04wcldmX1Z0cENWdGdMMXFOSnFwWFFhRUkxVkhZVDVHdlpjZmpZX2NjQ0JJMFk1LW5tLTh4R1RfQUxlalh3S1R0Rkl5SDh2SjlsdlhJMG1sZl9FRVRLWHJQMGNVTWJMU1pwZmdWRldESXkxYXJ6bzhHa1hITlN2REFtYUtwWjd4S0w4UEwwV2Mwbi1sS2hidW5RODNmdU1QWHItQ1hsU1dLaGcwUHFOWUVOcmN2a2psU25lMVpBaGRzWncwWHJ2ajV2SGIwMWlKSHVn?oc=5
+  seen_at: '2026-12-07T03:32:44Z'
   metrics: {}
   kind: news
 ---

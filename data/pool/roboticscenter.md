@@ -20,17 +20,17 @@ url: https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evalua
 canonical_url: https://roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612
 summary: '“I know better than you”: Evaluating silent instruction overrides'
 first_seen: '2026-12-06T03:15:58Z'
-last_seen: '2026-12-06T03:15:58Z'
+last_seen: '2026-12-07T03:31:03Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612
-  seen_at: '2026-12-06T03:15:58Z'
+  seen_at: '2026-12-07T03:31:03Z'
   metrics:
-    points: 37
-    comments: 24
+    points: 74
+    comments: 56
   kind: news
 ---
 
