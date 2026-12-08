@@ -20,16 +20,16 @@ url: https://github.com/14-crypto/yuejuan-ai
 canonical_url: https://github.com/14-crypto/yuejuan-ai
 summary: 网上阅卷平台的 AI 批改工具 | LLM-based grading for online exam-marking platforms
 first_seen: '2026-12-07T03:31:14Z'
-last_seen: '2026-12-07T03:31:14Z'
+last_seen: '2026-12-08T07:43:07Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/14-crypto/yuejuan-ai
-  seen_at: '2026-12-07T03:31:14Z'
+  seen_at: '2026-12-08T07:43:07Z'
   metrics:
-    stars: 45
+    stars: 51
     forks: 0
     open_issues: 0
   kind: product

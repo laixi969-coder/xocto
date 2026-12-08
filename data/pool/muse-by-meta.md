@@ -27,7 +27,7 @@ url: https://muse.ai/
 canonical_url: https://muse.ai
 summary: Your personal AI agent that gets things done
 first_seen: '2026-09-10T05:13:24Z'
-last_seen: '2026-12-07T03:32:44Z'
+last_seen: '2026-12-08T07:43:35Z'
 status: pending_filter
 sources:
 - producthunt
@@ -698,6 +698,11 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMi7gFBVV95cUxQeExma3FJYzN6bHJkelhfdEFnY290dTJ3QVo5M04wcldmX1Z0cENWdGdMMXFOSnFwWFFhRUkxVkhZVDVHdlpjZmpZX2NjQ0JJMFk1LW5tLTh4R1RfQUxlalh3S1R0Rkl5SDh2SjlsdlhJMG1sZl9FRVRLWHJQMGNVTWJMU1pwZmdWRldESXkxYXJ6bzhHa1hITlN2REFtYUtwWjd4S0w4UEwwV2Mwbi1sS2hidW5RODNmdU1QWHItQ1hsU1dLaGcwUHFOWUVOcmN2a2psU25lMVpBaGRzWncwWHJ2ajV2SGIwMWlKSHVn?oc=5
   seen_at: '2026-12-07T03:32:44Z'
+  metrics: {}
+  kind: news
+- source: officialfeeds
+  url: https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/
+  seen_at: '2026-12-08T07:43:35Z'
   metrics: {}
   kind: news
 ---

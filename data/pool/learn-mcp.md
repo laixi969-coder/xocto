@@ -22,17 +22,17 @@ summary: 'The CCDV-F Bootcamp Part I: build, deploy and sell multi-tenant remote
   for Claude and ChatGPT, step by step, on Cloudflare Workers, Neon and Better Auth. Hands-on CCDV-F and
   PCDV-F prep, and the companion to The AI Agent Factory book.'
 first_seen: '2026-12-05T03:39:33Z'
-last_seen: '2026-12-07T03:31:14Z'
+last_seen: '2026-12-08T07:43:07Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://agentfactory.panaversity.org/building-ai-workers/overview/
-  seen_at: '2026-12-07T03:31:14Z'
+  seen_at: '2026-12-08T07:43:07Z'
   metrics:
-    stars: 58
-    forks: 629
+    stars: 63
+    forks: 657
     open_issues: 11
   kind: product
 ---

@@ -21,16 +21,16 @@ canonical_url: https://github.com/machinepulse-ai/karpo-browser
 summary: 'A browser for AI agents: a decision model (System 1) does the steps on the page, your agent
   (System 2) plans, reads and answers'
 first_seen: '2026-12-05T03:39:33Z'
-last_seen: '2026-12-07T03:31:14Z'
+last_seen: '2026-12-08T07:43:07Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/machinepulse-ai/karpo-browser
-  seen_at: '2026-12-07T03:31:14Z'
+  seen_at: '2026-12-08T07:43:07Z'
   metrics:
-    stars: 257
+    stars: 292
     forks: 23
     open_issues: 0
   kind: product

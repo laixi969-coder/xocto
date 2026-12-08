@@ -21,17 +21,17 @@ canonical_url: https://uni-medical.github.io/sage-med-harness-homepage
 summary: 'An open component ecosystem for medical AI agents: discover capabilities, build agents, improve
   through task feedback.'
 first_seen: '2026-12-07T03:31:14Z'
-last_seen: '2026-12-07T03:31:14Z'
+last_seen: '2026-12-08T07:43:07Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://uni-medical.github.io/sage-med-harness-homepage/
-  seen_at: '2026-12-07T03:31:14Z'
+  seen_at: '2026-12-08T07:43:07Z'
   metrics:
-    stars: 45
-    forks: 3
+    stars: 64
+    forks: 4
     open_issues: 0
   kind: product
 ---

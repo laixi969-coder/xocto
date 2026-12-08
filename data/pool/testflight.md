@@ -11,11 +11,19 @@ inspiration_en: The trend is on-device skills that run offline grabbing the must
   meeting rooms, classrooms, and hospital waiting areas—places with weak signal where the spoken content
   cannot be uploaded.
 priority_review: false
+project_type: ''
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
 url: https://testflight.apple.com/join/pQKnQgZZ
 canonical_url: https://testflight.apple.com/join/pQKnQgZZ
 summary: I wrapped iOS 27's on-device AI into an offline live captioning app
 first_seen: '2026-08-18T13:32:56Z'
-last_seen: '2026-08-18T14:52:32Z'
+last_seen: '2026-12-08T07:43:02Z'
 status: queued
 sources:
 - hackernews
@@ -26,6 +34,14 @@ sightings:
   metrics:
     points: 5
     comments: 1
+  kind: product
+- source: hackernews
+  url: https://testflight.apple.com/join/aTs659p3
+  seen_at: '2026-12-08T07:43:02Z'
+  metrics:
+    points: 5
+    comments: 2
+  kind: product
 ---
 
 # testflight

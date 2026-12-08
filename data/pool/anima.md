@@ -33,10 +33,11 @@ url: https://anima.arcumet.com
 canonical_url: https://anima.arcumet.com
 summary: interactive biology models from plain English (open source)
 first_seen: '2026-10-18T00:03:44Z'
-last_seen: '2026-10-18T00:03:44Z'
-status: watching
+last_seen: '2026-12-08T07:44:00Z'
+status: pending_filter
 sources:
 - hackernews
+- newssearch
 sightings:
 - source: hackernews
   url: https://anima.arcumet.com
@@ -45,6 +46,11 @@ sightings:
     points: 5
     comments: 0
   kind: product
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMimAFBVV95cUxQT01TWjBNcjRUX0YxdU5fUkNXRnNVbXJ2dDJUR3BIcHdLSnVDZWg4cERpRi1Nb1lIMTlZUDVfV25rRGZXdFgxSHVLQVY2S1BVQzN5Tl9HLVFiREZzWFN0bUd3TVZhQ24ySGxzS2pnQW9xdUFLRTh0VVpnek15Z29XSmw3N0lIS0FXQTV5YmVBZkJRU18wem1wZA?oc=5
+  seen_at: '2026-12-08T07:44:00Z'
+  metrics: {}
+  kind: news
 ---
 
 # Anima

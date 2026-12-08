@@ -1,0 +1,42 @@
+---
+slug: d2c-brands-step-up-spending-to-feature-in-ai-recommendations
+name: D2C brands step up spending to feature in AI recommendations as product discovery habits shift
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMi8AFBVV95cUxOaVJjRFBtTnBackljLXlIaVczX3RCUGRYTjdYdTJxZGRpZzN4bXlnY2Z3Z3BjM2cwNkM2N1ZTRGpuZElHV1JCZHZtLWVNblBMVHBiajZtSWlyQWZSci13QUViZ2VRTnpkb0NsRTVCdnVxU1UzandtekJqQU5wdXJBR3RMYzBLbkJpNlB1ZDlCRXdmOWRJXzdJN0hWNlVHZERRcDNoR2U4WGxLSW9DRzFSWW9STWwycEJUNkZ5Q1FwV09iMHdSS0ZOVF91Qk9Bd3QtOUZ6WjhBV2g3dnZxTUFreHFybUpsSmJGdTd6OUE3a0nSAfYBQVVfeXFMTjBkdjIzWDF0QjJjcll4bUlUTkJ2RndFeVROLXptSTlPVUh0eXdZb1lVU2t0Uk9UOTlSWGpBWnhvbGxVakdmUEVKRm9FVW15R05NNHVTSGotZzJXelhtWFpZOE94SG1reDNaakFjWnVGOHJ1SS1ORVFmMHdzWF9wS0VtRVRZb3kwZXhKTUVWZExkZGt0czQxaXdZTHRRb3kxNHd6OEY4RWNHbTNLaWcydk90ZkFBOGxtRVhHQ3pMYXpkTEo4Z19HUHNUeGVLallfQUVWSG96dTlXQ1Rkc0hjUDlZcmo1U29PcHBmWEJQbWZ4aEh0RXdR?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMi8AFBVV95cUxOaVJjRFBtTnBackljLXlIaVczX3RCUGRYTjdYdTJxZGRpZzN4bXlnY2Z3Z3BjM2cwNkM2N1ZTRGpuZElHV1JCZHZtLWVNblBMVHBiajZtSWlyQWZSci13QUViZ2VRTnpkb0NsRTVCdnVxU1UzandtekJqQU5wdXJBR3RMYzBLbkJpNlB1ZDlCRXdmOWRJXzdJN0hWNlVHZERRcDNoR2U4WGxLSW9DRzFSWW9STWwycEJUNkZ5Q1FwV09iMHdSS0ZOVF91Qk9Bd3QtOUZ6WjhBV2g3dnZxTUFreHFybUpsSmJGdTd6OUE3a0nSAfYBQVVfeXFMTjBkdjIzWDF0QjJjcll4bUlUTkJ2RndFeVROLXptSTlPVUh0eXdZb1lVU2t0Uk9UOTlSWGpBWnhvbGxVakdmUEVKRm9FVW15R05NNHVTSGotZzJXelhtWFpZOE94SG1reDNaakFjWnVGOHJ1SS1ORVFmMHdzWF9wS0VtRVRZb3kwZXhKTUVWZExkZGt0czQxaXdZTHRRb3kxNHd6OEY4RWNHbTNLaWcydk90ZkFBOGxtRVhHQ3pMYXpkTEo4Z19HUHNUeGVLallfQUVWSG96dTlXQ1Rkc0hjUDlZcmo1U29PcHBmWEJQbWZ4aEh0RXdR?oc=5
+summary: D2C brands step up spending to feature in AI recommendations as product discovery habits shift
+  Moneycontrol.com
+first_seen: '2026-12-08T07:44:00Z'
+last_seen: '2026-12-08T07:44:00Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMi8AFBVV95cUxOaVJjRFBtTnBackljLXlIaVczX3RCUGRYTjdYdTJxZGRpZzN4bXlnY2Z3Z3BjM2cwNkM2N1ZTRGpuZElHV1JCZHZtLWVNblBMVHBiajZtSWlyQWZSci13QUViZ2VRTnpkb0NsRTVCdnVxU1UzandtekJqQU5wdXJBR3RMYzBLbkJpNlB1ZDlCRXdmOWRJXzdJN0hWNlVHZERRcDNoR2U4WGxLSW9DRzFSWW9STWwycEJUNkZ5Q1FwV09iMHdSS0ZOVF91Qk9Bd3QtOUZ6WjhBV2g3dnZxTUFreHFybUpsSmJGdTd6OUE3a0nSAfYBQVVfeXFMTjBkdjIzWDF0QjJjcll4bUlUTkJ2RndFeVROLXptSTlPVUh0eXdZb1lVU2t0Uk9UOTlSWGpBWnhvbGxVakdmUEVKRm9FVW15R05NNHVTSGotZzJXelhtWFpZOE94SG1reDNaakFjWnVGOHJ1SS1ORVFmMHdzWF9wS0VtRVRZb3kwZXhKTUVWZExkZGt0czQxaXdZTHRRb3kxNHd6OEY4RWNHbTNLaWcydk90ZkFBOGxtRVhHQ3pMYXpkTEo4Z19HUHNUeGVLallfQUVWSG96dTlXQ1Rkc0hjUDlZcmo1U29PcHBmWEJQbWZ4aEh0RXdR?oc=5
+  seen_at: '2026-12-08T07:44:00Z'
+  metrics: {}
+  kind: news
+---
+
+# D2C brands step up spending to feature in AI recommendations as product discovery habits shift
+
+D2C brands step up spending to feature in AI recommendations as product discovery habits shift Moneycontrol.com
+
+## 笔记
+
+

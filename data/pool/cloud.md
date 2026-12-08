@@ -23,7 +23,7 @@ summary: "这个网站注册就送 15 美元额度，用来注册 Muse 只用几
   \ 也可以直接地址栏输入这个路径:  https://cloud.browser-use.com/browser\r\n- 点击右上角 “Launch & Open” ,   这时候会弹出一个浏览器窗口,\
   \ 地址栏输入 http://muse.ai ,  \r\n- 按正常流程注册即可\r\n- 结束后记得右上角关闭这个实例，确保安全"
 first_seen: '2026-09-25T04:43:34Z'
-last_seen: '2026-12-05T03:40:05Z'
+last_seen: '2026-12-08T07:44:00Z'
 status: pending_filter
 sources:
 - v2ex
@@ -385,6 +385,11 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMilAFBVV95cUxPLUNOWG9nX1VoRUFVZndHa0J3VklFSHpURzBZS2FIWTlKNlpad1VtLW10eFVFRUpRSHJIbjZvTW05MlE1cGF2aDRzdnN0anJrQXRucmRqZ1RhUjJ2a0J0V3RzMjVtOGpjQnY4RDduTmUxNVZIMWdzYVBRUDFMdmtvWFN1eGs3TG5TVHRnMkhXbXZBTnlW?oc=5
   seen_at: '2026-12-05T03:40:05Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMivwFBVV95cUxQekx3OWwxVU9jeGh1TUZrSUdMcFc3Mk1nY2lQYmpZbWdMamx3QkRfWFFOLWdmTDM3WlBXaklmaGNIVEMxcjltN1JRcWl5SDUxWnhSRk41c3QzMC1WTjZQWXNwcjlEeVVJamxJTnM5c3FBekExMWRiWEcydzZYWExWRmtOdUlPLUdZU3RYZmhfTDBycEd1R2YtbDZPc1lsUVVGSkE2X090azI5RG9BWmQ2X2ptWVlzU09HaU1EeFZHRQ?oc=5
+  seen_at: '2026-12-08T07:44:00Z'
   metrics: {}
   kind: news
 ---

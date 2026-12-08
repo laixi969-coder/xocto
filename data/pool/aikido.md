@@ -20,7 +20,7 @@ url: https://www.aikido.dev/blog/python-packages-vulnerable-node2shell-brotli-cv
 canonical_url: https://aikido.dev/blog/python-packages-vulnerable-node2shell-brotli-cve-2026-111497
 summary: Node2Shell evolves to HTTP2Shell, blast radius affects many HTTP libs and apps
 first_seen: '2026-10-25T00:21:02Z'
-last_seen: '2026-10-25T00:21:02Z'
+last_seen: '2026-12-08T07:43:02Z'
 status: pending_filter
 sources:
 - hackernews
@@ -31,6 +31,13 @@ sightings:
   metrics:
     points: 270
     comments: 136
+  kind: news
+- source: hackernews
+  url: https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk
+  seen_at: '2026-12-08T07:43:02Z'
+  metrics:
+    points: 78
+    comments: 4
   kind: news
 ---
 

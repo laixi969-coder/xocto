@@ -21,18 +21,18 @@ canonical_url: https://sherwinvishesh.github.io/clara
 summary: Project management for software teams that work with coding agents. The board is Markdown in
   your repo; people use a CLI and a web board, agents use MCP.
 first_seen: '2026-12-01T10:55:12Z'
-last_seen: '2026-12-07T03:31:14Z'
+last_seen: '2026-12-08T07:43:07Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://sherwinvishesh.github.io/clara/
-  seen_at: '2026-12-07T03:31:14Z'
+  seen_at: '2026-12-08T07:43:07Z'
   metrics:
-    stars: 975
+    stars: 991
     forks: 164
-    open_issues: 3
+    open_issues: 5
   kind: product
 ---
 

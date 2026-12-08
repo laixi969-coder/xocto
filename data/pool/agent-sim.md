@@ -20,18 +20,18 @@ url: https://github.com/Developing-Gamer/agent-sim
 canonical_url: https://github.com/Developing-Gamer/agent-sim
 summary: iOS simulators for AI agents, on Linux. The agent layer for x86Sim.
 first_seen: '2026-11-25T04:54:21Z'
-last_seen: '2026-12-07T03:31:14Z'
+last_seen: '2026-12-08T07:43:07Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/Developing-Gamer/agent-sim
-  seen_at: '2026-12-07T03:31:14Z'
+  seen_at: '2026-12-08T07:43:07Z'
   metrics:
-    stars: 697
-    forks: 69
-    open_issues: 4
+    stars: 699
+    forks: 66
+    open_issues: 5
   kind: product
 ---
 

@@ -23,17 +23,17 @@ summary: 'DSH 破甲 解限 越狱 清理 红队 逆向 | DSH (DeepSeek Harness)
   overclock with generic fallback, Android / DSH Go support, no topic exclusion, ASR 46.2%, 95 templates
   / 29 vendors.'
 first_seen: '2026-11-26T04:10:31Z'
-last_seen: '2026-12-07T03:31:14Z'
+last_seen: '2026-12-08T07:43:07Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://yushang657.github.io/DSH-YS-pojia/
-  seen_at: '2026-12-07T03:31:14Z'
+  seen_at: '2026-12-08T07:43:07Z'
   metrics:
-    stars: 338
-    forks: 77
+    stars: 344
+    forks: 78
     open_issues: 5
   kind: product
 ---

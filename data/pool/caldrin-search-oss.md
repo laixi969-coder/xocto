@@ -21,16 +21,16 @@ canonical_url: https://caldrin.co/search
 summary: SEO and AI-visibility platform with an MCP server. Self-host on Cloudflare with your own provider
   keys.
 first_seen: '2026-11-27T04:16:07Z'
-last_seen: '2026-12-07T03:31:14Z'
+last_seen: '2026-12-08T07:43:07Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://caldrin.co/search
-  seen_at: '2026-12-07T03:31:14Z'
+  seen_at: '2026-12-08T07:43:07Z'
   metrics:
-    stars: 511
+    stars: 566
     forks: 16
     open_issues: 0
   kind: product

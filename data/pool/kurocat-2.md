@@ -21,18 +21,18 @@ canonical_url: https://kurocat.cc
 summary: KuroCat — Free open-source native desktop cat pet & OBS overlay (Bongo Cat alternative, Swift/C++,
   802 KB)｜开源免费原生桌面萌猫（全平台 macOS·Win·Linux·UOS / 2.5D转头捕猎 / 数位板 / OBS透明绿幕 / 在线皮肤工坊 / 零按键上传）
 first_seen: '2026-11-26T04:10:31Z'
-last_seen: '2026-12-07T03:31:14Z'
+last_seen: '2026-12-08T07:43:07Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://kurocat.cc/
-  seen_at: '2026-12-07T03:31:14Z'
+  seen_at: '2026-12-08T07:43:07Z'
   metrics:
-    stars: 1077
-    forks: 131
-    open_issues: 24
+    stars: 1102
+    forks: 134
+    open_issues: 29
   kind: product
 ---
 

@@ -20,17 +20,17 @@ url: https://postquantum.com/quantum-computing/quantum-ai-data-centers-space/
 canonical_url: https://postquantum.com/quantum-computing/quantum-ai-data-centers-space
 summary: Data centers in space don't work
 first_seen: '2026-12-07T03:31:03Z'
-last_seen: '2026-12-07T03:31:03Z'
+last_seen: '2026-12-08T07:43:02Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://postquantum.com/quantum-computing/quantum-ai-data-centers-space/
-  seen_at: '2026-12-07T03:31:03Z'
+  seen_at: '2026-12-08T07:43:02Z'
   metrics:
-    points: 96
-    comments: 152
+    points: 131
+    comments: 228
   kind: news
 ---
 

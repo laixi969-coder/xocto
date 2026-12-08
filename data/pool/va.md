@@ -21,16 +21,16 @@ canonical_url: https://github.com/yincongcyincong/VA
 summary: Hands-free voice interaction with any LLM, featuring voice interruption and a locally running
   3D avatar across platforms.
 first_seen: '2026-12-06T03:16:02Z'
-last_seen: '2026-12-07T03:31:14Z'
+last_seen: '2026-12-08T07:43:07Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/yincongcyincong/VA
-  seen_at: '2026-12-07T03:31:14Z'
+  seen_at: '2026-12-08T07:43:07Z'
   metrics:
-    stars: 51
+    stars: 65
     forks: 3
     open_issues: 0
   kind: product

@@ -29,7 +29,7 @@ url: https://instinct.com/
 canonical_url: https://instinct.com
 summary: A personal AI assistant accessed through text and phone calls.
 first_seen: '2026-08-29T03:43:29Z'
-last_seen: '2026-12-02T17:28:00Z'
+last_seen: '2026-12-08T07:44:00Z'
 status: pending_filter
 sources:
 - newssearch
@@ -140,6 +140,16 @@ sightings:
 - source: marketfeeds
   url: https://www.theverge.com/tech/1008254/instinct-agent-ai-hands-on-muse-dots
   seen_at: '2026-10-10T01:46:29Z'
+  metrics: {}
+  kind: news
+- source: marketfeeds
+  url: https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/
+  seen_at: '2026-12-08T07:43:36Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaktZdU04a2otaWJxUFN5VGxLQWE1cWZHVmJnY2JMYm9wd0NuMEtuU3k5aTN2WXBrUzN0R1QwTi1RTnUzSG9QdUd1WXlFRkFWaGViY2xQRHZ6TjJtZ0lVSlN2UHNWY3pnUUh2a0NPTDM0OHFjYnQ0a1RZZExEOWVmUm5jN0hreFNDZE56YzNvTFA0bmtIZkVZbEgzQVE3b1pKNzZIU25qQ081cmtXdkRJQnB5QkV2Zl8yY0ZRMm96ZmthQQ?oc=5
+  seen_at: '2026-12-08T07:44:00Z'
   metrics: {}
   kind: news
 ---

@@ -1,0 +1,41 @@
+---
+slug: 将ai损失转嫁给客户监管机构关注美国大型银行
+name: 将AI损失转嫁给客户，监管机构关注美国大型银行
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMiygJBVV95cUxQa0RNODhCRlBFTFVLa0Z1aGhJZEtRaHZJNDF4OG9taUhMbDhjOVlrWWJ1UjR6TjFYRDJ3MTBxenlCTVRDQlZ3VVpEMEEzc3Rwa2gtdmdnRUcxNGtBdU4tcXFUSVpLQkUwSEpXakFOSm96d1JKcU54YTNfTmkyd1B3eVBYZXR6eDd0Qk43dVQ2bmduWXFEaXpMN2x1c2x3YnZZdzhoTzNENWNELUNKa3oxLTR6LTdPM21EZXFyLVpkWGVtb3A0THpiQlMzcjJIelQ1eUNvVlQxcnQtQjloTTlnMXJ6b2NQWmFfbDJNaUdDMzRONHBKckVpVGxDNmRXNmNDUFdCb3l3STRNbS0wUXpDWnRCNDliZjRuQ3BzdjRSdklGcEtocnA5cHlId0tRR0cyT243MmNMbldPUU9QYnp5dGRGMGozMzFXRWc?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMiygJBVV95cUxQa0RNODhCRlBFTFVLa0Z1aGhJZEtRaHZJNDF4OG9taUhMbDhjOVlrWWJ1UjR6TjFYRDJ3MTBxenlCTVRDQlZ3VVpEMEEzc3Rwa2gtdmdnRUcxNGtBdU4tcXFUSVpLQkUwSEpXakFOSm96d1JKcU54YTNfTmkyd1B3eVBYZXR6eDd0Qk43dVQ2bmduWXFEaXpMN2x1c2x3YnZZdzhoTzNENWNELUNKa3oxLTR6LTdPM21EZXFyLVpkWGVtb3A0THpiQlMzcjJIelQ1eUNvVlQxcnQtQjloTTlnMXJ6b2NQWmFfbDJNaUdDMzRONHBKckVpVGxDNmRXNmNDUFdCb3l3STRNbS0wUXpDWnRCNDliZjRuQ3BzdjRSdklGcEtocnA5cHlId0tRR0cyT243MmNMbldPUU9QYnp5dGRGMGozMzFXRWc?oc=5
+summary: 将AI损失转嫁给客户，监管机构关注美国大型银行 IDNFinancials
+first_seen: '2026-12-08T07:44:00Z'
+last_seen: '2026-12-08T07:44:00Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMiygJBVV95cUxQa0RNODhCRlBFTFVLa0Z1aGhJZEtRaHZJNDF4OG9taUhMbDhjOVlrWWJ1UjR6TjFYRDJ3MTBxenlCTVRDQlZ3VVpEMEEzc3Rwa2gtdmdnRUcxNGtBdU4tcXFUSVpLQkUwSEpXakFOSm96d1JKcU54YTNfTmkyd1B3eVBYZXR6eDd0Qk43dVQ2bmduWXFEaXpMN2x1c2x3YnZZdzhoTzNENWNELUNKa3oxLTR6LTdPM21EZXFyLVpkWGVtb3A0THpiQlMzcjJIelQ1eUNvVlQxcnQtQjloTTlnMXJ6b2NQWmFfbDJNaUdDMzRONHBKckVpVGxDNmRXNmNDUFdCb3l3STRNbS0wUXpDWnRCNDliZjRuQ3BzdjRSdklGcEtocnA5cHlId0tRR0cyT243MmNMbldPUU9QYnp5dGRGMGozMzFXRWc?oc=5
+  seen_at: '2026-12-08T07:44:00Z'
+  metrics: {}
+  kind: news
+---
+
+# 将AI损失转嫁给客户，监管机构关注美国大型银行
+
+将AI损失转嫁给客户，监管机构关注美国大型银行 IDNFinancials
+
+## 笔记
+
+

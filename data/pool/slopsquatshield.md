@@ -22,17 +22,17 @@ summary: SlopSquatShield checks the packages that you or your AI coding agent in
   that don't exist or look like slopsquatting traps. It supports npm, PyPI and Maven, and it runs in your
   terminal, in AI agent hooks, on git commit and in your IDE.
 first_seen: '2026-11-27T04:16:07Z'
-last_seen: '2026-12-03T21:33:32Z'
+last_seen: '2026-12-08T07:43:07Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/agivanttechnologies/SlopSquatShield
-  seen_at: '2026-12-03T21:33:32Z'
+  seen_at: '2026-12-08T07:43:07Z'
   metrics:
-    stars: 86
-    forks: 46
+    stars: 95
+    forks: 52
     open_issues: 0
   kind: product
 ---

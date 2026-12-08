@@ -1,0 +1,41 @@
+---
+slug: 从大模型到智能体中国电信让ai走进万家灯火
+name: 从大模型到智能体，中国电信让AI走进万家灯火
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMiUkFVX3lxTFAyR3kxOGtRalBMd2c5MkVMTjhpQkRQS0hhc0tESVZ5VnlxOG9XTWY3TFRibHpzY29FZFFIbkJaMjllNWp1U2d2RjRuOEJ1QTRmdUE?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMiUkFVX3lxTFAyR3kxOGtRalBMd2c5MkVMTjhpQkRQS0hhc0tESVZ5VnlxOG9XTWY3TFRibHpzY29FZFFIbkJaMjllNWp1U2d2RjRuOEJ1QTRmdUE?oc=5
+summary: 从大模型到智能体，中国电信让AI走进万家灯火 人工智能
+first_seen: '2026-12-08T07:44:00Z'
+last_seen: '2026-12-08T07:44:00Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMiUkFVX3lxTFAyR3kxOGtRalBMd2c5MkVMTjhpQkRQS0hhc0tESVZ5VnlxOG9XTWY3TFRibHpzY29FZFFIbkJaMjllNWp1U2d2RjRuOEJ1QTRmdUE?oc=5
+  seen_at: '2026-12-08T07:44:00Z'
+  metrics: {}
+  kind: news
+---
+
+# 从大模型到智能体，中国电信让AI走进万家灯火
+
+从大模型到智能体，中国电信让AI走进万家灯火 人工智能
+
+## 笔记
+
+

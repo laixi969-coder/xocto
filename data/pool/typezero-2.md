@@ -21,16 +21,16 @@ canonical_url: https://dictazero.mykkai.com
 summary: DictaZero (言说输入法 / formerly TypeZero) — Free MIT open-source AI voice dictation for macOS & Windows.
   121ms latency, BYOK zero-subscription, 886MB SenseVoice offline, native Swift/C++ & Rust.
 first_seen: '2026-12-07T03:31:14Z'
-last_seen: '2026-12-07T03:31:14Z'
+last_seen: '2026-12-08T07:43:07Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://dictazero.mykkai.com/
-  seen_at: '2026-12-07T03:31:14Z'
+  seen_at: '2026-12-08T07:43:07Z'
   metrics:
-    stars: 52
+    stars: 53
     forks: 4
     open_issues: 7
   kind: product

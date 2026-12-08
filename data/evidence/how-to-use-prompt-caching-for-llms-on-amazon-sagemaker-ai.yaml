@@ -1,0 +1,18 @@
+- id: ev-a6227ae4b01ac614
+  project_slug: how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai
+  url: https://aws.amazon.com/blogs/machine-learning/how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai/
+  title: How to use prompt caching for LLMs on Amazon SageMaker AI
+  published_at: '2026-12-07T16:19:03Z'
+  collected_at: '2026-12-08T07:43:35Z'
+  source_kind: market_signal
+  tier: first_party
+  fact: 'With prompt caching, an inference engine keeps the intermediate key/value (KV) state it computed
+    for a prompt prefix and reuses it on later requests that begin the same way. A cache hit skips the
+    prefill work for the shared prefix, which lowers time-to-first-token (TTFT) and frees GPU capacity
+    for more requests. Prompt caching is often assumed to be a feature of managed model APIs only. It
+    isn’t: it is a property of the inference engine. If your prompts share a long system instruction,
+    tool schema, or few-shot block, an engine without prefix caching re-runs prefill over the same thousands
+    of tokens on every request, and you pay GPU time for work it did moments earlier. In this post we
+    show how to use prefix caching with large language models (LLMs) on Amazon SageMaker AI, using the
+    AWS SGLang Deep Learning Container (DLC) and SGLang’s RadixAttention. We deployed DeepSeek-R1-Distill-Qwen-1.5B
+    and DeepSeek-R1-Distill-Qwen-7B to SageMaker AI real-time endpoints on a single-GPU ml.g5.xlarg'

@@ -21,18 +21,18 @@ canonical_url: https://agent.garrettstimpson.ca/remove
 summary: fck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests
   to data brokers on your behalf.
 first_seen: '2026-11-27T04:16:07Z'
-last_seen: '2026-12-07T03:31:14Z'
+last_seen: '2026-12-08T07:43:07Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://agent.garrettstimpson.ca/remove
-  seen_at: '2026-12-07T03:31:14Z'
+  seen_at: '2026-12-08T07:43:07Z'
   metrics:
-    stars: 4847
-    forks: 446
-    open_issues: 27
+    stars: 4976
+    forks: 456
+    open_issues: 22
   kind: product
 ---
 

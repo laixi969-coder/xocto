@@ -1,0 +1,41 @@
+---
+slug: ai-workflow-automation-drives-rise-of-legal-engineer-role-in
+name: AI workflow automation drives rise of legal engineer role in law firms
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMitAFBVV95cUxQdllhZ2ZqUkRGYVBOWUhkTW03LWROdlR0VjJLa3N4aEM1SHpaYjdOZ3N2b0lFUjFDd3dFMFhvd29ReVdqMjVWTHNqRXVMdThTUnNoc28zOUp4QklWSTVOVnJ6MGN6eHB0aWV2SUhzY2tOUzZSbkRSRmFkbHVjNVp2V1gyVDZMQmg5OFc4bXhLSXRWbEN3emUtOTBhalIxLXh4SDlNVDlIUW12ai1Rc2JnWlY4a3DSAboBQVVfeXFMTTZJb3dnTHRIZWswZGFUc0FhcnozcEI1a0tBdTI5MGVCR0dYQXM5TFZMVEdDNllHSV9ad2lHWWd2Sm5MLUdjalJPaU04cG9iYXZ1ZEhlZHZVY1BlbkIza3VVZ05SOFl2eDlBNzlnN0Q0YTk1cC1QS2NRd1RWTy1SYWZENnF2VUx1NlM5cjQzMnJRVVZYN2ZyOFJHeXlpMU15UktLUndXTDVUUXBfX0U5QnJCQTA4N3NTUzhB?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMitAFBVV95cUxQdllhZ2ZqUkRGYVBOWUhkTW03LWROdlR0VjJLa3N4aEM1SHpaYjdOZ3N2b0lFUjFDd3dFMFhvd29ReVdqMjVWTHNqRXVMdThTUnNoc28zOUp4QklWSTVOVnJ6MGN6eHB0aWV2SUhzY2tOUzZSbkRSRmFkbHVjNVp2V1gyVDZMQmg5OFc4bXhLSXRWbEN3emUtOTBhalIxLXh4SDlNVDlIUW12ai1Rc2JnWlY4a3DSAboBQVVfeXFMTTZJb3dnTHRIZWswZGFUc0FhcnozcEI1a0tBdTI5MGVCR0dYQXM5TFZMVEdDNllHSV9ad2lHWWd2Sm5MLUdjalJPaU04cG9iYXZ1ZEhlZHZVY1BlbkIza3VVZ05SOFl2eDlBNzlnN0Q0YTk1cC1QS2NRd1RWTy1SYWZENnF2VUx1NlM5cjQzMnJRVVZYN2ZyOFJHeXlpMU15UktLUndXTDVUUXBfX0U5QnJCQTA4N3NTUzhB?oc=5
+summary: AI workflow automation drives rise of legal engineer role in law firms TechGig
+first_seen: '2026-12-08T07:44:00Z'
+last_seen: '2026-12-08T07:44:00Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMitAFBVV95cUxQdllhZ2ZqUkRGYVBOWUhkTW03LWROdlR0VjJLa3N4aEM1SHpaYjdOZ3N2b0lFUjFDd3dFMFhvd29ReVdqMjVWTHNqRXVMdThTUnNoc28zOUp4QklWSTVOVnJ6MGN6eHB0aWV2SUhzY2tOUzZSbkRSRmFkbHVjNVp2V1gyVDZMQmg5OFc4bXhLSXRWbEN3emUtOTBhalIxLXh4SDlNVDlIUW12ai1Rc2JnWlY4a3DSAboBQVVfeXFMTTZJb3dnTHRIZWswZGFUc0FhcnozcEI1a0tBdTI5MGVCR0dYQXM5TFZMVEdDNllHSV9ad2lHWWd2Sm5MLUdjalJPaU04cG9iYXZ1ZEhlZHZVY1BlbkIza3VVZ05SOFl2eDlBNzlnN0Q0YTk1cC1QS2NRd1RWTy1SYWZENnF2VUx1NlM5cjQzMnJRVVZYN2ZyOFJHeXlpMU15UktLUndXTDVUUXBfX0U5QnJCQTA4N3NTUzhB?oc=5
+  seen_at: '2026-12-08T07:44:00Z'
+  metrics: {}
+  kind: news
+---
+
+# AI workflow automation drives rise of legal engineer role in law firms
+
+AI workflow automation drives rise of legal engineer role in law firms TechGig
+
+## 笔记
+
+

@@ -1,0 +1,45 @@
+---
+slug: ohmyrust
+name: ohmyrust
+builder: agnogad
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: open_source
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: true
+url: https://agnogad.github.io/ohmyrust/
+canonical_url: https://agnogad.github.io/ohmyrust
+summary: AI coding agent skill & zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy
+  lints, GPU GUI (rune), and verified porting.
+first_seen: '2026-12-08T07:43:07Z'
+last_seen: '2026-12-08T07:43:07Z'
+status: pending_filter
+sources:
+- github
+sightings:
+- source: github
+  url: https://agnogad.github.io/ohmyrust/
+  seen_at: '2026-12-08T07:43:07Z'
+  metrics:
+    stars: 269
+    forks: 16
+    open_issues: 0
+  kind: product
+---
+
+# ohmyrust
+
+AI coding agent skill & zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting.
+
+## 笔记
+
+

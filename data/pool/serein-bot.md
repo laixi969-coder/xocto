@@ -21,18 +21,18 @@ canonical_url: https://serein.pro
 summary: Serein is a personal assistant for your Mac. It runs the AI apps you already use, each signed
   in with its own account.
 first_seen: '2026-12-04T11:04:19Z'
-last_seen: '2026-12-07T03:31:14Z'
+last_seen: '2026-12-08T07:43:07Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://serein.pro
-  seen_at: '2026-12-07T03:31:14Z'
+  seen_at: '2026-12-08T07:43:07Z'
   metrics:
-    stars: 52
+    stars: 62
     forks: 5
-    open_issues: 2
+    open_issues: 3
   kind: product
 ---
 

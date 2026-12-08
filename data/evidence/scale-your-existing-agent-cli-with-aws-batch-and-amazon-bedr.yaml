@@ -1,0 +1,19 @@
+- id: ev-09fddc46c7b1ca97
+  project_slug: scale-your-existing-agent-cli-with-aws-batch-and-amazon-bedr
+  url: https://aws.amazon.com/blogs/machine-learning/scale-your-existing-agent-cli-with-aws-batch-and-amazon-bedrock/
+  title: Scale your existing agent CLI with AWS Batch and Amazon Bedrock
+  published_at: '2026-12-07T16:07:56Z'
+  collected_at: '2026-12-08T07:43:35Z'
+  source_kind: market_signal
+  tier: first_party
+  fact: 'You built an agent CLI, and it works. Maybe it is a Claude Code plugin, a Kiro CLI configuration,
+    or an agent you assembled on a framework such as Strands Agents. You tuned the prompts, defined the
+    tools, and validated the output on a single work item. Now you need it to run across thousands of
+    items, unattended. One malformed input must not take down the run. You need to know what each item
+    cost, not what the batch cost. And if the run fails halfway through, you need to resubmit it without
+    paying twice for the items that already succeeded. Most teams meet that requirement by rebuilding
+    the agent as a distributed system of orchestrated service calls, which means re-earning correctness
+    they already have. There is a less expensive path: package the agent as it stands into a container
+    image, and run one container per work item on AWS Batch with AWS Fargate, using Amazon Bedrock for
+    model access. The agent runs unchanged. It reads its input from a local file and writes its output
+    to a loca'

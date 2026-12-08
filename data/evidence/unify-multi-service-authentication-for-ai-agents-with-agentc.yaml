@@ -1,0 +1,18 @@
+- id: ev-c66c16873872013b
+  project_slug: unify-multi-service-authentication-for-ai-agents-with-agentc
+  url: https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/
+  title: Unify multi-service authentication for AI agents with AgentCore Gateway
+  published_at: '2026-12-07T16:54:18Z'
+  collected_at: '2026-12-08T07:43:35Z'
+  source_kind: market_signal
+  tier: first_party
+  fact: If you build AI agents that reach multiple backend services, you are managing a different credential
+    for each one. Your AI coding agent opens pull requests on GitHub (using a GitHub App, a first-party
+    integration that acts on behalf of users through OAuth 2.0 with scoped permissions), triggers builds
+    on a custom continuous integration and continuous delivery (CI/CD) system, and calls internal services.
+    Each backend requires its own credential. Each new backend adds another credential with its own expiry
+    to track. When a token expires mid-task, you stop what you’re doing and debug authentication. Amazon
+    Bedrock AgentCore Gateway handles authentication, stores credentials and refreshes tokens automatically,
+    signing outbound requests on the agent’s behalf for each registered backend, so the agent does not
+    touch a credential. Instead of managing a different auth flow for every service, you work against
+    one Model Context Protocol (MCP) endpoint, the open standard agents use to discover and

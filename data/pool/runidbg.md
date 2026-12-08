@@ -21,18 +21,18 @@ canonical_url: https://github.com/tiwe0/runidbg
 summary: High-performance Android ARM64 .so emulator, zero-copy binary tracer, QuickJS engine, async multi-core
   RPC & MCP server in pure Rust
 first_seen: '2026-11-27T04:16:07Z'
-last_seen: '2026-12-07T03:31:14Z'
+last_seen: '2026-12-08T07:43:07Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/tiwe0/runidbg
-  seen_at: '2026-12-07T03:31:14Z'
+  seen_at: '2026-12-08T07:43:07Z'
   metrics:
-    stars: 133
-    forks: 54
-    open_issues: 1
+    stars: 146
+    forks: 58
+    open_issues: 0
   kind: product
 ---
 

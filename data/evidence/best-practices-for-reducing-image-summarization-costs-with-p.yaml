@@ -1,0 +1,18 @@
+- id: ev-96aaf3f0251133b0
+  project_slug: best-practices-for-reducing-image-summarization-costs-with-p
+  url: https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies/
+  title: Best practices for reducing image summarization costs with prompt engineering strategies
+  published_at: '2026-12-07T16:20:50Z'
+  collected_at: '2026-12-08T07:43:35Z'
+  source_kind: market_signal
+  tier: first_party
+  fact: 'At enterprise scale, running image summarization cost-effectively without regressing quality
+    is one of the most consequential engineering decisions for a production AI team. The strategies in
+    this post emerged from operating a vision-language summarization pipeline that processes high volumes
+    of heterogeneous content daily as part of document understanding, search indexing, and accessibility
+    workflows. We share them here because the underlying patterns apply to a wide range of multimodal
+    AI pipelines in production. These patterns separate perception from composition, ground outputs in
+    structured signals, and tune prompts to match inference-tier strengths. The pipeline uses a single-prompt
+    architecture: one inference call per image. Each call combines the raw image with pre-computed computer
+    vision (CV) signals, such as moderation labels, scene text, and detected logos, to produce a structured
+    natural-language summary. As inference volumes grow, per-image cost becomes a meaningful line'

@@ -22,17 +22,17 @@ summary: 'JASTX Market - AI-native quantitative trading system by NOKI Research 
   | Trading Portal: https://www.jastxmarket.com/ |Born from the Core DNA of TradingView. Pioneering the
   AI Era of Global Quantitative Trading.'
 first_seen: '2026-12-07T03:31:14Z'
-last_seen: '2026-12-07T03:31:14Z'
+last_seen: '2026-12-08T07:43:07Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/nazribenla/jastxmarket
-  seen_at: '2026-12-07T03:31:14Z'
+  seen_at: '2026-12-08T07:43:07Z'
   metrics:
-    stars: 219
-    forks: 1
+    stars: 220
+    forks: 2
     open_issues: 0
   kind: product
 ---

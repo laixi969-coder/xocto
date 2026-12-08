@@ -22,16 +22,16 @@ summary: A local Chromium browser for AI agents on macOS, Windows, and Linux. Ru
   hand an agent a signed-in page, and take it back mid-task. Includes a CLI, JavaScript SDK, agent skill,
   and MCP server.
 first_seen: '2026-12-04T11:04:19Z'
-last_seen: '2026-12-04T11:04:19Z'
+last_seen: '2026-12-08T07:43:07Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/seekskyworld/open-browser
-  seen_at: '2026-12-04T11:04:19Z'
+  seen_at: '2026-12-08T07:43:07Z'
   metrics:
-    stars: 51
+    stars: 56
     forks: 8
     open_issues: 0
   kind: product

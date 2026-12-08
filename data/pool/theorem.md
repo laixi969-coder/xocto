@@ -33,8 +33,8 @@ url: https://theorem.fundaments.work/
 canonical_url: https://theorem.fundaments.work
 summary: Offline PDF/ePub reader that writes highlights to Local Vault
 first_seen: '2026-10-16T00:25:14Z'
-last_seen: '2026-10-16T00:25:14Z'
-status: watching
+last_seen: '2026-12-08T07:43:02Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
@@ -45,6 +45,13 @@ sightings:
     points: 5
     comments: 0
   kind: product
+- source: hackernews
+  url: https://davidbessis.substack.com/p/beyond-the-theorem-economy
+  seen_at: '2026-12-08T07:43:02Z'
+  metrics:
+    points: 85
+    comments: 24
+  kind: news
 ---
 
 # Theorem

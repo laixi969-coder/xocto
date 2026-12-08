@@ -22,16 +22,16 @@ summary: 'Aether — open-source AI agent for Android (Kotlin, Jetpack Compose).
   bash, file and MCP tools, subagents, offline Alpine/Proot runtime, Termux and Shizuku support. Signed
   APK releases. ИИ-агент на телефон: нейросеть на Android с инструментами.'
 first_seen: '2026-11-22T02:14:43Z'
-last_seen: '2026-12-05T03:39:33Z'
+last_seen: '2026-12-08T07:43:07Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://aether-aiagent.github.io/aether/
-  seen_at: '2026-12-05T03:39:33Z'
+  seen_at: '2026-12-08T07:43:07Z'
   metrics:
-    stars: 46
+    stars: 48
     forks: 5
     open_issues: 1
   kind: product

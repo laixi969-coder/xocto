@@ -1,0 +1,19 @@
+- id: ev-de7f599b0a1156c3
+  project_slug: high-performance-document-and-image-search-using-a-multi-tie
+  url: https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/
+  title: High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore
+    and Amazon ElastiCache
+  published_at: '2026-12-07T17:08:31Z'
+  collected_at: '2026-12-08T07:43:35Z'
+  source_kind: market_signal
+  tier: first_party
+  fact: Enterprise teams spend hours each day searching through lengthy technical manuals, compliance
+    documents, and image-heavy engineering reports. Consider a 200-page document full of technical diagrams.
+    Engineers need information buried deep inside it, and getting to that information takes manual effort
+    that scales with page count. Conversational document agents help, but conventional implementations
+    re-download, re-extract, re-render, and re-invoke vision models on every follow-up question, even
+    when the document has not changed. By the third or fourth question in a session, each turn adds 5–12
+    seconds of redundant processing on content the agent already analyzed. This post walks through a multi-tiered
+    cache architecture built on Amazon Bedrock AgentCore, a platform to build, connect, and optimize agents
+    at scale, with any framework or model and Amazon ElastiCache that alleviates that repeated work. We
+    process each document once, cache every layer of extracted content, and serve it back o

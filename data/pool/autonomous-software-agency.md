@@ -22,17 +22,17 @@ summary: 'Three strikes and you''re fired: the AI software agency that holds eve
   749 specialists, 2,071 self-tested skills, 132 security rules, 15 AI tools, free-AI failover, live dashboard
   and desktop app. Ships a secure project daily. Zero keys in the repo.'
 first_seen: '2026-12-06T03:16:02Z'
-last_seen: '2026-12-07T03:31:14Z'
+last_seen: '2026-12-08T07:43:07Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://arjunkheni.github.io/autonomous-software-agency/
-  seen_at: '2026-12-07T03:31:14Z'
+  seen_at: '2026-12-08T07:43:07Z'
   metrics:
-    stars: 46
-    forks: 13
+    stars: 51
+    forks: 15
     open_issues: 7
   kind: product
 ---

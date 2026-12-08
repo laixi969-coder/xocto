@@ -20,7 +20,7 @@ url: https://chinese.vedranb.com/
 canonical_url: https://chinese.vedranb.com
 summary: I made a game about the 3k-year evolution of Chinese characters
 first_seen: '2026-11-02T01:31:06Z'
-last_seen: '2026-12-02T17:29:11Z'
+last_seen: '2026-12-08T07:44:00Z'
 status: pending_filter
 sources:
 - hackernews
@@ -107,6 +107,21 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMiygFBVV95cUxQcDh0S2U4U3paSlM1OEROdDhoUjUtWnpuNzBJNlFJUE1BWjlxcDhITzIxWkxOT1hwdjdqUXhSMVZVdS1VMDZOMXJORTg4YTV6a2NQdUxidzk3RE1DaUFmbHg1b0c0RjZwVlZFcUNRNFNyODdGR3RLSEcxU2Q4WF9ucTRsMndkRVlDakJqMEdTRUlTZ3E1RjlpTEs0akJmVG9PallhMW1aeW9ibXF1a182Tm5qLXVpbGR0OFNUekkxQWVoLWRwb3ZhajR3?oc=5
   seen_at: '2026-12-02T17:29:11Z'
+  metrics: {}
+  kind: news
+- source: marketfeeds
+  url: https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/
+  seen_at: '2026-12-08T07:43:36Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMivgFBVV95cUxOSG5MUkwtcHJ5Q3JZU3UzaUM0ZVBsLTFPeXpUVmg1UEdudlpYNUJ3N1FMMEx5ZnN4TlRGUjRnMU5nVks4TW1Lc2lDQVlFU0p6T2E1MEpmTDdqOURpT0ZDc01UZnJtWmpocUdsVDUyNzFGdlE5c2VwTVhTVWRKMVQteFdBWXV0NXd0UWFlT0lzMmxuSDN0bldBWW1kOXNjVk43bzBKdVlyV0ludmpQUllnSEtZWlRyLW83UDhzS2dR?oc=5
+  seen_at: '2026-12-08T07:44:00Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMi6AFBVV95cUxORXI4QUc4NnMxcEItd3loa2l6ek45RjNwS3dBMGtNRjdxVzFGZVdoSEdFSlVoaG8tWUJtZThhaGd3WG5vT2NFd1d2R3hVM2ZTbzdNdHphbHA3X3BrTnBsZWlmNTFCSVJqZEk3Z2tQU2VlMTFybFdaRTRiMnBZSTROdkZoS0Z5dHQ3RFRQdVJ0dzVRMnc2SWViazVqQS1uc2R2WFd5eExLSkJwVTBlYmxad2I1c2x5MlpEVWlwODQyUUx0LXVOMXZMSmg3S19FQVU4YkQ3OS1ZTVRaTmN5UnNmb1VYbHRPVndR?oc=5
+  seen_at: '2026-12-08T07:44:00Z'
   metrics: {}
   kind: news
 ---
