@@ -1,0 +1,79 @@
+{
+  "company_id": "751CF7FC-892E-43A6-99E1-D4A70A8DD5BC",
+  "zh": {
+    "summary": "Nyon Connect 是一个面向公共部门采购的 AI 市场情报平台，让买家用自然语言描述需求后跨框架检索供应商并按证据排序，取代靠人脉列短名单的传统采购起步方式。",
+    "judgment": "公共部门年采购支出超 400 亿英镑但多数采购仍从熟悉短名单起步，若 Nyon 在 2027 年上线前将供应商侧数据密度做到足够，\"无付费排名\"的独立证据排序将成为对现有采购市场平台的结构性差异化；反之若供应商入驻不足导致检索结果稀疏，平台核心价值主张即失效。",
+    "replaces": "公共部门采购团队手动逐框架（G-Cloud、DTAC 等）翻查供应商名录、靠关系和内部习惯维护\"熟悉供应商清单\"的旧流程。",
+    "segment": "公共部门采购市场情报与供应商发现（public-sector procurement marketplace intelligence）。",
+    "product": "Nyon Connect 是一个双边市场情报层。买家侧：用自然语言描述采购需求（官网示例：\"带数字证据管理的执法记录仪\"或\"降低候诊积压的排队软件\"），平台跨 G-Cloud 15 及其他国家/地区框架检索，返回按五项证据（相关性、框架持有、保证记录、合同交付、公司记录）排序的供应商卡片，并标注每项溯源。供应商侧：注册后上传公司、治理与合同记录，被平台索引后出现在相关检索结果中；公司披露会员身份仅影响信息呈现方式，不影响排名。官网展示的供应商（Supplier A/B/C）和采购场景均为虚构示例（公司披露）。当前产品范围限于公共部门框架内的供应商发现与比较，尚未覆盖商业采购或跨部门情报；具体数据管道深度和框架接入数量未在证据中披露。",
+    "customer": "使用者为公共部门采购团队，官网示例覆盖 NHS、Council、Police 三类买家。付费方可能包括供应商（公司披露\"会员身份影响信息呈现方式，不影响是否入围\"，暗示存在供应商会员费）；买家端收费模式未披露。痛点频率高：公共部门每年多轮采购周期，同一组织的方法难以跨部门复制，\"能做的本地中小企业无人知道\"是反复出现的结构性缺口。",
+    "workflow": "输入：买家用一句话描述需求 → 平台解析为可检索条件（如 LOT 2 · CLOUD SOFTWARE）→ 跨框架检索 → 输出按五项检查（DSPT 合规、EPR 集成、UK 数据驻留、DTAC 评估等）打分的供应商卡片 → 买家可 refine（细化需求）和 explore（展开比较）。供应商输入：注册、上传公司/治理/合同记录 → 被索引 → 出现在相关结果中。交付物：一份带证据溯源的供应商短名单，替代人工逐框架翻查。公司披露当前处于\"与早期买家和供应商共同构建\"阶段，完整检索体验尚未上线。",
+    "business_model": "官网未展示定价页，无法确认具体收费结构。公司披露供应商会员影响\"呈现方式\"而非排名，暗示供应商端存在会员/订阅费；买家端是否收费未披露。单位经济推断（未验证）：若收入以供应商年费为主、买家端免费或低价，则模型高度依赖供应商入驻密度，早期可能需要补贴买家端以拉动网络效应。",
+    "traction": "公司披露\"正在与早期买家和供应商共同构建平台，2027 年初面向注册用户开放\"。无收入数据、无客户案例页、无供应商总数或框架覆盖数。官网所有供应商和场景均为虚构示例（公司标注\"Suppliers and records shown are fictional\"）。研究缺口：缺少定价页、客户案例页和文档中心，无法验证实际采用与留存。",
+    "moat": "与通用 LLM 相比，Nyon 的价值不在模型本身，而在跨公共采购框架的数据聚合、领域知识图谱和\"无付费排名\"的独立排序规则。与 G-Cloud 等现有框架名录相比，它把多框架合并为一次自然语言检索并附加保证、合同和治理证据层。壁垒条件是：(a) 数据覆盖密度——供应商侧数据稀疏则检索无意义；(b) \"不可购买排名\"信任承诺的持续执行——一旦妥协则与付费排名平台无异。两者均随规模增长而承压。",
+    "funding_read": "本轮投资方为 NPIF II – Mercia Equity Finance（英国公共养老金基金），阶段标记为 Other（非标准 Seed 或 Series A 命名）。单一公共养老金基金投资方说明资金与公共部门使命对齐，但融资本身不构成需求验证、收入证明或客户留存证据。公司披露下一里程碑为 2027 年初开放注册平台；资金具体用途未在现有证据中说明。",
+    "risks": "(1) 双边冷启动失败：若 2027 年上线时供应商入驻数量不足以让买家检索结果有意义，平台价值主张崩塌，买家不会反复使用，供应商付费意愿随之消失。(2) 公共部门采购决策链长（通常 6–12 个月），若早期试点买家无法在可预见周期内完成采购并产生可引用案例，后续推广受阻，供应商端收入预期落空。(3) 现有框架运营机构（如 G-Cloud 运营方）若推出类似 AI 自然语言检索功能，Nyon 的\"跨框架聚合\"差异被削弱，需持续接入新数据源以维持增量价值。",
+    "takeaway": "\"把排序权从付费投放中剥离\"是 Nyon 最值得借鉴的产品原则——在信息不对称严重的采购市场中，明确承诺不可购买排名、让证据成为唯一排序因子，可以比竞品更快建立采购方信任。但该承诺的执行成本随供应商规模增长而上升（审核、溯源、争议处理），需要在产品早期就设计好治理机制和独立数据源，否则信任承诺会随运营压力被稀释。",
+    "watch_next": "2027 年 1 月平台是否如期开放注册；上线时供应商总数和已接入框架清单（G-Cloud 15 以外还接入了哪些）；是否出现第一个可公开的买家采购案例；供应商端会员定价是否公开；\"无付费排名\"规则在运营中是否出现例外或灰色地带。",
+    "citations": [
+      {
+        "label": "funding.tech.eu 融资记录（Nyon Connect, £1,100,000, 2026-12-07）",
+        "url": "https://funding.tech.eu/deals/12F6928A-0242-49CC-BBC8-188777E0DA7B"
+      },
+      {
+        "label": "Nyon Connect 官网首页（company-reported）",
+        "url": "https://www.nyonconnect.com/"
+      }
+    ]
+  },
+  "en": {
+    "summary": "Nyon Connect is an AI-powered market intelligence platform for public-sector procurement that lets buyers describe needs in plain language, search across national and regional frameworks, and compare suppliers ranked on evidence rather than paid placement.",
+    "judgment": "Public-sector procurement exceeds £400 billion annually yet most buying still starts from a familiar shortlist; if Nyon achieves sufficient supplier-side data density before its 2027 launch, its 'no paid ranking' evidence-based ordering becomes a structural differentiator against incumbent procurement marketplaces—but if supplier onboarding falls short, sparse results will void the core value proposition.",
+    "replaces": "The manual process where public-sector procurement teams leaf through G-Cloud, DTAC, and other framework directories one by one and maintain 'familiar supplier lists' based on relationships and internal habit.",
+    "segment": "Public-sector procurement marketplace intelligence and supplier discovery.",
+    "product": "Nyon Connect operates as a two-sided market intelligence layer. Buyer side: users describe a procurement need in plain language (site examples include 'body-worn video with digital evidence management for a police force' or 'waiting list validation software to reduce elective backlog'); the platform searches across G-Cloud 15 and other national/regional frameworks and returns supplier cards ranked on five evidence dimensions (relevance, framework holding, assurance records, contract delivery, company record), each traceable to source. Supplier side: registered suppliers upload company, governance, and contract records which are indexed and appear in relevant search results; company-reported membership affects how information is presented but not ranking. All suppliers and scenarios on the site are explicitly fictional (company-reported). Current scope is limited to public-sector framework-based supplier discovery and comparison; no coverage of commercial procurement or cross-sector intelligence is evidenced. Data pipeline depth and number of connected frameworks are not disclosed.",
+    "customer": "Users are public-sector procurement teams; the site names NHS, Council, and Police as example buyer types. Paying parties likely include suppliers (company-reported: membership affects presentation, not shortlisting, implying a supplier membership/subscription fee); buyer-side pricing is not disclosed. Pain-point frequency is high: public-sector organisations run multiple procurement cycles per year, methods rarely transfer across departments, and capable local SMEs go unseen because no discovery layer exists.",
+    "workflow": "Input: buyer states need in one sentence → platform parses into searchable conditions (e.g., LOT 2 · CLOUD SOFTWARE) → cross-framework search → output: supplier cards scored on up to five checks (DSPT compliance, EPR integration, UK data residency, DTAC assessment, etc.) → buyer refines and explores. Supplier input: register, upload company/governance/contract records → indexed → appears in relevant results. Deliverable: an evidence-traced supplier shortlist replacing manual framework-by-framework searching. Company-reported current stage is 'building with early buyers and suppliers'; the full search experience is not yet live.",
+    "business_model": "No pricing page was retrieved, so specific fee structures cannot be confirmed. Company-reported supplier membership affects 'presentation, not ranking,' implying a supplier-side subscription or membership fee; buyer-side revenue model is not disclosed. Unit-economics inference (unverified): if revenue is primarily supplier annual fees with a free or low-cost buyer tier, the model depends heavily on supplier density and may require early buyer-side subsidies to bootstrap network effects.",
+    "traction": "Company-reported: 'Now building the platform with early buyers and suppliers. Early 2027 Nyon Connect opens to registered buyers and suppliers.' No revenue figures, no customer case-study page, no supplier count, and no framework coverage count are available. All suppliers and scenarios on the site are fictional (company-stated). Research gaps: no pricing page, no customer case studies, no documentation centre—actual adoption and retention cannot be verified from available evidence.",
+    "moat": "Against generic LLMs, Nyon's value is not the model but the cross-framework data aggregation, domain knowledge graph, and the 'no paid ranking' independent scoring rule. Against incumbent directories like G-Cloud, it unifies multiple frameworks into a single plain-language query and layers assurance, contract, and governance evidence on top. The moat is conditional on (a) data coverage density—sparse suppliers make retrieval meaningless; and (b) sustained enforcement of the no-paid-ranking promise—compromise erodes the trust differential. Both pressures intensify with scale.",
+    "funding_read": "This round was provided by NPIF II – Mercia Equity Finance (a UK public pension fund); stage is marked 'Other' (not standard Seed or Series A nomenclature). A single public pension fund investor signals mission alignment with the public sector but does not constitute demand validation, revenue proof, or customer-retention evidence. Company-reported next milestone: platform opens to registered users in early 2027. Specific use of proceeds is not stated in available evidence.",
+    "risks": "(1) Two-sided cold-start failure: if supplier onboarding at the 2027 launch is too thin to make buyer-side search results meaningful, the value proposition collapses and suppliers see no reason to pay for membership. (2) Public-sector procurement decision cycles are long (typically 6–12 months); if early pilot buyers cannot complete a procurement and produce a citable case study within a visible timeframe, downstream promotion and supplier willingness to pay will be constrained. (3) If incumbent framework operators (e.g., G-Cloud operators) ship comparable AI plain-language search, Nyon's 'cross-framework aggregation' differential narrows and the platform must continuously add new data sources to sustain incremental value.",
+    "takeaway": "The most transferable design principle is 'strip ranking power away from paid placement'—in a high-information-asymmetry procurement market, an explicit no-paid-ranking commitment with evidence as the sole ranking factor builds buyer trust faster than feature parity with competitors. However, enforcement cost scales with supplier count (review, traceability, dispute handling); the governance mechanism and independent data-source design must be in place early, or the trust promise will be eroded by operational pressure.",
+    "watch_next": "Whether the platform opens for registration as planned in early 2027; total supplier count and list of connected frameworks beyond G-Cloud 15 at launch; first public buyer procurement case study; publication of supplier-side membership pricing; whether the 'no paid ranking' rule encounters operational exceptions or grey areas during early operations.",
+    "citations": [
+      {
+        "label": "funding.tech.eu funding record (Nyon Connect, £1,100,000 GBP, 2026-12-07)",
+        "url": "https://funding.tech.eu/deals/12F6928A-0242-49CC-BBC8-188777E0DA7B"
+      },
+      {
+        "label": "Nyon Connect official website homepage (company-reported)",
+        "url": "https://www.nyonconnect.com/"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "url": "https://funding.tech.eu/deals/12F6928A-0242-49CC-BBC8-188777E0DA7B",
+      "kind": "funding",
+      "role": "funding",
+      "status": "retrieved",
+      "text": "Nyon Connect develops an AI-powered market intelligence platform that helps public-sector organisations discover, evaluate and compare suppliers to improve procurement decisions.",
+      "checked_on": "2026-12-09"
+    },
+    {
+      "url": "https://www.nyonconnect.com/",
+      "kind": "company_claim",
+      "role": "overview",
+      "checked_on": "2026-12-09",
+      "status": "retrieved",
+      "text": "Nyon Connect - Market intelligence for public-sector buying Skip to content For buyers For suppliers About News Register interest Start with what you need, not who you know. Nyon Connect is market intelligence for public-sector buying. See the whole supply market, including local suppliers and SMEs, and understand how each one performs before you decide what to buy. Explore for buyers Explore for suppliers NHS Council Police Pause examples DESCRIBE YOUR NEED Body-worn video with digital evidence management for a police force ✓ DSPT compliant ✓ DTAC assessed 0 1 Supplier A SME · Yorkshire G-Cloud 15 · Lot 2 0 2 Supplier B National Contract award · Acute trust 0 3 Supplier C SME · North West Assurance record Ranked on evidence · size and region are facts, not factors Two sides of the market. One standard of evidence. View as Buyers Suppliers See the whole market, and understand it, before you specify. Describe the need in your own words. See every relevant supplier, from national providers to local SMEs, and the performance signals behind each one. Plain-language search No framework codes or lot numbers needed to get started. Intelligence, not a list Framework standing, company records, governance and contract awards, each traced to its source and growing continuously. No paid placement Suppliers cannot pay to appear higher in your results. Read the buyer briefing Describe, refine, explore 01 Describe 02 Refine 03 Explore The outcome you need \"We want patients to book and manage outpatient appointments online, using our existing EPR, without adding work for clinic staff.\" Requirements to check 4 found DSPT compliant Integrates with EPR UK data residency DTAC assessed Explore suppliers G-Cloud 15 · Lot 2 An impression of Nyon Connect in use. Suppliers and records shown are fictional. A NEW WAY TO BUY Buy what fits best, not who you know. Government spends more than £400 billion a year on procurement, yet most buying still starts from a familiar shortlist. Capable local firms and SMEs go unseen, not because they cannot deliver, but because nobody can find them, and approaches that work in one organisation rarely reach the next. Nyon Connect changes the starting point. It brings the whole market into view, across public-sector frameworks, and reads the signals behind each supplier: the frameworks they hold, their company and governance records, what they have delivered and for whom, with independent signals growing all the time. Seeing the market is the first step. Understanding it is what changes the decision. Search in plain language. Search suppliers and services, or describe your need in your own words. Nyon Connect reads across the public-sector supply market, from G-Cloud 15 to other national and regional frameworks, and brings back the suppliers that fit, with the evidence behind them. Plain-language search Describe what you need Waiting list validation software to reduce elective backlog LOT 2 · CLOUD SOFTWARE Checked for every result Relevance to your need Framework listing Assurance records Contract awards Company record Ranked on evidence No paid placement 0 1 Supplier A 5 of 5 checks 0 2 Supplier B 4 of 5 checks 0 3 Supplier C 4 of 5 checks INDEPENDENCE Suppliers cannot pay to move up a shortlist. Assessments start with independent sources. Anything a supplier adds is clearly labelled. Membership affects how a supplier presents its information, not whether it is shortlisted. OUR COMPANY Built in Leeds, backed by Mercia. Our founders have built and sold technology companies. Now we are helping public-sector teams find suppliers with relevant experience, wherever they are based. BACKED BY Meet the team Where we are Now Building the platform with early buyers and suppliers. Early 2027 Nyon Connect opens to registered buyers and suppliers. Next Growing into a wider market intelligence platform, one public source at a time. See Nyon Connect when it opens. Register your interest as a buyer or supplier. We will contact you as the platform opens, with no obligation to take part. Register as a buyer Register as a supplier Enable the buyer. Equip the supplier. Independent discovery and validation platform for the public sector. Platform For buyers For suppliers Market intelligence Company About News Careers Get in touch Register interest Contact © 2026 Nyon Group Ltd (09443892) · One Embankment, 1 Neville St, Leeds LS1 4DW Privacy notice Terms of use Accessibility"
+    }
+  ],
+  "round_id": "12F6928A-0242-49CC-BBC8-188777E0DA7B",
+  "fingerprint": "164a8b99f02e63a95ba7c42f5f7393377d40fadde91e2f37fcf8a7c8ff4d64e4",
+  "analyzed_at": "2026-12-09T09:22:40Z",
+  "research_version": 2,
+  "research_fingerprint": "43c60a0ceb6576a8d70aaa8ee9840b72e7d7af778203ab6af163c727e7e97f75",
+  "checked_on": "2026-12-09"
+}
