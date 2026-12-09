@@ -20,7 +20,7 @@ url: https://steambrew.app/
 canonical_url: https://steambrew.app
 summary: Steam Homebrew
 first_seen: '2026-08-14T01:47:05Z'
-last_seen: '2026-11-21T03:14:16Z'
+last_seen: '2026-12-09T06:46:53Z'
 status: pending_filter
 sources:
 - hackernews
@@ -42,6 +42,11 @@ sightings:
 - source: marketfeeds
   url: https://www.theverge.com/ai-artificial-intelligence/1010051/anthropic-riemann-hypothesis-millennium-prize-problem
   seen_at: '2026-11-21T03:14:16Z'
+  metrics: {}
+  kind: news
+- source: officialfeeds
+  url: https://openai.com/index/millennium-expands-openai-access
+  seen_at: '2026-12-09T06:46:53Z'
   metrics: {}
   kind: news
 ---

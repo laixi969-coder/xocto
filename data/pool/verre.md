@@ -21,7 +21,7 @@ canonical_url: https://github.com/EveningStudy/verre
 summary: Lightweight native UI (~14 MB Rust) for 22 built-in coding agents (Claude Code, Codex, Cursor,
   Antigravity, Gemini & more) + any ACP. Zero injection, zero footprint, mobile remote.
 first_seen: '2026-12-02T17:28:29Z'
-last_seen: '2026-12-08T07:43:07Z'
+last_seen: '2026-12-09T06:46:25Z'
 status: pending_filter
 sources:
 - github
@@ -29,18 +29,18 @@ sources:
 sightings:
 - source: github
   url: https://github.com/EveningStudy/verre
-  seen_at: '2026-12-08T07:43:07Z'
+  seen_at: '2026-12-09T06:46:25Z'
   metrics:
-    stars: 114
-    forks: 13
-    open_issues: 2
+    stars: 123
+    forks: 14
+    open_issues: 1
   kind: product
 - source: hackernews
   url: https://github.com/EveningStudy/verre
-  seen_at: '2026-12-08T07:43:02Z'
+  seen_at: '2026-12-09T06:46:21Z'
   metrics:
-    points: 6
-    comments: 2
+    points: 7
+    comments: 3
   kind: product
 ---
 

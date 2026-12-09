@@ -21,16 +21,16 @@ canonical_url: https://manuelgs.com/en/rumor-village
 summary: 'A rumor simulation game with an AI trained for it: 100 villagers driven by a fine-tuned local
   LLM, in real time on one consumer GPU (llama.cpp, CUDA or Vulkan). Offline, no accounts. Linux and Windows.'
 first_seen: '2026-12-07T03:31:14Z'
-last_seen: '2026-12-08T07:43:07Z'
+last_seen: '2026-12-09T06:46:25Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://manuelgs.com/en/rumor-village/
-  seen_at: '2026-12-08T07:43:07Z'
+  seen_at: '2026-12-09T06:46:25Z'
   metrics:
-    stars: 41
+    stars: 42
     forks: 7
     open_issues: 1
   kind: product

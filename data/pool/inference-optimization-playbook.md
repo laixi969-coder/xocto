@@ -21,18 +21,18 @@ canonical_url: https://github.com/alesha-pro/inference-optimization-playbook
 summary: '97 tested hypotheses on making huge MoE LLMs fast on consumer GPUs (4x RTX 3090 + experts in
   RAM): what worked, what failed and why. A playbook for people and a ready skill for coding agents.'
 first_seen: '2026-11-28T03:55:23Z'
-last_seen: '2026-11-30T03:27:21Z'
+last_seen: '2026-12-09T06:46:25Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/alesha-pro/inference-optimization-playbook
-  seen_at: '2026-11-30T03:27:21Z'
+  seen_at: '2026-12-09T06:46:25Z'
   metrics:
-    stars: 133
-    forks: 25
-    open_issues: 3
+    stars: 185
+    forks: 32
+    open_issues: 4
   kind: product
 ---
 

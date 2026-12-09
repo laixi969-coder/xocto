@@ -20,7 +20,7 @@ url: https://www.nytimes.com/2026/09/29/us/anthropic-claude-morals-ai.html
 canonical_url: https://nytimes.com/2026/09/29/us/anthropic-claude-morals-ai.html
 summary: Religious scholars met with Anthropic
 first_seen: '2026-10-04T02:34:22Z'
-last_seen: '2026-11-24T06:02:47Z'
+last_seen: '2026-12-09T06:46:21Z'
 status: pending_filter
 sources:
 - hackernews
@@ -59,6 +59,13 @@ sightings:
   metrics:
     points: 42
     comments: 7
+  kind: news
+- source: hackernews
+  url: https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html?unlocked_article_code=1.WFE.sg8U.T6zQNXsoLHwJ
+  seen_at: '2026-12-09T06:46:21Z'
+  metrics:
+    points: 48
+    comments: 75
   kind: news
 ---
 

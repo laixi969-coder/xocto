@@ -21,17 +21,17 @@ canonical_url: https://github.com/LIUFelix2004/dsh-workbuddy
 summary: 'Import WorkBuddy accounts into DeepSeek Harness as model providers: one route per account, full
   model list, per-account credit balance, and an automatic workaround for the gateway 11128 channel check.'
 first_seen: '2026-11-22T02:14:43Z'
-last_seen: '2026-12-08T07:43:07Z'
+last_seen: '2026-12-09T06:46:25Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/LIUFelix2004/dsh-workbuddy
-  seen_at: '2026-12-08T07:43:07Z'
+  seen_at: '2026-12-09T06:46:25Z'
   metrics:
-    stars: 272
-    forks: 72
+    stars: 278
+    forks: 73
     open_issues: 1
   kind: product
 ---

@@ -23,16 +23,16 @@ summary: 'Google Antigravity Desktop/IDE plugin: task-based command and multi-ag
   and right-hand panel | Google Antigravity 桌面端/IDE 插件：按任务自动路由内置指令与多智能体，对已批准计划与疑难排查自动派工 Boost 、卡壳时换视角只读排查，只读模式防绕过审批，Stop
   钩子测试未过自动续跑，右侧控制面板'
 first_seen: '2026-11-25T04:54:21Z'
-last_seen: '2026-12-08T07:43:07Z'
+last_seen: '2026-12-09T06:46:25Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/zou172866/Antigravity-agy-cmd
-  seen_at: '2026-12-08T07:43:07Z'
+  seen_at: '2026-12-09T06:46:25Z'
   metrics:
-    stars: 90
+    stars: 91
     forks: 2
     open_issues: 0
   kind: product

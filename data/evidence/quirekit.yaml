@@ -1,0 +1,17 @@
+- id: ev-8fabd61f3c89880c
+  project_slug: quirekit
+  url: https://www.v2ex.com/t/1263246
+  title: QuireKit Word 公式稳定渲染方案：自研框架无关 LaTeX 与 OMML 互转库(MIT)
+  published_at: '2026-12-09T01:46:06Z'
+  collected_at: '2026-12-09T06:46:00Z'
+  source_kind: product
+  tier: independent
+  fact: "前两天做完 [13 款编辑器的 Word 兼容性评测](https://quirekit.github.io/docx-bench/)，其实挺惊讶的：不少 Office 方案在公式这块兼容得不太好。比如分段函数里的对齐符\
+    \ `&`，有 5 款产品直接当成普通文字渲染出来，分段函数退化成了一行；积分和极限在一些编辑器里甚至直接丢掉符号，变成了普通字符。\r\n\r\n![矩阵与分段函数在 13 款编辑器里的横向显示对比，左上为\
+    \ Word 参考](https://cdn.jsdelivr.net/gh/kingshuaishuai/ys-imgs@main/quirepub/decac95ef0dca40efe73be368fa54829.png)\r\
+    \n\r\n但 QuireKit 在公式这块没遇到太多问题，这是因为最初为了让 Classic 排版引擎、DOM 块级编辑器和规划中的 Markdown 编辑器有一致的公式体验，我先把公式编辑器拆成了一套框架无关的独立库；后来接入\
+    \ Word 时，为了支持原生双向编辑，又补上了纯 TS 的 `LaTeX ↔ OMML` 双向转换库。这几个包全部 MIT 开源。\r\n\r\n## 一、框架无关的 LaTeX 公式编辑器\r\
+    \n\r\n先看它在编辑器里的实际交互。点击公式里的任意结构，蓝色虚线框会直接落到对应的结构槽位（比如下图中的“上标 `2`”），用 `Tab` 或方向键就能在分子、分母、根号、上下标之间切换，下方可选展开的\
+    \ LaTeX 源码实时同步：\r\n\r\n![QuireKit 公式编辑器界面：结构槽位高亮、分类工具栏与实时同步的 LaTeX 源码](https://cdn.jsdelivr.net/gh/kingshuaishuai/ys-imgs@main/quirepub/35bd59c0e97c4d746431c0ed78a243d3.png)\r\
+    \n\r\n对不熟悉 LaTeX 语法的普通用户，直接点顶部工具栏分类，或者在公式区输入 `\\` 就能按中英文关键词搜索 147 个结构模板和 360 条快捷命令（分式、根式、积分、矩阵、分段函数、自适应括号等），不需要手敲代码，底层落盘的依然是规范的\
+    \ LaTeX 源码：\r\n\r\n![点击工具栏分类展开可视化模板面板，支持直接搜索插入常见数学结构](https://cdn.jsdelivr.net/gh/king"

@@ -20,7 +20,7 @@ url: https://modelscope.cn/models/ornith-ai/Ornith-1.5-35B-A3B-GGUF
 canonical_url: https://modelscope.cn/models/ornith-ai/Ornith-1.5-35B-A3B-GGUF
 summary: 魔搭紫皮书｜ModelScope Cookbook：面向开发者的开源模型应用实战指南，覆盖模型选型、推理、微调、评测、RAG、Agent 与 AIGC，从跑通第一个模型到构建实际应用。
 first_seen: '2026-08-20T02:08:16Z'
-last_seen: '2026-12-08T07:43:02Z'
+last_seen: '2026-12-09T06:46:21Z'
 status: rejected
 sources:
 - modelscope
@@ -379,24 +379,24 @@ sightings:
   kind: product
 - source: modelscope
   url: https://modelscope.cn/models/strata-engine/Qwen4-35B-A3B-Strata
-  seen_at: '2026-12-08T07:43:02Z'
+  seen_at: '2026-12-09T06:46:21Z'
   metrics:
-    likes: 87
-    downloads: 37021
+    likes: 98
+    downloads: 44093
   kind: product
 - source: modelscope
   url: https://modelscope.cn/models/AdventistsAI/Sophon-Realtime-v2-29B
-  seen_at: '2026-12-08T07:43:02Z'
+  seen_at: '2026-12-09T06:46:21Z'
   metrics:
-    likes: 10
-    downloads: 72
+    likes: 60
+    downloads: 267
   kind: product
 - source: modelscope
   url: https://modelscope.cn/models/GensPI/Vidu-S3
-  seen_at: '2026-12-08T07:43:02Z'
+  seen_at: '2026-12-09T06:46:21Z'
   metrics:
-    likes: 13
-    downloads: 1225
+    likes: 65
+    downloads: 2821
   kind: product
 ---
 

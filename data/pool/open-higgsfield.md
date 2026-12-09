@@ -22,18 +22,18 @@ summary: 'Free, open-source alternative to Higgsfield: AI image, video and audio
   (Seedance, Kling, Veo, FLUX, Wan, MiniMax), AI agent, Ads/Shorts studios, CLI + MCP. Self-host or run
   on your own GPU. MIT.'
 first_seen: '2026-12-07T03:31:14Z'
-last_seen: '2026-12-08T07:43:07Z'
+last_seen: '2026-12-09T06:46:25Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://videorouter.sh/open-higgsfield/docs
-  seen_at: '2026-12-08T07:43:07Z'
+  seen_at: '2026-12-09T06:46:25Z'
   metrics:
-    stars: 181
-    forks: 39
-    open_issues: 0
+    stars: 212
+    forks: 47
+    open_issues: 1
   kind: product
 ---
 

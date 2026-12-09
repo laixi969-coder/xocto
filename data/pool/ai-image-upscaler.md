@@ -21,16 +21,16 @@ canonical_url: https://github.com/Onyxoacolander/ai-image-upscaler
 summary: Free AI image upscaler for Windows. Upscale photos up to 4x with a local model. No cloud, no
   upload limits, no account.
 first_seen: '2026-12-06T03:16:02Z'
-last_seen: '2026-12-08T07:43:07Z'
+last_seen: '2026-12-09T06:46:25Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/Onyxoacolander/ai-image-upscaler
-  seen_at: '2026-12-08T07:43:07Z'
+  seen_at: '2026-12-09T06:46:25Z'
   metrics:
-    stars: 175
+    stars: 176
     forks: 87
     open_issues: 0
   kind: product

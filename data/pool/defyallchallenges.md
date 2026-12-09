@@ -20,17 +20,17 @@ url: https://defyallchallenges.com/
 canonical_url: https://defyallchallenges.com
 summary: I found a dead Microsoft URL on a $3 shirt and registered it
 first_seen: '2026-12-08T07:43:02Z'
-last_seen: '2026-12-08T07:43:02Z'
+last_seen: '2026-12-09T06:46:21Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://defyallchallenges.com/
-  seen_at: '2026-12-08T07:43:02Z'
+  seen_at: '2026-12-09T06:46:21Z'
   metrics:
-    points: 305
-    comments: 69
+    points: 525
+    comments: 105
   kind: product
 ---
 

@@ -20,7 +20,7 @@ url: https://seenshot.app/
 canonical_url: https://seenshot.app
 summary: Fast Screenshot App for macOS with One-Click Screenshot Sharing
 first_seen: '2026-08-31T09:56:22Z'
-last_seen: '2026-12-05T03:39:57Z'
+last_seen: '2026-12-09T06:47:22Z'
 status: pending_filter
 sources:
 - hackernews
@@ -242,6 +242,16 @@ sightings:
 - source: officialfeeds
   url: https://vercel.com/changelog/tinsel-alpha-is-now-available-in-stealth-for-free-on-ai-gateway
   seen_at: '2026-12-05T03:39:57Z'
+  metrics: {}
+  kind: news
+- source: officialfeeds
+  url: https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free
+  seen_at: '2026-12-09T06:46:53Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNkxDSFo4aDNMZGpQUXNVbmw3SFpCQU5RSTVEVFJIUVFhOE54Y1EteGMyS3YtOTFxeXJodUpSUW1MT2hwV3pkdjNXVW9Ma0UzZmVMb21TSU1OMXhqaFZLUTl0X2dwSFI1cmR3UVRUc2l1bURkekQ3NmE0TjdWQk5mYks3cXBZa0J1SjBfZVRMQWw3Nm1hVmlXdkhCQUFyRkQ2SmRFWjJkcnZ5R1l3Si1sY2laWXY0WlhYMXFpMFM3SUdLZV9pcTBEak1EYWdVQ1VvbXdYQVU2S183Q1F2TFE00gHkAUFVX3lxTFBlQlh0Qm1uZ0lJUm1ScFNtaHVhMktWTHFLTUhaNzJpakdJODdpWW5sNzRNZjBCTTZPRHBudDczN09oU3daRlg4TDdFSFNZMjJHbW8tbVBfc3dfTC1ULUVMWHVIZUwtWDdKdVBzS3JJRlZlcGpKbE5PRDBma0dWNHRsT19yQ29URE5ZRm5WZG9GRzlZTU9GUmVxSzQzMU1JWjhEMFFNbllxMFNEelN6NmlIaEtxeE9DNFZCX2d6R0JkaGNHQW9JcEJSanpBUEo1MXBKUFkzc0w0aEs5OHRNcjhhN0VhUg?oc=5
+  seen_at: '2026-12-09T06:47:22Z'
   metrics: {}
   kind: news
 ---

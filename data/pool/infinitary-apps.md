@@ -21,18 +21,18 @@ canonical_url: https://getinfinitary.com
 summary: Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iPad
   companion.
 first_seen: '2026-12-02T17:28:29Z'
-last_seen: '2026-12-08T07:43:07Z'
+last_seen: '2026-12-09T06:46:25Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://getinfinitary.com
-  seen_at: '2026-12-08T07:43:07Z'
+  seen_at: '2026-12-09T06:46:25Z'
   metrics:
-    stars: 830
-    forks: 144
-    open_issues: 481
+    stars: 854
+    forks: 149
+    open_issues: 550
   kind: product
 ---
 

@@ -23,7 +23,7 @@ url: https://testflight.apple.com/join/pQKnQgZZ
 canonical_url: https://testflight.apple.com/join/pQKnQgZZ
 summary: I wrapped iOS 27's on-device AI into an offline live captioning app
 first_seen: '2026-08-18T13:32:56Z'
-last_seen: '2026-12-08T07:43:02Z'
+last_seen: '2026-12-09T06:46:21Z'
 status: queued
 sources:
 - hackernews
@@ -37,9 +37,9 @@ sightings:
   kind: product
 - source: hackernews
   url: https://testflight.apple.com/join/aTs659p3
-  seen_at: '2026-12-08T07:43:02Z'
+  seen_at: '2026-12-09T06:46:21Z'
   metrics:
-    points: 5
+    points: 6
     comments: 2
   kind: product
 ---

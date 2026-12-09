@@ -21,18 +21,18 @@ canonical_url: https://github.com/zou172866/Antigravity-agy-dart
 summary: Google Antigravity plugin that improves cache hits, keeps cache warm automatically, protects
   context quota, shows live context usage, rescues crashed sessions, and saves tokens.
 first_seen: '2026-11-25T04:54:21Z'
-last_seen: '2026-12-08T07:43:07Z'
+last_seen: '2026-12-09T06:46:25Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/zou172866/Antigravity-agy-dart
-  seen_at: '2026-12-08T07:43:07Z'
+  seen_at: '2026-12-09T06:46:25Z'
   metrics:
-    stars: 365
+    stars: 376
     forks: 13
-    open_issues: 10
+    open_issues: 11
   kind: product
 ---
 

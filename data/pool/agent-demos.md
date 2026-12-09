@@ -20,17 +20,17 @@ url: https://github.com/RezAIT00/agent-demos
 canonical_url: https://github.com/RezAIT00/agent-demos
 summary: Fixed prompts for coding agents, and what different models built from them
 first_seen: '2026-12-07T03:31:14Z'
-last_seen: '2026-12-08T07:43:07Z'
+last_seen: '2026-12-09T06:46:25Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/RezAIT00/agent-demos
-  seen_at: '2026-12-08T07:43:07Z'
+  seen_at: '2026-12-09T06:46:25Z'
   metrics:
-    stars: 281
-    forks: 38
+    stars: 317
+    forks: 43
     open_issues: 0
   kind: product
 ---

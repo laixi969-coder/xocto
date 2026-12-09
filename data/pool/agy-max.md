@@ -22,17 +22,17 @@ summary: 'Antigravity Max (agy-max): All-in-one flagship workbench for Google An
   agy-fast accelerator, Codex-style search/Git/goals workflow, Prism optics, context & quota dashboard,
   multi-account & no-TUN proxy | Antigravity 2.0 满血全能增强工作台'
 first_seen: '2026-11-26T04:10:31Z'
-last_seen: '2026-12-08T07:43:07Z'
+last_seen: '2026-12-09T06:46:25Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/wangbingnan136/agy-max
-  seen_at: '2026-12-08T07:43:07Z'
+  seen_at: '2026-12-09T06:46:25Z'
   metrics:
-    stars: 229
-    forks: 8
+    stars: 233
+    forks: 9
     open_issues: 1
   kind: product
 ---

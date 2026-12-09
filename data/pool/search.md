@@ -20,7 +20,7 @@ url: https://search.my-yacy-node.org/
 canonical_url: https://search.my-yacy-node.org
 summary: Peer-to-peer web search over the YaCy network
 first_seen: '2026-10-09T01:02:09Z'
-last_seen: '2026-12-08T07:44:00Z'
+last_seen: '2026-12-09T06:47:22Z'
 status: pending_filter
 sources:
 - hackernews
@@ -373,6 +373,41 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMitwFBVV95cUxOOGppUEdqU042TG1adFBYeVNPU3RHMnhRMHRXNTZLZmxabURQWTJFWVFXZHRyTk43RmxiSU5OTEEwZTdqcWttOHNNeVhUemdvUE9wb2kweXJVYjgxRXYwSktUNnhoeFJ5V3FDSFRlU0tsMkd1V19PbXp0dUtUbU41TG82YnQxMzdZUVZOUTN6YnBKTUpXZE9VRGdnb2s2Tk1xd09zUGQ3M2F3Mzh3SW4zOTM1R0dZbUU?oc=5
   seen_at: '2026-12-08T07:44:00Z'
+  metrics: {}
+  kind: news
+- source: officialfeeds
+  url: https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex
+  seen_at: '2026-12-09T06:46:53Z'
+  metrics: {}
+  kind: news
+- source: officialfeeds
+  url: https://huggingface.co/blog/allenai/specter3
+  seen_at: '2026-12-09T06:46:53Z'
+  metrics: {}
+  kind: news
+- source: officialfeeds
+  url: https://blog.google/products-and-platforms/products/search/nano-banana-3-search/
+  seen_at: '2026-12-09T06:46:53Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNE5XMFFaVWhteUozTHhVNzR0WkFsTEFUTm1RQ3NSQ1FvVm85OHV6ZTBXbkswc2gyaFJCY1VPOXFoajNpVTk2VFZiLVp4Uml5SkNlVmtmdlBvR1F2c0pBRDRkQVI1VGtROHUzaUkyaVZKSlFGSHk3dUZSVHlnd0NLYlVYTUMxd0w3?oc=5
+  seen_at: '2026-12-09T06:47:22Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMimgFBVV95cUxNZlBwUVNXTnhRNlVhUklUUW8tV2JzdjlDcm1Kb0pKUjNVSXdjOUF3ZW5WTFVLcUNuaFFCa1NIcFlzSkVKbkdGbkZiclZkRkxXeFV6cV80WHU4MU5Balo4Tk15OXFrQlZzU0NUWWtSU1RTdGNKQTlXenFPVUktdWtLeEoyZmoyY05LMURXcXNWMkN2dnhndFA0bWp3?oc=5
+  seen_at: '2026-12-09T06:47:22Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMiowFBVV95cUxPR2JLUUxELUF0eFNINVA0T05mLU12RWR2b0tvM25fOW5Xc3pLUUNXb1lxaUYtdFhWOHB6TGdUQkUtczRkME9SQ2lZcWNZMkluTWdxM3hJQlN3WXZHRjF5WjNNYS1tbWgtM1JVUHc5UEFFanZqeTRCNk5IZjJENW5QMXUxYzZQQmR3ZFJPZUxzTjZoc2xRRGlFalZwS2RrYXJzWnM4?oc=5
+  seen_at: '2026-12-09T06:47:22Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMirgFBVV95cUxQMEVzd01TUkN2ZDdLVFJlMlVwUDhyVjNOMEtnb3FUNXFqMlBxMU9VQWZENW85enB0ajlTVy01V196UmJvRjhOSDRZaDRKaWdkMDBLaVBCbWkzOHlJdUNsTHYzTVllX3pGcFd2VTB1M1BPODNTYllXaHN6WWVrWWNuMWJqQjBYVDFuVTBXemFBaTZmSmo4QjJzTVQ2X0d1ZFZMdUhWU0dpME9WYjQ0UFE?oc=5
+  seen_at: '2026-12-09T06:47:22Z'
   metrics: {}
   kind: news
 ---

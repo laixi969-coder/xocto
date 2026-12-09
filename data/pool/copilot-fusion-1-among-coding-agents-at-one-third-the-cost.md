@@ -1,7 +1,7 @@
 ---
 slug: copilot-fusion-1-among-coding-agents-at-one-third-the-cost
 name: 'Copilot Fusion: #1 among coding agents, at one-third the cost'
-builder: ''
+builder: gmays
 category: ''
 summary_zh: ''
 inspiration: ''
@@ -31,15 +31,23 @@ summary: 'An hour-long coding task can take hundreds of model calls. Most of the
   effort level (Standard, High, or Max). For every turn, Copilot Fusion decides which models to use, how
   they work together, and how hard'
 first_seen: '2026-12-08T07:43:35Z'
-last_seen: '2026-12-08T07:43:35Z'
+last_seen: '2026-12-09T06:46:21Z'
 status: pending_filter
 sources:
 - officialfeeds
+- hackernews
 sightings:
 - source: officialfeeds
   url: https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/
   seen_at: '2026-12-08T07:43:35Z'
   metrics: {}
+  kind: news
+- source: hackernews
+  url: https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/
+  seen_at: '2026-12-09T06:46:21Z'
+  metrics:
+    points: 191
+    comments: 116
   kind: news
 ---
 

@@ -20,7 +20,7 @@ url: https://game.commoncrawl.org/
 canonical_url: https://game.commoncrawl.org
 summary: Web Crawl Platformer Game
 first_seen: '2026-11-12T02:59:38Z'
-last_seen: '2026-12-03T21:34:01Z'
+last_seen: '2026-12-09T06:46:54Z'
 status: pending_filter
 sources:
 - hackernews
@@ -57,6 +57,11 @@ sightings:
 - source: marketfeeds
   url: https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming
   seen_at: '2026-12-03T21:34:01Z'
+  metrics: {}
+  kind: news
+- source: marketfeeds
+  url: https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/
+  seen_at: '2026-12-09T06:46:54Z'
   metrics: {}
   kind: news
 ---

@@ -20,17 +20,17 @@ url: https://pelican-graph.pelican-graph-pages.workers.dev/
 canonical_url: https://pelican-graph.pelican-graph-pages.workers.dev
 summary: Pelican on a bike, but every point is a graph node
 first_seen: '2026-12-08T07:43:02Z'
-last_seen: '2026-12-08T07:43:02Z'
+last_seen: '2026-12-09T06:46:21Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://pelican-graph.pelican-graph-pages.workers.dev/
-  seen_at: '2026-12-08T07:43:02Z'
+  seen_at: '2026-12-09T06:46:21Z'
   metrics:
     points: 5
-    comments: 2
+    comments: 3
   kind: product
 ---
 

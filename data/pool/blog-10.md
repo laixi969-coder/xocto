@@ -20,7 +20,7 @@ url: https://blog.bustikiller.com/2026/09/25/one-month-without-ai.html
 canonical_url: https://blog.bustikiller.com/2026/09/25/one-month-without-ai.html
 summary: One Month Without AI
 first_seen: '2026-09-26T10:08:21Z'
-last_seen: '2026-12-03T21:33:28Z'
+last_seen: '2026-12-09T06:46:21Z'
 status: pending_filter
 sources:
 - hackernews
@@ -176,6 +176,20 @@ sightings:
   metrics:
     points: 131
     comments: 23
+  kind: news
+- source: hackernews
+  url: https://blog.pragmaticengineer.com/the-pulse-is-amazons-writing-culture-collapsing-because-of-ai/
+  seen_at: '2026-12-09T06:46:21Z'
+  metrics:
+    points: 44
+    comments: 9
+  kind: news
+- source: hackernews
+  url: https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/
+  seen_at: '2026-12-09T06:46:21Z'
+  metrics:
+    points: 328
+    comments: 314
   kind: news
 ---
 

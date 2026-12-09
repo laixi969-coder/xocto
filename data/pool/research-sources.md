@@ -20,18 +20,18 @@ url: https://github.com/SamuelZ12/research-sources
 canonical_url: https://github.com/SamuelZ12/research-sources
 summary: Lets AI agents read what web search misses on X, Reddit and more
 first_seen: '2026-11-28T03:55:23Z'
-last_seen: '2026-12-08T07:43:07Z'
+last_seen: '2026-12-09T06:46:25Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/SamuelZ12/research-sources
-  seen_at: '2026-12-08T07:43:07Z'
+  seen_at: '2026-12-09T06:46:25Z'
   metrics:
-    stars: 780
-    forks: 44
-    open_issues: 2
+    stars: 786
+    forks: 45
+    open_issues: 0
   kind: product
 ---
 

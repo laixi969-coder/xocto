@@ -20,11 +20,12 @@ url: https://devicedaw.github.io/
 canonical_url: https://devicedaw.github.io
 summary: a free open-source DAW for Mac, Windows and Linux
 first_seen: '2026-12-01T10:55:09Z'
-last_seen: '2026-12-04T11:04:45Z'
+last_seen: '2026-12-09T06:46:54Z'
 status: pending_filter
 sources:
 - hackernews
 - officialfeeds
+- marketfeeds
 sightings:
 - source: hackernews
   url: https://devicedaw.github.io/
@@ -51,6 +52,11 @@ sightings:
 - source: officialfeeds
   url: https://huggingface.co/blog/qwen4
   seen_at: '2026-12-04T11:04:45Z'
+  metrics: {}
+  kind: news
+- source: marketfeeds
+  url: https://simonwillison.net/2026/Dec/8/earshot/
+  seen_at: '2026-12-09T06:46:54Z'
   metrics: {}
   kind: news
 ---

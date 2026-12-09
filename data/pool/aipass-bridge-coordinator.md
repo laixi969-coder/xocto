@@ -21,17 +21,17 @@ canonical_url: https://github.com/Naovaf1/aipass-bridge-coordinator
 summary: 'AiPASS Bridge Coordinator: link Obsidian notes with free government AI (AiPASS) - filter secrets,
   approve, run parallel tasks'
 first_seen: '2026-12-06T03:16:02Z'
-last_seen: '2026-12-08T07:43:07Z'
+last_seen: '2026-12-09T06:46:25Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/Naovaf1/aipass-bridge-coordinator
-  seen_at: '2026-12-08T07:43:07Z'
+  seen_at: '2026-12-09T06:46:25Z'
   metrics:
-    stars: 76
-    forks: 22
+    stars: 77
+    forks: 23
     open_issues: 0
   kind: product
 ---

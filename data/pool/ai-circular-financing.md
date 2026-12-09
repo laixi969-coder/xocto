@@ -20,17 +20,17 @@ url: https://ai-circular-economy.com/
 canonical_url: https://ai-circular-economy.com
 summary: 'mapped: is there an AI bubble?'
 first_seen: '2026-12-08T07:43:02Z'
-last_seen: '2026-12-08T07:43:02Z'
+last_seen: '2026-12-09T06:46:21Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://ai-circular-economy.com/
-  seen_at: '2026-12-08T07:43:02Z'
+  seen_at: '2026-12-09T06:46:21Z'
   metrics:
-    points: 55
-    comments: 74
+    points: 59
+    comments: 90
   kind: news
 ---
 

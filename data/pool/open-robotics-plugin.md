@@ -21,16 +21,16 @@ canonical_url: https://github.com/eust-w/open-robotics-plugin
 summary: Robotics agent skills (MuJoCo, perception, planning, sim2real, bring-up) for Claude Code, Antigravity,
   Codex, Gemini CLI, Cursor and more. Adapted from google-deepmind/robotics-antigravity-plugin (Apache-2.0).
 first_seen: '2026-11-29T03:03:34Z'
-last_seen: '2026-12-08T07:43:07Z'
+last_seen: '2026-12-09T06:46:25Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/eust-w/open-robotics-plugin
-  seen_at: '2026-12-08T07:43:07Z'
+  seen_at: '2026-12-09T06:46:25Z'
   metrics:
-    stars: 308
+    stars: 314
     forks: 3
     open_issues: 0
   kind: product
