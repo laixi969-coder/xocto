@@ -21,16 +21,16 @@ canonical_url: https://github.com/lincolixavier/job-hunt-agent
 summary: Turn your AI coding agent into a careful, honest job-search assistant. AGENTS.md workflows +
   a zero-dependency CLI for screening, tailored one-page CVs, salary asks and an application tracker.
 first_seen: '2026-12-05T03:39:33Z'
-last_seen: '2026-12-09T06:46:25Z'
+last_seen: '2026-12-10T10:24:57Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/lincolixavier/job-hunt-agent
-  seen_at: '2026-12-09T06:46:25Z'
+  seen_at: '2026-12-10T10:24:57Z'
   metrics:
-    stars: 51
+    stars: 52
     forks: 0
     open_issues: 1
   kind: product

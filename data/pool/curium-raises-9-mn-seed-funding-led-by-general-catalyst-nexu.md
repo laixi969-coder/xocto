@@ -1,0 +1,46 @@
+---
+slug: curium-raises-9-mn-seed-funding-led-by-general-catalyst-nexu
+name: Curium raises $9 mn seed funding led by General Catalyst, Nexus Venture Partners
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUjdPQ0VJY2xENW85YWFrR2tOdmNEZUMwZ0dJOEg0b1FfYjlzUFJ5aTllSkU4ZzhISFB3OEZYMVpFSjFlVGFiMTRKaXFFUFFQeG9KM0hOVURQd1FyblFOLTcydUh6ZWNqSkl1bTA2VExETjdLcHhESTBEZlhyREZXaVRvUHVYM3ZWeHVmTjJ0UUFHOXlJUU9sLTFoTVdxeFVwNXhCVTR0OEFxUXVWNWtzSm9GWUp1Q19IZmk3Ty1MdDgxck1GQVJsRkwyVVpLcVpOaUlxUXBFY1QwbmNieWhjYXJ5TDFyQdIB6wFBVV95cUxOQVlHQ1FHZk0wLVpMYjkyR1k3bFhERVhHSl8ybVBOMzItR3hRakZxQWhzd0c5aEFnTG8zTTFoeDNLdWZNa0hqM1I5OEpaN1hiN3lsblNwNVJ1UjA5MFUtOG95RVB1Zmk5djdqWGJqVXpLUUNuUFk2Zzhielh5ODRkdWZPVExWZEh4VGpVemNsT253RjFsM1RZVkVETUcxTlpPVEdaRHZYdk9kbU1CbjlqZ19DTkd0aGJPQkZOeDdrUkxESGFFMHFtZi1HR0h5ZWREYUUxN3dzVG9WTTdMZFQ0ZGdZemhncFRGeHNR?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUjdPQ0VJY2xENW85YWFrR2tOdmNEZUMwZ0dJOEg0b1FfYjlzUFJ5aTllSkU4ZzhISFB3OEZYMVpFSjFlVGFiMTRKaXFFUFFQeG9KM0hOVURQd1FyblFOLTcydUh6ZWNqSkl1bTA2VExETjdLcHhESTBEZlhyREZXaVRvUHVYM3ZWeHVmTjJ0UUFHOXlJUU9sLTFoTVdxeFVwNXhCVTR0OEFxUXVWNWtzSm9GWUp1Q19IZmk3Ty1MdDgxck1GQVJsRkwyVVpLcVpOaUlxUXBFY1QwbmNieWhjYXJ5TDFyQdIB6wFBVV95cUxOQVlHQ1FHZk0wLVpMYjkyR1k3bFhERVhHSl8ybVBOMzItR3hRakZxQWhzd0c5aEFnTG8zTTFoeDNLdWZNa0hqM1I5OEpaN1hiN3lsblNwNVJ1UjA5MFUtOG95RVB1Zmk5djdqWGJqVXpLUUNuUFk2Zzhielh5ODRkdWZPVExWZEh4VGpVemNsT253RjFsM1RZVkVETUcxTlpPVEdaRHZYdk9kbU1CbjlqZ19DTkd0aGJPQkZOeDdrUkxESGFFMHFtZi1HR0h5ZWREYUUxN3dzVG9WTTdMZFQ0ZGdZemhncFRGeHNR?oc=5
+summary: Curium raises $9 mn seed funding led by General Catalyst, Nexus Venture Partners ET Entrepreneur
+first_seen: '2026-12-10T10:25:40Z'
+last_seen: '2026-12-10T10:25:40Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUjdPQ0VJY2xENW85YWFrR2tOdmNEZUMwZ0dJOEg0b1FfYjlzUFJ5aTllSkU4ZzhISFB3OEZYMVpFSjFlVGFiMTRKaXFFUFFQeG9KM0hOVURQd1FyblFOLTcydUh6ZWNqSkl1bTA2VExETjdLcHhESTBEZlhyREZXaVRvUHVYM3ZWeHVmTjJ0UUFHOXlJUU9sLTFoTVdxeFVwNXhCVTR0OEFxUXVWNWtzSm9GWUp1Q19IZmk3Ty1MdDgxck1GQVJsRkwyVVpLcVpOaUlxUXBFY1QwbmNieWhjYXJ5TDFyQdIB6wFBVV95cUxOQVlHQ1FHZk0wLVpMYjkyR1k3bFhERVhHSl8ybVBOMzItR3hRakZxQWhzd0c5aEFnTG8zTTFoeDNLdWZNa0hqM1I5OEpaN1hiN3lsblNwNVJ1UjA5MFUtOG95RVB1Zmk5djdqWGJqVXpLUUNuUFk2Zzhielh5ODRkdWZPVExWZEh4VGpVemNsT253RjFsM1RZVkVETUcxTlpPVEdaRHZYdk9kbU1CbjlqZ19DTkd0aGJPQkZOeDdrUkxESGFFMHFtZi1HR0h5ZWREYUUxN3dzVG9WTTdMZFQ0ZGdZemhncFRGeHNR?oc=5
+  seen_at: '2026-12-10T10:25:40Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdnRtZU96R1hjYU1lZktjclRiR1R4cVo3cFhLWGh5RllfdXVmT2x3MUZHeVR2RlN4NC1WdGNVbFYtNGlLRXU2WENaY0dtbGktVFpXQnh3YmJaYURDNmdIdzJ4amxnS1pseVY2cjZ1U1o5THQ1N0lEbHpHamcxNy1WR1pEbUd1cWNLcDkxTFk5QWFRQjdNa2lYdWs0eGVMRWZKSTh5TkpxamFKVGUyQktvajNEN1c1VWVYVFRz?oc=5
+  seen_at: '2026-12-10T10:25:40Z'
+  metrics: {}
+  kind: news
+---
+
+# Curium raises $9 mn seed funding led by General Catalyst, Nexus Venture Partners
+
+Curium raises $9 mn seed funding led by General Catalyst, Nexus Venture Partners ET Entrepreneur
+
+## 笔记
+
+

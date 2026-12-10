@@ -21,18 +21,18 @@ canonical_url: https://github.com/itsthecsguy/ratchet
 summary: Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic
   rules across coding-agent harnesses.
 first_seen: '2026-12-01T10:55:12Z'
-last_seen: '2026-12-09T06:46:25Z'
+last_seen: '2026-12-10T10:24:57Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/itsthecsguy/ratchet
-  seen_at: '2026-12-09T06:46:25Z'
+  seen_at: '2026-12-10T10:24:57Z'
   metrics:
-    stars: 487
+    stars: 501
     forks: 32
-    open_issues: 4
+    open_issues: 3
   kind: product
 ---
 

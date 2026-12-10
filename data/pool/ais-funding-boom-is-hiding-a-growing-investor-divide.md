@@ -1,0 +1,41 @@
+---
+slug: ais-funding-boom-is-hiding-a-growing-investor-divide
+name: AI's funding boom is hiding a growing investor divide
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMizAFBVV95cUxORTBQZEZORjl0YVVsME10RkprbFRHUVVENzNWc2daT1dONWgtVk1oaFB1cWVyVWJFQVh4ZEt6bmVZRDE2dkJpd184bE82ZXNaVmVPWnctQU91bkpGX21pWFpaVEhRSlJUUG9QUXB6YmFjck1Sdlc4dGh0Ymg2SzV3SFM0Yi1BcktSMjdZaDc3ZWozNGFCLWE5amhYMTA0LWFtbmtWbkRzSkRwRVhLczBYOUNmTGtKdEdVVUpYWkh2eHdwRWdyNlZZRTBFeEHSAcwBQVVfeXFMTkUwUGRGTkY5dGFVbDBNdEZKa2xUR1FVRDczVnNnWk9XTjVoLVZNaGhQdXFlclViRUFYeGRLem5lWUQxNnZCaXdfOGxPNmVzWlZlT1p3LUFPdW5KRl9taVhaWlRIUUpSVFBvUFFwemJhY3JNUnZXOHRodGJoNks1d0hTNGItQXJLUjI3WWg3N2VqMzRhQi1hOWpoWDEwNC1hbW5rVm5Ec0pEcEVYS3MwWDlDZkxrSnRHVVVKWFpIdnh3cEVncjZWWUUwRXhB?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMizAFBVV95cUxORTBQZEZORjl0YVVsME10RkprbFRHUVVENzNWc2daT1dONWgtVk1oaFB1cWVyVWJFQVh4ZEt6bmVZRDE2dkJpd184bE82ZXNaVmVPWnctQU91bkpGX21pWFpaVEhRSlJUUG9QUXB6YmFjck1Sdlc4dGh0Ymg2SzV3SFM0Yi1BcktSMjdZaDc3ZWozNGFCLWE5amhYMTA0LWFtbmtWbkRzSkRwRVhLczBYOUNmTGtKdEdVVUpYWkh2eHdwRWdyNlZZRTBFeEHSAcwBQVVfeXFMTkUwUGRGTkY5dGFVbDBNdEZKa2xUR1FVRDczVnNnWk9XTjVoLVZNaGhQdXFlclViRUFYeGRLem5lWUQxNnZCaXdfOGxPNmVzWlZlT1p3LUFPdW5KRl9taVhaWlRIUUpSVFBvUFFwemJhY3JNUnZXOHRodGJoNks1d0hTNGItQXJLUjI3WWg3N2VqMzRhQi1hOWpoWDEwNC1hbW5rVm5Ec0pEcEVYS3MwWDlDZkxrSnRHVVVKWFpIdnh3cEVncjZWWUUwRXhB?oc=5
+summary: AI's funding boom is hiding a growing investor divide ET Entrepreneur
+first_seen: '2026-12-10T10:25:40Z'
+last_seen: '2026-12-10T10:25:40Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMizAFBVV95cUxORTBQZEZORjl0YVVsME10RkprbFRHUVVENzNWc2daT1dONWgtVk1oaFB1cWVyVWJFQVh4ZEt6bmVZRDE2dkJpd184bE82ZXNaVmVPWnctQU91bkpGX21pWFpaVEhRSlJUUG9QUXB6YmFjck1Sdlc4dGh0Ymg2SzV3SFM0Yi1BcktSMjdZaDc3ZWozNGFCLWE5amhYMTA0LWFtbmtWbkRzSkRwRVhLczBYOUNmTGtKdEdVVUpYWkh2eHdwRWdyNlZZRTBFeEHSAcwBQVVfeXFMTkUwUGRGTkY5dGFVbDBNdEZKa2xUR1FVRDczVnNnWk9XTjVoLVZNaGhQdXFlclViRUFYeGRLem5lWUQxNnZCaXdfOGxPNmVzWlZlT1p3LUFPdW5KRl9taVhaWlRIUUpSVFBvUFFwemJhY3JNUnZXOHRodGJoNks1d0hTNGItQXJLUjI3WWg3N2VqMzRhQi1hOWpoWDEwNC1hbW5rVm5Ec0pEcEVYS3MwWDlDZkxrSnRHVVVKWFpIdnh3cEVncjZWWUUwRXhB?oc=5
+  seen_at: '2026-12-10T10:25:40Z'
+  metrics: {}
+  kind: news
+---
+
+# AI's funding boom is hiding a growing investor divide
+
+AI's funding boom is hiding a growing investor divide ET Entrepreneur
+
+## 笔记
+
+

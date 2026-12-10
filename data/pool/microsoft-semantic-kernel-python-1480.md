@@ -185,16 +185,16 @@ summary: '## Python compatibility
 
   **Full Changelog**: https://github.com/microsoft/semantic-kernel/compare/python-1.47.0...python-1.48.0'
 first_seen: '2026-12-09T06:46:25Z'
-last_seen: '2026-12-09T06:46:25Z'
+last_seen: '2026-12-10T10:24:57Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/microsoft/semantic-kernel/releases/tag/python-1.48.0
-  seen_at: '2026-12-09T06:46:25Z'
+  seen_at: '2026-12-10T10:24:57Z'
   metrics:
-    reactions: 1
+    reactions: 2
   kind: news
 ---
 

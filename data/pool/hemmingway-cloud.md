@@ -20,16 +20,16 @@ url: https://cloud.hemmingway.io/
 canonical_url: https://cloud.hemmingway.io
 summary: 1,500 tok/s Qwen4 35B API and open-source TTFT bench
 first_seen: '2026-12-09T06:46:21Z'
-last_seen: '2026-12-09T06:46:21Z'
+last_seen: '2026-12-10T10:24:53Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://cloud.hemmingway.io/
-  seen_at: '2026-12-09T06:46:21Z'
+  seen_at: '2026-12-10T10:24:53Z'
   metrics:
-    points: 8
+    points: 14
     comments: 1
   kind: product
 ---

@@ -22,18 +22,18 @@ summary: 'AI Savepoint: where you left off in every Claude Code project and ever
   already know, a Mac app shows it all and hands a Codex chat to Claude in one click. No MCP server, no
   API key, any language.'
 first_seen: '2026-12-08T07:43:07Z'
-last_seen: '2026-12-09T06:46:25Z'
+last_seen: '2026-12-10T10:24:57Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/YildizDikme/ai-savepoint
-  seen_at: '2026-12-09T06:46:25Z'
+  seen_at: '2026-12-10T10:24:57Z'
   metrics:
-    stars: 46
+    stars: 50
     forks: 5
-    open_issues: 1
+    open_issues: 0
   kind: product
 ---
 

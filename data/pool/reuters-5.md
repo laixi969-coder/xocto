@@ -20,7 +20,7 @@ url: https://www.reuters.com/technology/us-banning-chinese-ai-deepseek-governmen
 canonical_url: https://reuters.com/technology/us-banning-chinese-ai-deepseek-government-agency-it-systems-2026-10-19
 summary: DeepSeek banned from U.S. federal civilian agencies under new DHS order
 first_seen: '2026-10-21T00:37:59Z'
-last_seen: '2026-12-08T07:43:02Z'
+last_seen: '2026-12-10T10:24:53Z'
 status: pending_filter
 sources:
 - hackernews
@@ -101,6 +101,13 @@ sightings:
   metrics:
     points: 475
     comments: 498
+  kind: news
+- source: hackernews
+  url: https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/
+  seen_at: '2026-12-10T10:24:53Z'
+  metrics:
+    points: 117
+    comments: 171
   kind: news
 ---
 

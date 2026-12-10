@@ -82,16 +82,16 @@ summary: "# Release v5.27.0\r\n\r\n\r\n## New Model additions\r\n\r\n### Cohere 
   \ to release memory (#51670)\r\n    * Fix qwen4 MTP (#51805)\r\n    * \U0001F6A8 [CB] Measure forward\
   \ passes to size the cache (#51031)"
 first_seen: '2026-12-08T07:43:07Z'
-last_seen: '2026-12-09T06:46:25Z'
+last_seen: '2026-12-10T10:24:57Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/huggingface/transformers/releases/tag/v5.27.0
-  seen_at: '2026-12-09T06:46:25Z'
+  seen_at: '2026-12-10T10:24:57Z'
   metrics:
-    reactions: 4
+    reactions: 5
   kind: news
 ---
 

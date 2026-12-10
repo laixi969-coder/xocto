@@ -20,7 +20,7 @@ url: https://blog.bustikiller.com/2026/09/25/one-month-without-ai.html
 canonical_url: https://blog.bustikiller.com/2026/09/25/one-month-without-ai.html
 summary: One Month Without AI
 first_seen: '2026-09-26T10:08:21Z'
-last_seen: '2026-12-09T06:46:21Z'
+last_seen: '2026-12-10T10:24:53Z'
 status: pending_filter
 sources:
 - hackernews
@@ -190,6 +190,13 @@ sightings:
   metrics:
     points: 328
     comments: 314
+  kind: news
+- source: hackernews
+  url: https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/
+  seen_at: '2026-12-10T10:24:53Z'
+  metrics:
+    points: 86
+    comments: 96
   kind: news
 ---
 

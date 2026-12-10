@@ -1,0 +1,19 @@
+- id: ev-7e43829ae431f0e5
+  project_slug: paxproxy
+  url: https://www.v2ex.com/t/1263620
+  title: 用 Gemini Neon 一句话性能提升千倍，开源 Mac 客户端 Pax Connect 内存 960M→230M
+  published_at: '2026-12-10T06:37:21Z'
+  collected_at: '2026-12-10T10:24:51Z'
+  source_kind: product
+  tier: independent
+  fact: "用 **Pure AppKit (Swift 6) + Go (sing-box 1.14.8)** 写了个开源 Mac 代理客户端（Pax Connect，GPL-3.0）。\r\n\r\
+    \n刚发 `v1.0` 时其实挺劝退的：三进程加起来吃 **~960 MB 内存**（峰值破 1.1 GB），DMG 66 MB，日志一多就超时，切后台 CPU 还会莫名飙高。\r\n\r\n这\
+    \ 3 天用 **Gemini 4 Neon** 一路改到了 `v1.6.2`，没写什么长篇 Prompt 模板，每次基本就是一句话丢过去。先把 `v1.0 → v1.6.2` 的**真实物理数据、产品体验和工程效率**三张表摊开，再贴\
+    \ 3 个我这 3 天真实发过的原话例子。\r\n\r\n---\r\n\r\n### 1. 真实物理数据对比（Apple M1 `darwin/arm64` 实机测量）\r\n\r\n| 物理指标\
+    \ | `v1.0` | `v1.6.2` | 变化 |\r\n| :--- | ---: | ---: | :--- |\r\n| **三进程总物理内存**（App + Daemon + Core）\
+    \ | **~960 MB**（峰值 >1.1 GB） | **~223–238 MB** | **-75%（省 720+ MB）** |\r\n| ↳ 后台 `pax-connectd` | 683\
+    \ MB（峰值 845 MB） | **115 MB** | **-83.2%** |\r\n| ↳ 前端 `PaxConnect` App | 195 MB（峰值 250 MB） | **63–97\
+    \ MB**（`leaks` 0 泄漏） | **-50%–68%** |\r\n| **后台静默 CPU** | 偶发飙高 26%–128% | **App 0.0% / 后台 0.1%** |\
+    \ 彻底无感挂机 |\r\n| **网络代理开关 / 释放** | 353–900 ms（`networksetup` 子进程） | **0.22–0.26 ms**（`SCPreferences`\
+    \ 原生，0 分配） | **1,607×** |\r\n| **新连接上屏延迟（实时流）** | 450 ms – 5.4 s | **p50 0.035 ms / p95 0.107 ms**（`mmap`\
+    \ Ring） | **>10,000×** |\r\n| **Rel"

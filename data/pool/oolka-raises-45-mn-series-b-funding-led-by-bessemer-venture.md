@@ -1,0 +1,41 @@
+---
+slug: oolka-raises-45-mn-series-b-funding-led-by-bessemer-venture
+name: Oolka raises $45 mn series B funding led by Bessemer Venture Partners
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMi2AFBVV95cUxORWJmUndmN2pBN1dkY19rak5xOVBRSjFoRnU1MXlPOWhJb2Y5aVdGRnAzbW5OMUdpaUh1U3ZpR0NDNENwTVNfVEJGaW9jY3BIZ1gtemx0Tmx3YUM3bXdXdC1MTFljWkd5di12RU1tdUdEWXQ2Z1lJQlBZa1F0eTJaLXFOajVjR25ZTU96Q0QtTHBQWDlLRElTenhzMzExQ2dOV0ctSmZDaEdOeUhLc2dsYnVqSXpVUDVWVmRkeGhJbGN1Z2swTU84MUwwR2pQSWp4X0xzdmsxSlfSAd4BQVVfeXFMTXhvcUtoOEQ2M2w3bDB1bElVWUlxVXVKRTRjcW9QUWZ3dE9GeF9BZGlNRENJVVk5WFFPVlNXUlF0V2R6VVpOTkZJOHFMNmhqekVGOFBhaTVIdldNOHlGZkZlYUU0MnRQZ3V0MWd4VEFfS09kalRKYzU0Vm9lcDAxZGlVV2EwWDExNDUxcmdEcTQ4ZVlpeXMzemxLWHlwV0h1UzNBczNGelViRFdrTERlMm5DQ2xoakJ4dkdLVEw3NUVteGU5ZjZGQ2JDSFFvTDduMmNPTDVVZnBwdWo1WFZn?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMi2AFBVV95cUxORWJmUndmN2pBN1dkY19rak5xOVBRSjFoRnU1MXlPOWhJb2Y5aVdGRnAzbW5OMUdpaUh1U3ZpR0NDNENwTVNfVEJGaW9jY3BIZ1gtemx0Tmx3YUM3bXdXdC1MTFljWkd5di12RU1tdUdEWXQ2Z1lJQlBZa1F0eTJaLXFOajVjR25ZTU96Q0QtTHBQWDlLRElTenhzMzExQ2dOV0ctSmZDaEdOeUhLc2dsYnVqSXpVUDVWVmRkeGhJbGN1Z2swTU84MUwwR2pQSWp4X0xzdmsxSlfSAd4BQVVfeXFMTXhvcUtoOEQ2M2w3bDB1bElVWUlxVXVKRTRjcW9QUWZ3dE9GeF9BZGlNRENJVVk5WFFPVlNXUlF0V2R6VVpOTkZJOHFMNmhqekVGOFBhaTVIdldNOHlGZkZlYUU0MnRQZ3V0MWd4VEFfS09kalRKYzU0Vm9lcDAxZGlVV2EwWDExNDUxcmdEcTQ4ZVlpeXMzemxLWHlwV0h1UzNBczNGelViRFdrTERlMm5DQ2xoakJ4dkdLVEw3NUVteGU5ZjZGQ2JDSFFvTDduMmNPTDVVZnBwdWo1WFZn?oc=5
+summary: Oolka raises $45 mn series B funding led by Bessemer Venture Partners ET Entrepreneur
+first_seen: '2026-12-10T10:25:40Z'
+last_seen: '2026-12-10T10:25:40Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMi2AFBVV95cUxORWJmUndmN2pBN1dkY19rak5xOVBRSjFoRnU1MXlPOWhJb2Y5aVdGRnAzbW5OMUdpaUh1U3ZpR0NDNENwTVNfVEJGaW9jY3BIZ1gtemx0Tmx3YUM3bXdXdC1MTFljWkd5di12RU1tdUdEWXQ2Z1lJQlBZa1F0eTJaLXFOajVjR25ZTU96Q0QtTHBQWDlLRElTenhzMzExQ2dOV0ctSmZDaEdOeUhLc2dsYnVqSXpVUDVWVmRkeGhJbGN1Z2swTU84MUwwR2pQSWp4X0xzdmsxSlfSAd4BQVVfeXFMTXhvcUtoOEQ2M2w3bDB1bElVWUlxVXVKRTRjcW9QUWZ3dE9GeF9BZGlNRENJVVk5WFFPVlNXUlF0V2R6VVpOTkZJOHFMNmhqekVGOFBhaTVIdldNOHlGZkZlYUU0MnRQZ3V0MWd4VEFfS09kalRKYzU0Vm9lcDAxZGlVV2EwWDExNDUxcmdEcTQ4ZVlpeXMzemxLWHlwV0h1UzNBczNGelViRFdrTERlMm5DQ2xoakJ4dkdLVEw3NUVteGU5ZjZGQ2JDSFFvTDduMmNPTDVVZnBwdWo1WFZn?oc=5
+  seen_at: '2026-12-10T10:25:40Z'
+  metrics: {}
+  kind: news
+---
+
+# Oolka raises $45 mn series B funding led by Bessemer Venture Partners
+
+Oolka raises $45 mn series B funding led by Bessemer Venture Partners ET Entrepreneur
+
+## 笔记
+
+

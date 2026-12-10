@@ -20,17 +20,17 @@ url: https://github.com/tongxuanrui/ai-iteration-cockpit
 canonical_url: https://github.com/tongxuanrui/ai-iteration-cockpit
 summary: 面向迭代需求的开源 AI 研发员工脚手架。编排 AI 编码助手完成开发与验证，支持按提交验收、人工审批和创建待人工合入的 GitHub PR。
 first_seen: '2026-12-07T03:31:14Z'
-last_seen: '2026-12-09T06:46:25Z'
+last_seen: '2026-12-10T10:24:57Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/tongxuanrui/ai-iteration-cockpit
-  seen_at: '2026-12-09T06:46:25Z'
+  seen_at: '2026-12-10T10:24:57Z'
   metrics:
-    stars: 71
-    forks: 8
+    stars: 78
+    forks: 10
     open_issues: 0
   kind: product
 ---

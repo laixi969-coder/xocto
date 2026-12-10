@@ -1,0 +1,41 @@
+---
+slug: xceedance-names-cpo-and-cto-as-ai-strategy-delivers-35-effic
+name: Xceedance Names CPO and CTO as AI Strategy Delivers 35% Efficiency Gains
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMiowNBVV95cUxQNVhxVFNsWkx2VXVDN18weUtwanY4LUpCeTc5Z3FIaF9fNnpfalViYTZGWkZSMkdvMGV0cDRxOXBFNGhyQ284X2RjY18xRWhWY0dwSGZRbmhxX2VlUXdRSHZiRWJuZld3M3AzWi1xWDhPX1FkMjJqbkNGampvNmljLVJSWXdEUmlrek9mQWJzcXNXX1hPWDBWMmVCZmdTenBuUmNqdjlMaTltNlJwMkU2VGF6SlFZNzkxakc3NFBhVzhsZEJPem1fZjkybnFubnNNRk1uZ1J0NnZqMTdYNGZFSlNsR2NfOVU4Y2Rkel9aQ0VxQmtad2lETXlZSWJBMHpJZFhpeW4xRnN3b1I2dFlTd2owYWY2SV9WLWQ2My1QN01VYjdEVFpsQ1dyeDdVUHB1bS1hZHhUM1R1a1JrUGhuamFCWDJ1a1ZyX2FkVWdvWGF5SmdVYWNhYk5WbXNVaUlWejFzeDhSWFFlNDZZM043NFppVm5NczNkUUItSWpjelNHeGV4Qll3aE1WNWVkZFV2Z0hRX3pRRDN0QlgweHRid3ZRMA?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMiowNBVV95cUxQNVhxVFNsWkx2VXVDN18weUtwanY4LUpCeTc5Z3FIaF9fNnpfalViYTZGWkZSMkdvMGV0cDRxOXBFNGhyQ284X2RjY18xRWhWY0dwSGZRbmhxX2VlUXdRSHZiRWJuZld3M3AzWi1xWDhPX1FkMjJqbkNGampvNmljLVJSWXdEUmlrek9mQWJzcXNXX1hPWDBWMmVCZmdTenBuUmNqdjlMaTltNlJwMkU2VGF6SlFZNzkxakc3NFBhVzhsZEJPem1fZjkybnFubnNNRk1uZ1J0NnZqMTdYNGZFSlNsR2NfOVU4Y2Rkel9aQ0VxQmtad2lETXlZSWJBMHpJZFhpeW4xRnN3b1I2dFlTd2owYWY2SV9WLWQ2My1QN01VYjdEVFpsQ1dyeDdVUHB1bS1hZHhUM1R1a1JrUGhuamFCWDJ1a1ZyX2FkVWdvWGF5SmdVYWNhYk5WbXNVaUlWejFzeDhSWFFlNDZZM043NFppVm5NczNkUUItSWpjelNHeGV4Qll3aE1WNWVkZFV2Z0hRX3pRRDN0QlgweHRid3ZRMA?oc=5
+summary: Xceedance Names CPO and CTO as AI Strategy Delivers 35% Efficiency Gains Business Wire
+first_seen: '2026-12-10T10:25:40Z'
+last_seen: '2026-12-10T10:25:40Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMiowNBVV95cUxQNVhxVFNsWkx2VXVDN18weUtwanY4LUpCeTc5Z3FIaF9fNnpfalViYTZGWkZSMkdvMGV0cDRxOXBFNGhyQ284X2RjY18xRWhWY0dwSGZRbmhxX2VlUXdRSHZiRWJuZld3M3AzWi1xWDhPX1FkMjJqbkNGampvNmljLVJSWXdEUmlrek9mQWJzcXNXX1hPWDBWMmVCZmdTenBuUmNqdjlMaTltNlJwMkU2VGF6SlFZNzkxakc3NFBhVzhsZEJPem1fZjkybnFubnNNRk1uZ1J0NnZqMTdYNGZFSlNsR2NfOVU4Y2Rkel9aQ0VxQmtad2lETXlZSWJBMHpJZFhpeW4xRnN3b1I2dFlTd2owYWY2SV9WLWQ2My1QN01VYjdEVFpsQ1dyeDdVUHB1bS1hZHhUM1R1a1JrUGhuamFCWDJ1a1ZyX2FkVWdvWGF5SmdVYWNhYk5WbXNVaUlWejFzeDhSWFFlNDZZM043NFppVm5NczNkUUItSWpjelNHeGV4Qll3aE1WNWVkZFV2Z0hRX3pRRDN0QlgweHRid3ZRMA?oc=5
+  seen_at: '2026-12-10T10:25:40Z'
+  metrics: {}
+  kind: news
+---
+
+# Xceedance Names CPO and CTO as AI Strategy Delivers 35% Efficiency Gains
+
+Xceedance Names CPO and CTO as AI Strategy Delivers 35% Efficiency Gains Business Wire
+
+## 笔记
+
+

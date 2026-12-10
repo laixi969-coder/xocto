@@ -21,7 +21,7 @@ url: https://apps.microsoft.com/detail/9mt89hd9s6sm?hl=en-US&gl=US
 canonical_url: https://apps.microsoft.com/detail/9mt89hd9s6sm?gl=US&hl=en-US
 summary: Find images by what they show, AI-rename them, and sort them easily
 first_seen: '2026-08-17T11:05:51Z'
-last_seen: '2026-12-07T03:31:41Z'
+last_seen: '2026-12-10T10:25:29Z'
 status: pending_filter
 sources:
 - hackernews
@@ -263,6 +263,11 @@ sightings:
 - source: marketfeeds
   url: https://simonwillison.net/2026/Dec/6/datasette-apps/
   seen_at: '2026-12-07T03:31:41Z'
+  metrics: {}
+  kind: news
+- source: marketfeeds
+  url: https://simonwillison.net/2026/Dec/9/running-local-llms/
+  seen_at: '2026-12-10T10:25:29Z'
   metrics: {}
   kind: news
 ---

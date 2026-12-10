@@ -1,0 +1,43 @@
+---
+slug: ai-threatens-the-foundations-of-internet-security-is-telemed
+name: 'AI threatens the foundations of internet security: is telemedia ready for the next fraud war? –
+  Editorial'
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMi0gFBVV95cUxPXzlGZ2pLRHIxQlE2cWtERzlhWTAtelFSRlFmT1RsSXlsRFZoR3JiRk5zcG93WXlFYXQwNTlqLTFuWTF0MUZqSXRvQVVHckYzbC1BRFlaeVk4X3lSdHA0c3FaaUtlcmxTY2dtVGoxb2hMd1pUMG1HcUd3dk43WV9tMHRwMGpIOW9yVk9sTlBBUEZQTUxWakZEczVDR2l3X1UzaTJuME92WV85XzgzNlViNndxb3dhUFNpRFhERWVRWTRjSmxURW1hSTh5eFo5U25neWfSAdoBQVVfeXFMTjZsNkFzYUE5WUdjaDQtaHZaQWpzMk1FSEhvU0NmVnlWQS1RTDNxNGtoaHNiVWpOSnNnY25YaS04dFFZUGltcjdhdkNDNmkzSWNjdVFHRmtadVZsODJKR1Bmc2RXY01zbEctVUk0Q1lhYl9fNUd2UGpOa2ZJS2J3aW1xZ3RQekJOMUpOWHotVlBNd1A0ZDFCclNTaWdnbk85TVZZd09PUjNaTnhQeFNXZF81SlBGeFF1OVpBdE9INHNZcVRqckloMEdqWG9BVElZV2ktQnBFZlRmX1E?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMi0gFBVV95cUxPXzlGZ2pLRHIxQlE2cWtERzlhWTAtelFSRlFmT1RsSXlsRFZoR3JiRk5zcG93WXlFYXQwNTlqLTFuWTF0MUZqSXRvQVVHckYzbC1BRFlaeVk4X3lSdHA0c3FaaUtlcmxTY2dtVGoxb2hMd1pUMG1HcUd3dk43WV9tMHRwMGpIOW9yVk9sTlBBUEZQTUxWakZEczVDR2l3X1UzaTJuME92WV85XzgzNlViNndxb3dhUFNpRFhERWVRWTRjSmxURW1hSTh5eFo5U25neWfSAdoBQVVfeXFMTjZsNkFzYUE5WUdjaDQtaHZaQWpzMk1FSEhvU0NmVnlWQS1RTDNxNGtoaHNiVWpOSnNnY25YaS04dFFZUGltcjdhdkNDNmkzSWNjdVFHRmtadVZsODJKR1Bmc2RXY01zbEctVUk0Q1lhYl9fNUd2UGpOa2ZJS2J3aW1xZ3RQekJOMUpOWHotVlBNd1A0ZDFCclNTaWdnbk85TVZZd09PUjNaTnhQeFNXZF81SlBGeFF1OVpBdE9INHNZcVRqckloMEdqWG9BVElZV2ktQnBFZlRmX1E?oc=5
+summary: 'AI threatens the foundations of internet security: is telemedia ready for the next fraud war?
+  – Editorial Telemedia Magazine'
+first_seen: '2026-12-10T10:25:40Z'
+last_seen: '2026-12-10T10:25:40Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMi0gFBVV95cUxPXzlGZ2pLRHIxQlE2cWtERzlhWTAtelFSRlFmT1RsSXlsRFZoR3JiRk5zcG93WXlFYXQwNTlqLTFuWTF0MUZqSXRvQVVHckYzbC1BRFlaeVk4X3lSdHA0c3FaaUtlcmxTY2dtVGoxb2hMd1pUMG1HcUd3dk43WV9tMHRwMGpIOW9yVk9sTlBBUEZQTUxWakZEczVDR2l3X1UzaTJuME92WV85XzgzNlViNndxb3dhUFNpRFhERWVRWTRjSmxURW1hSTh5eFo5U25neWfSAdoBQVVfeXFMTjZsNkFzYUE5WUdjaDQtaHZaQWpzMk1FSEhvU0NmVnlWQS1RTDNxNGtoaHNiVWpOSnNnY25YaS04dFFZUGltcjdhdkNDNmkzSWNjdVFHRmtadVZsODJKR1Bmc2RXY01zbEctVUk0Q1lhYl9fNUd2UGpOa2ZJS2J3aW1xZ3RQekJOMUpOWHotVlBNd1A0ZDFCclNTaWdnbk85TVZZd09PUjNaTnhQeFNXZF81SlBGeFF1OVpBdE9INHNZcVRqckloMEdqWG9BVElZV2ktQnBFZlRmX1E?oc=5
+  seen_at: '2026-12-10T10:25:40Z'
+  metrics: {}
+  kind: news
+---
+
+# AI threatens the foundations of internet security: is telemedia ready for the next fraud war? – Editorial
+
+AI threatens the foundations of internet security: is telemedia ready for the next fraud war? – Editorial Telemedia Magazine
+
+## 笔记
+
+

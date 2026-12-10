@@ -20,7 +20,7 @@ url: https://seenshot.app/
 canonical_url: https://seenshot.app
 summary: Fast Screenshot App for macOS with One-Click Screenshot Sharing
 first_seen: '2026-08-31T09:56:22Z'
-last_seen: '2026-12-09T06:47:22Z'
+last_seen: '2026-12-10T10:25:40Z'
 status: pending_filter
 sources:
 - hackernews
@@ -252,6 +252,16 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNkxDSFo4aDNMZGpQUXNVbmw3SFpCQU5RSTVEVFJIUVFhOE54Y1EteGMyS3YtOTFxeXJodUpSUW1MT2hwV3pkdjNXVW9Ma0UzZmVMb21TSU1OMXhqaFZLUTl0X2dwSFI1cmR3UVRUc2l1bURkekQ3NmE0TjdWQk5mYks3cXBZa0J1SjBfZVRMQWw3Nm1hVmlXdkhCQUFyRkQ2SmRFWjJkcnZ5R1l3Si1sY2laWXY0WlhYMXFpMFM3SUdLZV9pcTBEak1EYWdVQ1VvbXdYQVU2S183Q1F2TFE00gHkAUFVX3lxTFBlQlh0Qm1uZ0lJUm1ScFNtaHVhMktWTHFLTUhaNzJpakdJODdpWW5sNzRNZjBCTTZPRHBudDczN09oU3daRlg4TDdFSFNZMjJHbW8tbVBfc3dfTC1ULUVMWHVIZUwtWDdKdVBzS3JJRlZlcGpKbE5PRDBma0dWNHRsT19yQ29URE5ZRm5WZG9GRzlZTU9GUmVxSzQzMU1JWjhEMFFNbllxMFNEelN6NmlIaEtxeE9DNFZCX2d6R0JkaGNHQW9JcEJSanpBUEo1MXBKUFkzc0w0aEs5OHRNcjhhN0VhUg?oc=5
   seen_at: '2026-12-09T06:47:22Z'
+  metrics: {}
+  kind: news
+- source: marketfeeds
+  url: https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/
+  seen_at: '2026-12-10T10:25:29Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWElCSHNwNjg5Y1pDZXQ2M0ZpaXJ6UUM0RTJlSFp1QXVOM0NhZmt3N1RkTVJkWXpSdnBYQXZqUEhDSG9lRWprWmtVVy1TRDZYYkVqMmRHRkxKOXJZOU5QcGJWamJ6MWthZVZocEh1c0ZwTGFhb1FQaE5EOW1VZ08wQVNmWWJJSEcyeXZ4S2VpTlNLOWNzOVhyZm9FWVlzbXNWN0lPUGR5akUyZjhQMEw1dDhnOC1naWlGMG1Zd1JHbHdZQ3VxbTQ4cVBIbENzdFB6R0ttbEp30gHcAUFVX3lxTE0yaXQzYUhGNlUyVlZQN25zZjUzS3hZSGNfS1RjMHJybWRsTGFmcUVnQWdrX3BFX1p4UGRoa3JpR2JZQml5X01GTEY0eUpBcExvRVBGUmdaQ28wcGRMQWNCYk0xSEZaUWhFWHJXMVdZcklXVm1id3ZMV2ZucHNUMlMyR1ludE5VQldXak1pZ1ZxSWNkQ3kybkhhd2JZUUR3dDhuNHM3U1VyX2p1bi12QmM3RTBJSnJXREdMQTh2WUsxQmMtbmhnbUgyOTRmNnVrclRBNmxmRTMxNzJwc0w?oc=5
+  seen_at: '2026-12-10T10:25:40Z'
   metrics: {}
   kind: news
 ---

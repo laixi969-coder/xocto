@@ -20,16 +20,16 @@ url: https://i2v-transfer.github.io/
 canonical_url: https://i2v-transfer.github.io
 summary: Improving and Expanding Video Editing Capabilities Without Videos
 first_seen: '2026-12-06T03:16:02Z'
-last_seen: '2026-12-07T03:31:14Z'
+last_seen: '2026-12-10T10:24:57Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://i2v-transfer.github.io/
-  seen_at: '2026-12-07T03:31:14Z'
+  seen_at: '2026-12-10T10:24:57Z'
   metrics:
-    stars: 58
+    stars: 59
     forks: 2
     open_issues: 0
   kind: product

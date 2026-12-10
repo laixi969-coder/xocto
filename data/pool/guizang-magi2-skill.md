@@ -21,17 +21,17 @@ canonical_url: https://github.com/op7418/guizang-magi2-skill
 summary: 歸藏 MAGI-2 Skill：打通 Video to Code（视频转一镜到底交互网页）与 Code to Video（代码动作预演控制 AI 视频）的 Agent Skill，内置
   MAGI-2 提示词优化与 LibTV MCP 修复。AI Agent Skill for Antigravity, Claude Code & Codex.
 first_seen: '2026-11-28T03:55:23Z'
-last_seen: '2026-11-29T03:03:34Z'
+last_seen: '2026-12-10T10:24:57Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/op7418/guizang-magi2-skill
-  seen_at: '2026-11-29T03:03:34Z'
+  seen_at: '2026-12-10T10:24:57Z'
   metrics:
-    stars: 88
-    forks: 3
+    stars: 115
+    forks: 5
     open_issues: 0
   kind: product
 ---

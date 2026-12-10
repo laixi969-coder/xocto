@@ -31,7 +31,7 @@ url: https://mark.q1z.org
 canonical_url: https://mark.q1z.org
 summary: Dropping SynthID from 188/192 to 0/192 without changing visible text
 first_seen: '2026-08-27T17:33:24Z'
-last_seen: '2026-12-06T03:16:53Z'
+last_seen: '2026-12-10T10:25:40Z'
 status: pending_filter
 sources:
 - hackernews
@@ -494,6 +494,16 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMisgFBVV95cUxQQkRaMmJuMlJNM0ViRTBCLTkyZXF0XzVXZ3g3QWd0R2d6eHJuRHl2c3YtZ1d3VEk2OVhDSXY5QWVmRXJfc2p4ZmpOcVRkcHZXSHQyNzhScWdHUGNKMXEtYlAtOG94NUUwMHNuSVcyVzVKVU1DM3l0ZkpROFpvU0piUlFhdnJmNnBka1NCbXVURW01dC1KOHdMcUY5eDJZMW8zM1NhOG5iOHlCWXRaRktNX2NR?oc=5
   seen_at: '2026-12-06T03:16:53Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMiqwFBVV95cUxQS2lpQWdTb0hTNDQ4NEViOWY5MjMzUS11SnlmNHdlcWFaZkFlYnlFRDhBaFRqSkJJVTFITU8yR1d6UWFINDRkSjdQNzBURWNCSkhadV9NZmtORUpWTElod0MxOGlnR2JqYkZleDdPNHdPeTUxaWtFNlRZTVpqWUhWMzJCYXEzX0hUb0s3NGNmZC04eE5IMEhFWmlkd0YxSmxkaWxrbHhfQTZ2bjg?oc=5
+  seen_at: '2026-12-10T10:25:40Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMipgFBVV95cUxPQkZBOFh2OHVjbUxZSWdweEt1ZjBNR01uSlllZnZ3ZVhESkFaUENaNU41ME9iWC1MVjBSWHpScGhTZ2RBQm1Gajd6VzRZTUVZWDAzSXJiUVRqeTV5aG5ublhzMjFycERyYlN1NEpQWV9WT0RzakpDaVRGYTVFOTRGT2FNVG5VV2N2MUdNV0h1ekZETU9OS1BnYlJtV2pETGtGYTdDbU9B?oc=5
+  seen_at: '2026-12-10T10:25:40Z'
   metrics: {}
   kind: news
 ---

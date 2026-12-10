@@ -20,12 +20,13 @@ url: https://game.commoncrawl.org/
 canonical_url: https://game.commoncrawl.org
 summary: Web Crawl Platformer Game
 first_seen: '2026-11-12T02:59:38Z'
-last_seen: '2026-12-09T06:46:54Z'
+last_seen: '2026-12-10T10:25:40Z'
 status: pending_filter
 sources:
 - hackernews
 - marketfeeds
 - officialfeeds
+- newssearch
 sightings:
 - source: hackernews
   url: https://game.commoncrawl.org/
@@ -62,6 +63,21 @@ sightings:
 - source: marketfeeds
   url: https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/
   seen_at: '2026-12-09T06:46:54Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMitgFBVV95cUxNbEdTN1A1Q0JOSXFjelpNYmZHS09XclZfY0JHdlNnQVhMU095OHVmUzlFTUxoYktDZWtyVzVseDZBRVVVYVVDQUhiWVdPSGFvcEpKZVd3ZnBiaVlWMC1xbno0d3hXSC1salp4VGZ3b3UxdHc1b3c2bzhDeWVQRTA3cEhhVXFkUmFKZUl5cmoxSWlKc1ZOYlVtdzZHd2NMV2EtaVoycHdkN3d6dks3ZDBJYU1leEJlQQ?oc=5
+  seen_at: '2026-12-10T10:25:40Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVmZraVBoVjU5SFVXQ3hxRnl0dGhiQXBDSlNSVkF0dDJmbzc1R2x6Nm1jTnRfd0hzQ3lNTGF4MEJwcEFUUExPem1MSEthWVpBWE1Xb3NYUHFVaWdLTTQ3aWdNM05YWXBCX1BNM2tSZ1AwTDNISVF1dXJpNW9rdEQ0TXl5WF9JQ1U1WDQzMlRIQkxPeGF3RnVDYzdTOXAwT3VpZUlIYkRiTlJNWWZXTEdRbVJ5SGg5QWQycjJVd01malpZdml5LWpiMmF1Q2Jfa0U5QkUyZ1BBWHlySVZYaXfSAd4BQVVfeXFMT1Zma2lQaFY1OUhVV0N4cUZ5dHRoYkFwQ0pTUlZBdHQyZm83NUdsejZtY050X3dIc0N5TUxheDBCcHBBVFBMT3ptTEhLYVlaQVhNV29zWFBxVWlnS000N2lnTTNOWFlwQl9QTTNrUmdQMEwzSElRdXVyaTVva3RENE15eVhfSUNVNVg0MzJUSEJMT3hhd0Z1Q2M3UzlwME91aWVJSGJEYk5STVlmV0xHUW1SeUhoOUFkMnIyVXdNZmpaWXZpeS1qYjJhdUNiX2tFOUJFMmdQQVh5cklWWGl3?oc=5
+  seen_at: '2026-12-10T10:25:40Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMilgFBVV95cUxPeE9qZlgxMTRUaG5aa0ViR0M2VnV5ajFTdElYMkpMSWI3d2hRc1JzT19kX3Bfd1ZqaVdrQk5VNDBaWmZpNERQRUs3dGxiYXMxRlFCanU4NjA3d0ZYN0YtcDIxWVdoNzhib3NJN0YyOEtzbXZBVDRmWllORlUzeHpsUVNCeTF1a041TV9ac3FPaWVEQ0EzZ3c?oc=5
+  seen_at: '2026-12-10T10:25:40Z'
   metrics: {}
   kind: news
 ---

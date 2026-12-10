@@ -20,7 +20,7 @@ url: https://search.my-yacy-node.org/
 canonical_url: https://search.my-yacy-node.org
 summary: Peer-to-peer web search over the YaCy network
 first_seen: '2026-10-09T01:02:09Z'
-last_seen: '2026-12-09T06:47:22Z'
+last_seen: '2026-12-10T10:25:40Z'
 status: pending_filter
 sources:
 - hackernews
@@ -408,6 +408,11 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMirgFBVV95cUxQMEVzd01TUkN2ZDdLVFJlMlVwUDhyVjNOMEtnb3FUNXFqMlBxMU9VQWZENW85enB0ajlTVy01V196UmJvRjhOSDRZaDRKaWdkMDBLaVBCbWkzOHlJdUNsTHYzTVllX3pGcFd2VTB1M1BPODNTYllXaHN6WWVrWWNuMWJqQjBYVDFuVTBXemFBaTZmSmo4QjJzTVQ2X0d1ZFZMdUhWU0dpME9WYjQ0UFE?oc=5
   seen_at: '2026-12-09T06:47:22Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMiqgFBVV95cUxObnRhWl9vb2ZWeEt2eGxRNlhfeG5aU2RlRHVETk5kanhKejlqZU1samJqc3RZNGs4MHBOVUFfU1d5dmJzVkRjdnpfdVFwVXhpVnFxTkROMElDT2t5YkFxMXZ1c0dBbzlsM3VkRU1fU2ljSTluOEk2dS1nck0yb01VR3pkLTVXYVN0alpOV0NiNXFYOEFzZy1LeVoydXU3blJBbDZrWkRCY3B5Zw?oc=5
+  seen_at: '2026-12-10T10:25:40Z'
   metrics: {}
   kind: news
 ---

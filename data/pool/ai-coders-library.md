@@ -20,17 +20,17 @@ url: https://caglarsu.github.io/ai-coders-library/
 canonical_url: https://caglarsu.github.io/ai-coders-library
 summary: Curated AI skills, tools and workflows for AI-assisted developers
 first_seen: '2026-11-29T03:03:34Z'
-last_seen: '2026-12-08T07:43:07Z'
+last_seen: '2026-12-10T10:24:57Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://caglarsu.github.io/ai-coders-library/
-  seen_at: '2026-12-08T07:43:07Z'
+  seen_at: '2026-12-10T10:24:57Z'
   metrics:
-    stars: 73
-    forks: 10
+    stars: 78
+    forks: 11
     open_issues: 0
   kind: product
 ---

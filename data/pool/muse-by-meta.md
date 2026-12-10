@@ -27,7 +27,7 @@ url: https://muse.ai/
 canonical_url: https://muse.ai
 summary: Your personal AI agent that gets things done
 first_seen: '2026-09-10T05:13:24Z'
-last_seen: '2026-12-09T06:47:22Z'
+last_seen: '2026-12-10T10:25:40Z'
 status: pending_filter
 sources:
 - producthunt
@@ -713,6 +713,16 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUFdKME1pbkVMVFBNbkRxbllrUEpGSkpjZmhLZzA4X3Q0TUVhUTlkQy1zdjIyenExRnNYa00wUjNfdDZKWFQwN2hUNWM3Qk4tV04yX0RhdW9BZF9kc1hFTW5yelhsZEhWS09VbjVJMkFzX1ZUdVJqWWt1UEtGQkFBMjJyZGZNMjkyUFg4?oc=5
   seen_at: '2026-12-09T06:47:22Z'
+  metrics: {}
+  kind: news
+- source: marketfeeds
+  url: https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/
+  seen_at: '2026-12-10T10:25:29Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMibkFVX3lxTE1kUWQwVXNqbnV5Wmt3YUowUS1BYjc2M2lKWkhWSGtPV2tOYVBCZnhlNFhnM1JiemF2S0ZxMkh6azZKVkN4RXUxSUhXdWtjZEdCakNxaGRPVzhpRUNJc0VMNk50eTV5NVRHWWhOWlBB?oc=5
+  seen_at: '2026-12-10T10:25:40Z'
   metrics: {}
   kind: news
 ---

@@ -1,0 +1,42 @@
+---
+slug: mindgate-founders-mgs-ventures-invests-rs-325-crore-in-indus
+name: Mindgate founders' MGS Ventures invests Rs 3.25 crore in industrial AI startup CLARC AI
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMizAFBVV95cUxPVWtJSHJGVG90X2UteFlZN1dFRlM4VThDRzA1enN0UWhoaHBodXJ0ZElQX0p5ckdGYVBuVjF3X1J5aGIycHhSQzYtTzZtU0pnUWFrbktrZDAxWmNUbm84bktOeEFGcG1jN1ZVc0tHbS15YTExcFdnNHMzM05EcWVrV1pER2dFQWE4Y0k0b29zT1ZhTUdUNTVsNEVnU2cxQ3BrUXhRRDdOUXNoQ3h0WndWenpySXRhdWIwR0Mxb0ROMXBRME1MTEphbUJlRy3SAcwBQVVfeXFMT1VrSUhyRlRvdF9lLXhZWTdXRUZTOFU4Q0cwNXpzdFFoaGhwaHVydGRJUF9KeXJHRmFQblYxd19SeWhiMnB4UkM2LU82bVNKZ1Fha25La2QwMVpjVG5vOG5LTnhBRnBtYzdWVXNLR20teWExMXBXZzRzMzNORHFla1daREdnRUFhOGNJNG9vc09WYU1HVDU1bDRFZ1NnMUNwa1F4UUQ3TlFzaEN4dFp3Vnp6ckl0YXViMEdDMW9ETjFwUTBNTExKYW1CZUct?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMizAFBVV95cUxPVWtJSHJGVG90X2UteFlZN1dFRlM4VThDRzA1enN0UWhoaHBodXJ0ZElQX0p5ckdGYVBuVjF3X1J5aGIycHhSQzYtTzZtU0pnUWFrbktrZDAxWmNUbm84bktOeEFGcG1jN1ZVc0tHbS15YTExcFdnNHMzM05EcWVrV1pER2dFQWE4Y0k0b29zT1ZhTUdUNTVsNEVnU2cxQ3BrUXhRRDdOUXNoQ3h0WndWenpySXRhdWIwR0Mxb0ROMXBRME1MTEphbUJlRy3SAcwBQVVfeXFMT1VrSUhyRlRvdF9lLXhZWTdXRUZTOFU4Q0cwNXpzdFFoaGhwaHVydGRJUF9KeXJHRmFQblYxd19SeWhiMnB4UkM2LU82bVNKZ1Fha25La2QwMVpjVG5vOG5LTnhBRnBtYzdWVXNLR20teWExMXBXZzRzMzNORHFla1daREdnRUFhOGNJNG9vc09WYU1HVDU1bDRFZ1NnMUNwa1F4UUQ3TlFzaEN4dFp3Vnp6ckl0YXViMEdDMW9ETjFwUTBNTExKYW1CZUct?oc=5
+summary: Mindgate founders' MGS Ventures invests Rs 3.25 crore in industrial AI startup CLARC AI Indian
+  Startup News
+first_seen: '2026-12-10T10:25:40Z'
+last_seen: '2026-12-10T10:25:40Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMizAFBVV95cUxPVWtJSHJGVG90X2UteFlZN1dFRlM4VThDRzA1enN0UWhoaHBodXJ0ZElQX0p5ckdGYVBuVjF3X1J5aGIycHhSQzYtTzZtU0pnUWFrbktrZDAxWmNUbm84bktOeEFGcG1jN1ZVc0tHbS15YTExcFdnNHMzM05EcWVrV1pER2dFQWE4Y0k0b29zT1ZhTUdUNTVsNEVnU2cxQ3BrUXhRRDdOUXNoQ3h0WndWenpySXRhdWIwR0Mxb0ROMXBRME1MTEphbUJlRy3SAcwBQVVfeXFMT1VrSUhyRlRvdF9lLXhZWTdXRUZTOFU4Q0cwNXpzdFFoaGhwaHVydGRJUF9KeXJHRmFQblYxd19SeWhiMnB4UkM2LU82bVNKZ1Fha25La2QwMVpjVG5vOG5LTnhBRnBtYzdWVXNLR20teWExMXBXZzRzMzNORHFla1daREdnRUFhOGNJNG9vc09WYU1HVDU1bDRFZ1NnMUNwa1F4UUQ3TlFzaEN4dFp3Vnp6ckl0YXViMEdDMW9ETjFwUTBNTExKYW1CZUct?oc=5
+  seen_at: '2026-12-10T10:25:40Z'
+  metrics: {}
+  kind: news
+---
+
+# Mindgate founders' MGS Ventures invests Rs 3.25 crore in industrial AI startup CLARC AI
+
+Mindgate founders' MGS Ventures invests Rs 3.25 crore in industrial AI startup CLARC AI Indian Startup News
+
+## 笔记
+
+

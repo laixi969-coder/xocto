@@ -22,18 +22,18 @@ summary: BYOM / BYOK for Google Antigravity — add custom OpenAI-compatible & A
   DeepSeek, Ollama, vLLM) to the model picker and Executor slot, side-by-side with native Gemini/Claude/GPT.
   Local gateway, zero OAuth interference. Linux/macOS/Windows.
 first_seen: '2026-12-02T17:28:29Z'
-last_seen: '2026-12-09T06:46:25Z'
+last_seen: '2026-12-10T10:24:57Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/minhdevtry/agy-byom
-  seen_at: '2026-12-09T06:46:25Z'
+  seen_at: '2026-12-10T10:24:57Z'
   metrics:
-    stars: 147
-    forks: 37
-    open_issues: 1
+    stars: 152
+    forks: 38
+    open_issues: 3
   kind: product
 ---
 
