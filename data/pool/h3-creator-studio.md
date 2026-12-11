@@ -21,16 +21,16 @@ canonical_url: https://github.com/animede/h3-creator-studio
 summary: Local AI creator studio for video, images, music, music videos and short videos — MiniMax-H3
   / H3-Image, ACE-Step, AivisSpeech, with VRAM and RAM management for 8–96GB GPUs
 first_seen: '2026-11-27T04:16:07Z'
-last_seen: '2026-12-10T10:24:57Z'
+last_seen: '2026-12-11T11:34:52Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/animede/h3-creator-studio
-  seen_at: '2026-12-10T10:24:57Z'
+  seen_at: '2026-12-11T11:34:52Z'
   metrics:
-    stars: 300
+    stars: 301
     forks: 35
     open_issues: 0
   kind: product

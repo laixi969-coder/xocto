@@ -20,16 +20,16 @@ url: https://vibe-hub.org
 canonical_url: https://vibe-hub.org
 summary: 面向 Vibe Coding 新手的双语可视化术语图鉴——413 个界面、前端、后端、AI 与 Git 核心概念，配可交互示例与练习
 first_seen: '2026-12-10T10:24:57Z'
-last_seen: '2026-12-10T10:24:57Z'
+last_seen: '2026-12-11T11:34:52Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://vibe-hub.org
-  seen_at: '2026-12-10T10:24:57Z'
+  seen_at: '2026-12-11T11:34:52Z'
   metrics:
-    stars: 40
+    stars: 41
     forks: 5
     open_issues: 0
   kind: product

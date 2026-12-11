@@ -11,14 +11,23 @@ inspiration_en: Hiring a red team is expensive; testing yourself has a dead angl
   tests before an assistant ships becoming a must. The entry is turning attacks into a public challenge,
   stockpiling records others cannot buy, then selling enterprise defense. The contest is free.
 priority_review: false
+project_type: ''
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
 url: https://playground.fabraix.com/
 canonical_url: https://playground.fabraix.com
 summary: Open-source playground to red-team AI agents against public prompts
 first_seen: '2026-08-09T17:26:32Z'
-last_seen: '2026-08-11T05:03:07Z'
-status: analyzed
+last_seen: '2026-12-11T11:35:16Z'
+status: pending_filter
 sources:
 - hackernews
+- officialfeeds
 sightings:
 - source: hackernews
   url: https://playground.fabraix.com/
@@ -26,6 +35,12 @@ sightings:
   metrics:
     points: 13
     comments: 4
+  kind: product
+- source: officialfeeds
+  url: https://blog.google/innovation-and-ai/technology/ai/playground-expansion/
+  seen_at: '2026-12-11T11:35:16Z'
+  metrics: {}
+  kind: news
 ---
 
 # playground

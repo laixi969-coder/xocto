@@ -20,7 +20,7 @@ url: https://tools.techtransit.org/nginx-generator
 canonical_url: https://tools.techtransit.org/nginx-generator
 summary: Browser-based Nginx config generator with live preview
 first_seen: '2026-09-09T00:22:27Z'
-last_seen: '2026-12-09T06:47:22Z'
+last_seen: '2026-12-11T11:35:23Z'
 status: pending_filter
 sources:
 - hackernews
@@ -530,6 +530,21 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMinwFBVV95cUxNMG1qRHNtWkpBNEtKc0UwblNYcHlhMEVpbTlBNjdFT2VEYVd6YUcwTlhPTGJIaHZUYVVvdWl1TXJwd1d0S2RkZFBNTzZCdTg1TEt2MkR0bzNYcnEzeVUwa0Nub3NFQzZ0WTl6Z1Bzc0cxN2poeU1ma1lqLTZqdS1jck1tcmNQeUE3VGY1Z3M2aTdUTXFOb1g5V0ZfUkU0NzQ?oc=5
   seen_at: '2026-12-09T06:47:22Z'
+  metrics: {}
+  kind: news
+- source: marketfeeds
+  url: https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/
+  seen_at: '2026-12-11T11:35:17Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMiqgFBVV95cUxObWhYRkUwRVYweHRpbk1uVlNCb3luZ1dnRUYwU0c2OG00RUlJNHdqTGJKM2o2UzJ4bzlzcmdwMU9PMllGN1pISW1UZDgzOW5KWVI0Y2lfNmdwZldiRGdHRy1RaUdqLVEyS1dIcG1vVmszUjYyOURYU2hUdzJqeHhrSkluNHlBU0N3RERoeEVmZHpOZ2ZUaHFWcGQwS2loaTRyOVZETjJ2V1dBdw?oc=5
+  seen_at: '2026-12-11T11:35:23Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMijwFBVV95cUxNeHB3NDhOY3FxOTRCbkt1VHVRUFZxaGlzYnEwdDBKSmdKQ1hSSTZnYk1WTFZwd1RjUlkwM2tvV0E2TlpyNUlyNGJWLUNEYUNsYlZJMUJweHhzZXM1VFhpQXhTTkJYTER4ZGhNQ1BhcjNZZ1IxTm42ZnptaHdtV3pqQTI4aWJZNnZtVXFpM20xOA?oc=5
+  seen_at: '2026-12-11T11:35:23Z'
   metrics: {}
   kind: news
 ---

@@ -1,0 +1,14 @@
+- id: ev-140c519c650e452f
+  project_slug: knack-sample-efficient-on-the-job-learning-for-fixed-option
+  url: https://machinelearning.apple.com/research/knack-sample-efficient-learning
+  title: 'Knack: Sample-Efficient On-the-Job Learning for Fixed-Option and Ranking Tasks'
+  published_at: '2026-12-10T00:00:00Z'
+  collected_at: '2026-12-11T11:35:16Z'
+  source_kind: market_signal
+  tier: first_party
+  fact: Small language models rarely run production decisions because they trail large models without
+    fine-tuning. Yet parameter count mainly limits knowledge and single-pass depth limits multi-step reasoning.
+    For classification, tagging and reranking, a 0.8B model’s pretrained features already suffice and
+    need only supervision. We present Knack (Qwen3.5-0.8B), which learns online while serving inputs with
+    no human labels. System 1 fetches 50 candidates from a frozen layer-7 bank, aligns them via a contextualizer,
+    and ranks all 50 in one pass, while an asynchronous teacher labels a shift-aware subset…

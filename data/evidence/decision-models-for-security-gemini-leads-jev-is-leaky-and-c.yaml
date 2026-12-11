@@ -1,0 +1,18 @@
+- id: ev-ddf0ce378b804b6a
+  project_slug: decision-models-for-security-gemini-leads-jev-is-leaky-and-c
+  url: https://latent.space/p/decision-models-security/
+  title: 'Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double'
+  published_at: '2026-12-10T14:00:00Z'
+  collected_at: '2026-12-11T11:35:17Z'
+  source_kind: market_signal
+  tier: independent
+  fact: 'Agents that can take action need a bouncer: something to verify that each tool call is genuinely
+    requested, not a line slipped in. Usually this is an LLM judge or a prompt-injection classifier that
+    only scans the input. LLM calls are getting pricey, and one way to minmax is to hand over some work
+    to decision models , with latency perks, as they quickly pump out probability-based yes/no decisions.
+    Cloudflare lists agent guardrails as a Clef use case , TypeSafe publishes a Jev tool-call safety gate
+    , and Gemini is wired into a set of codelab guardrails . So far, it’s unclear how they compare in
+    action. So in this study I’ve tested them using a guard on the agent loop where the decision model
+    dictates whether to allow or stop it. I’ve also tested them on the public parts of two leaderboards.
+    I’ll cover which decision model to use when, and how to benchmark for this job. In summary: Gemini
+    performs best overall: coming out first on JevBench and staying strong on even the hard rows — over-b'

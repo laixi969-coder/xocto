@@ -21,17 +21,17 @@ canonical_url: https://kiteretsu77.github.io/CodecOPSD_website
 summary: Drop redundant condition tokens, keep the quality, generate faster on H3-Ref2VA + H3-Image &
   more
 first_seen: '2026-12-06T03:16:02Z'
-last_seen: '2026-12-10T10:24:57Z'
+last_seen: '2026-12-11T11:34:52Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://kiteretsu77.github.io/CodecOPSD_website/
-  seen_at: '2026-12-10T10:24:57Z'
+  seen_at: '2026-12-11T11:34:52Z'
   metrics:
-    stars: 146
-    forks: 9
+    stars: 160
+    forks: 10
     open_issues: 1
   kind: product
 ---

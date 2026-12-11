@@ -27,7 +27,7 @@ url: https://muse.ai/
 canonical_url: https://muse.ai
 summary: Your personal AI agent that gets things done
 first_seen: '2026-09-10T05:13:24Z'
-last_seen: '2026-12-10T10:25:40Z'
+last_seen: '2026-12-11T11:35:23Z'
 status: pending_filter
 sources:
 - producthunt
@@ -723,6 +723,16 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMibkFVX3lxTE1kUWQwVXNqbnV5Wmt3YUowUS1BYjc2M2lKWkhWSGtPV2tOYVBCZnhlNFhnM1JiemF2S0ZxMkh6azZKVkN4RXUxSUhXdWtjZEdCakNxaGRPVzhpRUNJc0VMNk50eTV5NVRHWWhOWlBB?oc=5
   seen_at: '2026-12-10T10:25:40Z'
+  metrics: {}
+  kind: news
+- source: officialfeeds
+  url: https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/
+  seen_at: '2026-12-11T11:35:16Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMiVkFVX3lxTE1uczhBcUZFTi0ycTQ0eHZ3UVcxbjcyeWpvdDhlaVdWc1VuaTExMEllUlNNVG5kS3FKekFjcUtMNHpvRkpxOG9WNjRodWU0bDVFNE82Z29R?oc=5
+  seen_at: '2026-12-11T11:35:23Z'
   metrics: {}
   kind: news
 ---

@@ -20,10 +20,11 @@ url: https://notebook.link/@arjxn-py/nepal-flash-flood-review
 canonical_url: https://notebook.link/@arjxn-py/nepal-flash-flood-review
 summary: 'Story map of the 2026 Nepal flood: damage on the ground, lakes above'
 first_seen: '2026-09-09T17:19:00Z'
-last_seen: '2026-11-25T04:54:17Z'
+last_seen: '2026-12-11T11:35:17Z'
 status: pending_filter
 sources:
 - hackernews
+- marketfeeds
 sightings:
 - source: hackernews
   url: https://notebook.link/@arjxn-py/nepal-flash-flood-review
@@ -39,6 +40,11 @@ sightings:
     points: 10
     comments: 2
   kind: product
+- source: marketfeeds
+  url: https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/
+  seen_at: '2026-12-11T11:35:17Z'
+  metrics: {}
+  kind: news
 ---
 
 # notebook

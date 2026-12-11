@@ -21,16 +21,16 @@ canonical_url: https://chanlyccc.github.io/VibeFilming
 summary: VibeFilming 2.0 · AI music video director for beat-synced edits and lyric captions. Route shots
   through Seedance, Blender, Three.js and WebGL, then compose locally with FFmpeg.
 first_seen: '2026-12-10T10:24:57Z'
-last_seen: '2026-12-10T10:24:57Z'
+last_seen: '2026-12-11T11:34:52Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://chanlyccc.github.io/VibeFilming/
-  seen_at: '2026-12-10T10:24:57Z'
+  seen_at: '2026-12-11T11:34:52Z'
   metrics:
-    stars: 115
+    stars: 121
     forks: 0
     open_issues: 0
   kind: product

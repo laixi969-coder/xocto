@@ -20,7 +20,7 @@ url: https://www.theregister.com/ai-and-ml/2026/09/09/ai-models-dont-kill-people
 canonical_url: https://theregister.com/ai-and-ml/2026/09/09/ai-models-dont-kill-people-people-kill-people/5295368
 summary: AI models don't kill people – people kill people
 first_seen: '2026-09-13T13:33:34Z'
-last_seen: '2026-11-04T02:20:47Z'
+last_seen: '2026-12-11T11:34:49Z'
 status: pending_filter
 sources:
 - hackernews
@@ -86,6 +86,13 @@ sightings:
   metrics:
     points: 27
     comments: 4
+  kind: news
+- source: hackernews
+  url: https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165
+  seen_at: '2026-12-11T11:34:49Z'
+  metrics:
+    points: 93
+    comments: 20
   kind: news
 ---
 

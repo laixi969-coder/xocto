@@ -21,16 +21,16 @@ canonical_url: https://github.com/modulate-ai/velma-mcp
 summary: 'MCP server for Modulate''s Velma voice AI: deepfake and AI music detection, PII redaction, transcription
   and more'
 first_seen: '2026-12-04T11:04:19Z'
-last_seen: '2026-12-10T10:24:57Z'
+last_seen: '2026-12-11T11:34:52Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/modulate-ai/velma-mcp
-  seen_at: '2026-12-10T10:24:57Z'
+  seen_at: '2026-12-11T11:34:52Z'
   metrics:
-    stars: 64
+    stars: 68
     forks: 1
     open_issues: 11
   kind: product

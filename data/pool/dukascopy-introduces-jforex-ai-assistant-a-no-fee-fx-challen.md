@@ -22,7 +22,7 @@ canonical_url: https://news.google.com/rss/articles/CBMi-wFBVV95cUxNQlNRcUhQUXdO
 summary: Dukascopy Introduces JForex AI Assistant, a No-Fee FX Challenge and Unveils Stock Trading Platform
   Updates TradingView
 first_seen: '2026-12-10T10:25:40Z'
-last_seen: '2026-12-10T10:25:40Z'
+last_seen: '2026-12-11T11:35:23Z'
 status: pending_filter
 sources:
 - newssearch
@@ -30,6 +30,11 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMi-wFBVV95cUxNQlNRcUhQUXdOOG1PaHU0d0ZkTFI3QU5KOTE5WTQ3bVFhWHo3c1FmUXd2SHZIN2ZzNWJwV3Y4ZTB6cG9UdjA5ZzVNOXdGOEc2bmo2MFZUdktPWDhmSnpMWHZQR1M2Y1B0Z3U0MW5hMEtlanBWcGRXM2lTcy1BakFBRkhmNS1ZcFV5TGZaZW4teGI0YzNmQmFFSFpidHFxbVcyWGgwbWZ4dFhSRUxnVGo2NXJ4c1htMzFmZVFfRURZNTNHbGU4SEZ0TTNtaTV1MDAwUkZtanF3ejFja1VCUnA4SUZvaEJPXzRTVHRaSEdJWVJYaS14WVMxWUZ2MA?oc=5
   seen_at: '2026-12-10T10:25:40Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQ3R5dmhQXzRVTHdUcGpYeTE5RUZsc3pPdXg5LWdfQ3RQMzF2eFJSMVN5RVVCMUVaa0QxTlY1RElaZ25DYUpsX2QxS2twSUp1bzhZR21lUGY1TnJOc3VtQmRhVDZCamxjMGFOU0NhM19oZmlzeEpZMk5PMmJvb2liNTEyUkw2cGo5aVZ1aE53c0YzQWVhaXl2MERlRV9QOE5iTEF1S3o1US1xVlFJMHViaVozTWwzTkdqWjRqZHd6WUVlN1ZnS0lTN1NuSGNwQUpTQVVHaTBLSDV0Zw?oc=5
+  seen_at: '2026-12-11T11:35:23Z'
   metrics: {}
   kind: news
 ---

@@ -20,7 +20,7 @@ url: https://mega.dev/autonomous-product-development
 canonical_url: https://mega.dev/autonomous-product-development
 summary: I rebuilt a 4-year-old app in 5 days using many agents – here's harness
 first_seen: '2026-09-14T16:55:32Z'
-last_seen: '2026-12-09T06:46:54Z'
+last_seen: '2026-12-11T11:35:23Z'
 status: pending_filter
 sources:
 - hackernews
@@ -57,6 +57,11 @@ sightings:
 - source: marketfeeds
   url: https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/
   seen_at: '2026-12-09T06:46:54Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRm83VDEyZ1Axc2d2Z3hhNm1NMzlGN3FqeVQtVExmaVNaQ3FLTVdFWERGZGpKeW9mV0VPWmwybVc4Um5vdmkyTzVTQjVwTXZNU2JabVBzOWlpbk1MNEdsRWVIeUN5X0dzbkFTdnZKZno4cklhandRX1pmT0F6WDJFalI3QjBVZlRjSWt1Y0NPSUFJOHVFTUpUaVRadnFUU1llRFJJNlZ0U2lYZw?oc=5
+  seen_at: '2026-12-11T11:35:23Z'
   metrics: {}
   kind: news
 ---

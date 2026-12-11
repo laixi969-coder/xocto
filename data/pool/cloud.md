@@ -23,7 +23,7 @@ summary: "这个网站注册就送 15 美元额度，用来注册 Muse 只用几
   \ 也可以直接地址栏输入这个路径:  https://cloud.browser-use.com/browser\r\n- 点击右上角 “Launch & Open” ,   这时候会弹出一个浏览器窗口,\
   \ 地址栏输入 http://muse.ai ,  \r\n- 按正常流程注册即可\r\n- 结束后记得右上角关闭这个实例，确保安全"
 first_seen: '2026-09-25T04:43:34Z'
-last_seen: '2026-12-10T10:25:40Z'
+last_seen: '2026-12-11T11:35:23Z'
 status: pending_filter
 sources:
 - v2ex
@@ -395,6 +395,26 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMikgFBVV95cUxOLVNqMlRZYnQ4bU8xYkVPTDQwM3VwTE50SnhtbkFCTEVjNjNBQnRuVFNIQ1hxZEZ3c2F0azd2dWJHUzlFMURDMWhJWGlZdGpvazA5cUhGY1d3MTJvRlNSR0ZuNjRWZGZkaHpISGVvZFotMzNFbXJtN2xLYW9sU3RpYy1oMmRFQkF0Q2VKUXNmSXJ6UQ?oc=5
   seen_at: '2026-12-10T10:25:40Z'
+  metrics: {}
+  kind: news
+- source: officialfeeds
+  url: https://huggingface.co/blog/allenai/google-cloud-neurips
+  seen_at: '2026-12-11T11:35:16Z'
+  metrics: {}
+  kind: news
+- source: marketfeeds
+  url: https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing
+  seen_at: '2026-12-11T11:35:17Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRE04LWpGNXlKOFN1UE15ZmNFUDlOV0xlQm9uaDJHbTdJbmlaMFFaaWVTRXhFZmtLSS1mNERacWVGX1MxMkhlYXlxbjJaRFVteENad3o5VDl3anZTWlBxVEJEMVZwaWh5M0RTU2RCNW9nZW1jeXZfSzNXS2hfLVd3NlJCeEFIaVhk?oc=5
+  seen_at: '2026-12-11T11:35:23Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMikgFBVV95cUxPSHdEZDltYnlHOFlSUXBBeTBYU3VrR2ZtYTEtWEp0WmRhZUQ2NDZhV2hDcnB0YU05b2loOVBMTFhkenJBNjBwQ0VDWV9mb0I5Vjh6UWFmQjBRT1phQVpfN0RNeE01UkI3VF92a3RyRXE1c1ZYa1hxUzhnMEgwUmdHS1BEdk9tcGphZ29KVTJPQzFxUQ?oc=5
+  seen_at: '2026-12-11T11:35:23Z'
   metrics: {}
   kind: news
 ---

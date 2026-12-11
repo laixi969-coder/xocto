@@ -21,18 +21,18 @@ canonical_url: https://kuriko.dev
 summary: Say yes to non-technical employees building useful internal tools with AI. Set it up once, and
   manage policies as code. They build from whatever builder they want.
 first_seen: '2026-12-01T10:55:12Z'
-last_seen: '2026-12-10T10:24:57Z'
+last_seen: '2026-12-11T11:34:52Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://kuriko.dev
-  seen_at: '2026-12-10T10:24:57Z'
+  seen_at: '2026-12-11T11:34:52Z'
   metrics:
-    stars: 89
+    stars: 90
     forks: 10
-    open_issues: 121
+    open_issues: 127
   kind: product
 ---
 

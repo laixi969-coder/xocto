@@ -1,0 +1,43 @@
+---
+slug: insurers-must-look-beyond-premium-hikes-understand-hospital
+name: 'Insurers must look beyond premium hikes, understand hospital costs for sustainable growth: IndusInd
+  General ..'
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMihAJBVV95cUxPNHF5amJRQ3VucVU1VGp0TEZ3aDA5Qi1fWk4wQWJmOVFEdHVXUzR1bElmNnhRTVNkZUlJOWlKcVZXNlUyTThYU1Z0VXFIeHA3dUFPLTBPNzRwVWZjc0RSTGFsS01GSHZQNEJ5eXJ2SGhmelZERGs4UjNVZExUQWFsd3ppc1BUdjJFNElfaXpYR1JfYzBUTWw0XzI5aHpXcjRUNDlVTy1iZE9xY2w3NlBjTDBERWhaS1N0c1FHdFRJb0xaaEhVN0VlYTYtR2NlMkNEaFBKR3dHYlQ5LS1HSnU3R1dvem1DS2tJRXNIc2l5N0RhblVrUGQtMC1BcHVOUG8teTJINtIBhAJBVV95cUxPNHF5amJRQ3VucVU1VGp0TEZ3aDA5Qi1fWk4wQWJmOVFEdHVXUzR1bElmNnhRTVNkZUlJOWlKcVZXNlUyTThYU1Z0VXFIeHA3dUFPLTBPNzRwVWZjc0RSTGFsS01GSHZQNEJ5eXJ2SGhmelZERGs4UjNVZExUQWFsd3ppc1BUdjJFNElfaXpYR1JfYzBUTWw0XzI5aHpXcjRUNDlVTy1iZE9xY2w3NlBjTDBERWhaS1N0c1FHdFRJb0xaaEhVN0VlYTYtR2NlMkNEaFBKR3dHYlQ5LS1HSnU3R1dvem1DS2tJRXNIc2l5N0RhblVrUGQtMC1BcHVOUG8teTJINg?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMihAJBVV95cUxPNHF5amJRQ3VucVU1VGp0TEZ3aDA5Qi1fWk4wQWJmOVFEdHVXUzR1bElmNnhRTVNkZUlJOWlKcVZXNlUyTThYU1Z0VXFIeHA3dUFPLTBPNzRwVWZjc0RSTGFsS01GSHZQNEJ5eXJ2SGhmelZERGs4UjNVZExUQWFsd3ppc1BUdjJFNElfaXpYR1JfYzBUTWw0XzI5aHpXcjRUNDlVTy1iZE9xY2w3NlBjTDBERWhaS1N0c1FHdFRJb0xaaEhVN0VlYTYtR2NlMkNEaFBKR3dHYlQ5LS1HSnU3R1dvem1DS2tJRXNIc2l5N0RhblVrUGQtMC1BcHVOUG8teTJINtIBhAJBVV95cUxPNHF5amJRQ3VucVU1VGp0TEZ3aDA5Qi1fWk4wQWJmOVFEdHVXUzR1bElmNnhRTVNkZUlJOWlKcVZXNlUyTThYU1Z0VXFIeHA3dUFPLTBPNzRwVWZjc0RSTGFsS01GSHZQNEJ5eXJ2SGhmelZERGs4UjNVZExUQWFsd3ppc1BUdjJFNElfaXpYR1JfYzBUTWw0XzI5aHpXcjRUNDlVTy1iZE9xY2w3NlBjTDBERWhaS1N0c1FHdFRJb0xaaEhVN0VlYTYtR2NlMkNEaFBKR3dHYlQ5LS1HSnU3R1dvem1DS2tJRXNIc2l5N0RhblVrUGQtMC1BcHVOUG8teTJINg?oc=5
+summary: 'Insurers must look beyond premium hikes, understand hospital costs for sustainable growth: IndusInd
+  General .. bfsi.economictimes.indiatimes.com'
+first_seen: '2026-12-11T11:35:23Z'
+last_seen: '2026-12-11T11:35:23Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMihAJBVV95cUxPNHF5amJRQ3VucVU1VGp0TEZ3aDA5Qi1fWk4wQWJmOVFEdHVXUzR1bElmNnhRTVNkZUlJOWlKcVZXNlUyTThYU1Z0VXFIeHA3dUFPLTBPNzRwVWZjc0RSTGFsS01GSHZQNEJ5eXJ2SGhmelZERGs4UjNVZExUQWFsd3ppc1BUdjJFNElfaXpYR1JfYzBUTWw0XzI5aHpXcjRUNDlVTy1iZE9xY2w3NlBjTDBERWhaS1N0c1FHdFRJb0xaaEhVN0VlYTYtR2NlMkNEaFBKR3dHYlQ5LS1HSnU3R1dvem1DS2tJRXNIc2l5N0RhblVrUGQtMC1BcHVOUG8teTJINtIBhAJBVV95cUxPNHF5amJRQ3VucVU1VGp0TEZ3aDA5Qi1fWk4wQWJmOVFEdHVXUzR1bElmNnhRTVNkZUlJOWlKcVZXNlUyTThYU1Z0VXFIeHA3dUFPLTBPNzRwVWZjc0RSTGFsS01GSHZQNEJ5eXJ2SGhmelZERGs4UjNVZExUQWFsd3ppc1BUdjJFNElfaXpYR1JfYzBUTWw0XzI5aHpXcjRUNDlVTy1iZE9xY2w3NlBjTDBERWhaS1N0c1FHdFRJb0xaaEhVN0VlYTYtR2NlMkNEaFBKR3dHYlQ5LS1HSnU3R1dvem1DS2tJRXNIc2l5N0RhblVrUGQtMC1BcHVOUG8teTJINg?oc=5
+  seen_at: '2026-12-11T11:35:23Z'
+  metrics: {}
+  kind: news
+---
+
+# Insurers must look beyond premium hikes, understand hospital costs for sustainable growth: IndusInd General ..
+
+Insurers must look beyond premium hikes, understand hospital costs for sustainable growth: IndusInd General .. bfsi.economictimes.indiatimes.com
+
+## 笔记
+
+

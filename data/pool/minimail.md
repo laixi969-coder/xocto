@@ -20,10 +20,11 @@ url: https://github.com/riseandignite/minimail
 canonical_url: https://github.com/riseandignite/minimail
 summary: A Gmail client for multiple accounts and AI agents
 first_seen: '2026-12-09T06:46:21Z'
-last_seen: '2026-12-09T06:46:21Z'
+last_seen: '2026-12-11T11:34:52Z'
 status: pending_filter
 sources:
 - hackernews
+- github
 sightings:
 - source: hackernews
   url: https://github.com/riseandignite/minimail
@@ -31,6 +32,14 @@ sightings:
   metrics:
     points: 38
     comments: 21
+  kind: product
+- source: github
+  url: https://github.com/riseandignite/minimail
+  seen_at: '2026-12-11T11:34:52Z'
+  metrics:
+    stars: 91
+    forks: 8
+    open_issues: 0
   kind: product
 ---
 

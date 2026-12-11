@@ -21,16 +21,16 @@ canonical_url: https://github.com/autorun886/Session-Archaeologist
 summary: Investigate, search, and reconstruct AI coding agent histories. Evidence-driven session archaeology
   with CLI and MCP.
 first_seen: '2026-12-02T17:28:29Z'
-last_seen: '2026-12-08T07:43:07Z'
+last_seen: '2026-12-11T11:34:52Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/autorun886/Session-Archaeologist
-  seen_at: '2026-12-08T07:43:07Z'
+  seen_at: '2026-12-11T11:34:52Z'
   metrics:
-    stars: 41
+    stars: 42
     forks: 0
     open_issues: 0
   kind: product

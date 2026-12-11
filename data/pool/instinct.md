@@ -29,7 +29,7 @@ url: https://instinct.com/
 canonical_url: https://instinct.com
 summary: A personal AI assistant accessed through text and phone calls.
 first_seen: '2026-08-29T03:43:29Z'
-last_seen: '2026-12-08T07:44:00Z'
+last_seen: '2026-12-11T11:35:17Z'
 status: pending_filter
 sources:
 - newssearch
@@ -98,9 +98,9 @@ sightings:
   kind: news
 - source: trackedproducts
   url: https://instinct.com/
-  seen_at: '2026-12-02T17:28:00Z'
+  seen_at: '2026-12-11T11:34:28Z'
   metrics:
-    content_hash: 3cdc21f1fd407bdb
+    content_hash: 78ce3df06ae0b660
   kind: product
 - source: marketfeeds
   url: https://techcrunch.com/2026/08/26/viral-ai-startup-instinct-has-raised-350-million-at-a-2-5-billion-valuation/
@@ -150,6 +150,16 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaktZdU04a2otaWJxUFN5VGxLQWE1cWZHVmJnY2JMYm9wd0NuMEtuU3k5aTN2WXBrUzN0R1QwTi1RTnUzSG9QdUd1WXlFRkFWaGViY2xQRHZ6TjJtZ0lVSlN2UHNWY3pnUUh2a0NPTDM0OHFjYnQ0a1RZZExEOWVmUm5jN0hreFNDZE56YzNvTFA0bmtIZkVZbEgzQVE3b1pKNzZIU25qQ081cmtXdkRJQnB5QkV2Zl8yY0ZRMm96ZmthQQ?oc=5
   seen_at: '2026-12-08T07:44:00Z'
+  metrics: {}
+  kind: news
+- source: marketfeeds
+  url: https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/
+  seen_at: '2026-12-11T11:35:17Z'
+  metrics: {}
+  kind: news
+- source: marketfeeds
+  url: https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/
+  seen_at: '2026-12-11T11:35:17Z'
   metrics: {}
   kind: news
 ---

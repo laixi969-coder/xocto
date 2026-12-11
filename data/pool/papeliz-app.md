@@ -21,17 +21,17 @@ canonical_url: https://papeliz.com
 summary: Papeliz is a Free, Open-Source Markdown Editor for your Personal Knowledge Base, with a built-in
   AI Assistant and Workflow Templates for Coding and AI Agents.
 first_seen: '2026-12-07T03:31:14Z'
-last_seen: '2026-12-10T10:24:57Z'
+last_seen: '2026-12-11T11:34:52Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://papeliz.com
-  seen_at: '2026-12-10T10:24:57Z'
+  seen_at: '2026-12-11T11:34:52Z'
   metrics:
     stars: 190
-    forks: 93
+    forks: 92
     open_issues: 0
   kind: product
 ---

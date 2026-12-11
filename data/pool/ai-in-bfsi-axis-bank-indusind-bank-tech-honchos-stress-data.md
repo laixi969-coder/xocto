@@ -1,0 +1,42 @@
+---
+slug: ai-in-bfsi-axis-bank-indusind-bank-tech-honchos-stress-data
+name: 'AI in BFSI: Axis Bank, IndusInd Bank tech honchos stress data governance, human accountability'
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMW52Z3RGQjk0MUVKbVU3R2loMmljQ01ldkwweU1uN1h1ZEZrUGZObV94VUlwal8tM2NXUVY5ZW9lQm50VHJhUGVzSkNfbGJxOWh0c3cyb1Nia1RjNEkwQ0ttZ1RMOGthZzU2WHZnekI0SWU3TzlvRHZvTmJvNUxrZ0hlRlgzOWhmamFhcS1qOHl6UnU4OUI5aUhsZXRPempCbVNTZzJBekE4elh5dUpUR0VHWm1CM1pTSWhKbG41MkRabjc1VzhIUFhibS0yUGJRdE9Xc2hWaWZlczFGc3p3TTd1LWpTNW_SAewBQVVfeXFMT3dENUxISlZVbWFsUGs5YU1iOEpqdnhidi16RHBxV0xSMUk5NVFKY29UNnpLcmRlRm9hRmJXOWxUcnAyLTFQWWhvT1FIMTZ0QUVFSTMtZlV4QXVwX2tqcExHZE1QOU9hUC0yRGx3bUt2WjNkZGg5N2ViY2FaZXNEb0JkTlc1dW5kTndqWjA4N3UzcVJXcXNiVTRJOVVjbFlxREJxZnBIV1BtWlVmNkw0dTNGZDdRaTQ1VGhYdkNqNlFMUEZWYmN1Y0hVYWE1SGVGc1E2dFZMdFZCV0JnTnBpZDBMOXV0cXZ5ZjU4cDk?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMW52Z3RGQjk0MUVKbVU3R2loMmljQ01ldkwweU1uN1h1ZEZrUGZObV94VUlwal8tM2NXUVY5ZW9lQm50VHJhUGVzSkNfbGJxOWh0c3cyb1Nia1RjNEkwQ0ttZ1RMOGthZzU2WHZnekI0SWU3TzlvRHZvTmJvNUxrZ0hlRlgzOWhmamFhcS1qOHl6UnU4OUI5aUhsZXRPempCbVNTZzJBekE4elh5dUpUR0VHWm1CM1pTSWhKbG41MkRabjc1VzhIUFhibS0yUGJRdE9Xc2hWaWZlczFGc3p3TTd1LWpTNW_SAewBQVVfeXFMT3dENUxISlZVbWFsUGs5YU1iOEpqdnhidi16RHBxV0xSMUk5NVFKY29UNnpLcmRlRm9hRmJXOWxUcnAyLTFQWWhvT1FIMTZ0QUVFSTMtZlV4QXVwX2tqcExHZE1QOU9hUC0yRGx3bUt2WjNkZGg5N2ViY2FaZXNEb0JkTlc1dW5kTndqWjA4N3UzcVJXcXNiVTRJOVVjbFlxREJxZnBIV1BtWlVmNkw0dTNGZDdRaTQ1VGhYdkNqNlFMUEZWYmN1Y0hVYWE1SGVGc1E2dFZMdFZCV0JnTnBpZDBMOXV0cXZ5ZjU4cDk?oc=5
+summary: 'AI in BFSI: Axis Bank, IndusInd Bank tech honchos stress data governance, human accountability
+  bfsi.economictimes.indiatimes.com'
+first_seen: '2026-12-11T11:35:23Z'
+last_seen: '2026-12-11T11:35:23Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMW52Z3RGQjk0MUVKbVU3R2loMmljQ01ldkwweU1uN1h1ZEZrUGZObV94VUlwal8tM2NXUVY5ZW9lQm50VHJhUGVzSkNfbGJxOWh0c3cyb1Nia1RjNEkwQ0ttZ1RMOGthZzU2WHZnekI0SWU3TzlvRHZvTmJvNUxrZ0hlRlgzOWhmamFhcS1qOHl6UnU4OUI5aUhsZXRPempCbVNTZzJBekE4elh5dUpUR0VHWm1CM1pTSWhKbG41MkRabjc1VzhIUFhibS0yUGJRdE9Xc2hWaWZlczFGc3p3TTd1LWpTNW_SAewBQVVfeXFMT3dENUxISlZVbWFsUGs5YU1iOEpqdnhidi16RHBxV0xSMUk5NVFKY29UNnpLcmRlRm9hRmJXOWxUcnAyLTFQWWhvT1FIMTZ0QUVFSTMtZlV4QXVwX2tqcExHZE1QOU9hUC0yRGx3bUt2WjNkZGg5N2ViY2FaZXNEb0JkTlc1dW5kTndqWjA4N3UzcVJXcXNiVTRJOVVjbFlxREJxZnBIV1BtWlVmNkw0dTNGZDdRaTQ1VGhYdkNqNlFMUEZWYmN1Y0hVYWE1SGVGc1E2dFZMdFZCV0JnTnBpZDBMOXV0cXZ5ZjU4cDk?oc=5
+  seen_at: '2026-12-11T11:35:23Z'
+  metrics: {}
+  kind: news
+---
+
+# AI in BFSI: Axis Bank, IndusInd Bank tech honchos stress data governance, human accountability
+
+AI in BFSI: Axis Bank, IndusInd Bank tech honchos stress data governance, human accountability bfsi.economictimes.indiatimes.com
+
+## 笔记
+
+

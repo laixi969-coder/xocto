@@ -20,17 +20,17 @@ url: https://github.com/Dayaalamfarab1/open-higgsfield-ai-generator
 canonical_url: https://github.com/Dayaalamfarab1/open-higgsfield-ai-generator
 summary: 'Open Higgsfield AI Generator: Unified AI Image and Video Creation'
 first_seen: '2026-12-06T03:16:02Z'
-last_seen: '2026-12-06T03:16:02Z'
+last_seen: '2026-12-11T11:34:52Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/Dayaalamfarab1/open-higgsfield-ai-generator
-  seen_at: '2026-12-06T03:16:02Z'
+  seen_at: '2026-12-11T11:34:52Z'
   metrics:
     stars: 119
-    forks: 0
+    forks: 1
     open_issues: 0
   kind: product
 ---

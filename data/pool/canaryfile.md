@@ -20,17 +20,17 @@ url: https://canaryfile.com
 canonical_url: https://canaryfile.com
 summary: Canaryfile. Post-quantum E2EE file sending
 first_seen: '2026-12-10T10:24:53Z'
-last_seen: '2026-12-10T10:24:53Z'
+last_seen: '2026-12-11T11:34:49Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://canaryfile.com
-  seen_at: '2026-12-10T10:24:53Z'
+  seen_at: '2026-12-11T11:34:49Z'
   metrics:
-    points: 30
-    comments: 10
+    points: 34
+    comments: 13
   kind: product
 ---
 

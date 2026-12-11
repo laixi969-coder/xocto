@@ -1,0 +1,41 @@
+---
+slug: 金融agentic-ai走向规模化落地期为何热需求慢落地idc十大洞察拆解治理与工程化缺口
+name: 金融Agentic AI走向规模化落地期：为何“热需求、慢落地”？IDC十大洞察拆解治理与工程化缺口
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMi0gJBVV95cUxNb3Rzc2hySTFVMGxsMm9sc25FMS1kM3JMb051TVh4RTNHNFl6SUxVbXBNZUFCQ3dNMFJGMGZDZ09hWDBRVndDaE40blkzYUNUNm93bmI5ZEpvQ0s4TnR4NVlfWXFneG1ObW9mS0NhLTRqV05IQmN0dEdHNDI1bGFxV01tOW8zemVPMnMxbm9TZ1ItbWx6MG5UQnJRS0dHVjlsYnlmc1RBazZfQmt6ZDZZQTA1enJBdWd0a1gtNjFoeFM4YVIxYWxMbC1wVmJjNEhnSmY2VnV3b1p4dGlYX1dOWENjVXB5aUUyMXNkY1pfWTd1WndiaEk2ZGk4TkViX1RMb210a205SWUzYzZhdXZ4WG51V0toT2lXdXFJd1F3YU9RUGVqVHVza0RLUmg5MUFSb1NYNnE5QVVfZ3dqY3VESzdyWGNCLUN3bTFWRjFKLVhNdw?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMi0gJBVV95cUxNb3Rzc2hySTFVMGxsMm9sc25FMS1kM3JMb051TVh4RTNHNFl6SUxVbXBNZUFCQ3dNMFJGMGZDZ09hWDBRVndDaE40blkzYUNUNm93bmI5ZEpvQ0s4TnR4NVlfWXFneG1ObW9mS0NhLTRqV05IQmN0dEdHNDI1bGFxV01tOW8zemVPMnMxbm9TZ1ItbWx6MG5UQnJRS0dHVjlsYnlmc1RBazZfQmt6ZDZZQTA1enJBdWd0a1gtNjFoeFM4YVIxYWxMbC1wVmJjNEhnSmY2VnV3b1p4dGlYX1dOWENjVXB5aUUyMXNkY1pfWTd1WndiaEk2ZGk4TkViX1RMb210a205SWUzYzZhdXZ4WG51V0toT2lXdXFJd1F3YU9RUGVqVHVza0RLUmg5MUFSb1NYNnE5QVVfZ3dqY3VESzdyWGNCLUN3bTFWRjFKLVhNdw?oc=5
+summary: 金融Agentic AI走向规模化落地期：为何“热需求、慢落地”？IDC十大洞察拆解治理与工程化缺口 IDC | Trusted Tech Intelligence
+first_seen: '2026-12-11T11:35:23Z'
+last_seen: '2026-12-11T11:35:23Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMi0gJBVV95cUxNb3Rzc2hySTFVMGxsMm9sc25FMS1kM3JMb051TVh4RTNHNFl6SUxVbXBNZUFCQ3dNMFJGMGZDZ09hWDBRVndDaE40blkzYUNUNm93bmI5ZEpvQ0s4TnR4NVlfWXFneG1ObW9mS0NhLTRqV05IQmN0dEdHNDI1bGFxV01tOW8zemVPMnMxbm9TZ1ItbWx6MG5UQnJRS0dHVjlsYnlmc1RBazZfQmt6ZDZZQTA1enJBdWd0a1gtNjFoeFM4YVIxYWxMbC1wVmJjNEhnSmY2VnV3b1p4dGlYX1dOWENjVXB5aUUyMXNkY1pfWTd1WndiaEk2ZGk4TkViX1RMb210a205SWUzYzZhdXZ4WG51V0toT2lXdXFJd1F3YU9RUGVqVHVza0RLUmg5MUFSb1NYNnE5QVVfZ3dqY3VESzdyWGNCLUN3bTFWRjFKLVhNdw?oc=5
+  seen_at: '2026-12-11T11:35:23Z'
+  metrics: {}
+  kind: news
+---
+
+# 金融Agentic AI走向规模化落地期：为何“热需求、慢落地”？IDC十大洞察拆解治理与工程化缺口
+
+金融Agentic AI走向规模化落地期：为何“热需求、慢落地”？IDC十大洞察拆解治理与工程化缺口 IDC | Trusted Tech Intelligence
+
+## 笔记
+
+

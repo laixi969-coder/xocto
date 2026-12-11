@@ -20,17 +20,17 @@ url: https://awill.co/uwb-pt1
 canonical_url: https://awill.co/uwb-pt1
 summary: how it works
 first_seen: '2026-12-10T10:24:53Z'
-last_seen: '2026-12-10T10:24:53Z'
+last_seen: '2026-12-11T11:34:49Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://awill.co/uwb-pt1
-  seen_at: '2026-12-10T10:24:53Z'
+  seen_at: '2026-12-11T11:34:49Z'
   metrics:
-    points: 34
-    comments: 15
+    points: 66
+    comments: 19
   kind: product
 ---
 

@@ -22,18 +22,18 @@ summary: 'Don''t rewrite it in Rust. Rewrite the 5% that''s slow: profile your a
   with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++,
   C#, R.'
 first_seen: '2026-12-07T03:31:14Z'
-last_seen: '2026-12-10T10:24:57Z'
+last_seen: '2026-12-11T11:34:52Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://fastanything.com
-  seen_at: '2026-12-10T10:24:57Z'
+  seen_at: '2026-12-11T11:34:52Z'
   metrics:
-    stars: 7188
-    forks: 564
-    open_issues: 2
+    stars: 7248
+    forks: 570
+    open_issues: 4
   kind: product
 ---
 

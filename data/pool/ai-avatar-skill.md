@@ -21,17 +21,17 @@ canonical_url: https://github.com/feicaiclub/ai-avatar-skill
 summary: AI Avatar 数字人口播制作 Skill · Turn reference photos and a script into a dubbed talking-head video
   with Gemini Omni 1.2 Flash and Seed Audio 1.5.
 first_seen: '2026-12-10T10:24:57Z'
-last_seen: '2026-12-10T10:24:57Z'
+last_seen: '2026-12-11T11:34:52Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/feicaiclub/ai-avatar-skill
-  seen_at: '2026-12-10T10:24:57Z'
+  seen_at: '2026-12-11T11:34:52Z'
   metrics:
-    stars: 82
-    forks: 22
+    stars: 84
+    forks: 23
     open_issues: 0
   kind: product
 ---

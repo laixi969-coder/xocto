@@ -21,18 +21,18 @@ canonical_url: https://github.com/itsflownium/mercury-hermes-rust-rewrite
 summary: 'Mercury: a fast, native Rust rewrite of the Hermes Agent desktop app. A cross-platform AI agent
   for Windows, macOS and Linux with persistent memory and reviewable skill changes, no Electron.'
 first_seen: '2026-12-10T10:24:57Z'
-last_seen: '2026-12-10T10:24:57Z'
+last_seen: '2026-12-11T11:34:52Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/itsflownium/mercury-hermes-rust-rewrite
-  seen_at: '2026-12-10T10:24:57Z'
+  seen_at: '2026-12-11T11:34:52Z'
   metrics:
-    stars: 41
-    forks: 11
-    open_issues: 68
+    stars: 143
+    forks: 18
+    open_issues: 85
   kind: product
 ---
 
