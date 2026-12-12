@@ -21,16 +21,16 @@ canonical_url: https://github.com/sleepy-zone/sleepy-character-lab
 summary: 'Local-first character design studio for DeepSeek Harness: character cards, hair/outfit/shoe/pose
   asset libraries, and character renders.'
 first_seen: '2026-12-07T03:31:14Z'
-last_seen: '2026-12-11T11:34:52Z'
+last_seen: '2026-12-12T11:52:09Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/sleepy-zone/sleepy-character-lab
-  seen_at: '2026-12-11T11:34:52Z'
+  seen_at: '2026-12-12T11:52:09Z'
   metrics:
-    stars: 113
+    stars: 114
     forks: 22
     open_issues: 0
   kind: product

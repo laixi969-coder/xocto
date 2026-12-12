@@ -21,16 +21,16 @@ canonical_url: https://theoperatorlogs.com
 summary: 'Live and past stream clipper: finds the moments, judges them with Claude, posts Shorts and Reels
   from your own accounts.'
 first_seen: '2026-12-01T10:55:12Z'
-last_seen: '2026-12-11T11:34:52Z'
+last_seen: '2026-12-12T11:52:09Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://theoperatorlogs.com
-  seen_at: '2026-12-11T11:34:52Z'
+  seen_at: '2026-12-12T11:52:09Z'
   metrics:
-    stars: 120
+    stars: 122
     forks: 28
     open_issues: 1
   kind: product

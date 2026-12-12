@@ -20,18 +20,18 @@ url: https://github.com/erkamyaman/sleepytoken
 canonical_url: https://github.com/erkamyaman/sleepytoken
 summary: Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.
 first_seen: '2026-12-09T06:46:25Z'
-last_seen: '2026-12-11T11:34:52Z'
+last_seen: '2026-12-12T11:52:09Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/erkamyaman/sleepytoken
-  seen_at: '2026-12-11T11:34:52Z'
+  seen_at: '2026-12-12T11:52:09Z'
   metrics:
-    stars: 778
-    forks: 72
-    open_issues: 20
+    stars: 1005
+    forks: 85
+    open_issues: 44
   kind: product
 ---
 

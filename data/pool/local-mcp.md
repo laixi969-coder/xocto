@@ -21,17 +21,17 @@ canonical_url: https://github.com/ssesweb/local-mcp
 summary: LocalMCP (本地智控) - Guarded stateless MCP server & cross-platform desktop client with smart tunneling
   and cross-agent orchestration
 first_seen: '2026-12-10T10:24:57Z'
-last_seen: '2026-12-11T11:34:52Z'
+last_seen: '2026-12-12T11:52:09Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/ssesweb/local-mcp
-  seen_at: '2026-12-11T11:34:52Z'
+  seen_at: '2026-12-12T11:52:09Z'
   metrics:
-    stars: 146
-    forks: 16
+    stars: 192
+    forks: 25
     open_issues: 1
   kind: product
 ---

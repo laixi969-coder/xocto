@@ -21,16 +21,16 @@ canonical_url: https://github.com/openai/textgrain
 summary: 'Python reference implementation of "textGrain: Entropy-Calibrated Watermarking for Language
   Model Text."'
 first_seen: '2026-12-09T06:46:25Z'
-last_seen: '2026-12-11T11:34:52Z'
+last_seen: '2026-12-12T11:52:09Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/openai/textgrain
-  seen_at: '2026-12-11T11:34:52Z'
+  seen_at: '2026-12-12T11:52:09Z'
   metrics:
-    stars: 51
+    stars: 53
     forks: 7
     open_issues: 0
   kind: product

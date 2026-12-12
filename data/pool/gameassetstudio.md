@@ -21,17 +21,17 @@ canonical_url: https://github.com/JaySpiffy/GameAssetStudio
 summary: Open-source local 2D game asset studio — sprites, 4/8-dir Wan 2.2 animations, 47-tile autotiles,
   2D normal-map lighting, game audio, Godot 4 live-sync & 126 MCP tools
 first_seen: '2026-12-11T11:34:52Z'
-last_seen: '2026-12-11T11:34:52Z'
+last_seen: '2026-12-12T11:52:09Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/JaySpiffy/GameAssetStudio
-  seen_at: '2026-12-11T11:34:52Z'
+  seen_at: '2026-12-12T11:52:09Z'
   metrics:
-    stars: 313
-    forks: 43
+    stars: 368
+    forks: 48
     open_issues: 0
   kind: product
 ---

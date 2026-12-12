@@ -20,18 +20,18 @@ url: https://niumabroker.nimbus-nimo.com/
 canonical_url: https://niumabroker.nimbus-nimo.com
 summary: 牛马经纪人 · Personal career broker for DeepSeek Harness
 first_seen: '2026-11-24T06:03:30Z'
-last_seen: '2026-12-11T11:34:52Z'
+last_seen: '2026-12-12T11:52:09Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://niumabroker.nimbus-nimo.com/
-  seen_at: '2026-12-11T11:34:52Z'
+  seen_at: '2026-12-12T11:52:09Z'
   metrics:
-    stars: 104
+    stars: 105
     forks: 9
-    open_issues: 1
+    open_issues: 2
   kind: product
 ---
 

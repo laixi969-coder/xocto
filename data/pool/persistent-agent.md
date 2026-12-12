@@ -22,18 +22,18 @@ summary: Persistent Agent is a proactive, always-on, goal-oriented agent. Think 
   for the enterprise. Comes with memory, browser use, hundreds of tools, and proactive playbooks it can
   run in the background to take work off your plate. Built on Managed Deep Agents (MDA).
 first_seen: '2026-12-08T07:43:07Z'
-last_seen: '2026-12-09T06:46:25Z'
+last_seen: '2026-12-12T11:52:09Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/langchain-samples/Persistent-Agent
-  seen_at: '2026-12-09T06:46:25Z'
+  seen_at: '2026-12-12T11:52:09Z'
   metrics:
-    stars: 211
-    forks: 20
-    open_issues: 1
+    stars: 233
+    forks: 21
+    open_issues: 4
   kind: product
 ---
 

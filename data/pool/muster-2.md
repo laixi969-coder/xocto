@@ -22,16 +22,16 @@ summary: 'Open-source alternative to Tencent WorkBuddy and Microsoft Agent 365. 
   with the control plane built in: web, desktop and iOS clients, agent registry, policy gateway, approvals,
   traces, audit log. Sign-in with Feishu, WeCom, DingTalk or SSO. Self-hosted, built on OpenClaw.'
 first_seen: '2026-12-10T10:24:57Z'
-last_seen: '2026-12-11T11:34:52Z'
+last_seen: '2026-12-12T11:52:09Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/spytensor/muster
-  seen_at: '2026-12-11T11:34:52Z'
+  seen_at: '2026-12-12T11:52:09Z'
   metrics:
-    stars: 247
+    stars: 258
     forks: 0
     open_issues: 0
   kind: product

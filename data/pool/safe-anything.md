@@ -21,18 +21,18 @@ canonical_url: https://github.com/erkamyaman/safe-anything
 summary: 'Find the holes before someone else does. A fast, 100% Rust vulnerability scanner: XSS, SQL injection,
   leaked secrets, dependency CVEs and AI agent setups.'
 first_seen: '2026-11-23T02:46:00Z'
-last_seen: '2026-12-11T11:34:52Z'
+last_seen: '2026-12-12T11:52:09Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/erkamyaman/safe-anything
-  seen_at: '2026-12-11T11:34:52Z'
+  seen_at: '2026-12-12T11:52:09Z'
   metrics:
-    stars: 1122
-    forks: 144
-    open_issues: 19
+    stars: 1138
+    forks: 153
+    open_issues: 32
   kind: product
 ---
 

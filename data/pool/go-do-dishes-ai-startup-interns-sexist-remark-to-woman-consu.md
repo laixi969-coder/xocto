@@ -1,0 +1,42 @@
+---
+slug: go-do-dishes-ai-startup-interns-sexist-remark-to-woman-consu
+name: '''Go Do Dishes'': AI Startup Intern''s Sexist Remark To Woman Consultant Sparks Outrage, CEO Apologises'
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMi4gFBVV95cUxQMzlZMWNud0Z2Q0otMF9jdXR0VTJ2NzNyZlJ2VUNTTmxTUU85OHp0Wk1iZVlxNmdlN0RQU1RSRzN0Sllsc0tfb1h2MkZPNjlUMmV2dEIyeTE0S2pSUDBMbXZNSElDQXltRm1DMFVJQmpIM0hoOXVubXBscjFqU013aVNmYUR1QVFfTWFRejVtTk9LZlFJTnN0SXhpTWZ1UjFLUjlYZ2ZLU3JBMGt3bXZGTmpKeFFBRnhNYTFXOHBTby0ySDdBNi1aeDRXYUVaLXpkenE5SmpOT0pDZzVhRnI4VGNn0gHnAUFVX3lxTE0zSUVwME1hem1uREZlTEdjV2dfY05pQkY3UlhFbVVCOU0xWUQxRkJ0Q0RqUmZid2hNV3NsQWVZVUFyakVya3Zoam5wYndmcDktSmVEYVlTaVl4MWVwWnJiWG4zMDNQZjVxUHN3bjdrb19yVWp4X2RaYVhoTjYybld4TDUtTGpURTJtb1RwUnhkYWQ1VHlJXzBSRlByVHFRMWRES0RBaE84U0xvemhJMlRUV0tDa3J4eDVGYS0yOTFibXdUMGZTZDllREpQLS1tdEVQbXd6THdjNHpJNXBvV0FzakpjUjhLYw?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMi4gFBVV95cUxQMzlZMWNud0Z2Q0otMF9jdXR0VTJ2NzNyZlJ2VUNTTmxTUU85OHp0Wk1iZVlxNmdlN0RQU1RSRzN0Sllsc0tfb1h2MkZPNjlUMmV2dEIyeTE0S2pSUDBMbXZNSElDQXltRm1DMFVJQmpIM0hoOXVubXBscjFqU013aVNmYUR1QVFfTWFRejVtTk9LZlFJTnN0SXhpTWZ1UjFLUjlYZ2ZLU3JBMGt3bXZGTmpKeFFBRnhNYTFXOHBTby0ySDdBNi1aeDRXYUVaLXpkenE5SmpOT0pDZzVhRnI4VGNn0gHnAUFVX3lxTE0zSUVwME1hem1uREZlTEdjV2dfY05pQkY3UlhFbVVCOU0xWUQxRkJ0Q0RqUmZid2hNV3NsQWVZVUFyakVya3Zoam5wYndmcDktSmVEYVlTaVl4MWVwWnJiWG4zMDNQZjVxUHN3bjdrb19yVWp4X2RaYVhoTjYybld4TDUtTGpURTJtb1RwUnhkYWQ1VHlJXzBSRlByVHFRMWRES0RBaE84U0xvemhJMlRUV0tDa3J4eDVGYS0yOTFibXdUMGZTZDllREpQLS1tdEVQbXd6THdjNHpJNXBvV0FzakpjUjhLYw?oc=5
+summary: '''Go Do Dishes'': AI Startup Intern''s Sexist Remark To Woman Consultant Sparks Outrage, CEO
+  Apologises Times Now'
+first_seen: '2026-12-12T11:52:56Z'
+last_seen: '2026-12-12T11:52:56Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMi4gFBVV95cUxQMzlZMWNud0Z2Q0otMF9jdXR0VTJ2NzNyZlJ2VUNTTmxTUU85OHp0Wk1iZVlxNmdlN0RQU1RSRzN0Sllsc0tfb1h2MkZPNjlUMmV2dEIyeTE0S2pSUDBMbXZNSElDQXltRm1DMFVJQmpIM0hoOXVubXBscjFqU013aVNmYUR1QVFfTWFRejVtTk9LZlFJTnN0SXhpTWZ1UjFLUjlYZ2ZLU3JBMGt3bXZGTmpKeFFBRnhNYTFXOHBTby0ySDdBNi1aeDRXYUVaLXpkenE5SmpOT0pDZzVhRnI4VGNn0gHnAUFVX3lxTE0zSUVwME1hem1uREZlTEdjV2dfY05pQkY3UlhFbVVCOU0xWUQxRkJ0Q0RqUmZid2hNV3NsQWVZVUFyakVya3Zoam5wYndmcDktSmVEYVlTaVl4MWVwWnJiWG4zMDNQZjVxUHN3bjdrb19yVWp4X2RaYVhoTjYybld4TDUtTGpURTJtb1RwUnhkYWQ1VHlJXzBSRlByVHFRMWRES0RBaE84U0xvemhJMlRUV0tDa3J4eDVGYS0yOTFibXdUMGZTZDllREpQLS1tdEVQbXd6THdjNHpJNXBvV0FzakpjUjhLYw?oc=5
+  seen_at: '2026-12-12T11:52:56Z'
+  metrics: {}
+  kind: news
+---
+
+# 'Go Do Dishes': AI Startup Intern's Sexist Remark To Woman Consultant Sparks Outrage, CEO Apologises
+
+'Go Do Dishes': AI Startup Intern's Sexist Remark To Woman Consultant Sparks Outrage, CEO Apologises Times Now
+
+## 笔记
+
+

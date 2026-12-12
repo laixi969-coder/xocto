@@ -21,18 +21,18 @@ canonical_url: https://github.com/YuuLuo/spirenet
 summary: 'Reinforcement-learning agent for Slay the Spire 2: headless host, training code, configs and
   evaluation'
 first_seen: '2026-12-07T03:31:14Z'
-last_seen: '2026-12-11T11:34:52Z'
+last_seen: '2026-12-12T11:52:09Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/YuuLuo/spirenet
-  seen_at: '2026-12-11T11:34:52Z'
+  seen_at: '2026-12-12T11:52:09Z'
   metrics:
-    stars: 391
-    forks: 22
-    open_issues: 13
+    stars: 425
+    forks: 23
+    open_issues: 15
   kind: product
 ---
 

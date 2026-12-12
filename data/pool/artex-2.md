@@ -20,17 +20,17 @@ url: https://github.com/BaaRai/ARTEX
 canonical_url: https://github.com/BaaRai/ARTEX
 summary: AI autonomous penetration testing system
 first_seen: '2026-12-11T11:34:49Z'
-last_seen: '2026-12-11T11:34:49Z'
+last_seen: '2026-12-12T11:52:04Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://github.com/BaaRai/ARTEX
-  seen_at: '2026-12-11T11:34:49Z'
+  seen_at: '2026-12-12T11:52:04Z'
   metrics:
-    points: 150
-    comments: 53
+    points: 207
+    comments: 77
   kind: news
 ---
 

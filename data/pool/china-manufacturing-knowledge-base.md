@@ -21,16 +21,16 @@ canonical_url: https://zhizaofde.com/wiki
 summary: 中国制造业行业知识库：31 个大类、51 个行业库，术语、参数、工艺成本、标准认证、报价、外贸、AI 落地场景，条条带出处｜China manufacturing industry knowledge
   base by Wen Xu (徐汶)
 first_seen: '2026-12-05T03:39:33Z'
-last_seen: '2026-12-10T10:24:57Z'
+last_seen: '2026-12-12T11:52:09Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://zhizaofde.com/wiki/
-  seen_at: '2026-12-10T10:24:57Z'
+  seen_at: '2026-12-12T11:52:09Z'
   metrics:
-    stars: 56
+    stars: 57
     forks: 11
     open_issues: 0
   kind: product

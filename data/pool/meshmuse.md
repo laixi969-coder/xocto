@@ -21,17 +21,17 @@ canonical_url: https://github.com/liebridunin1973/meshmuse
 summary: 'AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects,
   materials and lights in your scene, and let external AI clients connect.'
 first_seen: '2026-12-08T07:43:07Z'
-last_seen: '2026-12-11T11:34:52Z'
+last_seen: '2026-12-12T11:52:09Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/liebridunin1973/meshmuse
-  seen_at: '2026-12-11T11:34:52Z'
+  seen_at: '2026-12-12T11:52:09Z'
   metrics:
-    stars: 1430
-    forks: 21
+    stars: 1435
+    forks: 22
     open_issues: 17
   kind: product
 ---

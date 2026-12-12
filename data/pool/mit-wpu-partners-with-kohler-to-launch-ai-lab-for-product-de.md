@@ -1,0 +1,41 @@
+---
+slug: mit-wpu-partners-with-kohler-to-launch-ai-lab-for-product-de
+name: MIT-WPU partners with Kohler to launch AI lab for product design, manufacturing research
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMi9AFBVV95cUxQMkJtMzhYQkRBNnhscG92SGpQSzU5YTMzbjR4Y1dlb3huUC1GelNJSksxc2FBSjBlZzNsNzJia3BfSGJYMkRQanBLUThnNklNZnVnV2tCT3VpY1NHTThsQmk2eUNPRFFNODEzYTJ4RU1DdWtTX2R6VXRNZEpNc3MzYzl6dXRvdWJxUlhVUUpkdUVPNmREbl96RGpRdFQ0U1Bwd3lEbkRUR0VwcjFyNW5YalRZTzFiS2lpOTRMcnROREc1M2dkVFlEcEhDcWkyVXdMWld4al92SlV6dDdwZUp4OUR0RElyUVdPOU5jZUo4NElOS1ZP0gH0AUFVX3lxTFAyQm0zOFhCREE2eGxwb3ZIalBLNTlhMzNuNHhjV2VveG5QLUZ6U0lKSzFzYUFKMGVnM2w3MmJrcF9IYlgyRFBqcEtROGc2SU1mdWdXa0JPdWljU0dNOGxCaTZ5Q09EUU04MTNhMnhFTUN1a1NfZHpVdE1kSk1zczNjOXp1dG91YnFSWFVRSmR1RU82ZERuX3pEalF0VDRTUHB3eURuRFRHRXByMXI1blhqVFlPMWJLaWk5NExydE5ERzUzZ2RUWURwSENxaTJVd0xaV3hqX3ZKVXp0N3BlSng5RHRESXJRV085TmNlSjg0SU5LVk8?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMi9AFBVV95cUxQMkJtMzhYQkRBNnhscG92SGpQSzU5YTMzbjR4Y1dlb3huUC1GelNJSksxc2FBSjBlZzNsNzJia3BfSGJYMkRQanBLUThnNklNZnVnV2tCT3VpY1NHTThsQmk2eUNPRFFNODEzYTJ4RU1DdWtTX2R6VXRNZEpNc3MzYzl6dXRvdWJxUlhVUUpkdUVPNmREbl96RGpRdFQ0U1Bwd3lEbkRUR0VwcjFyNW5YalRZTzFiS2lpOTRMcnROREc1M2dkVFlEcEhDcWkyVXdMWld4al92SlV6dDdwZUp4OUR0RElyUVdPOU5jZUo4NElOS1ZP0gH0AUFVX3lxTFAyQm0zOFhCREE2eGxwb3ZIalBLNTlhMzNuNHhjV2VveG5QLUZ6U0lKSzFzYUFKMGVnM2w3MmJrcF9IYlgyRFBqcEtROGc2SU1mdWdXa0JPdWljU0dNOGxCaTZ5Q09EUU04MTNhMnhFTUN1a1NfZHpVdE1kSk1zczNjOXp1dG91YnFSWFVRSmR1RU82ZERuX3pEalF0VDRTUHB3eURuRFRHRXByMXI1blhqVFlPMWJLaWk5NExydE5ERzUzZ2RUWURwSENxaTJVd0xaV3hqX3ZKVXp0N3BlSng5RHRESXJRV085TmNlSjg0SU5LVk8?oc=5
+summary: MIT-WPU partners with Kohler to launch AI lab for product design, manufacturing research ET Education
+first_seen: '2026-12-12T11:52:56Z'
+last_seen: '2026-12-12T11:52:56Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMi9AFBVV95cUxQMkJtMzhYQkRBNnhscG92SGpQSzU5YTMzbjR4Y1dlb3huUC1GelNJSksxc2FBSjBlZzNsNzJia3BfSGJYMkRQanBLUThnNklNZnVnV2tCT3VpY1NHTThsQmk2eUNPRFFNODEzYTJ4RU1DdWtTX2R6VXRNZEpNc3MzYzl6dXRvdWJxUlhVUUpkdUVPNmREbl96RGpRdFQ0U1Bwd3lEbkRUR0VwcjFyNW5YalRZTzFiS2lpOTRMcnROREc1M2dkVFlEcEhDcWkyVXdMWld4al92SlV6dDdwZUp4OUR0RElyUVdPOU5jZUo4NElOS1ZP0gH0AUFVX3lxTFAyQm0zOFhCREE2eGxwb3ZIalBLNTlhMzNuNHhjV2VveG5QLUZ6U0lKSzFzYUFKMGVnM2w3MmJrcF9IYlgyRFBqcEtROGc2SU1mdWdXa0JPdWljU0dNOGxCaTZ5Q09EUU04MTNhMnhFTUN1a1NfZHpVdE1kSk1zczNjOXp1dG91YnFSWFVRSmR1RU82ZERuX3pEalF0VDRTUHB3eURuRFRHRXByMXI1blhqVFlPMWJLaWk5NExydE5ERzUzZ2RUWURwSENxaTJVd0xaV3hqX3ZKVXp0N3BlSng5RHRESXJRV085TmNlSjg0SU5LVk8?oc=5
+  seen_at: '2026-12-12T11:52:56Z'
+  metrics: {}
+  kind: news
+---
+
+# MIT-WPU partners with Kohler to launch AI lab for product design, manufacturing research
+
+MIT-WPU partners with Kohler to launch AI lab for product design, manufacturing research ET Education
+
+## 笔记
+
+

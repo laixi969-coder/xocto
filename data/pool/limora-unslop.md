@@ -21,16 +21,16 @@ canonical_url: https://adrien-ninet.com/unslop
 summary: 'Free Claude skill: unslop your project with its own icons and banner drawn by Limora AI, plus
   a shareable before/after video.'
 first_seen: '2026-11-27T04:16:07Z'
-last_seen: '2026-12-11T11:34:52Z'
+last_seen: '2026-12-12T11:52:09Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://adrien-ninet.com/unslop
-  seen_at: '2026-12-11T11:34:52Z'
+  seen_at: '2026-12-12T11:52:09Z'
   metrics:
-    stars: 134
+    stars: 136
     forks: 5
     open_issues: 0
   kind: product

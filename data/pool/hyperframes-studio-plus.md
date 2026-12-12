@@ -21,16 +21,16 @@ canonical_url: https://github.com/Spymcconnector/hyperframes-studio-plus
 summary: Community fork of HyperFrames — the open-source AI video editor where you write HTML and render
   MP4, with a bundled portable Studio app, extra render presets and batch export.
 first_seen: '2026-12-10T10:24:57Z'
-last_seen: '2026-12-10T10:24:57Z'
+last_seen: '2026-12-12T11:52:09Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/Spymcconnector/hyperframes-studio-plus
-  seen_at: '2026-12-10T10:24:57Z'
+  seen_at: '2026-12-12T11:52:09Z'
   metrics:
-    stars: 203
+    stars: 205
     forks: 149
     open_issues: 1
   kind: product

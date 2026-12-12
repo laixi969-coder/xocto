@@ -20,16 +20,16 @@ url: https://github.com/sunsky007007-tech/esp32-voice-memory
 canonical_url: https://github.com/sunsky007007-tech/esp32-voice-memory
 summary: esp32+小智ai完成的语音交互机器人，可以对话聊天、存待办、知识等，还可扩展其他能力
 first_seen: '2026-12-10T10:24:57Z'
-last_seen: '2026-12-11T11:34:52Z'
+last_seen: '2026-12-12T11:52:09Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/sunsky007007-tech/esp32-voice-memory
-  seen_at: '2026-12-11T11:34:52Z'
+  seen_at: '2026-12-12T11:52:09Z'
   metrics:
-    stars: 42
+    stars: 44
     forks: 2
     open_issues: 0
   kind: product

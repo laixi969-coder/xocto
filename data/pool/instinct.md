@@ -29,7 +29,7 @@ url: https://instinct.com/
 canonical_url: https://instinct.com
 summary: A personal AI assistant accessed through text and phone calls.
 first_seen: '2026-08-29T03:43:29Z'
-last_seen: '2026-12-11T11:35:17Z'
+last_seen: '2026-12-12T11:52:56Z'
 status: pending_filter
 sources:
 - newssearch
@@ -160,6 +160,16 @@ sightings:
 - source: marketfeeds
   url: https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/
   seen_at: '2026-12-11T11:35:17Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMijAFBVV95cUxNRUNxbkc0TTdvZTNJTlR1ckN3ZzMwMHU3SmQzaVBmNDI3NVdEUjhFcjhmeXdqOFgxUE44QjBOY00wbGQzRUFCRnpqdE93MENaMUxtSFQ4QkxkYXlQOFl3X09QZExmdEg5aG5Ta0NseU9yQVJyOU13V0htRF9WSEctYUVoWFktMFNSTm81Rw?oc=5
+  seen_at: '2026-12-12T11:52:56Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMihwFBVV95cUxPSUNkQnNMdk1PZ1RScEpMRDBzR0p1Zm1wM2ZnU1BOclhxa1h3MHRYNVd3em96bUctSGdyZjBZZE11bnBDQWdNcHlCbDgxSDdNQ2VkdUVhbzdfWUZ4SVIxRkEzTVNRVFk5OFU0ZjBSMEE4WWg3dVlBYUhnQlVJOHRLZUNRZkVzM2s?oc=5
+  seen_at: '2026-12-12T11:52:56Z'
   metrics: {}
   kind: news
 ---

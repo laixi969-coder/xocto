@@ -20,23 +20,20 @@ url: https://www.aicpb.com/product/Supabase/webid1D6F371E9
 canonical_url: https://aicpb.com/product/Supabase/webid1D6F371E9
 summary: CLI reference for the Supabase CLI
 first_seen: '2026-08-17T22:41:21Z'
-last_seen: '2026-11-29T03:04:22Z'
+last_seen: '2026-12-12T11:52:59Z'
 status: rejected
 sources:
 - aicpb
 sightings:
 - source: aicpb
   url: https://www.aicpb.com/product/Supabase/webid1D6F371E9
-  seen_at: '2026-11-29T03:04:22Z'
+  seen_at: '2026-12-12T11:52:59Z'
   metrics:
     raw_value: 29.73M
     value: 29730000.0
     metric: visits
     mom_raw: -2.50%
     mom_percent: -2.5
-    boards:
-    - 代码辅助榜
-    - 全球总榜
   kind: product
 ---
 

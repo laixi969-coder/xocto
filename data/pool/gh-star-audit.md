@@ -21,17 +21,17 @@ canonical_url: https://gitstar.dev/tools/star-audit
 summary: Open-source GitHub star credibility, fork-to-star skew, and velocity anomaly auditor (CLI, GitHub
   Action, Go module, and stdio MCP server)
 first_seen: '2026-12-08T07:43:07Z'
-last_seen: '2026-12-08T07:43:07Z'
+last_seen: '2026-12-12T11:52:09Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://gitstar.dev/tools/star-audit
-  seen_at: '2026-12-08T07:43:07Z'
+  seen_at: '2026-12-12T11:52:09Z'
   metrics:
-    stars: 80
-    forks: 8
+    stars: 62
+    forks: 6
     open_issues: 0
   kind: product
 ---

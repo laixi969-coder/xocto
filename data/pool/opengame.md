@@ -22,18 +22,18 @@ summary: The Super Game Agent — the Unity & Unreal for AI agents, with 100+ vi
   20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish
   3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.
 first_seen: '2026-11-27T04:16:07Z'
-last_seen: '2026-12-11T11:34:52Z'
+last_seen: '2026-12-12T11:52:09Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/nexu-io/opengame
-  seen_at: '2026-12-11T11:34:52Z'
+  seen_at: '2026-12-12T11:52:09Z'
   metrics:
-    stars: 6679
-    forks: 1003
-    open_issues: 163
+    stars: 6750
+    forks: 1012
+    open_issues: 165
   kind: product
 ---
 

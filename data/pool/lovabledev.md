@@ -20,23 +20,20 @@ url: https://www.aicpb.com/product/Lovable.dev/webid1D6F39F89
 canonical_url: https://aicpb.com/product/Lovable.dev/webid1D6F39F89
 summary: ''
 first_seen: '2026-08-17T22:41:21Z'
-last_seen: '2026-11-29T03:04:22Z'
+last_seen: '2026-12-12T11:52:59Z'
 status: rejected
 sources:
 - aicpb
 sightings:
 - source: aicpb
   url: https://www.aicpb.com/product/Lovable.dev/webid1D6F39F89
-  seen_at: '2026-11-29T03:04:22Z'
+  seen_at: '2026-12-12T11:52:59Z'
   metrics:
     raw_value: 34.83M
     value: 34830000.0
     metric: visits
     mom_raw: -1.27%
     mom_percent: -1.27
-    boards:
-    - 代码辅助榜
-    - 全球总榜
   kind: product
 ---
 

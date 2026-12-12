@@ -20,16 +20,16 @@ url: https://www.politico.com/news/2026/12/10/nvidia-microsoft-tech-execs-agains
 canonical_url: https://politico.com/news/2026/12/10/nvidia-microsoft-tech-execs-against-new-ai-rules-01203888
 summary: Inside Nvidia and Microsoft's fight against open-weight AI rules
 first_seen: '2026-12-11T11:34:49Z'
-last_seen: '2026-12-11T11:34:49Z'
+last_seen: '2026-12-12T11:52:04Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://www.politico.com/news/2026/12/10/nvidia-microsoft-tech-execs-against-new-ai-rules-01203888
-  seen_at: '2026-12-11T11:34:49Z'
+  seen_at: '2026-12-12T11:52:04Z'
   metrics:
-    points: 44
+    points: 46
     comments: 5
   kind: news
 ---

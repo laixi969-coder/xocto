@@ -21,16 +21,16 @@ canonical_url: https://mocasus.github.io/unprompted
 summary: 'Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind
   v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.'
 first_seen: '2026-12-02T17:28:29Z'
-last_seen: '2026-12-11T11:34:52Z'
+last_seen: '2026-12-12T11:52:09Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://mocasus.github.io/unprompted/
-  seen_at: '2026-12-11T11:34:52Z'
+  seen_at: '2026-12-12T11:52:09Z'
   metrics:
-    stars: 726
+    stars: 728
     forks: 34
     open_issues: 0
   kind: product

@@ -24,7 +24,7 @@ url: https://artificialanalysis.ai/optima
 canonical_url: https://artificialanalysis.ai/optima
 summary: Artificial Analysis tool to create custom benchmarks for any use case
 first_seen: '2026-08-13T16:28:02Z'
-last_seen: '2026-12-06T03:15:58Z'
+last_seen: '2026-12-12T11:52:04Z'
 status: pending_filter
 sources:
 - hackernews
@@ -130,6 +130,13 @@ sightings:
   url: https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/
   seen_at: '2026-12-05T03:39:58Z'
   metrics: {}
+  kind: news
+- source: hackernews
+  url: https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence
+  seen_at: '2026-12-12T11:52:04Z'
+  metrics:
+    points: 426
+    comments: 194
   kind: news
 ---
 

@@ -23,16 +23,16 @@ summary: 100% free, open-source (AGPL-3.0), Git-native AI software factory contr
   over MCP/ACP/GitHub so Claude Code, Codex, Antigravity, Cursor, OpenClaw & Gemini CLI ship in parallel
   without colliding. Local, no API keys.
 first_seen: '2026-12-10T10:24:57Z'
-last_seen: '2026-12-11T11:34:52Z'
+last_seen: '2026-12-12T11:52:09Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://www.novaspivack.com/technology/introducing-eos-epic-operating-system
-  seen_at: '2026-12-11T11:34:52Z'
+  seen_at: '2026-12-12T11:52:09Z'
   metrics:
-    stars: 172
+    stars: 173
     forks: 21
     open_issues: 1
   kind: product

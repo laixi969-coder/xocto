@@ -21,16 +21,16 @@ canonical_url: https://open-intelligent-ui.pages.dev
 summary: Intelligent Generative UI without a component catalog — the model builds pages on UI SDK and
   DESIGN.md.
 first_seen: '2026-12-03T21:33:32Z'
-last_seen: '2026-12-11T11:34:52Z'
+last_seen: '2026-12-12T11:52:09Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://open-intelligent-ui.pages.dev
-  seen_at: '2026-12-11T11:34:52Z'
+  seen_at: '2026-12-12T11:52:09Z'
   metrics:
-    stars: 628
+    stars: 643
     forks: 0
     open_issues: 0
   kind: product

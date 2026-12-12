@@ -20,16 +20,16 @@ url: https://github.com/FuturixAI-and-Quantum-Works/Bulbula
 canonical_url: https://github.com/FuturixAI-and-Quantum-Works/Bulbula
 summary: Open-source voice AI agents that answer and place real phone calls
 first_seen: '2026-12-04T11:04:19Z'
-last_seen: '2026-12-08T07:43:07Z'
+last_seen: '2026-12-12T11:52:09Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/FuturixAI-and-Quantum-Works/Bulbula
-  seen_at: '2026-12-08T07:43:07Z'
+  seen_at: '2026-12-12T11:52:09Z'
   metrics:
-    stars: 60
+    stars: 61
     forks: 0
     open_issues: 0
   kind: product

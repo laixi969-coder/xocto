@@ -22,17 +22,17 @@ summary: There can be more than Notion, Miro and Microsoft Office. MRNote is a n
   brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built
   on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).
 first_seen: '2026-12-08T07:43:07Z'
-last_seen: '2026-12-11T11:34:52Z'
+last_seen: '2026-12-12T11:52:09Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://mr-note.com
-  seen_at: '2026-12-11T11:34:52Z'
+  seen_at: '2026-12-12T11:52:09Z'
   metrics:
-    stars: 1239
-    forks: 125
+    stars: 2223
+    forks: 180
     open_issues: 0
   kind: product
 ---

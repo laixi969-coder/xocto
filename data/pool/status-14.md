@@ -20,17 +20,17 @@ url: https://twitter.com/franzbruckhoff/status/2130839147124519241
 canonical_url: https://twitter.com/franzbruckhoff/status/2130839147124519241
 summary: US govt and frontier AI labs plotting to kill off open-weight AI models?
 first_seen: '2026-12-11T11:34:49Z'
-last_seen: '2026-12-11T11:34:49Z'
+last_seen: '2026-12-12T11:52:04Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://twitter.com/franzbruckhoff/status/2130839147124519241
-  seen_at: '2026-12-11T11:34:49Z'
+  seen_at: '2026-12-12T11:52:04Z'
   metrics:
-    points: 648
-    comments: 335
+    points: 950
+    comments: 485
   kind: news
 ---
 
