@@ -1,0 +1,79 @@
+{
+  "company_id": "ECFB9041-E782-455C-A3C4-2C75D87E55ED",
+  "zh": {
+    "summary": "LatentWorlds 构建面向物理 AI 的云原生数据基础设施，帮助机器人与自动驾驶团队以可扩展方式采集、存储、管理和转换多模态传感器数据。",
+    "judgment": "物理 AI 的数据管线层在超大规模云或模型框架内嵌数据管理之前，是专用工具可独占的窗口期，但客户基数窄、采购周期长，收入确认速度决定生死。",
+    "replaces": "各团队自行搭建和长期维护的内部数据管线、ROS bag 存储与自定义处理脚本。",
+    "segment": "物理 AI（人形机器人、自动驾驶、工业机械臂、无人机）专用数据基础设施，区别于面向数字 AI 与 LLM 的通用数据平台。",
+    "product": "官网（公司披露）列出 Ingest、Store、Access、Transform、Features 五个模块，核心为单副本高效存储加高性能数据引擎，支持任意数据类型并通过声明式 SDK 兼容标准与自定义 ROS 2 话题。架构为多租户加密，可部署在客户内网或 LatentWorlds 托管云。文档页在导航中存在但未被抓取，具体 API 参考、SLA 与性能指标仍属未披露证据。",
+    "customer": "官网 pilot 表单将目标用户限定为构建人形机器人、自动驾驶车辆、工业机械臂或无人机的 autonomy 团队，痛点按数据流式处理、规模化存储和数据富化三类划分，月数据量从不足 10 TB 到超过 100 TB。付费主体推断为平台或基础设施工程团队及 autonomy R&D 部门，客户多处于从原型到量产的早期至中期阶段。",
+    "workflow": "输入为多模态传感器流（相机、LiDAR、ROS 2 话题），经 Ingest 接入后进入单副本加密存储，再由高性能引擎检索、Transform 模块富化与特征提取，最终输出模型就绪数据集。声明式 SDK 让团队以代码定义管线逻辑，无需手写存储层；双托管选项（内网或加密云）直接回应数据主权与合规要求。",
+    "business_model": "收费方式未披露，官网无定价页。pilot 表单暗示销售驱动、按项目推进的冷启动模式。推断（非确认）：托管云可能采用 SaaS 订阅或用量计费，内网部署可能为许可证加支持费；合同长度、毛利率与单位经济均无公开数据。",
+    "traction": "无具名客户、无案例页、无收入或使用量指标。种子轮 11 位投资人（含 DCG、Northzone、Inception Fund 及多位天使）表明资本信心，但不构成产品市场匹配或客户留存的证据。缺少：首批生产客户名单、月活数据量、试点到付费转化率。",
+    "moat": "相对通用云：ROS 2 原生支持、单副本传感器优化与多租户数据隔离构成领域专用壁垒。相对内部管线：免除自建维护成本，声明式 SDK 降低工程门槛。壁垒条件：ROS 2 生态保持主导且管线迁移成本随使用深度增加；若 embodied AI 框架内嵌数据层或超大规模云推出机器人专用服务，差异化将被快速压缩。",
+    "funding_read": "本笔种子轮金额显著高于典型种子区间，属 mega-seed，反映投资人对物理 AI 数据层赛道的前瞻下注；资金用途未披露。下一里程碑大概率为首批生产客户签约与可验证的收入证明，为后续轮次提供 traction 叙事。",
+    "risks": "第一，客户基数窄且采购周期长（12 至 24 月），若采用速度慢于跑道消耗，公司在 PMF 前资金耗尽。第二，主流 embodied AI 框架或超大规模云将数据管理内嵌至模型训练管线后，专用数据基础设施的独立价值主张消失。第三，ROS 2 标准若碎片化或行业转向替代中间件，SDK 护城河失效。",
+    "takeaway": "pilot 表单按机器人类型、瓶颈类型和月数据量三段式筛选，在销售介入前完成自我服务分级，适合高客单价基础设施冷启动。同时提供内网或托管云双选项，直接化解数据主权敏感客户（军工、汽车 OEM）的采购阻力，是 B2B 数据产品降低进入门槛的有效设计。",
+    "watch_next": "未来六至十二个月内可验证的指标：是否公布首批生产客户与合同金额、文档站是否上线完整 API 参考与 SLA、以及是否出现按用量计费的公开定价页。若三项均缺席，赛道仍停留在概念验证阶段。",
+    "citations": [
+      {
+        "label": "官网首页（公司披露：模块列表、ROS 2 支持、双托管、pilot 表单）",
+        "url": "https://latentworlds.ai/"
+      },
+      {
+        "label": "融资记录（投资方名单、轮次、日期）",
+        "url": "https://funding.tech.eu/deals/F1102EC0-DF0E-48B2-871E-7FAC1A362952"
+      }
+    ]
+  },
+  "en": {
+    "summary": "LatentWorlds builds cloud-native data infrastructure for physical AI, enabling robotics and autonomous-driving teams to collect, store, manage, and transform multimodal sensor data at scale.",
+    "judgment": "The physical-AI data-pipeline layer is a defensible window before hyperscalers or model frameworks embed data management natively, but the narrow customer base and long procurement cycles make revenue-confirmation speed the existential constraint.",
+    "replaces": "In-house data pipelines, ROS bag storage, and custom processing scripts that each autonomy team builds and maintains on its own.",
+    "segment": "Purpose-built data infrastructure for physical AI (humanoids, autonomous vehicles, industrial arms, drones), distinct from general-purpose data platforms aimed at digital AI or LLM workloads.",
+    "product": "The company-reported homepage lists five modules—Ingest, Store, Access, Transform, Features—centred on a single-copy efficient storage layer paired with a high-performance data engine that handles any data type via a declarative SDK supporting standard and custom ROS 2 topics. The multi-tenant encrypted architecture can be deployed on the customer's internal infrastructure or in LatentWorlds' managed cloud. A documentation link appears in navigation but was not retrieved; concrete API references, SLAs, and performance benchmarks remain undisclosed.",
+    "customer": "The pilot form on the company site targets autonomy teams building humanoids, autonomous vehicles, industrial arms, or drones, and segments pain points into data streaming, data at scale, and data enrichment, with monthly volumes ranging from under 10 TB to over 100 TB. The paying entity is inferred to be the platform or infrastructure engineering group and the autonomy R&D department, with customers likely in early-to-mid stage between prototype and production.",
+    "workflow": "Multimodal sensor streams (cameras, LiDAR, ROS 2 topics) flow into Ingest, land in single-copy encrypted storage, are retrieved by the high-performance engine, and pass through Transform for enrichment and feature extraction to yield model-ready datasets. The declarative SDK lets teams define pipeline logic in code without hand-writing storage layers; the dual-hosting option (on-prem or encrypted cloud) directly addresses data-sovereignty and compliance requirements.",
+    "business_model": "Pricing is not disclosed; there is no pricing page on the site. The pilot form implies a sales-led, project-based cold-start model. Inferred (not confirmed): managed cloud may follow SaaS subscription or usage-based billing, while on-prem deployments may use license plus support fees; contract length, gross margin, and unit economics have no public data.",
+    "traction": "No named customers, no case-study page, and no revenue or usage metrics are available. The seed round with 11 investors (including DCG, Northzone, Inception Fund, and multiple angels) signals capital conviction but does not constitute product-market-fit or customer-retention evidence. Missing: first production customer list, monthly active data volume, and pilot-to-paid conversion rate.",
+    "moat": "Against general-purpose clouds: ROS 2-native support, single-copy sensor optimisation, and multi-tenant data isolation form domain-specific barriers. Against internal pipelines: the platform eliminates build-and-maintain overhead, and the declarative SDK lowers the engineering threshold. Barrier conditions: ROS 2 must remain the dominant middleware and pipeline switching costs must grow with usage depth; if embodied-AI frameworks embed data management or hyperscalers ship robot-specific services, differentiation erodes quickly.",
+    "funding_read": "This seed round sits well above the typical seed range (mega-seed), reflecting investor conviction in the physical-AI data-infrastructure thesis; stated use of proceeds is not disclosed. The likely next milestone is the first production customer contracts and verifiable revenue, needed to build a traction narrative for the subsequent round.",
+    "risks": "First, the customer base is narrow and procurement cycles run 12–24 months; if adoption is slower than runway burn, the company exhausts capital before PMF. Second, if mainstream embodied-AI frameworks or hyperscalers embed data management into training pipelines, the standalone value proposition of a dedicated data-infrastructure layer disappears. Third, if ROS 2 fragments or the industry shifts to an alternative middleware or hardware-abstraction layer, the SDK moat becomes obsolete.",
+    "takeaway": "The three-segment pilot form (robot type, bottleneck type, monthly data volume) performs self-service qualification before sales engagement—effective for high-ACV infrastructure cold starts. Offering on-prem or managed-cloud dual hosting directly removes data-sovereignty objections for defence and automotive-OEM buyers, a practical design pattern for B2B data products lowering entry barriers.",
+    "watch_next": "Within the next 6–12 months, verifiable indicators: whether a first production customer and contract value are announced, whether a full API reference and SLA appear on a documentation site, and whether a usage-based public pricing page ships. If all three remain absent, the product is still in concept-validation stage.",
+    "citations": [
+      {
+        "label": "Company homepage (company-reported: module list, ROS 2 support, dual hosting, pilot form)",
+        "url": "https://latentworlds.ai/"
+      },
+      {
+        "label": "Funding record (investor list, round, date)",
+        "url": "https://funding.tech.eu/deals/F1102EC0-DF0E-48B2-871E-7FAC1A362952"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "url": "https://funding.tech.eu/deals/F1102EC0-DF0E-48B2-871E-7FAC1A362952",
+      "kind": "funding",
+      "role": "funding",
+      "status": "retrieved",
+      "text": "LatentWorlds develops cloud-native data infrastructure for physical AI, enabling robotics and autonomous driving companies to collect, store, manage and process multimodal data at scale.",
+      "checked_on": "2026-12-12"
+    },
+    {
+      "url": "https://latentworlds.ai/",
+      "kind": "company_claim",
+      "role": "overview",
+      "checked_on": "2026-12-12",
+      "status": "retrieved",
+      "text": "LatentWorlds AI | Data Engine for Physical Intelligence Skip to content About Careers Blog Contact Infrastructure for a new era of Physical Intelligence The cloud-native stack to store, access and transform multi-modal data at any scale. A new scale of data Physical Intelligence needs a new scale of data. LatentWorlds is building the infrastructure to support it. As physical intelligence advances, the scale of data generated is growing too large for existing systems to handle. LatentWorlds is creating the cloud-native stack that enables teams to collect, manage and use multi-modal data at scale. A system that supports progress. Growing datasets bring growing infrastructure demands. Teams spend substantial engineering resources building and maintaining the internal systems needed to manage their data. This takes time away from developing and improving their models. LatentWorlds provides infrastructure designed to scale with the data, so that teams can focus on model development, iterate faster and make better use of their data. Infrastructure should enable advancement, not hinder it. Ecosystem Designed for integration. LatentWorlds is creating an ecosystem of modules designed for integration with existing internal systems. This flexible framework is built to run within a team’s own environment, or fully managed in LatentWorlds’ encrypted cloud. Ingest Store Access Transform Features Data with fewer resources A highly efficient single-copy storage system paired with a high-performance data engine. Data Sovereignty A secure, multi-tenant architecture that keeps each team’s data separate and encrypted. Can be hosted on internal infrastructure or LatentWorlds’ encrypted cloud. Any data Works with any type of data, using a flexible backend and a declarative SDK that supports both standard and custom ROS 2 types. Faster development End-to-end optimisation for faster data access, supporting performance under pressure. The foundation for what comes next Starting with autonomous driving and robotics, LatentWorlds is creating the data ecosystem for a world increasingly shaped by physical intelligence. Every camera, sensor and autonomous system creates new opportunities for physical intelligence to learn from, and interact with, the world. LatentWorlds is developing the platform for this evolution, enabling a new scale of physical data and supporting the next generation of intelligent systems. Watch the intro Sound on Sound off The film couldn’t be loaded. For collaborations, press, general enquiries and careers. Contact Terms & Legal Notice Privacy & Cookies Trust & Security All Policies Company About Careers Documentation Blog Contact Contact LinkedIn (opens in a new tab) LatentWorlds builds infrastructure and autonomy systems for physical AI. © 2026 LatentWorlds. All rights reserved. All topics Contact Pick a topic so your message reaches the right person at LatentWorlds. Scope a pilot For robotics and autonomy teams. Test LatentWorlds on your own data. Investor inquiry For funds and angel investors. Goes straight to the founders. Press and partnerships Interviews, events and collaborations. Careers Open roles and general applications. Prefer email? contact@latentworlds.ai Scope a pilot Tell us about your robots and your data. We reply with a proposal for a pilot on your own recordings. Full name Work email Company What do your robots do? Humanoids Autonomous vehicles Industrial arms Drones Other Biggest bottleneck Data streaming Data at scale Data enrichment Not sure yet Data recorded per month Under 10 TB 10 to 100 TB Over 100 TB Don't know Anything else? (optional) Leave this empty We use your details only to reply. See our Privacy and Cookies Notice . Request a pilot call Investor inquiry LatentWorlds builds the data infrastructure for physical AI. Your message goes to the founders, Cristian Meo and Alejandro Daniel Noel, who reply personally. Full name Email Firm or fund You invest as Venture fund Angel Corporate Other Typical stage Pre-seed Seed Series A Later Message Leave this empty We use your details only to reply. See our Privacy and Cookies Notice . Send to the founders Press and partnerships Interviews, speaking invitations, events and collaborations. Full name Email Outlet or company Topic Press Event or talk Partnership Other Message Leave this empty We use your details only to reply. See our Privacy and Cookies Notice . Send Thanks, message sent. We reply to the email you gave us. If it is urgent, write to contact@latentworlds.ai . Back to the site Your message didn't go through. Nothing you wrote is lost. Go back to the form and try again, or write to contact@latentworlds.ai . Back to the form"
+    }
+  ],
+  "round_id": "F1102EC0-DF0E-48B2-871E-7FAC1A362952",
+  "fingerprint": "ce009df22d86faf92119cc59405af673eb80b61aeb71d466de711c8931fb78b8",
+  "analyzed_at": "2026-12-12T13:53:32Z",
+  "research_version": 2,
+  "research_fingerprint": "b20d097e796cce0b01f22b5e545bde70af2cfa38b80e44edf29da7351e16102e",
+  "checked_on": "2026-12-12"
+}
