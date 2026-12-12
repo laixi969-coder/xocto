@@ -125,9 +125,9 @@ def candidates_for_day(store: Store, day: date) -> list[Product]:
     current_slugs = {product.slug for product in current}
     overdue = sorted((product for product in eligible if product.slug not in current_slugs),
                      key=lambda product: (not product.priority_review, product.first_seen, product.slug))
-    # Keep today's complete flow, recover every overdue priority and a bounded
-    # ordinary backlog. Failed older batches must not disappear with the date.
-    priority = [product for product in overdue if product.priority_review]
+    # Keep all current priorities, plus a bounded FIFO of older ones. Requiring
+    # two months of missed names in every new report prevents any catch-up.
+    priority = [product for product in overdue if product.priority_review][:4]
     ordinary = [product for product in overdue if not product.priority_review][:32]
     return sorted(current + priority + ordinary, key=lambda product: (not product.priority_review, product.slug))
 
@@ -148,6 +148,8 @@ def _candidate_data(
     if compact:
         # 单个候选仍装不进一次请求时截断长文本。id 和 url 保留，闸门的
         # evidence_ids 引用不受影响，只损失可引用的原文细节。
+        # Historical metrics grow on every sighting, independently of evidence.
+        metrics = metrics[-3:]
         summary = summary[:600]
         evidence = [
             {**row,
@@ -155,6 +157,12 @@ def _candidate_data(
              "fact": str(row.get("fact") or "")[:600]}
             for row in evidence
         ]
+    if compact and evidence_limit == 1:
+        summary = summary[:240]
+        metrics = [row for row in metrics[-1:] if len(json.dumps(row)) < 500]
+        evidence = [{key: row.get(key) for key in ("id", "tier", "source_kind", "published_at")}
+                    | {"fact": row["fact"][:250], "title": row["title"][:100]}
+                    for row in evidence]
     return {
         "slug": product.slug,
         "name": product.name,
@@ -595,30 +603,42 @@ def _fit_messages(batch: list[Product], build: Any) -> list[dict[str, str]]:
 def _run_batches_parallel(process: Any, batches: list[Any], on_result: Any) -> None:
     """并发处理批次；每个成功批次立刻由 on_result 落断点，失败按批序传播。
 
-    请求与校验在少量工作线程里并发执行。全部批次结束后，主线程按原批序
-    保存所有成功结果，然后传播第一个错误，让重试保留成功批次的断点。
+    请求与校验在少量工作线程里并发执行。主线程按原批序及时保存成功结果，
+    最后传播第一个错误，让重试保留成功批次的断点。
     """
-    outcomes: list[Any] = [None] * len(batches)
     errors: dict[int, Exception] = {}
     if len(batches) <= 1 or _PARALLEL_BATCH_WORKERS <= 1:
         for index, batch in enumerate(batches):
             try:
-                outcomes[index] = process(batch)
+                outcome = process(batch)
             except Exception as exc:
                 errors[index] = exc
+            else:
+                on_result(batch, outcome)
     else:
         with ThreadPoolExecutor(max_workers=min(_PARALLEL_BATCH_WORKERS, len(batches))) as pool:
             futures = [pool.submit(process, batch) for batch in batches]
             for index, future in enumerate(futures):
                 try:
-                    outcomes[index] = future.result()
+                    outcome = future.result()
                 except Exception as exc:
                     errors[index] = exc
-    for index, batch in enumerate(batches):
-        if index not in errors:
-            on_result(batch, outcomes[index])
+                else:
+                    on_result(batches[index], outcome)
     if errors:
         raise errors[min(errors)]
+
+
+def _bounded_retry(messages: list[dict[str, str]]) -> list[dict[str, str]]:
+    """Retry from the original evidence if echoing a failed JSON reply overflows."""
+    if len(messages) < 3 or messages[-2]["role"] != "assistant":
+        return messages
+    if _estimate_payload_bytes(messages, provider="deepseek") <= MAX_PAYLOAD_BYTES:
+        return messages
+    original = messages[:-2]
+    retry = [*original, {"role": "user", "content":
+             "请按原始材料重新生成完整 JSON。" + messages[-1]["content"][:240]}]
+    return retry if _estimate_payload_bytes(retry, provider="deepseek") <= MAX_PAYLOAD_BYTES else original
 
 
 def _request(
@@ -626,6 +646,7 @@ def _request(
 ) -> dict[str, Any] | None:
     # JSON 模式偶发空 content、Markdown fence 或被额外解释包住。格式修复只
     # 重试两次；每次都在不写盘的前提下进行，避免异常输出污染当天档案。
+    messages = _bounded_retry(messages)
     failures: list[str] = []
     for provider, api_url, api_key, model in _model_providers():
         if time.monotonic() < _PROVIDER_COOLDOWN.get(provider, 0.0):
@@ -657,7 +678,7 @@ def _request(
             continue
         request_messages = messages
         for attempt in range(3):
-            body["messages"] = request_messages
+            body["messages"] = _bounded_retry(request_messages)
             try:
                 with httpx.Client(timeout=120) as client:
                     response = client.post(
@@ -1845,6 +1866,13 @@ def run(store: Store, *, day: date | None = None, force: bool = False) -> BriefR
             ),
             previous_zh=previous_zh, previous_en=previous_en,
             compact=level, template=report_template,
+        )
+    if _estimate_payload_bytes(report_messages, provider="deepseek") > MAX_PAYLOAD_BYTES:
+        # Large news metadata and previous editions can overwhelm even level 3.
+        report_messages = _report_prompt(
+            day, edited_products, [{"title": str(row.get("title", ""))[:120],
+                                    "summary": str(row.get("summary", ""))[:120]}
+                                   for row in news[:5]], compact=3,
         )
     print("生成双语日报", flush=True)
     report_result = _request(report_messages)

@@ -625,6 +625,7 @@ class Report:
     hook: str = ""
     highlights: tuple[str, ...] = ()
     stats: tuple[tuple[str, str], ...] = ()
+    preliminary: bool = False
 
 
 def _split_frontmatter(text: str) -> tuple[dict[str, Any], str]:
@@ -722,7 +723,17 @@ def load_analyses(store: Store, locale: Locale) -> list[Analysis]:
 
 def load_reports(store: Store, locale: Locale) -> list[Report]:
     out: list[Report] = []
-    for path in sorted(_content_dir(store.reports_dir, locale).glob("*.md"), reverse=True):
+    # Both languages switch to the final report together. A digest never
+    # satisfies the editor's report_path check or gets fed back into its prompt.
+    digests = store.data_dir / "digests"
+    paths = {p.name: p for p in _content_dir(store.reports_dir, locale).glob("*.md")}
+    for path in _content_dir(digests, locale).glob("*.md"):
+        if not (_content_dir(digests, other(locale)) / path.name).is_file():
+            continue
+        if not all((store.reports_dir / lang / path.name).is_file() for lang in ("", "en")):
+            paths[path.name] = path
+    for name in sorted(paths, reverse=True):
+        path = paths[name]
         try:
             text = path.read_text(encoding="utf-8")
         except OSError:
@@ -735,6 +746,7 @@ def load_reports(store: Store, locale: Locale) -> list[Report]:
             Report(
                 day=day,
                 doc=parse_report(body, locale),
+                preliminary=digests in path.parents,
                 label=locale.date_label(day),
                 hook=_scrub_pending_phrase(str(front.get("hook") or "")),
                 highlights=highlights,
@@ -1628,6 +1640,7 @@ def build_context(store: Store, locale: Locale) -> dict[str, Any]:
             publishable_event_days.append(candidate_day.isoformat())
     completed_days = set(publishable_event_days) | {report.day for report in reports}
     event_day = max(completed_days, default="")
+    latest_day = max(latest_day, event_day)
     event_rows = (
         store.read_events(date.fromisoformat(event_day))
         if event_day and event_day in publishable_event_days

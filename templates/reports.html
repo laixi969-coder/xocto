@@ -25,7 +25,7 @@
     </div>
     <div class="obs desk-obs">
       {% for r in month.reports %}
-      <a class="obs-item desk-obs-item" href="{{ root }}r/{{ r.day }}.html" style="--i: {{ loop.index0 }}">
+      <a class="obs-item desk-obs-item" href="{{ root }}{{ locale.prefix }}r/{{ r.day }}.html" style="--i: {{ loop.index0 }}">
         <div class="obs-day num">{{ r.day }}</div>
         <p class="obs-hook">{{ (r.hook or t.home.report_fallback) | md_inline }}</p>
         {% if r.highlights %}

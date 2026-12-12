@@ -27,3 +27,16 @@ class DeploymentTests(unittest.TestCase):
             context.__enter__.return_value.read.return_value = b'current'
             with patch.object(module, 'urlopen', return_value=context):
                 self.assertTrue(module.matches('https://example.com', root, '2026-09-05'))
+
+    def test_current_home_must_link_to_its_own_edition(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / 'en').mkdir()
+            for prefix in ('', 'en/'):
+                (root / prefix / 'index.html').write_text(
+                    '<a class="daily-cta" href="' + ('../' if prefix else '') + 'r/2026-12-12.html">Read</a>')
+            self.assertFalse(module.check_home_links(root, '2026-12-12'))
+            (root / 'en/index.html').write_text(
+                '<a class="daily-cta" href="../en/r/2026-12-12.html">Read</a>')
+            self.assertTrue(module.check_home_links(root, '2026-12-12'))
+            self.assertFalse(module.check_home_links(root, '2026-12-13'))

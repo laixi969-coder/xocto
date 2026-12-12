@@ -8,6 +8,8 @@ from pathlib import Path
 import time
 from urllib.error import URLError
 from urllib.request import Request, urlopen
+from urllib.parse import urljoin
+import re
 
 
 def matches(base_url: str, site: Path, day: str) -> bool:
@@ -25,12 +27,27 @@ def matches(base_url: str, site: Path, day: str) -> bool:
     return True
 
 
+def check_home_links(site: Path, day: str) -> bool:
+    """A matching but stale build, or an English CTA to Chinese, is a failure."""
+    for prefix in ("", "en/"):
+        path = site / prefix / "index.html"
+        text = path.read_text(encoding="utf-8")
+        link = re.search(r'<a class="daily-cta" href="([^"]+)"', text)
+        if not link or urljoin(f"/{prefix}index.html", link[1]) != f"/{prefix}r/{day}.html":
+            print(f"{path} 未链接到本语种的 {day} 日报")
+            return False
+    return True
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--date', required=True, type=date.fromisoformat)
     parser.add_argument('--url', default='https://xocto.vercel.app')
     parser.add_argument('--site', type=Path, default=Path('site'))
+    parser.add_argument('--check-home', action='store_true', help='Check current edition links (omit for historical reruns)')
     args = parser.parse_args()
+    if args.check_home and not check_home_links(args.site, args.date.isoformat()):
+        return 1
     deadline = time.monotonic() + 300
     while True:
         if matches(args.url, args.site, args.date.isoformat()):

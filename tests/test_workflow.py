@@ -48,5 +48,19 @@ class DailyWorkflowTests(unittest.TestCase):
         self.assertIn('steps.brief.outcome', text)
 
 
+class PublicationOrderTests(unittest.TestCase):
+    def test_snapshot_is_live_before_model_work_and_timeouts_are_bounded(self):
+        workflow = yaml.load(WORKFLOW.read_text(encoding="utf-8"), Loader=yaml.BaseLoader)
+        steps = workflow["jobs"]["collect"]["steps"]
+        order = [step.get("id", step.get("name")) for step in steps]
+        self.assertLess(order.index("digest"), order.index("提交并推送"))
+        self.assertLess(order.index("提交并推送"), order.index("early_deployment"))
+        self.assertLess(order.index("early_deployment"), order.index("brief"))
+        self.assertLess(order.index("保存判断数据"), order.index("market"))
+        self.assertIn("timeout-minutes", steps[order.index("brief")])
+        for key in ("early_deployment", "deployment"):
+            self.assertIn("--check-home", steps[order.index(key)]["run"])
+
+
 if __name__ == "__main__":
     unittest.main()

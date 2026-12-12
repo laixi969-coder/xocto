@@ -10,6 +10,7 @@ from unittest.mock import patch
 from xocto.brief import (
     BriefError,
     PublicSourceLeakError,
+    _bounded_retry,
     _candidate_data,
     _decode_json_object,
     _event_summaries,
@@ -59,6 +60,27 @@ def product(slug: str = "example", *, last_seen: str = "2026-08-13T23:10:00Z") -
 
 
 class BriefTests(unittest.TestCase):
+    def test_long_lived_projects_fit_even_with_hundreds_of_sightings(self):
+        with tempfile.TemporaryDirectory() as root:
+            store = Store(Path(root))
+            store.config_dir = Path(__file__).parents[1] / "config"
+            item = product()
+            item = replace(item, sightings=item.sightings * 500)
+            def build(items, compact, limit):
+                return _prompt(store, DAY, items, [], compact=compact, evidence_limit=limit)
+            messages = _fit_messages([item], build)
+            self.assertLessEqual(_estimate_payload_bytes(messages, provider="deepseek"), 32000)
+            self.assertIn("stars", messages[-1]["content"])
+
+    def test_oversize_repair_keeps_evidence_without_echoing_large_reply(self):
+        messages = [{"role": "system", "content": "rules"},
+                    {"role": "user", "content": "evidence" * 3500}]
+        retry = _validation_repair_messages(messages, {"products": ["x" * 15000]}, BriefError("bad field"))
+        bounded = _bounded_retry(retry)
+        self.assertLessEqual(_estimate_payload_bytes(bounded, provider="deepseek"), 32000)
+        self.assertEqual(bounded[:2], messages)
+        self.assertIn("bad field", bounded[-1]["content"])
+
     def test_product_prompt_requires_a_workflow_level_summary(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             store = Store(Path(tmp))

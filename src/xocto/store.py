@@ -35,6 +35,14 @@ from .models import (
     today,
 )
 
+# Prefer the native safe parser for tens of thousands of records on each build.
+_SAFE_LOADER = getattr(yaml, "CSafeLoader", yaml.SafeLoader)
+
+
+def _load_yaml(text: str) -> Any:
+    return yaml.load(text, Loader=_SAFE_LOADER)
+
+
 # 正文分隔标记。这一行以下是自由区，机器写入时永不覆盖。
 NOTES_MARKER = "## 笔记"
 _FRONTMATTER_DELIMITER = re.compile(r"^---\s*$", re.MULTILINE)
@@ -233,7 +241,7 @@ class Store:
             return None
 
         try:
-            front = yaml.safe_load(parts[1]) or {}
+            front = _load_yaml(parts[1]) or {}
         except yaml.YAMLError as exc:
             print(f"  ! {path.name} frontmatter 解析失败 — {exc}")
             return None
@@ -423,7 +431,7 @@ class Store:
         if not path.exists():
             return []
         try:
-            parsed = yaml.safe_load(path.read_text(encoding="utf-8")) or []
+            parsed = _load_yaml(path.read_text(encoding="utf-8")) or []
         except (OSError, yaml.YAMLError) as exc:
             print(f"  ! 读不了 {path.name}：{exc}")
             return []
@@ -452,7 +460,7 @@ class Store:
         if not path.exists():
             return {}
         try:
-            parsed = yaml.safe_load(path.read_text(encoding="utf-8"))
+            parsed = _load_yaml(path.read_text(encoding="utf-8"))
         except (OSError, yaml.YAMLError) as exc:
             print(f"  ! 读不了案例清单：{exc}")
             return {}
@@ -527,7 +535,7 @@ class Store:
             print(f"  ! {path.name} frontmatter 不完整，跳过")
             return None
         try:
-            front = yaml.safe_load(parts[1]) or {}
+            front = _load_yaml(parts[1]) or {}
         except yaml.YAMLError as exc:
             print(f"  ! {path.name} frontmatter 解析失败 — {exc}")
             return None
@@ -551,7 +559,7 @@ class Store:
         if not path.exists():
             return {"interpretation": {}, "full": {}}
         try:
-            raw = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+            raw = _load_yaml(path.read_text(encoding="utf-8")) or {}
         except (OSError, yaml.YAMLError) as exc:
             print(f"  ! 读不了日报断点 {path.name}：{exc}")
             return {"interpretation": {}, "full": {}}

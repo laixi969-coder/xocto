@@ -52,9 +52,9 @@
     <div class="lede-main">
       <p class="eyebrow">{{ event_day }} · {{ t.home.daily_flow }}</p>
       <h1>{{ daily_report.hook if daily_report and daily_report.hook else t.home.flow_title }}</h1>
-      <p class="daily-contract">{{ t.home.daily_contract }}</p>
+      <p class="daily-contract">{{ t.home.digest_note if daily_report and daily_report.preliminary else t.home.daily_contract }}</p>
       {% if daily_report %}
-      <a class="daily-cta" href="{{ root }}r/{{ daily_report.day }}.html">{{ t.home.latest_report_cta }} →</a>
+      <a class="daily-cta" href="{{ root }}{{ locale.prefix }}r/{{ daily_report.day }}.html">{{ t.home.digest_cta if daily_report.preliminary else t.home.latest_report_cta }} →</a>
       {% endif %}
     </div>
     {% if daily_report and daily_report.highlights %}
@@ -119,7 +119,7 @@
     </div>
     {{ opportunity_stream(first_discoveries) }}
   </section>
-  {% else %}
+  {% elif not daily_report %}
   <section class="band desk-band" id="today-cases">
     <div class="sec-head desk-sec">
       <div>
@@ -233,7 +233,7 @@
     </div>
     <div class="obs desk-obs">
       {% for r in past_reports[:4] %}
-      <a class="obs-item desk-obs-item" href="{{ root }}r/{{ r.day }}.html" style="--i: {{ loop.index0 }}">
+      <a class="obs-item desk-obs-item" href="{{ root }}{{ locale.prefix }}r/{{ r.day }}.html" style="--i: {{ loop.index0 }}">
         <div class="obs-day num">{{ r.day }}</div>
         <p class="obs-hook">{{ (r.hook or t.home.report_fallback) | md_inline }}</p>
       </a>

@@ -1,6 +1,6 @@
 {% extends "base.html" %}
-{% block title %}{{ report.day }} {{ t.report.kicker }} · {{ locale.site_name }}{% endblock %}
-{% block ogtitle %}{{ report.day }} {{ t.report.kicker }} · {{ locale.site_name }}{% endblock %}
+{% block title %}{{ report.day }} {{ t.home.digest_label if report.preliminary else t.report.kicker }} · {{ locale.site_name }}{% endblock %}
+{% block ogtitle %}{{ report.day }} {{ t.home.digest_label if report.preliminary else t.report.kicker }} · {{ locale.site_name }}{% endblock %}
 
 {% block body %}
 <div class="wrap wrap-report report-desk">
@@ -9,7 +9,7 @@
     <div class="lede-main">
       <p class="eyebrow">
         <span>VOL.{{ report.day | replace("-", ".") }}</span>
-        <span>{{ t.report.kicker }}</span>
+        <span>{{ t.home.digest_label if report.preliminary else t.report.kicker }}</span>
         <span>{{ t.report.minutes.format(n=report.doc.read_minutes) }}</span>
       </p>
       <h1>{{ report.hook or report.label }}</h1>
@@ -106,10 +106,10 @@
       <p class="rail-k">{{ t.report.rail_past }}</p>
       <ul class="rail-past">
         {% for r in reports[:8] %}
-        <li><a href="{{ root }}r/{{ r.day }}.html" class="{{ 'on' if r.day == report.day }}">{{ r.day }}</a></li>
+        <li><a href="{{ root }}{{ locale.prefix }}r/{{ r.day }}.html" class="{{ 'on' if r.day == report.day }}">{{ r.day }}</a></li>
         {% endfor %}
       </ul>
-      <a class="rail-all" href="{{ root }}reports.html">{{ t.report.rail_all }} →</a>
+      <a class="rail-all" href="{{ root }}{{ locale.prefix }}reports.html">{{ t.report.rail_all }} →</a>
       {% endif %}
     </aside>
     {% endif %}
