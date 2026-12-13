@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#f3f4f7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0f1520" media="(prefers-color-scheme: dark)">
 <title>Pierre · x-octo</title>
-<meta name="description" content="面向使用智能体批量生成代码的工程团队：智能体产出大量代码与中间产物后，平台工程师需要把这些产物存下来、按版本管理并供后续任务调用。Pierre 接收这些产物并做存储与组织，最终交付可供智能体工作负载读取的产物层；具体接口、计价与交付形态仍待核验。">
+<meta name="description" content="面向构建多 agent 编码流水线的工程团队，Pierre 提供跨会话代码与产物存储基础设施层，让 agentic 工作流读写同一版本树。2026 年 11 月 OpenAI 宣布收购并并入 Codex，独立产品窗口关闭。">
 <link rel="canonical" href="https://xocto.vercel.app/p/pierre.html"><link rel="alternate" hreflang="zh-Hans" href="https://xocto.vercel.app/p/pierre.html">
 <link rel="alternate" hreflang="en" href="https://xocto.vercel.app/en/p/pierre.html">
 <link rel="alternate" hreflang="x-default" href="https://xocto.vercel.app/p/pierre.html">
@@ -14,13 +14,13 @@
 <meta property="og:site_name" content="x-octo">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:title" content="Pierre · x-octo">
-<meta property="og:description" content="面向使用智能体批量生成代码的工程团队：智能体产出大量代码与中间产物后，平台工程师需要把这些产物存下来、按版本管理并供后续任务调用。Pierre 接收这些产物并做存储与组织，最终交付可供智能体工作负载读取的产物层；具体接口、计价与交付形态仍待核验。">
+<meta property="og:description" content="面向构建多 agent 编码流水线的工程团队，Pierre 提供跨会话代码与产物存储基础设施层，让 agentic 工作流读写同一版本树。2026 年 11 月 OpenAI 宣布收购并并入 Codex，独立产品窗口关闭。">
 <meta property="og:url" content="https://xocto.vercel.app/p/pierre.html"><meta property="og:image" content="https://xocto.vercel.app/logo/logo-on-light.png">
 <meta property="og:image:alt" content="x-octo · AI 应用的生意判断">
 <meta name="twitter:card" content="summary">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="icon" type="image/png" href="../logo/mark-on-light.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@id": "https://xocto.vercel.app/p/pierre.html#webpage", "@type": "WebPage", "description": "\u9762\u5411\u4f7f\u7528\u667a\u80fd\u4f53\u6279\u91cf\u751f\u6210\u4ee3\u7801\u7684\u5de5\u7a0b\u56e2\u961f\uff1a\u667a\u80fd\u4f53\u4ea7\u51fa\u5927\u91cf\u4ee3\u7801\u4e0e\u4e2d\u95f4\u4ea7\u7269\u540e\uff0c\u5e73\u53f0\u5de5\u7a0b\u5e08\u9700\u8981\u628a\u8fd9\u4e9b\u4ea7\u7269\u5b58\u4e0b\u6765\u3001\u6309\u7248\u672c\u7ba1\u7406\u5e76\u4f9b\u540e\u7eed\u4efb\u52a1\u8c03\u7528\u3002Pierre \u63a5\u6536\u8fd9\u4e9b\u4ea7\u7269\u5e76\u505a\u5b58\u50a8\u4e0e\u7ec4\u7ec7\uff0c\u6700\u7ec8\u4ea4\u4ed8\u53ef\u4f9b\u667a\u80fd\u4f53\u5de5\u4f5c\u8d1f\u8f7d\u8bfb\u53d6\u7684\u4ea7\u7269\u5c42\uff1b\u5177\u4f53\u63a5\u53e3\u3001\u8ba1\u4ef7\u4e0e\u4ea4\u4ed8\u5f62\u6001\u4ecd\u5f85\u6838\u9a8c\u3002", "inLanguage": "zh-CN", "isPartOf": {"@id": "https://xocto.vercel.app/#website"}, "name": "Pierre", "url": "https://xocto.vercel.app/p/pierre.html"}, {"@id": "https://xocto.vercel.app/p/pierre.html#software", "@type": "SoftwareApplication", "applicationCategory": "\u57fa\u7840\u5c42", "dateModified": "2026-11-06", "datePublished": "2026-08-31", "description": "\u9762\u5411\u4f7f\u7528\u667a\u80fd\u4f53\u6279\u91cf\u751f\u6210\u4ee3\u7801\u7684\u5de5\u7a0b\u56e2\u961f\uff1a\u667a\u80fd\u4f53\u4ea7\u51fa\u5927\u91cf\u4ee3\u7801\u4e0e\u4e2d\u95f4\u4ea7\u7269\u540e\uff0c\u5e73\u53f0\u5de5\u7a0b\u5e08\u9700\u8981\u628a\u8fd9\u4e9b\u4ea7\u7269\u5b58\u4e0b\u6765\u3001\u6309\u7248\u672c\u7ba1\u7406\u5e76\u4f9b\u540e\u7eed\u4efb\u52a1\u8c03\u7528\u3002Pierre \u63a5\u6536\u8fd9\u4e9b\u4ea7\u7269\u5e76\u505a\u5b58\u50a8\u4e0e\u7ec4\u7ec7\uff0c\u6700\u7ec8\u4ea4\u4ed8\u53ef\u4f9b\u667a\u80fd\u4f53\u5de5\u4f5c\u8d1f\u8f7d\u8bfb\u53d6\u7684\u4ea7\u7269\u5c42\uff1b\u5177\u4f53\u63a5\u53e3\u3001\u8ba1\u4ef7\u4e0e\u4ea4\u4ed8\u5f62\u6001\u4ecd\u5f85\u6838\u9a8c\u3002", "inLanguage": "zh-CN", "mainEntityOfPage": {"@id": "https://xocto.vercel.app/p/pierre.html#webpage"}, "name": "Pierre", "sameAs": "https://pierre.computer/", "url": "https://xocto.vercel.app/p/pierre.html"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://xocto.vercel.app/", "name": "\u4eca\u65e5\u673a\u4f1a", "position": 1}, {"@type": "ListItem", "item": "https://xocto.vercel.app/products.html", "name": "\u673a\u4f1a\u5e93", "position": 2}, {"@type": "ListItem", "item": "https://xocto.vercel.app/p/pierre.html", "name": "Pierre", "position": 3}]}]}</script><link rel="stylesheet" href="../style.css?v=09d24ad54337">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@id": "https://xocto.vercel.app/p/pierre.html#webpage", "@type": "WebPage", "description": "\u9762\u5411\u6784\u5efa\u591a agent \u7f16\u7801\u6d41\u6c34\u7ebf\u7684\u5de5\u7a0b\u56e2\u961f\uff0cPierre \u63d0\u4f9b\u8de8\u4f1a\u8bdd\u4ee3\u7801\u4e0e\u4ea7\u7269\u5b58\u50a8\u57fa\u7840\u8bbe\u65bd\u5c42\uff0c\u8ba9 agentic \u5de5\u4f5c\u6d41\u8bfb\u5199\u540c\u4e00\u7248\u672c\u6811\u30022026 \u5e74 11 \u6708 OpenAI \u5ba3\u5e03\u6536\u8d2d\u5e76\u5e76\u5165 Codex\uff0c\u72ec\u7acb\u4ea7\u54c1\u7a97\u53e3\u5173\u95ed\u3002", "inLanguage": "zh-CN", "isPartOf": {"@id": "https://xocto.vercel.app/#website"}, "name": "Pierre", "url": "https://xocto.vercel.app/p/pierre.html"}, {"@id": "https://xocto.vercel.app/p/pierre.html#software", "@type": "SoftwareApplication", "applicationCategory": "AI + \u5f00\u53d1", "dateModified": "2026-11-06", "datePublished": "2026-08-31", "description": "\u9762\u5411\u6784\u5efa\u591a agent \u7f16\u7801\u6d41\u6c34\u7ebf\u7684\u5de5\u7a0b\u56e2\u961f\uff0cPierre \u63d0\u4f9b\u8de8\u4f1a\u8bdd\u4ee3\u7801\u4e0e\u4ea7\u7269\u5b58\u50a8\u57fa\u7840\u8bbe\u65bd\u5c42\uff0c\u8ba9 agentic \u5de5\u4f5c\u6d41\u8bfb\u5199\u540c\u4e00\u7248\u672c\u6811\u30022026 \u5e74 11 \u6708 OpenAI \u5ba3\u5e03\u6536\u8d2d\u5e76\u5e76\u5165 Codex\uff0c\u72ec\u7acb\u4ea7\u54c1\u7a97\u53e3\u5173\u95ed\u3002", "inLanguage": "zh-CN", "mainEntityOfPage": {"@id": "https://xocto.vercel.app/p/pierre.html#webpage"}, "name": "Pierre", "sameAs": "https://pierre.computer/", "url": "https://xocto.vercel.app/p/pierre.html"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://xocto.vercel.app/", "name": "\u4eca\u65e5\u673a\u4f1a", "position": 1}, {"@type": "ListItem", "item": "https://xocto.vercel.app/products.html", "name": "\u673a\u4f1a\u5e93", "position": 2}, {"@type": "ListItem", "item": "https://xocto.vercel.app/p/pierre.html", "name": "Pierre", "position": 3}]}]}</script><link rel="stylesheet" href="../style.css?v=09d24ad54337">
 <link rel="stylesheet" href="../funding.css?v=09d24ad54337">
 <script>
   (function () {
@@ -66,10 +66,10 @@
       <div class="product-title-row">
         <h1>Pierre</h1>
       </div>
-      <p class="product-lede">面向使用智能体批量生成代码的工程团队：智能体产出大量代码与中间产物后，平台工程师需要把这些产物存下来、按版本管理并供后续任务调用。Pierre 接收这些产物并做存储与组织，最终交付可供智能体工作负载读取的产物层；具体接口、计价与交付形态仍待核验。</p>
+      <p class="product-lede">面向构建多 agent 编码流水线的工程团队，Pierre 提供跨会话代码与产物存储基础设施层，让 agentic 工作流读写同一版本树。2026 年 11 月 OpenAI 宣布收购并并入 Codex，独立产品窗口关闭。</p>
       <div class="meta product-meta">
 <span class="tag sig">还不是生意</span>        <span class="tag">早期</span>
-<span class="tag">开源项目</span><span class="tag">基础层</span><span class="tag">软件开发</span><span class="tag">平台工程师在智能体批量生成代码与产物时，需要存储、版本与检索这些产物以支撑后续任务</span><span class="tag">北美</span>      </div>
+<span class="tag">新应用 / 服务</span><span class="tag">AI + 开发</span><span class="tag">软件开发</span><span class="tag">DevOps 基础设施</span><span class="tag">AI 编程代理工程师</span><span class="tag">DevOps / 平台工程师</span><span class="tag">美国</span><span class="tag">全球</span>      </div>
     </div>
     <dl class="product-kv desk-stats">
       <div><dt>本站首次收录</dt><dd class="num">2026-08-31</dd></div>
@@ -83,60 +83,60 @@
       <div>
         <p class="section-index">01</p>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 工作流推理 · 2026-09-11</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 工作流推理 · 2026-12-13</p>
       </div>
     </div>
     <div class="product-story-grid">
       <article class="product-panel">
         <span class="field-k">使用场景</span>
-        <p class="product-lead">平台工程师在智能体批量生成代码与产物时，需要把这些产物存下来、按版本管理并供后续任务检索调用。</p>
-        <p>公开材料未提供现有替代方式，无法确认团队此前是用对象存储、代码仓库还是自建脚本处理。</p>
-        <p>公开材料只说明它位于代码生成层之下，没有说明当前团队用什么方式存放智能体产物、哪一步最痛、不解决会付出什么代价。</p>
+        <p class="product-lead">构建多 agent 编码流水线的工程团队，在 agent 跨会话生成、审查与修改代码时，需要存取同一套代码产物与中间状态</p>
+        <p>各团队用 Git 仓库加手动脚本串联 agent 输出，或由代码生成工具内置临时缓存；跨 agent 协作时产物丢失或版本冲突需人工介入</p>
+        <p>各 agent 维护独立代码副本，缺少统一产物存储与版本追溯；跨 agent 传递代码片段无审计链路，出错后难以定位是哪个会话引入的变更</p>
       </article>
       <article class="product-panel product-panel-call">
         <span class="field-k">xOcto 的判断</span>
-        <h3>问题已识别，需求强度未明</h3>
-        <p>趋势是智能体生成量暴涨后，瓶颈从“写代码”移到“存与取产物”。切入可考虑为特定行业（如受监管的金融、医疗软件团队）做可审计的产物留存与检索，按存储与调用量收费，而不是再做一个代码生成器。</p>
+        <h3>需求有依据</h3>
+        <p>趋势：agentic 代码工作流将催生独立于模型层的产物管理需求。切入：面向金融合规、医疗研发等强审计行业，做 agentic 代码产物的版本追溯与合规检查层，按审计事件计费而非按席位。</p>
       </article>
       <article class="product-panel">
         <span class="field-k">使用理由</span>
         <h3>为什么用户会选择它</h3>
-        <p>无法判断：材料未说明它相较旧做法减少了哪一步负担或改善了哪项可核对结果，因此不能给出使用理由。</p>
+        <p>推断：Pierre 提供统一代码产物存储层，让 agentic 工作流跨会话读写同一版本树，省去人工搬运代码片段与解决版本冲突的步骤；对已部署多 agent 编码流水线的团队，免去自建 artifact 管理的工程量。付费与留存数据未见公开披露。</p>
       </article>
       <article class="product-panel product-panel-question">
         <span class="field-k">还不能轻易下结论的地方</span>
         <h3>真正值得继续追问的矛盾</h3>
-        <p>抓取 Pierre 官方文档或定价页，确认其存储对象、接口与收费方式。</p>
+        <p>OpenAI 官方文档或 Codex changelog 中 Pierre 功能并入的具体说明，以及该 artifact 层是否面向第三方开发者开放独立 API。</p>
       </article>
     </div>
 
     <div class="product-audiences">
       <div class="field field-take">
         <span class="field-k">如果你正在做这项工作</span>
-        <p><strong>继续观察</strong>。无法判断：材料未说明它相较旧做法减少了哪一步负担或改善了哪项可核对结果，因此不能给出使用理由。</p>
+        <p><strong>值得试用</strong>。推断：Pierre 提供统一代码产物存储层，让 agentic 工作流跨会话读写同一版本树，省去人工搬运代码片段与解决版本冲突的步骤；对已部署多 agent 编码流水线的团队，免去自建 artifact 管理的工程量。付费与留存数据未见公开披露。</p>
       </div>
       <div class="field">
         <span class="field-k">怎样切入 / 可以借走什么</span>
-        <p>趋势是智能体生成量暴涨后，瓶颈从“写代码”移到“存与取产物”。切入可考虑为特定行业（如受监管的金融、医疗软件团队）做可审计的产物留存与检索，按存储与调用量收费，而不是再做一个代码生成器。</p>
+        <p>趋势：agentic 代码工作流将催生独立于模型层的产物管理需求。切入：面向金融合规、医疗研发等强审计行业，做 agentic 代码产物的版本追溯与合规检查层，按审计事件计费而非按席位。</p>
       </div>
     </div>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>面向使用智能体批量生成代码的工程团队：智能体产出大量代码与中间产物后，平台工程师需要把这些产物存下来、按版本管理并供后续任务调用。Pierre 接收这些产物并做存储与组织，最终交付可供智能体工作负载读取的产物层；具体接口、计价与交付形态仍待核验。</p></div>
-        <div><span class="field-k">工作流推理</span><p>无法判断：材料未说明它相较旧做法减少了哪一步负担或改善了哪项可核对结果，因此不能给出使用理由。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>抓取 Pierre 官方文档或定价页，确认其存储对象、接口与收费方式。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决多 agent 编码流水线中代码产物跨会话丢失、版本冲突与审计断裂的痛点；OpenAI 战略性收购验证了该基础设施层的结构需求。买方为构建 agentic 开发工具的工程团队。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：Pierre 提供统一代码产物存储层，让 agentic 工作流跨会话读写同一版本树，省去人工搬运代码片段与解决版本冲突的步骤；对已部署多 agent 编码流水线的团队，免去自建 artifact 管理的工程量。付费与留存数据未见公开披露。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>OpenAI 官方文档或 Codex changelog 中 Pierre 功能并入的具体说明，以及该 artifact 层是否面向第三方开发者开放独立 API。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">01 · 价值</span>
-            <strong>证据不足</strong>
+            <strong>已有支持</strong>
           </div>
-          <p>产品主张帮助用户完成：“面向使用智能体批量生成代码的工程团队：智能体产出大量代码与中间产物后，平台工程师需要把这些产物存下来、按版本管理并供后续任务调用”。具体痛点强度与不采用代价尚未由用户证据核验。</p>
+          <p>它解决多 agent 编码流水线中代码产物跨会话丢失、版本冲突与审计断裂的痛点；OpenAI 战略性收购验证了该基础设施层的结构需求。买方为构建 agentic 开发工具的工程团队。</p>
           <div class="gate-links" aria-label="需求证据档">
-            <a href="https://pierre.computer/" target="_blank" rel="noopener">Pierre · 2026-08-31 ↗</a>
+            <a href="https://openai.com/index/openai-to-acquire-pierre" target="_blank" rel="noopener">openai.com · 2026-11-04 ↗</a>
           </div>
         </article>
         <article class="gate-row">
@@ -144,9 +144,9 @@
             <span class="field-k">02 · 共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仅有一条入选名单事实，没有客户、部署或使用反馈，无法判断是否形成共识。</p>
+          <p>产品处于早期阶段即被收购，独立用户采用规模与留存数据未见公开披露；第三方报道确认了收购事件但未提供 Pierre 独立端的用户行为证据。</p>
           <div class="gate-links" aria-label="需求证据档">
-            <a href="https://pierre.computer/" target="_blank" rel="noopener">Pierre · 2026-08-31 ↗</a>
+            <a href="https://news.google.com/rss/articles/CBMixAFBVV95cUxPRXoyOGE1akhvYVlrLWJiQ0cxWWd0cE1NdFVUYWJQVGNNRGwwQ0lVYjFKYkVHcUQzdXB2dUlEcDR4d09zbHVob2NyMWtKZlQzd3QzbmRpRkhWY0FxM0JqVkZCOEFaTmpPSFZ4dVN4ZGhLVkNUT2VsMmVrSDVRSGlzaEE0QzN3UmdmRXR1VG1ZNnByc0w1ajZtdWhnYWJyNTRsRndPYVVabk5UZU9uSU5aUTFlYXh4TXpxY2haTEhkcmpKUDRG?oc=5" target="_blank" rel="noopener">news.google.com · 2026-11-05 ↗</a>
           </div>
         </article>
         <article class="gate-row">
@@ -154,19 +154,16 @@
             <span class="field-k">03 · 模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>未披露定价、买方与收费方式，无法判断钱从哪来；这是未知，不是已验证事实。</p>
-          <div class="gate-links" aria-label="需求证据档">
-            <a href="https://pierre.computer/" target="_blank" rel="noopener">Pierre · 2026-08-31 ↗</a>
-          </div>
+          <p>材料中无独立定价或收费模式披露；被 OpenAI 收购后商业路径并入 Codex，独立付费窗口已关闭。此为判断，非已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">04 · 求真</span>
-            <strong>证据不足</strong>
+            <strong>已有支持</strong>
           </div>
-          <p>无法核对承诺能否确定性交付，也看不到安全与人工边界说明。</p>
+          <p>OpenAI 将 Pierre 代码产物存储能力并入 Codex 工具链，说明该基础设施可确定性交付；收购行为本身是对技术有效性的第三方背书，非纸面概念。</p>
           <div class="gate-links" aria-label="需求证据档">
-            <a href="https://pierre.computer/" target="_blank" rel="noopener">Pierre · 2026-08-31 ↗</a>
+            <a href="https://openai.com/index/openai-to-acquire-pierre" target="_blank" rel="noopener">openai.com · 2026-11-04 ↗</a>
           </div>
         </article>
       </div>
@@ -203,7 +200,7 @@
       </p>
       <p class="noanalysis-sub">
         同类产品的完整分析：
-        <a href="../p/deepseek-harness.html">deepseek-harness</a>、        <a href="../p/open-kimi-ppt-skill.html">open-kimi-ppt-skill</a>      </p>
+        <a href="../p/dsh-web-ui.html">dsh-web-ui</a>、        <a href="../p/dsh-better-sidebar.html">DSH-better-sidebar</a>      </p>
     </div>
   </section>
 
@@ -279,7 +276,7 @@
       </div></a></li>
       <li><a href="https://pierre.computer/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">Pierre</span>
-        <span class="row-desc">产品信息 · 面向使用智能体批量生成代码的工程团队：智能体产出大量代码与中间产物后，平台工程师需要把这些产物存下来、按版本管理并供后续任务调用。Pierre 接收这些产物并做存储与组织，最终交付可供智能体工作负载读取的产物层；具体接口、计价与交付形态仍待核验。</span>
+        <span class="row-desc">产品信息 · 面向构建多 agent 编码流水线的工程团队，Pierre 提供跨会话代码与产物存储基础设施层，让 agentic 工作流读写同一版本树。2026 年 11 月 OpenAI 宣布收购并并入 Codex，独立产品窗口关闭。</span>
         <span class="row-tail">2026-08-31</span>
       </div></a></li>
     </ul>
@@ -320,46 +317,46 @@
   <nav class="onward product-onward" aria-label="继续浏览">
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
-      <a class="note onward-all" href="../products.html#c=%E5%9F%BA%E7%A1%80%E5%B1%82">
-        基础层 共 425 个 →
+      <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
+        AI + 开发 共 1034 个 →
       </a>
     </div>
     <ul class="rows desk-list">
       <li>
-        <a href="../p/deepseek-harness.html">
+        <a href="../p/dsh-web-ui.html">
           <div class="row-head desk-row">
-            <span class="row-name">deepseek-harness</span>
-            <span class="row-desc">DeepSeek 把助手的工具、记忆、界面拆成可替换插件，在自己电脑上跑</span>
+            <span class="row-name">dsh-web-ui</span>
+            <span class="row-desc">用网页跟 AI 写代码的人一次装齐任务板、版本图、手机遥控和几套皮肤</span>
             <span class="row-tail">
 <span class="tag sig">还不是生意</span><span class="tag">已分析</span>            </span>
           </div>
         </a>
       </li>
       <li>
-        <a href="../p/open-kimi-ppt-skill.html">
+        <a href="../p/dsh-better-sidebar.html">
           <div class="row-head desk-row">
-            <span class="row-name">open-kimi-ppt-skill</span>
-            <span class="row-desc">曾让助手直接产出能继续改的演示文稿，后因版权整库被清空。</span>
+            <span class="row-name">DSH-better-sidebar</span>
+            <span class="row-desc">AI 改文件时，目录、编辑、终端和改动对比都在侧边，人不用来回切窗口</span>
             <span class="row-tail">
 <span class="tag sig">还不是生意</span><span class="tag">已分析</span>            </span>
           </div>
         </a>
       </li>
       <li>
-        <a href="../p/longhorizon-harness.html">
+        <a href="../p/dsh-tui.html">
           <div class="row-head desk-row">
-            <span class="row-name">LongHorizon-Harness</span>
-            <span class="row-desc">让 AI 连续操作电脑几小时，进展写在可核对的账本上，不信它自己说做完了</span>
+            <span class="row-name">dsh-TUI</span>
+            <span class="row-desc">不愿换界面的工程师用 AI 写代码，仍按老习惯看状态、撤销，不必改开浏览器</span>
             <span class="row-tail">
 <span class="tag sig">还不是生意</span><span class="tag">已分析</span>            </span>
           </div>
         </a>
       </li>
       <li>
-        <a href="../p/numbat.html">
+        <a href="../p/dsh-agent-teams.html">
           <div class="row-head desk-row">
-            <span class="row-name">numbat</span>
-            <span class="row-desc">公司电脑上的助手干了什么能看清，必要时拦住，事后还能把全过程还原。</span>
+            <span class="row-name">dsh-agent-teams</span>
+            <span class="row-desc">一句话拉起一组 AI 帮手，各自领任务、直接通气，不用人来回传话和汇总</span>
             <span class="row-tail">
 <span class="tag sig">还不是生意</span><span class="tag">已分析</span>            </span>
           </div>
@@ -413,7 +410,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3417 个案例 · 178 份生意判断</span>
+    <span>3558 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-13</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>
