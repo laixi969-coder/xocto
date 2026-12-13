@@ -20,7 +20,7 @@ url: https://www.theguardian.com/technology/2026/oct/05/sam-altman-open-ai-chatg
 canonical_url: https://theguardian.com/technology/2026/oct/05/sam-altman-open-ai-chatgpt-benefits-risks
 summary: Accept 'bad things' in return for benefits of AI, says Sam Altman
 first_seen: '2026-10-05T12:56:18Z'
-last_seen: '2026-12-12T11:52:04Z'
+last_seen: '2026-12-13T09:40:51Z'
 status: pending_filter
 sources:
 - hackernews
@@ -90,10 +90,10 @@ sightings:
   kind: news
 - source: hackernews
   url: https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy
-  seen_at: '2026-12-12T11:52:04Z'
+  seen_at: '2026-12-13T09:40:51Z'
   metrics:
-    points: 62
-    comments: 32
+    points: 69
+    comments: 41
   kind: news
 ---
 

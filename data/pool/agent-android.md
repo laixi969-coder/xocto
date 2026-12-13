@@ -21,18 +21,18 @@ canonical_url: https://github.com/minpeter/agent-android
 summary: Let AI agents control a real Android phone from Linux. Read the screen, tap buttons, and type
   text over USB or Wi-Fi with the CLI or MCP server.
 first_seen: '2026-12-10T10:24:57Z'
-last_seen: '2026-12-12T11:52:09Z'
+last_seen: '2026-12-13T09:40:55Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/minpeter/agent-android
-  seen_at: '2026-12-12T11:52:09Z'
+  seen_at: '2026-12-13T09:40:55Z'
   metrics:
-    stars: 64
+    stars: 65
     forks: 9
-    open_issues: 0
+    open_issues: 1
   kind: product
 ---
 

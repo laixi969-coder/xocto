@@ -29,7 +29,7 @@ url: https://instinct.com/
 canonical_url: https://instinct.com
 summary: A personal AI assistant accessed through text and phone calls.
 first_seen: '2026-08-29T03:43:29Z'
-last_seen: '2026-12-12T11:52:56Z'
+last_seen: '2026-12-13T09:41:33Z'
 status: pending_filter
 sources:
 - newssearch
@@ -170,6 +170,16 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMihwFBVV95cUxPSUNkQnNMdk1PZ1RScEpMRDBzR0p1Zm1wM2ZnU1BOclhxa1h3MHRYNVd3em96bUctSGdyZjBZZE11bnBDQWdNcHlCbDgxSDdNQ2VkdUVhbzdfWUZ4SVIxRkEzTVNRVFk5OFU0ZjBSMEE4WWg3dVlBYUhnQlVJOHRLZUNRZkVzM2s?oc=5
   seen_at: '2026-12-12T11:52:56Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVjBhZ3B1ZjJPTkpZZklBVUxLSHZaY1A2UnRLOGE4dDNNUDdrdjA0QnhjN0t4aEpIaGpzUDVpNWRPb3VjVXhjNTVmbUVHRmxfaDR4R0ZjQnZJb0Mxa3M3NjZrbjJ5TV9kb1U0TnlJa3hGVkRraTFmSE9uaHpFcXAtRzJYQXZ0T01lZW9N?oc=5
+  seen_at: '2026-12-13T09:41:33Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMigwFBVV95cUxOOXNXYk9nMWRFMnJPYVZaZDY1SXFVYUZmdVkzeXJlTVBPcVJPN0tRdGhTQkNfRDlGQTVFdld4UGc1NmtXZkZCODNoaDNIUlF4c1ZSTjBCWXAyLVlUX1pqZlhxSFFBckl6bFRHNkp5MDN1QU9tblVxOGdaQk16c1FXaFBLaw?oc=5
+  seen_at: '2026-12-13T09:41:33Z'
   metrics: {}
   kind: news
 ---

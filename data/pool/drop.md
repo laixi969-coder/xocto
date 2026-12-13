@@ -31,7 +31,7 @@ url: https://drop.space
 canonical_url: https://drop.space
 summary: They chose your competitor. Find out why
 first_seen: '2026-09-10T02:20:02Z'
-last_seen: '2026-12-12T11:52:36Z'
+last_seen: '2026-12-13T09:41:33Z'
 status: pending_filter
 sources:
 - hackernews
@@ -104,6 +104,11 @@ sightings:
 - source: marketfeeds
   url: https://news.crunchbase.com/fintech-ecommerce/fintech-startup-funding-ipo-acquisition-predictions-2027/
   seen_at: '2026-12-12T11:52:36Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMipgFBVV95cUxQeTFuNWU0amNuOHNaU3dKRjdRWEJqdnV6d0VPOS1YYkxKSDEtRW1Oc0N2Z1R4TGl4ajEyaUlhMmlMNGg3MUNBcEdTOUpXY18zaWs3QUhCaHRjYUI3RWxEZ0JoTjJnZXA3SVFiTV9xdVQwaFNscUVYUmxuOEdqalA5a0Zpc0ZPMklKaGY1QjhJMmFPMkE5a1BWSl9OVnR4MWxoYnNyWk13?oc=5
+  seen_at: '2026-12-13T09:41:33Z'
   metrics: {}
   kind: news
 ---

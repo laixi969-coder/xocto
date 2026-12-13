@@ -20,16 +20,16 @@ url: https://tech.ysjf.com/mediastormbench/
 canonical_url: https://tech.ysjf.com/mediastormbench
 summary: MediaStorm's benchmark for AI in its own production workflows.
 first_seen: '2026-12-01T10:55:12Z'
-last_seen: '2026-12-12T11:52:09Z'
+last_seen: '2026-12-13T09:40:55Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://tech.ysjf.com/mediastormbench/
-  seen_at: '2026-12-12T11:52:09Z'
+  seen_at: '2026-12-13T09:40:55Z'
   metrics:
-    stars: 125
+    stars: 126
     forks: 6
     open_issues: 3
   kind: product

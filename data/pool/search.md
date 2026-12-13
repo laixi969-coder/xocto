@@ -20,7 +20,7 @@ url: https://search.my-yacy-node.org/
 canonical_url: https://search.my-yacy-node.org
 summary: Peer-to-peer web search over the YaCy network
 first_seen: '2026-10-09T01:02:09Z'
-last_seen: '2026-12-12T11:52:56Z'
+last_seen: '2026-12-13T09:40:51Z'
 status: pending_filter
 sources:
 - hackernews
@@ -432,10 +432,10 @@ sightings:
   kind: news
 - source: hackernews
   url: https://www.danshapiro.com/blog/2026/12/search-smuggling/
-  seen_at: '2026-12-12T11:52:04Z'
+  seen_at: '2026-12-13T09:40:51Z'
   metrics:
-    points: 172
-    comments: 50
+    points: 731
+    comments: 203
   kind: news
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMinwFBVV95cUxOMGZiNzRYVmtwRXlUeHJvc19hbWlNblh3THRYYnY4cXFFQTFiWUJCLTEyRllWa00wU2RsOUJ0ZHdPUkFfTUhSTTdQNDVDRTd2MUt5WnFCOXJGUHJjSGxLZDVXV1oycEEtWkFmMm9xX0QzY01KNkFuWEhWcUw4MzBZS0hVYlVxQk5HVzhZWXhsRF9yVG01blFxU2d6RFk4dWM?oc=5

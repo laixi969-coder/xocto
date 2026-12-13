@@ -21,16 +21,16 @@ canonical_url: https://github.com/EL4CTEO/shrink-anything
 summary: 'Less code, same tests passing: delete the dead code, files, dependencies and assets in any codebase,
   and keep each cut only if your own tests still pass.'
 first_seen: '2026-11-26T04:10:31Z'
-last_seen: '2026-12-12T11:52:09Z'
+last_seen: '2026-12-13T09:40:55Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/EL4CTEO/shrink-anything
-  seen_at: '2026-12-12T11:52:09Z'
+  seen_at: '2026-12-13T09:40:55Z'
   metrics:
-    stars: 624
+    stars: 626
     forks: 46
     open_issues: 0
   kind: product

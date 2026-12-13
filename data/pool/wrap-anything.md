@@ -21,17 +21,17 @@ canonical_url: https://butter.video/dashboard/wrap-anything
 summary: Agent skill that turns any data into Wrapped-style year-in-review videos. Works with Claude Code,
   Codex, Cursor.
 first_seen: '2026-12-09T06:46:25Z'
-last_seen: '2026-12-12T11:52:09Z'
+last_seen: '2026-12-13T09:40:55Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://www.butter.video/dashboard/wrap-anything
-  seen_at: '2026-12-12T11:52:09Z'
+  seen_at: '2026-12-13T09:40:55Z'
   metrics:
-    stars: 396
-    forks: 143
+    stars: 398
+    forks: 149
     open_issues: 0
   kind: product
 ---

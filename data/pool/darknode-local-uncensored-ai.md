@@ -21,17 +21,17 @@ canonical_url: https://github.com/local-uncensored-ai/darknode-local-uncensored-
 summary: 🧠 Free local AI agent for PC. Uncensored text, image & video generation (NSFW/18+ allowed). Based
   on Llama-3-8B. 100% offline, zero cloud. Windows & Linux.
 first_seen: '2026-12-12T11:52:09Z'
-last_seen: '2026-12-12T11:52:09Z'
+last_seen: '2026-12-13T09:40:55Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/local-uncensored-ai/darknode-local-uncensored-ai
-  seen_at: '2026-12-12T11:52:09Z'
+  seen_at: '2026-12-13T09:40:55Z'
   metrics:
-    stars: 43
-    forks: 15
+    stars: 45
+    forks: 17
     open_issues: 0
   kind: product
 ---

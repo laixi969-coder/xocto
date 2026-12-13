@@ -20,7 +20,7 @@ url: https://games.yanisfalaki.com/
 canonical_url: https://games.yanisfalaki.com
 summary: Two browser games set inside one real Gaussian-splat scan
 first_seen: '2026-10-14T01:13:55Z'
-last_seen: '2026-12-08T07:43:36Z'
+last_seen: '2026-12-13T09:41:22Z'
 status: pending_filter
 sources:
 - hackernews
@@ -98,6 +98,11 @@ sightings:
 - source: marketfeeds
   url: https://sifted.eu/articles/the-sifted-future-50-2026/
   seen_at: '2026-12-08T07:43:36Z'
+  metrics: {}
+  kind: news
+- source: marketfeeds
+  url: https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games
+  seen_at: '2026-12-13T09:41:22Z'
   metrics: {}
   kind: news
 ---

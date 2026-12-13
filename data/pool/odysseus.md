@@ -21,16 +21,16 @@ canonical_url: https://shihaanhussain.github.io/odysseus
 summary: 5,001 animation, motion and image styles with AI prompts, negative prompts and video plans. Free
   gallery and Claude skill.
 first_seen: '2026-12-12T11:52:09Z'
-last_seen: '2026-12-12T11:52:09Z'
+last_seen: '2026-12-13T09:40:55Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://shihaanhussain.github.io/odysseus/
-  seen_at: '2026-12-12T11:52:09Z'
+  seen_at: '2026-12-13T09:40:55Z'
   metrics:
-    stars: 88
+    stars: 94
     forks: 8
     open_issues: 3
   kind: product

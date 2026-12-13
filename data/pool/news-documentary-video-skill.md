@@ -21,17 +21,17 @@ canonical_url: https://github.com/SerenaMugua/news-documentary-video-skill
 summary: End-to-end news documentary code video Skill for AI Coding Agents (Antigravity / Claude Code
   / Codex) — A/B-roll, vintage newspaper cutouts, data charts & QA checklist
 first_seen: '2026-11-26T04:10:31Z'
-last_seen: '2026-12-10T10:24:57Z'
+last_seen: '2026-12-13T09:40:55Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/SerenaMugua/news-documentary-video-skill
-  seen_at: '2026-12-10T10:24:57Z'
+  seen_at: '2026-12-13T09:40:55Z'
   metrics:
-    stars: 101
-    forks: 18
+    stars: 104
+    forks: 19
     open_issues: 0
   kind: product
 ---

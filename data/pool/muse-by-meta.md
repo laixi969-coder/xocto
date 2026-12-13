@@ -27,7 +27,7 @@ url: https://muse.ai/
 canonical_url: https://muse.ai
 summary: Your personal AI agent that gets things done
 first_seen: '2026-09-10T05:13:24Z'
-last_seen: '2026-12-12T11:52:36Z'
+last_seen: '2026-12-13T09:41:33Z'
 status: pending_filter
 sources:
 - producthunt
@@ -738,6 +738,11 @@ sightings:
 - source: marketfeeds
   url: https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review
   seen_at: '2026-12-12T11:52:36Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbWdDUnlPMFQzX1dLRXFGSEduN3RYa2FCNVZzTW1MSnFwbVV3dnhyOXBmWWY5VU5aUDZRYlpEdG5WWVVyREthQTJNTC00ZFJkQW5oS2pVUHpSUGhILUVtVFBoMzdubjdUelNoczRaRGdqc3k5UFNiYzhQZE1vUTFVMVBEcngxWU1DREp3ZC1kbjJpVlFpYmdEbklJUl8wXzliQUhwX3ZKUDdtMGRjdUhnOGw0R1pZN0hMcjVyMzRMWUNlNFdtSHZ1S0ZCRVJLMmF2emZQRQ?oc=5
+  seen_at: '2026-12-13T09:41:33Z'
   metrics: {}
   kind: news
 ---

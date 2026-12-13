@@ -20,17 +20,17 @@ url: https://circuitplan.com
 canonical_url: https://circuitplan.com
 summary: Snap your schematic. Build it on a breadboard, step by step.
 first_seen: '2026-12-12T11:52:09Z'
-last_seen: '2026-12-12T11:52:09Z'
+last_seen: '2026-12-13T09:40:55Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://circuitplan.com
-  seen_at: '2026-12-12T11:52:09Z'
+  seen_at: '2026-12-13T09:40:55Z'
   metrics:
-    stars: 254
-    forks: 17
+    stars: 282
+    forks: 20
     open_issues: 0
   kind: product
 ---

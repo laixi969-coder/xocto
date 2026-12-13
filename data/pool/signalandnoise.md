@@ -20,17 +20,17 @@ url: https://www.signalandnoise.email/projects/geb-astra/
 canonical_url: https://signalandnoise.email/projects/geb-astra
 summary: GPT-6.3 Astra and Gemini made GEB videos and playgrounds
 first_seen: '2026-12-12T11:52:04Z'
-last_seen: '2026-12-12T11:52:04Z'
+last_seen: '2026-12-13T09:40:51Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://www.signalandnoise.email/projects/geb-astra/
-  seen_at: '2026-12-12T11:52:04Z'
+  seen_at: '2026-12-13T09:40:51Z'
   metrics:
-    points: 5
-    comments: 0
+    points: 14
+    comments: 9
   kind: product
 ---
 

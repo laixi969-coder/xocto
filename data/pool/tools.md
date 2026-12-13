@@ -20,7 +20,7 @@ url: https://tools.techtransit.org/nginx-generator
 canonical_url: https://tools.techtransit.org/nginx-generator
 summary: Browser-based Nginx config generator with live preview
 first_seen: '2026-09-09T00:22:27Z'
-last_seen: '2026-12-12T11:52:56Z'
+last_seen: '2026-12-13T09:41:33Z'
 status: pending_filter
 sources:
 - hackernews
@@ -550,6 +550,16 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYUk2ODlLdXJvb3BkRVZsdGlYMW5pUXpWUnRlTTZydWJfdG1ySXZINGRqOGpvYWJULURLM0xZc2wyaGZ5RjBoOTRFSElBRlpoaDFSeFNjVmxQYjg4Wmdrdi14XzJZdklfRTJOQ2NIbHIwaEs4ZmJUTjNOS29nSnJHMFVuWDBMcmgxRXpCYTJCRWMwa2tjMThGbV9RdWJFVWsyRlRlUHpYamJCUQ?oc=5
   seen_at: '2026-12-12T11:52:56Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMibEFVX3lxTE1RX3ctajdHV0djYW05d3BiVTBEM0FkVmhWMlFHeHdsOUk4bndnRnFnT2RXMzZOUS1Ic21wNjg4d1pOWENSRXJWMjFkRTBHS3YzLXk4ZV85cE9qRV9lVDlqY0NJOXFOeS1WcENNTNIBfEFVX3lxTE9Wa2FnTGVpMEVBOEc2RG85X1dPWVhXbkRYY3hEdDIwbjFRemVaeklQc3dOQ1VVR1lBdlpTUEhmQ2oweHdNbFRPQWctRmxhekUtWXd4ckJzcURnaVBMRFJVREltZmxRcGhobWlyYVNtUHpocXJYMFEyaWg4MW0?oc=5
+  seen_at: '2026-12-13T09:41:33Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMifkFVX3lxTE5vcDI4MU1MSHFzME9mSXo3aG02am9ELUJKWFFrc1lucllaN3BwdXV0ZG9pZzBCSF9RN1hmR2tQZDZ3Z3JjclU1NUZoX05KNUhRTWRqMllxcDZZZ2VlcFFxc3RJVGNxTzM1b2xGcWl3Q1ZrQmYxUXhkaHNJUzdrUQ?oc=5
+  seen_at: '2026-12-13T09:41:33Z'
   metrics: {}
   kind: news
 ---

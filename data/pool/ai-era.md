@@ -20,17 +20,17 @@ url: https://eraofai.org/
 canonical_url: https://eraofai.org
 summary: an open timeline of artificial intelligence since 1700
 first_seen: '2026-12-12T11:52:04Z'
-last_seen: '2026-12-12T11:52:04Z'
+last_seen: '2026-12-13T09:40:51Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://eraofai.org/
-  seen_at: '2026-12-12T11:52:04Z'
+  seen_at: '2026-12-13T09:40:51Z'
   metrics:
-    points: 70
-    comments: 22
+    points: 96
+    comments: 40
   kind: product
 ---
 

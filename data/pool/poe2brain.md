@@ -21,18 +21,18 @@ canonical_url: https://poe2brain.clifan.com
 summary: 'Agent-native Path of Exile 2 (0.5.5) intelligence engine & live web workbench: headless LuaJIT
   PoB2 dewatering, 353 sleeper builds, Trade2 upgrades, crafting EV & 2AM filters (45 CLI+MCP tools, GPL-3.0)'
 first_seen: '2026-12-06T03:16:02Z'
-last_seen: '2026-12-12T11:52:09Z'
+last_seen: '2026-12-13T09:40:55Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://poe2brain.clifan.com/
-  seen_at: '2026-12-12T11:52:09Z'
+  seen_at: '2026-12-13T09:40:55Z'
   metrics:
-    stars: 307
-    forks: 25
-    open_issues: 7
+    stars: 316
+    forks: 24
+    open_issues: 6
   kind: product
 ---
 

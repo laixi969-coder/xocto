@@ -21,7 +21,7 @@ canonical_url: https://colab.tools
 summary: Windows and macOS desktop app for H3, ComfyUI and LLM proxies on Google Colab. Uses the official
   CLI with WSL 2 on Windows, local SSH tunnels, Drive sync, GPU queueing and idle shutdown.
 first_seen: '2026-12-02T17:28:29Z'
-last_seen: '2026-12-11T11:34:52Z'
+last_seen: '2026-12-13T09:40:55Z'
 status: pending_filter
 sources:
 - github
@@ -36,10 +36,10 @@ sightings:
   kind: product
 - source: github
   url: https://colab.tools/en/
-  seen_at: '2026-12-11T11:34:52Z'
+  seen_at: '2026-12-13T09:40:55Z'
   metrics:
     stars: 60
-    forks: 3
+    forks: 4
     open_issues: 6
   kind: product
 ---

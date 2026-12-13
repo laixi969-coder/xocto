@@ -28,16 +28,16 @@ summary: '## [3.68.0](https://github.com/openai/openai-python/compare/v3.67.0...
   * **api:** support agent session expiration ([#4401](https://github.com/openai/openai-python/issues/4401))
   ([2be3787](https://github.com/openai/openai-python/commit/2be378765ab856018b10d3171f10012f5c9fd853))'
 first_seen: '2026-12-12T11:52:09Z'
-last_seen: '2026-12-12T11:52:09Z'
+last_seen: '2026-12-13T09:40:55Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/openai/openai-python/releases/tag/v3.68.0
-  seen_at: '2026-12-12T11:52:09Z'
+  seen_at: '2026-12-13T09:40:55Z'
   metrics:
-    reactions: 1
+    reactions: 3
   kind: news
 ---
 

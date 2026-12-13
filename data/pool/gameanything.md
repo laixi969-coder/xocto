@@ -22,18 +22,18 @@ summary: Turn anything your like (photos, videos, novels, films, memories) into 
   games you love. Coding agents (Claude Code, Codex, Gemini CLI, OpenCode…) build, playtest and refine
   the mod while you just chat.
 first_seen: '2026-12-06T03:16:02Z'
-last_seen: '2026-12-12T11:52:09Z'
+last_seen: '2026-12-13T09:40:55Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/AetherLabsAI/GameAnything
-  seen_at: '2026-12-12T11:52:09Z'
+  seen_at: '2026-12-13T09:40:55Z'
   metrics:
-    stars: 203
-    forks: 17
-    open_issues: 0
+    stars: 234
+    forks: 20
+    open_issues: 1
   kind: product
 ---
 
