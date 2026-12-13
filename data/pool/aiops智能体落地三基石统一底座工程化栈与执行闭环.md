@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE82Rkw0TER2ZTdq
 summary: AIOps智能体落地三基石：统一底座、工程化栈与执行闭环 CSDN
 first_seen: '2026-12-13T09:41:33Z'
 last_seen: '2026-12-13T09:41:33Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

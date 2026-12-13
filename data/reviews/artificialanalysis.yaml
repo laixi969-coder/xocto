@@ -36,3 +36,53 @@
   usage_reason_en: 'It promises a simpler way to complete this job: Tests models on your own tasks, then
     shows score, cost, and speed instead of asking you to pick from a public leaderboard. The exact adoption
     motive and repeat use are not yet verified.'
+- id: req-initial-artificialanalysis-2026-12-13
+  project_slug: artificialanalysis
+  level: initial
+  reviewed_at: '2026-12-12T11:52:04Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是'新模型发布后，我的具体任务该不该换模型'这一高频决策。痛点刚性：模型迭代周期缩短到月级，自建评测脚本每次都要重新适配；交付可确定：输入测试集即出评分排名。买方为需要持续跟进模型更新的开发团队，但具体定价与付费路径尚未公开。
+    evidence_ids:
+    - ev-4508c4bb0e8c837e
+    - ev-9b06239e44b72cd2
+    - ev-24404835c0cc2be7
+  - gate: consensus
+    status: insufficient
+    reason: HN 426 分帖与社区讨论表明平台有一定关注，但无法确认该帖是否专门针对 Optima 而非 v5 改版或模型追踪；缺少 Optima 功能级的用户评价、采用数量或留存数据。
+    evidence_ids:
+    - ev-4508c4bb0e8c837e
+  - gate: model
+    status: insufficient
+    reason: 公开材料未显示 Optima 的定价页、订阅方案或按次计费方式；不清楚买方是个人开发者还是企业团队，也无法判断是否免费增值或按基准次数收费。
+    evidence_ids: []
+  - gate: truth
+    status: supported
+    reason: v5 架构将 60% 权重分配给私有测试集或保留答案，降低刷榜风险；平台持续追踪 Claude、Minimax、GPT 等多厂商模型并更新评分，交付链条可核实；自定义测试集由用户自行提供，结果可复现。
+    evidence_ids:
+    - ev-4508c4bb0e8c837e
+    - ev-eea56632755da0e1
+    - ev-9b06239e44b72cd2
+  next_validation: 检查 artificialanalysis.ai/optima 页面是否公布定价或订阅方案，以及 HN 426 分讨论帖中是否有用户描述用 Optima 替代自建 eval
+    脚本的具体反馈与使用频率。
+  market: ''
+  job: AI 应用开发者或 ML 工程师在新模型发布时，需要判断该模型是否适合自己正在构建的具体任务（如某类代码生成、特定领域问答），打开 Optima 输入自己场景的测试集，获取该场景下的模型评分排名。
+  job_en: When a new model releases, an AI application developer or ML engineer opens Optima, feeds in
+    their own use-case test set, and gets a scenario-specific model ranking to decide whether to switch.
+  pain: 公开排行榜使用通用测试集，无法反映'我的任务'上的真实表现；每次新模型发布都要手写评测脚本、准备测试数据、跑对比，重复劳动且容易遗漏新候选。
+  pain_en: Public leaderboards use generic test sets that don't reflect performance on 'my specific task';
+    every model release forces developers to hand-write eval scripts, prepare test data, and run comparisons—repetitive
+    and error-prone.
+  current_alternative: 自建 eval 脚本（用 LangChain、OpenAI evals 或手写 pytest 跑固定测试集），或手动阅读各模型发布博客做粗略判断，耗时约半天到一天每次，且无法覆盖后续每个新模型。
+  current_alternative_en: In-house eval scripts (LangChain, OpenAI evals, or hand-written pytest on a
+    fixed test set), or manually reading model release blogs for rough judgment; takes half a day to a
+    day per model and doesn't scale to every subsequent release.
+  usage_reason: （推断）相较自建脚本，Optima 把'准备测试集→跑模型→出评分→对比排名'压缩为一次输入即得结果，省去了每次新模型发布时重写适配代码的负担；对于需要频繁跟进模型更新的团队（AI
+    产品负责人、ML 工程师），这一省时优势使其在每次发布窗口期被反复打开。
+  usage_reason_en: (Inference) Compared to in-house scripts, Optima compresses 'prepare test set → run
+    model → score → rank' into a single input, removing the need to rewrite adapter code at every release.
+    For teams tracking model updates frequently (AI product leads, ML engineers), this time saving makes
+    it worth revisiting at each release window.

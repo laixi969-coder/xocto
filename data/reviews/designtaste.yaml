@@ -1,0 +1,48 @@
+- id: req-initial-designtaste-2026-12-13
+  project_slug: designtaste
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 解决的需求具体：AI 编码代理生成 UI 时缺乏设计判断，旧流程是开发者手动浏览设计站再口头描述，精度低且重复。designtaste 用人工筛选库 + MCP 协议替代描述环节，交付可确定（代理查询即得参考）。买方暂不明确，推断为独立开发者或小型前端团队。
+    evidence_ids:
+    - ev-a3ce003590aaf28a
+    - ev-0b48ec2ad267c0d5
+  - gate: consensus
+    status: supported
+    reason: 10 天内星标从 74 增至 347（约 4.7 倍），项目描述新增 agent design skill 说明在迭代，2 个 open issues 表明有真实用户互动。属早期采用信号，非大规模付费验证。
+    evidence_ids:
+    - ev-2a4b2512ed05a78b
+    - ev-a3ce003590aaf28a
+  - gate: model
+    status: insufficient
+    reason: 零认证开源 MCP 服务，未见定价页或收入模型。可能路径：托管层订阅、团队私有设计库、按席位收费。当前无公开付费证据，属于判断而非已验证事实。
+    evidence_ids:
+    - ev-a3ce003590aaf28a
+  - gate: truth
+    status: supported
+    reason: MCP 协议调用是确定性交付：代理发出查询即返回结构化设计参考，无安全或合规风险。curation 层是核心壁垒——筛选标准与更新频率决定质量，模型能力被抹平后 curation
+      仍在。
+    evidence_ids:
+    - ev-0b48ec2ad267c0d5
+    - ev-a3ce003590aaf28a
+  next_validation: 检查仓库是否新增付费托管层或团队功能，以及 issue 或 discussion 中是否出现生产环境部署反馈与调用量数据。
+  market: ''
+  job: 独立开发者或小型前端团队在使用 AI 编码代理（Cursor、Claude Code）生成网站或 UI 组件时，需要给代理提供设计风格参考
+  job_en: Indie developers or small frontend teams using AI coding agents (Cursor, Claude Code) to generate
+    websites or UI components need to supply the agent with design-style references
+  pain: 代理没有设计审美，生成的 UI 风格随意或千篇一律；开发者需手动浏览 Dribbble 再用自然语言描述风格，描述精度有限且每次重复劳动
+  pain_en: The agent has no design taste and produces arbitrary or generic UI; developers must browse
+    Dribbble manually and verbally describe style, with limited precision and repetitive effort
+  current_alternative: 开发者手动浏览设计站点，截图或口头向代理描述风格；或依赖通用大模型内置审美（通常偏保守且同质化）
+  current_alternative_en: Developers browse design sites manually, screenshot or verbally describe style
+    to the agent; or rely on generic LLM aesthetics (typically conservative and homogeneous)
+  usage_reason: 推断：相比口头描述风格，MCP 查询让代理直接获取结构化设计参考（配色、布局、组件风格），减少描述—误解—重新生成的循环；因此正在用 AI 代理写前端的独立开发者会优先接入以避免反复调
+    prompt。缺乏留存与复购数据，无法确认已形成长期工作流。
+  usage_reason_en: 'Inference: compared to verbal style description, MCP queries let the agent fetch structured
+    references (color, layout, component style), reducing the describe-misinterpret-regenerate loop; indie
+    devs using AI agents for frontend would adopt this to avoid repeated prompt-tuning. No retention or
+    repeat-use data to confirm long-term workflow integration.'

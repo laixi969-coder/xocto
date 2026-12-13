@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiX0FVX3lxTFBiLV9hZXl6WndI
 summary: AI智能体五级演进：从工具调用到自主反思的工程落地指南 CSDN
 first_seen: '2026-12-13T09:41:33Z'
 last_seen: '2026-12-13T09:41:33Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

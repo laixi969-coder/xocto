@@ -1,0 +1,47 @@
+- id: req-initial-google-ads-skills-2026-12-13
+  project_slug: google-ads-skills
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 替代具体的周巡检手工流程，痛点是重复数据整理与经验判断的时间成本，多账户场景下尤为突出。
+    evidence_ids:
+    - ev-eff6f7cc1fec6b62
+  - gate: consensus
+    status: insufficient
+    reason: 274 星标持续增长显示社区关注，但无代理机构或卖家公开采用案例，持续使用信号不足。
+    evidence_ids:
+    - ev-eff6f7cc1fec6b62
+  - gate: model
+    status: insufficient
+    reason: 开源 skills 无定价页，商业化路径（按账户收费、按报告份数、或嵌入代理机构 SaaS）未明确，判断非已验证事实。
+    evidence_ids:
+    - ev-eff6f7cc1fec6b62
+  - gate: truth
+    status: insufficient
+    reason: 审计建议的可执行性与账户实际表现改善无公开验证，Claude 输出质量随模型版本波动。
+    evidence_ids:
+    - ev-eff6f7cc1fec6b62
+  next_validation: 检索 公开代码仓库 issue 与 discussion 中是否有代理机构或卖家分享使用后账户 CPC、转化率等指标的实际变化数据。
+  market: ''
+  job: 代理机构投手或独立站运营在每周账户巡检时，需手动拉取搜索词报告、审查 Smart Bidding 出价策略、调整 Performance Max 商品组结构，完成一份可执行的优化清单。
+  job_en: Agency PPC specialists or independent-store operators, during weekly account audits, manually
+    pull search-term reports, review Smart Bidding strategies, adjust Performance Max product groups,
+    and compile an actionable optimization list.
+  pain: 手动逐账户拉数据、读报告、判断调整方向耗时且依赖个人经验；管理十个以上账户时重复劳动量大，新人上手周期长。
+  pain_en: Manually pulling data, reading reports, and judging adjustment direction per account is time-consuming
+    and experience-dependent; managing 10+ accounts creates heavy repetitive work and long onboarding
+    for newcomers.
+  current_alternative: 人工在 Google Ads 后台逐账户操作加 Excel 汇总加经验判断；部分代理机构用 Tableau 或 Looker Studio 做数据看板但不替代判断。
+  current_alternative_en: Manual per-account operations in the Google Ads console, Excel rollups, and
+    experience-based judgment; some agencies use Tableau or Looker Studio dashboards that do not replace
+    the decision step.
+  usage_reason: 推断：相比人工拉报告后凭经验判断，这套 skills 把读数据到识别异常到给出调整建议的中间步骤结构化交给 Claude 执行，减少投手在数据整理上的时间，因此管理多个账户的代理机构或同时运营多个独立站的卖家会选择它。无客户案例或留存数据，不能确认已嵌入日常流程。
+  usage_reason_en: 'Inferred: compared to manual report-pulling plus experience-based judgment, these
+    skills structure the read-data-to-flag-anomalies-to-recommend-adjustments middle steps for Claude
+    execution, reducing time PPC specialists spend on data compilation. Agencies managing multiple accounts
+    or sellers running several stores would choose it. No customer cases or retention data; daily workflow
+    adoption unconfirmed.'

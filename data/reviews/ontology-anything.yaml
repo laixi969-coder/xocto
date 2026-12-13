@@ -1,0 +1,43 @@
+- id: req-initial-ontology-anything-2026-12-13
+  project_slug: ontology-anything
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 多模态文档到验证本体是明确旧工作流，手工建模周期长且易错；HWP 支持指向韩国企业文档刚需
+    evidence_ids:
+    - ev-63164923f9c952d1
+  - gate: consensus
+    status: insufficient
+    reason: 443 星标属早期，未见企业客户案例或部署反馈，社区讨论规模有限
+    evidence_ids:
+    - ev-63164923f9c952d1
+  - gate: model
+    status: insufficient
+    reason: 开源免费工具，未见定价页或商业授权模式；买方可能是需私有化部署的企业，但无公开付费路径（判断，非已验证事实）
+    evidence_ids:
+    - ev-63164923f9c952d1
+  - gate: truth
+    status: insufficient
+    reason: 无公开部署验证结果或第三方评测；'verified'与'schema-grounded'的实际准确率未披露
+    evidence_ids:
+    - ev-63164923f9c952d1
+  next_validation: 开源仓库 issue 与 discussion 中是否出现企业用户描述实际部署场景、本体验证通过率或 schema 合规性结果
+  market: ''
+  job: 数据工程师在将多格式企业文档（合同 PDF、Office 报告、会议纪要音视频）纳入知识管理系统时，需要把非结构化内容转化为带 schema 约束的结构化本体
+  job_en: A data engineer ingesting multi-format enterprise docs (contract PDFs, Office reports, meeting
+    audio/video) into a knowledge system must convert unstructured content into schema-constrained structured
+    ontologies
+  pain: 手工建模本体耗时且易出错，多模态数据（音视频）几乎没有现成工具能自动抽取实体并附来源追溯
+  pain_en: Manual ontology modeling is slow and error-prone; multi-modal data (audio/video) has almost
+    no off-the-shelf tool that auto-extracts entities with source provenance
+  current_alternative: 专家手工编写 OWL/RDF 本体，或用通用 NLP 管线抽取后再人工校验，无统一工具覆盖 PDF+Office+HWP+音视频
+  current_alternative_en: Experts hand-write OWL/RDF ontologies, or run generic NLP pipelines then manually
+    verify; no unified tool covers PDF+Office+HWP+audio+video
+  usage_reason: 相较手工建模，该工具一次导入即输出 schema-grounded 本体并自动标注每个实体的来源文件与位置，将本体构建从数周专家工作压缩到小时级（推断：对文档密集且需审计追溯的企业有明确采用动机）；缺少客户案例与付费数据
+  usage_reason_en: 'Versus manual modeling, one import yields a schema-grounded ontology with per-entity
+    source attribution, compressing weeks of expert work to hours (inferred: clear adoption motive for
+    doc-intensive, audit-requiring enterprises); no customer cases or pricing data yet'

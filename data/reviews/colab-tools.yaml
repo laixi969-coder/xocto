@@ -1,0 +1,47 @@
+- id: req-initial-colab-tools-2026-12-13
+  project_slug: colab-tools
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 解决的是 Colab GPU 用户从终端切换到桌面管理的具体工作流：建隧道、查队列、挂 Drive、设自动关机。旧流程存在且痛点可感知（多步终端操作、WSL2 兼容性），属于便利性升级而非从零造需求。
+    evidence_ids:
+    - ev-6e130dc1e6fd142f
+    - ev-2514db5d74eeeb53
+  - gate: consensus
+    status: insufficient
+    reason: 开源仓库星标从 52 涨到 60（约 17 天），有少量社区关注但无用户反馈、客户案例或持续采用数据，无法判断是否形成稳定使用习惯。
+    evidence_ids:
+    - ev-653a386745ece9fa
+  - gate: model
+    status: insufficient
+    reason: 开源项目，未见定价页或付费层；谁付钱、如何变现（托管版、企业版、周边服务）在公开材料中未披露。这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-2514db5d74eeeb53
+  - gate: truth
+    status: insufficient
+    reason: 产品作为 CLI 的 GUI 封装，交付可靠性取决于 Colab 官方 API 稳定性与 GPU 排队策略；公开材料中无用户部署实测报告或故障记录，无法确认承诺的排队回退和自动关机是否在所有情况下确定性触发。
+    evidence_ids:
+    - ev-d304f3ea90f50c0f
+  next_validation: 官方仓库的 issue 区和 discussion 中是否出现非作者提交的功能请求、bug 报告或实际 ComfyUI/LLM 工作流部署截图。
+  market: ''
+  job: 在 Windows 或 Mac 上跑 ComfyUI、H3 或 LLM 代理的 Colab 用户，需要排队拿 GPU、建 SSH 隧道、同步 Drive 文件并在空闲时自动关机，目前靠终端逐条执行
+    google-colab-cli 命令完成。
+  job_en: Colab users on Windows or Mac running ComfyUI, H3, or LLM proxies must queue for a GPU, set
+    up an SSH tunnel, sync Drive files, and auto-shutdown idle sessions — currently done command-by-command
+    in a terminal via google-colab-cli.
+  pain: 终端流程需手动配 WSL2、逐条输入隧道与队列命令、人工盯 GPU 是否空闲；Windows 下路径和权限报错频繁导致返工，且没有图形面板一眼看到排队进度。
+  pain_en: The terminal flow requires manual WSL2 setup, typed tunnel and queue commands, and manual GPU-availability
+    checks. Windows path and permission errors cause frequent rework, and there is no visual panel showing
+    queue progress at a glance.
+  current_alternative: 直接在终端运行 google-colab-cli（Windows 需先装 WSL2），或纯用 Colab 网页端手动开关 runtime。
+  current_alternative_en: Running google-colab-cli in a terminal (WSL2 must be installed first on Windows),
+    or manually starting and stopping runtimes in Colab's web UI.
+  usage_reason: 推断：将原本 5–6 步终端操作收进一个桌面窗口，用点击替代键入，减少 Windows 下 WSL2 路径报错的返工；因此习惯图形界面、不想折腾终端的 Colab 用户会在第一次终端报错后选择它。缺少留存或复购证据，不能确认用户已将其留在日常流程中。
+  usage_reason_en: 'Inference: Bundles 5–6 terminal steps into one desktop window, replacing typed commands
+    with clicks and reducing rework from Windows WSL2 path errors. Colab users who prefer GUIs will likely
+    switch after their first terminal error. No retention or repeat-use evidence confirms long-term workflow
+    adoption.'

@@ -1,0 +1,47 @@
+- id: req-initial-captae-2026-12-13
+  project_slug: captae
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 工作流清晰：下载→本地归档→AI 检索。本地媒体与 AI 助手之间的断层是真实痛点，内容研究者和归档人员每天面对'文件在硬盘上但 AI 看不到'的问题。
+    evidence_ids:
+    - ev-72dfedecaae544bd
+  - gate: consensus
+    status: supported
+    reason: 约 17 天内 2,420 星、290 fork、日均 ~60 星稳定增长，说明 MCP＋本地媒体这一组合触发了开发者社区兴趣；但尚无用户评价或客户案例，持续采用证据仍缺。
+    evidence_ids:
+    - ev-ec86f6f325d00156
+    - ev-72dfedecaae544bd
+  - gate: model
+    status: insufficient
+    reason: 纯开源、无定价页、未见托管版或企业授权计划；买方（个人创作者 vs 研究团队 vs 内容公司）和付费路径均未在公开材料中体现，商业模式仍属判断而非事实。
+    evidence_ids:
+    - ev-72dfedecaae544bd
+  - gate: truth
+    status: supported
+    reason: 本地工具，文件落在磁盘上即可核验；MCP 接口可本地测试，交付确定性高；无安全合规敏感环节。
+    evidence_ids:
+    - ev-72dfedecaae544bd
+  next_validation: 检查 Captae 仓库是否发布付费版、托管版或企业部署文档；观察 issue 区是否出现'团队共享''SaaS 版''按库计费'等需求信号，以判断商业模式是否从开源工具转向结果收费。
+  market: ''
+  job: 内容创作者、研究者或独立开发者在本地积累了大量视频和图片素材后，需要让 AI 助手按关键词检索、筛选或引用这些素材，完成内容整理、字幕提取或报告撰写等任务。
+  job_en: Content creators, researchers, or indie developers who have accumulated large local video and
+    image libraries need an AI assistant to search, filter, or cite that media for curation, subtitle
+    extraction, or report writing.
+  pain: 本地媒体文件散落在各目录，无统一索引；要让 AI 助手查询'我有哪些关于 X 的视频'，目前只能手写脚本或逐文件翻找，MCP 接口刚起步，缺乏现成工具。
+  pain_en: Local media files are scattered across directories with no unified index; asking an AI assistant
+    'which of my videos cover topic X' currently requires hand-written scripts or manual browsing; MCP
+    tooling for media is still nascent.
+  current_alternative: 用 yt-dlp 等工具下载，文件夹手动归档；需要 AI 检索时手写 Python 脚本或逐个文件 grep 查找。
+  current_alternative_en: Download with yt-dlp or similar, archive in manual folder structure; when AI
+    retrieval is needed, hand-write Python scripts or grep through files one by one.
+  usage_reason: 推断：Captae 把下载、归档、MCP 暴露三步合并为一个本地应用，用户启用 MCP 服务后 AI 助手即可直接查询媒体库文件元数据，省去了自建索引脚本和手动桥接；适合希望让
+    AI 访问本地素材但不愿写胶水代码的创作者。
+  usage_reason_en: 'Inferred: Captae merges download, organize, and MCP exposure into one local app; once
+    the MCP service is enabled, an AI agent can query media file metadata directly, eliminating custom
+    indexing scripts and manual bridging. Suited to creators who want AI access to local assets without
+    writing glue code.'

@@ -23,7 +23,7 @@ summary: Astra 6.3 came out yesterday, and being a lover of 2d pixel art games, 
   dependencies and no pre-…
 first_seen: '2026-12-13T09:40:51Z'
 last_seen: '2026-12-13T09:40:51Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

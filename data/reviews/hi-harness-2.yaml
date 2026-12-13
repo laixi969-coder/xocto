@@ -1,0 +1,44 @@
+- id: req-initial-hi-harness-2-2026-12-13
+  project_slug: hi-harness-2
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 解决多步 AI 编码任务中代理丢失计划进度的痛点，用户需反复重新交代上下文；工作流结构清晰（输入：多步计划，动作：持久记忆+自动跟进，交付：无需手动续写的连续执行）。买方为使用上述代理的开发者或嵌入该层的平台。
+    evidence_ids:
+    - ev-e2aaf39fde533704
+    - ev-817d66873aaa3c60
+    - ev-3b19c8645332b489
+  - gate: consensus
+    status: insufficient
+    reason: 359 stars 且 48 小时内增长 81 星显示社区关注，但 star 是注意力指标而非持续采用证据；未见用户评价、部署案例或留存数据。
+    evidence_ids:
+    - ev-3b19c8645332b489
+  - gate: model
+    status: insufficient
+    reason: 开源免费，无公开定价页或企业授权模式；谁付费（个人开发者、嵌入平台、企业）尚未明确。
+    evidence_ids:
+    - ev-e2aaf39fde533704
+  - gate: truth
+    status: insufficient
+    reason: 73 个 open issues 表明活跃开发但存在未解决问题；未见独立评测或可复现报告验证其记忆可靠性与边界。
+    evidence_ids:
+    - ev-3b19c8645332b489
+  next_validation: 核验 hi-harness 仓库是否在未来 30 天内发布定价页、企业授权或客户部署文档；同时检查 Codex/Pi/OpenClaw 上游是否在官方扩展目录中引用该项目。
+  market: ''
+  job: 开发者在使用 Codex、Pi 或 OpenClaw 执行多步编码任务（跨文件重构、自动化部署）时，代理中途丢失已制定计划，需手动重新交代上下文和进度
+  job_en: Developers running multi-step coding tasks with Codex, Pi, or OpenClaw where the agent loses
+    the established plan mid-execution and the user must manually re-explain context and progress
+  pain: 多步任务中途代理忘记计划进度，用户被迫反复续写上下文，打断工作流且容易遗漏步骤
+  pain_en: The agent forgets plan progress mid-task, forcing repeated re-explanation, breaking flow and
+    risking missed steps
+  current_alternative: 手动在每次新会话中重新描述计划和已完成步骤，或依赖代理自带的有限上下文窗口
+  current_alternative_en: Manually re-describing the plan in each new session or relying on the agent's
+    limited built-in context window
+  usage_reason: hi-harness 在代理外层维护持久计划记录，每次调用自动恢复进度并跟进未完成步骤，用户无需手动续写（推断：基于产品描述的能力结构）。尚无用户反馈或客户案例证实持续使用，留存证据缺失。
+  usage_reason_en: 'hi-harness maintains a persistent plan record outside the agent, auto-restoring progress
+    and following up on incomplete steps so users skip manual re-explanation (inferred: based on described
+    capability). No user feedback or customer cases confirm sustained use; retention evidence is missing.'

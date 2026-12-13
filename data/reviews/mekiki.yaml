@@ -1,0 +1,47 @@
+- id: req-initial-mekiki-2026-12-13
+  project_slug: mekiki
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 解决具体任务：拉取前验证 OSS 包非仿冒且版本兼容；痛点刚性（agent 技能包激增、注册表无统一 anti-squat 机制）；现有替代为人工逐包比对，结构上成立（工作流推理）。
+    evidence_ids:
+    - ev-4eef9aaaef07aa3a
+  - gate: consensus
+    status: insufficient
+    reason: 137 星、9 天净增 62 表明早期社区关注，但无定价页、无客户案例、无留存数据；增速平稳非爆发，共识尚未形成。
+    evidence_ids:
+    - ev-4eef9aaaef07aa3a
+    - ev-cab2f8be20ea1ab5
+  - gate: model
+    status: insufficient
+    reason: 开源项目，未披露任何定价或商业模式；推断可能走 SaaS 审计报告或按席位收费，属判断非已验证事实。
+    evidence_ids:
+    - ev-4eef9aaaef07aa3a
+  - gate: truth
+    status: insufficient
+    reason: 无公开审计案例、无客户证言、无集成拦截记录；无法核验产品实际拦截过 slopsquatting 事件。
+    evidence_ids:
+    - ev-4eef9aaaef07aa3a
+  next_validation: 检查 mekiki 仓库是否新增 CI 集成模板（公开代码仓库 Actions 示例）或付费审计端点文档；若无，查看社区 discussion 中是否有团队报告实际拦截
+    slopsquatting 案例。
+  market: ''
+  job: AI 工程师或全栈开发者在搭建 agent 工作流时，面对从 npm/crates/pip 注册表拉取依赖的环节，需要确认目标包不是仿冒名（slopsquatting）且版本与当前运行时兼容。
+  job_en: An AI engineer or full-stack developer pulling dependencies from npm/crates/pip registries into
+    an agent workflow needs to confirm the target package is not a typosquatted impostor and is version-compatible
+    with the current runtime.
+  pain: 注册表缺乏统一的仿冒检测机制，agent 技能包数量激增后误拉恶意或过期包的概率上升；现有工具（npm audit、cargo audit）只查已知漏洞，不查命名仿冒。
+  pain_en: No unified anti-typosquatting check exists across registries; as agent skill packages multiply,
+    the odds of pulling a malicious or stale package rise. Existing tools (npm audit, cargo audit) flag
+    known CVEs but not name-squatting.
+  current_alternative: 手动搜索 公开代码仓库 Issues、包维护者主页和注册表元数据，逐个人工比对包名拼写、发布时间与源码哈希，耗时且易遗漏。
+  current_alternative_en: Manually searching public code repository issues, maintainer profiles, and registry
+    metadata to compare package spelling, publish timestamps, and source hashes — slow and error-prone.
+  usage_reason: 推断：相较手动逐包比对，mekiki 一次调用即返回结构化核验结论，把查一个包是否可信从约 10 分钟人工缩短到秒级；面向频繁引入新 OSS 技能的 agent 开发者，该步骤在每次新增组件时都会触发，有重复使用价值。尚无留存或付费证据。
+  usage_reason_en: 'Inferred: versus manual per-package comparison, mekiki returns a structured verdict
+    in seconds, cutting a ~10-minute check to near-instant. For agent developers who frequently add new
+    OSS skills, this step triggers on every new component, implying repeat use. No retention or payment
+    evidence yet.'

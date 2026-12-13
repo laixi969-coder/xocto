@@ -1,0 +1,43 @@
+- id: req-initial-machinas-ugc-studio-2026-12-13
+  project_slug: machinas-ugc-studio
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 四步代理流水线（拆解→脚本→蒙太奇→成片）对应 UGC 生产旧流程中的人工衔接环节，本地运行解决隐私痛点，结构上成立
+    evidence_ids:
+    - ev-a2644a29da4fb01b
+    - ev-cb270968e5ac0beb
+  - gate: consensus
+    status: insufficient
+    reason: 252 星、61 fork 属中等社区关注，但无用户案例、成片分享或 issue 讨论中的实际使用反馈
+    evidence_ids:
+    - ev-cb270968e5ac0beb
+  - gate: model
+    status: insufficient
+    reason: 开源免费，未见企业版定价或按条收费页面，买方与付费路径不明
+    evidence_ids:
+    - ev-a2644a29da4fb01b
+  - gate: truth
+    status: insufficient
+    reason: 无公开成片质量对比、交付稳定性数据或用户投诉记录，四个技能的实际输出效果仍待核验
+    evidence_ids:
+    - ev-b0dc3ddbfe6851bc
+  next_validation: 仓库 issue 与 discussion 中是否出现用户分享实际成片效果、剪辑瑕疵反馈或部署文档，可判断四个技能的交付质量与稳定性
+  market: ''
+  job: 营销团队或独立创作者在需要批量产出短视频或图文 UGC 时，手头有产品参考素材或竞品视频，要完成脚本撰写与剪辑合成
+  job_en: Marketing teams or solo creators who need to produce short-form video or UGC at scale, starting
+    from product reference assets or competitor videos, must complete scriptwriting and edit assembly
+  pain: 人工逐条拆解素材、写脚本、剪辑耗时且依赖个人剪辑技能；使用云端 SaaS 存在素材外泄顾虑
+  pain_en: Manual per-clip teardown, scripting, and editing is slow and skill-dependent; cloud SaaS tools
+    raise data-leak concerns for brand-sensitive assets
+  current_alternative: 手动拍摄加 Premiere 或剪映逐条剪辑，或付费 SaaS 视频生成工具（按条或按月收费）
+  current_alternative_en: Manual filming plus per-clip editing in Premiere or CapCut, or paid SaaS video
+    generators (per-clip or monthly subscription)
+  usage_reason: 推断：相比手动逐条制作，该工具将拆解、脚本、蒙太奇串成代理流水线，减少人工衔接与重复操作；本地运行免除上传顾虑，适合对数据敏感的品牌工作室。缺少留存与成片质量的用户反馈，持续采用尚未核验
+  usage_reason_en: 'Inferred: compared to manual per-clip production, the agent pipeline chains teardown,
+    scripting, and montage, cutting hand-off steps and repetition; local execution removes upload concerns
+    for brand-sensitive studios. Retention and output-quality user feedback remain unverified'

@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiU0FVX3lxTE1lNmlsUHg4TTlY
 summary: 融资三轮的AI明星公司被曝收入造假后停业，行业泡沫引热议 36Kr
 first_seen: '2026-12-13T09:41:33Z'
 last_seen: '2026-12-13T09:41:33Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

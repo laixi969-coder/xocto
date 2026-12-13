@@ -1,0 +1,44 @@
+- id: req-initial-operator-clipper-2026-12-13
+  project_slug: operator-clipper
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 每次直播都产生剪辑分发需求，手动回看加剪辑加上传耗时 2–4 小时，多数创作者跳过；产品一步替代三步，旧流程清晰可替代。
+    evidence_ids:
+    - ev-4093ec6c3f017f79
+  - gate: consensus
+    status: insufficient
+    reason: 5 天内星数 106→123，有社区兴趣但无用户评价、客户案例或付费数据，持续采用未证实。
+    evidence_ids:
+    - ev-5264515d44ffe423
+  - gate: model
+    status: insufficient
+    reason: 开源无定价页，Claude API 成本内嵌但未转嫁方式不明；无订阅、按条或席位计费披露。
+    evidence_ids:
+    - ev-5264515d44ffe423
+  - gate: truth
+    status: supported
+    reason: 检测→判断→剪辑→发布闭环完整，交付可确定；实时检测机制与 Claude 判断准确率尚无公开基准。
+    evidence_ids:
+    - ev-5264515d44ffe423
+  next_validation: 检查开源仓库 issue 与 discussion 中用户反馈的实际检测准确率，或部署文档是否说明支持的直播平台与输出规格。
+  market: ''
+  job: 游戏或技术类流主在每次 2–8 小时直播结束后，面对数小时录像，需挑选 10–30 个高光片段，剪辑成 30–90 秒短视频，再逐一分发到 YouTube Shorts、Instagram
+    Reels 和 TikTok。
+  job_en: After each 2–8 hour stream, a gaming or tech streamer must scrub hours of footage, pick 10–30
+    highlights, cut them into 30–90 s clips, and upload each to YouTube Shorts, Instagram Reels, and TikTok.
+  pain: 手动回看、剪辑和逐平台上传每次耗时 2–4 小时，多数创作者直接跳过或只发 1–2 条，短视频渠道长期欠产，增长引擎闲置。
+  pain_en: Manual scrubbing, editing, and per-platform uploading takes 2–4 hours per session; most creators
+    skip it or post 1–2 clips, leaving their short-form growth channel underfed.
+  current_alternative: 用 OBS、DaVinci 或 CapCut 手动回看录像找片段、剪辑加字幕，再逐个登录平台上传；或使用 Eklipse、Opus Clip 等后处理工具（面向播客与长视频，不覆盖直播实时场景）。
+  current_alternative_en: Manually scrub footage in OBS, DaVinci, or CapCut, hand-cut and caption clips,
+    then log into each platform to upload; or use post-hoc tools like Eklipse or Opus Clip (built for
+    podcasts and long videos, not live streams).
+  usage_reason: 推断：工具把「回看找片段」和「逐平台上传」两步合并为自动检测加自动发布，流主无需手动剪辑即可拿到已发布的短视频，因此每周 4 场以上、每场 3 小时以上的高频直播者最可能采用；尚无留存或复购数据，持续使用待观察。
+  usage_reason_en: 'Inference: the tool merges scrub-and-find and per-platform upload into auto-detect
+    plus auto-post, so streamers get published short videos without manual editing; high-frequency streamers
+    (4+ sessions/week, 3+ hrs each) are most likely adopters; no retention or repeat-use data yet.'

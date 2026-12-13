@@ -23,7 +23,7 @@ summary: Persistent Agent is a proactive, always-on, goal-oriented agent. Think 
   run in the background to take work off your plate. Built on Managed Deep Agents (MDA).
 first_seen: '2026-12-08T07:43:07Z'
 last_seen: '2026-12-13T09:40:55Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

@@ -1,0 +1,47 @@
+- id: req-initial-single-agent-loop-kit-2026-12-13
+  project_slug: single-agent-loop-kit
+  level: initial
+  reviewed_at: '2026-11-04T02:20:51Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 解决开发者搭建 LLM 智能体时手搓循环或过度引入多智能体框架的痛点；单循环参考实现降低架构设计步骤，循环结构是 agent 应用必要环节，痛点刚性。
+    evidence_ids:
+    - ev-af5630a7a062c2ed
+  - gate: consensus
+    status: insufficient
+    reason: 星标 20 天从 4 涨至 490 表明开发者关注，分叉 42 说明有二次开发，但开放 issue 为零，无法看到用户讨论、痛点反馈或持续采用与留存信号。
+    evidence_ids:
+    - ev-af5630a7a062c2ed
+    - ev-8f79ece118d432ff
+    - ev-fa75654611733505
+  - gate: model
+    status: insufficient
+    reason: 开源免费，未见定价页或收费模式；推断主要变现路径为模型 API 调用量或生态绑定，但无公开证据确认买方与付费路径。
+    evidence_ids:
+    - ev-af5630a7a062c2ed
+  - gate: truth
+    status: supported
+    reason: 单循环是成熟 agent 架构选择，套件交付确定（克隆即可运行）；但适用边界需开发者自行判断，工具沙箱与安全隔离仍需人工实现。
+    evidence_ids:
+    - ev-af5630a7a062c2ed
+  next_validation: 开源仓库 issue 区是否出现用户讨论（部署问题、工具兼容性、循环稳定性反馈）或第三方基于此套件的商用项目。
+  market: ''
+  job: AI 应用开发者在搭建需要工具调用的 LLM 智能体时，处理循环控制流、上下文管理与工具集成，要完成一个可运行的单 agent 决策闭环。
+  job_en: AI application developers building tool-calling LLM agents handle loop control flow, context
+    management, and tool integration to complete a runnable single-agent decision loop.
+  pain: 多智能体框架引入消息传递与协调开销，调试分布式状态成本高；手搓循环则缺乏经过验证的结构参考，容易在工具调用边界与上下文裁剪上反复返工。
+  pain_en: Multi-agent frameworks add message-passing and coordination overhead with expensive distributed-state
+    debugging; hand-rolling loops lacks a validated structural reference, causing repeated rework on tool-call
+    boundaries and context trimming.
+  current_alternative: 自行手搓循环逻辑，或引入多智能体编排框架（增加协调层与调试复杂度），或使用模型厂商 SDK 内置 agent 接口（绑定特定平台）。
+  current_alternative_en: Hand-rolling loop logic, adopting multi-agent orchestration frameworks (adding
+    coordination and debugging complexity), or using model-vendor SDK built-in agent interfaces (vendor
+    lock-in).
+  usage_reason: 相较手搓或多智能体框架，套件提供已测试的单循环骨架与工具调用处理，直接减少架构设计与循环调试步骤；推断开发者在调试过多智能体协调问题后会转向此简化路径，但缺少用户反馈确认持续采用。
+  usage_reason_en: Compared to hand-rolling or multi-agent frameworks, the kit provides a tested single-loop
+    skeleton with tool-call handling, directly reducing architecture design and loop-debugging steps;
+    inferred that developers who have debugged multi-agent coordination would adopt this simpler path,
+    but no user feedback confirms sustained adoption.

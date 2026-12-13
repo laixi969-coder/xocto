@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSnVhQXFBZndk
 summary: 'The prevalence of open models in AI: emerging trends and legal considerations Legal 500'
 first_seen: '2026-12-13T09:41:33Z'
 last_seen: '2026-12-13T09:41:33Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

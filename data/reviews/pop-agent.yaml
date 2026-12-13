@@ -1,0 +1,45 @@
+- id: req-initial-pop-agent-2026-12-13
+  project_slug: pop-agent
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 解决多编码代理共存时无法实时查看推理和中途纠偏的痛点，旧流程是终端 CLI 盲等，不解决的代价是任务走偏后浪费整轮执行时间。
+    evidence_ids:
+    - ev-f2cbad9a6b5ae884
+    - ev-08e2fc8d9ab15114
+  - gate: consensus
+    status: insufficient
+    reason: 三周 star 从 129 增至 168，增长平稳但未出现异常跳变；无用户评价、客户案例或部署数据可引用。
+    evidence_ids:
+    - ev-f2cbad9a6b5ae884
+    - ev-08e2fc8d9ab15114
+  - gate: model
+    status: insufficient
+    reason: 开源免费，无定价页或收费模式披露；价值在于节省监控与纠偏时间，谁付钱及付费路径尚不明确，此为判断非已验证事实。
+    evidence_ids: []
+  - gate: truth
+    status: supported
+    reason: 本地网页面板加引擎自身文件持久化，交付链路确定、无 SaaS 依赖、无数据丢失风险；功能边界清晰。
+    evidence_ids:
+    - ev-f2cbad9a6b5ae884
+  next_validation: 观察开源仓库讨论区是否出现具体多代理工作流使用反馈（如同时管理三个以上会话的记录），以及项目文档是否新增面向团队场景的部署说明。
+  market: ''
+  job: 同时运行两个以上编码代理（如 Claude Code 加 Codex）的开发者，在代理执行多步代码任务时需要实时查看推理过程并随时中断纠偏
+  job_en: Developers running two or more coding agents (e.g. Claude Code plus Codex) who need to watch
+    multi-step reasoning in real time and interrupt with corrections
+  pain: 终端里只能看到最终输出，代理跑十几分钟后无法确认是否走偏；想纠偏只能等跑完或强制终止，多引擎之间切换更碎片化
+  pain_en: Terminal shows only final output; after a 10-plus-minute agent run you cannot confirm it is
+    on track, correction means waiting or forced termination, and switching between multiple engines is
+    fragmented
+  current_alternative: 各代理自带的 CLI 输出或终端多路复用器，无统一可视化面板，无法中途插入纠正
+  current_alternative_en: Each agent's own CLI output or a terminal multiplexer, with no unified visual
+    panel and no mid-turn correction capability
+  usage_reason: 推断：相较终端 CLI，PopAgent 将推理流渲染为可视面板并支持中途插入文本纠正，把盲等结果变成边看边控，因此同时跑多引擎的开发者在需要快速纠偏时会打开它。尚无留存或复购证据。
+  usage_reason_en: 'Inferred: versus terminal CLI, PopAgent renders the reasoning stream into a visual
+    panel and allows mid-turn text correction, turning blind waiting into watch-and-steer; developers
+    running multiple engines would open it for quick course-correction. No retention or repeat-use evidence
+    yet.'

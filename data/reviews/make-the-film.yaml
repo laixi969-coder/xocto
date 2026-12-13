@@ -1,0 +1,46 @@
+- id: req-initial-make-the-film-2026-12-13
+  project_slug: make-the-film
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是「从开放简报到带同步音轨短片」的具体交付任务；痛点刚性——剪辑师排期与纯提示词不可控是真实瓶颈；技能将流程固化为可执行步骤，结构上成立（工作流推理）
+    evidence_ids:
+    - ev-ca51961df2424635
+  - gate: consensus
+    status: insufficient
+    reason: 812 星、82 fork 显示开发者社区关注，但无留存、复购或团队级部署证据；星标属注意力指标，不能证明持续工作流采用
+    evidence_ids:
+    - ev-ca51961df2424635
+    - ev-062e0b4e52f13703
+  - gate: model
+    status: insufficient
+    reason: 开源免费，无定价页，未见商业包装；谁付钱（客户、工作室还是创作者本人）未明。这是判断，不是已验证事实
+    evidence_ids:
+    - ev-ca51961df2424635
+  - gate: truth
+    status: insufficient
+    reason: 技能宣称同步音画交付，但无用户提交的成片样例或质量报告；0 open issues 为轻微正面信号，不足以证明交付可靠性
+    evidence_ids:
+    - ev-ca51961df2424635
+  next_validation: 查看该仓库 README 与 examples 目录中是否有用户提交的成片演示或可复现实测；观察是否有商业模板市场或 SaaS 将此类技能打包为付费服务
+  market: ''
+  job: 独立开发者或小团队创作者在制作产品发布视频、社交媒体动态短片时，拿到一份开放创意简报，需要拆解为场景序列并产出带同步音轨的完整短片
+  job_en: Solo developers or small creative teams producing product launch videos or social media motion
+    shorts, receiving an open creative brief and needing to decompose it into a scene sequence with synchronized
+    audio
+  pain: 传统流程需剪辑师在 NLE 中逐帧拼接画面并对齐音轨，排期 1-3 天；纯靠提示词让代理生成时，场景节奏和音画同步不可控
+  pain_en: Traditional flow requires an editor in a NLE to assemble scenes frame-by-frame and align audio
+    (1-3 day turnaround); ad-hoc prompting of an agent gives no control over scene pacing or audio-visual
+    sync
+  current_alternative: 外聘剪辑师在 Premiere 或 After Effects 中手动剪辑并混音，或让编码代理逐段生成代码片段再人工拼合
+  current_alternative_en: Outsourcing to a video editor in Premiere or After Effects for manual cutting
+    and mixing, or having a coding agent generate code snippets segment-by-segment for manual assembly
+  usage_reason: 该技能将简报到成片的步骤固化为代理可执行的工作流：自动拆场景、生成画面、合成音轨并同步，减少创作者在「怎么提示代理做视频」这一步的试错负担；推断：做 15-30 秒产品短片的独立开发者或市场团队会在不想排剪辑师档期时选用
+  usage_reason_en: 'The skill fixes the brief-to-film pipeline into an executable agent workflow: auto
+    scene decomposition, visual generation, audio synthesis and sync, reducing trial-and-error in prompting
+    an agent for video. (Inference) Solo devs or marketing teams making 15-30s product clips would adopt
+    it when avoiding editor scheduling'

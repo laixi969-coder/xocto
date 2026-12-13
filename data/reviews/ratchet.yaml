@@ -1,0 +1,51 @@
+- id: req-initial-ratchet-2026-12-13
+  project_slug: ratchet
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 指令文件模糊性导致编码代理误执行是真实且高频痛点；ratchet 将自然语言规则转为可校验的确定性约束，工作流结构上成立（推理，无客户案例）。
+    evidence_ids:
+    - ev-aa4c06c6356a8e36
+    - ev-f87f385ef453d605
+  - gate: consensus
+    status: insufficient
+    reason: 开源仓库星标两周内从 476 增至 540，显示一定社区关注，但无客户案例、无持续使用数据，星标属注意力信号而非采用证明。
+    evidence_ids:
+    - ev-aa4c06c6356a8e36
+    - ev-f87f385ef453d605
+  - gate: model
+    status: insufficient
+    reason: 未见定价页或商业模式；开源项目变现路径未明确（判断，非已验证事实），可能为开放核心或按仓库收费，暂无法判定买方。
+    evidence_ids:
+    - ev-aa4c06c6356a8e36
+  - gate: truth
+    status: supported
+    reason: 问题刚性成立：指令文件错误直接导致代理误操作；ratchet 交付可定位的校验报告，结果可核对。是否长期嵌入工作流仍缺留存证据。
+    evidence_ids:
+    - ev-4154c5141882e4f5
+    - ev-ff543f3484641e4a
+  next_validation: ratchet 是否上线付费层级或企业版定价页，或出现团队级客户案例说明其在 CI 流水线中的实际部署与重复使用。
+  market: ''
+  job: 使用编码代理（如 Claude Code）的开发者或 DevOps 团队，在编写或修改 CLAUDE.md、AGENTS.md 等指令文件后，需要确认这些自然语言规则是否会被代理正确解析执行。
+  job_en: Developers or DevOps teams using coding agents who write or modify instruction files (CLAUDE.md,
+    AGENTS.md) and need to verify that natural-language rules will be parsed and executed correctly by
+    the agent.
+  pain: 指令文件是自由文本，规则冲突、条件缺失或措辞歧义只能靠人工反复试读发现；一旦漏检，编码代理可能在生产代码中执行错误操作，排查成本远高于预防。
+  pain_en: Instruction files are free-text; rule conflicts, missing conditions, or ambiguous wording can
+    only be caught by manual re-reading. A missed check means the agent may execute wrong operations in
+    production code, with debugging cost far exceeding prevention.
+  current_alternative: 开发者手动逐行审读指令文件，依赖经验和多次试跑编码代理来发现规则缺陷；部分团队在 CI 中跑代理干跑观察输出，但无法定位具体哪条规则有问题。
+  current_alternative_en: Developers manually review instruction files line by line, relying on experience
+    and repeated agent dry-runs to spot rule defects. Some teams run agent dry-runs in CI to observe output
+    but cannot pinpoint which specific rule is faulty.
+  usage_reason: 相较人工审读和干跑试错，ratchet 将指令文件解析为确定性规则后自动校验，把发现缺陷这一步从数小时反复试跑压缩为一次静态扫描并定位到具体行（推断：基于产品能力和任务结构判断）。使用编码代理的
+    DevOps 团队在指令文件变更频繁、代理行为需可审计时会选择它。缺少留存或复购数据，长期嵌入工作流的证据待观察。
+  usage_reason_en: 'Compared to manual review and trial-and-error dry-runs, ratchet parses instruction
+    files into deterministic rules and auto-validates them, compressing defect discovery from hours of
+    repeated runs into a single static scan with line-level location (inference: based on product capability
+    and task structure). DevOps teams with frequent instruction changes or audit requirements would choose
+    it. Retention and repeat-usage evidence is not yet available.'

@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHVXVVY1hzR3Q3
 summary: AI应用落地：从语音知识库到端侧TTS的规模化之路 CSDN
 first_seen: '2026-12-13T09:41:33Z'
 last_seen: '2026-12-13T09:41:33Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

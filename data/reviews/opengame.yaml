@@ -1,0 +1,45 @@
+- id: req-initial-opengame-2026-12-13
+  project_slug: opengame
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决短游戏与可玩广告从设计到上架的量产瓶颈：用户拿到可直接提交平台审核的包体，而非需自行再加工的中间件。旧流程（手动 Unity 开发 + 逐平台打包）已具体还原，结构上成立。
+    evidence_ids:
+    - ev-58a1f022b7f48cba
+  - gate: consensus
+    status: supported
+    reason: 约 2.5 周 6,795 星、1,025 fork、166 open issue，增长曲线（6126→6795）持续且未出现异常断崖，社区讨论量与功能复杂度匹配。
+    evidence_ids:
+    - ev-58a1f022b7f48cba
+    - ev-0e1af258cf691e04
+  - gate: model
+    status: insufficient
+    reason: 开源免费，未见 SaaS 定价层或按量计费模型。价值可能落在节省的人力成本（少雇开发、提买量产能），但谁付费、付多少，公开材料未披露。这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-58a1f022b7f48cba
+  - gate: truth
+    status: supported
+    reason: 交付物可核验：100+ 模板源码可审查，9 家广告网络提交接口可实测，各平台包体格式有公开规范。最终上架仍依赖平台审核，人工确认环节明确。
+    evidence_ids:
+    - ev-58a1f022b7f48cba
+  next_validation: 检查 opengame 仓库 issue 与 discussion 中是否出现已上架游戏或已提交可玩广告的部署报告；在微信小游戏商店或抖音游戏中心检索是否出现标注 AI
+    生成或 opengame 出品的游戏，确认从开发到上架的闭环是否真实跑通。
+  market: ''
+  job: 独立游戏开发者或社交游戏工作室，在需要批量产出微信/抖音小游戏或可玩广告时，处理游戏设计规格与现有模板素材，要完成从创意到可上架包体的全流程。
+  job_en: Indie game devs or social-game studios, when batch-producing WeChat/Douyin mini-games or playable
+    ads, work from design specs and existing templates to deliver a shippable build end-to-end.
+  pain: 传统流程需在 Unity/Unreal 中手动编码、测试、按平台规则重新打包，一款简单小游戏也要 1–3 周；买量团队每月需数十支可玩广告素材，手工产能严重不足。
+  pain_en: Legacy workflow requires manual coding in Unity/Unreal, testing, and per-platform repackaging;
+    even a simple mini-game takes 1–3 weeks. UA teams need dozens of playable-ad creatives monthly, far
+    exceeding manual capacity.
+  current_alternative: 手工 Unity/Unreal 开发；轻量引擎（Cocos、Construct、GDevelop）配合人工脚本；可玩广告用专用引擎或 Unity 模板手动修改。
+  current_alternative_en: Manual Unity/Unreal dev; lightweight engines (Cocos, Construct, GDevelop) with
+    hand-written scripts; playable ads via dedicated engines or manual Unity template edits.
+  usage_reason: 相较手工开发，opengame 用编码代理直接改写 100+ 套已验证模板的逻辑与素材，省掉从零搭项目结构和逐平台适配打包两步；对需月产 10+ 款短游戏的发行方或批量产出可玩广告的买量团队，单款周期从周级压到天级（推断）。
+  usage_reason_en: Versus manual dev, opengame lets coding agents rewrite 100+ validated templates, eliminating
+    scratch project setup and per-platform packaging. For publishers shipping 10+ short games monthly
+    or UA teams batch-producing playable ads, per-title cycle drops from weeks to days (inferred).

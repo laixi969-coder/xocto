@@ -22,7 +22,7 @@ summary: Standard carriers are writing AI out of their policies, E&S is coming t
   Business
 first_seen: '2026-12-13T09:41:33Z'
 last_seen: '2026-12-13T09:41:33Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

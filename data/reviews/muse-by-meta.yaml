@@ -383,3 +383,49 @@
   usage_reason: 缺少功能、输入、交付与定价信息，无法说明它相较旧做法减少了哪一步负担；此处不作推断。
   usage_reason_en: With no feature, input, delivery or pricing information, there is no basis to say which
     step of the old process it removes; no inference is made here.
+- id: req-initial-muse-by-meta-2026-12-13
+  project_slug: muse-by-meta
+  level: initial
+  reviewed_at: '2026-12-13T09:41:33Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 通过连接多款主流 SaaS 承揽跨工具后台杂务，满足小微商户缺乏专职运营的人力痛点，价值结构成立。
+    evidence_ids:
+    - ev-e7972a1f737f97f5
+  - gate: consensus
+    status: supported
+    reason: 接入 Messenger 渠道并在韩国首日获取 27 万用户，但台湾出现的盗号担忧表明信任与安全共识仍有阻力。
+    evidence_ids:
+    - ev-1a460a4d3d849a5b
+    - ev-6d577c8b0bb2dfd7
+    - ev-710619ac051bf532
+  - gate: model
+    status: insufficient
+    reason: 目前属于平台生态扩展与留存工具，推测未来靠企业高级功能或广告变现，但公开资料尚无明确订阅或抽成定价。
+    evidence_ids:
+    - ev-e7972a1f737f97f5
+  - gate: truth
+    status: challenged
+    reason: 后台自主执行涉及敏感财务与客户数据，台湾出现的账户劫持报道暴露了高权限代理在安全交付上的严峻挑战。
+    evidence_ids:
+    - ev-710619ac051bf532
+    - ev-e7972a1f737f97f5
+  next_validation: 跟踪 Meta 官方针对企业版连接器安全机制的技术更新及后续公开的商业化定价页面。
+  market: ''
+  job: 中小微企业主与个体商户在日常运营中，跨 Shopify、HubSpot、Xero 等多个孤立软件核对订单、同步营销信息并处理客户沟通。
+  job_en: Small business owners and solo entrepreneurs check orders, sync marketing info, and handle customer
+    communications across siloed SaaS apps like Shopify, HubSpot, and Xero.
+  pain: 跨多平台频繁切换与手动搬运数据耗费精力，非工作时间无人值守易漏掉营销与运营节点，但全职雇员成本过高。
+  pain_en: Constant context switching and manual data syncing across platforms consume time, while hiring
+    full-time staff to monitor operations around the clock is cost-prohibitive.
+  current_alternative: 经营者手动在各 SaaS 平台间切换录入，使用 Zapier 搭建基础同步规则，或借助平台内嵌的简单自动化脚本。
+  current_alternative_en: Business owners manually toggle between SaaS apps to copy data, set up basic
+    rules via Zapier, or rely on built-in native automated scripts.
+  usage_reason: 推断用户选择它是因其直接嵌入 Messenger 等高频通讯界面，且能自主后台串联 Xero、HubSpot 等多系统数据生成待审批项，降低小企业主的跨应用操作负担；首日
+    27 万用户主要反映分发触达能力，长期留存仍待检验。
+  usage_reason_en: Inferred that users adopt it because it embeds directly into familiar chat surfaces
+    like Messenger and autonomously aggregates multi-SaaS workflows into approvals; the 270k day-one users
+    reflect distribution reach rather than verified retention.

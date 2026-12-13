@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBocFJwanNBX2pj
 summary: 美股为何急跌后迅速企稳：AI融资链断裂倒逼加息，牛市寿命几何- 资本市场 BT财经
 first_seen: '2026-12-13T09:41:33Z'
 last_seen: '2026-12-13T09:41:33Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

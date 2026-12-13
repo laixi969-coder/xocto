@@ -1,0 +1,48 @@
+- id: req-initial-agent-demos-2026-12-13
+  project_slug: agent-demos
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 解决多编码代理选型时缺乏标准化对比材料的痛点；痛点真实但强度中等，不采用代价主要是多花数小时自建对比脚本。
+    evidence_ids:
+    - ev-cedcd3b5fb94fe91
+    - ev-0220b31302a327fd
+  - gate: consensus
+    status: supported
+    reason: 4周星标从186增至359（+93%），社区对代理对比有持续兴趣；但属一次性参考，无复访或订阅行为证据，不能推断持续采用。
+    evidence_ids:
+    - ev-cedcd3b5fb94fe91
+    - ev-a4d49ca4ddcc8c41
+  - gate: model
+    status: insufficient
+    reason: 无定价、无商业模型、无客户案例；买方路径未明确，（推断）可能以评测内容或服务形式收费，但公开材料未验证。
+    evidence_ids:
+    - ev-a4d49ca4ddcc8c41
+  - gate: truth
+    status: supported
+    reason: 交付物为固定提示词与各模型输出文件，可直接核验，承诺与交付一致；不涉及安全或人工审批边界。
+    evidence_ids:
+    - ev-c25dbc21515c0ae1
+    - ev-7c3cd8cfd802c878
+  next_validation: 仓库是否新增按行业任务的专项评测集或可复用对比脚本，以及是否有团队在选型文档中公开引用其结果。
+  market: ''
+  job: 技术团队负责人或资深开发者在启动新项目或更换编码代理时，需要在一周内向团队交付'用哪个模型/代理'的选型结论
+  job_en: A tech lead or senior developer starting a new project or switching coding agents must deliver
+    a one-week model/agent selection recommendation to the team
+  pain: 逐个模型手动跑同一任务再对比输出耗时数小时，且各代理的提示词格式和上下文窗口不同，缺乏统一基准；博客和论坛的对比文章时效性差，无法覆盖最新模型
+  pain_en: Manually running the same task across each model takes hours, and different agents have varying
+    prompt formats and context windows with no unified baseline; blog comparisons age quickly and miss
+    the latest models
+  current_alternative: 自建对比脚本：手动为每个代理写适配的提示词，逐一运行，截图记录输出，最后写对比文档；或依赖零散的技术博客与社区帖子
+  current_alternative_en: 'Building a custom comparison script: manually adapting prompts for each agent,
+    running them one by one, screenshotting outputs, then writing a comparison doc; or relying on scattered
+    tech blogs and community posts'
+  usage_reason: （推断）相较自建脚本需数小时且每次新模型发布都要重跑，此仓库提供即取即用的标准化样例，省去适配与运行环节；技术决策者在'快速出结论、不深度定制'的场景下会选择直接参考其输出，而非从零搭建对比环境。缺少留存或复访证据。
+  usage_reason_en: (Inferred) Versus building a custom script that takes hours and must be rerun for each
+    new model, this repo provides ready-to-use standardized samples, eliminating adaptation and execution
+    steps; tech decision-makers in a quick-conclusion scenario would reference its outputs directly. No
+    retention or revisit evidence available.

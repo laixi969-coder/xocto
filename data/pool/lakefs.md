@@ -1,6 +1,6 @@
 ---
 slug: lakefs
-name: lakefs
+name: lakeFS
 builder: versionninja
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount
 summary: LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage
 first_seen: '2026-12-13T09:40:51Z'
 last_seen: '2026-12-13T09:40:51Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:
@@ -34,7 +34,7 @@ sightings:
   kind: news
 ---
 
-# lakefs
+# lakeFS
 
 LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage
 

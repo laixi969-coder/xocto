@@ -1,0 +1,43 @@
+- id: req-initial-yuejuan-ai-2026-12-13
+  project_slug: yuejuan-ai
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决教师与运营人员在主观题批改环节的耗时与一致性问题：LLM 接收题目与答卷，输出初评分数与批注，人工复核定稿；旧流程是逐份人工阅读打分，痛点刚性。
+    evidence_ids:
+    - ev-69c0613ceb42e742
+  - gate: consensus
+    status: insufficient
+    reason: 5 天内 star 从 51 增至 67 显示轻度社区关注；但 0 fork、0 issue、无用户评价或部署案例，尚未形成使用共识。
+    evidence_ids:
+    - ev-8bf6a440abcba416
+    - ev-a98e2238c70aa32b
+  - gate: model
+    status: insufficient
+    reason: 未见定价页、付费路径或收费模式；推断可能面向平台方按批改量或席位收费（to B），但属判断，非已验证事实。
+    evidence_ids: []
+  - gate: truth
+    status: supported
+    reason: 批改的第一性目标是给出可追溯分数与批注；LLM 初评+人工复核使交付可确定，人工边界清晰；风险在主观题评分标准模糊时 LLM 一致性仍有限。
+    evidence_ids:
+    - ev-69c0613ceb42e742
+  next_validation: 检查仓库是否新增部署文档、示例输出截图或 README 中支持题型列表；关注是否出现非 14-crypto 用户的 fork 或 issue 讨论。
+  market: ''
+  job: K12或高校教师在期末/模拟考后，面对成百上千份作文或简答题卷，需逐份阅读、对照评分标准打分并写批注。
+  job_en: K-12 or university teachers face hundreds of essays or short answers after final/mock exams
+    and must read each, score against rubrics, and write annotations.
+  pain: 人工批改主观题耗时长、一致性差；期末集中阅卷期教师需连续数日高强度工作，平台运营方则需临时雇人，成本与质量均难控。
+  pain_en: Manual subjective grading is slow and inconsistent; during exam season teachers work consecutive
+    days at high intensity, and platform operators must hire temporary graders, struggling with cost and
+    quality.
+  current_alternative: 教师人工逐份批改，或平台运营方临时雇佣兼职教师集中阅卷；部分平台已有规则引擎但仅覆盖客观题。
+  current_alternative_en: Teachers grade manually one by one, or platform operators hire part-time teachers
+    for batch grading; some platforms have rule engines covering only objective questions.
+  usage_reason: 推断：相较人工逐份批改，该工具让 LLM 先完成初评与批注，教师只需复核修正，将单份作文批改时间从 5–8 分钟压到 1–2 分钟；因此期末集中阅卷期的教师或平台运营方会选用它。尚无留存或复购证据。
+  usage_reason_en: 'Inferred: vs. manual grading, the tool lets an LLM produce a first-pass score and
+    notes so teachers only review and correct, cutting per-essay time from 5–8 min to 1–2 min; teachers
+    or operators during exam season would adopt it. No retention or repeat-use evidence yet.'

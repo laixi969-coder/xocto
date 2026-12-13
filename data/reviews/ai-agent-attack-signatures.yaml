@@ -1,0 +1,45 @@
+- id: req-initial-ai-agent-attack-signatures-2026-12-13
+  project_slug: ai-agent-attack-signatures
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: AI 代理正将渗透测试从人工转为自动化，65 个框架中 55 个不留目标端指纹这一审计结果直接量化了检测缺口；安全团队若不上线针对性签名，将持续漏检 AI 代理流量。此为工作流结构推理，非用户口述痛点。
+    evidence_ids:
+    - ev-90907e44d70af6d2
+  - gate: consensus
+    status: insufficient
+    reason: 仓库 76 星且近五日持续增长（55→76），说明安全研究社区有关注；但无 SOC 团队公开部署案例、无用户评价、无企业引用，共识停留在学术/开源阅读层，未进入生产采用。
+    evidence_ids:
+    - ev-57d3a261d588ee26
+  - gate: model
+    status: insufficient
+    reason: 纯开源研究仓库，无定价页、无商业实体、无付费路径描述。买方可能是安全工具厂商（采购签名集）或 SOC 外包服务商（嵌入服务），但公开材料中均未出现，此为判断非已验证事实。
+    evidence_ids:
+    - ev-90907e44d70af6d2
+  - gate: truth
+    status: supported
+    reason: 审计方法透明：逐一枚举 65 个框架、在目标端抓包验证指纹存在性，结果可复现。但
+    evidence_ids:
+    - ev-90907e44d70af6d2
+  next_validation: 检查该仓库是否出现安全工具厂商或 SOC 服务商的 PR/issue 引用其签名集，或是否有企业安全团队发布部署文档与检出率数据；若三个月内仍无生产环境引用，则信号停留在学术/开源层面。
+  market: ''
+  job: 企业安全运营团队（SOC 分析师）在处理告警队列时，需逐条判断未知入站流量来自人工渗透测试、合法扫描器还是 AI 自动化攻击代理，以决定是否阻断或上报。
+  job_en: SOC analysts triaging alert queues must classify each unknown inbound stream as human pentest,
+    legitimate scanner, or AI-automated attack agent, then decide whether to block or escalate.
+  pain: 65 个主流渗透框架中 55 个不在目标端留下可归属指纹，现有 WAF/SIEM 签名规则无法区分 AI 代理与人工操作，告警噪声大且漏检率高。
+  pain_en: 55 of 65 major penetration frameworks leave no attributable fingerprint at the target, so existing
+    WAF/SIEM signature rules cannot distinguish AI agents from human operators, producing high alert noise
+    and missed detections.
+  current_alternative: 安全团队依赖人工流量分析、通用 IDS/IPS 规则集和厂商默认签名包，对 AI 代理特有的请求节奏、工具调用序列和会话模式缺乏针对性覆盖。
+  current_alternative_en: Security teams rely on manual traffic analysis, generic IDS/IPS rule sets, and
+    vendor default signature packs, which lack targeted coverage of AI-agent-specific request cadence,
+    tool-call sequences, and session patterns.
+  usage_reason: 推断：相较旧的人工排查和通用签名，该项目提供的 10 个可归属指纹签名可直接嵌入现有 SIEM 规则库，把 85% 无法区分的流量缩小为 15% 可识别子集，减少分析师逐包审查时间；但尚无客户部署案例证明生产环境中的实际检出率。
+  usage_reason_en: 'Inferred: compared with manual triage and generic signatures, the 10 attributable
+    fingerprint signatures can be dropped into existing SIEM rule sets, narrowing the 85% unclassifiable
+    traffic to a 15% identifiable subset and reducing per-packet review time; no customer deployment case
+    yet confirms real detection rates in production.'

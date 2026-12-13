@@ -3,31 +3,41 @@ slug: granola
 name: Granola
 builder: ''
 category: AI + 效率
-summary_zh: 候选资料只说明 Granola 从会议记录与转写的个人工具转向企业知识层，具体在哪个会议节点打开、AI 接收什么音频或文本、产出什么交付均未提供，具体流程或交付仍待核验。
-inspiration: 趋势是会议记录类工具不再只卖个人效率，而是把会议内容沉淀成企业可检索的知识资产，卖点从“记下来”变成“以后能查到”。切入可看中小专业服务团队，把客户会议沉淀为可复用的项目档案；但该产品转向后的具体交付与收费未披露，不宜照搬。
-summary_en: The candidate material only says Granola is moving from an individual meeting-note and transcription
-  tool toward an enterprise knowledge layer; the meeting step where it is opened, the audio or text the
-  AI receives and the deliverable are not provided, so the concrete workflow and output still need verification.
-inspiration_en: The trend is that meeting-note tools no longer sell only personal productivity but turn
-  meeting content into a searchable enterprise knowledge asset, shifting the pitch from capturing to later
-  retrieval. A possible entry point is small professional-services teams turning client meetings into
-  reusable project records; the post-pivot deliverable and pricing are undisclosed and should not be copied.
+summary_zh: 团队负责人或成员在例会中打开 Granola，录音与转录实时进行；AI 将语音结构化为要点、行动项和决议，用户可手动口述补充。交付物是一份可搜索、可共享的结构化纪要，关键结论仍需人工确认后再分发。
+inspiration: 趋势：会议记录工具正从转写摘要升级为组织知识层，语音输入成为标配入口。切入：不拼转写精度，而从「会后五分钟自动产出可执行行动清单并推送给执行人」这一交付节点切入，面向 SaaS
+  销售团队和咨询交付，按份收费而非按月订阅。
+summary_en: Team leads open Granola during regular meetings for real-time audio capture and transcription;
+  AI structures speech into key points, action items, and decisions, with manual dictation supplements.
+  The deliverable is a searchable structured note; users still confirm key conclusions before distribution.
+inspiration_en: 'Trend: meeting-note tools are upgrading from transcription to organizational knowledge
+  layers, with voice input becoming the default entry. Entry: skip the transcription-accuracy race; instead,
+  charge at the delivery node—auto-produce an executable action checklist within five minutes post-meeting
+  and push it to the assignee. Target SaaS sales and consulting delivery, pricing per record rather than
+  per-seat.'
 priority_review: false
-project_type: ai_transformation
+project_type: new_application
 industries:
-- 企业服务
-- 专业服务
+- 知识工作
+- 企业协作
 industries_en:
-- Business Services
-- Professional Services
+- knowledge work
+- enterprise collaboration
 jobs:
-- 会议记录与知识管理
+- 项目经理
+- 销售团队
+- 咨询顾问
+- 创业者
 jobs_en:
-- Meeting Notes and Knowledge Management
+- project managers
+- sales teams
+- consultants
+- founders
 regions:
 - 美国
+- 全球
 regions_en:
 - United States
+- Global
 open_source: false
 url: https://www.granola.ai/
 canonical_url: https://granola.ai
@@ -38,7 +48,7 @@ summary: Named to Madrona's 2026 Intelligent Applications 40 (Mid stage). Granol
   where individual-productivity products are racing to become enterprise knowledge layers.
 first_seen: '2026-08-31T15:00:01+00:00'
 last_seen: '2026-10-30T01:59:08Z'
-status: pending_filter
+status: queued
 sources:
 - ia40
 - marketfeeds

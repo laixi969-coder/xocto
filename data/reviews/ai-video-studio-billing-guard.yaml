@@ -1,0 +1,46 @@
+- id: req-initial-ai-video-studio-billing-guard-2026-12-13
+  project_slug: ai-video-studio-billing-guard
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 痛点具体可核验：跨境卡被拒、多账号连坐、忘记取消均为创作者真实遭遇；USDT 虚拟卡按订阅周期绑额度的结构直接对应每个痛点，此为工作流推理。
+    evidence_ids:
+    - ev-23c1632652e3ed99
+    - ev-ce1f30121ebe4518
+  - gate: consensus
+    status: insufficient
+    reason: 43 星来自营销内容仓库而非产品仓库；无独立用户评价、社区讨论或采用数据，无法判断是否有人持续使用。
+    evidence_ids:
+    - ev-23c1632652e3ed99
+    - ev-cb652d6714e43f96
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、费率或收入模式；USDT 虚拟卡可能按交易抽佣或月费，买方为创作者本人，但付费路径未公开。
+    evidence_ids:
+    - ev-23c1632652e3ed99
+  - gate: truth
+    status: insufficient
+    reason: 风控规避与多账号隔离为产品自述，无独立实测或用户案例证实虚拟卡确能绕过目标平台结账风控。
+    evidence_ids:
+    - ev-cb652d6714e43f96
+    - ev-0a43f2a0f5072683
+  next_validation: CoreGold 官方定价页或费率说明，以及至少一条独立用户反馈确认虚拟卡在 Sora、Runway 或 Midjourney 结账时未被风控拦截
+  market: ''
+  job: 非美区创作者或研究者，本卡被跨境风控拒绝，需为 Sora、Runway Gen-3、Midjourney 等月费 20–50 美元工具完成订阅支付
+  job_en: Non-US creators or researchers whose local cards are rejected by cross-border risk controls,
+    needing to complete monthly $20–50 subscriptions for Sora, Runway Gen-3 or Midjourney
+  pain: 本卡无法直连海外平台；多账号共用一张卡时一次风控冻结导致全部连坐停用；订阅忘记取消产生无意识扣费
+  pain_en: Local cards cannot directly pay overseas platforms; sharing one card across accounts means
+    a single freeze cascades to all; forgotten renewals cause unauthorised charges
+  current_alternative: 找海外朋友代付、到境外银行开副卡（周期数天到数周）、手动记日历避免忘记取消
+  current_alternative_en: Ask a friend abroad to pay, open a secondary card at a foreign bank (days to
+    weeks), manually track a calendar to avoid forgotten renewals
+  usage_reason: 推断：CoreGold 用 USDT 虚拟卡按订阅周期锁定额度，替代「找海外朋友代付或开境外副卡」等待数天到数周的旧步骤；多账号各绑一张卡降低连坐风险，到期提醒减少无意识扣费。缺少独立用户反馈证实风控规避确实有效。
+  usage_reason_en: 'Inferred: CoreGold''s USDT virtual card locked per subscription cycle replaces the
+    days-to-weeks wait of asking a foreign friend or opening an offshore card; per-account cards reduce
+    cascade-freeze risk, expiry reminders reduce forgotten charges. No independent user feedback yet confirms
+    risk-evasion actually works.'

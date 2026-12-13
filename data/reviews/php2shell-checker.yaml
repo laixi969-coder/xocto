@@ -1,0 +1,46 @@
+- id: req-initial-php2shell-checker-2026-12-13
+  project_slug: php2shell-checker
+  level: initial
+  reviewed_at: '2026-11-10T04:07:38Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: PHP shell 注入检测是刚性安全需求，痛点明确（通用 SAST 误报多、手工审计慢）。但公开材料仅凭仓库名称与星数，无法确认工具的具体检测逻辑、覆盖范围及是否引入 AI，交付确定性待核验。
+    evidence_ids:
+    - ev-b3d6b807acdb8a2b
+  - gate: consensus
+    status: insufficient
+    reason: 11 天内星数仅增长约 20（日均 ~2），属平稳社区关注而非爆发式采用；无用户评价、issue 讨论或客户案例可见，无法判断是否已嵌入团队日常审计流程。
+    evidence_ids:
+    - ev-799c6a0d5281618a
+    - ev-b3d6b807acdb8a2b
+  - gate: model
+    status: insufficient
+    reason: 开源项目未见定价页或商业模型说明；若存在 SaaS 版或按次计费服务，买方可能是中小企业的 DevSecOps 团队，但公开材料未披露，此为判断而非已验证事实。
+    evidence_ids:
+    - ev-b3d6b807acdb8a2b
+  - gate: truth
+    status: insufficient
+    reason: 无法核验检测准确率、误报率、对动态拼接等复杂模式的支持程度，亦无独立基准测试或部署文档。承诺能否确定性交付仍为未知。
+    evidence_ids:
+    - ev-b3d6b807acdb8a2b
+  next_validation: 核验该仓库的 README、检测文档或 CI 集成指南，确认是否使用 AI/语义分析、支持哪些 PHP 版本、误报控制策略，以及是否存在 SaaS 版本或按次计费入口。
+  market: ''
+  job: PHP 开发者或安全工程师在代码上线前、CI 流水线或定期审计中，扫描现有 PHP 项目源码，识别未过滤用户输入被传入 shell 命令函数的风险点，产出一份可修复的风险文件与行号清单。
+  job_en: PHP developers or security engineers scan existing PHP codebases during pre-release checks,
+    CI pipelines, or periodic audits to identify unfiltered user input passed to shell-command functions,
+    producing a fixable list of flagged files and line numbers.
+  pain: 通用 SAST 工具（如 SonarQube、CodeQL）对 PHP 的 shell 注入检测召回率与精度有限，误报多导致工程师跳过告警；手写 grep/正则脚本无法覆盖动态拼接等复杂模式。
+  pain_en: General-purpose SAST tools (SonarQube, CodeQL) have limited recall and precision for PHP shell-injection
+    detection, so false positives cause engineers to ignore alerts; hand-rolled grep/regex scripts miss
+    complex patterns like dynamic string concatenation.
+  current_alternative: 依赖通用 SAST 平台的 PHP 规则、手动 grep 脚本，或在代码评审中人工识别 exec/system/passthru 调用。
+  current_alternative_en: Rely on general SAST platforms' PHP rules, manual grep scripts, or spot exec/system/passthru
+    calls during code review.
+  usage_reason: 推断：若该工具针对 PHP 的 shell 注入做了专项模式匹配或语义分析，相较通用 SAST 可减少误报、缩短审计时间；1468 星及稳定增长说明有开发者实际将其纳入工作流，但公开材料未提供误报率数据或用户留存证据，持续采用仍需核验。
+  usage_reason_en: 'Inferred: if the tool applies PHP-specific pattern matching or semantic analysis for
+    shell injection, it could reduce false positives and shorten audit time versus general SAST. The 1,468
+    stars and steady growth suggest real developer adoption, but public materials lack false-positive-rate
+    data or retention evidence, so sustained workflow integration remains to be verified.'

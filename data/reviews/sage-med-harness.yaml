@@ -1,0 +1,44 @@
+- id: req-initial-sage-med-harness-2026-12-13
+  project_slug: sage-med-harness
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 材料仅一行描述，无法还原具体科室任务、旧流程与不解决的后果；医疗 AI 需反馈回路是合理推断，但本项目具体痛点未确认。
+    evidence_ids:
+    - ev-9cd155c395453abf
+  - gate: consensus
+    status: insufficient
+    reason: 11 天 star 45→82，日均约 3 个，属早期增长；无用户评价、部署案例或持续采用证据，不能据此判断需求被广泛感知。
+    evidence_ids:
+    - ev-9cd155c395453abf
+    - ev-e1a0c95894623129
+  - gate: model
+    status: insufficient
+    reason: 无定价页、无付费路径、无 to B/to C 区分；开源项目商业变现方式未披露，钱可能来自部署许可或融资，未验证。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 无临床验证数据、误诊对比或可核对交付结果；医疗 AI 合规边界与具体科室任务均未涉及，无法判断交付确定性。
+    evidence_ids: []
+  next_validation: 检查该仓库是否出现临床科室部署文档、用户 issue 中提及的具体任务类型与反馈机制描述，或是否发布定价/商业许可页面
+  market: ''
+  job: 医学 AI 工程师在部署专科智能体（如病理阅片、医嘱生成）时，需要让智能体从任务执行结果中持续学习修正，但现有框架缺乏结构化的临床反馈回路。
+  job_en: Medical AI engineers deploying specialty agents (e.g., pathology review, order generation) need
+    agents to continuously learn from task execution results, but existing frameworks lack structured
+    clinical feedback loops.
+  pain: 临床任务对误判零容忍，通用 LLM 微调成本高且难以针对单一科室任务快速迭代；开发者需要低门槛的反馈-修正循环，但具体哪类科室任务、由谁买单尚未从材料中确认。
+  pain_en: Clinical tasks have zero tolerance for misdiagnosis; general LLM fine-tuning is costly and
+    slow for single-department tasks. Developers need low-cost feedback-correction cycles, but which specific
+    department tasks and who pays remain unconfirmed in available material.
+  current_alternative: 当前替代：手工标注-微调循环、基于规则的专家系统、或直接调用通用大模型 API 后人工复核。具体到哪个科室在用什么、花多少时间，材料未提供。
+  current_alternative_en: 'Current alternatives: manual annotation-fine-tuning loops, rule-based expert
+    systems, or calling general LLM APIs with human review. Which specific department uses what and how
+    long it takes is not provided in the material.'
+  usage_reason: 推断：相比手工标注-微调的数周周期，该组件库声称通过任务反馈驱动自动修正，可缩短单次迭代周期；但材料未给出任何用户反馈、客户案例或留存证据，无法确认实际采纳动机。
+  usage_reason_en: 'Inferred: compared to multi-week manual annotation-fine-tuning cycles, the component
+    library claims task-feedback-driven auto-correction to shorten iteration loops. However, no user feedback,
+    customer cases, or retention evidence is available to confirm actual adoption motivation.'

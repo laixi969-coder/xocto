@@ -1,0 +1,48 @@
+- id: req-initial-dsh-niuma-broker-2026-12-13
+  project_slug: dsh-niuma-broker
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 「职业经纪人」定位过于宽泛，现有描述未说明它介入哪个具体职业节点、接收什么输入、执行什么动作、交付什么可核对结果，无法还原旧流程与痛点结构。
+    evidence_ids:
+    - ev-e82029bda842966c
+    - ev-2ae5420fe199dd21
+  - gate: consensus
+    status: insufficient
+    reason: 三周内开源仓库星标从 83 增至 105，增速温和，未出现爆发信号；9 个 fork 提示有少量构建者参与，但无用户评价、社区讨论或 issue 反馈可判断是否有人持续使用。
+    evidence_ids:
+    - ev-e82029bda842966c
+    - ev-d206b69f09665128
+    - ev-2ae5420fe199dd21
+  - gate: model
+    status: insufficient
+    reason: 未见定价页、付费路径或买方说明；作为开源项目，商业模式（若存在）尚未在公开材料中体现，无法判断钱从谁那里来。
+    evidence_ids:
+    - ev-e82029bda842966c
+  - gate: truth
+    status: insufficient
+    reason: 未读到功能文档、部署说明或用户可操作的交付物描述，无法判断承诺是否可确定性交付，也无法评估安全与人工边界。
+    evidence_ids:
+    - ev-e82029bda842966c
+  next_validation: 核验该工具产品页或文档中是否出现具体功能模块说明（如简历匹配、谈判模拟、晋升规划等），以及是否提供可复现的使用流程或社区用户反馈。
+  market: ''
+  job: 职场人士在跳槽、晋升或薪资谈判等节点，需要有人帮其梳理自身条件、匹配机会、模拟对话并给出可执行建议；现有材料未说明该工具具体在哪个节点介入、接收什么输入。
+  job_en: Working professionals at job-switch, promotion, or salary-negotiation milestones need help organizing
+    qualifications, matching opportunities, simulating conversations, and receiving actionable advice;
+    available materials do not specify which milestone the tool intervenes at or what inputs it accepts.
+  pain: 职业决策信息分散、自我评估偏差大、谈判缺乏参照；但'牛马经纪人'试图解决的具体痛点在现有描述中未被明确界定，无法判断刚性程度。
+  pain_en: Career-decision information is fragmented, self-assessment bias is high, and negotiations lack
+    benchmarks; however, the specific pain point the tool targets is not clearly defined in existing descriptions,
+    making it impossible to judge rigidity.
+  current_alternative: 当前替代包括招聘平台自带功能、一对一职业咨询、社交媒体职业经验帖，以及通用对话助手自行梳理思路；具体哪种旧行为被替代仍待核验。
+  current_alternative_en: Current alternatives include recruitment-platform built-in features, one-on-one
+    career coaching, social-media career threads, and general-purpose AI assistants for self-directed
+    planning; which specific old behavior is displaced remains to be confirmed.
+  usage_reason: 现有材料仅给出名称与定位语，无法推断用户选择它而非通用对话助手的具体因果逻辑；缺少功能截图、用户反馈或案例说明，使用理由暂缺。
+  usage_reason_en: Available materials provide only the name and tagline; the causal logic for why users
+    would choose this over a general-purpose AI assistant cannot be inferred; no feature screenshots,
+    user feedback, or case studies are available to establish a usage rationale.

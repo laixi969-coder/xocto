@@ -1,0 +1,49 @@
+- id: req-initial-garimpo-2026-12-13
+  project_slug: garimpo
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决独立销售或代理商在巴西本地市场批量触达商户并闭环收款的需求；旧流程五步手动、频率高（每日），不做的后果是触达量低、关单慢。项目描述明确列出 Maps 抓取、预览页生成、WhatsApp
+      对话、Pix 收款、自动关单的完整闭环。
+    evidence_ids:
+    - ev-97ffefa63a9d3f51
+    - ev-302f375cf324db8b
+  - gate: consensus
+    status: supported
+    reason: 10 天内星标增长 6.8%（473→504），fork 149，说明有开发者社区在试用和二次开发；但星标属于关注度证据，不等于终端商户已付费采用。
+    evidence_ids:
+    - ev-302f375cf324db8b
+  - gate: model
+    status: insufficient
+    reason: 材料未披露定价、收费模式或客户案例。推断可能按成交抽佣或开源免费加托管版收费；缺少买方证据，这是判断而非已验证事实。
+    evidence_ids: []
+  - gate: truth
+    status: supported
+    reason: 产品闭环（找→触达→收款→关单）可确定性交付，不依赖单一模型；壁垒在于 Pix 和 Mercado Pago 本地支付集成与 WhatsApp 链路，即使模型能力被抹平仍可用。
+    evidence_ids:
+    - ev-97ffefa63a9d3f51
+  next_validation: 检查项目是否上线托管版或定价页，以及是否出现公开的按成交收费案例或用户部署反馈。
+  market: ''
+  job: 独立销售、代理商或小型 B2B 团队在巴西向本地商家（餐饮、美容、健身等）推销软件或订阅服务时，需要逐户找到目标商户、打电话或发消息、手动跟进付款。
+  job_en: Independent sales reps, agencies, or small B2B teams selling software or subscriptions to Brazilian
+    local businesses must individually locate target merchants, call or message them, and manually follow
+    up on payment.
+  pain: 旧流程中找客户靠手动翻 Maps 截图、电话被拒率高、WhatsApp 群发没有转化追踪、收款靠人工对账，一个销售一天最多触达 20–30 户且关单率极低。
+  pain_en: In the old workflow, prospecting means manually scrolling Maps screenshots, call rejection
+    rates are high, WhatsApp blasts lack conversion tracking, and payment reconciliation is manual. A
+    single rep reaches only 20–30 merchants per day with very low close rates.
+  current_alternative: 手动在 Google Maps 搜索目标品类→截图记录→电话或 WhatsApp 逐户联系→手动生成报价→邮件或线下收款→人工记账；部分团队用 n8n 或 Zapier
+    拼凑半自动流程但缺少 Maps 抓取与本地支付闭环。
+  current_alternative_en: Manual Google Maps search by category → screenshot → phone or WhatsApp outreach
+    per merchant → manual quote generation → email or in-person payment → manual bookkeeping; some teams
+    stitch partial automation with n8n or Zapier but lack Maps scraping and local payment closure.
+  usage_reason: 相较手动翻 Maps、电话逐户联系、人工对账的旧流程，garimpo 把找商户、生成专属落地页、WhatsApp 触达、Pix 收款、自动关单五步压缩为一条可部署管道，推断独立销售或代理商在需要批量触达本地商户且按成交计酬时选择它，省去逐户手动操作与收款对账；缺少留存与复购数据，持续采用仍待核验。
+  usage_reason_en: Compared to manual Maps browsing, per-merchant phone calls, and manual reconciliation,
+    garimpo compresses five steps (find merchant, generate preview page, WhatsApp outreach, Pix collection,
+    auto-close) into one deployable pipeline. Inferred that independent reps or agencies needing batch
+    local-merchant outreach with per-deal commission would choose it to eliminate per-merchant manual
+    work and payment reconciliation; retention and repeat-usage data remain unverified.

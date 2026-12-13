@@ -1,0 +1,48 @@
+- id: req-initial-fireworks-ai-2026-12-13
+  project_slug: fireworks-ai
+  level: initial
+  reviewed_at: '2026-11-22T02:15:21Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 解决 GPU 短缺下多模型推理部署的真实痛点，客户含 Harvey、Notion，需求刚性明确；买方为 AI 工程团队或其后端产品公司，付费路径为推理量或 GPU 时计费。
+    evidence_ids:
+    - ev-4a19a86fa4222d89
+    - ev-309a8333911ae920
+    - ev-b96f1a99047c0224
+  - gate: consensus
+    status: supported
+    reason: 入选 Madrona 2026 智能应用 40（Enabler 阶段），同层 Baseten、Together、Fal、OpenRouter 估值均翻倍，行业共识推理层需求强劲。
+    evidence_ids:
+    - ev-4a19a86fa4222d89
+  - gate: model
+    status: insufficient
+    reason: 公开材料未呈现定价页或计费细则；GPU 短缺推高成本但具体 per-token 或 per-GPU-hour 费率不可核验；两次安全事件增加客户流失风险。
+    evidence_ids:
+    - ev-b96f1a99047c0224
+    - ev-aa2da69ffb3fb536
+  - gate: truth
+    status: challenged
+    reason: 两周内两次安全事件，第二次可访问客户聊天记录，暴露托管推理层的数据安全边界；对 Harvey 等法律 AI 客户构成合规交付风险，需确认 SLA 与赔偿条款。
+    evidence_ids:
+    - ev-309a8333911ae920
+    - ev-9273cdbcc97fd565
+    - ev-b96f1a99047c0224
+    - ev-aa2da69ffb3fb536
+  next_validation: Fireworks AI 官方安全事件响应文档、客户迁移公告或官方定价页确认计费方式与 SLA 承诺。
+  market: ''
+  job: AI 工程团队在需同时部署多个模型、按推理量计费时，处理 GPU 采购、模型路由与运维，要确保低延迟推理交付。
+  job_en: AI engineering teams that need to deploy and route multiple models with per-inference billing
+    handle GPU procurement, model routing, and ops to guarantee low-latency inference delivery.
+  pain: 自建 GPU 集群成本高且扩容慢；多模型路由需自行维护；安全事件暴露客户数据增加合规负担。
+  pain_en: Self-hosted GPU clusters are costly and slow to scale; multi-model routing requires in-house
+    maintenance; security incidents exposing customer data add compliance burden.
+  current_alternative: 直接调用各模型厂商 API，或自建 GPU 集群用 vLLM/TGI 等开源引擎部署。
+  current_alternative_en: Call each model vendor's API directly, or self-host GPU clusters with open-source
+    engines like vLLM/TGI.
+  usage_reason: 推断：相比自建集群，Fireworks 将 GPU 采购、路由与运维打包，减少工程团队 2–3 人专职维护的负担；但两次安全事件削弱数据敏感客户对其托管的信任，合规场景下本地部署仍不可替代。
+  usage_reason_en: 'Inferred: vs. self-hosted clusters, Fireworks bundles GPU procurement, routing, and
+    ops, cutting 2–3 dedicated maintenance FTEs; however, two security incidents erode trust among data-sensitive
+    customers, and local deployment remains irreplaceable in compliance-critical contexts.'

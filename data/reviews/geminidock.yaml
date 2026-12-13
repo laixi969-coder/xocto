@@ -1,0 +1,48 @@
+- id: req-initial-geminidock-2026-12-13
+  project_slug: geminidock
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 解决编程代理在后台无人值守调用本地 Gemini 长上下文能力的需求，替代手动 GUI 操作或付费 API；痛点具体（弹窗打断、API 费），频率随多代理工作流普及而上升。
+    evidence_ids:
+    - ev-ed5bbab62377e424
+  - gate: consensus
+    status: supported
+    reason: 24 小时内星数从 153 涨至 600（≈4 倍），74 fork 说明开发者在主动二次开发，1 个 open issue 表明维护活跃；社区共识已形成。
+    evidence_ids:
+    - ev-b7ff2f0bd59de030
+    - ev-ed5bbab62377e424
+  - gate: model
+    status: insufficient
+    reason: 开源免费，无定价页或付费层；买方与付费路径不明（推断可能按调用次数或硬件捆绑授权，尚未在公开材料中验证）。
+    evidence_ids:
+    - ev-ed5bbab62377e424
+  - gate: truth
+    status: supported
+    reason: 调用本地已安装应用，交付确定性高；失败模式为本地进程错误，可复现可调试；不依赖云端，安全边界清晰（本地进程隔离）。
+    evidence_ids:
+    - ev-ed5bbab62377e424
+  next_validation: 检查项目是否出现付费层、企业版或托管服务入口；观察非 macOS 用户是否在 issue/discussion 中请求 Linux/Windows 适配，判断是否形成跨平台付费需求。
+  market: ''
+  job: macOS 开发者在 Claude Code、Cursor 或 Codex 中执行需要长上下文或 Gemini 特定模型能力的子任务时，需在代理循环内无人值守地调用本地 Gemini，并将结果自动回传代理继续执行。
+  job_en: macOS developers running subtasks that require long-context or Gemini-specific model capabilities
+    within Claude Code, Cursor, or Codex, needing headless local Gemini calls that auto-return results
+    to the agent loop.
+  pain: 调用 Gemini 要么手动开 GUI 弹窗打断代理流程，要么走 API 按 token 付费并承担云端延迟；两种方式都无法让编程代理在后台无人值守地完成依赖 Gemini 的子任务。
+  pain_en: Calling Gemini requires either a manual GUI popup that interrupts the agent loop, or per-token
+    API costs plus cloud latency; neither allows coding agents to complete Gemini-dependent subtasks unattended
+    in the background.
+  current_alternative: 手动在 Gemini.app 弹窗输入提示、等结果、复制粘贴回代理；或配置 Gemini API 的 MCP server，按 token 计费并承担网络往返。
+  current_alternative_en: Manually typing prompts in Gemini.app's GUI, waiting, and copy-pasting results
+    back; or configuring a Gemini API MCP server with per-token billing and network round-trips.
+  usage_reason: （推断）GeminiDock 把已安装的本地 Gemini.app 任务模式封装为 MCP 子代理，免 API 费、免弹窗、免手动复制，代理可直接 spawn 子任务并回收结果；因此已在跑多代理工作流且不愿额外付
+    Gemini API 费的 macOS 开发者会选择它。缺少留存与复购证据，是否长期嵌入工作流仍待观察。
+  usage_reason_en: (Inferred) GeminiDock wraps the already-installed local Gemini.app task mode as an
+    MCP subagent, eliminating API fees, popups, and manual copy-paste; agents can spawn subtasks and retrieve
+    results directly. macOS developers already in multi-agent workflows who do not want extra Gemini API
+    costs would adopt it. No retention or repeat-use evidence yet; long-term workflow embedding remains
+    unconfirmed.

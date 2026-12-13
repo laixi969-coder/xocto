@@ -35,3 +35,43 @@
   usage_reason_en: 'It promises a simpler way to complete this job: Indie game makers type one sentence
     and get pixel sprites that drop straight into the engine. The exact adoption motive and repeat use
     are not yet verified.'
+- id: req-initial-spritefusion-2026-12-13
+  project_slug: spritefusion
+  level: initial
+  reviewed_at: '2026-11-28T03:55:19Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决独立开发者制作 2D 游戏时像素贴图的生产瓶颈：旧流程需逐帧手绘或外包，耗时且成本不可控；spritefusion 以文字或参考图为输入直接产出像素风格位图，交付闭环结构上成立。买方为独立开发者或小团队，具体付费意愿未核验。
+    evidence_ids:
+    - ev-adf047da63ef6bd4
+  - gate: consensus
+    status: insufficient
+    reason: 社区讨论页获 106 点、14 条评论表明存在好奇心，但无用户留存、复购或客户案例可证持续使用；关注度不等于采用。
+    evidence_ids:
+    - ev-adf047da63ef6bd4
+  - gate: model
+    status: insufficient
+    reason: 公开材料未见定价页或计费模式；无法判断按张、按套还是订阅收费，买方是个人开发者还是小工作室亦未明确。这是判断，不是已验证事实。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 无客户案例、无部署文档、无交付结果可核验；像素图是否可直接导入引擎、是否需要人工修整仍待验证。
+    evidence_ids: []
+  next_validation: 官方定价页或客户案例，确认计费模式（按张/按套/订阅）及生成图是否可不经人工直接进入引擎
+  market: ''
+  job: 独立游戏开发者在制作 2D 游戏时，需要为角色、道具和场景绘制像素风格精灵图，通常耗时数天且需手绘或外包
+  job_en: Indie game developers building 2D games need pixel-style sprites for characters, items, and
+    scenes, typically taking days of manual drawing or commissioning an artist
+  pain: 手绘像素图速度慢、成本不可控；通用 AI 图像生成器产出风格不一致，需逐帧手动修正
+  pain_en: Hand-drawing pixel art is slow and cost-unpredictable; generic AI image generators produce
+    inconsistent styles requiring per-frame manual correction
+  current_alternative: 手绘逐帧、外包给像素艺术师、或用通用 AI 生图工具再手动缩放裁切
+  current_alternative_en: Drawing frame-by-frame manually, outsourcing to a pixel artist, or using generic
+    AI image tools then manually downscaling and cropping
+  usage_reason: 推断：spritefusion 直接输出像素风格位图，省去从通用 AI 图到像素图的风格转换和逐帧修整步骤，小团队在原型阶段即可快速获得可用贴图，无需逐张手绘
+  usage_reason_en: 'Inference: spritefusion outputs pixel-style bitmaps directly, eliminating the style-conversion
+    and per-frame cleanup step from generic AI images; small teams get usable textures during prototyping
+    without hand-drawing each frame'

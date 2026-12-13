@@ -1,0 +1,42 @@
+- id: req-initial-matter-mail-2026-12-13
+  project_slug: matter-mail
+  level: initial
+  reviewed_at: '2026-12-13T09:40:51Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 线程式邮件在跨周跨人时断裂是结构性痛点，事项制归拢有明确旧行为可替代；买方暂不清，写在模式关。
+    evidence_ids:
+    - ev-2c8f3d1b2edee6b0
+  - gate: consensus
+    status: insufficient
+    reason: 未找到用户评价、社区讨论或采用量数据，无法判断感知与想象环节是否已建立。
+    evidence_ids:
+    - ev-2c8f3d1b2edee6b0
+  - gate: model
+    status: insufficient
+    reason: 无定价页、买方角色或收入模型描述；这是判断而非已验证事实，付费路径待核验。
+    evidence_ids:
+    - ev-2c8f3d1b2edee6b0
+  - gate: truth
+    status: insufficient
+    reason: 无客户案例、留存或交付结果证据；AI 归属判定机制未公开，确定性交付尚未核验。
+    evidence_ids:
+    - ev-2c8f3d1b2edee6b0
+  next_validation: Matter Mail 官方定价页或首个客户案例是否公开，以确认买方角色与付费路径。
+  market: ''
+  job: 项目经理、法务或客户成功负责人，在多周、多参与者的持续对话中，需要按事项而非线程追踪所有相关邮件并准备交接或归档。
+  job_en: Project managers, lawyers, or CSMs tracking multi-week, multi-stakeholder conversations and
+    needing to organize all related emails by matter rather than thread for handoff or archiving.
+  pain: 线程式邮件在跨周、跨人、跨主题时断裂，用户靠手动标签、文件夹和搜索拼凑事项全貌，交接或归档时反复遗漏。
+  pain_en: Thread-based email fragments across weeks, people, and topics; users piece together the full
+    picture via manual labels, folders, and search, risking omissions during handoff or archiving.
+  current_alternative: 手动在 Gmail 或 Outlook 中创建标签和文件夹，用搜索关键词回溯相关邮件，或在 Notion 等项目工具中另建事项页。
+  current_alternative_en: Manually creating labels and folders in Gmail or Outlook, searching keywords
+    to retrieve related emails, or maintaining separate matter pages in Notion or other project tools.
+  usage_reason: 推断：相较手动标签加搜索的旧做法，Matter Mail 将事项归拢自动化，用户打开即见完整事项上下文，减少跨线程拼凑时间；但产品如何自动判定归属、是否支持手动修正，现有材料未说明。
+  usage_reason_en: 'Inferred: vs. manual labeling plus search, Matter Mail automates matter grouping so
+    users see full context on open, reducing cross-thread piecing; however, how AI determines membership
+    and whether manual override is supported is not detailed in available materials.'

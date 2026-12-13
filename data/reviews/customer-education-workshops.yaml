@@ -1,0 +1,42 @@
+- id: req-initial-customer-education-workshops-2026-12-13
+  project_slug: customer-education-workshops
+  level: initial
+  reviewed_at: '2026-11-18T03:43:16Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 项目试图解决客户技术赋能与演示痛点，但公开材料仅说明是培训演示，具体场景与交付闭环仍待核验。
+    evidence_ids:
+    - ev-bea0c981b003e333
+    - ev-df281b955f3fa0fd
+  - gate: consensus
+    status: insufficient
+    reason: 仓库仅获 3 颗星和 9 次复刻，尚未观察到外部开发者的规模化采用或讨论。
+    evidence_ids:
+    - ev-df281b955f3fa0fd
+  - gate: model
+    status: insufficient
+    reason: 属于模型厂商的免费开源教学资产，本身没有独立商业模式或付费路径支持。
+    evidence_ids:
+    - ev-bea0c981b003e333
+  - gate: truth
+    status: insufficient
+    reason: 除简短说明外缺乏完整的演示工作流代码与交付指南，能否确定性解决培训痛点存疑。
+    evidence_ids:
+    - ev-bea0c981b003e333
+  next_validation: 核查该代码仓库后续提交的具体演示模块代码、README 说明文档及外部使用者提交的 issue 反馈。
+  market: ''
+  job: 企业技术支持或客户成功顾问在客户上线培训中，需要向非深度开发人员展示模型调用链路并完成实操教学。
+  job_en: Enterprise support or customer success advisors need to showcase model integration workflows
+    and conduct hands-on demos for non-deep technical clients during onboarding.
+  pain: 现存官方文档通常偏向底层接口描述，缺乏成套的交互式教学案例，导致客户现场理解慢、部署答疑周期长。
+  pain_en: Existing official API documentation is often abstract and lacks integrated interactive teaching
+    demos, resulting in slow client comprehension and prolonged onboarding Q&A.
+  current_alternative: 讲师自行编写临时脚本、录制静态操作视频，或依赖通用 API 文档在现场逐步调试解释。
+  current_alternative_en: Instructors write ad-hoc scripts, record static walkthrough videos, or rely
+    on generic API documentation for live debugging during training sessions.
+  usage_reason: 推断该公开样例库通过集中提供标准化示例脚本，减少培训人员自建环境的成本；但目前代码库仅为基础示例，缺少具体案例和用户采纳反馈。
+  usage_reason_en: Inferred that the repository reduces preparation overhead by providing standardized
+    demo scripts; however, current materials are minimal with limited adoption evidence.

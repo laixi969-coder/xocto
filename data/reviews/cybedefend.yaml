@@ -1,0 +1,48 @@
+- id: req-initial-cybedefend-2026-12-13
+  project_slug: cybedefend
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决中小团队与独立开发者在上线前做完整安全审计的成本痛点：商业 ASPM 工具按席位收费，小项目无法承担，旧做法是拼接多个 CLI 且无统一报告。CybeDefend 用一条命令完成扫描与修复建议，将审计成本降到零。买方可能是需要托管扫描或企业支持的中大型团队，但公开材料未揭示付费路径。
+    evidence_ids:
+    - ev-414938b4d9c6665c
+  - gate: consensus
+    status: supported
+    reason: 11 天内星标从 239 增至 555（+132%），12 月 5–7 日出现单日 +83 至 +90 的跳升，表明开源社区对'Snyk 开源替代'定位有明确搜索与采用信号；但尚无客户案例、付费数据或持续使用证据，持续采用仍待观察。
+    evidence_ids:
+    - ev-175845165d2f63d1
+    - ev-1eb4241fa1d6c36d
+    - ev-44acdaef6b23f82c
+    - ev-414938b4d9c6665c
+  - gate: model
+    status: insufficient
+    reason: 产品以开源形式分发，未见商业定价页或托管服务说明；买方可能是需要托管扫描报告或企业支持的中大型团队，但公开材料未揭示具体付费路径。这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-414938b4d9c6665c
+  - gate: truth
+    status: insufficient
+    reason: 宣传为'一条命令完成完整安全审计'，但公开材料未说明扫描覆盖范围（仅 SCA 还是含 SAST/配置/供应链）、误报率或修复建议的可执行性；与 Snyk 实际审计深度的对比仍待核验。
+    evidence_ids:
+    - ev-414938b4d9c6665c
+  next_validation: CybeDefend 官方文档中的审计覆盖范围说明（是否含 SAST、配置扫描、供应链检测）及是否存在托管版或企业版定价页
+  market: ''
+  job: 安全工程师或全栈开发者在 CI/CD 流水线或发布前，需要检查项目依赖中的已知漏洞、许可证风险及配置缺陷，并输出可执行的修复报告。
+  job_en: Security engineers or full-stack developers need to check project dependencies for known vulnerabilities,
+    license risks, and configuration flaws before CI/CD pipelines or release, and produce actionable fix
+    reports.
+  pain: Snyk 等商业 ASPM 工具按席位或月收费，小型团队、独立开发者与开源维护者无法承担；旧做法是拼接 npm audit、pip-audit、trivy 等多个 CLI，流程碎片化且缺乏统一报告与修复建议。
+  pain_en: Commercial ASPM tools like Snyk charge per seat or month, which small teams, indie devs, and
+    OSS maintainers cannot afford; the old workflow is stitching together multiple CLIs (npm audit, pip-audit,
+    trivy) with no unified report or fix guidance.
+  current_alternative: 免费 CLI 工具（npm audit、pip-audit、trivy）逐个运行后手动汇总结果；或直接跳过审计上线，承担安全债务。
+  current_alternative_en: Running free CLI tools (npm audit, pip-audit, trivy) individually and manually
+    aggregating results; or skipping audits entirely and accruing security debt.
+  usage_reason: （推断）相较手动拼接多个扫描 CLI 再人工汇总，CybeDefend 将扫描、汇总与修复建议压缩为一条命令，减少工具选型与结果整理的时间负担；因此成本敏感的中小团队和开源维护者会在需要一次性完整审计时选择它。尚无留存或复购证据。
+  usage_reason_en: (Inferred) Versus manually stitching multiple scan CLIs and aggregating results, CybeDefend
+    compresses scan-aggregate-suggest into one command, reducing tooling and curation overhead; cost-sensitive
+    small teams and OSS maintainers would choose it for a one-shot full audit. No retention or repeat-use
+    evidence yet.

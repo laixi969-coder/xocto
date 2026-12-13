@@ -1,0 +1,41 @@
+- id: req-initial-loop-2026-12-13
+  project_slug: loop
+  level: initial
+  reviewed_at: '2026-12-13T09:40:51Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: Kubernetes 集群的进攻性安全测试存在刚性需求：架构变更后暴露面变化，人工红队成本高且周期长，不做的后果是未发现的权限路径在真实攻击中被利用。产品结构（代理在集群内自动执行攻防、输出可复核报告）直接对应该任务。
+    evidence_ids:
+    - ev-76ec17f202183986
+  - gate: consensus
+    status: insufficient
+    reason: 社区讨论仅 12 点、零评论，无法判断是持续采用还是一次性曝光；没有用户评价、客户案例或重复使用证据。
+    evidence_ids:
+    - ev-76ec17f202183986
+  - gate: model
+    status: insufficient
+    reason: 开源项目，未见定价页或商业模式说明；钱可能来自 to B（企业安全团队付费部署支持）或 to VC（被收购或基金会资助），但公开材料未揭示，此为判断而非已验证事实。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 无公开测试报告、审计日志或 SLA 说明；安全工具的交付可信度（代理是否真的在集群内完成攻击路径、报告是否可复核）尚未在公开材料中验证。
+    evidence_ids: []
+  next_validation: 查看 Loop 的部署文档与公开测试报告（如开源仓库内的 demo 录屏或 CI 日志），确认其能否在真实集群上完成一轮完整的攻击路径输出并被人工复核。
+  market: ''
+  job: 安全工程师或 SRE 在 Kubernetes 集群上线或架构变更后，需要对集群做一轮进攻性安全测试，确认权限边界、横向移动路径和暴露面，再出报告给管理层。
+  job_en: Security engineers or SREs run offensive testing on a Kubernetes cluster after deployment or
+    architecture changes, mapping privilege boundaries, lateral-movement paths, and exposure, then report
+    findings to leadership.
+  pain: 传统红队演练周期长（季度或年度），依赖专职渗透测试人员，成本高且难重复；日常巡检只覆盖配置合规，不覆盖主动攻击路径。
+  pain_en: Traditional red-team exercises are quarterly or annual, rely on dedicated pentesters, are costly
+    and hard to repeat; routine checks cover config compliance but not active attack paths.
+  current_alternative: 外聘渗透测试团队做季度演练，或依赖静态配置扫描工具查合规，不覆盖动态攻击路径。
+  current_alternative_en: Outsource quarterly pentests to a specialist team, or rely on static config
+    scanners for compliance; neither covers dynamic attack paths.
+  usage_reason: 相较外聘团队，Loop 把攻击操作交给 AI 代理在集群内自动执行，将一次演练的准备时间从数天压缩到小时级（推断）；中小团队在每次架构变更后需快速确认暴露面时，倾向用自托管自动化框架而非等季度外聘。缺少留存或复购证据。
+  usage_reason_en: Versus outsourcing, Loop's AI agent automates attack steps in-cluster, cutting prep
+    from days to hours (inferred). SMB teams needing post-change exposure checks would likely prefer self-hosted
+    automation over waiting for quarterly pentests. No retention or repeat-use evidence yet.

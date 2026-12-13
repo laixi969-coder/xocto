@@ -1,0 +1,46 @@
+- id: req-initial-keystone-2026-12-13
+  project_slug: keystone
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 替代了具体的旧工作流（手动翻录像 / 云 AI 订阅），痛点刚性强且频率高（每次需要回看即触发）；隐私顾虑是 UniFi 社区反复讨论的动机。
+    evidence_ids:
+    - ev-f4271dbf9dfd803e
+    - ev-36d1ce4fd557183d
+  - gate: consensus
+    status: insufficient
+    reason: 12 天内从 1,340 增至 1,483 星（+143），节奏稳定但非爆发；缺少用户留存、复购或部署案例，无法确认持续采用。
+    evidence_ids:
+    - ev-f4271dbf9dfd803e
+    - ev-36d1ce4fd557183d
+  - gate: model
+    status: insufficient
+    reason: 开源免费，无定价页或收入模型披露；买方可能是终端用户（按路订阅）或集成商（打包进安防方案），此为判断而非已验证事实。
+    evidence_ids:
+    - ev-36d1ce4fd557183d
+  - gate: truth
+    status: insufficient
+    reason: 49 个 open issues 表明开发活跃，但无多路并发延迟数据、误报率基准或用户部署报告，交付确定性未公开验证。
+    evidence_ids:
+    - ev-1a76d0cbdff83051
+    - ev-36d1ce4fd557183d
+  next_validation: 检查 Keystone 仓库 issue 区与 discussion 是否出现多摄像头并发性能反馈或独立用户部署报告，以确认单路与多路场景下的交付确定性。
+  market: ''
+  job: 拥有 UniFi Protect NVR 的家庭或小型办公用户，需要回看多路录像确认特定事件（如包裹被取、陌生人出现在后院），处理的是按时间线排列的视频流，任务是快速定位到秒级片段。
+  job_en: Home or small-office UniFi Protect owners who must confirm specific events (package pickup,
+    stranger in backyard) by locating second-level clips within multi-camera video timelines.
+  pain: 手动拖动时间线逐帧查看耗时且易遗漏；云 AI 方案需上传视频并产生订阅费，隐私敏感用户不愿将家庭录像交给第三方服务器；基础移动侦测误报率高。
+  pain_en: Manual timeline scrubbing is slow and error-prone; cloud AI requires video upload, adds subscription
+    cost, and privacy-conscious users refuse to send home footage to third-party servers; basic motion
+    alerts have high false-positive rates.
+  current_alternative: 在 UniFi Protect 应用中按时间戳手动回放、依赖基础移动侦测告警，或改用 Nest/Arlo 等云 AI 摄像头（牺牲本地控制与隐私）。
+  current_alternative_en: Manual playback in the UniFi Protect app, reliance on basic motion alerts, or
+    switching to cloud-AI cameras (Nest, Arlo) that sacrifice local control and privacy.
+  usage_reason: 推断：相比手动回放或云订阅，Keystone 在本地 NVR 上用自然语言直接检索录像，省去逐帧翻找步骤且不产生视频上传，隐私敏感且已有 UniFi 硬件的用户会叠加此层而非换设备。
+  usage_reason_en: 'Inferred: versus manual playback or cloud subscriptions, Keystone queries footage
+    locally on the NVR in plain language, eliminating frame-by-frame scrubbing and video upload; privacy-conscious
+    users on existing UniFi hardware adopt it as an add-on layer rather than swapping devices.'

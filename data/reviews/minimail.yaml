@@ -1,0 +1,48 @@
+- id: req-initial-minimail-2026-12-13
+  project_slug: minimail
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 多账号 Gmail 供 AI Agent 读写是具体工作流，旧做法（逐账号 OAuth + API 脚本）痛点明确且可复现；产品描述直接对应该场景。
+    evidence_ids:
+    - ev-c50dbb742ebd83b4
+    - ev-f228321e119889ec
+  - gate: consensus
+    status: insufficient
+    reason: 106 星和 38 点 HN 关注表明早期开发者兴趣，但无客户案例、无持续使用数据、无复购信号；星标属于关注度而非采用证据。
+    evidence_ids:
+    - ev-f228321e119889ec
+    - ev-e062d6ca87d0ea53
+  - gate: model
+    status: insufficient
+    reason: 开源项目，未见定价页或商业模型；买方可能是自建邮件 Agent 的团队或后续 SaaS 化后的终端用户，公开材料无法确认。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 无部署文档、无真实多账号 Agent 邮件工作流示例、无可靠性或 SLA 说明；Agent 交互协议的具体形式和安全性边界未公开。
+    evidence_ids: []
+  next_validation: 检查 minimail 仓库的 issue/discussion 区是否出现多账号部署文档、Agent 框架集成示例或用户反馈，以及 README 是否补充 Agent
+    交互协议说明。
+  market: ''
+  job: AI Agent 开发者在构建邮件自动化流程时，需要让 Agent 同时读写多个 Gmail 账号的收件箱、分类来信并自动回复，原来得为每个账号单独写 OAuth 授权和 Gmail API
+    调用代码。
+  job_en: AI agent developers building email automation need an agent to read and write across multiple
+    Gmail accounts, triage inbound mail, and auto-reply; previously they had to write separate OAuth and
+    Gmail API code per account.
+  pain: 多账号 Gmail 集成是重复劳动：每个新账号都要重新走 OAuth、处理 rate limit、写不同的解析逻辑；Agent 框架没有原生多邮箱抽象，开发者只能在代码里硬编码。
+  pain_en: 'Multi-account Gmail integration is repetitive: each new account requires fresh OAuth, rate-limit
+    handling, and parsing logic; agent frameworks lack a native multi-mailbox abstraction, forcing developers
+    to hardcode it.'
+  current_alternative: 直接用 Gmail API 逐账号写脚本，或用浏览器自动化模拟多账号登录；部分团队用 IFTTT 或 Zapier 做单账号触发但无法处理多账号并发。
+  current_alternative_en: Calling Gmail API per account via scripts, or browser automation for multi-account
+    login; some teams use IFTTT or Zapier for single-account triggers but cannot handle concurrent multi-account.
+  usage_reason: 推断：Minimail 把多账号登录和 Agent 交互封装进一个进程，开发者少写一层 OAuth 和 API 路由代码，让 Agent 像调本地函数一样操作任意邮箱；因此正在搭邮件
+    Agent 的开发者会在原型阶段选择它而非从零搭接入。缺少持续使用和付费证据。
+  usage_reason_en: 'Inferred: Minimail wraps multi-account login and agent interaction in one process,
+    cutting a layer of OAuth and API-routing code so agents can operate any mailbox like a local function
+    call; developers prototyping mail agents pick it over building integrations from scratch. No evidence
+    of sustained use or paid adoption yet.'

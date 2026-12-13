@@ -1,0 +1,49 @@
+- id: req-initial-portable-2026-12-13
+  project_slug: portable
+  level: initial
+  reviewed_at: '2026-12-13T09:41:33Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 多智能体协作缺少正式信任与承诺层是结构性缺口：agent 间无契约即无法确定责任边界，出错后追溯成本高。Portable 通过可签署协议将「行为约束」从硬编码变为可追溯的双方确认文件，解决了谁有权做什么、违反后如何归责的痛点。买方目前不清，推断为多
+      agent 系统部署方或框架厂商。
+    evidence_ids:
+    - ev-0e79d9b0b0a76043
+    - ev-dd07c26d4687836e
+  - gate: consensus
+    status: insufficient
+    reason: 社区讨论累计仅约 17 点，无外部框架集成、无客户采用案例、无第三方评价；项目仍处于开发者自用阶段，尚未形成可观察的共识。
+    evidence_ids:
+    - ev-0e79d9b0b0a76043
+  - gate: model
+    status: insufficient
+    reason: 无定价页、无付费路径说明；协议本身是开源机制，商业化路径（按签署次数收费、按席位收费或作为框架内置模块）均未披露。属于判断而非已验证事实：最可能的买方为多 agent 系统部署企业或框架厂商，但公开材料无法确认。
+    evidence_ids:
+    - ev-0e79d9b0b0a76043
+    - ev-dd07c26d4687836e
+  - gate: truth
+    status: supported
+    reason: 项目文档明确描述了协议生成与双向签署流程，Haris list 页面展示了 agent 任务板功能；交付物为可读取的约束文件，承诺与实现一致。安全边界：执行前保留人工审核，未出现自动越权风险描述。
+    evidence_ids:
+    - ev-0e79d9b0b0a76043
+    - ev-dd07c26d4687836e
+  next_validation: covenant-common 项目仓库的 issue 或讨论区是否出现主流多智能体框架（如 AutoGen、CrewAI）的集成请求或采用反馈；若出现，说明协议层正被上游工具采纳，可升级为
+    queued。
+  market: ''
+  job: 构建多智能体系统的开发者在部署多个 agent 协作执行任务时，需要为 agent 间生成可签署的约束协议，确保各 agent 按约定条款执行而非自由发挥。
+  job_en: Developers deploying multi-agent systems need to generate signable constraint agreements between
+    agents so each executes within agreed terms rather than acting freely.
+  pain: 目前多 agent 协作依赖硬编码规则或人工逐一审核指令，agent 间缺乏正式承诺机制；任务出错时无法追溯哪个 agent 违反了约定，责任边界模糊。
+  pain_en: Multi-agent coordination currently relies on hard-coded rules or manual review; there is no
+    formal commitment mechanism between agents, so when tasks fail, responsibility boundaries are unclear.
+  current_alternative: 开发者在 agent 框架内手写条件约束或用 JSON 配置指定每个 agent 的权限与行为边界，出错后靠日志回溯定位问题 agent。
+  current_alternative_en: Developers hand-write conditional constraints in the agent framework or use
+    JSON configs to set each agent's permissions, then trace logs after errors to identify the offending
+    agent.
+  usage_reason: （推断）相较手写配置，Portable 通过协议引擎自动生成并双向签署条款，将「定义 agent 行为边界」从反复调试条件分支变成一次签署即生效；对已部署多 agent 但频繁出现越权或协作失误的团队，减少的是排错与规则维护时间。
+  usage_reason_en: (Inference) Compared to hand-written configs, Portable's agreement engine auto-generates
+    and bilaterally signs terms, turning boundary definition from repeated branching debugging into a
+    single sign-off. Teams with deployed multi-agent systems that frequently hit overreach or coordination
+    errors save debugging and rule-maintenance time.

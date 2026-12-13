@@ -1,0 +1,48 @@
+- id: req-initial-agent-iphone-2026-12-13
+  project_slug: agent-iphone
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 解决 agent 无法操控 iOS 设备的刚性缺口：iOS 无公开 API，现有方案仅限 Apple 生态。9 天 +52% 星标增长表明需求真实。
+    evidence_ids:
+    - ev-7d09f1f933471a60
+    - ev-dfbe5d6d45d38de1
+  - gate: consensus
+    status: supported
+    reason: 9 天内星标从 137 增至 209（+52%），19 个 fork 表明有团队在二次开发，社区采用信号明确。
+    evidence_ids:
+    - ev-7d09f1f933471a60
+    - ev-7b2a4f2c5c8bff1a
+    - ev-62466c784fde5ecb
+    - ev-dfbe5d6d45d38de1
+  - gate: model
+    status: insufficient
+    reason: 开源项目，未见托管收费或企业版定价，商业模式待观察。
+    evidence_ids:
+    - ev-dfbe5d6d45d38de1
+  - gate: truth
+    status: supported
+    reason: CLI 和 MCP 接口明确，USB/Wi-Fi 连接可复现，功能边界清晰（读屏、点击、输入），交付确定性高。
+    evidence_ids:
+    - ev-7d09f1f933471a60
+    - ev-dfbe5d6d45d38de1
+  next_validation: 检查开源仓库 issue 中是否出现企业测试团队或 RPA 厂商的采用反馈，以及 Wi-Fi 模式下延迟与稳定性讨论
+  market: ''
+  job: 在 Linux 服务器上构建 AI agent 的开发者，需要 agent 操控 iPhone 上的应用（读通知、填表单、执行无 API 的移动端任务），处理手机屏幕截图与触控操作
+  job_en: Developers building AI agents on Linux who need agents to operate iOS apps (read notifications,
+    fill forms, execute mobile tasks without APIs), processing phone screen captures and touch inputs
+  pain: iOS 应用无公开 API，agent 无法读取屏幕或模拟触控；Apple 生态的 XCUITest 与 Shortcuts 仅限 macOS 且限制多，Linux 侧无替代方案
+  pain_en: iOS apps lack public APIs; agents cannot read screens or simulate touch; Apple's XCUITest and
+    Shortcuts are macOS-only and restrictive; no Linux-side alternative exists
+  current_alternative: 手动操作手机、用 Apple 生态内的 XCUITest（仅限 macOS）、或为每个 iOS 应用单独写 API 适配器
+  current_alternative_en: Manual phone operation, Apple-ecosystem XCUITest (macOS only), or writing a
+    dedicated API adapter per iOS app
+  usage_reason: 推断：相比手动操作或 Apple 专用测试框架，agent-iphone 通过 USB/Wi-Fi 让 Linux 上的 agent 直接读取屏幕和模拟触控，消除对 macOS
+    的依赖和逐应用写适配器的负担，适合需跨设备自动化的 agent 开发团队
+  usage_reason_en: 'Inferred: versus manual operation or Apple-only test frameworks, agent-iphone lets
+    Linux-based agents directly read screens and simulate touch over USB/Wi-Fi, removing macOS dependency
+    and per-app adapter work; suits agent dev teams needing cross-device automation'

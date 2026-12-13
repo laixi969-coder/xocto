@@ -1,0 +1,54 @@
+- id: req-initial-kuriko-2026-12-13
+  project_slug: kuriko
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 解决的具体痛点：中大型企业 IT 部门成为内部工具瓶颈，非技术员工等数周才能拿到简单仪表盘或自动化，或转向无治理 shadow IT。kuriko 用'一次部署+策略即代码'替代逐个项目审批，结构上成立。这是工作流结构推理，尚无用户口述或客户案例证实。
+    evidence_ids:
+    - ev-0fe0502eccab2029
+  - gate: consensus
+    status: insufficient
+    reason: 94 stars、127 open issues 表明项目极早期；无客户案例、无公开部署记录、无采用数据。两周内 star +13 不构成持续采用信号。
+    evidence_ids:
+    - ev-0fe0502eccab2029
+    - ev-caf63eb548d84a44
+  - gate: model
+    status: insufficient
+    reason: 未见定价页或收费模式。'一次部署'暗示自托管或企业交付，买方可能是 IT/安全团队；按席位还是按策略规则数收费、to B 还是 to G，公开材料未披露。这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-0fe0502eccab2029
+  - gate: truth
+    status: insufficient
+    reason: 127 open issues 相对 94 stars 比例偏高，提示产品尚不稳定。'策略即代码'能否确定性拦截违规构建、审计日志是否可追溯，无公开测试或客户案例佐证。
+    evidence_ids:
+    - ev-0fe0502eccab2029
+    - ev-73f38f0186e31c12
+  next_validation: 检索 kuriko 官方仓库 releases 页与 issue 标签，确认 127 open issues 中 P0 阻塞项数量及最近一次稳定发布日期；同步检索是否有企业客户部署博客、changelog
+    或部署文档提及生产环境使用。
+  market: ''
+  job: 200-2000 人企业中，非技术员工（运营、财务、市场）需要搭建内部仪表盘、数据查询面板或自动化流程，但 IT 部门人力有限，逐个项目手工开发周期数周且优先级低，或员工转向无治理的 shadow
+    IT。
+  job_en: In 200-2000-person companies, non-technical staff (ops, finance, marketing) need internal dashboards,
+    data-lookup panels, or automations, but IT capacity is limited; building each project manually takes
+    weeks with low priority, or staff resort to ungoverned shadow IT.
+  pain: IT 成为内部工具瓶颈，简单需求等 2-4 周；shadow IT 无审批、无审计、无安全策略，合规与数据泄露风险随员工自建工具扩散；每次新工具都要 IT 重新评估，边际成本不降反升。
+  pain_en: IT becomes the bottleneck for internal tools; simple requests wait 2-4 weeks. Shadow IT grows
+    without approval, audit, or security policy, so compliance and data-leak risk scales with self-built
+    tools. Each new tool requires a fresh IT review, and marginal cost does not drop.
+  current_alternative: (1) IT 逐个项目手工开发或配置低代码平台，周期以周计；(2) 员工自行用 ChatGPT/内部 LLM 拼脚本，无统一策略、无审计日志、无回滚；(3)
+    购买商业低代码工具但按席位/功能付费，策略粒度粗且不能'一次部署、按代码治理'。
+  current_alternative_en: (1) IT manually builds or configures low-code per request, cycle measured in
+    weeks; (2) staff script their own tools via ChatGPT/internal LLM with no unified policy, audit log,
+    or rollback; (3) commercial low-code SaaS priced by seat/feature with coarse policy granularity, not
+    'deploy once, govern by code'.
+  usage_reason: 相较 IT 逐个项目审批的旧流程，kuriko 用一次部署+策略即代码替代每个新工具的个案评估：员工在策略允许范围内自选构建器搭建，IT 只需审计策略执行日志而非逐个批复。推断：IT
+    人力 <5 人、内部工具需求月均 3+ 次的成长型企业会优先选择它，因为审批周期从周级降到小时级，且合规边界由代码而非口头约定。
+  usage_reason_en: 'Versus the old per-project IT approval flow, kuriko replaces case-by-case review with
+    one deployment plus policy-as-code: staff self-serve within policy bounds while IT audits execution
+    logs instead of approving each request. Inferred: growth companies with <5 IT staff and 3+ monthly
+    internal-tool requests would choose it because approval cycle drops from weeks to hours and compliance
+    boundaries are enforced by code, not verbal agreements.'

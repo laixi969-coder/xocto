@@ -1,0 +1,42 @@
+- id: req-initial-zerog-agy-toolkit-2026-12-13
+  project_slug: zerog-agy-toolkit
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多账号 AI 平台用户的配额跟踪与切换痛点，旧流程为手动改配置和逐面板查看，工作流结构上成立。
+    evidence_ids:
+    - ev-40502ce8c7c18957
+  - gate: consensus
+    status: insufficient
+    reason: 开源仓库 48 星、0 fork、0 issue，7 天内无用户评价或采用案例，无法确认持续使用。
+    evidence_ids:
+    - ev-6c3452c57abcf0a3
+  - gate: model
+    status: insufficient
+    reason: 开源工具包，无定价页或商业模式说明，买方路径不清。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 无交付结果验证、无留存或复购数据，仅凭星数增长无法确认持续采用。
+    evidence_ids:
+    - ev-6f26822147901a53
+  next_validation: 仓库是否出现 issue 讨论、fork 或 PR 活动，以及是否出现付费版或 SaaS 部署说明。
+  market: ''
+  job: 使用 Google Antigravity 的开发者或工程团队，在多人协作或测试多账号场景下，需要跟踪各账号 token 配额、切换活跃账号并将界面翻译为母语。
+  job_en: Developers or engineering teams using Google Antigravity who, in multi-person or multi-account
+    testing, need to track per-account token quotas, switch active accounts, and localize the UI into
+    their language.
+  pain: 多账号切换需手动改配置文件；token 用量分散在各面板中无法一眼对比；非英文用户面对全英文界面操作效率低。
+  pain_en: Switching accounts requires manual config edits; token usage is scattered across panels with
+    no at-a-glance comparison; non-English users face a fully English UI that slows down operations.
+  current_alternative: 手动编辑配置文件切换账号、在浏览器中逐个面板查看用量、使用浏览器翻译插件。
+  current_alternative_en: Manually editing config files to switch accounts, checking usage panels one
+    by one in a browser, and using browser translation plugins.
+  usage_reason: 推断：相较手动改配置和逐面板查用量，该工具将多账号凭据集中管理并自动聚合 token 消耗，减少切换与排查时的重复操作，因此多账号用户或跨语言团队会打开它。
+  usage_reason_en: 'Inferred: compared to manual config edits and per-panel checks, this tool centralizes
+    multi-account credentials and auto-aggregates token consumption, reducing repetitive switching and
+    troubleshooting steps, so multi-account users or cross-language teams would open it.'

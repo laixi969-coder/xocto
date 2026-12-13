@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSmFtUkVmbmRy
 summary: 博通推出VMware AI Factory，用于AI基础设施部署 富途牛牛
 first_seen: '2026-08-31T15:21:55Z'
 last_seen: '2026-09-01T14:56:33Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

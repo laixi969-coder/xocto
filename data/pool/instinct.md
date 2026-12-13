@@ -3,34 +3,38 @@ slug: instinct
 name: Instinct
 builder: Spear Street Technology
 category: 通用助手
-summary_zh: 个人在需要代办日常事务时，通过短信或电话联系 Instinct，它像人一样使用电话和电脑，替用户下单食材、订周末回家的火车票、买日用品、给朋友送花或找周末场地。用户拿到的是已执行的代办结果，但具体确认环节、失败处理和覆盖范围仍待核验。
-inspiration: 趋势：助手从“给建议”走向“替你打电话、替你下单”，把执行权交给模型，个人事务代办成为新战场。切入：先选一个高频、可核对、失败代价低的场景（如周末场地预订或生鲜补货）做深，按成功代办收费；不要从全品类通用助手正面打，那已被大厂入口占据。
-summary_en: When someone needs an everyday errand handled, they text or call Instinct, which uses a phone
-  and computer the way a person would to order ingredients, book a weekend train home, buy groceries,
-  send flowers or find a court. The user gets an executed errand, though confirmation steps, failure handling
-  and coverage still need verification.
-inspiration_en: 'Trend: assistants are moving from giving advice to making calls and placing orders, handing
-  execution to the model, and personal errand-running is becoming a new battleground. Entry: pick one
-  high-frequency, checkable, low-cost-of-failure task (weekend court booking or grocery restock) and charge
-  per completed errand; do not attack the all-purpose assistant head-on, where big-platform entry points
-  already sit.'
+summary_zh: Instinct 是一款面向普通消费者的个人助理应用。用户无需切换至复杂网页或独立工作台，直接在系统短信、RCS 或专用移动客户端中发送文字与发起通话，由系统调用智能体处理日程安排、信息答复与日常任务，人工可在客户端中随时核验并介入调整。
+inspiration: 寄生于第三方 IM 通道的 AI 助理正遭遇平台封禁与规则挤压。创业切入点在于迅速补齐独立客户端，同时借道系统级 RCS 或运营商短信协议建立原生触达，避免核心用户关系被单一头部社交软件卡脖子。
+summary_en: Instinct is a personal AI assistant that allows consumers to handle schedules, queries, and
+  daily tasks via text messages, RCS, and phone calls. Users interact directly within messaging channels
+  or its standalone app, keeping daily workflow friction low.
+inspiration_en: AI agents built inside third-party messaging apps face severe platform risk. Teams must
+  establish standalone apps while adopting native RCS to secure direct user touchpoints.
 priority_review: true
 project_type: new_application
-industries: []
-industries_en: []
+industries:
+- 消费互联网
+- 通信服务
+industries_en:
+- Consumer Internet
+- Telecommunications
 jobs:
-- 个人事务代办（订食材、订票、订场地、送花等）
+- 个人助理
+- 普通消费者
 jobs_en:
-- Personal errands (ordering ingredients, booking travel, reserving courts, sending flowers)
-regions: []
-regions_en: []
+- Personal Assistant
+- Consumer
+regions:
+- 美国
+regions_en:
+- United States
 open_source: false
 url: https://instinct.com/
 canonical_url: https://instinct.com
 summary: A personal AI assistant accessed through text and phone calls.
 first_seen: '2026-08-29T03:43:29Z'
 last_seen: '2026-12-13T09:41:33Z'
-status: pending_filter
+status: queued
 sources:
 - newssearch
 - marketfeeds

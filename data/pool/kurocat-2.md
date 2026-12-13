@@ -22,7 +22,7 @@ summary: KuroCat — Free open-source native desktop cat pet & OBS overlay (Bong
   802 KB)｜开源免费原生桌面萌猫（全平台 macOS·Win·Linux·UOS / 2.5D转头捕猎 / 数位板 / OBS透明绿幕 / 在线皮肤工坊 / 零按键上传）
 first_seen: '2026-11-26T04:10:31Z'
 last_seen: '2026-12-13T09:40:55Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

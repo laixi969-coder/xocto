@@ -22,7 +22,7 @@ summary: 🌟 Curated list of awesome Google Antigravity plugins, UI Sidecars, D
   MCP bundles, Skills & Marketplace extensions (English / 中文)
 first_seen: '2026-12-01T10:55:12Z'
 last_seen: '2026-12-13T09:40:55Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

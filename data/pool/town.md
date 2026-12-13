@@ -2,26 +2,31 @@
 slug: town
 name: Town
 builder: ''
-category: ''
-summary_zh: ''
-inspiration: ''
-summary_en: ''
-inspiration_en: ''
+category: 通用助手
+summary_zh: Town 是一款 AI 助手产品，上线四个月即获独角兽估值并完成 1.08 亿美元 B 轮融资，总部位于旧金山。其具体服务场景与用户工作流在现有公开材料中未明确。
+inspiration: 一家 AI 助手公司四个月内从上线到独角兽，说明其切入的场景需求密度极高。下一步需确认 Town 服务的具体行业与旧流程，再判断切入可行性。
+summary_en: Town is an AI assistant that reached a $1B valuation four months after launch, closing a $108M
+  Series B. Based in San Francisco; its specific use case and user workflow remain undetailed in public
+  materials.
+inspiration_en: 'A four-month path to unicorn status in AI assistants signals intense demand in a narrow
+  vertical. Next step: confirm Town''s specific industry and replaced workflow before assessing replicability.'
 priority_review: false
 project_type: new_application
 industries: []
 industries_en: []
 jobs: []
 jobs_en: []
-regions: []
-regions_en: []
+regions:
+- 北美
+regions_en:
+- North America
 open_source: false
 url: https://town.com/
 canonical_url: https://town.com
 summary: Named to Madrona's 2026 Intelligent Applications 40 (Mid stage).
 first_seen: '2026-08-31T15:00:01+00:00'
 last_seen: '2026-12-09T06:46:54Z'
-status: pending_filter
+status: watching
 sources:
 - ia40
 - marketfeeds

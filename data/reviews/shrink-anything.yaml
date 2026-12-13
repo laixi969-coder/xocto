@@ -1,0 +1,46 @@
+- id: req-initial-shrink-anything-2026-12-13
+  project_slug: shrink-anything
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 解决的具体任务是安全缩减代码库体积；痛点是手动删除怕回归、检测工具只能标记不能执行；旧做法是 IDE 提示加人工判断。工作流结构上成立。
+    evidence_ids:
+    - ev-93c5a6ea7b1d864b
+  - gate: consensus
+    status: insufficient
+    reason: 项目星标三周从 579 增至 626，属社区关注度信号，非持续采用或付费证据；无客户案例或留存数据。
+    evidence_ids:
+    - ev-93c5a6ea7b1d864b
+    - ev-9c26417e1fe9f22f
+  - gate: model
+    status: insufficient
+    reason: 未见定价页或企业版入口；推断可能走开源加企业授权或 DevOps 附加服务路径，买方为工程团队负责人，属判断非已验证事实。
+    evidence_ids:
+    - ev-93c5a6ea7b1d864b
+  - gate: truth
+    status: supported
+    reason: 删除后跑测试、失败回滚，安全边界确定性高；输出是文件级删除而非文本生成，无幻觉风险；人工确认边界为测试套件通过。
+    evidence_ids:
+    - ev-93c5a6ea7b1d864b
+  next_validation: 查看项目是否新增企业版定价页、CI 集成文档或公开部署案例，确认付费路径与持续采用。
+  market: ''
+  job: 全栈或平台工程师在季度代码审计或新人接手遗留模块时，面对依赖膨胀、含大量废弃文件和未用资产的项目，需要安全缩减代码量而不破坏现有功能。
+  job_en: A full-stack or platform engineer performing a quarterly code audit or onboarding onto a legacy
+    module faces a bloated project with unused dependencies and dead files, and must safely reduce code
+    volume without breaking existing functionality.
+  pain: 手动删代码怕误删导致回归；现有检测工具只能标记不能执行；人工审查上百个 unused import 和 stale dependency 耗时且易遗漏。
+  pain_en: Manual deletion risks regressions; existing dead-code detectors can flag but not execute; manually
+    reviewing hundreds of unused imports and stale dependencies is time-consuming and error-prone.
+  current_alternative: 用 IDE 的 unused import 提示逐个清理，或用 ESLint / dead-code 检测器输出报告后手动判断，CI 中偶尔跑 bundle
+    分析。
+  current_alternative_en: Manually clearing unused imports via IDE hints, running ESLint or dead-code
+    detectors and judging results by hand, or occasionally running bundle analysis in CI.
+  usage_reason: 推断：shrink-anything 将检测、删除、测试验证合并为一次命令，每步删除后自动跑测试，失败即回滚，消除了工程师手动判断"这段能不能删"的认知负担；对测试文化薄弱的中小团队，安全边界从经验降为测试通过，因此季度清理或合并遗留仓库时更可能触发。
+  usage_reason_en: 'Inferred: shrink-anything merges detect-delete-test-verify into one command, auto-running
+    tests after each deletion and rolling back on failure, removing the cognitive load of manually judging
+    "can this be deleted." For teams with thin testing culture, the safety bar drops from experience to
+    tests passing, making quarterly cleanups or legacy merges more likely to adopt it.'

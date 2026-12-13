@@ -22,7 +22,7 @@ summary: Live session context window monitor for Google Antigravity — token br
   orchestrator models & interactive turn history in the side pane.
 first_seen: '2026-12-10T10:24:57Z'
 last_seen: '2026-12-13T09:40:55Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

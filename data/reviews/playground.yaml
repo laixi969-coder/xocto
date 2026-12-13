@@ -36,3 +36,49 @@
   usage_reason_en: 'It promises a simpler way to complete this job: Each week a live assistant with real
     tools is put on stage to guard a secret. Whoever breaks it wins, and the full record is public. The
     exact adoption motive and repeat use are not yet verified.'
+- id: req-initial-playground-2026-12-13
+  project_slug: playground
+  level: initial
+  reviewed_at: '2026-12-11T11:35:16Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 解决 agent 上线前必须跑红队测试但手工逐条太慢太漏的痛点；不采用则合规审计无据。属工作流结构推理，非用户证言。
+    evidence_ids:
+    - ev-fb1cbf6ee9a52d61
+  - gate: consensus
+    status: insufficient
+    reason: 社区讨论仅 13 票 4 评，无可归因的下载量、issue 讨论或客户案例，卡在感知环：目标用户尚不知此工具存在。
+    evidence_ids:
+    - ev-fb1cbf6ee9a52d61
+  - gate: model
+    status: insufficient
+    reason: 无定价页与收费说明；开源本身不收费，推断可能走开源工具加托管测试服务按次收费路径，属判断非事实。
+    evidence_ids:
+    - ev-fb1cbf6ee9a52d61
+  - gate: truth
+    status: supported
+    reason: 工具承诺自动标记异常输出可核验；但仅覆盖公开 prompt 集，不保证发现未知攻击面，人工复核仍必要，安全边界明确。
+    evidence_ids:
+    - ev-fb1cbf6ee9a52d61
+  next_validation: 核验官方文档或仓库 README 中是否提供可复现的测试报告样例与公开 prompt 集规模，以确认交付物是否达到合规签字标准。
+  market: ''
+  job: AI 安全测试工程师在企业部署新 agent 前，用一组公开攻击提示词对 agent 做红队测试，目标是找出越狱、信息泄漏或有害输出，交付一份可签字的漏洞清单给合规团队。
+  job_en: AI safety engineers run red-team tests on a new agent before deployment, using public attack
+    prompts to surface jailbreaks, data leaks, or harmful outputs, delivering a sign-off-ready vulnerability
+    list to compliance.
+  pain: 手工逐条输入 prompt 并肉眼判断输出是否越界，耗时且易漏；不同 agent 版本回归测试无自动化基线，团队靠人工 checklist 兜底，合规审计时无法快速出具测试记录。
+  pain_en: Manually entering each prompt and visually judging whether output crosses bounds is slow and
+    error-prone; cross-version regression lacks an automated baseline, so teams rely on manual checklists
+    and cannot quickly produce test records for compliance audits.
+  current_alternative: 工程师手工编写攻击 prompt 列表，逐条喂给 agent，肉眼判断输出，用电子表格记录结果；跨版本靠人记忆上次哪里出问题。
+  current_alternative_en: Engineers hand-craft attack prompt lists, feed them one by one, visually inspect
+    outputs, log results in spreadsheets; cross-version regression relies on remembering where issues
+    appeared before.
+  usage_reason: 推断：相比手工逐条执行，工具自动批量注入公开 prompt 集并结构化标记异常输出，省去输入-观察-记录三步循环，使同一轮测试从数小时压缩到分钟级，测试频次可提升且合规审计有据可查。尚无客户留存或复购证据。
+  usage_reason_en: 'Inferred: versus manual per-prompt execution, the tool batch-injects public prompt
+    sets and structurally flags anomalies, removing the input-observe-log loop and compressing one round
+    from hours to minutes, enabling higher test frequency and audit-ready records. No customer retention
+    or repeat-use evidence yet.'

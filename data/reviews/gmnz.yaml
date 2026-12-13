@@ -1,0 +1,44 @@
+- id: req-initial-gmnz-2026-12-13
+  project_slug: gmnz
+  level: initial
+  reviewed_at: '2026-12-13T09:40:51Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 连
+    evidence_ids:
+    - ev-567967b0b20ddf72
+  - gate: consensus
+    status: challenged
+    reason: 未进入：价值关未通过，无法完成后续判断。
+    evidence_ids:
+    - ev-567967b0b20ddf72
+  - gate: model
+    status: challenged
+    reason: 未进入：价值关未通过，无法完成后续判断。
+    evidence_ids:
+    - ev-567967b0b20ddf72
+  - gate: truth
+    status: challenged
+    reason: 未进入：价值关未通过，无法完成后续判断。
+    evidence_ids:
+    - ev-567967b0b20ddf72
+  next_validation: 项目页是否补充具体教学模块、覆盖知识点列表、或早期学习者的公开使用反馈与完成记录
+  market: ''
+  job: 学习计算机图形学或引擎开发的人，需要在交互式 3D 环境中理解渲染、物理等概念；具体学习路径和任务形式在公开材料中未说明
+  job_en: People learning computer graphics or engine development need an interactive 3D environment to
+    understand rendering, physics, etc.; specific learning path and task format are not stated in public
+    materials
+  pain: 传统学习路径是读教材加跑示例代码，缺乏即时交互反馈；但 gmnz 解决的具体痛点和相较替代方案的差异未公开说明
+  pain_en: Traditional learning path is reading textbooks plus running sample code with limited instant
+    feedback; but the specific pain point gmnz addresses and its difference from alternatives are not
+    publicly stated
+  current_alternative: 阅读计算机图形学教材加在 Godot/Unity 中手动复现示例，或观看视频课程
+  current_alternative_en: Reading computer graphics textbooks plus manually reproducing examples in Godot/Unity,
+    or watching video courses
+  usage_reason: 无法推断：公开材料未说明 gmnz 相较教材加引擎手动操作具体减少了哪一步、改善了哪项可核对结果；缺少使用场景、用户反馈或交付示例
+  usage_reason_en: 'Cannot infer: public materials do not state which specific step gmnz reduces or which
+    verifiable outcome it improves compared to textbook-plus-manual-engine workflow; missing use cases,
+    user feedback, or delivery examples'

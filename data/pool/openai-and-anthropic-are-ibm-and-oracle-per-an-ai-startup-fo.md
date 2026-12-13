@@ -23,7 +23,7 @@ summary: OpenAI and Anthropic “Are IBM and Oracle,” per an AI Startup Founde
   of AI? Yahoo Finance
 first_seen: '2026-12-13T09:41:33Z'
 last_seen: '2026-12-13T09:41:33Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -1,0 +1,46 @@
+- id: req-initial-seo-skills-2026-12-13
+  project_slug: seo-skills
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: SEO 流量异常审计是高频、碎片化、有明确旧替代（手动 Search Console + 关键词工具）的刚性任务；产品把多步流程封装为一次输入即可跑完的闭环，结构上成立
+    evidence_ids:
+    - ev-a5da2e315115c70c
+  - gate: consensus
+    status: insufficient
+    reason: 开源关注度 10 天内从 192 涨至 285，但 fork 为 0、issue 为 0，说明尚处早期兴趣阶段，未见深度社区集成或用户口碑扩散
+    evidence_ids:
+    - ev-84598ab70b388a17
+    - ev-a5da2e315115c70c
+  - gate: model
+    status: insufficient
+    reason: 免费开源 + 可选 Ryze AI 接入，未见公开定价页、客户案例或收入模型；谁付费、按什么计价尚无法从现有材料确认
+    evidence_ids:
+    - ev-84598ab70b388a17
+  - gate: truth
+    status: insufficient
+    reason: 无 before/after 审计结果、无用户评价确认诊断准确性、无交付质量对比数据；技能结构合理但实际输出质量仍待核验
+    evidence_ids: []
+  next_validation: 检查 Ryze AI 接入端是否上线公开定价页或按次计费入口；同时观察未来两周开源 fork 数与 issue 活跃度是否出现非零增长，以判断是否进入实际工作流
+  market: ''
+  job: SEO 专员或独立站长在站点流量异常下跌时，需登录 Search Console 逐页排查索引丢失、定位技术根因、做关键词诊断并制定修复方案，单次完整审计耗时 2-4 小时
+  job_en: An SEO specialist or independent site owner experiences an unexplained traffic drop and must
+    log into Search Console to check lost indexing, identify the root technical cause, diagnose keyword
+    issues, and plan a fix; a full manual audit takes 2-4 hours
+  pain: 审计流程碎片化：Search Console 面板、索引报告、关键词工具分散在不同后台，非技术站长容易漏掉根因，小团队没有专人 7×24 盯盘
+  pain_en: The audit workflow is fragmented across Search Console panels, indexing reports, and keyword
+    tools in different dashboards; non-technical site owners often miss the root cause, and small teams
+    lack someone to monitor around the clock
+  current_alternative: 人工逐页检查 Search Console 后台，配合 Ahrefs 或 SEMrush 做关键词对比，手动整理表格记录；小团队或独立站长靠经验判断，无固定审计
+    SOP
+  current_alternative_en: Manual page-by-page Search Console checks paired with keyword tools like Ahrefs
+    or SEMrush, findings compiled in spreadsheets; small teams or solo owners rely on experience with
+    no fixed audit SOP
+  usage_reason: 推断：将多步审计封装为 Claude 可执行技能后，站长只需一次喂入站点数据即可拿到结构化诊断，省掉在多个后台间切换与手动整理表格的步骤；但缺少用户留存、复购或客户案例，是否长期留在工作流中未验证
+  usage_reason_en: 'Inferred: packaging multi-step audits as Claude-executable skills lets a site owner
+    feed data in once and receive a structured diagnosis, eliminating back-and-forth between dashboards
+    and manual table assembly; however, no retention, repeat-use, or customer-case evidence yet'

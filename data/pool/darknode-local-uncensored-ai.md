@@ -22,7 +22,7 @@ summary: 🧠 Free local AI agent for PC. Uncensored text, image & video generat
   on Llama-3-8B. 100% offline, zero cloud. Windows & Linux.
 first_seen: '2026-12-12T11:52:09Z'
 last_seen: '2026-12-13T09:40:55Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

@@ -1,0 +1,43 @@
+- id: req-initial-unspoken-heart-2026-12-13
+  project_slug: unspoken-heart
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它解决持久代理中情绪跨会话断裂的问题，但痛点刚性不足：多数代理无需独立情绪引擎即可工作，欲望状态部分尤为推测；开源仓库星数 228 且两次采集间增长近乎停滞，无外部采用或用户反馈
+    evidence_ids:
+    - ev-a9b995f4eecb20cc
+    - ev-ce821e7f7e510d41
+    - ev-08d584c9eaf86d57
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：价值关已 challenged，共识判断前置不成立
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 未进入：价值关已 challenged，商业模型判断前置不成立
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值关已 challenged，交付确定性判断前置不成立
+    evidence_ids: []
+  next_validation: 开源仓库 issue 或 discussion 中是否出现外部开发者描述'接入后角色情绪仍断裂'的具体场景与部署反馈
+  market: ''
+  job: 开发持久对话代理（角色扮演、虚拟陪伴、客服记忆体）的工程师，在需要让 AI 角色跨多轮、多会话保持情绪连贯与目标驱动时，接入情绪与欲望状态引擎
+  job_en: Engineers building persistent conversational agents (roleplay, virtual companions, customer-service
+    memory) plug in an emotion-and-desire state engine when a character must maintain emotional continuity
+    and goal-driven behavior across turns and sessions
+  pain: 当前多数代理仅靠上下文窗口维持短期记忆，角色情绪在会话切换后丢失，欲望与目标没有结构化追踪，导致角色行为前后不一致
+  pain_en: Most agents rely on context windows for short-term memory; emotional state is lost between
+    sessions, and desires or goals lack structured tracking, causing inconsistent character behavior
+  current_alternative: 手写状态变量、通用键值存储，或在提示词中直接嵌入情绪描述，无标准化接口与更新规则
+  current_alternative_en: Hand-coded state variables, generic key-value stores, or emotion descriptions
+    embedded directly in prompts, without a standardized interface or update rules
+  usage_reason: 相较手写状态变量，此库提供统一的情绪/欲望状态接口与更新规则，减少跨会话状态同步的手写逻辑；但尚无用户反馈确认此为刚性需求，推断多数小型代理可用上下文管理替代，缺少留存与重复使用证据
+  usage_reason_en: 'Versus hand-coded state variables, this library offers a unified emotion/desire interface
+    and update rules, reducing hand-written cross-session state sync; however no user feedback confirms
+    this as a rigid need. Inferred: most small agents can substitute with context management. No retention
+    or repeat-use evidence.'

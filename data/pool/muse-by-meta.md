@@ -3,32 +3,47 @@ slug: muse-by-meta
 name: Meta Muse
 builder: Meta
 category: 通用助手
-summary_zh: 面向个人用户的通用智能体，宣称替用户把事情办完；但候选材料只给出这一句定位，谁在什么工作节点打开它、AI 接收什么材料、执行哪些动作、最终交付什么，均未提供，具体流程与交付仍待核验。
-inspiration: 趋势是个人智能体从演示走向日常任务代办，大厂开始把资源从企业侧挪向个人侧。切入不在通用代办本身，而在被大厂忽略的垂直旧流程：例如房产经纪的带看记录整理、跨境卖家的多平台订单核对，把代办能力绑到一条可核对结果的行业链路里收费。
-summary_en: A consumer-facing general agent that claims to get things done for the user; the candidate
-  material offers only this positioning, with no detail on who opens it at which work step, what material
-  the AI receives, what actions it performs or what it delivers, so the concrete workflow and output remain
-  unverified.
-inspiration_en: The trend is personal agents moving from demos into everyday task handling, with large
-  vendors shifting resources from enterprise to consumer. The opening is not generic task handling but
-  vertical legacy workflows big vendors ignore, such as turning property-agent viewing notes into records
-  or reconciling multi-platform orders for cross-border sellers, charging against a checkable industry
-  outcome.
+summary_zh: 中小企业主与即时通讯用户在 Messenger 或后台处理营销与运营事务时使用；系统读取 Shopify、HubSpot 等工具数据并执行跨应用任务，在后台持续运行并在用户返回时提供待审批动作与执行摘要，由人工确认推进。
+inspiration: 趋势：大厂通用助手正借由即时通讯网络与主流 SaaS 深度集成下沉至企业业务流。切入：中小团队切忌硬拼通用入口，应针对特定海外本地会计或合规软件提供高权限、审计严密的垂直代理方案。
+summary_en: Small business owners and Messenger users open Muse to automate marketing and customer tasks;
+  it ingests data from tools like Shopify and HubSpot, executes background workflows, and presents pending
+  actions for human approval upon return.
+inspiration_en: 'Trend: Big tech AI assistants are penetrating SMB operations via messaging distribution
+  and SaaS integrations. Entry point: Avoid competing on general access; focus on specialized, audit-ready
+  vertical agents for local accounting or compliance workflows.'
 priority_review: true
 project_type: new_application
-industries: []
-industries_en: []
-jobs: []
-jobs_en: []
-regions: []
-regions_en: []
+industries:
+- 通用业务
+- 跨境电商
+- 零售
+industries_en:
+- General Business
+- Cross-border E-commerce
+- Retail
+jobs:
+- 中小企业主
+- 客服人员
+- 运营专员
+jobs_en:
+- Small Business Owners
+- Customer Support Agents
+- Operations Specialists
+regions:
+- 全球
+- 亚太
+- 北美
+regions_en:
+- Global
+- Asia-Pacific
+- North America
 open_source: false
 url: https://muse.ai/
 canonical_url: https://muse.ai
 summary: Your personal AI agent that gets things done
 first_seen: '2026-09-10T05:13:24Z'
 last_seen: '2026-12-13T09:41:33Z'
-status: pending_filter
+status: queued
 sources:
 - producthunt
 - marketfeeds

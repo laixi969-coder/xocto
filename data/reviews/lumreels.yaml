@@ -1,0 +1,54 @@
+- id: req-initial-lumreels-2026-12-13
+  project_slug: lumreels
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决批量竖屏短视频出片的具体任务：创作者输入文字脚本，AI 自动编码场景并渲染带音乐和配音的 9:16 MP4，替代过去 CapCut 手动拖拽或外包剪辑。痛点刚性（投流与电商上新要求日更多条），交付确定（文本进、MP4
+      出）。越南语支持指向明确地域市场。
+    evidence_ids:
+    - ev-9dddca87ee84986e
+    - ev-b7f134de73d85095
+  - gate: consensus
+    status: supported
+    reason: 一周内 star 从 595 增至 773（日增约 36），fork 238，open issue 仅 1 个，社区关注在加速且核心功能稳定。但尚无付费、留存或客户案例证明持续采用。
+    evidence_ids:
+    - ev-9dddca87ee84986e
+    - ev-c206b309c9f5231b
+    - ev-17577adcde0a15b7
+    - ev-525164d8d1fd06b2
+    - ev-1ae56510211a3485
+    - ev-b7f134de73d85095
+  - gate: model
+    status: insufficient
+    reason: 开源项目无定价页，买方路径未明。MCP 与 REST 接口暗示可被嵌入付费代理产品或 SaaS，但自身商业模式（免费开源加云渲染按量？按条计费？）未在材料中披露。这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-b7f134de73d85095
+  - gate: truth
+    status: supported
+    reason: 输入为文字脚本，输出为 9:16 MP4 文件，交付链闭合；100 余风格与英、越双语配音是具体可核对参数。场景以 HTML/SVG/WebGL 编码而非像素生成，技术路径可复现，不存在输出幻觉风险。
+    evidence_ids:
+    - ev-9dddca87ee84986e
+    - ev-b7f134de73d85095
+  next_validation: 检查仓库是否在两周内新增云渲染 API 定价页或按条计费入口；若仍无收费信号，商业模型关维持 insufficient，同时观察 issue 与 discussion
+    是否出现客户集成案例。
+  market: ''
+  job: 短视频创作者与内容营销团队每周需产出数十条 9:16 竖屏视频（TikTok、Reels、Shorts），过去靠 CapCut 模板手动拖拽或外包剪辑，单条制作耗时 30 至 60 分钟。
+  job_en: Short-form video creators and content marketing teams produce dozens of 9:16 vertical clips
+    weekly for TikTok, Reels, and Shorts; previously relying on CapCut templates or outsourced editing
+    at 30-60 min per clip.
+  pain: 批量出片时人工剪辑成为瓶颈：模板复用受限、多语言配音需逐条录制、场景切换全靠手拖，产能跟不上投流或电商上新节奏。
+  pain_en: 'Manual editing becomes the bottleneck at volume: template reuse is limited, multilingual voiceover
+    requires per-clip recording, scene transitions are manual, and production pace lags behind ad-buying
+    or e-commerce listing schedules.'
+  current_alternative: CapCut 手动剪辑、After Effects 模板、或 Runway/Pika 等 AI 视频工具（按条付费、风格不可编程）。
+  current_alternative_en: CapCut manual editing, After Effects templates, or Runway/Pika AI video tools
+    (per-clip pricing, non-programmable styles).
+  usage_reason: 推断：相比 CapCut 手动拖拽，lumreels 将脚本到场景编码到渲染到配音整条链路自动化，一条文本输入直接产出成品 MP4，省去逐场景手动操作；越南语配音支持让东南亚本地创作者无需依赖外语配音员。尚未有留存或复购数据确认其已进入日常工作流。
+  usage_reason_en: 'Inferred: versus manual CapCut dragging, lumreels automates the entire script-to-scene-coding-to-render-to-voiceover
+    pipeline; one text input yields a finished MP4, eliminating per-scene manual work. Vietnamese voice
+    support lets SEA creators avoid hiring foreign voice actors. No retention or repeat-use data yet confirms
+    daily workflow adoption.'

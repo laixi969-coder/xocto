@@ -1,0 +1,48 @@
+- id: req-initial-learn-mcp-2026-12-13
+  project_slug: learn-mcp
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的具体需求：独立开发者构建可售卖多租户 MCP 服务器时，鉴权、部署、计费串联无现成模板，从零搭建需数天。痛点刚性：MCP 生态扩张使远程多租户服务器成为新标准需求，不建则无法对外提供接入服务。买方为独立开发者或小团队，旧行为（散读文档
+      + 手动搭原型）可还原。
+    evidence_ids:
+    - ev-e155d79308606259
+  - gate: consensus
+    status: insufficient
+    reason: forks 825 远高于 stars 84（约 10:1），说明被大量作为模板使用，但无公开评论、无客户案例、无独立评价。无法确认持续采用或复购。
+    evidence_ids:
+    - ev-1deea75056e17860
+  - gate: model
+    status: insufficient
+    reason: 未找到定价页或收费方式。推断收入路径为 CCDV-F 认证费用或课程订阅，但无公开数据佐证。
+    evidence_ids:
+    - ev-e155d79308606259
+  - gate: truth
+    status: insufficient
+    reason: 交付物为代码模板 + 课程，多租户隔离与计费逻辑仍需学员自行测试；无公开部署案例或 SLA 承诺。MCP 协议本身仍在快速迭代，模板可能需频繁更新。
+    evidence_ids:
+    - ev-1deea75056e17860
+  next_validation: Panaversity 官网是否上线 CCDV-F 认证定价页或公开学员部署案例（含多租户 MCP 服务器的实际计费截图）。
+  market: ''
+  job: 独立开发者或小团队技术负责人，需要为 Claude / ChatGPT 插件生态构建一个可多租户部署、可对外出售的远程 MCP 服务器，处理鉴权、数据库、部署与计费全流程。
+  job_en: Indie developers or small-team tech leads who need to build a multi-tenant remote MCP server
+    for the Claude/ChatGPT plugin ecosystem, covering auth, database, deployment, and billing end-to-end.
+  pain: MCP 官方文档分散，多租户鉴权（Better Auth）、Cloudflare Workers 部署与 Neon 数据库串联没有现成模板；从零搭建多租户隔离与计费逻辑需数天试错，且缺少覆盖"学完即可上线售卖"的完整路径。
+  pain_en: MCP official docs are scattered; no ready-made template wires together multi-tenant auth (Better
+    Auth), Cloudflare Workers deployment, and Neon database. Building multi-tenant isolation and billing
+    from scratch takes days of trial-and-error, and no end-to-end learn-to-deploy path exists.
+  current_alternative: 自行阅读 MCP 规范 + Cloudflare 文档 + Better Auth 文档，在本地从零搭建原型，手动处理多租户隔离与计费，再逐步上线；或参加未覆盖
+    MCP 的通用 Web 开发课程。
+  current_alternative_en: Reading MCP spec, Cloudflare docs, and Better Auth docs separately, building
+    a local prototype from scratch, manually handling multi-tenant isolation and billing, then iterating
+    to production; or attending generic web-dev courses that do not cover MCP.
+  usage_reason: （推断）fork 仓库后得到预接好的鉴权、数据库与部署脚手架，将多租户 MCP 服务器从"读文档 → 从零搭"压缩为"跟模板改参数 → 部署上线"，节省数天搭建时间；需要对外出售可计费
+    MCP 服务的独立开发者会在准备认证或客户交付前选择它，而非继续拼凑分散文档。
+  usage_reason_en: (Inference) Forking the repo yields a pre-wired auth, database, and deploy scaffold,
+    compressing multi-tenant MCP server setup from 'read docs → build from scratch' to 'fill in template
+    parameters → deploy', saving days of setup. Indie developers selling a billable MCP service would
+    choose this over stitching together scattered docs before certification or client delivery.

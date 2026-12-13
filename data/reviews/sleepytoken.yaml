@@ -1,0 +1,51 @@
+- id: req-initial-sleepytoken-2026-12-13
+  project_slug: sleepytoken
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决'配额闲置 + 想法未执行'的双重浪费：用户已付费的 token 被利用，碎片想法被批量推进。旧流程是手动逐条 prompt、在线等待、逐项目拼装；产品把整条链路变成夜间自动批处理。106
+      fork 与 38 issue 说明有人实际克隆运行。（工作流结构推理）
+    evidence_ids:
+    - ev-5421a93711622515
+    - ev-e6416f2bbd461838
+  - gate: consensus
+    status: supported
+    reason: 4 天内 1,116 star、106 fork（9.5% fork 比）表明开发者在克隆试用而非仅收藏。38 open issue 反映实际使用中的交互。但增长前高后低，无法确认是否持续留存。
+    evidence_ids:
+    - ev-89fa91eb5ad8ebff
+    - ev-5421a93711622515
+  - gate: model
+    status: insufficient
+    reason: 开源免费，无定价页、无托管版、无付费路径。用户已为 AI 订阅付费，工具本身不新增成本；若未来出现按项目交付收费的托管层，买方可能是团队或工作室。这是判断，非已验证事实。
+    evidence_ids:
+    - ev-5421a93711622515
+  - gate: truth
+    status: insufficient
+    reason: 核心承诺'turning notes into projects'范围模糊：产出是可编译代码库、文档还是半成品仓库？用户醒来后需审查与修正的程度未知。无用户贴出的实际输出样本或 issue
+      中的质量反馈可核验。
+    evidence_ids:
+    - ev-5421a93711622515
+  next_validation: 检查 sleepytoken 仓库 issue 区与 discussion 中是否有用户贴出实际生成项目的截图、运行日志或质量反馈，以核验输出可运行性与用户是否持续使用。
+  market: ''
+  job: 持有 AI 订阅（Claude、Copilot 等）的开发者或独立创作者，白天积累大量笔记与想法但缺乏整块执行时间，需要在不额外付费的情况下将碎片想法转化为可运行的项目初稿。
+  job_en: Developers or indie makers with AI subscriptions who accumulate notes and ideas during the day
+    but lack dedicated execution time, needing to convert scattered ideas into runnable project drafts
+    without paying extra.
+  pain: 配额长期闲置或月底清零；'从想法到项目'需手动逐条 prompt、调试、整理，耗时且易中断；现有 AI 工具要求用户全程在线，无法利用夜间批量处理。
+  pain_en: Quotas sit idle or expire monthly; the idea-to-project step requires manual per-prompt iteration,
+    debugging, and organization. Existing AI tools demand full online attention and cannot batch-process
+    overnight.
+  current_alternative: 手动打开 AI 聊天界面逐条喂给模型、复制输出，再在 IDE 或文档中拼凑项目；或使用通用 AI 助手但需全程在线等待。
+  current_alternative_en: Manually opening AI chat to feed ideas one-by-one, copying outputs, and assembling
+    projects in an IDE or doc; or using a general AI assistant requiring full online attention.
+  usage_reason: 相较手动逐条 prompt 的旧做法，sleepytoken 将'读笔记→调用剩余 token→生成项目骨架'整条链路自动化，用户白天记录想法、夜间无需操作，醒来审查输出即可。因此有
+    AI 订阅配额闲置且 idea 积累多但执行时间碎片化的开发者会在配额充裕时段选择它。（推断：基于产品能力与任务匹配，非用户口述。）
+  usage_reason_en: 'Versus the manual per-prompt workflow, sleepytoken automates the full chain of reading
+    notes, invoking remaining tokens, and generating project scaffolds. Users jot ideas by day and review
+    outputs upon waking, no overnight operation needed. Developers with idle quotas and idea backlog but
+    fragmented execution time would adopt it when quotas are plentiful. (Inference: based on capability-to-task
+    fit, not user testimony.)'

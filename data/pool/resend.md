@@ -3,9 +3,13 @@ slug: resend
 name: Resend
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: Agent Experience Optimization（AEO）研究显示 AI 编码代理在邮件 API 选型中已形成'默认选择'效应，Resend 以 63% 首选率领先；Agent
+  可读的文档结构与 API 响应格式正成为开发者基础设施的获客渠道，改变传统 SEO 与开发者营销的权重。
 inspiration: ''
-summary_en: ''
+summary_en: AEO research shows AI coding agents already exhibit a 'default choice' effect in email-API
+  selection, with Resend leading at 63% first-pick rate; agent-readable documentation and API response
+  structure are becoming a customer-acquisition channel for developer infrastructure, shifting weight
+  away from traditional SEO and developer marketing.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -21,7 +25,7 @@ canonical_url: https://resend.com
 summary: Named to Madrona's 2026 Intelligent Applications 40 (Early stage).
 first_seen: '2026-08-31T15:00:01+00:00'
 last_seen: '2026-11-11T01:57:21Z'
-status: pending_filter
+status: market_context
 sources:
 - ia40
 - marketfeeds

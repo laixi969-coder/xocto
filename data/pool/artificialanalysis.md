@@ -2,30 +2,41 @@
 slug: artificialanalysis
 name: Artificial Analysis
 builder: Gcam
-category: 基础层
-summary_zh: Artificial Analysis 是模型评测与对比平台，持续发布各模型的智能指数、性能与价格数据，并新增按用例自定义基准的能力。它服务的是选型与评测环节，本身不交付面向终端业务的成果。
-inspiration: 趋势是选模型从看总榜变成用自己的活来测。切入做企业采购前的选型：同一任务比准不准、价钱和快慢，按评测场次收费，不要再做一张人人都能看的总榜。
-summary_en: Artificial Analysis is a model-evaluation and comparison platform that publishes intelligence,
-  performance and price data across models and now lets users build custom benchmarks for a given use
-  case. It serves model selection and evaluation rather than delivering end-business outcomes.
-inspiration_en: 'The trend is model choice moving from public boards to tests on your actual work. The
-  entry is vendor selection before a company buys: same job, compared on accuracy, price, and latency,
-  billed per run — not another public ranking.'
+category: AI + 开发
+summary_zh: AI 应用开发者在新模型发布时打开 Artificial Analysis 的 Optima 工具，输入自己业务场景的测试集（如特定代码任务或领域问答），平台对新模型跑自定义基准测试，输出该场景下的能力评分与排名，帮助判断是否值得切换模型。
+inspiration: 模型迭代加速后，'我的任务该用哪个模型'变成每周都需重跑的决策，自定义评测从内部脚本走向共享平台。切入：面向法律、医疗编码、金融分析等垂直场景预置行业测试集，以订阅报告形式交付，让非
+  ML 团队无需写评测代码即可完成模型切换判断。
+summary_en: When a new model releases, AI developers open Artificial Analysis's Optima tool, feed it their
+  own use-case test set, and receive a scenario-specific scored ranking to decide whether to switch. Pricing
+  and adoption details for Optima are not yet confirmed in public materials.
+inspiration_en: 'Model churn makes per-task eval a weekly decision; custom benchmarks shift from in-house
+  scripts to shared platforms. Entry: pre-package vertical test suites (legal, medical, finance) as a
+  subscription report so non-ML teams judge model switches without writing eval code.'
 priority_review: false
-project_type: ''
-industries: []
-industries_en: []
-jobs: []
-jobs_en: []
-regions: []
-regions_en: []
+project_type: new_application
+industries:
+- AI 开发
+- 软件研发
+industries_en:
+- AI development
+- software engineering
+jobs:
+- 机器学习工程师
+- AI 应用开发者
+jobs_en:
+- ML engineers
+- AI application developers
+regions:
+- 全球
+regions_en:
+- Global
 open_source: false
 url: https://artificialanalysis.ai/optima
 canonical_url: https://artificialanalysis.ai/optima
 summary: Artificial Analysis tool to create custom benchmarks for any use case
 first_seen: '2026-08-13T16:28:02Z'
 last_seen: '2026-12-12T11:52:04Z'
-status: pending_filter
+status: watching
 sources:
 - hackernews
 - marketfeeds

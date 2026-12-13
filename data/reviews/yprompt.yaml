@@ -1,0 +1,41 @@
+- id: req-initial-yprompt-2026-12-13
+  project_slug: yprompt
+  level: initial
+  reviewed_at: '2026-12-13T09:40:51Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 镜头前念稿是视频创作者反复出现的刚性任务，旧做法（纸卡、背诵、人工提词员）各有明确短板；产品将脚本文字直接叠加到摄像头画面旁，减少找稿和翻页负担，结构上成立。
+    evidence_ids:
+    - ev-385793230dd40431
+  - gate: consensus
+    status: insufficient
+    reason: 仅一条产品发布记录，无用户评价、下载量或社区讨论，无法判断持续采用。
+    evidence_ids:
+    - ev-385793230dd40431
+  - gate: model
+    status: insufficient
+    reason: 无定价页、无收入模式说明，无法判断谁付费、按什么计费。
+    evidence_ids:
+    - ev-385793230dd40431
+  - gate: truth
+    status: insufficient
+    reason: 仅一句标语，无法确认提词显示是否稳定、是否支持多设备、AI 是否真正参与脚本生成或仅做提词排版。
+    evidence_ids:
+    - ev-385793230dd40431
+  next_validation: 查看 yPrompt 官方产品页或应用商店页面，确认提词显示方式、是否支持 AI 脚本生成、多设备同步及定价模式。
+  market: ''
+  job: 单人出镜的视频创作者在录制口播视频前，需要把写好的脚本在镜头前读出来，同时保持眼神直视摄像头而不低头看纸。
+  job_en: Solo on-camera video creators must read a prepared script while filming, keeping eye contact
+    with the lens instead of looking down at paper.
+  pain: 传统提词器需额外硬件或遮挡镜头；纯背诵容易卡词跳段；纸质提词卡需专人持握且户外拍摄时不便切换设备。
+  pain_en: Hardware prompters need extra gear or block the lens; memorization causes skips; paper cards
+    need a second person and are impractical for solo or outdoor shoots.
+  current_alternative: 纸质提词卡、手机提词应用（如 Teleprompter Pro）、人工提词员，或纯背诵。
+  current_alternative_en: Paper cue cards, smartphone teleprompter apps, a human prompter, or full memorization.
+  usage_reason: 推断：yPrompt 将脚本文字渲染在摄像头画面旁，创作者无需手持纸卡或第二块屏幕即可边看边说，减少找稿、翻页、失焦三步；是否比现有提词应用更轻或已接入 AI 脚本生成流程仍待核验。
+  usage_reason_en: 'Inferred: yPrompt renders script text alongside the camera feed so the creator reads
+    and speaks without a card or second screen, cutting find-flip-lose-focus steps. Whether it is lighter
+    than existing prompter apps or integrates an AI script pipeline is unconfirmed.'

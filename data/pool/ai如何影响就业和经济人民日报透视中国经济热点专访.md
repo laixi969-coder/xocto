@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMif0FVX3lxTFBNdS0wcWM4bzZj
 summary: AI如何影响就业和经济？人民日报透视中国经济热点专访 新浪新闻_手机新浪网
 first_seen: '2026-12-13T09:41:33Z'
 last_seen: '2026-12-13T09:41:33Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

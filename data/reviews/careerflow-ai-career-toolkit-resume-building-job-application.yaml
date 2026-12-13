@@ -1,0 +1,45 @@
+- id: req-initial-careerflow-ai-career-toolkit-resume-building-job-application-2026-12-13
+  project_slug: careerflow-ai-career-toolkit-resume-building-job-application
+  level: initial
+  reviewed_at: '2026-12-13T09:41:33Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 简历定制与申请跟踪是刚性重复任务，当前替代（Word 加表格加邮件）碎片化且易出错；痛点可具体描述，需求结构成立。买方为求职者或代管的猎头，但具体付费路径未在材料中体现。
+    evidence_ids:
+    - ev-47619a182f54e73c
+  - gate: consensus
+    status: insufficient
+    reason: 材料仅含产品描述标题，无用户数量、评分、社区讨论或采用数据，无法判断是否已被目标人群感知并采用。
+    evidence_ids:
+    - ev-47619a182f54e73c
+  - gate: model
+    status: insufficient
+    reason: 未见定价页、订阅模式或按结果收费说明，买方（求职者 to C 还是猎头 to B）不明确，商业模式未展开。
+    evidence_ids:
+    - ev-47619a182f54e73c
+  - gate: truth
+    status: insufficient
+    reason: 无客户案例、交付截图、留存数据或可核验的使用结果，无法确认 AI 简历生成质量与申请跟踪的确定性交付。
+    evidence_ids:
+    - ev-47619a182f54e73c
+  next_validation: 查看 Careerflow 官方定价页与 FAQ，确认收费模式（月费、按面试数、按推荐数）及是否已有客户案例或用户评价；若无独立官网则核实 Quasa.io 上该产品是否可实际注册使用。
+  market: ''
+  job: 求职者在投递 10 至 50 个岗位时，需要针对每个岗位调整简历措辞并跟踪各状态（已投、已读、面试、拒绝），通常用 Word 改简历加电子表格记申请加邮件跟进。
+  job_en: Job seekers applying to 10-50 roles must tailor resume wording per position and track each status
+    (applied, viewed, interview, rejected), typically using Word for resumes, a spreadsheet for applications,
+    and email follow-ups.
+  pain: 手动改简历耗时且易遗漏关键词匹配；申请散落多套招聘系统导致跟踪混乱、错过回复窗口；转行者不确定自身经历如何映射到目标岗位。
+  pain_en: Manual resume tailoring is time-consuming and prone to missing keyword matches; applications
+    scattered across multiple systems create tracking chaos and missed follow-up windows; career changers
+    are unsure how to map their experience to target roles.
+  current_alternative: Word 或 Google Docs 手动改简历，电子表格记录申请状态，邮件提醒跟进；部分使用招聘平台内建跟踪功能。
+  current_alternative_en: Word or Google Docs for manual resume edits, a spreadsheet for application status,
+    email reminders for follow-up; some use built-in tracking on recruiting platforms.
+  usage_reason: 推断：Careerflow 将改简历和记申请合并为一个 AI 工作台，接收目标岗位描述后自动调整措辞并生成追踪清单，减少求职者在多个工具间切换的手工步骤；具体减少程度与是否持续使用，材料未提供留存或复购证据，无法确认。
+  usage_reason_en: 'Inference: Careerflow merges resume editing and application tracking into one AI workspace,
+    auto-adjusting wording after receiving a target role and generating a tracking pipeline, reducing
+    manual tool-switching steps; the degree of reduction and long-term retention are unconfirmed by available
+    material.'

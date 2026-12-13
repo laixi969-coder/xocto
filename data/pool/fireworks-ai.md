@@ -2,19 +2,35 @@
 slug: fireworks-ai
 name: Fireworks AI
 builder: ''
-category: ''
-summary_zh: ''
-inspiration: ''
-summary_en: ''
-inspiration_en: ''
+category: 基础层
+summary_zh: AI 工程团队在需同时部署多个模型、按推理量计费时打开 Fireworks，由它处理 GPU 采购、模型路由与运维；用户最终拿到低延迟多模型推理端点，无需自建集群，但需信任其数据托管安全。
+inspiration: 趋势：GPU 推理层估值翻倍但尚无单一赢家，安全与算力成为下游客户选择供应商的新门槛。切入：面向法律、金融等数据合规敏感的垂直行业，提供带本地部署选项的推理托管，以合规交付而非纯算力速度为卖点。
+summary_en: AI engineering teams opening Fireworks to deploy and route multiple models with per-inference
+  billing; it handles GPU procurement, routing, and ops, delivering low-latency endpoints without self-hosted
+  clusters, but requires trust in its data-hosting security.
+inspiration_en: 'Trend: GPU inference valuations doubling yet no clear winner; security and capacity now
+  gate customer choice. Entry: compliance-first inference hosting for regulated verticals (legal, finance)
+  where local deployment beats raw speed.'
 priority_review: false
 project_type: new_application
-industries: []
-industries_en: []
-jobs: []
-jobs_en: []
-regions: []
-regions_en: []
+industries:
+- 云基础设施
+- AI 工程
+industries_en:
+- cloud infrastructure
+- AI engineering
+jobs:
+- AI 工程团队
+- 模型部署工程师
+- SRE
+jobs_en:
+- AI engineering teams
+- ML deployment engineers
+- SREs
+regions:
+- 美国
+regions_en:
+- United States
 open_source: false
 url: https://fireworks.ai/
 canonical_url: https://fireworks.ai
@@ -24,7 +40,7 @@ summary: Named to Madrona's 2026 Intelligent Applications 40 (Enabler stage). Ba
   clear winner pulling away.
 first_seen: '2026-08-31T15:00:01+00:00'
 last_seen: '2026-11-22T02:15:21Z'
-status: pending_filter
+status: watching
 sources:
 - ia40
 - newssearch

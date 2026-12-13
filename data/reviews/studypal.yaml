@@ -1,0 +1,46 @@
+- id: req-initial-studypal-2026-12-13
+  project_slug: studypal
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 纸质刷题或作业时卡在某一步，学生当前需离纸打字或拍照问通用AI，丢失纸面进度且得到整题答案而非针对性提示；Studypal把输入限定为指向纸面某步加口头提问，输出锁定该步提示，结构上成立（工作流推理）。
+    evidence_ids:
+    - ev-bedacdb26f158552
+  - gate: consensus
+    status: insufficient
+    reason: 九天内从48增至73 star，有社区关注但量级极小，无用户评价、论坛讨论或持续采用证据，尚不能证明已进入真实学习工作流。
+    evidence_ids:
+    - ev-2fd499669b875515
+    - ev-bedacdb26f158552
+  - gate: model
+    status: insufficient
+    reason: 开源个人项目，无定价页、无商业模式说明、无团队或融资信息；付费方（学生、家长、学校）未明确。这是结构判断而非已验证事实。
+    evidence_ids:
+    - ev-bedacdb26f158552
+  - gate: truth
+    status: insufficient
+    reason: 摄像头读取手写或印刷纸面并定位到某一步的识别准确率、多步推理链可靠性无公开实测数据，课堂光线、模糊等边界条件未验证。
+    evidence_ids:
+    - ev-bedacdb26f158552
+  next_validation: 仓库 issue 或 discussion 中出现用户报告在真实纸面作业（如数学证明、物理大题）上的识别准确率与多步提示质量
+  market: ''
+  job: 中学生或大学生在纸质课本、练习册或试卷上做题，卡在某一步（如第二步推导、某道几何辅助线）时，需要不离开纸面就获得该步骤的提示
+  job_en: A middle-school or university student working through a textbook, worksheet, or exam on paper
+    gets stuck on a specific step and needs a hint for that step without leaving the paper
+  pain: 现有做法是离纸把题目打字或拍照发给通用 AI，丢失纸面进度，且 AI 倾向给整题答案而非针对卡住那一步的提示；纸质场景在屏幕端 AI 产品中几乎无对应交互
+  pain_en: The current workaround is to leave the paper, type or photograph the question into a general
+    AI, lose physical context, and receive a full solution rather than a step-level hint; paper-based
+    study has no corresponding interaction in screen-bound AI tools
+  current_alternative: 把题目拍照或打字发给通用聊天 AI 或拍照搜题 App，或现场问同学、老师；均需离开纸面且得到完整解答而非分步提示
+  current_alternative_en: Photograph or type the question into a general chat AI or a photo-based problem-search
+    app, or ask a classmate or teacher in person; all require leaving the paper and deliver a full solution
+    rather than step-level hints
+  usage_reason: （推断）Studypal 把输入限定为指向纸面某一步加口头提问，输出限定为该步提示，省掉了离纸、重新输入上下文、从完整答案中自行提取有用部分这三步；因此习惯纸质刷题、希望保留纸面节奏的学生会在卡住时选择它而非切屏幕
+  usage_reason_en: '(Inference) Studypal constrains input to point-at-a-step-plus-voice and output to
+    a hint for that step only, eliminating three steps of the old workflow: leaving the paper, re-entering
+    context, and extracting the useful part from a full answer. Students who prefer paper-based practice
+    and want to keep their physical rhythm would reach for it when stuck rather than switching to a screen'

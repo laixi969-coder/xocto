@@ -1,0 +1,44 @@
+- id: req-initial-radiology-ai-startup-new-lantern-raises-55m-series-b-led-by-2026-12-13
+  project_slug: radiology-ai-startup-new-lantern-raises-55m-series-b-led-by
+  level: initial
+  reviewed_at: '2026-12-13T09:41:33Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 放射诊断工作量是刚性且可量化的（张数/天），漏诊与报告延迟有直接临床后果；AI 辅助阅片在 FDA 已有多个获批先例，交付路径成熟。
+    evidence_ids:
+    - ev-4ea2255361ca00b4
+  - gate: consensus
+    status: supported
+    reason: $55M B 轮由 Bessemer 领投，说明投资端已验证放射 AI 赛道的采用趋势；但医院端具体采购家数与留存数据未公开。
+    evidence_ids:
+    - ev-4ea2255361ca00b4
+  - gate: model
+    status: insufficient
+    reason: 未披露定价模式（按医院、按读片量、按报告数或 SaaS 席位），B 轮资金用途与商业化节奏未知。
+    evidence_ids:
+    - ev-4ea2255361ca00b4
+  - gate: truth
+    status: supported
+    reason: 放射 AI 阅片辅助已有 FDA/CE 监管先例，'AI 标注→医生确认→报告出具'的交付闭环是确定的，安全边界（医生最终签字）清晰。
+    evidence_ids:
+    - ev-4ea2255361ca00b4
+  next_validation: New Lantern 官网产品页或 FDA 510(k)/CE 公告中的适应症列表、已签约医院数量及按什么计价
+  market: ''
+  job: 放射科医生在接诊后逐张阅片（CT/MRI/X-ray），标注异常、撰写诊断报告，日均工作量可达 60–100 张；基层医院人手更少，报告出具周期直接拖累临床决策。
+  job_en: Radiologists read each CT/MRI/X-ray study, mark abnormalities, and write diagnostic reports,
+    handling 60–100 scans daily; understaffed community hospitals face longer turnaround that delays clinical
+    decisions.
+  pain: 阅片量大、疲劳导致漏诊风险升高；报告出具慢影响急诊与手术排期；基层医院无法配备足够高年资放射科医生。
+  pain_en: High volume and fatigue raise miss rates; slow report turnaround delays ER and OR scheduling;
+    community hospitals cannot staff enough senior radiologists.
+  current_alternative: 纯人工阅片，PACS 系统仅辅助调阅与测量；部分医院用远程读片中心分担但无 AI 判读；基层医院依赖上级医院会诊。
+  current_alternative_en: Pure manual reading with PACS for retrieval and measurement only; some hospitals
+    use remote-reading centers without AI interpretation; community hospitals rely on referrals to higher-tier
+    centers.
+  usage_reason: New Lantern 的 AI 在阅片前自动生成结构化标注与报告草稿，医生从'逐张从头读'变为'审核 AI 标注并补充'，缩短单张阅片时间与报告出具周期（推断，基于产品定位与融资规模）。
+  usage_reason_en: New Lantern's AI pre-generates structured annotations and a report draft so the physician
+    shifts from 'reading each study from scratch' to 'reviewing AI marks and filling gaps', shortening
+    per-study time and report turnaround (inferred from product positioning and funding scale).

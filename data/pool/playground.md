@@ -1,30 +1,37 @@
 ---
 slug: playground
-name: playground
+name: Fabraix Playground
 builder: zachdotai
-category: 基础层
-summary_zh: 每周公开一场：把带真工具的助手放上台守秘密，谁攻破谁赢，全过程公示。
-inspiration: 雇红队贵、自己测视角死。趋势是助手上线前的安全测试会变成刚需；切入是把攻击做成公开挑战，攒别人攒不出的攻击实录，再卖企业防护。挑战赛免费。
-summary_en: Each week a live assistant with real tools is put on stage to guard a secret. Whoever breaks
-  it wins, and the full record is public.
-inspiration_en: Hiring a red team is expensive; testing yourself has a dead angle. The trend is security
-  tests before an assistant ships becoming a must. The entry is turning attacks into a public challenge,
-  stockpiling records others cannot buy, then selling enterprise defense. The contest is free.
+category: AI + 开发
+summary_zh: AI 安全测试人员打开它，将公开提示词作为攻击向量输入自研 agent，工具自动执行并标记异常或越狱输出，生成可复核的漏洞清单；是否修复及上线仍由人工判断。具体测试协议与报告格式待核验。
+inspiration: 趋势：企业部署 agent 后红队测试正从纯人工向半自动化迁移。切入：面向金融、医疗等合规敏感行业，卖每轮测试通过报告而非工具本身，按次收费，绑定合规交付。
+summary_en: AI safety testers feed public prompts as attack vectors into their agents; the tool auto-executes
+  and flags anomalous outputs into a vulnerability list. Fix-and-ship calls remain manual. Test protocols
+  and report format still unverified.
+inspiration_en: 'Trend: red-teaming AI agents is shifting from manual to semi-automated post-deployment.
+  Entry: serve compliance-sensitive sectors like finance and healthcare by selling per-round test-pass
+  reports rather than the tool itself, charging per test cycle.'
 priority_review: false
-project_type: ''
-industries: []
-industries_en: []
-jobs: []
-jobs_en: []
+project_type: open_source
+industries:
+- AI 安全与合规
+industries_en:
+- AI safety and compliance
+jobs:
+- AI 测试工程师
+- 合规审计人员
+jobs_en:
+- AI testing engineers
+- compliance auditors
 regions: []
 regions_en: []
-open_source: false
+open_source: true
 url: https://playground.fabraix.com/
 canonical_url: https://playground.fabraix.com
 summary: Open-source playground to red-team AI agents against public prompts
 first_seen: '2026-08-09T17:26:32Z'
 last_seen: '2026-12-11T11:35:16Z'
-status: pending_filter
+status: watching
 sources:
 - hackernews
 - officialfeeds
@@ -43,7 +50,7 @@ sightings:
   kind: news
 ---
 
-# playground
+# Fabraix Playground
 
 Open-source playground to red-team AI agents against public prompts
 

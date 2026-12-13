@@ -21,7 +21,7 @@ canonical_url: https://cribbinsb.github.io/nanocodec
 summary: I left AI agents running for 15 days to build a video codec
 first_seen: '2026-12-13T09:40:51Z'
 last_seen: '2026-12-13T09:40:51Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

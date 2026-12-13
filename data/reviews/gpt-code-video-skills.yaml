@@ -1,0 +1,46 @@
+- id: req-initial-gpt-code-video-skills-2026-12-13
+  project_slug: gpt-code-video-skills
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 跨模型视频提示词管理是明确的结构性问题：不同 LLM 的视频生成能力与参数差异迫使开发者重复适配，该库以 10 大分类 662 个技能提供统一调用入口，痛点结构成立。
+    evidence_ids:
+    - ev-b64db97222d2b771
+  - gate: consensus
+    status: insufficient
+    reason: 271 star 属中等开发者关注，无客户案例、无持续使用数据、无商业采用信号，无法判断是否已形成共识级采用。
+    evidence_ids:
+    - ev-b64db97222d2b771
+  - gate: model
+    status: insufficient
+    reason: 开源项目无定价页，未见 to B 或 to C 付费路径，买方与变现方式不明；若仅靠 star 和 fork 衡量价值则缺乏商业闭环。
+    evidence_ids:
+    - ev-b64db97222d2b771
+  - gate: truth
+    status: insufficient
+    reason: 「662 个技能」与「零依赖」为仓库自述，缺乏部署文档、可复现实测或第三方评价佐证；实际可用性与跨模型兼容性仍待核验。
+    evidence_ids:
+    - ev-b64db97222d2b771
+  next_validation: 检查该仓库近期 issue 与 discussion 中是否出现生产环境部署报告或具体视频项目复现记录，以及是否被其他视频生成工具或框架作为依赖引用。
+  market: ''
+  job: 独立开发者或 AI 应用工程师在为多个 LLM 搭建视频生成管线时，需要跨模型统一调用视频相关代码技能，避免逐模型编写和调试提示词。
+  job_en: Independent developers building multi-LLM video generation pipelines need a unified video skill
+    library to avoid writing and debugging prompts separately for each model.
+  pain: 不同模型的视频生成提示词格式、能力边界和参数限制各异，开发者需为每个模型单独编写、测试和迭代提示词，重复劳动量大且缺乏标准化分类与跨模型复用机制。
+  pain_en: Video-generation prompt formats, capability boundaries, and parameter constraints differ across
+    models, forcing developers to write, test, and iterate prompts separately per model with no standardized
+    categorization or cross-model reuse.
+  current_alternative: 手动查阅各模型官方文档与社区零散分享，逐模型编写视频提示词；或使用单一模型专用提示库但无法跨模型复用，每次切换模型需重新适配。
+  current_alternative_en: Manually consulting each model's official docs and scattered community shares,
+    writing video prompts per model; or using single-model prompt libraries that don't transfer, requiring
+    re-adaptation on every model switch.
+  usage_reason: （推断）相较逐模型手写提示词，该库按 10 大分类预置 662 个已验证技能与零依赖脚本，开发者可按任务类型直接选取并本地运行，省去为每个模型重新适配提示词的调试环节。271
+    star 表明有一定开发者关注，但尚无客户案例或持续使用证据，无法确认已嵌入实际工作流。
+  usage_reason_en: (Inferred) Versus writing prompts per model, this repo provides 662 pre-tested skills
+    in 10 categories with zero-dependency scripts, letting developers pick by task type and run locally,
+    saving the per-model prompt adaptation cycle. 271 stars show developer interest but no customer case
+    or sustained-usage evidence confirming workflow integration.

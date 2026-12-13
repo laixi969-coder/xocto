@@ -1,0 +1,50 @@
+- id: req-initial-cloudmail-2026-12-13
+  project_slug: cloudmail
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 多域名邮件是刚性需求，agent 通过 MCP 直接操作邮件解决了传统 IMAP/SMTP 接口对 agent 不友好这一结构性缺口；买方为多域名团队，旧行为（手动多邮箱切换或临时脚本）清晰可还原，价值关结构成立。
+    evidence_ids:
+    - ev-eeb13cd14448e5bc
+    - ev-7176829272485a9a
+  - gate: consensus
+    status: insufficient
+    reason: 138 stars 及日均 5 星增长表明开发者圈有关注，但无公开客户案例、部署数据或持续采用证据，共识尚未在付费或留存层面建立。
+    evidence_ids:
+    - ev-e26e5af3a44f2c03
+    - ev-7176829272485a9a
+  - gate: model
+    status: insufficient
+    reason: 未见定价页或收费模式披露，无法判断是按调用、按域名还是免费 OSS 仅收 Cloudflare 托管费；买方路径尚不清楚，此为判断而非已验证事实。
+    evidence_ids:
+    - ev-7176829272485a9a
+  - gate: truth
+    status: insufficient
+    reason: Cloudflare 托管邮件投递可靠性可预期，但 MCP agent 集成的实际交付质量（延迟、成功率、多域名并发）无公开基准或可复现实测，交付确定性待核验。
+    evidence_ids:
+    - ev-d27a0005c0c203fa
+    - ev-7176829272485a9a
+  next_validation: 官方部署文档或定价页中是否披露 agent 调用邮件的计费方式（按调用、按域名、或免费 OSS 仅收 Cloudflare 托管费），以及是否有公开客户部署案例或 MCP
+    调用成功率数据。
+  market: ''
+  job: 运维或全栈开发者为多域名 SaaS 公司或代理机构搭建邮件基础设施，需让 AI agent 直接收信、检索、回复客户邮件并归档，替代手动管理多个域名邮箱
+  job_en: DevOps or full-stack developers building mail infrastructure for multi-domain SaaS companies
+    or agencies, needing AI agents to read, search, reply to, and archive customer emails, replacing manual
+    multi-domain mailbox management
+  pain: Google Workspace 按席位收费且锁死在其生态，agent 只能通过 IMAP/SMTP 笨拙操作；多域名团队同时管 10 以上域名邮件时，手动切换与临时脚本调用都很低效
+  pain_en: Google Workspace charges per seat and locks into its ecosystem; agents access mail only via
+    clunky IMAP/SMTP; multi-domain teams managing 10+ domains find manual switching and ad-hoc scripts
+    inefficient
+  current_alternative: Google Workspace（$6–25/席位/月）或自建 Postfix/Exim 加手动 IMAP 脚本；agent 侧通常用 Python 邮件库写临时脚本
+  current_alternative_en: Google Workspace ($6–25/seat/mo) or self-hosted Postfix/Exim with manual IMAP
+    scripts; agent-side typically uses ad-hoc Python mail libraries
+  usage_reason: （推断）相较 Google Workspace 按席位月费和 agent 只能写 IMAP 临时脚本，cloudmail 把多域名邮件放在用户自己的 Cloudflare
+    账户上，agent 通过 MCP 协议直接调用收发与归档，省去每次手写脚本的步骤；因此需要多域名且 agent 重度参与邮件的团队在搭基础设施时会选择它。尚无客户案例或留存证据。
+  usage_reason_en: (Inference) vs. Google's per-seat pricing and ad-hoc IMAP scripts, cloudmail puts multi-domain
+    mail on the user's own Cloudflare account; agents call send/search/archive via MCP, eliminating hand-written
+    script steps. Teams needing multi-domain agent-heavy email would pick it when building infra. No customer
+    case or retention evidence yet.

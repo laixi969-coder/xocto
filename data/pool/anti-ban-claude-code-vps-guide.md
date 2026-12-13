@@ -22,7 +22,7 @@ summary: 🚀 2026 最好的 Claude 防封技巧：Mac + 美国独立 VPS 部署
   VPS + Remote-SSH + File Sync)
 first_seen: '2026-12-09T06:46:25Z'
 last_seen: '2026-12-13T09:40:55Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

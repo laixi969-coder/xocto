@@ -1,0 +1,48 @@
+- id: req-initial-geefox-2026-12-13
+  project_slug: geefox
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决网页数据持续采集与选择器维护的痛点，旧流程（手写脚本+人工修复）清晰可还原，AI 自动修复机制直接对应最痛的改版维护环节。
+    evidence_ids:
+    - ev-ec3604576f23e130
+  - gate: consensus
+    status: insufficient
+    reason: 两周从 231 增至 315 星，日增约 17 星，方向一致但绝对量仍属早期；未见用户评价、客户案例或持续使用数据。
+    evidence_ids:
+    - ev-ec3604576f23e130
+    - ev-e731ab29e15128d2
+    - ev-d61a45430df9a683
+  - gate: model
+    status: insufficient
+    reason: 开源项目，公开材料中未出现定价页或付费功能说明，买方与收费模式不可核验。
+    evidence_ids:
+    - ev-ec3604576f23e130
+  - gate: truth
+    status: insufficient
+    reason: 仓库有 4 个开放 issue，尚无抓取成功率、跨站点兼容性或自动修复可靠性的公开实测数据，交付确定性待验证。
+    evidence_ids:
+    - ev-ec3604576f23e130
+  next_validation: 检查 GeeFox 官方产品页是否上线定价或付费功能说明，以及社区讨论区是否出现用户反馈抓取成功率或自动修复效果的具体案例。
+  market: ''
+  job: 数据分析师或 QA 工程师需要定期从目标网站提取竞品价格、政策文件等结构化数据用于报表或回归测试，目前要自己写 Selenium 或 Scrapy 脚本并在站点改版后手动修复选择器。
+  job_en: Data analysts or QA engineers who must periodically extract structured data (competitor prices,
+    policy documents, page elements) from target sites for reports or regression testing; they currently
+    write Selenium or Scrapy scripts and manually fix selectors after site redesigns.
+  pain: 站点改版导致 CSS 选择器批量失效，维护成本随页面数量线性增长；非开发背景的分析人员被代码门槛挡住，无法自助完成数据采集和测试。
+  pain_en: Site redesigns break CSS selectors in bulk, maintenance cost scales linearly with page count;
+    non-technical analysts are blocked by the coding barrier and cannot self-serve data collection or
+    testing.
+  current_alternative: 手写 Selenium、Playwright 或 Scrapy 脚本，或用 Octoparse、ParseHub 等既有无代码工具拖拽配置；站点改版后仍需人工逐一修复选择器。
+  current_alternative_en: Hand-written Selenium, Playwright, or Scrapy scripts, or drag-and-drop configuration
+    in existing no-code tools like Octoparse or ParseHub; after site changes, selectors still require
+    manual one-by-one fixes.
+  usage_reason: 相较手写脚本或拖拽工具，GeeFox 用一句自然语言即可生成并自动修复抓取流程，把站点改版到选择器失效到人工修脚本这条链路压缩为一次对话；推断非开发背景的数据人员会在需要快速监测新页面时选择它，但尚无留存或重复使用证据。
+  usage_reason_en: Compared to hand-written scripts or drag-and-drop tools, GeeFox generates and auto-repairs
+    scraping flows from one natural-language prompt, compressing the site-change-to-broken-selectors-to-manual-fix
+    loop into a single conversation. Inferred that non-technical data users will pick it for quick monitoring
+    of new pages; no retention or repeat-usage evidence yet.

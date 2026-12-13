@@ -40,3 +40,45 @@
   usage_reason: 缺少产品功能、输入输出与用户反馈，无法解释用户为何选择它而非旧做法；仅凭入选名单不构成使用理由。
   usage_reason_en: Product features, inputs, outputs and user feedback are missing, so why a user would
     choose it over the old way cannot be explained; appearing on a list is not a usage reason.
+- id: req-initial-paper-2026-12-13
+  project_slug: paper
+  level: initial
+  reviewed_at: '2026-12-02T17:29:03Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 能确认它属于设计领域且被行业策展名单收录，但具体痛点、使用频率、不采用代价均无材料支撑，价值刚性无法判定。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 入选 Madrona 40 强说明有一定行业策展关注，但无用户评价、社区讨论或采用数据佐证持续需求。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 无定价页、无收费模式、无客户案例，买方与付费路径完全未知。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 无法确认 Paper 的设计交付是否可确定性完成，也无安全与人工边界说明。
+    evidence_ids: []
+  next_validation: Paper 官网（paper.design）的产品功能说明页与定价页：确认它接收什么设计输入、执行什么 AI 动作、交付什么可核对结果，以及按什么计价。
+  market: ''
+  job: 设计师在品牌或产品视觉产出环节打开 Paper，处理现有品牌资产、竞品视觉或客户 brief，要完成一项可交付的设计产出。具体是哪类设计任务（品牌系统、交互原型、插画生成等）本次材料未说明。
+  job_en: A designer opens Paper at the visual-output stage of a brand or product project, working with
+    existing brand assets, competitor visuals, or a client brief to produce a deliverable. Which specific
+    design task (brand system, interaction prototype, illustration, etc.) is not specified in available
+    materials.
+  pain: 未披露。从结构推断，若 Paper 替代的是通用设计工具中某一步手工操作，痛点可能是单步耗时与产出一致性；但具体痛点强度无用户反馈支撑。
+  pain_en: Not disclosed. By structural inference, if Paper replaces a manual step within a general design
+    tool, the pain may be time-per-step and output consistency; however, pain intensity is unsupported
+    by user feedback in available materials.
+  current_alternative: 推断：通用设计工具（Figma、Sketch、Adobe 套件）加人工执行。Paper 具体替代其中哪一步无法从现有材料确认。
+  current_alternative_en: 'Inferred: general design tools (Figma, Sketch, Adobe suite) plus manual execution.
+    Which specific step Paper replaces within those tools cannot be confirmed from available materials.'
+  usage_reason: 无法完成因果解释：缺少 Paper 具体执行动作的描述，不能说明它相较旧流程减少了哪一步负担或改善了哪项可核对结果。当前仅知它被选入 Madrona 早期名单，属于设计赛道，不足以构建使用理由。
+  usage_reason_en: 'Causal explanation not constructible: the specific action Paper executes is undescribed,
+    so it is impossible to state which workflow step is reduced or which verifiable outcome is improved.
+    The only fact available is its inclusion in Madrona''s early-stage list in the design category, insufficient
+    to build a usage rationale.'

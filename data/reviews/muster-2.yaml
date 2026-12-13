@@ -1,0 +1,47 @@
+- id: req-initial-muster-2-2026-12-13
+  project_slug: muster-2
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 工作流结构完整：输入（Agent + 策略规则）→ 动作（注册、策略网关、审批、审计日志）→ 交付（可追溯的受控 Agent 环境）。旧行为可明确还原：各团队散养 Agent 时用脚本或托管
+      SaaS 管理，出问题时缺乏统一审计。买方为 IT 运维与合规团队，痛点刚性（合规风险 + 数据出域）。此为工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-29f7b7d95a4a6ddf
+  - gate: consensus
+    status: insufficient
+    reason: 17 天内星标从 234 增至 282（日均约 3 颗），节奏平稳但绝对量仍低；0 fork、0 issue 表明社区尚未产生外部贡献或反馈。无法判断是早期自然增长还是项目刚发布后的初始波动，持续采用证据不足。
+    evidence_ids:
+    - ev-e2162eb9bde35aac
+    - ev-29f7b7d95a4a6ddf
+  - gate: model
+    status: insufficient
+    reason: 开源项目，未见定价页或商业模式说明。可能的付费路径（企业支持、托管 SaaS 版、模块订阅）均未在公开材料中披露，无法判断谁付钱、如何付。此为判断缺口，非需求不成立。
+    evidence_ids:
+    - ev-29f7b7d95a4a6ddf
+  - gate: truth
+    status: insufficient
+    reason: 未见部署文档、实际企业案例或审计日志输出示例。承诺的「策略网关 + 审批 + 审计」闭环能否确定性交付尚无法核验，需等待首个公开部署报告或 issue 中的使用反馈。
+    evidence_ids:
+    - ev-70f1aeecf4942824
+  next_validation: 查看开源仓库是否出现部署文档、企业客户案例或 issue/discussion 中关于实际部署反馈的讨论；若下月星标增速维持且出现 fork 贡献，则升级至 queued。
+  market: ''
+  job: 中国中型企业 IT 运维负责人，在多个业务团队各自部署 AI Agent 后，需要统一注册、策略管控、审批与审计，避免散养 Agent 带来的合规风险。
+  job_en: IT ops lead at a mid-size Chinese enterprise who must centrally register, gate, approve, and
+    audit AI agents after multiple business teams deploy them independently, avoiding compliance risk
+    from unmanaged sprawl.
+  pain: 各团队自行接入 Agent 后缺少统一策略网关和审计日志，出问题时无法追溯；国产托管方案数据出域，外企方案与钉钉/飞书生态不兼容。
+  pain_en: After teams independently deploy agents, there is no unified policy gate or audit trail for
+    incident tracing; domestic SaaS requires data to leave the intranet, while foreign suites lack Feishu/WeCom/DingTalk
+    integration.
+  current_alternative: 使用腾讯 WorkBuddy 或 Microsoft Agent 365 托管版，或各团队用脚本加表格手工登记 Agent 与策略。
+  current_alternative_en: Using hosted Tencent WorkBuddy or Microsoft Agent 365, or teams manually tracking
+    agents and policies via scripts and spreadsheets.
+  usage_reason: （推断）相较托管 SaaS，muster 通过自托管部署将 Agent 注册与策略执行放在内网，消除数据出域顾虑；飞书/企微/钉钉 SSO 免去额外账号体系，IT 运维可在现有工具链内完成审批与审计，减少切换成本。当前缺少部署文档与客户案例，无法确认已有人将其纳入日常运维流程。
+  usage_reason_en: (Inference) Versus hosted SaaS, muster self-hosts agent registration and policy execution
+    inside the intranet, removing data-residency concerns; Feishu/WeCom/DingTalk SSO eliminates a separate
+    account system, letting IT ops complete approvals and audits within existing tooling. No deployment
+    docs or customer cases yet to confirm daily adoption.

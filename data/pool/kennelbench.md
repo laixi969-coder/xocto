@@ -21,7 +21,7 @@ canonical_url: https://kennelbench.pet
 summary: Which language is the most token-efficient for CRUD apps?
 first_seen: '2026-12-13T09:40:51Z'
 last_seen: '2026-12-13T09:40:51Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

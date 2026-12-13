@@ -233,3 +233,48 @@
     so the user only states what they want and it executes and reports back; it would therefore be chosen
     when chores pile up and the user has no time to handle each one. This rests on product capability
     and task structure, with no public adoption or retention evidence yet.'
+- id: req-initial-instinct-2026-12-13
+  project_slug: instinct
+  level: initial
+  reviewed_at: '2026-12-13T09:41:33Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 解决日常移动场景下繁琐的琐事记录与信息代办痛点，轻量短信工作流结构成立。
+    evidence_ids:
+    - ev-80760ce5fbf0b6a4
+    - ev-822f17618fc7e61e
+  - gate: consensus
+    status: supported
+    reason: 与谷歌达成 RCS 合作并拓展独立端，主流科技媒体跟进报道，已具备明确采用与分发信号。
+    evidence_ids:
+    - ev-6c56636f9e82f9a7
+    - ev-80760ce5fbf0b6a4
+  - gate: model
+    status: insufficient
+    reason: 未披露具体订阅或按次付费规则，C 端商业化变现与短信/语音成本覆盖路径仍待核验。
+    evidence_ids:
+    - ev-654a9d433002c858
+  - gate: truth
+    status: supported
+    reason: 脱离单一受限渠道转向原生短信与独立 App 交付，产品形态与通信闭环可核验。
+    evidence_ids:
+    - ev-6c56636f9e82f9a7
+    - ev-b5d38d5d8d89290d
+  next_validation: 核验官方应用商店上架详情与应用内订阅定价方案，确认独立端用户留存与付费路径。
+  market: ''
+  job: 普通个人用户在日常差旅、日程规划或琐事待办时，直接通过系统短信或电话快速发出自然语言请求，获取执行方案或直接代办结果。
+  job_en: Everyday consumers manage personal schedules, travel, and errand tasks on the go by sending
+    natural-language text messages or placing phone calls.
+  pain: 传统个人事务需要频繁在日历、便签、搜索引擎与通讯录之间来回切换录入，而打开重型工作台应用门槛过高，难以在碎片化即时沟通中形成即用即走闭环。
+  pain_en: Managing personal tasks requires switching across calendars, notes, search engines, and contacts,
+    while heavy productivity apps introduce friction for quick on-the-go actions.
+  current_alternative: 系统内置原生备忘录与日历手工录入，或使用传统 Siri、Google Assistant 等缺乏复杂执行能力的基础语音助手。
+  current_alternative_en: Manual input into system notes and calendars, or using basic voice assistants
+    like Siri and Google Assistant that lack agent execution.
+  usage_reason: 相比手工逐项记录或频繁下载不同工具，Instinct 允许用户直接在短信与通话界面内完成意图拆解与信息代办，降低了移动端输入和操作负担（推断：基于 RCS 免安装和直接通讯录触达特征）。
+  usage_reason_en: Compared to manual multi-app coordination, Instinct allows users to initiate tasks
+    directly inside SMS and RCS interfaces, minimizing mobile friction (inferred from its zero-download
+    RCS integration).

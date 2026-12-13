@@ -1,0 +1,43 @@
+- id: req-initial-unrender-2026-12-13
+  project_slug: unrender
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 3D 美术按参考照片手动建模、调材质、布光耗时数小时起，是 Blender 工作流公认瓶颈；unrender 把建模步骤替换为 AI 生成 Python 代码，人工只需审查代码再渲染，工作流结构成立（推断，无用户证言）。
+    evidence_ids:
+    - ev-ebee1d558aa4fb5f
+  - gate: consensus
+    status: insufficient
+    reason: 7 天内 213 星显示早期关注，但无用户评论、案例或持续采用数据；星数属规模证据，不能证明已留在工作流。
+    evidence_ids:
+    - ev-ebee1d558aa4fb5f
+    - ev-042cfaa9bd70ddfd
+    - ev-fa611048e9ae43c2
+  - gate: model
+    status: insufficient
+    reason: 开源免费，无定价页或收费模式；买方可能是节省时间的美术本人或采购管线的工作室，但公开材料未披露付费路径。这是判断，不是已验证事实。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 照片级渲染为产品描述，无公开作品集、对比图或质量基准；渲染输出能否稳定达到声明水平仍待核验。
+    evidence_ids: []
+  next_validation: 仓库内出现可复现的 before/after 渲染对比或用户提交的 case study，即可核验渲染质量与是否被持续使用。
+  market: ''
+  job: 3D 美术或概念设计师接到游戏关卡、影视概念或电商 3D 展示需求后，拿到一张参考照片，需要在 Blender 中从零建模、调材质、布光，最终在 Cycles 中渲染出照片级场景图。
+  job_en: A 3D artist or concept designer, after receiving a game level, film concept, or e-commerce 3D
+    brief and one reference photo, must build a scene from scratch in Blender (modeling, shading, lighting)
+    and render a photorealistic Cycles image.
+  pain: 从零建模到布光通常耗时数小时至数天，复杂几何或多光源场景尤甚，是项目进度中的公认瓶颈。
+  pain_en: Building a scene from scratch to final lighting takes hours to days, especially with complex
+    geometry or multi-light setups, making it a well-known schedule bottleneck.
+  current_alternative: 手动在 Blender 中逐面建模、UV 展开、调材质节点、摆灯；或使用 3D 重建工具（NeRF、点云扫描）但需额外 GPU 和数据。
+  current_alternative_en: Manual per-face modeling in Blender with UV unwrap, material node tuning, and
+    light placement; or 3D reconstruction tools (NeRF, point cloud) requiring extra GPU and data.
+  usage_reason: 推断：unrender 把建模、材质、布光三步压缩为一次 AI 代码生成，美术只需审查 Python 代码再点渲染，省去逐面建模和节点调参的手工环节；当项目节奏紧、参考照片多时，美术会选择它替代手动建模起步。
+  usage_reason_en: 'Inference: unrender compresses modeling, shading, and lighting into one AI code-generation
+    pass; the artist reviews Python code then renders, skipping per-face modeling and node tuning. Under
+    tight deadlines with many reference photos, artists would adopt it to replace manual modeling kickoff.'

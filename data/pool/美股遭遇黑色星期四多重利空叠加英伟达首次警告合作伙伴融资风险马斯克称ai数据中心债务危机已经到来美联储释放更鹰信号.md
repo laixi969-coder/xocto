@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiYEFVX3lxTFBDRkUwWVVmMnAw
 summary: 美股遭遇“黑色星期四”，多重利空叠加：英伟达首次警告合作伙伴融资风险，马斯克称AI数据中心债务危机已经到来，美联储释放更“鹰”信号 东方财富网
 first_seen: '2026-12-13T09:41:33Z'
 last_seen: '2026-12-13T09:41:33Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

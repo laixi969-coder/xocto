@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiTEFVX3lxTFA0Qm5tMlpTNGtL
 summary: 中信证券：AI融资提速叠加联储加息 共同驱动科技债与银行债定价分化 凤凰网
 first_seen: '2026-12-13T09:41:33Z'
 last_seen: '2026-12-13T09:41:33Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

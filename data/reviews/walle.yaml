@@ -1,0 +1,53 @@
+- id: req-initial-walle-2026-12-13
+  project_slug: walle
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 编码代理会话后本地目录残留（临时文件、未追踪产物、被修改的配置）是具体且高频的清理任务；Walle 将该步骤自动化，旧行为为手动检查版本状态并逐条判断删除或还原。
+    evidence_ids:
+    - ev-52c883633e42169a
+    - ev-e004658ba1df8804
+  - gate: consensus
+    status: supported
+    reason: 开源仓库星标 12 天内从 322 增至 628，接近翻倍，显示开发者社区对编码代理配套清理工具存在明确需求；但缺少付费、留存或团队采购的公开数据，规模信号尚未转化为商业验证。
+    evidence_ids:
+    - ev-52c883633e42169a
+    - ev-b7d2ac5d0a06317f
+    - ev-36653e69704dae1b
+    - ev-542189071f46592d
+    - ev-1983c84acd928fc9
+    - ev-8507b9c70f8bf2e4
+    - ev-e004658ba1df8804
+  - gate: model
+    status: insufficient
+    reason: 开源免费，公开材料中无定价页、团队席位费或按次收费说明；（推断）买方路径可能为个人开发者以时间节省自发采用，商业化路径尚不明确，无每日优鲜风险但也无可核验收入。
+    evidence_ids:
+    - ev-e004658ba1df8804
+  - gate: truth
+    status: insufficient
+    reason: 工具声明本地运行，但具体安全边界（可回滚机制、误删保护、对版本控制目录外文件的操作限制）在公开材料中未展开；需核验其清理逻辑是否可确定性交付且不会破坏用户未提交工作。
+    evidence_ids:
+    - ev-52c883633e42169a
+  next_validation: 仓库文档或 README 中披露的安全边界说明（回滚机制、白名单/黑名单规则、对未纳入版本控制文件的操作限制），以及是否出现团队版定价页或企业分发方案。
+  market: ''
+  job: 日常使用 Claude Code 或 Codex 等编码代理的开发者，在每次会话结束后面对本地目录中残留的临时文件、被修改的配置和未追踪产物，需要快速恢复工作区到干净状态以开始下一个任务。
+  job_en: Developers who use coding agents like Claude Code or Codex daily face leftover temp files, modified
+    configs, and untracked artifacts in their local directories after each session, and need to quickly
+    restore a clean workspace before the next task.
+  pain: 代理会话结束后工作区常混杂数十个残留文件；手动逐条检查版本状态、识别哪些可安全删除、哪些是误改，耗时且容易漏删或误还原有用改动。
+  pain_en: After an agent session the workspace contains dozens of leftover files; manually checking version
+    status, identifying what is safe to delete versus accidental modifications, is time-consuming and
+    risks missing cleanup or reverting useful changes.
+  current_alternative: 手动运行版本状态检查、逐条判断文件归属、手动删除或还原；部分开发者自行维护清理脚本但需不断更新规则以适配代理行为变化。
+  current_alternative_en: Manually running version status checks, judging each file's origin, deleting
+    or reverting by hand; some developers maintain custom cleanup scripts that require constant rule updates
+    to track changing agent behavior.
+  usage_reason: （推断）相较手动逐条清理，Walle 自动识别代理残留模式并批量处理，将会话后恢复工作从数分钟压缩到一步确认，因此高频使用编码代理的开发者会在每次会话结束后将其作为固定步骤调用；尚无留存、团队采购或付费证据。
+  usage_reason_en: (Inference) Versus manual per-file cleanup, Walle auto-detects agent residue patterns
+    and batch-processes them, compressing post-session recovery to one confirmation step; high-frequency
+    agent users would invoke it as a fixed post-session step, though no retention, team-purchase, or payment
+    evidence exists yet.

@@ -1,0 +1,46 @@
+- id: req-initial-ai-xue-2026-12-13
+  project_slug: ai-xue
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决高中 AI 通识课教材缺位这一具体需求：课标已纳入但市面无对齐且含实验的免费结构化材料，教师旧做法是自制 PPT 加拼凑视频，痛苦在备课耗时与质量不稳定。此为工作流结构推理，非用户口述。
+    evidence_ids:
+    - ev-b2adf7915c7f70e6
+    - ev-a816153287399630
+  - gate: consensus
+    status: insufficient
+    reason: 9 天内 Stars 从 552 增至 890（日均约 40），显示社区兴趣；但无学校采纳报告、教师评论或课程指定记录，Stars 不等于工作流嵌入。
+    evidence_ids:
+    - ev-a816153287399630
+  - gate: model
+    status: insufficient
+    reason: CC BY-NC-SA 4.0 明确禁止商业再分发，无定价页、订阅或结果收费模式；可持续路径（机构授权增强版、非营利资助、广告平台）未在材料中描述，属判断而非已验证事实。
+    evidence_ids:
+    - ev-b2adf7915c7f70e6
+  - gate: truth
+    status: supported
+    reason: 内容为固定文本加定义练习，交付确定性高；贴近 AI 通识教学第一性目标（让学生理解 LLM 数学基础并能动手验证），安全风险低。
+    evidence_ids:
+    - ev-b2adf7915c7f70e6
+    - ev-a816153287399630
+  next_validation: 下一轮采集时检查该仓库 issue 与 discussion 区是否出现教师或学校投稿实验、校本化修改 PR，以及 Stars 是否突破 1500 以判断是否进入课程采纳阶段。
+  market: ''
+  job: 高中信息科技或通用技术教师在 AI 通识课备课时，需要一套与课标章节对齐、含可动手实验的教材；学生课后需要可自学的 LLM 数学基础材料。
+  job_en: High-school IT or general-tech teachers preparing AI-literacy lessons need a curriculum-aligned
+    textbook with hands-on labs; students need self-paced LLM math foundations for after-class study.
+  pain: AI 通识课刚纳入课标，市面教材多为大学向或纯理论，缺动手实验；教师需自行拼凑 PPT 和实验步骤，备课负担重且质量参差。
+  pain_en: AI literacy just entered the high-school syllabus; existing materials are university-level
+    or theory-only, lacking interactive labs. Teachers must piece together slides and lab steps, creating
+    inconsistent quality and heavy prep burden.
+  current_alternative: 教师自制 PPT 讲义、拼凑网络公开课视频、或购买面向大学或成人的 AI 入门课程；学生自学短视频平台上的零散 AI 科普。
+  current_alternative_en: Teachers self-make PPT decks, patch together open-course videos, or buy adult/university
+    AI intro courses; students watch scattered AI-popular-science clips on short-video platforms.
+  usage_reason: 相较教师从零拼讲义，AI-Xue 直接给出分册章节、20 个边界练习和可改 Typst 源码，省掉找材料、排版、写实验步骤三步；推断教师会因拿到即用且可本校化修改而选用，但尚无学校采购或学期复购证据。
+  usage_reason_en: Versus building slides from scratch, AI-Xue delivers chapter-aligned content, 20 boundary
+    exercises, and editable Typst source, removing the find-format-write-lab-steps sequence. Inferred
+    that teachers adopt it for the ready-to-use, locally-customizable benefit; no school-purchase or repeat-use
+    evidence yet.

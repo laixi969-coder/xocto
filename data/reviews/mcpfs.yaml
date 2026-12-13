@@ -1,0 +1,43 @@
+- id: req-initial-mcpfs-2026-12-13
+  project_slug: mcpfs
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 解决智能体与文件系统交互缺乏统一规范与安全约束的痛点，结构性降低工具适配成本。
+    evidence_ids:
+    - ev-7408db6d7d15049b
+    - ev-442c1cf47509570f
+  - gate: consensus
+    status: supported
+    reason: 开源后关注度迅速上升，社区星数突破三千八百，表明开发者对标准化接口需求强烈。
+    evidence_ids:
+    - ev-1c29852414e05ec7
+    - ev-442c1cf47509570f
+  - gate: model
+    status: insufficient
+    reason: 属于纯开源基础设施组件，未设立独立商业变现路径，更偏向生态规范推广。
+    evidence_ids:
+    - ev-7408db6d7d15049b
+  - gate: truth
+    status: supported
+    reason: 代码库明确交付 MCP 文件系统操作工具集，调用边界清晰且可确定性执行。
+    evidence_ids:
+    - ev-442c1cf47509570f
+  next_validation: 收集官方代码库的后续 Release 说明及下游主流 MCP 客户端的正式集成记录。
+  market: ''
+  job: AI应用开发者在为智能体赋予本地或容器文件访问能力时，需要安全、受控地执行文件目录遍历、读取与写入任务。
+  job_en: AI application developers equipping agents with local or container file access to safely traverse,
+    read, and write files under defined boundaries.
+  pain: 传统做法需要为每个模型或运行时自行手写文件操作函数和沙盒限制，接口碎片化且极易引发未授权路径访问等安全漏洞。
+  pain_en: Building ad-hoc filesystem functions for every model runtime creates fragmented interfaces
+    and high risks of unauthorized path traversal vulnerabilities.
+  current_alternative: 自行编写 Python 或 Node.js 文件操作工具函数，或使用特定框架绑定的私有 Tool 插件。
+  current_alternative_en: Writing custom Python/Node.js filesystem helper scripts or relying on framework-specific
+    proprietary tool plugins.
+  usage_reason: 推断开发者选择它是因为它作为官方开源参考实现遵循统一 MCP 规范，降低了智能体跨客户端接入本地文件系统的重复开发与适配成本。
+  usage_reason_en: Inferred that developers adopt it because it implements the unified MCP specification,
+    reducing repetitive glue code when exposing local filesystems to multiple agent clients.

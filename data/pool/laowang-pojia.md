@@ -21,7 +21,7 @@ canonical_url: https://github.com/hffjjfjfqcxkxjxj-glitch/laowang-pojia
 summary: 老王破甲：整合市面主流 DSH 破甲方案做的整合增强版（gen/armor/purge/jailbreak 四层）
 first_seen: '2026-12-07T03:31:14Z'
 last_seen: '2026-12-13T09:40:55Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

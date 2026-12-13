@@ -1,0 +1,46 @@
+- id: req-initial-tensorfold-android-2026-12-13
+  project_slug: tensorfold-android
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 离线/隐私对话需求结构清晰：产品将推理完全本地化，直接消除网络依赖与数据上云，痛点刚性明确；当前无替代的免费本地多轮方案。
+    evidence_ids:
+    - ev-0a730ea35973877d
+  - gate: consensus
+    status: insufficient
+    reason: 3 天内 stars 从 85 增至 127 显示社区兴趣，但无用户工作流报告、持续使用数据或论坛讨论证明已嵌入日常。
+    evidence_ids:
+    - ev-4d93b4d637034e29
+    - ev-597b65315d5c5b33
+    - ev-0a730ea35973877d
+  - gate: model
+    status: insufficient
+    reason: App 为 AGPL-3.0、引擎为 Apache 2.0，无定价页、订阅或按量收费说明；买方与付费路径未公开，商业模式仍为推断。
+    evidence_ids:
+    - ev-0a730ea35973877d
+  - gate: truth
+    status: insufficient
+    reason: 无公开推理延迟、内存占用或连续对话时长基准；Android 版未标注 preview 但也无实际部署文档，交付确定性待核验。
+    evidence_ids:
+    - ev-0a730ea35973877d
+  next_validation: 核验 TensorFold Android 仓库是否新增公开推理基准（延迟、内存峰值、最大连续对话轮数），以及 issue 区是否出现用户报告的实际离线使用场景与故障记录。
+  market: ''
+  job: 网络受限或隐私敏感场景下的用户（飞行中、偏远地区、涉密办公），需要与 AI 进行多轮语音或文字对话来完成信息检索、文案起草或翻译，但不愿或无法将数据发送至云端服务器。
+  job_en: Users in network-limited or privacy-sensitive settings (in-flight, remote areas, classified
+    offices) need multi-turn voice/text AI dialogue for research, drafting, or translation without routing
+    data through cloud servers.
+  pain: 云端 AI 对话要求稳定网络、按量付费，且对话内容经过第三方服务器；在断网或涉密场景中用户要么完全放弃 AI 辅助，要么承担隐私泄露与持续付费成本。
+  pain_en: Cloud AI demands stable connectivity, charges per token, and routes conversations through third-party
+    servers; in offline or confidential settings users either forgo AI entirely or accept privacy leaks
+    and ongoing fees.
+  current_alternative: 使用云端 LLM API（需联网和付费）、手机自带搜索与翻译（缺乏多轮深度对话）、或在敏感场景下不用任何 AI。
+  current_alternative_en: Cloud LLM APIs (require internet and payment), built-in phone search/translation
+    (lack multi-turn depth), or no AI at all in sensitive contexts.
+  usage_reason: 推断：相较云端方案，TensorFold 将 35B 模型推理完全移至手机 GPU，用户获得离线可用的多轮对话且数据不出设备，因此断网或合规场景用户会选择它；目前缺少持续使用、留存与付费路径证据。
+  usage_reason_en: 'Inferred: unlike cloud APIs, TensorFold moves 35B-model inference entirely to the
+    phone GPU, delivering offline multi-turn chat with data staying on-device; offline or compliance-context
+    users would choose it; sustained-use, retention, and payment-path evidence are absent.'

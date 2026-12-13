@@ -22,7 +22,7 @@ summary: Give an AI agent a picture, get a real-time cinematic three.js scene. A
   Codex and other coding agents + a full 64 s trailer example.
 first_seen: '2026-12-10T10:24:57Z'
 last_seen: '2026-12-13T09:40:55Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

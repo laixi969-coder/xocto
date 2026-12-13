@@ -1,0 +1,49 @@
+- id: req-initial-mcp-superassistant-g-2026-12-13
+  project_slug: mcp-superassistant-g
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 解决网页端 AI 与本地开发环境间通道缺失的痛点：多轮代码修改需反复手动搬运，上下文断裂。工作流结构成立（推断），基于产品描述还原旧流程。买方未明，暂不因此取消需求判定。
+    evidence_ids:
+    - ev-ee6ea42aabca4c64
+    - ev-6c3edbeced6ca5bd
+  - gate: consensus
+    status: insufficient
+    reason: 开源仓库 star 一周内从 629 增至 824，社区关注在增长；但无用户评价、客户案例或持续使用证据，star 增长属规模信号而非采用证据。
+    evidence_ids:
+    - ev-ee6ea42aabca4c64
+    - ev-11341cf9d19e3c76
+    - ev-673537796ba73296
+    - ev-f009acd2cfb6863f
+    - ev-35cc23d82a560f46
+    - ev-6c3edbeced6ca5bd
+  - gate: model
+    status: insufficient
+    reason: 开源免费，未见定价页或付费路径。若后续加入按任务收费或企业部署选项，模式才可能成立；当前为推理，非已验证事实。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 作为 fork 项目，多轮工具调用可靠性与 Gemini 网页端接口稳定性未公开验证；若 Google 调整网页端接口，桥接层可能失效。本地命令执行权限的安全边界亦未见说明。
+    evidence_ids:
+    - ev-ee6ea42aabca4c64
+  next_validation: 核验该 MCP 服务是否在官方文档中提供部署指南与已知限制说明；或检索社区讨论中是否有用户报告成功完成多轮本地代码修改的完整案例。
+  market: ''
+  job: 软件工程师在浏览器中调用 Gemini Web 完成代码问答后，需手动把结果复制回本地编辑器再执行终端命令；本工具让 AI 直接读写本地文件并循环调用工具。
+  job_en: Software engineers using Gemini Web for code Q&A must manually copy results back to a local
+    editor and run terminal commands; this tool lets the AI read/write local files and loop tool calls
+    directly.
+  pain: 网页端 AI 与本地开发环境之间没有原生通道，每次交互都要手动搬运代码片段，多轮改代码时切换成本高、上下文容易断裂。
+  pain_en: No native channel exists between web-based AI and the local dev environment; every interaction
+    requires manual copy-paste, making multi-round code edits costly in context switching.
+  current_alternative: 手动在浏览器与本地编辑器或终端之间复制粘贴；或自行编写一次性代理脚本桥接特定模型。
+  current_alternative_en: Manually copy-paste between browser and local editor/terminal; or write one-off
+    proxy scripts to bridge a specific model.
+  usage_reason: （推断）相较手动复制粘贴或自写脚本，本工具通过 MCP 标准协议自动完成文件读写与命令执行，减少多轮编码中反复切换窗口的步骤；使用 Gemini 免费或低成本额度的开发者在需要连续修改本地代码时倾向于选择它。缺乏留存与重复使用证据，尚不能确认已被长期纳入工作流。
+  usage_reason_en: (Inference) Versus manual copy-paste or DIY scripts, this tool automates file I/O and
+    command execution via the MCP standard, cutting window-switching steps in multi-round coding. Developers
+    on Gemini's free or low-cost tier needing consecutive local code edits would likely adopt it. No retention
+    or repeat-use evidence yet to confirm long-term workflow integration.

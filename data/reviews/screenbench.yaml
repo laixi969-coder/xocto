@@ -1,0 +1,49 @@
+- id: req-initial-screenbench-2026-12-13
+  project_slug: screenbench
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 多屏设计上下文碎片化是 AI 编码代理的真实痛点，旧流程（手动粘贴）可辨识，MCP 结构化接入直接消除重复劳动；开源活跃度两周内从 218 增至 363 星、55 fork，说明有实际使用者而非纯收藏。
+    evidence_ids:
+    - ev-a706fc3de2e28e28
+    - ev-4ac629df2f3162bc
+  - gate: consensus
+    status: insufficient
+    reason: 星数与 fork 数量在利基开发工具中属早期正向信号，12 月 10 日单日 +48 星提示有外部曝光，但无用户评价、团队采用案例或社区讨论中的持续使用反馈，共识尚未形成。
+    evidence_ids:
+    - ev-c2bbeb3d3e1aa6ae
+    - ev-a706fc3de2e28e28
+  - gate: model
+    status: challenged
+    reason: 开源免费，公开材料中无定价页、B2B 方案或按结果收费描述；买方路径未明，存在「好用但免费」风险，需观察是否出现团队版或 SaaS 化信号。
+    evidence_ids:
+    - ev-f4e81dcc23d00fdc
+  - gate: truth
+    status: insufficient
+    reason: MCP 生态仍在早期，「可视化工作台」生成代码的设计一致性是否优于手动粘贴尚未有公开对比数据；产品本身标注需开发者审查，说明交付确定性依赖人工环节。
+    evidence_ids:
+    - ev-f4e81dcc23d00fdc
+    - ev-a706fc3de2e28e28
+  next_validation: Screenbench 开源仓库 issue/discussion 区是否出现团队级使用反馈、设计系统一致性对比或定价讨论；官方是否发布 B2B 版本或按团队/按结果收费方案。
+  market: ''
+  job: 前端或全栈开发者使用本地 AI 编码代理构建多屏 Web 或桌面应用时，需要让 AI 理解完整设计系统的组件、状态与多屏流转，才能生成不跑样的界面代码。
+  job_en: Frontend or full-stack developers using local AI coding agents to build multi-screen web or
+    desktop apps need the AI to understand their full design system—components, states, screen flows—to
+    generate on-brand UI code.
+  pain: 旧做法是手动把组件文档、设计 token 和屏幕截图逐屏粘进对话，多屏应用上下文碎片化，AI 输出常与设计系统不一致，开发者反复修改。
+  pain_en: The old way is manually pasting component docs, design tokens, and screenshots screen by screen;
+    for multi-screen apps the context fragments, and AI output often mismatches the design system, requiring
+    repeated fixes.
+  current_alternative: 手动粘贴设计系统文档与代码片段到 AI 对话；用 Figma 插件导出标注；或在提示词中逐屏描述组件规则。
+  current_alternative_en: Manually pasting design-system docs and code snippets into AI chat; using Figma
+    plugins to export annotations; or describing per-screen component rules in prompts.
+  usage_reason: 推断：Screenbench 通过 MCP 将完整设计系统以结构化数据一次接入代理，省去逐屏粘贴的重复劳动，使 AI 输出直接匹配现有组件库，减少修改轮次；适合设计系统较复杂且已在使用
+    AI 编码代理的前端团队。留存与复购数据未公开。
+  usage_reason_en: 'Inferred: Screenbench feeds the full design system to the agent via MCP as structured
+    data in one pass, eliminating repetitive per-screen pasting and letting AI output match the existing
+    component library, reducing revision cycles. Suited for frontend teams with complex design systems
+    already using AI coding agents. No retention or repeat-use data published.'

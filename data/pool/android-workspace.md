@@ -2,17 +2,28 @@
 slug: android-workspace
 name: Android-Workspace
 builder: theandroidlord
-category: ''
-summary_zh: ''
-inspiration: ''
-summary_en: ''
-inspiration_en: ''
+category: AI + 开发
+summary_zh: 移动开发者在通勤或离开工位时打开手机，Android-Workspace 将 Antigravity 编码代理的对话、代码 diff 查看与 Alpine Linux 终端整合进触屏界面，用户可直接在手机上审查
+  AI 代码改动并执行终端命令；付费模式尚未披露。
+inspiration: 趋势：编码代理正从桌面扩展到移动触屏，远程开发窗口持续扩大。切入：面向需随时审查 AI 代码输出的开发团队，从移动终端层切入，按审查次数或团队订阅收费；当前无公开定价信号。
+summary_en: Mobile developers open Android-Workspace on their phone to chat with the Antigravity coding
+  agent, review AI-generated code diffs, and run Alpine Linux terminal commands on a touch interface.
+  No pricing or commercial delivery model is disclosed yet.
+inspiration_en: 'Trend: coding agents are moving from desktop to mobile as remote work expands. Entry:
+  serve dev teams that need to review AI code output on the go; potential pricing per review or team subscription,
+  though no public pricing signal exists yet.'
 priority_review: false
 project_type: open_source
-industries: []
-industries_en: []
-jobs: []
-jobs_en: []
+industries:
+- 软件开发
+industries_en:
+- software development
+jobs:
+- 移动开发者
+- 远程开发者
+jobs_en:
+- mobile developers
+- remote developers
 regions: []
 regions_en: []
 open_source: true
@@ -23,7 +34,7 @@ summary: Android Workspace brings Antigravity to your Android device. Run the An
   & diff viewing, and an integrated Alpine Linux terminal.
 first_seen: '2026-12-08T07:43:07Z'
 last_seen: '2026-12-13T09:40:55Z'
-status: pending_filter
+status: watching
 sources:
 - github
 sightings:

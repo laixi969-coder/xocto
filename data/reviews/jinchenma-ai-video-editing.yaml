@@ -1,0 +1,43 @@
+- id: req-initial-jinchenma-ai-video-editing-2026-12-13
+  project_slug: jinchenma-ai-video-editing
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 任务明确（口播原片→风格化成片），痛点具体（逐帧剪辑耗时长），旧流程可还原（剪映手动操作或外包），交付物可核对（成片视频）。此为工作流结构推理，非用户口述。
+    evidence_ids:
+    - ev-f11f8105c5270b97
+    - ev-4ae7150db9ed7c09
+  - gate: consensus
+    status: insufficient
+    reason: 121 star / 11 fork 显示轻度社区关注，但无用户评价、客户案例或付费数据，不能证明持续采用。
+    evidence_ids:
+    - ev-2c4a524f9294ab70
+  - gate: model
+    status: insufficient
+    reason: 开源项目，无定价页、无收费模式说明，买方与付费路径不清。此为判断，不是已验证事实。
+    evidence_ids:
+    - ev-f11f8105c5270b97
+  - gate: truth
+    status: insufficient
+    reason: 仓库未提供输入/输出对照示例、部署文档或人工审核边界说明，无法核验成片质量与确定性交付。
+    evidence_ids:
+    - ev-2c4a524f9294ab70
+  next_validation: 检查仓库 README 与 issue 区是否出现可运行的输入/输出对照（一条口播原片 → 成片），以及是否有创作者反馈实际交付质量与人工修改率。
+  market: ''
+  job: 中文口播短视频创作者在录制完原片后，需将原始口播视频加工成带字幕或特定视觉风格的成片，以便发布到抖音、B站等平台。
+  job_en: Chinese talking-head video creators who, after recording raw footage, need to process it into
+    a subtitle-styled or themed finished video for publishing on Douyin or Bilibili.
+  pain: 手动逐帧剪辑、手动添加字幕、匹配平台视觉风格耗时且高度重复，创作者希望录完即发而非再花两小时剪辑。
+  pain_en: Manual frame-by-frame editing, subtitle addition, and platform style-matching are time-consuming
+    and repetitive; creators want to publish immediately after recording.
+  current_alternative: 用剪映或Premiere手动剪辑，或找外包剪辑师按条收费（单条约50-200元）。
+  current_alternative_en: Manually editing in JianYing or Premiere, or outsourcing to a per-clip video
+    editor (roughly 50-200 RMB per clip).
+  usage_reason: 推断：相较手动剪辑或外包，该工具将口播原片一次性输入后自动输出风格化成片，省去逐帧操作与字幕手动输入步骤，创作者录完即可发布。目前无用户留存或复购证据，持续采用待核验。
+  usage_reason_en: 'Inferred: compared to manual editing or outsourcing, the tool takes raw footage in
+    one pass and auto-outputs a styled clip, eliminating frame-by-frame work and manual subtitle input.
+    No retention or repeat-use evidence yet; sustained adoption unverified.'

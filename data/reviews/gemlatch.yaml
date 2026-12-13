@@ -1,0 +1,50 @@
+- id: req-initial-gemlatch-2026-12-13
+  project_slug: gemlatch
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是多代理编码流程中辅助子任务（验证、补测试、重构）的 token 成本问题：旧做法是手动切浏览器或另购 API，痛点刚性且频率高；产品通过 MCP 把免费网页额度变成可调用子节点，交付闭环完整（沙箱+回滚）。买方目前不清，开源免费，付费路径未验证。
+    evidence_ids:
+    - ev-eb2401481f129f90
+    - ev-77be5f19577e285d
+  - gate: consensus
+    status: supported
+    reason: 13 天内星标从 90 增至 347（+285%）且增速在加速，21 个 open issues 表明有真实使用反馈；但尚无法区分是一次性曝光还是持续采用，属于早期关注度信号而非长期留存证据。
+    evidence_ids:
+    - ev-9b98b97a94d08d5f
+    - ev-b07e202e37ce44ba
+    - ev-eb2401481f129f90
+  - gate: model
+    status: insufficient
+    reason: 开源免费，未见定价页、企业版或按 patch 收费的公开说明。这是判断而非已验证事实：若未来出现按交付结果收费的企业调度层，模式才真正成立；当前仅融资叙事或社区热度不能替代付费路径。
+    evidence_ids:
+    - ev-eb2401481f129f90
+  - gate: truth
+    status: supported
+    reason: 产品承诺（单二进制、官方 MCP、沙箱回滚、零插件）与仓库描述一致，机制可复现；'零 token'指使用 Gemini 免费网页额度而非承诺模型质量无降级，边界清楚。
+    evidence_ids:
+    - ev-eb2401481f129f90
+  next_validation: 官方 README 或仓库 release 是否出现企业级部署文档（CI/CD 集成、多节点调度）及付费版本说明；同时观察仓库 issue 区是否出现'如何在生产流水线中集成'类工作流需求讨论。
+  market: ''
+  job: 使用 Claude Code 或 Cursor 的独立开发者或小型团队，在完成主任务后需调用子代理做代码审查、补全测试或重构等辅助工作，当前要手动打开 Gemini 网页版复制粘贴或额外购买
+    API 额度。
+  job_en: Solo developers or small teams using Claude Code or Cursor who need a subagent for code review,
+    test completion, or refactoring after the main task; currently they must open Gemini's web UI manually
+    or purchase extra API credits.
+  pain: 每个子代理辅助任务都消耗付费 API token，与主任务成本相当；Gemini 网页版免费但无法被本地代理直接调用，造成'有免费额度却用不上'的摩擦。
+  pain_en: Every subagent task consumes paid API tokens at parity with the main task. Gemini's free web
+    tier exists but cannot be invoked by local agents, creating friction where free quota is unusable
+    in-workflow.
+  current_alternative: 手动在浏览器打开 Gemini 网页版复制粘贴代码，或为子代理任务单独订阅另一个付费模型 API；部分团队接受等主模型跑完再手动处理辅助步骤。
+  current_alternative_en: Manually open Gemini in a browser and copy-paste code, or subscribe to a separate
+    paid model API for subagent tasks; some teams wait for the main model to finish before handling auxiliary
+    steps manually.
+  usage_reason: 相较手动切浏览器或额外付费 API，gemlatch 通过 MCP 让本地代理直接调用 Gemini 免费额度作为子节点，把辅助代码验证从付费 token 降为零，因此重度多代理开发者在需要低成本子代理时会选择它。（推断：基于产品能力与任务结构，尚无公开留存或复购数据。）
+  usage_reason_en: Compared to manual browser switching or paying for extra API, gemlatch uses MCP to
+    let local agents call Gemini's free tier as a sub-node, reducing auxiliary code verification from
+    paid tokens to zero. Heavy multi-agent developers choosing it for low-cost subagent work is an inference
+    from product capability; no public retention or repeat-usage data yet.

@@ -2,31 +2,36 @@
 slug: pierre
 name: Pierre
 builder: ''
-category: 基础层
-summary_zh: 面向使用智能体批量生成代码的工程团队：智能体产出大量代码与中间产物后，平台工程师需要把这些产物存下来、按版本管理并供后续任务调用。Pierre 接收这些产物并做存储与组织，最终交付可供智能体工作负载读取的产物层；具体接口、计价与交付形态仍待核验。
-inspiration: 趋势是智能体生成量暴涨后，瓶颈从“写代码”移到“存与取产物”。切入可考虑为特定行业（如受监管的金融、医疗软件团队）做可审计的产物留存与检索，按存储与调用量收费，而不是再做一个代码生成器。
-summary_en: 'For engineering teams whose agents generate code at volume: after agents produce code and
-  intermediate artifacts, platform engineers must store them, manage versions and make them retrievable
-  for later tasks. Pierre receives these artifacts and organizes them into a store that agentic workloads
-  can read; interfaces, pricing and delivery form still need verification.'
-inspiration_en: 'The trend: as agent output volume explodes, the bottleneck moves from writing code to
-  storing and retrieving artifacts. A wedge is auditable artifact retention and retrieval for regulated
-  software teams such as finance or healthcare, priced by storage and retrieval volume rather than another
-  code generator.'
+category: AI + 开发
+summary_zh: 面向构建多 agent 编码流水线的工程团队，Pierre 提供跨会话代码与产物存储基础设施层，让 agentic 工作流读写同一版本树。2026 年 11 月 OpenAI 宣布收购并并入
+  Codex，独立产品窗口关闭。
+inspiration: 趋势：agentic 代码工作流将催生独立于模型层的产物管理需求。切入：面向金融合规、医疗研发等强审计行业，做 agentic 代码产物的版本追溯与合规检查层，按审计事件计费而非按席位。
+summary_en: Infrastructure layer storing code artifacts across agentic AI coding sessions, beneath codegen
+  tools. Acquired by OpenAI Nov 2026 for Codex. Validates cross-session artifact management in multi-agent
+  pipelines; independent window now closed.
+inspiration_en: 'Agentic code workflows will demand an artifact-management layer independent of model
+  providers. Entry: build version-traceability and compliance-audit for regulated industries (finance,
+  pharma), priced per audit event, not per seat.'
 priority_review: false
-project_type: open_source
+project_type: new_application
 industries:
-- 软件与信息技术服务
+- 软件开发
+- DevOps 基础设施
 industries_en:
-- Software and IT services
+- Software Development
+- DevOps Infrastructure
 jobs:
-- 平台工程师在智能体批量生成代码与产物时，需要存储、版本与检索这些产物以支撑后续任务
+- AI 编程代理工程师
+- DevOps / 平台工程师
 jobs_en:
-- Platform engineers storing, versioning and retrieving artifacts produced by agents at scale
+- AI Coding Agent Engineer
+- DevOps / Platform Engineer
 regions:
-- 北美
+- 美国
+- 全球
 regions_en:
-- North America
+- United States
+- Global
 open_source: false
 url: https://pierre.computer/
 canonical_url: https://pierre.computer
@@ -35,7 +40,7 @@ summary: Named to Madrona's 2026 Intelligent Applications 40 (Early stage). A la
   power agentic workloads as companies all leverage AI to scale.
 first_seen: '2026-08-31T15:00:01+00:00'
 last_seen: '2026-11-06T02:27:28Z'
-status: pending_filter
+status: queued
 sources:
 - ia40
 - officialfeeds

@@ -1,0 +1,42 @@
+- id: req-initial-hubris-2026-12-13
+  project_slug: hubris
+  level: initial
+  reviewed_at: '2026-12-13T09:40:51Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 可识别订阅疲劳与按席位收费的痛点结构，但无法确认具体协作对象与目标任务，价值判断缺乏场景支撑。
+    evidence_ids:
+    - ev-6e686fb4528d5b99
+  - gate: consensus
+    status: insufficient
+    reason: 社区讨论仅 5 票 2 评，信号极弱，无法判断持续采用或口碑扩散。
+    evidence_ids:
+    - ev-6e686fb4528d5b99
+  - gate: model
+    status: insufficient
+    reason: 一次性买断定价未披露具体金额，无客户案例或付费转化数据可引用。
+    evidence_ids:
+    - ev-6e686fb4528d5b99
+  - gate: truth
+    status: insufficient
+    reason: 本地优先为架构声明，无同步可靠性、离线能力或冲突处理的交付证据。
+    evidence_ids:
+    - ev-6e686fb4528d5b99
+  next_validation: Hubris 官网产品说明页或定价页，确认协作对象类型、具体功能边界与买断金额。
+  market: ''
+  job: 公开材料未指明协作对象与目标用户。可推断：某类团队在多人同步编辑场景下需要无席位限制的协作工具，但具体任务与触发条件待核验。
+  job_en: 'Public materials do not specify the collaboration object or target user. Inferred: a team needs
+    unlimited-seat real-time co-editing, but the concrete task and trigger conditions remain unverified.'
+  pain: 按席位订阅的协作工具在团队扩张时成本线性增长；云优先架构下数据不掌握在本地；持续订阅造成付费疲劳。
+  pain_en: Per-seat subscription costs scale linearly with team size; cloud-first architecture keeps data
+    off-device; ongoing subscription causes payment fatigue.
+  current_alternative: Figma、Miro、Notion 等按席位订阅的云端协作工具，或自建 Git 加文档方案。
+  current_alternative_en: Per-seat subscription cloud collaboration tools such as Figma, Miro, Notion,
+    or self-built Git plus docs workflows.
+  usage_reason: 推断：若协作对象确认为某类文件，一次性买断且无席位限制意味着团队规模变化时不再额外付费，本地优先减少数据迁移与锁定风险。具体选择动机缺乏用户反馈佐证。
+  usage_reason_en: 'Inferred: if the target file type is confirmed, the one-time buyout with unlimited
+    seats eliminates extra cost as the team grows, and local-first reduces data lock-in risk. Specific
+    adoption motivation lacks user-feedback support.'

@@ -21,7 +21,7 @@ canonical_url: https://github.com/tuct/alpstuga-esphome
 summary: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus
 first_seen: '2026-12-13T09:40:51Z'
 last_seen: '2026-12-13T09:40:51Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

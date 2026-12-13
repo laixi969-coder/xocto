@@ -1,0 +1,46 @@
+- id: req-initial-fde-cookbook-2026-12-13
+  project_slug: fde-cookbook
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 解决FDE从业者缺乏结构化学习路径的问题，技能缺口真实且属职业刚需；买方可能是个人工程师或企业培训部门，材料未明确。
+    evidence_ids:
+    - ev-bcdad5c5d84f1b62
+  - gate: consensus
+    status: insufficient
+    reason: 开源仓库仅获早期关注（89星标），无付费课程、客户案例或持续采用数据，社区共识尚未形成。
+    evidence_ids:
+    - ev-bcdad5c5d84f1b62
+  - gate: model
+    status: insufficient
+    reason: 无定价页或商业模式说明，未明确是个人付费学习、企业采购培训还是认证收费；此为判断，非已验证事实。
+    evidence_ids:
+    - ev-bcdad5c5d84f1b62
+  - gate: truth
+    status: supported
+    reason: FDE作为AI落地岗位在主要AI公司持续扩张，技能组合的结构性缺口可核验；内容贴近该角色第一性目标。
+    evidence_ids:
+    - ev-bcdad5c5d84f1b62
+  next_validation: 官方是否推出付费课程、认证体系或企业版，以及主要AI公司FDE岗位招聘量在近两个季度的公开增长趋势。
+  market: ''
+  job: AI公司或咨询公司的Forward Deployed Engineer，在客户现场部署AI系统时，需要处理从架构设计到数据管道到模型调优的全链路任务，同时向非技术客户解释系统行为并快速迭代。
+  job_en: Forward Deployed Engineers at AI companies or consultancies deploying AI systems on client sites,
+    handling full-stack tasks from architecture to data pipelines to model tuning, while explaining system
+    behavior to non-technical clients and iterating rapidly.
+  pain: FDE技能组合（系统架构+客户沟通+快速原型）缺乏结构化学习资源，从业者多靠碎片化博客和实际项目摸索，上手周期长且易遗漏关键环节。
+  pain_en: The FDE skill stack (architecture + client communication + rapid prototyping) lacks structured
+    learning resources; practitioners rely on scattered blogs and on-the-job trial, extending ramp-up
+    and risking missed critical steps.
+  current_alternative: 自行阅读分散的技术博客、在项目中边做边学、或参加通用AI工程师课程，但缺少针对客户现场交付场景的结构化训练与可运行参考实现。
+  current_alternative_en: Self-directed reading of scattered technical blogs, learning on the job, or
+    taking general AI engineer courses, but lacking structured training and runnable reference implementations
+    specific to on-site client delivery scenarios.
+  usage_reason: 推断：30个按天递进的可运行配方覆盖从数据接入到模型部署的完整链路，比碎片化博客减少了'找材料、拼顺序、补可运行示例'的负担，适合已有基础但需系统补强的FDE从业者在入职或转岗时快速对齐技能。
+  usage_reason_en: 'Inferred: 30 progressively structured runnable recipes covering the full pipeline
+    from data ingestion to model deployment reduce the burden of ''finding materials, assembling order,
+    and filling in runnable examples'' vs. scattered blogs, suiting FDE practitioners who need systematic
+    reinforcement when onboarding or pivoting.'

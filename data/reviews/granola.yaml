@@ -39,3 +39,47 @@
   usage_reason: 缺少转向后的具体功能、输入输出与定价信息，无法说明它相较旧做法减少了哪一步负担，因此无法给出使用理由。
   usage_reason_en: With no concrete post-pivot capability, input/output or pricing information, there
     is no way to say which step it removes versus the old approach, so no usage reason can be given.
+- id: req-initial-granola-2026-12-13
+  project_slug: granola
+  level: initial
+  reviewed_at: '2026-10-30T01:59:08Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决「会后知识从多人脑中散失」的刚性问题：行动项无人认领、决议无法追溯、新人拿不到历史讨论上下文。痛点每周多次发生，不采用的代价是项目延期与重复沟通。买方为团队负责人或企业 IT；当前替代为
+      Fireflies/Otter 加手动整理，Granola 以结构化输出减少整理步骤。
+    evidence_ids:
+    - ev-6604734c13a60cb5
+  - gate: consensus
+    status: supported
+    reason: 被纳入 Madrona 2026 智能应用 40 强（中期）；同期 Wispr 反向渗透会议记录赛道，Granola 以口述功能回应，两家公司功能互渗表明该品类已形成竞争共识，用户认知已建立。
+    evidence_ids:
+    - ev-6604734c13a60cb5
+  - gate: model
+    status: insufficient
+    reason: 候选材料未提供定价页、客户案例或收入数据。推断买方为团队或企业订阅，可能按席位或会议量计价；具体收费模式待核验。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 无留存、复购或交付结果数据。功能闭环（录音→结构化→分发）在结构上成立，但「企业知识层」定位是否被客户真正用于知识检索而非单纯会议记录，尚缺公开案例支撑。
+    evidence_ids: []
+  next_validation: 核验 Granola 官方定价页是否已推出企业版或按会议量计费方案，以及是否有公开客户案例说明「跨会议知识检索」而非单纯会议记录为主要使用场景。
+  market: ''
+  job: 团队负责人或项目成员在每周 30–90 分钟多人例会后，需从讨论中提取决议、行动项和背景，并在 15 分钟内同步给缺席成员或写入项目文档。
+  job_en: Team leads or project members, after weekly 30–90 minute multi-person meetings, must extract
+    decisions, action items, and context, then sync them to absent members or project docs within 15 minutes.
+  pain: 纯录音加人工回顾耗时；手动记笔记时无法同时听和写；行动项散落各人笔记中无人认领；三个月后追溯一条决议需翻多个文件。
+  pain_en: Recording plus manual review is time-costly; handwritten notes force you to choose between
+    listening and writing; action items scatter across people's notes and go unowned; tracing a three-month-old
+    decision means flipping through multiple files.
+  current_alternative: Fireflies、Otter 做自动转写；Zoom/Teams 内置录制；个人靠手写或语音备忘录；企业手动归档到 SharePoint 或 Confluence。
+  current_alternative_en: Fireflies and Otter for auto-transcription; Zoom/Teams built-in recording; individuals
+    use handwritten notes or voice memos; enterprises manually archive in SharePoint or Confluence.
+  usage_reason: 推断：相较 Fireflies/Otter 只交付原始转写文本，Granola 通过 AI 将语音直接结构化为要点与行动项并支持口述补充，省去了「听完录音→手动整理→分发」两步；因此需要在会后快速产出可执行纪要、且希望减少手动整理环节的项目团队和
+    SaaS 销售团队会选择它。
+  usage_reason_en: 'Inferred: compared to Fireflies/Otter which deliver raw transcripts, Granola uses
+    AI to structure speech into key points and action items with dictation supplements, eliminating two
+    steps—listening then manually organizing and distributing. Project teams and SaaS sales groups needing
+    fast post-meeting executable notes and wanting to skip manual curation would choose it.'

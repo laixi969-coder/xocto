@@ -2,27 +2,36 @@
 slug: apps
 name: apps
 builder: ringlochid
-category: ''
-summary_zh: 该候选为聚合条目，包含多篇行业文章，涉及AI应用生态、Android内存限制、DoorDash面临AI代理威胁等，非单一产品。
-inspiration: ''
-summary_en: This candidate is an aggregate entry containing multiple industry articles about AI app ecosystem,
-  Android memory limits, and DoorDash's AI agent threat, not a single product.
-inspiration_en: ''
+category: AI + 效率
+summary_zh: 一款在 Microsoft Store 上架的 AI 图片管理工具，面向拥有大量数字照片或素材的用户。AI 根据图片视觉内容（而非文件名）检索、批量重命名并按内容自动归类。具体定价、用户量与技术实现仍待核验。
+inspiration: 趋势：本地 AI 让文件管理从'按名称找'转向'按内容找'，照片与素材整理是高频重复劳动。切入：可面向摄影师、电商运营、档案管理员等大量素材用户，按整理份数或存储空间收费，比通用工具更垂直。
+summary_en: An AI image organizer on Microsoft Store for users managing large photo or asset libraries.
+  It finds images by visual content (not filename), batch-renames, and auto-sorts by what's shown. Pricing,
+  user base, and implementation details remain unverified.
+inspiration_en: 'Trend: local AI shifts file management from name-based to content-based search; photo
+  and asset organization is high-frequency repetitive work. Entry: target photographers, e-commerce operators,
+  and archivists with per-organize or per-storage pricing, more vertical than general-purpose tools.'
 priority_review: false
-project_type: ''
+project_type: new_application
 industries: []
 industries_en: []
-jobs: []
-jobs_en: []
-regions: []
-regions_en: []
+jobs:
+- 数字内容整理
+- 照片与素材管理
+jobs_en:
+- digital content organization
+- photo and asset management
+regions:
+- 美国
+regions_en:
+- United States
 open_source: false
 url: https://apps.microsoft.com/detail/9mt89hd9s6sm?hl=en-US&gl=US
 canonical_url: https://apps.microsoft.com/detail/9mt89hd9s6sm?gl=US&hl=en-US
 summary: Find images by what they show, AI-rename them, and sort them easily
 first_seen: '2026-08-17T11:05:51Z'
 last_seen: '2026-12-12T11:52:56Z'
-status: pending_filter
+status: watching
 sources:
 - hackernews
 - marketfeeds

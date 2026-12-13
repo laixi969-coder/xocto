@@ -1,0 +1,45 @@
+- id: req-initial-pet-digital-twin-2026-12-13
+  project_slug: pet-digital-twin
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它解决的是想在桌面上看到自己宠物形象的情感陪伴需求，痛点强度低，不构成刚性工作流缺口；买方为宠物主人个人，付费意愿未验证。
+    evidence_ids:
+    - ev-281c7cbdaf3981c4
+  - gate: consensus
+    status: insufficient
+    reason: 代码仓库 48 星与 202 fork 表明有人本地运行并二次开发，但无用户评价、社区讨论或持续采用信号，共识尚未形成。
+    evidence_ids:
+    - ev-281c7cbdaf3981c4
+  - gate: model
+    status: insufficient
+    reason: 开源免费，无定价页、收费方式或客户案例；未披露是否计划商业化，模式关信息不足。
+    evidence_ids:
+    - ev-281c7cbdaf3981c4
+  - gate: truth
+    status: insufficient
+    reason: 交付物为本地运行的像素动画，可即时验证；但生成质量、稳定性与自主生活的实际交互深度缺乏独立评测，求真环节证据不足。
+    evidence_ids:
+    - ev-281c7cbdaf3981c4
+  next_validation: 官方仓库 issue 或 discussion 中是否出现用户反馈生成质量不佳、期望增加交互或付费功能的讨论；以及是否发布定价或 Pro 版本。
+  market: ''
+  job: 宠物主人在家中或办公室，希望自己不在时仍能看到爱宠形象在桌面上活动；处理的是自己宠物的真实照片，要完成的任务是获得一个个性化的、持续活动的桌面宠物形象。
+  job_en: 'Pet owners at home or in the office want to see a representation of their pet actively ''living''
+    on the desktop while they are away. Input: real photos of their cat or dog. Task: get a personalized,
+    continuously animated desktop companion.'
+  pain: 现有桌面宠物是固定角色或简单循环 GIF，无法反映自己宠物的外貌与性格；缺少一个低门槛的永远在线伴侣感。痛点强度偏低，属情感陪伴而非工作刚需。
+  pain_en: Existing desktop pets are fixed characters or simple looping GIFs that cannot reflect the owner's
+    actual pet appearance or personality. There is no low-effort always-on companion that looks like their
+    own animal. Pain intensity is low — emotional companionship rather than a workflow must-have.
+  current_alternative: 查看手机里的宠物照片、使用固定角色桌面宠物或玩电子宠物游戏。
+  current_alternative_en: Browsing phone photos of the pet, using fixed-character desktop toys, or playing
+    virtual-pet games.
+  usage_reason: 推断：相比翻看静态照片或玩固定角色桌面宠物，栖野用真实照片直接生成专属像素形象并持续活动，省去了找素材加手动编辑的步骤，因此宠物主人会在想快速获得一个像我家猫的桌面伴侣时选择它。尚无留存或重复使用证据。
+  usage_reason_en: 'Inferred: compared to scrolling through static photos or playing with fixed-character
+    desktop pets, Qíyě generates a unique pixel figure from real photos that keeps moving, removing the
+    find-assets-plus-manual-editing step. Pet owners would choose it when they want a desktop companion
+    that looks like their own cat. No retention or repeat-use evidence yet.'

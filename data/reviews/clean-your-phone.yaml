@@ -1,0 +1,48 @@
+- id: req-initial-clean-your-phone-2026-12-13
+  project_slug: clean-your-phone
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 解决'不敢删应用'的恐惧：AI 逐应用解释加用户逐项批准，比一键清理工具更信任。买方为手机持有者（to C），当前无定价，此为判断非已验证事实。
+    evidence_ids:
+    - ev-e0da8f2aa32da4c4
+  - gate: consensus
+    status: insufficient
+    reason: 272 星标为早期关注信号，非持续采用证据；无用户反馈、案例或留存数据可归因到该技能本身。
+    evidence_ids:
+    - ev-73c659902f64564d
+  - gate: model
+    status: insufficient
+    reason: 无定价页、无收入模型；技能本身免费开源，使用者需已订阅 Claude Code。商业路径未公开验证，此为判断非事实。
+    evidence_ids:
+    - ev-e0da8f2aa32da4c4
+  - gate: truth
+    status: insufficient
+    reason: 无实际用户完成清理的报告、前后对比数据或电池/存储改善证据；任务低频（一年一两次），复购与留存不可核验。
+    evidence_ids: []
+  next_validation: 检查该仓库的 issue 与 discussion 板块是否出现用户分享实际清理结果（卸载了哪些应用、存储或电池变化），或作者是否发布独立移动端应用以脱离 Claude
+    Code 依赖。
+  market: ''
+  job: 非技术手机用户积累了数十个预装和第三方应用后，想减少卡顿与耗电，但害怕误删系统关键组件，打开 Claude Code 让 AI 帮自己逐个判断哪些可删。
+  job_en: A non-technical phone user with dozens of pre-installed and third-party apps wants to reduce
+    lag and battery drain but fears deleting a critical system component, so they ask Claude Code to walk
+    through each app and judge what is safe to remove.
+  pain: 现有清理应用要么自动删（用户不信任），要么需要 root（门槛高），要么给出通用建议（不针对自己手机）；核心恐惧是'删错了手机变砖'，因此多数用户选择不删。
+  pain_en: Existing cleaners either auto-remove (eroding trust), require root (high barrier), or give
+    generic advice not tailored to the user's device; the core fear is 'delete the wrong thing and brick
+    my phone,' so most users prefer to delete nothing.
+  current_alternative: 手机自带设置里的应用管理（无解释、无个性化）、CCleaner 等第三方一键清理工具（部分需 root）、YouTube/论坛'哪些应用可以删'攻略（手动、过时、不针对具体机型）。
+  current_alternative_en: Built-in app settings (no explanation, not personalized), CCleaner or similar
+    one-click cleaners (some require root), YouTube or forum 'which apps can I remove' guides (manual,
+    outdated, not device-specific).
+  usage_reason: （推断）相较第三方清理工具的一键删除或论坛攻略的通用列表，该技能针对用户实际安装的应用逐一解释功能与风险、需用户逐项批准才动手，把'害怕删错'的决策负担转移给 AI 的逐步确认，因此对从未清理过手机、又不想装清理
+    App 的用户构成选择理由。缺少实际使用反馈与留存证据。
+  usage_reason_en: (Inference) Compared to one-click deletion in third-party cleaners or generic forum
+    lists, this skill walks through the user's actual installed apps one by one, explains function and
+    risk, and requires per-item approval before acting—shifting the 'what if I delete the wrong thing'
+    burden to AI's step-by-step confirmation. This gives a reason to choose it for users who have never
+    cleaned their phone and do not want to install a cleaner app. No user feedback or retention eviden

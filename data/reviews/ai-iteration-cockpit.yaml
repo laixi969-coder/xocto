@@ -1,0 +1,51 @@
+- id: req-initial-ai-iteration-cockpit-2026-12-13
+  project_slug: ai-iteration-cockpit
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是 AI 编码多轮迭代中手工串接的结构性痛点：任务下发、验证、审批、建 PR 四个环节目前靠人记，脚手架将其固化为流水线。工作流结构清晰，属于推断性价值判断。
+    evidence_ids:
+    - ev-38692e09f1ff1f81
+    - ev-39bfa7d666d57374
+  - gate: consensus
+    status: insufficient
+    reason: 星标 12 天从 40 增至 100 显示关注，但无客户案例、无留存数据、无付费信号；星标属于注意力指标，不能证明持续采用。
+    evidence_ids:
+    - ev-38692e09f1ff1f81
+    - ev-c028500b7f8cd892
+  - gate: model
+    status: insufficient
+    reason: 开源项目，无定价页、无 SaaS 版本、无可见变现路径；谁付钱（开发者个人、团队订阅、企业版）在公开材料中未披露。这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-38692e09f1ff1f81
+  - gate: truth
+    status: supported
+    reason: 交付闭环确定：任务→AI 编码→逐提交验证→人工审批→创建 pull request。人工审批门禁内置，安全边界清晰，承诺可核验。
+    evidence_ids:
+    - ev-38692e09f1ff1f81
+    - ev-457c3571d026170d
+  next_validation: 查看该项目的开放 issue 跟踪区和社区讨论帖中，是否有团队描述自身 AI 编码迭代流程及未满足的痛点，或是否出现付费层级、SaaS 部署或企业版公告。
+  market: ''
+  job: 使用 AI 编码助手的开发者在接到一个迭代需求后，需要把任务拆解下发给 AI、逐提交验证产出是否合格、人工审批后创建 pull request 等待合入；这个循环目前是手工串接的。
+  job_en: Developers using AI coding assistants receive an iteration task, must dispatch subtasks to the
+    AI, verify output commit-by-commit, approve manually, then create a pull request for merge; this loop
+    is currently stitched together by hand.
+  pain: 每次迭代都要手动触发测试、判断提交是否通过、再手动建 pull request 并写描述，节奏被打断；缺少一个把 AI 编码产出纳入可控迭代流程的中间层。
+  pain_en: Each iteration requires manually triggering tests, judging whether a commit passes, then hand-creating
+    a pull request with description; the pace is interrupted by the lack of a middle layer that folds
+    AI output into a controllable iteration loop.
+  current_alternative: 直接用交互式 AI 编码工具写代码，然后在终端手动跑测试，再手动在代码托管平台建 pull request 并填写描述，全程靠开发者记忆和习惯串起来。
+  current_alternative_en: Interactively code with AI tools, manually run tests in terminal, then manually
+    create a pull request on the code hosting platform and write the description; the whole loop is held
+    together by developer memory and habit.
+  usage_reason: 推断：相较手动串接，该脚手架把任务下发、AI 编码、逐提交验证、人工审批、建 pull request 固化为一条流水线，开发者只在审批节点介入，减少每次迭代中重复的测试触发和
+    pull request 创建操作；适合已有 AI 编码习惯、但迭代节奏被手工步骤拖慢的中小团队。尚无留存或复购证据，不能断言已长期嵌入工作流。
+  usage_reason_en: 'Inference: vs. manual stitching, the scaffold hardens task dispatch, AI coding, per-commit
+    verification, human approval, and PR creation into one pipeline; developers intervene only at approval
+    nodes, cutting repetitive test-triggering and PR-creation steps each iteration. Suited to small teams
+    already using AI coding whose pace is dragged by manual steps. No retention or repeat-use evidence;
+    cannot claim long-term workflow integration.'

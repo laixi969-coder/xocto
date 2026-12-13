@@ -88,3 +88,54 @@
     into one loop, cutting the requirements-document and page-by-page communication steps; inference:
     non-technical founders with small teams and limited budgets who need fast idea validation would choose
     it.'
+- id: req-initial-lovable-2026-12-13
+  project_slug: lovable
+  level: initial
+  reviewed_at: '2026-12-11T11:35:17Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 解决非技术用户无法独立交付生产级 Web 应用的刚需：旧流程要么雇开发者（贵、慢）要么低代码（受限），痛点刚性且每个新项目都会遇到。Lovable 把自然语言直接转为可运行前后端代码，交付确定性高；买方为独立创始人与小型团队，订阅付费路径清楚。
+    evidence_ids:
+    - ev-5bb7982ff0064a53
+    - ev-2559ea449490af62
+  - gate: consensus
+    status: supported
+    reason: $13.3B 估值与 $400M Series C 表明投资者共识；竞品 Rocket 关停说明品类内资金向头部集中；Creandum 另筹 $750M 基金押注 AI 应用层，头部玩家已形成规模壁垒，品类共识明确。
+    evidence_ids:
+    - ev-03f61e3d1904e2fb
+    - ev-497b4ccd88cf22ad
+    - ev-2559ea449490af62
+  - gate: model
+    status: supported
+    reason: 买方为非技术创始人与小型团队，SaaS 订阅付费路径清晰；$400M 融资隐含可观 ARR。Rocket 因投资人取消融资而关停，说明此赛道资本集中度极高，中小玩家难以独立存活，进一步确认头部订阅模式的优势。
+    evidence_ids:
+    - ev-03f61e3d1904e2fb
+    - ev-2559ea449490af62
+  - gate: truth
+    status: supported
+    reason: 产品承诺（自然语言到可部署 Web 应用）可确定性交付；工程团队已解决预览内存等底层问题（播客提及 Rust 重写 Vite 的讨论）。生产上线仍需人工审查代码，安全边界清楚，不存在'看似能跑实则不可用'的玛蒂尔德风险。
+    evidence_ids:
+    - ev-5bb7982ff0064a53
+  next_validation: Lovable 官方定价页与公开客户案例，核验不同订阅层级的实际交付质量、用户留存与复购数据。
+  market: ''
+  job: 非技术创始人或独立开发者在需要快速搭建客户官网、落地页或内部工具时，用自然语言描述功能与界面需求，目标是拿到可部署的 Web 应用代码并上线。
+  job_en: Non-technical founders or indie developers building a client site, landing page, or internal
+    tool describe features and UI in natural language, aiming to obtain deployable web app code and launch
+    it.
+  pain: 旧流程需雇自由开发者（报价高、排期长、需反复沟通需求）或用低代码平台（复杂逻辑即卡死），非技术用户无法独立交付生产级 Web 应用，每个新项目都重复这一摩擦。
+  pain_en: The old workflow requires hiring a freelance dev (expensive, slow, repeated requirement alignment)
+    or using low-code platforms (stuck on complex logic); non-technical users cannot ship production-grade
+    web apps independently, and every new project repeats this friction.
+  current_alternative: 雇佣自由开发者或外包团队、使用 Bubble / Webflow / Retool 等低代码平台、或让团队内部有人手写代码。
+  current_alternative_en: Hiring freelance devs or agencies, using low-code platforms (Bubble, Webflow,
+    Retool), or having an in-house team write code manually.
+  usage_reason: 相较雇自由开发者（按周计费、需反复对齐需求）或低代码平台（遇复杂逻辑即卡死），Lovable 让非技术用户用一段文字描述直接生成前后端可运行代码，把'需求沟通→开发→交付'三步压缩为一次对话加人工审查；因此预算有限、无技术团队的独立创始人和小型营销团队在需要快速上线一个
+    Web 应用时会选择它。此为基于产品能力与任务结构的推断，尚无留存或复购数据证明已长期嵌入工作流。
+  usage_reason_en: Compared to hiring freelance devs (week-based billing, repeated requirement alignment)
+    or low-code platforms (stuck on complex logic), Lovable lets a non-technical user describe a feature
+    in one paragraph and get runnable front-end + back-end code, collapsing 'requirements to dev to delivery'
+    into one conversation plus a human review. So budget-constrained solo founders and small marketing
+    teams needing a fast web app choose it. This is a structural inference from product cap

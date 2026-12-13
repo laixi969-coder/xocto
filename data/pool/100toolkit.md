@@ -21,7 +21,7 @@ canonical_url: https://100toolkit.com/blog/deslop-model
 summary: Qwen3-4B with the AI writing tics trained out
 first_seen: '2026-10-20T01:06:26Z'
 last_seen: '2026-12-13T09:40:51Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

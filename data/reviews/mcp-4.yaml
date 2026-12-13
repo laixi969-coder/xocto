@@ -1,0 +1,47 @@
+- id: req-initial-mcp-4-2026-12-13
+  project_slug: mcp-4
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决西班牙统计数据的 AI 化取用：用户向 AI 提问即获取 INE 结构化数据，免去手动翻查网页表格与格式转换。痛点为中等强度——INE 数据此前仍可公开获取，此服务器降低的是取用摩擦而非唯一通道。
+    evidence_ids:
+    - ev-37e26032fdb237a1
+    - ev-cb76501913701b75
+  - gate: consensus
+    status: insufficient
+    reason: 开源仓库星标一周内从 279 增至 305，显示一定关注度；但未见客户案例、部署文档或第三方评价，无法确认已有人将其纳入持续工作流。
+    evidence_ids:
+    - ev-37e26032fdb237a1
+    - ev-cb76501913701b75
+  - gate: model
+    status: insufficient
+    reason: 开源免费，无定价页或收费模式。推断：此类政府数据接入层可能以开源换取生态采用，商业价值体现在下游咨询或研究工具而非本层；暂无 to B 或 to C 付费路径证据。
+    evidence_ids:
+    - ev-cb76501913701b75
+  - gate: truth
+    status: supported
+    reason: 产品承诺与实现一致：MCP 协议下 AI 助手可直接调用 INE API 获取结构化统计值，交付确定。边界：仅覆盖 INE 数据域，不涉及其他统计源或分析建模。
+    evidence_ids:
+    - ev-37e26032fdb237a1
+  next_validation: 检索是否有第三方项目在部署文档、技术博客或社区讨论中记录其将 INE MCP 服务器接入实际研究或报告工作流，以及 INE 是否公布该 MCP 端点的调用量或用户数。
+  market: ''
+  job: 在西班牙或为西班牙市场做研究的数据分析师、记者或咨询顾问，在撰写报告或核对数据时需要引用 INE 的人口、经济或社会统计指标。
+  job_en: Data analysts, journalists, or consultants in Spain or serving the Spanish market who need INE
+    demographic, economic, or social statistics when writing reports or verifying figures.
+  pain: INE 数据散落在多层网页表格中，检索、下载、格式整理耗时；把数据喂给 AI 助手时还需手动复制粘贴或写自定义脚本，打断分析流程。
+  pain_en: INE data is scattered across multi-level web tables; searching, downloading, and formatting
+    is time-consuming; feeding data to AI assistants requires manual copy-paste or custom scripts, interrupting
+    the analysis flow.
+  current_alternative: 手动在 INE 官网逐层查找表格、下载 Excel/CSV、本地整理后粘贴进 AI 或分析工具；或自行写爬虫与脚本调用 INE API。
+  current_alternative_en: Manually navigating INE's website to find tables, downloading Excel/CSV files,
+    formatting locally, then pasting into AI or analysis tools; or writing custom scrapers and scripts
+    to call the INE API.
+  usage_reason: 推断：相较手动翻查与脚本调用，MCP 服务器让 AI 助手直接按自然语言取回结构化 INE 数据，省去检索、下载、格式转换三步；已在用 AI 助手做研究的人在需要引用西班牙官方统计时会优先接入此服务器，而非重写字段映射脚本。
+  usage_reason_en: 'Inferred: compared to manual browsing and script-based API calls, the MCP server lets
+    AI assistants retrieve structured INE data via natural language, eliminating search, download, and
+    format-conversion steps; users already in AI-assisted research workflows would plug this in when they
+    need Spanish official statistics rather than rewriting field-mapping scripts.'

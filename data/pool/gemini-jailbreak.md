@@ -22,7 +22,7 @@ summary: A responsible educational guide to Gemini, the Gemini API, Google AI St
   injection, LLM security, red teaming, and safer AI use.
 first_seen: '2026-12-10T10:24:57Z'
 last_seen: '2026-12-13T09:40:55Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

@@ -1,0 +1,48 @@
+- id: req-initial-openultron-2026-12-13
+  project_slug: openultron
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是不想把语音上传云端也不想付订阅费的刚性隐私与成本痛点，旧替代（云助手、手动搜索）清晰；功能闭环完整（唤醒→本地推理→语音回复），结构上成立，属工作流推理。
+    evidence_ids:
+    - ev-ba8d0b1a54675196
+    - ev-71e888303e853616
+    - ev-aedcd5a34dc13af7
+  - gate: consensus
+    status: insufficient
+    reason: 仓库 15 天内星数从 52 增至 173，有一定社区关注，但未见用户评价、部署案例或社区讨论，共识停留在有人在看层面，未形成持续采用信号。
+    evidence_ids:
+    - ev-aedcd5a34dc13af7
+  - gate: model
+    status: insufficient
+    reason: 项目本身免费开源，未见定价页或商业化路径；推断若走企业部署按节点收费或白标授权，买方为隐私敏感机构，但此为判断，非已验证事实。
+    evidence_ids:
+    - ev-ba8d0b1a54675196
+  - gate: truth
+    status: insufficient
+    reason: 交付依赖用户自有 GPU 或 CPU 及模型可用性，无 SLA 或人工支持；硬件不满足的用户承诺无法确定性兑现，本地与云端混合的安全边界需用户自行判断。
+    evidence_ids:
+    - ev-71e888303e853616
+  next_validation: 观察仓库 issue 与 discussion 中是否出现非开发者用户报告部署后日常使用的案例，以及是否出现企业或机构引用其架构的公开部署文档。
+  market: ''
+  job: 注重隐私或处于弱网环境的个人电脑用户，在日常工作中需要口头查询资料、执行系统操作或获取即时回答，但不愿将语音数据上传云端或支付月度订阅。
+  job_en: Privacy-conscious or bandwidth-limited PC users who need to ask questions, run system commands,
+    or get instant answers by voice during daily work, without uploading voice data to the cloud or paying
+    a subscription.
+  pain: 主流语音助手（Alexa、Google Home、Siri）依赖云端处理，语音数据被上传，部分需付费订阅；离线或弱网环境下基本不可用，隐私敏感用户被迫退回手动搜索或命令行。
+  pain_en: Mainstream voice assistants (Alexa, Google Home, Siri) depend on cloud processing, upload voice
+    data, and some require paid subscriptions; in offline or weak-network settings they are largely unusable,
+    forcing privacy-sensitive users back to manual search or the command line.
+  current_alternative: 手动打字搜索、命令行操作，或忍受云助手的隐私与费用代价；部分用户自搭 Home Assistant 但配置门槛高、语音交互不自然。
+  current_alternative_en: Manual typed search, command-line operations, or tolerating cloud-assistant
+    privacy and cost trade-offs; some users self-host Home Assistant but face high setup barriers and
+    unnatural voice interaction.
+  usage_reason: 推断：相比云助手，OpenUltron 把唤醒、推理、回复全链路留在本地，省掉授权云端处理与每月订阅两步，因此在意数据不出门且硬件条件达标的用户会在家庭或办公 PC 上选它；但缺乏留存或重复使用证据，尚不能确认用户已将其长期留在工作流中。
+  usage_reason_en: 'Inferred: compared to cloud assistants, OpenUltron keeps the entire wake-infer-reply
+    pipeline on-device, eliminating the cloud-authorization and monthly-subscription steps, so users who
+    insist data stays local and meet hardware requirements would choose it for home or office PC; however,
+    no retention or repeat-use evidence exists to confirm long-term workflow adoption.'

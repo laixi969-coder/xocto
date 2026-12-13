@@ -21,7 +21,7 @@ canonical_url: https://github.com/cr545l/offidia
 summary: Offline Notion alternative in a single HTML file
 first_seen: '2026-12-13T09:40:51Z'
 last_seen: '2026-12-13T09:40:51Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

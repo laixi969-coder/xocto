@@ -22,7 +22,7 @@ summary: 'Run many lightweight sandboxed Linux desktops for AI agents on your ow
   MCP tools and a live console'
 first_seen: '2026-11-30T03:27:21Z'
 last_seen: '2026-12-13T09:40:55Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

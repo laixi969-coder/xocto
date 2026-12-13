@@ -1,0 +1,44 @@
+- id: req-initial-ai-video-pricing-index-2026-12-13
+  project_slug: ai-video-pricing-index
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 解决'跨平台 AI 视频比价'这一具体痛点：96 个平台定价各自更新，人工核对耗时且易遗漏；产品交付结构化按片价格表与 MCP 查询接口，结果可核验（来源链接 + 日期）。
+    evidence_ids:
+    - ev-ed043cfe06e77a9f
+    - ev-992695722b8b5fb1
+  - gate: consensus
+    status: insufficient
+    reason: 开源社区有一定活跃度（仓库社区关注增长），但无公开客户案例、无持续采用指标，无法确认已形成长期使用习惯。
+    evidence_ids:
+    - ev-992695722b8b5fb1
+  - gate: model
+    status: insufficient
+    reason: 当前为开源项目，未披露付费路径。推断：可走 B2B 年费订阅（面向内容工作室）或 API 调用计费，但这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-3331d30048e91fb1
+  - gate: truth
+    status: supported
+    reason: 每条报价附来源链接与核验日期，MCP 接口允许程序化验证，数据可追溯、可复现。
+    evidence_ids:
+    - ev-ed043cfe06e77a9f
+  next_validation: 检查 aivideowatch 是否上线付费 API 或企业订阅页，以及是否有内容工作室公开记录其使用 MCP 工具做成本决策的工作流。
+  market: ''
+  job: 视频内容创作者或营销团队在启动一个 AI 视频项目前，需要决定用哪个平台的哪个模型，要对比的是各平台的订阅费、API 按片计费、不同分辨率和时长的单价。
+  job_en: Video creators or marketing teams starting an AI video project need to pick a platform and model,
+    comparing subscription fees, per-clip API costs, and unit prices across resolutions and durations.
+  pain: 96 个平台各自更新定价，人工逐个查看耗时且容易遗漏；没有统一口径的按片价格表，决策依赖经验或过时截图。
+  pain_en: 96 platforms update pricing independently; manually checking each is time-consuming and error-prone,
+    and no unified per-clip price sheet exists, so decisions rely on outdated screenshots or guesswork.
+  current_alternative: 手动打开各平台定价页，用电子表格记录，或依赖社区论坛的零散对比帖。
+  current_alternative_en: Manually opening each platform's pricing page, recording in a spreadsheet, or
+    relying on scattered comparison posts in community forums.
+  usage_reason: 相较手动逐站记录，aivideowatch 把 96 个平台的报价统一成按模型、分辨率、时长可筛选的结构化数据，并标注核验日期，减少'哪个平台此刻最便宜'这一步的搜索与核对负担。推断：需频繁切换模型做成本测试的制作团队会优先采用，但尚无留存或复购证据。
+  usage_reason_en: 'Compared to manually recording each site, aivideowatch unifies 96 platforms'' rates
+    into structured data filterable by model, resolution, and duration with check dates, reducing the
+    search-and-verify step of ''which platform is cheapest now.'' Inferred: teams that frequently switch
+    models for cost testing would adopt first, but no retention or repeat-use evidence exists yet.'

@@ -1,0 +1,47 @@
+- id: req-initial-free-ai-mastering-2026-12-13
+  project_slug: free-ai-mastering
+  level: initial
+  reviewed_at: '2026-12-13T09:40:51Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决独立音乐人和播客在母带环节'不想上传未发行作品到服务器'的隐私痛点，以及本地专业软件的学习与硬件门槛；旧流程是上传 LANDR 或装 Ozone，痛点具体且刚性。
+    evidence_ids:
+    - ev-fe881f5700f8385e
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料仅一条产品描述，无用户评价、采用量或可归因到本产品的社区讨论；'不上传'是否构成足够强的选择动因尚无用户侧证据。
+    evidence_ids:
+    - ev-fe881f5700f8385e
+  - gate: model
+    status: insufficient
+    reason: 产品名含 Free，未见定价页或付费路径；推断可能是免费体验后按次或订阅收费，但未在公开材料中验证，买方与计费单位不明。
+    evidence_ids:
+    - ev-fe881f5700f8385e
+  - gate: truth
+    status: insufficient
+    reason: 未见母带输出样本、与 Ozone 或 LANDR 的 A/B 对比或交付承诺；浏览器端处理的音质天花板、支持的格式与采样率范围未知。
+    evidence_ids:
+    - ev-fe881f5700f8385e
+  next_validation: 核验 Free AI Mastering 官方页面是否提供处理样本（mp3/wav 对比）、定价方案或用户公开评价，以确认浏览器端母带质量是否覆盖响度标准化与限幅，以及非上传隐私是否为实际选择动因。
+  market: ''
+  job: 音乐制作人在完成混音后，需要把最终音频做母带处理（响度标准化、EQ 微调、压缩与限幅），以适配流媒体平台或实体发行标准；传统做法是把文件上传到 LANDR 等在线母带服务，或在本地安装 iZotope
+    Ozone 处理。
+  job_en: Music producers need final mastering (loudness normalization, EQ, compression, limiting) after
+    mixing to meet streaming or physical release standards; traditionally they upload files to LANDR or
+    run local iZotope Ozone.
+  pain: 上传未发行曲目到第三方服务器存在泄露风险；本地专业母带软件有学习曲线与硬件门槛；独立音乐人不愿为单首母带花 50–200 美元请工程师。
+  pain_en: Uploading unreleased tracks to third-party servers risks leaks; local mastering software has
+    a learning curve and hardware requirements; independent artists don't want to pay $50–$200 per track
+    to an engineer.
+  current_alternative: 上传到 LANDR（按次收费）或本地运行 iZotope Ozone（$100+ 软件），或委托专业母带工程师（$50–200/首）。
+  current_alternative_en: Upload to LANDR (per-use fee) or run iZotope Ozone locally ($100+ software),
+    or hire a mastering engineer ($50–$200 per track).
+  usage_reason: 相较上传到 LANDR，Free AI Mastering 在浏览器本地处理、文件不出机器，消除未发行作品被第三方服务器持有的顾虑（推断）；相较本地装 Ozone，免安装、免学习曲线，打开即处理（推断）。独立音乐人和播客在发行前最后一道工序会选择它，前提是非上传隐私诉求确实构成选择动因而非仅功能差异。
+  usage_reason_en: Versus uploading to LANDR, Free AI Mastering processes audio locally in-browser so
+    files never leave the device, removing the concern of unreleased work on a third-party server (inference).
+    Versus installing Ozone, it requires no setup or learning curve (inference). Independent musicians
+    and podcasters would pick it for the final pre-release step if the no-upload privacy need is the real
+    adoption driver, not just a feature difference.

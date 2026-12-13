@@ -1,0 +1,44 @@
+- id: req-initial-gameanything-2026-12-13
+  project_slug: gameanything
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 旧工作流清晰：在引擎 SDK 中手动编程做模组，门槛高且周期长。产品用编码代理替代"写代码-试玩-修 bug"环节，用户只需聊天；痛点刚性（非程序员无法独立做模组）。仓库描述直接支持此结构判断。
+    evidence_ids:
+    - ev-210b8f367ed86e0f
+    - ev-f2ca595cc7ee4a98
+  - gate: consensus
+    status: insufficient
+    reason: 星标一周内从 126 涨到 234，有早期社区兴趣信号，但绝对量小；无用户评价、无实际可玩输出分享、无社区讨论验证交付质量。
+    evidence_ids:
+    - ev-68f550c5608315b6
+    - ev-210b8f367ed86e0f
+  - gate: model
+    status: insufficient
+    reason: 开源项目，无定价页，无可见商业模式；谁付费（模组发布者？引擎厂商？社区赞助？）未说明。这是判断而非已验证事实。
+    evidence_ids:
+    - ev-210b8f367ed86e0f
+  - gate: truth
+    status: insufficient
+    reason: 仓库未公布目标游戏引擎、可玩输出示例或用户试玩反馈；无法核验"聊天即可得到可玩世界"的承诺是否确定性交付。
+    evidence_ids:
+    - ev-210b8f367ed86e0f
+  next_validation: 仓库 README 或 issue/discussion 区是否公布目标游戏引擎、可玩输出示例（视频或可下载 build）以及首批用户试玩反馈。
+  market: ''
+  job: 游戏模组开发者或创意爱好者，手头有一批非游戏素材（照片、自写小说、喜欢的电影），想把它们变成可玩的游戏模组，但不会写游戏引擎代码。
+  job_en: Game mod developers or creative hobbyists who have non-game assets (photos, a self-written novel,
+    a favorite film) and want to turn them into a playable mod, but cannot write game engine code.
+  pain: 传统做模组需在特定引擎 SDK 里手动编程，门槛高、周期以天计；非程序员几乎无法独立完成。
+  pain_en: Traditional mod creation requires manual coding in a specific engine SDK — high barrier, multi-day
+    cycle; non-programmers essentially cannot do it solo.
+  current_alternative: 用 Unity、Unreal 等引擎手动写模组代码，或花钱找程序员代做。
+  current_alternative_en: Manually coding mods in Unity/Unreal SDKs, or paying a developer to build the
+    mod.
+  usage_reason: 推断：用户用自然语言描述想要的玩法，编码代理负责写代码、跑试玩、修 bug，把"从素材到可玩构建"从数天编程压缩到一次会话；不会编程的创意爱好者因此第一次能独立完成模组。
+  usage_reason_en: 'Inferred: the user describes desired gameplay in natural language; coding agents write
+    code, run playtests, and patch bugs, compressing the "assets-to-playable-build" step from days of
+    coding to one session; non-programmer creatives can independently produce a mod for the first time.'

@@ -1,0 +1,42 @@
+- id: req-initial-ai-trading-desk-2026-12-13
+  project_slug: ai-trading-desk
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 交易复盘包含信号汇总、建议生成、风控核对三个刚性步骤，旧流程耗时且漏项代价高；结构成立，属工作流推理。
+    evidence_ids:
+    - ev-61f6dc6c96d24f85
+  - gate: consensus
+    status: insufficient
+    reason: 九十余星、二十个 fork，无用户评价、交易截图或留存数据，无法判断是否有人持续使用。
+    evidence_ids:
+    - ev-61f6dc6c96d24f85
+  - gate: model
+    status: insufficient
+    reason: 未见定价页或收入模式；on any model 意味着依赖外部模型 API，自身不掌握数据或牌照壁垒。这是判断，非已验证事实。
+    evidence_ids:
+    - ev-61f6dc6c96d24f85
+  - gate: truth
+    status: insufficient
+    reason: 描述停留在组件清单，未展示从信号到实际下单或风控拦截的完整闭环，交付确定性不明。
+    evidence_ids:
+    - ev-61f6dc6c96d24f85
+  next_validation: 仓库 README、issues 或 discussion 中是否出现用户晒出的实际交易截图、回测结果或风控拦截记录。
+  market: ''
+  job: 个人交易者或小型量化团队在每日收盘后，需汇总多源价格信号、生成交易建议，并逐项核对仓位与止损线。
+  job_en: A retail trader or small quant team consolidates multi-source price signals after close, generates
+    trade recommendations, and checks position and stop-loss lines item by item.
+  pain: 手动拼凑提示词、切换多个机器人窗口、逐条核对风控清单，一次完整复盘常需一至两小时；漏项直接导致超额敞口。
+  pain_en: Manually stitching prompts, switching between bot windows, and checking risk lists item by
+    item takes one to two hours per session; missed items create excess exposure.
+  current_alternative: 手动在多个终端间切换、用电子表格记录信号、人工核对风控条款。
+  current_alternative_en: Switching between multiple terminals, logging signals in spreadsheets, and manually
+    verifying risk terms.
+  usage_reason: 推断：该仓库将信号生成、机器人调用与风控清单收敛到一个目录，减少打开五个窗口再手动比对的步骤；但尚无用户留存或实际交易记录证明已纳入日常流程。
+  usage_reason_en: 'Inferred: the repo consolidates signal generation, bot calls, and risk checklists
+    into one directory, cutting the open-five-windows-and-manually-compare step; no retention or trade
+    records yet prove daily adoption.'

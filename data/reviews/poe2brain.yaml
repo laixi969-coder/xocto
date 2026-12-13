@@ -1,0 +1,43 @@
+- id: req-initial-poe2brain-2026-12-13
+  project_slug: poe2brain
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 解决 PoE2 玩家跨 PoB2/Trade2/强化概率页手工算 EV 与比价的刚性痛点；产品功能可还原旧流程，属工作流结构推理。
+    evidence_ids:
+    - ev-4fbe71aed6e66b31
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星数 316 且周增约 50，属小众社区真实采用；无用户评论、论坛讨论或复购证据。
+    evidence_ids:
+    - ev-1a60bb421f67a1ee
+  - gate: model
+    status: insufficient
+    reason: GPL-3.0 开源，无定价页、无收费路径；若商业化可走托管查询或订阅，但目前为判断而非已验证事实。
+    evidence_ids:
+    - ev-1a60bb421f67a1ee
+  - gate: truth
+    status: insufficient
+    reason: 45 个 CLI/MCP 接口与 EV 计算逻辑存在，但无部署文档、无用户实测输出、无交付质量佐证。
+    evidence_ids:
+    - ev-fe58079ee3760cf1
+  next_validation: 检查项目仓库 issue/discussion 或 PoE2 Discord、Reddit r/poe2 中是否有玩家实际调用 MCP 接口的反馈、部署记录或输出截图。
+  market: ''
+  job: PoE2 玩家在新赛季或版本更新后，用 Path of Building 2 搭配 353+ 套构建模板、Trade2 站点实时价和强化概率页数据，规划下一件装备或强化路径。
+  job_en: PoE2 players plan their next gear upgrade or crafting path by cross-referencing 353+ build templates,
+    live Trade2 prices, and crafting-probability data after a new season or patch.
+  pain: 手工在 PoB2 表格、Trade2 网页和强化概率页之间来回切换，EV 需自己套公式，353 套构建无法一眼比出当前预算下的最优路径。
+  pain_en: Players manually toggle between PoB2 spreadsheets, Trade2 listings, and crafting-probability
+    pages; EV must be hand-calculated, and 353 builds cannot be visually ranked for the optimal next step
+    under a budget constraint.
+  current_alternative: PoB2 手工填表 + Trade2 网页逐条比价 + 社区论坛或 Reddit 求建议 + 自己套 EV 公式。
+  current_alternative_en: Manual PoB2 spreadsheets, browsing Trade2 one listing at a time, asking community
+    forums or Reddit for advice, and hand-calculating EV formulas.
+  usage_reason: 推断：将 353 套构建、Trade2 实时价与 EV 公式合并为 agent 可查接口后，玩家用自然语言问「当前预算下最该买什么」即可拿到排序结果，省去跨三个工具手工比对的步骤；目前无用户留存或复购证据。
+  usage_reason_en: 'Inference: merging 353 builds, live Trade2 prices, and EV formulas into a single agent-queryable
+    interface lets a player ask ''what should I buy next at my budget'' and get a ranked answer, eliminating
+    the cross-tool manual comparison step. No retention or repeat-use evidence yet.'

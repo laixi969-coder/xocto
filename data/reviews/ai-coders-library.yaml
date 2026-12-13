@@ -1,0 +1,56 @@
+- id: req-initial-ai-coders-library-2026-12-13
+  project_slug: ai-coders-library
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是 AI 编码助手新项目的配置环节：开发者原本要手动调研工具、编写配置、反复调试；产品通过结构化技能库让 agent 自动选取和配置，减少手动试配步骤。痛点真实但频率中等（非每日），属于设置期痛点而非持续工作流痛点。买方为个人开发者或小团队，暂未见企业级采购路径。
+    evidence_ids:
+    - ev-ff9a8bf16592f815
+    - ev-3ed71a51b9156478
+    - ev-85cb2fdcbb190ac2
+    - ev-24c71bfcaca94b0b
+  - gate: consensus
+    status: insufficient
+    reason: 两周星数从 48 涨至 90，增速稳定但绝对量小；无用户评论、社区讨论或客户案例确认 agent 自动配置机制在实际项目中跑通。星数增长属关注度信号，不能替代持续采用证据。
+    evidence_ids:
+    - ev-c2a67c05322f2528
+    - ev-0c8bf5550ef986c0
+    - ev-1164dfb940cd0b94
+    - ev-f4b9a2553ad39233
+    - ev-24c71bfcaca94b0b
+  - gate: model
+    status: insufficient
+    reason: 开源项目，未见定价页、订阅模式或按模板包收费路径。若后续推出付费模板包或 agent 插件市场，可验证付费意愿；当前仅有开源关注信号，商业路径未明。
+    evidence_ids:
+    - ev-85cb2fdcbb190ac2
+    - ev-24c71bfcaca94b0b
+  - gate: truth
+    status: insufficient
+    reason: 产品核心承诺是 agent 读取仓库后自动完成配置，但该流程是否在实际主流 agent（如 Cursor、Windsurf、Cline）中可靠跑通，公开材料中无复现记录或部署文档。agent
+      兼容性是交付确定性关键一环，目前缺失。
+    evidence_ids:
+    - ev-ff9a8bf16592f815
+    - ev-3ed71a51b9156478
+  next_validation: 核验本仓库结构是否已被至少一个主流 AI 编码 agent 的配置系统原生支持，或在仓库 issue / discussion 中找到开发者报告成功完成 agent
+    自动配置项目的可复现案例。
+  market: ''
+  job: 开发者在开启新项目时使用 AI 编码助手，需要为该项目挑选并配置合适的技能包、工具链和工作流，通常要逐个调研文档、手动试配、反复调试。
+  job_en: Developers starting a new project with an AI coding assistant need to select and configure the
+    right skill packs, toolchain, and workflows, typically requiring manual research, trial configuration,
+    and repeated debugging.
+  pain: 手动调研和试配耗时且依赖个人经验；不同项目所需工具组合差异大，没有统一的结构化配置源可直接喂给 agent 自动完成。
+  pain_en: Manual research and trial-and-error setup is time-consuming and experience-dependent; different
+    projects need different tool combinations, and there is no unified structured config source an agent
+    can consume to automate the process.
+  current_alternative: 逐个浏览工具文档，手动编写 prompt 或配置文件；或在社区帖子里找现成组合，再人工适配到当前项目。
+  current_alternative_en: Browsing individual tool docs and manually writing prompts or config files;
+    or finding pre-made combinations in community posts and manually adapting them to the current project.
+  usage_reason: 推断：将仓库链接直接交给 agent，agent 读取结构化清单后自动选取并配置，跳过了人工逐个调研和手动试配两步；对需要频繁切换项目或技术栈的开发者，减少每次新项目的配置时间。缺少留存或重复使用证据，不能确认已长期嵌入工作流。
+  usage_reason_en: 'Inferred: dropping the repo link into an agent lets it read a structured list and
+    auto-select and configure, skipping two steps of manual research and trial setup; developers who frequently
+    switch projects or stacks save setup time per new project. No retention or repeat-use evidence confirms
+    it has been embedded in a long-term workflow.'

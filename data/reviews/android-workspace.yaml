@@ -1,0 +1,42 @@
+- id: req-initial-android-workspace-2026-12-13
+  project_slug: android-workspace
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 结构上成立：移动开发者离开桌面后审查 AI 代码输出是真实任务，现有替代需多步操作；此为工作流推理，非用户口述
+    evidence_ids:
+    - ev-74c71e9c1cec8c68
+  - gate: consensus
+    status: insufficient
+    reason: 开源活跃度从 42 增至 50 星，无用户评价或客户案例可引用；关注度尚不足以证明持续采用
+    evidence_ids:
+    - ev-5ebccf036a6c5920
+  - gate: model
+    status: insufficient
+    reason: 未见定价页或付费路径；这是判断而非已验证事实，买方可能是团队订阅或按审查次数收费
+    evidence_ids:
+    - ev-74c71e9c1cec8c68
+  - gate: truth
+    status: insufficient
+    reason: 仓库存在且功能描述具体，但 Antigravity 引擎在 Android 上的实际运行效果与稳定性尚无独立验证
+    evidence_ids:
+    - ev-7e796f874dcc0390
+  next_validation: 查看 Android-Workspace 仓库 issue 区是否出现用户报告实际移动开发场景的使用反馈或构建验证结果
+  market: ''
+  job: 移动开发者在通勤或午休时打开手机，审查 Antigravity 代理刚生成的代码 diff，并执行终端命令验证构建是否通过
+  job_en: Mobile developers open their phone during commutes or breaks to review code diffs just generated
+    by the Antigravity agent and run terminal commands to verify builds pass
+  pain: 离开桌面后无法快速查看 AI 代理的代码改动，需等到回工位或 SSH 登录远程机器
+  pain_en: Away from a desktop, developers cannot quickly view AI agent code changes and must wait to
+    return to their workstation or SSH into a remote machine
+  current_alternative: 用手机浏览器打开 Web 版 IDE，或 SSH 到远程服务器手动查看 diff 并执行命令
+  current_alternative_en: Open a web-based IDE in a phone browser, or SSH into a remote server to view
+    diffs and run commands manually
+  usage_reason: 推断：相较 SSH 或浏览器 IDE，Android-Workspace 将代理对话、diff 查看与终端整合进一个原生触屏应用，减少手机上切换三套工具的操作；具体留存与重复使用尚无公开证据
+  usage_reason_en: 'Inferred: compared to SSH or browser IDEs, Android-Workspace bundles agent chat, diff
+    viewing, and terminal into one native touch app, reducing tool-switching steps on a phone; no public
+    evidence of retention or repeat usage yet'

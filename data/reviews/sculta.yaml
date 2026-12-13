@@ -1,0 +1,47 @@
+- id: req-initial-sculta-2026-12-13
+  project_slug: sculta
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 AI 代理输出参数化 3D 实体模型的需求，痛点是现有工具（headless Blender、image-to-mesh）要么太重要么精度不够；B-rep 引擎加 MCP
+      接口构成完整的输入—动作—交付闭环。
+    evidence_ids:
+    - ev-e509877d28acc28a
+  - gate: consensus
+    status: supported
+    reason: 11 天内 star 从 13K 增至 21K，fork 1,672，开放 issue 182，社区活跃度持续走高，说明开发者群体对 agent-native 3D 建模引擎有明确且快速验证的需求。
+    evidence_ids:
+    - ev-6f92912024141498
+    - ev-e509877d28acc28a
+  - gate: model
+    status: insufficient
+    reason: 开源项目，未见定价页或商业化路径；可能走企业授权、SaaS 封装或保持免费换取生态位，但公开材料中无收费证据。这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-e509877d28acc28a
+  - gate: truth
+    status: supported
+    reason: B-rep 建模是 CAD 与制造的真实工程需求，1.2 MB 纯 Rust 二进制和 MCP 服务是可核验的具体交付；与 headless Blender 在体积、精度和依赖上的差异可通过复现验证。
+    evidence_ids:
+    - ev-f3b9423d19a7c5d7
+    - ev-e509877d28acc28a
+  next_validation: 官方 README 或文档中是否说明 B-rep 内核支持的几何操作类型、STEP/IGES 导出精度指标、以及 MCP 协议版本与兼容性
+  market: ''
+  job: 需要 AI 代理输出参数化 3D 实体模型的开发者，在 agent 工作流中调用 3D 建模步骤，输入自然语言或脚本指令，完成实体几何的创建、修改与导出
+  job_en: Developers whose AI agents must output parametric 3D solids, calling a modeling step in agent
+    workflows with natural-language or script instructions to create, modify, and export solid geometry
+  pain: 现有 headless Blender 体积大、初始化慢、偏 mesh 而非 B-rep，且依赖 Python 环境；AI 代理缺乏一个轻量、可脚本化、输出参数化实体的建模原语
+  pain_en: Headless Blender is heavy, slow to init, mesh-centric not B-rep, and Python-dependent; AI agents
+    lack a lightweight, scriptable parametric-solid modeling primitive
+  current_alternative: 手动操作 Blender GUI、搭建重型 headless Python 管道、用自定义 C++ 几何代码、或停留在图像转 mesh 的 2D/3D 管线
+  current_alternative_en: Manual Blender GUI, heavy headless Python pipelines, custom C++ geometry code,
+    or image-to-mesh 2D/3D pipelines
+  usage_reason: 推断：相较 headless Blender 的多分钟初始化与 mesh 精度天花板，sculta 以 1.2 MB 二进制和 B-rep 内核让 agent 直接生成可编辑实体，省去环境搭建与
+    mesh 到 CAD 的转换步骤；需要 CAD/制造精度输出的 agent 开发者会优先选择它
+  usage_reason_en: 'Inferred: versus headless Blender''s multi-minute init and mesh ceiling, sculta''s
+    1.2 MB binary and B-rep kernel let agents generate editable solids directly, skipping environment
+    setup and mesh-to-CAD conversion; developers needing CAD/manufacturing-grade output in agent pipelines
+    would prefer it'

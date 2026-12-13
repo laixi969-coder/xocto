@@ -2,17 +2,28 @@
 slug: sage-med-harness
 name: Sage-Med-Harness
 builder: uni-medical
-category: ''
-summary_zh: ''
-inspiration: ''
-summary_en: ''
-inspiration_en: ''
+category: AI + 开发
+summary_zh: 医学 AI 开发者在搭建或迭代专科智能体时打开该开源组件库；系统接收任务执行结果作为反馈信号，驱动智能体在临床任务上迭代修正。最终交付一套可组合的医疗智能体组件与反馈回路，开发者按需组装部署到具体科室。
+inspiration: 趋势：医疗 AI 正从通用大模型走向专科智能体，反馈回路是决定临床可信度的关键一环。切入：从某一专科（病理、影像）的标注-修正闭环入手，比通用医疗 agent 框架更容易验证结果，也更容易向科室主任证明
+  ROI。
+summary_en: Open-source component library for medical AI developers building clinical agents. Ingests
+  task execution results as feedback to drive iterative correction. Delivers composable agent components
+  and feedback loops for specific department use cases.
+inspiration_en: 'Trend: medical AI is shifting from general LLMs to specialty-specific agents where feedback
+  loops determine clinical credibility. Entry: start with one specialty (pathology, imaging) annotation-correction
+  cycle rather than a general agent framework.'
 priority_review: false
 project_type: open_source
-industries: []
-industries_en: []
-jobs: []
-jobs_en: []
+industries:
+- 医疗健康
+industries_en:
+- Healthcare
+jobs:
+- 医学AI工程师
+- 临床信息系统开发者
+jobs_en:
+- Medical AI engineer
+- Clinical informatics developer
 regions: []
 regions_en: []
 open_source: true
@@ -22,7 +33,7 @@ summary: 'An open component ecosystem for medical AI agents: discover capabiliti
   through task feedback.'
 first_seen: '2026-12-07T03:31:14Z'
 last_seen: '2026-12-13T09:40:55Z'
-status: pending_filter
+status: watching
 sources:
 - github
 sightings:

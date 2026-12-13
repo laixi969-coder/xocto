@@ -22,7 +22,7 @@ summary: 'Reinforcement-learning agent for Slay the Spire 2: headless host, trai
   evaluation'
 first_seen: '2026-12-07T03:31:14Z'
 last_seen: '2026-12-13T09:40:55Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

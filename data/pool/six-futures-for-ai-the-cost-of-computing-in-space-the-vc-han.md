@@ -32,7 +32,7 @@ summary: 'The level of deep insight you provide is unmatched. — Susan D. K., a
   explained in my first book in 2021 . In the bleakest of my six scenarios,'
 first_seen: '2026-12-13T09:41:22Z'
 last_seen: '2026-12-13T09:41:22Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

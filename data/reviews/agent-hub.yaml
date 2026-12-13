@@ -1,0 +1,43 @@
+- id: req-initial-agent-hub-2026-12-13
+  project_slug: agent-hub
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多工具管理的具体痛点：启动、配置、路由和 Git 操作分散在多个终端。222 星、0 issue 说明早期用户认可该工作流。
+    evidence_ids:
+    - ev-8ec0ee7ab59c6655
+  - gate: consensus
+    status: insufficient
+    reason: 222 星处于早期，无定价页、客户案例或持续采用数据可核验。
+    evidence_ids:
+    - ev-8ec0ee7ab59c6655
+  - gate: model
+    status: insufficient
+    reason: 开源项目，未见收费模式或托管版定价。
+    evidence_ids:
+    - ev-8ec0ee7ab59c6655
+  - gate: truth
+    status: supported
+    reason: 桌面应用有具体交付（一键配置、@mention 路由、Git diff/PR），功能可复现验证。
+    evidence_ids:
+    - ev-8ec0ee7ab59c6655
+  next_validation: 检查开源仓库 issue 与 discussion 中是否出现团队或企业用户采用反馈，以及是否出现托管版或定价讨论
+  market: ''
+  job: 同时维护 20 个以上 AI 工具或 MCP 服务的 agent 开发者，在日常工作中需跨工具切换、配置和调试，同时处理 Git 分支与代码审查
+  job_en: Agent developers maintaining 20+ AI tools or MCP services who switch between tools, manage configs
+    and debug daily, while handling Git branches and code reviews
+  pain: 每个工具需单独启动、配置环境变量和终端窗口；@mention 路由靠手动；Git diff/PR 需切回 IDE；上下文频繁丢失
+  pain_en: Each tool requires separate launch, env config, and terminal window; @mention routing is manual;
+    Git diff/PR requires switching back to IDE; context is frequently lost
+  current_alternative: 多个独立终端加手动脚本启动各工具，Git 操作在 IDE 内完成，工具间无统一唤醒与路由
+  current_alternative_en: Multiple independent terminals plus manual scripts to launch each tool; Git
+    operations done in IDE; no unified wake or routing between tools
+  usage_reason: 推断：相比手动启动和切换 35 个工具，agent-hub 通过一键配置和自动 @mention 路由消除了启动与切换步骤，使开发者在一个窗口内完成调度，适合工具数量超过
+    10 个的重度用户
+  usage_reason_en: 'Inferred: versus manually launching and switching among 35 tools, agent-hub eliminates
+    the launch-and-switch step via one-click setup and auto @mention routing, letting developers orchestrate
+    in one window; suits heavy users with 10+ tools'

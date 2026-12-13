@@ -21,7 +21,7 @@ canonical_url: https://twostrangers.org
 summary: I built an anonymous chat site with AI and Cloudflare
 first_seen: '2026-12-13T09:40:51Z'
 last_seen: '2026-12-13T09:40:51Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

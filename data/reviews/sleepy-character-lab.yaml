@@ -1,0 +1,46 @@
+- id: req-initial-sleepy-character-lab-2026-12-13
+  project_slug: sleepy-character-lab
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 角色设计中的跨场景一致性管理与部件复用是具体且刚性的工作流痛点；产品将角色卡、发型/服装/姿态素材库与多视角渲染整合为本地流程，输入-动作-交付闭环可还原，结构上成立（工作流推理）。公开材料未包含用户评价或客户案例，把握有限。
+    evidence_ids:
+    - ev-be7aef3bfa3a5bbd
+    - ev-770cb8e23d21dd8d
+  - gate: consensus
+    status: insufficient
+    reason: 开源仓库星标约 12 天内从 42 增至 139，分叉 23，无开放 issue，显示早期社区关注；但无用户 testimonial、无生产环境案例、无外部采用数据，不能证明持续使用。
+    evidence_ids:
+    - ev-be7aef3bfa3a5bbd
+    - ev-e7a19ca69b897e56
+    - ev-9a7c3ae526866438
+  - gate: model
+    status: insufficient
+    reason: 项目为开源，未见定价页、SaaS 层或明确付费路径。买方是独立开发者还是小型游戏工作室尚不明确（判断，非已验证事实）。
+    evidence_ids:
+    - ev-be7aef3bfa3a5bbd
+  - gate: truth
+    status: insufficient
+    reason: 无交付结果证据、无 before/after 工作流对比、无安全或人工边界说明。渲染输出的质量与一致性能否确定性交付尚未验证。
+    evidence_ids:
+    - ev-be7aef3bfa3a5bbd
+  next_validation: 该仓库 issue 或 discussion 中是否出现真实使用案例（如用户分享角色资产包导出与团队交付流程），或是否出现托管服务的定价页与付费用户数据
+  market: ''
+  job: 独立游戏开发者或二次元插画师在制作角色时，需要为每个角色维护一致的发型、服装、姿态参考，并输出多视角渲染图供团队或读者使用
+  job_en: Indie game developers or 2D illustrators designing characters need consistent hair, outfit,
+    and pose references per character, plus multi-view renders for team or audience use
+  pain: 角色跨场景、跨姿态的一致性依赖人工反复对照参考图，素材散落在多个文件夹和聊天记录中，缺少统一的结构化卡片与可检索的部件库
+  pain_en: Cross-scene character consistency relies on manual cross-referencing; assets are scattered
+    across folders and chat threads with no structured card system or searchable component library
+  current_alternative: 手动绘制参考表、用电子表格管理角色部件、配合通用图像生成工具逐张出图，再人工筛选拼接
+  current_alternative_en: Hand-drawn reference sheets, spreadsheet-based asset management, and generic
+    image generation tools with manual selection and compositing
+  usage_reason: 推断：相较手动管理参考表与逐张生成，该工具将角色卡、部件库与渲染整合为本地一站式流程，减少素材检索与一致性校验的重复操作，因此需要批量管理角色资产的独立开发者或小型团队会优先选择；公开材料中尚无用户留存或复购证据
+  usage_reason_en: 'Inference: vs. manual reference sheets and per-image generation, this tool consolidates
+    character cards, component libraries, and rendering into one local workflow, reducing repeated asset
+    retrieval and consistency checks; indie devs or small teams managing many characters would prioritize
+    it. No retention or repeat-use evidence in public materials'

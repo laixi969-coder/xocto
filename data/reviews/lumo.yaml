@@ -1,0 +1,46 @@
+- id: req-initial-lumo-2026-12-13
+  project_slug: lumo
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 数据主权+本地 Agent 协作是刚性问题，替代行为（手写胶水代码或上云 Dify）可观测，不解决的后果是合规风险或延迟不可接受；买方暂不明确，但需求结构成立。
+    evidence_ids:
+    - ev-7dbf3a2112fa2599
+  - gate: consensus
+    status: insufficient
+    reason: 235 stars、2 forks 仅为早期信号，无用户评价、客户案例或留存数据可归因到持续采用；公开代码仓库 关注不构成共识证据。
+    evidence_ids:
+    - ev-7dbf3a2112fa2599
+  - gate: model
+    status: insufficient
+    reason: 无定价页、无收入模式说明、无企业版或付费插件信息；买方是部署团队还是使用开发者仍不明确，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-7dbf3a2112fa2599
+  - gate: truth
+    status: insufficient
+    reason: '''私有部署后数据不出内网''是产品承诺，尚无交付案例、部署文档或第三方验证；输出质量与可靠性无公开记录。'
+    evidence_ids:
+    - ev-7dbf3a2112fa2599
+  next_validation: 检索 lumo 官方仓库 issue/discussion 中是否出现医疗、律所或政务场景的实际部署案例，以及是否上线企业版定价页或付费插件市场。
+  market: ''
+  job: 数据敏感团队（医疗、律所、政务）的开发者，在无法将数据上传云端的前提下，用本地模型搭建可协作的 Agent 工作流，完成内部文档处理、检索或流程自动化任务。
+  job_en: Developers on data-sensitive teams (medical, legal, gov) who must build collaborative agent
+    workflows with local models without uploading data to the cloud, completing internal document processing,
+    retrieval, or automation tasks.
+  pain: 云端 Agent 平台要求数据出境或上云，无法满足合规与延迟要求；纯本地跑模型又缺少多 Agent 协作编排与插件生态，需手写大量胶水代码。
+  pain_en: Cloud agent platforms require data to leave the network, failing compliance and latency constraints;
+    pure local model setups lack multi-agent orchestration and plugin ecosystems, forcing hand-written
+    glue code.
+  current_alternative: 自建 LangChain/Llama 本地部署加手写胶水代码连接各组件；或部署 Dify 开源版但接受数据需上云的限制。
+  current_alternative_en: Self-hosted LangChain/Llama with hand-written glue code to wire components;
+    or Dify open-source deployment but accepting the cloud-data limitation.
+  usage_reason: 推断：lumo 将本地模型推理、多 Agent 协作与插件扩展打包为一个私有部署单元，省去逐组件手写胶水代码的环节；数据不出内网使合规审查被跳过，因此有数据主权要求的团队在搭建内部
+    Agent 时选择它。
+  usage_reason_en: 'Inferred: lumo packages local model inference, multi-agent coordination, and plugin
+    extensions into one private-deployment unit, eliminating the hand-written glue-code wiring step; data
+    staying in-network skips compliance review, so teams with data-sovereignty constraints pick it for
+    internal agent setup.'

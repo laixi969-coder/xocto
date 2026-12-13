@@ -21,7 +21,7 @@ canonical_url: https://jsr.io/@mikehall314/cushion
 summary: PouchDB on Deno KV
 first_seen: '2026-08-30T14:31:22Z'
 last_seen: '2026-08-31T00:37:17Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

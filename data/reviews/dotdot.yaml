@@ -1,0 +1,47 @@
+- id: req-initial-dotdot-2026-12-13
+  project_slug: dotdot
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的具体需求：已停更硬件无法接入新 AI 模型，用户不想再买新设备。痛点刚性——厂商停更是不可逆事件；旧替代（手机当麦、买新音箱）成本明确。交付可确定：刷入单一 Rust 文件后设备即为语音终端，硬件匹配即可复现。买方目前不明（开源免费），属模式关问题，不影响价值成立。
+    evidence_ids:
+    - ev-bc5780164ad0a661
+    - ev-5e99086b77e4618b
+    - ev-43e240b79f376158
+  - gate: consensus
+    status: insufficient
+    reason: 83 stars、6 forks 仍属极早期；无用户评价、客户案例或社区讨论中的成功刷机报告可引用。不能仅凭 star 增长判断持续采用。
+    evidence_ids:
+    - ev-43e240b79f376158
+  - gate: model
+    status: insufficient
+    reason: 无定价页、无订阅、无付费托管服务可见。商业模式判断：若走免费开源路线则靠社区；若商业化可能卖预刷固件或托管服务（推断，非已验证事实）。买方路径未明。
+    evidence_ids:
+    - ev-bc5780164ad0a661
+  - gate: truth
+    status: supported
+    reason: 交付物为单一 Rust 二进制，针对特定硬件型号（2nd-gen Echo Dot + postmarketOS/Nura）。硬件匹配时结果可确定复现；不匹配则不适用，边界清晰。安全与人工边界：刷机后设备脱离厂商
+      OTA，用户需自行维护，风险已隐含在操作说明中。
+    evidence_ids:
+    - ev-5e99086b77e4618b
+  next_validation: 查看仓库 issue 与 discussion 中是否出现用户报告成功刷机的具体设备批次、实际语音延迟数据，以及是否出现第三方预刷固件包或付费托管服务的雏形。
+  market: ''
+  job: 拥有已停更 2nd-gen Echo Dot 的智能家居用户，在不想购买新硬件的前提下，将旧设备刷机接入自己选择的语音 AI 后端，作为 Wi-Fi 语音终端日常使用。
+  job_en: Smart-home users with a retired 2nd-gen Echo Dot who want to flash the old device to connect
+    to their preferred voice AI backend and use it as a daily Wi-Fi voice terminal, without buying new
+    hardware.
+  pain: 设备被厂商停更后无法接入新模型；买新音箱意味着再次绑定单一生态；用手机当麦克风或新购开放硬件成本高且体验割裂。
+  pain_en: After the vendor stops updating the device it cannot connect to new models; buying a new speaker
+    means re-locking into one ecosystem; phone-as-mic or new open hardware costs more and feels fragmented.
+  current_alternative: 继续使用 Alexa（功能受限、不能换模型）、用手机或平板当语音输入、或购买支持开放协议的新硬件。
+  current_alternative_en: Keep using Alexa (limited, no model swap), use a phone or tablet as voice input,
+    or buy new hardware supporting open protocols.
+  usage_reason: 相较买新音箱或手机当麦，dotdot 接收已有 Echo Dot 加 postmarketOS，刷入 Rust 单文件后设备即变为可换后端的语音终端，省去购机与重新布线一步（推断：用户因已有硬件可直接复用而选择它，而非需要新设备）。尚无留存或复购证据。
+  usage_reason_en: 'Versus buying a new speaker or using a phone as a mic, dotdot takes the existing Echo
+    Dot plus postmarketOS, flashes one Rust binary, and the device becomes a swappable-backend voice terminal,
+    eliminating the purchase and rewiring step (inference: users choose it because existing hardware is
+    reused, not because they need a new device). No retention or repeat-use evidence yet.'

@@ -22,7 +22,7 @@ summary: 全网百万人看过的爆款中国宣传片《China》是如何用 Cl
   viral film seen by over a million people, was made with Claude Code.
 first_seen: '2026-12-08T07:43:07Z'
 last_seen: '2026-12-13T09:40:55Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

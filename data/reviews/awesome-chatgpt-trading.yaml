@@ -1,0 +1,47 @@
+- id: req-initial-awesome-chatgpt-trading-2026-12-13
+  project_slug: awesome-chatgpt-trading
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决个人量化交易者从零搭回测加下单全栈的碎片化痛点；仓库把现成代理和 Alpaca 预接好，clone 即可跑模拟盘，交付可回测的交易日志。
+    evidence_ids:
+    - ev-0da121c0a4dc9a62
+    - ev-0f8a8d96a303e31a
+  - gate: consensus
+    status: insufficient
+    reason: 两日星标 +60%（576→927）和 104 forks 说明社区关注，但无用户评价、付费记录或留存数据；星标增长可能来自一次社交曝光，不能证明持续采用。
+    evidence_ids:
+    - ev-0f8a8d96a303e31a
+  - gate: model
+    status: insufficient
+    reason: 开源仓库无定价页、无订阅或按交易收费的公开说明；商业路径未明，属判断而非已验证事实。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 未公开回测夏普比率、Alpaca 模拟盘实际盈亏或多代理投票相对单一策略的胜率对比；安全与人工边界（最终仓位仍须人确认）已有说明，但策略有效性未核验。
+    evidence_ids:
+    - ev-0f8a8d96a303e31a
+  next_validation: 仓库 README 或 issues 中是否出现用户分享实际 Alpaca 模拟盘 P&L 截图或回测夏普比率，以核验多代理投票是否真正优于单一策略。
+  market: ''
+  job: 个人量化交易者或金融专业学生，在晚间用笔记本做策略回测与模拟盘，需处理行情数据、编写买卖信号逻辑、对接 Alpaca API 下单，完成从策略想法到可执行交易记录的全流程。
+  job_en: Individual quants or finance students running nightly backtests and paper trades on a laptop,
+    handling market data, writing entry/exit signal logic, and wiring Alpaca API calls to complete the
+    idea-to-trade-log pipeline.
+  pain: 从零搭回测框架、信号逻辑和 Alpaca 下单通常需 4–8 小时调试；各代理框架文档分散，手动接 GPT 再调 Alpaca 出错率高，非专业开发者容易在数据清洗和 API 限流上卡住。
+  pain_en: Assembling a backtest harness, signal logic, and Alpaca execution takes 4–8 hours of debugging;
+    agent-framework docs are fragmented, and manually wiring GPT to Alpaca has a high error rate that
+    stalls non-specialist developers at data-cleaning and rate-limit steps.
+  current_alternative: 自己用 Python 调 Alpaca API 写脚本，或在 Vibe-Trading、TradingAgents 文档里逐个找示例拼凑，缺少统一的多代理投票层和回测看板。
+  current_alternative_en: Hand-writing Python scripts against the Alpaca API, or piecing together examples
+    from Vibe-Trading and TradingAgents docs separately, with no unified multi-agent vote layer or backtest
+    dashboard.
+  usage_reason: 推断：该仓库把多空投票、回测和 Alpaca 下单预装进一个可 clone 的项目，省去逐个框架找示例和手写胶水代码的步骤；对已会 Python 但不想从零搭全栈的散户，clone
+    后改几个参数即可跑通模拟盘，因此选择它而非自己搭。
+  usage_reason_en: 'Inferred: the repo pre-wires a bull-vs-bear vote, backtesting, and Alpaca execution
+    into one clone-able project, eliminating the step of hunting examples across frameworks and writing
+    glue code; for a Python-literate retail trader who does not want to build the full stack, cloning
+    and tweaking a few parameters gets paper trading running, so they pick this over DIY.'

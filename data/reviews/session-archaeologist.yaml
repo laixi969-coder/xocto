@@ -1,0 +1,44 @@
+- id: req-initial-session-archaeologist-2026-12-13
+  project_slug: session-archaeologist
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 痛点具体：AI 编码 agent 会话出错后需要定位原因，现有日志格式散乱、手工翻找低效；产品直接提供搜索与时间线重建，交付确定性高
+    evidence_ids:
+    - ev-3acefa0c8009c0d7
+    - ev-96ce9cf6cda393f2
+  - gate: consensus
+    status: insufficient
+    reason: 社区关注度有限（43 次收藏），无用户评价、无 issue 讨论、无第三方评测，尚无法判断是否形成持续使用习惯
+    evidence_ids:
+    - ev-96ce9cf6cda393f2
+  - gate: model
+    status: insufficient
+    reason: 开源 CLI 工具，无定价页、无 SaaS 版本、无可见收入路径；MCP 接口暗示可嵌入付费 agent 工作流，但尚未验证谁付费
+    evidence_ids:
+    - ev-3acefa0c8009c0d7
+  - gate: truth
+    status: supported
+    reason: 功能承诺（读取本地日志、CLI 搜索、MCP 暴露）可通过实际运行验证；交付确定性高，不存在模型幻觉风险
+    evidence_ids:
+    - ev-b4298d00568601d2
+  next_validation: 仓库 issue 区或 discussion 区是否出现用户提交的具体调试场景、反馈或集成需求
+  market: ''
+  job: 使用 Claude Code、Cursor 等 AI 编码助手的开发者，在某次会话结果异常或需要向团队汇报 agent 行为时，需翻阅本地会话日志定位问题步骤
+  job_en: Developers using AI coding agents who need to trace local session logs after an unexpected result
+    or to report agent behavior to their team
+  pain: 会话日志散落在本地文件且格式不统一，手工逐条翻找耗时长、难以重建因果链；多人协作时更难追溯某次决策由哪个 agent 在哪个步骤做出
+  pain_en: Session logs are scattered across local files in inconsistent formats; manual tracing is slow
+    and hard to reconstruct causal chains, especially in multi-agent or team workflows
+  current_alternative: 手动 grep 日志文件、用终端逐行查看、或依赖各 agent 自带的简易 history 命令
+  current_alternative_en: Manually grepping log files, viewing them line-by-line with terminal tools,
+    or relying on each agent's built-in simple history command
+  usage_reason: 推断：相比手动 grep 数百条日志，该产品将搜索、过滤、时间线重建封装为单条 CLI 命令，减少逐条翻找的负担；因处于早期阶段、社区关注度有限且无客户案例，持续采用与付费意愿尚待核验
+  usage_reason_en: 'Inferred: compared to manually grepping hundreds of log entries, the tool wraps search,
+    filter, and timeline reconstruction into a single CLI command, reducing the burden of line-by-line
+    scanning; at its early stage with limited community traction and no case studies, sustained adoption
+    and willingness to pay remain unverified'

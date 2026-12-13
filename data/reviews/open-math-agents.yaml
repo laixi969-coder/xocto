@@ -1,0 +1,44 @@
+- id: req-initial-open-math-agents-2026-12-13
+  project_slug: open-math-agents
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多智能体数学研究中跨团队进展登记与去重的协调痛点；旧流程是个人笔记加邮件，痛点随团队数增长而放大，结构上成立。
+    evidence_ids:
+    - ev-3c06c054d8020ee0
+  - gate: consensus
+    status: insufficient
+    reason: 开源仓库收藏约 376 且日均增长约 8，属早期信号；未见公开引用、实验室采用声明或会议展示，共识尚未形成。
+    evidence_ids:
+    - ev-517000c0007843f7
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、付费路径或买方；作为学术协作工具，付费路径尚不清晰，属判断而非已验证事实。
+    evidence_ids: []
+  - gate: truth
+    status: supported
+    reason: 承诺是登记与状态追踪，输入为问题编号与证明输出，交付确定：提交即见状态更新，无需人工确认闭环。
+    evidence_ids:
+    - ev-3c06c054d8020ee0
+  next_validation: 查看仓库 discussion 或 issue 区是否出现持续性的问题提交与求解更新（而非一次性导入），以及是否有大学数学系或 AI 竞赛团队在公开页面引用该登记库作为协作工具。
+  market: ''
+  job: 数学家或多智能体 AI 团队，在协调多个 agent 并行求解开放数学题时，处理问题编号、证明步骤与求解状态，要完成跨团队的问题追踪与算力分配。
+  job_en: Mathematicians or multi-agent AI teams coordinating multiple agents to solve open math problems
+    in parallel, handling problem IDs, proof steps, and solve-status to track cross-team progress and
+    allocate compute.
+  pain: 各团队独立记录求解进展，无统一登记；重复计算已被其他团队 agent 解决的题目，或遗漏新出现的开放问题，协调成本随团队数线性增长。
+  pain_en: Each team logs solve progress in isolation with no shared registry; teams redundantly compute
+    problems already solved by another team's agents or miss newly posted open problems, and coordination
+    cost grows linearly with team count.
+  current_alternative: 研究者用个人笔记、实验室内部数据库或邮件列表手动追踪哪些题已解、哪些仍开放，跨实验室信息靠会议或邮件同步。
+  current_alternative_en: Researchers track solved-vs-open problems via personal notes, lab-internal databases,
+    or mailing lists; cross-lab sync happens through meetings or email.
+  usage_reason: 相较手动笔记与邮件同步，登记库自动汇总多来源求解结果并标记状态，减少研究者逐项人工核对与去重的时间；推断：有明确多团队协作需求的竞赛实验室或博士课题组会优先采用，但缺乏留存与复购公开数据。
+  usage_reason_en: 'Versus manual notes and email sync, the registry auto-aggregates solve results from
+    multiple sources and flags status, cutting manual de-duplication time. Inferred: competition labs
+    or PhD groups with clear multi-team coordination needs would adopt first, though no public retention
+    or repeat-use data exists.'

@@ -2,28 +2,31 @@
 slug: harvard-law-dropout-raises-6m-for-blue-voice-to-build-a-harv
 name: Blue Voice
 builder: ''
-category: AI + 生活
-summary_zh: Blue Voice 是一款面向警察的 AI 助手，旨在提供法律和程序指导，类似法律领域的 Harvey。已筹集 600 万美元，但具体功能和工作流程仍待核验。
-inspiration: 趋势是 AI 垂直应用于公共安全。切入可从为执法人员提供实时法律咨询和报告生成，但需考虑伦理和合规风险。
-summary_en: Blue Voice is an AI assistant for police officers, aiming to provide legal and procedural
-  guidance, similar to Harvey in legal field. Raised $6M, but specific features and workflows remain to
-  be verified.
-inspiration_en: Trend is AI vertical application in public safety. Entry point could be providing real-time
-  legal advice and report generation for law enforcement, but ethical and compliance risks need consideration.
+category: AI + 商业
+summary_zh: 警务人员在执行逮捕、搜查或使用武力时，Blue Voice 接收现场情境描述，即时返回本部门适用政策条文与操作规范，帮助 officer 在数秒内做出合规判断；交付为实时政策指引，最终执法决策仍由
+  officer 本人做出。具体部署流程与准确性指标仍待核验。
+inspiration: 垂直法律 AI 正从律所扩展到执法部门，政策合规从事后审查变成事中实时。切入：以单一城市或州级警局为试点，按部门年费收费；壁垒在部门政策数字化与执法场景数据积累，模型本身不是护城河。
+summary_en: During arrests, searches, or use-of-force events, Blue Voice takes a scenario description
+  and returns the department's applicable policy clauses in real time. Officers get instant compliance
+  guidance; final decisions remain theirs. Deployment details and accuracy metrics are unverified.
+inspiration_en: 'Vertical legal AI is expanding from law firms into police departments, turning policy
+  compliance from after-the-fact review into real-time guidance. Entry: pilot with one municipal agency
+  on an annual per-department fee; moat is digitized policy data and enforcement-scenario accumulation,
+  not the model.'
 priority_review: false
 project_type: new_application
 industries:
-- 公共安全
-- 法律
+- 执法与公共安全
 industries_en:
-- Public Safety
-- Legal
+- Law enforcement & public safety
 jobs:
-- 警察
-- 执法人员
+- 一线警务人员
+- 部门法务与合规顾问
+- 警员培训师
 jobs_en:
-- Police officers
-- Law enforcement
+- Front-line police officers
+- Department legal & compliance counsel
+- Officer trainers
 regions:
 - 美国
 regions_en:
@@ -34,7 +37,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWFlGbHJieW9Q
 summary: Harvard Law dropout raises $6M for Blue Voice to build a ‘Harvey for police officers’ TechCrunch
 first_seen: '2026-08-31T18:35:11Z'
 last_seen: '2026-09-02T00:14:57Z'
-status: pending_filter
+status: queued
 sources:
 - newssearch
 sightings:

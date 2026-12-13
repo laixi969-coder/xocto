@@ -1,0 +1,51 @@
+- id: req-initial-cms-harness-2026-12-13
+  project_slug: cms-harness
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决「从零搭全栈应用的前 60% 样板时间」这一痛点，输入—动作—交付闭环（描述→草稿→人审→发布）可还原旧流程；买方未明确，结构判断为工作流推理。
+    evidence_ids:
+    - ev-b72911e046abb282
+  - gate: consensus
+    status: insufficient
+    reason: 三周 148 星标属温和增长，无用户评价、客户案例或社区讨论可见；星标增长不能证明持续采用。
+    evidence_ids:
+    - ev-b72911e046abb282
+    - ev-df266c6168932d87
+    - ev-b89825636b4d8d6b
+  - gate: model
+    status: insufficient
+    reason: 开源项目，未见定价页或付费路径；商业模式是判断而非已验证事实。
+    evidence_ids:
+    - ev-b72911e046abb282
+  - gate: truth
+    status: insufficient
+    reason: 「由 AI 驱动」的具体模型/框架未披露，草稿质量标准和发布流程无文档或可复现 demo；0 开放 issue 可能意味着用户量极少。
+    evidence_ids:
+    - ev-b72911e046abb282
+    - ev-df266c6168932d87
+  next_validation: 官方 README 或文档中是否说明了驱动它的 AI 模型/框架、草稿质量标准与发布流程；或社区 issue/discussion 中是否有用户分享实际搭建结果与部署截图。
+  market: ''
+  job: 独立开发者或 2–5 人小团队需要在一周内上线一个全栈 Web 应用（管理后台、简单 SaaS、活动落地页），原本要自己选框架、写路由、配数据库和部署，现在希望用自然语言描述需求后拿到可发布的草稿。
+  job_en: An indie developer or 2–5 person team that needs to ship a full-stack web app (admin panel,
+    simple SaaS, event landing page) within a week; previously they picked frameworks, wrote routing,
+    configured a database, and deployed manually. Now they want to describe the app in plain language
+    and receive a publishable draft.
+  pain: 手动搭全栈应用的样板代码（路由、中间件、数据库迁移、部署脚本）占掉前 60% 时间，核心业务逻辑只占后 40%；对非专职开发者来说，选框架和配环境本身就是门槛。
+  pain_en: Boilerplate (routing, middleware, DB migrations, deploy scripts) eats the first 60% of a full-stack
+    build; for non-dedicated developers, framework choice and environment setup are the real barrier before
+    any business logic is written.
+  current_alternative: 手动脚手架（create-next-app、Laravel 等）加手写模板和手动配数据库与 CI/CD；或用无代码平台（受限于模板和导出能力）；或花 1–2
+    周外包给自由开发者。
+  current_alternative_en: Manual scaffolding (create-next-app, Laravel) plus hand-written templates, DB
+    setup, and CI/CD; or no-code platforms (limited by templates and export); or outsourcing to a freelance
+    dev for 1–2 weeks.
+  usage_reason: 推断：相较手动脚手架，cms-harness 把「选框架→写样板→配数据库→部署」压缩为「描述需求→AI 出草稿→人审发布」，将 setup 时间从数小时压到分钟级；对不写代码的小团队，省去环境配置和样板是主要负担。尚无用户留存或重复使用证据。
+  usage_reason_en: 'Inferred: vs. manual scaffolding, cms-harness compresses ''pick framework → write
+    boilerplate → configure DB → deploy'' into ''describe need → AI drafts → human publishes,'' cutting
+    setup from hours to minutes. For non-coder teams, skipping environment config and boilerplate is the
+    key pain. No retention or repeat-use evidence yet.'

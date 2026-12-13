@@ -1,0 +1,48 @@
+- id: req-initial-worldaakit-2026-12-13
+  project_slug: worldaakit
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 统一评测世界模型多任务能力是刚性需求：不做则跨维度结论不可复现，四个维度各自有独立基准碎片化问题；交付为标准化评分卡，确定性高。
+    evidence_ids:
+    - ev-e1d17ccb3dbd638f
+    - ev-3e1bf441454ea11f
+  - gate: consensus
+    status: insufficient
+    reason: 三天内星标从 91 增至 186 说明社区关注度快速上升，但尚无持续使用、集成到 CI 流程或跨实验室采用的公开证据；关注度不等于持续采用。
+    evidence_ids:
+    - ev-e1d17ccb3dbd638f
+    - ev-988672f8206e48a1
+    - ev-3e1bf441454ea11f
+  - gate: model
+    status: insufficient
+    reason: 当前为学术开源工具包，无定价、无客户、无付费路径；若未来商业化，买方可能是世界模型厂商或下游机器人公司，但材料中未见任何采购或 SaaS 信号。这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-e1d17ccb3dbd638f
+  - gate: truth
+    status: supported
+    reason: 工具包确实覆盖四个维度且代码可公开获取，评测逻辑可复现；贴近世界模型评估的第一性目标——统一、可复现、跨任务。
+    evidence_ids:
+    - ev-3e1bf441454ea11f
+  next_validation: 观察该仓库在未来两周内是否出现被第三方模型团队引用为评测标准的 issue 或 PR，以及是否出现基于它的闭源 SaaS 评测报告服务。
+  market: ''
+  job: 世界模型研究员或多模态 AI 工程师在发布或选型阶段，需同时评估一个模型在视觉理解、视频生成、交互响应和机器人控制四个维度上的表现，以决定迭代方向或采购哪家模型。
+  job_en: World-model researchers or multimodal AI engineers at a release or model-selection stage need
+    to assess a model's performance across four dimensions—visual understanding, video generation, interactive
+    response, and robotic control—to decide iteration direction or vendor choice.
+  pain: 现有各维度评测分散在不同代码库和脚本中，手动拼接费时且口径不一致，跨维度对比结论不可复现；没有单一工具能在一次运行中输出统一评分。
+  pain_en: Per-dimension evaluations are scattered across separate repositories and scripts; manual assembly
+    is time-consuming and methodologically inconsistent, making cross-dimension comparisons non-reproducible.
+    No single tool outputs a unified scorecard in one run.
+  current_alternative: 各团队自行维护四套独立评测脚本，或只用单一维度基准（如仅看视频生成 FID），牺牲了跨任务可比较性。
+  current_alternative_en: Teams maintain four separate evaluation scripts in-house, or rely on a single-dimension
+    benchmark (e.g., video-generation FID only), sacrificing cross-task comparability.
+  usage_reason: 推断：相较手动拼接多套脚本，WorldAAKit 把四维度测试集与评分逻辑封装为统一入口，减少了搭环境、对齐指标、跑四遍的重复劳动，使团队在一次运行内拿到可横向对比的评分卡；缺少留存或复购证据，无法确认用户已将其纳入常规迭代流程。
+  usage_reason_en: 'Inference: compared to assembling multiple scripts manually, WorldAAKit packages four-dimension
+    test sets and scoring logic into a single entry point, reducing repetitive environment setup, metric
+    alignment, and four separate runs; a team gets a comparable scorecard in one pass. No retention or
+    repeat-usage evidence confirms it has entered a regular iteration workflow.'

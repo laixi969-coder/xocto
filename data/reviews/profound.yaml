@@ -37,3 +37,55 @@
   usage_reason: 无法判断：没有功能、流程或对比信息，不能给出用户为何选择它的理由。
   usage_reason_en: 'Cannot be judged: with no feature, workflow or comparison information, there is no
     reason to state why users would choose it.'
+- id: req-initial-profound-2026-12-13
+  project_slug: profound
+  level: initial
+  reviewed_at: '2026-09-16T00:21:13Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的具体需求是：当 AI 答案引擎分流搜索流量后，品牌方无法用旧 SEO 工具衡量自身在 AI 回答中的可见度。痛点刚性——不监测则品牌可能静默消失于 AI 回答；交付可确定——可见度评分与引用记录是可核对的量化输出。
+    evidence_ids:
+    - ev-89426cf9b222b466
+    - ev-94a0d4f19d566cee
+    - ev-47879259787f7a0a
+  - gate: consensus
+    status: supported
+    reason: 独角兽估值与 Madrona 40 入选表明投资人与行业对该品类存在公开共识；7 个月内从 C 轮到 D 轮的节奏说明市场接受度在加速。
+    evidence_ids:
+    - ev-89426cf9b222b466
+    - ev-00462f89c8f1fa45
+  - gate: model
+    status: supported
+    reason: 连续融资（C 轮 9600 万→D 轮 1.8 亿）表明已有可重复的 to-B 收入路径；买方为品牌营销/数字广告团队。具体定价页未见，此为判断而非已验证事实。
+    evidence_ids:
+    - ev-89426cf9b222b466
+    - ev-00462f89c8f1fa45
+  - gate: truth
+    status: supported
+    reason: 产品承诺（扫描 AI 引擎回答、量化品牌引用）是确定性可交付的任务；不存在安全边界问题，输出可人工复核。
+    evidence_ids:
+    - ev-89426cf9b222b466
+  next_validation: Profound 官方定价页或客户案例页面，确认按什么计量收费（席位、监测周期或报告份数）及是否有公开客户留存数据。
+  market: ''
+  job: 品牌数字营销负责人或 SEO 团队，在 AI 答案引擎日益取代搜索成为用户信息入口的背景下，需要确认自身品牌是否被主流 AI 引擎在行业问答中引用，并据此调整内容策略
+  job_en: Brand digital marketing leads or SEO teams who, as AI answer engines increasingly replace search
+    as the user information entry point, need to verify whether their brand is cited by major AI engines
+    in industry Q&A and adjust content strategy accordingly
+  pain: 传统 SEO 指标（关键词排名）不再直接决定用户能否看到品牌；人工逐条向 AI 提问验证品牌可见度效率极低、无法覆盖全部关键词与引擎组合，且结果不可量化追踪
+  pain_en: Traditional SEO metrics no longer directly determine brand visibility to users; manually querying
+    AI engines one by one to verify brand visibility is inefficient, cannot cover all keyword-engine combinations,
+    and results are not quantitatively trackable
+  current_alternative: 人工定期向 ChatGPT、AI 概览等提问行业相关问题并记录品牌是否出现；或沿用传统 SEO 审计工具，但这些工具不覆盖 AI 引擎的回答生成逻辑
+  current_alternative_en: Manually querying ChatGPT, AI Overviews, etc. with industry questions and noting
+    brand presence; or relying on traditional SEO audit tools that do not cover AI engine answer-generation
+    logic
+  usage_reason: 相较人工逐条提问，Profound 系统化扫描多个 AI 引擎对指定关键词的回答并量化可见度评分，将'品牌是否被 AI 推荐'从偶发检查变为持续可追踪的监测；已有数字营销预算的团队在发现
+    AI 引擎分流搜索流量后，会因无法手动覆盖全部关键词×引擎组合而转向自动化监测。此为基于产品能力的推断，公开材料未见客户留存或复购数据。
+  usage_reason_en: 'Compared to manual spot-checking, Profound systematically scans multiple AI engines
+    for specified keywords and quantifies visibility scores, turning ad-hoc checks into continuously trackable
+    monitoring. Teams with existing marketing budgets, after observing AI engines diverting search traffic,
+    turn to automated monitoring because they cannot manually cover all keyword-engine combinations. This
+    is an inference from product capability; public materials do not yet show customer '

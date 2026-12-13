@@ -2,28 +2,33 @@
 slug: mark
 name: mark
 builder: byte1
-category: 基础层
-summary_zh: mark 是一个工具，据称能将 SynthID 水印检测率从 188/192 降至 0/192，且不改变可见文本。具体使用场景和交付物仍待核验，可能用于测试或绕过 AI 内容水印。
-inspiration: 趋势是 AI 内容水印的攻防战。切入可从水印鲁棒性测试工具入手，为内容平台提供检测绕过评估，但需明确合规边界。
-summary_en: mark is a tool that reportedly reduces SynthID watermark detection from 188/192 to 0/192 without
-  changing visible text. Specific use cases and deliverables remain unverified; possibly for testing or
-  bypassing AI content watermarks.
-inspiration_en: 'Trend: the arms race of AI content watermarking. Entry: build robustness testing tools
-  for watermarking, offering bypass assessment for platforms, but with clear compliance boundaries.'
+category: AI + 创作
+summary_zh: 内容创作者或营销团队用 AI 生成文案后，将文本粘贴进 mark，工具自动剥离嵌入的 SynthID 隐形水印，输出文字与原文逐字一致但不再被 AI 检测系统识别为 AI 生成。工具是否对全部模型有效、平台是否会部署反检测，仍待核验。
+inspiration: 趋势：内容平台与出版方正在加码 AI 溯源标识，去水印将从灰色需求变成内容分发链路的标配环节。切入：面向独立站营销、SEO 代写和社媒内容团队，按处理字数或月度用量收费，先打英文市场。
+summary_en: Content creators and marketing teams paste AI-generated copy into mark; it strips embedded
+  SynthID invisible watermarks so the output reads identically but no longer triggers AI-detection flags.
+  Whether it works across all models and whether platforms deploy counter-detection remains unverified.
+inspiration_en: 'Trend: platforms are tightening AI-provenance labels, making watermark removal a standard
+  step in content distribution. Entry: serve indie-site marketers, SEO ghostwriters, and social media
+  content teams; charge by word volume or monthly tier, start with English markets.'
 priority_review: false
 project_type: new_application
 industries:
-- AI安全
-- 内容审核
+- 数字营销
+- 内容创作
+- 独立站运营
 industries_en:
-- AI safety
-- Content moderation
+- digital marketing
+- content creation
+- independent e-commerce sites
 jobs:
-- AI安全研究员
-- 内容审核员
+- 内容编辑
+- SEO 代写
+- 社媒运营
 jobs_en:
-- AI safety researcher
-- Content moderator
+- content editors
+- SEO ghostwriters
+- social media managers
 regions: []
 regions_en: []
 open_source: false
@@ -32,7 +37,7 @@ canonical_url: https://mark.q1z.org
 summary: Dropping SynthID from 188/192 to 0/192 without changing visible text
 first_seen: '2026-08-27T17:33:24Z'
 last_seen: '2026-12-10T10:25:40Z'
-status: pending_filter
+status: watching
 sources:
 - hackernews
 - marketfeeds

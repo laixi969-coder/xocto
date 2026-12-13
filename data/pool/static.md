@@ -21,7 +21,7 @@ canonical_url: https://static.laszlokorte.de/rotor-reflect
 summary: Rotation via Double Reflection
 first_seen: '2026-08-21T17:18:06Z'
 last_seen: '2026-11-18T03:43:37Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 - officialfeeds

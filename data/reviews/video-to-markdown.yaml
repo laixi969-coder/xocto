@@ -1,0 +1,46 @@
+- id: req-initial-video-to-markdown-2026-12-13
+  project_slug: video-to-markdown
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它把多步手动转录、截图和格式化合并为一次调用输出 Markdown，解决 agent 消费视频内容时缺乏统一结构化输入的问题；买方为 AI 开发团队，尚无定价公开，属判断。
+    evidence_ids:
+    - ev-d57ab297db29fed6
+    - ev-9cef3c8791b16dbf
+  - gate: consensus
+    status: insufficient
+    reason: 星标与 fork 数表明有开发者在用，但未见用户评价、客户案例或社区讨论中的痛点描述，关注度不等于持续使用。
+    evidence_ids:
+    - ev-9cef3c8791b16dbf
+  - gate: model
+    status: insufficient
+    reason: 开源、无账号、无定价页，商业模式未公开；若走托管 SaaS 或按视频份数收费是合理推测，非已验证事实。
+    evidence_ids:
+    - ev-d57ab297db29fed6
+  - gate: truth
+    status: supported
+    reason: 输入为视频链接或文件，输出为固定结构 Markdown，交付路径短且可复现，无安全或合规边界问题。
+    evidence_ids:
+    - ev-d57ab297db29fed6
+  next_validation: 检查是否出现托管版定价页或按视频份数收费的公开文档，以及是否有企业团队部署案例。
+  market: ''
+  job: AI 开发者在搭建视频理解管线时，需要把 YouTube 会议录像、Loom 演示或本地 MP4 教程转为带时间戳的转录文本和关键帧截图，供下游 agent 读取并做摘要或问答。
+  job_en: AI developers building video-understanding pipelines need to convert YouTube recordings, Loom
+    demos, or local MP4 tutorials into timestamped transcripts and key-frame screenshots for downstream
+    agents to read and summarize.
+  pain: 手动用 Whisper 等模型转录、再用脚本截关键帧、最后拼装 Markdown 需多步维护；每新增一条视频都要重跑全流程，且现有 SaaS 转写服务按条收费、输出格式不统一，难以嵌入自动化管线。
+  pain_en: Manual Whisper transcription, scripted key-frame capture, and hand-assembled Markdown require
+    multi-step maintenance; every new video triggers the full pipeline again, and paid SaaS services charge
+    per clip with inconsistent output formats that resist automation.
+  current_alternative: 手动运行 Whisper 或平台自带转录拿文字，再用脚本截关键帧，最后拼成 Markdown；或逐条上传到付费 SaaS 视频转写服务。
+  current_alternative_en: Run Whisper or platform-native transcription manually, script key-frame extraction,
+    then hand-assemble Markdown; or upload clips one by one to paid SaaS video-transcription services.
+  usage_reason: （推断）该工具把转录、关键帧、截图打包为单一 Markdown 输出，省掉了开发者手动拼接三者及维护脚本的成本，因此搭建 agent 视频管线的工程师在需要快速产出结构化视频文本时会选择它；尚无留存或复购数据证明其已被长期嵌入工作流。
+  usage_reason_en: (Inferred) The tool bundles transcription, key moments, and screenshots into a single
+    Markdown output, removing the cost of manually stitching three pieces and maintaining glue scripts;
+    engineers building agent video pipelines would pick it when they need quick structured video text.
+    No retention or repeat-use data confirms long-term workflow embedding yet.

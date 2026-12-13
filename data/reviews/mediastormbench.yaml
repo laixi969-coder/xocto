@@ -1,0 +1,46 @@
+- id: req-initial-mediastormbench-2026-12-13
+  project_slug: mediastormbench
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 解决什么需求：媒体制作团队在模型选型时需要针对自家制作任务的客观评分，而非依赖通用排行榜或厂商 demo。痛点刚性：选错模型直接导致制作返工，代价高。当前替代（人工试跑）不可复现且耗时。结构上成立，属工作流推理。
+    evidence_ids:
+    - ev-c7dccdf9a3f0f8b6
+  - gate: consensus
+    status: insufficient
+    reason: 126 星、6 fork、3 open issue，两周平稳增长但无爆发信号；无公开客户案例、无外部团队引用其结果的记录。星标属关注度证据，不能替代采用证据。
+    evidence_ids:
+    - ev-9f77e4a4fb225a51
+    - ev-50b87db74850db90
+  - gate: model
+    status: insufficient
+    reason: 开源免费，无定价页，未见订阅或按报告收费路径。买方推断为制作团队技术预算，但材料未说明谁为扩展测试集或报告服务付费。此为判断，非已验证事实。
+    evidence_ids:
+    - ev-c7dccdf9a3f0f8b6
+  - gate: truth
+    status: insufficient
+    reason: 材料未展开基准覆盖的具体任务类型、评分协议或跨环境可复现性说明；无法确认结果是否可被独立团队复现或是否偏向 MediaStorm 自家选用的模型。
+    evidence_ids:
+    - ev-c7dccdf9a3f0f8b6
+  next_validation: 检查仓库 README 与测试集文档，确认基准覆盖的具体制作任务类型及评分协议是否支持跨环境复现；同时监控 issue 与 discussion 中是否出现非 MediaStorm
+    团队引用其结果的公开记录。
+  market: ''
+  job: 媒体制作团队的技术负责人或 ML 工程师，在引入或更换 AI 模型（视频理解、音频生成、图像修复等）时，需要在自有制作管线上验证模型效果以做出选型决定。
+  job_en: A media production team's tech lead or ML engineer needs to validate AI model performance (video
+    understanding, audio generation, image restoration) on their own pipeline before committing to a model
+    choice.
+  pain: 通用 LLM 排行榜不覆盖垂直制作任务，厂商 demo 与自家素材表现差距大，手动试跑周期长且结果不可复现，选错模型导致制作返工与排期延误。
+  pain_en: Generic LLM leaderboards don't cover vertical production tasks; vendor demos diverge from in-house
+    material, manual trial runs are slow and irreproducible, and wrong model choice causes rework and
+    schedule slippage.
+  current_alternative: 团队在自有素材上逐一试跑候选模型，记录主观打分；或由技术人员临时搭建一次性测试脚本，结果不可复现且无法横向对比不同模型。
+  current_alternative_en: Teams manually trial candidate models on their own footage, record subjective
+    scores, or build one-off test scripts; results are not reproducible and not comparable across models.
+  usage_reason: 推断：该工具将制作任务标准化为可复现测试集，减少手动试跑的重复劳动并使选型决策有据可依；但现有材料未确认除 MediaStorm 外是否有其他团队实际采用其测试集，也无留存或重复使用证据。
+  usage_reason_en: 'Inference: the tool standardizes production tasks into reproducible test sets, reducing
+    repetitive manual trial runs and grounding model selection in data; however, available material does
+    not confirm adoption by teams beyond MediaStorm, and no retention or repeat-use evidence exists.'

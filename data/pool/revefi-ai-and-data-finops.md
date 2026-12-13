@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiP0FVX3lxTE40cFBMR1lteEpq
 summary: Revefi - AI and Data FinOps yespress.io
 first_seen: '2026-12-13T09:41:33Z'
 last_seen: '2026-12-13T09:41:33Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

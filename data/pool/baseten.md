@@ -2,20 +2,40 @@
 slug: baseten
 name: Baseten
 builder: ''
-category: ''
-summary_zh: 模型托管与推理基础设施层的估值变化，属于 AI 应用成本与供给侧的行业背景，而非面向终端用户的独立应用。
-inspiration: ''
-summary_en: A valuation shift in the model-hosting and inference infrastructure layer, which is industry
-  context for AI application cost and supply rather than an end-user application.
-inspiration_en: ''
+category: 基础层
+summary_zh: 企业 AI 团队需同时跑多个大模型时，过去要自建 GPU 集群并逐模型做部署与路由；Baseten 提供 GPU 推理算力与多模型路由，交付可直接调用的推理端点，Canva、Coinbase、Datadog
+  等客户无需自建算力即可上线多模型负载，具体计费与 SLA 仍待核验。
+inspiration: 多模型混跑与 GPU 供需缺口让推理平台成为独立生意层；切入不必做通用云，可从金融或医疗合规推理、边缘与云端混合部署切入，用行业数据驻留与延迟 SLA 做非 AI 壁垒，按推理结果计费而非按
+  GPU 小时。
+summary_en: Enterprise AI teams running multiple LLMs must provision GPU clusters and deploy each model
+  by hand; Baseten provides GPU inference capacity and multi-model routing, delivering a ready-to-call
+  endpoint so Canva, Coinbase, Datadog and others skip in-house compute. Pricing and SLA details not yet
+  public.
+inspiration_en: Multi-model demand outpacing GPU supply makes inference a distinct business layer; entry
+  point is industry-specific compliant inference or edge-cloud hybrid, differentiated by data residency
+  and latency SLA, priced per inference result rather than per GPU-hour.
 priority_review: false
 project_type: new_application
-industries: []
-industries_en: []
-jobs: []
-jobs_en: []
-regions: []
-regions_en: []
+industries:
+- AI 基础设施
+- 企业软件
+industries_en:
+- AI infrastructure
+- enterprise software
+jobs:
+- AI 工程师
+- 平台工程师
+- 数据基础设施负责人
+jobs_en:
+- AI engineers
+- platform engineers
+- data infrastructure leads
+regions:
+- 北美
+- 全球
+regions_en:
+- North America
+- Global
 open_source: false
 url: https://www.baseten.co/
 canonical_url: https://baseten.co
@@ -25,7 +45,7 @@ summary: Named to Madrona's 2026 Intelligent Applications 40 (Enabler stage). Ba
   clear winner pulling away.
 first_seen: '2026-08-31T15:00:01+00:00'
 last_seen: '2026-12-07T03:32:44Z'
-status: pending_filter
+status: queued
 sources:
 - ia40
 - newssearch

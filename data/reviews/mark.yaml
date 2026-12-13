@@ -105,3 +105,46 @@
   usage_reason: 项目在技术社区仅有 5 分，关注度低，采用证据不足。
   usage_reason_en: The project has only 5 points on a tech community, indicating low attention and insufficient
     adoption evidence.
+- id: req-initial-mark-2026-12-13
+  project_slug: mark
+  level: initial
+  reviewed_at: '2026-12-10T10:25:40Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 AI 生成文本被 SynthID 水印标记后无法以人类写作面貌发布的问题；创作者需让读者不知文本出自 AI，手动改写耗时且改走语气，不解决则内容被降权或拒收。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 未找到针对 mark 的用户评价、社区讨论或采用数据；候选所附新闻证据均为同名人物报道，与本产品无关。需求结构成立但公众共识尚未建立。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 无定价页、无收费模式、无客户案例；买方可能是内容团队或 SaaS 平台，但公开材料中未识别出具体付费路径。此为判断，不是已验证事实。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 188/192 降至 0/192 的声明来自工具自述，未说明测试的模型版本、是否覆盖所有 SynthID 嵌入方式；平台方未确认反检测策略，法律边界不明。
+    evidence_ids: []
+  next_validation: 官方页面是否出现定价、API 文档或客户案例；社区中是否出现针对 mark 的 SynthID 绕过效果讨论或平台方发布的反检测更新
+  market: ''
+  job: 内容创作者或营销团队用 AI 生成文案后，需要把文本发布到自有网站、社媒或客户交付物中，但平台或检测工具会因 SynthID 水印将其标记为 AI 生成，影响可信度或违反平台规则
+  job_en: Content creators or marketing teams use AI to draft copy, then publish it on their own site,
+    social channels, or client deliverables, but platforms or detection tools flag it as AI-generated
+    due to SynthID watermarks, hurting credibility or violating policies
+  pain: SynthID 水印导致 AI 辅助内容被自动识别，创作者无法让读者以为文本是人类手写；手动改写耗时且易改走语气；不解决则内容面临被降权、拒绝收录或违反平台条款的风险
+  pain_en: SynthID watermarks cause AI-assisted content to be auto-flagged; creators cannot make readers
+    believe the text is human-written, manual rewording is slow and shifts tone, and not solving it means
+    content risks being demoted, rejected, or violating platform terms
+  current_alternative: 手动逐段改写文本以破坏水印模式（耗时、易偏离原意）；换用不嵌入 SynthID 的模型（可选项有限）；或干脆接受被 AI 标记
+  current_alternative_en: Manually reword paragraphs to break watermark patterns (slow, drifts from original
+    intent); switch to models that do not embed SynthID (limited options); or simply accept the AI label
+  usage_reason: 相较手动改写，mark 让创作者把原文直接粘贴即可获得去除水印的版本，省去逐句改写的时间负担，且文字不变不改变语气；因此需要高频产出 AI 辅助内容、同时要求不被检测标记的营销团队和独立内容站会在发布前把
+    mark 作为固定步骤。此为推断，尚无客户案例证实持续使用。
+  usage_reason_en: Versus manual rewording, mark lets creators paste the original text and get a watermark-stripped
+    version, removing the time cost of sentence-by-sentence edits while preserving wording and tone; marketing
+    teams and independent content sites that produce AI-assisted copy at volume and need to avoid detection
+    flags would slot mark into their pre-publish step. This is inference; no customer cases confirm sustained
+    use yet.

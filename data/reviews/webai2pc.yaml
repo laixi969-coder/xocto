@@ -1,0 +1,46 @@
+- id: req-initial-webai2pc-2026-12-13
+  project_slug: webai2pc
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的需求是把已订阅的网页 AI 指令落到本机执行，痛点是 API 付费与本地模型部署门槛；工作流结构（输入网页指令→MCP 转发→本地 shell/文件/Office→人工确认→交付结果）可闭环，交付确定性较高。
+    evidence_ids:
+    - ev-713804671260fbf5
+  - gate: consensus
+    status: insufficient
+    reason: 一周内 star 从 83 增至 113，开源活跃度有正向信号，但无 issue 区非作者用户部署反馈、无企业采用案例、无社区讨论量级证据，无法判断持续采用。
+    evidence_ids:
+    - ev-713804671260fbf5
+    - ev-536b0b2f93113bb7
+  - gate: model
+    status: insufficient
+    reason: 开源项目无定价页，未披露买方；用户节省的是 API 费用但付出的是部署维护时间，B2B 或结果收费路径未见公开证据，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-536b0b2f93113bb7
+  - gate: truth
+    status: supported
+    reason: 若本机服务器在线且网页 AI 账户有效，桥接可确定性交付；安全边界为 OAuth 2.1 授权远程访问本机 shell，人工确认环节已设计，风险可控。
+    evidence_ids:
+    - ev-713804671260fbf5
+  next_validation: 开源仓库 issue / discussion 区是否出现非作者用户的部署反馈、安全审计讨论或企业采用案例
+  market: ''
+  job: 技术用户在自己电脑上希望用网页版 Gemini 或 ChatGPT 完成本地文件整理、批量 shell 命令、Python 脚本和 Office 文档操作，而不必逐条手动输入或另外部署本地推理模型。
+  job_en: A technical user at home or office wants to use Gemini Web or ChatGPT to perform local file
+    organization, batch shell commands, Python scripts, and Office document operations without manual
+    typing or deploying local inference models.
+  pain: 调用云端 AI 的 API 需付费且需配置密钥；部署本地推理模型门槛高、显存要求大；手动在终端和文件管理器之间切换操作效率低。
+  pain_en: Calling cloud AI APIs costs money and requires key setup; deploying local inference models
+    demands high expertise and VRAM; manually switching between terminal and file managers is inefficient.
+  current_alternative: 手动在终端执行命令、按 token 付费调用 API，或自行下载并部署本地 Llama 等模型再写前端调用。
+  current_alternative_en: Manually running terminal commands, paying per-token API calls, or self-hosting
+    a local Llama model and building a front-end to invoke it.
+  usage_reason: 相较 API 付费和本地模型部署，WebAI2PC 让用户复用已订阅的网页 AI 账户，通过 MCP 协议把网页指令转发到本机 shell、文件和 Office，省去密钥配置和模型下载步骤；推断适合已持有
+    Gemini 或 ChatGPT 订阅、需要本地自动化但不愿额外付费 API 的技术用户。
+  usage_reason_en: Compared to paying API fees or deploying local models, WebAI2PC lets users reuse an
+    existing web-AI subscription and forward instructions to local shell, files, and Office via MCP, eliminating
+    key setup and model download; inferred to suit tech users who already hold a Gemini or ChatGPT subscription
+    and need local automation without extra API costs.

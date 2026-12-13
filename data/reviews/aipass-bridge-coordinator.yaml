@@ -1,0 +1,48 @@
+- id: req-initial-aipass-bridge-coordinator-2026-12-13
+  project_slug: aipass-bridge-coordinator
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 能写清使用者、任务、痛点与旧替代：Obsidian 用户需免费 AI 且需隐私过滤，受众窄但结构成立。
+    evidence_ids:
+    - ev-8c2a6516db41071f
+    - ev-052e30421ebdab56
+  - gate: consensus
+    status: insufficient
+    reason: 10 天 93 star 属温和增长，无用户评价、社区讨论或留存数据可归因到持续采用。
+    evidence_ids:
+    - ev-052e30421ebdab56
+  - gate: model
+    status: insufficient
+    reason: 免费开源工具，无定价页、无商业路径、无客户案例；买方未明，推断为特定国家个人知识工作者。
+    evidence_ids:
+    - ev-052e30421ebdab56
+  - gate: truth
+    status: insufficient
+    reason: 0 open issue 为正面信号，但无法核验过滤准确率、并行任务成功率或用户长期留存。
+    evidence_ids:
+    - ev-815606d0a5b7e6eb
+  next_validation: 查阅 AiPASS 官方服务文档确认其覆盖国家、能力边界与注册用户规模；检索 Obsidian 官方社区论坛中关于此 bridge 工具的讨论帖，核验实际采用人数与持续使用信号。
+  market: ''
+  job: 使用 Obsidian 管理笔记的知识工作者（研究者、学生、独立顾问），在积累大量含敏感信息的笔记后需批量调用 AI 做摘要、分类或改写，但不愿将密钥、客户名等字段暴露给商用云 AI。
+  job_en: Knowledge workers (researchers, students, independent consultants) using Obsidian who accumulate
+    notes containing sensitive data and need batch AI processing (summarization, classification, rewriting)
+    without exposing keys or client names to commercial cloud AI.
+  pain: 商用 AI 订阅成本高且每次交互需手动复制笔记、人工检查是否含敏感字段；不处理的代价是笔记库变成死档案，无法批量检索或改写。
+  pain_en: Commercial AI subscriptions are costly and each interaction requires manual copy-paste and
+    manual sensitive-field checks; without it, the note vault becomes a dead archive that cannot be batch-queried
+    or rewritten.
+  current_alternative: 手动将笔记内容粘贴到浏览器版 AI 对话中，逐条检查是否含密码或客户信息，再手动把结果贴回 Obsidian；或直接放弃 AI 辅助。
+  current_alternative_en: Manually paste note content into a browser-based AI chat, check each item for
+    passwords or client data, then manually paste results back into Obsidian; or skip AI assistance entirely.
+  usage_reason: 推断：工具自动将待处理笔记发送到 AiPASS，发送前用规则引擎过滤检测到的密钥与敏感字段，生成审批清单供用户确认，确认后并行执行多任务并将结果写回对应笔记。相比手动复制-检查-粘贴三步操作，它把人工检查变为自动过滤、把复制粘贴降为零，因此对隐私敏感且笔记量大的
+    Obsidian 用户有明确采用动机；缺少留存与复购证据。
+  usage_reason_en: 'Inferred: the tool auto-sends pending notes to AiPASS, filters detected secrets and
+    sensitive fields via a rule engine before transmission, generates an approval list, then runs tasks
+    in parallel and writes results back. Versus manual copy-check-paste, it automates the check step and
+    eliminates copy-paste, giving privacy-sensitive Obsidian users with large note volumes a clear adoption
+    motive; retention and repeat-use evidence is absent.'

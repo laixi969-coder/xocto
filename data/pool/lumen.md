@@ -22,7 +22,7 @@ summary: Millisecond whole-disk file search, Open/Save Quick Switch, PDF highlig
   macOS & Windows — native Rust (MIT).
 first_seen: '2026-12-13T09:40:55Z'
 last_seen: '2026-12-13T09:40:55Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

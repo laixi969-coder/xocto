@@ -1,0 +1,45 @@
+- id: req-initial-ai-video-generator-2-2026-12-13
+  project_slug: ai-video-generator-2
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 分镜是视频制作中刚性且耗时的环节，旧流程用手画稿加手动导入，返工率高；结构成立，属工作流推理。
+    evidence_ids:
+    - ev-cb4bf5c74c4fdc58
+  - gate: consensus
+    status: insufficient
+    reason: 约两周增长五颗星至一百二十五，零 fork，无用户评价、项目分享或留存数据。
+    evidence_ids:
+    - ev-0edcf290d0668b57
+    - ev-cb4bf5c74c4fdc58
+  - gate: model
+    status: insufficient
+    reason: 未见定价或收入模式；纯开源仓库，依赖外部视频生成 API，自身无数据或履约壁垒。这是判断，非已验证事实。
+    evidence_ids:
+    - ev-cb4bf5c74c4fdc58
+  - gate: truth
+    status: insufficient
+    reason: 描述仅提到分镜与工作流引擎，未展示从文本到可播放视频的完整输出，交付边界不明。
+    evidence_ids:
+    - ev-cb4bf5c74c4fdc58
+  next_validation: 仓库 README 或 demo 中是否展示从文本输入到可播放视频（而非仅分镜图）的完整输出，以及是否有用户提交的真实项目。
+  market: ''
+  job: 短视频创作者或品牌营销团队接到三条三十秒产品视频的需求后，需先拆逐镜画面、标注节奏与转场，再交给剪辑师或 AI 工具执行。
+  job_en: A short-video creator or brand marketing team, given a brief for three 30-second product videos,
+    must break the concept into shot-by-shot frames, mark pacing and transitions, then hand off to an
+    editor or AI tool.
+  pain: 分镜阶段最耗时：用 PPT 或 Miro 手画每帧、反复对齐节奏，一次三十秒视频的分镜常花两到四小时；手画稿与最终 AI 生成画面差距大，返工成本高。
+  pain_en: 'Storyboarding is the most time-consuming step: hand-drawing each frame in PPT or Miro and
+    re-aligning pacing costs two to four hours per 30-second video; the gap between sketches and final
+    AI output drives costly rework.'
+  current_alternative: 用 PPT、Miro 或纸稿做分镜再手动导入剪辑软件；或直接跳过分镜让 AI 一次性生成，接受不可控输出。
+  current_alternative_en: Storyboarding in PPT, Miro, or paper sketches then manual NLE import; or skipping
+    storyboarding and accepting uncontrolled one-shot AI output.
+  usage_reason: 推断：该引擎将分镜从静态手画变成可交互逐帧时间线，减少规划到剪辑的格式转换与返工；但一百二十五星、零 fork 且无用户案例，尚不能确认已有创作者将其纳入固定流程。
+  usage_reason_en: 'Inferred: the engine turns static hand-drawn storyboards into an interactive frame-by-frame
+    timeline, cutting format conversion and rework between planning and editing; but 125 stars, zero forks,
+    and no user cases leave daily workflow adoption unconfirmed.'

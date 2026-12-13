@@ -1,0 +1,40 @@
+- id: req-initial-zerogravity-2026-12-13
+  project_slug: zerogravity
+  level: initial
+  reviewed_at: '2026-12-13T09:40:51Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 Rust 代理内进程推理的延迟与部署痛点，旧流程为 HTTP 调用或 Python 侧车，工作流结构上成立。
+    evidence_ids:
+    - ev-52e1bd55837de14a
+  - gate: consensus
+    status: insufficient
+    reason: 社区讨论 5 个积分、0 评论，无用户反馈、采用数据或客户案例。
+    evidence_ids:
+    - ev-52e1bd55837de14a
+  - gate: model
+    status: insufficient
+    reason: 无定价页、无商业模式说明，买方路径不清。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 无部署文档、无性能基准、无留存数据，无法确认交付确定性。
+    evidence_ids: []
+  next_validation: 仓库是否出现性能基准测试、真实 agent 框架集成示例或 issue 中的使用反馈。
+  market: ''
+  job: 构建 Rust 代理系统的 AI 工程师，在代理运行时内需要调用模型完成推理，而不希望引入外部 HTTP 服务或 Python 侧车。
+  job_en: AI engineers building Rust agent systems who need to invoke models for inference within the
+    agent runtime without introducing external HTTP services or Python sidecars.
+  pain: 通过 HTTP 调用外部推理服务增加延迟、耦合和部署复杂度；Python 推理侧车与 Rust 主进程之间存在序列化开销与运维负担。
+  pain_en: Calling external inference over HTTP adds latency, coupling, and deployment complexity; a Python
+    inference sidecar adds serialization overhead and operational burden with a Rust main process.
+  current_alternative: 通过 HTTP 或 gRPC 调用 OpenAI 或自托管推理服务，或运行 Python 推理容器作为侧车。
+  current_alternative_en: Calling OpenAI or self-hosted inference via HTTP or gRPC, or running a Python
+    inference container as a sidecar.
+  usage_reason: 推断：相较外部 HTTP 调用或 Python 侧车，该库将推理嵌入 Rust 进程内部，消除网络往返与跨语言序列化，因此对延迟敏感或部署受限的代理团队会选择它。
+  usage_reason_en: 'Inferred: compared to external HTTP calls or a Python sidecar, this library embeds
+    inference inside the Rust process, eliminating network round-trips and cross-language serialization,
+    so latency-sensitive or deployment-constrained agent teams would choose it.'

@@ -1,0 +1,48 @@
+- id: req-initial-together-ai-2026-12-13
+  project_slug: together-ai
+  level: initial
+  reviewed_at: '2026-11-23T02:45:56Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 解决的是多模型推理部署的结构性痛点：GPU 采购/运维重、单云锁定、多模型切换成本高。工作流闭环清晰（模型上传→路由配置→API 交付→用量计费），替代行为可观察。买方为 ML/AI
+      团队，付费路径为用量计费，结构上成立。
+    evidence_ids:
+    - ev-9258e7c855c5dc6a
+  - gate: consensus
+    status: insufficient
+    reason: IA40 Enabler 入选和品类估值翻倍是类别级信号，非产品级采用证据；HN 48 票 11 评论量级有限；本批无客户案例或公开采用数据。
+    evidence_ids:
+    - ev-9258e7c855c5dc6a
+  - gate: model
+    status: insufficient
+    reason: 用量计费模式可推断但本批无定价页或收入数据；买方为 to B ML/AI 团队，具体 ARPU 和毛利率未知。
+    evidence_ids:
+    - ev-9258e7c855c5dc6a
+  - gate: truth
+    status: insufficient
+    reason: 核心交付（模型推理）可确定性发生，但 6–7 月 prompt 泄露事件暴露多租户隔离风险，对企业级信任构成折损；事件已公开披露，后续修复措施未见。
+    evidence_ids:
+    - ev-91987420534bff3b
+    - ev-9258e7c855c5dc6a
+  next_validation: Together AI 官方博客或安全页面上关于 6–7 月 prompt 泄露事件的修复说明、受影响范围及客户通知记录。
+  market: ''
+  job: ML 工程师和 AI 平台团队在需要将多个开源或自训练模型同时上线服务时，将模型文件上传至推理平台，配置路由规则，对外暴露统一 API，并完成用量对账。
+  job_en: ML engineers and AI platform teams upload model files to an inference platform, configure routing
+    rules, expose a unified API, and complete usage reconciliation when they need to serve multiple open-source
+    or self-trained models simultaneously.
+  pain: 自建 GPU 集群有 CapEx 与运维负担；绑定单一云厂商的托管推理则面临厂商锁定和单模型限制；多模型场景下手动切换供应商成本极高。
+  pain_en: Self-hosted GPU clusters carry CapEx and ops burden; single-cloud managed inference creates
+    vendor lock-in and single-model limits; manually switching providers across multi-model workloads
+    is extremely costly.
+  current_alternative: 采购 GPU 并自建 vLLM/TGI 集群；或使用 AWS SageMaker、GCP Vertex AI 等单云托管推理服务。
+  current_alternative_en: Procure GPUs and self-host vLLM/TGI clusters; or use single-cloud managed inference
+    such as AWS SageMaker or GCP Vertex AI.
+  usage_reason: （推断）相较自建集群，Together AI 省去 GPU 采购与运维步骤，一次接入即获得多模型路由和弹性推理；相较单云托管，它减少跨供应商切换成本。ML 团队在需要同时服务多个模型且不想绑定单一云时选择它。缺乏公开留存或复购数据，无法确认已长期嵌入工作流。
+  usage_reason_en: (Inferred) Compared to self-hosted clusters, Together AI eliminates GPU procurement
+    and ops steps, providing multi-model routing and elastic inference via a single onboarding; compared
+    to single-cloud managed inference, it reduces cross-provider switching costs. ML teams choosing it
+    need to serve multiple models without committing to one cloud. No public retention or repeat-usage
+    data confirms long-term workflow integration yet.

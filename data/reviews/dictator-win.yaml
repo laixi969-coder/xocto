@@ -1,0 +1,48 @@
+- id: req-initial-dictator-win-2026-12-13
+  project_slug: dictator-win
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是"语音驱动本地多应用操作"这一具体痛点：用户说出指令，agent 在本机执行跨应用动作，旧流程是手动逐项点击或预编 RPA。痛点刚性（跨应用操作高频且枯燥），交付可确定（本地应用内操作结果可观察）。买方暂不清，不影响需求成立。
+    evidence_ids:
+    - ev-22f6a50d372a2765
+    - ev-9c2b5c521a165ca7
+  - gate: consensus
+    status: insufficient
+    reason: 开源仓库星标约 830 且仍在增长（十日内 +73），说明有一定社区关注；但无用户评价、客户案例或公开使用数据可归因到功能级采用，无法判断是否有人将其留在日常工作流中。
+    evidence_ids:
+    - ev-22f6a50d372a2765
+    - ev-fb5894f6d724803b
+  - gate: model
+    status: insufficient
+    reason: 开源项目，材料中未出现定价页、企业版或托管服务说明。推断可能路径：免费开源获取用户后，以企业部署许可或托管沙箱服务收费；此为判断，非已验证事实。
+    evidence_ids:
+    - ev-22f6a50d372a2765
+  - gate: truth
+    status: insufficient
+    reason: '"控制应用、文件与 Chrome"及"Deep Memory 交互图"为项目自述能力，未附可复现实测或操作日志。Docker 沙箱提供了安全边界，但 agent 操作本地文件时的可靠性与回滚机制未见公开说明。'
+    evidence_ids:
+    - ev-22f6a50d372a2765
+    - ev-0013344fc426643f
+  next_validation: 官方仓库是否新增定价页或企业部署文档，以及社区中可复现的本地文件操作实测报告。
+  market: ''
+  job: Windows 桌面用户在多应用切换、文件整理、浏览器操作等日常工作中，需要同时操控多个本地应用和文件，手动逐项操作耗时且易错。
+  job_en: Windows desktop users juggling multiple local apps, files, and browser tabs in daily work, where
+    manual step-by-step operation across apps is time-consuming and error-prone.
+  pain: 手动在多个应用间逐项点击和输入效率低、易出错；云端 agent 无法访问本地文件和内网应用，且将敏感数据上传至外部服务器引发安全顾虑。
+  pain_en: Manual clicking and typing across multiple apps is slow and error-prone; cloud-based agents
+    cannot access local files or intranet apps, and uploading sensitive data to external servers raises
+    security concerns.
+  current_alternative: 手动操作；Windows 自带语音输入（仅生成文本，不控制应用）；RPA 工具需预编流程且不够灵活；纯云端 agent 无法触达本地资源。
+  current_alternative_en: Manual operation; Windows built-in dictation (text-only, no app control); RPA
+    tools require pre-scripted workflows and lack flexibility; cloud agents cannot reach local resources.
+  usage_reason: 推断：相比手动逐项操作或预编 RPA 流程，Hermes 通过自然语言即时下达指令并在本机 Docker 沙箱内执行，省去预编脚本和跨应用切换步骤，同时避免数据离开本机。因此需要高频跨应用操作且重视本地数据安全的用户（如运营、财务）会优先选择它。尚无留存或复购证据。
+  usage_reason_en: 'Inferred: compared to manual step-by-step work or pre-scripted RPA, Hermes accepts
+    natural-language commands and executes them inside a local Docker sandbox, removing the scripting
+    and app-switching burden while keeping data on-device. Users with high cross-app workflow density
+    and local-data sensitivity (e.g., ops, finance) are the likely adopters. No retention or repeat-use
+    evidence yet.'

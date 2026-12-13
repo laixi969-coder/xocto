@@ -1,0 +1,42 @@
+- id: req-initial-odysseus-2026-12-13
+  project_slug: odysseus
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 痛点真实但刚性不足：没有这个库仍能手动写 prompt 或用通用 AI 工具生成，属于「没有也行」的便利层，未替代一个完整旧工作流。
+    evidence_ids:
+    - ev-d712503ba6bad782
+    - ev-92bdbba365067e91
+  - gate: consensus
+    status: insufficient
+    reason: 94 stars、8 forks、3 issues，无客户案例、无收入、无环比异常；社区热度不足以证明持续采用。
+    evidence_ids:
+    - ev-92bdbba365067e91
+  - gate: model
+    status: insufficient
+    reason: 完全免费开源，无定价页、无买方、无付费路径；商业模型未建立。
+    evidence_ids:
+    - ev-d712503ba6bad782
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值关未通过，后续闸门暂不展开。
+    evidence_ids: []
+  next_validation: 官方仓库是否新增按行业或风格分包的定价页、付费 skill 调用数据，或出现首批付费客户案例。
+  market: ''
+  job: 独立创作者或小型视觉团队在制作 AI 动画/短视频时，需要为特定视觉风格编写正负提示词并规划分镜。
+  job_en: Independent creators or small visual teams crafting AI animation or short video need to write
+    matched positive/negative prompts and plan shots for a specific visual style.
+  pain: 反复试写提示词耗时且结果不稳定；缺少按风格组织的、正负词已配对的参考库。
+  pain_en: Iterating on prompts is slow and results are inconsistent; no style-organized library with
+    pre-paired positive/negative prompts exists locally.
+  current_alternative: 在 Discord、Reddit 或社区翻 prompt 帖，靠试错调参，或手动记录自己跑通过的 prompt。
+  current_alternative_en: Scour Discord, Reddit, or community prompt threads; iterate by trial-and-error;
+    manually log working prompts in a personal doc.
+  usage_reason: 推断：相较手动试写，odysseus 把已配对的风格 prompt 变成可检索条目，减少「从零写 prompt」这一步的试错时间；但无留存、复购或客户案例证据，无法确认用户会持续留在工作流中。
+  usage_reason_en: 'Inferred: compared to manual trial-and-error, odysseus turns pre-paired style prompts
+    into searchable entries, reducing time spent writing prompts from scratch; no retention, repeat-use,
+    or customer-case evidence confirms users keep it in their workflow.'

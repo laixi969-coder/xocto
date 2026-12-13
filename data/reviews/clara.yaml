@@ -1,0 +1,49 @@
+- id: req-initial-clara-2026-12-13
+  project_slug: clara
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决团队使用 AI 编码代理后人与代理无法共享任务上下文的问题：旧做法是人在 Jira 写任务再手动翻译成 prompt 给代理，Clara 用仓库内 Markdown + MCP
+      让两者读写同一份看板。买方可能是中小软件团队（推断，材料中未见定价页）。
+    evidence_ids:
+    - ev-c8bff80e8709ff48
+    - ev-17c9e15f68dfa292
+  - gate: consensus
+    status: insufficient
+    reason: 开源仓库星标约 1,004 且两周内稳定，说明开发者社区有真实关注，但缺少团队采用记录、付费或留存证据，无法确认是否有人将其留在日常研发流程中。
+    evidence_ids:
+    - ev-c8bff80e8709ff48
+    - ev-602e139d29168d38
+    - ev-17c9e15f68dfa292
+  - gate: model
+    status: insufficient
+    reason: 当前为免费开源，材料中未见托管版定价、按项目收费或企业订阅计划；若长期只做免费工具，商业模式依赖生态拉动而非直接收入（推断）。
+    evidence_ids:
+    - ev-c8bff80e8709ff48
+  - gate: truth
+    status: insufficient
+    reason: Markdown-in-repo + CLI + MCP 架构具体可测试，但材料中缺少实际团队部署记录、支持的代理列表或产出质量对比，交付确定性待核验。
+    evidence_ids:
+    - ev-c8bff80e8709ff48
+    - ev-17c9e15f68dfa292
+  next_validation: 官方仓库中的代理兼容性文档（支持哪些编码代理及 MCP 端点说明）与团队部署指南
+  market: ''
+  job: 软件工程师或技术负责人在团队已引入 AI 编码代理后，需要把任务分配给代理并跟踪进度，同时自己也在统一看板上安排人力任务
+  job_en: A software engineer or tech lead who has adopted AI coding agents in the team needs to assign
+    tasks to agents and track progress while also managing human tasks on a unified board
+  pain: 现有 Jira 或 Linear 对代理不可读，代理自带的 session 级任务记忆对团队不可见；人在两套系统间手动翻译任务上下文，代理拿到模糊指令后产出不可控
+  pain_en: Jira or Linear is unreadable to agents; agent-native session-level task memory is invisible
+    to the team. Humans manually translate task context between two systems, and agents receive ambiguous
+    instructions producing unpredictable output
+  current_alternative: 在 Jira 或 Linear 写任务，再口头或写一段 prompt 告诉代理做什么；或依赖代理自身的 session 任务记忆，团队无法全局查看状态
+  current_alternative_en: Write tasks in Jira/Linear, then verbally or via ad-hoc prompt tell the agent
+    what to do; or rely on the agent's session-level task memory that the team cannot see
+  usage_reason: 推断：相较旧做法，Clara 把任务以 Markdown 存在仓库里，代理通过 MCP 直接读写，人通过 CLI 或网页操作同一份文件；这消除了'人写 Jira 再翻译成
+    prompt 给代理'这一步，团队和代理看到同一份任务状态，代理产出更可预测
+  usage_reason_en: 'Inference: vs. the old workflow, Clara stores tasks as Markdown in the repo; agents
+    read/write via MCP, humans via CLI or web on the same file. This removes the ''write Jira then translate
+    to prompt'' step; team and agent see identical task state, making agent output more predictable'

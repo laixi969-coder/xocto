@@ -3,21 +3,32 @@ slug: profound
 name: Profound
 builder: ''
 category: AI + 商业
-summary_zh: 候选材料只显示 Profound 于 2026 年 8 月 31 日进入 Madrona 2026 年 Intelligent Applications 40 中期名单，未说明谁在什么工作节点打开它、AI
-  接收什么材料、执行什么动作、交付什么结果，具体流程与交付仍待核验。
-inspiration: 趋势是“AI 应用 40”这类名单开始把中期公司单列，说明资本关注点从模型层转向可交付的应用层。切入需先确认它替代的是哪一步旧工作，否则无法判断该从哪个行业或环节进入。
-summary_en: The candidate material only shows Profound entering Madrona's 2026 Intelligent Applications
-  40 mid-stage list on 2026-08-31; it does not say who opens it at which work step, what material the
-  AI receives, what action it performs or what it delivers, so the workflow and delivery still need verification.
-inspiration_en: 'The trend: lists such as the Intelligent Applications 40 now separate mid-stage companies,
-  suggesting capital attention is moving from the model layer to deliverable applications. The wedge cannot
-  be identified until it is clear which old work step it replaces.'
+summary_zh: 当用户越来越多通过 AI 答案引擎而非搜索引擎获取行业信息时，品牌营销团队需确认自身品牌是否被 AI 引用。Profound 接收品牌域名与目标关键词，扫描主流 AI 引擎的回答输出，生成可见度评分与优化清单，并交付持续监测报告；具体优化工作流仍待核验。
+inspiration: 趋势：AI 答案引擎将品牌可见度计量从关键词排名转向引用率，传统 SEO 审计面临重构。切入：面向已有数字营销预算的 B2B 或本地服务团队，按 AI 回答中品牌引用监测周期收费，替代人工逐条提问；多数团队尚未建立系统化监测，窗口仍开放。
+summary_en: As users increasingly rely on AI answer engines over search for industry information, brand
+  marketing teams need to verify whether their brand is cited by AI. Profound ingests a brand domain and
+  target keywords, scans major AI engines' responses, outputs visibility scores with optimization checklists,
+  and delivers ongoing monitoring reports; specific optimization workflow still to be verified.
+inspiration_en: 'Trend: AI answer engines shift brand visibility metrics from keyword rankings to citation
+  rates, restructuring traditional SEO audits. Entry: serve B2B or local-service teams with existing marketing
+  budgets, billing per AI-citation monitoring cycle, replacing manual spot-checking; most teams have not
+  yet built systematic monitoring, so the window is open.'
 priority_review: false
 project_type: new_application
-industries: []
-industries_en: []
-jobs: []
-jobs_en: []
+industries:
+- 市场营销
+- 数字广告
+- 品牌传播
+industries_en:
+- marketing
+- digital advertising
+- brand communications
+jobs:
+- SEO 与内容营销团队
+- 品牌数字传播负责人
+jobs_en:
+- SEO and content marketing teams
+- brand digital communications leads
 regions:
 - 北美
 regions_en:
@@ -28,7 +39,7 @@ canonical_url: https://tryprofound.com
 summary: Named to Madrona's 2026 Intelligent Applications 40 (Mid stage).
 first_seen: '2026-08-31T15:00:01+00:00'
 last_seen: '2026-09-16T00:21:13Z'
-status: pending_filter
+status: queued
 sources:
 - ia40
 - marketfeeds

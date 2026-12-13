@@ -1,0 +1,49 @@
+- id: req-initial-meshmuse-2026-12-13
+  project_slug: meshmuse
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是 Blender 场景中手动建模、调材质和布光这一高频旧工作流；用户用自然语言即可生成可编辑网格和灯光，替代逐节点手动操作。买方为独立 3D 艺术家和小型工作室，公开材料未显示定价，商业路径尚需核验。（工作流推理）
+    evidence_ids:
+    - ev-a10d57ebef69c521
+  - gate: consensus
+    status: supported
+    reason: 开源仓库星标在六天内从 585 增至 1438（增幅约 146%），MCP 桥接被外部客户端调用，说明已有用户将工具接入实际工作流；尚无付费用户数或留存数据。
+    evidence_ids:
+    - ev-a10d57ebef69c521
+    - ev-927caa2a53221d36
+    - ev-6ac4dccc2fe81f7d
+  - gate: model
+    status: insufficient
+    reason: 项目为开源免费，公开材料中未显示定价页、订阅或按场景收费模式；若走 to B 路线，需确认买方是工作室还是个人，以及是否按交付场景数计费。（判断，非已验证事实）
+    evidence_ids: []
+  - gate: truth
+    status: supported
+    reason: 用户可在 Blender 场景中立即看到 AI 生成的网格、材质和灯光对象，交付物可编辑、可渲染，不存在黑箱；MCP 协议层保证外部调用结果可复核。
+    evidence_ids:
+    - ev-6ac4dccc2fe81f7d
+  next_validation: 查看开源仓库的 issue 与 discussion 区，确认用户是否已将其用于实际交付项目（如客户概念图、产品渲染），以及 MCP 桥接的外部客户端是否已有稳定调用记录。
+  market: ''
+  job: 独立 3D 艺术家或小型游戏团队在 Blender 中搭建角色场景、产品展示或概念原型时，需要反复调整网格形状、材质节点和灯光布局，每次改动都要在多个 UI 面板中手动操作。
+  job_en: Indie 3D artists or small game teams building character scenes, product showcases, or concept
+    prototypes in Blender must repeatedly adjust mesh shapes, material nodes, and light setups through
+    manual UI panel operations.
+  pain: 手动建模、调材质、布光是 Blender 中最耗时的环节；每增加一个场景元素需在多个面板间切换，迭代一组灯光方案往往超过十分钟，拖慢概念验证和交付节奏。
+  pain_en: Manual modeling, material tweaking, and lighting are among the most time-consuming steps in
+    Blender; each new scene element requires switching across panels, and iterating a light setup takes
+    ten-plus minutes, slowing concept validation and delivery.
+  current_alternative: 在 Blender 中手动拖放网格、逐节点连接材质、逐个调整灯光参数；或使用内置 Python 控制台写脚本批量操作，但脚本编写门槛高且不易复现。
+  current_alternative_en: Manually dragging meshes, wiring material nodes one by one, and adjusting light
+    parameters in Blender; or writing Python scripts in the built-in console for batch operations, though
+    scripting has a steep learning curve and is hard to reproduce.
+  usage_reason: （推断）相较手动逐节点调参，用户用一句自然语言描述想要的效果，AI 直接生成可编辑网格与材质节点并插入场景，省去多面板切换和逐节点连接步骤；对需在半小时内产出可渲染概念图的独立艺术家，这一步的节省直接缩短交付周期。MCP
+    接口让外部 AI 客户端可远程驱动场景，为多工具工作流打通操作层。
+  usage_reason_en: (Inference) Compared with manual per-node tweaking, the user describes the desired
+    look in one sentence; the AI generates editable meshes and material nodes directly into the scene,
+    eliminating multi-panel switching and per-node wiring. For an indie artist who must produce a renderable
+    concept in under 30 minutes, this saves a concrete step in the delivery loop. The MCP bridge also
+    lets external AI clients drive scene operations, connecting the tool to multi-app workflows.

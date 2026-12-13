@@ -1,6 +1,6 @@
 ---
 slug: aicomparison-highlights-its-ai-software-comparison-platform
-name: Aicomparison Highlights Its AI Software Comparison Platform and Resources for Business Users
+name: Aicomparison
 builder: ''
 category: ''
 summary_zh: ''
@@ -22,7 +22,7 @@ summary: Aicomparison Highlights Its AI Software Comparison Platform and Resourc
   StreetInsider
 first_seen: '2026-12-11T11:35:23Z'
 last_seen: '2026-12-13T09:41:33Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -38,7 +38,7 @@ sightings:
   kind: news
 ---
 
-# Aicomparison Highlights Its AI Software Comparison Platform and Resources for Business Users
+# Aicomparison
 
 Aicomparison Highlights Its AI Software Comparison Platform and Resources for Business Users StreetInsider
 

@@ -65,7 +65,7 @@ summary: "> 一套仓库，三种模式；一行 SQL ，全栈生成； AI 加�
   \n*   GitHub：<https://github.com/xuxueli/xxl-boot>"
 first_seen: '2026-08-30T15:50:25Z'
 last_seen: '2026-08-31T00:37:15Z'
-status: pending_filter
+status: rejected
 sources:
 - v2ex
 sightings:

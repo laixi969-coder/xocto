@@ -74,3 +74,48 @@
   usage_reason: AI集成可简化操作，提供智能辅助，但具体采用情况尚未核验。
   usage_reason_en: AI integration can simplify operations and provide intelligent assistance, but specific
     adoption is not yet verified.
+- id: req-initial-豆包工作上线ai巨头狂卷办公场景独立客户端成标配-2026-12-13
+  project_slug: 豆包工作上线ai巨头狂卷办公场景独立客户端成标配
+  level: initial
+  reviewed_at: '2026-09-17T00:33:01Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 知识工作者处理会议、邮件、文档的痛点是刚性的，旧流程手动且易错；飞书 8.0 原生融合说明产品已嵌入企业协作主流程，需求结构成立。
+    evidence_ids:
+    - ev-ccc63841d29abcbb
+    - ev-3d7dc64ced8edd77
+  - gate: consensus
+    status: supported
+    reason: 多家 AI 厂商同期推出独立办公客户端、飞书将智能体列为一等公民，说明行业对 agent 化办公的采用已形成共识，非孤立信号。
+    evidence_ids:
+    - ev-ccc63841d29abcbb
+    - ev-3d7dc64ced8edd77
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露豆包工作的独立定价结构（按席位、按量或随飞书企业版捆绑），付费路径与结果计价方式仍需核验。
+    evidence_ids:
+    - ev-ccc63841d29abcbb
+  - gate: truth
+    status: insufficient
+    reason: 缺乏智能体多步任务交付成功率、客户留存或复购的公开数据；agent 能否在无人工介入下完成跨应用调度尚需实测验证。
+    evidence_ids:
+    - ev-3d7dc64ced8edd77
+  next_validation: 核验豆包工作官方定价页或飞书企业版部署文档中关于智能体任务交付 SLA 与按量计价的说明。
+  market: ''
+  job: 企业知识工作者在每日工作中处理会议纪要、邮件往来、项目文档，需要完成摘要、起草、跨应用信息同步等任务。
+  job_en: Enterprise knowledge workers process meeting minutes, email threads, and project documents daily;
+    they need to complete summarization, drafting, and cross-app information sync.
+  pain: 旧流程中员工手动整理会议记录、逐封回复邮件、在多个应用间复制粘贴项目状态，耗时长且易遗漏关键信息。
+  pain_en: In legacy workflows, employees manually compile meeting notes, reply to emails one by one,
+    and copy-paste project status across apps—time-consuming and error-prone.
+  current_alternative: 人工整理纪要、逐封手写邮件、用电子表格或项目管理工具手动同步进度；部分团队用通用 LLM 聊天窗口逐个提问。
+  current_alternative_en: Manual note compilation, hand-written email replies, progress sync via spreadsheets
+    or PM tools; some teams query a general LLM chat window item by item.
+  usage_reason: 推断：相较逐封手写或逐个提问，豆包工作让智能体一次性接收多份材料并执行摘要与起草，减少复制—粘贴—再写的重复步骤，员工在跨应用协作时选择它是因为输出可审核再发出，降低出错与返工成本。
+  usage_reason_en: 'Inferred: versus manual drafting or one-by-one LLM queries, Doubao Work lets an agent
+    ingest multiple documents and execute summarization and drafting in one pass, cutting the copy-paste-rewrite
+    loop; employees choose it for cross-app collaboration because outputs are reviewable before dispatch,
+    reducing error and rework cost.'

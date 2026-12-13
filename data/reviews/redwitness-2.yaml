@@ -1,0 +1,53 @@
+- id: req-initial-redwitness-2-2026-12-13
+  project_slug: redwitness-2
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是 LLM 应用上线前安全测试覆盖提示注入、越狱、MCP 工具投毒等 AI 专属攻击面且产出可复现审计证据的刚性需求；旧流程靠人工脚本和顾问经验，每次迭代都要重写，合规留痕困难。买方可能是安全团队或咨询公司，尚未在公开材料中明确定价。
+    evidence_ids:
+    - ev-d67a53e0ea0ede7d
+    - ev-e23b752776530c94
+  - gate: consensus
+    status: insufficient
+    reason: 开源代码库星标一周内从 153 增至 178、分叉 47 说明有开发者关注，但无付费客户案例、无留存或复购数据，无法确认已进入实际安全审计工作流。
+    evidence_ids:
+    - ev-d67a53e0ea0ede7d
+    - ev-e23b752776530c94
+  - gate: model
+    status: insufficient
+    reason: 产品定位为对安全团队或咨询公司提供可交付审计文件，推断买方为 to B（企业安全部门或咨询所），按审计次数或端点数量计费的可能性较大；但公开材料无定价页，此为判断而非已验证事实。
+    evidence_ids:
+    - ev-d67a53e0ea0ede7d
+  - gate: truth
+    status: supported
+    reason: 产品承诺的签名范围、可复现证据和客户可用报告是具体可核对的交付物；是否真能覆盖全部声称的攻击面仍缺少独立验证或 CVE 提交记录，交付可靠性待确认。
+    evidence_ids:
+    - ev-d67a53e0ea0ede7d
+    - ev-e23b752776530c94
+  next_validation: 检查 RedWitness 官方文档或发布说明中是否出现定价页、企业客户 logo 墙或首个付费客户案例；若仍无，观察社区 issue 与 discussion 中是否出现实际部署反馈。
+  market: ''
+  job: 安全工程师或 AI 平台团队在 LLM 应用、RAG 管线或 AI Agent 上线前，把应用端点、MCP 工具定义和提示词模板交给系统，需要完成一轮覆盖提示注入、越狱、数据泄露与工具投毒的自动化安全扫描，并产出可交付给合规或客户团队的审计文件。
+  job_en: Security engineers or AI platform teams, before shipping LLM apps, RAG pipelines, or AI agents,
+    hand over endpoints, MCP tool definitions, and prompt templates to complete an automated scan covering
+    injection, jailbreak, data leaks, and tool poisoning, then deliver an audit file to compliance or
+    client teams.
+  pain: 手动 AI 安全测试依赖经验型渗透顾问，覆盖提示注入、越狱、MCP 工具投毒等新攻击面的脚本需要每次重写；审计结果缺乏可复现证据，难以满足合规留痕要求；LLM 应用迭代频繁，安全测试频率被迫提高但人才供给跟不上。
+  pain_en: Manual AI security testing relies on experienced pentest consultants; scripts for new attack
+    surfaces like prompt injection, jailbreaks, and MCP-tool poisoning must be rewritten each cycle; audit
+    findings lack replay-verified evidence to meet compliance retention rules; LLM apps iterate fast,
+    raising test frequency without matching talent supply.
+  current_alternative: 聘请安全咨询公司按人天做 AI 专项渗透测试，或自行编写 Python 脚本对端点做提示注入和越狱尝试，结果以人工记录或 PDF 形式交付，无法自动复现或签名。
+  current_alternative_en: Engage security consultancies on a person-day basis for AI-specific pentests,
+    or hand-write Python scripts to probe endpoints for injection and jailbreak attempts; results are
+    delivered as manual notes or PDFs that cannot be auto-reproduced or signed.
+  usage_reason: 相较人工渗透测试，RedWitness 将提示注入、越狱、数据泄露、MCP 工具投毒四类攻击面的扫描自动化，输出带签名范围和可复现证据的报告，把单次审计从顾问数天压缩到一次自动运行加人工复核；安全团队在需要定期、可留痕的
+    AI 安全审计时选择它。（推断：基于产品能力与任务结构，尚无客户案例或留存数据佐证持续采用）
+  usage_reason_en: Versus manual pentesting, RedWitness automates four attack-surface scans (injection,
+    jailbreak, data leak, MCP poisoning) and emits signed, replay-verifiable reports, compressing a multi-day
+    consultant engagement into one automated run plus human review; security teams choosing it need repeatable,
+    auditable AI security assessments. (Inferred from product capability and task structure; no customer
+    case or retention data yet confirms sustained adoption.)

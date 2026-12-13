@@ -1,0 +1,43 @@
+- id: req-initial-muse-desk-2026-12-13
+  project_slug: muse-desk
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 多账号切换是具体工作流痛点，旧行为（手动切配置文件/重新登录）清晰，不解决的代价是每次切换丢失上下文。买方目前不明，但使用者价值成立。
+    evidence_ids:
+    - ev-3cc27374d4d498ac
+    - ev-7212271754bdaa10
+  - gate: consensus
+    status: insufficient
+    reason: 102 星为早期信号，无公开用户评价、采用案例或持续使用数据，无法判断是否形成共识。
+    evidence_ids:
+    - ev-7212271754bdaa10
+  - gate: model
+    status: challenged
+    reason: 开源免费，无定价页、无付费路径可见；买方可能是需要多账号管理的团队，但公开材料未披露任何收费或采购行为。
+    evidence_ids:
+    - ev-3cc27374d4d498ac
+  - gate: truth
+    status: supported
+    reason: 工具功能（账号切换与状态同步）为确定性交付，不存在安全或合规边界问题；具体交付细节仍待核验。
+    evidence_ids:
+    - ev-7212271754bdaa10
+  next_validation: 开源社区该仓库的 issue 与 discussion 中是否出现用户报告实际多账号使用场景或功能请求，判断是否存在持续使用信号。
+  market: ''
+  job: 使用 Muse AI 进行内容创作或测试的开发者与写手，在需要同时保持多个账号活跃会话时，要处理各账号的登录状态、切换与同步
+  job_en: Developers or writers using Muse AI for content creation or testing who need to keep multiple
+    accounts active simultaneously, handling login state, switching, and sync across accounts
+  pain: 手动切换浏览器配置文件或重新登录耗时且易丢失上下文；多账号并行时状态管理混乱
+  pain_en: Manually switching browser profiles or re-logging in is time-consuming and loses context; managing
+    state across parallel accounts is messy
+  current_alternative: 多个浏览器配置文件、手动重新登录、或各自为政的独立窗口
+  current_alternative_en: Multiple browser profiles, manual re-login, or separate independent windows
+  usage_reason: 推断：相较手动切换配置文件的旧做法，该工具将多账号切换收敛为统一桌面界面内的一键动作，减少每次切换时的登录与上下文恢复步骤，因此需要频繁在多个 Muse 账号间轮换的用户会选择它。尚无用户留存或复购证据。
+  usage_reason_en: 'Inferred: compared to the old approach of manually switching profiles, the tool collapses
+    multi-account switching into a single desktop action, reducing the login and context-restore step
+    each time, so users who frequently rotate between Muse accounts would choose it. No retention or repeat-use
+    evidence yet.'

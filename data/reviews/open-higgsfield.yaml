@@ -1,0 +1,49 @@
+- id: req-initial-open-higgsfield-2026-12-13
+  project_slug: open-higgsfield
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多模型创意生产中的工具碎片化问题：用户不必逐平台注册和切换，一个本地工作区统一调度图像、视频、音频生成，减少配置和格式转换的重复负担。
+    evidence_ids:
+    - ev-5da88b276c7a5a0a
+    - ev-7b5d3664b69d1c27
+  - gate: consensus
+    status: insufficient
+    reason: 开源活跃度十天内翻倍说明有真实关注，但未见用户评价、客户案例或留存数据，持续采用尚未验证。
+    evidence_ids:
+    - ev-5da88b276c7a5a0a
+    - ev-a3115b4d46fd4e21
+    - ev-7b5d3664b69d1c27
+  - gate: model
+    status: insufficient
+    reason: MIT 开源、自托管模式由用户自担 GPU 算力成本；未见定价页或订阅方案，付费路径不明，商业模式尚未在公开材料中建立。
+    evidence_ids:
+    - ev-7b5d3664b69d1c27
+  - gate: truth
+    status: supported
+    reason: 模型聚合、CLI/MCP 接口、自托管部署均有文档支撑；创意输出仍需人工审核质量，交付确定性成立。
+    evidence_ids:
+    - ev-5da88b276c7a5a0a
+    - ev-7b5d3664b69d1c27
+  next_validation: 检查产品文档或社区讨论中是否出现首批付费部署案例、企业自托管部署指南或按输出计价的插件/服务方案，以确认付费路径是否从纯开源工具向结果收费演进。
+  market: ''
+  job: 创意工作者或营销团队在制作广告短视频、社媒素材或品牌视觉时，需要同时调用多个 AI 模型完成图像、视频、音频的生成与剪辑全流程。
+  job_en: Creative professionals or marketing teams producing ad short-forms, social media assets, or
+    brand visuals need to call multiple AI models simultaneously for the full image, video, and audio
+    generation and editing pipeline.
+  pain: 目前需分别注册并管理十余个模型平台的账号与 API 密钥，每次切换工具都要重新适配输出格式和参数，且各平台按次计费的费用随模型数量线性叠加。
+  pain_en: Users must register and manage accounts and API keys across a dozen model platforms, re-adapt
+    output formats and parameters for each switch, and per-use billing costs scale linearly with the number
+    of models.
+  current_alternative: 分别在各模型官网操作或手写多套 API 调用脚本；小团队通常只选一两个主力模型，放弃其余跨模态需求。
+  current_alternative_en: Operating on each model's web UI separately or hand-writing multiple API scripts;
+    small teams typically pick one or two main models and drop cross-modal needs.
+  usage_reason: 产品把 240 余个模型的调用收敛到一个本地 CLI/MCP 工作区，一次配置即可跨模型切换生成任务，省去逐平台注册、格式转换和密钥管理的重复操作；因此需要频繁跨模态出素材的创意团队会在本地部署它统一管理生产管线。（推断）
+  usage_reason_en: The product consolidates 240+ model calls into one local CLI/MCP workspace, so a single
+    setup covers cross-model switching, eliminating per-platform registration, format conversion, and
+    key management; creative teams needing frequent cross-modal output will deploy it locally to unify
+    their production pipeline. (Inferred)

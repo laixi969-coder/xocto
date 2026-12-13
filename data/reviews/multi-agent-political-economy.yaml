@@ -1,0 +1,48 @@
+- id: req-initial-multi-agent-political-economy-2026-12-13
+  project_slug: multi-agent-political-economy
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决研究者从零搭建多智能体政治经济学模拟时反复设计角色提示词与交互循环的痛点；五组预定义实验模板与统一 harness 构成可复现的最小闭环，结构上成立。（工作流推理）
+    evidence_ids:
+    - ev-0b4d260800349d17
+    - ev-3a34ccec8f3b000f
+  - gate: consensus
+    status: insufficient
+    reason: 开源仓库星标一周内从 22 增至 53，显示早期关注，但无论文引用、无用户讨论反馈、无部署案例，尚不能证明持续采用。
+    evidence_ids:
+    - ev-ba43bce8251ff90a
+    - ev-5e06b3713bda4e23
+    - ev-3a34ccec8f3b000f
+  - gate: model
+    status: insufficient
+    reason: 开源研究工具，无定价、无商业订阅路径；采用方可能为学术实验室或 AI 研究机构，买方不清。（这是判断，不是已验证事实）
+    evidence_ids:
+    - ev-3a34ccec8f3b000f
+  - gate: truth
+    status: insufficient
+    reason: 五组模拟是否产出对政治经济学有解释力的结果（而非仅生成连贯文本），公开材料中无验证数据；0 个 open issue 说明社区参与度低，交付质量未经验证。
+    evidence_ids:
+    - ev-3a34ccec8f3b000f
+  next_validation: 检查开源仓库后续提交中是否新增实验场景或参数、是否被外部论文或实验室引用，或社区讨论中是否出现用户反馈模拟结果有效性的记录。
+  market: ''
+  job: 政治经济学或博弈论研究者，在准备多智能体模拟实验时，需要为不同角色（选民、政党、政策制定者等）设计提示词与交互规则，运行模拟并收集各 agent 的对话与策略输出。
+  job_en: Political-economy or game-theory researchers preparing multi-agent simulation experiments, designing
+    role-specific prompts and interaction rules, running the simulation, and collecting each agent's dialogue
+    and strategy outputs.
+  pain: 从零搭建多智能体交互框架耗时且不可复现；已有实验代码散落在各实验室，缺乏标准化 harness 与角色模板，每次新实验都要重写循环控制。
+  pain_en: Building multi-agent interaction scaffolding from scratch is time-consuming and irreproducible;
+    existing experiment code is scattered across labs with no standardized harness or role templates,
+    forcing researchers to rewrite loop control for each new experiment.
+  current_alternative: 研究者自行编写 agent 提示词与循环逻辑，或用通用 LLM API 手动串联多轮对话，每次实验需重新搭建交互结构。
+  current_alternative_en: Researchers write agent prompts and loop logic themselves, or manually chain
+    multi-turn conversations via generic LLM APIs, rebuilding the interaction structure for every experiment.
+  usage_reason: （推断）相较自行搭建，该框架提供五组预定义角色提示词与统一交互流程，研究者省去角色设计与循环控制的设计工作，直接加载即可产出可对比的模拟记录；需要复现或扩展多智能体实验的政治经济学或博弈论团队在搭建阶段选择它。
+  usage_reason_en: (Inference) Compared with building from scratch, the harness provides five pre-defined
+    role prompts and a unified interaction flow, saving researchers the design work for role setup and
+    loop control; political-economy or game-theory teams needing to replicate or extend multi-agent experiments
+    would choose it during the setup phase.

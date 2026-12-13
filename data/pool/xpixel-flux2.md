@@ -22,7 +22,7 @@ summary: True 1x native pixel-art and transparent RGBA sprite generation on FLUX
   Silicon MLX)
 first_seen: '2026-12-08T07:43:07Z'
 last_seen: '2026-12-13T09:40:55Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

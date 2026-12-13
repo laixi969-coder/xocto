@@ -1,0 +1,45 @@
+- id: req-initial-mdiri-outlines-industrial-ai-deployment-at-cnbm-from-product-2026-12-13
+  project_slug: mdiri-outlines-industrial-ai-deployment-at-cnbm-from-product
+  level: initial
+  reviewed_at: '2026-12-13T09:41:33Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 工业生产控制调整是刚性需求，旧流程中'人判断+手动执行'的瓶颈明确；MDIRI 报道的闭环执行直接命中该痛点。买方为工厂设备/IT 部门，暂不清但需求结构成立。
+    evidence_ids:
+    - ev-17b1b9295e2b53ca
+  - gate: consensus
+    status: insufficient
+    reason: 仅一条 StreetInsider 报道，无其他客户案例、公开采用数据或社区讨论，无法判断行业共识程度。
+    evidence_ids:
+    - ev-17b1b9295e2b53ca
+  - gate: model
+    status: insufficient
+    reason: 未披露收费方式（按产线、按调整次数、SaaS 或项目制），CNBM 合同金额与续约机制未知。
+    evidence_ids:
+    - ev-17b1b9295e2b53ca
+  - gate: truth
+    status: supported
+    reason: 报道明确写出'from production recommendations to approved control adjustments'，交付物是已执行的控制动作而非仅建议，闭环可核验。
+    evidence_ids:
+    - ev-17b1b9295e2b53ca
+  next_validation: MDIRI 官网或 CNBM 年报/采购公告中披露的部署产线数量、覆盖品类及合同计价方式
+  market: ''
+  job: 水泥/建材工厂的生产工程师与班组长在调整窑炉温度、配料比、转速等控制参数时，需依据仪表盘数据手动判断并操作 DCS/PLC 系统，每次调整须经主管审批。
+  job_en: Production engineers and shift leaders at cement/building-materials plants adjust kiln temperature,
+    mix ratios, and speed by reading dashboards and manually operating DCS/PLC systems, with each change
+    requiring supervisor sign-off.
+  pain: 调参依赖资深操作员经验，响应慢且一致性差；从'建议'到'执行'需多人审批，周期长；夜班人手少时风险更高。
+  pain_en: Parameter tuning relies on experienced operators, is slow and inconsistent; the recommendation-to-execution
+    cycle spans multiple approval steps; night shifts with fewer staff face higher risk.
+  current_alternative: 操作员手动监控仪表盘，凭经验出具调整建议，班组长或主管审批后在 DCS 上手动执行；部分工厂引入 SCADA 告警但无自动执行。
+  current_alternative_en: Operators monitor dashboards manually, recommend adjustments from experience,
+    shift leads approve, then DCS is operated by hand; some plants use SCADA alarms but no auto-execution.
+  usage_reason: MDIRI 的 AI 读取数据后直接生成控制方案并走审批流自动下发，把'人判断→人审批→人操作'压缩为'AI 出方案→审批→自动执行'，减少操作员手动调参与审批等待（推断，基于
+    StreetInsider 对部署链路的描述）。
+  usage_reason_en: MDIRI's AI reads data, generates a control plan, and auto-executes after approval,
+    collapsing the 'human judges → human approves → human executes' chain into 'AI proposes → approve
+    → auto-execute', reducing manual tuning and approval wait (inferred from the StreetInsider description
+    of the deployment loop).

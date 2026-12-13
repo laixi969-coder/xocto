@@ -1,0 +1,49 @@
+- id: req-initial-codex-castor-2026-12-13
+  project_slug: codex-castor
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决同步 AI 编码代理等待期间 token 浪费的痛点；异步架构使等待期间零消耗在结构上可验证。128 star 且持续增长表明开发者确实感受到这一成本。
+    evidence_ids:
+    - ev-a563fffe3c8f6712
+    - ev-144b2bc3434535d8
+  - gate: consensus
+    status: insufficient
+    reason: 19 天内 star 接近翻倍是早期关注信号，但无团队级采用案例、无留存或复购数据，尚不能证明已嵌入开发者日常工作流。
+    evidence_ids:
+    - ev-a563fffe3c8f6712
+    - ev-ee82b378ab2bdc9d
+  - gate: model
+    status: insufficient
+    reason: 项目为免费开源，无定价页、无订阅或按任务计费模型；节省的是开发者自身 API 账单，产品本身可见收入路径不明。这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-a563fffe3c8f6712
+  - gate: truth
+    status: supported
+    reason: '''零 token 等待''由异步架构结构性保证——没有轮询就没有消耗；0 未关闭 issue 与稳定 star 增长支持功能正确性，交付承诺可确定发生。'
+    evidence_ids:
+    - ev-a563fffe3c8f6712
+    - ev-144b2bc3434535d8
+  next_validation: 检查是否出现团队级部署文档、企业客户案例或按任务计费的商业化版本；若仍为纯个人工具且无定价模型，则作为基础设施组件持续观察。
+  market: ''
+  job: 独立开发者或小型工程团队用 Codex CLI / Antigravity 执行多步编码任务（重构、批量测试、CI 修复）时，需要代理后台完成且只在实际计算时消耗 API 费用，而非全程挂起会话。
+  job_en: Solo developers or small engineering teams running multi-step coding tasks (refactors, batch
+    tests, CI fixes) via Codex CLI / Antigravity need agents to work in the background, spending API tokens
+    only on actual computation, not idle waiting.
+  pain: 同步会话模式下代理执行多步任务期间用户会话保持打开，每轮 idle 轮询都消耗 token；任务越复杂浪费越大，直接推高单次编码任务 API 成本。
+  pain_en: In sync session mode the user session stays open while the agent runs multi-step tasks; each
+    idle polling round burns tokens. More complex tasks mean more waste, inflating per-task API cost.
+  current_alternative: 手动管理会话生命周期：开终端、等代理输出、自行判断完成；或写脚本轮询代理状态，但需自己维护轮询逻辑与异常处理。
+  current_alternative_en: 'Manually manage session lifecycles: open terminal, wait for agent output, judge
+    completion; or write polling scripts but must maintain polling logic and error handling yourself.'
+  usage_reason: 相较手动轮询或长驻会话，codex-castor 将代理任务提交到异步 MCP 层后自动断开，用户只需在监控面板查看完成通知与结果 diff，省去手动轮询与 idle token
+    消耗；因此用 Codex CLI 处理批量编码任务且对 API 账单敏感的开发者会选择它。推断：持续采用仍需团队级部署证据。
+  usage_reason_en: 'Compared to manual polling or persistent sessions, codex-castor offloads tasks to
+    an async MCP layer and auto-disconnects; users check the monitor panel for completion notices and
+    result diffs, eliminating manual polling and idle token spend. Developers using Codex CLI for batch
+    coding who are API-bill sensitive would adopt it. Inference: sustained adoption still needs team-level
+    deployment evidence.'

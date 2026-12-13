@@ -1,0 +1,42 @@
+- id: req-initial-spellcast3d-2026-12-13
+  project_slug: spellcast3d
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是 3D 游戏资产流水线中重拓扑和贴图这两步纯手工、高重复劳动；8 GB VRAM 门槛说明面向个人与小团队。痛点刚性强（不重拓扑就无法进引擎），交付形式明确（标准低模加贴图）。买方在材料中未明确，免费开源下谁付钱仍待观察。基于工作流结构推理。
+    evidence_ids:
+    - ev-017c3aafc05e1d72
+  - gate: consensus
+    status: insufficient
+    reason: 开源仓库星标 5 天内从 437 增至 479（+42），说明有开发者持续关注；但未见用户晒出实际游戏项目产出、未见社区对贴图精度或拓扑质量的讨论，持续采用证据不足。
+    evidence_ids:
+    - ev-d85f4d712d7b7976
+    - ev-017c3aafc05e1d72
+  - gate: model
+    status: insufficient
+    reason: 开源免费，未见定价页或付费分层；商业模式尚未建立。若后续以托管渲染或按资产收费切入才有商业路径，当前阶段买方未明。这是判断，不是已验证事实。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 输出是否真正达到可进引擎标准（拓扑无破面、UV 无重叠、贴图无拉伸）尚无公开案例或对比评测；承诺的交付质量待核验。
+    evidence_ids: []
+  next_validation: 检查该项目 issue 区或配套社区是否出现用户提交的实际游戏项目截图与视频，以及是否出现收费托管版或 API 调用入口，以判断从工具到交付的商业模式是否启动。
+  market: ''
+  job: 独立游戏开发者或 3D 美术在把 2D 概念图变成可导入 Unity 或 Unreal 的低模游戏资产时，需要在 ZBrush 里做重拓扑、在 Blender 里展 UV、再手动画贴图，一套资产通常耗时数小时到一天。
+  job_en: An indie dev or 3D artist converting 2D concept art into a low-poly game asset for Unity or
+    Unreal must manually retopologize in ZBrush, unwrap UVs in Blender, and paint textures, taking hours
+    to a day per asset.
+  pain: 重拓扑和 UV 展开是纯手工、重复性极高的步骤，占用美术大量时间；中小团队没有足够人力把每张概念图都走完完整流水线。
+  pain_en: Retopology and UV unwrapping are highly repetitive manual steps that consume large amounts
+    of artist time; small teams lack bandwidth to complete the full pipeline for every concept.
+  current_alternative: 手动在 ZBrush 和 Blender 中逐步操作；或用现有 3D 生成工具出高模后仍需手动重拓扑和贴图。
+  current_alternative_en: Manual step-by-step work in ZBrush and Blender; or using existing 3D generation
+    tools to get a high-poly mesh, then still manually retopo and texture.
+  usage_reason: 推断：相比旧流程需在四五个软件间逐步手动操作，Spellcast3d 把重拓扑和纹理生成合并为一条自动化流水线，将单张概念图到可用资产的时间从数小时压到分钟级；独立开发者在快速产出原型资产或批量填充关卡时会选择它，因为省掉的是最枯燥的手工环节。
+  usage_reason_en: 'Inferred: versus a multi-software manual workflow, Spellcast3d merges retopo and texturing
+    into one automated pipeline, cutting per-asset time from hours to minutes; indie devs choosing it
+    for rapid prototype assets or bulk level-filling save the most tedious manual step.'

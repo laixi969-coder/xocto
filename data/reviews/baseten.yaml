@@ -1,0 +1,50 @@
+- id: req-initial-baseten-2026-12-13
+  project_slug: baseten
+  level: initial
+  reviewed_at: '2026-12-07T03:32:44Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 多模型推理是刚性需求：客户需同时服务分类、生成、嵌入等不同任务，旧流程需自建集群与逐模型适配；公开客户（Canva、Coinbase、Datadog、HubSpot）确认采用。
+    evidence_ids:
+    - ev-fd3ada5a306dacee
+    - ev-b2f3547c3738f709
+  - gate: consensus
+    status: supported
+    reason: $3B 融资、$30B 估值、Nvidia 参投、跨行业命名客户，表明市场对推理平台层形成独立定价共识。
+    evidence_ids:
+    - ev-fd3ada5a306dacee
+    - ev-b2f3547c3738f709
+    - ev-4192ad48daaa9761
+  - gate: model
+    status: supported
+    reason: 商业模式为托管推理即服务，按 GPU 算力或推理调用量向企业客户收费；来源摘要确认 GPU 容量与多模型路由为核心产品，Nvidia 背书的供应链关系降低交付不确定性。
+    evidence_ids:
+    - ev-b2f3547c3738f709
+    - ev-2b6f1e9372e0dde0
+  - gate: truth
+    status: insufficient
+    reason: 未见各客户部署规模、月推理量、延迟 SLA 达标率或替代自建集群的具体步骤数据；无法确认客户是否已将全部推理负载迁移至 Baseten 而非试点。
+    evidence_ids:
+    - ev-4192ad48daaa9761
+  next_validation: Baseten 官方定价页或任一命名客户（Canva、Coinbase）的部署案例：月推理调用量、替代了哪些自建 GPU 实例、SLA 条款与续约周期。
+  market: ''
+  job: 企业 AI 或平台工程师在需要同时部署 3 个以上大模型（分类、生成、嵌入各用不同模型）时，要处理 GPU 采购与集群搭建、多模型加载切换、流量路由与延迟监控，最终交付一个稳定推理端点供业务系统调用。
+  job_en: Enterprise AI or platform engineers deploying 3+ LLMs simultaneously (classification, generation,
+    embeddings on different models) must handle GPU procurement, cluster setup, multi-model load/switch,
+    traffic routing, and latency monitoring to deliver a stable inference endpoint for business systems.
+  pain: 自建 GPU 集群资本开支高、多模型切换冷启动延迟大、每次模型版本更新需逐个适配，多数团队无 7×24 推理运维能力；不解决则只能单模型部署或忍受高峰排队。
+  pain_en: Self-hosted GPU clusters carry high capex, multi-model switching causes cold-start latency,
+    each model version update requires individual adaptation, and most teams lack 24/7 inference ops;
+    without a solution they run single-model setups or tolerate peak-time queuing.
+  current_alternative: 自建 GPU 集群（AWS/GCP GPU 实例）配合 vLLM、Triton 等开源自部署模型服务与路由，或采购单一云厂商托管推理但受限于其模型目录与区域覆盖。
+  current_alternative_en: Self-hosted GPU clusters (AWS/GCP GPU instances) with open-source model serving
+    (vLLM, Triton) and hand-rolled routing, or a single cloud provider's managed inference limited by
+    its model catalog and regional coverage.
+  usage_reason: 推断：相较自建集群需逐模型部署与手动扩缩容，Baseten 将多模型路由与 GPU 调度封装为托管端点，省掉集群运维与冷启动适配两步；因此需同时跑多模型且无专职推理运维团队的中大型企业会选择它，具体留存与复购数据未公开。
+  usage_reason_en: 'Inferred: versus self-hosted clusters requiring per-model deployment and manual scaling,
+    Baseten packages multi-model routing and GPU scheduling into a managed endpoint, removing cluster-ops
+    and cold-start adaptation steps; mid-to-large enterprises running multiple models without a dedicated
+    inference ops team would choose it, though retention and repeat-usage data are not public.'

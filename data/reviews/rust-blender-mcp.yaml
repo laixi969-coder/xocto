@@ -1,0 +1,54 @@
+- id: req-initial-rust-blender-mcp-2026-12-13
+  project_slug: rust-blender-mcp
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 20 倍延迟压缩是可量化的能力解锁，使 AI 驱动的多步 3D 工作流从
+    evidence_ids:
+    - ev-59822897d077b385
+  - gate: consensus
+    status: supported
+    reason: 10 天内星数从 243 增至 1,390（约 4.7 倍），103 个 fork，表明开发者社区对该桥接层有明确且快速增长的采用意愿。
+    evidence_ids:
+    - ev-caa6fb1deba405d0
+    - ev-5d1aae4759fb846c
+    - ev-9937506f21f8a646
+    - ev-8f1d4a50336d4e4b
+    - ev-1d4afcfbf94ef0f2
+    - ev-e1354a0ebdb8a832
+    - ev-59822897d077b385
+  - gate: model
+    status: insufficient
+    reason: 开源项目，无定价页、无付费模式、无客户案例。钱可能来自 to B（3D 工作室托管部署）或 to VC（基础设施融资），但这是判断，不是已验证事实。
+    evidence_ids: []
+  - gate: truth
+    status: supported
+    reason: Rust 相较 Python 的性能优势是工程共识；仓库提供可运行的 MCP 服务器，交付可验证；5 个 open issues 表明项目活跃维护。
+    evidence_ids:
+    - ev-59822897d077b385
+  next_validation: 检查 Blender 官方或主要 3D 外包工作室是否已将 rust-blender-mcp 纳入生产管线（如仓库 README 中的部署文档、3D 工作室技术博客引用或
+    issue 区客户反馈）。
+  market: ''
+  job: 3D 建模师或独立游戏开发者在使用 AI 助手（如 Claude、Cursor）驱动 Blender 执行多步建模、材质、渲染指令时，通过 MCP 协议与 Blender 通信，完成批量化
+    3D 资产生产任务。
+  job_en: 3D modelers or indie game developers driving Blender with AI assistants (e.g., Claude, Cursor)
+    to execute multi-step modeling, material, and rendering commands via the MCP protocol, completing
+    batch 3D asset production tasks.
+  pain: Python 版 MCP 桥接层单次调用延迟高，多步指令链（建模→UV→材质→渲染）累积等待时间过长，导致 AI 辅助 3D 工作流在实操中频繁超时或需人工反复确认，拖慢整个资产管线。
+  pain_en: Python-based MCP bridge has high per-call latency; multi-step command chains (model→UV→material→render)
+    accumulate long wait times, causing AI-assisted 3D workflows to frequently time out or require repeated
+    manual confirmation, slowing the entire asset pipeline.
+  current_alternative: 手动操作 Blender 界面逐步执行指令，或使用 Python 版 MCP 服务器（如官方 blender-mcp），后者功能完整但延迟约为本方案的 20
+    倍，多步任务需等待数分钟。
+  current_alternative_en: Manually executing commands in Blender's UI step by step, or using a Python-based
+    MCP server (e.g., official blender-mcp), which is feature-complete but ~20x slower per call, requiring
+    minutes of wait for multi-step tasks.
+  usage_reason: （推断）相较 Python 桥接，Rust 版本将单次工具调用延迟压缩约 20 倍，使十步以上的 AI 建模指令链在秒级完成；3D 工作室可在保持 AI 驱动工作流的前提下减少人工等待和窗口切换。目前缺少客户付费或持续留存数据。
+  usage_reason_en: (Inference) Compared to the Python bridge, the Rust version compresses per-call latency
+    ~20x, enabling 10+ step AI modeling chains to finish within seconds; 3D studios can maintain AI-driven
+    workflows with less manual waiting and window-switching. No customer payment or retention data available
+    yet.

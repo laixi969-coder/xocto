@@ -1,0 +1,45 @@
+- id: req-initial-explainer-video-2026-12-13
+  project_slug: explainer-video
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 解决科普/教育创作者「按特定频道风格输出 3D 动画」的刚需：手动 Three.js 门槛高，AI 视频按次贵且风格不可控，该 skill 把风格复刻变成自然语言指令，交付可运行代码，旧流程与新流程差异明确。
+    evidence_ids:
+    - ev-24690b7bb0b0d938
+  - gate: consensus
+    status: insufficient
+    reason: 开源活跃度 339 星说明有早期关注，但未见用户用该 skill 产出的实际视频案例或社区讨论中的采用反馈，持续使用信号不足。
+    evidence_ids:
+    - ev-24690b7bb0b0d938
+  - gate: model
+    status: insufficient
+    reason: 开源免费，未披露付费路径或商业模型；$0 成本是用户侧节省，不是项目收入来源。买方可能是创作者本人或代做服务的中间商，公开材料未确认，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-24690b7bb0b0d938
+  - gate: truth
+    status: insufficient
+    reason: 未见用该 skill 生成的实际视频样片，风格还原度与可编辑性未经验证；Three.js 代码复刻 Kurzgesagt 等频道的 3D 效果能到什么程度仍需可复现实测。
+    evidence_ids: []
+  next_validation: 检查该项目开源仓库的 README 或演示目录中是否已附带用该 skill 生成的 Three.js 动画样片（GIF/视频），验证风格还原度与可编辑性；若尚无样片，记录为下一轮核验缺口。
+  market: ''
+  job: 科普/教育视频创作者在制作 3D 动画解释视频时，需要按 Kurzgesagt、3Blue1Brown 等频道的视觉风格输出画面，目前需手动编写 Three.js 代码或付费调用 AI 视频生成服务。
+  job_en: Science and education video creators producing 3D explainer animations need to match the visual
+    styles of channels like Kurzgesagt or 3Blue1Brown, currently requiring manual Three.js coding or paid
+    AI video generation services.
+  pain: 手动编写 Three.js 动画门槛高、耗时长；AI 视频生成按次收费且风格可控性差，创作者难以低成本批量产出特定风格的 3D 解释动画。
+  pain_en: Manual Three.js animation has a high skill and time cost; AI video generation charges per clip
+    with poor style control, making it hard for creators to batch-produce specific-style 3D explainer
+    animations at low cost.
+  current_alternative: 手动编写 Three.js/Canvas 动画代码；付费使用 AI 视频生成工具（按分钟或按次计费）；或外包给动效设计师。
+  current_alternative_en: Manually coding Three.js/Canvas animations; paying for AI video generation tools
+    (per-minute or per-clip billing); or outsourcing to motion designers.
+  usage_reason: （推断）创作者在 AI 编码助手中加载该 skill，用自然语言描述场景，助手生成对应 Three.js 代码，省去手写动画代码与反复调参的步骤；零边际成本相比 AI 视频按次计费，适合需要批量、可编辑
+    3D 动画的科普与教育频道。
+  usage_reason_en: (Inferred) Creators load this skill in an AI coding assistant, describe the scene in
+    natural language, and the assistant generates matching Three.js code, eliminating manual animation
+    coding and repeated tuning; zero marginal cost vs. per-clip AI video pricing suits science and education
+    channels needing batch, editable 3D animations.

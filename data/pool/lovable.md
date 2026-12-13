@@ -3,40 +3,46 @@ slug: lovable
 name: Lovable
 builder: ''
 category: AI + 开发
-summary_zh: 非技术背景的创业者或小团队负责人在要把一个想法变成可上线的网页应用时，用自然语言描述需求，由 Lovable 生成并迭代界面与功能，最终拿到可部署的应用；逻辑正确性与上线配置仍需人工确认，具体流程与交付边界仍待核验。
-inspiration: 趋势：自然语言生成可上线应用正在从演示走向融资与规模化，说明“把需求直接变成软件”的旧外包与原型环节被重新定价。切入：不要做通用生成器正面竞争，可从垂直行业切入，例如地产经纪的房源展示页、律所的案件门户，按交付的可用页面或上线项目收费，而非按席位。
-summary_en: Non-technical founders or small-team leads who want to turn an idea into a deployable web
-  app describe requirements in natural language; Lovable generates and iterates UI and features, delivering
-  an app that still needs human checks on logic and deployment. The exact workflow and delivery boundary
-  still need verification.
-inspiration_en: 'Trend: natural-language generation of deployable apps is moving from demos to funding
-  and scale, repricing the old outsourcing and prototyping step of turning requirements into software.
-  Entry: avoid head-on competition with a general generator; start from a vertical such as real-estate
-  listing pages or law-firm client portals, and charge per delivered usable page or launched project rather
-  than per seat.'
+summary_zh: 非技术创始人、市场营销人员或独立开发者在需要快速搭建客户官网、落地页或内部工具时打开 Lovable，用自然语言描述功能与界面需求；AI 生成含前后端的可部署 Web 应用代码，用户拿到可运行的项目仓库，仍需人工审查与修改后方可上线。
+inspiration: Vibe-coding 品类正从功能竞赛转向工程质量竞争：头部玩家融资规模拉开差距，印度竞品 Rocket 因资金链断裂关停。切入不在通用代码生成，而在地产、营销、电商等行业的'描述即交付'垂直模板，把生成能力嫁接到具体行业结果上。
+summary_en: Non-technical founders and indie developers open Lovable to describe a web app, landing page,
+  or internal tool in natural language; the AI generates deployable front-end and back-end code. Users
+  receive a runnable project repo but must review and modify before going live.
+inspiration_en: 'Vibe-coding is shifting from feature races to engineering quality: top players consolidate
+  funding while smaller rivals shut down on broken capital. The opening is industry-specific ''describe-to-deliver''
+  templates (real estate, marketing, e-commerce) bolting vertical outcomes onto Lovable-class generation.'
 priority_review: false
 project_type: new_application
 industries:
-- 软件与互联网服务
-- 专业服务
+- 软件开发
+- SaaS
+- 数字产品
+- 营销服务
 industries_en:
-- Software and internet services
-- Professional services
+- software development
+- SaaS
+- digital products
+- marketing services
 jobs:
-- 非技术背景的创业者或小团队负责人在需要把想法变成可上线的网页应用时，用自然语言描述需求，由产品生成并迭代界面与功能，最终拿到可部署的应用，仍需自行检查逻辑与上线配置
-- 小型企业运营人员在需要搭建内部工具或客户页面时，用对话方式生成原型并修改，最终得到可演示的页面，具体交付边界仍待核验
+- 独立创始人
+- 产品经理
+- 市场营销人员
+- 独立开发者
 jobs_en:
-- Non-technical founders or small-team leads who need to turn an idea into a deployable web app describe
-  requirements in natural language, and the product generates and iterates UI and features, delivering
-  an app that still needs logic and deployment checks
-- Small-business operators building internal tools or customer pages generate and revise prototypes through
-  conversation, ending with a demoable page; delivery boundaries still need verification
+- solo founders
+- product managers
+- marketing professionals
+- indie developers
 regions:
+- 美国
 - 欧洲
-- 北美
+- 北欧
+- 全球
 regions_en:
+- United States
 - Europe
-- North America
+- Nordics
+- Global
 open_source: false
 url: https://lovable.dev/
 canonical_url: https://lovable.dev
@@ -48,7 +54,7 @@ summary: 'Named to Madrona''s 2026 Intelligent Applications 40 (Late stage). Vib
   valuations on the strength of their enterprise and U.S.'
 first_seen: '2026-08-31T15:00:01+00:00'
 last_seen: '2026-12-11T11:35:17Z'
-status: pending_filter
+status: queued
 sources:
 - ia40
 - marketfeeds

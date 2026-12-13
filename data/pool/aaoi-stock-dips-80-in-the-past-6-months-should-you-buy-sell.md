@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWDREVkFBSGNv
 summary: 'AAOI Stock Dips 80% in the Past 6 Months: Should You Buy, Sell or Hold? TradingView'
 first_seen: '2026-12-13T09:41:33Z'
 last_seen: '2026-12-13T09:41:33Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

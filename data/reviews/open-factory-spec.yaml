@@ -1,0 +1,48 @@
+- id: req-initial-open-factory-spec-2026-12-13
+  project_slug: open-factory-spec
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 命令式管道脚本是明确旧工作流，厂商锁定与跨语言重写是高频痛点；规范解决'声明一次、多引擎执行'的真实需求
+    evidence_ids:
+    - ev-47aee605935fcad4
+    - ev-1a5394ecf2231725
+    - ev-4a77932759ba7e4b
+  - gate: consensus
+    status: supported
+    reason: 48 小时内星标从 385 涨至 1139（约 2 倍），社区关注度陡升，非单次曝光可解释
+    evidence_ids:
+    - ev-47aee605935fcad4
+    - ev-1a5394ecf2231725
+    - ev-4a77932759ba7e4b
+  - gate: model
+    status: insufficient
+    reason: 规范本身免费开源，未见定价或商业授权；价值可能来自后续执行引擎或平台集成，买方路径未披露（判断，非已验证事实）
+    evidence_ids:
+    - ev-4a77932759ba7e4b
+  - gate: truth
+    status: insufficient
+    reason: 规范已发布但无公开执行引擎或参考实现；能否确定性交付构建产物仍待验证
+    evidence_ids:
+    - ev-4a77932759ba7e4b
+  next_validation: 开源仓库是否出现基于该规范的第三方执行引擎或参考实现，以及 Warp 官方是否公布内部采用数据或首个商业集成案例
+  market: ''
+  job: 平台工程师在团队需要跨语言、跨框架的多约束自动化构建流水线时，打开该规范来声明工厂的输入规格、约束与产出物
+  job_en: A platform engineer defining a cross-language, cross-framework, multi-constraint automated build
+    pipeline opens this spec to declare the factory's input, constraints, and deliverables
+  pain: 现有 CI/CD 管道是命令式硬编码脚本，改一条规则要改代码；缺乏厂商无关的统一声明层来描述'我要什么软件、约束是什么、怎么验证'
+  pain_en: Current CI/CD pipelines are imperative hard-coded scripts; changing one rule means editing
+    code. No vendor-neutral declarative layer exists to state 'what software I need, what constraints,
+    how to verify'
+  current_alternative: 手写 Makefile、Gradle、Jenkins 管道脚本，或用平台特定 DSL（如 Actions YAML），受厂商锁定且不可跨项目复用
+  current_alternative_en: Hand-written Makefile, Gradle, Jenkins pipeline scripts, or platform-specific
+    DSLs (e.g., Actions YAML); vendor-locked and not reusable across projects
+  usage_reason: 相较写管道脚本，该规范让工程师用统一声明层描述产出物规格与约束，降低跨语言切换时重写脚本的负担（推断：48 小时星标 2 倍增长为事实，表明社区认为厂商无关声明层是真实缺口；实际执行引擎落地仍待观察）
+  usage_reason_en: 'Versus hand-written pipeline scripts, this spec lets engineers describe deliverable
+    specs and constraints in one declarative layer, reducing rewrite burden when switching languages (inferred:
+    48h 2x star growth is factual evidence the community sees a vendor-neutral declarative layer as a
+    real gap; execution engine landing still to be observed)'

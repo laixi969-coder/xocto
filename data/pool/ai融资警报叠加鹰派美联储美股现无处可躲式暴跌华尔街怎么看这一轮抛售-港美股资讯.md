@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiYkFVX3lxTFAzQmF2S09qN1Bh
 summary: AI融资警报叠加鹰派美联储，美股现“无处可躲”式暴跌！华尔街怎么看这一轮抛售？ 港美股资讯 华盛通
 first_seen: '2026-12-13T09:41:33Z'
 last_seen: '2026-12-13T09:41:33Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

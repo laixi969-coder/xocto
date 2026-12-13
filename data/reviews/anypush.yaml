@@ -1,0 +1,43 @@
+- id: req-initial-anypush-2026-12-13
+  project_slug: anypush
+  level: initial
+  reviewed_at: '2026-12-13T09:40:51Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 解决的任务可识别（向手机发推送），但无法判断相比现有方案的具体痛点是否刚性；无用户反馈确认选择动机，买方未明确。
+    evidence_ids:
+    - ev-5ac2c6b2e7666008
+  - gate: consensus
+    status: insufficient
+    reason: 五票七条评论不足以形成可归因的持续采用或社区讨论信号，无法判断目标用户是否已实际使用。
+    evidence_ids:
+    - ev-5ac2c6b2e7666008
+  - gate: model
+    status: insufficient
+    reason: 未披露定价页、计费单位或目标买方，无法判断付费路径与商业模式。
+    evidence_ids:
+    - ev-5ac2c6b2e7666008
+  - gate: truth
+    status: insufficient
+    reason: 未确认是否含 AI 组件、支持哪些推送通道及交付确定性，无法核验承诺是否可兑现。
+    evidence_ids:
+    - ev-5ac2c6b2e7666008
+  next_validation: 官方定价页或 API 文档是否公开，以及社区评论区是否出现用户描述的具体使用场景与替代方案对比
+  market: ''
+  job: 独立开发者或小型应用团队在需要向用户手机发送通知（订单提醒、验证消息）时，从后端触发一条推送
+  job_en: Independent developers or small app teams need to trigger a push notification to users' phones
+    (order alerts, verification messages) from their backend
+  pain: 现有推送方案需要注册账号、集成 SDK、配置证书，对仅发少量通知的轻量场景存在接入摩擦；具体摩擦程度及本产品差异化优势未获用户确认
+  pain_en: Existing push solutions require account setup, SDK integration, and certificate configuration,
+    creating friction for lightweight use cases; specific friction level and this product's differentiation
+    are unconfirmed
+  current_alternative: Firebase Cloud Messaging、OneSignal、Apple APNs 或 Google FCM 直连，或自行搭建推送代理
+  current_alternative_en: Firebase Cloud Messaging, OneSignal, direct Apple APNs or Google FCM, or self-hosted
+    push proxies
+  usage_reason: 推断：若 Anypush 提供比 Firebase 更简的调用方式（单行 API 即完成推送），减少 SDK 集成和证书配置步骤，仅需要偶发推送的独立开发者会选它而非配置完整推送基础设施。缺少用户反馈或案例确认此动机。
+  usage_reason_en: 'Inferred: if Anypush offers a simpler call interface (single API call to complete
+    a push) reducing SDK integration and certificate setup, solo developers needing occasional pushes
+    may prefer it over full push infrastructure. No user feedback or case studies confirm this motivation.'

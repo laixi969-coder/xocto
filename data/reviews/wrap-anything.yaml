@@ -1,0 +1,46 @@
+- id: req-initial-wrap-anything-2026-12-13
+  project_slug: wrap-anything
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 解决什么：把任意结构化数据变成可分享的个性化短视频；痛点：手工动效编排耗时且需设计技能；旧替代：After Effects 手动或平台专属生成器；结构上成立。
+    evidence_ids:
+    - ev-de01fa63801cfa3b
+  - gate: consensus
+    status: insufficient
+    reason: 开源仓库星数两周从 246 增至 398、fork 149，显示持续兴趣而非单次脉冲；但无定价页、无客户案例、无留存或复购数据，尚未验证付费意愿。
+    evidence_ids:
+    - ev-de01fa63801cfa3b
+    - ev-aa508fcc1b7e786d
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或收入模式；若未来按视频条数收费则路径清晰，但当前无公开材料支撑，属判断而非已验证事实。
+    evidence_ids:
+    - ev-de01fa63801cfa3b
+  - gate: truth
+    status: supported
+    reason: 交付物是确定的视频文件（数据输入→视频输出），用户控制输入数据，安全边界清晰；风险在于渲染质量一致性，但输出可人工校验。
+    evidence_ids:
+    - ev-de01fa63801cfa3b
+  next_validation: 开源仓库 issue 或 discussion 中是否出现用户实际使用案例（如
+  market: ''
+  job: 内容创作者或营销团队在年度复盘、产品发布、活动回顾等场景下，拿到一组结构化数据（用户行为日志、业务 KPI、活动参与记录），需要把它变成一条 30–90 秒、可分享到朋友圈或 YouTube
+    的个性化短视频
+  job_en: Content creators or marketing teams, at year-in-review, product launch, or event recap moments,
+    receive a structured dataset (user behavior logs, business KPIs, event records) and need to turn it
+    into a 30–90-second personalized short video for social sharing
+  pain: 现有工具要么只支持特定平台数据，要么需手动在 After Effects / Premiere 中逐帧编排数据动画，一条视频耗时 2–5 小时且需动效设计技能
+  pain_en: Existing tools either only support specific platform data or require manual frame-by-frame
+    data animation in After Effects/Premiere, taking 2–5 hours per video and needing motion-design skills
+  current_alternative: 用 After Effects / Canva 手动拼数据动画，或使用平台自带 Wrapped 生成器（仅限该平台数据）
+  current_alternative_en: Manually build data animations in After Effects / Canva, or use platform-built-in
+    Wrapped generators limited to that platform's data
+  usage_reason: 推断：该技能让营销团队把任意 CSV/JSON 数据直接丢进 agent 工作流，自动完成数据筛选、视觉模板匹配和逐帧渲染，省去动效设计师排期和 2–5 小时手工编排；因此有数据但没有设计资源的小团队会在年度回顾或活动复盘时选择它，而非外包一条视频
+  usage_reason_en: 'Inferred: this skill lets marketing teams pipe any CSV/JSON dataset into an agent
+    workflow, automating data selection, template matching, and frame rendering, eliminating the motion-designer
+    schedule and 2–5 hours of manual assembly; therefore small teams with data but no design resource
+    will choose it for year-in-review or post-event recaps rather than outsourcing a video'

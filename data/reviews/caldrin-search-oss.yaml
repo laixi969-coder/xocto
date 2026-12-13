@@ -1,0 +1,47 @@
+- id: req-initial-caldrin-search-oss-2026-12-13
+  project_slug: caldrin-search-oss
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 解决'品牌在 AI 引擎中是否可见'这一新兴监测需求，痛点刚性——AI 搜索流量增长使传统 SEO 指标失效，不监测则内容策略无反馈闭环。买方为营销团队或内容创业者；具体付费模型尚未在公开材料中披露。（工作流结构推理）
+    evidence_ids:
+    - ev-b166a5b85bbb4373
+  - gate: consensus
+    status: supported
+    reason: 开源仓库 star 11 天内从 356 增至 730（+105%），表明开发者与营销技术社区对 AI 可见度监测有持续兴趣；但 star 仅反映关注度，尚无用户案例或留存数据可核验持续采用。
+    evidence_ids:
+    - ev-99014be86f9643ea
+    - ev-b166a5b85bbb4373
+  - gate: model
+    status: insufficient
+    reason: 开源项目，自部署需自备密钥，当前材料未披露是否提供托管付费版或按报告收费模式；无法判断付费路径是 to B 订阅、to C 买断还是纯公益。这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-b166a5b85bbb4373
+  - gate: truth
+    status: supported
+    reason: 交付确定：输入关键词/URL 即触发多引擎查询，输出结构化可见度报告，无安全或合规边界问题。
+    evidence_ids:
+    - ev-b166a5b85bbb4373
+  next_validation: Caldrin 官方是否上线托管版或付费计划——检查 caldrin.co 是否出现 pricing 页面或 changelog 中的商业公告。
+  market: ''
+  job: SEO 或内容营销经理，在品牌内容发布后，需确认该内容是否被主流 AI 搜索引擎引用或推荐，并据此判断内容策略是否需要调整。
+  job_en: An SEO or content marketing manager, after publishing brand content, needs to verify whether
+    that content is cited by major AI search engines and adjust content strategy accordingly.
+  pain: 传统 Google Analytics 无法追踪 AI 引擎中的品牌提及；手动逐一提问各 AI 引擎耗时且无法规模化，不监测则内容策略失去反馈闭环，也无法向管理层证明 ROI。
+  pain_en: Traditional Google Analytics cannot track brand mentions within AI engines; manual prompting
+    of each AI engine is time-consuming and not scalable, leaving content strategy without a feedback
+    loop and no way to prove ROI to leadership.
+  current_alternative: 手动在 ChatGPT、Perplexity 等界面逐一提问品牌关键词并截图记录；或使用 Profound、Otterly 等付费 GEO 工具获取报告，但月费较高且锁定单一供应商。
+  current_alternative_en: Manually prompting each AI engine with brand keywords and screenshotting results,
+    or using paid GEO tools (Profound, Otterly) for reports at higher monthly cost with vendor lock-in.
+  usage_reason: 相较手动提问或高价付费工具，Caldrin 通过自动批量查询多个 AI 引擎并输出结构化可见度报告，将'检查品牌是否被 AI 提及'从每小时重复人工劳动压缩为一次自部署后的定时任务。推断：对月费预算有限的小型团队或独立开发者，开源自部署比
+    $200+/月 的付费 GEO 工具更经济，因此会优先选择它。
+  usage_reason_en: 'Versus manual prompting or high-cost paid tools, Caldrin automates multi-engine visibility
+    checks into a structured report, compressing the task from hours of manual work to a scheduled job
+    after one-time self-hosting. Inferred: for small teams or solo developers with limited budgets, an
+    open-source self-hosted option is more economical than $200+/mo paid GEO tools, making it the first
+    choice.'

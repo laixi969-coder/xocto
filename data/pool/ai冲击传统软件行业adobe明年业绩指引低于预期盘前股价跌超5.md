@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiYEFVX3lxTFBrWWI5clk0X2k2
 summary: AI冲击传统软件行业，Adobe明年业绩指引低于预期，盘前股价跌超5% ThePaper.cn
 first_seen: '2026-12-13T09:41:33Z'
 last_seen: '2026-12-13T09:41:33Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

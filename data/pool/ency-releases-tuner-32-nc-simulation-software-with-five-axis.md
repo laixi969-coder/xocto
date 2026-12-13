@@ -1,6 +1,6 @@
 ---
 slug: ency-releases-tuner-32-nc-simulation-software-with-five-axis
-name: ENCY Releases Tuner 3.2 NC Simulation Software With Five-Axis and Multichannel Updates
+name: ENCY Tuner
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMijAFBVV95cUxPcEN5MWIyX3p6
 summary: ENCY Releases Tuner 3.2 NC Simulation Software With Five-Axis and Multichannel Updates Wisevoter
 first_seen: '2026-12-13T09:41:33Z'
 last_seen: '2026-12-13T09:41:33Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# ENCY Releases Tuner 3.2 NC Simulation Software With Five-Axis and Multichannel Updates
+# ENCY Tuner
 
 ENCY Releases Tuner 3.2 NC Simulation Software With Five-Axis and Multichannel Updates Wisevoter
 

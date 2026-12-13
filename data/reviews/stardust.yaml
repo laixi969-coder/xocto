@@ -1,0 +1,47 @@
+- id: req-initial-stardust-2026-12-13
+  project_slug: stardust
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多代理编码场景下「统一查看、对比、审批各代理代码产出」的具体任务；旧行为（多终端切换+手工diff对比）可从产品描述中还原，属于工作流结构推理。98星持续增长表明社区对这一调度层有需求，但痛点刚性程度（是刚需还是便利升级）尚无用户原声佐证。
+    evidence_ids:
+    - ev-491080ed2ccdd87f
+    - ev-d7adcb3975d3802a
+  - gate: consensus
+    status: insufficient
+    reason: 18天内从79星增长到98星（+24%），节奏平稳但规模较小；14次fork、7个open issues显示有社区互动，但未见用户评价、团队采用案例或重复使用证据。增长归因于具体产品而非平台导流（推断）。
+    evidence_ids:
+    - ev-491080ed2ccdd87f
+    - ev-d7adcb3975d3802a
+  - gate: model
+    status: insufficient
+    reason: 开源项目，未见定价页或付费路径；买方不明——个人开发者大概率免费使用，团队版收费仅为推断。未披露任何收入或客户采购事实。标注：这是判断，不是已验证事实。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 早期开源桌面应用，7个open issues表明仍有未解决缺陷；无SLA、无交付承诺文档、无客户案例证明输出可靠性。作为桌面GUI层，交付确定性取决于底层代理的稳定性，产品自身闭环尚不完整。
+    evidence_ids:
+    - ev-d7adcb3975d3802a
+  next_validation: 开源仓库的讨论区与issue列表中是否出现用户描述多代理工作流的具体痛点陈述（如「终端切换太麻烦」「手动对比diff容易漏」），以及是否出现团队级fork二次开发或第三方集成案例。
+  market: ''
+  job: 同时管理两到四个AI编码代理（如Claude Code、Cursor Agent）的独立开发者或小团队工程师，在一天内给不同代理分配编码任务，需要统一查看各代理的代码改动与执行日志，最终合并并批准产出。
+  job_en: Independent developers or small-team engineers running 2–4 AI coding agents (e.g., Claude Code,
+    Cursor Agent) who assign tasks to different agents daily, need a unified view of each agent's code
+    diffs and logs, and must merge and approve the outputs.
+  pain: 多个代理的终端会话散落在不同窗口或标签页，上下文切换成本高；无法一眼对比各代理产出的代码差异，手工合并易遗漏冲突，小团队缺少统一审查环节。
+  pain_en: Multiple agent terminal sessions scatter across windows and tabs, making context switching
+    costly; developers cannot compare code diffs from different agents at a glance, and manual merging
+    risks missed conflicts with no unified review step for small teams.
+  current_alternative: 在多个终端标签页中手动切换各代理会话，用git diff逐一对比改动，再手动合并或丢弃；部分团队在IDE中分别管理代理插件，但缺乏跨代理的统一视图与批处理审批。
+  current_alternative_en: Manually switch between terminal tabs for each agent, use git diff to compare
+    changes one by one, then merge or discard manually; some teams use separate IDE plugins per agent
+    but lack a cross-agent unified view and batch approval.
+  usage_reason: （推断）星尘把各代理的代码输出与日志聚合到同一桌面界面，减少在多个终端间切换和手工对比diff的步骤，开发者可一次性审阅所有代理改动并批量批准；对于同时跑两个以上代理的开发者，这比逐终端管理更省时。缺少留存与付费数据，无法确认用户已将其长期纳入工作流。
+  usage_reason_en: (Inferred) Stardust aggregates all agents' code outputs and logs into one desktop UI,
+    cutting down terminal-switching and manual diff comparison; developers review and batch-approve changes
+    in one pass. For those running 2+ agents, this is faster than per-terminal management. No retention
+    or payment data confirms long-term workflow adoption.

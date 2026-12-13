@@ -1,0 +1,43 @@
+- id: req-initial-github-13-2026-12-13
+  project_slug: github-13
+  level: initial
+  reviewed_at: '2026-11-05T02:29:39Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 解决的需求明确：自建 DeepSeek 推理时降低单卡成本与延迟。痛点刚性——GPU 是持续支出，推理成本直接影响产品毛利。旧行为（vLLM/自研脚本）已可还原，交付闭环为『部署→压测→对比吞吐与成本』。买方为部署团队自身，无需外部采购流程。
+    evidence_ids:
+    - ev-d3fc4a55c6b43b78
+  - gate: consensus
+    status: supported
+    reason: 25 388 星、3 100 fork、技术社区 2 109 分 823 条讨论，表明开发者社区已实际采用或评估该框架；星标 3 周增长约 3 500 说明持续流入而非一次性曝光。
+    evidence_ids:
+    - ev-d3fc4a55c6b43b78
+  - gate: model
+    status: insufficient
+    reason: 开源免费，无定价页。隐含付费路径为部署团队节省的 GPU 电费与人力成本，或云服务商将其纳入托管推理服务后按推理量收费；公开材料中无客户案例、合同或收入数据，属推断。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 仓库描述称『高性能、大规模』，但证据中无公开 benchmark 表、SLA 承诺或客户部署实测数据；社区讨论聚焦本地部署门槛降低，尚未见可核对的吞吐/延迟对比报告。
+    evidence_ids:
+    - ev-d3fc4a55c6b43b78
+  next_validation: 仓库 release 或 benchmark 目录是否新增 DeepSeek 最新版本兼容及对应吞吐、首 token 延迟、显存占用的量化对比数据
+  market: ''
+  job: ML 工程师或 AI 运维团队在决定自建 DeepSeek 推理服务时，需评估选用哪个推理引擎，权衡吞吐、首 token 延迟与 GPU 成本。
+  job_en: ML engineers or AI ops teams deciding to self-host DeepSeek inference, evaluating which engine
+    to use while balancing throughput, time-to-first-token latency, and GPU cost.
+  pain: 通用推理框架（vLLM、TGI、SGLang）未针对 DeepSeek 模型结构做专用优化，导致单卡吞吐低于预期、GPU 利用率不足，推高每 token 推理成本，小团队算力预算难以覆盖。
+  pain_en: Generic inference engines (vLLM, TGI, SGLang) lack DeepSeek-specific optimizations, yielding
+    lower-than-expected single-GPU throughput and GPU underutilization, inflating per-token cost beyond
+    small-team budgets.
+  current_alternative: vLLM、TensorRT-LLM、SGLang 或自研 PyTorch 推理脚本
+  current_alternative_en: vLLM, TensorRT-LLM, SGLang, or custom PyTorch inference scripts
+  usage_reason: （推断）DeepInfer 针对 DeepSeek 模型结构做调度与批处理优化，预期在相同 GPU 配置下提升吞吐、降低每 token 成本，因此算力预算有限的团队在部署
+    DeepSeek 时会优先测试它。缺少留存、复购或重复部署证据，无法确认已形成长期工作流。
+  usage_reason_en: (Inferred) DeepInfer optimizes scheduling and batching for DeepSeek's architecture,
+    expected to improve throughput and reduce per-token cost on the same GPU config; teams with tight
+    compute budgets would trial it first when deploying DeepSeek. No retention, repeat-purchase, or redeployment
+    evidence confirms long-term workflow adoption.

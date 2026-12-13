@@ -1,0 +1,45 @@
+- id: req-initial-vibebar-2026-12-13
+  project_slug: vibebar
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 多工具并行是 2026 年编码助手的实际使用形态，配额截断导致上下文丢失是可验证的操作性痛苦；解决的具体任务（切工具前确认额度）频率高且后果明确。
+    evidence_ids:
+    - ev-6540fd257eaae5cd
+  - gate: consensus
+    status: supported
+    reason: 12 天内 73 星、9 fork、3 open issue，对小众桌面工具而言增速可观；无付费用户数据，共识停留在开源社区兴趣。
+    evidence_ids:
+    - ev-6540fd257eaae5cd
+    - ev-104200d8c9f0a708
+  - gate: model
+    status: insufficient
+    reason: 开源免费桌面端，未见定价页或团队版收费入口；'Share Studio'暗示社交分发可能，但无法从现有材料确认付费路径，这是推断。
+    evidence_ids:
+    - ev-6540fd257eaae5cd
+  - gate: truth
+    status: insufficient
+    reason: 需持续兼容 6 个以上服务的内部接口或日志格式，任一服务更新都可能打断监控；零 OAuth 依赖本地文件读取，各平台存储格式变化即失效，交付确定性存在维护风险。
+    evidence_ids:
+    - ev-6540fd257eaae5cd
+  next_validation: 检查 公开代码仓库 issues 和 release notes 中是否有服务兼容性修复记录；若 30 天内 open issue 增长且无新 release 修复，标记维护风险上升。
+  market: ''
+  job: 同时使用三款以上 AI 编码助手的开发者，每天在多个工具间切换写代码，需要实时知道每个工具剩多少配额、token 消耗多快、缓存命中率如何，以决定下一步该打开哪个工具。
+  job_en: A developer using three or more AI coding assistants switches between them daily to write code
+    and needs real-time visibility into each tool's remaining quota, token burn rate, and cache-hit ratio
+    to decide which one to open next.
+  pain: 各工具的用量面板分散在不同网页，每次切换都要手动登录或刷新查看；不追踪则可能在关键任务中途被配额截断，浪费已生成的上下文。
+  pain_en: Each tool's usage dashboard lives on a separate web page; switching requires manual login or
+    refresh. Without tracking, a critical task can be cut off mid-generation by a quota limit, wasting
+    built-up context.
+  current_alternative: 手动逐个打开各工具的网页版用量页面；或完全不追踪，靠记忆估计额度。
+  current_alternative_en: Manually opening each tool's web-based usage page; or not tracking at all and
+    estimating quotas from memory.
+  usage_reason: 推断：零 OAuth 的本地托盘方案把'切工具前查额度'从多窗口切换变成一眼扫托盘，减少每次切换前的登录和刷新动作；Share Studio 热力图让用户可对比各工具性价比。缺乏留存数据，无法确认开发者是否已将其作为日常习惯。
+  usage_reason_en: 'Inference: the zero-OAuth local tray replaces multi-window context-switching with
+    a single glance before tool-switching, cutting login and refresh steps; Share Studio heatmaps let
+    users compare tool cost-effectiveness. No retention data confirms it has become a daily habit.'

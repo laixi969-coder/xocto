@@ -1,0 +1,42 @@
+- id: req-initial-localbrief-2026-12-13
+  project_slug: localbrief
+  level: initial
+  reviewed_at: '2026-12-13T09:40:51Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 解决了「能录音但不能上云」的刚性约束，旧行为（手动记笔记或不敢录）代价明确，交付可验证（音频不出设备）
+    evidence_ids:
+    - ev-72b0a80a8c8e676b
+  - gate: consensus
+    status: insufficient
+    reason: 产品刚进入市场，无公开采用数据、用户评价或环比增长可佐证持续使用
+    evidence_ids:
+    - ev-72b0a80a8c8e676b
+  - gate: model
+    status: insufficient
+    reason: 无定价页，付费路径未披露；推断可能按次会议或工作室订阅收费，判断而非已验证事实
+    evidence_ids:
+    - ev-72b0a80a8c8e676b
+  - gate: truth
+    status: supported
+    reason: 100% 离线是可验证的交付承诺，不依赖模型能力或云端，安全边界清晰
+    evidence_ids:
+    - ev-72b0a80a8c8e676b
+  next_validation: 官方定价页或应用商店描述中是否出现客户案例与订阅/按次计费信息
+  market: ''
+  job: 律师、医生或金融顾问在完成客户会议后，需要将录音转为可检索的笔记与摘要，但因 NDA 或数据主权规定不能上传音频到云端
+  job_en: Lawyers, clinicians, or financial advisors who must transcribe and summarize client meetings
+    but cannot upload audio to the cloud due to NDAs or data-sovereignty rules
+  pain: 现有云端会议纪要工具要求音频上云，触发保密协议或合规限制，用户只能回退到手动记笔记或干脆不敢录音
+  pain_en: Existing cloud transcription tools require uploading audio, triggering NDA or compliance restrictions;
+    users fall back to manual notes or skip recording altogether
+  current_alternative: 手动记笔记、事后手动整理录音，或使用云端工具但承担合规风险
+  current_alternative_en: Manual note-taking, post-meeting manual transcription, or using cloud tools
+    at compliance risk
+  usage_reason: 推断：100% 离线意味着音频不离开设备，消除上传环节的合规顾虑；核心动因是「录音可以发生」而非效率更高，因此保密刚性的用户（律所合伙人、诊所医生）在签约前即验证是否真正离线
+  usage_reason_en: 'Inferred: 100% offline means audio never leaves the device, removing upload-stage
+    compliance risk. The core driver is ''recording can happen at all'' rather than speed, so users with
+    rigid confidentiality needs verify true offline operation before signing'

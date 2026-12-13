@@ -1,0 +1,45 @@
+- id: req-initial-vibe-hub-2026-12-13
+  project_slug: vibe-hub
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决'初学者遇到陌生术语打断编码节奏'的具体痛点，替代行为（逐个搜索、问 AI）存在且碎片化，价值结构成立；但痛点强度偏低，因为替代方案虽散但不昂贵。
+    evidence_ids:
+    - ev-f1230886b055a03a
+  - gate: consensus
+    status: supported
+    reason: 9 天内 49 星、5 fork、0 open issue，开源社区有可观察的兴趣；无付费或持续采用数据，共识停留在早期信号。
+    evidence_ids:
+    - ev-f1230886b055a03a
+    - ev-7b607d613faa3a1a
+  - gate: model
+    status: insufficient
+    reason: 开源参考工具，未见定价页或订阅机制；是否有人愿意为术语图鉴付费无法从现有材料判断，这是推断不是已验证事实。
+    evidence_ids:
+    - ev-f1230886b055a03a
+  - gate: truth
+    status: supported
+    reason: 交付物是静态内容加可交互示例，确定性高，不存在模型幻觉或服务中断风险；主要风险是术语更新跟不上生态变化。
+    evidence_ids:
+    - ev-f1230886b055a03a
+  next_validation: 检查官方仓库是否新增付费模块、课程或赞助入口；若 30 天内 star 增速放缓且无商业模式出现，维持 watching。
+  market: ''
+  job: 零基础或业余背景的人在第一次尝试 AI 辅助编码时，边写界面、前后端逻辑、Git 操作，边遇到不认识的术语，需要即查即懂的视觉参考才能继续推进代码。
+  job_en: A zero-background or hobbyist coder, while writing UI, backend logic, or Git commands with AI
+    assistance, hits unfamiliar terms and needs an instant visual reference to keep moving forward.
+  pain: 术语散落在多篇文档、Stack Overflow 回答和 YouTube 视频里，每次遇到新词都要重新搜索，打断编码节奏；对非英语母语者额外叠加语言障碍。
+  pain_en: Terminology is scattered across docs, Stack Overflow threads, and YouTube clips; every new
+    term forces a context-switch back to searching. Non-English speakers face an added language barrier
+    on top.
+  current_alternative: 逐个搜索 Stack Overflow、YouTube 或通用文档站；或直接问 AI 聊天机器人解释单个术语，缺乏体系化串联。
+  current_alternative_en: Searching Stack Overflow, YouTube, or generic doc sites term by term; or asking
+    an AI chatbot for single-term explanations, which lacks systematic connections across concepts.
+  usage_reason: 推断：相比逐个搜索，413 个概念以可交互示例呈现，把'查一个词'变成'翻一页图'，减少搜索和切换窗口的动作；双语降低非英语门槛。但缺乏留存或复购证据，无法确认用户是否长期留在该图鉴。
+  usage_reason_en: 'Inference: compared with per-term searching, 413 concepts presented as interactive
+    visuals turn ''look up one word'' into ''flip one page'', reducing search and window-switching steps;
+    bilingual lowers the language barrier. No retention or repeat-use evidence confirms long-term workflow
+    integration.'

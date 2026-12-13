@@ -1,0 +1,45 @@
+- id: req-initial-agy-byom-2026-12-13
+  project_slug: agy-byom
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 模型锁定在特定 agent 平台内是具体、可复现的痛点：旧流程是接受默认模型或手动切工具，产品通过本地网关注入自定义端点，交付确定（端点可用则调用可用）。买方在公开材料中未明确，但结构成立。
+    evidence_ids:
+    - ev-91d57f202eee0888
+  - gate: consensus
+    status: insufficient
+    reason: 两周内 star 从 146 增至 161、fork 48，有早期采用信号，但未见用户评价、社区讨论线程或持续使用证据，无法判断是否形成长期工作流习惯。
+    evidence_ids:
+    - ev-91d57f202eee0888
+    - ev-0cc7da32ef9a76f3
+  - gate: model
+    status: insufficient
+    reason: 无定价页、无收费机制描述；作为免费开源网关，谁为模型路由层付费、按什么计价均未披露，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-91d57f202eee0888
+  - gate: truth
+    status: supported
+    reason: 产品交付是确定性的请求转发：本地网关将调用路由到用户指定的端点，不涉及代码修改或不可控生成；安全边界等同于标准模型 API 密钥管理。
+    evidence_ids:
+    - ev-91d57f202eee0888
+  next_validation: 检查 Google Antigravity 官方是否在后续版本中内置 BYOM 端点配置；若官方跟进，agy-byom 的独立价值将大幅收窄。
+  market: ''
+  job: 使用 Google Antigravity 做编码 agent 的开发者，在需要更低推理成本或本地隐私模型时，打开模型选择器但发现只有平台内置模型可选。
+  job_en: A developer using Google Antigravity as a coding agent encounters the model picker when they
+    need lower-cost or local-privacy inference, and finds only the platform's built-in models are available.
+  pain: 无法在 Antigravity 工作流内切换到自己偏好的模型，要么忍受高成本或高延迟的默认模型，要么放弃整个工作流去别的平台手动操作。
+  pain_en: Cannot switch to a preferred model within the Antigravity workflow; either accept the default
+    model's higher cost or latency, or abandon the entire workflow to manually operate in another tool.
+  current_alternative: 不装 agy-byom 时，用户要么接受平台默认模型的定价和限制，要么手动在 Antigravity 外切换工具，把上下文复制粘贴到另一个终端或 IDE。
+  current_alternative_en: Without agy-byom, users either accept the platform's default model pricing and
+    constraints, or manually switch to another tool outside Antigravity, copy-pasting context into a separate
+    terminal or IDE.
+  usage_reason: 推断：agy-byom 在本地架一层网关，把任意兼容端点注入 Antigravity 模型槽，用户无需离开工作流即可选 DeepSeek 或 Ollama，省掉了手动切工具和复制上下文这一步；因此对推理成本敏感或需要本地模型的
+    Antigravity 用户会主动安装它。
+  usage_reason_en: 'Inferred: agy-byom inserts a local gateway routing any compatible endpoint into Antigravity''s
+    model slot, removing the manual step of switching tools and copying context; cost-sensitive or local-inference
+    users of Antigravity would proactively install it.'

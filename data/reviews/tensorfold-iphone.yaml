@@ -1,0 +1,46 @@
+- id: req-initial-tensorfold-iphone-2026-12-13
+  project_slug: tensorfold-iphone
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 离线/隐私对话需求结构清晰：将 35B 模型推理完全本地化至 iPhone GPU，直接消除网络依赖与数据上云，痛点刚性明确。
+    evidence_ids:
+    - ev-bd9b09b7e792fff6
+  - gate: consensus
+    status: insufficient
+    reason: 5 天内 stars 从 127 增至 364 显示较强社区兴趣，但仍无用户工作流报告、留存数据或论坛讨论证明已嵌入日常使用。
+    evidence_ids:
+    - ev-af639166edc36ae2
+    - ev-79b912b772d03281
+    - ev-0553015ab53d1eaa
+    - ev-bd9b09b7e792fff6
+  - gate: model
+    status: insufficient
+    reason: App 为 AGPL-3.0、引擎为 Apache 2.0，无定价页或订阅说明；买方与付费路径未公开，商业模式仍为推断。
+    evidence_ids:
+    - ev-bd9b09b7e792fff6
+  - gate: truth
+    status: insufficient
+    reason: iPhone 版标注 preview，无公开推理延迟、内存占用或连续对话基准；8 GB 设备运行 35B MoE 的稳定性与可用性待实测核验。
+    evidence_ids:
+    - ev-bd9b09b7e792fff6
+  next_validation: 核验 TensorFold iPhone 仓库是否发布 preview 版公开推理基准（延迟、内存峰值、最大连续对话轮数），以及 issue 区是否出现用户报告的实际离线使用场景与故障记录。
+  market: ''
+  job: 隐私敏感或无网络场景下的 iPhone 用户（飞行中、涉密办公、偏远地区），需要与 AI 进行多轮语音或文字对话完成检索、起草或翻译，且数据不得离开设备。
+  job_en: iPhone users in privacy-sensitive or offline settings (in-flight, classified offices, remote
+    areas) need multi-turn voice/text AI for research, drafting, or translation with data never leaving
+    the device.
+  pain: 云端 AI 要求联网、按量计费且数据经第三方服务器；在断网或合规场景中用户要么放弃 AI 辅助，要么承担隐私风险与持续费用。
+  pain_en: Cloud AI requires connectivity, charges per token, and routes data through third parties; in
+    offline or compliance contexts users either drop AI or accept privacy risk and recurring cost.
+  current_alternative: 云端 LLM API（需联网与付费）、Siri/系统翻译（缺乏多轮深度对话）、或在敏感场景下不用 AI。
+  current_alternative_en: Cloud LLM APIs (need internet and payment), Siri/system translation (lack multi-turn
+    depth), or no AI in sensitive contexts.
+  usage_reason: 推断：相较云端方案，TensorFold 在 8 GB iPhone 上本地完成 35B 模型推理，用户获得离线多轮对话且数据不出设备，因此合规与断网场景用户会选择它；目前缺少持续使用、留存与付费路径证据。
+  usage_reason_en: 'Inferred: unlike cloud APIs, TensorFold completes 35B-model inference locally on an
+    8 GB iPhone, giving offline multi-turn chat with data staying on-device; compliance and offline-context
+    users would choose it; sustained-use, retention, and payment-path evidence are absent.'

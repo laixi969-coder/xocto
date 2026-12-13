@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMif0FVX3lxTE5rOXluMmlRaFNM
 summary: 'From aerospace to AI: 22 Gujarat startups secure funding at SFIC 2026 YourStory.com'
 first_seen: '2026-12-13T09:41:33Z'
 last_seen: '2026-12-13T09:41:33Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

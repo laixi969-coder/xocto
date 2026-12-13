@@ -1,0 +1,46 @@
+- id: req-initial-v2-2026-12-13
+  project_slug: v2
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 代理修改视频代码后无法快速定位与回滚的画面异常是刚性痛点；裸 git 文本 diff 不渲染画面，手动保存 .mp4 副本无提交历史，旧流程痛苦明确且频率高（每次代理迭代都触发）。
+    evidence_ids:
+    - ev-f86c9598f60e65b1
+    - ev-e16542e3682e749b
+  - gate: consensus
+    status: supported
+    reason: 16 天内 star 从 366 增至 759（+107%），fork 76、开放 issue 16，社区讨论活跃，说明目标用户群已自发聚集而非单一曝光拉动。
+    evidence_ids:
+    - ev-9dc0c946d5579f3e
+    - ev-e16542e3682e749b
+    - ev-f86c9598f60e65b1
+  - gate: model
+    status: insufficient
+    reason: 当前为开源仓库，未披露托管版、定价页或团队/企业版；买方可能是小型视频工作室或代理机构，但付费路径未明，属于判断而非已验证事实。
+    evidence_ids:
+    - ev-f86c9598f60e65b1
+  - gate: truth
+    status: insufficient
+    reason: 无客户案例、无部署文档、无留存或复购数据；能否确定性交付「画面级 diff」及回滚后自动重渲染仍待实测验证。
+    evidence_ids:
+    - ev-f86c9598f60e65b1
+  next_validation: 检查 v2 官方仓库 README 与 issues 是否新增托管/付费层说明、客户部署案例或团队权限管理需求；若仍纯开源则观察是否出现企业级审计与合规讨论。
+  market: ''
+  job: 视频开发者或小型制作团队使用 AI 编码代理生成或修改代码型视频项目（Remotion、Motion Canvas）时，需要跟踪代理每次改动的差异并在出错时回滚。
+  job_en: Video developers or small studios use AI coding agents to generate or modify code-based video
+    projects (Remotion, Motion Canvas) and need to track each agent change and roll back when errors occur.
+  pain: 代理一次改多行代码或引入视觉 bug 时，开发者无法快速定位哪次改动导致画面异常，手动对比文件耗时且易遗漏，代理迭代速度被人工检查瓶颈卡住。
+  pain_en: When an agent modifies multiple lines or introduces a visual bug, developers cannot quickly
+    pinpoint which change caused the frame anomaly; manual file comparison is slow and error-prone, bottlenecking
+    agent iteration speed.
+  current_alternative: 裸用 git 做文本 diff 或手动保存 .mp4 副本；视频渲染结果无法在 diff 中可视化，回滚后需重新渲染确认。
+  current_alternative_en: Raw git text diffs or manual .mp4 saves; rendered video output cannot be visualized
+    in the diff, and rollback requires re-rendering to verify.
+  usage_reason: 推断：相较裸 git，v2 将视频源文件与渲染帧绑定到提交记录，使开发者无需手动渲染即可在 diff 视图中看到画面级变化，减少每次代理改动后的验证周期，因此重度使用代理做视频迭代的团队会选择它。
+  usage_reason_en: 'Inferred: unlike raw git, v2 binds video source files and rendered frames to commits,
+    letting developers see frame-level changes without manual rendering, shortening the post-agent-edit
+    verification cycle; teams iterating video heavily via agents would choose it for this.'

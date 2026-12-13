@@ -21,7 +21,7 @@ canonical_url: https://github.com/McFredward/TableTop-Beamer
 summary: Atmospheric projection mapping for tabletop board games
 first_seen: '2026-12-13T09:40:51Z'
 last_seen: '2026-12-13T09:40:51Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

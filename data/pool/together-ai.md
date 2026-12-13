@@ -2,24 +2,39 @@
 slug: together-ai
 name: Together AI
 builder: Fe2O3
-category: ''
-summary_zh: Together AI 是面向开发者的模型推理与 GPU 容量供给方，被列入 2026 年 Intelligent Applications 40 的 Enabler 阶段。该名单材料显示，GPU
-  容量与多模型路由的需求超过供给，同类供给方估值同比大致翻倍或更多，但尚无一家明显拉开差距；这是行业供给结构变化，不是独立应用产品。
-inspiration: ''
-summary_en: Together AI supplies model inference and GPU capacity to developers and was named to the 2026
-  Intelligent Applications 40 in the Enabler stage. The list material indicates demand for GPU capacity
-  and multi-model routing outstrips supply, with peer suppliers roughly doubling or more their valuations
-  year over year and no single clear winner yet; this is a shift in industry supply structure, not a standalone
-  application product.
-inspiration_en: ''
+category: 基础层
+summary_zh: ML 工程师和 AI 平台团队在部署或路由模型时接入 Together AI；平台接收模型文件与推理请求，在多 GPU 集群上执行批量或单条推理并做多模型路由，交付 API 响应和用量账单。用户无需自建
+  GPU 集群，但需将模型托管至其基础设施，SLA 与多租户隔离细节仍待核验。
+inspiration: 趋势：推理层估值年内翻倍，多模型路由正从单云绑定走向开放基础设施。切入：把 Together AI 的路由能力包进垂直行业的合规部署层（医疗、金融审计），卖合规结果与审计日志而非裸
+  API 调用，避开与云厂商正面拼 GPU 价格。
+summary_en: ML engineers and AI platform teams deploy models to Together AI's GPU inference cluster for
+  batch or single-request inference and multi-model routing, receiving API responses and usage billing
+  without managing GPU hardware. SLA and multi-tenant isolation details remain unverified.
+inspiration_en: 'Trend: inference-layer valuations doubled YoY; multi-model routing is shifting from single-cloud
+  lock-in to open infrastructure. Entry: wrap Together AI''s routing into vertical compliance layers (healthcare,
+  finance audit), selling audit-ready deployment results rather than raw API access.'
 priority_review: false
-project_type: new_application
-industries: []
-industries_en: []
-jobs: []
-jobs_en: []
-regions: []
-regions_en: []
+project_type: ai_transformation
+industries:
+- 技术基础设施
+- 人工智能
+industries_en:
+- Technology Infrastructure
+- Artificial Intelligence
+jobs:
+- ML 工程师
+- AI 平台架构师
+- DevOps 工程师
+jobs_en:
+- ML Engineers
+- AI Platform Architects
+- DevOps Engineers
+regions:
+- 美国
+- 全球
+regions_en:
+- United States
+- Global
 open_source: false
 url: https://www.together.ai/
 canonical_url: https://together.ai
@@ -31,7 +46,7 @@ summary: Named to Madrona's 2026 Intelligent Applications 40 (Enabler stage). To
   routing outstrips supply, and although all well-funded there is not yet one clear winner pulling away.
 first_seen: '2026-08-31T15:00:01+00:00'
 last_seen: '2026-11-23T02:45:56Z'
-status: pending_filter
+status: watching
 sources:
 - ia40
 - marketfeeds

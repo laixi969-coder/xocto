@@ -1,0 +1,56 @@
+- id: req-initial-nanolize-2026-12-13
+  project_slug: nanolize
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的具体任务是：把大型代码库压缩到 LLM 上下文窗口内且不丢关键行为。旧做法是手动裁剪或 RAG 分块，痛点是耗时、易遗漏、token 成本高。产品说明已还原输入（整仓）、动作（AI
+      压缩 + 行为筛选）、交付（精简可运行仓库），结构上成立。行为等价性是否形式化验证仍待核验，属于工作流结构推理。
+    evidence_ids:
+    - ev-57376819da79b052
+    - ev-42ab9970423aeb90
+  - gate: consensus
+    status: supported
+    reason: NVlabs 发布后 9 天 star 从 275 增至 1,030（约 4 倍），62 fork、17 open issue、独立 Discord 社区，表明开发者群体已主动试用并讨论，非单纯曝光驱动。
+    evidence_ids:
+    - ev-57376819da79b052
+    - ev-4a526c846574dcc0
+    - ev-a80f88292661ca9a
+    - ev-adfd648a023cc5fa
+    - ev-6b78c558797cd5fc
+    - ev-42ab9970423aeb90
+  - gate: model
+    status: insufficient
+    reason: 当前为开源免费工具，无定价页或企业版。买方可能是节省推理 token 成本的工程团队，但公开材料未出现 SaaS 收费、按压缩行数计价或企业授权等付费路径。这是判断而非已验证事实；若长期无商业化，则价值停留在开发者个人省时层面。
+    evidence_ids:
+    - ev-42ab9970423aeb90
+  - gate: truth
+    status: insufficient
+    reason: 「保留所有（已选）行为」中 selected 一词是限定条件，未说明行为等价性通过何种验证（形式化测试、模糊测试或启发式匹配）。17 个 open issue 中是否有行为回归报告未知。压缩至「约一半」是粗略指标，无公开基准测试。交付的确定性尚未被独立复现。
+    evidence_ids:
+    - ev-adfd648a023cc5fa
+    - ev-42ab9970423aeb90
+  next_validation: 查看 Nanolize 仓库的 CI/CD 流程与行为等价性测试框架（是否含 property-based testing 或 fuzzing 对比原始仓库），以及
+    17 个 open issue 中是否存在压缩后行为回归的报告，以判断「保留行为」承诺的可靠性。
+  market: ''
+  job: 开发者或工程团队在将大型代码仓库交给 AI 编码助手（如 Copilot、Cursor、Claude Code）前，需要把代码裁剪到上下文窗口内，否则只能手动截取文件或接受部分模块不被模型看到。
+  job_en: Developers or engineering teams preparing a large codebase for an AI coding assistant (Copilot,
+    Cursor, Claude Code) must trim code to fit the context window; otherwise they manually excerpt files
+    or accept that parts of the project are invisible to the model.
+  pain: 手动裁剪代码库既耗时又容易遗漏关键行为路径；用 RAG 分块检索则丢失全局结构，模型生成的补丁在跨模块依赖上出错。token 成本随上下文线性增长，大型项目每次推理都昂贵。
+  pain_en: Manually trimming a codebase is slow and easily drops critical behavior paths; RAG chunking
+    loses global structure, so model-generated patches break on cross-module dependencies. Token cost
+    scales linearly with context, making every inference on a large project expensive.
+  current_alternative: 手动删除死代码与注释、用 Tree-sitter 做粗粒度分块、或在 IDE 中只打开相关文件让助手「猜」其余部分。没有自动化且带行为等价验证的方案。
+  current_alternative_en: Manually removing dead code and comments, coarse-grained Tree-sitter chunking,
+    or opening only relevant files in the IDE and letting the assistant guess the rest. No automated solution
+    with behavioral-equivalence checking exists.
+  usage_reason: 推断：相较手动裁剪或 RAG 分块，Nanolize 一次性输出经过行为筛选的压缩仓库，开发者不必逐文件判断哪些可删，也不必接受分块后丢失跨模块依赖；因此需要把百万行级项目交给
+    LLM 的团队会优先选用它。目前缺少留存与复购证据，无法确认是否已嵌入日常 CI 流程。
+  usage_reason_en: 'Inferred: versus manual trimming or RAG chunking, Nanolize outputs a behavior-screened
+    compressed repo in one pass, so developers skip file-by-file deletion decisions and avoid losing cross-module
+    dependencies. Teams needing to hand multi-million-line projects to an LLM are the likely adopters.
+    No retention or repeat-use evidence yet; unclear if it is in daily CI.'

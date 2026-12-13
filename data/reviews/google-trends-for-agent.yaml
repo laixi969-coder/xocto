@@ -1,0 +1,49 @@
+- id: req-initial-google-trends-for-agent-2026-12-13
+  project_slug: google-trends-for-agent
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 解决 agent 开发者查关键词日搜索量时 pytrends 接口不稳定、相对指数不可直接用于决策的痛点；产品通过 59 个 Ads 锚点校准输出绝对值，交付可核对的数值。买方为
+      agent 开发者或内容/SEO 团队，具体付费路径尚未公开。
+    evidence_ids:
+    - ev-5a9300069e5b328f
+    - ev-2df92946bea39da3
+  - gate: consensus
+    status: insufficient
+    reason: star 从 362 增至 585 表明开发者社区有采用信号，但无用户评价、客户案例或持续使用数据；收藏增长不等于持续留在工作流。
+    evidence_ids:
+    - ev-2ea97937ef937c16
+    - ev-5a9300069e5b328f
+  - gate: model
+    status: insufficient
+    reason: MIT 开源、未见定价页或商业模式说明；推断买方为需要稳定搜索量 API 的内容或 SEO 团队，但无公开付费证据。这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-5a9300069e5b328f
+  - gate: truth
+    status: supported
+    reason: 校准机制（59 个 Google Ads 锚点）可核验，CLI/MCP 接口可复现；风险在于 Google Ads 数据本身随时间漂移，长期精度需持续监控。
+    evidence_ids:
+    - ev-5a9300069e5b328f
+  next_validation: 检查仓库 issue 与 discussion 中是否出现用户报告的校准偏差、持续使用反馈或 SaaS 部署文档
+  market: ''
+  job: 构建 AI agent 或自动化工作流的开发者，在内容选题、SEO 监控或广告投放决策节点，需要查询特定关键词的日搜索量并让 agent 据此自动调整策略
+  job_en: Developers building AI agents or automation workflows who, at content-planning, SEO-monitoring,
+    or ad-spend decision points, need to look up daily keyword search volume and let the agent adjust
+    strategy accordingly
+  pain: 旧工具 pytrends 抓取 Google Trends 接口频繁失效，且返回 0-100 相对指数无法直接驱动投放预算或内容优先级判断，开发者需手动交叉验证或在崩溃后硬编码兜底值
+  pain_en: The old pytrends scraper for Google Trends breaks frequently, and its 0-100 relative index
+    cannot directly drive ad-budget or content-priority decisions, forcing developers to cross-check manually
+    or hard-code fallback values
+  current_alternative: 手动在 Google Trends 网页端查趋势、使用 Ahrefs 或 Semrush 付费数据、或接受 pytrends 间歇性崩溃后硬编码兜底值
+  current_alternative_en: Manually checking the Google Trends web UI, paying for Ahrefs or Semrush data,
+    or hard-coding fallback values after pytrends intermittently crashes
+  usage_reason: 相较 pytrends 的间歇性崩溃与相对指数，本项目通过 59 个 Google Ads 锚点校准输出绝对搜索量，减少了开发者手动交叉验证搜索量这一步，使 agent 可将数值直接写入投放或选题决策链；推断：正在搭建
+    SEO 或内容 agent 的团队会优先接入，但目前无留存或复购证据
+  usage_reason_en: 'Compared to pytrends breakage and relative indices, this project calibrates via 59
+    Google Ads anchors to output absolute volume, removing the manual cross-validation step so agents
+    can feed numbers directly into ad or content decisions. Inference: teams building SEO or content agents
+    would adopt it first, but no retention or repeat-use evidence exists yet'

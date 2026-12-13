@@ -1,6 +1,6 @@
 ---
 slug: unigens-amaretti-ai-modules-can-now-run-googles-gemma-4-12b
-name: Unigen’s Amaretti AI Modules Can Now Run Google’s Gemma 4 12B Model in Under 10 Watts
+name: Unigen Amaretti
 builder: ''
 category: ''
 summary_zh: ''
@@ -22,7 +22,7 @@ summary: Unigen’s Amaretti AI Modules Can Now Run Google’s Gemma 4 12B Model
   News
 first_seen: '2026-12-13T09:41:33Z'
 last_seen: '2026-12-13T09:41:33Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -33,7 +33,7 @@ sightings:
   kind: news
 ---
 
-# Unigen’s Amaretti AI Modules Can Now Run Google’s Gemma 4 12B Model in Under 10 Watts
+# Unigen Amaretti
 
 Unigen’s Amaretti AI Modules Can Now Run Google’s Gemma 4 12B Model in Under 10 Watts The Detroit News
 

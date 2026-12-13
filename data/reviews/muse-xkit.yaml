@@ -1,0 +1,48 @@
+- id: req-initial-muse-xkit-2026-12-13
+  project_slug: muse-xkit
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 凭证管理是 agent 数据管线的具体痛点，旧行为（申请密钥/维护 Cookie/修爬虫）清晰，不解决的代价是每次 X 端策略变化都要返工。
+    evidence_ids:
+    - ev-9979f4489005a2fc
+    - ev-712e56e4db6ce4d6
+    - ev-9335830314c3c79a
+  - gate: consensus
+    status: supported
+    reason: 三天内星数 156→334 显示开发者社区正在采用；X API 限制是公认痛点，问题感知无需额外教育。
+    evidence_ids:
+    - ev-9979f4489005a2fc
+    - ev-712e56e4db6ce4d6
+    - ev-9335830314c3c79a
+  - gate: model
+    status: insufficient
+    reason: 当前为免费开源工具包，无定价页或付费路径；买方可能是下游 SaaS 或 agent 部署方，但公开材料未披露任何收费或采购行为，这是判断不是已验证事实。
+    evidence_ids:
+    - ev-9335830314c3c79a
+  - gate: truth
+    status: supported
+    reason: 仅用 Python 标准库、无外部依赖，交付确定性高；风险在于 X 端反爬策略变化可能使读取方法失效，属技术边界而非安全问题。
+    evidence_ids:
+    - ev-712e56e4db6ce4d6
+    - ev-9335830314c3c79a
+  next_validation: 该工具包 issue 与 discussion 中是否出现用户报告 X 端策略变化导致读取失败、或出现按量付费的 SaaS 封装案例，判断商业模式是否成型。
+  market: ''
+  job: 构建需要读取 X 帖文、评论或热搜的 AI agent 的开发者，在部署数据管线时需要处理 API 密钥申请、Cookie 过期、接口版本变更等凭证维护工作
+  job_en: Developers building AI agents that need to read X posts, comments, or trends must handle API
+    key provisioning, cookie expiry, and endpoint version changes when deploying data pipelines
+  pain: 官方 API 有付费层级和速率限制；Cookie 方案频繁失效需要反复修复；每个 agent 部署都要单独维护一套凭证
+  pain_en: Official API has paid tiers and rate limits; cookie-based scrapers break frequently; each agent
+    deployment requires separate credential maintenance
+  current_alternative: X 官方付费 API、基于 Cookie 的自建爬虫、或第三方数据代理
+  current_alternative_en: X official paid API, custom cookie-based scrapers, or third-party data proxies
+  usage_reason: 推断：相较需要申请密钥或维护 Cookie 的旧做法，该工具包仅用 Python 标准库即可读取多语言帖文与趋势，去掉凭证申请与维护这一整步，因此不想为数据读取层单独维护鉴权模块的
+    agent 开发者会选择它。尚缺持续使用与留存证据。
+  usage_reason_en: 'Inferred: compared to the old approach of provisioning API keys or maintaining cookies,
+    this toolkit reads multi-language posts and trends using only the Python standard library, eliminating
+    the entire credential provisioning and maintenance step, so agent developers who do not want to maintain
+    a separate auth module would choose it. No sustained-use or retention evidence yet.'

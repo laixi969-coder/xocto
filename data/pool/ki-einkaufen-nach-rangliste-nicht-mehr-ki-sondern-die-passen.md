@@ -22,7 +22,7 @@ summary: 'KI einkaufen nach Rangliste? Nicht mehr KI, sondern die passende KI: W
   Xpert.Digital - Konrad Wolfenstein'
 first_seen: '2026-12-13T09:41:33Z'
 last_seen: '2026-12-13T09:41:33Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

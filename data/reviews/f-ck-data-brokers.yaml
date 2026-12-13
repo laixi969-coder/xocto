@@ -1,0 +1,46 @@
+- id: req-initial-f-ck-data-brokers-2026-12-13
+  project_slug: f-ck-data-brokers
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 数据经纪商已超 50 家可识别主体，手动清退每周期需数小时且新经纪商不断出现使清单失效；脚本将重复劳动压缩为单次命令执行，痛点刚性、交付路径（请求已发出）明确。
+    evidence_ids:
+    - ev-cf3811dadf273fdc
+  - gate: consensus
+    status: supported
+    reason: 2.5 周内 star 从 0 增长至 5,496，近 5 天日增 46–244 星且无单日爆发，表明持续采用而非一次性好奇；但 star 不等于复跑频率，缺少留存证据。
+    evidence_ids:
+    - ev-e697bc1c352d9c88
+    - ev-cf3811dadf273fdc
+  - gate: model
+    status: insufficient
+    reason: 项目完全免费开源，无定价页、无托管服务、无付费路径；买方可能是需合规清退记录的中小企业，但公开材料未展示任何收费尝试。此为判断，非已验证事实。
+    evidence_ids:
+    - ev-cf3811dadf273fdc
+  - gate: truth
+    status: insufficient
+    reason: 经纪商前端表单与入口频繁变更（29 个 open issues 暗示维护压力），脚本能否持续成功提交取决于各经纪商稳定性；请求已发送不等于数据已删除，最终确认仍需人工逐家核验。
+    evidence_ids:
+    - ev-cf3811dadf273fdc
+  next_validation: 检查仓库近 30 天 commit 频率与 open issues 关闭率（反映脚本是否持续跟进经纪商前端变更）；若 issues 长期未关闭则交付确定性下降。
+  market: ''
+  job: 关注数据隐私的个人用户或小型企业主，在发现自身信息被 50 余家数据经纪商公开后，需逐一访问各经纪商网站、填写退出表单并等待 2–6 周确认邮件，单次全流程耗时数小时且新经纪商不断出现导致清单失效。
+  job_en: Privacy-conscious individuals or small business owners whose data is listed on 50+ brokers must
+    visit each broker's site, fill opt-out forms, and wait 2–6 weeks for confirmation emails; a full cycle
+    takes hours and new brokers keep invalidating the list.
+  pain: 手动清退流程极度繁琐：每家经纪商表单不同、入口隐蔽、确认周期长，且新经纪商持续出现；付费替代（DeleteMe、Incogni 等）月费 3–7 美元仍依赖人工逐家跟进确认。
+  pain_en: 'Manual opt-out is extremely tedious: each broker has different forms, hidden entry points,
+    long confirmation cycles, and new brokers keep appearing; paid alternatives ($3–7/mo) still require
+    manual per-broker follow-up.'
+  current_alternative: 手动逐一访问经纪商网站填表，或订阅 DeleteMe / Incogni 等付费清除服务（月费 3–7 美元），仍由人工跟踪每家确认状态。
+  current_alternative_en: Manually visiting each broker site to fill forms, or subscribing to paid removal
+    services like DeleteMe / Incogni ($3–7/mo), still tracking each confirmation manually.
+  usage_reason: 相较手动填表或付费订阅，该脚本一次运行即向 50 余家经纪商批量发送标准化删除请求，将数小时手工操作压缩至分钟级；因免费且无月费，对不愿支付 3–7 美元/月服务的用户构成直接替代。推断：脚本本身不追踪确认状态，用户仍需自行核验各经纪商是否真正完成删除。
+  usage_reason_en: 'Versus manual form-filling or paid subscriptions, the script batch-sends standardized
+    deletion requests to 50+ brokers in one run, compressing hours of work to minutes; being free and
+    subscription-free, it directly substitutes for users unwilling to pay $3–7/mo. Inference: the script
+    does not track confirmation status, so users must verify actual deletion per broker.'

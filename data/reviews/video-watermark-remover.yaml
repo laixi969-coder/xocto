@@ -1,0 +1,49 @@
+- id: req-initial-video-watermark-remover-2026-12-13
+  project_slug: video-watermark-remover
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决短剧/视频出海团队拿到含平台水印和硬字幕成片后无法直接重新剪辑分发的刚性痛点；替代旧流程是剪辑师在AE里逐帧手动擦除，耗时且不可批量。买方在材料中未明确，自托管开源模式下付费方可能是MCN内容团队。
+    evidence_ids:
+    - ev-f25ca20921bfe99e
+    - ev-b4b2ea86075107b0
+  - gate: consensus
+    status: supported
+    reason: 5天内star从796涨至1,091且open issues归零，说明有真实使用群体在部署和反馈；但star和fork属关注度指标，未证明已进入批量生产工作流或产生付费。
+    evidence_ids:
+    - ev-f25ca20921bfe99e
+    - ev-12d466169cc6b6cc
+    - ev-b4b2ea86075107b0
+  - gate: model
+    status: insufficient
+    reason: 开源免费，材料中无定价页、付费托管版或企业授权信息；推断MCN团队会按处理集数付费以省去剪辑师人工，但此判断未获公开数据支撑。
+    evidence_ids: []
+  - gate: truth
+    status: supported
+    reason: 视频修复去水印是成熟技术，工具针对已知平台水印模式调参；31语种配音扩展了交付边界。风险点：平台水印移除可能触及内容归属或平台条款，工具未说明合规边界。
+    evidence_ids:
+    - ev-f2ca6ac7e10c583b
+    - ev-b4b2ea86075107b0
+  next_validation: 检查 erasevid.com 是否上线付费托管版或企业授权定价页，以及仓库 README 或 issue 区是否出现 MCN/短剧团队的实际部署案例与批量处理反馈。
+  market: ''
+  job: 中国短剧/短视频MCN的后期剪辑师，拿到含抖音平台水印和硬字幕的成片，需逐帧在After Effects或DaVinci里手动擦除，再重新加目标语言字幕，才能上传YouTube或TikTok海外版。
+  job_en: Post-production editors at Chinese short-drama or video MCNs receive finished clips with Douyin
+    platform watermarks and hardcoded subtitles; they must manually erase them frame-by-frame in After
+    Effects or DaVinci Resolve, re-subtitle in the target language, then upload to YouTube or TikTok overseas.
+  pain: 单条视频手动擦除需数分钟到数小时，100集短剧系列的后处理成为出海瓶颈；现有工具去不干净或留痕迹，平台要求无水印才能正常分发和变现。
+  pain_en: Manual erasing takes minutes to hours per clip; for a 100-episode series, post-production becomes
+    the cross-border bottleneck. Existing tools leave artifacts or fail on complex backgrounds, and platforms
+    require clean footage for proper distribution and monetization.
+  current_alternative: 剪辑师在AE/DaVinci里逐帧画蒙版做inpainting，或容忍水印直接发布（损失变现），或用一次性去水印小工具（批量差、痕迹重）。
+  current_alternative_en: Editors manually mask and inpaint frame-by-frame in AE/DaVinci, or accept the
+    watermark and lose monetization, or use one-off remover tools that handle batches poorly and leave
+    visible artifacts.
+  usage_reason: 推断：相比逐帧手动擦除，本工具用修复模型批量处理，将单条视频后处理从小时级压到分钟级，并直接输出可上传的干净片；MCN内容运营在月产50集以上时会选择自托管部署以控制单条成本。缺少留存与复购数据，无法确认已长期嵌入工作流。
+  usage_reason_en: 'Inference: vs. frame-by-frame manual erasing, this tool batch-processes via inpainting
+    models, cutting per-clip post-production from hours to minutes and outputting upload-ready clean footage;
+    MCN content-ops teams producing 50+ episodes/month would choose self-hosted deployment to control
+    per-video cost. No retention or repeat-use data confirms long-term workflow adoption.'

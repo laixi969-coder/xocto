@@ -1,0 +1,44 @@
+- id: req-initial-geomeshy-2026-12-13
+  project_slug: geomeshy
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是游戏开发中小团队 3D 资产制作的具体瓶颈：手动建模加 UV 加拓扑清理耗时且依赖 GPU；产品用 AI 代理输出 mesh 代码直接跳过这三步。
+    evidence_ids:
+    - ev-d4189d9dda3f67cd
+  - gate: consensus
+    status: insufficient
+    reason: 开源仓库 191 星标说明有一定社区关注，但无定价、客户案例或持续采用数据，无法判断是否进入团队实际工作流。
+    evidence_ids:
+    - ev-d4189d9dda3f67cd
+  - gate: model
+    status: insufficient
+    reason: 未披露定价或付费路径；这是判断而非已验证事实，可能走开源加商业版或按件计费，但公开材料中无依据。
+    evidence_ids:
+    - ev-d4189d9dda3f67cd
+  - gate: truth
+    status: insufficient
+    reason: 无公开部署文档、输出 mesh 的引擎导入演示或用户实测反馈；
+    evidence_ids:
+    - ev-d4189d9dda3f67cd
+  next_validation: 官方仓库中是否出现引擎兼容性测试文档、输出 mesh 的引擎导入演示视频、或早期用户公开的部署反馈
+  market: ''
+  job: 独立游戏工作室或 3D 美术在制作关卡道具、角色模型时，需要产出可直接导入 Unity/Unreal 的游戏就绪网格；过去用 Blender 手动建模加 UV 展开，耗时数小时且依赖 GPU
+    工作站
+  job_en: Independent game studios or 3D artists producing level props and character models need engine-ready
+    meshes importable into Unity/Unreal; the old workflow meant hours in Blender with manual modeling,
+    UV unwrapping, and GPU workstations
+  pain: 建模、UV、拓扑清理各占数小时，小团队没有专职美术时 3D 资产成为瓶颈；GPU 依赖限制了远程协作和低成本制作
+  pain_en: Modeling, UV unwrapping, and topology cleanup each take hours; small teams without dedicated
+    artists hit 3D assets as a bottleneck; GPU requirement limits remote collaboration and low-cost production
+  current_alternative: Blender 手动建模加手动 UV 加引擎导入调试，或外包给自由 3D 美术按件计费
+  current_alternative_en: Manual modeling in Blender plus manual UV plus engine import debugging, or outsourcing
+    to freelance 3D artists on a per-asset basis
+  usage_reason: 推断：相较 Blender 流程，GeoMeshy 用 AI 代理直接输出 mesh 代码，省去手动建模、UV 和拓扑清理三步，小团队无需 GPU 即可在笔记本上产出引擎就绪网格；具体交付质量和引擎兼容性尚无公开案例证实
+  usage_reason_en: 'Inferred: compared to the Blender workflow, GeoMeshy''s AI agents output mesh code
+    directly, removing manual modeling, UV, and topology cleanup; small teams can produce engine-ready
+    meshes on a laptop without a GPU. Delivery quality and engine compatibility lack public case evidence.'

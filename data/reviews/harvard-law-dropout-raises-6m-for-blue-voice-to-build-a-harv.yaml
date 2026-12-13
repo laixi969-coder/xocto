@@ -74,3 +74,51 @@
   usage_reason: 融资 600 万美元表明投资者看好，但实际采用和付费证据未披露。
   usage_reason_en: Raising $6M indicates investor confidence, but actual adoption and payment evidence
     are undisclosed.
+- id: req-initial-harvard-law-dropout-raises-6m-for-blue-voice-to-build-a-harv-2026-12-13
+  project_slug: harvard-law-dropout-raises-6m-for-blue-voice-to-build-a-harv
+  level: initial
+  reviewed_at: '2026-09-02T00:14:57Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是执法现场政策即时查询这一刚性任务：officer 在数秒内判断逮捕、搜查或使用武力是否合规，不合规即触发诉讼。现有替代（背诵手册、呼叫主管、事后法务复核）在时间和成本上都有明确瓶颈。$6M
+      融资和「Harvey for police」定位印证问题结构成立。
+    evidence_ids:
+    - ev-0ad74478edb3f8f4
+  - gate: consensus
+    status: insufficient
+    reason: $6M 融资表明投资方认可方向，但公开材料中未见试点警局数量、实际部署 officer 人数或用户留存数据，持续采用尚无法确认。
+    evidence_ids:
+    - ev-0ad74478edb3f8f4
+  - gate: model
+    status: supported
+    reason: 买方结构清晰：市政/州级警局及其法务、培训部门，按部门年费或按 officer 席位收费。这是基于机构产品性质的判断，非已验证事实；公开材料中未见定价页。
+    evidence_ids:
+    - ev-0ad74478edb3f8f4
+  - gate: truth
+    status: insufficient
+    reason: 安全关键场景（使用武力）中 AI 指引的准确性指标、幻觉控制机制、责任归属框架均未在公开材料中披露；人工确认边界（officer 最终决策权）仅从产品定位推断，未获官方说明。
+    evidence_ids:
+    - ev-0ad74478edb3f8f4
+  next_validation: 官方部署文档或首个试点警局案例：确认已接入部门数量、政策条目覆盖范围、AI 指引与最终执法决策的一致性指标，以及安全事故或诉讼免责条款。
+  market: ''
+  job: 一线警务人员在执行逮捕、搜查、使用武力或交通拦截时，需要即时查阅本部门适用的政策条文和操作规范，以做出合规执法决策并留存记录。
+  job_en: Front-line officers, during arrests, searches, use-of-force incidents, or traffic stops, need
+    immediate access to their department's applicable policy text and operational protocols to make compliant
+    decisions and document them.
+  pain: 政策手册动辄数百页，现场判断窗口极短；依赖记忆易出错，请示排班主管耗时且不一定在场；一次政策误用可能引发数百万美元诉讼赔偿和民事权利索赔，事后法务逐案复核成本极高。
+  pain_en: Policy manuals run hundreds of pages while on-scene judgment windows are seconds; memory is
+    unreliable, supervisor calls are slow, and a single misapplied policy can trigger multi-million-dollar
+    liability and civil-rights claims, making post-incident legal review extremely costly.
+  current_alternative: 背诵政策手册、现场呼叫值班主管或法务顾问、事后由部门法律顾问逐条复核执法录像和文书。
+  current_alternative_en: Memorizing policy manuals, calling the on-duty supervisor or legal advisor on
+    scene, and post-incident clause-by-clause review of body-camera footage and reports by department
+    counsel.
+  usage_reason: 推断：相较旧做法，Blue Voice 在执法现场接收情境描述并即时返回本部门适用条款，减少 officer 在高压情境下翻找手册或等待上级答复的环节，降低政策误用导致的诉讼风险；部门法务因此减少事后逐案复核工作量。具体付费意愿和部署规模仍待核验。
+  usage_reason_en: 'Inferred: compared with the old workflow, Blue Voice accepts a scenario description
+    on scene and returns the department''s applicable clauses in real time, cutting the step of flipping
+    through manuals or waiting for a supervisor during high-pressure encounters and reducing litigation
+    risk from policy misapplication; department counsel then spends less time on case-by-case post-incident
+    review. Actual willingness to pay and deployment scale remain unverified.'

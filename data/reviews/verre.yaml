@@ -1,0 +1,46 @@
+- id: req-initial-verre-2026-12-13
+  project_slug: verre
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 解决多智能体开发者在独立 CLI 间切换与远程干预缺失的痛点；痛点具体、频率高，旧替代为手动终端切换。买方为开发者个人，付费路径未披露。
+    evidence_ids:
+    - ev-297539feef75b6f1
+    - ev-e764fb581a9f71a4
+  - gate: consensus
+    status: insufficient
+    reason: 星标 4 天增长约 37，社区讨论热度低，未见付费、客户案例或持续采用数据，共识尚未形成。
+    evidence_ids:
+    - ev-4543c6a6d7798ae4
+    - ev-31f17afbe6c43143
+  - gate: model
+    status: insufficient
+    reason: 未见定价页或收费模式；开源分发降低付费门槛，to C 订阅或 to B 团队版均为推断，未验证。
+    evidence_ids:
+    - ev-845afa3f6640b530
+  - gate: truth
+    status: supported
+    reason: 14 MB 原生二进制、零注入、22 款智能体接入与移动端远程为仓库明确声明，交付闭环可复现；智能体权限与安全边界未展开。
+    evidence_ids:
+    - ev-5b971fc65de5d6b4
+    - ev-297539feef75b6f1
+  next_validation: 官方仓库是否发布定价说明或团队版文档，以及 4 周后星标增速与 issue 活跃度是否维持，可判断是否从个人工具走向团队采用。
+  market: ''
+  job: 同时运行 3 款以上编码智能体的开发者，需在多个独立终端间切换对话、提交任务并查看进度；部分场景希望离开电脑后仍能从手机远程干预正在执行的智能体。
+  job_en: Developers running three or more coding agents must switch between separate terminals to chat,
+    submit tasks, and check progress; some need to remotely steer running agents from a phone.
+  pain: 每款智能体有独立 CLI 界面，上下文与进度分散在不同窗口，切换成本高；离开工位后无法及时干预正在执行的智能体，只能等回来或 SSH 登录。
+  pain_en: Each agent has its own CLI; context and progress are scattered across windows, making switching
+    costly. Once away from the desk, developers cannot intervene with running agents in time.
+  current_alternative: 在多个终端标签页中分别运行各智能体 CLI，手动切换窗口；远程场景依赖 SSH 或放弃干预，直到回到电脑前。
+  current_alternative_en: Run each agent in separate terminal tabs, manually switching windows; for remote
+    scenarios, rely on SSH or stop intervening until back at the desk.
+  usage_reason: 推断：Verre 将 22 款智能体收进同一原生窗口，免去反复打开不同 CLI 的切换动作；移动端远程功能让开发者离开电脑后仍能下达指令或查看进度，因此多智能体用户和远程工作者有选择它的动机。尚无留存、复购或持续使用证据支持其已长期嵌入工作流。
+  usage_reason_en: 'Inferred: Verre consolidates 22 agents into one native window, removing the cost of
+    switching between separate CLIs; mobile remote lets developers steer agents after leaving the desk,
+    giving multi-agent users and remote workers a reason to adopt it. No retention or repeat-use evidence
+    yet.'

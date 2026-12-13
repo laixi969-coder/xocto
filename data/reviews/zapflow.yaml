@@ -1,0 +1,47 @@
+- id: req-initial-zapflow-2026-12-13
+  project_slug: zapflow
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 产品替代了 WhatsApp 聊天加表格加手动对账加日历四件套的具体旧流程，痛点刚性（漏单即丢钱），交付闭环确定：消息进、代理分流、看板推进、Pix 确认、排期锁定。
+    evidence_ids:
+    - ev-12e7cddefdf587b8
+  - gate: consensus
+    status: supported
+    reason: 开源活跃度 11 天内从 439 星增至 534 星，无一次性曝光，社区持续爬升，说明巴西小商户圈层有真实采用意愿。
+    evidence_ids:
+    - ev-12e7cddefdf587b8
+    - ev-439233c0468fcf4d
+  - gate: model
+    status: insufficient
+    reason: 当前开源免费，未见公开定价页或付费托管层；收入模式可能为按接待客户计次或托管订阅，属推断，尚未在公开材料中核验。
+    evidence_ids:
+    - ev-12e7cddefdf587b8
+  - gate: truth
+    status: supported
+    reason: 价值在流程整合而非模型能力，AI 代理可替换为任意 LLM；核心交付（分流、看板、Pix 确认、排期）可确定性执行，无模型壁垒。
+    evidence_ids:
+    - ev-12e7cddefdf587b8
+  next_validation: 检查 Zapflow 仓库是否新增付费托管版或按量计费文档，以及 issue 讨论区是否出现多商户部署与留存反馈。
+  market: ''
+  job: 巴西独立小商户（单店或家庭作坊）每天在 WhatsApp 里手动回复数十条客户咨询、在电子表格中更新订单状态、逐笔核对 Pix 到账，重复操作占去大半工时。
+  job_en: Brazilian solo or family-run micro-merchants spend most of their day manually replying to dozens
+    of WhatsApp inquiries, updating order status in spreadsheets, and reconciling Pix payments one by
+    one.
+  pain: 每条咨询都要人工回，每个订单状态要手动搬，每笔 Pix 要逐笔对账；旺季积压严重，漏单和延迟回复直接丢客户。
+  pain_en: Every inquiry needs a human reply, every order status is manually copied, every Pix receipt
+    is reconciled one at a time; during peaks messages pile up and slow responses cost customers.
+  current_alternative: WhatsApp 原生对话加电子表格记单，手动截图确认 Pix 到账，日历应用排预约，四样工具各管一段，靠店主本人串接。
+  current_alternative_en: Native WhatsApp chat plus a spreadsheet for orders, manual screenshots to confirm
+    Pix receipts, and a calendar app for appointments—four tools stitched together by the owner.
+  usage_reason: Zapflow 把回复、跟单、收款、排期收进一个界面，AI 代理先接住重复咨询并分流，店主只处理升级件；相比四件套手动串，省掉的是复制状态、逐笔对账、手动排期三步重复操作。推断：日均咨询超过
+    20 条且已因漏单丢过客户的店主会选择部署，但尚无公开留存或复购数据。
+  usage_reason_en: 'Zapflow folds reply, pipeline, payment, and scheduling into one screen; AI agents
+    absorb repeat inquiries so the owner only escalates. Versus the four-tool manual chain it removes
+    copy-status, reconcile-payments, and manual-scheduling steps. Inferred: a merchant with 20+ daily
+    inquiries who has lost customers to missed messages will deploy it, though no public retention or
+    repeat-use data exists yet.'

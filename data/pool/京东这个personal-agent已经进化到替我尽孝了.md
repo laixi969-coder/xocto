@@ -21,7 +21,7 @@ canonical_url: https://qbitai.com/2026/12/516677.html
 summary: 把自家生态整闭环了…
 first_seen: '2026-12-13T09:41:22Z'
 last_seen: '2026-12-13T09:41:22Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

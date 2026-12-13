@@ -23,7 +23,7 @@ summary: AblitModels is a unified AI API platform providing access to multiple A
   AI applications, agents, and custom workflows.
 first_seen: '2026-12-12T11:52:09Z'
 last_seen: '2026-12-13T09:40:55Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

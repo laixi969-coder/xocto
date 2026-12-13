@@ -1,0 +1,46 @@
+- id: req-initial-town-2026-12-13
+  project_slug: town
+  level: initial
+  reviewed_at: '2026-12-09T06:46:54Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它解决什么需求、什么痛点无法从现有材料中具体写出；仅知产品形态为 AI 助手，具体任务、旧流程与不采用的代价均缺失。买方亦未公开。
+    evidence_ids:
+    - ev-29825bfe3b8d9654
+    - ev-1d0a625a476c102c
+  - gate: consensus
+    status: insufficient
+    reason: $108M B 轮与独角兽估值证明投资人共识，但无用户端采用数据、客户案例或持续使用证据可归因到具体功能。
+    evidence_ids:
+    - ev-1d0a625a476c102c
+    - ev-0392cf1418336759
+  - gate: model
+    status: insufficient
+    reason: 公开材料未出现定价页、收费模式或付费路径；无法判断钱来自 to C 还是 to B，也不存在按结果收费的证据。此为判断缺口，非需求不成立。
+    evidence_ids:
+    - ev-1d0a625a476c102c
+  - gate: truth
+    status: insufficient
+    reason: 未公开产品交付界面、输出格式或人工确认边界，无法核验承诺能否确定性兑现。
+    evidence_ids:
+    - ev-bc7beaf65efd08d4
+  next_validation: Town 官网产品页或定价页中是否出现具体使用场景、目标用户描述与按量/按结果计价的收费项；同时检索 2026 年 Q4 是否有客户案例或部署文档公开。
+  market: ''
+  job: Town 被描述为 AI 助手，但公开材料未指明由哪类用户在何种情境下处理什么材料、完成什么任务。旧金山总部与 B 轮规模暗示存在具体工作场景，但尚未在可引用证据中还原。
+  job_en: Town is described as an AI assistant, but public materials do not identify which user, in what
+    situation, processing what material, to complete what task. The SF headquarters and Series B size
+    imply a specific workflow, but it has not been reconstructed in citable evidence.
+  pain: 未明确。AI 助手标签意味着用户面临某项无法高效完成的任务，但具体痛点、频率与不解决的后果在公开材料中缺失。
+  pain_en: Unspecified. The AI assistant label implies users face a task they cannot complete efficiently,
+    but the specific pain point, frequency, and cost of inaction are absent from public materials.
+  current_alternative: 未知。由于 Town 的具体使用场景未公开，无法识别其替代的手工流程或既有工具。
+  current_alternative_en: Unknown. Because Town's specific use case is not publicly documented, the manual
+    workflow or existing tool it replaces cannot be identified.
+  usage_reason: 无法判定。1.08 亿美元 B 轮表明投资人认可其产品价值（推断：存在具体场景正在被解决），但公开材料未记录用户选择 Town 而非替代方案的原因，也未提供留存或复购证据。缺少用户反馈或客户案例这一环。
+  usage_reason_en: 'Cannot be determined. The $108M Series B indicates investor conviction (inference:
+    a specific use case is being solved), but public materials do not document why users choose Town over
+    alternatives, nor provide retention or repeat-use evidence. The user feedback or customer case link
+    is missing.'

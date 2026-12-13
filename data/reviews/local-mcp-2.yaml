@@ -1,0 +1,42 @@
+- id: req-initial-local-mcp-2-2026-12-13
+  project_slug: local-mcp-2
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 能描述它解决多 agent 通信层问题，但买方是谁、愿意付多少钱不清楚，属于开发者零件而非面向终端用户的交付
+    evidence_ids:
+    - ev-d3134a4cc4312fa3
+  - gate: consensus
+    status: insufficient
+    reason: 210 星属早期信号，无社区讨论深度、采用案例或环比增长可佐证持续使用
+    evidence_ids:
+    - ev-d3134a4cc4312fa3
+  - gate: model
+    status: insufficient
+    reason: 开源项目，无定价页，付费路径不明；判断而非已验证事实
+    evidence_ids:
+    - ev-d3134a4cc4312fa3
+  - gate: truth
+    status: insufficient
+    reason: 无实际部署案例或可复现实测，交付确定性未验证
+    evidence_ids:
+    - ev-d3134a4cc4312fa3
+  next_validation: 官方仓库 issue 或 discussion 区是否出现企业用户部署反馈与隧道实测记录
+  market: ''
+  job: AI 应用开发者在本地或远程运行多个 AI agent，需要统一的无状态通信层与跨平台隧道连接它们时，打开该项目
+  job_en: AI application developers running multiple agents locally or remotely who need a unified stateless
+    communication layer and cross-platform tunneling open this project
+  pain: 多 agent 之间缺乏统一的无状态服务端，跨平台隧道需手动配置各厂商私有协议，部署维护成本高
+  pain_en: No unified stateless server across agents; cross-platform tunneling requires manually configuring
+    vendor-specific protocols, raising deployment and maintenance cost
+  current_alternative: 手动为每个 agent 配置独立连接与隧道，或使用各厂商私有编排方案
+  current_alternative_en: Manually configure separate connections and tunnels per agent, or use vendor-specific
+    orchestration
+  usage_reason: 推断：通过无状态 MCP 服务端统一隧道入口，减少多 agent 部署时的连接配置步骤；但缺少用户反馈或客户案例证实实际采用动机
+  usage_reason_en: 'Inferred: a stateless MCP server unifies the tunnel entry, reducing connection-setup
+    steps for multi-agent deployment; no user feedback or customer case confirms actual adoption motivation
+    yet'

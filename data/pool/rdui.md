@@ -21,7 +21,7 @@ canonical_url: https://rdui.app
 summary: Reaction Diffusion Sandbox (WebGPU)
 first_seen: '2026-12-12T11:52:04Z'
 last_seen: '2026-12-13T09:40:51Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

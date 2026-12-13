@@ -1,0 +1,44 @@
+- id: req-initial-mrnote-2026-12-13
+  project_slug: mrnote
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 解决小团队在文档、表格、图表、演示间切换时手动搬运内容与格式的重复劳动；旧替代为 Notion+Miro+Office 三件套，痛点刚性且每次交付必现。买方暂不明，推断为按项目付费的独立顾问或设计工作室。
+    evidence_ids:
+    - ev-7b09c6f8027c37ea
+  - gate: consensus
+    status: insufficient
+    reason: 11 天开源仓库星标从 327 增至 2,600 显示社区关注异常，但星标与分支不等于持续采用；缺少用户反馈、客户案例或重复使用证据，共识关证据不足。
+    evidence_ids:
+    - ev-6fe940a19dffe91f
+    - ev-bc4086df50de1800
+  - gate: model
+    status: insufficient
+    reason: 未找到定价页或计费方式说明；无法判断按席位、按项目还是按文件收费，买方与付费路径未验证。这是判断缺口，不取消需求判定。
+    evidence_ids:
+    - ev-6fe940a19dffe91f
+  - gate: truth
+    status: insufficient
+    reason: 声称输出可编辑的 Word/Excel/PPT/PDF，但「可编辑」的程度（原生格式 vs 图片导出）和安全人工边界未公开说明，需实测核验交付确定性。
+    evidence_ids:
+    - ev-7b09c6f8027c37ea
+  next_validation: 官方定价页或计费说明（按席位/项目/文件数），以及至少一个公开客户案例或用户评价证明输出为原生可编辑格式而非图片导出。
+  market: ''
+  job: 小团队或独立知识工作者在交付客户项目时，需要在文档、数据表、图表和演示文稿之间反复切换，手动搬运内容和格式
+  job_en: Small teams or solo knowledge workers delivering client projects must repeatedly switch between
+    documents, spreadsheets, charts, and slide decks, manually transferring content and formatting
+  pain: 每次切换工具都要重新排版、重新计算、重新对齐格式；一份混合交付物往往耗时数小时，格式错误需反复人工校对
+  pain_en: Each tool switch requires reformatting, recalculating, and re-aligning styles; a mixed-format
+    deliverable can take hours, with formatting errors needing repeated manual proofreading
+  current_alternative: 同时订阅 Notion（协作与文档）、Miro（图表与规划）、Microsoft 365（Word/Excel/PPT），手动在三套界面间复制粘贴并调整格式
+  current_alternative_en: Subscribing to Notion (collaboration & docs), Miro (diagrams & planning), and
+    Microsoft 365 (Word/Excel/PPT) separately, manually copy-pasting and reformatting across three interfaces
+  usage_reason: 相较旧做法每次切换工具都要手动搬运内容和重新排版，MRNote 让 AI 在同一画布上接收文本、数据或草图并直接生成目标格式文件，减少「复制-粘贴-重新排版」这一步的人工时间；推断：需频繁交付混合格式文件的咨询顾问、设计工作室和独立研究者会选择它。缺少留存与复购证据，不能确认用户已将其长期留在工作流中。
+  usage_reason_en: 'Versus the old workflow of manually transferring content and reformatting at every
+    tool switch, MRNote lets AI ingest text, data, or sketches on one canvas and directly output target-format
+    files, cutting the copy-paste-reformat step; inferred: consultants, design studios, and solo researchers
+    shipping mixed-format deliverables would choose it. No retention or repeat-use evidence yet.'

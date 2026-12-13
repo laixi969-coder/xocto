@@ -1,0 +1,46 @@
+- id: req-initial-mesh-repair-mcp-2026-12-13
+  project_slug: mesh-repair-mcp
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 手动排查复杂网格拓扑缺陷是 3D 打印与 CAD 流程中的刚性步骤，不修复则切片失败或打印报废；产品交付明确的缺陷列表与修复后文件，痛点具体且可核对。
+    evidence_ids:
+    - ev-354dcd15af808d32
+    - ev-6f536054d1fa32cd
+  - gate: consensus
+    status: insufficient
+    reason: 6 天内星数从 67 增至 105 显示早期关注度，但 0 fork、0 open issue 表明社区尚未围绕修复质量或适用场景展开讨论，无法确认是否已有用户将其纳入日常出件流程。
+    evidence_ids:
+    - ev-e28307f9f776aefd
+    - ev-6f536054d1fa32cd
+  - gate: model
+    status: insufficient
+    reason: 项目为开源，无定价页或商业模型说明；无法判断买方是 3D 打印代工厂、独立工程师还是游戏资产管线，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-6f536054d1fa32cd
+  - gate: truth
+    status: insufficient
+    reason: 自动修复的实际成功率、对复杂网格（多壳体、薄壁件）的覆盖范围无公开测试或用户案例可核对；人工确认环节（预览+撤销）是否足够保证交付可靠性仍待验证。
+    evidence_ids:
+    - ev-354dcd15af808d32
+  next_validation: 检查该开源仓库是否出现 issue 讨论（用户报告修复失败或误修场景）或 README 中补充的交付示例，确认自动修复在真实多壳体 STL 文件上的实际成功率。
+  market: ''
+  job: 3D 建模师或 3D 打印工程师在把 STL/OBJ 文件送入切片器或渲染器前，需排查非流形边、法线翻转、面片穿插等拓扑缺陷。
+  job_en: 3D modelers or print engineers inspect STL/OBJ files for non-manifold edges, flipped normals,
+    and intersecting faces before sending them to a slicer or renderer.
+  pain: 手动在 Blender 中逐面排查拓扑错误耗时且易遗漏；复杂网格（数万个三角面）下人工排查不现实。
+  pain_en: Manually hunting topology errors in Blender is slow and error-prone; with tens of thousands
+    of triangles, thorough visual inspection is impractical.
+  current_alternative: Blender 内置 3D-Print Toolbox 插件或 Manifold 工具的自动修复按钮；人工逐面检查并手动焊接顶点。
+  current_alternative_en: Blender's built-in 3D-Print Toolbox plugin or Manifold's auto-repair button;
+    manual face-by-face inspection and vertex welding.
+  usage_reason: 推断：MCP 服务器把网格体检变成 AI 代理可自动执行的步骤，用户无需打开 Blender 图形界面逐面排查，直接获得缺陷列表与预览修复；对每周处理大量第三方 STL/OBJ
+    文件的 3D 打印工程师，省掉了手动定位拓扑错误这一步。持续采用与付费意愿尚无公开证据。
+  usage_reason_en: 'Inferred: the MCP server turns mesh inspection into an automated AI-agent step, removing
+    the need to open Blender''s GUI and manually locate defects; 3D-print engineers handling many third-party
+    STL/OBJ files per week save that manual triage step. No public evidence yet of sustained adoption
+    or willingness to pay.'

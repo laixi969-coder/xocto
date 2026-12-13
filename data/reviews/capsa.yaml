@@ -1,0 +1,47 @@
+- id: req-initial-capsa-2026-12-13
+  project_slug: capsa
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决代理记忆检索中 LLM 调用带来的延迟与成本问题，架构（PostgreSQL 语义加关键词索引、MCP 接口、无 LLM 在环）可验证，痛点刚性。证据：产品页明确描述去 LLM
+      检索设计。
+    evidence_ids:
+    - ev-5a681c049f7bfe68
+    - ev-4e7998c30f73e574
+  - gate: consensus
+    status: insufficient
+    reason: 47 星、56 个 open issues、1 个 fork，无公开采用数据、用户评价或部署案例；56 个 open issues 表明项目仍在塑形阶段，尚未形成外部共识。
+    evidence_ids:
+    - ev-5a681c049f7bfe68
+  - gate: model
+    status: insufficient
+    reason: Apache-2.0 开源，无定价页、无已文档化的收入路径或商业模式；价值在工具本身免费自托管，商业路径（咨询、托管、企业授权）未披露，属判断而非已验证事实。
+    evidence_ids:
+    - ev-02238679a425c454
+  - gate: truth
+    status: supported
+    reason: 技术架构具体可测：PostgreSQL 语义加关键词检索、MCP 服务端、纯文本存储均为可复现设计；'无 LLM 在环'是可验证的设计选择。但实际检索质量在真实代理工作负载下是否足够仍无公开基准。
+    evidence_ids:
+    - ev-5a681c049f7bfe68
+  next_validation: 检查 capsa 的 MCP 端点是否支持多租户或并发代理会话，以及 LangGraph、CrewAI 等公开代理框架是否已将 capsa 列为知识层集成示例。
+  market: ''
+  job: 构建多轮对话 AI 代理的开发者或小型团队，在处理跨会话的用户偏好、领域知识和上下文时，需要一套可自托管、低延迟的检索层，让代理在每次交互中快速调取相关记忆。
+  job_en: Developers or small teams building multi-session AI agents need a self-hosted, low-latency retrieval
+    layer to pull cross-session user preferences, domain knowledge, and context on every interaction.
+  pain: 用云向量库增加部署和运维负担；在检索路径里再调一次大模型做嵌入或语义匹配，延迟与成本随调用量线性增长；纯 prompt 塞上下文无法规模化。
+  pain_en: Cloud vector DBs add deployment and ops overhead; calling an LLM in the retrieval path adds
+    latency and cost that scale linearly; stuffing context into prompts does not scale.
+  current_alternative: 云向量数据库（Pinecone、Weaviate、Qdrant）加嵌入管道；或把知识硬编码进 prompt；或让代理传文件路径给大模型自行读取。
+  current_alternative_en: Cloud vector databases (Pinecone, Weaviate, Qdrant) plus an embedding pipeline;
+    or hard-coding knowledge into prompts; or pointing the agent to file paths and letting the LLM read
+    them.
+  usage_reason: 推断：相较云向量库需要额外嵌入模型和运维，capsa 把知识存为纯文本、检索走 PostgreSQL 语义加关键词索引，去掉了检索路径上的大模型调用，降低每次代理交互的延迟与费用；已运行
+    PostgreSQL 的团队无需新增服务即可接入 MCP 知识层。
+  usage_reason_en: 'Inferred: versus cloud vector DBs requiring a separate embedding model and ops, capsa
+    stores knowledge as plain text and searches via PostgreSQL semantic plus keyword indexes, removing
+    the LLM call from the retrieval path and cutting per-interaction latency and cost; teams already on
+    PostgreSQL add an MCP knowledge layer without a new service.'

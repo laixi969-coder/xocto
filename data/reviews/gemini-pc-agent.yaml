@@ -1,0 +1,47 @@
+- id: req-initial-gemini-pc-agent-2026-12-13
+  project_slug: gemini-pc-agent
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 解决浏览器AI无法操控本地电脑的断层，自然语言指令经MCP转为系统调用，免去手动终端或本地模型部署。
+    evidence_ids:
+    - ev-09558519279e38f6
+    - ev-1059b09db09bc3b7
+  - gate: consensus
+    status: supported
+    reason: 11天内60至249星、32个fork显示社区主动采用，但缺少终端用户评价与持续使用信号。
+    evidence_ids:
+    - ev-1059b09db09bc3b7
+    - ev-09558519279e38f6
+    - ev-1945839f8cc7dabd
+  - gate: model
+    status: insufficient
+    reason: 开源无定价页，买方路径不明；按任务收费或订阅仍属推断，非已验证事实。
+    evidence_ids:
+    - ev-09558519279e38f6
+  - gate: truth
+    status: insufficient
+    reason: 本地电脑控制涉及权限与安全边界，公开材料未展示实际执行成功率或事故记录。
+    evidence_ids:
+    - ev-09558519279e38f6
+  next_validation: 官方文档中是否出现完整部署指南、权限模型说明及已知限制列表，以判断非技术用户能否独立完成安装与日常使用。
+  market: ''
+  job: 个人电脑用户在浏览器中使用Gemini处理文件整理、批量重命名或运行脚本时，需要AI直接操作本地Windows或Linux系统，而非仅输出文字建议。
+  job_en: A personal PC user on Gemini Web needs AI to perform file organization, batch renaming, or script
+    execution on their local OS, not just output text advice.
+  pain: 浏览器端AI只能对话不能动手；手动开终端输入命令门槛高；部署本地大模型资源消耗大，三者之间的断层让'让AI帮我在电脑上干活'缺少低摩擦入口。
+  pain_en: Browser-based AI can chat but not act; manual terminal commands have a high barrier; deploying
+    a local LLM is resource-heavy. This gap leaves no low-friction entry for letting AI do work on your
+    PC.
+  current_alternative: Windows Copilot（功能受限且锁在微软生态）、手动命令行操作、或本地部署Ollama等模型配合自建agent（安装与调优门槛高）。
+  current_alternative_en: Windows Copilot (limited, MS-ecosystem locked), manual command-line work, or
+    self-hosted Ollama with custom agents (high setup and tuning barrier).
+  usage_reason: 相较手动开终端或部署本地模型，该产品用自然语言直接触发MCP服务器执行系统调用，省去命令行学习和本地GPU部署；推断：不想学命令行的办公用户和远程工作者会在需要批量文件操作或脚本执行时选择它。
+  usage_reason_en: 'Versus opening a terminal or deploying a local model, the product triggers system
+    calls via natural language through MCP, removing CLI learning and local GPU setup; inferred: office
+    workers and remote workers who avoid command lines will choose it for batch file operations or script
+    runs.'

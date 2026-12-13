@@ -39,3 +39,48 @@
   usage_reason: 无法判断：材料未说明它相较旧做法减少了哪一步负担或改善了哪项可核对结果，因此不能给出使用理由。
   usage_reason_en: 'Cannot be judged: the material does not say which step it removes versus the old way
     or which verifiable result it improves.'
+- id: req-initial-pierre-2026-12-13
+  project_slug: pierre
+  level: initial
+  reviewed_at: '2026-11-06T02:27:28Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多 agent 编码流水线中代码产物跨会话丢失、版本冲突与审计断裂的痛点；OpenAI 战略性收购验证了该基础设施层的结构需求。买方为构建 agentic 开发工具的工程团队。
+    evidence_ids:
+    - ev-18710e89a5c583e8
+  - gate: consensus
+    status: insufficient
+    reason: 产品处于早期阶段即被收购，独立用户采用规模与留存数据未见公开披露；第三方报道确认了收购事件但未提供 Pierre 独立端的用户行为证据。
+    evidence_ids:
+    - ev-b113dccb3063cfd8
+  - gate: model
+    status: insufficient
+    reason: 材料中无独立定价或收费模式披露；被 OpenAI 收购后商业路径并入 Codex，独立付费窗口已关闭。此为判断，非已验证事实。
+    evidence_ids: []
+  - gate: truth
+    status: supported
+    reason: OpenAI 将 Pierre 代码产物存储能力并入 Codex 工具链，说明该基础设施可确定性交付；收购行为本身是对技术有效性的第三方背书，非纸面概念。
+    evidence_ids:
+    - ev-18710e89a5c583e8
+  next_validation: OpenAI 官方文档或 Codex changelog 中 Pierre 功能并入的具体说明，以及该 artifact 层是否面向第三方开发者开放独立 API。
+  market: ''
+  job: 构建多 agent 编码流水线的工程团队，在 agent 跨会话生成、审查与修改代码时，需要存取同一套代码产物与中间状态
+  job_en: Engineering teams building multi-agent coding pipelines need to store and retrieve the same
+    code artifacts and intermediate states across agent sessions
+  pain: 各 agent 维护独立代码副本，缺少统一产物存储与版本追溯；跨 agent 传递代码片段无审计链路，出错后难以定位是哪个会话引入的变更
+  pain_en: Each agent maintains separate code copies with no unified artifact store or version trace;
+    cross-agent code handoffs lack an audit chain, making it hard to locate which session introduced a
+    bug
+  current_alternative: 各团队用 Git 仓库加手动脚本串联 agent 输出，或由代码生成工具内置临时缓存；跨 agent 协作时产物丢失或版本冲突需人工介入
+  current_alternative_en: Teams glue Git repos with manual scripts to chain agent outputs, or rely on
+    codegen tools' ephemeral caches; cross-agent collaboration causes lost artifacts or version conflicts
+    requiring manual intervention
+  usage_reason: 推断：Pierre 提供统一代码产物存储层，让 agentic 工作流跨会话读写同一版本树，省去人工搬运代码片段与解决版本冲突的步骤；对已部署多 agent 编码流水线的团队，免去自建
+    artifact 管理的工程量。付费与留存数据未见公开披露。
+  usage_reason_en: 'Inferred: Pierre provides a unified code-artifact layer letting agentic workflows
+    read/write the same version tree across sessions, eliminating manual code-shuffling and conflict resolution.
+    Teams running multi-agent coding pipelines avoid building their own artifact management. No public
+    pricing or retention data observed.'

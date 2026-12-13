@@ -21,7 +21,7 @@ canonical_url: https://producthunt.com/products/lockview
 summary: Watch videos, browse the web and share apps on a locked Mac
 first_seen: '2026-12-13T09:40:51Z'
 last_seen: '2026-12-13T09:40:51Z'
-status: pending_filter
+status: rejected
 sources:
 - producthunt
 sightings:

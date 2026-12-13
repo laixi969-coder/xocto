@@ -3,24 +3,29 @@ slug: 豆包工作上线ai巨头狂卷办公场景独立客户端成标配
 name: 豆包工作
 builder: ''
 category: AI + 效率
-summary_zh: 「豆包工作」是字节跳动推出的独立办公客户端，面向办公人员，整合AI能力于工作场景。具体功能如文档处理、会议纪要等尚未披露，需进一步验证。
-inspiration: 趋势：AI巨头将办公场景作为独立客户端标配，办公软件进入AI原生时代。切入：从垂直办公环节如会议纪要、文档协作切入，避免与巨头正面竞争。
-summary_en: Doubao Work is ByteDance's standalone office client, targeting office workers with integrated
-  AI capabilities. Specific features like document processing and meeting minutes are not yet disclosed
-  and need further verification.
-inspiration_en: 'Trend: AI giants are making standalone clients standard for office scenarios, entering
-  an AI-native era for office software. Entry: Focus on vertical office tasks like meeting minutes and
-  document collaboration to avoid head-on competition with giants.'
+summary_zh: 企业员工在飞书或独立客户端中打开豆包工作，将会议记录、邮件、项目文档交给 AI 智能体执行摘要、起草和跨应用调度；智能体作为'一等公民'嵌入协同流程，用户拿到草稿或执行结果后人工确认再发出。具体定价与交付边界仍需核验。
+inspiration: 趋势：办公套件从工具集转向智能体协作平台，agent 成为独立调度单元。切入：垂直行业（律所、货代）的文档流程调度尚未被通用办公 agent 覆盖，可从行业 agent 替人跑完一个完整
+  case 切入，按结果收费。
+summary_en: ByteDance's AI office workspace. Employees hand meeting notes, emails, and project docs to
+  agent workflows inside Feishu or a standalone client; agents deliver drafts and executed tasks for human
+  review before dispatch. Pricing and delivery scope remain unverified.
+inspiration_en: 'Trend: office suites shift from tool bundles to agent-collaboration platforms where agents
+  are independent scheduling units. Entry: vertical industries (law firms, freight forwarders) lack case-level
+  agents; sell per-completed-case rather than per-seat.'
 priority_review: false
-project_type: new_application
+project_type: ai_transformation
 industries:
-- 办公软件
+- 办公协作
+- 企业服务
 industries_en:
-- Office software
+- office collaboration
+- enterprise services
 jobs:
-- 办公人员
+- 企业员工
+- 知识工作者
 jobs_en:
-- Office workers
+- enterprise employees
+- knowledge workers
 regions:
 - 中国
 regions_en:
@@ -31,7 +36,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiTkFVX3lxTFA5MVBBTVM0OTVT
 summary: 「豆包工作」上线，AI巨头狂卷办公场景，独立客户端成标配？ 36 Kr
 first_seen: '2026-08-31T15:57:07Z'
 last_seen: '2026-09-17T00:33:01Z'
-status: pending_filter
+status: queued
 sources:
 - newssearch
 - marketfeeds

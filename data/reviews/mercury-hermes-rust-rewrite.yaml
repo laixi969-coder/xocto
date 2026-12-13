@@ -1,0 +1,48 @@
+- id: req-initial-mercury-hermes-rust-rewrite-2026-12-13
+  project_slug: mercury-hermes-rust-rewrite
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 解决具体任务：本地 agent 轻量跨平台运行 + 技能变更可审计；痛点刚性（Electron 笨重、黑箱变更无审查机制）；结构上成立（工作流推理）。
+    evidence_ids:
+    - ev-25771c712f0490d5
+  - gate: consensus
+    status: supported
+    reason: 3 天 180 星、23 forks、108 open issues 表明社区活跃且用户在真实使用中提 issue；但无定价、无客户案例，共识停留在社区层面。
+    evidence_ids:
+    - ev-25771c712f0490d5
+    - ev-b739ba1a6fdc79b0
+  - gate: model
+    status: insufficient
+    reason: 开源项目，未披露定价或商业模型；推断可能走合规行业按席位收费或企业定制，属判断非已验证事实。
+    evidence_ids:
+    - ev-25771c712f0490d5
+  - gate: truth
+    status: insufficient
+    reason: 无公开 benchmark 对比 Mercury 与 Electron 版 Hermes 的启动时间和内存峰值；无客户证言或部署案例验证可审计日志的实际合规价值。
+    evidence_ids:
+    - ev-25771c712f0490d5
+  next_validation: 检查 Mercury 仓库 issue 与 discussion 中是否出现企业或合规团队的使用场景描述；同时比对官方 benchmark 页面是否公布 Rust 版与
+    Electron 版的启动时间和内存峰值数据。
+  market: ''
+  job: 独立开发者或小团队在本地运行 AI agent 处理文件、代码和笔记时，需要跨平台轻量运行时，且对 agent 的技能变更保留逐条审查权。
+  job_en: A solo developer or small team running a local AI agent over files, code, and notes needs a
+    lightweight cross-platform runtime while retaining line-by-line review authority over the agent's
+    skill changes.
+  pain: Electron 版 agent 体积大、内存高、跨平台一致性差；多数 agent 技能变更是黑箱，用户无法审计 agent 何时修改了哪些 prompt 或工具调用，合规与隐私顾虑突出。
+  pain_en: Electron-based agents are heavy, memory-hungry, and inconsistent across OSes; most agents make
+    skill changes opaque — users cannot audit when the agent modified prompts or tool calls, raising compliance
+    and privacy concerns.
+  current_alternative: 使用 Electron 版 Hermes 或各操作系统原生 agent 框架，手动导出日志后离线审查技能变更；跨平台用户需在 Windows 与 macOS
+    间手动同步配置。
+  current_alternative_en: Electron-based Hermes or per-OS agent frameworks, with manual log export and
+    offline skill-change review; cross-platform users sync configs manually between Windows and macOS.
+  usage_reason: 推断：相较 Electron 版，Mercury 的 Rust 运行时启动更快、内存占用更低，内置可审查技能变更日志把 agent 改了什么从黑箱变成逐条可批/驳回的明确操作；隐私敏感小团队在本地处理敏感文件时更倾向选择它。尚无企业采用或留存数据。
+  usage_reason_en: 'Inferred: versus the Electron build, Mercury''s Rust runtime starts faster, uses less
+    memory, and its built-in auditable skill-change log turns agent modifications from a black box into
+    per-item approve/reject actions; privacy-sensitive small teams handling sensitive files locally would
+    prefer it. No enterprise adoption or retention data yet.'

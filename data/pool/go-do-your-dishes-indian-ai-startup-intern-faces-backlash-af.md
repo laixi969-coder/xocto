@@ -22,7 +22,7 @@ summary: 'Go Do Your Dishes: Indian AI Startup Intern Faces Backlash After Sexis
   Free Press Journal'
 first_seen: '2026-12-13T09:41:33Z'
 last_seen: '2026-12-13T09:41:33Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

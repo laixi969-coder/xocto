@@ -1,0 +1,45 @@
+- id: req-initial-connectchats-2026-12-13
+  project_slug: connectchats
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它解决的是'不想切窗口'的轻度便利痛点，不是刚性工作流断裂；用户完全可以继续开浏览器标签页，没有不解决的严重后果。属于'看着挺好但没有也行'，玛蒂尔德风险。
+    evidence_ids:
+    - ev-52062b7be281c985
+  - gate: consensus
+    status: insufficient
+    reason: 259 星、14 fork 表明早期关注存在，十天内从 193 涨到 259 有增长信号，但无付费、无客户案例、无留存或复购数据，无法确认持续采用。
+    evidence_ids:
+    - ev-6c10faac22dbec97
+    - ev-52062b7be281c985
+  - gate: model
+    status: insufficient
+    reason: 开源项目未见定价页、订阅制或按量计费说明；谁为这条管道付费（开发者、团队管理员、还是托管方）不清晰，商业模式尚未公开。
+    evidence_ids:
+    - ev-52062b7be281c985
+  - gate: truth
+    status: insufficient
+    reason: 产品承诺是'把消息转发给 LLM 并返回回复'，但消息延迟、多平台一致性、敏感信息过滤等交付边界未公开说明；作为个人自部署方案，可靠性取决于使用者自身基础设施。
+    evidence_ids:
+    - ev-65079b2775f29a0c
+  next_validation: 查看该仓库是否出现企业级部署文档、付费托管层或第三方集成案例（如 WhatsApp Business 官方生态接入），以确认是否有团队愿意为'AI 嵌入聊天线程'这一能力持续付费。
+  market: ''
+  job: 个人开发者或小团队运营者在自己常用的 WhatsApp、Telegram 或 Slack 窗口里，希望不切换应用就能把一段文本发给 LLM 并获得回复，免去打开浏览器标签页或独立 App 的步骤。
+  job_en: A solo developer or small-team operator uses their existing WhatsApp, Telegram, or Slack window
+    to send text to an LLM and get a reply without switching to a browser tab or a separate app.
+  pain: 每次调用 LLM 都要手动复制消息、切换到网页或 App、粘贴、等回复、再切回聊天线程；对高频社群运营场景累积摩擦明显，但对低频使用者几乎无感。
+  pain_en: Every LLM call requires manually copying the message, switching to a web page or app, pasting,
+    waiting for the reply, then switching back to the chat thread; noticeable cumulative friction in high-frequency
+    community ops, nearly invisible for low-frequency users.
+  current_alternative: 手动复制内容到 ChatGPT/Claude 网页或 App 获取答案再贴回聊天窗口；或在 Slack 中使用官方 LLM 集成（如 Slack AI）。
+  current_alternative_en: Manually copy content into ChatGPT/Claude web or app, get the answer, paste
+    it back into the chat window; or use Slack's built-in LLM integrations.
+  usage_reason: 推断：对每天在 Slack 或 WhatsApp 中处理 20 条以上消息的社群运营者，省去'复制→打开→粘贴→等→切回'六步循环，每轮节省约 30 秒；但低频使用者不会为此改变习惯，因此采用动机偏弱，缺少留存或重复使用的公开证据。
+  usage_reason_en: 'Inference: for operators handling 20+ daily messages in Slack or WhatsApp, this removes
+    the six-step copy-open-paste-wait-switch cycle, saving ~30 s per round; low-frequency users will not
+    change habits for this, so adoption motivation is weak and no public retention or repeat-use evidence
+    exists.'

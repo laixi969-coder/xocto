@@ -1,0 +1,50 @@
+- id: req-initial-zword-2-2026-12-13
+  project_slug: zword-2
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决安全研究员在二进制分析中逐函数手读反编译输出这一刚性步骤；AI 代理数秒完成整体反编译并以字节为据问答，工作流结构成立。买方可能为安全团队或个体逆向师，公开材料未明确定价。
+    evidence_ids:
+    - ev-ae64dc48226533ad
+    - ev-2355e72a2f528d31
+  - gate: consensus
+    status: supported
+    reason: 四天内星数从 1,502 增至 2,721，forks 340，issues 12，开发者社区关注度明确；但星数属规模证据，不能证明持续使用或付费。
+    evidence_ids:
+    - ev-ae64dc48226533ad
+    - ev-b191a753b2eda3c6
+    - ev-42bbe4f23cee932f
+    - ev-a35783129b5d4db7
+    - ev-2355e72a2f528d31
+  - gate: model
+    status: insufficient
+    reason: 开源项目，公开材料未见定价页、企业客户或付费路径；买方是安全团队还是个人、按什么计费均未披露。这是判断，不是已验证事实。
+    evidence_ids: []
+  - gate: truth
+    status: supported
+    reason: 核心承诺——数秒反编译加字节级溯源——可通过本地运行直接核验；AI 代理读取反编译输出并关联原始字节的架构与任务结构匹配。
+    evidence_ids:
+    - ev-2355e72a2f528d31
+  next_validation: 查看 zword 官方仓库 README 与文档是否披露商业许可、企业部署方案或定价页；若无，观察 issue 区是否出现安全团队批量使用或集成部署请求。
+  market: ''
+  job: 安全研究员或逆向工程师在处理一份可疑或待审计的编译后二进制文件时，需理解其控制流、数据结构与系统调用行为，以完成恶意代码判定、漏洞定位或兼容性分析。
+  job_en: A security researcher or reverse engineer working through a suspicious or audit-target compiled
+    binary needs to understand its control flow, data structures, and syscall behavior to complete malware
+    triage, vulnerability localization, or compatibility analysis.
+  pain: 手动在 Ghidra 或 IDA 中逐函数阅读反编译伪代码，一份中型二进制往往耗时数小时至数天，且极易遗漏交叉引用；现有工具输出为静态文本，缺乏与原始字节的直接对应，结论可信度依赖人工核验。
+  pain_en: Manually reading decompiled pseudo-code function by function in Ghidra or IDA takes hours to
+    days for a mid-size binary, with easy missed cross-references; existing tool output is static text
+    lacking direct byte correspondence, so conclusions depend on manual verification.
+  current_alternative: Ghidra（免费）或 IDA Pro（商业）做手动反编译与逐函数标注；部分团队用脚本批量导出再人工阅读，但无 AI 代理直接问答环节。
+  current_alternative_en: Ghidra (free) or IDA Pro (commercial) for manual decompilation and function-by-function
+    annotation; some teams batch-export via scripts then read manually, but without an AI agent Q&A layer.
+  usage_reason: 相较手动逐函数阅读，zword 让 AI 代理数秒内完成整体反编译并支持以原始字节为据的自然语言提问，将
+  usage_reason_en: 'Compared to manual function-by-function reading, zword lets an AI agent decompile
+    the entire binary in seconds and answer natural-language questions with byte-level grounding, compressing
+    ''understand a code section'' from hours to minutes; inferred: security teams screening large sample
+    sets would adopt it to cut repetitive reading, but sustained usage and payment paths are not yet verified
+    in public materials.'

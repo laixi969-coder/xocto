@@ -1,0 +1,40 @@
+- id: req-initial-apps-2026-12-13
+  project_slug: apps
+  level: initial
+  reviewed_at: '2026-12-12T11:52:56Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决'在大量图片中按内容而非文件名定位与整理'的刚性需求，旧做法是手动翻找或模糊搜索；具体交付准确率与隐私边界仍待核验。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 未见公开用户量、评分、社区讨论或采用案例，无法判断是否已形成持续使用。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、计费方式或目标付费方（个人/团队/企业），商业模式未明；判断为早期探索，非已验证事实。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: AI 图片识别的准确率、对隐私图片的处理边界、离线与在线依赖均未公开，交付确定性无法核验。
+    evidence_ids: []
+  next_validation: Microsoft Store 完整产品页（含定价、评分、下载量）及开发者 ringlochid 的更新记录与用户反馈。
+  market: ''
+  job: 拥有数千至数万张数字照片或设计素材的用户（摄影师、电商运营、档案管理员），在日常检索某张特定图片、批量重命名或按内容归类整理时打开此工具。
+  job_en: Users with thousands to tens of thousands of digital photos or design assets (photographers,
+    e-commerce operators, archivists) who need to find a specific image, batch-rename, or sort by content
+    in daily workflow.
+  pain: 在大量图片中按视觉内容定位特定照片需逐张翻找或靠模糊文件名猜测；批量重命名和按场景、对象、颜色归类是重复性手工劳动，耗时且易遗漏。
+  pain_en: Locating a specific image by visual content in large libraries requires manual browsing or
+    guessing from ambiguous filenames; batch renaming and sorting by scene, object, or color is repetitive
+    manual work, time-consuming and error-prone.
+  current_alternative: 手动浏览文件夹、按文件名关键词搜索、或使用 Lightroom / Apple Photos 的有限标签与 AI 功能；大型素材库仍依赖人工建标签。
+  current_alternative_en: Manual folder browsing, filename keyword search, or limited tagging and AI features
+    in Lightroom / Apple Photos; large asset libraries still rely on manual tagging.
+  usage_reason: 推断：相较手动翻找，该工具用 AI 理解图片视觉内容直接按描述检索，减少'翻两百张找一张'的时间；批量按内容重命名省去逐张改名。缺少用户留存与复购证据，尚不能确认已长期嵌入工作流。
+  usage_reason_en: 'Inferred: vs. manual browsing, AI reads image content to retrieve by description,
+    cutting the ''flip through 200 to find 1'' time; batch content-based rename skips per-file renaming.
+    No retention or repeat-use evidence yet to confirm long-term workflow embedding.'

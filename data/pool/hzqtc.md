@@ -21,7 +21,7 @@ canonical_url: https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dash
 summary: Turning an old iPad into an always-on wall dashboard
 first_seen: '2026-12-12T11:52:04Z'
 last_seen: '2026-12-13T09:40:51Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

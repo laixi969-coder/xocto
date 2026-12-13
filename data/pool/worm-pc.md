@@ -23,7 +23,7 @@ summary: WormGPT Desktop Client is a streamlined, high-speed AI assistant built 
   or constant workflow interruptions.
 first_seen: '2026-12-13T09:40:55Z'
 last_seen: '2026-12-13T09:40:55Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

@@ -22,7 +22,7 @@ summary: 'Uncensored NSFW AI video API — Seedance Spicy & Wan NSFW docs for 18
   async tasks, webhooks, credits billing. 成人向 AI 视频生成 API：Seedance Spicy、Wan NSFW、文生/图生视频、异步任务、积分计费、接入指南。'
 first_seen: '2026-11-03T03:28:57Z'
 last_seen: '2026-12-13T09:40:55Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

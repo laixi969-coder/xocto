@@ -1,0 +1,45 @@
+- id: req-initial-seven-2-2026-12-13
+  project_slug: seven-2
+  level: initial
+  reviewed_at: '2026-12-13T09:40:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 痛点具体：多语言 macOS 用户需频繁在翻译、截图、OCR 间切换且担忧数据上传；五合一本地化方案直接减少步骤与隐私风险；但功能较多，存在缺少单一杀手场景的拼凑风险
+    evidence_ids:
+    - ev-164d40f3f04be610
+    - ev-e215b4e0776942b2
+  - gate: consensus
+    status: insufficient
+    reason: 90 次收藏与 12 次派生显示早期关注，但无用户评价、无社区讨论热度、无第三方评测，无法判断是否形成日常使用习惯
+    evidence_ids:
+    - ev-e215b4e0776942b2
+  - gate: model
+    status: insufficient
+    reason: 开源工具，无定价页、无付费版、无可见收入路径；「本机不上传」是差异化卖点但未转化为收费机制，买方与付费触发点不明
+    evidence_ids:
+    - ev-164d40f3f04be610
+  - gate: truth
+    status: supported
+    reason: 「全程本机运行、数据不离开设备」为可验证的技术承诺；交付确定性高（选中区域即出结果），不存在模型幻觉风险
+    evidence_ids:
+    - ev-e215b4e0776942b2
+  next_validation: 官方是否上线付费版或 Pro 功能、以及社区中是否出现持续使用反馈与具体使用场景描述
+  market: ''
+  job: 使用 macOS 的多语言学习者或跨境办公人员，在阅读外文文档、截屏标注、滚动截取长页面时，需快速完成翻译与图像信息提取
+  job_en: macOS-based multilingual learners or cross-border office workers who need quick translation
+    and image extraction while reading foreign documents, annotating screenshots, or capturing long scrolling
+    pages
+  pain: 现需切换翻译 App、系统截图、第三方滚动截取、钉图工具与 OCR 共五个独立应用，部分依赖云端上传，操作步骤冗余且隐私风险分散
+  pain_en: Currently requires switching between five separate apps (translation, system screenshot, third-party
+    scrolling capture, pin tool, OCR), some uploading data to cloud, creating redundant steps and distributed
+    privacy risk
+  current_alternative: 系统自带截图 + 在线翻译网站 + 第三方滚动截取工具 + 手动 OCR，各步骤独立、数据经不同服务器
+  current_alternative_en: Built-in system screenshot + online translation sites + third-party scrolling
+    capture + manual OCR; each step separate, data passes through different servers
+  usage_reason: 推断：将五个独立步骤合并为一个菜单栏入口且全程本地运行，减少工具切换次数与数据上传环节；因处于早期阶段、无用户案例与付费数据，持续使用与留存尚待核验
+  usage_reason_en: 'Inferred: merging five separate steps into one menu-bar entry with fully local processing
+    reduces tool-switching and data-upload overhead; at its early stage with no user case studies or payment
+    data, sustained usage and retention remain unverified'

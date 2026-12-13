@@ -1,0 +1,44 @@
+- id: req-initial-aucert-2026-12-13
+  project_slug: aucert
+  level: initial
+  reviewed_at: '2026-12-13T09:40:51Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决移动团队每次构建后的功能回归测试问题，旧流程是手写 Appium 脚本或外包 QA；痛点明确且刚性。买方为移动端开发团队，具体付费模式未公开。
+    evidence_ids:
+    - ev-9e72b923a4efdb99
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品发布记录，无用户反馈、客户案例或采用数据，共识未建立。
+    evidence_ids:
+    - ev-9e72b923a4efdb99
+  - gate: model
+    status: insufficient
+    reason: 未见定价页或商业模式披露，钱可能来自 to B 按构建次数或按缺陷报告计费，但这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-9e72b923a4efdb99
+  - gate: truth
+    status: insufficient
+    reason: AI 测试的具体机制、误报率与人工复核边界未公开，交付确定性待核验。
+    evidence_ids:
+    - ev-9e72b923a4efdb99
+  next_validation: Aucert 官方文档中 AI 测试用例生成机制与误报处理流程，或首批客户构建后的缺陷报告样例
+  market: ''
+  job: 移动端开发团队在 CI 流水线上每次构建后需要验证 App 功能回归，处理的是 APK/IPA 构建产物与测试用例
+  job_en: Mobile dev teams validate app functionality regression after each CI build, working with APK/IPA
+    artifacts and test cases
+  pain: 编写和维护 Appium/Espresso 脚本成本高、易碎，云测试平台仍需人工编写用例，手动 QA 无法跟上高频构建节奏
+  pain_en: Writing and maintaining Appium/Espresso scripts is costly and brittle; cloud testing platforms
+    still require manual test authoring; manual QA cannot keep pace with high-frequency builds
+  current_alternative: Appium/Espresso 手工脚本加 BrowserStack/Sauce Labs 设备云，或外包 QA 按用例数计费
+  current_alternative_en: Appium/Espresso manual scripts plus BrowserStack/Sauce Labs device clouds, or
+    outsourced QA billed per test case
+  usage_reason: （推断）Aucert 用 AI 自动生成并执行交互测试用例，免去手写 Appium 脚本这一步，开发者提交构建产物即可获得缺陷报告；因此不愿维护脆弱脚本的小团队会在每次构建后直接跑
+    Aucert 而非自己写用例。
+  usage_reason_en: (Inferred) Aucert uses AI to auto-generate and execute interaction test cases, removing
+    the hand-written Appium script step; developers submit a build artifact and receive a defect report.
+    Small teams unwilling to maintain brittle scripts would run Aucert after each build instead of authoring
+    cases themselves.
