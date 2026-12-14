@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE9pZ0xjUUg2ZWFh
 summary: AI智能体开发：面向业务落地的四支柱工程实践 CSDN
 first_seen: '2026-12-14T10:04:12Z'
 last_seen: '2026-12-14T10:04:12Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

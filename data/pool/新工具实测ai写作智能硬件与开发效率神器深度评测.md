@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE5kTFkxazQyYTg2
 summary: 新工具实测：AI写作、智能硬件与开发效率神器深度评测 CSDN
 first_seen: '2026-12-14T10:04:12Z'
 last_seen: '2026-12-14T10:04:12Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

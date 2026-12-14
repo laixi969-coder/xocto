@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiigFBVV95cUxNQTBqY29Sd0I3
 summary: 【AI档案馆】广州老字号诞生记|立白：羊城启航，铸就广东日化名牌 广州日报新花城
 first_seen: '2026-12-14T10:04:12Z'
 last_seen: '2026-12-14T10:04:12Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

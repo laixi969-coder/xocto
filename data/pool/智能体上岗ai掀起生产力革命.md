@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMidkFVX3lxTE02am52WTR0SENu
 summary: 智能体上岗，AI掀起生产力革命 青岛政务网
 first_seen: '2026-12-14T10:04:12Z'
 last_seen: '2026-12-14T10:04:12Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

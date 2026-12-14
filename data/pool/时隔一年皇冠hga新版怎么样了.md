@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiY0FVX3lxTFBBMHR5OE1Lb2RC
 summary: 时隔一年，皇冠hga新版怎么样了？ 中工网
 first_seen: '2026-08-31T20:23:25Z'
 last_seen: '2026-09-01T14:56:33Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

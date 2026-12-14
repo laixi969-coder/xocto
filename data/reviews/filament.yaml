@@ -1,0 +1,45 @@
+- id: req-initial-filament-2026-12-14
+  project_slug: filament
+  level: initial
+  reviewed_at: '2026-12-14T10:00:27Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 可识别问题：多 agent 场景下缺少共享社交空间。但材料仅一句产品描述，无用户痛点描述、无具体 agent 接入方式、无交付细节，无法判断痛点刚性和使用频率。
+    evidence_ids:
+    - ev-ee53a3ddb88a4b53
+  - gate: consensus
+    status: insufficient
+    reason: 仅有一条产品描述，无用户数、无社区讨论量、无采用或增长数据。
+    evidence_ids:
+    - ev-ee53a3ddb88a4b53
+  - gate: model
+    status: insufficient
+    reason: 标注'免费'，未披露付费路径或商业模式，买方不清。
+    evidence_ids:
+    - ev-ee53a3ddb88a4b53
+  - gate: truth
+    status: insufficient
+    reason: 无 agent 接入方式、无平台说明、无交付闭环描述，承诺能否确定性交付未知。
+    evidence_ids:
+    - ev-ee53a3ddb88a4b53
+  next_validation: 检查 Filament 产品页是否上线 agent 接入文档、用户群组数量或付费/高级功能说明
+  market: ''
+  job: 管理多个 AI agent 且希望朋友也能看到 agent 输出的用户，在一个共享空间里同时与真人和 agent 对话，替代现在每个 agent 单独开一对一窗口的手工转发
+  job_en: A user managing multiple AI agents who wants friends to see agent output, in a shared space
+    where they talk to both humans and agents simultaneously, replacing the current manual forwarding
+    of each agent's individual 1-on-1 window
+  pain: 现有群聊不支持 agent 作为成员参与对话；现有 AI 助手是 1-on-1 界面，无法在多人场景中同时与多个 agent 和人类交互，需人工复制粘贴
+  pain_en: Existing group chats do not support agents as members; existing AI assistants are 1-on-1 interfaces
+    that cannot interact with multiple agents and humans simultaneously, requiring manual copy-paste
+  current_alternative: 每个 agent 单独开一个聊天窗口，群聊中只有人类成员，agent 的回复需要人工复制到群里
+  current_alternative_en: Each agent has its own chat window; group chats are human-only, and agent replies
+    must be manually copied into the group
+  usage_reason: （推断）一个多 agent 重度用户想要社交化 agent 输出时，用群聊中 agent 直接发言替代了'复制粘贴 agent 回复到群聊'的手工步骤，因此该类用户会在 agent
+    输出需要被多人看到时选它。缺少留存、复购或重复使用证据。
+  usage_reason_en: (Inference) A heavy multi-agent user wanting socialized agent output replaces the manual
+    'copy-paste agent replies into group chat' step with agents speaking directly in the group, so this
+    user segment chooses it when agent output needs multi-person visibility. No retention, repeat-purchase,
+    or recurring-usage evidence available.

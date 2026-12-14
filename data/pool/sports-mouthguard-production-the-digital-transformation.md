@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMipgFBVV95cUxOeUpZRjBKQkZR
 summary: 'Sports mouthguard production: the digital transformation Dentistry UK'
 first_seen: '2026-09-01T05:55:39Z'
 last_seen: '2026-09-01T14:56:33Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

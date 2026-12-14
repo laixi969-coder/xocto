@@ -1,0 +1,41 @@
+- id: req-initial-violoop完成亿元级融资让ai先学会人的接口-2026-12-14
+  project_slug: violoop完成亿元级融资让ai先学会人的接口
+  level: initial
+  reviewed_at: '2026-09-01T14:56:33Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 亿元级融资是规模信号，但公开材料未说明解决什么用户任务、替代哪一步旧流程、交付什么可核对结果。'让 AI 先学会人的接口'是方向口号，不构成工作流结构还原。
+    evidence_ids:
+    - ev-6f6d2acdd70dc877
+  - gate: consensus
+    status: insufficient
+    reason: 仅有融资事件，无用户采用、留存或客户案例。
+    evidence_ids:
+    - ev-6f6d2acdd70dc877
+  - gate: model
+    status: insufficient
+    reason: 无定价、收入模型或付费路径信息。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 无部署文档、交付结果或安全边界说明。
+    evidence_ids: []
+  next_validation: 官方产品页或技术文档中披露的目标用户、输入-动作-交付闭环描述，以及至少一个已部署客户案例。
+  market: ''
+  job: 公开材料未披露具体使用者、使用场景或待处理材料，无法还原使用场景。仅知方向为'让 AI 先学会人的接口'，推断可能涉及 AI 与既有工作系统的衔接层。
+  job_en: Public materials do not identify a specific user, scenario, or material to be processed. The
+    stated direction is 'letting AI learn the human interface first,' inferred to involve an integration
+    layer between AI and existing workflows.
+  pain: 未披露。若方向为'AI 学会人的接口'，推断痛点可能是 AI 系统无法理解既有业务术语、操作习惯或跨系统数据格式，导致部署后仍需人工翻译。
+  pain_en: Not disclosed. If the direction is 'AI learns the human interface,' the inferred pain is that
+    AI systems cannot understand legacy business terminology, operational habits, or cross-system data
+    formats, requiring manual translation after deployment.
+  current_alternative: 未披露。推断现有替代为人工编写适配层、手动整理业务术语表或逐一对接各系统接口。
+  current_alternative_en: Not disclosed. Inferred current alternative is manually building adapter layers,
+    curating business glossaries, or individually connecting system interfaces.
+  usage_reason: 无法写出使用理由：产品形态、目标用户、输入-动作-交付闭环均不可知。缺少'谁在什么情况下选择它而非旧做法'的因果链。
+  usage_reason_en: 'Cannot articulate a usage reason: product form, target user, and input-action-delivery
+    loop are all unknown. The causal chain of ''who chooses this over the old way and when'' is missing.'

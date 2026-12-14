@@ -1,0 +1,46 @@
+- id: req-initial-豆包手机落幕豆包手机助手团队今日22时下线系统级智能体服务-2026-12-14
+  project_slug: 豆包手机落幕豆包手机助手团队今日22时下线系统级智能体服务
+  level: initial
+  reviewed_at: '2026-12-14T10:04:12Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决手机用户跨应用多步任务的手动切换痛点，痛点刚性明确（每次跨应用都要重新定位入口），产品已上线运行说明需求存在。
+    evidence_ids:
+    - ev-f121a0c9493523c9
+  - gate: consensus
+    status: insufficient
+    reason: 服务下线本身是负面共识信号，但关停原因未披露（可能是战略调整、技术重构或用户留存不足），无法判断用户是否已放弃该系统级入口。
+    evidence_ids:
+    - ev-f121a0c9493523c9
+  - gate: model
+    status: insufficient
+    reason: 系统级智能体服务的付费方（消费者、手机厂商、企业客户）未在公开材料中说明；无定价页或按次计费证据，商业模式不清晰。
+    evidence_ids:
+    - ev-f121a0c9493523c9
+  - gate: truth
+    status: insufficient
+    reason: 关停原因未披露，无法核验该服务此前是否兑现了跨应用编排承诺，也不排除是因内部资源重新分配而非交付失败。
+    evidence_ids:
+    - ev-f121a0c9493523c9
+  next_validation: 追踪字节跳动在2026年Q1是否发布替代手机AI入口（新App、系统内置助手或合作方案），并核查应用商店中同类跨应用智能体产品的更新与评分变化。
+  market: ''
+  job: 手机用户在日常使用中需要跨应用完成多步任务（如查天气后设闹钟再叫车），此前必须手动逐个打开应用、点击菜单、输入信息，步骤多且中断感强。
+  job_en: Phone users performing multi-step cross-app tasks (e.g., check weather, set alarm, then call
+    a ride) must manually open each app, navigate menus, and type inputs, resulting in many steps and
+    context-switching friction.
+  pain: 系统级智能体下线前，用户需手动在多个应用间切换完成同一件事；每次切换都要重新定位入口、回忆操作步骤，耗时且易出错。
+  pain_en: Before the system-level agent, users had to manually switch between apps to complete one task;
+    each switch required re-locating the entry point and recalling the steps, consuming time and inviting
+    errors.
+  current_alternative: 手动逐应用操作、语音助手（如Siri）的单轮指令、或各应用内置的AI功能（如搜索摘要）。系统级跨应用编排此前依赖豆包手机助手，现已不可用。
+  current_alternative_en: Manual multi-app navigation, single-turn voice assistants (e.g., Siri), or in-app
+    AI features (search summaries). Cross-app orchestration at the system level previously relied on Doubao
+    Phone Assistant, now unavailable.
+  usage_reason: 推断：对于需要将三四个应用串成一条流程的用户（如先查航班再打车去机场），豆包手机助手能在一轮对话中完成全部编排，省去手动切换和重复输入。具体留存与复购数据未公开，持续使用程度仍待核验。
+  usage_reason_en: 'Inferred: for users chaining three-to-four apps into one workflow (e.g., check flight
+    then hail a ride to the airport), Doubao Phone Assistant completed the orchestration in a single conversation,
+    eliminating manual switching and repeated input. Specific retention and repeat-use data are not public;
+    sustained usage remains unverified.'

@@ -1,7 +1,6 @@
 ---
 slug: mouser-expands-its-distribution-business-by-increasing-inven
-name: Mouser Expands its Distribution Business by Increasing Inventory in Industrial Automation to Support
-  Smart Factories, AI and Robotics
+name: Mouser Electronics
 builder: ''
 category: ''
 summary_zh: ''
@@ -23,7 +22,7 @@ summary: Mouser Expands its Distribution Business by Increasing Inventory in Ind
   Support Smart Factories, AI and Robotics The Malaysian Reserve
 first_seen: '2026-12-14T10:04:12Z'
 last_seen: '2026-12-14T10:04:12Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -34,7 +33,7 @@ sightings:
   kind: news
 ---
 
-# Mouser Expands its Distribution Business by Increasing Inventory in Industrial Automation to Support Smart Factories, AI and Robotics
+# Mouser Electronics
 
 Mouser Expands its Distribution Business by Increasing Inventory in Industrial Automation to Support Smart Factories, AI and Robotics The Malaysian Reserve
 

@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMirgFBVV95cUxNNG5oaUhSZkMx
 summary: 'Case study: Talcott retail annuity transformation EY'
 first_seen: '2026-11-26T04:11:57Z'
 last_seen: '2026-12-14T10:04:12Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

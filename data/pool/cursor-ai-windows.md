@@ -22,7 +22,7 @@ summary: Cursor AI code editor for Windows x64. Agent-first coding, codebase con
   integrated AI workflows.
 first_seen: '2026-12-14T10:01:34Z'
 last_seen: '2026-12-14T10:01:34Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

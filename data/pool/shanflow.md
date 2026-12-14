@@ -22,7 +22,7 @@ summary: 'Free desktop app for Claude Code, Codex and Antigravity: chat, review 
   and browser in one window. macOS and Windows.'
 first_seen: '2026-12-14T10:01:34Z'
 last_seen: '2026-12-14T10:01:34Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

@@ -1,0 +1,43 @@
+- id: req-initial-technomachina-2026-12-14
+  project_slug: technomachina
+  level: initial
+  reviewed_at: '2026-12-14T10:00:27Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它解决的是快速生成 techno 片段，但痛点刚性不足：多数场景用现成音乐即可，浏览器 toy 无可核对交付结果，属看着挺好但没有也行。
+    evidence_ids:
+    - ev-d7016dd610b9499b
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：价值不成立。社区讨论仅 13 票 3 条评论，无留存、复购或重复使用证据。
+    evidence_ids:
+    - ev-d7016dd610b9499b
+  - gate: model
+    status: insufficient
+    reason: 未进入：价值不成立。未披露定价、收费模式或买方，无法判断谁付钱。
+    evidence_ids:
+    - ev-d7016dd610b9499b
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值不成立。无交付结果可核验，无客户案例或输出质量证明。
+    evidence_ids:
+    - ev-d7016dd610b9499b
+  next_validation: 核验浏览器端生成是否支持参数化输入（BPM、和声、节奏型）及输出是否可导出为 WAV/MP3 用于实际配乐场景。
+  market: ''
+  job: 独立电子音乐制作者或 DJ 在需要快速产出 techno 风格背景音乐片段时，打开浏览器直接生成，无需启动 DAW 或加载采样包。
+  job_en: Independent electronic producers or DJs who need to quickly produce a techno-style background
+    clip open the browser and generate directly, without launching a DAW or loading sample packs.
+  pain: 用 DAW 制作 techno 需安装软件、配置插件、手动编排节奏与和声，门槛高且耗时；但多数 casual 场景（视频配乐、活动暖场）并不需要完整制作流程。
+  pain_en: Making techno in a DAW requires software install, plugin configuration, and manual arrangement—high
+    barrier and time cost—yet most casual use cases (video BGM, event warm-up) do not need a full production
+    workflow.
+  current_alternative: 使用 Ableton / FL Studio 等 DAW 手动制作，或直接使用现成 track 与采样包。
+  current_alternative_en: Use Ableton / FL Studio DAWs to produce manually, or grab ready-made tracks
+    and sample packs.
+  usage_reason: 推断：对只需一段 techno 片段的用户，浏览器端直接生成比打开 DAW 快；但痛点刚性不足，多数场景用现成音乐即可，社区讨论仅 13 票 3 条评论，缺少留存、复购或付费证据。
+  usage_reason_en: 'Inferred: for users who only need a short techno clip, browser-based generation is
+    faster than opening a DAW; however, the pain is not rigid—most cases are covered by existing tracks—and
+    community signal is thin (13 votes, 3 comments) with no retention, repeat-use, or payment evidence.'

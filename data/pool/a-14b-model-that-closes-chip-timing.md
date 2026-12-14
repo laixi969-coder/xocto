@@ -21,7 +21,7 @@ canonical_url: https://huggingface.co/spaces/JagMaddipatla/rtl-timing-writeup
 summary: ''
 first_seen: '2026-12-14T10:02:03Z'
 last_seen: '2026-12-14T10:02:03Z'
-status: pending_filter
+status: rejected
 sources:
 - huggingface
 sightings:

@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMipAFBVV95cUxPYkZ2c0psb1hk
 summary: AI Is Giving The Kill Chain A False-Precision Problem – Analysis Eurasia Review
 first_seen: '2026-09-01T02:19:49Z'
 last_seen: '2026-09-01T14:56:33Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

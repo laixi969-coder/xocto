@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiWEFVX3lxTE8wS1BCZEdiNGh5
 summary: South Korean Home Shopping Firms Expand AI From Shopping to Product Planning 파이낸셜뉴스
 first_seen: '2026-12-14T10:04:12Z'
 last_seen: '2026-12-14T10:04:12Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

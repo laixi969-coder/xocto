@@ -21,7 +21,7 @@ canonical_url: https://github.com/Ndarrr07/pro-llm-api-hub
 summary: 'Pro LLM API Hub: Structured Dataset of Large Language Model Interfaces'
 first_seen: '2026-12-05T03:39:33Z'
 last_seen: '2026-12-14T10:01:34Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

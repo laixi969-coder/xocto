@@ -1,0 +1,48 @@
+- id: req-initial-claude-ready-2026-12-14
+  project_slug: claude-ready
+  level: initial
+  reviewed_at: '2026-12-14T10:01:34Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是 AI 编码代理落地后'如何把约束写对'的刚性任务：旧流程是手写 CLAUDE.md + 权限文件，痛点是粒度难拿捏、维护成本高；产品通过扫描仓库结构自动生成带模块边界的配置首版，减少初始设置负担。买方暂时不明确（推断为团队工程负责人），但不影响需求结构成立。
+    evidence_ids:
+    - ev-b3f183289c15b7e7
+    - ev-1bae75cea7b439c8
+  - gate: consensus
+    status: insufficient
+    reason: 179 star、20 fork 证明有真实使用，但无用户评价、无客户案例、无团队部署记录；近 16 天仅增 9 star，未见社区讨论热度或外部导流事件，共识信号弱。
+    evidence_ids:
+    - ev-1bae75cea7b439c8
+    - ev-81a01884e2ce4665
+  - gate: model
+    status: insufficient
+    reason: 纯开源免费，无定价页、无 SaaS 托管、无团队许可模型；若未来靠 CI 集成或企业版收费，需观察是否出现 to B 付费路径，当前无信号。
+    evidence_ids:
+    - ev-b3f183289c15b7e7
+  - gate: truth
+    status: insufficient
+    reason: 0 open issue 暗示基础可用，但无部署文档、无客户反馈、无留存或重复使用证据；不能确认团队是否将其留在日常工作流中。
+    evidence_ids:
+    - ev-1bae75cea7b439c8
+  next_validation: 两周内检查该仓库是否新增 CI 集成模板、企业权限模板或付费托管/团队许可页面；同时关注 Claude Code 官方文档是否已将 scaffolding 步骤内建，若内建则本产品的独立价值消失。
+  market: ''
+  job: 已采用 Claude Code 的全栈或后端工程师，在 clone 仓库或新建项目后，需要编写 CLAUDE.md、权限规则和钩子脚本，让代理在团队约定内工作而非自由操作。
+  job_en: Full-stack or backend engineers who have adopted Claude Code need, after cloning or creating
+    a repo, to author CLAUDE.md, permission rules, and hook scripts so the agent operates within team
+    conventions rather than freely.
+  pain: 手写代理约束文件耗时且易漏：权限写宽代理越界，写窄代理罢工；不同模块需要不同粒度，手工维护成本高（推断，基于任务结构）。
+  pain_en: 'Hand-writing agent constraint files is time-consuming and error-prone: permissions too broad
+    let the agent overstep, too narrow it stalls; per-module granularity makes manual upkeep costly (inference
+    from task structure).'
+  current_alternative: 按 Claude Code 官方文档模板逐字段手写 CLAUDE.md 和 rules 文件，遇到代理行为异常再逐条修补；多人协作时靠口头约定同步配置。
+  current_alternative_en: Manually filling in CLAUDE.md and rules files from Claude Code's official doc
+    templates, then patching line by line when the agent misbehaves; in team settings, syncing configs
+    via verbal agreement.
+  usage_reason: 相比手写模板，/claude-ready 根据实际目录结构一次性生成带模块边界的配置首版，把初始设置从约 30 分钟试错缩短到几秒；刚 clone 仓库就希望代理立刻按项目约定工作的工程师会选择它（推断，基于产品能力与任务匹配）。
+  usage_reason_en: Versus hand-writing templates, /claude-ready generates a first-pass config with module
+    boundaries from the actual directory structure in seconds, cutting initial setup from ~30 min of trial-and-error;
+    engineers who just cloned a repo and want the agent to respect project conventions immediately would
+    choose it (inference based on product capability and task fit).

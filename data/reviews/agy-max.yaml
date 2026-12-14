@@ -1,0 +1,45 @@
+- id: req-initial-agy-max-2026-12-14
+  project_slug: agy-max
+  level: initial
+  reviewed_at: '2026-12-14T10:01:34Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 解决重度多账号 AI 编程用户的集中管理需求，痛点真实但属便利层而非阻塞层；不采用不会阻断工作流，只是多几步切换。买方为个人开发者，付费意愿未验证。
+    evidence_ids:
+    - ev-945dd0be2f5a2bc3
+  - gate: consensus
+    status: insufficient
+    reason: 三周内星标从 229 增至 245，增速平稳但量级有限；未见社区对多账号或代理痛点的集中讨论，无法确认共识已形成。
+    evidence_ids:
+    - ev-945dd0be2f5a2bc3
+    - ev-49f9f357de02b817
+  - gate: model
+    status: insufficient
+    reason: 开源项目，无定价页或商业模式说明；付费路径（按账号数、按使用量、企业授权）均未披露，商业闭环不可判定。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 仓库存在且代码可运行（推断），但无部署文档、无客户案例、无独立评价可核验实际交付质量与稳定性。
+    evidence_ids: []
+  next_validation: 开源仓库 issue 与 discussion 区是否出现多账号或代理场景的具体用户反馈，以及是否出现企业部署或付费插件分叉。
+  market: ''
+  job: 重度 AI 编程用户在同时使用多个 Google Antigravity 2.0 账号或需代理访问时，打开 Antigravity Max 统一管理账号、切换模型上下文、监控配额并执行 Codex
+    风格搜索与目标设定。
+  job_en: Heavy AI-coding users managing multiple Antigravity 2.0 accounts or requiring proxy access open
+    Antigravity Max to manage accounts, switch model contexts, monitor quotas, and run Codex-style search
+    and goal-setting from one panel.
+  pain: 原生 Antigravity 界面不支持多账号并行、无 TUN 代理配置和集中配额查看；用户需在官方面板、系统代理和多浏览器标签之间反复切换，容易丢失上下文。
+  pain_en: The native Antigravity interface lacks multi-account parallelism, no-TUN proxy configuration,
+    and centralized quota visibility; users juggle the official panel, system proxy, and multiple tabs,
+    risking lost context.
+  current_alternative: 手动在多个浏览器标签中切换账号、用系统级代理工具处理网络限制、单独记录各账号配额，或等待官方更新。
+  current_alternative_en: Manually switching browser tabs for different accounts, using a system-level
+    proxy tool for network restrictions, and manually tracking quotas per account.
+  usage_reason: （推断）相较于手动切换与分散记录，Antigravity Max 把多账号、代理与配额收进一个面板，减少切换步骤与上下文丢失；因此重度多账号用户或受限网络下的开发者会选择它，但缺少留存与复购证据，无法确认已形成长期工作流。
+  usage_reason_en: (Inferred) Compared to manual tab-switching and scattered tracking, Antigravity Max
+    consolidates multi-account, proxy, and quota views into one panel, cutting switching steps and context
+    loss; heavy multi-account users or developers in restricted networks would choose it, but no retention
+    or repeat-use evidence confirms a long-term workflow yet.

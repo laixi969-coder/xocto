@@ -1,0 +1,43 @@
+- id: req-initial-order-flow-mcp-2026-12-14
+  project_slug: order-flow-mcp
+  level: initial
+  reviewed_at: '2026-12-14T10:01:34Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 工作流结构清晰：交易者需将逐笔订单流喂入 LLM 做盘口判断，旧做法是手写连接器或人工读数，产品用 MCP 标准接口替代该环节，交付可确定。
+    evidence_ids:
+    - ev-9558254c0f086a87
+  - gate: consensus
+    status: insufficient
+    reason: 两周内星标从 61 涨至 110 说明有社区关注，但无用户评价、issue 讨论或部署案例可证实实际交易场景使用。
+    evidence_ids:
+    - ev-3e3a030bfbd56386
+    - ev-e3cf6c3d038fef4c
+  - gate: model
+    status: insufficient
+    reason: 完全免费开源，未见定价页或付费订阅路径；买方与变现方式均无法从现有材料判断。
+    evidence_ids: []
+  - gate: truth
+    status: supported
+    reason: 作为 MCP 服务器拉取实时订单流并输出结构化数据，功能可通过部署复现；核心交付（数据流通路）是确定性的。
+    evidence_ids:
+    - ev-e3cf6c3d038fef4c
+  next_validation: 官方文档中列出的支持交易所清单与字段说明，或开源社区讨论区中非作者用户发布的实际交易场景调用示例。
+  market: ''
+  job: 量化交易者或金融分析师在搭建 AI 辅助盘口分析时，需要把交易所实时逐笔订单流数据接入 LLM，让模型基于委托数据判断买卖盘力量。
+  job_en: Quant traders and financial analysts building AI-assisted order-book analysis need to pipe live
+    tick-level exchange data into an LLM so the model can read buy/sell pressure.
+  pain: 手工写交易所 API 到 LLM 之间的数据解析和格式转换繁琐且易出错；Bloomberg 等终端不提供 MCP 接口；通用 SaaS 数据工具不覆盖逐笔订单流场景。
+  pain_en: Hand-writing data parsers and format converters between exchange APIs and LLMs is tedious and
+    error-prone; Bloomberg and similar terminals offer no MCP interface; generic SaaS data tools do not
+    cover tick-level order-flow use cases.
+  current_alternative: 直接调交易所 REST API 手动解析后贴入 prompt；或用终端人工读数；部分团队自研中间件。
+  current_alternative_en: Calling exchange REST APIs and manually pasting parsed data into prompts; reading
+    terminal data by hand; or building internal middleware.
+  usage_reason: 推断：相比手写连接器，该服务把订单流标准化为 MCP 工具调用，省去解析和格式转换步骤；免费开源降低试用门槛，但尚无付费或持续使用证据。
+  usage_reason_en: 'Inference: versus hand-built connectors, this service standardizes order-flow into
+    MCP tool calls, eliminating parse-and-format steps; free open-source lowers the trial barrier, but
+    no paid or sustained-use evidence yet.'

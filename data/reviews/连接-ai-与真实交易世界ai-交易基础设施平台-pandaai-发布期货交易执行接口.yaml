@@ -1,0 +1,44 @@
+- id: req-initial-连接-ai-与真实交易世界ai-交易基础设施平台-pandaai-发布期货交易执行接口-2026-12-14
+  project_slug: 连接-ai-与真实交易世界ai-交易基础设施平台-pandaai-发布期货交易执行接口
+  level: initial
+  reviewed_at: '2026-12-14T10:04:12Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: AI信号到期货执行的闭环是量化交易工作流中的刚性环节，中小团队自建通道成本高，接口直接解决工程与合规负担。基于产品功能推断，尚无客户案例佐证。
+    evidence_ids:
+    - ev-664fcae5edf876fb
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料中无用户采用数据、交易员评价或社区讨论，无法判断市场共识。
+    evidence_ids:
+    - ev-664fcae5edf876fb
+  - gate: model
+    status: insufficient
+    reason: 未披露计费方式（按API调用、按成交笔数、订阅或收益分成均有可能），买方是机构还是个人交易员不明。这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-664fcae5edf876fb
+  - gate: truth
+    status: insufficient
+    reason: 无法核验执行接口的延迟、可靠性与合规覆盖范围，缺少SLA文档或实测数据。
+    evidence_ids:
+    - ev-664fcae5edf876fb
+  next_validation: PandaAI官方文档或定价页中披露的期货品种支持范围、接入方式、计费模式及执行SLA承诺
+  market: ''
+  job: 使用AI策略进行期货交易的交易员或量化团队，在模型生成买卖信号后，需要将信号转化为合规期货订单、路由到正确通道并完成成交
+  job_en: Traders or quant teams running AI-based futures strategies who need to convert model signals
+    into compliant orders, route them to the correct broker channel, and complete execution
+  pain: 策略到执行的最后一公里需自建订单路由、对接多个期货公司通道、处理异常回报与风控校验，中小团队工程维护成本高且合规风险大
+  pain_en: The last mile from signal to execution requires building custom order routing, connecting multiple
+    futures brokers, and handling error callbacks and risk checks—costly and compliance-risky for small
+    teams
+  current_alternative: 自建API对接CTP等期货公司通道，或依赖期货公司交易终端手动下单
+  current_alternative_en: Self-built API integration with CTP or other futures broker gateways, or manual
+    order placement via broker terminals
+  usage_reason: 推断：PandaAI将AI信号直接路由到期货执行通道，省去自建订单路由与多通道对接的工程负担，量化团队无需维护底层执行链路即可让策略从信号到成交闭环，因此会在策略已验证但执行基建跟不上时选择接入
+  usage_reason_en: 'Inferred: PandaAI routes AI signals directly into futures execution channels, eliminating
+    the engineering burden of building custom order routing and multi-broker integration. Quant teams
+    can close the signal-to-fill loop without maintaining execution infrastructure, making it attractive
+    when strategies are validated but execution plumbing lags'

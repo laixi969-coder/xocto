@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiS0FVX3lxTE1JTkpDRGxTTFFM
 summary: “Have 12 AI Employees” ... Hancom Also Takes on the “AI Assistant” Challenge 매일경제
 first_seen: '2026-12-14T10:04:12Z'
 last_seen: '2026-12-14T10:04:12Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

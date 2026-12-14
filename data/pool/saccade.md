@@ -21,7 +21,7 @@ canonical_url: https://github.com/nanlogic/saccade
 summary: Live semantic browser truth for AI agents
 first_seen: '2026-08-31T23:35:39Z'
 last_seen: '2026-09-01T14:55:58Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

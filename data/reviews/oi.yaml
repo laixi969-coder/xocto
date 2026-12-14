@@ -1,0 +1,42 @@
+- id: req-initial-oi-2026-12-14
+  project_slug: oi
+  level: initial
+  reviewed_at: '2026-12-14T10:01:34Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开材料仅标注为编码代理，未说明解决哪项具体编码任务或替代哪一步旧流程，痛点与使用场景无法还原。
+    evidence_ids:
+    - ev-1900ac0f095ca939
+    - ev-642355918788f5d6
+    - ev-2d0a6db4ff43f7f3
+  - gate: consensus
+    status: insufficient
+    reason: 开源活跃度 180 星标、15 天增长 2，无社区讨论或用户反馈信号，共识尚未形成。
+    evidence_ids:
+    - ev-2d0a6db4ff43f7f3
+  - gate: model
+    status: insufficient
+    reason: 无定价页、无收费模式描述，买方与付费路径不明；此为判断，非已验证事实。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 无用户案例、交付结果或留存证据，无法核验承诺是否确定性兑现。
+    evidence_ids: []
+  next_validation: 检查仓库 README 与最近 commit，确认 oi 针对的具体编码任务、支持的语言/框架、与 Cursor 或 Copilot 的差异化功能描述及任何早期用户反馈。
+  market: ''
+  job: 软件工程师在编写、重构或调试代码时，需要自动化完成部分编码任务
+  job_en: A software engineer writing, refactoring, or debugging code who needs to automate part of the
+    coding task
+  pain: 公开材料未说明 oi 解决的具体痛点；编码代理品类竞争激烈，差异化痛点尚不明确
+  pain_en: Public materials do not specify what pain oi solves; the coding-agent category is highly competitive
+    and the differentiated pain point is unclear
+  current_alternative: 开发者目前使用 Cursor、Windsurf、Copilot 等已有编码代理，或手动编写代码
+  current_alternative_en: Developers currently use existing coding agents like Cursor, Windsurf, or Copilot,
+    or write code manually
+  usage_reason: 无法从公开材料判断用户选择 oi 而非现有替代品的具体原因；开源活跃度增长平缓（15 天 +2 星标），尚无用户反馈或客户案例支持采用动机
+  usage_reason_en: Cannot determine from public materials why a user would choose oi over existing alternatives;
+    open-source activity growth is flat (+2 stars in 15 days) and no user feedback or case studies support
+    adoption motivation

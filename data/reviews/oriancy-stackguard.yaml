@@ -1,0 +1,41 @@
+- id: req-initial-oriancy-stackguard-2026-12-14
+  project_slug: oriancy-stackguard
+  level: initial
+  reviewed_at: '2026-12-14T10:00:27Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: MCP 服务器是 2025–2026 年新增基础设施，安全审计工具存在真空；离线 + 自动修复解决合规与效率双重痛点，交付物（报告 + diff）可确定。
+    evidence_ids:
+    - ev-da559735eb280691
+  - gate: consensus
+    status: insufficient
+    reason: 刚在发布平台上线，无用户评价、部署案例或社区讨论可证实已有团队实际采用。
+    evidence_ids:
+    - ev-da559735eb280691
+  - gate: model
+    status: insufficient
+    reason: 未见定价页或付费路径；买方可能是企业内部 DevSecOps 团队或安全审计外包商，但公开材料中无法确认谁付费。
+    evidence_ids: []
+  - gate: truth
+    status: supported
+    reason: 离线 AST 分析 + 自动修复是技术上可验证的交付路径；能否真正检出 MCP 特有漏洞取决于规则库深度，当前材料未展示规则清单。
+    evidence_ids:
+    - ev-da559735eb280691
+  next_validation: 官方文档中列出的检测规则清单与实际修复示例，或首批企业客户部署案例。
+  market: ''
+  job: DevSecOps 工程师在将 MCP 服务器或 Docker 镜像推入生产前，需审计配置是否存在安全漏洞（权限过宽、未签名镜像、敏感信息泄露），确保合规后再部署。
+  job_en: DevSecOps engineers auditing MCP server or Docker image configs for security misconfigurations
+    (over-permissive permissions, unsigned images, leaked secrets) before production deployment.
+  pain: MCP 是 2025–2026 年才铺开的新协议，现有 SAST 工具规则库尚未覆盖 MCP 特有攻击面；云端审计工具对数据出域敏感行业存在合规障碍。
+  pain_en: MCP is a protocol that only matured in 2025–2026; existing SAST rule sets do not cover MCP-specific
+    attack surfaces; cloud-based audit tools face compliance barriers for data-residency-sensitive industries.
+  current_alternative: 人工 code review 配置文件；跑通用 SAST 工具后手动过滤误报；或在内部流程中直接跳过 MCP 安全审计。
+  current_alternative_en: Manual code review of config files; running generic SAST tools and manually
+    filtering false positives; or skipping MCP security audits in internal processes.
+  usage_reason: 推断：相比通用 SAST，StackGuard 离线运行满足数据不出域要求，且针对 MCP/Docker 有专用规则，减少人工过滤误报步骤；具体检出率和误报率待核验。
+  usage_reason_en: 'Inference: versus generic SAST, StackGuard runs offline to satisfy data-residency
+    requirements and targets MCP/Docker with dedicated rules, reducing manual false-positive filtering;
+    detection rate and false-positive rate unconfirmed.'

@@ -21,7 +21,7 @@ canonical_url: https://github.com/fixamans/discord-local-uncensored-ai-deep-live
 summary: Live webcam visuals transformed through local AI, streamed into Discord workflows.
 first_seen: '2026-11-28T03:55:23Z'
 last_seen: '2026-12-14T10:01:34Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

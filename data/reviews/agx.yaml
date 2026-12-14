@@ -1,0 +1,43 @@
+- id: req-initial-agx-2026-12-14
+  project_slug: agx
+  level: initial
+  reviewed_at: '2026-12-14T10:01:34Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者在私有环境中运行 AI agent 时配额受限和框架碎片化的痛点，旧做法是手动配置多个独立通道且承担公网暴露风险
+    evidence_ids:
+    - ev-c8faafeafc81e3ce
+  - gate: consensus
+    status: insufficient
+    reason: 开源星标 440、fork 48 表明有开发者兴趣，open issue 仅 1 个说明项目相对稳定，但无客户案例、无留存或复购证据；星标是关注度指标而非持续采用证据
+    evidence_ids:
+    - ev-c8faafeafc81e3ce
+  - gate: model
+    status: insufficient
+    reason: 开源项目无定价信息，买方可能是需要私有 agent 部署的开发者团队或托管服务客户；这是判断，不是已验证事实
+    evidence_ids:
+    - ev-c8faafeafc81e3ce
+  - gate: truth
+    status: insufficient
+    reason: '''2x quota''是项目自身宣称，具体实现机制（聚合多账户、请求合并或其他）未在材料中说明；Tailscale 断连时 agent 的 fallback 行为未验证，桥接可靠性存疑'
+    evidence_ids:
+    - ev-c8faafeafc81e3ce
+  next_validation: agx 仓库 README 或 issue 中是否说明 2x 配额的具体实现机制（聚合多 Gemini 账户？请求合并？）以及 Tailscale 断连时的 fallback
+    行为
+  market: ''
+  job: 开发者在本地或 Tailscale 私有网络中运行 AI agent 执行终端操作时，需要绕过公网暴露风险和 Gemini 配额限制来统一管理多个 agent 框架
+  job_en: Developers running AI agents locally or on Tailscale private networks to execute terminal operations
+    need to bypass public-exposure risk and Gemini quota limits while managing multiple agent frameworks
+  pain: Gemini API 配额有限，将 agent 端点暴露在公网有安全风险，且 Antigravity、MCP、Vertex AI 等框架之间不联通，需手动切换配置
+  pain_en: Gemini API quotas are limited, exposing agent endpoints publicly creates security risk, and
+    frameworks like Antigravity, MCP, and Vertex AI are siloed, requiring manual switching and configuration
+  current_alternative: 手动切换不同 agent 框架、自行部署 MCP 服务端、忍受配额限制，或在公网运行 agent 承担安全风险
+  current_alternative_en: Manually switching between agent frameworks, self-deploying MCP servers, accepting
+    quota limits, or running agents on public internet with security risk
+  usage_reason: 推断：agx 把多个 agent 生态桥接到一个终端 TUI，减少开发者在私有环境中配置 agent 通道的步骤；需要私有部署且受配额限制的开发者团队会选它来统一管理，降低安全暴露面
+  usage_reason_en: 'Inference: agx bridges multiple agent ecosystems into one terminal TUI, reducing steps
+    for developers configuring agent channels in private environments; teams needing private deployment
+    with quota constraints choose it for unified management and reduced security exposure'

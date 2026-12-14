@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiigFBVV95cUxOU2wtazU1dGot
 summary: The AI SEO play hiding in your customer data Stacker
 first_seen: '2026-08-31T23:50:04Z'
 last_seen: '2026-09-01T14:56:33Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

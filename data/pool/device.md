@@ -21,7 +21,7 @@ canonical_url: https://devicedaw.github.io
 summary: a free open-source DAW for Mac, Windows and Linux
 first_seen: '2026-12-01T10:55:09Z'
 last_seen: '2026-12-14T10:04:12Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 - officialfeeds

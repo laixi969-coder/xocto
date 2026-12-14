@@ -1,0 +1,45 @@
+- id: req-initial-ai-nsfwgen-photo-video-2026-12-14
+  project_slug: ai-nsfwgen-photo-video
+  level: initial
+  reviewed_at: '2026-12-14T10:01:34Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 解决主流AI图像工具安全过滤导致的成人出图受阻问题；旧替代为自行部署无过滤SD或委托画师，本工具提供开箱即用流程（推断：基于产品定位与星数信号）。
+    evidence_ids:
+    - ev-a738923e0d7cd2b5
+  - gate: consensus
+    status: insufficient
+    reason: 144星与1 fork表明有早期关注，但无用户评价、社区讨论或客户案例可确认持续采用与留存。
+    evidence_ids:
+    - ev-a738923e0d7cd2b5
+  - gate: model
+    status: insufficient
+    reason: 未见定价页或收费模式，买方推测为创作者本人（to C）或成人内容工作室（to B），属判断非已验证事实。
+    evidence_ids:
+    - ev-a738923e0d7cd2b5
+  - gate: truth
+    status: insufficient
+    reason: 材料中无输出样例、部署文档或内容合规边界说明，交付确定性未核验。
+    evidence_ids:
+    - ev-a738923e0d7cd2b5
+  next_validation: 检查该仓库是否补充了定价页、输出示例或部署文档；查看 issue 与 discussion 中是否有创作者反馈实际出图质量与合规问题。
+  market: ''
+  job: 独立创作者或成人内容制作者需要在主流AI图像工具拒绝出图时，用文字提示词和风格参数生成成人向数字图片，交付插画、角色卡或虚拟伴侣头像等成品。
+  job_en: Indie creators or adult content producers need to generate adult-oriented digital images from
+    text prompts and style parameters when mainstream AI tools refuse, delivering illustration, character
+    cards, or avatar assets.
+  pain: 主流AI图像工具内置安全过滤，拒绝或模糊化成人内容，创作者反复撞墙、无法完成指定题材的出图任务。
+  pain_en: Mainstream AI image tools have built-in safety filters that refuse or blur adult content, forcing
+    creators to repeatedly hit walls and fail to complete specified art briefs.
+  current_alternative: 手动绘图、自行部署无过滤的本地Stable Diffusion模型（需硬件与技术门槛），或在成人创作社区委托画师（周期长、价格高）。
+  current_alternative_en: Manual drawing, self-hosting unfiltered local Stable Diffusion models (hardware
+    and technical barrier), or commissioning artists in adult-creation communities (long turnaround, high
+    cost).
+  usage_reason: （推断）相比自行部署本地模型需配置硬件与调参，本工具提供开箱即用的提示词到图片流程，减少部署环节；相比委托画师，出图周期从数天缩至数分钟。144星表明有创作者实际使用，但尚无留存或付费证据。
+  usage_reason_en: (Inferred) vs. self-hosting local models requiring hardware setup and tuning, this
+    tool offers a prompt-to-image pipeline out of the box, cutting deployment effort; vs. commissioning
+    an artist, turnaround drops from days to minutes. 144 stars indicate actual use, but no retention
+    or payment evidence yet.

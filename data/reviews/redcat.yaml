@@ -1,0 +1,48 @@
+- id: req-initial-redcat-2026-12-14
+  project_slug: redcat
+  level: initial
+  reviewed_at: '2026-12-14T10:01:34Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 AI 代理安全测试中结果不可复现、不可审计的刚性痛点；旧流程为手工猜测注入点加逐条记录，痛点结构明确。
+    evidence_ids:
+    - ev-4c1120f1ed6f96e3
+  - gate: consensus
+    status: insufficient
+    reason: 两周内 star 从 118 增至 230 属早期增长信号，但无用户评价、客户案例或公开采用数据，持续使用未验证。
+    evidence_ids:
+    - ev-f7b9a46d8d7204f5
+    - ev-259eaf6ce5197a29
+    - ev-4c1120f1ed6f96e3
+  - gate: model
+    status: insufficient
+    reason: 开源项目，无定价页，买方（安全团队、AI 平台厂商、监管机构）未公开，商业模式为推断而非已验证事实。
+    evidence_ids:
+    - ev-4c1120f1ed6f96e3
+  - gate: truth
+    status: insufficient
+    reason: 无已发布的复现测试报告、与现有工具的基准对比或监管验收记录，证据门控能否产出真正可复现报告仍待核验。
+    evidence_ids:
+    - ev-4c1120f1ed6f96e3
+  next_validation: 仓库 discussion 或 issue 区是否出现外部安全团队提交复现报告的讨论，以及是否出现商业版按漏洞报告份数计价的定价页
+  market: ''
+  job: AI 安全工程师在部署前或监管审计前，需要对 AI 代理的决策链做授权渗透测试，处理攻击向量清单和代理响应日志，产出可复现、可归档的漏洞报告
+  job_en: AI security engineers need authorized penetration testing of AI agent decision chains before
+    deployment or regulatory audit, processing attack vector lists and agent response logs to produce
+    reproducible, archivable vulnerability reports
+  pain: 过去手动红队测试 AI 代理靠猜测注入点、逐条记录响应，结果不可复现、不可审计，监管和客户无法核验测试覆盖度，重复测试成本高
+  pain_en: Previously, manual red-team testing of AI agents relied on guessing injection points and logging
+    responses one by one; results were not reproducible or auditable, regulators and clients could not
+    verify test coverage, and repeated testing was costly
+  current_alternative: 通用渗透测试工具（针对传统 API 端点）加手工编写测试脚本，逐条记录代理输出，人工判断是否构成漏洞
+  current_alternative_en: Generic penetration testing tools (for traditional API endpoints) plus hand-written
+    test scripts, logging agent outputs one by one, manually judging whether results constitute vulnerabilities
+  usage_reason: 推断：redcat 用假设驱动路由将攻击向量定向到代理决策链特定节点，证据门控自动过滤不可复现结果，将原本数小时的手工记录压缩为可归档的确定性报告，因此需要向监管或客户提交可复现安全证据的
+    AI 部署团队会优先采用
+  usage_reason_en: 'Inferred: redcat uses hypothesis-driven routing to direct attack vectors to specific
+    agent decision-chain nodes, with evidence gates auto-filtering non-reproducible results, compressing
+    hours of manual logging into an archivable deterministic report; AI deployment teams that must submit
+    reproducible security evidence to regulators or clients would adopt it first'

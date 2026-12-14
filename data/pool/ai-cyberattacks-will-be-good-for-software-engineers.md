@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiO0FVX3lxTE5fTHczSUQtd2hR
 summary: AI cyberattacks will be good for software engineers Howl.Link
 first_seen: '2026-12-14T10:04:12Z'
 last_seen: '2026-12-14T10:04:12Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

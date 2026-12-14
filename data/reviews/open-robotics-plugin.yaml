@@ -1,0 +1,43 @@
+- id: req-initial-open-robotics-plugin-2026-12-14
+  project_slug: open-robotics-plugin
+  level: initial
+  reviewed_at: '2026-12-14T10:01:34Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 机器人工程师的 sim2real、感知调参、bring-up 是高频且步骤多的刚性任务，痛点具体；买方为工程师本人或其团队，需求结构成立。
+    evidence_ids:
+    - ev-7d364d4211d18cae
+  - gate: consensus
+    status: insufficient
+    reason: 325 星 / 4 fork / 0 issue 显示中等关注但社区互动极低，无法确认持续采用或重复使用。
+    evidence_ids:
+    - ev-7d364d4211d18cae
+  - gate: model
+    status: insufficient
+    reason: Apache-2.0 开源，无定价页、无客户案例、无付费路径；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-7d364d4211d18cae
+  - gate: truth
+    status: challenged
+    reason: 内容适配自 google-deepmind 原版插件，非原创工作流；交付物为技能文件，无独立可核验的结果输出或安全边界说明。
+    evidence_ids:
+    - ev-93c67aadc6ac3354
+  next_validation: 检查 eust-w 仓库近 30 天是否有针对特定机器人平台（四足、协作臂）的新增适配 PR 或 issue，以及 AI 编码工具社区中是否出现使用该插件后 sim2real
+    成功率或 bring-up 时间的可复现实测数据。
+  market: ''
+  job: 机器人工程师在搭建 MuJoCo 仿真、调感知参数、做 sim2real 迁移或机器人 bring-up 时，需按多步流程编写和调试脚本
+  job_en: Robotics engineers setting up MuJoCo sims, tuning perception, doing sim2real transfer, or robot
+    bring-up need to write and debug scripts step by step
+  pain: 这些子任务专业性强、步骤多且参数耦合紧密，手动编写容易遗漏边界条件或漏调关键参数
+  pain_en: These subtasks are highly specialized, multi-step, and tightly parameter-coupled; manual coding
+    easily misses boundary conditions or key tuning parameters
+  current_alternative: 手动编写 MuJoCo/PyBullet 脚本、查阅论文与论坛，或使用 Google 原版 robotics-antigravity-plugin
+  current_alternative_en: Manual MuJoCo/PyBullet scripting, reading papers and forums, or using Google's
+    original robotics-antigravity-plugin
+  usage_reason: 推断：相较手动编写，插件将多步工作流预结构化为 AI 可执行的技能序列，减少工程师在从零写脚本这一步的时间；适合已熟悉 MuJoCo 但需跨多个子任务切换的工程师。缺少留存或重复使用证据。
+  usage_reason_en: 'Inferred: vs. manual coding, the plugin pre-structures multi-step workflows into AI-executable
+    skill sequences, cutting time on writing scripts from scratch. Suited to engineers already familiar
+    with MuJoCo but juggling multiple subtasks. No retention or repeat-use evidence.'

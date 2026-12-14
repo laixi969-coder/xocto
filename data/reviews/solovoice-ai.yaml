@@ -1,0 +1,49 @@
+- id: req-initial-solovoice-ai-2026-12-14
+  project_slug: solovoice-ai
+  level: initial
+  reviewed_at: '2026-12-14T10:01:34Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 具体痛点清晰：嘈杂共享空间中通用降噪无法只过滤他人而保留本人音量，旧行为是换房间或忍受模糊音质；产品通过 12 秒声纹实现目标说话者分离，动作与交付闭环成立。证据仅来自仓库描述，无用户案例佐证。
+    evidence_ids:
+    - ev-8c3040e78cfb58fb
+    - ev-9ae6f2cc68b342cb
+    - ev-6670ca1f63759a9c
+  - gate: consensus
+    status: insufficient
+    reason: 46 星、4 fork、0 开放 issue，10 天内增长 3 星；无客户案例、无付费数据、无留存指标，无法确认持续采用。
+    evidence_ids:
+    - ev-8c3040e78cfb58fb
+    - ev-6670ca1f63759a9c
+  - gate: model
+    status: insufficient
+    reason: 开源仓库无定价页或商业模式说明；推断可能走开源核心加付费托管或嵌入第三方会议产品，但公开材料未披露。
+    evidence_ids:
+    - ev-8c3040e78cfb58fb
+  - gate: truth
+    status: insufficient
+    reason: 12 秒样本要求与实时分离已声明，但无准确率基准、失败率数据或部署文档，无法确认在真实多声源环境下交付是否稳定。
+    evidence_ids:
+    - ev-9ae6f2cc68b342cb
+  next_validation: 官方仓库 README 或部署文档中是否出现准确率基准、真实用户案例或付费托管版本说明
+  market: ''
+  job: 合租宿舍的学生或在家办公的远程工作者，在多人共用的嘈杂房间里需要进行视频会议、录音或直播，希望只保留自己的声音而过滤掉室友谈话、键盘声和街道噪音。
+  job_en: Students in shared dorms or remote workers in noisy home offices need clean single-speaker audio
+    for video calls, recordings, or live streams, filtering out roommate chatter, keyboard clicks, and
+    street noise.
+  pain: 通用软件降噪会同时压低背景人声和自身音量，无法精确分离目标说话者；硬件降噪耳机对房间混响和他人说话无效，用户反复换房间或忍受模糊音质。
+  pain_en: General-purpose software noise suppression attenuates all background including other voices
+    and the speaker's own volume; hardware ANC headsets do not stop room reverb or neighboring conversation,
+    so users keep changing rooms or accept muffled audio.
+  current_alternative: Windows 系统降噪、Krisp 等通用降噪软件，或换到更安静的房间、戴降噪耳机；内容创作者则租用录音室或等室友外出。
+  current_alternative_en: Windows built-in noise suppression, Krisp or similar general-purpose noise filters,
+    moving to a quieter room, wearing ANC headsets; content creators rent studio time or wait for roommates
+    to leave.
+  usage_reason: 推断：相比通用降噪只能整体减噪，SoloVoice 通过 12 秒声纹锁定目标说话者，在室友继续聊天的同时只提取本人语音，减少反复找安静房间或后期修补音频的步骤，因此合租学生或开放工位远程工作者在需要即时清晰通话时倾向使用它。
+  usage_reason_en: 'Inferred: unlike general noise suppression that reduces all background uniformly,
+    SoloVoice locks onto a target speaker via a 12-second voiceprint, extracting only that person''s voice
+    while roommates keep talking. This removes the step of hunting for a quiet room or post-editing audio,
+    so students in shared housing or remote workers in open offices reach for it during live calls.'

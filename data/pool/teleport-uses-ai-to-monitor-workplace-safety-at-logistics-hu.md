@@ -1,6 +1,6 @@
 ---
 slug: teleport-uses-ai-to-monitor-workplace-safety-at-logistics-hu
-name: Teleport Uses AI To Monitor Workplace Safety At Logistics Hub
+name: Teleport
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMilgFBVV95cUxNY1V5cm45TGlj
 summary: Teleport Uses AI To Monitor Workplace Safety At Logistics Hub Mena FN
 first_seen: '2026-12-14T10:04:12Z'
 last_seen: '2026-12-14T10:04:12Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# Teleport Uses AI To Monitor Workplace Safety At Logistics Hub
+# Teleport
 
 Teleport Uses AI To Monitor Workplace Safety At Logistics Hub Mena FN
 

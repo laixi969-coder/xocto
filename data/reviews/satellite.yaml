@@ -1,0 +1,39 @@
+- id: req-initial-satellite-2026-12-14
+  project_slug: satellite
+  level: initial
+  reviewed_at: '2026-12-14T10:00:27Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 编码代理已有市场（Claude Code、Copilot Agent 等），但缺乏受控执行与多代理管理环境是结构性缺口；痛点刚性，交付可确定（代理完成代码修改并产出可审查 diff）。
+    evidence_ids:
+    - ev-170d0c4d51a95197
+  - gate: consensus
+    status: insufficient
+    reason: 产品上线仅三天，无公开采用数据、社区讨论或客户案例，共识尚未形成。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与收费方式，买方（个人开发者 vs 团队 vs 平台）不明确；这是判断而非已验证事实。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 无法确认代理在该环境中执行后产出可审查、可合并的代码变更；具体交付边界与安全边界待核验。
+    evidence_ids: []
+  next_validation: 官方定价页或文档中披露的多代理并发管理、代码审查与 Git 集成流程
+  market: ''
+  job: 使用编码智能体（如 Claude Code、Copilot Agent）的开发者或工程团队，在承接代码任务时，需要在隔离工作区中运行多个代理并行修改代码并审查结果。
+  job_en: Developers or engineering teams using coding agents (e.g., Claude Code, Copilot Agent) who need
+    to run multiple agents in parallel on code tasks within an isolated workspace and review results.
+  pain: 在终端或通用 IDE 中运行编码代理缺乏任务隔离、版本控制集成和并行调度，多代理冲突时排查与合并成本高（推断）。
+  pain_en: Running coding agents in a terminal or generic IDE lacks task isolation, version-control integration,
+    and parallel scheduling; debugging and merging multi-agent conflicts is costly (inferred).
+  current_alternative: 直接在终端运行代理脚本，或用通用 IDE 配合 Git 手动管理代理产出的代码变更。
+  current_alternative_en: Running agent scripts directly in a terminal, or using a generic IDE with manual
+    Git management of agent-produced code changes.
+  usage_reason: 相较终端脚本，该环境将代理执行、代码审查与版本提交整合为单一工作流，减少开发者在代理输出与 Git 操作之间来回切换的负担（推断，具体交互流程待核验）。
+  usage_reason_en: Compared to terminal scripts, this environment integrates agent execution, code review,
+    and version commits into a single workflow, reducing back-and-forth between agent output and Git operations
+    (inferred; specific interaction flow unverified).

@@ -22,7 +22,7 @@ summary: 'Official pytorch implementation of "Grog3D: 3D Grounded Generation of 
   Views"'
 first_seen: '2026-12-14T10:01:34Z'
 last_seen: '2026-12-14T10:01:34Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

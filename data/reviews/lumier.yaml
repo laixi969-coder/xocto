@@ -1,0 +1,43 @@
+- id: req-initial-lumier-2026-12-14
+  project_slug: lumier
+  level: initial
+  reviewed_at: '2026-12-14T10:00:27Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决短视频生产者从创意到成片之间的多步拼接痛点；旧行为（逐段生成加剪辑）明确且耗时，不做的代价是产能瓶颈。
+    evidence_ids:
+    - ev-1d512eb6e66ef30a
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品发布页，无用户评价、采用数据或环比信号；'studio-quality'为产品自述，尚未有独立验证。
+    evidence_ids:
+    - ev-1d512eb6e66ef30a
+  - gate: model
+    status: insufficient
+    reason: 无定价页，买方（营销团队、创作者、代理商）与计价方式（按条、按席位、按订阅）未披露；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-1d512eb6e66ef30a
+  - gate: truth
+    status: insufficient
+    reason: '''studio-quality''为营销用语，尚无交付 SLA、分辨率上限或失败率数据；承诺能否确定性交付待核验。'
+    evidence_ids:
+    - ev-1d512eb6e66ef30a
+  next_validation: 官方定价页或首批客户案例中出现的按条成片付费记录
+  market: ''
+  job: 市场团队负责人或独立创作者在接到一条 15 至 60 秒的短视频需求后，用自然语言描述画面与节奏，希望直接拿到一条可发布的成片。
+  job_en: A marketing lead or solo creator receives a 15-to-60-second video brief and wants to type the
+    concept in natural language and get a publish-ready finished video.
+  pain: 传统流程需脚本、分镜、素材采集、逐段生成与剪辑合成，一条 30 秒广告耗时 2 至 5 天或花费 2K 至 15K 美元；现有 AI 视频工具仍需逐段提示与人工拼接。
+  pain_en: Traditional pipelines require scripting, storyboarding, asset gathering, per-clip generation,
+    and NLE assembly—a 30-second ad takes 2-5 days or $2K-$15K; current AI video tools still need per-clip
+    prompting and manual stitching.
+  current_alternative: 外包给视频制作公司，或用 Sora、Runway、Pika 逐段生成后在 Premiere 或 After Effects 中拼接调色。
+  current_alternative_en: Outsource to a video agency, or generate clips in Sora, Runway, or Pika and
+    assemble in Premiere or After Effects.
+  usage_reason: 推断：用户用一轮对话替代'写提示词→生成片段→进剪辑软件→拼接→调色→导出'五步，把 30 秒视频产出周期从数天压到分钟级；高频出片的营销团队因此省去剪辑人力。尚无用户反馈确认实际交付质量。
+  usage_reason_en: 'Inference: one conversation replaces five steps (prompt, generate clips, open NLE,
+    stitch, grade, export), compressing a 30-second video from days to minutes; teams shipping videos
+    weekly save editing headcount. No user feedback yet confirms delivery quality.'

@@ -1,0 +1,45 @@
+- id: req-initial-steam-showcase-studio-2026-12-14
+  project_slug: steam-showcase-studio
+  level: initial
+  reviewed_at: '2026-12-14T10:01:34Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 用户任务清晰：把动漫素材变成 Steam 资料展示图；旧流程是手动抠图加拼版，痛点是操作门槛和反复调整。痛感偏轻但结构成立。（推断）
+    evidence_ids:
+    - ev-5d04b66e44cc0031
+    - ev-bae8ab07708bb76d
+    - ev-b8ce6f8e0c56bfe3
+  - gate: consensus
+    status: insufficient
+    reason: 7 天内 96 星、0 fork、0 issue，尚无社区讨论、用户评价或重复使用信号，不能判断共识是否形成。
+    evidence_ids:
+    - ev-b8ce6f8e0c56bfe3
+  - gate: model
+    status: insufficient
+    reason: 开源项目无定价页，未见付费路径；MCP Server 若作为 Agent 技能被调用，收费方可能是上游 Agent 平台而非终端玩家，但当前无公开材料支持。
+    evidence_ids:
+    - ev-5d04b66e44cc0031
+  - gate: truth
+    status: insufficient
+    reason: 无部署文档、无用户留存数据、无交付结果示例；MCP 接口的实际调用方和调用量未知。
+    evidence_ids:
+    - ev-b8ce6f8e0c56bfe3
+  next_validation: 仓库 README 或 Release 中是否出现付费模板 / Pro 版本定价说明，以及 MCP Server 是否有外部调用方的公开示例或集成文档。
+  market: ''
+  job: Steam 玩家在想要个性化资料页时，从动漫素材中提取角色抠图并排版成展示图，最终嵌入 Steam 资料页。
+  job_en: Steam gamers who want a personalized profile page extract character cutouts from anime assets
+    and lay them out into a showcase image to embed in their Steam profile.
+  pain: 旧做法需要手动在图片编辑器中逐张抠图、调尺寸、排版，对非设计背景的普通玩家门槛高；多语言素材和不同 Steam 资料位尺寸增加了反复调整的成本。（推断）
+  pain_en: Old workflow requires manual per-image cutout, resizing and layout in an image editor, a high
+    barrier for non-designer gamers; multilingual assets and varied Steam slot sizes add repeated adjustment
+    cost. (inference)
+  current_alternative: 手动用 Photoshop / 在线抠图工具逐张处理素材，再手动拼版；或直接使用 Steam 默认资料页不做定制。
+  current_alternative_en: Manually process assets in Photoshop or online cutout tools, then arrange layouts
+    by hand; or skip customization and use the default Steam profile.
+  usage_reason: 相较手动逐张抠图再拼版，工具把抠图和排版压缩到一次本地操作，用户输入动漫素材即得展示图；MCP 接口让 Agent 自动调用，减少手动切换软件的步骤。（推断，尚无用户反馈或客户案例支撑持续使用）
+  usage_reason_en: Versus manual per-image cutout and layout, the tool compresses cutout and arrangement
+    into one local pass; MCP lets agents call it automatically, cutting app-switching steps. (inference;
+    no user feedback or case study yet confirming retention)

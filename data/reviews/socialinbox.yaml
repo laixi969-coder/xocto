@@ -1,0 +1,44 @@
+- id: req-initial-socialinbox-2026-12-14
+  project_slug: socialinbox
+  level: initial
+  reviewed_at: '2026-12-14T10:00:27Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 跨平台切换读帖是日常重复动作，收件箱式批量分诊比逐应用操作有明确效率差；痛点真实但强度中等，因通用聚合工具已部分覆盖。
+    evidence_ids:
+    - ev-c0520c8d0286fe57
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品发布页，无用户评价、社区讨论热度或环比增长数据，无法判断是否形成持续采用。
+    evidence_ids:
+    - ev-c0520c8d0286fe57
+  - gate: model
+    status: insufficient
+    reason: 无定价页、无买方说明，不确定是 to C 订阅还是 to B（营销团队）按产出收费，这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-c0520c8d0286fe57
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明 AI 具体执行什么动作（摘要？过滤？排序？），交付闭环的确定性无法核验。
+    evidence_ids:
+    - ev-c0520c8d0286fe57
+  next_validation: 官方产品页或文档中是否说明 AI 具体处理环节（摘要、过滤、排序），以及是否存在按产出收费的定价方案或早期用户留存数据。
+  market: ''
+  job: 重度社交媒体用户每天在固定时段打开 Threads 和 X，浏览关注账号的帖子、回复与互动，需要完成阅读、标记和归档的任务。
+  job_en: Heavy social-media users open Threads and X at set times each day to browse posts, replies,
+    and interactions from followed accounts, completing read, flag, and archive tasks.
+  pain: 两个平台各有独立应用和通知流，用户必须反复切换才能读完全天内容；没有统一收件箱意味着无法像处理邮件那样批量分诊和归档。
+  pain_en: Each platform has its own app and notification stream; users must switch repeatedly to read
+    all content, and without a unified inbox they cannot batch-triage or archive feeds the way they handle
+    email.
+  current_alternative: 手动在 Threads 和 X 的应用间切换，或使用通用 RSS 聚合工具手动逐个添加账号。
+  current_alternative_en: Manually switching between the Threads and X apps, or using general RSS aggregators
+    with manually added accounts.
+  usage_reason: 推断：将两个平台内容自动汇入同一时间线，省去每次打开不同应用和重新加载的步骤；需要跨平台批量标记或归档的用户会比逐个应用操作更快。目前无留存或复购证据支持已将其长期留在工作流中。
+  usage_reason_en: 'Inferred: auto-merging both platforms into one timeline removes the step of opening
+    different apps and reloading; users who need cross-platform batch flagging or archiving would save
+    time versus app-by-app work. No retention or repeat-use evidence confirms long-term workflow adoption
+    yet.'

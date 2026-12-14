@@ -1,0 +1,42 @@
+- id: req-initial-naver-to-launch-bird-ai-agent-restricting-access-by-rivals-2026-12-14
+  project_slug: naver-to-launch-bird-ai-agent-restricting-access-by-rivals
+  level: initial
+  reviewed_at: '2026-12-14T10:04:12Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它解决什么具体需求与痛点无法从现有材料还原；AI 智能体是泛称，未指明输入、动作与交付物，价值关暂不能成立。
+    evidence_ids:
+    - ev-6553f1a94ab248ba
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品命名与竞争策略信息，无用户采用、收藏或社区讨论数据。
+    evidence_ids:
+    - ev-6553f1a94ab248ba
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、收费方式或目标付费方，商业模式不可判断。
+    evidence_ids:
+    - ev-6553f1a94ab248ba
+  - gate: truth
+    status: insufficient
+    reason: 未披露交付确定性、安全边界或人工审核机制。
+    evidence_ids:
+    - ev-6553f1a94ab248ba
+  next_validation: Naver 官方产品页或开发者文档中 Bird 的功能说明、接入范围与定价信息。
+  market: ''
+  job: 尚不明确。公开材料仅确认 Naver 将推出 AI 智能体并限制竞争对手调用，未说明该智能体面向哪类用户、处理什么材料、完成什么任务。
+  job_en: Not yet identifiable. Public materials only confirm Naver will launch an AI agent and restrict
+    rival access; the target user, input material, and task are unspecified.
+  pain: 无法从现有材料中还原具体痛点。AI 智能体是泛称，未指明替代了哪一步旧工作。
+  pain_en: No specific pain point can be extracted from available materials. AI agent is a generic label;
+    no legacy workflow step is identified.
+  current_alternative: 未知。因产品能力描述缺失，无法判断用户当前用什么方式完成同类任务。
+  current_alternative_en: Unknown. Because product capability description is missing, the current workaround
+    cannot be determined.
+  usage_reason: 推断：Naver 限制竞争对手调用意味着该智能体绑定在 Naver 自有入口内，韩国本地商家或用户若需跨平台完成 AI 任务，Bird 可能提供一站式完成，减少多平台切换步骤。此为结构推理，尚无用户反馈支持。
+  usage_reason_en: 'Inference: restricting rival access suggests Bird is bound to Naver''s own entry points.
+    Korean merchants or users needing cross-platform AI tasks may choose Bird to reduce switching. This
+    is structural reasoning; no user feedback yet.'

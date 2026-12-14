@@ -1,0 +1,44 @@
+- id: req-initial-cabin-2026-12-14
+  project_slug: cabin
+  level: initial
+  reviewed_at: '2026-12-14T10:01:34Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 多账户隔离是刚性需求，现有替代（浏览器 Profile、Multilogin）确认了痛点；AI 辅助工作流是增量但具体动作未披露，价值判断基于隔离需求而非 AI 层。
+    evidence_ids:
+    - ev-c470f2780a8f7e7a
+  - gate: consensus
+    status: insufficient
+    reason: 13 天从 72 增至 104 星，增速温和，未出现异常采用信号；尚不足以证明跨圈层共识。
+    evidence_ids:
+    - ev-c470f2780a8f7e7a
+    - ev-d30b3a5e84b2d4bd
+  - gate: model
+    status: insufficient
+    reason: 开源免费，无定价页或商业模式披露；推断目标用户为技术型运营者，付费路径不明。
+    evidence_ids:
+    - ev-c470f2780a8f7e7a
+  - gate: truth
+    status: insufficient
+    reason: 本地运行无云依赖是可信的，但 AI 辅助工作流具体执行什么、能否确定性交付未披露，承诺边界不清。
+    evidence_ids:
+    - ev-d30b3a5e84b2d4bd
+  next_validation: Cabin 仓库中 AI workflow 模块的 README 或示例脚本，确认 AI 具体执行哪些跨账户操作及交付物格式。
+  market: ''
+  job: 多账户运营者（电商、社媒代运营、广告代理商）在需同时管理 5-20 个平台账户时，打开本地浏览器为每个账户维护独立指纹与 Cookie 环境，并执行重复性跨账户操作。
+  job_en: Multi-account operators (e-commerce, social-media agencies, ad managers) managing 5–20 platform
+    accounts simultaneously open a local browser to maintain isolated fingerprint/Cookie environments
+    per account and perform repetitive cross-account tasks.
+  pain: 手动切换 20 个账户耗时且易串号；浏览器自带 Profile 隔离不够（指纹可被检测）；专用指纹浏览器年费高且数据上传云端。
+  pain_en: Manually switching between 20 accounts is slow and error-prone; built-in browser profiles don't
+    isolate fingerprints well; dedicated fingerprint browsers cost a premium and push data to the cloud.
+  current_alternative: 浏览器手动 Profile 切换；Multilogin/GoLogin 等付费指纹浏览器（年费约 $150-400）；Selenium 脚本手动切换。
+  current_alternative_en: Manual browser profile switching; paid fingerprint browsers such as Multilogin/GoLogin
+    (~$150–400/yr); Selenium scripts for account rotation.
+  usage_reason: 推断：Cabin 把指纹隔离与 AI 辅助操作合进一个本地开源工具，省去购买专有指纹浏览器的年费，同时用 AI 减少 20 个账户间的重复点击；适合预算有限、要求数据不出本地的技术型运营者。
+  usage_reason_en: 'Inferred: Cabin bundles fingerprint isolation and AI-assisted operations into one
+    local open-source tool, eliminating paid fingerprint-browser subscriptions while reducing repetitive
+    clicks across 20 accounts; suited to budget-conscious operators requiring data to stay on-device.'

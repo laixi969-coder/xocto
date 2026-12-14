@@ -1,0 +1,47 @@
+- id: req-initial-oil-slide-2026-12-14
+  project_slug: oil-slide
+  level: initial
+  reviewed_at: '2026-12-14T10:01:34Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 解决「快速产出视觉统一且可编辑的演示或轮播」这一刚性任务；旧流程逐页排版或外包的时间成本明确，不做的代价是赶不上社媒发布节奏。
+    evidence_ids:
+    - ev-709c60eb5bbe25a1
+  - gate: consensus
+    status: insufficient
+    reason: 开源关注度七日从 244 增至 325，说明有持续兴趣；但无定价页、无客户案例、无留存数据可证明持续采用，不能据此推断用户已将其留在工作流里。
+    evidence_ids:
+    - ev-02d40d7ea76ad134
+    - ev-709c60eb5bbe25a1
+  - gate: model
+    status: insufficient
+    reason: 开源项目，未披露付费路径；买方可能是内容团队按套付费或个人订阅，但当前无定价页可核实。这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-709c60eb5bbe25a1
+  - gate: truth
+    status: supported
+    reason: Web 应用已上线可访问；「先出图再拆 PPTX」的技术路径可通过实际生成 20 页以上 PPT 复现验证；PPTX 输出为标准格式，交付确定性高。
+    evidence_ids:
+    - ev-709c60eb5bbe25a1
+  next_validation: 核验官方定价页或开源项目 README 中是否披露付费/订阅模式，以及在 20 页以上场景下 PPTX 输出的可编辑性实测结果。
+  market: ''
+  job: 内容创作者或社媒运营在准备品牌宣讲、产品发布或小红书图文时，需要在一到三天内产出一套视觉统一、可直接交付的演示文稿或 3:4 轮播图。
+  job_en: Content creators or social media managers preparing brand pitches, product launches, or Xiaohongshu
+    carousel posts need to produce a visually consistent, delivery-ready deck or 3:4 carousel set within
+    one to three days.
+  pain: 用 Canva 或 PPT 逐页排版耗时且风格易断裂；用 Gamma 等 AI 工具虽快但输出格式受限，改字需回到设计软件；小红书 3:4 轮播缺乏现成模板可一键适配。
+  pain_en: Per-slide layout in Canva or PPT is slow and style breaks easily; AI tools like Gamma produce
+    fast output but limited editability, forcing users back to design software; Xiaohongshu 3:4 carousels
+    lack ready-to-use templates.
+  current_alternative: Canva 模板、PowerPoint 手动排版、外包设计师，或 Gamma / Beautiful.ai 等 AI 演示工具。
+  current_alternative_en: Canva templates, manual PowerPoint layout, freelance designers, or AI presentation
+    tools like Gamma / Beautiful.ai.
+  usage_reason: 相较逐页模板，oil-slide 先全局出图保证视觉一致性，再拆成可编辑 PPTX，省去「设计完再重新排版改字」这一步；推断：社媒运营在赶 3:4 轮播截稿时，会比通用 PPT
+    工具更快拿到格式正确的成品，因此会选择它。
+  usage_reason_en: 'Compared to per-slide templates, oil-slide generates the full visual first for consistency,
+    then decomposes into editable PPTX, removing the ''redesign after layout'' step. Inferred: social
+    media managers hitting 3:4 carousel deadlines would pick it over general PPT tools for faster format-correct
+    output.'

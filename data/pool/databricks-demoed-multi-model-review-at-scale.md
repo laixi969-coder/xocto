@@ -1,6 +1,6 @@
 ---
 slug: databricks-demoed-multi-model-review-at-scale
-name: Databricks demoed multi-model review at scale
+name: Databricks
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMirAFBVV95cUxOeWVnOFF1UHRx
 summary: Databricks demoed multi-model review at scale StartupHub.ai
 first_seen: '2026-12-14T10:04:12Z'
 last_seen: '2026-12-14T10:04:12Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# Databricks demoed multi-model review at scale
+# Databricks
 
 Databricks demoed multi-model review at scale StartupHub.ai
 

@@ -23,7 +23,7 @@ summary: 🚟 Databases 🚠 are 🚃 the 🚋 foundation 🚞 of ✈ almost �
   🏦 cloud 🏘 infrastructure 🏟 reliable 💒 data 🏛 management 🏖 is 💈 essential ⛩
 first_seen: '2026-12-10T10:24:57Z'
 last_seen: '2026-12-14T10:01:34Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

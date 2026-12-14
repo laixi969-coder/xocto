@@ -1,0 +1,42 @@
+- id: req-initial-llm-application-system-design-2026-12-14
+  project_slug: llm-application-system-design
+  level: initial
+  reviewed_at: '2026-12-14T10:01:34Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 LLM 应用工程师在从零搭建系统时缺乏统一参考、知识散落多处的刚性痛点；替代行为（逐篇读博客拼凑）明确且耗时。
+    evidence_ids:
+    - ev-d6c59f9026404aa8
+  - gate: consensus
+    status: insufficient
+    reason: 69 星、7 fork，早期社区关注有限，尚无团队级采用讨论或 issue 热度。
+    evidence_ids:
+    - ev-d6c59f9026404aa8
+  - gate: model
+    status: challenged
+    reason: 免费开源知识手册，无定价页、无明确付费买方；价值以社区声誉和工程团队内部复用体现，商业路径未建立。这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-d6c59f9026404aa8
+  - gate: truth
+    status: supported
+    reason: 作为参考文档，其承诺（覆盖推理到运维的统一结构）与内容形态一致，交付确定性高；无夸大功能风险。
+    evidence_ids:
+    - ev-d6c59f9026404aa8
+  next_validation: 仓库 issue 或 discussion 中出现至少一个团队将其列为 onboarding 必读的公开记录
+  market: ''
+  job: 初创团队的 LLM 应用工程师在项目启动阶段，需要一份覆盖推理、检索、工具、agent、评估与运维的统一设计参考，避免逐篇翻技术文章和会议录像。
+  job_en: A startup LLM engineer at project kickoff needs a unified design reference covering inference,
+    retrieval, tools, agents, evaluation, and ops, instead of combing through scattered articles and talks.
+  pain: LLM 应用栈迭代快，团队知识分散在 10 至 30 篇技术文章中，新成员上手需一两周拼凑完整认知；缺少一份可按章节查阅的单一手册。
+  pain_en: The LLM stack changes fast; team knowledge is spread across 10-30 blog posts, onboarding takes
+    a week or two to assemble, and no single chapter-by-chapter handbook exists.
+  current_alternative: Chip Huyen 的 LLM 应用博客系列、各模型厂商工程博客、个人收藏夹与团队 wiki。
+  current_alternative_en: Chip Huyen's LLM application blog series, model-vendor engineering blogs, personal
+    bookmarks, and team wikis.
+  usage_reason: 推断：工程团队将此仓库列为 onboarding 必读，新成员按章节从推理到运维建立心智模型，替代逐篇搜索；69 星说明早期采用有限，尚未形成团队级使用惯性。
+  usage_reason_en: 'Inference: teams adopt this repo as required onboarding reading; new engineers build
+    a mental model chapter by chapter, replacing scattered searches. At 69 stars, early adoption is limited
+    and team-level habit has not formed.'

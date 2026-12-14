@@ -21,7 +21,7 @@ canonical_url: https://sifted.eu/articles/honest-about-startup-toxicity
 summary: ''
 first_seen: '2026-09-01T05:00:56Z'
 last_seen: '2026-09-01T14:56:29Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

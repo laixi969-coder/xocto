@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiSEFVX3lxTE5meUVWTUZhWE9L
 summary: 以AI创新开启用户表达新方式，讯飞输入法获评网易科技年度AI创新产品 品玩
 first_seen: '2026-12-14T10:04:12Z'
 last_seen: '2026-12-14T10:04:12Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

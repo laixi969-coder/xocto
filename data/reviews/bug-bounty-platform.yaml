@@ -1,0 +1,51 @@
+- id: req-initial-bug-bounty-platform-2026-12-14
+  project_slug: bug-bounty-platform
+  level: initial
+  reviewed_at: '2026-12-14T10:01:34Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是赏金猎人从侦察到报告撰写的碎片化手工流程，痛点是时间成本和工具分散；买方是个人猎人或小型安全团队，但公开材料中未见定价或付费验证。
+    evidence_ids:
+    - ev-b588ac5d97714712
+    - ev-40cf8321148e132c
+  - gate: consensus
+    status: insufficient
+    reason: 项目上线仅两天，47 星无显著社区讨论或用户反馈，无法判断猎人是否实际将其用于真实赏金任务；星数增长不构成持续采用证据。
+    evidence_ids:
+    - ev-b588ac5d97714712
+    - ev-40cf8321148e132c
+  - gate: model
+    status: insufficient
+    reason: 开源自托管，未见定价页或收费模式；若未来按已验证漏洞数收费或面向企业安全团队提供托管版需核验。当前买方路径未明确。
+    evidence_ids:
+    - ev-40cf8321148e132c
+  - gate: truth
+    status: supported
+    reason: 交付物为可验证的漏洞报告，平台会独立确认；内置人工复核步骤降低误报风险；但 9 个 agent 的准确率与覆盖范围仍无公开基准测试。
+    evidence_ids:
+    - ev-b588ac5d97714712
+  next_validation: 检查仓库 issue 与 discussion 中是否出现真实赏金任务的使用记录或误报反馈；同步关注 HackerOne 和 Bugcrowd 社区是否有猎人提及该工具及其实际产出质量。
+  market: ''
+  job: 在 HackerOne 或 Bugcrowd 平台上接漏洞赏金的独立安全研究员，针对指定目标域名或代码仓库，执行侦察、多类漏洞扫描、验证与报告撰写，最终产出一份可提交平台的漏洞报告。
+  job_en: Independent security researchers who pick vulnerability bounties on HackerOne or Bugcrowd, running
+    recon, multi-class vulnerability scanning, verification, and report writing against a specified target
+    domain or repo, producing a platform-submittable vulnerability report.
+  pain: 手工串联 Burp Suite、Nmap、Metasploit 与脚本，多步流程碎片化，一份报告从侦察到成稿常需数小时；工具分散且输出格式不统一，提交前还需人工对齐平台要求。
+  pain_en: Manually chaining Burp Suite, Nmap, Metasploit, and ad-hoc scripts across a fragmented multi-step
+    process; a single report from recon to draft can take hours, and inconsistent output formats require
+    manual alignment with platform requirements before submission.
+  current_alternative: 手工操作 Burp Suite 做代理扫描、Nmap 做端口与服务枚举、Metasploit 做利用验证，再用笔记或模板手写报告；部分猎人用自写 Python
+    脚本串联各步骤。
+  current_alternative_en: Manual Burp Suite proxy scanning, Nmap port and service enumeration, Metasploit
+    exploit verification, then hand-writing reports in notes or templates; some hunters chain steps with
+    custom Python scripts.
+  usage_reason: 推断：相较手工串联多个安全工具，该产品通过 9 个本地 agent 并行执行侦察、扫描、验证和报告生成，将数小时碎片化操作压缩为一条自动化流水线，输出格式对齐 HackerOne/Bugcrowd
+    提交要求；个人猎人在多目标并行且时间成本敏感时选择它。缺乏留存、复购或真实赏金任务使用记录，暂不能确认已纳入日常工作流。
+  usage_reason_en: 'Inferred: compared to manually chaining multiple security tools, the 9 local agents
+    parallelize recon, scanning, verification, and report generation, compressing hours of fragmented
+    steps into one pipeline with output aligned to HackerOne/Browcrowd submission formats; individual
+    hunters choose it when time cost across multiple targets is a bottleneck. No retention, repeat-usage,
+    or real bounty-task records yet, so workflow integration remains unconfirmed.'

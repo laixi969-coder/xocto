@@ -21,7 +21,7 @@ canonical_url: https://techcrunch.com/2026/12/13/next-year-apple-could-launch-sm
 summary: Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.
 first_seen: '2026-12-14T10:02:04Z'
 last_seen: '2026-12-14T10:02:04Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

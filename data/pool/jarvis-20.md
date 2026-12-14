@@ -23,7 +23,7 @@ summary: Futuristic voice-controlled AI desktop assistant for Windows. Speaks En
   your own assets. Built with Python & PySide6.
 first_seen: '2026-12-14T10:01:34Z'
 last_seen: '2026-12-14T10:01:34Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

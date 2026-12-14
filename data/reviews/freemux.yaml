@@ -1,0 +1,47 @@
+- id: req-initial-freemux-2026-12-14
+  project_slug: freemux
+  level: initial
+  reviewed_at: '2026-12-14T10:01:34Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决付费 AI IDE 用户对简单任务仍消耗高级额度的成本浪费；路由机制可确定性交付，痛点刚性且使用频率成立
+    evidence_ids:
+    - ev-bcec53690bf9c645
+  - gate: consensus
+    status: insufficient
+    reason: 四天从 78 到 134 星显示早期采用信号，但无用户反馈、留存或复购证据，共识尚未建立
+    evidence_ids:
+    - ev-bcec53690bf9c645
+    - ev-be12a62914af8b02
+  - gate: model
+    status: insufficient
+    reason: 开源免费，未见定价页或收费路径；团队版按节省抽成属推断，非已验证事实
+    evidence_ids:
+    - ev-bcec53690bf9c645
+  - gate: truth
+    status: supported
+    reason: MCP 路由机制可复现验证，任务分发是确定性操作，无安全或幻觉风险
+    evidence_ids:
+    - ev-bcec53690bf9c645
+  next_validation: freemux 仓库 issue 或 discussion 中是否出现用户报告路由失败、延迟或额度误算等具体使用反馈
+  market: ''
+  job: 使用 Claude Desktop 或 Codex 等付费 AI IDE 的开发者，每天处理数十次代码补全、简单重构和中等难度实现，需要控制月度 AI 工具支出
+  job_en: Developers using paid AI IDEs (Claude Desktop, Codex) who handle dozens of code completions,
+    simple refactors, and medium-difficulty implementations daily and need to control monthly AI tool
+    spend
+  pain: 简单补全和中等任务与复杂架构决策同等计费，开发者为大量低复杂度工作支付溢价，月账单随使用量线性增长
+  pain_en: Simple completions and medium tasks are billed at the same premium rate as complex architecture
+    work, so developers pay a markup on high-volume low-complexity work and monthly bills scale linearly
+    with usage
+  current_alternative: 手动在付费 IDE 和免费 CLI 工具之间切换，或接受高级额度消耗；部分开发者自行写脚本判断任务难度并切换工具
+  current_alternative_en: Manually switching between a paid IDE and free CLI tools, or accepting premium
+    credit consumption; some developers write custom scripts to judge task difficulty and switch tools
+  usage_reason: 推断：freemux 通过 MCP 协议在付费 IDE 内部完成路由判断，开发者无需离开 IDE 界面，一条命令即可将当前任务分发给最便宜的可用工具；相比手动切换省去了判断和上下文迁移的摩擦，因此高频使用付费
+    IDE 且对月支出敏感的开发者会在额度告警时选择它
+  usage_reason_en: 'Inference: freemux routes tasks via the MCP protocol inside the paid IDE, so developers
+    stay in one interface and dispatch the current task to the cheapest available tool with one command.
+    Compared with manual switching, it removes the judgment and context-migration friction, so developers
+    who use paid IDEs heavily and are sensitive to monthly spend will adopt it when credit warnings appear'

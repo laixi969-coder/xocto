@@ -23,7 +23,7 @@ summary: ⚽ Modern ⚾ applications 🥎 increasingly 🏀 integrate 🏐 AI �
   📙 document 📘 processing 📗 personalized 📕 experiences 📔 autonomous 📖 workflows 📚
 first_seen: '2026-12-12T11:52:09Z'
 last_seen: '2026-12-14T10:01:34Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

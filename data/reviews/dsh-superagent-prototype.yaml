@@ -1,0 +1,47 @@
+- id: req-initial-dsh-superagent-prototype-2026-12-14
+  project_slug: dsh-superagent-prototype
+  level: initial
+  reviewed_at: '2026-11-20T03:15:55Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 候选资料仅含仓库标题与星标数据，无法还原具体用户任务、输入材料、交付结果或现有替代行为。'更自主 Agent 系统'是技术目标描述，非用户痛点陈述，价值结构无法判定。
+    evidence_ids:
+    - ev-9b7b877f5939153f
+    - ev-c0e57330d198fe4a
+  - gate: consensus
+    status: supported
+    reason: 两周星标增长 2,462（+11.4%），来自 DeepSeek 官方仓库，关注度有公开数据支持。但星标不等于持续采用，无法证明开发者已将其实入工作流。
+    evidence_ids:
+    - ev-c0e57330d198fe4a
+    - ev-9b7b877f5939153f
+    - ev-3386cfece048432c
+  - gate: model
+    status: insufficient
+    reason: 开源项目无定价页，候选资料未提及任何收费模式、To B 客户或订阅机制。作为 DeepSeek 生态组件，商业模式可能依附于其模型 API，但材料中无此说明。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 无部署文档、用户评价、任务完成率或交付结果数据。'prototype'名称暗示尚未进入生产级交付，具体能否确定性完成多步骤自主任务无法从候选资料确认。
+    evidence_ids: []
+  next_validation: 查阅该仓库 README、文档目录及首个 release 说明，确认其目标用户、支持的工具调用范围、与 LangChain/AutoGen 的对比基准，以及是否存在可运行的端到端
+    demo 与任务完成指标。
+  market: ''
+  job: 候选资料未给出具体使用场景。推断（基于仓库标题'更自主 Agent 系统'）：AI 工程师或自动化团队在需要多步骤任务编排时，使用该原型作为可运行的 Agent 基座，减少从零搭建规划-执行-反思循环的工作量。
+  job_en: 'No specific use case in available material. Inferred from repo title ''more autonomous agent
+    system'': AI engineers or automation teams use this prototype as a runnable agent base when orchestrating
+    multi-step tasks, reducing effort to build plan-execute-reflect loops from scratch.'
+  pain: 候选资料未提供用户痛点描述。推断：现有 Agent 框架（如 LangChain、AutoGen）在自主性、工具调用稳定性或多轮规划深度上仍有缺口，开发者需自行拼装；该原型可能试图一次性交付更完整的自主循环，减少拼装与调试负担。
+  pain_en: 'No user pain point stated in material. Inferred: existing agent frameworks still gap in autonomy,
+    tool-call stability, or multi-step planning depth; developers must assemble pieces manually. This
+    prototype may aim to deliver a more complete autonomous loop, reducing assembly and debugging burden.'
+  current_alternative: 推断：当前替代为 LangChain、AutoGen、CrewAI 等开源 Agent 框架，或自行编写规划-执行循环。具体替代关系无法从候选资料确认。
+  current_alternative_en: 'Inferred: current alternatives include LangChain, AutoGen, CrewAI, or custom
+    plan-execute loops. Exact replacement relationship cannot be confirmed from available material.'
+  usage_reason: 候选资料未提供用户反馈、客户案例或采用数据。星标增长（两周 +11%）仅反映关注度，不能解释为何开发者选择而非其他框架。推断：若该原型在工具调用成功率或长任务完成率上优于现有框架，开发者会在搭建多步骤自动化流程时选用；但此判断缺少可核验的交付结果证据。
+  usage_reason_en: 'No user feedback or adoption data in material. Star growth (~11% in two weeks) reflects
+    attention, not workflow choice. Inferred: if the prototype outperforms existing frameworks in tool-call
+    success or long-task completion, developers would adopt it for multi-step automation; this remains
+    unsupported by verifiable delivery evidence.'

@@ -1,0 +1,41 @@
+- id: req-initial-carillon-2026-12-14
+  project_slug: carillon
+  level: initial
+  reviewed_at: '2026-12-14T10:00:27Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 解决无 GPU 环境下运行大模型的刚性需求：已有 CPU 服务器但买不起显卡的团队可直接部署 35B 模型，旧做法（云 GPU / 买显卡 / 降精度）都有明确代价。
+    evidence_ids:
+    - ev-266bb6b5a135dda1
+  - gate: consensus
+    status: insufficient
+    reason: 公开社区关注极低，尚无独立用户案例或可观察的采用信号，无法判断是否有持续使用。
+    evidence_ids:
+    - ev-266bb6b5a135dda1
+  - gate: model
+    status: insufficient
+    reason: 开源项目，无公开定价或商业模式；若走托管 CPU 推理服务可参照按节点计费，但尚未披露任何收费结构。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 具体吞吐、延迟、内存占用等交付指标未见公开实测数据，承诺能否确定性交付仍待核验。
+    evidence_ids:
+    - ev-266bb6b5a135dda1
+  next_validation: 官方仓库的 benchmark 文档或 issue 区是否出现真实用户的吞吐与延迟实测报告
+  market: ''
+  job: 没有 GPU 预算或无法采购显卡的 ML 工程师与中小团队，在本地或边缘环境需要运行 35B 级别模型做推理时，打开 Carillon 把模型拆到已有 CPU 服务器上
+  job_en: ML engineers and small teams without GPU budget who need to run 35B-class inference in local
+    or edge environments open Carillon to split the model across existing CPU servers
+  pain: 多张高端 GPU 超出预算，云 GPU 按小时计费在长期运行下成本持续累积，数据合规场景不允许将模型或数据上云
+  pain_en: Multiple high-end GPUs exceed budget; sustained cloud GPU hourly pricing accumulates cost;
+    data-compliance scenarios prohibit offloading models or data to the cloud
+  current_alternative: 租用云 GPU 实例、采购二手显卡、或将模型量化到 7B 级别以牺牲推理质量
+  current_alternative_en: Renting cloud GPU instances, buying used GPUs, or quantizing to 7B-class models
+    at the cost of inference quality
+  usage_reason: 推断：相较租云 GPU 或买显卡，Carillon 让用户用已有 CPU 服务器直接跑 35B 模型，省去采购硬件或付云费的步骤；适合已有服务器但无显卡的合规场景用户。尚无留存或复购数据。
+  usage_reason_en: 'Inference: compared to renting cloud GPUs or buying hardware, Carillon lets users
+    run a 35B model on existing CPU servers, removing the hardware-purchase or cloud-fee step; suits compliance-constrained
+    users who already own servers. No retention or repeat-usage data yet.'

@@ -1,0 +1,48 @@
+- id: req-initial-软通动力联合华为发布首个基于mindagent的智能体一体机-2026-12-14
+  project_slug: 软通动力联合华为发布首个基于mindagent的智能体一体机
+  level: initial
+  reviewed_at: '2026-12-14T10:04:12Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 数据不出本地的AI代理部署是政企刚性需求，一体机将运行时打包为独立硬件替代自建基础设施，痛点明确。具体代理任务与行业场景仍属推断，基于产品形态而非公开客户案例。
+    evidence_ids:
+    - ev-f42c56e2e918decd
+    - ev-9a9068db2f58ac95
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料中无用户评价、采用量、客户案例或社区讨论，无法判断市场共识程度。
+    evidence_ids:
+    - ev-f42c56e2e918decd
+    - ev-9a9068db2f58ac95
+  - gate: model
+    status: insufficient
+    reason: 未披露定价模式（硬件买断、订阅、按代理调用计费均有可能），买方是IT预算还是业务预算不明。这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-f42c56e2e918decd
+    - ev-9a9068db2f58ac95
+  - gate: truth
+    status: insufficient
+    reason: 无法核验一体机实际支持哪些代理任务、执行可靠性及合规覆盖范围，缺少部署文档或实测数据。
+    evidence_ids:
+    - ev-f42c56e2e918decd
+    - ev-9a9068db2f58ac95
+  next_validation: 官方产品白皮书或部署文档中披露的代理任务类型、支持行业清单及定价模式
+  market: ''
+  job: 企业或政务IT团队需要在数据不出本地机房的前提下运行AI代理，处理内部文档、流程审批或知识问答等任务，完成本地化AI部署
+  job_en: Enterprise or government IT teams that must run AI agents within local data centers without
+    sending data to cloud, handling internal documents, workflow approvals, or knowledge Q&A
+  pain: 自建AI代理基础设施需要采购GPU服务器、搭建推理运行时、配置网络隔离，工程周期长且维护成本高；中小政企无力承担
+  pain_en: Building in-house AI agent infrastructure requires GPU servers, inference runtimes, and network
+    isolation—long engineering cycles and high maintenance costs that small and mid-size organizations
+    cannot absorb
+  current_alternative: 调用云端大模型API（数据出域）或自行采购GPU服务器并搭建推理框架（成本高、周期长）
+  current_alternative_en: Calling cloud LLM APIs (data leaves premises) or procuring GPU servers and building
+    inference frameworks in-house (high cost, long cycle)
+  usage_reason: 推断：一体机将MindAgent运行时与硬件预集成，IT团队开箱即得本地AI代理能力，省去自建推理基础设施的工程与采购周期，因此数据合规要求严格的政企在无法使用云端API时会选择采购此类硬件
+  usage_reason_en: 'Inferred: the appliance pre-integrates the MindAgent runtime with hardware, giving
+    IT teams out-of-the-box local AI agent capability and eliminating the engineering and procurement
+    cycle of building inference infrastructure in-house; government and regulated enterprises that cannot
+    use cloud APIs will purchase such hardware'

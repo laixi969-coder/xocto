@@ -1,0 +1,43 @@
+- id: req-initial-coderabbit-v2-review-harness-2026-12-14
+  project_slug: coderabbit-v2-review-harness
+  level: initial
+  reviewed_at: '2026-12-14T10:00:27Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 代码审查是刚性高频旧工作流，痛点明确：人工逐行慢、跨文件靠记忆、小团队无专职 reviewer；v2 把追踪步骤交给 AI 并输出可裁定结果，交付闭环清晰。
+    evidence_ids:
+    - ev-ae0763cc031cb23b
+  - gate: consensus
+    status: insufficient
+    reason: 本次证据仅一条产品页描述，缺少用户反馈、客户案例或采用规模数据，无法判断市场共识是否已形成。
+    evidence_ids:
+    - ev-ae0763cc031cb23b
+  - gate: model
+    status: supported
+    reason: 按次计费是清晰的结果定价路径，买方为开发团队或公司（to B），推断路径成立；具体价格档位需核验。
+    evidence_ids:
+    - ev-ae0763cc031cb23b
+  - gate: truth
+    status: insufficient
+    reason: deeper codebase tracing 的实际准确率、误报率及是否真能替代人工判断尚未有公开客户案例或基准数据佐证。
+    evidence_ids:
+    - ev-ae0763cc031cb23b
+  next_validation: CodeRabbit 官方定价页是否已上线 v2 按次计价的公开报价，以及是否有公开客户案例说明 review 耗时或合并延迟的变化。
+  market: ''
+  job: 后端或全栈开发者提交 PR 后等待审查，需要有人逐行读 diff、跨文件追踪影响范围并给出可执行的修改建议
+  job_en: A backend or full-stack developer submits a PR and waits for review; someone must read the diff,
+    trace cross-file impact, and give actionable fix suggestions
+  pain: 人工 review 耗时长、跨文件追踪靠记忆、小团队没有专职 reviewer，PR 堆积导致合并延迟
+  pain_en: Manual review is slow, cross-file tracing relies on memory, small teams lack dedicated reviewers,
+    and PR backlogs delay merges
+  current_alternative: 人工逐行读 diff + 开发者自查 + 静态分析工具（SonarQube、ESLint）出规则告警
+  current_alternative_en: Manual line-by-line diff reading + developer self-check + static analysis tools
+    (SonarQube, ESLint) emitting rule alerts
+  usage_reason: 推断：相较人工逐行 review，CodeRabbit v2 把跨文件追踪影响范围这一步交给 AI 先跑完，开发者只需在 AI 标注的路径上做裁定，减少 review 中查找关联的时间；小团队因此不必养专职
+    reviewer，按 PR 量付费而非按席位。
+  usage_reason_en: 'Inference: vs. manual line-by-line review, CodeRabbit v2 offloads cross-file impact
+    tracing to AI first; the developer only adjudicates on AI-annotated paths, cutting the ''find-the-link''
+    time. Small teams skip hiring a dedicated reviewer and pay per PR, not per seat.'

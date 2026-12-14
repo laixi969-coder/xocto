@@ -1,0 +1,41 @@
+- id: req-initial-art-paper-data-2026-12-14
+  project_slug: art-paper-data
+  level: initial
+  reviewed_at: '2026-11-29T03:03:34Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它解决学术复现中原始数据不可得的问题，但材料仅一句描述，无法确认数据粒度、许可协议或是否真正可复现；买方及采用行为均未出现。
+    evidence_ids:
+    - ev-5270689d337a1fd1
+  - gate: consensus
+    status: insufficient
+    reason: 3 星、2 分叉仅说明极小范围关注，无法区分学术圈内正常引用与异常采用；未见讨论区活动、issue 或引用增长。
+    evidence_ids:
+    - ev-5d8b7fc16d22dbce
+  - gate: model
+    status: insufficient
+    reason: 无定价、无商业模式、无 to B 或 to C 付费路径；作为研究数据发布，收费方式完全未知（这是判断，非已验证事实）。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 未说明数据是否可直接运行、许可协议是否允许商用、ART 手稿本身是否已被同行评议；交付确定性无法核验。
+    evidence_ids:
+    - ev-5270689d337a1fd1
+  next_validation: 查找 ART 手稿全文及其数据使用许可声明，确认数据是否开放、是否可商用，以及引用量或下载量在后续周期是否有持续增长。
+  market: ''
+  job: 学术研究者或复现者在需要验证或延伸 ART 手稿结论时，获取并处理其配套原始数据
+  job_en: Researchers or reproducibility practitioners who need to obtain and process the raw data accompanying
+    the ART manuscript to verify or extend its conclusions
+  pain: 手稿发表后原始数据不可获取，研究者无法独立复现分析或在其基础上做延伸实验
+  pain_en: After publication, the raw data is unavailable, so researchers cannot independently reproduce
+    the analyses or build experiments on top of them
+  current_alternative: 联系作者索取数据、自行从公开数据集拼接近似材料，或放弃复现
+  current_alternative_en: Contacting the author for data, assembling approximate material from public
+    datasets, or abandoning reproducibility
+  usage_reason: 相较自行拼接近似材料，该数据包直接提供与手稿一致的原始数据，省去数据清洗与口径对齐步骤（推断：基于数据包定位，尚无用户反馈佐证实际采用）
+  usage_reason_en: 'Versus assembling approximate material, this package provides the exact raw data aligned
+    with the manuscript, removing the data-cleaning and calibration steps (inferred: based on the package''s
+    stated purpose; no user feedback confirms actual adoption)'

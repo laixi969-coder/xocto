@@ -21,7 +21,7 @@ canonical_url: https://github.com/titisseptian-SS/omniroute-explorer
 summary: 'OmniRoute Explorer: Lightweight, Open-Access Routing Tool'
 first_seen: '2026-11-30T03:27:21Z'
 last_seen: '2026-12-14T10:01:34Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

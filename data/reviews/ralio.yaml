@@ -1,0 +1,45 @@
+- id: req-initial-ralio-2026-12-14
+  project_slug: ralio
+  level: initial
+  reviewed_at: '2026-12-14T10:00:27Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 AI 代理支付场景中身份核验、操作边界和审计可追溯的刚性痛点；旧流程为人工逐笔审批加事后日志拼接，痛点明确。买方目前未公开确认，但需求结构成立。
+    evidence_ids:
+    - ev-1b383b6a2dc68ea1
+  - gate: consensus
+    status: insufficient
+    reason: 仅见一次公开发布，无用户评价、客户案例或公开采用数据，持续使用信号未建立。
+    evidence_ids:
+    - ev-1b383b6a2dc68ea1
+  - gate: model
+    status: insufficient
+    reason: 无定价页，买方（按代理席位、按交易笔数或按审计报告）未公开，商业模式为推断而非已验证事实。
+    evidence_ids:
+    - ev-1b383b6a2dc68ea1
+  - gate: truth
+    status: insufficient
+    reason: 无已交付案例、SLA 或监管报送对接记录，审计链能否确定性产出仍待核验。
+    evidence_ids:
+    - ev-1b383b6a2dc68ea1
+  next_validation: 官方定价页或客户案例中是否出现按交易笔数或审计报告份数计价的模式，以及是否已有合规团队将 Ralio 审计输出对接监管报送系统
+  market: ''
+  job: 企业或 AI 代理平台在部署具备支付能力的 AI 代理时，为每笔交易设置身份核验、操作边界和可追溯审计，替代过去由人工审批和日志拼接完成的合规流程
+  job_en: When enterprises or agent platforms deploy payment-capable AI agents, they need per-transaction
+    identity checks, operation boundaries, and traceable audit trails, replacing the old manual approval
+    and log-stitching compliance workflow
+  pain: 过去 AI 代理的支付动作依赖人工逐笔审批、通用 WAF 规则做粗粒度拦截、事后从多系统日志中手动拼接审计链，无法在交易发生时实时阻止越权操作，合规团队需在数小时后手动重建证据
+  pain_en: Previously, AI agent payment actions relied on manual per-transaction approval, coarse WAF
+    rules, and after-the-fact log stitching from multiple systems, unable to intercept over-privileged
+    operations in real time; compliance teams must manually reconstruct evidence hours later
+  current_alternative: 人工审批每笔 AI 代理支付、用通用防火墙规则做粗粒度拦截、事后从多系统日志中手动拼出审计链
+  current_alternative_en: Manual approval of each AI agent payment, coarse-grained blocking via generic
+    firewall rules, manually stitching audit trails from multiple system logs after the fact
+  usage_reason: 推断：Ralio 在 AI 代理发起支付的同一时刻执行身份核验、规则守卫和审计落盘，将原本需要合规人员事后数小时重建的审计链变成实时可查记录，因此部署了自主支付代理且面临监管审计的企业会优先考虑接入
+  usage_reason_en: 'Inferred: Ralio executes identity verification, rule guardrails, and audit logging
+    at the moment an AI agent initiates a payment, converting hours of post-hoc compliance reconstruction
+    into a real-time queryable record; enterprises deploying autonomous payment agents under regulatory
+    audit would prioritize integrating it'

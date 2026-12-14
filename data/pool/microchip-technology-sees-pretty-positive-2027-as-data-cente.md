@@ -1,6 +1,6 @@
 ---
 slug: microchip-technology-sees-pretty-positive-2027-as-data-cente
-name: Microchip Technology Sees ‘Pretty Positive 2027’ as Data Center Spinout Takes Shape
+name: Microchip Technology
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMi2gFBVV95cUxNTzZkU3NVY0hn
 summary: Microchip Technology Sees ‘Pretty Positive 2027’ as Data Center Spinout Takes Shape TradingView
 first_seen: '2026-12-14T10:04:12Z'
 last_seen: '2026-12-14T10:04:12Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# Microchip Technology Sees ‘Pretty Positive 2027’ as Data Center Spinout Takes Shape
+# Microchip Technology
 
 Microchip Technology Sees ‘Pretty Positive 2027’ as Data Center Spinout Takes Shape TradingView
 

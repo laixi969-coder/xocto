@@ -22,7 +22,7 @@ summary: Ultra-fast, high-accuracy native CDP interactive browser QA engine & MC
   agents.
 first_seen: '2026-12-03T21:33:32Z'
 last_seen: '2026-12-14T10:01:34Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

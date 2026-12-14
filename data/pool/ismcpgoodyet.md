@@ -21,7 +21,7 @@ canonical_url: https://ismcpgoodyet.com
 summary: Is MCP Good Yet?
 first_seen: '2026-09-01T02:56:15Z'
 last_seen: '2026-09-02T14:31:39Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

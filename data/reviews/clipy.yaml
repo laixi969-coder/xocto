@@ -1,0 +1,50 @@
+- id: req-initial-clipy-2026-12-14
+  project_slug: clipy
+  level: initial
+  reviewed_at: '2026-12-14T10:01:34Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 解决开发者向 AI 编码代理展示屏幕上下文的任务：录屏加讲话产出转写加关键帧，替代手动多张截图加文字描述。旧流程碎片化痛点明确，交付机制确定。（工作流结构推理）
+    evidence_ids:
+    - ev-4cfc4193859a7380
+    - ev-4cc0d6747c3e1d8a
+    - ev-afbce72ec8460957
+  - gate: consensus
+    status: supported
+    reason: 主仓三天内 2,285 至 2,588 星，三个子仓各 250 以上星，早期采用信号明确；但星数属关注度证据，尚无留存或持续使用数据。
+    evidence_ids:
+    - ev-4cfc4193859a7380
+    - ev-ecd090ece639b314
+    - ev-de44de0a0518af96
+    - ev-4cc0d6747c3e1d8a
+    - ev-afbce72ec8460957
+    - ev-4c620e7ffdc700a4
+  - gate: model
+    status: insufficient
+    reason: 开源免费，未见定价页或团队版功能说明。推断：可能按团队席位、云存储时长或高级转写模型收费，但无公开材料支撑。
+    evidence_ids:
+    - ev-4cfc4193859a7380
+  - gate: truth
+    status: supported
+    reason: 录屏加语音到转写加关键帧的机制成熟，交付确定性强；屏幕录制涉及敏感信息但属用户主动选择，安全边界清晰。
+    evidence_ids:
+    - ev-4cfc4193859a7380
+    - ev-4c620e7ffdc700a4
+  next_validation: 查看 Clipy 官方仓库或官网是否已上线团队版定价页、云存储限制或按席位收费功能，以确认商业模式是否从纯开源向 freemium 或 SaaS 演进。
+  market: ''
+  job: 开发者在调试 UI 报错、复现 bug 或向 AI 编码代理（Claude Code/Codex/Cursor）讲解界面问题时，需要让代理看到自己屏幕上的内容。
+  job_en: A developer debugging a UI error or explaining a screen issue to an AI coding agent needs to
+    let the agent see what is on their display.
+  pain: 旧流程需手动截三到五张图、逐张粘贴进对话框并配文字说明，或录 Loom 视频后人工提取关键帧，步骤碎片且代理无法按时间戳定位。
+  pain_en: The old workflow requires three to five manual screenshots pasted into the chat with text,
+    or recording a Loom clip and manually extracting frames—fragmented and not timestamp-addressable.
+  current_alternative: 多张截图加文字描述粘贴进代理对话；或录 Loom/Zoom 视频后人工剪辑、逐帧截图；或纯文字描述界面。
+  current_alternative_en: Multiple screenshots with text pasted into the agent chat; or recording a Loom/Zoom
+    clip and manually clipping frames; or describing the UI in plain text.
+  usage_reason: 相较逐张截图加文字描述的旧做法，Clipy 一次录屏加讲话即产出带时间戳的转写和自动关键帧，代理可按第几秒的报错直接定位，减少上下文拼接步骤。推断：调试复杂 UI 问题或演示多步操作时收益最明显。
+  usage_reason_en: 'Compared to pasting multiple screenshots with text, one Clipy recording plus voice
+    produces a timestamped transcript and auto-detected key frames, letting the agent jump to a specific
+    second. Inferred: largest payoff when debugging complex UI issues or demonstrating multi-step interactions.'

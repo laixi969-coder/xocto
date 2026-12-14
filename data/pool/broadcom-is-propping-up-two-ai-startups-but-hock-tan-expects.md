@@ -23,7 +23,7 @@ summary: 'Broadcom Is Propping Up Two AI Startups, but Hock Tan Expects Them to 
   Them to Be Independent…'' Yahoo Finance'
 first_seen: '2026-12-14T10:04:12Z'
 last_seen: '2026-12-14T10:04:12Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

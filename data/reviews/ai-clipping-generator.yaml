@@ -1,0 +1,44 @@
+- id: req-initial-ai-clipping-generator-2026-12-14
+  project_slug: ai-clipping-generator
+  level: initial
+  reviewed_at: '2026-12-14T10:01:34Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是长视频→竖版短视频的再包装任务：输入一条 YouTube 长视频，自动定位高光并输出竖版片段，替代人工逐帧扫描与改构图。痛点（2-3 小时/批次）与旧替代（CapCut
+      手动、Opus Clip 订阅）均可从材料还原。买方尚不清，写入模式关。
+    evidence_ids:
+    - ev-717508ce498bc40f
+  - gate: consensus
+    status: insufficient
+    reason: 仓库 110 Star、0 Fork、0 issue，无用户评价、客户案例或公开采用数据。110 Star 说明有早期关注，但不足以证明持续使用或团队规模。
+    evidence_ids:
+    - ev-717508ce498bc40f
+  - gate: model
+    status: insufficient
+    reason: 开源免费，无定价页、无收入披露、无 SaaS 转化路径。这是判断而非已验证事实：若后续按出片条数收费或提供托管版本，to C 付费路径才可能成立。
+    evidence_ids:
+    - ev-717508ce498bc40f
+  - gate: truth
+    status: supported
+    reason: 输入 YouTube URL 或本地文件→输出竖版短视频，闭环可复现；核心检测与渲染为确定性交付，无安全或合规边界问题。
+    evidence_ids:
+    - ev-717508ce498bc40f
+  next_validation: 观察该开源仓库近两周是否有外部贡献者提交 PR 或 issue 讨论实际剪辑体验，以及 README 是否出现用户截图、教程视频等采用痕迹。
+  market: ''
+  job: YouTube 创作者录完 30 分钟以上长视频后，需要在 TikTok/Reels 发布 15-60 秒竖版短视频，要完成筛选高光、改竖版构图、加字幕三条手动工序。
+  job_en: YouTube creators with 30+ minute videos must produce 15-60s vertical shorts for TikTok/Reels,
+    requiring manual highlight selection, vertical reframing, and subtitle addition.
+  pain: 一条长视频出 3-5 条短视频，人工逐帧找亮点加改构图至少 2-3 小时；高频出片的游戏、教育频道每天重复此流程。
+  pain_en: One long video yields 3-5 shorts; manual highlight hunting plus vertical reframing costs 2-3
+    hours per batch. High-frequency gaming or education channels repeat this daily.
+  current_alternative: CapCut、Premiere 手动剪辑，或 Opus Clip 等 SaaS 按席位订阅；开源方案尚需本地 GPU 部署。
+  current_alternative_en: Manual editing in CapCut or Premiere, or SaaS like Opus Clip on a per-seat subscription;
+    the open-source route still requires local GPU deployment.
+  usage_reason: 推断：相比 CapCut 手动找点改构图，该工具自动定位高光并输出竖版成品，把逐帧扫描从约 2 小时压到数十秒；适合有本地 GPU、不愿付费订阅 Opus Clip 的中小创作者试用。尚无留存或复购证据。
+  usage_reason_en: 'Inferred: versus manually hunting cut points in CapCut, this tool auto-detects highlights
+    and outputs vertical clips, compressing the frame-by-frame scan from ~2 hours to seconds. Suits small-to-mid
+    creators with a local GPU who skip Opus Clip''s subscription. No retention or repeat-use evidence
+    yet.'

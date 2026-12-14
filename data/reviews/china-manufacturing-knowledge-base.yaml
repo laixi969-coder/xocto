@@ -1,0 +1,46 @@
+- id: req-initial-china-manufacturing-knowledge-base-2026-12-14
+  project_slug: china-manufacturing-knowledge-base
+  level: initial
+  reviewed_at: '2026-12-14T10:01:34Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 解决制造业工程师/外贸员在报价和认证环节查找可引用参数、成本、标准的刚性需求；痛点是信息散落在纸质手册、供应商 PDF 和口头转述中，检索耗时且无法证明出处。买方可能是制造业企业内部工艺/采购/外贸部门，或为
+      AI 应用提供数据层的开发者。
+    evidence_ids:
+    - ev-27c71c79e124ce6b
+  - gate: consensus
+    status: insufficient
+    reason: 九天内星标从 40 增至 58，属温和增长；无社区讨论、客户案例或企业采用记录，无法判断是否形成持续使用共识。
+    evidence_ids:
+    - ev-5310f26c008f297e
+    - ev-27c71c79e124ce6b
+  - gate: model
+    status: insufficient
+    reason: 开源免费发布，材料中无定价页、付费模式或 B2B 数据授权方案；'AI 落地场景'栏目暗示可作数据层售卖，但无已验证商业路径。这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-27c71c79e124ce6b
+  - gate: truth
+    status: insufficient
+    reason: 无留存、复购或交付结果数据；知识库结构完整且逐条附出处，但无法核验实际用户是否依赖它完成报价或合规流程。
+    evidence_ids:
+    - ev-27c71c79e124ce6b
+  next_validation: 查看仓库 issue/discussion 及 zhizaofde.com 是否出现付费订阅、API 接口或企业客户案例页面；若无，检索是否存在制造业企业将此类结构化知识库嵌入报价系统的公开部署记录。
+  market: ''
+  job: 制造业工艺工程师或外贸业务员在接单报价、核对出口认证时，需要从工艺参数、成本区间、标准认证中找可引用的具体数值。
+  job_en: Manufacturing process engineers or export traders need citable specific values from process
+    parameters, cost ranges, and certification standards when quoting jobs or verifying export compliance.
+  pain: 这些数值散落在纸质手册、供应商 PDF、标准协会文件中，手工检索耗时长且版本容易过时；每条数据缺少统一出处标注，引用时难以向客户或审计方证明可信度。
+  pain_en: These values are scattered across paper handbooks, vendor PDFs, and standards-body documents;
+    manual retrieval is slow, versions go stale, and entries lack unified source citations making it hard
+    to prove credibility to clients or auditors.
+  current_alternative: 纸质工艺手册、供应商报价单、Google 搜索标准号、向资深同事口头确认。
+  current_alternative_en: Paper process handbooks, supplier quote sheets, Google searches for standard
+    numbers, verbal confirmation from senior colleagues.
+  usage_reason: （推断）相较纸质手册和零散 PDF，该库将 51 个细分行业的参数、成本、认证集中在可检索结构中并逐条标注出处，减少工程师在报价前反复翻找多份文件的时间；对需向客户或审计方证明数据来源的外贸业务员，结构化引用比口头转述更可信。
+  usage_reason_en: (Inferred) Compared to paper handbooks and scattered PDFs, the base concentrates parameters,
+    costs, and certifications for 51 sub-sectors into a searchable structure with per-entry source citations,
+    reducing time spent flipping through multiple files before quoting; for export traders who must prove
+    data provenance to clients or auditors, structured citations are more credible than verbal relay.

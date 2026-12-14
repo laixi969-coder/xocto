@@ -1,0 +1,50 @@
+- id: req-initial-unprompted-2-2026-12-14
+  project_slug: unprompted-2
+  level: initial
+  reviewed_at: '2026-12-14T10:01:34Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 解决的具体任务：AI 代理生成的 UI 代码在设计系统合规与无障碍层面不可直接用，开发者须手动逐行修正。旧流程（人工 diff + 逐项修复）刚性强、频率高（每次代理产出即触发）。67
+      项门禁 + 自动修复构成输入—动作—交付闭环，732 星标与 0 未关 issue 表明开发者正实际拉入工作流。此为工作流结构推理，非用户口述。
+    evidence_ids:
+    - ev-c9cc7c24d8fa31c0
+    - ev-9e7e0dd848fe0376
+  - gate: consensus
+    status: insufficient
+    reason: 无公开客户案例、团队证言或留存/复购数据。星标增长（720→732）属关注度信号，不能证明持续采用或工作流嵌入。卡点：尚未观察到团队级'我们 CI 里已跑 unprompted'的可归因反馈。
+    evidence_ids:
+    - ev-c9cc7c24d8fa31c0
+    - ev-2e551db89a0db7ec
+  - gate: model
+    status: insufficient
+    reason: 开源免费，无定价页、无可见收入路径。可推断的收费方向：按已验证组件数计费、CI 插件订阅、或设计系统合规 SaaS。此为判断，非已验证事实；买方大概率是已部署 AI 代理的中小前端团队，但公开材料未确认。
+    evidence_ids:
+    - ev-c9cc7c24d8fa31c0
+  - gate: truth
+    status: supported
+    reason: 67 项检查、WCAG 7 套原型、Tailwind v4 / shadcn 导出器均为可复现的具体交付物，贴近'代理输出必须匹配团队设计标准才能合入'的第一性目标。自动修复在边缘场景的可靠性尚无公开测试数据，人工确认环节是否被跳过仍需核验。
+    evidence_ids:
+    - ev-c9cc7c24d8fa31c0
+    - ev-dc241b7accaa27fa
+  next_validation: 检查 unprompted 开源仓库的 issue 与 discussion 区是否出现团队级采用反馈（如'我们 CI 流水线已集成 unprompted gate'）或商业化/定价公告。
+  market: ''
+  job: 使用 AI 编码代理生成 Web 界面的前端开发者或小型团队，在代理输出 UI 代码后，需将其转换为团队设计系统（shadcn / Tailwind）合规组件，同时确保 WCAG 无障碍达标，再提交代码审查。
+  job_en: Frontend developers or small teams using AI coding agents to generate web UIs must convert agent
+    output into design-system-compliant components (shadcn/Tailwind) and ensure WCAG accessibility before
+    code review.
+  pain: 代理生成的 UI 代码风格不一致、无障碍缺失、组件命名随意，开发者须手动逐行比对设计系统规范并修复，耗时且易遗漏；当前缺少一条自动化门禁批量消掉'生成'与'合规'之间的差距。
+  pain_en: Agent-generated UI code is stylistically inconsistent, lacks accessibility, and has arbitrary
+    naming. Developers must manually diff each line against design-system specs—time-consuming and error-prone.
+    No automated gate batch-closes the gap between 'generated' and 'compliant.'
+  current_alternative: 手动逐行审查代理输出的 HTML/CSS/JS，对照团队设计稿与 WCAG 清单逐项修正；或用 linter 只查语法层，无法覆盖设计一致性与无障碍语义。
+  current_alternative_en: Manually reviewing agent-output HTML/CSS/JS line by line against team design
+    files and WCAG checklists; or using linters that catch only syntax-level issues, not design consistency
+    or accessibility semantics.
+  usage_reason: 相较手动逐行修正，unprompted 把 67 项检查压缩为一次 CLI 运行并自动修复，开发者只需审查 diff 而非重写组件；推断：已把 AI 代理接入前端流水线且团队有明确设计系统的小组，会在代码审查前多加一步门禁以减少人工比对时间。
+  usage_reason_en: 'Compared to manual line-by-line fixes, unprompted compresses 67 checks into one CLI
+    run with auto-fix, so developers review diffs instead of rewriting components. Inferred: teams that
+    have already wired AI agents into their frontend pipeline and follow a defined design system would
+    add a gate step before code review to cut manual comparison time.'

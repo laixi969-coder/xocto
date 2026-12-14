@@ -1,0 +1,59 @@
+- id: req-initial-cultiv-tiktok-ai-affiliate-platform-2026-12-14
+  project_slug: cultiv-tiktok-ai-affiliate-platform
+  level: initial
+  reviewed_at: '2026-12-14T10:01:34Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 TikTok Shop 联盟创作者在选品、文案、视频脚本和佣金跟踪四个环节的重复劳动；旧流程碎片化（手动刷品类页 + 手写文案 + 外聘剪辑 + 电子表格），痛点刚性强——不产出内容就没有佣金收入。买方为创作者本人（to
+      C）或管理多账号的中小 MCN（to B），具体付费方在开源阶段未明。
+    evidence_ids:
+    - ev-4705367c5fc45c4d
+    - ev-09a1215c3124aeee
+  - gate: consensus
+    status: insufficient
+    reason: 开源仓库 103 星、28 fork（fork/star 比约 27%，高于纯工具型仓库），但无部署实例、无客户案例、无定价页、无公开使用数据；0 open issue 无法区分'无人使用'与'无需提
+      issue'。尚不能确认有创作者实际将其纳入周推流程。
+    evidence_ids:
+    - ev-4705367c5fc45c4d
+    - ev-d04cda5800e679a3
+    - ev-b6bf9798ed4b0f7e
+    - ev-5b98d477b22a8638
+    - ev-522b397acb4f3aba
+    - ev-09a1215c3124aeee
+  - gate: model
+    status: insufficient
+    reason: 开源项目无可见定价页或商业模式说明。钱可能来自创作者自付 SaaS 订阅（to C）、MCN 按账号席位采购（to B）或按佣金抽成（to B）。当前材料未披露任何收费路径，此为结构判断而非已验证事实。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 多环节流水线（选品→文案→视频→佣金）在 103 星阶段能否确定性交付存疑；TikTok 创作者政策要求内容合规，AI 生成素材的审核边界未明；无部署文档、无用户反馈、无交付结果可核验。
+    evidence_ids: []
+  next_validation: 查看开源仓库是否出现部署文档、定价说明或至少一个非 builder 贡献者的 issue/description 描述实际使用场景；若 30 天内 fork 增速 >5/周且出现外部贡献者，可升级为
+    queued。
+  market: ''
+  job: 东南亚（以印尼为主）的 TikTok Shop 联盟创作者，在每周选品和推广周期中，需要浏览商品库筛选高佣金潜力产品、逐条撰写推广文案、剪辑竖版短视频并跟踪多品类授权佣金，最终在账号上发布内容赚取佣金。
+  job_en: Southeast Asian (primarily Indonesian) TikTok Shop affiliate creators, during their weekly product-selection
+    and promotion cycle, must browse the catalog for high-commission products, write promotional copy
+    item by item, edit vertical short videos, and track multi-category authorized commissions, then publish
+    content on their accounts to earn payouts.
+  pain: 选品靠人工刷 TikTok Shop 分类页、凭经验猜哪些品佣金高且转化好；文案和视频脚本逐条手写或外聘剪辑；多品类同时推时佣金跟踪靠电子表格，容易漏单。单人创作者每天花 3–5 小时在这套流水线上，产能受限且难以同时覆盖多个品类。
+  pain_en: Product selection relies on manually scrolling the TikTok Shop catalog and guessing which items
+    yield high commission and conversion; copy and video scripts are hand-written per item or outsourced
+    to editors; managing commissions across multiple categories uses spreadsheets with frequent missed
+    payouts. A solo creator spends 3–5 hours daily on this pipeline, capping output and limiting category
+    coverage.
+  current_alternative: 手动浏览 TikTok Shop 选品 + CapCut 或剪映手动剪辑竖版视频 + 电子表格跟踪佣金 + 逐条手写推广文案；部分创作者找自由剪辑师或 MCN
+    代运营，但成本更高、响应更慢。
+  current_alternative_en: Manual TikTok Shop browsing for product picks + CapCut or CapCut-like editors
+    for vertical video + spreadsheet for commission tracking + hand-written promotional copy per item;
+    some creators hire freelance editors or MCN agencies at higher cost and slower turnaround.
+  usage_reason: 推断：相较手动选品、逐条手写文案再外聘剪辑的旧流程，Cultiv 把'输入品类→选品→文案→视频脚本→佣金跟踪'压缩为一次会话内的连续动作，减少创作者在多个工具和平台间反复切换的
+    2–3 小时；因此单人、多品类、产能受限的中小联盟创作者会在每周推广周期中用它替代碎片化工具链。尚无留存、复购或重复使用证据支持其已长期嵌入工作流。
+  usage_reason_en: 'Inferred: versus the old flow of manual product browsing, hand-written copy, and outsourced
+    video editing, Cultiv compresses ''input category → pick product → write copy → video script → commission
+    log'' into one continuous session, cutting 2–3 hours of tool-switching per cycle. Solo multi-category
+    affiliates with capped output are the likely adopters for weekly promo cycles. No retention or repeat-use
+    evidence yet confirms long-term workflow embedding.'

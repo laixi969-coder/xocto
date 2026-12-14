@@ -26,7 +26,7 @@ summary: 'shot-scraper video, to help agents make videos of their work (Datasett
   syntax. Tags: youtube , shot-scraper , coding-agents'
 first_seen: '2026-12-14T10:02:04Z'
 last_seen: '2026-12-14T10:02:04Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

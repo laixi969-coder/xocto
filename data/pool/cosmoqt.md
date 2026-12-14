@@ -21,7 +21,7 @@ canonical_url: https://arnorehn.de/blog/2026/12/12/cosmoqt-compile-a-gui-app-onc
 summary: Compile a GUI app once, run it everywhere
 first_seen: '2026-12-14T10:00:27Z'
 last_seen: '2026-12-14T10:00:27Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

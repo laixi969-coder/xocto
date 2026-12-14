@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FT2s3Z1ZyTk8y
 summary: 'Israeli broadcaster: Lebanon rejects new round of talks in near future · Shams www.shams.tv'
 first_seen: '2026-12-14T10:04:12Z'
 last_seen: '2026-12-14T10:04:12Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

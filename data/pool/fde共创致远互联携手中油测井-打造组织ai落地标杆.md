@@ -1,6 +1,6 @@
 ---
 slug: fde共创致远互联携手中油测井-打造组织ai落地标杆
-name: FDE共创：致远互联携手中油测井 打造组织AI落地标杆
+name: 致远互联
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiYkFVX3lxTE5RTV9zRTVtYjRj
 summary: FDE共创：致远互联携手中油测井 打造组织AI落地标杆 同花顺
 first_seen: '2026-12-14T10:04:12Z'
 last_seen: '2026-12-14T10:04:12Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# FDE共创：致远互联携手中油测井 打造组织AI落地标杆
+# 致远互联
 
 FDE共创：致远互联携手中油测井 打造组织AI落地标杆 同花顺
 

@@ -1,0 +1,43 @@
+- id: req-initial-fastsh-2026-12-14
+  project_slug: fastsh
+  level: initial
+  reviewed_at: '2026-12-14T10:01:34Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 解决 Windows 开发者/运维快速执行命令、提取网页结构、暴露 MCP 工具接口的具体任务；痛点是原生终端慢且 MCP 部署重。买方未明确（推断：付费可能来自企业支持或托管版）。
+    evidence_ids:
+    - ev-bf3e18914a529e1f
+  - gate: consensus
+    status: supported
+    reason: 开源仓库星标在 8 天内从 275 增长至 2,167，社区关注度高，但星标属于规模证据，不等同于持续采用。
+    evidence_ids:
+    - ev-a6f8c972c6c6d947
+    - ev-bf3e18914a529e1f
+  - gate: model
+    status: insufficient
+    reason: 开源免费，无定价页，未披露付费路径。推断：企业支持或托管 MCP 网关可能收费。这是判断，不是已验证事实。
+    evidence_ids: []
+  - gate: truth
+    status: supported
+    reason: 独立 Rust .exe，功能闭环明确：命令执行、网页提取、MCP 端点暴露，交付可确定性发生。
+    evidence_ids:
+    - ev-bf3e18914a529e1f
+  next_validation: 检查 fastsh 仓库是否新增付费托管 MCP 网关、企业支持定价页或 issue 中是否出现企业部署需求
+  market: ''
+  job: Windows 桌面开发者或运维工程师在调试脚本、抓取文档或为 AI agent 配置本地工具时，需要快速执行 shell 命令、提取网页结构化内容并暴露 MCP 接口
+  job_en: Windows desktop developers or sysadmins need fast local command execution, structured web extraction,
+    and MCP tool endpoints when debugging scripts, scraping docs, or configuring local tools for AI agents
+  pain: Windows 原生 cmd/PowerShell 启动慢且缺乏结构化网页提取能力；单独部署 MCP server 需要额外环境配置和依赖管理，门槛高
+  pain_en: Windows native cmd/PowerShell is slow and lacks structured web extraction; deploying a standalone
+    MCP server requires extra environment setup and dependency management, raising the barrier
+  current_alternative: 手动打开 cmd 或 PowerShell 执行命令，用浏览器插件或脚本抓取网页，再单独配置 Python/Node MCP server 供 agent 调用
+  current_alternative_en: Manually open cmd or PowerShell for commands, use browser plugins or scripts
+    for web scraping, and separately configure a Python/Node MCP server for agent invocation
+  usage_reason: （推断）一个 Windows 开发者同时需要跑命令和给 agent 配工具时，用这一个 .exe 替代了'终端+脚本+独立 MCP server'三步，省去了环境配置和依赖管理环节，因此偏好单一可执行文件的用户会选它。缺少留存或复购证据。
+  usage_reason_en: (Inference) A Windows developer needing both command execution and agent tool setup
+    replaces the three-step terminal-plus-script-plus-separate-MCP-server flow with one .exe, eliminating
+    environment setup and dependency management, so users preferring a single executable choose it. No
+    retention or repeat-usage evidence available.

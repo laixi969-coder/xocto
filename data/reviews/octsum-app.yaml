@@ -1,0 +1,43 @@
+- id: req-initial-octsum-app-2026-12-14
+  project_slug: octsum-app
+  level: initial
+  reviewed_at: '2026-12-14T10:01:34Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是'长系列视频→结构化文字笔记'的批量处理需求，痛点刚性（学习、研究、内容生产都依赖），现有替代要么不支持中文平台（YouTube Auto-captions），要么受在线限制（带宽、封号、单条处理）。输入（视频URL/批量收藏夹）→动作（下载、转写、总结、生成笔记）→交付（可复用文字笔记）闭环完整。
+    evidence_ids:
+    - ev-d3ba1b22a04bce34
+  - gate: consensus
+    status: insufficient
+    reason: 234星、33 fork、10个开放issue表明有活跃使用，但无用户评价、留存或复购数据可引用，无法判断是否已形成长期工作流依赖。
+    evidence_ids:
+    - ev-d3ba1b22a04bce34
+  - gate: model
+    status: insufficient
+    reason: 电脑端免费，公开材料中未出现任何付费层级、按量计费或会员方案，买方与变现路径不明。开源免费模式下如何持续交付（API成本、服务器）也未说明。
+    evidence_ids:
+    - ev-d3ba1b22a04bce34
+  - gate: truth
+    status: supported
+    reason: 产品声称覆盖500+站点下载、转写、总结、翻译和对话，功能边界在仓库README中可核验；桌面端离线运行降低了交付不确定性，但批量处理上限和平台封禁风险仍依赖用户实测。
+    evidence_ids:
+    - ev-d3ba1b22a04bce34
+  next_validation: 检查OctSum官网或公开代码仓库仓库是否已上线付费功能（如云端同步、高级摘要模板、批量上限解除）及对应定价页，或查看issue中是否出现用户反馈的批量处理失败案例。
+  market: ''
+  job: 研究生或内容创作者，面对一个50集的B站课程或YouTube播客系列，需要提取每集核心论点并整理成笔记供后续写作或复盘使用；
+  job_en: A grad student or content creator facing a 50-episode Bilibili course or YouTube podcast series,
+    needing to extract core arguments from each episode and compile notes for later writing or review;
+  pain: 逐集完整看完再手写要点耗时且易遗漏关键段落；YouTube内建时间戳不覆盖中文平台；在线总结工具需要上传或粘贴链接，存在带宽限制和平台封禁风险；
+  pain_en: Watching every episode in full then hand-writing key points is time-consuming and misses critical
+    segments; YouTube's built-in timestamps don't cover Chinese platforms; online summarizers require
+    uploading or pasting links, hitting bandwidth limits and platform blocking risks;
+  current_alternative: 手动观看+记笔记；或用YouTube Auto-captions（仅限YouTube）；或逐集粘贴到在线AI总结工具（受链接限制和平台风控）；
+  current_alternative_en: Manual watch-and-note; YouTube Auto-captions (YouTube only); or pasting each
+    episode into an online AI summarizer (subject to link limits and platform rate-limiting);
+  usage_reason: 相较手动记笔记或逐集贴在线工具，OctSum在本地批量下载后直接转写+总结+生成结构化笔记，一次操作处理整个收藏夹，省去了反复打开浏览器、手动粘贴和等待在线处理的循环；因此需要批量处理长系列内容的学生和研究者会选择离线方案。
+  usage_reason_en: 'The task is: 章鱼总结是开箱即用的AI 视频总结、AI 视频笔记、视频下载软件，电脑端软件免费使用，一键下载与总结B站视频，总结youtube视频，批量总结收藏夹视频，Download
+    video and audio from 500+ sites, transcribe and summarize, translate, or chat with your media Public
+    materials do not yet explain why users choose this product over their existing approach.'

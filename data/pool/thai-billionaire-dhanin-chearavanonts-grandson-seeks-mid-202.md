@@ -1,6 +1,6 @@
 ---
 slug: thai-billionaire-dhanin-chearavanonts-grandson-seeks-mid-202
-name: Thai billionaire Dhanin Chearavanont's grandson seeks mid-2027 IPO for Amity AI startup
+name: Amity AI
 builder: ''
 category: ''
 summary_zh: ''
@@ -22,7 +22,7 @@ summary: Thai billionaire Dhanin Chearavanont's grandson seeks mid-2027 IPO for 
   International
 first_seen: '2026-12-14T10:04:12Z'
 last_seen: '2026-12-14T10:04:12Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -33,7 +33,7 @@ sightings:
   kind: news
 ---
 
-# Thai billionaire Dhanin Chearavanont's grandson seeks mid-2027 IPO for Amity AI startup
+# Amity AI
 
 Thai billionaire Dhanin Chearavanont's grandson seeks mid-2027 IPO for Amity AI startup VnExpress International
 

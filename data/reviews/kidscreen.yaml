@@ -1,0 +1,42 @@
+- id: req-initial-kidscreen-2026-12-14
+  project_slug: kidscreen
+  level: initial
+  reviewed_at: '2026-12-14T10:00:27Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 家长限制幼儿 YouTube 内容是刚性需求，旧流程（YouTube Kids 算法推荐 + 手动播放列表）痛点明确且高频；产品把交付边界压缩为有限清单，可核对。
+    evidence_ids:
+    - ev-01b300ee6c280b37
+  - gate: consensus
+    status: insufficient
+    reason: 社区讨论有关注度但无法确认 KidScreen 本身的持续使用或留存数据；AI 生成内容兴趣下降是行业信号，不等于产品已获家长规模化采用。
+    evidence_ids:
+    - ev-01b300ee6c280b37
+  - gate: model
+    status: insufficient
+    reason: 现有材料未出现定价页、订阅档位或按结果计费说明；买方为家长，但付费路径尚未公开验证。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 产品核心是家长圈选有限清单，AI 是否实际参与筛选、推荐或内容审核在官方材料中未确认；若仅为列表管理工具则 AI 成分不足，需核验技术实现。
+    evidence_ids: []
+  next_validation: 官方定价页或产品文档中是否出现 AI 辅助筛选/推荐的具体技术说明，以及一份公开家长使用案例或留存数据。
+  market: ''
+  job: 有 2–6 岁幼儿的英语区家长，每天或每周给娃开 YouTube 时，需要把几百条推荐压缩到自己挑好的十几条视频，让孩子只看这一份清单。
+  job_en: English-speaking parents of toddlers (ages 2–6) who, when opening YouTube for their child, need
+    to compress hundreds of recommendations into a short parent-approved list so the child watches only
+    that shelf.
+  pain: 无限推荐流让孩子越看越长，家长逐条审核耗时且不可持续；AI 生成内容混入后，家长更难判断哪些片段适合自家孩子。
+  pain_en: Infinite recommendation feeds make kids watch longer, and vetting each clip manually is time-consuming
+    and unsustainable; AI-generated content muddies which clips are age-appropriate.
+  current_alternative: 家长用 YouTube Kids 模式或手动建播放列表；YouTube Kids 仍走算法推荐，播放列表需反复手动维护，且无法排除 AI 生成片段。
+  current_alternative_en: Parents use YouTube Kids mode or manual playlists; YouTube Kids still runs algorithmic
+    recommendations, playlists need constant manual upkeep, and AI-generated clips cannot be filtered
+    out.
+  usage_reason: 推断：KidScreen 把
+  usage_reason_en: 'Inferred: KidScreen packages "curate once, watch all month" into a finite shelf, cutting
+    the time parents spend repeatedly vetting the recommendation feed; for parents who want "five clips
+    a day, no more," it sets a verifiable delivery boundary that YouTube Kids does not offer.'

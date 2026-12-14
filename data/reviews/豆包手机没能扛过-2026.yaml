@@ -1,0 +1,48 @@
+- id: req-initial-豆包手机没能扛过-2026-2026-12-14
+  project_slug: 豆包手机没能扛过-2026
+  level: initial
+  reviewed_at: '2026-12-14T10:02:04Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 用户任务清晰（跨应用完成订餐、查票、填表），痛点刚性（手动多步操作耗时且易错），旧替代行为明确（逐步手动操作或单应用快捷功能）；GUI Agent 将多步导航压缩为一句指令，交付物是目标应用中已完成的业务结果。结构上成立，属工作流推理。
+    evidence_ids:
+    - ev-8656fb9609f086b8
+  - gate: consensus
+    status: supported
+    reason: NaviX Ultra 以 5999 元定价正式开卖并获得科技媒体集中报道，说明消费者层面对'AI 替我点手机'有明确感知与期待；但缺少用户主动反馈、社区讨论或第三方评价来确认实际使用满意度，共识停留在发布热度层面。
+    evidence_ids:
+    - ev-8656fb9609f086b8
+  - gate: model
+    status: insufficient
+    reason: GUI Agent 作为手机整机功能捆绑销售，未见独立订阅或按次付费路径；买方是 5999 元手机用户，但 AI 能力是否被用户视为单独价值点、是否愿意为此额外付费，公开材料未披露。这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-8656fb9609f086b8
+  - gate: truth
+    status: challenged
+    reason: 核心承诺是 AI 替用户在应用间完成操作，但 89 天内即下线说明交付不可持续——各应用平台持续收紧 GUI 操控权限，AI 可操作的应用范围不断收窄（文中称'AI 能点的越来越少'），产品无法确定性交付'一句话办完事'，属交付层面被封锁。
+    evidence_ids:
+    - ev-8656fb9609f086b8
+  next_validation: 关注努比亚 NaviX Ultra 后续固件是否恢复或替换系统级 Agent 能力，以及豆包 App 是否推出独立的跨应用任务模式并公开定价；若官方发布恢复公告或替代方案文档，可据此重新评估交付确定性。
+  market: ''
+  job: 智能手机用户在日常需要跨多个应用完成操作时（如订餐、查票、填写表单），对豆包手机助手说出一句自然语言指令，由助手在手机上代其完成全部点击与滑动；任务完成后用户拿到的是目标应用中已完成的业务结果，无需再手动操作。
+  job_en: Smartphone users who need to complete multi-app tasks (ordering, ticketing, form-filling) give
+    one natural-language command to the Doubao Phone Assistant, which performs all taps and swipes on
+    their behalf; the user receives the completed task result in the target app without manual steps.
+  pain: 现有手机助手仅能语音触发单个功能，跨应用的长链路任务仍需用户逐步手动操作；GUI Agent 89 天下线表明各应用平台持续收紧第三方 AI 操控权限，用户期望的'一句话办完事'在交付层面尚未稳定成立。
+  pain_en: Existing phone assistants only trigger single features via voice; long cross-app task chains
+    still require step-by-step manual operation. The 89-day shutdown of GUI Agent shows app platforms
+    keep tightening third-party AI control permissions, so the 'one command, job done' promise has not
+    delivered reliably.
+  current_alternative: 用户手动在各应用中逐步操作，或使用单个应用内的快捷功能与模板；部分用户尝试截图后手动重录信息以绕过限制。
+  current_alternative_en: Users manually navigate each app step by step, use in-app quick actions or templates,
+    or screenshot and re-enter data to work around restrictions.
+  usage_reason: 相较手动跨应用操作，GUI Agent 将多步导航压缩为一句指令，减少的是在 N 个应用间反复切换、逐项填写的重复劳动；但推断用户持续选择它的前提是任务链路未被平台封锁——89
+    天下线表明该前提在多数主流应用中尚未满足，因此缺少留存与复用的公开证据。
+  usage_reason_en: Compared with manual cross-app navigation, GUI Agent collapses multi-step flows into
+    one command, removing the repetitive switching and re-entering across N apps. However, it is inferred
+    that sustained user adoption requires the task chain to remain unblocked by platforms; the 89-day
+    shutdown indicates this precondition was not met in most major apps, so public evidence of retention
+    or repeat use is lacking.

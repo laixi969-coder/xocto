@@ -1,0 +1,48 @@
+- id: req-initial-chat-demo-2026-12-14
+  project_slug: chat-demo
+  level: initial
+  reviewed_at: '2026-12-02T17:28:29Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它解决的是「快速验证模型对话效果」的低强度摩擦，熟练开发者可在 30 分钟内用任意框架替代；痛点存在但非刚性，属于「看着方便但没有也行」的类别。
+    evidence_ids:
+    - ev-31e2243d4a7ee539
+  - gate: consensus
+    status: insufficient
+    reason: 5,609 stars 表明开发者关注度，但 star 增长为缓慢线性（周均 +100），无社区讨论、PR 贡献或 issue 活跃度数据支撑「持续采用」；无法归因到具体业务场景的重复使用。
+    evidence_ids:
+    - ev-ffbd943a9e0c1059
+    - ev-31e2243d4a7ee539
+  - gate: model
+    status: insufficient
+    reason: 纯开源参考实现，无定价页、无 SaaS 封装、无可见的 to B / to C 付费路径；DeepSeek 的商业模型在 API 侧而非此 demo，此仓库本身不产生收入。
+    evidence_ids:
+    - ev-31e2243d4a7ee539
+  - gate: truth
+    status: insufficient
+    reason: 作为参考代码可确定性交付「跑起来」，但是否贴近生产级多轮对话、长上下文、工具调用等真实工作流的第一性目标无法从仓库描述中确认；安全与人工边界（如输出过滤）未说明。
+    evidence_ids:
+    - ev-31e2243d4a7ee539
+  next_validation: 检查 chat-demo 仓库是否新增 README 中的「嵌入第三方应用」或「自定义后端」文档、是否出现基于此 demo 构建的垂直行业案例（如客服、教育 PoC），以及
+    DeepSeek 官方 API 定价页是否有针对「参考实现用户群」的商用转化说明。
+  market: ''
+  job: 需要快速验证 DeepSeek 模型对话效果的开发者或技术评估人员，在选型或 PoC 阶段，拿一段对话脚本跑通多轮交互与流式输出，确认模型能力是否满足业务场景。
+  job_en: Developers or technical evaluators in a model-selection or PoC phase who need to quickly test
+    DeepSeek's conversational behavior, running multi-turn scripts with streaming output to confirm whether
+    model capabilities fit their use case.
+  pain: 从零搭一个最小可运行的多轮流式对话前端（含 token 计费、中断、上下文管理）需要半天到一天；参考实现把起步成本压到「克隆→运行」，但痛点强度低，熟练开发者可自行替代。
+  pain_en: Building a minimal working multi-turn streaming chat frontend (with token accounting, abort,
+    context management) takes half a day to a day; the reference cuts setup to 'clone and run', but the
+    pain is low-intensity for experienced developers.
+  current_alternative: 使用任意 LLM 厂商官方 quickstart 文档或 LangChain / OpenAI cookbook 中的 chat 示例，自行拼装前端与后端；或直接调用
+    DeepSeek API 的 curl 示例验证输出。
+  current_alternative_en: Use any LLM vendor's quickstart docs, LangChain or OpenAI cookbook chat examples,
+    or simply curl-test DeepSeek's API to validate output.
+  usage_reason: 推断：选择此 demo 而非自建的原因是「开箱即跑」——克隆后一条命令启动，无需理解 SSE 流式协议细节即可看到完整对话界面；对非后端开发者（如产品经理做 PoC、行业用户做概念验证）降低了技术门槛。缺少留存或持续使用证据，无法判断是否已嵌入某团队工作流。
+  usage_reason_en: 'Inferred: the reason to pick this demo over building from scratch is ''runnable out
+    of the box''—one command after cloning, no need to understand SSE streaming internals. Lowers the
+    bar for non-backend users (PMs doing PoCs, domain users validating concepts). No retention or repeat-usage
+    evidence available to confirm it has been embedded in any team''s workflow.'

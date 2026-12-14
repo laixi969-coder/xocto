@@ -1,11 +1,13 @@
 ---
 slug: 仅145页论文黎曼猜想被openai用全新方法证明
-name: 仅145页论文！黎曼猜想被OpenAI用全新方法证明
+name: OpenAI
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: OpenAI 以 145 页论文用全新方法证明黎曼猜想，结果经数学家验证。这标志着 AI 在形式数学推理上达到此前未被认为可行的能力水平，可能改变 AI 在科研验证与高难度推理领域的成本与采用预期。
 inspiration: ''
-summary_en: ''
+summary_en: OpenAI produced a 145-page paper proving the Riemann Hypothesis via a novel method, verified
+  by mathematicians. This marks a capability milestone in AI formal mathematical reasoning, potentially
+  shifting cost and adoption expectations for AI in scientific research and formal verification.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -21,7 +23,7 @@ canonical_url: https://qbitai.com/2026/12/516751.html
 summary: 数学家已验证
 first_seen: '2026-12-14T10:02:04Z'
 last_seen: '2026-12-14T10:02:04Z'
-status: pending_filter
+status: market_context
 sources:
 - marketfeeds
 sightings:
@@ -32,7 +34,7 @@ sightings:
   kind: news
 ---
 
-# 仅145页论文！黎曼猜想被OpenAI用全新方法证明
+# OpenAI
 
 数学家已验证
 

@@ -1,0 +1,44 @@
+- id: req-initial-unshut-2026-12-14
+  project_slug: unshut
+  level: initial
+  reviewed_at: '2026-12-14T10:00:27Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 离线且可溯源的检索是具体且刚性的需求：断网时无法在线搜索，现有替代（预下载文档、凭记忆）出错率高。产品承诺返回原文段落而非生成答案，交付可核验。目标用户尚未明确，但痛点结构成立。
+    evidence_ids:
+    - ev-5d0b404a4e9accd8
+  - gate: consensus
+    status: insufficient
+    reason: 仅一次社区帖子（5 票、4 评论），无重复提及、无独立用户反馈、无留存或复购信号，共识尚未形成。
+    evidence_ids:
+    - ev-5d0b404a4e9accd8
+  - gate: model
+    status: insufficient
+    reason: 未公开定价页、收费模式或买方身份；无法判断 to C 还是 to B，也不清楚内容包如何获取与更新。
+    evidence_ids:
+    - ev-5d0b404a4e9accd8
+  - gate: truth
+    status: insufficient
+    reason: 离线检索＋原文返回的核心承诺可实测，但无独立用户案例、部署文档或第三方核验材料，交付确定性未证实。
+    evidence_ids:
+    - ev-5d0b404a4e9accd8
+  next_validation: 检查 unshut.org 是否已上线定价页或离线内容包说明；若仍无，关注社区讨论中是否出现第二个独立用户提及具体使用场景与内容来源。
+  market: ''
+  job: 在断网环境（野外施工、地下空间、信号盲区通勤）中，作业人员需要查找一条具体信息或验证一个出处，但无法使用在线搜索。
+  job_en: Field workers in offline environments (construction sites, basements, dead-zone commutes) need
+    to look up a specific fact or verify a source without internet access.
+  pain: 断网时要么完全没有检索能力，要么只能翻预先下载的静态文档；即使有离线 AI 助手，其生成答案无法溯源，关键决策中不可靠。
+  pain_en: Without internet, users either have no retrieval at all or can only flip through pre-downloaded
+    static docs; offline AI assistants generate answers that cannot be traced to a source, making them
+    unreliable for critical decisions.
+  current_alternative: 预先下载 PDF 或离线百科，断网时手动翻找；或直接凭记忆与经验判断，承担出错风险。
+  current_alternative_en: Pre-download PDFs or offline encyclopedias and search manually while offline;
+    or rely on memory and experience, accepting the risk of error.
+  usage_reason: （推断）unshut 将预索引内容库与检索引擎打包到本地，用户输入问题后系统直接返回原始出处段落而非生成文本，因此需要可溯源答案的离线作业人员可跳过手动翻阅，直接拿到可核对的原文。当前无用户反馈或客户案例支持实际采用。
+  usage_reason_en: (Inferred) unshut bundles a pre-indexed content library and retrieval engine locally;
+    typing a question returns the original source passage rather than generated text, so offline workers
+    needing verifiable answers skip manual flipping and get checkable source material. No user feedback
+    or customer cases confirm actual adoption yet.

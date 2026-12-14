@@ -22,7 +22,7 @@ summary: 'Blueprint for a hybrid AI lab: one Claude Code session orchestrates fr
   24/7. Setup, specs, pipeline, lessons, templates.'
 first_seen: '2026-11-29T03:03:34Z'
 last_seen: '2026-12-14T10:01:34Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

@@ -21,7 +21,7 @@ canonical_url: https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-sl
 summary: These videos echo Viking-inspired imagery that lingers around far-right political movements.
 first_seen: '2026-12-14T10:02:04Z'
 last_seen: '2026-12-14T10:02:04Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

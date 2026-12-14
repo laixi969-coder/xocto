@@ -1,6 +1,6 @@
 ---
 slug: databuddy私有化部署上线三种形态与落地运维指南
-name: DataBuddy私有化部署上线：三种形态与落地运维指南
+name: DataBuddy
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yQnBCR0ZKcThP
 summary: DataBuddy私有化部署上线：三种形态与落地运维指南 CSDN
 first_seen: '2026-12-14T10:04:12Z'
 last_seen: '2026-12-14T10:04:12Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# DataBuddy私有化部署上线：三种形态与落地运维指南
+# DataBuddy
 
 DataBuddy私有化部署上线：三种形态与落地运维指南 CSDN
 

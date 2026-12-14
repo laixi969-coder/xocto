@@ -21,7 +21,7 @@ canonical_url: https://producthunt.com/products/searchlight-3
 summary: Search Mac apps, files and your Codex and Claude threads
 first_seen: '2026-12-14T10:00:27Z'
 last_seen: '2026-12-14T10:00:27Z'
-status: pending_filter
+status: rejected
 sources:
 - producthunt
 sightings:

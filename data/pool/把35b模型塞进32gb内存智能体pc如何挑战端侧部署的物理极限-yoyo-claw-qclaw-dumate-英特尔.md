@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMihwJBVV95cUxOQ18yejduOGM1
 summary: 把35B模型塞进32GB内存，智能体PC如何挑战端侧部署的「物理极限」？|YOYO Claw|QClaw|DuMate|英特尔|Agent 手机新浪网
 first_seen: '2026-09-01T00:39:53Z'
 last_seen: '2026-09-01T14:56:33Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

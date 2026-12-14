@@ -22,7 +22,7 @@ summary: A practical guide to prompt engineering and agentic software developmen
   prompts to guiding coding agents with specs, project instructions, and code review.
 first_seen: '2026-12-14T10:01:34Z'
 last_seen: '2026-12-14T10:01:34Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

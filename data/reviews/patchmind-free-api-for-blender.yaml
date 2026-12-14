@@ -1,0 +1,48 @@
+- id: req-initial-patchmind-free-api-for-blender-2026-12-14
+  project_slug: patchmind-free-api-for-blender
+  level: initial
+  reviewed_at: '2026-12-14T10:01:34Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 3D 局部编辑是高频刚需，'只改选中部分、不动其余'解决全模型重跑丢失细节的痛点；交付物为可对比的局部贴图或雕刻结果，可核对
+    evidence_ids:
+    - ev-010d0a0e97755f55
+    - ev-991c7b07fb772b62
+  - gate: consensus
+    status: supported
+    reason: 开源社区星标一周内从 437 增至 717，增速显著，表明 3D 社区已有实际采用与讨论；但尚无公开客户案例或付费用户数据
+    evidence_ids:
+    - ev-010d0a0e97755f55
+    - ev-ac28e171caff9e6b
+    - ev-15a1f8c8fca1deb4
+    - ev-1c8ef66f8c906bd3
+    - ev-6b3d80a529099ac9
+    - ev-991c7b07fb772b62
+  - gate: model
+    status: insufficient
+    reason: 当前为开源免费，无定价页或付费路径披露；推断商业模式可能来自托管版、团队 license 或按批次交付收费，此为判断非已验证事实
+    evidence_ids: []
+  - gate: truth
+    status: supported
+    reason: 交付物是用户可肉眼对比的局部贴图或雕刻结果，不依赖用户主观评分；'No API key' 意味着无外部依赖，可确定性在本机复现
+    evidence_ids:
+    - ev-010d0a0e97755f55
+  next_validation: 开源仓库 discussion 或社区帖中是否出现用户发布用 PatchMind 完成的具体项目及前后对比图，以及后续是否持续迭代或出现团队/付费版本
+  market: ''
+  job: Blender 3D 美术师在制作角色或场景时，需要对模型的某个局部（一张脸、一块材质、一个关节）执行换贴图、改风格或雕刻，同时保留其余手工调好的部分不变
+  job_en: A Blender 3D artist working on a character or scene needs to retexture, restyle, or sculpt a
+    specific local region (a face, a material patch, a joint) while preserving all other hand-tuned parts
+  pain: 现有 AI 生成工具要么全模型重跑导致丢失手工雕刻细节，要么依赖外部 API（数据出本地、按 token 计费、延迟高），局部微调需求无法被满足
+  pain_en: Existing AI tools either re-run the entire model (destroying hand-sculpted detail) or rely
+    on external APIs (data leaves the machine, per-token cost, latency); local fine-tuning of a single
+    region is not addressed
+  current_alternative: 手动在 Blender 中刷贴图/雕刻，或调用需要 API key 的在线 AI 服务（Stability、Replicate 等）
+  current_alternative_en: Manually painting textures or sculpting in Blender, or calling online AI services
+    that require an API key (e.g., Stability, Replicate)
+  usage_reason: 将编辑范围限定在用户框选的 face/region，本地推理不产生 API 费用且数据不出本机；推断独立工作室和课程作业场景下，省去的 API 费用和远程等待时间是核心选择理由。目前无留存或复购证据，持续使用仍待观察
+  usage_reason_en: It constrains editing to the user-selected face/region and runs inference locally,
+    eliminating API fees and remote latency; inferred to be the key reason indie studios or course projects
+    choose it. No retention or repeat-usage evidence yet; sustained adoption remains unverified

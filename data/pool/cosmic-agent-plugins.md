@@ -21,7 +21,7 @@ canonical_url: https://producthunt.com/products/cosmic
 summary: Connect Cosmic agents to any service with an MCP server
 first_seen: '2026-09-01T03:12:53Z'
 last_seen: '2026-09-01T14:55:58Z'
-status: pending_filter
+status: rejected
 sources:
 - producthunt
 sightings:

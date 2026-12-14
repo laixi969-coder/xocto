@@ -21,7 +21,7 @@ canonical_url: https://sifted.eu/articles/europe-investing-startups-pension-fund
 summary: ''
 first_seen: '2026-12-14T10:02:04Z'
 last_seen: '2026-12-14T10:02:04Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

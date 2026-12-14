@@ -21,7 +21,7 @@ canonical_url: https://github.com/apoorvdarshan/compilm/tree/main/films/four
 summary: a 60s anime horror short, every frame made by Python in Blender
 first_seen: '2026-12-14T10:00:27Z'
 last_seen: '2026-12-14T10:00:27Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

@@ -21,7 +21,7 @@ canonical_url: https://huggingface.co/spaces/raymin0223/gem2a
 summary: One Gemma 4 E4B IT checkpoint with two depths for tool use
 first_seen: '2026-12-14T10:02:03Z'
 last_seen: '2026-12-14T10:02:03Z'
-status: pending_filter
+status: rejected
 sources:
 - huggingface
 sightings:

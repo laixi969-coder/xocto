@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiU0FVX3lxTE9BazFsWXQ1U3lo
 summary: YTTAI - AI-Powered B2B Customer Acquisition & Sales Follow-Up Connection Platform 36Kr
 first_seen: '2026-12-14T10:04:12Z'
 last_seen: '2026-12-14T10:04:12Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

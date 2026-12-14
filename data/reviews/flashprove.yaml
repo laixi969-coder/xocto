@@ -1,0 +1,42 @@
+- id: req-initial-flashprove-2026-12-14
+  project_slug: flashprove
+  level: initial
+  reviewed_at: '2026-11-19T03:28:05Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 解决不重跑模型即可向第三方证明推理输出正确的核验需求，合规审计与 AI 安全场景下痛点刚性；当前为研究原型，无产品化交付
+    evidence_ids:
+    - ev-3b9dfb1df72f641e
+  - gate: consensus
+    status: insufficient
+    reason: 无用户评价、无客户案例、无定价；星数增长主要来自 Anthropic 品牌效应而非独立产品采用
+    evidence_ids:
+    - ev-567baff4fb51c0db
+  - gate: model
+    status: insufficient
+    reason: 无定价页或商业模式；付费方可能是 AI 部署方或合规审计方，当前材料未明确
+    evidence_ids:
+    - ev-c85d56324af1c65f
+  - gate: truth
+    status: insufficient
+    reason: 项目标注不维护，无 SLA、无部署文档、无性能基准；能否确定性交付一次 ZKP 验证待核验
+    evidence_ids:
+    - ev-9d24fcd8026a29d2
+  next_validation: 检查仓库是否出现维护者变更、新增 README 部署指南或 issue 中出现企业合规场景的讨论
+  market: ''
+  job: 部署 AI 模型的工程团队或合规审计人员，在模型上线后需要向监管方、客户或内部审计证明某次推理输出正确，而不重跑模型、不暴露权重
+  job_en: Engineering teams deploying AI models, or compliance auditors, who must prove a specific inference
+    output is correct to regulators or clients without re-running the model or exposing weights
+  pain: 当前核验推理正确性的唯一可靠方式是重跑模型或人工审计，成本高、周期长、且无法向外部第三方提供不可伪造的证明
+  pain_en: The only reliable way to verify inference correctness today is re-running the model or manual
+    audit, which is expensive, slow, and cannot produce a tamper-proof proof for external parties
+  current_alternative: 重跑推理（消耗算力）、人工代码审查、或依赖厂商内部日志（第三方不可独立核验）
+  current_alternative_en: Re-running inference (compute cost), manual code review, or relying on vendor-internal
+    logs (not independently verifiable by third parties)
+  usage_reason: （推断）相比重跑模型，ZKP 将验证成本从一次完整推理降为一次轻量密码学校验，对需向外部出具不可伪造证明的合规场景有刚性需求；但无客户案例证明已有团队将其纳入审计流程
+  usage_reason_en: (Inferred) ZKP reduces verification cost from a full inference run to a lightweight
+    cryptographic check, creating rigid demand for compliance scenarios requiring tamper-proof external
+    proofs; no customer cases yet show teams incorporating it into audit workflows

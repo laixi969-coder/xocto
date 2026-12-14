@@ -1,0 +1,43 @@
+- id: req-initial-ael-2026-12-14
+  project_slug: ael
+  level: initial
+  reviewed_at: '2026-12-14T10:01:34Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决大型团队中架构漂移无人系统性检测的需求，痛点是代码偏离设计意图后返工成本高，旧做法靠人工 review 覆盖不全且不可自动化
+    evidence_ids:
+    - ev-2ae8f7bd3218236e
+  - gate: consensus
+    status: insufficient
+    reason: 开源星标 12 天内从 234 增至 304 表明有开发者关注，但无客户案例、无付费信号、无留存或复购数据；增长是规模证据而非持续采用证据
+    evidence_ids:
+    - ev-75d0602cb04c0be1
+    - ev-2ae8f7bd3218236e
+  - gate: model
+    status: insufficient
+    reason: 开源项目无定价页，买方可能是自托管企业或未来托管服务客户；这是判断，不是已验证事实
+    evidence_ids:
+    - ev-2ae8f7bd3218236e
+  - gate: truth
+    status: supported
+    reason: 机器可校验规格若确实绑定到代码行并能自动检测偏离，交付是确定的；但'校验'是形式验证还是 LLM 启发式判断在现有材料中未明确，需核验引擎机制
+    evidence_ids:
+    - ev-2ae8f7bd3218236e
+  next_validation: ael 仓库中是否公开了校验引擎的技术文档或示例输出，能确认'机器可校验'是形式验证还是 LLM 启发式判断，以及误报率水平
+  market: ''
+  job: 技术负责人或资深工程师在接手遗留仓库、做架构重构或团队快速扩张时，需要确认代码是否仍符合最初的设计意图并检测偏离
+  job_en: Tech leads or senior engineers onboarding to a legacy repo, refactoring architecture, or scaling
+    teams need to verify code still matches its original design intent and detect deviations
+  pain: 架构漂移在大型团队中持续累积，靠人读文档和逐文件 review 无法覆盖全量代码，发现偏离时往往已造成返工或生产事故
+  pain_en: Architectural drift accumulates in large teams; human doc reading and file-by-file review can't
+    cover all code, and deviations are discovered too late, causing rework or production incidents
+  current_alternative: 人工阅读设计文档加逐文件 code review 加定期架构巡检，效率低且无法自动化，团队越大漏检越多
+  current_alternative_en: Manual design-doc reading plus file-by-file code review plus periodic architecture
+    audits, which is slow, not automatable, and misses more as teams grow
+  usage_reason: 推断：ael 将'代码是否符合设计意图'从人工比对变成机器校验，减少架构巡检中逐文件人工判断的时间成本；技术负责人在合并前或季度审计时用它替代部分人工 review，降低漏检率
+  usage_reason_en: 'Inference: ael turns ''does code match design intent'' from manual comparison into
+    machine checking, reducing time cost of file-by-file judgment in architecture audits; tech leads use
+    it before merges or quarterly audits to lower miss rates'

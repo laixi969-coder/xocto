@@ -1,6 +1,6 @@
 ---
 slug: cloover-turns-profitable-at-350m-revenue-run-rate-and-secure
-name: Cloover turns profitable at $350M revenue run rate and secures $100M financing facility
+name: Cloover
 builder: ''
 category: ''
 summary_zh: ''
@@ -23,7 +23,7 @@ summary: Energy platform for residential solar, heat pumps, and home electrifica
   ...
 first_seen: '2026-09-01T06:00:00Z'
 last_seen: '2026-09-01T14:56:29Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:
@@ -34,7 +34,7 @@ sightings:
   kind: news
 ---
 
-# Cloover turns profitable at $350M revenue run rate and secures $100M financing facility
+# Cloover
 
 Energy platform for residential solar, heat pumps, and home electrification, Cloover, has turned profitable three years after launch, at a revenue run rate of more than $350 million.  The company has ...
 

@@ -21,7 +21,7 @@ canonical_url: https://sifted.eu/articles/dawn-capital-saaspocalyse-mid-size
 summary: ''
 first_seen: '2026-12-14T10:02:04Z'
 last_seen: '2026-12-14T10:02:04Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

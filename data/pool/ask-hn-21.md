@@ -21,7 +21,7 @@ canonical_url: https://news.ycombinator.com/item?id=50876719
 summary: Has anyone written a complex software system with Claude?
 first_seen: '2026-12-14T10:00:27Z'
 last_seen: '2026-12-14T10:00:27Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

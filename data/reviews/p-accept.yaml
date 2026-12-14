@@ -1,0 +1,43 @@
+- id: req-initial-p-accept-2026-12-14
+  project_slug: p-accept
+  level: initial
+  reviewed_at: '2026-12-14T10:01:34Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 每轮会议周期研究者都要面对'投哪个会、怎么定位'的决策，痛点刚性且重复；校准概率和盲评排名是具体可核对的交付物
+    evidence_ids:
+    - ev-3083d8b09fbeae76
+  - gate: consensus
+    status: insufficient
+    reason: 开源社区星标 959 表明 AI 研究者群体有关注，但无公开客户案例、付费用户数据或持续使用反馈；星标属规模信号，不证明研究者已将其留在投稿工作流中
+    evidence_ids:
+    - ev-3083d8b09fbeae76
+  - gate: model
+    status: insufficient
+    reason: 当前为免费本地工具加 Agent Skill，无定价页或付费路径披露；推断可能按'生成一份完整投稿前 checklist'收费或提供团队版，此为判断非已验证事实
+    evidence_ids: []
+  - gate: truth
+    status: supported
+    reason: 校准概率基于公开历年录用数据计算，盲评排名可复现，交付物为具体数字和定位建议而非模糊感受；零样本迁移到建筑会议也说明方法有一定泛化性
+    evidence_ids:
+    - ev-3083d8b09fbeae76
+  next_validation: 开源仓库 issue 或 discussion 中是否出现用户反馈'用了之后改变了投稿决策'，或团队发布定价页、付费版或面向非 AI 顶会的扩展
+  market: ''
+  job: AI 研究者完成初稿后、正式投稿前，需要判断论文强度是否匹配目标会议，决定投 ICLR 还是 ICML，并据此改写贡献段和标题
+  job_en: An AI researcher with a finished draft needs to gauge whether the paper's strength matches the
+    target venue, decide between ICLR and ICML, and rewrite the contribution statement and title accordingly
+  pain: 不确定自己的论文在顶会的录用概率，盲目投稿浪费一个会议周期，或定位过高被秒拒；问导师/合作者得到的意见各不相同，缺乏量化锚点
+  pain_en: Uncertainty about the paper's acceptance probability at a top venue leads to wasted submission
+    cycles or over-positioning and instant rejection; asking mentors yields inconsistent opinions without
+    a quantitative anchor
+  current_alternative: 问导师和合作者意见、参考往年公开录用率、凭直觉选择投稿渠道并手动调整措辞
+  current_alternative_en: Asking advisors and co-authors, referencing published acceptance rates, and
+    choosing venues by gut feeling while manually adjusting language
+  usage_reason: 将历年评审偏好编码为校准概率和盲评排名，把'问三个人各说各话'压缩为一份量化参考；推断对博士一年级和首次投稿者价值最大。目前无公开定价或客户案例，持续使用证据不足
+  usage_reason_en: It encodes historical review preferences into a calibrated probability and blind-ranked
+    positioning, compressing 'three advisors, three answers' into one quantitative reference; inferred
+    to be most valuable for first-year PhDs and first-time submitters. No public pricing or customer cases;
+    sustained-usage evidence is lacking

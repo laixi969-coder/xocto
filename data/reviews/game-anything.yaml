@@ -1,0 +1,47 @@
+- id: req-initial-game-anything-2026-12-14
+  project_slug: game-anything
+  level: initial
+  reviewed_at: '2026-12-14T10:01:34Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决被动学习材料枯燥、缺乏即时互动反馈的痛点，通过 AI 即时生成专属游戏关卡让学习变成主动闯关（工作流推理，无用户口述）；痛点刚性来自备考与职业继续教育的高重复练习需求，买方暂不明确但不取消需求结构。
+    evidence_ids:
+    - ev-2cc9d18efdae7e8c
+    - ev-33b0af855aa3ad2a
+  - gate: consensus
+    status: insufficient
+    reason: 开源仓库星标数八天内从 900 升至 7207，说明社区关注度高（规模信号），但无用户评价、无复学行为、无留存数据，不能据此判断持续采用。
+    evidence_ids:
+    - ev-2cc9d18efdae7e8c
+    - ev-d4012b00c88df38b
+    - ev-53eceb74befbeef4
+    - ev-33b0af855aa3ad2a
+  - gate: model
+    status: insufficient
+    reason: 开源项目无定价页、无收入数据，买方可能是 C 端学习者或 B 端培训机构，但未公开验证；这是判断，不是已验证事实。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: AI 生成游戏的实际教学效果（用户是否真能在闯关中掌握知识点）未公开验证；能否确定性交付学习成果仍待核验。
+    evidence_ids: []
+  next_validation: 检查 agx.cool 站点是否有可实际游玩的 AI 生成样例或用户分享截图，以确认生成游戏的教学交付是否可复现。
+  market: ''
+  job: 备考学生或职业自学者在需要掌握某一知识点时，打开该项目输入主题名称，AI 生成一个可交互的游戏关卡，用户通过闯关过程理解并巩固该知识点。
+  job_en: A student preparing for an exam or a professional self-studying a new concept opens the project,
+    inputs a topic name, and AI generates a playable game level; the user learns by clearing the level.
+  pain: 传统教材、录播课和闪卡工具是被动接收，缺乏即时互动与成就感，导致学习中途放弃率高；备考者尤其需要反复练习但旧工具重复度低。
+  pain_en: Textbooks, recorded video courses, and flashcard apps are passive and lack immediate interactivity,
+    leading to high dropout mid-study; exam-prep learners especially need spaced practice but existing
+    tools offer low variety.
+  current_alternative: 教材加录播视频加 Anki 闪卡；或 Duolingo 类固定课程 App。
+  current_alternative_en: Textbooks plus recorded video courses plus Anki flashcards; or fixed-curriculum
+    apps like Duolingo.
+  usage_reason: 相较闪卡和视频课只能被动浏览，AI 即时生成专属游戏关卡让每个主题都有可玩的互动场景（推断：基于产品概念，尚无用户确认实际学习效果），因此备考者或自学者在需要反复练习某一知识点时会选择它而非重复看同一段视频。缺少留存与复学证据，不能判断用户已将其留在长期工作流中。
+  usage_reason_en: 'Compared with flashcards and video courses that are passive review, AI generates a
+    bespoke playable level per topic (inference: based on product concept, no user-confirmed learning
+    outcomes yet), so exam-prep or self-study users who need repeated practice on one concept may choose
+    it over re-watching the same video. No retention or repeat-use evidence; long-term workflow integration
+    unverified.'

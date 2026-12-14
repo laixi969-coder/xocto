@@ -1,6 +1,6 @@
 ---
 slug: enterprise-ai-startup-onecap-acquired-by-melento
-name: Enterprise AI Startup OneCap Acquired By Melento
+name: OneCap
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMikwFBVV95cUxNdXVxX19NNjBN
 summary: Enterprise AI Startup OneCap Acquired By Melento BWDisrupt
 first_seen: '2026-12-14T10:04:12Z'
 last_seen: '2026-12-14T10:04:12Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# Enterprise AI Startup OneCap Acquired By Melento
+# OneCap
 
 Enterprise AI Startup OneCap Acquired By Melento BWDisrupt
 

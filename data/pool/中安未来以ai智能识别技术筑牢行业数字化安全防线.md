@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMic0FVX3lxTE1hbWZ5VkhHN1k0
 summary: 中安未来：以AI智能识别技术筑牢行业数字化安全防线 潮新闻客户端
 first_seen: '2026-12-14T10:04:12Z'
 last_seen: '2026-12-14T10:04:12Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

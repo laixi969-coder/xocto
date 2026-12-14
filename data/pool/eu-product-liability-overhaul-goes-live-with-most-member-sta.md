@@ -1,11 +1,14 @@
 ---
 slug: eu-product-liability-overhaul-goes-live-with-most-member-sta
-name: EU product liability overhaul goes live with most member states yet to transpose it
+name: EU Product Liability Directive
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: 欧盟产品责任指令修订正式生效，但多数成员国尚未完成国内法转化。这标志着欧盟对软硬件及数字产品（含AI系统）的缺陷归责标准发生法律制度调整，直接影响在欧提供软件与AI服务企业的合规与诉讼风险敞口。
 inspiration: ''
-summary_en: ''
+summary_en: The overhauled EU Product Liability Directive has officially taken effect, though most member
+  states have yet to transpose it into domestic law. This represents a structural shift in EU liability
+  standards for digital products and AI systems, affecting compliance and litigation exposure for software
+  and AI vendors operating in Europe.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -22,7 +25,7 @@ summary: EU product liability overhaul goes live with most member states yet to 
   Business
 first_seen: '2026-12-14T10:04:12Z'
 last_seen: '2026-12-14T10:04:12Z'
-status: pending_filter
+status: market_context
 sources:
 - newssearch
 sightings:
@@ -33,7 +36,7 @@ sightings:
   kind: news
 ---
 
-# EU product liability overhaul goes live with most member states yet to transpose it
+# EU Product Liability Directive
 
 EU product liability overhaul goes live with most member states yet to transpose it Insurance Business
 

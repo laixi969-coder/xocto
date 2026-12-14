@@ -1,0 +1,51 @@
+- id: req-initial-sopmd-2026-12-14
+  project_slug: sopmd
+  level: initial
+  reviewed_at: '2026-12-14T10:01:34Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 问题结构清晰：多 Agent 编排中路由与超时逻辑的维护痛点真实存在，旧行为是硬编码或散落提示词；SOP.md 提供声明式文本契约作为替代，动作与交付闭环成立。
+    evidence_ids:
+    - ev-0f02f306b972ff41
+    - ev-b3469992152b141b
+  - gate: consensus
+    status: insufficient
+    reason: 88 星、11 fork、0 开放 issue，5 天增长 23 星对一份 spec 来说有信号，但无团队采用案例、无生产环境使用报告，无法确认持续采用。
+    evidence_ids:
+    - ev-0f02f306b972ff41
+    - ev-73fdeb73f1d59752
+    - ev-b3469992152b141b
+  - gate: model
+    status: insufficient
+    reason: 纯文本规范，无定价页或商业模式；推断可能作为开源标准由框架厂商集成后按席位收费，或由作者提供托管执行引擎，但公开材料未披露。
+    evidence_ids:
+    - ev-73a42014cf3b7704
+  - gate: truth
+    status: insufficient
+    reason: 规范本身不含执行引擎或集成示例，无法验证 Agent 是否真的遵循契约执行；缺少参考实现、覆盖率或失败恢复的数据。
+    evidence_ids:
+    - ev-6651ddf7177bbf7e
+  next_validation: 仓库是否出现参考实现、与 LangGraph 或 AutoGen 的集成示例、或早期采用团队的生产使用报告
+  market: ''
+  job: 构建多智能体流水线的 AI 工程师，在编排 3 个以上 Agent 协作处理任务时，需要定义每一步的路由条件、超时后如何衰减或跳过、以及交接给下一个 Agent 的触发规则，目前只能写硬编码调度逻辑或散落在各
+    Agent 提示词里。
+  job_en: AI engineers building multi-agent pipelines with 3+ cooperating agents need to define per-step
+    routing conditions, timeout-decay behavior, and handoff triggers; today they hard-code scheduler logic
+    or scatter rules across individual agent prompts.
+  pain: 多 Agent 系统中路由与超时逻辑散落在各节点代码里，调试时无法一眼看清整体流程；新增 Agent 就要重写调度，且缺乏任务过期后自动衰减的声明式写法，长流程中易卡死或重复执行。
+  pain_en: Routing and timeout logic is scattered across node code, making the full flow invisible during
+    debugging; adding an agent requires rewriting the scheduler, and there is no declarative way to express
+    task expiry decay, so long workflows deadlock or re-execute.
+  current_alternative: LangGraph、AutoGen 等编排框架的硬编码图结构，或在每个 Agent 提示词中手写 if-else 路由；团队维护成本随 Agent 数量线性增长。
+  current_alternative_en: Hard-coded graph structures in LangGraph, AutoGen or similar orchestration frameworks,
+    or hand-written if-else routing inside each agent prompt; maintenance cost grows linearly with agent
+    count.
+  usage_reason: 推断：相比把路由逻辑写进框架代码或提示词，SOP.md 用一份可审阅的纯文本契约集中声明所有步骤的条件与衰减规则，工程师改流程时只改文档不改代码，减少多 Agent 系统的调试往返；因此构建
+    5 个以上 Agent 协作且频繁调整流程的中小团队倾向采用它。
+  usage_reason_en: 'Inferred: instead of embedding routing logic in framework code or prompts, SOP.md
+    centralizes all step conditions and decay rules in one reviewable text contract. Engineers change
+    the flow by editing a document, not rewriting code, cutting debug cycles. Teams running 5+ cooperating
+    agents that frequently restructure workflows would reach for it.'

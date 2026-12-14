@@ -1,0 +1,42 @@
+- id: req-initial-nousviz-2026-12-14
+  project_slug: nousviz
+  level: initial
+  reviewed_at: '2026-12-14T10:00:27Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是隐私敏感团队无法使用云BI的刚性问题：数据不出内网即可出看板。痛点真实且高频（每轮汇报），不采用的代价是继续手工SQL+截图，效率低且有误。现有替代（Metabase/Superset自托管）配置门槛高，存在简化空间。买方为中小团队数据负责人，推断成立。
+    evidence_ids:
+    - ev-a059d84746d7438b
+  - gate: consensus
+    status: insufficient
+    reason: 社区信号极弱（5点、1条评论），无用户评价、客户案例或持续采用数据可引用。
+    evidence_ids:
+    - ev-a059d84746d7438b
+  - gate: model
+    status: insufficient
+    reason: 开源自托管意味着免费使用，但变现路径（云托管、企业版、按席位）在公开材料中未出现，无法判断谁付钱、按什么收费。
+    evidence_ids:
+    - ev-a059d84746d7438b
+  - gate: truth
+    status: insufficient
+    reason: AI辅助能力的具体边界（自然语言查询？自动图表推荐？异常检测？）在现有材料中未说明，无法判断交付是否确定。
+    evidence_ids:
+    - ev-a059d84746d7438b
+  next_validation: 检查NousViz官方仓库README或文档是否公开了AI功能的具体能力说明（如自然语言查询、自动图表推荐）及付费/云托管定价方案。
+  market: ''
+  job: 数据分析师或运营负责人，在需要向管理层汇报业务指标时，将散落在数据库或CSV中的查询结果手工导出、截图、粘贴到PPT里；
+  job_en: A data analyst or ops lead preparing a metric report for management, manually exporting query
+    results from a database or CSV, screenshotting them, and pasting into a slide deck;
+  pain: 每轮汇报都要重写SQL、手动取数、截图排版，耗时且易出错；云BI按席位收费且数据必须出内网，隐私敏感团队无法使用；
+  pain_en: Each reporting cycle requires rewriting SQL, manually pulling data, and formatting screenshots—time-consuming
+    and error-prone; cloud BI charges per seat and requires data to leave the internal network, which
+    privacy-sensitive teams cannot accept;
+  current_alternative: Metabase或Superset自托管（无AI辅助，配置复杂），或直接写SQL+Excel截图拼PPT；
+  current_alternative_en: Self-hosting Metabase or Superset (no AI assistance, complex configuration),
+    or writing raw SQL and assembling screenshots into PPT in Excel;
+  usage_reason: 推断：相较Metabase需要手动建数据集、写查询、拖图表的三步流程，NousViz声称一步接入数据源即可出看板，减少配置与SQL编写环节；对无法将数据上传云端的中小团队，自托管是刚需而非偏好，因此会选择本地部署方案。
+  usage_reason_en: 'The task is: an open-source BI tool you can self-host Public materials do not yet
+    explain why users choose this product over their existing approach.'

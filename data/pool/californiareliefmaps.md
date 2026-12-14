@@ -21,7 +21,7 @@ canonical_url: https://californiareliefmaps.com
 summary: Historic California maps in 3D relief
 first_seen: '2026-12-14T10:00:27Z'
 last_seen: '2026-12-14T10:00:27Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:
