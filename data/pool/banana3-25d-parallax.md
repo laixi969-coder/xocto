@@ -38,17 +38,17 @@ canonical_url: https://github.com/maobao-ai/banana3-25d-parallax
 summary: Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition
   — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)
 first_seen: '2026-12-10T10:24:57Z'
-last_seen: '2026-12-13T09:40:55Z'
+last_seen: '2026-12-14T10:01:34Z'
 status: queued
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/maobao-ai/banana3-25d-parallax
-  seen_at: '2026-12-13T09:40:55Z'
+  seen_at: '2026-12-14T10:01:34Z'
   metrics:
-    stars: 1040
-    forks: 108
+    stars: 1122
+    forks: 116
     open_issues: 0
   kind: product
 ---

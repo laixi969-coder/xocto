@@ -32,16 +32,16 @@ canonical_url: https://github.com/Raven-Gt/ai-agent-attack-signatures/blob/main/
 summary: Traffic signatures and detection methodology for AI-powered penetration-testing agents. Audited
   65 frameworks; only 10 leave an attributable fingerprint on the target side.
 first_seen: '2026-12-03T21:33:32Z'
-last_seen: '2026-12-13T09:40:55Z'
+last_seen: '2026-12-14T10:01:34Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/Raven-Gt/ai-agent-attack-signatures/blob/main/paper/main.pdf
-  seen_at: '2026-12-13T09:40:55Z'
+  seen_at: '2026-12-14T10:01:34Z'
   metrics:
-    stars: 76
+    stars: 80
     forks: 16
     open_issues: 6
   kind: product

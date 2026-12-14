@@ -22,7 +22,7 @@ canonical_url: https://pypi.org/project/trace-file-lineage
 summary: Find which script, notebook, data, command, or AI agent produced a file — locally, with evidence
   and honest uncertainty.
 first_seen: '2026-07-29T22:05:47Z'
-last_seen: '2026-12-13T09:40:55Z'
+last_seen: '2026-12-14T10:01:34Z'
 status: rejected
 sources:
 - github
@@ -99,10 +99,10 @@ sightings:
   kind: product
 - source: github
   url: https://pypi.org/project/gembridge/
-  seen_at: '2026-12-13T09:40:55Z'
+  seen_at: '2026-12-14T10:01:34Z'
   metrics:
-    stars: 505
-    forks: 55
+    stars: 620
+    forks: 67
     open_issues: 3
   kind: product
 ---

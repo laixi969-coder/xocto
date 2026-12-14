@@ -38,17 +38,17 @@ canonical_url: https://guides.weeklyaiops.com/ai-ugc
 summary: Machina's UGC Studio — open-source local AI UGC production studio + 4 agent skills (teardown,
   ref-to-prompt, scriptwriter, montage)
 first_seen: '2026-12-10T10:24:57Z'
-last_seen: '2026-12-13T09:40:55Z'
+last_seen: '2026-12-14T10:01:34Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://guides.weeklyaiops.com/ai-ugc/
-  seen_at: '2026-12-13T09:40:55Z'
+  seen_at: '2026-12-14T10:01:34Z'
   metrics:
-    stars: 252
-    forks: 61
+    stars: 267
+    forks: 63
     open_issues: 1
   kind: product
 ---

@@ -20,18 +20,18 @@ url: https://d3xvn.com/pawn
 canonical_url: https://d3xvn.com/pawn
 summary: 'A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind''s puzzle benchmark'
 first_seen: '2026-12-09T06:46:25Z'
-last_seen: '2026-12-13T09:40:55Z'
+last_seen: '2026-12-14T10:01:34Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://d3xvn.com/pawn
-  seen_at: '2026-12-13T09:40:55Z'
+  seen_at: '2026-12-14T10:01:34Z'
   metrics:
-    stars: 377
-    forks: 37
-    open_issues: 8
+    stars: 381
+    forks: 38
+    open_issues: 9
   kind: product
 ---
 

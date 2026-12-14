@@ -21,18 +21,18 @@ canonical_url: https://scrapeops.io/web-scraping-insider
 summary: A curated, auto-ranked list of Agent Skills that teach Claude Code, Cursor, Codex and other AI
   agents to scrape the web. Stats refreshed daily.
 first_seen: '2026-12-08T07:43:07Z'
-last_seen: '2026-12-13T09:40:55Z'
+last_seen: '2026-12-14T10:01:34Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://scrapeops.io/web-scraping-insider/
-  seen_at: '2026-12-13T09:40:55Z'
+  seen_at: '2026-12-14T10:01:34Z'
   metrics:
-    stars: 218
-    forks: 27
-    open_issues: 17
+    stars: 222
+    forks: 29
+    open_issues: 18
   kind: product
 ---
 

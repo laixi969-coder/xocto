@@ -20,7 +20,7 @@ url: https://www.reuters.com/technology/us-banning-chinese-ai-deepseek-governmen
 canonical_url: https://reuters.com/technology/us-banning-chinese-ai-deepseek-government-agency-it-systems-2026-10-19
 summary: DeepSeek banned from U.S. federal civilian agencies under new DHS order
 first_seen: '2026-10-21T00:37:59Z'
-last_seen: '2026-12-10T10:24:53Z'
+last_seen: '2026-12-14T10:00:27Z'
 status: pending_filter
 sources:
 - hackernews
@@ -108,6 +108,13 @@ sightings:
   metrics:
     points: 117
     comments: 171
+  kind: news
+- source: hackernews
+  url: https://www.reuters.com/legal/litigation/potential-boon-ai-firms-funding-bill-would-give-trump-control-over-us-copyright-2026-12-11/
+  seen_at: '2026-12-14T10:00:27Z'
+  metrics:
+    points: 8
+    comments: 1
   kind: news
 ---
 

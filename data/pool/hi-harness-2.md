@@ -29,18 +29,18 @@ canonical_url: https://hi-harness.com
 summary: Turn Codex, Pi, or OpenClaw into a personal agent that remembers the plan and follows up for
   you.
 first_seen: '2026-12-11T11:34:52Z'
-last_seen: '2026-12-13T09:40:55Z'
+last_seen: '2026-12-14T10:01:34Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://hi-harness.com/
-  seen_at: '2026-12-13T09:40:55Z'
+  seen_at: '2026-12-14T10:01:34Z'
   metrics:
-    stars: 359
-    forks: 72
-    open_issues: 73
+    stars: 401
+    forks: 81
+    open_issues: 74
   kind: product
 ---
 

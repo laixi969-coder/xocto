@@ -34,17 +34,17 @@ summary: Turn Gemini Web & Google AI Studio into a local coding agent via MCP â€
   run commands, and loop tool calls automatically. Enhanced MCP SuperAssistant fork with WebCodex & RTK
   support.
 first_seen: '2026-12-02T17:28:29Z'
-last_seen: '2026-12-13T09:40:55Z'
+last_seen: '2026-12-14T10:01:34Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G
-  seen_at: '2026-12-13T09:40:55Z'
+  seen_at: '2026-12-14T10:01:34Z'
   metrics:
-    stars: 824
-    forks: 78
+    stars: 852
+    forks: 81
     open_issues: 5
   kind: product
 ---

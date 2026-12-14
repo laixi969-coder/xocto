@@ -37,17 +37,17 @@ summary: Zero-OAuth desktop tray monitor for Antigravity, Codex, Claude Code, Gr
   quotas, incremental offline token & cache-hit analytics, Share Studio heatmaps, and signed auto-updates
   (Rust + Tauri v2)
 first_seen: '2026-12-09T06:46:25Z'
-last_seen: '2026-12-13T09:40:55Z'
+last_seen: '2026-12-14T10:01:34Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/NanmiCoder/VibeBar/releases/latest
-  seen_at: '2026-12-13T09:40:55Z'
+  seen_at: '2026-12-14T10:01:34Z'
   metrics:
-    stars: 73
-    forks: 9
+    stars: 74
+    forks: 10
     open_issues: 3
   kind: product
 ---

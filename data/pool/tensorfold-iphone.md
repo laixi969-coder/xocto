@@ -31,18 +31,18 @@ canonical_url: https://github.com/ThinkOffApp/tensorfold-iphone
 summary: 'TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview).
   App: AGPL-3.0. TensorFold engine: Apache 2.0.'
 first_seen: '2026-12-10T10:24:57Z'
-last_seen: '2026-12-13T09:40:55Z'
+last_seen: '2026-12-14T10:01:34Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/ThinkOffApp/tensorfold-iphone
-  seen_at: '2026-12-13T09:40:55Z'
+  seen_at: '2026-12-14T10:01:34Z'
   metrics:
-    stars: 364
-    forks: 48
-    open_issues: 6
+    stars: 396
+    forks: 52
+    open_issues: 16
   kind: product
 ---
 

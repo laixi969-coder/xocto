@@ -21,16 +21,16 @@ canonical_url: https://github.com/onuncapca1973/patchmind-free-api-for-blender
 summary: 'Free AI for Blender that edits only what you select: draw a region, pick faces or click an object
   to retexture, restyle, sculpt or swap it. No API key needed.'
 first_seen: '2026-12-08T07:43:07Z'
-last_seen: '2026-12-12T11:52:09Z'
+last_seen: '2026-12-14T10:01:34Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/onuncapca1973/patchmind-free-api-for-blender
-  seen_at: '2026-12-12T11:52:09Z'
+  seen_at: '2026-12-14T10:01:34Z'
   metrics:
-    stars: 716
+    stars: 717
     forks: 8
     open_issues: 14
   kind: product

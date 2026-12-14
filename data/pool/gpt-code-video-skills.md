@@ -36,18 +36,18 @@ canonical_url: https://github.com/zhenbai123/GPT-code-video-skills
 summary: GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合
   662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本
 first_seen: '2026-12-13T09:40:55Z'
-last_seen: '2026-12-13T09:40:55Z'
+last_seen: '2026-12-14T10:01:34Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/zhenbai123/GPT-code-video-skills
-  seen_at: '2026-12-13T09:40:55Z'
+  seen_at: '2026-12-14T10:01:34Z'
   metrics:
-    stars: 271
-    forks: 27
-    open_issues: 0
+    stars: 553
+    forks: 72
+    open_issues: 3
   kind: product
 ---
 

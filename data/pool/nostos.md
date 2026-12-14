@@ -21,17 +21,17 @@ canonical_url: https://bincver.github.io/nostos
 summary: Interactive AI world model with persistent 3D scene memory — explore, leave, and return to a
   consistent world while actors keep moving (Open Weights + Windows 11 single-GPU playable app)
 first_seen: '2026-12-12T11:52:09Z'
-last_seen: '2026-12-13T09:40:55Z'
+last_seen: '2026-12-14T10:01:34Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://bincver.github.io/nostos
-  seen_at: '2026-12-13T09:40:55Z'
+  seen_at: '2026-12-14T10:01:34Z'
   metrics:
-    stars: 115
-    forks: 0
+    stars: 152
+    forks: 1
     open_issues: 1
   kind: product
 ---

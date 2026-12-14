@@ -34,16 +34,16 @@ summary: "最近 x 上刷到一个很火的 ai 网关，叫 magpie ，短短几�
   \ agent ，用户只需要说自己的需求，agent 开发对应功能的插件\r\n\r\ndsh 也是一切皆插件的概念，但是在 harness 上面实现地并不是那么好，甚至当前 ds 官方自己都给不出一个自进化的演示，我感觉主要是\
   \ dsh 自己的底座并不扎实，甚至不能自己给自己开发插件，因为插件改坏了会崩掉导致起不来，必须依赖另一个 agent 来帮助写插件，另外就是插件的开发文档不完善，基本上都是看源码来写新插件。"
 first_seen: '2026-10-13T03:03:52Z'
-last_seen: '2026-10-13T03:03:52Z'
+last_seen: '2026-12-14T10:00:25Z'
 status: watching
 sources:
 - v2ex
 sightings:
 - source: v2ex
   url: https://github.com/yetone/magpie
-  seen_at: '2026-10-13T03:03:52Z'
+  seen_at: '2026-12-14T10:00:25Z'
   metrics:
-    comments: 14
+    comments: 0
   kind: product
 ---
 

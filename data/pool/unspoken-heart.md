@@ -38,16 +38,16 @@ url: https://github.com/suki052/unspoken-heart
 canonical_url: https://github.com/suki052/unspoken-heart
 summary: A lightweight emotion and desire state engine for conversational AI agents.
 first_seen: '2026-12-07T03:31:14Z'
-last_seen: '2026-12-13T09:40:55Z'
+last_seen: '2026-12-14T10:01:34Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/suki052/unspoken-heart
-  seen_at: '2026-12-13T09:40:55Z'
+  seen_at: '2026-12-14T10:01:34Z'
   metrics:
-    stars: 228
+    stars: 229
     forks: 30
     open_issues: 0
   kind: product

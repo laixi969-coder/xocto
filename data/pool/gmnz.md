@@ -34,16 +34,16 @@ url: https://gmnz.xyz/motorlab/
 canonical_url: https://gmnz.xyz/motorlab
 summary: Interactive 3D Engine for Learning
 first_seen: '2026-12-13T09:40:51Z'
-last_seen: '2026-12-13T09:40:51Z'
+last_seen: '2026-12-14T10:00:27Z'
 status: watching
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://gmnz.xyz/motorlab/
-  seen_at: '2026-12-13T09:40:51Z'
+  seen_at: '2026-12-14T10:00:27Z'
   metrics:
-    points: 5
+    points: 6
     comments: 0
   kind: product
 ---

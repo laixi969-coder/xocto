@@ -264,3 +264,21 @@
   tier: independent
   fact: Generate photorealistic window views based on live weather and specific locations. Manage a virtual
     metropolis and fulfill tasks provided by Gemini. Start exploring and building with Google’s...
+- id: ev-1717f9146b2fb37a
+  project_slug: github-7
+  url: https://www.v2ex.com/t/1264503
+  title: '[开源自荐] WingSH：让 AI 自动、安全地操作服务器的开源 SSH 客户端'
+  published_at: '2026-12-14T04:41:36Z'
+  collected_at: '2026-12-14T10:00:25Z'
+  source_kind: product
+  tier: independent
+  fact: "# 项目起因\r\n\r\n在使用 AI 开发时，需要经常去操控服务器，但让 AI 操作服务器时，总是需要在聊天窗口和终端之间反复复制粘贴。我曾经想过直接把 SSH 连接信息交给 AI，让它自动连接服务器，但是这很不安全。市面上也尝试过一些\
+    \ SSH 客户端，但总觉得不好用，于是自己 Vibe 了一个软件——WingSH。\r\n\r\nWingSH 最初只是为了让 AI 能够直接连接和操作服务器。但是随着实际使用，根据需求我逐步加入了项目级主机隔离、AI\
+    \ 终端、人机协同等功能，也补充了终端面板、SFTP、跳板机等常用 SSH 客户端功能。\r\n\r\n后来接触到了 [Magpie](https://github.com/yetone/magpie)\
+    \ 这个项目，但是我并不想把账号放进去，然后又想保护我的服务器隐私，所以我又为 WingSH 增加了服务器敏感信息脱敏功能，目标是在不影响 AI 操作的情况下，尽可能减少服务器隐私暴露。\r\n\r\
+    \n经过一段时间的使用和优化，现在 WingSH 已经基本满足我的日常需求，因此决定开源出来，分享给有类似需求的人。\r\n\r\n# 项目介绍\r\n\r\nWingSH 是一款支持 AI 自动连接和操作服务器的桌面\
+    \ SSH 客户端，项目基于 Go + React 开发，支持 macOS、Windows、Linux。\r\n\r\n服务器操控有三种模式，简单来说就是禁止、审批和自动。\r\n\r\n主机支持项目级别的隔离，AI\
+    \ 只能通过 WingSH 连接和操控当前项目授权的主机，这个对于项目多的人来说还是挺好用的。\r\n\r\n还有就是隐私过滤，这个就类似于 Magpie 了，不过 WingSH 是通过自身的本地脱敏引擎进行过滤的，对于脱敏的精准度和性能也是做了很多优化的。脱敏后的信息会被替换为代号，AI\
+    \ 可以直接使用代号继续操作，WingSH 会在执行命令前自动还原。\r\n\r\n给自己常用的 AI 工具装个 Skill 就可以直接用了，App 内可一键安装 CLI 和 Skill。\r\n\
+    \r\n# 安装\r\n\r\n| 系统 | 安装包 |\r\n| --- | --- |\r\n| macOS 13+（Apple 芯片） | `.dmg` |\r\n| Windows（x64）\
+    \ | `Setup.exe` |\r\n| Linux（x64） | `.deb` / `.rpm` / `.AppImage` |\r\n\r\n下载地"

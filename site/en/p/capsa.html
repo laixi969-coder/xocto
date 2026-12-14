@@ -20,7 +20,7 @@
 <meta name="twitter:card" content="summary">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="icon" type="image/png" href="../../logo/mark-on-light.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@id": "https://xocto.vercel.app/en/p/capsa.html#webpage", "@type": "WebPage", "description": "Self-hosted agent knowledge base: ingest OKF markdown or an Obsidian vault into PostgreSQL, serve retrieval over MCP. Search uses meaning plus keyword\u2026", "inLanguage": "en", "isPartOf": {"@id": "https://xocto.vercel.app/#website"}, "name": "capsa", "url": "https://xocto.vercel.app/en/p/capsa.html"}, {"@id": "https://xocto.vercel.app/en/p/capsa.html#software", "@type": "SoftwareApplication", "applicationCategory": "AI + Dev", "dateModified": "2026-12-13", "datePublished": "2026-12-06", "description": "Self-hosted agent knowledge base: ingest OKF markdown or an Obsidian vault into PostgreSQL, serve retrieval over MCP. Search uses meaning plus keywords with no LLM call in the loop; the agent decides what persists. Single binary, plain-text store; human confirms imports.", "inLanguage": "en", "mainEntityOfPage": {"@id": "https://xocto.vercel.app/en/p/capsa.html#webpage"}, "name": "capsa", "sameAs": "https://svetlovtech.github.io/capsa/", "url": "https://xocto.vercel.app/en/p/capsa.html"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://xocto.vercel.app/en/index.html", "name": "Today", "position": 1}, {"@type": "ListItem", "item": "https://xocto.vercel.app/en/products.html", "name": "Opportunity map", "position": 2}, {"@type": "ListItem", "item": "https://xocto.vercel.app/en/p/capsa.html", "name": "capsa", "position": 3}]}]}</script><link rel="stylesheet" href="../../style.css?v=09d24ad54337">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@id": "https://xocto.vercel.app/en/p/capsa.html#webpage", "@type": "WebPage", "description": "Self-hosted agent knowledge base: ingest OKF markdown or an Obsidian vault into PostgreSQL, serve retrieval over MCP. Search uses meaning plus keyword\u2026", "inLanguage": "en", "isPartOf": {"@id": "https://xocto.vercel.app/#website"}, "name": "capsa", "url": "https://xocto.vercel.app/en/p/capsa.html"}, {"@id": "https://xocto.vercel.app/en/p/capsa.html#software", "@type": "SoftwareApplication", "applicationCategory": "AI + Dev", "dateModified": "2026-12-14", "datePublished": "2026-12-06", "description": "Self-hosted agent knowledge base: ingest OKF markdown or an Obsidian vault into PostgreSQL, serve retrieval over MCP. Search uses meaning plus keywords with no LLM call in the loop; the agent decides what persists. Single binary, plain-text store; human confirms imports.", "inLanguage": "en", "mainEntityOfPage": {"@id": "https://xocto.vercel.app/en/p/capsa.html#webpage"}, "name": "capsa", "sameAs": "https://svetlovtech.github.io/capsa/", "url": "https://xocto.vercel.app/en/p/capsa.html"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://xocto.vercel.app/en/index.html", "name": "Today", "position": 1}, {"@type": "ListItem", "item": "https://xocto.vercel.app/en/products.html", "name": "Opportunity map", "position": 2}, {"@type": "ListItem", "item": "https://xocto.vercel.app/en/p/capsa.html", "name": "capsa", "position": 3}]}]}</script><link rel="stylesheet" href="../../style.css?v=09d24ad54337">
 <link rel="stylesheet" href="../../funding.css?v=09d24ad54337">
 <script>
   (function () {
@@ -74,7 +74,7 @@
     <dl class="product-kv desk-stats">
       <div><dt>Team / maker</dt><dd>svetlovtech</dd></div>
       <div><dt>First tracked here</dt><dd class="num">2026-12-06</dd></div>
-      <div><dt>Last updated here</dt><dd class="num">2026-12-13</dd></div>
+      <div><dt>Last updated here</dt><dd class="num">2026-12-14</dd></div>
       <div><dt>Product site</dt><dd><a href="https://svetlovtech.github.io/capsa/" target="_blank" rel="noopener">Visit site ↗</a></dd></div>
     </dl>
   </header>
@@ -84,15 +84,15 @@
       <div>
         <p class="section-index">01</p>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-13</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-14</p>
       </div>
     </div>
     <div class="product-story-grid">
       <article class="product-panel">
         <span class="field-k">Use case</span>
-        <p class="product-lead">Developers or small teams building multi-session AI agents need a self-hosted, low-latency retrieval layer to pull cross-session user preferences, domain knowledge, and context on every interaction.</p>
-        <p>Cloud vector databases (Pinecone, Weaviate, Qdrant) plus an embedding pipeline; or hard-coding knowledge into prompts; or pointing the agent to file paths and letting the LLM read them.</p>
-        <p>Cloud vector DBs add deployment and ops overhead; calling an LLM in the retrieval path adds latency and cost that scale linearly; stuffing context into prompts does not scale.</p>
+        <p class="product-lead">AI agent developers, backend engineers</p>
+        <p>Public materials do not yet show how users complete this job today or what they replace.</p>
+        <p>The product targets friction in this job, but public user evidence does not yet show the cost, frequency, or consequence of leaving it unsolved.</p>
       </article>
       <article class="product-panel product-panel-call">
         <span class="field-k">xOcto&#39;s call</span>
@@ -102,7 +102,7 @@
       <article class="product-panel">
         <span class="field-k">Reason to use it</span>
         <h3>Why users would choose it</h3>
-        <p>Inferred: versus cloud vector DBs requiring a separate embedding model and ops, capsa stores knowledge as plain text and searches via PostgreSQL semantic plus keyword indexes, removing the LLM call from the retrieval path and cutting per-interaction latency and cost; teams already on PostgreSQL add an MCP knowledge layer without a new service.</p>
+        <p>The task is: AI agent developers, backend engineers Public materials do not yet explain why users choose this product over their existing approach.</p>
       </article>
       <article class="product-panel product-panel-question">
         <span class="field-k">Where the easy answer breaks down</span>
@@ -114,7 +114,7 @@
     <div class="product-audiences">
       <div class="field field-take">
         <span class="field-k">If this is your job</span>
-        <p><strong>Worth trying</strong>. Inferred: versus cloud vector DBs requiring a separate embedding model and ops, capsa stores knowledge as plain text and searches via PostgreSQL semantic plus keyword indexes, removing the LLM call from the retrieval path and cutting per-interaction latency and cost; teams already on PostgreSQL add an MCP knowledge layer without a new service.</p>
+        <p><strong>Worth trying</strong>. The task is: AI agent developers, backend engineers Public materials do not yet explain why users choose this product over their existing approach.</p>
       </div>
       <div class="field">
         <span class="field-k">Entry and what to borrow</span>
@@ -126,7 +126,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>Self-hosted agent knowledge base: ingest OKF markdown or an Obsidian vault into PostgreSQL, serve retrieval over MCP. Search uses meaning plus keywords with no LLM call in the loop; the agent decides what persists. Single binary, plain-text store; human confirms imports.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inferred: versus cloud vector DBs requiring a separate embedding model and ops, capsa stores knowledge as plain text and searches via PostgreSQL semantic plus keyword indexes, removing the LLM call from the retrieval path and cutting per-interaction latency and cost; teams already on PostgreSQL add an MCP knowledge layer without a new service.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>The task is: AI agent developers, backend engineers Public materials do not yet explain why users choose this product over their existing approach.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>An English validation note will follow from the public evidence.</p></div>
       </div>
       <div class="gate-audit">
@@ -136,9 +136,6 @@
             <strong>Supported</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
-          <div class="gate-links" aria-label="Evidence confidence">
-            <a href="https://svetlovtech.github.io/capsa/" target="_blank" rel="noopener">capsa · 2026-12-03 ↗</a>
-          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -160,12 +157,9 @@
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">04 · Truth</span>
-            <strong>Supported</strong>
+            <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
-          <div class="gate-links" aria-label="Evidence confidence">
-            <a href="https://svetlovtech.github.io/capsa/" target="_blank" rel="noopener">capsa · 2026-12-03 ↗</a>
-          </div>
         </article>
       </div>
     </details>
@@ -183,7 +177,7 @@
       <div class="field">
         <span class="field-k">English ecosystem · English-language market</span>
         <p>Local supply: Emerging<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-13</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-14</p>
       </div>
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
@@ -215,6 +209,11 @@ Public information is limited; this view will update as more evidence appears.  
       </div>
     </div>
     <ul class="rows desk-list">
+      <li><a href="https://svetlovtech.github.io/capsa/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">capsa</span>
+        <span class="row-desc">Open-source signal · Personal memory and knowledge base for AI agents — one person or a small team: OKF Markdown in one PostgreSQL database you run yourself, served over MCP. Search by meaning and by words with no LLM in the loop — the agent decides what becomes knowledge. An Obsidian vault imports as a bundle. Self-hosted: one binary, one database. Apache-2.0. | repository stars: 47</span>
+        <span class="row-tail">2026-12-03</span>
+      </div></a></li>
       <li><a href="https://www.capsahealthcare.com/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">Medical Carts &amp; Healthcare Technology | Capsa Healthcare</span>
         <span class="row-desc">User pain · Across the healthcare continuum, Capsa stands out as the leader in purposefully designed, integrated solutions for pharmacy automation, medication management, and point-of-care technologies.</span>
@@ -229,11 +228,6 @@ Public information is limited; this view will update as more evidence appears.  
         <span class="row-name">Capsa AI</span>
         <span class="row-desc">User pain · Move faster with AI that knows your deals, portfolio, and way of working. Capsa connects your CRM, SharePoint, and licensed third-party data, links each company across its different names, and turns figures into reusable tables. Every output links to its sources, so your team can review the evidence before IC.</span>
         <span class="row-tail"></span>
-      </div></a></li>
-      <li><a href="https://svetlovtech.github.io/capsa/" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">capsa</span>
-        <span class="row-desc">Open-source signal · Personal memory and knowledge base for AI agents — one person or a small team: OKF Markdown in one PostgreSQL database you run yourself, served over MCP. Search by meaning and by words with no LLM in the loop — the agent decides what becomes knowledge. An Obsidian vault imports as a bundle. Self-hosted: one binary, one database. Apache-2.0. | repository stars: 47</span>
-        <span class="row-tail">2026-12-03</span>
       </div></a></li>
     </ul>
   </section>
@@ -367,7 +361,7 @@ Public information is limited; this view will update as more evidence appears.  
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
     <span>3558 cases · 178 business reads</span>
-    <span class="gen">Data through 2026-12-13</span>
+    <span class="gen">Data through 2026-12-14</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>
     <span>·</span>

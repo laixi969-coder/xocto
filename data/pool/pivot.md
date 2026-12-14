@@ -20,7 +20,7 @@ url: https://pivotlake.io/
 canonical_url: https://pivotlake.io
 summary: fast analytics on Iceberg, 2x+ faster than ClickHouse / DuckDB
 first_seen: '2026-10-08T15:08:42Z'
-last_seen: '2026-11-06T02:27:28Z'
+last_seen: '2026-12-14T10:04:12Z'
 status: pending_filter
 sources:
 - hackernews
@@ -36,6 +36,11 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMihgFBVV95cUxOd3NZM2VIUzQ0WlVRbUtmZTVDRkZoSmMteWJfbF9VSDd6LU1WdkthakFXTDJlVFhueGpHRkRZa3N5Rk5VbzRkTVB0T0xVU0N2cGVVWGd3Rkw3UU9PUTF4QU1PQXRLUmdlZGUtcEFmN2ZzYnkyWFV4RXhBdFloaExZU080UDRSdw?oc=5
   seen_at: '2026-11-06T02:27:28Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMidkFVX3lxTE1TYk9ydWJYRHY1a0FKWElyZ053RHA4V1dXRjgycXFibVdLN1dLZERLR2FRNlVQbFZiSXpGQWdlLXdnS0FtNllXaVRIM0xrRDJsbndvTVEtM2lwbVljWm14SEEzX1VOUC16RzRwSHZfY2ZneXBXZWc?oc=5
+  seen_at: '2026-12-14T10:04:12Z'
   metrics: {}
   kind: news
 ---

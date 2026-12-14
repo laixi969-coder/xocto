@@ -20,16 +20,16 @@ url: https://mcp.order-flow.zadescoxp.com
 canonical_url: https://mcp.order-flow.zadescoxp.com
 summary: Open source live mcp server for order flow data
 first_seen: '2026-11-30T03:27:21Z'
-last_seen: '2026-12-12T11:52:09Z'
+last_seen: '2026-12-14T10:01:34Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://mcp.order-flow.zadescoxp.com
-  seen_at: '2026-12-12T11:52:09Z'
+  seen_at: '2026-12-14T10:01:34Z'
   metrics:
-    stars: 109
+    stars: 110
     forks: 33
     open_issues: 2
   kind: product
