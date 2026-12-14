@@ -63,16 +63,16 @@
   <header class="lede-bar home-mast desk-command">
     <div class="lede-main">
       <p class="eyebrow">2026-12-14 · 全球 AI+ 机会流</p>
-      <h1>开源速报 · wrong-nebula/sculta 比上次采样多了 3,442 个星标</h1>
-      <p class="daily-contract">本期先看开源项目的关注度变化。完整产品分析尚未完成，星标不代表使用量或付费意愿。</p>
-      <a class="daily-cta" href="r/2026-12-14.html">查看项目与统计口径 →</a>
+      <h1>模型厂从发权重转向发Agent，合规验证与垂直接入窗口打开</h1>
+      <p class="daily-contract">每日更新；每个完成期次交付一条方向判断、三个证据案例和一个可执行动作。可先速览全页，需要时再深读。</p>
+      <a class="daily-cta" href="r/2026-12-14.html">读完整判断 →</a>
     </div>
     <aside class="mast-evidence desk-evidence" aria-label="本期证据">
       <p class="field-k">本期证据</p>
       <ol class="desk-evidence-list">
-        <li><span class="num">01</span><span>wrong-nebula/sculta  ·  新增 3,442 个星标，累计 24,882 个星标  ·  Rust</span></li>
-        <li><span class="num">02</span><span>gary23w/f-ck_data_brokers  ·  新增 1,127 个星标，累计 6,623 个星标  ·  Python</span></li>
-        <li><span class="num">03</span><span>HKUDS/Game-Anything  ·  新增 488 个星标，累计 7,207 个星标  ·  JavaScript</span></li>
+        <li><span class="num">01</span><span>dsh-superagent-prototype 两周 24K 星，Agent 基座二次开发窗口打开</span></li>
+        <li><span class="num">02</span><span>FlashProve 把 AI 推理变为可密码学验证行为，强监管行业首发场景</span></li>
+        <li><span class="num">03</span><span>得州 70% 数据中心空置 + 2320 亿美元芯片债务融资：算力供给跑在需求前</span></li>
       </ol>
     </aside>
   </header>
@@ -149,13 +149,336 @@
 </div>    <p class="note">融资数据署名：<a class="citation-source" href="https://news.crunchbase.com/health-wellness-biotech/operative-lorne-brown-lenora-health-employer-plan-funding/">Crunchbase News</a> · <a class="citation-source" href="https://funding.tech.eu/deals/2DC0A17F-2FC8-4F37-98B7-C23D72CFA383">Tech.eu Funding Explorer</a> · <a class="citation-source" href="https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/">TechCrunch</a> · 最新融资记录 <span class="num">2026-12-11</span></p>
   </section>
 
+  <section class="band desk-band" id="today-cases">
+    <div class="sec-head desk-sec">
+      <div>
+        <p class="section-index">03</p>
+        <h2>本期重点新发现</h2>
+      </div>
+      <span class="note">从本期首次发现中挑选，兼顾类别覆盖；项目次日进入机会库。</span>
+    </div>
+    <div class="picks">
+  <article class="pick desk-pick" style="--i: 0">
+    <div class="desk-pick-id">
+      <span class="pick-no num">01</span>
+      <a class="pick-id" href="p/lumier.html">
+        <h3>Lumier</h3>
+        <span class="tag sig">首次发现</span>
+      </a>
+      <p class="pick-meta num">2026-12-14 · 新应用 / 服务 · 营销 / 内容创作 / 广告</p>
+    </div>
+    <div class="pick-body desk-pick-fields">
+      <div class="field field-what">
+        <span class="field-k">这是什么</span>
+        <p>市场团队或独立创作者在拿到一句创意简报后，用自然语言描述想要的画面与节奏，Lumier 直接生成一条可发布的成片，无需逐段生成再进剪辑软件拼接。具体管线与交付规格仍待核验。</p>
+      </div>
+      <div class="field field-take">
+        <span class="field-k">本期关注理由</span>
+        <p>趋势：视频生产正从&#39;工具拼凑&#39;走向&#39;对话出片&#39;，一条 prompt 替代整条剪辑线。切入：先打短广告与社媒营销这条高频付费线，按条成片计价而非按席位。</p>
+      </div>
+      <div class="field field-call">
+        <span class="field-k">机会判断</span>
+        <p><strong>继续跟踪</strong><span class="decision-sep"> · </span>需求有依据</p>
+      </div>
+      <div class="field home-question">
+        <span class="field-k">下一步核验</span>
+        <p>官方定价页或首批客户案例中出现的按条成片付费记录</p>
+      </div>
+    </div>
+  </article>
+  <article class="pick desk-pick" style="--i: 1">
+    <div class="desk-pick-id">
+      <span class="pick-no num">02</span>
+      <a class="pick-id" href="p/p-accept.html">
+        <h3>P-Accept</h3>
+        <span class="tag sig">首次发现</span>
+      </a>
+      <p class="pick-meta num">2026-12-14 · 开源项目 · 学术科研</p>
+    </div>
+    <div class="pick-body desk-pick-fields">
+      <div class="field field-what">
+        <span class="field-k">这是什么</span>
+        <p>AI 研究者向 ICLR、NeurIPS、ICML 投稿前，打开本地 Web GUI 输入论文摘要与贡献描述，工具基于盲评锚定排名输出校准录用概率与定位建议；也可作为 Agent Skill 嵌入 Codex/Claude/Gemini 工作流，帮助决定投哪个会、贡献段如何改写。</p>
+      </div>
+      <div class="field field-take">
+        <span class="field-k">本期关注理由</span>
+        <p>趋势：顶会投稿自评正从导师经验走向工具化，零样本迁移到建筑等邻域说明方法可跨学科复用。切入：面向医疗、法律等垂直领域做审稿模拟与定位工具，按生成一份投稿前 checklist 收费，而非卖席位。</p>
+      </div>
+      <div class="field field-call">
+        <span class="field-k">机会判断</span>
+        <p><strong>继续跟踪</strong><span class="decision-sep"> · </span>需求有依据</p>
+      </div>
+      <div class="field home-question">
+        <span class="field-k">下一步核验</span>
+        <p>开源仓库 issue 或 discussion 中是否出现用户反馈&#39;用了之后改变了投稿决策&#39;，或团队发布定价页、付费版或面向非 AI 顶会的扩展</p>
+      </div>
+    </div>
+  </article>
+  <article class="pick desk-pick" style="--i: 2">
+    <div class="desk-pick-id">
+      <span class="pick-no num">03</span>
+      <a class="pick-id" href="p/octsum-app.html">
+        <h3>OctSum</h3>
+        <span class="tag sig">首次发现</span>
+      </a>
+      <p class="pick-meta num">2026-12-14 · 开源项目 · 内容消费 / 教育</p>
+    </div>
+    <div class="pick-body desk-pick-fields">
+      <div class="field field-what">
+        <span class="field-k">这是什么</span>
+        <p>面向学生、研究者和内容消费者，在电脑上批量下载B站、YouTube等500+站点视频，AI自动转写、总结并生成笔记，替代逐集看完再手动记要点的旧流程；电脑端免费，付费边界与批量处理交付稳定性待核验。</p>
+      </div>
+      <div class="field field-take">
+        <span class="field-k">本期关注理由</span>
+        <p>视频转文字摘要已从&#39;看完再记&#39;变成学习刚需；切入点是面向B站用户和跨国学习者的离线桌面工具，按每份完整摘要笔记或高级模板收费，避开在线服务的带宽成本与视频版权抓取风险。</p>
+      </div>
+      <div class="field field-call">
+        <span class="field-k">机会判断</span>
+        <p><strong>继续跟踪</strong><span class="decision-sep"> · </span>需求有依据</p>
+      </div>
+      <div class="field home-question">
+        <span class="field-k">下一步核验</span>
+        <p>检查OctSum官网或公开代码仓库仓库是否已上线付费功能（如云端同步、高级摘要模板、批量上限解除）及对应定价页，或查看issue中是否出现用户反馈的批量处理失败案例。</p>
+      </div>
+    </div>
+  </article>
+</div>
 
+  </section>
 
+  <section class="band desk-band" id="important-updates">
+    <div class="sec-head desk-sec">
+      <div>
+        <p class="section-index">04</p>
+        <h2>重要更新</h2>
+      </div>
+      <span class="note">仅保留新增事实会改变产品、市场或需求判断的项目。</span>
+    </div>
+    <div class="picks">
+  <article class="pick desk-pick" style="--i: 0">
+    <div class="desk-pick-id">
+      <span class="pick-no num">01</span>
+      <a class="pick-id" href="p/软通动力联合华为发布首个基于mindagent的智能体一体机.html">
+        <h3>MindAgent 智能体一体机</h3>
+        <span class="tag sig">实质更新</span>
+      </a>
+      <p class="pick-meta num">2026-12-14 · 新应用 / 服务 · 企业信息化 / 政务</p>
+    </div>
+    <div class="pick-body desk-pick-fields">
+      <div class="field field-what">
+        <span class="field-k">这是什么</span>
+        <p>华为与软通动力2026年12月联合发布首款MindAgent智能体一体机，将AI代理以独立硬件交付至企业内网，面向需要本地化部署AI代理的政企场景。具体面向哪些行业工作流、执行什么任务、收费模式及首批客户未在公开材料中披露，落地细节待核验。</p>
+      </div>
+      <div class="field">
+        <span class="field-k">此次变化</span>
+        <p>软通动力与华为于2026年12月13日联合发布首款基于MindAgent框架的智能体一体机，将AI代理运行时以独立硬件形式交付政企客户。公开报道仅确认发布事件，未披露目标行业、代理任务类型、定价或首批客户。</p>
+      </div>
+      <div class="field field-take">
+        <span class="field-k">本期关注理由</span>
+        <p>趋势：AI智能体从云端API向企业本地硬件交付演进，一体机降低中小企业部署门槛。切入：垂直行业（政务、医疗、制造）中本地合规加AI代理的交付缝隙，以行业合规为切口做特定场景方案，而非与华为正面竞争通用硬件。</p>
+      </div>
+      <div class="field field-call">
+        <span class="field-k">机会判断</span>
+        <p><strong>继续跟踪</strong><span class="decision-sep"> · </span>需求有依据</p>
+      </div>
+      <div class="field home-question">
+        <span class="field-k">下一步核验</span>
+        <p>官方产品白皮书或部署文档中披露的代理任务类型、支持行业清单及定价模式</p>
+      </div>
+    </div>
+  </article>
+  <article class="pick desk-pick" style="--i: 1">
+    <div class="desk-pick-id">
+      <span class="pick-no num">02</span>
+      <a class="pick-id" href="p/unprompted-2.html">
+        <h3>unprompted</h3>
+        <span class="tag sig">实质更新</span>
+      </a>
+      <p class="pick-meta num">2026-12-14 · 开源项目 · 软件开发</p>
+    </div>
+    <div class="pick-body desk-pick-fields">
+      <div class="field field-what">
+        <span class="field-k">这是什么</span>
+        <p>前端开发者在 AI 编码代理生成完 Web 界面后，把代理输出的 UI 代码送入 unprompted 的 67 项规则门禁；工具自动修复无障碍缺陷与组件偏差，导出 Tailwind v4 或 shadcn 合规组件，并对照 7 套 WCAG 原型校验。</p>
+      </div>
+      <div class="field">
+        <span class="field-k">此次变化</span>
+        <p>门禁规则从 25 项扩展至 67 项，MCP 服务工具从 5 个增至 6 个，WCAG 原型增至 7 套；开源仓库星标从 720 升至 732，5 天内净增 12 星。</p>
+      </div>
+      <div class="field field-take">
+        <span class="field-k">本期关注理由</span>
+        <p>AI 编码代理批量产出 UI 代码后，设计质检成为新瓶颈。切入：以 shadcn/Tailwind 设计系统为锚，把 67 项门禁做成 CI 插件或 SaaS 质检服务，按已验证组件数计费，面向已把代理接入前端流水线的小团队。</p>
+      </div>
+      <div class="field field-call">
+        <span class="field-k">机会判断</span>
+        <p><strong>继续跟踪</strong><span class="decision-sep"> · </span>需求有依据</p>
+      </div>
+      <div class="field home-question">
+        <span class="field-k">下一步核验</span>
+        <p>检查 unprompted 开源仓库的 issue 与 discussion 区是否出现团队级采用反馈（如&#39;我们 CI 流水线已集成 unprompted gate&#39;）或商业化/定价公告。</p>
+      </div>
+    </div>
+  </article>
+  <article class="pick desk-pick" style="--i: 2">
+    <div class="desk-pick-id">
+      <span class="pick-no num">03</span>
+      <a class="pick-id" href="p/oil-slide.html">
+        <h3>oil-slide</h3>
+        <span class="tag sig">实质更新</span>
+      </a>
+      <p class="pick-meta num">2026-12-14 · 新应用 / 服务 · 内容营销 / 社媒运营</p>
+    </div>
+    <div class="pick-body desk-pick-fields">
+      <div class="field field-what">
+        <span class="field-k">这是什么</span>
+        <p>内容创作者或社媒运营在做品牌宣讲、小红书图文时，输入主题或大纲；AI 先生成整套视觉设计稿，再逐页重建为可编辑 HTML 与原生 PPTX，并输出 3:4 小红书轮播图。用户拿到可直接改字的 PPT，仍需人工微调文案与配色。</p>
+      </div>
+      <div class="field">
+        <span class="field-k">此次变化</span>
+        <p>开源项目 oil-slide 社区关注数在 2026-12-07 至 12-14 间从 244 增至 325，窗口期内无新增功能发布或定价变动。</p>
+      </div>
+      <div class="field field-take">
+        <span class="field-k">本期关注理由</span>
+        <p>趋势：演示与社媒设计正从逐页模板填空走向「先全局出图、再拆成可编辑格式」，格式锁定（3:4、16:9）成为交付标准。切入：以小红书轮播、公众号头图等具体社媒格式为最小交付单元，按套收费，避开通用 PPT 工具的大战场。</p>
+      </div>
+      <div class="field field-call">
+        <span class="field-k">机会判断</span>
+        <p><strong>继续跟踪</strong><span class="decision-sep"> · </span>需求有依据</p>
+      </div>
+      <div class="field home-question">
+        <span class="field-k">下一步核验</span>
+        <p>核验官方定价页或开源项目 README 中是否披露付费/订阅模式，以及在 20 页以上场景下 PPTX 输出的可编辑性实测结果。</p>
+      </div>
+    </div>
+  </article>
+  <article class="pick desk-pick" style="--i: 3">
+    <div class="desk-pick-id">
+      <span class="pick-no num">04</span>
+      <a class="pick-id" href="p/redcat.html">
+        <h3>redcat</h3>
+        <span class="tag sig">实质更新</span>
+      </a>
+      <p class="pick-meta num">2026-12-14 · 开源项目 · 网络安全 / AI 工程</p>
+    </div>
+    <div class="pick-body desk-pick-fields">
+      <div class="field field-what">
+        <span class="field-k">这是什么</span>
+        <p>AI 安全工程师在部署前或监管审计前，用 redcat 按假设驱动路由对代理决策链执行定向攻击向量，证据门控自动过滤不可复现结果，替代手工猜测注入点、逐条记录响应的旧流程，产出可归档的确定性漏洞报告</p>
+      </div>
+      <div class="field">
+        <span class="field-k">此次变化</span>
+        <p>redcat 开源仓库于 2026-12-01 发布，两周内 star 从 118 增至 230，fork 66，定位 AI 代理授权红队测试</p>
+      </div>
+      <div class="field field-take">
+        <span class="field-k">本期关注理由</span>
+        <p>趋势：AI 代理规模化部署后安全测试对象从 API 端点扩展到决策链，可复现红队工具需求增长；切入：从 AI 代理安全合规切入按漏洞报告份数收费，面向需向监管证明代理安全的部署方</p>
+      </div>
+      <div class="field field-call">
+        <span class="field-k">机会判断</span>
+        <p><strong>继续跟踪</strong><span class="decision-sep"> · </span>需求有依据</p>
+      </div>
+      <div class="field home-question">
+        <span class="field-k">下一步核验</span>
+        <p>仓库 discussion 或 issue 区是否出现外部安全团队提交复现报告的讨论，以及是否出现商业版按漏洞报告份数计价的定价页</p>
+      </div>
+    </div>
+  </article>
+</div>
+
+  </section>
+
+  <section class="band desk-band" id="market-summary">
+    <div class="sec-head desk-sec">
+      <div>
+        <p class="section-index">05</p>
+        <h2>本期市场摘要</h2>
+      </div>
+      <span class="note">具体变化、市场影响与可核验的来源。</span>
+    </div>
+    <div class="decision-grid desk-summary">
+      <div class="field">
+        <span class="field-k">South Korea National AI Assistant</span>
+        <p>韩国于 2026 年 12 月 15 日推出国家级 AI 助手，同步覆盖手机、电视和 KakaoTalk 三大入口。政府主导的多平台分发模式降低了韩国消费者及企业使用 AI 的门槛，并为 KakaoTalk 等本土生态提供官方流量入口。</p>
+<p class="pick-meta">来源 · <a class="citation-source" href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE9JQjV0TGdZSGwybEVYMVNMZVBTb201Y1F2VGtiVE9GQzh4cG56SkstUmxMdG03S29FMWFBV096bGVncWs1TmFhdlR2LUxKRHBob3BCa1g5SFI?oc=5" target="_blank" rel="noopener noreferrer">파이낸셜뉴스</a></p>      </div>
+      <div class="field">
+        <span class="field-k">Indian AI Startup Market</span>
+        <p>2026年前9个月印度AI初创企业融资额达到27亿美元，同比增长五倍。这一宏观资金规模的变化表明印度AI生态系统的资本供给显著加速，有助于降低当地初创企业的早期研发和规模化门槛，加剧南亚区域内AI应用的交付与客户争夺。</p>
+<p class="pick-meta">来源 · <a class="citation-source" href="https://news.google.com/rss/articles/CBMie0FVX3lxTE1JZEVaWTNkc2N6UFNBeEZrSGxvT3J3SjRhZHNtN2lNcEF1N2tjZmtpeEN4THZFaE5vR3pZakNwd2p3OWtaVmRKMnlzOHdvTXVzVTZJdG9SbHJGd3NKMnN3VW1oel9xY2ZqcUFXRTZ1ZHNwNHRiSEdNdzBNYw?oc=5" target="_blank" rel="noopener noreferrer">DealStreetAsia</a></p>      </div>
+      <div class="field">
+        <span class="field-k">EU Product Liability Directive</span>
+        <p>欧盟产品责任指令修订正式生效，但多数成员国尚未完成国内法转化。这标志着欧盟对软硬件及数字产品（含AI系统）的缺陷归责标准发生法律制度调整，直接影响在欧提供软件与AI服务企业的合规与诉讼风险敞口。</p>
+<p class="pick-meta">来源 · <a class="citation-source" href="https://news.google.com/rss/articles/CBMi6wFBVV95cUxNeGpNTHVBMDJfMVpCZmpZQ3YyVU4tU0ZjV2lqdnNyNzQ3bDN6V2FzUWZ2UDZZN0NVcnZ5VmNRTHlLdUU3YlBNU1NLYk15WDRiRm1ESjNFbGtjdVl4b280bmQ5aVdBTVh5Q1lpcXh0VF81MmlQNG1DNmtEQm92c2FqclZSQnAzNzVEdTkwSThRQ1FBMVltaEJaS2dxOGQtdzdQbC05U1d2U2hDdlE2N0Q0SjRDUlh5YmMzSHhWd2FPdHpHTVQtWDE1eGhCN1dnTllqYWlRUTZZQ0JjV2JQVFQzUzVyaktCdGRzQlVv?oc=5" target="_blank" rel="noopener noreferrer">Insurance Business</a></p>      </div>
+      <div class="field">
+        <span class="field-k">MIT-WPU–Kohler AI Lab</span>
+        <p>MIT-WPU（麻省理工学院伍斯特分部）与制造业企业 Kohler 于 2026 年 12 月宣布合作建立 AI 实验室，聚焦产品设计研究与制造研究。该事件表明 AI 正以学术—产业联合研发形式进入工业品研发前端（推断），具体研究课题、资金与产出节奏材料未披露，对 AI 在制造业设计环节的采用成本与交付影响尚无法从现有信息判断。</p>
+<p class="pick-meta">来源 · <a class="citation-source" href="https://news.google.com/rss/articles/CBMi9AFBVV95cUxQMkJtMzhYQkRBNnhscG92SGpQSzU5YTMzbjR4Y1dlb3huUC1GelNJSksxc2FBSjBlZzNsNzJia3BfSGJYMkRQanBLUThnNklNZnVnV2tCT3VpY1NHTThsQmk2eUNPRFFNODEzYTJ4RU1DdWtTX2R6VXRNZEpNc3MzYzl6dXRvdWJxUlhVUUpkdUVPNmREbl96RGpRdFQ0U1Bwd3lEbkRUR0VwcjFyNW5YalRZTzFiS2lpOTRMcnROREc1M2dkVFlEcEhDcWkyVXdMWld4al92SlV6dDdwZUp4OUR0RElyUVdPOU5jZUo4NElOS1ZP0gH0AUFVX3lxTFAyQm0zOFhCREE2eGxwb3ZIalBLNTlhMzNuNHhjV2VveG5QLUZ6U0lKSzFzYUFKMGVnM2w3MmJrcF9IYlgyRFBqcEtROGc2SU1mdWdXa0JPdWljU0dNOGxCaTZ5Q09EUU04MTNhMnhFTUN1a1NfZHpVdE1kSk1zczNjOXp1dG91YnFSWFVRSmR1RU82ZERuX3pEalF0VDRTUHB3eURuRFRHRXByMXI1blhqVFlPMWJLaWk5NExydE5ERzUzZ2RUWURwSENxaTJVd0xaV3hqX3ZKVXp0N3BlSng5RHRESXJRV085TmNlSjg0SU5LVk8?oc=5" target="_blank" rel="noopener noreferrer">ET Education</a></p>      </div>
+      <div class="field">
+        <span class="field-k">CynLr–Tech Mahindra</span>
+        <p>CynLr 与 Tech Mahindra 宣布针对 5 个制造业细分领域建立 AI 自动化合作，由双方联合面向中型制造企业交付。具体行业列表、技术分工与定价模式未在当前报道中展开。推断：跨企业联合方案可能降低中型制造商单独部署 AI 自动化的门槛，但缺少公开客户与收入数据。</p>
+<p class="pick-meta">来源 · <a class="citation-source" href="https://news.google.com/rss/articles/CBMivgFBVV95cUxQOTVmc05hMXZHV2Z0RXNXcXFKa3loT3ZfdTdaRDE4dUJObXhMbW00N1lnTGphZHBUemxDMTJhYW4zWlRETU0tM1Y3T1IzOWZ1VmdfdUtTRGdiOVM5d0diQkJEbDVBdHkyTzhkb1R4dURWRlNYOGJObDdDa1BmbEZPMUVqMFJVRHd2ZjJXWVhuNE9yMEduYXJqZTBOWTU0NXFuSjNXcmZ4V0pobXN2MVlMUk5KQndyd2hjcFk3Y09n?oc=5" target="_blank" rel="noopener noreferrer">Manufacturing Today India</a></p>      </div>
+      <div class="field">
+        <span class="field-k">AI芯片担保融资市场</span>
+        <p>AI芯片抵押担保融资总额突破2000亿美元。以高贬值周期的计算芯片作为抵押物支持巨额基建投资，降低了算力扩张的初期资本门槛，但也使算力基础设施建设高度暴露于AI终端需求增长未及预期的资产坏账风险中。</p>
+<p class="pick-meta">来源 · <a class="citation-source" href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE9FZE5BczlJZVFZVERYUlZGeE5zR2dXMGFqcElLRnl4aC1ab0tRYVBlN1FRdXdJN0FKckJPdVR6cWZQMlhfbGpiUXJ0SG9ILXBzcjRSUUk1RzE?oc=5" target="_blank" rel="noopener noreferrer">经济观察网</a></p>      </div>
+      <div class="field">
+        <span class="field-k">AI基建与得州数据中心空置风险</span>
+        <p>得克萨斯州约70%的AI数据中心尚未寻得租户或买家，显示出AI基础设施投资中存在投机性过剩迹象。算力租赁与基础设施供应端面临客户需求无法消化的风险，可能导致未来算力托管成本走低或算力基建运营商面临估值与现金流调整压力。</p>
+<p class="pick-meta">来源 · <a class="citation-source" href="https://news.google.com/rss/articles/CBMiSEFVX3lxTE41N2RKY0hnMmVlRjhYU1dKQWdTOHktZDR2dTNFVURSamw0V3EzWGRxZUdLcGZrYXJMSFRxejQ3OW1XU3RIbElKTQ?oc=5" target="_blank" rel="noopener noreferrer">财联社</a></p>      </div>
+      <div class="field">
+        <span class="field-k">AI芯片领域债务融资与信用风险</span>
+        <p>AI芯片相关融资规模达到2320亿美元且杠杆率攀升，信用风险正在行业底层累积。高杠杆运作使得芯片研发和采购对下游应用变现节奏更加敏感，若算力货币化不及预期，将增大产业链债务违约与再融资紧缩风险。</p>
+<p class="pick-meta">来源 · <a class="citation-source" href="https://news.google.com/rss/articles/CBMiT0FVX3lxTFB1OGpJQWNTYndENzRiRm8yLW95ZG1XYm8zQzBtS21na3JTcFk4R0l2VGtlUWdVSXlmNTRLby1kS0xMMElzbzczZGlNWWh5ejQ?oc=5" target="_blank" rel="noopener noreferrer">金十数据</a></p>      </div>
+      <div class="field">
+        <span class="field-k">Anthropic</span>
+        <p>Anthropic 调查显示超过六成 AI 用户自认存在过度依赖。这一发现表明随着模型在日常工作流中的深度嵌入，用户对其认知和决策支持产生更高粘性，可能促使监管和企业更关注人机协作界限及 AI 依赖风险治理。</p>
+<p class="pick-meta">来源 · <a class="citation-source" href="https://news.google.com/rss/articles/CBMiXkFVX3lxTE5yS3dUZ0RiNlZDZk1rb2l0dW5fUEpQSTNDQzcybVZreUJSN1BiRGRWTjBZNUdEZUYyaUt6US1oeTdKZldfUzA0aHhkRUhCMTNUaTROUGZBVXc0bFR2eUE?oc=5" target="_blank" rel="noopener noreferrer">DoNews</a></p>      </div>
+      <div class="field">
+        <span class="field-k">MiniMax</span>
+        <p>2026 年 12 月 13 日，MiniMax 宣布自部署 DeepSeek 模型，两家国产大模型厂商首次以协同部署方式合作。对 AI 应用层的影响：模型间互操作性提升可能降低下游应用的推理与集成成本（推断），但具体采用率变化尚无公开数据支持。</p>
+<p class="pick-meta">来源 · <a class="citation-source" href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE4xSmgwbW9GcFdjNERYbFZES0t0Wno1V2ZONWRDajJrd013MDhKY1NzX2RKV2VUd1l2RFBxdzA3MGZFLUNoTGNfZVhQWHdTZw?oc=5" target="_blank" rel="noopener noreferrer">36Kr</a></p>      </div>
+      <div class="field">
+        <span class="field-k">OpenAI</span>
+        <p>OpenAI 以 145 页论文用全新方法证明黎曼猜想，结果经数学家验证。这标志着 AI 在形式数学推理上达到此前未被认为可行的能力水平，可能改变 AI 在科研验证与高难度推理领域的成本与采用预期。</p>
+<p class="pick-meta">来源 · <a class="citation-source" href="https://www.qbitai.com/2026/12/516751.html" target="_blank" rel="noopener noreferrer">QbitAI</a></p>      </div>
+      <div class="field">
+        <span class="field-k">GPT-6.3 Astra</span>
+        <p>OpenAI 发布 GPT-6.3 Astra，宣称打通原生音视频能力并支持 24 小时持续思考，在推理与运行成本上面向竞品形成竞争优势。该模型更新反映了前沿多模态基础模型在原生全模态输入输出与长时间推理架构上的竞争加剧。</p>
+<p class="pick-meta">来源 · <a class="citation-source" href="https://www.qbitai.com/2026/12/516739.html" target="_blank" rel="noopener noreferrer">QbitAI</a></p>      </div>
+      <div class="field">
+        <span class="field-k">Claude user survey on AI safety</span>
+        <p>Anthropic 于 2026 年 12 月 13 日发布对约 49 万 Claude 及 Claude Code 用户的大规模调研，&#34;AI 安全&#34;位列用户最核心诉求。该事实表明，随着 AI 工具深入专业工作流，安全与可控性正从合规议题上升为产品采纳与用户留存的关键竞争维度；对供应商而言，安全能力的可感知度将直接影响付费意愿与续约率。</p>
+<p class="pick-meta">来源 · <a class="citation-source" href="https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/" target="_blank" rel="noopener noreferrer">TechCrunch AI</a></p>      </div>
+      <div class="field">
+        <span class="field-k">Kaiser Permanente</span>
+        <p>Kaiser Permanente护士因医疗AI系统应用问题准备发起罢工。这一劳资冲突体现了医疗一线工作者对AI替代、自动化决策安全及临床落地边界的强烈抵制，显示垂直领域企业在推广落地AI应用时面临严峻的组织和工会阻力。</p>
+<p class="pick-meta">来源 · <a class="citation-source" href="https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/" target="_blank" rel="noopener noreferrer">fox40.com</a></p>      </div>
+      <div class="field">
+        <span class="field-k">SID</span>
+        <p>SID 发布研究称 AI 生成文本的累积产出量每 15 天即相当于公共互联网全量内容一次，表明 AI 生成内容在公共信息空间中的占比正急剧上升。该数据点意味着内容审核成本、训练数据质量和 AI 模型去重压力将持续加剧。</p>
+<p class="pick-meta">来源 · <a class="citation-source" href="https://www.sid.ai/research/llm-output-vs-human-text" target="_blank" rel="noopener noreferrer">www.sid.ai</a></p>      </div>
+      <div class="field">
+        <span class="field-k">AI Hulud</span>
+        <p>AIR Security 于 2026 年 12 月 13 日披露在野恶意攻击活动&#34;AI Hulud&#34;，该活动专门针对 AI Agent 实施攻击并正在传播。这一事件表明 AI 智能体部署正面临新型在野安全威胁面，将推高企业采用 AI Agent 的安全合规成本，并可能加速 AI 安全产品（Agent 运行时防护、提示注入检测等）的需求与竞争格局变化。</p>
+<p class="pick-meta">来源 · <a class="citation-source" href="https://www.air.security/blog-posts/ai-hulud" target="_blank" rel="noopener noreferrer">www.air.security</a></p>      </div>
+      <div class="field">
+        <span class="field-k">US AI Regulatory and Market Landscape</span>
+        <p>2026年10月至12月，美国AI行业经历密集监管与市场调整：DHS下令禁止DeepSeek进入联邦民用机构IT系统；美国银行开始拦截第三方AI智能体对客户账户的访问；Microsoft逐步终止与Oracle的AI云容量租用协议；DeepSeek对开源模型设置使用限制；NSA考虑对AI驱动的密码学工作实施限制；参议院通过包含版权局管辖权调整的财年拨款法案。这些事件表明美国AI监管正从国家安全扩展至商业部署、金融安全和知识产权领域，直接影响AI应用的合规成本、交付路径与竞争格局。</p>
+<p class="pick-meta">来源 · <a class="citation-source" href="https://www.reuters.com/technology/us-banning-chinese-ai-deepseek-government-agency-it-systems-2026-10-19/" target="_blank" rel="noopener noreferrer">www.reuters.com</a></p>      </div>
+      <div class="field">
+        <span class="field-k">本期首次发现涉及的行业</span>
+        <p>本期首次发现项目涉及：内容创作、内容消费、学术科研、广告、教育。</p>
+      </div>
+      <div class="field">
+        <span class="field-k">跨国供给差异</span>
+        <p>已形成带覆盖范围的跨国机会判断：Lumier、P-Accept、OctSum、unprompted、oil-slide。</p>
+      </div>
+    </div>
+  </section>
 
   <section class="band desk-band" id="proven-businesses">
     <div class="sec-head desk-sec">
       <div>
-        <p class="section-index">03</p>
+        <p class="section-index">06</p>
         <h2>已验证生意</h2>
       </div>
       <span class="note">有公开规模或环比数据的成型产品。检验真需求是否成立、进入窗口是否仍在，非热度榜；每日轮换。</span>
@@ -240,7 +563,7 @@
   <section class="band desk-band" id="case-spotlight">
     <div class="sec-head desk-sec">
       <div>
-        <p class="section-index">04</p>
+        <p class="section-index">07</p>
         <h2>谁在为它付钱</h2>
       </div>
       <span class="note">从公开案例库拆解的真实生意：如何赚钱、首批用户来源、打法能否迁移。每日轮换三条，数字标注证据等级。</span>
@@ -249,60 +572,60 @@
       <article class="pick desk-pick" style="--i: 0">
         <div class="desk-pick-id">
           <span class="pick-no num">真实收入案例</span>
-          <a class="pick-id" href="c/greenrope.html">
-            <h3>GreenRope CRM</h3>
+          <a class="pick-id" href="c/how-zenmaid-hit-1-000-paying-customers.html">
+            <h3>ZenMaid</h3>
             <span class="tag sig">创始人采访自报</span>
           </a>
-          <p class="pick-meta">手动散落在电子表格、邮件和电话记录里的客户管理，以及各买各的 CRM、邮件营销、客服工具。</p>
+          <p class="pick-meta">家政公司用纸笔、表格和电话排班派单的旧做法</p>
         </div>
         <div class="pick-body desk-pick-fields">
           <div class="field field-what">
             <span class="field-k">这是什么</span>
-            <p>Lars Helgeson 在 2008 年自举创办 GreenRope，一套面向中小企业、政府和非营利机构的集成 CRM（销售＋营销＋客服），同时以白标形式授权给代理商贴牌转售；如今 15 人团队、月收 17.5 万美元，客户覆盖 30 多个国家。</p>
+            <p>面向家政清洁公司老板的排班软件，靠订阅费赚钱，创始人自报月收入 6.6 万美元、付费客户超 1000 家。</p>
           </div>
           <div class="field field-call">
             <span class="field-k">真需求判断</span>
-            <p><strong>真需求</strong><span class="decision-sep"> · </span>CRM 替代的是分散的表格＋邮件＋电话记录，是日常运营基础设施而非可选项；政府合同和白标代理商带来持续订阅收入，20 年未中断。</p>
+            <p><strong>真需求</strong><span class="decision-sep"> · </span>它替代的是家政公司用纸笔、表格和电话排班派单的旧做法，客户是每天要用的经营工具，因此会持续付费。创始人自报收入从 4 万涨到 6.6 万美元/月，客户数破千。</p>
           </div>
         </div>
       </article>
       <article class="pick desk-pick" style="--i: 1">
         <div class="desk-pick-id">
           <span class="pick-no num">真实收入案例</span>
-          <a class="pick-id" href="c/how-we-started-a-digital-flipbook-making-tool-that-makes-9-6m-year.html">
-            <h3>Flipsnack</h3>
+          <a class="pick-id" href="c/how-we-created-a-free-facebook-group-to-grow-our-agency.html">
+            <h3>Dox Design：用免费 Facebook 群做品牌设计获客</h3>
             <span class="tag sig">创始人采访自报</span>
           </a>
-          <p class="pick-meta">替代了把 PDF 或静态文档直接分发出去的做法，以及制作实体印刷小册子和目录的需求。</p>
+          <p class="pick-meta">小企业主自己摸索品牌设计，或找不专精品牌的通用设计外包</p>
         </div>
         <div class="pick-body desk-pick-fields">
           <div class="field field-what">
             <span class="field-k">这是什么</span>
-            <p>Flipsnack 把静态 PDF 变成带翻页动画的在线小册子，主要服务营销团队和教师，靠订阅制收费，2022 年自报月收入 $1.25M。</p>
+            <p>一家专做品牌与包装设计的小型设计工作室，靠一个免费 Facebook 群每月做品牌培训和免费素材包，把群成员变成提前数月预约的付费客户。</p>
           </div>
           <div class="field field-call">
             <span class="field-k">真需求判断</span>
-            <p><strong>真需求</strong><span class="decision-sep"> · </span>它替代的是&#34;把 PDF 直接发出去&#34;和&#34;做实体印刷品&#34;两条旧路径；翻页效果让营销物料在屏幕上更像真书，用户持续付钱是因为每次出新品都要重新上传，且团队靠 50%+ 的 YoY 增长和 4:1 的 LTV:CAC 反复验证了留存。</p>
+            <p><strong>真需求</strong><span class="decision-sep"> · </span>它替代的是小企业主自己摸索品牌或找通用设计外包的旧做法，群里的免费培训和答疑先建立信任，再筛出愿意为完整品牌付费的人。客户提前数月预约说明需求持续存在，不是一次性冲动。</p>
           </div>
         </div>
       </article>
       <article class="pick desk-pick" style="--i: 2">
         <div class="desk-pick-id">
           <span class="pick-no num">真实收入案例</span>
-          <a class="pick-id" href="c/sureswift-capital-inc.html">
-            <h3>SureSwift Capital</h3>
+          <a class="pick-id" href="c/how-we-re-changing-our-focus-and-investing-in-growth-after-covid-19.html">
+            <h3>VORTTX Training and Testing</h3>
             <span class="tag sig">创始人采访自报</span>
           </a>
-          <p class="pick-meta">独立 SaaS 创始人自己运营整家公司（招聘、投流、客服、产品迭代）的日常；创始人退出后公司无人接盘会停摆</p>
+          <p class="pick-meta">长期护理机构原有的线下或纸质应急培训与合规记录方式</p>
         </div>
         <div class="pick-body desk-pick-fields">
           <div class="field field-what">
             <span class="field-k">这是什么</span>
-            <p>前 Cerner 高管 Kevin McArdle 2015 年与财务合伙人出资，买入小型盈利 SaaS 公司，用统一运营体系（EOS、共享财务/HR）把现金流滚起来，至今完成 40+ 笔收购、团队 120 人、运营两只投资人基金。</p>
+            <p>两位创始人做副业，向养老院、临终关怀等长期护理机构直销一套虚拟应急响应培训 SaaS，按年订阅收费，创始人自报月收入 1.5 万美元。</p>
           </div>
           <div class="field field-call">
             <span class="field-k">真需求判断</span>
-            <p><strong>真需求</strong><span class="decision-sep"> · </span>它替代的是独立 SaaS 创始人自己运营、自己 scaling 的旧行为：创始人只想拿一次 exit 套现，不需要继续管 12 人团队或投 ad。买家接过来后靠运营体系省人、提毛利，所以现金流稳定、churn 低。</p>
+            <p><strong>真需求</strong><span class="decision-sep"> · </span>它替代的是机构里靠纸质或线下完成的应急培训与合规留档，而培训记录直接关系到执照检查与 Medicare/Medicaid 报销，属于被监管推着买的支出。素材显示有第二年续费和第三年续订，说明不是一次性尝鲜。</p>
           </div>
         </div>
       </article>
@@ -312,7 +635,7 @@
   <section class="band desk-band" id="past-calls">
     <div class="sec-head desk-sec">
       <div>
-        <p class="section-index">05</p>
+        <p class="section-index">08</p>
         <h2>往期判断</h2>
       </div>
       <span class="note">往期判断长期保留，供对照后续证据，检验其是否成立。</span>
@@ -356,7 +679,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3558 个案例 · 178 份生意判断</span>
+    <span>3609 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-14</span>
     <span>·</span>
     <a href="reports.html">判断档案</a>
