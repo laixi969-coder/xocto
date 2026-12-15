@@ -22,7 +22,7 @@ summary: 'Claude Code PRO — полный курс и гайд на русск�
   MCP, плагины, CI. 8 лабораторных, библиотека промптов и готовый starter-kit. Здесь бесплатные курсы  по
   chatgpt -'
 first_seen: '2026-09-30T12:15:37Z'
-last_seen: '2026-10-20T01:06:30Z'
+last_seen: '2026-12-15T16:02:26Z'
 status: rejected
 sources:
 - github
@@ -34,6 +34,14 @@ sightings:
     stars: 309
     forks: 57
     open_issues: 1
+  kind: product
+- source: github
+  url: https://t.me/claudekill
+  seen_at: '2026-12-15T16:02:26Z'
+  metrics:
+    stars: 62
+    forks: 18
+    open_issues: 0
   kind: product
 ---
 

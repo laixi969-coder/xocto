@@ -39,17 +39,17 @@ canonical_url: https://octsum.com
 summary: 章鱼总结是开箱即用的AI 视频总结、AI 视频笔记、视频下载软件，电脑端软件免费使用，一键下载与总结B站视频，总结youtube视频，批量总结收藏夹视频，Download video and
   audio from 500+ sites, transcribe  and summarize, translate, or chat with your media
 first_seen: '2026-12-14T10:01:34Z'
-last_seen: '2026-12-14T10:01:34Z'
+last_seen: '2026-12-15T16:02:26Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://www.octsum.com
-  seen_at: '2026-12-14T10:01:34Z'
+  seen_at: '2026-12-15T16:02:26Z'
   metrics:
-    stars: 234
-    forks: 33
+    stars: 256
+    forks: 37
     open_issues: 10
   kind: product
 ---

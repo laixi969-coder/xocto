@@ -21,16 +21,16 @@ canonical_url: https://github.com/Justin-sky/experience-engine-skill
 summary: The Game Design Constitution for AI Agents in the Post-Game-Dev Era — distilled from Designing
   Games (《体验引擎》). One-line install for Claude Code, Cursor, Codex, Antigravity & 40+ agents.
 first_seen: '2026-12-10T10:24:57Z'
-last_seen: '2026-12-14T10:01:34Z'
+last_seen: '2026-12-15T16:02:26Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/Justin-sky/experience-engine-skill
-  seen_at: '2026-12-14T10:01:34Z'
+  seen_at: '2026-12-15T16:02:26Z'
   metrics:
-    stars: 219
+    stars: 223
     forks: 22
     open_issues: 0
   kind: product

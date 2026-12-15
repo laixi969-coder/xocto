@@ -20,8 +20,8 @@ url: https://seenshot.app/
 canonical_url: https://seenshot.app
 summary: Fast Screenshot App for macOS with One-Click Screenshot Sharing
 first_seen: '2026-08-31T09:56:22Z'
-last_seen: '2026-12-13T09:41:33Z'
-status: rejected
+last_seen: '2026-12-15T16:03:05Z'
+status: pending_filter
 sources:
 - hackernews
 - marketfeeds
@@ -267,6 +267,21 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMiVkFVX3lxTE4tYVVtSzlzdGJCOXNMMTdLNURMa0NNTUVLZ2tnd2FuOG5ERHBNTmVzSXZ6Zk1nQjdINmFuTHhUNXc3SHJTd21OVUFZRnVxR21GWWw5czFB?oc=5
   seen_at: '2026-12-13T09:41:33Z'
+  metrics: {}
+  kind: news
+- source: marketfeeds
+  url: https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/
+  seen_at: '2026-12-15T16:02:57Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTE4yeE9oUXRvUG00ZUZtakJWT0ZhMjJzcGJ4eHAyRDFHZ2NDSjU4aElqbWdNQ2t3OGxKak5vbUhVM2d4aGNCa2tjYmNGOEszWGJlWGphcmpJOTI?oc=5
+  seen_at: '2026-12-15T16:03:05Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTE9nNmRqR2tkX005X2huV0xrUjBnQ2RCRWR2Z1hWVmxsbm5vT2pFQzhvaTN0dTVHUThrLTg3c0lna1hGREx4dUdtQzM4SlU1c3VZTDdyYUFEVEU?oc=5
+  seen_at: '2026-12-15T16:03:05Z'
   metrics: {}
   kind: news
 ---

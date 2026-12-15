@@ -21,16 +21,16 @@ canonical_url: https://github.com/proofofian/pq-envelope-intents
 summary: 'Post-quantum spending envelopes for AI trading agents on Starknet: Falcon-512 accounts, signed
   Merkle batches and session keys, measured on a local devnet'
 first_seen: '2026-12-12T11:52:09Z'
-last_seen: '2026-12-12T11:52:09Z'
+last_seen: '2026-12-15T16:02:26Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/proofofian/pq-envelope-intents
-  seen_at: '2026-12-12T11:52:09Z'
+  seen_at: '2026-12-15T16:02:26Z'
   metrics:
-    stars: 65
+    stars: 66
     forks: 0
     open_issues: 0
   kind: product

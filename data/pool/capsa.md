@@ -38,18 +38,18 @@ summary: 'Memory and knowledge base for AI agents: OKF markdown bundles on one H
   over MCP. Search by meaning and by words with no LLM in the loop — the agent decides what becomes knowledge.
   Self-hosted: one binary, one server, plaintext, Apache-2.0.'
 first_seen: '2026-12-06T03:16:02Z'
-last_seen: '2026-12-14T10:01:34Z'
+last_seen: '2026-12-15T16:02:26Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://svetlovtech.github.io/capsa/
-  seen_at: '2026-12-14T10:01:34Z'
+  seen_at: '2026-12-15T16:02:26Z'
   metrics:
-    stars: 47
+    stars: 49
     forks: 1
-    open_issues: 0
+    open_issues: 10
   kind: product
 ---
 

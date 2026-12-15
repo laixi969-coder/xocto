@@ -21,16 +21,16 @@ canonical_url: https://github.com/DanielSYN/SAFEAI
 summary: 'AI agent that audits your own web apps and APIs from an external attacker''s perspective: recon,
   vuln discovery and a prioritized fix report.'
 first_seen: '2026-12-11T11:34:52Z'
-last_seen: '2026-12-11T11:34:52Z'
+last_seen: '2026-12-15T16:02:26Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/DanielSYN/SAFEAI
-  seen_at: '2026-12-11T11:34:52Z'
+  seen_at: '2026-12-15T16:02:26Z'
   metrics:
-    stars: 123
+    stars: 122
     forks: 1
     open_issues: 0
   kind: product

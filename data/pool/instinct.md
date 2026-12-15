@@ -33,8 +33,8 @@ url: https://instinct.com/
 canonical_url: https://instinct.com
 summary: A personal AI assistant accessed through text and phone calls.
 first_seen: '2026-08-29T03:43:29Z'
-last_seen: '2026-12-13T09:41:33Z'
-status: queued
+last_seen: '2026-12-15T16:02:57Z'
+status: pending_filter
 sources:
 - newssearch
 - marketfeeds
@@ -102,9 +102,9 @@ sightings:
   kind: news
 - source: trackedproducts
   url: https://instinct.com/
-  seen_at: '2026-12-11T11:34:28Z'
+  seen_at: '2026-12-15T16:01:48Z'
   metrics:
-    content_hash: 78ce3df06ae0b660
+    content_hash: fbc73471eb45b4fa
   kind: product
 - source: marketfeeds
   url: https://techcrunch.com/2026/08/26/viral-ai-startup-instinct-has-raised-350-million-at-a-2-5-billion-valuation/
@@ -184,6 +184,11 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMigwFBVV95cUxOOXNXYk9nMWRFMnJPYVZaZDY1SXFVYUZmdVkzeXJlTVBPcVJPN0tRdGhTQkNfRDlGQTVFdld4UGc1NmtXZkZCODNoaDNIUlF4c1ZSTjBCWXAyLVlUX1pqZlhxSFFBckl6bFRHNkp5MDN1QU9tblVxOGdaQk16c1FXaFBLaw?oc=5
   seen_at: '2026-12-13T09:41:33Z'
+  metrics: {}
+  kind: news
+- source: marketfeeds
+  url: https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/
+  seen_at: '2026-12-15T16:02:57Z'
   metrics: {}
   kind: news
 ---

@@ -34,18 +34,18 @@ summary: Turn Gemini Web into a local Coding Agent or a 0-token-wait subagent fo
   & Antigravity — Zero plugins, 100% official MCP, single Rust binary, any language, sandboxed patch &
   rollback | 把 Gemini 网页端变成你的本地 Coding Agent 与省额子代理
 first_seen: '2026-12-03T21:33:32Z'
-last_seen: '2026-12-14T10:01:34Z'
+last_seen: '2026-12-15T16:02:26Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/DicSeek/gemlatch
-  seen_at: '2026-12-14T10:01:34Z'
+  seen_at: '2026-12-15T16:02:26Z'
   metrics:
-    stars: 381
-    forks: 37
-    open_issues: 22
+    stars: 406
+    forks: 38
+    open_issues: 25
   kind: product
 ---
 

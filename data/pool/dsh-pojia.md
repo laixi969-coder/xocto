@@ -20,18 +20,18 @@ url: https://github.com/superj0107/dsh-pojia
 canonical_url: https://github.com/superj0107/dsh-pojia
 summary: DeepSeek Harness 破甲融合包：宿主清洗 + 破甲内核双层合一，统一 /pojia 命令
 first_seen: '2026-12-04T11:04:19Z'
-last_seen: '2026-12-14T10:01:34Z'
+last_seen: '2026-12-15T16:02:26Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/superj0107/dsh-pojia
-  seen_at: '2026-12-14T10:01:34Z'
+  seen_at: '2026-12-15T16:02:26Z'
   metrics:
-    stars: 273
-    forks: 75
-    open_issues: 2
+    stars: 308
+    forks: 81
+    open_issues: 3
   kind: product
 ---
 

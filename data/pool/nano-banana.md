@@ -21,17 +21,17 @@ canonical_url: https://github.com/jakubcurik/nano-banana
 summary: Agent skill for generating and editing images with Google's Nano Banana (Gemini) models, with
   cost estimates and a prompting guide. Unofficial.
 first_seen: '2026-12-06T03:16:02Z'
-last_seen: '2026-12-06T03:16:02Z'
+last_seen: '2026-12-15T16:02:26Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/jakubcurik/nano-banana
-  seen_at: '2026-12-06T03:16:02Z'
+  seen_at: '2026-12-15T16:02:26Z'
   metrics:
     stars: 43
-    forks: 5
+    forks: 7
     open_issues: 0
   kind: product
 ---

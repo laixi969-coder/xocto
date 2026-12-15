@@ -37,16 +37,16 @@ summary: Open-source self-hosted remote MCP server connecting Gemini Web, Tasks 
   Windows, macOS & Linux PC for local files, shell, Python & Office automation over Streamable HTTP OAuth
   2.1.
 first_seen: '2026-12-02T17:28:29Z'
-last_seen: '2026-12-13T09:40:55Z'
+last_seen: '2026-12-15T16:02:26Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/cosmosomo/WebAI2PC/tree/main/docs/en
-  seen_at: '2026-12-13T09:40:55Z'
+  seen_at: '2026-12-15T16:02:26Z'
   metrics:
-    stars: 113
+    stars: 106
     forks: 3
     open_issues: 0
   kind: product

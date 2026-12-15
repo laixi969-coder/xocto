@@ -20,18 +20,18 @@ url: https://github.com/mimoo/awesome-ai-security-engineer
 canonical_url: https://github.com/mimoo/awesome-ai-security-engineer
 summary: ''
 first_seen: '2026-11-28T03:55:23Z'
-last_seen: '2026-12-13T09:40:55Z'
+last_seen: '2026-12-15T16:02:26Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/mimoo/awesome-ai-security-engineer
-  seen_at: '2026-12-13T09:40:55Z'
+  seen_at: '2026-12-15T16:02:26Z'
   metrics:
     stars: 114
-    forks: 16
-    open_issues: 3
+    forks: 17
+    open_issues: 4
   kind: product
 ---
 

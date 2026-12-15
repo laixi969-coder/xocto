@@ -33,18 +33,18 @@ canonical_url: https://trycloudmail.com
 summary: 'Agent-first mailbox on your own Cloudflare account. The Google Workspace alternative: multi-domain
   mail, AI agent, MCP, CLI, SDKs.'
 first_seen: '2026-12-02T17:28:29Z'
-last_seen: '2026-12-14T10:01:34Z'
+last_seen: '2026-12-15T16:02:26Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://trycloudmail.com
-  seen_at: '2026-12-14T10:01:34Z'
+  seen_at: '2026-12-15T16:02:26Z'
   metrics:
-    stars: 139
+    stars: 143
     forks: 19
-    open_issues: 44
+    open_issues: 45
   kind: product
 ---
 

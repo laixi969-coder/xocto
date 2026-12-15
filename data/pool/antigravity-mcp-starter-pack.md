@@ -21,17 +21,17 @@ canonical_url: https://github.com/AdhaRafi/antigravity-mcp-starter-pack
 summary: Curated Antigravity MCP Servers, Plugins & Skills Starter Pack (Bahasa Indonesia) — template
   konfigurasi bersih + panduan fungsi tiap MCP
 first_seen: '2026-12-09T06:46:25Z'
-last_seen: '2026-12-13T09:40:55Z'
+last_seen: '2026-12-15T16:02:26Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/AdhaRafi/antigravity-mcp-starter-pack
-  seen_at: '2026-12-13T09:40:55Z'
+  seen_at: '2026-12-15T16:02:26Z'
   metrics:
-    stars: 102
-    forks: 6
+    stars: 104
+    forks: 7
     open_issues: 0
   kind: product
 ---

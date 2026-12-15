@@ -21,16 +21,16 @@ canonical_url: https://github.com/pddamq/ReelFlow
 summary: Local-First AI Short-Video Studio & MCP Server — Parse, Transcribe, Deconstruct Viral Hooks,
   Auto-Clip Livestreams & Multi-Platform Publish (Douyin/TikTok/Bilibili/Xiaohongshu)
 first_seen: '2026-12-06T03:16:02Z'
-last_seen: '2026-12-14T10:01:34Z'
+last_seen: '2026-12-15T16:02:26Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/pddamq/ReelFlow
-  seen_at: '2026-12-14T10:01:34Z'
+  seen_at: '2026-12-15T16:02:26Z'
   metrics:
-    stars: 131
+    stars: 132
     forks: 2
     open_issues: 0
   kind: product

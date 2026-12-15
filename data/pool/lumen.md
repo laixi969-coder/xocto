@@ -21,18 +21,18 @@ canonical_url: https://surfire.github.io/Lumen
 summary: Millisecond whole-disk file search, Open/Save Quick Switch, PDF highlight & free offline AI for
   macOS & Windows — native Rust (MIT).
 first_seen: '2026-12-13T09:40:55Z'
-last_seen: '2026-12-14T10:01:34Z'
+last_seen: '2026-12-15T16:02:26Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://surfire.github.io/Lumen/
-  seen_at: '2026-12-14T10:01:34Z'
+  seen_at: '2026-12-15T16:02:26Z'
   metrics:
     stars: 44
-    forks: 4
-    open_issues: 0
+    forks: 5
+    open_issues: 1
   kind: product
 ---
 

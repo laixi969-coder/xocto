@@ -20,7 +20,7 @@ url: https://book.humanexperiences.io/
 canonical_url: https://book.humanexperiences.io
 summary: Building an LLM from Scratch in TypeScript
 first_seen: '2026-10-15T00:32:05Z'
-last_seen: '2026-12-08T07:44:00Z'
+last_seen: '2026-12-15T16:02:57Z'
 status: pending_filter
 sources:
 - hackernews
@@ -72,6 +72,11 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMi5AFBVV95cUxQX0RYczc1T25nSTRla1BUOEdmcFZwUFFvb2RucmZUa2lBWkV5WnV0Vk5aem1nVlJKX24xanlCR0NxVXEtcWQzUFZTTTRBVGUxWVJnZlM3aDJYTEVibmZrMUlrZTZqdlJIcm5rX180M0xSeVRranc4WVVvZzJHWFNlYS1uNDlkYWx2MTd3S1BwTUtMSXpPZ2xJZEJ6NjlOcFBmaVdwN1NwVVI0S3JrdUpBWmc4bzFhZ0xFanhHZ0VhU3Rwc25xUmlQeml6Uk52Q0lkWHFPRzBSNkFzUlQ2S2RsTGFHTUI?oc=5
   seen_at: '2026-12-08T07:44:00Z'
+  metrics: {}
+  kind: news
+- source: marketfeeds
+  url: https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning
+  seen_at: '2026-12-15T16:02:57Z'
   metrics: {}
   kind: news
 ---

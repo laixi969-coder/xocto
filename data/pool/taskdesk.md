@@ -21,18 +21,18 @@ canonical_url: https://taskdesk.dev
 summary: Background AI agents with your tools, logins and connectors. They work until done and bring you
   only what needs you. Self-hosted, any model, web, desktop and phone apps.
 first_seen: '2026-12-12T11:52:09Z'
-last_seen: '2026-12-14T10:01:34Z'
+last_seen: '2026-12-15T16:02:26Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://taskdesk.dev/
-  seen_at: '2026-12-14T10:01:34Z'
+  seen_at: '2026-12-15T16:02:26Z'
   metrics:
-    stars: 123
-    forks: 294
-    open_issues: 294
+    stars: 157
+    forks: 372
+    open_issues: 325
   kind: product
 ---
 

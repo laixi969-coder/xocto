@@ -31,16 +31,16 @@ canonical_url: https://connectchats.com
 summary: Open-source MCP server to connect WhatsApp, Telegram, Signal, Slack and more to Claude, ChatGPT,
   and Gemini
 first_seen: '2026-12-10T10:24:57Z'
-last_seen: '2026-12-14T10:01:34Z'
+last_seen: '2026-12-15T16:02:26Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://connectchats.com
-  seen_at: '2026-12-14T10:01:34Z'
+  seen_at: '2026-12-15T16:02:26Z'
   metrics:
-    stars: 284
+    stars: 300
     forks: 14
     open_issues: 5
   kind: product

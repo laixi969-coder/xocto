@@ -1,0 +1,41 @@
+---
+slug: indian-ai-startup-intern-apologises-for-go-do-dishes-remark
+name: Indian AI startup intern apologises for 'go do dishes' remark, quits company
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMi1AFBVV95cUxOY0R6NnZodGc2Mkpub1pucHUycmhjSlJHOG5qN2hwVWFwb2JhSDVWTW84VmtrYnhhdEFRZUprUFJNVEVfU3RJSjB6NG11UnNnRWR0SFZFTHB6V1RJTmdDS0lJSzFCczJPSldOMnJ5YlB2Y2JLYTFYZXp0bl9KcEZsaVFlZGF1OGlidmpGZmw4cUpFTWpoSE1UZnNpMEpwLUxrWjB1R3k2LVp6LUpVcm4tOTUxLXo0azZSNFhoZkxjRE50VFlJX1JzTlBxemxpdDdjSWoxc9IB2gFBVV95cUxPNWE2WmRTU0loWFA4Smx0YndFb2RuSUE4blJVM1dWa3hnTXp4M2E2XzFTamxyN2MwWjJGdHlQSy1aMXZUWEFTN08zX1dQaV9zUmN4anVUZ2JuUzBzQU90Zkhqbm1fZnl2SzZRVHBCU0tQSVZ3dnhuSnlNNlh5RVJWV2IzVkdTajdwblVQR3o5cE9OMWVMOUYxNmpHeVQwN0diYVlpaE4xZC1acXV0YXRNSTFkOUhqU1o5Mi1ucmZZNTQtZVZtT0hBZHliRW9OYXh3UXY1V2xvUHJTZw?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMi1AFBVV95cUxOY0R6NnZodGc2Mkpub1pucHUycmhjSlJHOG5qN2hwVWFwb2JhSDVWTW84VmtrYnhhdEFRZUprUFJNVEVfU3RJSjB6NG11UnNnRWR0SFZFTHB6V1RJTmdDS0lJSzFCczJPSldOMnJ5YlB2Y2JLYTFYZXp0bl9KcEZsaVFlZGF1OGlidmpGZmw4cUpFTWpoSE1UZnNpMEpwLUxrWjB1R3k2LVp6LUpVcm4tOTUxLXo0azZSNFhoZkxjRE50VFlJX1JzTlBxemxpdDdjSWoxc9IB2gFBVV95cUxPNWE2WmRTU0loWFA4Smx0YndFb2RuSUE4blJVM1dWa3hnTXp4M2E2XzFTamxyN2MwWjJGdHlQSy1aMXZUWEFTN08zX1dQaV9zUmN4anVUZ2JuUzBzQU90Zkhqbm1fZnl2SzZRVHBCU0tQSVZ3dnhuSnlNNlh5RVJWV2IzVkdTajdwblVQR3o5cE9OMWVMOUYxNmpHeVQwN0diYVlpaE4xZC1acXV0YXRNSTFkOUhqU1o5Mi1ucmZZNTQtZVZtT0hBZHliRW9OYXh3UXY1V2xvUHJTZw?oc=5
+summary: Indian AI startup intern apologises for 'go do dishes' remark, quits company India Today
+first_seen: '2026-12-15T16:03:05Z'
+last_seen: '2026-12-15T16:03:05Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMi1AFBVV95cUxOY0R6NnZodGc2Mkpub1pucHUycmhjSlJHOG5qN2hwVWFwb2JhSDVWTW84VmtrYnhhdEFRZUprUFJNVEVfU3RJSjB6NG11UnNnRWR0SFZFTHB6V1RJTmdDS0lJSzFCczJPSldOMnJ5YlB2Y2JLYTFYZXp0bl9KcEZsaVFlZGF1OGlidmpGZmw4cUpFTWpoSE1UZnNpMEpwLUxrWjB1R3k2LVp6LUpVcm4tOTUxLXo0azZSNFhoZkxjRE50VFlJX1JzTlBxemxpdDdjSWoxc9IB2gFBVV95cUxPNWE2WmRTU0loWFA4Smx0YndFb2RuSUE4blJVM1dWa3hnTXp4M2E2XzFTamxyN2MwWjJGdHlQSy1aMXZUWEFTN08zX1dQaV9zUmN4anVUZ2JuUzBzQU90Zkhqbm1fZnl2SzZRVHBCU0tQSVZ3dnhuSnlNNlh5RVJWV2IzVkdTajdwblVQR3o5cE9OMWVMOUYxNmpHeVQwN0diYVlpaE4xZC1acXV0YXRNSTFkOUhqU1o5Mi1ucmZZNTQtZVZtT0hBZHliRW9OYXh3UXY1V2xvUHJTZw?oc=5
+  seen_at: '2026-12-15T16:03:05Z'
+  metrics: {}
+  kind: news
+---
+
+# Indian AI startup intern apologises for 'go do dishes' remark, quits company
+
+Indian AI startup intern apologises for 'go do dishes' remark, quits company India Today
+
+## 笔记
+
+

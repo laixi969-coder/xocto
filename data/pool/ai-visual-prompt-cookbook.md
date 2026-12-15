@@ -20,17 +20,17 @@ url: https://github.com/SenpaiSpide664/ai-visual-prompt-cookbook
 canonical_url: https://github.com/SenpaiSpide664/ai-visual-prompt-cookbook
 summary: 'AI Visual Prompt Cookbook: Reusable JSON Style Prompts for Consistent Image Generation'
 first_seen: '2026-12-06T03:16:02Z'
-last_seen: '2026-12-10T10:24:57Z'
+last_seen: '2026-12-15T16:02:26Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/SenpaiSpide664/ai-visual-prompt-cookbook
-  seen_at: '2026-12-10T10:24:57Z'
+  seen_at: '2026-12-15T16:02:26Z'
   metrics:
     stars: 161
-    forks: 0
+    forks: 1
     open_issues: 0
   kind: product
 ---

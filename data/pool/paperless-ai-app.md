@@ -21,18 +21,18 @@ canonical_url: https://github.com/xXRoxXeRXx/paperless-ai-app
 summary: 📱 Unofficial mobile client for Paperless AI & ngx (Android & iOS) - scan, search, organize, and
   chat with your self-hosted document archive.
 first_seen: '2026-12-13T09:40:55Z'
-last_seen: '2026-12-14T10:01:34Z'
+last_seen: '2026-12-15T16:02:26Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/xXRoxXeRXx/paperless-ai-app
-  seen_at: '2026-12-14T10:01:34Z'
+  seen_at: '2026-12-15T16:02:26Z'
   metrics:
-    stars: 55
+    stars: 58
     forks: 1
-    open_issues: 10
+    open_issues: 12
   kind: product
 ---
 

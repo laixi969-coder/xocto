@@ -39,16 +39,16 @@ canonical_url: https://meka.im/google-trends-for-agent
 summary: Open-source (MIT) pytrends alternative for AI agents, CLI & MCP — calibrated daily search volume
   via 59 Google Ads anchors
 first_seen: '2026-11-29T03:03:34Z'
-last_seen: '2026-12-14T10:01:34Z'
+last_seen: '2026-12-15T16:02:26Z'
 status: queued
 sources:
 - github
 sightings:
 - source: github
   url: https://meka.im/google-trends-for-agent
-  seen_at: '2026-12-14T10:01:34Z'
+  seen_at: '2026-12-15T16:02:26Z'
   metrics:
-    stars: 635
+    stars: 679
     forks: 3
     open_issues: 3
   kind: product

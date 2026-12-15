@@ -107,3 +107,20 @@
     \ crew 继续干活，也可以在底部随时给整个 crew 或指定成员发消息。\r\n\r\n![Runner iPhone 版 mission 消息流：展示成员消息、待回答的选项卡片与底部输入框](\
     \ https://raw.githubusercontent.com/yicheng47/runner/70ab2cf06a1f68f5fa8db405f221d6372959d3f7/assets/ios-mission-feed-0.1.0.png)\r\
     \n\r\n单个会话点开就是电脑"
+- id: ev-65223345b0cf7c91
+  project_slug: raw
+  url: https://www.v2ex.com/t/1264964
+  title: 借着 Runner 0.22.0 发布分享一些近期的思考（免账号直连远程控制与 iOS 公测）
+  published_at: '2026-12-15T10:57:15Z'
+  collected_at: '2026-12-15T16:02:13Z'
+  source_kind: product
+  tier: independent
+  fact: "### 近期 building 过程中的一些思考\r\n\r\n自己独立开发 Runner 已经大概三个多月了。这段时间里 ADE 和 Agent Orchestrator 这条赛道变得非常拥挤，差不多每周都能刷到新工具。在感叹\
+    \ AI 如今能力的同时，我也一直在思考 Runner 在这个赛道里的定位是什么，接下来的产品化道路该怎么走。\r\n\r\n首先可以确定的是，Runner 是一个会持续迭代并维护的产品：一方面它优化了我个人和其他用户的生产方式，另一方面作为我个人的作品，它在给我带来满足感的同时，也让我看到了\
+    \ solo builder 的潜力。其次，在当下 ADE 工具井喷的环境下，我觉得 Runner 需要保持现有的定位，即属于个人的 Agent 工作终端，不去解决 toB 场景下的生产问题，只服务于个人开发者。\r\
+    \n\r\n在这个前提下，Runner 会继续保持 local-first，所有数据都尽可能保存在用户本地，云端仅保留基础的版本 telemetry（且用户可以主动关闭）。除此之外，Runner\
+    \ 仅支持 TUI，不做 ACP 或反代支持，这样设计的初衷是让产品保持简洁，在明确服务一批用户的同时，也很清楚自己不服务另一些群体。很多人说产品应该尽量降低门槛，但当下我个人更偏向于深耕一个 niche\
+    \ market，把这批用户的体验做到最好，而不是做大而全的产品。\r\n\r\n基于这套原则，这次 0.22 的远程控制大版本更新也是同样的思路：尽量不强迫用户走官方 relay。对于 power\
+    \ user 来说，如果自己已经有 Tailscale 或局域网环境，完全可以不使用官方 relay，把它当作一个备选就好。\r\n\r\n### 0.22.0 远程控制：局域网和 Tailscale\
+    \ 直连\r\n\r\n这版把远程控制和 Settings → Remote access 重新做了一遍：\r\n\r\n![Settings → Remote access 页面，顶部是实时连接拓扑图，下面是三个入站通道和设备路由](https://raw.githubusercontent.com/yicheng47/runner/a3ec832d1d535f137ec76e37236e7a4b919f0820/assets/remote-access-topology-0.22.0.png)\r\
+    \n\r\n* 局域网和 Tails"

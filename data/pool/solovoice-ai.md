@@ -40,16 +40,16 @@ canonical_url: https://github.com/YulianSer/SoloVoice-AI
 summary: Real-time AI target speaker isolation for dorms and noisy rooms. Separates your voice from background
   chatter and noise using a quick 12-second voice sample.
 first_seen: '2026-12-12T11:52:09Z'
-last_seen: '2026-12-14T10:01:34Z'
+last_seen: '2026-12-15T16:02:26Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/YulianSer/SoloVoice-AI
-  seen_at: '2026-12-14T10:01:34Z'
+  seen_at: '2026-12-15T16:02:26Z'
   metrics:
-    stars: 46
+    stars: 49
     forks: 4
     open_issues: 0
   kind: product
