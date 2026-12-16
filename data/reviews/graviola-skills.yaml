@@ -38,3 +38,51 @@
   usage_reason_en: 'Inference: if the assistant can retrieve and compare people evidence directly via
     MCP, staff can skip step-by-step searching and spreadsheet compilation, so they may choose it when
     screening candidates in bulk; actual accuracy is unverified.'
+- id: req-full-graviola-skills-2026-12-16
+  project_slug: graviola-skills
+  level: full
+  reviewed_at: '2026-12-16T10:32:09Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决投资或招聘人员检索人物资料、比对证据并准备外联的需求；公开材料仅说明产品能力，痛点与旧流程为工作流结构推理，未直接描述用户痛点，但任务、输入与交付闭环可还原。
+    evidence_ids:
+    - ev-7800d37781e881ca
+  - gate: consensus
+    status: insufficient
+    reason: 仅有开源项目描述与 112 个仓库星标，属于关注度而非持续采用；缺少用户反馈、客户案例或使用数据，无法判断场景共识。
+    evidence_ids:
+    - ev-7800d37781e881ca
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费路径或买方；按产品形态推断可能向使用 Graviola 人物搜索工作区的投资或招聘团队收费，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-7800d37781e881ca
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明人物数据来源、证据比对准确性及人工确认边界，无法核验交付是否确定发生；MCP 连接能力本身不等于结果可靠。
+    evidence_ids:
+    - ev-7800d37781e881ca
+  next_validation: 查看 Graviola 官方文档或定价页，确认人物搜索工作区的数据来源、使用限制、人工确认环节与付费方式。
+  market: ''
+  job: 投资或招聘人员在批量筛选候选人时，通过 MCP 连接 Graviola 人物搜索工作区，让助手检索人物资料、比对证据并起草外联内容，以完成候选名单的初筛。
+  job_en: Investment or recruiting staff screening candidates in bulk connect the Graviola people-search
+    workspace via MCP so an assistant can retrieve profiles, compare evidence, and draft outreach to complete
+    an initial shortlist.
+  pain: 公开材料仅说明产品用于人物检索、证据比对与外联准备，未直接描述用户痛点；从工作流结构推断，人物背景分散在多个来源，人工逐条检索、交叉比对并整理成可比较的证据耗时且易遗漏关键信息。
+  pain_en: Public materials only describe the product's use for people search, evidence comparison, and
+    outreach preparation, not user pain directly; by workflow inference, people's backgrounds are scattered
+    across sources, so manual searching, cross-checking, and compiling comparable evidence is time-consuming
+    and prone to missing key information.
+  current_alternative: 公开材料未披露现有替代方式；结构上推断，人员通常手动搜索公开资料、整理表格或文档并撰写外联邮件，或使用通用搜索与 CRM 工具。
+  current_alternative_en: Public materials do not disclose current alternatives; by structural inference,
+    staff typically search public sources manually, compile spreadsheets or documents, and write outreach
+    emails, or use general search and CRM tools.
+  usage_reason: 推断：相较手动逐条搜索并整理表格，产品通过 MCP 让助手直接调用人物搜索工作区，把检索、证据比对和外联草稿放在同一流程中，减少在多个来源间切换与手工汇总的步骤，因此批量筛选候选人的投资或招聘人员可能选择它；实际准确性与人工确认环节尚未核验。
+  usage_reason_en: 'Inference: compared with manual searching and spreadsheet compilation, the product
+    lets an assistant call the people-search workspace via MCP, placing retrieval, evidence comparison,
+    and outreach drafting in one flow and reducing source-switching and manual aggregation, so investment
+    or recruiting staff screening candidates in bulk may choose it; actual accuracy and human-confirmation
+    steps are unverified.'

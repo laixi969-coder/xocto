@@ -123,3 +123,51 @@
   usage_reason: 用户要完成的任务是：后端开发者、工程团队负责人；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: backend developers, engineering team leads Public materials do not yet
     explain why users choose this product over their existing approach.'
+- id: req-full-ai-iteration-cockpit-2026-12-16
+  project_slug: ai-iteration-cockpit
+  level: full
+  reviewed_at: '2026-12-16T10:29:25Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的需求是把迭代需求交给 AI 编码助手后仍要人工逐条驱动、核对提交并手动开 PR 的痛点；公开说明显示产品以任务拆解、逐提交验收、人工审批和自动建 PR 形成闭环，属工作流结构推理，痛点刚性与交付确定性尚缺用户反馈佐证。
+    evidence_ids:
+    - ev-1fef9205d007c4cb
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从 61 升至 136，说明社区持续关注，但收藏与关注只反映规模与注意力，不能证明目标开发者已把它留在迭代工作流中；缺少 issue、讨论或使用反馈说明谁在何种场景采用。
+    evidence_ids:
+    - ev-78e39b907a334bff
+    - ev-1fef9205d007c4cb
+  - gate: model
+    status: insufficient
+    reason: 这是开源脚手架，公开材料未给出定价、付费主体或商业路径；钱可能来自开发者自用、团队内部采用或后续托管服务，属判断而非已验证事实，缺少付费或采购记录。
+    evidence_ids:
+    - ev-1fef9205d007c4cb
+  - gate: truth
+    status: insufficient
+    reason: 产品承诺按提交验收、人工审批后创建待人工合入的 PR，人工边界设计清晰，但公开材料未提供可复现的部署与运行结果，交付能否稳定发生、审批是否真正拦住问题尚无公开证据。
+    evidence_ids:
+    - ev-1fef9205d007c4cb
+  next_validation: 追踪该 公开代码仓库 仓库的 issue、discussion 与 README 部署文档，确认实际使用者在何种迭代场景部署、替代了哪一步手工流程及运行结果。
+  market: ''
+  job: 后端开发者或工程团队负责人在接到一个迭代需求时，把需求拆解下发给 AI 编码助手，处理 AI 产出的多个提交，逐提交验收并在审批后生成待人工合入的 公开代码仓库 PR。
+  job_en: A backend developer or engineering lead receiving an iteration requirement breaks it down, dispatches
+    it to an AI coding assistant, reviews the resulting commits one by one, and after approval produces
+    a public code repository PR awaiting human merge.
+  pain: 公开材料只说明产品编排 AI 编码助手完成开发与验证、按提交验收并人工审批；据此推断，痛点在于 AI 编码产出分散在多个提交中，人工逐条驱动、核对与把关的负担重，且缺少统一的审批与合入闸口。
+  pain_en: Public materials only state that the tool orchestrates AI coding assistants, verifies per commit,
+    and requires human approval; inferred pain is that AI-generated work is scattered across commits,
+    making manual driving, checking, and gating burdensome without a unified approval and merge checkpoint.
+  current_alternative: 公开材料未说明现有替代方式；结构上推断，开发者目前直接在 IDE 或终端里手动驱动 AI 编码助手，自行拆分任务、逐次运行测试并手工开 PR。
+  current_alternative_en: Public materials do not describe current alternatives; structurally inferred,
+    developers today manually drive AI coding assistants in the IDE or terminal, splitting tasks, running
+    tests, and opening PRs by hand.
+  usage_reason: 推断：相较手动逐次驱动 AI 助手，该脚手架把任务拆解、逐提交验证和审批后建 PR 串成一条编排流程，开发者只需在审批节点介入，减少反复手动调度与核对提交的步骤，因此接到迭代需求、希望批量推进
+    AI 编码的开发者会尝试它。
+  usage_reason_en: 'Inferred: versus manually driving the assistant step by step, the scaffold chains
+    task breakdown, per-commit verification, and approval-gated PR creation into one orchestrated flow,
+    so developers intervene only at approval, cutting repeated manual dispatch and commit checking; developers
+    handling iteration requirements who want to batch AI coding would try it.'

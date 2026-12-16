@@ -120,3 +120,54 @@
   usage_reason: 用户要完成的任务是：AI agent 开发者、移动自动化工程师；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: AI agent developers, mobile automation engineers Public materials do
     not yet explain why users choose this product over their existing approach.'
+- id: req-full-agent-iphone-2026-12-16
+  project_slug: agent-iphone
+  level: full
+  reviewed_at: '2026-12-16T10:29:05Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 Linux 上 AI agent 无法直接操控真实 iPhone 完成读屏、点击、输入任务的需求；结构推理：iOS 自动化依赖 macOS 生态，不解决则 agent 无法触达
+      iOS 端任务，只能人工操作或放弃，交付路径（USB/Wi-Fi 真机控制 + CLI/MCP）可确定。
+    evidence_ids:
+    - ev-c606795ab4d490fa
+  - gate: consensus
+    status: insufficient
+    reason: 仓库 star 从 149 增至 215 说明开发者关注度上升，但 star 只反映关注而非持续采用；缺少 issue、discussion 或用户反馈证明目标开发者已将其留在工作流中。
+    evidence_ids:
+    - ev-c606795ab4d490fa
+    - ev-8f66968eed1fa493
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未披露定价或付费路径；判断：钱可能来自开发者自用、企业移动自动化团队或 MCP 生态集成方，但这是推断而非已验证事实，缺少商业证据。
+    evidence_ids:
+    - ev-c606795ab4d490fa
+  - gate: truth
+    status: insufficient
+    reason: 公开材料只说明能力定位，未提供可复现的部署文档、真机兼容性说明或安全边界（如设备授权、误操作防护），交付能否稳定发生尚缺公开证据。
+    evidence_ids:
+    - ev-c606795ab4d490fa
+  next_validation: 追踪 agent-iphone 仓库的 issue、discussion 与 README 部署文档，确认实际部署场景、真机兼容性与安全边界。
+  market: ''
+  job: AI agent 开发者在 Linux 开发机上，需要让 agent 操作真实 iPhone 完成 iOS 端任务（如读取屏幕、点击按钮、输入文字），以验证或执行移动端自动化流程。
+  job_en: AI agent developers on Linux machines need an agent to operate a real iPhone to complete iOS-side
+    tasks (reading the screen, tapping buttons, typing text) for validating or executing mobile automation
+    flows.
+  pain: 公开材料显示产品定位为让 Linux 上的 agent 通过 USB/Wi-Fi 操控真实 iPhone；结构推理：iOS 自动化长期依赖 macOS/Xcode 生态，Linux 开发者缺少直接驱动真机的通道，不解决则
+    agent 无法触达 iOS 端任务，只能人工操作或放弃该场景。
+  pain_en: 'Public materials position the product as letting Linux-based agents control a real iPhone
+    over USB/Wi-Fi; structural inference: iOS automation has long depended on the macOS/Xcode ecosystem,
+    leaving Linux developers without a direct path to drive real devices, so without it agents cannot
+    reach iOS-side tasks and must fall back to manual operation or drop the scenario.'
+  current_alternative: 公开材料未直接说明旧做法；结构推理：常见替代是使用 macOS 主机配合 Xcode/WebDriverAgent 等工具，或人工在真机上操作，Linux 环境下缺少原生替代。
+  current_alternative_en: 'Public materials do not directly describe prior practice; structural inference:
+    common alternatives are a macOS host with Xcode/WebDriverAgent-style tooling, or manual operation
+    on the device, with no native Linux alternative.'
+  usage_reason: 推断：相较依赖 macOS 主机或人工操作，产品通过 USB/Wi-Fi 直接读取屏幕、点击、输入并以 CLI/MCP 暴露给 agent，省去搭建 Apple 生态主机和人工代操作这一步，因此
+    Linux 上的 agent 开发者在需要真机执行 iOS 任务时会选择它。
+  usage_reason_en: 'Inference: compared with relying on a macOS host or manual operation, the product
+    reads the screen, taps and types directly over USB/Wi-Fi and exposes this to agents via CLI/MCP, removing
+    the step of provisioning an Apple-ecosystem host or hand-operating the device, so Linux-based agent
+    developers choose it when they need real-device iOS execution.'

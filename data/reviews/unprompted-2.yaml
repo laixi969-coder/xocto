@@ -87,3 +87,48 @@
   usage_reason: 用户要完成的任务是：前端开发者、AI 编码工具使用者；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: Frontend developers, AI coding tool users Public materials do not yet
     explain why users choose this product over their existing approach.'
+- id: req-full-unprompted-2-2026-12-16
+  project_slug: unprompted-2
+  level: full
+  reviewed_at: '2026-12-16T10:35:44Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决 AI 生成 UI 代码的无障碍与组件偏差问题，但公开证据全部指向同名无关的随机话题/口语练习站点，没有任何材料说明该痛点、发生频率、不采用代价或现有替代方式，价值结构无法成立。
+    evidence_ids:
+    - ev-6a00aa90b293c623
+    - ev-2bc4f815a944dbc8
+    - ev-5080342315951493
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 unprompted 官网或代码仓库的 README、issue 与 discussion，确认 67 项规则门禁的实际输入输出、可复现的修复结果，以及是否有开发者反馈其替代了人工审查或
+    lint 流程。
+  market: ''
+  job: 前端开发者在 AI 编码代理生成 Web 界面代码后，把代理输出的 UI 代码送入 unprompted 的规则门禁，修复无障碍缺陷与组件偏差，并导出 Tailwind v4 或 shadcn
+    合规组件，以便交付可上线的界面。
+  job_en: Frontend developers, after an AI coding agent produces web UI code, feed that output into unprompted's
+    rule gate to fix accessibility defects and component drift and export compliant Tailwind v4 or shadcn
+    components for delivery.
+  pain: 公开材料未记录任何用户痛点：没有开发者反馈、issue 或案例说明 AI 生成 UI 的无障碍缺陷、组件偏差或不采用该工具的具体代价与发生频率。产品能力描述不能当作痛点证据。
+  pain_en: 'Public materials record no user pain: no developer feedback, issue, or case shows the cost
+    or frequency of accessibility defects or component drift in AI-generated UI, or of not using this
+    tool. Product capability claims are not pain evidence.'
+  current_alternative: 公开材料未说明开发者目前如何完成这项工作，也未说明 unprompted 实际替代了什么旧做法（如人工审查、axe/lint 工具或设计系统约束）。
+  current_alternative_en: Public materials do not yet show how users complete this job today or what they
+    replace.
+  usage_reason: 公开材料未说明用户相较旧做法为什么会选择它；现有证据全部指向同名但无关的随机话题/口语练习站点，无法支撑任何采用动机。
+  usage_reason_en: Public materials do not explain why users would choose it over existing practice; all
+    available evidence points to unrelated same-name random-topic and speaking-practice sites and supports
+    no adoption motive.

@@ -41,3 +41,44 @@
   usage_reason_en: 'Inference: compared with absorbing agent-error losses, the insurance transfers losses
     to the underwriter and reduces direct compensation pressure from disputed orders; merchants or platforms
     using AI shopping agents for transactions would choose it.'
+- id: req-full-drei-and-linz-based-insurtech-lamie-launch-first-insurance-f-2026-12-16
+  project_slug: drei-and-linz-based-insurtech-lamie-launch-first-insurance-f
+  level: full
+  reviewed_at: '2026-12-16T10:31:09Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决 AI 购物代理误操作后的损失承担问题，但公开证据只有 LAMIE 官网的旅行、手机、婚礼与活动天气保险，未出现该 AI 保险的承保说明、商家痛点或替代行为，需求结构无法从公开事实还原。
+    evidence_ids:
+    - ev-394e4fd3110f153f
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 LAMIE 的官网定价、客户案例、公开部署文档及 issue/discussion，补足价值闸门证据。
+  market: ''
+  job: 电商商家或平台在使用 AI 购物代理处理下单等交易时，希望代理误下单、选错商品或执行错误操作造成的损失能获得赔付保障。
+  job_en: E-commerce merchants or platforms using AI shopping agents for ordering tasks want compensation
+    coverage when an agent places wrong orders, picks wrong products, or executes erroneous actions.
+  pain: 公开材料未提供任何商家或平台对 AI 购物代理误操作损失的抱怨、案例或行为记录；现有证据只有 LAMIE 官网列出的旅行、手机、婚礼与活动天气保险，未出现 AI 购物代理保险的承保说明。
+  pain_en: Public materials contain no merchant or platform complaints, cases, or behavioral records about
+    losses from AI shopping agent errors; the available LAMIE site evidence lists only travel, smartphone,
+    wedding, and event weather insurance, with no AI shopping agent coverage description.
+  current_alternative: 公开材料未显示商家当前如何应对代理误操作损失，无法确认其依赖平台退款、人工客服纠错还是自行承担。
+  current_alternative_en: Public materials do not show how merchants currently handle agent-error losses,
+    so it is unclear whether they rely on platform refunds, manual customer service corrections, or absorb
+    losses themselves.
+  usage_reason: 推断：若该保险确实承保代理误操作，商家可能因把争议订单损失转移给承保方而选择它；但公开证据未披露承保范围、触发条件或理赔流程，无法确认这一选择依据。
+  usage_reason_en: 'Inference: if the policy does cover agent errors, merchants might choose it to transfer
+    disputed-order losses to the underwriter; however, public evidence discloses no coverage scope, trigger
+    conditions, or claims process, so this choice basis cannot be confirmed.'

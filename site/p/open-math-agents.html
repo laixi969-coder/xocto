@@ -90,31 +90,31 @@
     <div class="product-story-grid">
       <article class="product-panel">
         <span class="field-k">使用场景</span>
-        <p class="product-lead">数学家、多智能体 AI 研究者</p>
-        <p>公开材料尚未说明用户目前如何完成这项工作、它实际替代了什么。</p>
-        <p>它试图减少完成这项任务时的摩擦；公开用户材料尚未说明不解决的具体代价、发生频率或后果。</p>
+        <p class="product-lead">数学研究者或多智能体 AI 研究团队在启动一批开放数学题的求解实验前，需要处理问题清单与各 agent 的证明输出，判断哪些题已被求解、哪些仍待解，并据此分配算力与安排人工复核。</p>
+        <p>公开材料未说明现有做法；结构上可推断研究者目前靠人工维护的开放问题清单、论文与预印本、公开代码仓库 仓库或群组聊天来追踪哪些题已被 AI 求解，状态更新靠手工同步。</p>
+        <p>公开材料只给出登记库定位，未提供用户抱怨；从工作流结构推断，多 agent 并行求解时证明输出分散、状态需人工汇总，重复尝试已解题与漏掉待解题都会浪费算力，且未经复核的“已解”结论不可信。</p>
       </article>
       <article class="product-panel product-panel-call">
         <span class="field-k">xOcto 的判断</span>
-        <h3>问题已识别，需求强度未明</h3>
+        <h3>需求有依据</h3>
         <p>趋势：多智能体解题从单实验室走向跨团队协作，需要统一的进展登记与去重机制。切入：可从数学竞赛辅导、本科研究课或特定定理方向（如数论、组合）入手，把登记库变成面向小团队的协作看板，按团队席位或按已登记题目数收费。</p>
       </article>
       <article class="product-panel">
         <span class="field-k">使用理由</span>
         <h3>为什么用户会选择它</h3>
-        <p>用户要完成的任务是：数学家、多智能体 AI 研究者；现有材料尚未说明，用户相较原有做法为什么会选择它。</p>
+        <p>推断：相较手工清单，登记库把问题编号与证明输出作为输入、自动登记求解状态，省去研究者逐条比对输出与清单的汇总步骤，并让算力分配基于统一状态；多 agent 团队在批量跑题前会选它。</p>
       </article>
       <article class="product-panel product-panel-question">
         <span class="field-k">还不能轻易下结论的地方</span>
         <h3>真正值得继续追问的矛盾</h3>
-        <p>公开补证：追踪项目文档、issue 和 discussion，确认谁在何种强场景部署、替代了什么旧流程。</p>
+        <p>追踪该仓库的 issue、discussion 与提交记录，确认是否有研究者实际登记问题编号与证明输出、状态更新是否被复核，以及是否出现赞助或付费部署信息。</p>
       </article>
     </div>
 
     <div class="product-audiences">
       <div class="field field-take">
         <span class="field-k">如果你正在做这项工作</span>
-        <p><strong>值得拆解</strong>。用户要完成的任务是：数学家、多智能体 AI 研究者；现有材料尚未说明，用户相较原有做法为什么会选择它。</p>
+        <p><strong>值得试用</strong>。推断：相较手工清单，登记库把问题编号与证明输出作为输入、自动登记求解状态，省去研究者逐条比对输出与清单的汇总步骤，并让算力分配基于统一状态；多 agent 团队在批量跑题前会选它。</p>
       </div>
       <div class="field">
         <span class="field-k">怎样切入 / 可以借走什么</span>
@@ -125,38 +125,41 @@
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>数学研究者或 AI 多智能体团队打开此登记库，集中查看哪些开放数学题已被多 agent 求解、哪些仍待解；系统接收问题编号与证明输出，自动登记求解状态，研究者据此分配算力或人工复核。当前未披露付费或商业模式。</p></div>
-        <div><span class="field-k">工作流推理</span><p>用户要完成的任务是：数学家、多智能体 AI 研究者；现有材料尚未说明，用户相较原有做法为什么会选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>公开补证：追踪项目文档、issue 和 discussion，确认谁在何种强场景部署、替代了什么旧流程。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决多 agent 批量求解开放数学题时状态分散、需人工汇总的问题；公开说明给出输入（问题编号与证明输出）到交付（自动登记求解状态）的闭环，不采用则重复算力与漏题，属工作流结构推理，尚无用户抱怨或案例佐证。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较手工清单，登记库把问题编号与证明输出作为输入、自动登记求解状态，省去研究者逐条比对输出与清单的汇总步骤，并让算力分配基于统一状态；多 agent 团队在批量跑题前会选它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪该仓库的 issue、discussion 与提交记录，确认是否有研究者实际登记问题编号与证明输出、状态更新是否被复核，以及是否出现赞助或付费部署信息。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">01 · 价值</span>
-            <strong>证据不足</strong>
+            <strong>已有支持</strong>
           </div>
-          <p>产品主张帮助用户完成：“数学研究者或 AI 多智能体团队打开此登记库，集中查看哪些开放数学题已被多 agent 求解、哪些仍待解；系统接收问题编号与证明输出，自动登记求解状态，研究者据此分配算力或人工复核”。具体痛点强度与不采用代价尚未由用户证据核验。</p>
+          <p>它解决多 agent 批量求解开放数学题时状态分散、需人工汇总的问题；公开说明给出输入（问题编号与证明输出）到交付（自动登记求解状态）的闭环，不采用则重复算力与漏题，属工作流结构推理，尚无用户抱怨或案例佐证。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">02 · 共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>已有采用或关注仍应记录，但不能替代痛点证据；公开代码仓库记录为 391 个收藏、5,300 个复刻；这说明社区注意到它，但不足以证明目标用户会持续使用或付费。</p>
+          <p>仓库收藏从 319 增至 391，说明开发者社区持续关注，但收藏属关注度而非采用；公开材料没有目标研究者实际登记问题、提交证明或重复使用的记录，强场景是否成立仍缺证据。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://open-math-agents.vercel.app" target="_blank" rel="noopener">open-math-agents · 2026-11-25 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">03 · 模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>付费主体、定价与单位经济尚未核验；这是商业证据缺口，不反推问题不存在。</p>
+          <p>公开材料未披露定价、付费主体或商业模式；按开源登记库形态，钱可能来自研究机构、AI 实验室赞助或 to VC，这是判断而非已验证事实，尚无付费路径证据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">04 · 求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>交付能否稳定发生、以及人工与安全边界，尚缺可复现的公开证据。</p>
+          <p>自动登记求解状态依赖证明输出可信，公开材料未说明如何校验证明正确性、人工复核与安全边界如何设定，交付能否确定性发生缺可复现证据。</p>
         </article>
       </div>
     </details>
@@ -179,7 +182,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-14。未发现仅限该覆盖范围。 · 2026-12-14</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-16。未发现仅限该覆盖范围。 · 2026-12-16</p>
       </div>
     </div>
   </section>
@@ -250,7 +253,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1055 个 →
+        AI + 开发 共 1134 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -342,7 +345,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3609 个案例 · 178 份生意判断</span>
+    <span>3858 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-16</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

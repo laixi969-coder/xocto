@@ -81,3 +81,54 @@
   usage_reason: 用户要完成的任务是：内容创作者、社媒运营、市场团队；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: content creators, social media managers, marketing teams Public materials
     do not yet explain why users choose this product over their existing approach.'
+- id: req-full-oil-slide-2026-12-16
+  project_slug: oil-slide
+  level: full
+  reviewed_at: '2026-12-16T10:33:53Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是内容创作者和社媒运营做宣讲、小红书图文时“设计稿好看但改不了字、要逐页重排”的痛点；公开说明显示产品先出整套设计稿再重建为可编辑 HTML 与原生 PPTX，交付路径可确定，属工作流结构推理，尚无用户抱怨或采用数据。
+    evidence_ids:
+    - ev-02d40d7ea76ad134
+    - ev-86335bd3e442ee24
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库收藏数从 244 升至 341，说明开发者社区持续关注，但收藏与关注不能证明目标创作者或运营已把它留在工作流；缺少 issue、discussion 或用户评价说明谁在什么场景使用、替代了什么旧流程。
+    evidence_ids:
+    - ev-02d40d7ea76ad134
+    - ev-86335bd3e442ee24
+  - gate: model
+    status: insufficient
+    reason: 公开材料未给出定价页、付费主体或收入路径；按产品形态推断可能来自 to C 创作者订阅或 to B 市场团队采购，但这是判断而非已验证事实，缺少定价与采购记录。
+    evidence_ids:
+    - ev-02d40d7ea76ad134
+  - gate: truth
+    status: insufficient
+    reason: 公开说明承诺可编辑 HTML 与原生 PPTX，但缺少可复现的生成样例、部署文档或 issue 记录来核对重建后版式是否稳定、人工微调边界在哪；交付确定性尚未被公开证据验证。
+    evidence_ids:
+    - ev-02d40d7ea76ad134
+    - ev-86335bd3e442ee24
+  next_validation: 追踪 oil-slide 公开仓库的 issue、discussion 与官网样例，确认是否有用户报告实际使用场景、替代的旧流程以及 PPTX 重建后的可编辑性与版式稳定性。
+  market: ''
+  job: 内容创作者、社媒运营或市场团队成员在准备品牌宣讲或小红书图文时，把主题或大纲交给工具，先得到整套视觉设计稿，再拿到可逐页改字的 HTML 与原生 PPTX，并输出 3:4 轮播图，用于对外发布或演示。
+  job_en: A content creator, social media operator, or marketing team member preparing a brand presentation
+    or Xiaohongshu carousel hands a topic or outline to the tool, receives a full visual design draft,
+    then gets editable HTML and native PPTX slides plus 3:4 carousel images for publishing or presenting.
+  pain: 公开材料只说明产品流程，未直接记录用户抱怨；从工作流结构推断，旧流程中“先做视觉设计、再逐页重排成可编辑文件”是重复劳动，且纯图片式 AI 生成稿无法改字，用户需要为改文案和配色重新排版。
+  pain_en: Public materials describe the product flow but do not record user complaints; inferred from
+    workflow structure, the old process repeats work by designing visuals first and then rebuilding each
+    slide as an editable file, and image-only AI decks cannot be edited, forcing users to re-layout for
+    copy and color changes.
+  current_alternative: 公开材料未列出具体替代工具；按任务结构推断，用户通常用通用 AI 生成图片式幻灯片、在 PowerPoint/Keynote 中手工排版，或用设计工具逐页制作小红书图文，再人工转成可编辑文件。
+  current_alternative_en: Public materials do not name specific alternatives; inferred from the task structure,
+    users typically generate image-only slides with general AI, manually lay out slides in PowerPoint/Keynote,
+    or build Xiaohongshu carousels page by page in design tools and then manually convert them to editable
+    files.
+  usage_reason: 推断：相较旧做法，产品先出整套设计稿再逐页重建为可编辑 HTML 与原生 PPTX，把“设计稿→可改字文件”的转换步骤交给工具完成，减少用户逐页重排的负担；需要快速出稿又要保留改字能力的创作者和运营会在赶宣讲或轮播图时选择它。
+  usage_reason_en: 'Inference: compared with the old approach, the product first produces a full design
+    draft and then rebuilds each slide as editable HTML and native PPTX, offloading the design-to-editable
+    conversion step and reducing page-by-page re-layout; creators and operators who need fast drafts while
+    keeping text editable would choose it when rushing a presentation or carousel.'

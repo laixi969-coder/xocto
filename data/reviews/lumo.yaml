@@ -122,3 +122,49 @@
   usage_reason: 用户要完成的任务是：软件工程师、DevOps 工程师；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: software engineers, DevOps engineers Public materials do not yet explain
     why users choose this product over their existing approach.'
+- id: req-full-lumo-2026-12-16
+  project_slug: lumo
+  level: full
+  reviewed_at: '2026-12-16T10:32:59Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开证据只显示 Proton Lumo 是隐私优先的加密 AI 助手，未出现候选摘要所称的多 Agent 协作、插件扩展或私有部署能力，也未说明开发者任务的具体痛点与旧替代，价值结构无法从现有材料还原。
+    evidence_ids:
+    - ev-216106eb3bc923e6
+    - ev-2fce11e7affd60b6
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 Lumo 官方产品页、文档或仓库，确认是否存在多 Agent 协作、插件扩展与私有部署能力，并核对目标用户与使用场景。
+  market: ''
+  job: 候选摘要称数据敏感团队的开发者要在本机或内网搭建多 Agent 协作流，处理推理任务并连接外部工具与数据源，交付可在内网运行的 Agent 工作流；但公开证据只指向 Proton 的隐私 AI
+    助手，未出现该开发者工作流场景。
+  job_en: The candidate summary describes developers on data-sensitive teams building multi-agent workflows
+    on local or intranet machines, handling inference tasks and connecting external tools and data sources
+    to deliver an intranet-runnable agent workflow; however, the public evidence only points to Proton's
+    privacy AI assistant and does not show this developer workflow.
+  pain: 公开材料只说明 Proton Lumo 主打无日志政策、零访问加密和不记录对话，未说明开发者搭建多 Agent 协作流时遇到的具体痛点、发生频率或不采用后果；候选摘要中的痛点没有公开证据支撑。
+  pain_en: The public materials only state that Proton Lumo emphasizes a no-logs policy, zero-access encryption
+    and not recording conversations; they do not describe the specific pain, frequency or consequence
+    of not solving the developer multi-agent workflow problem, so the pain in the candidate summary is
+    unsupported.
+  current_alternative: 公开材料未说明开发者目前如何搭建内网 Agent 工作流，也未说明 Lumo 替代了哪种旧做法；现有页面只呈现一个面向普通用户的隐私聊天助手。
+  current_alternative_en: The public materials do not show how developers currently build intranet agent
+    workflows or what old approach Lumo replaces; the existing pages only present a privacy chat assistant
+    for general users.
+  usage_reason: 公开证据没有说明开发者为何会选择它来完成多 Agent 协作流；页面只支持用户因隐私保护而使用聊天助手这一动机，无法据此推断开发者工作流中的采用理由。
+  usage_reason_en: The public evidence does not explain why developers would choose it for multi-agent
+    workflows; the pages only support a privacy motivation for using a chat assistant, which cannot be
+    used to infer adoption in a developer workflow.

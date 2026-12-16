@@ -40,3 +40,45 @@
   usage_reason_en: 'Inference: Lento 1.0 offers open-source sub-second end-to-end decisions that engineers
     can test locally on real robots, cutting cloud round-trip latency and hand-coded control steps, so
     real-time control teams would try it first.'
+- id: req-full-正行创新开源lento-10真机端到端闭环决策比gpt-6-astra快125倍-2026-12-16
+  project_slug: 正行创新开源lento-10真机端到端闭环决策比gpt-6-astra快125倍
+  level: full
+  reviewed_at: '2026-12-16T10:36:26Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决真机闭环中亚秒级动作决策的需求，但公开证据只有“lento”音乐术语释义、AI 通用定义页与空白检索结果，无任何产品说明、痛点或旧替代记录，需求结构无法从公开事实还原。
+    evidence_ids:
+    - ev-e057b423fffc5082
+    - ev-671c2a91cf6e5df9
+    - ev-8f1a03b10426549f
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Lento 1.0 开源仓库（公开代码仓库 等）的 README、issue、discussion 与第三方复现实测，核验真机任务成功率与延迟数据。
+  market: ''
+  job: 机器人工程师在调试机械臂抓取或移动任务时，把传感器与视觉输入交给模型，需要在亚秒内得到动作决策以完成真机闭环控制。
+  job_en: Robotics engineers tuning arm grasping or navigation feed sensor and vision inputs to a model
+    and need sub-second action decisions to close the control loop on real hardware.
+  pain: 公开材料未提供任何用户痛点证据：没有工程师抱怨、没有旧流程描述、没有不采用 Lento 的后果说明，仅有候选摘要自述的“亚秒级”目标。
+  pain_en: 'No public pain evidence exists: no engineer complaints, no description of the old workflow,
+    and no stated consequence of not adopting Lento; only the candidate summary''s own claim of a sub-second
+    target.'
+  current_alternative: 公开材料未记录任何现有替代方式，既无传统控制算法、离线规划或云端模型的对比，也无用户自述的绕过做法。
+  current_alternative_en: 'No current alternative is documented: no comparison with traditional control,
+    offline planning, or cloud models, and no user-described workaround.'
+  usage_reason: 无法说明选择理由：现有证据全部是“lento”一词的音乐术语释义、AI 通用定义页和空白检索结果，没有任何关于 Lento 1.0 产品动作、输入输出或交付结果的公开事实，因此无法推断哪类用户会因何选择它。
+  usage_reason_en: 'No usage rationale can be given: all evidence is dictionary definitions of the musical
+    term ''lento'', generic AI explainer pages, and empty search queries, with no public fact about Lento
+    1.0''s actions, inputs, outputs, or delivery, so no user segment or reason to choose it can be inferred.'

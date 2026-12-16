@@ -40,3 +40,49 @@
   usage_reason_en: 'Inference: it uses off-the-shelf vision models to read frames and decide actions directly,
     reducing the step of writing fixed rules for each interface; developers who need to quickly test desktop
     or robot-arm automation would try it first.'
+- id: req-full-nanoskydive-2026-12-16
+  project_slug: nanoskydive
+  level: full
+  reviewed_at: '2026-12-16T10:33:39Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决桌面、网页和机械臂重复操作需要人工或脆弱脚本的问题，输入画面、执行动作和交付结果可还原；这是工作流结构推理，公开材料未含用户痛点原话。
+    evidence_ids:
+    - ev-6c9e80985f253247
+  - gate: consensus
+    status: insufficient
+    reason: 仓库有108个星标，说明开发者关注，但没有用户反馈、客户案例或持续使用证据，无法判断是否形成稳定采用。
+    evidence_ids:
+    - ev-6c9e80985f253247
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露付费路径；可能通过部署支持或集成服务收费，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-6c9e80985f253247
+  - gate: truth
+    status: insufficient
+    reason: 材料未给出任务成功率、失败恢复或人工接管边界，确定性交付仍待核验。
+    evidence_ids:
+    - ev-6c9e80985f253247
+  next_validation: 收集 NanoSkydive 仓库的 issue、演示或可复现实测，核验桌面与机械臂任务的成功率、失败恢复和人工接管方式。
+  market: ''
+  job: 开发者在需要让程序操作桌面软件、网页或机械臂时，输入屏幕截图或摄像头画面，由视觉模型决定并执行点击、输入或机械臂动作，以完成重复性操作任务。
+  job_en: Developers automating desktop software, web pages, or robot arms feed screen or camera frames
+    into a vision model that decides and executes clicks, input, or arm movements to complete repetitive
+    tasks.
+  pain: 公开材料未包含用户抱怨；从产品说明可还原的痛点是：固定坐标脚本和规则型 RPA 在界面变化或视觉判断场景下容易失效，开发者需要为每个界面重写规则或人工接管。这是工作流结构推理，不是用户口述事实。
+  pain_en: Public materials contain no user complaints; the pain inferred from the product description
+    is that fixed-coordinate scripts and rule-based RPA break when interfaces change or visual judgment
+    is needed, forcing developers to rewrite rules per interface or take over manually. This is workflow-structure
+    inference, not user-reported fact.
+  current_alternative: 开发者通常使用固定坐标脚本、规则型 RPA 工具或人工操作；遇到界面变化时需要重写规则或人工接管。
+  current_alternative_en: Developers typically use fixed-coordinate scripts, rule-based RPA tools, or
+    manual operation, rewriting rules or taking over when interfaces change.
+  usage_reason: 推断：相较固定坐标脚本，NanoSkydive 用两个现成视觉模型直接读取画面并决定下一步动作，减少为每个界面编写和重写固定规则的一步；需要快速验证桌面或机械臂自动化的开发者会在界面多变、规则难维护时选择它。
+  usage_reason_en: 'Inference: compared with fixed-coordinate scripts, NanoSkydive uses two off-the-shelf
+    vision models to read frames and decide the next action directly, removing the step of writing and
+    rewriting fixed rules per interface; developers who need to quickly test desktop or robot-arm automation
+    would choose it when interfaces vary and rules are hard to maintain.'

@@ -77,3 +77,52 @@
   usage_reason: 用户要完成的任务是：开发者、系统管理员；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: Developers, System Administrators Public materials do not yet explain
     why users choose this product over their existing approach.'
+- id: req-full-fastsh-2026-12-16
+  project_slug: fastsh
+  level: full
+  reviewed_at: '2026-12-16T10:31:24Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 Windows 开发者执行本地命令、提取网页信息并为 AI agent 暴露工具接口的需求；公开材料仅给出产品定位，痛点强度属工作流结构推理，尚无用户抱怨或采用证据。
+    evidence_ids:
+    - ev-e878c42dc97b0919
+    - ev-534099cb772d1b21
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有 公开代码仓库 仓库与下载页的定位描述，未提供 issue、讨论或用户评价，无法判断目标用户是否形成持续使用共识。
+    evidence_ids:
+    - ev-e878c42dc97b0919
+    - ev-534099cb772d1b21
+  - gate: model
+    status: insufficient
+    reason: 下载页只说明从 公开代码仓库 Releases 获取 x64/ARM64 构建并校验 SHA-256，未见定价、付费主体或收入路径，商业模式无法判断。
+    evidence_ids:
+    - ev-534099cb772d1b21
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未提供可复现的安装与运行记录、命令执行或网页蒸馏的交付结果，也未说明安全与人工边界，交付确定性尚缺证据。
+    evidence_ids:
+    - ev-e878c42dc97b0919
+    - ev-534099cb772d1b21
+  next_validation: 追踪 fastsh 的 公开代码仓库 issue 与 discussion，确认是否有用户报告实际部署场景、替代的旧流程及命令执行或 MCP 服务的交付结果。
+  market: ''
+  job: Windows 开发者或运维人员在本地调试、排查或为 AI agent 配置工具时，需要执行 shell 命令、从网页提取结构化信息并启动 MCP 服务，以拿到命令输出、摘要和可调用端点。
+  job_en: Windows developers or ops staff debugging locally or wiring tools for an AI agent need to run
+    shell commands, extract structured web content, and start an MCP server to obtain command output,
+    summaries, and callable endpoints.
+  pain: 公开材料只给出产品定位，未记录用户抱怨；从工作流结构推断，Windows 上分散使用终端、网页抓取脚本和 MCP 服务配置会增加切换与配置负担，但痛点强度与频率尚无用户证据。
+  pain_en: Public materials state only the product positioning and record no user complaints; workflow
+    reasoning suggests juggling a terminal, scraping scripts, and MCP setup on Windows adds switching
+    and configuration burden, but pain intensity and frequency lack user evidence.
+  current_alternative: 公开材料未说明现有替代；结构上可推断用户会用 Windows Terminal/PowerShell、独立网页抓取脚本或浏览器扩展，以及单独部署的 MCP server。
+  current_alternative_en: Public materials do not name current alternatives; structurally one can infer
+    Windows Terminal/PowerShell, standalone scraping scripts or browser extensions, and separately deployed
+    MCP servers.
+  usage_reason: 推断：相较分别打开终端、抓取脚本和 MCP 配置，fastsh 以单个 Rust .exe 同时承接命令执行、网页蒸馏和 MCP 启动，减少安装与切换步骤；需要轻量本地工具链的
+    Windows 开发者可能因此选择它。
+  usage_reason_en: 'Inference: versus opening a terminal, scraping scripts, and MCP config separately,
+    fastsh bundles command execution, web distillation, and MCP startup in one Rust .exe, cutting install
+    and switching steps; Windows developers wanting a lightweight local toolchain may choose it.'

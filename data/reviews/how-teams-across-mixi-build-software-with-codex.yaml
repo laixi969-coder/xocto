@@ -41,3 +41,44 @@
     and non-developers write runnable test scripts and connection code directly, removing the queue and
     requirement handoff, so it would be chosen at testing and trial moments; the material does not show
     repeated use.'
+- id: req-full-how-teams-across-mixi-build-software-with-codex-2026-12-16
+  project_slug: how-teams-across-mixi-build-software-with-codex
+  level: full
+  reviewed_at: '2026-12-16T10:32:20Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 摘要描述了测试脚本与硬件试验任务，但所引证据均为护肤网站、MIXI 企业简介、AI 定义页与检索占位，无任何痛点、旧替代或不采用后果的公开事实，无法支撑价值判断。
+    evidence_ids:
+    - ev-b18cb2a9f675bc33
+    - ev-8864ee8e41babf67
+    - ev-52bdc7818f1a8fea
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 OpenAI 或 MIXI 官方发布的 Codex 客户案例原文（含测试脚本与硬件试验的具体流程、团队规模与结果），以替代当前仅有摘要与检索占位的证据。
+  market: ''
+  job: 游戏公司的测试工程师在验证手机游戏时编写测试脚本与内部工具；非开发岗位员工在硬件试验中把机器人与传感器连接起来并跑通一次试验。
+  job_en: Game test engineers at a gaming company write test scripts and internal tools when validating
+    mobile games; non-developer employees connect a robot to a sensor and run a hardware trial.
+  pain: 公开材料未提供任何用户痛点证据：没有测试排期、开发资源排队、硬件试验受阻或员工抱怨的记录，只有摘要中的任务描述。
+  pain_en: 'The public material contains no user pain evidence: no record of test scheduling delays, developer
+    queues, blocked hardware trials, or employee complaints—only task descriptions in the summary.'
+  current_alternative: 公开材料未说明当前替代方式；摘要暗示由开发团队排期或请人代写代码，但无任何引用证据支持。
+  current_alternative_en: The public material does not describe any current alternative; the summary implies
+    developer queues or asking others to write code, but no cited evidence supports this.
+  usage_reason: 推断：若编码代理能让测试人员与非开发员工直接产出可运行代码，可省去排期与需求转述；但缺少用户反馈或案例，无法确认选择动机。
+  usage_reason_en: 'Inference: if a coding agent lets testers and non-developers produce runnable code
+    directly, it would remove scheduling and requirement handoffs; but without user feedback or cases,
+    the choice motive cannot be confirmed.'

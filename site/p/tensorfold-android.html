@@ -89,9 +89,9 @@
     <div class="product-story-grid">
       <article class="product-panel">
         <span class="field-k">使用场景</span>
-        <p class="product-lead">网络受限环境下的用户、隐私敏感场景对话用户</p>
-        <p>公开材料尚未说明用户目前如何完成这项工作、它实际替代了什么。</p>
-        <p>它试图减少完成这项任务时的摩擦；公开用户材料尚未说明不解决的具体代价、发生频率或后果。</p>
+        <p class="product-lead">Android 用户在无网络、弱网或不便把对话内容上传云端的场景下，用手机语音或文字处理敏感或临时材料（如个人笔记、工作草稿、现场记录），需要在不联网的前提下完成一次可用的问答或改写。</p>
+        <p>公开材料未记录 Android 用户当前的替代做法；可观察的旧路径是使用云端聊天应用（需联网、数据出设备），或在手机上安装其他本地推理工具（如 llama.cpp 类应用）自行加载模型，配置门槛较高。</p>
+        <p>公开材料只说明 TensorFold 引擎可在 Apple Silicon、NVIDIA、AMD GPU 上本地推理，未直接记录 Android 用户的抱怨；结构推理是：云端对话在断网时不可用，且把敏感材料上传第三方存在隐私顾虑，用户被迫在“不能用”和“交出数据”之间取舍。</p>
       </article>
       <article class="product-panel product-panel-call">
         <span class="field-k">xOcto 的判断</span>
@@ -101,19 +101,19 @@
       <article class="product-panel">
         <span class="field-k">使用理由</span>
         <h3>为什么用户会选择它</h3>
-        <p>用户要完成的任务是：网络受限环境下的用户、隐私敏感场景对话用户；现有材料尚未说明，用户相较原有做法为什么会选择它。</p>
+        <p>推断：相较云端聊天，TensorFold 把模型推理放在手机 GPU（Vulkan）本地完成，用户无需联网即可发起语音或文字对话，省去“先找网络、再上传材料”的步骤，也避免数据离开设备；因此断网环境或处理敏感材料的 Android 用户会在需要即时对话时选择它。</p>
       </article>
       <article class="product-panel product-panel-question">
         <span class="field-k">还不能轻易下结论的地方</span>
         <h3>真正值得继续追问的矛盾</h3>
-        <p>公开补证：追踪项目文档、issue 和 discussion，确认谁在何种强场景部署、替代了什么旧流程。</p>
+        <p>追踪 TensorFold 公开代码仓库 仓库的 Android 相关 issue、discussion 与 release 说明，确认是否有用户报告在手机上实际加载模型并完成离线对话，以及其替代的旧流程。</p>
       </article>
     </div>
 
     <div class="product-audiences">
       <div class="field field-take">
         <span class="field-k">如果你正在做这项工作</span>
-        <p><strong>值得试用</strong>。用户要完成的任务是：网络受限环境下的用户、隐私敏感场景对话用户；现有材料尚未说明，用户相较原有做法为什么会选择它。</p>
+        <p><strong>值得试用</strong>。推断：相较云端聊天，TensorFold 把模型推理放在手机 GPU（Vulkan）本地完成，用户无需联网即可发起语音或文字对话，省去“先找网络、再上传材料”的步骤，也避免数据离开设备；因此断网环境或处理敏感材料的 Android 用户会在需要即时对话时选择它。</p>
       </div>
       <div class="field">
         <span class="field-k">怎样切入 / 可以借走什么</span>
@@ -124,9 +124,9 @@
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它试图帮助用户完成：“Android 用户在离线或隐私敏感场景下打开 TensorFold App，通过语音或文字与运行在手机 GPU（Vulkan）上的 Qwen4-35B 模型对话，全部推理在设备本”。公开用户材料同时记录了痛点或既有替代行为，价值结构已有依据。</p></div>
-        <div><span class="field-k">工作流推理</span><p>用户要完成的任务是：网络受限环境下的用户、隐私敏感场景对话用户；现有材料尚未说明，用户相较原有做法为什么会选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>公开补证：追踪项目文档、issue 和 discussion，确认谁在何种强场景部署、替代了什么旧流程。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决 Android 用户在断网或隐私敏感场景下无法使用云端对话、又不愿上传材料的需求；公开材料显示 TensorFold 引擎可在本地 GPU 直接运行模型，结构推理下交付路径可确定，但 Android 端用户痛点与采用行为尚无直接记录。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较云端聊天，TensorFold 把模型推理放在手机 GPU（Vulkan）本地完成，用户无需联网即可发起语音或文字对话，省去“先找网络、再上传材料”的步骤，也避免数据离开设备；因此断网环境或处理敏感材料的 Android 用户会在需要即时对话时选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 TensorFold 公开代码仓库 仓库的 Android 相关 issue、discussion 与 release 说明，确认是否有用户报告在手机上实际加载模型并完成离线对话，以及其替代的旧流程。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -134,28 +134,28 @@
             <span class="field-k">01 · 价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它试图帮助用户完成：“Android 用户在离线或隐私敏感场景下打开 TensorFold App，通过语音或文字与运行在手机 GPU（Vulkan）上的 Qwen4-35B 模型对话，全部推理在设备本”。公开用户材料同时记录了痛点或既有替代行为，价值结构已有依据。</p>
+          <p>它解决 Android 用户在断网或隐私敏感场景下无法使用云端对话、又不愿上传材料的需求；公开材料显示 TensorFold 引擎可在本地 GPU 直接运行模型，结构推理下交付路径可确定，但 Android 端用户痛点与采用行为尚无直接记录。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">02 · 共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开代码仓库记录为 155 个收藏、9 个复刻；这说明社区注意到它，但不足以证明目标用户会持续使用或付费。</p>
+          <p>公开材料只显示 TensorFold 是面向 Mac、GPU 与集群的开源推理引擎，未出现 Android 端用户评价、下载量或持续使用记录，无法判断目标用户是否已形成使用共识。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">03 · 模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>付钱的人尚未核验：未见付费主体、定价或单位经济；这是模式缺口，不是需求不存在。</p>
+          <p>App 为 AGPL-3.0、引擎为 Apache 2.0，公开材料未见定价页、付费主体或单位经济；钱可能来自个人订阅、企业授权或开源赞助，这是判断而非已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">04 · 求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>交付能否确定发生、以及人工/安全边界，尚缺可复现的公开证据。</p>
+          <p>公开材料未提供 Android 端 Vulkan 推理的可复现实测、模型加载与语音输入的实际交付记录，也未说明安全与人工边界，承诺能否确定性交付尚缺证据。</p>
         </article>
       </div>
     </details>
@@ -178,7 +178,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-14。未发现仅限该覆盖范围。 · 2026-12-14</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-16。未发现仅限该覆盖范围。 · 2026-12-16</p>
       </div>
     </div>
   </section>
@@ -205,11 +205,6 @@
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://github.com/ThinkOffApp/tensorfold-android" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">github.com</span>
-        <span class="row-desc">开源信息 · Android 用户在离线或隐私敏感场景下打开 TensorFold App，通过语音或文字与运行在手机 GPU（Vulkan）上的 Qwen4-35B 模型对话，全部推理在设备本地完成，不依赖网络也不按量付费，数据不出设备。</span>
-        <span class="row-tail">2026-12-08</span>
-      </div></a></li>
       <li><a href="https://tensorfold.dev/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">tensorfold.dev</span>
         <span class="row-desc">用户痛点</span>
@@ -224,6 +219,11 @@
         <span class="row-name">tensorfold.ai</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://github.com/ThinkOffApp/tensorfold-android" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">github.com</span>
+        <span class="row-desc">开源信息 · Android 用户在离线或隐私敏感场景下打开 TensorFold App，通过语音或文字与运行在手机 GPU（Vulkan）上的 Qwen4-35B 模型对话，全部推理在设备本地完成，不依赖网络也不按量付费，数据不出设备。</span>
+        <span class="row-tail">2026-12-08</span>
       </div></a></li>
     </ul>
   </section>
@@ -264,7 +264,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=%E9%80%9A%E7%94%A8%E5%8A%A9%E6%89%8B">
-        通用助手 共 161 个 →
+        通用助手 共 183 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -356,7 +356,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3609 个案例 · 178 份生意判断</span>
+    <span>3858 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-16</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

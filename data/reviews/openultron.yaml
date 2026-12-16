@@ -126,3 +126,49 @@
   usage_reason_en: 'The task is: personal daily voice interaction, information lookup in weak-network
     or offline settings Public materials do not yet explain why users choose this product over their existing
     approach.'
+- id: req-full-openultron-2026-12-16
+  project_slug: openultron
+  level: full
+  reviewed_at: '2026-12-16T10:34:07Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是隐私敏感或弱网 PC 用户用语音完成问答、查资料与系统指令的需求，痛点是云端助手需上传语音、依赖联网与订阅。公开材料给出离线唤醒词、免费模型与本地 Ollama 回退的交付闭环，属工作流结构推理，尚无用户抱怨或采用数据。
+    evidence_ids:
+    - ev-8462ac4d4616264e
+    - ev-bac4b05fd925600e
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有项目自述与聚合站描述，未见用户评价、issue 讨论或持续使用记录；社区关注度不能证明目标用户会长期留在工作流里。
+    evidence_ids:
+    - ev-df06303bb8eabf86
+    - ev-8462ac4d4616264e
+  - gate: model
+    status: insufficient
+    reason: 产品宣称 $0 免订阅，免费模型与本地回退意味着直接付费路径不清；可能的付费方是 to C 用户或 to VC 融资，属判断而非已验证事实，存在每日优鲜风险。
+    evidence_ids:
+    - ev-8462ac4d4616264e
+  - gate: truth
+    status: insufficient
+    reason: 产品声称可执行 PC、浏览器、桌面控制、Gmail 与屏幕读取等动作，但公开材料未给出部署文档、可复现实测或安全与人工边界说明，交付确定性尚缺证据。
+    evidence_ids:
+    - ev-bac4b05fd925600e
+  next_validation: 追踪 OpenUltron 仓库的 issue、discussion 与 README 部署文档，确认是否有用户报告实际部署场景、替代的旧流程及桌面控制类动作的交付结果。
+  market: ''
+  job: 在意隐私或处于弱网/离线环境的 PC 用户，在桌面前对着电脑说话，处理问答、查资料、提醒与系统指令等日常任务，要拿到一段本地语音回复而不把语音上传云端。
+  job_en: Privacy-conscious or offline/weak-network PC users speak to their desktop to handle Q&A, lookups,
+    reminders and system commands, expecting a local voice reply without uploading audio to the cloud.
+  pain: 公开材料显示产品主打离线唤醒词、免费模型与本地 Ollama 回退，指向的痛点是云端语音助手需上传语音、依赖订阅与联网；但公开证据未给出用户抱怨、频率或不采用的具体代价，痛点强度属工作流结构推理。
+  pain_en: Public materials emphasize offline wake word, free models and local Ollama fallback, implying
+    the pain of cloud assistants requiring audio upload, subscriptions and connectivity; no user complaints,
+    frequency or cost of not solving is published, so pain intensity is a workflow inference.
+  current_alternative: 公开材料未直接记录用户现有做法；从产品定位推断，替代对象是云端语音助手（需联网与订阅）以及手动键盘操作。
+  current_alternative_en: Public materials do not record current user practice; inferred alternatives
+    are cloud voice assistants requiring connectivity and subscription, plus manual keyboard operation.
+  usage_reason: 推断：相较云端助手，离线唤醒词让语音不必上传，免费模型与本地 Ollama 回退让断网或不想付费时仍能触发并得到回复，减少联网与订阅依赖这一步；隐私敏感或弱网用户会因此选择它。
+  usage_reason_en: 'Inference: versus cloud assistants, the offline wake word avoids uploading audio,
+    and free models with local Ollama fallback let users trigger and receive replies when offline or unwilling
+    to pay, removing the connectivity and subscription step; privacy-sensitive or weak-network users would
+    choose it for that.'

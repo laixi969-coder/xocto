@@ -82,3 +82,55 @@
   usage_reason: 用户要完成的任务是：使用 AI 编码代理的全栈或后端工程师；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: full-stack or backend engineers using AI coding agents Public materials
     do not yet explain why users choose this product over their existing approach.'
+- id: req-full-claude-ready-2026-12-16
+  project_slug: claude-ready
+  level: full
+  reviewed_at: '2026-12-16T10:30:37Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的需求是让编码代理在具体仓库内按项目规则与权限边界工作；痛点是 CLAUDE.md、分模块规则与钩子需逐仓库手写维护，缺失时代理误改文件、越权执行命令，工程师需反复纠正。此为工作流结构推理，公开材料仅有产品说明，无用户抱怨或采用数据。
+    evidence_ids:
+    - ev-df1e4e66b7088919
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从 154 升至 180 且持续增长，说明开发者社区注意到该工具，但收藏与关注属规模信号，不能证明目标工程师已将其留在工作流或持续使用；公开材料缺少 issue、讨论或使用反馈。
+    evidence_ids:
+    - ev-df1e4e66b7088919
+    - ev-d2b96a0832c8c645
+  - gate: model
+    status: insufficient
+    reason: 这是开源仓库，公开材料未给出定价、付费主体或商业路径；可能由使用 Claude Code 的团队以自用或内部工具方式采用，也可能仅靠社区维护，属判断而非已验证事实，不反推需求不存在。
+    evidence_ids:
+    - ev-df1e4e66b7088919
+  - gate: truth
+    status: insufficient
+    reason: 产品承诺一次命令生成可直接提交的配置，但公开材料未提供生成结果的可复现样例、对多语言仓库的适配范围，以及权限与钩子误配时的安全边界说明，交付确定性尚缺公开证据。
+    evidence_ids:
+    - ev-df1e4e66b7088919
+  next_validation: 追踪该仓库的 README 与 issue/discussion，收集生成配置的实际样例、用户反馈与失败案例，确认它在哪些仓库类型上被采用及替代了何种手写流程。
+  market: ''
+  job: 已接入 Claude Code 的全栈或后端工程师在接手或初始化一个仓库时，需要让编码代理理解项目结构、模块边界与可执行命令，并限制其可触碰的文件与命令范围，从而让代理在该仓库内安全、可预期地改代码。
+  job_en: Full-stack or backend engineers already using Claude Code, when onboarding or initializing a
+    repository, need the coding agent to understand the project layout, module boundaries and runnable
+    commands, and to be constrained in which files and commands it may touch, so the agent can change
+    code safely and predictably.
+  pain: 公开材料只给出产品说明，未直接呈现用户抱怨；从工作流结构推断：CLAUDE.md、按模块划分的规则、权限与钩子需逐仓库手写并随代码演进维护，缺失时代理会误改无关文件、执行越权命令或反复询问上下文，工程师需在每次会话中重复纠正，这是持续性的摩擦而非一次性配置。
+  pain_en: 'Public materials give only the product description, not user complaints; by workflow inference:
+    CLAUDE.md, scoped rules, permissions and hooks must be hand-written per repository and maintained
+    as code evolves, and without them the agent edits unrelated files, runs over-broad commands or repeatedly
+    asks for context, forcing engineers to re-correct it every session — recurring friction, not a one-off
+    setup.'
+  current_alternative: 当前替代是工程师手写并提交 CLAUDE.md 与 settings 权限配置、复制其他仓库的模板、或在会话中口头纠正代理；公开材料未说明这些做法的实际使用比例与失败率。
+  current_alternative_en: The current alternative is engineers hand-writing and committing CLAUDE.md and
+    settings permissions, copying templates from other repositories, or correcting the agent verbally
+    in-session; public materials do not show how widely these are used or how often they fail.
+  usage_reason: 推断：相较手写模板，它在仓库根目录一次读取目录结构与现有文件后直接产出 CLAUDE.md、按模块划分的规则、权限与钩子，省去逐文件梳理项目并手写约束的步骤，并让权限边界随仓库结构生成而非凭记忆填写；因此正在接入
+    Claude Code、需要快速给代理划定安全边界的工程师会在初始化或接手仓库时选择它。
+  usage_reason_en: 'Inference: versus hand-written templates, it reads the directory structure and existing
+    files once at the repo root and emits CLAUDE.md, scoped rules, permissions and hooks directly, removing
+    the step of surveying the project file by file and hand-writing constraints, and deriving permission
+    boundaries from the repo layout rather than memory; engineers wiring up Claude Code who need to draw
+    a safe boundary for the agent quickly would choose it when initializing or taking over'

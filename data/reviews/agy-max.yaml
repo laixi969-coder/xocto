@@ -43,3 +43,49 @@
     consolidates multi-account, proxy, and quota views into one panel, cutting switching steps and context
     loss; heavy multi-account users or developers in restricted networks would choose it, but no retention
     or repeat-use evidence confirms a long-term workflow yet.
+- id: req-full-agy-max-2026-12-16
+  project_slug: agy-max
+  level: full
+  reviewed_at: '2026-12-16T10:29:09Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开材料仅证明官方 Antigravity 免费提供桌面端、IDE、CLI 与 SDK，未披露多账号、代理或配额查看的缺失；所声称的切换痛点缺少用户抱怨或替代行为证据，产品功能拼合不能替代痛点事实，价值刚性不足。
+    evidence_ids:
+    - ev-98ef2cd33251fe80
+    - ev-773ffe07ce022434
+    - ev-3d258337d74167d9
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 Antigravity Max 开源仓库 issue 与 discussion 区是否出现多账号、代理或配额场景的具体用户反馈，以及是否出现企业部署或付费插件分叉。
+  market: ''
+  job: 同时使用多个 Google Antigravity 2.0 账号、或处于网络受限环境的开发者，在 AI 辅助编程过程中需要集中管理账号、配置代理、查看配额并切换 Codex 风格工作流，以完成代码生成与验证任务。
+  job_en: Developers using multiple Google Antigravity 2.0 accounts or working under network restrictions
+    need to centrally manage accounts, configure proxies, monitor quotas, and switch to Codex-style workflows
+    during AI-assisted coding to complete code generation and verification tasks.
+  pain: 公开材料仅说明 Antigravity 官方提供免费桌面端、IDE、CLI 与 SDK，未披露多账号并行、无 TUN 代理或集中配额查看的缺失；因此“在官方面板、系统代理与多标签间反复切换”的痛点缺少公开事实支撑，属于产品功能描述而非用户抱怨证据。
+  pain_en: Public materials only state that Antigravity is free across desktop, IDE, CLI, and SDK, and
+    do not disclose the absence of multi-account parallelism, no-TUN proxy, or centralized quota visibility;
+    the claimed pain of juggling the official panel, system proxy, and tabs lacks public factual support
+    and is product description rather than user complaint evidence.
+  current_alternative: 公开证据显示官方 Antigravity 本身免费提供桌面端、IDE、CLI 与 Python SDK，开发者可直接使用官方多形态客户端；材料中未出现用户手动切换账号、系统代理或记录配额的公开替代行为记录。
+  current_alternative_en: Public evidence shows official Antigravity is free across desktop, IDE, CLI,
+    and Python SDK, so developers can use the official multi-form clients directly; the materials contain
+    no public record of users manually switching accounts, using system proxies, or tracking quotas.
+  usage_reason: （推断）若用户确有多账号或受限网络场景，Antigravity Max 通过统一面板减少切换步骤；但公开材料未提供用户反馈、客户案例或使用数据证明该场景真实存在，且官方已免费覆盖主要工作流，因此选择理由目前仅停留在功能拼合层面。
+  usage_reason_en: (Inferred) If users truly face multi-account or restricted-network scenarios, Antigravity
+    Max could reduce switching steps via a unified panel; however, public materials provide no user feedback,
+    customer cases, or usage data proving the scenario exists, and the official product already covers
+    the main workflow for free, so the reason to choose it remains at the level of feature bundling.

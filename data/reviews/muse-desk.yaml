@@ -113,3 +113,55 @@
   usage_reason: 用户要完成的任务是：AI 产品多账号管理；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: AI product multi-account management Public materials do not yet explain
     why users choose this product over their existing approach.'
+- id: req-full-muse-desk-2026-12-16
+  project_slug: muse-desk
+  level: full
+  reviewed_at: '2026-12-16T10:33:33Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多 Muse AI 账号并行操作时反复登录、切换浏览器配置文件与会话不同步的痛点；公开仓库定位为多账号桌面管理器，可还原输入（登录态与会话）—动作（一键切换、状态同步）—交付（统一可用工作区）闭环，属工作流结构推理，尚无用户抱怨或案例佐证痛点强度。
+    evidence_ids:
+    - ev-3cc27374d4d498ac
+    - ev-deaf80a1655f4b82
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从 74 升至 115，说明开发者社区持续关注，但收藏与关注只属规模信号，不能证明目标用户已持续使用或形成共识；缺少 issue、discussion 或用户评价说明谁在何种场景采用。
+    evidence_ids:
+    - ev-3cc27374d4d498ac
+    - ev-deaf80a1655f4b82
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或收入路径，开源仓库本身不构成付费证据；这是商业证据缺口，不反推需求不存在，买方可能是个人用户或小团队运营者，属判断而非已验证事实。
+    evidence_ids:
+    - ev-3cc27374d4d498ac
+  - gate: truth
+    status: insufficient
+    reason: 产品说明称支持一键切换与状态同步，但缺少部署文档、可复现实测或 issue 记录来确认交付是否稳定发生，以及多账号登录态同步的安全与人工边界如何处理。
+    evidence_ids:
+    - ev-3cc27374d4d498ac
+    - ev-7212271754bdaa10
+  next_validation: 追踪 muse-desk 仓库的 README、issue 与 discussion，确认实际部署方式、用户报告的多账号切换场景及是否出现付费或赞助路径。
+  market: ''
+  job: 同时运营多个 Muse AI 账号的用户（如内容创作者、AI 工具重度使用者或小团队运营者）在需要并行处理多个账号的会话与登录状态时，打开 MuseDesk 桌面端，把各账号的登录态与会话集中到一个界面，完成一键切换与状态同步，得到即时可用的多账号工作区。
+  job_en: Users who operate several Muse AI accounts at once (content creators, heavy AI-tool users, small-team
+    operators) open the MuseDesk desktop app when they need to work across multiple accounts' sessions
+    and login states, consolidating each account's login state and session into one interface to switch
+    and sync instantly, ending with an immediately usable multi-account workspace.
+  pain: 公开材料只给出产品定位（多账号桌面管理器），未提供用户抱怨或案例；从工作流结构推断，痛点是多账号并行时反复重新登录、在多个浏览器配置文件或隐身窗口间切换、会话状态不同步，导致每次切换都要重走登录与上下文恢复步骤。
+  pain_en: Public materials give only the product positioning (a multi-account desktop manager) with no
+    user complaints or cases; inferred from workflow structure, the pain is that running accounts in parallel
+    forces repeated re-login, switching among browser profiles or incognito windows, and out-of-sync sessions,
+    so every switch repeats login and context-restoration steps.
+  current_alternative: 公开材料未说明现有替代方式；按常见做法推断，用户目前依赖多个浏览器配置文件、隐身窗口、不同浏览器或手动登出再登录来隔离并切换 Muse AI 账号。
+  current_alternative_en: Public materials do not describe current alternatives; by common practice, users
+    likely rely on multiple browser profiles, incognito windows, separate browsers, or manual logout/login
+    to isolate and switch Muse AI accounts.
+  usage_reason: 推断：相较手动切换浏览器配置文件或反复登录，MuseDesk 把各账号登录态与会话保存在桌面端并支持一键切换与状态同步，省去每次切换时的重新登录和上下文恢复步骤；因此需要频繁在多个
+    Muse AI 账号间往返的用户会在并行操作场景下选择它。
+  usage_reason_en: 'Inference: compared with manually switching browser profiles or re-logging in, MuseDesk
+    keeps each account''s login state and session in the desktop app and supports one-click switching
+    and state sync, removing the re-login and context-restoration step on every switch; users who frequently
+    move between several Muse AI accounts would therefore choose it in parallel-operation scenarios.'

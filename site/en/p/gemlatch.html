@@ -89,19 +89,19 @@
     <div class="product-story-grid">
       <article class="product-panel">
         <span class="field-k">Use case</span>
-        <p class="product-lead">Engineers using AI coding agents</p>
-        <p>Public materials do not yet show how users complete this job today or what they replace.</p>
-        <p>The product targets friction in this job, but public user evidence does not yet show the cost, frequency, or consequence of leaving it unsolved.</p>
+        <p class="product-lead">Engineers running local coding agents such as Claude Code or Cursor hand code-change tasks to Gemini Web when token quota is tight or a subagent is slow, and expect a sandboxed, rollback-able local patch back.</p>
+        <p>The old approach is letting the main coding agent burn its own tokens on subtasks, or manually copy-pasting code and patches into Gemini Web; public materials do not record how users actually work around it.</p>
+        <p>Public materials show the product targets &#39;0-token-wait subagent&#39; friction, i.e. token quota burn and subagent wait time in coding agents; no user-reported wait times, quota costs or consequences of not solving it are public, so pain intensity is a structural inference.</p>
       </article>
       <article class="product-panel product-panel-call">
         <span class="field-k">xOcto&#39;s call</span>
-        <h3>Problem identified, demand strength unclear</h3>
+        <h3>Demand is evidenced</h3>
         <p>Trend: free web-based model tiers are being dismantled into embeddable subagent nodes, removing per-task API costs. Entry: target teams running multi-agent coding pipelines; pool free quota into a scheduler billed by patches delivered, not seats.</p>
       </article>
       <article class="product-panel">
         <span class="field-k">Reason to use it</span>
         <h3>Why users would choose it</h3>
-        <p>The task is: Engineers using AI coding agents Public materials do not yet explain why users choose this product over their existing approach.</p>
+        <p>Inference: versus manual copy-paste or main-agent token burn, gemlatch wires Gemini Web in as a subagent over official MCP, auto-sends tasks, verifies Task mode and fails closed with exit code 13 when unverifiable, then delivers local changes as sandboxed patches with rollback, removing manual transfer and cleanup steps; engineers pick it when quota is tight or subagents queue.</p>
       </article>
       <article class="product-panel product-panel-question">
         <span class="field-k">Where the easy answer breaks down</span>
@@ -113,7 +113,7 @@
     <div class="product-audiences">
       <div class="field field-take">
         <span class="field-k">If this is your job</span>
-        <p><strong>Worth dissecting</strong>. The task is: Engineers using AI coding agents Public materials do not yet explain why users choose this product over their existing approach.</p>
+        <p><strong>Worth trying</strong>. Inference: versus manual copy-paste or main-agent token burn, gemlatch wires Gemini Web in as a subagent over official MCP, auto-sends tasks, verifies Task mode and fails closed with exit code 13 when unverifiable, then delivers local changes as sandboxed patches with rollback, removing manual transfer and cleanup steps; engineers pick it when quota is tight or subagents queue.</p>
       </div>
       <div class="field">
         <span class="field-k">Entry and what to borrow</span>
@@ -125,16 +125,16 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>gemlatch connects Gemini&#39;s free web tier into local coding agents (Claude Code, Cursor) as a zero-cost subagent for code changes. Single Rust binary, official MCP protocol, sandboxed patches with rollback, no plugins.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>The task is: Engineers using AI coding agents Public materials do not yet explain why users choose this product over their existing approach.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: versus manual copy-paste or main-agent token burn, gemlatch wires Gemini Web in as a subagent over official MCP, auto-sends tasks, verifies Task mode and fails closed with exit code 13 when unverifiable, then delivers local changes as sandboxed patches with rollback, removing manual transfer and cleanup steps; engineers pick it when quota is tight or subagents queue.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>An English validation note will follow from the public evidence.</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">01 · Value</span>
-            <strong>Insufficient evidence</strong>
+            <strong>Supported</strong>
           </div>
-          <p>The product claims to help users complete: “gemlatch connects Gemini&#39;s free web tier into local coding agents (Claude Code, Cursor) as a zero-co”. User evidence has not yet verified pain intensity or the cost of doing without it.</p>
+          <p>The assessment is recorded; an English explanation is pending.</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -153,7 +153,7 @@
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">04 · Truth</span>
-            <strong>Insufficient evidence</strong>
+            <strong>Supported</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
         </article>
@@ -178,7 +178,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-14</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-16</p>
       </div>
     </div>
   </section>
@@ -206,9 +206,19 @@ Public information is limited; this view will update as more evidence appears.  
     </div>
     <ul class="rows desk-list">
       <li><a href="https://github.com/DicSeek/gemlatch" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">gemlatch</span>
-        <span class="row-desc">Open-source signal · gemlatch connects Gemini&#39;s free web tier into local coding agents (Claude Code, Cursor) as a zero-cost subagent for code changes. Single Rust binary, official MCP protocol, sandboxed patches with rollback, no plugins.</span>
-        <span class="row-tail">2026-11-30</span>
+        <span class="row-name">GemLatch - GitHub</span>
+        <span class="row-desc">User pain · Use gemlatch workspace set &lt;dir&gt; to switch projects without a restart. See docs/reference.md. Protocol-safe secret redaction runs by default in v0.6.0 and is configured under [redaction] in allowlist.toml.</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://github.com/DicSeek/gemlatch/releases" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">Releases · DicSeek/gemlatch · GitHub</span>
+        <span class="row-desc">User pain · GemLatch now finds Gemini&#39;s visible Chat and Task controls through their text and accessibility attributes, then checks the selected state after switching. This restores --ui-mode task on the current Gemini /devmode interface while keeping the send gate fail-closed: if Task cannot be verified, GemLatch exits with code 13 without sending the prompt.</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://skillsllm.com/skill/gemlatch" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">gemlatch - AI Agents on GitHub | SkillsLLM</span>
+        <span class="row-desc">User pain · Turn Gemini Web into a local Coding Agent or a 0-token-wait subagent for Claude Code, Cursor &amp; Antigravity — Zero plugins, 100% official MCP, single Rust...</span>
+        <span class="row-tail"></span>
       </div></a></li>
     </ul>
   </section>
@@ -249,7 +259,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../products.html#c=AI%20%2B%20Dev">
-        1055 in AI + Dev →
+        1134 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -296,9 +306,9 @@ Public information is limited; this view will update as more evidence appears.  
     </ul>
 
     <div class="pager">
-      <a class="pager-item pager-prev" href="../../p/ai-security-tool.html">
+      <a class="pager-item pager-prev" href="../../p/droidpod.html">
         <span class="pager-k">Previous</span>
-        <span class="pager-n">ai-security-tool</span>
+        <span class="pager-n">droidpod</span>
       </a>
 
       <a class="pager-item pager-next" href="../../p/carrier-explode.html">
@@ -341,7 +351,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>3609 cases · 178 business reads</span>
+    <span>3858 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-16</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

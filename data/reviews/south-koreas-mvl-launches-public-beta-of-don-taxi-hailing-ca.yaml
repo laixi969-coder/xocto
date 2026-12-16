@@ -40,3 +40,47 @@
   usage_reason_en: 'Inference: passengers can request a ride through existing text or an assistant without
     downloading or registering an app, while drivers pay a fixed monthly subscription that may be easier
     to budget than per-ride commissions, so ad-hoc riders and price-sensitive drivers may choose it.'
+- id: req-full-south-koreas-mvl-launches-public-beta-of-don-taxi-hailing-ca-2026-12-16
+  project_slug: south-koreas-mvl-launches-public-beta-of-don-taxi-hailing-ca
+  level: full
+  reviewed_at: '2026-12-16T10:35:18Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决临时出行者需先安装应用才能叫车的痛点，但公开证据仅有产品功能描述，无用户痛点、旧流程或采用行为；现有证据均为词典、百科与通用 AI 介绍，无法支撑需求刚性。
+    evidence_ids:
+    - ev-1a296ec12783e7b9
+    - ev-7c987aeb622ee900
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Don Taxi 官方公开测试页面或 MVL 官方公告，核验短信与 AI 助手叫车的派单、支付流程及司机订阅的实际交付结果。
+  market: ''
+  job: 乘客在街头或临时出行时，用短信或 AI 助手输入目的地叫出租车，无需安装应用；出租车司机通过订阅平台接收并完成订单。
+  job_en: Passengers needing an ad-hoc ride text or use an AI assistant to hail a taxi without installing
+    an app, while drivers subscribe to a platform to receive and complete requests.
+  pain: 公开材料未提供任何乘客或司机的痛点证据：没有用户反馈、抱怨或旧流程描述，只有产品功能说明。临时出行者是否因下载注册而流失、司机是否因抽成而困扰，均无公开事实支撑。
+  pain_en: 'No public evidence of passenger or driver pain is provided: there is no user feedback, complaint,
+    or description of the old workflow, only product feature descriptions. Whether ad-hoc riders drop
+    off at download/registration or whether drivers are burdened by commissions is unsupported by public
+    facts.'
+  current_alternative: 公开材料未记录乘客当前如何叫车（如 Kakao T 等应用、路边招手、电话叫车），也未记录司机当前如何接单；这些替代方式属于行业常识推断，而非本项目证据。
+  current_alternative_en: Public materials do not document how passengers currently hail taxis (e.g.,
+    Kakao T and similar apps, street hailing, phone dispatch) or how drivers currently receive requests;
+    these alternatives are industry common sense, not project evidence.
+  usage_reason: 推断：若短信或 AI 助手入口能省去下载注册步骤，临时出行者可能选择它；司机若认为固定月费比按单抽成更易核算，也可能订阅。但公开材料未说明派单、支付与履约如何完成，无法确认这一选择理由成立。
+  usage_reason_en: 'Inference: if a text or AI-assistant entry point removes the download-and-register
+    step, ad-hoc riders might choose it; drivers might subscribe if a flat monthly fee is easier to budget
+    than per-ride commissions. But public materials do not explain how dispatch, payment, and fulfillment
+    work, so this rationale cannot be confirmed.'

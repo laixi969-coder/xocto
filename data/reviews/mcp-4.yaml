@@ -117,3 +117,53 @@
   usage_reason: 用户要完成的任务是：数据分析师、研究人员、记者；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: data analysts, researchers, journalists Public materials do not yet explain
     why users choose this product over their existing approach.'
+- id: req-full-mcp-4-2026-12-16
+  project_slug: mcp-4
+  level: full
+  reviewed_at: '2026-12-16T10:33:06Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是从 INE 官方统计中定位指标表并取回结构化数据的需求，痛点是表号与口径易错、手工下载整理繁琐；公开说明显示其以自然语言调用 INE 公开 API 完成检索与取数，交付路径可确定，但痛点强度属工作流结构推理，缺用户反馈佐证。
+    evidence_ids:
+    - ev-37e26032fdb237a1
+    - ev-07e208baa92d7f87
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从 279 升至 320，说明开发者社区持续关注该 MCP 服务器，但收藏与关注只反映关注度，公开材料没有部署案例、issue 讨论或用户评价证明分析师与记者已将其留在工作流中。
+    evidence_ids:
+    - ev-37e26032fdb237a1
+    - ev-07e208baa92d7f87
+  - gate: model
+    status: insufficient
+    reason: 这是西班牙国家统计局官方开源项目，公开材料未见定价、授权或采购信息；可能的付费方是使用 INE 数据的机构与媒体，但属判断而非已验证事实，开源免费路径下商业模式尚不清晰。
+    evidence_ids:
+    - ev-37e26032fdb237a1
+  - gate: truth
+    status: insufficient
+    reason: 公开材料只给出产品定位与收藏数，未见部署文档、可复现实测或 issue 记录来确认取数结果与 INE 官方口径一致，也未说明数据更新滞后与人工核对边界。
+    evidence_ids:
+    - ev-37e26032fdb237a1
+    - ev-07e208baa92d7f87
+  next_validation: 追踪 es-ine/mcp 仓库的 issue 与 discussion 及 README 部署文档，确认实际部署场景、取数结果与 INE 官方口径的一致性及维护活跃度。
+  market: ''
+  job: 数据分析师、研究人员或记者在撰写西班牙人口、经济或社会议题的报道与分析时，需要从 INE 官方统计中定位具体指标表、取回结构化数据并核对口径，通常是在 AI 助手对话中直接提问完成检索与取数。
+  job_en: A data analyst, researcher or journalist writing about Spanish demographic, economic or social
+    topics needs to locate the specific INE indicator table, retrieve structured figures and check definitions,
+    typically by asking inside an AI assistant session.
+  pain: INE 官方统计分散在大量指标表与电子表格中，需先找到正确表格、再下载并手工整理，口径与表号容易弄错；公开材料只说明产品接入官方 API，未提供用户抱怨或错误率数据，痛点强度属工作流结构推理。
+  pain_en: INE statistics are spread across many indicator tables and spreadsheets, so users must first
+    find the right table, then download and reshape it by hand, with real risk of picking the wrong table
+    or definition; public materials only describe the API integration, so pain intensity is a workflow-structure
+    inference.
+  current_alternative: 现有做法是手动浏览 INE 网站表格、下载电子表格后在本地整理，或自行编写调用 INE 公开 API 的脚本；公开材料未记录用户对这些做法的具体反馈。
+  current_alternative_en: Today users browse INE web tables manually, download spreadsheets and reshape
+    them locally, or write their own scripts against the INE public API; public materials record no user
+    feedback on these practices.
+  usage_reason: 推断：相较手动翻表与自写脚本，该服务器把自然语言提问直接映射为 INE API 的检索与取数动作，省去定位表号、下载和格式转换这几步，因此已在 AI 助手中工作、需要可引用官方口径数据的分析师与记者会在写稿或做初步分析时选择它。
+  usage_reason_en: 'Inference: versus manual table browsing and self-written scripts, the server maps
+    a natural-language question directly to INE API search and retrieval, removing the steps of locating
+    table codes, downloading and reformatting, so analysts and journalists already working in an AI assistant
+    who need citable official figures would pick it when drafting or doing preliminary analysis.'

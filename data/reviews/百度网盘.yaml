@@ -71,3 +71,50 @@
   usage_reason_en: 'The task is: 百度网盘 makes files that have sat for years askable and summarizable. Monthly
     actives: 101 million. Public materials do not yet explain why users choose this product over their
     existing approach.'
+- id: req-full-百度网盘-2026-12-16
+  project_slug: 百度网盘
+  level: full
+  reviewed_at: '2026-12-16T10:36:34Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是网盘中沉睡文件难以被找回和读懂的需求：旧做法依赖记忆文件名与目录层级，找不到就要反复翻找或重新生成。产品以自然语言问答和总结直接作用于已存文件，交付路径清晰；此为工作流结构推理，公开材料未含用户抱怨原文。
+    evidence_ids:
+    - ev-17a00b3f112ecb84
+  - gate: consensus
+    status: insufficient
+    reason: 公开证据仅有月活约1.01亿、环比-1.35%的采用规模数据，可说明有人使用，但未区分该AI问答功能的使用占比，也缺少持续使用、留存或用户评价，无法确认共识落在该功能上。
+    evidence_ids:
+    - ev-17a00b3f112ecb84
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露该功能的定价、会员权益划分或付费转化，钱可能来自个人订阅或企业版，这是判断而非已验证事实；月活规模不能替代付费路径证据。
+    evidence_ids:
+    - ev-17a00b3f112ecb84
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明问答与总结的准确率、对超大文件与多格式的支持边界，以及隐私与人工复核机制，交付能否稳定发生缺少可复现证据。
+    evidence_ids:
+    - ev-17a00b3f112ecb84
+  next_validation: 追踪百度网盘官网会员权益与定价页，确认AI问答/总结是否列为付费功能及对应价格档位。
+  market: ''
+  job: 个人或小团队在网盘里长期堆积了大量文档、照片与备份，需要找回某份文件或弄清其中内容时，用自然语言提问并让系统总结，而不必逐层翻目录、下载后本地打开。
+  job_en: Individuals or small teams with years of accumulated documents, photos and backups in cloud
+    storage need to locate a specific file or understand its contents by asking in natural language and
+    getting a summary, instead of drilling through folders, downloading and opening files locally.
+  pain: 公开材料只给出产品定位与月活规模，未提供用户抱怨原文；从任务结构推断，痛点是文件沉睡后检索依赖记忆中的文件名与目录层级，找不到就只能反复翻找或重新生成，且大文件下载后本地阅读成本高。
+  pain_en: Public materials give only positioning and MAU, with no user complaints; inferred from task
+    structure, the pain is that once files go dormant, retrieval depends on remembering filenames and
+    folder hierarchy, and failing that forces repeated searching or regeneration, while downloading large
+    files for local reading is costly.
+  current_alternative: 公开材料未说明现有替代；结构上可推断的旧做法是关键词搜索加目录浏览、下载到本地用办公软件打开，或把文件交给通用聊天工具另行上传处理。
+  current_alternative_en: Public materials do not describe current alternatives; structurally inferable
+    old approaches are keyword search plus folder browsing, downloading and opening in local office software,
+    or re-uploading files into a general chat tool.
+  usage_reason: 推断：相较关键词搜索与下载后本地打开，产品直接在网盘内对已存文件做问答与总结，省去回忆文件名、逐层翻目录和下载打开这几步，因此文件量大、记不清存放位置或需要快速概括长文档的用户会在找文件、读文件时选择它。
+  usage_reason_en: 'Inference: compared with keyword search and downloading to open locally, the product
+    answers questions and summarizes stored files inside the drive, removing the steps of recalling filenames,
+    browsing folders and downloading; users with large archives who cannot recall where a file sits or
+    need a quick summary of long documents would choose it when searching or reading.'

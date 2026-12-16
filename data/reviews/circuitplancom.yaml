@@ -42,3 +42,47 @@
     the schematic and provides step-by-step build guidance, reducing pin-matching and layout planning;
     electronics students and hardware prototypers without an existing tutorial would choose it, though
     recognition accuracy is unverified.'
+- id: req-full-circuitplancom-2026-12-16
+  project_slug: circuitplancom
+  level: full
+  reviewed_at: '2026-12-16T10:30:29Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决从原理图到面包板接线的转换需求，但所引证据均为建材商、电视零售、艺术院校排名与宝可梦同人等无关页面，无任何用户痛点、旧替代或采用行为可支撑价值判断。
+    evidence_ids:
+    - ev-2fc77114c991d2f7
+    - ev-e36462a50c5439e2
+    - ev-b2c3e09e8a103dd8
+    - ev-66f9249da3343693
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 circuitplan.com 官网的产品说明、示例原理图与面包板步骤输出，以及仓库 issue 或讨论，核验识别范围、步骤正确性与错误接线处理方式。
+  market: ''
+  job: 电子工程学生或硬件原型制作者拿到电路原理图后，需要把图纸转成面包板上的逐步接线动作，以完成实物搭建。
+  job_en: Electronics students or hardware prototypers with a circuit schematic need to convert the drawing
+    into step-by-step breadboard wiring actions to complete a physical build.
+  pain: 公开材料未提供任何用户痛点证据：没有学生或原型制作者关于引脚对照、接错线或排查耗时的反馈、案例或讨论，痛点只能从任务本身推测。
+  pain_en: 'The public material contains no user pain evidence: no feedback, cases, or discussions from
+    students or prototypers about pin matching, miswiring, or troubleshooting time; the pain can only
+    be inferred from the task itself.'
+  current_alternative: 公开材料未记录任何现有替代行为；按任务结构推测，用户通常对照原理图手工接线或查阅教程、视频和面包板布局图，但无证据支持。
+  current_alternative_en: No current alternative behavior is documented in the public material; by task
+    structure one would expect hand wiring from the schematic or consulting tutorials, videos, and breadboard
+    layout diagrams, but this is unsupported.
+  usage_reason: 推断：若工具能准确识别原理图并给出逐步搭建指导，可减少引脚对照与布局规划步骤，缺少现成教程的学生或原型制作者会因此选择它；但识别范围与步骤准确性均无公开证据。
+  usage_reason_en: 'Inference: if the tool accurately recognizes schematics and gives step-by-step build
+    guidance, it reduces pin-matching and layout planning, so students or prototypers without an existing
+    tutorial would choose it; however, recognition scope and step accuracy have no public evidence.'

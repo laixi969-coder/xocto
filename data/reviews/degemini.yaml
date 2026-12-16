@@ -42,3 +42,47 @@
     modules at the page level, saving the scrolling and identification step each time and restoring search
     results and document interfaces; professional users sensitive to information accuracy or preferring
     a clean interface would choose it during daily search and office work.'
+- id: req-full-degemini-2026-12-16
+  project_slug: degemini
+  level: full
+  reviewed_at: '2026-12-16T10:31:00Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决用户被平台插入的 AI 摘要干扰、无法关闭的需求，痛点具体且旧替代方式明确；这是基于扩展说明的结构推理，尚无用户抱怨或评价佐证。
+    evidence_ids:
+    - ev-da8b33d46d60a89f
+  - gate: consensus
+    status: insufficient
+    reason: 有少量开源关注度，但没有用户评价或持续使用证据，尚不能判断屏蔽需求是否形成共识。
+    evidence_ids:
+    - ev-da8b33d46d60a89f
+  - gate: model
+    status: insufficient
+    reason: 免费开源且无追踪，未披露付费路径；可能的买方是个人用户或企业 IT，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-da8b33d46d60a89f
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明屏蔽是否稳定、是否随平台改版失效，以及扩展权限与安全边界。
+    evidence_ids:
+    - ev-da8b33d46d60a89f
+  next_validation: 查看该开源仓库的 issue 与发布记录，确认屏蔽功能在平台改版后的稳定性及用户反馈。
+  market: ''
+  job: 在 Google 搜索与办公套件中工作的用户，希望屏蔽平台插入的 Gemini 与 AI Overviews，恢复原有界面以专注原始信息。
+  job_en: Users working in Google Search and office apps want to block platform-inserted Gemini and AI
+    Overviews to restore the original interface and focus on source information.
+  pain: AI 摘要占据搜索结果顶部并插入办公界面，干扰用户直接查看原始链接与文档内容，且无法在平台设置中关闭。
+  pain_en: AI summaries occupy the top of search results and are inserted into office interfaces, interfering
+    with users viewing original links and document content directly, and cannot be turned off in platform
+    settings.
+  current_alternative: 手动滚动跳过 AI 摘要、使用其他搜索引擎，或忍受界面变化。
+  current_alternative_en: Manually scrolling past AI summaries, switching to other search engines, or
+    tolerating the interface changes.
+  usage_reason: 推断：相较手动跳过，扩展直接在页面层移除 AI 摘要模块，省去每次滚动和辨认的步骤，让搜索结果与文档界面恢复原样；对信息准确性敏感或偏好简洁界面的专业用户会在日常搜索与办公时选择它。
+  usage_reason_en: 'Inference: compared with manually scrolling past, the extension removes AI summary
+    modules at the page level, saving the scrolling and identification step each time and restoring search
+    results and document interfaces; professional users sensitive to information accuracy or preferring
+    a clean interface would choose it during daily search and office work.'

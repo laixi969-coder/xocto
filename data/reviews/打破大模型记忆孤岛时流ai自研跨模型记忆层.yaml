@@ -40,3 +40,45 @@
   usage_reason_en: 'Inference: the memory layer stores context centrally and migrates it across models,
     removing re-pasting and rebuilding on each switch, so teams running or switching between multiple
     models would choose it to keep tasks going.'
+- id: req-full-打破大模型记忆孤岛时流ai自研跨模型记忆层-2026-12-16
+  project_slug: 打破大模型记忆孤岛时流ai自研跨模型记忆层
+  level: full
+  reviewed_at: '2026-12-16T10:36:24Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多模型切换时上下文丢失、需重新粘贴重建的痛点，旧替代行为可还原；此为工作流结构推理，非用户采用证据。
+    evidence_ids:
+    - ev-d671379d89090c09
+  - gate: consensus
+    status: insufficient
+    reason: 仅有自研记忆层的报道，未见客户采用、留存或使用规模，强场景存在但采用信号不足。
+    evidence_ids:
+    - ev-d671379d89090c09
+  - gate: model
+    status: insufficient
+    reason: 材料未披露定价、部署方式或买方，收费路径与商业形态不明确。
+    evidence_ids:
+    - ev-d671379d89090c09
+  - gate: truth
+    status: insufficient
+    reason: 记忆迁移的准确性、数据安全与人工确认边界均未在材料中说明。
+    evidence_ids:
+    - ev-d671379d89090c09
+  next_validation: 时流AI官方产品页或文档中关于跨模型记忆层的输入输出、部署方式与定价的说明。
+  market: ''
+  job: 使用多个大模型的团队在切换模型时，把历史对话与上下文交给记忆层保存和迁移，以延续正在进行的任务。
+  job_en: Teams using multiple large models hand historical conversations and context to a memory layer
+    to store and migrate when switching models, so ongoing tasks can continue.
+  pain: 不同模型各自保存记忆，切换后上下文丢失，需重新粘贴或重建，任务连续性被打断。
+  pain_en: Each model keeps its own memory, so switching loses context and forces re-pasting or rebuilding,
+    breaking task continuity.
+  current_alternative: 手工复制粘贴历史对话，或为每个模型单独维护提示词与文档。
+  current_alternative_en: Manually copying and pasting conversation history, or maintaining separate prompts
+    and documents for each model.
+  usage_reason: 推断：记忆层把上下文集中保存并在模型间迁移，省去切换时重新粘贴与重建这一步，因此需要多模型并行或切换的团队会在任务延续场景选择它。
+  usage_reason_en: 'Inference: the memory layer stores context centrally and migrates it across models,
+    removing re-pasting and rebuilding on each switch, so teams running or switching between multiple
+    models would choose it to keep tasks going.'

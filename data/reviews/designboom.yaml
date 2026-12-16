@@ -39,3 +39,45 @@
   usage_reason_en: 'Inference: physical dials and an e-ink display can reduce unlocking, tapping and screen
     viewing for users wanting less screen time; however, the material does not show whether voice tasks
     complete reliably or that users choose it.'
+- id: req-full-designboom-2026-12-16
+  project_slug: designboom
+  level: full
+  reviewed_at: '2026-12-16T10:30:59Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图用旋钮和电子墨水屏完成 AI 音频交互，但公开材料未说明具体任务、用户痛点或交付结果；现有免费网络电台已覆盖听音频需求，减少屏幕依赖的刚性不足。
+    evidence_ids:
+    - ev-bc256e68b210ef75
+    - ev-9a4249c4bd6f1ca6
+    - ev-5eacb4b5b5b62d6f
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 查找 Radio ga ga 官方产品页或预订页，确认是否量产、定价、支持的语音任务及交付时间。
+  market: ''
+  job: 希望减少屏幕依赖的个人用户在通勤或居家时，通过旋钮和电子墨水屏发起 AI 音频对话并获取语音回答。
+  job_en: Individuals seeking less screen time use dials and an e-ink display during commutes or at home
+    to start AI audio conversations and receive spoken answers.
+  pain: 手机屏幕持续占用注意力，语音助手常需解锁和点按；但公开材料未提供用户抱怨、采用或付费证据，痛点强度仅为推断。
+  pain_en: Phone screens continuously capture attention and voice assistants often require unlocking and
+    tapping; however, public materials provide no user complaints, adoption or payment evidence, so pain
+    intensity is inferred.
+  current_alternative: 智能手机上的语音助手、智能音箱、传统收音机，以及 radio.net、AccuRadio、iHeartRadio 等免费网络电台。
+  current_alternative_en: Voice assistants on smartphones, smart speakers, traditional radios, and free
+    internet radio services such as radio.net, AccuRadio and iHeartRadio.
+  usage_reason: 推断：物理旋钮和电子墨水屏可减少解锁、点按和看屏步骤，适合想降低屏幕使用的用户；但公开材料未说明语音任务能否稳定完成，也未给出用户选择证据。
+  usage_reason_en: 'Inference: physical dials and an e-ink display can reduce unlocking, tapping and screen
+    viewing for users wanting less screen time; however, public materials do not show whether voice tasks
+    complete reliably or that users choose it.'

@@ -38,3 +38,46 @@
   usage_reason: 推断：相较通用 BPE，音素分词器按语言结构切分，可能缩小词表并减少序列长度，因此处理印度语系文本的模型团队会试用它。
   usage_reason_en: 'Inference: compared with generic BPE, a phonetic tokenizer segments by language structure
     and may shrink vocabulary and sequence length, so model teams working on Indic text would try it.'
+- id: req-full-māheśvara-7-2026-12-16
+  project_slug: māheśvara-7
+  level: full
+  reviewed_at: '2026-12-16T10:33:38Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决印度语系文本分词粗糙、词表与算力开销高的问题，交付物是确定的分词结果；但痛点强度与不采用代价仅由产品说明和结构推理支撑，缺少用户侧证据。
+    evidence_ids:
+    - ev-cfece0699fcfd095
+  - gate: consensus
+    status: insufficient
+    reason: 唯一证据是 公开模型社区 上的项目条目，未显示下载量、引用或模型团队采用记录，无法判断开发者是否实际使用。
+    evidence_ids:
+    - ev-cfece0699fcfd095
+  - gate: model
+    status: insufficient
+    reason: 作为开源分词器未披露任何付费路径；推断可能通过托管服务或企业支持变现，但这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-cfece0699fcfd095
+  - gate: truth
+    status: insufficient
+    reason: 材料未给出支持语言范围、词表规模与相对通用分词器的可复现评测，无法核验 7 位编码是否真的降低词表与计算开销。
+    evidence_ids:
+    - ev-cfece0699fcfd095
+  next_validation: 收集 Māheśvara-7 的仓库或论文中的分词效果对比、支持语言列表与词表规模数据，核验其相对通用分词器的实际收益。
+  market: ''
+  job: 构建印度语系语言模型的开发者在处理梵语等文本时，需要把输入按音素切分为 7 位编码，用于模型训练或推理，以控制词表规模与计算开销。
+  job_en: Developers building Indic language models need to segment Sanskrit and related text into 7-bit
+    phonetic codes for training or inference, keeping vocabulary size and compute cost under control.
+  pain: 公开材料仅说明它是印度语系 7 位音素分词器，痛点是从通用分词器对形态复杂语言切分粗糙、词表膨胀这一结构推理得出，尚无用户抱怨或对比数据佐证。
+  pain_en: Public materials only describe a 7-bit phonetic tokenizer for Indic languages; the pain is
+    inferred from generic tokenizers splitting morphologically complex languages poorly and inflating
+    vocabulary, with no user complaints or comparison data yet.
+  current_alternative: 公开材料未说明现有做法；按结构推断，开发者通常使用通用 BPE 分词器，或自行编写规则做音素切分。
+  current_alternative_en: Public materials do not state the current practice; by structure, developers
+    typically use generic BPE tokenizers or write custom phonetic segmentation rules.
+  usage_reason: 推断：相较通用 BPE，按音素切分并以 7 位编码表示，可能缩小词表并缩短序列长度，因此处理梵语等文本的模型团队会在词表与算力受限时试用它。
+  usage_reason_en: 'Inference: versus generic BPE, phonetic segmentation with 7-bit codes may shrink vocabulary
+    and shorten sequences, so model teams working on Sanskrit text would try it when vocabulary and compute
+    are constrained.'

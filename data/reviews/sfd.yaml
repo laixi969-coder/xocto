@@ -40,3 +40,45 @@
   usage_reason_en: 'Inference: a local AI investigator produces an initial assessment next to the monitoring
     data, reducing manual log review and sensitive-data uploads, which suits teams unwilling to send data
     out.'
+- id: req-full-sfd-2026-12-16
+  project_slug: sfd
+  level: full
+  reviewed_at: '2026-12-16T10:35:06Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决告警初筛需人工翻查日志、云端分析涉及数据外传的痛点，但所引证据均为超流体物理或区块链协议内容，与安全运维无关，无法支持需求与痛点。
+    evidence_ids:
+    - ev-92486c947a98cbf7
+    - ev-82d13b0434b38553
+    - ev-2a9ab2b60e5a84f1
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Superfluid Defence 官网或仓库 README、部署文档，核验本地 AI 调查员的输入格式、调查动作与研判输出。
+  market: ''
+  job: 安全运维人员在收到告警后，需要处理日志与监控数据，完成初步研判并决定是否升级处置。
+  job_en: Security operations staff receiving an alert must process logs and monitoring data, complete
+    an initial assessment, and decide whether to escalate.
+  pain: 公开材料未提供任何与告警排查相关的用户痛点证据；所引证据均为超流体物理或区块链协议内容，无法支持“告警量大、人工翻查日志、数据外传顾虑”等痛点描述。
+  pain_en: No public evidence supports any alert-triage pain point; all cited evidence concerns superfluidity
+    physics or a blockchain streaming protocol, so claims about alert volume, manual log review, or data-exfiltration
+    concerns are unsupported.
+  current_alternative: 公开材料未描述安全运维人员当前如何排查告警，无法确认其替代方式。
+  current_alternative_en: Public materials do not describe how security operations staff currently triage
+    alerts, so the current alternative cannot be confirmed.
+  usage_reason: 公开材料未说明产品如何读取监控数据、执行调查动作或交付研判结果，无法解释用户为何会选择它而非现有排查方式。
+  usage_reason_en: Public materials do not explain how the product reads monitoring data, performs investigation
+    actions, or delivers an assessment, so no reason to choose it over existing triage methods can be
+    established.

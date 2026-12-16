@@ -40,3 +40,42 @@
   usage_reason_en: 'Inference: if the lightweight agent completes a defined task with fewer dependencies
     and produces reviewable output, developers may choose it under resource constraints or to reduce setup;
     current material does not show a task loop.'
+- id: req-full-a0lite-2026-12-16
+  project_slug: a0lite
+  level: full
+  reviewed_at: '2026-12-16T10:28:56Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 材料只称其为高效 AI 代理并给出仓库星标，未说明接收什么材料、执行哪些动作、交付什么结果，无法还原旧工作流与不采用的后果。
+    evidence_ids:
+    - ev-20a1636001821e52
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Agent Zero Lite 仓库 README 与 issue 中的具体任务示例、运行依赖和可复现输出。
+  market: ''
+  job: 开发者在本地或受限环境中运行轻量 AI 代理，处理代码或开发任务并取得可核对的结果。
+  job_en: Developers run a lightweight AI agent locally or in constrained environments to handle code
+    or development tasks and obtain checkable results.
+  pain: 公开材料只给出“最高效 AI 代理”的定位，未说明通用代理在资源、依赖或配置上的具体痛点，也没有失败场景或用户抱怨。
+  pain_en: The public material only positions it as 'the most efficient AI agent' and does not identify
+    a specific pain point around resources, dependencies, or setup, nor any failure scenario or user complaint.
+  current_alternative: 开发者目前使用通用代理框架、脚本或手工执行开发任务；材料未说明这些替代方式在何处不足。
+  current_alternative_en: Developers currently use general agent frameworks, scripts, or manual execution
+    for development tasks; the material does not explain where these alternatives fall short.
+  usage_reason: 推断：若轻量代理能在较少依赖下完成明确任务并给出可复核输出，开发者会在资源受限或希望减少配置时选择它；当前材料未证明任务闭环。
+  usage_reason_en: 'Inference: if the lightweight agent completes a defined task with fewer dependencies
+    and produces reviewable output, developers may choose it under resource constraints or to reduce setup;
+    current material does not show a task loop.'

@@ -41,3 +41,50 @@
     bugs and routes only higher-risk changes to humans, cutting the burden of reading low-risk changes
     line by line, so teams with high change volume and review backlogs would choose it before merge; actual
     clearance accuracy is not public.'
+- id: req-full-how-meesho-lets-ai-clear-low-risk-pull-requests-2026-12-16
+  project_slug: how-meesho-lets-ai-clear-low-risk-pull-requests
+  level: full
+  reviewed_at: '2026-12-16T10:32:18Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决合并前审查拉取请求、找出已确认缺陷并分级转人工的需求，痛点在于人工审查量大且易漏检；交付是放行或转人工的结论。此为工作流结构推理，非用户采用证据。
+    evidence_ids:
+    - ev-1eefa7058e58f870
+    - ev-10abc2e11bc41c7b
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料仅描述系统做法，未披露审查量、放行比例或工程师反馈，无法判断团队是否持续依赖；检索覆盖查询也未找到相关公开讨论。
+    evidence_ids:
+    - ev-8f36e13ffee130a5
+    - ev-02186022ed4accc0
+  - gate: model
+    status: insufficient
+    reason: 材料未说明该内部系统是否对外收费或由谁付费，买方与定价路径未知；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-1eefa7058e58f870
+  - gate: truth
+    status: insufficient
+    reason: 未披露误报率、漏检率及人工复核边界，无法核对自动放行低风险改动是否可靠，承诺能否确定性交付仍缺公开依据。
+    evidence_ids:
+    - ev-10abc2e11bc41c7b
+  next_validation: 收集 Meesho 或 OpenAI 后续公开材料中关于该审查系统的放行比例、误报率或工程师使用反馈。
+  market: ''
+  job: 电商平台工程团队在合并代码前处理拉取请求：读取改动内容，找出已确认的缺陷，并判断哪些高风险改动必须转交人工复核，最终给出放行或转人工的审查结论。
+  job_en: 'An e-commerce platform engineering team handling pull requests before merge: read the changes,
+    find proven bugs, and decide which higher-risk changes must go to human review, producing a clear
+    or escalate conclusion.'
+  pain: 人工逐条审查大量日常小改动耗时，审查者注意力有限，容易漏掉语义层面的缺陷或让高风险改动被草率放行；静态检查与 CI 规则难以判断语义缺陷和风险等级。
+  pain_en: Reviewing many small daily changes by hand is time-consuming, and limited reviewer attention
+    makes it easy to miss semantic bugs or let higher-risk changes through carelessly; static checks and
+    CI rules struggle to judge semantic bugs and risk levels.
+  current_alternative: 工程师人工逐条阅读拉取请求并评论，或依赖静态检查与既有 CI 规则；这些方式难以判断语义层面的缺陷与风险等级。
+  current_alternative_en: Engineers read pull requests one by one and comment manually, or rely on static
+    checks and existing CI rules, which struggle to judge semantic bugs and risk levels.
+  usage_reason: 推断：相较人工逐条审查，系统先自动检查已确认缺陷并只把高风险改动转人工，可减少审查者在低风险改动上逐行阅读的负担，因此改动量大、审查积压的团队会在合并前选择它；实际放行准确率尚未公开。
+  usage_reason_en: 'Inference: compared with manual line-by-line review, the system first checks for proven
+    bugs and routes only higher-risk changes to humans, cutting the burden of reading low-risk changes
+    line by line, so teams with high change volume and review backlogs would choose it before merge; actual
+    clearance accuracy is not public.'

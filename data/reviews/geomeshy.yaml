@@ -116,3 +116,53 @@
   usage_reason: 用户要完成的任务是：3D 建模师、游戏美术；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: 3D modeler, game artist Public materials do not yet explain why users
     choose this product over their existing approach.'
+- id: req-full-geomeshy-2026-12-16
+  project_slug: geomeshy
+  level: full
+  reviewed_at: '2026-12-16T10:31:51Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决原型期需要可直接导入引擎的网格、但手工建模启动成本高且生成器产出需清理的需求；公开说明给出输入（AI 代理写代码）到交付（mesh 代码）的闭环，痛点刚性与交付确定性属工作流结构推理，尚无用户抱怨或案例佐证。
+    evidence_ids:
+    - ev-d4189d9dda3f67cd
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏从 191 增至 208，说明开发者社区注意到该项目，但收藏与复刻属关注度，不能证明目标美术/程序已把它用于持续工作流；缺少 issue、discussion 或使用反馈。
+    evidence_ids:
+    - ev-d4189d9dda3f67cd
+    - ev-41110357b5768f33
+  - gate: model
+    status: insufficient
+    reason: 公开材料只有开源仓库，未见定价、许可条款或付费路径；钱可能来自 to B 团队订阅或 to VC 融资，这是判断而非已验证事实，存在仅靠关注度续命的风险。
+    evidence_ids:
+    - ev-d4189d9dda3f67cd
+  - gate: truth
+    status: insufficient
+    reason: “游戏就绪”与引擎兼容性目前只是仓库自述，缺少可复现的生成样例、导入测试或部署文档来确认交付稳定发生，人工与安全边界也未说明。
+    evidence_ids:
+    - ev-d4189d9dda3f67cd
+  next_validation: 追踪 GeoMeshy 仓库的 issue、discussion 与 README 更新，寻找可复现的生成样例、引擎导入测试或用户使用反馈，以确认交付质量与真实使用场景。
+  market: ''
+  job: 独立开发者或小型游戏团队的美术/程序在原型期需要一批可直接导入引擎的低面数网格（道具、场景块、占位模型）时，用 AI 代理以代码方式生成 mesh，省去打开 Blender 手工建模或等待外包。
+  job_en: An indie developer or small game team's artist/programmer needs a batch of engine-importable
+    low-poly meshes (props, blockout pieces, placeholders) during prototyping, and uses AI agents to generate
+    meshes as code instead of opening Blender to model by hand or waiting on outsourcing.
+  pain: 公开材料只给出产品定位（无需 Blender、GPU 或图像生成器，直接产出 mesh 代码），未提供用户抱怨或案例；从工作流结构推断，痛点在于原型期资产需求零散、单件建模的启动成本高，且图像/3D
+    生成器产出常需重拓扑与清理才能进引擎。
+  pain_en: Public material only states the positioning (no Blender, GPU, or image generator; mesh code
+    output) with no user complaints or cases; by workflow inference, the pain is that prototype-stage
+    asset needs are scattered and per-asset modeling has high startup cost, while image/3D generator output
+    often needs retopology and cleanup before it is engine-ready.
+  current_alternative: 公开材料未说明用户现有做法；按行业常规推断，替代方式是 Blender/Maya 手工建模、购买或下载现成资产包、使用图像或 3D 生成器后再清理，以及用基础几何体占位。
+  current_alternative_en: Public material does not describe current practice; by industry convention the
+    alternatives are hand modeling in Blender/Maya, buying or downloading asset packs, using image or
+    3D generators followed by cleanup, and blocking out with primitive shapes.
+  usage_reason: 推断：相较手工建模或生成器后清理，产品让代理直接写出可导入引擎的 mesh 代码，把“打开建模软件—建模—导出—修拓扑”压缩为一次代码生成与导入，因此缺少美术人力、需要快速迭代占位资产的独立开发者或小团队会在原型期选择它；该因果尚未被用户反馈证实。
+  usage_reason_en: 'Inference: versus hand modeling or post-generator cleanup, the product has agents
+    write engine-importable mesh code directly, collapsing ''open modeling tool—model—export—fix topology''
+    into one generation-and-import step, so indie developers or small teams lacking art headcount and
+    needing fast placeholder iteration would pick it during prototyping; this causal claim is not yet
+    confirmed by user feedback.'

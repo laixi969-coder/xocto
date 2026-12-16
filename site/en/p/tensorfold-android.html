@@ -89,9 +89,9 @@
     <div class="product-story-grid">
       <article class="product-panel">
         <span class="field-k">Use case</span>
-        <p class="product-lead">users in network-limited environments, privacy-sensitive conversation users</p>
-        <p>Public materials do not yet show how users complete this job today or what they replace.</p>
-        <p>The product targets friction in this job, but public user evidence does not yet show the cost, frequency, or consequence of leaving it unsolved.</p>
+        <p class="product-lead">Android users in offline, weak-network, or privacy-sensitive situations use voice or text on the phone to work with sensitive or ad-hoc material (personal notes, work drafts, field records) and need a usable Q&amp;A or rewrite without connecting to the network.</p>
+        <p>Public materials do not record what Android users do today; the observable old paths are cloud chat apps (need network, data leaves the device) or installing other on-device inference tools (llama.cpp-style apps) and loading models manually, which carries setup friction.</p>
+        <p>Public materials only show that the TensorFold engine runs inference locally on Apple Silicon, NVIDIA and AMD GPUs and do not record Android user complaints; the structural inference is that cloud chat is unusable offline and uploading sensitive material to a third party raises privacy concerns, forcing a trade-off between &#39;cannot use&#39; and &#39;hand over data&#39;.</p>
       </article>
       <article class="product-panel product-panel-call">
         <span class="field-k">xOcto&#39;s call</span>
@@ -101,7 +101,7 @@
       <article class="product-panel">
         <span class="field-k">Reason to use it</span>
         <h3>Why users would choose it</h3>
-        <p>The task is: users in network-limited environments, privacy-sensitive conversation users Public materials do not yet explain why users choose this product over their existing approach.</p>
+        <p>Inference: compared with cloud chat, TensorFold runs model inference locally on the phone GPU (Vulkan), so users can start voice or text conversations without a network, skipping the &#39;find connectivity, then upload material&#39; step and keeping data on-device; Android users offline or handling sensitive material would therefore choose it when they need an immediate conversation.</p>
       </article>
       <article class="product-panel product-panel-question">
         <span class="field-k">Where the easy answer breaks down</span>
@@ -113,7 +113,7 @@
     <div class="product-audiences">
       <div class="field field-take">
         <span class="field-k">If this is your job</span>
-        <p><strong>Worth trying</strong>. The task is: users in network-limited environments, privacy-sensitive conversation users Public materials do not yet explain why users choose this product over their existing approach.</p>
+        <p><strong>Worth trying</strong>. Inference: compared with cloud chat, TensorFold runs model inference locally on the phone GPU (Vulkan), so users can start voice or text conversations without a network, skipping the &#39;find connectivity, then upload material&#39; step and keeping data on-device; Android users offline or handling sensitive material would therefore choose it when they need an immediate conversation.</p>
       </div>
       <div class="field">
         <span class="field-k">Entry and what to borrow</span>
@@ -125,7 +125,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>Android users open TensorFold in offline or privacy-sensitive contexts to voice/text chat with a Qwen4-35B model running entirely on the phone&#39;s GPU via Vulkan. All inference stays on-device; no network, no per-token cost, no data leaves the phone.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>The task is: users in network-limited environments, privacy-sensitive conversation users Public materials do not yet explain why users choose this product over their existing approach.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with cloud chat, TensorFold runs model inference locally on the phone GPU (Vulkan), so users can start voice or text conversations without a network, skipping the &#39;find connectivity, then upload material&#39; step and keeping data on-device; Android users offline or handling sensitive material would therefore choose it when they need an immediate conversation.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>An English validation note will follow from the public evidence.</p></div>
       </div>
       <div class="gate-audit">
@@ -178,7 +178,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-14</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-16</p>
       </div>
     </div>
   </section>
@@ -205,25 +205,25 @@ Public information is limited; this view will update as more evidence appears.  
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://github.com/ThinkOffApp/tensorfold-android" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">tensorfold-android</span>
-        <span class="row-desc">Open-source signal · Offline voice and text chat on Android: Qwen4-35B-A3B runs fully on the phone&#39;s GPU (Vulkan) with TensorFold. App AGPL-3.0, engine Apache 2.0. | repository stars: 157</span>
-        <span class="row-tail">2026-12-08</span>
-      </div></a></li>
       <li><a href="https://tensorfold.dev/" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">TensorFold | Run AI on your own hardware.</span>
-        <span class="row-desc">User pain · Run LLMs fast on the GPUs you own with native Metal and CUDA inference.</span>
+        <span class="row-name">TensorFold | Run AI locally, FAST.</span>
+        <span class="row-desc">User pain · Find an open model for your computer and run it locally with TensorFold, an open-source AI inference engine for Macs, GPUs and clusters.</span>
         <span class="row-tail"></span>
       </div></a></li>
       <li><a href="https://github.com/ashhart/TensorFold" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">TensorFold - GitHub</span>
-        <span class="row-desc">User pain · tensorfold mcp lets an AI coding assistant such as Claude Code, Codex or Cursor describe this machine, list and download models, and start and stop local servers through Model Context Protocol tools. Add it to Claude Code with claude mcp add tensorfold -- tensorfold mcp. The MCP guide covers the tools and other clients.</span>
+        <span class="row-desc">User pain · TensorFold serves language models from a Zig binary on Apple Silicon, NVIDIA and AMD GPUs. The engine reads checkpoints, tokenizes requests and runs Metal, CUDA or HIP kernels directly.</span>
         <span class="row-tail"></span>
       </div></a></li>
       <li><a href="https://tensorfold.ai/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">TensorFold - Folding Intelligence into Reality</span>
-        <span class="row-desc">User pain · Fold intelligence into every process. We build the intelligence infrastructure that enables enterprises to operate faster, decide smarter, and scale with confidence.</span>
+        <span class="row-desc">User pain · We build the intelligence infrastructure that enables enterprises to operate faster, decide smarter, and scale with confidence. Design and deployment of autonomous AI agents, RAG Systems, and generative AI applications that execute complex workflows with contextual awareness.</span>
         <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://github.com/ThinkOffApp/tensorfold-android" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">tensorfold-android</span>
+        <span class="row-desc">Open-source signal · Offline voice and text chat on Android: Qwen4-35B-A3B runs fully on the phone&#39;s GPU (Vulkan) with TensorFold. App AGPL-3.0, engine Apache 2.0. | repository stars: 157</span>
+        <span class="row-tail">2026-12-08</span>
       </div></a></li>
     </ul>
   </section>
@@ -264,7 +264,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../products.html#c=General%20assistants">
-        161 in General assistants →
+        183 in General assistants →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -356,7 +356,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>3609 cases · 178 business reads</span>
+    <span>3858 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-16</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

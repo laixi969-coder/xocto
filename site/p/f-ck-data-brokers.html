@@ -90,9 +90,9 @@
     <div class="product-story-grid">
       <article class="product-panel">
         <span class="field-k">使用场景</span>
-        <p class="product-lead">关注数据隐私的个人用户、小型企业主保护商业数据</p>
-        <p>公开材料尚未说明用户目前如何完成这项工作、它实际替代了什么。</p>
-        <p>它试图减少完成这项任务时的摩擦；公开用户材料尚未说明不解决的具体代价、发生频率或后果。</p>
+        <p class="product-lead">隐私敏感的个人用户或小型企业主在发现自己的姓名、住址、电话等被 Spokeo 等数据经纪商公开后，需要向数十家经纪商逐一提交退出与删除请求，以把自己的信息从公开索引中撤下。</p>
+        <p>公开材料未记录用户现有做法；结构推理是用户此前逐家访问经纪商退出页面手工填表，或使用 DeleteMe 等付费代删服务，或干脆放弃。</p>
+        <p>公开材料只说明脚本会代发退出与删除请求，未直接记录用户抱怨；结构推理是：逐家填写表单、验证邮箱、跟踪确认邮件是重复且易漏的负担，不处理则个人信息长期留在公开索引中。</p>
       </article>
       <article class="product-panel product-panel-call">
         <span class="field-k">xOcto 的判断</span>
@@ -102,19 +102,19 @@
       <article class="product-panel">
         <span class="field-k">使用理由</span>
         <h3>为什么用户会选择它</h3>
-        <p>用户要完成的任务是：关注数据隐私的个人用户、小型企业主保护商业数据；现有材料尚未说明，用户相较原有做法为什么会选择它。</p>
+        <p>推断：相较逐家手工填表，脚本把向 50 余家经纪商提交请求合并为一次运行，省去逐个打开退出页面并重复填写身份信息的步骤，因此隐私敏感且愿意运行 Python 脚本的用户会在发现信息被公开后选择它；各经纪商确认与删除时效仍需逐家核验。</p>
       </article>
       <article class="product-panel product-panel-question">
         <span class="field-k">还不能轻易下结论的地方</span>
         <h3>真正值得继续追问的矛盾</h3>
-        <p>公开补证：追踪项目文档、issue 和 discussion，确认谁在何种强场景部署、替代了什么旧流程。</p>
+        <p>追踪该仓库的 issue、discussion 与 README 更新，确认用户实际运行后各经纪商的确认与删除结果、失败率及身份信息处理方式。</p>
       </article>
     </div>
 
     <div class="product-audiences">
       <div class="field field-take">
         <span class="field-k">如果你正在做这项工作</span>
-        <p><strong>值得试用</strong>。用户要完成的任务是：关注数据隐私的个人用户、小型企业主保护商业数据；现有材料尚未说明，用户相较原有做法为什么会选择它。</p>
+        <p><strong>值得试用</strong>。推断：相较逐家手工填表，脚本把向 50 余家经纪商提交请求合并为一次运行，省去逐个打开退出页面并重复填写身份信息的步骤，因此隐私敏感且愿意运行 Python 脚本的用户会在发现信息被公开后选择它；各经纪商确认与删除时效仍需逐家核验。</p>
       </div>
       <div class="field">
         <span class="field-k">怎样切入 / 可以借走什么</span>
@@ -125,9 +125,9 @@
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它试图帮助用户完成：“隐私敏感的个人用户或小型企业主，在发现自身信息被 Spokeo 等数据经纪商公开后，运行该开源脚本可自动向 50 余家经纪商批量提交删除与退出请求；各经纪商确认邮件及实际删除时效仍”。公开用户材料同时记录了痛点或既有替代行为，价值结构已有依据。</p></div>
-        <div><span class="field-k">工作流推理</span><p>用户要完成的任务是：关注数据隐私的个人用户、小型企业主保护商业数据；现有材料尚未说明，用户相较原有做法为什么会选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>公开补证：追踪项目文档、issue 和 discussion，确认谁在何种强场景部署、替代了什么旧流程。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决的是个人信息被数据经纪商公开后需逐家提交退出与删除请求的需求，痛点是重复填表与遗漏，不处理的后果是信息长期留在公开索引；脚本把 50 余家经纪商的请求合并为一次运行，交付动作明确。此为工作流结构推理，公开材料未含用户抱怨或采用数据。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较逐家手工填表，脚本把向 50 余家经纪商提交请求合并为一次运行，省去逐个打开退出页面并重复填写身份信息的步骤，因此隐私敏感且愿意运行 Python 脚本的用户会在发现信息被公开后选择它；各经纪商确认与删除时效仍需逐家核验。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪该仓库的 issue、discussion 与 README 更新，确认用户实际运行后各经纪商的确认与删除结果、失败率及身份信息处理方式。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -135,28 +135,31 @@
             <span class="field-k">01 · 价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它试图帮助用户完成：“隐私敏感的个人用户或小型企业主，在发现自身信息被 Spokeo 等数据经纪商公开后，运行该开源脚本可自动向 50 余家经纪商批量提交删除与退出请求；各经纪商确认邮件及实际删除时效仍”。公开用户材料同时记录了痛点或既有替代行为，价值结构已有依据。</p>
+          <p>它解决的是个人信息被数据经纪商公开后需逐家提交退出与删除请求的需求，痛点是重复填表与遗漏，不处理的后果是信息长期留在公开索引；脚本把 50 余家经纪商的请求合并为一次运行，交付动作明确。此为工作流结构推理，公开材料未含用户抱怨或采用数据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">02 · 共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开代码仓库记录为 8,694 个收藏、675 个复刻；这说明社区注意到它，但不足以证明目标用户会持续使用或付费。</p>
+          <p>仓库收藏数从 5,496 增至 9,707，说明开发者社区持续关注，但收藏只反映关注度，不能证明目标用户实际运行脚本、持续使用或形成稳定共识；缺少 issue、讨论或用户反馈佐证。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://agent.garrettstimpson.ca/remove" target="_blank" rel="noopener">agent.garrettstimpson.ca · 2026-11-27 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">03 · 模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>付钱的人尚未核验：未见付费主体、定价或单位经济；这是模式缺口，不是需求不存在。</p>
+          <p>脚本免费开源，公开材料未见定价、付费主体或单位经济；可能的付费方是愿意为代删服务付费的个人用户或小型企业主，但这是判断而非已验证事实，属每日优鲜式缺口。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">04 · 求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>交付能否确定发生、以及人工/安全边界，尚缺可复现的公开证据。</p>
+          <p>公开材料只说明脚本会代发请求，未提供各经纪商确认邮件、实际删除时效或失败率的可复现证据，也未说明脚本处理身份信息时的安全与人工边界，交付确定性尚未核验。</p>
         </article>
       </div>
     </details>
@@ -179,7 +182,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-14。未发现仅限该覆盖范围。 · 2026-12-14</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-16。未发现仅限该覆盖范围。 · 2026-12-16</p>
       </div>
     </div>
   </section>
@@ -255,7 +258,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E7%94%9F%E6%B4%BB">
-        AI + 生活 共 318 个 →
+        AI + 生活 共 342 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -347,7 +350,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3609 个案例 · 178 份生意判断</span>
+    <span>3858 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-16</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

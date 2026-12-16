@@ -40,3 +40,49 @@
   usage_reason_en: 'Inference: AI chat and agents handle coding inside the project system and effort and
     requirement size are recorded in person-days on the spot, removing cross-tool backfilling and checking,
     so project-based R&D teams that account in person-days would choose it for scheduling and settlement.'
+- id: req-full-开源版230发布禅道正式迈向智能研发工厂ai对话和智能体支持编码工时和需求规模增加按人天记录-2026-12-16
+  project_slug: 开源版230发布禅道正式迈向智能研发工厂ai对话和智能体支持编码工时和需求规模增加按人天记录
+  level: full
+  reviewed_at: '2026-12-16T10:36:26Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决编码产出与工时、需求规模分散记录、按人天核算需人工回填的痛点；旧流程可由版本说明还原，属工作流结构推理，尚无用户抱怨或采用数据佐证。
+    evidence_ids:
+    - ev-b34d2dd124577d83
+  - gate: consensus
+    status: insufficient
+    reason: 仅有23.0版本发布信息，未见团队采用、留存或客户案例；强场景存在但共识信号不足，其余检索结果为通用AI定义，不能归因到该产品。
+    evidence_ids:
+    - ev-b34d2dd124577d83
+  - gate: model
+    status: insufficient
+    reason: 开源版可免费获取，付费路径与商业版定价未在材料中披露；买方可能是企业研发团队或项目制客户，但收费方式属判断而非已验证事实。
+    evidence_ids:
+    - ev-b34d2dd124577d83
+  - gate: truth
+    status: insufficient
+    reason: AI编码与按人天记录的实际交付质量、人工确认边界及安全约束均未在材料中说明，承诺能否确定性交付仍缺公开依据。
+    evidence_ids:
+    - ev-b34d2dd124577d83
+  next_validation: 禅道官方23.0发布说明或文档中关于AI对话、智能体编码与按人天记录工时/需求规模的具体流程，以及商业版定价页。
+  market: ''
+  job: 研发团队在禅道中推进需求与编码任务时，把编码交给系统内的AI对话或智能体处理，同时把工时与需求规模按人天记入项目条目，供排期、成本核算与结算使用。
+  job_en: R&D teams advancing requirements and coding tasks inside ZenTao hand coding work to in-system
+    AI chat or agents while recording effort and requirement size in person-days on project items, for
+    scheduling, cost accounting and settlement.
+  pain: 编码产出、工时与需求规模分散在不同工具中，按人天核算时需人工回填与核对，口径易失真；公开材料仅说明版本新增了AI对话、智能体编码与按人天记录，未给出用户抱怨或采用数据，痛点强度属工作流结构推理。
+  pain_en: Coding output, effort and requirement size sit in separate tools, so person-day accounting
+    needs manual backfilling and checking and the figures drift; public material only states the release
+    added AI chat, agent coding and person-day recording, with no user complaints or adoption data, so
+    pain intensity is a workflow-structure inference.
+  current_alternative: 在禅道等项目管理系统中手工登记工时与需求规模，编码另用独立AI助手或IDE插件完成，再人工汇总到项目条目。
+  current_alternative_en: Manually logging effort and requirement size in systems like ZenTao, doing coding
+    with a separate AI assistant or IDE plugin, then consolidating into project items by hand.
+  usage_reason: 推断：相较旧做法，AI对话与智能体在项目系统内直接处理编码，工时与需求规模按人天就地记录，省去跨工具回填与核对这一步，因此需要按人天排期与结算的项目制研发团队会在立项与核算时选择它。
+  usage_reason_en: 'Inference: versus the old practice, AI chat and agents handle coding inside the project
+    system and effort and requirement size are recorded in person-days on the spot, removing the cross-tool
+    backfilling and checking step, so project-based R&D teams that schedule and settle in person-days
+    would choose it at planning and accounting time.'

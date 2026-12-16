@@ -40,3 +40,52 @@
   usage_reason_en: 'Inference: if Calcore can directly secure power-site locations and complete construction,
     it reduces developers'' steps of waiting for grid connection and building power supply, so power-constrained
     AI data center projects may consider it; no public project delivery evidence yet.'
+- id: req-full-paris-based-calcore-raises-31-million-in-seed-funding-to-bri-2026-12-16
+  project_slug: paris-based-calcore-raises-31-million-in-seed-funding-to-bri
+  level: full
+  reviewed_at: '2026-12-16T10:34:17Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决电力接入受限时 AI 数据中心的选址与建设需求，痛点在于并网排队与容量不足会推迟算力上线；官网仅给出“power-first AI factory”定位，痛点强度与交付闭环属工作流结构推理，尚无客户口述或量化数据。
+    evidence_ids:
+    - ev-30df4a95cf9081a9
+    - ev-c7820b5bc526dffc
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有官网定位与种子轮融资消息，缺少客户合同、项目交付、采用或重复使用证据；融资与关注度不能证明持续采用。
+    evidence_ids:
+    - ev-30df4a95cf9081a9
+    - ev-c7820b5bc526dffc
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、买方类型或收入模式；按定位推断可能来自需要算力与电力的 to B 数据中心开发商或算力买方，但这是判断而非已验证事实，存在仅靠融资叙事的风险。
+    evidence_ids:
+    - ev-30df4a95cf9081a9
+  - gate: truth
+    status: insufficient
+    reason: 官网未说明电力供应如何锁定、并网许可与建设周期如何确定性交付，也未给出安全与人工边界；承诺能否兑现缺少公开依据。
+    evidence_ids:
+    - ev-30df4a95cf9081a9
+    - ev-c7820b5bc526dffc
+  next_validation: 追踪 Calcore 官网项目页或客户公告，核验已签约数据中心的选址、电力供应来源与交付进展。
+  market: ''
+  job: AI 数据中心开发商在电网接入排队、电力容量受限时，需要为新建 AI 数据中心找到可供电的选址并完成电力、基础设施与算力资产的建设，使算力按期上线。
+  job_en: AI data center developers facing grid-connection queues and constrained power capacity need
+    to site new AI data centers where power is available and build the power, infrastructure and compute
+    assets so compute comes online on schedule.
+  pain: 公开材料仅说明 Calcore 定位为“power-first AI factory company”，在电力接入受限时选址与建设是行业公认瓶颈；具体痛点强度、排队时长与不采用代价缺少公开量化数据，属工作流结构推理。
+  pain_en: Public material only states Calcore positions itself as a 'power-first AI factory company';
+    siting and building under constrained grid access is a widely recognized bottleneck, but pain intensity,
+    queue duration and cost of inaction lack public quantification — this is workflow-structural inference.
+  current_alternative: 开发商在传统数据中心园区选址后等待电网扩容，或自建供电设施；公开材料未描述 Calcore 客户当前的具体替代做法。
+  current_alternative_en: Developers site in traditional data center parks and wait for grid expansion,
+    or build their own power supply; public material does not describe the specific alternatives Calcore's
+    customers currently use.
+  usage_reason: 推断：若 Calcore 能直接在电源所在地锁定电力并完成建设，开发商可省去等待并网扩容和自建供电的环节，因此受电力约束的 AI 数据中心项目会考虑它；尚无公开项目交付或客户采用证据支持这一动机。
+  usage_reason_en: 'Inference: if Calcore can secure power at the source site and complete construction
+    directly, developers skip waiting for grid expansion and building their own supply, so power-constrained
+    AI data center projects would consider it; no public project delivery or customer adoption evidence
+    yet supports this motive.'

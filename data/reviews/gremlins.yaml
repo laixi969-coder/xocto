@@ -40,3 +40,46 @@
   usage_reason_en: 'Inference: a coding agent can run mutation testing and read the results on the developer''s
     behalf, removing the manual step of creating mutations and filtering reports; Go teams that value
     test quality may choose it before release.'
+- id: req-full-gremlins-2026-12-16
+  project_slug: gremlins
+  level: full
+  reviewed_at: '2026-12-16T10:32:11Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 全部公开证据均为1984年同名电影资料，未出现任何关于 Go 变异测试、编码代理或测试痛点的产品事实，无法还原用户任务与旧替代。
+    evidence_ids:
+    - ev-de46ba8d728a0856
+    - ev-be6d79859b51fcbf
+    - ev-28343bc270ff13b2
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Gremlins 官方仓库 README 与文档，确认编码代理运行变异测试的完整步骤、输出报告样例及人工确认要求。
+  market: ''
+  job: Go 开发团队在提交代码前，让编码代理对现有测试套件运行变异测试，并检查哪些代码改动未被测试捕获。
+  job_en: Go development teams have a coding agent run mutation testing on the existing test suite before
+    committing code, and check which code changes are not caught by tests.
+  pain: 公开材料未提供任何关于测试有效性、变异测试耗时或漏测痛点的用户证据；现有证据全部指向同名电影，无法确认该产品实际解决的痛点。
+  pain_en: The public evidence contains no user evidence about test effectiveness, mutation-testing effort,
+    or missed defects; all evidence points to the same-named film, so the pain the product actually addresses
+    cannot be confirmed.
+  current_alternative: 公开材料未说明开发者当前如何绕过该问题；无法确认是手工制造变异、运行现有 Go 变异测试工具，还是其他做法。
+  current_alternative_en: The public material does not describe how developers currently work around this
+    problem; it is unknown whether they manually create mutations, run existing Go mutation-testing tools,
+    or use another approach.
+  usage_reason: 公开材料未提供产品能力、用户反馈或采用行为，无法说明相较旧做法减少了哪一步负担，也无法判断哪类用户会在什么情况下选择它。
+  usage_reason_en: The public material provides no product capability, user feedback, or adoption behavior,
+    so it cannot explain which step is reduced compared with current practice or which users would choose
+    it in which situations.

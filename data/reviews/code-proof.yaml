@@ -40,3 +40,47 @@
   usage_reason_en: 'Inference: if it brings Lean 4 proofs into real C code checking, it reduces manual
     proof writing and item-by-item review, appealing to teams needing verifiable safety evidence; proof
     coverage and engineering usability are unverified.'
+- id: req-full-code-proof-2026-12-16
+  project_slug: code-proof
+  level: full
+  reviewed_at: '2026-12-16T10:30:45Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 C 代码缺陷检查与缺陷不存在性证明的需求，痛点是测试与人工审查难以给出可核验证明；此为基于仓库说明的工作流结构推理，非用户采用证据。
+    evidence_ids:
+    - ev-fb6d0e5eaa96cdb8
+  - gate: consensus
+    status: insufficient
+    reason: 仓库 252 个星标只反映关注度，缺少用户反馈、客户案例或采用记录，无法判断安全关键团队是否形成共识。
+    evidence_ids:
+    - ev-fb6d0e5eaa96cdb8
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未披露定价、买方或商业化路径，无法判断收入来自企业支持、托管服务还是项目制验证，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-fb6d0e5eaa96cdb8
+  - gate: truth
+    status: insufficient
+    reason: 缺少可复现实测、证明覆盖范围说明或部署文档，无法确认对真实 C 代码库的确定性交付与人工确认边界。
+    evidence_ids:
+    - ev-fb6d0e5eaa96cdb8
+  next_validation: 追踪 code-proof 仓库的 issue、discussion 与 README 中的可复现实测记录，核验 Lean 4 证明对真实 C 代码的覆盖范围与工程可用性。
+  market: ''
+  job: 安全关键系统的软件工程师在提交 C 代码前，把待审的 C 源码交给该工具，用 Lean 4 查找缺陷并尝试生成缺陷不存在的可核验证明，以支撑提交前的安全论证。
+  job_en: Software engineers on safety-critical systems hand C source code to the tool before submission,
+    using Lean 4 to find bugs and attempt verifiable proofs of their absence to support the safety argument.
+  pain: 公开材料只说明该工具用 Lean 4 查找缺陷并证明其不存在；据此推断，C 代码的缺陷检查长期依赖测试、静态分析和人工审查，这些手段只能给出抽样或启发式结论，难以证明某类缺陷不存在，安全关键场景的验证成本高。
+  pain_en: Public material only states the tool finds bugs with Lean 4 and proves their absence; by inference,
+    C bug checking relies on tests, static analysis and manual review, which yield sampling or heuristic
+    results rather than proof of absence, making safety-critical verification costly.
+  current_alternative: 测试套件、静态分析工具与人工代码审查，或聘请形式化验证专家手工编写证明。
+  current_alternative_en: Test suites, static analysis tools and manual code review, or hiring formal
+    verification experts to hand-write proofs.
+  usage_reason: 推断：相较测试与静态分析只能给出抽样结论，该工具把 Lean 4 证明直接作用于真实 C 代码，减少手工编写证明和逐项人工审查这一步，因此需要可核验安全证据的团队会在提交前选择它；证明覆盖率与工程可用性尚未核验。
+  usage_reason_en: 'Inference: unlike tests and static analysis that yield sampling results, the tool
+    applies Lean 4 proofs directly to real C code, cutting the manual proof-writing and item-by-item review
+    step, so teams needing verifiable safety evidence would choose it before submission; proof coverage
+    and engineering usability are unverified.'

@@ -41,3 +41,49 @@
   usage_reason_en: 'Inference: if AnsPick can process internal materials directly on enterprise-owned
     servers, companies may avoid sending materials to external cloud services while retaining deployment
     control; actual results still need deployment documentation or customer cases.'
+- id: req-full-south-koreas-genesis-nest-launches-anspick-a-custom-ai-insta-2026-12-16
+  project_slug: south-koreas-genesis-nest-launches-anspick-a-custom-ai-insta
+  level: full
+  reviewed_at: '2026-12-16T10:35:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决企业在自有服务器上使用定制 AI 处理内部资料并生成回答的需求，部署控制是明确痛点；具体资料类型与交付结果未披露，判断基于工作流结构推理。
+    evidence_ids:
+    - ev-634def9d33d63244
+  - gate: consensus
+    status: insufficient
+    reason: 材料只说明产品已发布，未披露客户、部署数量或使用反馈，尚不能判断企业是否已采用。
+    evidence_ids:
+    - ev-634def9d33d63244
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、收费方式或买方合同，企业付费路径尚不明确。
+    evidence_ids:
+    - ev-634def9d33d63244
+  - gate: truth
+    status: insufficient
+    reason: 缺少部署文档、数据安全说明和交付结果证据，无法核验内部服务器部署能否稳定交付。
+    evidence_ids:
+    - ev-634def9d33d63244
+  next_validation: 查找 AnsPick 官方产品页或部署文档，核验内部服务器部署方式、支持的数据类型、安全边界和收费模式。
+  market: ''
+  job: 企业 IT 或业务团队在内部服务器上部署 AnsPick，把内部资料交给 AI 处理并生成回答，在自有环境中完成内部问答与资料检索。
+  job_en: Enterprise IT or business teams deploy AnsPick on internal servers so the AI can process internal
+    materials and generate answers, completing internal Q&A and document retrieval inside their own environment.
+  pain: 公开材料只支持“企业希望把定制 AI 装在内部服务器”这一层：内部资料不便交给外部云服务，或需要把模型放在自有环境。具体是哪些资料、哪类查询、不采用会损失什么，公开材料未说明，属于结构推理而非用户口述。
+  pain_en: Public material supports only the layer that enterprises want a custom AI installed on internal
+    servers, because internal materials are awkward to hand to external cloud services or the model must
+    sit in their own environment. Which materials, which queries, and what is lost without it are not
+    stated publicly; this is structural inference, not user testimony.
+  current_alternative: 企业可用公有云 AI 服务、自行搭建开源模型，或由员工手工整理资料；候选材料未说明 AnsPick 与这些方式的具体差异。
+  current_alternative_en: Enterprises can use public-cloud AI services, build open-source models themselves,
+    or have employees organize materials manually; the candidate material does not specify how AnsPick
+    differs.
+  usage_reason: 推断：若 AnsPick 能在企业自有服务器上直接处理内部资料，企业可省去把资料交给外部云服务的步骤并保留部署控制，因此对数据不便外流、又需要内部问答的企业团队有吸引力；实际效果仍需部署文档或客户案例支持。
+  usage_reason_en: 'Inference: if AnsPick can process internal materials directly on enterprise-owned
+    servers, companies avoid sending materials to external cloud services while retaining deployment control,
+    which appeals to teams that cannot let data leave and still need internal Q&A; actual results still
+    need deployment documentation or customer cases.'

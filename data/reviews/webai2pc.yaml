@@ -81,3 +81,55 @@
   usage_reason: 用户要完成的任务是：开发者、技术爱好者；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: Developers, Tech Enthusiasts Public materials do not yet explain why
     users choose this product over their existing approach.'
+- id: req-full-webai2pc-2026-12-16
+  project_slug: webai2pc
+  level: full
+  reviewed_at: '2026-12-16T10:35:59Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决网页端模型无法触达本机文件与终端的需求：用户只能复制粘贴、上传云端或逐条敲命令，多步骤本地任务被切碎且有隐私顾虑。自托管 MCP 把指令转成本机文件、shell、Python
+      与 Office 动作，执行前人工确认，交付路径可确定；此为工作流结构推理，尚无用户痛点原话。
+    evidence_ids:
+    - ev-4e58827d9ea0282a
+    - ev-536b0b2f93113bb7
+  - gate: consensus
+    status: insufficient
+    reason: 仓库 star 从 56 增至 113 后回落至 106，说明社区持续关注，但 star 只反映关注度，不能证明目标用户已把它留在工作流；缺少 issue、discussion 或用户反馈说明谁在何种场景部署。
+    evidence_ids:
+    - ev-4e58827d9ea0282a
+    - ev-536b0b2f93113bb7
+    - ev-bec46cc82d006e2a
+  - gate: model
+    status: insufficient
+    reason: 开源自托管项目，公开材料未见定价、赞助或商业授权路径；可能的付费方是愿意为托管版或企业部署付费的开发者与团队，但这是判断而非已验证事实，属每日优鲜风险的低度提示。
+    evidence_ids:
+    - ev-4e58827d9ea0282a
+  - gate: truth
+    status: insufficient
+    reason: 产品说明称执行前需人工确认并采用 OAuth 2.1，但缺少可复现的部署文档、issue 或实测记录来验证跨平台交付稳定性与安全边界是否真正生效。
+    evidence_ids:
+    - ev-4e58827d9ea0282a
+    - ev-aa1697ac1e906e57
+  next_validation: 追踪该仓库的 issue 与 discussion，收集用户报告的实际部署场景、替代的旧流程以及执行失败或安全边界相关的公开反馈。
+  market: ''
+  job: 开发者在浏览器里用 Gemini 网页端或 ChatGPT 处理任务时，需要让模型直接读写本机文件、运行 shell 与 Python 脚本、生成或修改 Office 文档，而不必把文件上传到云端或手工复制粘贴。
+  job_en: Developers using Gemini Web or ChatGPT in the browser need the model to read and write local
+    files, run shell and Python scripts, and edit Office documents on their own machine, without uploading
+    files to the cloud or copy-pasting by hand.
+  pain: 网页端模型看不到本机文件系统，用户只能手动复制粘贴内容、把文件上传到云端，或另开终端逐条执行模型给出的命令；跨文件、多步骤的本地操作因此被切成大量手工搬运，且云端上传带来隐私顾虑。
+  pain_en: Web-based models cannot see the local filesystem, so users must copy-paste content, upload
+    files to the cloud, or manually run each command the model suggests in a separate terminal; multi-step
+    local work gets fragmented into manual shuttling, and cloud upload raises privacy concerns.
+  current_alternative: 手工复制粘贴代码与文件内容、把文件上传到网页端、在终端里逐条执行模型给出的命令，或改用需要付费订阅的桌面端/IDE 内置 AI 助手。
+  current_alternative_en: Manual copy-paste of code and file contents, uploading files to the web UI,
+    running model-suggested commands one by one in a terminal, or paying for a desktop/IDE-embedded AI
+    assistant.
+  usage_reason: 推断：相较手工搬运，它通过自托管 MCP 服务器把网页端指令直接转成本机文件读写、shell 与 Python 执行，省掉复制粘贴和逐条敲命令这一步，并让文件留在本机；因此已在用
+    Gemini 网页端或 ChatGPT 且不愿上传文件的开发者会在需要多文件本地操作时选择它。
+  usage_reason_en: 'Inference: compared with manual shuttling, a self-hosted MCP server turns web-side
+    instructions directly into local file reads/writes and shell/Python execution, removing the copy-paste
+    and per-command typing step while keeping files on the machine; developers already using Gemini Web
+    or ChatGPT who avoid uploading files would pick it for multi-file local work.'

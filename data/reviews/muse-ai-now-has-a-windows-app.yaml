@@ -37,3 +37,54 @@
   usage_reason: 报道只说明平台与权限，无法说明相较旧做法减少了哪一步负担，也无法判断哪类用户会选择它。
   usage_reason_en: The report only covers platform and permissions; it cannot show which step it reduces
     versus current practice or which users would choose it.
+- id: req-full-muse-ai-now-has-a-windows-app-2026-12-16
+  project_slug: muse-ai-now-has-a-windows-app
+  level: full
+  reviewed_at: '2026-12-16T10:33:30Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决个人用户在 Windows 上把日常任务交给 AI 代理完成的需求，痛点是跨应用操作需手动逐步执行、网页代理无法触达本机；原生应用加可选 PC 权限可减少搬运步骤。此为工作流结构推理，公开材料未披露具体任务与量化结果。
+    evidence_ids:
+    - ev-216a2accfe83f160
+    - ev-dcc14645731fb112
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有 Meta 自述“Muse 是爆款”和产品能力说明，没有可归因到 Windows 应用的具体采用、留存或用户评价；场景停留在“日常任务”层面，未落到具体工作流。
+    evidence_ids:
+    - ev-216a2accfe83f160
+    - ev-dcc14645731fb112
+  - gate: model
+    status: insufficient
+    reason: 平台页显示 Muse 通过连接器把开发者产品带入日常任务，并与 Stripe 合作收款，说明存在 to B 开发者变现路径；但个人用户侧是否收费、Windows 应用如何定价均未披露，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-32dcf6625c8207e7
+    - ev-0d286d338995fed9
+  - gate: truth
+    status: insufficient
+    reason: 产品承诺“承担真实任务”，但公开材料未说明任务范围、失败处理、权限边界与人工接管方式；可选 PC 权限涉及安全边界，交付确定性无法核对。
+    evidence_ids:
+    - ev-216a2accfe83f160
+    - ev-dcc14645731fb112
+  next_validation: 追踪 Meta 官方 Muse 产品页或 Windows 版发布说明中的具体任务示例、权限与安全边界说明，以及 Microsoft Store 上的用户评价与评分。
+  market: ''
+  job: 使用 Windows 电脑的个人用户，在需要跨应用处理日常事务时，把任务交给 Muse 代理，并可选授权它操作本机，以完成原本需要手动切换应用、复制粘贴或逐步点击的任务。
+  job_en: Individual Windows users hand everyday cross-app tasks to the Muse agent, optionally granting
+    it PC access, to complete work that would otherwise require manual app switching, copy-pasting, or
+    step-by-step clicking.
+  pain: 公开材料仅说明 Muse 能“承担真实任务”并“更了解你”，未披露具体痛点；从产品能力与 Windows 原生授权结构推断，痛点是跨应用任务需人工逐步操作、上下文分散，且网页版代理无法直接操作本机。
+  pain_en: 'Public materials only say Muse ''takes on real tasks'' and ''knows you''; no specific pain
+    is disclosed. Inferred from product capability and native Windows permission structure: cross-app
+    tasks require manual step-by-step operation, context is fragmented, and web-based agents cannot directly
+    operate the local machine.'
+  current_alternative: 用户目前通过手机、桌面或 WhatsApp 与 Muse 对话，或使用 Gemini 等通用 AI 助手处理写作、规划等任务；这些方式缺少对本机应用的直接操作能力。
+  current_alternative_en: Users currently chat with Muse on mobile, desktop, or WhatsApp, or use general
+    AI assistants like Gemini for writing and planning; these lack direct operation of local applications.
+  usage_reason: 推断：相较在聊天窗口里描述任务再手动执行，Windows 原生应用可被授权直接操作本机，减少用户把代理输出搬运到本地应用的那一步；需要在本机完成跨应用任务的 Windows
+    用户会因此选择它。
+  usage_reason_en: 'Inference: compared with describing a task in a chat window and executing it manually,
+    the native Windows app can be granted direct PC access, removing the step of moving agent output into
+    local applications; Windows users needing cross-app tasks on their machine would choose it for this
+    reason.'

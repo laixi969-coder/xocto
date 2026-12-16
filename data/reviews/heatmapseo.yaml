@@ -40,3 +40,48 @@
   usage_reason_en: 'Inference: compared with manual point-by-point checks, HeatmapSEO collects rankings
     by location in batch and generates a heatmap directly, removing manual recording and charting; local
     SEO agencies needing to show clients neighborhood ranking differences would choose it.'
+- id: req-full-heatmapseo-2026-12-16
+  project_slug: heatmapseo
+  level: full
+  reviewed_at: '2026-12-16T10:32:13Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决本地商家判断门店周边搜索排名分布的需求，痛点是单点排名无法反映街区差异、人工逐点查询难汇总；开源说明已给出按地理位置采集并生成热力图的可确定交付，属工作流结构推理。
+    evidence_ids:
+    - ev-0e40f3969aa6e9c5
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 公开资料 产品页的开源定位说明，没有用户反馈、采用案例或使用数据，无法判断本地商家与 SEO 服务商是否已形成使用共识。
+    evidence_ids:
+    - ev-0e40f3969aa6e9c5
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径；买方可能是本地商家或 SEO 代理商，这是判断而非已验证事实，公开材料没有收入或采购记录。
+    evidence_ids:
+    - ev-0e40f3969aa6e9c5
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明排名采集方式、热力图输出格式，也未说明 AI 在其中的具体动作，缺少可核对的交付结果证据。
+    evidence_ids:
+    - ev-0e40f3969aa6e9c5
+  next_validation: 收集 HeatmapSEO 仓库 README 与 issue 中关于排名采集方式、热力图输出格式和实际使用反馈的公开记录。
+  market: ''
+  job: 本地商家或本地 SEO 服务商在评估门店周边搜索表现时，需要按多个地理位置采集 Google Maps 排名，并汇总成一张显示各区域排名差异的热力图，用于判断门店在周边街区的可见度。
+  job_en: Local businesses or local SEO agencies assessing store-area search visibility need to collect
+    Google Maps rankings across multiple geographic points and aggregate them into a heatmap showing ranking
+    differences by area.
+  pain: 单一位置的排名无法反映门店周边不同街区的搜索表现；人工逐点切换位置查询 Google Maps 排名耗时，且难以汇总成可比较的地理分布。
+  pain_en: A single-location ranking does not reflect search performance across neighborhoods around a
+    store; manually switching locations to check Google Maps rankings is slow and hard to aggregate into
+    a comparable geographic distribution.
+  current_alternative: 人工在不同位置搜索 Google Maps，或用通用排名追踪工具逐关键词查询后再手工记录、制图。
+  current_alternative_en: Manually searching Google Maps from different locations, or using generic rank
+    trackers to query keyword by keyword and then recording and charting results by hand.
+  usage_reason: 推断：相比人工逐点查询并手工制图，HeatmapSEO 按地理位置批量采集排名并直接输出热力图，省去逐点记录和制图步骤；需要向客户展示周边排名差异的本地 SEO 服务商或连锁门店运营者会在做本地可见度评估时选择它。
+  usage_reason_en: 'Inference: compared with manual point-by-point checks and hand charting, HeatmapSEO
+    collects rankings by location in batch and outputs a heatmap directly, removing manual recording and
+    charting; local SEO agencies or multi-location operators needing to show neighborhood ranking differences
+    would choose it for local visibility assessments.'

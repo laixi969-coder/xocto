@@ -122,3 +122,55 @@
   usage_reason: 用户要完成的任务是：使用 AI 编码代理的工程师；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: Engineers using AI coding agents Public materials do not yet explain
     why users choose this product over their existing approach.'
+- id: req-full-gemlatch-2026-12-16
+  project_slug: gemlatch
+  level: full
+  reviewed_at: '2026-12-16T10:31:51Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决编码代理 token 额度消耗与子代理等待的摩擦：把 Gemini 网页端经官方 MCP 接成子代理，以沙箱补丁与回滚交付本地改动。公开材料未含用户自述痛点，刚性属工作流结构推理。
+    evidence_ids:
+    - ev-b6590a5a131d8ce3
+    - ev-a92dbfb0356b1d15
+    - ev-0464c47a72038bd5
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有产品说明与发布记录，未见用户评价、issue 讨论或部署案例说明谁在何种场景持续使用；关注度不能替代采用证据。
+    evidence_ids:
+    - ev-b6590a5a131d8ce3
+    - ev-0464c47a72038bd5
+  - gate: model
+    status: insufficient
+    reason: 仓库与发布页未披露定价、付费主体或收入路径；按产品形态推断可能由个人开发者自用或开源赞助，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-0464c47a72038bd5
+    - ev-a92dbfb0356b1d15
+  - gate: truth
+    status: supported
+    reason: 发布记录显示它按文本与无障碍属性定位 Gemini 的 Chat/Task 控件并校验选中状态，无法确认 Task 时以退出码 13 拒绝发送，属 fail-closed 交付；默认密钥脱敏与工作区切换亦有文档，但缺可复现实测。
+    evidence_ids:
+    - ev-a92dbfb0356b1d15
+    - ev-0464c47a72038bd5
+  next_validation: 追踪 公开代码仓库 仓库的 issue 与 discussion，以及 releases 中关于 Gemini 界面变更导致失败的公开报告，确认实际部署场景与持续使用情况。
+  market: ''
+  job: 使用 Claude Code、Cursor 等本地编码代理的工程师，在额度受限或等待子代理返回时，把待改的代码任务交给 Gemini 网页端执行，并拿到可回滚的本地补丁。
+  job_en: Engineers running local coding agents such as Claude Code or Cursor hand code-change tasks to
+    Gemini Web when token quota is tight or a subagent is slow, and expect a sandboxed, rollback-able
+    local patch back.
+  pain: 公开材料显示产品主打“0-token-wait subagent”，即编码代理的 token 额度消耗与子代理等待是它针对的摩擦；但公开证据未给出用户自述的等待时长、额度成本或不采用的具体后果，痛点强度属结构推理。
+  pain_en: Public materials show the product targets '0-token-wait subagent' friction, i.e. token quota
+    burn and subagent wait time in coding agents; no user-reported wait times, quota costs or consequences
+    of not solving it are public, so pain intensity is a structural inference.
+  current_alternative: 旧做法是让主编码代理自己消耗 token 完成子任务，或手动在 Gemini 网页端复制粘贴代码与补丁；公开材料未记录用户实际如何绕过。
+  current_alternative_en: The old approach is letting the main coding agent burn its own tokens on subtasks,
+    or manually copy-pasting code and patches into Gemini Web; public materials do not record how users
+    actually work around it.
+  usage_reason: 推断：相较手动复制粘贴或主代理自耗 token，gemlatch 通过官方 MCP 把 Gemini 网页端接成子代理，自动发送任务、校验 Task 模式并在无法确认时以退出码
+    13 拒绝发送，再以沙箱补丁与回滚交付本地改动，省去人工搬运与失败后清理的步骤；额度紧张或子代理排队时工程师会选它。
+  usage_reason_en: 'Inference: versus manual copy-paste or main-agent token burn, gemlatch wires Gemini
+    Web in as a subagent over official MCP, auto-sends tasks, verifies Task mode and fails closed with
+    exit code 13 when unverifiable, then delivers local changes as sandboxed patches with rollback, removing
+    manual transfer and cleanup steps; engineers pick it when quota is tight or subagents queue.'

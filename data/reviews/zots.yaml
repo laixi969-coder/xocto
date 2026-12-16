@@ -40,3 +40,43 @@
   usage_reason_en: 'Inference: if Zots automatically passes tasks and results between agents, teams skip
     manually copying context, so they would choose it when several agents edit one codebase in parallel;
     public material does not describe the actions, so this needs verification.'
+- id: req-full-zots-2026-12-16
+  project_slug: zots
+  level: full
+  reviewed_at: '2026-12-16T10:36:13Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决多编码代理并行时任务与结果交接的问题，但公开材料只有一句描述，未说明痛点强度、现有替代与交付动作，价值结构无法成立。
+    evidence_ids:
+    - ev-331f81c4d551394f
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集Zots官方产品页或仓库README，确认代理间通信的具体机制、支持的编码代理与交付方式。
+  market: ''
+  job: 开发团队在多个编码代理并行处理同一代码库时，让代理之间传递任务与结果。
+  job_en: Development teams running multiple coding agents on the same codebase need agents to pass tasks
+    and results between each other.
+  pain: 公开材料只有一句产品描述，未说明多代理并行时任务与结果如何交接、哪里出错或丢失上下文，痛点无法从证据中还原。
+  pain_en: Public material offers only a one-line description and does not show how tasks and results
+    are handed off between parallel agents, or where context is lost, so the pain cannot be reconstructed
+    from evidence.
+  current_alternative: 公开材料未提及任何现有替代做法，无法确认团队目前是人工复制粘贴、自写脚本还是使用其他编排工具。
+  current_alternative_en: Public material mentions no existing alternative, so it is unknown whether teams
+    currently copy-paste manually, write custom scripts, or use other orchestration tools.
+  usage_reason: 推断：若Zots能自动在代理间传递任务与结果，团队可省去人工搬运上下文；但公开材料未说明具体动作与交付，选择理由无法成立。
+  usage_reason_en: 'Inference: if Zots automatically passes tasks and results between agents, teams would
+    skip manually moving context; but public material describes no concrete action or delivery, so the
+    reason to choose it cannot be established.'

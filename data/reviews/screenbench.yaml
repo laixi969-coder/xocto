@@ -119,3 +119,54 @@
   usage_reason: 用户要完成的任务是：前端工程师、全栈开发者；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: frontend engineers, full-stack developers Public materials do not yet
     explain why users choose this product over their existing approach.'
+- id: req-full-screenbench-2026-12-16
+  project_slug: screenbench
+  level: full
+  reviewed_at: '2026-12-16T10:35:01Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多屏应用开发中把设计系统交给 AI 代理的需求，痛点是手动粘贴易遗漏、跨屏代码不一致；不采用则需反复纠正生成结果。该判断为工作流结构推理，公开材料尚无用户抱怨或案例佐证强度。
+    evidence_ids:
+    - ev-ba0b1c9c2b45125e
+    - ev-adb0eade0c3c76c5
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从 287 增至 382，说明开发者社区持续关注该项目，但收藏与关注只反映注意力，不能证明目标用户已将其留在工作流或持续使用；缺少 issue、讨论或使用反馈。
+    evidence_ids:
+    - ev-ba0b1c9c2b45125e
+    - ev-adb0eade0c3c76c5
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价页、付费主体或收入路径；作为开源 MCP 工具，钱可能来自开发者个人、团队采购或赞助，这是判断而非已验证事实，缺少付费证据。
+    evidence_ids:
+    - ev-adb0eade0c3c76c5
+  - gate: truth
+    status: insufficient
+    reason: 产品说明称代理读取各屏组件与状态后生成一致代码并由开发者审查，但缺少可复现的公开演示、部署文档或 issue 记录来确认交付是否稳定发生及人工边界。
+    evidence_ids:
+    - ev-ba0b1c9c2b45125e
+  next_validation: 追踪 Screenbench 仓库的 issue、discussion 与 README 部署文档，确认是否有用户报告实际接入 MCP 工作台、替代手动粘贴流程及生成一致性结果。
+  market: ''
+  job: 前端工程师或全栈开发者在用 Claude Code、Cursor、Codex 等本地 AI 编码代理构建多屏应用时，需要把多屏 UI 设计系统（各屏组件、状态、样式规范）交给代理，让代理生成跨屏一致的代码，再由开发者审查后交付。
+  job_en: Frontend or full-stack developers building multi-screen apps with local AI coding agents (Claude
+    Code, Cursor, Codex) need to hand the agent a multi-screen UI design system — per-screen components,
+    states, style rules — so the agent generates consistent cross-screen code that the developer reviews
+    and ships.
+  pain: 公开材料显示，当前做法是手动把设计系统粘进对话；多屏应用涉及大量组件与状态，手工粘贴既繁琐又容易遗漏或前后不一致，导致 AI 生成的代码在不同屏之间风格漂移，开发者需要反复纠正。这是基于产品说明与工作流的结构推理，尚无用户抱怨或案例直接佐证强度。
+  pain_en: Public materials indicate the current practice is manually pasting the design system into the
+    chat; multi-screen apps involve many components and states, so manual pasting is tedious and prone
+    to omission or inconsistency, causing AI-generated code to drift in style across screens and forcing
+    repeated corrections. This is structural inference from the product description and workflow, not
+    yet backed by user complaints or cases.
+  current_alternative: 开发者目前把设计系统文本手动粘贴进 AI 编码代理的对话，或依赖代理对项目文件的零散读取，缺少一个让代理按屏读取组件与状态的结构化入口。
+  current_alternative_en: Developers currently paste design-system text manually into the AI coding agent's
+    chat, or rely on the agent's ad-hoc reading of project files, with no structured entry point for the
+    agent to read per-screen components and states.
+  usage_reason: 推断：相较手动粘贴，Screenbench 通过 MCP 协议把多屏设计系统以可视化工作台暴露给代理，代理可直接读取各屏组件与状态，省去逐次粘贴与人工核对一致性的步骤，因此正在用本地代理做多屏应用、且对跨屏一致性有要求的前端开发者会在搭建阶段选择它。
+  usage_reason_en: 'Inference: versus manual pasting, Screenbench exposes the multi-screen design system
+    to the agent as a visual workbench over MCP, so the agent reads per-screen components and states directly,
+    removing the repeated paste-and-recheck step; frontend developers using local agents on multi-screen
+    apps who care about cross-screen consistency would therefore adopt it at setup time.'

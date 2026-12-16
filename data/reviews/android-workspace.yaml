@@ -114,3 +114,53 @@
   usage_reason: 用户要完成的任务是：移动开发者、远程开发者；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: mobile developers, remote developers Public materials do not yet explain
     why users choose this product over their existing approach.'
+- id: req-full-android-workspace-2026-12-16
+  project_slug: android-workspace
+  level: full
+  reviewed_at: '2026-12-16T10:29:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的需求是：开发者在离开工位时仍要审查 AI 编码代理的改动并执行命令，痛点是审查被推迟到回到电脑前、手机端 diff 与终端割裂。公开仓库说明已给出输入（代理对话、diff、终端）、动作与交付闭环，属工作流结构推理，尚无用户抱怨或案例佐证痛点强度。
+    evidence_ids:
+    - ev-a0302de55ba954af
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 42 增至 52，说明社区注意到该项目，但星标只反映关注度，不能证明目标开发者已持续在通勤场景使用；公开材料缺少 issue、讨论或用户反馈说明谁在何种场景采用。
+    evidence_ids:
+    - ev-74c71e9c1cec8c68
+    - ev-a0302de55ba954af
+  - gate: model
+    status: insufficient
+    reason: 这是开源仓库，未披露定价、付费主体或收入路径；可能的付费方是愿意为移动端代理工作流付费的个人开发者或团队，但这是判断而非已验证事实，公开材料没有采购或订阅记录。
+    evidence_ids:
+    - ev-a0302de55ba954af
+  - gate: truth
+    status: insufficient
+    reason: 产品说明称可在手机上原生运行 Antigravity 引擎并集成 Alpine 终端，但公开材料没有部署文档、可复现实测或 issue 记录，无法核对在手机上的实际交付稳定性，以及代码改动与终端命令的人工确认和安全边界。
+    evidence_ids:
+    - ev-a0302de55ba954af
+  next_validation: 追踪该 公开代码仓库 仓库的 issue、discussion 与 README 更新，确认是否有用户报告在手机端实际审查 diff、运行终端的具体场景与结果。
+  market: ''
+  job: 移动开发者在通勤、外出或离开工位时，用手机打开 Android-Workspace，处理 Antigravity 编码代理产出的对话记录、代码 diff 与终端命令，完成对 AI 改动的审查、追问和必要的命令执行，而不必等到回到电脑前。
+  job_en: A mobile developer, while commuting or away from the desk, opens Android-Workspace on a phone
+    to review Antigravity agent chat, inspect code diffs and run terminal commands, so AI-generated changes
+    can be checked and followed up without waiting to return to a computer.
+  pain: 公开材料只给出产品能力，未提供用户抱怨；从工作流结构推断，AI 编码代理的产出需要人工审查与确认，若只能在桌面端完成，审查会被推迟到回到工位，阻塞后续合并或继续迭代，而手机浏览器或 SSH
+    客户端在触屏上查看 diff 与终端体验割裂。
+  pain_en: Public materials state product capabilities only, with no user complaints; by workflow inference,
+    AI agent output still needs human review and confirmation, and if that can only happen on a desktop
+    the review is deferred until the developer returns, blocking merge or further iteration, while phone
+    browsers or SSH clients split diff review and terminal work across awkward touch interfaces.
+  current_alternative: 公开材料未说明现有替代；可观察的旧做法是回到桌面端 Antigravity/IDE 审查，或在手机上用 SSH 客户端、浏览器访问远程仓库与终端，分别处理 diff
+    与命令。
+  current_alternative_en: Public materials do not describe existing alternatives; the observable old approach
+    is returning to a desktop Antigravity/IDE to review, or using an SSH client and browser on the phone
+    to reach remote repos and terminals, handling diffs and commands separately.
+  usage_reason: 推断：相较在手机上分别用 SSH 客户端和浏览器拼凑审查流程，该产品把代理对话、diff 查看与 Alpine 终端放进同一个触屏 Material 3 界面，减少在应用间切换和在小屏上定位改动的步骤，因此会在通勤或外出时收到代理产出、需要快速确认改动的移动开发者会选择它。
+  usage_reason_en: 'Inference: compared with stitching together an SSH client and a browser on a phone,
+    the product puts agent chat, diff viewing and an Alpine terminal in one touch-friendly Material 3
+    interface, cutting app switching and the effort of locating changes on a small screen, so mobile developers
+    who receive agent output while commuting or away and need a quick confirmation would choose it.'

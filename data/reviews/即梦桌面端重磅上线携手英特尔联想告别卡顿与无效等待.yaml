@@ -40,3 +40,52 @@
   usage_reason_en: 'Inference: a desktop client with hardware tuning can cut generation and rendering
     waits, letting creators revise shots continuously in one environment, so high-volume short-drama teams
     would try it first.'
+- id: req-full-即梦桌面端重磅上线携手英特尔联想告别卡顿与无效等待-2026-12-16
+  project_slug: 即梦桌面端重磅上线携手英特尔联想告别卡顿与无效等待
+  level: full
+  reviewed_at: '2026-12-16T10:36:23Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决短剧与影像创作者批量生成、修改镜头时的卡顿与等待痛点；公开材料显示即梦提供文生图、图生视频、智能画布与局部重绘，旧流程为网页端生成加手动导出，不解决的后果是创作节奏被打断。此为工作流结构推理，性能改善幅度未披露。
+    evidence_ids:
+    - ev-1a63ce0b2aa0df25
+    - ev-f9b388bb41d8ef2d
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料仅有即梦产品功能说明与第三方入口介绍，缺少创作者采用、留存、客户案例或公开评价，无法判断桌面端是否形成稳定使用；市场检索未发现相关行业公开资料。
+    evidence_ids:
+    - ev-1a63ce0b2aa0df25
+    - ev-f9b388bb41d8ef2d
+    - ev-fa45fb9a6dc31872
+  - gate: model
+    status: insufficient
+    reason: 未披露桌面端定价、会员或团队授权方式；买方可能是个人创作者、短剧制作团队或广告公司，收入路径属判断而非已验证事实，需看官方定价页。
+    evidence_ids:
+    - ev-f9b388bb41d8ef2d
+  - gate: truth
+    status: insufficient
+    reason: 与英特尔、联想合作减少卡顿的说法缺少可核对的性能数据、部署文档或实测结果，生成质量与人工修改边界也未披露，交付确定性尚不能确认。
+    evidence_ids:
+    - ev-1a63ce0b2aa0df25
+  next_validation: 即梦官方桌面端发布页或更新日志中关于性能改善幅度、定价与创作者案例的公开说明。
+  market: ''
+  job: 短剧与影像创作者在批量生成和修改镜头时，把脚本、分镜与素材交给即梦桌面端生成或调整画面，最终拿到可用的成片片段。
+  job_en: Short-drama and video creators batch-generate and revise shots from scripts, storyboards and
+    footage in the Jimeng desktop client, aiming to obtain usable finished clips.
+  pain: 公开材料只说明即梦提供文生图、图生视频、智能画布与局部重绘等能力，并称桌面端与英特尔、联想合作以减少卡顿和等待；批量出片时排队、重试与反复导出会打断创作节奏，但具体卡顿程度与改善幅度未披露，属结构推理。
+  pain_en: Public material shows Jimeng offers text-to-image, image-to-video, smart canvas and inpainting,
+    and claims the desktop client with Intel and Lenovo reduces lag and waiting; queueing, retries and
+    repeated exports during batch output interrupt creative rhythm, though the actual lag and improvement
+    are undisclosed — a structural inference.
+  current_alternative: 网页端生成工具（即梦网页版等）配合剪映手动导出，或把镜头外包给后期团队；公开材料提到即梦可与剪映、抖音协同形成创作闭环。
+  current_alternative_en: Web-based generators (including Jimeng web) with manual export to Jianying,
+    or outsourcing shots to post-production teams; public material notes Jimeng links with Jianying and
+    Douyin into a creation loop.
+  usage_reason: 推断：相较网页端逐条生成再手动导出，桌面端把生成、局部重绘与扩图放在同一画布环境，并借硬件适配减少等待，使高频批量改镜头的短剧团队能在同一处连续修改，因此会优先尝试。
+  usage_reason_en: 'Inference: versus generating one by one on the web and exporting manually, the desktop
+    client keeps generation, inpainting and outpainting in one canvas environment and uses hardware tuning
+    to cut waits, letting high-volume short-drama teams revise shots continuously in one place, so they
+    would try it first.'

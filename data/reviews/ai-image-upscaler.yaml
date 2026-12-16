@@ -39,3 +39,49 @@
   usage_reason_en: 'Inference: the local model removes upload and account steps, appealing to users who
     do not want to send photos to the cloud or need repeated processing; public evidence of sustained
     use is still missing.'
+- id: req-full-ai-image-upscaler-2026-12-16
+  project_slug: ai-image-upscaler
+  level: full
+  reviewed_at: '2026-12-16T10:29:21Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决低分辨率照片放大后模糊、无法用于印刷或上架的需求，痛点是云端工具要求上传原图、注册账号并受次数限制；本地模型直接在本机完成4倍放大，交付路径可确定。此为工作流结构推理，尚无用户评价佐证。
+    evidence_ids:
+    - ev-9c15f203e799e991
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标约171–179且近期小幅回落，只能说明关注度；缺少用户评价、客户案例或重复使用证据，无法判断是否形成持续采用共识。
+    evidence_ids:
+    - ev-03b5762926a46b6a
+    - ev-9c15f203e799e991
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未披露定价或付费路径；可能来自本地软件授权、增值服务或企业部署，但这是判断而非已验证事实，也无采购或付费记录。
+    evidence_ids:
+    - ev-9c15f203e799e991
+  - gate: truth
+    status: insufficient
+    reason: 本地处理、无上传限制是明确承诺，但缺少可复现实测、放大质量对比、导出格式与人工确认边界，无法核对承诺是否确定性交付。
+    evidence_ids:
+    - ev-9c15f203e799e991
+  next_validation: 收集该仓库的发布说明、issue/discussion 讨论或可复现实测，核验4倍放大的输出质量、导出格式与本地运行要求。
+  market: ''
+  job: 摄影师或电商卖家在拿到低分辨率原图（如旧照片、供应商提供的商品图）需要用于印刷、上架或交付时，在Windows本机用本地模型把照片放大至4倍并导出可用结果。
+  job_en: A photographer or e-commerce seller who has a low-resolution source image (an old photo, a supplier-provided
+    product shot) needed for print, listing, or delivery runs a local model on Windows to upscale it up
+    to 4x and export a usable result.
+  pain: 低分辨率照片直接放大后细节模糊、边缘发虚，无法满足印刷或商品展示要求；改用在线放大工具则要把原图上传到云端，涉及隐私顾虑、账号注册和上传次数限制。
+  pain_en: Directly enlarging a low-resolution photo yields blurry detail and soft edges that fail print
+    or product-display requirements; online upscalers instead require uploading the original to the cloud,
+    raising privacy concerns plus account signup and upload-count limits.
+  current_alternative: 使用在线AI放大网站、付费云端放大工具，或在Photoshop等图像编辑软件中手动插值放大并锐化。
+  current_alternative_en: Using online AI upscaling websites, paid cloud upscaling tools, or manually
+    interpolating and sharpening in image editors such as Photoshop.
+  usage_reason: 推断：相较在线工具，本地模型把上传原图、注册账号、受次数限制这几步直接省掉，照片不出本机即可完成4倍放大，因此对处理客户原图或批量商品图、不愿上传云端的摄影师和电商卖家更有吸引力；该动机来自产品能力与任务结构，尚无用户反馈佐证。
+  usage_reason_en: 'Inference: versus online tools, the local model removes the upload, account-signup,
+    and quota steps entirely, so a photo never leaves the machine while still being upscaled 4x; this
+    appeals to photographers and sellers handling client originals or bulk product shots who will not
+    upload to the cloud. The motive is derived from product capability and task structure, not user feedback.'

@@ -40,3 +40,48 @@
   usage_reason_en: 'Inference: if it extracts terms from signed SAFEs and generates a cap table, it reduces
     document-by-document entry and checking, appealing to early companies without dedicated finance staff;
     parsing accuracy is unverified.'
+- id: req-full-captable-by-lovie-2026-12-16
+  project_slug: captable-by-lovie
+  level: full
+  reviewed_at: '2026-12-16T10:30:20Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 SAFE 融资后整理股权结构表的需求，痛点是多份协议人工录入易漏项、算错稀释并需反复与律师核对；这是基于产品说明与工作流的结构推理，具体解析与交付能力仍待核验。
+    evidence_ids:
+    - ev-6dbbc5b56a52176b
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品页一句描述，没有客户案例、用户评价或采用数据，无法判断创始人是否已把它纳入融资后流程。
+    evidence_ids:
+    - ev-6dbbc5b56a52176b
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、计费单位或买方，无法判断收入来自创始人、律所还是投资机构；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-6dbbc5b56a52176b
+  - gate: truth
+    status: insufficient
+    reason: 缺少 SAFE 解析准确率、人工复核流程或部署文档，无法确认股权结构表能否确定性交付，也未说明 MCP 优先方式如何接入用户工作流。
+    evidence_ids:
+    - ev-6dbbc5b56a52176b
+  next_validation: 收集 CapTable by Lovie 官方定价页、SAFE 解析示例或客户案例，以核验交付确定性与付费路径。
+  market: ''
+  job: 早期创业公司创始人或财务人员在完成一轮或多轮 SAFE 融资后，把已签署的 SAFE 协议交给工具，整理出反映各投资人持股与稀释关系的股权结构表，用于后续融资、董事会汇报或投资人沟通。
+  job_en: After closing one or more SAFE rounds, early-stage founders or finance staff hand the signed
+    SAFE agreements to a tool to produce a cap table reflecting each investor's stake and dilution, for
+    use in later fundraising, board reporting or investor communication.
+  pain: SAFE 条款分散在多份协议中，人工录入电子表格容易漏项或算错稀释，融资后还需反复与律师核对，而早期公司通常没有专职财务人员承担这项工作。
+  pain_en: SAFE terms are spread across multiple agreements, so manual spreadsheet entry is prone to omissions
+    or dilution errors and requires repeated lawyer checks, while early-stage companies usually lack dedicated
+    finance staff for this work.
+  current_alternative: 用电子表格手工录入 SAFE 条款，或请律师、股权管理服务（如 Carta 类工具）整理股权结构表。
+  current_alternative_en: Manually entering SAFE terms into spreadsheets, or asking lawyers and equity
+    management services (e.g. Carta-style tools) to build the cap table.
+  usage_reason: 推断：相较逐份手工录入，若产品能直接从已签署 SAFE 中提取金额、估值上限、折扣等条款并自动汇总成股权结构表，就省去逐份录入与交叉核对这一步，适合刚完成 SAFE 融资、尚无专职财务的早期公司；解析准确性尚未核验。
+  usage_reason_en: 'Inference: compared with document-by-document manual entry, if the product extracts
+    amount, valuation cap and discount terms directly from signed SAFEs and assembles the cap table automatically,
+    it removes the entry and cross-checking step, appealing to early companies that just closed a SAFE
+    round without dedicated finance staff; parsing accuracy is unverified.'

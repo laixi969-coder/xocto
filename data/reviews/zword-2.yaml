@@ -124,3 +124,52 @@
   usage_reason: 用户要完成的任务是：安全研究员、逆向工程师；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: security researchers, reverse engineers Public materials do not yet explain
     why users choose this product over their existing approach.'
+- id: req-full-zword-2-2026-12-16
+  project_slug: zword-2
+  level: full
+  reviewed_at: '2026-12-16T10:36:17Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是逆向工程师面对陌生二进制时需先还原函数、引用与控制流才能判断行为的任务；公开材料显示输入为机器码、旧做法是逐函数手读反编译输出，且结论需可回溯到原始字节，痛点与交付闭环在结构上成立，属工作流推理而非用户采用证据。
+    evidence_ids:
+    - ev-d9f9cfb1eb8bcee3
+    - ev-2b968256aa6d569e
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从 2,883 升至 3,114，说明开发者社区持续关注，但收藏与发布记录只反映关注度，未见目标用户持续使用、复刻部署或公开评价，强场景是否被真实采用仍未核验。
+    evidence_ids:
+    - ev-3b9e031ad97f0796
+    - ev-41a6d070b90f0531
+  - gate: model
+    status: insufficient
+    reason: 公开材料未见定价页、付费主体或单位经济，钱可能来自安全团队、逆向工具订阅方或开源赞助，这是判断而非已验证事实；付费路径缺口不否定需求成立。
+    evidence_ids:
+    - ev-2b968256aa6d569e
+  - gate: truth
+    status: insufficient
+    reason: “数秒反编译整个二进制”“每个答案以原始字节为据”目前只有官方自述，缺少可复现的公开实测、issue 讨论或第三方评测来确认交付确定性与人工复核边界。
+    evidence_ids:
+    - ev-d9f9cfb1eb8bcee3
+    - ev-4595d377405eac1b
+  next_validation: 追踪 zword 仓库的 issue、discussion 与 releases 说明，确认是否有用户公开报告在真实二进制上部署、替代了 Ghidra/IDA 的哪一步流程。
+  market: ''
+  job: 逆向工程师或安全研究员拿到来源不明的可执行文件、库、固件或应用包时，需要弄清其函数结构、控制流与数据结构，以便判断行为、定位漏洞或评估风险。
+  job_en: A reverse engineer or security researcher who receives an unknown executable, library, firmware
+    image or app package needs to understand its functions, control flow and data structures in order
+    to judge behavior, locate vulnerabilities or assess risk.
+  pain: 公开材料显示这类分析对象是机器码，需先识别函数、追踪引用再反编译为可读代码；逐函数人工阅读反汇编输出耗时，且 AI 给出的结论若无法回溯到原始字节就不可采信。
+  pain_en: Public materials show the input is machine code that must first be parsed into functions and
+    cross-references before becoming readable; reading disassembly function by function is slow, and AI
+    answers that cannot be traced back to the original bytes are not trustworthy.
+  current_alternative: 公开材料点名的旧做法是逐函数手读 Ghidra 或 IDA 的反编译输出，再自行整理控制流与结构；材料未说明用户是否已用其他 AI 工具辅助。
+  current_alternative_en: The named incumbent workflow is reading Ghidra or IDA decompiler output function
+    by function and manually assembling control flow and structures; the materials do not say whether
+    users already pair this with other AI tools.
+  usage_reason: 推断：相较逐函数手读反汇编，zword 一次性把整个二进制反编译为带类型的 C 并追踪全部引用，代理回答时以原始字节为据，用户因此省去手工拼接函数与核对结论来源的步骤；需要快速摸清陌生二进制全貌的逆向工程师会因此选择它。
+  usage_reason_en: 'Inference: instead of reading disassembly function by function, zword decompiles the
+    whole binary to typed C in one pass, follows every reference, and grounds each agent answer in the
+    original bytes, removing the manual stitching and source-checking steps; reverse engineers who need
+    a fast whole-binary overview would choose it for that reason.'

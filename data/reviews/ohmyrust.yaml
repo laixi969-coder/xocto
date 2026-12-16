@@ -43,3 +43,49 @@
   usage_reason_en: 'Inference: ohmyrust packages build caching, strict Clippy checks, and verified porting
     as an agent-callable skill and CLI, reducing repeated full builds and manual step-by-step checks,
     so developers who need AI agents to reliably deliver Rust code would try it.'
+- id: req-full-ohmyrust-2026-12-16
+  project_slug: ohmyrust
+  level: full
+  reviewed_at: '2026-12-16T10:33:47Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 Rust 开发者在 AI 代理修改或移植代码时反复编译、检查与验证的痛点，输入是项目代码，动作是缓存构建、严格检查和验证移植，交付是可编译结果；这是基于产品说明的工作流结构推理。
+    evidence_ids:
+    - ev-db7e3f98cc75f866
+    - ev-1d297edfeb70ac96
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从269增至557，显示开发者关注度上升，但星标只属关注度证据，缺少用户反馈、issue 讨论或重复使用证据证明已进入日常工作流。
+    evidence_ids:
+    - ev-db7e3f98cc75f866
+    - ev-ea2538deb53bc316
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径；可能的买方是使用 Rust 的软件团队，但这是判断，不是已验证事实，公开材料也未见采购或商业授权记录。
+    evidence_ids:
+    - ev-db7e3f98cc75f866
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明验证移植的判定标准、失败处理和安全边界，承诺能否确定性交付仍需核验；零依赖与严格 Clippy 的具体实现细节也未公开。
+    evidence_ids:
+    - ev-db7e3f98cc75f866
+  next_validation: 收集 ohmyrust 仓库的 issue、discussion 或发布说明，确认构建缓存与可验证移植的实际使用反馈、验证标准与失败处理方式。
+  market: ''
+  job: Rust 开发者在让 AI 编码代理修改或移植 Rust 项目时，需要处理构建缓存、严格 Clippy 检查和编译验证，最终交付可编译且通过检查的代码。
+  job_en: Rust developers, when having an AI coding agent modify or port a Rust project, handle build
+    caching, strict Clippy checks, and compile verification to deliver code that builds and passes checks.
+  pain: 公开材料显示该工具面向 AI 代理修改 Rust 代码的场景；结构推理上，代理反复触发完整编译、Clippy 报错和移植结果难以核对会拖慢迭代并增加人工复核负担。
+  pain_en: Public materials position the tool for AI agents editing Rust code; by structural inference,
+    repeated full builds, Clippy failures, and hard-to-verify porting results slow iteration and add manual
+    review burden.
+  current_alternative: 开发者通常手动运行 cargo build、cargo clippy 和测试，或让代理自行调用编译命令，缺少统一的缓存与验证封装。
+  current_alternative_en: Developers typically run cargo build, cargo clippy, and tests manually, or let
+    the agent invoke compile commands on its own, without a unified caching and verification wrapper.
+  usage_reason: 推断：ohmyrust 把构建缓存、严格 Clippy 检查和可验证移植封装成代理可直接调用的技能与零依赖命令行工具，减少代理反复触发完整编译和人工逐项检查的步骤，因此需要让
+    AI 代理稳定交付 Rust 代码的开发者会尝试它。
+  usage_reason_en: 'Inference: ohmyrust packages build caching, strict Clippy checks, and verified porting
+    as an agent-callable skill and zero-dependency CLI, reducing repeated full builds and manual step-by-step
+    checks, so developers who need AI agents to reliably deliver Rust code would try it.'

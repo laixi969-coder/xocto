@@ -40,3 +40,45 @@
   usage_reason_en: 'Inference: if Pzip searches compressed data directly, analysts skip decompression
     and rescanning, so security teams handling large captures would choose it during investigation; no
     test or user evidence yet.'
+- id: req-full-pzip-2026-12-16
+  project_slug: pzip
+  level: full
+  reviewed_at: '2026-12-16T10:34:37Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决抓包压缩后检索的负担：安全分析人员排查流量时需先解压再检索，耗时且占存储。公开材料仅一句定位，旧流程与交付形态为结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-058ed56288bd9a31
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库一句定位，缺少用户评价、issue 讨论或采用信号，无法判断安全团队是否认可该工作流。
+    evidence_ids:
+    - ev-058ed56288bd9a31
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露商业路径、买方或收费方式；安全团队自建或企业采购均属推断，非已验证事实。
+    evidence_ids:
+    - ev-058ed56288bd9a31
+  - gate: truth
+    status: insufficient
+    reason: 缺少可复现实测，无法核验压缩态检索的准确性与性能，交付能否确定发生尚无公开证据。
+    evidence_ids:
+    - ev-058ed56288bd9a31
+  next_validation: 收集 Pzip 仓库文档或可复现实测，核验压缩态检索的准确性与性能，并查看 issue 中是否有安全分析场景的使用反馈。
+  market: ''
+  job: 安全分析人员在排查网络流量时，面对体积庞大的抓包文件，需要压缩存储并直接检索数据包内容，以定位异常连接。
+  job_en: Security analysts investigating network traffic need to compress large packet captures and search
+    packet contents directly to locate anomalous connections.
+  pain: 抓包文件体积大，常规做法需先解压再检索，排查耗时；这是从产品定位推断的痛点，尚无用户反馈佐证。
+  pain_en: Packet captures are large and usually require decompression before searching, slowing investigation;
+    this pain is inferred from the product positioning, with no user feedback yet.
+  current_alternative: 使用抓包工具保存文件后解压，再用 grep 或专用分析工具检索。
+  current_alternative_en: Saving captures with packet tools, decompressing them, then searching with grep
+    or specialized analysis tools.
+  usage_reason: 推断：若 Pzip 能在压缩数据上直接检索，分析人员可省去解压和二次扫描的步骤，因此处理大流量抓包的安全团队会在排查时选择它；但尚无实测或用户证据。
+  usage_reason_en: 'Inference: if Pzip searches compressed data directly, analysts skip decompression
+    and rescanning, so security teams handling large captures would choose it during investigation; no
+    test or user evidence yet.'

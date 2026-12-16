@@ -40,3 +40,47 @@
   usage_reason_en: 'Inference: TurnShift centralizes team availability in a shared calendar to resolve
     conflicts, cutting repeated confirmation across chats and spreadsheets, so shift-based team leads
     choose it when scheduling.'
+- id: req-full-turnshift-2026-12-16
+  project_slug: turnshift
+  level: full
+  reviewed_at: '2026-12-16T10:35:41Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决团队排班与会议协调中的时间冲突问题，痛点明确；但公开材料仅有产品页一句定位，AI 具体动作未披露，价值结构仅初步成立。
+    evidence_ids:
+    - ev-56b8d31ba26e4c1c
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品页一句定位，缺少用户评价、采用规模或团队使用反馈，无法判断团队是否已将其留在排班工作流中。
+    evidence_ids:
+    - ev-56b8d31ba26e4c1c
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与买方，可能按团队席位向企业收费，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-56b8d31ba26e4c1c
+  - gate: truth
+    status: insufficient
+    reason: 未说明 AI 如何读取日历、处理冲突及人工确认边界，交付确定性无法核验。
+    evidence_ids:
+    - ev-56b8d31ba26e4c1c
+  next_validation: 收集 TurnShift 官方产品页或定价页，核验其 AI 排班动作、日历集成方式与收费模式。
+  market: ''
+  job: 团队负责人在安排轮班或会议时，处理成员可用时间与日历冲突，以确定可执行的排班或会议时间。
+  job_en: Team leads scheduling shifts or meetings handle member availability and calendar conflicts to
+    settle an executable roster or meeting time.
+  pain: 团队排班和会议协调依赖个人日历与群聊反复确认，冲突发现晚、改期成本高；公开材料仅有产品页一句定位，未披露用户抱怨或采用数据。
+  pain_en: Team scheduling and meeting coordination rely on personal calendars and group chats with repeated
+    confirmation, so conflicts surface late and rescheduling is costly; public material only has a one-line
+    product positioning, with no user complaints or adoption data disclosed.
+  current_alternative: 团队使用 Google Calendar 个人日历、共享表格或群聊手动协调时间；公开材料未直接描述这些替代行为，属于工作流结构推理。
+  current_alternative_en: Teams manually coordinate using personal Google Calendars, shared spreadsheets
+    or group chats; public material does not directly describe these alternatives, so this is workflow-structure
+    inference.
+  usage_reason: 推断：TurnShift 把团队可用时间集中到一个共享日历中协调冲突，减少在群聊和表格间反复确认的步骤，因此轮班制团队负责人会在排班或约会议时选择它；公开材料未提供用户反馈支持该动机。
+  usage_reason_en: 'Inference: TurnShift centralizes team availability in a shared calendar to resolve
+    conflicts, cutting repeated confirmation across chats and spreadsheets, so shift-based team leads
+    choose it when scheduling; public material provides no user feedback supporting this motive.'

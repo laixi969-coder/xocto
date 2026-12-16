@@ -41,3 +41,48 @@
   usage_reason_en: 'Inference: Codex lets the designer generate and submit code directly, removing the
     wait for front-end scheduling and the step of restating design details, so design teams with front-end
     needs and tight schedules would choose it for small interface changes.'
+- id: req-full-at-coderabbit-a-designer-turns-ideas-into-software-with-code-2026-12-16
+  project_slug: at-coderabbit-a-designer-turns-ideas-into-software-with-code
+  level: full
+  reviewed_at: '2026-12-16T10:30:02Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 案例只说明设计师用 Codex 写代码并提交拉取请求，未披露交接痛点、旧替代方式或不采用后果；CodeRabbit 自身产品如何接入该流程也未说明，无法确认它解决的需求与交付闭环。
+    evidence_ids:
+    - ev-a65a84bec1cf1c02
+    - ev-31ae2d991f385f7d
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: CodeRabbit 官方博客或文档中关于设计师用 Codex 从设计到生产的完整案例说明，含人工评审、测试与上线确认步骤。
+  market: ''
+  job: CodeRabbit 的设计师 Isabella Wang 在完成界面或动画设计稿后，需要把设计想法变成可上线的代码改动，提交拉取请求并推进到生产环境，交付客户可用的动画。
+  job_en: After finishing an interface or animation design, CodeRabbit designer Isabella Wang needs to
+    turn the design idea into shippable code changes, open a pull request and push them to production,
+    delivering an animation customers can use.
+  pain: 公开材料只说明设计师用 Codex 写代码并提交拉取请求，未披露她在交接中遇到的具体痛点，例如等待前端排期、动画效果失真或反复返工；这些只能作为结构推理，不能当作已证实的用户痛点。
+  pain_en: The public material only says the designer used Codex to write code and open a pull request;
+    it does not disclose her specific handoff pain, such as waiting for front-end scheduling, animation
+    drift or repeated rework. These remain structural inferences, not documented user pain.
+  current_alternative: 公开材料未说明她此前如何完成同类改动；按常见流程推断，旧做法是把设计稿交给前端工程师排期实现，设计师通过评审和反复修改确认效果。
+  current_alternative_en: The public material does not state how she handled such changes before; by common
+    workflow inference, the old way is to hand the design to a front-end engineer for scheduled implementation,
+    with the designer confirming results through reviews and repeated revisions.
+  usage_reason: 推断：Codex 让设计师直接生成并提交代码，省去等待前端排期和逐条转述设计细节的环节，因此有前端实现需求但排期紧张的设计团队会在小范围界面改动时选择它；案例未说明 CodeRabbit
+    自身产品如何接入这一流程。
+  usage_reason_en: 'Inference: Codex lets the designer generate and submit code directly, removing the
+    wait for front-end scheduling and the step of restating design details, so design teams with front-end
+    needs and tight schedules would choose it for small interface changes; the case does not explain how
+    CodeRabbit''s own product fits into this workflow.'

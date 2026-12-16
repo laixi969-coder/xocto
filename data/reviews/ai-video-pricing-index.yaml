@@ -114,3 +114,53 @@
   usage_reason: 用户要完成的任务是：视频创作者、营销团队、独立开发者；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: video creators, marketing teams, independent developers Public materials
     do not yet explain why users choose this product over their existing approach.'
+- id: req-full-ai-video-pricing-index-2026-12-16
+  project_slug: ai-video-pricing-index
+  level: full
+  reviewed_at: '2026-12-16T10:29:37Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决选 AI 视频平台时逐站核对 96 家订阅与 API 报价的痛点，按模型、分辨率、时长统一为按片价格并标注来源与核验日期；不解决则选型耗时、预算易错。此为工作流结构推理，尚无用户抱怨或案例直接佐证。
+    evidence_ids:
+    - ev-3331d30048e91fb1
+    - ev-ed043cfe06e77a9f
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏从 44 升至 198，说明开发者社区注意到该项目，但收藏与关注属规模信号，不能证明目标用户持续使用或形成共识；公开材料缺少 issue、讨论或使用反馈。
+    evidence_ids:
+    - ev-3331d30048e91fb1
+    - ev-881b37b053f1ee4f
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价页、付费主体或收入路径；可能来自开发者订阅、API/MCP 调用或赞助，但均为判断而非已验证事实，缺少付费与单位经济证据。
+    evidence_ids:
+    - ev-ed043cfe06e77a9f
+  - gate: truth
+    status: insufficient
+    reason: 产品声称 2,100+ 条费率附来源与核验日期，但公开材料未提供可复现的核验记录、更新频率或 MCP 接口实测，交付能否稳定发生尚缺证据。
+    evidence_ids:
+    - ev-3331d30048e91fb1
+    - ev-a48f50e46fdb966e
+  next_validation: 追踪 aivideowatch 仓库的 issue 与 discussion，确认是否有用户报告实际比价场景、替代的旧流程及对数据准确性的反馈。
+  market: ''
+  job: 视频创作者、营销团队和独立开发者在为具体项目挑选 AI 视频生成平台时，需要按模型、分辨率、时长把 96 个平台的订阅价与 API 按片成本换算成可比口径，并核对来源与核验日期，以完成选型与预算。
+  job_en: Video creators, marketing teams and independent developers choosing an AI video platform for
+    a specific project need to normalize subscription and per-clip API costs across 96 platforms by model,
+    resolution and duration, with source links and check dates, to finish selection and budgeting.
+  pain: 公开材料显示平台分散在 96 家、模型 33 个，订阅与 API 计价口径不同，用户只能逐站核对；不解决则选型耗时且预算易算错。这是从产品覆盖范围与计价维度作出的工作流推理，尚无用户抱怨或案例直接佐证。
+  pain_en: Public materials show 96 platforms and 33 models with differing subscription and API pricing
+    units, forcing site-by-site checking; leaving it unsolved costs selection time and risks budget errors.
+    This is a workflow inference from coverage and pricing dimensions, not yet backed by user complaints
+    or cases.
+  current_alternative: 公开材料未描述用户现有做法；从产品定位推断，旧做法是逐个平台官网查价、自行换算按片成本并手工记录，或依赖零散博客与社区帖子。
+  current_alternative_en: Public materials do not describe current practice; inferred from positioning,
+    the old approach is checking each platform's site, converting per-clip costs by hand and keeping ad-hoc
+    notes or relying on scattered blog and forum posts.
+  usage_reason: 推断：相较逐站查价，产品把 2,100+ 条费率按模型、分辨率、时长统一成按片价格并附来源与核验日期，省去逐站打开与手工换算这一步，因此需要快速比价或程序化查询的创作者与开发者会在选型时选择它。
+  usage_reason_en: 'Inference: versus site-by-site checking, the product normalizes 2,100+ rates into
+    per-clip prices by model, resolution and duration with source links and check dates, removing the
+    step of opening each site and converting by hand, so creators and developers needing fast comparison
+    or programmatic queries would pick it during selection.'

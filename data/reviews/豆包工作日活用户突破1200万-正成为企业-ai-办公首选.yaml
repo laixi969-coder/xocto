@@ -40,3 +40,54 @@
   usage_reason_en: 'Inference: employees hand whole materials to the assistant, which directly produces
     summaries or drafts, removing page-by-page reading and drafting from scratch, so they choose it before
     deadlines or meetings; the report gives no direct evidence of user motivation.'
+- id: req-full-豆包工作日活用户突破1200万-正成为企业-ai-办公首选-2026-12-16
+  project_slug: 豆包工作日活用户突破1200万-正成为企业-ai-办公首选
+  level: full
+  reviewed_at: '2026-12-16T10:36:38Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决办公材料起草、摘要与问答的需求，痛点是人工通读与从零起草耗时；官网仅说明写作、翻译、编程与问答能力，价值判断属工作流结构推理，非用户口述。
+    evidence_ids:
+    - ev-06a6f806512a762d
+    - ev-91975159ae31fa1f
+  - gate: consensus
+    status: insufficient
+    reason: 标题称工作日活用户突破1200万，但所引证据仅为官网与入口页的功能描述，无使用规模、留存或企业采用数据，企业办公共识无法核验。
+    evidence_ids:
+    - ev-06a6f806512a762d
+    - ev-91975159ae31fa1f
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、企业版采购路径或付费客户，钱可能来自个人订阅或企业采购，均属判断而非已验证事实。
+    evidence_ids:
+    - ev-06a6f806512a762d
+    - ev-9b44cc95572dd821
+  - gate: truth
+    status: insufficient
+    reason: 缺少留存、复购或企业部署证据，无法确认用户已把豆包长期留在办公工作流中；官网功能描述不能证明确定性交付。
+    evidence_ids:
+    - ev-06a6f806512a762d
+    - ev-91975159ae31fa1f
+  next_validation: 豆包官方企业版定价页或企业客户案例，用以核验企业付费路径与部署方式。
+  market: ''
+  job: 企业员工在赶文档、会前整理或读表格时，把整份文档、表格或会议记录交给对话助手，要求它起草段落、生成摘要或回答具体问题，拿到可直接修改的文本或答案。
+  job_en: Enterprise employees, when facing a document deadline, a meeting or a spreadsheet to read, hand
+    the whole document, spreadsheet or meeting notes to a conversational assistant to draft sections,
+    produce summaries or answer specific questions, and get text or answers they can edit directly.
+  pain: 公开材料只说明豆包是写作、翻译、编程与问答助手（ev-06a6f806512a762d），未直接记录用户抱怨；从任务结构推断，办公材料分散在多个文件里，人工通读、摘录和从零起草耗时且易漏关键信息，这是工作流推理而非用户口述。
+  pain_en: Public material only describes Doubao as a writing, translation, coding and Q&A assistant (ev-06a6f806512a762d)
+    and records no user complaints; inferred from task structure, office materials are scattered across
+    files and manual reading, extraction and drafting from scratch are slow and error-prone. This is workflow
+    reasoning, not user testimony.
+  current_alternative: 员工此前用搜索引擎查资料、用办公软件自带功能或人工逐份阅读与起草；同类对话助手如 Gemini 也提供写作与规划辅助（ev-710a95802ac0199b），说明该任务已有替代路径。
+  current_alternative_en: Employees previously used search engines, built-in office software features,
+    or manual reading and drafting; comparable assistants such as Gemini also offer writing and planning
+    help (ev-710a95802ac0199b), showing substitute paths already exist.
+  usage_reason: 推断：相较逐页翻阅和从零起草，员工把整份材料交给对话助手即可直接得到摘要或草稿，省去通读与起笔两步，因此在赶文档或会前会选择它；公开材料未提供用户选择动机的直接证据。
+  usage_reason_en: 'Inference: compared with page-by-page reading and drafting from scratch, handing whole
+    materials to the assistant yields a summary or draft directly, removing the reading and first-draft
+    steps, so users pick it before deadlines or meetings; public material gives no direct evidence of
+    motivation.'

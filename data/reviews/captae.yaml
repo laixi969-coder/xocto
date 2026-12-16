@@ -119,3 +119,55 @@
   usage_reason: 用户要完成的任务是：内容创作者、研究者、独立开发者；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: content creators, researchers, independent developers Public materials
     do not yet explain why users choose this product over their existing approach.'
+- id: req-full-captae-2026-12-16
+  project_slug: captae
+  level: full
+  reviewed_at: '2026-12-16T10:30:26Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是把网页视频图片沉淀为本地素材库并让 AI 助手直接检索引用的需求；公开说明显示产品以浏览器扩展下载、本地建库、MCP 接口交付可读媒体集合，结构上替代手工下载加自写脚本，不解决的后果是素材无法被
+      AI 直接调用。此为工作流推理，尚无用户抱怨或案例佐证痛点强度。
+    evidence_ids:
+    - ev-a6a4c0794be59e20
+    - ev-c6ac318c2ad26091
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从 2,204 升至 2,479，说明开发者社区持续关注该项目，但收藏与关注属于规模信号，不能证明目标用户已把它留在工作流里；公开材料缺少 issue、讨论或使用反馈来显示谁在何种场景实际部署。
+    evidence_ids:
+    - ev-a6a4c0794be59e20
+    - ev-c6ac318c2ad26091
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或收入路径，开源仓库本身不说明钱从哪来；这是商业证据缺口，不反推需求不存在。可能的付费方是个人创作者或团队订阅，但属判断而非已验证事实。
+    evidence_ids:
+    - ev-a6a4c0794be59e20
+  - gate: truth
+    status: insufficient
+    reason: 产品承诺下载、建库与 MCP 查询的确定性交付，但公开材料未提供可复现的部署文档、实测结果或安全边界说明，无法核对下载失败、版权与平台限制下交付是否稳定发生。
+    evidence_ids:
+    - ev-a6a4c0794be59e20
+  next_validation: 追踪 Captae 仓库的 issue 与 discussion，确认是否有用户报告实际部署场景、替代的旧流程以及下载与 MCP 查询的交付结果。
+  market: ''
+  job: 内容创作者或研究者在浏览网页时遇到需要留存的视频、图片，希望把它们下载到本机并整理成可检索的素材库，再让 AI 助手直接查询、引用这些本地文件来完成剪辑、写作或研究整理。
+  job_en: Content creators or researchers who encounter videos and images on the web need to save them
+    locally, organize them into a searchable library, and let an AI assistant query and cite those local
+    files while producing edits, writing, or research notes.
+  pain: 公开材料只说明产品能力，未给出用户抱怨；从工作流结构推断，痛点是网页素材散落、下载后缺乏统一索引，AI 助手无法直接读取本地媒体，用户需手动整理文件或写脚本把素材喂给模型，素材越多这一步越繁琐。
+  pain_en: Public materials describe capabilities, not user complaints; inferred from workflow structure,
+    the pain is that web media is scattered, downloaded files lack a unified index, and AI assistants
+    cannot read local media directly, forcing manual file organization or custom scripts to feed assets
+    to the model.
+  current_alternative: 公开材料未记录用户现有做法；结构上可推断的替代是浏览器另存或 yt-dlp 等命令行下载器加手工建文件夹，再靠人工复制路径或自写脚本把文件交给 AI 助手。
+  current_alternative_en: Public materials do not record current user practice; the structurally inferred
+    alternatives are browser save-as or CLI downloaders such as yt-dlp plus manual folder organization,
+    then hand-copying paths or writing scripts to feed files to an AI assistant.
+  usage_reason: 推断：相较手工下载加自写脚本，Captae 用浏览器扩展接收链接完成下载、自动建立本地媒体库，并通过 MCP 接口让 AI 助手直接查询库中文件，省去整理目录和编写取数脚本这两步，因此需要频繁让
+    AI 引用本地素材的创作者和研究者会在素材积累到一定量时选择它。
+  usage_reason_en: 'Inference: compared with manual downloading plus custom scripts, Captae uses a browser
+    extension to take links, builds a local media library automatically, and exposes it through an MCP
+    server so the AI assistant can query files directly, removing the folder-organizing and script-writing
+    steps; creators and researchers who frequently have AI cite local assets would choose it once their
+    collection grows.'

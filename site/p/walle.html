@@ -89,31 +89,31 @@
     <div class="product-story-grid">
       <article class="product-panel">
         <span class="field-k">使用场景</span>
-        <p class="product-lead">软件工程师、全栈开发者</p>
-        <p>公开材料尚未说明用户目前如何完成这项工作、它实际替代了什么。</p>
-        <p>它试图减少完成这项任务时的摩擦；公开用户材料尚未说明不解决的具体代价、发生频率或后果。</p>
+        <p class="product-lead">日常使用 Claude Code、Codex 等编码代理的软件工程师，在代理会话结束后处理本地仓库中留下的临时文件、残留配置和未追踪产物，需要把工作区恢复到干净状态再继续开发或提交。</p>
+        <p>手动运行 git status 逐条检查、逐个删除残留文件，或依赖代理自身的清理行为。</p>
+        <p>编码代理会在本地目录留下临时文件和未追踪产物，开发者需要逐条检查版本状态或逐个删除，既耗时又容易误删或遗漏；公开材料未给出发生频率或误删后果的量化数据，痛点强度来自工作流结构推理。</p>
       </article>
       <article class="product-panel product-panel-call">
         <span class="field-k">xOcto 的判断</span>
-        <h3>问题已识别，需求强度未明</h3>
+        <h3>需求有依据</h3>
         <p>编码代理的本地残留正在成为新的数字卫生需求，类似当年清理浏览器缓存。切入：从编码代理生态的配套工具做起，绑定高频使用场景；下一步可观察是否出现按清理量或团队席位收费的 SaaS 化版本。</p>
       </article>
       <article class="product-panel">
         <span class="field-k">使用理由</span>
         <h3>为什么用户会选择它</h3>
-        <p>用户要完成的任务是：软件工程师、全栈开发者；现有材料尚未说明，用户相较原有做法为什么会选择它。</p>
+        <p>推断：相较手动逐条检查版本状态和逐个删除，Walle 以本地菜单栏工具在会话结束后自动扫描并清理代理残留，减少人工核对与删除步骤，并降低误删风险；经常使用编码代理、希望会话后快速恢复干净工作区的开发者会在这种情况下选择它。</p>
       </article>
       <article class="product-panel product-panel-question">
         <span class="field-k">还不能轻易下结论的地方</span>
         <h3>真正值得继续追问的矛盾</h3>
-        <p>公开补证：追踪项目文档、issue 和 discussion，确认谁在何种强场景部署、替代了什么旧流程。</p>
+        <p>追踪 Walle 仓库的 issue、discussion 与发布说明，确认实际部署场景、清理范围及误删保护等交付边界。</p>
       </article>
     </div>
 
     <div class="product-audiences">
       <div class="field field-take">
         <span class="field-k">如果你正在做这项工作</span>
-        <p><strong>值得拆解</strong>。用户要完成的任务是：软件工程师、全栈开发者；现有材料尚未说明，用户相较原有做法为什么会选择它。</p>
+        <p><strong>值得试用</strong>。推断：相较手动逐条检查版本状态和逐个删除，Walle 以本地菜单栏工具在会话结束后自动扫描并清理代理残留，减少人工核对与删除步骤，并降低误删风险；经常使用编码代理、希望会话后快速恢复干净工作区的开发者会在这种情况下选择它。</p>
       </div>
       <div class="field">
         <span class="field-k">怎样切入 / 可以借走什么</span>
@@ -124,38 +124,41 @@
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>日常使用编码代理的开发者在会话结束后打开菜单栏工具 Walle，它自动扫描并清理代理在本地目录留下的临时文件、残留配置和未追踪产物，省去手动逐条检查版本状态或逐个删除的步骤。</p></div>
-        <div><span class="field-k">工作流推理</span><p>用户要完成的任务是：软件工程师、全栈开发者；现有材料尚未说明，用户相较原有做法为什么会选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>公开补证：追踪项目文档、issue 和 discussion，确认谁在何种强场景部署、替代了什么旧流程。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决编码代理在本地仓库留下临时文件、残留配置和未追踪产物的问题，开发者需逐条检查版本状态或逐个删除；不清理会污染工作区并增加误提交风险。公开说明确认其本地扫描清理的交付方式，痛点刚性来自工作流结构推理，尚无用户反馈量化验证。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较手动逐条检查版本状态和逐个删除，Walle 以本地菜单栏工具在会话结束后自动扫描并清理代理残留，减少人工核对与删除步骤，并降低误删风险；经常使用编码代理、希望会话后快速恢复干净工作区的开发者会在这种情况下选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 Walle 仓库的 issue、discussion 与发布说明，确认实际部署场景、清理范围及误删保护等交付边界。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">01 · 价值</span>
-            <strong>证据不足</strong>
+            <strong>已有支持</strong>
           </div>
-          <p>产品主张帮助用户完成：“日常使用编码代理的开发者在会话结束后打开菜单栏工具 Walle，它自动扫描并清理代理在本地目录留下的临时文件、残留配置和未追踪产物，省去手动逐条检查版本状态或逐个删除的步骤”。具体痛点强度与不采用代价尚未由用户证据核验。</p>
+          <p>它解决编码代理在本地仓库留下临时文件、残留配置和未追踪产物的问题，开发者需逐条检查版本状态或逐个删除；不清理会污染工作区并增加误提交风险。公开说明确认其本地扫描清理的交付方式，痛点刚性来自工作流结构推理，尚无用户反馈量化验证。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">02 · 共识</span>
-            <strong>证据不足</strong>
+            <strong>已有支持</strong>
           </div>
-          <p>已有采用或关注仍应记录，但不能替代痛点证据；公开代码仓库记录为 640 个收藏、60 个复刻；这说明社区注意到它，但不足以证明目标用户会持续使用或付费。</p>
+          <p>公开代码仓库持续获得关注，收藏数从 540 增至 644，说明开发者社区注意到该工具；但收藏只反映关注度，不能证明持续使用或付费，共识仍停留在感知与兴趣环节。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/sidharthrajaram/walle" target="_blank" rel="noopener">Walle · 2026-12-02 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">03 · 模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>付费主体、定价与单位经济尚未核验；这是商业证据缺口，不反推问题不存在。</p>
+          <p>公开材料未披露定价或付费路径；可能的收入来自开发者订阅或团队采购，这是判断而非已验证事实，开源仓库的收藏增长不能替代付费证据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">04 · 求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>交付能否稳定发生、以及人工与安全边界，尚缺可复现的公开证据。</p>
+          <p>公开说明称其为完全本地的工具、技能和菜单栏扩展，但未说明清理范围、误删保护或人工确认边界，交付能否稳定发生尚缺可复现证据。</p>
         </article>
       </div>
     </details>
@@ -178,7 +181,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-14。未发现仅限该覆盖范围。 · 2026-12-14</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-16。未发现仅限该覆盖范围。 · 2026-12-16</p>
       </div>
     </div>
   </section>
@@ -249,7 +252,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1055 个 →
+        AI + 开发 共 1134 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -301,9 +304,9 @@
         <span class="pager-n">doop</span>
       </a>
 
-      <a class="pager-item pager-next" href="../p/my-free-code.html">
+      <a class="pager-item pager-next" href="../p/antigravity-context-intelligence-2.html">
         <span class="pager-k">下一个</span>
-        <span class="pager-n">my-free-code</span>
+        <span class="pager-n">antigravity-context-intelligence</span>
       </a>
     </div>
   </nav>
@@ -341,7 +344,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3609 个案例 · 178 份生意判断</span>
+    <span>3858 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-16</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

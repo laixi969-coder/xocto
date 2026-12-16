@@ -82,3 +82,49 @@
   usage_reason: 用户要完成的任务是：工艺工程师、外贸业务员、采购；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: process engineers, export traders, procurement Public materials do not
     yet explain why users choose this product over their existing approach.'
+- id: req-full-china-manufacturing-knowledge-base-2026-12-16
+  project_slug: china-manufacturing-knowledge-base
+  level: full
+  reviewed_at: '2026-12-16T10:30:25Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决工艺工程师与外贸业务员核对工艺参数、报价区间、出口认证时信息分散、出处难追溯的需求；不解决则报价与技术文件缺可引用依据。公开材料未给出用户抱怨或采用行为，此判断为工作流结构推理。
+    evidence_ids:
+    - ev-5ef877808d2996c1
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料未出现目标用户对该库的使用、评价或持续检索记录；现有证据仅为市场覆盖检索，无法说明工艺工程师与外贸业务员是否形成使用共识。
+    evidence_ids:
+    - ev-5ef877808d2996c1
+  - gate: model
+    status: insufficient
+    reason: 未见定价页、付费主体或采购记录，钱可能来自外贸企业、制造企业知识采购或个人订阅，这是判断而非已验证事实；缺付费路径不否定需求。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 材料未展示条目更新机制、出处核验流程与错误纠正方式，无法确认引用到报价单或技术文件时交付是否确定发生，也未见人工复核边界说明。
+    evidence_ids: []
+  next_validation: 追踪 zhizaofde.com 官网的定价页与客户案例页，确认是否存在企业采购或订阅记录及条目更新与出处核验说明。
+  market: ''
+  job: 工艺工程师、外贸业务员或采购在核对工艺参数、报价区间、出口认证与标准条款时，按 51 个行业库逐条检索，并把带原文出处的条目直接引用进报价单或技术文件。
+  job_en: Process engineers, export sales staff, or procurement staff look up process parameters, quotation
+    ranges, export certifications, and standards across 51 industry libraries, then cite sourced entries
+    directly in quotations or technical documents.
+  pain: 制造业工艺参数、成本区间与出口认证信息分散在标准文本、供应商资料和零散网页中，核对时需反复翻找且难以确认出处；引用到报价单或技术文件时若来源不明，容易产生报价偏差或合规争议。
+  pain_en: Manufacturing process parameters, cost ranges, and export certification details are scattered
+    across standards, supplier documents, and ad-hoc web pages; verifying them requires repeated searching
+    and the provenance is hard to confirm, so citing them in quotations or technical files risks pricing
+    errors or compliance disputes.
+  current_alternative: 公开材料未展示用户现有做法；按任务结构推断，用户目前依赖搜索引擎、标准原文、供应商报价单与个人经验笔记逐条比对，出处需自行追溯。
+  current_alternative_en: Public materials do not show the current user practice; by task structure, users
+    likely rely on search engines, standard texts, supplier quotations, and personal notes, tracing provenance
+    manually.
+  usage_reason: 推断：相较自行搜索并逐条追溯出处，该库把术语、参数、成本、认证按行业归类且每条附原文出处，用户可直接把条目引用进报价单或技术文件，省去二次核对来源这一步；需要对外出具可追溯依据的工艺工程师与外贸业务员会在报价或技术文件定稿时选择它。
+  usage_reason_en: 'Inference: instead of searching and tracing provenance entry by entry, the library
+    groups terms, parameters, costs, and certifications by industry with a source on each entry, so users
+    can cite entries directly in quotations or technical files and skip the second provenance check; process
+    engineers and export sales staff who must issue traceable references would choose it when finalizing
+    quotations or technical documents.'

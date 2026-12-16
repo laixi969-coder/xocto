@@ -40,3 +40,43 @@
     comparison, users could see shape changes directly during reviews, reducing manual photo and table
     comparison; however, public material does not explain the data source or generation method, so the
     reason to choose it is not yet established.'
+- id: req-full-vilog-2026-12-16
+  project_slug: vilog
+  level: full
+  reviewed_at: '2026-12-16T10:35:58Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决健身进度难以直观比较的问题，但公开材料只有一句三维进度口号，未说明输入数据、生成方式或交付结果；现有体重秤、围度表和拍照对比已能完成同一任务，三维视图是否带来不可替代的收益无法确认，存在自嗨拼凑风险。
+    evidence_ids:
+    - ev-9c3cff24d532e15d
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 VILOG 官方产品页或应用商店说明，核验其接收的身体数据、三维视图生成方式及是否提供定价。
+  market: ''
+  job: 健身者在训练周期中记录体重、围度或训练数据，希望把这些记录转成可直观比较的三维进度视图，以便复盘身体形态变化。
+  job_en: People training over a period record weight, measurements or workout data and want those records
+    turned into a 3D progress view they can compare visually when reviewing body-shape changes.
+  pain: 体重和围度数字难以直观反映身体形态变化，用户需要自行对照照片或表格判断进度；但公开材料只有一句产品口号，未说明这一痛点发生的频率、强度或不采用的具体代价。
+  pain_en: Weight and measurement numbers poorly convey changes in body shape, so users must compare photos
+    or tables themselves to judge progress; however, public material is only a one-line slogan and does
+    not show the frequency, intensity or cost of leaving this unsolved.
+  current_alternative: 用体重秤、围度记录表或定期拍照对比来追踪健身进度。
+  current_alternative_en: Tracking fitness progress with scales, measurement logs or periodic photo comparisons.
+  usage_reason: 推断：若三维视图能由真实测量数据生成并支持周期对比，健身者可在复盘时直接看到形态变化，减少自行对照照片和表格的步骤；但公开材料未说明数据来源、生成方式或交付结果，因此尚不能确认用户为什么会选择它。
+  usage_reason_en: 'Inference: if the 3D view were generated from real measurements and supported period
+    comparison, users could see shape changes directly during reviews, reducing manual photo and table
+    comparison; however, public material does not explain the data source, generation method or deliverable,
+    so the reason to choose it is not established.'

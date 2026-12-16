@@ -40,3 +40,51 @@
   usage_reason_en: 'Inference: the creative agent produces a multi-shot video directly from a brief in
     one workspace, removing shot-by-shot generation and manual stitching, which suits ad and content teams
     needing fast output.'
+- id: req-full-a-more-helpful-creative-agent-in-google-flow-2026-12-16
+  project_slug: a-more-helpful-creative-agent-in-google-flow
+  level: full
+  reviewed_at: '2026-12-16T10:28:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决创意人员把简报转成多镜头视频的需求，痛点在于逐镜头生成与人工拼接耗时、镜头一致性难保证；公开材料仅确认智能体可把简报转为多镜头视频，痛点与旧替代属工作流结构推理，非用户口述。
+    evidence_ids:
+    - ev-ac1f40e76efe087b
+    - ev-2cfcac0066123561
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有产品描述与检索覆盖记录，未见用户评价、采用规模或持续使用证据，无法判断创意人员是否已把它留在工作流中。
+    evidence_ids:
+    - ev-ac1f40e76efe087b
+    - ev-2cfcac0066123561
+  - gate: model
+    status: insufficient
+    reason: 摘要称智能体面向 AI Ultra 订阅用户开放，但公开材料未给出定价页、用量限制或采购记录，付费路径属推断而非已验证事实。
+    evidence_ids:
+    - ev-ac1f40e76efe087b
+  - gate: truth
+    status: insufficient
+    reason: 智能体处于实验性预览，公开材料未披露成片质量、镜头一致性、人工确认环节与安全边界，承诺能否确定性交付尚不可核对。
+    evidence_ids:
+    - ev-ac1f40e76efe087b
+    - ev-2cfcac0066123561
+  next_validation: 收集 Google Flow 官方帮助文档或定价页，确认创意智能体的可用范围、成片质量与 AI Ultra 订阅的计价方式。
+  market: ''
+  job: 广告或内容团队的创意人员拿到创意简报后，需要把分镜与镜头素材组织成一条多镜头视频，并在同一工作区完成从简报、分镜到成片的交付。
+  job_en: Creative staff at ad or content teams who receive a brief must turn storyboards and shot assets
+    into a multi-shot video, delivering from brief to finished cut inside one workspace.
+  pain: 公开材料只说明该智能体把简报转成多镜头视频，未给出用户抱怨或案例；从工作流结构推断，多镜头视频需逐镜头生成、拼接并反复调整，镜头间一致性难保证，人工串联各步骤耗时。
+  pain_en: Public material only states the agent turns a brief into a multi-shot video, with no user complaints
+    or cases; by workflow inference, multi-shot video requires shot-by-shot generation, stitching and
+    rework, consistency across shots is hard, and manual chaining is time-consuming.
+  current_alternative: 公开材料未描述旧做法；按结构推断，创意人员通常用单镜头视频生成工具逐个出片，再在剪辑软件中人工拼接与调整。
+  current_alternative_en: Public material does not describe the old practice; by structural inference,
+    creatives typically generate shots one at a time with single-shot video tools and then stitch and
+    adjust them manually in editing software.
+  usage_reason: 推断：相较逐镜头生成再人工拼接，创意智能体在同一工作区按简报直接产出多镜头视频，省去逐镜头生成与人工串联的步骤，因此需要快速出片的广告与内容团队会在拿到简报后选择它。
+  usage_reason_en: 'Inference: compared with shot-by-shot generation and manual stitching, the creative
+    agent produces a multi-shot video directly from a brief in one workspace, removing shot-by-shot generation
+    and manual chaining, so ad and content teams needing fast output would choose it after receiving a
+    brief.'

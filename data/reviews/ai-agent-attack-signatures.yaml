@@ -115,3 +115,59 @@
   usage_reason: 用户要完成的任务是：安全运营分析师、渗透测试工程师；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: Security Operations Analyst, Penetration Tester Public materials do not
     yet explain why users choose this product over their existing approach.'
+- id: req-full-ai-agent-attack-signatures-2026-12-16
+  project_slug: ai-agent-attack-signatures
+  level: full
+  reviewed_at: '2026-12-16T10:29:17Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是 SOC 分析师面对未知自动化流量时无法区分授权渗透测试与 AI 攻击代理的归因难题；公开审计显示 65 个框架中仅 10 个留下可归属指纹，其余 55 个不可区分，不解决则只能全量升级或人工逐条研判。这是基于审计事实的工作流结构推理，尚无用户痛点或工单证据。
+    evidence_ids:
+    - ev-deac17f6621a260a
+    - ev-28183ceeea618518
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏从 51 增至 81，说明英文开发者社区持续关注该议题，但收藏与关注只反映注意力，不能证明 SOC 团队已把它纳入检测流程或持续使用；中文生态检索未发现相关公开资料。
+    evidence_ids:
+    - ev-deac17f6621a260a
+    - ev-28183ceeea618518
+    - ev-ea38de819aca9ffd
+  - gate: model
+    status: insufficient
+    reason: 交付物是开源检测方法与签名文档，未见定价页、商业授权或采购记录；钱可能来自安全厂商将其并入检测产品、企业 SOC 内部采用或赞助，但这是判断而非已验证事实，公开材料未给出任何付费路径。
+    evidence_ids:
+    - ev-deac17f6621a260a
+  - gate: truth
+    status: insufficient
+    reason: 审计结论本身可核对，但签名文档能否在生产 SOC 稳定落地、误报率与人工复核边界如何，公开材料未提供部署文档、实测结果或 issue 讨论；且 55 个框架无指纹这一结论本身也限制了交付的确定性。
+    evidence_ids:
+    - ev-deac17f6621a260a
+    - ev-28183ceeea618518
+  next_validation: 追踪该仓库的 issue、discussion 与 README 更新，确认是否有 SOC 团队报告实际部署、误报率或将其签名并入现有检测规则。
+  market: ''
+  job: 安全运营分析师在 SOC 告警队列中遇到来源不明的自动化扫描或探测流量时，需要判断它来自已授权的渗透测试、AI 自动化攻击代理还是普通扫描器，以决定是否升级为事件响应；渗透测试工程师在交付前也需要确认自己的工具是否会在目标端留下可归属指纹。
+  job_en: A SOC analyst triaging alerts from unknown automated scanning traffic must decide whether it
+    is an authorized penetration test, an AI-driven attack agent, or a commodity scanner before escalating
+    to incident response; a penetration tester must also confirm whether their tooling leaves an attributable
+    fingerprint on the target.
+  pain: 公开审计显示 65 个主流渗透框架中仅 10 个会在目标端留下可归属指纹，其余 55 个无法区分。这意味着分析师面对大量自动化流量时无法归因，只能按最坏情况升级或逐条人工研判，误报与漏报同时存在；这是从审计结果推出的结构性痛点，尚无用户抱怨或工单数据佐证。
+  pain_en: The public audit shows only 10 of 65 mainstream penetration frameworks leave an attributable
+    target-side fingerprint, leaving 55 indistinguishable. Analysts therefore cannot attribute automated
+    traffic and must either escalate everything or hand-triage each alert, producing both false positives
+    and misses; this is a structural inference from the audit, not yet corroborated by user complaints
+    or ticket data.
+  current_alternative: 当前替代是通用 IDS/IPS 与 SIEM 规则、基于 User-Agent 或扫描器签名的匹配，以及分析师逐条人工研判流量；公开材料未说明这些旧做法对 AI
+    代理流量的实际命中率。
+  current_alternative_en: The current alternative is generic IDS/IPS and SIEM rules, User-Agent or scanner-signature
+    matching, and manual analyst triage of each flow; public materials do not state how well these catch
+    AI-agent traffic.
+  usage_reason: 推断：相较逐条人工研判或依赖通用扫描器签名，该项目把 65 个框架的流量特征整理成可对照的检测方法与签名文档，分析师可直接按指纹归属到具体框架，减少“无法归因只能升级”的那一步；渗透测试工程师也可据此自查工具是否暴露指纹。选择它的是需要快速归因自动化流量的
+    SOC 团队，但尚无用户反馈证实这一选择。
+  usage_reason_en: 'Inference: rather than hand-triaging each flow or relying on generic scanner signatures,
+    the project consolidates traffic characteristics of 65 frameworks into a reference detection methodology
+    and signature set, letting analysts map a fingerprint to a specific framework and skip the ''unattributable,
+    so escalate'' step; testers can also self-check whether their tooling leaks a fingerprint. The likely
+    adopters are SOC teams needing fast attribution of automated traffic, though '

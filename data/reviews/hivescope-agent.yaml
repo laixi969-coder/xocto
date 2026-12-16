@@ -43,3 +43,47 @@
   usage_reason_en: 'Inference: if a team needs multiple agents to divide work while keeping human confirmation,
     tiered collaboration could reduce manual coordination; but the material gives no specific scenario,
     so it cannot say which users would choose it and when.'
+- id: req-full-hivescope-agent-2026-12-16
+  project_slug: hivescope-agent
+  level: full
+  reviewed_at: '2026-12-16T10:32:18Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 材料只给出通用框架描述，未说明具体用户任务、旧流程与痛点强度；多代理分层协作在单代理已够用的场景下并非刚性需求，价值关不成立。
+    evidence_ids:
+    - ev-5352405c94305e4a
+    - ev-a578a3c713c7fbc1
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 hivescope-agent 仓库 README、issue 与 discussion 中关于具体行业场景、输入材料与交付结果的公开记录。
+  market: ''
+  job: 开发团队在需要多个 AI 代理分层分工并保留人工确认时，用它组织代理团队、跨组协作与人机协同流程，拿到多代理分工完成的任务结果。
+  job_en: Development teams needing multiple AI agents to divide work in tiers with human confirmation
+    use it to organize agent teams, cross-team collaboration, and human-in-the-loop workflows to obtain
+    results produced by divided agent work.
+  pain: 公开材料只描述蜂巢架构与分层协作能力，未说明旧流程中哪一步由谁手工完成、痛苦强度如何；痛点只能从“多代理协调需人工”推断，缺少用户证据。
+  pain_en: Public materials describe only the hive architecture and tiered collaboration capability, without
+    identifying which step of the old workflow is done manually by whom or how painful it is; the pain
+    can only be inferred from 'multi-agent coordination needs manual work', with no user evidence.
+  current_alternative: 材料未说明现有替代方式；按结构推断，可能是单代理工具、脚本串联多个代理，或人工在多个会话间传递任务与结果。
+  current_alternative_en: The material does not state current alternatives; by structural inference they
+    may be single-agent tools, scripts chaining multiple agents, or a human passing tasks and results
+    between sessions.
+  usage_reason: 推断：若团队确需多代理分层分工并保留人工确认，分层组织与跨组协作可减少人工在代理间转述任务的步骤；但材料未给出具体场景、输入材料与交付结果，无法说明哪类用户会在什么情况下选择它。
+  usage_reason_en: 'Inference: if a team truly needs tiered multi-agent division of work with human confirmation,
+    hierarchical organization and cross-team collaboration could reduce the step of a human relaying tasks
+    between agents; but the material gives no concrete scenario, input materials, or delivered results,
+    so it cannot say which users would choose it and when.'

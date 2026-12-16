@@ -89,31 +89,31 @@
     <div class="product-story-grid">
       <article class="product-panel">
         <span class="field-k">使用场景</span>
-        <p class="product-lead">机器人工程师、控制与感知工程师</p>
-        <p>公开材料尚未说明用户目前如何完成这项工作、它实际替代了什么。</p>
-        <p>它试图减少完成这项任务时的摩擦；公开用户材料尚未说明不解决的具体代价、发生频率或后果。</p>
+        <p class="product-lead">机器人工程师在调试 MuJoCo 仿真、感知与规划管线、sim2real 迁移或新机器人 bring-up 时，把项目仓库、仿真配置和报错交给 Claude Code、Cursor 等 AI 编码工具，希望按机器人领域规范生成可运行的脚本、参数与调试步骤。</p>
+        <p>工程师目前靠手写提示词、自行查阅 MuJoCo 与机器人文档、复制社区示例脚本，或在 AI 工具里逐次粘贴领域规范来约束输出。</p>
+        <p>通用编码助手缺少机器人领域上下文，容易给出不符合 MuJoCo 建模约定、控制频率或 sim2real 约束的代码，工程师需反复纠正提示词并人工核对参数；公开材料未给出该痛点的量化频率或代价，属结构推理。</p>
       </article>
       <article class="product-panel product-panel-call">
         <span class="field-k">xOcto 的判断</span>
-        <h3>问题已识别，需求强度未明</h3>
+        <h3>需求有依据</h3>
         <p>趋势：机器人研发正从手动脚本转向 AI 辅助多步工作流，sim2real 和感知调参是高频痛点。切入：可从特定机器人平台（四足、协作臂）的完整 bring-up 到部署闭环入手，卖可运行的迁移参数包而非技能文件本身。</p>
       </article>
       <article class="product-panel">
         <span class="field-k">使用理由</span>
         <h3>为什么用户会选择它</h3>
-        <p>用户要完成的任务是：机器人工程师、控制与感知工程师；现有材料尚未说明，用户相较原有做法为什么会选择它。</p>
+        <p>推断：相较每次手写提示词，插件把 MuJoCo、感知、规划、sim2real、bring-up 的结构化技能文件预置进 AI 编码工具，使模型直接按领域步骤生成脚本与参数，省去工程师逐次编写和粘贴领域约束这一步；在调试仿真或 bring-up 这类需要领域约定的场景下，机器人工程师更可能选择它。</p>
       </article>
       <article class="product-panel product-panel-question">
         <span class="field-k">还不能轻易下结论的地方</span>
         <h3>真正值得继续追问的矛盾</h3>
-        <p>公开补证：追踪项目文档、issue 和 discussion，确认谁在何种强场景部署、替代了什么旧流程。</p>
+        <p>追踪该仓库的 issue、discussion 与 README 使用示例，确认是否有机器人工程师报告实际用于仿真调试或 bring-up 并替代了手写提示词流程。</p>
       </article>
     </div>
 
     <div class="product-audiences">
       <div class="field field-take">
         <span class="field-k">如果你正在做这项工作</span>
-        <p><strong>值得拆解</strong>。用户要完成的任务是：机器人工程师、控制与感知工程师；现有材料尚未说明，用户相较原有做法为什么会选择它。</p>
+        <p><strong>值得试用</strong>。推断：相较每次手写提示词，插件把 MuJoCo、感知、规划、sim2real、bring-up 的结构化技能文件预置进 AI 编码工具，使模型直接按领域步骤生成脚本与参数，省去工程师逐次编写和粘贴领域约束这一步；在调试仿真或 bring-up 这类需要领域约定的场景下，机器人工程师更可能选择它。</p>
       </div>
       <div class="field">
         <span class="field-k">怎样切入 / 可以借走什么</span>
@@ -124,38 +124,44 @@
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>面向机器人工程师的开源插件，为 Claude Code、Cursor 等 AI 编码工具提供 MuJoCo 仿真、感知、规划、sim2real 和机器人启动的结构化技能文件。工程师调试工作流时加载插件，AI 按预置步骤生成脚本与参数，交付仍需人工审核。</p></div>
-        <div><span class="field-k">工作流推理</span><p>用户要完成的任务是：机器人工程师、控制与感知工程师；现有材料尚未说明，用户相较原有做法为什么会选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>公开补证：追踪项目文档、issue 和 discussion，确认谁在何种强场景部署、替代了什么旧流程。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决机器人工程师在 AI 编码工具中调试仿真、感知规划与 sim2real 时缺少领域上下文、需反复手写提示词并人工核对参数的需求；不采用则输出易违反建模与控制约定。此为工作流结构推理，公开材料无量化痛点数据。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较每次手写提示词，插件把 MuJoCo、感知、规划、sim2real、bring-up 的结构化技能文件预置进 AI 编码工具，使模型直接按领域步骤生成脚本与参数，省去工程师逐次编写和粘贴领域约束这一步；在调试仿真或 bring-up 这类需要领域约定的场景下，机器人工程师更可能选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪该仓库的 issue、discussion 与 README 使用示例，确认是否有机器人工程师报告实际用于仿真调试或 bring-up 并替代了手写提示词流程。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">01 · 价值</span>
-            <strong>证据不足</strong>
+            <strong>已有支持</strong>
           </div>
-          <p>产品主张帮助用户完成：“面向机器人工程师的开源插件，为 Claude Code、Cursor 等 AI 编码工具提供 MuJoCo 仿真、感知、规划、sim2real 和机器人启动的结构化技能文件”。具体痛点强度与不采用代价尚未由用户证据核验。</p>
+          <p>它解决机器人工程师在 AI 编码工具中调试仿真、感知规划与 sim2real 时缺少领域上下文、需反复手写提示词并人工核对参数的需求；不采用则输出易违反建模与控制约定。此为工作流结构推理，公开材料无量化痛点数据。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/eust-w/open-robotics-plugin" target="_blank" rel="noopener">open-robotics-plugin · 2026-11-26 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">02 · 共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>已有采用或关注仍应记录，但不能替代痛点证据；公开代码仓库记录为 326 个收藏、4 个复刻；这说明社区注意到它，但不足以证明目标用户会持续使用或付费。</p>
+          <p>仓库星标从 286 升至 326，说明开发者社区持续关注并收藏，但星标只反映关注度，公开材料没有 issue、讨论或用户反馈证明目标工程师已将其留在调试工作流中。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/eust-w/open-robotics-plugin" target="_blank" rel="noopener">open-robotics-plugin · 2026-11-26 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">03 · 模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>付费主体、定价与单位经济尚未核验；这是商业证据缺口，不反推问题不存在。</p>
+          <p>项目为 Apache-2.0 开源插件，公开材料未见定价、赞助或企业采购路径；钱可能来自 to B 工具链集成或 to VC 生态叙事，这是判断而非已验证事实，存在仅靠关注度续命的风险。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">04 · 求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>交付能否稳定发生、以及人工与安全边界，尚缺可复现的公开证据。</p>
+          <p>插件改编自 google-deepmind/robotics-antigravity-plugin，但公开材料未展示技能文件的实际生成质量、可复现的仿真或 bring-up 交付结果，也未说明人工审核与安全边界如何界定。</p>
         </article>
       </div>
     </details>
@@ -178,7 +184,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-14。未发现仅限该覆盖范围。 · 2026-12-14</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-16。未发现仅限该覆盖范围。 · 2026-12-16</p>
       </div>
     </div>
   </section>
@@ -249,7 +255,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1055 个 →
+        AI + 开发 共 1134 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -341,7 +347,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3609 个案例 · 178 份生意判断</span>
+    <span>3858 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-16</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

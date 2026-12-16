@@ -40,3 +40,50 @@
   usage_reason_en: 'Inference: if it lets students adjust money, supply or policy variables and see inflation
     outcomes change, it removes the step of teachers manually deriving multi-variable chain reactions,
     making it suitable for classroom demos or self-study; the actual interaction is not yet verified.'
+- id: req-full-inflation-town-2026-12-16
+  project_slug: inflation-town
+  level: full
+  reviewed_at: '2026-12-16T10:32:25Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决经济学教学中多变量传导难以直观展示的问题：通胀涉及货币供给、价格与购买力，静态图表难以呈现变量变动的连锁反应，教师需手工推演。此为工作流结构推理，产品交互细节尚未公开。
+    evidence_ids:
+    - ev-abbca05048ec02d6
+    - ev-ab1e40be6a71bccd
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有通胀定义与通胀率数据表，没有教师采用、课堂使用或学生反馈证据，无法判断场景共识是否形成。
+    evidence_ids:
+    - ev-499a338ac1a3e583
+    - ev-1a6ff3cd02bd195d
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、订阅或教育机构采购路径；教师个人付费与学校采购均属推断，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-f5afea3e9e88d38c
+  - gate: truth
+    status: insufficient
+    reason: 未说明模拟是否基于可靠经济模型，也未说明变量调整后通胀结果如何计算、呈现与校验，交付确定性无法核对。
+    evidence_ids:
+    - ev-7ac4ba79f3b085ad
+  next_validation: 收集 Inflation Town 官网或产品页的交互说明与演示，确认变量调整后通胀结果如何计算与呈现。
+  market: ''
+  job: 经济学教师或自学者在讲解通胀成因时，把货币、供给与政策变量放进同一个可交互场景，让学生看到变量变化如何传导到通胀结果，而不是只记住定义。
+  job_en: Economics teachers or self-learners explaining the causes of inflation need to place money,
+    supply and policy variables in one interactive scenario so students can see how changes transmit into
+    inflation outcomes, rather than only memorizing definitions.
+  pain: 公开材料确认通胀是货币供给、价格水平与购买力之间的多变量关系；静态图表和文字难以展示某一变量变动后的连锁反应，学生容易停在定义层面。
+  pain_en: Public sources confirm inflation is a multi-variable relationship among money supply, price
+    level and purchasing power; static charts and text struggle to show chain reactions after one variable
+    changes, so students stay at the definition level.
+  current_alternative: 教师通常用教科书图表、黑板推演或现成的经济模拟小游戏讲解，自学者依赖视频、文章和通胀率数据表。
+  current_alternative_en: Teachers typically use textbook charts, blackboard derivations or existing economics
+    simulation games, while self-learners rely on videos, articles and inflation-rate tables.
+  usage_reason: 推断：若产品允许直接调整货币、供给或政策变量并即时看到通胀结果变化，就省去教师手工推演多变量连锁反应的一步，适合课堂演示或自学时选择；实际交互效果尚未核验。
+  usage_reason_en: 'Inference: if the product lets users adjust money, supply or policy variables and
+    immediately see inflation outcomes change, it removes the step of teachers manually deriving multi-variable
+    chain reactions, making it suitable for classroom demos or self-study; the actual interaction is not
+    yet verified.'

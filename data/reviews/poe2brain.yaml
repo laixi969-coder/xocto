@@ -117,3 +117,55 @@
   usage_reason: 用户要完成的任务是：玩家构建规划、强化期望值计算、装备交易比价；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: build planning, crafting EV calculation, gear trade price comparison
     Public materials do not yet explain why users choose this product over their existing approach.'
+- id: req-full-poe2brain-2026-12-16
+  project_slug: poe2brain
+  level: full
+  reviewed_at: '2026-12-16T10:34:31Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是 PoE2 玩家规划装备升级时要在 PoB2、交易站与做装概率之间手工比对的需求，痛点是不比对就会把通货花在低提升装备或低期望强化上。公开材料显示产品把本地 PoB2、离线数据库与官方
+      Trade2 价格接入同一套 CLI/MCP 接口，交付路径可确定；这是工作流结构推理，尚无用户抱怨或案例直接佐证。
+    evidence_ids:
+    - ev-0be797c0d3564c79
+    - ev-d64d3ad26a6e5116
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库显示 334 个收藏，说明社区注意到该项目，但收藏与关注只反映关注度，不能证明目标玩家已把它留在日常规划流程中；缺少 issue、discussion 或用户评价说明实际使用场景与持续采用。
+    evidence_ids:
+    - ev-a0bab498d9fc1d0a
+  - gate: model
+    status: insufficient
+    reason: 项目自述完全免费开源、GPL-3.0，公开材料未见定价、付费主体或单位经济；钱可能来自 to C 赞助或 to VC，但这是判断而非已验证事实，属于模式缺口而非需求不存在。
+    evidence_ids:
+    - ev-d64d3ad26a6e5116
+  - gate: truth
+    status: insufficient
+    reason: 官网已暂停网页工作台支持、转向 PoE2 1.0，说明交付节奏受游戏版本变动影响；公开材料缺少可复现的实测结果与人工边界说明，无法确认承诺能否稳定兑现。
+    evidence_ids:
+    - ev-7e03ff26e35569c1
+  next_validation: 追踪 公开代码仓库 仓库的 issue 与 discussion，确认玩家在何种具体场景下用它替代手工 PoB2 与交易站比价，以及是否出现重复使用或付费/赞助线索。
+  market: ''
+  job: PoE2 玩家在赛季中后期为角色挑选下一件装备或规划强化路线时，需要把 Path of Building 2 的构建数据、Trade2 实时市价与做装概率放在一起，算出哪条升级路径性价比最高，并据此决定买什么、做什么。
+  job_en: A Path of Exile 2 player in mid-to-late league, choosing the next gear upgrade or crafting route
+    for a character, must combine Path of Building 2 build data, live Trade2 prices and crafting odds
+    to determine which upgrade path is most cost-effective, then decide what to buy or craft.
+  pain: 公开材料称该工具“replaces guesswork”，即玩家原本要在 PoB2、交易站与做装概率表之间来回切换、手工比对，才能判断一件装备对构建的实际提升；不解决则容易在错误装备或低期望强化上浪费通货。这是从产品说明与旧流程结构推出的痛点，尚无用户抱怨或案例直接佐证。
+  pain_en: 'Public materials say the tool ''replaces guesswork'': players otherwise switch between PoB2,
+    the trade site and crafting probability tables by hand to judge a gear piece''s real gain for their
+    build; leaving it unsolved risks wasting currency on wrong gear or low-EV crafting. This pain is inferred
+    from the product description and the old workflow structure, not from user complaints or cases.'
+  current_alternative: 公开材料未直接描述旧做法，但产品定位指向的替代方式是：在 Path of Building 2 中手动导入构建、在官方交易站逐件搜索比价、自行估算做装期望，再靠经验或社区攻略决定升级顺序。
+  current_alternative_en: 'Public materials do not describe the old practice directly, but the product''s
+    positioning implies the alternative: manually importing builds into Path of Building 2, searching
+    and comparing items one by one on the official trade site, estimating crafting EV by hand, then deciding
+    upgrade order from experience or community guides.'
+  usage_reason: 推断：相较手工翻表与跨站比价，它把本地后台运行的 PoB2、离线同步的 PoE2 数据库与官方 Trade2 价格接进同一套 CLI/MCP 接口，让玩家或 AI agent
+    一次查询就得到按 PoB2 权重排序的升级候选与做装期望，省去逐件导入、逐站比价和手算概率的步骤；因此会在赛季中后期需要频繁评估装备与强化路线的玩家那里被选用。
+  usage_reason_en: 'Inference: versus manual table-flipping and cross-site price checks, it wires a locally
+    running PoB2, a synced offline PoE2 database and official Trade2 prices into one CLI/MCP surface,
+    so a player or AI agent gets PoB2-weighted upgrade candidates and crafting EV in a single query, removing
+    per-item import, per-site price comparison and hand-computed odds; players who frequently evaluate
+    gear and crafting routes mid-to-late league would therefore pick it.'

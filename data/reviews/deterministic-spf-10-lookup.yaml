@@ -40,3 +40,43 @@
   usage_reason_en: 'Why users would choose it cannot be judged: the material does not show which step
     it removes versus existing checks or which checkable result it improves, nor whether any AI step is
     involved.'
+- id: req-full-deterministic-spf-10-lookup-2026-12-16
+  project_slug: deterministic-spf-10-lookup
+  level: full
+  reviewed_at: '2026-12-16T10:31:05Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它解决什么需求、什么痛点未说明，仅知审计 DMARC、DKIM 与 MTA-STS，无法还原旧流程、输入与交付，故不能判定需求成立与否。
+    evidence_ids:
+    - ev-41f80d110dfee76c
+    - ev-08d2823d05044cf5
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集该工具的项目页面或仓库 README，确认其输入域名、输出报告格式、是否含 AI 环节，以及与手工 DNS 检查的具体差异。
+  market: ''
+  job: 材料未说明谁会在什么情况下使用它：未交代使用者是邮件管理员、安全审计员还是域名持有者，也未说明它接收哪些域名或邮件配置、输出什么审计结果。
+  job_en: 'The material does not state who uses it or when: it names no user (mail admin, security auditor,
+    or domain owner), no input (domains or mail configurations), and no audit output.'
+  pain: 材料只列出审计对象 DMARC、DKIM 与 MTA-STS，未说明配置错误会造成什么后果，也未说明当前检查为何困难或易错。
+  pain_en: The material only lists the audited objects DMARC, DKIM, and MTA-STS, without stating what
+    misconfiguration causes or why checking is currently difficult or error-prone.
+  current_alternative: 材料未描述用户当前如何检查这些记录，例如手工查询 DNS、使用现有 SPF/DMARC 检查器或邮件网关自带校验。
+  current_alternative_en: The material does not describe how users currently check these records, such
+    as manual DNS queries, existing SPF/DMARC checkers, or mail gateway validation.
+  usage_reason: 无法判断用户为何选择它：材料未说明它相较现有检查方式减少了哪一步负担或改善了哪项可核对结果，也未说明是否含 AI 环节。
+  usage_reason_en: 'Why users would choose it cannot be judged: the material does not show which step
+    it removes versus existing checks or which checkable result it improves, nor whether any AI step is
+    involved.'

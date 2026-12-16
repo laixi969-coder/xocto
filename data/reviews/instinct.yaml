@@ -327,3 +327,52 @@
     receives to-dos by text or phone and directly books, reschedules and pays, removing the step of manual
     execution and chasing; users who want errands handled without installing another app would choose
     it when tasks pile up.'
+- id: req-full-instinct-2026-12-16
+  project_slug: instinct
+  level: full
+  reviewed_at: '2026-12-16T10:32:25Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决个人把订位、改约、支付等零散事务交给助手实际办完的需求，痛点在于多应用切换与反复跟进；官网列出的具体任务足以还原旧流程，属工作流推理。
+    evidence_ids:
+    - ev-b2e2e64ee90823a1
+    - ev-910b4035fc713d6f
+  - gate: consensus
+    status: insufficient
+    reason: 官网称可通过短信或电话使用并主动提醒，但未提供用户规模、评价或重复使用证据；公开资料 报道其仍处私有访问阶段，关注不等于采用。
+    evidence_ids:
+    - ev-b2e2e64ee90823a1
+    - ev-0bf4f01feba24e40
+  - gate: model
+    status: insufficient
+    reason: 材料未披露定价、付费方式或收入来源；推断可能按订阅或按完成事务向个人收费，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-b2e2e64ee90823a1
+  - gate: truth
+    status: insufficient
+    reason: 官网承诺代为订位、改约和支付账单，但未说明支付授权、失败处理与人工确认边界；能否确定性交付是主要缺口。
+    evidence_ids:
+    - ev-b2e2e64ee90823a1
+    - ev-910b4035fc713d6f
+  next_validation: 收集 Instinct 官方定价页或帮助文档，确认其收费方式、支付授权与任务失败时的处理流程。
+  market: ''
+  job: 个人用户在通勤或忙碌时，把订位、订票、改约牙医和晚餐、支付账单等零散待办通过短信或电话交给助手，希望这些事务被实际办完并得到结果回报。
+  job_en: Individuals on the go hand scattered to-dos such as reservations, bookings, rescheduling dentist
+    and dinner appointments and paying bills to an assistant by text or phone, expecting the tasks to
+    be actually completed with results reported back.
+  pain: 这些事务分散在多个应用和电话里，需要反复切换、等待和跟进；改约和行程变化往往要重新联系对方，占用碎片时间且容易遗漏。
+  pain_en: These tasks are scattered across apps and phone calls, requiring repeated switching, waiting
+    and follow-up; rescheduling and itinerary changes often mean re-contacting the other party, consuming
+    fragmented time and being easy to miss.
+  current_alternative: 用户自己逐个打开订位、航司、日历和银行应用，或打电话给商户和诊所；部分人用通用聊天助手起草消息，但最终执行仍由本人完成。
+  current_alternative_en: Users open reservation, airline, calendar and banking apps one by one or call
+    merchants and clinics; some use general chat assistants to draft messages, but still execute the task
+    themselves.
+  usage_reason: 推断：相较用户自己在多个应用间切换并逐个跟进，Instinct 通过短信或电话接收待办后直接代为订位、改约和支付，减少用户逐项操作和催办的一步；需要有人替自己跑腿、又不愿新装应用的用户会在事务集中时选择它。
+  usage_reason_en: 'Inference: compared with switching among apps and following up item by item, Instinct
+    receives to-dos by text or phone and directly books, reschedules and pays, removing the step of manual
+    execution and chasing; users who want errands handled without installing another app would choose
+    it when tasks pile up.'

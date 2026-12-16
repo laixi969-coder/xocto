@@ -40,3 +40,49 @@
   usage_reason_en: 'Inference: the agent checks flag usage and performs cleanup directly, reducing manual
     search and item-by-item deletion; teams may choose it when flags are numerous and releases are frequent,
     but the cleanup scope and confirmation mechanism are not disclosed.'
+- id: req-full-vercel-agent-can-now-clean-up-vercel-flags-2026-12-16
+  project_slug: vercel-agent-can-now-clean-up-vercel-flags
+  level: full
+  reviewed_at: '2026-12-16T10:35:48Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决功能开关全量发布后无人清理、配置堆积的需求，痛点是人工搜索引用并删除既耗时又易漏；旧做法是手工排查加提交变更。此为工作流结构推理，公开材料仅有发布标题，无用户抱怨或采用证据。
+    evidence_ids:
+    - ev-c16b9a308139d6c6
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有发布标题与 Vercel 平台背景，没有用户反馈、客户案例或持续使用证据，无法判断团队是否已把代理清理纳入日常维护流程。
+    evidence_ids:
+    - ev-c16b9a308139d6c6
+    - ev-933bbc932eb4aae6
+  - gate: model
+    status: insufficient
+    reason: 材料未说明 Vercel Agent 的收费方式、清理范围或是否按结果计费；买方可能是 Vercel 付费团队，但这是判断而非已验证事实，付费路径仍不清楚。
+    evidence_ids:
+    - ev-f5c28e641fe473cc
+  - gate: truth
+    status: insufficient
+    reason: 删除开关可能改变线上行为，但材料未说明代理如何判定开关可删、是否保留人工确认与回滚机制，交付确定性尚无法核对。
+    evidence_ids:
+    - ev-c16b9a308139d6c6
+  next_validation: 收集 Vercel 官方更新日志或文档中关于 Vercel Agent 清理 Vercel Flags 的识别规则、人工确认与回滚说明。
+  market: ''
+  job: 开发团队在功能开关完成全量发布后，需要盘点 Vercel Flags 中哪些开关已无代码引用或已无流量，并安全删除这些开关，避免配置堆积和误用。
+  job_en: After a feature flag reaches full rollout, development teams need to inventory which Vercel
+    Flags are no longer referenced in code or receiving traffic and safely remove them, avoiding configuration
+    buildup and misuse.
+  pain: 公开材料只给出发布标题，未提供用户抱怨；从工作流结构推断，开关长期堆积会让代码和配置难以理解，人工搜索引用、核对后台状态再逐项删除既耗时又容易漏删或误删。
+  pain_en: Public material offers only a release title and no user complaints; by workflow inference,
+    long-lived flags make code and configuration harder to understand, and manually searching references,
+    checking dashboard state and deleting item by item is slow and prone to missed or wrong deletions.
+  current_alternative: 开发人员通常手工在代码库中搜索开关引用、查看开关后台的评估记录，再提交删除变更并等待发布。
+  current_alternative_en: Developers typically grep the codebase for flag references, inspect evaluation
+    records in the flag dashboard, then submit deletion changes and wait for a deploy.
+  usage_reason: 推断：代理直接读取开关引用与使用情况并生成清理变更，省去人工逐项搜索和核对后台的步骤；开关数量多、发布频繁的团队会在每次全量发布后选择它，但识别规则与人工确认环节尚未披露。
+  usage_reason_en: 'Inference: the agent reads flag references and usage directly and produces cleanup
+    changes, removing the manual per-flag search and dashboard checks; teams with many flags and frequent
+    releases would choose it after each full rollout, though identification rules and human confirmation
+    are not yet disclosed.'

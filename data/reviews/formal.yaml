@@ -40,3 +40,46 @@
   usage_reason_en: 'Inference: versus hand-writing proofs, it delegates counterexample or proof generation
     to the tool so developers only review results, appealing to teams with costly logic bugs and no formal-methods
     staff.'
+- id: req-full-formal-2026-12-16
+  project_slug: formal
+  level: full
+  reviewed_at: '2026-12-16T10:31:28Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决提交关键代码前核对逻辑正确性的需求，但公开证据仅为“formal”一词的词典释义与维基消歧义页，未出现任何产品说明、用户痛点或替代行为，需求与痛点无法从公开事实还原。
+    evidence_ids:
+    - ev-ed09d01834156fec
+    - ev-acf381b22f0d8235
+    - ev-be37a2e0ab44ecc2
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 抓取 Formal 项目官网或代码仓库 README，确认其输入语言、反例/Lean 4 证明的交付形态与是否需人工复核，并查看仓库 issue 中的实际使用反馈。
+  market: ''
+  job: 开发者在提交关键代码前，把代码交给工具生成反例或 Lean 4 证明，以核对逻辑是否正确。
+  job_en: Developers hand critical code to a tool before committing to generate counterexamples or Lean
+    4 proofs that check logical correctness.
+  pain: 公开材料未提供任何关于该产品痛点的证据：所引证据均为“formal”一词的词典释义与维基百科消歧义页，无法说明逻辑错误晚暴露、人工写证明门槛高等痛点是否真实存在或被用户表达过。
+  pain_en: 'No public evidence supports the pain: all cited items are dictionary definitions and a Wikipedia
+    disambiguation page for the word ''formal'', so nothing shows that late-surfacing logic errors or
+    the high cost of hand-written proofs is a real, user-expressed pain.'
+  current_alternative: 公开材料未记录任何现有替代方式；按工作流结构推断，开发者通常依赖单元测试、代码评审或手工编写 Lean 证明，但这属于推理而非公开事实。
+  current_alternative_en: No current alternative is documented publicly; by workflow inference developers
+    typically rely on unit tests, code review, or hand-written Lean proofs, but this is reasoning, not
+    a public fact.
+  usage_reason: 推断：若工具能把生成反例或证明这一步自动化，开发者只需复核结果，可省去手工写证明的门槛；但公开材料未说明输入格式、证明是否需人工复核或交付形态，无法确认这一因果链成立。
+  usage_reason_en: 'Inference: if the tool automates counterexample or proof generation, developers only
+    review results and skip the hand-proof barrier; but public material does not state input format, whether
+    proofs need human review, or delivery form, so this causal chain is unconfirmed.'

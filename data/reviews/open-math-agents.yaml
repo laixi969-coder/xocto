@@ -114,3 +114,50 @@
   usage_reason: 用户要完成的任务是：数学家、多智能体 AI 研究者；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: mathematicians, multi-agent AI researchers Public materials do not yet
     explain why users choose this product over their existing approach.'
+- id: req-full-open-math-agents-2026-12-16
+  project_slug: open-math-agents
+  level: full
+  reviewed_at: '2026-12-16T10:34:01Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多 agent 批量求解开放数学题时状态分散、需人工汇总的问题；公开说明给出输入（问题编号与证明输出）到交付（自动登记求解状态）的闭环，不采用则重复算力与漏题，属工作流结构推理，尚无用户抱怨或案例佐证。
+    evidence_ids:
+    - ev-41f61bf2f338cac6
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏从 319 增至 391，说明开发者社区持续关注，但收藏属关注度而非采用；公开材料没有目标研究者实际登记问题、提交证明或重复使用的记录，强场景是否成立仍缺证据。
+    evidence_ids:
+    - ev-41f61bf2f338cac6
+    - ev-8dcb643d2b0e9200
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或商业模式；按开源登记库形态，钱可能来自研究机构、AI 实验室赞助或 to VC，这是判断而非已验证事实，尚无付费路径证据。
+    evidence_ids:
+    - ev-41f61bf2f338cac6
+  - gate: truth
+    status: insufficient
+    reason: 自动登记求解状态依赖证明输出可信，公开材料未说明如何校验证明正确性、人工复核与安全边界如何设定，交付能否确定性发生缺可复现证据。
+    evidence_ids:
+    - ev-41f61bf2f338cac6
+  next_validation: 追踪该仓库的 issue、discussion 与提交记录，确认是否有研究者实际登记问题编号与证明输出、状态更新是否被复核，以及是否出现赞助或付费部署信息。
+  market: ''
+  job: 数学研究者或多智能体 AI 研究团队在启动一批开放数学题的求解实验前，需要处理问题清单与各 agent 的证明输出，判断哪些题已被求解、哪些仍待解，并据此分配算力与安排人工复核。
+  job_en: A math researcher or multi-agent AI research team, before launching a batch of open-problem
+    solving runs, must process the problem list and agents' proof outputs to determine which problems
+    are solved and which remain open, then allocate compute and schedule human review.
+  pain: 公开材料只给出登记库定位，未提供用户抱怨；从工作流结构推断，多 agent 并行求解时证明输出分散、状态需人工汇总，重复尝试已解题与漏掉待解题都会浪费算力，且未经复核的“已解”结论不可信。
+  pain_en: Public materials give only the registry's positioning, not user complaints; inferred from workflow
+    structure, parallel multi-agent runs scatter proof outputs, status must be tallied by hand, re-attempting
+    solved problems or missing open ones wastes compute, and unreviewed 'solved' claims are untrustworthy.
+  current_alternative: 公开材料未说明现有做法；结构上可推断研究者目前靠人工维护的开放问题清单、论文与预印本、公开代码仓库 仓库或群组聊天来追踪哪些题已被 AI 求解，状态更新靠手工同步。
+  current_alternative_en: Public materials do not describe current practice; structurally, researchers
+    likely track AI-solved problems via hand-maintained open-problem lists, papers and preprints, public
+    code repository repos or group chats, syncing status manually.
+  usage_reason: 推断：相较手工清单，登记库把问题编号与证明输出作为输入、自动登记求解状态，省去研究者逐条比对输出与清单的汇总步骤，并让算力分配基于统一状态；多 agent 团队在批量跑题前会选它。
+  usage_reason_en: 'Inference: versus manual lists, the registry takes problem IDs and proof outputs as
+    input and auto-registers solve status, removing the step of manually reconciling outputs against the
+    list and letting compute allocation rest on one shared status; multi-agent teams would pick it before
+    batch runs.'

@@ -117,3 +117,52 @@
   usage_reason: 用户要完成的任务是：AI 工程师、全栈开发者；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: AI engineer, full-stack developer Public materials do not yet explain
     why users choose this product over their existing approach.'
+- id: req-full-mekiki-2026-12-16
+  project_slug: mekiki
+  level: full
+  reviewed_at: '2026-12-16T10:33:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 agent 工作流引入 OSS 依赖前确认包名未被仿冒的需求，痛点是拉取仿冒包会引入恶意代码；公开说明给出输入包名、检索注册表、比对哈希与发布记录、输出报告的交付闭环，属工作流结构推理，尚无用户痛点量化证据。
+    evidence_ids:
+    - ev-b3c797d38fd2e660
+    - ev-b44ad65b76899668
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏从 75 增至 144 说明开发者社区持续关注，但收藏只属关注度，公开材料没有 issue、讨论或客户案例显示目标用户已在工作流中持续使用或部署。
+    evidence_ids:
+    - ev-b3c797d38fd2e660
+    - ev-b44ad65b76899668
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或收入路径；按产品形态推断可能由使用 agent 的开发者个人或团队付费，但这是判断而非已验证事实，缺少付费证据。
+    evidence_ids:
+    - ev-b44ad65b76899668
+  - gate: truth
+    status: insufficient
+    reason: 产品说明称只读检索注册表并比对哈希与发布记录，但公开材料没有可复现的核验结果、误报率或安全边界说明，交付能否稳定发生尚未核验。
+    evidence_ids:
+    - ev-b3c797d38fd2e660
+  next_validation: 追踪 mekiki 仓库的 issue、discussion 与 README 部署文档，确认是否有用户报告在 agent 工作流中实际部署并替代了人工核对注册表的旧流程。
+  market: ''
+  job: AI 工程师或全栈开发者在 agent 工作流中准备引入一个 OSS 依赖前，把候选包名交给 mekiki，检索注册表并比对源码哈希与发布记录，拿到核验报告后再决定是否拉取。
+  job_en: An AI engineer or full-stack developer about to add an OSS dependency inside an agent workflow
+    hands the candidate package name to mekiki, which queries the registry and compares source hashes
+    and release records, producing a verification report before the package is pulled.
+  pain: agent 生成的包名可能不存在或被仿冒（slopsquatting），一旦直接拉取会引入恶意代码；公开材料只说明产品针对这一风险，尚未给出用户抱怨、事故频率或不采用代价的量化证据。
+  pain_en: Agent-generated package names may be nonexistent or typosquatted (slopsquatting), and pulling
+    them directly can introduce malicious code; public materials state the product targets this risk but
+    give no quantified user complaints, incident frequency, or cost of not adopting it.
+  current_alternative: 公开材料未说明用户当前如何核验包名；结构上可推断的旧做法是人工到注册表页面核对包名、发布者与发布时间，或直接信任 agent 输出后拉取。
+  current_alternative_en: Public materials do not state how users currently verify package names; the
+    structurally inferable alternatives are manually checking the registry page for name, publisher and
+    release date, or trusting the agent output and pulling directly.
+  usage_reason: 推断：相较人工逐页核对注册表，mekiki 以 MCP/CLI 接收包名后自动检索注册表并比对源码哈希与发布记录，把核验动作嵌入 agent 拉取依赖之前，减少人工核对这一步；关注仿冒包风险的
+    AI 工程师会在 agent 自动选包时选择它。
+  usage_reason_en: 'Inference: compared with manually checking registry pages, mekiki takes the package
+    name via MCP/CLI, automatically queries the registry and compares source hashes and release records,
+    embedding verification before the agent pulls the dependency and removing the manual check step; AI
+    engineers worried about typosquatted packages would choose it when an agent selects packages automatically.'

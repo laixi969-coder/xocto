@@ -90,9 +90,9 @@
     <div class="product-story-grid">
       <article class="product-panel">
         <span class="field-k">使用场景</span>
-        <p class="product-lead">软件工程师、技术负责人、全栈开发者</p>
-        <p>公开材料尚未说明用户目前如何完成这项工作、它实际替代了什么。</p>
-        <p>它试图减少完成这项任务时的摩擦；公开用户材料尚未说明不解决的具体代价、发生频率或后果。</p>
+        <p class="product-lead">软件团队在把 AI 编码代理接入日常开发后，技术负责人和工程师需要把任务拆解、上下文与验收标准交给代理执行，并在代理产出后核对进度、回写状态，让人的看板与代理的工作保持同一份事实来源。</p>
+        <p>旧做法是把任务放在 Jira/Linear 等看板，再人工把任务描述、上下文和验收标准粘贴进代理 prompt，代理完成后由人回填状态；或把任务写成仓库里的 Markdown/TODO 文件，但代理与人都要各自维护，缺少统一读写接口。</p>
+        <p>公开材料只给出产品形态（看板以 Markdown 存在仓库、人用 CLI/网页、代理用 MCP 读写），未提供用户抱怨或案例；从工作流结构推断，痛点在于任务上下文要在 Jira 与代理 prompt 之间手工复制翻译，代理无法直接读写看板，状态回写靠人补录，任务与代码脱节。</p>
       </article>
       <article class="product-panel product-panel-call">
         <span class="field-k">xOcto 的判断</span>
@@ -102,19 +102,19 @@
       <article class="product-panel">
         <span class="field-k">使用理由</span>
         <h3>为什么用户会选择它</h3>
-        <p>用户要完成的任务是：软件工程师、技术负责人、全栈开发者；现有材料尚未说明，用户相较原有做法为什么会选择它。</p>
+        <p>推断：相较手工复制到 prompt 的旧做法，Clara 让看板本身就是仓库里的 Markdown，代理通过 MCP 直接读写同一份任务，人用 CLI/网页操作，从而省掉“把任务翻译成 prompt、再把结果抄回看板”这两步人工搬运；因此已在用编码代理、且任务与代码强耦合的团队会在需要代理自主领取和回写任务时选择它。</p>
       </article>
       <article class="product-panel product-panel-question">
         <span class="field-k">还不能轻易下结论的地方</span>
         <h3>真正值得继续追问的矛盾</h3>
-        <p>公开补证：追踪项目文档、issue 和 discussion，确认谁在何种强场景部署、替代了什么旧流程。</p>
+        <p>追踪 Clara 的公开代码仓库与文档：README/部署说明、issue 与 discussion 中关于 MCP 看板读写、代理回写状态的实际使用记录，以及是否出现定价页或客户案例。</p>
       </article>
     </div>
 
     <div class="product-audiences">
       <div class="field field-take">
         <span class="field-k">如果你正在做这项工作</span>
-        <p><strong>值得试用</strong>。用户要完成的任务是：软件工程师、技术负责人、全栈开发者；现有材料尚未说明，用户相较原有做法为什么会选择它。</p>
+        <p><strong>值得试用</strong>。推断：相较手工复制到 prompt 的旧做法，Clara 让看板本身就是仓库里的 Markdown，代理通过 MCP 直接读写同一份任务，人用 CLI/网页操作，从而省掉“把任务翻译成 prompt、再把结果抄回看板”这两步人工搬运；因此已在用编码代理、且任务与代码强耦合的团队会在需要代理自主领取和回写任务时选择它。</p>
       </div>
       <div class="field">
         <span class="field-k">怎样切入 / 可以借走什么</span>
@@ -125,9 +125,9 @@
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它试图帮助用户完成：“软件团队引入 AI 编码代理后，Clara 把任务看板以 Markdown 文件存在代码仓库里，人通过 CLI 和网页操作，代理通过 MCP 协议读写同一份看板，消除在 Jira”。公开用户材料同时记录了痛点或既有替代行为，价值结构已有依据。</p></div>
-        <div><span class="field-k">工作流推理</span><p>用户要完成的任务是：软件工程师、技术负责人、全栈开发者；现有材料尚未说明，用户相较原有做法为什么会选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>公开补证：追踪项目文档、issue 和 discussion，确认谁在何种强场景部署、替代了什么旧流程。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决的需求是把任务上下文交给 AI 编码代理并保持人与代理同一份任务状态；痛点在于任务要在 Jira 与 prompt 间手工翻译、代理无法直接读写看板、状态靠人回填。公开材料仅给出产品形态，未含用户抱怨或案例，故此为工作流结构推理而非采用证据；不解决的后果是任务与代码脱节、重复搬运。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较手工复制到 prompt 的旧做法，Clara 让看板本身就是仓库里的 Markdown，代理通过 MCP 直接读写同一份任务，人用 CLI/网页操作，从而省掉“把任务翻译成 prompt、再把结果抄回看板”这两步人工搬运；因此已在用编码代理、且任务与代码强耦合的团队会在需要代理自主领取和回写任务时选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 Clara 的公开代码仓库与文档：README/部署说明、issue 与 discussion 中关于 MCP 看板读写、代理回写状态的实际使用记录，以及是否出现定价页或客户案例。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -135,31 +135,28 @@
             <span class="field-k">01 · 价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它试图帮助用户完成：“软件团队引入 AI 编码代理后，Clara 把任务看板以 Markdown 文件存在代码仓库里，人通过 CLI 和网页操作，代理通过 MCP 协议读写同一份看板，消除在 Jira”。公开用户材料同时记录了痛点或既有替代行为，价值结构已有依据。</p>
+          <p>它解决的需求是把任务上下文交给 AI 编码代理并保持人与代理同一份任务状态；痛点在于任务要在 Jira 与 prompt 间手工翻译、代理无法直接读写看板、状态靠人回填。公开材料仅给出产品形态，未含用户抱怨或案例，故此为工作流结构推理而非采用证据；不解决的后果是任务与代码脱节、重复搬运。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">02 · 共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开代码仓库记录为 826 个收藏、155 个复刻；这说明社区注意到它，但不足以证明目标用户会持续使用或付费。</p>
-          <div class="gate-links" aria-label="需求证据档">
-            <a href="https://sherwinvishesh.github.io/Intelligent-Model-Router/" target="_blank" rel="noopener">sherwinvishesh.github.io · 2026-11-26 ↗</a>
-          </div>
+          <p>公开材料中没有可归因到 Clara 的开发者讨论、issue、收藏或采用记录；市场覆盖查询仅显示英文生态供给处于 emerging、需求 unknown，中文生态未发现。关注度与持续使用均无证据，无法判断目标团队是否形成共识。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">03 · 模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>付钱的人尚未核验：未见付费主体、定价或单位经济；这是模式缺口，不是需求不存在。</p>
+          <p>未见定价页、付费主体或采购记录；按产品形态推断买方可能是采用编码代理的软件团队（to B 团队订阅）或开源社区赞助，但这是判断而非已验证事实，缺少付费路径与单位经济证据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">04 · 求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>交付能否确定发生、以及人工/安全边界，尚缺可复现的公开证据。</p>
+          <p>缺少可复现的部署文档、仓库 issue 或实测，无法核对 MCP 读写看板是否确定性交付、代理误改任务时的人工与安全边界如何设定；产品承诺与第一性目标（任务与代码同源）方向一致，但交付确定性未获公开证据支持。</p>
         </article>
       </div>
     </details>
@@ -182,7 +179,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-14。未发现仅限该覆盖范围。 · 2026-12-14</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-16。未发现仅限该覆盖范围。 · 2026-12-16</p>
       </div>
     </div>
   </section>
@@ -209,6 +206,21 @@
       </div>
     </div>
     <ul class="rows desk-list">
+      <li><a href="https://vk.ru/wall-224883463_513" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">vk.ru</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://vk.ru/wall828980474_164" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">vk.ru</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://m.vk.ru/dorcel_club" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">m.vk.ru</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
       <li><a href="https://sherwinvishesh.github.io/clara/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">Clara</span>
         <span class="row-desc">开源信息 · 软件团队引入 AI 编码代理后，Clara 把任务看板以 Markdown 文件存在代码仓库里，人通过 CLI 和网页操作，代理通过 MCP 协议读写同一份看板，消除在 Jira 和代理 prompt 之间手动翻译任务上下文的一步。</span>
@@ -273,7 +285,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1055 个 →
+        AI + 开发 共 1134 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -365,7 +377,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3609 个案例 · 178 份生意判断</span>
+    <span>3858 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-16</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

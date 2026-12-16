@@ -792,3 +792,49 @@
     moves orchestration out of the model into a deterministic Python graph where agents execute only inside
     bounded nodes, removing the burden of re-sequencing steps and non-reproducible results; developers
     who need a fixed repeatable workflow inside an existing repo would choose it in that situation.'
+- id: req-full-super-simple-software-factory-2026-12-16
+  project_slug: super-simple-software-factory
+  level: full
+  reviewed_at: '2026-12-16T10:35:29Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者在已有仓库中把多步编码代理任务固化为可重复流程的需求，痛点是代理输出不稳定、步骤靠人工提示维持、失败难定位；公开材料仅给出产品说明与演示，属工作流结构推理，尚无用户抱怨或案例佐证痛点强度。
+    evidence_ids:
+    - ev-5224b863f2f7312d
+  - gate: consensus
+    status: insufficient
+    reason: 公开证据只有演示视频与仓库收藏数（231→233），属关注度而非持续采用；缺少 issue、discussion 或用户反馈说明谁在何种场景实际使用，也未显示强场景共识。
+    evidence_ids:
+    - ev-5224b863f2f7312d
+    - ev-ba5dc781d5277cb2
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或收入路径；按开源技能形态推测可能由开发者个人免费使用或由团队内部采用，这是判断而非已验证事实，付费路径尚不清晰。
+    evidence_ids:
+    - ev-5224b863f2f7312d
+  - gate: truth
+    status: insufficient
+    reason: 产品说明称由确定性 Python 掌管流程、代理为受约束节点，但缺少部署文档或可复现实测证明交付稳定发生，人工确认与安全边界也未公开说明。
+    evidence_ids:
+    - ev-5224b863f2f7312d
+  next_validation: 追踪该项目仓库的 issue 与 discussion，确认是否有开发者在真实仓库中部署该工作流、替代了何种旧流程以及交付是否稳定。
+  market: ''
+  job: 开发者在已有代码仓库中反复执行多步编码代理任务（如批量修改、生成与校验）时，需要把代理调用顺序、输入输出和失败处理固定成可重复运行的流程，而不是每次手工重述步骤。
+  job_en: Developers running multi-step coding-agent tasks (e.g., batch edits, generation and validation)
+    in an existing repository need to fix the agent call order, inputs/outputs and failure handling into
+    a repeatable workflow instead of restating steps by hand each time.
+  pain: 公开材料未提供用户抱怨；从产品说明可作结构推理：编码代理每次运行结果不稳定、步骤顺序靠人工提示维持，重复执行同一任务时需反复重述与检查，出错后难以定位是哪一步偏离。
+  pain_en: 'No user complaints are public; structural inference from the product description: coding-agent
+    runs are unstable, step order is maintained by manual prompting, repeating a task requires restating
+    and re-checking, and failures are hard to attribute to a specific step.'
+  current_alternative: 公开材料未说明用户现有做法；结构上对应的是在 IDE 或终端里手工逐次提示编码代理、用脚本或 CI 串接命令，或依赖代理自身的自主规划。
+  current_alternative_en: Public materials do not describe current practice; structurally the alternatives
+    are prompting the coding agent step by step in an IDE/terminal, chaining commands via scripts or CI,
+    or relying on the agent's own autonomous planning.
+  usage_reason: 推断：相较手工逐次提示，产品用确定性 Python 掌管流程图、把编码代理限制为受约束节点，使同一任务可按固定顺序重跑并定位失败步骤，因此需要反复执行同类代理任务的开发者在仓库内会选择它。
+  usage_reason_en: 'Inference: versus manual step-by-step prompting, deterministic Python owns the graph
+    and bounds coding agents as nodes, so the same task can be re-run in fixed order with failures attributable
+    to a step; developers repeating similar agent tasks in a repo would choose it for that.'

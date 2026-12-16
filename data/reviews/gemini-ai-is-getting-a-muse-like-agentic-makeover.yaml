@@ -40,3 +40,52 @@
   usage_reason_en: 'Inference: the Agent tab lets Gemini execute multi-step tasks continuously so users
     only verify results, reducing step-by-step queries and app switching; actual permissions and reliability
     are undisclosed.'
+- id: req-full-gemini-ai-is-getting-a-muse-like-agentic-makeover-2026-12-16
+  project_slug: gemini-ai-is-getting-a-muse-like-agentic-makeover
+  level: full
+  reviewed_at: '2026-12-16T10:31:43Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决用户跨应用处理待办、查询和提醒时反复切换、逐条提问的负担，任务与交付物明确；痛点刚性来自工作流结构推理，公开材料仅有产品说明，无用户抱怨或采用证据。
+    evidence_ids:
+    - ev-ec1920939a620532
+    - ev-efe47ce098cdbbdb
+  - gate: consensus
+    status: insufficient
+    reason: 报道只说明改版新增 Agent 标签页并免费化，未给出代理功能的采用规模、用户反馈或持续使用数据；公开关注不能替代采用证据。
+    evidence_ids:
+    - ev-efe47ce098cdbbdb
+    - ev-ec1920939a620532
+  - gate: model
+    status: insufficient
+    reason: 代理入口免费，但未披露高级能力是否绑定付费套餐或企业采购；钱可能来自 to C 订阅或 to B 采购，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-efe47ce098cdbbdb
+    - ev-ec1920939a620532
+  - gate: truth
+    status: insufficient
+    reason: 代理可执行的动作、授权边界和出错后的确认机制未在材料中说明，承诺能否确定性交付尚无法核对。
+    evidence_ids:
+    - ev-efe47ce098cdbbdb
+    - ev-ec1920939a620532
+  next_validation: 收集 Google 官方 Gemini Agent 功能说明或帮助文档，核验可执行动作、授权范围与付费套餐限制。
+  market: ''
+  job: 普通用户在需要跨应用处理待办、查询和提醒时，把多步任务交给 Gemini 代理，并核对它返回的执行结果。
+  job_en: General users handling cross-app to-dos, lookups and reminders hand multi-step tasks to the
+    Gemini agent and verify the returned results.
+  pain: 公开材料只说明 Gemini 是写作、规划、头脑风暴助手，并新增 Agent 标签页承接个人化、主动执行的任务；跨应用切换、逐条提问和记住待办的重复负担属于工作流结构推理，尚无用户抱怨或反馈直接佐证。
+  pain_en: Public material only describes Gemini as a writing, planning and brainstorming assistant and
+    an Agent tab for personal, proactive tasks; the burden of app switching, step-by-step queries and
+    tracking to-dos is a workflow inference, not user-reported pain.
+  current_alternative: 用户目前用通用聊天助手逐条提问，或手动在日历、邮件和待办应用中操作；报道提到 Meta 的免费 Muse 与 Google 早先的 Spark/Tasks 是同类代理替代。
+  current_alternative_en: Users currently query general chat assistants step by step or manually operate
+    calendars, email and to-do apps; the report cites Meta's free Muse and Google's earlier Spark/Tasks
+    as comparable agent alternatives.
+  usage_reason: 推断：相较逐条提问，Agent 标签页把多步任务交给 Gemini 连续执行，用户只需核对结果，减少逐条提问和跨应用切换；可执行动作、授权范围与可靠性未披露，因此这是结构推理而非采用事实。
+  usage_reason_en: 'Inference: versus step-by-step querying, the Agent tab lets Gemini execute multi-step
+    tasks continuously so users only verify results, reducing step-by-step queries and app switching;
+    executable actions, permission scope and reliability are undisclosed, so this is structural reasoning,
+    not adoption evidence.'

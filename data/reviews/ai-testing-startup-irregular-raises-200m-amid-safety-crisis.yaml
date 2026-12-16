@@ -40,3 +40,44 @@
   usage_reason_en: 'Inference: if Irregular systematically safety-tests model behavior and delivers verifiable
     results, teams skip manually constructing red-team tests item by item, so they would choose it before
     shipping; public material does not describe the test actions, so this needs verification.'
+- id: req-full-ai-testing-startup-irregular-raises-200m-amid-safety-crisis-2026-12-16
+  project_slug: ai-testing-startup-irregular-raises-200m-amid-safety-crisis
+  level: full
+  reviewed_at: '2026-12-16T10:29:31Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开证据仅为词典释义、AI通识页与检索查询，未出现Irregular产品说明、用户痛点或替代行为；任务描述来自候选摘要而非可引用事实，无法确认需求与痛点。
+    evidence_ids:
+    - ev-fe9f43f1cd82c912
+    - ev-2aff7e03f030d5ad
+    - ev-df587c9e590c2bbc
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集Irregular官网产品页、客户案例或融资报道原文，确认其安全测试的输入、覆盖范围、交付报告形式与定价方式。
+  market: ''
+  job: AI开发团队在模型或代理上线前，需要对其行为做安全测试并拿到可核对的测试结果。
+  job_en: AI development teams need to safety-test model or agent behavior and obtain verifiable test
+    results before shipping.
+  pain: 公开材料未提供任何用户痛点证据：没有客户反馈、红队抱怨、事故记录或采用行为，只有候选摘要中的任务描述。
+  pain_en: 'No public pain evidence is provided: no customer feedback, red-team complaints, incident records,
+    or adoption behavior—only a task description in the candidate summary.'
+  current_alternative: 公开材料未说明当前替代方式；候选摘要仅提及内部人工红队、自建脚本或模型厂商自带评估，但无证据支撑。
+  current_alternative_en: Public material does not describe current alternatives; the candidate summary
+    only mentions internal manual red-teaming, self-built scripts, or vendor built-in evaluations, without
+    supporting evidence.
+  usage_reason: 无法判断用户为何选择它：公开材料未说明产品接收什么输入、执行哪些测试、交付什么报告，也没有用户反馈或客户案例。
+  usage_reason_en: 'Cannot determine why users would choose it: public material does not describe inputs,
+    tests run, or report deliverables, and there is no user feedback or customer case.'

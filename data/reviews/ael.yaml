@@ -80,3 +80,48 @@
   usage_reason: 用户要完成的任务是：软件工程师、技术负责人、架构师；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: software engineers, tech leads, architects Public materials do not yet
     explain why users choose this product over their existing approach.'
+- id: req-full-ael-2026-12-16
+  project_slug: ael
+  level: full
+  reviewed_at: '2026-12-16T10:28:58Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 候选摘要只给出产品能力描述，未提供任何用户痛点、旧替代行为或不采用后果的公开证据；现有证据全部指向同名无关机构，无法还原具体任务情境与刚性痛点，价值结构缺乏依据。
+    evidence_ids:
+    - ev-05cc71b0666f52df
+    - ev-0f82b5cb67b2b434
+    - ev-85afa4c17454d3c7
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 ael 项目自身的官方仓库 README、issue/discussion 与发布说明，确认其校验引擎机制、目标用户场景及是否有真实用户反馈。
+  market: ''
+  job: 技术负责人或资深工程师在接手遗留仓库、做架构重构或团队扩张时，处理仓库源码与设计文档，要确认代码没有偏离既定架构与意图。
+  job_en: A tech lead or senior engineer taking over a legacy repository, refactoring architecture, or
+    scaling a team, working with source code and design docs, needs to confirm the code has not drifted
+    from the intended architecture and behavior.
+  pain: 公开材料未提供任何用户痛点证据：候选摘要只描述了产品能力（AI 生成机器可校验的意图规格并绑定代码行），没有用户抱怨、workaround 或客户案例说明人工读文档与逐文件 review
+    的具体代价、频率或后果。
+  pain_en: 'No public user pain evidence is available: the candidate summary only describes product capability
+    (AI-generated machine-checkable intent specs bound to code lines), with no user complaints, workarounds,
+    or customer cases showing the cost, frequency, or consequence of manual doc reading and file-by-file
+    review.'
+  current_alternative: 公开材料未说明用户目前如何完成架构一致性检查，也未说明 ael 实际替代了哪一步旧流程。
+  current_alternative_en: Public materials do not show how users currently verify architectural conformance
+    or which step of the old workflow ael actually replaces.
+  usage_reason: 公开材料未说明用户为何会选择它而非现有做法；现有证据全部指向同名但无关的机构（美国实验室、业余电竞联赛），无法支持采用动机。
+  usage_reason_en: Public materials do not explain why users would choose it over existing practice; all
+    available evidence points to unrelated same-name entities (a US laboratory, an amateur esports league)
+    and cannot support adoption motivation.

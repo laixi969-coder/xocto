@@ -40,3 +40,43 @@
   usage_reason_en: 'Inference: if local syncing reduces switching between the web and the local environment,
     developers might try it; but the specific AI actions are undisclosed, so the reason to choose it is
     not yet established.'
+- id: req-full-chonk-2026-12-16
+  project_slug: chonk
+  level: full
+  reviewed_at: '2026-12-16T10:30:25Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 材料只说明在本地同步应用中处理合并请求，未说明相较网页评审的痛点、频率与不采用代价，也未见任何用户行为或反馈。
+    evidence_ids:
+    - ev-434ce742b96ab55e
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Chonk 官网或 公开代码仓库 仓库 README 的功能说明与定价页，确认本地同步应用在合并请求处理中执行的具体动作与收费方式。
+  market: ''
+  job: 开发者在评审或处理 公开代码仓库 合并请求时，打开本地同步的应用查看改动并完成处理。
+  job_en: Developers reviewing or handling public code repository pull requests open a locally synced
+    app to view changes and complete the work.
+  pain: 公开材料只给出“在本地同步应用中处理合并请求”的一句话定位，未说明相较网页评审具体卡在哪一步，也未说明不采用会损失什么。
+  pain_en: The public material only offers a one-line positioning of handling pull requests in a locally
+    synced app; it does not say which step is blocked compared with web review or what is lost by not
+    adopting it.
+  current_alternative: 在 公开代码仓库 网页界面评审合并请求，或使用本地编辑器插件与命令行工具。
+  current_alternative_en: Reviewing pull requests in the public code repository web interface, or using
+    local editor plugins and command-line tools.
+  usage_reason: 推断：若本地同步能减少在网页与本地环境之间切换，开发者可能尝试；但材料未披露具体动作与交付形式，选择理由尚不成立。
+  usage_reason_en: 'Inference: if local syncing reduces switching between the web and the local environment,
+    developers might try it; but the material discloses no concrete actions or deliverable, so the reason
+    to choose it is not yet established.'

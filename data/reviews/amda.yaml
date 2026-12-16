@@ -41,3 +41,46 @@
     of installing ROCm and rewriting code, so developers with only AMD GPUs who need to reuse existing
     CUDA programs would try it during migration or deployment; compatibility and stability have no public
     evidence yet.'
+- id: req-full-amda-2026-12-16
+  project_slug: amda
+  level: full
+  reviewed_at: '2026-12-16T10:29:52Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决 CUDA 程序在 AMD GPU 上难以直接运行的问题，但所引证据全部是音乐与戏剧学院 AMDA 的官网与门户，与 CUDA/AMD 兼容层无关，无法确认痛点、旧替代或不采用的后果。
+    evidence_ids:
+    - ev-309f21237c6e7df3
+    - ev-ff0fa3d219f899c7
+    - ev-2284c32d20a675d6
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 AMDA 项目仓库的 README、发布说明与 issue，确认其支持的 CUDA 版本、AMD GPU 型号、已知不兼容项及用户实测反馈。
+  market: ''
+  job: 开发者在只有 AMD GPU 的机器上，需要运行依赖 CUDA 的现有二进制程序，以完成迁移、部署或本地调试，而不重写或移植代码。
+  job_en: Developers on AMD-only machines need to run existing CUDA-dependent binaries for migration,
+    deployment or local debugging without rewriting or porting code.
+  pain: 公开材料未提供任何用户痛点证据：所引证据全部指向美国音乐与戏剧学院 AMDA 的官网与门户，与 CUDA/AMD 兼容层无关，无法确认开发者遇到的具体阻碍。
+  pain_en: 'No user-pain evidence is present: every cited source points to the American Musical and Dramatic
+    Academy website and portal, unrelated to CUDA/AMD compatibility, so the concrete developer obstacle
+    cannot be confirmed.'
+  current_alternative: 公开材料未记录任何现有替代行为；按任务结构推断，开发者通常安装 ROCm 并移植代码、继续使用 NVIDIA GPU，或寻找其他兼容层，但这属于推理而非证据。
+  current_alternative_en: No current alternative behavior is documented; by task structure, developers
+    typically install ROCm and port code, keep NVIDIA GPUs, or seek other compatibility layers, but this
+    is inference, not evidence.
+  usage_reason: 推断：若 AMDA 真能免 ROCm 直接执行 CUDA 二进制，可省去安装 ROCm 与改写代码的步骤，只有 AMD GPU 且需复用 CUDA 程序的开发者会在迁移时尝试；但现有证据无一支持该能力或该选择。
+  usage_reason_en: 'Inference: if AMDA truly runs CUDA binaries without ROCm, it removes ROCm installation
+    and code rewriting, so AMD-only developers reusing CUDA programs would try it during migration; however,
+    no cited evidence supports this capability or choice.'

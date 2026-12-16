@@ -125,3 +125,44 @@
   usage_reason: 用户要完成的任务是：软件工程师、DevOps 工程师、技术负责人；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: Software Engineer, DevOps Engineer, Engineering Lead Public materials
     do not yet explain why users choose this product over their existing approach.'
+- id: req-full-ratchet-2026-12-16
+  project_slug: ratchet
+  level: full
+  reviewed_at: '2026-12-16T10:34:37Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图校验 CLAUDE.md 等指令文件的规则歧义与冲突，但公开证据只有词典、五金工具等无关页面，无任何产品事实可还原用户任务、痛点与旧做法。
+    evidence_ids:
+    - ev-b34c106ec99ad1bb
+    - ev-dc10f8310c1b6255
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 ratchet 官方仓库 README、issue 与 discussion，确认其实际功能、用户使用场景与旧流程替代关系。
+  market: ''
+  job: 使用编码代理的开发者在提交或修改 CLAUDE.md、AGENTS.md 等指令文件后，运行 ratchet 做静态校验，将自然语言规则解析为确定性约束，逐条检测语法歧义、规则冲突和缺失条件，输出定位到具体行的错误报告。
+  job_en: Developers using coding agents run ratchet after editing CLAUDE.md, AGENTS.md, or SKILL.md to
+    statically validate natural-language rules into deterministic constraints, flagging ambiguity, conflicts,
+    and missing conditions with line-level error reports.
+  pain: 公开材料未提供用户痛点证据；摘要描述的规则模糊导致编码代理误执行代码属产品定位，尚无用户反馈或案例佐证。
+  pain_en: Public materials provide no user pain evidence; the summary's claim that ambiguous rules cause
+    coding agents to mis-execute code is product positioning, with no user feedback or case support.
+  current_alternative: 公开材料未说明用户目前如何校验指令文件，也未说明 ratchet 实际替代了什么旧做法。
+  current_alternative_en: Public materials do not show how users currently validate instruction files
+    or what ratchet replaces.
+  usage_reason: 推断：若 ratchet 能静态检出指令文件中的歧义与冲突，开发者可在提交前修正规则，减少编码代理误执行；但无用户证据支持这一选择。
+  usage_reason_en: 'Inference: if ratchet statically detects ambiguity and conflicts in instruction files,
+    developers could fix rules before commit and reduce agent mis-execution; no user evidence supports
+    this choice.'

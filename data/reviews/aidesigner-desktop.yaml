@@ -40,3 +40,43 @@
   usage_reason_en: 'Inference: if agents can edit directly on the canvas while preserving inspectable
     design structure, designers could avoid copy-paste and manual alignment; current material is insufficient
     to confirm this action or deliverable.'
+- id: req-full-aidesigner-desktop-2026-12-16
+  project_slug: aidesigner-desktop
+  level: full
+  reviewed_at: '2026-12-16T10:29:47Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图让 AI 代理参与设计画布，但材料未说明具体用户任务、旧流程和可核对交付。
+    evidence_ids:
+    - ev-77e32580702875da
+    - ev-853daa85284b1b66
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 AIDesigner Desktop 的官网定价、客户案例、公开部署文档及 issue/discussion，补足价值闸门证据。
+  market: ''
+  job: 设计师在需要让 AI 代理参与界面或视觉设计时，在画布上接收并检查代理生成的设计结果。
+  job_en: Designers involving AI agents in interface or visual design, receiving and reviewing agent-generated
+    results on a canvas.
+  pain: 候选材料只说明画布可供代理操作，尚未说明代理具体替代哪一步旧工作或解决什么明确痛点。
+  pain_en: The candidate only says the canvas can be operated by agents; it does not specify which old
+    step agents replace or what concrete pain they solve.
+  current_alternative: 设计师使用现有设计软件手工修改画布，或把代理输出复制到设计工具中检查。
+  current_alternative_en: Designers manually edit canvases in existing design software or copy agent outputs
+    into design tools for review.
+  usage_reason: 推断：若代理能直接在画布上修改并保留可检查的设计结构，设计师可少做复制粘贴和手工对齐；但当前材料不足以确认这一动作和交付。
+  usage_reason_en: 'Inference: if agents can edit directly on the canvas while preserving inspectable
+    design structure, designers could avoid copy-paste and manual alignment; current material is insufficient
+    to confirm this action or deliverable.'

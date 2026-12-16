@@ -40,3 +40,43 @@
   usage_reason: 材料只有一句定位描述，无法说明它相较旧做法减少了哪一步负担，也无法判断哪类团队会因什么具体结果选择它。
   usage_reason_en: The material only gives a one-line positioning, so it cannot show which step it removes
     versus current practice or why a specific team would choose it for a concrete result.
+- id: req-full-viewtowerai-2026-12-16
+  project_slug: viewtowerai
+  level: full
+  reviewed_at: '2026-12-16T10:35:53Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 材料仅有一句产品定位，未说明它解决什么具体任务、痛点强度、不采用后果或交付结果，无法形成价值判断。
+    evidence_ids:
+    - ev-3bfd3d85d346afcd
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 viewtower.ai 官方产品页或文档，确认其同步机制、支持的代理范围与交付物。
+  market: ''
+  job: 使用多个 AI 编码代理的软件团队，在成员与代理之间共享技能配置时，需要统一管理并同步这些技能，避免各代理配置不一致。
+  job_en: Software teams using multiple AI coding agents need to manage and sync skill configurations
+    across members and agents so that setups do not drift apart.
+  pain: 公开材料只有一句产品定位，未说明配置分散带来的具体痛点、发生频率或不采用后果；多代理配置不一致只是从定位推断的可能痛点，不是材料给出的事实。
+  pain_en: The public material is a single positioning line and states no concrete pain, frequency, or
+    cost of not solving it; inconsistent multi-agent configs are only an inferred possibility, not a stated
+    fact.
+  current_alternative: 材料未提供现有替代方式；可能包括各自维护本地配置文件或共享代码仓库，均属推断。
+  current_alternative_en: The material provides no current alternative; individually maintained local
+    config files or shared repositories are only inferred possibilities.
+  usage_reason: 材料未说明产品通过什么具体动作减少哪一步负担或改善哪项可核对结果，因此无法判断哪类团队会在什么情况下选择它；这是推断缺口而非事实。
+  usage_reason_en: The material does not show which concrete step the product removes or which checkable
+    result it improves, so it cannot be judged why a specific team would choose it; this is an inference
+    gap, not a fact.

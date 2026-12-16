@@ -40,3 +40,47 @@
   usage_reason_en: 'Inference: if the assistant translates speech directly during a call, both parties
     could skip sentence-by-sentence typing and app switching; however, the material does not state latency
     or call coverage, so this causal link is unproven.'
+- id: req-full-goodbye-language-barriers-more-than-words-magenta-ai-assista-2026-12-16
+  project_slug: goodbye-language-barriers-more-than-words-magenta-ai-assista
+  level: full
+  reviewed_at: '2026-12-16T10:31:57Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决跨语言电话沟通难以进行的问题，但公开证据仅有颜色词条、AI 通识页与空检索，未出现任何产品说明、用户痛点或旧替代行为，无法确认需求刚性。
+    evidence_ids:
+    - ev-215a8a406c7ad355
+    - ev-997d77028e8a9c8b
+    - ev-e370db62f0564d88
+    - ev-67b1c57a66432422
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 Magenta AI Assistant 的官网定价、客户案例、公开部署文档及 issue/discussion，补足价值闸门证据。
+  market: ''
+  job: 使用不同语言的通话双方在电话沟通时，打开 Magenta AI Assistant，由 AI 实时翻译对话内容以完成交流。
+  job_en: Callers speaking different languages open the Magenta AI Assistant during a phone call so the
+    AI can translate the conversation in real time and complete the exchange.
+  pain: 公开材料未提供任何用户痛点证据；仅从任务结构推断，跨语言电话沟通可能因语言不通而中断，但材料未说明具体障碍、频率或不采用后果。
+  pain_en: The public material provides no user pain evidence; only by structural inference could cross-language
+    phone calls break down due to language barriers, but the material does not state the specific obstacle,
+    frequency, or consequence of not adopting it.
+  current_alternative: 公开材料未披露当前替代方式；结构上可能包括翻译应用逐句输入、文字消息或第三方转述，但这些均无证据支持。
+  current_alternative_en: The public material does not disclose current alternatives; structurally these
+    might include typing sentence by sentence into translation apps, text messaging, or third-party interpretation,
+    but none of these are supported by evidence.
+  usage_reason: 推断：若助手能在通话中直接翻译语音，双方可省去逐句输入和切换应用的步骤；但材料未说明翻译延迟、语言覆盖与通话范围，这一因果尚未被证实。
+  usage_reason_en: 'Inference: if the assistant translates speech directly during a call, both parties
+    could skip sentence-by-sentence typing and app switching; however, the material does not state latency,
+    language coverage, or call scope, so this causal link is unproven.'

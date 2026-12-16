@@ -40,3 +40,51 @@
   usage_reason_en: 'Inference: compared with manual clicking or pre-written scripts, freefall reads the
     screen and clicks directly from voice commands, removing step-by-step flow configuration and manual
     navigation for users who handle frequent interface operations without maintaining scripts.'
+- id: req-full-freefall-2026-12-16
+  project_slug: freefall
+  level: full
+  reviewed_at: '2026-12-16T10:31:32Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决跨应用重复点击与界面导航的负担：用户语音下达指令，代理读屏并点击、输入、滚动，替代手动逐步操作。公开材料仅说明能力，痛点强度与交付稳定性属工作流结构推理，具体支持范围未披露。
+    evidence_ids:
+    - ev-a9f810d5551bc4b3
+    - ev-864716df0307f9fc
+  - gate: consensus
+    status: insufficient
+    reason: 官网仅说明产品为免费开源 macOS 代理，未提供用户反馈、采用案例或持续使用数据；公开关注度不能证明用户已将其留在工作流中。
+    evidence_ids:
+    - ev-a9f810d5551bc4b3
+  - gate: model
+    status: insufficient
+    reason: 公开材料称产品免费且开源，未披露定价、付费路径或买方；可能来自 to C 个人用户或 to VC 开源叙事，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-fe6fa4aad3a894b2
+  - gate: truth
+    status: insufficient
+    reason: 语音加屏幕操作涉及误点击、权限与人工确认边界，官网未说明失败处理、确认机制或支持的应用范围，交付确定性缺少公开依据。
+    evidence_ids:
+    - ev-a9f810d5551bc4b3
+  next_validation: 收集 freefall 开源仓库的 issue 与 discussion，核验用户报告的实际跨应用操作场景、误点击频率及人工确认机制。
+  market: ''
+  job: macOS 用户在需要跨应用完成操作时（如整理文件、填写表单、在多个窗口间搬运信息），用语音下达指令，让代理读取屏幕内容并点击、输入、滚动，完成原本需自己逐步点击的任务。
+  job_en: macOS users handling cross-app tasks (moving files, filling forms, shuttling information between
+    windows) issue voice commands so an agent reads the screen and clicks, types and scrolls, completing
+    work they would otherwise do by hand step by step.
+  pain: 跨应用操作需要反复切换窗口、记住界面路径并逐次点击，步骤繁琐且容易点错；公开材料只说明代理能点击、输入、滚动，未提供用户抱怨或误操作数据，痛点强度属工作流结构推理。
+  pain_en: Cross-app work requires repeated window switching, remembering interface paths and clicking
+    step by step, which is tedious and error-prone; public material only states the agent can click, type
+    and scroll, with no user complaints or error data, so pain intensity is a workflow-structure inference.
+  current_alternative: 手动逐步操作界面，或使用快捷键、AppleScript、快捷指令等自动化工具预先编写并维护流程；公开材料未展示这些替代方式的使用情况。
+  current_alternative_en: Manual step-by-step interface operation, or automation tools such as shortcuts,
+    AppleScript and Shortcuts that require pre-written and maintained flows; public material does not
+    show usage of these alternatives.
+  usage_reason: 推断：相较手动点击或预先编写脚本，freefall 通过语音指令直接读取屏幕并执行点击、输入、滚动，省去逐条配置流程和手动导航的步骤；适合需要频繁处理界面操作、又不愿维护脚本的
+    macOS 用户。
+  usage_reason_en: 'Inference: compared with manual clicking or pre-written scripts, freefall reads the
+    screen and executes clicks, typing and scrolling directly from voice commands, removing step-by-step
+    flow configuration and manual navigation for macOS users who handle frequent interface operations
+    without maintaining scripts.'

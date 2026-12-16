@@ -41,3 +41,49 @@
     filling and progress tracking into one flow, so job seekers need not copy and paste across tools,
     making it suitable for those applying to many roles at once; actual time savings and form accuracy
     are not yet verified.'
+- id: req-full-job-agent-2026-12-16
+  project_slug: job-agent
+  level: full
+  reviewed_at: '2026-12-16T10:32:38Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决批量求职中筛选职位、按岗改写简历与重复填表的负担，痛点具体且属刚性求职任务；公开说明给出打分、改写、填表到提交前、跟踪与面试准备的闭环，属工作流结构推理。
+    evidence_ids:
+    - ev-eec49c0c19c978c3
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从 169 升至 178，显示开发者关注度上升，但没有求职者持续使用、投递结果或面试转化证据，关注度不能替代采用证据。
+    evidence_ids:
+    - ev-eec49c0c19c978c3
+    - ev-1318f66f88296271
+  - gate: model
+    status: insufficient
+    reason: 开源技能本身未披露收费，依赖的 TrueInterview MCP 是否有付费路径不明确；可能的付费方是求职者个人或 TrueInterview 服务方，属判断而非已验证事实。
+    evidence_ids:
+    - ev-eec49c0c19c978c3
+  - gate: truth
+    status: insufficient
+    reason: 公开说明称填写到提交前一步并由求职者确认，但未披露表单填写准确率、失败处理及对招聘平台规则的遵守情况，交付确定性缺少可复现证据。
+    evidence_ids:
+    - ev-eec49c0c19c978c3
+  next_validation: 收集该开源仓库的 issue 或 discussion，核对表单填写准确率、提交前人工确认机制及 TrueInterview MCP 的收费方式。
+  market: ''
+  job: 求职者在批量投递岗位时，把职位信息与简历交给编码助手里的这套技能，完成职位打分、按岗位改写简历、填写申请表到提交前一步，并跟踪进度与准备面试。
+  job_en: Job seekers applying to roles in batches hand job postings and their résumé to this skill inside
+    a coding assistant to score roles, tailor the résumé per job, fill application forms up to the submit
+    step, and track progress and interview prep.
+  pain: 公开说明显示痛点是逐岗阅读要求、改写简历与重复填表的负担，以及漏掉匹配岗位或投递进度的风险；具体耗时与频率无用户证据，属工作流推理。
+  pain_en: Public description indicates the pain is reading requirements, rewriting résumés and repeatedly
+    filling forms per role, plus the risk of missing well-matched roles or application progress; specific
+    time cost and frequency lack user evidence and are inferred.
+  current_alternative: 公开材料未说明用户当前做法；按任务结构推断，求职者通常手工维护多份简历、用表格跟踪投递，或依赖招聘平台自动填充与通用简历工具。
+  current_alternative_en: Public materials do not state current practice; inferred from the task structure,
+    job seekers typically maintain multiple résumés manually, track applications in spreadsheets, or rely
+    on job-platform autofill and generic résumé tools.
+  usage_reason: 推断：相较在多个工具间复制粘贴职位与简历，它在编码助手里把打分、改写、填表与跟踪串成一条流程，减少跨工具搬运；适合同时投递大量岗位的求职者，实际节省与填表准确率未核验。
+  usage_reason_en: 'Inference: compared with copying job posts and résumés across tools, it chains scoring,
+    tailoring, form filling and tracking inside a coding assistant, cutting cross-tool copying; suited
+    to seekers applying to many roles at once, with actual savings and form accuracy unverified.'

@@ -115,3 +115,52 @@
   usage_reason: 用户要完成的任务是：零基础转码初学者、业余编程学习者；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: zero-to-code career switchers, hobbyist programmers Public materials
     do not yet explain why users choose this product over their existing approach.'
+- id: req-full-vibe-hub-2026-12-16
+  project_slug: vibe-hub
+  level: full
+  reviewed_at: '2026-12-16T10:35:50Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决初学者写界面、前后端与 Git 时被陌生术语卡住、无法继续操作的需求；公开材料显示 413 个概念配双语可视化解释与可交互示例，交付物明确。痛点强度与不采用代价为工作流结构推理，尚无用户自述佐证。
+    evidence_ids:
+    - ev-7b607d613faa3a1a
+    - ev-028e009e7fb58d98
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库收藏从 40 增至 56，说明社区注意到该项目，但收藏属关注度而非持续使用；缺少 issue、讨论或用户反馈说明目标初学者是否反复回来查词。
+    evidence_ids:
+    - ev-7b607d613faa3a1a
+    - ev-028e009e7fb58d98
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或收入路径；作为开源图鉴，钱可能来自 to C 订阅、to B 培训授权或 to VC，这是判断而非已验证事实，缺少付费路径证据。
+    evidence_ids:
+    - ev-028e009e7fb58d98
+  - gate: truth
+    status: insufficient
+    reason: 产品承诺的 413 条概念与可交互示例是否准确、可复现，公开材料只有一句概述，缺少部署文档、示例页面或 issue 中的纠错记录来核对交付确定性。
+    evidence_ids:
+    - ev-7b607d613faa3a1a
+  next_validation: 追踪 vibe-hub 仓库的 issue 与 discussion，以及官网示例页，确认初学者是否报告查词后继续写代码的实际使用与纠错反馈。
+  market: ''
+  job: 刚接触 Vibe Coding 的零基础转码者和业余编程学习者，在写界面、前后端代码或执行 Git 操作时遇到陌生术语，需要当场弄懂概念含义后继续写代码。
+  job_en: Zero-to-code career switchers and hobbyist programmers new to Vibe Coding who hit unfamiliar
+    terms while writing UI, frontend/backend code or running Git operations, and need to understand the
+    concept on the spot before continuing to code.
+  pain: 公开材料显示产品面向 413 个界面、前端、后端、AI 与 Git 概念提供双语可视化解释与可交互示例，说明其针对的是初学者被术语卡住、无法判断下一步操作的问题；但公开证据未包含用户对卡顿频率与后果的自述，痛点强度属工作流结构推理。
+  pain_en: Public materials show the product covers 413 UI, frontend, backend, AI and Git concepts with
+    bilingual visual explanations and interactive examples, indicating it targets beginners blocked by
+    terminology who cannot decide the next step; however, no public user statements on frequency or consequence
+    exist, so pain intensity is a workflow-structure inference.
+  current_alternative: 公开材料未直接描述用户现有做法；按任务结构推断，初学者通常逐个去搜索引擎、Stack Overflow 或直接向 AI 助手提问术语含义，再回到编辑器继续写代码。
+  current_alternative_en: Public materials do not directly describe current practice; by task structure,
+    beginners typically look up each term via search engines, Stack Overflow, or an AI assistant, then
+    return to the editor to continue coding.
+  usage_reason: 推断：相较逐个搜索或向 AI 提问，图鉴把术语解释、可交互示例和练习集中在同一双语条目内，用户遇到陌生词时可直接定位到对应概念并动手试一次，省去在多个来源间来回切换和筛选答案的步骤，因此刚入门、术语密度高的学习者会在写代码卡住时选择它。
+  usage_reason_en: 'Inference: compared with searching term by term or asking an AI, the glossary bundles
+    explanation, interactive example and exercise in one bilingual entry, so a user hitting an unfamiliar
+    term can jump straight to the concept and try it, avoiding switching between sources and filtering
+    answers; beginners facing high term density would choose it when blocked mid-coding.'

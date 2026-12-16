@@ -114,3 +114,53 @@
   usage_reason: 用户要完成的任务是：医学AI工程师、临床信息系统开发者；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: Medical AI engineer, Clinical informatics developer Public materials
     do not yet explain why users choose this product over their existing approach.'
+- id: req-full-sage-med-harness-2026-12-16
+  project_slug: sage-med-harness
+  level: full
+  reviewed_at: '2026-12-16T10:34:57Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决医学 AI 工程师搭建专科智能体时组件重复开发、缺少以任务结果为信号的迭代闭环这一需求；临床场景错误代价高使痛点刚性。公开材料仅有产品定位，无用户抱怨或案例，故此为工作流结构推理而非采用证据。
+    evidence_ids:
+    - ev-6f331dbd82226ffa
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏从 64 增至 87，说明开发者社区注意到该项目，但收藏属关注度而非持续采用；公开材料缺少 issue、discussion 或部署案例，无法确认目标用户是否已将其留在工作流中。
+    evidence_ids:
+    - ev-77ab8a0c0e901df0
+    - ev-6f331dbd82226ffa
+  - gate: model
+    status: insufficient
+    reason: 开源组件库未见定价页或付费路径；推断钱可能来自医院或医疗 AI 公司的 to B 采购与开源商业化，但这是判断而非已验证事实，公开材料未说明谁付钱。
+    evidence_ids:
+    - ev-6f331dbd82226ffa
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未提供可复现的部署文档或评测结果，无法确认反馈回路在真实临床任务上能否稳定交付，也未说明人工复核与安全边界如何设定。
+    evidence_ids:
+    - ev-6f331dbd82226ffa
+  next_validation: 追踪该仓库的 issue、discussion 与部署文档，确认是否有团队在具体科室场景中实际部署并替代了原有流程。
+  market: ''
+  job: 医学 AI 工程师或临床信息系统开发者在为某科室搭建专科智能体时，需要把临床任务（如病历理解、分诊问答）拆成可复用组件，并用任务执行结果反复修正智能体行为，最终交付可部署到科室的智能体。
+  job_en: A medical AI engineer or clinical informatics developer building a specialty agent for a department
+    must decompose clinical tasks into reusable components and iteratively correct agent behavior using
+    task execution results, then deploy the agent to that department.
+  pain: 公开材料只给出产品定位（发现能力、组装智能体、通过任务反馈改进），未提供用户抱怨或案例；从工作流结构推断，医疗智能体开发中组件重复造轮子、缺少以任务结果为信号的迭代闭环，导致每次迭代需手工重跑与比对，且临床场景对错误容忍度低，不修正的代价高。
+  pain_en: Public materials give only the product positioning (discover capabilities, build agents, improve
+    via task feedback) with no user complaints or cases; by workflow inference, medical agent development
+    suffers from rebuilding components and lacking a task-result-driven iteration loop, forcing manual
+    reruns and comparisons, while low clinical error tolerance makes uncorrected failures costly.
+  current_alternative: 公开材料未说明现有替代；结构上推断开发者目前用通用 agent 框架（如 LangChain 类工具）自行拼装医疗组件，并靠人工评测或离线脚本逐轮调优，缺少医疗领域组件库与反馈回路。
+  current_alternative_en: Public materials do not state current alternatives; by inference, developers
+    today assemble medical components on general agent frameworks and tune them via manual evaluation
+    or offline scripts, lacking a medical component library and feedback loop.
+  usage_reason: 推断：相较自行拼装通用框架并手工评测，该组件库让开发者直接发现并组合医疗能力，再把任务执行结果作为反馈信号驱动下一轮修正，省去从零编写组件和手工比对每轮输出的步骤，因此需要快速迭代专科智能体的医学
+    AI 工程师会在搭建初期选择它。
+  usage_reason_en: 'Inference: versus assembling general frameworks and evaluating by hand, the component
+    library lets developers discover and compose medical capabilities directly and feed task results back
+    to drive the next correction, removing the need to write components from scratch and manually diff
+    each round''s output; medical AI engineers iterating specialty agents would choose it early in the
+    build.'

@@ -80,3 +80,46 @@
   usage_reason: 用户要完成的任务是：多账户运营人员、技术型运营者；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: Multi-account operators, Technical operators Public materials do not
     yet explain why users choose this product over their existing approach.'
+- id: req-full-cabin-2026-12-16
+  project_slug: cabin
+  level: full
+  reviewed_at: '2026-12-16T10:30:17Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开证据全部是 Airbnb 民宿与维基百科“Cabin”词条，与多账户浏览器无关，无法还原用户任务、痛点、旧替代或不采用的后果；仅凭摘要的功能描述不足以支撑价值结构。
+    evidence_ids:
+    - ev-9949f43261dd8d0a
+    - ev-607fc0ac35899b02
+    - ev-1003b3212e0eba56
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 Cabin 的 公开代码仓库 仓库 README、issue 与 discussion，确认隔离配置文件的具体实现、AI 工作流动作，以及是否有用户描述串号痛点或替代旧做法。
+  market: ''
+  job: 多账户运营人员或技术型运营者在同一台电脑上同时登录多个平台账号、处理不同账户的页面与操作时，需要让每个账户的登录态、Cookie 和本地存储彼此隔离，避免串号或互相污染。
+  job_en: Multi-account operators or technical operators who need to stay logged into several platform
+    accounts on one machine while working across their pages need each account's session, cookies and
+    local storage isolated so accounts do not bleed into one another.
+  pain: 公开材料没有记录任何用户痛点：没有用户抱怨串号、封号或切换账户的麻烦，也没有说明不隔离会带来什么具体后果。摘要中的“不串号”是产品定位描述，不是用户痛点证据。
+  pain_en: 'Public materials record no user pain: no complaints about account bleed, bans or the friction
+    of switching accounts, and no stated consequence of failing to isolate. The ''no cross-account contamination''
+    phrasing is a product positioning statement, not pain evidence.'
+  current_alternative: 公开材料未说明用户目前如何完成多账户登录隔离，也未记录任何既有替代行为（如多浏览器、虚拟机、独立配置文件或指纹浏览器）。
+  current_alternative_en: Public materials do not show how users currently isolate multiple account logins,
+    nor any existing workaround such as multiple browsers, VMs, separate profiles or fingerprint browsers.
+  usage_reason: 无法判断。材料中没有用户反馈或客户案例说明为何选择 Cabin；仅从“隔离配置文件”这一功能描述推断使用理由，缺少痛点与替代方式这一环，属于无依据推测。
+  usage_reason_en: Cannot be determined. No user feedback or customer case explains why anyone would choose
+    Cabin; inferring a usage reason from the 'isolated profiles' feature alone lacks the pain and alternative
+    link and would be unsupported speculation.

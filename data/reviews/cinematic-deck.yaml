@@ -42,3 +42,53 @@
   usage_reason_en: 'Inference: compared with manually assembling animations across tools, it turns an
     outline directly into one offline HTML presentation, reducing asset handling and export steps; instructors
     needing film-style course materials quickly would choose it, though generation quality is unverified.'
+- id: req-full-cinematic-deck-2026-12-16
+  project_slug: cinematic-deck
+  level: full
+  reviewed_at: '2026-12-16T10:30:29Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决讲师把课程提纲和幻灯片转成故事化影片式演示的需求；公开材料未直接记录痛点，但结构推理显示旧流程需在演示与剪辑工具间手工拼装，且离线 HTML 交付可确定，故价值结构成立。
+    evidence_ids:
+    - ev-a25d0d82650599f2
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库星标从102增至119，说明有开发者关注，但这是关注度而非采用证据；没有讲师使用、课程交付或重复使用记录，共识卡在场景验证环节。
+    evidence_ids:
+    - ev-a25d0d82650599f2
+    - ev-6252f82f2e0956ca
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径；可能由课程制作方或讲师按成品付费，也可能靠开源生态变现，这是判断而非已验证事实，缺少公开收费或采购记录。
+    evidence_ids:
+    - ev-a25d0d82650599f2
+  - gate: truth
+    status: insufficient
+    reason: 交付形态为单个离线 HTML 文件，但生成质量、讲师修改成本、人工确认边界及是否贴近授课第一性目标均未在公开材料中核验。
+    evidence_ids:
+    - ev-a25d0d82650599f2
+  next_validation: 收集项目仓库中的 issue、discussion 或示例课程页面，核验生成演示的实际质量、讲师修改流程与离线交付结果。
+  market: ''
+  job: 课程讲师或演讲者在已有课程提纲、讲稿或幻灯片材料时，需要把这些材料转成带叙事节奏的影片式演示，并交付一个可离线播放的 HTML 文件，用于授课或演讲。
+  job_en: Course instructors or speakers with existing lesson outlines, talk scripts, or slide materials
+    need to turn them into a story-driven, film-style presentation delivered as one offline-playable HTML
+    file for teaching or talks.
+  pain: 公开材料只说明产品把提纲转成影片式演示，未直接记录讲师痛点；结构推理是：把提纲做成有叙事节奏的影片式演示，通常要在演示软件、视频剪辑和素材工具之间反复搬运，制作与修改成本高，且现场播放依赖网络或外部文件。
+  pain_en: The public material only describes the conversion capability and does not directly record instructor
+    pain; the structural inference is that turning an outline into a film-style presentation with narrative
+    pacing usually requires moving repeatedly among presentation software, video editors, and asset tools,
+    making production and revision costly and leaving on-site playback dependent on networks or external
+    files.
+  current_alternative: 讲师通常手工制作幻灯片，或用演示软件、视频剪辑工具和模板拼装动画与转场；也可能直接用普通幻灯片授课，放弃影片式叙事。
+  current_alternative_en: Instructors typically build slides by hand or assemble animations and transitions
+    with presentation software, video editors, and templates; alternatively they teach with plain slides
+    and forgo film-style narrative.
+  usage_reason: 推断：相较手工在多个工具间拼装动画与转场，它把已有提纲直接转成单个离线 HTML 演示，减少素材搬运、剪辑和导出步骤，并让现场播放不依赖网络；需要快速产出影片式课程材料且要离线播放的讲师会因此选择它，但生成质量与修改成本尚未核验。
+  usage_reason_en: 'Inference: compared with manually assembling animations and transitions across tools,
+    it turns an existing outline directly into one offline HTML presentation, reducing asset handling,
+    editing, and export steps and removing network dependence for on-site playback; instructors who need
+    film-style course materials quickly and offline playback would choose it, though generation quality
+    and revision cost remain unverified.'

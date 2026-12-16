@@ -120,3 +120,50 @@
   usage_reason: 用户要完成的任务是：关注数据隐私的个人用户、小型企业主保护商业数据；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: privacy-conscious individuals, small business owners protecting commercial
     data Public materials do not yet explain why users choose this product over their existing approach.'
+- id: req-full-f-ck-data-brokers-2026-12-16
+  project_slug: f-ck-data-brokers
+  level: full
+  reviewed_at: '2026-12-16T10:31:28Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是个人信息被数据经纪商公开后需逐家提交退出与删除请求的需求，痛点是重复填表与遗漏，不处理的后果是信息长期留在公开索引；脚本把 50 余家经纪商的请求合并为一次运行，交付动作明确。此为工作流结构推理，公开材料未含用户抱怨或采用数据。
+    evidence_ids:
+    - ev-cf3811dadf273fdc
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从 5,496 增至 9,707，说明开发者社区持续关注，但收藏只反映关注度，不能证明目标用户实际运行脚本、持续使用或形成稳定共识；缺少 issue、讨论或用户反馈佐证。
+    evidence_ids:
+    - ev-cf3811dadf273fdc
+    - ev-629e148b4c845b9b
+  - gate: model
+    status: insufficient
+    reason: 脚本免费开源，公开材料未见定价、付费主体或单位经济；可能的付费方是愿意为代删服务付费的个人用户或小型企业主，但这是判断而非已验证事实，属每日优鲜式缺口。
+    evidence_ids:
+    - ev-cf3811dadf273fdc
+  - gate: truth
+    status: insufficient
+    reason: 公开材料只说明脚本会代发请求，未提供各经纪商确认邮件、实际删除时效或失败率的可复现证据，也未说明脚本处理身份信息时的安全与人工边界，交付确定性尚未核验。
+    evidence_ids:
+    - ev-cf3811dadf273fdc
+  next_validation: 追踪该仓库的 issue、discussion 与 README 更新，确认用户实际运行后各经纪商的确认与删除结果、失败率及身份信息处理方式。
+  market: ''
+  job: 隐私敏感的个人用户或小型企业主在发现自己的姓名、住址、电话等被 Spokeo 等数据经纪商公开后，需要向数十家经纪商逐一提交退出与删除请求，以把自己的信息从公开索引中撤下。
+  job_en: Privacy-conscious individuals or small business owners who find their name, address or phone
+    listed by brokers such as Spokeo need to file opt-out and deletion requests with dozens of brokers
+    to get their data pulled from public listings.
+  pain: 公开材料只说明脚本会代发退出与删除请求，未直接记录用户抱怨；结构推理是：逐家填写表单、验证邮箱、跟踪确认邮件是重复且易漏的负担，不处理则个人信息长期留在公开索引中。
+  pain_en: Public materials only state that the script sends opt-out and deletion requests; no user complaints
+    are recorded. The structural inference is that per-broker forms, email verification and confirmation
+    tracking are repetitive and easy to drop, and skipping them leaves personal data in public listings.
+  current_alternative: 公开材料未记录用户现有做法；结构推理是用户此前逐家访问经纪商退出页面手工填表，或使用 DeleteMe 等付费代删服务，或干脆放弃。
+  current_alternative_en: Public materials do not record current user practice; the structural inference
+    is that users previously filled each broker's opt-out form by hand, paid for services like DeleteMe,
+    or simply gave up.
+  usage_reason: 推断：相较逐家手工填表，脚本把向 50 余家经纪商提交请求合并为一次运行，省去逐个打开退出页面并重复填写身份信息的步骤，因此隐私敏感且愿意运行 Python 脚本的用户会在发现信息被公开后选择它；各经纪商确认与删除时效仍需逐家核验。
+  usage_reason_en: 'Inference: versus filling each broker''s form by hand, the script collapses requests
+    to 50+ brokers into a single run, removing the step of opening each opt-out page and re-entering identity
+    details, so privacy-conscious users comfortable running a Python script would pick it after finding
+    their data listed; per-broker confirmations and deletion timing still need checking.'

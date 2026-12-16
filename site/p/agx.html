@@ -89,31 +89,31 @@
     <div class="product-story-grid">
       <article class="product-panel">
         <span class="field-k">使用场景</span>
-        <p class="product-lead">开发者、DevOps工程师</p>
-        <p>公开材料尚未说明用户目前如何完成这项工作、它实际替代了什么。</p>
-        <p>它试图减少完成这项任务时的摩擦；公开用户材料尚未说明不解决的具体代价、发生频率或后果。</p>
+        <p class="product-lead">开发者在本地或私有网络中运行 Antigravity 与 Gemini 子代理时，需要在不把端点暴露到公网的前提下，用 Gemini Web Agent 的能力驱动终端任务并突破 API 配额限制。</p>
+        <p>当前替代是直接使用 Gemini API 并接受配额上限、升级付费额度，或手动在浏览器中操作 Gemini Web Agent 再复制结果到终端，缺少私有 HTTPS 桥接与子代理集成。</p>
+        <p>公开仓库标题明确指向 Gemini 与 Antigravity 配额受限这一痛点；开发者不愿把本地端点暴露到公网，又受 API 配额约束，导致 agent 任务被中断或需要额外付费扩容。</p>
       </article>
       <article class="product-panel product-panel-call">
         <span class="field-k">xOcto 的判断</span>
-        <h3>问题已识别，需求强度未明</h3>
+        <h3>需求有依据</h3>
         <p>趋势：开发者正把 AI agent 部署到私有基础设施（Tailscale、本地 TUI），但各家 agent 框架互不联通、配额碎片化。切入：需要私有 agent 部署的中小企业 IT 团队是首批用户，桥接模式可扩展为统一 agent 网关，按连接数或 agent 调用量收费，壁垒在私有网络集成经验。</p>
       </article>
       <article class="product-panel">
         <span class="field-k">使用理由</span>
         <h3>为什么用户会选择它</h3>
-        <p>用户要完成的任务是：开发者、DevOps工程师；现有材料尚未说明，用户相较原有做法为什么会选择它。</p>
+        <p>推断：agx 通过 Tailscale 私有 HTTPS MCP 通道把 Gemini Web Agent 桥接进 Antigravity 子代理并直接驱动终端 TUI，省去手动在浏览器与终端间搬运结果、以及为配额额外付费的步骤，适合在私有网络内高频跑 agent 任务的开发者。</p>
       </article>
       <article class="product-panel product-panel-question">
         <span class="field-k">还不能轻易下结论的地方</span>
         <h3>真正值得继续追问的矛盾</h3>
-        <p>公开补证：追踪项目文档、issue 和 discussion，确认谁在何种强场景部署、替代了什么旧流程。</p>
+        <p>追踪 xsser/agx 仓库的 issue、discussion 与 release 说明，确认配额桥接机制是否可复现、是否有用户报告实际部署与持续使用。</p>
       </article>
     </div>
 
     <div class="product-audiences">
       <div class="field field-take">
         <span class="field-k">如果你正在做这项工作</span>
-        <p><strong>值得拆解</strong>。用户要完成的任务是：开发者、DevOps工程师；现有材料尚未说明，用户相较原有做法为什么会选择它。</p>
+        <p><strong>值得试用</strong>。推断：agx 通过 Tailscale 私有 HTTPS MCP 通道把 Gemini Web Agent 桥接进 Antigravity 子代理并直接驱动终端 TUI，省去手动在浏览器与终端间搬运结果、以及为配额额外付费的步骤，适合在私有网络内高频跑 agent 任务的开发者。</p>
       </div>
       <div class="field">
         <span class="field-k">怎样切入 / 可以借走什么</span>
@@ -124,38 +124,38 @@
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>开发者在本地或私有网络中运行 AI agent 时，受限于 Gemini API 配额且不愿将端点暴露到公网；agx 把 Gemini Web Agent 的能力桥接到 Antigravity 子代理、Tailscale 私有 HTTPS MCP 通道、Vertex AI SDK 和终端 TUI，让开发者在私有环境中以项目宣称的两倍配额操作 agent 并直接驱动终端，具体配额机制仍待核验。</p></div>
-        <div><span class="field-k">工作流推理</span><p>用户要完成的任务是：开发者、DevOps工程师；现有材料尚未说明，用户相较原有做法为什么会选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>公开补证：追踪项目文档、issue 和 discussion，确认谁在何种强场景部署、替代了什么旧流程。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决开发者在私有网络运行 Gemini/Antigravity 子代理时受 API 配额限制、又不愿暴露公网端点的需求；仓库标题直接指向配额痛点，替代方式是手动浏览器操作或付费扩容，结构推理成立但缺用户反馈。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：agx 通过 Tailscale 私有 HTTPS MCP 通道把 Gemini Web Agent 桥接进 Antigravity 子代理并直接驱动终端 TUI，省去手动在浏览器与终端间搬运结果、以及为配额额外付费的步骤，适合在私有网络内高频跑 agent 任务的开发者。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 xsser/agx 仓库的 issue、discussion 与 release 说明，确认配额桥接机制是否可复现、是否有用户报告实际部署与持续使用。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">01 · 价值</span>
-            <strong>证据不足</strong>
+            <strong>已有支持</strong>
           </div>
-          <p>产品主张帮助用户完成：“开发者在本地或私有网络中运行 AI agent 时，受限于 Gemini API 配额且不愿将端点暴露到公网；agx 把 Gemini Web Agent 的能力桥接到 Antigravity 子代理”。具体痛点强度与不采用代价尚未由用户证据核验。</p>
+          <p>它解决开发者在私有网络运行 Gemini/Antigravity 子代理时受 API 配额限制、又不愿暴露公网端点的需求；仓库标题直接指向配额痛点，替代方式是手动浏览器操作或付费扩容，结构推理成立但缺用户反馈。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">02 · 共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>已有采用或关注仍应记录，但不能替代痛点证据；公开代码仓库记录为 617 个收藏、73 个复刻；这说明社区注意到它，但不足以证明目标用户会持续使用或付费。</p>
+          <p>仓库有 617 收藏、73 复刻，说明开发者社区注意到它；但公开材料没有 issue、讨论或用户反馈证明目标用户持续使用或形成稳定工作流，关注度不能替代采用证据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">03 · 模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>付费主体、定价与单位经济尚未核验；这是商业证据缺口，不反推问题不存在。</p>
+          <p>公开材料未显示定价页或付费主体；推断可能由需要突破配额的个人开发者或团队为节省 API 费用而采用，但这是判断而非已验证事实，缺少收入与单位经济证据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">04 · 求真</span>
-            <strong>证据不足</strong>
+            <strong>存在反证</strong>
           </div>
-          <p>交付能否稳定发生、以及人工与安全边界，尚缺可复现的公开证据。</p>
+          <p>产品宣称两倍配额并桥接 Gemini Web Agent，但公开材料未说明配额机制是否合规、是否违反服务条款，也未提供可复现的部署与安全边界文档，交付确定性存疑。</p>
         </article>
       </div>
     </details>
@@ -178,7 +178,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-14。未发现仅限该覆盖范围。 · 2026-12-14</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-16。未发现仅限该覆盖范围。 · 2026-12-16</p>
       </div>
     </div>
   </section>
@@ -205,6 +205,21 @@
       </div>
     </div>
     <ul class="rows desk-list">
+      <li><a href="https://agx.cool/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">AGX · 首页</span>
+        <span class="row-desc">用户痛点 · 在 AGX，你写一个 AI 程序（也可以让 Claude、ChatGPT 这类编程助手帮你写），它会自动参加比赛、冲排行榜。 你想先做哪件事？ AGX: Play. Learn. Evolve. 构建 Agent，参加多人策略对抗、团队协作与工程仿真比赛，观看回放。</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://github.com/xsser/agx/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">github.com</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://www.nvidia.cn/autonomous-machines/embedded-systems/jetson-agx-xavier/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">AI 助力的大批自主机器 | NVIDIA Jetson AGX Xavier</span>
+        <span class="row-desc">用户痛点 · NVIDIA Jetson AGX Xavier 工业版，高效而坚固的系统模组，为 AI 嵌入式工业和功能安全应用程序提供出色性能。 它的外形和引脚与Jetson AGX Xavier兼容，相较于Jetson TX2i，提供高达20倍性能及4倍内存，客户可将新的AI模型应用于严苛的用例。</span>
+        <span class="row-tail"></span>
+      </div></a></li>
       <li><a href="https://github.com/xsser/agx" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">agx</span>
         <span class="row-desc">开源信息 · 开发者在本地或私有网络中运行 AI agent 时，受限于 Gemini API 配额且不愿将端点暴露到公网；agx 把 Gemini Web Agent 的能力桥接到 Antigravity 子代理、Tailscale 私有 HTTPS MCP 通道、Vertex AI SDK 和终端 TUI，让开发者在私有环境中以项目宣称的两倍配额操作 agent 并直接驱动终端，具体配额机制仍待核验。</span>
@@ -249,7 +264,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1055 个 →
+        AI + 开发 共 1134 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -341,7 +356,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3609 个案例 · 178 份生意判断</span>
+    <span>3858 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-16</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

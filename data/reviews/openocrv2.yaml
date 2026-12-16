@@ -40,3 +40,48 @@
   usage_reason_en: 'Inference: compared with manual transcription, this open-source OCR automates text
     detection and recognition, reducing character-by-character entry for users needing local deployment
     or batch scan processing.'
+- id: req-full-openocrv2-2026-12-16
+  project_slug: openocrv2
+  level: full
+  reviewed_at: '2026-12-16T10:34:09Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决图片和扫描件文字无法直接编辑、人工录入耗时易错的痛点，产品接收图像并执行文字检测与识别，交付可编辑文本；这是基于公开功能说明的工作流结构推理，尚无用户反馈或采用数据。
+    evidence_ids:
+    - ev-9f51e0fc45cff79b
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料仅说明 OpenOCRv2 是开源通用 OCR，未提供用户评价、客户案例、下载或持续使用证据，无法判断用户是否已形成采用共识。
+    evidence_ids:
+    - ev-9f51e0fc45cff79b
+  - gate: model
+    status: insufficient
+    reason: 开源 OCR 的付费路径未披露，可能来自托管服务、企业支持或 to VC，属于推断而非已验证事实；公开材料未说明谁付钱及如何收费。
+    evidence_ids:
+    - ev-9f51e0fc45cff79b
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明识别准确率、人工校对边界、部署方式或实际交付结果，无法核验承诺能否确定交付；开源功能说明本身不构成交付验证。
+    evidence_ids:
+    - ev-9f51e0fc45cff79b
+  next_validation: 收集 OpenOCRv2 的官方文档或可复现实测，核验识别准确率、人工校对边界与部署交付方式。
+  market: ''
+  job: 需要把票据、表单或扫描文档中的文字转成可编辑文本的用户，在整理这些图像材料时运行 OCR，完成文字检测与识别并得到可编辑文本。
+  job_en: Users who need to turn text in receipts, forms or scanned documents into editable text run OCR
+    while organizing these image materials, performing text detection and recognition to obtain editable
+    text.
+  pain: 图片和扫描件中的文字无法直接编辑或检索，人工逐字录入耗时且易错；公开材料只说明产品执行文字检测与识别，未提供用户抱怨或采用数据，痛点强度属于工作流结构推理。
+  pain_en: Text in images and scans cannot be edited or searched directly, and manual transcription is
+    slow and error-prone; public material only states that the product performs text detection and recognition,
+    with no user complaints or adoption data, so pain intensity is a workflow-structure inference.
+  current_alternative: 用户通常手工录入，或使用通用 OCR 工具后再人工校对；公开材料未说明 OpenOCRv2 与这些旧做法的具体差异。
+  current_alternative_en: Users typically transcribe manually or use generic OCR tools and then proofread
+    by hand; public material does not describe how OpenOCRv2 differs from these existing approaches.
+  usage_reason: 推断：相较手工逐字录入，OpenOCRv2 通过文字检测与识别自动生成可编辑文本，减少逐字输入这一步；需要本地部署或批量处理扫描件的用户可能因此选择它，但公开材料未提供用户反馈或客户案例支持这一动机。
+  usage_reason_en: 'Inference: compared with character-by-character manual entry, OpenOCRv2 automatically
+    generates editable text through text detection and recognition, removing the manual typing step; users
+    needing local deployment or batch scan processing may choose it for this reason, but public material
+    provides no user feedback or customer cases supporting this motivation.'

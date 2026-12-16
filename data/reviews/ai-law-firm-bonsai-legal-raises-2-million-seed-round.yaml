@@ -41,3 +41,46 @@
   usage_reason_en: 'Inference: if the AI law firm can produce usable legal documents or answers directly
     from case materials, users can skip searching templates or paying hourly lawyer consultations, and
     would choose it for standardized legal matters; the specific actions are not disclosed.'
+- id: req-full-ai-law-firm-bonsai-legal-raises-2-million-seed-round-2026-12-16
+  project_slug: ai-law-firm-bonsai-legal-raises-2-million-seed-round
+  level: full
+  reviewed_at: '2026-12-16T10:29:24Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 候选材料只有融资消息摘要，未披露用户任务细节、痛点证据或交付方式；所引证据为盆景百科、AI 定义与空检索页，无法还原需求结构。
+    evidence_ids:
+    - ev-7bb9d4a3100e173e
+    - ev-06c6822cf0b5faaa
+    - ev-97ffacabe23e40ec
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: Bonsai Legal 官网或 Startup Daily 融资报道原文，确认服务范围、接收材料、律师确认流程与收费方式。
+  market: ''
+  job: 小型企业主或个人在需要法律文书或咨询时，把案件材料交给 AI 律所，获得可用的法律文书或答复。
+  job_en: Small-business owners or individuals submit case materials to an AI law firm when they need
+    legal documents or advice, to obtain usable legal documents or answers.
+  pain: 候选材料未提供任何关于用户痛点的公开事实：没有用户反馈、客户案例或对传统律师成本、等待时间的描述；现有证据仅为融资消息摘要与无关的盆景、AI 定义条目。
+  pain_en: 'The candidate material provides no public facts about user pain: no user feedback, customer
+    cases, or descriptions of lawyer cost or wait times; the only evidence is a funding-summary line plus
+    unrelated bonsai and AI-definition entries.'
+  current_alternative: 候选材料未说明用户当前如何获得法律文书或咨询，也未记录任何替代行为（如模板网站、通用聊天助手或传统律师）。
+  current_alternative_en: The candidate material does not state how users currently obtain legal documents
+    or advice, nor record any alternative behavior such as template sites, general chat assistants, or
+    traditional lawyers.
+  usage_reason: 无法给出有依据的选择理由：材料未披露产品接收哪些材料、执行哪些动作、由谁确认交付，因此无法说明相较旧做法减少了哪一步负担。
+  usage_reason_en: 'No grounded reason for choosing it can be given: the material does not disclose what
+    inputs the product accepts, what actions it performs, or who confirms delivery, so no step saved versus
+    the old approach can be identified.'

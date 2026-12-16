@@ -40,3 +40,47 @@
   usage_reason_en: 'Inference: compared with watching the terminal or relying on desktop pop-ups, yap-fc
     calls the user via local speech, reducing screen-watching and missed notifications for developers
     who leave their desk but still need to respond to the agent.'
+- id: req-full-yap-fc-2026-12-16
+  project_slug: yap-fc
+  level: full
+  reviewed_at: '2026-12-16T10:36:06Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决编码代理长任务中开发者离开屏幕后错过完成或阻塞通知的问题，痛点具体且旧替代是盯终端或桌面通知；公开说明支持本地语音呼叫闭环，属结构推理。
+    evidence_ids:
+    - ev-03a3b13ecef37e20
+  - gate: consensus
+    status: insufficient
+    reason: 仅有项目发布与少量社区关注，缺少用户反馈或采用数据，无法判断开发者是否形成持续使用。
+    evidence_ids:
+    - ev-03a3b13ecef37e20
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露付费路径，买方可能是个人开发者或团队，但收入模式尚无公开证据。
+    evidence_ids:
+    - ev-03a3b13ecef37e20
+  - gate: truth
+    status: insufficient
+    reason: 本地语音呼叫的触发条件、可靠性和人工确认边界未在材料中说明，交付确定性仍待核验。
+    evidence_ids:
+    - ev-03a3b13ecef37e20
+  next_validation: 收集 yap-fc 仓库的 README、issue 与 release 记录，核验语音呼叫的触发条件、本地运行方式及用户反馈。
+  market: ''
+  job: 开发者在让 Claude Code 执行耗时较长的编码任务时离开屏幕处理其他事情，需要在代理完成或阻塞时通过本地语音被及时叫回。
+  job_en: Developers running long Claude Code coding tasks step away from the screen and need to be called
+    back via local speech when the agent finishes or gets blocked.
+  pain: 公开材料只说明产品能力，未直接记录用户抱怨；从工作流结构推断，编码代理任务耗时长且需人工介入，开发者一直盯屏浪费注意力，离开后又可能错过完成或阻塞时刻。
+  pain_en: Public materials describe product capability rather than user complaints; inferred from workflow
+    structure, coding-agent tasks are long-running and need human intervention, so staring at the screen
+    wastes attention while stepping away risks missing completion or blockers.
+  current_alternative: 公开材料未说明用户当前做法；结构上可推断的旧替代是盯终端日志、依赖桌面通知或定时回看屏幕确认代理状态。
+  current_alternative_en: Public materials do not state current user practice; structurally inferred alternatives
+    are watching terminal logs, relying on desktop notifications, or periodically checking the screen
+    for agent status.
+  usage_reason: 推断：相较盯终端或桌面弹窗，yap-fc 用本地语音直接呼叫用户且无需 API 密钥，减少持续盯屏和漏看通知的负担，因此需要离开工位但仍要响应代理的开发者会在长任务场景选择它。
+  usage_reason_en: 'Inference: compared with watching the terminal or desktop pop-ups, yap-fc calls the
+    user via local speech without an API key, reducing screen-watching and missed notifications, so developers
+    who leave their desk but still need to respond to the agent would choose it for long tasks.'

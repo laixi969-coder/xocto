@@ -79,3 +79,53 @@
   usage_reason: 用户要完成的任务是：短视频创作者、品牌营销团队；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: Short-video creators, Brand marketing teams Public materials do not yet
     explain why users choose this product over their existing approach.'
+- id: req-full-ai-video-generator-2-2026-12-16
+  project_slug: ai-video-generator-2
+  level: full
+  reviewed_at: '2026-12-16T10:29:37Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是把创意主题或脚本转成逐帧分镜与剪辑节奏方案的需求，痛点是前期分镜拆解与节奏排布耗时且易脱节；公开仓库说明其交付为可导入剪辑软件的分镜时间线，结构上能确定交付，但痛点强度属工作流推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-0edcf290d0668b57
+    - ev-daf7c3689e6e6da8
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库收藏数从 120 增至 130，说明社区有持续关注，但收藏只反映关注度，不能证明目标创作者或品牌团队已将其用于实际分镜工作流，也缺少 issue、讨论或使用反馈说明强场景。
+    evidence_ids:
+    - ev-0edcf290d0668b57
+    - ev-daf7c3689e6e6da8
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或收入路径；按开源仓库形态推断，付费方可能是需要团队协作或托管服务的品牌营销团队，但这只是判断而非已验证事实，缺少定价页或商业授权说明。
+    evidence_ids:
+    - ev-0edcf290d0668b57
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明实际视频生成能力与模型接入方式，也未提供可复现的分镜时间线导出结果；交付能否稳定发生、人工审核与安全边界如何设定，均缺少部署文档或实测证据。
+    evidence_ids:
+    - ev-0edcf290d0668b57
+    - ev-002b36b8f23940ce
+  next_validation: 追踪该 公开代码仓库 仓库的 README、issue 与 discussion，确认分镜时间线导出的实际格式、模型接入方式，以及是否有创作者或品牌团队公开报告其替代了手工分镜流程。
+  market: ''
+  job: 短视频创作者或品牌营销团队在拿到创意主题或脚本后，需要把文字转成逐帧分镜画面与剪辑节奏方案，并输出可导入剪辑软件的分镜时间线，以便进入拍摄或剪辑。
+  job_en: Short-video creators or brand marketing teams, after receiving a creative theme or script, need
+    to turn text into frame-by-frame storyboard visuals and an editing rhythm plan, and export a storyboard
+    timeline importable into editing software before shooting or editing.
+  pain: 公开材料只给出产品定位，没有用户抱怨或案例；从工作流结构推断，文字脚本到可执行分镜之间需要逐镜拆解、画面想象与节奏安排，若靠人工完成，前期准备耗时且分镜与剪辑节奏容易脱节。
+  pain_en: Public materials provide only the product positioning, with no user complaints or cases; inferred
+    from workflow structure, converting a text script into an executable storyboard requires shot-by-shot
+    breakdown, visual imagination, and pacing decisions, which is time-consuming manually and can leave
+    storyboard and editing rhythm misaligned.
+  current_alternative: 公开材料未说明用户当前做法；按常见流程推断，创作者通常用文档、表格或手绘分镜配合剪辑软件手工拆解脚本，品牌团队则依赖内部脚本评审与外包分镜。
+  current_alternative_en: Public materials do not state current user practice; inferred from common workflows,
+    creators typically break down scripts manually using documents, spreadsheets, or hand-drawn storyboards
+    alongside editing software, while brand teams rely on internal script reviews and outsourced storyboarding.
+  usage_reason: 推断：相较手工拆解脚本，产品把主题或脚本直接转成逐帧分镜画面与剪辑节奏方案，并输出可导入剪辑软件的时间线，减少逐镜绘制与节奏排布的手工步骤；需要快速出分镜初稿的短视频创作者和品牌营销团队会在前期策划阶段选择它。
+  usage_reason_en: 'Inference: compared with manual script breakdown, the product converts a theme or
+    script directly into frame-by-frame storyboard visuals and an editing rhythm plan, and exports a timeline
+    importable into editing software, reducing manual shot drawing and pacing layout; short-video creators
+    and brand marketing teams needing a fast storyboard draft would choose it during pre-production planning.'

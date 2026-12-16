@@ -1150,3 +1150,44 @@
     at critical nodes into a self-hostable workflow, removing the step of building isolation and approval
     chains in-house; teams that want coding agents in delivery but must keep human sign-off would choose
     it.'
+- id: req-full-approving-2026-12-16
+  project_slug: approving
+  level: full
+  reviewed_at: '2026-12-16T10:30:02Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“让写代码的 AI 在隔离环境里干活，关键节点停下来等人批准才能继续”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该仓库的部署文档、issue 与 release 记录中关于沙箱隔离、审批节点实际运行与故障处理的公开内容。
+  market: ''
+  job: 使用编码代理的开发者或团队在让 AI 修改真实代码库时，需要在隔离环境中运行代理、在关键节点人工批准后再继续，并保留可回溯的交付记录。
+  job_en: Developers or teams using coding agents who, when letting AI modify a real codebase, need the
+    agent to run in an isolated environment, pause for human approval at critical nodes, and keep a recoverable
+    delivery record.
+  pain: 编码代理直接在本机或共享仓库上执行命令，出错会污染环境或误改代码；缺少审批节点时，人只能在事后审查全部改动，难以在关键步骤前拦截。
+  pain_en: Coding agents execute commands directly on the local machine or shared repo, so mistakes pollute
+    the environment or wrongly edit code; without approval nodes, humans can only review all changes afterwards
+    and cannot intercept before critical steps.
+  current_alternative: 开发者手动在本地终端运行代理并自行 git 回滚，或用容器/虚拟机隔离后人工盯着输出逐步确认。
+  current_alternative_en: Developers run agents manually in a local terminal and roll back with git themselves,
+    or isolate in a container/VM and watch output step by step to confirm.
+  usage_reason: 推断：相较本地直接运行再靠 git 回滚，产品把代理放进 Docker 沙箱并在关键节点强制暂停等待批准，省去事后逐条排查误改的步骤，适合让代理处理真实仓库、又需要保留人工控制权的团队。
+  usage_reason_en: 'Inference: compared with running locally and relying on git rollback, the product
+    puts the agent in a Docker sandbox and forces a pause for approval at critical nodes, removing the
+    step of tracing mistaken edits afterwards, which suits teams letting agents touch real repos while
+    keeping human control.'

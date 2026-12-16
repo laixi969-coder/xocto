@@ -84,3 +84,45 @@
   usage_reason: 用户要完成的任务是：PPC 专员、代理机构账户经理；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: PPC Specialist, Agency Account Manager Public materials do not yet explain
     why users choose this product over their existing approach.'
+- id: req-full-google-ads-skills-2026-12-16
+  project_slug: google-ads-skills
+  level: full
+  reviewed_at: '2026-12-16T10:32:00Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 候选摘要描述了账户审计任务，但公开证据仅为 Google 公司介绍与搜索页面，未记录任何用户痛点、旧替代行为或不采用的后果，无法确认需求刚性。
+    evidence_ids:
+    - ev-db596f001e91ca12
+    - ev-f86a78817f9b5f4d
+    - ev-cb3b6835bc35e78c
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该项目的官方文档、公开代码仓库 issue/discussion 或公开评价，确认是否存在目标用户描述账户巡检痛点、旧替代流程与采用动机的记录。
+  market: ''
+  job: 代理机构投手或独立站运营在每周账户巡检时，处理 Google Ads 搜索词报告、Smart Bidding 策略与 Performance Max 结构，完成账户审计并产出按账户列出的调整建议清单。
+  job_en: Agency PPC specialists or independent-site operators, during weekly account reviews, process
+    Google Ads search-term reports, Smart Bidding strategies, and Performance Max structures to complete
+    an account audit and produce a per-account list of adjustment recommendations.
+  pain: 公开材料未提供任何用户痛点证据；候选摘要仅描述产品功能，未说明巡检耗时、误判代价或频率。
+  pain_en: Public materials provide no user pain evidence; the candidate summary only describes product
+    features and does not state review time cost, misjudgment consequences, or frequency.
+  current_alternative: 公开材料未说明用户目前如何完成账户审计，也未说明该产品实际替代了什么旧流程。
+  current_alternative_en: Public materials do not describe how users currently complete account audits
+    or what existing workflow this product replaces.
+  usage_reason: 公开材料未说明用户相较旧做法为什么会选择它；现有证据均为 Google 公司或搜索页面的通用介绍，与产品使用动机无关。
+  usage_reason_en: Public materials do not explain why users would choose this product over their existing
+    approach; all available evidence consists of generic Google company or search-page descriptions unrelated
+    to usage motivation.

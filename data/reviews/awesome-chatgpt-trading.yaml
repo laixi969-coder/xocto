@@ -117,3 +117,50 @@
   usage_reason: 用户要完成的任务是：个人量化交易者、金融专业学生；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: individual quant traders, finance students Public materials do not yet
     explain why users choose this product over their existing approach.'
+- id: req-full-awesome-chatgpt-trading-2026-12-16
+  project_slug: awesome-chatgpt-trading
+  level: full
+  reviewed_at: '2026-12-16T10:30:10Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它想解决个人交易者手动拼回测脚本与下单的摩擦，并用多空委员会复核决策；但公开材料只有功能罗列，未说明不采用的具体代价，且把大模型当交易大脑、接实盘下单属高风险自嗨拼装，缺少可核对的结果，价值刚性不足。
+    evidence_ids:
+    - ev-0da121c0a4dc9a62
+    - ev-1c4015dd7ea2673f
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该仓库的 issue、discussion 与 README 更新，确认是否有用户报告实际部署、回测结果或实盘使用记录，以及是否补充安全边界与人工确认说明。
+  market: ''
+  job: 个人量化交易者或金融专业学生，在笔记本上处理行情与回测脚本，希望用多空代理委员会生成交易决策并接入 Alpaca 模拟或实盘下单，同时保留人工确认最终仓位。
+  job_en: An individual quant trader or finance student on a laptop, working with market data and backtest
+    scripts, wants a bull-vs-bear agent committee to produce trading decisions and route them to Alpaca
+    paper or live orders, while keeping human sign-off on final positions.
+  pain: 公开材料只说明仓库把 GPT-6.3 Astra 接入 Vibe-Trading、TradingAgents 等代理并做回测与下单，未给出用户抱怨、不采用代价或频率；从结构看，痛点在于手动拼回测脚本与下单流程的摩擦，以及个人缺乏多空辩论式复核，但这是工作流推理而非用户证据。
+  pain_en: Public material only describes wiring GPT-6.3 Astra into Vibe-Trading, TradingAgents and Alpaca
+    for backtests and orders; it shows no user complaints, cost of not adopting, or frequency. Structurally
+    the friction is hand-assembling backtest scripts and order flow plus lacking a bull-vs-bear review,
+    but that is workflow inference, not user evidence.
+  current_alternative: 公开材料未说明用户现有做法；可观察的旧替代是直接用 TradingAgents、Vibe-Trading 等上游开源代理、券商自带回测工具或手工脚本，本仓库本身即是对这些现成组件的拼装。
+  current_alternative_en: Public material does not state current user practice; the observable alternatives
+    are the upstream open-source agents it wraps (TradingAgents, Vibe-Trading), broker-provided backtesting,
+    or hand-written scripts — the repo itself is an assembly of these existing components.
+  usage_reason: 推断：相较逐个安装上游代理并自行接线，仓库把多空委员会、回测与 Alpaca 下单串成一条路径，减少配置步骤；但公开材料没有用户反馈或案例说明谁因此选择它，且“GPT-6.3
+    Astra 作为大脑”的实盘交易叙事缺乏可核对的结果，选择理由目前只停留在功能复述。
+  usage_reason_en: 'Inference: versus installing each upstream agent and wiring them by hand, the repo
+    chains the bull-vs-bear committee, backtests and Alpaca orders into one path, cutting setup steps;
+    but no user feedback or case shows who chooses it for that reason, and the ''GPT-6.3 Astra as the
+    brain'' live-trading narrative lacks verifiable outcomes, so the choice rationale stays at feature
+    restatement.'

@@ -38,3 +38,49 @@
   usage_reason: 推断：若应用内智能体能直接读取订单与消息并完成下一步操作，用户可省去跨应用切换和复制，因此高频跨应用办事的用户会尝试。
   usage_reason_en: 'Inference: if an in-app agent can read orders and messages and take the next step
     directly, users avoid cross-app switching and copying, so frequent multi-app users would try it.'
+- id: req-full-实测-豆包手机跨应用自动操作下线字节转身把智能体收进应用层-2026-12-16
+  project_slug: 实测-豆包手机跨应用自动操作下线字节转身把智能体收进应用层
+  level: full
+  reviewed_at: '2026-12-16T10:36:22Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决手机用户跨应用订票、比价、整理信息时反复切换和复制的负担，任务与痛点具体；这是工作流结构推理，公开材料未提供用户抱怨或采用数据。
+    evidence_ids:
+    - ev-2fe147cf229f7d74
+    - ev-7c5896b8917d08a5
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只说明豆包是通用 AI 助手，未提供应用层智能体的使用规模、留存或用户反馈；跨应用自动操作已下线，替代方案的采用情况无公开数据。
+    evidence_ids:
+    - ev-2fe147cf229f7d74
+    - ev-7c5896b8917d08a5
+  - gate: model
+    status: insufficient
+    reason: 豆包公开页面显示为免费通用助手，未披露应用层智能体的定价、付费方或采购路径；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-2fe147cf229f7d74
+    - ev-b6dc4e996b4d8258
+  - gate: truth
+    status: challenged
+    reason: 跨应用自动操作已下线，说明跨应用交付受平台权限与安全边界约束；应用层智能体能否确定性完成订票、比价等动作，公开材料未说明。
+    evidence_ids:
+    - ev-2fe147cf229f7d74
+    - ev-7c5896b8917d08a5
+  next_validation: 追踪字节或豆包官方关于应用层智能体功能范围、权限边界与上线时间的公开说明。
+  market: ''
+  job: 手机用户在订票、比价或整理信息时，需要同时处理多个应用里的订单、消息和页面，完成一项连贯任务。
+  job_en: Phone users handling orders, messages and pages across multiple apps to complete a continuous
+    task such as booking, price comparison or information gathering.
+  pain: 公开材料只说明豆包是通用 AI 助手，未直接记录用户抱怨；从跨应用任务结构推断，用户需在多个界面间反复切换、复制信息，步骤繁琐且容易遗漏。
+  pain_en: Public materials only describe Doubao as a general AI assistant and do not record user complaints;
+    inferred from the cross-app task structure, users must repeatedly switch interfaces and copy information,
+    which is tedious and error-prone.
+  current_alternative: 用户手动在多个应用间切换操作，或分别使用各应用自带的助手；豆包手机跨应用自动操作已下线。
+  current_alternative_en: Users manually switch between apps or use each app's built-in assistant; Doubao's
+    phone cross-app automation has been taken offline.
+  usage_reason: 推断：若应用层智能体能直接读取订单与消息并完成下一步操作，用户可省去跨应用切换和复制，因此高频跨应用办事的用户会尝试。
+  usage_reason_en: 'Inference: if an in-app agent can directly read orders and messages and take the next
+    step, users avoid cross-app switching and copying, so frequent multi-app users would try it.'

@@ -40,3 +40,49 @@
   usage_reason_en: 'Inference: compared with manual documentation review, skill-validator binds each rule
     to a documentation citation and checks automatically, reducing line-by-line lookup and missed items;
     developers maintaining skill libraries would choose it before submission or release.'
+- id: req-full-skill-validator-2026-12-16
+  project_slug: skill-validator
+  level: full
+  reviewed_at: '2026-12-16T10:35:05Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 SKILL.md 是否符合文档要求的问题：规则分散在文档中，人工逐条对照易漏项，错误说明会进入技能库被后续使用；产品以引用文档的规则自动检查，交付形式可确定。此为工作流结构推理，公开材料仅有产品定位，无用户抱怨或漏检案例。
+    evidence_ids:
+    - ev-9fc39b4a1e343f05
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有开源仓库定位描述，未见技能库维护者的采用、反馈或讨论证据；中文生态检索也未发现相关项目或讨论，无法判断是否形成使用共识。
+    evidence_ids:
+    - ev-9fc39b4a1e343f05
+    - ev-533d874f70185e9b
+  - gate: model
+    status: insufficient
+    reason: 开源项目，公开材料未见定价、付费、赞助或商业交付路径；可能的付费方是维护技能库的团队或平台方，但这是判断而非已验证事实，存在仅靠开源维护者投入的风险。
+    evidence_ids:
+    - ev-9fc39b4a1e343f05
+  - gate: truth
+    status: insufficient
+    reason: 规则是否覆盖真实技能文档、检查结果是否可靠、能否确定性交付，公开材料均未说明；仅有“每条规则引用文档”的定位描述，缺少规则列表与实测结果。
+    evidence_ids:
+    - ev-9fc39b4a1e343f05
+  next_validation: 收集 skill-validator 仓库的 README、规则列表、issue 与 discussion，核验其检查范围、规则与文档引用的对应关系及真实使用反馈。
+  market: ''
+  job: 开发者在编写或维护 SKILL.md 技能说明文件时，需要在提交或发布前确认文件符合官方文档要求，避免不合规的技能说明进入技能库。
+  job_en: Developers writing or maintaining SKILL.md skill instruction files need to confirm, before submission
+    or release, that the file meets the official documentation requirements so non-compliant skill instructions
+    do not enter a skill library.
+  pain: 技能说明的规则分散在文档中，人工逐条对照容易漏项，错误说明一旦进入技能库会被后续调用者直接使用；公开材料只给出产品定位，未提供用户抱怨或漏检案例，痛点强度属结构推理。
+  pain_en: Skill rules are scattered across documentation, so manual line-by-line checking misses items
+    and faulty instructions, once in the library, are used directly by downstream callers; public material
+    gives only the product positioning, with no user complaints or missed-check cases, so pain intensity
+    is a structural inference.
+  current_alternative: 开发者目前主要靠人工阅读文档、代码评审或临时脚本检查 SKILL.md，公开材料未显示已有成熟的同类检查工具。
+  current_alternative_en: Developers currently rely mainly on manual documentation review, code review,
+    or ad hoc scripts to check SKILL.md; public material shows no mature comparable checking tool.
+  usage_reason: 推断：相较人工翻文档逐条核对，skill-validator 把每条规则与文档引用绑定并自动检查，减少逐条查找和漏检；维护技能库的开发者会在提交或发布前选择它。
+  usage_reason_en: 'Inference: compared with manually checking each rule against the docs, skill-validator
+    binds every rule to a documentation citation and checks automatically, reducing line-by-line lookup
+    and missed items; developers maintaining a skill library would choose it before submission or release.'

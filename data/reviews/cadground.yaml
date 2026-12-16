@@ -40,3 +40,50 @@
   usage_reason_en: 'Inference: if the agent can perform modeling actions directly on scan data and return
     editable results, users skip the step of manual segment-by-segment fitting, so engineering teams with
     scan data but limited modeling capacity would try it on renovation or surveying projects.'
+- id: req-full-cadground-2026-12-16
+  project_slug: cadground
+  level: full
+  reviewed_at: '2026-12-16T10:30:17Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决现场扫描点云转成可编辑三维模型或 CAD 结果的需求，痛点是人工逐段拟合耗时且依赖熟练建模人员。此为工作流结构推理，公开材料仅有仓库一句定位，尚无用户痛点或替代行为记录。
+    evidence_ids:
+    - ev-930fee2380acbc77
+  - gate: consensus
+    status: insufficient
+    reason: 仓库仅有一条定位描述，未见 issue、discussion、用户反馈或客户案例说明谁在何种场景采用，也无持续使用或付费记录。
+    evidence_ids:
+    - ev-930fee2380acbc77
+    - ev-1f8600ef58abdc74
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径；推断买方可能是测绘、改造或制造企业的工程部门，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-930fee2380acbc77
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明智能体具体执行哪些建模动作、支持何种输入格式、输出精度如何，以及人工需确认到哪一步，交付确定性无法核验。
+    evidence_ids:
+    - ev-930fee2380acbc77
+  next_validation: 收集 CADground 仓库的 README、示例输出与 issue，确认智能体对扫描数据执行的具体建模动作、支持的输入格式和可编辑交付结果。
+  market: ''
+  job: 工程或测绘人员在现场完成三维扫描后，拿到点云数据，需要把它整理成可编辑的三维模型或 CAD 图纸，用于改造设计、设备布置或竣工核对。
+  job_en: After on-site 3D scanning, engineers or surveyors receive point cloud data and need to turn
+    it into editable 3D models or CAD drawings for renovation design, equipment layout or as-built verification.
+  pain: 公开材料仅给出“面向真实扫描的 3D 智能体框架”一句定位，未记录用户抱怨。结构推理：点云转 CAD 通常需人工逐段拟合，耗时长且依赖熟练建模人员，扫描数据量大时返工成本高。
+  pain_en: 'Public materials give only the one-line positioning ''open-source 3D agent harness for real
+    world scans'' with no recorded user complaints. Structural inference: converting point clouds to CAD
+    usually requires manual segment-by-segment fitting, which is slow, depends on skilled modelers, and
+    makes rework costly on large scans.'
+  current_alternative: 公开材料未说明。结构推理：常见做法是人工在建模软件中拟合、外包给测绘与建模服务商，或由内部团队写脚本做半自动处理。
+  current_alternative_en: 'Not stated in public materials. Structural inference: common practice is manual
+    fitting in modeling software, outsourcing to surveying and modeling service providers, or in-house
+    semi-automated scripting.'
+  usage_reason: 推断：若智能体能直接对扫描数据执行建模动作并输出可编辑结果，用户可省去逐段手工拟合这一步，因此手上有扫描数据但缺少建模人力的工程团队会在改造或测绘项目中尝试它。该因果链尚未被用户反馈或示例输出证实。
+  usage_reason_en: 'Inference: if the agent can perform modeling actions directly on scan data and return
+    editable results, users skip the segment-by-segment manual fitting step, so engineering teams with
+    scan data but limited modeling capacity would try it on renovation or surveying projects. This causal
+    chain is not yet confirmed by user feedback or sample outputs.'

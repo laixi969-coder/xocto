@@ -41,3 +41,53 @@
   usage_reason_en: 'Inference: compared with scripts or one-off prompts, a node graph connects model steps,
     parameters and outputs into a repeatable workflow, reducing repeated setup and manual asset handoffs,
     so production teams needing reproducible assets would consider it.'
+- id: req-full-comfyui-2026-12-16
+  project_slug: comfyui
+  level: full
+  reviewed_at: '2026-12-16T10:30:48Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决复杂扩散模型流程难以复现和批量执行的问题：节点图把多步骤生成组织成可重复管线并在本地运行，痛点刚性、交付可确定，价值结构成立（工作流推理）。
+    evidence_ids:
+    - ev-e981c6d83cefb10b
+    - ev-b87a4119b1b4e316
+    - ev-c297bd22ecc99230
+  - gate: consensus
+    status: insufficient
+    reason: 官方材料定位视觉专业人士并强调控制每个参数，但缺少用户评价、客户案例或持续使用数据，无法确认制作团队是否已形成稳定采用。
+    evidence_ids:
+    - ev-e981c6d83cefb10b
+    - ev-b87a4119b1b4e316
+  - gate: model
+    status: insufficient
+    reason: 下载页写明完整开源引擎永久免费、运行在自有硬件上，这是判断而非已验证收入；买方可能是制作团队或企业，但付费、部署服务或商业交付路径尚未核验。
+    evidence_ids:
+    - ev-c297bd22ecc99230
+    - ev-6ae82c7dddcae057
+  - gate: truth
+    status: insufficient
+    reason: 本地运行与可复现管线贴合素材生产目标，但缺少实际交付结果、人工确认边界和长期使用证据，承诺能否确定性交付仍待公开材料佐证。
+    evidence_ids:
+    - ev-b87a4119b1b4e316
+    - ev-c297bd22ecc99230
+  next_validation: 收集 ComfyUI 官方文档与 公开代码仓库 仓库的发布说明、issue 讨论或客户案例，核验节点管线能否稳定复现并交付图像、视频或音频结果，以及是否存在付费或企业部署路径。
+  market: ''
+  job: 视觉内容制作人员或技术美术在需要批量生成、复现图像、视频、音频或 3D 素材时，把扩散模型的多个步骤连成节点图并在本地 Windows/macOS/Linux 硬件上运行，最终导出可重复执行的生成管线与成品。
+  job_en: Visual content producers or technical artists batch-generate and reproduce image, video, audio
+    or 3D assets by wiring diffusion-model steps into a node graph and running it locally on Windows/macOS/Linux
+    hardware, exporting a repeatable pipeline and finished outputs.
+  pain: 公开材料强调“控制每个模型、每个参数、每个输出”，说明单次提示词难以稳定复现复杂多步骤生成；多模型串联、参数调整与导出若靠手工重复，团队难以共享同一套流程，且云端生成存在数据外流与成本顾虑。
+  pain_en: Public materials stress control over every model, parameter and output, implying one-off prompts
+    cannot reliably reproduce complex multi-step generation; manually chaining models, tuning parameters
+    and exporting makes workflows hard to share, while cloud generation raises data-egress and cost concerns.
+  current_alternative: 使用脚本、通用图像生成界面或手工拼接多个模型工具，分别完成生成、参数调整和导出；或依赖云端生成服务。
+  current_alternative_en: Using scripts, generic image-generation interfaces or manually chaining several
+    model tools for generation, parameter adjustment and export; or relying on cloud generation services.
+  usage_reason: 推断：相较脚本或单次提示词，节点图把模型步骤、参数和输出连接成可重复运行的流程，并可在自有硬件上 100% 本地运行，减少重复搭建、手工传递素材与云端上传的步骤，因此需要稳定复现素材且在意数据留在本地的制作团队会考虑采用。
+  usage_reason_en: 'Inference: compared with scripts or one-off prompts, a node graph connects model steps,
+    parameters and outputs into a repeatable workflow that runs 100% locally on owned hardware, cutting
+    repeated setup, manual asset handoffs and cloud uploads, so production teams needing reproducible
+    assets and local data control would consider it.'

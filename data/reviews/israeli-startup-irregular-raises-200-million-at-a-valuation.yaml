@@ -40,3 +40,46 @@
   usage_reason_en: 'Inference: compared with manual red teams writing cases one by one, dedicated AI security
     testing can cover prompt injection and agent behavior, so regulated industries may choose it for pre-launch
     assessment; no customer cases or measured results yet.'
+- id: req-full-israeli-startup-irregular-raises-200-million-at-a-valuation-2026-12-16
+  project_slug: israeli-startup-irregular-raises-200-million-at-a-valuation
+  level: full
+  reviewed_at: '2026-12-16T10:32:34Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决大模型应用与 AI 代理的安全评估需求，但现有证据仅为词典释义、AI 通用科普与检索查询页，未出现提示注入痛点、现有替代或交付闭环的任何公开事实，需求结构无法成立。
+    evidence_ids:
+    - ev-d0e95dcb61c69df9
+    - ev-8d3035f9ce70d1c1
+    - ev-d3af17fc2d364b4b
+    - ev-200ffc55a1f6d027
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Irregular 官网产品页与客户案例，核对 AI 安全测试的检测范围、交付物与公开客户采用情况。
+  market: ''
+  job: 安全团队在评估大模型应用与 AI 代理时，需要测试提示注入等攻击面并完成安全评估。
+  job_en: Security teams evaluating large-model applications and AI agents need to test attack surfaces
+    such as prompt injection and complete security assessments.
+  pain: 公开证据中没有关于该痛点的任何材料：现有证据仅为词典释义、AI 通用科普与检索查询页，未出现安全团队对提示注入或代理行为的抱怨、事故或绕过行为。
+  pain_en: 'No public evidence describes this pain: the evidence set contains only dictionary definitions,
+    generic AI explainers and search-query pages, with no complaints, incidents or workarounds about prompt
+    injection or agent behavior.'
+  current_alternative: 公开材料未记录任何现有替代方式；传统渗透测试、人工红队或内部自写用例均属推测，无证据支持。
+  current_alternative_en: No current alternative is documented in the public material; traditional penetration
+    testing, manual red teams or in-house test cases are speculation without evidence.
+  usage_reason: 无法说明用户为何选择它：材料中没有产品说明、检测流程、交付物或客户反馈，只有融资标题与无关词典条目，选择动机无从推断。
+  usage_reason_en: 'No reason for adoption can be stated: the material contains no product description,
+    detection workflow, deliverable or customer feedback, only a funding headline and unrelated dictionary
+    entries, so adoption motive cannot be inferred.'

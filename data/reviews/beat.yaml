@@ -40,3 +40,47 @@
   usage_reason_en: 'Inference: compared with to-do apps that only record tasks, Beat acts on tasks and
     returns results, removing the step of handling each item manually, which appeals to individuals or
     small teams with repetitive tasks; the actual execution scope is unverified.'
+- id: req-full-beat-2026-12-16
+  project_slug: beat
+  level: full
+  reviewed_at: '2026-12-16T10:30:07Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决待办清单只记录不执行、用户仍需逐项手动处理的任务，但现有证据均为音乐节拍制作网站、通用 AI 介绍与检索覆盖查询，无一条涉及 Beat 的产品说明、可执行任务范围或交付方式，痛点与交付闭环无法从公开事实还原。
+    evidence_ids:
+    - ev-fb5c7553d9e75b02
+    - ev-0bd243e0868b9e59
+    - ev-a1d65fd17cb9220a
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Beat 官网或产品页的功能说明与定价页，核验其可自动执行的任务类型、交付方式及是否设有人工确认环节。
+  market: ''
+  job: 个人或小团队在整理待办清单时，把写下的任务交给 Beat，由 AI 尝试完成其中可执行的部分，用户拿到完成结果或待核对项。
+  job_en: Individuals or small teams organizing a to-do list hand written tasks to Beat, whose AI attempts
+    to complete the executable parts and returns finished results or items to check.
+  pain: 待办清单只记录不执行，用户仍需逐项手动处理，任务堆积后容易拖延或遗漏；但公开材料未提供任何用户抱怨、工作流记录或采用行为来支撑这一痛点。
+  pain_en: To-do lists only record tasks; users still execute each item by hand, and backlogs lead to
+    procrastination or omissions. However, no public material offers user complaints, workflow records,
+    or adoption behavior supporting this pain.
+  current_alternative: 普通待办应用记录任务后手动执行，或用通用 AI 助手逐条处理；公开材料中仅有 Gemini 等通用助手介绍，未出现针对 Beat 的替代行为记录。
+  current_alternative_en: Ordinary to-do apps record tasks for manual execution, or general AI assistants
+    handle them item by item; public material only shows general assistants such as Gemini, with no recorded
+    substitution behavior for Beat.
+  usage_reason: 推断：若 Beat 能对任务直接执行并返回结果，可省去用户逐项手动处理这一步，因此对重复性任务多的个人或小团队有吸引力；但公开材料未说明它能执行哪些任务、如何交付，选择理由无法落到可核对的动作上。
+  usage_reason_en: 'Inference: if Beat can act on tasks and return results, it removes the step of handling
+    each item manually, appealing to individuals or small teams with repetitive tasks. But public material
+    does not state which tasks it executes or how it delivers, so the reason for choosing it cannot be
+    tied to a verifiable action.'

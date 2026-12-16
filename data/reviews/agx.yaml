@@ -78,3 +78,51 @@
   usage_reason: 用户要完成的任务是：开发者、DevOps工程师；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: developers, DevOps engineers Public materials do not yet explain why
     users choose this product over their existing approach.'
+- id: req-full-agx-2026-12-16
+  project_slug: agx
+  level: full
+  reviewed_at: '2026-12-16T10:29:10Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者在私有网络运行 Gemini/Antigravity 子代理时受 API 配额限制、又不愿暴露公网端点的需求；仓库标题直接指向配额痛点，替代方式是手动浏览器操作或付费扩容，结构推理成立但缺用户反馈。
+    evidence_ids:
+    - ev-885fd681e0c1a9cf
+  - gate: consensus
+    status: insufficient
+    reason: 仓库有 617 收藏、73 复刻，说明开发者社区注意到它；但公开材料没有 issue、讨论或用户反馈证明目标用户持续使用或形成稳定工作流，关注度不能替代采用证据。
+    evidence_ids:
+    - ev-885fd681e0c1a9cf
+  - gate: model
+    status: insufficient
+    reason: 公开材料未显示定价页或付费主体；推断可能由需要突破配额的个人开发者或团队为节省 API 费用而采用，但这是判断而非已验证事实，缺少收入与单位经济证据。
+    evidence_ids:
+    - ev-885fd681e0c1a9cf
+  - gate: truth
+    status: challenged
+    reason: 产品宣称两倍配额并桥接 Gemini Web Agent，但公开材料未说明配额机制是否合规、是否违反服务条款，也未提供可复现的部署与安全边界文档，交付确定性存疑。
+    evidence_ids:
+    - ev-885fd681e0c1a9cf
+  next_validation: 追踪 xsser/agx 仓库的 issue、discussion 与 release 说明，确认配额桥接机制是否可复现、是否有用户报告实际部署与持续使用。
+  market: ''
+  job: 开发者在本地或私有网络中运行 Antigravity 与 Gemini 子代理时，需要在不把端点暴露到公网的前提下，用 Gemini Web Agent 的能力驱动终端任务并突破 API 配额限制。
+  job_en: Developers running Antigravity and Gemini subagents locally or in a private network need to
+    drive terminal tasks with Gemini Web Agent capability and exceed API quota limits without exposing
+    endpoints to the public internet.
+  pain: 公开仓库标题明确指向 Gemini 与 Antigravity 配额受限这一痛点；开发者不愿把本地端点暴露到公网，又受 API 配额约束，导致 agent 任务被中断或需要额外付费扩容。
+  pain_en: The public repo title explicitly points to Gemini and Antigravity quota limits; developers
+    do not want to expose local endpoints publicly yet are constrained by API quotas, interrupting agent
+    tasks or forcing extra paid capacity.
+  current_alternative: 当前替代是直接使用 Gemini API 并接受配额上限、升级付费额度，或手动在浏览器中操作 Gemini Web Agent 再复制结果到终端，缺少私有 HTTPS
+    桥接与子代理集成。
+  current_alternative_en: Current alternatives are using the Gemini API directly and accepting quota caps,
+    upgrading paid capacity, or manually operating Gemini Web Agent in a browser and copying results into
+    the terminal, lacking private HTTPS bridging and subagent integration.
+  usage_reason: 推断：agx 通过 Tailscale 私有 HTTPS MCP 通道把 Gemini Web Agent 桥接进 Antigravity 子代理并直接驱动终端 TUI，省去手动在浏览器与终端间搬运结果、以及为配额额外付费的步骤，适合在私有网络内高频跑
+    agent 任务的开发者。
+  usage_reason_en: 'Inference: agx bridges Gemini Web Agent into Antigravity subagents over a Tailscale
+    private HTTPS MCP channel and drives the terminal TUI directly, removing manual copying between browser
+    and terminal and extra quota payments, suited to developers running agent tasks frequently inside
+    a private network.'

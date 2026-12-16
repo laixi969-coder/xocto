@@ -43,3 +43,49 @@
     puts beat-synced editing, lyric captions and shot routing into one workflow and composes locally,
     reducing material handoffs between tools and repeated alignment; musicians needing a quick promotional
     video would choose it before release.'
+- id: req-full-vibefilming-2026-12-16
+  project_slug: vibefilming
+  level: full
+  reviewed_at: '2026-12-16T10:35:51Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决新歌宣传视频中节拍对齐、歌词字幕与镜头素材分散处理的问题，旧流程是手工卡点加字幕、镜头另行生成，交付物明确；此为工作流结构推理，尚无用户反馈佐证痛点强度。
+    evidence_ids:
+    - ev-c68b97f76e5b526b
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星数在 115 至 125 间小幅波动，属关注度而非采用证据；缺少用户评价、案例或讨论说明音乐人是否真的把该流程用于成片。
+    evidence_ids:
+    - ev-c68b97f76e5b526b
+    - ev-194c4785a0c95fc8
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径；可能的收入来自音乐人或视频团队按成片付费，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-c68b97f76e5b526b
+  - gate: truth
+    status: insufficient
+    reason: 依赖 Seedance 等外部生成服务与本地 FFmpeg 合成，成片质量、人工确认环节和稳定交付尚无公开实测或示例成片支持。
+    evidence_ids:
+    - ev-c68b97f76e5b526b
+  next_validation: 收集 VibeFilming 仓库的 issue、讨论或示例成片，核验节拍对齐与歌词字幕的实际输出质量及人工确认环节。
+  market: ''
+  job: 独立音乐人或小型视频团队在新歌发行前，把音频、歌词和镜头素材交给工具，产出按节拍剪辑、带歌词字幕的宣传视频。
+  job_en: Before a song release, independent musicians or small video teams hand audio, lyrics and shot
+    material to a tool to produce a promotional video with beat-synced edits and lyric captions.
+  pain: 公开材料只说明产品按节拍剪辑并生成歌词字幕；节拍对齐与逐句字幕在剪辑软件中需手工反复调整、镜头素材需另行生成或渲染，这一痛点属于工作流结构推理，尚无用户抱怨或案例佐证。
+  pain_en: Public material only states the product does beat-synced editing and lyric captions; the pain
+    of manually re-aligning beats and line-by-line captions in editors and generating shots separately
+    is a workflow inference, not yet backed by user complaints or cases.
+  current_alternative: 用剪映、Premiere 等剪辑软件手工卡点并加字幕，镜头素材另用生成工具或三维软件制作，再导入合成。
+  current_alternative_en: Manually aligning cuts and adding captions in editors such as CapCut or Premiere,
+    with shots made separately in generation tools or 3D software and then imported for composition.
+  usage_reason: 推断：相较手工卡点和逐句加字幕，VibeFilming 把节拍剪辑、歌词字幕与镜头路由（Seedance、Blender、Three.js、WebGL）放进同一流程并在本地用
+    FFmpeg 合成，减少在多个工具间搬运素材和反复对齐的步骤；需要快速产出歌曲宣传视频的音乐人会在发行前选择它。
+  usage_reason_en: 'Inference: compared with manual beat matching and line-by-line captioning, VibeFilming
+    puts beat-synced editing, lyric captions and shot routing (Seedance, Blender, Three.js, WebGL) into
+    one workflow and composes locally with FFmpeg, cutting material handoffs between tools and repeated
+    alignment; musicians needing a quick promotional video would choose it before release.'

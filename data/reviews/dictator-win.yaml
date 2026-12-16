@@ -124,3 +124,53 @@
   usage_reason: 用户要完成的任务是：桌面操作者、开发者；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: desktop operators, developers Public materials do not yet explain why
     users choose this product over their existing approach.'
+- id: req-full-dictator-win-2026-12-16
+  project_slug: dictator-win
+  level: full
+  reviewed_at: '2026-12-16T10:31:07Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的需求是把语音指令直接变成对本地应用、文件和 Chrome 的操作，痛点是跨应用手动点击与远程无法操作本机；官方桌面文档显示语音、文件浏览、工具输出与定时任务能力，交付闭环可还原，属工作流结构推理，尚无用户抱怨或采用数据。
+    evidence_ids:
+    - ev-b18bfc253cc728e1
+    - ev-6d7432f0359e8dd6
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有官方站点与桌面文档的功能描述，未出现用户评价、社区讨论或持续使用证据；市场覆盖记录显示英文生态供给新兴、需求未知，无法判断目标用户是否形成共识。
+    evidence_ids:
+    - ev-6d7432f0359e8dd6
+    - ev-50dbb6faa3fd3008
+  - gate: model
+    status: insufficient
+    reason: 官方站点写明免费开源，未见付费主体、定价或单位经济；钱可能来自开源社区赞助或后续商业版，这是判断而非已验证事实，属模式缺口而非需求不存在。
+    evidence_ids:
+    - ev-3bf8c69b25ebf9a5
+  - gate: truth
+    status: insufficient
+    reason: 官方文档列出语音、cron、技能与设置，但未公开沙箱执行边界、关键步骤确认机制或可复现的交付结果；承诺能否确定性交付仍缺公开证据。
+    evidence_ids:
+    - ev-b18bfc253cc728e1
+  next_validation: 追踪 Hermes 官方文档与 公开代码仓库 仓库的 issue/discussion，确认语音指令在 Docker 沙箱内执行的实际边界、人工确认机制及用户报告的真实使用场景。
+  market: ''
+  job: Windows 桌面用户（含开发者）在需要跨多个本地应用、文件和 Chrome 完成重复操作时，用语音说出指令，让 Hermes 在 Docker 沙箱内代为执行，或通过 Telegram
+    远程下发任务，最终得到本机应用内的操作结果。
+  job_en: A Windows desktop user (including developers) speaks an instruction to have Hermes perform actions
+    across local apps, files and Chrome inside a Docker sandbox, or dispatches tasks remotely via Telegram,
+    and receives the resulting in-app actions on their machine.
+  pain: 公开材料只说明产品具备语音、桌面应用、文件浏览与工具调用能力，未给出用户抱怨、频率或不采用的代价；从工作流结构推断，痛点是跨应用手动点击与切换的重复负担，以及远程时无法操作本机。
+  pain_en: Public materials only describe voice, desktop app, file browser and tool-calling capabilities,
+    with no user complaints, frequency or cost of inaction; by workflow inference the pain is repetitive
+    manual clicking and app-switching, plus inability to act on the local machine when remote.
+  current_alternative: 公开材料未记录用户现有做法；结构上可推断的替代是系统自带听写/语音输入（只转文字不执行操作）、手动键盘操作，以及远程桌面或脚本工具。
+  current_alternative_en: Public materials do not record current user practice; structurally inferable
+    alternatives are OS dictation (text only, no execution), manual keyboard work, and remote-desktop
+    or scripting tools.
+  usage_reason: 推断：相较系统听写只把语音转成文字、仍需用户自己点击，Hermes 把话语直接转成对本地应用、文件和 Chrome 的操作并在沙箱内执行，省去逐步骤手动操作；需要免手操作或远程下发本机任务的
+    Windows 用户会因此选择它。
+  usage_reason_en: 'Inference: unlike OS dictation that only converts speech to text and still requires
+    manual clicking, Hermes turns speech directly into actions on local apps, files and Chrome executed
+    in a sandbox, removing step-by-step manual work; Windows users needing hands-free operation or remote
+    dispatch to their machine would choose it.'

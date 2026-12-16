@@ -38,3 +38,51 @@
   usage_reason: 推断：用户可能因零付费门槛而试用，但材料未说明它比现有免费助手多完成哪一步，也未给出重复使用证据。
   usage_reason_en: 'Inference: users may try it because there is no payment barrier, but the material
     does not show which step it completes beyond existing free assistants, nor any repeat-usage evidence.'
+- id: req-full-freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools-2026-12-16
+  project_slug: freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools
+  level: full
+  reviewed_at: '2026-12-16T10:31:32Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决个人开发者想用 AI 编程代理却不愿订阅付费或配置 API key 的需求，痛点是价格与配置门槛；公开页面明确免费、无订阅、无 API key、无月度上限，并说明广告支撑成本，交付动作可确定，属工作流结构推理。
+    evidence_ids:
+    - ev-f89cc94d100453c3
+    - ev-44bb6735450784e5
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料给出 100 万用户与 750 万美元年化收入，说明已有规模与关注，但未披露留存、复购或重复使用数据，无法确认用户是否把它留在工作流中。
+    evidence_ids:
+    - ev-f89cc94d100453c3
+    - ev-44bb6735450784e5
+  - gate: model
+    status: insufficient
+    reason: 广告支撑免费使用的路径已有年化收入信号，但广告主构成、展示方式与单位经济未披露，且免费用户与广告收入之间的转化关系不清，属判断而非已验证事实。
+    evidence_ids:
+    - ev-f89cc94d100453c3
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明免费模式下 AI 编程代理的输出可靠性、广告与工具结果之间的边界，也未给出交付质量或安全边界的公开证据。
+    evidence_ids:
+    - ev-f89cc94d100453c3
+    - ev-44bb6735450784e5
+  next_validation: 收集 Freebuff 官方定价页或 公开代码仓库 仓库的 issue/discussion，确认广告展示方式、免费额度限制与用户对编程代理输出质量的公开反馈。
+  market: ''
+  job: 个人开发者或小团队在不想订阅付费 AI 编程工具、也不愿配置 API key 的情况下，用 Freebuff 的 AI 编程代理处理代码任务、搭建网站或自动化日常任务。
+  job_en: Individual developers or small teams who do not want to pay for AI coding subscriptions or configure
+    API keys use Freebuff's AI coding agent to handle code tasks, build websites, or automate routine
+    work.
+  pain: 公开材料显示 Freebuff 以“完全免费、无需订阅、信用卡、API key 或月度上限”为卖点，说明其瞄准的是付费 AI 工具的价格门槛与配置门槛；但材料未给出用户抱怨或访谈，痛点强度属于结构推理。
+  pain_en: Public materials show Freebuff markets itself as completely free with no subscription, credit
+    card, API key, or monthly cap, indicating it targets the price and setup barriers of paid AI tools;
+    however, no user complaints or interviews are provided, so pain intensity is a structural inference.
+  current_alternative: 免费或低价的通用 AI 助手（如 Gemini 等）、带免费额度的 AI 编程工具，以及自行申请 API key 后按量付费的代理工具。
+  current_alternative_en: Free or low-cost general AI assistants (such as Gemini), AI coding tools with
+    free tiers, and self-configured API-key agents billed by usage.
+  usage_reason: 推断：相较需要订阅、绑卡或自备 API key 的旧做法，Freebuff 通过应用内广告承担成本，让用户跳过付费与配置步骤直接使用 AI 编程代理；对预算敏感、只想快速试用编程代理的个人开发者，这一零门槛是选择它的直接原因。
+  usage_reason_en: 'Inference: compared with alternatives requiring a subscription, card binding, or a
+    self-supplied API key, Freebuff covers costs through in-app ads so users skip payment and setup steps
+    and go straight to an AI coding agent; for budget-sensitive individual developers who want to try
+    a coding agent quickly, this zero barrier is the direct reason to choose it.'

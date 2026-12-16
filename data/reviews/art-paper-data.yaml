@@ -39,3 +39,49 @@
   usage_reason_en: 'Versus assembling approximate material, this package provides the exact raw data aligned
     with the manuscript, removing the data-cleaning and calibration steps (inferred: based on the package''s
     stated purpose; no user feedback confirms actual adoption)'
+- id: req-full-art-paper-data-2026-12-16
+  project_slug: art-paper-data
+  level: full
+  reviewed_at: '2026-12-16T10:29:58Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决论文原始数据不可得导致无法复现或延伸分析的需求，痛点在于联系作者与拼凑数据的口径错位；仓库定位即为手稿配套数据包，交付物明确。此为工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-5270689d337a1fd1
+  - gate: consensus
+    status: insufficient
+    reason: 仓库仅 2–3 星、2 分叉，属极小范围关注，无法区分学术引用与真实采用；未见 issue、讨论区活动或引用增长，强场景尚未被公开行为确认。
+    evidence_ids:
+    - ev-5d8b7fc16d22dbce
+    - ev-2f80ff0f3dfd5bf0
+  - gate: model
+    status: insufficient
+    reason: 作为研究数据发布，无定价、无 to B 或 to C 付费路径，钱可能来自机构资助或完全免费，这是判断而非已验证事实；买方与收费方式均未出现。
+    evidence_ids:
+    - ev-5270689d337a1fd1
+  - gate: truth
+    status: insufficient
+    reason: 公开材料仅一句描述，未说明数据是否可直接运行、许可协议是否允许商用、ART 手稿是否经同行评议，交付确定性与安全边界无法核验。
+    evidence_ids:
+    - ev-5270689d337a1fd1
+  next_validation: 追踪 ART 手稿全文及其数据使用许可声明，并观察该仓库后续周期的 issue、discussion 与引用/下载记录，确认数据是否开放可运行及是否被持续使用。
+  market: ''
+  job: 学术研究者或复现者在需要核验或延伸 ART 手稿结论时，获取并处理该手稿配套的原始数据，以重跑分析或在其上做新实验。
+  job_en: Researchers or reproducibility practitioners who need to verify or extend the ART manuscript's
+    conclusions obtain and process its accompanying raw data to rerun the analyses or build new experiments
+    on it.
+  pain: 论文结论依赖的原始数据若不可得，复现者只能联系作者索取或自行拼接近似数据，口径无法对齐，复现与延伸实验的成本和不确定性都显著上升。
+  pain_en: When the raw data behind a paper's conclusions is unavailable, replicators must ask authors
+    or assemble approximate data, so the measurement basis cannot be aligned and the cost and uncertainty
+    of replication and extension rise sharply.
+  current_alternative: 联系作者索取数据、从公开数据集拼接近似材料，或直接放弃复现该手稿的分析。
+  current_alternative_en: Contacting the authors for data, assembling approximate material from public
+    datasets, or abandoning replication of the manuscript's analyses.
+  usage_reason: 推断：相较联系作者或自行拼凑，该数据包直接给出与手稿一致的原始数据，省去索取等待与口径对齐这一步，因此需要精确复现或在其上做延伸实验的研究者会在复现阶段选择它；尚无用户反馈佐证实际采用。
+  usage_reason_en: 'Inferred: versus contacting authors or assembling data, the package supplies the exact
+    raw data aligned with the manuscript, removing the request wait and the calibration step, so researchers
+    needing precise replication or extension would pick it at the replication stage; no user feedback
+    confirms actual adoption.'

@@ -118,3 +118,55 @@
   usage_reason: 用户要完成的任务是：AI Agent 开发者、多账号邮件管理者；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: AI agent developers, multi-account email managers Public materials do
     not yet explain why users choose this product over their existing approach.'
+- id: req-full-minimail-2026-12-16
+  project_slug: minimail
+  level: full
+  reviewed_at: '2026-12-16T10:33:21Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 AI Agent 开发者让 Agent 同时收发多个 Gmail 账号时逐账号配置 OAuth 与 API 调用的重复劳动；公开仓库定位明确，按工作流结构推理该痛点刚性且交付可确定，但尚无用户抱怨或案例佐证强度。
+    evidence_ids:
+    - ev-c50dbb742ebd83b4
+    - ev-1c56e1e7ae4d5376
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 91 增至 115，说明开发者社区持续关注，但星标只属关注度，不能证明目标用户已持续采用或形成共识；缺少 issue、讨论或部署反馈。
+    evidence_ids:
+    - ev-1c56e1e7ae4d5376
+    - ev-ca0fae19d338a166
+  - gate: model
+    status: insufficient
+    reason: 这是开源项目，公开材料未见定价、赞助或商业授权信息；付费方可能是自建集成的开发者团队或企业，但属判断而非已验证事实，缺少付费路径证据。
+    evidence_ids:
+    - ev-c50dbb742ebd83b4
+  - gate: truth
+    status: insufficient
+    reason: 公开材料仅给出定位与星标，未披露 Agent 交互协议、部署文档或安全边界，无法核对多账号授权与邮件读写的确定性交付及人工介入机制。
+    evidence_ids:
+    - ev-c50dbb742ebd83b4
+    - ev-eb24d02cec458e7d
+  next_validation: 追踪 Minimail 仓库的 README、部署文档与 issue/discussion，确认多账号 OAuth 与 Agent 读写协议的实际交付方式及使用者反馈。
+  market: ''
+  job: AI Agent 开发者在让 Agent 同时收发多个 Gmail 账号邮件时，需要在单一进程内完成多账号授权、读取与发送，而不为每个账号重复搭建 OAuth 与 API 调用。
+  job_en: AI agent developers who need an agent to read and send mail across multiple Gmail accounts must
+    handle multi-account authorization, reading and sending within one process instead of rebuilding OAuth
+    and API calls per account.
+  pain: 公开材料只给出产品定位，未提供用户抱怨或案例；按工作流结构推理，逐账号配置 OAuth 与 API 调用会带来重复开发、令牌管理与多账号切换负担，且 Agent 难以在同一上下文中处理多个邮箱。
+  pain_en: Public materials give only the product positioning, not user complaints or cases; by workflow-structure
+    inference, per-account OAuth and API setup creates repeated development, token management and account-switching
+    burden, and makes it hard for an agent to handle several mailboxes in one context.
+  current_alternative: 公开材料未说明现有替代；按结构推理，开发者通常自行编写 Gmail API 与 OAuth 集成，或使用支持多账号的邮件客户端再人工转交 Agent，前者重复劳动，后者无法让
+    Agent 直接读写。
+  current_alternative_en: Public materials do not describe existing alternatives; by structural inference,
+    developers typically write their own Gmail API and OAuth integration, or use a multi-account mail
+    client and hand content to the agent manually—the former repeats work, the latter does not let the
+    agent read and write directly.
+  usage_reason: 推断：相较逐账号自建集成，Minimail 把多账号授权与 Gmail 读写收敛到一个开源客户端进程中，开发者可省去为每个账号重复实现 OAuth 与 API 调用的步骤，因此在需要
+    Agent 同时处理多个邮箱的开发场景下会选择它。
+  usage_reason_en: 'Inference: compared with building per-account integrations, Minimail consolidates
+    multi-account authorization and Gmail read/write into one open-source client process, sparing developers
+    the repeated OAuth and API work per account, so developers whose agents must handle several mailboxes
+    would choose it.'

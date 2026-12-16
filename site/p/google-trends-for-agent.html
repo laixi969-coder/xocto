@@ -90,31 +90,31 @@
     <div class="product-story-grid">
       <article class="product-panel">
         <span class="field-k">使用场景</span>
-        <p class="product-lead">AI agent 开发者、全栈工程师</p>
-        <p>公开材料尚未说明用户目前如何完成这项工作、它实际替代了什么。</p>
-        <p>它试图减少完成这项任务时的摩擦；公开用户材料尚未说明不解决的具体代价、发生频率或后果。</p>
+        <p class="product-lead">构建内容选题或投放自动化流程的 AI agent 开发者，在 agent 需要按关键词获取日搜索量以决定写什么、投什么时，通过 CLI 或 MCP 调用该工具，把关键词列表转成可比较的绝对搜索量数值。</p>
+        <p>pytrends 抓取 Google Trends 相对指数，或人工在 Google Ads 关键词规划工具中逐个查询绝对量；公开材料未展示用户实际采用哪种替代及切换行为。</p>
+        <p>公开材料称旧做法依赖 pytrends 抓取 Google Trends，接口频繁失效且只返回 0–100 相对指数，agent 无法直接据此比较不同关键词的绝对量级；这是产品说明中的痛点陈述，尚无用户抱怨或 issue 佐证其发生频率与代价。</p>
       </article>
       <article class="product-panel product-panel-call">
         <span class="field-k">xOcto 的判断</span>
-        <h3>问题已识别，需求强度未明</h3>
+        <h3>需求有依据</h3>
         <p>趋势：agent 工具层正从能调 API 走向能输出可校准的绝对数值，搜索量是第一个被拆开的例证。切入：面向 SEO/SEM 内容团队，按每份带绝对搜索量的选题简报收费，比卖裸 MCP 插件更快验证付费意愿。</p>
       </article>
       <article class="product-panel">
         <span class="field-k">使用理由</span>
         <h3>为什么用户会选择它</h3>
-        <p>用户要完成的任务是：AI agent 开发者、全栈工程师；现有材料尚未说明，用户相较原有做法为什么会选择它。</p>
+        <p>推断：相较 pytrends 只给相对指数、需人工换算或另开 Ads 后台，该工具用 59 个 Google Ads 锚点校准后直接输出绝对日搜索量，并以 MCP 形式接入 agent，省去人工换算与逐词查询这一步；因此需要 agent 自主做关键词量级比较的开发者会在自动化选题或投放流程中选用它。</p>
       </article>
       <article class="product-panel product-panel-question">
         <span class="field-k">还不能轻易下结论的地方</span>
         <h3>真正值得继续追问的矛盾</h3>
-        <p>公开补证：追踪项目文档、issue 和 discussion，确认谁在何种强场景部署、替代了什么旧流程。</p>
+        <p>追踪该项目仓库的 issue 与 discussion，以及 README 中的校准精度说明和 MCP 部署文档，确认实际调用场景与校准误差边界。</p>
       </article>
     </div>
 
     <div class="product-audiences">
       <div class="field field-take">
         <span class="field-k">如果你正在做这项工作</span>
-        <p><strong>值得拆解</strong>。用户要完成的任务是：AI agent 开发者、全栈工程师；现有材料尚未说明，用户相较原有做法为什么会选择它。</p>
+        <p><strong>值得试用</strong>。推断：相较 pytrends 只给相对指数、需人工换算或另开 Ads 后台，该工具用 59 个 Google Ads 锚点校准后直接输出绝对日搜索量，并以 MCP 形式接入 agent，省去人工换算与逐词查询这一步；因此需要 agent 自主做关键词量级比较的开发者会在自动化选题或投放流程中选用它。</p>
       </div>
       <div class="field">
         <span class="field-k">怎样切入 / 可以借走什么</span>
@@ -125,38 +125,47 @@
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>构建 AI agent 或自动化工作流的开发者在需要查询关键词日搜索量时，旧做法依赖 pytrends 抓取 Google Trends，接口频繁失效且只返回 0-100 相对指数。本项目用 59 个 Google Ads 锚点校准，经 CLI 或 MCP 协议输出绝对搜索量数值，agent 可直接用于内容选题或投放决策，校准精度仍需人工核验。</p></div>
-        <div><span class="field-k">工作流推理</span><p>用户要完成的任务是：AI agent 开发者、全栈工程师；现有材料尚未说明，用户相较原有做法为什么会选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>公开补证：追踪项目文档、issue 和 discussion，确认谁在何种强场景部署、替代了什么旧流程。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决 agent 自动化选题/投放时拿不到绝对搜索量的问题：pytrends 只给 0–100 相对指数且易失效，agent 无法直接比较关键词量级。公开说明已给出输入（关键词）、动作（59 锚点校准）、交付（绝对日搜索量，CLI/MCP），属工作流结构推理；校准精度与痛点频率尚无用户证据。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较 pytrends 只给相对指数、需人工换算或另开 Ads 后台，该工具用 59 个 Google Ads 锚点校准后直接输出绝对日搜索量，并以 MCP 形式接入 agent，省去人工换算与逐词查询这一步；因此需要 agent 自主做关键词量级比较的开发者会在自动化选题或投放流程中选用它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪该项目仓库的 issue 与 discussion，以及 README 中的校准精度说明和 MCP 部署文档，确认实际调用场景与校准误差边界。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">01 · 价值</span>
-            <strong>证据不足</strong>
+            <strong>已有支持</strong>
           </div>
-          <p>产品主张帮助用户完成：“构建 AI agent 或自动化工作流的开发者在需要查询关键词日搜索量时，旧做法依赖 pytrends 抓取 Google Trends，接口频繁失效且只返回 0-100 相对指数”。具体痛点强度与不采用代价尚未由用户证据核验。</p>
+          <p>它解决 agent 自动化选题/投放时拿不到绝对搜索量的问题：pytrends 只给 0–100 相对指数且易失效，agent 无法直接比较关键词量级。公开说明已给出输入（关键词）、动作（59 锚点校准）、交付（绝对日搜索量，CLI/MCP），属工作流结构推理；校准精度与痛点频率尚无用户证据。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://meka.im/google-trends-for-agent" target="_blank" rel="noopener">google-trends-for-agent · 2026-11-25 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">02 · 共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>已有采用或关注仍应记录，但不能替代痛点证据；公开代码仓库记录为 679 个收藏、3 个复刻；这说明社区注意到它，但不足以证明目标用户会持续使用或付费。</p>
+          <p>仓库 star 从 317 升至 679 说明开发者社区持续关注，但 star 只反映关注度，不能证明目标用户已把它留在工作流；缺少 issue、discussion 或用户反馈说明谁在何种场景实际调用。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://meka.im/google-trends-for-agent" target="_blank" rel="noopener">google-trends-for-agent · 2026-11-25 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">03 · 模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>付费主体、定价与单位经济尚未核验；这是商业证据缺口，不反推问题不存在。</p>
+          <p>项目为 MIT 开源，公开材料未显示定价、付费主体或商业路径；可能靠 to B 托管/API 或 to VC 叙事，但这是判断而非已验证事实，缺少付费与单位经济证据。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://meka.im/google-trends-for-agent" target="_blank" rel="noopener">google-trends-for-agent · 2026-11-25 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">04 · 求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>交付能否稳定发生、以及人工与安全边界，尚缺可复现的公开证据。</p>
+          <p>59 个 Google Ads 锚点校准的精度、Google Trends 接口稳定性与失效时的降级行为均无公开可复现验证；交付能否确定性发生、以及校准误差的人工边界尚未说明。</p>
         </article>
       </div>
     </details>
@@ -179,7 +188,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-14。未发现仅限该覆盖范围。 · 2026-12-14</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-16。未发现仅限该覆盖范围。 · 2026-12-16</p>
       </div>
     </div>
   </section>
@@ -250,7 +259,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1055 个 →
+        AI + 开发 共 1134 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -342,7 +351,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3609 个案例 · 178 份生意判断</span>
+    <span>3858 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-16</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

@@ -82,3 +82,59 @@
   usage_reason: 用户要完成的任务是：AI 图像/视频生成、LLM 代理部署；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: AI image/video generation, LLM proxy deployment Public materials do not
     yet explain why users choose this product over their existing approach.'
+- id: req-full-colab-tools-2026-12-16
+  project_slug: colab-tools
+  level: full
+  reviewed_at: '2026-12-16T10:30:48Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决在 Windows/Mac 上用 Colab GPU 跑 ComfyUI 与 LLM 代理时，需手工敲 SSH 隧道、手动排队、手动同步 Drive 并盯守空闲运行时的痛点；公开说明已给出输入、动作与交付闭环，属工作流结构推理，痛点刚性来自会话中断与
+      GPU 空转的代价。
+    evidence_ids:
+    - ev-2514db5d74eeeb53
+    - ev-ebc968fcccd13593
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库星标从 49 升至 60，说明社区注意到该项目，但星标只反映关注度，不能证明目标用户已持续使用或形成共识；缺少 issue、讨论或用户反馈说明谁在何种场景下采用。
+    evidence_ids:
+    - ev-ea02e1703a326205
+    - ev-ebc968fcccd13593
+  - gate: model
+    status: insufficient
+    reason: 公开材料未给出定价页、付费主体或收入路径；作为开源桌面工具，钱可能来自个人捐赠、赞助或后续付费版，这是判断而非已验证事实，缺少可核对的付费证据。
+    evidence_ids:
+    - ev-2514db5d74eeeb53
+  - gate: truth
+    status: insufficient
+    reason: 公开说明称基于官方 google-colab-cli 并支持 WSL 2、SSH 隧道与空闲关机，但缺少部署文档、可复现实测或 issue 记录来确认交付稳定性与安全边界，无法核验承诺能否确定性发生。
+    evidence_ids:
+    - ev-2514db5d74eeeb53
+    - ev-ebc968fcccd13593
+  next_validation: 追踪该项目仓库的 issue 与 discussion，以及官网文档中的部署说明与用户反馈，确认实际使用场景、替代的旧流程与交付稳定性。
+  market: ''
+  job: 在 Windows 或 Mac 上使用 Google Colab 免费/低价 GPU 的个人创作者与独立开发者，需要把 ComfyUI 跑 MiniMax H3 生成视频、把 LLM 代理接到本地编码工具，并在会话间保存产物、管理
+    GPU 排队与空闲关机，从而完成一次可复现的生成或代理调用。
+  job_en: Individual creators and indie developers on Windows or macOS who use Google Colab GPUs need
+    to run ComfyUI with MiniMax H3 for video generation and connect local coding tools to a Colab LLM
+    proxy, while persisting outputs, managing GPU queueing and shutting down idle runtimes, so a generation
+    or proxy call completes reproducibly.
+  pain: 公开说明显示该工作流依赖 google-colab-cli、WSL 2、本地 SSH 隧道、Drive 同步与手动 GPU 排队，用户需在终端逐条敲命令并自行盯守空闲运行时；不解决则隧道中断、产物丢失或
+    GPU 空转，且 Colab 排队等待时间本身不变。
+  pain_en: The public description shows the workflow depends on google-colab-cli, WSL 2, local SSH tunnels,
+    Drive sync and manual GPU queueing, forcing users to type terminal commands one by one and watch idle
+    runtimes; unsolved, tunnels drop, outputs are lost or GPUs idle, and Colab queue wait time itself
+    is unchanged.
+  current_alternative: 用户目前直接在终端用 google-colab-cli 与 SSH 命令手工搭建隧道、手动触发 Drive 同步、手动排队并记得关闭空闲运行时，或改用本地 GPU
+    与付费云 GPU 服务。
+  current_alternative_en: Users today hand-build tunnels with google-colab-cli and SSH commands in a terminal,
+    trigger Drive sync manually, queue GPUs by hand and remember to stop idle runtimes, or switch to local
+    GPUs and paid cloud GPU services.
+  usage_reason: 推断：相较逐条敲终端命令，该应用把 SSH 隧道、GPU 排队与回退、Drive 同步和空闲关机收进一个窗口，用户点击即可连接并监控队列，省去每次会话重复搭建与盯守的步骤，因此需要频繁在
+    Colab 上跑 ComfyUI 或 LLM 代理的个人用户会在每次开新会话时选择它。
+  usage_reason_en: 'Inference: versus typing terminal commands one by one, the app folds SSH tunneling,
+    GPU queueing with fallback, Drive sync and idle shutdown into one window so users click to connect
+    and monitor the queue, removing the per-session setup and babysitting steps; individual users who
+    repeatedly run ComfyUI or an LLM proxy on Colab would pick it each time they open a new session.'

@@ -40,3 +40,50 @@
   usage_reason_en: 'Inference: postmote gives the agent its own inbox, removing the manual collection
     or temporary-inbox step so email-verification automation can run continuously; the isolation and safety
     mechanisms remain to be verified.'
+- id: req-full-postmote-2026-12-16
+  project_slug: postmote
+  level: full
+  reviewed_at: '2026-12-16T10:34:32Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 agent 缺少独立邮箱、注册验证与收信需人工代收的需求；公开材料仅一句定位，痛点与旧替代由工作流结构推理得出，属结构成立而非用户口述。
+    evidence_ids:
+    - ev-a35ce2d3b74bc578
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有一句产品定位，没有用户反馈、采用数据或开发者讨论，无法判断是否已形成使用共识；中文生态检索亦未发现相关公开资料。
+    evidence_ids:
+    - ev-a35ce2d3b74bc578
+    - ev-5d45dc9bcf819ccf
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与付费路径；买方可能是自建 agent 的开发者或团队，这是判断而非已验证事实，公开材料中也没有收入或采购记录。
+    evidence_ids:
+    - ev-a35ce2d3b74bc578
+  - gate: truth
+    status: insufficient
+    reason: 收件箱隔离、域名与安全边界、验证码提取方式及交付确定性均未说明，无法确认承诺能否稳定兑现，也未见部署文档或实测记录。
+    evidence_ids:
+    - ev-a35ce2d3b74bc578
+  next_validation: 追踪 postmote 官网或文档页，确认收件箱隔离机制、安全边界与计费方式。
+  market: ''
+  job: 开发者在让 AI agent 执行注册验证、接收回复等邮件往来任务时，需要给 agent 一个可独立收信的邮箱地址，使 agent 能自行完成收信与后续动作。
+  job_en: Developers running AI agents that perform sign-up verification or handle email correspondence
+    need to give the agent its own email address so the agent can receive mail and complete the follow-up
+    steps itself.
+  pain: 公开材料只给出定位，未描述具体痛点；按工作流结构推理，agent 没有自己的邮箱地址时，验证码与回复邮件只能由人工代收或借用临时邮箱，自动化流程在收信环节被打断，且收件归属难以追溯。
+  pain_en: Public material gives only a positioning line; by workflow inference, an agent without its
+    own address forces verification codes and replies to be collected manually or via disposable inboxes,
+    breaking the automated flow at the receive step and leaving mail ownership hard to trace.
+  current_alternative: 公开材料未列出替代方案；结构推理下，开发者通常以人工代收、临时邮箱服务或共享收件箱绕过，隔离性与可追溯性较差。
+  current_alternative_en: No alternatives are listed publicly; by structural inference developers typically
+    work around this with manual collection, disposable-inbox services, or shared inboxes, which offer
+    weak isolation and traceability.
+  usage_reason: 推断：相较人工代收或临时邮箱，postmote 让 agent 直接持有一个独立收件箱，省去人工转发或临时地址失效后重来的步骤，使需要邮箱验证的自动化流程能连续执行；该因果基于产品定位推理，尚无用户反馈佐证。
+  usage_reason_en: 'Inference: versus manual collection or disposable inboxes, postmote gives the agent
+    a dedicated inbox, removing the manual forwarding or re-registration after a temporary address expires,
+    so email-verification automation can run continuously; this causal link is inferred from the positioning,
+    not from user feedback.'

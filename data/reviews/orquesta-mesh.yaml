@@ -39,3 +39,47 @@
   usage_reason: 推断：相较手工串联，该工具把代理连接写成代码，减少重复配置并便于版本管理，适合同时维护多种代理的开发团队。
   usage_reason_en: 'Inference: compared with manual chaining, the tool writes agent connections as code,
     reducing repeated configuration and enabling version control for teams maintaining multiple agents.'
+- id: req-full-orquesta-mesh-2026-12-16
+  project_slug: orquesta-mesh
+  level: full
+  reviewed_at: '2026-12-16T10:34:13Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多代理并存时连接需手工配置、难以版本化和审计的需求；公开定位给出以代码定义代理网络的交付方向，属工作流结构推理，缺用户抱怨与量化证据。
+    evidence_ids:
+    - ev-21b83c402c288d0c
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料仅有仓库定位描述，没有用户反馈、客户案例或部署记录证明开发团队已采用；社区关注度也不足以说明它进入实际工作流。
+    evidence_ids:
+    - ev-21b83c402c288d0c
+  - gate: model
+    status: insufficient
+    reason: 开源工具的付费路径未披露，可能靠托管服务或企业支持变现，属推断而非已验证事实；公开材料未说明谁付费。
+    evidence_ids:
+    - ev-21b83c402c288d0c
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明代理连接的实际运行可靠性、人工确认边界与交付结果，承诺能否确定性交付缺可复现证据。
+    evidence_ids:
+    - ev-21b83c402c288d0c
+  next_validation: 收集该仓库的 issue、discussion 与部署文档，核验代理连接的实际运行与交付结果。
+  market: ''
+  job: 开发团队在同时使用 Claude Code、Codex 和自建代理时，需要用代码定义并管理多个代理之间的连接，使协作关系可运行、可维护。
+  job_en: Development teams using Claude Code, Codex and custom agents together need to define and manage
+    connections among agents as code so the collaboration is runnable and maintainable.
+  pain: 多个代理工具并存时，代理之间的连接与交接需手工配置或临时脚本串联，难以版本化、审计和复用；公开材料仅有产品定位，痛点强度属工作流结构推理。
+  pain_en: When multiple agent tools coexist, connections and handoffs between agents are configured manually
+    or chained with ad-hoc scripts, making them hard to version, audit and reuse; public materials only
+    give the product positioning, so pain intensity is a workflow-structure inference.
+  current_alternative: 公开材料未说明用户当前替代方式；按任务结构推断，团队通常手工配置各代理，或用临时脚本串联，缺少统一的代码化定义。
+  current_alternative_en: Public materials do not state the current alternative; by task structure, teams
+    typically configure each agent by hand or chain them with ad-hoc scripts, lacking a unified code-based
+    definition.
+  usage_reason: 推断：相较手工串联，该工具把代理连接写成代码，减少重复配置并便于版本管理，适合同时维护 Claude Code、Codex 与自建代理的开发团队。
+  usage_reason_en: 'Inference: compared with manual chaining, the tool writes agent connections as code,
+    reducing repeated configuration and enabling version control, suited to teams maintaining Claude Code,
+    Codex and custom agents together.'

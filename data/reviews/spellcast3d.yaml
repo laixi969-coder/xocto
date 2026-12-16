@@ -112,3 +112,51 @@
   usage_reason: 用户要完成的任务是：3D 建模师、独立游戏开发者、技术美术；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: 3D modelers, indie game developers, technical artists Public materials
     do not yet explain why users choose this product over their existing approach.'
+- id: req-full-spellcast3d-2026-12-16
+  project_slug: spellcast3d
+  level: full
+  reviewed_at: '2026-12-16T10:35:19Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决独立游戏开发者把 2D 概念图变成引擎可用 3D 资产的需求，痛点是手动重拓扑、展 UV、画贴图的重复劳动；公开仓库说明已给出输入—动作—交付闭环，痛点刚性与不采用代价属工作流结构推理，尚无用户口述或工时数据。
+    evidence_ids:
+    - ev-76c4a92aa8546bb9
+    - ev-eaa90f25a90ea0f1
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 425 增至 485 说明社区关注度上升，但星标只属关注度证据，不能证明目标开发者持续使用或将其留在工作流；缺少 issue、discussion 或用户反馈说明实际采用场景。
+    evidence_ids:
+    - ev-76c4a92aa8546bb9
+    - ev-eaa90f25a90ea0f1
+  - gate: model
+    status: insufficient
+    reason: 公开材料只有开源仓库说明，未见定价页、付费或采购记录；付费方可能是独立开发者自付或工作室采购，属判断而非已验证事实，单位经济与收入路径均未公开。
+    evidence_ids:
+    - ev-76c4a92aa8546bb9
+  - gate: truth
+    status: insufficient
+    reason: 仓库说明称输出带 UV 与贴图的低模网格，但未公开可复现的交付样例、失败率或人工修正比例；拓扑与贴图精度需人工在引擎确认，交付确定性尚缺公开证据。
+    evidence_ids:
+    - ev-76c4a92aa8546bb9
+    - ev-eaa90f25a90ea0f1
+  next_validation: 追踪 Spellcast3d 仓库的 issue 与 discussion，收集用户对输出网格拓扑、UV 与贴图质量的反馈及实际使用场景描述。
+  market: ''
+  job: 独立游戏开发者或技术美术在拿到一张 2D 概念图后，需要把它变成引擎可用的低模 3D 资产（带 UV 与贴图），以便放进场景或角色管线继续使用。
+  job_en: An indie game developer or technical artist takes a 2D concept image and needs to turn it into
+    an engine-ready low-poly 3D asset with UVs and textures, so it can enter the scene or character pipeline.
+  pain: 公开材料显示该流程原本需要手动重拓扑、展 UV、画贴图，这些步骤耗时且对独立开发者是重复性负担；但公开证据未给出具体工时、频率或返工代价，痛点强度属工作流结构推理。
+  pain_en: Public materials indicate the pipeline otherwise requires manual retopology, UV unwrapping
+    and texturing, which are time-consuming repetitive steps for indie developers; no public evidence
+    quantifies hours, frequency or rework cost, so pain intensity is a workflow-structure inference.
+  current_alternative: 公开材料未直接描述旧做法；按行业常规推断，替代方式是手工建模软件（如 Blender）逐环节重拓扑、展 UV、绘制贴图，或购买现成资产包。
+  current_alternative_en: Public materials do not describe the prior workflow directly; by industry convention
+    the alternative is manual modeling software (e.g. Blender) doing retopology, UV unwrapping and texturing
+    step by step, or buying ready-made asset packs.
+  usage_reason: 推断：相较手工逐环节处理，产品用一条 image→3D→retopo→texture 的自动流水线把重拓扑、展 UV、贴图三步合并为一次运行，减少独立开发者在这些重复步骤上的手工操作，因此缺少美术人力的独立开发者在需要快速产出可入引擎资产时会选择它；拓扑与贴图精度仍需人工在引擎中确认。
+  usage_reason_en: 'Inference: versus manual step-by-step work, the product collapses retopology, UV unwrapping
+    and texturing into one automated image→3D→retopo→texture run, cutting manual effort on those repetitive
+    steps, so indie developers without art headcount would choose it when they need engine-ready assets
+    quickly; topology and texture accuracy still require human confirmation in-engine.'

@@ -39,3 +39,44 @@
   usage_reason: 材料只给出“财务操作系统”的定位，无法说明相较旧做法减少了哪一步负担，也无法确认哪类用户会在什么情况下选择它。
   usage_reason_en: The material only gives the positioning of a financial operating system, so it cannot
     show which step is reduced versus the old approach or which users would choose it in which situation.
+- id: req-full-duplo-2026-12-16
+  project_slug: duplo
+  level: full
+  reviewed_at: '2026-12-16T10:31:13Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决非洲企业财务记录分散、对账困难的问题，但现有证据全部指向乐高 DUPLO 玩具与 Duplo USA 印后设备，与该项目无关，无法确认痛点、旧流程与交付结果。
+    evidence_ids:
+    - ev-980bd5ec75fb4a8b
+    - ev-94ddb7f74116132d
+    - ev-f07229279c625028
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Duplo 官方产品页或定价页，确认其具体财务工作流、AI 动作、收费方式与客户案例。
+  market: ''
+  job: 非洲中小企业的财务人员在处理付款、收款与对账时，需要把分散在银行、支付渠道与内部记录中的财务数据汇总成可核对的账目。
+  job_en: Finance staff at African SMEs need to consolidate payment, collection, and reconciliation records
+    scattered across banks, payment channels, and internal records into verifiable accounts.
+  pain: 公开材料只给出“非洲企业财务操作系统”的定位，没有任何用户抱怨、旧流程描述或对账耗时的事实，因此无法确认痛点是否真实存在及其强度。
+  pain_en: The public material only offers the positioning of a financial operating system for African
+    businesses, with no user complaints, old-workflow descriptions, or reconciliation burden facts, so
+    the pain's existence and intensity cannot be confirmed.
+  current_alternative: 材料未给出任何当前替代方式；银行对账单、电子表格或本地记账软件只是推断，没有公开证据支持。
+  current_alternative_en: The material gives no current alternative; bank statements, spreadsheets, or
+    local bookkeeping software are only inference without public evidence.
+  usage_reason: 材料未说明产品通过什么具体动作减少哪一步负担，也未说明哪类用户会在什么情况下选择它，因此无法给出使用理由。
+  usage_reason_en: The material does not state which concrete action reduces which step of burden or which
+    users would choose it in which situation, so no usage reason can be given.

@@ -43,3 +43,52 @@
     response and task time falling from about 11 to about 2 minutes, so users needing fast repetitive
     desktop work would value this latency gain, though no user feedback or customer cases yet confirm
     adoption.'
+- id: req-full-ainews-openais-skydive-makes-for-10x-26x-faster-realtime-com-2026-12-16
+  project_slug: ainews-openais-skydive-makes-for-10x-26x-faster-realtime-com
+  level: full
+  reviewed_at: '2026-12-16T10:29:50Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决跨应用重复桌面操作的需求，痛点是截图轮询循环慢、易错过界面变化；报道给出响应快 17–26 倍、单任务耗时从约 11 分钟降至约 2 分钟的量化结果，结构上成立。
+    evidence_ids:
+    - ev-4b9e32fccaa5f96c
+  - gate: consensus
+    status: insufficient
+    reason: 报道称发布获得大量好评，但未提供用户评价原文、采用规模或持续使用数据，共识强度无法确认。
+    evidence_ids:
+    - ev-4b9e32fccaa5f96c
+  - gate: model
+    status: insufficient
+    reason: 材料未披露定价、付费方或收入路径；作为 OpenAI 产品可能通过订阅变现，但这是推断而非已验证事实。
+    evidence_ids:
+    - ev-4b9e32fccaa5f96c
+  - gate: truth
+    status: insufficient
+    reason: 报道承认仍需等待应用自身响应，且未说明代理误操作时的人工确认与安全边界，交付确定性尚不完整。
+    evidence_ids:
+    - ev-4b9e32fccaa5f96c
+  next_validation: 收集 Skydive 官方产品页或定价页，确认其可交付任务范围、人工确认机制与收费方式。
+  market: ''
+  job: Mac 上的运营、行政或测试人员在需要跨多个应用完成重复性桌面操作（点击、填写、切换窗口）时，让代理持续观看屏幕并代为执行，最终得到已完成的桌面任务结果。
+  job_en: Operations, admin or test staff on a Mac who must complete repetitive cross-app desktop work
+    (clicking, filling, switching windows) let an agent watch the screen continuously and act on their
+    behalf, ending with the desktop task completed.
+  pain: 旧式电脑操作代理每步都要请求截图、发给模型、执行动作、再请求截图确认结果，循环慢且容易错过界面变化，用户只能长时间等待或手动接管；报道称同一模型在 OSWorld 2.1 上单任务从约 11
+    分钟降到约 2 分钟，说明等待成本是真实痛点。
+  pain_en: The old computer-use loop requests a screenshot, sends it to the model, acts, then requests
+    another screenshot to see what happened; it is slow and easily misses interface changes, forcing users
+    to wait or take over manually. The report cites task time on OSWorld 2.1 falling from about 11 minutes
+    to about 2, indicating the waiting cost is a real pain.
+  current_alternative: 用户自己手动操作，或使用基于截图轮询的电脑操作代理并配合人工逐步检查；报道称旧循环正是被诟病的慢点。
+  current_alternative_en: Users do the work manually, or use screenshot-polling computer-use agents with
+    step-by-step human checking; the report says the old loop was the criticized bottleneck.
+  usage_reason: 推断：Skydive 让模型在行动时持续接收桌面实时视频流、语音直接作为音频 token 输入，省去每步截图请求与回传的等待，报道称屏幕变化到点击的响应快 17–26 倍、单任务耗时从约
+    11 分钟降至约 2 分钟；因此需要快速完成重复桌面操作、且对延迟敏感的用户会在意这一改善，但尚无用户反馈或客户案例证实实际采用。
+  usage_reason_en: 'Inference: Skydive feeds the model a continuous live desktop video stream while it
+    acts and sends voice straight in as audio tokens, removing the per-step screenshot request and return
+    wait; the report cites 17–26x faster screen-change-to-click response and task time falling from about
+    11 to about 2 minutes, so latency-sensitive users doing repetitive desktop work would value this,
+    though no user feedback or customer cases yet confirm adoption.'

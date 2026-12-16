@@ -40,3 +40,45 @@
   usage_reason_en: 'Inference: one binary start provides both protocol compatibilities, removing the steps
     of installing, configuring and switching between two instances, so engineers doing migration validation
     or dual-database compatibility testing would choose it locally.'
+- id: req-full-lionsql-2026-12-16
+  project_slug: lionsql
+  level: full
+  reviewed_at: '2026-12-16T10:32:48Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决双数据库环境下本地搭建与迁移验证的痛点，旧做法是分别安装两套实例或组合容器，结构上成立。
+    evidence_ids:
+    - ev-663e50a3d1b190e7
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 16 分、3 条评论的社区讨论，尚无用户反馈或采用规模证据。
+    evidence_ids:
+    - ev-663e50a3d1b190e7
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、许可或付费路径，开源项目可能的收入来源尚不明确。
+    evidence_ids:
+    - ev-663e50a3d1b190e7
+  - gate: truth
+    status: insufficient
+    reason: 兼容范围、性能与是否真正可替代两套实例均未给出可核验细节。
+    evidence_ids:
+    - ev-663e50a3d1b190e7
+  next_validation: 收集 LionSQL 官方文档或仓库 README 中关于 SQL Server 与 PostgreSQL 兼容范围、许可与部署方式的说明。
+  market: ''
+  job: 后端与数据工程师在本地开发、测试或迁移验证时，需要同时对接 SQL Server 与 PostgreSQL，用同一环境跑通查询与脚本。
+  job_en: Backend and data engineers working locally, testing or validating migrations need to talk to
+    both SQL Server and PostgreSQL and run queries and scripts in one environment.
+  pain: 同时维护两套数据库实例意味着两套安装、配置与连接管理，迁移验证时还要反复切换，环境搭建本身成为负担。
+  pain_en: Maintaining two database instances means two installs, configs and connection setups, plus
+    constant switching during migration validation, so environment setup itself becomes a burden.
+  current_alternative: 分别安装 SQL Server 与 PostgreSQL 实例，或使用 Docker 组合多个容器，再手工维护连接配置。
+  current_alternative_en: Installing separate SQL Server and PostgreSQL instances, or composing multiple
+    Docker containers and manually maintaining connection configs.
+  usage_reason: 推断：单二进制启动即可同时提供两种协议兼容，省去分别安装、配置与切换两套实例的步骤，因此做迁移验证或双库兼容测试的工程师会在本地环境选择它。
+  usage_reason_en: 'Inference: one binary start provides both protocol compatibilities, removing the steps
+    of installing, configuring and switching between two instances, so engineers doing migration validation
+    or dual-database compatibility testing would choose it locally.'

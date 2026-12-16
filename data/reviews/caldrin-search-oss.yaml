@@ -117,3 +117,55 @@
   usage_reason: 用户要完成的任务是：SEO 专员、内容营销经理、独立站运营；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: SEO specialist, content marketing manager, independent site operator
     Public materials do not yet explain why users choose this product over their existing approach.'
+- id: req-full-caldrin-search-oss-2026-12-16
+  project_slug: caldrin-search-oss
+  level: full
+  reviewed_at: '2026-12-16T10:30:20Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 SEO 与内容团队监测品牌在 AI 引擎回答中可见度的需求；公开说明显示产品接收关键词与内容 URL、自动查询多个 AI 回答并生成可见度与排名报告。人工逐条提问难以持续比较，不监测则内容策略缺少
+      AI 渠道依据。此为工作流结构推理，尚无用户痛点或采用证据。
+    evidence_ids:
+    - ev-3074e1010b659b11
+    - ev-581e830535592ad2
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库收藏从 511 增至 794，说明开发者社区持续关注；但收藏与关注不能证明 SEO 或内容团队已将其用于日常工作流，也缺少 issue、讨论或客户案例说明谁在何种场景使用。
+    evidence_ids:
+    - ev-3074e1010b659b11
+    - ev-581e830535592ad2
+  - gate: model
+    status: insufficient
+    reason: 产品开源且需自备 AI 供应商密钥、自部署于 Cloudflare，公开材料未说明付费主体、定价或商业路径；这是商业证据缺口，不反推需求不存在。
+    evidence_ids:
+    - ev-3074e1010b659b11
+  - gate: truth
+    status: insufficient
+    reason: 公开说明仅描述自部署与自带密钥，未提供部署文档、可复现实测或交付结果，无法核验多引擎查询的稳定性、报告准确性及人工与安全边界。
+    evidence_ids:
+    - ev-3074e1010b659b11
+  next_validation: 追踪 Caldrin 公开仓库的 issue、discussion 与部署文档，确认实际部署者、使用场景及替代的旧流程。
+  market: ''
+  job: SEO 专员或内容营销经理在需要评估品牌在 ChatGPT、Perplexity 等 AI 引擎回答中的曝光情况时，输入关键词与内容 URL，获取跨引擎的可见度与排名报告，并据此调整内容策略。
+  job_en: An SEO specialist or content marketing manager who needs to assess brand visibility in AI engine
+    answers such as ChatGPT and Perplexity inputs keywords and content URLs to obtain cross-engine visibility
+    and ranking reports, then adjusts content strategy accordingly.
+  pain: 公开材料未提供用户抱怨或客户案例；从产品说明可作结构推理：AI 引擎回答不透明且随查询变化，团队若靠人工逐条提问、截图和记录，难以持续、可比较地掌握品牌是否被提及及排名位置，导致内容投入方向缺少依据。
+  pain_en: Public materials provide no user complaints or customer cases; a structural inference from
+    the product description is that AI engine answers are opaque and vary by query, so teams relying on
+    manual querying, screenshots and note-taking cannot continuously and comparably track whether and
+    where the brand is mentioned, leaving content investment without a basis.
+  current_alternative: 公开材料未说明用户当前的具体替代方式；结构上可推断为人工在多个 AI 引擎中逐条提问并手工记录，或使用传统 SEO 排名工具，但这些工具不覆盖 AI 回答中的品牌可见度。
+  current_alternative_en: Public materials do not specify the current alternative; structurally it can
+    be inferred as manually querying multiple AI engines and recording results by hand, or using traditional
+    SEO rank tools that do not cover brand visibility in AI answers.
+  usage_reason: 推断：相较人工逐条提问和手工汇总，Caldrin 接收关键词与内容 URL 后自动查询多个 AI 回答并生成可见度与排名报告，减少重复查询与记录步骤，使 SEO 与内容团队在需要定期复盘
+    AI 渠道表现时获得可比较的结果；该选择理由来自产品能力与任务结构，尚无用户反馈证实。
+  usage_reason_en: 'Inference: compared with manual querying and hand aggregation, Caldrin takes keywords
+    and content URLs, automatically queries multiple AI answers and generates visibility and ranking reports,
+    reducing repeated querying and recording steps so SEO and content teams get comparable results when
+    reviewing AI channel performance; this rationale comes from product capability and task structure,
+    not confirmed user feedback.'

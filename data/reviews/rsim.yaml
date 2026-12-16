@@ -39,3 +39,46 @@
   usage_reason_en: 'Inference: if simulation reduces trial-and-error runs of agents, developers who frequently
     adjust agents may use it before committing changes; the candidate provides no verifiable result or
     user feedback.'
+- id: req-full-rsim-2026-12-16
+  project_slug: rsim
+  level: full
+  reviewed_at: '2026-12-16T10:34:51Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 候选称其用于修改智能体前模拟改动，但公开证据全部指向 IoT SIM 产品 rSIM，未说明模拟输入、旧流程、痛点或不采用后果，无法还原用户任务与交付闭环。
+    evidence_ids:
+    - ev-528ddf0668c21498
+    - ev-852fbff60f81d49d
+    - ev-443090aaf8687be6
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Rsim 的公开仓库 README、发布说明或 issue/discussion，确认其模拟输入、输出结果和可复现实测。
+  market: ''
+  job: 候选描述称，开发者在修改智能体配置或行为前，用 Rsim 输入待模拟改动并观察结果，以决定是否保留变更；但公开材料未说明输入材料、模拟动作和交付结果。
+  job_en: The candidate describes developers using Rsim to input proposed changes to agent configuration
+    or behavior and observe results before deciding whether to keep them; public materials do not specify
+    the inputs, simulation actions, or delivered results.
+  pain: 公开材料未说明具体痛点，无法确认它解决的是直接运行智能体的试错成本、回归风险还是其他问题；现有证据均指向 IoT SIM 产品 rSIM，与智能体模拟无关。
+  pain_en: Public materials do not state a specific pain point, so it is unclear whether it addresses
+    trial-and-error cost from running agents directly, regression risk, or another problem; all evidence
+    points to the IoT SIM product rSIM, unrelated to agent simulation.
+  current_alternative: 候选描述推断开发者可能直接运行智能体或编写测试来验证改动，但公开材料未提供任何关于该替代方式的证据。
+  current_alternative_en: The candidate description infers that developers may run agents directly or
+    write tests to validate changes, but public materials provide no evidence about this alternative.
+  usage_reason: 推断：若模拟能减少直接运行智能体的试错次数，频繁调整智能体的开发者可能在提交改动前使用它；但公开证据全部指向 IoT SIM 产品，无法支持该使用理由。
+  usage_reason_en: 'Inference: if simulation reduces trial-and-error runs of agents, developers who frequently
+    adjust agents may use it before committing changes; however, all public evidence points to an IoT
+    SIM product and cannot support this usage reason.'

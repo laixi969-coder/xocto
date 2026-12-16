@@ -41,3 +41,48 @@
     flag potential violations and Codex to test fixes, reducing manual steps between detection and fix
     verification; insurance and compliance teams needing an audit trail for agent liability may choose
     it.'
+- id: req-full-ollive-ai-keeps-agents-in-check-with-the-decisions-api-and-c-2026-12-16
+  project_slug: ollive-ai-keeps-agents-in-check-with-the-decisions-api-and-c
+  level: full
+  reviewed_at: '2026-12-16T10:33:52Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 AI 代理违规难以及时发现、修复难验证、责任难界定的问题；检测与修复测试构成可核对的价值链，但承保交付仍待核验。
+    evidence_ids:
+    - ev-96b3fc3590116fe4
+  - gate: consensus
+    status: insufficient
+    reason: 只有 OpenAI 客户案例说明其使用 Decisions API 和 Codex，未见保险客户、采用规模或持续使用证据。
+    evidence_ids:
+    - ev-96b3fc3590116fe4
+  - gate: model
+    status: insufficient
+    reason: 材料未披露定价、承保方、赔付机制或收入路径；保险与合规团队可能是买方，但这是推断。
+    evidence_ids:
+    - ev-96b3fc3590116fe4
+  - gate: truth
+    status: insufficient
+    reason: 检测与修复测试能否稳定交付、误报如何处理、保险责任边界如何设定，公开材料均未说明。
+    evidence_ids:
+    - ev-96b3fc3590116fe4
+  next_validation: 收集 Ollive AI 官方产品页或承保说明，核验其责任保险范围、定价与客户案例。
+  market: ''
+  job: 保险与合规团队在 AI 代理上线前或运行中，处理代理的规则清单与行为日志，标记可能违规的动作、测试修复方案，并为潜在责任准备可核对的记录。
+  job_en: Insurance and compliance teams, before or during AI agent deployment, work through rule sets
+    and agent behavior logs to flag potentially violating actions, test fixes, and prepare verifiable
+    records for potential liability.
+  pain: 公开材料只说明 Ollive AI 用 Decisions API 标记潜在违规、用 Codex 测试修复；由此推断，代理跨系统执行动作时违规往往在造成损失后才暴露，团队缺少可核对的检测与修复测试记录，责任界定和承保判断缺少依据。
+  pain_en: Public materials only state that Ollive AI flags potential violations via the Decisions API
+    and tests fixes with Codex; by inference, violations surface only after damage when agents act across
+    systems, and teams lack verifiable detection and fix-test records for liability and underwriting.
+  current_alternative: 公开材料未披露现有替代方式；结构上可能依赖人工审查、日志抽查或通用测试流程，具体旧做法仍属推断。
+  current_alternative_en: Public materials do not identify the current alternative; structurally it may
+    rely on manual review, log sampling, or generic testing, but the specific old workflow is inference.
+  usage_reason: 推断：相较人工抽查日志，Ollive AI 用 Decisions API 直接标记潜在违规，再用 Codex 测试修复，减少从发现问题到验证修复之间的手工环节；需要为代理责任留痕的保险与合规团队可能因此选择它。
+  usage_reason_en: 'Inference: compared with manual log sampling, Ollive AI uses the Decisions API to
+    flag potential violations and Codex to test fixes, cutting manual steps between detection and fix
+    verification; insurance and compliance teams needing an audit trail for agent liability may choose
+    it.'

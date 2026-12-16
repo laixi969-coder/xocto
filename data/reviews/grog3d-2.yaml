@@ -39,3 +39,45 @@
   usage_reason: 推断：它直接接收少量视角并生成完整场景，减少补拍或手工补全的一步；需要快速获得场景草稿的三维制作人员可能选择它。
   usage_reason_en: 'Inference: it takes a few views and generates a complete scene, removing a recapture
     or manual completion step; 3D creators who need a quick scene draft may choose it.'
+- id: req-full-grog3d-2-2026-12-16
+  project_slug: grog3d-2
+  level: full
+  reviewed_at: '2026-12-16T10:32:11Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 公开证据仅有项目标题与仓库星标，未出现任何关于稀疏视角重建痛点、旧替代或交付结果的产品事实，无法还原用户任务与不解决的后果。
+    evidence_ids:
+    - ev-ffb4dccedb2c15fd
+    - ev-ccf24e9ce11820da
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 grog3d 的官网定价、客户案例、公开部署文档及 issue/discussion，补足价值闸门证据。
+  market: ''
+  job: 三维内容制作人员在只有少量视角照片时，用 Grog3D 生成完整场景，供后续建模或内容制作使用。
+  job_en: 3D content creators use Grog3D to generate a complete scene from a few view images for subsequent
+    modeling or content production.
+  pain: 公开材料仅给出项目标题与仓库星标，未提供任何关于稀疏视角导致场景不完整、补拍或手工补全耗时的用户证据，痛点无法确认。
+  pain_en: The public material only provides the project title and repository stars, with no user evidence
+    about sparse views causing incomplete scenes or the time cost of recapturing or manual completion;
+    the pain cannot be confirmed.
+  current_alternative: 公开材料未说明制作人员当前如何绕过稀疏视角问题；无法确认是人工建模补全、采集更多视角，还是使用其他重建流程。
+  current_alternative_en: The public material does not describe how creators currently work around sparse
+    views; it is unknown whether they manually model the gaps, capture more views, or use other reconstruction
+    pipelines.
+  usage_reason: 公开材料未提供输入要求、生成结果或用户反馈，无法说明相较旧做法减少了哪一步负担，也无法判断哪类用户会在什么情况下选择它。
+  usage_reason_en: The public material provides no input requirements, generation results, or user feedback,
+    so it cannot explain which step is reduced compared with current practice or which users would choose
+    it in which situations.

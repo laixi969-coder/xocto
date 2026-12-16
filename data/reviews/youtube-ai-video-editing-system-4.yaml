@@ -42,3 +42,46 @@
     cut, creators skip clip-by-clip browsing and manual assembly, so they would choose it when footage
     volume is high and publishing cadence is tight; public material does not describe the actions, so
     this needs verification.'
+- id: req-full-youtube-ai-video-editing-system-4-2026-12-16
+  project_slug: youtube-ai-video-editing-system-4
+  level: full
+  reviewed_at: '2026-12-16T10:36:10Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它声称解决视频创作者整理大量原始素材、产出成片的需求，但公开材料只有一句定位和仓库星数，未说明具体剪辑动作、交付格式或用户痛点，无法确认刚性需求与确定性交付。
+    evidence_ids:
+    - ev-71929b568e0c7859
+    - ev-6f0ac3c408cf9215
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集该仓库 README 与 issue，确认其实际接收的素材类型、执行的剪辑动作和输出成片格式。
+  market: ''
+  job: 视频创作者在剪辑前面对大量原始素材，需要把素材整理成可发布的成片。
+  job_en: Video creators handling large volumes of raw footage before editing, needing to turn it into
+    publishable finished videos.
+  pain: 公开材料只给出“把原始素材塑造成精良故事”的定位，未说明素材筛选、粗剪或拼接中哪一步造成具体负担，也未给出用户抱怨或案例；痛点强度无法从公开事实确认。
+  pain_en: Public material only states the positioning of shaping raw footage into polished stories; it
+    does not identify which step—selection, rough cutting, or assembly—causes a concrete burden, nor provide
+    user complaints or cases, so pain intensity cannot be confirmed from public facts.
+  current_alternative: 公开材料未说明用户当前如何完成这项工作，也未说明它替代了剪辑软件手动粗剪、外包剪辑师还是其他 AI 剪辑工具。
+  current_alternative_en: Public materials do not state how users currently complete this job, nor whether
+    it replaces manual rough cutting in editing software, outsourcing to editors, or other AI editing
+    tools.
+  usage_reason: 推断：若该流程能自动筛出可用片段并生成粗剪，创作者可省去逐段浏览和手动拼接；但公开材料未披露任何具体剪辑动作或交付格式，无法确认它相较旧做法减少了哪一步负担，因此选择理由尚不成立。
+  usage_reason_en: 'Inference: if the workflow automatically selects usable clips and produces a rough
+    cut, creators would skip clip-by-clip browsing and manual assembly; however, public material discloses
+    no concrete editing actions or output format, so it cannot be confirmed which step of the old approach
+    it reduces, and the reason to choose it does not yet hold.'

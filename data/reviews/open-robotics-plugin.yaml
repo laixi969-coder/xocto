@@ -77,3 +77,55 @@
   usage_reason: 用户要完成的任务是：机器人工程师、控制与感知工程师；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: Robotics Engineers, Control & Perception Engineers Public materials do
     not yet explain why users choose this product over their existing approach.'
+- id: req-full-open-robotics-plugin-2026-12-16
+  project_slug: open-robotics-plugin
+  level: full
+  reviewed_at: '2026-12-16T10:34:03Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决机器人工程师在 AI 编码工具中调试仿真、感知规划与 sim2real 时缺少领域上下文、需反复手写提示词并人工核对参数的需求；不采用则输出易违反建模与控制约定。此为工作流结构推理，公开材料无量化痛点数据。
+    evidence_ids:
+    - ev-eb39b46ca34236ea
+    - ev-72deb8ccfa184635
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 286 升至 326，说明开发者社区持续关注并收藏，但星标只反映关注度，公开材料没有 issue、讨论或用户反馈证明目标工程师已将其留在调试工作流中。
+    evidence_ids:
+    - ev-eb39b46ca34236ea
+    - ev-72deb8ccfa184635
+  - gate: model
+    status: insufficient
+    reason: 项目为 Apache-2.0 开源插件，公开材料未见定价、赞助或企业采购路径；钱可能来自 to B 工具链集成或 to VC 生态叙事，这是判断而非已验证事实，存在仅靠关注度续命的风险。
+    evidence_ids:
+    - ev-eb39b46ca34236ea
+  - gate: truth
+    status: insufficient
+    reason: 插件改编自 google-deepmind/robotics-antigravity-plugin，但公开材料未展示技能文件的实际生成质量、可复现的仿真或 bring-up 交付结果，也未说明人工审核与安全边界如何界定。
+    evidence_ids:
+    - ev-eb39b46ca34236ea
+  next_validation: 追踪该仓库的 issue、discussion 与 README 使用示例，确认是否有机器人工程师报告实际用于仿真调试或 bring-up 并替代了手写提示词流程。
+  market: ''
+  job: 机器人工程师在调试 MuJoCo 仿真、感知与规划管线、sim2real 迁移或新机器人 bring-up 时，把项目仓库、仿真配置和报错交给 Claude Code、Cursor 等 AI
+    编码工具，希望按机器人领域规范生成可运行的脚本、参数与调试步骤。
+  job_en: Robotics engineers debugging MuJoCo simulation, perception/planning pipelines, sim2real transfer
+    or new-robot bring-up hand their repo, sim configs and error logs to Claude Code, Cursor and similar
+    AI coding tools, expecting domain-correct scripts, parameters and debugging steps.
+  pain: 通用编码助手缺少机器人领域上下文，容易给出不符合 MuJoCo 建模约定、控制频率或 sim2real 约束的代码，工程师需反复纠正提示词并人工核对参数；公开材料未给出该痛点的量化频率或代价，属结构推理。
+  pain_en: General coding assistants lack robotics domain context and tend to produce code that violates
+    MuJoCo modeling conventions, control rates or sim2real constraints, forcing engineers to repeatedly
+    correct prompts and manually check parameters; public materials give no quantified frequency or cost,
+    so this is structural inference.
+  current_alternative: 工程师目前靠手写提示词、自行查阅 MuJoCo 与机器人文档、复制社区示例脚本，或在 AI 工具里逐次粘贴领域规范来约束输出。
+  current_alternative_en: Engineers currently hand-write prompts, consult MuJoCo and robotics docs themselves,
+    copy community example scripts, or paste domain conventions into the AI tool each time to constrain
+    output.
+  usage_reason: 推断：相较每次手写提示词，插件把 MuJoCo、感知、规划、sim2real、bring-up 的结构化技能文件预置进 AI 编码工具，使模型直接按领域步骤生成脚本与参数，省去工程师逐次编写和粘贴领域约束这一步；在调试仿真或
+    bring-up 这类需要领域约定的场景下，机器人工程师更可能选择它。
+  usage_reason_en: 'Inference: instead of rewriting prompts each time, the plugin preloads structured
+    skill files for MuJoCo, perception, planning, sim2real and bring-up into the AI coding tool so the
+    model generates scripts and parameters along domain steps, removing the step of authoring and pasting
+    domain constraints; robotics engineers are more likely to pick it when debugging simulation or bring-up
+    work that depends on domain conventions.'

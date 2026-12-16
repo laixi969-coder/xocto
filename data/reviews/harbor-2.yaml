@@ -44,3 +44,43 @@
   usage_reason_en: 'Inference: harbor places context retention and action limits in the agent execution
     step, reducing repeated project briefings and after-the-fact blocking of out-of-scope edits; teams
     using coding agents continuously may choose it.'
+- id: req-full-harbor-2-2026-12-16
+  project_slug: harbor-2
+  level: full
+  reviewed_at: '2026-12-16T10:32:15Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开证据全部指向港口词典释义与 Harbor Freight 工具零售商，未出现任何编码代理、上下文记忆或操作护栏的产品事实，无法确认其解决的需求与痛点。
+    evidence_ids:
+    - ev-9df50e397715e469
+    - ev-907e15d2dacf6024
+    - ev-81067f797907319c
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 harbor 编码代理产品的官方仓库或官网文档，确认其记忆保存范围、护栏拦截规则与交付形式。
+  market: ''
+  job: 开发团队在编码代理跨会话修改代码时，希望保存项目上下文并限制代理操作，避免重复说明和越界修改。
+  job_en: Development teams want to retain project context and constrain coding-agent actions across sessions,
+    avoiding repeated instructions and out-of-scope edits.
+  pain: 公开证据未提供任何关于编码代理失忆或越界修改的用户痛点材料；现有证据仅解释“harbor”一词的词典与港口含义，无法支持该痛点存在。
+  pain_en: No public evidence documents user pain around coding-agent amnesia or out-of-scope edits; the
+    evidence only defines the word 'harbor' as a port or refuge, so the pain is unsupported.
+  current_alternative: 公开材料未提及开发者当前如何绕过该问题；无法确认是否存在重复粘贴说明或人工审查等替代行为。
+  current_alternative_en: Public materials do not describe how developers currently work around this problem;
+    no alternative behavior such as re-pasting instructions or manual review can be confirmed.
+  usage_reason: 由于没有任何产品文档、用户反馈或客户案例，无法说明用户为何会选择 harbor；现有证据与编码代理产品无关。
+  usage_reason_en: With no product documentation, user feedback, or customer cases, there is no basis
+    to explain why users would choose harbor; the available evidence is unrelated to coding-agent products.

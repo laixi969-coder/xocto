@@ -90,31 +90,31 @@
     <div class="product-story-grid">
       <article class="product-panel">
         <span class="field-k">使用场景</span>
-        <p class="product-lead">视频编辑、声音设计师</p>
-        <p>公开材料尚未说明用户目前如何完成这项工作、它实际替代了什么。</p>
-        <p>它试图减少完成这项任务时的摩擦；公开用户材料尚未说明不解决的具体代价、发生频率或后果。</p>
+        <p class="product-lead">视频编辑或声音设计师在完成粗剪后，把成片与一条参考音轨交给 ReelCue，需要得到与参考风格匹配、音效对齐画面切换点、对白与音乐电平平衡的完整音轨，再人工审核后导出。</p>
+        <p>公开材料未直接描述旧做法；按工作流结构推理，当前替代是人工在剪辑/DAW 软件中逐段挑选配乐、手动对齐音效并调整电平，或外包给声音设计师。</p>
+        <p>公开产品说明显示该任务涉及配乐匹配、逐帧音效对齐和对白/音乐电平平衡三类手工操作；结构推理上，这些步骤在粗剪后反复发生，逐帧对齐与电平平衡耗时且易出错，不解决则交付延迟或音画不同步。公开材料未给出用户抱怨或耗时量化。</p>
       </article>
       <article class="product-panel product-panel-call">
         <span class="field-k">xOcto 的判断</span>
-        <h3>问题已识别，需求强度未明</h3>
+        <h3>需求有依据</h3>
         <p>AI 正切入视频后期最后一公里——配乐、SFX 对齐与混音仍靠人工逐帧操作。切入：面向每周出 2–5 集的独立播客/短视频创作者，按集交付完整音轨，替代 DAW 手工或外包混音。</p>
       </article>
       <article class="product-panel">
         <span class="field-k">使用理由</span>
         <h3>为什么用户会选择它</h3>
-        <p>用户要完成的任务是：视频编辑、声音设计师；现有材料尚未说明，用户相较原有做法为什么会选择它。</p>
+        <p>推断：相较人工逐段挑选与对齐，ReelCue 以参考轨道为输入自动生成匹配配乐、把音效对齐到画面切换点并平衡对白与音乐电平，减少逐帧对齐和电平调整的手工步骤，因此时间紧、需要快速产出可审核音轨的剪辑师或小团队会在粗剪后选择它。</p>
       </article>
       <article class="product-panel product-panel-question">
         <span class="field-k">还不能轻易下结论的地方</span>
         <h3>真正值得继续追问的矛盾</h3>
-        <p>公开补证：追踪项目文档、issue 和 discussion，确认谁在何种强场景部署、替代了什么旧流程。</p>
+        <p>追踪 ReelCue 仓库的 issue、discussion 与 README 示例输出，确认是否有剪辑师/声音设计师公开报告实际部署场景、替代的旧流程及对齐/混音结果。</p>
       </article>
     </div>
 
     <div class="product-audiences">
       <div class="field field-take">
         <span class="field-k">如果你正在做这项工作</span>
-        <p><strong>值得拆解</strong>。用户要完成的任务是：视频编辑、声音设计师；现有材料尚未说明，用户相较原有做法为什么会选择它。</p>
+        <p><strong>值得试用</strong>。推断：相较人工逐段挑选与对齐，ReelCue 以参考轨道为输入自动生成匹配配乐、把音效对齐到画面切换点并平衡对白与音乐电平，减少逐帧对齐和电平调整的手工步骤，因此时间紧、需要快速产出可审核音轨的剪辑师或小团队会在粗剪后选择它。</p>
       </div>
       <div class="field">
         <span class="field-k">怎样切入 / 可以借走什么</span>
@@ -125,38 +125,47 @@
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>视频编辑或声音设计师完成粗剪后，将成片与参考轨道交给 ReelCue；AI 代理据此生成匹配配乐、逐帧对齐音效至画面切换点、自动平衡对白与音乐电平，输出完整音轨供人工审核后导出。</p></div>
-        <div><span class="field-k">工作流推理</span><p>用户要完成的任务是：视频编辑、声音设计师；现有材料尚未说明，用户相较原有做法为什么会选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>公开补证：追踪项目文档、issue 和 discussion，确认谁在何种强场景部署、替代了什么旧流程。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决粗剪后配乐匹配、音效逐帧对齐与对白/音乐电平平衡的需求；结构推理上这些步骤反复发生、手工耗时且不解决会导致音画不同步或交付延迟，产品以参考轨道为输入输出可审核音轨，交付闭环可确定。公开材料无用户抱怨或耗时量化，属结构推理。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较人工逐段挑选与对齐，ReelCue 以参考轨道为输入自动生成匹配配乐、把音效对齐到画面切换点并平衡对白与音乐电平，减少逐帧对齐和电平调整的手工步骤，因此时间紧、需要快速产出可审核音轨的剪辑师或小团队会在粗剪后选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 ReelCue 仓库的 issue、discussion 与 README 示例输出，确认是否有剪辑师/声音设计师公开报告实际部署场景、替代的旧流程及对齐/混音结果。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">01 · 价值</span>
-            <strong>证据不足</strong>
+            <strong>已有支持</strong>
           </div>
-          <p>产品主张帮助用户完成：“视频编辑或声音设计师完成粗剪后，将成片与参考轨道交给 ReelCue；AI 代理据此生成匹配配乐、逐帧对齐音效至画面切换点、自动平衡对白与音乐电平，输出完整音轨供人工审核后导出”。具体痛点强度与不采用代价尚未由用户证据核验。</p>
+          <p>它解决粗剪后配乐匹配、音效逐帧对齐与对白/音乐电平平衡的需求；结构推理上这些步骤反复发生、手工耗时且不解决会导致音画不同步或交付延迟，产品以参考轨道为输入输出可审核音轨，交付闭环可确定。公开材料无用户抱怨或耗时量化，属结构推理。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://reelcue.cashcash.dev/" target="_blank" rel="noopener">ReelCue · 2026-12-03 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">02 · 共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>已有采用或关注仍应记录，但不能替代痛点证据；公开代码仓库记录为 249 个收藏、36 个复刻；这说明社区注意到它，但不足以证明目标用户会持续使用或付费。</p>
+          <p>仓库收藏数从 218 升至 265，说明开发者社区持续关注，但收藏属关注度而非目标剪辑师/声音设计师的采用或持续使用证据；公开材料未见用户评价、案例或工作流留存记录。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://reelcue.cashcash.dev/" target="_blank" rel="noopener">ReelCue · 2026-12-03 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">03 · 模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>付费主体、定价与单位经济尚未核验；这是商业证据缺口，不反推问题不存在。</p>
+          <p>公开材料未披露定价、付费主体或单位经济；按产品形态推断可能来自 to B 剪辑团队/工作室或 to C 独立创作者订阅，但这是判断而非已验证事实，缺少付费路径证据。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://reelcue.cashcash.dev/" target="_blank" rel="noopener">ReelCue · 2026-12-03 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">04 · 求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>交付能否稳定发生、以及人工与安全边界，尚缺可复现的公开证据。</p>
+          <p>产品说明承诺参考引导配乐、逐帧对齐与对白感知混音，但公开材料缺少可复现的交付结果、对齐精度或人工审核边界的验证证据，承诺能否稳定兑现尚未核验。</p>
         </article>
       </div>
     </details>
@@ -179,7 +188,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-14。未发现仅限该覆盖范围。 · 2026-12-14</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-16。未发现仅限该覆盖范围。 · 2026-12-16</p>
       </div>
     </div>
   </section>
@@ -250,7 +259,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%88%9B%E4%BD%9C">
-        AI + 创作 共 430 个 →
+        AI + 创作 共 457 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -342,7 +351,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3609 个案例 · 178 份生意判断</span>
+    <span>3858 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-16</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

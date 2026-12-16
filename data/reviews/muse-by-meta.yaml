@@ -476,3 +476,53 @@
     20 brands to merge price checks, filtering and ordering into one conversational request, cutting app
     switching and repeated input, so convenience-seeking Indian consumers would choose it for party prep
     or travel; retention and payment paths are not yet public.'
+- id: req-full-muse-by-meta-2026-12-16
+  project_slug: muse-by-meta
+  level: full
+  reviewed_at: '2026-12-16T10:33:29Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决跨应用比价、筛选和下单的琐碎任务，痛点具体且旧行为明确；接入 UPI 与品牌使交付可执行，但实际完成率未公开，属工作流结构推理。
+    evidence_ids:
+    - ev-110fe7e7b1e28780
+    - ev-8d112b80ae09b4ea
+  - gate: consensus
+    status: insufficient
+    reason: 官方页面与平台页显示 Muse 已上线并接入品牌与 Stripe 支付，但缺少用户规模、复购或留存数据，无法判断是否形成持续使用。
+    evidence_ids:
+    - ev-110fe7e7b1e28780
+    - ev-8d112b80ae09b4ea
+  - gate: model
+    status: insufficient
+    reason: 平台页提到品牌可通过 connector 接入并借 Stripe Link 收款，暗示品牌侧付费路径，但未披露 Muse 自身收费或分成比例，买方与收入结构尚不明确。
+    evidence_ids:
+    - ev-8d112b80ae09b4ea
+  - gate: truth
+    status: insufficient
+    reason: 助手代下单涉及支付与履约，材料仅称在用户监督下执行，未披露失败处理、退款机制与人工边界，交付确定性缺少公开核验。
+    evidence_ids:
+    - ev-110fe7e7b1e28780
+    - ev-8d112b80ae09b4ea
+  next_validation: 追踪 Meta 官方 Muse 页面或平台文档中关于订单完成率、失败与退款处理、品牌侧收费或分成的公开说明。
+  market: ''
+  job: 印度 iOS 消费者在筹备聚会、婚礼季购物或周末出行时，需要跨食品杂货、零售、娱乐和旅行应用比价、筛选并下单，希望由一个助手代为完成这些步骤并保留人工确认。
+  job_en: Indian iOS consumers preparing a dinner party, wedding-season shopping or a weekend trip need
+    to compare prices, filter options and place orders across grocery, retail, entertainment and travel
+    apps, and want one assistant to carry those steps out with human confirmation.
+  pain: 跨应用切换、比价和筛选选项耗时且容易遗漏，用户要么逐个应用手动操作，要么放弃比较直接下单；公开材料未提供用户抱怨或采用数据，痛点强度属工作流结构推理。
+  pain_en: Switching between apps, comparing prices and filtering options is time-consuming and error-prone,
+    so users either operate each app manually or skip comparison and order directly; public material offers
+    no user complaints or adoption data, so pain intensity is a workflow-structure inference.
+  current_alternative: 用户自己在多个消费应用间手动搜索、比价和下单，或使用各品牌自有应用与客服；公开材料未描述其他助手类替代方案的实际使用情况。
+  current_alternative_en: Users manually search, compare and order across multiple consumer apps, or use
+    each brand's own app and customer service; public material does not describe actual use of other assistant-type
+    alternatives.
+  usage_reason: 推断：相较逐个应用手动操作，Muse 通过接入 UPI 和约 20 个消费零售品牌，把比价、筛选和下单合并为一次对话式请求并在用户监督下执行，减少切换应用和重复输入的步骤，因此怕麻烦、想省时间的印度消费者会在筹备聚会或出行时选择它；实际留存与付费路径尚未公开。
+  usage_reason_en: 'Inference: compared with manual app-by-app operation, Muse connects to UPI and roughly
+    20 consumer retail brands to merge price checks, filtering and ordering into one conversational request
+    executed under user supervision, cutting app switching and repeated input, so convenience-seeking
+    Indian consumers would choose it for party prep or travel; retention and payment paths are not yet
+    public.'

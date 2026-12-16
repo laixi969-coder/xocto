@@ -41,3 +41,44 @@
     project-specific icons, a banner, and a before/after video directly inside the development environment,
     removing tool switching and waiting for design delivery; but public feedback on output quality and
     manual rework is absent.'
+- id: req-full-limora-unslop-2026-12-16
+  project_slug: limora-unslop
+  level: full
+  reviewed_at: '2026-12-16T10:32:48Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它解决上线前缺专属图标、横幅与对比视频的问题，但公开材料只有功能描述和星标增长，没有用户反馈或案例证明该痛点刚性；通用模板与外包已能覆盖，缺少它也可上线，属锦上添花而非刚性需求。
+    evidence_ids:
+    - ev-6a461f0b175cd616
+    - ev-7feb8d19c19c64d0
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集该 skill 仓库 issue 或讨论区中用户对生成素材质量、人工返工比例与 Limora AI 收费方式的公开反馈。
+  market: ''
+  job: 独立开发者或小团队在项目上线前，需要为项目准备专属图标和横幅，并制作可分享的前后对比视频用于发布宣传。
+  job_en: Independent developers or small teams preparing a project for launch need custom icons and a
+    banner, plus a shareable before/after video for promotion.
+  pain: 项目上线前缺少专属视觉素材，临时找设计师成本高、周期长，用通用模板又显得千篇一律。
+  pain_en: Projects lack custom visual assets before launch; hiring a designer ad hoc is costly and slow,
+    while generic templates look interchangeable.
+  current_alternative: 旧做法是使用通用图标库和模板、自己用设计工具拼凑，或临时外包设计师制作图标与宣传素材。
+  current_alternative_en: Existing alternatives include using generic icon libraries and templates, assembling
+    assets manually in design tools, or outsourcing icons and promotional materials to a designer.
+  usage_reason: 推断：相较手动找模板或外包，该 skill 在开发环境内直接生成项目专属图标、横幅和前后对比视频，省去跨工具切换与等待设计交付的步骤；但生成质量与是否需要人工返工尚无公开反馈。
+  usage_reason_en: 'Inference: compared with hunting for templates or outsourcing, this skill generates
+    project-specific icons, a banner, and a before/after video directly inside the development environment,
+    removing tool switching and waiting for design delivery; but public feedback on output quality and
+    manual rework is absent.'

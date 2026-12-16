@@ -42,3 +42,50 @@
     turns reconnaissance, vulnerability discovery, and fix prioritization into a self-service flow, reducing
     the steps a development team must organize after updates; small teams without dedicated security staff
     would choose it before launch.'
+- id: req-full-safeai-2026-12-16
+  project_slug: safeai
+  level: full
+  reviewed_at: '2026-12-16T10:34:54Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发团队在上线前从外部攻击者视角检查自有应用和 API、并排出修复优先级的需求；旧做法是外包渗透测试或手工扫描，痛点和交付目标清楚，但痛点强度属工作流结构推理。
+    evidence_ids:
+    - ev-e41d1d4ef5272466
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库约 122 星，只能说明有关注度，缺少用户反馈、issue 讨论或客户案例证明团队已把它用于实际审计。
+    evidence_ids:
+    - ev-e41d1d4ef5272466
+    - ev-b0ce070138699dca
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径；可能由开发团队自用或企业采购支持，但这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-e41d1d4ef5272466
+  - gate: truth
+    status: insufficient
+    reason: 仓库描述未说明扫描授权边界、误报控制和报告可复现性，安全审计的确定性交付仍需核验。
+    evidence_ids:
+    - ev-e41d1d4ef5272466
+  next_validation: 收集该仓库的 issue、讨论或示例报告，核验其扫描范围、误报控制与修复报告的可复现性。
+  market: ''
+  job: 开发团队在上线前或版本更新后，把自有 Web 应用和 API 交给外部视角的 AI 代理做侦察与漏洞发现，并拿到按优先级排序的修复清单，再由人工确认后修复。
+  job_en: Before launch or after a release, a development team hands its own web apps and APIs to an external-perspective
+    AI agent for reconnaissance and vulnerability discovery, then receives a prioritized fix list to confirm
+    and remediate manually.
+  pain: 专职渗透测试排期慢、按次收费高，开发团队自身又缺少系统化的外部攻击者视角检查，版本更新后容易漏掉明显漏洞；公开材料只给出产品定位，痛点强度属于工作流结构推理。
+  pain_en: Dedicated penetration testing is slow to schedule and costly per engagement, and development
+    teams lack systematic external-attacker-perspective checks, so obvious vulnerabilities can slip through
+    after updates; the public material only states the product positioning, so pain intensity is a workflow-structure
+    inference.
+  current_alternative: 外包渗透测试、商业漏洞扫描器，或开发人员手工用命令行工具逐项检查。
+  current_alternative_en: Outsourced penetration testing, commercial vulnerability scanners, or developers
+    manually checking with command-line tools.
+  usage_reason: 推断：相较等待外包排期或手工逐项检查，SAFEAI 把侦察、漏洞发现和修复优先级整理成一次可自助触发的流程，减少开发团队在版本更新后自行组织检查的步骤，因此缺少安全专职人员的中小团队会在上线前选择它。
+  usage_reason_en: 'Inference: compared with waiting for outsourced scheduling or manual checks, SAFEAI
+    turns reconnaissance, vulnerability discovery, and fix prioritization into a self-service flow, reducing
+    the steps a team must organize after updates; small teams without dedicated security staff would choose
+    it before launch.'

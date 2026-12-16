@@ -37,3 +37,47 @@
   usage_reason_en: 'Inference: if GoAI proactively pushes relevant document summaries, employees can skip
     step-by-step searching and filtering, so they may choose it when looking up cross-system materials;
     actual triggering and accuracy are unverified.'
+- id: req-full-gosearch-goai-proactive-intelligence-2026-12-16
+  project_slug: gosearch-goai-proactive-intelligence
+  level: full
+  reviewed_at: '2026-12-16T10:32:04Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决企业员工跨系统查找内部资料的需求，痛点是手动检索、筛选与拼接信息；公开材料仅有产品定位，交付细节未披露，故为工作流结构推理而非用户采用证据。
+    evidence_ids:
+    - ev-b5352a0fd68955be
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 公开资料 产品定位描述，缺少客户案例、使用反馈或公开采用数据，无法判断该场景是否已被企业用户接受。
+    evidence_ids:
+    - ev-b5352a0fd68955be
+  - gate: model
+    status: insufficient
+    reason: 未披露定价页、买方角色或付费路径，收入来自企业订阅还是其他方式属推断，不是已验证事实。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 未说明接入哪些数据源、如何触发主动汇总以及人工确认边界，承诺能否确定性交付无法核验。
+    evidence_ids: []
+  next_validation: 收集 GoSearch 官网定价页与客户案例，确认 GoAI 的数据源接入方式、触发机制与付费模式。
+  market: ''
+  job: 企业员工在需要跨系统查找内部资料（如制度、项目文档、历史决策）时，打开 GoSearch 的 GoAI，由助手汇总相关文档并提示下一步动作，以完成一次具体的查询或决策准备任务。
+  job_en: Enterprise employees who need to look up internal materials across systems (policies, project
+    docs, past decisions) open GoSearch's GoAI to have an assistant summarize relevant documents and suggest
+    next actions, completing a specific lookup or decision-prep task.
+  pain: 公开材料仅给出产品定位“面向企业的主动式 AI 助手”，未直接陈述用户痛点；按工作流结构推理，内部资料分散在多个系统，员工需自行关键词检索、逐条筛选并拼接信息，容易遗漏或重复查找。
+  pain_en: Public materials only state the positioning 'proactive AI assistant built for the enterprise'
+    and do not directly document user pain; by workflow-structure inference, internal materials are scattered
+    across systems, so employees must keyword-search, filter item by item and stitch information together,
+    risking omissions and repeated lookups.
+  current_alternative: 员工使用企业搜索框或关键词检索，或直接向同事询问、翻找共享盘与聊天记录。
+  current_alternative_en: Employees use enterprise search boxes or keyword search, or ask colleagues directly
+    and dig through shared drives and chat history.
+  usage_reason: 推断：相较逐条关键词检索，若 GoAI 能主动汇总相关文档并给出下一步动作，员工可省去筛选与拼接这一步，因此在跨系统查找资料、需要快速形成结论时可能选择它；实际触发机制与汇总准确性尚未核验。
+  usage_reason_en: 'Inference: compared with item-by-item keyword search, if GoAI proactively summarizes
+    relevant documents and suggests next actions, employees skip the filtering-and-stitching step, so
+    they may choose it when looking up cross-system materials and needing a quick conclusion; actual triggering
+    and summary accuracy are unverified.'

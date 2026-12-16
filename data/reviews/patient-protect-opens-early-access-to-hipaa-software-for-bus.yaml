@@ -40,3 +40,45 @@
   usage_reason_en: 'Inference: the software consolidates scattered materials into one assessment flow
     and produces records, cutting manual cross-checking and record-keeping for small business associates
     without dedicated compliance teams.'
+- id: req-full-patient-protect-opens-early-access-to-hipaa-software-for-bus-2026-12-16
+  project_slug: patient-protect-opens-early-access-to-hipaa-software-for-bus
+  level: full
+  reviewed_at: '2026-12-16T10:34:17Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决业务关联方核对 HIPAA 义务并留痕的任务，但公开证据只有“patient”词条释义与 AI 通用定义，既无痛点也无旧流程描述，需求结构无法从证据还原。
+    evidence_ids:
+    - ev-3040c9ae77d96918
+    - ev-cc4d735d4d6df6d9
+    - ev-f773ed96dff308b6
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 Patient Protect 的官网定价、客户案例、公开部署文档及 issue/discussion，补足价值闸门证据。
+  market: ''
+  job: 医疗业务关联方的合规负责人在签署患者数据相关合同或接受审计时，需要评估 HIPAA 义务并留存可核查记录。
+  job_en: Compliance leads at healthcare business associates need to assess HIPAA obligations and keep
+    verifiable records when signing patient-data contracts or facing audits.
+  pain: 公开材料未提供任何关于 HIPAA 合规核对耗时、易漏或审计压力的用户证据；现有证据仅为“patient”词条释义与 AI 通用定义，无法支持痛点强度。
+  pain_en: No public evidence shows the time cost, error risk or audit pressure of HIPAA checks; the only
+    evidence is dictionary definitions of 'patient' and generic AI definitions, which cannot support pain
+    intensity.
+  current_alternative: 公开材料未描述业务关联方当前的替代做法（如人工审阅、外部律所或既有合规平台），无法确认旧流程形态。
+  current_alternative_en: Public materials do not describe how business associates currently handle this
+    (manual review, outside counsel or existing compliance platforms), so the old workflow cannot be confirmed.
+  usage_reason: 推断：若产品能把分散的合同与审计材料集中到一次评估流程并生成留痕，可减少人工逐项比对；但产品具体动作与交付形式均无公开证据，选择理由无法成立。
+  usage_reason_en: 'Inference: if the product consolidated scattered contract and audit materials into
+    one assessment flow with records, it could cut manual cross-checking; but no public evidence describes
+    its actions or deliverables, so the choice rationale cannot stand.'

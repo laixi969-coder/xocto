@@ -113,3 +113,45 @@
   usage_reason: 用户要完成的任务是：短视频创作者、品牌营销团队、独立内容工作室；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: short-form video creators, brand marketing teams, independent content
     studios Public materials do not yet explain why users choose this product over their existing approach.'
+- id: req-full-machinas-ugc-studio-2026-12-16
+  project_slug: machinas-ugc-studio
+  level: full
+  reviewed_at: '2026-12-16T10:33:01Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决批量产出 UGC 短视频时的拆解、脚本与剪辑负担，但公开证据全部指向同名键盘品牌与汽车制造公司，与该项目无关，没有任何材料说明用户任务、痛点强度或旧替代方式。
+    evidence_ids:
+    - ev-5dc2cd08c912e964
+    - ev-cfb225a90e4c009d
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该项目的公开代码仓库（README、issue、discussion）与官网文档，确认其真实产品页面、目标用户场景与旧流程替代记录。
+  market: ''
+  job: 品牌营销团队或独立内容工作室在需要批量产出短视频素材时，把已有原始素材交给本地工具，完成拆解、脚本撰写与剪辑，得到可发布的 UGC 成片。
+  job_en: Brand marketing teams or independent content studios that need to produce short-form video at
+    volume hand existing raw footage to a local tool to complete teardown, scripting and montage, and
+    obtain publishable UGC cuts.
+  pain: 公开材料只给出产品功能描述，没有任何用户反馈、案例或旧流程记录说明批量出片时的具体摩擦、发生频率或不采用代价；产品能力本身不能充当痛点证据。
+  pain_en: Public materials only describe product features; no user feedback, case or old-workflow record
+    shows the specific friction, frequency or cost of not solving batch video production. Product capability
+    is not pain evidence.
+  current_alternative: 公开材料未说明用户目前如何完成这项工作，也未说明它实际替代了哪一步旧做法（如外包剪辑、模板工具或云端生成服务）。
+  current_alternative_en: Public materials do not show how users complete this job today or which prior
+    step it replaces, such as outsourced editing, template tools or cloud generation services.
+  usage_reason: 推断：本地运行可避免素材上传云端，四个代理技能把拆解到剪辑串成一条链，可能减少在多个工具间搬运素材的步骤；但缺少用户反馈或案例支持这一动机，无法确认哪类用户会因此选择它。
+  usage_reason_en: 'Inference: local execution avoids uploading footage to the cloud and four agent skills
+    chain teardown to montage, potentially cutting the step of moving assets between tools; but no user
+    feedback or case supports this motive, so which users would choose it remains unconfirmed.'

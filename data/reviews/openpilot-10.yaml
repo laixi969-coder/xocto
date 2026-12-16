@@ -39,3 +39,54 @@
   usage_reason_en: 'Inference: openpilot directly controls steering and acceleration from camera and sensor
     data, letting owners of some models obtain assisted driving without relying on high-end factory options,
     so they would choose it for long-distance or commuting drives.'
+- id: req-full-openpilot-10-2026-12-16
+  project_slug: openpilot-10
+  level: full
+  reviewed_at: '2026-12-16T10:34:09Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决长途驾驶中持续控制车道与车距的疲劳问题，替代原厂辅助驾驶或纯人工驾驶；公开材料说明其执行自适应巡航与车道居中并覆盖 325+ 车型，价值结构成立，但用户疲劳痛点强度部分属于结构推理。
+    evidence_ids:
+    - ev-8a01c65d7ce30b7f
+    - ev-e2174e4e0397da91
+  - gate: consensus
+    status: supported
+    reason: 公开材料显示 openpilot 已有超过 30,000 名用户、累计行驶超过 4.02 亿英里，并支持 325+ 车型，说明用户已实际采用并持续使用；但材料未提供用户评价或满意度反馈，共识强度仍有限。
+    evidence_ids:
+    - ev-e2174e4e0397da91
+    - ev-5f78d585ac53a1eb
+  - gate: model
+    status: supported
+    reason: 公开材料说明 openpilot 需与后装 comma.ai 硬件配对使用，商业路径可能来自硬件销售；但材料未披露硬件价格、软件收费或企业支持收入，付费路径属于推断而非已验证事实。
+    evidence_ids:
+    - ev-e2174e4e0397da91
+    - ev-8a01c65d7ce30b7f
+  - gate: truth
+    status: challenged
+    reason: 公开材料说明 openpilot 执行自适应巡航与车道居中，但未提供安全边界、人工接管要求、事故记录或 1.0 版本交付细节；辅助驾驶涉及安全，承诺能否确定交付尚未核验。
+    evidence_ids:
+    - ev-8a01c65d7ce30b7f
+    - ev-e2174e4e0397da91
+  next_validation: 收集 openpilot 官方发布说明、支持车型列表与安全文档，核验功能范围、人工接管边界和交付方式。
+  market: ''
+  job: 车主在长途或通勤驾驶中，处理车辆转向与加减速控制，以完成辅助驾驶任务；openpilot 通过后装硬件接收摄像头与传感器数据，执行自适应巡航与车道居中。
+  job_en: Vehicle owners handling steering and acceleration control during long-distance or commuting
+    drives to complete assisted-driving tasks; openpilot uses aftermarket hardware to receive camera and
+    sensor data and perform adaptive cruise control and lane centering.
+  pain: 长时间驾驶需要持续保持车道和车距，容易疲劳；原厂辅助驾驶功能往往受车型和价格限制。公开材料支持 openpilot 替代原厂 ADAS 并覆盖 325+ 车型，但未提供用户疲劳抱怨的直接证据，痛点强度部分属于结构推理。
+  pain_en: Long drives require sustained lane and distance control and cause fatigue; factory driver-assistance
+    features are often limited by vehicle model and price. Public material supports that openpilot replaces
+    factory ADAS and covers 325+ car models, but provides no direct evidence of user fatigue complaints,
+    so pain intensity is partly a structural inference.
+  current_alternative: 使用原厂驾驶辅助功能，或完全人工驾驶；公开材料说明 openpilot 与后装 comma.ai 硬件配对后可替代车辆原厂 ADAS。
+  current_alternative_en: Using factory driver-assistance features or driving entirely manually; public
+    material states that openpilot paired with aftermarket comma.ai hardware replaces factory ADAS in
+    vehicles.
+  usage_reason: 推断：相较依赖原厂高配或纯人工驾驶，openpilot 通过后装硬件和开源软件在 325+ 车型上执行自适应巡航与车道居中，让受车型或价格限制的车主获得辅助驾驶；公开材料未提供用户选择动机的直接反馈。
+  usage_reason_en: 'Inference: compared with relying on high-end factory options or manual driving, openpilot
+    performs adaptive cruise control and lane centering on 325+ car models through aftermarket hardware
+    and open-source software, letting owners limited by model or price obtain assisted driving; public
+    material provides no direct user feedback on motivation.'

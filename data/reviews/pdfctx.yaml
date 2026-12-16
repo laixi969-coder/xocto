@@ -42,3 +42,48 @@
   usage_reason_en: 'Inference: pdfctx avoids LLM calls at indexing and offers about 50 ms search through
     a local MCP server, reducing indexing cost and wait time; developers who need local deployment and
     low-latency retrieval would choose it.'
+- id: req-full-pdfctx-2026-12-16
+  project_slug: pdfctx
+  level: full
+  reviewed_at: '2026-12-16T10:34:20Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 AI 代理从多格式财务文档中检索可引用证据的需求，痛点是大模型索引成本高、全文读取易漏证据；这是基于产品说明的工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-b94d2f984a06bd70
+    - ev-2d066b3e82d79758
+  - gate: consensus
+    status: insufficient
+    reason: 仓库关注度从 208 升至 366 再升至 563，说明有开发者关注，但缺少持续使用、客户采用或公开评价证据，无法确认已进入工作流。
+    evidence_ids:
+    - ev-b94d2f984a06bd70
+    - ev-2d066b3e82d79758
+    - ev-66483667a60903d7
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径；本地部署可降低索引成本，但收入可能来自 to B 支持或 to VC 融资，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-b94d2f984a06bd70
+  - gate: truth
+    status: insufficient
+    reason: 97% 准确率和约 50 毫秒检索来自项目自述，测试口径、人工确认边界和交付稳定性仍待核验。
+    evidence_ids:
+    - ev-b94d2f984a06bd70
+  next_validation: 收集 pdfctx 仓库中的 FinanceBench 复现实验说明或 issue 讨论，核对 97% 准确率的测试口径与本地部署要求。
+  market: ''
+  job: 开发者在为 AI 代理接入财务文档时，需要从 PDF、Word、PowerPoint 和 HTML 中检索可引用的证据，供代理在问答或分析中定位原文。
+  job_en: Developers integrating financial documents into AI agents need to retrieve citable evidence
+    from PDF, Word, PowerPoint and HTML so the agent can ground answers in source text.
+  pain: 财务文档格式多、页数长，代理直接读取全文成本高且容易漏掉关键证据；索引阶段调用大模型还会增加费用和延迟。
+  pain_en: Financial documents span many formats and long page counts; letting agents read full text is
+    costly and can miss key evidence, while LLM-based indexing adds expense and latency.
+  current_alternative: 常见做法是使用向量数据库或 PageIndex 等文档检索方案，索引阶段往往需要调用大模型。
+  current_alternative_en: Common alternatives are vector databases or document-retrieval systems such
+    as PageIndex, whose indexing often requires LLM calls.
+  usage_reason: 推断：相较需要大模型索引的旧方案，pdfctx 在索引阶段不调用大模型，并以本地 MCP 服务提供约 50 毫秒检索，减少索引费用和等待；需要本地部署、重视检索延迟的开发者会因此选择它。
+  usage_reason_en: 'Inference: compared with LLM-indexed alternatives, pdfctx avoids LLM calls at indexing
+    and offers about 50 ms search through a local MCP server, cutting indexing cost and wait time; developers
+    who need local deployment and low-latency retrieval would choose it.'

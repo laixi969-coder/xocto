@@ -39,3 +39,46 @@
   usage_reason: 无法判断用户为何选择它：材料未说明它相较 OpenAI Skydive 减少了哪一步负担或改善了哪项可核对结果，仅给出体积和语言。
   usage_reason_en: 'Why users would choose it cannot be judged: the material does not show which step
     it removes versus OpenAI Skydive or which checkable result it improves, giving only size and language.'
+- id: req-full-deskdive-2026-12-16
+  project_slug: deskdive
+  level: full
+  reviewed_at: '2026-12-16T10:31:02Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它解决什么需求、什么痛点均未说明，仅知是 16.3 MB 的 Rust 替代品并可接入编码代理，无法还原旧工作流、输入与交付结果。
+    evidence_ids:
+    - ev-c250c9138cee33ca
+    - ev-4a727c52f09d2023
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 DeskDive 仓库 README 与发布说明，确认其输入、执行动作、交付结果及与 OpenAI Skydive 的具体差异。
+  market: ''
+  job: 公开材料未说明谁会在什么情况下打开 DeskDive、处理什么材料、完成什么任务；仅知它是 16.3 MB 的 Rust 开源替代品，可接入 Claude Code、Codex、Cursor
+    等编码代理。
+  job_en: Public material does not state who opens DeskDive, in what situation, what material it handles,
+    or what task it completes; it is only described as a 16.3 MB Rust open-source alternative connectable
+    to Claude Code, Codex, and Cursor coding agents.
+  pain: 材料只称其为 OpenAI Skydive 的替代品，并强调单二进制、无 Electron/Chromium 外壳，未说明替代的是哪一步旧工作、该步骤为何痛苦或代价高。
+  pain_en: The material only calls it an alternative to OpenAI Skydive and stresses a single binary with
+    no Electron/Chromium shell, without identifying which old step it replaces or why that step is painful
+    or costly.
+  current_alternative: 候选材料指向 OpenAI Skydive 作为被替代对象，但未描述用户当前如何使用它、遇到什么限制或如何绕过。
+  current_alternative_en: The candidate points to OpenAI Skydive as the incumbent but does not describe
+    how users currently use it, what limits they hit, or how they work around it.
+  usage_reason: 无法判断用户为何选择它：材料未说明相较 OpenAI Skydive 减少了哪一步负担或改善了哪项可核对结果，仅给出体积、语言和接入方式。
+  usage_reason_en: 'Why users would choose it cannot be judged: the material does not show which step
+    it removes versus OpenAI Skydive or which checkable result it improves, giving only size, language,
+    and connection method.'

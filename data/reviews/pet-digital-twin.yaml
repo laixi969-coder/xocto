@@ -79,3 +79,47 @@
   usage_reason: 用户要完成的任务是：宠物主人；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: pet owners Public materials do not yet explain why users choose this
     product over their existing approach.'
+- id: req-full-pet-digital-twin-2026-12-16
+  project_slug: pet-digital-twin
+  level: full
+  reviewed_at: '2026-12-16T10:34:28Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它解决的是把自家猫狗照片变成桌面像素形象并观察其自主活动的娱乐需求，但公开材料只有功能描述与仓库收藏数，没有用户痛点、频率或不采用代价；结构上属于没有也行、新奇驱动的可选娱乐，价值关不成立。
+    evidence_ids:
+    - ev-281c7cbdaf3981c4
+    - ev-7e6679e328c22700
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该项目 公开代码仓库 仓库的 README、issue 与 discussion，查看是否有宠物主人报告实际使用场景、替代的旧做法或持续使用反馈。
+  market: ''
+  job: 宠物主人在 Windows 桌面上处理自己猫狗的真实照片，希望得到一个以自家宠物为原型的像素动画形象，并观察它在桌面上持续自主活动。
+  job_en: Pet owners on Windows take real photos of their cats or dogs and want a pixel-animated likeness
+    of their own pet that keeps living autonomously on the desktop.
+  pain: 公开材料只说明产品能生成像素动画与桌面自主生活客户端，未给出宠物主人对现有桌面宠物或静态宠物图片的具体不满、发生频率或不采用后果；从任务结构看，这更像可选娱乐，而非刚性痛点。
+  pain_en: Public materials only describe pixel animation generation and an autonomous desktop client;
+    they give no evidence of pet owners' specific dissatisfaction with existing desktop pets or static
+    pet images, its frequency, or the cost of not adopting it. Structurally this reads as optional entertainment
+    rather than a rigid pain.
+  current_alternative: 公开材料未说明用户目前如何完成这项工作；可观察的旧做法是使用现成桌面宠物软件、静态宠物照片或壁纸，但项目未记录用户实际替代了什么。
+  current_alternative_en: Public materials do not say how users complete this job today; observable alternatives
+    are off-the-shelf desktop pet software, static pet photos, or wallpapers, but the project does not
+    record what users actually replace.
+  usage_reason: 推断：用户可能因“自家宠物照片变成会活动的像素形象”这一情感与新奇点而试用，但公开材料没有用户反馈或案例说明它相较现成桌面宠物减少了哪一步负担或改善了哪项可核对结果，因此选择理由停留在想象层。
+  usage_reason_en: 'Inference: users might try it for the emotional novelty of turning their own pet''s
+    photo into an animated pixel likeness, but no public feedback or case shows which step it removes
+    versus existing desktop pets or which checkable outcome it improves, so the reason to choose it stays
+    at the imagination stage.'

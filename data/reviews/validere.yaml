@@ -40,3 +40,55 @@
   usage_reason: 材料只有“环境运营软件”一句描述，无法说明它相较旧做法减少了哪一步负担，也无法判断哪类用户会因什么具体结果选择它。
   usage_reason_en: The material only says environmental operations software, so it cannot show which step
     it removes versus current practice or why a specific user would choose it for a concrete result.
+- id: req-full-validere-2026-12-16
+  project_slug: validere
+  level: full
+  reviewed_at: '2026-12-16T10:35:46Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决油气环境团队在披露周期内汇总多源排放数据、完成核算并产出可核查合规报告的需求；痛点是数据分散、人工计算易错、报告难追溯。公开产品说明已给出输入（排放数据）、动作（自动核算、工作流自动化）与交付（监管与自愿报告），属工作流结构推理，非用户采用证据。
+    evidence_ids:
+    - ev-3f20ac8f472fbed2
+    - ev-a6b0e1820c785e13
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有产品定位与功能描述，没有客户案例、用户评价或采用规模，无法判断环境团队是否已把它纳入报告流程；产品能力说明不能当作共识证据。
+    evidence_ids:
+    - ev-3f20ac8f472fbed2
+    - ev-a6b0e1820c785e13
+  - gate: model
+    status: insufficient
+    reason: 材料未披露定价、合同结构或采购方；按任务结构推断买方应是油气企业的环境合规或运营部门（to B），但这是判断而非已验证事实，缺少付费路径的公开证据。
+    evidence_ids:
+    - ev-3f20ac8f472fbed2
+  - gate: truth
+    status: insufficient
+    reason: 产品说明提到集成 AI 与工作流自动化，但未说明 AI 具体参与哪一步、核算结果如何校验、人工复核边界在哪；交付确定性无法从公开材料核对。
+    evidence_ids:
+    - ev-3f20ac8f472fbed2
+    - ev-a6b0e1820c785e13
+  next_validation: 收集 Validere 官网客户案例或部署文档，确认其排放核算的具体输入、AI 参与环节、报告交付物与人工复核边界。
+  market: ''
+  job: 油气企业的环境与运营团队在季度或年度披露周期内，需要把分散在多个站点和系统中的温室气体活动数据、排放因子与合规记录汇总起来，完成核算并产出可提交给监管机构或自愿披露框架的排放报告。
+  job_en: Environmental and operations teams at oil & gas companies, during quarterly or annual disclosure
+    cycles, must consolidate greenhouse gas activity data, emission factors, and compliance records scattered
+    across sites and systems, run the calculations, and produce emissions reports submittable to regulators
+    or voluntary disclosure frameworks.
+  pain: 公开材料显示产品要解决的是排放数据分散、核算需人工完成、监管与自愿披露报告难以从受治理的数据中生成；即数据来源多、计算口径易错、报告可追溯性差。这是从产品说明反推的任务痛点，材料未给出用户原话或量化损失。
+  pain_en: The public material indicates the product addresses fragmented emissions data, manual calculation,
+    and difficulty producing regulatory and voluntary reports from governed data — i.e., many sources,
+    error-prone calculation bases, and weak report traceability. This pain is inferred from the product
+    description; the material gives no user quotes or quantified loss.
+  current_alternative: 材料未列出具体替代品；按任务结构推断，旧做法是电子表格加人工汇总核算，或使用通用环境管理系统分别处理合规与报告，再手工拼接披露文件。
+  current_alternative_en: The material names no specific alternative; by task structure, the old practice
+    is spreadsheets plus manual consolidation and calculation, or general environmental management systems
+    handling compliance and reporting separately with manual stitching of disclosure documents.
+  usage_reason: 推断：相较表格人工汇总，产品把多源排放数据集中到受治理的数据层，自动完成核算并直接支撑监管与自愿报告，减少的是手工取数、重复计算和报告口径对不上的环节；因此处于强制披露周期、数据源分散的油气环境团队会在报告季选择它。
+  usage_reason_en: 'Inference: versus manual spreadsheet consolidation, the product centralizes multi-source
+    emissions data in a governed layer, automates calculations, and directly supports regulatory and voluntary
+    reporting, removing manual data pulls, repeated calculation, and mismatched reporting bases; oil &
+    gas environmental teams facing mandatory disclosure cycles with dispersed data sources would therefore
+    choose it in reporting season.'

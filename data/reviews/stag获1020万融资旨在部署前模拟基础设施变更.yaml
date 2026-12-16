@@ -40,3 +40,44 @@
   usage_reason_en: 'Inference: Stag simulates infrastructure changes before deployment so engineers can
     see impact before rollout, reducing the step of discovering problems and rolling back after launch,
     which may lead change-heavy platform teams to choose it.'
+- id: req-full-stag获1020万融资旨在部署前模拟基础设施变更-2026-12-16
+  project_slug: stag获1020万融资旨在部署前模拟基础设施变更
+  level: full
+  reviewed_at: '2026-12-16T10:35:22Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决基础设施变更上线前难以预演影响的问题，但公开证据中没有一条指向 Stag 产品本身：官网链接是男装品牌，其余为股票行情、AI 通识页与检索占位，无法还原输入、动作与交付，痛点与替代方式均无依据。
+    evidence_ids:
+    - ev-a2985c3372b77a4b
+    - ev-906c9d07f8cfed46
+    - ev-a36d7194b8ed3452
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Stag 官方产品页或文档（含模拟的基础设施类型、输入方式、输出报告与定价），并核对融资报道原文以确认产品归属。
+  market: ''
+  job: 平台工程师在基础设施变更上线前，用 Stag 模拟改动并查看影响，再决定是否部署。
+  job_en: Platform engineers use Stag to simulate infrastructure changes before rollout, review the impact,
+    and then decide whether to deploy.
+  pain: 公开材料未提供任何关于该痛点的用户证据：没有客户反馈、issue、案例或使用描述，只有候选摘要中的一句任务描述。
+  pain_en: 'No user-side evidence of the pain is available: no customer feedback, issues, cases, or usage
+    descriptions, only a one-line task description in the candidate summary.'
+  current_alternative: 公开材料未提及现有替代方式；预发环境、人工评审、上线后回滚等只是行业常识，不是本项目证据。
+  current_alternative_en: No current alternative is documented in the public material; staging environments,
+    manual review, or post-deployment rollback are industry common sense, not project evidence.
+  usage_reason: 无法说明用户为何选择它：现有证据中没有产品能力、输入材料或交付结果的描述，无法与旧做法形成可核对的因果对比。
+  usage_reason_en: 'No reason for adoption can be stated: the evidence contains no description of product
+    capability, inputs, or deliverables, so no checkable causal contrast with existing practice can be
+    drawn.'

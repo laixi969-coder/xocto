@@ -336,3 +336,46 @@
   usage_reason_en: 'Inference: if book content becomes a skill callable while coding, it could remove
     repeated searching inside a PDF; but public material gives no usage scenario or retention evidence,
     so why users choose it cannot be confirmed.'
+- id: req-full-book-to-skill-2026-12-16
+  project_slug: book-to-skill
+  level: full
+  reviewed_at: '2026-12-16T10:30:15Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“工程师在学习技术书时打开它，把技术书 PDF 转成可在编码工作中调用的 Claude Code 技能，用于学习、查阅和参考；交付是转换后的技能文件，具体转换流程与效果仍待核验”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集该仓库 README 与 issue/discussion，核对转换流程、产出质量反馈与真实使用场景，并查看是否出现定价或付费说明。
+  market: ''
+  job: 工程师在编码过程中遇到需要查证的技术细节时，把手上技术书 PDF 转成可在 Claude Code 里调用的技能，以便在写代码的同一上下文里查阅书中做法，而不是切到阅读器翻找。
+  job_en: While coding, an engineer who needs to verify a technical detail converts a technical book PDF
+    into a Claude Code skill so the book's guidance can be consulted inside the coding context instead
+    of switching to a PDF reader.
+  pain: 公开材料只说明“把 PDF 转成技能”，未描述具体痛点；从任务结构推断，痛点是技术书内容与编码现场分离：PDF 只能靠关键词搜索和人工翻页，书中的做法难以在写代码时即时取用，且需要用户自己把内容整理成可复用的笔记。
+  pain_en: 'Public material only states that a PDF can be turned into a skill and names no specific pain;
+    inferred from the task structure, the pain is that book content is separated from the coding context:
+    PDFs are searched by keyword and manual paging, so guidance is hard to retrieve at the moment of writing
+    code and users must hand-organize notes to make it reusable.'
+  current_alternative: 在 PDF 阅读器中关键词搜索、手工摘录笔记到文档或 wiki、把书中的片段复制进提示词，或直接凭记忆写代码。
+  current_alternative_en: Keyword search in a PDF reader, manually excerpting notes into documents or
+    a wiki, pasting book snippets into prompts, or coding from memory.
+  usage_reason: 推断：相较在 PDF 里反复检索再复制粘贴，产品把整本书一次性转成技能文件，使编码时可直接调用书中内容，省去“切出编辑器—搜索—摘录—粘贴”这一串步骤；因此正在读技术书并希望边写边查的工程师会在需要反复回查同一本书时选择它。公开材料未提供用户反馈或留存证据，此因果为结构推理。
+  usage_reason_en: 'Inference: compared with repeatedly searching a PDF and copy-pasting, the product
+    converts the whole book once into a skill file that can be called while coding, removing the switch-out-of-editor,
+    search, excerpt, paste sequence; engineers reading a technical book who need to re-check the same
+    book repeatedly would choose it. Public material offers no user feedback or retention evidence, so
+    this causal link is structural reasoning.'

@@ -120,3 +120,52 @@
   usage_reason: 用户要完成的任务是：内容创作者、研究者、独立开发者；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: content creators, researchers, independent developers Public materials
     do not yet explain why users choose this product over their existing approach.'
+- id: req-full-ai-video-studio-billing-guard-2026-12-16
+  project_slug: ai-video-studio-billing-guard
+  level: full
+  reviewed_at: '2026-12-16T10:29:42Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决非美区创作者订阅 Sora、Runway、Midjourney 时跨境卡被拒、多账号连坐风控与忘记取消续费的需求；公开指南描述了这些痛点与按周期锁定额度、到期提醒的交付方式，属工作流结构推理，尚无用户投诉或采用数据量化。
+    evidence_ids:
+    - ev-67bb47017f69d5b5
+    - ev-7823b508cd593afa
+    - ev-c29ffcab355ad2bb
+  - gate: consensus
+    status: insufficient
+    reason: 公开证据只有仓库收藏数（47–113）和指南文章，说明有社区关注，但没有用户评价、客户案例或持续使用记录证明目标创作者会反复采用；收藏数不能解释选择原因。
+    evidence_ids:
+    - ev-c29ffcab355ad2bb
+    - ev-5ac42a4b4cc32e3a
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、开卡费、充值手续费或付费主体；从产品结构推断收入可能来自 to C 创作者的卡费与充值差价，但这是判断而非已验证事实，也未见企业采购路径。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明虚拟卡是否真能通过 Sora、Runway、Midjourney 的跨境风控，也未披露多账号隔离机制、资金安全与合规边界；交付能否确定发生缺少可复现证据。
+    evidence_ids: []
+  next_validation: 追踪 CoreGold 官网定价页与帮助文档，确认虚拟卡费率、支持平台清单及风控/合规说明，并查找公开用户评价或可复现的订阅结账实测记录。
+  market: ''
+  job: 非美区的内容创作者、研究者和独立开发者，在订阅 Sora、Runway Gen-3、Midjourney 等仅支持境外卡结算的 AI 工具时，需要一张能通过跨境风控的支付卡，并希望按订阅周期控制额度、避免忘记取消续费。
+  job_en: Non-US content creators, researchers, and independent developers need a payment card that passes
+    cross-border risk checks when subscribing to Sora, Runway Gen-3, or Midjourney, with per-cycle spend
+    caps and renewal reminders to avoid forgotten renewals.
+  pain: 公开材料指出非美区创作者因跨境风控被拒，无法直接订阅上述 AI 工具；同时多账号渲染可能触发连坐风控，订阅到期后忘记取消会产生非预期扣费。这些痛点来自产品摘要与多篇指南的公开描述，属于结构性推理，尚无用户访谈或投诉数据量化其频率与金额。
+  pain_en: Public materials state that non-US creators are declined by cross-border risk controls and
+    cannot directly subscribe to these AI tools; multi-account rendering may trigger linked-account risk
+    flags, and forgotten cancellations cause unintended charges. These pains come from the product summary
+    and guide descriptions as structural inference, without quantified frequency or cost from user interviews
+    or complaints.
+  current_alternative: 公开材料未说明用户当前的具体替代方式；从任务结构推断，用户可能借用他人境外卡、使用其他虚拟卡服务或放弃订阅，但材料未记录这些行为。
+  current_alternative_en: Public materials do not describe the current alternatives; structurally, users
+    may borrow foreign cards, use other virtual card services, or forgo subscriptions, but these behaviors
+    are not documented.
+  usage_reason: 推断：相较借用他人卡或使用无额度控制的虚拟卡，CoreGold 通过 USDT 充值、按订阅周期锁定额度并设到期提醒，减少跨境拒付和忘记取消续费这两步负担；哪类用户会在什么情况下选择它，公开材料尚未给出用户反馈或案例。
+  usage_reason_en: 'Inference: compared with borrowing cards or using virtual cards without spend controls,
+    CoreGold reduces cross-border declines and forgotten renewals by funding via USDT, locking per-cycle
+    limits, and setting expiry reminders; public materials do not yet show user feedback or cases on who
+    chooses it and when.'

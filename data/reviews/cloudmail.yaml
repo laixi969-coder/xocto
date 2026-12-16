@@ -122,3 +122,51 @@
   usage_reason: 用户要完成的任务是：运维工程师、全栈开发者；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: DevOps Engineer, Full-stack Developer Public materials do not yet explain
     why users choose this product over their existing approach.'
+- id: req-full-cloudmail-2026-12-16
+  project_slug: cloudmail
+  level: full
+  reviewed_at: '2026-12-16T10:30:44Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决多域名团队自托管邮件并由 AI agent 通过 MCP/CLI 处理收信、检索、回复与归档的需求，但公开证据仅为 webmail 登录页与 JavaScript 提示，未呈现用户痛点、不采用代价或现有替代行为，无法确认需求刚性。
+    evidence_ids:
+    - ev-8795c35f9de4b215
+    - ev-a87e4c56e3a9bbb1
+    - ev-c2c014d9eede879a
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 cloudmail 官方仓库的 README、部署文档与 issue/discussion，确认是否有真实用户报告多域名邮件迁移场景、替代的旧流程及部署中遇到的具体问题。
+  market: ''
+  job: 运维工程师或全栈开发者在管理多个自有域名时，需要在自己的 Cloudflare 账户上部署并运行邮件服务，让 AI agent 通过 MCP 协议和 CLI 直接完成收信、检索、回复与归档，以替代
+    Google Workspace 的按席位计费与生态锁定。
+  job_en: DevOps engineers or full-stack developers managing multiple owned domains need to deploy and
+    run a mail service on their own Cloudflare account, letting an AI agent perform receive, search, reply,
+    and archive actions via MCP and CLI, replacing Google Workspace's per-seat billing and ecosystem lock-in.
+  pain: 公开材料未提供任何用户痛点证据。摘要声称要替代 Google Workspace 的按席位计费与生态锁定，但所引证据仅为 webmail 登录页、JavaScript 提示和 SmarterTools
+    版权声明，没有用户抱怨、迁移记录或成本对比，无法确认该痛点是否真实存在、强度如何。
+  pain_en: Public materials contain no user pain evidence. The summary claims to replace Google Workspace's
+    per-seat billing and ecosystem lock-in, but the cited evidence is only webmail login pages, JavaScript
+    warnings, and SmarterTools copyright notices—no user complaints, migration records, or cost comparisons—so
+    the pain's existence and intensity cannot be confirmed.
+  current_alternative: 公开材料未说明用户目前如何完成多域名邮件托管与 AI 辅助处理。摘要提及 Google Workspace 作为替代对象，但没有任何证据显示用户实际使用它、为何不满或如何迁移。
+  current_alternative_en: Public materials do not show how users currently handle multi-domain mail hosting
+    and AI-assisted processing. The summary names Google Workspace as the alternative, but no evidence
+    shows users actually use it, why they are dissatisfied, or how they migrate.
+  usage_reason: 公开材料未提供用户选择该产品的理由。摘要描述的自托管、MCP/CLI 集成和按 Cloudflare 账户部署属于产品能力说明，不是用户采用证据；缺少用户反馈、客户案例或可观察的迁移行为，无法判断用户为何会放弃现有邮件方案而选择它。
+  usage_reason_en: Public materials give no reason users would choose this product. The self-hosting,
+    MCP/CLI integration, and Cloudflare-account deployment described in the summary are product capability
+    claims, not adoption evidence; without user feedback, customer cases, or observable migration behavior,
+    it is unclear why users would abandon existing mail solutions for it.

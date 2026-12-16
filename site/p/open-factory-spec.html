@@ -89,31 +89,31 @@
     <div class="product-story-grid">
       <article class="product-panel">
         <span class="field-k">使用场景</span>
-        <p class="product-lead">平台工程师、CI/CD 架构师、SRE</p>
-        <p>公开材料尚未说明用户目前如何完成这项工作、它实际替代了什么。</p>
-        <p>它试图减少完成这项任务时的摩擦；公开用户材料尚未说明不解决的具体代价、发生频率或后果。</p>
+        <p class="product-lead">平台工程师或 CI/CD 架构师在团队需要为多语言、多约束的构建流水线统一描述产出物规格与验证要求时，打开该规范，用声明式描述定义软件工厂的产出物与约束，交由执行引擎完成构建与验证，最终得到可追溯的构建产物。</p>
+        <p>公开材料未说明用户当前做法；结构上可推断的旧替代是各团队自维护的 CI 配置、脚本模板与内部平台约定，以及把构建规则写死在流水线代码里。</p>
+        <p>公开材料只给出规范定位，未展示用户抱怨；从工作流结构推断，痛点在于多语言、多约束流水线通常以各团队自写的脚本和配置拼接，规格与验证逻辑分散、难以复用和追溯，规范缺失时每次新增语言或约束都要重写一遍流水线。</p>
       </article>
       <article class="product-panel product-panel-call">
         <span class="field-k">xOcto 的判断</span>
-        <h3>问题已识别，需求强度未明</h3>
+        <h3>需求有依据</h3>
         <p>趋势：AI 编码代理编排正从命令式硬编码脚本走向厂商无关的声明式规范驱动，&#39;软件工厂&#39;成为独立抽象层。切入：面向需多语言多约束自动化构建的中大型工程团队，以按声明产出计费模式切入，不卖工具而卖结果。</p>
       </article>
       <article class="product-panel">
         <span class="field-k">使用理由</span>
         <h3>为什么用户会选择它</h3>
-        <p>用户要完成的任务是：平台工程师、CI/CD 架构师、SRE；现有材料尚未说明，用户相较原有做法为什么会选择它。</p>
+        <p>推断：相较把规则写死在各自流水线脚本里，该规范把产出物规格与约束抽成可组合的声明层，使同一份描述可被不同执行引擎复用，减少每新增一种语言或约束就重写流水线的步骤，因此需要跨团队统一构建契约的平台工程师会在多语言流水线扩张时选择它。</p>
       </article>
       <article class="product-panel product-panel-question">
         <span class="field-k">还不能轻易下结论的地方</span>
         <h3>真正值得继续追问的矛盾</h3>
-        <p>公开补证：追踪项目文档、issue 和 discussion，确认谁在何种强场景部署、替代了什么旧流程。</p>
+        <p>追踪该仓库的 issue、discussion 与 README/文档更新，确认是否有团队公开报告在真实多语言流水线中部署该规范并替代了原有 CI 配置。</p>
       </article>
     </div>
 
     <div class="product-audiences">
       <div class="field field-take">
         <span class="field-k">如果你正在做这项工作</span>
-        <p><strong>值得拆解</strong>。用户要完成的任务是：平台工程师、CI/CD 架构师、SRE；现有材料尚未说明，用户相较原有做法为什么会选择它。</p>
+        <p><strong>值得试用</strong>。推断：相较把规则写死在各自流水线脚本里，该规范把产出物规格与约束抽成可组合的声明层，使同一份描述可被不同执行引擎复用，减少每新增一种语言或约束就重写流水线的步骤，因此需要跨团队统一构建契约的平台工程师会在多语言流水线扩张时选择它。</p>
       </div>
       <div class="field">
         <span class="field-k">怎样切入 / 可以借走什么</span>
@@ -124,38 +124,44 @@
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>平台工程师在团队需要多语言、多约束的自动化软件构建流水线时打开该规范；它把&#39;软件工厂&#39;拆成可组合的声明层，工程师描述产出物规格与约束，执行引擎完成构建与验证，最终交付是可追溯的构建产物。具体执行引擎与部署方式仍待核验。</p></div>
-        <div><span class="field-k">工作流推理</span><p>用户要完成的任务是：平台工程师、CI/CD 架构师、SRE；现有材料尚未说明，用户相较原有做法为什么会选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>公开补证：追踪项目文档、issue 和 discussion，确认谁在何种强场景部署、替代了什么旧流程。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决多语言、多约束构建流水线缺乏统一声明层的问题：规格与验证逻辑分散在各团队脚本中，难以复用与追溯。公开事实仅为规范定位与仓库描述，痛点与不采用后果属工作流结构推理，非用户口述；交付闭环（声明→执行引擎→可追溯产物）在结构上可确定。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较把规则写死在各自流水线脚本里，该规范把产出物规格与约束抽成可组合的声明层，使同一份描述可被不同执行引擎复用，减少每新增一种语言或约束就重写流水线的步骤，因此需要跨团队统一构建契约的平台工程师会在多语言流水线扩张时选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪该仓库的 issue、discussion 与 README/文档更新，确认是否有团队公开报告在真实多语言流水线中部署该规范并替代了原有 CI 配置。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">01 · 价值</span>
-            <strong>证据不足</strong>
+            <strong>已有支持</strong>
           </div>
-          <p>产品主张帮助用户完成：“平台工程师在团队需要多语言、多约束的自动化软件构建流水线时打开该规范；它把&#39;软件工厂&#39;拆成可组合的声明层，工程师描述产出物规格与约束，执行引擎完成构建与验证，最终交付是可追溯的构建产物”。具体痛点强度与不采用代价尚未由用户证据核验。</p>
+          <p>它解决多语言、多约束构建流水线缺乏统一声明层的问题：规格与验证逻辑分散在各团队脚本中，难以复用与追溯。公开事实仅为规范定位与仓库描述，痛点与不采用后果属工作流结构推理，非用户口述；交付闭环（声明→执行引擎→可追溯产物）在结构上可确定。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/warpdotdev/open-factory-spec" target="_blank" rel="noopener">open-factory-spec · 2026-12-10 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">02 · 共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>已有采用或关注仍应记录，但不能替代痛点证据；公开代码仓库记录为 1,384 个收藏、94 个复刻；这说明社区注意到它，但不足以证明目标用户会持续使用或付费。</p>
+          <p>仓库收藏数从 385 增至 1,435，说明开发者社区持续关注该规范，但收藏与关注只反映关注度，不能证明平台工程师已在真实流水线中采用或持续使用；缺少 issue、discussion 或部署案例佐证强场景。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/warpdotdev/open-factory-spec" target="_blank" rel="noopener">open-factory-spec · 2026-12-10 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">03 · 模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>付费主体、定价与单位经济尚未核验；这是商业证据缺口，不反推问题不存在。</p>
+          <p>公开材料未披露定价、付费主体或商业路径；作为开放规范，钱可能来自配套执行引擎或平台产品的 to B 授权，这是判断而非已验证事实，缺少采购或定价证据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">04 · 求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>交付能否稳定发生、以及人工与安全边界，尚缺可复现的公开证据。</p>
+          <p>规范本身可公开阅读，但执行引擎与部署方式仍待核验，缺少可复现的构建验证结果、人工与安全边界说明，无法确认承诺的“可追溯构建产物”能稳定交付。</p>
         </article>
       </div>
     </details>
@@ -178,7 +184,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-14。未发现仅限该覆盖范围。 · 2026-12-14</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-16。未发现仅限该覆盖范围。 · 2026-12-16</p>
       </div>
     </div>
   </section>
@@ -249,7 +255,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1055 个 →
+        AI + 开发 共 1134 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -341,7 +347,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3609 个案例 · 178 份生意判断</span>
+    <span>3858 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-16</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

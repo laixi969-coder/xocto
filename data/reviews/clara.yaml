@@ -123,3 +123,53 @@
   usage_reason: 用户要完成的任务是：软件工程师、技术负责人、全栈开发者；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: software engineer, tech lead, full-stack developer Public materials do
     not yet explain why users choose this product over their existing approach.'
+- id: req-full-clara-2026-12-16
+  project_slug: clara
+  level: full
+  reviewed_at: '2026-12-16T10:30:31Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的需求是把任务上下文交给 AI 编码代理并保持人与代理同一份任务状态；痛点在于任务要在 Jira 与 prompt 间手工翻译、代理无法直接读写看板、状态靠人回填。公开材料仅给出产品形态，未含用户抱怨或案例，故此为工作流结构推理而非采用证据；不解决的后果是任务与代码脱节、重复搬运。
+    evidence_ids:
+    - ev-e20b86171fea0c00
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料中没有可归因到 Clara 的开发者讨论、issue、收藏或采用记录；市场覆盖查询仅显示英文生态供给处于 emerging、需求 unknown，中文生态未发现。关注度与持续使用均无证据，无法判断目标团队是否形成共识。
+    evidence_ids:
+    - ev-e20b86171fea0c00
+  - gate: model
+    status: insufficient
+    reason: 未见定价页、付费主体或采购记录；按产品形态推断买方可能是采用编码代理的软件团队（to B 团队订阅）或开源社区赞助，但这是判断而非已验证事实，缺少付费路径与单位经济证据。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 缺少可复现的部署文档、仓库 issue 或实测，无法核对 MCP 读写看板是否确定性交付、代理误改任务时的人工与安全边界如何设定；产品承诺与第一性目标（任务与代码同源）方向一致，但交付确定性未获公开证据支持。
+    evidence_ids: []
+  next_validation: 追踪 Clara 的公开代码仓库与文档：README/部署说明、issue 与 discussion 中关于 MCP 看板读写、代理回写状态的实际使用记录，以及是否出现定价页或客户案例。
+  market: ''
+  job: 软件团队在把 AI 编码代理接入日常开发后，技术负责人和工程师需要把任务拆解、上下文与验收标准交给代理执行，并在代理产出后核对进度、回写状态，让人的看板与代理的工作保持同一份事实来源。
+  job_en: After wiring coding agents into daily development, tech leads and engineers must hand tasks,
+    context and acceptance criteria to the agent, then track progress and write back status so the human
+    board and the agent's work share one source of truth.
+  pain: 公开材料只给出产品形态（看板以 Markdown 存在仓库、人用 CLI/网页、代理用 MCP 读写），未提供用户抱怨或案例；从工作流结构推断，痛点在于任务上下文要在 Jira 与代理 prompt
+    之间手工复制翻译，代理无法直接读写看板，状态回写靠人补录，任务与代码脱节。
+  pain_en: Public materials give only the product shape (Markdown board in the repo, CLI/web for humans,
+    MCP for agents) with no user complaints or cases; by workflow inference the pain is that task context
+    must be hand-copied between Jira and agent prompts, agents cannot read or write the board directly,
+    status write-back is manual, and tasks drift from code.
+  current_alternative: 旧做法是把任务放在 Jira/Linear 等看板，再人工把任务描述、上下文和验收标准粘贴进代理 prompt，代理完成后由人回填状态；或把任务写成仓库里的
+    Markdown/TODO 文件，但代理与人都要各自维护，缺少统一读写接口。
+  current_alternative_en: The old way is to keep tasks in Jira/Linear and manually paste descriptions,
+    context and acceptance criteria into agent prompts, then hand-fill status after the agent finishes;
+    or to keep tasks as Markdown/TODO files in the repo, which humans and agents each maintain separately
+    without a shared read/write interface.
+  usage_reason: 推断：相较手工复制到 prompt 的旧做法，Clara 让看板本身就是仓库里的 Markdown，代理通过 MCP 直接读写同一份任务，人用 CLI/网页操作，从而省掉“把任务翻译成
+    prompt、再把结果抄回看板”这两步人工搬运；因此已在用编码代理、且任务与代码强耦合的团队会在需要代理自主领取和回写任务时选择它。
+  usage_reason_en: 'Inference: versus manually pasting tasks into prompts, Clara keeps the board as Markdown
+    in the repo so agents read and write the same tasks via MCP while humans use CLI/web, removing the
+    two manual hops of translating tasks into prompts and copying results back; teams already running
+    coding agents with tightly coupled tasks and code would choose it when agents need to pick up and
+    write back tasks themselves.'

@@ -40,3 +40,46 @@
   usage_reason_en: 'Inference: the platform bundles compute with agents so researchers submit tasks and
     receive results, removing environment setup and compute-allocation steps, which is why researchers
     without a computing background would choose it; the report gives no user-motivation evidence.'
+- id: req-full-超算互联网发布scnet科学智能体平台注册用户突破200万-2026-12-16
+  project_slug: 超算互联网发布scnet科学智能体平台注册用户突破200万
+  level: full
+  reviewed_at: '2026-12-16T10:36:40Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开证据仅列出时空云平台与十沣科技等入驻方介绍，未说明SCNet科学智能体接收什么材料、执行什么动作、交付什么结果，也未记录科研人员的痛点或现有替代行为，无法还原任务闭环。
+    evidence_ids:
+    - ev-f68f92b17a97c578
+    - ev-e1c25b64774fd5ab
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: SCNet官方平台文档或科研机构公开使用案例，用以核验科学智能体接收的材料、执行的计算任务与交付结果。
+  market: ''
+  job: 科研人员在开展计算实验时，把数据与计算任务交给平台上的科学智能体，完成数据处理、运行计算并获取分析结果；但公开材料未说明接收的材料类型、执行动作与交付形式。
+  job_en: Researchers running computational experiments hand data and compute tasks to scientific agents
+    on the platform to process data, run computations and obtain analysis results; public materials do
+    not specify the input materials, actions or deliverables.
+  pain: 公开证据中没有科研人员对计算实验门槛、环境配置或算力申请的具体抱怨或行为记录；现有材料只描述平台功能，不能作为痛点证据。
+  pain_en: Public evidence contains no specific complaints or behavior records from researchers about
+    experiment setup, environment configuration or compute allocation; the materials only describe platform
+    features, which are not pain evidence.
+  current_alternative: 公开材料未记录科研人员当前如何完成同类计算实验，例如自行配置环境、申请超算机时或委托合作者编写脚本，均无证据支持。
+  current_alternative_en: Public materials do not record how researchers currently complete comparable
+    computational experiments, such as configuring environments, applying for supercomputing time or asking
+    collaborators to write scripts.
+  usage_reason: 推断：若平台能把算力与智能体封装为提交任务即得结果的流程，缺少计算背景的研究者可能因此选择它；但公开材料未提供任何用户动机或采用证据。
+  usage_reason_en: 'Inference: if the platform bundles compute with agents so that submitting a task yields
+    results, researchers without a computing background might choose it; however, public materials provide
+    no user-motivation or adoption evidence.'

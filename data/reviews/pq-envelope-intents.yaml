@@ -44,3 +44,54 @@
   usage_reason_en: 'Inference: pq-envelope-intents embeds spending caps into on-chain execution via capped
     accounts and signed batches, reducing manual monitoring and after-the-fact accountability; real deployment
     results remain to be verified.'
+- id: req-full-pq-envelope-intents-2026-12-16
+  project_slug: pq-envelope-intents
+  level: full
+  reviewed_at: '2026-12-16T10:34:34Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 agent 自主交易缺少支出边界、出错可能超支的痛点，旧替代是人工盯盘或中心化风控，链上无法自动执行；此为工作流结构推理，仓库说明支持该任务定位。
+    evidence_ids:
+    - ev-7d2b9d0b31e586c8
+    - ev-5bf4da9a7b73555e
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有仓库描述与约 65–66 个 star，属于关注度而非采用证据；没有 issue、用户反馈或集成案例说明开发者是否已形成使用共识。
+    evidence_ids:
+    - ev-7d2b9d0b31e586c8
+    - ev-5bf4da9a7b73555e
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未披露定价或付费路径；买方可能是交易团队或协议方，这是判断而非已验证事实，目前只能确认代码公开可得。
+    evidence_ids:
+    - ev-7d2b9d0b31e586c8
+  - gate: truth
+    status: insufficient
+    reason: 仓库自述仅在本地 devnet 上测量，链上部署状态、安全审计与 Falcon-512 签名批次的确定性交付均未在公开材料中说明。
+    evidence_ids:
+    - ev-7d2b9d0b31e586c8
+    - ev-5bf4da9a7b73555e
+  next_validation: 追踪 pq-envelope-intents 仓库的 README 更新、issue 与 discussion，确认是否出现链上部署说明、安全审计记录或外部集成案例。
+  market: ''
+  job: 开发者在让 AI 交易 agent 在 Starknet 上自主下单时，需要为 agent 配置带单次与累计支出上限的账户和签名批次，使 agent 能在限额内自动执行交易而不越界。
+  job_en: Developers letting an AI trading agent execute transactions autonomously on Starknet need to
+    configure accounts and signed batches with per-transaction and cumulative spending caps so the agent
+    can trade automatically without exceeding limits.
+  pain: 公开材料显示该产品面向 agent 自主交易场景；结构推理：agent 一旦自主签名下单，缺少可核对的支出边界，出错或失控时可能造成超出预期的资金损失，而链上账户本身不提供这种限额约束。
+  pain_en: 'Public material positions the product for autonomous agent trading; structural inference:
+    once an agent signs and submits orders on its own, there is no checkable spending boundary, so an
+    error or runaway loop can cause larger-than-expected losses, and plain on-chain accounts do not enforce
+    such caps.'
+  current_alternative: 开发者通常依赖人工盯盘、单笔限额设置或中心化风控服务，这些手段难以在链上自动执行，也无法约束 agent 的累计花费。
+  current_alternative_en: Developers typically rely on manual monitoring, per-transaction limits, or centralized
+    risk services, which are hard to enforce automatically on-chain and do not cap an agent's cumulative
+    spending.
+  usage_reason: 推断：相较人工盯盘或中心化风控，该产品把支出上限写进账户与签名批次，在交易提交环节直接拦截超限批次，省去人工逐笔核对这一步；因此需要让 agent 无人值守交易的 Starknet
+    开发者会在上线前选择它，实际部署效果尚未核验。
+  usage_reason_en: 'Inference: unlike manual monitoring or centralized risk controls, the product embeds
+    spending caps into accounts and signed batches so over-limit batches are blocked at submission, removing
+    the step of manually checking each trade; Starknet developers running unattended agents would therefore
+    adopt it before launch, though real deployment results are unverified.'

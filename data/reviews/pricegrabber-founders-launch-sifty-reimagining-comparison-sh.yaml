@@ -39,3 +39,49 @@
   usage_reason_en: 'Inference: if Sifty aggregates product and merchant terms into one comparable result,
     users skip opening each merchant page to check, making it more likely to be chosen for high-ticket
     or spec-heavy purchases; actual inputs and delivery remain unverified.'
+- id: req-full-pricegrabber-founders-launch-sifty-reimagining-comparison-sh-2026-12-16
+  project_slug: pricegrabber-founders-launch-sifty-reimagining-comparison-sh
+  level: full
+  reviewed_at: '2026-12-16T10:34:34Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决购买前跨商家比价的需求，痛点是信息分散、需反复切换页面核对；旧替代行为明确存在，此为结构推理，报道仅确认产品定位。
+    evidence_ids:
+    - ev-2e1589f48f9b41d3
+    - ev-3a1631931c2836b0
+  - gate: consensus
+    status: insufficient
+    reason: 仅有创始人推出产品的媒体报道，缺少用户采用、评价或使用规模证据，无法确认消费者是否已形成使用共识。
+    evidence_ids:
+    - ev-2e1589f48f9b41d3
+    - ev-3a1631931c2836b0
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、佣金或导购分成方式；买方可能是消费者订阅或商家导流付费，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-2e1589f48f9b41d3
+  - gate: truth
+    status: insufficient
+    reason: 比价结果是否准确、数据来源与更新频率、能否稳定交付均未在公开材料中说明，也未见人工确认环节。
+    evidence_ids:
+    - ev-2e1589f48f9b41d3
+    - ev-3a1631931c2836b0
+  next_validation: 收集 Sifty 官方产品页或定价页，确认其比价输入方式、结果交付形态与收费模式。
+  market: ''
+  job: 消费者在决定下单前，需要把同一商品在多个商家的价格与购买条件放在一起比较，以判断在哪家买更划算。
+  job_en: Before checking out, a consumer needs to compare the same product's price and purchase terms
+    across several merchants to decide where to buy.
+  pain: 公开报道仅确认 PriceGrabber 创始人推出 Sifty 这一比价产品；结构推理：跨商家比价需反复切换页面核对价格与条件，信息分散且耗时，且旧式比价站覆盖与更新有限。
+  pain_en: 'Public coverage only confirms that PriceGrabber''s founders launched Sifty; structural inference:
+    cross-merchant comparison requires repeatedly switching pages to check prices and terms, which is
+    scattered and time-consuming, and legacy comparison sites have limited coverage and freshness.'
+  current_alternative: 消费者手动打开多个电商页面逐项对照，或使用搜索引擎、旧式比价网站与浏览器比价插件。
+  current_alternative_en: Consumers manually open multiple e-commerce pages to check items, or use search
+    engines, legacy comparison sites, and browser price-comparison extensions.
+  usage_reason: 推断：若 Sifty 能一次汇总商品与商家条件并给出可比结果，用户可省去逐个打开商家页面核对这一步；因此在高客单或参数复杂的购买场景下更可能选择它，但具体输入方式与交付形态尚未核验。
+  usage_reason_en: 'Inference: if Sifty aggregates product and merchant terms into one comparable result,
+    users skip opening each merchant page to check, making it more likely to be chosen for high-ticket
+    or spec-heavy purchases; actual inputs and delivery remain unverified.'

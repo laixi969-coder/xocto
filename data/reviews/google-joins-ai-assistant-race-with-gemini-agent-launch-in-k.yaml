@@ -40,3 +40,47 @@
   usage_reason_en: 'Inference: if the agent can execute tasks across apps and report results, users could
     skip interface switching and re-entering information; however, the material does not state the agent''s
     task scope or authorization, so this causal link is unproven.'
+- id: req-full-google-joins-ai-assistant-race-with-gemini-agent-launch-in-k-2026-12-16
+  project_slug: google-joins-ai-assistant-race-with-gemini-agent-launch-in-k
+  level: full
+  reviewed_at: '2026-12-16T10:32:00Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决跨应用任务需手动切换界面与重复输入的痛点，旧做法是用户自行操作或按聊天助手步骤执行；此为工作流结构推理，材料未披露代理可执行任务范围。
+    evidence_ids:
+    - ev-ca8b0ebe42f44c5a
+    - ev-802c63257b9c56d9
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 Gemini 助手定位与韩国代理发布消息，未见韩国用户使用数据、评价或持续采用证据，无法判断共识是否形成。
+    evidence_ids:
+    - ev-ca8b0ebe42f44c5a
+    - ev-802c63257b9c56d9
+  - gate: model
+    status: insufficient
+    reason: 材料未披露代理功能定价、是否包含在现有订阅中或企业授权收费方式，付费路径无法核对。
+    evidence_ids:
+    - ev-ca8b0ebe42f44c5a
+  - gate: truth
+    status: insufficient
+    reason: 未说明代理可执行的任务范围、用户授权方式与结果确认机制，交付确定性无法核对。
+    evidence_ids:
+    - ev-802c63257b9c56d9
+  next_validation: 收集 Google 官方关于韩国 Gemini 代理功能的说明页，确认可执行任务范围、授权方式与定价。
+  market: ''
+  job: 韩国用户在需要跨应用完成查询、预订或整理信息时，把多步操作委托给 Gemini 代理，由它代为执行并回报结果。
+  job_en: Users in Korea delegate multi-step cross-app tasks such as lookup, booking, or information organizing
+    to the Gemini agent, which executes them and reports back.
+  pain: 跨应用任务要在多个界面间切换、重复输入信息并逐步核对，用户希望由助手直接完成而不必自己逐步操作。
+  pain_en: Cross-app tasks require switching between interfaces, re-entering information, and checking
+    each step; users want the assistant to complete them without step-by-step manual operation.
+  current_alternative: 用户自己在各应用间手动操作，或使用通用聊天助手获取步骤后自行执行。
+  current_alternative_en: Users manually operate across apps, or use a generic chat assistant to get steps
+    and then execute them themselves.
+  usage_reason: 推断：相较手动切换界面或按聊天助手给出的步骤自行操作，代理若能直接跨应用执行并回报结果，可省去切换与重复输入；但材料未说明可执行任务范围与授权方式，该因果尚未被证实。
+  usage_reason_en: 'Inference: compared with manually switching interfaces or following steps from a chat
+    assistant, an agent that executes across apps and reports results could remove switching and re-entry;
+    however, the material does not state task scope or authorization, so this causal link is unproven.'

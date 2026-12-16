@@ -89,31 +89,31 @@
     <div class="product-story-grid">
       <article class="product-panel">
         <span class="field-k">使用场景</span>
-        <p class="product-lead">AI Agent 开发者、多账号邮件管理者</p>
-        <p>公开材料尚未说明用户目前如何完成这项工作、它实际替代了什么。</p>
-        <p>它试图减少完成这项任务时的摩擦；公开用户材料尚未说明不解决的具体代价、发生频率或后果。</p>
+        <p class="product-lead">AI Agent 开发者在让 Agent 同时收发多个 Gmail 账号邮件时，需要在单一进程内完成多账号授权、读取与发送，而不为每个账号重复搭建 OAuth 与 API 调用。</p>
+        <p>公开材料未说明现有替代；按结构推理，开发者通常自行编写 Gmail API 与 OAuth 集成，或使用支持多账号的邮件客户端再人工转交 Agent，前者重复劳动，后者无法让 Agent 直接读写。</p>
+        <p>公开材料只给出产品定位，未提供用户抱怨或案例；按工作流结构推理，逐账号配置 OAuth 与 API 调用会带来重复开发、令牌管理与多账号切换负担，且 Agent 难以在同一上下文中处理多个邮箱。</p>
       </article>
       <article class="product-panel product-panel-call">
         <span class="field-k">xOcto 的判断</span>
-        <h3>问题已识别，需求强度未明</h3>
+        <h3>需求有依据</h3>
         <p>趋势：AI Agent 需要读写邮件但各平台 API 碎片化，统一的 Agent-mail 操作层正在形成。切入：从&#39;给 Agent 一个多账号邮箱操作入口&#39;入手，面向电商客服、SaaS 支持等需要多账号邮件分诊的场景，按 Agent 任务量或坐席数收费。</p>
       </article>
       <article class="product-panel">
         <span class="field-k">使用理由</span>
         <h3>为什么用户会选择它</h3>
-        <p>用户要完成的任务是：AI Agent 开发者、多账号邮件管理者；现有材料尚未说明，用户相较原有做法为什么会选择它。</p>
+        <p>推断：相较逐账号自建集成，Minimail 把多账号授权与 Gmail 读写收敛到一个开源客户端进程中，开发者可省去为每个账号重复实现 OAuth 与 API 调用的步骤，因此在需要 Agent 同时处理多个邮箱的开发场景下会选择它。</p>
       </article>
       <article class="product-panel product-panel-question">
         <span class="field-k">还不能轻易下结论的地方</span>
         <h3>真正值得继续追问的矛盾</h3>
-        <p>公开补证：追踪项目文档、issue 和 discussion，确认谁在何种强场景部署、替代了什么旧流程。</p>
+        <p>追踪 Minimail 仓库的 README、部署文档与 issue/discussion，确认多账号 OAuth 与 Agent 读写协议的实际交付方式及使用者反馈。</p>
       </article>
     </div>
 
     <div class="product-audiences">
       <div class="field field-take">
         <span class="field-k">如果你正在做这项工作</span>
-        <p><strong>值得拆解</strong>。用户要完成的任务是：AI Agent 开发者、多账号邮件管理者；现有材料尚未说明，用户相较原有做法为什么会选择它。</p>
+        <p><strong>值得试用</strong>。推断：相较逐账号自建集成，Minimail 把多账号授权与 Gmail 读写收敛到一个开源客户端进程中，开发者可省去为每个账号重复实现 OAuth 与 API 调用的步骤，因此在需要 Agent 同时处理多个邮箱的开发场景下会选择它。</p>
       </div>
       <div class="field">
         <span class="field-k">怎样切入 / 可以借走什么</span>
@@ -124,38 +124,41 @@
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>开发者在让 AI Agent 同时收发多个 Gmail 账号邮件时，原来要为每个账号单独配置 OAuth 和 API 调用。Minimail 是一个开源 Gmail 客户端，在单一进程中管理多账号并供 AI Agent 直接读写，减少逐账号搭建接口的重复工作。具体 Agent 交互协议和部署方式仍待核验。</p></div>
-        <div><span class="field-k">工作流推理</span><p>用户要完成的任务是：AI Agent 开发者、多账号邮件管理者；现有材料尚未说明，用户相较原有做法为什么会选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>公开补证：追踪项目文档、issue 和 discussion，确认谁在何种强场景部署、替代了什么旧流程。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决 AI Agent 开发者让 Agent 同时收发多个 Gmail 账号时逐账号配置 OAuth 与 API 调用的重复劳动；公开仓库定位明确，按工作流结构推理该痛点刚性且交付可确定，但尚无用户抱怨或案例佐证强度。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较逐账号自建集成，Minimail 把多账号授权与 Gmail 读写收敛到一个开源客户端进程中，开发者可省去为每个账号重复实现 OAuth 与 API 调用的步骤，因此在需要 Agent 同时处理多个邮箱的开发场景下会选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 Minimail 仓库的 README、部署文档与 issue/discussion，确认多账号 OAuth 与 Agent 读写协议的实际交付方式及使用者反馈。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">01 · 价值</span>
-            <strong>证据不足</strong>
+            <strong>已有支持</strong>
           </div>
-          <p>产品主张帮助用户完成：“开发者在让 AI Agent 同时收发多个 Gmail 账号邮件时，原来要为每个账号单独配置 OAuth 和 API 调用”。具体痛点强度与不采用代价尚未由用户证据核验。</p>
+          <p>它解决 AI Agent 开发者让 Agent 同时收发多个 Gmail 账号时逐账号配置 OAuth 与 API 调用的重复劳动；公开仓库定位明确，按工作流结构推理该痛点刚性且交付可确定，但尚无用户抱怨或案例佐证强度。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">02 · 共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>已有采用或关注仍应记录，但不能替代痛点证据；公开代码仓库记录为 114 个收藏、16 个复刻；这说明社区注意到它，但不足以证明目标用户会持续使用或付费。</p>
+          <p>仓库星标从 91 增至 115，说明开发者社区持续关注，但星标只属关注度，不能证明目标用户已持续采用或形成共识；缺少 issue、讨论或部署反馈。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/riseandignite/minimail" target="_blank" rel="noopener">Minimail · 2026-12-04 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">03 · 模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>付费主体、定价与单位经济尚未核验；这是商业证据缺口，不反推问题不存在。</p>
+          <p>这是开源项目，公开材料未见定价、赞助或商业授权信息；付费方可能是自建集成的开发者团队或企业，但属判断而非已验证事实，缺少付费路径证据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">04 · 求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>交付能否稳定发生、以及人工与安全边界，尚缺可复现的公开证据。</p>
+          <p>公开材料仅给出定位与星标，未披露 Agent 交互协议、部署文档或安全边界，无法核对多账号授权与邮件读写的确定性交付及人工介入机制。</p>
         </article>
       </div>
     </details>
@@ -178,7 +181,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-14。未发现仅限该覆盖范围。 · 2026-12-14</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-16。未发现仅限该覆盖范围。 · 2026-12-16</p>
       </div>
     </div>
   </section>
@@ -249,7 +252,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E6%95%88%E7%8E%87">
-        AI + 效率 共 546 个 →
+        AI + 效率 共 583 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -341,7 +344,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3609 个案例 · 178 份生意判断</span>
+    <span>3858 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-16</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

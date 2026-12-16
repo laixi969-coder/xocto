@@ -45,3 +45,52 @@
     a ready API removes the model selection, tuning, and operations step, letting voice agent teams get
     processed audio directly when ingesting phone audio; Krisp has prior noise-suppression experience,
     but public data on the actual recognition improvement of this API is absent.'
+- id: req-full-krisp-voice-isolation-api-2026-12-16
+  project_slug: krisp-voice-isolation-api
+  level: full
+  reviewed_at: '2026-12-16T10:32:44Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决语音 AI 代理在嘈杂通话中识别不准的问题：公开材料显示 Krisp 面向呼叫中心与开发者提供噪声消除，结构推理上噪声会拉低识别准确率并迫使人工重听，旧替代为线路或终端降噪及自建模型，交付闭环可确定。
+    evidence_ids:
+    - ev-08ec6a38e07cc307
+    - ev-4014010ecbe9e700
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有产品定位与“200M+ 设备”的规模表述，缺少语音代理开发者对该 API 的客户案例、用户反馈或采用数据，无法判断市场共识。
+    evidence_ids:
+    - ev-08ec6a38e07cc307
+  - gate: model
+    status: insufficient
+    reason: 未披露该 API 的定价与计费方式，买方可能是语音代理开发商或呼叫中心，付费路径尚不明确；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-45ec361050642a08
+  - gate: truth
+    status: insufficient
+    reason: 未说明接口延迟、识别准确率改善与人工复核边界，承诺能否确定性交付缺少公开材料。
+    evidence_ids:
+    - ev-08ec6a38e07cc307
+  next_validation: 收集 Krisp 官方 Voice Isolation API 文档或定价页，核验计费方式、延迟指标与语音识别准确率改善数据。
+  market: ''
+  job: 客服或语音代理开发者在电话线路、麦克风等嘈杂音频进入语音 AI 代理前，需要先分离人声与背景噪声，再把干净音频交给代理识别和应答。
+  job_en: Developers of customer service or voice agents need to separate speech from background noise
+    before noisy phone-line or microphone audio reaches voice AI agents, then pass clean audio to the
+    agent for recognition and response.
+  pain: 公开材料显示 Krisp 面向呼叫中心与开发者提供噪声消除，说明真实通话中的背景噪声是已知问题；结构推理上，噪声会拉低语音识别准确率，导致代理答非所问或需要人工重听，而团队往往缺少自建降噪模型的能力。
+  pain_en: Public materials show Krisp offers noise cancellation to contact centers and developers, indicating
+    background noise in real calls is a known problem; by structural inference, noise lowers speech recognition
+    accuracy, causing agents to mishear or requiring staff to re-listen, while teams often lack the ability
+    to build their own noise-suppression models.
+  current_alternative: 旧做法包括依赖电话线路自带降噪、在终端或会议软件中开启降噪，或自行集成开源降噪模型并承担调优与运维。
+  current_alternative_en: Existing alternatives include relying on built-in phone-line noise suppression,
+    enabling denoising in endpoint or meeting software, or integrating open-source noise-suppression models
+    and bearing tuning and operations.
+  usage_reason: 推断：相较自建或依赖终端降噪，调用现成 API 可省去模型选型、调优和运维这一步，让语音代理团队在接入电话音频时直接获得处理后的音频；Krisp 已有降噪产品积累，但该 API
+    的实际识别改善幅度尚无公开数据。
+  usage_reason_en: 'Inference: compared with building in-house or relying on endpoint denoising, calling
+    a ready API removes the model selection, tuning, and operations step, letting voice agent teams get
+    processed audio directly when ingesting phone audio; Krisp has prior noise-suppression experience,
+    but public data on the actual recognition improvement of this API is absent.'

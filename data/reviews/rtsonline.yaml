@@ -38,3 +38,44 @@
   usage_reason: 推断：若 AI 能提供不同于传统脚本的对手或内容，玩家可能尝试该游戏；但候选未提供可核对结果或用户反馈。
   usage_reason_en: 'Inference: if AI provides opponents or content different from traditional scripts,
     players may try the game; the candidate provides no verifiable result or user feedback.'
+- id: req-full-rtsonline-2026-12-16
+  project_slug: rtsonline
+  level: full
+  reviewed_at: '2026-12-16T10:34:51Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 候选称其为多人 RTS 游戏，但公开证据仅有一句使用 GPT-Astra 6.3 构建的说明，未说明 AI 作用、对战流程、旧替代或用户痛点，无法还原任务与交付。
+    evidence_ids:
+    - ev-0a5142471571827c
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 rtsonline 的官网定价、客户案例、公开部署文档及 issue/discussion，补足价值闸门证据。
+  market: ''
+  job: 候选描述称，玩家在多人对局中打开 rtsonline，处理实时战略操作并完成对战任务；但公开材料只说明它使用 GPT-Astra 6.3 构建，未说明 AI 在游戏中的具体作用或对战流程。
+  job_en: The candidate describes players opening rtsonline in multiplayer matches to handle real-time
+    strategy actions and complete battles; public materials only state it was built with GPT-Astra 6.3
+    and do not specify the AI's role or match flow.
+  pain: 公开材料未说明具体痛点，无法确认它解决的是内容生成、对手行为、匹配体验还是其他问题；现有证据仅为一句构建说明。
+  pain_en: Public materials do not state a specific pain point, so it is unclear whether it addresses
+    content generation, opponent behavior, matchmaking experience, or another problem; the only evidence
+    is a one-line build statement.
+  current_alternative: 候选描述推断玩家目前使用其他多人即时战略游戏进行对战，但公开材料未提供任何关于该替代方式的证据。
+  current_alternative_en: The candidate description infers that players currently use other multiplayer
+    real-time strategy games for battles, but public materials provide no evidence about this alternative.
+  usage_reason: 推断：若 AI 能提供不同于传统脚本的对手或内容，玩家可能尝试该游戏；但公开材料未提供可核对结果或用户反馈，无法说明玩家为何选择它。
+  usage_reason_en: 'Inference: if AI provides opponents or content different from traditional scripts,
+    players may try the game; however, public materials provide no verifiable results or user feedback
+    to explain why players would choose it.'

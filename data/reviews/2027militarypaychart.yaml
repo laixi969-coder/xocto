@@ -40,3 +40,50 @@
   usage_reason_en: 'Inference: if the page maps rank, years and family status to traceable rules and itemized
     results, users could reduce table lookup and manual addition; current material does not show these
     actions.'
+- id: req-full-2027militarypaychart-2026-12-16
+  project_slug: 2027militarypaychart
+  level: full
+  reviewed_at: '2026-12-16T10:28:52Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决军人核对基本工资、BAH 与 BAS 的需求：规则按军衔、年限、家庭状况和驻地分散在年度表格中，手工查表加总易漏条件，算错直接影响家庭收入。标题已明确三项计算对象，交付形态可由结构推理确定；此为工作流推理，非用户采用证据。
+    evidence_ids:
+    - ev-64921574fba0ea4e
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有页面标题与一条市场覆盖检索，没有用户反馈、采用、重复使用或社区讨论证据，无法判断是否形成使用共识；标题本身不构成采用行为。
+    evidence_ids:
+    - ev-64921574fba0ea4e
+    - ev-e17aa3d6477e02ec
+  - gate: model
+    status: insufficient
+    reason: 页面未披露定价、广告或订阅安排，买方可能是军人个人（to C）或面向军人家属与咨询服务的 to B，均属推断而非已验证事实；缺少任何付费路径的公开证据。
+    evidence_ids:
+    - ev-64921574fba0ea4e
+  - gate: truth
+    status: insufficient
+    reason: 未说明薪资表数据来源、是否对齐国防部官方年度表、计算口径与人工复核边界，结果能否确定性交付无法核验；津贴规则随年度与驻地变化，来源缺失是主要风险。
+    evidence_ids:
+    - ev-64921574fba0ea4e
+  next_validation: 追踪该页面公开的计算规则与数据来源说明（是否引用国防部官方年度薪资表），并收集至少一个可复现的输入输出样例或公开用户评价。
+  market: ''
+  job: 美国现役军人及家属在 2027 年薪资表公布后，拿着自己的军衔、服役年限、家庭状况和驻地信息，核对基本工资、住房津贴（BAH）与生活津贴（BAS）应发金额，判断工资单是否算对。
+  job_en: U.S. service members and their families, after the 2027 pay tables are published, take their
+    rank, years of service, family status and duty location to check basic pay, BAH and BAS amounts and
+    judge whether the pay statement is correct.
+  pain: 基本工资按军衔×年限查表，BAH 按驻地与家庭状况查表，BAS 按是否有受抚养人区分，规则分散在年度表格与条件说明中；个人需逐项查找并手工加总，容易漏掉适用条件或算错，而工资单错误会直接影响家庭现金流。
+  pain_en: Basic pay is looked up by rank and years, BAH by duty location and dependent status, BAS by
+    dependent status; the rules are scattered across annual tables and condition notes, so individuals
+    must look up and add each item by hand and may miss eligibility conditions or miscalculate, while
+    a pay error directly hits household cash flow.
+  current_alternative: 查阅国防部/军种官方薪资表与津贴说明，再用电子表格或计算器手工核算，或直接相信工资单数字。
+  current_alternative_en: Consulting DoD/service official pay tables and allowance guidance, then checking
+    by hand with spreadsheets or calculators, or simply trusting the pay statement figures.
+  usage_reason: 推断：相较逐表查找再手工加总，若页面把军衔、年限、家庭状况和驻地映射到可追溯的年度规则并直接输出分项结果，用户可省去查表与加总步骤，并在工资单数字不符时定位到具体项目；因此会在年度调薪或调动驻地后选择它。
+  usage_reason_en: 'Inference: versus looking up tables and adding by hand, if the page maps rank, years,
+    family status and location to traceable annual rules and outputs itemized results, users skip the
+    lookup and addition steps and can pinpoint which item differs when a pay statement looks off; they
+    would choose it after an annual pay raise or a duty-station move.'

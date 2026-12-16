@@ -40,3 +40,42 @@
   usage_reason_en: 'Inference: if a team needs to switch among sandbox backends, an abstraction could
     reduce repeated adaptation; but the material gives no concrete action or verifiable result, so the
     reason to choose it is not yet established.'
+- id: req-full-datasette-agent-sandbox-01a0-2026-12-16
+  project_slug: datasette-agent-sandbox-01a0
+  level: full
+  reviewed_at: '2026-12-16T10:30:55Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 发布说明只称其为底层抽象且仅支撑一个实现，未说明具体痛点、使用频率或不采用的后果，连需求与痛点都难以还原。
+    evidence_ids:
+    - ev-3f5900b60053f0cf
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 datasette-agent-sandbox 的官方文档或仓库 README，确认其接口、支持的沙箱后端与使用场景。
+  market: ''
+  job: Datasette 插件开发者在为 datasette-agent 接入沙箱执行环境时，需要一套可替换的沙箱抽象，以便在不同执行后端之间切换。
+  job_en: Datasette plugin developers integrating a sandboxed execution environment for datasette-agent
+    need a replaceable sandbox abstraction so they can switch between execution backends.
+  pain: 公开材料只说明它是底层抽象且目前仅支撑 datasette-agent-sandbox-sprites 一个实现，未说明具体痛点、使用频率或不采用的后果。
+  pain_en: The public material only says it is an underlying abstraction currently powering just one implementation,
+    without stating the specific pain, usage frequency or consequences of not adopting it.
+  current_alternative: 材料未提及现有替代方式；可能直接绑定单一沙箱实现，但这是推断。
+  current_alternative_en: The material mentions no current alternative; possibly binding directly to a
+    single sandbox implementation, but this is inference.
+  usage_reason: 推断：若团队需要在多个沙箱后端之间切换，抽象层可减少重复适配；但材料未给出具体动作或可核对结果，选择理由尚不成立。
+  usage_reason_en: 'Inference: if a team needs to switch among sandbox backends, an abstraction could
+    reduce repeated adaptation; but the material gives no concrete action or verifiable result, so the
+    reason to choose it is not yet established.'

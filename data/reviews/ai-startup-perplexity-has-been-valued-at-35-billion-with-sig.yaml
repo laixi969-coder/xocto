@@ -40,3 +40,51 @@
   usage_reason_en: 'Inference: compared with page-by-page search and manual summarization, Perplexity
     delivers cited answers directly, reducing the steps of opening and filtering pages for knowledge workers
     who need quick verification with sources.'
+- id: req-full-ai-startup-perplexity-has-been-valued-at-35-billion-with-sig-2026-12-16
+  project_slug: ai-startup-perplexity-has-been-valued-at-35-billion-with-sig
+  level: full
+  reviewed_at: '2026-12-16T10:29:28Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决知识工作者查证事实、整理来源时逐页搜索与人工汇总的痛点；公开材料显示其实时检索并返回带引用答案，旧替代是搜索引擎加人工笔记，结构上成立，但引用质量未经量化核验。
+    evidence_ids:
+    - ev-9524830e73e63200
+    - ev-be889d414f369cfe
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料仅见产品定位与社交/消息应用内嵌入口，未提供可归因到该产品的使用规模、留存或重复使用数据；估值与投资方属于融资信号，不能证明持续采用。
+    evidence_ids:
+    - ev-7024b08c80371eab
+    - ev-3943ddef27690ca1
+  - gate: model
+    status: insufficient
+    reason: 材料称其为免费答案引擎，但未披露订阅档位、企业采购或收入数据；付费可能来自个人订阅或企业 API，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-be889d414f369cfe
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明引用准确率、错误率与人工核验边界，承诺的“准确、可信”答案能否确定性交付缺少可核对证据。
+    evidence_ids:
+    - ev-9524830e73e63200
+    - ev-be889d414f369cfe
+  next_validation: 收集 Perplexity 官方定价页与客户案例，核验订阅或企业付费方式及引用准确性的公开说明。
+  market: ''
+  job: 知识工作者在写作、研究或决策前需要快速查证事实并整理来源时，用自然语言提问，让 Perplexity 检索公开网页并汇总成带引用的答案，完成信息收集。
+  job_en: Knowledge workers who need to verify facts and gather sources before writing, research, or decisions
+    ask natural-language questions and let Perplexity retrieve public web pages and return cited answers,
+    completing information gathering.
+  pain: 公开材料显示 Perplexity 定位为实时检索并返回带引用答案的答案引擎；据此推断，旧流程需逐条打开网页筛选、核对来源并手工汇总，耗时且易遗漏关键信息。
+  pain_en: Public materials position Perplexity as an answer engine that researches the open web in real
+    time and returns cited answers; by inference, the old workflow requires opening and filtering pages
+    one by one and manually consolidating sources, which is time-consuming and easy to miss key information.
+  current_alternative: 用户目前依赖搜索引擎、浏览器标签页和人工笔记逐页查证与整理资料；公开材料中的 Gemini 等通用 AI 助手也构成替代选项。
+  current_alternative_en: Users currently rely on search engines, browser tabs, and manual note-taking
+    to verify and organize material page by page; general AI assistants such as Gemini named in public
+    materials are also alternatives.
+  usage_reason: 推断：相较逐页搜索和人工汇总，Perplexity 直接检索开放网络并返回带引用的简洁答案，减少打开和筛选网页的步骤，适合需要快速查证且保留来源线索的知识工作者。
+  usage_reason_en: 'Inference: compared with page-by-page search and manual summarization, Perplexity
+    researches the open web and returns concise cited answers, reducing the steps of opening and filtering
+    pages for knowledge workers who need quick verification with source trails.'

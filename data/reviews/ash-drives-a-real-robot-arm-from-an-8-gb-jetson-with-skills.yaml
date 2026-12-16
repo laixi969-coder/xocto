@@ -40,3 +40,43 @@
   usage_reason_en: 'Inference: compared with manual teaching, Ash deploys simulation-learned skills directly
     onto low-cost edge devices, skipping per-motion teaching and expensive compute, which suits budget-limited
     small-line and lab developers; public materials give no success rate or user feedback.'
+- id: req-full-ash-drives-a-real-robot-arm-from-an-8-gb-jetson-with-skills-2026-12-16
+  project_slug: ash-drives-a-real-robot-arm-from-an-8-gb-jetson-with-skills
+  level: full
+  reviewed_at: '2026-12-16T10:29:59Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开证据全部指向血液学会 ASH 与 ASHLink 商标声明，无一条涉及机械臂、Jetson 或仿真技能部署，无法还原用户任务、痛点与旧替代，价值结构无从成立。
+    evidence_ids:
+    - ev-c30e9b5ae5e435fb
+    - ev-3653b4cd14db6709
+    - ev-6c7236853d5c920d
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 Ash 项目官方仓库或产品文档，获取技能列表、真实机械臂成功率与部署说明；当前检索到的 ASHLink 与血液学会页面均与该项目无关。
+  market: ''
+  job: 机器人开发者在实验室或小批量产线上，把仿真中训练好的抓取与操作技能部署到 8 GB Jetson 边缘设备，驱动真实机械臂完成搬运任务。
+  job_en: Robot developers deploy manipulation skills trained in simulation onto an 8 GB Jetson edge device
+    in labs or small production lines, driving a real robot arm to complete pick-and-place tasks.
+  pain: 公开材料未提供任何用户痛点证据：没有开发者抱怨、没有示教或大算力训练的成本记录，也没有客户案例说明旧流程哪里难受。
+  pain_en: 'Public materials contain no user pain evidence: no developer complaints, no records of teach-and-play
+    or large-compute training costs, and no customer case describing where the old workflow hurts.'
+  current_alternative: 公开材料未提及任何现有替代方式；人工示教、厂商控制软件或云端训练后部署都只是行业常识，不是本项目证据。
+  current_alternative_en: Public materials mention no existing alternative; manual teaching, vendor control
+    software, or cloud training followed by deployment are industry common sense, not project evidence.
+  usage_reason: 无法说明用户为何选择它：现有证据中没有产品能力描述、成功率、部署方式或用户反馈，无法与任何旧做法形成可核对的对比。
+  usage_reason_en: 'No reason a user would choose it can be stated: the evidence contains no product capability
+    description, success rate, deployment method, or user feedback to compare against any old practice.'

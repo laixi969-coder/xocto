@@ -119,3 +119,54 @@
   usage_reason: 用户要完成的任务是：软件工程师、全栈开发者；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: software engineers, full-stack developers Public materials do not yet
     explain why users choose this product over their existing approach.'
+- id: req-full-mcp-superassistant-g-2026-12-16
+  project_slug: mcp-superassistant-g
+  level: full
+  reviewed_at: '2026-12-16T10:33:11Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决网页端 Gemini 无法触达本地项目与终端、开发者需反复复制粘贴代码的痛点；不采用则多轮修改靠人工搬运、易漏改。产品以 MCP 连接本地目录与命令执行形成输入—动作—交付闭环，属工作流结构推理，公开材料无用户抱怨原文。
+    evidence_ids:
+    - ev-a56933fe62cc730e
+    - ev-20d72e09dd095b5f
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 537 增至 899 说明社区关注度上升，但星标只反映关注而非持续采用；公开材料缺少 issue、讨论或用户反馈说明谁在何种场景实际部署并替代了旧流程。
+    evidence_ids:
+    - ev-a56933fe62cc730e
+    - ev-20d72e09dd095b5f
+  - gate: model
+    status: insufficient
+    reason: 这是开源 fork，公开材料未见定价页、赞助或商业授权信息；付费方可能是个人开发者、团队或纯社区维护，属判断而非已验证事实，缺少可核对的收入路径。
+    evidence_ids:
+    - ev-20d72e09dd095b5f
+  - gate: truth
+    status: insufficient
+    reason: 产品说明称可自动循环工具调用并执行终端命令，但公开材料未提供部署文档、可复现实测或 issue 记录来核验多轮对话可靠性与命令执行的安全边界。
+    evidence_ids:
+    - ev-a56933fe62cc730e
+  next_validation: 追踪该仓库的 issue、discussion 与 README 部署文档，确认实际部署场景、多轮工具调用可靠性及是否出现付费或赞助路径。
+  market: ''
+  job: 使用 Gemini Web 或 Google AI Studio 的开发者，在本地项目目录中让网页端模型直接读取、修改代码并执行终端命令，完成多轮工具调用的编码任务，而不必在浏览器与终端之间来回搬运代码。
+  job_en: Developers using Gemini Web or Google AI Studio who need the web model to read and edit files
+    in a local project directory and run terminal commands, completing multi-step tool-calling coding
+    tasks without shuttling code between browser and terminal.
+  pain: 网页端 Gemini 无法触达本地文件与终端，开发者只能手动复制代码片段、粘贴模型输出、再回到编辑器与终端执行，多轮修改时重复搬运且容易漏改、错位；这是从产品输入—动作—交付闭环推导出的结构性痛点，公开材料未提供用户抱怨原文。
+  pain_en: Web Gemini cannot reach local files or a terminal, so developers must manually copy code snippets,
+    paste model output, and return to the editor and shell each round; repeated hand-carrying across turns
+    is error-prone. This is a structural inference from the product's input-action-delivery loop, not
+    a quoted user complaint.
+  current_alternative: 手动复制粘贴代码到 Gemini Web 并回贴结果；或改用自带本地文件与终端访问能力的 IDE 内编码代理（如命令行/编辑器内 agent）以及官方 API
+    接入。
+  current_alternative_en: Manual copy-paste between the editor and Gemini Web; or switching to coding
+    agents that already have local file and terminal access inside the IDE/CLI, or wiring the official
+    API.
+  usage_reason: 推断：相较手动复制粘贴，产品通过 MCP 把网页端模型接到本地目录与终端，让模型在一次对话内直接读写文件并执行命令、自动循环工具调用，省去每轮人工搬运与回贴这一步，因此已在用
+    Gemini Web 免费额度或 Google AI Studio 做编码的开发者会在多文件修改场景选择它。
+  usage_reason_en: 'Inference: versus manual copy-paste, the product wires the web model to the local
+    directory and terminal via MCP so it reads/writes files and runs commands within one conversation
+    and loops tool calls automatically, removing the per-round manual transfer step; developers already
+    coding with Gemini Web or AI Studio would pick it for multi-file edits.'

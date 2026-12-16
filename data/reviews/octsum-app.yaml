@@ -77,3 +77,54 @@
   usage_reason: 用户要完成的任务是：学生、研究者、内容创作者；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: Students, Researchers, Content Creators Public materials do not yet explain
     why users choose this product over their existing approach.'
+- id: req-full-octsum-app-2026-12-16
+  project_slug: octsum-app
+  level: full
+  reviewed_at: '2026-12-16T10:33:49Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是长视频与批量收藏视频的消化需求：逐集看完再手动记要点耗时，收藏夹积压导致学习与研究进度被拖慢。公开说明给出下载、转写、总结、批量处理收藏夹的输入—动作—交付闭环，替代逐集观看加手记；此为工作流结构推理，尚无用户抱怨或案例佐证痛点强度。
+    evidence_ids:
+    - ev-d3ba1b22a04bce34
+    - ev-4743ba404ed81f92
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库记录显示 234 至 256 个收藏，说明社区注意到该项目，但收藏数只反映关注度，不能证明目标用户持续使用或形成强场景共识；公开材料缺少用户评价、案例或使用反馈。
+    evidence_ids:
+    - ev-d3ba1b22a04bce34
+    - ev-4743ba404ed81f92
+  - gate: model
+    status: insufficient
+    reason: 公开说明称电脑端软件免费使用，但未披露付费主体、定价或单位经济；这是商业证据缺口，不反推需求不存在。
+    evidence_ids:
+    - ev-d3ba1b22a04bce34
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未提供批量处理交付稳定性、转写与总结准确度、人工与安全边界的可复现证据，承诺能否确定性交付尚无法核对。
+    evidence_ids:
+    - ev-d3ba1b22a04bce34
+    - ev-4743ba404ed81f92
+  next_validation: 追踪 OctSum 公开仓库的 issue 与 discussion，以及官网客户案例或定价页，确认实际使用场景、批量处理交付稳定性与付费路径。
+  market: ''
+  job: 学生、研究者和内容消费者在电脑上处理B站、YouTube等站点的长视频或收藏夹批量视频时，需要先下载、转写，再提炼要点与笔记，以便在有限时间内完成学习、文献梳理或内容筛选。
+  job_en: Students, researchers and content consumers working on a computer with long or bulk-saved videos
+    from Bilibili, YouTube and 500+ sites need to download, transcribe and extract notes so they can finish
+    study, literature review or content screening within limited time.
+  pain: 公开材料只说明产品提供下载、转写、总结与批量处理能力，未给出用户抱怨或案例；从工作流结构推断，痛点是逐集看完再手动记要点耗时，长视频与收藏夹积压导致信息无法及时消化，不处理的代价是学习与研究进度被拖慢。
+  pain_en: Public materials only describe download, transcription, summarization and batch processing;
+    no user complaints or cases are given. By workflow inference, the pain is that watching every episode
+    and hand-writing notes is slow, and long videos plus backlogged playlists block timely digestion,
+    delaying study and research progress.
+  current_alternative: 公开材料未说明用户现有做法；结构上可推断的替代是逐集观看并手动记笔记、使用平台自带字幕或通用转写工具后再人工整理，以及收藏夹长期积压不处理。
+  current_alternative_en: Public materials do not state current user practice; structurally inferable
+    alternatives are watching episode by episode with manual notes, using platform captions or generic
+    transcription tools followed by manual editing, or leaving playlists unprocessed.
+  usage_reason: 推断：相较逐集观看加手动记要点，产品把下载、转写、总结与批量处理收藏夹合并为一次操作，省去逐集打开、复制字幕和手工整理这几步，因此需要快速消化长视频或成批收藏视频的学生与研究者会在赶进度时选择它；公开材料尚无用户反馈证实这一动机。
+  usage_reason_en: 'Inference: compared with watching episode by episode and hand-writing notes, the product
+    merges download, transcription, summarization and batch playlist processing into one action, removing
+    the steps of opening each video, copying captions and manually organizing. Students and researchers
+    needing to digest long or bulk-saved videos quickly would choose it under time pressure; public materials
+    contain no user feedback confirming this motive.'

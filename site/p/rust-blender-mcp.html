@@ -89,31 +89,31 @@
     <div class="product-story-grid">
       <article class="product-panel">
         <span class="field-k">使用场景</span>
-        <p class="product-lead">3D 建模师、独立游戏开发者</p>
-        <p>公开材料尚未说明用户目前如何完成这项工作、它实际替代了什么。</p>
-        <p>它试图减少完成这项任务时的摩擦；公开用户材料尚未说明不解决的具体代价、发生频率或后果。</p>
+        <p class="product-lead">3D 建模师或独立游戏开发者在用 AI 助手驱动 Blender 执行多步建模指令（批量生成、调整、导出资产）时，需要让每次工具调用在可接受时间内返回，从而连续完成整批资产操作而不必手动反复切换窗口。</p>
+        <p>公开材料未描述用户现状；结构上可推断的旧做法是使用现有 Python 版 Blender MCP 桥接层，或直接在 Blender 界面里手动逐步执行建模操作。</p>
+        <p>公开材料只给出“20x faster tool calls”这一产品声明，未提供用户抱怨或延迟实测；从工作流结构推断，AI 驱动的多步建模是串行调用链，单次桥接延迟会被步数放大，慢到一定程度就会打断批处理节奏，迫使用户退回手动操作。</p>
       </article>
       <article class="product-panel product-panel-call">
         <span class="field-k">xOcto 的判断</span>
-        <h3>问题已识别，需求强度未明</h3>
+        <h3>需求有依据</h3>
         <p>MCP 生态正让 AI 助手直接操控专业 3D 软件成为标配，瓶颈从模型能力转向桥接层性能。切入：面向 3D 外包工作室或游戏资产管线，按交付资产数收费的 AI 建模代理；Rust 性能层是可复制机制，行业专属指令集与质检环节是壁垒。</p>
       </article>
       <article class="product-panel">
         <span class="field-k">使用理由</span>
         <h3>为什么用户会选择它</h3>
-        <p>用户要完成的任务是：3D 建模师、独立游戏开发者；现有材料尚未说明，用户相较原有做法为什么会选择它。</p>
+        <p>推断：相较 Python 版桥接层，它以 Rust 重写 MCP 桥接层并宣称单次工具调用延迟压缩约 20 倍，减少的是每次调用等待这一步的负担，使多步批量资产操作能在可接受时间内跑完；因此需要连续驱动 Blender 执行多步指令的建模师或独立开发者会在批处理场景下选择它。</p>
       </article>
       <article class="product-panel product-panel-question">
         <span class="field-k">还不能轻易下结论的地方</span>
         <h3>真正值得继续追问的矛盾</h3>
-        <p>公开补证：追踪项目文档、issue 和 discussion，确认谁在何种强场景部署、替代了什么旧流程。</p>
+        <p>追踪该仓库的 README 基准测试说明、issue 与 discussion，确认是否有可复现的延迟对比数据及真实用户报告的多步建模使用场景。</p>
       </article>
     </div>
 
     <div class="product-audiences">
       <div class="field field-take">
         <span class="field-k">如果你正在做这项工作</span>
-        <p><strong>值得拆解</strong>。用户要完成的任务是：3D 建模师、独立游戏开发者；现有材料尚未说明，用户相较原有做法为什么会选择它。</p>
+        <p><strong>值得试用</strong>。推断：相较 Python 版桥接层，它以 Rust 重写 MCP 桥接层并宣称单次工具调用延迟压缩约 20 倍，减少的是每次调用等待这一步的负担，使多步批量资产操作能在可接受时间内跑完；因此需要连续驱动 Blender 执行多步指令的建模师或独立开发者会在批处理场景下选择它。</p>
       </div>
       <div class="field">
         <span class="field-k">怎样切入 / 可以借走什么</span>
@@ -124,38 +124,41 @@
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>3D 建模师或独立游戏开发者用 AI 助手驱动 Blender 执行多步建模指令时，rust-blender-mcp 以 Rust 重写 MCP 桥接层，将单次工具调用延迟压缩约 20 倍，使批量化 3D 资产操作在可接受时间内完成，无需手动反复切换窗口。商用定价与交付方案尚未披露。</p></div>
-        <div><span class="field-k">工作流推理</span><p>用户要完成的任务是：3D 建模师、独立游戏开发者；现有材料尚未说明，用户相较原有做法为什么会选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>公开补证：追踪项目文档、issue 和 discussion，确认谁在何种强场景部署、替代了什么旧流程。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决的是用 AI 助手驱动 Blender 执行多步建模指令时单次工具调用过慢、批处理被打断的需求；公开事实仅有仓库自述“20x faster tool calls”，痛点强度属工作流结构推理，尚无用户抱怨或延迟实测佐证。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较 Python 版桥接层，它以 Rust 重写 MCP 桥接层并宣称单次工具调用延迟压缩约 20 倍，减少的是每次调用等待这一步的负担，使多步批量资产操作能在可接受时间内跑完；因此需要连续驱动 Blender 执行多步指令的建模师或独立开发者会在批处理场景下选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪该仓库的 README 基准测试说明、issue 与 discussion，确认是否有可复现的延迟对比数据及真实用户报告的多步建模使用场景。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">01 · 价值</span>
-            <strong>证据不足</strong>
+            <strong>已有支持</strong>
           </div>
-          <p>产品主张帮助用户完成：“3D 建模师或独立游戏开发者用 AI 助手驱动 Blender 执行多步建模指令时，rust-blender-mcp 以 Rust 重写 MCP 桥接层，将单次工具调用延迟压缩约 20 倍，使批量化”。具体痛点强度与不采用代价尚未由用户证据核验。</p>
+          <p>它解决的是用 AI 助手驱动 Blender 执行多步建模指令时单次工具调用过慢、批处理被打断的需求；公开事实仅有仓库自述“20x faster tool calls”，痛点强度属工作流结构推理，尚无用户抱怨或延迟实测佐证。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">02 · 共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>已有采用或关注仍应记录，但不能替代痛点证据；公开代码仓库记录为 1,510 个收藏、112 个复刻；这说明社区注意到它，但不足以证明目标用户会持续使用或付费。</p>
+          <p>仓库收藏数从 836 升至 1,529，说明开发者社区持续关注，但收藏与关注只属规模信号，公开材料没有 issue、讨论或用户反馈证明目标建模师已把它留在工作流中。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/EL4CTEO/rust-blender-mcp" target="_blank" rel="noopener">rust-blender-mcp · 2026-12-04 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">03 · 模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>付费主体、定价与单位经济尚未核验；这是商业证据缺口，不反推问题不存在。</p>
+          <p>这是开源仓库，未披露定价、付费主体或商业交付方案；可能的付费方是使用 Blender 的工作室或独立开发者，但属判断而非已验证事实，开源项目也可能无直接收入路径。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">04 · 求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>交付能否稳定发生、以及人工与安全边界，尚缺可复现的公开证据。</p>
+          <p>“20x faster”仅为仓库自述，缺少可复现的基准测试、部署文档与安全边界说明，无法核对交付是否稳定发生以及 AI 批量操作 Blender 场景时的人工干预边界。</p>
         </article>
       </div>
     </details>
@@ -178,7 +181,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-14。未发现仅限该覆盖范围。 · 2026-12-14</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-16。未发现仅限该覆盖范围。 · 2026-12-16</p>
       </div>
     </div>
   </section>
@@ -249,7 +252,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%88%9B%E4%BD%9C">
-        AI + 创作 共 430 个 →
+        AI + 创作 共 457 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -341,7 +344,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3609 个案例 · 178 份生意判断</span>
+    <span>3858 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-16</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

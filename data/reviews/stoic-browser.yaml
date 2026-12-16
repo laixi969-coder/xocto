@@ -40,3 +40,46 @@
   usage_reason_en: 'Inference: compared with manually switching profiles, the product gives each agent
     its own signed-in workspace, removing the login and switching step before each task, so operations
     or research teams running multi-account web tasks would choose it as agent tasks multiply.'
+- id: req-full-stoic-browser-2026-12-16
+  project_slug: stoic-browser
+  level: full
+  reviewed_at: '2026-12-16T10:35:26Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 候选摘要只说明每个代理获得独立已登录工作区，未给出用户任务、痛点、现有替代或不采用的后果；所引证据均为“stoic”词典释义与斯多葛哲学条目，与浏览器产品无关，无法支撑价值判断。
+    evidence_ids:
+    - ev-ec7b73e0a921e8dd
+    - ev-e91c7d57b27fcb8c
+    - ev-834886f169812168
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Stoic Browser 官网产品页或部署文档，确认其输入、执行动作、交付结果以及代理授权与登录凭据管理机制。
+  market: ''
+  job: 运营或研究人员在让多个 AI 代理分别登录不同账号、并行处理网页任务时，需要每个代理在独立且已登录的浏览器工作区中完成各自操作。
+  job_en: Operations or research staff running multiple AI agents on different accounts need each agent
+    to complete its web tasks inside a separate, already signed-in browser workspace.
+  pain: 公开材料未提供任何用户痛点证据；候选摘要只描述了产品隔离登录态的方式，没有说明多代理共用登录态会造成什么具体损失或用户目前如何绕过。
+  pain_en: The public material contains no user pain evidence; the candidate summary only describes how
+    the product isolates login states, without stating what loss shared sessions cause or how users currently
+    work around it.
+  current_alternative: 公开材料未记录用户当前采用的替代方式，例如手工切换浏览器配置文件、反复登录登出或为每个代理单独准备环境，这些均无证据支持。
+  current_alternative_en: The public material records no current alternative, such as manually switching
+    browser profiles, repeated login/logout, or preparing a separate environment per agent; none of these
+    is evidenced.
+  usage_reason: 推断：若产品确实让每个代理直接拥有独立已登录工作区，可省去任务前的登录与切换步骤；但公开材料未说明输入、动作与交付结果，无法确认哪类用户会在什么情况下选择它。
+  usage_reason_en: 'Inference: if the product truly gives each agent its own signed-in workspace, it could
+    remove the login and switching step before each task; however, the public material does not describe
+    inputs, actions, or deliverables, so it is unclear which users would choose it and when.'

@@ -42,3 +42,49 @@
     can do fewer one-by-one lookups and manual comparisons when investigating abnormal clustering or planning
     adjacent subnets, making it suitable when an overall view is needed; actual data coverage and query
     capabilities are not yet verified.'
+- id: req-full-ipv4-explorer-2026-12-16
+  project_slug: ipv4-explorer
+  level: full
+  reviewed_at: '2026-12-16T10:32:29Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决地址空间难以整体查看的问题，但公开证据只说明 IPv4 是 32 位地址、在线站点可查单个 IP 位置，未显示工程师因缺少全地址地图而受阻；痛点与不采用后果均属推断，展示性大于刚性。
+    evidence_ids:
+    - ev-17ddfe29652a6657
+    - ev-89e5c6dce011e533
+    - ev-db9b69d1d121c7a2
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 IPv4 Explorer 官网或仓库的部署文档与数据来源说明，核对地址归属数据覆盖范围、更新频率及是否提供可复现的网段查询结果。
+  market: ''
+  job: 网络工程师或安全分析人员在排查地址归属、规划网段或向非技术同事解释地址空间时，希望把大量 IPv4 地址的分布与相邻关系放在一张可缩放地图上整体查看。
+  job_en: Network engineers or security analysts investigating address ownership, planning subnets, or
+    explaining address space to non-technical colleagues want to view the distribution and adjacency of
+    large numbers of IPv4 addresses on one zoomable map.
+  pain: 公开材料只说明 IPv4 是 32 位地址、仍在承载大量互联网流量，以及在线站点可显示单个 IP 的位置；没有任何证据表明工程师在排查或规划时因缺少“全地址空间地图”而受阻，痛点属于编辑推断而非公开事实。
+  pain_en: Public material only states that IPv4 is a 32-bit address still carrying much Internet traffic
+    and that online sites show the location of a single IP; there is no evidence that engineers are blocked
+    by the lack of an all-address-space map when investigating or planning, so the pain is editorial inference
+    rather than a public fact.
+  current_alternative: 公开证据显示，用户可用 whatismyipaddress.com 这类在线站点查询单个 IP 的位置、城市、国家与 ISP；工程师日常还依赖 whois、电子表格和地址管理工具，但这些替代方式本身未被公开材料描述为痛点。
+  current_alternative_en: Public evidence shows users can look up a single IP's location, city, country
+    and ISP on sites like whatismyipaddress.com; engineers also rely on whois, spreadsheets and address
+    management tools, but these alternatives are not described as painful in the public material.
+  usage_reason: 推断：若地图能按网段缩放并叠加归属信息，工程师在排查异常聚集或规划相邻网段时可少做逐条查询；但公开材料未说明数据来源、更新频率或查询能力，且“看全部地址分布”更像展示性需求，缺少必须使用它的任务约束。
+  usage_reason_en: 'Inference: if the map can zoom by subnet and overlay ownership data, engineers could
+    do fewer one-by-one lookups when investigating clustering or planning adjacent subnets; however, public
+    material does not state data sources, update frequency or query capability, and viewing the whole
+    address distribution looks more like a display want than a task with a hard constraint.'

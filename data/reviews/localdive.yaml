@@ -39,3 +39,52 @@
   usage_reason_en: 'Inference: compared with cloud voice assistants, it performs speech recognition, action
     selection, and responses locally, reducing data-egress concerns; privacy-conscious users who need
     voice computer control would choose it.'
+- id: req-full-localdive-2026-12-16
+  project_slug: localdive
+  level: full
+  reviewed_at: '2026-12-16T10:32:53Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决本地语音操作电脑并避免语音与屏幕数据外传的需求，痛点在于云端语音助手的数据外传顾虑与纯手工键鼠操作的持续负担；仓库公开说明四部分均在本机运行，交付闭环可确定。此为工作流结构推理，具体任务范围与人工确认边界仍缺公开材料。
+    evidence_ids:
+    - ev-f9078572ce02281d
+  - gate: consensus
+    status: insufficient
+    reason: 仓库公开说明只能证明产品定位与开发者关注，缺少用户评价、客户案例或持续使用证据；且同名农业AI站点 localdive.tech 与该项目无关，不能作为共识证据。
+    evidence_ids:
+    - ev-f9078572ce02281d
+    - ev-f8cba75a8621fc07
+  - gate: model
+    status: insufficient
+    reason: 仓库标注为免费开源，未披露定价、托管服务、支持合同或捐赠等付费路径；收入可能来自 to C 捐赠或 to B 定制支持，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-f9078572ce02281d
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明本地模型资源要求、误点击处理与人工确认机制，承诺的确定性交付尚不能核验；农业AI站点的“伴跑支持”描述属于另一产品，不能用于本项。
+    evidence_ids:
+    - ev-f9078572ce02281d
+    - ev-2b854ee3a886299d
+  next_validation: 追踪 公开代码仓库 仓库 EschatiaLabs/localdive 的 README、安装文档与 issue/discussion，核验本地运行资源要求、支持的操作范围、误操作确认机制及用户反馈。
+  market: ''
+  job: 希望用语音操作电脑、又不愿语音和屏幕数据离开本机的用户，在需要点击、输入或切换界面时，用 localdive 接收语音指令、由本地决策模型选择动作并执行点击，再用本地语音模型回应，完成本机操作。
+  job_en: Users who want to operate their computer by voice without voice or screen data leaving the machine
+    use localdive to receive spoken instructions, let a local decision model choose and execute clicks,
+    and get spoken responses from a local voice model, completing on-device operations.
+  pain: 公开仓库说明该工具是“完全本地、免费开源”的语音电脑操作方案，并强调“全部在本机”；由此推断，用户痛点是云端语音助手会把语音与屏幕内容传出设备，而纯手工操作又需要持续使用键盘鼠标。这是工作流结构推理，不是用户反馈事实。
+  pain_en: The public repository describes the tool as a fully local, free and open-source voice computer-use
+    alternative and stresses that everything runs on the machine; inferred pain is that cloud voice assistants
+    send voice and screen content off-device, while manual operation requires continuous keyboard and
+    mouse use. This is workflow-structural inference, not user-reported fact.
+  current_alternative: 公开材料未列出具体竞品使用情况；可识别的旧做法是云端语音助手（如仓库所对标的 OpenAI Skydive 类方案）以及手工键盘鼠标操作。
+  current_alternative_en: Public materials do not document specific competitor usage; the identifiable
+    old approaches are cloud voice assistants (the OpenAI Skydive-style alternative the repository positions
+    against) and manual keyboard-and-mouse operation.
+  usage_reason: 推断：相较云端语音助手，localdive 把语音识别、动作决策、点击执行和语音回应都放在本机完成，省去把语音与屏幕内容上传云端这一步，因此重视数据不出本机、又需要语音操作电脑的用户会在处理敏感屏幕内容时选择它。
+  usage_reason_en: 'Inference: compared with cloud voice assistants, localdive performs speech recognition,
+    action selection, click execution, and voice response on the machine, removing the step of uploading
+    voice and screen content to the cloud; privacy-conscious users who need voice computer control would
+    therefore choose it when handling sensitive on-screen content.'

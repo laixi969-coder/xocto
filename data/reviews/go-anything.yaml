@@ -118,3 +118,52 @@
   usage_reason: 用户要完成的任务是：后端工程师、平台工程师；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: Backend Engineer, Platform Engineer Public materials do not yet explain
     why users choose this product over their existing approach.'
+- id: req-full-go-anything-2026-12-16
+  project_slug: go-anything
+  level: full
+  reviewed_at: '2026-12-16T10:31:56Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是把现有服务迁往 Go 时逐段重写并保证行为一致的需求，痛点是跨语言语义差异导致的行为偏差与人工对照成本高；产品以逐段翻译加每步与原实现对比校验交付可核对的 Go 版本。此为基于迁移任务结构的工作流推理，公开材料尚无用户抱怨或事故数据。
+    evidence_ids:
+    - ev-2c81e96a28bd617d
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从 323 升至 500，说明开发者社区持续关注该迁移工具；但收藏与关注属于规模信号，不能证明目标工程师已将其用于实际迁移或持续使用，公开材料缺少 issue、讨论或使用反馈。
+    evidence_ids:
+    - ev-389a2f5126d144c2
+    - ev-2c81e96a28bd617d
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或授权方式，开源仓库形态下钱可能来自企业支持、托管服务或纯社区维护，这是判断而非已验证事实；迁移属低频一次性任务，复购路径尚不清晰。
+    evidence_ids:
+    - ev-2c81e96a28bd617d
+  - gate: truth
+    status: insufficient
+    reason: 产品承诺每步与原实现对比校验，但公开材料未给出可复现的迁移结果、边界情况处理说明或人工审阅边界，交付确定性尚缺实测证据；摘要亦承认边界情况仍需人工审阅。
+    evidence_ids:
+    - ev-2c81e96a28bd617d
+  next_validation: 追踪 go-anything 仓库的 issue 与 discussion，查找真实迁移案例、失败报告与维护者对边界情况的处理说明，以核验交付确定性与实际使用场景。
+  market: ''
+  job: 后端或平台工程师在需要把现有 TypeScript、Python、Java 等服务迁往 Go（如降低运行时开销、统一技术栈或替换已停止维护的语言运行时）时，逐段处理原代码库，产出行为一致的
+    Go 版本。
+  job_en: Backend or platform engineers migrating an existing TypeScript, Python, Java or similar service
+    to Go (for lower runtime overhead, stack consolidation, or replacing an unmaintained runtime) work
+    through the codebase piece by piece to produce a behaviorally equivalent Go version.
+  pain: 跨语言重写是高风险、长周期工作：语义差异（并发模型、错误处理、类型系统）容易在迁移中引入行为偏差，而人工逐函数对照原实现成本高、易漏边界情况；公开材料未给出用户抱怨或事故数据，此痛点为基于迁移任务结构的工作流推理。
+  pain_en: 'Cross-language rewrites are high-risk, long-cycle work: semantic differences (concurrency
+    model, error handling, type system) easily introduce behavioral drift, and manually comparing each
+    function against the original is costly and misses edge cases; no public user complaints or incident
+    data exist, so this pain is a workflow-structure inference.'
+  current_alternative: 目前通常由工程师手工重写并依赖既有测试套件回归，或使用通用 LLM 代码翻译后人工逐段审阅；公开材料未说明这些替代方式的实际使用情况。
+  current_alternative_en: Today engineers typically rewrite by hand and rely on existing test suites for
+    regression, or use generic LLM code translation followed by manual review; public materials do not
+    describe actual usage of these alternatives.
+  usage_reason: 推断：相较手工重写或通用翻译后人工比对，该工具在每一步翻译后立即与原始实现做行为对比校验，把“事后靠测试发现偏差”前移为“逐段即时核对”，减少工程师逐函数人工对照的负担；因此正在做大规模迁移、且已有可运行原实现的团队会在迁移过程中选择它。
+  usage_reason_en: 'Inference: compared with hand rewriting or generic translation plus manual diffing,
+    the tool checks each translated piece against the original behavior immediately, moving drift detection
+    from after-the-fact test failures to per-step verification and reducing manual function-by-function
+    comparison; teams running a large migration with a runnable original would choose it during that migration.'

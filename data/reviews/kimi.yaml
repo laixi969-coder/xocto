@@ -109,3 +109,56 @@
   usage_reason: 用户要完成的任务是：个人用户、企业开发者；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: Individual users, Enterprise developers Public materials do not yet explain
     why users choose this product over their existing approach.'
+- id: req-full-kimi-2026-12-16
+  project_slug: kimi
+  level: full
+  reviewed_at: '2026-12-16T10:32:43Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决个人与企业开发者在问答、翻译、文档制作、复杂编程、3D 建模与金融研究中的多步骤任务，痛点是自行检索、编写与整合的负担；官网与下载页显示其以文本或文件输入、生成回答或文档的方式交付，旧替代为搜索加手工或通用
+      AI 助手。此为工作流结构推理，公开材料未给出痛点频率与不采用代价。
+    evidence_ids:
+    - ev-701c1166345e9649
+    - ev-2f99b5905d86c9bf
+    - ev-65bf9f0edf4ed396
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料仅有 2026 年 8 月 MAU 约 2269 万、环比下降 12.4% 的规模与关注度信号，属于规模证据而非持续采用证据；缺少用户评价、客户案例或留存数据说明用户是否将其留在工作流中。
+    evidence_ids:
+    - ev-65bf9f0edf4ed396
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、订阅或企业采购信息，付费主体与单位经济无法核验；从产品形态推断可能来自个人订阅、企业 API 或开发者工具付费，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-2f99b5905d86c9bf
+  - gate: truth
+    status: insufficient
+    reason: 官网宣称 K3.1 Pro 可应对复杂编程、3D 建模与深度金融研究，但缺少可复现的公开评测、部署文档或用户反馈来核验交付是否确定发生，以及人工与安全边界如何设定。
+    evidence_ids:
+    - ev-701c1166345e9649
+    - ev-4b845d675be1dde7
+  next_validation: 追踪 Kimi 官网定价页与 Kimi Code 开发者文档，确认订阅或 API 付费路径及企业采购信息是否公开。
+  market: ''
+  job: 个人用户与企业开发者在日常问答、翻译、文档与 PPT 制作、复杂编程项目、3D 建模和金融研究等场景中，把文本或文件交给 Kimi，要求其生成回答、文档或代码，以完成原本需要自行检索、写作或编码的任务。
+  job_en: Individual users and enterprise developers hand text or files to Kimi for everyday Q&A, translation,
+    document and PPT creation, complex coding projects, 3D modeling, and financial research, expecting
+    answers, documents, or code that complete tasks they would otherwise do by hand.
+  pain: 公开材料显示 Kimi 面向“复杂编程项目、3D 建模、深度金融研究”等任务，说明用户在这些高门槛、多步骤工作中存在自行检索、编写与整合的负担；但公开证据未给出不采用的具体代价、发生频率或用户抱怨，痛点强度主要来自工作流结构推理。
+  pain_en: Public materials position Kimi for complex coding projects, 3D modeling, and in-depth financial
+    research, implying a burden of manual search, writing, and integration in these high-threshold, multi-step
+    tasks; however, public evidence does not quantify the cost, frequency, or user complaints, so pain
+    intensity rests on workflow-structure inference.
+  current_alternative: 公开材料未直接说明用户当前如何完成这些任务；从产品形态推断，旧做法是通用搜索引擎、手工写作与编码，或使用其他通用 AI 助手，Kimi 以对话式输入文本或文件、生成回答或文档的方式替代这些步骤。
+  current_alternative_en: Public materials do not directly state how users complete these tasks today;
+    inferred from the product form, the old approach is general web search, manual writing and coding,
+    or other general-purpose AI assistants, which Kimi replaces by taking text or files in conversation
+    and generating answers or documents.
+  usage_reason: 推断：相较搜索引擎加手工整理，Kimi 通过一次输入文本或文件直接产出回答、文档或代码，减少检索、拼接与初稿撰写步骤；需要处理复杂编程、3D 建模或金融研究材料的个人与企业开发者，会在希望把多步骤任务压缩为一次对话交付时选择它。公开材料未提供用户反馈证实这一动机。
+  usage_reason_en: 'Inference: compared with search plus manual assembly, Kimi takes text or files in
+    one step and returns answers, documents, or code, cutting the search, stitching, and first-draft steps;
+    individual users and enterprise developers handling complex coding, 3D modeling, or financial research
+    materials would choose it when they want a multi-step task delivered in one conversation. Public materials
+    provide no user feedback confirming this motive.'

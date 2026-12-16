@@ -38,3 +38,50 @@
   usage_reason: 推断：产品直接返回带引用的答案，减少逐页打开与人工汇总的步骤，适合需要快速核对来源的研究与知识工作者。
   usage_reason_en: 'Inference: the product returns cited answers directly, cutting page-by-page opening
     and manual aggregation for researchers who need to verify sources quickly.'
+- id: req-full-perplexity-raises-at-35b-valuation-with-participation-from-n-2026-12-16
+  project_slug: perplexity-raises-at-35b-valuation-with-participation-from-n
+  level: full
+  reviewed_at: '2026-12-16T10:34:22Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决带来源答案的检索与引用整理需求：旧流程需逐页打开结果并人工核对来源，负担重；产品以实时检索加引用回答直接交付，属工作流结构推理，公开材料未提供用户抱怨或采用数据。
+    evidence_ids:
+    - ev-5cd1ac11406e2dce
+    - ev-a442348796ddd293
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料仅说明产品可在社交与消息应用内直接提问，属功能与分发描述；缺少用户评价、客户案例或持续使用证据，无法判断共识卡在感知、场景还是利益环节。
+    evidence_ids:
+    - ev-a442348796ddd293
+    - ev-5cd1ac11406e2dce
+  - gate: model
+    status: insufficient
+    reason: 材料未披露企业版定价、订阅价格或采购路径；融资与估值属规模证据，不能说明钱从哪一方来，付费模式仅为推断而非已验证事实。
+    evidence_ids:
+    - ev-5cd1ac11406e2dce
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明引用准确性、模型路由的可靠性及人工确认边界，交付确定性缺少可核对依据；产品承诺带引用回答，但引用是否准确未被公开材料验证。
+    evidence_ids:
+    - ev-5cd1ac11406e2dce
+  next_validation: 收集 Perplexity 官方企业版定价页或公开客户案例，确认企业付费路径、交付形式与引用准确性说明。
+  market: ''
+  job: 企业研究与知识工作者在需要快速获得可追溯来源的答案时，输入问题，由 Perplexity 实时检索公开网页并返回带引用的简明回答，用于撰写报告、核对事实或做初步调研。
+  job_en: Enterprise researchers and knowledge workers who need quickly traceable answers enter a question
+    and have Perplexity search the open web in real time and return concise, cited answers for reports,
+    fact-checking, or preliminary research.
+  pain: 公开材料显示产品定位为实时检索并给出带引用答案；据此推断，旧流程中用户需逐页打开搜索结果、判断来源可信度并手工汇总引用，核对与整理环节负担重，且通用聊天助手不提供可追溯来源。
+  pain_en: Public materials position the product as real-time search returning cited answers; by inference,
+    the old workflow requires opening results page by page, judging source credibility, and manually compiling
+    citations, while general chat assistants offer no traceable sources.
+  current_alternative: 传统搜索引擎加人工逐页核对与整理引用，或使用通用聊天助手（如 Gemini 等）获取无来源标注的回答。
+  current_alternative_en: Traditional search engines with manual page-by-page checking and citation compilation,
+    or general chat assistants (e.g., Gemini) that return answers without source attribution.
+  usage_reason: 推断：相较搜索引擎加人工汇总，产品在单次回答中直接附上来源链接，省去逐页打开与手工摘录引用的步骤，并让用户能点开核对；需要快速产出可追溯答案的研究与知识工作者会在核对事实或起草报告时选择它。
+  usage_reason_en: 'Inference: compared with search engines plus manual aggregation, the product attaches
+    source links directly in a single answer, removing page-by-page opening and manual citation transcription
+    while letting users click through to verify; researchers needing traceable answers quickly would choose
+    it for fact-checking or drafting.'

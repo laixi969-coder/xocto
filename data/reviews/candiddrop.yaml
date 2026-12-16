@@ -40,3 +40,46 @@
   usage_reason_en: 'Inference: guests upload by scanning a QR code and then retrieve photos they appear
     in via a selfie, skipping the step of browsing an entire album photo by photo, so wedding and event
     hosts with many guest photos would try it.'
+- id: req-full-candiddrop-2026-12-16
+  project_slug: candiddrop
+  level: full
+  reviewed_at: '2026-12-16T10:30:20Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决活动后从大量现场照片中找出自己出镜照片的需求，痛点是照片分散、人工翻找慢；这是基于产品说明的工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-5561deb734d3c4b6
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有产品一句话说明，没有用户评价、客户案例或使用数据，无法判断目标用户是否实际采用或持续使用。
+    evidence_ids:
+    - ev-5561deb734d3c4b6
+  - gate: model
+    status: insufficient
+    reason: 未披露定价；推断买方可能是婚礼或活动主办方，也可能由摄影师作为增值服务采购，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-5561deb734d3c4b6
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明人脸数据的存储与删除方式，也未说明检索准确率和照片交付形式，交付确定性缺少公开证据。
+    evidence_ids:
+    - ev-5561deb734d3c4b6
+  next_validation: 收集 CandidDrop 官网的定价页与隐私说明，确认按活动或按照片的收费方式以及人脸数据的存储与删除规则。
+  market: ''
+  job: 婚礼或活动结束后，主办方与宾客面对分散在多位宾客手机和摄影师相册中的大量现场照片，需要找出自己出镜的照片。
+  job_en: After a wedding or event, hosts and guests need to find the photos they appear in among many
+    on-site pictures scattered across guests' phones and photographers' albums.
+  pain: 公开材料仅说明产品是二维码收集加自拍人脸搜索；痛点来自结构推理：照片分散、人工逐张翻找或群内询问耗时，宾客常拿不到自己出镜的照片。
+  pain_en: 'Public materials only describe QR collection plus selfie face search; the pain is inferred
+    structurally: photos are scattered, manual browsing or asking in group chats is slow, and guests often
+    never get the pictures they appear in.'
+  current_alternative: 摄影师事后整理相册并通过网盘或社交群分享，或由主办方在群里逐个询问。
+  current_alternative_en: Photographers sort albums afterward and share via cloud drives or social groups,
+    or hosts ask one by one in group chats.
+  usage_reason: 推断：宾客扫码上传后，用自拍直接检索出自己出镜的照片，省去在整本相册里逐张翻找这一步，因此有大量宾客照片的婚礼和活动主办方会尝试它。
+  usage_reason_en: 'Inference: after guests upload by scanning a QR code, they retrieve photos they appear
+    in via a selfie, skipping the step of browsing an entire album photo by photo, so wedding and event
+    hosts with many guest photos would try it.'

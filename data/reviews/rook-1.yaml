@@ -40,3 +40,48 @@
   usage_reason_en: 'Inference: if Rook-1 can continuously scan and directly fix risks, teams could skip
     manual triage and fixing; the material does not explain the fix method or reliability, so the reason
     to choose it cannot be confirmed.'
+- id: req-full-rook-1-2026-12-16
+  project_slug: rook-1
+  level: full
+  reviewed_at: '2026-12-16T10:34:49Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决软件团队发布前发现并修复代码安全风险的需求：未发现的风险可能导致安全事件，人工审计与修复耗时。产品定位为持续运行的安全代理，能发现并修复风险；这是基于一句产品说明的工作流结构推理，具体扫描对象与修复动作未披露。
+    evidence_ids:
+    - ev-c8fd0267ac42caae
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 公开资料 产品发布信息，没有用户采用、持续使用或客户案例的公开证据，无法确认团队是否将其纳入发布前流程。
+    evidence_ids:
+    - ev-c8fd0267ac42caae
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、付费方或商业路径；可能的买方是软件团队或安全负责人，这是判断而非已验证事实，公开材料没有采购或订阅记录。
+    evidence_ids:
+    - ev-c8fd0267ac42caae
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明接入方式、修复准确率、误报处理与人工确认边界；安全代理能否确定性交付修复结果尚缺公开核验。
+    evidence_ids:
+    - ev-c8fd0267ac42caae
+  next_validation: 收集 Rook-1 的官方定价页、部署文档或客户案例，核对安全代理的接入方式、修复范围与交付结果。
+  market: ''
+  job: 软件团队在代码提交和发布前，需要处理代码库中的安全风险，完成扫描、发现与修复，以避免带风险上线。
+  job_en: Software teams before code submission and release need to handle security risks in their codebase
+    by scanning, finding, and fixing them so risky code does not ship.
+  pain: 公开材料只有一句产品定位；痛点来自工作流推理：发布前未发现代码风险可能导致安全事件，人工审计与修复耗时，且静态扫描结果需要人工分诊。
+  pain_en: 'Public material contains only a one-line product positioning; the pain is inferred from workflow
+    structure: undetected code risks before release can cause security incidents, manual auditing and
+    fixing are time-consuming, and static scan results require manual triage.'
+  current_alternative: 团队通常使用静态扫描工具或人工代码审计发现风险，再手工修复；公开材料未提供用户反馈说明这一替代方式的具体负担。
+  current_alternative_en: Teams typically use static scanning tools or manual code audits to find risks
+    and then fix them by hand; public material provides no user feedback on the specific burden of this
+    alternative.
+  usage_reason: 推断：若 Rook-1 能持续扫描代码库并直接修复风险，团队可省去人工分诊和手工修复的步骤，因此发布前需要控制安全风险的团队会考虑使用；但材料未说明修复方式与可靠性，选择理由尚不能确认为事实。
+  usage_reason_en: 'Inference: if Rook-1 can continuously scan the codebase and directly fix risks, teams
+    could skip manual triage and hand-fixing, so teams needing to control security risk before release
+    would consider it; however, the material does not explain the fix method or reliability, so the reason
+    to choose it cannot be confirmed as fact.'

@@ -124,3 +124,52 @@
   usage_reason: 用户要完成的任务是：3D 建模师、独立游戏开发者；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: 3D modelers, indie game developers Public materials do not yet explain
     why users choose this product over their existing approach.'
+- id: req-full-rust-blender-mcp-2026-12-16
+  project_slug: rust-blender-mcp
+  level: full
+  reviewed_at: '2026-12-16T10:34:52Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是用 AI 助手驱动 Blender 执行多步建模指令时单次工具调用过慢、批处理被打断的需求；公开事实仅有仓库自述“20x faster tool calls”，痛点强度属工作流结构推理，尚无用户抱怨或延迟实测佐证。
+    evidence_ids:
+    - ev-5d1aae4759fb846c
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从 836 升至 1,529，说明开发者社区持续关注，但收藏与关注只属规模信号，公开材料没有 issue、讨论或用户反馈证明目标建模师已把它留在工作流中。
+    evidence_ids:
+    - ev-5d1aae4759fb846c
+    - ev-999f1cd62dcdda52
+  - gate: model
+    status: insufficient
+    reason: 这是开源仓库，未披露定价、付费主体或商业交付方案；可能的付费方是使用 Blender 的工作室或独立开发者，但属判断而非已验证事实，开源项目也可能无直接收入路径。
+    evidence_ids:
+    - ev-5d1aae4759fb846c
+  - gate: truth
+    status: insufficient
+    reason: “20x faster”仅为仓库自述，缺少可复现的基准测试、部署文档与安全边界说明，无法核对交付是否稳定发生以及 AI 批量操作 Blender 场景时的人工干预边界。
+    evidence_ids:
+    - ev-5d1aae4759fb846c
+  next_validation: 追踪该仓库的 README 基准测试说明、issue 与 discussion，确认是否有可复现的延迟对比数据及真实用户报告的多步建模使用场景。
+  market: ''
+  job: 3D 建模师或独立游戏开发者在用 AI 助手驱动 Blender 执行多步建模指令（批量生成、调整、导出资产）时，需要让每次工具调用在可接受时间内返回，从而连续完成整批资产操作而不必手动反复切换窗口。
+  job_en: A 3D modeler or indie game developer driving Blender through an AI assistant for multi-step
+    modeling commands (batch generation, adjustment, export) needs each tool call to return within an
+    acceptable time so a whole batch of asset operations can run without manually switching windows.
+  pain: 公开材料只给出“20x faster tool calls”这一产品声明，未提供用户抱怨或延迟实测；从工作流结构推断，AI 驱动的多步建模是串行调用链，单次桥接延迟会被步数放大，慢到一定程度就会打断批处理节奏，迫使用户退回手动操作。
+  pain_en: Public material only states the product claim '20x faster tool calls' with no user complaints
+    or latency measurements; by workflow inference, AI-driven multi-step modeling is a serial call chain,
+    so per-call bridge latency is multiplied by step count and, once slow enough, breaks batch rhythm
+    and pushes users back to manual work.
+  current_alternative: 公开材料未描述用户现状；结构上可推断的旧做法是使用现有 Python 版 Blender MCP 桥接层，或直接在 Blender 界面里手动逐步执行建模操作。
+  current_alternative_en: Public material does not describe current user practice; the structurally inferable
+    alternatives are the existing Python Blender MCP bridge or manually executing modeling steps in the
+    Blender UI.
+  usage_reason: 推断：相较 Python 版桥接层，它以 Rust 重写 MCP 桥接层并宣称单次工具调用延迟压缩约 20 倍，减少的是每次调用等待这一步的负担，使多步批量资产操作能在可接受时间内跑完；因此需要连续驱动
+    Blender 执行多步指令的建模师或独立开发者会在批处理场景下选择它。
+  usage_reason_en: 'Inference: versus the Python bridge, it rewrites the MCP bridge in Rust and claims
+    roughly 20x lower per-call latency, cutting the wait at each call so multi-step batch asset operations
+    finish in acceptable time; modelers or indie developers running long chains of Blender commands would
+    therefore pick it for batch scenarios.'

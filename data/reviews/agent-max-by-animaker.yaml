@@ -40,3 +40,44 @@
   usage_reason_en: 'Inference: if the agent turns scripts and assets directly into an editable final video,
     teams could reduce cross-tool assembly and first-cut work; current material does not show the input-action-delivery
     loop.'
+- id: req-full-agent-max-by-animaker-2026-12-16
+  project_slug: agent-max-by-animaker
+  level: full
+  reviewed_at: '2026-12-16T10:29:05Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 材料只有“把整个动画工作室装进一个 AI 代理”的定位描述，未说明接收脚本、素材还是分镜，执行哪些制作动作，交付何种成片；连具体任务与痛点都写不出来，无法判断需求是否成立。
+    evidence_ids:
+    - ev-dded5bd8c253b0a3
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Agent Max 官方产品页中的输入输出示例、定价与成片审核流程，确认其具体任务与交付闭环。
+  market: ''
+  job: 营销或内容团队在制作动画视频时，把脚本、素材或分镜交给代理，完成剪辑并取得可编辑成片。
+  job_en: Marketing or content teams give scripts, assets or storyboards to an agent during animated-video
+    production, complete editing and obtain an editable final video.
+  pain: 公开材料只有一句定位描述，未说明动画视频制作中具体哪一步痛苦、发生频率或不采用代价；结构推理：动画制作涉及脚本、素材、分镜、剪辑多环节切换，但代理具体减少哪一步无法从材料确认。
+  pain_en: 'Public material offers only a one-line positioning statement and does not say which step of
+    animated-video production is painful, how often, or what the cost of not solving it is; structural
+    inference: production spans scripts, assets, storyboards and editing, but which step the agent reduces
+    cannot be confirmed from the material.'
+  current_alternative: 公开材料未说明；结构推理：常见替代是动画制作软件、模板工具或外包制作团队。
+  current_alternative_en: 'Not stated in public materials; structural inference: common alternatives are
+    animation software, template tools or outsourced production teams.'
+  usage_reason: 推断：若代理能把脚本和素材直接转成可编辑成片，团队可减少跨工具拼接和初剪；但当前材料未证明输入、动作与交付闭环，无法说明用户为何会选择它。
+  usage_reason_en: 'Inference: if the agent turns scripts and assets directly into an editable final video,
+    teams could reduce cross-tool assembly and first-cut work; however, current material does not show
+    the input-action-delivery loop, so why users would choose it cannot be explained.'

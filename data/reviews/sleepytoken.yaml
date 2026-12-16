@@ -121,3 +121,45 @@
   usage_reason: 用户要完成的任务是：开发者、独立黑客、技术内容创作者；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: developer, indie hacker, technical content creator Public materials do
     not yet explain why users choose this product over their existing approach.'
+- id: req-full-sleepytoken-2026-12-16
+  project_slug: sleepytoken
+  level: full
+  reviewed_at: '2026-12-16T10:35:09Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它解决的是“订阅配额未用尽”的焦虑，而非刚性任务痛点：配额过期不产生可核对损失，用户白天按需使用即可，公开材料无任何用户抱怨或案例证明不采用有代价，属于没有也行。
+    evidence_ids:
+    - ev-89fa91eb5ad8ebff
+    - ev-6022ddd14a274d4d
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该仓库的 issue 与 discussion，查看是否有用户报告实际生成的骨架被采用、可运行，以及是否出现关于配额消耗与输出质量的公开反馈。
+  market: ''
+  job: 持有 Claude、Copilot 等 AI 订阅的开发者或独立创作者，在月末发现配额未用尽时，把笔记里的零散想法交给工具，在夜间批量生成项目骨架（代码仓库、文档或脚本），醒来后审查并继续开发。
+  job_en: Developers or indie creators with Claude/Copilot subscriptions whose monthly quota is left unused
+    hand their note-based ideas to the tool overnight to batch-generate project skeletons (repos, docs,
+    scripts), then review and continue development in the morning.
+  pain: 公开材料只说明“剩余 token 会被浪费”这一订阅配额焦虑，未提供任何用户抱怨、issue 或案例证明未用尽配额构成真实损失；配额未用尽本身不产生可核对的后果，属于可忽略的沉没成本。
+  pain_en: Public materials only cite anxiety about unused subscription quota; no user complaints, issues,
+    or cases show that leftover quota causes a real loss. Unused quota itself produces no verifiable consequence
+    and is a sunk cost users can ignore.
+  current_alternative: 用户当前的做法是白天按需使用 AI 助手，或干脆让配额过期；公开材料未显示存在需要被替代的既有工作流或 workaround。
+  current_alternative_en: Users currently use AI assistants on demand during the day or simply let quota
+    expire; public materials show no existing workflow or workaround that this replaces.
+  usage_reason: 推断：用户可能因“不花白不花”的心理尝试它，但产品通过夜间批量生成骨架减少的是用户本未计划做的步骤，而非既有流程中的负担；在缺少输出质量与可运行性证据前，无法说明哪类用户会持续选择它。
+  usage_reason_en: 'Inference: users may try it out of a ''use it or lose it'' impulse, but the overnight
+    batch generation removes a step users never planned to do rather than a burden in an existing workflow;
+    without evidence on output quality or runnability, it is unclear which users would keep choosing it.'

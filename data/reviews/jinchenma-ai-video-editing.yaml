@@ -113,3 +113,50 @@
   usage_reason: 用户要完成的任务是：短视频创作者；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: Short-form video creators Public materials do not yet explain why users
     choose this product over their existing approach.'
+- id: req-full-jinchenma-ai-video-editing-2026-12-16
+  project_slug: jinchenma-ai-video-editing
+  level: full
+  reviewed_at: '2026-12-16T10:32:38Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决中文口播创作者把原片做成可发布成片的需求，痛点是逐帧剪辑与手动加字幕的重复劳动；公开说明给出输入原片、自动字幕与风格化剪辑、输出成片的闭环，属工作流结构推理，痛点强度与不采用代价尚无用户证据。
+    evidence_ids:
+    - ev-f11f8105c5270b97
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从 107 升至 125，说明社区关注度在增长，但收藏与关注不能证明目标创作者持续使用或形成稳定工作流，缺少 issue、讨论或使用反馈。
+    evidence_ids:
+    - ev-f11f8105c5270b97
+    - ev-3122b202e43045e8
+  - gate: model
+    status: insufficient
+    reason: 这是开源 Agent Skill，公开材料未披露定价、付费主体或单位经济；可能的付费方是创作者个人或内容团队，属判断而非已验证事实。
+    evidence_ids:
+    - ev-f11f8105c5270b97
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明字幕识别准确率、风格化成片质量、失败重试与人工校对边界，交付能否稳定发生缺少可复现证据。
+    evidence_ids:
+    - ev-f11f8105c5270b97
+  next_validation: 追踪该 公开代码仓库 仓库的 README、issue 与 discussion，核对实际成片示例、字幕准确率反馈及创作者使用场景。
+  market: ''
+  job: 中文口播短视频创作者在录完一段口播原片后，需要把原片处理成可直接发布的成片：提取字幕、按纯字幕或暗黑科技风样式完成剪辑，再上传平台。
+  job_en: 'Chinese talking-head short-video creators who have just recorded a raw talking-head clip need
+    to turn it into a publishable video: extract subtitles, apply a plain-subtitle or dark-tech style
+    edit, and upload it.'
+  pain: 公开材料只说明产品把字幕提取与风格化剪辑合并为一次输入；逐帧剪辑与手动加字幕的耗时、出错频率和不采用后果均无用户证据，属工作流推理。
+  pain_en: Public materials only show the product merging subtitle extraction and stylized editing into
+    one input; the time cost, error frequency and consequences of the manual workflow have no user evidence
+    and are inferred from workflow structure.
+  current_alternative: 公开材料未说明用户当前做法；按任务结构推断，创作者通常用剪映、CapCut 等编辑器手动加字幕并套模板，或逐条剪辑。
+  current_alternative_en: Public materials do not state the current practice; inferred from the task structure,
+    creators typically add subtitles and apply templates manually in editors such as Jianying or CapCut,
+    or edit clip by clip.
+  usage_reason: 推断：相较在编辑器里逐段对齐字幕、手动套样式，它把原片一次性输入后直接输出成片，省去字幕对齐与样式套用两步；适合需要高频发布口播的创作者，实际成片质量与节省程度未核验。
+  usage_reason_en: 'Inference: compared with aligning subtitles segment by segment and applying styles
+    manually in an editor, it takes the raw clip once and outputs a finished video, removing the subtitle-alignment
+    and styling steps; suited to creators publishing talking-head videos frequently, with output quality
+    and time saved unverified.'

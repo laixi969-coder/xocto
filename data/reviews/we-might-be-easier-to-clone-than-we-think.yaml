@@ -41,3 +41,49 @@
   usage_reason_en: The report says clone interviews are cheaper and more accessible than interviewing
     real doctors, so pharmaceutical companies may choose them when they need doctor feedback quickly;
     whether clone answers represent real prescribing behavior still needs verification.
+- id: req-full-we-might-be-easier-to-clone-than-we-think-2026-12-16
+  project_slug: we-might-be-easier-to-clone-than-we-think
+  level: full
+  reviewed_at: '2026-12-16T10:35:57Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决制药公司了解医生处方偏好时真实医生访谈贵、难约、样本慢的问题，旧做法是直接约访医生或委托研究公司；报道称已有一千多名医生参与并被付费训练克隆，说明任务与痛点具体，交付路径可确定，属结构推理。
+    evidence_ids:
+    - ev-391278ff9a981220
+  - gate: consensus
+    status: supported
+    reason: 报道称 Brox 已引入一千多名医生参与克隆训练，且制药公司付费访谈克隆，供给端与买方端同时出现；但公开材料未给出制药公司侧的持续使用或复购数据，故把握有限。
+    evidence_ids:
+    - ev-391278ff9a981220
+  - gate: model
+    status: supported
+    reason: 报道明确 Brox 向制药公司收取克隆访谈费用，并向医生支付最高 3000 美元，to B 付费路径与成本结构清楚；但未披露定价页与单次访谈价格，收入规模未知。
+    evidence_ids:
+    - ev-391278ff9a981220
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明克隆回答与真实医生处方行为的偏差、医生授权范围及研究结论的使用边界，无法确认交付结果是否贴近市场研究的第一性目标。
+    evidence_ids:
+    - ev-391278ff9a981220
+  next_validation: 追踪 Brox 的官网定价、客户案例、公开部署文档及 issue/discussion。
+  market: ''
+  job: 制药公司的市场研究人员在需要了解医生对某类药物的处方偏好与决策理由时，处理的是医生访谈材料，要完成足够样本的市场研究访谈并拿到可用于决策的反馈。
+  job_en: Market researchers at pharmaceutical companies need to understand doctors' prescribing preferences
+    and decision rationales; they work with doctor interview material to complete market research interviews
+    with sufficient sample and obtain decision-usable feedback.
+  pain: 公开材料支持的痛点是真实医生访谈成本高、时间难约，制药公司难以快速获得足够样本的医生反馈；这是报道对旧流程的描述，属于公开事实层面的痛点陈述。
+  pain_en: The publicly reported pain is that real doctor interviews are costly and hard to schedule,
+    so pharmaceutical companies struggle to quickly obtain feedback from enough doctors; this is the report's
+    description of the old workflow.
+  current_alternative: 制药公司通常直接约访真实医生，或委托市场研究公司组织专家访谈，按访谈次数付费。
+  current_alternative_en: Pharmaceutical companies typically schedule real doctors directly or commission
+    market research firms to organize expert interviews, paying per interview.
+  usage_reason: 推断：相较逐位约访真实医生，Brox 先访谈医生生成克隆，再让研究人员直接向克隆提问，省去反复协调医生档期这一步，因此需要在短时间内覆盖较多医生观点、且预算有限的研究人员会优先选择它；克隆回答能否代表真实处方行为尚未公开核验。
+  usage_reason_en: 'Inference: compared with scheduling each real doctor, Brox first interviews doctors
+    to build clones and then lets researchers query the clones directly, removing the step of repeatedly
+    coordinating doctor schedules; researchers who need to cover many doctors'' views quickly on a limited
+    budget would therefore prefer it. Whether clone answers represent real prescribing behavior is not
+    publicly verified.'

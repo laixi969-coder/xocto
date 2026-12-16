@@ -89,31 +89,31 @@
     <div class="product-story-grid">
       <article class="product-panel">
         <span class="field-k">使用场景</span>
-        <p class="product-lead">独立开发者、AI 应用工程师</p>
-        <p>公开材料尚未说明用户目前如何完成这项工作、它实际替代了什么。</p>
-        <p>它试图减少完成这项任务时的摩擦；公开用户材料尚未说明不解决的具体代价、发生频率或后果。</p>
+        <p class="product-lead">独立开发者或 AI 应用工程师在需要为产品演示、营销短片或数据动画生成视频时，手头只有模型 API 和零散提示词，需要把“想要的效果”转成可运行的视频生成代码，并让同一套技能在 GPT、Claude、Gemini、豆包等不同模型上复用。</p>
+        <p>当前替代方式是用户自行在各模型对话中手写提示词、从零编写视频生成代码，或零散收集开源提示词与脚本；公开材料未说明这些替代方式的具体使用规模。</p>
+        <p>公开材料显示该库整合了 662 个纯代码视频技能并支持反推视频提示词，说明其针对的痛点是：视频生成提示词与代码在不同模型间不通用，用户需要逐个模型重写提示词、反复试错才能得到可运行脚本；不解决则每次做视频都要从零调试，且效果难以复现。这是从产品能力与工作流结构作出的推断，尚无用户抱怨原文。</p>
       </article>
       <article class="product-panel product-panel-call">
         <span class="field-k">xOcto 的判断</span>
-        <h3>问题已识别，需求强度未明</h3>
+        <h3>需求有依据</h3>
         <p>多模型视频技能标准化是趋势，但真正切入点是垂直视频场景（如短剧分镜、电商商品视频）中按结果收费的生成管线。当前该库停留在开发者工具层，尚未绑定付费场景或具体行业交付。</p>
       </article>
       <article class="product-panel">
         <span class="field-k">使用理由</span>
         <h3>为什么用户会选择它</h3>
-        <p>用户要完成的任务是：独立开发者、AI 应用工程师；现有材料尚未说明，用户相较原有做法为什么会选择它。</p>
+        <p>推断：相较逐模型手写提示词，该库按 10 大分类提供可直接调用的技能与零依赖本地脚本，用户按分类选取即可拿到可运行代码，省去为每个模型重写提示词和从零调试的步骤；需要跨模型复用同一视频效果的开发者会在这种场景下选择它。</p>
       </article>
       <article class="product-panel product-panel-question">
         <span class="field-k">还不能轻易下结论的地方</span>
         <h3>真正值得继续追问的矛盾</h3>
-        <p>公开补证：追踪项目文档、issue 和 discussion，确认谁在何种强场景部署、替代了什么旧流程。</p>
+        <p>追踪该 公开代码仓库 仓库的 issue 与 discussion，收集用户报告的实际调用场景、失败案例与跨模型复用反馈，以核验持续采用与交付稳定性。</p>
       </article>
     </div>
 
     <div class="product-audiences">
       <div class="field field-take">
         <span class="field-k">如果你正在做这项工作</span>
-        <p><strong>值得拆解</strong>。用户要完成的任务是：独立开发者、AI 应用工程师；现有材料尚未说明，用户相较原有做法为什么会选择它。</p>
+        <p><strong>值得试用</strong>。推断：相较逐模型手写提示词，该库按 10 大分类提供可直接调用的技能与零依赖本地脚本，用户按分类选取即可拿到可运行代码，省去为每个模型重写提示词和从零调试的步骤；需要跨模型复用同一视频效果的开发者会在这种场景下选择它。</p>
       </div>
       <div class="field">
         <span class="field-k">怎样切入 / 可以借走什么</span>
@@ -124,38 +124,50 @@
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>面向独立开发者和 AI 应用工程师的多模型视频代码技能库，收录 662 个视频生成提示词与零依赖本地脚本，支持 GPT、Claude、Gemini、豆包等模型直接调用，用户按 10 大分类选取技能即可生成视频相关代码，无需逐模型重写提示词。</p></div>
-        <div><span class="field-k">工作流推理</span><p>用户要完成的任务是：独立开发者、AI 应用工程师；现有材料尚未说明，用户相较原有做法为什么会选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>公开补证：追踪项目文档、issue 和 discussion，确认谁在何种强场景部署、替代了什么旧流程。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决跨模型视频生成提示词与代码不通用的问题：用户需为每个模型重写提示词并反复调试才能得到可运行脚本，不解决则每次从零试错。公开仓库显示 662 个纯代码视频技能、10 大分类与零依赖本地脚本，交付物明确；此为工作流结构推理，尚无用户抱怨原文。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较逐模型手写提示词，该库按 10 大分类提供可直接调用的技能与零依赖本地脚本，用户按分类选取即可拿到可运行代码，省去为每个模型重写提示词和从零调试的步骤；需要跨模型复用同一视频效果的开发者会在这种场景下选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪该 公开代码仓库 仓库的 issue 与 discussion，收集用户报告的实际调用场景、失败案例与跨模型复用反馈，以核验持续采用与交付稳定性。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">01 · 价值</span>
-            <strong>证据不足</strong>
+            <strong>已有支持</strong>
           </div>
-          <p>产品主张帮助用户完成：“面向独立开发者和 AI 应用工程师的多模型视频代码技能库，收录 662 个视频生成提示词与零依赖本地脚本，支持 GPT、Claude、Gemini、豆包等模型直接调用，用户按 10 大分类选取技能即可”。具体痛点强度与不采用代价尚未由用户证据核验。</p>
+          <p>它解决跨模型视频生成提示词与代码不通用的问题：用户需为每个模型重写提示词并反复调试才能得到可运行脚本，不解决则每次从零试错。公开仓库显示 662 个纯代码视频技能、10 大分类与零依赖本地脚本，交付物明确；此为工作流结构推理，尚无用户抱怨原文。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/zhenbai123/GPT-code-video-skills" target="_blank" rel="noopener">GPT-code-video-skills · 2026-12-12 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">02 · 共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>已有采用或关注仍应记录，但不能替代痛点证据；公开代码仓库记录为 905 个收藏、116 个复刻；这说明社区注意到它，但不足以证明目标用户会持续使用或付费。</p>
+          <p>仓库收藏从 271 增至 985，说明社区关注度上升，但收藏只反映关注而非持续采用；公开材料缺少 issue、discussion 或用户反馈说明谁在何种场景实际调用技能，强场景尚未被公开行为证实。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/zhenbai123/GPT-code-video-skills" target="_blank" rel="noopener">GPT-code-video-skills · 2026-12-12 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">03 · 模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>付费主体、定价与单位经济尚未核验；这是商业证据缺口，不反推问题不存在。</p>
+          <p>这是开源技能库，公开材料未见定价、赞助、商业授权或企业采购路径；钱可能来自 to B 的定制或 to VC 的生态叙事，但均无公开证据，属判断而非已验证事实，存在仅靠关注度续命的风险。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/zhenbai123/GPT-code-video-skills" target="_blank" rel="noopener">GPT-code-video-skills · 2026-12-12 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">04 · 求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>交付能否稳定发生、以及人工与安全边界，尚缺可复现的公开证据。</p>
+          <p>公开描述称零依赖本地脚本并融合 rea-video 源码，但缺少可复现的部署文档、运行示例或 issue 记录来证明脚本在所列模型上稳定产出视频代码，交付确定性与人工边界尚未核验。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/zhenbai123/GPT-code-video-skills" target="_blank" rel="noopener">GPT-code-video-skills · 2026-12-12 ↗</a>
+          </div>
         </article>
       </div>
     </details>
@@ -178,7 +190,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-14。未发现仅限该覆盖范围。 · 2026-12-14</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-16。未发现仅限该覆盖范围。 · 2026-12-16</p>
       </div>
     </div>
   </section>
@@ -249,7 +261,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%88%9B%E4%BD%9C">
-        AI + 创作 共 430 个 →
+        AI + 创作 共 457 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -341,7 +353,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3609 个案例 · 178 份生意判断</span>
+    <span>3858 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-16</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

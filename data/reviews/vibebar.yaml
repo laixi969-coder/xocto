@@ -117,3 +117,49 @@
   usage_reason: 用户要完成的任务是：同时使用多款 AI 编码助手的开发者、独立开发者；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: developers running multiple AI coding assistants, independent developers
     Public materials do not yet explain why users choose this product over their existing approach.'
+- id: req-full-vibebar-2026-12-16
+  project_slug: vibebar
+  level: full
+  reviewed_at: '2026-12-16T10:35:50Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多款 AI 编码助手配额分散、额度耗尽中途断任务的问题；公开说明显示产品以托盘常驻实时配额与离线 token 统计交付该任务，属工作流结构推理，尚无用户口述痛点证据。
+    evidence_ids:
+    - ev-944166e1b41679de
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从 60 升至 92 说明社区持续关注，但收藏与关注不等于目标用户持续使用，缺少 issue、讨论或用户反馈证明其进入日常工作流。
+    evidence_ids:
+    - ev-104200d8c9f0a708
+    - ev-944166e1b41679de
+  - gate: model
+    status: insufficient
+    reason: 公开材料未给出定价、付费主体或收入路径，开源仓库形态下钱可能来自捐赠、赞助或后续商业版，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-944166e1b41679de
+  - gate: truth
+    status: insufficient
+    reason: 零 OAuth 读取本地用量与签名自动更新是公开功能描述，但缺少部署文档、可复现实测或 issue 记录来确认配额读取在各平台上的稳定性与安全边界。
+    evidence_ids:
+    - ev-944166e1b41679de
+  next_validation: 追踪 VibeBar 仓库的 issue 与 discussion，确认是否有用户报告配额读取失效、平台兼容问题或实际替代了逐个查额度的旧流程。
+  market: ''
+  job: 同时使用 Claude Code、Codex、Kimi 等多款 AI 编码助手的开发者，在连续编码过程中需要随时知道每个工具还剩多少配额、已消耗多少 token，以便在切换工具前确认额度是否够用。
+  job_en: Developers running several AI coding assistants (Claude Code, Codex, Kimi, etc.) need to know
+    each tool's remaining quota and token consumption while coding, so they can confirm a tool still has
+    budget before switching to it.
+  pain: 多款助手各自有独立配额与计费，额度耗尽时任务会在中途被中断，用户只能逐个打开各平台页面或命令行查询，跨工具的成本与缓存命中情况也无法汇总对比。
+  pain_en: Each assistant has its own quota and billing; running out mid-task interrupts work, and users
+    must check each platform's page or CLI separately, with no consolidated view of cross-tool cost or
+    cache-hit rates.
+  current_alternative: 逐个登录各平台控制台或使用各工具自带的用量命令查看剩余额度，token 消耗靠账单或手工记录估算。
+  current_alternative_en: Logging into each platform's console or running each tool's own usage command
+    to check remaining quota, with token spend estimated from bills or manual notes.
+  usage_reason: 推断：相较逐个打开各平台页面，VibeBar 在系统托盘常驻显示多工具实时配额，并以零 OAuth 方式读取本地用量做增量离线统计，省去切换窗口与重复登录这一步，因此同时跑三款以上助手的开发者会在切换工具前选择它。
+  usage_reason_en: 'Inference: instead of opening each platform page, VibeBar keeps live multi-tool quotas
+    in the system tray and reads local usage incrementally offline without OAuth, removing the window-switching
+    and repeated-login step, so developers running three or more assistants would pick it before switching
+    tools.'

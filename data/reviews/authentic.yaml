@@ -40,3 +40,44 @@
   usage_reason_en: 'Inference: compared with cloud detection, local in-browser execution removes the upload
     step and reduces privacy concerns, making it more attractive to teachers and editors handling sensitive
     assignments or unpublished drafts; accuracy is unverified.'
+- id: req-full-authentic-2026-12-16
+  project_slug: authentic
+  level: full
+  reviewed_at: '2026-12-16T10:30:04Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 公开证据只有词典释义和一条泛化检索，未出现教师或编辑对 AI 文本检测的具体痛点、现有替代行为或采用反馈，无法确认需求强度。
+    evidence_ids:
+    - ev-34fede7d5659fd27
+    - ev-7d12d3575f6fe7c8
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Authentic 开源仓库的 README、issue 与 release 记录，核验检测准确率、支持语言、部署方式及是否有机构使用说明。
+  market: ''
+  job: 教师、编辑或内容审核人员在收到学生作业、投稿或待发稿件时，需要判断文本是否由 AI 生成，以决定是否进入人工复核。
+  job_en: Teachers, editors or content reviewers receiving assignments, submissions or drafts need to
+    judge whether text is AI-generated before deciding on manual review.
+  pain: 公开证据中没有用户对人工判断 AI 文本耗时、主观或云端检测隐私顾虑的反馈；现有材料只给出产品定位，无法确认痛点强度。
+  pain_en: The public evidence contains no user feedback on the time, subjectivity or privacy concerns
+    of judging AI text; the materials only state the product positioning, so pain intensity cannot be
+    confirmed.
+  current_alternative: 公开材料未记录教师或编辑当前实际采用的替代方式，如云端检测服务、人工经验判断或不做检测。
+  current_alternative_en: The public materials do not record the alternatives teachers or editors actually
+    use today, such as cloud detection services, manual judgment or skipping detection.
+  usage_reason: 推断：若本地浏览器检测能省去上传稿件这一步，处理敏感作业或未发表稿件的教师与编辑可能因此选择它；但公开材料未提供准确率、支持语言或用户反馈来支持这一选择。
+  usage_reason_en: 'Inference: if local in-browser detection removes the upload step, teachers and editors
+    handling sensitive assignments or unpublished drafts might choose it; however, public materials provide
+    no accuracy, language support or user feedback to support that choice.'

@@ -118,3 +118,52 @@
   usage_reason: 用户要完成的任务是：内容创作者、营销团队、数据叙事者；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: content creators, marketing teams, data storytellers Public materials
     do not yet explain why users choose this product over their existing approach.'
+- id: req-full-wrap-anything-2026-12-16
+  project_slug: wrap-anything
+  level: full
+  reviewed_at: '2026-12-16T10:36:06Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决把结构化数据快速变成可发布 Wrapped 风格短视频的需求，痛点在于逐帧剪辑与模板套用的手工负担；公开说明支持输入—渲染—交付闭环，属工作流结构推理，非用户口述证据。
+    evidence_ids:
+    - ev-8b53e534e73e7f43
+    - ev-50e3f71d3d8d99f4
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 246 增至 402 说明开发者关注度上升，但星标只反映关注而非持续使用；缺少 issue、讨论或用户反馈证明目标创作者已将其留在工作流中。
+    evidence_ids:
+    - ev-8b53e534e73e7f43
+    - ev-50e3f71d3d8d99f4
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或收入路径；可能由个人创作者或营销团队付费，也可能依赖开源生态与融资，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-50e3f71d3d8d99f4
+  - gate: truth
+    status: insufficient
+    reason: 公开说明未给出渲染稳定性、数据筛选准确性、模板版权与人工复核边界；交付能否确定性发生缺少可复现的公开证据。
+    evidence_ids:
+    - ev-50e3f71d3d8d99f4
+  next_validation: 追踪 wrap-anything 仓库的 README、issue 与 discussion，核验实际部署场景、渲染稳定性与用户反馈。
+  market: ''
+  job: 内容创作者或营销团队在年度回顾、季度复盘或活动总结节点，把用户行为日志、业务 KPI 等结构化数据交给 agent，生成一条 30–90 秒的 Wrapped 风格短视频并发布到社媒。
+  job_en: Content creators or marketing teams at year-in-review, quarterly recap, or campaign-summary
+    moments hand structured data such as user behavior logs or business KPIs to an agent to produce a
+    30–90 second Wrapped-style short video for social publishing.
+  pain: 公开材料只说明产品能力，未直接记录用户抱怨；从工作流结构推断，痛点在于把结构化数据变成可发布的逐帧动画视频需要数据筛选、视觉模板匹配和渲染等多步手工操作，节点性交付压力集中，不解决则只能放弃视频形式或投入大量剪辑时间。
+  pain_en: Public materials describe product capability rather than user complaints; inferred from workflow
+    structure, the pain is that turning structured data into a publishable frame-by-frame animated video
+    requires manual data filtering, visual template matching, and rendering, with deadline pressure at
+    recap moments—leaving the video format abandoned or requiring heavy editing time.
+  current_alternative: 公开材料未说明用户当前做法；结构上可推断的旧替代是手工剪辑工具（如剪映、After Effects、Canva 模板）配合表格筛选数据，或直接放弃视频、改用图文长图做年度回顾。
+  current_alternative_en: Public materials do not state current user practice; structurally inferred alternatives
+    are manual editing tools (e.g., CapCut, After Effects, Canva templates) combined with spreadsheet
+    filtering, or abandoning video for static image recaps.
+  usage_reason: 推断：相较手工剪辑，wrap-anything 通过 agent 技能把数据筛选、模板匹配和逐帧渲染串成一次调用，减少逐帧剪辑与模板套用的步骤，因此需要在短周期内产出数据回顾视频的创作者或营销团队会在年度/季度节点选择它。
+  usage_reason_en: 'Inference: compared with manual editing, wrap-anything chains data filtering, template
+    matching, and frame rendering into a single agent-skill invocation, removing frame-by-frame editing
+    and template-fitting steps, so creators or marketing teams needing a data-recap video on a short deadline
+    would choose it at annual or quarterly moments.'

@@ -123,3 +123,59 @@
   usage_reason: 用户要完成的任务是：安全工程师、AI 平台工程师、合规审计员；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: Security Engineer, AI Platform Engineer, Compliance Auditor Public materials
     do not yet explain why users choose this product over their existing approach.'
+- id: req-full-redwitness-2-2026-12-16
+  project_slug: redwitness-2
+  level: full
+  reviewed_at: '2026-12-16T10:34:42Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 LLM 应用上线前缺少提示注入、越狱、数据泄露与 MCP 工具投毒专项测试的需求；公开说明显示其自动扫描并输出签名范围与可复现证据报告，人工复核高风险项。这是工作流结构推理，公开材料尚无用户痛点或客户案例，但任务、旧替代与不解决的后果可还原。
+    evidence_ids:
+    - ev-d67a53e0ea0ede7d
+    - ev-9b1094db0f4591a0
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 153 增至 181 说明开发者社区持续关注，但星标只反映关注度，不能证明安全工程师已将其用于上线前测试或长期留在工作流；公开材料缺少 issue、discussion
+      或客户案例说明实际使用场景与持续采用。
+    evidence_ids:
+    - ev-d67a53e0ea0ede7d
+    - ev-9b1094db0f4591a0
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或采购路径；从产品定位推断，钱可能来自需要上线前安全测试的企业安全团队或合规预算，但这是判断而非已验证事实，缺少定价页与客户案例支撑单位经济。
+    evidence_ids:
+    - ev-d67a53e0ea0ede7d
+  - gate: truth
+    status: insufficient
+    reason: 公开说明承诺签名范围、可复现证据与客户可用报告，但缺少部署文档、可复现实测或 issue 记录证明扫描结果稳定、证据可重放，以及人工复核高风险项的安全边界如何执行。
+    evidence_ids:
+    - ev-d67a53e0ea0ede7d
+    - ev-9b1094db0f4591a0
+  next_validation: 追踪 RedWitness 仓库的 issue、discussion 与发布说明，确认是否有安全工程师公开描述上线前测试场景、替代的旧流程及报告交付结果。
+  market: ''
+  job: 安全工程师在 LLM 应用、RAG 或 AI Agent 上线前，把端点、MCP 工具链和提示词模板输入 RedWitness，扫描提示注入、越狱、数据泄露与 MCP 工具投毒，并产出带签名范围和可复现证据的报告交给合规团队。
+  job_en: Before launching an LLM app, RAG pipeline or AI agent, a security engineer feeds endpoints,
+    MCP toolchains and prompt templates into RedWitness to scan for prompt injection, jailbreaks, data
+    leaks and poisoned MCP tools, then hands a signed-scope, replay-verified report to the compliance
+    team.
+  pain: 公开材料未提供用户抱怨或客户案例；从产品说明与工作流结构推断，LLM 应用上线前缺少针对提示注入、越狱、数据泄露和 MCP 工具投毒的专项安全测试，安全工程师需手工构造攻击用例并整理证据，合规团队难以核验测试范围与结果，不解决则可能带着未发现的注入或泄露风险上线。
+  pain_en: Public materials contain no user complaints or customer cases; inferred from the product description
+    and workflow structure, LLM apps lack dedicated pre-launch security testing for prompt injection,
+    jailbreaks, data leaks and poisoned MCP tools, so engineers hand-craft attack cases and assemble evidence
+    while compliance cannot verify scope or results, risking launch with undiscovered injection or leak
+    exposure.
+  current_alternative: 公开材料未说明用户当前的具体替代方式；从产品定位推断，旧做法可能是通用渗透测试工具、手工构造提示词攻击用例、内部脚本或依赖模型供应商的安全评估，但均缺少针对
+    MCP 工具链的专项覆盖与可复现证据链。
+  current_alternative_en: Public materials do not state the current alternative; inferred from positioning,
+    users likely rely on generic pentest tools, hand-crafted prompt attack cases, internal scripts or
+    model-vendor safety evaluations, none of which provide MCP-toolchain-specific coverage with replay-verified
+    evidence.
+  usage_reason: 推断：相较手工构造攻击用例并自行整理证据，RedWitness 自动扫描端点、MCP 工具链和提示词模板，并输出带签名范围与可复现证据的报告，减少安全工程师构造用例和整理合规材料这两步负担，使上线前需要向合规团队交付可核验测试结果的安全工程师更可能选择它。
+  usage_reason_en: 'Inference: compared with hand-crafting attack cases and assembling evidence manually,
+    RedWitness automatically scans endpoints, MCP toolchains and prompt templates and outputs signed-scope,
+    replay-verified reports, removing the burden of case construction and compliance evidence assembly,
+    so security engineers who must deliver verifiable pre-launch test results to compliance are more likely
+    to choose it.'

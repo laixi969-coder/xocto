@@ -112,3 +112,43 @@
   usage_reason: 用户要完成的任务是：个人交易者、小型量化团队；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: Retail traders, Small quant teams Public materials do not yet explain
     why users choose this product over their existing approach.'
+- id: req-full-ai-trading-desk-2026-12-16
+  project_slug: ai-trading-desk
+  level: full
+  reviewed_at: '2026-12-16T10:29:41Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它把 Grok Bots、开源机器人、MCP 服务器、提示词与风控清单拼进一个仓库，但公开材料未说明具体用户任务、旧替代与不采用后果，更像组件堆叠而非可确定交付的痛点方案。
+    evidence_ids:
+    - ev-61f6dc6c96d24f85
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该仓库的 issue、discussion 与部署文档，确认是否有用户报告具体部署场景、替代的旧流程与可复现的交付结果。
+  market: ''
+  job: 个人交易者或小型量化团队在搭建 AI 辅助交易流程时，需要把模型、交易机器人、MCP 服务器、提示词与风控清单拼成一套可运行的交易台。
+  job_en: Retail traders or small quant teams assembling an AI-assisted trading workflow need to stitch
+    models, trading bots, MCP servers, prompts and risk checklists into one runnable desk.
+  pain: 公开材料只列出组件清单，未说明用户当前在信号生成、下单或风控上遇到的具体摩擦、发生频率或不采用代价；痛点强度无法从公开事实确认。
+  pain_en: Public materials only list components and do not show the specific friction, frequency or cost
+    of leaving the job unsolved in signal generation, order placement or risk control; pain intensity
+    cannot be confirmed from public facts.
+  current_alternative: 公开材料未说明用户目前如何完成这项工作，也未说明它实际替代了什么旧流程。
+  current_alternative_en: Public materials do not show how users complete this job today or what existing
+    workflow it replaces.
+  usage_reason: 推断：用户可能因想在一个仓库里拿到现成的机器人、MCP 服务器与风控清单而试用，但材料未说明相较自行拼装或使用券商工具，它减少了哪一步负担或改善了哪项可核对结果。
+  usage_reason_en: 'Inference: users might try it to get bots, MCP servers and risk checklists in one
+    repo, but materials do not show which step it removes or which verifiable result it improves versus
+    self-assembly or broker tools.'

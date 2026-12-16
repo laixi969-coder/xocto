@@ -185,3 +185,50 @@
     generates a runnable app directly from a description and now offers a path to deploy into Databricks
     workspaces, reducing the steps of moving from prototype to enterprise data environment; teams already
     on a data platform would choose it when they need to ship internal tools quickly.'
+- id: req-full-lovable-2026-12-16
+  project_slug: lovable
+  level: full
+  reviewed_at: '2026-12-16T10:32:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决内部工具需求排队、业务人员用表格绕过的问题：描述需求即生成含前后端、数据库与鉴权的可运行应用并可发布，交付物明确。此为工作流结构推理，公开材料为产品说明而非用户采用证据。
+    evidence_ids:
+    - ev-b741bf53f8f7d843
+    - ev-caaee4a361886bd1
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有产品说明与融资估值叙事，缺少客户案例、部署记录或使用反馈，无法判断企业团队是否已把生成应用纳入实际工作流。
+    evidence_ids:
+    - ev-a1fabff2b117aecc
+    - ev-b741bf53f8f7d843
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价与计费结构，买方可能是个人开发者或企业团队，收入路径尚未核验；融资叙事不能替代付费证据。
+    evidence_ids:
+    - ev-a1fabff2b117aecc
+  - gate: truth
+    status: insufficient
+    reason: 生成应用能否稳定交付、人工确认与安全边界如何，公开材料只提到自动扫描与审计日志，缺少可复现的交付结果或客户反馈。
+    evidence_ids:
+    - ev-a1fabff2b117aecc
+    - ev-b741bf53f8f7d843
+  next_validation: 收集 Lovable 官方定价页与客户案例页，核验计费方式、企业部署方式及生成应用的交付结果。
+  market: ''
+  job: 业务人员或小团队在需要内部工具时，用自然语言描述需求，由 Lovable 生成包含前端、后端、数据库与鉴权的可运行应用，并自行编辑、分享、发布。
+  job_en: Business staff or small teams who need an internal tool describe it in natural language; Lovable
+    generates a runnable app with frontend, backend, database and auth that they can edit, share and publish.
+  pain: 公开材料只说明产品能力，未直接记录用户抱怨；结构推理是：内部工具需求通常要排队等开发资源，业务方只能用表格和手工流程临时绕过，交付慢且难维护。
+  pain_en: Public materials document product capability rather than user complaints; the structural inference
+    is that internal tool requests queue behind developer capacity and business teams fall back to spreadsheets
+    and manual processes, which is slow and hard to maintain.
+  current_alternative: 向 IT 提需求排期、采购低代码平台，或用表格与手工流程临时替代。
+  current_alternative_en: Submitting requests to IT and waiting for scheduling, buying low-code platforms,
+    or improvising with spreadsheets and manual processes.
+  usage_reason: 推断：相较提需求排期或手工拼表格，Lovable 直接从描述生成可编辑、可分享、可发布的应用，并自带托管、SSL 与后端，减少从想法到可运行工具之间的搭建与配置步骤，因此缺开发资源的业务团队会在需要快速交付内部工具时选择它。
+  usage_reason_en: 'Inference: compared with queuing for IT or assembling spreadsheets by hand, Lovable
+    generates an editable, shareable, publishable app directly from a description and runs hosting, SSL
+    and backend itself, cutting the setup steps between an idea and a working tool; teams without developer
+    capacity would choose it when they need to ship an internal tool quickly.'

@@ -42,3 +42,48 @@
   usage_reason_en: 'Inference: compared with generic chat assistants, noleash drafts in the user''s voice
     inside Telegram and runs offline, cutting cross-tool copying and rewriting, so creators who value
     voice and privacy would try it.'
+- id: req-full-noleash-2026-12-16
+  project_slug: noleash
+  level: full
+  reviewed_at: '2026-12-16T10:33:41Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决个人创作者持续发帖时口吻不一致、草稿外传的痛点，旧替代方式明确。
+    evidence_ids:
+    - ev-5ffa8ae5aee3af7b
+    - ev-c5828c0044de0e7a
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星数与分叉，缺少用户反馈或案例，无法判断是否被持续使用。
+    evidence_ids:
+    - ev-5ffa8ae5aee3af7b
+    - ev-c5828c0044de0e7a
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与付费路径；推断可能通过本地部署或订阅变现，但这是判断。
+    evidence_ids:
+    - ev-5ffa8ae5aee3af7b
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明口吻学习的数据来源、离线模型要求与发布前的人工确认边界。
+    evidence_ids:
+    - ev-5ffa8ae5aee3af7b
+    - ev-c5828c0044de0e7a
+  next_validation: 收集 noleash 仓库 README 或 issue 中关于口吻学习方式与离线运行要求的说明，核验其交付确定性。
+  market: ''
+  job: 在 Telegram 上维护个人账号的独立创作者，在需要发帖时，把想法交给本地 AI 生成符合自己口吻的帖子草稿。
+  job_en: Independent creators maintaining personal accounts on Telegram hand ideas to a local AI when
+    posting and receive draft posts in their own voice.
+  pain: 持续发帖需要保持个人口吻，通用助手写出的内容千篇一律；把草稿交给云端服务还有隐私顾虑。这是从产品说明与旧流程推导出的痛点，公开材料未提供用户抱怨或案例。
+  pain_en: Posting consistently requires a personal voice; generic assistants produce uniform text, and
+    sending drafts to cloud services raises privacy concerns. This pain is inferred from the product description
+    and the old workflow; public materials provide no user complaints or cases.
+  current_alternative: 手动写帖，或把想法粘贴给通用聊天助手再改写。
+  current_alternative_en: Writing posts by hand, or pasting ideas into a generic chat assistant and rewriting.
+  usage_reason: 推断：相较通用聊天助手，noleash 在 Telegram 内直接按用户口吻生成草稿且可离线运行，减少跨工具复制和改写，因此重视口吻与隐私的个人创作者会尝试。
+  usage_reason_en: 'Inference: compared with generic chat assistants, noleash drafts in the user''s voice
+    inside Telegram and runs offline, cutting cross-tool copying and rewriting, so creators who value
+    voice and privacy would try it.'

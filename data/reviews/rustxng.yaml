@@ -44,3 +44,60 @@
   usage_reason_en: 'Inference: compared with external search APIs or adapting SearXNG themselves, RustXNG
     directly provides self-hosted search, a JSON API, and optional page text, reducing data egress and
     integration burden, which may attract local agent developers.'
+- id: req-full-rustxng-2026-12-16
+  project_slug: rustxng
+  level: full
+  reviewed_at: '2026-12-16T10:34:53Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决自托管智能体联网检索时的 grounding 材料获取问题，痛点是数据出域、抓取任意 URL 的 SSRF 风险与上游引擎不稳定；公开材料显示其交付为合并排序结果加结构化网页文本，属工作流结构推理。
+    evidence_ids:
+    - ev-5e77cc9df2698b32
+    - ev-88add6f879cc4d20
+    - ev-e016d20cef6d8822
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有仓库说明与 v0.40.0 发布记录，未见用户反馈、客户案例或持续采用证据；发布记录中的引擎熔断与健康指标说明项目在持续迭代，但不能证明用户已将其留在工作流。
+    evidence_ids:
+    - ev-5e77cc9df2698b32
+    - ev-e016d20cef6d8822
+  - gate: model
+    status: insufficient
+    reason: 项目以 AGPL-3.0-or-later 开源发布，公开材料未说明定价、商业授权或付费买方；钱可能来自自托管开发者或企业自建部署，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-88add6f879cc4d20
+    - ev-5e77cc9df2698b32
+  - gate: truth
+    status: supported
+    reason: 公开材料明确自托管、SSRF 加固、JSON API、多引擎合并排序与结构化文本抽取，交付边界清楚；但检索质量、部署步骤与 SSRF 防护范围尚无实测或文档佐证。
+    evidence_ids:
+    - ev-5e77cc9df2698b32
+    - ev-88add6f879cc4d20
+    - ev-e016d20cef6d8822
+  next_validation: 收集 RustXNG 仓库 README 与部署文档，确认自托管部署步骤、SSRF 防护范围，并用公开可复现查询核对检索与文本抽取结果。
+  market: ''
+  job: 在本地或自托管环境运行 AI 智能体的开发者，在智能体需要联网检索时，把查询交给 RustXNG，获得合并排序后的结果与抽取成结构化文本的网页内容，作为 grounding 材料。
+  job_en: Developers running AI agents locally or self-hosted hand search queries to RustXNG when the
+    agent needs web retrieval, receiving merged ranked results and page content extracted as structured
+    text to use as grounding material.
+  pain: 公开材料显示 RustXNG 定位为自托管、SSRF 加固的搜索与 grounding 引擎，并内置多引擎熔断与健康指标；据此推断，自托管智能体若依赖外部搜索 API，会面临数据出域、抓取任意
+    URL 的 SSRF 风险以及上游引擎不稳定带来的检索失败。
+  pain_en: Public materials position RustXNG as a self-hosted, SSRF-hardened search and grounding engine
+    with per-engine circuit breakers and health metrics; by inference, self-hosted agents relying on external
+    search APIs face data egress, SSRF risk from fetching arbitrary URLs, and retrieval failures when
+    upstream engines are unstable.
+  current_alternative: 开发者目前可能直接调用外部搜索 API，或自行部署 SearXNG 并另写抓取与正文抽取的适配层；候选材料称 RustXNG 基于 SearXNG、用 Rust
+    编写并提供 JSON API。
+  current_alternative_en: Developers may currently call external search APIs directly, or self-deploy
+    SearXNG and write their own fetching and text-extraction adapter layer; the candidate says RustXNG
+    is based on SearXNG, written in Rust, and exposes a JSON API.
+  usage_reason: 推断：相较外部搜索 API 或自行适配 SearXNG，RustXNG 把多引擎结果合并排序、网页抓取与结构化文本抽取、SSRF 防护和引擎熔断放在同一个自托管服务里，开发者不必自己写抓取与抽取适配层，也不必把查询送出本地环境，因此会在需要联网
+    grounding 又要求数据不出域的自托管智能体场景中选择它。
+  usage_reason_en: 'Inference: compared with external search APIs or adapting SearXNG themselves, RustXNG
+    bundles multi-engine result merging and ranking, page fetching and structured text extraction, SSRF
+    hardening, and per-engine circuit breaking into one self-hosted service, so developers avoid writing
+    their own fetch/extract adapter and keep queries inside their environment; that is why it would be
+    chosen for self-hosted agents that need web grounding without data egress.'

@@ -40,3 +40,47 @@
   usage_reason_en: 'Inference: compared with manual copy-paste, mirabase lets agents read files and memory
     from a shared location, cutting the material handling before each task, so small teams that repeatedly
     feed agents would try it.'
+- id: req-full-mirabase-2026-12-16
+  project_slug: mirabase
+  level: full
+  reviewed_at: '2026-12-16T10:33:22Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决代理反复获取项目资料、成员间上下文不共享的问题：旧流程是网盘或聊天记录加手动粘贴，不解决则每次任务重复搬运且结果不一致。此为工作流结构推理，非用户口述。
+    evidence_ids:
+    - ev-eb260dc7663385eb
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星数从 255 增至 324，属关注度而非持续采用；缺少用户反馈、客户案例或团队将其纳入工作流的公开证据。
+    evidence_ids:
+    - ev-eb260dc7663385eb
+    - ev-a1385039b042da5b
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与付费路径；推断可能按团队席位或存储收费，但这是判断而非已验证事实，买方与收入来源均未公开。
+    evidence_ids:
+    - ev-eb260dc7663385eb
+  - gate: truth
+    status: insufficient
+    reason: 权限控制、代理读取的确定性以及人工确认边界均未在材料中说明，无法核对承诺能否确定性交付。
+    evidence_ids:
+    - ev-eb260dc7663385eb
+  next_validation: 收集 mirabase 官方文档或定价页，核验代理读取共享文件的权限模型与计费方式。
+  market: ''
+  job: 使用 AI 代理处理项目文件的团队成员，在代理需要读取共享资料时，把文件、知识或记忆放进同一处，让代理按需读取并获得可用上下文，以完成基于项目资料的任务。
+  job_en: Team members using AI agents on project files place files, knowledge or memory in one shared
+    place so the agent can read them on demand and obtain usable context for project-based tasks.
+  pain: 公开材料只给出产品定位，未直接记录用户抱怨；按工作流结构推断，代理每次任务都要重新粘贴或上传资料，成员之间也难以共享同一份上下文，导致重复整理和结果不一致。
+  pain_en: Public material states only the product positioning, not user complaints; by workflow inference,
+    agents must re-paste or re-upload material for each task and members cannot share one context, causing
+    repeated preparation and inconsistent results.
+  current_alternative: 把文件放在网盘或聊天记录里，再手动复制粘贴给代理，或为每个代理单独配置资料。
+  current_alternative_en: Keeping files in cloud drives or chat threads, then manually copying them to
+    agents, or configuring material separately for each agent.
+  usage_reason: 推断：相较手动复制粘贴，mirabase 让代理直接从共享位置读取文件与记忆，减少每次任务前的资料搬运，因此需要反复给代理喂资料的小团队会尝试它；尚无用户反馈证实这一动机。
+  usage_reason_en: 'Inference: compared with manual copy-paste, mirabase lets agents read files and memory
+    from a shared location, cutting the material handling before each task, so small teams that repeatedly
+    feed agents would try it; no user feedback yet confirms this motive.'

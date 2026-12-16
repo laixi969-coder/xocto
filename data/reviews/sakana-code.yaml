@@ -41,3 +41,42 @@
     Fugu Max and may reduce steps spent switching between models and the development environment; however,
     public materials do not describe the specific action or verifiable result, so the reason to choose
     it remains weak.'
+- id: req-full-sakana-code-2026-12-16
+  project_slug: sakana-code
+  level: full
+  reviewed_at: '2026-12-16T10:34:56Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决工程师把需求或缺陷转化为可审查代码变更的任务，但公开证据只有一句产品定位，没有痛点、旧替代行为或不采用后果，无法确认需求刚性。
+    evidence_ids:
+    - ev-e933f4ca033464ac
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Sakana Code 官方产品页或文档，核验其输入方式、支持的代码库、定价与交付形式。
+  market: ''
+  job: 软件工程师在修改代码库时，把需求或缺陷描述交给编码代理，由它生成或修改代码并返回可审查的变更。
+  job_en: While modifying a codebase, software engineers hand a requirement or bug description to a coding
+    agent, which generates or edits code and returns reviewable changes.
+  pain: 公开材料未提供任何用户痛点证据：没有工程师反馈、issue、讨论或案例说明手工改代码、跨文件改动或审查负担具体如何发生。
+  pain_en: 'Public materials provide no user pain evidence: no engineer feedback, issues, discussions,
+    or cases describe how manual editing, cross-file changes, or review burden actually occur.'
+  current_alternative: 公开材料未说明工程师当前如何完成该任务；通用编码助手、IDE 补全或手工编写只是行业常见做法，不是本项目证据。
+  current_alternative_en: Public materials do not state how engineers currently complete this task; general
+    coding assistants, IDE completion, or manual coding are common industry practices, not project evidence.
+  usage_reason: 推断：若产品确实针对 Sakana Fugu Max 适配，可能减少模型与开发环境之间的切换；但公开材料未说明具体动作或可核对结果，选择理由无法成立。
+  usage_reason_en: 'Inference: if the product is genuinely adapted for Sakana Fugu Max, it might reduce
+    switching between model and development environment; but public materials describe no specific action
+    or verifiable result, so the reason to choose it cannot be established.'

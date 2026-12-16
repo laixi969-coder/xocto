@@ -120,3 +120,56 @@
   usage_reason: 用户要完成的任务是：网络受限环境下的用户、隐私敏感场景对话用户；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: users in network-limited environments, privacy-sensitive conversation
     users Public materials do not yet explain why users choose this product over their existing approach.'
+- id: req-full-tensorfold-android-2026-12-16
+  project_slug: tensorfold-android
+  level: full
+  reviewed_at: '2026-12-16T10:35:36Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 Android 用户在断网或隐私敏感场景下无法使用云端对话、又不愿上传材料的需求；公开材料显示 TensorFold 引擎可在本地 GPU 直接运行模型，结构推理下交付路径可确定，但
+      Android 端用户痛点与采用行为尚无直接记录。
+    evidence_ids:
+    - ev-578f1908022f2b5c
+    - ev-d9b0d6a4e2372b10
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只显示 TensorFold 是面向 Mac、GPU 与集群的开源推理引擎，未出现 Android 端用户评价、下载量或持续使用记录，无法判断目标用户是否已形成使用共识。
+    evidence_ids:
+    - ev-d9b0d6a4e2372b10
+    - ev-7c8dbf2cb7659f3a
+  - gate: model
+    status: insufficient
+    reason: App 为 AGPL-3.0、引擎为 Apache 2.0，公开材料未见定价页、付费主体或单位经济；钱可能来自个人订阅、企业授权或开源赞助，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-b0549fefef851f0c
+    - ev-36f4b653a0a677c6
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未提供 Android 端 Vulkan 推理的可复现实测、模型加载与语音输入的实际交付记录，也未说明安全与人工边界，承诺能否确定性交付尚缺证据。
+    evidence_ids:
+    - ev-578f1908022f2b5c
+  next_validation: 追踪 TensorFold 公开代码仓库 仓库的 Android 相关 issue、discussion 与 release 说明，确认是否有用户报告在手机上实际加载模型并完成离线对话，以及其替代的旧流程。
+  market: ''
+  job: Android 用户在无网络、弱网或不便把对话内容上传云端的场景下，用手机语音或文字处理敏感或临时材料（如个人笔记、工作草稿、现场记录），需要在不联网的前提下完成一次可用的问答或改写。
+  job_en: Android users in offline, weak-network, or privacy-sensitive situations use voice or text on
+    the phone to work with sensitive or ad-hoc material (personal notes, work drafts, field records) and
+    need a usable Q&A or rewrite without connecting to the network.
+  pain: 公开材料只说明 TensorFold 引擎可在 Apple Silicon、NVIDIA、AMD GPU 上本地推理，未直接记录 Android 用户的抱怨；结构推理是：云端对话在断网时不可用，且把敏感材料上传第三方存在隐私顾虑，用户被迫在“不能用”和“交出数据”之间取舍。
+  pain_en: Public materials only show that the TensorFold engine runs inference locally on Apple Silicon,
+    NVIDIA and AMD GPUs and do not record Android user complaints; the structural inference is that cloud
+    chat is unusable offline and uploading sensitive material to a third party raises privacy concerns,
+    forcing a trade-off between 'cannot use' and 'hand over data'.
+  current_alternative: 公开材料未记录 Android 用户当前的替代做法；可观察的旧路径是使用云端聊天应用（需联网、数据出设备），或在手机上安装其他本地推理工具（如 llama.cpp
+    类应用）自行加载模型，配置门槛较高。
+  current_alternative_en: Public materials do not record what Android users do today; the observable old
+    paths are cloud chat apps (need network, data leaves the device) or installing other on-device inference
+    tools (llama.cpp-style apps) and loading models manually, which carries setup friction.
+  usage_reason: 推断：相较云端聊天，TensorFold 把模型推理放在手机 GPU（Vulkan）本地完成，用户无需联网即可发起语音或文字对话，省去“先找网络、再上传材料”的步骤，也避免数据离开设备；因此断网环境或处理敏感材料的
+    Android 用户会在需要即时对话时选择它。
+  usage_reason_en: 'Inference: compared with cloud chat, TensorFold runs model inference locally on the
+    phone GPU (Vulkan), so users can start voice or text conversations without a network, skipping the
+    ''find connectivity, then upload material'' step and keeping data on-device; Android users offline
+    or handling sensitive material would therefore choose it when they need an immediate conversation.'

@@ -115,3 +115,52 @@
   usage_reason: 用户要完成的任务是：AI agent 开发者、DevOps 工程师；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: AI agent developers, DevOps engineers Public materials do not yet explain
     why users choose this product over their existing approach.'
+- id: req-full-agent-hub-2026-12-16
+  project_slug: agent-hub
+  level: full
+  reviewed_at: '2026-12-16T10:29:04Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多 AI 工具与 MCP 服务并行时的切换和配置摩擦：35 款应用需逐个配置、@mention 需手动唤醒、diff/PR 另开页面。此为工作流结构推理，公开材料无用户抱怨或案例佐证痛点强度。
+    evidence_ids:
+    - ev-8ec0ee7ab59c6655
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏从 222 增至 241，说明开发者社区注意到该项目，但收藏属关注度而非持续采用；缺少 issue、discussion 或用户反馈说明谁在何种场景实际部署。
+    evidence_ids:
+    - ev-8ec0ee7ab59c6655
+    - ev-8c52994ba15205c8
+  - gate: model
+    status: insufficient
+    reason: 公开材料未给出定价、付费主体或收入路径；按产品形态推断可能由个人开发者自用或团队采购，但这是判断而非已验证事实，缺少付费证据。
+    evidence_ids:
+    - ev-8ec0ee7ab59c6655
+  - gate: truth
+    status: insufficient
+    reason: 一键配置 35 款应用与自动唤醒能否稳定交付、以及本地私有窗口的安全与人工边界，尚无部署文档或可复现实测支撑。
+    evidence_ids:
+    - ev-8ec0ee7ab59c6655
+  next_validation: 追踪 agent-hub 仓库的 issue 与 discussion，确认实际部署者、所替代的旧流程及一键配置与自动唤醒的可用性反馈。
+  market: ''
+  job: 同时使用多个 AI 编码助手与 MCP 服务的开发者，在本地桌面处理多仓库代码与 PR 时，需要在一个私有窗口里启动、唤醒并调度这些工具，完成代码修改、diff 审阅与 PR 提交。
+  job_en: Developers running several AI coding assistants and MCP servers need to start, wake and dispatch
+    those tools from one private desktop window while working across repos, reviewing diffs and opening
+    PRs.
+  pain: 公开说明显示产品针对的是多工具并行时的切换与配置摩擦：35 款应用需逐个配置、@mention 需手动唤醒、Git diff/PR 需另开终端或网页。这是从产品能力与工作流结构推出的痛点，尚无用户抱怨或案例直接佐证其强度与频率。
+  pain_en: 'The public description targets switching and setup friction across parallel tools: 35 apps
+    configured one by one, @mentions woken manually, and Git diff/PR handled in separate terminals or
+    web pages. This is inferred from product capability and workflow structure, not from user complaints
+    or cases.'
+  current_alternative: 公开材料未描述用户现状；结构上对应的是多终端窗口、逐个手动配置各 AI 工具与 MCP 服务、在 IDE 或网页端单独查看 diff 并提交 PR。
+  current_alternative_en: Public materials do not describe current practice; structurally it corresponds
+    to multiple terminal windows, manual per-tool and MCP setup, and reviewing diffs and opening PRs separately
+    in an IDE or web UI.
+  usage_reason: 推断：相较逐个开终端并手动配置，产品用一键配置覆盖 35 款应用、@mention 自动唤醒和内置 Git diff/PR，把“切窗口—手动启动—另开页面看 diff”这几步合并到同一私有窗口，因此同时维护多个
+    AI 助手的开发者在多仓库并行时会选择它。
+  usage_reason_en: 'Inference: versus opening terminals and configuring each tool by hand, one-click setup
+    for 35 apps, auto-wake on @mention and built-in Git diff/PR collapse the switch-window, manual-start
+    and separate-diff steps into one private window, so developers juggling several assistants across
+    repos would pick it.'

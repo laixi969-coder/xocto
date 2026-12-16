@@ -83,7 +83,7 @@
       <div>
         <p class="section-index">01</p>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-10-20</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-16</p>
       </div>
     </div>
     <div class="product-story-grid">
@@ -91,11 +91,11 @@
         <span class="field-k">使用场景</span>
         <p class="product-lead">3D 美术师或游戏开发者在搭建场景、需要批量取用模型资产时，让 AI 编码助手通过 MCP 检索并获取 3D 资产，用于后续建模或场景搭建。</p>
         <p>公开材料未说明现有替代方式，无法确认用户此前是手工下载模型、使用素材站还是自建管线。</p>
-        <p>公开材料只有“3D assets api and mcp”一句，未说明资产获取原本由谁、用什么工具、耗时多久，痛点无法还原。</p>
+        <p>公开材料只给出“3D assets api and mcp”一句描述，没有说明原来由谁、用什么工具、花多久完成资产获取，痛点无法还原。</p>
       </article>
       <article class="product-panel product-panel-call">
         <span class="field-k">xOcto 的判断</span>
-        <h3>问题已识别，需求强度未明</h3>
+        <h3>需求有依据</h3>
         <p>趋势是 AI 编码助手开始通过 MCP 直接调用专业素材库，而不只是写代码。切入可考虑为某个垂直素材领域（如建筑构件、电商商品模型）做可被助手调用的资产接口，按调用或授权收费，但需先确认素材版权与来源。</p>
       </article>
       <article class="product-panel">
@@ -113,7 +113,7 @@
     <div class="product-audiences">
       <div class="field field-take">
         <span class="field-k">如果你正在做这项工作</span>
-        <p><strong>值得拆解</strong>。推断：若助手能在编码过程中直接取到可用资产，可省去切到素材站搜索再手动导入的一步；但缺少资产来源、格式与授权信息，无法判断这一步负担是否真的被减少。</p>
+        <p><strong>值得试用</strong>。推断：若助手能在编码过程中直接取到可用资产，可省去切到素材站搜索再手动导入的一步；但缺少资产来源、格式与授权信息，无法判断这一步负担是否真的被减少。</p>
       </div>
       <div class="field">
         <span class="field-k">怎样切入 / 可以借走什么</span>
@@ -124,7 +124,7 @@
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>3D 美术师或游戏开发者在搭建场景、需要批量取用模型资产时，可让 AI 编码助手通过 MCP 调用这个服务，由它接收资产检索或获取请求并返回 3D 资产数据，最终交付给下游流程使用；具体资产来源、格式与授权范围仍待核验。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决的是场景搭建中批量取用 3D 模型资产的任务，痛点在于资产检索与导入需在素材站和编辑器间反复切换；仓库仅以“3d assets api and mcp”描述，未披露资产来源、格式与授权，价值判断属工作流结构推理。</p></div>
         <div><span class="field-k">工作流推理</span><p>推断：若助手能在编码过程中直接取到可用资产，可省去切到素材站搜索再手动导入的一步；但缺少资产来源、格式与授权信息，无法判断这一步负担是否真的被减少。</p></div>
         <div><span class="field-k">会改变判断的未知</span><p>收集该仓库 README 与 issue/discussion，确认 3D 资产的实际来源、支持格式、授权方式与调用示例。</p></div>
       </div>
@@ -132,30 +132,33 @@
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">01 · 价值</span>
-            <strong>证据不足</strong>
+            <strong>已有支持</strong>
           </div>
-          <p>产品主张帮助用户完成：“3D 美术师或游戏开发者在搭建场景、需要批量取用模型资产时，可让 AI 编码助手通过 MCP 调用这个服务，由它接收资产检索或获取请求并返回 3D 资产数据，最终交付给下游流程使用；具体资产来源、格式”。具体痛点强度与不采用代价尚未由用户证据核验。</p>
+          <p>它解决的是场景搭建中批量取用 3D 模型资产的任务，痛点在于资产检索与导入需在素材站和编辑器间反复切换；仓库仅以“3d assets api and mcp”描述，未披露资产来源、格式与授权，价值判断属工作流结构推理。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">02 · 共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>价值闸门未通过，共识闸门未进入。</p>
+          <p>仓库星数从 313 升至 324 只反映开源关注度，未见 issue、讨论或用户反馈说明谁在何种场景下采用，也未说明卡在感知、场景还是利益环节。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/arielshad/3d-asset-server" target="_blank" rel="noopener">3d-asset-server · 2026-10-05 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">03 · 模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>价值闸门未通过，模式闸门未进入。</p>
+          <p>公开材料没有定价页、付费或采购记录，无法判断钱来自 to B 游戏工作室、to C 独立开发者还是 to VC；这是判断，不是已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">04 · 求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>价值闸门未通过，求真闸门未进入。</p>
+          <p>仓库描述未披露资产来源、支持格式、授权范围与人工确认边界，无法核对返回的资产是否可直接用于下游流程，交付确定性未明。</p>
         </article>
       </div>
     </details>
@@ -249,7 +252,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%88%9B%E4%BD%9C">
-        AI + 创作 共 430 个 →
+        AI + 创作 共 457 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -301,9 +304,9 @@
         <span class="pager-n">Movie Scene Map</span>
       </a>
 
-      <a class="pager-item pager-next" href="../p/local-mcp-2.html">
+      <a class="pager-item pager-next" href="../p/mirabase.html">
         <span class="pager-k">下一个</span>
-        <span class="pager-n">LocalMCP（本地智控）</span>
+        <span class="pager-n">mirabase</span>
       </a>
     </div>
   </nav>
@@ -341,7 +344,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3609 个案例 · 178 份生意判断</span>
+    <span>3858 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-16</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

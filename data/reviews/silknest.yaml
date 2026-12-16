@@ -39,3 +39,42 @@
   usage_reason_en: 'Inference: compared with system clipboard history, SilkNest presents copied content
     as a desktop pet, which may add companionship, but it describes no concrete improvement in retrieval,
     organizing, or AI processing, so a reason to choose it is weak.'
+- id: req-full-silknest-2026-12-16
+  project_slug: silknest
+  level: full
+  reviewed_at: '2026-12-16T10:35:06Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它解决复制内容暂存的需求，但系统剪贴板历史和笔记工具已覆盖，桌面宠物形式未显示刚性价值，属于没有也行。
+    evidence_ids:
+    - ev-b579de9f6a76181b
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 SilkNest 官方页面的功能说明与定价，核验其是否提供超出剪贴板历史的检索或整理能力。
+  market: ''
+  job: Mac 用户在浏览或工作时复制文本、链接等内容，希望有一个桌面宠物自动接住并暂存这些内容，以便之后查看或整理。
+  job_en: Mac users copying text, links, or other content while browsing or working want a desktop pet
+    to catch and hold it for later viewing or organizing.
+  pain: 公开材料仅说明产品“接住复制内容”，未提供用户反馈或案例证明复制内容丢失、难找回构成刚性痛点；系统剪贴板历史与笔记工具已覆盖大部分暂存需求。
+  pain_en: Public materials only state that the product catches copied content; no user feedback or cases
+    show that lost or hard-to-find copied content is a rigid pain point, and system clipboard history
+    and note tools already cover most capture needs.
+  current_alternative: 系统剪贴板历史、笔记应用或稍后读工具。
+  current_alternative_en: System clipboard history, note apps, or read-later tools.
+  usage_reason: 推断：相较系统剪贴板历史，SilkNest 以 3D 桌面宠物形式呈现复制内容，可能增加陪伴感，但未说明检索、整理或 AI 处理上的具体改进，难以构成选择理由。
+  usage_reason_en: 'Inference: compared with system clipboard history, SilkNest presents copied content
+    as a 3D desk pet, which may add companionship, but it describes no concrete improvement in retrieval,
+    organizing, or AI processing, so a reason to choose it is weak.'

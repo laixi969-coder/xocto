@@ -76,3 +76,55 @@
   usage_reason: 用户要完成的任务是：LLM 应用工程师、技术负责人；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: LLM application engineer, technical lead Public materials do not yet
     explain why users choose this product over their existing approach.'
+- id: req-full-llm-application-system-design-2026-12-16
+  project_slug: llm-application-system-design
+  level: full
+  reviewed_at: '2026-12-16T10:32:51Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的需求是让 LLM 应用团队在启动与评审时获得一套贯通推理、检索、工具、agent、评估与运维的设计参考；痛点是知识散落在博客与会议中、口径不一且易漏评估与运维环节，不采用则返工代价高。此为工作流结构推理，公开材料仅有主题说明与收藏数，无用户抱怨或采用证据。
+    evidence_ids:
+    - ev-d6c59f9026404aa8
+    - ev-aa60f69854b5b107
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏从 69 增至 81 再到 83，说明社区注意到该手册，但收藏属于关注度而非持续采用；公开材料没有 issue、discussion 或用户反馈显示目标工程师在何种强场景下实际使用它，共识卡在场景与采用证据这一环。
+    evidence_ids:
+    - ev-d6c59f9026404aa8
+    - ev-97f36b2fb1ee75ae
+    - ev-aa60f69854b5b107
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、赞助、企业版或任何付费路径，钱可能来自 to B 培训咨询、to C 赞助或 to VC 融资，均属判断而非已验证事实；开源手册本身无收入证据，存在仅靠关注度与融资续命的风险。
+    evidence_ids:
+    - ev-d6c59f9026404aa8
+  - gate: truth
+    status: insufficient
+    reason: 公开材料只有一句话主题描述与收藏数，没有目录、章节内容、示例代码或可复现的交付记录，无法核对它是否真能覆盖评估与运维等环节并稳定交付；人工与安全边界亦无公开说明。
+    evidence_ids:
+    - ev-d6c59f9026404aa8
+    - ev-aa60f69854b5b107
+  next_validation: 追踪该 公开代码仓库 仓库的 README 目录、issue 与 discussion，确认是否有工程师报告按章节落地、替代了哪套旧流程，以及是否出现赞助或付费版本等公开付费信号。
+  market: ''
+  job: LLM 应用工程师或技术负责人在项目启动与架构评审阶段，需要把推理、上下文管理、检索、工具调用、工作流、agent、评估与运维串成一套可落地的系统设计，并据此做出技术选型与上线判断。
+  job_en: An LLM application engineer or technical lead at project kickoff and architecture review must
+    turn inference, context management, retrieval, tool use, workflows, agents, evaluation and operations
+    into one coherent, buildable system design and use it to make technology choices and go-live decisions.
+  pain: 公开材料只给出该手册覆盖的主题范围，未提供用户抱怨；从工作流结构推断，这类设计知识分散在技术博客、会议演讲与各家文档中，团队在选型与评审时需反复拼凑、口径不一，容易在评估与运维环节留下缺口，返工代价高。
+  pain_en: Public materials only state the guide's topic coverage and contain no user complaints; by workflow
+    inference, this design knowledge is scattered across blogs, conference talks and vendor docs, so teams
+    must repeatedly stitch together inconsistent guidance during selection and review, leaving gaps in
+    evaluation and operations that are costly to rework.
+  current_alternative: 公开材料未说明用户当前做法；结构上可推断的替代是零散技术博客、会议演讲、厂商文档与内部经验口口相传，以及直接照搬开源框架示例。
+  current_alternative_en: Public materials do not describe current practice; the structurally inferred
+    alternatives are scattered blogs, conference talks, vendor documentation, informal internal knowledge
+    transfer, and copying open-source framework examples directly.
+  usage_reason: 推断：相较逐篇翻博客与会议材料，该手册把推理、检索、工具、agent、评估与运维放在同一套体系里，工程师在启动或评审时可直接对照章节定位缺口，减少跨来源比对与口径统一这一步负担；69→81→83
+    的收藏增长只说明关注度，不构成选择理由。
+  usage_reason_en: 'Inference: compared with reading blogs and talks one by one, the guide places inference,
+    retrieval, tools, agents, evaluation and operations in one system, so engineers can locate gaps chapter
+    by chapter at kickoff or review, removing the cross-source comparison and terminology-alignment step;
+    the 69→81→83 star growth only indicates attention, not a reason for adoption.'

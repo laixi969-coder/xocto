@@ -39,3 +39,42 @@
   usage_reason_en: 'Inference: if the assistant handles language barriers directly during a call, users
     could avoid switching to translation apps or relaying afterward; however, the material does not describe
     the action, latency or accuracy, so user choice cannot be confirmed.'
+- id: req-full-deutsche-telekom-brings-ai-into-everyday-phone-calls-with-ma-2026-12-16
+  project_slug: deutsche-telekom-brings-ai-into-everyday-phone-calls-with-ma
+  level: full
+  reviewed_at: '2026-12-16T10:31:05Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它针对跨语言电话沟通，但材料未说明 AI 具体接收什么、执行翻译还是摘要、交付什么结果，价值闭环不完整。
+    evidence_ids:
+    - ev-a3bc9a88af60de39
+    - ev-f1fef8b421326c70
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 查找德国电信官方公告或产品页，确认 Magenta AI Assistant 的通话功能、上线范围、定价及隐私处理方式。
+  market: ''
+  job: 使用德国电信服务的通话者在跨语言电话中借助 Magenta AI Assistant 处理语言障碍并完成沟通。
+  job_en: Callers using Deutsche Telekom services rely on Magenta AI Assistant during cross-language phone
+    calls to handle language barriers and complete communication.
+  pain: 跨语言电话中双方难以直接理解，可能需要转述或第三方翻译；材料未提供用户抱怨或采用数据，痛点强度属推断。
+  pain_en: In cross-language calls, parties may struggle to understand each other and need relay or third-party
+    translation; the material provides no user complaints or adoption data, so pain intensity is inferred.
+  current_alternative: 人工翻译、第三方翻译应用或通话后转述。
+  current_alternative_en: Human interpreters, third-party translation apps or post-call relay.
+  usage_reason: 推断：若助手能在通话中直接处理语言障碍，用户可减少切换翻译应用或事后转述的步骤；但材料未说明具体动作、延迟和准确性，无法确认用户会选择它。
+  usage_reason_en: 'Inference: if the assistant handles language barriers directly during a call, users
+    could avoid switching to translation apps or relaying afterward; however, the material does not describe
+    the action, latency or accuracy, so user choice cannot be confirmed.'

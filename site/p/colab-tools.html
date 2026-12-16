@@ -90,31 +90,31 @@
     <div class="product-story-grid">
       <article class="product-panel">
         <span class="field-k">使用场景</span>
-        <p class="product-lead">AI 图像/视频生成、LLM 代理部署</p>
-        <p>公开材料尚未说明用户目前如何完成这项工作、它实际替代了什么。</p>
-        <p>它试图减少完成这项任务时的摩擦；公开用户材料尚未说明不解决的具体代价、发生频率或后果。</p>
+        <p class="product-lead">在 Windows 或 Mac 上使用 Google Colab 免费/低价 GPU 的个人创作者与独立开发者，需要把 ComfyUI 跑 MiniMax H3 生成视频、把 LLM 代理接到本地编码工具，并在会话间保存产物、管理 GPU 排队与空闲关机，从而完成一次可复现的生成或代理调用。</p>
+        <p>用户目前直接在终端用 google-colab-cli 与 SSH 命令手工搭建隧道、手动触发 Drive 同步、手动排队并记得关闭空闲运行时，或改用本地 GPU 与付费云 GPU 服务。</p>
+        <p>公开说明显示该工作流依赖 google-colab-cli、WSL 2、本地 SSH 隧道、Drive 同步与手动 GPU 排队，用户需在终端逐条敲命令并自行盯守空闲运行时；不解决则隧道中断、产物丢失或 GPU 空转，且 Colab 排队等待时间本身不变。</p>
       </article>
       <article class="product-panel product-panel-call">
         <span class="field-k">xOcto 的判断</span>
-        <h3>问题已识别，需求强度未明</h3>
+        <h3>需求有依据</h3>
         <p>免费 GPU 正成为个人 AI 创作者的主力算力，管理远端会话的桌面入口是下一块拼图。切入：从 Windows 下 WSL2 路径报错最痛的 ComfyUI 图生用户进入，再扩展到其它免费 GPU 平台的会话管理。</p>
       </article>
       <article class="product-panel">
         <span class="field-k">使用理由</span>
         <h3>为什么用户会选择它</h3>
-        <p>用户要完成的任务是：AI 图像/视频生成、LLM 代理部署；现有材料尚未说明，用户相较原有做法为什么会选择它。</p>
+        <p>推断：相较逐条敲终端命令，该应用把 SSH 隧道、GPU 排队与回退、Drive 同步和空闲关机收进一个窗口，用户点击即可连接并监控队列，省去每次会话重复搭建与盯守的步骤，因此需要频繁在 Colab 上跑 ComfyUI 或 LLM 代理的个人用户会在每次开新会话时选择它。</p>
       </article>
       <article class="product-panel product-panel-question">
         <span class="field-k">还不能轻易下结论的地方</span>
         <h3>真正值得继续追问的矛盾</h3>
-        <p>公开补证：追踪项目文档、issue 和 discussion，确认谁在何种强场景部署、替代了什么旧流程。</p>
+        <p>追踪该项目仓库的 issue 与 discussion，以及官网文档中的部署说明与用户反馈，确认实际使用场景、替代的旧流程与交付稳定性。</p>
       </article>
     </div>
 
     <div class="product-audiences">
       <div class="field field-take">
         <span class="field-k">如果你正在做这项工作</span>
-        <p><strong>值得拆解</strong>。用户要完成的任务是：AI 图像/视频生成、LLM 代理部署；现有材料尚未说明，用户相较原有做法为什么会选择它。</p>
+        <p><strong>值得试用</strong>。推断：相较逐条敲终端命令，该应用把 SSH 隧道、GPU 排队与回退、Drive 同步和空闲关机收进一个窗口，用户点击即可连接并监控队列，省去每次会话重复搭建与盯守的步骤，因此需要频繁在 Colab 上跑 ComfyUI 或 LLM 代理的个人用户会在每次开新会话时选择它。</p>
       </div>
       <div class="field">
         <span class="field-k">怎样切入 / 可以借走什么</span>
@@ -125,38 +125,47 @@
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>在 Windows 或 Mac 上运行 ComfyUI、H3 或 LLM 代理的 Colab 用户打开此桌面应用，将终端里逐条敲的 SSH 隧道、GPU 排队、Drive 同步和空闲关机收进一个窗口，点击即可连接并监控队列；GPU 仍跑在 Colab 上，排队等待时间不变。</p></div>
-        <div><span class="field-k">工作流推理</span><p>用户要完成的任务是：AI 图像/视频生成、LLM 代理部署；现有材料尚未说明，用户相较原有做法为什么会选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>公开补证：追踪项目文档、issue 和 discussion，确认谁在何种强场景部署、替代了什么旧流程。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决在 Windows/Mac 上用 Colab GPU 跑 ComfyUI 与 LLM 代理时，需手工敲 SSH 隧道、手动排队、手动同步 Drive 并盯守空闲运行时的痛点；公开说明已给出输入、动作与交付闭环，属工作流结构推理，痛点刚性来自会话中断与 GPU 空转的代价。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较逐条敲终端命令，该应用把 SSH 隧道、GPU 排队与回退、Drive 同步和空闲关机收进一个窗口，用户点击即可连接并监控队列，省去每次会话重复搭建与盯守的步骤，因此需要频繁在 Colab 上跑 ComfyUI 或 LLM 代理的个人用户会在每次开新会话时选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪该项目仓库的 issue 与 discussion，以及官网文档中的部署说明与用户反馈，确认实际使用场景、替代的旧流程与交付稳定性。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">01 · 价值</span>
-            <strong>证据不足</strong>
+            <strong>已有支持</strong>
           </div>
-          <p>产品主张帮助用户完成：“在 Windows 或 Mac 上运行 ComfyUI、H3 或 LLM 代理的 Colab 用户打开此桌面应用，将终端里逐条敲的 SSH 隧道、GPU 排队、Drive 同步和空闲关机收进一个窗口”。具体痛点强度与不采用代价尚未由用户证据核验。</p>
+          <p>它解决在 Windows/Mac 上用 Colab GPU 跑 ComfyUI 与 LLM 代理时，需手工敲 SSH 隧道、手动排队、手动同步 Drive 并盯守空闲运行时的痛点；公开说明已给出输入、动作与交付闭环，属工作流结构推理，痛点刚性来自会话中断与 GPU 空转的代价。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://colab.tools/en/" target="_blank" rel="noopener">Colab-Tools · 2026-11-25 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">02 · 共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>已有采用或关注仍应记录，但不能替代痛点证据；公开代码仓库记录为 60 个收藏、5 个复刻；这说明社区注意到它，但不足以证明目标用户会持续使用或付费。</p>
+          <p>公开仓库星标从 49 升至 60，说明社区注意到该项目，但星标只反映关注度，不能证明目标用户已持续使用或形成共识；缺少 issue、讨论或用户反馈说明谁在何种场景下采用。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://colab.tools/en/" target="_blank" rel="noopener">Colab-Tools · 2026-11-25 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">03 · 模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>付费主体、定价与单位经济尚未核验；这是商业证据缺口，不反推问题不存在。</p>
+          <p>公开材料未给出定价页、付费主体或收入路径；作为开源桌面工具，钱可能来自个人捐赠、赞助或后续付费版，这是判断而非已验证事实，缺少可核对的付费证据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">04 · 求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>交付能否稳定发生、以及人工与安全边界，尚缺可复现的公开证据。</p>
+          <p>公开说明称基于官方 google-colab-cli 并支持 WSL 2、SSH 隧道与空闲关机，但缺少部署文档、可复现实测或 issue 记录来确认交付稳定性与安全边界，无法核验承诺能否确定性发生。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://colab.tools/en/" target="_blank" rel="noopener">Colab-Tools · 2026-11-25 ↗</a>
+          </div>
         </article>
       </div>
     </details>
@@ -179,7 +188,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-13。未发现仅限该覆盖范围。 · 2026-12-13</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-16。未发现仅限该覆盖范围。 · 2026-12-16</p>
       </div>
     </div>
   </section>
@@ -255,7 +264,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1055 个 →
+        AI + 开发 共 1134 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -347,7 +356,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3609 个案例 · 178 份生意判断</span>
+    <span>3858 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-16</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

@@ -90,31 +90,31 @@
     <div class="product-story-grid">
       <article class="product-panel">
         <span class="field-k">使用场景</span>
-        <p class="product-lead">医学AI工程师、临床信息系统开发者</p>
-        <p>公开材料尚未说明用户目前如何完成这项工作、它实际替代了什么。</p>
-        <p>它试图减少完成这项任务时的摩擦；公开用户材料尚未说明不解决的具体代价、发生频率或后果。</p>
+        <p class="product-lead">医学 AI 工程师或临床信息系统开发者在为某科室搭建专科智能体时，需要把临床任务（如病历理解、分诊问答）拆成可复用组件，并用任务执行结果反复修正智能体行为，最终交付可部署到科室的智能体。</p>
+        <p>公开材料未说明现有替代；结构上推断开发者目前用通用 agent 框架（如 LangChain 类工具）自行拼装医疗组件，并靠人工评测或离线脚本逐轮调优，缺少医疗领域组件库与反馈回路。</p>
+        <p>公开材料只给出产品定位（发现能力、组装智能体、通过任务反馈改进），未提供用户抱怨或案例；从工作流结构推断，医疗智能体开发中组件重复造轮子、缺少以任务结果为信号的迭代闭环，导致每次迭代需手工重跑与比对，且临床场景对错误容忍度低，不修正的代价高。</p>
       </article>
       <article class="product-panel product-panel-call">
         <span class="field-k">xOcto 的判断</span>
-        <h3>问题已识别，需求强度未明</h3>
+        <h3>需求有依据</h3>
         <p>趋势：医疗 AI 正从通用大模型走向专科智能体，反馈回路是决定临床可信度的关键一环。切入：从某一专科（病理、影像）的标注-修正闭环入手，比通用医疗 agent 框架更容易验证结果，也更容易向科室主任证明 ROI。</p>
       </article>
       <article class="product-panel">
         <span class="field-k">使用理由</span>
         <h3>为什么用户会选择它</h3>
-        <p>用户要完成的任务是：医学AI工程师、临床信息系统开发者；现有材料尚未说明，用户相较原有做法为什么会选择它。</p>
+        <p>推断：相较自行拼装通用框架并手工评测，该组件库让开发者直接发现并组合医疗能力，再把任务执行结果作为反馈信号驱动下一轮修正，省去从零编写组件和手工比对每轮输出的步骤，因此需要快速迭代专科智能体的医学 AI 工程师会在搭建初期选择它。</p>
       </article>
       <article class="product-panel product-panel-question">
         <span class="field-k">还不能轻易下结论的地方</span>
         <h3>真正值得继续追问的矛盾</h3>
-        <p>公开补证：追踪项目文档、issue 和 discussion，确认谁在何种强场景部署、替代了什么旧流程。</p>
+        <p>追踪该仓库的 issue、discussion 与部署文档，确认是否有团队在具体科室场景中实际部署并替代了原有流程。</p>
       </article>
     </div>
 
     <div class="product-audiences">
       <div class="field field-take">
         <span class="field-k">如果你正在做这项工作</span>
-        <p><strong>值得拆解</strong>。用户要完成的任务是：医学AI工程师、临床信息系统开发者；现有材料尚未说明，用户相较原有做法为什么会选择它。</p>
+        <p><strong>值得试用</strong>。推断：相较自行拼装通用框架并手工评测，该组件库让开发者直接发现并组合医疗能力，再把任务执行结果作为反馈信号驱动下一轮修正，省去从零编写组件和手工比对每轮输出的步骤，因此需要快速迭代专科智能体的医学 AI 工程师会在搭建初期选择它。</p>
       </div>
       <div class="field">
         <span class="field-k">怎样切入 / 可以借走什么</span>
@@ -125,38 +125,41 @@
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>医学 AI 开发者在搭建或迭代专科智能体时打开该开源组件库；系统接收任务执行结果作为反馈信号，驱动智能体在临床任务上迭代修正。最终交付一套可组合的医疗智能体组件与反馈回路，开发者按需组装部署到具体科室。</p></div>
-        <div><span class="field-k">工作流推理</span><p>用户要完成的任务是：医学AI工程师、临床信息系统开发者；现有材料尚未说明，用户相较原有做法为什么会选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>公开补证：追踪项目文档、issue 和 discussion，确认谁在何种强场景部署、替代了什么旧流程。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决医学 AI 工程师搭建专科智能体时组件重复开发、缺少以任务结果为信号的迭代闭环这一需求；临床场景错误代价高使痛点刚性。公开材料仅有产品定位，无用户抱怨或案例，故此为工作流结构推理而非采用证据。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较自行拼装通用框架并手工评测，该组件库让开发者直接发现并组合医疗能力，再把任务执行结果作为反馈信号驱动下一轮修正，省去从零编写组件和手工比对每轮输出的步骤，因此需要快速迭代专科智能体的医学 AI 工程师会在搭建初期选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪该仓库的 issue、discussion 与部署文档，确认是否有团队在具体科室场景中实际部署并替代了原有流程。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">01 · 价值</span>
-            <strong>证据不足</strong>
+            <strong>已有支持</strong>
           </div>
-          <p>产品主张帮助用户完成：“医学 AI 开发者在搭建或迭代专科智能体时打开该开源组件库；系统接收任务执行结果作为反馈信号，驱动智能体在临床任务上迭代修正”。具体痛点强度与不采用代价尚未由用户证据核验。</p>
+          <p>它解决医学 AI 工程师搭建专科智能体时组件重复开发、缺少以任务结果为信号的迭代闭环这一需求；临床场景错误代价高使痛点刚性。公开材料仅有产品定位，无用户抱怨或案例，故此为工作流结构推理而非采用证据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">02 · 共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>已有采用或关注仍应记录，但不能替代痛点证据；公开代码仓库记录为 87 个收藏、14 个复刻；这说明社区注意到它，但不足以证明目标用户会持续使用或付费。</p>
+          <p>仓库收藏从 64 增至 87，说明开发者社区注意到该项目，但收藏属关注度而非持续采用；公开材料缺少 issue、discussion 或部署案例，无法确认目标用户是否已将其留在工作流中。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://uni-medical.github.io/sage-med-harness-homepage/" target="_blank" rel="noopener">Sage-Med-Harness · 2026-12-02 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">03 · 模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>付费主体、定价与单位经济尚未核验；这是商业证据缺口，不反推问题不存在。</p>
+          <p>开源组件库未见定价页或付费路径；推断钱可能来自医院或医疗 AI 公司的 to B 采购与开源商业化，但这是判断而非已验证事实，公开材料未说明谁付钱。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">04 · 求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>交付能否稳定发生、以及人工与安全边界，尚缺可复现的公开证据。</p>
+          <p>公开材料未提供可复现的部署文档或评测结果，无法确认反馈回路在真实临床任务上能否稳定交付，也未说明人工复核与安全边界如何设定。</p>
         </article>
       </div>
     </details>
@@ -179,7 +182,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-14。未发现仅限该覆盖范围。 · 2026-12-14</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-16。未发现仅限该覆盖范围。 · 2026-12-16</p>
       </div>
     </div>
   </section>
@@ -250,7 +253,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1055 个 →
+        AI + 开发 共 1134 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -342,7 +345,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3609 个案例 · 178 份生意判断</span>
+    <span>3858 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-16</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

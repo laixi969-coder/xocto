@@ -40,3 +40,49 @@
   usage_reason_en: 'Inference: compared with manual re-recording, JSON steps can be replayed to reduce
     repeated clicking and editing; however, public materials do not explain the AI role, script maintenance
     cost, or actual adoption, so user choice is not yet established.'
+- id: req-full-tabretake-2026-12-16
+  project_slug: tabretake
+  level: full
+  reviewed_at: '2026-12-16T10:35:30Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决界面改版后演示视频过期、需重复人工重录的痛点：把操作步骤写成 JSON，由 Playwright 驱动页面、FFmpeg 生成录屏，交付物是可直接发布的片段。改版越频繁重复劳动越重，属工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-ff161a5e35cd82c5
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有仓库一句话说明，没有用户反馈、客户案例或重复使用证据，无法判断产品团队是否已把它纳入演示制作流程；中文生态检索也未发现相关讨论。
+    evidence_ids:
+    - ev-ff161a5e35cd82c5
+    - ev-b1474d62b81f78ab
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未披露定价或付费路径；可能的买方是产品团队或市场团队，属推断而非已验证事实，也未见企业采购或赞助记录。
+    evidence_ids:
+    - ev-ff161a5e35cd82c5
+  - gate: truth
+    status: insufficient
+    reason: 公开材料只说明用 Playwright 与 FFmpeg 重录，未说明脚本如何维护、页面改版后选择器失效如何处理，以及录制结果是否稳定可交付。
+    evidence_ids:
+    - ev-ff161a5e35cd82c5
+  next_validation: 收集 TabRetake 仓库的 README、issue 与 discussion，确认脚本维护方式、页面改版后选择器失效的处理，以及是否有用户反馈实际用于演示视频重录。
+  market: ''
+  job: 产品团队在界面改版后，需要把官网、销售或发布材料里的旧演示视频重录成与当前版本一致的片段：把操作步骤写成 JSON，由 Playwright 驱动页面、FFmpeg 生成录屏。
+  job_en: 'After a UI change, product teams need to re-record stale demo videos for websites, sales, or
+    launch materials so they match the current build: steps are written as JSON, Playwright drives the
+    pages, and FFmpeg produces the recording.'
+  pain: 界面一改版，旧演示视频就过期；人工用录屏软件重录并剪辑要重复点击、裁切和拼接，步骤一致性难保证，改版越频繁重复劳动越多。
+  pain_en: Once the UI changes, old demo videos go stale; manual screen capture plus editing repeats clicking,
+    trimming, and splicing, and step consistency is hard to guarantee, so the rework grows with release
+    frequency.
+  current_alternative: 人工用录屏软件重录再用剪辑软件裁切拼接；部分团队自行编写 Playwright 脚本录制，但脚本与视频剪辑仍需手工维护。
+  current_alternative_en: Teams manually re-record with screen capture software and edit clips, or write
+    their own Playwright scripts to record, with scripts and editing still maintained by hand.
+  usage_reason: 推断：相较人工重录，把步骤固化为 JSON 后可重复执行，省去逐次点击、裁切与拼接，改版后只需更新脚本即可重出片段，因此频繁发版、需维护多份演示视频的产品或市场团队会在改版时选择它；公开材料尚无用户反馈佐证这一选择。
+  usage_reason_en: 'Inference: compared with manual re-recording, encoding steps as JSON makes them replayable,
+    removing repeated clicking, trimming, and splicing so a UI change only requires updating the script;
+    product or marketing teams that ship often and maintain several demo videos would choose it at each
+    redesign, though no public user feedback yet confirms this choice.'

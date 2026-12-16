@@ -40,3 +40,48 @@
   usage_reason_en: 'Inference: Manycore uses robot-dog capture plus 3D Gaussian reconstruction to auto-generate
     training material, cutting manual capture and labeling steps, so robot teams needing batch, low-cost
     data would choose it.'
+- id: req-full-物理ai撞墙群核用机器狗3d高斯爆改数据流水线硅谷巨头排队上车-2026-12-16
+  project_slug: 物理ai撞墙群核用机器狗3d高斯爆改数据流水线硅谷巨头排队上车
+  level: full
+  reviewed_at: '2026-12-16T10:36:30Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决机器人训练团队真机数据采集贵、标注慢、难以批量扩充训练教材的痛点，不解决会拖慢物理 AI 模型迭代；报道仅给出“批量生产训练教材”的定位，痛点强度与旧流程细节属工作流结构推理，尚无用户口述或成本数字。
+    evidence_ids:
+    - ev-7978780428336f02
+  - gate: consensus
+    status: insufficient
+    reason: 报道称“硅谷巨头排队上车”，但未给出客户名称、采用规模、使用反馈或重复使用证据，关注度不能等同于持续采用，共识强度无法确认。
+    evidence_ids:
+    - ev-7978780428336f02
+  - gate: model
+    status: insufficient
+    reason: 报道未披露数据产品的定价、按量收费方式或买方合同；按行业结构推断钱可能来自机器人公司与物理 AI 研发团队的 to B 采购，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-7978780428336f02
+  - gate: truth
+    status: insufficient
+    reason: 未披露数据规模、质量指标、交付周期或人工介入边界，能否确定性批量交付训练教材尚无法核对；其余检索证据为通用 AI 定义页，不构成产品交付证据。
+    evidence_ids:
+    - ev-7978780428336f02
+  next_validation: 追踪群核科技官网或官方发布中的机器人训练数据客户案例与产品页，核验数据规模、质量指标、交付周期与收费方式。
+  market: ''
+  job: 机器人公司训练团队在采集真机训练数据时，把机器狗采集素材与 3D 高斯重建场景交给群核的数据流水线，批量产出可用于训练物理 AI 模型的训练教材。
+  job_en: Robot training teams collecting real-robot data feed robot-dog capture and 3D Gaussian reconstruction
+    scenes into Manycore's data pipeline to batch-produce training material for physical-AI models.
+  pain: 公开报道只给出“世界模型不必二选一、批量生产机器人训练教材”的定位，未披露采集成本、标注工时或数据缺口的具体数字；真机数据采集贵、标注慢是行业通识，此处属结构推理而非报道中的用户口述。
+  pain_en: The report only states the positioning of batch-producing robot training material; no figures
+    on capture cost, labeling hours or data shortfall are disclosed. That real-robot data is costly to
+    capture and slow to label is structural inference, not a user quote in the report.
+  current_alternative: 公开材料未描述现有替代；按工作流结构推断，团队通常靠人工遥控采集、手工标注，或依赖有限仿真数据与公开数据集。
+  current_alternative_en: Public material does not describe existing alternatives; by workflow inference,
+    teams typically rely on manual teleoperation capture, hand labeling, or limited simulation and public
+    datasets.
+  usage_reason: 推断：相较人工采集加手工标注，群核以机器狗采集叠加 3D 高斯重建自动生成训练教材，省去逐帧人工标注这一步，因此需要批量、低成本训练数据的机器人团队会在扩充数据规模时选择它；报道未提供用户反馈佐证。
+  usage_reason_en: 'Inference: versus manual capture plus hand labeling, Manycore''s robot-dog capture
+    combined with 3D Gaussian reconstruction auto-generates training material, removing the per-frame
+    manual labeling step, so robot teams needing batch, low-cost data would choose it when scaling data
+    volume; the report offers no user feedback to confirm this.'

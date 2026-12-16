@@ -89,31 +89,31 @@
     <div class="product-story-grid">
       <article class="product-panel">
         <span class="field-k">使用场景</span>
-        <p class="product-lead">合租学生、远程工作者、独立内容创作者</p>
-        <p>公开材料尚未说明用户目前如何完成这项工作、它实际替代了什么。</p>
-        <p>它试图减少完成这项任务时的摩擦；公开用户材料尚未说明不解决的具体代价、发生频率或后果。</p>
+        <p class="product-lead">合租学生、远程工作者或独立内容创作者在宿舍、合租屋或嘈杂开放工位里，需要录制或参加视频会议、直播时，处理自己说话时背景室友或同事持续交谈的音频，输出只保留自己声音的干净音轨。</p>
+        <p>公开材料未列出具体替代品；从任务结构推断，现有做法包括请室友安静或错峰、换到安静房间、使用会议软件的降噪/静音键、事后剪辑或重录，以及依赖耳机麦克风的被动降噪。</p>
+        <p>公开仓库说明产品面向宿舍与嘈杂房间，痛点在于背景人声与噪音会混入录音或会议，用户要么请室友安静、要么换地方、要么事后剪辑，否则通话对方听不清或内容不可用；这是从产品定位与任务结构推断的痛点，尚无用户抱怨或案例直接佐证。</p>
       </article>
       <article class="product-panel product-panel-call">
         <span class="field-k">xOcto 的判断</span>
-        <h3>问题已识别，需求强度未明</h3>
+        <h3>需求有依据</h3>
         <p>趋势：实时声纹分离正从实验室进入宿舍与开放工位，&#39;安静录音&#39;正在变成基础需求。切入：先做合租学生与共享办公的语音清洁层，按会议时长或录音条数收费，避开硬件降噪耳机赛道，专注软件侧的&#39;只留我、过滤别人&#39;。</p>
       </article>
       <article class="product-panel">
         <span class="field-k">使用理由</span>
         <h3>为什么用户会选择它</h3>
-        <p>用户要完成的任务是：合租学生、远程工作者、独立内容创作者；现有材料尚未说明，用户相较原有做法为什么会选择它。</p>
+        <p>推断：相较请室友安静或事后剪辑，产品通过 12 秒人声样本建立目标说话者特征，在实时通话或录音中直接分离出本人语音，减少“请人安静/换地方/重录”这一步协调与返工，因此合租学生和开放工位远程工作者在无法控制环境时会选择它；尚无用户反馈证实该动机。</p>
       </article>
       <article class="product-panel product-panel-question">
         <span class="field-k">还不能轻易下结论的地方</span>
         <h3>真正值得继续追问的矛盾</h3>
-        <p>公开补证：追踪项目文档、issue 和 discussion，确认谁在何种强场景部署、替代了什么旧流程。</p>
+        <p>追踪 SoloVoice-AI 仓库的 README、issue 与 discussion，确认是否有用户报告实际部署场景、实时延迟与分离效果，以及是否出现定价或付费方式说明。</p>
       </article>
     </div>
 
     <div class="product-audiences">
       <div class="field field-take">
         <span class="field-k">如果你正在做这项工作</span>
-        <p><strong>值得拆解</strong>。用户要完成的任务是：合租学生、远程工作者、独立内容创作者；现有材料尚未说明，用户相较原有做法为什么会选择它。</p>
+        <p><strong>值得试用</strong>。推断：相较请室友安静或事后剪辑，产品通过 12 秒人声样本建立目标说话者特征，在实时通话或录音中直接分离出本人语音，减少“请人安静/换地方/重录”这一步协调与返工，因此合租学生和开放工位远程工作者在无法控制环境时会选择它；尚无用户反馈证实该动机。</p>
       </div>
       <div class="field">
         <span class="field-k">怎样切入 / 可以借走什么</span>
@@ -124,38 +124,44 @@
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>在宿舍或嘈杂开放工位里，用户先录 12 秒人声样本，SoloVoice-AI 随即实时将目标说话者语音从背景人声与噪音中分离，输出干净的单人音轨，可叠加进视频会议、录音或直播，室友无需停止说话。</p></div>
-        <div><span class="field-k">工作流推理</span><p>用户要完成的任务是：合租学生、远程工作者、独立内容创作者；现有材料尚未说明，用户相较原有做法为什么会选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>公开补证：追踪项目文档、issue 和 discussion，确认谁在何种强场景部署、替代了什么旧流程。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决的是在宿舍或嘈杂工位里实时通话/录音时背景人声混入、本人语音被淹没的需求，痛点刚性在于无法控制室友或同事说话，不解决则通话对方听不清或内容需重录；公开仓库明确以宿舍与嘈杂房间为目标场景并给出 12 秒样本分离目标说话者的交付路径，属工作流结构推理，尚无用户抱怨或案例直接佐证。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较请室友安静或事后剪辑，产品通过 12 秒人声样本建立目标说话者特征，在实时通话或录音中直接分离出本人语音，减少“请人安静/换地方/重录”这一步协调与返工，因此合租学生和开放工位远程工作者在无法控制环境时会选择它；尚无用户反馈证实该动机。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 SoloVoice-AI 仓库的 README、issue 与 discussion，确认是否有用户报告实际部署场景、实时延迟与分离效果，以及是否出现定价或付费方式说明。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">01 · 价值</span>
-            <strong>证据不足</strong>
+            <strong>已有支持</strong>
           </div>
-          <p>产品主张帮助用户完成：“在宿舍或嘈杂开放工位里，用户先录 12 秒人声样本，SoloVoice-AI 随即实时将目标说话者语音从背景人声与噪音中分离，输出干净的单人音轨，可叠加进视频会议、录音或直播，室友无需停止说话”。具体痛点强度与不采用代价尚未由用户证据核验。</p>
+          <p>它解决的是在宿舍或嘈杂工位里实时通话/录音时背景人声混入、本人语音被淹没的需求，痛点刚性在于无法控制室友或同事说话，不解决则通话对方听不清或内容需重录；公开仓库明确以宿舍与嘈杂房间为目标场景并给出 12 秒样本分离目标说话者的交付路径，属工作流结构推理，尚无用户抱怨或案例直接佐证。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/YulianSer/SoloVoice-AI" target="_blank" rel="noopener">SoloVoice-AI · 2026-12-05 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">02 · 共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>已有采用或关注仍应记录，但不能替代痛点证据；公开代码仓库记录为 49 个收藏、4 个复刻；这说明社区注意到它，但不足以证明目标用户会持续使用或付费。</p>
+          <p>公开仓库收藏数从 43 增至 49，说明开发者社区注意到该项目，但收藏只反映关注度，不能证明目标用户已持续采用或形成共识；缺少 issue、discussion 或用户评价说明谁在何种场景实际使用。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/YulianSer/SoloVoice-AI" target="_blank" rel="noopener">SoloVoice-AI · 2026-12-05 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">03 · 模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>付费主体、定价与单位经济尚未核验；这是商业证据缺口，不反推问题不存在。</p>
+          <p>公开材料未披露定价、付费主体或单位经济；从开源仓库形态推断，钱可能来自 to C 订阅或 to B 授权，但这是判断而非已验证事实，缺少付费路径证据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">04 · 求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>交付能否稳定发生、以及人工与安全边界，尚缺可复现的公开证据。</p>
+          <p>仓库说明承诺实时分离目标说话者，但公开材料缺少可复现的延迟、分离质量与部署文档，无法核对交付是否稳定发生，也未说明录音同意与隐私边界。</p>
         </article>
       </div>
     </details>
@@ -178,7 +184,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-14。未发现仅限该覆盖范围。 · 2026-12-14</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-16。未发现仅限该覆盖范围。 · 2026-12-16</p>
       </div>
     </div>
   </section>
@@ -249,7 +255,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E6%95%88%E7%8E%87">
-        AI + 效率 共 546 个 →
+        AI + 效率 共 583 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -341,7 +347,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3609 个案例 · 178 份生意判断</span>
+    <span>3858 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-16</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

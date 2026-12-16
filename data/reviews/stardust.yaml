@@ -119,3 +119,49 @@
   usage_reason: 用户要完成的任务是：软件工程师、独立开发者；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: software engineers, independent developers Public materials do not yet
     explain why users choose this product over their existing approach.'
+- id: req-full-stardust-2026-12-16
+  project_slug: stardust
+  level: full
+  reviewed_at: '2026-12-16T10:35:24Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多代理并行编码时改动分散、审阅与批准困难的需求；公开仓库描述确认了聚合改动与日志、对比并批准的工作台定位，痛点刚性与交付闭环属工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-d414e68accc59772
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库记录 101 个收藏，说明社区已注意到该项目，但收藏与关注不能证明目标开发者持续使用或形成稳定工作流，缺少 issue、讨论或使用反馈。
+    evidence_ids:
+    - ev-d414e68accc59772
+  - gate: model
+    status: insufficient
+    reason: 未见定价页、付费主体或单位经济；按开源桌面工具推断可能走 to C 开发者自用或 to B 团队授权，但这是判断而非已验证事实，付费路径尚未核验。
+    evidence_ids:
+    - ev-d414e68accc59772
+  - gate: truth
+    status: insufficient
+    reason: 公开材料只有项目简介与收藏数，缺少部署文档、可复现实测或 issue，无法确认聚合审阅与批准能否确定性交付，以及人工与安全边界如何设定。
+    evidence_ids:
+    - ev-d414e68accc59772
+  next_validation: 追踪该项目公开仓库的 issue、discussion 与发布说明，确认是否有开发者报告实际部署场景、替代的旧流程及审阅批准结果。
+  market: ''
+  job: 软件工程师或独立开发者在同一台机器上并行运行多个 AI 编码代理时，需要把各代理的编码任务、上下文、代码改动与运行日志汇总到一处，逐项审阅、对比并批准最终合入的代码变更。
+  job_en: A software engineer or solo developer running several AI coding agents in parallel needs to
+    gather each agent's tasks, context, diffs and logs in one place, then review, compare and approve
+    the final code changes before merging.
+  pain: 多个代理各自在终端或编辑器里产出改动时，开发者要在多个窗口间来回切换、手工比对 diff 与日志，容易漏看冲突改动或误合入未审阅的代码；公开材料未给出该痛点的发生频率与代价量化。
+  pain_en: When several agents each produce changes in separate terminals or editors, the developer must
+    switch between windows and manually compare diffs and logs, risking missed conflicting edits or unreviewed
+    merges; public materials give no quantified frequency or cost.
+  current_alternative: 公开材料未直接记录用户现状；从产品定位推断，旧做法是在多个终端、IDE 或代理自带界面间切换，靠 git diff 与日志手工汇总审阅。
+  current_alternative_en: Public materials do not record current user practice; inferred from the product
+    positioning, the old approach is switching among terminals, IDEs or each agent's own UI and manually
+    aggregating diffs and logs.
+  usage_reason: 推断：相较在多个终端间手工比对，星尘把各代理的改动与日志聚合到同一工作台并支持对比与批准，减少切换窗口和手工拼 diff 的步骤，因此并行跑多个代理、需要集中审阅的开发者会在改动量增大时选择它。
+  usage_reason_en: 'Inference: compared with manually comparing output across terminals, Stardust aggregates
+    each agent''s changes and logs into one workbench with comparison and approval, cutting window-switching
+    and manual diff assembly, so developers running parallel agents who need centralized review would
+    choose it as change volume grows.'

@@ -41,3 +41,46 @@
     sizes in spreadsheets, this tool runs batch factor screening, risk sizing and point-in-time backtests
     in one command, cutting re-entry and inconsistent methodology; script-oriented quant hobbyists would
     pick it for first-pass strategy screening.'
+- id: req-full-ai-trading-agent-2026-12-16
+  project_slug: ai-trading-agent
+  level: full
+  reviewed_at: '2026-12-16T10:29:41Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决从大量美股中按因子筛选、定仓位并回测的需求，旧做法是券商筛选器加表格手算，痛点具体；预测准确性本身未被验证。
+    evidence_ids:
+    - ev-0f301533d6b03356
+  - gate: consensus
+    status: insufficient
+    reason: 仅见仓库约一百星，无用户评价、客户案例或持续使用证据，无法判断是否形成采用共识。
+    evidence_ids:
+    - ev-0f301533d6b03356
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径；可能的买方是个人投资者或小型投顾，属推断而非已验证事实。
+    evidence_ids:
+    - ev-0f301533d6b03356
+  - gate: truth
+    status: challenged
+    reason: 预测引擎与回测是否避免未来数据泄漏、结果是否可复现均无公开验证，金融预测类承诺的确定性存疑。
+    evidence_ids:
+    - ev-0f301533d6b03356
+  next_validation: 收集该仓库的 issue、讨论或文档中关于回测方法与预测结果的可复现实测记录。
+  market: ''
+  job: 个人投资者或小型投顾在筛选美股标的时，需要从两千五百余只股票中按因子条件筛出候选、确定仓位并检验历史表现。
+  job_en: Individual investors or small advisors screening US stocks need to filter 2,500+ tickers by
+    factor conditions, size positions and check historical performance.
+  pain: 手工在券商或表格软件里逐只筛选、算仓位、做回测耗时且易出错，普通散户缺少可复现的筛选与风控流程。
+  pain_en: Manually screening tickers, sizing positions and backtesting in broker or spreadsheet tools
+    is slow and error-prone; retail investors lack a reproducible screening and risk process.
+  current_alternative: 券商自带的筛选器、Excel 表格、付费选股软件或人工盯盘。
+  current_alternative_en: Broker screeners, Excel spreadsheets, paid stock-picking software or manual
+    monitoring.
+  usage_reason: 推断：相较在券商筛选器里逐条件点选、再用表格手算仓位，该工具用一条命令完成批量因子筛选、风险仓位与时点回测，减少重复录入和口径不一致；偏好脚本化、可复现流程的量化爱好者会在做策略初筛时选择它。
+  usage_reason_en: 'Inference: versus clicking filters in a broker screener and hand-computing position
+    sizes in spreadsheets, this tool runs batch factor screening, risk sizing and point-in-time backtests
+    in one command, cutting re-entry and inconsistent methodology; script-oriented quant hobbyists would
+    pick it for first-pass strategy screening.'

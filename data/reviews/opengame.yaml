@@ -121,3 +121,56 @@
   usage_reason_en: 'The task is: indie game developers, game studio developers, playable ad creatives,
     UA performance marketers Public materials do not yet explain why users choose this product over their
     existing approach.'
+- id: req-full-opengame-2026-12-16
+  project_slug: opengame
+  level: full
+  reviewed_at: '2026-12-16T10:34:07Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是小团队把游戏想法快速变成可玩 HTML5/3D 成品并发布的需求，痛点是引擎工程搭建、玩法编码与部署分散耗时；公开材料显示产品提供提示生成、Studio 修改、下载与免费托管发布，交付路径可确定，属工作流结构推理，尚无用户抱怨或采用数据。
+    evidence_ids:
+    - ev-89e70887ac1e2221
+    - ev-29568f153d4bda34
+    - ev-8eefb8caabade5f3
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有产品自述与 公开代码仓库 仓库定位，未见目标开发者的公开评价、案例或持续使用记录，无法判断共识卡在感知、场景还是利益环节；仓库关注度不能替代采用证据。
+    evidence_ids:
+    - ev-8eefb8caabade5f3
+    - ev-89e70887ac1e2221
+  - gate: model
+    status: insufficient
+    reason: 公开材料称浏览器游戏托管免费，但未见定价页、付费主体或单位经济；钱可能来自开发者订阅、托管增值或广告分成，这是判断而非已验证事实，存在靠融资续命的风险。
+    evidence_ids:
+    - ev-29568f153d4bda34
+    - ev-21a3c70deaf9f831
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明生成游戏的可玩性、平台打包成功率与人工审核边界，也未见可复现的交付结果；能否确定性交付尚缺公开证据。
+    evidence_ids:
+    - ev-89e70887ac1e2221
+    - ev-8eefb8caabade5f3
+  next_validation: 追踪 opengame 官网定价页与 公开代码仓库 仓库的 issue/discussion，确认是否有开发者公开报告生成游戏的实际可玩性、部署结果与付费意愿。
+  market: ''
+  job: 独立游戏开发者或小团队在需要快速做出可玩的 HTML5/3D 小游戏并发布到浏览器或社交平台时，用自然语言提示或编码代理生成游戏项目，在 Studio 中修改后下载或部署，完成从想法到可玩成品的交付。
+  job_en: An indie developer or small team that needs a playable HTML5/3D mini-game quickly uses a prompt
+    or coding agent to generate a game project, refines it in Studio, then downloads or deploys it, completing
+    the path from idea to playable build.
+  pain: 公开材料显示产品面向“从提示到可玩游戏”的生成与托管流程；结构推理上，小团队做小游戏原型时通常要自己搭引擎工程、写玩法逻辑、处理素材与部署，这些环节分散且耗时，但公开材料未给出用户抱怨、频率或不采用的具体代价。
+  pain_en: Public materials show the product targets the prompt-to-playable-game path; by structural inference,
+    small teams prototyping mini-games must set up engine projects, write gameplay logic, handle assets
+    and deployment, which is fragmented and slow, though public materials give no user complaints, frequency,
+    or cost of not solving it.
+  current_alternative: 公开材料未直接描述旧做法；结构推理上，用户目前会用 Unity/Unreal 或 HTML5 引擎手工搭建项目、借助通用编码代理写代码，再自行部署到 itch.io
+    或社交平台。
+  current_alternative_en: Public materials do not describe the prior workflow directly; by structural
+    inference, users currently hand-build projects in Unity/Unreal or HTML5 engines, use general coding
+    agents for code, then deploy themselves to itch.io or social platforms.
+  usage_reason: 推断：相较手工搭工程再用通用代理写代码，opengame 把提示生成、Studio 内修改、下载项目与免费托管发布串成一条链路，减少了工程初始化与部署这两步的负担，因此想快速验证小游戏想法或做可玩原型的开发者会在需要尽快拿到可玩成品时选择它。
+  usage_reason_en: 'Inference: compared with hand-building a project and using a general coding agent,
+    opengame chains prompt generation, Studio refinement, project download and free hosting into one path,
+    removing the project-setup and deployment steps, so developers wanting to validate a mini-game idea
+    quickly would choose it when they need a playable build fast.'

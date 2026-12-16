@@ -39,3 +39,57 @@
   usage_reason_en: 'Inference: Regolo.ai applies AI inference directly to public-data extraction and Q&A,
     reducing manual item-by-item retrieval and organization, so public-sector or research teams needing
     fast processing of public datasets may choose it.'
+- id: req-full-ai-inference-for-public-data-dvns-case-study-regoloai-2026-12-16
+  project_slug: ai-inference-for-public-data-dvns-case-study-regoloai
+  level: full
+  reviewed_at: '2026-12-16T10:29:24Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决公共数据团队把体量大、格式杂的公开数据集转成可用结构化结果或答复的需求，痛点是人工检索整理慢且通用脚本难处理非结构化文本；旧替代与不采用后果可还原，属工作流结构推理，公开材料尚无用户抱怨或客户反馈佐证。
+    evidence_ids:
+    - ev-c4946388ebb4e4f1
+    - ev-808923d9e9866274
+  - gate: consensus
+    status: insufficient
+    reason: 仅有Regolo.ai官网与文档说明其提供欧盟托管、零数据保留的OpenAI兼容推理API，缺少DVNS案例正文、用户反馈、采用规模或持续使用证据，无法判断公共数据团队是否已形成共识。
+    evidence_ids:
+    - ev-c4946388ebb4e4f1
+    - ev-808923d9e9866274
+    - ev-48d0fc9fac6e4027
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价页、付费方或收入路径；按产品形态推断买方可能是公共部门或研究机构的IT/数据团队按API用量付费，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-c4946388ebb4e4f1
+    - ev-808923d9e9866274
+  - gate: truth
+    status: insufficient
+    reason: 官网仅声明零数据保留与GDPR合规，未说明推理结果的准确性、人工复核方式或DVNS案例的实际交付物，交付确定性尚不能核验。
+    evidence_ids:
+    - ev-c4946388ebb4e4f1
+    - ev-48d0fc9fac6e4027
+  next_validation: 收集Regolo.ai官网的DVNS案例全文或客户案例页，核验公共数据输入、推理动作、交付结果，并同步抓取官方定价页确认计费方式。
+  market: ''
+  job: 公共数据团队在拿到体量大、格式杂的公开数据集（如政府开放数据、统计公报、公开档案）时，需要把非结构化文本抽取成字段、按主题分类，或直接回答“某指标在某年某地是多少”这类问题，以产出可用的结构化结果或答复。
+  job_en: Public data teams handling large, heterogeneous open datasets (government open data, statistical
+    bulletins, public archives) need to extract fields from unstructured text, classify by topic, or answer
+    questions such as 'what was indicator X in year Y for region Z', to produce usable structured output
+    or answers.
+  pain: 公开数据量大、格式杂（PDF、表格、网页混杂），人工逐条检索、摘录和归类耗时且易漏；通用脚本难以处理非结构化文本，团队常卡在“拿到数据但用不起来”的一步。这是从任务结构推出的痛点，公开材料未提供用户抱怨或客户反馈。
+  pain_en: Open datasets are large and heterogeneous (PDFs, tables, web pages mixed), so manual item-by-item
+    retrieval, extraction and classification is slow and error-prone; general-purpose scripts struggle
+    with unstructured text, leaving teams stuck at 'we have the data but cannot use it'. This pain is
+    inferred from task structure; no user complaints or customer feedback are in the public material.
+  current_alternative: 团队目前用人工检索加电子表格整理，或写通用脚本/正则做抽取，或直接用通用大模型聊天界面逐条提问；这些方式要么慢，要么难以批量、可复现地处理整份数据集。
+  current_alternative_en: Teams currently use manual retrieval plus spreadsheets, general-purpose scripts
+    or regex for extraction, or a general chat LLM interface for one-off questions; these are either slow
+    or hard to apply reproducibly at dataset scale.
+  usage_reason: 推断：Regolo.ai以OpenAI兼容API在欧盟托管基础设施上提供开源权重模型推理，团队可把抽取、分类、问答直接接进既有脚本或流水线，省去自建模型部署与逐条人工整理；对需要批量处理公开数据且受GDPR或数据驻留约束的公共部门与研究团队，这是相较通用聊天界面或自建部署更省步骤的选择。
+  usage_reason_en: 'Inference: Regolo.ai offers OpenAI-compatible inference of open-weights models on
+    EU-hosted infrastructure, so teams can wire extraction, classification and Q&A into existing scripts
+    or pipelines, avoiding self-hosted model deployment and manual item-by-item organization; for public-sector
+    and research teams processing open data at scale under GDPR or data-residency constraints, this removes
+    steps compared with a general chat interface or self-hosting.'

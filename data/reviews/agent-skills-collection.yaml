@@ -1185,3 +1185,43 @@
   usage_reason_en: 'Cannot be determined: no user feedback or customer case explains the choice, and requiring
     antivirus off plus admin-privileged install is itself an adoption barrier; public facts explaining
     why users choose it are missing.'
+- id: req-full-agent-skills-collection-2026-12-16
+  project_slug: agent-skills-collection
+  level: full
+  reviewed_at: '2026-12-16T10:29:10Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“自称给 AI 助手装技能，安装却要关杀毒、用管理员权限跑安装包”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该仓库的 README、issue 与 release 记录，确认安装流程是否仍要求关闭杀毒与提权，以及是否有用户反馈说明实际使用场景。
+  market: ''
+  job: 开发者想给本地运行的 LLM 助手加装模块化技能，让助手能调用外部工具或执行特定任务。
+  job_en: Developers want to add modular skills to a locally running LLM assistant so it can call external
+    tools or perform specific tasks.
+  pain: 公开材料只显示安装流程要求关闭杀毒软件并以管理员权限运行安装包，这本身是安全摩擦而非用户痛点证据；没有用户反馈说明不加装技能会损失什么。
+  pain_en: Public material only shows the install flow asks users to disable antivirus and run a setup
+    file as administrator, which is security friction rather than evidence of user pain; no user feedback
+    shows what is lost without the skills.
+  current_alternative: 公开材料未说明用户目前如何给助手加技能，常见替代是直接调用模型 API、使用官方插件或自行编写工具函数，但该项目未记录实际替代关系。
+  current_alternative_en: Public material does not show how users add skills today; common alternatives
+    are calling model APIs directly, using official plugins, or writing tool functions, but the project
+    records no actual substitution.
+  usage_reason: 仓库有 209 个收藏、4 次复刻，说明开发者注意到它；但安装要求关闭杀毒并提权，且无用户反馈说明为何选择它而非直接写工具函数，推断其采用动机不足。
+  usage_reason_en: The repo has 209 stars and 4 forks, showing developer attention; but install requires
+    disabling antivirus and elevation, and no user feedback explains why it is chosen over writing tool
+    functions directly, so inferred adoption motivation is weak.

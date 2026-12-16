@@ -126,3 +126,52 @@
   usage_reason: 用户要完成的任务是：使用 AI 编码助手的开发者、AI agent 配置者；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: Developers using AI coding assistants, AI agent configurators Public
     materials do not yet explain why users choose this product over their existing approach.'
+- id: req-full-ai-coders-library-2026-12-16
+  project_slug: ai-coders-library
+  level: full
+  reviewed_at: '2026-12-16T10:29:19Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是开新项目时为 AI 编码助手挑选并配置技能与工具链的需求，痛点是逐个调研试配的重复劳动与选错组合的返工；公开说明给出“把仓库链接交给 agent 自动发现、选取、配置”的输入—动作—交付闭环，属工作流结构推理，尚无用户抱怨或案例佐证痛点强度。
+    evidence_ids:
+    - ev-ff9a8bf16592f815
+    - ev-59bc7dd87a7434e3
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏从 70 增至 99 说明社区注意到该项目，但收藏与关注只反映关注度，不能证明目标开发者已把它留在工作流中；公开材料缺少 issue、讨论或使用反馈来显示谁在何种场景实际采用。
+    evidence_ids:
+    - ev-9cff051962fa2759
+    - ev-59bc7dd87a7434e3
+  - gate: model
+    status: insufficient
+    reason: 这是开源仓库，公开材料没有定价、赞助或商业授权信息；可能的付费方是希望省去配置成本的开发者或团队（to C/to B），但这是判断而非已验证事实，缺少任何付费路径证据。
+    evidence_ids:
+    - ev-59bc7dd87a7434e3
+  - gate: truth
+    status: insufficient
+    reason: 公开说明承诺 agent 自动发现、选取并配置，但未给出兼容的 agent 列表、配置流程文档或可复现结果；交付能否稳定发生、以及自动配置的安全与人工确认边界均无公开证据。
+    evidence_ids:
+    - ev-ff9a8bf16592f815
+  next_validation: 追踪该仓库的 README、issue 与 discussion，确认是否有开发者报告实际用 agent 完成选取配置、兼容哪些 agent 以及替代了哪一步手工流程。
+  market: ''
+  job: 使用 AI 编码助手的开发者（含独立开发者）在开新项目或切换技术栈时，面对一堆候选技能、工具与工作流，需要为当前项目挑出并配置合适的组合，让 agent 能按项目需求工作。
+  job_en: Developers using AI coding assistants (including solo developers) starting a new project or
+    switching stacks must pick and configure a suitable set of skills, tools and workflows for that project
+    so the agent can work to its needs.
+  pain: 公开材料只给出产品定位（精选技能、工具与工作流），未提供用户抱怨或案例；从工作流结构推断，痛点是逐个调研、试配技能与工具链的重复劳动，以及选错组合后 agent 输出不可靠、返工。
+  pain_en: Public materials give only the positioning (curated skills, tools and workflows) with no user
+    complaints or cases; by workflow inference the pain is repeated research and trial-fitting of skills
+    and toolchains, plus unreliable agent output and rework when the wrong combination is chosen.
+  current_alternative: 公开材料未说明用户现有做法；结构上可推断为开发者自行搜索 公开代码仓库、awesome 列表、博客与 agent 官方文档，再手工复制配置或逐个试装。
+  current_alternative_en: Public materials do not describe current practice; structurally it can be inferred
+    that developers search public code repository, awesome lists, blogs and agent docs themselves, then
+    hand-copy configs or trial-install one by one.
+  usage_reason: 推断：相较手工逐个调研试配，用户只需把仓库链接交给 agent，由 agent 读取结构化清单并按项目需求选取配置，省去逐项搜索与试装这一步；在开新项目、需要快速搭好 agent
+    工具链的开发者更可能选择它。
+  usage_reason_en: 'Inference: instead of hand-researching and trial-fitting each item, the user drops
+    the repo link into the agent, which reads the structured list and selects and configures per project
+    needs, removing the per-item search and trial step; developers starting a new project who need an
+    agent toolchain quickly are the likely choosers.'

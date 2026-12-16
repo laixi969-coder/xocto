@@ -37,3 +37,42 @@
   usage_reason: 材料只有下架事实，没有产品能力或用户动机描述，无法解释用户为何选择它。
   usage_reason_en: Only the removal fact is given, with no description of capability or user motivation,
     so why users would choose it cannot be explained.
+- id: req-full-上市仅三个月豆包手机下架智能体-2026-12-16
+  project_slug: 上市仅三个月豆包手机下架智能体
+  level: full
+  reviewed_at: '2026-12-16T10:36:16Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 材料仅给出“上市三个月后下架智能体”这一事件，未说明用户要完成的任务、痛点、旧替代与不采用的后果，无法还原价值结构。
+    evidence_ids:
+    - ev-7530704527d7f547
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 豆包手机 的官网定价、客户案例、公开部署文档及 issue/discussion，补足价值闸门证据。
+  market: ''
+  job: 材料未说明手机用户在什么情况下打开豆包手机智能体、处理什么材料、要完成什么任务，仅有“智能体功能下架”这一事实。
+  job_en: The material does not say when phone users open the Doubao Phone agent, what input they give
+    it, or what task they want completed; only the fact that the agent feature was taken offline is given.
+  pain: 材料未描述用户痛点，只给出上市三个月后下架这一事件，无法判断该功能解决的是刚性需求还是可有可无的附加体验。
+  pain_en: No user pain is described; only the removal three months after launch is given, so it is impossible
+    to tell whether the feature addressed a rigid need or an optional extra.
+  current_alternative: 材料未提及用户此前用什么方式完成同类任务，也未说明下架后用户转向何种替代。
+  current_alternative_en: The material does not mention what users previously used to do this task, nor
+    what alternative they turned to after the removal.
+  usage_reason: 材料只有下架事实，没有产品能力、用户反馈或使用动机描述，无法解释用户为何会选择它；其余证据均为通用 AI 定义页，与本产品无关。
+  usage_reason_en: Only the removal fact is given, with no description of capability, user feedback, or
+    motivation, so why users would choose it cannot be explained; the remaining evidence is generic AI
+    definition pages unrelated to this product.

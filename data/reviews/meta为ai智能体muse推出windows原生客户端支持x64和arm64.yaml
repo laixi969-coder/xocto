@@ -40,3 +40,47 @@
   usage_reason_en: 'Inference: a native client can plug directly into the local desktop environment and
     cut the copy-paste steps between web and local apps, so Windows users handling local files would try
     it; this motive lacks user feedback.'
+- id: req-full-meta为ai智能体muse推出windows原生客户端支持x64和arm64-2026-12-16
+  project_slug: meta为ai智能体muse推出windows原生客户端支持x64和arm64
+  level: full
+  reviewed_at: '2026-12-16T10:33:19Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决桌面任务分散、需手动跨应用切换与复制粘贴的痛点，由智能体在本地执行并返回结果；旧流程与不采用代价可由产品说明还原，属工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-b34682558b79fa19
+  - gate: consensus
+    status: insufficient
+    reason: 仅有官方产品页与平台页说明能力，缺少用户采用、评价或社区讨论证据，无法判断场景共识是否形成。
+    evidence_ids:
+    - ev-b34682558b79fa19
+    - ev-ae83d2015f0cd20d
+  - gate: model
+    status: insufficient
+    reason: 平台页提到 Stripe 支付与连接器，暗示开发者或商家侧付费路径，但未披露定价与收费方式，买方与收入结构仍不明确。
+    evidence_ids:
+    - ev-ae83d2015f0cd20d
+  - gate: truth
+    status: insufficient
+    reason: 官方页未说明智能体在本地执行操作时的权限边界、人工确认与安全限制，交付确定性尚无法核对。
+    evidence_ids:
+    - ev-b34682558b79fa19
+  next_validation: Meta 官方 Muse 产品页或发布说明中关于 Windows 客户端可执行任务、权限边界与收费方式的公开描述。
+  market: ''
+  job: Windows 用户在桌面环境中打开 Muse 原生客户端，把分散在本地文件与多个应用里的日常任务交给 AI 智能体执行，并取回结果。
+  job_en: Windows users open the native Muse client on the desktop, hand everyday tasks spread across
+    local files and multiple apps to an AI agent, and get results back.
+  pain: 桌面任务分散在多个应用与文件之间，用户需反复切换窗口、复制粘贴并逐步操作；网页版助手无法直接接触本地环境，用户还得自己搬运材料。
+  pain_en: Desktop tasks are scattered across apps and files, forcing repeated window switching, copy-paste
+    and step-by-step operation; web assistants cannot touch the local environment, so users must move
+    materials themselves.
+  current_alternative: 用户手动在浏览器与桌面应用间切换操作，或把内容复制到网页版 AI 助手（如 Gemini 等）中处理后再贴回本地。
+  current_alternative_en: Users manually switch between browser and desktop apps, or paste content into
+    web-based AI assistants such as Gemini and copy results back.
+  usage_reason: 推断：原生客户端可直接接入本地桌面环境，省去在网页与本地应用间复制粘贴、逐窗口切换的步骤，因此需要处理本地文件的 Windows 用户会尝试；该动机尚无用户反馈支持。
+  usage_reason_en: 'Inference: a native client can plug directly into the local desktop environment, removing
+    the copy-paste and window-switching steps between web and local apps, so Windows users handling local
+    files would try it; this motive lacks user feedback.'

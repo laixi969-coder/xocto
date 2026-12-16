@@ -84,3 +84,45 @@
   usage_reason: 用户要完成的任务是：AI 安全测试工程师、红队分析师；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: AI security test engineers, red team analysts Public materials do not
     yet explain why users choose this product over their existing approach.'
+- id: req-full-redcat-2026-12-16
+  project_slug: redcat
+  level: full
+  reviewed_at: '2026-12-16T10:34:39Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决代理红队测试中注入点靠猜、结果不可复现的问题，但公开证据无一指向该产品：全部为同名无人机公司与遥控车品牌，既无用户痛点也无既有替代行为，价值结构无法从公开事实还原。
+    evidence_ids:
+    - ev-3fac791fc56612e7
+    - ev-8eb9159b0baf453e
+    - ev-551fe61b94c35801
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该插件自身的公开仓库或官网（如 公开代码仓库 仓库、issue、discussion、README 与发布页），确认其真实存在、用户反馈与部署场景，而非同名无人机或遥控车品牌。
+  market: ''
+  job: AI 安全测试工程师或红队分析师在代理上线前或监管审计前，对代理决策链执行定向攻击向量并产出可归档的漏洞报告。
+  job_en: AI security test engineers or red team analysts run targeted attack vectors against an agent's
+    decision chain before deployment or regulatory audit and produce an archivable vulnerability report.
+  pain: 公开证据未记录任何用户痛点：没有用户抱怨手工猜测注入点、逐条记录响应或不可复现结果带来的代价，摘要中的痛点描述属于产品自述而非用户证据。
+  pain_en: 'Public evidence records no user pain: no user reports the cost of manually guessing injection
+    points, logging responses one by one, or non-reproducible results; the pain in the summary is product
+    self-description, not user evidence.'
+  current_alternative: 公开材料未说明用户目前如何完成代理红队测试，也未记录任何既有替代做法或 workaround 行为。
+  current_alternative_en: Public materials do not show how users currently perform agent red-teaming,
+    nor any existing alternative or workaround behavior.
+  usage_reason: 无法说明用户为何选择它：现有证据全部指向同名但无关的 Red Cat 无人机公司与 Redcat Racing 遥控车，没有任何关于该 AI 红队插件的用户反馈、案例或采用记录。
+  usage_reason_en: 'No reason for adoption can be stated: all evidence points to unrelated same-name entities
+    (Red Cat drone company, Redcat Racing RC cars), with no user feedback, case, or adoption record for
+    this AI red-team plugin.'

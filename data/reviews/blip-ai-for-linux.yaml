@@ -40,3 +40,43 @@
   usage_reason_en: 'Inference: if it transcribes speech and inserts it directly into the active Linux
     app, it removes tool switching and copy-paste, appealing to Linux users who dictate often; cross-app
     reliability is unverified.'
+- id: req-full-blip-ai-for-linux-2026-12-16
+  project_slug: blip-ai-for-linux
+  level: full
+  reviewed_at: '2026-12-16T10:30:11Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 候选材料中的证据均指向文件传输产品 Blip 与广告平台 Blip，未出现任何 Linux 语音转文字产品的公开事实，无法确认其任务、痛点与交付。
+    evidence_ids:
+    - ev-a2d891129078d245
+    - ev-ae1bed5be3cde1bf
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Blip AI for Linux 的官方产品页、定价页或可复现的跨应用语音输入实测记录，以确认该产品真实存在及其交付方式。
+  market: ''
+  job: Linux 桌面用户在会议记录、写邮件或编辑文档时，把口述内容转成文字并填入当前应用。
+  job_en: Linux desktop users dictate meeting notes, emails, or documents and insert the text into the
+    active app.
+  pain: Linux 桌面缺少统一、跨应用的语音输入方式，用户往往要在录音、转写工具和当前应用之间复制粘贴，打断写作或记录流程。
+  pain_en: Linux desktops lack a unified cross-app voice input method, so users often copy and paste between
+    recording, transcription tools, and the active app, interrupting writing or note-taking.
+  current_alternative: 使用系统自带或独立录音转写工具，再手动复制文本到目标应用；部分用户直接打字。
+  current_alternative_en: Using built-in or standalone recording and transcription tools, then manually
+    copying text into the target app; some users simply type.
+  usage_reason: 推断：若它能把语音直接转写并插入当前 Linux 应用，就省去切换工具和复制粘贴这一步，适合频繁口述记录的 Linux 用户；跨应用稳定性尚未核验。
+  usage_reason_en: 'Inference: if it transcribes speech and inserts it directly into the active Linux
+    app, it removes tool switching and copy-paste, appealing to Linux users who dictate often; cross-app
+    reliability is unverified.'

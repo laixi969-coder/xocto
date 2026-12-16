@@ -113,3 +113,53 @@
   usage_reason: 用户要完成的任务是：数据工程师、知识图谱构建者、企业架构师；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: data engineer, knowledge-graph builder, enterprise architect Public materials
     do not yet explain why users choose this product over their existing approach.'
+- id: req-full-ontology-anything-2026-12-16
+  project_slug: ontology-anything
+  level: full
+  reviewed_at: '2026-12-16T10:33:57Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是把混杂格式企业文档按既定 schema 抽成可追溯知识图谱的需求；痛点在于逐格式解析、人工对齐 schema 与补来源标注的返工成本，以及无追溯图谱难以审计。公开材料仅有产品说明，属工作流结构推理而非用户证据，但任务、旧替代与不采用后果可还原。
+    evidence_ids:
+    - ev-63164923f9c952d1
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从 443 升至 964，说明开发者社区持续关注，但收藏与关注属规模信号，不能证明目标用户已把它留在工作流里；公开材料缺少 issue、讨论或客户案例说明谁在何种场景实际部署。
+    evidence_ids:
+    - ev-63164923f9c952d1
+    - ev-42d7c60dac99e92d
+  - gate: model
+    status: insufficient
+    reason: 公开材料未给出定价页、许可证条款或采购记录，付费方可能是自建图谱的企业数据团队或平台方，这是判断而非已验证事实；缺少付费路径与单位经济证据，但不影响价值关结论。
+    evidence_ids:
+    - ev-63164923f9c952d1
+  - gate: truth
+    status: insufficient
+    reason: 产品说明称输出为“已验证、schema 约束”的本体，但公开材料未提供可复现的抽取准确率、schema 合规率或人工校验边界的说明，交付能否稳定发生尚缺公开证据。
+    evidence_ids:
+    - ev-63164923f9c952d1
+  next_validation: 追踪该仓库的 issue、discussion 与 README 部署文档，确认是否有用户报告在具体文档集上按 schema 抽取并替代了原有解析流程，以及是否披露抽取准确率或人工校验边界。
+  market: ''
+  job: 数据工程师或知识图谱构建者面对企业内混杂格式的文档（PDF、Office、HWP、扫描图片、音视频），需要按既定 schema 抽取实体与关系，产出一张每个节点都能回溯到原始文件与页码的知识图谱，供检索、合规审计或下游分析使用。
+  job_en: A data engineer or knowledge-graph builder handling mixed-format enterprise documents (PDF,
+    Office, HWP, scanned images, audio, video) must extract entities and relations against a predefined
+    schema and deliver a knowledge graph in which every node traces back to its source file and page,
+    for retrieval, audit, or downstream analysis.
+  pain: 公开材料只给出产品说明，未提供用户抱怨；从工作流结构推断：多格式文档的实体关系抽取通常要逐格式写解析脚本、再人工对齐 schema 并手工补来源标注，格式越杂、schema 越严，返工与核对成本越高，且无来源追溯的图谱难以通过审计。
+  pain_en: 'Public materials give only the product description, not user complaints; inferred from workflow
+    structure: extracting entities and relations from mixed-format documents usually means writing per-format
+    parsers, manually aligning to the schema and hand-annotating provenance, so cost and rework rise with
+    format variety and schema strictness, and a graph without provenance is hard to audit.'
+  current_alternative: 公开材料未记录用户现有做法；结构上可推断的旧路径是：为每种格式单独写解析脚本，配合通用 LLM 抽取或传统 NLP 流水线，再人工校对 schema 合规性并手工补来源字段，或直接放弃来源追溯。
+  current_alternative_en: Public materials do not record users' current practice; the structurally inferable
+    old path is per-format parsing scripts plus generic LLM extraction or classical NLP pipelines, followed
+    by manual schema-compliance review and hand-added provenance fields, or dropping provenance altogether.
+  usage_reason: 推断：相较逐格式写脚本再人工补来源，该工具把多格式输入统一到一个按 schema 约束的抽取流程，并在输出中直接携带文件与页码级来源，省去格式适配与来源标注两步人工工作，使需要可审计图谱的数据工程师在文档格式混杂、schema
+    已定的场景下更可能选择它。
+  usage_reason_en: 'Inference: versus per-format scripts plus manual provenance tagging, the tool funnels
+    mixed-format inputs into one schema-constrained extraction pipeline and emits file-and-page provenance
+    in the output, removing the format-adaptation and provenance-tagging steps, so a data engineer needing
+    an auditable graph with a fixed schema and heterogeneous documents is more likely to choose it.'

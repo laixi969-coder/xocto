@@ -40,3 +40,44 @@
   usage_reason_en: 'Inference: compared with manual switching and scripts, an assistant that views the
     screen and performs actions can reduce step-by-step transfer; Mac users handling repetitive cross-app
     tasks are more likely to choose it.'
+- id: req-full-meet-skydive-2026-12-16
+  project_slug: meet-skydive
+  level: full
+  reviewed_at: '2026-12-16T10:33:12Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决 Mac 用户跨桌面应用重复操作、反复切换窗口的痛点，但公开证据只有 AI 通用定义与产品摘要，缺少用户抱怨、旧替代行为或客户案例，无法确认痛点刚性与交付确定性。
+    evidence_ids:
+    - ev-ca402275c960f086
+    - ev-942534dfe6c94204
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Skydive 官网或 OpenAI 官方发布页关于屏幕访问权限、操作确认、计费方式与可执行任务范围的说明，并查找公开用户评价或客户案例。
+  market: ''
+  job: Mac 用户在多个桌面应用之间处理文件或信息时，用文字或语音指令让助手查看屏幕并执行操作，最终完成跨应用任务。
+  job_en: Mac users working across desktop apps on files or information instruct an assistant by text
+    or voice to view the screen and perform actions, completing cross-app tasks.
+  pain: 公开材料未提供用户痛点证据；仅能从产品摘要推断跨应用操作需要反复切换窗口、复制粘贴和手动执行步骤，但缺少用户抱怨、工作流记录或客户案例佐证。
+  pain_en: Public materials provide no user pain evidence; only the product summary implies repeated window
+    switching, copy-pasting and manual steps across apps, without user complaints, workflow records or
+    customer cases.
+  current_alternative: 公开材料未说明用户当前如何绕过该问题；可推断的旧做法是手动操作各应用，或使用脚本、快捷键自动化部分固定步骤。
+  current_alternative_en: Public materials do not state how users currently work around this; the inferable
+    alternatives are manual operation across apps or scripts and shortcuts automating some fixed steps.
+  usage_reason: 推断：相较手动切换和脚本，助手直接查看屏幕并执行操作可减少逐步搬运；需要处理跨应用重复任务的 Mac 用户可能因此选择它，但公开材料未提供用户反馈或采用证据支持这一动机。
+  usage_reason_en: 'Inference: compared with manual switching and scripts, an assistant that views the
+    screen and performs actions can reduce step-by-step transfer; Mac users handling repetitive cross-app
+    tasks may choose it, but public materials provide no user feedback or adoption evidence for this motive.'

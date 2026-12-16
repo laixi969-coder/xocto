@@ -41,3 +41,46 @@
   usage_reason_en: 'Inference: loors fixes agent tasks into repeatable workflows run on-device, removing
     the need to rerun scripts by hand or upload data to the cloud, which appeals to teams that cannot
     let data leave their environment yet repeat similar tasks.'
+- id: req-full-loors-2026-12-16
+  project_slug: loors
+  level: full
+  reviewed_at: '2026-12-16T10:32:58Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决重复代理任务难以复用、数据需出域的问题，旧做法是手工重跑脚本或云端编排；公开材料仅给出产品定位，价值判断属工作流结构推理。
+    evidence_ids:
+    - ev-6125c81064174640
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 238 个星标，属关注度信号，缺少用户反馈或采用案例证明场景已被认可。
+    evidence_ids:
+    - ev-6125c81064174640
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露付费路径；可能来自自托管部署服务或企业支持，属推断而非已验证事实。
+    evidence_ids:
+    - ev-6125c81064174640
+  - gate: truth
+    status: insufficient
+    reason: Alpha 阶段，工作流能否确定性交付、人工确认边界如何，公开材料未说明。
+    evidence_ids:
+    - ev-6125c81064174640
+  next_validation: 收集 loors 仓库的 issue、讨论或发布说明，核验其工作流模板与自托管部署文档是否给出可复现的交付结果。
+  market: ''
+  job: 开发者在本地或自托管环境中，把需要反复执行的 AI 代理任务编排成可重复运行的工作流，并在每次运行时拿到结果。
+  job_en: Developers orchestrate recurring AI agent tasks into repeatable workflows locally or self-hosted
+    and obtain the result of each run.
+  pain: 重复的代理任务目前多靠手工重跑脚本或依赖云端编排服务，前者难复用，后者要求数据出域并承担订阅成本。
+  pain_en: Recurring agent tasks are currently rerun by hand or depend on cloud orchestration services;
+    the former is hard to reuse, the latter requires data to leave the device and carries subscription
+    cost.
+  current_alternative: 手工编写并重跑脚本、使用云端工作流编排 SaaS，或直接用通用聊天助手逐次处理。
+  current_alternative_en: Hand-written scripts rerun manually, cloud workflow orchestration SaaS, or handling
+    each task ad hoc in a general chat assistant.
+  usage_reason: 推断：loors 把代理任务固化为可重复运行的工作流并在本机执行，省去每次手工重跑脚本和把数据上传云端的步骤，因此对数据不能出域、又需反复执行同类任务的团队更有吸引力。
+  usage_reason_en: 'Inference: loors fixes agent tasks into repeatable workflows run on-device, removing
+    the need to rerun scripts by hand or upload data to the cloud, which appeals to teams that cannot
+    let data leave their environment yet repeat similar tasks.'

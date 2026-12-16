@@ -38,3 +38,44 @@
   usage_reason: 推断：若它能自部署并接入企业自有流程，可能因数据留在内部而优于云端 SaaS；但缺少功能细节，无法说明它具体减少哪一步负担。
   usage_reason_en: 'Inference: if it can be self-deployed and connected to internal workflows, keeping
     data in-house may beat cloud SaaS; but without feature details, which step it reduces cannot be stated.'
+- id: req-full-klex-bots-2026-12-16
+  project_slug: klex-bots
+  level: full
+  reviewed_at: '2026-12-16T10:32:42Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开材料仅有一句“开源 AI 团队成员”定位，未说明处理什么材料、执行什么动作、交付什么结果，也无可观察的旧流程或用户绕过行为，需求与痛点结构无法还原。
+    evidence_ids:
+    - ev-e8093b76ce4a2cb1
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Klex Bots 的官方仓库 README 与产品页，确认它处理的具体业务任务、输入输出与部署方式。
+  market: ''
+  job: 企业团队在内部流程中部署开源 AI 助手处理日常业务任务；公开材料未说明处理什么材料、执行什么动作、交付什么结果。
+  job_en: Business teams deploy open-source AI assistants in internal workflows to handle routine tasks;
+    public materials do not state what materials are processed, what actions are taken, or what output
+    is delivered.
+  pain: 公开材料只有一句定位，未说明任何具体痛点；只能推测企业希望减少重复性业务处理的人工负担，这属于推断而非事实。
+  pain_en: Public materials contain only a one-line positioning and state no specific pain; one can only
+    infer that businesses want to reduce manual burden from repetitive tasks, which is inference rather
+    than fact.
+  current_alternative: 通用聊天助手、现成 SaaS 自动化工具或人工处理；公开材料未提及任何现有替代方式或用户绕过行为。
+  current_alternative_en: General chat assistants, off-the-shelf SaaS automation tools, or manual handling;
+    public materials mention no existing alternative or user workaround.
+  usage_reason: 推断：若它能自部署并接入企业自有流程，数据留在内部可能优于云端 SaaS；但缺少功能细节，无法说明它具体减少哪一步负担，也无法判断哪类用户会在什么情况下选择它。
+  usage_reason_en: 'Inference: if it can be self-deployed and connected to internal workflows, keeping
+    data in-house may beat cloud SaaS; but without feature details, which step it reduces cannot be stated,
+    nor which users would choose it in which situations.'

@@ -40,3 +40,52 @@
   usage_reason_en: 'Inference: compared with exporting code and configuring it manually, deploying directly
     into a Databricks workspace can remove one environment handoff; teams that need prototypes kept inside
     the enterprise data environment are more likely to choose it.'
+- id: req-full-lovable-adds-databricks-workspace-deployment-for-ai-built-ap-2026-12-16
+  project_slug: lovable-adds-databricks-workspace-deployment-for-ai-built-ap
+  level: full
+  reviewed_at: '2026-12-16T10:32:57Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 AI 生成应用从原型到内部部署的交接问题：Lovable 可生成含前后端、数据库、认证与集成的可编辑应用，新增 Databricks 工作区部署指向把原型留在企业数据环境内使用。痛点刚性属工作流结构推理，公开材料未给出部署步骤与人工确认边界。
+    evidence_ids:
+    - ev-86b691d05b2fb99a
+    - ev-81c5720d2fccde4c
+  - gate: consensus
+    status: insufficient
+    reason: 只有 Lovable 官方产品说明与文档，没有客户采用、部署量或用户反馈，尚不能判断团队是否已形成使用共识。
+    evidence_ids:
+    - ev-81c5720d2fccde4c
+    - ev-86b691d05b2fb99a
+  - gate: model
+    status: insufficient
+    reason: 公开材料未说明该部署功能的定价、计费方式或 Databricks 侧的分成安排，付费路径尚不清楚。
+    evidence_ids:
+    - ev-81c5720d2fccde4c
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明部署后的权限控制、数据访问和人工验收机制，交付确定性尚不能确认。
+    evidence_ids:
+    - ev-86b691d05b2fb99a
+  next_validation: 收集 Lovable 官方关于 Databricks 工作区部署的文档或发布说明，核对权限、数据连接、人工确认步骤及计费方式。
+  market: ''
+  job: 业务或数据团队在 Databricks 工作区内，把用自然语言生成的 AI 应用原型交付为可访问的内部应用，并接入工作区数据与权限。
+  job_en: Business or data teams delivering an AI-generated app prototype as an accessible internal app
+    inside a Databricks workspace, with workspace data and permissions connected.
+  pain: 公开材料只说明 Lovable 能生成含前端、后端、数据库、认证和集成的可编辑应用；原型生成后如何进入企业工作区、配置权限与数据连接，公开材料未给出细节。痛点强度属于工作流结构推理：若部署与数据接入仍需平台团队手工完成，原型到内部可用之间会多一次交接。
+  pain_en: 'Public material only shows that Lovable generates editable apps with frontend, backend, database,
+    authentication and integrations; how a prototype enters an enterprise workspace and gets permissions
+    and data connections is not documented. Pain intensity is a workflow inference: if deployment and
+    data access still require manual platform-team work, there is an extra handoff between prototype and
+    internal use.'
+  current_alternative: 公开材料未描述团队当前的替代做法。结构推理下的旧做法是导出生成代码，再交给开发或数据平台人员配置部署、权限和数据连接；这一替代方式本身缺少公开证据。
+  current_alternative_en: Public material does not describe the current alternative. The inferred old
+    practice is exporting generated code and handing it to developers or data platform staff to configure
+    deployment, permissions and data connections; this alternative itself lacks public evidence.
+  usage_reason: 推断：相较导出代码再人工配置，直接部署到 Databricks 工作区可减少一次环境搬运和交接；需要把原型留在企业数据环境内的团队更可能选择它。该因果解释基于产品能力与任务结构，尚无用户反馈或客户案例支持。
+  usage_reason_en: 'Inference: compared with exporting code and configuring it manually, deploying directly
+    into a Databricks workspace can remove one environment handoff; teams that need prototypes kept inside
+    the enterprise data environment are more likely to choose it. This causal explanation rests on product
+    capability and task structure, with no user feedback or customer case yet.'

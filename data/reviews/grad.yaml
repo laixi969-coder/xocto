@@ -37,3 +37,46 @@
   usage_reason_en: 'Inference: if Grad packages the post-training workflow into one stack, developers
     can skip stitching scripts together, so they may choose it when iterating quickly on fine-tunes with
     their own data; actual coverage is unverified.'
+- id: req-full-grad-2026-12-16
+  project_slug: grad
+  level: full
+  reviewed_at: '2026-12-16T10:32:07Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开证据全部是“grad”一词的地名、BM-21 火箭炮与毕业生释义，未出现该开源后训练工具栈的任何功能、输入输出或用户痛点材料，连需求与痛点都无法还原。
+    evidence_ids:
+    - ev-5d6a1a01c5e85def
+    - ev-e643f3aca5f68868
+    - ev-90584b27ada0d384
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 检索 Grad 开源后训练工具栈的官方仓库 README、发布说明与 issue 讨论，确认其支持的后训练环节、输入输出与维护活跃度。
+  market: ''
+  job: 开发者希望用自有数据对模型做后训练，调整模型行为并评估结果；但公开材料未说明 Grad 具体处理什么输入、执行哪些训练环节、交付什么产物。
+  job_en: Developers want to post-train models on their own data to adjust behavior and evaluate results,
+    but public materials do not specify Grad's inputs, training stages, or deliverables.
+  pain: 公开证据中没有用户抱怨、采用记录或工作流描述，无法确认自建后训练流程的具体痛点；仅有项目摘要声称的“流程繁琐”属于编辑推断，不是公开事实。
+  pain_en: No public evidence shows user complaints, adoption records, or workflow descriptions, so the
+    specific pain of building post-training pipelines cannot be confirmed; the claimed tedium is editorial
+    inference, not a public fact.
+  current_alternative: 公开材料未记录开发者当前如何绕过该问题；只能从行业常识推测其自行组合训练框架、脚本与评估工具，但这不是 Grad 项目的公开证据。
+  current_alternative_en: Public materials do not record how developers currently work around this; assembling
+    training frameworks, scripts, and evaluation tools is only an industry assumption, not evidence about
+    Grad.
+  usage_reason: 无法说明用户为何会选择 Grad：现有证据全部指向“grad”一词的地名、火箭炮与毕业生释义，没有任何关于该开源后训练工具栈的功能、文档或用户反馈，因此选择理由无法成立。
+  usage_reason_en: 'No reason to choose Grad can be established: all evidence concerns the word ''grad''
+    as a toponym, rocket launcher, or graduate, with nothing on this open-source post-training stack''s
+    features, docs, or user feedback.'

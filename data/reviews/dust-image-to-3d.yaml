@@ -41,3 +41,45 @@
   usage_reason_en: 'Inference: compared with manual modeling or receiving only a non-editable model, the
     app provides both a sand3d program and a GLB, reducing conversion steps from reference image to modifiable
     asset; game and 3D designers iterating on prototypes would choose it for early asset production.'
+- id: req-full-dust-image-to-3d-2026-12-16
+  project_slug: dust-image-to-3d
+  level: full
+  reviewed_at: '2026-12-16T10:31:17Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开证据全部指向同名无关对象：Dust 企业 AI 代理平台、宇宙尘埃词条、DUST 科幻短片频道，无一条涉及图像转三维资产。需求、痛点与现有替代均无公开事实支撑，仅剩摘要自述，无法形成价值判断。
+    evidence_ids:
+    - ev-456dd80bd0338930
+    - ev-c4b3d406b07d353d
+    - ev-e4f2f2eebb8fb182
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 定位该应用自身的公开页面或仓库（而非 dust.tt、Wikipedia、YouTube 同名条目），收集其示例输出、sand3d 程序格式说明与用户评价，以核验生成结果的可编辑程度与交付稳定性。
+  market: ''
+  job: 游戏或三维设计人员在早期原型阶段，拿到一张参考图或一段文字描述，需要快速得到可继续修改的三维资产，以便进入后续建模与迭代。
+  job_en: Game or 3D designers in early prototyping take a reference image or text description and need
+    a quickly produced, still-editable 3D asset to continue modeling and iteration.
+  pain: 公开材料未提供任何用户痛点证据：没有用户反馈、抱怨或工作流记录说明从参考图到可编辑三维资产的哪一步最痛、代价多大。摘要中的“手工建模成本高、生成结果不可编辑”是编辑推断，不是公开事实。
+  pain_en: 'The public material contains no user pain evidence: no feedback, complaints or workflow records
+    show which step from reference image to editable 3D asset hurts most or at what cost. The summary''s
+    claims about costly manual modeling and non-editable outputs are editorial inference, not public fact.'
+  current_alternative: 公开证据中没有记录任何现有替代行为。摘要提到的手工建模、传统三维软件或先出概念图再交给建模人员，均无引用支撑。
+  current_alternative_en: No existing alternative behavior is documented in the public evidence. The summary's
+    mention of manual modeling, traditional 3D software, or concept images handed to modelers has no citation.
+  usage_reason: 无法给出有依据的使用理由：现有证据全部指向同名但无关的对象（Dust 企业 AI 代理平台、宇宙尘埃、DUST 科幻短片频道），没有任何材料说明该应用如何交付、生成质量如何，或用户为何会选它而非旧做法。
+  usage_reason_en: 'No grounded usage reason can be given: all evidence points to unrelated same-name
+    entities (Dust enterprise AI agent platform, cosmic dust, DUST sci-fi film channel), and nothing describes
+    how the app delivers, how good its output is, or why a user would pick it over existing practice.'

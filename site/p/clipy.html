@@ -90,31 +90,31 @@
     <div class="product-story-grid">
       <article class="product-panel">
         <span class="field-k">使用场景</span>
-        <p class="product-lead">全栈开发者、前端工程师、QA 工程师、技术负责人</p>
-        <p>公开材料尚未说明用户目前如何完成这项工作、它实际替代了什么。</p>
-        <p>它试图减少完成这项任务时的摩擦；公开用户材料尚未说明不解决的具体代价、发生频率或后果。</p>
+        <p class="product-lead">全栈开发者、前端工程师或 QA 工程师在 Claude Code、Codex、Cursor 等 AI 编码代理中排查界面报错或交互缺陷时，需要把屏幕上的视觉状态与口头说明一起交给代理，让代理理解问题并给出修复。</p>
+        <p>手动截图后粘贴进对话并配文字描述，或使用通用录屏工具录屏后再人工整理成文字与截图；公开材料未显示已有专门面向 AI 代理的录屏转上下文工具被广泛采用。</p>
+        <p>AI 编码代理只能读文本，开发者必须手动截图、裁剪、粘贴并逐条打字描述报错位置和复现步骤；界面问题越依赖视觉上下文，文字转述越容易遗漏关键状态，反复补充说明会打断调试节奏。</p>
       </article>
       <article class="product-panel product-panel-call">
         <span class="field-k">xOcto 的判断</span>
-        <h3>问题已识别，需求强度未明</h3>
+        <h3>需求有依据</h3>
         <p>趋势：AI 编码代理成为开发主力后，把屏幕上下文喂给代理将成为高频刚需。切入：从录屏到结构化上下文的中间层入手，先绑死 Claude Code 生态，再向设计、客服、培训等需展示屏幕的岗位延伸，按团队席位或云存储收费。</p>
       </article>
       <article class="product-panel">
         <span class="field-k">使用理由</span>
         <h3>为什么用户会选择它</h3>
-        <p>用户要完成的任务是：全栈开发者、前端工程师、QA 工程师、技术负责人；现有材料尚未说明，用户相较原有做法为什么会选择它。</p>
+        <p>推断：相较手动截图加文字拼接，Clipy 在录屏同时采集语音，自动产出带时间戳的转写与关键帧截图并直接作为代理上下文，省去裁剪、粘贴和逐条描述这几步，因此正在用 AI 代理调试界面问题的开发者会在报错难以用文字说清时选择它。</p>
       </article>
       <article class="product-panel product-panel-question">
         <span class="field-k">还不能轻易下结论的地方</span>
         <h3>真正值得继续追问的矛盾</h3>
-        <p>公开补证：追踪项目文档、issue 和 discussion，确认谁在何种强场景部署、替代了什么旧流程。</p>
+        <p>追踪 clipy-recorder/clipy 仓库的 issue、discussion 与 release 说明，确认是否有开发者报告实际用于 AI 代理调试的场景、替代了何种旧流程，以及转写与关键帧交付的实测结果。</p>
       </article>
     </div>
 
     <div class="product-audiences">
       <div class="field field-take">
         <span class="field-k">如果你正在做这项工作</span>
-        <p><strong>值得拆解</strong>。用户要完成的任务是：全栈开发者、前端工程师、QA 工程师、技术负责人；现有材料尚未说明，用户相较原有做法为什么会选择它。</p>
+        <p><strong>值得试用</strong>。推断：相较手动截图加文字拼接，Clipy 在录屏同时采集语音，自动产出带时间戳的转写与关键帧截图并直接作为代理上下文，省去裁剪、粘贴和逐条描述这几步，因此正在用 AI 代理调试界面问题的开发者会在报错难以用文字说清时选择它。</p>
       </div>
       <div class="field">
         <span class="field-k">怎样切入 / 可以借走什么</span>
@@ -125,38 +125,38 @@
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>开发者在使用 Claude Code、Codex 或 Cursor 等 AI 编码代理时，需把屏幕上的报错或界面问题展示给代理。Clipy 是开源录屏工具：录屏同时讲话，自动产出带时间戳的转写、关键帧截图，直接作为代理上下文，免去手动截图加文字描述的拼接步骤。</p></div>
-        <div><span class="field-k">工作流推理</span><p>用户要完成的任务是：全栈开发者、前端工程师、QA 工程师、技术负责人；现有材料尚未说明，用户相较原有做法为什么会选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>公开补证：追踪项目文档、issue 和 discussion，确认谁在何种强场景部署、替代了什么旧流程。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决开发者向 AI 编码代理传递界面报错与复现步骤的需求，痛点是手动截图加文字描述易遗漏视觉状态、反复补充说明打断调试；公开仓库说明其以录屏加语音自动产出带时间戳转写与关键帧作为代理上下文，属工作流结构推理，痛点刚性与交付确定性可判成立。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较手动截图加文字拼接，Clipy 在录屏同时采集语音，自动产出带时间戳的转写与关键帧截图并直接作为代理上下文，省去裁剪、粘贴和逐条描述这几步，因此正在用 AI 代理调试界面问题的开发者会在报错难以用文字说清时选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 clipy-recorder/clipy 仓库的 issue、discussion 与 release 说明，确认是否有开发者报告实际用于 AI 代理调试的场景、替代了何种旧流程，以及转写与关键帧交付的实测结果。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">01 · 价值</span>
-            <strong>证据不足</strong>
+            <strong>已有支持</strong>
           </div>
-          <p>产品主张帮助用户完成：“开发者在使用 Claude Code、Codex 或 Cursor 等 AI 编码代理时，需把屏幕上的报错或界面问题展示给代理”。具体痛点强度与不采用代价尚未由用户证据核验。</p>
+          <p>它解决开发者向 AI 编码代理传递界面报错与复现步骤的需求，痛点是手动截图加文字描述易遗漏视觉状态、反复补充说明打断调试；公开仓库说明其以录屏加语音自动产出带时间戳转写与关键帧作为代理上下文，属工作流结构推理，痛点刚性与交付确定性可判成立。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">02 · 共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>已有采用或关注仍应记录，但不能替代痛点证据；公开代码仓库记录为 431 个收藏、1 个复刻；这说明社区注意到它，但不足以证明目标用户会持续使用或付费。</p>
+          <p>公开仓库仅说明产品定位与适用场景（bug 报告、设计反馈、异步站会等），未提供目标开发者的使用反馈、issue 讨论或持续采用记录；社区关注不能替代强场景采用证据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">03 · 模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>付费主体、定价与单位经济尚未核验；这是商业证据缺口，不反推问题不存在。</p>
+          <p>项目为开源录屏工具，公开材料未披露定价、付费主体或商业路径；这是判断而非已验证事实，开源项目可能靠赞助、托管服务或企业版变现，但均无公开证据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">04 · 求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>交付能否稳定发生、以及人工与安全边界，尚缺可复现的公开证据。</p>
+          <p>公开材料未说明转写与关键帧提取的准确率、对代理上下文的实际交付效果，也未披露录屏涉及敏感界面时的安全与人工边界，交付确定性尚缺可复现证据。</p>
         </article>
       </div>
     </details>
@@ -179,7 +179,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-14。未发现仅限该覆盖范围。 · 2026-12-14</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-16。未发现仅限该覆盖范围。 · 2026-12-16</p>
       </div>
     </div>
   </section>
@@ -206,6 +206,21 @@
       </div>
     </div>
     <ul class="rows desk-list">
+      <li><a href="https://clipy-app.com/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">clipy-app.com</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://github.com/Clipy/Clipy" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">github.com</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://github.com/clipy-recorder/clipy" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">github.com</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
       <li><a href="https://clipy.online/docs/claude-code" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">clipy.online</span>
         <span class="row-desc">开源信息 · 开发者在使用 Claude Code、Codex 或 Cursor 等 AI 编码代理时，需把屏幕上的报错或界面问题展示给代理。Clipy 是开源录屏工具：录屏同时讲话，自动产出带时间戳的转写、关键帧截图，直接作为代理上下文，免去手动截图加文字描述的拼接步骤。</span>
@@ -260,7 +275,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1055 个 →
+        AI + 开发 共 1134 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -352,7 +367,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3609 个案例 · 178 份生意判断</span>
+    <span>3858 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-16</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

@@ -40,3 +40,49 @@
   usage_reason_en: 'Inference: Cline reads files and runs commands directly in the codebase, reducing
     manual context transfer and step-by-step command execution, so developers handling cross-file changes
     choose it when they need reviewable edits.'
+- id: req-full-cline-says-ai-token-use-grew-20-in-four-months-detailing-its-2026-12-16
+  project_slug: cline-says-ai-token-use-grew-20-in-four-months-detailing-its
+  level: full
+  reviewed_at: '2026-12-16T10:30:38Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决跨文件改代码时反复搬运上下文、手工执行命令并核对报错的痛点；官方说明显示其读取项目结构、协调跨文件改动并监控 linter 与编译器错误，旧流程与不解决的后果可还原，属工作流结构推理。
+    evidence_ids:
+    - ev-bff562eef6e02e3b
+    - ev-fa17a3d0f83e145c
+  - gate: consensus
+    status: insufficient
+    reason: 官方页面称其为可理解整个代码库、规划复杂改动的编码代理，但公开材料缺少开发者持续使用、留存或复购证据，token 用量增长只属规模信号，不能证明已留在工作流中。
+    evidence_ids:
+    - ev-fa17a3d0f83e145c
+    - ev-bff562eef6e02e3b
+  - gate: model
+    status: insufficient
+    reason: 官方说明用户可自选 AI 模型并控制花费，暗示按模型用量付费的路径，但材料未披露定价页、付费客户或收入，买方与收费方式仍属推断而非已验证事实。
+    evidence_ids:
+    - ev-fa17a3d0f83e145c
+  - gate: truth
+    status: insufficient
+    reason: 官方称会在改动中修复缺失导入、类型不匹配与语法错误，但未提供改动正确率、人工确认比例或命令执行的安全边界，交付确定性无法量化核验。
+    evidence_ids:
+    - ev-bff562eef6e02e3b
+  next_validation: 收集 Cline 官方定价页与公开客户案例或仓库 issue/discussion，确认付费方式、实际交付结果与人工确认比例。
+  market: ''
+  job: 开发者在修改既有代码库时，打开 Cline 让它读取项目结构与文件关系、提出跨文件改动并执行命令，最终拿到可审阅的改动结果。
+  job_en: Developers modifying an existing codebase open Cline so it reads project structure and file
+    relationships, proposes cross-file changes and runs commands, ending with reviewable edits.
+  pain: 公开材料显示跨文件改动需要理解文件间关系并处理缺失导入、类型不匹配、语法错误等问题；旧流程中这些上下文搬运与错误排查要开发者手工完成，容易遗漏依赖与测试。
+  pain_en: Public materials show cross-file changes require understanding file relationships and fixing
+    missing imports, type mismatches and syntax errors; in the old workflow developers manually carry
+    context and chase these errors, easily missing dependencies and tests.
+  current_alternative: 开发者使用自动补全工具或聊天式助手复制粘贴代码，并在编辑器与终端之间手工切换、逐步运行命令。
+  current_alternative_en: Developers use autocomplete tools or paste code into chat assistants, manually
+    switching between editor and terminal and running commands step by step.
+  usage_reason: 推断：相较复制粘贴到聊天助手再手工执行命令，Cline 直接在代码库中读取文件、跨文件协调改动并监控 linter 与编译器报错，省去手工搬运上下文和逐条排查报错这两步，因此处理跨文件改动的开发者会在需要可审阅改动时选择它。
+  usage_reason_en: 'Inference: versus pasting code into a chat assistant and running commands by hand,
+    Cline reads files in the codebase, coordinates cross-file edits and monitors linter and compiler errors,
+    removing manual context transfer and error-by-error chasing, so developers handling cross-file changes
+    choose it when they need reviewable edits.'

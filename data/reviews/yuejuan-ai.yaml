@@ -77,3 +77,51 @@
   usage_reason: 用户要完成的任务是：在线阅卷平台运营人员、教师；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: Online exam platform operators, Teachers Public materials do not yet
     explain why users choose this product over their existing approach.'
+- id: req-full-yuejuan-ai-2026-12-16
+  project_slug: yuejuan-ai
+  level: full
+  reviewed_at: '2026-12-16T10:36:10Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决阅卷平台教师批改作文与简答题的需求，痛点是逐份阅读与写批注耗时；LLM 输出初评分数与批注、人工确认后定稿，交付闭环可确定，属工作流结构推理，公开材料未给用户痛点证据。
+    evidence_ids:
+    - ev-69c0613ceb42e742
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星数从45增至67后回落至65，仅属关注度信号，不能证明教师或阅卷平台已持续采用；公开材料未显示目标用户的使用反馈或部署案例。
+    evidence_ids:
+    - ev-69c0613ceb42e742
+    - ev-ca893f966919da72
+  - gate: model
+    status: insufficient
+    reason: 公开材料未说明定价、付费方或按份收费方式；推断付费方可能是阅卷平台运营方或学校，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-69c0613ceb42e742
+  - gate: truth
+    status: insufficient
+    reason: 未披露题型覆盖、评分准确率与人工确认边界，无法核对初评分数与批注能否稳定交付；人工确认后定稿的流程说明提供了边界线索。
+    evidence_ids:
+    - ev-69c0613ceb42e742
+  next_validation: 收集该仓库 README、issue 与 discussion，确认其支持的题型、评分准确率证据、平台对接方式及人工确认边界。
+  market: ''
+  job: 在线阅卷平台的教师或运营人员在出卷后批改作文与简答题时，把题目、参考答案与学生答卷交给 LLM，获得初评分数与批注，经人工确认后定稿。
+  job_en: Teachers or operators on online exam-marking platforms, when grading essays and short-answer
+    questions after exams, feed questions, reference answers and student responses to an LLM to obtain
+    preliminary scores and annotations, then finalize after human confirmation.
+  pain: 公开材料未给出用户抱怨或案例；结构推理：作文与简答题需逐份阅读并写批注，人工批改量大且耗时，阅卷平台运营方在考试集中期面临批改积压与一致性压力。
+  pain_en: 'Public material provides no user complaints or cases; structural inference: essays and short-answer
+    questions require reading each response and writing annotations, making manual grading large and time-consuming,
+    and platform operators face grading backlogs and consistency pressure during exam peaks.'
+  current_alternative: 公开材料未说明现有做法；结构推理：教师人工逐份阅卷并手写批注，或由阅卷平台运营方组织人工阅卷团队集中批改。
+  current_alternative_en: 'Public materials do not state current practice; structural inference: teachers
+    grade each response manually and write annotations by hand, or platform operators organize human grading
+    teams for concentrated marking.'
+  usage_reason: 推断：相较人工逐份阅读并写批注，产品让 LLM 先输出初评分数与批注，教师只需复核确认，减少从零写评语这一步；在考试集中、批改量大的情况下，阅卷平台运营人员与教师会因此选择它。公开材料未说明题型覆盖与准确率，需核验。
+  usage_reason_en: 'Inference: compared with reading each response and writing annotations manually, the
+    product has the LLM produce preliminary scores and annotations first, so teachers only review and
+    confirm, removing the step of writing comments from scratch; platform operators and teachers would
+    choose it when exams are concentrated and grading volume is high. Public material does not state question-type
+    coverage or accuracy, which needs verification.'

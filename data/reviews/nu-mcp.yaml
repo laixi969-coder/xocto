@@ -40,3 +40,53 @@
   usage_reason_en: 'Inference: compared with customers operating step by step in the app, the MCP server
     lets agents call banking interfaces directly, reducing information shuttling and repeated clicks,
     so customers or agent developers needing agent-run banking tasks would try it.'
+- id: req-full-nu-mcp-2026-12-16
+  project_slug: nu-mcp
+  level: full
+  reviewed_at: '2026-12-16T10:33:46Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决代理无法直接接入银行服务、客户需手动搬运信息的问题，旧做法是应用内手动操作或代理只给建议；这是工作流结构推理，公开材料未含用户抱怨或采用数据。
+    evidence_ids:
+    - ev-b6f1260ef24c83ae
+    - ev-c14b86d2dbddff90
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有 Nubank 作为受巴西央行监管的拉美最大数字银行的背景，未见客户实际使用、代理接入后的采用或重复使用数据，社区关注不能替代采用证据。
+    evidence_ids:
+    - ev-b6f1260ef24c83ae
+    - ev-a2d50c13cde3cee9
+  - gate: model
+    status: insufficient
+    reason: Nubank 作为银行可能借此提升客户黏性并降低服务成本，但公开材料未披露收费、分成或采购方式，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-9f2833d8bddffb13
+    - ev-44e96d24914c67c0
+  - gate: truth
+    status: insufficient
+    reason: 金融操作涉及授权、限额与人工确认边界，公开材料未说明 MCP 服务器可调用的业务范围、授权方式与人工确认要求，交付确定性未核验。
+    evidence_ids:
+    - ev-f59ead997ac721f8
+    - ev-cda17183f954cbd4
+  next_validation: 查找 Nubank 官方 MCP 文档或开发者公告，确认可调用的银行业务范围、授权方式与人工确认要求。
+  market: ''
+  job: Nubank 客户在需要查询账户余额、查看账单或办理转账等银行业务时，让 AI 代理通过 MCP 服务器调用银行接口，由代理代为完成查询或操作，而不必自己逐步打开应用。
+  job_en: Nubank customers who need to check balances, review statements, or make transfers let an AI
+    agent call Nubank's banking interfaces through an MCP server, so the agent completes the query or
+    action instead of the customer stepping through the app.
+  pain: 公开材料未包含用户抱怨，但结构上可推断：客户需在应用内逐步手动查询和操作，AI 代理无法直接接入银行服务，跨步骤任务要人工搬运信息；不解决的后果是代理只能给建议、客户仍需自行执行，多步任务负担留在人身上。
+  pain_en: Public material contains no user complaints, but structurally it can be inferred that customers
+    must manually check and act step by step in the app, agents cannot directly reach banking services,
+    and multi-step tasks require people to move information by hand; without a fix, agents only advise
+    and customers still execute, leaving the multi-step burden on the person.
+  current_alternative: 使用 Nubank 官方应用手动操作，或让 AI 代理给出步骤建议后由客户自行在应用内执行。
+  current_alternative_en: Operating manually in the Nubank app, or having an AI agent suggest steps that
+    the customer then executes in the app.
+  usage_reason: 推断：相比客户在应用里逐步手动操作，MCP 服务器让代理直接调用银行接口，减少信息搬运和重复点击，因此需要代理代办银行业务的客户或代理开发者会尝试接入；公开材料未提供用户反馈或采用数据支持这一动机。
+  usage_reason_en: 'Inference: compared with customers operating step by step in the app, the MCP server
+    lets agents call banking interfaces directly, reducing information shuttling and repeated clicks,
+    so customers or agent developers needing agent-run banking tasks would try it; public material provides
+    no user feedback or adoption data supporting this motive.'

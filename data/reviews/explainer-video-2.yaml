@@ -42,3 +42,52 @@
   usage_reason_en: 'Inference: compared with outsourcing or hand-building scene by scene, the skill has
     coding agents generate renderable Three.js and Canvas animation code, reducing the animator''s scene-by-scene
     setup; budget-limited science or course teams needing consistent style are more likely to choose it.'
+- id: req-full-explainer-video-2-2026-12-16
+  project_slug: explainer-video-2
+  level: full
+  reviewed_at: '2026-12-16T10:31:21Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决把脚本或概念做成特定风格解释性动画的需求，痛点是逐场景手工制作慢且贵；公开材料显示其以纯代码复现 100 多个频道风格，交付物是可渲染动画代码，结构推理成立。
+    evidence_ids:
+    - ev-9e6bdaee30073d8d
+    - ev-566d8b59de757edc
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 501 增至 2,206，说明开发者关注度上升，但星标只反映关注，公开材料没有 issue、讨论或成片反馈证明创作者持续采用。
+    evidence_ids:
+    - ev-9e6bdaee30073d8d
+    - ev-aad9625c8c9743d5
+    - ev-883f8ae65982dbcc
+  - gate: model
+    status: insufficient
+    reason: 项目以开源免费技能形式发布，未披露定价或付费路径；可能由频道或课程方为成片制作、模板授权付费，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-9e6bdaee30073d8d
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未给出生成代码能否稳定渲染成可用成片、风格复现是否涉及版权边界的可核对结果，交付确定性仍缺实测或示例成片证据。
+    evidence_ids:
+    - ev-9e6bdaee30073d8d
+  next_validation: 收集仓库 issue、discussion 或示例成片，核验生成动画的可渲染性与实际交付质量。
+  market: ''
+  job: 科普视频创作者或课程制作人在需要把脚本或概念做成解释性动画时，希望编码代理按指定视觉风格生成 Three.js 或 Canvas 动画代码并渲染成片，以完成视频交付。
+  job_en: Science-video creators or course producers need coding agents to turn scripts or concepts into
+    styled Three.js or Canvas animation code and render finished explainer videos for delivery.
+  pain: 公开材料只说明该技能可复现 100 多个动画频道的视觉风格并以纯代码生成动画，未直接记录用户痛点；结构推理是，解释性动画通常依赖动画师逐场景搭建，周期和成本对小团队构成负担。
+  pain_en: The public material only states that the skill recreates 100+ animation-channel styles in pure
+    code and does not directly document user pain; the structural inference is that explainer animation
+    usually depends on animators building scenes one by one, creating time and cost burdens for small
+    teams.
+  current_alternative: 公开可观察的替代是 Canva 等在线解释视频制作工具；结构推理还包括外包动画工作室、用 After Effects 等工具手工制作，或使用通用 AI 视频生成工具。
+  current_alternative_en: The publicly observable alternative is an online explainer-video maker such
+    as Canva; structural inference also includes outsourcing to animation studios, hand-building in tools
+    such as After Effects, or using generic AI video generators.
+  usage_reason: 推断：相较在 Canva 模板中逐页拼装或由动画师逐场景搭建，该技能让编码代理直接产出可渲染的 Three.js 与 Canvas 动画代码，减少逐场景手工搭建这一步；需要特定频道风格且预算有限的科普或课程团队更可能选择它。
+  usage_reason_en: 'Inference: compared with assembling Canva templates page by page or having animators
+    build scenes one by one, the skill has coding agents directly produce renderable Three.js and Canvas
+    animation code, removing the scene-by-scene manual build step; budget-limited science or course teams
+    needing a specific channel style are more likely to choose it.'

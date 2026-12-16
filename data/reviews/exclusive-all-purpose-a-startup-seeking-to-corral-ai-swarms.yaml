@@ -40,3 +40,45 @@
   usage_reason_en: 'Inference: compared with manual assignment and script stitching, if All Purpose centralizes
     multi-agent task allocation, execution monitoring, and result aggregation, it can reduce item-by-item
     coordination; enterprise teams with existing agent workflows would choose it.'
+- id: req-full-exclusive-all-purpose-a-startup-seeking-to-corral-ai-swarms-2026-12-16
+  project_slug: exclusive-all-purpose-a-startup-seeking-to-corral-ai-swarms
+  level: full
+  reviewed_at: '2026-12-16T10:31:20Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它想解决多代理任务的调度与结果汇总，但现有证据只有词典释义、AI 通用定义和空检索记录，既无产品说明也无用户痛点或替代行为，连需求与痛点都写不出来。
+    evidence_ids:
+    - ev-4ec1a6a7f06bc5cd
+    - ev-4559ec9ca8fe3ab6
+    - ev-a5ae2e3df2923e59
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 All Purpose 官方产品页或技术文档（含多代理调度输入输出、权限与人工确认边界），以及可归因到该产品的客户案例或公开使用数据。
+  market: ''
+  job: 开发团队或企业技术负责人在同时运行多个 AI 代理处理同一任务时，需要把子任务分派给不同代理、监控执行过程并汇总结果。
+  job_en: Development teams or enterprise technology leaders running multiple AI agents on one shared
+    task need to assign subtasks across agents, monitor execution, and aggregate results.
+  pain: 公开材料未提供任何用户痛点证据：现有证据只有词典释义、AI 通用定义和一条未返回结果的检索记录，无法说明并行代理是否真的造成冲突、重复执行或人工协调负担。
+  pain_en: 'No user pain evidence is available: the only evidence is dictionary definitions, generic AI
+    explainers, and an empty search query, so it cannot be shown that parallel agents actually cause conflicts,
+    duplicate work, or manual coordination burden.'
+  current_alternative: 公开材料未描述任何现有替代做法；从行业常识看团队可能使用脚本、工作流编排框架或人工分派，但本项目的证据未记录这类行为。
+  current_alternative_en: Public materials describe no existing alternative; teams may plausibly use scripts,
+    orchestration frameworks, or manual assignment, but this project's evidence records no such behavior.
+  usage_reason: 无法判断。缺少产品说明、输入输出与交付形态，无法说明相较旧做法它减少了哪一步负担，因此也无法说明哪类用户会在什么情况下选择它。
+  usage_reason_en: Cannot be judged. Without product description, inputs/outputs, or delivery form, it
+    is impossible to say which step it removes versus the old approach or which users would choose it
+    in which situation.

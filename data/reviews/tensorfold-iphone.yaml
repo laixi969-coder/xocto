@@ -120,3 +120,54 @@
   usage_reason: 用户要完成的任务是：隐私敏感场景对话用户、网络受限环境下的用户；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: privacy-sensitive conversation users, users in network-limited environments
     Public materials do not yet explain why users choose this product over their existing approach.'
+- id: req-full-tensorfold-iphone-2026-12-16
+  project_slug: tensorfold-iphone
+  level: full
+  reviewed_at: '2026-12-16T10:35:37Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的需求是：iPhone 用户在无网或隐私敏感场景下用语音/文字与本地模型对话，痛点是不愿把敏感内容交给云端、离线时在线助手不可用。公开事实显示引擎在 Apple Silicon
+      上直接跑 Metal 内核、离线推理数据不出设备，交付路径可确定；痛点强度属工作流结构推理，尚无用户抱怨或案例佐证。
+    evidence_ids:
+    - ev-e3bf0b10a4cab2a7
+    - ev-27d213630ef999a5
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有引擎仓库与官网的产品说明，未见目标用户的使用反馈、社区讨论或持续采用记录；市场观察也标注需求状态未知，无法判断用户是否真的把它留在工作流里。
+    evidence_ids:
+    - ev-27d213630ef999a5
+    - ev-5cd881d8479be332
+  - gate: model
+    status: insufficient
+    reason: 这是判断而非已验证事实：App 为 AGPL-3.0、引擎为 Apache 2.0，公开材料未见定价页、付费主体或收入路径，钱可能来自个人订阅或企业授权，但均未核验。
+    evidence_ids:
+    - ev-7800fa714e1a06c7
+  - gate: truth
+    status: insufficient
+    reason: 公开材料只说明引擎在 Apple Silicon、NVIDIA、AMD 上服务模型，未给出 8 GB iPhone 上 Qwen4-35B 的实测速度、内存占用或可复现步骤，交付确定性与安全边界仍缺证据。
+    evidence_ids:
+    - ev-e3bf0b10a4cab2a7
+    - ev-78cb211394290d6a
+  next_validation: 追踪 TensorFold 公开代码仓库 仓库的 issue、discussion 与 release 说明，确认 8 GB iPhone 上 Qwen4-35B 的可复现实测数据及用户实际使用反馈。
+  market: ''
+  job: iPhone 用户在无网络或不便联网、且对话内容涉及隐私材料（如个人健康、财务、工作文档）时，打开 TensorFold 用语音或文字与本地模型对话，在不把内容上传云端的前提下完成问答与文本处理。
+  job_en: An iPhone user in an offline or privacy-sensitive situation opens TensorFold to converse by
+    voice or text with a local model on the device, completing Q&A and text work on private material without
+    uploading it to a cloud service.
+  pain: 公开材料只说明产品把推理放在 8 GB 手机 GPU 上离线完成、数据不出设备；用户侧痛点（如不愿把敏感内容交给云端、无网时无法使用在线助手）属于工作流结构推理，尚无用户抱怨或案例直接佐证。
+  pain_en: Public materials only state that inference runs offline on an 8 GB phone GPU with data staying
+    on device; the user-side pain (reluctance to send sensitive content to the cloud, inability to use
+    online assistants without network) is a workflow inference, not yet backed by user complaints or cases.
+  current_alternative: 公开材料未记录用户当前做法；结构上可推断的替代是云端聊天助手（需联网、内容上传）或干脆不用 AI 助手，但这是推理而非已观察到的行为。
+  current_alternative_en: Public materials do not record current user behavior; structurally the alternatives
+    would be cloud chat assistants (network required, content uploaded) or simply not using an AI assistant,
+    but this is inference rather than observed behavior.
+  usage_reason: 推断：相较云端助手需要上传内容并依赖网络，TensorFold 在设备本地读取模型权重并直接跑 Metal 内核，使对话在飞行模式或敏感材料场景下也能完成，因此在意数据不出设备的
+    iPhone 用户会在无网或处理私密文本时选择它；尚无用户反馈证实这一动机。
+  usage_reason_en: 'Inference: unlike cloud assistants that upload content and require connectivity, TensorFold
+    reads checkpoints locally and runs Metal kernels directly, so conversations can complete in airplane
+    mode or on sensitive material; privacy-conscious iPhone users would therefore pick it offline or with
+    private text, though no user feedback yet confirms this motive.'

@@ -40,3 +40,46 @@
   usage_reason_en: 'Inference: compared with manual search and forum reading, Stack Overflow for Agents
     lets agents directly retrieve and verify workable approaches, reducing item-by-item filtering; developers
     debugging agents would choose it for repeated troubleshooting.'
+- id: req-full-stack-overflow-for-agents-2026-12-16
+  project_slug: stack-overflow-for-agents
+  level: full
+  reviewed_at: '2026-12-16T10:35:21Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 仅有一句定位语，未说明代理排错的具体失败场景、痛点强度与不采用的后果；所引证据均为建筑软件、堆叠游戏与 AI 通识页面，与该项目无关，无法还原任务闭环。
+    evidence_ids:
+    - ev-b7e8c30e14b9183e
+    - ev-976a189e30fe8e79
+    - ev-07f60024055ac4be
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Stack Overflow for Agents 的官方产品页或文档，核验其内容来源、验证机制与定价。
+  market: ''
+  job: 开发者在调试 AI 代理时，希望代理能自行检索、分享并验证在类似任务中确实可行的做法，以完成排错任务。
+  job_en: Developers debugging AI agents want the agent itself to search, share, and verify approaches
+    that actually work for similar tasks, so they can complete troubleshooting.
+  pain: 公开材料只有一句产品定位，未说明代理失败的具体表现、开发者当前排错中哪一步最耗时，也没有用户抱怨或案例支撑痛点强度。
+  pain_en: Public material offers only a one-line positioning statement; it does not describe concrete
+    agent failure modes, which troubleshooting step is most costly, or any user complaint or case supporting
+    pain intensity.
+  current_alternative: 材料未记录开发者当前的替代做法；按常见工作流推断，可能是搜索引擎、Stack Overflow 论坛、官方文档与日志人工比对，但无公开证据确认。
+  current_alternative_en: No current alternative is documented; by common workflow inference it may be
+    search engines, Stack Overflow forums, official docs, and manual log comparison, but no public evidence
+    confirms this.
+  usage_reason: 推断：若产品能让代理直接检索并验证可行做法，可省去人工逐条筛选论坛与文档的步骤；但材料未说明验证由谁执行、结果如何核对，因此选择理由尚不成立。
+  usage_reason_en: 'Inference: if the product lets agents directly retrieve and verify workable approaches,
+    it could remove manual item-by-item filtering of forums and docs; however, material does not say who
+    performs verification or how results are checked, so the reason to choose it is not yet established.'

@@ -40,3 +40,46 @@
   usage_reason_en: 'Inference: compared with Siri''s limited commands or manual app switching, Yoob takes
     voice through a live avatar and directly operates the Mac, reducing keyboard and mouse steps for users
     who still need to handle desktop tasks with busy hands.'
+- id: req-full-yoob-2026-12-16
+  project_slug: yoob
+  level: full
+  reviewed_at: '2026-12-16T10:36:03Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开页面只描述语音合成、语音识别、实时对话与虚拟形象，未说明可执行哪些 Mac 桌面操作，也未给出用户痛点或旧替代行为；双手不便时用语音操作电脑的任务可想象，但现有证据无法确认刚性痛点与交付闭环。
+    evidence_ids:
+    - ev-0bd157ae5f30d093
+    - ev-bd09487c49fadc46
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Yoob 官网的功能说明、部署或权限文档及定价页，核验其可执行的 Mac 桌面操作范围、人工确认环节与付费方式。
+  market: ''
+  job: Mac 用户在双手被占用或不便使用键鼠时，希望通过语音让虚拟形象助手执行打开应用、处理文件等桌面任务。
+  job_en: Mac users whose hands are occupied or who cannot easily use a keyboard and mouse want a voice-driven
+    avatar assistant to open apps and handle files on the desktop.
+  pain: 公开材料只描述了语音合成、语音识别、实时对话和虚拟形象等能力，没有用户反馈或案例说明键鼠操作在何种情境下构成痛点、频率多高、不解决会有什么后果。
+  pain_en: Public materials only describe text-to-speech, speech-to-text, live conversation and avatar
+    capabilities; no user feedback or case shows when keyboard and mouse use becomes a pain point, how
+    often, or what the consequence of not solving it is.
+  current_alternative: 公开材料未提及用户当前如何绕过该问题；按任务结构推断，旧做法可能是 Siri、系统快捷键或手动切换应用，但无证据支持。
+  current_alternative_en: Public materials do not mention how users currently work around this; by task
+    structure the old approach might be Siri, system shortcuts or manual app switching, but there is no
+    supporting evidence.
+  usage_reason: 推断：若 Yoob 能通过语音直接操作 Mac，可减少键鼠步骤；但公开页面只展示语音与虚拟形象能力，未说明可执行哪些桌面动作、如何确认执行结果，因此无法判断用户为何会选择它。
+  usage_reason_en: 'Inference: if Yoob can directly operate a Mac by voice it could reduce keyboard and
+    mouse steps; however the public page only shows voice and avatar features and does not state which
+    desktop actions it can perform or how results are confirmed, so why users would choose it cannot be
+    determined.'

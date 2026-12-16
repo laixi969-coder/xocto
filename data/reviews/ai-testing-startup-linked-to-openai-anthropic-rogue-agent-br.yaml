@@ -40,3 +40,45 @@
   usage_reason_en: 'Inference: if Irregular systematically safety-tests model behavior and delivers verifiable
     results, teams skip manually constructing red-team tests item by item, so they would choose it before
     shipping; public material does not describe the test actions, so this needs verification.'
+- id: req-full-ai-testing-startup-linked-to-openai-anthropic-rogue-agent-br-2026-12-16
+  project_slug: ai-testing-startup-linked-to-openai-anthropic-rogue-agent-br
+  level: full
+  reviewed_at: '2026-12-16T10:29:32Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 所引证据均为词典释义、AI通用科普与搜索查询页，未出现该产品的用户任务、痛点、旧替代或不采用后果的公开事实，无法还原价值结构。
+    evidence_ids:
+    - ev-cd5b10c17466f71d
+    - ev-5420ef04538c0604
+    - ev-102a3328471c003b
+    - ev-1960fd01d99aaf3d
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集Irregular官网产品页或CNBC原始报道，确认其安全测试的输入材料、测试覆盖范围与交付报告形式。
+  market: ''
+  job: AI开发团队在模型或代理上线前，需要对模型行为做安全测试并拿到可核对的测试结果（据摘要描述，非公开产品文档）。
+  job_en: AI development teams safety-testing model behavior and obtaining verifiable test results before
+    a model or agent ships (per summary description, not public product documentation).
+  pain: 公开证据中没有任何关于该产品用户痛点的材料：所引证据仅为词典释义、AI通用科普与搜索引擎查询页，未出现越界代理事件、测试缺口或用户抱怨的原始报道。
+  pain_en: 'No public evidence describes user pain for this product: cited items are dictionary definitions,
+    generic AI explainers and search-query pages, with no primary report of rogue-agent incidents, testing
+    gaps or user complaints.'
+  current_alternative: 公开材料未提及任何现有替代方式；内部人工红队、自建测试脚本或模型厂商自带安全评估均属推测，无证据支持。
+  current_alternative_en: Public material names no current alternative; internal manual red-teaming, self-built
+    test scripts or vendor safety evaluations are speculation without evidence.
+  usage_reason: 无法说明用户为何选择它：材料未披露输入材料、测试动作与交付物，融资报道本身不构成使用理由。
+  usage_reason_en: 'No basis to explain why users would choose it: inputs, test actions and deliverables
+    are undisclosed, and a funding report is not a usage reason.'

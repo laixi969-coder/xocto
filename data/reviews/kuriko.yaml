@@ -126,3 +126,47 @@
   usage_reason: 用户要完成的任务是：IT/运维团队、非技术员工（运营、财务、市场）；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: IT/Ops teams, Non-technical staff (operations, finance, marketing) Public
     materials do not yet explain why users choose this product over their existing approach.'
+- id: req-full-kuriko-2026-12-16
+  project_slug: kuriko
+  level: full
+  reviewed_at: '2026-12-16T10:32:46Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图让 IT 用策略即代码放行非技术员工自建内部工具，但公开证据全是同名动漫与游戏角色条目，没有任何产品说明、用户痛点或旧流程事实，连需求与痛点都无法从证据还原。
+    evidence_ids:
+    - ev-fc6b707832336078
+    - ev-ba617e58370b56a4
+    - ev-747b3db76afc28d5
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 kuriko 官网产品页、定价页与部署文档，以及公开仓库 issue/discussion，确认目标团队实际部署场景与替代的旧流程。
+  market: ''
+  job: IT/运维团队在运营、财务、市场等非技术员工提出内部仪表盘、数据查询或自动化流程需求时，需要决定是逐项手工开发、外包还是拒绝，并让员工在合规边界内自行搭建工具。
+  job_en: IT/Ops teams must decide, when non-technical staff in operations, finance or marketing request
+    internal dashboards, data queries or automations, whether to hand-build each one, outsource it or
+    refuse, while letting staff build tools within compliance boundaries.
+  pain: 公开材料只有产品摘要，没有用户抱怨、工单积压、影子 IT 事故或审批耗时等可核对事实，因此无法确认不解决该问题的具体代价与发生频率。
+  pain_en: Public material contains only the product summary; there are no user complaints, ticket backlogs,
+    shadow-IT incidents or approval-delay facts, so the concrete cost and frequency of leaving the problem
+    unsolved cannot be confirmed.
+  current_alternative: 公开材料未说明目标团队目前如何完成这项工作，也未说明 kuriko 实际替代的是手工开发、低代码平台、直接放行 AI 构建器还是逐项审批。
+  current_alternative_en: Public material does not show how target teams complete this job today, nor
+    whether kuriko replaces hand-building, low-code platforms, unrestricted AI builders or case-by-case
+    approval.
+  usage_reason: 推断：若策略即代码能把逐项审批转为统一审计，IT 团队可能因减少审批往返而选择它；但公开材料没有用户反馈或案例支持这一动机，无法确认哪类用户会在什么情况下采用。
+  usage_reason_en: 'Inference: if policy-as-code turns case-by-case approval into unified auditing, IT
+    teams might choose it to cut approval round-trips; but no public user feedback or case supports this
+    motive, so which users would adopt it and when cannot be confirmed.'

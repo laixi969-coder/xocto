@@ -38,3 +38,52 @@
   usage_reason: 推断：产品直接返回带引用的答案，减少逐页打开与人工汇总的步骤，适合需要快速核对来源的研究与知识工作者。
   usage_reason_en: 'Inference: the product returns cited answers directly, cutting page-by-page opening
     and manual aggregation for researchers who need to verify sources quickly.'
+- id: req-full-perplexity-valued-at-35-billion-in-new-funding-round-ceo-say-2026-12-16
+  project_slug: perplexity-valued-at-35-billion-in-new-funding-round-ceo-say
+  level: full
+  reviewed_at: '2026-12-16T10:34:24Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决带来源答案的检索与引用整理需求：公开材料显示产品实时检索开放网页并返回简洁带引用答案，据此推断旧流程需逐页核对来源、整理引用，耗时且易漏出处；这是工作流结构推理，非用户采用数据。
+    evidence_ids:
+    - ev-e7196c73227ff337
+    - ev-f8365c30a06b9a20
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有产品说明与社交/消息应用内入口，缺少企业采用、用户评价或持续使用的直接证据；估值报道属规模与关注度，不能证明共识或留存。
+    evidence_ids:
+    - ev-e7196c73227ff337
+    - ev-f8365c30a06b9a20
+  - gate: model
+    status: insufficient
+    reason: 材料未披露企业版定价、席位或采购路径；按产品形态推断付费方可能是企业知识团队或专业个人订阅，但这是判断而非已验证事实，融资估值不构成付费路径证据。
+    evidence_ids:
+    - ev-e7196c73227ff337
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明引用准确性、来源覆盖范围与人工确认边界，也未给出交付结果的可核对指标；多模型路由的承诺能否稳定兑现缺少公开验证。
+    evidence_ids:
+    - ev-e7196c73227ff337
+    - ev-f8365c30a06b9a20
+  next_validation: 收集 Perplexity 官方企业版定价页与公开客户案例，确认企业付费路径、交付形式与引用准确性的公开说明。
+  market: ''
+  job: 企业研究与知识工作者在需要快速获得可追溯来源的答案时，输入问题，由 AI 检索公开网页并整理出带引用的回答，用于报告、决策或资料核对。
+  job_en: Enterprise researchers and knowledge workers, when they need a quickly traceable answer, enter
+    a question and have the AI search the open web and return a cited response for reports, decisions,
+    or fact-checking.
+  pain: 公开材料显示产品定位为实时检索开放网页并返回简洁带引用的答案；据此推断，旧流程中用户需逐页打开搜索结果、人工比对来源并整理引用，核对成本高且易遗漏出处。
+  pain_en: Public material positions the product as real-time open-web research returning concise cited
+    answers; by inference, the old workflow requires opening results page by page, manually comparing
+    sources and compiling citations, which is costly and error-prone.
+  current_alternative: 公开材料未直接描述用户旧做法；按任务结构推断，替代方式是搜索引擎加人工逐页核对与整理引用，或使用通用聊天助手（材料中列有 Gemini 等同类助手页面）。
+  current_alternative_en: Public material does not directly describe the old workflow; by task structure,
+    alternatives are search engines with manual page-by-page verification and citation compilation, or
+    general chat assistants (Gemini and similar assistant pages appear in the material).
+  usage_reason: 推断：相较搜索引擎加人工整理，产品在单次提问中完成检索、跨多个前沿模型路由并直接输出带引用的答案，省去逐页打开与手工汇总引用这一步；需要快速核对出处的知识工作者在赶报告或做事实核查时会选择它。
+  usage_reason_en: 'Inference: versus search-plus-manual-compilation, the product performs retrieval,
+    routes across multiple frontier models, and returns a cited answer in one query, removing the page-by-page
+    opening and manual citation aggregation step; knowledge workers needing quick source checks would
+    choose it when drafting reports or fact-checking.'

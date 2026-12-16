@@ -121,3 +121,52 @@
   usage_reason: 用户要完成的任务是：视频剪辑师、内容创作者、营销团队、独立创作者；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: video editors, content creators, marketing teams, independent creators
     Public materials do not yet explain why users choose this product over their existing approach.'
+- id: req-full-open-higgsfield-2026-12-16
+  project_slug: open-higgsfield
+  level: full
+  reviewed_at: '2026-12-16T10:33:59Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决创意工作者在本地或自托管环境统一调用多模型生成图像、视频、音频素材的需求，痛点是闭源平台计费与模型锁定、跨平台切换重复配置；公开说明给出 240 余个模型、CLI 与 MCP
+      的交付闭环，属工作流结构推理，尚无用户抱怨或成本量化。
+    evidence_ids:
+    - ev-d1a7ea9c086e5e1f
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从 181 增至 301，说明开发者社区持续关注，但收藏与关注不等于目标创作者已将其留在工作流；公开材料缺少 issue、讨论或用户评价来证明实际采用与持续使用。
+    evidence_ids:
+    - ev-4cf9beaec6a39279
+    - ev-d1a7ea9c086e5e1f
+  - gate: model
+    status: insufficient
+    reason: MIT 开源且可自托管，推断付费方可能是需要托管服务或支持的企业团队，但公开材料没有定价页、商业版或采购记录，收入路径尚未核验；这是商业证据缺口，不反推需求不存在。
+    evidence_ids:
+    - ev-d1a7ea9c086e5e1f
+  - gate: truth
+    status: insufficient
+    reason: 产品承诺自托管与自有 GPU 运行，但公开材料未提供部署文档、可复现实测或输出质量案例，无法确认多模型调用能否稳定交付，也未说明人工审核与内容安全边界。
+    evidence_ids:
+    - ev-d1a7ea9c086e5e1f
+  next_validation: 追踪 Open-Higgsfield 仓库的 issue 与 discussion，确认是否有创作者公开报告自托管部署、替代的旧流程及实际生成结果。
+  market: ''
+  job: 独立创作者或小型营销团队在需要批量产出广告短片、短视频素材时，要在本地或自托管环境中调用多个图像、视频、音频模型，完成从提示词到成片素材的生成与切换，并保留人工审核创意质量。
+  job_en: Independent creators or small marketing teams producing ad and short-video assets in batches
+    need to call multiple image, video and audio models from a local or self-hosted workspace, moving
+    from prompts to finished assets while switching models and keeping human review of creative quality.
+  pain: 公开材料显示产品定位为 Higgsfield 的开源替代，并强调自托管与自有 GPU；据此推断，用户痛点是闭源平台按量计费、模型锁定、数据需上传第三方，以及在不同模型间切换时重复配置工作流。公开材料未给出用户抱怨原文或量化成本。
+  pain_en: Public materials position the product as an open-source alternative to Higgsfield with self-hosting
+    and own-GPU emphasis; the inferred pain is closed-platform per-use billing, model lock-in, uploading
+    data to third parties, and reconfiguring workflows when switching between models. No verbatim user
+    complaints or quantified costs are public.
+  current_alternative: 当前替代方式包括直接使用 Higgsfield 等闭源 AI 视频平台、分别订阅 Kling、Veo、FLUX 等模型厂商的网页端，或自行用脚本拼接各模型 API；公开材料未说明这些替代方式的具体使用比例。
+  current_alternative_en: Current alternatives include using closed platforms such as Higgsfield directly,
+    subscribing separately to web interfaces of Kling, Veo, FLUX and other model vendors, or scripting
+    individual model APIs; public materials do not show the usage share of these alternatives.
+  usage_reason: 推断：相较逐个登录闭源平台或自行拼接 API，Open-Higgsfield 通过 MIT 许可的自托管部署、240 余个模型的统一入口以及 CLI 与 MCP 接口，把多模型调用收敛到同一工作区，减少跨平台切换与重复配置；对在意数据不出本地或需要脚本化批量生成的创作者和团队更有吸引力。
+  usage_reason_en: 'Inference: compared with logging into closed platforms one by one or stitching APIs
+    together, Open-Higgsfield consolidates 240+ models behind one self-hosted MIT-licensed workspace with
+    CLI and MCP interfaces, reducing cross-platform switching and repeated configuration; this appeals
+    to creators and teams that need data to stay local or want scripted batch generation.'

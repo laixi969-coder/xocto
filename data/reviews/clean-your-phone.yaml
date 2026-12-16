@@ -122,3 +122,47 @@
   usage_reason: 用户要完成的任务是：手机用户自行清理应用；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: phone user self-cleaning of installed apps Public materials do not yet
     explain why users choose this product over their existing approach.'
+- id: req-full-clean-your-phone-2026-12-16
+  project_slug: clean-your-phone
+  level: full
+  reviewed_at: '2026-12-16T10:30:41Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决普通手机用户清理预装应用时看不懂包名、怕误删变砖的需求；公开说明给出无 root、逐项批准、可逆卸载的交付闭环，痛点与交付可确定，属工作流结构推理，尚无用户抱怨或案例佐证。
+    evidence_ids:
+    - ev-64a3ab4f6105e0c1
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料仅有产品说明与市场覆盖查询，未见可归因到该技能的收藏、下载、issue 讨论或用户评价，无法判断目标用户是否形成持续使用共识。
+    evidence_ids:
+    - ev-64a3ab4f6105e0c1
+  - gate: model
+    status: insufficient
+    reason: 当前仅为 Claude Code 技能文件，无独立应用形态与定价页；付费方可能是个人用户或开发者赞助，属判断而非已验证事实，未见任何付费路径证据。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未提供可复现的卸载实测、回滚机制说明或安全边界文档，无法核对“全程可逆”承诺是否确定发生，也未见人工确认环节的失败案例。
+    evidence_ids: []
+  next_validation: 追踪该技能的公开仓库 README、issue 与 discussion，核对是否有可复现的卸载/回滚实测记录及用户反馈，以确认交付确定性与持续使用。
+  market: ''
+  job: 普通 Android 手机持有者在手机预装应用多、存储紧张或担心隐私时，让 Claude Code 技能逐一列出已安装应用并用日常语言解释功能与风险，自己逐项批准后完成卸载或隐私审查。
+  job_en: An ordinary Android phone owner, facing preinstalled bloat or privacy concerns, uses the Claude
+    Code skill to list installed apps, get plain-language explanations of each app's function and risk,
+    and approve removals one by one.
+  pain: 公开材料只给出产品说明，未提供用户抱怨或案例；从工作流结构推断，痛点在于用户看不懂包名与系统应用，担心误删导致手机不可用，而现有清理工具常要求 root 或一键批量删除、不可逆。
+  pain_en: Public materials contain only product description, no user complaints or cases; by workflow
+    inference, the pain is that users cannot interpret package names and system apps, fear bricking the
+    phone, while existing cleaners often require root or do irreversible bulk deletion.
+  current_alternative: 公开材料未记录用户现有做法；结构上可推断的替代是系统设置中手动逐个停用/卸载、ADB 命令行 debloat 脚本、以及要求 root 或一键清理的第三方清理应用。
+  current_alternative_en: Public materials do not record current user behavior; structurally inferable
+    alternatives are manual per-app disabling in Settings, ADB debloat scripts, and third-party cleaners
+    requiring root or one-click bulk removal.
+  usage_reason: 推断：相较手动逐个查包名或运行 ADB 脚本，该技能把“识别应用—解释风险—逐项确认—可逆卸载”串成一次对话，减少用户自行查证每个包名的那一步，并因无需 root、全程可逆而降低误删顾虑，适合不熟悉命令行的普通用户在换机或存储告急时选择。
+  usage_reason_en: 'Inference: versus manually looking up package names or running ADB scripts, the skill
+    chains identify-explain-confirm-reversible-remove into one conversation, removing the step of researching
+    each package and lowering fear of bricking via no-root, fully reversible removal, so non-technical
+    users choose it when storage is tight or after a device change.'

@@ -114,3 +114,50 @@
   usage_reason: 用户要完成的任务是：主播、短视频创作者、内容运营；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: streamers, short-form creators, content operations Public materials do
     not yet explain why users choose this product over their existing approach.'
+- id: req-full-operator-clipper-2026-12-16
+  project_slug: operator-clipper
+  level: full
+  reviewed_at: '2026-12-16T10:34:13Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决直播后从长录像找高光、剪成短视频并分发到 Shorts 和 Reels 的需求，痛点是人工回看与逐平台上传耗时；公开说明给出输入、判断与发布闭环，属工作流结构推理，缺用户抱怨与量化耗时。
+    evidence_ids:
+    - ev-4093ec6c3f017f79
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏从 106 增至 131，说明开发者关注度上升，但收藏不等于目标主播持续使用；公开材料没有用户反馈、客户案例或部署记录证明它已进入直播后剪辑工作流。
+    evidence_ids:
+    - ev-4093ec6c3f017f79
+    - ev-b5a1e9d266cbfa84
+  - gate: model
+    status: insufficient
+    reason: 这是开源工具，公开材料未披露定价、付费主体或收入路径；可能由主播自付 API 与托管成本，或靠企业支持变现，属推断而非已验证事实。
+    evidence_ids:
+    - ev-4093ec6c3f017f79
+  - gate: truth
+    status: insufficient
+    reason: 公开说明只描述检测、Claude 判断与自动发布，未说明高光判断准确率、平台发布失败处理及人工确认边界，交付能否稳定发生缺可复现证据。
+    evidence_ids:
+    - ev-4093ec6c3f017f79
+  next_validation: 追踪该仓库的 README、issue 与 discussion，核验是否有主播公开报告实际部署、高光判断准确率与自动发布结果。
+  market: ''
+  job: 主播或内容运营在每次 2–8 小时直播或回放结束后，需要从长录像中找出高光片段，剪成 30–90 秒短视频并发布到 Shorts 和 Reels。
+  job_en: After each 2–8 hour live stream or replay, streamers or content operators need to find highlight
+    moments in the long recording, cut them into 30–90 second clips, and publish them to Shorts and Reels.
+  pain: 长直播录像需要人工回看定位高光、逐段剪辑并逐平台上传，耗时且容易漏掉值得传播的片段；公开材料未提供用户抱怨或量化耗时，痛点强度属于工作流结构推理。
+  pain_en: Long stream recordings require manual review to locate highlights, clip-by-clip editing, and
+    per-platform uploading, which is time-consuming and risks missing shareable moments; public materials
+    provide no user complaints or quantified time cost, so pain intensity is a workflow-structure inference.
+  current_alternative: 公开材料未说明用户当前的具体替代方式；按任务结构推断，主播通常自行回看录像、用剪辑软件手动剪切，再分别上传到 YouTube Shorts 和 Instagram
+    Reels。
+  current_alternative_en: Public materials do not state the current alternative; by task structure, streamers
+    typically review recordings themselves, cut clips manually in editing software, and upload separately
+    to YouTube Shorts and Instagram Reels.
+  usage_reason: 推断：相较手动回看与逐平台上传，该工具自动检测高光、由 Claude 判断片段价值并从自有账号发布，减少回看定位和重复上传两步负担；适合直播后无力逐段剪辑、又需要持续产出短视频的主播。
+  usage_reason_en: 'Inference: compared with manual review and per-platform uploading, the tool automatically
+    detects highlights, uses Claude to judge clip value, and publishes from the user''s own accounts,
+    reducing the review-and-locate and repeated-upload steps; suited to streamers who cannot clip every
+    segment after a stream but need steady short-form output.'

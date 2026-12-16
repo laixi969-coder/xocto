@@ -85,15 +85,15 @@
       <div>
         <p class="section-index">01</p>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-10-20</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-16</p>
       </div>
     </div>
     <div class="product-story-grid">
       <article class="product-panel">
         <span class="field-k">Use case</span>
-        <p class="product-lead">Developers or small teams using coding agents need to run the agent in an isolated environment and have a person review artifacts and approve at critical nodes such as merge or deploy before it continues.</p>
-        <p>Developers run agents locally or in CI, rely on git branches and code review as a backstop, or assemble sandboxes and approvals themselves with general agent frameworks.</p>
-        <p>When a coding agent edits a repo or runs commands directly, mistakes are hard to roll back and the process is opaque, so teams hesitate to let it touch production code; missing reviewable intermediate artifacts and human gates are the main blockers.</p>
+        <p class="product-lead">Developers or teams using coding agents who, when letting AI modify a real codebase, need the agent to run in an isolated environment, pause for human approval at critical nodes, and keep a recoverable delivery record.</p>
+        <p>Developers run agents manually in a local terminal and roll back with git themselves, or isolate in a container/VM and watch output step by step to confirm.</p>
+        <p>Coding agents execute commands directly on the local machine or shared repo, so mistakes pollute the environment or wrongly edit code; without approval nodes, humans can only review all changes afterwards and cannot intercept before critical steps.</p>
       </article>
       <article class="product-panel product-panel-call">
         <span class="field-k">xOcto&#39;s call</span>
@@ -103,7 +103,7 @@
       <article class="product-panel">
         <span class="field-k">Reason to use it</span>
         <h3>Why users would choose it</h3>
-        <p>Inference: it turns Docker sandboxes, structured artifact exchange and human Approve at critical nodes into a self-hostable workflow, removing the step of building isolation and approval chains in-house; teams that want coding agents in delivery but must keep human sign-off would choose it.</p>
+        <p>Inference: compared with running locally and relying on git rollback, the product puts the agent in a Docker sandbox and forces a pause for approval at critical nodes, removing the step of tracing mistaken edits afterwards, which suits teams letting agents touch real repos while keeping human control.</p>
       </article>
       <article class="product-panel product-panel-question">
         <span class="field-k">Where the easy answer breaks down</span>
@@ -115,7 +115,7 @@
     <div class="product-audiences">
       <div class="field field-take">
         <span class="field-k">If this is your job</span>
-        <p><strong>Worth dissecting</strong>. Inference: it turns Docker sandboxes, structured artifact exchange and human Approve at critical nodes into a self-hostable workflow, removing the step of building isolation and approval chains in-house; teams that want coding agents in delivery but must keep human sign-off would choose it.</p>
+        <p><strong>Worth dissecting</strong>. Inference: compared with running locally and relying on git rollback, the product puts the agent in a Docker sandbox and forces a pause for approval at critical nodes, removing the step of tracing mistaken edits afterwards, which suits teams letting agents touch real repos while keeping human control.</p>
       </div>
       <div class="field">
         <span class="field-k">Entry and what to borrow</span>
@@ -131,7 +131,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>Runs a coding AI in an isolated box and pauses at critical steps until a person approves before it continues.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: it turns Docker sandboxes, structured artifact exchange and human Approve at critical nodes into a self-hostable workflow, removing the step of building isolation and approval chains in-house; teams that want coding agents in delivery but must keep human sign-off would choose it.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with running locally and relying on git rollback, the product puts the agent in a Docker sandbox and forces a pause for approval at critical nodes, removing the step of tracing mistaken edits afterwards, which suits teams letting agents touch real repos while keeping human control.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>An English validation note will follow from the public evidence.</p></div>
       </div>
       <div class="gate-audit">
@@ -340,7 +340,7 @@ product. Revisit in three months against the checks above.</p></article></div>
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../products.html#c=AI%20%2B%20Dev">
-        1055 in AI + Dev →
+        1134 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -432,7 +432,7 @@ product. Revisit in three months against the checks above.</p></article></div>
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>3609 cases · 178 business reads</span>
+    <span>3858 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-16</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

@@ -40,3 +40,46 @@
   usage_reason_en: 'Inference: compared with offline booking and mailing, notarity lets users submit documents
     online and complete signing, notarization and apostille, cutting errands and waiting; people in cross-border
     trade or immigration who need documents delivered quickly would choose it.'
+- id: req-full-notarity-2026-12-16
+  project_slug: notarity
+  level: full
+  reviewed_at: '2026-12-16T10:33:44Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决跨境文件签署、公证与海牙认证需线下跑腿、周期长的痛点，交付物是可被境外机构接受的文件；此为工作流结构推理，公开材料仅有产品定位。
+    evidence_ids:
+    - ev-a11ef3d881ec35d0
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品发布页描述，缺少用户评价、客户案例或采用规模证明需求共识。
+    evidence_ids:
+    - ev-a11ef3d881ec35d0
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、按件收费方式或公证资质与合规安排，付费路径未核验。
+    evidence_ids:
+    - ev-a11ef3d881ec35d0
+  - gate: truth
+    status: insufficient
+    reason: AI 在流程中承担哪一步、人工公证确认边界及认证结果是否被境外机构接受均未说明。
+    evidence_ids:
+    - ev-a11ef3d881ec35d0
+  next_validation: 收集 notarity 官方定价页或客户案例，核验其公证资质、AI 介入环节与按件收费方式。
+  market: ''
+  job: 需要办理跨境文件的企业或个人，在合同签署、公证与海牙认证环节处理合同或证明文件，以取得可被境外机构接受的文件。
+  job_en: Businesses or individuals handling cross-border documents need to sign, notarize and apostille
+    contracts or certificates so the documents are accepted by overseas institutions.
+  pain: 公开材料仅给出产品定位，未直接描述用户痛点；按工作流结构推理，传统流程需预约公证员、线下跑腿并等待认证，跨境时差与地域限制使文件交付周期长、环节多。
+  pain_en: Public materials only state the product positioning and do not directly describe user pain;
+    by workflow inference, the traditional process requires booking a notary, running offline errands
+    and waiting for certification, and cross-border time zones and geography make delivery slow and multi-step.
+  current_alternative: 线下公证处办理、邮寄纸质文件，或委托本地代理机构代办认证。
+  current_alternative_en: Visiting a notary office in person, mailing paper documents, or hiring a local
+    agent to handle certification.
+  usage_reason: 推断：相较线下预约与邮寄，notarity 通过在线提交文件并完成签署、公证与海牙认证，减少跑腿和等待环节，因此跨境交易或留学移民中急需交付文件的人会选择它。
+  usage_reason_en: 'Inference: compared with offline booking and mailing, notarity lets users submit documents
+    online and complete signing, notarization and apostille, cutting errands and waiting; people in cross-border
+    trade or immigration who need documents delivered quickly would choose it.'

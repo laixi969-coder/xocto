@@ -41,3 +41,51 @@
     research results in one call, reducing the work of integrating literature data and orchestrating research
     steps; app teams needing to ship research features quickly would try it, though output quality and
     citation accuracy are undisclosed.'
+- id: req-full-scispace-api-2026-12-16
+  project_slug: scispace-api
+  level: full
+  reviewed_at: '2026-12-16T10:35:00Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决应用团队在自有产品中提供文献检索与综述、而不自建研究代理的需求；公开材料显示 SciSpace 已覆盖 280M+ 论文并支持系统综述与带引用写作，据此推断自建同类流程的开发与维护负担高，旧做法是自建流程或跳转独立工具。
+    evidence_ids:
+    - ev-10c2b2a9032d381e
+    - ev-c6166e877f5317a2
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只显示 SciSpace 主产品被 1M+ 学生、博士与研究者使用，没有 API 的开发者采用、客户案例或调用数据，无法判断应用团队是否已形成使用共识。
+    evidence_ids:
+    - ev-10c2b2a9032d381e
+    - ev-df5885aaa4b292d5
+  - gate: model
+    status: insufficient
+    reason: 未披露 API 定价或计费方式；可能按调用量向应用开发者收费，但这是判断，不是已验证事实，现有材料只显示主产品提供 30 天 Advanced 试用。
+    evidence_ids:
+    - ev-df5885aaa4b292d5
+  - gate: truth
+    status: insufficient
+    reason: 公开材料说明 AI 工具在综述流程中有适用边界，但未说明 API 返回结果的引用来源、准确性和人工确认环节，交付确定性无法核验。
+    evidence_ids:
+    - ev-c6166e877f5317a2
+  next_validation: 收集 SciSpace API 的官方文档或定价页，核验其输入输出格式、引用来源、人工确认边界与计费方式。
+  market: ''
+  job: 应用开发者或研究工具团队在自有产品中需要向用户提供文献检索与综述功能时，通过 API 调用研究代理，把研究结果嵌入自己的界面或工作流，而不必自建检索与综述流程。
+  job_en: App developers or research-tool teams need to offer literature search and review inside their
+    own products; they call a research agent via API to embed results in their interface or workflow without
+    building the search and review pipeline themselves.
+  pain: 公开材料显示 SciSpace 面向学术研究提供系统文献综述与带引用写作，并覆盖 280M+ 论文；据此推断，应用团队若自建同类能力，需要接入文献数据、编排检索与综述步骤并处理引用，开发与维护负担高。
+  pain_en: Public material shows SciSpace offers systematic literature reviews and cited writing over
+    280M+ papers; by inference, app teams building comparable capability must integrate literature data,
+    orchestrate search and review steps, and handle citations, creating high development and maintenance
+    burden.
+  current_alternative: 自建检索与摘要流程、调用通用大模型，或让用户跳转到 SciSpace 等独立研究工具完成综述。
+  current_alternative_en: Building search and summarization pipelines, calling general-purpose models,
+    or sending users to standalone research tools such as SciSpace to complete reviews.
+  usage_reason: 推断：相较自建检索与综述流程，SciSpace API 以一次调用返回研究结果，减少开发者接入文献数据和编排研究步骤的工作，因此需要快速上线研究功能的应用团队会尝试它；但输出格式、引用准确性和人工确认边界未披露。
+  usage_reason_en: 'Inference: compared with building search and review pipelines, SciSpace API returns
+    research results in one call, reducing the work of integrating literature data and orchestrating research
+    steps; app teams needing to ship research features quickly would try it, though output format, citation
+    accuracy, and human-confirmation boundaries are undisclosed.'

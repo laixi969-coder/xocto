@@ -1188,3 +1188,49 @@
     and companion experiments in one open-source package, letting readers run experiments in chapter order
     and cutting the search-and-assemble step; developers focused on agent engineering would plausibly
     choose it, though no retention or repeat-use evidence exists.
+- id: req-full-ai-agent-book-2026-12-16
+  project_slug: ai-agent-book
+  level: full
+  reviewed_at: '2026-12-16T10:29:20Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“把「AI 助手怎么设计和落地」写成开源教材，配上能跟着做的实验”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该仓库的 README、实验目录与 issue/discussion，核对实验是否可复现、维护是否活跃，以及是否出现赞助、课程或企业培训等付费路径的公开记录。
+  market: ''
+  job: 想动手做 AI Agent 的开发者或学生，在缺少系统教材的情况下，需要一份讲清设计原理并配可跟做实验的开源材料，把「AI 助手怎么设计和落地」学明白并跑通一个可运行的原型。
+  job_en: Developers and students who want to build AI agents need an open textbook that explains design
+    principles and ships runnable experiments, so they can learn how an AI assistant is designed and shipped
+    and get a working prototype running.
+  pain: 公开材料只给出项目定位（开源教材＋可跟做实验），未提供用户抱怨或访谈；从任务结构推断，痛点是 AI Agent 资料零散、偏概念或偏论文，缺少从原理到可运行实验的连贯路径，学习者要自行拼凑教程与代码，不采用则停留在读概念、跑不通原型。
+  pain_en: Public materials only state the positioning (open textbook plus follow-along experiments) with
+    no user complaints or interviews; inferred from task structure, the pain is that AI agent material
+    is scattered, either conceptual or paper-heavy, with no coherent path from principles to runnable
+    experiments, so learners must stitch tutorials and code together themselves and otherwise stall at
+    concepts without a working prototype.
+  current_alternative: 公开材料未说明用户现有做法；按任务结构推断，替代方式是零散博客与论文、官方框架文档与示例、付费课程或视频教程，学习者自行拼装学习路径。
+  current_alternative_en: Public materials do not state current user practice; inferred from task structure,
+    alternatives are scattered blog posts and papers, official framework docs and samples, or paid courses
+    and video tutorials, with learners assembling their own learning path.
+  usage_reason: 推断：相较自行拼凑博客与框架文档，该书把原理讲解与可跟做实验放在同一份开源材料里，学习者不必在多个来源间对齐概念与代码即可跑通实验；正在入门或转做 Agent 开发的开发者、学生在其需要动手而非只读概念时会选择它。仓库
+    221 个收藏、21 次复刻只说明开发者关注，不构成持续使用证据。
+  usage_reason_en: 'Inference: compared with stitching together blog posts and framework docs, the book
+    puts principle explanations and follow-along experiments in one open resource, so learners need not
+    reconcile concepts and code across sources to run an experiment; developers and students starting
+    out or moving into agent work choose it when they need hands-on practice rather than concepts alone.
+    The repository''s 221 stars and 21 forks show developer attention only, not sustained use.'

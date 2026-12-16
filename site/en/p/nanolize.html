@@ -90,9 +90,9 @@
     <div class="product-story-grid">
       <article class="product-panel">
         <span class="field-k">Use case</span>
-        <p class="product-lead">developers compressing context before feeding large codebases to AI coding assistants, engineers preparing runnable, behavior-preserving slim repos for LLMs</p>
-        <p>Public materials do not yet show how users complete this job today or what they replace.</p>
-        <p>The product targets friction in this job, but public user evidence does not yet show the cost, frequency, or consequence of leaving it unsolved.</p>
+        <p class="product-lead">Developers maintaining large open-source or long-lived repositories, before handing the codebase to an AI coding agent to understand, modify and run, need to turn a repo bloated by years of optional features, compatibility layers and scattered abstractions into a runnable slim repository that preserves selected behavior paths.</p>
+        <p>Public materials do not name specific alternative tools, but the paper&#39;s critique that line-count compression does not remove structural clutter implies the common practice is to feed only selected files, manually prune, or apply line-level compression before handing code to a coding agent.</p>
+        <p>The public paper states that modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth, directly raising token costs and cognitive load for coding agents to understand, modify and run code; compressing line counts alone does not remove this structural clutter.</p>
       </article>
       <article class="product-panel product-panel-call">
         <span class="field-k">xOcto&#39;s call</span>
@@ -102,7 +102,7 @@
       <article class="product-panel">
         <span class="field-k">Reason to use it</span>
         <h3>Why users would choose it</h3>
-        <p>The task is: developers compressing context before feeding large codebases to AI coding assistants, engineers preparing runnable, behavior-preserving slim repos for LLMs Public materials do not yet explain why users choose this product over their existing approach.</p>
+        <p>Inference: compared with feeding selected files or manually pruning, Nanolize has the user&#39;s existing coding agent rewrite the whole repository from scratch, halving tokens while preserving selected behavior paths, which removes the file-selection step and the risk of missing behavior and lets the agent see the full project at lower cost; developers maintaining large repos who frequently invoke coding agents would choose it in that situation.</p>
       </article>
       <article class="product-panel product-panel-question">
         <span class="field-k">Where the easy answer breaks down</span>
@@ -114,7 +114,7 @@
     <div class="product-audiences">
       <div class="field field-take">
         <span class="field-k">If this is your job</span>
-        <p><strong>Worth trying</strong>. The task is: developers compressing context before feeding large codebases to AI coding assistants, engineers preparing runnable, behavior-preserving slim repos for LLMs Public materials do not yet explain why users choose this product over their existing approach.</p>
+        <p><strong>Worth trying</strong>. Inference: compared with feeding selected files or manually pruning, Nanolize has the user&#39;s existing coding agent rewrite the whole repository from scratch, halving tokens while preserving selected behavior paths, which removes the file-selection step and the risk of missing behavior and lets the agent see the full project at lower cost; developers maintaining large repos who frequently invoke coding agents would choose it in that situation.</p>
       </div>
       <div class="field">
         <span class="field-k">Entry and what to borrow</span>
@@ -126,7 +126,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>When developers feed large codebases to AI coding assistants, context limits and inference costs force manual trimming. Nanolize compresses a repo to roughly half its code while preserving user-selected behavioral paths, outputting a smaller repo an LLM can process at lower cost.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>The task is: developers compressing context before feeding large codebases to AI coding assistants, engineers preparing runnable, behavior-preserving slim repos for LLMs Public materials do not yet explain why users choose this product over their existing approach.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with feeding selected files or manually pruning, Nanolize has the user&#39;s existing coding agent rewrite the whole repository from scratch, halving tokens while preserving selected behavior paths, which removes the file-selection step and the risk of missing behavior and lets the agent see the full project at lower cost; developers maintaining large repos who frequently invoke coding agents would choose it in that situation.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>An English validation note will follow from the public evidence.</p></div>
       </div>
       <div class="gate-audit">
@@ -179,7 +179,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-14</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-16</p>
       </div>
     </div>
   </section>
@@ -206,14 +206,19 @@ Public information is limited; this view will update as more evidence appears.  
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://nvlabs.github.io/nanolize/" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">nanolize</span>
-        <span class="row-desc">Open-source signal · Rewrite any repo into a nano one. https://discord.com/invite/dfVuTAB4GD | repository stars: 1,368</span>
-        <span class="row-tail">2026-12-05</span>
-      </div></a></li>
       <li><a href="https://github.com/NVlabs/nanolize" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">GitHub - NVlabs/nanolize: Nanolize any repository into a nano one. Half ...</span>
-        <span class="row-desc">User pain · Representative repositories rewritten by nanolize across domains and languages. All 23 nano repositories are published under github.com/nanolize, with side-by-side demos on the project page.</span>
+        <span class="row-desc">User pain · 💡 TLDR: nanolize rewrites a repository from scratch into a nano one. Half the tokens, and preserve all (selected) behaviors.</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://nvlabs.github.io/nanolize/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">nanolize - nvlabs.github.io</span>
+        <span class="row-desc">User pain · nanolize your repo in one line nanolize is a harness, not a model. Install it once, name a repository, and the coding agent you already use does the rewrite.</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://arxiv.org/abs/2612.10354" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">[2612.10354] Nanolize Code with Agents - arXiv.org</span>
+        <span class="row-desc">User pain · Modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth. This bloat raises cognitive load, leading directly to higher token costs for coding agents to understand, modify and run code. Simply compressing line counts does not remove this structural clutter. We present nanolize, which ...</span>
         <span class="row-tail"></span>
       </div></a></li>
       <li><a href="https://github.com/nanolize/" target="_blank" rel="noopener"><div class="row-head desk-row">
@@ -260,7 +265,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../products.html#c=AI%20%2B%20Dev">
-        1055 in AI + Dev →
+        1134 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -352,7 +357,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>3609 cases · 178 business reads</span>
+    <span>3858 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-16</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

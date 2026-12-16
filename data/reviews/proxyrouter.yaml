@@ -40,3 +40,52 @@
   usage_reason_en: 'Inference: if the product assigns proxies directly per app, users avoid maintaining
     domain lists and toggling global modes, so developers needing proxy isolation would choose it while
     debugging; no test or user evidence yet.'
+- id: req-full-proxyrouter-2026-12-16
+  project_slug: proxyrouter
+  level: full
+  reviewed_at: '2026-12-16T10:34:35Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 Mac 上多应用需走不同代理时的隔离配置需求，痛点是维护域名列表与开启 TUN 模式带来的反复改动和全局影响；公开材料仅有产品宣称，价值判断属工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-a9b96ba6a6d5a5d8
+  - gate: consensus
+    status: insufficient
+    reason: 仅有一条 公开资料 产品页宣称，未见用户评价、社区讨论或采用信号，无法判断开发者是否认可该场景；中文检索结果均为通用 AI 科普，与本产品无关。
+    evidence_ids:
+    - ev-a9b96ba6a6d5a5d8
+    - ev-f92ffc789fff8925
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、收费方式或买方；按产品形态推断可能面向 Mac 开发者个人订阅或一次性买断，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-a9b96ba6a6d5a5d8
+  - gate: truth
+    status: insufficient
+    reason: 缺少可复现实测或部署文档，无法核验其是否真的无需域名列表和 TUN 模式即可按应用分流，也无法确认交付形态与安全边界。
+    evidence_ids:
+    - ev-a9b96ba6a6d5a5d8
+  next_validation: 收集 ProxyRouter 官网文档或可复现实测，核验按应用代理的实际配置流程、是否无需域名列表与 TUN 模式，以及定价页披露的收费方式。
+  market: ''
+  job: Mac 开发者同时调试多个需要走不同代理的应用（如一个走公司内网代理、一个走海外出口、一个直连）时，需要为单个应用指定代理并确认流量确实按预期走向，而不影响其他应用。
+  job_en: A Mac developer debugging several apps that must each use a different proxy (one via a corporate
+    proxy, one via an overseas exit, one direct) needs to assign a proxy per app and confirm traffic actually
+    follows that path without disturbing other apps.
+  pain: 公开材料只给出产品宣称：现有做法要维护域名列表或开启 TUN 模式。按此推断，域名列表需随目标域名变化反复增删，TUN 模式会接管整机流量、影响其他应用并增加排障成本；这是工作流结构推理，尚无用户抱怨或反馈佐证。
+  pain_en: 'Public material offers only the product claim that current practice requires maintaining domain
+    lists or enabling TUN mode. Inferred from workflow structure: domain lists must be edited as target
+    domains change, and TUN mode captures all machine traffic, affecting other apps and complicating debugging;
+    no user complaints or feedback yet.'
+  current_alternative: 手动维护代理域名列表（如 Clash/Surge 规则）、开启 TUN 模式接管全局流量，或依赖系统级代理设置与命令行环境变量逐个应用切换。
+  current_alternative_en: Manually maintaining proxy domain lists (Clash/Surge rules), enabling TUN mode
+    for global capture, or relying on system-level proxy settings and per-app environment variables switched
+    by hand.
+  usage_reason: 推断：若产品能按应用直接绑定代理，开发者可省去为每个目标域名维护规则、以及为隔离流量而开关 TUN 模式的步骤，并在调试时直接核对某个应用的出口；因此需要多代理隔离的 Mac
+    开发者在调试期会选择它。该因果基于产品宣称与工作流推理，尚无实测或用户证据。
+  usage_reason_en: 'Inference: if the product binds a proxy directly to an app, developers skip maintaining
+    per-domain rules and toggling TUN mode for isolation, and can check a single app''s exit while debugging;
+    developers needing proxy isolation on Mac would therefore choose it during debugging. This causal
+    chain rests on the product claim and workflow reasoning, with no test or user evidence yet.'

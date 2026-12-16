@@ -87,3 +87,55 @@
   usage_reason: 用户要完成的任务是：AI 工程师、全栈开发者、平台架构师；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: AI engineers, Full-stack developers, Platform architects Public materials
     do not yet explain why users choose this product over their existing approach.'
+- id: req-full-sopmd-2026-12-16
+  project_slug: sopmd
+  level: full
+  reviewed_at: '2026-12-16T10:35:14Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多 Agent 协作时流程规则散落在调度代码与提示词中、改流程必须改代码的痛点；公开材料证明组织普遍以 SOP 文档保证流程一致性，据此推断纯文本契约可减少改代码与重新部署的负担，属工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-d95f1b70569963ad
+    - ev-b254a6d587113b36
+    - ev-5a9e777b50c2f645
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有 SOP 通用概念与组织实践，未见针对 SOP.md 的开发者讨论、issue 或采用记录，无法判断目标用户是否形成持续使用共识；早期收藏与复刻数据不能证明持续采用。
+    evidence_ids:
+    - ev-5adbda9c29bfd9dc
+  - gate: model
+    status: insufficient
+    reason: 未见定价页、付费主体或采购路径；可能由使用该工具的 AI 工程团队以 to B 或开发者自付方式付费，但这是判断而非已验证事实，公开材料未给出任何收入或单位经济信息。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未提供 SOP.md 的部署文档、可复现实测或交付结果，无法核对 Agent 是否按契约确定性执行、超时衰减规则是否生效，以及人工与安全边界如何界定。
+    evidence_ids: []
+  next_validation: 追踪 SOP.md 的公开仓库 issue、discussion 与部署文档，确认是否有团队在真实多 Agent 流程中采用并替代了原有调度代码。
+  market: ''
+  job: AI 工程师或平台架构师在编排 3 个以上 AI Agent 协作完成多步任务时，需要把每一步的路由条件、超时衰减规则和交接触发点写成一份可读的纯文本契约，让各 Agent 按约定顺序执行，并在流程变更时只改文档而不改调度代码。
+  job_en: When orchestrating three or more AI agents on a multi-step task, an AI engineer or platform
+    architect needs to write each step's routing conditions, timeout-decay rules and handoff triggers
+    into one readable plain-text contract so agents execute in agreed order and process changes require
+    editing the document rather than the scheduling code.
+  pain: 多 Agent 协作时，步骤顺序、超时与交接条件通常散落在调度代码和提示词里，流程一改就要改代码并重新部署；公开材料只证明组织普遍用 SOP 文档保证流程一致性，尚未记录多 Agent 场景下不解决的具体代价与发生频率，此痛点为工作流结构推理。
+  pain_en: In multi-agent orchestration, step order, timeouts and handoff conditions are typically scattered
+    across scheduling code and prompts, so any process change means editing code and redeploying; public
+    materials only show that organizations widely use SOP documents to keep processes consistent, and
+    do not record the concrete cost or frequency of leaving this unsolved in multi-agent settings — this
+    pain is a workflow-structure inference.
+  current_alternative: 当前替代方式是把流程硬编码在编排脚本或框架配置中，或用自然语言提示词向 Agent 描述步骤；公开材料显示组织层面已有用 SOP 文档标准化流程的既有行为，但未说明多
+    Agent 编排者具体如何绕过这一问题。
+  current_alternative_en: The current alternative is hard-coding the flow in orchestration scripts or
+    framework configs, or describing steps to agents in natural-language prompts; public materials show
+    organizations already standardize processes with SOP documents, but do not show how multi-agent orchestrators
+    specifically work around this.
+  usage_reason: 推断：相较改调度代码，SOP.md 把路由条件、超时衰减与交接触发点集中为一份纯文本契约，流程变更只需编辑文档，省去改代码、重新部署和同步提示词这几步；当团队频繁调整多 Agent
+    流程且希望非调度代码作者也能改流程时，会选择它。
+  usage_reason_en: 'Inference: compared with editing scheduling code, SOP.md consolidates routing conditions,
+    timeout decay and handoff triggers into one plain-text contract, so a process change is a document
+    edit that skips code changes, redeployment and prompt resync; teams that frequently adjust multi-agent
+    flows and want non-scheduler authors to edit them would choose it.'

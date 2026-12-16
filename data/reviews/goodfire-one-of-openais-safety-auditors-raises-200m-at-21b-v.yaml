@@ -40,3 +40,47 @@
     interpretability findings, reducing the burden of self-certification and giving release decisions
     an externally defensible basis; vendors choose it when regulators or customers demand independent
     audit.'
+- id: req-full-goodfire-one-of-openais-safety-auditors-raises-200m-at-21b-v-2026-12-16
+  project_slug: goodfire-one-of-openais-safety-auditors-raises-200m-at-21b-v
+  level: full
+  reviewed_at: '2026-12-16T10:31:57Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决模型发布前内部行为不可控、自评不可信的问题，痛点刚性且交付可指向发布决策；此为工作流结构推理，公开材料未给出审计流程细节。
+    evidence_ids:
+    - ev-307985ab0e491011
+    - ev-9d85cc41363fb57c
+  - gate: consensus
+    status: insufficient
+    reason: OpenAI 聘用是强信号，但公开材料未显示多家模型厂商的持续采用或复购，关注度不能替代采用证据。
+    evidence_ids:
+    - ev-cc398693b8d7a353
+    - ev-9d85cc41363fb57c
+  - gate: model
+    status: insufficient
+    reason: 融资与估值说明资本认可，但未披露定价、合同结构或收入来源，买方集中于少数大模型公司。
+    evidence_ids:
+    - ev-9d85cc41363fb57c
+  - gate: truth
+    status: insufficient
+    reason: 审计结论能否确定性交付、是否影响发布决策，公开材料未给出可核对结果。
+    evidence_ids:
+    - ev-307985ab0e491011
+  next_validation: 收集 Goodfire 官方客户案例或审计报告样例，确认其交付物与是否影响模型发布决策。
+  market: ''
+  job: 模型团队在发布或上线新模型前，需要由外部方检查模型内部行为是否可控、是否存在风险，并据此决定是否上线或如何限制。
+  job_en: Before releasing or deploying a new model, model teams need an outside party to check whether
+    internal behavior is controllable and risky, then decide whether and how to ship.
+  pain: 模型内部机制不透明，厂商自评难以独立可信；一旦上线出现失控行为，代价高且难以事后补救。
+  pain_en: Model internals are opaque and self-assessment lacks independence; once a model ships with
+    uncontrolled behavior, the cost is high and hard to remediate after the fact.
+  current_alternative: 厂商内部安全团队自评、第三方红队测试，或依赖通用评测基准。
+  current_alternative_en: In-house safety teams, third-party red-teaming, or generic benchmark evaluations.
+  usage_reason: 推断：相较内部自评，外部审计方以独立身份给出可解释性结论，减少厂商自证可信的负担，也让发布决策有可对外说明的依据；模型厂商在监管或客户要求独立审计时会选择它。
+  usage_reason_en: 'Inference: compared with self-assessment, an external auditor provides independent
+    interpretability findings, reducing the burden of self-certification and giving release decisions
+    an externally defensible basis; vendors choose it when regulators or customers demand independent
+    audit.'

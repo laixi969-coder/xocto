@@ -116,3 +116,52 @@
   usage_reason: 用户要完成的任务是：高中教师、高中生；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: High school teachers, High school students Public materials do not yet
     explain why users choose this product over their existing approach.'
+- id: req-full-ai-xue-2026-12-16
+  project_slug: ai-xue
+  level: full
+  reviewed_at: '2026-12-16T10:29:48Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决高中 AI 通识课缺少与课标对齐、含可动手实验的结构化教材这一需求；公开材料显示 178 页中文、71 页英文、20 个边界练习及可改 Typst 源码，结构上能减少教师从零编排讲义的负担，但痛点强度仍属工作流推理。
+    evidence_ids:
+    - ev-b2adf7915c7f70e6
+    - ev-096587938f943031
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库收藏从 552 增至 937，说明社区关注度上升，但收藏与复刻不能证明高中教师或学生持续使用；缺少课堂部署、教学反馈或重复使用记录，共识仍停留在关注层。
+    evidence_ids:
+    - ev-458cf3be9ac9873c
+    - ev-b08ef76e64348b60
+  - gate: model
+    status: insufficient
+    reason: 教材以 CC BY-NC-SA 4.0 免费发布，公开材料未说明学校采购、教师培训、出版或捐赠等付费路径；谁付钱以及单位经济均未核验，这是商业证据缺口，不反推需求不存在。
+    evidence_ids:
+    - ev-b2adf7915c7f70e6
+  - gate: truth
+    status: supported
+    reason: 公开材料显示教材已发布上下册 PDF 与 Typst 源码，并含 20 个边界练习，交付物可下载、可修改、可复现；但课堂实际使用效果与人工安全边界仍缺公开验证。
+    evidence_ids:
+    - ev-b2adf7915c7f70e6
+    - ev-096587938f943031
+  next_validation: 追踪项目仓库的 issue、discussion 与发布记录，查找高中教师或学校公开的课堂部署、教学反馈或采用案例，以确认持续使用与付费路径。
+  market: ''
+  job: 高中教师或学生在 AI 通识课备课、授课或自学时，需要处理 LLM 数学基础与实验材料，完成一套与课标对齐、可动手操作的结构化课程内容。
+  job_en: High school teachers or students preparing, teaching, or self-studying an AI literacy course
+    need to work through LLM math foundations and hands-on labs to produce a structured, curriculum-aligned
+    course.
+  pain: 公开材料显示该教材以免费、可自改的 Typst 源码和 178 页中文、71 页英文内容提供，并含 20 个边界练习；这支持“缺少可直接用于课堂的结构化实验教材”这一结构性痛点，但公开材料未给出教师或学生的直接抱怨与不采用代价。
+  pain_en: Public materials show a free, editable Typst textbook with 178 Chinese pages, 71 English pages,
+    and 20 bounds exercises, supporting a structural pain around the lack of ready-to-use structured lab
+    materials; direct teacher or student complaints and the cost of not adopting are not publicly documented.
+  current_alternative: 公开材料未说明用户当前的具体替代方式；从产品形态推断，教师可能自行拼凑讲义、使用通用 AI 科普文章或商业教材，学生可能依赖零散网络教程。
+  current_alternative_en: Public materials do not state the current alternative; inferred from the product
+    form, teachers may assemble handouts from general AI articles or commercial textbooks, while students
+    may rely on scattered online tutorials.
+  usage_reason: 推断：相较自行拼凑讲义或使用零散教程，该教材把 LLM 数学基础、实验与边界练习组织成可直接使用的上下册，并提供可修改的 Typst 源码，减少教师从零编排课程和寻找实验材料的步骤，因此需要现成实验教材的高中教师或自学者会在备课或自学时选择它。
+  usage_reason_en: 'Inference: compared with assembling handouts or using scattered tutorials, the textbook
+    organizes LLM math foundations, labs, and bounds exercises into ready-to-use volumes with editable
+    Typst source, reducing the steps teachers spend building course materials from scratch; teachers or
+    self-learners needing ready-made lab content would choose it for lesson prep or self-study.'

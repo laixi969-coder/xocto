@@ -42,3 +42,47 @@
     files directly from a problem description, skipping repeated keyword rewrites and layer-by-layer browsing,
     so developers unfamiliar with a repository''s naming conventions are more likely to choose it early
     in debugging; actual recall quality is not publicly verified.'
+- id: req-full-papr-code-context-2026-12-16
+  project_slug: papr-code-context
+  level: full
+  reviewed_at: '2026-12-16T10:34:17Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决开发者在陌生代码库中定位字面搜索漏掉的相关文件这一任务，但所引证据全部是呼吸防护设备（PAPR）资料，与代码检索无关，无法支撑痛点强度、旧替代行为与不采用后果，价值结构目前只有任务描述而无证据。
+    evidence_ids:
+    - ev-3a0c043692123544
+    - ev-a60bf1edb62cc8fb
+    - ev-1c80f550b6c7d21a
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集该项目的官方仓库说明、README 与 issue/discussion 讨论，核验其输入格式、交付形式及在真实代码库上找回字面搜索漏掉文件的可复现实测结果。
+  market: ''
+  job: 开发者在接手陌生代码库或排查缺陷时，面对大量源码文件，需要定位与问题相关但字面搜索未命中的文件，以确定下一步阅读和修改的位置。
+  job_en: Developers taking over an unfamiliar codebase or debugging a defect must locate relevant source
+    files that literal search misses, so they can decide where to read and edit next.
+  pain: 公开材料未提供任何关于该产品痛点、用户抱怨或旧流程摩擦的证据；现有证据全部指向呼吸防护设备（PAPR），与代码检索无关，因此无法确认字面搜索漏召回是否构成真实且刚性的痛点。
+  pain_en: No public evidence describes this product's pain point, user complaints, or friction in the
+    old workflow; all cited evidence concerns powered air-purifying respirators (PAPR), unrelated to code
+    retrieval, so it cannot be confirmed that literal-search misses are a real, rigid pain.
+  current_alternative: 公开材料未记录开发者当前的替代做法；按任务结构推断可能是 grep、IDE 全局搜索、目录浏览与人工阅读，或把仓库交给通用对话助手，但这些均无本项目证据支持。
+  current_alternative_en: No public material records developers' current alternatives; by task structure
+    one might infer grep, IDE global search, directory browsing and manual reading, or pasting the repo
+    into a general chat assistant, but none of this is supported by project evidence.
+  usage_reason: 推断：若产品能按问题描述直接返回候选文件，可省去反复改写关键词和逐层翻目录的步骤，不熟悉仓库命名习惯的开发者可能在排障初期选择它；但召回效果与交付形式均无公开证据，选择动机无法核实。
+  usage_reason_en: 'Inference: if the product returns candidate files directly from a problem description,
+    it could skip repeated keyword rewrites and layer-by-layer browsing, so developers unfamiliar with
+    a repository''s naming conventions might choose it early in debugging; however, recall quality and
+    delivery form have no public evidence, so the motivation cannot be verified.'

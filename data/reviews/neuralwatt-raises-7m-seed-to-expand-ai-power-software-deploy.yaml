@@ -40,3 +40,47 @@
   usage_reason_en: 'Inference: compared with waiting for new power or buying more hardware, software that
     adjusts inference execution may raise throughput in existing data centers without new generation,
     so power-constrained operators would try it first.'
+- id: req-full-neuralwatt-raises-7m-seed-to-expand-ai-power-software-deploy-2026-12-16
+  project_slug: neuralwatt-raises-7m-seed-to-expand-ai-power-software-deploy
+  level: full
+  reviewed_at: '2026-12-16T10:33:39Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决电力受限时无法承接更多推理请求的问题，痛点来自供给瓶颈，运营方已有等待电力或限制规模等旧做法；这是结构推理，公开材料未含运营方原话。
+    evidence_ids:
+    - ev-16091496da6f4880
+  - gate: consensus
+    status: insufficient
+    reason: 仅有融资与媒体报道，未见客户采用或部署案例，尚不能判断运营方是否认可。
+    evidence_ids:
+    - ev-16091496da6f4880
+  - gate: model
+    status: insufficient
+    reason: 买方可能是数据中心运营方，但公开材料未披露定价、合同或收入路径，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-16091496da6f4880
+  - gate: truth
+    status: insufficient
+    reason: “两倍推理容量”是公司自述，缺少可复现实测或第三方验证，交付确定性未核验。
+    evidence_ids:
+    - ev-16091496da6f4880
+  next_validation: 查找 Neuralwatt 官方产品页或客户部署案例，确认其调度软件的实际交付形式与可核验的容量提升结果。
+  market: ''
+  job: 数据中心运营方在电力容量受限、无法新增发电设施时，用软件调度推理负载，以在现有电力条件下承接更多推理请求。
+  job_en: Data center operators schedule inference workloads with software to handle more inference requests
+    under existing power capacity when new generation is unavailable.
+  pain: 公开材料未包含运营方抱怨；从产品说明可还原的痛点是：推理需求增长快于电力供给，新增发电设施周期长、成本高，运营方可能被迫拒绝或推迟负载。这是工作流结构推理，不是用户口述事实。
+  pain_en: Public materials contain no operator complaints; the pain inferred from the product description
+    is that inference demand grows faster than power supply, and new generation is slow and costly, so
+    operators may have to turn away or delay workloads. This is workflow-structure inference, not user-reported
+    fact.
+  current_alternative: 排队等待新增电力接入、采购更多 GPU 或限制推理服务规模。
+  current_alternative_en: Waiting for new power connections, buying more GPUs, or capping inference service
+    scale.
+  usage_reason: 推断：相比等待新增电力或采购更多硬件，软件直接调整推理执行安排，可能在不新增发电设施的情况下提高现有数据中心的推理吞吐，因此电力受限的运营方会优先试用。
+  usage_reason_en: 'Inference: compared with waiting for new power or buying more hardware, software that
+    adjusts inference execution may raise throughput in existing data centers without new generation,
+    so power-constrained operators would try it first.'

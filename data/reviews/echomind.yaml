@@ -42,3 +42,47 @@
     speech while the lecture or interview is happening, removing the later re-listen and manual cleanup
     step; offline recognition also suits users unwilling to upload classroom or interview audio to the
     cloud.'
+- id: req-full-echomind-2026-12-16
+  project_slug: echomind
+  level: full
+  reviewed_at: '2026-12-16T10:31:17Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决课堂与面试中实时语音难以当场留存、事后整理费时的问题，旧做法是录音回放或手记，结构上成立。
+    evidence_ids:
+    - ev-c85ac7c8edee253a
+  - gate: consensus
+    status: insufficient
+    reason: 仓库关注数从 41 增至 78，说明有开发者关注，但没有用户评价、使用量或持续采用证据。
+    evidence_ids:
+    - ev-c85ac7c8edee253a
+    - ev-7706d5348fb82a7d
+  - gate: model
+    status: insufficient
+    reason: 开源免费，未披露付费路径；可能来自个人订阅或企业自托管，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-c85ac7c8edee253a
+  - gate: truth
+    status: insufficient
+    reason: 实时转写与悬浮提示能否在课堂、面试中稳定交付，以及是否需人工校对，公开材料未说明。
+    evidence_ids:
+    - ev-c85ac7c8edee253a
+  next_validation: 收集 EchoMind 仓库的 issue、讨论或发布说明，核验实时转写准确率、离线运行条件与用户实际使用反馈。
+  market: ''
+  job: 学生在课堂听讲时把教师讲授的实时语音转成可复习的笔记；求职者在面试或模拟面试时把对话转成文字并获得提示。
+  job_en: Students turn live lecture speech into reviewable notes; job seekers transcribe interviews or
+    mock interviews and receive prompts.
+  pain: 课堂和面试信息密度高、语速快，事后凭记忆整理容易遗漏；现有录音回放需要再听一遍，人工记笔记又会分散注意力。
+  pain_en: Lectures and interviews are dense and fast, so reconstructing them from memory loses detail;
+    replaying recordings takes another pass, while manual note-taking distracts attention.
+  current_alternative: 手机录音后回放整理、手写或打字记笔记，以及使用通用会议转写工具。
+  current_alternative_en: Recording on a phone and replaying later, handwriting or typing notes, and using
+    general meeting transcription tools.
+  usage_reason: 推断：相较录音后回放，EchoMind 在听讲或面试进行中就把语音转成文字并生成摘要，省去事后重听和逐段整理的一步；离线识别也适合不愿把课堂或面试音频上传到云端的用户。
+  usage_reason_en: 'Inference: compared with replaying recordings, EchoMind transcribes and summarizes
+    speech while the lecture or interview is happening, removing the later re-listen and manual cleanup
+    step; offline recognition also suits users unwilling to upload classroom or interview audio to the
+    cloud.'

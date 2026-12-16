@@ -134,3 +134,59 @@
   usage_reason_en: 'The task is: developers compressing context before feeding large codebases to AI coding
     assistants, engineers preparing runnable, behavior-preserving slim repos for LLMs Public materials
     do not yet explain why users choose this product over their existing approach.'
+- id: req-full-nanolize-2026-12-16
+  project_slug: nanolize
+  level: full
+  reviewed_at: '2026-12-16T10:33:38Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决大型代码库交给 AI 编码助手时上下文与 token 成本过高的问题：论文公开指出可选功能、兼容层和分散抽象造成结构性膨胀，仅压缩行数无效；产品以代理重写整库、保留所选行为并减半
+      token 作为交付。这是基于公开事实的工作流结构推理，尚无用户采用数据。
+    evidence_ids:
+    - ev-f612d6f33ecaf541
+    - ev-4d3220f47442ceea
+    - ev-01946b5298e15fc0
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有项目自述与论文，未见独立用户评价、issue 讨论或客户案例说明目标开发者是否实际采用；社区关注度不能替代持续使用证据。
+    evidence_ids:
+    - ev-01946b5298e15fc0
+    - ev-f612d6f33ecaf541
+  - gate: model
+    status: insufficient
+    reason: 这是判断而非已验证事实：产品是开源 harness，可能由使用编码代理的开发者或团队自用，也可能通过企业支持变现；公开材料未见定价、付费主体或单位经济。
+    evidence_ids:
+    - ev-01946b5298e15fc0
+    - ev-4d3220f47442ceea
+  - gate: truth
+    status: insufficient
+    reason: 产品承诺重写后保留所选行为且可运行，但公开材料未给出可复现的测试结果、行为保真度数据或人工审查边界，交付确定性尚缺公开证据。
+    evidence_ids:
+    - ev-4d3220f47442ceea
+    - ev-f612d6f33ecaf541
+  next_validation: 追踪 NVlabs/nanolize 仓库的 issue、discussion 与论文附录中的复现实验，确认是否有外部开发者报告实际使用、行为保真结果或部署场景。
+  market: ''
+  job: 维护大型开源库或长期演进代码库的开发者，在把仓库交给 AI 编码助手理解、修改和运行之前，需要处理一个因多年可选功能、兼容层和分散抽象而膨胀的代码库，并产出一份可运行、保留所选行为路径的精简仓库。
+  job_en: Developers maintaining large open-source or long-lived repositories, before handing the codebase
+    to an AI coding agent to understand, modify and run, need to turn a repo bloated by years of optional
+    features, compatibility layers and scattered abstractions into a runnable slim repository that preserves
+    selected behavior paths.
+  pain: 公开论文指出，现代开源库积累多年可选功能、兼容层和分散抽象，AI 生成代码又加速膨胀，直接抬高编码代理理解、修改和运行代码的 token 成本与认知负担；仅压缩行数并不能消除这种结构性杂乱。
+  pain_en: The public paper states that modern open-source libraries accumulate years of optional features,
+    compatibility layers and scattered abstractions, and agent-written code accelerates this growth, directly
+    raising token costs and cognitive load for coding agents to understand, modify and run code; compressing
+    line counts alone does not remove this structural clutter.
+  current_alternative: 公开材料未列出具体替代工具，但从论文对“仅压缩行数无法去除结构杂乱”的批评可推断，当前常见做法是截取部分文件、手工删减或做行级压缩，再交给编码代理。
+  current_alternative_en: Public materials do not name specific alternative tools, but the paper's critique
+    that line-count compression does not remove structural clutter implies the common practice is to feed
+    only selected files, manually prune, or apply line-level compression before handing code to a coding
+    agent.
+  usage_reason: 推断：相较截取部分文件或手工删减，Nanolize 让用户已有的编码代理从零重写整个仓库，在保留勾选行为路径的前提下把 token 量压到约一半，从而减少“先挑文件、再担心遗漏行为”的准备工作，并让代理以更低成本看到完整项目；维护大型库且频繁调用编码代理的开发者会在这种场景下选择它。
+  usage_reason_en: 'Inference: compared with feeding selected files or manually pruning, Nanolize has
+    the user''s existing coding agent rewrite the whole repository from scratch, halving tokens while
+    preserving selected behavior paths, which removes the file-selection step and the risk of missing
+    behavior and lets the agent see the full project at lower cost; developers maintaining large repos
+    who frequently invoke coding agents would choose it in that situation.'

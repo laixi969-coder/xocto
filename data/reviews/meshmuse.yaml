@@ -121,3 +121,55 @@
   usage_reason: 用户要完成的任务是：3D 建模师、概念艺术家、产品渲染师；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: 3D modeler, concept artist, product renderer Public materials do not
     yet explain why users choose this product over their existing approach.'
+- id: req-full-meshmuse-2026-12-16
+  project_slug: meshmuse
+  level: full
+  reviewed_at: '2026-12-16T10:33:16Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 Blender 场景搭建中对象、材质与灯光创建的需求，痛点在于手工建模与调参的前期摩擦；公开说明给出自然语言生成可编辑对象并插入场景、以及 MCP 桥接外部 AI 客户端的交付闭环，属工作流结构推理，尚无用户痛点或采用证据。
+    evidence_ids:
+    - ev-a10d57ebef69c521
+    - ev-336866e4be9500c4
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏从 585 增至 1,460，说明社区关注度上升，但收藏与关注不能证明目标用户持续使用或形成共识；公开材料缺少 issue、讨论或用户反馈来确认强场景与留存。
+    evidence_ids:
+    - ev-a10d57ebef69c521
+    - ev-a8c7e06727f1f207
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或收入路径；作为开源项目，可能的付费方是 Blender 用户、工作室或 AI 客户端集成方，但这只是判断而非已验证事实，缺少定价页或商业条款。
+    evidence_ids:
+    - ev-a10d57ebef69c521
+  - gate: truth
+    status: insufficient
+    reason: 公开说明承诺生成可编辑对象、材质与灯光并支持 MCP 连接，但缺少可复现的部署文档、issue 或实测结果来确认交付稳定性，以及生成错误时的人工与安全边界。
+    evidence_ids:
+    - ev-a10d57ebef69c521
+    - ev-336866e4be9500c4
+  next_validation: 追踪 MeshMuse 仓库的 issue、discussion 与 README 部署文档，确认实际使用场景、可复现的生成结果与外部 AI 客户端接入案例。
+  market: ''
+  job: 3D 建模师、概念艺术家或产品渲染师在 Blender 中搭建角色场景、产品展示或概念原型时，需要快速得到可编辑的网格、材质与灯光，并让外部 AI 客户端也能驱动场景操作。
+  job_en: A 3D modeler, concept artist or product renderer building a character scene, product shot or
+    concept prototype in Blender needs editable meshes, materials and lights quickly, and needs external
+    AI clients to drive scene operations.
+  pain: 公开说明显示产品面向 Blender 场景搭建中的对象、材质与灯光创建环节；结构推理认为，这类工作若靠手工建模与反复调参，前期搭建摩擦大，但公开材料未给出用户抱怨、频率或不采用代价的量化证据。
+  pain_en: The public description targets object, material and light creation inside Blender scene building;
+    by structural inference, manual modeling and repeated parameter tuning create upfront friction, but
+    public materials give no quantified user complaint, frequency or cost of not solving it.
+  current_alternative: 公开材料未说明用户当前的具体替代方式；结构推理上，旧做法是 Blender 内手工建模、手动设置材质与灯光，或使用脚本与插件，外部 AI 客户端则缺少直接驱动
+    Blender 的桥接。
+  current_alternative_en: Public materials do not state the current alternative; by structural inference,
+    the old approach is manual modeling and material/light setup in Blender, or scripts and add-ons, while
+    external AI clients lack a direct bridge to drive Blender.
+  usage_reason: 推断：相较手工逐步建模与调参，产品通过自然语言让模型直接生成可编辑对象、材质和灯光并插入当前场景，减少从描述到可编辑资产的中间步骤；MCP 桥接让外部 AI 客户端可直接操作场景，因此需要快速原型或批量场景搭建的
+    Blender 用户会在早期构思阶段选择它。
+  usage_reason_en: 'Inference: versus step-by-step manual modeling and tuning, the product lets a model
+    generate editable objects, materials and lights directly into the current scene from natural language,
+    cutting intermediate steps from description to editable asset; the MCP bridge lets external AI clients
+    operate the scene, so Blender users needing fast prototyping or batch scene setup would choose it
+    early in ideation.'

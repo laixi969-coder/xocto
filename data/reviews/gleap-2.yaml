@@ -40,3 +40,48 @@
   usage_reason_en: 'Inference: if the agent can generate mergeable fixes directly from tickets, teams
     can cut handoff and reproduction steps between support and engineering, so software teams with many
     repetitive defects and tight engineering capacity would choose it when tickets pile up.'
+- id: req-full-gleap-2-2026-12-16
+  project_slug: gleap-2
+  level: full
+  reviewed_at: '2026-12-16T10:31:53Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决支持工单到代码修复之间的转交与复现需求，旧流程需人工整理和手动修复；这是基于产品定位的工作流结构推理，尚无用户反馈证实痛点强度。
+    evidence_ids:
+    - ev-f11a44874fab2a7d
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品发布说明，缺少客户案例、用户反馈或公开使用数据证明团队已采用该工作流；Google Docs 与搜索查询证据与 Gleap 2 无关。
+    evidence_ids:
+    - ev-f11a44874fab2a7d
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、计费方式或买方，无法判断按席位还是按工单收费；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-f11a44874fab2a7d
+  - gate: truth
+    status: insufficient
+    reason: 未说明代理如何分派工单、运行测试及人工确认，修复能否确定性合并尚不清楚。
+    evidence_ids:
+    - ev-f11a44874fab2a7d
+  next_validation: 收集 Gleap 2 官方文档或客户案例，核验工单分派、测试验证与人工确认流程及定价。
+  market: ''
+  job: 软件团队的支持与工程人员在收到用户支持工单后，需要把工单中的缺陷描述转化为可合并的代码修复，并完成从分派到合并的闭环。
+  job_en: Support and engineering staff at software teams need to convert defect descriptions in user
+    support tickets into mergeable code fixes and complete the loop from triage to merge.
+  pain: 公开材料仅说明产品定位为把支持工单转为合并代码；工单到修复之间的人工复现、定位与转交负担属于工作流结构推理，尚无用户反馈或客户案例直接证实痛点强度。
+  pain_en: Public material only states the positioning of turning support tickets into merged code; the
+    manual reproduction, localization, and handoff burden between ticket and fix is a workflow-structure
+    inference, with no user feedback or customer case directly confirming pain intensity.
+  current_alternative: 公开材料未描述旧流程；按常见软件团队工作流推断，支持人员整理工单后转交工程师，工程师手动复现、修复并提交代码。
+  current_alternative_en: Public material does not describe the old workflow; inferred from common software-team
+    practice, support staff triage tickets and hand them to engineers, who manually reproduce, fix, and
+    submit code.
+  usage_reason: 推断：若代理能直接从工单生成可合并的修复，团队可减少支持到工程之间的转交与复现步骤，因此重复缺陷多、工程人手紧的软件团队会在工单积压时选择它；该因果尚未被用户反馈或客户案例证实。
+  usage_reason_en: 'Inference: if the agent can generate mergeable fixes directly from tickets, teams
+    can cut handoff and reproduction steps between support and engineering, so software teams with many
+    repetitive defects and tight engineering capacity would choose it when tickets pile up; this causal
+    link is not yet confirmed by user feedback or customer cases.'

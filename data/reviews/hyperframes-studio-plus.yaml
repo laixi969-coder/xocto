@@ -43,3 +43,48 @@
   usage_reason_en: 'Inference: compared with manual one-by-one export, it renders HTML templates directly
     to MP4 and uses batch export and render presets to reduce repetitive work; production teams needing
     reliable batch output would choose it.'
+- id: req-full-hyperframes-studio-plus-2026-12-16
+  project_slug: hyperframes-studio-plus
+  level: full
+  reviewed_at: '2026-12-16T10:32:21Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 HTML 模板视频的批量渲染与导出需求，减少逐条剪辑和重复导出；具体模板编辑流程仍待核验。
+    evidence_ids:
+    - ev-25139f9ac6f5c18f
+    - ev-a5b8f363e7172c49
+  - gate: consensus
+    status: insufficient
+    reason: 仓库关注数约 204，只能说明开发者关注，缺少用户评价、客户案例或持续使用证据。
+    evidence_ids:
+    - ev-25139f9ac6f5c18f
+    - ev-10a9f02868d1aea6
+    - ev-a5b8f363e7172c49
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价、付费路径或商业交付方式，无法判断收入来自服务、托管还是支持。
+    evidence_ids:
+    - ev-25139f9ac6f5c18f
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明渲染失败处理、人工确认边界和输出质量，交付确定性尚不能核验。
+    evidence_ids:
+    - ev-25139f9ac6f5c18f
+    - ev-a5b8f363e7172c49
+  next_validation: 收集该仓库的发布说明、使用文档或 issue 讨论，核验批量渲染流程、失败处理和实际用户反馈。
+  market: ''
+  job: 视频制作人员在需要把 HTML 模板批量转成视频时，用该工具渲染 MP4 并导出成片。
+  job_en: Video producers use it to batch-render HTML templates into MP4 and export finished videos.
+  pain: 批量出片时，逐条在传统剪辑软件里调整时间线和导出会重复劳动，模板改动后还要重新渲染多个版本。
+  pain_en: Batch video production requires repetitive timeline adjustments and exports in traditional
+    editors, and template changes force multiple versions to be re-rendered.
+  current_alternative: 使用传统视频剪辑软件手工套模板、逐条导出，或自行编写渲染脚本。
+  current_alternative_en: Manually applying templates and exporting one by one in traditional video editors,
+    or writing custom rendering scripts.
+  usage_reason: 推断：相较手工逐条导出，它把 HTML 模板直接渲染为 MP4，并用批量导出和渲染预设减少重复操作；需要稳定批量出片的制作团队会因此选择它。
+  usage_reason_en: 'Inference: compared with manual one-by-one export, it renders HTML templates directly
+    to MP4 and uses batch export and render presets to reduce repetitive work; production teams needing
+    reliable batch output would choose it.'

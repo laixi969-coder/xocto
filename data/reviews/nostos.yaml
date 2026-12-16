@@ -43,3 +43,47 @@
   usage_reason_en: 'Inference: compared with manual scene rebuilding, nostos uses persistent 3D scene
     memory so users return to a consistent environment while actors keep moving, cutting the rebuild-and-stitch
     step; prototype makers who need to revisit the same world would try it first.'
+- id: req-full-nostos-2026-12-16
+  project_slug: nostos
+  level: full
+  reviewed_at: '2026-12-16T10:33:43Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 现有证据全部指向同名健身房、餐厅与古希腊文学词条，与产品无关；候选摘要所述“场景无法反复进入、角色状态不延续”的痛点没有公开材料支持，无法确认用户任务与刚性痛点。
+    evidence_ids:
+    - ev-18009ab437c657fa
+    - ev-d9b3bc81e8c72751
+    - ev-ade4a89e91435f7a
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 nostos 官方产品页、仓库 README 或 issue/discussion 中关于持久 3D 场景记忆的实际演示与用户反馈，确认产品真实存在并核验其解决的具体任务。
+  market: ''
+  job: 独立游戏开发者或互动内容创作者在制作可反复探索的虚拟场景时，需要让场景与角色在用户离开后仍保持一致，以完成可玩原型或演示内容。
+  job_en: Indie game developers or interactive content creators building explorable virtual scenes need
+    scenes and actors to remain consistent after the user leaves, so they can finish a playable prototype
+    or demo.
+  pain: 公开材料未提供任何用户痛点证据；候选摘要所称“生成式工具只产一次性画面、场景无法反复进入、角色状态不延续”没有对应证据支持，无法确认这是真实用户抱怨还是产品功能描述。
+  pain_en: No public evidence of user pain is provided; the candidate summary's claim that generative
+    tools produce one-off images and scenes cannot be re-entered is unsupported, so it cannot be confirmed
+    as a real user complaint rather than a product feature description.
+  current_alternative: 公开材料未记录目标用户当前如何绕过该问题；候选摘要提到的“手工搭建 3D 场景、游戏引擎逐项配置、拼接视频与图像素材”属于推断，没有用户行为或工作流证据。
+  current_alternative_en: No public material records how target users currently work around this problem;
+    the candidate summary's mention of hand-building 3D scenes, configuring in game engines, or stitching
+    video and image assets is an inference without user behavior or workflow evidence.
+  usage_reason: 无法从公开证据说明用户为何会选择 nostos；现有证据均为同名健身房、餐厅和古希腊文学词条，与产品无关，缺少产品能力、用户反馈或采用行为的任何可核对材料。
+  usage_reason_en: Public evidence cannot explain why users would choose nostos; all available evidence
+    concerns an unrelated gym, restaurant, and an Ancient Greek literary term, with no verifiable material
+    on product capability, user feedback, or adoption behavior.

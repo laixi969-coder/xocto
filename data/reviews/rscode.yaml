@@ -39,3 +39,55 @@
   usage_reason_en: 'Inference: if the native version reduces startup wait and resource use, performance-sensitive
     developers may choose it when opening large projects; the candidate provides no verifiable result
     or user feedback.'
+- id: req-full-rscode-2026-12-16
+  project_slug: rscode
+  level: full
+  reviewed_at: '2026-12-16T10:34:47Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者在大型仓库中打开编辑器等待过久的需求，痛点是启动慢；官方页面给出 22,408 文件仓库 2.3 秒对 12.2 秒的对比，旧替代是原版 VS Code。此为工作流结构推理，性能数据为产品自述，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-3a12551c191b2eea
+    - ev-650497924d02de67
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有官网性能自述、公开代码仓库 仓库与 Windows 安装说明，未见用户评价、社区讨论或采用规模，无法判断开发者是否认可并持续使用；安装页提到需绕过 SmartScreen
+      警告，可能影响信任。
+    evidence_ids:
+    - ev-91ff3f3802640e44
+    - ev-650497924d02de67
+  - gate: model
+    status: insufficient
+    reason: 材料未披露定价、许可证或买方路径，公开代码仓库 仓库仅显示可参与开发；可能面向个人开发者免费分发或靠赞助，但这是判断而非已验证事实，缺少付费或采购证据。
+    evidence_ids:
+    - ev-650497924d02de67
+    - ev-ade027afcf591a07
+  - gate: truth
+    status: insufficient
+    reason: 官方仅给出启动时间对比，未说明编辑、导航、调试与扩展生态的兼容程度，也未提供可复现实测；Windows 安装需手动校验 checksum 并绕过 SmartScreen，交付确定性尚缺公开验证。
+    evidence_ids:
+    - ev-3a12551c191b2eea
+    - ev-91ff3f3802640e44
+  next_validation: 追踪 RSCode 官方发布说明与 公开代码仓库 仓库的 issue/discussion，查找第三方对 22,408 文件仓库启动时间的复现实测，以及编辑、调试与扩展兼容性的公开反馈。
+  market: ''
+  job: 开发者在日常编码中打开大型代码仓库（如 22,408 个文件的 VS Code 源码），需要快速进入可编辑、可导航、可调试的工作状态，处理代码文件并完成修改与排查任务。
+  job_en: Developers open large code repositories (e.g., the 22,408-file VS Code source) during daily
+    coding and need to reach an editable, navigable, debuggable state quickly to modify and troubleshoot
+    code files.
+  pain: 公开材料给出的痛点是大型项目打开等待时间长：官方页面称打开 22,408 个文件的 VS Code 源码时，RSCode 2.3 秒就绪，而 VS Code 需 12.2 秒。这是产品自述的对比数据，尚无第三方复现或用户抱怨材料佐证。
+  pain_en: 'The stated pain is long startup wait on large projects: the official page claims RSCode is
+    ready in 2.3 s versus 12.2 s for VS Code when opening the 22,408-file VS Code source. This is a vendor-reported
+    comparison without third-party reproduction or user complaint evidence.'
+  current_alternative: 开发者目前使用 VS Code 或其他编辑器完成编码任务；RSCode 本身即以 VS Code 为重建对象，说明旧做法就是继续使用原版 VS Code。
+  current_alternative_en: Developers currently use VS Code or other editors; RSCode is explicitly a rebuild
+    of VS Code, so the incumbent alternative is continuing to use the original VS Code.
+  usage_reason: 推断：相较继续使用原版 VS Code，RSCode 以 Rust 原生实现替代 Electron 运行时，目标是缩短打开大型仓库的等待时间；对频繁切换或重启大型项目的开发者，若
+    2.3 秒对 12.2 秒的差距可复现，就省去了每次启动的等待。该选择理由基于产品自述性能数据与工作流推理，尚无用户反馈佐证。
+  usage_reason_en: 'Inference: versus staying on original VS Code, RSCode replaces the Electron runtime
+    with a Rust-native implementation aimed at cutting startup wait on large repositories; for developers
+    who frequently reopen large projects, a reproducible 2.3 s vs 12.2 s gap removes that wait each time.
+    This rationale rests on vendor-reported performance data and workflow reasoning, with no user feedback
+    yet.'

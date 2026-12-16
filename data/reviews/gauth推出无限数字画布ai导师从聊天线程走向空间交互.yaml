@@ -40,3 +40,53 @@
   usage_reason_en: 'Inference: the canvas keeps the problem and explanation in one space so students can
     point at a step and ask, reducing restatement and switching; whether it saves steps versus photo search
     lacks testing.'
+- id: req-full-gauth推出无限数字画布ai导师从聊天线程走向空间交互-2026-12-16
+  project_slug: gauth推出无限数字画布ai导师从聊天线程走向空间交互
+  level: full
+  reviewed_at: '2026-12-16T10:31:39Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决学生多步解题时题目、草稿与讲解分散、难以定位错在哪一步的需求；Gauth 已公开提供分步解答与数学排版（ev-ca7acf70901b6db0），画布把三者并置属工作流结构推理，痛点刚性来自核对推导本身，交付形态可确定。
+    evidence_ids:
+    - ev-ca7acf70901b6db0
+    - ev-16a2fd48b34a8e74
+  - gate: consensus
+    status: insufficient
+    reason: 官网仅描述 AI 作业助手与可视化课程（ev-ca7acf70901b6db0、ev-16a2fd48b34a8e74），未见学生采用、留存或对空间画布交互的公开反馈，强场景只能从任务结构推断。
+    evidence_ids:
+    - ev-ca7acf70901b6db0
+    - ev-16a2fd48b34a8e74
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露画布功能的定价、订阅方式或买方，学生个人付费还是学校采购无法判断；这是判断缺口，不否定需求本身。
+    evidence_ids:
+    - ev-ca7acf70901b6db0
+  - gate: truth
+    status: insufficient
+    reason: 官网未说明画布能否稳定识别手写草稿、是否对 AI 推导做人工或规则核对，以及错误步骤如何提示，承诺能否确定性交付尚缺公开依据。
+    evidence_ids:
+    - ev-ca7acf70901b6db0
+    - ev-16a2fd48b34a8e74
+  next_validation: 追踪 Gauth 的官网定价、客户案例、公开部署文档及 issue/discussion。
+  market: ''
+  job: 学生在做数学、物理等多步题或复习错题时，把题目、手写草稿和 AI 的分步讲解放在同一块画布上，针对某一步追问并核对推导是否正确。
+  job_en: Students solving or reviewing multi-step math and physics problems place the question, handwritten
+    scratch work and the AI's step-by-step explanation on one canvas so they can query and verify a specific
+    derivation step.
+  pain: 公开材料只说明 Gauth 能把 STEM 题目转成分步解答（ev-ca7acf70901b6db0），未直接记录学生抱怨；结构推理是：纯聊天线程里题目、草稿和讲解分散，回看某一步要反复滚动并重述上下文，学生难以确认自己错在哪一步。
+  pain_en: Public material only states that Gauth turns STEM questions into step-by-step solutions (ev-ca7acf70901b6db0)
+    and records no student complaint; the structural inference is that in a pure chat thread the question,
+    scratch work and explanation scatter, so revisiting a step requires scrolling and restating context,
+    making it hard to see which step went wrong.
+  current_alternative: 学生通常用拍照搜题类作业助手（Gauth 自身即定位为 AI homework helper，ev-ca7acf70901b6db0）、通用聊天助手或请家教，在纸面草稿和聊天窗口之间来回切换。
+  current_alternative_en: Students typically use photo-based homework helpers (Gauth itself is positioned
+    as an AI homework helper, ev-ca7acf70901b6db0), general chat assistants or a tutor, switching between
+    paper scratch work and a chat window.
+  usage_reason: 推断：画布把题目、草稿与讲解放在同一空间，学生可直接指向某一步追问，减少重述上下文和窗口切换；Gauth 已能渲染分数、幂、根式、矩阵等数学格式（ev-ca7acf70901b6db0），使逐步核对在版面上可行，但画布是否比拍照搜题更省步骤尚无实测。
+  usage_reason_en: 'Inference: the canvas keeps the question, scratch work and explanation in one space
+    so students can point at a step and ask, reducing restatement and window switching; Gauth already
+    renders fractions, powers, roots and matrices (ev-ca7acf70901b6db0), making step-by-step checking
+    legible, though whether the canvas saves steps versus photo search is untested.'

@@ -81,3 +81,54 @@
   usage_reason: 用户要完成的任务是：社媒内容创作者、电商视觉设计师、广告创意制作；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: Social media content creators, E-commerce visual designers, Ad creative
     producers Public materials do not yet explain why users choose this product over their existing approach.'
+- id: req-full-banana3-25d-parallax-2026-12-16
+  project_slug: banana3-25d-parallax
+  level: full
+  reviewed_at: '2026-12-16T10:30:10Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决单张平面产品图无法直接产出带景深动态镜头的问题：手工分层补绘步骤多，图生视频又易使产品形变。公开说明给出输入—动作—交付闭环，属工作流结构推理，尚无用户抱怨或采用证据。
+    evidence_ids:
+    - ev-27ba9fca1daa0a36
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏从 266 增至 1,122，说明开发者关注度上升，但收藏只反映关注规模，公开材料没有 issue、讨论或用户反馈说明谁在何种场景实际使用，也未显示持续采用。
+    evidence_ids:
+    - ev-27ba9fca1daa0a36
+    - ev-985bb4a493b5d1d8
+  - gate: model
+    status: insufficient
+    reason: 这是开源 Agent Skill，公开材料未披露定价、付费主体或调用 Nano Banana 3 的成本承担方；可能路径是创作者自用或电商团队内部采用，属判断而非已验证事实。
+    evidence_ids:
+    - ev-27ba9fca1daa0a36
+  - gate: truth
+    status: insufficient
+    reason: 公开材料只有一句能力描述，没有可复现的示例输出、部署文档或 issue 记录，无法核对 60fps 输出、遮挡补绘质量与零形变承诺是否稳定交付，人工边界也未说明。
+    evidence_ids:
+    - ev-27ba9fca1daa0a36
+  next_validation: 追踪该仓库的 README 示例输出、issue 与 discussion，确认实际使用者报告的分层补绘质量、形变情况与所替代的旧流程。
+  market: ''
+  job: 社媒内容创作者或电商视觉设计师在只有一张平面产品图、没有可拍摄实物或三维素材的情况下，需要为短视频发布或产品列表页制作一段带景深视差的 2.5D 动态镜头。
+  job_en: A social media creator or e-commerce visual designer who has only one flat product image, with
+    no physical shoot or 3D assets, needs to produce a 2.5D parallax motion shot for short-video publishing
+    or a product listing page.
+  pain: 公开材料只说明产品能力，未给出用户抱怨；从工作流结构推断，单张平面图无法直接产生景深运动，手工在剪辑或合成软件里抠图分层、补绘被遮挡区域、再逐层做视差动画，步骤多且依赖美术技能，而直接用
+    AI 生成视频又常出现产品形变，导致电商与广告素材不可用。
+  pain_en: Public materials state only product capability, not user complaints; inferred from workflow
+    structure, a single flat image cannot directly yield depth motion, manual cutout layering, occlusion
+    inpainting and per-layer parallax animation in compositing tools is multi-step and skill-dependent,
+    and direct AI video generation often morphs the product, making the asset unusable for e-commerce
+    and ads.
+  current_alternative: 公开材料未记录用户现有做法；结构上对应的是在 After Effects、Photoshop 等工具中手工分层与补绘，或使用图生视频模型直接生成，以及外包给动效设计师。
+  current_alternative_en: Public materials do not record current user practice; structurally the alternatives
+    are manual layering and inpainting in After Effects or Photoshop, direct image-to-video models, or
+    outsourcing to a motion designer.
+  usage_reason: 推断：相较手工分层，它用一条命令完成 RGBA 图层分解与遮挡区自动补绘，省去抠图和补背景这两步；相较图生视频模型，它承诺零 AI 形变，使产品外观保持可核对，因此只有单张产品图、又要求产品不走样的电商与广告制作者会在赶素材时选择它。
+  usage_reason_en: 'Inferred: versus manual layering, one command performs RGBA layer decomposition and
+    automatic occlusion inpainting, removing the cutout and background-fill steps; versus image-to-video
+    models it promises zero AI morphing so the product appearance stays verifiable, which is why e-commerce
+    and ad producers holding only one product image and needing no distortion would pick it when assets
+    are due.'

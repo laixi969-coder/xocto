@@ -1161,3 +1161,44 @@
     publication-grade tables as skills callable from Claude Code/Codex, removing the step of rewriting
     scripts line by line and hand-checking tables; researchers facing a pre-submission replication check
     or inheriting someone else''s data would be inclined to use it.'
+- id: req-full-applied-micro-skills-2026-12-16
+  project_slug: applied-micro-skills
+  level: full
+  reviewed_at: '2026-12-16T10:30:02Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“帮经济学研究者从拿数据、做回归到出论文表，并把数字复现出来”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该仓库的 README、issue 与 discussion 中关于 WRDS/Stata 环境配置、复现审计实际运行结果及用户反馈的公开记录。
+  market: ''
+  job: 应用微观经济学研究者（博士生、助理教授或研究助理）在拿到 WRDS 等数据后，用 Stata 跑事件研究或回归、生成论文级表格，并在投稿前把每个数字复现出来。
+  job_en: Applied microeconomics researchers (PhD students, assistant professors, RAs) who, after pulling
+    data from WRDS and running event studies or regressions in Stata, must produce publication-grade tables
+    and reproduce every number before submission.
+  pain: 数据清洗、回归与制表分散在多个脚本和手工步骤中，表格数字与代码输出容易脱节；审稿或复现要求出现时，往往要重跑整条流水线才能确认数字对得上，返工成本高。
+  pain_en: Data cleaning, regressions and table formatting are spread across scripts and manual steps,
+    so table numbers drift from code output; when a referee or replication request arrives, the whole
+    pipeline must be rerun to confirm the numbers match, at high rework cost.
+  current_alternative: 研究者自己维护 Stata do-file、手工复制回归结果到 Word/LaTeX 表格，或依赖 coauthor 之间口头核对与临时脚本。
+  current_alternative_en: Researchers maintain their own Stata do-files, hand-copy regression output into
+    Word/LaTeX tables, or rely on ad-hoc scripts and verbal checks among coauthors.
+  usage_reason: 推断：相较手工复制回归输出再排版，这些 skill 把取数、回归、制表与复现审计串成可重复执行的步骤，省去逐表核对数字与代码是否一致这一环，适合在投稿或复现审查前需要一次性确认全部表格的研究者。
+  usage_reason_en: 'Inference: compared with hand-copying regression output and reformatting, these skills
+    chain data pull, regression, table generation and reproducibility auditing into repeatable steps,
+    removing the per-table check that numbers match the code, which suits researchers who must confirm
+    all tables at once before submission or a replication review.'

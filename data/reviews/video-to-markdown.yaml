@@ -118,3 +118,56 @@
   usage_reason: 用户要完成的任务是：AI 开发者、自动化工程师；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: AI Developers, Automation Engineers Public materials do not yet explain
     why users choose this product over their existing approach.'
+- id: req-full-video-to-markdown-2026-12-16
+  project_slug: video-to-markdown
+  level: full
+  reviewed_at: '2026-12-16T10:35:55Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的需求是让 AI agent 能读取视频内容：把 YouTube、Loom 或 MP4 转成带时间戳转录、关键片段与截图的 Markdown。公开材料只给产品说明，痛点强度属工作流结构推理——视频无法被
+      agent 直接读取，需先转录再人工挑片段截图，不解决则 agent 视频管线无法落地；交付物为确定格式的 Markdown，结构上成立。
+    evidence_ids:
+    - ev-d57ab297db29fed6
+    - ev-697a84bbde3793ac
+  - gate: consensus
+    status: supported
+    reason: 公开仓库收藏从 72 增至 457，说明开发者社区持续关注并收藏该工具；但收藏与关注只证明注意力和潜在采用，未提供 issue、讨论或用户反馈证明目标用户已将其留在工作流中，共识停留在关注层。
+    evidence_ids:
+    - ev-d57ab297db29fed6
+    - ev-614c8c7d6d4902cf
+    - ev-697a84bbde3793ac
+  - gate: model
+    status: insufficient
+    reason: 公开材料显示开源、免账号、由 Clipy 驱动，未披露定价、付费主体或单位经济；开源工具可能靠托管服务或母公司变现，但这是判断而非已验证事实，付费路径尚未核验。
+    evidence_ids:
+    - ev-d57ab297db29fed6
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未提供部署文档、可复现实测或 issue 记录，无法核验转录与截图交付是否稳定发生，也未说明长视频、多语言或隐私视频的人工与安全边界。
+    evidence_ids:
+    - ev-d57ab297db29fed6
+  next_validation: 追踪该开源仓库的 issue 与 discussion，确认目标用户实际部署场景、替代的旧流程及转录与截图交付的稳定性反馈。
+  market: ''
+  job: 搭建 AI agent 视频管线的工程师，在需要让 agent 读取 YouTube 会议录像、Loom 录屏或本地 MP4 教程内容时，把视频转成带时间戳的转录文本、关键片段和截图组成的
+    Markdown 文件，供 agent 直接消费。
+  job_en: Engineers building AI agent video pipelines take a YouTube meeting recording, Loom capture,
+    or local MP4 tutorial and turn it into a Markdown file with timestamped transcript, key moments, and
+    screenshots that an agent can read directly.
+  pain: 公开材料只说明产品能力，未给出用户抱怨；从工作流结构推断，视频内容无法被 agent 直接读取，用户需先转录、再人工挑关键片段并截图，才能拼出可读文本，这一步是采用 agent 处理视频的前置摩擦。
+  pain_en: Public materials state only product capability, not user complaints; by workflow inference,
+    agents cannot read video directly, so users must transcribe, manually pick key moments, and capture
+    screenshots before assembling readable text — a prerequisite friction for agent-based video processing.
+  current_alternative: 公开材料未说明现有替代；结构上用户通常用通用转录工具或视频平台自带字幕导出文本，再手工整理时间戳、关键片段与截图，或直接让 agent 处理原始视频而失败。
+  current_alternative_en: Public materials do not describe current alternatives; structurally users typically
+    export transcripts via generic transcription tools or platform captions, then manually assemble timestamps,
+    key moments, and screenshots, or fail when feeding raw video to an agent.
+  usage_reason: 推断：相较手工转录加截图拼装，该工具一次输入即输出带时间戳转录、关键片段与截图的 Markdown，省去逐段整理与截图步骤，且开源免账号降低了接入 agent 管线的门槛，因此需要批量把视频喂给
+    agent 的工程师会在搭建管线时选择它。
+  usage_reason_en: 'Inference: versus manual transcription plus screenshot assembly, the tool outputs
+    timestamped transcript, key moments, and screenshots as Markdown in one pass, removing per-segment
+    editing and screenshot steps, and being open source with no account lowers the barrier to wiring it
+    into an agent pipeline, so engineers batch-feeding video to agents would choose it when building that
+    pipeline.'

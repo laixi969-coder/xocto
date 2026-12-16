@@ -40,3 +40,49 @@
   usage_reason_en: 'Inference: if AI Pods take over repetitive rewriting and test generation in migration
     and refactoring, enterprises could reduce senior engineers'' piece-by-piece workload; however, the
     material does not say which step the AI actually performs, so this causal link is unproven.'
+- id: req-full-globant-demonstrates-the-impact-of-its-ai-pods-through-autod-2026-12-16
+  project_slug: globant-demonstrates-the-impact-of-its-ai-pods-through-autod
+  level: full
+  reviewed_at: '2026-12-16T10:31:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决遗留系统现代化中代码量大、依赖资深工程师逐段改写的问题，旧做法是外包手工迁移或通用代码助手逐文件处理，不采用则周期长、人力紧张；此为工作流结构推理，公开材料未披露客户自述痛点。
+    evidence_ids:
+    - ev-5acbd21a9c2644dd
+    - ev-aeac900069c545ff
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 Globant 自述的 AI-native 服务定位与单个 Autodesk Assemble 项目公告，未见项目周期、交付结果或客户评价，无法判断采用规模与持续使用。
+    evidence_ids:
+    - ev-5acbd21a9c2644dd
+    - ev-aeac900069c545ff
+  - gate: model
+    status: insufficient
+    reason: Globant 为 IT 服务公司，收入可能来自企业客户的按项目或按人力计费，但材料未披露该项目报价、收费方式或合同金额，付费路径属推断而非已验证事实。
+    evidence_ids:
+    - ev-aeac900069c545ff
+    - ev-5acbd21a9c2644dd
+  - gate: truth
+    status: insufficient
+    reason: 未说明 AI 承担的具体环节、人工复核方式与验收标准，AI Pods 能否确定性交付现代化系统无法核对；材料也未给出安全与人工边界。
+    evidence_ids:
+    - ev-5acbd21a9c2644dd
+  next_validation: 收集 Globant 官方关于 Autodesk Assemble 现代化项目的案例页或新闻稿全文，确认 AI Pods 承担的具体环节、项目周期、人工复核方式与验收结果。
+  market: ''
+  job: 企业软件团队在把 Autodesk Assemble 这类遗留系统做现代化改造时，把代码迁移、重构与测试交给 Globant 的 AI Pods，最终拿到可运行的新系统。
+  job_en: Enterprise software teams modernizing legacy systems such as Autodesk Assemble hand code migration,
+    refactoring and testing to Globant's AI Pods and receive a modernized system.
+  pain: 遗留系统代码量大、文档缺失，迁移与重构依赖资深工程师逐段阅读改写，周期长且人力紧张；公开材料只给出这一任务背景，未披露客户自述的痛点。
+  pain_en: Legacy codebases are large and poorly documented, so migration and refactoring depend on senior
+    engineers reading and rewriting code piece by piece, which is slow and staff-constrained; the public
+    material gives only this task context, not customer-stated pain.
+  current_alternative: 传统 IT 外包团队手工迁移，或由内部工程师配合通用代码助手逐文件处理。
+  current_alternative_en: Traditional IT outsourcing teams migrating manually, or internal engineers using
+    generic code assistants file by file.
+  usage_reason: 推断：相较外包手工迁移，AI Pods 若把迁移与重构中的重复改写和测试生成交给 AI 代理、由人复核，可减少资深工程师逐段处理的工作量；但材料未说明 AI 实际承担哪一步，这一因果尚未被证实。
+  usage_reason_en: 'Inference: versus manual outsourcing, AI Pods could cut senior engineers'' piece-by-piece
+    workload if AI agents take over repetitive rewriting and test generation under human review; the material
+    does not say which step the AI actually performs, so this causal link is unproven.'

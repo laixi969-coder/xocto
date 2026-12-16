@@ -118,3 +118,54 @@
   usage_reason: 用户要完成的任务是：独立开发者、AI 应用工程师；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: Independent Developer, AI Application Engineer Public materials do not
     yet explain why users choose this product over their existing approach.'
+- id: req-full-gpt-code-video-skills-2026-12-16
+  project_slug: gpt-code-video-skills
+  level: full
+  reviewed_at: '2026-12-16T10:32:06Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决跨模型视频生成提示词与代码不通用的问题：用户需为每个模型重写提示词并反复调试才能得到可运行脚本，不解决则每次从零试错。公开仓库显示 662 个纯代码视频技能、10 大分类与零依赖本地脚本，交付物明确；此为工作流结构推理，尚无用户抱怨原文。
+    evidence_ids:
+    - ev-0e4553093757d7e4
+    - ev-c150461c1d9211db
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏从 271 增至 985，说明社区关注度上升，但收藏只反映关注而非持续采用；公开材料缺少 issue、discussion 或用户反馈说明谁在何种场景实际调用技能，强场景尚未被公开行为证实。
+    evidence_ids:
+    - ev-b64db97222d2b771
+    - ev-0e4553093757d7e4
+  - gate: model
+    status: insufficient
+    reason: 这是开源技能库，公开材料未见定价、赞助、商业授权或企业采购路径；钱可能来自 to B 的定制或 to VC 的生态叙事，但均无公开证据，属判断而非已验证事实，存在仅靠关注度续命的风险。
+    evidence_ids:
+    - ev-0e4553093757d7e4
+  - gate: truth
+    status: insufficient
+    reason: 公开描述称零依赖本地脚本并融合 rea-video 源码，但缺少可复现的部署文档、运行示例或 issue 记录来证明脚本在所列模型上稳定产出视频代码，交付确定性与人工边界尚未核验。
+    evidence_ids:
+    - ev-c150461c1d9211db
+    - ev-0e4553093757d7e4
+  next_validation: 追踪该 公开代码仓库 仓库的 issue 与 discussion，收集用户报告的实际调用场景、失败案例与跨模型复用反馈，以核验持续采用与交付稳定性。
+  market: ''
+  job: 独立开发者或 AI 应用工程师在需要为产品演示、营销短片或数据动画生成视频时，手头只有模型 API 和零散提示词，需要把“想要的效果”转成可运行的视频生成代码，并让同一套技能在 GPT、Claude、Gemini、豆包等不同模型上复用。
+  job_en: An independent developer or AI application engineer who needs a product demo, marketing clip,
+    or data animation has only model APIs and scattered prompts, and must turn a desired visual effect
+    into runnable video-generation code that works across GPT, Claude, Gemini, Doubao and other models.
+  pain: 公开材料显示该库整合了 662 个纯代码视频技能并支持反推视频提示词，说明其针对的痛点是：视频生成提示词与代码在不同模型间不通用，用户需要逐个模型重写提示词、反复试错才能得到可运行脚本；不解决则每次做视频都要从零调试，且效果难以复现。这是从产品能力与工作流结构作出的推断，尚无用户抱怨原文。
+  pain_en: 'The public description shows 662 code-only video skills plus reverse prompt extraction, pointing
+    to a pain of prompts and code not transferring across models: users must rewrite prompts per model
+    and iterate by trial and error to get runnable scripts. Left unsolved, every video task restarts from
+    zero debugging and results are hard to reproduce. This is inferred from product capability and workflow
+    structure, not from user complaints.'
+  current_alternative: 当前替代方式是用户自行在各模型对话中手写提示词、从零编写视频生成代码，或零散收集开源提示词与脚本；公开材料未说明这些替代方式的具体使用规模。
+  current_alternative_en: The current alternative is hand-writing prompts in each model's chat, coding
+    video generation from scratch, or collecting scattered open-source prompts and scripts; public materials
+    do not quantify how widely these are used.
+  usage_reason: 推断：相较逐模型手写提示词，该库按 10 大分类提供可直接调用的技能与零依赖本地脚本，用户按分类选取即可拿到可运行代码，省去为每个模型重写提示词和从零调试的步骤；需要跨模型复用同一视频效果的开发者会在这种场景下选择它。
+  usage_reason_en: 'Inference: compared with hand-writing prompts per model, the library offers directly
+    callable skills in 10 categories plus zero-dependency local scripts, so a user picks a category and
+    gets runnable code, skipping per-model prompt rewriting and from-scratch debugging; developers who
+    need to reuse one video effect across models would choose it in that situation.'

@@ -40,3 +40,46 @@
   usage_reason_en: 'Inference: if Pickle can answer localized questions in one entry point, users can
     reduce switching among apps and manually filtering information; million-scale daily use shows scale,
     not retention or payment.'
+- id: req-full-pickle-ai-assistant-surpasses-12-million-daily-users-in-sout-2026-12-16
+  project_slug: pickle-ai-assistant-surpasses-12-million-daily-users-in-sout
+  level: full
+  reviewed_at: '2026-12-16T10:34:25Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 标题声称韩国日活超120万，但证据链中无一条指向该产品：维基消歧页、美国二手时尚租赁站 Pickle、通用AI定义页与搜索覆盖查询均不能说明用户任务、痛点或旧替代，需求结构无法还原。
+    evidence_ids:
+    - ev-8474a8b0b7b717b6
+    - ev-e7b1a172aaecf4ba
+    - ev-034db04d2ed22568
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Pickle 官方产品页或韩国应用商店（App Store/Google Play）页面，核验其输入类型、交付形式、定价与用户评价。
+  market: ''
+  job: 韩国普通用户在手机端遇到日常问题或信息查询时，向 Pickle 提交问题并获取回答。
+  job_en: Ordinary users in South Korea open Pickle on mobile when they have an everyday question or information
+    request and receive an answer.
+  pain: 公开材料未给出任何用户痛点证据：没有用户反馈、抱怨或使用行为说明韩国用户为何需要另一个问答入口，也没有说明现有搜索或聊天助手在本地语言、本地服务上具体哪里不足。
+  pain_en: 'No public evidence documents a user pain: there is no user feedback, complaint, or usage behavior
+    explaining why South Korean users need another Q&A entry point, nor what specifically fails in existing
+    search or chat assistants for local language or local services.'
+  current_alternative: 韩国用户可用通用搜索、通用聊天助手或本地应用分别完成查询；材料未说明这些替代方式在哪些具体任务上失效。
+  current_alternative_en: South Korean users can use general search, general chat assistants, or local
+    apps to complete queries; the material does not show which concrete tasks these alternatives fail
+    at.
+  usage_reason: 无法给出有依据的选择理由：现有证据中没有任何一条描述 Pickle 的输入类型、交付形式或相较旧做法的具体改进，因此无法说明哪类用户会在什么情况下选择它。
+  usage_reason_en: 'No grounded reason to choose it can be given: no evidence describes Pickle''s input
+    types, delivery format, or any concrete improvement over the old approach, so it is impossible to
+    say which users would pick it and when.'

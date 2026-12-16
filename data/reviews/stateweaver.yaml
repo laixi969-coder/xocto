@@ -42,3 +42,47 @@
   usage_reason_en: 'Inference: if multi-agent coordination explicitly manages story-state transitions,
     teams can cut the step of regenerating shots and patching by hand, so teams producing multi-shot short
     dramas or ads would try it.'
+- id: req-full-stateweaver-2026-12-16
+  project_slug: stateweaver
+  level: full
+  reviewed_at: '2026-12-16T10:35:26Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决长视频生成中角色与场景状态跨镜头保持一致的需求，痛点是状态漂移导致反复重生成；这是基于产品说明的工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-60f549e121e491bc
+    - ev-2a6b43a852ec2bec
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从163升至164，说明社区关注度存在，但无用户反馈、客户案例或部署记录证明目标团队实际采用并持续使用。
+    evidence_ids:
+    - ev-60f549e121e491bc
+    - ev-2a6b43a852ec2bec
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费主体；推断买方可能是短剧、广告或动画制作团队，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-60f549e121e491bc
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明生成结果的稳定性、人工需确认到哪一步，以及是否依赖特定视频模型，交付确定性尚缺公开证据。
+    evidence_ids:
+    - ev-60f549e121e491bc
+  next_validation: 收集该开源仓库的说明文档与示例输出，确认多智能体协调的具体流程、依赖的视频模型和生成结果的稳定性。
+  market: ''
+  job: 影视或动画制作团队在生成多镜头长视频时，需要让角色外观、服装和场景状态在镜头之间保持一致，以完成可用的连续叙事片段。
+  job_en: Film or animation production teams generating multi-shot long videos need character appearance,
+    costumes and scene states to stay consistent across shots so the sequence remains usable.
+  pain: 长视频逐镜头生成时，角色和场景状态容易漂移，团队需要反复重生成或手工修补，返工成本高。
+  pain_en: When generating long videos shot by shot, character and scene states drift easily, forcing
+    teams to regenerate repeatedly or patch manually at high rework cost.
+  current_alternative: 逐镜头生成后人工挑选和修补，或用参考图、提示词约束保持一致性。
+  current_alternative_en: Generating shot by shot and then manually selecting and patching, or using reference
+    images and prompts to constrain consistency.
+  usage_reason: 推断：若多智能体协调能显式管理故事状态转换，团队可减少逐镜头重生成和手工修补这一步，因此制作多镜头短剧或广告的团队会尝试它。
+  usage_reason_en: 'Inference: if multi-agent coordination explicitly manages story-state transitions,
+    teams can cut the step of regenerating shots and patching by hand, so teams producing multi-shot short
+    dramas or ads would try it.'

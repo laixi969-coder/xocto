@@ -116,3 +116,52 @@
   usage_reason: 用户要完成的任务是：3D 建模师、CAD 工程师、3D 打印工程师；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: 3D modeler, CAD engineer, 3D printing engineer Public materials do not
     yet explain why users choose this product over their existing approach.'
+- id: req-full-mesh-repair-mcp-2026-12-16
+  project_slug: mesh-repair-mcp
+  level: full
+  reviewed_at: '2026-12-16T10:33:16Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是 3D 网格在打印或下游导入前的拓扑缺陷排查与修复需求；公开说明列出非流形边、法线翻转、面片穿插等具体缺陷及扫描、预览、撤销的交付闭环，结构推理认为不修复会导致切片失败或返工，痛点刚性成立，但缺用户反馈与量化代价。
+    evidence_ids:
+    - ev-9d2c1513e73c2cf7
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库收藏数从 67 增至 123，说明开发者社区持续关注；但收藏只属关注度，不能证明目标建模师或打印工程师已持续采用，也缺少 issue、讨论或用户评价说明强场景。
+    evidence_ids:
+    - ev-9d2c1513e73c2cf7
+    - ev-e530eabd2e48c784
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或收入路径；作为开源本地 MCP 服务器，可能的付费方是个人开发者或工作室，但这是判断而非已验证事实，缺少商业证据。
+    evidence_ids:
+    - ev-9d2c1513e73c2cf7
+  - gate: truth
+    status: insufficient
+    reason: 公开说明承诺扫描、预览修复与撤销，但缺少可复现的修复结果、对复杂网格的稳定性证据，以及 AI 代理自动修改网格时的人工确认与安全边界说明。
+    evidence_ids:
+    - ev-9d2c1513e73c2cf7
+  next_validation: 追踪该 公开代码仓库 仓库的 issue、discussion 与 README 更新，收集用户报告的网格修复场景、修复前后结果与失败案例，以核验持续使用与交付确定性。
+  market: ''
+  job: 3D 建模师或 3D 打印工程师在把 Blender、STL 或 OBJ 网格送去切片打印或导入下游流程前，需要排查非流形边、法线翻转、面片穿插等拓扑缺陷，并交付一份可用的干净网格文件。
+  job_en: A 3D modeler or 3D printing engineer, before sending a Blender, STL, or OBJ mesh to slicing
+    or a downstream pipeline, must inspect for non-manifold edges, flipped normals, and intersecting faces,
+    then deliver a clean, usable mesh file.
+  pain: 公开产品说明显示网格缺陷需要逐项排查与修复；结构推理认为，若不处理，切片或下游导入可能失败、打印出错或需要返工，而手工在 Blender 中逐项检查与修复是重复且易漏的负担。公开材料未给出缺陷发生频率或返工代价的量化数据。
+  pain_en: The public product description shows mesh defects must be inspected and fixed item by item;
+    structural inference is that leaving them unsolved can break slicing or downstream import, cause print
+    failures, or force rework, while manual inspection and repair in Blender is repetitive and error-prone.
+    Public materials give no quantified frequency or rework cost.
+  current_alternative: 公开材料未直接描述用户现有做法；结构推理认为当前替代是 Blender 内置的网格检查与修复工具、3D 打印切片软件的自动修复，或手工逐项排查。
+  current_alternative_en: Public materials do not directly describe current user practice; structural
+    inference is that alternatives are Blender's built-in mesh inspection and repair tools, slicer auto-repair,
+    or manual item-by-item inspection.
+  usage_reason: 推断：相较在 Blender 中手工逐项检查，该 MCP 服务器让 AI 代理自动扫描网格、列出问题并预览修复，且支持撤销，从而减少逐项排查与试错修复的步骤；需要批量或频繁处理
+    STL/OBJ 网格的用户会在送打印或导入前选择它。公开材料尚无用户反馈证实这一动机。
+  usage_reason_en: 'Inference: compared with manual item-by-item inspection in Blender, the MCP server
+    lets an AI agent scan meshes, list issues, and preview fixes with undo, reducing step-by-step inspection
+    and trial-and-error repair; users handling STL/OBJ meshes frequently or in batches would choose it
+    before printing or import. Public materials contain no user feedback confirming this motive.'

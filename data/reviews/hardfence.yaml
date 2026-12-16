@@ -40,3 +40,51 @@
   usage_reason_en: 'Inference: compared with manual review, hardfence blocks out-of-scope actions with
     deterministic rules before the agent acts and compresses schemas through a proxy, reducing context
     overhead and rollback; teams needing auditable agent behavior would choose it.'
+- id: req-full-hardfence-2026-12-16
+  project_slug: hardfence
+  level: full
+  reviewed_at: '2026-12-16T10:32:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决编码代理接入多 MCP 服务器时 schema 占用上下文过大与越权、非原子编辑的风险；旧替代是手动精简配置和人工审查 diff。项目说明给出确定性护栏与代理压缩的具体动作，属工作流结构推理。
+    evidence_ids:
+    - ev-2230e582dce4b9c8
+    - ev-15e6d173ad15ddf8
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 47 增至 48，仅反映关注度；缺少 issue、讨论或团队采用案例，无法说明开发者已形成使用共识或持续采用。
+    evidence_ids:
+    - ev-2230e582dce4b9c8
+    - ev-15e6d173ad15ddf8
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径；买方可能是开发团队或 MCP 托管方，这是判断而非已验证事实，存在仅靠关注度而无付费路径的风险。
+    evidence_ids:
+    - ev-2230e582dce4b9c8
+  - gate: truth
+    status: insufficient
+    reason: 99.6% 的 schema token 降幅与 50 服务器基准均为项目自述，缺少独立复现；护栏拦截规则在真实代理工作流中的确定性交付也未被验证。
+    evidence_ids:
+    - ev-2230e582dce4b9c8
+    - ev-15e6d173ad15ddf8
+  next_validation: 收集 hardfence 仓库 issue 或讨论中开发者对护栏拦截与 token 压缩效果的实际反馈，或第三方复现其 50 服务器基准测试的结果。
+  market: ''
+  job: 开发团队在让 Claude Code、Cursor 等编码代理接入多个 MCP 服务器时，需要压缩工具 schema 的上下文占用，并阻止代理执行越权或非原子编辑。
+  job_en: Development teams connecting coding agents like Claude Code and Cursor to multiple MCP servers
+    need to shrink tool-schema context usage and stop agents from making out-of-scope or non-atomic edits.
+  pain: 公开项目说明显示 MCP 服务器越多，工具 schema 占用的上下文 token 越大，且代理存在越权调用与非原子编辑风险；项目自述 50 服务器基准中 schema token 可降
+    99.6%，但该数字为自述，痛点强度仍属结构推理。
+  pain_en: The project description states that more MCP servers mean larger tool-schema context and risks
+    of out-of-scope calls and non-atomic edits; it self-reports a 99.6% schema-token reduction in a 50-server
+    benchmark, but this figure is self-reported and pain intensity remains a structural inference.
+  current_alternative: 开发者手动精简 MCP 配置、限制代理权限，或在提交前人工审查 diff 并事后回滚。
+  current_alternative_en: Developers manually trim MCP configs, restrict agent permissions, or review
+    diffs before committing and roll back afterward.
+  usage_reason: 推断：相比人工审查和事后回滚，hardfence 在代理调用前以确定性规则拦截越权操作，并通过 stdio 代理压缩 schema，减少上下文开销和回滚负担；需要审计代理行为的团队会因此选择它。
+  usage_reason_en: 'Inference: compared with manual review and rollback, hardfence blocks out-of-scope
+    actions with deterministic rules before the agent acts and compresses schemas through a stdio proxy,
+    reducing context overhead and rollback burden; teams needing auditable agent behavior would choose
+    it.'

@@ -119,3 +119,51 @@
   usage_reason: 用户要完成的任务是：IT 运维负责人、安全合规专员；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: IT ops lead, security and compliance specialist Public materials do not
     yet explain why users choose this product over their existing approach.'
+- id: req-full-muster-2-2026-12-16
+  project_slug: muster-2
+  level: full
+  reviewed_at: '2026-12-16T10:33:38Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决企业接入多个 Agent 后权限、审批与审计缺少统一管控的需求，痛点在于合规留痕与人工确认不可缺；公开材料给出注册、策略网关、审批、trace 与审计日志的完整闭环，属工作流结构推理，尚无用户抱怨或事故证据。
+    evidence_ids:
+    - ev-b94285212bed2a11
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从 234 升至 357 说明开发者关注在增长，但收藏属关注度而非采用；公开材料没有部署案例、issue 或 discussion 显示目标 IT 运维与合规人员实际使用。
+    evidence_ids:
+    - ev-e2162eb9bde35aac
+    - ev-b94285212bed2a11
+  - gate: model
+    status: insufficient
+    reason: 开源自托管项目未披露定价、支持合同或付费主体；推断钱可能来自企业自建后的商业支持或托管服务，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-b94285212bed2a11
+  - gate: truth
+    status: insufficient
+    reason: 产品说明列出审批与审计能力，但缺少部署文档、可复现运行记录或安全边界说明，无法核验关键操作是否确实由人工审批确认、审计日志是否完整可查。
+    evidence_ids:
+    - ev-b94285212bed2a11
+  next_validation: 追踪 muster 仓库的部署文档、issue 与 discussion，确认是否有企业公开描述其自托管部署、替代的旧流程及审批与审计的实际运行情况。
+  market: ''
+  job: 企业 IT 运维负责人在飞书、企微、钉钉或 SSO 环境下接入多个 Agent 时，需要登记 Agent、配置策略网关、走审批流并留存审计日志，最终交付一套可自托管的 Agent 控制台。
+  job_en: An enterprise IT ops lead onboarding multiple agents under Feishu, WeCom, DingTalk or SSO must
+    register agents, configure a policy gateway, route approvals and retain audit logs, delivering a self-hosted
+    agent control plane.
+  pain: 公开材料显示产品内置策略网关、审批、trace 与审计日志，说明其针对的是 Agent 上线后权限与操作缺少统一管控、合规审计难以留痕的痛点；这是从功能结构反推的痛点，尚无用户抱怨或事故记录佐证。
+  pain_en: The listed policy gateway, approvals, traces and audit log indicate the pain is uncontrolled
+    agent permissions and missing audit trails after agents go live; this is inferred from product structure,
+    with no user complaints or incident records yet.
+  current_alternative: 公开材料把腾讯 WorkBuddy 与 Microsoft Agent 365 列为替代对象，即采用厂商托管方案；自建方案则需自行拼装注册、审批与日志组件，但材料未描述用户实际如何绕过。
+  current_alternative_en: Public materials name Tencent WorkBuddy and Microsoft Agent 365 as the alternatives,
+    i.e. vendor-hosted suites; a self-built route would require assembling registry, approval and logging
+    components, though the actual workaround is not described.
+  usage_reason: 推断：相较托管方案，自托管控制台让 IT 运维在自有环境内完成 Agent 注册、策略网关与审批留痕，减少把 Agent 权限与审计数据交给外部厂商这一步，因此受数据驻留或合规约束的企业会在
+    Agent 数量增多时选择它。
+  usage_reason_en: 'Inference: versus hosted suites, a self-hosted control plane lets IT ops register
+    agents, enforce policy and retain approvals inside their own environment, removing the step of handing
+    agent permissions and audit data to an outside vendor, so firms with data-residency or compliance
+    constraints would choose it as agent count grows.'

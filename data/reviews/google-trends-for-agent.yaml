@@ -121,3 +121,55 @@
   usage_reason: 用户要完成的任务是：AI agent 开发者、全栈工程师；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: AI agent developer, Full-stack engineer Public materials do not yet explain
     why users choose this product over their existing approach.'
+- id: req-full-google-trends-for-agent-2026-12-16
+  project_slug: google-trends-for-agent
+  level: full
+  reviewed_at: '2026-12-16T10:32:05Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 agent 自动化选题/投放时拿不到绝对搜索量的问题：pytrends 只给 0–100 相对指数且易失效，agent 无法直接比较关键词量级。公开说明已给出输入（关键词）、动作（59
+      锚点校准）、交付（绝对日搜索量，CLI/MCP），属工作流结构推理；校准精度与痛点频率尚无用户证据。
+    evidence_ids:
+    - ev-badb0aeded9a607b
+    - ev-d6948e7688aa5b71
+  - gate: consensus
+    status: insufficient
+    reason: 仓库 star 从 317 升至 679 说明开发者社区持续关注，但 star 只反映关注度，不能证明目标用户已把它留在工作流；缺少 issue、discussion 或用户反馈说明谁在何种场景实际调用。
+    evidence_ids:
+    - ev-badb0aeded9a607b
+    - ev-d6948e7688aa5b71
+  - gate: model
+    status: insufficient
+    reason: 项目为 MIT 开源，公开材料未显示定价、付费主体或商业路径；可能靠 to B 托管/API 或 to VC 叙事，但这是判断而非已验证事实，缺少付费与单位经济证据。
+    evidence_ids:
+    - ev-d6948e7688aa5b71
+  - gate: truth
+    status: insufficient
+    reason: 59 个 Google Ads 锚点校准的精度、Google Trends 接口稳定性与失效时的降级行为均无公开可复现验证；交付能否确定性发生、以及校准误差的人工边界尚未说明。
+    evidence_ids:
+    - ev-badb0aeded9a607b
+  next_validation: 追踪该项目仓库的 issue 与 discussion，以及 README 中的校准精度说明和 MCP 部署文档，确认实际调用场景与校准误差边界。
+  market: ''
+  job: 构建内容选题或投放自动化流程的 AI agent 开发者，在 agent 需要按关键词获取日搜索量以决定写什么、投什么时，通过 CLI 或 MCP 调用该工具，把关键词列表转成可比较的绝对搜索量数值。
+  job_en: An AI agent developer building content-selection or ad-buying automation needs per-keyword daily
+    search volume inside the agent loop; the tool is called via CLI or MCP to turn a keyword list into
+    comparable absolute volume numbers.
+  pain: 公开材料称旧做法依赖 pytrends 抓取 Google Trends，接口频繁失效且只返回 0–100 相对指数，agent 无法直接据此比较不同关键词的绝对量级；这是产品说明中的痛点陈述，尚无用户抱怨或
+    issue 佐证其发生频率与代价。
+  pain_en: Public materials state that the old approach relies on pytrends scraping Google Trends, which
+    breaks frequently and returns only a 0–100 relative index, so an agent cannot compare absolute magnitudes
+    across keywords; this is the product's own pain claim, not yet corroborated by user complaints or
+    issues.
+  current_alternative: pytrends 抓取 Google Trends 相对指数，或人工在 Google Ads 关键词规划工具中逐个查询绝对量；公开材料未展示用户实际采用哪种替代及切换行为。
+  current_alternative_en: Scraping Google Trends relative indices via pytrends, or manually querying absolute
+    volumes one keyword at a time in Google Ads Keyword Planner; public materials do not show which alternative
+    users actually use or any switching behavior.
+  usage_reason: 推断：相较 pytrends 只给相对指数、需人工换算或另开 Ads 后台，该工具用 59 个 Google Ads 锚点校准后直接输出绝对日搜索量，并以 MCP 形式接入
+    agent，省去人工换算与逐词查询这一步；因此需要 agent 自主做关键词量级比较的开发者会在自动化选题或投放流程中选用它。
+  usage_reason_en: 'Inference: versus pytrends'' relative-only index (requiring manual conversion or a
+    separate Ads lookup), the tool calibrates against 59 Google Ads anchors and returns absolute daily
+    volume directly over MCP, removing the manual conversion and per-keyword lookup step; developers whose
+    agents must compare keyword magnitudes autonomously would pick it for content or ad automation.'

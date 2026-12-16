@@ -42,3 +42,51 @@
   usage_reason_en: More than 3 million paying users shows paid scale for the membership card, but the
     material does not disclose which burden AI reduces or which verifiable result it improves, so it cannot
     establish why users choose it or whether AI is part of the reason.
+- id: req-full-独家美团医药健康会员卡付费用户超300万-2026-12-16
+  project_slug: 独家美团医药健康会员卡付费用户超300万
+  level: full
+  reviewed_at: '2026-12-16T10:36:31Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决消费者在美团购药与健康服务时判断会员权益是否值得付费、商家设计权益拉动复购的需求；痛点是单次支出高、复购频繁而缺少可预期长期优惠。付费用户超300万是公开事实，说明已有付费行为；但AI在其中的具体动作未披露，价值判断主要基于工作流结构推理。
+    evidence_ids:
+    - ev-6b004b7ebe6c3be9
+  - gate: consensus
+    status: supported
+    reason: 付费用户超过300万是公开的付费规模信号，说明消费者已实际为会员卡付费，强场景成立；但材料未说明用户为何购买、是否因AI功能购买，也未提供续费或持续使用证据，共识强度仅到付费规模一层。
+    evidence_ids:
+    - ev-6b004b7ebe6c3be9
+  - gate: model
+    status: insufficient
+    reason: 材料未披露会员卡定价、权益成本、付费路径或AI投入，无法判断收入结构与交付成本；从结构推理看，钱可能来自消费者会员费与商家权益合作，但这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-6b004b7ebe6c3be9
+  - gate: truth
+    status: insufficient
+    reason: 未说明AI是否参与权益匹配、用药提醒或履约，也未说明人工确认边界，无法核对承诺能否确定性交付；付费用户规模不能替代对交付内容的核验。
+    evidence_ids:
+    - ev-6b004b7ebe6c3be9
+  next_validation: 查找美团医药健康会员卡的官方权益说明页或美团官方公告，核验会员卡定价、权益内容，以及AI是否参与权益匹配、用药提醒或复购运营。
+  market: ''
+  job: 消费者在美团购买药品或健康服务时，面对会员卡权益说明，需要判断是否付费购买会员卡以降低后续购药与健康服务支出；医药健康商家则需设计会员权益并管理付费用户以拉动复购。
+  job_en: Consumers buying medicines or health services on Meituan must judge whether a paid membership
+    card's benefits are worth the fee to lower their ongoing health spending; pharmacy and health-service
+    merchants must design benefits and manage paying members to drive repeat purchases.
+  pain: 公开材料只披露付费用户超300万，未说明消费者在购药或健康服务中的具体痛点，也未说明AI替代了哪一步人工流程；从结构推理看，痛点是药品与健康服务单次支出高、复购频繁，消费者缺少可预期的长期优惠，商家缺少稳定的复购运营抓手。
+  pain_en: The public material reports only more than 3 million paying users and does not identify a concrete
+    consumer pain point or which manual step AI replaces; by structural inference, the pain is high per-transaction
+    spending and frequent repeat purchases, with consumers lacking predictable long-term discounts and
+    merchants lacking a stable repeat-purchase lever.
+  current_alternative: 消费者可直接在美团按次购买药品或健康服务，商家也可用普通优惠券、满减或会员折扣运营复购；材料未说明该会员卡相较这些做法的差异。
+  current_alternative_en: Consumers can buy medicines or health services per transaction on Meituan, and
+    merchants can use ordinary coupons, spend thresholds, or member discounts to drive repeat purchases;
+    the material does not explain how this card differs.
+  usage_reason: 推断：相较按次购买或零散优惠券，会员卡把多次购药与健康服务的优惠打包为一次性付费权益，消费者在预期高频复购时选择它以减少逐次比价与领券的负担；商家则借付费会员锁定复购人群。付费用户超300万是规模事实，但材料未披露AI具体减少哪一步负担，因此AI是否构成使用理由仍属推断。
+  usage_reason_en: 'Inference: compared with per-transaction buying or scattered coupons, the card bundles
+    discounts for repeated medicine and health-service purchases into one paid benefit, so consumers expecting
+    frequent repeat purchases choose it to avoid per-order price comparison and coupon collection, while
+    merchants use paid membership to lock in repeat buyers. The 3 million paying users is a scale fact,
+    but the material does not disclose which burden AI reduces, so whether AI is part of '

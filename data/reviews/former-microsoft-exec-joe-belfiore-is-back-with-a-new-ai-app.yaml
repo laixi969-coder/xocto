@@ -41,3 +41,48 @@
   usage_reason_en: 'Inference: Galileo pulls multi-platform chats into one base so users can query old
     conversations directly, removing the step of searching each platform and re-describing context; heavy
     multi-tool users would choose it when reusing past discussions.'
+- id: req-full-former-microsoft-exec-joe-belfiore-is-back-with-a-new-ai-app-2026-12-16
+  project_slug: former-microsoft-exec-joe-belfiore-is-back-with-a-new-ai-app
+  level: full
+  reviewed_at: '2026-12-16T10:31:30Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多平台 AI 对话分散、旧上下文难找回的需求，用户需跨平台回查并复用历史讨论，痛点具体；此为基于产品说明的工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-11f6278054184c41
+  - gate: consensus
+    status: insufficient
+    reason: 公开测试版刚上线，仅有媒体报道与市场检索覆盖，缺少用户采用、留存或复用的公开证据，共识强度未知。
+    evidence_ids:
+    - ev-11f6278054184c41
+    - ev-68959ef17e8c1848
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与付费路径，个人订阅或团队知识库均属推断，买方与收费方式尚未核验。
+    evidence_ids:
+    - ev-11f6278054184c41
+  - gate: truth
+    status: insufficient
+    reason: 跨平台导入方式、权限边界与数据安全未公开，能否稳定接入各平台对话并确定性交付仍待核验。
+    evidence_ids:
+    - ev-11f6278054184c41
+  next_validation: 收集 Galileo 官方产品页或文档，核验其跨平台对话导入方式、权限边界与收费模式。
+  market: ''
+  job: 同时使用 ChatGPT、Claude、Copilot、Gemini 等多个 AI 聊天工具的个人用户，在需要找回此前在某个平台讨论过的结论或资料时，要把散落在各平台的对话汇总成可查询的信息库，并直接对历史内容提问。
+  job_en: Individuals who use several AI chat tools at once, when they need to recover a conclusion or
+    piece of material discussed earlier on one platform, must consolidate conversations scattered across
+    platforms into a queryable base and ask questions against it.
+  pain: 对话分散在不同平台，用户记不清内容在哪、也无法跨平台检索，只能逐个平台翻找或重新提问，旧上下文难以复用，重复描述背景造成负担。
+  pain_en: Conversations are scattered across platforms; users cannot recall where content lives or search
+    across them, so they dig platform by platform or re-ask, and prior context is hard to reuse, forcing
+    repeated re-description of background.
+  current_alternative: 目前用户依赖各平台自带的会话搜索、手动复制粘贴到笔记工具，或干脆重新提问来绕过，缺少跨平台的统一归档与检索。
+  current_alternative_en: Users currently rely on each platform's built-in conversation search, manual
+    copy-paste into note tools, or simply re-asking, with no unified cross-platform archive or retrieval.
+  usage_reason: 推断：Galileo 把多平台聊天接入同一信息库，用户可直接提问调取旧对话，省去逐个平台翻找和重新描述背景的步骤，因此重度多工具使用者在需要复用历史讨论时会选择它。
+  usage_reason_en: 'Inference: Galileo pulls multi-platform chats into one base so users can query old
+    conversations directly, removing the step of searching each platform and re-describing context; heavy
+    multi-tool users would choose it when reusing past discussions.'

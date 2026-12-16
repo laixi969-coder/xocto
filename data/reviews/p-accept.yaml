@@ -78,3 +78,51 @@
   usage_reason: 用户要完成的任务是：AI 研究者、博士生；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: AI Researchers, PhD Students Public materials do not yet explain why
     users choose this product over their existing approach.'
+- id: req-full-p-accept-2026-12-16
+  project_slug: p-accept
+  level: full
+  reviewed_at: '2026-12-16T10:34:13Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决投稿前判断录用概率与贡献段定位的需求，痛点是缺少校准参照、投错会浪费一轮周期；公开仓库说明已给出输入（摘要与贡献描述）、动作（盲评锚定排名）与交付（概率与定位建议），旧替代为导师同门口头评审与自评，属工作流结构推理。
+    evidence_ids:
+    - ev-3083d8b09fbeae76
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏从 959 增至 1,209，说明社区关注度上升，但收藏与关注只属规模信号，公开材料没有用户评价、issue 讨论或案例说明研究者是否在投稿流程中持续使用，也未说明卡在感知、场景还是利益环节。
+    evidence_ids:
+    - ev-3083d8b09fbeae76
+    - ev-41e311fed6942ae8
+  - gate: model
+    status: insufficient
+    reason: 公开材料未给出定价页、付费主体或采购路径；按产品形态推断可能来自研究者个人自付或实验室经费，但这是判断而非已验证事实，缺少收入与单位经济证据。
+    evidence_ids:
+    - ev-3083d8b09fbeae76
+  - gate: truth
+    status: insufficient
+    reason: 产品承诺“校准录用概率”，但公开材料未提供校准方法、基准数据或可复现的准确率结果，也未说明概率输出的人工边界与免责声明，交付确定性尚缺公开证据。
+    evidence_ids:
+    - ev-3083d8b09fbeae76
+  next_validation: 追踪 P-Accept 仓库的 issue、discussion 与 README 更新，确认是否公开校准方法、准确率基准或用户反馈案例，以核验概率输出的交付确定性。
+  market: ''
+  job: AI 研究者或博士生在向 ICLR、NeurIPS、ICML 等顶会投稿前，把论文摘要与贡献描述输入本地 Web GUI 或 Agent Skill，判断录用概率、选择投哪个会并改写贡献段。
+  job_en: AI researchers and PhD students, before submitting to ICLR/NeurIPS/ICML, feed the abstract and
+    contribution statement into a local Web GUI or Agent Skill to estimate acceptance odds, pick a venue,
+    and rewrite the contribution paragraph.
+  pain: 投稿决策缺少可参照的校准信号：录用概率只能靠导师、同门和自评猜测，贡献段定位是否契合会议口味也无从核对，投错会或定位偏差会浪费一整轮投稿周期。
+  pain_en: 'Submission decisions lack a calibrated reference: acceptance odds are guessed from advisors,
+    labmates and self-assessment, and whether the contribution framing fits a venue''s taste cannot be
+    checked, so a wrong venue or mispositioning wastes a full submission cycle.'
+  current_alternative: 公开材料未直接描述旧流程；从产品定位推断，现有替代是导师与同门口头评审、自评录用概率、参考往届录用论文与 OpenReview 评审意见，以及通用大模型对话式改稿。
+  current_alternative_en: Public materials do not describe the old workflow directly; inferred from positioning,
+    alternatives are verbal review from advisors and labmates, self-estimated acceptance odds, reading
+    past accepted papers and OpenReview reviews, and generic LLM chat for rewriting.
+  usage_reason: 推断：相较口头评审与通用大模型对话，产品用盲评锚定排名把摘要与贡献段对照同类论文给出可核对的概率与定位建议，省去人工翻找往届论文和反复口头征询的步骤，因此投稿前需要快速判断投哪个会、贡献段怎么改的研究者会选择它。
+  usage_reason_en: 'Inference: versus verbal review and generic LLM chat, the product uses blind peer-anchored
+    ranking to compare the abstract and contribution statement against similar papers and return a checkable
+    probability and positioning suggestion, removing the step of manually scanning past papers and repeatedly
+    asking colleagues, so researchers deciding venue and contribution framing before a deadline would
+    choose it.'

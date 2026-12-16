@@ -40,3 +40,47 @@
   usage_reason_en: 'Inference: compared with digging through data alone, the assistant consolidates horse,
     jockey and track information into one Q&A, lowering the information barrier for first-time bettors,
     so the platform places it before wagering on peak day.'
+- id: req-full-how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-2026-12-16
+  project_slug: how-churchill-downs-prepared-paddock-pro-for-derby-scale-on
+  level: full
+  reviewed_at: '2026-12-16T10:32:17Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决低频投注者在德比日下注前看不懂赛马信息、缺少即时提问渠道的痛点，旧做法是自行翻查资料或问熟人；此为基于产品说明的工作流结构推理，非用户采用证据。
+    evidence_ids:
+    - ev-0beebb365ba73011
+  - gate: consensus
+    status: insufficient
+    reason: 材料只说明平台为高峰流量做了容量与准确性准备，未披露玩家实际使用量、留存或下注转化，无法判断是否形成持续采用。
+    evidence_ids:
+    - ev-dee93a228a5687ce
+  - gate: model
+    status: insufficient
+    reason: 助手由 Churchill Downs 自建并服务自有投注用户，收入可能来自投注抽成，这是推断而非已披露事实；公开材料未见定价或付费路径。
+    evidence_ids:
+    - ev-0beebb365ba73011
+  - gate: truth
+    status: insufficient
+    reason: 材料提到以标准答案和模拟玩家做评估，但未披露回答准确性结果，也未说明投注建议的合规与人工边界如何划定。
+    evidence_ids:
+    - ev-dee93a228a5687ce
+  next_validation: 追踪 Paddock PRO 的官网定价、客户案例、公开部署文档及 issue/discussion。
+  market: ''
+  job: 德比日大量一年只下注一次的 TwinSpires 玩家，在下注前打开 Paddock PRO，就马匹、骑师和赛道状况提问，并借它梳理投注思路，决定是否下注、如何下注。
+  job_en: On Derby day, many once-a-year TwinSpires bettors open Paddock PRO before wagering to ask about
+    horses, jockeys and track conditions and to think through wagers before deciding whether and how to
+    bet.
+  pain: 公开材料指出这些玩家多为当年首次下注，面对密集的赛马信息难以消化，下注前缺少可即时提问的渠道；不解决则可能因看不懂而放弃下注。
+  pain_en: Public material notes many of these players are placing their first wager of the year and face
+    dense racing information with no instant place to ask questions; unresolved, they may abandon wagering.
+  current_alternative: 自行浏览赛马资料与赔率页面，或依赖论坛、熟人经验；信息分散，开赛前难以消化。
+  current_alternative_en: Browsing racing data and odds pages on their own, or relying on forums and acquaintances;
+    information is scattered and hard to digest before post time.
+  usage_reason: 推断：相较自行翻查资料，助手把马匹、骑师和赛道信息集中到一次问答中，减少逐页查找与比对这一步，让首次下注者在开赛前得到可核对的答案，因此平台把它放在下注前环节。
+  usage_reason_en: 'Inference: compared with digging through data alone, the assistant consolidates horse,
+    jockey and track information into one Q&A, removing the step of paging through and cross-checking
+    sources so first-time bettors get checkable answers before post time, which is why the platform places
+    it before wagering.'
