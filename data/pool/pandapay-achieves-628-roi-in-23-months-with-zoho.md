@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiggFBVV95cUxNOWljTC1UN3Ns
 summary: PandaPay achieves 628% ROI in 2.3 months with Zoho Portal ERP
 first_seen: '2026-12-15T16:03:05Z'
 last_seen: '2026-12-15T16:03:05Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

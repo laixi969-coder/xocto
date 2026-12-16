@@ -1,0 +1,46 @@
+- id: req-initial-harbor-2-2026-12-16
+  project_slug: harbor-2
+  level: initial
+  reviewed_at: '2026-12-16T09:51:35Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决编码代理跨会话失忆和越界操作的问题，旧替代是重复说明与人工审查。
+    evidence_ids:
+    - ev-520098075f9df36c
+    - ev-d8059e51c05ca19d
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星标和少量增长，缺少团队采用、反馈或重复使用证据。
+    evidence_ids:
+    - ev-520098075f9df36c
+    - ev-d8059e51c05ca19d
+  - gate: model
+    status: insufficient
+    reason: 公开材料未说明收费、部署方式或买方；开源项目可能由开发团队自用。
+    evidence_ids:
+    - ev-520098075f9df36c
+    - ev-d8059e51c05ca19d
+  - gate: truth
+    status: insufficient
+    reason: 记忆保存范围、防护栏拦截规则和人工确认边界尚未核验。
+    evidence_ids:
+    - ev-520098075f9df36c
+    - ev-d8059e51c05ca19d
+  next_validation: 收集 harbor 官方文档中的记忆保存范围、防护栏规则和代理操作拦截示例。
+  market: ''
+  job: 开发团队在编码代理跨会话修改代码时，保存必要上下文并限制代理操作，避免重复说明和越界修改。
+  job_en: Development teams retain necessary context and constrain coding-agent actions across sessions,
+    avoiding repeated instructions and out-of-scope edits.
+  pain: 代理缺少持续上下文会重复犯错，操作边界不清又可能改动不该改的文件。
+  pain_en: Agents without persistent context repeat mistakes, and unclear action boundaries can lead to
+    edits in files they should not touch.
+  current_alternative: 开发者每次重新粘贴项目说明，或依靠人工审查代理改动。
+  current_alternative_en: Developers re-paste project instructions each time or rely on manual review
+    of agent changes.
+  usage_reason: 推断：harbor 把上下文保存和操作限制放在代理执行环节，减少重复交代项目背景及事后逐项拦截越界改动；需要持续使用编码代理的团队可能选择它。
+  usage_reason_en: 'Inference: harbor places context retention and action limits in the agent execution
+    step, reducing repeated project briefings and after-the-fact blocking of out-of-scope edits; teams
+    using coding agents continuously may choose it.'

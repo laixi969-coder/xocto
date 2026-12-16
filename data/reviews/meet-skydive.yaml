@@ -1,0 +1,42 @@
+- id: req-initial-meet-skydive-2026-12-16
+  project_slug: meet-skydive
+  level: initial
+  reviewed_at: '2026-12-15T16:02:57Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决跨桌面应用重复操作的问题，痛点具体；但实际可完成的任务范围和可靠性仍待核验。
+    evidence_ids:
+    - ev-8c453367b8625784
+  - gate: consensus
+    status: insufficient
+    reason: 只有官方发布说明，没有用户采用、使用频率或反馈，尚不能判断是否形成使用共识。
+    evidence_ids:
+    - ev-8c453367b8625784
+  - gate: model
+    status: insufficient
+    reason: 材料未说明 Skydive 的定价或计费方式，付费路径尚不清楚。
+    evidence_ids:
+    - ev-8c453367b8625784
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明屏幕访问权限、操作确认和出错回滚机制，交付确定性尚不能确认。
+    evidence_ids:
+    - ev-8c453367b8625784
+  next_validation: 收集 OpenAI 官方关于 Skydive 的权限、操作确认和计费说明，核对可执行任务范围与人工控制方式。
+  market: ''
+  job: Mac 用户在多个桌面应用之间处理文件或信息时，用文字或语音指令让助手查看屏幕并执行操作。
+  job_en: Mac users working across desktop apps on files or information instructing an assistant by text
+    or voice to view the screen and perform actions.
+  pain: 跨应用操作需要用户反复切换窗口、复制粘贴并手动执行步骤，重复任务占用时间且容易出错。
+  pain_en: Cross-app work requires repeated window switching, copying and pasting and manual steps, consuming
+    time and inviting errors.
+  current_alternative: 用户手动操作各应用，或使用脚本和快捷键自动化部分固定步骤。
+  current_alternative_en: Users operate each app manually or use scripts and shortcuts to automate some
+    fixed steps.
+  usage_reason: 推断：相较手动切换和脚本，助手直接查看屏幕并执行操作可减少逐步搬运；需要处理跨应用重复任务的 Mac 用户更可能选择它。
+  usage_reason_en: 'Inference: compared with manual switching and scripts, an assistant that views the
+    screen and performs actions can reduce step-by-step transfer; Mac users handling repetitive cross-app
+    tasks are more likely to choose it.'

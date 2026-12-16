@@ -21,7 +21,7 @@ canonical_url: https://lighthousereports.com/investigation/googles-palestine-bli
 summary: Google Maps serves illegal settlers ahead of Palestinians
 first_seen: '2026-12-16T09:51:31Z'
 last_seen: '2026-12-16T09:51:31Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

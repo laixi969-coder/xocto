@@ -1,0 +1,43 @@
+- id: req-initial-pickle-ceo-says-linking-public-services-is-top-priority-2026-12-16
+  project_slug: pickle-ceo-says-linking-public-services-is-top-priority
+  level: initial
+  reviewed_at: '2026-12-15T16:03:05Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它试图解决居民办理公共服务时查找入口和理解流程的痛点；但具体服务与办理闭环未披露，价值判断基于工作流推理。
+    evidence_ids:
+    - ev-f1fec5ad7316e2e1
+  - gate: consensus
+    status: insufficient
+    reason: 材料只说明接入公共服务是首要任务，未给出已接入服务、使用量或用户反馈，无法判断采用程度。
+    evidence_ids:
+    - ev-f1fec5ad7316e2e1
+  - gate: model
+    status: insufficient
+    reason: 未披露公共服务接入的收费、政府合作或企业采购路径，无法判断收入模式；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-f1fec5ad7316e2e1
+  - gate: truth
+    status: insufficient
+    reason: 未披露身份核验、隐私保护、办理失败处理与人工边界，无法核验公共服务交付是否可靠。
+    evidence_ids:
+    - ev-f1fec5ad7316e2e1
+  next_validation: 收集 Pickle 官方公告或应用内页面，核验已接入的公共服务清单、办理流程与上线时间。
+  market: ''
+  job: 韩国居民在办理公共服务事项时，通过 Pickle 查询或发起相关服务请求。
+  job_en: Residents in South Korea query or initiate public-service requests through Pickle when handling
+    public-service matters.
+  pain: 公共服务分散在多个网站和应用，居民需要自行查找入口、理解流程并重复填写信息。
+  pain_en: Public services are spread across multiple websites and apps, requiring residents to find entry
+    points, understand procedures, and repeatedly enter information.
+  current_alternative: 居民通常分别访问政府网站、公共机构应用或搜索引擎查找办理入口。
+  current_alternative_en: Residents typically visit government websites, public-agency apps, or search
+    engines separately to find service entry points.
+  usage_reason: 推断：若 Pickle 能在对话中识别事项并跳转到对应公共服务，居民可减少查找入口和理解流程的步骤；目前仅披露接入是首要任务，尚无已上线服务或办理结果证据。
+  usage_reason_en: 'Inference: if Pickle can identify a matter in conversation and route users to the
+    corresponding public service, residents can reduce steps spent finding entry points and understanding
+    procedures; only the priority of linking is disclosed, with no evidence of live services or completed
+    transactions.'

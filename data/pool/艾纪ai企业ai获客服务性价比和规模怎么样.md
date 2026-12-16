@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMihAFBVV95cUxNTjJOdXBjenNU
 summary: 艾纪AI企业AI获客服务性价比和规模怎么样 微博
 first_seen: '2026-12-15T16:03:05Z'
 last_seen: '2026-12-15T16:03:05Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -1,6 +1,6 @@
 ---
 slug: langchain-ai-langchain-langchain-core195
-name: 'langchain-ai/langchain: langchain-core==1.9.5'
+name: langchain-core
 builder: langchain-ai
 category: ''
 summary_zh: ''
@@ -30,7 +30,7 @@ summary: 'Changes since langchain-core==1.9.4
   fix(core): end failed runs with an error event in `astream_events` v2 (#41820)'
 first_seen: '2026-12-15T16:02:26Z'
 last_seen: '2026-12-15T16:02:26Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:
@@ -42,7 +42,7 @@ sightings:
   kind: news
 ---
 
-# langchain-ai/langchain: langchain-core==1.9.5
+# langchain-core
 
 Changes since langchain-core==1.9.4
 

@@ -1,0 +1,42 @@
+- id: req-initial-cadground-2026-12-16
+  project_slug: cadground
+  level: initial
+  reviewed_at: '2026-12-16T09:51:31Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决扫描点云转成可用三维模型或 CAD 结果的需求，痛点是人工拟合耗时且依赖熟练建模人员。
+    evidence_ids:
+    - ev-930fee2380acbc77
+  - gate: consensus
+    status: insufficient
+    reason: 公开讨论很少，尚无用户反馈或客户案例说明谁在什么场景下采用。
+    evidence_ids:
+    - ev-930fee2380acbc77
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径；推断买方可能是测绘、改造或制造企业的工程部门。
+    evidence_ids:
+    - ev-930fee2380acbc77
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明智能体具体执行哪些建模动作、输出精度如何、人工需确认到哪一步。
+    evidence_ids:
+    - ev-930fee2380acbc77
+  next_validation: 收集该开源仓库的说明文档与示例输出，确认智能体对扫描数据执行的具体建模动作、支持的输入格式和交付结果。
+  market: ''
+  job: 工程或测绘人员在现场完成三维扫描后，需要把点云整理成可编辑的三维模型或 CAD 图纸，用于改造设计、设备布置或竣工核对。
+  job_en: After on-site 3D scanning, engineers or surveyors need to turn point clouds into editable 3D
+    models or CAD drawings for renovation design, equipment layout or as-built checks.
+  pain: 点云到 CAD 模型目前多靠人工在建模软件里逐段拟合，耗时长且依赖熟练建模人员；扫描数据量大，返工成本高。
+  pain_en: Turning point clouds into CAD models currently relies on manual fitting in modeling software,
+    which is slow and depends on skilled modelers; scan data is large and rework is costly.
+  current_alternative: 人工在建模软件中拟合，或外包给测绘与建模服务商，也有团队用脚本做半自动处理。
+  current_alternative_en: Manual fitting in modeling software, outsourcing to surveying and modeling service
+    providers, or semi-automated scripting by in-house teams.
+  usage_reason: 推断：若智能体能直接对扫描数据执行建模动作并给出可编辑结果，用户可省去逐段手工拟合这一步，因此有扫描数据但缺少建模人力的工程团队会在改造或测绘项目中尝试它。
+  usage_reason_en: 'Inference: if the agent can perform modeling actions directly on scan data and return
+    editable results, users skip the step of manual segment-by-segment fitting, so engineering teams with
+    scan data but limited modeling capacity would try it on renovation or surveying projects.'

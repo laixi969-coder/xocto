@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE82VjYxVWtXQUJr
 summary: Java+Python双栈智能体开发：面向生产落地的AI工程化实战 CSDN
 first_seen: '2026-12-15T16:03:05Z'
 last_seen: '2026-12-15T16:03:05Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

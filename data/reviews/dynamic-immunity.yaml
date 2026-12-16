@@ -1,0 +1,46 @@
+- id: req-initial-dynamic-immunity-2026-12-16
+  project_slug: dynamic-immunity
+  level: initial
+  reviewed_at: '2026-12-16T09:51:35Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决攻击后手工复盘与规则测试的问题，但材料未说明具体痛点、旧流程与交付结果，价值结构无法确认。
+    evidence_ids:
+    - ev-0b97114dd5fc6573
+    - ev-196040d728164bdf
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：材料只有仓库星标变化，没有用户反馈、客户案例或采用数据，无法判断共识卡在哪一环。
+    evidence_ids:
+    - ev-0b97114dd5fc6573
+    - ev-196040d728164bdf
+  - gate: model
+    status: insufficient
+    reason: 未进入：材料未说明买方、定价或收费方式，无法判断钱可能来自哪一方。
+    evidence_ids:
+    - ev-0b97114dd5fc6573
+    - ev-196040d728164bdf
+  - gate: truth
+    status: insufficient
+    reason: 未进入：材料未说明 AI 具体动作、测试方式、人工边界与交付确定性，无法核对承诺能否兑现。
+    evidence_ids:
+    - ev-0b97114dd5fc6573
+    - ev-196040d728164bdf
+  next_validation: 收集 dynamic-immunity 仓库的 README、issue 或发布说明，确认其输入格式、测试方式、人工确认环节与部署交付。
+  market: ''
+  job: 企业安全工程师在 Web 服务或 AI 代理遭遇攻击后，需要从事件中学习并测试新的防御规则，以便在下一次攻击前部署。
+  job_en: Enterprise security engineers need to learn from incidents and test new defenses after attacks
+    on web services or AI agents, so they can deploy before the next attack.
+  pain: 材料未说明具体痛点；从定位推断，安全团队在攻击后手工复盘并编写规则耗时，但缺少用户抱怨或旧流程描述。
+  pain_en: The material does not state a specific pain; the positioning suggests manual post-attack review
+    and rule writing are slow, but there are no user complaints or old-workflow descriptions.
+  current_alternative: 材料未给出当前替代方式；可能包括人工复盘、静态规则或现有安全产品，但这是推断。
+  current_alternative_en: The material gives no current alternative; manual review, static rules, or existing
+    security products are possible, but this is inference.
+  usage_reason: 材料只说明产品会从事件中学习并测试新防御，无法说明相较旧做法减少了哪一步负担，也无法确认哪类用户会在什么情况下选择它。
+  usage_reason_en: The material only says the product learns from incidents and tests new defenses, so
+    it cannot show which step is reduced versus the old approach or which users would choose it in which
+    situation.

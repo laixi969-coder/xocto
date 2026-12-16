@@ -1,0 +1,40 @@
+- id: req-initial-freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools-2026-12-16
+  project_slug: freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools
+  level: initial
+  reviewed_at: '2026-12-15T16:02:57Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它解决什么具体任务、痛点在哪，候选材料未说明，只给出免费与广告模式。
+    evidence_ids:
+    - ev-abd0566c0344325e
+  - gate: consensus
+    status: insufficient
+    reason: 100 万用户只说明规模，不能证明用户持续采用或形成强场景。
+    evidence_ids:
+    - ev-abd0566c0344325e
+  - gate: model
+    status: insufficient
+    reason: 年化收入 750 万美元显示广告路径已有收入，但广告主构成与单位经济未披露。
+    evidence_ids:
+    - ev-abd0566c0344325e
+  - gate: truth
+    status: insufficient
+    reason: 未说明免费用户产出是否可靠，也未说明广告与工具结果之间的边界。
+    evidence_ids:
+    - ev-abd0566c0344325e
+  next_validation: 收集 Freebuff 官方产品页或定价页，确认其具体 AI 工具功能、广告展示方式与免费额度。
+  market: ''
+  job: 个人用户在不愿付费的情况下，用 AI 工具完成日常任务；具体任务类型候选材料未说明。
+  job_en: Individual users complete everyday tasks with AI tools without paying; the candidate does not
+    specify which tasks.
+  pain: 候选材料未说明用户具体卡在哪一步，只显示其以免费使用为卖点。
+  pain_en: The candidate does not say which step users struggle with; it only shows free access as the
+    selling point.
+  current_alternative: 免费或低价的通用 AI 助手，以及带广告的免费工具。
+  current_alternative_en: Free or low-cost general AI assistants and ad-supported free tools.
+  usage_reason: 推断：用户可能因零付费门槛而试用，但材料未说明它比现有免费助手多完成哪一步，也未给出重复使用证据。
+  usage_reason_en: 'Inference: users may try it because there is no payment barrier, but the material
+    does not show which step it completes beyond existing free assistants, nor any repeat-usage evidence.'

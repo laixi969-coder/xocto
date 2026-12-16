@@ -1,6 +1,6 @@
 ---
 slug: photoroom-co-founder-quits-executive-role
-name: Photoroom co-founder quits executive role
+name: Photoroom
 builder: ''
 category: ''
 summary_zh: ''
@@ -22,7 +22,7 @@ summary: One of the co-founders of French AI photo editing app Photoroom is stan
   role at the Y Combinator alumni startup. Eliot Andres founded Paris-based Photoroom with CEO Matthie...
 first_seen: '2026-09-01T08:33:00Z'
 last_seen: '2026-09-01T14:56:29Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:
@@ -33,7 +33,7 @@ sightings:
   kind: news
 ---
 
-# Photoroom co-founder quits executive role
+# Photoroom
 
 One of the co-founders of French AI photo editing app Photoroom is standing down from his executive role at the Y Combinator alumni startup. Eliot Andres founded Paris-based Photoroom with CEO Matthie...
 

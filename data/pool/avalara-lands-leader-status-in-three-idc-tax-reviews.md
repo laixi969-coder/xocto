@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMihgFBVV95cUxQZ3F2S1ZqV0ot
 summary: Avalara lands leader status in three IDC tax reviews IT Brief Asia
 first_seen: '2026-12-15T16:03:05Z'
 last_seen: '2026-12-15T16:03:05Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

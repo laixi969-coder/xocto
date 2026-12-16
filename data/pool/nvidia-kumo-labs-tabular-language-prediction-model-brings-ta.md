@@ -1,11 +1,12 @@
 ---
 slug: nvidia-kumo-labs-tabular-language-prediction-model-brings-ta
-name: NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs
+name: NVIDIA Kumo-Labs
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: NVIDIA 发布 Kumo-Labs 表格语言预测模型，让大语言模型通过上下文学习处理表格数据。这是模型能力发布，不是独立产品。
 inspiration: ''
-summary_en: ''
+summary_en: NVIDIA released the Kumo-Labs tabular language prediction model, letting LLMs handle tabular
+  data through in-context learning. This is a model capability release, not a standalone product.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -21,7 +22,7 @@ canonical_url: https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-langu
 summary: ''
 first_seen: '2026-12-16T09:52:07Z'
 last_seen: '2026-12-16T09:52:07Z'
-status: pending_filter
+status: market_context
 sources:
 - officialfeeds
 sightings:
@@ -32,7 +33,7 @@ sightings:
   kind: news
 ---
 
-# NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs
+# NVIDIA Kumo-Labs
 
 _（源没给简介）_
 

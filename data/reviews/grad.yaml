@@ -1,0 +1,39 @@
+- id: req-initial-grad-2026-12-16
+  project_slug: grad
+  level: initial
+  reviewed_at: '2026-12-15T16:02:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者在自有数据上调整模型行为的需求，痛点是自建训练与评估流程繁琐。
+    evidence_ids:
+    - ev-a42a1255409deecc
+  - gate: consensus
+    status: insufficient
+    reason: 仅有开源项目描述与社区关注度，缺少用户反馈或采用案例。
+    evidence_ids:
+    - ev-a42a1255409deecc
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露商业化路径或付费方。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 未说明支持的后训练环节与评估方式，交付确定性无法核验。
+    evidence_ids: []
+  next_validation: 查看 Grad 仓库文档与 issue，确认其支持的后训练环节、评估方式及维护活跃度。
+  market: ''
+  job: 开发者在自有数据上对模型做后训练，以调整模型行为并评估结果。
+  job_en: Developers post-train models on their own data to adjust model behavior and evaluate results.
+  pain: 通用模型在特定数据上表现不足，团队需要自行搭建训练与评估流程，步骤繁琐且容易出错。
+  pain_en: General models underperform on specific data; teams must build their own training and evaluation
+    pipelines, which are tedious and error-prone.
+  current_alternative: 开发者自行组合开源训练框架、脚本与评估工具。
+  current_alternative_en: Developers assemble open-source training frameworks, scripts, and evaluation
+    tools themselves.
+  usage_reason: 推断：若 Grad 把后训练流程封装为统一工具栈，开发者可减少自行拼接脚本的步骤，因此在需要快速迭代自有数据微调时可能选择它；实际覆盖范围尚未核验。
+  usage_reason_en: 'Inference: if Grad packages the post-training workflow into one stack, developers
+    can skip stitching scripts together, so they may choose it when iterating quickly on fine-tunes with
+    their own data; actual coverage is unverified.'

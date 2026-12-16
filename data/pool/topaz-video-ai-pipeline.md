@@ -21,7 +21,7 @@ canonical_url: https://github.com/solarlifesolarservices-web/topaz-video-ai-pipe
 summary: Upscale and restore video, interpolate frames, and batch-process clips with Topaz Video AI Pipeline.
 first_seen: '2026-12-15T16:02:26Z'
 last_seen: '2026-12-15T16:02:26Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

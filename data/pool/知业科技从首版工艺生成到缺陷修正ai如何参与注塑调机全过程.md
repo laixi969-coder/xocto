@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiXkFVX3lxTE1fODhNM0NzTzdH
 summary: 知业科技：从首版工艺生成到缺陷修正，AI如何参与注塑调机全过程？ 中华网
 first_seen: '2026-12-16T09:52:14Z'
 last_seen: '2026-12-16T09:52:14Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

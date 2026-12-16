@@ -1,6 +1,6 @@
 ---
 slug: shopperai-raises-9m-in-latest-funding-round-led-by-brm
-name: ShopperAI Raises $9M in Latest Funding Round Led by BRM
+name: ShopperAI
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiggFBVV95cUxNNTZ3RUhFanNP
 summary: ShopperAI Raises $9M in Latest Funding Round Led by BRM Unite.AI
 first_seen: '2026-12-15T16:03:05Z'
 last_seen: '2026-12-15T16:03:05Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# ShopperAI Raises $9M in Latest Funding Round Led by BRM
+# ShopperAI
 
 ShopperAI Raises $9M in Latest Funding Round Led by BRM Unite.AI
 

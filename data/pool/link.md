@@ -58,7 +58,7 @@ summary: "X 上最近有个非常火的实验，叫做《GPT-6.3 Astra 想办法
   \n\r\n如果你也和我一样喜欢折腾 AI，欢迎关注我，一起交流。"
 first_seen: '2026-12-15T16:02:13Z'
 last_seen: '2026-12-15T16:03:05Z'
-status: pending_filter
+status: rejected
 sources:
 - v2ex
 - newssearch

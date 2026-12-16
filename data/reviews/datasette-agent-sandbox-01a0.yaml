@@ -1,0 +1,42 @@
+- id: req-initial-datasette-agent-sandbox-01a0-2026-12-16
+  project_slug: datasette-agent-sandbox-01a0
+  level: initial
+  reviewed_at: '2026-12-16T09:52:07Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 只说明是底层抽象且仅支撑一个实现，未说清解决什么痛点、谁在什么情况下使用。
+    evidence_ids:
+    - ev-3f5900b60053f0cf
+  - gate: consensus
+    status: insufficient
+    reason: 没有用户反馈、采用规模或社区讨论，无法判断是否有人需要这层抽象。
+    evidence_ids:
+    - ev-3f5900b60053f0cf
+  - gate: model
+    status: insufficient
+    reason: 开源项目，材料未披露收费方式或买方，付费路径不清。
+    evidence_ids:
+    - ev-3f5900b60053f0cf
+  - gate: truth
+    status: insufficient
+    reason: 0.1a0 早期版本且只有一个实现，交付结果与安全边界均未说明。
+    evidence_ids:
+    - ev-3f5900b60053f0cf
+  next_validation: 收集 datasette-agent-sandbox 的官方文档或仓库 README，确认其接口、支持的沙箱后端与使用场景。
+  market: ''
+  job: 开发者在为 Datasette 的 agent 功能接入沙箱执行环境时，需要一套可替换的沙箱抽象，以便在不同后端之间切换。
+  job_en: Developers integrating a sandboxed execution environment for Datasette agent features need a
+    replaceable sandbox abstraction so they can switch between backends.
+  pain: 材料只说明它是底层抽象且目前只支撑一个实现，未说明具体痛点、使用频率或不采用的后果。
+  pain_en: The material only says it is an underlying abstraction powering one implementation, without
+    stating the specific pain, usage frequency or consequences of not adopting it.
+  current_alternative: 材料未提及现有替代方式；可能直接绑定单一沙箱实现，但这是推断。
+  current_alternative_en: The material mentions no current alternative; possibly binding directly to a
+    single sandbox implementation, but this is inference.
+  usage_reason: 推断：若团队需要在多个沙箱后端之间切换，抽象层可减少重复适配；但材料未给出具体动作或可核对结果，选择理由尚不成立。
+  usage_reason_en: 'Inference: if a team needs to switch among sandbox backends, an abstraction could
+    reduce repeated adaptation; but the material gives no concrete action or verifiable result, so the
+    reason to choose it is not yet established.'

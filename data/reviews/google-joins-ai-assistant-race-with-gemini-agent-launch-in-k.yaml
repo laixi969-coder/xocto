@@ -1,0 +1,42 @@
+- id: req-initial-google-joins-ai-assistant-race-with-gemini-agent-launch-in-k-2026-12-16
+  project_slug: google-joins-ai-assistant-race-with-gemini-agent-launch-in-k
+  level: initial
+  reviewed_at: '2026-12-15T16:03:05Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决跨应用任务需手动切换与重复输入的痛点，旧做法是用户自行操作或按聊天助手步骤执行，结构上成立。
+    evidence_ids:
+    - ev-4a8bdf7b0c7af40a
+  - gate: consensus
+    status: insufficient
+    reason: 仅有发布消息，未见韩国用户使用数据或评价，无法判断采用情况。
+    evidence_ids:
+    - ev-4a8bdf7b0c7af40a
+  - gate: model
+    status: insufficient
+    reason: 材料未披露定价或是否包含在现有订阅中，收费方式不明。
+    evidence_ids:
+    - ev-4a8bdf7b0c7af40a
+  - gate: truth
+    status: insufficient
+    reason: 未说明代理可执行的任务范围、用户授权方式与结果确认机制，交付确定性无法核对。
+    evidence_ids:
+    - ev-4a8bdf7b0c7af40a
+  next_validation: 收集 Google 官方关于韩国 Gemini 代理功能的说明页，确认可执行任务范围、授权方式与定价。
+  market: ''
+  job: 韩国用户在需要跨应用完成查询、预订或整理信息等任务时，委托 Gemini 代理代为执行。
+  job_en: Users in Korea delegate tasks such as cross-app lookup, booking, or information organizing to
+    the Gemini agent.
+  pain: 跨应用任务需要在多个界面间切换、重复输入信息，用户希望由助手代为完成而不必逐步操作。
+  pain_en: Cross-app tasks require switching between interfaces and re-entering information; users want
+    an assistant to complete them without step-by-step operation.
+  current_alternative: 用户自己在各应用间手动操作，或使用通用聊天助手获取步骤后自行执行。
+  current_alternative_en: Users manually operate across apps, or use a generic chat assistant to get steps
+    and then execute them themselves.
+  usage_reason: 推断：若代理能直接跨应用执行任务并回报结果，用户可省去切换界面和重复输入的步骤；但材料未说明代理可执行的任务范围与授权方式，这一因果尚未被证实。
+  usage_reason_en: 'Inference: if the agent can execute tasks across apps and report results, users could
+    skip interface switching and re-entering information; however, the material does not state the agent''s
+    task scope or authorization, so this causal link is unproven.'

@@ -1,11 +1,14 @@
 ---
 slug: china-implements-new-national-standard-for-ai-customer-servi
-name: China implements new national standard for AI customer service
+name: China national standard for AI customer service
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: 中国于2026年9月实施面向AI客服的新国家标准，对AI客服系统的服务规范提出统一要求。该标准将影响企业部署AI客服的合规成本与交付方式，并可能提高行业准入门槛。
 inspiration: ''
-summary_en: ''
+summary_en: China implemented a new national standard for AI customer service in September 2026, setting
+  unified requirements for AI customer service systems. The standard affects the compliance costs and
+  delivery approach for enterprises deploying AI customer service, and may raise entry barriers in the
+  industry.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -21,7 +24,7 @@ canonical_url: https://news.google.com/rss/articles/CBMijgFBVV95cUxNN3MzcEd2T1I0
 summary: China implements new national standard for AI customer service kbc.co.ke
 first_seen: '2026-09-01T06:47:14Z'
 last_seen: '2026-09-01T14:56:33Z'
-status: pending_filter
+status: market_context
 sources:
 - newssearch
 sightings:
@@ -32,7 +35,7 @@ sightings:
   kind: news
 ---
 
-# China implements new national standard for AI customer service
+# China national standard for AI customer service
 
 China implements new national standard for AI customer service kbc.co.ke
 

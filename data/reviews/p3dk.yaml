@@ -1,0 +1,40 @@
+- id: req-initial-p3dk-2026-12-16
+  project_slug: p3dk
+  level: initial
+  reviewed_at: '2026-12-15T16:02:15Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 只说明是浏览器端 3D 打印工作台，未说明具体任务、痛点或 AI 动作，无法判断价值。
+    evidence_ids:
+    - ev-0fdfc1dc3ec474dd
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：价值证据不足，且仅有少量社区关注，不能说明采用。
+    evidence_ids:
+    - ev-0fdfc1dc3ec474dd
+  - gate: model
+    status: insufficient
+    reason: 未进入：价值证据不足，材料未披露定价或付费路径。
+    evidence_ids:
+    - ev-0fdfc1dc3ec474dd
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值证据不足，无法核对交付确定性和人工边界。
+    evidence_ids:
+    - ev-0fdfc1dc3ec474dd
+  next_validation: 收集 P3dK 官方产品页或演示，确认其输入格式、AI 执行的具体动作及最终交付。
+  market: ''
+  job: 3D 打印用户在准备打印前，需要打开三维模型并检查其是否适合打印。
+  job_en: 3D-printing users need to open a 3D model and check whether it is ready to print before printing.
+  pain: 候选材料未说明模型准备中的具体痛点，也未说明 AI 参与哪一步。
+  pain_en: The candidate does not describe a specific pain point in model preparation or which step AI
+    performs.
+  current_alternative: 现有做法通常是使用桌面切片或建模软件处理模型，但候选材料未提供对比。
+  current_alternative_en: The usual approach is desktop slicing or modeling software, but the candidate
+    provides no comparison.
+  usage_reason: 目前只能确认它可在浏览器中运行；相较桌面软件减少了哪一步负担、改善了什么结果，材料没有说明，无法形成使用理由。
+  usage_reason_en: Only browser operation is confirmed; the material does not explain which burden it
+    removes versus desktop software or what result it improves, so no usage reason can be formed.

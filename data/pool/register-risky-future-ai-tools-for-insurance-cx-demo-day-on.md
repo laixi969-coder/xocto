@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMid0FVX3lxTE1NRllzanplcXNj
 summary: 'Register: Risky Future AI Tools for Insurance CX ‘Demo Day’ on December 16 Insurance Journal'
 first_seen: '2026-12-15T16:03:05Z'
 last_seen: '2026-12-15T16:03:05Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

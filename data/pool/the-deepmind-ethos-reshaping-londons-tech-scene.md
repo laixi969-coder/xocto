@@ -21,7 +21,7 @@ canonical_url: https://sifted.eu/articles/deepmind-ethos-alumni-london-startups
 summary: ''
 first_seen: '2026-12-16T09:52:07Z'
 last_seen: '2026-12-16T09:52:07Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

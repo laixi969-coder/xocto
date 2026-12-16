@@ -32,7 +32,7 @@ summary: 'My comment on Ask HN: How do I stop getting dumber — Hacker News. St
   that you will never run out of new things to'
 first_seen: '2026-12-16T09:52:07Z'
 last_seen: '2026-12-16T09:52:07Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

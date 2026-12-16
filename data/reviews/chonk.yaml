@@ -1,0 +1,42 @@
+- id: req-initial-chonk-2026-12-16
+  project_slug: chonk
+  level: initial
+  reviewed_at: '2026-12-15T16:02:15Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 材料只说明在本地同步的应用中处理合并请求，未说明 AI 具体动作和相较网页评审的痛点。
+    evidence_ids:
+    - ev-6170c5d88a8617f5
+  - gate: consensus
+    status: insufficient
+    reason: 公开讨论很少，尚无用户反馈或客户案例。
+    evidence_ids:
+    - ev-6170c5d88a8617f5
+  - gate: model
+    status: insufficient
+    reason: 未披露定价或付费路径；推断买方可能是开发团队。
+    evidence_ids:
+    - ev-6170c5d88a8617f5
+  - gate: truth
+    status: insufficient
+    reason: 未说明 AI 在评审中承担哪一步，也未说明人工确认边界。
+    evidence_ids:
+    - ev-6170c5d88a8617f5
+  next_validation: 收集该产品的功能说明或定价页，确认 AI 在合并请求处理中执行的具体动作与收费方式。
+  market: ''
+  job: 开发者在评审或处理代码合并请求时，需要在本地同步的应用中查看改动并完成处理。
+  job_en: Developers reviewing or handling code pull requests need to view changes and complete the work
+    in a locally synced app.
+  pain: 材料只说明在本地同步的应用中处理合并请求，未说明相较现有评审方式具体卡在哪一步。
+  pain_en: The material only says pull requests are handled in a locally synced app and does not say which
+    step is blocked compared with current review methods.
+  current_alternative: 在代码托管平台的网页界面中评审合并请求，或使用本地编辑器插件。
+  current_alternative_en: Reviewing pull requests in the web interface of a code hosting platform, or
+    using local editor plugins.
+  usage_reason: 推断：若本地同步能减少在网页与本地环境之间切换，开发者可能尝试它；但 AI 承担的具体动作未披露，选择理由尚不成立。
+  usage_reason_en: 'Inference: if local syncing reduces switching between the web and the local environment,
+    developers might try it; but the specific AI actions are undisclosed, so the reason to choose it is
+    not yet established.'

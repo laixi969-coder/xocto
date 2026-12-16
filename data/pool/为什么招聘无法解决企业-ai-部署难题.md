@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMifkFVX3lxTFBBWDVEY1BQNTRi
 summary: 为什么招聘无法解决企业 AI 部署难题 Unite.AI
 first_seen: '2026-12-16T09:52:14Z'
 last_seen: '2026-12-16T09:52:14Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

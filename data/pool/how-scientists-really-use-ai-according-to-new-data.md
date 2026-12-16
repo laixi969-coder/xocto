@@ -1,11 +1,13 @@
 ---
 slug: how-scientists-really-use-ai-according-to-new-data
-name: How scientists really use AI, according to new data
+name: Google DeepMind
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: 谷歌、Google DeepMind 与 MIT FutureTech 于 2026 年 12 月发布新研究，展示科学家如何用 AI 节省时间并提出新问题。该数据为评估 AI 在科研工作流中的实际采用程度提供了实证依据，但材料未给出具体采用率或成本数据。
 inspiration: ''
-summary_en: ''
+summary_en: Google, Google DeepMind, and MIT FutureTech published new research in December 2026 showing
+  how scientists use AI to save time and answer new questions. The data offers empirical evidence on actual
+  AI adoption in research workflows, though the material provides no specific adoption rates or cost figures.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -22,7 +24,7 @@ summary: New Google, Google DeepMind, and MIT FutureTech research shows how scie
   time and answer new questions.
 first_seen: '2026-12-15T16:02:57Z'
 last_seen: '2026-12-15T16:02:57Z'
-status: pending_filter
+status: market_context
 sources:
 - officialfeeds
 sightings:
@@ -33,7 +35,7 @@ sightings:
   kind: news
 ---
 
-# How scientists really use AI, according to new data
+# Google DeepMind
 
 New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.
 

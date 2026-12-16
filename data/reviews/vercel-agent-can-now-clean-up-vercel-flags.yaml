@@ -1,0 +1,42 @@
+- id: req-initial-vercel-agent-can-now-clean-up-vercel-flags-2026-12-16
+  project_slug: vercel-agent-can-now-clean-up-vercel-flags
+  level: initial
+  reviewed_at: '2026-12-15T16:02:57Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决功能开关上线后无人清理、配置堆积的问题，旧做法是人工搜索引用并删除，任务和痛点明确。
+    evidence_ids:
+    - ev-39b101dc67f28359
+  - gate: consensus
+    status: insufficient
+    reason: 只有官方发布标题，没有用户采用、反馈或持续使用证据，无法判断团队是否已把它纳入维护流程。
+    evidence_ids:
+    - ev-39b101dc67f28359
+  - gate: model
+    status: insufficient
+    reason: 材料未说明 Vercel Agent 的收费方式、清理范围或是否按结果收费，买方和付费路径尚不清楚。
+    evidence_ids:
+    - ev-39b101dc67f28359
+  - gate: truth
+    status: insufficient
+    reason: 清理动作可能影响线上行为，但材料未说明代理如何判断开关可删、是否保留人工确认及回滚机制。
+    evidence_ids:
+    - ev-39b101dc67f28359
+  next_validation: 收集 Vercel 官方文档或更新日志中关于 Vercel Agent 清理开关的识别规则、人工确认和回滚说明。
+  market: ''
+  job: 开发团队在功能开关完成发布后，需要找出并删除不再使用的开关，避免配置堆积和误用。
+  job_en: After a feature flag rollout, development teams need to find and remove unused flags to avoid
+    configuration buildup and misuse.
+  pain: 开关长期堆积会让代码和配置难以理解，手工排查哪些开关已无引用既耗时又容易遗漏。
+  pain_en: Long-lived flags make code and configuration harder to understand, and manually checking which
+    flags are no longer referenced is time-consuming and error-prone.
+  current_alternative: 开发人员通常手工搜索代码引用、查看开关后台并提交删除变更。
+  current_alternative_en: Developers typically search code references manually, inspect the flag dashboard
+    and submit deletion changes.
+  usage_reason: 推断：代理直接检查开关使用情况并执行清理，可减少人工搜索和逐项删除的步骤；团队会在开关数量多、发布频繁时选择它，但具体清理范围和确认机制尚未披露。
+  usage_reason_en: 'Inference: the agent checks flag usage and performs cleanup directly, reducing manual
+    search and item-by-item deletion; teams may choose it when flags are numerous and releases are frequent,
+    but the cleanup scope and confirmation mechanism are not disclosed.'

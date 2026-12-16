@@ -1,6 +1,6 @@
 ---
 slug: arag-partners-with-aviva-canada-to-embed-legal-expense-cover
-name: ARAG partners with Aviva Canada to embed legal expense cover across personal lines
+name: ARAG
 builder: ''
 category: ''
 summary_zh: ''
@@ -22,7 +22,7 @@ summary: ARAG partners with Aviva Canada to embed legal expense cover across per
   Business
 first_seen: '2026-12-15T16:03:05Z'
 last_seen: '2026-12-15T16:03:05Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -33,7 +33,7 @@ sightings:
   kind: news
 ---
 
-# ARAG partners with Aviva Canada to embed legal expense cover across personal lines
+# ARAG
 
 ARAG partners with Aviva Canada to embed legal expense cover across personal lines Insurance Business
 

@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMinAFBVV95cUxNa1Z3cWNYemN3
 summary: Real AI sovereignty lies in funding the problems, not the products Startups Magazine
 first_seen: '2026-09-01T07:54:36Z'
 last_seen: '2026-09-01T14:56:33Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -1,0 +1,42 @@
+- id: req-initial-deterministic-spf-10-lookup-2026-12-16
+  project_slug: deterministic-spf-10-lookup
+  level: initial
+  reviewed_at: '2026-12-16T09:51:31Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它解决什么需求、什么痛点未说明，仅知审计 DMARC、DKIM 与 MTA-STS，无法还原旧流程与交付。
+    evidence_ids:
+    - ev-14bf59d73e8870dd
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：价值关证据不足，社区 8 分、无评论只反映关注度，不能说明场景共识。
+    evidence_ids:
+    - ev-14bf59d73e8870dd
+  - gate: model
+    status: insufficient
+    reason: 未进入：价值关证据不足，材料未披露定价、买方或任何付费路径。
+    evidence_ids:
+    - ev-14bf59d73e8870dd
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值关证据不足，无法判断审计结果能否确定性交付及人工边界。
+    evidence_ids:
+    - ev-14bf59d73e8870dd
+  next_validation: 收集该工具页面或文档，确认其输入、输出报告格式、是否含 AI 环节及与手工 DNS 检查的具体差异。
+  market: ''
+  job: 材料未说明谁会在什么情况下使用它，也未说明它接收哪些域名或邮件配置、输出什么审计结果。
+  job_en: The material does not state who would use it, in what situation, what domains or mail configurations
+    it accepts, or what audit result it outputs.
+  pain: 材料只列出审计对象 DMARC、DKIM 与 MTA-STS，未说明配置错误会造成什么后果或当前检查为何困难。
+  pain_en: The material only lists the audited objects DMARC, DKIM, and MTA-STS, without stating what
+    misconfiguration causes or why checking is currently difficult.
+  current_alternative: 材料未描述用户当前如何检查这些记录，例如手工查询 DNS 或使用其他审计工具。
+  current_alternative_en: The material does not describe how users currently check these records, such
+    as manual DNS queries or other auditing tools.
+  usage_reason: 无法判断用户为何选择它：材料未说明它相较现有检查方式减少了哪一步负担或改善了哪项可核对结果，也未说明是否含 AI 环节。
+  usage_reason_en: 'Why users would choose it cannot be judged: the material does not show which step
+    it removes versus existing checks or which checkable result it improves, nor whether any AI step is
+    involved.'

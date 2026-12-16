@@ -1,0 +1,42 @@
+- id: req-initial-icode-dive-2026-12-16
+  project_slug: icode-dive
+  level: initial
+  reviewed_at: '2026-12-16T09:51:35Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者免手操作编码代理并接收语音反馈的需求，减少键盘输入和屏幕查看负担；具体动作范围仍待核验。
+    evidence_ids:
+    - ev-a9e22c176635afda
+  - gate: consensus
+    status: insufficient
+    reason: 仓库关注数约 459，只能说明开发者关注，缺少用户评价、客户案例或持续使用证据。
+    evidence_ids:
+    - ev-a9e22c176635afda
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价、付费路径或商业交付方式，无法判断收入来自服务、托管还是支持。
+    evidence_ids:
+    - ev-a9e22c176635afda
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明语音识别错误处理、本地权限边界和人工确认机制，交付确定性尚不能核验。
+    evidence_ids:
+    - ev-a9e22c176635afda
+  next_validation: 收集该项目的使用文档、演示或 issue 讨论，核验语音操作的实际动作范围、权限边界和用户反馈。
+  market: ''
+  job: 开发者在双手不便或需要口头下达指令时，通过语音操作 Claude Code、Cursor 等编码代理并接收反馈。
+  job_en: Developers use voice to operate coding agents such as Claude Code and Cursor and receive feedback
+    when hands-free input is needed.
+  pain: 编码代理通常依赖键盘输入和屏幕查看，开发者在离开键盘或需要多任务操作时难以持续下达指令和接收反馈。
+  pain_en: Coding agents usually depend on keyboard input and screen viewing, making it hard for developers
+    to keep issuing instructions and receiving feedback when away from the keyboard or multitasking.
+  current_alternative: 继续使用键盘和终端输入，或切换到手机等远程界面手动操作。
+  current_alternative_en: Continuing with keyboard and terminal input, or switching to a phone or other
+    remote interface for manual operation.
+  usage_reason: 推断：相较键盘逐条输入，它把语音指令直接交给本地编码代理并让代理语音回应，减少离开键盘时的输入和查看负担；需要免手操作或本地执行的开发者会因此选择它。
+  usage_reason_en: 'Inference: compared with typing each instruction, it passes voice commands directly
+    to local coding agents and lets them respond by voice, reducing input and screen-checking burden away
+    from the keyboard; developers needing hands-free or local operation would choose it.'

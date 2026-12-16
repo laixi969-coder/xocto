@@ -1,0 +1,43 @@
+- id: req-initial-harvard-law-dropout-raises-6m-for-blue-voice-to-build-a-harv-2-2026-12-16
+  project_slug: harvard-law-dropout-raises-6m-for-blue-voice-to-build-a-harv-2
+  level: initial
+  reviewed_at: '2026-09-01T14:56:29Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决警员查询部门专属规程和地方条例耗时易错的问题，通用工具拿不到内部资料，痛点具体且交付可核对。
+    evidence_ids:
+    - ev-602aa536ef7e712e
+  - gate: consensus
+    status: insufficient
+    reason: 仅有融资报道，未见警局客户案例或警员使用反馈，强场景存在但采用证据不足。
+    evidence_ids:
+    - ev-602aa536ef7e712e
+  - gate: model
+    status: insufficient
+    reason: 买方可能是警局等公共机构，按部门采购，但候选未披露定价与合同，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-602aa536ef7e712e
+  - gate: truth
+    status: insufficient
+    reason: 执法场景对错误答复敏感，候选未说明人工复核边界、数据更新机制和责任归属，交付确定性待核验。
+    evidence_ids:
+    - ev-602aa536ef7e712e
+  next_validation: 收集 Blue Voice 官网或公开客户案例，核验是否有警局部署、定价方式及人工复核边界。
+  market: ''
+  job: 警员在执勤或撰写报告时，需要查询本部门规程、地方条例和执法指南，以核对执法依据。
+  job_en: Police officers on duty or writing reports need to look up department protocols, local ordinances,
+    and enforcement guidelines to verify the basis for enforcement.
+  pain: 部门专属规程和地方条例分散在内部文件中，通用 AI 无法访问，警员需翻查手册或询问同事，耗时且易出错。
+  pain_en: Department-specific protocols and local ordinances are scattered across internal documents
+    that general AI cannot access; officers must search manuals or ask colleagues, which is slow and error-prone.
+  current_alternative: 警员查阅纸质或内部手册、询问同事或上级，或使用通用搜索和聊天工具但拿不到部门专属资料。
+  current_alternative_en: Officers consult paper or internal manuals, ask colleagues or supervisors, or
+    use general search and chat tools that lack department-specific materials.
+  usage_reason: 推断：相较翻查手册或询问同事，Blue Voice 直接基于部门专属法律、条例和规程给出答复，减少检索和转述步骤，因此警员在执勤现场或写报告需要快速核对依据时会选择它；尚无公开使用与留存证据。
+  usage_reason_en: 'Inference: compared with searching manuals or asking colleagues, Blue Voice answers
+    directly from department-specific laws, ordinances, and protocols, cutting retrieval and relay steps,
+    so officers would choose it when quickly verifying basis on duty or in reports; public usage and retention
+    evidence is not yet available.'

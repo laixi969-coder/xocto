@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMidkFVX3lxTE5nM2gySWJjV0JO
 summary: 'Prismatic Alternatives & Competitors: 9 Embedded iPaaS Picks for 2027 findarticles.com'
 first_seen: '2026-12-15T16:03:05Z'
 last_seen: '2026-12-15T16:03:05Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

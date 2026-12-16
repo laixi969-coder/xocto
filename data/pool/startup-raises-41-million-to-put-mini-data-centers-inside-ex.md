@@ -23,7 +23,7 @@ summary: Startup raises $41 million to put mini data centers inside existing off
   and warehouses CNBC
 first_seen: '2026-12-16T09:52:14Z'
 last_seen: '2026-12-16T09:52:14Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -1,0 +1,42 @@
+- id: req-initial-正行创新开源lento-10真机端到端闭环决策比gpt-6-astra快125倍-2026-12-16
+  project_slug: 正行创新开源lento-10真机端到端闭环决策比gpt-6-astra快125倍
+  level: initial
+  reviewed_at: '2026-12-16T09:52:07Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决真机闭环控制中云端推理延迟高、难以实时响应的问题，工程师需要亚秒级动作决策，痛点具体且不采用会拖慢调试与部署。
+    evidence_ids:
+    - ev-657b45e774e70a8e
+  - gate: consensus
+    status: insufficient
+    reason: 仅有发布报道，缺少机器人团队的实际采用、任务成功率或社区使用反馈，无法判断共识是否形成。
+    evidence_ids:
+    - ev-657b45e774e70a8e
+  - gate: model
+    status: insufficient
+    reason: 开源模型本身无直接收费路径，报道未说明商业授权、部署服务或买方，付费模式尚不明确。
+    evidence_ids:
+    - ev-657b45e774e70a8e
+  - gate: truth
+    status: insufficient
+    reason: 报道只给速度对比，未披露精度、任务成功率与安全边界，能否确定性交付真机任务仍待核验。
+    evidence_ids:
+    - ev-657b45e774e70a8e
+  next_validation: 收集 Lento 1.0 开源仓库的 issue、discussion 或第三方复现实测，核验真机任务成功率与延迟数据。
+  market: ''
+  job: 机器人工程师在调试机械臂抓取或移动任务时，处理传感器与视觉输入，需要模型在亚秒内输出动作决策以完成闭环控制。
+  job_en: Robotics engineers tuning arm grasping or navigation process sensor and vision inputs and need
+    sub-second action decisions for closed-loop control.
+  pain: 云端大模型推理延迟高，真机闭环控制难以实时响应，工程师常需手工编写控制逻辑或降级为慢速离线规划。
+  pain_en: Cloud LLM inference latency is high, making real-time closed-loop control hard; engineers often
+    hand-code control logic or fall back to slow offline planning.
+  current_alternative: 手工编写控制程序、使用传统控制算法，或调用云端大模型做离线规划后再人工执行。
+  current_alternative_en: Hand-written control programs, traditional control algorithms, or cloud LLMs
+    for offline planning followed by manual execution.
+  usage_reason: 推断：Lento 1.0 以开源方式提供亚秒级端到端决策，工程师可直接在本地真机上验证，减少云端往返延迟和手工编写控制逻辑的步骤，因此实时控制场景的团队会优先试用。
+  usage_reason_en: 'Inference: Lento 1.0 offers open-source sub-second end-to-end decisions that engineers
+    can test locally on real robots, cutting cloud round-trip latency and hand-coded control steps, so
+    real-time control teams would try it first.'

@@ -33,7 +33,7 @@ summary: 'In the latest chapter of Meta’s Scam Se Bacho initiative, we teamed 
   the'
 first_seen: '2026-12-15T16:02:57Z'
 last_seen: '2026-12-15T16:02:57Z'
-status: pending_filter
+status: rejected
 sources:
 - officialfeeds
 sightings:

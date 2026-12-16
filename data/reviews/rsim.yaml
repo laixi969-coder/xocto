@@ -1,0 +1,41 @@
+- id: req-initial-rsim-2026-12-16
+  project_slug: rsim
+  level: initial
+  reviewed_at: '2026-12-15T16:02:15Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它解决什么需求、什么痛点尚不清楚：材料只说明快速模拟改动，未说明具体使用场景、旧流程或可核对结果。
+    evidence_ids:
+    - ev-06a6e745a900959b
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：价值关证据不足，且没有用户采用或社区反馈材料。
+    evidence_ids:
+    - ev-06a6e745a900959b
+  - gate: model
+    status: insufficient
+    reason: 未进入：价值关证据不足，候选未说明定价、买方或付费路径。
+    evidence_ids:
+    - ev-06a6e745a900959b
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值关证据不足，无法判断模拟结果是否可靠及人工边界。
+    evidence_ids:
+    - ev-06a6e745a900959b
+  next_validation: 收集 Rsim 仓库 README 或发布说明，确认其模拟输入、输出结果和可复现实测。
+  market: ''
+  job: 开发者在修改智能体配置或行为前，用 Rsim 模拟改动并观察结果，以决定是否保留变更。
+  job_en: Developers use Rsim to simulate changes to agent configuration or behavior before deciding whether
+    to keep them.
+  pain: 候选材料未说明具体痛点，只提到快速模拟改动，无法确认它解决的是试错成本、回归风险还是其他问题。
+  pain_en: The candidate does not state a specific pain point beyond quickly simulating changes, so it
+    is unclear whether it addresses trial-and-error cost, regression risk, or something else.
+  current_alternative: 开发者目前可能直接运行智能体或编写测试来验证改动。
+  current_alternative_en: Developers may currently run agents directly or write tests to validate changes.
+  usage_reason: 推断：若模拟能减少直接运行智能体的试错次数，频繁调整智能体的开发者可能在提交改动前使用它；但候选未提供可核对结果或用户反馈。
+  usage_reason_en: 'Inference: if simulation reduces trial-and-error runs of agents, developers who frequently
+    adjust agents may use it before committing changes; the candidate provides no verifiable result or
+    user feedback.'

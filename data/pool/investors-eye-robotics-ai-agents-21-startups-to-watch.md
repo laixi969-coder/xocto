@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiigFBVV95cUxQOWVBa2d5a3Fv
 summary: 'Investors Eye Robotics, AI Agents: 21 Startups to Watch shattered.io'
 first_seen: '2026-12-16T09:52:14Z'
 last_seen: '2026-12-16T09:52:14Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

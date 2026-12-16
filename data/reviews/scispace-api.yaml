@@ -1,0 +1,43 @@
+- id: req-initial-scispace-api-2026-12-16
+  project_slug: scispace-api
+  level: initial
+  reviewed_at: '2026-12-15T16:02:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决应用团队在自有产品中提供文献检索与综述、而不自建研究代理的需求，旧做法是自建流程或跳转独立工具。
+    evidence_ids:
+    - ev-a326c8e0fff3322a
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品发布页的一句话描述，没有开发者采用、客户案例或使用数据。
+    evidence_ids:
+    - ev-a326c8e0fff3322a
+  - gate: model
+    status: insufficient
+    reason: 未披露 API 定价或计费方式；可能按调用量向开发者收费，但这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-a326c8e0fff3322a
+  - gate: truth
+    status: insufficient
+    reason: 未说明研究结果的引用来源、准确性和人工确认边界，交付确定性无法核验。
+    evidence_ids:
+    - ev-a326c8e0fff3322a
+  next_validation: 收集 SciSpace API 的官方文档或定价页，核验其输入输出格式、引用来源与计费方式。
+  market: ''
+  job: 应用开发者或研究工具团队需要在自己的产品中为用户提供文献检索与综述，而不必自建研究代理。
+  job_en: App developers or research-tool teams need to offer literature search and review inside their
+    products without building a research agent themselves.
+  pain: 自建研究代理需要接入文献数据、处理检索与综述流程，开发和维护成本高。
+  pain_en: Building a research agent requires integrating literature data and handling search and review
+    workflows, with high development and maintenance costs.
+  current_alternative: 自建检索与摘要流程、调用通用大模型，或让用户跳转到独立研究工具。
+  current_alternative_en: Building search and summarization pipelines, calling general-purpose models,
+    or sending users to standalone research tools.
+  usage_reason: 推断：相较自建检索与综述流程，SciSpace API 用一次调用返回研究结果，减少开发者接入文献数据和编排研究步骤的工作，因此需要快速上线研究功能的应用团队会尝试它；但输出质量和引用准确性未披露。
+  usage_reason_en: 'Inference: compared with building search and review pipelines, SciSpace API returns
+    research results in one call, reducing the work of integrating literature data and orchestrating research
+    steps; app teams needing to ship research features quickly would try it, though output quality and
+    citation accuracy are undisclosed.'

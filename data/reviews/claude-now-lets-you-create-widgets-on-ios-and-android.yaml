@@ -1,0 +1,43 @@
+- id: req-initial-claude-now-lets-you-create-widgets-on-ios-and-android-2026-12-16
+  project_slug: claude-now-lets-you-create-widgets-on-ios-and-android
+  level: initial
+  reviewed_at: '2026-12-15T16:02:57Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决个人在手机上临时需要小工具却找不到合适应用或不会写代码的问题，旧替代是应用商店搜索或请人开发，结构上成立。
+    evidence_ids:
+    - ev-9965cf7bc9d8c593
+  - gate: consensus
+    status: insufficient
+    reason: 仅有发布报道，未见用户反馈或采用数据，无法判断用户是否形成使用习惯。
+    evidence_ids:
+    - ev-9965cf7bc9d8c593
+  - gate: model
+    status: insufficient
+    reason: Claude 为订阅制通用助手，该功能是否单独收费或带动订阅未披露，属推断。
+    evidence_ids:
+    - ev-9965cf7bc9d8c593
+  - gate: truth
+    status: insufficient
+    reason: 生成小组件的权限、数据安全与人工确认边界未在材料中说明，交付确定性待核验。
+    evidence_ids:
+    - ev-9965cf7bc9d8c593
+  next_validation: 收集 Anthropic 官方文档或发布说明中关于设备端小组件生成流程、权限与数据边界的描述。
+  market: ''
+  job: 个人用户在手机上临时需要一个小工具（如计时、记录、计算）时，用自然语言描述需求，由 Claude 生成并在设备上运行小组件，完成原本要找现成应用或自己写代码的任务。
+  job_en: When an individual temporarily needs a small phone utility (timer, tracker, calculator), they
+    describe it in natural language and Claude generates and runs a widget on the device, replacing app-store
+    search or hand-coding.
+  pain: 应用商店里找不到恰好满足需求的小工具，或找到的应用功能臃肿、含广告；自己写代码门槛高。
+  pain_en: App stores rarely have a utility matching the exact need, or existing apps are bloated with
+    ads; writing code oneself is a high barrier.
+  current_alternative: 在应用商店搜索现成应用、使用快捷指令类工具，或请开发者代做。
+  current_alternative_en: Searching app stores for existing apps, using shortcut-style tools, or hiring
+    a developer.
+  usage_reason: 推断：相较在应用商店反复筛选或自己写代码，用户只需描述需求即可得到可在设备上直接运行的小组件，省去寻找与开发步骤，因此有零散小工具需求的个人会在临时场景下选择它。
+  usage_reason_en: 'Inference: compared with repeatedly filtering app stores or coding, users describe
+    the need and get a widget that runs directly on the device, skipping search and development steps,
+    so individuals with sporadic utility needs would choose it in ad-hoc situations.'

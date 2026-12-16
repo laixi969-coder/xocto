@@ -1,0 +1,43 @@
+- id: req-initial-at-coderabbit-a-designer-turns-ideas-into-software-with-code-2026-12-16
+  project_slug: at-coderabbit-a-designer-turns-ideas-into-software-with-code
+  level: initial
+  reviewed_at: '2026-12-15T16:02:57Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决设计稿到可上线代码之间的交接等待与效果失真，设计师可自行提交拉取请求，痛点具体且交付可核对。
+    evidence_ids:
+    - ev-6629e280007dec83
+  - gate: consensus
+    status: insufficient
+    reason: 仅有一则客户案例，未披露有多少设计师采用、是否重复使用或形成团队流程。
+    evidence_ids:
+    - ev-6629e280007dec83
+  - gate: model
+    status: insufficient
+    reason: 案例未说明 CodeRabbit 自身产品如何收费或参与该流程，买方与付费路径不明。
+    evidence_ids:
+    - ev-6629e280007dec83
+  - gate: truth
+    status: insufficient
+    reason: 未说明代码评审、测试与人工确认由谁完成，交付能否稳定发生缺少细节。
+    evidence_ids:
+    - ev-6629e280007dec83
+  next_validation: CodeRabbit 官方文档或博客中关于设计到代码流程的说明，含人工评审与上线确认步骤。
+  market: ''
+  job: 设计师在完成界面或动画设计后，需要把设计稿变成可上线的代码改动，并提交拉取请求进入生产环境。
+  job_en: After finishing an interface or animation design, a designer needs to turn the design into shippable
+    code changes and open a pull request into production.
+  pain: 设计稿到代码之间通常要等前端排期、反复沟通细节，动画等交互效果在交接中容易失真，设计师无法自己推进到上线。
+  pain_en: Between design and code, designers usually wait for front-end scheduling and re-explain details;
+    animation and interaction effects often drift in handoff, and designers cannot push changes to production
+    themselves.
+  current_alternative: 旧做法是把设计稿交给前端工程师排期实现，设计师通过评审和反复修改确认效果。
+  current_alternative_en: The old way is to hand the design to a front-end engineer for scheduled implementation,
+    with the designer confirming results through reviews and repeated revisions.
+  usage_reason: 推断：Codex 让设计师直接生成并提交代码，省去等待前端排期和逐条转述设计细节的环节，因此有前端实现需求但排期紧张的设计团队会在小范围界面改动时选择它。
+  usage_reason_en: 'Inference: Codex lets the designer generate and submit code directly, removing the
+    wait for front-end scheduling and the step of restating design details, so design teams with front-end
+    needs and tight schedules would choose it for small interface changes.'

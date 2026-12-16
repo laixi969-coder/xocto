@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMivAFBVV95cUxNVTFxTEFjWmdn
 summary: 'Arcads Alternatives 2027: How 8 AI UGC Ad Makers Compare RESIDENT™ | A Luxury Lifestyle Magazine'
 first_seen: '2026-12-15T16:03:05Z'
 last_seen: '2026-12-15T16:03:05Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -1,0 +1,44 @@
+- id: req-initial-ipv4-explorer-2026-12-16
+  project_slug: ipv4-explorer
+  level: initial
+  reviewed_at: '2026-12-15T16:02:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决地址空间难以整体查看的问题，对网络排查与规划有具体用途，属于工作流推理。
+    evidence_ids:
+    - ev-3365c75f7d774d33
+  - gate: consensus
+    status: insufficient
+    reason: 仅有少量社区讨论，没有工程师采用、团队部署或持续使用证据。
+    evidence_ids:
+    - ev-3365c75f7d774d33
+  - gate: model
+    status: insufficient
+    reason: 未披露定价或付费路径；企业团队采购与个人使用均属推断。
+    evidence_ids:
+    - ev-3365c75f7d774d33
+  - gate: truth
+    status: insufficient
+    reason: 未说明地址归属数据来源、更新频率和查询准确性，交付确定性无法核对。
+    evidence_ids:
+    - ev-3365c75f7d774d33
+  next_validation: 收集该产品的数据来源说明或可复现实测，核对地址归属信息与更新频率。
+  market: ''
+  job: 网络工程师或安全分析人员在排查地址归属、规划网段或解释地址空间时，需要快速看清大量 IPv4 地址的分布与相邻关系。
+  job_en: Network engineers or security analysts investigating address ownership, planning subnets or
+    explaining address space need to quickly see the distribution and adjacency of large numbers of IPv4
+    addresses.
+  pain: 地址数据通常以表格或列表呈现，难以直观看出网段之间的空间关系和异常聚集。
+  pain_en: Address data is usually presented in tables or lists, making it hard to intuitively see spatial
+    relationships between subnets and abnormal clustering.
+  current_alternative: 工程师通常用 whois 查询、电子表格、地址管理工具或在线 IP 查询站点逐条核对。
+  current_alternative_en: Engineers usually check entries one by one using whois lookups, spreadsheets,
+    address management tools or online IP lookup sites.
+  usage_reason: 推断：若地图能按网段缩放并显示归属信息，工程师在排查异常聚集或规划相邻网段时可少做逐条查询和手工比对，适合需要整体视图的场景；实际数据覆盖与查询能力尚未核验。
+  usage_reason_en: 'Inference: if the map can zoom by subnet and show ownership information, engineers
+    can do fewer one-by-one lookups and manual comparisons when investigating abnormal clustering or planning
+    adjacent subnets, making it suitable when an overall view is needed; actual data coverage and query
+    capabilities are not yet verified.'

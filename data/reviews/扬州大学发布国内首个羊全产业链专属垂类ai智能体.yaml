@@ -1,0 +1,42 @@
+- id: req-initial-扬州大学发布国内首个羊全产业链专属垂类ai智能体-2026-12-16
+  project_slug: 扬州大学发布国内首个羊全产业链专属垂类ai智能体
+  level: initial
+  reviewed_at: '2026-09-01T14:56:33Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图服务羊全产业链，但材料未说明具体任务、痛点、输入与交付，价值结构无法还原。
+    evidence_ids:
+    - ev-db5b97633b3a5175
+  - gate: consensus
+    status: insufficient
+    reason: 仅有发布报道，没有养殖户或技术人员的使用反馈、采用或持续使用证据。
+    evidence_ids:
+    - ev-db5b97633b3a5175
+  - gate: model
+    status: insufficient
+    reason: 材料未说明买方、收费方式或由谁承担使用成本，付费路径未知。
+    evidence_ids:
+    - ev-db5b97633b3a5175
+  - gate: truth
+    status: insufficient
+    reason: 未说明答案如何核验、是否有人工复核，以及疫病等高风险场景的安全边界。
+    evidence_ids:
+    - ev-db5b97633b3a5175
+  next_validation: 查找扬州大学或发布方的官方产品页或使用说明，确认该智能体的输入材料、输出形式、使用对象与人工复核机制。
+  market: ''
+  job: 养殖户或畜牧技术人员在羊只饲养、疫病防控或产业链经营中查询资料并形成判断时，处理养殖记录、技术资料或市场信息，完成问题解答或决策参考。
+  job_en: Farmers or livestock technicians handling breeding records, technical materials or market information
+    to answer questions or support decisions on sheep raising, disease control or industry-chain operations.
+  pain: 材料未说明具体痛点；从行业结构推断，养殖技术资料分散、基层兽医资源有限，养殖户遇到问题时可能依赖经验或零散咨询。
+  pain_en: The material states no specific pain; by industry structure, technical materials are scattered
+    and grassroots veterinary resources are limited, so farmers may rely on experience or ad hoc consultation.
+  current_alternative: 材料未提供现有替代方式；推断可能包括兽医、农技推广人员、教材或通用聊天助手。
+  current_alternative_en: The material gives no current alternative; inferred options include veterinarians,
+    agricultural extension staff, textbooks or general chat assistants.
+  usage_reason: 材料未说明产品相较旧做法的具体动作或可核对结果，无法判断用户为何选择它；需先确认它接收什么材料、给出什么可执行答案。
+  usage_reason_en: The material does not explain what the product does differently from existing practice
+    or what checkable result it produces, so why users would choose it cannot be judged; its inputs and
+    actionable answers must first be confirmed.

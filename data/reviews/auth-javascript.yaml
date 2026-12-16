@@ -1,0 +1,43 @@
+- id: req-initial-auth-javascript-2026-12-16
+  project_slug: auth-javascript
+  level: initial
+  reviewed_at: '2026-11-19T03:28:05Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决第三方网页应用接入 ChatGPT 账号登录的需求，痛点在于自行实现认证协议与回调的重复劳动；价值结构成立，但属工作流推理。
+    evidence_ids:
+    - ev-b01419b7394f7d63
+  - gate: consensus
+    status: insufficient
+    reason: 仓库刚公开，星标约 2 个，尚无开发者讨论、采用或集成案例，共识信号不足。
+    evidence_ids:
+    - ev-b01419b7394f7d63
+    - ev-dd18ae84371378cb
+  - gate: model
+    status: insufficient
+    reason: 开源 SDK 本身不直接收费，买方可能是接入方开发者或其所在企业，付费路径未在材料中披露。
+    evidence_ids:
+    - ev-b01419b7394f7d63
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明认证流程细节、安全边界与人工确认环节，交付确定性尚无法核对。
+    evidence_ids:
+    - ev-b01419b7394f7d63
+  next_validation: 收集该仓库的 README 与 issue 讨论，确认认证流程、接入步骤与安全边界。
+  market: ''
+  job: 前端开发者在为网页应用接入 ChatGPT 账号登录时，处理 JavaScript、TypeScript 或 React 项目中的认证流程，完成用户身份接入。
+  job_en: Frontend developers integrating ChatGPT account sign-in into web applications, handling authentication
+    flows in JavaScript, TypeScript or React projects.
+  pain: 第三方应用若想让用户用 ChatGPT 账号登录，需要自行对接认证协议、处理回调与令牌，缺少官方 SDK 时这部分工作重复且易出错。
+  pain_en: Third-party apps that want users to sign in with a ChatGPT account must wire up the auth protocol,
+    callbacks and tokens themselves; without an official SDK this work is repetitive and error-prone.
+  current_alternative: 开发者此前只能自行实现 OAuth 类流程或使用通用身份服务，再手动对接 ChatGPT 账号。
+  current_alternative_en: Developers previously had to hand-roll OAuth-style flows or use generic identity
+    services and manually connect them to ChatGPT accounts.
+  usage_reason: 推断：官方 SDK 把登录流程封装为可直接调用的接口，减少开发者自行实现认证协议与回调处理的步骤，因此需要快速接入 ChatGPT 账号登录的前端团队会优先尝试它。
+  usage_reason_en: 'Inference: the official SDK packages the login flow into callable interfaces, cutting
+    the steps developers spend implementing auth protocols and callbacks, so frontend teams needing quick
+    ChatGPT account sign-in would try it first.'

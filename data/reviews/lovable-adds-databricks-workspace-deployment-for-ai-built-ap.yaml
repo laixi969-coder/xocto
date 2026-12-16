@@ -1,0 +1,42 @@
+- id: req-initial-lovable-adds-databricks-workspace-deployment-for-ai-built-ap-2026-12-16
+  project_slug: lovable-adds-databricks-workspace-deployment-for-ai-built-ap
+  level: initial
+  reviewed_at: '2026-12-15T16:03:05Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 AI 生成应用从原型到内部部署的交接问题，痛点具体；但实际部署步骤和人工确认边界仍待核验。
+    evidence_ids:
+    - ev-fab75276e75ef9b3
+  - gate: consensus
+    status: insufficient
+    reason: 只有发布报道，没有客户采用、部署量或用户反馈，尚不能判断团队是否已形成使用共识。
+    evidence_ids:
+    - ev-fab75276e75ef9b3
+  - gate: model
+    status: insufficient
+    reason: 报道未说明该部署功能的定价、计费方式或 Databricks 侧的分成安排，付费路径尚不清楚。
+    evidence_ids:
+    - ev-fab75276e75ef9b3
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明部署后的权限控制、数据访问和人工验收机制，交付确定性尚不能确认。
+    evidence_ids:
+    - ev-fab75276e75ef9b3
+  next_validation: 收集 Lovable 官方关于 Databricks 工作区部署的文档或发布说明，核对权限、数据连接、人工确认步骤及计费方式。
+  market: ''
+  job: 业务或数据团队在 Databricks 工作区内，把 AI 生成的应用原型交付为可访问的内部应用。
+  job_en: Business or data teams delivering an AI-generated app prototype as an accessible internal app
+    inside a Databricks workspace.
+  pain: 原型生成后仍需处理工作区部署、权限和数据接入，交付常卡在开发与平台团队之间的交接。
+  pain_en: After a prototype is generated, workspace deployment, permissions and data access still need
+    handling, so delivery often stalls at handoffs between development and platform teams.
+  current_alternative: 团队通常把生成代码导出，再交给开发或数据平台人员配置部署、权限和数据连接。
+  current_alternative_en: Teams typically export generated code and hand it to developers or data platform
+    staff to configure deployment, permissions and data connections.
+  usage_reason: 推断：相较导出代码再人工配置，直接部署到 Databricks 工作区可减少一次环境搬运和交接；需要把原型留在企业数据环境内的团队更可能选择它。
+  usage_reason_en: 'Inference: compared with exporting code and configuring it manually, deploying directly
+    into a Databricks workspace can remove one environment handoff; teams that need prototypes kept inside
+    the enterprise data environment are more likely to choose it.'

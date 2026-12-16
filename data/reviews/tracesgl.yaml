@@ -1,0 +1,41 @@
+- id: req-initial-tracesgl-2026-12-16
+  project_slug: tracesgl
+  level: initial
+  reviewed_at: '2026-12-10T10:24:57Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 材料只有仓库名和 1 星，无法说明它解决什么需求、什么痛点，价值关尚未进入判断。
+    evidence_ids:
+    - ev-7da801acc9294f8e
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：价值不成立，且没有采用、讨论或使用证据。
+    evidence_ids:
+    - ev-7da801acc9294f8e
+  - gate: model
+    status: insufficient
+    reason: 未进入：价值不成立，无法判断买方和付费路径。
+    evidence_ids:
+    - ev-7da801acc9294f8e
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值不成立，无法判断交付确定性和人工边界。
+    evidence_ids:
+    - ev-7da801acc9294f8e
+  next_validation: 收集 traces.gl 仓库的 README、代码目录和 issue，确认它实际提供的功能、输入输出及使用场景。
+  market: ''
+  job: 公开材料未说明谁在什么情况下使用 traces.gl，也未说明它处理什么材料或完成什么任务。
+  job_en: Public material does not state who uses traces.gl, in what situation, what material it handles
+    or what task it completes.
+  pain: 无法从现有材料识别它要解决的具体痛点；仓库只有名称和 1 星，没有功能说明。
+  pain_en: The specific pain point cannot be identified from the available material; the repository has
+    only a name and 1 star, with no functional description.
+  current_alternative: 无法确认当前替代方式，因为尚不清楚它对应哪项工作。
+  current_alternative_en: The current alternative cannot be confirmed because the work it corresponds
+    to is not yet clear.
+  usage_reason: 无法判断使用理由；需要先看到仓库说明、代码结构或使用案例，才能判断它相较旧做法减少了哪一步负担。
+  usage_reason_en: The usage reason cannot be judged; repository documentation, code structure or usage
+    cases are needed first to determine which step it reduces compared with existing practice.

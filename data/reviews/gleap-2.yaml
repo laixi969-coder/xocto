@@ -1,0 +1,42 @@
+- id: req-initial-gleap-2-2026-12-16
+  project_slug: gleap-2
+  level: initial
+  reviewed_at: '2026-12-16T09:51:31Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决支持工单到代码修复之间的转交与复现痛点，旧流程需要人工整理和手动修复。
+    evidence_ids:
+    - ev-f11a44874fab2a7d
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品发布说明，缺少客户案例或用户反馈证明团队已采用该工作流。
+    evidence_ids:
+    - ev-f11a44874fab2a7d
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、计费方式或买方，无法判断按席位还是按工单收费。
+    evidence_ids:
+    - ev-f11a44874fab2a7d
+  - gate: truth
+    status: insufficient
+    reason: 未说明代理如何分派工单、运行测试及人工确认，修复能否确定性合并尚不清楚。
+    evidence_ids:
+    - ev-f11a44874fab2a7d
+  next_validation: 收集 Gleap 2 官方文档或客户案例，核验工单分派、测试验证与人工确认流程及定价。
+  market: ''
+  job: 软件团队的支持与工程人员在收到用户支持工单时，需要把工单内容转化为代码修复并完成合并。
+  job_en: Support and engineering staff at software teams need to convert user support tickets into code
+    fixes and merged changes.
+  pain: 工单到代码修复之间需要人工复现、定位和转交，重复缺陷会占用工程时间并拉长用户等待。
+  pain_en: Moving from ticket to code fix requires manual reproduction, localization, and handoff; repetitive
+    defects consume engineering time and lengthen user waits.
+  current_alternative: 团队通常由支持人员整理工单后转交工程师，工程师再手动复现、修复并提交代码。
+  current_alternative_en: Teams typically have support staff triage tickets and hand them to engineers,
+    who manually reproduce, fix, and submit code.
+  usage_reason: 推断：若代理能直接从工单生成可合并的修复，团队可减少支持到工程之间的转交与复现步骤，因此重复缺陷多、工程人手紧的软件团队会在工单积压时选择它。
+  usage_reason_en: 'Inference: if the agent can generate mergeable fixes directly from tickets, teams
+    can cut handoff and reproduction steps between support and engineering, so software teams with many
+    repetitive defects and tight engineering capacity would choose it when tickets pile up.'

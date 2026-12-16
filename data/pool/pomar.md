@@ -21,7 +21,7 @@ canonical_url: https://bbodi.github.io/pomarlang
 summary: Small, fast compiling, system programming language
 first_seen: '2026-12-15T16:02:15Z'
 last_seen: '2026-12-15T16:02:15Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

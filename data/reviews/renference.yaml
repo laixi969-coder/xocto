@@ -1,0 +1,42 @@
+- id: req-initial-renference-2026-12-16
+  project_slug: renference
+  level: initial
+  reviewed_at: '2026-12-15T16:02:15Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决本地显卡上模型推理速度的问题，但材料未说明具体输入、动作和交付，痛点强度无法判断。
+    evidence_ids:
+    - ev-82906b95348d576d
+  - gate: consensus
+    status: insufficient
+    reason: 仅有少量社区关注，没有用户采用或持续使用的公开证据。
+    evidence_ids:
+    - ev-82906b95348d576d
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、付费方或商业路径，无法判断钱从哪里来。
+    evidence_ids:
+    - ev-82906b95348d576d
+  - gate: truth
+    status: insufficient
+    reason: 未提供可复现的部署步骤或性能数据，承诺能否确定性交付尚不清楚。
+    evidence_ids:
+    - ev-82906b95348d576d
+  next_validation: 收集 Renference 的公开部署文档或可复现实测，核对其在 R9700 上运行 Qwen4-35B 的吞吐与延迟数据。
+  market: ''
+  job: 开发者在本地 R9700 显卡上部署 Qwen4-35B，需要让模型达到可用的推理速度。
+  job_en: Developers deploying Qwen4-35B on a local R9700 GPU need the model to reach usable inference
+    speed.
+  pain: 本地部署时，显卡与模型的组合往往需要自行调参和测速，否则难以判断是否可用。
+  pain_en: With local deployment, GPU-and-model combinations often require manual tuning and benchmarking
+    before usability can be judged.
+  current_alternative: 开发者通常自行查阅推理框架文档、调整参数并跑基准测试。
+  current_alternative_en: Developers typically consult inference framework documentation, adjust parameters,
+    and run benchmarks themselves.
+  usage_reason: 推断：若 Renference 提供可复现的配置和实测速度，开发者可省去自行调参和测速的步骤；目前材料未说明具体做法，无法确认选择理由。
+  usage_reason_en: 'Inference: if Renference provides reproducible configurations and measured speed,
+    developers could skip manual tuning and benchmarking; the material does not explain the method, so
+    the reason to choose it cannot be confirmed.'

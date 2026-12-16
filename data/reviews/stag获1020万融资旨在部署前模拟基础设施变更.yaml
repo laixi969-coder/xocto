@@ -1,0 +1,42 @@
+- id: req-initial-stag获1020万融资旨在部署前模拟基础设施变更-2026-12-16
+  project_slug: stag获1020万融资旨在部署前模拟基础设施变更
+  level: initial
+  reviewed_at: '2026-12-16T09:52:14Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决基础设施变更上线前难以预演影响的痛点，旧替代是预发环境、人工评审和上线后回滚。
+    evidence_ids:
+    - ev-bed9d47bc0057d22
+  - gate: consensus
+    status: insufficient
+    reason: 仅有融资披露，没有客户采用、变更评审使用量或重复使用数据，场景共识尚未形成公开证据。
+    evidence_ids:
+    - ev-bed9d47bc0057d22
+  - gate: model
+    status: insufficient
+    reason: 融资 1,020 万美元只说明资本关注，未披露定价、按环境或按模拟次数收费方式，买方付费路径不明。
+    evidence_ids:
+    - ev-bed9d47bc0057d22
+  - gate: truth
+    status: insufficient
+    reason: 模拟能否准确覆盖真实基础设施变更并给出可信影响判断，公开材料未提供可核验的交付结果。
+    evidence_ids:
+    - ev-bed9d47bc0057d22
+  next_validation: 收集 Stag 官方产品页或文档，核验其模拟的基础设施类型、输入方式、输出报告及定价信息。
+  market: ''
+  job: 平台工程师在基础设施变更上线前模拟改动，评估影响后再决定是否部署。
+  job_en: Platform engineers simulate infrastructure changes before rollout and assess impact before deciding
+    whether to deploy.
+  pain: 基础设施改动一旦上线出错，往往要回滚并影响线上服务，团队缺少在部署前低成本预演影响的手段。
+  pain_en: When an infrastructure change fails in production, teams often must roll back and face service
+    impact, lacking a low-cost way to rehearse effects before deployment.
+  current_alternative: 现有做法是使用预发环境、人工评审或上线后监控与回滚。
+  current_alternative_en: Current alternatives are staging environments, manual review, or post-deployment
+    monitoring and rollback.
+  usage_reason: 推断：Stag 在部署前对基础设施变更做模拟，让工程师先看到影响再决定是否上线，减少上线后才发现问题并回滚的步骤，因此变更频繁的平台团队可能选择它。
+  usage_reason_en: 'Inference: Stag simulates infrastructure changes before deployment so engineers can
+    see impact before rollout, reducing the step of discovering problems and rolling back after launch,
+    which may lead change-heavy platform teams to choose it.'

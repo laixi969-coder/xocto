@@ -1,0 +1,42 @@
+- id: req-initial-localgpt-2026-12-16
+  project_slug: localgpt
+  level: initial
+  reviewed_at: '2026-12-16T09:51:31Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决自托管模型无法在手机访问、又不愿把材料交给第三方云服务的需求，痛点具体。
+    evidence_ids:
+    - ev-a94debc3496830ae
+  - gate: consensus
+    status: insufficient
+    reason: 仅有开源仓库与少量社区讨论，缺少用户评价或采用数据，尚不能判断共识强度。
+    evidence_ids:
+    - ev-a94debc3496830ae
+  - gate: model
+    status: insufficient
+    reason: 开源项目，付费路径未披露；可能来自部署服务或企业支持，属推断。
+    evidence_ids:
+    - ev-a94debc3496830ae
+  - gate: truth
+    status: insufficient
+    reason: 未核验支持的模型接口、安全边界与人工确认流程，交付确定性尚不明确。
+    evidence_ids:
+    - ev-a94debc3496830ae
+  next_validation: 收集 LocalGPT 仓库 README 与 issue 中关于支持的模型接口、部署步骤和用户反馈的公开内容。
+  market: ''
+  job: 自建模型服务器的个人或小团队在手机上处理文档与问答，需要随时访问自有模型。
+  job_en: Individuals or small teams running their own model server need mobile access to their self-hosted
+    models for document Q&A.
+  pain: 自托管模型通常只能在电脑或命令行访问，外出时无法使用；把材料交给第三方云服务又违背自托管的初衷。
+  pain_en: Self-hosted models are usually reachable only from a desktop or command line, so they are unavailable
+    on the go; sending material to third-party cloud services defeats the purpose of self-hosting.
+  current_alternative: 在电脑上通过命令行或网页界面访问自建模型，或改用第三方云端聊天应用。
+  current_alternative_en: Accessing the self-hosted model from a desktop command line or web UI, or switching
+    to a third-party cloud chat app.
+  usage_reason: 推断：客户端把手机上的提问直接转发到用户自己的模型服务器，省去在手机上搭建访问入口的步骤，同时材料不经过第三方云服务，因此自托管用户在外出时会选择它。
+  usage_reason_en: 'Inference: the client forwards phone questions directly to the user''s own model server,
+    removing the step of building a mobile access point while keeping material off third-party clouds,
+    so self-hosting users would choose it while away from their desk.'

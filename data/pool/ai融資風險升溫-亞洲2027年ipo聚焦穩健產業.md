@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiYkFVX3lxTE1ZOTdLRnNGYjRF
 summary: AI融資風險升溫 亞洲2027年IPO聚焦穩健產業 大紀元新聞網
 first_seen: '2026-12-15T16:03:05Z'
 last_seen: '2026-12-15T16:03:05Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

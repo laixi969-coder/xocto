@@ -1,0 +1,41 @@
+- id: req-initial-deskdive-2026-12-16
+  project_slug: deskdive
+  level: initial
+  reviewed_at: '2026-12-16T09:51:31Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它解决什么需求、什么痛点均未说明，仅知是 16 MB 的 Rust 替代品，无法还原旧工作流与交付。
+    evidence_ids:
+    - ev-20e535fcd741d2c8
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：价值关证据不足，社区 27 分、5 条评论只反映关注度，不能说明场景共识。
+    evidence_ids:
+    - ev-20e535fcd741d2c8
+  - gate: model
+    status: insufficient
+    reason: 未进入：价值关证据不足，材料未披露定价、买方或任何付费路径。
+    evidence_ids:
+    - ev-20e535fcd741d2c8
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值关证据不足，无法判断其承诺能否确定性交付及人工边界。
+    evidence_ids:
+    - ev-20e535fcd741d2c8
+  next_validation: 收集 DeskDive 仓库 README 与发布说明，确认其输入、执行动作、交付结果及与 OpenAI Skydive 的具体差异。
+  market: ''
+  job: 材料未说明谁会在什么情况下打开 DeskDive，也未说明它处理什么材料、完成什么任务。
+  job_en: The material does not state who would open DeskDive, in what situation, what material it handles,
+    or what task it completes.
+  pain: 材料只称其为 OpenAI Skydive 的替代品，未说明替代的是哪一步旧工作、该步骤为何痛苦或代价高。
+  pain_en: The material only calls it an alternative to OpenAI Skydive and does not identify which old
+    step it replaces or why that step is painful or costly.
+  current_alternative: 候选材料指向 OpenAI Skydive 作为被替代对象，但未描述用户当前如何使用它或如何绕过它。
+  current_alternative_en: The candidate points to OpenAI Skydive as the incumbent, but does not describe
+    how users currently use or work around it.
+  usage_reason: 无法判断用户为何选择它：材料未说明它相较 OpenAI Skydive 减少了哪一步负担或改善了哪项可核对结果，仅给出体积和语言。
+  usage_reason_en: 'Why users would choose it cannot be judged: the material does not show which step
+    it removes versus OpenAI Skydive or which checkable result it improves, giving only size and language.'

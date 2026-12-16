@@ -34,7 +34,7 @@ summary: A relatively small crop of U.S. venture-backed IPOs delivered record pr
   and SpaceX raised about $180 billion combined
 first_seen: '2026-12-15T16:02:57Z'
 last_seen: '2026-12-15T16:02:57Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

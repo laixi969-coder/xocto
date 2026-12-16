@@ -1,0 +1,44 @@
+- id: req-initial-papr-code-context-2026-12-16
+  project_slug: papr-code-context
+  level: initial
+  reviewed_at: '2026-12-16T09:52:06Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者在陌生代码库中找不到字面搜索漏掉的相关文件这一需求，痛点具体且不解决的后果是排障变慢或改错位置。
+    evidence_ids:
+    - ev-60121f964e2a640e
+  - gate: consensus
+    status: insufficient
+    reason: 仅有少量关注度，没有用户反馈、客户案例或采用数据，无法判断开发者是否已形成使用共识。
+    evidence_ids:
+    - ev-60121f964e2a640e
+  - gate: model
+    status: insufficient
+    reason: 开源演示未披露定价、付费路径或部署方式，买方可能是个人开发者或团队，但均未核验。
+    evidence_ids:
+    - ev-60121f964e2a640e
+  - gate: truth
+    status: insufficient
+    reason: 未提供召回准确率、延迟或人工确认边界，无法判断交付是否稳定可靠。
+    evidence_ids:
+    - ev-60121f964e2a640e
+  next_validation: 收集该开源项目的仓库说明、issue 讨论或可复现实测，核验其在真实代码库上找回字面搜索漏掉文件的召回效果。
+  market: ''
+  job: 开发者在接手陌生代码库或排查缺陷时，面对大量源码文件，需要找到与问题相关但字面搜索未命中的文件，以确定下一步阅读和修改的位置。
+  job_en: Developers taking over an unfamiliar codebase or debugging a defect must find relevant source
+    files that literal search misses, so they can decide where to read and edit next.
+  pain: 字面搜索依赖准确的标识符和关键词，当开发者不知道函数名或命名与问题描述不一致时，只能逐个翻目录、读文件，定位成本高且容易漏掉关键文件。
+  pain_en: Literal search depends on exact identifiers and keywords; when developers do not know the function
+    name or naming diverges from the problem description, they must browse directories and read files
+    one by one, which is costly and easily misses key files.
+  current_alternative: 开发者目前用 grep、IDE 全局搜索、目录浏览和人工阅读，或把整个仓库交给通用对话助手提问。
+  current_alternative_en: Developers currently use grep, IDE global search, directory browsing and manual
+    reading, or paste the whole repository into a general chat assistant.
+  usage_reason: 推断：相较 grep 加人工翻目录，它按问题描述直接返回候选文件，省去反复换关键词和逐层浏览目录的步骤，因此不熟悉仓库命名习惯的开发者更可能在排障初期选择它；实际召回效果尚无公开验证。
+  usage_reason_en: 'Inference: compared with grep plus manual directory browsing, it returns candidate
+    files directly from a problem description, skipping repeated keyword rewrites and layer-by-layer browsing,
+    so developers unfamiliar with a repository''s naming conventions are more likely to choose it early
+    in debugging; actual recall quality is not publicly verified.'

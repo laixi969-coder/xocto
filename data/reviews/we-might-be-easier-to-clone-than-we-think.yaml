@@ -1,0 +1,43 @@
+- id: req-initial-we-might-be-easier-to-clone-than-we-think-2026-12-16
+  project_slug: we-might-be-easier-to-clone-than-we-think
+  level: initial
+  reviewed_at: '2026-12-15T16:02:57Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决制药公司访谈医生成本高、难约的问题，旧做法是直接约访真实医生或委托研究公司，任务和痛点明确。
+    evidence_ids:
+    - ev-60ca55318634e6b1
+  - gate: consensus
+    status: supported
+    reason: 报道称已有一千多名医生参与，且制药公司付费访谈克隆，显示供给和买方都已出现。
+    evidence_ids:
+    - ev-60ca55318634e6b1
+  - gate: model
+    status: supported
+    reason: 报道明确 Brox 向制药公司收费提供克隆访谈，并向医生支付最高 3000 美元，买方和付费路径清楚。
+    evidence_ids:
+    - ev-60ca55318634e6b1
+  - gate: truth
+    status: insufficient
+    reason: 报道未说明克隆回答与真实医生处方行为的偏差、医生授权范围及研究结论的使用边界。
+    evidence_ids:
+    - ev-60ca55318634e6b1
+  next_validation: 收集 Brox 官方客户案例或独立报道，确认制药公司如何使用克隆访谈结果及其与真实医生访谈的偏差说明。
+  market: ''
+  job: 制药公司的市场研究人员需要了解医生的处方偏好，在难以约到足够多医生时，访谈 Brox 生成的医生 AI 克隆完成市场研究。
+  job_en: Market researchers at pharmaceutical companies need to understand doctors' prescribing preferences
+    and, when enough doctors are hard to schedule, interview Brox-generated doctor AI clones to complete
+    market research.
+  pain: 真实医生访谈成本高、时间难约，制药公司难以快速获得足够样本的医生反馈。
+  pain_en: Real doctor interviews are costly and hard to schedule, making it difficult for pharmaceutical
+    companies to quickly obtain feedback from enough doctors.
+  current_alternative: 制药公司通常直接约访真实医生或委托市场研究公司组织专家访谈。
+  current_alternative_en: Pharmaceutical companies typically schedule real doctors directly or commission
+    market research firms to organize expert interviews.
+  usage_reason: 报道称克隆访谈比访谈真实医生更便宜、更容易安排，因此制药公司会在需要快速获得医生反馈时选择它；但克隆回答能否代表真实处方行为仍需核验。
+  usage_reason_en: The report says clone interviews are cheaper and more accessible than interviewing
+    real doctors, so pharmaceutical companies may choose them when they need doctor feedback quickly;
+    whether clone answers represent real prescribing behavior still needs verification.

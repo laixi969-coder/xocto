@@ -21,7 +21,7 @@ canonical_url: https://huasheng.ai/orange-books/antigravity
 summary: Google Antigravity从入门到上手 · 橙皮书系列 · 用一个小网站从零做到上线的agent工具实战手册
 first_seen: '2026-12-09T06:46:25Z'
 last_seen: '2026-12-15T16:02:26Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

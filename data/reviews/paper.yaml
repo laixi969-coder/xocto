@@ -82,3 +82,45 @@
     so it is impossible to state which workflow step is reduced or which verifiable outcome is improved.
     The only fact available is its inclusion in Madrona''s early-stage list in the design category, insufficient
     to build a usage rationale.'
+- id: req-initial-paper-2026-12-16
+  project_slug: paper
+  level: initial
+  reviewed_at: '2026-12-16T09:52:07Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它解决什么需求、什么痛点尚无法从公开材料还原，仅知属于设计类 AI 代理公司。
+    evidence_ids:
+    - ev-a1d06d48f79fb80d
+  - gate: consensus
+    status: insufficient
+    reason: 仅有一份早期阶段名单收录，未说明设计团队是否已采用或形成使用共识。
+    evidence_ids:
+    - ev-a1d06d48f79fb80d
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、买方或收费方式，无法判断钱从哪一方来。
+    evidence_ids:
+    - ev-a1d06d48f79fb80d
+  - gate: truth
+    status: insufficient
+    reason: 缺少功能说明与交付细节，无法核对承诺能否确定性交付及人工确认边界。
+    evidence_ids:
+    - ev-a1d06d48f79fb80d
+  next_validation: 收集 Paper 官网的产品说明或定价页，确认其 AI 代理接收的设计材料、执行动作与交付结果。
+  market: ''
+  job: 设计团队在界面设计阶段处理画布与设计稿，用 AI 代理完成具体设计任务。
+  job_en: Design teams working on canvases and design files during interface design, using AI agents to
+    complete specific design tasks.
+  pain: 公开材料只说明 Paper 属于设计类 AI 代理公司，未说明它替代哪一步旧工作或造成什么具体痛点。
+  pain_en: Public material only places Paper among design AI-agent companies; it does not say which old
+    step it replaces or what specific pain it addresses.
+  current_alternative: 公开材料未说明设计团队目前用什么工具或流程完成同类任务。
+  current_alternative_en: Public material does not describe what tools or processes design teams currently
+    use for the same task.
+  usage_reason: 推断：若 AI 代理能直接在设计画布上完成改稿并交付可编辑结果，设计团队可能减少手工调整步骤；但缺少功能与交付细节，无法确认选择理由。
+  usage_reason_en: 'Inference: if AI agents can revise directly on the design canvas and deliver editable
+    output, design teams might cut manual adjustment steps; without feature and deliverable details, the
+    reason to choose it cannot be confirmed.'

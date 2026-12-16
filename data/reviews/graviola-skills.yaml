@@ -1,0 +1,40 @@
+- id: req-initial-graviola-skills-2026-12-16
+  project_slug: graviola-skills
+  level: initial
+  reviewed_at: '2026-12-15T16:02:26Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决投资或招聘人员检索人物资料并比对证据的需求，痛点是人工检索耗时且易遗漏。
+    evidence_ids:
+    - ev-7800d37781e881ca
+  - gate: consensus
+    status: insufficient
+    reason: 仅有开源项目描述与关注度，缺少用户反馈或客户案例。
+    evidence_ids:
+    - ev-7800d37781e881ca
+  - gate: model
+    status: insufficient
+    reason: 未披露定价或付费路径，无法判断收入模式。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 未说明证据来源与人工确认边界，交付确定性无法核验。
+    evidence_ids: []
+  next_validation: 查看 Graviola 官方文档或定价页，确认人物搜索工作区的数据来源、使用限制与付费方式。
+  market: ''
+  job: 投资或招聘人员在筛选候选人时，用助手检索人物资料、比对证据并准备外联内容。
+  job_en: Investment or recruiting staff screening candidates use an assistant to research people, compare
+    evidence, and prepare outreach.
+  pain: 人物背景分散在多个来源，人工检索与比对耗时，且容易遗漏关键证据。
+  pain_en: People's backgrounds are scattered across sources; manual research and comparison are time-consuming
+    and prone to missing key evidence.
+  current_alternative: 人员手动搜索公开资料、整理表格并撰写外联邮件。
+  current_alternative_en: Staff manually search public sources, compile spreadsheets, and write outreach
+    emails.
+  usage_reason: 推断：若助手能通过 MCP 直接检索并比对人物证据，人员可省去逐条搜索与整理表格的步骤，因此在批量筛选候选人时可能选择它；实际准确性尚未核验。
+  usage_reason_en: 'Inference: if the assistant can retrieve and compare people evidence directly via
+    MCP, staff can skip step-by-step searching and spreadsheet compilation, so they may choose it when
+    screening candidates in bulk; actual accuracy is unverified.'

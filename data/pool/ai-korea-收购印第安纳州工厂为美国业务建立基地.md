@@ -1,6 +1,6 @@
 ---
 slug: ai-korea-收购印第安纳州工厂为美国业务建立基地
-name: AI Korea 收购印第安纳州工厂，为美国业务建立基地
+name: AI Korea
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMihgFBVV95cUxQR3E4RG9seEN0
 summary: AI Korea 收购印第安纳州工厂，为美国业务建立基地 remio
 first_seen: '2026-12-16T09:52:14Z'
 last_seen: '2026-12-16T09:52:14Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# AI Korea 收购印第安纳州工厂，为美国业务建立基地
+# AI Korea
 
 AI Korea 收购印第安纳州工厂，为美国业务建立基地 remio
 

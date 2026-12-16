@@ -1,0 +1,41 @@
+- id: req-initial-openpilot-10-2026-12-16
+  project_slug: openpilot-10
+  level: initial
+  reviewed_at: '2026-12-16T09:51:31Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决长途驾驶中持续控制车道与车距的疲劳问题，替代原厂辅助驾驶或纯人工驾驶，价值结构成立。
+    evidence_ids:
+    - ev-7d65738967603103
+  - gate: consensus
+    status: insufficient
+    reason: 社区讨论热度高，但材料未提供用户反馈或持续使用证据，无法判断共识强度。
+    evidence_ids:
+    - ev-7d65738967603103
+  - gate: model
+    status: insufficient
+    reason: 开源项目，但材料未说明 1.0 的收费、硬件成本或商业路径。
+    evidence_ids:
+    - ev-7d65738967603103
+  - gate: truth
+    status: insufficient
+    reason: 材料未提供 1.0 的功能细节、安全边界或交付结果，无法核验承诺能否确定交付。
+    evidence_ids:
+    - ev-7d65738967603103
+  next_validation: 收集 openpilot 1.0 官方发布说明与支持车型列表，核验其功能范围、安全边界和交付方式。
+  market: ''
+  job: 车主在长途或通勤驾驶中，处理车辆转向与加减速控制，以完成辅助驾驶任务。
+  job_en: Vehicle owners handling steering and acceleration control during long-distance or commuting
+    drives to complete assisted-driving tasks.
+  pain: 长时间驾驶需要持续保持车道和车距，容易疲劳；原厂辅助驾驶功能往往受车型和价格限制。
+  pain_en: Long drives require sustained lane and distance control and cause fatigue; factory driver-assistance
+    features are often limited by vehicle model and price.
+  current_alternative: 使用原厂驾驶辅助功能，或完全人工驾驶。
+  current_alternative_en: Using factory driver-assistance features or driving entirely manually.
+  usage_reason: 推断：openpilot 通过摄像头与传感器数据直接控制转向和加减速，让部分车型的车主无需依赖原厂高配即可获得辅助驾驶，因此会在长途或通勤场景选择它。
+  usage_reason_en: 'Inference: openpilot directly controls steering and acceleration from camera and sensor
+    data, letting owners of some models obtain assisted driving without relying on high-end factory options,
+    so they would choose it for long-distance or commuting drives.'

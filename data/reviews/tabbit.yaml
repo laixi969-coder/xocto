@@ -1,0 +1,42 @@
+- id: req-initial-tabbit-2026-12-16
+  project_slug: tabbit
+  level: initial
+  reviewed_at: '2026-12-15T16:02:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决跨应用写作时缺少统一补全入口、重复输入耗时的问题，用户需在工具间切换或手工重打，痛点具体。
+    evidence_ids:
+    - ev-6109fccbad1e3e2b
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品页一句说明，无用户评价、客户案例或采用数据，无法判断跨应用补全的需求强度。
+    evidence_ids:
+    - ev-6109fccbad1e3e2b
+  - gate: model
+    status: challenged
+    reason: 产品标注免费，未披露任何付费路径或买方，商业来源不明。
+    evidence_ids:
+    - ev-6109fccbad1e3e2b
+  - gate: truth
+    status: insufficient
+    reason: 未说明补全如何触发、支持哪些应用及用户如何确认建议，交付确定性无法核验。
+    evidence_ids:
+    - ev-6109fccbad1e3e2b
+  next_validation: 收集 Tabbit 官方定价页或产品文档，确认其收费方式、支持的应用范围与补全触发机制。
+  market: ''
+  job: Mac 用户在任意应用中撰写邮件、文档或代码时，需要随输入出现的补全建议以减少打字。
+  job_en: Mac users writing emails, documents, or code in any app need inline completion suggestions to
+    reduce typing.
+  pain: 跨应用写作时用户需在多个工具间切换或手工重复输入，缺少统一的补全入口，重复性文字工作耗时。
+  pain_en: When writing across apps, users switch between tools or retype manually, lacking a unified
+    completion entry and spending time on repetitive text.
+  current_alternative: 目前常见做法是使用各应用自带的补全、系统输入法，或复制到聊天工具中改写。
+  current_alternative_en: The common workaround is using each app's built-in completion, the system input
+    method, or copying text into a chat tool to rewrite.
+  usage_reason: 推断：相较在各应用间切换或复制到聊天工具，产品在任意应用内直接给出续写建议，省去切换与粘贴步骤，因此高频跨应用打字的 Mac 用户会在重复写作场景中选择它。
+  usage_reason_en: 'Inference: compared with switching apps or copying into a chat tool, the product suggests
+    continuations directly inside any app, removing switching and pasting steps, so Mac users who type
+    frequently across apps would choose it for repetitive writing.'

@@ -1,0 +1,42 @@
+- id: req-initial-开源版230发布禅道正式迈向智能研发工厂ai对话和智能体支持编码工时和需求规模增加按人天记录-2026-12-16
+  project_slug: 开源版230发布禅道正式迈向智能研发工厂ai对话和智能体支持编码工时和需求规模增加按人天记录
+  level: initial
+  reviewed_at: '2026-12-16T09:52:14Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决编码产出与工时、需求规模分散记录、按人天核算需人工回填的痛点，旧流程可还原。
+    evidence_ids:
+    - ev-b34d2dd124577d83
+  - gate: consensus
+    status: insufficient
+    reason: 仅有版本发布信息，未见团队采用、留存或客户案例，强场景存在但采用信号不足。
+    evidence_ids:
+    - ev-b34d2dd124577d83
+  - gate: model
+    status: insufficient
+    reason: 开源版可免费获取，付费路径与商业版定价未在材料中披露，买方与收费方式仍不明确。
+    evidence_ids:
+    - ev-b34d2dd124577d83
+  - gate: truth
+    status: insufficient
+    reason: AI编码与按人天记录的实际交付质量、人工确认边界及安全约束均未在材料中说明。
+    evidence_ids:
+    - ev-b34d2dd124577d83
+  next_validation: 禅道官方23.0发布说明或文档中关于AI对话、智能体编码与按人天记录工时/需求规模的具体流程与商业版定价页。
+  market: ''
+  job: 研发团队在禅道里推进需求与编码任务时，用AI对话和智能体处理编码，并把工时和需求规模按人天记入项目，供排期与核算使用。
+  job_en: R&D teams advancing requirements and coding tasks in ZenTao use AI chat and agents for coding
+    and record effort and requirement size in person-days for scheduling and accounting.
+  pain: 编码产出与工时、需求规模分散在不同工具，按人天核算时需人工回填和核对，容易失真。
+  pain_en: Coding output, effort and requirement size live in separate tools, so person-day accounting
+    requires manual backfilling and checking and is error-prone.
+  current_alternative: 在禅道等系统里手工登记工时与需求规模，编码另用独立AI助手，再人工汇总。
+  current_alternative_en: Manually logging effort and requirement size in systems like ZenTao, coding
+    with a separate AI assistant, then consolidating by hand.
+  usage_reason: 推断：AI对话与智能体在项目系统内直接处理编码，工时与需求规模按人天就地记录，省去跨工具回填与核对这一步，因此需要按人天核算的项目制研发团队会在排期与结算时选择它。
+  usage_reason_en: 'Inference: AI chat and agents handle coding inside the project system and effort and
+    requirement size are recorded in person-days on the spot, removing cross-tool backfilling and checking,
+    so project-based R&D teams that account in person-days would choose it for scheduling and settlement.'

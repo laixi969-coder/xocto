@@ -22,7 +22,7 @@ summary: Tuesday Labs is betting that a cute and relatable robot will get into h
   that looks like the Terminator.
 first_seen: '2026-12-16T09:52:07Z'
 last_seen: '2026-12-16T09:52:07Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

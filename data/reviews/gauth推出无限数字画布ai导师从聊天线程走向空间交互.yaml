@@ -1,0 +1,42 @@
+- id: req-initial-gauth推出无限数字画布ai导师从聊天线程走向空间交互-2026-12-16
+  project_slug: gauth推出无限数字画布ai导师从聊天线程走向空间交互
+  level: initial
+  reviewed_at: '2026-12-15T16:03:05Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决学生多步解题时题目、草稿与讲解分散、回看困难的问题，空间画布直接对应这一任务。
+    evidence_ids:
+    - ev-92fe072dcb56f3c0
+  - gate: consensus
+    status: insufficient
+    reason: 仅有发布报道，未见学生采用、留存或对空间交互的反馈。
+    evidence_ids:
+    - ev-92fe072dcb56f3c0
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、付费方式或买方，学生个人付费还是学校采购尚不明确。
+    evidence_ids:
+    - ev-92fe072dcb56f3c0
+  - gate: truth
+    status: insufficient
+    reason: 画布能否稳定识别手写草稿并给出可核对的推导步骤，公开材料未说明。
+    evidence_ids:
+    - ev-92fe072dcb56f3c0
+  next_validation: 收集 Gauth 官方产品页或应用商店说明，核验画布支持哪些输入、是否按题或订阅收费以及是否有学生使用反馈。
+  market: ''
+  job: 学生在做数学、物理等多步题时，需要把题目、草稿和讲解放在一起，逐步追问并核对推导。
+  job_en: Students solving multi-step math or physics problems need questions, scratch work and explanations
+    together to query and verify each derivation step.
+  pain: 纯聊天线程里题目、草稿和讲解容易分散，回看某一步要反复滚动和重述上下文。
+  pain_en: In a pure chat thread, questions, scratch work and explanations scatter, so revisiting a step
+    requires scrolling and restating context.
+  current_alternative: 学生通常用拍照搜题、通用聊天助手或请家教，在纸面草稿和聊天窗口之间来回切换。
+  current_alternative_en: Students typically use photo-based problem search, general chat assistants or
+    a tutor, switching between paper scratch work and a chat window.
+  usage_reason: 推断：画布把题目与讲解放在同一空间，学生可直接指向某一步追问，减少重述上下文和来回切换；具体是否比拍照搜题更省步骤仍缺实测。
+  usage_reason_en: 'Inference: the canvas keeps the problem and explanation in one space so students can
+    point at a step and ask, reducing restatement and switching; whether it saves steps versus photo search
+    lacks testing.'

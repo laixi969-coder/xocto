@@ -1,6 +1,6 @@
 ---
 slug: datasette-secrets-03a1
-name: datasette-secrets 0.3a1
+name: datasette-secrets
 builder: ''
 category: ''
 summary_zh: ''
@@ -23,7 +23,7 @@ summary: 'Release: datasette-secrets 0.3a1 This plugin allows you to manage secr
   new release fixes one minor bug and upgrades the UI. Tags: datasette'
 first_seen: '2026-12-16T09:52:07Z'
 last_seen: '2026-12-16T09:52:07Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:
@@ -34,7 +34,7 @@ sightings:
   kind: news
 ---
 
-# datasette-secrets 0.3a1
+# datasette-secrets
 
 Release: datasette-secrets 0.3a1 This plugin allows you to manage secrets (API keys and suchlike) directly in the Datasette instance, storing them as encrypted values in your internal.db database. The new release fixes one minor bug and upgrades the UI. Tags: datasette
 

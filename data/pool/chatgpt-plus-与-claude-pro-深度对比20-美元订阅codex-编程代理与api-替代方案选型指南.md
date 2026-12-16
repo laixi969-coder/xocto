@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE03NkhjYlhSTnVv
 summary: ChatGPT Plus 与 Claude Pro 深度对比：20 美元订阅、Codex 编程代理与API 替代方案选型指南 CSDN
 first_seen: '2026-12-16T09:52:14Z'
 last_seen: '2026-12-16T09:52:14Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

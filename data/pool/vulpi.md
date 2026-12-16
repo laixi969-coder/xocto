@@ -21,7 +21,7 @@ canonical_url: https://vulpi-apps.github.io
 summary: a Tauri alternative. 660× less dev disk space, 8.7× faster build
 first_seen: '2026-12-15T16:02:15Z'
 last_seen: '2026-12-15T16:02:15Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

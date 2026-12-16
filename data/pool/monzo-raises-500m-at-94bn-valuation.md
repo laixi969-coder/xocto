@@ -1,6 +1,6 @@
 ---
 slug: monzo-raises-500m-at-94bn-valuation
-name: Monzo raises $500m at $9.4bn valuation
+name: Monzo
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://sifted.eu/articles/monzo-funding-round-500
 summary: ''
 first_seen: '2026-12-15T16:02:57Z'
 last_seen: '2026-12-15T16:02:57Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# Monzo raises $500m at $9.4bn valuation
+# Monzo
 
 _（源没给简介）_
 

@@ -1,0 +1,42 @@
+- id: req-initial-stoic-browser-2026-12-16
+  project_slug: stoic-browser
+  level: initial
+  reviewed_at: '2026-12-15T16:02:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多代理共用登录态导致会话覆盖、账号串用的问题，用户需反复登录或手工切换，痛点具体且不采用有明确代价。
+    evidence_ids:
+    - ev-d03b3e630009625a
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品页一句说明，无用户评价、客户案例或采用数据，无法判断多代理网页操作场景的需求强度。
+    evidence_ids:
+    - ev-d03b3e630009625a
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、买方类型或收费方式，无法判断钱来自个人订阅还是团队采购。
+    evidence_ids:
+    - ev-d03b3e630009625a
+  - gate: truth
+    status: insufficient
+    reason: 未说明代理如何被授权、登录凭据如何保管及人工确认边界，交付确定性无法核验。
+    evidence_ids:
+    - ev-d03b3e630009625a
+  next_validation: 收集 Stoic Browser 官方定价页或部署文档，确认其收费方式、代理授权与登录凭据管理机制。
+  market: ''
+  job: 运营或研究人员在让多个 AI 代理分别处理不同账号的网页任务时，需要每个代理在独立登录状态下完成操作。
+  job_en: Operations or research staff need each AI agent to complete web tasks under a separate login
+    state when multiple agents handle different accounts.
+  pain: 多个代理共用同一浏览器登录态会互相覆盖会话、串用账号，用户不得不反复登录或手工切换，任务难以并行且容易出错。
+  pain_en: Agents sharing one browser login state overwrite each other's sessions and mix accounts, forcing
+    repeated logins or manual switching and making parallel tasks error-prone.
+  current_alternative: 目前常见做法是手工切换浏览器配置文件、反复登录登出，或为每个代理单独准备环境。
+  current_alternative_en: The common workaround is manually switching browser profiles, logging in and
+    out repeatedly, or preparing a separate environment for each agent.
+  usage_reason: 推断：相较手工切换配置文件，产品让每个代理直接拥有独立已登录工作区，省去每次任务前的登录与切换步骤，因此需要多账号并行网页操作的运营或研究团队会在代理任务增多时选择它。
+  usage_reason_en: 'Inference: compared with manually switching profiles, the product gives each agent
+    its own signed-in workspace, removing the login and switching step before each task, so operations
+    or research teams running multi-account web tasks would choose it as agent tasks multiply.'

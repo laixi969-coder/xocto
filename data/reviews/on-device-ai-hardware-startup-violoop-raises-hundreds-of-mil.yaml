@@ -1,0 +1,42 @@
+- id: req-initial-on-device-ai-hardware-startup-violoop-raises-hundreds-of-mil-2026-12-16
+  project_slug: on-device-ai-hardware-startup-violoop-raises-hundreds-of-mil
+  level: initial
+  reviewed_at: '2026-09-01T14:56:33Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 材料未说明具体用户任务、痛点和交付结果，无法判断端侧硬件相较现有个人代理入口的价值。
+    evidence_ids:
+    - ev-068b0b2a21adf016
+  - gate: consensus
+    status: insufficient
+    reason: 只有融资报道，未见用户采用、客户案例或持续使用证据；融资不能证明需求。
+    evidence_ids:
+    - ev-068b0b2a21adf016
+  - gate: model
+    status: insufficient
+    reason: 未披露硬件售价、订阅或其他收入路径，买方和付费方式均不明确。
+    evidence_ids:
+    - ev-068b0b2a21adf016
+  - gate: truth
+    status: insufficient
+    reason: 未说明端侧模型能力、隐私边界、人工确认机制或实际交付是否稳定。
+    evidence_ids:
+    - ev-068b0b2a21adf016
+  next_validation: 收集 Violoop 官方产品页或发布材料，核验硬件形态、具体个人代理任务、定价与交付方式。
+  market: ''
+  job: 个人用户希望通过端侧硬件完成日常个人代理任务，但材料未说明具体任务、输入材料和交付结果。
+  job_en: Individual users want on-device hardware to complete daily personal agent tasks, but materials
+    do not specify the task, input, or delivered result.
+  pain: 材料只给出个人代理品类，未说明用户当前遇到的具体痛点，也未说明为何需要独立硬件而非手机或电脑。
+  pain_en: Materials give only the personal agent category, without the specific user pain or why standalone
+    hardware is needed instead of a phone or computer.
+  current_alternative: 公开材料未说明现有替代方式；手机助手、电脑软件或云端代理是否构成替代仍待核验。
+  current_alternative_en: Public materials do not identify current alternatives; whether phone assistants,
+    desktop software, or cloud agents substitute remains unverified.
+  usage_reason: 目前无法判断用户为何选择 Violoop；融资和品类定位不能解释具体使用理由，需先核验硬件形态、任务闭环和交付结果。
+  usage_reason_en: It is not yet possible to judge why users would choose Violoop; financing and category
+    positioning do not explain usage, so hardware form, task loop, and delivered result must first be
+    verified.

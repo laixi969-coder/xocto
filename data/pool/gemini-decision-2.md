@@ -21,7 +21,7 @@ canonical_url: https://blog.google/innovation-and-ai/models-and-research/gemini-
 summary: https:&#x2F;&#x2F;artificialanalysis.ai&#x2F;evaluations&#x2F;artificial-analysi...
 first_seen: '2026-12-16T09:51:31Z'
 last_seen: '2026-12-16T09:51:31Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

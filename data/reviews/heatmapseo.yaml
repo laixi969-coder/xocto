@@ -1,0 +1,42 @@
+- id: req-initial-heatmapseo-2026-12-16
+  project_slug: heatmapseo
+  level: initial
+  reviewed_at: '2026-12-15T16:02:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决本地商家判断周边搜索排名分布的需求，痛点具体，现有替代是人工逐点查询。
+    evidence_ids:
+    - ev-0e40f3969aa6e9c5
+  - gate: consensus
+    status: insufficient
+    reason: 候选材料没有用户反馈、采用案例或使用数据，无法判断本地商家是否已形成使用共识。
+    evidence_ids:
+    - ev-0e40f3969aa6e9c5
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径，买方可能是本地商家或 SEO 代理商，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-0e40f3969aa6e9c5
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明 AI 在采集或生成热力图中的具体动作，也未提供交付结果的可核对证据。
+    evidence_ids:
+    - ev-0e40f3969aa6e9c5
+  next_validation: 收集仓库 README 或 issue 中关于排名采集方式、热力图输出格式和实际使用反馈的公开记录。
+  market: ''
+  job: 本地商家或 SEO 服务商在评估门店周边搜索排名时，需要按地理位置采集 Google Maps 排名并生成热力图。
+  job_en: Local businesses or SEO agencies assessing store-area search rankings need to collect Google
+    Maps rankings by location and generate heatmaps.
+  pain: 单一位置的排名无法反映门店周边不同街区的搜索表现，人工逐点查询耗时且难以汇总。
+  pain_en: A single-location ranking does not reflect search performance across neighborhoods around a
+    store, and manual point-by-point checks are slow and hard to aggregate.
+  current_alternative: 人工在不同位置搜索 Google Maps，或用通用排名追踪工具逐关键词查询。
+  current_alternative_en: Manually searching Google Maps from different locations, or using generic rank
+    trackers to query keyword by keyword.
+  usage_reason: 推断：相比人工逐点查询，HeatmapSEO 按地理位置批量采集排名并直接生成热力图，省去手工记录和制图步骤；需要向客户展示周边排名差异的本地 SEO 服务商会因此选择它。
+  usage_reason_en: 'Inference: compared with manual point-by-point checks, HeatmapSEO collects rankings
+    by location in batch and generates a heatmap directly, removing manual recording and charting; local
+    SEO agencies needing to show clients neighborhood ranking differences would choose it.'

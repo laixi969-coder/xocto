@@ -1,0 +1,43 @@
+- id: req-initial-dust-image-to-3d-2026-12-16
+  project_slug: dust-image-to-3d
+  level: initial
+  reviewed_at: '2026-12-16T09:52:06Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决从参考图或文字快速得到可编辑三维资产的需求，痛点在于手工建模和不可编辑生成结果带来的返工。
+    evidence_ids:
+    - ev-e751818d50e541c6
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有应用说明和4个点赞，缺少用户反馈、采用案例或重复使用证据。
+    evidence_ids:
+    - ev-e751818d50e541c6
+  - gate: model
+    status: insufficient
+    reason: 未披露定价或付费路径；可能的模式是按次生成或团队订阅，但这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-e751818d50e541c6
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明生成质量、可编辑程度、版权归属和人工确认边界，无法核验交付是否稳定。
+    evidence_ids:
+    - ev-e751818d50e541c6
+  next_validation: 收集该应用的公开页面、示例输出或用户评价，核验生成结果的可编辑程度、质量及使用限制。
+  market: ''
+  job: 游戏或三维设计人员在需要快速得到可编辑三维资产时，用参考图片或文字描述生成 sand3d 程序和 GLB 文件，再进入后续修改。
+  job_en: Game or 3D designers needing a quick editable 3D asset use a reference image or text description
+    to generate a sand3d program and GLB file, then continue editing.
+  pain: 从参考图或文字到可用三维资产通常要经过建模、贴图和导出，早期原型阶段反复手工制作成本高，生成结果若不可编辑又难以继续修改。
+  pain_en: Turning a reference image or text into a usable 3D asset usually requires modeling, texturing
+    and export; manual iteration is costly in early prototyping, and generated results that cannot be
+    edited are hard to refine.
+  current_alternative: 目前常见做法是手工建模、使用传统三维软件，或先用图像生成工具出概念图再交给建模人员制作。
+  current_alternative_en: The common workaround is manual modeling in traditional 3D software, or generating
+    concept images first and handing them to modelers.
+  usage_reason: 推断：相较手工建模或只拿到不可编辑的模型，该应用同时给出 sand3d 程序和 GLB，减少从参考图到可修改资产之间的转换步骤；需要快速迭代原型的游戏和三维设计人员会在早期资产制作时选择它。
+  usage_reason_en: 'Inference: compared with manual modeling or receiving only a non-editable model, the
+    app provides both a sand3d program and a GLB, reducing conversion steps from reference image to modifiable
+    asset; game and 3D designers iterating on prototypes would choose it for early asset production.'

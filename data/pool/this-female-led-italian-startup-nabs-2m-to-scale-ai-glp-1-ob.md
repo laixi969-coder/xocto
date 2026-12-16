@@ -22,7 +22,7 @@ summary: This female-led Italian startup nabs €2M to scale AI GLP-1 obesity ca
   Tech Funding News
 first_seen: '2026-09-01T08:02:06Z'
 last_seen: '2026-09-01T14:56:33Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

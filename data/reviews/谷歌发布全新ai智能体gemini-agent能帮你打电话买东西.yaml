@@ -1,0 +1,42 @@
+- id: req-initial-谷歌发布全新ai智能体gemini-agent能帮你打电话买东西-2026-12-16
+  project_slug: 谷歌发布全新ai智能体gemini-agent能帮你打电话买东西
+  level: initial
+  reviewed_at: '2026-12-16T09:52:14Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决电话询价和下单需本人等待、反复沟通的痛点，代理直接完成通话与购买动作。
+    evidence_ids:
+    - ev-30d847e01622e758
+  - gate: consensus
+    status: insufficient
+    reason: 仅有发布报道，尚无用户采用、商家接受度或重复使用证据。
+    evidence_ids:
+    - ev-30d847e01622e758
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、付费方或交易分成方式，买方可能是消费者或商家，属推断。
+    evidence_ids:
+    - ev-30d847e01622e758
+  - gate: truth
+    status: insufficient
+    reason: 电话下单涉及支付授权、商家确认和出错责任，公开材料未说明人工边界。
+    evidence_ids:
+    - ev-30d847e01622e758
+  next_validation: 收集谷歌官方发布页或帮助文档，核验 Gemini Agent 的可用地区、商户覆盖、支付授权与人工确认流程。
+  market: ''
+  job: 消费者在需要向商家电话询价、确认库存或下单时，让代理代替自己完成通话和购买步骤。
+  job_en: When a consumer needs to call a merchant for a quote, stock check or order, an agent handles
+    the call and purchase steps.
+  pain: 电话询价和下单需要本人等待、反复沟通并处理营业时间限制，跨语言或忙碌时尤其麻烦。
+  pain_en: Phone inquiries and orders require the person to wait, repeat details and fit business hours,
+    which is especially costly across languages or when busy.
+  current_alternative: 用户自己打电话、使用商家网页或外卖平台下单，或请他人代办。
+  current_alternative_en: Users call themselves, order through merchant websites or delivery platforms,
+    or ask someone else to handle it.
+  usage_reason: 推断：相较本人拨号并逐步沟通，代理直接发起通话、传达需求并执行购买，减少等待和重复说明；需要电话询价或跨语言沟通的消费者更可能选择它。
+  usage_reason_en: 'Inference: compared with dialing and explaining step by step, the agent initiates
+    the call, conveys the request and executes the purchase, reducing waiting and repetition; consumers
+    needing phone quotes or cross-language communication are more likely to choose it.'

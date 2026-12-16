@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiZEFVX3lxTE5TaTA0TGVWX1Ns
 summary: 让AI建站能做业务，22站点智能公司申请《业务转化驱动的AI建站系统与方法》发明专利 e0734.com
 first_seen: '2026-09-01T04:00:42Z'
 last_seen: '2026-09-01T14:56:33Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

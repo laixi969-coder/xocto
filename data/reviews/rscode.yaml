@@ -1,0 +1,41 @@
+- id: req-initial-rscode-2026-12-16
+  project_slug: rscode
+  level: initial
+  reviewed_at: '2026-12-15T16:02:15Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它解决什么需求、什么痛点尚不清楚：材料只说明原生重建，未说明具体使用场景、旧流程或可核对结果。
+    evidence_ids:
+    - ev-fcd36e8964d5afc0
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：价值关证据不足，且没有用户采用或社区反馈材料。
+    evidence_ids:
+    - ev-fcd36e8964d5afc0
+  - gate: model
+    status: insufficient
+    reason: 未进入：价值关证据不足，候选未说明定价、买方或付费路径。
+    evidence_ids:
+    - ev-fcd36e8964d5afc0
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值关证据不足，无法判断交付确定性和人工边界。
+    evidence_ids:
+    - ev-fcd36e8964d5afc0
+  next_validation: 收集 RSCode 官方产品页或发布说明，确认其是否提供 AI 编码功能、具体工作流和可核对性能结果。
+  market: ''
+  job: 开发者在日常编码时打开编辑器，处理代码文件并完成编辑、导航和调试任务。
+  job_en: Developers open an editor during daily coding to handle code files and complete editing, navigation,
+    and debugging tasks.
+  pain: 候选材料未说明具体痛点，只提到原生重建，无法确认它解决的是启动慢、资源占用高还是其他问题。
+  pain_en: The candidate does not state a specific pain point beyond a native rebuild, so it is unclear
+    whether it addresses slow startup, high resource use, or something else.
+  current_alternative: 开发者目前使用 VS Code 或其他编辑器完成编码任务。
+  current_alternative_en: Developers currently use VS Code or other editors for coding tasks.
+  usage_reason: 推断：若原生版本能减少启动等待和资源占用，性能敏感的开发者在打开大型项目时可能选择它；但候选未提供可核对结果或用户反馈。
+  usage_reason_en: 'Inference: if the native version reduces startup wait and resource use, performance-sensitive
+    developers may choose it when opening large projects; the candidate provides no verifiable result
+    or user feedback.'

@@ -21,7 +21,7 @@ canonical_url: https://github.com/mdkishere33/topaz-video-enhance-ai
 summary: Upscale soft clips, interpolate frames in Topaz Video Enhance AI — rebuild detail, smooth motion.
 first_seen: '2026-12-15T16:02:26Z'
 last_seen: '2026-12-15T16:02:26Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

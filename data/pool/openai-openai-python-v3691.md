@@ -37,7 +37,7 @@ summary: '## [3.69.1](https://github.com/openai/openai-python/compare/v3.69.0...
   ([5997026](https://github.com/openai/openai-python/commit/5997026de61923612c064c884fb34f3a3dbb541d))'
 first_seen: '2026-12-15T16:02:26Z'
 last_seen: '2026-12-15T16:02:26Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

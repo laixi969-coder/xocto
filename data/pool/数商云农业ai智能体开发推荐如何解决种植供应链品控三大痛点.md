@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMia0FVX3lxTE5yclpvQW5JVHR0
 summary: 数商云农业AI智能体开发推荐：如何解决种植、供应链、品控三大痛点？ 财富号
 first_seen: '2026-12-16T09:52:14Z'
 last_seen: '2026-12-16T09:52:14Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

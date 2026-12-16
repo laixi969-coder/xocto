@@ -21,7 +21,7 @@ canonical_url: https://news.ycombinator.com/item?id=50890747
 summary: How do you deal with AI anxiety?
 first_seen: '2026-12-15T16:02:15Z'
 last_seen: '2026-12-15T16:02:15Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

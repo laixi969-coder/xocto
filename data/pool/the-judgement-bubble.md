@@ -22,7 +22,7 @@ summary: Hemanth Asirvatham and Elliott Mokski explore why the cost of taking ad
   judgement, even with superintelligent AI.
 first_seen: '2026-12-16T09:52:07Z'
 last_seen: '2026-12-16T09:52:07Z'
-status: pending_filter
+status: rejected
 sources:
 - officialfeeds
 sightings:

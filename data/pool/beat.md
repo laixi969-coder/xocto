@@ -2,17 +2,27 @@
 slug: beat
 name: Beat
 builder: brdo
-category: ''
-summary_zh: ''
-inspiration: ''
-summary_en: ''
-inspiration_en: ''
+category: AI + 效率
+summary_zh: 个人或小团队在整理待办清单时，把写下的任务交给 Beat，由 AI 尝试自动完成其中可执行的部分，用户拿到完成结果或待核对项；具体能执行哪些任务、如何交付仍待核验。
+inspiration: 趋势：待办工具正从记录任务转向替用户执行任务。切入：从某一类可自动完成的重复任务（如资料整理、邮件跟进）切入，按完成的任务量收费，而不是做通用待办清单。
+summary_en: When individuals or small teams organize a to-do list, they hand written tasks to Beat, whose
+  AI attempts to complete the executable parts, returning finished results or items to check; which tasks
+  it can execute and how it delivers them remain unverified.
+inspiration_en: 'Trend: to-do tools are shifting from recording tasks to executing them. Entry: start
+  with one class of automatable repetitive tasks such as research collation or email follow-ups, charging
+  per completed task rather than building a generic to-do list.'
 priority_review: false
 project_type: new_application
 industries: []
 industries_en: []
-jobs: []
-jobs_en: []
+jobs:
+- 个人或小团队在整理待办清单时，把写下的任务交给 Beat 尝试自动执行，以减少逐项手动处理的时间
+- 知识工作者在列出重复性任务后，由 Beat 代为完成其中可自动化的部分，用户再核对结果
+jobs_en:
+- Individuals or small teams listing to-dos hand tasks to Beat to attempt automatic execution, reducing
+  time spent handling each item manually
+- Knowledge workers list repetitive tasks and let Beat complete the automatable parts, then check the
+  results
 regions: []
 regions_en: []
 open_source: false
@@ -21,7 +31,7 @@ canonical_url: https://gobeat.ai/auth/login
 summary: a to-do list that completes its own tasks
 first_seen: '2026-11-19T03:28:02Z'
 last_seen: '2026-12-16T09:52:14Z'
-status: pending_filter
+status: watching
 sources:
 - hackernews
 - newssearch

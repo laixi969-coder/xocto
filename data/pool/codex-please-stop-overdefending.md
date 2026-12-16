@@ -22,7 +22,7 @@ summary: 997-word AGENTS.md / CLAUDE.md prompt stopping harmful over-defensive c
   GPT-6.1 Sol, and Claude Opus 5.5 (proved on benchmark)
 first_seen: '2026-12-16T09:51:35Z'
 last_seen: '2026-12-16T09:51:35Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

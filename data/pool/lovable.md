@@ -3,46 +3,35 @@ slug: lovable
 name: Lovable
 builder: ''
 category: AI + 开发
-summary_zh: 非技术创始人、市场营销人员或独立开发者在需要快速搭建客户官网、落地页或内部工具时打开 Lovable，用自然语言描述功能与界面需求；AI 生成含前后端的可部署 Web 应用代码，用户拿到可运行的项目仓库，仍需人工审查与修改后方可上线。
-inspiration: Vibe-coding 品类正从功能竞赛转向工程质量竞争：头部玩家融资规模拉开差距，印度竞品 Rocket 因资金链断裂关停。切入不在通用代码生成，而在地产、营销、电商等行业的'描述即交付'垂直模板，把生成能力嫁接到具体行业结果上。
-summary_en: Non-technical founders and indie developers open Lovable to describe a web app, landing page,
-  or internal tool in natural language; the AI generates deployable front-end and back-end code. Users
-  receive a runnable project repo but must review and modify before going live.
-inspiration_en: 'Vibe-coding is shifting from feature races to engineering quality: top players consolidate
-  funding while smaller rivals shut down on broken capital. The opening is industry-specific ''describe-to-deliver''
-  templates (real estate, marketing, e-commerce) bolting vertical outcomes onto Lovable-class generation.'
+summary_zh: 业务人员或小团队在需要内部工具时，用自然语言描述需求，Lovable 生成可运行的应用，并可将应用部署到 Databricks 工作区；最终交付是应用本身，具体流程与人工确认环节仍待核验。
+inspiration: 趋势：AI 生成应用正从演示走向企业数据平台内的部署。切入：面向已有数据平台的中型企业，把“生成应用”接到既有数据与权限体系上，按部署或应用数量收费。
+summary_en: When business staff or small teams need an internal tool, they describe requirements in natural
+  language; Lovable generates a runnable app and can deploy it to Databricks workspaces. The deliverable
+  is the app itself; the exact workflow and human review steps remain to be verified.
+inspiration_en: 'Trend: AI-generated apps are moving from demos into deployment inside enterprise data
+  platforms. Entry: target mid-sized firms already on a data platform, connect app generation to existing
+  data and permission systems, and charge per deployment or app.'
 priority_review: false
 project_type: new_application
 industries:
-- 软件开发
-- SaaS
-- 数字产品
-- 营销服务
+- 软件与信息技术服务
+- 企业数字化
 industries_en:
-- software development
-- SaaS
-- digital products
-- marketing services
+- Software and IT services
+- Enterprise digitalization
 jobs:
-- 独立创始人
-- 产品经理
-- 市场营销人员
-- 独立开发者
+- 非技术业务人员用自然语言描述需求，生成并部署内部应用
+- 企业数据团队将 AI 生成的应用接入现有数据平台
 jobs_en:
-- solo founders
-- product managers
-- marketing professionals
-- indie developers
+- Non-technical business staff describe requirements in natural language to generate and deploy internal
+  apps
+- Enterprise data teams connect AI-generated apps to existing data platforms
 regions:
-- 美国
-- 欧洲
-- 北欧
 - 全球
+- 欧洲
 regions_en:
-- United States
-- Europe
-- Nordics
 - Global
+- Europe
 open_source: false
 url: https://lovable.dev/
 canonical_url: https://lovable.dev
@@ -54,7 +43,7 @@ summary: 'Named to Madrona''s 2026 Intelligent Applications 40 (Late stage). Vib
   valuations on the strength of their enterprise and U.S.'
 first_seen: '2026-08-31T15:00:01+00:00'
 last_seen: '2026-12-16T09:52:14Z'
-status: pending_filter
+status: queued
 sources:
 - ia40
 - marketfeeds

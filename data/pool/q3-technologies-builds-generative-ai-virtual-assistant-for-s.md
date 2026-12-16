@@ -1,6 +1,6 @@
 ---
 slug: q3-technologies-builds-generative-ai-virtual-assistant-for-s
-name: Q3 Technologies Builds Generative AI Virtual Assistant for Smart Search and Summarization
+name: Q3 Technologies
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMizAFBVV95cUxOLUFoNG1XUl9I
 summary: Q3 Technologies Builds Generative AI Virtual Assistant for Smart Search and Summarization Issuewire.com
 first_seen: '2026-09-01T07:06:27Z'
 last_seen: '2026-09-01T14:56:33Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# Q3 Technologies Builds Generative AI Virtual Assistant for Smart Search and Summarization
+# Q3 Technologies
 
 Q3 Technologies Builds Generative AI Virtual Assistant for Smart Search and Summarization Issuewire.com
 

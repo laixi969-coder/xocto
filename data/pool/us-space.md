@@ -21,7 +21,7 @@ canonical_url: https://reuters.com/legal/government/us-space-energy-patent-agenc
 summary: energy and patent agencies hit by new AI hacking wave, data shows
 first_seen: '2026-12-15T16:02:15Z'
 last_seen: '2026-12-15T16:02:15Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

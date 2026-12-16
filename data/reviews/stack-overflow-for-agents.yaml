@@ -1,0 +1,42 @@
+- id: req-initial-stack-overflow-for-agents-2026-12-16
+  project_slug: stack-overflow-for-agents
+  level: initial
+  reviewed_at: '2026-12-15T16:02:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决代理排错时寻找可靠做法的问题，人工搜索筛选成本高，结构上成立。
+    evidence_ids:
+    - ev-134b977c345e64d1
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品页一句话说明，缺少开发者采用或内容积累证据。
+    evidence_ids:
+    - ev-134b977c345e64d1
+  - gate: model
+    status: insufficient
+    reason: 未见定价、付费或商业交付路径。
+    evidence_ids:
+    - ev-134b977c345e64d1
+  - gate: truth
+    status: insufficient
+    reason: “验证”由谁执行、结果是否可靠，材料未说明。
+    evidence_ids:
+    - ev-134b977c345e64d1
+  next_validation: 收集 Stack Overflow for Agents 的产品页或文档，核验其内容来源、验证机制和定价。
+  market: ''
+  job: 开发者在调试 AI 代理时，需要找到并确认哪些做法在类似任务中确实可行。
+  job_en: Developers debugging AI agents need to find and confirm which approaches actually work for similar
+    tasks.
+  pain: 代理失败原因分散在日志和讨论中，开发者难以快速判断哪种做法可靠。
+  pain_en: Agent failure causes are scattered across logs and discussions, making it hard for developers
+    to quickly judge which approach is reliable.
+  current_alternative: 开发者目前靠搜索引擎、论坛和人工阅读文档来排查代理问题。
+  current_alternative_en: Developers currently rely on search engines, forums, and manual documentation
+    reading to troubleshoot agent problems.
+  usage_reason: 推断：相较人工搜索和阅读论坛，Stack Overflow for Agents 让代理直接检索并验证可行做法，减少逐条筛选；调试代理的开发者会在重复排错时选择它。
+  usage_reason_en: 'Inference: compared with manual search and forum reading, Stack Overflow for Agents
+    lets agents directly retrieve and verify workable approaches, reducing item-by-item filtering; developers
+    debugging agents would choose it for repeated troubleshooting.'

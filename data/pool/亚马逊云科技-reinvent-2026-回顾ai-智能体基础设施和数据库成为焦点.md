@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiXkFVX3lxTE5tM3FqSDM4RlZY
 summary: 亚马逊云科技 re:Invent 2026 回顾：AI 智能体、基础设施和数据库成为焦点 InfoQ.cn
 first_seen: '2026-12-15T16:03:05Z'
 last_seen: '2026-12-15T16:03:05Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -1,0 +1,42 @@
+- id: req-initial-zots-2026-12-16
+  project_slug: zots
+  level: initial
+  reviewed_at: '2026-12-16T09:51:31Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多编码代理并行时任务与结果需人工搬运、上下文易丢失的问题，痛点明确；具体动作未公开，判断基于工作流推理。
+    evidence_ids:
+    - ev-adb679e4852dd4f7
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品发布页的一句描述，无用户评价、采用或持续使用证据，共识尚未形成。
+    evidence_ids:
+    - ev-adb679e4852dd4f7
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、付费方或收费方式，买方与变现路径尚不明确。
+    evidence_ids:
+    - ev-adb679e4852dd4f7
+  - gate: truth
+    status: insufficient
+    reason: 未说明代理间通信的具体机制、支持范围与人工确认边界，无法核对交付确定性。
+    evidence_ids:
+    - ev-adb679e4852dd4f7
+  next_validation: 收集Zots官方文档或产品页，确认其代理间通信的具体机制、支持的编码代理与定价方式。
+  market: ''
+  job: 开发团队在多个编码代理并行处理同一代码库时，需要让代理之间传递任务与结果。
+  job_en: Development teams running multiple coding agents on the same codebase, needing agents to pass
+    tasks and results between each other.
+  pain: 多个编码代理各自为战，任务与结果需要人工在代理之间复制搬运，容易丢失上下文。
+  pain_en: Multiple coding agents work in isolation, so tasks and results must be copied manually between
+    them, easily losing context.
+  current_alternative: 人工在多个代理窗口之间复制粘贴任务与结果，或用脚本自行拼接。
+  current_alternative_en: Manually copying and pasting tasks and results between agent windows, or wiring
+    them together with custom scripts.
+  usage_reason: 推断：若Zots能自动在代理之间传递任务与结果，团队可省去人工复制搬运上下文这一步，因此会在多代理并行改同一代码库时选择它；公开材料未说明具体动作，需核验。
+  usage_reason_en: 'Inference: if Zots automatically passes tasks and results between agents, teams skip
+    manually copying context, so they would choose it when several agents edit one codebase in parallel;
+    public material does not describe the actions, so this needs verification.'

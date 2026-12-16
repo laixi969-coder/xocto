@@ -1,0 +1,42 @@
+- id: req-initial-sfd-2026-12-16
+  project_slug: sfd
+  level: initial
+  reviewed_at: '2026-12-16T09:51:35Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决告警初筛需人工翻查日志、云端分析又涉及数据外传的痛点，本地调查员可减少一步人工负担。
+    evidence_ids:
+    - ev-f32d99b18cfb3d78
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星标与分叉，缺少用户反馈或客户案例，无法判断安全团队是否已采用。
+    evidence_ids:
+    - ev-f32d99b18cfb3d78
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未披露定价或付费路径，买方可能是安全团队或托管安全服务商，属推断。
+    evidence_ids:
+    - ev-f32d99b18cfb3d78
+  - gate: truth
+    status: insufficient
+    reason: 尚未核验调查员能否稳定给出可复核的研判结果，以及人工确认边界。
+    evidence_ids:
+    - ev-f32d99b18cfb3d78
+  next_validation: 收集仓库 README、部署文档或 issue 讨论，核验本地 AI 调查员的输入、输出与人工确认流程。
+  market: ''
+  job: 安全运维人员在收到告警时，需要处理日志与监控数据，完成初步研判并决定是否升级处置。
+  job_en: Security operations staff receiving an alert must process logs and monitoring data, complete
+    an initial assessment, and decide whether to escalate.
+  pain: 告警量大且需要人工翻查日志，把数据交给外部 AI 服务又涉及敏感信息外传。
+  pain_en: Alert volume requires manual log review, while sending data to external AI services raises
+    sensitive-data exposure concerns.
+  current_alternative: 人工排查日志，或使用需要上传数据的云端安全分析工具。
+  current_alternative_en: Manual log investigation or cloud security analytics tools that require uploading
+    data.
+  usage_reason: 推断：本地 AI 调查员直接在监控数据旁生成初步研判，减少人工翻查日志和上传敏感数据的步骤，适合不愿外传数据的安全团队。
+  usage_reason_en: 'Inference: a local AI investigator produces an initial assessment next to the monitoring
+    data, reducing manual log review and sensitive-data uploads, which suits teams unwilling to send data
+    out.'

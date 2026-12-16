@@ -1,0 +1,42 @@
+- id: req-initial-validere-2026-12-16
+  project_slug: validere
+  level: initial
+  reviewed_at: '2026-12-16T09:51:31Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 材料只有一句产品定位，未说明它解决什么具体任务、痛点或交付结果，无法形成价值判断。
+    evidence_ids:
+    - ev-11dbe307f242ed7a
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：价值关证据不足，且没有用户反馈、客户案例或采用信号。
+    evidence_ids:
+    - ev-11dbe307f242ed7a
+  - gate: model
+    status: insufficient
+    reason: 未进入：价值关证据不足，材料未说明买方、定价或收费方式。
+    evidence_ids:
+    - ev-11dbe307f242ed7a
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值关证据不足，无法核对 AI 是否参与、交付是否确定以及人工边界。
+    evidence_ids:
+    - ev-11dbe307f242ed7a
+  next_validation: 收集 Validere 官方产品页或客户案例，确认其具体工作流、AI 参与环节与交付物。
+  market: ''
+  job: 能源与环境运营团队在管理排放、合规与环境运营数据时，需要汇总多来源记录并形成可核查的运营报告。
+  job_en: Energy and environmental operations teams managing emissions, compliance, and environmental
+    operations data need to consolidate multi-source records into verifiable operating reports.
+  pain: 材料未说明具体痛点；从行业常识推断，排放与合规数据分散在多个系统，人工汇总耗时且易出错，但这不是候选材料给出的事实。
+  pain_en: The material states no specific pain; by industry inference, emissions and compliance data
+    are scattered across systems and manual consolidation is slow and error-prone, but this is not a fact
+    given by the candidate.
+  current_alternative: 材料未提供现有替代方式；可能包括电子表格、人工报告或通用环境管理系统，均属推断。
+  current_alternative_en: The material provides no current alternative; possibilities include spreadsheets,
+    manual reports, or general environmental management systems, all inferred.
+  usage_reason: 材料只有“环境运营软件”一句描述，无法说明它相较旧做法减少了哪一步负担，也无法判断哪类用户会因什么具体结果选择它。
+  usage_reason_en: The material only says environmental operations software, so it cannot show which step
+    it removes versus current practice or why a specific user would choose it for a concrete result.

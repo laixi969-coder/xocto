@@ -1,0 +1,42 @@
+- id: req-initial-geekflare-crawl-api-2026-12-16
+  project_slug: geekflare-crawl-api
+  level: initial
+  reviewed_at: '2026-12-16T09:51:31Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者把整站网页转为 Markdown 语料的需求，自建爬虫与清洗维护是明确痛点。
+    evidence_ids:
+    - ev-c92ca8db3f66a6c5
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品发布说明，缺少用户评价、采用案例或社区讨论来证明场景共识。
+    evidence_ids:
+    - ev-c92ca8db3f66a6c5
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、计费方式或买方，无法判断收入来自开发者订阅还是按量调用。
+    evidence_ids:
+    - ev-c92ca8db3f66a6c5
+  - gate: truth
+    status: insufficient
+    reason: 未说明抓取范围、清洗规则、限流与交付格式，承诺能否确定性交付尚不清楚。
+    evidence_ids:
+    - ev-c92ca8db3f66a6c5
+  next_validation: 收集 Geekflare Crawl API 官方定价页与文档，核验计费方式、抓取范围、限流及 Markdown 交付格式。
+  market: ''
+  job: 开发者在为检索增强生成、模型训练或知识库准备网页语料时，需要把整站页面抓取并转换为 Markdown。
+  job_en: Developers preparing web corpora for retrieval-augmented generation, model training, or knowledge
+    bases need to crawl entire sites and convert pages to Markdown.
+  pain: 自建爬虫要处理分页、渲染、去噪和格式转换，维护成本高且容易因站点结构变化失效。
+  pain_en: Self-built crawlers must handle pagination, rendering, noise removal, and format conversion,
+    with high maintenance cost and frequent breakage when site structures change.
+  current_alternative: 开发者通常自建爬虫脚本，或组合使用开源抓取工具与 Markdown 转换库。
+  current_alternative_en: Developers typically build custom crawler scripts or combine open-source scraping
+    tools with Markdown conversion libraries.
+  usage_reason: 推断：若该 API 能稳定完成整站抓取与 Markdown 转换，用户可省去自建爬虫和格式清洗环节，因此需要快速获取网页语料的开发团队会在自建维护成本过高时选择它。
+  usage_reason_en: 'Inference: if the API reliably crawls entire sites and converts them to Markdown,
+    users can skip building crawlers and format-cleaning steps, so teams needing web corpora quickly would
+    choose it when self-maintenance costs are too high.'

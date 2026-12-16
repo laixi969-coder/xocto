@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMijAFBVV95cUxOQjN0SkNsaW55
 summary: 通胀与AI基建融资担忧压制市场，美股三大指数集体收跌丨美股复盘 21财经
 first_seen: '2026-12-15T16:03:05Z'
 last_seen: '2026-12-15T16:03:05Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

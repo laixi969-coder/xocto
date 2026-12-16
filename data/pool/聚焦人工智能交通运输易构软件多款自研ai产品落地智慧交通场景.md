@@ -1,6 +1,6 @@
 ---
 slug: 聚焦人工智能交通运输易构软件多款自研ai产品落地智慧交通场景
-name: 聚焦“人工智能+交通运输”，易构软件多款自研AI产品落地智慧交通场景
+name: 易构软件
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiYkFVX3lxTE5QOUF1WGFleHJK
 summary: 聚焦“人工智能+交通运输”，易构软件多款自研AI产品落地智慧交通场景 同花顺财经
 first_seen: '2026-09-01T03:02:06Z'
 last_seen: '2026-09-01T14:56:33Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# 聚焦“人工智能+交通运输”，易构软件多款自研AI产品落地智慧交通场景
+# 易构软件
 
 聚焦“人工智能+交通运输”，易构软件多款自研AI产品落地智慧交通场景 同花顺财经
 

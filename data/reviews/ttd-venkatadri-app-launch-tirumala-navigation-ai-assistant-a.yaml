@@ -1,0 +1,45 @@
+- id: req-initial-ttd-venkatadri-app-launch-tirumala-navigation-ai-assistant-a-2026-12-16
+  project_slug: ttd-venkatadri-app-launch-tirumala-navigation-ai-assistant-a
+  level: initial
+  reviewed_at: '2026-12-15T16:03:05Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决朝圣者在山区信号不稳时查路线和问行程的需求，离线地图与导航对应明确的旧替代行为。
+    evidence_ids:
+    - ev-3a48ff99aa88fa58
+    - ev-ea348b0ece627267
+  - gate: consensus
+    status: insufficient
+    reason: 多篇报道确认应用上线，但未给出用户规模、使用反馈或持续采用证据。
+    evidence_ids:
+    - ev-3a48ff99aa88fa58
+    - ev-3e8b8b9649273ae5
+    - ev-ea348b0ece627267
+  - gate: model
+    status: insufficient
+    reason: 材料未说明付费方、定价或收入路径，无法判断商业闭环。
+    evidence_ids:
+    - ev-ea348b0ece627267
+  - gate: truth
+    status: insufficient
+    reason: AI 助手的问答范围、准确性和人工边界未披露，交付确定性无法核验。
+    evidence_ids:
+    - ev-3a48ff99aa88fa58
+  next_validation: 收集 TTD Venkatadri App 官方应用商店页面或官方公告，核验 AI 助手的具体功能范围、离线地图覆盖与用户评价。
+  market: ''
+  job: 前往 Tirumala 的朝圣者在山区信号不稳时，用离线地图和导航规划路线，并向 AI 助手询问行程问题。
+  job_en: Pilgrims traveling to Tirumala use offline maps and navigation to plan routes when mountain
+    signal is weak, and ask the AI assistant trip questions.
+  pain: 山区信号不稳使在线地图和搜索难以使用，朝圣者需要离线路线和即时问答来安排行程。
+  pain_en: Weak mountain signal makes online maps and search hard to use, so pilgrims need offline routes
+    and instant answers to plan their trip.
+  current_alternative: 旧做法是提前下载地图、向当地人问路或依赖纸质指引。
+  current_alternative_en: The old approach is to download maps in advance, ask locals for directions or
+    rely on paper guides.
+  usage_reason: 推断：离线地图和导航把路线查询从依赖网络和问路变成应用内直接可用，AI 助手把零散行程问题集中到一处回答，因此信号不稳的朝圣者会在出发前和途中选择它。
+  usage_reason_en: 'Inference: offline maps and navigation turn route lookup from relying on network and
+    asking locals into something usable in-app, and the AI assistant answers scattered trip questions
+    in one place, so pilgrims with weak signal would choose it before and during the trip.'

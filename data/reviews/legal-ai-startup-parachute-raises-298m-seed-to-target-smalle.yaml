@@ -1,0 +1,42 @@
+- id: req-initial-legal-ai-startup-parachute-raises-298m-seed-to-target-smalle-2026-12-16
+  project_slug: legal-ai-startup-parachute-raises-298m-seed-to-target-smalle
+  level: initial
+  reviewed_at: '2026-12-16T09:52:14Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决小所律师合同起草与审阅的手工负担，旧流程明确且高频，结构上成立。
+    evidence_ids:
+    - ev-14920bea66eb82f8
+  - gate: consensus
+    status: insufficient
+    reason: 仅有融资报道，缺少客户案例或使用反馈，无法判断小所是否已形成采用共识。
+    evidence_ids:
+    - ev-14920bea66eb82f8
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与收费方式，买方为小所是报道所述目标而非已验证付费。
+    evidence_ids:
+    - ev-14920bea66eb82f8
+  - gate: truth
+    status: insufficient
+    reason: 法律文书需人工确认，产品是否提供可核对的引用与审核边界尚未披露。
+    evidence_ids:
+    - ev-14920bea66eb82f8
+  next_validation: Parachute 官方产品页或定价页，确认其面向小所的具体工作流、收费方式与人工审核机制。
+  market: ''
+  job: 小型律所律师在起草或审阅合同、处理客户法律文件时，需要产出可核对的文书或审查意见。
+  job_en: Lawyers at small firms need to produce verifiable documents or review opinions when drafting
+    or reviewing contracts and handling client legal files.
+  pain: 小型律所人手有限，合同起草与审阅依赖律师逐条手工处理，耗时且容易遗漏条款风险。
+  pain_en: Small firms have limited staff, so contract drafting and review rely on lawyers working clause
+    by clause by hand, which is slow and prone to missed risks.
+  current_alternative: 律师手工起草与审阅，或使用通用文档工具与模板库，缺少针对小所工作流的专用工具。
+  current_alternative_en: Lawyers draft and review manually, or use generic document tools and template
+    libraries, without tools tailored to small-firm workflows.
+  usage_reason: 推断：若 Parachute 能直接读取合同并给出条款级初稿或风险提示，律师可省去从零起草和逐条通读的步骤，因此小所在处理批量合同时会优先试用；该动机尚无用户反馈支持。
+  usage_reason_en: 'Inference: if Parachute can read contracts directly and produce clause-level drafts
+    or risk flags, lawyers can skip drafting from scratch and reading clause by clause, so small firms
+    handling batches of contracts would try it first; this motive lacks user feedback.'

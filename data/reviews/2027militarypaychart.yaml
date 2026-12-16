@@ -1,0 +1,42 @@
+- id: req-initial-2027militarypaychart-2026-12-16
+  project_slug: 2027militarypaychart
+  level: initial
+  reviewed_at: '2026-12-16T09:51:31Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决军人核对工资与津贴的需求，但材料只有标题，无法确认计算规则、数据来源和交付结果。
+    evidence_ids:
+    - ev-64921574fba0ea4e
+  - gate: consensus
+    status: insufficient
+    reason: 仅有少量社区关注，没有用户反馈、采用或重复使用证据。
+    evidence_ids:
+    - ev-64921574fba0ea4e
+  - gate: model
+    status: insufficient
+    reason: 未说明谁付费、是否收费或如何交付，无法判断商业路径。
+    evidence_ids:
+    - ev-64921574fba0ea4e
+  - gate: truth
+    status: insufficient
+    reason: 未提供官方薪资表来源、计算口径或人工复核边界，结果确定性无法核验。
+    evidence_ids:
+    - ev-64921574fba0ea4e
+  next_validation: 收集该页面公开的计算规则、数据来源说明及至少一个可复现的输入输出样例。
+  market: ''
+  job: 美国军人及家属在 2027 年薪资表更新后，根据军衔、服役年限和家庭情况核对基本工资、住房津贴与生活津贴。
+  job_en: U.S. service members and families check basic pay, housing allowance and subsistence allowance
+    after the 2027 pay-table update using rank, years of service and family status.
+  pain: 工资与津贴规则分散在年度表格和条件说明中，个人需要逐项查找并手工计算，容易漏掉适用条件。
+  pain_en: Pay and allowance rules are spread across annual tables and condition notes, so individuals
+    must look up and calculate each item manually and may miss eligibility conditions.
+  current_alternative: 查阅官方薪资表、津贴说明并用电子表格或计算器手工核算。
+  current_alternative_en: Consulting official pay tables and allowance guidance, then checking with spreadsheets
+    or calculators.
+  usage_reason: 推断：若页面能把军衔、年限和家庭情况映射到可追溯的规则并给出分项结果，用户可减少逐表查找和手工加总；目前材料未证明它具备这些动作。
+  usage_reason_en: 'Inference: if the page maps rank, years and family status to traceable rules and itemized
+    results, users could reduce table lookup and manual addition; current material does not show these
+    actions.'

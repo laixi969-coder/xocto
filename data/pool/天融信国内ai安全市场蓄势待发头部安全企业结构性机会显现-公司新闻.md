@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiYkFVX3lxTE9sOGUxNWRpVkRI
 summary: 天融信：国内AI安全市场蓄势待发，头部安全企业结构性机会显现_公司新闻 证券之星
 first_seen: '2026-12-15T16:03:05Z'
 last_seen: '2026-12-15T16:03:05Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

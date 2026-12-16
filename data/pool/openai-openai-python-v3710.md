@@ -1,6 +1,6 @@
 ---
 slug: openai-openai-python-v3710
-name: 'openai/openai-python: v3.71.0'
+name: openai-python
 builder: openai
 category: ''
 summary_zh: ''
@@ -45,7 +45,7 @@ summary: '## [3.71.0](https://github.com/openai/openai-python/compare/v3.70.0...
   ([aa3cbbc](https://github.com/openai/openai-python/commit/aa3cbbc65b5df5432311c3c89048d1af72e605a5))'
 first_seen: '2026-12-16T09:51:35Z'
 last_seen: '2026-12-16T09:51:35Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:
@@ -57,7 +57,7 @@ sightings:
   kind: news
 ---
 
-# openai/openai-python: v3.71.0
+# openai-python
 
 ## [3.71.0](https://github.com/openai/openai-python/compare/v3.70.0...v3.71.0) (2026-12-16)
 

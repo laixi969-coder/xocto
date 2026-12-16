@@ -1,0 +1,42 @@
+- id: req-initial-perplexity-2-2026-12-16
+  project_slug: perplexity-2
+  level: initial
+  reviewed_at: '2026-12-16T09:51:31Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决代理访问网页时需自行搭建浏览器自动化的负担，替代自建框架或抓取工具，价值结构成立。
+    evidence_ids:
+    - ev-cc4f4d4ad815eefe
+  - gate: consensus
+    status: insufficient
+    reason: 社区有讨论，但材料未提供开发者采用或持续使用证据。
+    evidence_ids:
+    - ev-cc4f4d4ad815eefe
+  - gate: model
+    status: insufficient
+    reason: 材料未说明该 API 的定价、计费方式或买方。
+    evidence_ids:
+    - ev-cc4f4d4ad815eefe
+  - gate: truth
+    status: insufficient
+    reason: 材料未提供浏览器能力的功能细节、稳定性或交付结果，无法核验承诺能否确定交付。
+    evidence_ids:
+    - ev-cc4f4d4ad815eefe
+  next_validation: 收集 Perplexity Agent API 浏览器能力的官方文档与定价页，核验其功能范围、计费方式和交付限制。
+  market: ''
+  job: 开发者在构建需要访问网页的代理时，处理网页浏览与信息提取，以完成自动化任务。
+  job_en: Developers building agents that need web access, handling page browsing and information extraction
+    to complete automated tasks.
+  pain: 代理要访问网页，开发者需自行搭建浏览器自动化、处理登录与页面变化，维护负担重。
+  pain_en: When agents need web access, developers must build browser automation themselves and handle
+    logins and page changes, creating heavy maintenance burden.
+  current_alternative: 自行使用浏览器自动化框架搭建，或调用其他网页抓取工具。
+  current_alternative_en: Building with browser automation frameworks themselves or calling other web-scraping
+    tools.
+  usage_reason: 推断：Perplexity 把浏览器能力封装进 Agent API，开发者无需自行搭建和维护浏览器自动化，即可让代理执行网页任务，因此会在需要网页操作的代理场景选择它。
+  usage_reason_en: 'Inference: Perplexity packages browser capability into its Agent API, so developers
+    can let agents perform web tasks without building and maintaining browser automation themselves, and
+    would choose it for agent scenarios requiring web operation.'

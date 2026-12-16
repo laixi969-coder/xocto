@@ -23,7 +23,7 @@ summary: face swap, face swap on meeting, one-click (face swap), real time face 
   tool, ai webcam, webcam face swap
 first_seen: '2026-12-15T16:02:26Z'
 last_seen: '2026-12-16T09:51:35Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

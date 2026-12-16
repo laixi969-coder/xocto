@@ -1,0 +1,41 @@
+- id: req-initial-localdive-2026-12-16
+  project_slug: localdive
+  level: initial
+  reviewed_at: '2026-12-16T09:51:35Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决本地语音操作电脑并避免数据外传的需求，减少键盘鼠标操作和云端隐私顾虑；具体任务范围仍待核验。
+    evidence_ids:
+    - ev-87545a31a5c3de34
+  - gate: consensus
+    status: insufficient
+    reason: 仓库关注数约 240，只能说明开发者关注，缺少用户评价、客户案例或持续使用证据。
+    evidence_ids:
+    - ev-87545a31a5c3de34
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价、付费路径或商业交付方式，无法判断收入来自服务、托管还是支持。
+    evidence_ids:
+    - ev-87545a31a5c3de34
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明本地模型资源要求、误操作处理和人工确认机制，交付确定性尚不能核验。
+    evidence_ids:
+    - ev-87545a31a5c3de34
+  next_validation: 收集该项目的安装文档、演示或 issue 讨论，核验本地运行要求、支持的操作范围和用户反馈。
+  market: ''
+  job: 用户在希望语音操作电脑且不希望数据离开本机时，用 localdive 听取指令、执行点击并接收语音反馈。
+  job_en: Users use localdive to hear instructions, perform clicks, and receive voice feedback when they
+    want voice computer control without data leaving the machine.
+  pain: 语音操作电脑若依赖云端，用户会担心语音和屏幕数据外传；纯手工操作又需要持续使用键盘和鼠标。
+  pain_en: Cloud-dependent voice computer control raises concerns about voice and screen data leaving
+    the device, while manual operation requires continuous keyboard and mouse use.
+  current_alternative: 使用云端语音助手或手工操作键盘和鼠标。
+  current_alternative_en: Using cloud voice assistants or manually operating the keyboard and mouse.
+  usage_reason: 推断：相较云端语音助手，它在本地完成语音识别、动作选择和回应，减少数据外传顾虑；重视隐私且需要语音操作电脑的用户会因此选择它。
+  usage_reason_en: 'Inference: compared with cloud voice assistants, it performs speech recognition, action
+    selection, and responses locally, reducing data-egress concerns; privacy-conscious users who need
+    voice computer control would choose it.'

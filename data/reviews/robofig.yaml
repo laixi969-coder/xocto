@@ -1,0 +1,43 @@
+- id: req-initial-robofig-2026-12-16
+  project_slug: robofig
+  level: initial
+  reviewed_at: '2026-12-16T09:51:35Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决研究者逐篇翻找顶会论文首图、难以系统比较设计的问题，并提供可检索图库。
+    evidence_ids:
+    - ev-37133bf484a50fea
+  - gate: consensus
+    status: insufficient
+    reason: 仓库关注度从 114 升至 174，但缺少研究者使用反馈或案例，无法确认持续使用。
+    evidence_ids:
+    - ev-37133bf484a50fea
+    - ev-1dfca1d9ab528f0f
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径，买方可能是投稿研究者或科研绘图服务商，这是判断而非事实。
+    evidence_ids:
+    - ev-37133bf484a50fea
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明图库覆盖范围与提取准确率，能否稳定提供可用参考仍需核验。
+    evidence_ids:
+    - ev-37133bf484a50fea
+  next_validation: 收集 RoboFig 的公开使用反馈或图库覆盖统计，核对提取准确率与研究者实际检索使用情况。
+  market: ''
+  job: 机器人与图形学研究者撰写论文时，需要参考顶会论文的首图设计，以制作清晰有吸引力的 Figure 1。
+  job_en: Robotics and graphics researchers writing papers need to reference top-venue first-figure designs
+    to create clear, attractive Figure 1 images.
+  pain: 顶会论文分散在各出版平台，研究者要逐篇翻找首图，难以系统比较什么样的首图清晰且有吸引力。
+  pain_en: Top-venue papers are scattered across publishing platforms, so researchers must search paper
+    by paper and cannot systematically compare what makes a first figure clear and attractive.
+  current_alternative: 研究者通常逐篇浏览论文 PDF，或凭经验自行设计首图。
+  current_alternative_en: Researchers typically browse paper PDFs one by one or design first figures from
+    experience.
+  usage_reason: 推断：RoboFig 自动提取并打标签，让研究者按主题检索首图，省去逐篇翻找 PDF 的步骤，因此准备投稿的研究者会在设计 Figure 1 前用它找参考。
+  usage_reason_en: 'Inference: RoboFig automatically extracts and tags figures so researchers can search
+    first figures by topic, skipping paper-by-paper PDF browsing, so researchers preparing submissions
+    would use it for references before designing Figure 1.'

@@ -1,0 +1,42 @@
+- id: req-initial-israeli-ai-security-startup-irregular-raises-200-million-at-2026-12-16
+  project_slug: israeli-ai-security-startup-irregular-raises-200-million-at
+  level: initial
+  reviewed_at: '2026-12-15T16:03:05Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决大模型应用与代理的安全评估需求，痛点来自传统渗透测试不覆盖提示注入等攻击面。
+    evidence_ids:
+    - ev-b7b0498f14e3c42e
+  - gate: consensus
+    status: insufficient
+    reason: 仅有融资与估值报道，未见客户采用或持续使用证据，场景共识尚未形成。
+    evidence_ids:
+    - ev-b7b0498f14e3c42e
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与收费方式；推断买方为企业安全团队，可能按评估项目或订阅收费。
+    evidence_ids:
+    - ev-b7b0498f14e3c42e
+  - gate: truth
+    status: insufficient
+    reason: 未见检测准确率、误报率或交付结果数据，承诺能否确定性交付无法核对。
+    evidence_ids:
+    - ev-b7b0498f14e3c42e
+  next_validation: 收集 Irregular 官方产品页或客户案例，核对 AI 安全测试的检测范围、交付物与公开客户采用情况。
+  market: ''
+  job: 安全团队在评估大模型应用与 AI 代理时，需要测试提示注入等攻击面并完成安全评估。
+  job_en: Security teams evaluating large-model applications and AI agents need to test attack surfaces
+    such as prompt injection and complete security assessments.
+  pain: 传统渗透测试不覆盖提示注入与代理行为，企业缺少针对大模型应用的安全评估手段。
+  pain_en: Traditional penetration testing does not cover prompt injection or agent behavior, leaving
+    enterprises without security assessment methods for large-model applications.
+  current_alternative: 沿用传统渗透测试与人工红队，或由内部安全团队自行编写测试用例。
+  current_alternative_en: Traditional penetration testing and manual red teams, or internal security teams
+    writing their own test cases.
+  usage_reason: 推断：相较人工红队逐条编写用例，专门的 AI 安全测试可覆盖提示注入与代理行为，因此受监管行业在上线前评估时会选择；尚无客户案例或实测结果支持。
+  usage_reason_en: 'Inference: compared with manual red teams writing cases one by one, dedicated AI security
+    testing can cover prompt injection and agent behavior, so regulated industries may choose it for pre-launch
+    assessment; no customer cases or measured results yet.'

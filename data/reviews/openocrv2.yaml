@@ -1,0 +1,42 @@
+- id: req-initial-openocrv2-2026-12-16
+  project_slug: openocrv2
+  level: initial
+  reviewed_at: '2026-12-15T16:02:56Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决图片和扫描件文字无法直接编辑、人工录入耗时易错的痛点，结构上成立。
+    evidence_ids:
+    - ev-9f51e0fc45cff79b
+  - gate: consensus
+    status: insufficient
+    reason: 仅有少量关注度，缺少用户反馈或客户案例证明已采用。
+    evidence_ids:
+    - ev-9f51e0fc45cff79b
+  - gate: model
+    status: insufficient
+    reason: 开源 OCR 的付费路径未披露，可能靠托管或企业支持，属于推断。
+    evidence_ids:
+    - ev-9f51e0fc45cff79b
+  - gate: truth
+    status: insufficient
+    reason: 识别准确率、人工校对边界和实际交付结果均未在材料中说明。
+    evidence_ids:
+    - ev-9f51e0fc45cff79b
+  next_validation: 收集该项目的文档或可复现实测，核验识别准确率与人工校对边界。
+  market: ''
+  job: 需要把图片或扫描件中的文字转成可编辑文本的用户，在整理票据、表单或文档时运行 OCR 识别。
+  job_en: Users who need to turn text in images or scans into editable text run OCR while organizing receipts,
+    forms or documents.
+  pain: 图片和扫描件中的文字无法直接编辑或检索，人工逐字录入耗时且易错。
+  pain_en: Text in images and scans cannot be edited or searched directly, and manual transcription is
+    slow and error-prone.
+  current_alternative: 用户通常手工录入，或使用通用 OCR 工具后再人工校对。
+  current_alternative_en: Users typically transcribe manually or use generic OCR tools and then proofread
+    by hand.
+  usage_reason: 推断：相较手工录入，该开源 OCR 自动完成文字检测与识别，减少逐字输入步骤，适合需要本地部署或批量处理扫描件的用户。
+  usage_reason_en: 'Inference: compared with manual transcription, this open-source OCR automates text
+    detection and recognition, reducing character-by-character entry for users needing local deployment
+    or batch scan processing.'

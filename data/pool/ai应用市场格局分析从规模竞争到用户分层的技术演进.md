@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ETXVhQ0hhUmFW
 summary: AI应用市场格局分析：从规模竞争到用户分层的技术演进 Baidu AI Cloud
 first_seen: '2026-12-15T16:03:05Z'
 last_seen: '2026-12-15T16:03:05Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

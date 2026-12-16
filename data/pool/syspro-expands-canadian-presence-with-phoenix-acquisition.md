@@ -1,6 +1,6 @@
 ---
 slug: syspro-expands-canadian-presence-with-phoenix-acquisition
-name: Syspro expands Canadian presence with Phoenix acquisition
+name: Syspro
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMijAFBVV95cUxNc3hnei1HM2RX
 summary: Syspro expands Canadian presence with Phoenix acquisition Portal ERP
 first_seen: '2026-12-15T16:03:05Z'
 last_seen: '2026-12-15T16:03:05Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# Syspro expands Canadian presence with Phoenix acquisition
+# Syspro
 
 Syspro expands Canadian presence with Phoenix acquisition Portal ERP
 

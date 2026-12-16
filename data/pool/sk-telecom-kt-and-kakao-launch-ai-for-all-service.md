@@ -1,6 +1,6 @@
 ---
 slug: sk-telecom-kt-and-kakao-launch-ai-for-all-service
-name: SK Telecom, KT, and Kakao Launch 'AI for All' Service
+name: AI for All
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYnl4SFkzUWxD
 summary: SK Telecom, KT, and Kakao Launch 'AI for All' Service 조선일보
 first_seen: '2026-12-15T16:03:05Z'
 last_seen: '2026-12-15T16:03:05Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# SK Telecom, KT, and Kakao Launch 'AI for All' Service
+# AI for All
 
 SK Telecom, KT, and Kakao Launch 'AI for All' Service 조선일보
 

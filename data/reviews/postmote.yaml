@@ -1,0 +1,42 @@
+- id: req-initial-postmote-2026-12-16
+  project_slug: postmote
+  level: initial
+  reviewed_at: '2026-12-15T16:02:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 agent 缺少独立邮箱、注册验证与收信需人工代收的痛点，旧替代是临时邮箱或共享收件箱，结构上成立。
+    evidence_ids:
+    - ev-a35ce2d3b74bc578
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有一句定位，没有用户反馈或采用数据，无法判断开发者是否已形成使用共识。
+    evidence_ids:
+    - ev-a35ce2d3b74bc578
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与付费路径，买方可能是开发者或团队，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-a35ce2d3b74bc578
+  - gate: truth
+    status: insufficient
+    reason: 收件箱隔离、安全边界与交付确定性均未说明，无法确认承诺能否稳定兑现。
+    evidence_ids:
+    - ev-a35ce2d3b74bc578
+  next_validation: 收集 postmote 官方定价页或文档，确认收件箱隔离机制、安全边界与计费方式。
+  market: ''
+  job: 开发者在让 AI agent 处理邮件往来时，需要为 agent 提供一个可接收邮件的独立收件箱，以完成注册验证或收发消息任务。
+  job_en: Developers running AI agents that handle email correspondence need to give the agent a separate
+    inbox to receive mail for sign-up verification or messaging tasks.
+  pain: agent 没有自己的邮箱地址，注册验证、接收回复等环节需要人工代收或临时邮箱，流程被打断。
+  pain_en: Agents lack their own email address, so sign-up verification and receiving replies require
+    manual collection or temporary inboxes, interrupting the flow.
+  current_alternative: 开发者通常用人工代收、临时邮箱或共享收件箱绕过，隔离性和可追溯性差。
+  current_alternative_en: Developers typically work around this with manual collection, temporary inboxes,
+    or shared inboxes, which offer poor isolation and traceability.
+  usage_reason: 推断：postmote 让 agent 直接拥有独立收件箱，减少人工代收或临时邮箱这一步，使需要邮箱验证的自动化流程可以连续执行；具体隔离与安全机制仍待核验。
+  usage_reason_en: 'Inference: postmote gives the agent its own inbox, removing the manual collection
+    or temporary-inbox step so email-verification automation can run continuously; the isolation and safety
+    mechanisms remain to be verified.'

@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiWEFVX3lxTE41NUU5U3hJajhJ
 summary: '[Editorial] South Korea''s Free AI Assistant Debuts, Must Stand Out From Private Apps 파이낸셜뉴스'
 first_seen: '2026-12-15T16:03:05Z'
 last_seen: '2026-12-15T16:03:05Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

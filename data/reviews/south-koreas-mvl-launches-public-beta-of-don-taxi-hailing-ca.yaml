@@ -1,0 +1,42 @@
+- id: req-initial-south-koreas-mvl-launches-public-beta-of-don-taxi-hailing-ca-2026-12-16
+  project_slug: south-koreas-mvl-launches-public-beta-of-don-taxi-hailing-ca
+  level: initial
+  reviewed_at: '2026-12-16T09:52:14Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决临时出行者必须先安装应用才能叫车的痛点，短信或助手入口直接承接叫车任务，旧替代是叫车应用、路边招手和电话叫车。
+    evidence_ids:
+    - ev-d1baf7cc4d97c236
+  - gate: consensus
+    status: insufficient
+    reason: 公开测试刚启动，尚无乘客采用、司机接单量或重复使用数据，无法判断场景是否形成稳定共识。
+    evidence_ids:
+    - ev-d1baf7cc4d97c236
+  - gate: model
+    status: insufficient
+    reason: 司机月订阅 24,300 韩元已披露，但乘客侧是否收费、平台抽成及派单履约成本未说明，收入路径仍不完整。
+    evidence_ids:
+    - ev-d1baf7cc4d97c236
+  - gate: truth
+    status: insufficient
+    reason: 短信与 AI 助手叫车能否稳定识别目的地、匹配司机并完成支付，公开材料未给出可核验的交付结果。
+    evidence_ids:
+    - ev-d1baf7cc4d97c236
+  next_validation: 收集 Don Taxi 官方公开测试页面或应用商店说明，核验短信与 AI 助手叫车的派单、支付流程及司机订阅的实际交付结果。
+  market: ''
+  job: 乘客在临时出行时通过短信或 AI 助手叫出租车，司机接收并完成订单。
+  job_en: Passengers hail a taxi via text or an AI assistant for ad-hoc trips, and drivers receive and
+    complete the ride.
+  pain: 临时出行者需要先下载、注册并操作叫车应用，老年乘客、游客或不常打车的人尤其容易在这一步流失。
+  pain_en: Ad-hoc riders must first download, register and operate a ride-hailing app, a step where older
+    passengers, tourists and infrequent riders are especially likely to drop off.
+  current_alternative: 现有做法是下载 Kakao T 等叫车应用，或路边招手、电话叫车。
+  current_alternative_en: The current alternatives are downloading ride-hailing apps such as Kakao T,
+    hailing on the street, or calling a taxi by phone.
+  usage_reason: 推断：乘客无需安装应用即可通过已有短信或助手发起叫车，省去下载注册步骤；司机以固定月费订阅接单，可能比按单抽成更易核算成本，因此临时出行者和价格敏感司机可能选择它。
+  usage_reason_en: 'Inference: passengers can request a ride through existing text or an assistant without
+    downloading or registering an app, while drivers pay a fixed monthly subscription that may be easier
+    to budget than per-ride commissions, so ad-hoc riders and price-sensitive drivers may choose it.'

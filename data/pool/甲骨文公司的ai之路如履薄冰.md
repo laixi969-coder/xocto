@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMi4AFBVV95cUxOS0Z3Y3c2TUdr
 summary: 甲骨文公司的AI之路如履薄冰 华尔街日报中文网
 first_seen: '2026-12-15T16:03:05Z'
 last_seen: '2026-12-15T16:03:05Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

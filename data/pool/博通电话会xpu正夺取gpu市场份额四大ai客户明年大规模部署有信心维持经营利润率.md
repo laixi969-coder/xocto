@@ -1,11 +1,12 @@
 ---
 slug: 博通电话会xpu正夺取gpu市场份额四大ai客户明年大规模部署有信心维持经营利润率
-name: 博通电话会：XPU正夺取GPU市场份额，四大AI客户明年大规模部署，有信心维持经营利润率
+name: 博通
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: 博通电话会披露XPU正夺取GPU份额、四大AI客户明年大规模部署，属于算力供给结构变化，不是独立应用产品。
 inspiration: ''
-summary_en: ''
+summary_en: Broadcom's earnings call disclosed XPUs taking GPU share and four major AI customers deploying
+  at scale next year, a compute supply shift rather than a standalone application.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -21,7 +22,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiSkFVX3lxTE1wLUo0LTg1VW52
 summary: 博通电话会：XPU正夺取GPU市场份额，四大AI客户明年大规模部署，有信心维持经营利润率 全天候科技
 first_seen: '2026-12-10T10:25:40Z'
 last_seen: '2026-12-16T09:52:14Z'
-status: pending_filter
+status: market_context
 sources:
 - newssearch
 sightings:
@@ -37,7 +38,7 @@ sightings:
   kind: news
 ---
 
-# 博通电话会：XPU正夺取GPU市场份额，四大AI客户明年大规模部署，有信心维持经营利润率
+# 博通
 
 博通电话会：XPU正夺取GPU市场份额，四大AI客户明年大规模部署，有信心维持经营利润率 全天候科技
 

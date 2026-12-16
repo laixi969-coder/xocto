@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiU0FVX3lxTE0zMmU4Sm9TZFFK
 summary: AMEYA360丨热密度攀升、浪涌难抑？这场ROHM技术直播带你拆透AI服务器供电痛点 电子工程专辑EE Times China
 first_seen: '2026-12-15T16:03:05Z'
 last_seen: '2026-12-15T16:03:05Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

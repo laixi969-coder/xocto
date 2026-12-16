@@ -1,0 +1,42 @@
+- id: req-initial-nanoskydive-2026-12-16
+  project_slug: nanoskydive
+  level: initial
+  reviewed_at: '2026-12-16T09:51:35Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决桌面、网页和机械臂重复操作需要人工或脆弱脚本的问题，输入画面、执行动作和交付结果可还原。
+    evidence_ids:
+    - ev-6c9e80985f253247
+  - gate: consensus
+    status: insufficient
+    reason: 仓库有108个星标，说明开发者关注，但没有用户反馈、案例或持续使用证据。
+    evidence_ids:
+    - ev-6c9e80985f253247
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露付费路径；可能通过部署支持或集成服务收费，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-6c9e80985f253247
+  - gate: truth
+    status: insufficient
+    reason: 材料未给出任务成功率、失败恢复或人工接管边界，确定性交付仍待核验。
+    evidence_ids:
+    - ev-6c9e80985f253247
+  next_validation: 收集 NanoSkydive 仓库的 issue、演示或可复现实测，核验桌面与机械臂任务的成功率、失败恢复和人工接管方式。
+  market: ''
+  job: 开发者在需要自动化桌面软件、网页或机械臂操作时，处理屏幕或摄像头画面，并让程序完成点击、输入或移动任务。
+  job_en: Developers automating desktop software, web pages, or robot-arm operations process screen or
+    camera frames and have the program complete click, input, or movement tasks.
+  pain: 这类重复操作通常要写脆弱的脚本或人工执行，界面变化和视觉判断会让固定规则失效。
+  pain_en: Such repetitive operations usually require brittle scripts or manual execution, and interface
+    changes or visual judgment break fixed rules.
+  current_alternative: 开发者常用固定坐标脚本、RPA 工具或人工操作，遇到界面变化时需要重写规则或人工接管。
+  current_alternative_en: Developers commonly use fixed-coordinate scripts, RPA tools, or manual operation,
+    rewriting rules or taking over when interfaces change.
+  usage_reason: 推断：它用现成视觉模型直接读取画面并决定动作，减少为每个界面编写固定规则的一步；需要快速验证桌面或机械臂自动化的开发者会先试用它。
+  usage_reason_en: 'Inference: it uses off-the-shelf vision models to read frames and decide actions directly,
+    reducing the step of writing fixed rules for each interface; developers who need to quickly test desktop
+    or robot-arm automation would try it first.'

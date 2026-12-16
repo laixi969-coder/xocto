@@ -1,0 +1,43 @@
+- id: req-initial-former-microsoft-exec-joe-belfiore-is-back-with-a-new-ai-app-2026-12-16
+  project_slug: former-microsoft-exec-joe-belfiore-is-back-with-a-new-ai-app
+  level: initial
+  reviewed_at: '2026-12-16T09:52:07Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多平台 AI 对话分散、旧上下文难找回的问题，用户有明确的回查与复用需求，痛点具体。
+    evidence_ids:
+    - ev-b914f54d811266f9
+  - gate: consensus
+    status: insufficient
+    reason: 公开测试版刚上线，尚无用户采用、留存或付费的公开证据，共识强度未知。
+    evidence_ids:
+    - ev-b914f54d811266f9
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与付费路径，个人订阅或团队知识库均属推断，买方尚未核验。
+    evidence_ids:
+    - ev-b914f54d811266f9
+  - gate: truth
+    status: insufficient
+    reason: 跨平台导入的权限、数据安全与交付确定性未公开，需核验其能否稳定接入各平台对话。
+    evidence_ids:
+    - ev-b914f54d811266f9
+  next_validation: 收集 Galileo 官方定价页或产品文档，核验其跨平台对话导入方式、权限边界与收费模式。
+  market: ''
+  job: 同时使用多个 AI 聊天工具的个人用户，在需要找回此前在某个平台讨论过的信息时，要把分散的对话汇总成可查询的资料库并直接提问。
+  job_en: Individuals using several AI chat tools who need to recover information discussed earlier on
+    one platform must consolidate scattered conversations into a queryable base and ask questions against
+    it.
+  pain: 对话分散在不同平台，用户记不清内容在哪、也无法跨平台检索，只能手动翻找或重新提问，旧上下文难以复用。
+  pain_en: Conversations are scattered across platforms; users cannot recall where content lives or search
+    across them, so they manually dig or re-ask, and prior context is hard to reuse.
+  current_alternative: 目前用户靠各平台自带的搜索、手动复制粘贴或重新提问来绕过，缺少跨平台的统一归档。
+  current_alternative_en: Users currently rely on each platform's built-in search, manual copy-paste or
+    re-asking, with no unified cross-platform archive.
+  usage_reason: 推断：Galileo 把多平台聊天接入同一信息库，用户可直接提问调取旧对话，省去逐个平台翻找和重新描述背景的步骤，因此重度多工具使用者会在需要复用历史讨论时选择它。
+  usage_reason_en: 'Inference: Galileo pulls multi-platform chats into one base so users can query old
+    conversations directly, removing the step of searching each platform and re-describing context; heavy
+    multi-tool users would choose it when reusing past discussions.'

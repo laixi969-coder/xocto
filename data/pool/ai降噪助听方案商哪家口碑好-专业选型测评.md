@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZREpDZjRfbTZ2
 summary: AI降噪助听方案商哪家口碑好｜专业选型测评 e0734.com
 first_seen: '2026-09-01T06:40:15Z'
 last_seen: '2026-09-01T14:56:33Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMibkFVX3lxTFBob3JqWkdKcGF5
 summary: CIMPro孪大师年度发布会：AI+ 零代码重构能源数字孪生开发链路，全产品矩阵首次完整亮相 中华网
 first_seen: '2026-12-16T09:52:14Z'
 last_seen: '2026-12-16T09:52:14Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

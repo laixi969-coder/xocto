@@ -21,7 +21,7 @@ canonical_url: https://dthree.github.io/posts/surrendered-my-privacy-to-agents
 summary: how I surrendered my privacy to agents
 first_seen: '2026-12-03T21:33:28Z'
 last_seen: '2026-12-15T16:02:15Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

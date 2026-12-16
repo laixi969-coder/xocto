@@ -1,0 +1,42 @@
+- id: req-initial-authentic-2026-12-16
+  project_slug: authentic
+  level: initial
+  reviewed_at: '2026-12-16T09:51:31Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决教师、编辑判断文本是否 AI 生成的需求，痛点是人工判断慢且主观、云端检测有隐私顾虑，结构上成立。
+    evidence_ids:
+    - ev-da3c99c3ed66a682
+  - gate: consensus
+    status: insufficient
+    reason: 仅有少量社区关注，没有用户反馈或机构采用证据，场景共识尚未形成。
+    evidence_ids:
+    - ev-da3c99c3ed66a682
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径；判断可能来自学校、媒体机构的本地部署授权，但这是推断。
+    evidence_ids:
+    - ev-da3c99c3ed66a682
+  - gate: truth
+    status: insufficient
+    reason: AI 文本检测本身存在误判风险，项目未说明准确率与人工复核边界，交付确定性未核验。
+    evidence_ids:
+    - ev-da3c99c3ed66a682
+  next_validation: 收集该开源仓库的 README、issue 与 release 记录，核验检测准确率、支持语言及是否有机构部署说明。
+  market: ''
+  job: 教师、编辑或内容审核人员在收到学生作业、投稿或待发稿件时，需要判断文本是否由 AI 生成，以决定是否进入人工复核。
+  job_en: Teachers, editors or content reviewers receiving assignments, submissions or drafts need to
+    judge whether text is AI-generated before deciding on manual review.
+  pain: 人工逐篇判断 AI 生成文本耗时且主观，把稿件上传到云端检测服务又涉及隐私与合规顾虑。
+  pain_en: Judging AI-generated text by hand is slow and subjective, while uploading drafts to cloud detection
+    services raises privacy and compliance concerns.
+  current_alternative: 目前多依赖云端 AI 检测服务、人工经验判断，或干脆不做检测。
+  current_alternative_en: Today people mostly rely on cloud AI-detection services, manual judgment, or
+    skip detection altogether.
+  usage_reason: 推断：相较云端检测，浏览器本地运行省去上传稿件这一步，降低隐私顾虑，因此对处理敏感作业或未发表稿件的教师与编辑更有吸引力；检测准确率尚未核验。
+  usage_reason_en: 'Inference: compared with cloud detection, local in-browser execution removes the upload
+    step and reduces privacy concerns, making it more attractive to teachers and editors handling sensitive
+    assignments or unpublished drafts; accuracy is unverified.'

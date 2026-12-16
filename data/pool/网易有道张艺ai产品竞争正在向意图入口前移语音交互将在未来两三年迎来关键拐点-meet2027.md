@@ -21,7 +21,7 @@ canonical_url: https://qbitai.com/2026/12/517036.html
 summary: 让Agent主动适应人的习惯
 first_seen: '2026-12-15T16:02:57Z'
 last_seen: '2026-12-15T16:02:57Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

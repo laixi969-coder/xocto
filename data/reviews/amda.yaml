@@ -1,0 +1,43 @@
+- id: req-initial-amda-2026-12-16
+  project_slug: amda
+  level: initial
+  reviewed_at: '2026-12-16T09:51:31Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 CUDA 程序在 AMD GPU 上难以直接运行的问题；开发者已在安装 ROCm、移植代码或继续使用 NVIDIA 硬件，结构上成立。
+    evidence_ids:
+    - ev-9c6a9358bd91b8a6
+  - gate: consensus
+    status: insufficient
+    reason: 社区讨论有 171 分和 46 条评论，说明关注度较高，但没有用户反馈或案例证明兼容层已被稳定采用。
+    evidence_ids:
+    - ev-9c6a9358bd91b8a6
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径；可能的买方是需要复用 CUDA 程序的开发者或团队，但这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-9c6a9358bd91b8a6
+  - gate: truth
+    status: insufficient
+    reason: 材料只给出项目宣称，未说明支持哪些 CUDA 版本、GPU 型号和程序类型，也未披露失败时的处理边界。
+    evidence_ids:
+    - ev-9c6a9358bd91b8a6
+  next_validation: 收集 AMDA 仓库的 README、发布说明或议题，确认支持的 CUDA 版本、AMD GPU 型号、已知不兼容项及用户实测反馈。
+  market: ''
+  job: 开发者在只有 AMD GPU 的机器上运行依赖 CUDA 的现有程序时，需要让二进制文件直接执行，避免重写或移植代码。
+  job_en: When developers run existing CUDA-dependent programs on AMD-only machines, they need the binaries
+    to execute directly without rewriting or porting code.
+  pain: CUDA 程序通常绑定 NVIDIA 生态，迁移到 AMD 需要安装 ROCm、修改代码或寻找替代实现，成本和不确定性高。
+  pain_en: CUDA programs are usually tied to the NVIDIA ecosystem; moving to AMD requires installing ROCm,
+    modifying code or finding alternatives, with high cost and uncertainty.
+  current_alternative: 开发者通常安装 ROCm 并移植代码，或继续使用 NVIDIA GPU，或寻找其他兼容层。
+  current_alternative_en: Developers typically install ROCm and port code, keep using NVIDIA GPUs, or
+    look for other compatibility layers.
+  usage_reason: 推断：AMDA 宣称无需 ROCm 即可直接运行 CUDA 二进制文件，省去安装 ROCm 和改写代码的步骤，因此只有 AMD GPU、又需要复用现有 CUDA 程序的开发者会在迁移或部署时尝试它；兼容范围和稳定性尚无公开证据。
+  usage_reason_en: 'Inference: AMDA claims to run CUDA binaries directly without ROCm, removing the steps
+    of installing ROCm and rewriting code, so developers with only AMD GPUs who need to reuse existing
+    CUDA programs would try it during migration or deployment; compatibility and stability have no public
+    evidence yet.'

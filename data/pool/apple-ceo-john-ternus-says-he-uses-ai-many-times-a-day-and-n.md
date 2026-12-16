@@ -27,7 +27,7 @@ summary: If you ask John Ternus, Apple isn't "passive" on AI - it just doesn't w
   Apple's handling the risks associated with AI. … Read the full story at The Verge.
 first_seen: '2026-12-15T16:02:57Z'
 last_seen: '2026-12-15T16:02:57Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

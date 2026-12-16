@@ -1,6 +1,6 @@
 ---
 slug: polaris-group-opens-seoul-hub-to-unite-ai-and-manufacturing
-name: Polaris Group Opens Seoul Hub to Unite AI and Manufacturing, Expand Physical AI
+name: Polaris Group
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1Y3NJajVsT2ds
 summary: Polaris Group Opens Seoul Hub to Unite AI and Manufacturing, Expand Physical AI 파이낸셜뉴스
 first_seen: '2026-12-15T16:03:05Z'
 last_seen: '2026-12-15T16:03:05Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# Polaris Group Opens Seoul Hub to Unite AI and Manufacturing, Expand Physical AI
+# Polaris Group
 
 Polaris Group Opens Seoul Hub to Unite AI and Manufacturing, Expand Physical AI 파이낸셜뉴스
 

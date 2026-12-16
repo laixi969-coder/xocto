@@ -1,11 +1,13 @@
 ---
 slug: ai-coding新基准清华北大同济unsw厦大自动化所联合发布首个参数化三维资产生成评测榜单
-name: AI Coding新基准！清华、北大、同济、UNSW、厦大、自动化所联合发布首个参数化三维资产生成评测榜单
+name: Param3DBench
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: Param3DBench 是面向编程智能体的参数化三维资产生成评测体系，由多所高校与研究机构联合发布。它提供的是评测基准而非独立应用，具体评测指标与榜单结果未在候选材料中给出。
 inspiration: ''
-summary_en: ''
+summary_en: Param3DBench is an evaluation suite for parametric 3D asset generation by coding agents, jointly
+  released by several universities and research institutes. It is a benchmark rather than a standalone
+  application; the candidate material does not give its specific metrics or leaderboard results.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -21,7 +23,7 @@ canonical_url: https://qbitai.com/2026/12/517293.html
 summary: Param3DBench：面向编程智能体的参数化三维资产评测体系
 first_seen: '2026-12-16T09:52:07Z'
 last_seen: '2026-12-16T09:52:07Z'
-status: pending_filter
+status: market_context
 sources:
 - marketfeeds
 sightings:
@@ -32,7 +34,7 @@ sightings:
   kind: news
 ---
 
-# AI Coding新基准！清华、北大、同济、UNSW、厦大、自动化所联合发布首个参数化三维资产生成评测榜单
+# Param3DBench
 
 Param3DBench：面向编程智能体的参数化三维资产评测体系
 

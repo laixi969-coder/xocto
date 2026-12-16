@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMixwFBVV95cUxQYTN1V3kzVHM0
 summary: 普来仕：AI融资与政府借贷加剧资金竞争 美债收益率或未见顶 Moomoo
 first_seen: '2026-12-15T16:03:05Z'
 last_seen: '2026-12-15T16:03:05Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

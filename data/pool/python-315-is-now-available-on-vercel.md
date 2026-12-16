@@ -21,7 +21,7 @@ canonical_url: https://vercel.com/changelog/python-3-15-is-now-available-on-verc
 summary: ''
 first_seen: '2026-12-16T09:52:07Z'
 last_seen: '2026-12-16T09:52:07Z'
-status: pending_filter
+status: rejected
 sources:
 - officialfeeds
 sightings:

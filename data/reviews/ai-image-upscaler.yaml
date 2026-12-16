@@ -1,0 +1,41 @@
+- id: req-initial-ai-image-upscaler-2026-12-16
+  project_slug: ai-image-upscaler
+  level: initial
+  reviewed_at: '2026-12-16T09:51:35Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决低分辨率照片放大模糊的问题，并减少云端上传、账号和次数限制带来的负担。
+    evidence_ids:
+    - ev-9c15f203e799e991
+  - gate: consensus
+    status: insufficient
+    reason: 仓库有约171个星标，但缺少用户评价、客户案例或重复使用证据，不能证明持续采用。
+    evidence_ids:
+    - ev-03b5762926a46b6a
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径；可能通过本地软件授权、增值服务或企业部署收费，但这是判断。
+    evidence_ids:
+    - ev-9c15f203e799e991
+  - gate: truth
+    status: insufficient
+    reason: 本地处理与无上传限制是明确承诺，但缺少可复现实测、输出质量对比和人工确认边界。
+    evidence_ids:
+    - ev-9c15f203e799e991
+  next_validation: 收集该仓库的发布说明、issue 讨论或可复现实测，核验4倍放大的输出质量、导出格式和本地运行要求。
+  market: ''
+  job: 摄影师、电商卖家或普通用户在需要放大低分辨率照片时，用本地模型处理图片并导出放大结果。
+  job_en: Photographers, e-commerce sellers, or ordinary users upscaling low-resolution photos locally
+    and exporting enlarged results.
+  pain: 低分辨率照片直接放大容易模糊，云端工具又涉及上传隐私、账号和次数限制。
+  pain_en: Directly enlarging low-resolution photos can look blurry, while cloud tools raise privacy,
+    account, and usage-limit concerns.
+  current_alternative: 使用在线放大网站、付费云端工具或手动图像编辑软件。
+  current_alternative_en: Using online upscaling websites, paid cloud tools, or manual image-editing software.
+  usage_reason: 推断：本地模型把上传和账号步骤省掉，适合不愿把照片传到云端或需要反复处理图片的用户；是否持续使用仍缺公开证据。
+  usage_reason_en: 'Inference: the local model removes upload and account steps, appealing to users who
+    do not want to send photos to the cloud or need repeated processing; public evidence of sustained
+    use is still missing.'

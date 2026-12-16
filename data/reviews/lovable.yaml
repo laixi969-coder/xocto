@@ -139,3 +139,49 @@
     in one paragraph and get runnable front-end + back-end code, collapsing 'requirements to dev to delivery'
     into one conversation plus a human review. So budget-constrained solo founders and small marketing
     teams needing a fast web app choose it. This is a structural inference from product cap
+- id: req-initial-lovable-2026-12-16
+  project_slug: lovable
+  level: initial
+  reviewed_at: '2026-12-16T09:52:14Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决内部工具需求排队、业务人员用表格绕过的问题，生成可运行应用并部署到数据平台，交付物明确。
+    evidence_ids:
+    - ev-8154af12b0c02153
+    - ev-5bb7982ff0064a53
+  - gate: consensus
+    status: supported
+    reason: 融资与估值显示资本关注，Databricks 部署功能指向企业场景；但缺少客户采用与留存数据。
+    evidence_ids:
+    - ev-5bb7982ff0064a53
+    - ev-8154af12b0c02153
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价与付费结构，买方可能是企业团队，但收入路径尚未核验。
+    evidence_ids:
+    - ev-8154af12b0c02153
+  - gate: truth
+    status: insufficient
+    reason: 生成应用能否稳定交付、人工确认边界如何，公开材料未说明；同赛道对手 Rocket 因融资取消而关闭。
+    evidence_ids:
+    - ev-2559ea449490af62
+    - ev-5bb7982ff0064a53
+  next_validation: 收集 Lovable 官方定价页及 Databricks 部署文档，核验计费方式与人工确认环节。
+  market: ''
+  job: 非技术业务人员或小团队在需要内部工具时，用自然语言描述需求，生成可运行的应用并部署到企业数据平台。
+  job_en: Non-technical business staff or small teams describe requirements in natural language to generate
+    a runnable app and deploy it to an enterprise data platform.
+  pain: 内部工具需求常排队等开发资源，或由业务人员用表格和手工流程绕过，交付慢且难维护。
+  pain_en: Internal tool requests often queue for developer resources, or business staff work around them
+    with spreadsheets and manual processes, which is slow and hard to maintain.
+  current_alternative: 向 IT 提需求排期、采购低代码平台，或用表格和手工流程临时替代。
+  current_alternative_en: Submitting requests to IT and waiting for scheduling, buying low-code platforms,
+    or improvising with spreadsheets and manual processes.
+  usage_reason: 推断：相较提需求排期或手工拼表格，Lovable 直接根据描述生成可运行应用，并新增部署到 Databricks 工作区的路径，减少从原型到企业数据环境之间的搬运和配置步骤，因此已有数据平台的企业团队会在需要快速交付内部工具时选择它。
+  usage_reason_en: 'Inference: compared with queuing for IT or assembling spreadsheets by hand, Lovable
+    generates a runnable app directly from a description and now offers a path to deploy into Databricks
+    workspaces, reducing the steps of moving from prototype to enterprise data environment; teams already
+    on a data platform would choose it when they need to ship internal tools quickly.'

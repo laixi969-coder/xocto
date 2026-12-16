@@ -1,0 +1,41 @@
+- id: req-initial-ai-inference-for-public-data-dvns-case-study-regoloai-2026-12-16
+  project_slug: ai-inference-for-public-data-dvns-case-study-regoloai
+  level: initial
+  reviewed_at: '2026-12-15T16:03:05Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决公共数据团队处理公开数据集时检索整理耗时的痛点，旧流程和替代方式可还原，价值结构成立。
+    evidence_ids:
+    - ev-bf976d2e8324a906
+  - gate: consensus
+    status: insufficient
+    reason: 仅有案例研究标题，缺少用户反馈、采用规模或持续使用证据，共识强度不足。
+    evidence_ids:
+    - ev-bf976d2e8324a906
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、付费方或收入路径，商业模式尚不能核验。
+    evidence_ids:
+    - ev-bf976d2e8324a906
+  - gate: truth
+    status: insufficient
+    reason: 未说明推理结果的准确性、人工复核方式和数据安全边界，交付确定性尚不能核验。
+    evidence_ids:
+    - ev-bf976d2e8324a906
+  next_validation: 收集Regolo.ai的DVNS案例全文或官方产品页，核验公共数据输入、推理动作、交付结果与定价。
+  market: ''
+  job: 公共数据团队在处理公开数据集时，需要借助AI推理完成数据提取、分类或问题回答。
+  job_en: Public data teams need AI inference to extract, classify or answer questions over public datasets.
+  pain: 公开数据量大、格式杂，人工检索和整理耗时，难以快速得到可用的结构化结果。
+  pain_en: Public datasets are large and heterogeneous, making manual retrieval and organization slow
+    and making usable structured results hard to obtain quickly.
+  current_alternative: 团队使用人工检索、电子表格整理或通用脚本处理公开数据。
+  current_alternative_en: Teams use manual retrieval, spreadsheets or general-purpose scripts to process
+    public data.
+  usage_reason: 推断：Regolo.ai把AI推理直接用于公共数据提取和问答，减少人工逐条检索与整理步骤，因此需要快速处理公开数据集的公共部门或研究团队可能选择它。
+  usage_reason_en: 'Inference: Regolo.ai applies AI inference directly to public-data extraction and Q&A,
+    reducing manual item-by-item retrieval and organization, so public-sector or research teams needing
+    fast processing of public datasets may choose it.'

@@ -1,0 +1,43 @@
+- id: req-initial-job-agent-2026-12-16
+  project_slug: job-agent
+  level: initial
+  reviewed_at: '2026-12-16T09:51:35Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决批量求职中筛选、改写简历和重复填表的负担，痛点具体，属于工作流推理。
+    evidence_ids:
+    - ev-eec49c0c19c978c3
+  - gate: consensus
+    status: insufficient
+    reason: 开源仓库有一定关注度，但没有求职者持续使用、投递结果或面试转化证据。
+    evidence_ids:
+    - ev-eec49c0c19c978c3
+  - gate: model
+    status: insufficient
+    reason: 开源技能本身未披露收费；依赖的 TrueInterview MCP 是否有付费路径尚不明确。
+    evidence_ids:
+    - ev-eec49c0c19c978c3
+  - gate: truth
+    status: insufficient
+    reason: 未说明表单填写准确率、提交前人工确认机制及对招聘平台规则的遵守情况。
+    evidence_ids:
+    - ev-eec49c0c19c978c3
+  next_validation: 收集该开源仓库的 issue 或讨论，核对表单填写准确率与提交前人工确认机制。
+  market: ''
+  job: 求职者在批量投递岗位时，需要筛选值得投的职位、按岗位改写简历、填写重复的申请表并跟踪进度。
+  job_en: Job seekers applying to roles in batches need to screen worthwhile roles, tailor résumés per
+    job, fill repetitive application forms and track progress.
+  pain: 逐个岗位阅读要求、改写简历和重复填表耗时，且容易漏掉匹配度高的职位或投递进度。
+  pain_en: Reading requirements, rewriting résumés and repeatedly filling forms for each role is time-consuming,
+    and it is easy to miss well-matched roles or application progress.
+  current_alternative: 求职者通常手工维护多份简历、用表格跟踪投递，或使用招聘平台的自动填充和通用简历工具。
+  current_alternative_en: Job seekers usually maintain multiple résumés manually, track applications in
+    spreadsheets, or use job-platform autofill and generic résumé tools.
+  usage_reason: 推断：它在编码助手中把职位打分、简历改写、表单填写和进度跟踪串成一条流程，求职者不必在多个工具间复制粘贴，适合同时投递大量岗位的人；实际节省程度与填写准确率尚未核验。
+  usage_reason_en: 'Inference: inside coding assistants it chains role scoring, résumé tailoring, form
+    filling and progress tracking into one flow, so job seekers need not copy and paste across tools,
+    making it suitable for those applying to many roles at once; actual time savings and form accuracy
+    are not yet verified.'

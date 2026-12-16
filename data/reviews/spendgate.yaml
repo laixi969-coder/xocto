@@ -1,0 +1,43 @@
+- id: req-initial-spendgate-2026-12-16
+  project_slug: spendgate
+  level: initial
+  reviewed_at: '2026-12-15T16:02:26Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决代理付款的支出边界问题，人工逐笔确认成本高，结构上成立。
+    evidence_ids:
+    - ev-6bfd53ed02891174
+  - gate: consensus
+    status: insufficient
+    reason: 仅有开源仓库关注度，缺少真实账户或代理的采用证据。
+    evidence_ids:
+    - ev-6bfd53ed02891174
+  - gate: model
+    status: insufficient
+    reason: 开源本地原型，未见收费或商业交付路径。
+    evidence_ids:
+    - ev-6bfd53ed02891174
+  - gate: truth
+    status: insufficient
+    reason: 本地原型尚未证明可安全部署到真实资金场景，规则绕过风险未说明。
+    evidence_ids:
+    - ev-6bfd53ed02891174
+  next_validation: 收集 spendgate 仓库的部署文档、测试结果和 issue 讨论，核验其链上限制是否可实际运行。
+  market: ''
+  job: 账户所有者在让 AI 代理代为付款时，需要把代理的支出限制在可接受的额度和收款方范围内。
+  job_en: Account owners delegating payments to AI agents need to keep agent spending within acceptable
+    amounts and recipients.
+  pain: 代理一旦获得账户权限，可能超额付款或付给错误对象，事后追回困难。
+  pain_en: Once an agent has account access, it may overspend or pay the wrong recipient, and recovery
+    afterward is difficult.
+  current_alternative: 目前主要靠人工逐笔确认、给代理单独小额账户或事后对账。
+  current_alternative_en: Current alternatives are mainly manual per-payment confirmation, giving the
+    agent a separate small account, or reconciling afterward.
+  usage_reason: 推断：相较人工逐笔确认，spendgate 在链上按单笔、每日、白名单和到期规则自动拦截超限支出，减少每笔付款前的人工确认；需要让代理自主付款的账户所有者会选择它。
+  usage_reason_en: 'Inference: compared with manual per-payment confirmation, spendgate automatically
+    blocks out-of-limit spending on-chain using per-payment, daily, allowlist, and expiry rules, reducing
+    manual confirmation before each payment; account owners wanting autonomous agent payments would choose
+    it.'

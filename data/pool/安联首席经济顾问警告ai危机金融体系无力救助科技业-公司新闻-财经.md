@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xelBhanJzSGFL
 summary: 安联首席经济顾问警告AI危机金融体系无力救助科技业_公司新闻_财经 证券之星
 first_seen: '2026-12-16T09:52:14Z'
 last_seen: '2026-12-16T09:52:14Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

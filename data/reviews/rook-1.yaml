@@ -1,0 +1,42 @@
+- id: req-initial-rook-1-2026-12-16
+  project_slug: rook-1
+  level: initial
+  reviewed_at: '2026-12-15T16:02:15Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决代码风险发现与修复的问题，但材料未说明具体扫描对象、修复动作和交付，痛点强度无法判断。
+    evidence_ids:
+    - ev-c8fd0267ac42caae
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品发布信息，没有用户采用或持续使用的公开证据。
+    evidence_ids:
+    - ev-c8fd0267ac42caae
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、付费方或商业路径，无法判断钱从哪里来。
+    evidence_ids:
+    - ev-c8fd0267ac42caae
+  - gate: truth
+    status: insufficient
+    reason: 未提供修复准确率或人工确认边界，承诺能否确定性交付尚不清楚。
+    evidence_ids:
+    - ev-c8fd0267ac42caae
+  next_validation: 收集 Rook-1 的官方定价页或客户案例，核对安全代理的接入方式、修复范围与交付结果。
+  market: ''
+  job: 软件团队在代码提交和发布前，需要让安全代理扫描代码库、发现风险并修复。
+  job_en: Software teams before code submission and release need security agents to scan the codebase,
+    find risks, and fix them.
+  pain: 代码风险若在发布前未被发现，可能带来安全事件；人工审计和修复耗时。
+  pain_en: Undetected code risks before release can cause security incidents, and manual auditing and
+    fixing are time-consuming.
+  current_alternative: 团队通常使用静态扫描工具或人工代码审计，再手工修复问题。
+  current_alternative_en: Teams typically use static scanning tools or manual code audits, then fix issues
+    by hand.
+  usage_reason: 推断：若 Rook-1 能持续扫描并直接修复风险，团队可省去人工排查和修复的步骤；目前材料未说明修复方式与可靠性，无法确认选择理由。
+  usage_reason_en: 'Inference: if Rook-1 can continuously scan and directly fix risks, teams could skip
+    manual triage and fixing; the material does not explain the fix method or reliability, so the reason
+    to choose it cannot be confirmed.'

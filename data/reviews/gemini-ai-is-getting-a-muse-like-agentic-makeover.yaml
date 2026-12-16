@@ -1,0 +1,42 @@
+- id: req-initial-gemini-ai-is-getting-a-muse-like-agentic-makeover-2026-12-16
+  project_slug: gemini-ai-is-getting-a-muse-like-agentic-makeover
+  level: initial
+  reviewed_at: '2026-12-15T16:02:57Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决用户跨应用处理待办和查询时反复切换、逐条提问的负担，任务明确。
+    evidence_ids:
+    - ev-5c8fcf202cfce62d
+  - gate: consensus
+    status: insufficient
+    reason: 报道只说明改版与免费化，未给出代理功能的采用规模或用户反馈。
+    evidence_ids:
+    - ev-5c8fcf202cfce62d
+  - gate: model
+    status: insufficient
+    reason: 代理入口免费，但未披露高级能力是否绑定付费套餐或企业采购。
+    evidence_ids:
+    - ev-5c8fcf202cfce62d
+  - gate: truth
+    status: insufficient
+    reason: 代理可执行的动作、授权边界和出错后的确认机制未在材料中说明。
+    evidence_ids:
+    - ev-5c8fcf202cfce62d
+  next_validation: 收集 Google 官方 Gemini Agent 功能说明或帮助文档，核验可执行动作、授权范围与付费套餐限制。
+  market: ''
+  job: 普通用户在跨应用处理待办、查询和提醒时，希望助手主动完成动作并给出可核对的结果。
+  job_en: General users handling cross-app to-dos, lookups and reminders want an assistant to act proactively
+    and return checkable results.
+  pain: 用户要在多个应用间手动切换、复制信息并记住待办，重复操作负担高。
+  pain_en: Users manually switch between apps, copy information and track to-dos, carrying repetitive
+    operational burden.
+  current_alternative: 用户目前用通用聊天助手逐条提问，或手动在日历、邮件和待办应用中操作。
+  current_alternative_en: Users currently query general chat assistants step by step or manually operate
+    calendars, email and to-do apps.
+  usage_reason: 推断：代理标签页把多步任务交给 Gemini 连续执行，用户只需核对结果，减少逐条提问和跨应用切换；实际授权范围与可靠性未披露。
+  usage_reason_en: 'Inference: the Agent tab lets Gemini execute multi-step tasks continuously so users
+    only verify results, reducing step-by-step queries and app switching; actual permissions and reliability
+    are undisclosed.'

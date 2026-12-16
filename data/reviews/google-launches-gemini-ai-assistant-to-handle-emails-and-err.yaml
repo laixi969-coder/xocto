@@ -1,0 +1,44 @@
+- id: req-initial-google-launches-gemini-ai-assistant-to-handle-emails-and-err-2026-12-16
+  project_slug: google-launches-gemini-ai-assistant-to-handle-emails-and-err
+  level: initial
+  reviewed_at: '2026-12-16T09:52:14Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决邮件回复和事务性跑腿重复耗时的问题，用户原本需逐封阅读并手动操作，助手直接产出草稿或待办，痛点具体且交付可核对。
+    evidence_ids:
+    - ev-3ebd273b26c63d59
+  - gate: consensus
+    status: insufficient
+    reason: 仅有媒体报道发布，未见用户评价、采用规模或持续使用数据，强场景存在但共识证据不足。
+    evidence_ids:
+    - ev-3ebd273b26c63d59
+    - ev-0974d44583aa3e2f
+  - gate: model
+    status: insufficient
+    reason: Google 为平台方，可能通过订阅或广告变现，但候选未披露定价与付费路径，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-3ebd273b26c63d59
+  - gate: truth
+    status: insufficient
+    reason: 代发邮件和跑腿涉及权限与误操作风险，候选未说明人工确认边界和失败处理，交付确定性待核验。
+    evidence_ids:
+    - ev-3ebd273b26c63d59
+  next_validation: 收集 Google 官方关于该 Gemini 邮件与跑腿助手的发布说明或帮助文档，核验支持范围、人工确认步骤与可用地区。
+  market: ''
+  job: 个人用户在收件箱堆积或需要处理预约、跑腿等事务时，让助手读取邮件并起草回复、安排待办或代为发起请求。
+  job_en: Individual users with a backlogged inbox or pending errands ask the assistant to read emails
+    and draft replies, schedule to-dos, or initiate requests on their behalf.
+  pain: 邮件回复和事务性跑腿重复、耗时，用户需要逐封阅读、判断并手动操作，容易遗漏或拖延。
+  pain_en: Email replies and transactional errands are repetitive and time-consuming; users must read,
+    judge, and act on each item manually, risking omissions and delays.
+  current_alternative: 用户自己逐封处理邮件，或使用邮件客户端的模板、规则和日历提醒，跑腿事务则手动完成。
+  current_alternative_en: Users handle emails one by one themselves, or rely on email templates, rules,
+    and calendar reminders, while completing errands manually.
+  usage_reason: 推断：相较逐封阅读和手动操作，助手直接读取邮件内容并生成回复草稿或待办，减少用户从阅读到起草的中间步骤，因此收件箱负担重的个人会在批量处理邮件时选择它；实际采用与留存尚无公开证据。
+  usage_reason_en: 'Inference: compared with reading each email and acting manually, the assistant reads
+    email content and produces reply drafts or to-dos, removing intermediate steps from reading to drafting,
+    so individuals with heavy inbox loads would choose it for batch email handling; public adoption and
+    retention evidence is not yet available.'

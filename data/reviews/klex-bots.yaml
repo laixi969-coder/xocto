@@ -1,0 +1,40 @@
+- id: req-initial-klex-bots-2026-12-16
+  project_slug: klex-bots
+  level: initial
+  reviewed_at: '2026-12-15T16:02:15Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 只有一句定位，未说明解决什么具体任务与痛点，连需求结构都无法还原。
+    evidence_ids:
+    - ev-e8093b76ce4a2cb1
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：价值不成立，且无用户评价、采用或关注度数据。
+    evidence_ids:
+    - ev-e8093b76ce4a2cb1
+  - gate: model
+    status: insufficient
+    reason: 未进入：价值不成立；开源项目，付费路径未披露。
+    evidence_ids:
+    - ev-e8093b76ce4a2cb1
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值不成立；交付确定性与人工边界均无材料。
+    evidence_ids:
+    - ev-e8093b76ce4a2cb1
+  next_validation: 收集 Klex Bots 的官方仓库或产品页，确认它处理的具体业务任务、输入输出与部署方式。
+  market: ''
+  job: 企业团队在内部流程中部署开源 AI 助手，处理日常业务任务；具体处理什么材料、完成什么任务未披露。
+  job_en: Business teams deploy open-source AI assistants in internal workflows to handle routine tasks;
+    what materials they process and what tasks they complete are not disclosed.
+  pain: 公开材料未说明具体痛点，只能推断企业希望减少重复性业务处理的人工负担。
+  pain_en: Public materials state no specific pain; one can only infer that businesses want to reduce
+    manual burden from repetitive tasks.
+  current_alternative: 通用聊天助手、现成 SaaS 自动化工具或人工处理。
+  current_alternative_en: General chat assistants, off-the-shelf SaaS automation tools or manual handling.
+  usage_reason: 推断：若它能自部署并接入企业自有流程，可能因数据留在内部而优于云端 SaaS；但缺少功能细节，无法说明它具体减少哪一步负担。
+  usage_reason_en: 'Inference: if it can be self-deployed and connected to internal workflows, keeping
+    data in-house may beat cloud SaaS; but without feature details, which step it reduces cannot be stated.'

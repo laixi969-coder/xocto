@@ -21,7 +21,7 @@ canonical_url: https://qbitai.com/2026/12/517135.html
 summary: Infra要从GPU Maxxing转向Token Maxxing
 first_seen: '2026-12-15T16:02:57Z'
 last_seen: '2026-12-15T16:02:57Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

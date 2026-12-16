@@ -21,7 +21,7 @@ canonical_url: https://sifted.eu/articles/what-does-the-digital-euro-mean-for-fi
 summary: ''
 first_seen: '2026-12-15T16:02:57Z'
 last_seen: '2026-12-15T16:02:57Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

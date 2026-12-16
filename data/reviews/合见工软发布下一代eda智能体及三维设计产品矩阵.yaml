@@ -1,0 +1,42 @@
+- id: req-initial-合见工软发布下一代eda智能体及三维设计产品矩阵-2026-12-16
+  project_slug: 合见工软发布下一代eda智能体及三维设计产品矩阵
+  level: initial
+  reviewed_at: '2026-09-01T14:56:33Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它面向芯片验证与三维封装设计，解决手工脚本和跨工具切换的负担，任务与痛点可识别。
+    evidence_ids:
+    - ev-530958fc7718a57b
+  - gate: consensus
+    status: insufficient
+    reason: 仅有发布标题，缺少客户采用、案例或工程师反馈，无法判断是否形成使用。
+    evidence_ids:
+    - ev-530958fc7718a57b
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与授权方式，买方可能是芯片设计公司，收入路径尚不明确。
+    evidence_ids:
+    - ev-530958fc7718a57b
+  - gate: truth
+    status: insufficient
+    reason: 智能体具体功能与交付确定性未说明，需核验其是否真正改动设计流程。
+    evidence_ids:
+    - ev-530958fc7718a57b
+  next_validation: 合见工软官网或产品文档中关于EDA智能体功能、客户案例与定价的公开说明。
+  market: ''
+  job: 芯片设计工程师在验证与版图设计阶段，处理电路网表、约束与三维封装数据，完成可签核的设计结果。
+  job_en: Chip design engineers process netlists, constraints and 3D packaging data during verification
+    and layout to produce sign-off-ready designs.
+  pain: 验证回归与三维封装协同依赖大量手工脚本和跨工具切换，周期长且容易出错。
+  pain_en: Verification regression and 3D packaging collaboration rely on heavy manual scripting and tool
+    switching, making cycles long and error-prone.
+  current_alternative: 传统EDA工具配合工程师自写脚本，或由资深工程师人工排查。
+  current_alternative_en: Traditional EDA tools with engineer-written scripts, or manual debugging by
+    senior engineers.
+  usage_reason: 推断：若智能体能自动执行验证回归并汇总三维封装约束，工程师可少写脚本、少做跨工具切换，因此芯片设计团队会在验证与封装协同环节尝试。
+  usage_reason_en: 'Inference: if the agent automates verification regression and consolidates 3D packaging
+    constraints, engineers write fewer scripts and switch tools less, so chip teams would try it in verification
+    and packaging collaboration.'

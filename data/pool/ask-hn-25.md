@@ -21,7 +21,7 @@ canonical_url: https://news.ycombinator.com/item?id=50903238
 summary: How to interview a new Software Developer candidate in the AI age?
 first_seen: '2026-12-16T09:51:31Z'
 last_seen: '2026-12-16T09:51:31Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

@@ -21,7 +21,7 @@ canonical_url: https://qbitai.com/2026/12/517305.html
 summary: 给出AI走出手机的新方向
 first_seen: '2026-12-16T09:52:07Z'
 last_seen: '2026-12-16T09:52:07Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

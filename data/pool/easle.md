@@ -21,7 +21,7 @@ canonical_url: https://easle.net
 summary: Daily game, can you guess the artist from 1 colour?
 first_seen: '2026-12-15T16:02:15Z'
 last_seen: '2026-12-15T16:02:15Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

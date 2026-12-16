@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NaTBhUXMzNXpU
 summary: T早报｜苹果AI功能向中国用户推出；DeepSeek迭代新版本；华为2026年营收将首次突破万亿 财新
 first_seen: '2026-12-15T16:03:05Z'
 last_seen: '2026-12-15T16:03:05Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

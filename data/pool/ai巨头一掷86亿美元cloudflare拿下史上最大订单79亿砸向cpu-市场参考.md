@@ -1,6 +1,6 @@
 ---
 slug: ai巨头一掷86亿美元cloudflare拿下史上最大订单79亿砸向cpu-市场参考
-name: AI巨头一掷86亿美元！Cloudflare拿下史上最大订单，79亿砸向CPU-市场参考
+name: Cloudflare
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiT0FVX3lxTE1ZWWY5eEZHRWJF
 summary: AI巨头一掷86亿美元！Cloudflare拿下史上最大订单，79亿砸向CPU-市场参考 金十数据
 first_seen: '2026-12-15T16:03:05Z'
 last_seen: '2026-12-15T16:03:05Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# AI巨头一掷86亿美元！Cloudflare拿下史上最大订单，79亿砸向CPU-市场参考
+# Cloudflare
 
 AI巨头一掷86亿美元！Cloudflare拿下史上最大订单，79亿砸向CPU-市场参考 金十数据
 

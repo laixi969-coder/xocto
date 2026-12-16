@@ -1,11 +1,13 @@
 ---
 slug: ai-startup-manus-resumes-independent-operations-after-china
-name: AI startup Manus resumes independent operations after China blocks Meta’s $2 billion deal
+name: Manus
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: 2026年9月1日，The Economic Times报道称，中国阻止Meta对Manus的20亿美元交易后，Manus恢复独立运营。该变化影响AI代理公司的资本退出与跨境并购路径，对应用成本和采用的影响尚需更多材料。
 inspiration: ''
-summary_en: ''
+summary_en: On September 1, 2026, The Economic Times reported that Manus resumed independent operations
+  after China blocked Meta's $2 billion deal. The change affects capital exit and cross-border M&A paths
+  for AI agent companies; its impact on application costs and adoption needs more evidence.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -22,7 +24,7 @@ summary: AI startup Manus resumes independent operations after China blocks Meta
   Economic Times
 first_seen: '2026-09-01T06:31:32Z'
 last_seen: '2026-09-01T14:56:33Z'
-status: pending_filter
+status: market_context
 sources:
 - newssearch
 sightings:
@@ -33,7 +35,7 @@ sightings:
   kind: news
 ---
 
-# AI startup Manus resumes independent operations after China blocks Meta’s $2 billion deal
+# Manus
 
 AI startup Manus resumes independent operations after China blocks Meta’s $2 billion deal The Economic Times
 

@@ -23,7 +23,7 @@ summary: ✈ Applied 🛩 AI 🚀 Engineering 🛸 Integrations 🪂 explores �
   🏪 digital 🏬 platforms 🏯 enterprise 🛬 workflows ☂ intelligent ⛱ services 🏜
 first_seen: '2026-12-15T16:02:26Z'
 last_seen: '2026-12-15T16:02:26Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

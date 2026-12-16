@@ -1,0 +1,45 @@
+- id: req-initial-nostos-2026-12-16
+  project_slug: nostos
+  level: initial
+  reviewed_at: '2026-12-16T09:51:35Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决可探索虚拟场景无法反复进入、角色状态不延续的痛点，持久场景记忆直接对应原型制作中的重建负担。
+    evidence_ids:
+    - ev-6579fe042cc08d74
+  - gate: consensus
+    status: insufficient
+    reason: 仓库关注数从 81 增至 169，属关注度信号，缺少用户评价或采用案例证明持续使用。
+    evidence_ids:
+    - ev-6579fe042cc08d74
+    - ev-23ff4b0dc1b1ea10
+  - gate: model
+    status: insufficient
+    reason: 开源权重与单 GPU 可运行降低了试用门槛，但未披露定价、付费路径或商业交付方式。
+    evidence_ids:
+    - ev-6579fe042cc08d74
+  - gate: truth
+    status: insufficient
+    reason: 持久场景记忆的实际一致性与角色持续活动效果缺少可复现实测或用户反馈，交付确定性未核验。
+    evidence_ids:
+    - ev-6579fe042cc08d74
+  next_validation: 收集 nostos 仓库的 issue、讨论或可复现实测记录，核验持久 3D 场景记忆在离开后返回时的一致性表现。
+  market: ''
+  job: 独立游戏开发者或互动内容创作者在制作可探索的虚拟场景时，需要让场景和角色在用户离开后仍保持一致，以完成可玩原型或演示内容。
+  job_en: Indie game developers or interactive content creators making explorable virtual scenes need
+    scenes and actors to stay consistent after the user leaves, so they can finish a playable prototype
+    or demo.
+  pain: 现有生成式工具多产出一次性画面或短片，场景无法反复进入，角色状态不延续，创作者要手工重建或拼接素材才能维持连贯世界。
+  pain_en: Existing generative tools mostly produce one-off images or clips; scenes cannot be re-entered
+    and actor states do not persist, so creators must manually rebuild or stitch assets to keep a coherent
+    world.
+  current_alternative: 手工搭建 3D 场景、使用游戏引擎逐项配置，或用视频与图像生成工具拼接素材。
+  current_alternative_en: Hand-building 3D scenes, configuring items one by one in a game engine, or stitching
+    assets from video and image generation tools.
+  usage_reason: 推断：相较手工重建场景，nostos 通过持久 3D 场景记忆让用户离开后返回仍看到一致环境、角色继续活动，减少重新搭建和拼接素材的步骤，因此需要反复探索同一世界的原型制作者会优先试用。
+  usage_reason_en: 'Inference: compared with manual scene rebuilding, nostos uses persistent 3D scene
+    memory so users return to a consistent environment while actors keep moving, cutting the rebuild-and-stitch
+    step; prototype makers who need to revisit the same world would try it first.'

@@ -21,7 +21,7 @@ canonical_url: https://douglastarr.com/shaker
 summary: Simulate Physical Sound in Browser
 first_seen: '2026-12-16T09:51:31Z'
 last_seen: '2026-12-16T09:51:31Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

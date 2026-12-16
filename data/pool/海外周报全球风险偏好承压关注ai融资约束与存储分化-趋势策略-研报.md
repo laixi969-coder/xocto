@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiYkFVX3lxTE1qOTMwMm9WZGVO
 summary: 海外周报：全球风险偏好承压，关注AI融资约束与存储分化_趋势策略_研报 证券之星
 first_seen: '2026-12-15T16:03:05Z'
 last_seen: '2026-12-15T16:03:05Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

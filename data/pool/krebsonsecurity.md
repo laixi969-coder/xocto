@@ -21,7 +21,7 @@ canonical_url: https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-ma
 summary: AI attack tools are making margin calls on tech debt
 first_seen: '2026-12-16T09:51:31Z'
 last_seen: '2026-12-16T09:51:31Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

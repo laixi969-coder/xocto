@@ -1,6 +1,6 @@
 ---
 slug: ai智能体初创公司all-purpose完成18亿美元融资估值超10亿美元
-name: AI智能体初创公司All Purpose完成1.8亿美元融资，估值超10亿美元
+name: All Purpose
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZWXE5X2szZkJo
 summary: AI智能体初创公司All Purpose完成1.8亿美元融资，估值超10亿美元 TradingView
 first_seen: '2026-12-16T09:52:14Z'
 last_seen: '2026-12-16T09:52:14Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# AI智能体初创公司All Purpose完成1.8亿美元融资，估值超10亿美元
+# All Purpose
 
 AI智能体初创公司All Purpose完成1.8亿美元融资，估值超10亿美元 TradingView
 

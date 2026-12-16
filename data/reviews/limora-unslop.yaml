@@ -1,0 +1,43 @@
+- id: req-initial-limora-unslop-2026-12-16
+  project_slug: limora-unslop
+  level: initial
+  reviewed_at: '2026-12-15T16:02:26Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决项目上线前缺少专属视觉素材的问题，旧替代方式明确，结构上成立。
+    evidence_ids:
+    - ev-6a461f0b175cd616
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 89 增至 143 仅反映关注度，没有用户反馈或采用案例说明持续使用。
+    evidence_ids:
+    - ev-7feb8d19c19c64d0
+  - gate: model
+    status: insufficient
+    reason: 该 skill 免费，未披露 Limora AI 的收费方式，付费路径不明确。
+    evidence_ids:
+    - ev-6a461f0b175cd616
+  - gate: truth
+    status: insufficient
+    reason: 未说明生成素材的质量、版权归属与人工修改边界，交付确定性缺少公开材料。
+    evidence_ids:
+    - ev-6a461f0b175cd616
+  next_validation: 收集该 skill 的仓库 issue 或讨论区反馈，核验生成素材质量、人工返工比例与 Limora AI 的收费方式。
+  market: ''
+  job: 独立开发者或小团队在项目上线前，需要为项目准备专属图标和横幅，并制作可分享的前后对比视频用于发布宣传。
+  job_en: Independent developers or small teams preparing a project for launch need custom icons and a
+    banner, plus a shareable before/after video for promotion.
+  pain: 项目上线前缺少专属视觉素材，临时找设计师成本高、周期长，用通用模板又显得千篇一律。
+  pain_en: Projects lack custom visual assets before launch; hiring a designer ad hoc is costly and slow,
+    while generic templates look interchangeable.
+  current_alternative: 旧做法是使用通用图标库和模板、自己用设计工具拼凑，或临时外包设计师制作图标与宣传素材。
+  current_alternative_en: Existing alternatives include using generic icon libraries and templates, assembling
+    assets manually in design tools, or outsourcing icons and promotional materials to a designer.
+  usage_reason: 推断：相较手动找模板或外包，该 skill 在开发环境内直接生成项目专属图标、横幅和前后对比视频，省去跨工具切换与等待设计交付的步骤；但生成质量与是否需要人工返工尚无公开反馈。
+  usage_reason_en: 'Inference: compared with hunting for templates or outsourcing, this skill generates
+    project-specific icons, a banner, and a before/after video directly inside the development environment,
+    removing tool switching and waiting for design delivery; but public feedback on output quality and
+    manual rework is absent.'

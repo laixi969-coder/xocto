@@ -1,0 +1,42 @@
+- id: req-initial-viewtowerai-2026-12-16
+  project_slug: viewtowerai
+  level: initial
+  reviewed_at: '2026-12-16T09:51:31Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 材料只有一句产品定位，未说明它解决什么具体任务、痛点或交付结果，无法形成价值判断。
+    evidence_ids:
+    - ev-3bfd3d85d346afcd
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：价值关证据不足，且没有用户反馈、客户案例或采用信号。
+    evidence_ids:
+    - ev-3bfd3d85d346afcd
+  - gate: model
+    status: insufficient
+    reason: 未进入：价值关证据不足，材料未说明买方、定价或收费方式。
+    evidence_ids:
+    - ev-3bfd3d85d346afcd
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值关证据不足，无法核对同步机制、交付是否确定以及人工边界。
+    evidence_ids:
+    - ev-3bfd3d85d346afcd
+  next_validation: 收集 viewtower.ai 官方产品页或文档，确认其同步机制、支持的代理范围与交付物。
+  market: ''
+  job: 使用多个 AI 编码代理的软件团队在成员和代理之间共享技能配置时，需要统一管理并同步这些技能，避免各代理配置不一致。
+  job_en: Software teams using multiple AI coding agents need to manage and sync skill configurations
+    across members and agents to avoid inconsistent setups.
+  pain: 材料未说明具体痛点；从产品定位推断，多代理并用时技能配置分散、难以保持一致，但这不是候选材料给出的事实。
+  pain_en: The material states no specific pain; by inference from the positioning, skill configs are
+    scattered and hard to keep consistent when using multiple agents, but this is not a fact given by
+    the candidate.
+  current_alternative: 材料未提供现有替代方式；可能包括各自维护本地配置文件或共享代码仓库，均属推断。
+  current_alternative_en: The material provides no current alternative; possibilities include individually
+    maintained local config files or shared code repositories, all inferred.
+  usage_reason: 材料只有一句定位描述，无法说明它相较旧做法减少了哪一步负担，也无法判断哪类团队会因什么具体结果选择它。
+  usage_reason_en: The material only gives a one-line positioning, so it cannot show which step it removes
+    versus current practice or why a specific team would choose it for a concrete result.

@@ -1,0 +1,41 @@
+- id: req-initial-ai-浏览器页问-tabbit发布-20-版本-强化本地智能体能力-2026-12-16
+  project_slug: ai-浏览器页问-tabbit发布-20-版本-强化本地智能体能力
+  level: initial
+  reviewed_at: '2026-12-15T16:03:05Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决网页资料分散、人工逐页阅读整理耗时的问题，本地处理还回应隐私顾虑，痛点具体。
+    evidence_ids:
+    - ev-036e045f4983f09d
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 2.0 版本发布报道，未见用户评价、采用规模或持续使用证据。
+    evidence_ids:
+    - ev-036e045f4983f09d
+  - gate: model
+    status: insufficient
+    reason: 未见定价页或付费路径，买方与收费方式不明，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-036e045f4983f09d
+  - gate: truth
+    status: insufficient
+    reason: 本地智能体的具体能力边界、交付确定性与人工确认环节均未披露。
+    evidence_ids:
+    - ev-036e045f4983f09d
+  next_validation: 收集页问 Tabbit 官方产品页或定价页，确认本地智能体的具体任务范围、交付形式与收费方式。
+  market: ''
+  job: 需要反复查阅网页资料的研究或采购人员，在浏览器中打开多篇网页时，让本地智能体读取页面内容并整理成摘要或答案。
+  job_en: Research or procurement staff who repeatedly consult web pages, opening multiple pages in the
+    browser and having a local agent read the content and turn it into summaries or answers.
+  pain: 网页信息分散，人工逐页阅读、复制粘贴再整理耗时，且把页面内容交给云端工具存在隐私顾虑。
+  pain_en: Web information is scattered; reading page by page, copying and pasting, then organizing is
+    time-consuming, and sending page content to cloud tools raises privacy concerns.
+  current_alternative: 手动复制网页内容到聊天助手或笔记工具，或使用浏览器插件做单页摘要。
+  current_alternative_en: Manually copying page content into a chat assistant or note tool, or using browser
+    extensions for single-page summaries.
+  usage_reason: 推断：本地智能体直接在浏览器内读取页面并整理，省去复制粘贴和切换工具的步骤，且内容留在本地，适合处理敏感网页资料的用户。
+  usage_reason_en: 'Inference: a local agent reads and organizes pages inside the browser, removing copy-paste
+    and tool-switching steps while keeping content local, which suits users handling sensitive web material.'

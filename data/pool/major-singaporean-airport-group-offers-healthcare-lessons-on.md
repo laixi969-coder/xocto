@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMisAFBVV95cUxPZ0VFcEt4Y25o
 summary: Major Singaporean airport group offers healthcare lessons on agentic AI Healthcare IT News
 first_seen: '2026-09-01T07:52:14Z'
 last_seen: '2026-09-01T14:56:33Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

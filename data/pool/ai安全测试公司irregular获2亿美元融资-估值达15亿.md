@@ -1,6 +1,6 @@
 ---
 slug: ai安全测试公司irregular获2亿美元融资-估值达15亿
-name: AI安全测试公司Irregular获2亿美元融资 估值达15亿
+name: Irregular
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hVlpfNXA5aFBs
 summary: AI安全测试公司Irregular获2亿美元融资 估值达15亿 亿邦动力
 first_seen: '2026-12-16T09:52:14Z'
 last_seen: '2026-12-16T09:52:14Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# AI安全测试公司Irregular获2亿美元融资 估值达15亿
+# Irregular
 
 AI安全测试公司Irregular获2亿美元融资 估值达15亿 亿邦动力
 

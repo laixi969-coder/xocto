@@ -1,0 +1,41 @@
+- id: req-initial-silknest-2026-12-16
+  project_slug: silknest
+  level: initial
+  reviewed_at: '2026-12-15T16:02:15Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它解决复制内容暂存的需求，但系统剪贴板历史和笔记工具已覆盖，桌面宠物形式未显示刚性价值。
+    evidence_ids:
+    - ev-b579de9f6a76181b
+  - gate: consensus
+    status: insufficient
+    reason: 社区讨论仅 6 分、0 条评论，没有用户反馈或采用证据。
+    evidence_ids:
+    - ev-b579de9f6a76181b
+  - gate: model
+    status: insufficient
+    reason: 未披露定价或付费路径，无法判断谁付费。
+    evidence_ids:
+    - ev-b579de9f6a76181b
+  - gate: truth
+    status: insufficient
+    reason: 未说明内容存储、检索和隐私处理方式，交付确定性无法核验。
+    evidence_ids:
+    - ev-b579de9f6a76181b
+  next_validation: 收集 SilkNest 官方页面的功能说明与定价，核验其是否提供超出剪贴板历史的检索或整理能力。
+  market: ''
+  job: Mac 用户在浏览或工作时复制文本、链接等内容，希望有一个桌面宠物接住并暂存这些内容，以便之后查看或整理。
+  job_en: Mac users copying text, links, or other content while browsing or working want a desktop pet
+    to catch and hold it for later viewing or organizing.
+  pain: 复制内容后容易丢失或难以找回，但系统剪贴板历史和笔记工具已能解决大部分暂存需求，桌面宠物带来的额外价值有限。
+  pain_en: Copied content can be lost or hard to find again, but system clipboard history and note tools
+    already cover most capture needs, leaving limited added value from a desktop pet.
+  current_alternative: 系统剪贴板历史、笔记应用或稍后读工具。
+  current_alternative_en: System clipboard history, note apps, or read-later tools.
+  usage_reason: 推断：相较系统剪贴板历史，SilkNest 以桌面宠物形式呈现复制内容，可能增加陪伴感，但未说明检索、整理或 AI 处理上的具体改进，难以构成选择理由。
+  usage_reason_en: 'Inference: compared with system clipboard history, SilkNest presents copied content
+    as a desktop pet, which may add companionship, but it describes no concrete improvement in retrieval,
+    organizing, or AI processing, so a reason to choose it is weak.'

@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiU0FVX3lxTE0yWGxRbFFsM0pi
 summary: Workbuddy与千问办公爆火引争议 AI办公是否为大厂大模型瓶颈期中间态产品 36Kr
 first_seen: '2026-12-16T09:52:14Z'
 last_seen: '2026-12-16T09:52:14Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

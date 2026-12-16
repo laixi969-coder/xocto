@@ -22,7 +22,7 @@ summary: 5 of the Best Transportation Management Software for Private Fleets Tra
   International
 first_seen: '2026-12-15T16:03:05Z'
 last_seen: '2026-12-15T16:03:05Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

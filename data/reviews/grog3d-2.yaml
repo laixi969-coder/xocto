@@ -1,0 +1,41 @@
+- id: req-initial-grog3d-2-2026-12-16
+  project_slug: grog3d-2
+  level: initial
+  reviewed_at: '2026-12-16T09:51:35Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决稀疏视角下场景不完整、补拍或手工补全耗时的问题，任务和旧替代清楚。
+    evidence_ids:
+    - ev-ffb4dccedb2c15fd
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星标，缺少制作团队采用、案例或重复使用证据。
+    evidence_ids:
+    - ev-ffb4dccedb2c15fd
+  - gate: model
+    status: insufficient
+    reason: 公开材料未说明收费、部署方式或买方；研究代码可能先由团队自用。
+    evidence_ids:
+    - ev-ffb4dccedb2c15fd
+  - gate: truth
+    status: insufficient
+    reason: 生成场景的几何准确性、输入视角要求和人工修正边界尚未核验。
+    evidence_ids:
+    - ev-ffb4dccedb2c15fd
+  next_validation: 收集 Grog3D 官方项目页的输入视角要求、生成结果样例和可复现实验说明。
+  market: ''
+  job: 三维内容制作人员在只有少量视角照片时，生成完整场景，供建模、展示或内容制作使用。
+  job_en: 3D content creators generate a complete scene from a few view images for modeling, presentation
+    or content production.
+  pain: 稀疏视角缺少足够信息，人工补全场景或重新采集多视角素材耗时。
+  pain_en: Sparse views lack sufficient information, so manually completing a scene or recapturing multi-view
+    material takes time.
+  current_alternative: 人工建模补全，或采集更多视角后使用传统三维重建流程。
+  current_alternative_en: Manual modeling to fill gaps, or capturing more views and using conventional
+    3D reconstruction pipelines.
+  usage_reason: 推断：它直接接收少量视角并生成完整场景，减少补拍或手工补全的一步；需要快速获得场景草稿的三维制作人员可能选择它。
+  usage_reason_en: 'Inference: it takes a few views and generates a complete scene, removing a recapture
+    or manual completion step; 3D creators who need a quick scene draft may choose it.'

@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMitAFBVV95cUxPTHVBak5jUFI4
 summary: 'Zero Trust in the Age of AI: A CISO Guide to Governing AI Agent Access Cybersecurity Insiders'
 first_seen: '2026-12-15T16:03:05Z'
 last_seen: '2026-12-15T16:03:05Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -1,0 +1,45 @@
+- id: req-initial-hivescope-agent-2026-12-16
+  project_slug: hivescope-agent
+  level: initial
+  reviewed_at: '2026-12-15T16:02:26Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 材料只给出通用框架描述，未说明具体用户任务、旧流程和痛点，价值关无法成立。
+    evidence_ids:
+    - ev-5352405c94305e4a
+    - ev-1649ab635672c40c
+    - ev-a578a3c713c7fbc1
+  - gate: consensus
+    status: insufficient
+    reason: 星标从 100 降至 71，缺少用户反馈或采用案例，关注度不能证明持续使用。
+    evidence_ids:
+    - ev-5352405c94305e4a
+    - ev-a578a3c713c7fbc1
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露付费路径，买方不清，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-a578a3c713c7fbc1
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值不成立，缺少具体场景下的交付结果与人工边界说明。
+    evidence_ids:
+    - ev-a578a3c713c7fbc1
+  next_validation: 收集仓库 README 或 issue 中关于具体行业场景、输入材料与交付结果的公开记录。
+  market: ''
+  job: 开发团队在需要多个 AI 代理分层协作并保留人工确认环节时，用它组织团队、跨组协作与人机协同流程。
+  job_en: Development teams needing multiple AI agents to collaborate in tiers with human confirmation
+    use it to organize teams, cross-team collaboration, and human-in-the-loop workflows.
+  pain: 材料只描述通用协作框架，未说明具体旧流程中哪一步痛苦、谁在手工做，痛点强度无法判断。
+  pain_en: The material describes only a generic collaboration framework and does not identify which step
+    in an old workflow is painful or who does it manually, so pain intensity cannot be judged.
+  current_alternative: 材料未说明现有替代方式，可能是单代理工具或人工协调多个代理。
+  current_alternative_en: The material does not state current alternatives, which may be single-agent
+    tools or manual coordination of multiple agents.
+  usage_reason: 推断：若团队需要多个代理分工并保留人工确认，分层协作可减少人工协调；但材料未给出具体场景，无法说明哪类用户会在什么情况下选择它。
+  usage_reason_en: 'Inference: if a team needs multiple agents to divide work while keeping human confirmation,
+    tiered collaboration could reduce manual coordination; but the material gives no specific scenario,
+    so it cannot say which users would choose it and when.'

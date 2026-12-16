@@ -1,0 +1,42 @@
+- id: req-initial-exclusive-all-purpose-a-startup-seeking-to-corral-ai-swarms-2026-12-16
+  project_slug: exclusive-all-purpose-a-startup-seeking-to-corral-ai-swarms
+  level: initial
+  reviewed_at: '2026-12-16T09:52:14Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它试图解决多代理协作中的调度与结果汇总问题，痛点是并行代理带来的冲突和人工协调负担。
+    evidence_ids:
+    - ev-538fce8c6f6a98a2
+  - gate: consensus
+    status: insufficient
+    reason: 报道只给出 10 亿美元估值，没有客户采用、使用规模或持续使用证据。
+    evidence_ids:
+    - ev-538fce8c6f6a98a2
+  - gate: model
+    status: insufficient
+    reason: 报道未披露定价、收费对象或收入模式；估值不能证明付费路径，收入可能来自企业客户，但这是推断。
+    evidence_ids:
+    - ev-538fce8c6f6a98a2
+  - gate: truth
+    status: insufficient
+    reason: 产品形态、代理权限、异常处理和人工确认边界均未公开，交付确定性仍待核验。
+    evidence_ids:
+    - ev-538fce8c6f6a98a2
+  next_validation: 收集 All Purpose 的官方产品页或技术文档，核验多代理调度能力、权限边界和客户案例。
+  market: ''
+  job: 开发团队或企业技术负责人在运行多个 AI 代理协作完成任务时，需要统一调度代理、监控执行并汇总结果。
+  job_en: Development teams or enterprise technology leaders running multiple AI agents on a shared task
+    need to schedule agents, monitor execution, and aggregate results.
+  pain: 多个代理并行工作时容易出现任务冲突、重复执行和结果分散，团队需要额外人工协调和排查。
+  pain_en: Parallel agents can create task conflicts, duplicate execution, and scattered results, forcing
+    teams into manual coordination and troubleshooting.
+  current_alternative: 团队可能用脚本、工作流编排工具或人工分派任务来协调代理，公开材料未说明 All Purpose 与这些做法的具体差异。
+  current_alternative_en: Teams may coordinate agents with scripts, workflow orchestration tools, or manual
+    task assignment; public materials do not explain how All Purpose differs from these approaches.
+  usage_reason: 推断：相较人工分派和脚本拼接，All Purpose 若能把多代理任务分配、执行监控和结果汇总集中处理，就能减少团队逐项协调的负担；已有代理工作流的企业团队会因此选择它。
+  usage_reason_en: 'Inference: compared with manual assignment and script stitching, if All Purpose centralizes
+    multi-agent task allocation, execution monitoring, and result aggregation, it can reduce item-by-item
+    coordination; enterprise teams with existing agent workflows would choose it.'

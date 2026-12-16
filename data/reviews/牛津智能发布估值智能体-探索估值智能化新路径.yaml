@@ -1,0 +1,42 @@
+- id: req-initial-牛津智能发布估值智能体-探索估值智能化新路径-2026-12-16
+  project_slug: 牛津智能发布估值智能体-探索估值智能化新路径
+  level: initial
+  reviewed_at: '2026-12-15T16:03:05Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它指向估值工作，但材料未说明具体估值对象、输入、动作与交付，价值结构无法还原。
+    evidence_ids:
+    - ev-de1c805d466b81da
+  - gate: consensus
+    status: insufficient
+    reason: 仅有发布报道，没有投资或财务人员的使用反馈、采用或持续使用证据。
+    evidence_ids:
+    - ev-de1c805d466b81da
+  - gate: model
+    status: insufficient
+    reason: 材料未说明买方、收费方式或按什么计价，付费路径未知。
+    evidence_ids:
+    - ev-de1c805d466b81da
+  - gate: truth
+    status: insufficient
+    reason: 未说明估值假设与数据来源如何核验、是否有人工复核，以及错误估值的责任边界。
+    evidence_ids:
+    - ev-de1c805d466b81da
+  next_validation: 查找牛津智能官方产品页或发布说明，确认估值智能体的输入数据、输出报告、使用对象与人工复核机制。
+  market: ''
+  job: 投资或财务人员在评估企业、资产或项目价值时，处理财务报表、可比交易或市场数据，形成估值结论或报告。
+  job_en: Investment or finance staff handling financial statements, comparable transactions or market
+    data to produce valuation conclusions or reports when valuing companies, assets or projects.
+  pain: 材料未说明具体痛点；从工作结构推断，估值需要反复整理财务数据、筛选可比公司并核对假设，手工步骤多且易出错。
+  pain_en: The material states no specific pain; by work structure, valuation requires repeatedly organizing
+    financial data, screening comparables and checking assumptions, with many manual and error-prone steps.
+  current_alternative: 材料未提供现有替代方式；推断可能包括Excel模型、数据终端、咨询机构报告或分析师手工完成。
+  current_alternative_en: The material gives no current alternative; inferred options include Excel models,
+    data terminals, advisory reports or manual analyst work.
+  usage_reason: 材料未说明智能体具体替代哪一步、输出能否核对，无法判断用户为何选择它；需确认它是否自动整理数据并给出可追溯的估值假设。
+  usage_reason_en: The material does not say which step the agent replaces or whether its output is checkable,
+    so why users would choose it cannot be judged; it must be confirmed whether it organizes data and
+    produces traceable valuation assumptions.

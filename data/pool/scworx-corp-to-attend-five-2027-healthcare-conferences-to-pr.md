@@ -22,7 +22,7 @@ summary: SCWorx Corp. to Attend Five 2027 Healthcare Conferences to Promote Data
   Quiver Quantitative
 first_seen: '2026-12-16T09:52:14Z'
 last_seen: '2026-12-16T09:52:14Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

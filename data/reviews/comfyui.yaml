@@ -1,0 +1,43 @@
+- id: req-initial-comfyui-2026-12-16
+  project_slug: comfyui
+  level: initial
+  reviewed_at: '2026-12-16T09:51:35Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决复杂扩散模型流程难以复现和批量执行的问题，节点图把多步骤生成组织成可重复管线，价值结构成立。
+    evidence_ids:
+    - ev-67ef076d13aa8a32
+  - gate: consensus
+    status: insufficient
+    reason: 仓库有星标和分叉，但缺少用户评价、客户案例或持续使用数据，无法确认制作团队是否已形成稳定采用。
+    evidence_ids:
+    - ev-67ef076d13aa8a32
+    - ev-c618d23201edd435
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未披露付费、部署服务或商业交付路径；买方可能是制作团队，但收入模式尚未核验。
+    evidence_ids:
+    - ev-67ef076d13aa8a32
+  - gate: truth
+    status: insufficient
+    reason: 本地运行和可复现管线与素材生产目标一致，但缺少实际交付结果、人工确认边界和长期使用证据。
+    evidence_ids:
+    - ev-67ef076d13aa8a32
+  next_validation: 收集该仓库的发布说明、使用文档或 issue 讨论，核验节点管线能否稳定复现并交付图像、视频或音频结果。
+  market: ''
+  job: 视觉内容制作人员或技术美术在需要批量生成、复现图像、视频或音频素材时，用节点图组织扩散模型流程并导出成品。
+  job_en: Visual content producers or technical artists organize diffusion-model workflows as node graphs
+    to batch-generate or reproduce image, video or audio assets and export outputs.
+  pain: 单次提示词难以稳定复现复杂生成流程，多步骤素材生产容易依赖手工重复操作，团队也难以共享和复用同一套参数与流程。
+  pain_en: One-off prompts make complex generation hard to reproduce, multi-step asset production relies
+    on manual repetition, and teams struggle to share or reuse the same parameters and workflow.
+  current_alternative: 使用脚本、通用图像生成界面或手工拼接多个模型工具，分别完成生成、参数调整和导出。
+  current_alternative_en: Using scripts, generic image-generation interfaces or manually chaining several
+    model tools for generation, parameter adjustment and export.
+  usage_reason: 推断：相较脚本或单次提示词，节点图把模型步骤、参数和输出连接成可重复运行的流程，减少重复搭建和手工传递素材的步骤，因此需要稳定复现素材的制作团队会考虑采用。
+  usage_reason_en: 'Inference: compared with scripts or one-off prompts, a node graph connects model steps,
+    parameters and outputs into a repeatable workflow, reducing repeated setup and manual asset handoffs,
+    so production teams needing reproducible assets would consider it.'

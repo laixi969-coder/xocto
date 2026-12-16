@@ -1,0 +1,44 @@
+- id: req-initial-roblox-devkit-ai-2026-12-16
+  project_slug: roblox-devkit-ai
+  level: initial
+  reviewed_at: '2026-12-15T16:02:26Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 Roblox 开发者在 Studio 与 Blender 间切换、手工编写和调试 Luau 脚本的痛点，并加入安全检查钩子。
+    evidence_ids:
+    - ev-86ea53fca6661809
+  - gate: consensus
+    status: insufficient
+    reason: 仓库关注度从 52 升至 56，但缺少用户反馈或采用案例，无法确认持续使用。
+    evidence_ids:
+    - ev-86ea53fca6661809
+    - ev-d7e526c18f4d96a5
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径，买方可能是使用 Claude Code 的开发者或工作室，这是判断而非事实。
+    evidence_ids:
+    - ev-86ea53fca6661809
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明生成代码能否在 Studio 中稳定运行，交付确定性仍需核验。
+    evidence_ids:
+    - ev-86ea53fca6661809
+  next_validation: 收集该仓库的 issue、讨论或使用案例，核对生成代码在 Roblox Studio 中的实际运行结果与安全钩子的拦截记录。
+  market: ''
+  job: Roblox 游戏开发者在 Studio 中编写 Luau 脚本和搭建场景时，需要让 AI 代理读取项目并生成可运行的代码与资产。
+  job_en: Roblox game developers writing Luau scripts and building scenes in Studio need AI agents to
+    read the project and produce runnable code and assets.
+  pain: Luau 脚本和场景搭建需要反复在 Studio 与 Blender 之间切换，手工编写和调试耗时，且 AI 生成的代码可能引入安全风险。
+  pain_en: Luau scripting and scene building require repeated switching between Studio and Blender, manual
+    coding and debugging are time-consuming, and AI-generated code may introduce security risks.
+  current_alternative: 开发者通常手工编写 Luau 脚本、在 Studio 中调试，并单独使用 Blender 制作资产。
+  current_alternative_en: Developers typically hand-write Luau scripts, debug them in Studio, and use
+    Blender separately for assets.
+  usage_reason: 推断：该工具包让 Claude Code 直接连接 Studio 和 Blender 处理项目，并用 Luau 安全检查钩子拦截风险代码，减少开发者在工具间切换和手工排查的步骤，因此
+    Roblox 独立开发者会在快速迭代时选择它。
+  usage_reason_en: 'Inference: the toolkit lets Claude Code connect directly to Studio and Blender to
+    process the project and uses a Luau safety hook to intercept risky code, reducing tool switching and
+    manual checking, so Roblox indie developers would choose it during rapid iteration.'

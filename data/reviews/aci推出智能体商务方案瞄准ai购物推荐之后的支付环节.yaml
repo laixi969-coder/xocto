@@ -1,0 +1,42 @@
+- id: req-initial-aci推出智能体商务方案瞄准ai购物推荐之后的支付环节-2026-12-16
+  project_slug: aci推出智能体商务方案瞄准ai购物推荐之后的支付环节
+  level: initial
+  reviewed_at: '2026-12-16T09:52:14Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 AI 推荐之后订单确认与支付授权的问题，痛点在于交易最后一步可能流失；具体交付未披露。
+    evidence_ids:
+    - ev-173c0fb97ec5ed0d
+  - gate: consensus
+    status: insufficient
+    reason: 仅有发布消息，没有商家采用、客户案例或使用反馈，场景共识尚不明确。
+    evidence_ids:
+    - ev-173c0fb97ec5ed0d
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、收费方式或买方，支付服务商与商家谁付费尚不清楚。
+    evidence_ids:
+    - ev-173c0fb97ec5ed0d
+  - gate: truth
+    status: insufficient
+    reason: 未说明支付授权如何确定性完成、人工确认边界及安全责任，交付可靠性无法核对。
+    evidence_ids:
+    - ev-173c0fb97ec5ed0d
+  next_validation: ACI 官方产品页或发布公告，说明智能体商务方案的支付流程、定价与客户案例。
+  market: ''
+  job: 电商商家在 AI 助手完成商品推荐后，需要确认订单并完成支付授权，把推荐转成实际交易。
+  job_en: After an AI assistant recommends products, e-commerce merchants need to confirm the order and
+    authorize payment to turn the recommendation into an actual transaction.
+  pain: 推荐之后的支付环节若仍靠人工确认订单和授权，交易容易在最后一步流失；这是基于支付环节的结构推理。
+  pain_en: If order confirmation and authorization after recommendation still rely on manual steps, transactions
+    can drop off at the final step; this is structural reasoning about the payment stage.
+  current_alternative: 商家目前可能沿用人工确认订单、常规支付网关或人工客服处理，候选材料未说明具体替代方式。
+  current_alternative_en: Merchants may currently rely on manual order confirmation, conventional payment
+    gateways, or human support; the candidate material does not specify the alternative.
+  usage_reason: 推断：若方案能把 AI 推荐结果直接转成可授权的支付请求，商家可减少人工核对订单这一步，因此会在 AI 导购带来订单时选择它；具体动作未披露。
+  usage_reason_en: 'Inference: if the offering turns AI recommendations directly into authorizable payment
+    requests, merchants can skip manual order checking and would choose it when AI-guided shopping generates
+    orders; the specific actions are not disclosed.'

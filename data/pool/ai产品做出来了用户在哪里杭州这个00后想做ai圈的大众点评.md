@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMifkFVX3lxTFBlY1FFbERYWmJ2
 summary: AI产品做出来了，用户在哪里？杭州这个“00后”想做“AI圈的大众点评” 杭州网
 first_seen: '2026-12-16T09:52:14Z'
 last_seen: '2026-12-16T09:52:14Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

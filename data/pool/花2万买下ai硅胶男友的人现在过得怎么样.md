@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiTkFVX3lxTE55Wi1lZkpUT1lK
 summary: 花2万买下AI硅胶男友的人，现在过得怎么样？ 36Kr
 first_seen: '2026-12-13T09:41:33Z'
 last_seen: '2026-12-15T16:03:05Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

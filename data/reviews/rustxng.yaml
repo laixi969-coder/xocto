@@ -1,0 +1,46 @@
+- id: req-initial-rustxng-2026-12-16
+  project_slug: rustxng
+  level: initial
+  reviewed_at: '2026-12-16T09:51:35Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决自托管智能体获取搜索与 grounding 材料时的数据出域和 SSRF 风险，痛点具体，交付为搜索查询与网页文本。
+    evidence_ids:
+    - ev-a0dddcd7a97c3fac
+    - ev-b394a8ea3d9ceb0f
+  - gate: consensus
+    status: insufficient
+    reason: 仓库关注度从 278 升至 870 后回落至 278，说明有公开关注，但缺少用户反馈或持续采用证据。
+    evidence_ids:
+    - ev-a0dddcd7a97c3fac
+    - ev-c81dc1a0caa23661
+    - ev-efc02013356242d4
+  - gate: model
+    status: insufficient
+    reason: 开源项目，候选未说明付费路径或商业买方；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-a0dddcd7a97c3fac
+  - gate: truth
+    status: supported
+    reason: 候选明确说明自托管、SSRF 加固、JSON API 和可选网页文本，交付边界较清楚；检索质量仍待实测。
+    evidence_ids:
+    - ev-a0dddcd7a97c3fac
+    - ev-b394a8ea3d9ceb0f
+  next_validation: 收集 RustXNG 仓库 README 或部署文档，确认自托管部署步骤、SSRF 防护范围和可复现检索结果。
+  market: ''
+  job: 开发者在本地或自托管环境运行 AI 智能体时，用 RustXNG 处理搜索查询并获取网页文本，为智能体提供 grounding 材料。
+  job_en: Developers running AI agents locally or self-hosted use RustXNG to process search queries and
+    retrieve page text as grounding material.
+  pain: 自托管智能体若依赖外部搜索 API，会面临数据出域、SSRF 风险和调用成本；候选材料称 RustXNG 提供自托管、SSRF 加固的搜索与 grounding 引擎。
+  pain_en: Self-hosted agents relying on external search APIs face data egress, SSRF risk, and call costs;
+    the candidate says RustXNG provides a self-hosted, SSRF-hardened search and grounding engine.
+  current_alternative: 开发者目前可能使用外部搜索 API，或自行部署 SearXNG 并编写适配层。
+  current_alternative_en: Developers may currently use external search APIs or self-deploy SearXNG and
+    write an adapter layer.
+  usage_reason: 推断：相较外部搜索 API 或自行适配 SearXNG，RustXNG 直接提供自托管搜索、JSON API 和可选网页文本，减少数据出域与适配负担，因此对本地智能体开发者有吸引力。
+  usage_reason_en: 'Inference: compared with external search APIs or adapting SearXNG themselves, RustXNG
+    directly provides self-hosted search, a JSON API, and optional page text, reducing data egress and
+    integration burden, which may attract local agent developers.'

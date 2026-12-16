@@ -1,0 +1,42 @@
+- id: req-initial-cra-2026-12-16
+  project_slug: cra
+  level: initial
+  reviewed_at: '2026-12-16T09:51:31Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 材料只称其具备 Arc 同类功能，未说明具体用户任务、痛点或交付，无法判断是否解决刚性需求。
+    evidence_ids:
+    - ev-759b28af39db10a9
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：价值不成立，且没有用户评价、采用或持续使用证据。
+    evidence_ids:
+    - ev-759b28af39db10a9
+  - gate: model
+    status: insufficient
+    reason: 未进入：价值不成立，开源项目的付费或服务路径也未披露。
+    evidence_ids:
+    - ev-759b28af39db10a9
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值不成立，无法核验 AI 动作、人工边界或确定性交付。
+    evidence_ids:
+    - ev-759b28af39db10a9
+  next_validation: 收集 Cra 的官方产品页或仓库文档，核验其具体功能、AI 工作流、输入输出和人工确认环节。
+  market: ''
+  job: 知识工作者在浏览器中同时处理多个网页和资料时，希望用开源浏览器组织标签、页面和任务；具体工作流仍待核验。
+  job_en: Knowledge workers handling multiple web pages and materials in a browser want an open-source
+    browser to organize tabs, pages and tasks; the exact workflow remains to be verified.
+  pain: 候选材料没有说明 Cra 要解决的具体痛点，只称其具备 Arc 同类功能，无法判断用户为何需要它。
+  pain_en: The candidate materials do not identify a specific pain point Cra addresses, only that it has
+    features similar to Arc, so it is unclear why users would need it.
+  current_alternative: 现有浏览器或 Arc 等浏览器产品；候选材料未说明 Cra 相较这些替代方式的具体差异。
+  current_alternative_en: Existing browsers or browser products such as Arc; the candidate materials do
+    not explain Cra's specific difference from these alternatives.
+  usage_reason: 推断：若 Cra 能开源地复现 Arc 的页面组织方式，重视可修改性和隐私的用户可能试用；但材料未说明具体动作、交付或可核对改善，无法形成采用理由。
+  usage_reason_en: 'Inference: if Cra can openly reproduce Arc''s page organization, users valuing modifiability
+    and privacy might try it; however, the materials specify no concrete action, deliverable or verifiable
+    improvement, so no adoption reason can be established.'

@@ -1,0 +1,42 @@
+- id: req-initial-neuralwatt-raises-7m-seed-to-expand-ai-power-software-deploy-2026-12-16
+  project_slug: neuralwatt-raises-7m-seed-to-expand-ai-power-software-deploy
+  level: initial
+  reviewed_at: '2026-12-15T16:03:05Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决电力受限时无法承接更多推理请求的问题，痛点来自供给瓶颈，运营方已有等待电力或限制规模等旧做法。
+    evidence_ids:
+    - ev-20ec4dd9a901c512
+  - gate: consensus
+    status: insufficient
+    reason: 仅有融资与媒体报道，未见客户采用或部署案例，尚不能判断运营方是否认可。
+    evidence_ids:
+    - ev-20ec4dd9a901c512
+  - gate: model
+    status: insufficient
+    reason: 买方可能是数据中心运营方，但公开材料未披露定价、合同或收入路径，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-20ec4dd9a901c512
+  - gate: truth
+    status: insufficient
+    reason: “两倍推理容量”是公司自述，缺少可复现实测或第三方验证，交付确定性未核验。
+    evidence_ids:
+    - ev-20ec4dd9a901c512
+  next_validation: 查找 Neuralwatt 官方产品页或客户部署案例，确认其调度软件的实际交付形式与可核验的容量提升结果。
+  market: ''
+  job: 数据中心运营方在电力容量受限、无法新建发电设施时，调度推理负载以承接更多请求。
+  job_en: Data center operators schedule inference workloads to handle more requests when power capacity
+    is constrained and new generation is unavailable.
+  pain: 推理需求增长快于电力供给，新增发电设施周期长、成本高，运营方可能被迫拒绝或推迟负载。
+  pain_en: Inference demand grows faster than power supply, and new generation is slow and costly, so
+    operators may have to turn away or delay workloads.
+  current_alternative: 排队等待新增电力接入、采购更多 GPU 或限制推理服务规模。
+  current_alternative_en: Waiting for new power connections, buying more GPUs, or capping inference service
+    scale.
+  usage_reason: 推断：相比等待新增电力或采购更多硬件，软件直接调整推理执行安排，可能在不新增发电设施的情况下提高现有数据中心的推理吞吐，因此电力受限的运营方会优先试用。
+  usage_reason_en: 'Inference: compared with waiting for new power or buying more hardware, software that
+    adjusts inference execution may raise throughput in existing data centers without new generation,
+    so power-constrained operators would try it first.'

@@ -23,7 +23,7 @@ summary: 🚀 AI ✈ Integration 🛩 Workflow 🛬 Automation 🪂 can 🚁 be 
   🏯 organizations 🏨 multiple 🏟 tools 🏜 platforms 🕌 to ⛺ manage 🛥 their 🏐 operations 🏀 transferring 🥎 information  ⚽
 first_seen: '2026-12-15T16:02:26Z'
 last_seen: '2026-12-15T16:02:26Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

@@ -1,11 +1,15 @@
 ---
 slug: nvidia-reportedly-pauses-ai-chip-shipments-to-china
-name: Nvidia reportedly pauses AI chip shipments to China
+name: Nvidia
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: 据报道，Nvidia 在2026年12月暂停向中国发运多款 AI 芯片，尽管现行美国出口管制仍允许销售这些芯片。该变化意味着中国 AI 算力供给与芯片厂商对华出货节奏面临新的不确定性，可能影响当地
+  AI 应用的部署成本与交付。
 inspiration: ''
-summary_en: ''
+summary_en: Nvidia reportedly paused shipments of several AI chips to China in December 2026, even though
+  current U.S. export controls still permit selling them. The change means China's AI compute supply and
+  chipmakers' China shipment cadence face new uncertainty, potentially affecting deployment cost and delivery
+  for local AI applications.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -22,7 +26,7 @@ summary: Nvidia is pausing shipments of several AI chips to China, even though i
   to sell these chips under current U.S. export control laws.
 first_seen: '2026-12-15T16:02:57Z'
 last_seen: '2026-12-15T16:02:57Z'
-status: pending_filter
+status: market_context
 sources:
 - marketfeeds
 sightings:
@@ -33,7 +37,7 @@ sightings:
   kind: news
 ---
 
-# Nvidia reportedly pauses AI chip shipments to China
+# Nvidia
 
 Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws.
 

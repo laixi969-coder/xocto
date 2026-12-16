@@ -1,0 +1,43 @@
+- id: req-initial-open-silk-2026-12-16
+  project_slug: open-silk
+  level: initial
+  reviewed_at: '2026-12-16T09:51:35Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 AI 生成业务软件缺少可信会计与技术基础、需反复重建的痛点，结构上成立。
+    evidence_ids:
+    - ev-508119ea6cb84a47
+    - ev-0937fa6871e6bd8f
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库关注度，缺少用户反馈或客户案例证明团队已采用。
+    evidence_ids:
+    - ev-508119ea6cb84a47
+  - gate: model
+    status: insufficient
+    reason: 开源框架的付费路径未披露，可能靠托管或企业支持，属于推断。
+    evidence_ids:
+    - ev-508119ea6cb84a47
+  - gate: truth
+    status: insufficient
+    reason: 会计基础的确定性交付、人工核对边界和实际运行结果均未在材料中说明。
+    evidence_ids:
+    - ev-0937fa6871e6bd8f
+  next_validation: 收集该仓库的 issue、讨论或文档，核验会计连接的实际交付与人工核对边界。
+  market: ''
+  job: 业务团队或开发者在用 AI 构建带会计连接的业务软件时，基于该框架搭建应用并核对账务基础。
+  job_en: Business teams or developers build accounting-connected business software with AI on this framework
+    and verify the accounting foundation.
+  pain: AI 生成的业务软件常缺少可信的会计与技术基础，团队需要反复重建和重写才能上线。
+  pain_en: AI-generated business software often lacks a trustworthy accounting and technical foundation,
+    forcing teams to rebuild and rewrite before launch.
+  current_alternative: 团队通常用通用低代码平台或从零编写代码，再单独接入会计系统并人工核对。
+  current_alternative_en: Teams typically use generic low-code platforms or code from scratch, then separately
+    integrate accounting systems and check manually.
+  usage_reason: 推断：相较从零搭建再补会计连接，该框架把会计基础与 AI 构建流程放在一起，减少重建和重写步骤，适合需要账务可追溯的业务软件团队。
+  usage_reason_en: 'Inference: compared with building from scratch and adding accounting later, the framework
+    combines an accounting foundation with AI building, reducing rebuild and rewrite steps for teams needing
+    traceable books.'

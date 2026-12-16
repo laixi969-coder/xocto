@@ -1,0 +1,42 @@
+- id: req-initial-code-proof-2026-12-16
+  project_slug: code-proof
+  level: initial
+  reviewed_at: '2026-12-16T09:51:35Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 C 代码缺陷检查与不存在性证明的需求，痛点是测试和人工审查难以给出可核验证明。
+    evidence_ids:
+    - ev-fb6d0e5eaa96cdb8
+  - gate: consensus
+    status: insufficient
+    reason: 仓库有 252 个星标，只能说明关注度，缺少用户反馈或采用案例证明共识。
+    evidence_ids:
+    - ev-fb6d0e5eaa96cdb8
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露商业化路径或买方，无法判断收入来自企业支持、托管服务还是项目制验证。
+    evidence_ids:
+    - ev-fb6d0e5eaa96cdb8
+  - gate: truth
+    status: insufficient
+    reason: 缺少可复现实测、证明覆盖范围或部署文档，无法确认对真实代码库的确定性交付。
+    evidence_ids:
+    - ev-fb6d0e5eaa96cdb8
+  next_validation: 收集 code-proof 仓库的 issue、讨论或可复现实测记录，核验证明覆盖范围与工程可用性。
+  market: ''
+  job: 安全关键系统的软件工程师在提交 C 代码前，用形式化工具检查缺陷并生成可核验的证明。
+  job_en: Software engineers on safety-critical systems use formal tools to check C code for bugs and
+    produce verifiable proofs before submission.
+  pain: C 代码的缺陷检查多依赖测试和人工审查，难以证明某类缺陷不存在，安全关键场景的验证成本高。
+  pain_en: C code bug checking relies heavily on testing and manual review, making it hard to prove the
+    absence of certain bugs and costly in safety-critical settings.
+  current_alternative: 使用测试、静态分析工具和人工代码审查，或聘请形式化验证专家。
+  current_alternative_en: Using tests, static analysis tools, and manual code review, or hiring formal
+    verification experts.
+  usage_reason: 推断：若它能把 Lean 4 证明接入真实 C 代码检查，就减少手工编写证明和逐项审查这一步，适合需要可核验安全证据的团队；证明覆盖率和工程可用性尚未核验。
+  usage_reason_en: 'Inference: if it brings Lean 4 proofs into real C code checking, it reduces manual
+    proof writing and item-by-item review, appealing to teams needing verifiable safety evidence; proof
+    coverage and engineering usability are unverified.'

@@ -1,0 +1,42 @@
+- id: req-initial-pickle-ai-assistant-surpasses-12-million-daily-users-in-kore-2026-12-16
+  project_slug: pickle-ai-assistant-surpasses-12-million-daily-users-in-kore
+  level: initial
+  reviewed_at: '2026-12-15T16:03:05Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决韩国用户日常问答与信息查询需求，痛点在于跨应用查找和本地化不足；百万日活支持需求存在，但具体场景未披露。
+    evidence_ids:
+    - ev-a15293d066432082
+  - gate: consensus
+    status: supported
+    reason: 报道给出超过120万日活，说明已有广泛使用；但缺少用户构成、留存和重复使用数据，不能据此判断长期工作流。
+    evidence_ids:
+    - ev-a15293d066432082
+  - gate: model
+    status: insufficient
+    reason: 材料未披露定价、付费用户、广告或企业采购路径，无法判断收入模式；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-a15293d066432082
+  - gate: truth
+    status: insufficient
+    reason: 未披露回答准确性、公共服务接入、隐私与人工边界，无法核验交付是否稳定可靠。
+    evidence_ids:
+    - ev-a15293d066432082
+  next_validation: 收集 Pickle 官方产品页或应用商店说明，核验其具体使用场景、公共服务接入范围与定价。
+  market: ''
+  job: 韩国普通用户在手机端遇到日常问题或信息查询时，向 Pickle 提交问题并获得回答。
+  job_en: Ordinary users in South Korea submit everyday questions or information requests to Pickle on
+    mobile and receive answers.
+  pain: 用户需要在多个应用和网页间查找信息，通用搜索或聊天入口未必贴合本地语言与本地服务。
+  pain_en: Users must search across multiple apps and websites, and general search or chat entry points
+    may not fit local language and local services.
+  current_alternative: 韩国用户可使用通用搜索、聊天助手或本地应用分别完成查询。
+  current_alternative_en: South Korean users can use general search, chat assistants, or local apps separately
+    to complete queries.
+  usage_reason: 推断：若 Pickle 能在一个入口完成本地化问答，用户可减少在多个应用间切换和自行筛选信息的步骤；百万日活只说明规模，不能证明持续留存或付费。
+  usage_reason_en: 'Inference: if Pickle can answer localized questions in one entry point, users can
+    reduce switching among apps and manually filtering information; million-scale daily use shows scale,
+    not retention or payment.'

@@ -1,0 +1,41 @@
+- id: req-initial-orquesta-mesh-2026-12-16
+  project_slug: orquesta-mesh
+  level: initial
+  reviewed_at: '2026-12-15T16:02:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多代理并存时连接需手工配置、难以版本化和审计的痛点，结构上成立。
+    evidence_ids:
+    - ev-21b83c402c288d0c
+  - gate: consensus
+    status: insufficient
+    reason: 仅有少量社区讨论，缺少用户反馈或客户案例证明已采用。
+    evidence_ids:
+    - ev-21b83c402c288d0c
+  - gate: model
+    status: insufficient
+    reason: 开源工具的付费路径未披露，可能靠托管或企业支持，属于推断。
+    evidence_ids:
+    - ev-21b83c402c288d0c
+  - gate: truth
+    status: insufficient
+    reason: 代理连接的实际运行可靠性、人工确认边界和交付结果均未在材料中说明。
+    evidence_ids:
+    - ev-21b83c402c288d0c
+  next_validation: 收集该仓库的 issue、讨论或文档，核验代理连接的实际运行与交付结果。
+  market: ''
+  job: 开发团队在同时使用 Claude Code、Codex 和自建代理时，用代码定义并管理多个代理之间的连接。
+  job_en: Development teams define and manage connections among Claude Code, Codex and custom agents as
+    code.
+  pain: 多个代理工具并存时，代理之间的连接和交接需要手工配置，难以版本化和审计。
+  pain_en: When multiple agent tools coexist, connections and handoffs between agents are configured manually
+    and are hard to version and audit.
+  current_alternative: 团队通常手工配置各代理，或用脚本临时串联，缺少统一的代码化定义。
+  current_alternative_en: Teams typically configure each agent by hand or chain them with ad-hoc scripts,
+    lacking a unified code-based definition.
+  usage_reason: 推断：相较手工串联，该工具把代理连接写成代码，减少重复配置并便于版本管理，适合同时维护多种代理的开发团队。
+  usage_reason_en: 'Inference: compared with manual chaining, the tool writes agent connections as code,
+    reducing repeated configuration and enabling version control for teams maintaining multiple agents.'

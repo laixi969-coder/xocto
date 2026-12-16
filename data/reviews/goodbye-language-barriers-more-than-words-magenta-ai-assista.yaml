@@ -1,0 +1,42 @@
+- id: req-initial-goodbye-language-barriers-more-than-words-magenta-ai-assista-2026-12-16
+  project_slug: goodbye-language-barriers-more-than-words-magenta-ai-assista
+  level: initial
+  reviewed_at: '2026-12-15T16:03:05Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决跨语言电话沟通难以进行、只能改用文字或找翻译的痛点，旧做法是逐句输入翻译应用，结构上成立。
+    evidence_ids:
+    - ev-d1d51023a59c1803
+  - gate: consensus
+    status: insufficient
+    reason: 仅有发布消息，未见用户使用数据或评价，无法判断是否已被采用。
+    evidence_ids:
+    - ev-d1d51023a59c1803
+  - gate: model
+    status: insufficient
+    reason: 材料未披露定价或是否包含在套餐内，运营商按套餐收费只是推断。
+    evidence_ids:
+    - ev-d1d51023a59c1803
+  - gate: truth
+    status: insufficient
+    reason: 未说明支持语言、翻译延迟与通话隐私处理方式，交付确定性无法核对。
+    evidence_ids:
+    - ev-d1d51023a59c1803
+  next_validation: 收集德国电信官方关于 Magenta AI Assistant 的产品页，确认支持语言、通话覆盖范围与隐私处理方式。
+  market: ''
+  job: 使用不同语言的通话双方在电话沟通时，借助助手实时翻译对话内容以完成交流。
+  job_en: Callers speaking different languages use the assistant to translate the conversation in real
+    time during a phone call.
+  pain: 语言不通时电话沟通难以进行，双方只能改用文字消息或找第三方转述，实时性差且容易误解。
+  pain_en: Phone communication breaks down across languages; parties must switch to text messages or rely
+    on a third-party interpreter, which is slow and error-prone.
+  current_alternative: 使用翻译应用逐句输入、发文字消息，或请人现场翻译。
+  current_alternative_en: Typing sentence by sentence into a translation app, sending text messages, or
+    asking someone to interpret on the spot.
+  usage_reason: 推断：若助手能在通话中直接翻译语音，双方可省去逐句输入和切换应用的步骤；但材料未说明翻译延迟与通话覆盖范围，这一因果尚未被证实。
+  usage_reason_en: 'Inference: if the assistant translates speech directly during a call, both parties
+    could skip sentence-by-sentence typing and app switching; however, the material does not state latency
+    or call coverage, so this causal link is unproven.'

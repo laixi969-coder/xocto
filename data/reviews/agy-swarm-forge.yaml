@@ -1,0 +1,48 @@
+- id: req-initial-agy-swarm-forge-2026-12-16
+  project_slug: agy-swarm-forge
+  level: initial
+  reviewed_at: '2026-12-15T16:02:26Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 TypeScript 开发者在陌生代码库和跨模块重构中梳理依赖、协调多个编码智能体的需求，痛点具体且旧流程可还原。
+    evidence_ids:
+    - ev-6c11e6e0827512a8
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星数从43缓慢升至66，说明有开发者关注，但没有用户反馈或案例证明它已进入日常开发流程。
+    evidence_ids:
+    - ev-6c11e6e0827512a8
+    - ev-28a3b89b61b49b36
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露付费路径，买方可能是使用 Google Antigravity 的团队或企业，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-6c11e6e0827512a8
+  - gate: truth
+    status: insufficient
+    reason: 材料只有仓库简介与星数，缺少实际运行示例、issue 讨论或用户反馈来核验图谱质量与多智能体交付是否可靠。
+    evidence_ids:
+    - ev-6c11e6e0827512a8
+    - ev-28a3b89b61b49b36
+  next_validation: 收集该仓库的 README 示例、issue/discussion 或发布说明，核验 AST 图谱生成与多智能体分工的实际交付结果。
+  market: ''
+  job: TypeScript 开发者在接手陌生代码库或跨模块重构时，需要先梳理调用关系与模块依赖，再让多个编码智能体分工修改并核对结果。
+  job_en: TypeScript developers taking over an unfamiliar codebase or refactoring across modules need
+    to map call relationships and dependencies before splitting edits among multiple coding agents and
+    checking results.
+  pain: 大型 TypeScript 项目依赖关系复杂，开发者靠搜索和阅读逐个文件建立心智模型，再把任务交给编码智能体时容易遗漏跨文件影响，返工和核对成本高。
+  pain_en: Large TypeScript projects have complex dependencies; developers build a mental model by searching
+    and reading files one by one, and when handing tasks to coding agents they easily miss cross-file
+    effects, raising rework and review cost.
+  current_alternative: 开发者通常手动搜索、阅读代码，或让单个编码助手逐文件修改，再靠测试和人工审查兜底。
+  current_alternative_en: Developers typically search and read code manually, or let a single coding assistant
+    edit file by file, relying on tests and human review as a safety net.
+  usage_reason: 推断：相较逐个文件阅读和单智能体串行修改，该插件先把源码解析成 AST 图谱与维基，让多个智能体基于同一份结构分工，减少开发者自行梳理依赖和反复核对跨文件影响的一步；接手陌生仓库或大范围重构的
+    TypeScript 团队更可能选择它。
+  usage_reason_en: 'Inference: compared with reading files one by one and serial single-agent edits, the
+    plugin first parses source into an AST graph and wiki so multiple agents split work from one shared
+    structure, removing the step of manually mapping dependencies and rechecking cross-file effects; TypeScript
+    teams onboarding to unfamiliar repos or doing large refactors are more likely to choose it.'

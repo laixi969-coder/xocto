@@ -1,0 +1,40 @@
+- id: req-initial-māheśvara-7-2026-12-16
+  project_slug: māheśvara-7
+  level: initial
+  reviewed_at: '2026-12-15T16:02:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决印度语系文本分词粗糙、词表与算力开销高的问题，旧替代方式明确。
+    evidence_ids:
+    - ev-cfece0699fcfd095
+  - gate: consensus
+    status: insufficient
+    reason: 仅有少量社区讨论，缺少采用数据或用户反馈，无法判断是否被模型团队使用。
+    evidence_ids:
+    - ev-cfece0699fcfd095
+  - gate: model
+    status: insufficient
+    reason: 作为开源基础组件，付费路径未披露；推断可能通过托管服务或企业支持变现，但这是判断。
+    evidence_ids:
+    - ev-cfece0699fcfd095
+  - gate: truth
+    status: insufficient
+    reason: 材料未给出分词效果对比、支持语言范围与可复现评测。
+    evidence_ids:
+    - ev-cfece0699fcfd095
+  next_validation: 收集 Māheśvara-7 的仓库或论文中的分词效果对比与支持语言列表，核验其相对通用分词器的实际收益。
+  market: ''
+  job: 构建印度语系语言模型的开发者，在处理梵语等文本时，用音素分词器切分输入以降低词表与计算开销。
+  job_en: Developers building Indic language models tokenize Sanskrit and related text with a phonetic
+    tokenizer to reduce vocabulary and compute cost.
+  pain: 通用分词器对梵语等形态复杂的语言切分粗糙，词表膨胀、训练与推理成本上升。
+  pain_en: Generic tokenizers split morphologically complex languages like Sanskrit poorly, inflating
+    vocabulary and raising training and inference cost.
+  current_alternative: 使用通用 BPE 分词器，或自行编写规则做音素切分。
+  current_alternative_en: Using generic BPE tokenizers, or writing custom rules for phonetic segmentation.
+  usage_reason: 推断：相较通用 BPE，音素分词器按语言结构切分，可能缩小词表并减少序列长度，因此处理印度语系文本的模型团队会试用它。
+  usage_reason_en: 'Inference: compared with generic BPE, a phonetic tokenizer segments by language structure
+    and may shrink vocabulary and sequence length, so model teams working on Indic text would try it.'

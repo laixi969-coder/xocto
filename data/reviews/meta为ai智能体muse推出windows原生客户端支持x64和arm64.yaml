@@ -1,0 +1,42 @@
+- id: req-initial-meta为ai智能体muse推出windows原生客户端支持x64和arm64-2026-12-16
+  project_slug: meta为ai智能体muse推出windows原生客户端支持x64和arm64
+  level: initial
+  reviewed_at: '2026-12-16T09:52:14Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它试图让智能体在桌面直接执行任务，减少跨应用手动操作，旧流程明确。
+    evidence_ids:
+    - ev-f30253ef569d06e0
+  - gate: consensus
+    status: insufficient
+    reason: 仅有客户端发布报道，缺少用户采用或反馈证据，无法判断共识。
+    evidence_ids:
+    - ev-f30253ef569d06e0
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与收费方式，买方与付费路径不明。
+    evidence_ids:
+    - ev-f30253ef569d06e0
+  - gate: truth
+    status: insufficient
+    reason: 智能体在本地执行操作的安全边界与人工确认机制尚未披露。
+    evidence_ids:
+    - ev-f30253ef569d06e0
+  next_validation: Meta 官方 Muse 产品页或发布说明，确认其桌面端可执行的具体任务、权限边界与收费方式。
+  market: ''
+  job: Windows 用户在桌面环境中需要完成跨应用操作与日常任务，希望由 AI 智能体代为执行。
+  job_en: Windows users need to complete cross-application operations and daily tasks on the desktop and
+    want an AI agent to execute them.
+  pain: 桌面任务分散在多个应用与文件之间，用户需手动切换、复制粘贴并逐步操作，重复且耗时。
+  pain_en: Desktop tasks are spread across multiple apps and files, forcing users to switch, copy-paste
+    and operate step by step, which is repetitive and time-consuming.
+  current_alternative: 用户手动在浏览器与桌面应用间切换操作，或使用网页版 AI 助手复制粘贴内容。
+  current_alternative_en: Users manually switch between browser and desktop apps, or use web-based AI
+    assistants by copying and pasting content.
+  usage_reason: 推断：原生客户端可直接接入本地桌面环境，减少在网页与本地应用间复制粘贴的步骤，因此需要处理本地文件的 Windows 用户会尝试；该动机尚无用户反馈支持。
+  usage_reason_en: 'Inference: a native client can plug directly into the local desktop environment and
+    cut the copy-paste steps between web and local apps, so Windows users handling local files would try
+    it; this motive lacks user feedback.'

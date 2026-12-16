@@ -1,6 +1,6 @@
 ---
 slug: space-cargo-unlimited-invests-in-cnes-subsidiary-novespace-t
-name: Space Cargo Unlimited invests in CNES subsidiary Novespace to expand microgravity offering
+name: Space Cargo Unlimited
 builder: ''
 category: ''
 summary_zh: ''
@@ -23,7 +23,7 @@ summary: Space Cargo Unlimited (Space Cargo), which develops autonomous space ma
   inve...
 first_seen: '2026-09-01T07:00:00Z'
 last_seen: '2026-09-01T14:56:29Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:
@@ -34,7 +34,7 @@ sightings:
   kind: news
 ---
 
-# Space Cargo Unlimited invests in CNES subsidiary Novespace to expand microgravity offering
+# Space Cargo Unlimited
 
 Space Cargo Unlimited (Space Cargo), which develops autonomous space manufacturing platforms and mission services for commercial microgravity research and manufacturing, has announced a strategic inve...
 

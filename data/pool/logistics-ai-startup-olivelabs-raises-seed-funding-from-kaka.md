@@ -1,6 +1,6 @@
 ---
 slug: logistics-ai-startup-olivelabs-raises-seed-funding-from-kaka
-name: Logistics AI Startup OliveLabs Raises Seed Funding from Kakao Ventures and Bass Ventures
+name: OliveLabs
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiU0FVX3lxTE4tMldPR1NHeUZk
 summary: Logistics AI Startup OliveLabs Raises Seed Funding from Kakao Ventures and Bass Ventures Wowtale
 first_seen: '2026-12-15T16:03:05Z'
 last_seen: '2026-12-15T16:03:05Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# Logistics AI Startup OliveLabs Raises Seed Funding from Kakao Ventures and Bass Ventures
+# OliveLabs
 
 Logistics AI Startup OliveLabs Raises Seed Funding from Kakao Ventures and Bass Ventures Wowtale
 

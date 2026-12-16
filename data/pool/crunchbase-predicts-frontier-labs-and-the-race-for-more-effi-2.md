@@ -22,7 +22,7 @@ summary: 'Crunchbase Predicts: Frontier Labs And The Race For More Efficient AI 
   2027 Crunchbase News'
 first_seen: '2026-12-15T16:03:05Z'
 last_seen: '2026-12-15T16:03:05Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

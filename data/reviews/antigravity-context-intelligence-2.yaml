@@ -1,0 +1,43 @@
+- id: req-initial-antigravity-context-intelligence-2-2026-12-16
+  project_slug: antigravity-context-intelligence-2
+  level: initial
+  reviewed_at: '2026-12-16T09:51:35Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 AI 编码代理上下文膨胀与缓存未命中导致成本和质量下降的痛点，旧替代是手动清空与事后查账单。
+    evidence_ids:
+    - ev-484ec90b4d1ef1cb
+  - gate: consensus
+    status: insufficient
+    reason: 仅有开源仓库约 54 星，缺少开发者采用、评价或持续使用证据。
+    evidence_ids:
+    - ev-484ec90b4d1ef1cb
+    - ev-ce3f568ffa92648f
+  - gate: model
+    status: insufficient
+    reason: 开源扩展，未见定价或付费路径；推断买方可能是使用代理的团队，但无公开证据。
+    evidence_ids:
+    - ev-484ec90b4d1ef1cb
+  - gate: truth
+    status: insufficient
+    reason: 监控数据的来源、准确性以及是否依赖代理未公开接口均未说明。
+    evidence_ids:
+    - ev-484ec90b4d1ef1cb
+  next_validation: 收集该扩展的仓库 issue、讨论或发布说明，确认上下文与缓存数据的来源、准确性及开发者实际使用反馈。
+  market: ''
+  job: 使用 Google Antigravity 的开发者在一轮对话变慢或费用上升时，查看上下文窗口被什么占满、提示缓存为何未命中，并决定何时压缩上下文。
+  job_en: Developers using Google Antigravity inspect what fills the context window and why prompt cache
+    misses occur when a session slows down or costs rise, and decide when to compact the context.
+  pain: 上下文被无关内容占满导致回答质量下降、缓存未命中推高 token 成本，而代理界面本身不解释这些原因。
+  pain_en: Context filled with irrelevant content degrades answers and cache misses raise token costs,
+    while the agent interface itself does not explain these causes.
+  current_alternative: 依赖代理自带的状态栏、手动清空或重启会话，以及事后查看账单。
+  current_alternative_en: Relying on the agent's built-in status bar, manually clearing or restarting
+    sessions, and checking bills after the fact.
+  usage_reason: 推断：相较盲目清空会话或事后看账单，它直接指出上下文占用来源和缓存未命中原因，让开发者在压缩或换会话前有依据，减少无效 token 消耗。
+  usage_reason_en: 'Inference: compared with blindly clearing sessions or checking bills afterward, it
+    points to what fills the context and why cache misses occur, giving developers a basis before compacting
+    or switching sessions and reducing wasted tokens.'

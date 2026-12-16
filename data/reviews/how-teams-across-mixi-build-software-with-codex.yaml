@@ -1,0 +1,43 @@
+- id: req-initial-how-teams-across-mixi-build-software-with-codex-2026-12-16
+  project_slug: how-teams-across-mixi-build-software-with-codex
+  level: initial
+  reviewed_at: '2026-12-15T16:02:57Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决测试脚本与内部工具排期、非开发岗位硬件试验缺开发资源的问题，交付是可运行的测试与连接代码，痛点具体。
+    evidence_ids:
+    - ev-a087138951d34b2b
+  - gate: consensus
+    status: insufficient
+    reason: 仅有一名非开发员工约一周完成一次试验的案例，缺少团队规模与重复使用证据，无法判断是否形成持续采用。
+    evidence_ids:
+    - ev-a087138951d34b2b
+  - gate: model
+    status: insufficient
+    reason: 材料未披露 MIXI 的付费安排或采购方式，买方可能是企业订阅，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-a087138951d34b2b
+  - gate: truth
+    status: insufficient
+    reason: 案例未说明测试与试验结果是否被采纳、代码是否需人工复核，交付确定性尚不明确。
+    evidence_ids:
+    - ev-a087138951d34b2b
+  next_validation: 收集 MIXI 或 OpenAI 公开的后续客户案例或使用数据，说明 Codex 在测试与硬件试验中的重复使用频率与交付结果。
+  market: ''
+  job: 游戏公司的测试工程师在验证手机游戏时，需要编写测试脚本和内部工具；非开发岗位员工在硬件试验中，需要把机器人与传感器连接起来并跑通一次试验。
+  job_en: Game test engineers at a gaming company need to write test scripts and internal tools when validating
+    mobile games; non-developer employees need to connect a robot to a sensor and run a hardware trial.
+  pain: 测试脚本与内部工具通常要排期给开发团队，非开发岗位的硬件试验则依赖外部开发资源；不解决就会拖慢测试与试验进度。
+  pain_en: Test scripts and internal tools usually wait in a developer queue, and hardware trials by non-developers
+    depend on external development resources; leaving this unsolved slows testing and trials.
+  current_alternative: 由开发团队排期编写测试脚本与工具，或由非开发员工手工拼装、请人代写代码。
+  current_alternative_en: Developer teams schedule and write test scripts and tools, or non-developers
+    assemble things by hand and ask someone else to write the code.
+  usage_reason: 推断：相较排期等开发团队，编码代理让测试人员和非开发员工直接写出可运行的测试脚本与连接代码，省去排队与转述需求的一步，因此会在测试与试验节点被选择；材料未说明是否重复使用。
+  usage_reason_en: 'Inference: compared with waiting for a developer queue, a coding agent lets testers
+    and non-developers write runnable test scripts and connection code directly, removing the queue and
+    requirement handoff, so it would be chosen at testing and trial moments; the material does not show
+    repeated use.'

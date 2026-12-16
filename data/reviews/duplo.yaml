@@ -1,0 +1,41 @@
+- id: req-initial-duplo-2026-12-16
+  project_slug: duplo
+  level: initial
+  reviewed_at: '2026-12-15T16:02:15Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决非洲企业财务记录分散、对账困难的问题，但材料未说明具体痛点、旧流程与交付结果，价值结构无法确认。
+    evidence_ids:
+    - ev-3c2f3aa7f4e330fe
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：材料没有用户反馈、客户案例或采用数据，无法判断共识卡在哪一环。
+    evidence_ids:
+    - ev-3c2f3aa7f4e330fe
+  - gate: model
+    status: insufficient
+    reason: 未进入：材料未说明买方、定价或收费方式，无法判断钱可能来自哪一方。
+    evidence_ids:
+    - ev-3c2f3aa7f4e330fe
+  - gate: truth
+    status: insufficient
+    reason: 未进入：材料未说明 AI 具体动作、人工边界与交付确定性，无法核对承诺能否兑现。
+    evidence_ids:
+    - ev-3c2f3aa7f4e330fe
+  next_validation: 收集 Duplo 官方产品页或定价页，确认其具体财务工作流、AI 动作、收费方式与客户案例。
+  market: ''
+  job: 非洲中小企业的财务人员在处理付款、收款与对账时，需要把分散的财务记录汇总成可核对的账目。
+  job_en: Finance staff at African SMEs need to consolidate scattered payment, collection, and reconciliation
+    records into verifiable accounts.
+  pain: 材料未说明具体痛点；从定位推断，非洲企业财务记录分散、人工对账耗时，但缺少用户抱怨或旧流程描述。
+  pain_en: The material does not state a specific pain; the positioning suggests scattered records and
+    slow manual reconciliation, but there are no user complaints or old-workflow descriptions.
+  current_alternative: 材料未给出当前替代方式；可能包括银行对账单、电子表格或本地记账软件，但这是推断。
+  current_alternative_en: The material gives no current alternative; bank statements, spreadsheets, or
+    local bookkeeping software are possible, but this is inference.
+  usage_reason: 材料只给出“财务操作系统”的定位，无法说明相较旧做法减少了哪一步负担，也无法确认哪类用户会在什么情况下选择它。
+  usage_reason_en: The material only gives the positioning of a financial operating system, so it cannot
+    show which step is reduced versus the old approach or which users would choose it in which situation.

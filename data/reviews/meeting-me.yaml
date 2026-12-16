@@ -1,0 +1,46 @@
+- id: req-initial-meeting-me-2026-12-16
+  project_slug: meeting-me
+  level: initial
+  reviewed_at: '2026-12-16T09:51:35Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决跨语言会议中实时听懂发言与留存转写的需求，痛点具体，旧做法是云端助手或会后整理录音。
+    evidence_ids:
+    - ev-61980b5f6add997b
+    - ev-3773123209d07633
+  - gate: consensus
+    status: insufficient
+    reason: 星标从 47 增至 50，属关注度信号，缺少用户反馈或采用案例证明场景已被认可。
+    evidence_ids:
+    - ev-61980b5f6add997b
+    - ev-3773123209d07633
+  - gate: model
+    status: insufficient
+    reason: 开源免费项目，付费路径未披露；可能来自本地部署服务或企业支持，属推断。
+    evidence_ids:
+    - ev-61980b5f6add997b
+  - gate: truth
+    status: insufficient
+    reason: 实时翻译与转写的准确度、延迟及人工确认边界，公开材料未给出可核对结果。
+    evidence_ids:
+    - ev-61980b5f6add997b
+  next_validation: 收集 Meeting-Me 仓库的 issue、讨论或发布说明，核验其本地转写与实时翻译的实测结果及部署文档。
+  market: ''
+  job: 跨语言会议的参会者在会议进行时，需要把对方发言实时转成可读译文并留下转写，同时能就讨论内容即时提问。
+  job_en: Participants in cross-language meetings need the other side's speech translated into readable
+    text in real time, a transcript kept, and the ability to ask questions about the discussion on the
+    spot.
+  pain: 跨语言会议中听不懂或跟不上发言会直接影响沟通与决策，会后补听录音又耗时；云端会议助手还要把音频上传并支付订阅费。
+  pain_en: Failing to follow speech in a cross-language meeting directly hurts communication and decisions,
+    and reviewing recordings afterwards is time-consuming; cloud meeting assistants also require uploading
+    audio and paying subscriptions.
+  current_alternative: 使用云端会议助手或付费同传服务，或会后人工整理录音与笔记。
+  current_alternative_en: Cloud meeting assistants or paid simultaneous interpretation services, or manually
+    organizing recordings and notes after the meeting.
+  usage_reason: 推断：Meeting-Me 在会议进行中于本机完成转写与双语翻译，省去上传音频和会后整理录音的步骤，因此对音频不便外传、又常开跨语言会议的参会者更有吸引力。
+  usage_reason_en: 'Inference: Meeting-Me transcribes and translates bilingually on-device during the
+    meeting, removing the steps of uploading audio and organizing recordings afterwards, which appeals
+    to participants who cannot share audio externally yet hold frequent cross-language meetings.'

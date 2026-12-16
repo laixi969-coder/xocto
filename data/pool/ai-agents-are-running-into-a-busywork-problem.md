@@ -22,7 +22,7 @@ summary: AI agent swarms have accomplished incredible things, but it can be hard
   actually getting done.
 first_seen: '2026-12-16T09:52:07Z'
 last_seen: '2026-12-16T09:52:07Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

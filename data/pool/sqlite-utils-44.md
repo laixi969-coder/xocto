@@ -1,6 +1,6 @@
 ---
 slug: sqlite-utils-44
-name: sqlite-utils 4.4
+name: sqlite-utils
 builder: ''
 category: ''
 summary_zh: ''
@@ -24,7 +24,7 @@ summary: 'Release: sqlite-utils 4.4 table.transform() and table.extract() now ac
   an edge case in the implementation of column extraction for Datasette . Tags: sqlite-utils , annotated-release-notes'
 first_seen: '2026-12-15T16:02:57Z'
 last_seen: '2026-12-15T16:02:57Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:
@@ -35,7 +35,7 @@ sightings:
   kind: news
 ---
 
-# sqlite-utils 4.4
+# sqlite-utils
 
 Release: sqlite-utils 4.4 table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original. ( #1064 ) That feature was suggested by GPT-6.3 Astra to help resolve an edge case in the implementation of column extraction for Datasette . Tags: sqlite-utils , annotated-release-notes
 

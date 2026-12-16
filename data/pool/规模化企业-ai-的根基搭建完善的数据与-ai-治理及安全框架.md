@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMif0FVX3lxTE84ZU5JSkt4SnFH
 summary: 规模化企业 AI 的根基：搭建完善的数据与 AI 治理及安全框架 IBM
 first_seen: '2026-12-15T16:03:05Z'
 last_seen: '2026-12-15T16:03:05Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

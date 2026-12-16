@@ -22,7 +22,7 @@ summary: Curated Muse Image & Muse Video AI prompts with visual previews, source
   and one-click online generation.
 first_seen: '2026-12-15T16:02:26Z'
 last_seen: '2026-12-16T09:51:35Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

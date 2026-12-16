@@ -1,0 +1,46 @@
+- id: req-initial-aicraft-injection-molding-studio-2026-12-16
+  project_slug: aicraft-injection-molding-studio
+  level: initial
+  reviewed_at: '2026-12-15T16:02:26Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决注塑换模首件设定与缺陷排查依赖老师傅经验、反复试模的痛点，旧流程和交付物（设置单）清晰。
+    evidence_ids:
+    - ev-803542031c73fa4f
+  - gate: consensus
+    status: insufficient
+    reason: 仅有开源仓库约 54 星，缺少车间采用、用户反馈或客户案例，无法判断共识是否形成。
+    evidence_ids:
+    - ev-803542031c73fa4f
+    - ev-5b5c5a4c31836593
+  - gate: model
+    status: insufficient
+    reason: 开源本地优先工具，未见定价或付费路径；推断买方可能是注塑厂或设备服务商，但无公开证据。
+    evidence_ids:
+    - ev-803542031c73fa4f
+  - gate: truth
+    status: insufficient
+    reason: 计算器与缺陷建议的准确性、是否真正使用 AI 以及车间安全边界均未在材料中说明。
+    evidence_ids:
+    - ev-803542031c73fa4f
+  next_validation: 收集该开源仓库的 issue、讨论或发布说明，确认计算器与缺陷建议的准确性反馈及实际车间使用案例。
+  market: ''
+  job: 注塑工艺工程师在换模或首件试产时，根据材料和设备参数确定初始工艺设定，并生成车间可用的设置单；出现缺陷时按缺陷类型查找调整方向。
+  job_en: Injection molding process engineers determine initial process settings from material and machine
+    parameters during mold changes or first-shot trials, produce shop-floor setup sheets, and look up
+    adjustment directions by defect type when defects appear.
+  pain: 初始工艺设定和缺陷排查长期依赖老师傅经验与纸质记录，换模试产反复调机耗时，经验难以在车间内传递。
+  pain_en: Initial process settings and defect troubleshooting have long relied on veteran operators'
+    experience and paper records; mold-change trials require repeated machine adjustments, and experience
+    is hard to transfer within the shop.
+  current_alternative: 老师傅凭经验试模、纸质工艺卡、设备厂商手册，以及通用电子表格记录参数。
+  current_alternative_en: Veteran operators trial molds by experience, paper process cards, machine vendor
+    manuals, and generic spreadsheets for recording parameters.
+  usage_reason: 推断：相较凭经验反复试模，它把材料与设备参数直接换算成初始设定并输出可打印设置单，减少试模轮次和手写记录；缺陷按类型给出调整方向，让经验不足的技术员也能先自查。
+  usage_reason_en: 'Inference: compared with repeated experience-based mold trials, it converts material
+    and machine parameters directly into initial settings and outputs a printable setup sheet, reducing
+    trial rounds and handwritten records; defect-type adjustment guidance lets less experienced technicians
+    self-check first.'

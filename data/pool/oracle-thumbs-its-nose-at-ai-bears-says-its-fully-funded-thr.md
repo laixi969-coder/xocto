@@ -1,6 +1,6 @@
 ---
 slug: oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-thr
-name: Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out
+name: Oracle
 builder: ''
 category: ''
 summary_zh: ''
@@ -22,7 +22,7 @@ summary: Still, Oracle's remaining performance obligations illustrate the gap be
   and revenue.
 first_seen: '2026-12-15T16:02:57Z'
 last_seen: '2026-12-15T16:02:57Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:
@@ -33,7 +33,7 @@ sightings:
   kind: news
 ---
 
-# Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out
+# Oracle
 
 Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.
 

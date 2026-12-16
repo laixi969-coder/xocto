@@ -1,0 +1,42 @@
+- id: req-initial-captable-by-lovie-2026-12-16
+  project_slug: captable-by-lovie
+  level: initial
+  reviewed_at: '2026-12-16T09:51:31Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 SAFE 融资后整理股权结构表的需求，痛点是多份协议人工录入易错；具体交付仍待核验。
+    evidence_ids:
+    - ev-6dbbc5b56a52176b
+  - gate: consensus
+    status: insufficient
+    reason: 只有产品页一句描述，没有客户案例、用户评价或采用数据。
+    evidence_ids:
+    - ev-6dbbc5b56a52176b
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、计费单位或买方，无法判断收入来自创始人、律所还是投资机构。
+    evidence_ids:
+    - ev-6dbbc5b56a52176b
+  - gate: truth
+    status: insufficient
+    reason: 缺少协议解析准确率、人工复核流程或部署文档，无法确认股权结构表能否确定性交付。
+    evidence_ids:
+    - ev-6dbbc5b56a52176b
+  next_validation: 收集 CapTable by Lovie 官方定价页、SAFE 解析示例或客户案例。
+  market: ''
+  job: 早期创业公司创始人或财务人员在完成 SAFE 融资后，整理已签署协议并生成股权结构表。
+  job_en: Early-stage founders or finance staff organize signed SAFE agreements and generate a cap table
+    after a SAFE financing.
+  pain: SAFE 协议条款分散在多份文件中，人工录入股权结构表容易漏项或算错，融资后还要反复与律师核对。
+  pain_en: SAFE terms are spread across multiple documents, so manual cap table entry is prone to omissions
+    or errors and requires repeated lawyer checks after financing.
+  current_alternative: 用电子表格手工录入 SAFE 条款，或请律师和股权管理服务整理。
+  current_alternative_en: Manually entering SAFE terms into spreadsheets, or asking lawyers and equity
+    management services to organize them.
+  usage_reason: 推断：若它能从已签署 SAFE 中提取条款并生成股权结构表，就减少逐份录入和核对这一步，适合刚完成 SAFE 融资、尚无专职财务的早期公司；解析准确性尚未核验。
+  usage_reason_en: 'Inference: if it extracts terms from signed SAFEs and generates a cap table, it reduces
+    document-by-document entry and checking, appealing to early companies without dedicated finance staff;
+    parsing accuracy is unverified.'

@@ -1,0 +1,41 @@
+- id: req-initial-motionmallow-2026-12-16
+  project_slug: motionmallow
+  level: initial
+  reviewed_at: '2026-12-16T09:51:31Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决视频剪辑门槛，但材料未说明具体任务、痛点和交付，价值结构尚不能成立。
+    evidence_ids:
+    - ev-d118cd73854a6c50
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：价值关证据不足，且没有采用、反馈或持续使用信号。
+    evidence_ids:
+    - ev-d118cd73854a6c50
+  - gate: model
+    status: insufficient
+    reason: 未进入：价值关证据不足，材料也未披露定价或付费路径。
+    evidence_ids:
+    - ev-d118cd73854a6c50
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值关证据不足，无法核验成片交付是否确定及人工边界。
+    evidence_ids:
+    - ev-d118cd73854a6c50
+  next_validation: 收集 Motionmallow 官方产品页或演示，核验其输入素材、AI 执行的具体剪辑动作、最终成片交付及定价。
+  market: ''
+  job: 内容创作者或小商家在拿到原始视频素材后，需要剪成可发布的短视频，但候选材料未说明具体输入、动作和交付。
+  job_en: Content creators or small merchants need to turn raw video footage into publishable short videos,
+    but the candidate material does not specify the input, actions, or deliverable.
+  pain: 候选只称面向“讨厌剪辑的人”，未说明剪辑耗时、操作门槛或返工等具体痛点。
+  pain_en: The candidate only says it is for people who hate editing and does not describe specific pain
+    such as time cost, skill barriers, or rework.
+  current_alternative: 可能使用传统视频编辑器或外包剪辑，但材料未提供可核验的替代流程。
+  current_alternative_en: Users may use traditional video editors or outsource editing, but the material
+    provides no verifiable alternative workflow.
+  usage_reason: 目前只能推断它可能减少手动剪辑步骤；由于未说明 AI 的具体动作和成片质量，无法判断用户为何会选择它。
+  usage_reason_en: It can only be inferred that it may reduce manual editing steps; without the AI's specific
+    actions or output quality, it is unclear why users would choose it.

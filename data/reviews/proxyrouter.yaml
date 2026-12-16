@@ -1,0 +1,42 @@
+- id: req-initial-proxyrouter-2026-12-16
+  project_slug: proxyrouter
+  level: initial
+  reviewed_at: '2026-12-15T16:02:15Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它解决多应用代理隔离的配置负担，但公开材料只有一句产品宣称，缺少具体流程与旧做法对比。
+    evidence_ids:
+    - ev-a9b96ba6a6d5a5d8
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：缺少用户评价、社区讨论或采用信号，无法判断开发者是否认可该场景。
+    evidence_ids:
+    - ev-a9b96ba6a6d5a5d8
+  - gate: model
+    status: insufficient
+    reason: 未进入：未披露定价、买方或收费方式，无法判断商业路径。
+    evidence_ids:
+    - ev-a9b96ba6a6d5a5d8
+  - gate: truth
+    status: insufficient
+    reason: 未进入：缺少可复现实测，无法核验其是否真的无需域名列表和 TUN 模式。
+    evidence_ids:
+    - ev-a9b96ba6a6d5a5d8
+  next_validation: 收集 ProxyRouter 官方文档或可复现实测，核验按应用代理的实际配置流程与是否无需域名列表和 TUN 模式。
+  market: ''
+  job: 开发者在 Mac 上调试需要走不同代理的多个应用时，为单个应用配置代理并验证流量走向。
+  job_en: Developers debugging multiple Mac apps that need different proxies configure per-app routing
+    and verify traffic paths.
+  pain: 现有做法通常要维护域名列表或开启 TUN 模式，配置繁琐且可能影响其他应用；这是从产品宣称推断的痛点，尚无用户反馈佐证。
+  pain_en: Current practice usually requires maintaining domain lists or enabling TUN mode, which is cumbersome
+    and may affect other apps; this pain is inferred from the product claim, with no user feedback yet.
+  current_alternative: 手动维护代理域名列表、使用 TUN 模式或依赖系统级代理设置。
+  current_alternative_en: Manually maintaining proxy domain lists, using TUN mode, or relying on system-level
+    proxy settings.
+  usage_reason: 推断：若产品能按应用直接指定代理，用户可省去维护域名列表和切换全局模式的步骤，因此需要多代理隔离的开发者会在调试时选择它；但尚无实测或用户证据。
+  usage_reason_en: 'Inference: if the product assigns proxies directly per app, users avoid maintaining
+    domain lists and toggling global modes, so developers needing proxy isolation would choose it while
+    debugging; no test or user evidence yet.'

@@ -1,6 +1,6 @@
 ---
 slug: builds-now-finish-8s-faster-at-p99
-name: Builds now finish 8s faster at P99
+name: Vercel
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://vercel.com/changelog/builds-now-finish-8s-faster-at-p99
 summary: ''
 first_seen: '2026-12-15T16:02:57Z'
 last_seen: '2026-12-15T16:02:57Z'
-status: pending_filter
+status: rejected
 sources:
 - officialfeeds
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# Builds now finish 8s faster at P99
+# Vercel
 
 _（源没给简介）_
 

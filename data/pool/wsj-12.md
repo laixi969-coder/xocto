@@ -21,7 +21,7 @@ canonical_url: https://wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa
 summary: How AI is impacting Math 55 at Harvard
 first_seen: '2026-12-15T16:02:15Z'
 last_seen: '2026-12-15T16:02:15Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

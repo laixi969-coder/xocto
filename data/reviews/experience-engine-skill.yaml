@@ -1,0 +1,44 @@
+- id: req-initial-experience-engine-skill-2026-12-16
+  project_slug: experience-engine-skill
+  level: initial
+  reviewed_at: '2026-12-16T09:51:35Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决编码代理生成游戏内容时设计意图丢失的问题，痛点具体，且已有可安装的规则包作为交付。
+    evidence_ids:
+    - ev-78cf7a4814e42ddf
+    - ev-e3887c85b26de085
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 197 增至 223，显示关注，但没有用户反馈或案例证明设计师持续采用。
+    evidence_ids:
+    - ev-78cf7a4814e42ddf
+    - ev-e3887c85b26de085
+  - gate: model
+    status: insufficient
+    reason: 开源免费，未披露付费路径；可能由工作室为定制规则或评审服务付费，这是判断而非事实。
+    evidence_ids:
+    - ev-e3887c85b26de085
+  - gate: truth
+    status: insufficient
+    reason: 规则包能否稳定改善代理产出、是否需人工复核，公开材料未给出可核对结果。
+    evidence_ids:
+    - ev-78cf7a4814e42ddf
+  next_validation: 收集仓库 issue、讨论或使用案例，核验安装后代理产出与人工复核的具体结果。
+  market: ''
+  job: 独立游戏设计师在让编码代理生成玩法、关卡或系统代码时，需要把游戏设计原则带进代理的生成与检查过程，避免产出只可运行却缺乏体验设计的方案。
+  job_en: Indie game designers need game-design principles carried into coding agents' generation and
+    review of gameplay, levels or systems, so output is not merely runnable but experience-driven.
+  pain: 编码代理默认按通用软件逻辑生成内容，设计师往往要反复口头纠正或事后手改，设计意图容易在代码生成中丢失。
+  pain_en: Coding agents default to generic software logic, forcing designers to repeatedly correct them
+    or hand-edit output, so design intent is easily lost during code generation.
+  current_alternative: 设计师在提示词里临时粘贴设计原则、依赖个人评审，或直接手写和修改代码。
+  current_alternative_en: Designers paste design principles into prompts ad hoc, rely on personal review,
+    or hand-write and edit code directly.
+  usage_reason: 推断：相较每次在提示词里重述原则，安装后的规则包让代理在生成和检查时直接套用同一套设计约束，减少设计师逐条纠正的步骤；重视玩法体验的独立团队更可能选择它。
+  usage_reason_en: 'Inference: compared with restating principles in every prompt, the installed rule
+    pack applies one set of design constraints during generation and review, reducing step-by-step corrections;
+    indie teams prioritizing gameplay experience are more likely to choose it.'

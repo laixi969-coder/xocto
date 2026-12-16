@@ -1,49 +1,50 @@
 ---
 slug: muse-by-meta
-name: Meta Muse
+name: Muse
 builder: Meta
 category: 通用助手
-summary_zh: 中小企业主与即时通讯用户在 Messenger 或后台处理营销与运营事务时使用；系统读取 Shopify、HubSpot 等工具数据并执行跨应用任务，在后台持续运行并在用户返回时提供待审批动作与执行摘要，由人工确认推进。
-inspiration: 趋势：大厂通用助手正借由即时通讯网络与主流 SaaS 深度集成下沉至企业业务流。切入：中小团队切忌硬拼通用入口，应针对特定海外本地会计或合规软件提供高权限、审计严密的垂直代理方案。
-summary_en: Small business owners and Messenger users open Muse to automate marketing and customer tasks;
-  it ingests data from tools like Shopify and HubSpot, executes background workflows, and presents pending
-  actions for human approval upon return.
-inspiration_en: 'Trend: Big tech AI assistants are penetrating SMB operations via messaging distribution
-  and SaaS integrations. Entry point: Avoid competing on general access; focus on specialized, audit-ready
-  vertical agents for local accounting or compliance workflows.'
+summary_zh: 印度 iOS 用户在筹备聚会、婚礼季购物或周末出行时打开 Muse，把原本要在多个应用间比价、查选项、下单的日常任务交给它；Muse 接入 UPI 和约 20 个消费零售品牌，可代为执行预订、下单等动作，并在用户监督下完成，最终交付的是已办成的服务或行程。
+inspiration: 趋势：大厂把个人助手从聊天推进到接入支付与品牌履约的“代办”层，竞争点从模型转向本地支付、商户接入和信任边界。切入：不与 Meta 正面抢通用入口，可从印度中小商户的接入与履约工具、或垂直品类（婚礼采购、本地杂货）的代办服务切入，按成交或履约收费。
+summary_en: Indian iOS users open Muse when preparing a dinner party, wedding-season shopping or a weekend
+  trip, handing over the cross-app price checks, option sorting and ordering they used to do by hand;
+  Muse connects to UPI and nearly 20 consumer and retail brands to execute bookings and orders under user
+  oversight, delivering a completed service or itinerary.
+inspiration_en: 'Trend: big platforms are pushing personal assistants from chat into an execution layer
+  tied to payments and brand fulfillment, so competition shifts to local payment rails, merchant onboarding
+  and trust boundaries. Entry: avoid a head-on general entry point; target onboarding and fulfillment
+  tooling for Indian small merchants, or vertical concierge services such as wedding procurement or local
+  groceries, charging per transaction or fulfillment.'
 priority_review: true
 project_type: new_application
 industries:
-- 通用业务
-- 跨境电商
 - 零售
+- 食品杂货
+- 旅行
+- 娱乐
 industries_en:
-- General Business
-- Cross-border E-commerce
 - Retail
+- Grocery
+- Travel
+- Entertainment
 jobs:
-- 中小企业主
-- 客服人员
-- 运营专员
+- 消费者在筹备聚会、婚礼季购物或周末出行时，把跨应用比价、查选项和下单的琐事交给助手完成
+- 消费者在需要发邮件或预订行程时，让助手代为执行并保留人工确认
 jobs_en:
-- Small Business Owners
-- Customer Support Agents
-- Operations Specialists
+- Consumers preparing a dinner party, wedding-season shopping or a weekend trip hand cross-app price checks,
+  option sorting and ordering to the assistant
+- Consumers sending an email or booking travel let the assistant execute the steps while keeping human
+  oversight
 regions:
-- 全球
-- 亚太
-- 北美
+- 印度
 regions_en:
-- Global
-- Asia-Pacific
-- North America
+- India
 open_source: false
 url: https://muse.ai/
 canonical_url: https://muse.ai
 summary: Your personal AI agent that gets things done
 first_seen: '2026-09-10T05:13:24Z'
 last_seen: '2026-12-16T09:52:14Z'
-status: pending_filter
+status: queued
 sources:
 - producthunt
 - marketfeeds
@@ -787,7 +788,7 @@ sightings:
   kind: news
 ---
 
-# Meta Muse
+# Muse
 
 Your personal AI agent that gets things done
 

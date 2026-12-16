@@ -21,7 +21,7 @@ canonical_url: https://wallofdecks.com
 summary: a public library of pre-seed and seed pitch decks
 first_seen: '2026-12-15T16:02:15Z'
 last_seen: '2026-12-15T16:02:15Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

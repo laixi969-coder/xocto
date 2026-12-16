@@ -1,0 +1,44 @@
+- id: req-initial-claude-jailbreak-2026-12-16
+  project_slug: claude-jailbreak
+  level: initial
+  reviewed_at: '2026-12-16T09:51:35Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决安全工程师上线前缺少集中测试材料的问题，痛点具体，但交付物是否可运行尚不明确。
+    evidence_ids:
+    - ev-ba837ad713208638
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星数从44增至60，说明有开发者关注，但没有用户反馈或采用案例证明它进入实际测试流程。
+    evidence_ids:
+    - ev-ba837ad713208638
+    - ev-b16eedb1e7e611a1
+    - ev-7ff7cbb66ea8de7e
+  - gate: model
+    status: insufficient
+    reason: 公开材料未说明付费方、定价或服务方式，安全团队是否愿意为指南或工具付费尚不清楚。
+    evidence_ids:
+    - ev-ba837ad713208638
+  - gate: truth
+    status: insufficient
+    reason: 指南自称教育用途，但未说明是否提供可复现的测试用例或防护验证结果，交付确定性无法核对。
+    evidence_ids:
+    - ev-ba837ad713208638
+  next_validation: 查看该仓库的 README 与 issue，确认是否提供可运行的越狱或提示注入测试用例及防护验证结果。
+  market: ''
+  job: 安全工程师在把大模型应用交付上线前，需要整理越狱与提示注入的测试用例，并写出防护说明供团队评审。
+  job_en: Before shipping an LLM application, security engineers need to assemble jailbreak and prompt-injection
+    test cases and write mitigation notes for team review.
+  pain: 这类测试材料分散在论文、博客和零散仓库里，工程师要自己拼凑，容易漏掉常见攻击面。
+  pain_en: Such testing material is scattered across papers, blogs and ad-hoc repositories, so engineers
+    must assemble it themselves and risk missing common attack surfaces.
+  current_alternative: 工程师通常自行搜索论文与博客、手写测试提示词，或依赖模型厂商的安全文档。
+  current_alternative_en: Engineers typically search papers and blogs themselves, hand-write test prompts,
+    or rely on model vendors' safety documentation.
+  usage_reason: 推断：该指南把越狱、提示注入与红队测试的说明集中到一处，工程师可少做一轮资料搜集，直接据此起草测试用例；但材料未说明是否提供可运行工具，因此选择动机仍属推断。
+  usage_reason_en: 'Inference: the guide consolidates jailbreak, prompt-injection and red-team material
+    in one place, letting engineers skip a round of searching and draft test cases directly; the material
+    does not state whether runnable tooling is provided, so the motivation remains inferred.'

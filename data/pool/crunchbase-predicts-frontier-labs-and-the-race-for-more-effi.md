@@ -32,7 +32,7 @@ summary: Frontier AI labs and startups working on AI infrastructure and physical
   product development, as well as leading industries
 first_seen: '2026-12-15T16:02:57Z'
 last_seen: '2026-12-15T16:02:57Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

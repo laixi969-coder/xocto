@@ -1,0 +1,49 @@
+- id: req-initial-textgrain-2026-12-16
+  project_slug: textgrain
+  level: initial
+  reviewed_at: '2026-12-16T09:51:35Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决模型生成文本来源难核验的问题，痛点在于平台审核和机构合规缺少可复现的技术标记；参考实现已给出嵌入与检测的基本路径。
+    evidence_ids:
+    - ev-79eba6de831448fa
+    - ev-dbe4a7bd9c5ea2c6
+  - gate: consensus
+    status: insufficient
+    reason: 仓库关注度从 3 星升至约 52 星，说明有开发者关注，但没有平台采用、客户案例或持续使用证据，不能证明共识已形成。
+    evidence_ids:
+    - ev-79eba6de831448fa
+    - ev-dbe4a7bd9c5ea2c6
+  - gate: model
+    status: insufficient
+    reason: 公开材料未说明谁付费、按什么计价或由哪类机构采购；可能的买方是内容平台、模型部署方和合规机构，但这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-79eba6de831448fa
+  - gate: truth
+    status: insufficient
+    reason: 参考实现能否在真实生成流程中稳定嵌入、检测误判率如何、是否跨模型兼容，公开材料均未给出；交付确定性尚未核验。
+    evidence_ids:
+    - ev-79eba6de831448fa
+    - ev-dbe4a7bd9c5ea2c6
+  next_validation: 收集 textGrain 仓库的 README、issue 或讨论，确认检测流程、误判率、跨模型兼容性及是否有平台或机构部署案例。
+  market: ''
+  job: 内容平台审核人员和模型部署团队需要在模型生成文本时嵌入可检测的来源标记，并在发布或审核环节判断文本是否带有该标记。
+  job_en: Content-platform reviewers and model deployment teams need to embed a detectable provenance
+    mark when models generate text, and determine during publishing or review whether text carries that
+    mark.
+  pain: 模型生成文本与人工文本难以区分，平台和机构缺少可复现的技术手段核验来源；仅靠人工判断或事后声明，无法在审核环节稳定识别。
+  pain_en: Model-generated and human-written text are hard to distinguish, and platforms and institutions
+    lack a reproducible technical way to verify provenance; manual judgment or after-the-fact declarations
+    cannot reliably identify it during review.
+  current_alternative: 当前替代包括平台人工审核、发布方自我声明、第三方 AI 文本检测器，以及各模型厂商各自的水印方案；这些方式在可复现性和跨模型核验上存在缺口。
+  current_alternative_en: Current alternatives include manual platform review, publisher self-declarations,
+    third-party AI-text detectors and vendor-specific watermarking schemes; these leave gaps in reproducibility
+    and cross-model verification.
+  usage_reason: 推断：相较人工审核或事后声明，textGrain 在生成阶段按熵校准嵌入水印，使下游可以用检测程序核验来源，减少审核人员逐篇判断的负担；内容平台和模型部署方在需要可审计来源标记时会选择它。
+  usage_reason_en: 'Inference: compared with manual review or after-the-fact declarations, textGrain embeds
+    an entropy-calibrated watermark during generation so downstream detection can verify provenance, reducing
+    reviewers'' per-document judgment burden; content platforms and model deployers would choose it when
+    auditable provenance marks are required.'

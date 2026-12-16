@@ -1,0 +1,42 @@
+- id: req-initial-a-more-helpful-creative-agent-in-google-flow-2026-12-16
+  project_slug: a-more-helpful-creative-agent-in-google-flow
+  level: initial
+  reviewed_at: '2026-12-16T09:52:07Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多镜头视频逐镜头生成与人工拼接耗时的问题，痛点具体且对应旧流程。
+    evidence_ids:
+    - ev-9b5740e1789b5233
+  - gate: consensus
+    status: insufficient
+    reason: 仅有官方预览公告，未见用户评价、采用规模或持续使用证据。
+    evidence_ids:
+    - ev-9b5740e1789b5233
+  - gate: model
+    status: supported
+    reason: 面向 AI Ultra 订阅用户开放，付费路径明确，但具体计价与用量限制未披露。
+    evidence_ids:
+    - ev-9b5740e1789b5233
+  - gate: truth
+    status: insufficient
+    reason: 处于实验性预览，成片质量、镜头一致性与人工确认环节均未披露。
+    evidence_ids:
+    - ev-9b5740e1789b5233
+  next_validation: 收集 Google Flow 官方帮助文档或定价页，确认创意智能体的可用范围、成片质量与 AI Ultra 订阅的计价方式。
+  market: ''
+  job: 广告或内容团队的创意人员，在拿到创意简报后，处理分镜与镜头素材，产出多镜头视频。
+  job_en: Creative staff at ad or content teams who, after receiving a brief, handle storyboards and shot
+    assets to produce multi-shot videos.
+  pain: 多镜头视频需要逐镜头生成、拼接与调整，人工串联各步骤耗时，且镜头间一致性难保证。
+  pain_en: Multi-shot videos require generating, stitching and adjusting each shot; manual chaining is
+    time-consuming and consistency across shots is hard to maintain.
+  current_alternative: 使用单镜头视频生成工具逐个出片，再由人工剪辑拼接。
+  current_alternative_en: Using single-shot video generation tools shot by shot, then manually editing
+    and stitching them together.
+  usage_reason: 推断：创意智能体在同一工作区按简报直接产出多镜头视频，省去逐镜头生成与人工拼接的步骤，适合需要快速出片的广告与内容团队。
+  usage_reason_en: 'Inference: the creative agent produces a multi-shot video directly from a brief in
+    one workspace, removing shot-by-shot generation and manual stitching, which suits ad and content teams
+    needing fast output.'

@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMickFVX3lxTE9RS29JR3JOejM3
 summary: 叩响1000万扇用户门！00后钢琴演奏员谭楷晒Leader懒人AI生活 手机新浪网
 first_seen: '2026-12-16T09:52:14Z'
 last_seen: '2026-12-16T09:52:14Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -1,6 +1,6 @@
 ---
 slug: telit-cinterion-opens-us-manufacturing-operation-in-pennsylv
-name: Telit Cinterion Opens U.S. Manufacturing Operation in Pennsylvania to Strengthen Domestic IoT Production
+name: Telit Cinterion
 builder: ''
 category: ''
 summary_zh: ''
@@ -22,7 +22,7 @@ summary: Telit Cinterion Opens U.S. Manufacturing Operation in Pennsylvania to S
   Production The Fast Mode
 first_seen: '2026-12-15T16:03:05Z'
 last_seen: '2026-12-15T16:03:05Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -33,7 +33,7 @@ sightings:
   kind: news
 ---
 
-# Telit Cinterion Opens U.S. Manufacturing Operation in Pennsylvania to Strengthen Domestic IoT Production
+# Telit Cinterion
 
 Telit Cinterion Opens U.S. Manufacturing Operation in Pennsylvania to Strengthen Domestic IoT Production The Fast Mode
 

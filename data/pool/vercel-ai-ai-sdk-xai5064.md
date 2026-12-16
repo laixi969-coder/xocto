@@ -1,6 +1,6 @@
 ---
 slug: vercel-ai-ai-sdk-xai5064
-name: 'vercel/ai: @ai-sdk/xai@5.0.64'
+name: '@ai-sdk/xai'
 builder: vercel
 category: ''
 summary_zh: ''
@@ -24,7 +24,7 @@ summary: '### Patch Changes
   - 3dfe5a9: remove retired grok model ids and add grok-imagine-video-1.5-lite'
 first_seen: '2026-12-16T09:51:35Z'
 last_seen: '2026-12-16T09:51:35Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:
@@ -36,7 +36,7 @@ sightings:
   kind: news
 ---
 
-# vercel/ai: @ai-sdk/xai@5.0.64
+# @ai-sdk/xai
 
 ### Patch Changes
 

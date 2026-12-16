@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE92LUh5N083UC1D
 summary: Chatbots Will Trigger a Custom Manufacturing Boom | Jim Belosic｜MTS finance.biggo.com
 first_seen: '2026-12-15T16:03:05Z'
 last_seen: '2026-12-15T16:03:05Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

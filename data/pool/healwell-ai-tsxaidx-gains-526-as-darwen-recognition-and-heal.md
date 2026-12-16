@@ -23,7 +23,7 @@ summary: HEALWELL AI (TSX:AIDX) Gains 5.26% as DARWEN Recognition and Healthcare
   Investor Sentiment kalkine.ca
 first_seen: '2026-09-01T07:42:00Z'
 last_seen: '2026-09-01T14:56:33Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

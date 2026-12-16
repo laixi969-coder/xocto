@@ -27,7 +27,7 @@ summary: Lyria 4, the latest version of Google's music-making AI , will start wi
   that preserve exact vocals while repla … Read the full story at The Verge.
 first_seen: '2026-12-16T09:52:07Z'
 last_seen: '2026-12-16T09:52:07Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

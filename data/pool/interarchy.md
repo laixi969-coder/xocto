@@ -21,7 +21,7 @@ canonical_url: https://producthunt.com/products/interarchy
 summary: The fastest, most modern file transfer app on the Mac
 first_seen: '2026-12-15T16:02:15Z'
 last_seen: '2026-12-15T16:02:15Z'
-status: pending_filter
+status: rejected
 sources:
 - producthunt
 sightings:

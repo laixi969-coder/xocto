@@ -1,0 +1,42 @@
+- id: req-initial-beat-2026-12-16
+  project_slug: beat
+  level: initial
+  reviewed_at: '2026-12-16T09:52:14Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决待办清单只记录不执行、用户仍需逐项手动处理的需求，痛点是任务堆积与重复操作，结构上成立。
+    evidence_ids:
+    - ev-2890d4c54cc3ca42
+  - gate: consensus
+    status: insufficient
+    reason: 仅有少量社区讨论，没有用户反馈或持续使用证据，场景共识尚未形成。
+    evidence_ids:
+    - ev-2890d4c54cc3ca42
+  - gate: model
+    status: insufficient
+    reason: 未披露定价或付费路径；判断可能按任务量或订阅向个人与小团队收费，但这是推断。
+    evidence_ids:
+    - ev-2890d4c54cc3ca42
+  - gate: truth
+    status: insufficient
+    reason: 自动完成任务涉及权限与结果可靠性，项目未说明可执行任务范围与人工确认边界。
+    evidence_ids:
+    - ev-2890d4c54cc3ca42
+  next_validation: 收集 Beat 官网的定价页与功能说明，核验其可自动执行的任务类型、交付方式及是否有人工确认环节。
+  market: ''
+  job: 个人或小团队在整理待办清单时，希望把写下的任务直接完成，而不是逐项手动处理。
+  job_en: Individuals or small teams organizing to-dos want written tasks completed directly rather than
+    handled item by item by hand.
+  pain: 待办清单只记录任务，用户仍需自己逐项执行，任务堆积后容易拖延或遗漏。
+  pain_en: To-do lists only record tasks; users still execute each item themselves, and backlogs lead
+    to procrastination or omissions.
+  current_alternative: 目前多用普通待办应用记录任务，再手动执行，或借助通用 AI 助手逐条处理。
+  current_alternative_en: Today people mostly record tasks in ordinary to-do apps and execute them manually,
+    or use general AI assistants item by item.
+  usage_reason: 推断：相较只记录任务的待办应用，Beat 直接对任务执行动作并返回结果，省去用户逐项手动处理这一步，因此对任务重复、希望减少手动操作的个人或小团队有吸引力；实际可执行范围未核验。
+  usage_reason_en: 'Inference: compared with to-do apps that only record tasks, Beat acts on tasks and
+    returns results, removing the step of handling each item manually, which appeals to individuals or
+    small teams with repetitive tasks; the actual execution scope is unverified.'

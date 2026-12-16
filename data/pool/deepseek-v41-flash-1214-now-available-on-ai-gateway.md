@@ -1,11 +1,12 @@
 ---
 slug: deepseek-v41-flash-1214-now-available-on-ai-gateway
-name: DeepSeek V4.1 Flash 1214 now available on AI Gateway
+name: DeepSeek V4.1 Flash 1214
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: 模型分发渠道新增 DeepSeek V4.1 Flash 1214 的调用入口，属于基础模型供给变化，不构成独立产品。
 inspiration: ''
-summary_en: ''
+summary_en: A model distribution channel added a call entry for DeepSeek V4.1 Flash 1214, a foundation-model
+  supply change rather than a standalone product.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -21,7 +22,7 @@ canonical_url: https://vercel.com/changelog/deepseek-v4-1-flash-1214-now-availab
 summary: ''
 first_seen: '2026-12-15T16:02:57Z'
 last_seen: '2026-12-15T16:02:57Z'
-status: pending_filter
+status: market_context
 sources:
 - officialfeeds
 sightings:
@@ -32,7 +33,7 @@ sightings:
   kind: news
 ---
 
-# DeepSeek V4.1 Flash 1214 now available on AI Gateway
+# DeepSeek V4.1 Flash 1214
 
 _（源没给简介）_
 

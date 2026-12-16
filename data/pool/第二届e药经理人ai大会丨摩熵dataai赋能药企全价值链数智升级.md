@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiV0FVX3lxTE1IV2pWb0pKUjU3
 summary: 第二届E药经理人AI大会丨摩熵DATA+AI赋能药企全价值链数智升级 摩熵医药
 first_seen: '2026-12-15T16:03:05Z'
 last_seen: '2026-12-15T16:03:05Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -1,6 +1,6 @@
 ---
 slug: ai早报-苹果apple智能现已面向中国用户推出openai推出电脑交互界面skydive支持语音实时操控电脑
-name: AI早报 | 苹果：Apple智能现已面向中国用户推出；OpenAI推出电脑交互界面Skydive，支持语音实时操控电脑
+name: Apple Intelligence
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiWEFVX3lxTE9pRXE4S3YxUmF5
 summary: AI早报 | 苹果：Apple智能现已面向中国用户推出；OpenAI推出电脑交互界面Skydive，支持语音实时操控电脑 Jiemian.com
 first_seen: '2026-12-16T09:52:14Z'
 last_seen: '2026-12-16T09:52:14Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# AI早报 | 苹果：Apple智能现已面向中国用户推出；OpenAI推出电脑交互界面Skydive，支持语音实时操控电脑
+# Apple Intelligence
 
 AI早报 | 苹果：Apple智能现已面向中国用户推出；OpenAI推出电脑交互界面Skydive，支持语音实时操控电脑 Jiemian.com
 

@@ -21,7 +21,7 @@ canonical_url: https://tamersalama.github.io/annotated-listening/antar
 summary: A score-synced annotated listening guide for classical music
 first_seen: '2026-12-16T09:51:31Z'
 last_seen: '2026-12-16T09:51:31Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

@@ -1,0 +1,42 @@
+- id: req-initial-agent-max-by-animaker-2026-12-16
+  project_slug: agent-max-by-animaker
+  level: initial
+  reviewed_at: '2026-12-15T16:02:15Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决动画视频制作中的多环节协作，但材料只有定位描述，无法确认具体任务和交付。
+    evidence_ids:
+    - ev-dded5bd8c253b0a3
+  - gate: consensus
+    status: insufficient
+    reason: 没有用户反馈、客户案例或采用数据，无法判断团队是否愿意使用。
+    evidence_ids:
+    - ev-dded5bd8c253b0a3
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、计费单位或买方，商业路径无法判断。
+    evidence_ids:
+    - ev-dded5bd8c253b0a3
+  - gate: truth
+    status: insufficient
+    reason: 未说明成片质量、版权素材、人工审核和修改边界，交付确定性无法核验。
+    evidence_ids:
+    - ev-dded5bd8c253b0a3
+  next_validation: 收集 Agent Max 官方产品页中的输入输出示例、定价和成片审核流程。
+  market: ''
+  job: 营销或内容团队在制作动画视频时，把脚本、素材或分镜交给代理，完成剪辑并取得可编辑成片。
+  job_en: Marketing or content teams give scripts, assets or storyboards to an agent during animated-video
+    production, complete editing and obtain an editable final video.
+  pain: 动画视频制作涉及脚本、素材、分镜和剪辑多个环节，团队需要在工具间切换并反复修改；材料未说明代理具体减少哪一步。
+  pain_en: Animated-video production spans scripts, assets, storyboards and editing, requiring teams to
+    switch tools and revise repeatedly; the material does not say which step the agent reduces.
+  current_alternative: 使用动画制作软件、模板工具或外包制作团队完成视频。
+  current_alternative_en: Using animation software, template tools or outsourced production teams to complete
+    videos.
+  usage_reason: 推断：若代理能把脚本和素材直接转成可编辑成片，团队可减少跨工具拼接和初剪；当前材料未证明输入、动作与交付闭环。
+  usage_reason_en: 'Inference: if the agent turns scripts and assets directly into an editable final video,
+    teams could reduce cross-tool assembly and first-cut work; current material does not show the input-action-delivery
+    loop.'

@@ -1,0 +1,43 @@
+- id: req-initial-sakana-code-2026-12-16
+  project_slug: sakana-code
+  level: initial
+  reviewed_at: '2026-12-15T16:02:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它试图解决工程师把需求或缺陷转化为代码变更的任务，旧做法是通用编码助手或手工编写，痛点明确。
+    evidence_ids:
+    - ev-08fcc1c7c4824ac9
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品发布页的一句话描述，没有用户反馈、采用数据或客户案例。
+    evidence_ids:
+    - ev-08fcc1c7c4824ac9
+  - gate: model
+    status: insufficient
+    reason: 未披露定价或付费路径；可能随模型订阅或按席位收费，但这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-08fcc1c7c4824ac9
+  - gate: truth
+    status: insufficient
+    reason: 未说明代码变更的审查方式、测试验证和人工确认边界，确定性交付无法核验。
+    evidence_ids:
+    - ev-08fcc1c7c4824ac9
+  next_validation: 收集 Sakana Code 的官方产品页或文档，核验其输入方式、支持的代码库、定价与交付形式。
+  market: ''
+  job: 软件工程师在修改代码库时，需要把需求或缺陷描述转化为可审查的代码变更。
+  job_en: While modifying a codebase, software engineers need to turn a requirement or bug description
+    into reviewable code changes.
+  pain: 手工编写和修改代码耗时，跨文件改动容易遗漏上下文，工程师需要反复检查。
+  pain_en: Writing and editing code by hand is time-consuming, cross-file changes easily miss context,
+    and engineers must repeatedly review.
+  current_alternative: 通用编码助手、IDE 内置补全，或工程师手工编写代码。
+  current_alternative_en: General coding assistants, IDE built-in completion, or engineers writing code
+    by hand.
+  usage_reason: 推断：相较通用编码助手，Sakana Code 针对 Sakana Fugu Max 做适配，可能减少工程师在模型与开发环境之间切换和调参的步骤；但公开材料未说明具体动作或可核对结果，选择理由仍不充分。
+  usage_reason_en: 'Inference: compared with general coding assistants, Sakana Code is adapted for Sakana
+    Fugu Max and may reduce steps spent switching between models and the development environment; however,
+    public materials do not describe the specific action or verifiable result, so the reason to choose
+    it remains weak.'

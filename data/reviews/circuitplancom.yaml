@@ -1,0 +1,44 @@
+- id: req-initial-circuitplancom-2026-12-16
+  project_slug: circuitplancom
+  level: initial
+  reviewed_at: '2026-12-16T09:51:35Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决从电路原理图到面包板接线的转换需求，旧流程需人工对照引脚和连线，结构上成立。
+    evidence_ids:
+    - ev-617ffe35315b2acd
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库星标从254增至306，说明有开发者关注，但没有学生或原型制作者采用、完成搭建或重复使用证据。
+    evidence_ids:
+    - ev-617ffe35315b2acd
+    - ev-ed8e4a1f3cf46f09
+  - gate: model
+    status: insufficient
+    reason: 未披露定价或付费路径；可能由教学实验室或硬件团队按课程、项目付费，但这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-617ffe35315b2acd
+  - gate: truth
+    status: insufficient
+    reason: 原理图识别范围、步骤准确性及错误接线风险均未在公开材料中核验，人工复核边界不明。
+    evidence_ids:
+    - ev-617ffe35315b2acd
+  next_validation: 收集项目仓库中的 issue、讨论或示例，核验原理图识别准确率、面包板步骤正确性与错误接线处理方式。
+  market: ''
+  job: 电子工程学生或硬件原型制作者在拿到电路原理图后，需要把它转成面包板上的逐步接线动作，以完成实物搭建。
+  job_en: Electronics students or hardware prototypers with a circuit schematic need to convert it into
+    step-by-step breadboard wiring actions to complete a physical build.
+  pain: 从原理图到面包板接线需要人工对照引脚、元件和连线，初学者容易接错，排查错误也耗时。
+  pain_en: Moving from a schematic to breadboard wiring requires manually matching pins, components, and
+    connections; beginners often miswire, and troubleshooting is time-consuming.
+  current_alternative: 用户通常对照原理图手工接线，或查阅教程、视频和面包板布局图。
+  current_alternative_en: Users typically wire by hand while reading the schematic, or consult tutorials,
+    videos, and breadboard layout diagrams.
+  usage_reason: 推断：相较对照图纸手工推演接线，它直接识别原理图并给出逐步搭建指导，减少引脚对照和布局规划步骤；电子工程学生和硬件原型制作者在缺少现成教程时会选择它，但识别准确性尚未核验。
+  usage_reason_en: 'Inference: compared with manually tracing connections from a drawing, it recognizes
+    the schematic and provides step-by-step build guidance, reducing pin-matching and layout planning;
+    electronics students and hardware prototypers without an existing tutorial would choose it, though
+    recognition accuracy is unverified.'

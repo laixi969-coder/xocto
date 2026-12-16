@@ -21,7 +21,7 @@ canonical_url: https://petros-papatheodorou.dev/writing/nak/introducing-nak
 summary: the web rebuilt as sandboxed RISC-V apps over QUIC
 first_seen: '2026-12-16T09:51:31Z'
 last_seen: '2026-12-16T09:51:31Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

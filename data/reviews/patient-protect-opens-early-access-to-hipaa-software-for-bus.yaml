@@ -1,0 +1,42 @@
+- id: req-initial-patient-protect-opens-early-access-to-hipaa-software-for-bus-2026-12-16
+  project_slug: patient-protect-opens-early-access-to-hipaa-software-for-bus
+  level: initial
+  reviewed_at: '2026-12-16T09:52:14Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决医疗业务关联方在合同与审计场景下核对 HIPAA 义务并留痕的需求，人工审阅耗时且易漏。
+    evidence_ids:
+    - ev-1aee19dde13e2a53
+  - gate: consensus
+    status: insufficient
+    reason: 仅有早期访问公告，缺少客户案例或使用反馈，尚不能判断采用意愿。
+    evidence_ids:
+    - ev-1aee19dde13e2a53
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与付费路径，买方可能是业务关联方自身，属推断。
+    evidence_ids:
+    - ev-1aee19dde13e2a53
+  - gate: truth
+    status: insufficient
+    reason: 公告未说明 AI 具体动作与交付形式，合规结论是否需人工确认仍未知。
+    evidence_ids:
+    - ev-1aee19dde13e2a53
+  next_validation: 收集 Patient Protect 官方产品页或定价页，确认其 HIPAA 评估的具体输入、AI 动作与交付形式。
+  market: ''
+  job: 医疗业务关联方的合规负责人在签署患者数据相关合同或接受审计时，需要评估 HIPAA 义务并留存可核查记录。
+  job_en: Compliance leads at healthcare business associates need to assess HIPAA obligations and keep
+    verifiable records when signing patient-data contracts or facing audits.
+  pain: HIPAA 要求分散在合同、政策和审计材料中，人工逐项核对耗时且容易遗漏。
+  pain_en: HIPAA requirements are scattered across contracts, policies and audit materials, making manual
+    checks slow and error-prone.
+  current_alternative: 目前多由合规人员或外部律所手工审阅文件并整理记录。
+  current_alternative_en: Today compliance staff or outside law firms manually review documents and compile
+    records.
+  usage_reason: 推断：软件把分散材料集中到一次评估流程中并生成留痕，减少人工逐项比对与整理记录的步骤，适合缺少专职合规团队的中小业务关联方。
+  usage_reason_en: 'Inference: the software consolidates scattered materials into one assessment flow
+    and produces records, cutting manual cross-checking and record-keeping for small business associates
+    without dedicated compliance teams.'

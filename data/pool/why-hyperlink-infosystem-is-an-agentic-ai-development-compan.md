@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMizwFBVV95cUxQQmJuUHYtZ0hD
 summary: Why Hyperlink InfoSystem Is an Agentic AI Development Company to Watch in 2027 PR Newswire
 first_seen: '2026-12-15T16:03:05Z'
 last_seen: '2026-12-15T16:03:05Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

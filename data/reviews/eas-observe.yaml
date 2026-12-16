@@ -1,0 +1,41 @@
+- id: req-initial-eas-observe-2026-12-16
+  project_slug: eas-observe
+  level: initial
+  reviewed_at: '2026-09-01T14:55:58Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决 Expo 和 React Native 应用上线后的性能排查问题，但材料未说明具体痛点、旧流程与交付结果，价值结构无法确认。
+    evidence_ids:
+    - ev-fb979112bc0e0bdd
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：材料没有用户反馈、客户案例或采用数据，无法判断共识卡在哪一环。
+    evidence_ids:
+    - ev-fb979112bc0e0bdd
+  - gate: model
+    status: insufficient
+    reason: 未进入：材料未说明买方、定价或收费方式，无法判断钱可能来自哪一方。
+    evidence_ids:
+    - ev-fb979112bc0e0bdd
+  - gate: truth
+    status: insufficient
+    reason: 未进入：材料未说明 AI 具体动作、人工边界与交付确定性，无法核对承诺能否兑现。
+    evidence_ids:
+    - ev-fb979112bc0e0bdd
+  next_validation: 收集 EAS Observe 官方产品页或定价页，确认其具体性能排查流程、AI 动作、收费方式与客户案例。
+  market: ''
+  job: 移动应用开发者在 Expo 或 React Native 应用上线后，需要处理性能数据并定位卡顿或崩溃问题。
+  job_en: Mobile app developers need to process performance data and locate lag or crash issues after
+    an Expo or React Native app launches.
+  pain: 材料未说明具体痛点；从定位推断，开发者需要从性能数据中定位问题，但缺少用户抱怨或旧流程描述。
+  pain_en: The material does not state a specific pain; the positioning suggests developers need to locate
+    issues from performance data, but there are no user complaints or old-workflow descriptions.
+  current_alternative: 材料未给出当前替代方式；可能包括通用性能监控平台或手工日志排查，但这是推断。
+  current_alternative_en: The material gives no current alternative; generic performance monitoring platforms
+    or manual log investigation are possible, but this is inference.
+  usage_reason: 材料只给出性能监控定位，无法说明相较旧做法减少了哪一步负担，也无法确认哪类用户会在什么情况下选择它。
+  usage_reason_en: The material only gives the performance monitoring positioning, so it cannot show which
+    step is reduced versus the old approach or which users would choose it in which situation.

@@ -1,0 +1,46 @@
+- id: req-initial-pq-envelope-intents-2026-12-16
+  project_slug: pq-envelope-intents
+  level: initial
+  reviewed_at: '2026-12-15T16:02:26Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 agent 自主交易缺少支出边界、出错可能超支的痛点，旧替代是人工监控或中心化风控，结构上成立。
+    evidence_ids:
+    - ev-7d2b9d0b31e586c8
+    - ev-5bf4da9a7b73555e
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库关注度，没有用户反馈或采用数据，无法判断开发者是否已形成使用共识。
+    evidence_ids:
+    - ev-7d2b9d0b31e586c8
+    - ev-5bf4da9a7b73555e
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露付费路径，买方可能是交易团队或协议方，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-7d2b9d0b31e586c8
+    - ev-5bf4da9a7b73555e
+  - gate: truth
+    status: insufficient
+    reason: 仅在本地 devnet 上测量，链上部署、安全审计与交付确定性均未说明。
+    evidence_ids:
+    - ev-7d2b9d0b31e586c8
+    - ev-5bf4da9a7b73555e
+  next_validation: 收集 pq-envelope-intents 仓库的部署文档或 issue 讨论，确认链上部署状态与安全审计情况。
+  market: ''
+  job: 开发者在让 AI 交易 agent 在 Starknet 上执行交易时，需要为 agent 设置可限制支出范围的账户与签名批次，以控制单次和累计花费。
+  job_en: Developers letting AI trading agents execute transactions on Starknet need to set up accounts
+    and signed batches that cap spending, to control per-transaction and cumulative outlay.
+  pain: agent 自主交易时缺少可核对的支出边界，一旦出错可能造成超出预期的资金损失。
+  pain_en: Autonomous trading agents lack checkable spending boundaries, so an error can cause larger-than-expected
+    financial loss.
+  current_alternative: 开发者通常依赖人工监控、单笔限额或中心化风控，难以在链上自动执行。
+  current_alternative_en: Developers typically rely on manual monitoring, per-transaction limits, or centralized
+    risk controls, which are hard to enforce automatically on-chain.
+  usage_reason: 推断：pq-envelope-intents 通过带支出上限的账户与签名批次，把限额约束写进链上执行环节，减少人工盯盘与事后追责这一步；实际部署效果仍待核验。
+  usage_reason_en: 'Inference: pq-envelope-intents embeds spending caps into on-chain execution via capped
+    accounts and signed batches, reducing manual monitoring and after-the-fact accountability; real deployment
+    results remain to be verified.'

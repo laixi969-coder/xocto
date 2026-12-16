@@ -1,0 +1,43 @@
+- id: req-initial-how-meesho-lets-ai-clear-low-risk-pull-requests-2026-12-16
+  project_slug: how-meesho-lets-ai-clear-low-risk-pull-requests
+  level: initial
+  reviewed_at: '2026-12-16T09:52:07Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决合并前审查拉取请求、找出已确认缺陷并分级转人工的需求，痛点在于人工审查量大且易漏检；交付是放行或转人工的结论。
+    evidence_ids:
+    - ev-78b0fb2ac7037a41
+  - gate: consensus
+    status: insufficient
+    reason: 仅有官方客户案例描述系统做法，未披露审查量、放行比例或工程师反馈，无法判断团队是否持续依赖。
+    evidence_ids:
+    - ev-78b0fb2ac7037a41
+  - gate: model
+    status: insufficient
+    reason: 材料未说明该内部系统是否对外收费或由谁付费，买方与定价路径未知。
+    evidence_ids:
+    - ev-78b0fb2ac7037a41
+  - gate: truth
+    status: insufficient
+    reason: 未披露误报率、漏检率及人工复核边界，无法核对自动放行低风险改动是否可靠。
+    evidence_ids:
+    - ev-78b0fb2ac7037a41
+  next_validation: 收集 Meesho 或 OpenAI 后续公开材料中关于该审查系统的放行比例、误报率或工程师使用反馈。
+  market: ''
+  job: 电商平台工程团队在合并代码前审查拉取请求，需要从改动中找出已确认的缺陷，并判断哪些高风险改动必须由人复核。
+  job_en: E-commerce platform engineering teams reviewing pull requests before merge need to find proven
+    bugs in the changes and decide which higher-risk changes require human review.
+  pain: 人工逐条审查大量日常小改动耗时，且审查者注意力有限，容易漏掉缺陷或让高风险改动被草率放行。
+  pain_en: Reviewing many small daily changes by hand is time-consuming, and limited reviewer attention
+    makes it easy to miss bugs or let higher-risk changes through carelessly.
+  current_alternative: 由工程师人工逐条阅读拉取请求并评论，或依赖静态检查与既有 CI 规则；这些方式难以判断语义层面的缺陷与风险等级。
+  current_alternative_en: Engineers read pull requests one by one and comment manually, or rely on static
+    checks and existing CI rules, which struggle to judge semantic bugs and risk levels.
+  usage_reason: 推断：相较人工逐条审查，系统先自动检查已确认缺陷并只把高风险改动转人工，可减少审查者在低风险改动上逐行阅读的负担，因此改动量大、审查积压的团队会在合并前选择它；实际放行准确率尚未公开。
+  usage_reason_en: 'Inference: compared with manual line-by-line review, the system first checks for proven
+    bugs and routes only higher-risk changes to humans, cutting the burden of reading low-risk changes
+    line by line, so teams with high change volume and review backlogs would choose it before merge; actual
+    clearance accuracy is not public.'

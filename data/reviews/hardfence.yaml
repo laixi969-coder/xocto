@@ -1,0 +1,42 @@
+- id: req-initial-hardfence-2026-12-16
+  project_slug: hardfence
+  level: initial
+  reviewed_at: '2026-12-16T09:51:35Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决编码代理接入多 MCP 服务器时的上下文成本与越权操作风险，痛点具体且现有替代是人工审查。
+    evidence_ids:
+    - ev-2230e582dce4b9c8
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 47 个星标，缺少用户反馈或团队采用案例，尚不能说明开发者已形成使用共识。
+    evidence_ids:
+    - ev-2230e582dce4b9c8
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露付费路径，买方可能是开发团队或 MCP 托管方，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-2230e582dce4b9c8
+  - gate: truth
+    status: insufficient
+    reason: 99.6% 的 token 降幅为项目自述，缺少独立复现和真实代理工作流中的交付结果。
+    evidence_ids:
+    - ev-2230e582dce4b9c8
+  next_validation: 收集仓库 issue 或讨论中开发者对护栏拦截与 token 压缩效果的实际反馈，或第三方复现其 50 服务器基准测试的结果。
+  market: ''
+  job: 开发团队在让编码代理调用多个 MCP 服务器时，需要压缩工具 schema 的上下文占用，并阻止代理执行越权或非原子编辑。
+  job_en: Development teams letting coding agents call multiple MCP servers need to shrink tool-schema
+    context usage and stop agents from making out-of-scope or non-atomic edits.
+  pain: MCP 服务器越多，工具 schema 占用的上下文越大，代理越容易误改文件或越权调用；目前多靠人工审查和事后回滚。
+  pain_en: More MCP servers mean larger tool-schema context and higher risk of unintended edits or out-of-scope
+    calls, currently handled by manual review and rollback.
+  current_alternative: 开发者手动精简 MCP 配置、限制代理权限，或在提交前人工审查 diff。
+  current_alternative_en: Developers manually trim MCP configs, restrict agent permissions, or review
+    diffs before committing.
+  usage_reason: 推断：相比人工审查，hardfence 在代理调用前以确定性规则拦截越权操作，并通过代理压缩 schema，减少上下文开销和事后回滚；需要审计代理行为的团队会因此选择它。
+  usage_reason_en: 'Inference: compared with manual review, hardfence blocks out-of-scope actions with
+    deterministic rules before the agent acts and compresses schemas through a proxy, reducing context
+    overhead and rollback; teams needing auditable agent behavior would choose it.'

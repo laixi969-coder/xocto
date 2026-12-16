@@ -1,0 +1,43 @@
+- id: req-initial-tempo-2026-12-16
+  project_slug: tempo
+  level: initial
+  reviewed_at: '2026-12-16T09:51:31Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决设计稿与生产代码脱节、改版靠人工比对转译的痛点，旧流程与不采用的后果可还原，属工作流推理。
+    evidence_ids:
+    - ev-6971c595c062bde1
+  - gate: consensus
+    status: insufficient
+    reason: 仅有一条产品页描述，没有用户评价、采用规模或社区讨论，无法判断设计师与工程师是否已形成共同使用意愿。
+    evidence_ids:
+    - ev-6971c595c062bde1
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、买方或收费方式，无法判断钱来自团队席位还是项目制，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-6971c595c062bde1
+  - gate: truth
+    status: insufficient
+    reason: 未说明 AI 具体接收什么、执行什么动作，也未说明人工确认边界与交付结果，承诺能否确定性交付尚不清楚。
+    evidence_ids:
+    - ev-6971c595c062bde1
+  next_validation: 收集 Tempo 官方产品页或文档，确认其读取与回写生产代码的具体动作、人工确认环节及定价页。
+  market: ''
+  job: 产品设计师与前端工程师在界面改版时，需要把设计稿与线上生产代码对齐，并确认最终交付的界面与代码一致。
+  job_en: Product designers and frontend engineers aligning design mockups with live production code during
+    a UI redesign and confirming the delivered interface matches the code.
+  pain: 设计稿与生产代码分处两套工具，改版时靠人工比对和转译，容易出现设计已改而代码未同步的偏差。
+  pain_en: Mockups and production code live in two separate tools, so redesigns rely on manual comparison
+    and translation, and drift appears when the design changes but the code does not.
+  current_alternative: 设计工具导出标注或切图，再由前端手工还原，或用截图与代码评审逐项核对。
+  current_alternative_en: Design tools export specs or assets that frontend engineers rebuild by hand,
+    or teams check screenshots against code review item by item.
+  usage_reason: 推断：若 Tempo 能让设计画布直接读取并回写生产代码，团队可省去导出标注与手工还原这一步，因此设计系统成熟、改版频繁的团队会在需要保证设计与代码一致时选择它；公开材料尚未给出用户反馈或客户案例。
+  usage_reason_en: 'Inference: if Tempo lets the design canvas read and write back to production code
+    directly, teams can skip the export-spec and manual-rebuild step, so teams with mature design systems
+    and frequent redesigns would choose it when design-code consistency matters; public materials provide
+    no user feedback or customer cases yet.'

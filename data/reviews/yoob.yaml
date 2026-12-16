@@ -1,0 +1,42 @@
+- id: req-initial-yoob-2026-12-16
+  project_slug: yoob
+  level: initial
+  reviewed_at: '2026-12-15T16:02:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 Mac 用户在双手不便时难以操作键鼠的问题，旧替代是 Siri、快捷键或手动切换应用。
+    evidence_ids:
+    - ev-f2a8d4c5c1248dbc
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品发布页描述，缺少用户评价、采用规模或重复使用证据，无法判断需求共识。
+    evidence_ids:
+    - ev-f2a8d4c5c1248dbc
+  - gate: model
+    status: insufficient
+    reason: 材料未披露定价或付费方式，买方可能是个人 Mac 用户，但收入路径尚无公开证据。
+    evidence_ids:
+    - ev-f2a8d4c5c1248dbc
+  - gate: truth
+    status: insufficient
+    reason: 语音操作 Mac 的具体权限范围、可执行动作和人工确认边界未说明，交付确定性仍待核验。
+    evidence_ids:
+    - ev-f2a8d4c5c1248dbc
+  next_validation: 收集 Yoob 官网的定价页、功能说明与用户评价，核验其可执行的 Mac 操作范围、权限要求及付费方式。
+  market: ''
+  job: Mac 用户在双手被占用或不方便使用键鼠时，需要用语音让助手完成打开应用、操作文件等桌面任务。
+  job_en: Mac users whose hands are occupied or who cannot easily use keyboard and mouse need voice commands
+    to have an assistant open apps, handle files, and complete desktop tasks.
+  pain: 键鼠操作在双手忙碌、行动不便或需要多任务切换时成为负担，用户希望用语音直接驱动电脑。
+  pain_en: Keyboard and mouse become a burden when hands are busy, mobility is limited, or tasks require
+    switching; users want to drive the computer directly by voice.
+  current_alternative: 用户目前依赖 Siri、系统快捷键或手动切换应用来完成桌面操作。
+  current_alternative_en: Users currently rely on Siri, system shortcuts, or manually switching apps to
+    complete desktop operations.
+  usage_reason: 推断：相较 Siri 的有限指令或手动切换应用，Yoob 以实时虚拟形象接收语音并直接操作 Mac，减少键鼠步骤，适合双手被占用时仍需处理桌面任务的用户。
+  usage_reason_en: 'Inference: compared with Siri''s limited commands or manual app switching, Yoob takes
+    voice through a live avatar and directly operates the Mac, reducing keyboard and mouse steps for users
+    who still need to handle desktop tasks with busy hands.'

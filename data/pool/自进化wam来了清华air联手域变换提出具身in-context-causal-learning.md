@@ -21,7 +21,7 @@ canonical_url: https://qbitai.com/2026/09/482337.html
 summary: 参数冻结，能力暴涨
 first_seen: '2026-09-01T05:12:30Z'
 last_seen: '2026-09-01T14:56:29Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

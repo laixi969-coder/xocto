@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiVkFVX3lxTE1wTGNUeWFfcGFT
 summary: 产业智能体系列| Xometry：当“产业智能体”选择了一条更难的路——不做撮合，做履约- B2B 亿邦动力
 first_seen: '2026-12-15T16:03:05Z'
 last_seen: '2026-12-15T16:03:05Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -1,0 +1,42 @@
+- id: req-initial-pzip-2026-12-16
+  project_slug: pzip
+  level: initial
+  reviewed_at: '2026-12-15T16:02:15Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它解决抓包压缩后检索的负担，但公开材料只有一句定位，缺少具体流程与旧做法对比。
+    evidence_ids:
+    - ev-058ed56288bd9a31
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：仅有少量社区讨论，缺少用户评价或采用信号，无法判断安全团队是否认可。
+    evidence_ids:
+    - ev-058ed56288bd9a31
+  - gate: model
+    status: insufficient
+    reason: 未进入：开源项目未披露商业路径、买方或收费方式。
+    evidence_ids:
+    - ev-058ed56288bd9a31
+  - gate: truth
+    status: insufficient
+    reason: 未进入：缺少可复现实测，无法核验压缩态检索的准确性与性能。
+    evidence_ids:
+    - ev-058ed56288bd9a31
+  next_validation: 收集 Pzip 仓库文档或可复现实测，核验压缩态检索的准确性与性能，并查看 issue 中是否有安全分析场景的使用反馈。
+  market: ''
+  job: 安全分析人员在排查网络流量时，压缩并检索数据包以定位异常连接。
+  job_en: Security analysts investigating network traffic compress and search packet captures to locate
+    anomalous connections.
+  pain: 现有抓包文件体积大，通常需要先解压再检索，排查耗时；这是从产品定位推断的痛点，尚无用户反馈佐证。
+  pain_en: Packet captures are large and usually require decompression before searching, slowing investigation;
+    this pain is inferred from the product positioning, with no user feedback yet.
+  current_alternative: 使用抓包工具保存文件后解压，再用 grep 或专用分析工具检索。
+  current_alternative_en: Saving captures with packet tools, decompressing them, then searching with grep
+    or specialized analysis tools.
+  usage_reason: 推断：若 Pzip 能在压缩数据上直接检索，分析人员可省去解压和二次扫描的步骤，因此处理大流量抓包的安全团队会在排查时选择它；但尚无实测或用户证据。
+  usage_reason_en: 'Inference: if Pzip searches compressed data directly, analysts skip decompression
+    and rescanning, so security teams handling large captures would choose it during investigation; no
+    test or user evidence yet.'

@@ -1,0 +1,42 @@
+- id: req-initial-dsh-android-3-2026-12-16
+  project_slug: dsh-android-3
+  level: initial
+  reviewed_at: '2026-12-16T09:51:35Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决移动端用户找回并续接 DeepSeek Harness 历史会话的需求，痛点在于浏览器会话列表难辨认、长对话操作负担重。
+    evidence_ids:
+    - ev-32ff427ebdd16937
+  - gate: consensus
+    status: insufficient
+    reason: 仓库约 189 星且近期基本持平，只能说明有关注度，缺少用户反馈或采用证据证明会话固定被持续使用。
+    evidence_ids:
+    - ev-6fc4f38215551ac5
+  - gate: model
+    status: insufficient
+    reason: 开源项目未见定价或付费路径；可能的模式是团队托管同步或私有部署，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-32ff427ebdd16937
+  - gate: truth
+    status: insufficient
+    reason: 原生界面与命名固定会话可核对，但缺少实际使用反馈，无法确认交付稳定性和用户是否长期留在工作流中。
+    evidence_ids:
+    - ev-32ff427ebdd16937
+  next_validation: 收集该仓库 issue 与讨论中关于会话固定、命名和移动端续接的实际使用反馈。
+  market: ''
+  job: 在手机上使用 DeepSeek Harness 的用户，需要在多个历史会话之间切换时，把重要会话固定为命名聊天，之后能快速回到对应对话继续处理。
+  job_en: Mobile users of DeepSeek Harness need to pin important sessions as named chats while switching
+    among many past sessions, so they can quickly return to the right conversation and continue.
+  pain: 移动端通过浏览器访问时，历史会话难以辨认和找回，长对话在手机浏览器里操作负担重。
+  pain_en: When accessing through a mobile browser, past sessions are hard to identify and retrieve, and
+    long conversations are cumbersome to handle on a phone browser.
+  current_alternative: 通过手机浏览器打开 DeepSeek Harness 网页，在会话列表中手动翻找历史对话。
+  current_alternative_en: Opening the DeepSeek Harness web page in a mobile browser and manually scrolling
+    the session list to find past conversations.
+  usage_reason: 推断：原生客户端把会话固定为命名聊天，用户不必在浏览器会话列表里逐个翻找，能直接回到指定对话；需要频繁在手机上续接长会话的用户会因此选择它。
+  usage_reason_en: 'Inference: the native client pins sessions as named chats, so users do not have to
+    scroll through a browser session list and can return directly to a chosen conversation; users who
+    frequently resume long sessions on a phone would choose it for this reason.'

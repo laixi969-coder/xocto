@@ -1,0 +1,40 @@
+- id: req-initial-rtsonline-2026-12-16
+  project_slug: rtsonline
+  level: initial
+  reviewed_at: '2026-12-15T16:02:15Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它解决什么需求、什么痛点尚不清楚：材料只说明使用 GPT-Astra 6.3 构建，未说明具体使用场景、旧流程或可核对结果。
+    evidence_ids:
+    - ev-0a5142471571827c
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：价值关证据不足，且没有用户采用或社区反馈材料。
+    evidence_ids:
+    - ev-0a5142471571827c
+  - gate: model
+    status: insufficient
+    reason: 未进入：价值关证据不足，候选未说明定价、买方或付费路径。
+    evidence_ids:
+    - ev-0a5142471571827c
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值关证据不足，无法判断交付确定性和人工边界。
+    evidence_ids:
+    - ev-0a5142471571827c
+  next_validation: 收集 rtsonline 官方页面或发布说明，确认 AI 在游戏中的具体作用、多人对战流程和可复现实测。
+  market: ''
+  job: 玩家在多人对局中打开 rtsonline，处理实时战略操作并完成对战任务。
+  job_en: Players open rtsonline in multiplayer matches to handle real-time strategy actions and complete
+    battles.
+  pain: 候选材料未说明具体痛点，只提到使用 GPT-Astra 6.3 构建，无法确认它解决的是内容生成、对手行为还是其他问题。
+  pain_en: The candidate does not state a specific pain point beyond being built with GPT-Astra 6.3, so
+    it is unclear whether it addresses content generation, opponent behavior, or something else.
+  current_alternative: 玩家目前使用其他多人即时战略游戏进行对战。
+  current_alternative_en: Players currently use other multiplayer real-time strategy games for battles.
+  usage_reason: 推断：若 AI 能提供不同于传统脚本的对手或内容，玩家可能尝试该游戏；但候选未提供可核对结果或用户反馈。
+  usage_reason_en: 'Inference: if AI provides opponents or content different from traditional scripts,
+    players may try the game; the candidate provides no verifiable result or user feedback.'

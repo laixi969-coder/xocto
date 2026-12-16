@@ -1,0 +1,45 @@
+- id: req-initial-vibefilming-2026-12-16
+  project_slug: vibefilming
+  level: initial
+  reviewed_at: '2026-12-16T09:51:35Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决音乐视频制作中节拍对齐、歌词字幕和镜头素材分散处理的问题，旧流程是手工剪辑加字幕，痛点具体且交付物明确。
+    evidence_ids:
+    - ev-c68b97f76e5b526b
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星数从 115 到 122 的小幅变化，缺少用户评价或案例说明音乐人是否真的采用该流程。
+    evidence_ids:
+    - ev-c68b97f76e5b526b
+    - ev-cb870891c2a4feda
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径；可能的收入来自音乐人或视频团队按成片付费，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-c68b97f76e5b526b
+  - gate: truth
+    status: insufficient
+    reason: 依赖外部生成服务与本地 FFmpeg 合成，成片质量、人工确认环节和稳定交付尚未有公开实测支持。
+    evidence_ids:
+    - ev-c68b97f76e5b526b
+  next_validation: 收集 VibeFilming 仓库的 issue、讨论或示例成片，核验节拍对齐与歌词字幕的实际输出质量及人工确认环节。
+  market: ''
+  job: 独立音乐人或小型视频团队在新歌发行前，需要把音频、歌词和镜头素材做成按节拍剪辑、带歌词字幕的宣传视频。
+  job_en: Before a song release, independent musicians or small video teams need to turn audio, lyrics
+    and shot material into a promotional video with beat-synced edits and lyric captions.
+  pain: 节拍对齐和逐句字幕通常要在剪辑软件里手工反复调整，镜头素材还要分别生成或渲染，制作周期长且依赖剪辑经验。
+  pain_en: Beat alignment and line-by-line captions usually require repeated manual adjustment in editing
+    software, while shot material must be generated or rendered separately, making production slow and
+    dependent on editing skill.
+  current_alternative: 用剪映、Premiere 等剪辑软件手工卡点并加字幕，镜头素材另用生成工具或三维软件制作。
+  current_alternative_en: Manually aligning cuts and adding captions in editors such as CapCut or Premiere,
+    with shot material made separately in generation tools or 3D software.
+  usage_reason: 推断：相较手工卡点和逐句加字幕，VibeFilming 把节拍剪辑、歌词字幕和镜头路由放进同一流程并在本地合成，减少在多个工具间搬运素材和反复对齐的步骤；需要快速产出歌曲宣传视频的音乐人会在发行前选择它。
+  usage_reason_en: 'Inference: compared with manual beat matching and line-by-line captioning, VibeFilming
+    puts beat-synced editing, lyric captions and shot routing into one workflow and composes locally,
+    reducing material handoffs between tools and repeated alignment; musicians needing a quick promotional
+    video would choose it before release.'

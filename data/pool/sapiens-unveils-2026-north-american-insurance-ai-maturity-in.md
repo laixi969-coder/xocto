@@ -23,7 +23,7 @@ summary: Sapiens Unveils 2026 North American Insurance AI Maturity Index, Reveal
   Governance PR Newswire
 first_seen: '2026-12-16T09:52:14Z'
 last_seen: '2026-12-16T09:52:14Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

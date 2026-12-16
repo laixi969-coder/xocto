@@ -21,7 +21,7 @@ canonical_url: https://twitter.com/paulg/status/2132515722815316160
 summary: Wait till AI turns its attention to papers in the humanities and social sciences
 first_seen: '2026-12-15T16:02:15Z'
 last_seen: '2026-12-15T16:02:15Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

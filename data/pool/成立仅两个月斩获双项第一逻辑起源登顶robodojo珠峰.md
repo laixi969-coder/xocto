@@ -1,6 +1,6 @@
 ---
 slug: 成立仅两个月斩获双项第一逻辑起源登顶robodojo珠峰
-name: 成立仅两个月，斩获双项第一！逻辑起源登顶RoboDojo「珠峰」
+name: 逻辑起源
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://qbitai.com/2026/12/517316.html
 summary: 刚官宣超亿元融资就交卷
 first_seen: '2026-12-16T09:52:07Z'
 last_seen: '2026-12-16T09:52:07Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# 成立仅两个月，斩获双项第一！逻辑起源登顶RoboDojo「珠峰」
+# 逻辑起源
 
 刚官宣超亿元融资就交卷
 

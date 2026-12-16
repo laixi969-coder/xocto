@@ -1,6 +1,6 @@
 ---
 slug: ai安全初创公司irregular完成2亿美元融资估值升至15亿美元
-name: AI安全初创公司Irregular完成2亿美元融资，估值升至15亿美元
+name: Irregular
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiZkFVX3lxTE04SkgwNVVKNE1l
 summary: AI安全初创公司Irregular完成2亿美元融资，估值升至15亿美元 TradingView
 first_seen: '2026-12-16T09:52:14Z'
 last_seen: '2026-12-16T09:52:14Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# AI安全初创公司Irregular完成2亿美元融资，估值升至15亿美元
+# Irregular
 
 AI安全初创公司Irregular完成2亿美元融资，估值升至15亿美元 TradingView
 

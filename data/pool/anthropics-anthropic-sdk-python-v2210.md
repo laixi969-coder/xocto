@@ -1,11 +1,15 @@
 ---
 slug: anthropics-anthropic-sdk-python-v2210
-name: 'anthropics/anthropic-sdk-python: v2.21.0'
+name: Anthropic SDK for Python
 builder: anthropics
 category: ''
-summary_zh: ''
+summary_zh: Anthropic 于 2026 年 12 月 14 日发布 Python SDK v2.21.0，插件与插件市场支持退出 beta，用量与成本报告新增聊天、会话标签及 Claude
+  Meetings 产品筛选，webhook 事件改用 session_id 等具名资源 ID。这是模型厂商的平台接口更新，不是独立应用，因此作为市场背景记录。
 inspiration: ''
-summary_en: ''
+summary_en: Anthropic released Python SDK v2.21.0 on December 14, 2026, moving plugin and plugin marketplace
+  support out of beta, adding chat and session tags plus a Claude Meetings product filter to usage and
+  cost reports, and switching webhook events to named resource IDs such as session_id. This is a platform
+  interface update from a model vendor, not a standalone application, so it is recorded as market context.
 inspiration_en: ''
 priority_review: false
 project_type: open_source
@@ -75,7 +79,7 @@ summary: "### Features\n\n* **api:** add `skill_id`, `message_batch_id` and simi
   \ the examples in the abstract memory tools' docstrings"
 first_seen: '2026-12-15T16:02:26Z'
 last_seen: '2026-12-15T16:02:26Z'
-status: pending_filter
+status: market_context
 sources:
 - github
 sightings:
@@ -87,7 +91,7 @@ sightings:
   kind: news
 ---
 
-# anthropics/anthropic-sdk-python: v2.21.0
+# Anthropic SDK for Python
 
 ### Features
 

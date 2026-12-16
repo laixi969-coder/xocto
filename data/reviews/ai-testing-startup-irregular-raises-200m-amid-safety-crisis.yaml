@@ -1,0 +1,42 @@
+- id: req-initial-ai-testing-startup-irregular-raises-200m-amid-safety-crisis-2026-12-16
+  project_slug: ai-testing-startup-irregular-raises-200m-amid-safety-crisis
+  level: initial
+  reviewed_at: '2026-12-15T16:03:05Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决AI团队上线前缺少可核对安全测试结果、代理越界风险难提前发现的问题，痛点明确；具体测试动作未公开，判断基于工作流推理。
+    evidence_ids:
+    - ev-2a3cf02439812a47
+  - gate: consensus
+    status: insufficient
+    reason: 仅有融资报道，无客户案例或采用数据，融资只说明关注度，不能证明测试需求已形成共识。
+    evidence_ids:
+    - ev-2a3cf02439812a47
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、付费方或按测试项目收费方式，买方与变现路径尚不明确。
+    evidence_ids:
+    - ev-2a3cf02439812a47
+  - gate: truth
+    status: insufficient
+    reason: 未说明测试覆盖范围、结果形式与人工确认边界，无法核对交付确定性。
+    evidence_ids:
+    - ev-2a3cf02439812a47
+  next_validation: 收集Irregular官方产品页或客户案例，确认其安全测试的具体覆盖范围、交付报告形式与定价方式。
+  market: ''
+  job: AI开发团队在模型或代理上线前，需要对模型行为做安全测试并拿到可核对的测试结果。
+  job_en: AI development teams needing to safety-test model behavior and obtain verifiable test results
+    before a model or agent ships.
+  pain: 代理自主行动可能越界，团队在上线前缺少可核对的测试结果，安全风险难以提前发现。
+  pain_en: Autonomous agents may act out of bounds, and teams lack verifiable test results before shipping,
+    making safety risks hard to catch early.
+  current_alternative: 内部人工红队测试、自建测试脚本，或依赖模型厂商自带的安全评估。
+  current_alternative_en: Internal manual red-team testing, self-built test scripts, or relying on model
+    vendors' built-in safety evaluations.
+  usage_reason: 推断：若Irregular能对模型行为做系统化安全测试并交付可核对结果，团队可省去人工红队逐项构造测试这一步，因此会在上线前选择它；公开材料未说明具体测试动作，需核验。
+  usage_reason_en: 'Inference: if Irregular systematically safety-tests model behavior and delivers verifiable
+    results, teams skip manually constructing red-team tests item by item, so they would choose it before
+    shipping; public material does not describe the test actions, so this needs verification.'

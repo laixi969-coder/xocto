@@ -1,0 +1,39 @@
+- id: req-initial-gosearch-goai-proactive-intelligence-2026-12-16
+  project_slug: gosearch-goai-proactive-intelligence
+  level: initial
+  reviewed_at: '2026-12-15T16:02:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决企业员工查找分散内部资料的需求，痛点是手动搜索与拼接信息；具体交付细节仍待核验。
+    evidence_ids:
+    - ev-b5352a0fd68955be
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品定位描述，缺少客户案例或使用反馈来证明场景已被接受。
+    evidence_ids:
+    - ev-b5352a0fd68955be
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、买方或付费路径，无法判断收入模式。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 未说明数据源接入、触发机制与人工确认边界，交付确定性无法核验。
+    evidence_ids: []
+  next_validation: 收集 GoSearch 官方定价页或客户案例，确认 GoAI 的数据源接入方式与付费模式。
+  market: ''
+  job: 企业员工在需要查内部资料时，让助手主动汇总相关文档并给出下一步动作。
+  job_en: Enterprise employees needing internal materials ask an assistant to proactively summarize relevant
+    documents and suggest next actions.
+  pain: 内部资料分散在多个系统，员工需要自己搜索、筛选并拼接信息，容易遗漏或重复查找。
+  pain_en: Internal materials are scattered across systems; employees must search, filter, and stitch
+    information themselves, risking omissions and repeated lookups.
+  current_alternative: 员工使用企业搜索框、关键词检索或直接询问同事。
+  current_alternative_en: Employees use enterprise search boxes, keyword search, or ask colleagues directly.
+  usage_reason: 推断：若 GoAI 能主动推送相关文档摘要，员工可省去逐条检索和筛选的步骤，因此在查找跨系统资料时可能选择它；实际触发与准确性尚未核验。
+  usage_reason_en: 'Inference: if GoAI proactively pushes relevant document summaries, employees can skip
+    step-by-step searching and filtering, so they may choose it when looking up cross-system materials;
+    actual triggering and accuracy are unverified.'

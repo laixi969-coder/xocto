@@ -1,0 +1,42 @@
+- id: req-initial-ash-drives-a-real-robot-arm-from-an-8-gb-jetson-with-skills-2026-12-16
+  project_slug: ash-drives-a-real-robot-arm-from-an-8-gb-jetson-with-skills
+  level: initial
+  reviewed_at: '2026-12-15T16:02:57Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决真实机械臂技能训练成本高、依赖大算力的需求，痛点是示教慢且算力贵，结构上成立。
+    evidence_ids:
+    - ev-e36943b0318b7f7a
+  - gate: consensus
+    status: insufficient
+    reason: 仅有单次演示，缺少开发者采用、复现记录或社区讨论，强场景尚未被公开材料确认。
+    evidence_ids:
+    - ev-e36943b0318b7f7a
+  - gate: model
+    status: insufficient
+    reason: 可能向机器人集成商或产线方按部署收费，但许可与定价均未披露，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-e36943b0318b7f7a
+  - gate: truth
+    status: insufficient
+    reason: 真实环境中的成功率、安全边界与人工接管方式均无公开说明，交付确定性尚不清楚。
+    evidence_ids:
+    - ev-e36943b0318b7f7a
+  next_validation: Ash 项目仓库或官方文档中的技能列表、真实机械臂成功率数据与许可条款。
+  market: ''
+  job: 机器人开发者在实验室或小批量产线上，用 8 GB Jetson 等边缘设备部署仿真学到的抓取与操作技能，让机械臂完成真实搬运任务。
+  job_en: Robot developers deploy manipulation skills learned in simulation on edge devices such as an
+    8 GB Jetson in labs or small production lines, so a robot arm completes real pick-and-place tasks.
+  pain: 在真实机械臂上从头训练技能成本高、周期长，且依赖昂贵算力；旧做法要么人工示教，要么用大算力设备。
+  pain_en: Training skills from scratch on a real robot arm is costly and slow and depends on expensive
+    compute; the old workaround is manual teaching or large-compute hardware.
+  current_alternative: 人工示教编程、厂商自带控制软件，或云端大算力训练后部署。
+  current_alternative_en: Manual teach-and-play programming, vendor control software, or cloud-scale training
+    followed by deployment.
+  usage_reason: 推断：相较人工示教，Ash 把仿真学到的技能直接部署到低成本边缘设备，省去逐动作示教和昂贵算力，适合预算有限的小批量产线与实验室开发者；公开材料未给出成功率或用户反馈。
+  usage_reason_en: 'Inference: compared with manual teaching, Ash deploys simulation-learned skills directly
+    onto low-cost edge devices, skipping per-motion teaching and expensive compute, which suits budget-limited
+    small-line and lab developers; public materials give no success rate or user feedback.'

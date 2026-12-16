@@ -3,12 +3,11 @@ slug: simonsfoundation
 name: Simons Foundation
 builder: aaraujo002
 category: ''
-summary_zh: 这是基金会层面的资助计划，不是独立产品。它把资金投向数学家群体，用于应对 AI 进入数学研究后的方法、训练与协作变化；对 AI 应用的含义是，基础科研领域开始出现由资助方推动的采用与规范需求，但具体资助对象、交付物和受益流程仍待核验。
+summary_zh: 2026年10月15日，Simons Foundation 宣布投入1500万美元，帮助数学家应对 AI 时代。该计划属于科研资助与行业结构变化，不是独立产品；其具体资助方向与对数学研究工作流的影响仍待核验。
 inspiration: ''
-summary_en: This is a foundation-level funding program, not a standalone product. It directs money toward
-  mathematicians to address how methods, training and collaboration change as AI enters mathematical research;
-  for AI applications it signals that funders in basic science are starting to drive adoption and norms,
-  though the specific grantees, deliverables and workflows remain unverified.
+summary_en: On October 15, 2026, the Simons Foundation announced a $15M effort to help mathematicians
+  navigate the AI era. This is a research-funding and structural change, not a standalone product; its
+  specific funding directions and effect on mathematical workflows remain unverified.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -24,7 +23,7 @@ canonical_url: https://simonsfoundation.org/news/simons-foundation-launches-15m-
 summary: Simons Foundation launches $15M effort to help mathematicians navigate AI era
 first_seen: '2026-10-16T00:25:14Z'
 last_seen: '2026-12-16T09:51:31Z'
-status: pending_filter
+status: market_context
 sources:
 - hackernews
 sightings:

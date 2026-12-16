@@ -1,0 +1,42 @@
+- id: req-initial-oppex-ai-raises-rs-42-crore-in-funding-to-build-an-ai-led-in-2026-12-16
+  project_slug: oppex-ai-raises-rs-42-crore-in-funding-to-build-an-ai-led-in
+  level: initial
+  reviewed_at: '2026-09-01T14:56:33Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决故障期间告警与日志分散、人工归并和初判耗时的问题，旧流程和痛点可还原。
+    evidence_ids:
+    - ev-0c6fe61225d990fd
+  - gate: consensus
+    status: insufficient
+    reason: 仅有融资消息，缺少客户采用、用户反馈或持续使用证据。
+    evidence_ids:
+    - ev-0c6fe61225d990fd
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、买方或收费方式，融资不等于已验证付费路径。
+    evidence_ids:
+    - ev-0c6fe61225d990fd
+  - gate: truth
+    status: insufficient
+    reason: 未说明 AI 输出如何被人工确认，也未披露处置结果或误报控制。
+    evidence_ids:
+    - ev-0c6fe61225d990fd
+  next_validation: 收集 Oppex AI 官方产品页或客户案例，核验其事件管理流程、人工确认环节与收费方式。
+  market: ''
+  job: 运维团队在系统故障发生时，处理告警、日志和事件记录，完成原因定位与处置。
+  job_en: Operations teams handle alerts, logs and incident records during system failures to identify
+    causes and complete response.
+  pain: 故障期间告警和日志量大且分散，人工归并和初判耗时，容易延误处置。
+  pain_en: During outages, alerts and logs are voluminous and scattered, making manual grouping and initial
+    diagnosis slow and delaying response.
+  current_alternative: 值班人员手工翻看监控面板、日志和聊天记录，再凭经验判断。
+  current_alternative_en: On-call staff manually review monitoring dashboards, logs and chat records,
+    then judge by experience.
+  usage_reason: 推断：若产品能自动归并告警并给出初判，可减少值班人员逐条翻日志的步骤，因此告警噪声大的运维团队会在故障初期选择它；实际效果尚无公开案例支持。
+  usage_reason_en: 'Inference: if it automatically groups alerts and provides initial diagnosis, it can
+    reduce on-call staff''s step-by-step log review, so teams with noisy alerts may choose it early in
+    an incident; actual results lack public case support.'

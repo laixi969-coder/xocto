@@ -22,7 +22,7 @@ summary: Agent skill for generating and editing images with Google's Nano Banana
   cost estimates and a prompting guide. Unofficial.
 first_seen: '2026-12-06T03:16:02Z'
 last_seen: '2026-12-15T16:02:26Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

@@ -1,0 +1,44 @@
+- id: req-initial-irish-semiconductor-startup-pulposemi-raises-105m-seed-to-br-2026-12-16
+  project_slug: irish-semiconductor-startup-pulposemi-raises-105m-seed-to-br
+  level: initial
+  reviewed_at: '2026-12-15T16:03:05Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决高功耗 AI 芯片封装内供电与散热约束，痛点来自功耗上升与板级供电路径过长，结构上成立。
+    evidence_ids:
+    - ev-e3233ed7f15b77bf
+  - gate: consensus
+    status: insufficient
+    reason: 仅有融资报道，未见客户采用、设计导入或量产验证，场景共识尚未形成。
+    evidence_ids:
+    - ev-e3233ed7f15b77bf
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与收费方式；推断可能按封装方案授权或按芯片出货计费，买方为芯片设计公司与封装厂。
+    evidence_ids:
+    - ev-e3233ed7f15b77bf
+  - gate: truth
+    status: insufficient
+    reason: 未见实测损耗、良率或安全边界数据，交付确定性无法核对。
+    evidence_ids:
+    - ev-e3233ed7f15b77bf
+  next_validation: 收集 PulpoSemi 官方产品页或技术白皮书，核对封装内电源转换的实测损耗、集成方式与客户设计导入情况。
+  market: ''
+  job: 芯片封装工程师在设计高功耗 AI 加速器封装时，处理供电与散热约束，需要把电源转换模块集成进封装以完成供电方案。
+  job_en: Chip packaging engineers designing high-power AI accelerator packages handle power delivery
+    and thermal constraints, integrating power conversion modules into the package to complete the power
+    delivery plan.
+  pain: AI 芯片功耗持续上升，板级供电路径长、损耗与散热压力大，封装内供电成为设计瓶颈。
+  pain_en: AI chip power keeps rising; board-level power paths are long with high losses and thermal pressure,
+    making in-package power delivery a design bottleneck.
+  current_alternative: 沿用板级电压调节模块与分立电源器件，由封装与电源团队分别设计再集成。
+  current_alternative_en: Board-level voltage regulator modules and discrete power devices, designed separately
+    by packaging and power teams and then integrated.
+  usage_reason: 推断：相较板级供电的旧做法，把电源转换集成进封装可缩短供电路径、减少封装内损耗，因此高功耗 AI 加速器设计团队在供电成为瓶颈时会考虑采用；尚无客户案例或实测数据支持。
+  usage_reason_en: 'Inference: compared with board-level power delivery, integrating power conversion
+    into the package can shorten the power path and cut in-package losses, so high-power AI accelerator
+    design teams may adopt it when power delivery becomes a bottleneck; no customer cases or measured
+    data yet.'

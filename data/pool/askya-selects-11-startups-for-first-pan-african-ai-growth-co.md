@@ -1,6 +1,6 @@
 ---
 slug: askya-selects-11-startups-for-first-pan-african-ai-growth-co
-name: Askya selects 11 startups for first pan-African AI growth cohort
+name: Askya
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ1BLaFkyVWVf
 summary: Askya selects 11 startups for first pan-African AI growth cohort Goa Chronicle
 first_seen: '2026-12-15T16:03:05Z'
 last_seen: '2026-12-15T16:03:05Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# Askya selects 11 startups for first pan-African AI growth cohort
+# Askya
 
 Askya selects 11 startups for first pan-African AI growth cohort Goa Chronicle
 

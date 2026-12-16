@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMi1AFBVV95cUxOY0R6NnZodGc2
 summary: Indian AI startup intern apologises for 'go do dishes' remark, quits company India Today
 first_seen: '2026-12-15T16:03:05Z'
 last_seen: '2026-12-15T16:03:05Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

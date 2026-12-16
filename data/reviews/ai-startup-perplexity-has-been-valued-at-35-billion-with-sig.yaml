@@ -1,0 +1,42 @@
+- id: req-initial-ai-startup-perplexity-has-been-valued-at-35-billion-with-sig-2026-12-16
+  project_slug: ai-startup-perplexity-has-been-valued-at-35-billion-with-sig
+  level: initial
+  reviewed_at: '2026-12-15T16:03:05Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决知识工作者查证事实和整理来源时逐页搜索、人工汇总的痛点，旧替代是搜索引擎加人工笔记。
+    evidence_ids:
+    - ev-feaf92caacd89fcc
+  - gate: consensus
+    status: supported
+    reason: 350亿美元估值与 Nvidia 的支持显示资本市场对其规模与前景的认可，但这是融资信号而非用户留存证据。
+    evidence_ids:
+    - ev-feaf92caacd89fcc
+  - gate: model
+    status: insufficient
+    reason: 材料只披露估值与投资方，未给出订阅、企业采购或收入数据，付费路径仍不明确。
+    evidence_ids:
+    - ev-feaf92caacd89fcc
+  - gate: truth
+    status: insufficient
+    reason: 答案引用质量、错误率与人工核验边界未在材料中说明，交付确定性仍待核验。
+    evidence_ids:
+    - ev-feaf92caacd89fcc
+  next_validation: 收集 Perplexity 官方定价页与客户案例，核验其订阅或企业付费方式及引用准确性的公开说明。
+  market: ''
+  job: 知识工作者在写作、研究或决策前需要快速查证事实并整理来源，用 Perplexity 完成信息收集。
+  job_en: Knowledge workers need to verify facts and organize sources quickly before writing, research,
+    or decisions, using Perplexity for information gathering.
+  pain: 传统搜索需要逐条打开网页筛选和核对来源，耗时且容易遗漏关键信息。
+  pain_en: Traditional search requires opening and filtering pages one by one, which is time-consuming
+    and easy to miss key information.
+  current_alternative: 用户目前依赖搜索引擎、浏览器标签页和人工整理笔记来查证资料。
+  current_alternative_en: Users currently rely on search engines, browser tabs, and manual note-taking
+    to verify material.
+  usage_reason: 推断：相较逐页搜索和人工汇总，Perplexity 直接给出带引用的答案，减少打开和筛选网页的步骤，适合需要快速查证并保留来源的知识工作者。
+  usage_reason_en: 'Inference: compared with page-by-page search and manual summarization, Perplexity
+    delivers cited answers directly, reducing the steps of opening and filtering pages for knowledge workers
+    who need quick verification with sources.'

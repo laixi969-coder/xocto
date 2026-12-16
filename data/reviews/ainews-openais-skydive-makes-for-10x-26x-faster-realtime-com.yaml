@@ -1,0 +1,45 @@
+- id: req-initial-ainews-openais-skydive-makes-for-10x-26x-faster-realtime-com-2026-12-16
+  project_slug: ainews-openais-skydive-makes-for-10x-26x-faster-realtime-com
+  level: initial
+  reviewed_at: '2026-12-15T16:02:57Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决跨应用重复桌面操作的需求，痛点是截图轮询循环慢、易错过界面变化；报道给出响应快 17–26 倍和任务耗时下降的量化结果，结构上成立。
+    evidence_ids:
+    - ev-4b9e32fccaa5f96c
+  - gate: consensus
+    status: insufficient
+    reason: 报道称发布获得大量好评，但未提供用户评价原文、采用规模或持续使用数据，共识强度无法确认。
+    evidence_ids:
+    - ev-4b9e32fccaa5f96c
+  - gate: model
+    status: insufficient
+    reason: 材料未披露定价、付费方或收入路径；作为 OpenAI 产品可能通过订阅变现，但这是推断而非已验证事实。
+    evidence_ids:
+    - ev-4b9e32fccaa5f96c
+  - gate: truth
+    status: insufficient
+    reason: 报道承认仍需等待应用自身响应，且未说明代理误操作时的人工确认与安全边界，交付确定性尚不完整。
+    evidence_ids:
+    - ev-4b9e32fccaa5f96c
+  next_validation: 收集 Skydive 官方产品页或定价页，确认其可交付任务范围、人工确认机制与收费方式。
+  market: ''
+  job: 运营、行政或测试人员在 Mac 上处理跨多个应用的重复操作时，让代理持续观看屏幕并代为点击、填写，完成具体任务。
+  job_en: Operations, admin or test staff on a Mac handling repetitive cross-app tasks let the agent watch
+    the screen continuously and click or fill in on their behalf to finish the task.
+  pain: 旧式电脑操作代理每步都要请求截图、发送给模型、执行动作再请求截图确认结果，循环慢且容易错过界面变化，用户需要长时间等待或手动接管。
+  pain_en: The old computer-use loop requests a screenshot, sends it to the model, acts, then requests
+    another screenshot to see what happened; it is slow and easily misses interface changes, forcing users
+    to wait or take over manually.
+  current_alternative: 用户自己手动操作，或使用基于截图轮询的电脑操作代理，并配合人工逐步检查。
+  current_alternative_en: Users do the work manually, or use screenshot-polling computer-use agents with
+    step-by-step human checking.
+  usage_reason: 推断：Skydive 让模型在行动时持续接收桌面视频流，省去每步截图请求与回传的等待，报道称屏幕变化到点击的响应快 17–26 倍、单任务耗时从约 11 分钟降至约 2 分钟，因此需要快速完成重复桌面操作的用户会在意这一延迟改善；但尚无用户反馈或客户案例证实其实际采用。
+  usage_reason_en: 'Inference: Skydive feeds the model a continuous desktop video stream while it acts,
+    removing the per-step screenshot request and return wait; the report cites 17–26x faster screen-change-to-click
+    response and task time falling from about 11 to about 2 minutes, so users needing fast repetitive
+    desktop work would value this latency gain, though no user feedback or customer cases yet confirm
+    adoption.'

@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sVE1XSWV6TkFa
 summary: 轻量级AI语言模型新标杆：混合推理架构下的性能突破 Baidu AI Cloud
 first_seen: '2026-12-16T09:52:14Z'
 last_seen: '2026-12-16T09:52:14Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

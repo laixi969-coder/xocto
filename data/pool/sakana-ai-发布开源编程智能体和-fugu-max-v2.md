@@ -1,6 +1,6 @@
 ---
 slug: sakana-ai-发布开源编程智能体和-fugu-max-v2
-name: Sakana AI 发布开源编程智能体和 Fugu Max V2
+name: Sakana AI
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMikAFBVV95cUxPVlZ2aW1PRXdF
 summary: Sakana AI 发布开源编程智能体和 Fugu Max V2 Unite.AI
 first_seen: '2026-12-15T16:03:05Z'
 last_seen: '2026-12-15T16:03:05Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# Sakana AI 发布开源编程智能体和 Fugu Max V2
+# Sakana AI
 
 Sakana AI 发布开源编程智能体和 Fugu Max V2 Unite.AI
 

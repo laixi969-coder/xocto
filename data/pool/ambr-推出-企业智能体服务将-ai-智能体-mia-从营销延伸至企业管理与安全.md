@@ -1,6 +1,6 @@
 ---
 slug: ambr-推出-企业智能体服务将-ai-智能体-mia-从营销延伸至企业管理与安全
-name: AMBR 推出 "企业智能体服务"，将 AI 智能体 MIA 从营销延伸至企业管理与安全
+name: AMBR
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeWJvRG4yaGVh
 summary: AMBR 推出 "企业智能体服务"，将 AI 智能体 MIA 从营销延伸至企业管理与安全 Sohu
 first_seen: '2026-12-15T16:03:05Z'
 last_seen: '2026-12-15T16:03:05Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# AMBR 推出 "企业智能体服务"，将 AI 智能体 MIA 从营销延伸至企业管理与安全
+# AMBR
 
 AMBR 推出 "企业智能体服务"，将 AI 智能体 MIA 从营销延伸至企业管理与安全 Sohu
 

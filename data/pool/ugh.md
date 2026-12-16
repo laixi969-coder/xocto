@@ -21,7 +21,7 @@ canonical_url: https://buttondown.com/edyong209/archive/the-eds-up-ugh-fine-let-
 summary: Fine, Let's Talk About AI
 first_seen: '2026-12-15T16:02:15Z'
 last_seen: '2026-12-15T16:02:15Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

@@ -1,6 +1,6 @@
 ---
 slug: gemini-decision-2-a-frontier-decision-model
-name: 'Gemini Decision 2: A frontier decision model'
+name: Gemini Decision 2
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://deepmind.google/blog/gemini-decision-2-a-frontier-decisio
 summary: ''
 first_seen: '2026-12-16T09:52:07Z'
 last_seen: '2026-12-16T09:52:07Z'
-status: pending_filter
+status: rejected
 sources:
 - officialfeeds
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# Gemini Decision 2: A frontier decision model
+# Gemini Decision 2
 
 _（源没给简介）_
 

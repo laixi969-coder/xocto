@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiWEFVX3lxTE1qMG5zcTJRUm1j
 summary: 从 "经验管理" 到 "智能管理" 地上铁凭入选 AIIA 智能体产业图谱 2.0 驱动之家
 first_seen: '2026-09-01T08:18:00Z'
 last_seen: '2026-09-01T14:56:33Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

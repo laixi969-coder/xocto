@@ -21,7 +21,7 @@ canonical_url: https://potatotimer.com
 summary: The time tracker I spent 3.1k hours on
 first_seen: '2026-12-15T16:02:15Z'
 last_seen: '2026-12-15T16:02:15Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

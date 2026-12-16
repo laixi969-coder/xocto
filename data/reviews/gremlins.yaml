@@ -1,0 +1,42 @@
+- id: req-initial-gremlins-2026-12-16
+  project_slug: gremlins
+  level: initial
+  reviewed_at: '2026-12-15T16:02:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决测试通过但未真正覆盖代码改动的问题，痛点具体；代理执行可减少手工变异和读报告负担。
+    evidence_ids:
+    - ev-6a6393bacea714dc
+  - gate: consensus
+    status: insufficient
+    reason: 仅有使用说明和少量社区关注，没有团队采用、重复使用或客户反馈证据。
+    evidence_ids:
+    - ev-6a6393bacea714dc
+  - gate: model
+    status: insufficient
+    reason: 公开材料未说明收费方式或买方；开源工具可能由开发团队自用，商业模式尚不明确。
+    evidence_ids:
+    - ev-6a6393bacea714dc
+  - gate: truth
+    status: insufficient
+    reason: 代理端到端运行的具体步骤、结果可信度和人工确认边界未在材料中展开。
+    evidence_ids:
+    - ev-6a6393bacea714dc
+  next_validation: 收集 Gremlins 官方文档中编码代理运行的完整步骤、输出报告样例及人工确认要求。
+  market: ''
+  job: Go 开发团队在合并或发布前，让编码代理对测试套件运行变异测试，检查哪些代码改动没有被测试发现。
+  job_en: Go development teams have a coding agent run mutation testing on the test suite before merging
+    or releasing, to check which code changes the tests fail to detect.
+  pain: 测试通过不等于测试有效；人工设计变异、运行并逐条判断结果耗时，容易漏掉薄弱测试。
+  pain_en: Passing tests do not prove test effectiveness; manually designing mutations, running them and
+    judging each result is time-consuming and can miss weak tests.
+  current_alternative: 开发者手工修改代码制造变异，或运行现有 Go 变异测试工具后自行筛选报告。
+  current_alternative_en: Developers manually edit code to create mutations, or run existing Go mutation-testing
+    tools and filter the reports themselves.
+  usage_reason: 推断：编码代理可代为执行变异测试并读取结果，减少开发者手工制造变异和筛选报告的一步；重视测试质量的 Go 团队在发布前可能选择它。
+  usage_reason_en: 'Inference: a coding agent can run mutation testing and read the results on the developer''s
+    behalf, removing the manual step of creating mutations and filtering reports; Go teams that value
+    test quality may choose it before release.'

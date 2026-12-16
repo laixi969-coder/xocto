@@ -1,0 +1,47 @@
+- id: req-initial-datasette-10a49-2026-12-16
+  project_slug: datasette-10a49
+  level: initial
+  reviewed_at: '2026-12-16T09:52:07Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决拆表建外键和权限排查两个具体任务，旧做法是手写 SQL 与翻日志，不采用会多花核对和排查时间。
+    evidence_ids:
+    - ev-6bbbb05948b1f653
+  - gate: consensus
+    status: insufficient
+    reason: 材料只说明发布内容，没有用户反馈、采用规模或社区讨论，无法判断使用者是否认可这些改动。
+    evidence_ids:
+    - ev-6bbbb05948b1f653
+  - gate: model
+    status: insufficient
+    reason: Datasette 是开源项目，材料未披露托管、插件或服务收费方式，买方与付费路径不清。
+    evidence_ids:
+    - ev-6bbbb05948b1f653
+  - gate: truth
+    status: supported
+    reason: 列提取与权限追踪是已发布的具体功能，交付结果可核对；权限策略是否正确仍需用户自行确认。
+    evidence_ids:
+    - ev-6bbbb05948b1f653
+  next_validation: 收集 Datasette 官方文档或发布说明中关于列提取与权限调试的用户反馈、issue 讨论或托管服务定价页。
+  market: ''
+  job: 数据分析师或后端开发者在整理 CSV、SQLite 等表格数据时，需要把宽表中的一列或多列拆到独立表并建立外键关系，以便发布可查询的数据集；开发者在配置 Datasette 权限时，需要找出某次请求中真正拦截用户操作的权限检查。
+  job_en: Data analysts or backend developers cleaning tabular data such as CSV or SQLite files need to
+    split one or more columns from a wide table into a separate table with a foreign key so the dataset
+    can be published and queried; developers configuring Datasette permissions need to find which permission
+    checks actually blocked a user action in a request.
+  pain: 拆表建外键过去要手写建表、插入和更新外键的 SQL 并反复核对；权限问题过去要在大量无关检查中翻日志，难以定位真正拦截操作的那一条。
+  pain_en: Splitting tables with foreign keys previously meant hand-writing create, insert and foreign-key
+    update SQL and re-checking it; permission problems meant scanning logs full of irrelevant checks to
+    find the one that actually blocked an action.
+  current_alternative: 手写 SQL 迁移脚本或使用 SQLite 命令行工具拆表；权限排查靠阅读代码、翻日志或临时加打印。
+  current_alternative_en: Hand-written SQL migration scripts or SQLite command-line tools to split tables;
+    permission debugging by reading code, scanning logs or adding temporary prints.
+  usage_reason: 推断：Datasette 把列提取做成界面内操作并自动生成外键，省去手写迁移 SQL 和核对步骤；权限追踪只标记真正拦截操作的检查，省去在噪声日志中逐条排查，因此需要频繁发布或维护
+    SQLite 数据集的团队会在这些节点选择它。
+  usage_reason_en: 'Inference: Datasette turns column extraction into an in-interface action that generates
+    the foreign key automatically, removing hand-written migration SQL and re-checking; permission tracking
+    marks only checks that gated real actions, removing line-by-line log scanning, so teams frequently
+    publishing or maintaining SQLite datasets would choose it at those points.'

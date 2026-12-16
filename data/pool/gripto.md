@@ -21,7 +21,7 @@ canonical_url: https://gripto.io
 summary: open-source crypto prices with no ads or accounts
 first_seen: '2026-12-15T16:02:15Z'
 last_seen: '2026-12-15T16:02:15Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

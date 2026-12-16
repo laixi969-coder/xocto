@@ -1,6 +1,6 @@
 ---
 slug: 多空辩论更新安凯微调研披露ai眼镜客户扩容与2027年llm芯片节点毛利率可持续性分歧未消
-name: 多空辩论更新：安凯微调研披露AI眼镜客户扩容与2027年LLM芯片节点，毛利率可持续性分歧未消
+name: 安凯微
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiYkFVX3lxTE5xVXMyZHMxNEV0
 summary: 多空辩论更新：安凯微调研披露AI眼镜客户扩容与2027年LLM芯片节点，毛利率可持续性分歧未消 证券之星
 first_seen: '2026-12-16T09:52:14Z'
 last_seen: '2026-12-16T09:52:14Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# 多空辩论更新：安凯微调研披露AI眼镜客户扩容与2027年LLM芯片节点，毛利率可持续性分歧未消
+# 安凯微
 
 多空辩论更新：安凯微调研披露AI眼镜客户扩容与2027年LLM芯片节点，毛利率可持续性分歧未消 证券之星
 

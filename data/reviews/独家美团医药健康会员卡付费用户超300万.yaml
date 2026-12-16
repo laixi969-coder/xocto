@@ -1,0 +1,44 @@
+- id: req-initial-独家美团医药健康会员卡付费用户超300万-2026-12-16
+  project_slug: 独家美团医药健康会员卡付费用户超300万
+  level: initial
+  reviewed_at: '2026-12-16T09:52:14Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它解决什么需求、什么痛点尚不清楚：材料只有付费用户规模，未说明AI在购药或健康服务中替代哪一步旧流程。
+    evidence_ids:
+    - ev-6b004b7ebe6c3be9
+  - gate: consensus
+    status: insufficient
+    reason: 付费用户超过300万是规模信号，但未说明用户为何购买、是否因AI功能购买，也未提供持续使用或续费证据。
+    evidence_ids:
+    - ev-6b004b7ebe6c3be9
+  - gate: model
+    status: insufficient
+    reason: 材料未披露会员卡定价、权益成本、付费路径或AI投入，无法判断收入结构与交付成本。
+    evidence_ids:
+    - ev-6b004b7ebe6c3be9
+  - gate: truth
+    status: insufficient
+    reason: 未说明AI是否参与权益匹配、用药提醒或履约，也未说明人工确认边界，无法核对承诺能否确定性交付。
+    evidence_ids:
+    - ev-6b004b7ebe6c3be9
+  next_validation: 查找美团医药健康会员卡的官方权益说明页，核验AI是否参与权益匹配、用药提醒或复购运营，以及具体交付内容。
+  market: ''
+  job: 消费者在美团购买药品或健康服务时，判断会员卡权益是否值得付费；医药健康商家则设计会员权益并管理付费用户。
+  job_en: Consumers decide whether a membership card's benefits are worth paying for when buying medicines
+    or health services on Meituan; pharmacy and health-service merchants design benefits and manage paying
+    users.
+  pain: 材料只给出付费用户规模，没有说明消费者在购药或健康服务中遇到的具体痛点，也没有说明AI替代了哪一步人工流程。
+  pain_en: The material gives only the number of paying users; it does not identify a concrete consumer
+    pain point in medicine purchases or health services, nor which manual step AI replaces.
+  current_alternative: 消费者可直接在美团按次购买药品或健康服务，商家也可用普通优惠券、满减或会员折扣运营复购；材料未说明该会员卡相较这些做法的差异。
+  current_alternative_en: Consumers can buy medicines or health services on Meituan per transaction, and
+    merchants can use ordinary coupons, spend thresholds, or member discounts to drive repeat purchases;
+    the material does not explain how this card differs.
+  usage_reason: 付费用户超过300万说明会员卡已有付费规模，但材料未披露AI具体减少哪一步负担或改善哪项可核对结果，因此无法据此判断用户为何选择它，也无法判断AI是否构成使用理由。
+  usage_reason_en: More than 3 million paying users shows paid scale for the membership card, but the
+    material does not disclose which burden AI reduces or which verifiable result it improves, so it cannot
+    establish why users choose it or whether AI is part of the reason.

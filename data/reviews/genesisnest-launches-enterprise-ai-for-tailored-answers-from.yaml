@@ -1,0 +1,42 @@
+- id: req-initial-genesisnest-launches-enterprise-ai-for-tailored-answers-from-2026-12-16
+  project_slug: genesisnest-launches-enterprise-ai-for-tailored-answers-from
+  level: initial
+  reviewed_at: '2026-12-15T16:03:05Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决企业员工查询内部资料时检索分散、答案易过期的痛点，旧做法是搜索或问同事，结构上成立。
+    evidence_ids:
+    - ev-4e95adb356a02f21
+  - gate: consensus
+    status: insufficient
+    reason: 仅有发布消息，未见客户案例、使用数据或用户反馈，无法判断企业是否已采用。
+    evidence_ids:
+    - ev-4e95adb356a02f21
+  - gate: model
+    status: insufficient
+    reason: 材料未披露定价、买方部门或收费方式，企业 IT 或业务部门付费只是推断。
+    evidence_ids:
+    - ev-4e95adb356a02f21
+  - gate: truth
+    status: insufficient
+    reason: 未说明答案是否引用出处、权限如何隔离、错误答案由谁确认，交付确定性无法核对。
+    evidence_ids:
+    - ev-4e95adb356a02f21
+  next_validation: 收集 GenesisNest 官方产品页或部署文档，确认其接入的数据源类型、答案引用出处的方式与权限隔离机制。
+  market: ''
+  job: 企业员工在需要查询内部制度、产品资料或历史文档时，向系统提问并从内部数据获得定制化答案。
+  job_en: Enterprise employees ask questions about internal policies, product materials, or historical
+    documents and receive tailored answers drawn from internal data.
+  pain: 内部资料分散在多个系统与文档中，员工靠搜索或询问同事查找，耗时且容易拿到过期或不适用的答案。
+  pain_en: Internal materials are scattered across systems and documents; employees search or ask colleagues,
+    which is slow and often yields outdated or inapplicable answers.
+  current_alternative: 企业搜索、共享盘关键词检索、内部群询问同事，或直接使用通用聊天助手。
+  current_alternative_en: Enterprise search, keyword search on shared drives, asking colleagues in internal
+    chat, or using a generic chat assistant.
+  usage_reason: 推断：若产品能把内部数据接入问答并给出可追溯答案，员工可省去跨系统检索和向同事确认的步骤；但材料未披露数据接入与引用机制，这一因果尚未被证实。
+  usage_reason_en: 'Inference: if the product connects internal data to Q&A and gives traceable answers,
+    employees could skip cross-system searching and confirming with colleagues; however, the material
+    does not disclose data integration or citation, so this causal link is unproven.'

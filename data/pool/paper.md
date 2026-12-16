@@ -3,15 +3,14 @@ slug: paper
 name: Paper
 builder: bryan0
 category: AI + 创作
-summary_zh: Paper 是 Madrona 2026 智能应用 40 强早期组中设计赛道的入选产品，官网 paper.design 提供 AI 辅助设计能力。具体面向的设计子任务、替代的旧工具及交付物在本次材料中未披露，仍需核验。
-inspiration: 趋势：设计工具正从通用画布向 AI 代理完成特定子任务分化，垂直设计流程成为新一轮切口。切入：若 Paper 锁定特定设计师群体（如独立品牌设计师、电商视觉）的某一环节，关注其按交付物收费而非按席位的模型及留存信号。
-summary_en: Paper is a design-category entry in Madrona's 2026 Intelligent Applications 40 (early stage).
-  Its site paper.design offers AI-assisted design capabilities, but the specific design sub-task, legacy
-  tool replaced, and deliverable are not documented in available materials and require further verification.
-inspiration_en: 'Trend: design tools are fragmenting from general canvases toward AI agents that complete
-  specific sub-tasks; vertical design workflows are the next wedge. Entry point: if Paper targets a specific
-  designer segment (independent brand designers, e-commerce visuals) at one workflow step, track its per-deliverable
-  pricing model and retention signals.'
+summary_zh: 设计团队在界面设计阶段打开 Paper，处理画布上的设计稿与界面元素，由 AI 代理执行具体设计任务并产出可继续编辑的设计结果；具体输入、动作与交付流程仍待核验。
+inspiration: 趋势：AI 代理正从通用助手转向设计等具体岗位的交付环节。切入：可从设计团队重复的界面改稿与规范检查环节进入，按交付的设计稿或改稿结果收费；公开材料未披露价格。
+summary_en: Design teams open Paper during interface design to work on canvases and design files, with
+  AI agents carrying out specific design tasks and producing editable design output; the exact inputs,
+  actions and deliverables still need verification.
+inspiration_en: 'Trend: AI agents are moving from general assistants into deliverable steps of specific
+  jobs such as design. Entry: start from repetitive interface revision and spec-checking steps for design
+  teams, charging per delivered design or revision; no pricing is disclosed.'
 priority_review: false
 project_type: new_application
 industries:
@@ -19,9 +18,10 @@ industries:
 industries_en:
 - Design
 jobs:
-- 设计师
+- 设计团队在界面设计阶段处理画布与设计稿，用 AI 代理完成具体设计任务
 jobs_en:
-- Designers
+- Design teams working on canvases and design files during interface design, using AI agents to complete
+  specific design tasks
 regions: []
 regions_en: []
 open_source: false
@@ -35,7 +35,7 @@ summary: Named to Madrona's 2026 Intelligent Applications 40 (Early stage). Near
   Paper.
 first_seen: '2026-08-31T15:00:01+00:00'
 last_seen: '2026-12-16T09:52:07Z'
-status: pending_filter
+status: watching
 sources:
 - ia40
 - newssearch

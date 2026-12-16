@@ -1,0 +1,42 @@
+- id: req-initial-aigit-2026-12-16
+  project_slug: aigit
+  level: initial
+  reviewed_at: '2026-12-16T09:51:35Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多编码代理并行时对话分散、结果难比对的问题；开发者已在分别打开多个代理窗口并手工汇总，结构上成立。
+    evidence_ids:
+    - ev-6cc62bc7da812276
+  - gate: consensus
+    status: insufficient
+    reason: 仓库有 168 个星标和 16 个分叉，说明有开发者关注，但没有用户反馈或案例证明群聊已成为稳定工作流。
+    evidence_ids:
+    - ev-6cc62bc7da812276
+  - gate: model
+    status: insufficient
+    reason: 开源项目本身没有披露定价或付费路径；可能的买方是使用多代理的开发者或团队，但这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-6cc62bc7da812276
+  - gate: truth
+    status: insufficient
+    reason: 材料只说明本地群聊和接入的代理名单，未说明冲突如何裁决、结果如何合并，也未披露人工确认边界。
+    evidence_ids:
+    - ev-6cc62bc7da812276
+  next_validation: 收集 aigit 仓库的 README、议题或讨论，确认多代理对话如何汇总、冲突如何呈现以及用户是否报告重复使用。
+  market: ''
+  job: 开发者在同一代码库上同时运行多个编码代理时，需要把各代理的对话和改动集中查看，判断哪些输出可采纳并协调冲突。
+  job_en: When developers run several coding agents on the same codebase, they need to review conversations
+    and changes in one place, decide which outputs to accept and coordinate conflicts.
+  pain: 多个代理分散在不同窗口和会话中，开发者要来回切换、复制上下文并手工比对，容易遗漏冲突或重复工作。
+  pain_en: Agents are scattered across windows and sessions, forcing developers to switch back and forth,
+    copy context and compare manually, which risks missed conflicts or duplicated work.
+  current_alternative: 开发者通常分别打开各代理的终端或聊天窗口，靠人工复制粘贴、截图和笔记汇总结果。
+  current_alternative_en: Developers typically open each agent's terminal or chat window separately and
+    aggregate results through manual copy-paste, screenshots and notes.
+  usage_reason: 推断：aigit 把多个代理的对话放进同一本地群聊，减少开发者在窗口间切换和手工搬运上下文的步骤，因此同时使用多个编码代理的开发者会在需要集中比对输出时选择它；是否持续使用尚无公开证据。
+  usage_reason_en: 'Inference: aigit puts several agents'' conversations into one local group chat, reducing
+    window switching and manual context transfer, so developers running multiple coding agents would choose
+    it when they need to compare outputs in one place; sustained use has no public evidence yet.'

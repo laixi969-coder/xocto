@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiT0FVX3lxTE5TSDhpaDFKYVJx
 summary: 甲骨文AI业务狂飙！营收、利润、下季指引全线超预期-市场参考 金十数据
 first_seen: '2026-12-15T16:03:05Z'
 last_seen: '2026-12-15T16:03:05Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

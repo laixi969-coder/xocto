@@ -1,0 +1,43 @@
+- id: req-initial-south-koreas-genesis-nest-launches-anspick-a-custom-ai-insta-2026-12-16
+  project_slug: south-koreas-genesis-nest-launches-anspick-a-custom-ai-insta
+  level: initial
+  reviewed_at: '2026-12-15T16:03:05Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决企业在自有服务器上使用定制 AI 处理内部资料的需求，部署控制是明确痛点；具体任务仍待补充。
+    evidence_ids:
+    - ev-634def9d33d63244
+  - gate: consensus
+    status: insufficient
+    reason: 材料只说明产品已发布，未披露客户、部署数量或使用反馈，尚不能判断企业是否已采用。
+    evidence_ids:
+    - ev-634def9d33d63244
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、收费方式或买方合同，企业付费路径尚不明确。
+    evidence_ids:
+    - ev-634def9d33d63244
+  - gate: truth
+    status: insufficient
+    reason: 缺少部署文档、数据安全说明和交付结果证据，无法核验内部服务器部署能否稳定交付。
+    evidence_ids:
+    - ev-634def9d33d63244
+  next_validation: 查找 AnsPick 官方产品页或部署文档，核验内部服务器部署方式、支持的数据类型、安全边界和收费模式。
+  market: ''
+  job: 企业 IT 或业务团队在内部服务器部署 AnsPick，让 AI 处理内部资料并生成回答，以满足内部使用和部署控制需求。
+  job_en: Enterprise IT or business teams deploy AnsPick on internal servers so the AI can process internal
+    materials and generate answers under internal deployment controls.
+  pain: 企业希望使用 AI 处理内部资料，但可能不愿把数据交给外部云服务，或需要把模型部署在自有环境中。
+  pain_en: Enterprises want AI to process internal materials but may be unwilling to send data to external
+    cloud services or may need the model deployed in their own environment.
+  current_alternative: 企业可采用公有云 AI 服务、自行搭建开源模型，或由员工手工整理资料；候选材料未说明 AnsPick 与这些方式的具体差异。
+  current_alternative_en: Enterprises can use public-cloud AI services, build open-source models themselves,
+    or have employees organize materials manually; the candidate material does not specify how AnsPick
+    differs.
+  usage_reason: 推断：若 AnsPick 能在企业自有服务器上直接处理内部资料，企业可减少把资料交给外部云服务的步骤，并保留部署控制；实际效果仍需部署文档或客户案例支持。
+  usage_reason_en: 'Inference: if AnsPick can process internal materials directly on enterprise-owned
+    servers, companies may avoid sending materials to external cloud services while retaining deployment
+    control; actual results still need deployment documentation or customer cases.'

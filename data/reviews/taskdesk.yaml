@@ -1,0 +1,47 @@
+- id: req-initial-taskdesk-2026-12-16
+  project_slug: taskdesk
+  level: initial
+  reviewed_at: '2026-12-16T09:51:35Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决跨应用重复事务需要用户全程盯守、反复登录和切换界面的问题；后台执行到完成并只返回需人工处理的结果，结构上对应明确任务。
+    evidence_ids:
+    - ev-1adae459ee3c958c
+  - gate: consensus
+    status: insufficient
+    reason: 仓库关注度在数日内上升，但缺少用户反馈、客户案例或重复使用证据，不能据此判断用户已把它留在工作流里。
+    evidence_ids:
+    - ev-1adae459ee3c958c
+    - ev-45dfbf214674bd14
+    - ev-f751b81d26ee2004
+    - ev-0d9fc62c56347711
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径；可能的买方是重视自托管的小团队或企业，但这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-1adae459ee3c958c
+  - gate: truth
+    status: insufficient
+    reason: 公开说明未交代代理在登录态和连接器上的权限边界、失败处理及人工确认机制，交付确定性仍缺证据。
+    evidence_ids:
+    - ev-1adae459ee3c958c
+  next_validation: 收集 taskdesk 仓库的部署文档、issue 或 discussion，确认代理的权限边界、失败处理、人工确认机制及用户实际使用反馈。
+  market: ''
+  job: 个人或小团队在多个网页、桌面和手机应用之间处理重复事务时，希望把登录态、工具和连接器交给后台代理，由它执行到完成并只返回需要人工确认的结果。
+  job_en: When individuals or small teams handle repetitive tasks across web, desktop, and phone apps,
+    they want to hand logins, tools, and connectors to a background agent that works until done and returns
+    only results needing human confirmation.
+  pain: 跨应用事务需要在多个界面间切换、重复登录和手动搬运信息，用户必须持续盯着流程，难以把整段任务交给系统。
+  pain_en: Cross-app tasks require switching interfaces, logging in repeatedly, and moving information
+    by hand; users must watch the process and cannot hand off an entire task.
+  current_alternative: 用户手动在多个应用间操作，或使用单点自动化脚本、浏览器插件和通用聊天助手逐步执行。
+  current_alternative_en: Users operate across apps manually, or use single-purpose automation scripts,
+    browser extensions, and general chat assistants step by step.
+  usage_reason: 推断：相较逐步操作或单点脚本，taskdesk 把工具、登录态和连接器交给后台代理持续执行，并在需要人工时返回结果，减少用户全程盯守和跨应用切换的负担；自托管和任意模型选择可能吸引重视数据控制的小团队。
+  usage_reason_en: 'Inference: compared with step-by-step operation or single-purpose scripts, taskdesk
+    hands tools, logins, and connectors to a background agent that keeps working and returns results when
+    human input is needed, reducing constant monitoring and app switching; self-hosting and model choice
+    may attract small teams prioritizing data control.'

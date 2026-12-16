@@ -22,7 +22,7 @@ summary: Your go-to AI generator for hot photos, realistic videos, and unrestric
   millions who want content that actually feels real. Claim your free credits and try it now - https://tinyurl.com/ai-gen-videos-photos
 first_seen: '2026-12-15T16:02:26Z'
 last_seen: '2026-12-16T09:51:35Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

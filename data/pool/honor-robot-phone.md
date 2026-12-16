@@ -21,7 +21,7 @@ canonical_url: https://producthunt.com/products/honor-robot-phone
 summary: The phone that literally has a gimbal built in
 first_seen: '2026-09-01T05:16:36Z'
 last_seen: '2026-09-01T14:55:58Z'
-status: pending_filter
+status: rejected
 sources:
 - producthunt
 sightings:

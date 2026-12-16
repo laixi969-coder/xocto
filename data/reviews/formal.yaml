@@ -1,0 +1,42 @@
+- id: req-initial-formal-2026-12-16
+  project_slug: formal
+  level: initial
+  reviewed_at: '2026-12-15T16:02:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决代码逻辑正确性核对的需求，痛点是逻辑错误晚暴露且手工证明门槛高；公开说明已能还原输入代码、产出反例或证明的闭环，属工作流推理。
+    evidence_ids:
+    - ev-f4155436d7064bdd
+  - gate: consensus
+    status: insufficient
+    reason: 仅有少量社区讨论且无评论，缺少用户反馈或采用证据，无法判断场景共识。
+    evidence_ids:
+    - ev-f4155436d7064bdd
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径；可能由使用团队自建或企业支持付费，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-f4155436d7064bdd
+  - gate: truth
+    status: insufficient
+    reason: 未说明证明是否需人工复核、覆盖代码范围与失败时的处理，交付确定性尚不明确。
+    evidence_ids:
+    - ev-f4155436d7064bdd
+  next_validation: 仓库 README 与 issue 讨论，确认支持的输入语言、证明是否需人工复核及实际使用反馈。
+  market: ''
+  job: 开发者在提交关键代码前，把代码交给 Formal 生成反例或 Lean 4 证明，以核对逻辑是否正确。
+  job_en: Developers hand critical code to Formal before committing to generate counterexamples or Lean
+    4 proofs that check logical correctness.
+  pain: 逻辑错误往往在测试或上线后才暴露，人工写形式化证明门槛高、耗时长，团队常跳过这一步。
+  pain_en: Logic errors often surface only in testing or production; writing formal proofs by hand is
+    high-threshold and slow, so teams skip it.
+  current_alternative: 依赖单元测试、代码评审，或由少数熟悉 Lean 的工程师手工写证明。
+  current_alternative_en: Relying on unit tests, code review, or a few Lean-literate engineers writing
+    proofs by hand.
+  usage_reason: 推断：相较手工写证明，它把生成反例或证明这一步交给工具，开发者只需复核结果，因此对逻辑错误代价高、又缺少形式化人手的团队更有吸引力。
+  usage_reason_en: 'Inference: versus hand-writing proofs, it delegates counterexample or proof generation
+    to the tool so developers only review results, appealing to teams with costly logic bugs and no formal-methods
+    staff.'

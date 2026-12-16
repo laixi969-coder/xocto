@@ -1,6 +1,6 @@
 ---
 slug: ai融资凛冬加速到来anthropic罕见出手为数据中心租赁方分担利息
-name: AI融资凛冬加速到来？Anthropic罕见出手：为数据中心租赁方分担利息
+name: Anthropic
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiSEFVX3lxTE85WFJ1ZFR2aUJz
 summary: AI融资凛冬加速到来？Anthropic罕见出手：为数据中心租赁方分担利息 财联社
 first_seen: '2026-12-15T16:03:05Z'
 last_seen: '2026-12-15T16:03:05Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# AI融资凛冬加速到来？Anthropic罕见出手：为数据中心租赁方分担利息
+# Anthropic
 
 AI融资凛冬加速到来？Anthropic罕见出手：为数据中心租赁方分担利息 财联社
 

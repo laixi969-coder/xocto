@@ -1,6 +1,6 @@
 ---
 slug: vercel-terraform-provider-supports-oidc-token-exchange
-name: Vercel Terraform provider supports OIDC token exchange
+name: Vercel Terraform provider
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://vercel.com/changelog/vercel-terraform-provider-supports-o
 summary: ''
 first_seen: '2026-12-15T16:02:57Z'
 last_seen: '2026-12-15T16:02:57Z'
-status: pending_filter
+status: rejected
 sources:
 - officialfeeds
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# Vercel Terraform provider supports OIDC token exchange
+# Vercel Terraform provider
 
 _（源没给简介）_
 

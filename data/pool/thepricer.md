@@ -21,7 +21,7 @@ canonical_url: https://thepricer.org/ai-was-cheap-until-we-couldnt-work-without-
 summary: AI was cheap until we couldn't work without it
 first_seen: '2026-12-16T09:51:31Z'
 last_seen: '2026-12-16T09:51:31Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

@@ -1,0 +1,42 @@
+- id: req-initial-loosn-2026-12-16
+  project_slug: loosn
+  level: initial
+  reviewed_at: '2026-12-16T09:51:31Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决居家康复训练缺少指导、到诊所成本高的问题，痛点具体且与康复依从性直接相关。
+    evidence_ids:
+    - ev-fb9af7c00a2573fa
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品页一句描述，无用户评价、采用或留存数据，共识强度无法判断。
+    evidence_ids:
+    - ev-fb9af7c00a2573fa
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与付费方式；可能按疗程向患者收费或与诊所合作，属推断。
+    evidence_ids:
+    - ev-fb9af7c00a2573fa
+  - gate: truth
+    status: insufficient
+    reason: AI 如何纠正动作、持证治疗师参与程度及医疗安全边界均未说明，交付确定性待核验。
+    evidence_ids:
+    - ev-fb9af7c00a2573fa
+  next_validation: 收集 Loosn 官网或产品页关于定价、治疗师参与方式、动作纠正机制与安全说明的公开内容。
+  market: ''
+  job: 居家康复患者在无法按时到诊所时，用手机完成一次 13 分钟的物理治疗训练。
+  job_en: Home rehab patients who cannot reach a clinic on schedule complete a 13-minute physical therapy
+    session on their phone.
+  pain: 康复训练需要按频率坚持，但到诊所成本高、排队久，在家自行练习又缺少动作纠正，容易做错或放弃。
+  pain_en: Rehab requires frequent, consistent practice, but clinic visits are costly and slow, and self-practice
+    at home lacks posture correction, leading to errors or dropout.
+  current_alternative: 定期到诊所由物理治疗师面诊，或在家看视频、照纸质康复计划自行练习。
+  current_alternative_en: Regular in-clinic visits with a physical therapist, or following videos and
+    paper rehab plans at home on one's own.
+  usage_reason: 推断：产品把一次训练压缩为 13 分钟的引导式会话，并由持证治疗师背书，省去预约和通勤，同时比看视频多了指导环节，因此无法频繁到诊所的康复患者会尝试它。
+  usage_reason_en: 'Inference: the product compresses a session into a 13-minute guided flow backed by
+    licensed therapists, removing booking and commuting while adding guidance beyond watching videos,
+    so rehab patients who cannot visit a clinic often would try it.'

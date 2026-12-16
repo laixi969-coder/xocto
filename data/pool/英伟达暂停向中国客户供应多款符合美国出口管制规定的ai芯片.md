@@ -3,9 +3,12 @@ slug: 英伟达暂停向中国客户供应多款符合美国出口管制规定�
 name: 英伟达暂停向中国客户供应多款符合美国出口管制规定的AI芯片
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: 据报道，英伟达暂停向中国客户供应多款符合美国出口管制规定的AI芯片。该变化意味着中国客户可获得的合规算力供给收紧，可能推高本地AI应用的算力成本、延长交付周期，并促使客户转向国产替代或调整部署节奏（推断）。
 inspiration: ''
-summary_en: ''
+summary_en: Reports say Nvidia has suspended supply of several AI chips that comply with U.S. export controls
+  to Chinese customers. The change means compliant compute supply available to Chinese customers is tightening,
+  which could raise compute costs for local AI applications, lengthen delivery cycles, and push customers
+  toward domestic alternatives or adjusted deployment schedules (inference).
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -21,7 +24,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiygNBVV95cUxQYXpPOFh3T3ps
 summary: 英伟达暂停向中国客户供应多款符合美国出口管制规定的AI芯片 RFI
 first_seen: '2026-12-15T16:03:05Z'
 last_seen: '2026-12-15T16:03:05Z'
-status: pending_filter
+status: market_context
 sources:
 - newssearch
 sightings:

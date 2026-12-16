@@ -1,0 +1,44 @@
+- id: req-initial-cv-maker-2026-12-16
+  project_slug: cv-maker
+  level: initial
+  reviewed_at: '2026-12-16T09:51:31Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决求职者针对不同职位反复改写简历、管理求职材料的需求，痛点具体且旧替代流程明确。
+    evidence_ids:
+    - ev-fb33583c98216762
+  - gate: consensus
+    status: insufficient
+    reason: 仅有少量社区关注，没有用户反馈或采用数据，尚不能判断求职者是否形成使用共识。
+    evidence_ids:
+    - ev-fb33583c98216762
+  - gate: model
+    status: insufficient
+    reason: 开源免费，未披露付费路径；可能的买方是求职者个人或招聘服务机构，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-fb33583c98216762
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明简历生成质量、人工确认环节与交付确定性，需查看仓库文档或实测。
+    evidence_ids:
+    - ev-fb33583c98216762
+  next_validation: 查看该开源仓库的 README 与 issue，确认简历生成的具体输入输出、人工确认流程及是否有用户使用反馈。
+  market: ''
+  job: 求职者在投递前整理个人经历与目标职位信息，需要生成或修改简历并管理多份求职材料。
+  job_en: Job seekers organize personal experience and target job information before applying, needing
+    to generate or revise resumes and manage multiple application materials.
+  pain: 简历需要针对不同职位反复改写，经历与职位信息分散在本地文件，手工复制到在线模板站既费时又有隐私顾虑。
+  pain_en: Resumes must be repeatedly rewritten for different roles, and experience and job information
+    are scattered across local files; manually copying them into online template sites is time-consuming
+    and raises privacy concerns.
+  current_alternative: 在线简历模板站、Word 文档手工修改，或直接把经历粘贴进通用聊天助手。
+  current_alternative_en: Online resume template sites, manual editing in Word documents, or pasting experience
+    directly into general-purpose chat assistants.
+  usage_reason: 推断：相较手工复制到模板站，它让 Claude 通过 MCP 直接读取本地简历与职位信息并生成修改稿，减少重复粘贴和上传步骤，同时把数据留在本地；重视隐私且频繁改简历的求职者会因此选择它。
+  usage_reason_en: 'Inference: compared with manually copying into template sites, it lets Claude read
+    local resume and job information via MCP and produce revisions, cutting repeated pasting and upload
+    steps while keeping data local; privacy-conscious job seekers who revise resumes frequently would
+    choose it for this.'

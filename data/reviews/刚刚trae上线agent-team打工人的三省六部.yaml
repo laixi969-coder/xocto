@@ -1,0 +1,43 @@
+- id: req-initial-刚刚trae上线agent-team打工人的三省六部-2026-12-16
+  project_slug: 刚刚trae上线agent-team打工人的三省六部
+  level: initial
+  reviewed_at: '2026-12-15T16:02:57Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决跨模块改动时单会话上下文混杂、需手工拆分任务的痛点，旧做法是逐项处理再自行合并，结构上成立。
+    evidence_ids:
+    - ev-b7e5a032eef870e6
+  - gate: consensus
+    status: insufficient
+    reason: 仅有发布报道，未见用户评价、采用规模或客户案例，无法判断开发者是否已形成使用共识。
+    evidence_ids:
+    - ev-b7e5a032eef870e6
+  - gate: model
+    status: insufficient
+    reason: 材料未披露定价、付费方式或买方，模式关无法判断；这是证据缺口，不是需求不成立。
+    evidence_ids:
+    - ev-b7e5a032eef870e6
+  - gate: truth
+    status: insufficient
+    reason: 多智能体协作能否稳定交付合并结果、人工确认边界如何，材料未说明，需核验实际协作机制。
+    evidence_ids:
+    - ev-b7e5a032eef870e6
+  next_validation: 收集 TRAE 官方文档或发布说明中 Agent Team 的任务分工、合并与验证流程，以及是否披露定价或团队版信息。
+  market: ''
+  job: 开发者在多模块代码库中需要并行拆分任务时，把需求交给 TRAE 的 Agent Team，由多个智能体分别处理并汇总修改与验证结果。
+  job_en: When a multi-module codebase needs parallel task splitting, developers hand requirements to
+    TRAE's Agent Team so multiple agents handle parts and return combined changes and verification results.
+  pain: 单会话助手在跨模块改动时上下文容易混杂，开发者要反复切换会话、手工拆分任务并逐项核对结果。
+  pain_en: A single-session assistant mixes context during cross-module changes, forcing developers to
+    switch sessions, split tasks by hand and check results item by item.
+  current_alternative: 开发者目前用单个编码助手会话逐项处理，或手工拆分任务后分别执行，再自行合并与测试。
+  current_alternative_en: Developers currently work through one coding-assistant session item by item,
+    or split tasks manually, run them separately and merge and test by hand.
+  usage_reason: 相较单会话逐项处理，Agent Team 把任务分给多个智能体并行推进，减少开发者手工拆分与切换会话的步骤；推断需要跨模块改动的团队会在任务量大时选择它，但协作机制与结果可靠性仍待核验。
+  usage_reason_en: Compared with handling items in one session, Agent Team assigns tasks to multiple agents
+    in parallel, cutting the manual splitting and session switching; teams facing large cross-module changes
+    would likely choose it (inference), though collaboration mechanics and result reliability remain to
+    be verified.

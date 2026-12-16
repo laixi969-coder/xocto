@@ -1,11 +1,13 @@
 ---
 slug: costco-says-ai-chatbot-referrals-jumped-triple-digits-fuelin
-name: Costco Says AI Chatbot Referrals Jumped Triple Digits, Fueling Record Cyber Week Sales
+name: Costco
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: 2026年12月14日报道称，Costco 表示其 AI 聊天机器人带来的推荐流量实现三位数增长，并推动网络周销售创纪录。该事实说明零售商的 AI 导购入口已能影响流量与销售，但材料未给出基数与归因口径，不能据此推断整个零售行业已转向。
 inspiration: ''
-summary_en: ''
+summary_en: A December 14, 2026 report says Costco stated AI chatbot referrals jumped triple digits and
+  fueled record Cyber Week sales. This shows a retailer's AI shopping entry can affect traffic and sales,
+  but without baseline or attribution details it cannot be read as an industry-wide shift.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -22,7 +24,7 @@ summary: Costco Says AI Chatbot Referrals Jumped Triple Digits, Fueling Record C
   Finance
 first_seen: '2026-12-15T16:03:05Z'
 last_seen: '2026-12-15T16:03:05Z'
-status: pending_filter
+status: market_context
 sources:
 - newssearch
 sightings:
@@ -33,7 +35,7 @@ sightings:
   kind: news
 ---
 
-# Costco Says AI Chatbot Referrals Jumped Triple Digits, Fueling Record Cyber Week Sales
+# Costco
 
 Costco Says AI Chatbot Referrals Jumped Triple Digits, Fueling Record Cyber Week Sales BigGo Finance
 

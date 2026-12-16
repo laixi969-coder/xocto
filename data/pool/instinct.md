@@ -3,38 +3,37 @@ slug: instinct
 name: Instinct
 builder: Spear Street Technology
 category: 通用助手
-summary_zh: Instinct 是一款面向普通消费者的个人助理应用。用户无需切换至复杂网页或独立工作台，直接在系统短信、RCS 或专用移动客户端中发送文字与发起通话，由系统调用智能体处理日程安排、信息答复与日常任务，人工可在客户端中随时核验并介入调整。
-inspiration: 寄生于第三方 IM 通道的 AI 助理正遭遇平台封禁与规则挤压。创业切入点在于迅速补齐独立客户端，同时借道系统级 RCS 或运营商短信协议建立原生触达，避免核心用户关系被单一头部社交软件卡脖子。
-summary_en: Instinct is a personal AI assistant that allows consumers to handle schedules, queries, and
-  daily tasks via text messages, RCS, and phone calls. Users interact directly within messaging channels
-  or its standalone app, keeping daily workflow friction low.
-inspiration_en: AI agents built inside third-party messaging apps face severe platform risk. Teams must
-  establish standalone apps while adopting native RCS to secure direct user touchpoints.
+summary_zh: Instinct 面向通过短信或电话交代待办的个人用户：用户把订位、订票、改约牙医和晚餐、支付当月账单等事项发给它，它代为执行并回报航班延误等变化。官网称其可主动提醒，但具体执行流程、支付授权方式和交付确认仍待核验。
+inspiration: 趋势是个人代理从“回答问题”转向“替人跑腿”，Google 已把同类能力放进 Gemini 代理。切入可放在高频、可核验的本地事务（改约、订位、账单），以短信或电话这类无需新装应用的入口交付，并按成功完成的事务收费；通用助手覆盖不到的本地商户与支付环节是可能的差异点。
+summary_en: 'Instinct targets individuals who hand off to-dos by text or phone: they send it tasks such
+  as booking tables and flights, rescheduling dentist and dinner appointments, and paying monthly bills,
+  and it executes them and reports changes like flight delays. The site says it can act proactively, but
+  the execution flow, payment authorization and delivery confirmation remain to be verified.'
+inspiration_en: The trend is personal agents moving from answering questions to running errands, with
+  Google folding similar capability into its Gemini agent. A wedge is high-frequency, verifiable local
+  tasks such as rescheduling, reservations and bills, delivered through text or phone without a new app
+  and priced per completed task; local merchant and payment coverage that general assistants lack may
+  be the differentiator.
 priority_review: true
 project_type: new_application
-industries:
-- 消费互联网
-- 通信服务
-industries_en:
-- Consumer Internet
-- Telecommunications
+industries: []
+industries_en: []
 jobs:
-- 个人助理
-- 普通消费者
+- 个人用户通过短信或电话交代待办，让助手代为订位、订票、改约牙医和晚餐并支付当月账单
+- 用户与朋友共同规划行程时，让助手从选日期推进到预订住宿
 jobs_en:
-- Personal Assistant
-- Consumer
-regions:
-- 美国
-regions_en:
-- United States
+- Individuals hand off to-dos by text or phone so the assistant books tables and flights, reschedules
+  dentist and dinner appointments, and pays monthly bills
+- Users planning a trip with friends have the assistant move from picking dates to booking the stay
+regions: []
+regions_en: []
 open_source: false
 url: https://instinct.com/
 canonical_url: https://instinct.com
 summary: A personal AI assistant accessed through text and phone calls.
 first_seen: '2026-08-29T03:43:29Z'
 last_seen: '2026-12-16T09:51:06Z'
-status: pending_filter
+status: queued
 sources:
 - newssearch
 - marketfeeds

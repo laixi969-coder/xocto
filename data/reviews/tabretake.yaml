@@ -1,0 +1,42 @@
+- id: req-initial-tabretake-2026-12-16
+  project_slug: tabretake
+  level: initial
+  reviewed_at: '2026-12-15T16:02:15Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它解决界面更新后演示视频过期、需要重复录制的问题，但公开材料未说明 AI 参与哪一步，也未证明脚本化录制比人工重录更省事。
+    evidence_ids:
+    - ev-ff161a5e35cd82c5
+  - gate: consensus
+    status: insufficient
+    reason: 仅有社区关注，没有用户反馈、客户案例或重复使用证据，无法判断产品团队是否已把它纳入演示制作流程。
+    evidence_ids:
+    - ev-ff161a5e35cd82c5
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露付费路径；可能的买方是产品团队或市场团队，但这是推断，不是已验证事实。
+    evidence_ids:
+    - ev-ff161a5e35cd82c5
+  - gate: truth
+    status: insufficient
+    reason: 公开材料只说明用 Playwright 和 FFmpeg 重录，未说明 AI 如何参与、脚本如何维护，以及录制结果是否稳定可交付。
+    evidence_ids:
+    - ev-ff161a5e35cd82c5
+  next_validation: 收集 TabRetake 仓库的 README、issue 或 discussion，确认 AI 参与的具体步骤、脚本维护方式及用户实际使用反馈。
+  market: ''
+  job: 产品团队在界面更新后，需要把旧演示视频重新录制成与当前版本一致的片段，用于官网、销售或发布材料。
+  job_en: After a UI update, product teams need to re-record old demo videos so they match the current
+    version for websites, sales, or launch materials.
+  pain: 旧演示视频会随界面改版过期，人工重录和剪辑需要重复操作，且难以保证每次步骤一致。
+  pain_en: Old demo videos go stale after UI changes; manual re-recording and editing repeat the same
+    work and make step consistency hard to guarantee.
+  current_alternative: 人工使用录屏软件重录，再用剪辑软件裁切和拼接；部分团队使用 Playwright 脚本自行录制。
+  current_alternative_en: Teams manually re-record with screen capture software and edit clips, or write
+    their own Playwright scripts to record.
+  usage_reason: 推断：相较人工重录，JSON 步骤可重复执行，减少逐次点击和剪辑的负担；但公开材料未说明 AI 作用、脚本维护成本或实际采用，尚不能确认用户会因此选择它。
+  usage_reason_en: 'Inference: compared with manual re-recording, JSON steps can be replayed to reduce
+    repeated clicking and editing; however, public materials do not explain the AI role, script maintenance
+    cost, or actual adoption, so user choice is not yet established.'

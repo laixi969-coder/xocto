@@ -1,0 +1,42 @@
+- id: req-initial-a0lite-2026-12-16
+  project_slug: a0lite
+  level: initial
+  reviewed_at: '2026-12-16T09:51:35Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 材料只称其为高效 AI 代理，未说明具体任务、输入、动作和交付，无法还原旧工作流。
+    evidence_ids:
+    - ev-20a1636001821e52
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标和分叉只反映关注度，没有用户反馈或持续使用证据。
+    evidence_ids:
+    - ev-20a1636001821e52
+  - gate: model
+    status: insufficient
+    reason: 开源项目未说明商业路径、付费方或服务边界。
+    evidence_ids:
+    - ev-20a1636001821e52
+  - gate: truth
+    status: insufficient
+    reason: 未提供任务完成标准、安全边界或人工接管机制，交付确定性无法核验。
+    evidence_ids:
+    - ev-20a1636001821e52
+  next_validation: 收集仓库 README 中的具体任务示例、运行依赖和可复现输出。
+  market: ''
+  job: 开发者在本地或受限环境中运行轻量代理，处理代码或开发任务并取得可核对结果。
+  job_en: Developers run a lightweight agent locally or in constrained environments to handle code or
+    development tasks and obtain checkable results.
+  pain: 通用代理可能依赖较多组件或资源，开发者需要更轻的替代方案，但材料未说明具体痛点或失败场景。
+  pain_en: General-purpose agents may require many components or resources, and developers need lighter
+    alternatives, but the material does not identify a specific pain point or failure scenario.
+  current_alternative: 使用通用代理框架、脚本或手工执行开发任务。
+  current_alternative_en: Using general agent frameworks, scripts or manual execution for development
+    tasks.
+  usage_reason: 推断：若轻量代理能在较少依赖下完成明确任务并给出可复核输出，开发者会在资源受限或希望减少配置时选择它；当前材料未证明任务闭环。
+  usage_reason_en: 'Inference: if the lightweight agent completes a defined task with fewer dependencies
+    and produces reviewable output, developers may choose it under resource constraints or to reduce setup;
+    current material does not show a task loop.'

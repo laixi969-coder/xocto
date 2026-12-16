@@ -1,0 +1,40 @@
+- id: req-initial-实测-豆包手机跨应用自动操作下线字节转身把智能体收进应用层-2026-12-16
+  project_slug: 实测-豆包手机跨应用自动操作下线字节转身把智能体收进应用层
+  level: initial
+  reviewed_at: '2026-12-15T16:03:05Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决手机用户跨应用办事时反复切换和复制的负担，任务与痛点具体。
+    evidence_ids:
+    - ev-74e75efa7e0cbd3e
+  - gate: consensus
+    status: insufficient
+    reason: 功能下线说明跨应用自动操作未持续运行，应用层智能体的采用情况尚无公开数据。
+    evidence_ids:
+    - ev-74e75efa7e0cbd3e
+  - gate: model
+    status: insufficient
+    reason: 豆包为免费通用助手，应用层智能体的付费路径未披露。
+    evidence_ids:
+    - ev-74e75efa7e0cbd3e
+  - gate: truth
+    status: challenged
+    reason: 跨应用自动操作已下线，平台权限与安全边界使交付确定性存疑，替代方案未说明。
+    evidence_ids:
+    - ev-74e75efa7e0cbd3e
+  next_validation: 字节或豆包官方关于应用层智能体功能范围、权限边界与上线时间的公开说明。
+  market: ''
+  job: 手机用户在跨应用订票、比价或整理信息时，处理多个应用里的订单与消息，完成一项连贯任务。
+  job_en: Phone users handle orders and messages across multiple apps to complete a continuous task such
+    as booking, price comparison or information gathering.
+  pain: 跨应用任务需要在多个界面间反复切换、复制信息，步骤繁琐且容易遗漏。
+  pain_en: Cross-app tasks require repeated switching and copying between interfaces, which is tedious
+    and error-prone.
+  current_alternative: 用户手动在多个应用间切换操作，或使用各应用自带的助手。
+  current_alternative_en: Users manually switch between apps, or use each app's built-in assistant.
+  usage_reason: 推断：若应用内智能体能直接读取订单与消息并完成下一步操作，用户可省去跨应用切换和复制，因此高频跨应用办事的用户会尝试。
+  usage_reason_en: 'Inference: if an in-app agent can read orders and messages and take the next step
+    directly, users avoid cross-app switching and copying, so frequent multi-app users would try it.'

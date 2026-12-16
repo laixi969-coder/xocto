@@ -1,0 +1,45 @@
+- id: req-initial-dsh-no-telemetry-2026-12-16
+  project_slug: dsh-no-telemetry
+  level: initial
+  reviewed_at: '2026-12-15T16:02:26Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决编码代理遥测与会话日志外发难以确认的痛点，并提供抓包验证这一可核对结果；具体覆盖范围仍待核验。
+    evidence_ids:
+    - ev-4be884f9c220edcb
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 79 增至 84，仅反映关注度，缺少用户反馈或采用案例证明持续使用。
+    evidence_ids:
+    - ev-4be884f9c220edcb
+    - ev-ffb72fb211fa0150
+  - gate: model
+    status: insufficient
+    reason: 开源脚本未披露定价或付费路径，买方可能是企业安全或合规预算，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-4be884f9c220edcb
+  - gate: truth
+    status: insufficient
+    reason: 关闭与抓包验证能否覆盖全部外发路径、是否随上游版本失效，公开材料未说明。
+    evidence_ids:
+    - ev-4be884f9c220edcb
+  next_validation: 收集该仓库的 issue 与讨论，核对用户报告的验证结果及上游版本变化后的失效情况。
+  market: ''
+  job: 使用 DeepSeek Harness 的开发者或安全团队在会话涉及敏感代码时，关闭遥测与会话日志上传、剥离身份请求头，并用沙箱抓包脚本核对实际网络请求，以完成合规审查。
+  job_en: Developers or security teams using DeepSeek Harness, when sessions involve sensitive code, disable
+    telemetry and session-log uploads, strip identity headers, and check actual network requests with
+    a sandboxed packet-capture script to complete compliance review.
+  pain: 编码代理默认上传遥测和会话日志，团队无法确认敏感代码是否外发，合规审查缺少可复核的证据。
+  pain_en: Coding agents upload telemetry and session logs by default, so teams cannot confirm whether
+    sensitive code leaves the environment, and compliance review lacks reviewable evidence.
+  current_alternative: 依赖工具自带开关、阅读文档或手工抓包排查，缺少可重复的验证步骤。
+  current_alternative_en: Relying on built-in switches, reading documentation, or manual packet capture,
+    without a repeatable verification step.
+  usage_reason: 推断：相较只改配置或读文档，它把关闭动作与沙箱抓包验证放在一起，让团队能直接核对请求是否仍带身份头或上传日志，减少合规审查中反复排查的负担；因此处理敏感代码的研发与安全团队会在审查前选择它。
+  usage_reason_en: 'Inference: compared with only changing settings or reading docs, it pairs disabling
+    with sandboxed packet-capture verification, letting teams check whether requests still carry identity
+    headers or upload logs, reducing repeated troubleshooting in compliance review; teams handling sensitive
+    code would choose it before review.'

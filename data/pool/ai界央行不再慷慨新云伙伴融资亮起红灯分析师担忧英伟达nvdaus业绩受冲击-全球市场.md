@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHR1ZHTFdGaEF3
 summary: “AI界央行”不再慷慨？新云伙伴融资亮起红灯，分析师担忧英伟达(NVDA.US)业绩受冲击_全球市场 证券之星
 first_seen: '2026-12-15T16:03:05Z'
 last_seen: '2026-12-15T16:03:05Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
