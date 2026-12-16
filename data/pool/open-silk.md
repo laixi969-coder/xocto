@@ -22,18 +22,18 @@ summary: OpenSilk — the Trust-First AI-Native, open source business applicatio
   90% done (target). Build with Dual Trust. People and AI build business software on a trusted technical
   and accounting foundation. TypeScript, GPL-2.0-or-later.
 first_seen: '2026-12-08T07:43:07Z'
-last_seen: '2026-12-15T16:02:26Z'
+last_seen: '2026-12-16T09:51:35Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://bizcity.vn/vibe-anything/clone-everything/
-  seen_at: '2026-12-15T16:02:26Z'
+  seen_at: '2026-12-16T09:51:35Z'
   metrics:
-    stars: 68
+    stars: 67
     forks: 2
-    open_issues: 9
+    open_issues: 6
   kind: product
 ---
 

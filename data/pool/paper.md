@@ -34,8 +34,8 @@ summary: Named to Madrona's 2026 Intelligent Applications 40 (Early stage). Near
   with Cognition, CodeRabbit, and Zed, CRM with Clarify, quote-to-cash with Roadrunner, and design with
   Paper.
 first_seen: '2026-08-31T15:00:01+00:00'
-last_seen: '2026-12-02T17:29:03Z'
-status: watching
+last_seen: '2026-12-16T09:52:07Z'
+status: pending_filter
 sources:
 - ia40
 - newssearch
@@ -154,6 +154,11 @@ sightings:
 - source: marketfeeds
   url: https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/
   seen_at: '2026-12-02T17:29:03Z'
+  metrics: {}
+  kind: news
+- source: marketfeeds
+  url: https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/
+  seen_at: '2026-12-16T09:52:07Z'
   metrics: {}
   kind: news
 ---

@@ -22,16 +22,16 @@ summary: AblitModels is a unified AI API platform providing access to multiple A
   and abliterated LLMs. Built for developers, it simplifies model integration through a single API for
   AI applications, agents, and custom workflows.
 first_seen: '2026-12-12T11:52:09Z'
-last_seen: '2026-12-15T16:02:26Z'
+last_seen: '2026-12-16T09:51:35Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://www.ablitmodels.com
-  seen_at: '2026-12-15T16:02:26Z'
+  seen_at: '2026-12-16T09:51:35Z'
   metrics:
-    stars: 74
+    stars: 82
     forks: 11
     open_issues: 0
   kind: product

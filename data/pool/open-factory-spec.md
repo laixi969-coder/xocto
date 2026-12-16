@@ -40,18 +40,18 @@ url: https://github.com/warpdotdev/open-factory-spec
 canonical_url: https://github.com/warpdotdev/open-factory-spec
 summary: Open Factory Spec is an open, declarative specification for building software factories.
 first_seen: '2026-12-11T11:34:52Z'
-last_seen: '2026-12-15T16:02:26Z'
+last_seen: '2026-12-16T09:51:35Z'
 status: queued
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/warpdotdev/open-factory-spec
-  seen_at: '2026-12-15T16:02:26Z'
+  seen_at: '2026-12-16T09:51:35Z'
   metrics:
-    stars: 1384
-    forks: 94
-    open_issues: 3
+    stars: 1435
+    forks: 96
+    open_issues: 7
   kind: product
 ---
 

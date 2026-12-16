@@ -21,17 +21,17 @@ canonical_url: https://trueinterview.io/agent
 summary: 'Open-source job-search skills for Claude Code, Codex, Cursor, Copilot and Gemini CLI: score
   roles, tailor your résumé, fill applications up to Submit, track and prep. Uses the TrueInterview MCP.'
 first_seen: '2026-12-15T16:02:26Z'
-last_seen: '2026-12-15T16:02:26Z'
+last_seen: '2026-12-16T09:51:35Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://trueinterview.io/agent
-  seen_at: '2026-12-15T16:02:26Z'
+  seen_at: '2026-12-16T09:51:35Z'
   metrics:
-    stars: 169
-    forks: 23
+    stars: 178
+    forks: 24
     open_issues: 1
   kind: product
 ---

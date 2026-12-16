@@ -38,16 +38,16 @@ summary: MCP server connecting AI assistants to the Spanish National Statistics 
   API. Enables access to official demographic, economic and social statistics, making it easy to search,
   retrieve and analyze reliable data using natural language.
 first_seen: '2026-11-27T04:16:07Z'
-last_seen: '2026-12-15T16:02:26Z'
+last_seen: '2026-12-16T09:51:35Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/es-ine/mcp
-  seen_at: '2026-12-15T16:02:26Z'
+  seen_at: '2026-12-16T09:51:35Z'
   metrics:
-    stars: 319
+    stars: 320
     forks: 20
     open_issues: 0
   kind: product

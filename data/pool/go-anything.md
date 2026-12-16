@@ -31,17 +31,17 @@ canonical_url: https://go-anything.com
 summary: Rewrite your app in Go, piece by piece, checked against the original at every step. Works with
   TypeScript, JavaScript, Python, Rust, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.
 first_seen: '2026-12-09T06:46:25Z'
-last_seen: '2026-12-15T16:02:26Z'
+last_seen: '2026-12-16T09:51:35Z'
 status: queued
 sources:
 - github
 sightings:
 - source: github
   url: https://go-anything.com
-  seen_at: '2026-12-15T16:02:26Z'
+  seen_at: '2026-12-16T09:51:35Z'
   metrics:
-    stars: 495
-    forks: 42
+    stars: 500
+    forks: 41
     open_issues: 0
   kind: product
 ---

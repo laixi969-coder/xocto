@@ -34,16 +34,16 @@ canonical_url: https://github.com/sidharthrajaram/walle
 summary: Cleans up after your coding agents like Claude Code and Codex. Entirely local utility, skill,
   and menu bar extension.
 first_seen: '2026-12-07T03:31:14Z'
-last_seen: '2026-12-15T16:02:26Z'
+last_seen: '2026-12-16T09:51:35Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/sidharthrajaram/walle
-  seen_at: '2026-12-15T16:02:26Z'
+  seen_at: '2026-12-16T09:51:35Z'
   metrics:
-    stars: 640
+    stars: 644
     forks: 60
     open_issues: 4
   kind: product

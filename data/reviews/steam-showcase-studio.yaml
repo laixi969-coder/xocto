@@ -43,3 +43,42 @@
   usage_reason_en: Versus manual per-image cutout and layout, the tool compresses cutout and arrangement
     into one local pass; MCP lets agents call it automatically, cutting app-switching steps. (inference;
     no user feedback or case study yet confirming retention)
+- id: req-initial-steam-showcase-studio-2026-12-16
+  project_slug: steam-showcase-studio
+  level: initial
+  reviewed_at: '2026-12-16T09:51:35Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它试图帮助用户完成：“Steam 玩家在本地网页工作台中搭建个人资料展示页，AI 对动漫风格素材做角色抠图，产出可直接嵌入 Steam 资料的展示图；工具同时暴露 MCP Server
+      接口供外部 AI”。公开用户材料同时记录了痛点或既有替代行为，价值结构已有依据。
+    evidence_ids:
+    - ev-4f91d45b4791d39f
+  - gate: consensus
+    status: insufficient
+    reason: 公开代码仓库记录为 95 个收藏；这说明社区注意到它，但不足以证明目标用户会持续使用或付费。
+    evidence_ids:
+    - ev-fdd8b6db218902de
+  - gate: model
+    status: insufficient
+    reason: 付钱的人尚未核验：未见付费主体、定价或单位经济；这是模式缺口，不是需求不存在。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 交付能否确定发生、以及人工/安全边界，尚缺可复现的公开证据。
+    evidence_ids: []
+  next_validation: 公开补证：追踪项目文档、issue 和 discussion，确认谁在何种强场景部署、替代了什么旧流程。
+  market: ''
+  job: Steam 玩家、二次元内容创作者
+  job_en: Steam gamers, anime content creators
+  pain: 它试图减少完成这项任务时的摩擦；公开用户材料尚未说明不解决的具体代价、发生频率或后果。
+  pain_en: The product targets friction in this job, but public user evidence does not yet show the cost,
+    frequency, or consequence of leaving it unsolved.
+  current_alternative: 公开材料尚未说明用户目前如何完成这项工作、它实际替代了什么。
+  current_alternative_en: Public materials do not yet show how users complete this job today or what they
+    replace.
+  usage_reason: 用户要完成的任务是：Steam 玩家、二次元内容创作者；现有材料尚未说明，用户相较原有做法为什么会选择它。
+  usage_reason_en: 'The task is: Steam gamers, anime content creators Public materials do not yet explain
+    why users choose this product over their existing approach.'

@@ -22,16 +22,16 @@ summary: Deterministic zero-token Claude Code & AI coding agent guardrails + std
   reduction (-99.6% schema tokens) & 50-server MCP token benchmark. 5 pure-Python stdlib skills (token-autopsy,
   mcp-diet, egress-shield, atomic-edit-guard, slop-gate) for Claude Code, Cursor, Codex & Antigravity.
 first_seen: '2026-12-15T16:02:26Z'
-last_seen: '2026-12-15T16:02:26Z'
+last_seen: '2026-12-16T09:51:35Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://mikaozhao-dot.github.io/hardfence/
-  seen_at: '2026-12-15T16:02:26Z'
+  seen_at: '2026-12-16T09:51:35Z'
   metrics:
-    stars: 47
+    stars: 48
     forks: 5
     open_issues: 2
   kind: product

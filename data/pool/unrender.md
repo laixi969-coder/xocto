@@ -44,16 +44,16 @@ canonical_url: https://github.com/chingswy/unrender
 summary: 'Agent skill that turns a photo into Blender Python code, then renders it photorealistically
   in Cycles. No 3D reconstruction, no imported models: every mesh, material and light is code.'
 first_seen: '2026-12-11T11:34:52Z'
-last_seen: '2026-12-15T16:02:26Z'
+last_seen: '2026-12-16T09:51:35Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/chingswy/unrender
-  seen_at: '2026-12-15T16:02:26Z'
+  seen_at: '2026-12-16T09:51:35Z'
   metrics:
-    stars: 261
+    stars: 266
     forks: 16
     open_issues: 0
   kind: product

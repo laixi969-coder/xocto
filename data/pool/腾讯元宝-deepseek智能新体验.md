@@ -11,27 +11,33 @@ inspiration_en: When a giant advertises someone else's model, that layer is alre
   buy monthly actives, not a daily habit. Don't build another national assistant—pick homework or office
   work that 腾讯元宝 only does on the side, and make it worth paying for.
 priority_review: false
+project_type: ''
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
 url: https://www.aicpb.com/product/腾讯元宝-「DeepSeek+」智能新体验/appid1D6F37B81
 canonical_url: https://aicpb.com/product/腾讯元宝-「DeepSeek+」智能新体验/appid1D6F37B81
 summary: AI拍题答疑P图搜索工具，深度思考写作编程学习办公助手
 first_seen: '2026-08-11T05:03:23Z'
-last_seen: '2026-08-13T11:28:34Z'
+last_seen: '2026-12-16T09:52:21Z'
 status: analyzed
 sources:
 - aicpb
 sightings:
 - source: aicpb
   url: https://www.aicpb.com/product/腾讯元宝-「DeepSeek+」智能新体验/appid1D6F37B81
-  seen_at: '2026-08-13T11:28:34Z'
+  seen_at: '2026-12-16T09:52:21Z'
   metrics:
     raw_value: 103.92M
     value: 103920000.0
     metric: mau
     mom_raw: -7.05%
     mom_percent: -7.05
-    boards:
-    - 国内总榜
-    - 全球总榜
+  kind: product
 ---
 
 # 腾讯元宝-「DeepSeek+」智能新体验

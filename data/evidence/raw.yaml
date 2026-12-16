@@ -124,3 +124,17 @@
     \ user 来说，如果自己已经有 Tailscale 或局域网环境，完全可以不使用官方 relay，把它当作一个备选就好。\r\n\r\n### 0.22.0 远程控制：局域网和 Tailscale\
     \ 直连\r\n\r\n这版把远程控制和 Settings → Remote access 重新做了一遍：\r\n\r\n![Settings → Remote access 页面，顶部是实时连接拓扑图，下面是三个入站通道和设备路由](https://raw.githubusercontent.com/yicheng47/runner/a3ec832d1d535f137ec76e37236e7a4b919f0820/assets/remote-access-topology-0.22.0.png)\r\
     \n\r\n* 局域网和 Tails"
+- id: ev-7b88226aae0e0715
+  project_slug: raw
+  url: https://www.v2ex.com/t/1265179
+  title: 开源了 Faster Mac Use v1.0.1，Mac 打字时让 CUA 尽量待在后台
+  published_at: '2026-12-16T07:12:12Z'
+  collected_at: '2026-12-16T09:51:29Z'
+  source_kind: product
+  tier: independent
+  fact: "平时在 Mac 上用 CUA 最烦两件事，正打着字突然被抢焦点，还有动不动反复截图烧 Token。市面上 Coding Harness 自带的水平不一，我自己觉得 Codex 的挺好用，不过按平时卡壳的地方，还是单独写了个开源的\
+    \ Faster Mac Use（fmu）v1.0.1，只跑 Mac，提供 CLI 和 MCP 接不同 Agent。\r\n\r\n已登录 Chrome 走 MV3，能直连的只读接口走 `fmu\
+    \ site`，原生 Mac App 走 AX，万不得已才看截图操作。多个 Agent 能各自用虚拟光标并行，加上 Live View 画中画实时预览，菜单栏点 Stop 就能随时停下 FMU 后续操作。\r\
+    \n\r\n默认尽量跑在后台，五组测试都没抢过焦点。本机 10 步网页订单测试，预热后引擎耗时约 281 ms，估算累计输入 5,161 Token。\r\n\r\nhttps://raw.githubusercontent.com/lifan-builds/faster-mac-use/main/docs/assets/fmu-background.webp\r\
+    \nhttps://raw.githubusercontent.com/lifan-builds/faster-mac-use/main/docs/assets/fmu-zero-tab-cli.webp\r\
+    \nhttps://clifan.com/faster-mac-use/\r\nhttps://github.com/lifan-builds/faster-mac-use"

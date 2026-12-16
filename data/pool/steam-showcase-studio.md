@@ -36,16 +36,16 @@ canonical_url: https://github.com/Laz1do/steam-showcase-studio
 summary: All-in-one Steam Profile Showcase Builder, 4-Language Local Web Workbench, AI Anime Cutout, MCP
   Server & Cross-Platform AI Agent Skill
 first_seen: '2026-12-11T11:34:52Z'
-last_seen: '2026-12-14T10:01:34Z'
+last_seen: '2026-12-16T09:51:35Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/Laz1do/steam-showcase-studio
-  seen_at: '2026-12-14T10:01:34Z'
+  seen_at: '2026-12-16T09:51:35Z'
   metrics:
-    stars: 96
+    stars: 95
     forks: 0
     open_issues: 0
   kind: product

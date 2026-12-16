@@ -38,18 +38,18 @@ canonical_url: https://github.com/sol1560/Captae
 summary: Local media downloader and library for macOS, Windows and Linux, with a browser extension and
   an MCP server for AI assistants
 first_seen: '2026-11-29T03:03:34Z'
-last_seen: '2026-12-15T16:02:26Z'
+last_seen: '2026-12-16T09:51:35Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/sol1560/Captae
-  seen_at: '2026-12-15T16:02:26Z'
+  seen_at: '2026-12-16T09:51:35Z'
   metrics:
-    stars: 2465
-    forks: 296
-    open_issues: 14
+    stars: 2479
+    forks: 298
+    open_issues: 17
   kind: product
 ---
 

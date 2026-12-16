@@ -22,16 +22,16 @@ summary: WormGPT Desktop Client is a streamlined, high-speed AI assistant built 
   and researchers who want direct access to powerful language models without cluttered web interfaces
   or constant workflow interruptions.
 first_seen: '2026-12-13T09:40:55Z'
-last_seen: '2026-12-15T16:02:26Z'
+last_seen: '2026-12-16T09:51:35Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/devil88lucifer00-ship-it/Worm-PC
-  seen_at: '2026-12-15T16:02:26Z'
+  seen_at: '2026-12-16T09:51:35Z'
   metrics:
-    stars: 76
+    stars: 77
     forks: 0
     open_issues: 0
   kind: product

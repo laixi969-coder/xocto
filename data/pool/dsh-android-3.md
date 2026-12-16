@@ -21,16 +21,16 @@ canonical_url: https://github.com/bekov001/dsh-android
 summary: 'Native Android messenger client for DeepSeek Harness (DSH): pin sessions as named chats, no
   WebView, 2.8 MB APK, Kotlin + Compose'
 first_seen: '2026-12-02T17:28:29Z'
-last_seen: '2026-12-15T16:02:26Z'
+last_seen: '2026-12-16T09:51:35Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/bekov001/dsh-android
-  seen_at: '2026-12-15T16:02:26Z'
+  seen_at: '2026-12-16T09:51:35Z'
   metrics:
-    stars: 189
+    stars: 190
     forks: 17
     open_issues: 2
   kind: product

@@ -20,8 +20,8 @@ url: https://games.yanisfalaki.com/
 canonical_url: https://games.yanisfalaki.com
 summary: Two browser games set inside one real Gaussian-splat scan
 first_seen: '2026-10-14T01:13:55Z'
-last_seen: '2026-12-14T10:02:04Z'
-status: rejected
+last_seen: '2026-12-16T09:52:07Z'
+status: pending_filter
 sources:
 - hackernews
 - marketfeeds
@@ -108,6 +108,11 @@ sightings:
 - source: marketfeeds
   url: https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/
   seen_at: '2026-12-14T10:02:04Z'
+  metrics: {}
+  kind: news
+- source: officialfeeds
+  url: https://www.meta.com/blog/star-wars-holiday-sale-beyond-victory-vader-immortal-tales-from-galaxys-edge/
+  seen_at: '2026-12-16T09:52:07Z'
   metrics: {}
   kind: news
 ---

@@ -20,17 +20,17 @@ url: https://www.recall.ai/blog/ax-app-access
 canonical_url: https://recall.ai/blog/ax-app-access
 summary: macOS 27.3's New Accessibility Permission Will Break Many Desktop Apps
 first_seen: '2026-12-15T16:02:15Z'
-last_seen: '2026-12-15T16:02:15Z'
+last_seen: '2026-12-16T09:51:31Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://www.recall.ai/blog/ax-app-access
-  seen_at: '2026-12-15T16:02:15Z'
+  seen_at: '2026-12-16T09:51:31Z'
   metrics:
-    points: 41
-    comments: 6
+    points: 42
+    comments: 7
   kind: news
 ---
 

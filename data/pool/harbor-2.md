@@ -20,18 +20,18 @@ url: https://gethrbr.com
 canonical_url: https://gethrbr.com
 summary: Memory and guardrails for AI coding agents
 first_seen: '2026-12-14T10:01:34Z'
-last_seen: '2026-12-15T16:02:26Z'
+last_seen: '2026-12-16T09:51:35Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://gethrbr.com
-  seen_at: '2026-12-15T16:02:26Z'
+  seen_at: '2026-12-16T09:51:35Z'
   metrics:
-    stars: 92
+    stars: 93
     forks: 8
-    open_issues: 13
+    open_issues: 15
   kind: product
 ---
 

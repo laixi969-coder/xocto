@@ -20,7 +20,7 @@ url: https://raw.githubusercontent.com/kbr-/math-research/3979e0cc0a75dde9b845df
 canonical_url: https://raw.githubusercontent.com/kbr-/math-research/3979e0cc0a75dde9b845df7ec8869d033dfcd8d4/publications/bit-php-resolution-over-parities/whitepaper.pdf
 summary: I solved a 12yr math problem using AI (formalized; awaiting review) [pdf]
 first_seen: '2026-09-15T19:24:06Z'
-last_seen: '2026-12-15T16:02:13Z'
+last_seen: '2026-12-16T09:51:29Z'
 status: rejected
 sources:
 - hackernews
@@ -74,6 +74,12 @@ sightings:
   seen_at: '2026-12-15T16:02:13Z'
   metrics:
     comments: 0
+  kind: product
+- source: v2ex
+  url: https://raw.githubusercontent.com/lifan-builds/faster-mac-use/main/docs/assets/fmu-background.webp
+  seen_at: '2026-12-16T09:51:29Z'
+  metrics:
+    comments: 1
   kind: product
 ---
 

@@ -1,0 +1,43 @@
+---
+slug: ask-hn-24
+name: Ask HN
+builder: akapadia4
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.ycombinator.com/item?id=50906074
+canonical_url: https://news.ycombinator.com/item?id=50906074
+summary: How do I stop getting dumber
+first_seen: '2026-12-16T09:51:31Z'
+last_seen: '2026-12-16T09:51:31Z'
+status: pending_filter
+sources:
+- hackernews
+sightings:
+- source: hackernews
+  url: https://news.ycombinator.com/item?id=50906074
+  seen_at: '2026-12-16T09:51:31Z'
+  metrics:
+    points: 612
+    comments: 441
+  kind: news
+---
+
+# Ask HN
+
+How do I stop getting dumber
+
+## 笔记
+
+

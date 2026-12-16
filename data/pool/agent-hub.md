@@ -35,17 +35,17 @@ canonical_url: https://ichikuruma22-star.github.io/agent-hub
 summary: One private room for all your AI tools — self-starting Desktop app, Auto-Wake @mentions, 1-click
   setup for 35 apps incl. Hermes, Git diff/PR, 29 MCP tools, Rust Tauri v2.
 first_seen: '2026-12-13T09:40:55Z'
-last_seen: '2026-12-14T10:01:34Z'
+last_seen: '2026-12-16T09:51:35Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://ichikuruma22-star.github.io/agent-hub/
-  seen_at: '2026-12-14T10:01:34Z'
+  seen_at: '2026-12-16T09:51:35Z'
   metrics:
-    stars: 236
-    forks: 29
+    stars: 241
+    forks: 30
     open_issues: 0
   kind: product
 ---

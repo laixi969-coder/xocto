@@ -20,16 +20,16 @@ url: https://github.com/PersistentJZH/dsh-memory-bond
 canonical_url: https://github.com/PersistentJZH/dsh-memory-bond
 summary: A local-first, layered memory plugin for DeepSeek Harness.
 first_seen: '2026-12-14T10:01:34Z'
-last_seen: '2026-12-14T10:01:34Z'
+last_seen: '2026-12-16T09:51:35Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/PersistentJZH/dsh-memory-bond
-  seen_at: '2026-12-14T10:01:34Z'
+  seen_at: '2026-12-16T09:51:35Z'
   metrics:
-    stars: 44
+    stars: 45
     forks: 1
     open_issues: 2
   kind: product

@@ -53,8 +53,8 @@ summary: 'Named to Madrona''s 2026 Intelligent Applications 40 (Late stage). Vib
   with three Nordic-founded companies, ElevenLabs, Legora, and Lovable, reaching multi-billion-dollar
   valuations on the strength of their enterprise and U.S.'
 first_seen: '2026-08-31T15:00:01+00:00'
-last_seen: '2026-12-11T11:35:17Z'
-status: queued
+last_seen: '2026-12-16T09:52:14Z'
+status: pending_filter
 sources:
 - ia40
 - marketfeeds
@@ -100,6 +100,11 @@ sightings:
 - source: marketfeeds
   url: https://latent.space/p/lovable/
   seen_at: '2026-12-11T11:35:17Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMilAFBVV95cUxPX0luc2VNTVl1QVJCZlpzNG1hZEdqSFpuZXBCUWljbmlVMWd0aml4Zi1xSVY4OHliOC1PcDd4YTBFWFFveW9TRDEwWUlYLVJYN25HdzJPS1BlSmJlQW5iekNBaXBHU21PVzYtSjZkckIxODA0ZmI3QW1LUmVCcVlBNzlNX2Q1WHUtbmFEbEZnMmg0YXRQ?oc=5
+  seen_at: '2026-12-16T09:52:14Z'
   metrics: {}
   kind: news
 ---

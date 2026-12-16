@@ -36,18 +36,18 @@ canonical_url: https://aivideowatch.com
 summary: Real-time AI video pricing & MCP index across 96 platforms, 33 models (HappyWan / Wan 4.0, Seedance
   2.5, Kling 4.0, Wan 3.0) & 2,100+ verified rates
 first_seen: '2026-12-11T11:34:52Z'
-last_seen: '2026-12-15T16:02:26Z'
+last_seen: '2026-12-16T09:51:35Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://aivideowatch.com
-  seen_at: '2026-12-15T16:02:26Z'
+  seen_at: '2026-12-16T09:51:35Z'
   metrics:
-    stars: 189
-    forks: 22
-    open_issues: 1
+    stars: 198
+    forks: 24
+    open_issues: 2
   kind: product
 ---
 

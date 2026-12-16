@@ -23,7 +23,7 @@ summary: "这个网站注册就送 15 美元额度，用来注册 Muse 只用几
   \ 也可以直接地址栏输入这个路径:  https://cloud.browser-use.com/browser\r\n- 点击右上角 “Launch & Open” ,   这时候会弹出一个浏览器窗口,\
   \ 地址栏输入 http://muse.ai ,  \r\n- 按正常流程注册即可\r\n- 结束后记得右上角关闭这个实例，确保安全"
 first_seen: '2026-09-25T04:43:34Z'
-last_seen: '2026-12-15T16:03:05Z'
+last_seen: '2026-12-16T09:52:14Z'
 status: pending_filter
 sources:
 - v2ex
@@ -430,6 +430,16 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMigwJBVV95cUxPXzAzZERxSUVaRWtFdDBLaS1sLXd3Zlp0LVpwNTh5TndDTGxiLWpYX2N1U0ZJUDlmeFN6aFk4dHNIazl2bURhWnRfenpWYlY0UGt6RUJHT01OQnFZdVdFRGU2WUdoMHFXdFN4V19ELU1nODNLNjhSSjVvUDQwNmFha0N4N2ptald1MEJ0bVBFRDluNDA1NDRYR3FISlR0TlBBYVg0Z0NFdDVXOXZMbjhhNzJ3dk1VeW85SGJVc2ljOF9IcTZ1dzlqbG9YckVsZWNUTk5VVUpXTUJ3WGZVLUpiampvRko2NTFycko1ai1mT1lmNUlUTXgzSzVMNnUwLTBwUUdv0gGIAkFVX3lxTE9nY3B1MEpqMmMwbWFDMlk3WHVfQ1ZNS2ZYbDc3ZjIyd3JQdS1RNG9TeklzUF9XQmZhX3V6TXAyZDFyWXlzSndJQWN3RHk5eEZXcXFNWWNHVTVVek5uak9vcDVRenBPX3RScUQtak5HWHROOE0wNmpuNDVMejBQd2ZvVlBqRjQ4d1lfbWpDeUVMejdBT3QwcmZqb2lWUVFGcHFaaWVBN0Zyd2I1ZUExbVNMaVIzSmpESVh3N2NyRGowVFBHWG9SdUpwS2dGaEotWFVuUFpsb0Rsc1dSMG1sbUl6NUdzeHV4RDkwdWpXNHVWWFdsVTN4V3pxYlltcERaVjlqdjRNc1RDNg?oc=5
   seen_at: '2026-12-15T16:03:05Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qYUQxdW1vek1BbGY5YnpJdF9OSEwzTUpZRDhWeU1UU2NvdmtWU2VtaUU0dHlIUWJiSG9ZdVN4RE5Ja2w5T1pTMDR3MXdJTFlFaWpGM3JHQ2hEYWE1eThz?oc=5
+  seen_at: '2026-12-16T09:52:14Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMihwFBVV95cUxQUVRJWVNCUnZJTXBERFM2b0g4ZXc3dmFkWk15bzRsTkNUdjROTjJJYWhWSElONkNJNDBMZjdQUE5SLWp6MEpCbDl2OXRkc2tJeEFqN0FpejN4TFVvRlotWFpUdUthZURscXZKYVdKV1hnVmItVFdFWVRxZzZGOU5kOHN6U1Vqd28?oc=5
+  seen_at: '2026-12-16T09:52:14Z'
   metrics: {}
   kind: news
 ---

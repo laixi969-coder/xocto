@@ -35,16 +35,16 @@ canonical_url: https://github.com/h9-tec/llm-application-system-design
 summary: 'An engineering field guide to building reliable LLM applications: inference, context, retrieval,
   tools, workflows, agents, evaluation, and operations.'
 first_seen: '2026-12-14T10:01:34Z'
-last_seen: '2026-12-15T16:02:26Z'
+last_seen: '2026-12-16T09:51:35Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/h9-tec/llm-application-system-design
-  seen_at: '2026-12-15T16:02:26Z'
+  seen_at: '2026-12-16T09:51:35Z'
   metrics:
-    stars: 81
+    stars: 83
     forks: 8
     open_issues: 0
   kind: product

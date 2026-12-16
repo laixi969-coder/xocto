@@ -20,7 +20,7 @@ url: https://gobeat.ai/auth/login
 canonical_url: https://gobeat.ai/auth/login
 summary: a to-do list that completes its own tasks
 first_seen: '2026-11-19T03:28:02Z'
-last_seen: '2026-12-10T10:25:28Z'
+last_seen: '2026-12-16T09:52:14Z'
 status: pending_filter
 sources:
 - hackernews
@@ -52,6 +52,11 @@ sightings:
 - source: officialfeeds
   url: https://www.meta.com/blog/beat-saber-rock-mixtape-2-heavy-hitters/
   seen_at: '2026-12-10T10:25:28Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMisAFBVV95cUxNQkw1aXlUcmQyT0FVN0l1YmFSSUNYSlM2ckNncEFGTU9FNE1PY19GaWEwTlpabUF0MnVEWjBFeVlwSTZaU0M0NEZkUi14NUJnMVRraFlJTHdLZWtxS1dCeTlaMTZGTjRKakEzME9vcmIzaE15dllvNkV0WEFrZHlHVldtLS1XVXptMWhMbGs4QW10Ykx1aXBCTmFPWmd4aV9Tbk9MMXZVemFSUUhKNm5fZg?oc=5
+  seen_at: '2026-12-16T09:52:14Z'
   metrics: {}
   kind: news
 ---

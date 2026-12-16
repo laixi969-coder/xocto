@@ -42,8 +42,8 @@ url: https://muse.ai/
 canonical_url: https://muse.ai
 summary: Your personal AI agent that gets things done
 first_seen: '2026-09-10T05:13:24Z'
-last_seen: '2026-12-13T09:41:33Z'
-status: queued
+last_seen: '2026-12-16T09:52:14Z'
+status: pending_filter
 sources:
 - producthunt
 - marketfeeds
@@ -758,6 +758,31 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbWdDUnlPMFQzX1dLRXFGSEduN3RYa2FCNVZzTW1MSnFwbVV3dnhyOXBmWWY5VU5aUDZRYlpEdG5WWVVyREthQTJNTC00ZFJkQW5oS2pVUHpSUGhILUVtVFBoMzdubjdUelNoczRaRGdqc3k5UFNiYzhQZE1vUTFVMVBEcngxWU1DREp3ZC1kbjJpVlFpYmdEbklJUl8wXzliQUhwX3ZKUDdtMGRjdUhnOGw0R1pZN0hMcjVyMzRMWUNlNFdtSHZ1S0ZCRVJLMmF2emZQRQ?oc=5
   seen_at: '2026-12-13T09:41:33Z'
+  metrics: {}
+  kind: news
+- source: officialfeeds
+  url: https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily/
+  seen_at: '2026-12-16T09:52:07Z'
+  metrics: {}
+  kind: news
+- source: officialfeeds
+  url: https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/
+  seen_at: '2026-12-16T09:52:07Z'
+  metrics: {}
+  kind: news
+- source: marketfeeds
+  url: https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/
+  seen_at: '2026-12-16T09:52:07Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbzRiY3phZ0dSa0JleDJhMmJLakJaY2FITjJhc3BQeVQzbFJsVzlSQ1FrbHU0WXJ5am9PUkt2LTdlNFNIdnRVNzlIY2dGcXcxcE85eEpiTTN0ZFc5dmM5dlpuRzR1anN1Q3FBTjRyNE9ReVM0ZVFSbUNxVkl6REdfZWtuX0d1T2lWaTUw?oc=5
+  seen_at: '2026-12-16T09:52:14Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMi8wFBVV95cUxPSjMzaU1pVVhibFdYWUo2elNKSVotMGZvOWNuUmpfLUdGdEVJY2hrbl9TUWR4a0E2ZS16Y2lSc3V5Zkx1V0Q4N29FZXNVdVJ1TjdfdjBYbjJMZEJqWUZlRWNjMktiM0lDYm5lYlVzN0tUb2M1ZDVteWxaWVJZNGtMOU1kNW5tN0szQ1ZuNko2R2pmbVJXajRDUFp2dVV6aWRpMVYtemxNQjk0dmZVQnV1VTJkVnA4ZEJFSi1SdkxtR2tTM181XzFtWWtlWmdxMm1QYmZGdkxTVXlmUUN0dlZ3UTloZXZUOF9wS016a24xR21KbknSAfgBQVVfeXFMT0FJZ3dULW0zeGs2TGhEa05UVVY2WFNPVlFPLWZXTGFlR2ZTSFZfcDVzUW5hRHNZa01VUnlxdWZYM1gzcGtWMFNnZklDYUxhbURJeFlaeEpvOVlKSW9XczZ1WWE2OF8xNFpvN1RGSC1KdnBYT2s1OUNTQy1iaE43LW5kVERPZklka1ZzMEhzd0dXcU9ERXo0ZUJpYXRKakZqNFp2SFV3a3JOQkwyY0hpc1JuejdlWWVCWnkyTURRcDluSTJfS1kzU3BZZzdzVTJIOG5uZnFXSmtsajlmSmtDNm10c3J6MGctS1I4ZDF1QVNxMVBBa0hnQVE?oc=5
+  seen_at: '2026-12-16T09:52:14Z'
   metrics: {}
   kind: news
 ---

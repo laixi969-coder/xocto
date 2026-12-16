@@ -20,7 +20,7 @@ url: https://seenshot.app/
 canonical_url: https://seenshot.app
 summary: Fast Screenshot App for macOS with One-Click Screenshot Sharing
 first_seen: '2026-08-31T09:56:22Z'
-last_seen: '2026-12-15T16:03:05Z'
+last_seen: '2026-12-16T09:52:07Z'
 status: pending_filter
 sources:
 - hackernews
@@ -282,6 +282,16 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMiWEFVX3lxTE9nNmRqR2tkX005X2huV0xrUjBnQ2RCRWR2Z1hWVmxsbm5vT2pFQzhvaTN0dTVHUThrLTg3c0lna1hGREx4dUdtQzM4SlU1c3VZTDdyYUFEVEU?oc=5
   seen_at: '2026-12-15T16:03:05Z'
+  metrics: {}
+  kind: news
+- source: officialfeeds
+  url: https://vercel.com/changelog/quiverai-arrow-2-5-and-arrow-2-5-telos-now-available-on-ai-gateway-for-free
+  seen_at: '2026-12-16T09:52:07Z'
+  metrics: {}
+  kind: news
+- source: marketfeeds
+  url: https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free
+  seen_at: '2026-12-16T09:52:07Z'
   metrics: {}
   kind: news
 ---

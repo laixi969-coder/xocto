@@ -20,18 +20,18 @@ url: https://github.com/sahenjp/RustXNG
 canonical_url: https://github.com/sahenjp/RustXNG
 summary: Self-hosted, SSRF-hardened web search and grounding engine for local AI agents (AGPL-3.0-or-later)
 first_seen: '2026-11-02T01:31:13Z'
-last_seen: '2026-12-15T16:02:26Z'
+last_seen: '2026-12-16T09:51:35Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/sahenjp/RustXNG
-  seen_at: '2026-12-15T16:02:26Z'
+  seen_at: '2026-12-16T09:51:35Z'
   metrics:
-    stars: 278
-    forks: 18
-    open_issues: 2
+    stars: 298
+    forks: 19
+    open_issues: 0
   kind: product
 ---
 

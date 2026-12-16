@@ -34,16 +34,16 @@ url: https://github.com/Boybee09/ai-video-generator
 canonical_url: https://github.com/Boybee09/ai-video-generator
 summary: 'Generator: Visual Storyboarding and Creative Workflow Engine'
 first_seen: '2026-12-05T03:39:33Z'
-last_seen: '2026-12-15T16:02:26Z'
+last_seen: '2026-12-16T09:51:35Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/Boybee09/ai-video-generator
-  seen_at: '2026-12-15T16:02:26Z'
+  seen_at: '2026-12-16T09:51:35Z'
   metrics:
-    stars: 127
+    stars: 130
     forks: 0
     open_issues: 0
   kind: product

@@ -33,16 +33,16 @@ summary: Android Workspace brings Antigravity to your Android device. Run the An
   on your phone with a touch-friendly Material 3 interface—complete with AI agent chat, voice mode, code
   & diff viewing, and an integrated Alpine Linux terminal.
 first_seen: '2026-12-08T07:43:07Z'
-last_seen: '2026-12-14T10:01:34Z'
+last_seen: '2026-12-16T09:51:35Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/theandroidlord/Android-Workspace
-  seen_at: '2026-12-14T10:01:34Z'
+  seen_at: '2026-12-16T09:51:35Z'
   metrics:
-    stars: 51
+    stars: 52
     forks: 3
     open_issues: 0
   kind: product

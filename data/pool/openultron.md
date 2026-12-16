@@ -36,18 +36,18 @@ canonical_url: https://github.com/codeWithNitish01/OpenUltron
 summary: 'Your own voice AI assistant ("Ultron") for your PC, for $0: offline wake word, free NVIDIA Nemotron/OpenRouter
   brain, local Ollama fallback. Built on Stanford''s OpenJarvis.'
 first_seen: '2026-12-11T11:34:52Z'
-last_seen: '2026-12-15T16:02:26Z'
+last_seen: '2026-12-16T09:51:35Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/codeWithNitish01/OpenUltron
-  seen_at: '2026-12-15T16:02:26Z'
+  seen_at: '2026-12-16T09:51:35Z'
   metrics:
-    stars: 435
-    forks: 81
-    open_issues: 4
+    stars: 662
+    forks: 124
+    open_issues: 12
   kind: product
 ---
 

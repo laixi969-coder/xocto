@@ -23,8 +23,8 @@ url: https://www.simonsfoundation.org/news/simons-foundation-launches-15m-effort
 canonical_url: https://simonsfoundation.org/news/simons-foundation-launches-15m-effort-to-help-mathematicians-navigate-ai-era
 summary: Simons Foundation launches $15M effort to help mathematicians navigate AI era
 first_seen: '2026-10-16T00:25:14Z'
-last_seen: '2026-10-17T00:30:22Z'
-status: market_context
+last_seen: '2026-12-16T09:51:31Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
@@ -34,6 +34,13 @@ sightings:
   metrics:
     points: 247
     comments: 198
+  kind: news
+- source: hackernews
+  url: https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/
+  seen_at: '2026-12-16T09:51:31Z'
+  metrics:
+    points: 67
+    comments: 64
   kind: news
 ---
 
