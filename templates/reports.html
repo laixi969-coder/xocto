@@ -1,42 +1,42 @@
 {% extends "base.html" %}
 {% block title %}{{ t.report.archive_title }} · {{ locale.site_name }}{% endblock %}
 {% block ogtitle %}{{ t.report.archive_title }} · {{ locale.site_name }}{% endblock %}
-
 {% block body %}
-<div class="wrap reports-desk">
-  <header class="lede-bar directory-mast desk-command">
-    <div class="lede-main">
-      <p class="eyebrow">{{ t.report.kicker }}</p>
-      <h1>{{ t.report.archive_title }}</h1>
-      <p>{{ t.report.archive_lede }}</p>
+<div class="wrap edition">
+  <header class="library-head">
+    <h1>{{ t.report.archive_title }}</h1>
+    <div class="filters" role="group" aria-label="{{ t.report.archive_title }}">
+      <button data-type="" aria-pressed="true" class="on">{{ t.products.all }} ({{ reports | length }})</button>
+      <button data-type="full" aria-pressed="false">{{ t.home.full }}</button>
+      <button data-type="snapshot" aria-pressed="false">{{ t.home.digest_label }}</button>
     </div>
-    <dl class="lede-stats desk-stats">
-      <div><dt>{{ t.report.archive_count }}</dt><dd class="num">{{ reports | length }}</dd></div>
-    </dl>
   </header>
-
   {% for month in report_months %}
-  <section class="band desk-band report-archive-month">
-    <div class="sec-head desk-sec">
-      <div>
-        <p class="section-index">{{ "%02d" | format(loop.index) }}</p>
-        <h2>{{ month.label }}</h2>
-      </div>
-    </div>
-    <div class="obs desk-obs">
-      {% for r in month.reports %}
-      <a class="obs-item desk-obs-item" href="{{ root }}{{ locale.prefix }}r/{{ r.day }}.html" style="--i: {{ loop.index0 }}">
-        <div class="obs-day num">{{ r.day }}</div>
-        <p class="obs-hook">{{ (r.hook or t.home.report_fallback) | md_inline }}</p>
-        {% if r.highlights %}
-        <div class="obs-tags">{% for h in r.highlights %}<span class="tag">{{ h }}</span>{% endfor %}</div>
-        {% endif %}
-      </a>
-      {% endfor %}
-    </div>
+  <section class="archive-month">
+    <h2>{{ month.label }}</h2>
+    {% for r in month.reports %}
+    <a class="brief" data-type="{{ 'snapshot' if r.preliminary else 'full' }}" href="{{ root }}{{ locale.prefix }}r/{{ r.day }}.html">
+      <time>{{ r.day }}</time><span>{{ (r.hook or t.home.report_fallback) | md_inline }}</span><small>{{ t.home.digest_label if r.preliminary else t.home.full }} →</small>
+    </a>
+    {% endfor %}
   </section>
-  {% else %}
-  <p class="empty">{{ t.report.archive_empty }}</p>
   {% endfor %}
+  <p class="empty" role="status" {% if reports %}hidden{% endif %}>{{ t.report.archive_empty }}</p>
 </div>
+<script>
+  document.querySelector('.filters').addEventListener('click', function (event) {
+    const selected = event.target.closest('button');
+    if (!selected) return;
+    this.querySelectorAll('button').forEach(button => {
+      button.classList.toggle('on', button === selected);
+      button.setAttribute('aria-pressed', String(button === selected));
+    });
+    const type = selected.dataset.type;
+    document.querySelectorAll('.archive-month').forEach(month => {
+      month.querySelectorAll('.brief').forEach(row => { row.hidden = !!type && row.dataset.type !== type; });
+      month.hidden = !month.querySelector('.brief:not([hidden])');
+    });
+    document.querySelector('.edition .empty').hidden = !!document.querySelector('.archive-month:not([hidden])');
+  });
+</script>
 {% endblock %}

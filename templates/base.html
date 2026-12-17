@@ -53,10 +53,10 @@
       <span class="brand-tag">{{ locale.site_tagline }}</span>
     </div>
     <nav class="nav">
-      <a href="{{ root }}{{ locale.prefix }}index.html" class="{{ 'on' if page == 'home' }}">{{ ico('home') }}<span>{{ t.nav.home }}</span></a>
-      <a href="{{ root }}{{ locale.prefix }}products.html" class="{{ 'on' if page == 'products' }}">{{ ico('grid') }}<span>{{ t.nav.products }}</span></a>
+      <a href="{{ root }}{{ locale.prefix }}index.html" class="{{ 'on' if page in ('home', 'reports') }}"{% if page in ('home', 'reports') %} aria-current="page"{% endif %}>{{ ico('home') }}<span>{{ t.nav.home }}</span></a>
+      <a href="{{ root }}{{ locale.prefix }}products.html" class="{{ 'on' if page in ('products', 'product') }}"{% if page in ('products', 'product') %} aria-current="page"{% endif %}>{{ ico('grid') }}<span>{{ t.nav.products }}</span></a>
       <a href="{{ root }}{{ locale.prefix }}funding.html" class="{{ 'on' if page == 'funding' }}"{% if page == 'funding' %} aria-current="page"{% endif %}>{{ ico('trend') }}<span>{{ t.nav.funding }}</span></a>
-      <a href="{{ root }}{{ locale.prefix }}takeaways.html" class="{{ 'on' if page == 'takeaways' }}">{{ ico('bookmark') }}<span>{{ t.nav.takeaways }}</span></a>
+      <a href="{{ root }}{{ locale.prefix }}takeaways.html" class="{{ 'on' if page in ('takeaways', 'case') }}"{% if page in ('takeaways', 'case') %} aria-current="page"{% endif %}>{{ ico('bookmark') }}<span>{{ t.nav.takeaways }}</span></a>
     </nav>
     <div class="top-tools">
       {# lang 属性要标对：读屏遇到「中文」两个字才会切到中文发音 #}

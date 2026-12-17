@@ -251,6 +251,10 @@ def check_zh_evidence_english() -> list[str]:
         if not match:
             continue
         visible = html_lib.unescape(_TAG.sub(" ", match.group(1)))
+        # Product names can be long English phrases, even on localized pages.
+        heading = re.search(r"<h1>([^<]+)</h1>", raw)
+        if heading:
+            visible = visible.replace(html_lib.unescape(heading[1]), " ")
         prose = _ENGLISH_PROSE.search(visible)
         if prose:
             problems.append(f"{path.relative_to(SITE)} 中文证据链出现英文段落：{prose.group(0)[:80]}")
@@ -280,7 +284,8 @@ def check_internal_method_terms() -> list[str]:
         raw = path.read_text(encoding="utf-8", errors="ignore")
         visible = html_lib.unescape(_SCRIPT.sub(" ", _TAG.sub(" ", raw)))
         for term in INTERNAL_METHOD_TERMS:
-            if term.lower() in visible.lower():
+            # /requirements is legitimate prose. /req followed by Chinese is still a leak.
+            if re.search(re.escape(term) + r"(?![a-z0-9_])", visible, re.I):
                 problems.append(f"{path.relative_to(SITE)} 出现内部术语「{term}」")
     return problems[:20]
 
@@ -432,16 +437,16 @@ def check_experience_contract() -> list[str]:
         if stale_copy in raw:
             problems.append(f"{path.relative_to(SITE)} 把最近完成版误写成“今天”")
         for section_id in ("today-cases", "proven-businesses"):
-            match = re.search(rf'<section class="band" id="{section_id}">(.*?)</section>', raw, re.S)
+            match = re.search(rf'<section id="{section_id}">(.*?)</section>', raw, re.S)
             if not match:
                 continue
-            count = len(re.findall(r'<article class="pick"', match.group(1)))
+            count = len(re.findall(r'<article class="dispatch"', match.group(1)))
             if count > 3:
                 problems.append(f"{path.relative_to(SITE)} 的 {section_id} 有 {count} 条，超过一屏 3 条预算")
-        first = re.search(r'<section class="band" id="today-cases">(.*?)</section>', raw, re.S)
+        first = re.search(r'<section id="today-cases">(.*?)</section>', raw, re.S)
         if first:
-            cards = len(re.findall(r'<article class="pick"', first.group(1)))
-            calls = len(re.findall(r'class="field field-call"', first.group(1)))
+            cards = len(re.findall(r'<article class="dispatch"', first.group(1)))
+            calls = len(re.findall(r'class="decision"', first.group(1)))
             if cards and calls != cards:
                 problems.append(f"{path.relative_to(SITE)} 有新发现未给注意力判断（{calls}/{cards}）")
 
@@ -457,6 +462,23 @@ def check_experience_contract() -> list[str]:
         raw = path.read_text(encoding="utf-8", errors="ignore")
         if path.stat().st_size > 1_500_000:
             problems.append(f"{path.relative_to(SITE)} 为 {path.stat().st_size // 1024}KB，超过 1500KB 解析预算")
+        # A working first screen can mask a missing index until the first search.
+        index = path.with_name("directory.js")
+        prefix = "window.xoctoDirectory="
+        payload = index.read_text(encoding="utf-8") if index.exists() else ""
+        try:
+            if not payload.startswith(prefix) or not payload.endswith(";"):
+                raise ValueError("missing directory data")
+            data = payload[len(prefix):-1]
+            entries = json.loads(data)
+            version = hashlib.sha256(data.encode()).hexdigest()[:12]
+            total = re.search(r'<span id="count">(\d+)</span>', raw)
+            if not isinstance(entries, list) or not total or len(entries) != int(total[1]):
+                problems.append(f"{index.relative_to(SITE)} 索引数量与页面不一致")
+            if f'src="directory.js?v={version}"' not in raw:
+                problems.append(f"{path.relative_to(SITE)} 索引版本不一致")
+        except ValueError:
+            problems.append(f"{index.relative_to(SITE)} 索引缺失或格式无效")
         for marker in ('id="product-search"', 'id="load-more"', 'var PAGE_SIZE = 40'):
             if marker not in raw:
                 problems.append(f"{path.relative_to(SITE)} 缺机会库渐进加载约束：{marker}")

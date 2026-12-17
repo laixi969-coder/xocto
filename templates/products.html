@@ -6,68 +6,15 @@
 {% block body %}
 <div class="wrap products-desk">
 
-  <header class="lede-bar directory-mast desk-command">
-    <div class="lede-main">
-      <p class="eyebrow">{{ locale.site_tagline }}</p>
-      <h1 id="ctx-title">{{ t.products.title }}</h1>
-      <p id="ctx-note">{{ t.products.note }}</p>
-    </div>
-    <dl class="lede-stats desk-stats">
-      <div>
-        <dt>{{ t.products.count }}</dt>
-        <dd class="num"><a class="results-jump" href="#grid"><span id="count">{{ stats.total }}</span> {{ t.products.results_jump }}</a></dd>
-      </div>
-    </dl>
+  <header class="library-head">
+    <h1>{{ t.products.title }}</h1>
+    <label class="search-input-wrap" for="product-search">
+      {{ ico('search') }}
+      <input id="product-search" aria-label="{{ t.products.search_label }}" type="search" autocomplete="off" placeholder="{{ t.products.search_placeholder }}">
+    </label>
   </header>
-
-  <section class="band desk-band">
-    <div class="map-toolbar">
-      <label class="map-search" for="product-search">
-        <span class="filter-k">{{ ico('search') }}<span>{{ t.products.search_label }}</span></span>
-        <span class="search-input-wrap">
-          {{ ico('search') }}
-          <input id="product-search" type="search" autocomplete="off" placeholder="{{ t.products.search_placeholder }}">
-        </span>
-      </label>
-    </div>
-
+  <section>
     <div class="controls">
-      <div class="filter-group">
-        <span class="filter-k">{{ ico('layers') }}<span>{{ t.products.f_category }}</span></span>
-        <div class="filters" role="group" aria-label="{{ t.products.f_category_aria }}" data-dim="category">
-          <button class="on" aria-pressed="true" data-val="">{{ t.products.all }}</button>
-          {% for c in categories %}
-          <button aria-pressed="false" data-val="{{ c.name }}">{{ c.name }} <i class="num">{{ c.count }}</i></button>
-          {% endfor %}
-        </div>
-      </div>
-
-      <div class="filter-group">
-        <span class="filter-k">{{ ico('shield') }}<span>{{ t.products.f_evidence }}</span></span>
-        <div class="filter-stack">
-        <div class="filters" role="group" aria-label="{{ t.products.f_evidence_aria }}" data-dim="openSource">
-          <button class="on" aria-pressed="true" data-val="">{{ t.products.all }}</button>
-          <button aria-pressed="false" data-val="true">{{ t.products.open_source }} <i class="num">{{ opportunity_filters.open_source }}</i></button>
-        </div>
-        <div class="filters" role="group" aria-label="{{ t.products.f_cross_aria }}" data-dim="crossMarket">
-          <button class="on" aria-pressed="true" data-val="">{{ t.products.all }}</button>
-          <button aria-pressed="false" data-val="true">{{ t.products.cross_market }} <i class="num">{{ opportunity_filters.cross_market }}</i></button>
-        </div>
-        </div>
-      </div>
-
-      {% if opportunity_filters.req_signals %}
-      <div class="filter-group">
-        <span class="filter-k">{{ ico('spark') }}<span>{{ t.products.f_req }}</span></span>
-        <div class="filters" role="group" aria-label="{{ t.products.f_req_aria }}" data-dim="req">
-          <button class="on" aria-pressed="true" data-val="">{{ t.products.all }}</button>
-          {% for item in opportunity_filters.req_signals %}
-          <button aria-pressed="false" data-val="{{ item.name }}">{{ item.name }} <i class="num">{{ item.count }}</i></button>
-          {% endfor %}
-        </div>
-      </div>
-      {% endif %}
-
       <div class="filter-group">
         <span class="filter-k">{{ ico('box') }}<span>{{ t.products.f_form }}</span></span>
         <div class="filters" role="group" aria-label="{{ t.products.f_form_aria }}" data-dim="form">
@@ -78,18 +25,54 @@
         </div>
       </div>
 
-      <div class="filter-group">
-        <span class="filter-k">{{ ico('steps') }}<span>{{ t.products.f_stage }}</span></span>
-        <div class="filters" role="group" aria-label="{{ t.products.f_stage_aria }}" data-dim="stage">
-          <button class="on" aria-pressed="true" data-val="">{{ t.products.all }}</button>
-          <button aria-pressed="false" data-val="early">{{ locale.stages.early }} <i class="num">{{ stats.early }}</i></button>
-          <button aria-pressed="false" data-val="proven">{{ locale.stages.proven }} <i class="num">{{ stats.proven }}</i></button>
-        </div>
-      </div>
-
       <details class="advanced-controls">
         <summary>{{ ico('sliders') }}<span>{{ t.products.advanced_filters }}</span></summary>
         <div class="advanced-body">
+          <div class="filter-group">
+            <span class="filter-k">{{ ico('layers') }}<span>{{ t.products.f_category }}</span></span>
+            <div class="filters" role="group" aria-label="{{ t.products.f_category_aria }}" data-dim="category">
+              <button class="on" aria-pressed="true" data-val="">{{ t.products.all }}</button>
+              {% for c in categories %}
+              <button aria-pressed="false" data-val="{{ c.name }}">{{ c.name }} <i class="num">{{ c.count }}</i></button>
+              {% endfor %}
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <span class="filter-k">{{ ico('shield') }}<span>{{ t.products.f_evidence }}</span></span>
+            <div class="filter-stack">
+            <div class="filters" role="group" aria-label="{{ t.products.f_evidence_aria }}" data-dim="openSource">
+              <button class="on" aria-pressed="true" data-val="">{{ t.products.all }}</button>
+              <button aria-pressed="false" data-val="true">{{ t.products.open_source }} <i class="num">{{ opportunity_filters.open_source }}</i></button>
+            </div>
+            <div class="filters" role="group" aria-label="{{ t.products.f_cross_aria }}" data-dim="crossMarket">
+              <button class="on" aria-pressed="true" data-val="">{{ t.products.all }}</button>
+              <button aria-pressed="false" data-val="true">{{ t.products.cross_market }} <i class="num">{{ opportunity_filters.cross_market }}</i></button>
+            </div>
+            </div>
+          </div>
+
+          {% if opportunity_filters.req_signals %}
+          <div class="filter-group">
+            <span class="filter-k">{{ ico('spark') }}<span>{{ t.products.f_req }}</span></span>
+            <div class="filters" role="group" aria-label="{{ t.products.f_req_aria }}" data-dim="req">
+              <button class="on" aria-pressed="true" data-val="">{{ t.products.all }}</button>
+              {% for item in opportunity_filters.req_signals %}
+              <button aria-pressed="false" data-val="{{ item.name }}">{{ item.name }} <i class="num">{{ item.count }}</i></button>
+              {% endfor %}
+            </div>
+          </div>
+          {% endif %}
+
+          <div class="filter-group">
+            <span class="filter-k">{{ ico('steps') }}<span>{{ t.products.f_stage }}</span></span>
+            <div class="filters" role="group" aria-label="{{ t.products.f_stage_aria }}" data-dim="stage">
+              <button class="on" aria-pressed="true" data-val="">{{ t.products.all }}</button>
+              <button aria-pressed="false" data-val="early">{{ locale.stages.early }} <i class="num">{{ stats.early }}</i></button>
+              <button aria-pressed="false" data-val="proven">{{ locale.stages.proven }} <i class="num">{{ stats.proven }}</i></button>
+            </div>
+          </div>
+
           {% if opportunity_filters.project_types %}
           <div class="filter-group">
             <span class="filter-k">{{ ico('type') }}<span>{{ t.products.f_type }}</span></span>
@@ -112,7 +95,6 @@
             <span class="filter-k">{{ ico('tag') }}<span>{{ label }}</span></span>
             <select class="facet-select" data-dim="{{ key }}" aria-label="{{ aria }}">
               <option value="">{{ t.products.all }}</option>
-              {% for item in items %}<option value="{{ item.name }}">{{ item.name }} · {{ item.count }}</option>{% endfor %}
             </select>
           </label>
           {% endif %}
@@ -137,57 +119,33 @@
         </div>
       </details>
 
-      <div class="filter-group">
-        <span class="filter-k">{{ ico('sort') }}<span>{{ t.products.f_sort }}</span></span>
-        <div class="filters" role="group" aria-label="{{ t.products.f_sort_aria }}" data-dim="sort">
-          <button class="on" aria-pressed="true" data-val="opportunity">{{ t.products.sort_opportunity }}</button>
-          <button aria-pressed="false" data-val="weight">{{ t.products.sort_weight }}</button>
-          <button aria-pressed="false" data-val="growth">{{ t.products.sort_growth }}</button>
-          <button aria-pressed="false" data-val="recent">{{ t.products.sort_recent }}</button>
-          <button aria-pressed="false" data-val="name">{{ t.products.sort_name }}</button>
-        </div>
-      </div>
     </div>
-
-    <div class="grid directory" id="grid">
-      {% for p in directory_products %}
-      <a class="card {{ 'card-proven' if p.stage_key == 'proven' }}"
-         href="{{ root }}p/{{ p.slug }}.html"
-         data-category="{{ p.category }}" data-project-type="{{ p.project_type }}" data-industry="{{ p.industries | join('||') }}" data-job="{{ p.jobs | join('||') }}" data-region="{{ p.regions | join('||') }}" data-open-source="{{ 'true' if p.open_source else '' }}" data-cross-market="{{ 'true' if p.cross_market else '' }}" data-req="{{ p.req.signal if p.req else '' }}" data-discovered="{{ p.discovered_at }}" data-form="{{ p.form_key }}" data-stage="{{ p.stage_key }}" data-status="{{ p.status }}"
-         data-opportunity="{{ p.opportunity_rank }}" data-weight="{{ p.weight }}" data-growth="{{ p.growth if p.growth is not none else -99999 }}"
-         data-recent="{{ p.last_seen }}" data-name="{{ p.name }}">
-        <div class="card-top">
-          <h4>{{ p.name }}</h4>
-          {% if p.stage_key == 'proven' and p.growth is not none %}
-          <span class="num {{ 'up' if p.growth > 100 }}">{{ '+' if p.growth > 0 }}{{ '%.0f'|format(p.growth) }}%</span>
-          {% endif %}
-        </div>
-
-        {% if p.stage_key == 'proven' %}
-          <p class="card-scale num">{{ p.scale }}</p>
-          <div class="meta">
-            {% if p.form %}<span class="tag sig">{{ p.form }}</span>{% endif %}
-            {% if p.project_type %}<span class="tag">{{ p.project_type }}</span>{% endif %}
-            {% if p.category %}<span class="tag">{{ p.category }}</span>{% endif %}
-            {% if p.cross_market %}<span class="tag sig">{{ t.products.cross_market }}</span>{% endif %}
-          </div>
-        {% else %}
-          <p class="card-summary">{{ (p.summary or t.products.no_summary) | md_inline }}</p>
-          <div class="meta">
-            {% if p.form %}<span class="tag sig">{{ p.form }}</span>{% endif %}
-            {% if p.project_type %}<span class="tag">{{ p.project_type }}</span>{% endif %}
-            {% if p.category %}<span class="tag">{{ p.category }}</span>{% endif %}
-            {% for tag in p.industries[:1] %}<span class="tag">{{ tag }}</span>{% endfor %}
-            {% if p.cross_market %}<span class="tag sig">{{ t.products.cross_market }}</span>{% endif %}
-            {% for b in p.badges[:1] %}<span class="tag sig">{{ b }}</span>{% endfor %}
-            {% if p.status in ('analyzed', 'watching') %}<span class="tag">{{ p.status_label }}</span>{% endif %}
-          </div>
-        {% endif %}
-
-        {% if p.money_brief %}
-        <p class="card-money"><span>{{ t.products.money }}</span>{{ p.money_brief | md_inline }}</p>
-        {% endif %}
-
+    <div class="results-line">
+      <a class="results-jump" href="#grid" aria-live="polite"><span id="count">{{ stats.total }}</span> {{ t.products.results_jump }}</a>
+      <button class="linkish" id="reset" hidden>{{ t.home.clear }}</button>
+      <label>{{ t.products.f_sort }}
+        <select id="sort">
+          <option value="opportunity">{{ t.products.sort_opportunity }}</option>
+          <option value="weight">{{ t.products.sort_weight }}</option>
+          <option value="growth">{{ t.products.sort_growth }}</option>
+          <option value="recent">{{ t.products.sort_recent }}</option>
+          <option value="name">{{ t.products.sort_name }}</option>
+        </select>
+      </label>
+    </div>
+    <p class="note" id="applied" hidden></p>
+    <p id="index-error" role="status" hidden>{{ t.products.index_error }}</p>
+    <div class="library-row column-labels" aria-hidden="true">
+      <span>{{ t.nav.products }} · {{ t.products.f_category }}</span><span>{{ t.home.what }}</span>
+      <span>{{ t.products.money }}</span><span>{{ t.products.f_req }}</span>
+    </div>
+    <div id="grid" tabindex="-1">
+      {% for p in directory %}
+      <a class="library-row" href="p/{{ p.slug }}.html" data-discovered="{{ p.discovered }}">
+        <span><strong>{{ p.name }}</strong><small>{{ p.category }}</small></span>
+        <span class="description">{{ p.summary }}</span>
+        <span class="payment" data-label="{{ t.products.money }}">{{ p.money }}</span>
+        <span class="demand">{{ p.req or p.scale or '—' }}</span>
       </a>
       {% endfor %}
     </div>
@@ -198,21 +156,38 @@
     </div>
 
     <p class="empty" id="empty" hidden>
-      {{ t.products.empty }}<br>
-      <button class="linkish" id="reset">{{ t.products.reset.format(total=stats.total) }}</button>
+      {{ t.products.empty }}
     </p>
   </section>
 
 </div>
 
+<script defer src="directory.js?v={{ directory_version }}"></script>
 <script>
-  (function () {
+  document.addEventListener('DOMContentLoaded', function () {
     var grid = document.getElementById('grid');
-    var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+    var rowTemplate = grid.firstElementChild;
+    if (!window.xoctoDirectory || !rowTemplate) {
+      document.querySelectorAll('.controls,.results-line,.library-head label').forEach(el => { el.hidden = true; });
+      document.getElementById(window.xoctoDirectory ? 'empty' : 'index-error').hidden = false;
+      return;
+    }
+    var cards = window.xoctoDirectory;
+    var sorter = document.getElementById('sort');
+    function render(row) {
+      var link = rowTemplate.cloneNode(true);
+      link.href = 'p/' + encodeURIComponent(row.slug) + '.html';
+      link.dataset.discovered = row.discovered;
+      link.querySelector('strong').textContent = row.name;
+      var growth = row.scale && row.growth !== -99999 ? (row.growth > 0 ? '+' : '') + Math.round(row.growth) + '%' : '';
+      link.querySelector('small').textContent = [row.category, row.scale, growth].filter(Boolean).join(' · ');
+      link.querySelector('.description').textContent = row.summary;
+      link.querySelector('.payment').textContent = row.money || '—';
+      link.querySelector('.demand').textContent = row.req || '—';
+      return link;
+    }
     var empty = document.getElementById('empty');
     var count = document.getElementById('count');
-    var title = document.getElementById('ctx-title');
-    var note = document.getElementById('ctx-note');
     var more = document.getElementById('directory-more');
     var shownCount = document.getElementById('shown-count');
     var active = { search: '', category: '', projectType: '', industry: '', job: '', region: '', openSource: '', crossMarket: '', req: '', form: '', stage: '', status: '', dateFrom: '', dateTo: '' };
@@ -221,12 +196,6 @@
     var visibleLimit = PAGE_SIZE;
     var SHOWING_TEXT = {{ t.products.showing | tojson }};
 
-    // 文案从语言表注入。tojson 会把引号和尖括号转义好，
-    // 直接插字符串会被 HTML 转义器改成实体，在 JS 里就是一串乱码
-    var STAGE_TEXT = {
-      early: {{ t.products.stage_early_note | tojson }},
-      proven: {{ t.products.stage_proven_note | tojson }}
-    };
     var LABELS = {
       form: {
         not_business: {{ locale.forms.not_business | tojson }},
@@ -237,19 +206,18 @@
       stage: { early: {{ locale.stages.early | tojson }}, proven: {{ locale.stages.proven | tojson }} },
       status: { analyzed: {{ locale.statuses.analyzed | tojson }}, watching: {{ locale.statuses.watching | tojson }} }
     };
-    var ALL_TITLE = {{ t.products.title | tojson }};
     var SORT_LOCALE = {{ locale.lang | tojson }};
     cards.forEach(function (card) {
       card._searchText = [
-        card.textContent,
-        card.dataset.category,
-        card.dataset.projectType,
-        card.dataset.industry,
-        card.dataset.job,
-        card.dataset.region
+        card.name, card.summary, card.money, card.req, card.scale,
+        card.category,
+        card.projectType,
+        card.industry,
+        card.job,
+        card.region
       ].join(' ').toLocaleLowerCase(SORT_LOCALE);
     });
-    var DEFAULT_NOTE = note.textContent;
+
     var resultsJump = document.querySelector('.results-jump');
 
     // 筛选用 hash 保存，不能为了跳到结果区把它替换成 #grid；
@@ -257,13 +225,16 @@
     if (resultsJump) {
       resultsJump.addEventListener('click', function (event) {
         event.preventDefault();
-        grid.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        grid.focus({preventScroll: true});
+        grid.scrollIntoView({ block: 'start' });
       });
     }
 
     function label() {
       var parts = [];
-      if (active.search) parts.push('“' + active.search + '”');
+      if (active.openSource) parts.push({{ t.products.open_source | tojson }});
+      if (active.crossMarket) parts.push({{ t.products.cross_market | tojson }});
+      if (active.dateFrom || active.dateTo) parts.push((active.dateFrom || '…') + ' — ' + (active.dateTo || '…'));
       if (active.category) parts.push(active.category);
       if (active.projectType) parts.push(active.projectType);
       if (active.industry) parts.push(active.industry);
@@ -278,30 +249,34 @@
 
     function apply() {
       var matched = 0;
-      var rendered = 0;
+      var visible = [];
       var query = active.search.trim().toLocaleLowerCase(SORT_LOCALE);
       cards.forEach(function (card) {
         var ok =
           (!query || card._searchText.indexOf(query) >= 0) &&
-          (!active.category || card.dataset.category === active.category) &&
-          (!active.projectType || card.dataset.projectType === active.projectType) &&
-          (!active.industry || card.dataset.industry.split('||').indexOf(active.industry) >= 0) &&
-          (!active.job || card.dataset.job.split('||').indexOf(active.job) >= 0) &&
-          (!active.region || card.dataset.region.split('||').indexOf(active.region) >= 0) &&
-          (!active.openSource || card.dataset.openSource === active.openSource) &&
-          (!active.crossMarket || card.dataset.crossMarket === active.crossMarket) &&
-          (!active.req || card.dataset.req === active.req) &&
-          (!active.form || card.dataset.form === active.form) &&
-          (!active.stage || card.dataset.stage === active.stage) &&
-          (!active.status || card.dataset.status === active.status) &&
-          (!active.dateFrom || card.dataset.discovered >= active.dateFrom) &&
-          (!active.dateTo || card.dataset.discovered <= active.dateTo);
-        if (ok) matched++;
-        var show = ok && rendered < visibleLimit;
-        card.hidden = !show;
-        if (show) rendered++;
+          (!active.category || card.category === active.category) &&
+          (!active.projectType || card.projectType === active.projectType) &&
+          (!active.industry || card.industry.indexOf(active.industry) >= 0) &&
+          (!active.job || card.job.indexOf(active.job) >= 0) &&
+          (!active.region || card.region.indexOf(active.region) >= 0) &&
+          (!active.openSource || card.openSource === active.openSource) &&
+          (!active.crossMarket || card.crossMarket === active.crossMarket) &&
+          (!active.req || card.req === active.req) &&
+          (!active.form || card.form === active.form) &&
+          (!active.stage || card.stage === active.stage) &&
+          (!active.status || card.status === active.status) &&
+          (!active.dateFrom || card.discovered >= active.dateFrom) &&
+          (!active.dateTo || card.discovered <= active.dateTo);
+        if (!ok) return;
+        matched++;
+        if (visible.length < visibleLimit) visible.push(render(card));
       });
-
+      grid.replaceChildren(...visible);
+      var rendered = visible.length;
+      document.getElementById('reset').hidden = !Object.values(active).some(Boolean);
+      var applied = document.getElementById('applied');
+      applied.textContent = label();
+      applied.hidden = !applied.textContent;
       count.textContent = matched;
       empty.hidden = matched > 0;
       more.hidden = matched <= rendered;
@@ -309,21 +284,15 @@
         .replace('{shown}', rendered)
         .replace('{total}', matched);
 
-      var l = label();
-      title.textContent = l || ALL_TITLE;
-      note.textContent = STAGE_TEXT[active.stage] || DEFAULT_NOTE;
-
     }
 
     function reorder() {
-      var visible = cards.slice();
-      visible.sort(function (a, b) {
-        if (sort === 'name') return a.dataset.name.localeCompare(b.dataset.name, SORT_LOCALE);
-        if (sort === 'recent') return b.dataset.recent.localeCompare(a.dataset.recent);
-        var key = sort === 'growth' ? 'growth' : sort;
-        return parseFloat(b.dataset[key]) - parseFloat(a.dataset[key]);
+      cards.sort(function (a, b) {
+        if (sort === 'name') return a.name.localeCompare(b.name, SORT_LOCALE);
+        if (sort === 'recent') return b.recent.localeCompare(a.recent);
+        return b[sort] - a[sort];
       });
-      visible.forEach(function (c) { grid.appendChild(c); });
+
     }
 
     document.querySelectorAll('.filters').forEach(function (group) {
@@ -336,19 +305,19 @@
         });
         mark(group, btn.dataset.val);
 
-        if (group.dataset.dim === 'sort') {
-          sort = btn.dataset.val;
-          visibleLimit = PAGE_SIZE;
-          reorder();
-          apply();
-          syncHash();   // 排序分支原来漏了这一句，换了排序刷新就掉回默认
-        } else {
-          active[group.dataset.dim] = btn.dataset.val;
-          visibleLimit = PAGE_SIZE;
-          apply();
-          syncHash();
-        }
+        active[group.dataset.dim] = btn.dataset.val;
+        visibleLimit = PAGE_SIZE;
+        apply();
+        syncHash();
       });
+    });
+
+    sorter.addEventListener('change', function () {
+      sort = sorter.value;
+      visibleLimit = PAGE_SIZE;
+      reorder();
+      apply();
+      syncHash();
     });
 
     document.querySelectorAll('.facet-select').forEach(function (select) {
@@ -371,7 +340,6 @@
       active = { search: '', category: '', projectType: '', industry: '', job: '', region: '', openSource: '', crossMarket: '', req: '', form: '', stage: '', status: '', dateFrom: '', dateTo: '' };
       visibleLimit = PAGE_SIZE;
       document.querySelectorAll('.filters').forEach(function (g) {
-        if (g.dataset.dim === 'sort') return;
         mark(g, '');
       });
       document.getElementById('date-from').value = '';
@@ -412,6 +380,27 @@
       return hit;
     }
 
+    // Derive the long lists from the index only when used, including shared links.
+    function fillFacet(select) {
+      if (select.options.length > 1) return;
+      var counts = new Map();
+      cards.forEach(function (card) {
+        card[select.dataset.dim].forEach(function (name) {
+          if (name) counts.set(name, (counts.get(name) || 0) + 1);
+        });
+      });
+      var options = document.createDocumentFragment();
+      Array.from(counts).sort(function (a, b) {
+        return b[1] - a[1] || a[0].localeCompare(b[0], SORT_LOCALE);
+      }).forEach(function (pair) {
+        options.append(new Option(pair[0] + ' · ' + pair[1], pair[0]));
+      });
+      select.append(options);
+    }
+    document.querySelector('.advanced-controls').addEventListener('toggle', function () {
+      if (this.open) this.querySelectorAll('.facet-select').forEach(fillFacet);
+    });
+
     function fromHash() {
       var raw = (location.hash || '').replace('#', '');
       var parsed = {};
@@ -444,30 +433,32 @@
         }
         var select = document.querySelector('.facet-select[data-dim="' + dim + '"]');
         if (select) {
+          if (val) fillFacet(select);
           var exists = Array.prototype.some.call(select.options, function (option) { return option.value === val; });
           select.value = exists ? val : '';
           active[dim] = select.value;
-          if (select.value) document.querySelector('.advanced-controls').open = true;
           return;
         }
         var group = document.querySelector('.filters[data-dim="' + dim + '"]');
         // hash 里给了不存在的值就当没给，不要静默筛出 0 个结果
+        if (!group) return;
         if (val && !mark(group, val)) { mark(group, ''); val = ''; }
         else if (!val) mark(group, '');
         active[dim] = val;
-        if (val && ['projectType', 'status'].indexOf(dim) >= 0) document.querySelector('.advanced-controls').open = true;
       });
 
-      var sortGroup = document.querySelector('.filters[data-dim="sort"]');
-      var wantSort = parsed.o || 'opportunity';
-      if (!mark(sortGroup, wantSort)) { mark(sortGroup, 'opportunity'); wantSort = 'opportunity'; }
-      sort = wantSort;
-
+      sorter.value = parsed.o || 'opportunity';
+      if (!sorter.value) sorter.value = 'opportunity';
+      sort = sorter.value;
       visibleLimit = PAGE_SIZE;
       reorder();
       apply();
     }
 
+    if (!location.hash && document.getElementById('product-search').value) {
+      active.search = document.getElementById('product-search').value.trim();
+      syncHash();
+    }
     fromHash();
     ['date-from', 'date-to'].forEach(function (id) {
       document.getElementById(id).addEventListener('change', function (event) {
@@ -482,6 +473,6 @@
       apply();
     });
     window.addEventListener('hashchange', fromHash);
-  })();
+  });
 </script>
 {% endblock %}

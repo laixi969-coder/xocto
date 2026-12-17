@@ -8,21 +8,22 @@
   <header class="lede-bar desk-command report-command">
     <div class="lede-main">
       <p class="eyebrow">
-        <span>VOL.{{ report.day | replace("-", ".") }}</span>
-        <span>{{ t.home.digest_label if report.preliminary else t.report.kicker }}</span>
+        <span>{{ report.day }}</span>
+        <span>{{ t.home.digest_label if report.preliminary else t.home.full }}</span>
         <span>{{ t.report.minutes.format(n=report.doc.read_minutes) }}</span>
       </p>
       <h1>{{ report.hook or report.label }}</h1>
-      <p class="report-date">{{ report.label }}</p>
+      {% if report.preliminary %}<p class="report-date">{{ t.home.digest_note }}</p>{% endif %}
       {% if report.doc.intro %}<p class="report-lede">{{ report.doc.intro | md_inline }}</p>{% endif %}
       <div class="report-actions">
         <button class="share-btn" type="button" data-share data-share-copied="{{ t.report.share_copied }}">{{ t.report.share }}</button>
+        <a class="backlink" href="{{ root }}{{ locale.prefix }}reports.html">{{ t.nav.reports }} →</a>
       </div>
     </div>
     {% if report.stats %}
     <dl class="desk-stats report-stats">
       {% for value, text in report.stats %}
-      <div>{% if value %}<dt class="num">{{ value }}</dt>{% else %}<dt>—</dt>{% endif %}<dd>{{ text }}</dd></div>
+      <div>{% if value %}<dt class="num">{{ value }}</dt>{% endif %}<dd>{{ text }}</dd></div>
       {% endfor %}
     </dl>
     {% endif %}

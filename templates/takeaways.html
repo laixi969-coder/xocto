@@ -2,23 +2,19 @@
 {% block title %}{{ t.takeaways.title }} · {{ locale.site_name }}{% endblock %}
 {% block ogtitle %}{{ t.takeaways.title }} · {{ locale.site_name }}{% endblock %}
 
+{% from 'icons.html' import ico %}
 {% block body %}
 <div class="wrap takeaways-desk">
 
-  <header class="lede-bar directory-mast desk-command">
-    <div class="lede-main">
-      <p class="eyebrow">{{ locale.site_tagline }}</p>
-      <h1 id="ctx-title">{{ t.takeaways.title }}</h1>
-      <p id="ctx-note">{{ t.takeaways.lede }}</p>
-    </div>
-    <dl class="lede-stats desk-stats">
-      <div><dt>{{ t.takeaways.stat_cases }}</dt><dd class="num">{{ playbook_cases | length }}</dd></div>
-    </dl>
+  <header class="library-head">
+    <h1>{{ t.takeaways.title }}</h1>
+    <label class="search-input-wrap">
+      {{ ico('search') }}
+      <input type="search" id="play-search" placeholder="{{ t.takeaways.search }}" aria-label="{{ t.takeaways.search }}">
+    </label>
   </header>
-
-  <section class="band desk-band">
-    <p class="desk-band-note">{{ t.takeaways.note }}</p>
-
+  <section>
+    <p class="note" role="status">{{ t.takeaways.stat_cases }} · <span id="play-count">{{ playbook_cases | length }}</span></p>
     {# 每个案例三件事：这是什么、能干什么、有什么可以参考。
        没有可参考的案例不进这一页。 #}
     {% if playbook_cases %}
@@ -26,7 +22,7 @@
       {% for item in playbook_cases %}
       <li>
         <article class="play-card">
-          <a class="play-card-body" href="{{ root }}p/{{ item.slug }}.html">
+          <a class="play-card-body" href="{{ root }}{{ locale.prefix }}p/{{ item.slug }}.html">
             <div class="play-head">
               <span class="play-name">{{ item.name }}</span>
               {% if item.category %}<span class="tag">{{ item.category }}</span>{% endif %}
@@ -60,10 +56,36 @@
       </li>
       {% endfor %}
     </ul>
-    {% else %}
-    <p class="empty">{{ t.takeaways.empty }}</p>
     {% endif %}
+    <p id="play-empty" class="empty" {% if playbook_cases %}hidden{% endif %}>{{ t.products.empty }}</p>
+    <div class="directory-more" id="play-more" hidden><button type="button">{{ t.home.more }}</button></div>
   </section>
 
 </div>
+<script>
+  (function () {
+    const search = document.getElementById('play-search');
+    const more = document.getElementById('play-more');
+    const cases = Array.from(document.querySelectorAll('.play-list > li'), item => ({
+      item, text: item.textContent.toLowerCase()
+    }));
+    const pageSize = 12;
+    let limit = pageSize;
+    function filter() {
+      const query = search.value.trim().toLowerCase();
+      let count = 0;
+      for (const entry of cases) {
+        const match = entry.text.includes(query);
+        if (match) count++;
+        entry.item.hidden = !match || count > limit;
+      }
+      document.getElementById('play-count').textContent = count;
+      document.getElementById('play-empty').hidden = count > 0;
+      more.hidden = count <= limit;
+    }
+    search.addEventListener('input', () => { limit = pageSize; filter(); });
+    more.querySelector('button').addEventListener('click', () => { limit += pageSize; filter(); });
+    filter();
+  })();
+</script>
 {% endblock %}

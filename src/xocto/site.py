@@ -1055,6 +1055,10 @@ def _case_view(case: Any, locale: Locale) -> dict[str, Any]:
     t = locale.t["cases"]
     revenue = case.monthly_revenue_usd
     cost = case.startup_cost_usd
+
+    def public(value: str) -> str:
+        return _neutralize_public_source_names(_english_text(value) if locale.key == "en" else value, locale)
+
     return {
         "slug": case.slug,
         "name": (case.name_zh or case.name) if locale.key == "zh" else case.name,
@@ -1063,19 +1067,19 @@ def _case_view(case: Any, locale: Locale) -> dict[str, Any]:
         "source": case.source,
         "evidence_level": case.evidence_level,
         "evidence_label": t["evidence_levels"].get(case.evidence_level, case.evidence_level),
-        "summary": case.text("summary", locale.key),
-        "money_model": case.text("money_model", locale.key),
+        "summary": public(case.text("summary", locale.key)),
+        "money_model": public(case.text("money_model", locale.key)),
         "verdict": case.verdict,
         "verdict_label": t["verdict_labels"].get(case.verdict, case.verdict),
-        "verdict_reason": case.text("verdict_reason", locale.key),
-        "replaces": case.text("replaces", locale.key),
-        "first_customers": case.text("first_customers", locale.key),
-        "channels": list(case.channels),
-        "playbooks": case.text_list("playbooks", locale.key),
-        "transfer_note": case.text("transfer_note", locale.key),
-        "evidence_gaps": case.text_list("evidence_gaps", locale.key),
-        "time_to_revenue": case.time_to_revenue,
-        "revenue_note": case.revenue_note_zh if locale.key == "zh" else (case.revenue_note_en or case.revenue_note_zh),
+        "verdict_reason": public(case.text("verdict_reason", locale.key)),
+        "replaces": public(case.text("replaces", locale.key)),
+        "first_customers": public(case.text("first_customers", locale.key)),
+        "channels": [text for item in case.channels if (text := public(item))],
+        "playbooks": [text for item in case.text_list("playbooks", locale.key) if (text := public(item))],
+        "transfer_note": public(case.text("transfer_note", locale.key)),
+        "evidence_gaps": [text for item in case.text_list("evidence_gaps", locale.key) if (text := public(item))],
+        "time_to_revenue": public(case.time_to_revenue),
+        "revenue_note": public(case.revenue_note_zh if locale.key == "zh" else case.revenue_note_en),
         "revenue_display": f"{revenue:,.0f}" if revenue else "",
         "cost_display": f"{cost:,.0f}" if cost else "",
         "ai_relevance": case.ai_relevance,
@@ -1180,11 +1184,7 @@ def _event_view(event: Any, view: dict[str, Any], store: Store, locale: Locale) 
         "opportunity_action": _opportunity_action(review, locale),
         "opportunity_text": view["inspiration"] or view["summary"],
         "opportunity_boundary": locale.t["home"]["evidence_boundary"].format(reason=decision_reason),
-        "req_next": (
-            review.next_validation if locale.key != "en" else _english_text(
-                review.next_validation, locale.t["home"]["req_pending_note"]
-            )
-        ) if review else locale.t["home"]["req_pending_note"],
+        "req_next": view["req"]["next_validation"] if view.get("req") else "",
         "has_req": review is not None,
     }
 
@@ -2164,6 +2164,25 @@ def _remove_stale_pages(out_dir: Path, expected: set[str]) -> int:
     return removed
 
 
+def _directory_row(p: dict[str, Any], locale: Locale) -> dict[str, Any]:
+    """Only ship searchable public facts, never the underlying research records."""
+    return {
+        "slug": p["slug"], "name": p["name"], "category": p["category"],
+        "projectType": p["project_type"], "industry": p["industries"],
+        "job": p["jobs"], "region": p["regions"],
+        "openSource": "true" if p["open_source"] else "",
+        "crossMarket": "true" if p["cross_market"] else "",
+        "req": p["req"]["signal"] if p["req"] else "",
+        "discovered": p["discovered_at"], "recent": p["last_seen"],
+        "form": p["form_key"], "stage": p["stage_key"], "status": p["status"],
+        "opportunity": p["opportunity_rank"], "weight": p["weight"],
+        "growth": p["growth"] if p["growth"] is not None else -99999,
+        "summary": p["summary"] or locale.t["products"]["no_summary"],
+        "money": p["money_brief"] or p["form"] or "—",
+        "scale": p["scale"] if p["stage_key"] == "proven" else "",
+    }
+
+
 def _build_locale(
     env: Environment,
     out_dir: Path,
@@ -2222,10 +2241,14 @@ def _build_locale(
     write("index.html", "index.html", "home", locale.site_desc, schema_title=f"x-octo · {locale.site_tagline}")
     sitemap.append((locale.path("index.html"), ctx["latest_day"]))
 
+    directory = [_directory_row(p, locale) for p in ctx["directory_products"]]
+    payload = json.dumps(directory, ensure_ascii=False, separators=(",", ":"), allow_nan=False)
+    (base / "directory.js").write_text(f"window.xoctoDirectory={payload};", encoding="utf-8")
     write(
         "products.html", "products.html", "products",
         locale.t["products"]["desc"].format(total=stats["total"]),
-        schema_title=locale.t["products"]["title"],
+        schema_title=locale.t["products"]["title"], directory=directory[:40],
+        directory_version=hashlib.sha256(payload.encode()).hexdigest()[:12],
     )
     sitemap.append((locale.path("products.html"), ctx["latest_day"]))
 

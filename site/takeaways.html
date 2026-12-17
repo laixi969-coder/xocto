@@ -20,8 +20,8 @@
 <meta name="twitter:card" content="summary">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="icon" type="image/png" href="logo/mark-on-light.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@id": "https://xocto.vercel.app/takeaways.html#webpage", "@type": "CollectionPage", "description": "167 \u4e2a\u6848\u4f8b\uff1a\u8fd9\u662f\u4ec0\u4e48\u3001\u529f\u80fd\u3001\u53ef\u53c2\u8003", "inLanguage": "zh-CN", "isPartOf": {"@id": "https://xocto.vercel.app/#website"}, "name": "\u6253\u6cd5\u5e93", "url": "https://xocto.vercel.app/takeaways.html"}]}</script><link rel="stylesheet" href="style.css?v=09d24ad54337">
-<link rel="stylesheet" href="funding.css?v=09d24ad54337">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@id": "https://xocto.vercel.app/takeaways.html#webpage", "@type": "CollectionPage", "description": "167 \u4e2a\u6848\u4f8b\uff1a\u8fd9\u662f\u4ec0\u4e48\u3001\u529f\u80fd\u3001\u53ef\u53c2\u8003", "inLanguage": "zh-CN", "isPartOf": {"@id": "https://xocto.vercel.app/#website"}, "name": "\u6253\u6cd5\u5e93", "url": "https://xocto.vercel.app/takeaways.html"}]}</script><link rel="stylesheet" href="style.css?v=5474137fbb55">
+<link rel="stylesheet" href="funding.css?v=5474137fbb55">
 <script>
   (function () {
     var saved = localStorage.getItem('xocto-theme');
@@ -43,7 +43,7 @@
       <a href="index.html" class=""><svg class="ico" data-ico="home" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M3 11 L12 3 L21 11"/><path d="M5 10 L5 21 L10 21 L10 14 L14 14 L14 21 L19 21 L19 10"/></svg><span>今日机会</span></a>
       <a href="products.html" class=""><svg class="ico" data-ico="grid" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M3 3 L10 3 L10 10 L3 10 Z"/><path d="M14 3 L21 3 L21 10 L14 10 Z"/><path d="M3 14 L10 14 L10 21 L3 21 Z"/><path d="M14 14 L21 14 L21 21 L14 21 Z"/></svg><span>机会库</span></a>
       <a href="funding.html" class=""><svg class="ico" data-ico="trend" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M3 17 L9 11 L13 15 L21 5"/><path d="M15 5 L21 5 L21 11"/></svg><span>AI 融资</span></a>
-      <a href="takeaways.html" class="on"><svg class="ico" data-ico="bookmark" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M6 3 L18 3 L18 21 L12 16 L6 21 Z"/></svg><span>打法库</span></a>
+      <a href="takeaways.html" class="on" aria-current="page"><svg class="ico" data-ico="bookmark" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M6 3 L18 3 L18 21 L12 16 L6 21 Z"/></svg><span>打法库</span></a>
     </nav>
     <div class="top-tools">
       <a class="lang-btn" href="en/takeaways.html" lang="en"
@@ -60,20 +60,15 @@
 <main id="main">
 <div class="wrap takeaways-desk">
 
-  <header class="lede-bar directory-mast desk-command">
-    <div class="lede-main">
-      <p class="eyebrow">AI 应用的生意判断</p>
-      <h1 id="ctx-title">打法库</h1>
-      <p id="ctx-note">每个案例先看这是什么、能干什么，再看有什么可以参考。</p>
-    </div>
-    <dl class="lede-stats desk-stats">
-      <div><dt>案例</dt><dd class="num">167</dd></div>
-    </dl>
+  <header class="library-head">
+    <h1>打法库</h1>
+    <label class="search-input-wrap">
+      <svg class="ico" data-ico="search" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="11" cy="11" r="7"/><path d="M20 20 L16.5 16.5"/></svg>
+      <input type="search" id="play-search" placeholder="搜索产品或打法" aria-label="搜索产品或打法">
+    </label>
   </header>
-
-  <section class="band desk-band">
-    <p class="desk-band-note">来看案例，带走能用的参考，不是再逛一遍产品目录</p>
-
+  <section>
+    <p class="note" role="status">案例 · <span id="play-count">167</span></p>
     <ul class="play-list">
       <li>
         <article class="play-card">
@@ -4174,9 +4169,37 @@
         </article>
       </li>
     </ul>
+    <p id="play-empty" class="empty" hidden>当前筛选组合下暂无产品。</p>
+    <div class="directory-more" id="play-more" hidden><button type="button">显示更多</button></div>
   </section>
 
 </div>
+<script>
+  (function () {
+    const search = document.getElementById('play-search');
+    const more = document.getElementById('play-more');
+    const cases = Array.from(document.querySelectorAll('.play-list > li'), item => ({
+      item, text: item.textContent.toLowerCase()
+    }));
+    const pageSize = 12;
+    let limit = pageSize;
+    function filter() {
+      const query = search.value.trim().toLowerCase();
+      let count = 0;
+      for (const entry of cases) {
+        const match = entry.text.includes(query);
+        if (match) count++;
+        entry.item.hidden = !match || count > limit;
+      }
+      document.getElementById('play-count').textContent = count;
+      document.getElementById('play-empty').hidden = count > 0;
+      more.hidden = count <= limit;
+    }
+    search.addEventListener('input', () => { limit = pageSize; filter(); });
+    more.querySelector('button').addEventListener('click', () => { limit += pageSize; filter(); });
+    filter();
+  })();
+</script>
 </main>
 
 <aside class="analytics-consent" id="analytics-consent" hidden aria-label="帮助我们改进 x-octo">

@@ -1,246 +1,124 @@
 {% extends "base.html" %}
-
 {% block body %}
+{% set base = root ~ locale.prefix %}
 {% macro opportunity_stream(items, updates=false) %}
-<div class="picks">
   {% for p in items %}
-  <article class="pick desk-pick" style="--i: {{ loop.index0 }}">
-    <div class="desk-pick-id">
-      <span class="pick-no num">{{ "%02d" | format(loop.index) }}</span>
-      <a class="pick-id" href="{{ root }}p/{{ p.slug }}.html">
-        <h3>{{ p.name }}</h3>
-        <span class="tag sig">{{ p.event_label }}</span>
-      </a>
-      <p class="pick-meta num">{{ p.event_day }} · {{ p.project_type }}{% if p.industries %} · {{ p.industries | join(' / ') }}{% endif %}</p>
+  <article class="dispatch">
+    <div>
+      <h3><a href="{{ base }}p/{{ p.slug }}.html">{{ p.name }} <span aria-hidden="true">↗</span></a></h3>
+      <small>{{ p.event_day }} · {{ p.project_type }}</small>
     </div>
-    <div class="pick-body desk-pick-fields">
-      <div class="field field-what">
-        <span class="field-k">{{ t.home.what }}</span>
-        <p>{{ p.summary | md_inline }}</p>
-      </div>
-      {% if updates and p.event_summary %}
-      <div class="field">
-        <span class="field-k">{{ t.home.update_detail }}</span>
-        <p>{{ p.event_summary | md_inline }}</p>
-      </div>
-      {% endif %}
-      <div class="field field-take">
-        <span class="field-k">{{ t.home.why_today }}</span>
+    <div>
+      <p class="field-what"><span class="sr-only">{{ t.home.what }}</span>{{ p.summary | md_inline }}</p>
+      {% if updates and p.event_summary %}<p>{{ p.event_summary | md_inline }}</p>{% endif %}
+      <details>
+        <summary>{{ t.home.why_today }}</summary>
         <p>{{ p.opportunity_text | md_inline }}</p>
-      </div>
-      <div class="field field-call">
-        <span class="field-k">{{ t.home.opportunity_judgment }}</span>
-        <p><strong>{{ p.opportunity_action }}</strong><span class="decision-sep"> · </span>{{ p.req_signal | md_inline }}</p>
-      </div>
-      {% if p.req_next %}
-      <div class="field home-question">
-        <span class="field-k">{{ t.home.keep_asking }}</span>
-        <p>{{ p.req_next | md_inline }}</p>
-      </div>
-      {% endif %}
+        {% if p.req_next %}<p><strong>{{ t.home.keep_asking }}</strong> · {{ p.req_next | md_inline }}</p>{% endif %}
+      </details>
     </div>
+    <div class="decision"><strong>{{ p.opportunity_action }}</strong><p>{{ p.req_signal | md_inline }}</p></div>
   </article>
   {% endfor %}
-</div>
 {% endmacro %}
-<div class="wrap home-desk">
-{% set ns = namespace(sec=0) %}
-
-  {# 首页只回答今天的新发现；市场判断不再替代事件流。 #}
-  {% if event_day %}
-  <header class="lede-bar home-mast desk-command">
-    <div class="lede-main">
-      <p class="eyebrow">{{ event_day }} · {{ t.home.daily_flow }}</p>
+<div class="wrap edition">
+  {% set snapshot = daily_report and daily_report.preliminary %}
+  <header class="cover">
+    <div>
+      <p class="dateline"><span>{{ t.home.digest_label if snapshot else t.home.daily_flow }}</span><time>{{ daily_report.day if daily_report else event_day or latest_day }}</time>{% if daily_report %}<span class="read-time">{{ t.report.minutes.format(n=daily_report.doc.read_minutes) }}</span>{% endif %}</p>
       <h1>{{ daily_report.hook if daily_report and daily_report.hook else t.home.flow_title }}</h1>
-      <p class="daily-contract">{{ t.home.digest_note if daily_report and daily_report.preliminary else t.home.daily_contract }}</p>
-      {% if daily_report %}
-      <a class="daily-cta" href="{{ root }}{{ locale.prefix }}r/{{ daily_report.day }}.html">{{ t.home.digest_cta if daily_report.preliminary else t.home.latest_report_cta }} →</a>
-      {% endif %}
+      {% if snapshot %}<p class="snapshot-note">{{ t.home.digest_note }}</p>{% endif %}
+      <div class="edition-links">
+        {% if daily_report %}
+        <a class="daily-cta" href="{{ root }}{{ locale.prefix }}r/{{ daily_report.day }}.html">{{ t.home.digest_cta if snapshot else t.home.latest_report_cta }} <span aria-hidden="true">→</span></a>
+        {% endif %}
+        {% set complete = past_reports | rejectattr('preliminary') | first %}
+        {% if snapshot and complete %}
+        <a href="{{ base }}r/{{ complete.day }}.html">{{ t.home.full }} · {{ complete.day }}</a>
+        {% else %}
+        <a href="{{ base }}reports.html">{{ t.nav.reports }}</a>
+        {% endif %}
+      </div>
     </div>
-    {% if daily_report and daily_report.highlights %}
-    <aside class="mast-evidence desk-evidence" aria-label="{{ t.home.fresh_kicker }}">
-      <p class="field-k">{{ t.home.fresh_kicker }}</p>
-      <ol class="desk-evidence-list">
-        {% for highlight in daily_report.highlights[:3] %}
-        <li><span class="num">0{{ loop.index }}</span><span>{{ highlight }}</span></li>
-        {% endfor %}
-      </ol>
+    {% include 'tide.svg' %}
+  </header>
+  {% if daily_report and daily_report.highlights %}
+  <ul class="signals" aria-label="{{ t.home.fresh_kicker }}">
+    {% for highlight in daily_report.highlights[:3] %}<li>{{ highlight }}</li>{% endfor %}
+  </ul>
+  {% endif %}
+  {% if first_discoveries %}
+    {% set lead = first_discoveries | selectattr('req_next') | first %}
+    {% if lead and not snapshot %}
+    <aside class="next-step">
+      <strong>{{ t.home.keep_asking }}</strong>
+      <p>{{ lead.req_next | md_inline }}</p>
+      <a href="{{ base }}p/{{ lead.slug }}.html">{{ lead.name }} →</a>
     </aside>
     {% endif %}
-  </header>
-  {% else %}
-  <header class="lede-bar home-mast desk-command">
-    <div class="lede-main">
-      <p class="eyebrow">{{ t.home.eyebrow }}</p>
-      <h1>{{ t.home.lede_title }}</h1>
-      <p>{{ t.home.lede_body }}</p>
-    </div>
-  </header>
   {% endif %}
-
-  {% if priority_products %}
-  <section class="band desk-band" id="major-products">
-    <div class="sec-head desk-sec"><div>{% set ns.sec = ns.sec + 1 %}<p class="section-index">{{ '%02d' | format(ns.sec) }}</p><h2>{{ t.home.major_products }}</h2></div></div>
-    <div class="funding-picks">
-      {% for p in priority_products %}
-      <article class="funding-pick">
-        <div class="funding-pick-id"><h3><a href="{{ root }}{{ locale.prefix }}p/{{ p.slug }}.html">{{ p.name }}</a></h3><span class="tag">{{ p.category }}</span><p class="note num">{{ p.priority_checked_on }}</p></div>
-        <div class="funding-pick-body"><p>{{ p.summary }}</p>
-          {% if p.priority_replaces %}<div class="field"><span class="field-k">{{ t.funding.replaces }}</span><p>{{ p.priority_replaces }}</p></div>{% endif %}
-          {% if p.priority_takeaway %}<div class="field field-take"><span class="field-k">{{ t.funding.takeaway_short }}</span><p>{{ p.priority_takeaway }}</p></div>{% endif %}
-          <a class="funding-link" href="{{ root }}{{ locale.prefix }}p/{{ p.slug }}.html">{{ locale.cta_default }} →</a>
-        </div>
-      </article>
-      {% endfor %}
-    </div>
-  </section>
-  {% endif %}
-
-  {% if funding.picks %}
-  <section class="band desk-band" id="ai-funding">
-    <div class="sec-head desk-sec">
-      <div>{% set ns.sec = ns.sec + 1 %}<p class="section-index">{{ '%02d' | format(ns.sec) }}</p><h2>{{ t.funding.home_title }}</h2></div>
-      <a class="funding-link" href="{{ root }}{{ locale.prefix }}funding.html">{{ t.funding.all }} →</a>
-    </div>
-    {% include 'funding_picks.html' %}
-    <p class="note">{{ t.funding.source }}：{% for source in funding.sources %}<a class="citation-source" href="{{ source.url }}">{{ source.name }}</a>{% if not loop.last %} · {% endif %}{% endfor %} · {{ t.funding.asof }} <span class="num">{{ funding.latest_day }}</span></p>
-  </section>
-  {% endif %}
-
-  {% if first_discoveries %}
-  <section class="band desk-band" id="today-cases">
-    <div class="sec-head desk-sec">
-      <div>
-        {% set ns.sec = ns.sec + 1 %}
-        <p class="section-index">{{ "%02d" | format(ns.sec) }}</p>
-        <h2>{{ t.home.first_discoveries }}</h2>
-      </div>
-      <span class="note">{{ t.home.first_discoveries_note }}</span>
-    </div>
+  {% if first_discoveries or not daily_report %}
+  <section id="today-cases">
+    <div class="section-title"><h2>{{ t.home.first_discoveries }}</h2><a href="{{ base }}products.html">{{ t.nav.products }} →</a></div>
     {{ opportunity_stream(first_discoveries) }}
-  </section>
-  {% elif not daily_report %}
-  <section class="band desk-band" id="today-cases">
-    <div class="sec-head desk-sec">
-      <div>
-        {% set ns.sec = ns.sec + 1 %}
-        <p class="section-index">{{ "%02d" | format(ns.sec) }}</p>
-        <h2>{{ t.home.first_discoveries }}</h2>
-      </div>
-    </div>
-    <p class="noanalysis-sub">{{ t.home.first_discoveries_empty }}</p>
+    {% if not first_discoveries %}<p>{{ t.home.first_discoveries_empty }}</p>{% endif %}
   </section>
   {% endif %}
-
   {% if important_updates %}
-  <section class="band desk-band" id="important-updates">
-    <div class="sec-head desk-sec">
-      <div>
-        {% set ns.sec = ns.sec + 1 %}
-        <p class="section-index">{{ "%02d" | format(ns.sec) }}</p>
-        <h2>{{ t.home.important_updates }}</h2>
-      </div>
-      <span class="note">{{ t.home.important_updates_note }}</span>
-    </div>
+  <section id="important-updates">
+    <h2>{{ t.home.important_updates }}</h2>
     {{ opportunity_stream(important_updates, true) }}
   </section>
   {% endif %}
-
   {% if market_summary %}
-  <section class="band desk-band" id="market-summary">
-    <div class="sec-head desk-sec">
-      <div>
-        {% set ns.sec = ns.sec + 1 %}
-        <p class="section-index">{{ "%02d" | format(ns.sec) }}</p>
-        <h2>{{ t.home.market_summary }}</h2>
-      </div>
-      <span class="note">{{ t.home.market_summary_note }}</span>
+  <section id="market-summary">
+    <h2>{{ t.home.market_summary }}</h2>
+    {% for item in market_summary %}
+    {% if loop.index == 4 %}<details class="more-news"><summary>{{ t.home.more }} ({{ market_summary | length - 3 }})</summary>{% endif %}
+    <div class="brief"><strong>{{ item.title }}</strong><p>{{ item.text | md_inline }}</p>
+      {% if item.source_name %}<a class="citation-source" href="{{ item.url }}">{{ item.source_name }} ↗</a>{% endif %}
     </div>
-    <div class="decision-grid desk-summary">
-      {% for item in market_summary %}
-      <div class="field">
-        <span class="field-k">{{ item.title }}</span>
-        <p>{{ item.text | md_inline }}</p>
-        {% if item.source_name %}<p class="pick-meta">{{ t.home.summary_source }} · <a class="citation-source" href="{{ item.url }}" target="_blank" rel="noopener noreferrer">{{ item.source_name }}</a></p>{% endif %}
-      </div>
-      {% endfor %}
-    </div>
+    {% endfor %}
+    {% if market_summary | length > 3 %}</details>{% endif %}
   </section>
   {% endif %}
-
+  {% if funding.picks %}
+  <section id="ai-funding">
+    <div class="section-title"><h2>{{ t.funding.home_title }}</h2><a href="{{ base }}funding.html">{{ t.funding.all }} →</a></div>
+    {% for p in funding.picks %}
+    <a class="brief" href="{{ base }}f/{{ p.slug }}.html"><strong>{{ p.name }}</strong><span>{{ p.edition.summary }}</span><b class="num">{{ p.amount }} ↗</b></a>
+    {% endfor %}
+  </section>
+  {% endif %}
+  {% if priority_products %}
+  <section id="major-products">
+    <h2>{{ t.home.major_products }}</h2>
+    {% for p in priority_products %}
+    <a class="brief" href="{{ base }}p/{{ p.slug }}.html"><strong>{{ p.name }}</strong><span>{{ p.priority_takeaway or p.summary }}</span><small>{{ p.priority_checked_on }} ↗</small></a>
+    {% endfor %}
+  </section>
+  {% endif %}
   {% if proven_businesses %}
-  <section class="band desk-band" id="proven-businesses">
-    <div class="sec-head desk-sec">
-      <div>
-        {% set ns.sec = ns.sec + 1 %}
-        <p class="section-index">{{ "%02d" | format(ns.sec) }}</p>
-        <h2>{{ t.home.proven_businesses }}</h2>
-      </div>
-      <span class="note">{{ t.home.proven_businesses_note }}</span>
-    </div>
+  <section id="proven-businesses">
+    <h2>{{ t.home.proven_businesses }}</h2>
     {{ opportunity_stream(proven_businesses[:3]) }}
   </section>
   {% endif %}
-
   {% if case_spotlights %}
-  <section class="band desk-band" id="case-spotlight">
-    <div class="sec-head desk-sec">
-      <div>
-        {% set ns.sec = ns.sec + 1 %}
-        <p class="section-index">{{ "%02d" | format(ns.sec) }}</p>
-        <h2>{{ t.cases.home_title }}</h2>
-      </div>
-      <span class="note">{{ t.cases.home_note }}</span>
-    </div>
-    <div class="picks">
-      {% for case in case_spotlights %}
-      <article class="pick desk-pick" style="--i: {{ loop.index0 }}">
-        <div class="desk-pick-id">
-          <span class="pick-no num">{{ t.cases.home_kicker }}</span>
-          <a class="pick-id" href="{{ root }}c/{{ case.slug }}.html">
-            <h3>{{ case.name }}</h3>
-            <span class="tag sig">{{ case.evidence_label }}</span>
-          </a>
-          {% if case.replaces %}
-          <p class="pick-meta">{{ case.replaces }}</p>
-          {% endif %}
-        </div>
-        <div class="pick-body desk-pick-fields">
-          <div class="field field-what">
-            <span class="field-k">{{ t.home.what }}</span>
-            <p>{{ case.summary | md_inline }}</p>
-          </div>
-          <div class="field field-call">
-            <span class="field-k">{{ t.cases.verdict_k }}</span>
-            <p><strong>{{ case.verdict_label }}</strong><span class="decision-sep"> · </span>{{ case.verdict_reason | md_inline }}</p>
-          </div>
-        </div>
-      </article>
-      {% endfor %}
-    </div>
+  <section id="case-spotlight">
+    <h2>{{ t.cases.home_title }}</h2>
+    {% for case in case_spotlights %}
+    <a class="brief" href="{{ base }}c/{{ case.slug }}.html"><strong>{{ case.name }}</strong><span>{{ case.summary | md_inline }}</span><b>{{ case.verdict_label }} ↗</b></a>
+    {% endfor %}
   </section>
   {% endif %}
-
   {% if past_reports %}
-  <section class="band desk-band" id="past-calls">
-    <div class="sec-head desk-sec">
-      <div>
-        {% set ns.sec = ns.sec + 1 %}
-        <p class="section-index">{{ "%02d" | format(ns.sec) }}</p>
-        <h2>{{ t.home.past_reports }}</h2>
-      </div>
-      <span class="note">{{ t.home.past_reports_note }}</span>
-    </div>
-    <div class="obs desk-obs">
-      {% for r in past_reports[:4] %}
-      <a class="obs-item desk-obs-item" href="{{ root }}{{ locale.prefix }}r/{{ r.day }}.html" style="--i: {{ loop.index0 }}">
-        <div class="obs-day num">{{ r.day }}</div>
-        <p class="obs-hook">{{ (r.hook or t.home.report_fallback) | md_inline }}</p>
-      </a>
-      {% endfor %}
-    </div>
+  <section id="past-calls">
+    <div class="section-title"><h2>{{ t.home.past_reports }}</h2><a href="{{ base }}reports.html">{{ t.nav.reports }} →</a></div>
+    {% for r in past_reports[:4] %}
+    <a class="brief" href="{{ base }}r/{{ r.day }}.html"><time>{{ r.day }}</time><span>{{ (r.hook or t.home.report_fallback) | md_inline }}</span><small>{{ t.home.digest_label if r.preliminary else t.home.full }} →</small></a>
+    {% endfor %}
   </section>
   {% endif %}
-
 </div>
 {% endblock %}

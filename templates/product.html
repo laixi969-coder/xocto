@@ -7,7 +7,7 @@
 
   <header class="lede-bar desk-command product-command">
     <div class="lede-main">
-      <p class="eyebrow">{{ locale.site_tagline }}</p>
+      <a class="backlink" href="{{ root }}{{ locale.prefix }}products.html">← {{ t.nav.products }}</a>
       <div class="product-title-row">
         <h1>{{ product.name }}</h1>
         {% if analysis and analysis.verdict %}
@@ -24,11 +24,6 @@
         <span class="tag">{{ product.stage }}</span>
         {% if product.project_type %}<span class="tag">{{ product.project_type }}</span>{% endif %}
         {% if product.category %}<span class="tag">{{ product.category }}</span>{% endif %}
-        {% for tag in product.industries %}<span class="tag">{{ tag }}</span>{% endfor %}
-        {% for tag in product.jobs %}<span class="tag">{{ tag }}</span>{% endfor %}
-        {% for tag in product.regions %}<span class="tag">{{ tag }}</span>{% endfor %}
-        {% if product.cross_market %}<span class="tag sig">{{ product.cross_market_label }}</span>{% endif %}
-        {% for b in product.badges %}<span class="tag sig">{{ b }}</span>{% endfor %}
       </div>
     </div>
     <dl class="product-kv desk-stats">
@@ -46,52 +41,25 @@
   <section class="band desk-band product-story">
     <div class="sec-head desk-sec">
       <div>
-        <p class="section-index">01</p>
         <h2>{{ t.product.story_title }}</h2>
         <p class="note">{{ t.product.story_kicker }}{% if product.req %} · {{ product.req.judgment_basis }} · {{ product.req.reviewed_at }}{% endif %}</p>
       </div>
     </div>
     {% if product.req %}
-    <div class="product-story-grid">
-      <article class="product-panel">
-        <span class="field-k">{{ t.product.story_scene }}</span>
-        <p class="product-lead">{{ product.req.job | md_inline }}</p>
-        <p>{{ product.req.current_alternative | md_inline }}</p>
-        <p>{{ product.req.pain | md_inline }}</p>
-      </article>
-      <article class="product-panel product-panel-call">
-        <span class="field-k">{{ t.product.story_call }}</span>
-        <h3>{{ (analysis.call if analysis and analysis.call else product.req.verdict_label) | md_inline }}</h3>
-        <p>{{ product.inspiration | md_inline }}</p>
-      </article>
-      <article class="product-panel">
-        <span class="field-k">{{ t.product.story_adoption }}</span>
-        <h3>{{ t.product.story_adoption_title }}</h3>
-        <p>{{ product.req.usage_reason | md_inline }}</p>
-      </article>
-      <article class="product-panel product-panel-question">
-        <span class="field-k">{{ t.product.story_tension }}</span>
-        <h3>{{ t.product.story_tension_title }}</h3>
-        <p>{{ (analysis.watch_next if analysis and analysis.watch_next else product.req.next_validation) | md_inline }}</p>
-      </article>
-    </div>
-
-    <div class="product-audiences">
-      <div class="field field-take">
-        <span class="field-k">{{ t.product.story_for_user }}</span>
-        <p><strong>{{ product.req.recommended_action }}</strong>{{ t.product.story_action_sep }}{{ product.req.usage_reason | md_inline }}</p>
-      </div>
-      <div class="field">
-        <span class="field-k">{{ t.product.for_founder_k }}</span>
-        <p>{{ (analysis.takeaway if analysis and analysis.takeaway else product.inspiration) | md_inline }}</p>
-      </div>
-      {% if analysis and (analysis.money or analysis.watch_next) %}
-      <div class="field">
-        <span class="field-k">{{ t.product.for_investor_k }}</span>
-        <p>{% if analysis.money %}{{ analysis.money | md_inline }}{% endif %}{% if analysis.money and analysis.watch_next %} {{ analysis.watch_next | md_inline }}{% elif analysis.watch_next %}{{ analysis.watch_next | md_inline }}{% endif %}</p>
-      </div>
-      {% endif %}
-    </div>
+    <dl class="decision-list">
+      <div><dt>{{ t.product.story_scene }}</dt><dd>{{ (product.req.current_alternative or product.req.job) | md_inline }}</dd></div>
+      <div><dt>{{ t.product.money }}</dt><dd>{{ (analysis.money if analysis and analysis.money else product.money_brief or product.form) | md_inline }}</dd></div>
+      <div><dt>{{ t.product.story_call }}</dt><dd><strong>{{ (analysis.call if analysis and analysis.call else product.req.verdict_label) | md_inline }}</strong>
+        <p>{{ (analysis.takeaway if analysis and analysis.takeaway else product.inspiration) | md_inline }}</p></dd></div>
+      <div><dt>{{ t.product.story_adoption }}</dt><dd>{{ product.req.usage_reason | md_inline }}</dd></div>
+      <div><dt>{{ t.product.for_investor_k if analysis and (analysis.money or analysis.watch_next) else t.product.story_tension }}</dt><dd>{{ (analysis.watch_next if analysis and analysis.watch_next else product.req.next_validation) | md_inline }}</dd></div>
+    </dl>
+    <details class="use-case">
+      <summary>{{ t.product.story_for_user }}</summary>
+      <p>{{ product.req.job | md_inline }}</p>
+      <p>{{ product.req.pain | md_inline }}</p>
+      <strong>{{ product.req.recommended_action }}</strong>
+    </details>
 
     <details class="product-evidence" open>
       <summary>{{ t.product.story_evidence }}</summary>
@@ -104,7 +72,7 @@
         {% for gate in product.req.gates %}
         <article class="gate-row">
           <div class="gate-head">
-            <span class="field-k">{{ "%02d" | format(loop.index) }} · {{ gate.name }}</span>
+            <span class="field-k">{{ gate.name }}</span>
             <strong>{{ gate.status }}</strong>
           </div>
           <p>{{ gate.reason | md_inline }}</p>
@@ -127,10 +95,15 @@
   <section class="band desk-band">
     <div class="sec-head desk-sec">
       <div>
-        <p class="section-index">02</p>
         <h2>{{ t.product.markets_title }}</h2>
         <p class="note">{{ t.product.markets_kicker }}{% if product.cross_market %} · {{ product.cross_market_label }}{% endif %}</p>
       </div>
+    </div>
+    <div class="meta">        {% for tag in product.industries %}<span class="tag">{{ tag }}</span>{% endfor %}
+        {% for tag in product.jobs %}<span class="tag">{{ tag }}</span>{% endfor %}
+        {% for tag in product.regions %}<span class="tag">{{ tag }}</span>{% endfor %}
+        {% if product.cross_market %}<span class="tag sig">{{ product.cross_market_label }}</span>{% endif %}
+        {% for b in product.badges %}<span class="tag sig">{{ b }}</span>{% endfor %}
     </div>
     {% if product.markets %}
     <div class="product-markets">
@@ -151,7 +124,6 @@
   <section class="band desk-band">
     <div class="sec-head desk-sec">
       <div>
-        <p class="section-index">03</p>
         <h2>{{ t.product.decision_kicker }}</h2>
         <p class="note">{{ t.product.decision_note }}</p>
       </div>
@@ -177,7 +149,7 @@
       <p class="noanalysis-sub">
         {{ t.product.none_siblings }}
         {% for s in analysed_sibling[:2] %}
-        <a href="{{ root }}p/{{ s.slug }}.html">{{ s.name }}</a>{% if not loop.last %}{{ t.product.sibling_sep }}{% endif %}
+        <a href="{{ root }}{{ locale.prefix }}p/{{ s.slug }}.html">{{ s.name }}</a>{% if not loop.last %}{{ t.product.sibling_sep }}{% endif %}
         {% endfor %}
       </p>
       {% endif %}
@@ -196,7 +168,6 @@
   <section class="band desk-band">
     <div class="sec-head desk-sec">
       <div>
-        <p class="section-index">04</p>
         <h2>{{ t.product.evidence_title }}</h2>
         <p class="note">{{ t.product.evidence_kicker }}</p>
       </div>
@@ -217,7 +188,6 @@
   <section class="band desk-band">
     <div class="sec-head desk-sec">
       <div>
-        <p class="section-index">05</p>
         <h2>{{ t.product.research_title }}</h2>
         <p class="note">{{ t.product.research_note }}</p>
       </div>
@@ -238,7 +208,7 @@
     <div class="sec-head desk-sec">
       <div><h2>{{ t.product.siblings }}</h2></div>
       {% if product.category %}
-      <a class="note onward-all" href="{{ root }}products.html#c={{ product.category | urlencode }}">
+      <a class="note onward-all" href="{{ root }}{{ locale.prefix }}products.html#c={{ product.category | urlencode }}">
         {{ t.product.cat_all.format(category=product.category, total=product.category_total) }}
       </a>
       {% endif %}
@@ -246,7 +216,7 @@
     <ul class="rows desk-list">
       {% for s in product.siblings %}
       <li>
-        <a href="{{ root }}p/{{ s.slug }}.html">
+        <a href="{{ root }}{{ locale.prefix }}p/{{ s.slug }}.html">
           <div class="row-head desk-row">
             <span class="row-name">{{ s.name }}</span>
             <span class="row-desc">{{ s.summary | md_inline }}</span>
@@ -263,14 +233,14 @@
 
     <div class="pager">
       {% if product.prev %}
-      <a class="pager-item pager-prev" href="{{ root }}p/{{ product.prev.slug }}.html">
+      <a class="pager-item pager-prev" href="{{ root }}{{ locale.prefix }}p/{{ product.prev.slug }}.html">
         <span class="pager-k">{{ t.product.prev }}</span>
         <span class="pager-n">{{ product.prev.name }}</span>
       </a>
       {% else %}<span></span>{% endif %}
 
       {% if product.next %}
-      <a class="pager-item pager-next" href="{{ root }}p/{{ product.next.slug }}.html">
+      <a class="pager-item pager-next" href="{{ root }}{{ locale.prefix }}p/{{ product.next.slug }}.html">
         <span class="pager-k">{{ t.product.next }}</span>
         <span class="pager-n">{{ product.next.name }}</span>
       </a>

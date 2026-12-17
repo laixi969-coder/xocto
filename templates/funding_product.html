@@ -21,6 +21,13 @@
       <a class="citation-source funding-link" href="{{ p.url }}">{{ p.publisher }} ↗</a>
     </aside>
   </header>
+  {% if p.analyzed %}
+  {% if p.stale %}<p class="funding-scope">{{ t.funding.stale }}</p>{% endif %}
+  <section class="funding-call">
+    <div class="field"><span class="field-k">{{ t.funding.replaces }}</span><p>{{ p.edition.replaces }}</p></div>
+    <div class="field"><span class="field-k">{{ t.funding.judgment }}</span><p>{{ p.edition.judgment }}</p></div>
+  </section>
+  {% endif %}
   {% if p.history | length > 1 %}
   <section class="band desk-band">
     <h2>{{ t.funding.fact }}</h2>
@@ -39,11 +46,6 @@
   </section>
   {% endif %}
   {% if p.analyzed %}
-  {% if p.stale %}<p class="funding-scope">{{ t.funding.stale }}</p>{% endif %}
-  <section class="funding-call">
-    <div class="field"><span class="field-k">{{ t.funding.replaces }}</span><p>{{ p.edition.replaces }}</p></div>
-    <div class="field"><span class="field-k">{{ t.funding.judgment }}</span><p>{{ p.edition.judgment }}</p></div>
-  </section>
   <p class="funding-scope">{{ t.funding.editorial }}<br>{{ t.funding.analysis_asof }} <span class="num">{{ p.analysis_day }}</span></p>
   <div class="funding-reading">
     <nav class="funding-toc" aria-label="{{ t.funding.detail }}">
@@ -51,7 +53,7 @@
     </nav>
     <div class="funding-prose">
       {% for key,label in t.funding.sections.items() %}
-      <section id="{{ key }}"><p class="section-index num">{{ '%02d' | format(loop.index) }}</p><h2>{{ label }}</h2><p>{{ p.edition[key] }}</p></section>
+      <section id="{{ key }}"><h2>{{ label }}</h2><p>{{ p.edition[key] }}</p></section>
       {% endfor %}
       <section id="citations"><h2>{{ t.funding.citations }}</h2><ul>
         {% for citation in p.edition.citations %}<li><a class="citation-source" href="{{ citation.url }}">{{ citation.label }} ↗</a></li>{% endfor %}

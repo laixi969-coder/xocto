@@ -58,7 +58,64 @@
 }
 @media (max-width: 480px) {
   .funding-controls { padding: 12px; gap: 12px; }
-  .funding-controls label:first-child { grid-column: 1 / -1; }
+
   .funding-toc { grid-template-columns: 1fr; }
   .funding-amount { font-size: 28px; }
+}
+
+.funding-overview { display: grid; grid-template-columns: 1fr minmax(32%, .72fr); gap: 32px; align-items: center; }
+.funding-overview h1 { margin: 0; font-size: clamp(30px,3vw,42px); letter-spacing: -.035em; line-height: 1.24; }
+.funding-overview p { margin: 14px 0 0; color: var(--ink-soft); font-size: 15px; }
+.markets small { color: var(--ink-faint); font-variant-numeric: tabular-nums; }
+.market-strip { display: flex; height: 10px; background: var(--ink); margin-top: 10px; }
+.market-strip span { background: var(--signal); }
+.market-labels { display: flex; justify-content: space-between; }
+.market-labels button { padding: 0; min-height: 44px; font-size: 14px; border: none; background: transparent; color: var(--ink); cursor: pointer; }
+.market-labels button:first-child, .funding-results button { color: var(--signal); }
+.market-labels button:is(:hover,[aria-pressed="true"]) { text-decoration: underline; text-underline-offset: 5px; }
+.funding-overview + .funding-scope { margin: 0; max-width: none; border-bottom: 1px solid var(--line); }
+.funding-overview + .funding-scope[open] { padding-bottom: 16px; }
+#rounds { padding: 24px 0; }
+#rounds h2 { margin: 0; font-size: 24px; }
+.funding-controls { padding: 0; margin: 14px 0 4px; border: none; background: transparent; gap: 12px; }
+.funding-controls :is(input,select) { background: var(--surface); }
+.funding-results { display: flex; align-items: center; min-height: 44px; gap: 10px; }
+.funding-results .note { margin: 0; }
+#rounds .funding-table td { padding-block: 16px; overflow-wrap: anywhere; }
+#rounds .funding-row-summary { font-size: 14px; line-height: 1.65; margin-top: 6px; }
+#rounds .funding-table strong { font-size: 18px; }
+.funding-table tr:hover { background: var(--surface); }
+.funding-detail .funding-call { grid-template-columns: 1fr 1.4fr; }
+.funding-detail .funding-prose { max-width: 78ch; }
+@media (max-width: 940px) {
+  .funding-controls { grid-template-columns: repeat(3,minmax(0,1fr)); }
+  .funding-overview, .funding-detail .funding-call { grid-template-columns: 1fr; gap: 12px; }
+  #rounds .funding-table { min-width: 0; display: block; }
+  #rounds thead { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden; }
+  #funding-rows { display: block; }
+  #funding-rows tr { display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid var(--line); gap: 14px; padding: 16px 0; }
+  #rounds .funding-table td { padding: 0; border: none; }
+  #funding-rows td:first-child, #funding-rows td:last-child { grid-column: 1/-1; }
+  #funding-rows td:last-child { font-size: 14px; color: var(--ink-soft); }
+  #funding-rows td:last-child::before { content: attr(data-label) " · "; font-weight: 600; }
+}
+@media (max-width: 640px) {
+  .funding-desk { padding-top: 22px; }
+  .funding-controls { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .funding-controls label { gap: 4px; }
+
+  .funding-controls select { padding-inline: 6px; font-size: 14px; }
+
+  .funding-overview p { font-size: 14px; }
+}
+.more-filters { display: none; }
+#funding-options { display: contents; }
+@media (max-width: 640px) {
+  .funding-controls { grid-template-columns: 1fr auto; }
+  .more-filters { display: block; color: var(--signal); align-self: end; }
+  .more-filters::after { content: " +"; }
+  .more-filters[aria-expanded="true"]::after { content: " −"; }
+  #funding-options { display: none; grid-column: 1/-1; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .more-filters[aria-expanded="true"] + #funding-options { display: grid; }
+  #funding-options label:last-child { grid-column: 1/-1; }
 }

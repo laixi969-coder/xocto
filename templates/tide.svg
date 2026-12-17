@@ -1,0 +1,11 @@
+<svg class="tide" viewBox="0 0 460 300" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="298" cy="118" r="84" fill="var(--signal)"/>
+  <g stroke="currentColor" stroke-width=".85">
+    <path d="M20 110H440 M298 14V282" stroke-dasharray="2 5" opacity=".45"/>
+    <path d="M62 51h12m-6-6v12m340 26h12m-6-6v12M173 269h12m-6-6v12"/>
+    {% for i in range(36) %}
+    {% if loop.first %}<path fill="var(--paper)" d="M10 {{ 176+i }} C120 {{ 186-i*3 }} 128 {{ 58+i*6 }} 226 {{ 133+i*3 }} S364 {{ 219-i*4 }} 450 {{ 133+i*3 }} V256H10Z" stroke="none"/>{% endif %}
+    <path d="M10 {{ 176+i }} C120 {{ 186-i*3 }} 128 {{ 58+i*6 }} 226 {{ 133+i*3 }} S364 {{ 219-i*4 }} 450 {{ 133+i*3 }}"/>
+    {% endfor %}
+  </g>
+</svg>
