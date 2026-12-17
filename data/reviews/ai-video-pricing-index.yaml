@@ -164,3 +164,58 @@
     per-clip prices by model, resolution and duration with source links and check dates, removing the
     step of opening each site and converting by hand, so creators and developers needing fast comparison
     or programmatic queries would pick it during selection.'
+- id: req-full-ai-video-pricing-index-2026-12-17
+  project_slug: ai-video-pricing-index
+  level: full
+  reviewed_at: '2026-12-17T02:55:34Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是选 AI 视频平台时跨 96 个平台核对订阅与 API 按片报价的需求；痛点是平台多、计价口径不一、人工比价易错且价格易过期。公开材料显示产品按模型、分辨率、时长汇总 2,100+
+      条费率并标注来源与核验日期，交付闭环可确定；这是工作流结构推理，尚无用户反馈量化验证。
+    evidence_ids:
+    - ev-3331d30048e91fb1
+    - ev-ed043cfe06e77a9f
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库收藏数从 44 升至 190 后回落至 136，说明开发者社区有关注，但收藏与排名只反映关注度，不能证明目标创作者或营销团队持续使用；缺少 issue、discussion
+      或客户案例说明谁在何种场景采用。
+    evidence_ids:
+    - ev-3331d30048e91fb1
+    - ev-a48f50e46fdb966e
+    - ev-5295f4d862fb651a
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价页、付费主体或收入路径；可能来自 to B 营销团队订阅、to D 开发者 API/MCP 调用或赞助，但这是判断而非已验证事实。缺少付费与单位经济证据，不反推需求不存在。
+    evidence_ids:
+    - ev-ed043cfe06e77a9f
+  - gate: truth
+    status: insufficient
+    reason: 产品承诺实时价格与核验日期，但公开材料未提供可复现的价格更新频率、来源失效处理或 MCP 接口稳定性证据；交付能否持续确定发生尚缺公开验证。
+    evidence_ids:
+    - ev-3331d30048e91fb1
+    - ev-7ff1c3da4b1bf46e
+  next_validation: 追踪 aivideowatch 公开仓库的 issue、discussion 与 README 部署文档，确认是否有营销团队或开发者报告实际用于选型/预算流程，以及价格更新与
+    MCP 调用的可复现记录。
+  market: ''
+  job: 视频创作者、营销团队和独立开发者在为具体项目选择 AI 视频生成平台时，需要按模型、分辨率、时长比较 96 个平台的订阅与 API 按片成本，并据此决定采购或调用哪个平台。
+  job_en: Video creators, marketing teams, and independent developers choosing an AI video platform for
+    a specific project need to compare subscription and API per-clip costs across 96 platforms by model,
+    resolution, and duration before deciding which platform to buy or call.
+  pain: 公开材料显示，用户需要逐一站点核对 96 个平台的订阅与 API 报价；平台多、模型版本更新快、按分辨率与时长计价口径不一，人工比价容易遗漏或使用过期价格，导致选型成本高、预算判断不准。
+  pain_en: Public materials show users must check subscription and API quotes across 96 platforms one
+    by one; with many platforms, fast-changing model versions, and inconsistent per-resolution/per-duration
+    pricing, manual comparison is error-prone and can rely on stale prices, raising selection cost and
+    distorting budget decisions.
+  current_alternative: 当前替代方式是逐一访问各平台定价页、手工整理表格，或依赖零散博客与社区帖子中的报价；这些来源分散且缺少统一的核验日期与来源链接。
+  current_alternative_en: The current alternative is visiting each platform's pricing page, manually maintaining
+    spreadsheets, or relying on scattered blog posts and community threads, which are fragmented and lack
+    unified check dates and source links.
+  usage_reason: 推断：相较逐站手工核对，aivideowatch 把 33 个模型、2,100+ 条费率按模型、分辨率、时长汇总，并标注来源与核验日期，还提供 MCP 接口供程序化查询；这减少了逐页打开和手工换算的步骤，也让价格可追溯。需要快速比价或把价格接入自动化流程的创作者、营销团队和开发者会在选型或预算阶段选择它。
+  usage_reason_en: 'Inference: compared with manual site-by-site checking, aivideowatch aggregates 2,100+
+    rates across 33 models by model, resolution, and duration with source links and check dates, and offers
+    an MCP interface for programmatic queries; this removes page-by-page opening and manual conversion
+    steps and makes prices traceable. Creators, marketing teams, and developers who need fast comparison
+    or automated price access would choose it during selection or budgeting.'

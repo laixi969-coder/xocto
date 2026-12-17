@@ -83,15 +83,15 @@
       <div>
         <p class="section-index">01</p>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-16</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-17</p>
       </div>
     </div>
     <div class="product-story-grid">
       <article class="product-panel">
         <span class="field-k">Use case</span>
-        <p class="product-lead">Developers using Gemini Web or ChatGPT in the browser need the model to read and write local files, run shell and Python scripts, and edit Office documents on their own machine, without uploading files to the cloud or copy-pasting by hand.</p>
-        <p>Manual copy-paste of code and file contents, uploading files to the web UI, running model-suggested commands one by one in a terminal, or paying for a desktop/IDE-embedded AI assistant.</p>
-        <p>Web-based models cannot see the local filesystem, so users must copy-paste content, upload files to the cloud, or manually run each command the model suggests in a separate terminal; multi-step local work gets fragmented into manual shuttling, and cloud upload raises privacy concerns.</p>
+        <p class="product-lead">A developer self-hosts an MCP server on their own Windows, macOS or Linux machine so Gemini Web and ChatGPT instructions can reach local files, shell, Python scripts and Office documents, letting the web AI read and act on local material to complete automation tasks.</p>
+        <p>Users currently copy-paste content into the web AI and then run commands and scripts manually in a terminal or editor, or use vendor desktop apps/IDE plugins to connect AI to local environments; public material does not record which alternatives users actually use.</p>
+        <p>Web-based AI only sees pasted snippets and cannot read or write local files, run scripts or edit Office documents, so users shuttle between browser and terminal with manual copy-paste and command execution; public material gives no user complaints or frequency data, so pain intensity is a workflow-structure inference.</p>
       </article>
       <article class="product-panel product-panel-call">
         <span class="field-k">xOcto&#39;s call</span>
@@ -101,7 +101,7 @@
       <article class="product-panel">
         <span class="field-k">Reason to use it</span>
         <h3>Why users would choose it</h3>
-        <p>Inference: compared with manual shuttling, a self-hosted MCP server turns web-side instructions directly into local file reads/writes and shell/Python execution, removing the copy-paste and per-command typing step while keeping files on the machine; developers already using Gemini Web or ChatGPT who avoid uploading files would pick it for multi-file local work.</p>
+        <p>Inference: compared with manual copy-paste and running commands one by one, the product routes web AI instructions directly to the local shell, Python and filesystem over Streamable HTTP with OAuth 2.1, removing the step of moving content between browser and terminal and typing commands by hand, with human confirmation before execution; developers already using Gemini Web or ChatGPT who need to act on local files would choose it in that situation.</p>
       </article>
       <article class="product-panel product-panel-question">
         <span class="field-k">Where the easy answer breaks down</span>
@@ -113,7 +113,7 @@
     <div class="product-audiences">
       <div class="field field-take">
         <span class="field-k">If this is your job</span>
-        <p><strong>Worth trying</strong>. Inference: compared with manual shuttling, a self-hosted MCP server turns web-side instructions directly into local file reads/writes and shell/Python execution, removing the copy-paste and per-command typing step while keeping files on the machine; developers already using Gemini Web or ChatGPT who avoid uploading files would pick it for multi-file local work.</p>
+        <p><strong>Worth trying</strong>. Inference: compared with manual copy-paste and running commands one by one, the product routes web AI instructions directly to the local shell, Python and filesystem over Streamable HTTP with OAuth 2.1, removing the step of moving content between browser and terminal and typing commands by hand, with human confirmation before execution; developers already using Gemini Web or ChatGPT who need to act on local files would choose it in that situation.</p>
       </div>
       <div class="field">
         <span class="field-k">Entry and what to borrow</span>
@@ -125,7 +125,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>Self-hosted MCP server that bridges Gemini Web and ChatGPT instructions to local PC files, shell, Python, and Office on Windows, macOS, and Linux. The user gets controllable local automation actions; human confirmation is required before execution.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with manual shuttling, a self-hosted MCP server turns web-side instructions directly into local file reads/writes and shell/Python execution, removing the copy-paste and per-command typing step while keeping files on the machine; developers already using Gemini Web or ChatGPT who avoid uploading files would pick it for multi-file local work.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with manual copy-paste and running commands one by one, the product routes web AI instructions directly to the local shell, Python and filesystem over Streamable HTTP with OAuth 2.1, removing the step of moving content between browser and terminal and typing commands by hand, with human confirmation before execution; developers already using Gemini Web or ChatGPT who need to act on local files would choose it in that situation.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>An English validation note will follow from the public evidence.</p></div>
       </div>
       <div class="gate-audit">
@@ -135,6 +135,9 @@
             <strong>Supported</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://github.com/cosmosomo/WebAI2PC/tree/main/docs/en" target="_blank" rel="noopener">WebAI2PC · 2026-11-27 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -142,6 +145,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://github.com/cosmosomo/WebAI2PC/tree/main/docs/en" target="_blank" rel="noopener">WebAI2PC · 2026-11-27 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -153,7 +159,7 @@
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">04 · Truth</span>
-            <strong>Insufficient evidence</strong>
+            <strong>Challenged</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
         </article>
@@ -178,7 +184,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-16</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-17</p>
       </div>
     </div>
   </section>
@@ -249,7 +255,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../products.html#c=AI%20%2B%20Dev">
-        1134 in AI + Dev →
+        1156 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -341,7 +347,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>3858 cases · 178 business reads</span>
+    <span>3941 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-17</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

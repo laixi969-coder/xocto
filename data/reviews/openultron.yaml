@@ -172,3 +172,53 @@
     and free models with local Ollama fallback let users trigger and receive replies when offline or unwilling
     to pay, removing the connectivity and subscription step; privacy-sensitive or weak-network users would
     choose it for that.'
+- id: req-full-openultron-2026-12-17
+  project_slug: openultron
+  level: full
+  reviewed_at: '2026-12-17T02:59:06Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 PC 用户免键盘完成系统指令与问答的需求，痛点是云端助手需联网订阅、上传语音且简单指令也要等模型；公开材料显示本地路径约 0.1 秒、离线唤醒与本地 Ollama 回退，交付为本地语音回复，属工作流结构推理。
+    evidence_ids:
+    - ev-5698876b8e9f6343
+    - ev-c16d2de06a5d1a2d
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有产品说明与仓库描述，未见用户评价、issue 讨论或持续使用记录；英文生态仅标为 emerging，中文生态未发现，无法判断目标用户是否形成稳定使用共识。
+    evidence_ids:
+    - ev-95d955b0a9ac6f8d
+    - ev-4e5dc496e7b541ae
+  - gate: model
+    status: insufficient
+    reason: 产品主打 $0 与免费云端模型，公开材料未说明谁付费、是否有订阅或企业授权；这是判断而非已验证事实，付费路径与单位经济均未核验。
+    evidence_ids:
+    - ev-5698876b8e9f6343
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未提供可复现的部署文档、实测结果或安全边界说明，无法确认离线唤醒与本地回退在真实设备上能否确定性交付，也未说明系统指令执行的权限与人工边界。
+    evidence_ids:
+    - ev-95d955b0a9ac6f8d
+  next_validation: 追踪 OpenUltron 的 公开代码仓库 仓库 issue、discussion 与 release 说明，确认实际部署场景、离线唤醒与本地回退的可复现结果，以及是否有用户报告持续使用。
+  market: ''
+  job: 个人 PC 用户在桌面办公或居家场景下，对着电脑说出时间、音量、媒体、亮度、锁屏、启动应用等系统指令，或提出问答与查资料请求，希望无需键盘操作即可得到本地语音回复。
+  job_en: A PC user at a desk or at home speaks system commands (time, volume, media, brightness, lock,
+    app launch) or asks questions and looks up information, expecting a spoken reply without touching
+    the keyboard.
+  pain: 公开材料显示产品把时间、音量、媒体、亮度、锁屏、启动应用等指令走约 0.1 秒的本地路径、不调用模型，并支持离线唤醒词与本地 Ollama 回退；据此推断，痛点在于云端语音助手需联网、需订阅、语音上传云端，以及简单系统指令也要等待模型往返。
+  pain_en: Public materials show a ~0.1s local path for time, volume, media, brightness, lock and app
+    launch with no model call, plus offline wake word and local Ollama fallback; inferred pain is that
+    cloud voice assistants require connectivity and subscription, upload speech, and make even trivial
+    system commands wait on a model round-trip.
+  current_alternative: 公开材料未直接描述用户现有做法；从产品定位推断，旧替代是云端语音助手（需联网与订阅、语音上传）以及手动键盘鼠标操作或系统自带快捷方式。
+  current_alternative_en: Public materials do not directly describe current user behavior; inferred alternatives
+    are cloud voice assistants (connectivity, subscription, speech upload) and manual keyboard/mouse or
+    built-in OS shortcuts.
+  usage_reason: 推断：相较云端语音助手，产品用离线唤醒词在本地触发、把系统指令走约 0.1 秒的本地路径而不调用模型，并允许切到本地 Ollama，从而省去联网等待与语音上传这一步；在意隐私或网络受限的
+    PC 用户会在离线或弱网时选择它。
+  usage_reason_en: 'Inference: versus cloud assistants, it triggers via an offline wake word, routes system
+    commands through a ~0.1s local path without a model call, and can fall back to local Ollama, removing
+    the connectivity wait and speech upload; privacy-conscious or network-constrained PC users would pick
+    it offline or on weak networks.'

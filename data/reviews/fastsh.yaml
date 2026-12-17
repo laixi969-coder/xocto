@@ -126,3 +126,52 @@
   usage_reason_en: 'Inference: versus opening a terminal, scraping scripts, and MCP config separately,
     fastsh bundles command execution, web distillation, and MCP startup in one Rust .exe, cutting install
     and switching steps; Windows developers wanting a lightweight local toolchain may choose it.'
+- id: req-full-fastsh-2026-12-17
+  project_slug: fastsh
+  level: full
+  reviewed_at: '2026-12-17T02:57:01Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 Windows 上 AI agent 反复调用本地命令与网页内容提取的需求，痛点是每次工具调用新起 shell 进程的开销与网页清洗的额外步骤；仓库明确写出旧做法与替代动作，属工作流结构推理，尚无用户反馈佐证强度。
+    evidence_ids:
+    - ev-523ac2e6c031d551
+    - ev-678262fbe7d215d7
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有仓库与发布页说明，未提供下载量、issue 讨论或用户评价，无法判断目标用户是否已形成持续采用；关注度不能替代采用证据。
+    evidence_ids:
+    - ev-678262fbe7d215d7
+    - ev-09a09b2cc3271759
+  - gate: model
+    status: insufficient
+    reason: 下载页只给出 x86_64/ARM64 构建与 SHA-256 校验，未披露定价、许可或付费路径；钱可能来自 to C 开发者或 to B 团队采购，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-09a09b2cc3271759
+  - gate: truth
+    status: insufficient
+    reason: 仓库说明常驻程序接收 agent 命令，但缺少可复现的部署文档、权限与安全边界说明，交付能否稳定发生尚未有公开证据。
+    evidence_ids:
+    - ev-523ac2e6c031d551
+  next_validation: 追踪 公开代码仓库 仓库的 issue 与 discussion，确认是否有 Windows 开发者报告实际部署、替代了哪种旧流程以及遇到的权限或稳定性问题。
+  market: ''
+  job: 在 Windows 10/11 上运行 AI 编码 agent 的开发者，在 agent 需要反复调用本地 shell 命令或抓取网页内容时，把命令和 URL 交给一个常驻的独立 Rust
+    程序，拿到命令输出、结构化网页摘要和可被 agent 调用的 MCP 工具端点。
+  job_en: A developer running an AI coding agent on Windows 10/11 hands shell commands and URLs to a single
+    resident Rust executable, receiving command output, distilled web content, and an MCP tool endpoint
+    the agent can call repeatedly.
+  pain: 公开仓库说明旧做法是每次工具调用都新起一个 Windows shell 进程，agent 多轮调用时反复承担进程启动开销；同时 agent 需要把网页内容压缩成可用输入，而 Windows
+    上缺少轻量的原生常驻命令执行与 MCP 桥接。
+  pain_en: The public repo states the old approach spawns a new Windows shell for every tool call, so
+    multi-turn agent loops pay repeated process-startup cost; the agent also needs web pages distilled
+    into usable input, and Windows lacks a lightweight native resident command runner plus MCP bridge.
+  current_alternative: 每次工具调用新起 Windows shell 进程（如 cmd/PowerShell 子进程），网页抓取则另用脚本或抓取工具再自行清洗，MCP 侧需自行搭建桥接。
+  current_alternative_en: Spawning a fresh Windows shell process per tool call (cmd/PowerShell child process),
+    plus separate scraping scripts or tools that must be cleaned up manually, and a self-built MCP bridge.
+  usage_reason: 推断：相较每次新起 shell 进程，fastsh 让 agent 把命令发给一个已在运行的程序，省掉每轮进程启动这一步；网页蒸馏把抓取后的清洗并入同一入口，因此高频多轮调用
+    agent 的 Windows 开发者会在 agent 循环变长、命令调用变密时选择它。
+  usage_reason_en: 'Inference: versus spawning a shell per call, fastsh routes agent commands to one already-running
+    program, removing the per-turn process-startup step; web distillation folds post-fetch cleanup into
+    the same entry point, so Windows developers with long, command-dense agent loops would pick it.'

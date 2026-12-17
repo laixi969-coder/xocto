@@ -169,3 +169,52 @@
     resource caches to files and tools to shell commands via FUSE or virtiofs, so developers mount once
     and use existing Unix commands, removing the per-server file-operation adaptation step; developers
     needing sandboxed agent access to multiple MCP servers would choose it for this.'
+- id: req-full-mcpfs-2026-12-17
+  project_slug: mcpfs
+  level: full
+  reviewed_at: '2026-12-17T02:58:19Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决智能体接入文件系统时自写胶水代码的负担，公开社区讨论记录了把 MCP 挂载为 Unix 文件系统、用熟悉命令操作工具的做法；此为工作流结构推理，公开材料未给出量化成本。
+    evidence_ids:
+    - ev-b2e1ef01842d7ec1
+    - ev-87015309b129e92f
+  - gate: consensus
+    status: supported
+    reason: 仓库星标从约 3,983 增至 4,039，且社区论坛与第三方博客均有公开讨论，说明开发者关注度在上升；但星标与讨论只反映关注，不能证明持续采用或留存。
+    evidence_ids:
+    - ev-1606575ab764e5fe
+    - ev-5582c37c36929314
+    - ev-b2e1ef01842d7ec1
+  - gate: model
+    status: insufficient
+    reason: 作为 OpenAI 开源演示项目，未见定价、付费主体或单位经济；买方可能是使用 OpenAI 生态的开发者或企业，属推断而非已验证事实。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 公开材料说明其为只读挂载且存在限制，但缺少可复现的部署记录与安全边界实测，交付能否确定发生仍缺公开证据。
+    evidence_ids:
+    - ev-87015309b129e92f
+  next_validation: 追踪该仓库的 issue、discussion 与部署文档，确认实际使用场景、只读限制下的交付效果及安全边界。
+  market: ''
+  job: 构建智能体应用的开发者在让模型读写本地或沙盒文件系统时，通过标准 MCP 协议接口挂载文件系统，使模型以文件与命令方式访问资源、技能和工具，替代自写文件操作胶水代码。
+  job_en: Developers building agent applications mount a filesystem through a standard MCP interface so
+    the model can read and write local or sandboxed files, accessing resources, skills and tools as files
+    and commands instead of writing custom file-operation glue code.
+  pain: 公开社区讨论显示，开发者需要为模型接入文件系统而自写胶水代码；mcpfs 把 MCP 服务器挂载为只读 Linux 文件系统，使资源与技能成为文件、工具成为 shell 命令，减少自定义集成负担。痛点强度属工作流结构推理，公开材料未给出量化成本。
+  pain_en: Public community discussion shows developers writing custom glue code to give models filesystem
+    access; mcpfs mounts MCP servers as a read-only Linux filesystem so resources and skills become files
+    and tools become shell commands, reducing custom integration work. Pain intensity is a workflow-structure
+    inference without quantified cost.
+  current_alternative: 为每个 MCP 服务器或文件操作自写适配代码，或直接调用各工具的原生接口。
+  current_alternative_en: Writing custom adapter code per MCP server or file operation, or calling each
+    tool's native interface directly.
+  usage_reason: 推断：相较自写胶水代码，它把 MCP 服务器挂载为只读文件系统，开发者可直接用熟悉的 Unix 命令与路径操作资源、技能和工具，省去逐工具适配；因此需要快速接入多个 MCP
+    工具、又希望以统一文件视图调试的智能体开发者会选用。
+  usage_reason_en: 'Inference: compared with custom glue code, it mounts MCP servers as a read-only filesystem
+    so developers can use familiar Unix commands and paths to operate resources, skills and tools, avoiding
+    per-tool adaptation; agent developers who need to wire up many MCP tools and debug through a unified
+    file view would choose it.'

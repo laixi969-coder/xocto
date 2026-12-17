@@ -40,3 +40,45 @@
   usage_reason_en: 'Inference: versus experts writing proofs from scratch, Axiom Math''s workflow delegates
     spec-to-Lean proof drafting to AI assistance, removing the first-draft step; security teams choose
     it before releases needing machine-checkable evidence.'
+- id: req-full-axiommath-2026-12-17
+  project_slug: axiommath
+  level: full
+  reviewed_at: '2026-12-17T02:55:58Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 摘要描述了 TLS 形式化证明任务，但全部证据均为同名无关产品（Minecraft 模组、日志平台、meme 币终端），无任何 Axiom Math 产品说明、用户痛点或替代行为可引用，连需求与痛点都无法从公开材料还原。
+    evidence_ids:
+    - ev-23e8d708f6eccb9e
+    - ev-feccab629370da79
+    - ev-25ff6ef56d77fc92
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Axiom Math 官网或官方博客关于 TLS/Lean 形式化验证的技术说明与客户案例，确认其产品能力、交付方式与买方。
+  market: ''
+  job: 密码库维护者在发布 TLS 实现前，需要把协议规范转成可机器检查的 Lean 证明，确认客户端行为符合规范。
+  job_en: Cryptographic library maintainers, before releasing a TLS implementation, need to turn the protocol
+    specification into machine-checkable Lean proofs confirming client behavior matches the spec.
+  pain: 公开材料未提供任何用户痛点证据；形式化证明需专家手工编写、周期长成本高只是摘要中的任务描述，不是可引用的用户反馈或案例。
+  pain_en: No public evidence of user pain is provided; the claim that formal proofs require expert manual
+    authoring and are slow and costly is only a task description in the summary, not citable user feedback
+    or a case.
+  current_alternative: 公开证据未记录任何现有替代方式；人工编写 Lean/Coq 证明或依赖测试与代码审查均属推断，无引用支撑。
+  current_alternative_en: No current alternative is documented in the public evidence; hand-writing Lean/Coq
+    proofs or relying on tests and code review are inferences without citations.
+  usage_reason: 无法说明用户为何选择它：所有证据均指向同名但无关的产品（Minecraft 模组、日志平台、meme 币交易终端），没有 Axiom Math 的产品能力、交付方式或用户反馈可引用。
+  usage_reason_en: 'Cannot explain why users would choose it: all evidence points to unrelated same-name
+    products (a Minecraft mod, a log platform, a meme-coin terminal), with no Axiom Math capability, delivery
+    method, or user feedback to cite.'

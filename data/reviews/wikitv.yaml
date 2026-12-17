@@ -40,3 +40,45 @@
   usage_reason_en: 'Inference: if output quality holds, users could skip scripting and editing and get
     a finished show directly; but the material does not show delivery is reliable or quality sufficient,
     so the reason to choose it is not yet established.'
+- id: req-full-wikitv-2026-12-17
+  project_slug: wikitv
+  level: full
+  reviewed_at: '2026-12-17T03:00:52Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它想把维基百科条目变成可观看节目，但公开材料只有一句功能描述，未说明谁为此困扰、频率与不采用后果；阅读条目或现成科普视频已能满足信息获取，属没有也行，价值关不成立。
+    evidence_ids:
+    - ev-293afcc193944957
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 WikiTV 官网的示例成片页面与定价或使用条款，确认交付形态、收费方式与内容准确性说明。
+  market: ''
+  job: 用户（可能是内容创作者或教师）打开 WikiTV 并指定一篇维基百科条目，希望把它变成一段可观看的节目，用于科普或课堂展示。
+  job_en: A user (possibly a content creator or teacher) opens WikiTV, picks a Wikipedia article and wants
+    it turned into a watchable show for science communication or classroom display.
+  pain: 公开材料只有一句功能描述，未说明把条目转成节目对谁构成必须解决的痛点、发生频率或不采用的后果；把长文本做成节目本可由阅读条目或现成视频替代，痛点刚性无法从公开事实中确认。
+  pain_en: Public material is a single feature sentence and does not show for whom turning an article
+    into a show is a must-solve pain, how often it occurs, or what happens if unsolved; reading the article
+    or using existing videos already covers the need, so pain rigidity cannot be confirmed from public
+    facts.
+  current_alternative: 用户目前直接阅读维基百科条目，或使用现成科普视频与通用视频生成工具自行制作；公开材料未给出任何现有替代行为的证据。
+  current_alternative_en: Users currently read the Wikipedia article directly, or use existing explainer
+    videos and general video-generation tools to make one themselves; public material gives no evidence
+    of existing alternative behavior.
+  usage_reason: 推断：若成片质量可用，用户可省去脚本与剪辑环节直接得到节目；但公开材料未说明交付形态、质量与准确性，且观看维基条目本身已能满足信息获取，选择动机不成立。
+  usage_reason_en: 'Inference: if output quality held, users could skip scripting and editing and get
+    a show directly; but public material does not describe delivery format, quality or accuracy, and reading
+    the article already satisfies information needs, so the reason to choose it is not established.'

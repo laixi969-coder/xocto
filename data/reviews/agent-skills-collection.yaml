@@ -1225,3 +1225,42 @@
   usage_reason_en: The repo has 209 stars and 4 forks, showing developer attention; but install requires
     disabling antivirus and elevation, and no user feedback explains why it is chosen over writing tool
     functions directly, so inferred adoption motivation is weak.
+- id: req-full-agent-skills-collection-2026-12-17
+  project_slug: agent-skills-collection
+  level: full
+  reviewed_at: '2026-12-17T02:55:19Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图为 AI 助手提供模块化技能，但公开材料只有产品说明，未提供用户痛点、替代行为或不采用代价证据；安装需关杀毒、用管理员权限是产品缺陷描述，不能替代需求证据。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该仓库的 issue、discussion 与发布说明，查找用户对安装安全问题的反馈或实际使用案例。
+  market: ''
+  job: 开发者为基于 LLM 的 AI 助手安装模块化技能，以扩展其处理特定任务的能力。
+  job_en: Developers install modular skills into LLM-based AI assistants to extend their ability to handle
+    specific tasks.
+  pain: 公开材料未提供用户痛点证据；从工作流结构推理，安装需关闭杀毒并以管理员权限运行安装包，带来安全顾虑和部署摩擦，可能阻碍技能落地。
+  pain_en: Public materials provide no user pain evidence; by workflow-structure inference, installation
+    requiring antivirus disabled and admin privileges creates security concerns and deployment friction
+    that may block skill adoption.
+  current_alternative: 公开材料未说明现有替代；结构上对应手动编写提示词、使用官方插件市场或自行集成工具调用。
+  current_alternative_en: Public materials do not describe current alternatives; structurally these correspond
+    to manually writing prompts, using official plugin marketplaces, or self-integrating tool calls.
+  usage_reason: 推断：相较手动编写提示词或逐个集成工具，该集合提供现成模块化技能，减少从零构建的步骤；但安装需关杀毒、用管理员权限，可能抵消便利性，用户是否选择它取决于对安装风险的容忍度。
+  usage_reason_en: 'Inference: versus manually writing prompts or integrating tools one by one, the collection
+    offers ready-made modular skills, reducing build-from-scratch steps; however, install requiring antivirus
+    off and admin rights may offset convenience, so adoption depends on tolerance for install risk.'

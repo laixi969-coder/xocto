@@ -43,3 +43,52 @@
     keeps context across steps in one workspace, chaining study design, recruiting, interviews and quote-backed
     findings while asking for approval before launch. This reduces the researcher''s handoff and transcript-organizing
     burden, so product marketing teams would choose it while copy is still being shaped.'
+- id: req-full-build-agentic-customer-research-workflows-with-aws-quick-and-2026-12-17
+  project_slug: build-agentic-customer-research-workflows-with-aws-quick-and
+  level: full
+  reviewed_at: '2026-12-17T02:56:00Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决产品团队在文案定稿前了解客户关心什么的需求，痛点是访谈项目多道交接耗时、结论与业务数据脱节、只能上线后 A/B 测试；结构上成立，属工作流推理。
+    evidence_ids:
+    - ev-d04245a61fd5d851
+    - ev-e705dbbd0960d579
+  - gate: consensus
+    status: insufficient
+    reason: 材料只说明团队常在上线后做 A/B 测试、访谈能更早介入，没有客户案例、采用数据或公开评价证明团队已转向这种代理式研究流程。
+    evidence_ids:
+    - ev-e705dbbd0960d579
+  - gate: model
+    status: insufficient
+    reason: 材料未披露定价、付费方或按项目收费方式；买方可能是产品营销或研究团队，但这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-d04245a61fd5d851
+  - gate: truth
+    status: supported
+    reason: 代理在启动研究前要求人工批准，发现附带引用原话，保留了人工确认边界；但 AI 主持访谈的结论质量尚无公开核验。
+    evidence_ids:
+    - ev-e705dbbd0960d579
+  next_validation: 追踪 Listen Labs 的官网定价、客户案例、公开部署文档及 issue/discussion。
+  market: ''
+  job: 产品团队在正式文案上线前，围绕三个早期信息方向判断客户真正关心什么；用户研究员需要把研究目标变成研究设计、筛选问卷、招募受访者、访谈记录和带原话引用的结论，供团队在定稿前决策。
+  job_en: Before final copy ships, a product team must learn what customers care about across three early
+    messaging directions; a user researcher must turn a research goal into a study design, screener, respondent
+    recruitment, transcripts and quote-backed findings the team can act on before copy is finalized.
+  pain: 公开材料描述：一个研究问题会触发写研究指南、设计筛选问题、招募受访者、读记录、做幻灯片的长链条，每道交接都耗时，且结论停留在幻灯片里，远离团队决策所用的业务数据；团队往往只能等文案上线后做
+    A/B 测试，反馈来得太晚。
+  pain_en: Public material describes a research question triggering a long chain — study guide, screener,
+    recruiting, reading transcripts, building slides — with time lost at each handoff, and findings stranded
+    in slides far from the business data used for decisions; teams often only learn after launch via A/B
+    tests, too late to shape messaging.
+  current_alternative: 团队通常在文案上线后对成品做 A/B 测试，或由研究员手工完成访谈项目并整理成幻灯片汇报。
+  current_alternative_en: Teams typically A/B test finished copy after launch, or have a researcher manually
+    run the interview project and compile a slide deck.
+  usage_reason: 推断：相较上线后 A/B 测试或手工访谈项目，代理在同一工作区保留各步骤上下文，把研究设计、招募、AI 主持访谈和带引用原话的发现串成一次交付，并在启动前请人批准，减少了研究员在交接和整理记录上的负担，因此产品营销团队在文案尚未定稿时会选择它。
+  usage_reason_en: 'Inference: compared with post-launch A/B tests or manual interview projects, the agent
+    keeps context across steps in one workspace, chaining study design, recruiting, AI-moderated interviews
+    and quote-backed findings into one delivery while asking for approval before launch. This cuts the
+    researcher''s handoff and transcript-organizing burden, so product marketing teams would choose it
+    while copy is still being shaped.'

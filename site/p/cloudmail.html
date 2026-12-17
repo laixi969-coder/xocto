@@ -84,37 +84,37 @@
       <div>
         <p class="section-index">01</p>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-16</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 商业验证 · 2026-12-17</p>
       </div>
     </div>
     <div class="product-story-grid">
       <article class="product-panel">
         <span class="field-k">使用场景</span>
-        <p class="product-lead">运维工程师或全栈开发者在管理多个自有域名时，需要在自己的 Cloudflare 账户上部署并运行邮件服务，让 AI agent 通过 MCP 协议和 CLI 直接完成收信、检索、回复与归档，以替代 Google Workspace 的按席位计费与生态锁定。</p>
-        <p>公开材料未说明用户目前如何完成多域名邮件托管与 AI 辅助处理。摘要提及 Google Workspace 作为替代对象，但没有任何证据显示用户实际使用它、为何不满或如何迁移。</p>
-        <p>公开材料未提供任何用户痛点证据。摘要声称要替代 Google Workspace 的按席位计费与生态锁定，但所引证据仅为 webmail 登录页、JavaScript 提示和 SmarterTools 版权声明，没有用户抱怨、迁移记录或成本对比，无法确认该痛点是否真实存在、强度如何。</p>
+        <p class="product-lead">运维工程师或全栈开发者在管理多个自有域名、需要让 AI agent 或脚本直接收发与归档邮件时，在自己的 Cloudflare 账户上部署并运行一套可编程邮箱，完成收信、检索、回复与归档任务。</p>
+        <p>公开材料未直接描述用户现状；按产品自述的替代对象推断，当前做法是使用 Google Workspace 等按席位计费的托管邮箱，由人工在网页端或通过受限 API 处理多域名邮件。</p>
+        <p>公开材料未提供用户抱怨；从产品定位与工作流结构推断，痛点在于 Google Workspace 按席位计费且邮件数据与 API 生态锁定，而 agent 要直接操作邮箱时缺少可控、可编程的收信与归档入口，不解决则多域名团队需为每个席位付费并手工搬运邮件。</p>
       </article>
       <article class="product-panel product-panel-call">
         <span class="field-k">xOcto 的判断</span>
-        <h3>问题已识别，需求强度未明</h3>
+        <h3>需求有依据</h3>
         <p>趋势：邮件正从人用界面变成 agent 用协议，基础设施层将出现按调用而非按席位收费的新模型。切入：从需要多域名且重度 agent 化邮件的 SaaS 团队和代理机构入手，卖 agent-ready 邮件即服务，避开与 Google 正面拼品牌。</p>
       </article>
       <article class="product-panel">
         <span class="field-k">使用理由</span>
         <h3>为什么用户会选择它</h3>
-        <p>公开材料未提供用户选择该产品的理由。摘要描述的自托管、MCP/CLI 集成和按 Cloudflare 账户部署属于产品能力说明，不是用户采用证据；缺少用户反馈、客户案例或可观察的迁移行为，无法判断用户为何会放弃现有邮件方案而选择它。</p>
+        <p>推断：相较按席位订阅 Google Workspace 并手工处理邮件，该产品把邮箱部署在用户自己的 Cloudflare 账户上，agent 通过 MCP 与 CLI 直接执行收信、检索、回复与归档，减少逐席位付费和人工搬运邮件这两步负担，因此管理多域名且需要 agent 操作邮箱的开发者会在自建可控邮箱时选择它。</p>
       </article>
       <article class="product-panel product-panel-question">
         <span class="field-k">还不能轻易下结论的地方</span>
         <h3>真正值得继续追问的矛盾</h3>
-        <p>追踪 cloudmail 官方仓库的 README、部署文档与 issue/discussion，确认是否有真实用户报告多域名邮件迁移场景、替代的旧流程及部署中遇到的具体问题。</p>
+        <p>追踪 cloudmail 官方仓库的 README、部署文档与 issue/discussion，确认实际部署者、替代的旧邮箱流程及外发人工确认边界。</p>
       </article>
     </div>
 
     <div class="product-audiences">
       <div class="field field-take">
         <span class="field-k">如果你正在做这项工作</span>
-        <p><strong>值得拆解</strong>。公开材料未提供用户选择该产品的理由。摘要描述的自托管、MCP/CLI 集成和按 Cloudflare 账户部署属于产品能力说明，不是用户采用证据；缺少用户反馈、客户案例或可观察的迁移行为，无法判断用户为何会放弃现有邮件方案而选择它。</p>
+        <p><strong>值得深入研究</strong>。推断：相较按席位订阅 Google Workspace 并手工处理邮件，该产品把邮箱部署在用户自己的 Cloudflare 账户上，agent 通过 MCP 与 CLI 直接执行收信、检索、回复与归档，减少逐席位付费和人工搬运邮件这两步负担，因此管理多域名且需要 agent 操作邮箱的开发者会在自建可控邮箱时选择它。</p>
       </div>
       <div class="field">
         <span class="field-k">怎样切入 / 可以借走什么</span>
@@ -125,38 +125,38 @@
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>多域名团队在自己的 Cloudflare 账户上部署邮件服务，AI agent 通过 MCP 协议和 CLI 直接执行收信、检索、回复与归档，替代 Google Workspace 的按席位计费与生态锁定。交付为一套自托管邮件基础设施，关键外发动作仍需人工确认。</p></div>
-        <div><span class="field-k">工作流推理</span><p>公开材料未提供用户选择该产品的理由。摘要描述的自托管、MCP/CLI 集成和按 Cloudflare 账户部署属于产品能力说明，不是用户采用证据；缺少用户反馈、客户案例或可观察的迁移行为，无法判断用户为何会放弃现有邮件方案而选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 cloudmail 官方仓库的 README、部署文档与 issue/discussion，确认是否有真实用户报告多域名邮件迁移场景、替代的旧流程及部署中遇到的具体问题。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决多域名团队在自有 Cloudflare 账户上运行可编程邮箱、让 agent 直接收信检索回复归档的需求，痛点推断为按席位计费与生态锁定；交付闭环可由产品说明还原，属工作流结构推理，公开用户痛点证据仍缺。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较按席位订阅 Google Workspace 并手工处理邮件，该产品把邮箱部署在用户自己的 Cloudflare 账户上，agent 通过 MCP 与 CLI 直接执行收信、检索、回复与归档，减少逐席位付费和人工搬运邮件这两步负担，因此管理多域名且需要 agent 操作邮箱的开发者会在自建可控邮箱时选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 cloudmail 官方仓库的 README、部署文档与 issue/discussion，确认实际部署者、替代的旧邮箱流程及外发人工确认边界。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">01 · 价值</span>
-            <strong>证据不足</strong>
+            <strong>已有支持</strong>
           </div>
-          <p>产品主张帮助用户完成：“多域名团队在自己的 Cloudflare 账户上部署邮件服务，AI agent 通过 MCP 协议和 CLI 直接执行收信、检索、回复与归档，替代 Google Workspace 的按席位计费与生态”。具体痛点强度与不采用代价尚未由用户证据核验。</p>
+          <p>它解决多域名团队在自有 Cloudflare 账户上运行可编程邮箱、让 agent 直接收信检索回复归档的需求，痛点推断为按席位计费与生态锁定；交付闭环可由产品说明还原，属工作流结构推理，公开用户痛点证据仍缺。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">02 · 共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>价值闸门未通过，共识闸门未进入。</p>
+          <p>公开材料仅有 webmail 登录页与 CloudAccess 旧界面提示，未出现目标开发者的采用、讨论或持续使用记录，社区关注度无法归因到该产品，共识环节缺公开行为证据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">03 · 模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>价值闸门未通过，模式闸门未进入。</p>
+          <p>公开页面无定价、席位或部署收费信息，买方可能是自建邮箱的团队或开发者，但付费路径与单位经济均未披露，这是商业证据缺口而非需求不成立。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">04 · 求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>价值闸门未通过，求真闸门未进入。</p>
+          <p>产品自述关键外发动作仍需人工确认，但公开材料没有部署文档、issue 或可复现实测来证明邮件收发与 agent 归档能稳定交付，安全与人工边界尚缺公开证据。</p>
         </article>
       </div>
     </details>
@@ -265,7 +265,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1134 个 →
+        AI + 开发 共 1156 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -357,7 +357,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3858 个案例 · 178 份生意判断</span>
+    <span>3941 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-17</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

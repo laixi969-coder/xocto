@@ -43,3 +43,51 @@
     and testing, clients can reduce headcount and project duration, so software firms lacking internal
     modernization capacity would choose it at project kickoff; public material does not yet say which
     step AI performs.'
+- id: req-full-globant-demonstrates-the-impact-of-its-ai-pods-through-autod-2-2026-12-17
+  project_slug: globant-demonstrates-the-impact-of-its-ai-pods-through-autod-2
+  level: full
+  reviewed_at: '2026-12-17T02:57:16Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决存量软件现代化改造中遗留代码梳理、迁移与测试负担重的问题，旧做法是自建团队或按人天外包派驻，痛点具体且不改造则系统难以演进；此为工作流结构推理，公开材料未含客户自述痛点。
+    evidence_ids:
+    - ev-f843fd77f7b63d60
+    - ev-e3d4ec2b73bd2c42
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料仅确认 Globant 是 AI 原生技术服务公司并以 AI Studios 交付，未见客户方对 AI Pods 改造结果的评价、采用规模或重复使用证据，强场景存在但共识未核验。
+    evidence_ids:
+    - ev-f843fd77f7b63d60
+    - ev-e3d4ec2b73bd2c42
+  - gate: model
+    status: insufficient
+    reason: 买方应为需要改造存量系统的软件企业，属 to B 服务采购，但公开材料未披露 AI Pods 的计价方式、合同结构或项目金额，付费路径属推断而非已验证事实。
+    evidence_ids:
+    - ev-f843fd77f7b63d60
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明 AI 在改造中承担的具体动作、人工边界与交付验收标准，无法核对承诺能否确定性交付，也无法判断 AI 是否贴近改造工作的第一性目标。
+    evidence_ids:
+    - ev-f843fd77f7b63d60
+    - ev-e3d4ec2b73bd2c42
+  next_validation: Globant 官方发布的 Autodesk Assemble 现代化改造案例全文，需包含项目范围、AI 承担的具体环节、交付结果与计价方式。
+  market: ''
+  job: 软件企业的技术负责人面对一套仍在运行、但技术栈陈旧的建筑信息模型相关软件，需要在不停机的前提下完成现代化改造，并拿到可上线的新版本。
+  job_en: A software company's technology lead faces a still-running but technically dated building-information-model
+    application and must modernize it without disrupting operations, ending with a deployable new version.
+  pain: 存量系统改造涉及大量遗留代码梳理、迁移与测试，内部团队常缺人手或经验，周期长、风险高；这是从遗留系统维护现实推出的结构判断，公开材料未给出客户自述的痛点。
+  pain_en: Modernizing a legacy system involves extensive legacy-code mapping, migration, and testing;
+    internal teams often lack staff or experience, making the work slow and risky. This is a structural
+    inference from legacy-maintenance reality; public material contains no client-stated pain.
+  current_alternative: 企业通常自建改造团队，或聘请传统 IT 咨询与外包公司按人天派驻工程师完成迁移。
+  current_alternative_en: Companies typically build an internal modernization team or hire traditional
+    IT consultancies and outsourcing firms that place engineers on a per-person-day basis.
+  usage_reason: 推断：相较按人天派驻的传统外包，AI Pods 以固定交付团队形式接手改造，若 AI 能在代码梳理、迁移和测试环节承担重复工作，客户可减少派驻人数与改造周期，因此缺少内部改造人手的软件企业会在项目启动时选择它；公开材料尚未说明
+    AI 具体承担哪一步。
+  usage_reason_en: 'Inference: compared with per-person-day outsourcing, AI Pods take over the work as
+    a fixed delivery team; if AI absorbs repetitive code mapping, migration, and testing, clients can
+    cut headcount and duration, so software firms lacking internal modernization capacity would choose
+    it at project kickoff; public material does not yet say which step AI performs.'

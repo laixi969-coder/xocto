@@ -84,15 +84,15 @@
       <div>
         <p class="section-index">01</p>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-16</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-17</p>
       </div>
     </div>
     <div class="product-story-grid">
       <article class="product-panel">
         <span class="field-k">使用场景</span>
-        <p class="product-lead">Rust 开发者在让 AI 编码代理修改或移植 Rust 项目时，需要处理构建缓存、严格 Clippy 检查和编译验证，最终交付可编译且通过检查的代码。</p>
-        <p>开发者通常手动运行 cargo build、cargo clippy 和测试，或让代理自行调用编译命令，缺少统一的缓存与验证封装。</p>
-        <p>公开材料显示该工具面向 AI 代理修改 Rust 代码的场景；结构推理上，代理反复触发完整编译、Clippy 报错和移植结果难以核对会拖慢迭代并增加人工复核负担。</p>
+        <p class="product-lead">Rust 开发者在让 AI 编码代理修改或移植 Rust 项目时，需要处理项目代码与构建产物，完成构建缓存、严格 Clippy 检查和编译验证，最终交付可编译且通过检查的代码。</p>
+        <p>开发者通常手动运行 cargo build、cargo clippy 与测试，或让代理自行调用编译命令，缺少统一的缓存与验证封装。</p>
+        <p>公开材料只说明产品封装了构建缓存、严格 Clippy 与可验证移植；据此推断，AI 代理反复触发完整编译、Clippy 报错与移植结果难以核对会拖慢迭代，但尚无用户抱怨或案例直接证实痛点强度。</p>
       </article>
       <article class="product-panel product-panel-call">
         <span class="field-k">xOcto 的判断</span>
@@ -102,19 +102,19 @@
       <article class="product-panel">
         <span class="field-k">使用理由</span>
         <h3>为什么用户会选择它</h3>
-        <p>推断：ohmyrust 把构建缓存、严格 Clippy 检查和可验证移植封装成代理可直接调用的技能与零依赖命令行工具，减少代理反复触发完整编译和人工逐项检查的步骤，因此需要让 AI 代理稳定交付 Rust 代码的开发者会尝试它。</p>
+        <p>推断：相较手动逐条运行 cargo 命令，ohmyrust 把缓存构建、严格 Clippy 与移植验证封装成代理可直接调用的技能与零依赖 CLI，减少代理反复触发完整编译和人工逐项检查的步骤，因此需要让 AI 代理稳定交付 Rust 代码的开发者会尝试它。</p>
       </article>
       <article class="product-panel product-panel-question">
         <span class="field-k">还不能轻易下结论的地方</span>
         <h3>真正值得继续追问的矛盾</h3>
-        <p>收集 ohmyrust 仓库的 issue、discussion 或发布说明，确认构建缓存与可验证移植的实际使用反馈、验证标准与失败处理方式。</p>
+        <p>收集 ohmyrust 仓库的 issue、discussion 与发布说明，确认构建缓存和可验证移植的实际使用反馈、验证标准与失败处理方式。</p>
       </article>
     </div>
 
     <div class="product-audiences">
       <div class="field field-take">
         <span class="field-k">如果你正在做这项工作</span>
-        <p><strong>值得试用</strong>。推断：ohmyrust 把构建缓存、严格 Clippy 检查和可验证移植封装成代理可直接调用的技能与零依赖命令行工具，减少代理反复触发完整编译和人工逐项检查的步骤，因此需要让 AI 代理稳定交付 Rust 代码的开发者会尝试它。</p>
+        <p><strong>值得试用</strong>。推断：相较手动逐条运行 cargo 命令，ohmyrust 把缓存构建、严格 Clippy 与移植验证封装成代理可直接调用的技能与零依赖 CLI，减少代理反复触发完整编译和人工逐项检查的步骤，因此需要让 AI 代理稳定交付 Rust 代码的开发者会尝试它。</p>
       </div>
       <div class="field">
         <span class="field-k">怎样切入 / 可以借走什么</span>
@@ -125,9 +125,9 @@
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决 Rust 开发者在 AI 代理修改或移植代码时反复编译、检查与验证的痛点，输入是项目代码，动作是缓存构建、严格检查和验证移植，交付是可编译结果；这是基于产品说明的工作流结构推理。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：ohmyrust 把构建缓存、严格 Clippy 检查和可验证移植封装成代理可直接调用的技能与零依赖命令行工具，减少代理反复触发完整编译和人工逐项检查的步骤，因此需要让 AI 代理稳定交付 Rust 代码的开发者会尝试它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集 ohmyrust 仓库的 issue、discussion 或发布说明，确认构建缓存与可验证移植的实际使用反馈、验证标准与失败处理方式。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决 Rust 开发者在 AI 代理修改或移植代码时反复编译、检查与验证的痛点，输入是项目代码，动作是缓存构建、严格 Clippy 与验证移植，交付是可编译结果；此为工作流结构推理，尚无用户反馈佐证。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较手动逐条运行 cargo 命令，ohmyrust 把缓存构建、严格 Clippy 与移植验证封装成代理可直接调用的技能与零依赖 CLI，减少代理反复触发完整编译和人工逐项检查的步骤，因此需要让 AI 代理稳定交付 Rust 代码的开发者会尝试它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集 ohmyrust 仓库的 issue、discussion 与发布说明，确认构建缓存和可验证移植的实际使用反馈、验证标准与失败处理方式。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -135,28 +135,31 @@
             <span class="field-k">01 · 价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决 Rust 开发者在 AI 代理修改或移植代码时反复编译、检查与验证的痛点，输入是项目代码，动作是缓存构建、严格检查和验证移植，交付是可编译结果；这是基于产品说明的工作流结构推理。</p>
+          <p>它解决 Rust 开发者在 AI 代理修改或移植代码时反复编译、检查与验证的痛点，输入是项目代码，动作是缓存构建、严格 Clippy 与验证移植，交付是可编译结果；此为工作流结构推理，尚无用户反馈佐证。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">02 · 共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库星标从269增至557，显示开发者关注度上升，但星标只属关注度证据，缺少用户反馈、issue 讨论或重复使用证据证明已进入日常工作流。</p>
+          <p>仓库星标从269增至558，仅显示开发者关注度上升，属于规模信号；没有 issue、讨论或用户反馈证明它已进入日常工作流或被重复使用。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://agnogad.github.io/ohmyrust/" target="_blank" rel="noopener">ohmyrust · 2026-12-06 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">03 · 模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源项目未披露定价或付费路径；可能的买方是使用 Rust 的软件团队，但这是判断，不是已验证事实，公开材料也未见采购或商业授权记录。</p>
+          <p>开源项目未披露定价或付费路径；可能的买方是使用 Rust 的软件团队或个体开发者，但这是判断，不是已验证事实，也无采购或收入记录。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">04 · 求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>材料未说明验证移植的判定标准、失败处理和安全边界，承诺能否确定性交付仍需核验；零依赖与严格 Clippy 的具体实现细节也未公开。</p>
+          <p>材料未说明“可验证移植”的判定标准、失败处理与安全边界，也未给出缓存命中或检查通过率的实测结果，承诺能否确定性交付仍缺证据。</p>
         </article>
       </div>
     </details>
@@ -179,7 +182,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-16。未发现仅限该覆盖范围。 · 2026-12-16</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-17。未发现仅限该覆盖范围。 · 2026-12-17</p>
       </div>
     </div>
   </section>
@@ -250,7 +253,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1134 个 →
+        AI + 开发 共 1156 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -342,7 +345,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3858 个案例 · 178 份生意判断</span>
+    <span>3941 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-17</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

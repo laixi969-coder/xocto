@@ -40,3 +40,49 @@
   usage_reason_en: Compared with static scanning plus manual review, the coding agent checks changes and
     suggests fixes within the same coding workflow, removing the separate review step; by inference, teams
     short on security engineers will choose it before merge.
+- id: req-full-cognition-acquires-zellic-its-second-cyber-acquisition-in-as-2026-12-17
+  project_slug: cognition-acquires-zellic-its-second-cyber-acquisition-in-as
+  level: full
+  reviewed_at: '2026-12-17T02:56:31Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决合并前安全审查慢、依赖稀缺安全工程师的需求，由编码代理检查变更并给出修复建议；公开材料仅说明代理承担重复性工程工作，痛点与交付闭环属工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-8b21287274aabfb7
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有 Cognition 官网对代理承担重复性工程工作的表述，缺少安全审查场景的客户案例、采用或留存证据，无法判断该场景是否形成共识。
+    evidence_ids:
+    - ev-8b21287274aabfb7
+  - gate: model
+    status: insufficient
+    reason: 材料未披露安全能力的定价、买方与付费路径；按推断可能来自使用 Devin 的软件团队或企业订阅，但这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-8b21287274aabfb7
+  - gate: truth
+    status: insufficient
+    reason: 收购 Zellic 后安全审查如何接入 Devin 编码流程、交付形式与人工确认边界均未公开披露，承诺能否确定性交付尚无法核对。
+    evidence_ids:
+    - ev-8b21287274aabfb7
+  next_validation: 收集 Cognition 官方公告或 Devin 产品文档中关于 Zellic 安全能力如何接入编码与合并前审查流程的说明。
+  market: ''
+  job: 软件团队在提交合并请求前，让 Cognition 的 AI 编码代理 Devin 检查本次代码变更中的安全漏洞并给出修复建议，替代安全工程师逐行人工排查。
+  job_en: Before submitting a merge request, software teams have Cognition's AI coding agent Devin check
+    the code change for security vulnerabilities and suggest fixes, replacing line-by-line manual review
+    by security engineers.
+  pain: 公开材料只说明 Cognition 让代理承担重复性工程工作（ev-8b21287274aabfb7），未直接描述安全审查痛点；结构推理是：人工安全审查依赖稀缺的安全工程师、速度慢，漏洞若在合并后才暴露会带来返工与风险。
+  pain_en: Public material only states that Cognition lets agents handle repetitive engineering work (ev-8b21287274aabfb7)
+    and does not describe security-review pain directly; by structural inference, manual security review
+    depends on scarce security engineers, is slow, and vulnerabilities found after merge cause rework
+    and risk.
+  current_alternative: 静态扫描工具加人工代码审查，或安全工程师在合并前逐行排查常见漏洞。
+  current_alternative_en: Static scanning tools plus manual code review, or security engineers checking
+    line by line for common vulnerabilities before merge.
+  usage_reason: 推断：相较静态扫描后再单独发起人工审查，编码代理在写代码的同一流程中检查本次变更并给出修复建议，省去单独发起审查与等待排期的一步；安全工程师稀缺、合并前需要快速把关的团队会在这种情况下选择它。
+  usage_reason_en: 'By inference: compared with static scanning followed by a separately scheduled manual
+    review, the coding agent checks the change and suggests fixes inside the same coding workflow, removing
+    the separate review request and queue wait; teams short on security engineers that need fast pre-merge
+    gating would choose it in that situation.'

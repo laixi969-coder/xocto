@@ -40,3 +40,46 @@
   usage_reason_en: Compared with after-the-fact log review, Cyera monitors behavior and approves actions
     before agents execute, moving risk interception ahead of the action; by inference, security teams
     in strongly regulated sectors will choose it when agents connect to internal data.
+- id: req-full-cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-2026-12-17
+  project_slug: cyera-a-cybersecurity-startup-focused-on-agent-safety-raises
+  level: full
+  reviewed_at: '2026-12-17T02:56:37Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 AI 代理自主操作时企业难以掌握其行为、缺少审批与审计的问题，在动作前监控并审批。
+    evidence_ids:
+    - ev-c05b92d96817b5c4
+    - ev-2bc92e3d81246033
+  - gate: consensus
+    status: insufficient
+    reason: 仅有融资与估值信息，缺少客户采用、留存或付费数据，不能证明持续使用。
+    evidence_ids:
+    - ev-355aad68e590992b
+  - gate: model
+    status: supported
+    reason: 向企业销售软件平台，买方为企业安全或合规部门；具体定价未披露，这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-c05b92d96817b5c4
+  - gate: truth
+    status: insufficient
+    reason: 监控范围、审批流程与人工确认边界未披露，需核验其能否确定性拦截越权行为。
+    evidence_ids:
+    - ev-53e161b6a588f496
+  next_validation: 收集 Cyera 官方产品文档或客户案例中关于 AI 代理行为监控与审批流程的说明。
+  market: ''
+  job: 企业安全团队在 AI 代理访问内部数据或执行操作前，需要监控代理行为并审批是否放行，最终形成可审计的权限与行为记录。
+  job_en: Before AI agents access internal data or act, enterprise security teams need to monitor agent
+    behavior and approve or block actions, producing auditable permission and behavior records.
+  pain: AI 代理自主执行操作时，企业难以掌握其访问了什么、是否越权；缺少审批与审计手段会带来数据泄露与合规风险。
+  pain_en: When AI agents act autonomously, enterprises struggle to know what they accessed or whether
+    they exceeded permissions; lacking approval and audit means data-leak and compliance risk.
+  current_alternative: 依赖现有身份与访问管理工具、人工审批或事后日志排查。
+  current_alternative_en: Relying on existing identity and access management tools, manual approval, or
+    after-the-fact log review.
+  usage_reason: 相较事后日志排查，Cyera 在代理执行前监控行为并审批放行，把风险拦截提前到动作发生前；推断强合规行业的安全团队会在代理接入内部数据时选择它。
+  usage_reason_en: Compared with after-the-fact log review, Cyera monitors behavior and approves actions
+    before agents execute, moving risk interception ahead of the action; by inference, security teams
+    in strongly regulated sectors will choose it when agents connect to internal data.

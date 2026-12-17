@@ -83,15 +83,15 @@
       <div>
         <p class="section-index">01</p>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-16</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-17</p>
       </div>
     </div>
     <div class="product-story-grid">
       <article class="product-panel">
         <span class="field-k">使用场景</span>
-        <p class="product-lead">iPhone 用户在无网络或不便联网、且对话内容涉及隐私材料（如个人健康、财务、工作文档）时，打开 TensorFold 用语音或文字与本地模型对话，在不把内容上传云端的前提下完成问答与文本处理。</p>
-        <p>公开材料未记录用户当前做法；结构上可推断的替代是云端聊天助手（需联网、内容上传）或干脆不用 AI 助手，但这是推理而非已观察到的行为。</p>
-        <p>公开材料只说明产品把推理放在 8 GB 手机 GPU 上离线完成、数据不出设备；用户侧痛点（如不愿把敏感内容交给云端、无网时无法使用在线助手）属于工作流结构推理，尚无用户抱怨或案例直接佐证。</p>
+        <p class="product-lead">iPhone 用户在无网络或隐私敏感场景下，用语音或文字与本地模型对话，处理不便上传云端的内容并完成问答或草稿任务。</p>
+        <p>公开材料未说明用户当前做法；结构上可推断的替代是联网使用云端聊天应用，或在无网络时放弃使用 AI 对话。</p>
+        <p>公开材料未提供用户抱怨或案例；从产品说明与工作流结构推断，痛点在于云端对话需要联网并把输入交给第三方，离线时不可用，隐私敏感内容存在外泄顾虑。</p>
       </article>
       <article class="product-panel product-panel-call">
         <span class="field-k">xOcto 的判断</span>
@@ -101,19 +101,19 @@
       <article class="product-panel">
         <span class="field-k">使用理由</span>
         <h3>为什么用户会选择它</h3>
-        <p>推断：相较云端助手需要上传内容并依赖网络，TensorFold 在设备本地读取模型权重并直接跑 Metal 内核，使对话在飞行模式或敏感材料场景下也能完成，因此在意数据不出设备的 iPhone 用户会在无网或处理私密文本时选择它；尚无用户反馈证实这一动机。</p>
+        <p>推断：相较云端聊天，TensorFold 在 8 GB iPhone 上本地运行 Qwen4-35B，推理完全离线、数据不出设备，省去联网与上传步骤，因此隐私敏感或网络受限的 iPhone 用户会在需要对话时选择它。</p>
       </article>
       <article class="product-panel product-panel-question">
         <span class="field-k">还不能轻易下结论的地方</span>
         <h3>真正值得继续追问的矛盾</h3>
-        <p>追踪 TensorFold 公开代码仓库 仓库的 issue、discussion 与 release 说明，确认 8 GB iPhone 上 Qwen4-35B 的可复现实测数据及用户实际使用反馈。</p>
+        <p>追踪 TensorFold 公开代码仓库 仓库的 issue、discussion 与发布说明，收集 8 GB iPhone 上 Qwen4-35B 的可复现实测记录及用户使用反馈。</p>
       </article>
     </div>
 
     <div class="product-audiences">
       <div class="field field-take">
         <span class="field-k">如果你正在做这项工作</span>
-        <p><strong>值得试用</strong>。推断：相较云端助手需要上传内容并依赖网络，TensorFold 在设备本地读取模型权重并直接跑 Metal 内核，使对话在飞行模式或敏感材料场景下也能完成，因此在意数据不出设备的 iPhone 用户会在无网或处理私密文本时选择它；尚无用户反馈证实这一动机。</p>
+        <p><strong>值得试用</strong>。推断：相较云端聊天，TensorFold 在 8 GB iPhone 上本地运行 Qwen4-35B，推理完全离线、数据不出设备，省去联网与上传步骤，因此隐私敏感或网络受限的 iPhone 用户会在需要对话时选择它。</p>
       </div>
       <div class="field">
         <span class="field-k">怎样切入 / 可以借走什么</span>
@@ -124,9 +124,9 @@
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决的需求是：iPhone 用户在无网或隐私敏感场景下用语音/文字与本地模型对话，痛点是不愿把敏感内容交给云端、离线时在线助手不可用。公开事实显示引擎在 Apple Silicon 上直接跑 Metal 内核、离线推理数据不出设备，交付路径可确定；痛点强度属工作流结构推理，尚无用户抱怨或案例佐证。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较云端助手需要上传内容并依赖网络，TensorFold 在设备本地读取模型权重并直接跑 Metal 内核，使对话在飞行模式或敏感材料场景下也能完成，因此在意数据不出设备的 iPhone 用户会在无网或处理私密文本时选择它；尚无用户反馈证实这一动机。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 TensorFold 公开代码仓库 仓库的 issue、discussion 与 release 说明，确认 8 GB iPhone 上 Qwen4-35B 的可复现实测数据及用户实际使用反馈。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决 iPhone 用户在离线或隐私敏感场景下与本地模型对话的需求，痛点是云端对话依赖联网且数据外传；公开说明显示引擎在 Apple Silicon 上直接运行 Metal 内核，产品可在 8 GB 手机离线推理，交付路径可确定，属工作流结构推理。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较云端聊天，TensorFold 在 8 GB iPhone 上本地运行 Qwen4-35B，推理完全离线、数据不出设备，省去联网与上传步骤，因此隐私敏感或网络受限的 iPhone 用户会在需要对话时选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 TensorFold 公开代码仓库 仓库的 issue、discussion 与发布说明，收集 8 GB iPhone 上 Qwen4-35B 的可复现实测记录及用户使用反馈。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -134,28 +134,28 @@
             <span class="field-k">01 · 价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决的需求是：iPhone 用户在无网或隐私敏感场景下用语音/文字与本地模型对话，痛点是不愿把敏感内容交给云端、离线时在线助手不可用。公开事实显示引擎在 Apple Silicon 上直接跑 Metal 内核、离线推理数据不出设备，交付路径可确定；痛点强度属工作流结构推理，尚无用户抱怨或案例佐证。</p>
+          <p>它解决 iPhone 用户在离线或隐私敏感场景下与本地模型对话的需求，痛点是云端对话依赖联网且数据外传；公开说明显示引擎在 Apple Silicon 上直接运行 Metal 内核，产品可在 8 GB 手机离线推理，交付路径可确定，属工作流结构推理。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">02 · 共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料只有引擎仓库与官网的产品说明，未见目标用户的使用反馈、社区讨论或持续采用记录；市场观察也标注需求状态未知，无法判断用户是否真的把它留在工作流里。</p>
+          <p>公开材料只有引擎仓库与官网说明，未提供目标 iPhone 用户的评价、案例或持续使用数据；英文生态仅标为 emerging，无法判断用户是否形成稳定使用共识。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">03 · 模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>这是判断而非已验证事实：App 为 AGPL-3.0、引擎为 Apache 2.0，公开材料未见定价页、付费主体或收入路径，钱可能来自个人订阅或企业授权，但均未核验。</p>
+          <p>公开材料未披露定价、付费主体或收入路径；App 为 AGPL-3.0、引擎为 Apache 2.0，可能走个人付费或企业授权，但这是判断而非已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">04 · 求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料只说明引擎在 Apple Silicon、NVIDIA、AMD 上服务模型，未给出 8 GB iPhone 上 Qwen4-35B 的实测速度、内存占用或可复现步骤，交付确定性与安全边界仍缺证据。</p>
+          <p>公开材料未提供 8 GB iPhone 上 Qwen4-35B 的实际运行速度、内存占用或可复现演示，也未说明模型输出安全与人工边界，交付确定性尚缺实测证据。</p>
         </article>
       </div>
     </details>
@@ -178,7 +178,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-16。未发现仅限该覆盖范围。 · 2026-12-16</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-17。未发现仅限该覆盖范围。 · 2026-12-17</p>
       </div>
     </div>
   </section>
@@ -205,11 +205,6 @@
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://github.com/ThinkOffApp/tensorfold-iphone" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">github.com</span>
-        <span class="row-desc">开源信息 · iPhone 用户在无网络或隐私敏感场景下打开 TensorFold，通过语音或文字与运行在 8 GB 手机 GPU 上的 Qwen4-35B 模型对话，推理完全离线完成，数据不出设备，无需联网或按量付费。</span>
-        <span class="row-tail">2026-12-08</span>
-      </div></a></li>
       <li><a href="https://tensorfold.dev/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">tensorfold.dev</span>
         <span class="row-desc">用户痛点</span>
@@ -224,6 +219,11 @@
         <span class="row-name">tensorfold.ai</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://github.com/ThinkOffApp/tensorfold-iphone" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">github.com</span>
+        <span class="row-desc">开源信息 · iPhone 用户在无网络或隐私敏感场景下打开 TensorFold，通过语音或文字与运行在 8 GB 手机 GPU 上的 Qwen4-35B 模型对话，推理完全离线完成，数据不出设备，无需联网或按量付费。</span>
+        <span class="row-tail">2026-12-08</span>
       </div></a></li>
     </ul>
   </section>
@@ -264,7 +264,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=%E9%80%9A%E7%94%A8%E5%8A%A9%E6%89%8B">
-        通用助手 共 183 个 →
+        通用助手 共 188 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -356,7 +356,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3858 个案例 · 178 份生意判断</span>
+    <span>3941 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-17</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

@@ -82,3 +82,44 @@
   usage_reason_en: Public materials do not explain how the product reads monitoring data, performs investigation
     actions, or delivers an assessment, so no reason to choose it over existing triage methods can be
     established.
+- id: req-full-sfd-2026-12-17
+  project_slug: sfd
+  level: full
+  reviewed_at: '2026-12-17T03:00:06Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决告警初筛需人工翻查日志、云端分析涉及数据外传的痛点，但公开证据全部指向超流物理与流支付协议，无任何产品说明、用户反馈或替代行为，无法确认需求与交付。
+    evidence_ids:
+    - ev-5af2f52e41097dc9
+    - ev-6b0e453b34dfdfee
+    - ev-c960c5501a20542a
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Superfluid Defence 官网或仓库 README、部署文档与 issue 讨论，核验本地 AI 调查员的输入格式、调查动作、输出研判与人工确认流程。
+  market: ''
+  job: 安全运维人员在收到告警后，需要处理日志与监控数据，完成初步研判并决定是否升级处置。
+  job_en: Security operations staff receiving an alert must process logs and monitoring data, complete
+    an initial assessment, and decide whether to escalate.
+  pain: 公开材料未提供任何用户痛点证据；仅从任务结构推断，告警初筛需人工翻查日志，且将敏感数据交给外部 AI 服务存在外传顾虑。
+  pain_en: 'No public user-pain evidence is provided; structural inference only: alert triage requires
+    manual log review, and sending sensitive data to external AI services raises exposure concerns.'
+  current_alternative: 公开材料未记录现有替代方式；按任务结构推断，可能为人工排查日志或使用需上传数据的云端安全分析工具。
+  current_alternative_en: No current alternative is documented publicly; structural inference suggests
+    manual log investigation or cloud security analytics tools requiring data upload.
+  usage_reason: 推断：若本地 AI 调查员能直接在监控数据旁生成可复核的初步研判，可减少人工翻查日志和上传敏感数据的步骤，适合不愿外传数据的安全团队；但输入格式、调查动作与交付均未核验。
+  usage_reason_en: 'Inference: if a local AI investigator can produce a reviewable initial assessment
+    next to the monitoring data, it reduces manual log review and sensitive-data uploads, suiting teams
+    unwilling to send data out; however, input format, investigation actions, and deliverables are unverified.'

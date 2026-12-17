@@ -1202,3 +1202,40 @@
     chain data pull, regression, table generation and reproducibility auditing into repeatable steps,
     removing the per-table check that numbers match the code, which suits researchers who must confirm
     all tables at once before submission or a replication review.'
+- id: req-full-applied-micro-skills-2026-12-17
+  project_slug: applied-micro-skills
+  level: full
+  reviewed_at: '2026-12-17T02:55:48Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“帮经济学研究者从拿数据、做回归到出论文表，并把数字复现出来”。但产品说明不能代替用户证据，痛点强度与不采用代价尚未核验。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 公开补证：查找官方定价、客户案例或部署文档，确认谁付钱、不使用的代价及可确定交付的结果。
+  market: ''
+  job: 经济学研究者在处理实证微观数据时，需要从获取数据、运行回归到生成论文表格，并确保数字可复现。
+  job_en: Applied economics researchers working with empirical micro data need to go from data acquisition
+    and regressions to publication tables while ensuring the numbers reproduce.
+  pain: 公开材料只描述产品功能，未说明研究者当前在数据获取、回归和制表环节遇到的具体摩擦、发生频率或不解决的代价。
+  pain_en: Public materials describe product features only and do not show the specific friction, frequency,
+    or cost of leaving the data, regression, and table workflow unsolved.
+  current_alternative: 公开材料未说明研究者目前如何完成这项工作，也未说明该产品实际替代了哪些工具或手工步骤。
+  current_alternative_en: Public materials do not show how researchers complete this job today or what
+    tools or manual steps the product replaces.
+  usage_reason: 公开材料未提供用户反馈或案例；仓库关注度只能说明开发者注意到它，不能解释研究者为何会选择它。
+  usage_reason_en: Public materials provide no user feedback or cases; repository attention only shows
+    developers noticed it and does not explain why researchers would choose it.

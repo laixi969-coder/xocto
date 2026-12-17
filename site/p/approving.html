@@ -85,15 +85,15 @@
       <div>
         <p class="section-index">01</p>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-16</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-17</p>
       </div>
     </div>
     <div class="product-story-grid">
       <article class="product-panel">
         <span class="field-k">使用场景</span>
-        <p class="product-lead">使用编码代理的开发者或团队在让 AI 修改真实代码库时，需要在隔离环境中运行代理、在关键节点人工批准后再继续，并保留可回溯的交付记录。</p>
-        <p>开发者手动在本地终端运行代理并自行 git 回滚，或用容器/虚拟机隔离后人工盯着输出逐步确认。</p>
-        <p>编码代理直接在本机或共享仓库上执行命令，出错会污染环境或误改代码；缺少审批节点时，人只能在事后审查全部改动，难以在关键步骤前拦截。</p>
+        <p class="product-lead">开发团队在让编码 Agent 自动改代码时，需要把 Agent 放进隔离的 Docker 沙箱执行，并在关键节点（如合并、部署、高风险改动）暂停，由人审阅结构化产物后批准才继续，从而完成可审计、可回滚的交付。</p>
+        <p>当前替代方式推断为：在本地终端或 IDE 里直接运行 Agent 并人工逐条审 diff、用 CI 门禁或 PR 评审兜底，或干脆不让 Agent 接触生产仓库；公开材料未说明用户实际采用哪种替代。</p>
+        <p>编码 Agent 自主执行时容易越权改动、难以审计和回滚，团队不敢把真实仓库交给它；人工逐步盯守又抵消了自动化收益。公开材料未给出不采用的具体代价或发生频率，痛点强度属工作流结构推理。</p>
       </article>
       <article class="product-panel product-panel-call">
         <span class="field-k">xOcto 的判断</span>
@@ -103,7 +103,7 @@
       <article class="product-panel">
         <span class="field-k">使用理由</span>
         <h3>为什么用户会选择它</h3>
-        <p>推断：相较本地直接运行再靠 git 回滚，产品把代理放进 Docker 沙箱并在关键节点强制暂停等待批准，省去事后逐条排查误改的步骤，适合让代理处理真实仓库、又需要保留人工控制权的团队。</p>
+        <p>推断：相较人工逐条盯守或事后靠 CI/PR 兜底，Approving 把 Agent 放进真实 Docker 沙箱执行，并在关键节点强制暂停、要求人审阅结构化产物后才放行，把“事后发现越权改动再回滚”变成“事前在节点上拦截”，因此需要让 Agent 接触真实仓库又要求可审计交付的团队会在高风险改动节点选择它。</p>
       </article>
       <article class="product-panel product-panel-question">
         <span class="field-k">还不能轻易下结论的地方</span>
@@ -115,7 +115,7 @@
     <div class="product-audiences">
       <div class="field field-take">
         <span class="field-k">如果你正在做这项工作</span>
-        <p><strong>值得拆解</strong>。推断：相较本地直接运行再靠 git 回滚，产品把代理放进 Docker 沙箱并在关键节点强制暂停等待批准，省去事后逐条排查误改的步骤，适合让代理处理真实仓库、又需要保留人工控制权的团队。</p>
+        <p><strong>值得拆解</strong>。推断：相较人工逐条盯守或事后靠 CI/PR 兜底，Approving 把 Agent 放进真实 Docker 沙箱执行，并在关键节点强制暂停、要求人审阅结构化产物后才放行，把“事后发现越权改动再回滚”变成“事前在节点上拦截”，因此需要让 Agent 接触真实仓库又要求可审计交付的团队会在高风险改动节点选择它。</p>
       </div>
       <div class="field">
         <span class="field-k">怎样切入 / 可以借走什么</span>
@@ -131,8 +131,8 @@
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">公开事实</span><p>让写代码的 AI 在隔离环境里干活，关键节点停下来等人批准才能继续</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较本地直接运行再靠 git 回滚，产品把代理放进 Docker 沙箱并在关键节点强制暂停等待批准，省去事后逐条排查误改的步骤，适合让代理处理真实仓库、又需要保留人工控制权的团队。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪该仓库的部署文档、issue 与 release 记录中关于沙箱隔离、审批节点实际运行与故障处理的公开内容。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较人工逐条盯守或事后靠 CI/PR 兜底，Approving 把 Agent 放进真实 Docker 沙箱执行，并在关键节点强制暂停、要求人审阅结构化产物后才放行，把“事后发现越权改动再回滚”变成“事前在节点上拦截”，因此需要让 Agent 接触真实仓库又要求可审计交付的团队会在高风险改动节点选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 Approving 公开仓库的 issue/discussion 与部署文档，确认是否有团队报告在真实仓库中启用沙箱与批准节点、以及批准阻断是否按预期生效。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -321,7 +321,7 @@ Approving 做的是&quot;交付流程层&quot;（把 agent 变成带审批的流
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1134 个 →
+        AI + 开发 共 1156 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -413,7 +413,7 @@ Approving 做的是&quot;交付流程层&quot;（把 agent 变成带审批的流
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3858 个案例 · 178 份生意判断</span>
+    <span>3941 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-17</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

@@ -39,3 +39,45 @@
   usage_reason_en: 'Inference: compared with manual notes, Minute turns meeting content into minutes locally,
     reducing transcription and recording-upload steps for organizers with confidentiality needs; output
     quality is unverified.'
+- id: req-full-minute-2026-12-17
+  project_slug: minute
+  level: full
+  reviewed_at: '2026-12-17T02:58:22Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 候选仅给出“离线会议记录工具”的定位，所引证据均为词典释义、AI 通识或搜索覆盖查询，未包含任何用户任务痛点、现有替代或采用行为，无法还原需求结构。
+    evidence_ids:
+    - ev-fe4d1c373a30326e
+    - ev-08698c77716869a6
+    - ev-d172488d31b382e6
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Minute 官方产品页或仓库 README，确认其输入格式、本地模型、数据留存方式与人工核对流程，以判断需求结构是否成立。
+  market: ''
+  job: 会议组织者在会后处理会议录音或记录，需要整理出可交付的会议纪要并核对内容。
+  job_en: A meeting organizer processes meeting recordings or notes after a meeting to produce deliverable
+    minutes and verify their content.
+  pain: 公开证据未提供任何用户痛点、抱怨或采用行为；候选摘要只说明产品定位，不能证明手工整理耗时或录音外传顾虑真实存在。
+  pain_en: The public evidence provides no user pain points, complaints, or adoption behavior; the candidate
+    summary only states product positioning and cannot establish that manual minute-taking is time-consuming
+    or that recording-upload concerns are real.
+  current_alternative: 公开材料未记录用户当前如何完成会议纪要，无法确认是人工听写、云端会议记录工具还是其他方式。
+  current_alternative_en: The public materials do not record how users currently produce meeting minutes,
+    so it is unknown whether they rely on manual transcription, cloud meeting notetakers, or other methods.
+  usage_reason: 公开证据没有用户反馈或案例说明选择理由；仅凭“本地大模型生成纪要”的产品描述，无法推断用户会因此放弃现有做法。
+  usage_reason_en: No public user feedback or case explains why anyone would choose it; the product description
+    of local LLM minute generation alone cannot support an inference that users would abandon existing
+    practices.

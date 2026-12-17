@@ -164,3 +164,53 @@
     explanation, interactive example and exercise in one bilingual entry, so a user hitting an unfamiliar
     term can jump straight to the concept and try it, avoiding switching between sources and filtering
     answers; beginners facing high term density would choose it when blocked mid-coding.'
+- id: req-full-vibe-hub-2026-12-17
+  project_slug: vibe-hub
+  level: full
+  reviewed_at: '2026-12-17T03:00:44Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 Vibe Coding 新手在写界面、前后端代码或 Git 操作时被陌生术语卡住、需要当场弄懂并继续写代码的需求；公开材料显示 413 个概念配可交互示例与练习，结构推理下逐个搜索会打断编码节奏，交付路径清晰；但痛点强度与频率尚无用户证据。
+    evidence_ids:
+    - ev-7b607d613faa3a1a
+    - ev-2c9845d7f3f0f3f4
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库收藏从 40 增至 57，说明社区注意到该项目，但收藏只反映关注度，不能证明目标新手持续使用或形成共识；缺少 issue、讨论或用户反馈说明谁在何种场景下反复使用。
+    evidence_ids:
+    - ev-7b607d613faa3a1a
+    - ev-2c9845d7f3f0f3f4
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或收入路径；按定位推断可能面向个人学习者免费使用或向教育机构、训练营授权，但这是判断而非已验证事实，缺少付费与单位经济证据。
+    evidence_ids:
+    - ev-7b607d613faa3a1a
+  - gate: truth
+    status: insufficient
+    reason: 公开材料只说明 413 个概念配可交互示例与练习，未提供可复现的示例质量、练习正确性或内容维护记录，交付能否稳定发生尚缺公开证据；术语解释类内容的安全与人工边界风险较低。
+    evidence_ids:
+    - ev-7b607d613faa3a1a
+    - ev-2c9845d7f3f0f3f4
+  next_validation: 追踪 vibe-hub 公开仓库的 issue、discussion 与提交记录，确认是否有新手反馈具体术语卡点、示例纠错或持续使用场景。
+  market: ''
+  job: 刚接触 Vibe Coding 的零基础转码者和业余编程学习者，在写界面、前后端代码或执行 Git 操作时遇到陌生术语，需要当场弄懂概念含义并继续写代码。
+  job_en: Zero-to-code career switchers and hobbyist programmers new to Vibe Coding who hit unfamiliar
+    terms while writing UI, frontend/backend code or running Git operations, and need to understand the
+    concept on the spot to keep coding.
+  pain: 公开材料显示产品面向 Vibe Coding 新手，覆盖 413 个界面、前端、后端、AI 与 Git 概念；结构推理：新手在编码过程中被术语卡住，逐个搜索会打断写代码的节奏，且通用搜索结果往往缺少贴合当前任务的示例。公开材料未提供用户抱怨或频率数据。
+  pain_en: 'Public materials show the product targets Vibe Coding beginners and covers 413 UI, frontend,
+    backend, AI and Git concepts; structural inference: beginners get blocked by terminology mid-coding,
+    and searching each term interrupts the coding flow while generic results lack examples tied to the
+    current task. No public user complaints or frequency data are provided.'
+  current_alternative: 公开材料未直接说明用户现有做法；按产品定位推断，旧做法是逐个用搜索引擎或 Stack Overflow 查术语，再自行拼凑理解。
+  current_alternative_en: Public materials do not directly state current user behavior; inferred from
+    positioning, the old approach is searching each term on search engines or Stack Overflow and piecing
+    the meaning together.
+  usage_reason: 推断：相较逐个搜索，图鉴把 413 个概念按界面、前端、后端、AI、Git 归类，每条配可交互示例和练习，用户可在同一页面看到定义、示例并动手试，减少在多个搜索结果间跳转和自行拼凑的步骤，因此遇到陌生术语的新手会在编码过程中选择它。
+  usage_reason_en: 'Inference: compared with searching term by term, the glossary groups 413 concepts
+    by UI, frontend, backend, AI and Git, each with an interactive example and exercise, so users see
+    the definition, an example and can try it on one page, reducing jumps across search results and self-assembly;
+    beginners hitting unfamiliar terms would therefore choose it while coding.'

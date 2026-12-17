@@ -95,3 +95,52 @@
     hands tools, logins, and connectors to a background agent that keeps working and returns results when
     human input is needed, reducing constant monitoring and app switching; self-hosting and model choice
     may attract small teams prioritizing data control.'
+- id: req-full-taskdesk-2026-12-17
+  project_slug: taskdesk
+  level: full
+  reviewed_at: '2026-12-17T03:00:21Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决跨收件箱、浏览器、仓库和账号的重复事务需要用户全程盯守、反复登录和切换界面的问题；后台执行到完成并只返回需人工确认的结果，结构上对应明确任务，属工作流推理。
+    evidence_ids:
+    - ev-49855b141279eccf
+    - ev-25f81cf918b9dd6d
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有产品自述与仓库说明，缺少用户反馈、客户案例或重复使用证据，不能据此判断用户已把它留在工作流里。
+    evidence_ids:
+    - ev-49855b141279eccf
+    - ev-25f81cf918b9dd6d
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径；可能的买方是重视自托管的小团队或企业，但这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-25f81cf918b9dd6d
+  - gate: truth
+    status: insufficient
+    reason: 公开说明未交代代理在登录态和连接器上的权限边界、失败处理及人工确认机制，交付确定性仍缺证据。
+    evidence_ids:
+    - ev-49855b141279eccf
+    - ev-25f81cf918b9dd6d
+  next_validation: 收集 taskdesk 仓库的部署文档、issue 或 discussion，确认代理的权限边界、失败处理、人工确认机制及用户实际使用反馈。
+  market: ''
+  job: 个人或小团队在收件箱、浏览器、代码仓库和多个账号之间处理重复事务时，把登录态、工具和连接器交给后台代理，让它持续执行到完成，只把需要人工确认的结果交回。
+  job_en: When individuals or small teams handle repetitive work across inboxes, browsers, repositories,
+    and accounts, they hand logins, tools, and connectors to a background agent that runs until done and
+    returns only results needing human confirmation.
+  pain: 公开材料指出多数代理止步于工具边界，用户仍需在多个应用间切换、重复登录并手动搬运信息，且必须全程盯守流程，无法把整段任务交出去。
+  pain_en: Public material notes most agents stop where the user's tools begin, so users still switch
+    apps, log in repeatedly, move information by hand, and must watch the process instead of handing off
+    a whole task.
+  current_alternative: 用户手动在多个应用间操作，或使用单点自动化脚本、浏览器插件和通用聊天助手逐步执行，代理无法进入收件箱、浏览器和账号内部。
+  current_alternative_en: Users operate across apps manually, or use single-purpose automation scripts,
+    browser extensions, and general chat assistants step by step; agents cannot reach inside inboxes,
+    browsers, and accounts.
+  usage_reason: 推断：相较逐步操作或单点脚本，taskdesk 把工具、登录态和连接器交给后台代理持续执行，并在需要人工时返回结果，减少全程盯守和跨应用切换；自托管与任意模型选择可能吸引重视数据控制的小团队。
+  usage_reason_en: 'Inference: compared with step-by-step operation or single-purpose scripts, taskdesk
+    hands tools, logins, and connectors to a background agent that keeps working and returns results when
+    human input is needed, reducing constant monitoring and app switching; self-hosting and model choice
+    may attract small teams prioritizing data control.'

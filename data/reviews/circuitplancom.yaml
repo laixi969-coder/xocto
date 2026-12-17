@@ -86,3 +86,44 @@
   usage_reason_en: 'Inference: if the tool accurately recognizes schematics and gives step-by-step build
     guidance, it reduces pin-matching and layout planning, so students or prototypers without an existing
     tutorial would choose it; however, recognition scope and step accuracy have no public evidence.'
+- id: req-full-circuitplancom-2026-12-17
+  project_slug: circuitplancom
+  level: full
+  reviewed_at: '2026-12-17T02:56:15Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“电子工程学生或硬件原型制作者在拿到电路原理图时拍摄图纸，由工具识别原理图并给出面包板逐步搭建指导，最终帮助完成实物接线；具体识别范围、步骤准确性与人工复核要求仍待核验”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 circuitplan.com 官网的示例原理图与面包板步骤输出、定价页及公开用户评价，核验识别范围与步骤准确性。
+  market: ''
+  job: 电子工程学生或硬件原型制作者拿到电路原理图后，拍摄图纸并获取面包板逐步搭建指导，以完成实物接线。
+  job_en: Electronics students or hardware prototypers who receive a circuit schematic photograph it and
+    get step-by-step breadboard build guidance to complete the physical wiring.
+  pain: 公开材料未提供任何用户痛点证据；从任务结构推断，从原理图到面包板接线需人工对照引脚、元件与连线，初学者容易接错且排查耗时，但该痛点强度与发生频率无公开材料支持。
+  pain_en: Public materials provide no user pain evidence; by task structure, converting a schematic to
+    breadboard wiring requires manually matching pins, components and connections, and beginners often
+    miswire and spend time troubleshooting, but the strength and frequency of this pain are unsupported
+    publicly.
+  current_alternative: 公开材料未说明用户现状；结构上可推断的旧做法是对照原理图手工接线，或查阅教程、视频与面包板布局图。
+  current_alternative_en: Public materials do not describe current practice; the structurally inferred
+    alternative is wiring by hand while reading the schematic, or consulting tutorials, videos and breadboard
+    layout diagrams.
+  usage_reason: 推断：相较对照图纸手工推演接线，它识别原理图并给出逐步搭建指导，减少引脚对照与布局规划步骤；缺少现成教程的学生或原型制作者会因此选择它，但识别准确性尚未核验。
+  usage_reason_en: 'Inference: compared with manually tracing connections from a drawing, it recognizes
+    the schematic and gives step-by-step build guidance, reducing pin-matching and layout planning; students
+    or prototypers without an existing tutorial would choose it, though recognition accuracy is unverified.'

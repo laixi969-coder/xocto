@@ -164,3 +164,54 @@
     but no user feedback or case shows who chooses it for that reason, and the ''GPT-6.3 Astra as the
     brain'' live-trading narrative lacks verifiable outcomes, so the choice rationale stays at feature
     restatement.'
+- id: req-full-awesome-chatgpt-trading-2026-12-17
+  project_slug: awesome-chatgpt-trading
+  level: full
+  reviewed_at: '2026-12-17T02:55:56Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决个人交易者把多空论证、回测与 Alpaca 下单串成可复现决策日志的需求；痛点在于旧流程需手工拼脚本与分散下单，不解决则决策依据难复盘。此为工作流结构推理，尚无用户抱怨或案例佐证。
+    evidence_ids:
+    - ev-0da121c0a4dc9a62
+    - ev-bcf0c4fd8a501efa
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏从 576 增至 1,153，说明社区关注度上升，但收藏与复刻只反映关注，不能证明目标用户持续使用或形成强场景共识；缺少 issue、讨论或用户反馈。
+    evidence_ids:
+    - ev-0da121c0a4dc9a62
+    - ev-bcf0c4fd8a501efa
+  - gate: model
+    status: insufficient
+    reason: 开源仓库无定价页与付费记录，钱可能来自个人自用、课程教学或后续商业封装，属判断而非已验证事实；缺少买方与单位经济的公开证据。
+    evidence_ids:
+    - ev-0da121c0a4dc9a62
+  - gate: truth
+    status: insufficient
+    reason: 仓库声称支持回测、多空委员会与 Alpaca 模拟/实盘下单，但缺少可复现的部署文档、实测结果与人工确认仓位的安全边界说明，交付确定性尚未核验。
+    evidence_ids:
+    - ev-0da121c0a4dc9a62
+    - ev-8ac55edb686b68db
+  next_validation: 追踪该仓库的 README、issue 与 discussion，确认是否有用户公开报告实际部署、回测结果或替代旧流程的具体场景。
+  market: ''
+  job: 个人量化交易者或金融专业学生，在笔记本上处理行情与策略想法时，需要把多空观点、回测脚本和 Alpaca 模拟/实盘下单串成一条可复现的决策流程，并留下可回看的交易决策日志。
+  job_en: An individual quant trader or finance student working on a laptop with market data and strategy
+    ideas needs to chain bull/bear views, backtest scripts and Alpaca paper/live orders into one reproducible
+    decision flow, leaving a reviewable trading decision log.
+  pain: 公开材料显示该仓库把 Vibe-Trading、TradingAgents、OpenAI Agents SDK 与 Alpaca 串成一条链路，说明旧做法需要用户自己拼装回测脚本、多空论证与下单接口；不解决的代价是决策依据散落、难以复现和复盘。这是从产品结构推出的痛点，尚无用户抱怨或案例佐证。
+  pain_en: The repo chains Vibe-Trading, TradingAgents, OpenAI Agents SDK and Alpaca, implying the old
+    path requires users to hand-assemble backtest scripts, bull/bear arguments and order APIs; the cost
+    is scattered, hard-to-reproduce decision rationale. This pain is inferred from product structure,
+    not from user complaints or cases.
+  current_alternative: 公开材料未直接描述旧做法；从仓库定位推断，替代方式是用户自行编写回测脚本、手动整理多空观点，并在 Alpaca 网页或 API 上单独下单，或直接使用 TradingAgents
+    等单一代理项目。
+  current_alternative_en: Public materials do not describe the old workflow directly; inferred alternatives
+    are hand-written backtest scripts, manually compiled bull/bear notes, ordering separately via Alpaca
+    web/API, or using a single agent project such as TradingAgents.
+  usage_reason: 推断：相较手动拼脚本与分散下单，该仓库把多空委员会投票、回测与 Alpaca 模拟/实盘下单放进同一流程并输出决策日志，减少用户在多个工具间搬运数据和手工记录理由的步骤，因此想快速验证策略的个人交易者或学生会在学习或试跑阶段选择它。
+  usage_reason_en: 'Inference: versus hand-assembling scripts and scattered ordering, the repo puts bull/bear
+    committee voting, backtests and Alpaca paper/live orders in one flow with a decision log, cutting
+    the step of moving data and manually recording rationale across tools; individual traders or students
+    testing strategies would pick it at the learning or trial stage.'

@@ -174,3 +174,47 @@
     manual clicking, Hermes turns speech directly into actions on local apps, files and Chrome executed
     in a sandbox, removing step-by-step manual work; Windows users needing hands-free operation or remote
     dispatch to their machine would choose it.'
+- id: req-full-dictator-win-2026-12-17
+  project_slug: dictator-win
+  level: full
+  reviewed_at: '2026-12-17T02:56:49Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图用语音指令驱动本地应用、文件与 Chrome 操作，但公开证据只有同名实体（希腊神、Hermès 商店、Nous Research 的 Hermes Agent）与一条无结果的市场检索，没有任何用户痛点、旧替代行为或不采用的后果，连需求与痛点都写不出来。
+    evidence_ids:
+    - ev-a1eb622ab07ad7ca
+    - ev-828e40b747238c42
+    - ev-6c465d0d9c329e20
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 dictator-win 项目自身的公开仓库与文档（README、issue、discussion、发布说明），确认其真实产品页面、用户反馈与部署方式，替换当前仅命中同名实体的证据。
+  market: ''
+  job: Windows 桌面用户（含开发者）在需要跨本地应用、文件与 Chrome 完成多步操作时，用语音说出指令，由 Hermes 代为执行并保留关键步骤确认，也可经 Telegram 远程下发任务。
+  job_en: Windows desktop users (including developers) who need multi-step actions across local apps,
+    files and Chrome speak instructions to Hermes, which executes them with confirmation on key steps,
+    and can also dispatch tasks remotely via Telegram.
+  pain: 公开材料未记录任何用户痛点：没有用户抱怨、issue、评价或案例说明手工点击、切换应用或远程操作具体带来什么代价、发生频率与后果；摘要中的“仍需确认关键步骤”只是产品描述，不是痛点证据。
+  pain_en: 'Public materials record no user pain: no complaints, issues, reviews or cases show the cost,
+    frequency or consequence of manual clicking, app switching or remote operation. The summary''s ''key
+    steps still need confirmation'' is a product description, not pain evidence.'
+  current_alternative: 公开材料未说明用户目前如何完成这类桌面操作，也未说明它实际替代了什么旧做法（如手动操作、宏脚本、其他桌面自动化或远程桌面工具）。
+  current_alternative_en: Public materials do not show how users currently perform these desktop actions
+    or what old approach it replaces (manual operation, macro scripts, other desktop automation, or remote
+    desktop tools).
+  usage_reason: 无法给出因果解释：现有证据中没有用户反馈或案例说明相较旧做法减少了哪一步负担或改善了哪项可核对结果，因此无法判断哪类用户会在什么情况下选择它。
+  usage_reason_en: 'No causal explanation can be given: no user feedback or case shows which step burden
+    is reduced or which checkable result improves versus the old approach, so it is unknown which users
+    would choose it and when.'

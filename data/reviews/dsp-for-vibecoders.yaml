@@ -40,3 +40,46 @@
   usage_reason_en: 'Inference: the manual organizes real-time audio engineering constraints into guidance
     an agent can follow, letting developers check agent output directly instead of consulting textbooks
     and fixing errors line by line, so audio plugin developers would choose it early on.'
+- id: req-full-dsp-for-vibecoders-2026-12-17
+  project_slug: dsp-for-vibecoders
+  level: full
+  reviewed_at: '2026-12-17T02:56:56Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决用编码代理写实时音频软件时缺少领域约束、产出代码难运行的问题，痛点具体且交付物明确。
+    evidence_ids:
+    - ev-dba503cbc9b96586
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星标与分叉，缺少读者反馈或采用案例，无法判断手册是否被实际用于开发流程。
+    evidence_ids:
+    - ev-dba503cbc9b96586
+  - gate: model
+    status: insufficient
+    reason: 开源手册未披露定价或付费路径，买方与收费方式尚不明确。
+    evidence_ids:
+    - ev-dba503cbc9b96586
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明手册示例是否经过实测、覆盖哪些实时音频场景，交付效果缺少公开依据。
+    evidence_ids:
+    - ev-dba503cbc9b96586
+  next_validation: 收集该仓库的 issue 与讨论，确认手册示例是否可复现及读者实际使用反馈。
+  market: ''
+  job: 音频开发者用 AI 编码代理写实时音频软件时，需要处理数字信号处理与实时约束，让代理产出的代码能真正运行。
+  job_en: Audio developers using AI coding agents to write real-time audio software need to handle DSP
+    and real-time constraints so the agent's code actually runs.
+  pain: 通用编码代理不了解实时音频的延迟与数值精度要求，容易产出无法运行或音质有问题的代码；公开材料只给出手册定位，未提供读者抱怨或实测结果。
+  pain_en: Generic coding agents do not know real-time audio latency and numerical precision requirements,
+    and tend to produce code that fails to run or sounds wrong; public material gives only the manual's
+    positioning, with no reader complaints or measured results.
+  current_alternative: 现有做法是开发者自己查阅数字信号处理教材与文档，再逐条纠正代理产出的代码。
+  current_alternative_en: The current approach is for developers to consult DSP textbooks and documentation
+    themselves, then correct the agent's code line by line.
+  usage_reason: 推断：手册把实时音频的工程约束整理成代理可遵循的说明，开发者可直接据此检查代理产出，省去自行翻教材再逐条纠错的一步，因此写音频插件的开发者会在起步阶段选择它。
+  usage_reason_en: 'Inference: the manual organizes real-time audio engineering constraints into guidance
+    an agent can follow, letting developers check agent output directly instead of consulting textbooks
+    and fixing errors line by line, so audio plugin developers would choose it early on.'

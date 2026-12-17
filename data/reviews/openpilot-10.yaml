@@ -135,3 +135,49 @@
   usage_reason_en: 'Inference: by running openpilot on aftermarket comma.ai hardware, owners of compatible
     cars directly gain adaptive cruise control and lane centering, avoiding the cost of a new car or factory
     option packages; 30,000 users and over 400 million miles driven support sustained use.'
+- id: req-full-openpilot-10-2026-12-17
+  project_slug: openpilot-10
+  level: full
+  reviewed_at: '2026-12-17T02:59:00Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决长途和通勤驾驶中持续控制转向与加减速的疲劳问题，旧车或非标配车型缺少可用辅助驾驶，后装方案有明确替代价值。
+    evidence_ids:
+    - ev-9a8b5f47137715bd
+    - ev-e4fc528d2e1dc17d
+  - gate: consensus
+    status: supported
+    reason: 已有 3 万用户、4.02 亿英里行驶记录和 325 款以上兼容车型，说明车主已实际采用并持续使用，而非仅关注。
+    evidence_ids:
+    - ev-96c41342b1025cef
+    - ev-8807d0d1cc75b6d7
+  - gate: model
+    status: insufficient
+    reason: 开源软件本身不直接收费，收入可能来自后装硬件销售，但候选材料未披露硬件定价、毛利或付费转化，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-96c41342b1025cef
+    - ev-f86763a591869a02
+  - gate: truth
+    status: challenged
+    reason: 辅助驾驶涉及安全与人工接管边界，候选材料未说明 1.0 版本的安全限制、责任归属和监管合规情况。
+    evidence_ids:
+    - ev-e4fc528d2e1dc17d
+    - ev-96c41342b1025cef
+  next_validation: 收集 comma.ai 官方商店的硬件定价页与 openpilot 1.0 发布说明，核验后装硬件价格、兼容车型范围及安全限制。
+  market: ''
+  job: 车主在长途或通勤驾驶中，处理车辆转向与加减速控制，以完成辅助驾驶任务。
+  job_en: Car owners handling steering and acceleration/deceleration control during long-distance or commuting
+    drives to complete assisted-driving tasks.
+  pain: 长途和通勤驾驶中持续控制转向与加减速带来疲劳，而许多旧车或非标配车型没有可用的高级辅助驾驶功能。
+  pain_en: Sustained steering and acceleration/deceleration control during long drives and commutes causes
+    fatigue, while many older or non-equipped vehicles lack usable advanced driver-assistance features.
+  current_alternative: 依赖车辆原厂辅助驾驶、人工驾驶，或购买带辅助驾驶的新车。
+  current_alternative_en: Relying on factory driver assistance, manual driving, or buying a new car with
+    driver assistance.
+  usage_reason: 推断：车主通过后装 comma.ai 硬件运行 openpilot，在兼容车型上直接获得自适应巡航和车道居中，省去换车或加装原厂选装包的成本；已有 3 万用户和 4 亿英里行驶记录支持其被持续使用。
+  usage_reason_en: 'Inference: by running openpilot on aftermarket comma.ai hardware, owners of compatible
+    cars directly gain adaptive cruise control and lane centering, avoiding the cost of a new car or factory
+    option packages; 30,000 users and over 400 million miles driven support sustained use.'

@@ -166,3 +166,52 @@
     name via MCP/CLI, automatically queries the registry and compares source hashes and release records,
     embedding verification before the agent pulls the dependency and removing the manual check step; AI
     engineers worried about typosquatted packages would choose it when an agent selects packages automatically.'
+- id: req-full-mekiki-2026-12-17
+  project_slug: mekiki
+  level: full
+  reviewed_at: '2026-12-17T02:58:18Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 agent 自动引入 OSS 依赖时包名可能被仿冒的问题，痛点是不核验即拉取会带来供应链投毒；公开说明给出输入包名、检索注册表、比对哈希与发布记录、输出报告的闭环，属工作流结构推理，尚无用户反馈佐证强度。
+    evidence_ids:
+    - ev-8dbcd498ca4941b5
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏从 129 增至 145 只说明开发者关注度上升，属规模与关注度证据；缺少 issue、discussion 或客户案例说明谁在何种场景实际部署并持续使用。
+    evidence_ids:
+    - ev-8dbcd498ca4941b5
+    - ev-b8f6f1a8aa351b78
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或单位经济；作为开源 MCP/CLI，钱可能来自企业安全采购或托管服务，这是判断而非已验证事实，存在仅靠关注度而无付费路径的风险。
+    evidence_ids:
+    - ev-8dbcd498ca4941b5
+  - gate: truth
+    status: insufficient
+    reason: 产品定位为只读核验并输出报告供用户决定，人工边界清晰；但缺少可复现的公开实测或部署文档证明比对结果稳定、误报可控。
+    evidence_ids:
+    - ev-8dbcd498ca4941b5
+  next_validation: 追踪 mekiki 仓库的 issue、discussion 与 README 部署文档，确认是否有团队在 agent 依赖引入流程中实际接入并报告核验结果。
+  market: ''
+  job: AI 工程师或全栈开发者在 agent 工作流中准备引入一个 OSS 依赖前，把待安装的包名交给 mekiki，检索注册表并比对源码哈希与发布记录，得到核验报告后再决定是否拉取。
+  job_en: An AI engineer or full-stack developer about to add an OSS dependency inside an agent workflow
+    hands the candidate package name to mekiki, which queries the registry and compares source hashes
+    and release records, producing a verification report before the package is pulled.
+  pain: agent 生成的包名可能并不存在或与真实包仅差一两个字符，直接安装会拉入仿冒包（slopsquatting），后果是供应链投毒与凭据泄露；公开材料只给出产品说明，痛点强度属工作流结构推理。
+  pain_en: Agent-generated package names may not exist or may differ from a real package by one or two
+    characters, so installing directly can pull in a typosquatted/slopsquatted package, risking supply-chain
+    compromise and credential leakage; public material only documents the product, so pain intensity is
+    a workflow-structure inference.
+  current_alternative: 当前替代是人工在 npm/PyPI 等注册表页面核对包名、下载量与仓库链接，或依赖 lockfile 与既有 SCA 工具；这些步骤在 agent 自动拉取依赖的循环里往往被跳过。
+  current_alternative_en: Today users manually check the registry page for name, download counts and repo
+    link, or rely on lockfiles and existing SCA tooling; inside an agent loop that auto-pulls dependencies
+    these steps are typically skipped.
+  usage_reason: 推断：相较人工翻注册表，mekiki 以 MCP/CLI 形式在拉取前自动完成注册表检索与哈希、发布记录比对并输出报告，省去开发者逐个包手工核对这一步，因此会在 agent
+    自主选包、包名由模型生成的情况下被选用。
+  usage_reason_en: 'Inference: versus manually browsing the registry, mekiki runs registry lookup plus
+    hash and release-record comparison automatically before the pull and returns a report, removing the
+    per-package manual check; developers would pick it when an agent selects packages and the names are
+    model-generated.'

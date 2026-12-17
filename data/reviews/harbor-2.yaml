@@ -84,3 +84,46 @@
   usage_reason: 由于没有任何产品文档、用户反馈或客户案例，无法说明用户为何会选择 harbor；现有证据与编码代理产品无关。
   usage_reason_en: With no product documentation, user feedback, or customer cases, there is no basis
     to explain why users would choose harbor; the available evidence is unrelated to coding-agent products.
+- id: req-full-harbor-2-2026-12-17
+  project_slug: harbor-2
+  level: full
+  reviewed_at: '2026-12-17T02:57:27Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 候选称其解决编码代理跨会话失忆与越界修改，但所引证据均为港口词条与五金零售商页面，无任何产品说明或用户痛点材料，需求与痛点无法从公开事实还原。
+    evidence_ids:
+    - ev-119acac661acfcdd
+    - ev-2692b3cc759f1010
+    - ev-9d8fac8cec3f5e68
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 定位 harbor 的官方仓库或官网文档，收集其记忆保存范围、防护栏拦截规则与代理操作示例的公开说明。
+  market: ''
+  job: 开发团队在编码代理跨会话修改代码时，保存项目上下文并限制代理可执行的操作，避免每次重新交代背景和越界改动。
+  job_en: Development teams retain project context and constrain what a coding agent may do across sessions,
+    avoiding repeated briefings and out-of-scope edits.
+  pain: 公开证据未提供任何关于编码代理失忆或越界修改的用户反馈、issue 或案例；现有材料只涉及港口、词典释义和五金零售商，无法支持该痛点存在。
+  pain_en: No public evidence shows user complaints, issues, or cases about coding-agent amnesia or out-of-scope
+    edits; the collected material covers harbors, dictionary definitions, and a tool retailer, so the
+    pain cannot be supported.
+  current_alternative: 公开材料未记录开发者当前的替代做法（如每次重贴项目说明或人工审查代理改动），该描述仅来自候选摘要，无证据支撑。
+  current_alternative_en: Public material records no current workaround such as re-pasting project instructions
+    or manually reviewing agent edits; that description comes only from the candidate summary without
+    evidence.
+  usage_reason: 无法判断：没有 harbor 的产品文档、仓库或用户反馈说明它如何保存上下文或拦截操作，因此无法说明相较旧做法减少了哪一步负担。
+  usage_reason_en: 'Cannot be assessed: no harbor documentation, repository, or user feedback describes
+    how it retains context or blocks actions, so no reduction of effort versus the old approach can be
+    stated.'

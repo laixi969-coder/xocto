@@ -91,3 +91,53 @@
   usage_reason_en: 'Inference: Meeting-Me transcribes and translates bilingually on-device during the
     meeting, removing the steps of uploading audio and organizing recordings afterwards, which appeals
     to participants who cannot share audio externally yet hold frequent cross-language meetings.'
+- id: req-full-meeting-me-2026-12-17
+  project_slug: meeting-me
+  level: full
+  reviewed_at: '2026-12-17T02:58:14Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决跨语言会议中实时听懂发言并留存转写的需求，痛点具体：跟不上发言直接影响沟通决策，会后补听录音耗时。旧做法是云端会议助手、付费同传或会后人工整理。产品以本地实时双语翻译、GPU
+      转写与即时问答形成输入—动作—交付闭环，属工作流结构推理，尚无用户采用证据。
+    evidence_ids:
+    - ev-61980b5f6add997b
+    - ev-702b3696cb31d216
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 47 增至 59，仅属关注度信号，不能证明场景被认可或持续使用；公开材料缺少用户反馈、issue 讨论或采用案例，无法判断共识卡在感知、场景还是利益环节。
+    evidence_ids:
+    - ev-61980b5f6add997b
+    - ev-702b3696cb31d216
+  - gate: model
+    status: insufficient
+    reason: 项目以开源免费、Cluely 免费替代定位发布，未披露定价或付费路径；钱可能来自个人订阅、企业本地部署支持或捐赠，这是判断而非已验证事实，存在仅靠关注度而无付费路径的风险。
+    evidence_ids:
+    - ev-61980b5f6add997b
+  - gate: truth
+    status: insufficient
+    reason: 实时翻译与转写的准确度、延迟、GPU 依赖及人工确认边界，公开材料只有功能描述，没有可核对的实测结果或部署文档，承诺能否确定性交付尚未得到验证。
+    evidence_ids:
+    - ev-61980b5f6add997b
+    - ev-f5ee23e436d9f121
+  next_validation: 收集 Meeting-Me 仓库的 issue、discussion 与发布说明，核验本地转写与实时翻译的实测延迟、准确度及部署文档。
+  market: ''
+  job: 跨语言会议的参会者在会议进行中打开 Meeting-Me，让它接收会议音频，实时获得双语译文与转写，并可就讨论内容即时提问、检索本地资料或联网查证，以跟上发言并当场做出回应。
+  job_en: Participants in cross-language meetings run Meeting-Me during the call so it captures the meeting
+    audio, delivers real-time bilingual translation and transcription, and lets them ask questions about
+    the discussion with local retrieval or live web search, so they can follow the speech and respond
+    on the spot.
+  pain: 跨语言会议中听不懂或跟不上发言会直接拖慢沟通与决策；会后补听录音、人工整理笔记又耗时，且云端会议助手需要把音频上传并支付订阅费。
+  pain_en: Failing to follow speech in a cross-language meeting directly slows communication and decisions;
+    reviewing recordings and manually organizing notes afterwards is time-consuming, and cloud meeting
+    assistants require uploading audio and paying subscriptions.
+  current_alternative: 使用云端会议助手或付费同传服务，或会后人工整理录音与笔记。
+  current_alternative_en: Cloud meeting assistants or paid simultaneous interpretation services, or manually
+    organizing recordings and notes after the meeting.
+  usage_reason: 推断：相较云端助手需先上传音频、会后才能整理，Meeting-Me 在会议进行中于本机完成转写与双语翻译，省去上传音频和会后补听录音这两步，因此对音频不便外传、又常开跨语言会议的参会者更有吸引力。
+  usage_reason_en: 'Inference: unlike cloud assistants that require uploading audio and only organize
+    notes afterwards, Meeting-Me transcribes and translates bilingually on-device during the meeting,
+    removing the upload step and the post-meeting recording review, which appeals to participants who
+    cannot share audio externally yet hold frequent cross-language meetings.'

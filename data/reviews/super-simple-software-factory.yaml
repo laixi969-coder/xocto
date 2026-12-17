@@ -838,3 +838,43 @@
   usage_reason_en: 'Inference: versus manual step-by-step prompting, deterministic Python owns the graph
     and bounds coding agents as nodes, so the same task can be re-run in fixed order with failures attributable
     to a step; developers repeating similar agent tasks in a repo would choose it for that.'
+- id: req-full-super-simple-software-factory-2026-12-17
+  project_slug: super-simple-software-factory
+  level: full
+  reviewed_at: '2026-12-17T03:00:15Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决在已有仓库中把编码代理调用顺序固定为可重复流程的任务，但公开材料只有产品机制描述，未说明用户当前如何绕过、痛点强度与不采用的后果，无法判断需求是否刚性。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该项目的公开仓库 README、issue 与 discussion，确认是否有开发者在具体仓库中部署该工作流、替代了哪种手工串联代理的做法。
+  market: ''
+  job: 开发者在已有代码仓库中，需要把编码代理的调用顺序固定下来时使用它：由确定性 Python 掌管流程编排，编码代理作为受约束节点执行具体步骤，产出可重复运行的代理加代码工作流。
+  job_en: 'Developers working in an existing repository use it to fix the call order of coding agents:
+    deterministic Python owns the orchestration graph while coding agents act as bounded nodes, producing
+    a repeatable agents-plus-code workflow.'
+  pain: 公开材料只给出产品机制（确定性编排、代理受约束），未说明用户当前在仓库里手动串联代理时具体卡在哪一步、出错频率或不采用的代价；产品能力不能当作痛点证据。
+  pain_en: Public materials only describe the mechanism (deterministic orchestration, bounded agents)
+    and do not show which step users get stuck on when chaining agents manually, how often it fails, or
+    the cost of not solving it; product capability is not pain evidence.
+  current_alternative: 公开材料未说明用户目前如何完成这项工作：是手写脚本、在 IDE 里逐次提示代理，还是使用现成的代理编排框架，均无记录。
+  current_alternative_en: 'Public materials do not show how users do this job today: hand-written scripts,
+    repeated prompting inside an IDE, or existing agent orchestration frameworks are all unrecorded.'
+  usage_reason: 推断：若用户已在仓库中反复调用编码代理，确定性 Python 图可减少每次手工重排步骤与结果漂移；但公开材料未给出任何用户选择它的动机或案例，因此该理由仅为结构推断。
+  usage_reason_en: 'Inference: if users already call coding agents repeatedly in a repo, a deterministic
+    Python graph could cut manual re-sequencing and result drift; but no public user motivation or case
+    exists, so this remains structural inference.'

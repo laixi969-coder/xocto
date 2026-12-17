@@ -130,3 +130,53 @@
     fixed audit flow over the site data the user supplies and emit a structured diagnosis, removing the
     manual cross-checking and report assembly step, so independent site owners or small teams without
     dedicated SEO staff are more likely to pick it when traffic drops.'
+- id: req-full-seo-skills-2026-12-17
+  project_slug: seo-skills
+  level: full
+  reviewed_at: '2026-12-17T02:59:59Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是流量下跌时逐页排查 Search Console 索引丢失与关键词诊断的需求，痛点是重复手工比对且漏检代价高；公开仓库说明已把审计、索引检查与关键词研究封装为可导入 Claude
+      的技能包，输入站点数据即可输出结构化诊断。此为工作流结构推理，尚无用户抱怨或案例佐证痛点强度。
+    evidence_ids:
+    - ev-a5da2e315115c70c
+    - ev-40f105e188f3340e
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从 192 升至 285 后回落至 283，说明开发者社区持续关注该技能包；但收藏只反映关注度，公开材料没有 issue、讨论或用户反馈说明目标 SEO 人员是否实际部署并重复使用。
+    evidence_ids:
+    - ev-a5da2e315115c70c
+    - ev-84598ab70b388a17
+    - ev-a0c6efd109f1c070
+  - gate: model
+    status: insufficient
+    reason: 仓库为开源技能包，仅提及可选接入 Ryze AI，未公开定价、付费主体或单位经济；可能的付费方是使用 Ryze AI 的 SEO 团队或独立站长，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-40f105e188f3340e
+  - gate: truth
+    status: insufficient
+    reason: 公开材料只有一句话产品描述与收藏数，缺少技能包文档、可复现的审计输出样例与人工复核边界说明，无法确认诊断结论能否稳定交付、错误索引判断由谁兜底。
+    evidence_ids:
+    - ev-4402e6a4724f31a5
+  next_validation: 追踪该仓库的 README、issue 与 discussion，确认技能包的实际输入输出样例、用户报告的部署场景与审计结论准确度反馈。
+  market: ''
+  job: SEO 专员或独立站长在站点自然流量异常下跌时，导出 Search Console 的索引与查询数据，逐页排查索引丢失、定位技术根因并做关键词诊断，最终形成可执行的修复清单。
+  job_en: An SEO specialist or independent site owner whose organic traffic has dropped exports Search
+    Console indexing and query data, page by page, to locate lost indexing and technical root causes and
+    produce an actionable fix list.
+  pain: 流量下跌时排查是重复且易漏的手工活：要在 Search Console 多个报表间切换、逐页比对索引状态与查询变化，再凭经验判断根因；漏掉一个索引问题就可能让整站流量持续下滑。公开材料只给出产品能力，痛点强度属工作流结构推理。
+  pain_en: 'Drop triage is repetitive and error-prone manual work: switching across Search Console reports,
+    comparing indexing status and query shifts page by page, then judging root cause by experience; one
+    missed indexing issue can keep site traffic falling. Public materials only show product capability,
+    so pain intensity is a workflow-structure inference.'
+  current_alternative: SEO 人员目前靠 Search Console 原生报表手工筛选、Excel 导出比对、第三方 SEO 工具（如 Ahrefs/Semrush 类）以及把排查步骤写成自己的提示词或检查清单。
+  current_alternative_en: SEO staff currently filter Search Console reports by hand, compare Excel exports,
+    use third-party SEO tools, and keep their own prompt templates or checklists for the triage steps.
+  usage_reason: 推断：相较手工逐页翻报表，技能包把审计、索引检查与关键词研究固化为 Claude 可执行的固定流程，用户只需喂入站点数据即可得到结构化诊断，省去自行设计排查步骤和跨报表比对的那一步；因此流量异常、需要快速定位根因的站长或小团队会优先尝试它。
+  usage_reason_en: 'Inference: versus manually paging through reports, the skill pack fixes audit, indexing
+    check and keyword research into a repeatable Claude workflow, so users feed site data and get a structured
+    diagnosis, removing the step of designing the triage procedure and cross-report comparison; site owners
+    or small teams facing a traffic drop would try it first.'

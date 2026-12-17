@@ -40,3 +40,50 @@
   usage_reason_en: 'Inference: if Doctario can extract charge items from treatment records and insurance
     materials and check bills, clinics could reduce manual entry and item-by-item checking, so private
     clinic billing staff would consider it; the steps actually reduced remain to be verified.'
+- id: req-full-munichs-doctario-raises-915k-to-simplify-private-medical-bil-2026-12-17
+  project_slug: munichs-doctario-raises-915k-to-simplify-private-medical-bil
+  level: full
+  reviewed_at: '2026-12-17T02:58:32Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决私人医疗账单中整理诊疗记录、匹配收费项目与核对保险材料的需求，痛点是人工逐项核对易漏错且占用诊所行政时间；旧流程为账单人员或外部服务商手工处理。此为基于产品说明与账单工作流的结构推理，非用户采用证据。
+    evidence_ids:
+    - ev-202665aa1e8dd7a5
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料仅有融资消息，没有诊所客户案例、账单人员使用反馈或采用数据，无法确认其已进入实际账单工作流；融资只说明关注度，不构成持续采用证据。
+    evidence_ids:
+    - ev-202665aa1e8dd7a5
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、收费方式或付费客户数据；买方可能是私人诊所或外部账单服务商，这是推断而非已验证事实，融资叙事不能替代付费路径。
+    evidence_ids:
+    - ev-202665aa1e8dd7a5
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明 AI 如何核对收费项目与保险规则、人工审核边界及账单错误责任归属，交付确定性无法核对；融资消息本身不证明承诺可确定交付。
+    evidence_ids:
+    - ev-202665aa1e8dd7a5
+  next_validation: 追踪 Doctario 官网产品页与定价页，以及公开的诊所客户案例或部署文档，核验账单生成流程、人工审核步骤、收费方式与交付结果。
+  market: ''
+  job: 私人医疗诊所的账单人员在患者就诊后，把诊疗记录、收费项目和保险材料整理成一份可提交的私人医疗账单，并逐项核对收费与保险覆盖是否一致。
+  job_en: After a patient visit, billing staff at private clinics turn treatment records, charge items,
+    and insurance materials into a submittable private medical bill and check each item against insurance
+    coverage.
+  pain: 私人医疗账单要把诊疗记录、收费项目和保险规则逐条对应，人工整理与核对容易漏项或错项，并占用诊所大量行政时间；公开材料只支持“私人医疗账单复杂、需简化”这一层，具体痛点强度未被量化。
+  pain_en: Private medical bills require matching treatment records, charge items, and insurance rules
+    line by line; manual organization and checking can miss or misstate items and consume clinic administrative
+    time. Public material supports only that private billing is complex and needs simplifying; pain intensity
+    is not quantified.
+  current_alternative: 诊所通常由内部账单人员或外部账单服务商手工整理诊疗记录、录入收费项目、核对保险材料后再生成账单。
+  current_alternative_en: Clinics typically rely on in-house billing staff or external billing services
+    to manually organize treatment records, enter charge items, check insurance materials, and then generate
+    bills.
+  usage_reason: 推断：若 Doctario 能从诊疗记录与保险材料中自动提取收费项目并核对账单，账单人员可省去逐条手工录入和逐项比对这一步，因此处理私人医疗账单的诊所账单人员会在就诊后集中出账时选择它；实际减少哪些步骤尚无公开证据。
+  usage_reason_en: 'Inference: if Doctario can extract charge items from treatment records and insurance
+    materials and check bills automatically, billing staff could skip line-by-line manual entry and item-by-item
+    comparison, so clinic billing staff handling private bills would choose it when batching post-visit
+    billing; which steps are actually reduced is not publicly evidenced.'

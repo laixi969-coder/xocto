@@ -40,3 +40,44 @@
   usage_reason_en: 'Inference: for Mac users who require data to stay on-device, local operation may reduce
     concerns about uploading files to the cloud, but the specific actions and deliverables are undisclosed,
     so the reason to choose it is not yet established.'
+- id: req-full-arden-2026-12-17
+  project_slug: arden
+  level: full
+  reviewed_at: '2026-12-17T02:55:51Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 公开材料仅称其为开源、本地优先的 Mac 个人代理，未说明处理何种材料、替代旧流程哪一步，也无用户痛点或绕过行为证据，需求与痛点均无法识别。
+    evidence_ids:
+    - ev-4df87288a10f81c2
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Arden 仓库的 README 与发布说明，确认其接收的材料类型、执行动作与交付结果，并核对是否存在真实用户 issue 或 discussion。
+  market: ''
+  job: Mac 用户在日常电脑操作中，希望让一个本地运行的代理读取本机文件并代为执行任务，同时要求数据不离开本机。
+  job_en: Mac users doing everyday computer work want a locally running agent to read files on their machine
+    and carry out tasks while keeping data on-device.
+  pain: 公开材料只给出“开源、本地优先的个人代理”这一句定位，未说明它处理哪类文件、替代旧流程中的哪一步，也未出现用户抱怨或绕过行为，因此痛点无法从证据中识别。
+  pain_en: Public materials offer only the positioning 'open-source, local-first personal agent' and do
+    not say which files it handles or which step of an existing workflow it replaces; no user complaints
+    or workarounds appear, so the pain cannot be identified from evidence.
+  current_alternative: 公开材料未描述任何现有替代方式；按任务结构推断，用户目前可能用云端通用助手或 Mac 自带工具处理本机任务，但 Arden 具体替代其中哪一步没有证据。
+  current_alternative_en: Public materials describe no existing alternative; by task structure one can
+    infer users currently rely on cloud general assistants or built-in Mac tools, but which step Arden
+    replaces has no evidence.
+  usage_reason: 推断：若数据必须留在本机，本地运行可减少上传文件的顾虑，但产品接收什么材料、执行什么动作、交付什么结果均未披露，选择理由尚无法成立。
+  usage_reason_en: 'Inference: if data must stay on-device, local operation could reduce concerns about
+    uploading files, but what materials it accepts, what actions it performs and what it delivers are
+    undisclosed, so the reason to choose it is not yet established.'

@@ -41,3 +41,50 @@
     them, and routes approvals, reducing the burden of line-by-line checking and manual categorization;
     therefore finance teams needing verifiable spend results would choose it for reimbursement and spend
     management.'
+- id: req-full-ramps-valuation-nearly-doubles-in-6-months-with-3b-raise-2026-12-17
+  project_slug: ramps-valuation-nearly-doubles-in-6-months-with-3b-raise
+  level: full
+  reviewed_at: '2026-12-17T02:59:27Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决财务团队处理票据、归类费用与走审批的旧任务，手工核对耗时易错；Ramp 官方说明覆盖公司卡、费用管理、账单支付与供应商管理，交付闭环可确定，属工作流结构推理。
+    evidence_ids:
+    - ev-aac3b20c207f2dcd
+    - ev-e7932e772b4d10f9
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有产品定位与融资估值叙事，未给出客户采用、留存或复购数据；融资与估值属关注度证据，不能证明持续使用。
+    evidence_ids:
+    - ev-e7932e772b4d10f9
+  - gate: model
+    status: insufficient
+    reason: 买方可能是企业财务部门，但公开材料未披露定价页或付费路径，收入模式属判断而非已验证事实。
+    evidence_ids:
+    - ev-aac3b20c207f2dcd
+  - gate: truth
+    status: insufficient
+    reason: 官方说明只给出平台功能范围，AI 工具的具体动作与交付结果未在材料中说明，确定性交付仍缺公开核验。
+    evidence_ids:
+    - ev-aac3b20c207f2dcd
+    - ev-e7932e772b4d10f9
+  next_validation: 收集 Ramp 官方定价页或公开客户案例，核验其 AI 工具的具体动作、交付结果与付费方式。
+  market: ''
+  job: 企业财务团队在月度报销、支出审批与应付账款处理时，把发票、收据和交易记录交给平台，完成费用归类、审批流转与支出管理，拿到可核对的财务运营结果。
+  job_en: Corporate finance teams, during monthly reimbursement, spend approval, and accounts payable,
+    hand invoices, receipts, and transaction records to the platform to complete expense categorization,
+    approval routing, and spend management, ending with verifiable financial operations results.
+  pain: 公开材料显示 Ramp 定位为自动化财务运营与应付账款流程；据此推断，旧流程中财务人员需逐笔核对票据、手工归类费用并推动审批，耗时且易错，支出结果难以核对。
+  pain_en: Public materials position Ramp as automating finance operations and accounts payable; by inference,
+    the old process requires finance staff to check receipts line by line, categorize expenses manually,
+    and push approvals, which is time-consuming, error-prone, and hard to reconcile.
+  current_alternative: 旧做法是财务人员用表格与邮件逐笔核对票据、手工归类费用并推动审批流转，或使用传统报销与费用管理软件。
+  current_alternative_en: The old approach is finance staff checking receipts one by one in spreadsheets
+    and email, categorizing manually, and pushing approvals, or using traditional expense management software.
+  usage_reason: 推断：Ramp 把公司卡交易、票据与账单支付集中到同一平台并自动归类、流转审批，减少财务人员逐笔核对与手工归类这一步负担，因此需要可核对支出结果的企业财务团队会在报销与支出管理时选择它。
+  usage_reason_en: 'Inference: Ramp centralizes corporate card transactions, receipts, and bill payments
+    in one platform and automates categorization and approval routing, removing the line-by-line checking
+    and manual categorization step; finance teams needing verifiable spend results would therefore choose
+    it for reimbursement and spend management.'

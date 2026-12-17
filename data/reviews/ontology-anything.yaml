@@ -163,3 +163,52 @@
     mixed-format inputs into one schema-constrained extraction pipeline and emits file-and-page provenance
     in the output, removing the format-adaptation and provenance-tagging steps, so a data engineer needing
     an auditable graph with a fixed schema and heterogeneous documents is more likely to choose it.'
+- id: req-full-ontology-anything-2026-12-17
+  project_slug: ontology-anything
+  level: full
+  reviewed_at: '2026-12-17T02:58:53Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决把混杂格式企业文档按 schema 抽成可回溯本体图的需求，痛点在于逐格式解析、schema 合规人工抽查与来源追溯缺失；公开说明给出输入—抽取—带来源交付的闭环，属工作流结构推理，尚无用户抱怨或案例佐证强度。
+    evidence_ids:
+    - ev-63164923f9c952d1
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏从 443 增至 1,091，说明开发者关注度上升，但收藏与关注不等于目标用户持续采用；公开材料无 issue、讨论或部署案例说明谁在何种场景使用。
+    evidence_ids:
+    - ev-63164923f9c952d1
+    - ev-32e0cc116b31021a
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、许可证或商业主体，付费方可能是企业数据团队或开源赞助，属判断而非事实；仅有开源仓库与关注度，无付费或采购记录。
+    evidence_ids:
+    - ev-63164923f9c952d1
+  - gate: truth
+    status: insufficient
+    reason: 产品自称输出“verified”本体且人工仍需校验 schema 合规，但公开材料无实测、基准或部署文档证明抽取准确率与来源追溯在真实文档上稳定成立。
+    evidence_ids:
+    - ev-63164923f9c952d1
+  next_validation: 追踪该仓库的 README、issue 与 discussion，确认是否有真实部署案例、schema 校验准确率或来源追溯的公开实测结果。
+  market: ''
+  job: 数据工程师或知识图谱构建者在需要把混杂格式的企业文档（PDF、Office、HWP、扫描件、音视频）接入知识图谱或检索系统时，用该 CLI/HTTP/gRPC 引擎按预定义 schema 抽取实体与关系，交付一张每个节点都能回溯到原始文件与页码的本体图。
+  job_en: A data engineer or knowledge-graph builder ingesting mixed-format enterprise documents (PDF,
+    Office, HWP, scans, audio, video) into a graph or retrieval system runs this CLI/HTTP/gRPC engine
+    to extract entities and relations against a predefined schema and deliver an ontology where every
+    node traces back to its source file and page.
+  pain: 公开材料只给出产品说明，未含用户抱怨；从任务结构推断，痛点是多格式文档抽取需逐格式写解析与抽取脚本、schema 合规靠人工抽查、图谱节点难以回溯原文导致审计与纠错成本高，且抽取结果不可复现时下游无法信任。
+  pain_en: Public materials contain only the product description, no user complaints; inferred from task
+    structure, the pain is that multi-format extraction requires per-format parsing and extraction scripts,
+    schema conformance is checked by manual sampling, and graph nodes are hard to trace to source text,
+    making audit and correction costly and untrustworthy when extraction is not reproducible.
+  current_alternative: 公开材料未说明用户现状；结构上常见替代是自写 Python 解析与 LLM 抽取脚本、通用文档解析/OCR 服务加人工建图，或直接用向量库做检索而不建本体。
+  current_alternative_en: Public materials do not describe current practice; structurally the common alternatives
+    are hand-written Python parsing and LLM extraction scripts, generic document-parsing/OCR services
+    plus manual graph building, or vector-store retrieval without any ontology.
+  usage_reason: 推断：相较自写脚本，它把多格式解析、按 schema 抽取、来源追溯和校验收敛到一个无状态 Rust 引擎，用户不必为每种格式维护解析链，也不必事后人工补来源字段；需要可审计、可复现图谱的团队在文档格式混杂且要求节点可回溯时会选择它。
+  usage_reason_en: 'Inference: versus hand-written scripts, it collapses multi-format parsing, schema-guided
+    extraction, provenance and validation into one stateless Rust engine, so users need not maintain a
+    parser per format or backfill source fields by hand; teams needing an auditable, reproducible graph
+    over mixed-format documents would choose it.'

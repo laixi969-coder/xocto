@@ -42,3 +42,50 @@
   usage_reason_en: 'Inference: if Goodfire can directly locate the internal parts of a model that drive
     specific outputs, labs can cut the trial-and-error of external testing, so safety teams would choose
     it during pre-release review; public material does not describe its method.'
+- id: req-full-goodfire-bags-200m-in-funding-to-help-frontier-labs-understa-2026-12-17
+  project_slug: goodfire-bags-200m-in-funding-to-help-frontier-labs-understa
+  level: full
+  reviewed_at: '2026-12-17T02:57:20Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决模型发布前难以观察和解释内部行为的问题，痛点在于安全审查缺少可定位的原因，旧做法是内部研究或红队测试；OpenAI 已聘请其参与模型理解工作，属结构推理加公开采用线索。
+    evidence_ids:
+    - ev-3fa3a0287e59b4a9
+    - ev-068334ac47d42537
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料仅显示 OpenAI 曾聘请其参与模型理解工作及融资事实，未见客户名单、采用规模或对分析结果的评价，强场景存在但共识证据不足。
+    evidence_ids:
+    - ev-068334ac47d42537
+    - ev-3bb5072c005b9704
+  - gate: model
+    status: insufficient
+    reason: 买方应为前沿模型实验室，但公开材料未披露定价、合同形式或是否按项目收费，付费路径属推断而非已验证事实。
+    evidence_ids:
+    - ev-3bb5072c005b9704
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明分析结果的可核对程度、人工确认边界与交付形式，无法判断承诺能否确定性交付。
+    evidence_ids:
+    - ev-3fa3a0287e59b4a9
+  next_validation: Goodfire 官方产品页或技术文档，需说明模型行为分析的具体流程、交付物与计价方式。
+  market: ''
+  job: 前沿模型实验室的安全与对齐团队在模型上线前，把待发布的模型交给可解释性团队，检查其在敏感场景下的行为是否符合预期，并定位、解释模型内部为何产生特定输出，以决定是否放行。
+  job_en: Before release, a frontier model lab's safety and alignment team hands its model to an interpretability
+    provider to inspect behavior in sensitive scenarios and explain why the model produces certain outputs,
+    in order to decide whether to ship.
+  pain: 模型内部行为无法直接观察，团队只能靠外部测试和红队结果反推原因，定位与修复成本高；这是从可解释性工作性质推出的结构判断，公开材料未给出用户抱怨。
+  pain_en: Internal model behavior is not directly observable, so teams can only infer causes from external
+    testing and red-team results, making localization and fixes costly. This is a structural inference
+    from the nature of interpretability work; public material contains no user complaints.
+  current_alternative: 实验室通常依靠内部可解释性研究团队、开源可解释性工具或外部红队测试来排查模型行为问题。
+  current_alternative_en: Labs typically rely on internal interpretability research teams, open-source
+    interpretability tools, or external red-team testing to investigate model behavior issues.
+  usage_reason: 推断：若 Goodfire 能直接定位驱动特定输出的模型内部结构，安全团队在发布前审查时就可减少靠外部测试反复猜测的排查步骤；OpenAI 已聘请其参与模型理解工作，说明这类外部可解释性服务会被前沿实验室选用，但具体方法与交付物未公开。
+  usage_reason_en: 'Inference: if Goodfire can directly locate the internal structures driving specific
+    outputs, safety teams can cut the trial-and-error of external testing during pre-release review. OpenAI
+    has hired it to help understand its models, indicating frontier labs do engage external interpretability
+    providers, though the method and deliverables are not public.'

@@ -171,3 +171,58 @@
     MCP/CLI lets an agent call B-rep modeling directly and export STEP/IGES, removing the need to deploy
     a heavy runtime and convert mesh output into solids; developers needing agent-generated editable solids
     would choose it for that reason.'
+- id: req-full-sculta-2026-12-17
+  project_slug: sculta
+  level: full
+  reviewed_at: '2026-12-17T02:59:59Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 AI 代理自动生成参数化 3D 实体模型的需求，痛点是旧做法依赖 headless Blender 或手动操作，代理难以直接驱动 B-rep 建模且需人工转 CAD；公开材料给出
+      MCP/CLI 与 STEP/IGES 导出闭环，属结构推理成立。
+    evidence_ids:
+    - ev-4826395d04125fff
+    - ev-a8ef36ea036619f1
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库与官网说明产品定位和导出能力，但未提供目标用户持续使用、部署案例或社区讨论证据；关注度不能替代采用共识。
+    evidence_ids:
+    - ev-4826395d04125fff
+    - ev-27f3ea6246e079ed
+  - gate: model
+    status: insufficient
+    reason: 公开材料未说明付费主体、定价或收入路径；开源引擎与在线工作台可能面向开发者或企业，但这是判断而非已验证事实，存在付费路径未核验的缺口。
+    evidence_ids:
+    - ev-a8ef36ea036619f1
+    - ev-27f3ea6246e079ed
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未提供可复现的 B-rep 建模精度、STEP/IGES 导出保真度或人工安全边界测试；交付能否确定性发生尚缺公开验证。
+    evidence_ids:
+    - ev-a8ef36ea036619f1
+    - ev-4826395d04125fff
+  next_validation: 追踪 Sculta 的 公开代码仓库 issue/discussion 与官网文档，查找可复现的 B-rep 建模及 STEP/IGES 导出实测或部署案例，以核验交付确定性与实际使用场景。
+  market: ''
+  job: AI 代理开发者或 3D 建模师在需要让代理自动生成可制造的参数化实体零件时，把建模指令通过 MCP 或 CLI 交给 Sculta，完成 B-rep 实体创建与修改，并导出 STEP/IGES
+    等可交付模型。
+  job_en: AI agent developers or 3D modelers who need an agent to automatically produce manufacturable
+    parametric solid parts send modeling instructions via MCP or CLI to Sculta, which creates and edits
+    B-rep solids and exports deliverable STEP/IGES models.
+  pain: 公开材料显示旧做法依赖 headless Blender 或手动操作 Blender，代理难以直接驱动参数化实体建模；不解决则代理只能输出网格或需人工转 CAD，增加手工步骤且难以保证可制造性。这是基于产品定位与旧替代的结构推理。
+  pain_en: Public materials indicate the old approach relies on headless Blender or manual Blender operation,
+    which agents cannot easily drive for parametric solid modeling; leaving it unsolved means agents output
+    meshes or require manual CAD conversion, adding manual steps and risking manufacturability. This is
+    structural inference from product positioning and the stated alternative.
+  current_alternative: 公开材料明确将 headless Blender 列为替代方案，并提到手动操作 Blender 或运行重型 headless 管道；用户也可能用网格生成工具再人工转
+    CAD。
+  current_alternative_en: Public materials explicitly name headless Blender as the alternative, along
+    with manual Blender operation or heavy headless pipelines; users may also use mesh generators and
+    manually convert to CAD.
+  usage_reason: 推断：相较 headless Blender，Sculta 以 1.2 MB 纯 Rust 引擎和 MCP/CLI 接口让代理直接调用 B-rep 建模动作，省去代理驱动重型
+    Blender 管道或人工转 CAD 的步骤，并直接导出 STEP/IGES；需要代理自动产出可制造实体模型的开发者会在该场景选择它。
+  usage_reason_en: 'Inference: compared with headless Blender, Sculta lets agents directly invoke B-rep
+    modeling actions through a 1.2 MB pure-Rust engine with MCP/CLI, removing the step of driving a heavy
+    Blender pipeline or manually converting to CAD, and exports STEP/IGES directly; developers needing
+    agents to produce manufacturable solid models would choose it in that scenario.'

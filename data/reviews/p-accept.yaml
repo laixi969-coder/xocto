@@ -126,3 +126,52 @@
     probability and positioning suggestion, removing the step of manually scanning past papers and repeatedly
     asking colleagues, so researchers deciding venue and contribution framing before a deadline would
     choose it.'
+- id: req-full-p-accept-2026-12-17
+  project_slug: p-accept
+  level: full
+  reviewed_at: '2026-12-17T02:59:08Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决投稿前判断论文相对位置与贡献段定位的需求，痛点是选错会议或表述含糊直接导致拒稿且周期以月计；公开仓库说明其以盲评锚定排名输出录用概率与改写建议，属工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-3083d8b09fbeae76
+    - ev-09133be5de7bc5f0
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从 959 增至 1,245，说明社区关注度上升，但收藏与关注只反映注意力，缺少 issue、讨论或用户反馈证明研究者会持续在投稿流程中使用它。
+    evidence_ids:
+    - ev-3083d8b09fbeae76
+    - ev-09133be5de7bc5f0
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或收入路径；开源仓库形态下可能的付费方（个人研究者、实验室或机构）属推断，尚无采购或订阅证据。
+    evidence_ids:
+    - ev-3083d8b09fbeae76
+  - gate: truth
+    status: insufficient
+    reason: 录用概率是否校准、盲评锚定排名能否稳定复现，缺少公开的评测结果或可复现实测；人工与安全边界（如是否替代真实审稿）也未说明。
+    evidence_ids:
+    - ev-3083d8b09fbeae76
+    - ev-e197d99b6c3bfae8
+  next_validation: 追踪 P-Accept 仓库的 issue、discussion 与 README 更新，确认是否有用户报告投稿场景下的实际使用、校准评测结果或付费/赞助路径。
+  market: ''
+  job: AI 研究者或博士生在向 ICLR、NeurIPS、ICML 等顶会投稿前，把论文摘要与贡献描述输入本地 Web GUI 或 Agent Skill，判断录用概率、选择投哪个会并改写贡献段。
+  job_en: Before submitting to ICLR, NeurIPS or ICML, an AI researcher or PhD student feeds the abstract
+    and contribution statement into a local Web GUI or Agent Skill to estimate acceptance odds, pick the
+    right venue and rewrite the contribution paragraph.
+  pain: 顶会录用率低、审稿噪声大，投稿前难以判断论文相对同场论文的位置；选错会议或贡献段写得含糊会直接导致拒稿，而一次投稿周期以月计，代价高。
+  pain_en: Top-venue acceptance rates are low and review noise is high, so authors cannot tell where their
+    paper stands relative to the same pool; picking the wrong venue or writing a vague contribution statement
+    directly causes rejection, and a submission cycle costs months.
+  current_alternative: 靠导师与同门口头预审、作者自评、参考往届录用论文与公开审稿意见，或直接问通用大模型要一个主观打分。
+  current_alternative_en: Informal pre-review from advisors and labmates, author self-assessment, comparing
+    against previously accepted papers and public reviews, or asking a general-purpose LLM for a subjective
+    score.
+  usage_reason: 推断：相较口头预审和通用大模型的主观打分，它用盲评锚定排名把论文放到同场论文的相对位置，并直接给出贡献段改写建议，省去作者自己找对照论文、反复请人看稿的步骤，因此临近截稿、需要快速定位与改写的投稿者会选用它。
+  usage_reason_en: 'Inference: unlike informal pre-review or a generic LLM score, it anchors the paper
+    against blind peer rankings to place it relative to the same pool and returns concrete contribution-statement
+    rewrites, removing the step of hunting for comparison papers and chasing readers, so authors near
+    a deadline who need fast positioning and rewriting would pick it.'

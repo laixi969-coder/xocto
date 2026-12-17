@@ -40,3 +40,46 @@
   usage_reason_en: 'Inference: the agent answers directly from the outlet''s own news content, cutting
     the steps of cross-page searching and filtering, so readers of that outlet may try it; actual features
     and results lack public evidence.'
+- id: req-full-你的新闻搭子来了南方新闻网发布正闻智能体-2026-12-17
+  project_slug: 你的新闻搭子来了南方新闻网发布正闻智能体
+  level: full
+  reviewed_at: '2026-12-17T03:01:09Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决读者追一个新闻话题时需反复搜索翻页、难以理清来龙去脉的需求；公开材料仅有发布报道与“新闻搭子”定位，痛点与交付闭环属工作流结构推理，尚无用户抱怨或案例佐证。
+    evidence_ids:
+    - ev-f163d826d841fd77
+  - gate: consensus
+    status: insufficient
+    reason: 仅有南方新闻网发布正闻智能体的报道，未见读者采用、使用量或评价等公开证据，无法判断场景是否被真实接受。
+    evidence_ids:
+    - ev-f163d826d841fd77
+  - gate: model
+    status: insufficient
+    reason: 报道未披露收费方式；变现可能来自媒体订阅、广告或内容导流，这是判断而非已验证事实，买方与付费路径均未公开。
+    evidence_ids:
+    - ev-f163d826d841fd77
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明智能体的内容来源、回答准确性、是否标注出处及人工边界，承诺能否确定性交付无法核对。
+    evidence_ids:
+    - ev-f163d826d841fd77
+  next_validation: 追踪南方新闻网官网或正闻智能体产品页的功能说明、使用入口与公开使用数据，以核对输入、交付与内容来源。
+  market: ''
+  job: 读者在浏览南方新闻网报道时，把想了解的话题或某篇报道交给正闻智能体，希望它把相关报道整理成来龙去脉并回答追问。
+  job_en: Readers browsing Southern News Network coverage hand a topic or article to Zhengwen Agent, expecting
+    it to organize related coverage into context and answer follow-up questions.
+  pain: 公开材料只给出“新闻搭子”的定位，未描述读者痛点；按工作流结构推理，读者在信息流中追一个话题需反复搜索、翻页、比对多篇报道，难以快速理清背景与进展。
+  pain_en: Public material only gives the 'news companion' positioning and states no reader pain; by workflow
+    inference, following a topic in a feed requires repeated searching, paging and comparing articles,
+    making background and progress hard to grasp quickly.
+  current_alternative: 旧做法是用搜索引擎或新闻客户端搜索关键词、翻看多篇报道，或直接向通用聊天助手提问。
+  current_alternative_en: The old route is searching keywords in search engines or news apps, flipping
+    through multiple articles, or asking a general chat assistant directly.
+  usage_reason: 推断：若智能体基于该媒体自有报道直接整理并回答，读者可省去跨页面搜索与筛选这一步，因此在浏览该媒体新闻且需要背景梳理时会选择它；实际输入、动作与交付尚无公开说明。
+  usage_reason_en: 'Inference: if the agent organizes and answers directly from the outlet''s own coverage,
+    readers skip cross-page searching and filtering, so they would choose it while browsing that outlet
+    and needing context; actual inputs, actions and deliverables are not publicly described.'

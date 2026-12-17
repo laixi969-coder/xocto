@@ -84,15 +84,15 @@
       <div>
         <p class="section-index">01</p>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-16</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-17</p>
       </div>
     </div>
     <div class="product-story-grid">
       <article class="product-panel">
         <span class="field-k">使用场景</span>
-        <p class="product-lead">AI 应用开发者在本地同时接入多个 AI 引擎与本地系统工具时，需要把 MCP 服务端、隧道连接和跨 agent 调度串成一条可用的工作流，让不同 agent 能调用同一批本地工具并协同完成开发任务。</p>
-        <p>开发者目前通常为每个 AI 引擎单独配置 MCP 服务端、自行搭建隧道（如内网穿透或云主机），并用脚本或手工方式在多个 agent 之间传递任务与工具调用。</p>
-        <p>公开说明显示产品针对的是多 agent 编排与本地 MCP 运行时之间的连接摩擦：每个引擎各自配置 MCP、隧道和工具权限，重复搭建且难以统一管控；这是从产品定位与工作流结构推出的痛点，尚无用户抱怨或案例直接佐证。</p>
+        <p class="product-lead">AI 应用开发者在本地同时接入多个 AI 引擎与本地系统工具时，需要把 MCP 服务端、隧道连接和跨 agent 调度串成一条可用的链路，以便让多个 agent 协同调用本机资源完成开发任务。</p>
+        <p>开发者目前多自行编写 MCP 服务端脚本、用 ngrok 一类隧道工具暴露本地端口，并在各 AI 客户端之间手工切换或写胶水代码做调度。</p>
+        <p>公开仓库说明指向的痛点是：本地 MCP 运行时、跨引擎调度与隧道连接通常要分别搭建，多 agent 之间缺少统一调度入口，配置与连通性维护落在开发者自己身上；这是从产品能力与任务结构推出的判断，尚无用户抱怨或案例直接佐证。</p>
       </article>
       <article class="product-panel product-panel-call">
         <span class="field-k">xOcto 的判断</span>
@@ -102,19 +102,19 @@
       <article class="product-panel">
         <span class="field-k">使用理由</span>
         <h3>为什么用户会选择它</h3>
-        <p>推断：相较逐引擎手工配置，LocalMCP 用一个无状态 MCP 服务端加桌面客户端统一托管本地工具与隧道，并把跨 agent 调度收进同一运行时，减少每个引擎重复配置和自建隧道的步骤，因此同时使用多个 AI 引擎、又需要访问本地系统工具的开发者会在搭建阶段选择它。</p>
+        <p>推断：相较自行拼装脚本与隧道工具，产品把无状态 MCP 服务端、智能隧道和跨 agent 调度收进一个跨平台桌面客户端，省去分别部署与维护连通性的步骤，因此同时使用多个 AI 引擎、又需要调用本机资源的开发者会在本地编排场景下选择它。</p>
       </article>
       <article class="product-panel product-panel-question">
         <span class="field-k">还不能轻易下结论的地方</span>
         <h3>真正值得继续追问的矛盾</h3>
-        <p>追踪 LocalMCP 仓库的 issue 与 discussion，确认实际部署场景、替代的旧流程及跨 agent 调度的可复现结果。</p>
+        <p>追踪该仓库的 issue、discussion 与 README 部署文档，确认实际部署场景、替代的旧流程及是否出现付费或托管服务入口。</p>
       </article>
     </div>
 
     <div class="product-audiences">
       <div class="field field-take">
         <span class="field-k">如果你正在做这项工作</span>
-        <p><strong>值得试用</strong>。推断：相较逐引擎手工配置，LocalMCP 用一个无状态 MCP 服务端加桌面客户端统一托管本地工具与隧道，并把跨 agent 调度收进同一运行时，减少每个引擎重复配置和自建隧道的步骤，因此同时使用多个 AI 引擎、又需要访问本地系统工具的开发者会在搭建阶段选择它。</p>
+        <p><strong>值得试用</strong>。推断：相较自行拼装脚本与隧道工具，产品把无状态 MCP 服务端、智能隧道和跨 agent 调度收进一个跨平台桌面客户端，省去分别部署与维护连通性的步骤，因此同时使用多个 AI 引擎、又需要调用本机资源的开发者会在本地编排场景下选择它。</p>
       </div>
       <div class="field">
         <span class="field-k">怎样切入 / 可以借走什么</span>
@@ -125,9 +125,9 @@
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决多 AI 引擎接入本地 MCP 工具时的重复配置与隧道搭建痛点，交付物是服务端加桌面客户端；公开说明可还原输入、动作与交付闭环，属工作流结构推理，尚无用户痛点或采用证据。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较逐引擎手工配置，LocalMCP 用一个无状态 MCP 服务端加桌面客户端统一托管本地工具与隧道，并把跨 agent 调度收进同一运行时，减少每个引擎重复配置和自建隧道的步骤，因此同时使用多个 AI 引擎、又需要访问本地系统工具的开发者会在搭建阶段选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 LocalMCP 仓库的 issue 与 discussion，确认实际部署场景、替代的旧流程及跨 agent 调度的可复现结果。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决多 AI 引擎本地编排时 MCP 服务端、隧道与跨 agent 调度需分别搭建的需求，痛点是配置与连通性维护落在开发者身上；仓库说明已给出输入—动作—交付闭环，属工作流结构推理，尚无用户抱怨或案例佐证。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较自行拼装脚本与隧道工具，产品把无状态 MCP 服务端、智能隧道和跨 agent 调度收进一个跨平台桌面客户端，省去分别部署与维护连通性的步骤，因此同时使用多个 AI 引擎、又需要调用本机资源的开发者会在本地编排场景下选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪该仓库的 issue、discussion 与 README 部署文档，确认实际部署场景、替代的旧流程及是否出现付费或托管服务入口。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -135,28 +135,37 @@
             <span class="field-k">01 · 价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决多 AI 引擎接入本地 MCP 工具时的重复配置与隧道搭建痛点，交付物是服务端加桌面客户端；公开说明可还原输入、动作与交付闭环，属工作流结构推理，尚无用户痛点或采用证据。</p>
+          <p>它解决多 AI 引擎本地编排时 MCP 服务端、隧道与跨 agent 调度需分别搭建的需求，痛点是配置与连通性维护落在开发者身上；仓库说明已给出输入—动作—交付闭环，属工作流结构推理，尚无用户抱怨或案例佐证。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://localmcp.net" target="_blank" rel="noopener">localmcp.net · 2026-12-03 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">02 · 共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库星标从 210 增至 323，说明开发者社区持续关注，但星标只反映关注度，缺少 issue、讨论或用户反馈证明目标用户已把它留在工作流中。</p>
+          <p>仓库星标从 210 升至 338、复刻 26 个，说明英文开发者社区持续关注；但星标只反映关注度，缺少 issue、讨论或部署记录证明目标用户已把它留在日常工作流中。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://localmcp.net" target="_blank" rel="noopener">localmcp.net · 2026-12-03 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">03 · 模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料无定价页、无客户案例，付费方可能是开发者自付或团队采购，属判断而非已验证事实；开源仓库本身不构成收入路径。</p>
+          <p>公开材料无定价页、无客户案例，付费方可能是个人开发者或团队，也可能走开源赞助或托管服务；这是判断而非已验证事实，付费路径与单位经济均未核验。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">04 · 求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>产品宣称零服务端编排与本地 MCP 运行时，但缺少部署文档、可复现实测或安全边界说明，无法确认跨 67+ 引擎的调度能否稳定交付。</p>
+          <p>产品宣称零服务器跨 67+ 引擎编排与本地 MCP 运行时，但缺少可复现的部署文档、实测结果与安全边界说明，交付能否稳定发生尚未有公开证据。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://localmcp.net" target="_blank" rel="noopener">localmcp.net · 2026-12-03 ↗</a>
+          </div>
         </article>
       </div>
     </details>
@@ -179,7 +188,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-16。未发现仅限该覆盖范围。 · 2026-12-16</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-17。未发现仅限该覆盖范围。 · 2026-12-17</p>
       </div>
     </div>
   </section>
@@ -250,7 +259,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1134 个 →
+        AI + 开发 共 1156 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -342,7 +351,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3858 个案例 · 178 份生意判断</span>
+    <span>3941 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-17</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

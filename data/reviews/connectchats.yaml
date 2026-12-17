@@ -164,3 +164,51 @@
     and pushes the reply back into the original thread, removing tab switching and two copy-paste steps
     so the answer stays in conversation context; developers or small-team admins already working inside
     a chat thread would choose it in that situation.'
+- id: req-full-connectchats-2026-12-17
+  project_slug: connectchats
+  level: full
+  reviewed_at: '2026-12-17T02:56:36Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决在聊天线程内直接调用 LLM 的需求，痛点是复制文本、切换标签页、再粘贴回复的多步摩擦；公开说明已给出输入—转发—回推的交付闭环，属工作流结构推理，尚无用户抱怨或代价数据。
+    evidence_ids:
+    - ev-6c10faac22dbec97
+    - ev-9861e48570d2ac23
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏从 193 增至 323 说明开发者社区持续关注，但收藏与复刻只反映关注度，缺少 issue、讨论或用户反馈证明目标用户已把它留在日常工作流中。
+    evidence_ids:
+    - ev-6c10faac22dbec97
+    - ev-9861e48570d2ac23
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、托管服务或付费主体，开源仓库本身不构成收入路径；这是商业证据缺口，不反推需求不存在。
+    evidence_ids:
+    - ev-6c10faac22dbec97
+  - gate: truth
+    status: insufficient
+    reason: 产品说明未覆盖多平台接入的稳定性、消息回推的确定性以及聊天数据经第三方 LLM 的安全与人工边界，缺少可复现的部署文档或实测记录。
+    evidence_ids:
+    - ev-6c10faac22dbec97
+  next_validation: 追踪 ConnectChats 仓库的 issue 与 discussion，确认实际部署者报告的多平台接入稳定性、消息回推是否可靠，以及是否出现付费托管或定价页。
+  market: ''
+  job: 独立开发者或小团队管理员在 WhatsApp、Telegram、Slack 等已打开的聊天线程里处理一段待分析或待回复的文本时，把消息转发给 Claude/ChatGPT/Gemini 并把回复推回原线程，完成一次问答而不离开聊天窗口。
+  job_en: An independent developer or small-team admin handling a piece of text inside an already-open
+    WhatsApp, Telegram or Slack thread forwards it to Claude/ChatGPT/Gemini and gets the reply pushed
+    back into the same thread, completing a Q&A without leaving the chat window.
+  pain: 公开材料只说明产品把聊天窗口与 LLM 打通，未给出用户抱怨或代价数据；从工作流结构推断，痛点是上下文分散在聊天线程里，用户需复制文本、另开浏览器标签页、再手动把结果贴回原对话，多步切换打断处理节奏。
+  pain_en: Public materials only describe the chat-to-LLM bridge and give no user complaints or cost data;
+    inferred from workflow structure, the pain is that context lives in the chat thread, so users must
+    copy text, open a separate browser tab, and paste the answer back, breaking the flow across several
+    steps.
+  current_alternative: 公开材料未描述旧做法；结构上可推断的替代是手动复制聊天文本到网页版 Claude/ChatGPT/Gemini 再粘贴回复，或使用各平台自带的机器人集成。
+  current_alternative_en: Public materials do not describe the prior workflow; the structurally inferred
+    alternative is manually copying chat text into the web Claude/ChatGPT/Gemini and pasting the reply
+    back, or using each platform's native bot integrations.
+  usage_reason: 推断：相较手动复制粘贴，该 MCP 服务器把消息转发与回复回推合并为一次动作，省去切换标签页和二次粘贴，因此已在聊天线程中处理文本的独立开发者或小团队管理员会在不想离开当前对话时选择它。
+  usage_reason_en: 'Inference: versus manual copy-paste, the MCP server merges forwarding and reply push-back
+    into one action, removing the tab switch and second paste, so developers or small-team admins already
+    working inside a chat thread would pick it when they do not want to leave the conversation.'

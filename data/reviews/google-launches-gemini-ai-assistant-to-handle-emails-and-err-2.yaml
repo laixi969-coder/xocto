@@ -41,3 +41,51 @@
   usage_reason_en: 'Inference: compared with handling each email manually, the assistant reads message
     content, produces sendable reply drafts and arranges errands, cutting the steps of reading and drafting
     one by one, so users with heavy inbox loads would choose it when messages pile up.'
+- id: req-full-google-launches-gemini-ai-assistant-to-handle-emails-and-err-2-2026-12-17
+  project_slug: google-launches-gemini-ai-assistant-to-handle-emails-and-err-2
+  level: full
+  reviewed_at: '2026-12-17T02:57:26Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决邮件回复与日常事务逐条处理耗时、易遗漏的痛点，旧做法是手动阅读、写回复和安排日程；Gemini 官方页说明其可提供写作、规划与个性化每日摘要，结构上能完成交付，但此为工作流推理，非用户采用证据。
+    evidence_ids:
+    - ev-2aa25d1dd42f048d
+    - ev-c3c185752501d29a
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 Gemini 官方产品页与媒体报道发布，未见用户采用、留存或重复使用数据；公开关注不能证明持续使用，共识强度未知。
+    evidence_ids:
+    - ev-2aa25d1dd42f048d
+    - ev-c3c185752501d29a
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露 Gemini 邮件与事务功能的定价与付费路径，买方可能是个人订阅或企业席位，属推断而非已验证事实。
+    evidence_ids:
+    - ev-2aa25d1dd42f048d
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明发送前的人工确认边界、出错处理与日程安排的确定性，交付可靠性尚缺公开依据。
+    evidence_ids:
+    - ev-2aa25d1dd42f048d
+    - ev-c3c185752501d29a
+  next_validation: 收集 Gemini 官方产品页或定价页，确认邮件与事务处理的具体流程、人工确认边界及收费方式。
+  market: ''
+  job: 个人用户在收件箱邮件堆积、日常待办零散时，让 Gemini 读取邮件内容、起草回复并安排事务，最终拿到可发送的回复草稿或已安排的日程，发送前由本人确认。
+  job_en: When inboxes pile up and daily to-dos are scattered, individual users have Gemini read emails,
+    draft replies and arrange errands, receiving sendable drafts or scheduled tasks, with the user confirming
+    before sending.
+  pain: 邮件回复与日常事务需要逐封阅读、逐条起草和安排，重复且耗时，容易遗漏或拖延；公开材料未提供用户抱怨或采用数据，此痛点判断为基于任务结构的工作流推理。
+  pain_en: Replying to emails and arranging errands requires reading each message and drafting or scheduling
+    each item, which is repetitive, time-consuming and easy to delay or miss; public materials provide
+    no user complaints or adoption data, so this pain is a workflow-structure inference.
+  current_alternative: 用户自己逐封阅读邮件、手动写回复、在日历或备忘录里逐条安排事务，或使用邮箱自带的简单模板与提醒。
+  current_alternative_en: Users read emails one by one, write replies manually and schedule errands in
+    calendars or notes, or rely on basic email templates and reminders.
+  usage_reason: 推断：相较逐封手动处理，Gemini 直接读取邮件内容并生成可发送的回复草稿、代为安排事务，减少逐封阅读和起草的步骤，因此收件箱负担重的个人用户会在邮件堆积时选择它；公开材料未提供用户反馈证实该动机。
+  usage_reason_en: 'Inference: compared with handling each email manually, Gemini reads message content,
+    produces sendable reply drafts and arranges errands, cutting the steps of reading and drafting one
+    by one, so users with heavy inbox loads would choose it when messages pile up; public materials provide
+    no user feedback confirming this motive.'

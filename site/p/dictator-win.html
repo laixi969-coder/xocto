@@ -84,37 +84,37 @@
       <div>
         <p class="section-index">01</p>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-16</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-17</p>
       </div>
     </div>
     <div class="product-story-grid">
       <article class="product-panel">
         <span class="field-k">使用场景</span>
-        <p class="product-lead">Windows 桌面用户（含开发者）在需要跨多个本地应用、文件和 Chrome 完成重复操作时，用语音说出指令，让 Hermes 在 Docker 沙箱内代为执行，或通过 Telegram 远程下发任务，最终得到本机应用内的操作结果。</p>
-        <p>公开材料未记录用户现有做法；结构上可推断的替代是系统自带听写/语音输入（只转文字不执行操作）、手动键盘操作，以及远程桌面或脚本工具。</p>
-        <p>公开材料只说明产品具备语音、桌面应用、文件浏览与工具调用能力，未给出用户抱怨、频率或不采用的代价；从工作流结构推断，痛点是跨应用手动点击与切换的重复负担，以及远程时无法操作本机。</p>
+        <p class="product-lead">Windows 桌面用户（含开发者）在需要跨本地应用、文件与 Chrome 完成多步操作时，用语音说出指令，由 Hermes 代为执行并保留关键步骤确认，也可经 Telegram 远程下发任务。</p>
+        <p>公开材料未说明用户目前如何完成这类桌面操作，也未说明它实际替代了什么旧做法（如手动操作、宏脚本、其他桌面自动化或远程桌面工具）。</p>
+        <p>公开材料未记录任何用户痛点：没有用户抱怨、issue、评价或案例说明手工点击、切换应用或远程操作具体带来什么代价、发生频率与后果；摘要中的“仍需确认关键步骤”只是产品描述，不是痛点证据。</p>
       </article>
       <article class="product-panel product-panel-call">
         <span class="field-k">xOcto 的判断</span>
-        <h3>需求有依据</h3>
+        <h3>解决问题，但需求刚性不足</h3>
         <p>趋势：桌面 agent 正从&#34;聊天框&#34;走向&#34;替你操作电脑&#34;，本地沙箱成为信任门槛。切入：面向高频跨应用操作岗位（运营、客服、财务），按&#34;完成一次完整桌面任务&#34;计价而非按席位，与纯云端 agent 形成安全差异。</p>
       </article>
       <article class="product-panel">
         <span class="field-k">使用理由</span>
         <h3>为什么用户会选择它</h3>
-        <p>推断：相较系统听写只把语音转成文字、仍需用户自己点击，Hermes 把话语直接转成对本地应用、文件和 Chrome 的操作并在沙箱内执行，省去逐步骤手动操作；需要免手操作或远程下发本机任务的 Windows 用户会因此选择它。</p>
+        <p>无法给出因果解释：现有证据中没有用户反馈或案例说明相较旧做法减少了哪一步负担或改善了哪项可核对结果，因此无法判断哪类用户会在什么情况下选择它。</p>
       </article>
       <article class="product-panel product-panel-question">
         <span class="field-k">还不能轻易下结论的地方</span>
         <h3>真正值得继续追问的矛盾</h3>
-        <p>追踪 Hermes 官方文档与 公开代码仓库 仓库的 issue/discussion，确认语音指令在 Docker 沙箱内执行的实际边界、人工确认机制及用户报告的真实使用场景。</p>
+        <p>追踪 dictator-win 项目自身的公开仓库与文档（README、issue、discussion、发布说明），确认其真实产品页面、用户反馈与部署方式，替换当前仅命中同名实体的证据。</p>
       </article>
     </div>
 
     <div class="product-audiences">
       <div class="field field-take">
         <span class="field-k">如果你正在做这项工作</span>
-        <p><strong>值得试用</strong>。推断：相较系统听写只把语音转成文字、仍需用户自己点击，Hermes 把话语直接转成对本地应用、文件和 Chrome 的操作并在沙箱内执行，省去逐步骤手动操作；需要免手操作或远程下发本机任务的 Windows 用户会因此选择它。</p>
+        <p><strong>值得拆解</strong>。无法给出因果解释：现有证据中没有用户反馈或案例说明相较旧做法减少了哪一步负担或改善了哪项可核对结果，因此无法判断哪类用户会在什么情况下选择它。</p>
       </div>
       <div class="field">
         <span class="field-k">怎样切入 / 可以借走什么</span>
@@ -125,38 +125,38 @@
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决的需求是把语音指令直接变成对本地应用、文件和 Chrome 的操作，痛点是跨应用手动点击与远程无法操作本机；官方桌面文档显示语音、文件浏览、工具输出与定时任务能力，交付闭环可还原，属工作流结构推理，尚无用户抱怨或采用数据。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较系统听写只把语音转成文字、仍需用户自己点击，Hermes 把话语直接转成对本地应用、文件和 Chrome 的操作并在沙箱内执行，省去逐步骤手动操作；需要免手操作或远程下发本机任务的 Windows 用户会因此选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 Hermes 官方文档与 公开代码仓库 仓库的 issue/discussion，确认语音指令在 Docker 沙箱内执行的实际边界、人工确认机制及用户报告的真实使用场景。</p></div>
+        <div><span class="field-k">公开事实</span><p>Windows 桌面用户通过语音说出指令，Hermes 将话语转为对本地应用、文件和 Chrome 的操作，在 Docker 沙箱内执行，也可经 Telegram 远程下发任务。最终交付为本机应用内的自动操作结果，用户仍需确认关键步骤；具体工作流与可靠性细节待核验。</p></div>
+        <div><span class="field-k">工作流推理</span><p>无法给出因果解释：现有证据中没有用户反馈或案例说明相较旧做法减少了哪一步负担或改善了哪项可核对结果，因此无法判断哪类用户会在什么情况下选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 dictator-win 项目自身的公开仓库与文档（README、issue、discussion、发布说明），确认其真实产品页面、用户反馈与部署方式，替换当前仅命中同名实体的证据。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">01 · 价值</span>
-            <strong>已有支持</strong>
+            <strong>存在反证</strong>
           </div>
-          <p>它解决的需求是把语音指令直接变成对本地应用、文件和 Chrome 的操作，痛点是跨应用手动点击与远程无法操作本机；官方桌面文档显示语音、文件浏览、工具输出与定时任务能力，交付闭环可还原，属工作流结构推理，尚无用户抱怨或采用数据。</p>
+          <p>产品主张帮助用户完成：“Windows 桌面用户通过语音说出指令，Hermes 将话语转为对本地应用、文件和 Chrome 的操作，在 Docker 沙箱内执行，也可经 Telegram 远程下发任务”。具体痛点强度与不采用代价尚未由用户证据核验。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">02 · 共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料只有官方站点与桌面文档的功能描述，未出现用户评价、社区讨论或持续使用证据；市场覆盖记录显示英文生态供给新兴、需求未知，无法判断目标用户是否形成共识。</p>
+          <p>价值闸门未通过，共识闸门未进入。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">03 · 模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>官方站点写明免费开源，未见付费主体、定价或单位经济；钱可能来自开源社区赞助或后续商业版，这是判断而非已验证事实，属模式缺口而非需求不存在。</p>
+          <p>价值闸门未通过，模式闸门未进入。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">04 · 求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>官方文档列出语音、cron、技能与设置，但未公开沙箱执行边界、关键步骤确认机制或可复现的交付结果；承诺能否确定性交付仍缺公开证据。</p>
+          <p>价值闸门未通过，求真闸门未进入。</p>
         </article>
       </div>
     </details>
@@ -179,7 +179,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-16。未发现仅限该覆盖范围。 · 2026-12-16</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-17。未发现仅限该覆盖范围。 · 2026-12-17</p>
       </div>
     </div>
   </section>
@@ -206,13 +206,13 @@
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://diktator.uz/" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">diktator.uz</span>
-        <span class="row-desc">开源信息 · Windows 桌面用户通过语音说出指令，Hermes 将话语转为对本地应用、文件和 Chrome 的操作，在 Docker 沙箱内执行，也可经 Telegram 远程下发任务。最终交付为本机应用内的自动操作结果，用户仍需确认关键步骤；具体工作流与可靠性细节待核验。</span>
-        <span class="row-tail">2026-12-03</span>
-      </div></a></li>
       <li><a href="https://www.hermes.com/us/en/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">hermes.com</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://en.m.wikipedia.org/wiki/Hermes" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">en.m.wikipedia.org</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
       </div></a></li>
@@ -220,6 +220,11 @@
         <span class="row-name">hermesagent.com</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://diktator.uz/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">diktator.uz</span>
+        <span class="row-desc">开源信息 · Windows 桌面用户通过语音说出指令，Hermes 将话语转为对本地应用、文件和 Chrome 的操作，在 Docker 沙箱内执行，也可经 Telegram 远程下发任务。最终交付为本机应用内的自动操作结果，用户仍需确认关键步骤；具体工作流与可靠性细节待核验。</span>
+        <span class="row-tail">2026-12-03</span>
       </div></a></li>
       <li><a href="https://hermes-agent.nousresearch.com/docs/user-guide/desktop" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">hermes-agent.nousresearch.com</span>
@@ -275,7 +280,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E6%95%88%E7%8E%87">
-        AI + 效率 共 583 个 →
+        AI + 效率 共 592 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -367,7 +372,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3858 个案例 · 178 份生意判断</span>
+    <span>3941 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-17</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

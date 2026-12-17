@@ -170,3 +170,51 @@
     together, Open-Higgsfield consolidates 240+ models behind one self-hosted MIT-licensed workspace with
     CLI and MCP interfaces, reducing cross-platform switching and repeated configuration; this appeals
     to creators and teams that need data to stay local or want scripted batch generation.'
+- id: req-full-open-higgsfield-2026-12-17
+  project_slug: open-higgsfield
+  level: full
+  reviewed_at: '2026-12-17T02:58:54Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决创意工作者在多模型间切换、订阅与数据外流的摩擦，痛点刚性来自素材生产必须完成；公开说明支持自托管与统一接口，交付路径可确定，但痛点强度属工作流推理。
+    evidence_ids:
+    - ev-82e45bdaecfadb9f
+    - ev-915058a34d682513
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从249升至305显示社区关注，但无用户评价、案例或持续使用证据，无法判断目标用户是否形成采用共识。
+    evidence_ids:
+    - ev-82e45bdaecfadb9f
+    - ev-915058a34d682513
+  - gate: model
+    status: insufficient
+    reason: MIT开源且无公开定价，付费主体与收入路径未披露；可能来自自托管企业服务或托管版，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-82e45bdaecfadb9f
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未提供部署文档、可复现实测或人工审核边界说明，交付能否稳定发生及安全边界尚缺证据。
+    evidence_ids:
+    - ev-82e45bdaecfadb9f
+  next_validation: 追踪项目仓库的 issue 与 discussion，确认实际部署场景、替代的旧流程及人工审核边界。
+  market: ''
+  job: 独立创作者或营销团队在需要同时产出图像、视频和音频素材时，在本地或自托管环境中通过 CLI 或 MCP 调用多个生成模型，完成素材制作并输出成片或素材文件。
+  job_en: Independent creators or marketing teams producing image, video, and audio assets in a local
+    or self-hosted environment, invoking multiple generation models via CLI or MCP to produce finished
+    clips or asset files.
+  pain: 公开材料显示产品定位为 Higgsfield 的开源替代并支持自托管，结构上对应多模型分散调用、订阅成本与数据外流的摩擦；但公开证据未包含用户对痛点强度或发生频率的直接陈述，此为工作流推理。
+  pain_en: Public materials position it as an open-source, self-hostable alternative to Higgsfield, structurally
+    addressing multi-model fragmentation, subscription cost, and data egress; however, no direct user
+    statements on pain intensity or frequency are public, so this is workflow inference.
+  current_alternative: 公开材料未说明用户当前的具体替代流程；从产品定位推断，旧做法可能是分别使用 Higgsfield 等商业平台或逐个调用各模型服务。
+  current_alternative_en: Public materials do not describe users' current workflow; inferred from positioning,
+    the old approach is likely using commercial platforms such as Higgsfield or calling each model service
+    separately.
+  usage_reason: 推断：相较逐个登录商业平台或分别调用模型，产品通过统一工作区、CLI 与 MCP 接口把多模型调用收敛到一处，并允许自托管或自有 GPU 运行，减少切换与订阅负担；该因果尚未被用户反馈或案例证实。
+  usage_reason_en: 'Inference: compared with logging into commercial platforms or calling models separately,
+    the product consolidates multi-model invocation into one workspace with CLI and MCP interfaces and
+    allows self-hosting or own-GPU runs, reducing switching and subscription burden; this causal link
+    is not yet confirmed by user feedback or cases.'

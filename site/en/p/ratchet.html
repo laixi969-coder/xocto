@@ -83,15 +83,15 @@
       <div>
         <p class="section-index">01</p>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-16</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-17</p>
       </div>
     </div>
     <div class="product-story-grid">
       <article class="product-panel">
         <span class="field-k">Use case</span>
-        <p class="product-lead">Developers using coding agents run ratchet after editing CLAUDE.md, AGENTS.md, or SKILL.md to statically validate natural-language rules into deterministic constraints, flagging ambiguity, conflicts, and missing conditions with line-level error reports.</p>
-        <p>Public materials do not show how users currently validate instruction files or what ratchet replaces.</p>
-        <p>Public materials provide no user pain evidence; the summary&#39;s claim that ambiguous rules cause coding agents to mis-execute code is product positioning, with no user feedback or case support.</p>
+        <p class="product-lead">Developers using coding agents (software engineers, DevOps engineers, engineering leads) who, after editing CLAUDE.md, AGENTS.md or SKILL.md instruction files, need to confirm the natural-language rules contain no ambiguity, conflicts or missing conditions so the agent behaves as intended.</p>
+        <p>Public materials do not show how developers handle this today, e.g. manual review of instruction files, relying on the agent&#39;s own interpretation, or other linters in CI; the existing evidence (dictionary, hand tools, slang entries) is unrelated to this project.</p>
+        <p>Public materials contain no user pain evidence: no feedback, issues, discussions or cases showing the cost, frequency or consequence of ambiguous or conflicting instruction files causing coding agents to mis-execute code. The pain described in the summary comes from product capability text, not user evidence.</p>
       </article>
       <article class="product-panel product-panel-call">
         <span class="field-k">xOcto&#39;s call</span>
@@ -101,7 +101,7 @@
       <article class="product-panel">
         <span class="field-k">Reason to use it</span>
         <h3>Why users would choose it</h3>
-        <p>Inference: if ratchet statically detects ambiguity and conflicts in instruction files, developers could fix rules before commit and reduce agent mis-execution; no user evidence supports this choice.</p>
+        <p>Cannot be judged: there are no project-relevant public facts to explain which step it reduces or which verifiable result it improves compared with the current approach.</p>
       </article>
       <article class="product-panel product-panel-question">
         <span class="field-k">Where the easy answer breaks down</span>
@@ -113,7 +113,7 @@
     <div class="product-audiences">
       <div class="field field-take">
         <span class="field-k">If this is your job</span>
-        <p><strong>Worth dissecting</strong>. Inference: if ratchet statically detects ambiguity and conflicts in instruction files, developers could fix rules before commit and reduce agent mis-execution; no user evidence supports this choice.</p>
+        <p><strong>Worth dissecting</strong>. Cannot be judged: there are no project-relevant public facts to explain which step it reduces or which verifiable result it improves compared with the current approach.</p>
       </div>
       <div class="field">
         <span class="field-k">Entry and what to borrow</span>
@@ -125,7 +125,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>Developers using coding agents run ratchet after editing CLAUDE.md or AGENTS.md instruction files. It parses natural-language rules into deterministic constraints, flags ambiguities and conflicts with line-level errors, so teams fix instructions before agents misbehave.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: if ratchet statically detects ambiguity and conflicts in instruction files, developers could fix rules before commit and reduce agent mis-execution; no user evidence supports this choice.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Cannot be judged: there are no project-relevant public facts to explain which step it reduces or which verifiable result it improves compared with the current approach.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>An English validation note will follow from the public evidence.</p></div>
       </div>
       <div class="gate-audit">
@@ -178,7 +178,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-16</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-17</p>
       </div>
     </div>
   </section>
@@ -205,6 +205,21 @@ Public information is limited; this view will update as more evidence appears.  
       </div>
     </div>
     <ul class="rows desk-list">
+      <li><a href="https://www.merriam-webster.com/dictionary/ratchet" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">RATCHET Definition &amp; Meaning - Merriam-Webster</span>
+        <span class="row-desc">User pain · The meaning of RATCHET is a mechanism that consists of a bar or wheel having inclined teeth into which a pawl drops so that motion can be imparted to the wheel or bar, governed, or prevented and that is used in a hand tool (such as a wrench or screwdriver) to allow effective motion in one direction only.</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://en.m.wikipedia.org/wiki/Ratchet_(slang)" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">Ratchet (slang) - Wikipedia</span>
+        <span class="row-desc">User pain · Ratchet is a slang term in American hip hop culture that, in its original sense, [1] was a derogatory term used to refer to an uncouth woman, and may be a Louisianan dialect form of the word &#34;wretched&#34;.</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://www.harborfreight.com/hand-tools/sockets-ratchets/ratchets.html" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">Ratchets - Harbor Freight Tools</span>
+        <span class="row-desc">User pain · Harbor Freight&#39;s line of ratchets are designed to quickly remove and replace fasteners and handle the most stubborn nuts and bolts with ease.</span>
+        <span class="row-tail"></span>
+      </div></a></li>
       <li><a href="https://github.com/itsthecsguy/ratchet" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">ratchet</span>
         <span class="row-desc">Open-source signal · Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses. | repository stars: 583</span>
@@ -213,16 +228,6 @@ Public information is limited; this view will update as more evidence appears.  
       <li><a href="https://en.wikipedia.org/wiki/Ratchet_(slang)" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">Ratchet (slang) - Wikipedia</span>
         <span class="row-desc">User pain · Ratchet is a slang term in American hip hop culture that, in its original sense, [1] was a derogatory term used to refer to an uncouth woman, and may be a Louisianan dialect form of the word &#34;wretched&#34;.</span>
-        <span class="row-tail"></span>
-      </div></a></li>
-      <li><a href="https://www.merriam-webster.com/dictionary/ratchet" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">RATCHET Definition &amp; Meaning - Merriam-Webster</span>
-        <span class="row-desc">User pain · Ratchet is an African American English slang term used in and associated with popular Black culture. Its meaning and connotation are complex and depend heavily on the speaker and context.</span>
-        <span class="row-tail"></span>
-      </div></a></li>
-      <li><a href="https://www.harborfreight.com/hand-tools/sockets-ratchets/ratchets.html" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">Ratchets - Harbor Freight Tools</span>
-        <span class="row-desc">User pain · ICON G2 1/4 in. Drive, 6-1/2 in. Standard Ratchet with Comfort Grip $4299 In-Store Only</span>
         <span class="row-tail"></span>
       </div></a></li>
       <li><a href="https://www.homedepot.com/b/Tools-Hand-Tools-Ratchets-Sockets-Ratchets/N-5yc1vZc249" target="_blank" rel="noopener"><div class="row-head desk-row">
@@ -269,7 +274,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../products.html#c=AI%20%2B%20Dev">
-        1134 in AI + Dev →
+        1156 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -361,7 +366,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>3858 cases · 178 business reads</span>
+    <span>3941 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-17</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

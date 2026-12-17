@@ -83,15 +83,15 @@
       <div>
         <p class="section-index">01</p>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-16</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-17</p>
       </div>
     </div>
     <div class="product-story-grid">
       <article class="product-panel">
         <span class="field-k">使用场景</span>
-        <p class="product-lead">使用 Claude Desktop、Codex 或 Antigravity 等付费 AI IDE 的开发者，在写代码过程中处理大量简单补全与中等规模重构时，需要把这类低难度请求分发给免费或低成本 CLI 工具，同时把复杂任务留在付费端，以完成日常编码任务。</p>
-        <p>当前替代方式是开发者手动在付费 IDE 与 Gemini CLI、OpenCode、Kilo 等免费工具之间切换，自行判断任务难度并复制粘贴上下文；公开材料未提供用户自述的切换成本数据。</p>
-        <p>公开说明指出，简单补全和中等重构这类低难度请求同样消耗高级额度，导致付费额度被低价值任务挤占、复杂任务可用额度被压缩；开发者需要手动在多个工具间切换才能规避，这一摩擦在重度使用下反复发生。</p>
+        <p class="product-lead">使用 Claude Desktop、Codex 或 Antigravity 等付费 AI 编程工具的开发者，在写代码过程中遇到简单补全、样板代码和中等规模重构时，需要把这些任务交给更便宜的模型执行，同时把复杂推理留在付费端，以完成日常开发而不提前耗尽高级额度。</p>
+        <p>当前替代是手动在 Claude/Codex 与 Gemini CLI、OpenCode 等免费工具之间切换，自行判断任务难度并复制上下文；或直接全部用付费端、接受额度耗尽。公开材料未提供用户实际采用这些替代方式的记录。</p>
+        <p>公开说明指出，简单与中等任务同样消耗高级额度，额度用尽后要么降级体验、要么额外付费；开发者需要手动在多个 CLI 之间切换、复制粘贴上下文，负担落在每次任务分发上。这是产品说明与工作流结构推理，尚无用户抱怨或案例直接佐证强度。</p>
       </article>
       <article class="product-panel product-panel-call">
         <span class="field-k">xOcto 的判断</span>
@@ -101,19 +101,19 @@
       <article class="product-panel">
         <span class="field-k">使用理由</span>
         <h3>为什么用户会选择它</h3>
-        <p>推断：相较手动切换，freemux 通过一个 Rust MCP 服务器把付费 IDE 变成路由器，按任务难度自动把简单与中等任务分发给免费 CLI、复杂任务留在付费端，省去开发者逐次判断难度、切换工具和搬运上下文这一步，因此额度紧张的重度用户会在日常编码中选择它。</p>
+        <p>推断：相较手动切换，freemux 通过一个 MCP 服务器把付费 IDE 变成路由器，按任务难度自动把简单与中等任务分发给免费 CLI，复杂任务留在付费端，省去判断难度、切换工具和搬运上下文这几步，因此额度紧张的重度用户会在日常编码中选择它。</p>
       </article>
       <article class="product-panel product-panel-question">
         <span class="field-k">还不能轻易下结论的地方</span>
         <h3>真正值得继续追问的矛盾</h3>
-        <p>追踪 freemux 仓库的 issue 与 discussion，收集用户报告的实际部署场景、路由准确性与额度节省结果，作为交付确定性的公开证据。</p>
+        <p>追踪 freemux 仓库的 issue 与 discussion，确认是否有用户报告实际部署、路由准确性与额度节省结果，以及是否出现付费或赞助路径。</p>
       </article>
     </div>
 
     <div class="product-audiences">
       <div class="field field-take">
         <span class="field-k">如果你正在做这项工作</span>
-        <p><strong>值得试用</strong>。推断：相较手动切换，freemux 通过一个 Rust MCP 服务器把付费 IDE 变成路由器，按任务难度自动把简单与中等任务分发给免费 CLI、复杂任务留在付费端，省去开发者逐次判断难度、切换工具和搬运上下文这一步，因此额度紧张的重度用户会在日常编码中选择它。</p>
+        <p><strong>值得试用</strong>。推断：相较手动切换，freemux 通过一个 MCP 服务器把付费 IDE 变成路由器，按任务难度自动把简单与中等任务分发给免费 CLI，复杂任务留在付费端，省去判断难度、切换工具和搬运上下文这几步，因此额度紧张的重度用户会在日常编码中选择它。</p>
       </div>
       <div class="field">
         <span class="field-k">怎样切入 / 可以借走什么</span>
@@ -124,9 +124,9 @@
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决付费 AI IDE 额度被简单补全与中等重构挤占的问题：低难度请求同样消耗高级额度，开发者需手动切换免费 CLI 才能规避，不解决则复杂任务可用额度被压缩。产品以 MCP 服务器按难度自动分发，交付路径清晰；此为工作流结构推理，尚无用户自述痛点数据。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较手动切换，freemux 通过一个 Rust MCP 服务器把付费 IDE 变成路由器，按任务难度自动把简单与中等任务分发给免费 CLI、复杂任务留在付费端，省去开发者逐次判断难度、切换工具和搬运上下文这一步，因此额度紧张的重度用户会在日常编码中选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 freemux 仓库的 issue 与 discussion，收集用户报告的实际部署场景、路由准确性与额度节省结果，作为交付确定性的公开证据。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决付费 AI 编程额度被简单任务消耗、需手动跨工具切换的痛点；不采用则额度提前耗尽或额外付费。公开说明已给出输入（任务）、动作（MCP 路由分发）与交付（终端一条命令完成），属工作流结构推理，尚无用户反馈佐证强度。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较手动切换，freemux 通过一个 MCP 服务器把付费 IDE 变成路由器，按任务难度自动把简单与中等任务分发给免费 CLI，复杂任务留在付费端，省去判断难度、切换工具和搬运上下文这几步，因此额度紧张的重度用户会在日常编码中选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 freemux 仓库的 issue 与 discussion，确认是否有用户报告实际部署、路由准确性与额度节省结果，以及是否出现付费或赞助路径。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -134,28 +134,37 @@
             <span class="field-k">01 · 价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决付费 AI IDE 额度被简单补全与中等重构挤占的问题：低难度请求同样消耗高级额度，开发者需手动切换免费 CLI 才能规避，不解决则复杂任务可用额度被压缩。产品以 MCP 服务器按难度自动分发，交付路径清晰；此为工作流结构推理，尚无用户自述痛点数据。</p>
+          <p>它解决付费 AI 编程额度被简单任务消耗、需手动跨工具切换的痛点；不采用则额度提前耗尽或额外付费。公开说明已给出输入（任务）、动作（MCP 路由分发）与交付（终端一条命令完成），属工作流结构推理，尚无用户反馈佐证强度。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/adam0307a/freemux" target="_blank" rel="noopener">freemux · 2026-12-08 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">02 · 共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库收藏数从 78 升至 169，说明开发者社区持续关注该项目，但收藏与关注只反映注意力，不能证明目标用户已把它留在日常工作流或形成稳定采用；缺少 issue、讨论或用户反馈中的实际使用描述。</p>
+          <p>仓库收藏数从 78 增至 181，说明开发者社区持续关注，但收藏与关注只反映注意力，不能证明目标用户已将其留在工作流或持续使用；缺少 issue、讨论或用户反馈说明实际采用场景。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/adam0307a/freemux" target="_blank" rel="noopener">freemux · 2026-12-08 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">03 · 模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料只有开源仓库说明，未披露定价、付费主体或任何收入路径；开源项目可能靠捐赠、赞助或增值服务变现，但这是判断而非已验证事实，付费方与单位经济均未核验。</p>
+          <p>开源项目未见定价页或付费路径，钱可能来自开发者自用节省额度、企业采购或赞助，均属推断而非已验证事实；缺少任何收入或采购公开记录。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/adam0307a/freemux" target="_blank" rel="noopener">freemux · 2026-12-08 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">04 · 求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>产品承诺按难度自动路由并节省额度，但公开材料未给出可复现的部署文档、路由准确率或额度节省实测，也未说明误路由到免费工具时的质量与安全边界，交付确定性尚缺公开证据。</p>
+          <p>公开材料只有一句话产品说明，缺少部署文档、可复现实测或 issue，无法核对路由准确性、免费 CLI 额度限制与安全边界，交付确定性尚未被公开证据支撑。</p>
         </article>
       </div>
     </details>
@@ -178,7 +187,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-16。未发现仅限该覆盖范围。 · 2026-12-16</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-17。未发现仅限该覆盖范围。 · 2026-12-17</p>
       </div>
     </div>
   </section>
@@ -249,7 +258,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1134 个 →
+        AI + 开发 共 1156 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -341,7 +350,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3858 个案例 · 178 份生意判断</span>
+    <span>3941 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-17</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

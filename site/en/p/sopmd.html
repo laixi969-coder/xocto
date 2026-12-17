@@ -84,15 +84,15 @@
       <div>
         <p class="section-index">01</p>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-16</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-17</p>
       </div>
     </div>
     <div class="product-story-grid">
       <article class="product-panel">
         <span class="field-k">Use case</span>
-        <p class="product-lead">When orchestrating three or more AI agents on a multi-step task, an AI engineer or platform architect needs to write each step&#39;s routing conditions, timeout-decay rules and handoff triggers into one readable plain-text contract so agents execute in agreed order and process changes require editing the document rather than the scheduling code.</p>
-        <p>The current alternative is hard-coding the flow in orchestration scripts or framework configs, or describing steps to agents in natural-language prompts; public materials show organizations already standardize processes with SOP documents, but do not show how multi-agent orchestrators specifically work around this.</p>
-        <p>In multi-agent orchestration, step order, timeouts and handoff conditions are typically scattered across scheduling code and prompts, so any process change means editing code and redeploying; public materials only show that organizations widely use SOP documents to keep processes consistent, and do not record the concrete cost or frequency of leaving this unsolved in multi-agent settings — this pain is a workflow-structure inference.</p>
+        <p class="product-lead">AI engineers or platform architects orchestrating three or more AI agents on a multi-step task need to write routing conditions, timeout-decay rules, and handoff triggers as an executable contract so agents execute in order and workflow changes require editing only the document, not scheduler code.</p>
+        <p>Public material shows teams currently document triggers, steps, and endpoints in written SOPs (ev-170dfba7ac7047c4); in multi-agent settings the inferred alternative is hard-coding routing and handoff logic in scheduler code or framework config.</p>
+        <p>Public material only states that SOPs standardize repeatable work, reduce avoidable errors, and make outcomes more predictable (ev-904b6dee80d9285d); it does not directly record multi-agent orchestration pain. Structural inference: routing and handoff rules scattered in scheduler code force code changes and redeploys whenever a workflow changes, and timeout/decay behavior is hard to audit uniformly.</p>
       </article>
       <article class="product-panel product-panel-call">
         <span class="field-k">xOcto&#39;s call</span>
@@ -102,7 +102,7 @@
       <article class="product-panel">
         <span class="field-k">Reason to use it</span>
         <h3>Why users would choose it</h3>
-        <p>Inference: compared with editing scheduling code, SOP.md consolidates routing conditions, timeout decay and handoff triggers into one plain-text contract, so a process change is a document edit that skips code changes, redeployment and prompt resync; teams that frequently adjust multi-agent flows and want non-scheduler authors to edit them would choose it.</p>
+        <p>Inference: compared with encoding routing in scheduler code, SOP.md lets developers declare per-step routing, timeout decay, and handoff triggers in one plain-text contract, so workflow changes take effect by editing the document—avoiding code edits, redeploys, and scattered timeout checks; teams that frequently adjust multi-agent workflows would choose it during iteration.</p>
       </article>
       <article class="product-panel product-panel-question">
         <span class="field-k">Where the easy answer breaks down</span>
@@ -114,7 +114,7 @@
     <div class="product-audiences">
       <div class="field field-take">
         <span class="field-k">If this is your job</span>
-        <p><strong>Worth trying</strong>. Inference: compared with editing scheduling code, SOP.md consolidates routing conditions, timeout decay and handoff triggers into one plain-text contract, so a process change is a document edit that skips code changes, redeployment and prompt resync; teams that frequently adjust multi-agent flows and want non-scheduler authors to edit them would choose it.</p>
+        <p><strong>Worth trying</strong>. Inference: compared with encoding routing in scheduler code, SOP.md lets developers declare per-step routing, timeout decay, and handoff triggers in one plain-text contract, so workflow changes take effect by editing the document—avoiding code edits, redeploys, and scattered timeout checks; teams that frequently adjust multi-agent workflows would choose it during iteration.</p>
       </div>
       <div class="field">
         <span class="field-k">Entry and what to borrow</span>
@@ -126,7 +126,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>When orchestrating 3+ cooperating AI agents, developers write a single plain-text contract in SOP.md that declares per-step routing conditions, timeout-decay rules, and handoff triggers; agents execute in the agreed sequence, and flow changes are made by editing the document, not scheduler code.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with editing scheduling code, SOP.md consolidates routing conditions, timeout decay and handoff triggers into one plain-text contract, so a process change is a document edit that skips code changes, redeployment and prompt resync; teams that frequently adjust multi-agent flows and want non-scheduler authors to edit them would choose it.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with encoding routing in scheduler code, SOP.md lets developers declare per-step routing, timeout decay, and handoff triggers in one plain-text contract, so workflow changes take effect by editing the document—avoiding code edits, redeploys, and scattered timeout checks; teams that frequently adjust multi-agent workflows would choose it during iteration.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>An English validation note will follow from the public evidence.</p></div>
       </div>
       <div class="gate-audit">
@@ -179,7 +179,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-16</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-17</p>
       </div>
     </div>
   </section>
@@ -206,11 +206,6 @@ Public information is limited; this view will update as more evidence appears.  
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://hooosberg.com/sop/" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">SOP.md</span>
-        <span class="row-desc">Open-source signal · RFC 2119 plain-text workflow contract, time-decaying routing (trails.log) &amp; 7-tool MCP server for AI agents · Report DOI: 10.5281/zenodo.25184179 | repository stars: 103</span>
-        <span class="row-tail">2026-12-05</span>
-      </div></a></li>
       <li><a href="https://workflowautomation.net/blog/standard-operating-procedure-sop" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">Standard Operating Procedure (SOP) – Guide &amp; Examples</span>
         <span class="row-desc">User pain · A standard operating procedure, or SOP, is a set of detailed step-by-step instructions that describe how to carry out any given process. Most companies that are serious about process management use SOPs to manage their day-to-day activities.</span>
@@ -218,8 +213,18 @@ Public information is limited; this view will update as more evidence appears.  
       </div></a></li>
       <li><a href="https://www.atlassian.com/work-management/knowledge-sharing/documentation/standard-operating-procedures" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">SOP: What it is and How to Create One | Atlassian</span>
-        <span class="row-desc">User pain · A standard operating procedure (SOP) is a documented process that ensures consistency and efficiency in workflows.</span>
+        <span class="row-desc">User pain · What is a standard operating procedure (SOP)? A standard operating procedure is a documented set of instructions for completing a routine task consistently. In practical terms, it helps teams standardize repeatable work, reduce avoidable errors, and make outcomes more predictable.</span>
         <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://www.systemhub.com/guides/sop-examples/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">15 SOP Examples: Standard Operating Procedure Samples to Copy (2026)</span>
+        <span class="row-desc">User pain · SOP examples 15 SOP Examples: Standard Operating Procedures You Can Copy Real standard operating procedure examples across sales, marketing, operations, finance, HR and management. Each one shows the trigger, the steps and the endpoint. Copy the structure and adapt it to your business in minutes.</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://hooosberg.com/sop/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">SOP.md</span>
+        <span class="row-desc">Open-source signal · RFC 2119 plain-text workflow contract, time-decaying routing (trails.log) &amp; 7-tool MCP server for AI agents · Report DOI: 10.5281/zenodo.25184179 | repository stars: 103</span>
+        <span class="row-tail">2026-12-05</span>
       </div></a></li>
       <li><a href="https://en.wikipedia.org/wiki/Standard_operating_procedure" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">Standard operating procedure - Wikipedia</span>
@@ -265,7 +270,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../products.html#c=AI%20%2B%20Dev">
-        1134 in AI + Dev →
+        1156 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -357,7 +362,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>3858 cases · 178 business reads</span>
+    <span>3941 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-17</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

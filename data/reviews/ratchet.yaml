@@ -166,3 +166,47 @@
   usage_reason_en: 'Inference: if ratchet statically detects ambiguity and conflicts in instruction files,
     developers could fix rules before commit and reduce agent mis-execution; no user evidence supports
     this choice.'
+- id: req-full-ratchet-2026-12-17
+  project_slug: ratchet
+  level: full
+  reviewed_at: '2026-12-17T02:59:29Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 摘要称其校验 CLAUDE.md 等指令文件的歧义与冲突，但全部证据均为词典、五金棘轮与俚语条目，无任何用户痛点、旧替代行为或采用记录，无法确认需求与刚性。
+    evidence_ids:
+    - ev-504e8690aadc1e6c
+    - ev-454c00659be57b00
+    - ev-1fdefb1130d7e059
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 ratchet 项目官网或代码仓库的 README、issue 与 discussion，确认其规则解析能力、实际使用场景与用户反馈。
+  market: ''
+  job: 使用编码代理的开发者（软件工程师、DevOps 工程师、技术负责人）在提交或修改 CLAUDE.md、AGENTS.md、SKILL.md 等指令文件后，需要确认这些自然语言规则没有歧义、冲突或缺失条件，以便编码代理按预期执行。
+  job_en: Developers using coding agents (software engineers, DevOps engineers, engineering leads) who,
+    after editing CLAUDE.md, AGENTS.md or SKILL.md instruction files, need to confirm the natural-language
+    rules contain no ambiguity, conflicts or missing conditions so the agent behaves as intended.
+  pain: 公开材料未提供任何用户痛点证据：没有用户反馈、issue、讨论或案例说明指令文件模糊或冲突导致编码代理误执行代码的具体代价、频率或后果。摘要中的痛点描述来自产品功能说明，不能作为痛点证据。
+  pain_en: 'Public materials contain no user pain evidence: no feedback, issues, discussions or cases
+    showing the cost, frequency or consequence of ambiguous or conflicting instruction files causing coding
+    agents to mis-execute code. The pain described in the summary comes from product capability text,
+    not user evidence.'
+  current_alternative: 公开材料未说明开发者目前如何完成这项任务，例如人工代码评审指令文件、依赖编码代理自身理解、或在 CI 中运行其他 linter；现有证据（词典、五金工具、俚语条目）与该项目无关。
+  current_alternative_en: Public materials do not show how developers handle this today, e.g. manual review
+    of instruction files, relying on the agent's own interpretation, or other linters in CI; the existing
+    evidence (dictionary, hand tools, slang entries) is unrelated to this project.
+  usage_reason: 无法判断：缺少任何与该项目相关的公开事实，无法说明相较旧做法它通过什么具体动作减少哪一步负担或改善哪项可核对结果。
+  usage_reason_en: 'Cannot be judged: there are no project-relevant public facts to explain which step
+    it reduces or which verifiable result it improves compared with the current approach.'

@@ -1237,3 +1237,44 @@
   usage_reason_en: Public materials do not explain why users choose it; feature descriptions cannot substitute
     for adoption evidence, and the materials cannot show which step burden is reduced or which verifiable
     result improves compared with the old approach.
+- id: req-full-ai-搜索-百度-2026-12-17
+  project_slug: ai-搜索-百度
+  level: full
+  reviewed_at: '2026-12-17T02:55:40Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“把百度搜索改成对话入口，边答问题边往下挖，写作做图也在同一页”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪百度 AI 搜索官方页面是否披露定价、会员权益或企业版方案，并收集公开用户评价与使用数据以核对付费路径和持续使用。
+  market: ''
+  job: 普通用户在 PC 端遇到需要多轮追问的复杂问题时，把百度搜索当作对话入口，边看答案边继续深挖，并在同一页面完成写作或做图等后续任务。
+  job_en: PC users facing complex questions that need follow-up turns use Baidu search as a conversational
+    entry point, digging deeper while reading answers and finishing writing or image tasks on the same
+    page.
+  pain: 传统关键词搜索只返回链接列表，用户要自己点开多个结果、拼接信息并反复改写查询；公开材料未给出用户抱怨或频率数据，痛点强度来自工作流结构推理。
+  pain_en: Keyword search returns link lists, forcing users to open several results, stitch information
+    together and rewrite queries repeatedly; public materials give no user complaints or frequency data,
+    so pain intensity is a workflow-structure inference.
+  current_alternative: 用户目前用传统百度关键词搜索加多个标签页比对，或切换到独立的 AI 聊天工具与写作、绘图工具分别完成。
+  current_alternative_en: Users currently compare results across multiple Baidu keyword-search tabs, or
+    switch to separate AI chat, writing and image tools to finish each step.
+  usage_reason: 推断：产品把追问、AI 阅读和写作做图放在同一对话页，减少用户在搜索结果页、聊天工具和创作工具之间切换与复制上下文的步骤，因此需要连续追问并顺手产出的 PC 用户会在复杂问题上选择它；公开材料没有留存或付费证据。
+  usage_reason_en: 'Inference: the product keeps follow-up questions, AI reading and writing/image creation
+    on one conversational page, cutting the steps of switching between search results, chat tools and
+    creation tools and copying context, so PC users with multi-turn questions would choose it; public
+    materials show no retention or payment evidence.'

@@ -83,15 +83,15 @@
       <div>
         <p class="section-index">01</p>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-16</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-17</p>
       </div>
     </div>
     <div class="product-story-grid">
       <article class="product-panel">
         <span class="field-k">使用场景</span>
-        <p class="product-lead">Windows 开发者或运维人员在本地调试、排查或为 AI agent 配置工具时，需要执行 shell 命令、从网页提取结构化信息并启动 MCP 服务，以拿到命令输出、摘要和可调用端点。</p>
-        <p>公开材料未说明现有替代；结构上可推断用户会用 Windows Terminal/PowerShell、独立网页抓取脚本或浏览器扩展，以及单独部署的 MCP server。</p>
-        <p>公开材料只给出产品定位，未记录用户抱怨；从工作流结构推断，Windows 上分散使用终端、网页抓取脚本和 MCP 服务配置会增加切换与配置负担，但痛点强度与频率尚无用户证据。</p>
+        <p class="product-lead">在 Windows 10/11 上运行 AI 编码 agent 的开发者，在 agent 需要反复调用本地 shell 命令或抓取网页内容时，把命令和 URL 交给一个常驻的独立 Rust 程序，拿到命令输出、结构化网页摘要和可被 agent 调用的 MCP 工具端点。</p>
+        <p>每次工具调用新起 Windows shell 进程（如 cmd/PowerShell 子进程），网页抓取则另用脚本或抓取工具再自行清洗，MCP 侧需自行搭建桥接。</p>
+        <p>公开仓库说明旧做法是每次工具调用都新起一个 Windows shell 进程，agent 多轮调用时反复承担进程启动开销；同时 agent 需要把网页内容压缩成可用输入，而 Windows 上缺少轻量的原生常驻命令执行与 MCP 桥接。</p>
       </article>
       <article class="product-panel product-panel-call">
         <span class="field-k">xOcto 的判断</span>
@@ -101,19 +101,19 @@
       <article class="product-panel">
         <span class="field-k">使用理由</span>
         <h3>为什么用户会选择它</h3>
-        <p>推断：相较分别打开终端、抓取脚本和 MCP 配置，fastsh 以单个 Rust .exe 同时承接命令执行、网页蒸馏和 MCP 启动，减少安装与切换步骤；需要轻量本地工具链的 Windows 开发者可能因此选择它。</p>
+        <p>推断：相较每次新起 shell 进程，fastsh 让 agent 把命令发给一个已在运行的程序，省掉每轮进程启动这一步；网页蒸馏把抓取后的清洗并入同一入口，因此高频多轮调用 agent 的 Windows 开发者会在 agent 循环变长、命令调用变密时选择它。</p>
       </article>
       <article class="product-panel product-panel-question">
         <span class="field-k">还不能轻易下结论的地方</span>
         <h3>真正值得继续追问的矛盾</h3>
-        <p>追踪 fastsh 的 公开代码仓库 issue 与 discussion，确认是否有用户报告实际部署场景、替代的旧流程及命令执行或 MCP 服务的交付结果。</p>
+        <p>追踪 公开代码仓库 仓库的 issue 与 discussion，确认是否有 Windows 开发者报告实际部署、替代了哪种旧流程以及遇到的权限或稳定性问题。</p>
       </article>
     </div>
 
     <div class="product-audiences">
       <div class="field field-take">
         <span class="field-k">如果你正在做这项工作</span>
-        <p><strong>值得试用</strong>。推断：相较分别打开终端、抓取脚本和 MCP 配置，fastsh 以单个 Rust .exe 同时承接命令执行、网页蒸馏和 MCP 启动，减少安装与切换步骤；需要轻量本地工具链的 Windows 开发者可能因此选择它。</p>
+        <p><strong>值得试用</strong>。推断：相较每次新起 shell 进程，fastsh 让 agent 把命令发给一个已在运行的程序，省掉每轮进程启动这一步；网页蒸馏把抓取后的清洗并入同一入口，因此高频多轮调用 agent 的 Windows 开发者会在 agent 循环变长、命令调用变密时选择它。</p>
       </div>
       <div class="field">
         <span class="field-k">怎样切入 / 可以借走什么</span>
@@ -124,9 +124,9 @@
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决 Windows 开发者执行本地命令、提取网页信息并为 AI agent 暴露工具接口的需求；公开材料仅给出产品定位，痛点强度属工作流结构推理，尚无用户抱怨或采用证据。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较分别打开终端、抓取脚本和 MCP 配置，fastsh 以单个 Rust .exe 同时承接命令执行、网页蒸馏和 MCP 启动，减少安装与切换步骤；需要轻量本地工具链的 Windows 开发者可能因此选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 fastsh 的 公开代码仓库 issue 与 discussion，确认是否有用户报告实际部署场景、替代的旧流程及命令执行或 MCP 服务的交付结果。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决 Windows 上 AI agent 反复调用本地命令与网页内容提取的需求，痛点是每次工具调用新起 shell 进程的开销与网页清洗的额外步骤；仓库明确写出旧做法与替代动作，属工作流结构推理，尚无用户反馈佐证强度。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较每次新起 shell 进程，fastsh 让 agent 把命令发给一个已在运行的程序，省掉每轮进程启动这一步；网页蒸馏把抓取后的清洗并入同一入口，因此高频多轮调用 agent 的 Windows 开发者会在 agent 循环变长、命令调用变密时选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 公开代码仓库 仓库的 issue 与 discussion，确认是否有 Windows 开发者报告实际部署、替代了哪种旧流程以及遇到的权限或稳定性问题。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -134,28 +134,28 @@
             <span class="field-k">01 · 价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决 Windows 开发者执行本地命令、提取网页信息并为 AI agent 暴露工具接口的需求；公开材料仅给出产品定位，痛点强度属工作流结构推理，尚无用户抱怨或采用证据。</p>
+          <p>它解决 Windows 上 AI agent 反复调用本地命令与网页内容提取的需求，痛点是每次工具调用新起 shell 进程的开销与网页清洗的额外步骤；仓库明确写出旧做法与替代动作，属工作流结构推理，尚无用户反馈佐证强度。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">02 · 共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料只有 公开代码仓库 仓库与下载页的定位描述，未提供 issue、讨论或用户评价，无法判断目标用户是否形成持续使用共识。</p>
+          <p>公开材料只有仓库与发布页说明，未提供下载量、issue 讨论或用户评价，无法判断目标用户是否已形成持续采用；关注度不能替代采用证据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">03 · 模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>下载页只说明从 公开代码仓库 Releases 获取 x64/ARM64 构建并校验 SHA-256，未见定价、付费主体或收入路径，商业模式无法判断。</p>
+          <p>下载页只给出 x86_64/ARM64 构建与 SHA-256 校验，未披露定价、许可或付费路径；钱可能来自 to C 开发者或 to B 团队采购，这是判断而非已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">04 · 求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料未提供可复现的安装与运行记录、命令执行或网页蒸馏的交付结果，也未说明安全与人工边界，交付确定性尚缺证据。</p>
+          <p>仓库说明常驻程序接收 agent 命令，但缺少可复现的部署文档、权限与安全边界说明，交付能否稳定发生尚未有公开证据。</p>
         </article>
       </div>
     </details>
@@ -178,7 +178,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-16。未发现仅限该覆盖范围。 · 2026-12-16</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-17。未发现仅限该覆盖范围。 · 2026-12-17</p>
       </div>
     </div>
   </section>
@@ -206,17 +206,17 @@
     </div>
     <ul class="rows desk-list">
       <li><a href="https://github.com/QwinkleTee/fastsh" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">fastsh</span>
-        <span class="row-desc">开源信息 · Windows 开发者或运维人员需要快速执行本地命令、提取网页关键信息并为 AI agent 暴露工具接口时，打开这个独立 Rust .exe；它接收 shell 命令或 URL，执行本地命令运行、网页内容结构化提取和 MCP server 启动，用户拿到即时命令输出、结构化摘要和可供 agent 调用的工具端点。具体交互流程与交付细节仍需核验。</span>
-        <span class="row-tail">2026-12-06</span>
-      </div></a></li>
-      <li><a href="https://github.com/QwinkleTee/fastsh/releases" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">github.com</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
       </div></a></li>
       <li><a href="https://fastsh.dev/download/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">fastsh.dev</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://github.com/QwinkleTee/fastsh/releases" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">github.com</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
       </div></a></li>
@@ -259,7 +259,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1134 个 →
+        AI + 开发 共 1156 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -351,7 +351,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3858 个案例 · 178 份生意判断</span>
+    <span>3941 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-17</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

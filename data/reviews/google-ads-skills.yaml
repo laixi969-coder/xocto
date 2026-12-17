@@ -126,3 +126,45 @@
   usage_reason_en: Public materials do not explain why users would choose this product over their existing
     approach; all available evidence consists of generic Google company or search-page descriptions unrelated
     to usage motivation.
+- id: req-full-google-ads-skills-2026-12-17
+  project_slug: google-ads-skills
+  level: full
+  reviewed_at: '2026-12-17T02:57:23Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 候选摘要描述了审计任务与交付物，但所引证据均为 Google 首页、登录页与搜索页，未包含任何用户痛点、旧替代行为或不采用后果的公开事实，无法形成价值结构判断。
+    evidence_ids:
+    - ev-34617ee75a74c864
+    - ev-4ca9e759831b0102
+    - ev-82913035b9a5ad2e
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: xOcto 下一步应自动收集该项目的公开仓库 README、issue 与 discussion，确认其实际输入输出、部署方式与用户反馈，以补足价值关所需的事实。
+  market: ''
+  job: 代理机构投手或独立站运营在每周账户巡检时，处理 Google Ads 的搜索词报告、Smart Bidding 策略与 Performance Max 结构，完成账户审计并产出按账户列出的调整建议清单。
+  job_en: Agency PPC specialists or independent-site operators, during weekly account reviews, process
+    Google Ads search-term reports, Smart Bidding strategies, and Performance Max structures to complete
+    account audits and produce per-account adjustment recommendation lists.
+  pain: 公开材料未提供任何用户痛点证据；候选摘要只描述了产品功能，未说明巡检中具体哪里难受、发生频率或不采用的具体代价。
+  pain_en: Public materials provide no user pain evidence; the candidate summary only describes product
+    features and does not state what specifically hurts during reviews, how often it occurs, or the concrete
+    cost of not adopting it.
+  current_alternative: 公开材料未说明用户目前如何完成账户审计与调整建议，也未说明它实际替代了什么旧流程。
+  current_alternative_en: Public materials do not state how users currently complete account audits and
+    adjustment recommendations, nor what existing workflow it replaces.
+  usage_reason: 公开材料未说明用户相较现有做法为什么会选择它；候选摘要中的功能描述不能替代使用动机证据。
+  usage_reason_en: Public materials do not explain why users would choose it over their existing approach;
+    feature descriptions in the candidate summary cannot substitute for usage-motivation evidence.

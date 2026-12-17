@@ -40,3 +40,43 @@
   usage_reason_en: 'Inference: if stift keeps intent handoff and change review in one place inside the
     codebase, it could cut switching between chat and editor and restating context; unconfirmed because
     feature details are undisclosed.'
+- id: req-full-stift-2026-12-17
+  project_slug: stift
+  level: full
+  reviewed_at: '2026-12-17T03:00:19Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 公开材料仅有一句定位（ev-7ebeb3b91738bf21），未说明 stift 接收什么输入、执行什么动作、交付什么结果，无法还原用户任务与痛点，也未见用户抱怨或案例。
+    evidence_ids:
+    - ev-7ebeb3b91738bf21
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 stift 官网的产品说明、演示文档或公开仓库 README，确认其接收的输入、执行的动作与最终交付物。
+  market: ''
+  job: 开发者在修改代码库时，需要把意图和上下文传达给编码代理并审阅其改动，以完成一次可合并的代码变更。
+  job_en: Developers modifying a codebase need to convey intent and context to a coding agent and review
+    its changes to produce a mergeable code change.
+  pain: 公开材料只有一句定位“a pencil for collaborating with your agent on your codebase”（ev-7ebeb3b91738bf21），未说明具体痛点；从定位推断，代理改动难以在代码库中直接审阅和传达意图，但缺少用户抱怨或案例佐证。
+  pain_en: Public material offers only the positioning line 'a pencil for collaborating with your agent
+    on your codebase' (ev-7ebeb3b91738bf21) and states no specific pain; the positioning implies agent
+    changes are hard to review and direct in the codebase, but no user complaints or cases support this.
+  current_alternative: 推断：开发者目前在聊天窗口与编码代理对话，再在编辑器中手动审阅 diff。
+  current_alternative_en: 'Inference: developers currently converse with coding agents in chat windows
+    and manually review diffs in an editor.'
+  usage_reason: 推断：若 stift 能让意图传达与改动审阅发生在代码库内同一处，可减少在聊天窗口与编辑器之间切换和复述上下文的步骤；因功能细节未披露，尚不能确认。
+  usage_reason_en: 'Inference: if stift keeps intent handoff and change review in one place inside the
+    codebase, it could cut switching between chat and editor and restating context; unconfirmed because
+    feature details are undisclosed.'

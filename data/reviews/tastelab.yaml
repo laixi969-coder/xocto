@@ -41,3 +41,50 @@
     server usable by both humans and AI coding agents, letting teams calibrate preferences before agents
     edit interfaces and reducing page-by-page rework; product teams with design systems would choose it
     when agents frequently modify interfaces.'
+- id: req-full-tastelab-2026-12-17
+  project_slug: tastelab
+  level: full
+  reviewed_at: '2026-12-17T03:00:29Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 AI 编码代理改界面时设计与文案偏离团队规范、需要反复返工的问题；工作流结构成立，但具体校准动作仍待核验。
+    evidence_ids:
+    - ev-6e8670b82afa9e41
+  - gate: consensus
+    status: insufficient
+    reason: 仓库有 359 星和 8 个 fork，说明开发者关注，但没有团队采用或持续使用的公开证据。
+    evidence_ids:
+    - ev-6e8670b82afa9e41
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未披露定价或商业收费方式；可能的付费方是使用设计系统的产品团队或设计工具厂商，这是推断。
+    evidence_ids:
+    - ev-6e8670b82afa9e41
+  - gate: truth
+    status: insufficient
+    reason: 材料只有仓库简介，尚不能确认校准结果是否可复现、代理能否稳定读取，以及人工确认边界。
+    evidence_ids:
+    - ev-6e8670b82afa9e41
+  next_validation: 查看 tastelab 仓库的 README、部署文档和 issue 讨论，确认校准流程、代理接入方式及是否有团队实际使用案例。
+  market: ''
+  job: 产品设计师或前端工程师在让 AI 编码代理修改界面时，需要把团队的设计规范、动效参数和 UI 文案语气校准成代理可读取的偏好，再让代理据此产出页面。
+  job_en: Product designers or frontend engineers, when having AI coding agents modify interfaces, need
+    to calibrate team design rules, motion parameters, and UI copy tone into preferences an agent can
+    read, then have the agent produce pages accordingly.
+  pain: 公开仓库简介只说明产品定位，未直接记录用户抱怨；结构推理是：AI 编码代理能改代码，但容易产出与团队设计系统、动效规范和文案语气不一致的界面，设计师和工程师需要反复返工或手工修正。
+  pain_en: The public repository description states only the product positioning and records no direct
+    user complaints; the structural inference is that AI coding agents can edit code but tend to produce
+    interfaces inconsistent with team design systems, motion standards, and copy tone, forcing designers
+    and engineers into repeated rework or manual fixes.
+  current_alternative: 公开材料未说明团队当前的具体替代流程；结构推理是，团队通常靠设计规范文档、组件库、截图对比和人工代码审查来约束代理输出，缺少可交互的校准环节。
+  current_alternative_en: Public materials do not describe teams' current substitute workflow; the structural
+    inference is that teams typically rely on design-system docs, component libraries, screenshot comparison,
+    and manual code review to constrain agent output, lacking an interactive calibration step.
+  usage_reason: 推断：tastelab 把设计、动效和 UI 文案的校准做成人类与 AI 编码代理都能使用的交互式服务器，让团队在代理改界面前先校准偏好，减少事后逐页返工；有设计系统的产品团队在代理频繁改界面时会选择它。
+  usage_reason_en: 'Inference: tastelab turns design, motion, and UI copy calibration into an interactive
+    server usable by both humans and AI coding agents, letting teams calibrate preferences before agents
+    edit interfaces and reducing page-by-page rework; product teams with design systems would choose it
+    when agents frequently modify interfaces.'

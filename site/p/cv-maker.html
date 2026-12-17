@@ -83,15 +83,15 @@
       <div>
         <p class="section-index">01</p>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-16</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-17</p>
       </div>
     </div>
     <div class="product-story-grid">
       <article class="product-panel">
         <span class="field-k">使用场景</span>
-        <p class="product-lead">求职者在投递前整理个人经历与目标职位信息，需要针对不同岗位生成或修改简历，并管理多份求职材料。</p>
-        <p>Canva 等在线简历模板站（公开页面强调选模板、无需设计技能即可生成专业简历），以及 Word 手工修改或把经历粘贴进通用聊天助手。</p>
-        <p>公开材料仅说明产品是本地优先、通过 MCP 与 Claude 协作的求职应用；痛点来自工作流推理：简历需按岗位反复改写，经历与职位信息分散在本地文件，手工复制到在线模板站既重复又涉及隐私顾虑。</p>
+        <p class="product-lead">求职者在投递前针对具体职位整理本地简历与职位描述，需要让 Claude 读取这些材料并生成或修改简历、管理多份求职材料。</p>
+        <p>Canva 等在线简历模板站（公开页面称可免去数小时排版与字体选择）、Word 手工修改，或把经历直接粘贴进通用聊天助手。</p>
+        <p>公开材料只给出产品定位，未直接记录用户抱怨；结构推理上，针对不同职位反复改写简历、经历与职位信息分散在本地文件、手工复制进在线模板站既费时又涉及隐私，是这类任务的固有痛点。</p>
       </article>
       <article class="product-panel product-panel-call">
         <span class="field-k">xOcto 的判断</span>
@@ -101,19 +101,19 @@
       <article class="product-panel">
         <span class="field-k">使用理由</span>
         <h3>为什么用户会选择它</h3>
-        <p>推断：相较手工复制到模板站，它让 Claude 通过 MCP 直接读取本地简历与职位信息并产出修改稿，省去重复粘贴与上传步骤，同时数据留在本地；频繁按岗位改简历且在意隐私的求职者会因此选择它。</p>
+        <p>推断：相较把经历手工复制进 Canva 模板站或聊天窗口，它通过 MCP 让 Claude 直接读取本地简历与职位信息并产出修改稿，省去重复粘贴与上传步骤，并把材料留在本地；频繁按职位改简历且在意隐私的求职者会因此选择它。</p>
       </article>
       <article class="product-panel product-panel-question">
         <span class="field-k">还不能轻易下结论的地方</span>
         <h3>真正值得继续追问的矛盾</h3>
-        <p>查看该开源仓库的 README、issue 与 discussion，确认简历生成的具体输入输出、人工确认流程、本地数据权限边界及是否有用户使用反馈。</p>
+        <p>追踪该 公开代码仓库 仓库的 README、issue 与 discussion，确认简历生成的输入输出格式、人工确认流程及是否有用户使用反馈。</p>
       </article>
     </div>
 
     <div class="product-audiences">
       <div class="field field-take">
         <span class="field-k">如果你正在做这项工作</span>
-        <p><strong>值得试用</strong>。推断：相较手工复制到模板站，它让 Claude 通过 MCP 直接读取本地简历与职位信息并产出修改稿，省去重复粘贴与上传步骤，同时数据留在本地；频繁按岗位改简历且在意隐私的求职者会因此选择它。</p>
+        <p><strong>值得试用</strong>。推断：相较把经历手工复制进 Canva 模板站或聊天窗口，它通过 MCP 让 Claude 直接读取本地简历与职位信息并产出修改稿，省去重复粘贴与上传步骤，并把材料留在本地；频繁按职位改简历且在意隐私的求职者会因此选择它。</p>
       </div>
       <div class="field">
         <span class="field-k">怎样切入 / 可以借走什么</span>
@@ -124,9 +124,9 @@
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决求职者按岗位反复改写简历、管理求职材料的需求；痛点具体，旧替代（Canva 等在线模板站、Word 手工改）明确，不采用则重复粘贴且数据外传。此为工作流结构推理，非用户口述。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较手工复制到模板站，它让 Claude 通过 MCP 直接读取本地简历与职位信息并产出修改稿，省去重复粘贴与上传步骤，同时数据留在本地；频繁按岗位改简历且在意隐私的求职者会因此选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>查看该开源仓库的 README、issue 与 discussion，确认简历生成的具体输入输出、人工确认流程、本地数据权限边界及是否有用户使用反馈。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决求职者按职位反复改写简历、管理求职材料的需求；痛点在于手工复制到在线模板站费时且有隐私顾虑，Canva 公开页面亦承认排版耗时。交付闭环（本地文件经 MCP 进入 Claude 生成修改稿）属工作流结构推理，非用户采用证据。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较把经历手工复制进 Canva 模板站或聊天窗口，它通过 MCP 让 Claude 直接读取本地简历与职位信息并产出修改稿，省去重复粘贴与上传步骤，并把材料留在本地；频繁按职位改简历且在意隐私的求职者会因此选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪该 公开代码仓库 仓库的 README、issue 与 discussion，确认简历生成的输入输出格式、人工确认流程及是否有用户使用反馈。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -134,9 +134,10 @@
             <span class="field-k">01 · 价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决求职者按岗位反复改写简历、管理求职材料的需求；痛点具体，旧替代（Canva 等在线模板站、Word 手工改）明确，不采用则重复粘贴且数据外传。此为工作流结构推理，非用户口述。</p>
+          <p>它解决求职者按职位反复改写简历、管理求职材料的需求；痛点在于手工复制到在线模板站费时且有隐私顾虑，Canva 公开页面亦承认排版耗时。交付闭环（本地文件经 MCP 进入 Claude 生成修改稿）属工作流结构推理，非用户采用证据。</p>
           <div class="gate-links" aria-label="需求证据档">
-            <a href="https://www.canva.com/create/cv/" target="_blank" rel="noopener">canva.com ↗</a>
+            <a href="https://github.com/Tibab222/cvMaker" target="_blank" rel="noopener">CV Maker · 2026-12-15 ↗</a>
+            <a href="https://www.canva.com/create/resumes/" target="_blank" rel="noopener">canva.com ↗</a>
           </div>
         </article>
         <article class="gate-row">
@@ -144,21 +145,31 @@
             <span class="field-k">02 · 共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仅有仓库自述与少量社区关注，无用户反馈、issue 讨论或采用数据，无法判断求职者是否形成使用共识；Canva 页面只说明旧替代存在，不证明本产品被采用。</p>
+          <p>仅有仓库一句定位描述，无 star、issue、用户反馈或采用数据；Canva 页面只证明旧替代存在，不能说明求职者已形成使用共识。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/Tibab222/cvMaker" target="_blank" rel="noopener">CV Maker · 2026-12-15 ↗</a>
+            <a href="https://www.canva.com/create/cv/" target="_blank" rel="noopener">canva.com ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">03 · 模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源免费，未披露定价或付费路径；可能的买方是求职者个人或招聘服务机构，这是判断而非已验证事实，存在只有关注没有付费的风险。</p>
+          <p>开源本地应用，未披露定价或付费路径；可能的买方是求职者个人或招聘服务机构，这是判断而非已验证事实，且无融资叙事支撑。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/Tibab222/cvMaker" target="_blank" rel="noopener">CV Maker · 2026-12-15 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">04 · 求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>材料未说明简历生成质量、人工确认环节与交付确定性，也未说明 MCP 读取本地文件的权限边界，需查看仓库文档或实测确认承诺能否稳定兑现。</p>
+          <p>材料未说明输入格式、简历生成质量、人工确认环节与交付确定性，无法核对承诺能否稳定兑现；本地优先与 MCP 读取属产品自述。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/Tibab222/cvMaker" target="_blank" rel="noopener">CV Maker · 2026-12-15 ↗</a>
+          </div>
         </article>
       </div>
     </details>
@@ -181,7 +192,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-16。未发现仅限该覆盖范围。 · 2026-12-16</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-17。未发现仅限该覆盖范围。 · 2026-12-17</p>
       </div>
     </div>
   </section>
@@ -208,15 +219,20 @@
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://github.com/Tibab222/cvMaker" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">CV Maker</span>
-        <span class="row-desc">采用信号</span>
-        <span class="row-tail">2026-12-15</span>
-      </div></a></li>
       <li><a href="https://www.canva.com/create/cv/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">canva.com</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://www.canva.com/create/resumes/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">canva.com</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://github.com/Tibab222/cvMaker" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">CV Maker</span>
+        <span class="row-desc">采用信号</span>
+        <span class="row-tail">2026-12-15</span>
       </div></a></li>
     </ul>
   </section>
@@ -257,7 +273,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E6%95%88%E7%8E%87">
-        AI + 效率 共 583 个 →
+        AI + 效率 共 592 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -349,7 +365,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3858 个案例 · 178 份生意判断</span>
+    <span>3941 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-17</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

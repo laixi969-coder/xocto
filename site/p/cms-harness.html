@@ -83,37 +83,37 @@
       <div>
         <p class="section-index">01</p>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-14</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-17</p>
       </div>
     </div>
     <div class="product-story-grid">
       <article class="product-panel">
         <span class="field-k">使用场景</span>
-        <p class="product-lead">全栈开发、小团队技术负责人</p>
-        <p>公开材料尚未说明用户目前如何完成这项工作、它实际替代了什么。</p>
-        <p>它试图减少完成这项任务时的摩擦；公开用户材料尚未说明不解决的具体代价、发生频率或后果。</p>
+        <p class="product-lead">独立开发者或小团队技术负责人在需要上线一个内部工具或小型业务站点时，用自然语言描述页面、后端逻辑与数据结构，由 AI 生成草稿，人工审核后发布到单个 Rust 二进制中运行。</p>
+        <p>公开材料未说明用户当前做法；结构上对应的旧替代是手工搭建脚手架（如 Next.js 加数据库加托管平台）、使用低代码平台，或直接让通用 AI 编码助手生成代码后自行部署。</p>
+        <p>公开材料只给出产品定位，未提供用户抱怨；从工作流结构推断，痛点在于小团队要从零选框架、写样板代码、配数据库并部署，这些环节耗时且需要全栈技能，而小团队往往只有一两个人能承担。</p>
       </article>
       <article class="product-panel product-panel-call">
         <span class="field-k">xOcto 的判断</span>
-        <h3>问题已识别，需求强度未明</h3>
+        <h3>需求有依据</h3>
         <p>趋势：应用搭建正从 SaaS 无代码平台向自托管单二进制交付迁移，用户开始按结果而非按席位付费。切入：从小型代理机构或电商卖家的内部后台入手，旧流程是花两周请人写一个管理面板，现在用一段描述换可发布草稿、半天上线。</p>
       </article>
       <article class="product-panel">
         <span class="field-k">使用理由</span>
         <h3>为什么用户会选择它</h3>
-        <p>用户要完成的任务是：全栈开发、小团队技术负责人；现有材料尚未说明，用户相较原有做法为什么会选择它。</p>
+        <p>推断：相较手工搭脚手架，产品把页面、后端与数据结构一次性生成草稿并打包进单个二进制，省去选框架、写样板和配数据库这几步；相较通用 AI 编码助手，它把生成结果直接放进可发布的应用环境，减少用户自行拼装与部署的环节，因此缺全栈人手的独立开发者会在需要快速上线小工具时选择它。</p>
       </article>
       <article class="product-panel product-panel-question">
         <span class="field-k">还不能轻易下结论的地方</span>
         <h3>真正值得继续追问的矛盾</h3>
-        <p>公开补证：追踪项目文档、issue 和 discussion，确认谁在何种强场景部署、替代了什么旧流程。</p>
+        <p>追踪 cms-harness 仓库的 issue、discussion 与 README 部署文档，确认是否有用户报告实际部署场景、替代的旧流程及生成草稿的审核结果。</p>
       </article>
     </div>
 
     <div class="product-audiences">
       <div class="field field-take">
         <span class="field-k">如果你正在做这项工作</span>
-        <p><strong>值得拆解</strong>。用户要完成的任务是：全栈开发、小团队技术负责人；现有材料尚未说明，用户相较原有做法为什么会选择它。</p>
+        <p><strong>值得试用</strong>。推断：相较手工搭脚手架，产品把页面、后端与数据结构一次性生成草稿并打包进单个二进制，省去选框架、写样板和配数据库这几步；相较通用 AI 编码助手，它把生成结果直接放进可发布的应用环境，减少用户自行拼装与部署的环节，因此缺全栈人手的独立开发者会在需要快速上线小工具时选择它。</p>
       </div>
       <div class="field">
         <span class="field-k">怎样切入 / 可以借走什么</span>
@@ -124,38 +124,44 @@
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>独立开发者或小团队需要快速搭建全栈 Web 应用时，用自然语言描述需求，AI 生成页面、后端逻辑和数据结构草稿，打包进单个 Rust 二进制；人工审核后直接发布，省去手动选框架、写样板代码和配数据库的环节。</p></div>
-        <div><span class="field-k">工作流推理</span><p>用户要完成的任务是：全栈开发、小团队技术负责人；现有材料尚未说明，用户相较原有做法为什么会选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>公开补证：追踪项目文档、issue 和 discussion，确认谁在何种强场景部署、替代了什么旧流程。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决小团队快速上线全栈 Web 应用的需求，痛点是从选框架、写样板到配数据库的重复劳动；公开说明给出自然语言输入、AI 生成草稿、人工审核发布、单二进制交付的闭环，属工作流结构推理，尚无用户抱怨或采用证据。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较手工搭脚手架，产品把页面、后端与数据结构一次性生成草稿并打包进单个二进制，省去选框架、写样板和配数据库这几步；相较通用 AI 编码助手，它把生成结果直接放进可发布的应用环境，减少用户自行拼装与部署的环节，因此缺全栈人手的独立开发者会在需要快速上线小工具时选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 cms-harness 仓库的 issue、discussion 与 README 部署文档，确认是否有用户报告实际部署场景、替代的旧流程及生成草稿的审核结果。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">01 · 价值</span>
-            <strong>证据不足</strong>
+            <strong>已有支持</strong>
           </div>
-          <p>产品主张帮助用户完成：“独立开发者或小团队需要快速搭建全栈 Web 应用时，用自然语言描述需求，AI 生成页面、后端逻辑和数据结构草稿，打包进单个 Rust 二进制；人工审核后直接发布，省去手动选框架、写样板代码和配数据库的”。具体痛点强度与不采用代价尚未由用户证据核验。</p>
+          <p>它解决小团队快速上线全栈 Web 应用的需求，痛点是从选框架、写样板到配数据库的重复劳动；公开说明给出自然语言输入、AI 生成草稿、人工审核发布、单二进制交付的闭环，属工作流结构推理，尚无用户抱怨或采用证据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">02 · 共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>已有采用或关注仍应记录，但不能替代痛点证据；公开代码仓库记录为 161 个收藏、22 个复刻；这说明社区注意到它，但不足以证明目标用户会持续使用或付费。</p>
+          <p>仓库收藏数从 57 升至 161，说明开发者社区持续关注，但收藏与关注只反映关注度，不能证明目标用户已把它留在工作流中；公开材料缺少 issue、discussion 或用户反馈说明谁在何种场景使用。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/Michaelzhao9/cms-harness" target="_blank" rel="noopener">cms-harness · 2026-11-25 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">03 · 模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>付费主体、定价与单位经济尚未核验；这是商业证据缺口，不反推问题不存在。</p>
+          <p>公开材料未给出定价、付费主体或收入路径；开源仓库形态下钱可能来自 to B 支持、托管服务或 to VC，这是判断而非已验证事实，缺少付费与单位经济证据。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/Michaelzhao9/cms-harness" target="_blank" rel="noopener">cms-harness · 2026-11-25 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">04 · 求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>交付能否稳定发生、以及人工与安全边界，尚缺可复现的公开证据。</p>
+          <p>产品承诺 AI 生成草稿后人工审核发布，但公开材料未提供可复现的生成质量、审核边界或安全约束证据，交付能否稳定发生尚无法核对。</p>
         </article>
       </div>
     </details>
@@ -249,7 +255,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1134 个 →
+        AI + 开发 共 1156 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -341,7 +347,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3858 个案例 · 178 份生意判断</span>
+    <span>3941 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-17</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

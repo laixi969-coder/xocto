@@ -125,3 +125,48 @@
   usage_reason_en: Public materials do not explain why users would choose it over existing practice; all
     available evidence points to unrelated same-name entities (a US laboratory, an amateur esports league)
     and cannot support adoption motivation.
+- id: req-full-ael-2026-12-17
+  project_slug: ael
+  level: full
+  reviewed_at: '2026-12-17T02:55:19Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决架构漂移检测需求，但所引证据均为同名医疗实验室与教育机构页面，与该项目无关；公开材料未提供任何用户痛点、替代行为或产品交付证据，无法形成价值判断。
+    evidence_ids:
+    - ev-7158dc4858a839ae
+    - ev-3a13ce9bb3657984
+    - ev-1445d8ed7930b924
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 重新定位 ael 项目自身的公开仓库、README 与 issue，替换当前指向同名医疗/教育机构的无关证据。
+  market: ''
+  job: 技术负责人或资深工程师在接手遗留仓库、做架构重构或团队扩张时，处理仓库源码与设计文档，生成并维护一份绑定到代码行的机器可校验意图与行为规格，以检测架构漂移。
+  job_en: Tech leads or senior engineers taking over legacy repositories, doing architecture refactors,
+    or scaling teams process source code and design docs to generate and maintain a machine-checkable
+    intent and behavior spec bound to code lines, detecting architecture drift.
+  pain: 公开材料未提供用户痛点证据；从工作流结构推理，设计文档与代码脱节、逐文件 review 难以确认架构一致性，架构漂移会在重构或人员扩张时放大返工成本。
+  pain_en: Public materials provide no user pain evidence; by workflow-structure inference, design docs
+    drift from code, file-by-file review struggles to confirm architectural consistency, and architecture
+    drift amplifies rework during refactors or team growth.
+  current_alternative: 公开材料未说明现有替代；结构上对应人工阅读设计文档、逐文件代码评审、架构图维护或静态分析工具。
+  current_alternative_en: Public materials do not describe current alternatives; structurally these correspond
+    to manually reading design docs, file-by-file code review, maintaining architecture diagrams, or static
+    analysis tools.
+  usage_reason: 推断：相较人工读文档和逐文件 review，ael 用 AI 生成绑定到代码行的机器可校验规格，把“确认代码是否偏离架构”从人工比对变成可自动检测的步骤，适合接手遗留仓库或重构前需要快速建立架构基线的团队。
+  usage_reason_en: 'Inference: versus manually reading docs and file-by-file review, ael uses AI to generate
+    a machine-checkable spec bound to code lines, turning architecture-conformance checking from manual
+    comparison into an automatable step, suited to teams needing a quick architecture baseline before
+    legacy takeover or refactor.'

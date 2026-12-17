@@ -83,15 +83,15 @@
       <div>
         <p class="section-index">01</p>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-16</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-17</p>
       </div>
     </div>
     <div class="product-story-grid">
       <article class="product-panel">
         <span class="field-k">使用场景</span>
-        <p class="product-lead">持有已停更的 2nd-gen Echo Dot 的 AI 硬件爱好者，在希望把家中闲置音箱接入 ChatGPT 或自建开源语音 AI 栈时，需要把该设备刷成可联网的 Wi-Fi 语音终端，完成语音输入与后端切换。</p>
-        <p>继续使用原厂 Alexa 生态（功能停滞、后端不可换），或购买新的语音 AI 硬件/自建树莓派等语音终端；公开材料未说明用户实际采用哪种替代。</p>
-        <p>公开材料显示该设备已停更，原厂语音服务不再演进且后端不可自由更换；用户若想用上新的语音 AI 能力，要么继续受限于原厂封闭生态，要么另购新硬件。这是从产品定位与停更事实作出的结构推理，尚无用户抱怨原文。</p>
+        <p class="product-lead">持有已停更的 2nd-gen Echo Dot 的 AI 硬件爱好者，在希望把家中闲置音箱接入 ChatGPT 或开源语音 AI 栈时，需要刷入 postmarketOS/Nura 与 dotdot 单文件，把设备变成可自由切换后端的 Wi-Fi 语音输入点。</p>
+        <p>公开材料未直接描述旧做法；从产品定位推断，替代方式是继续使用原厂 Alexa 生态、另购支持自定义后端的智能音箱，或自行拼装树莓派等语音终端。</p>
+        <p>公开材料显示该设备已停更，原厂语音助手无法接入用户自选的 AI 后端；用户要么继续被锁定在旧生态，要么另购新硬件。刷机与 Wi-Fi 配置仍需手动完成，说明改造门槛真实存在。</p>
       </article>
       <article class="product-panel product-panel-call">
         <span class="field-k">xOcto 的判断</span>
@@ -101,19 +101,19 @@
       <article class="product-panel">
         <span class="field-k">使用理由</span>
         <h3>为什么用户会选择它</h3>
-        <p>推断：相较继续用原厂生态或另购硬件，dotdot 以单个 Rust 二进制把已有 Echo Dot 直接变成可换后端的 Wi-Fi 语音卫星，省去购买新设备与自行拼装语音栈的步骤，因此持有闲置 Dot 且想接 ChatGPT 或开源语音栈的爱好者会在想复用旧硬件时选择它。</p>
+        <p>推断：相较另购新硬件或自行拼装，dotdot 以单个 Rust 二进制把已刷 postmarketOS/Nura 的 Echo Dot 直接变成可换后端的语音卫星，省去自建语音终端与硬件采购，因此持有该停更设备的爱好者会在想接入自选 AI 栈时选择它。</p>
       </article>
       <article class="product-panel product-panel-question">
         <span class="field-k">还不能轻易下结论的地方</span>
         <h3>真正值得继续追问的矛盾</h3>
-        <p>追踪 dotdot 仓库的 issue、discussion 与 README 部署文档，确认实际部署者、刷机成功率与所替代的旧流程。</p>
+        <p>追踪 dotdot 仓库的 issue、discussion 与 README 部署文档，确认实际部署者、失败率与替代的旧流程。</p>
       </article>
     </div>
 
     <div class="product-audiences">
       <div class="field field-take">
         <span class="field-k">如果你正在做这项工作</span>
-        <p><strong>值得试用</strong>。推断：相较继续用原厂生态或另购硬件，dotdot 以单个 Rust 二进制把已有 Echo Dot 直接变成可换后端的 Wi-Fi 语音卫星，省去购买新设备与自行拼装语音栈的步骤，因此持有闲置 Dot 且想接 ChatGPT 或开源语音栈的爱好者会在想复用旧硬件时选择它。</p>
+        <p><strong>值得试用</strong>。推断：相较另购新硬件或自行拼装，dotdot 以单个 Rust 二进制把已刷 postmarketOS/Nura 的 Echo Dot 直接变成可换后端的语音卫星，省去自建语音终端与硬件采购，因此持有该停更设备的爱好者会在想接入自选 AI 栈时选择它。</p>
       </div>
       <div class="field">
         <span class="field-k">怎样切入 / 可以借走什么</span>
@@ -124,9 +124,9 @@
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决的是把已停更的 2nd-gen Echo Dot 复用为可换后端的 Wi-Fi 语音终端这一需求；痛点在于原厂生态封闭、后端不可换，不采用则只能继续受限或另购硬件。公开仓库说明可还原输入（旧 Dot）、动作（刷入单文件 Rust 二进制）与交付（可接 ChatGPT 或开源语音栈的语音输入点），属工作流结构推理，尚无用户抱怨原文。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较继续用原厂生态或另购硬件，dotdot 以单个 Rust 二进制把已有 Echo Dot 直接变成可换后端的 Wi-Fi 语音卫星，省去购买新设备与自行拼装语音栈的步骤，因此持有闲置 Dot 且想接 ChatGPT 或开源语音栈的爱好者会在想复用旧硬件时选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 dotdot 仓库的 issue、discussion 与 README 部署文档，确认实际部署者、刷机成功率与所替代的旧流程。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决停更 Echo Dot 无法接入自选语音 AI 后端的需求，痛点是设备闲置或被迫另购硬件；公开说明给出输入（已刷 postmarketOS/Nura 的 Echo Dot）、动作（单 Rust 二进制）与交付（Wi-Fi 语音卫星），属工作流结构推理，痛点刚性成立。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较另购新硬件或自行拼装，dotdot 以单个 Rust 二进制把已刷 postmarketOS/Nura 的 Echo Dot 直接变成可换后端的语音卫星，省去自建语音终端与硬件采购，因此持有该停更设备的爱好者会在想接入自选 AI 栈时选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 dotdot 仓库的 issue、discussion 与 README 部署文档，确认实际部署者、失败率与替代的旧流程。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -134,28 +134,28 @@
             <span class="field-k">01 · 价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决的是把已停更的 2nd-gen Echo Dot 复用为可换后端的 Wi-Fi 语音终端这一需求；痛点在于原厂生态封闭、后端不可换，不采用则只能继续受限或另购硬件。公开仓库说明可还原输入（旧 Dot）、动作（刷入单文件 Rust 二进制）与交付（可接 ChatGPT 或开源语音栈的语音输入点），属工作流结构推理，尚无用户抱怨原文。</p>
+          <p>它解决停更 Echo Dot 无法接入自选语音 AI 后端的需求，痛点是设备闲置或被迫另购硬件；公开说明给出输入（已刷 postmarketOS/Nura 的 Echo Dot）、动作（单 Rust 二进制）与交付（Wi-Fi 语音卫星），属工作流结构推理，痛点刚性成立。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">02 · 共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库收藏数从 59 升至 100，说明社区持续关注，但收藏与关注只属规模信号，不能证明目标用户已持续使用或形成共识；公开材料缺少 issue、discussion 或用户反馈来显示谁在何种场景部署。</p>
+          <p>仓库收藏从 59 增至 100，说明英文开发者社区持续关注；但收藏只反映关注度，公开材料没有 issue、讨论或用户反馈证明目标用户已把它留在工作流中。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">03 · 模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>这是开源单二进制项目，公开材料未见定价、赞助或商业授权信息；钱可能来自爱好者自用（to C）或后续商业支持，但均为判断而非已验证事实，付费路径与单位经济尚未核验。</p>
+          <p>这是开源单文件项目，公开材料没有定价、赞助、商业授权或采购记录；钱可能来自爱好者自用或社区赞助，属判断而非已验证事实，付费路径尚未核验。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">04 · 求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>刷机与 Wi-Fi 配置仍需用户手动完成，公开材料未提供部署文档、可复现实测或 issue 记录来证明交付能稳定发生，也未说明安全与人工边界；交付确定性尚缺公开证据。</p>
+          <p>公开说明承认刷机与 Wi-Fi 配置仍需用户手动完成，但缺少部署文档、可复现实测或 issue 记录来确认交付能否稳定发生，以及失败与安全边界。</p>
         </article>
       </div>
     </details>
@@ -178,7 +178,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-16。未发现仅限该覆盖范围。 · 2026-12-16</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-17。未发现仅限该覆盖范围。 · 2026-12-17</p>
       </div>
     </div>
   </section>
@@ -249,7 +249,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E7%94%9F%E6%B4%BB">
-        AI + 生活 共 342 个 →
+        AI + 生活 共 351 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -341,7 +341,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3858 个案例 · 178 份生意判断</span>
+    <span>3941 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-17</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

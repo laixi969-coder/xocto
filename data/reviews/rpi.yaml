@@ -40,3 +40,48 @@
   usage_reason_en: 'Inference: Rpi offers a native desktop workbench and inherits the rpi extension ecosystem,
     letting developers manage agents and plugins in one window and reducing switching between terminal
     and editor, so developers who prefer desktop environments would try it.'
+- id: req-full-rpi-2026-12-17
+  project_slug: rpi
+  level: full
+  reviewed_at: '2026-12-17T02:59:39Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者在本地运行智能体时缺少原生桌面工作台与扩展管理的问题：命令行智能体需在终端与编辑器间切换，Rpi 以原生桌面工作台承载智能体与插件。此为工作流结构推理，公开材料无用户抱怨或采用记录。
+    evidence_ids:
+    - ev-428f842f15f8488b
+  - gate: consensus
+    status: insufficient
+    reason: 仅有内测发布帖且无评论，缺少用户反馈、采用或持续使用数据；公开关注度不能替代采用证据。
+    evidence_ids:
+    - ev-428f842f15f8488b
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露商业化路径或付费方，收入模式尚不明确；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-428f842f15f8488b
+  - gate: truth
+    status: insufficient
+    reason: 未说明智能体任务范围、权限边界与交付结果，承诺能否确定性交付无法核对。
+    evidence_ids:
+    - ev-428f842f15f8488b
+  next_validation: 查看 Rpi 主仓库的 issue 与讨论，确认其智能体任务范围、扩展生态与用户实际使用反馈。
+  market: ''
+  job: 开发者在本地桌面环境中打开 Rpi 工作台，让智能体处理代码与项目文件，完成开发任务并管理扩展插件。
+  job_en: Developers open the Rpi workbench in a local desktop environment, let agents work on code and
+    project files to complete development tasks, and manage extensions.
+  pain: 公开材料只说明产品形态（原生桌面工作台、继承 rpi 扩展生态、跨网漫游、低资源占用），未提供用户抱怨或采用记录；从工作流结构推断，命令行智能体缺少原生界面与扩展管理，开发者需在终端与编辑器间切换。
+  pain_en: Public material only describes the product form (native desktop workbench, inherited rpi extension
+    ecosystem, cross-network roaming, low resource use) with no user complaints or adoption records; by
+    workflow inference, command-line agents lack a native interface and extension management, forcing
+    switching between terminal and editor.
+  current_alternative: 在终端运行命令行智能体，或使用编辑器内置的智能体插件（如 VS Code 类扩展）。
+  current_alternative_en: Running command-line agents in a terminal, or using agent plugins built into
+    editors such as VS Code-style extensions.
+  usage_reason: 推断：相较终端加编辑器的旧做法，Rpi 把智能体、项目文件与扩展插件放进同一个原生桌面窗口，减少在终端与编辑器之间切换和单独管理插件的步骤，因此偏好桌面环境、需要跨网漫游的开发者会试用它。
+  usage_reason_en: 'Inference: compared with the terminal-plus-editor workflow, Rpi puts agents, project
+    files and extension plugins in one native desktop window, cutting the switching between terminal and
+    editor and the separate plugin management, so developers who prefer a desktop environment and need
+    cross-network roaming would try it.'

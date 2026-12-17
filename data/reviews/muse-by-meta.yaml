@@ -573,3 +573,50 @@
   usage_reason_en: 'Inference: Muse keeps generation, editing, and connected-app actions in one conversation
     and lets users start on glasses and review changes on a phone, cutting app switching and manual entry;
     users who need hands-free task capture or quick social content would choose it.'
+- id: req-full-muse-by-meta-2026-12-17
+  project_slug: muse-by-meta
+  level: full
+  reviewed_at: '2026-12-17T02:58:31Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决用户把想法变成可分享图片视频、把眼前信息变成提醒或日历事项的需求，痛点在于多应用切换和手动录入；结构上成立，属工作流推理。
+    evidence_ids:
+    - ev-737b601af3e88bc9
+    - ev-408911e00f9521ca
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料仅显示 Muse 平台提供连接器、官网强调无代码网页，缺少用户反馈、留存或重复使用证据，无法判断是否形成持续采用。
+    evidence_ids:
+    - ev-737b601af3e88bc9
+    - ev-408911e00f9521ca
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价或付费路径；可能的收入来自 Meta 应用内广告、硬件或订阅，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-408911e00f9521ca
+    - ev-737b601af3e88bc9
+  - gate: truth
+    status: insufficient
+    reason: 跨设备任务的实际完成率、错误处理和人工确认边界未见公开验证，连接器能否稳定调用已连接应用也缺少部署文档或实测。
+    evidence_ids:
+    - ev-737b601af3e88bc9
+    - ev-408911e00f9521ca
+  next_validation: 追踪 Muse 的官网定价、客户案例、公开部署文档及 issue/discussion。
+  market: ''
+  job: 普通用户在社交平台发布内容前，用 Muse 生成或修改图片、视频并直接分享；佩戴智能眼镜的用户在购物、出行或看到传单时，让 Muse 设置提醒、补充行程或添加日历事件。
+  job_en: Everyday users generating or editing images and videos in Muse before sharing on social platforms;
+    smart-glasses wearers asking Muse to set reminders, continue a travel itinerary, or add a calendar
+    event from a flyer.
+  pain: 用户想把一个想法变成可发布的图片或视频，或把眼前看到的商品、行程、传单变成可执行事项，但需要切换多个应用、手动编辑和录入，步骤零散。
+  pain_en: Users want to turn an idea into shareable media or turn something they see—a product, itinerary,
+    or flyer—into an actionable item, but must switch apps and manually edit or enter details.
+  current_alternative: 分别使用图片视频编辑工具、社交应用内置滤镜、手机备忘录或日历手动录入，再在设备间复制内容。
+  current_alternative_en: Using separate image and video editors, in-app social filters, and manual entry
+    into phone notes or calendars, then copying content across devices.
+  usage_reason: 推断：Muse 把生成、编辑和调用已连接应用放在同一会话，并允许在眼镜上发起、在手机上检查修改，减少切换应用和手动录入的步骤；需要随身发起任务或快速产出社交内容的用户会因此选择它。
+  usage_reason_en: 'Inference: Muse keeps generation, editing, and connected-app actions in one conversation
+    and lets users start on glasses and review changes on a phone, cutting app switching and manual entry;
+    users who need hands-free task capture or quick social content would choose it.'

@@ -164,3 +164,56 @@
     to drive the next correction, removing the need to write components from scratch and manually diff
     each round''s output; medical AI engineers iterating specialty agents would choose it early in the
     build.'
+- id: req-full-sage-med-harness-2026-12-17
+  project_slug: sage-med-harness
+  level: full
+  reviewed_at: '2026-12-17T02:59:51Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决医学 AI 工程师搭建专科智能体时能力检索、组件拼接与反馈迭代分散的问题；公开说明给出能力发现、组装与任务反馈闭环，痛点刚性与交付路径可由工作流结构推理成立，但缺少用户抱怨与失败案例佐证。
+    evidence_ids:
+    - ev-d0cab400b05a8b8f
+    - ev-56db44104798a316
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏从 71 增至 91 说明开发者社区持续关注，但收藏与复刻只反映关注度，公开材料没有 issue、讨论或客户案例显示目标用户已将其留在工作流中。
+    evidence_ids:
+    - ev-d0cab400b05a8b8f
+    - ev-56db44104798a316
+  - gate: model
+    status: insufficient
+    reason: 这是开源组件库，公开材料未披露定价、付费主体或商业路径；钱可能来自医院或医疗 AI 厂商的 to B 采购，也可能仅靠 to VC 叙事，属判断而非已验证事实。
+    evidence_ids:
+    - ev-56db44104798a316
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未提供部署文档、可复现评测或临床安全与人工边界说明，无法确认反馈迭代在真实临床任务上能否稳定交付结果。
+    evidence_ids:
+    - ev-d0cab400b05a8b8f
+  next_validation: 追踪该仓库的 issue、discussion 与 README 部署文档，确认是否有团队在具体科室场景中实际部署并替代原有自建流程。
+  market: ''
+  job: 医学 AI 工程师或临床信息系统开发者在为某科室搭建专科智能体时，需要把分散的模型能力、工具与评测环节拼成可运行流程，并用真实任务执行结果反复修正智能体，最终交付可部署到科室的组件组合。
+  job_en: A medical AI engineer or clinical informatics developer building a specialty agent for a department
+    must assemble scattered model capabilities, tools and evaluation steps into a runnable pipeline, then
+    iteratively correct the agent using real task-execution results before delivering a deployable component
+    set to the department.
+  pain: 公开材料只说明该库提供能力发现、组件组装与任务反馈迭代，未给出用户抱怨或失败案例；从工作流结构推断，医疗智能体开发中能力检索、组件拼接与反馈修正分散在多个环节，缺少统一组件与反馈回路会让每次迭代重复搭建，且临床任务对错误容忍度低，不解决会拖长交付并增加验证成本。
+  pain_en: Public materials only describe capability discovery, component assembly and task-feedback iteration,
+    with no user complaints or failure cases; by workflow inference, capability lookup, component wiring
+    and feedback correction are scattered across steps in medical agent development, so lacking a unified
+    component-and-feedback loop forces repeated rebuilding each iteration, and low error tolerance in
+    clinical tasks makes the gap lengthen delivery and raise validation cost.
+  current_alternative: 公开材料未说明现有替代；结构上推断开发者目前多以通用智能体框架自行拼接医疗工具、自建评测脚本并手工记录任务结果来迭代，或直接采购封闭的医疗 AI 套件。
+  current_alternative_en: Public materials do not state current alternatives; by structural inference,
+    developers today typically hand-wire medical tools on general agent frameworks, write their own evaluation
+    scripts and manually log task results to iterate, or buy closed medical AI suites.
+  usage_reason: 推断：相较自行拼接通用框架，该库把能力发现、组件组装与任务反馈迭代放在同一套开源组件里，开发者可直接复用组件并让执行结果回流驱动修正，减少每轮迭代中重复搭建与手工记录评测的步骤，因此需要快速迭代专科智能体的医学
+    AI 工程师会在自建流程成本高时选择它。
+  usage_reason_en: 'Inference: compared with hand-wiring a general framework, the library puts capability
+    discovery, component assembly and task-feedback iteration into one open component set, letting developers
+    reuse components and feed execution results back to drive correction, cutting repeated setup and manual
+    evaluation logging per iteration; medical AI engineers who need fast specialty-agent iteration would
+    choose it when self-built pipelines are costly.'

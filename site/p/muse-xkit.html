@@ -83,15 +83,15 @@
       <div>
         <p class="section-index">01</p>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-16</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-17</p>
       </div>
     </div>
     <div class="product-story-grid">
       <article class="product-panel">
         <span class="field-k">使用场景</span>
-        <p class="product-lead">AI agent 开发者在搭建需要读取 X 帖文、评论或热搜的 agent 时，把该 Python 工具包作为数据读取模块嵌入管线，在无 API 密钥、无 Cookie 的条件下抓取五种语言的帖文与趋势列表。</p>
-        <p>公开材料未说明用户当前做法；结构上可推断的旧替代是官方 X API 加密钥管理、带 Cookie 的抓取脚本，或第三方社交数据服务，均需凭证申请、维护或付费。</p>
-        <p>公开材料只给出产品能力（免密钥、免 Cookie、仅标准库），未记录用户抱怨；从工作流结构推断，痛点在于申请与维护 X API 凭证、处理 Cookie 失效和接口版本适配的持续负担，以及凭证受限时 agent 无法稳定取数。</p>
+        <p class="product-lead">AI agent 开发者在搭建需要读取 X 帖文、评论或热搜的 agent 时，把 Muse XKit 作为数据读取模块嵌入管线，处理多语言帖文与趋势列表，完成社交内容检索与监控任务。</p>
+        <p>公开材料未直接记录用户现有做法；按工作流结构推断，旧做法是申请 X 官方 API 密钥、自行维护 Cookie 与抓取脚本，或使用付费第三方社交数据接口。</p>
+        <p>公开材料显示 X 数据读取通常需要申请 API 密钥、维护 Cookie 与接口版本适配，这些凭证申请与维护成本是开发者接入社交数据的主要摩擦；这是基于产品说明与工作流结构的推理，尚无用户抱怨或案例直接佐证。</p>
       </article>
       <article class="product-panel product-panel-call">
         <span class="field-k">xOcto 的判断</span>
@@ -101,19 +101,19 @@
       <article class="product-panel">
         <span class="field-k">使用理由</span>
         <h3>为什么用户会选择它</h3>
-        <p>推断：相较申请 API 密钥并维护 Cookie 的旧做法，该工具包以仅依赖标准库的模块直接返回帖文、评论与趋势列表，省去凭证申请、失效重登和接口版本适配这几步，因此需要快速给 agent 接入 X 数据的开发者在原型或凭证受限场景下会选择它。</p>
+        <p>推断：相较申请密钥、维护 Cookie 与适配接口版本的旧流程，该工具包以仅依赖 Python 标准库、免登录免密钥的方式直接返回帖文、评论与趋势列表，省去凭证申请与维护步骤，因此需要快速接入 X 数据的 agent 开发者会在原型或轻量监控场景选择它。</p>
       </article>
       <article class="product-panel product-panel-question">
         <span class="field-k">还不能轻易下结论的地方</span>
         <h3>真正值得继续追问的矛盾</h3>
-        <p>追踪该工具包自身代码仓库的 README、issue 与 discussion，确认实际部署场景、抓取稳定性反馈及是否出现付费或托管需求。</p>
+        <p>追踪该项目的公开仓库 issue、discussion 与 README 更新，确认实际部署场景、抓取成功率及是否出现付费或赞助路径。</p>
       </article>
     </div>
 
     <div class="product-audiences">
       <div class="field field-take">
         <span class="field-k">如果你正在做这项工作</span>
-        <p><strong>值得试用</strong>。推断：相较申请 API 密钥并维护 Cookie 的旧做法，该工具包以仅依赖标准库的模块直接返回帖文、评论与趋势列表，省去凭证申请、失效重登和接口版本适配这几步，因此需要快速给 agent 接入 X 数据的开发者在原型或凭证受限场景下会选择它。</p>
+        <p><strong>值得试用</strong>。推断：相较申请密钥、维护 Cookie 与适配接口版本的旧流程，该工具包以仅依赖 Python 标准库、免登录免密钥的方式直接返回帖文、评论与趋势列表，省去凭证申请与维护步骤，因此需要快速接入 X 数据的 agent 开发者会在原型或轻量监控场景选择它。</p>
       </div>
       <div class="field">
         <span class="field-k">怎样切入 / 可以借走什么</span>
@@ -124,9 +124,9 @@
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决的需求是让 AI agent 开发者在不申请 API 密钥、不维护 Cookie 的情况下读取 X 帖文、评论与趋势；痛点在于凭证申请、失效重登与接口版本适配的持续负担，不解决则 agent 取数链路中断。公开材料仅有产品能力说明，无用户抱怨或采用记录，此判断为工作流结构推理。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较申请 API 密钥并维护 Cookie 的旧做法，该工具包以仅依赖标准库的模块直接返回帖文、评论与趋势列表，省去凭证申请、失效重登和接口版本适配这几步，因此需要快速给 agent 接入 X 数据的开发者在原型或凭证受限场景下会选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪该工具包自身代码仓库的 README、issue 与 discussion，确认实际部署场景、抓取稳定性反馈及是否出现付费或托管需求。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决 AI agent 开发者读取 X 帖文、评论与趋势的需求，痛点是 API 密钥申请、Cookie 维护与接口版本适配的摩擦；免密钥、仅标准库即可交付数据读取模块，属工作流结构推理，公开材料尚无用户抱怨或案例直接佐证。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较申请密钥、维护 Cookie 与适配接口版本的旧流程，该工具包以仅依赖 Python 标准库、免登录免密钥的方式直接返回帖文、评论与趋势列表，省去凭证申请与维护步骤，因此需要快速接入 X 数据的 agent 开发者会在原型或轻量监控场景选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪该项目的公开仓库 issue、discussion 与 README 更新，确认实际部署场景、抓取成功率及是否出现付费或赞助路径。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -134,28 +134,28 @@
             <span class="field-k">01 · 价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决的需求是让 AI agent 开发者在不申请 API 密钥、不维护 Cookie 的情况下读取 X 帖文、评论与趋势；痛点在于凭证申请、失效重登与接口版本适配的持续负担，不解决则 agent 取数链路中断。公开材料仅有产品能力说明，无用户抱怨或采用记录，此判断为工作流结构推理。</p>
+          <p>它解决 AI agent 开发者读取 X 帖文、评论与趋势的需求，痛点是 API 密钥申请、Cookie 维护与接口版本适配的摩擦；免密钥、仅标准库即可交付数据读取模块，属工作流结构推理，公开材料尚无用户抱怨或案例直接佐证。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">02 · 共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料中未见该工具包自身的仓库收藏、复刻、issue 或用户评价；所列 Muse 页面属于 Meta 个人 AI agent 产品，与本工具包无归因关系，不能作为社区共识证据。</p>
+          <p>公开仓库记录显示 378 个收藏、41 个复刻，说明社区已注意到该项目，但缺少部署案例、issue 讨论或持续使用证据，无法确认目标开发者是否长期留在工作流中。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">03 · 模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>工具包标注为免费且无登录，公开材料未说明付费主体、定价或商业路径；这是模式缺口而非需求不存在，钱可能来自开发者赞助或后续托管服务，属判断而非已验证事实。</p>
+          <p>项目定位为免费、免登录工具包，公开材料未见定价、付费主体或单位经济；钱可能来自开发者自用或后续增值服务，这是判断而非已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">04 · 求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料未提供可复现的抓取结果、X 平台条款合规说明或失效处理文档，无法确认交付能否稳定发生及安全边界；所列 Muse 平台页面与本工具包无关。</p>
+          <p>免密钥抓取依赖 X 页面结构，公开材料缺少可复现的抓取成功率、限流或封禁处理说明，也未说明安全与人工边界，交付确定性尚未核验。</p>
         </article>
       </div>
     </details>
@@ -178,7 +178,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-16。未发现仅限该覆盖范围。 · 2026-12-16</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-17。未发现仅限该覆盖范围。 · 2026-12-17</p>
       </div>
     </div>
   </section>
@@ -205,18 +205,13 @@
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://github.com/Jonnyhlkw/muse-xkit" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">github.com</span>
-        <span class="row-desc">开源信息 · 开发者在搭建需要读取 X 帖文、评论或热搜的 AI agent 时引入这个 Python 工具包，它无需 API 密钥或 Cookie，仅用标准库抓取五种语言的帖文与趋势列表，用户拿到的是可直接嵌入 agent 管线的社交数据读取模块，免去凭证申请、维护与接口版本适配。</span>
-        <span class="row-tail">2026-12-10</span>
-      </div></a></li>
       <li><a href="https://muse.ai/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">muse.ai</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
       </div></a></li>
-      <li><a href="https://ai.meta.com/muse/" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">ai.meta.com</span>
+      <li><a href="https://auth.muse.io/login" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">auth.muse.io</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
       </div></a></li>
@@ -225,8 +220,13 @@
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
       </div></a></li>
-      <li><a href="https://auth.muse.io/login" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">auth.muse.io</span>
+      <li><a href="https://github.com/Jonnyhlkw/muse-xkit" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">github.com</span>
+        <span class="row-desc">开源信息 · 开发者在搭建需要读取 X 帖文、评论或热搜的 AI agent 时引入这个 Python 工具包，它无需 API 密钥或 Cookie，仅用标准库抓取五种语言的帖文与趋势列表，用户拿到的是可直接嵌入 agent 管线的社交数据读取模块，免去凭证申请、维护与接口版本适配。</span>
+        <span class="row-tail">2026-12-10</span>
+      </div></a></li>
+      <li><a href="https://ai.meta.com/muse/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">ai.meta.com</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
       </div></a></li>
@@ -269,7 +269,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1134 个 →
+        AI + 开发 共 1156 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -361,7 +361,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3858 个案例 · 178 份生意判断</span>
+    <span>3941 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-17</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

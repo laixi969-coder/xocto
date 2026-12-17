@@ -83,15 +83,15 @@
       <div>
         <p class="section-index">01</p>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-16</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-17</p>
       </div>
     </div>
     <div class="product-story-grid">
       <article class="product-panel">
         <span class="field-k">使用场景</span>
         <p class="product-lead">3D 建模师或 3D 打印工程师在把 Blender、STL 或 OBJ 网格送去切片打印或导入下游流程前，需要排查非流形边、法线翻转、面片穿插等拓扑缺陷，并交付一份可用的干净网格文件。</p>
-        <p>公开材料未直接描述用户现有做法；结构推理认为当前替代是 Blender 内置的网格检查与修复工具、3D 打印切片软件的自动修复，或手工逐项排查。</p>
-        <p>公开产品说明显示网格缺陷需要逐项排查与修复；结构推理认为，若不处理，切片或下游导入可能失败、打印出错或需要返工，而手工在 Blender 中逐项检查与修复是重复且易漏的负担。公开材料未给出缺陷发生频率或返工代价的量化数据。</p>
+        <p>公开材料未说明用户当前的具体替代流程；从产品定位推断，旧做法是在 Blender 中手工检查并修复，或依赖切片软件自带的修复功能，这些步骤分散且需要人工判断。</p>
+        <p>公开说明只确认产品能检查并修复这些缺陷，未提供用户抱怨或失败案例；从工作流结构推断，拓扑缺陷会导致切片失败、打印报废或下游导入报错，而逐项手工排查耗时且容易漏检。</p>
       </article>
       <article class="product-panel product-panel-call">
         <span class="field-k">xOcto 的判断</span>
@@ -101,19 +101,19 @@
       <article class="product-panel">
         <span class="field-k">使用理由</span>
         <h3>为什么用户会选择它</h3>
-        <p>推断：相较在 Blender 中手工逐项检查，该 MCP 服务器让 AI 代理自动扫描网格、列出问题并预览修复，且支持撤销，从而减少逐项排查与试错修复的步骤；需要批量或频繁处理 STL/OBJ 网格的用户会在送打印或导入前选择它。公开材料尚无用户反馈证实这一动机。</p>
+        <p>推断：相较在 Blender 中逐项手工排查，该 MCP 服务器让 AI 代理自动扫描网格、列出问题并预览修复，且支持撤销，减少了人工定位缺陷和试错回滚的步骤，因此处理外来 STL/OBJ 或打印前检查的工程师会在需要快速确认网格可用性时选择它。</p>
       </article>
       <article class="product-panel product-panel-question">
         <span class="field-k">还不能轻易下结论的地方</span>
         <h3>真正值得继续追问的矛盾</h3>
-        <p>追踪该 公开代码仓库 仓库的 issue、discussion 与 README 更新，收集用户报告的网格修复场景、修复前后结果与失败案例，以核验持续使用与交付确定性。</p>
+        <p>追踪该仓库的 issue 与 discussion，收集用户报告的具体网格缺陷、修复前后结果及是否在打印或导入流程中重复使用。</p>
       </article>
     </div>
 
     <div class="product-audiences">
       <div class="field field-take">
         <span class="field-k">如果你正在做这项工作</span>
-        <p><strong>值得试用</strong>。推断：相较在 Blender 中手工逐项检查，该 MCP 服务器让 AI 代理自动扫描网格、列出问题并预览修复，且支持撤销，从而减少逐项排查与试错修复的步骤；需要批量或频繁处理 STL/OBJ 网格的用户会在送打印或导入前选择它。公开材料尚无用户反馈证实这一动机。</p>
+        <p><strong>值得试用</strong>。推断：相较在 Blender 中逐项手工排查，该 MCP 服务器让 AI 代理自动扫描网格、列出问题并预览修复，且支持撤销，减少了人工定位缺陷和试错回滚的步骤，因此处理外来 STL/OBJ 或打印前检查的工程师会在需要快速确认网格可用性时选择它。</p>
       </div>
       <div class="field">
         <span class="field-k">怎样切入 / 可以借走什么</span>
@@ -124,9 +124,9 @@
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决的是 3D 网格在打印或下游导入前的拓扑缺陷排查与修复需求；公开说明列出非流形边、法线翻转、面片穿插等具体缺陷及扫描、预览、撤销的交付闭环，结构推理认为不修复会导致切片失败或返工，痛点刚性成立，但缺用户反馈与量化代价。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较在 Blender 中手工逐项检查，该 MCP 服务器让 AI 代理自动扫描网格、列出问题并预览修复，且支持撤销，从而减少逐项排查与试错修复的步骤；需要批量或频繁处理 STL/OBJ 网格的用户会在送打印或导入前选择它。公开材料尚无用户反馈证实这一动机。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪该 公开代码仓库 仓库的 issue、discussion 与 README 更新，收集用户报告的网格修复场景、修复前后结果与失败案例，以核验持续使用与交付确定性。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决的是打印或下游导入前排查并修复网格拓扑缺陷的需求；公开说明确认可检查 Blender/STL/OBJ、预览修复并撤销。痛点刚性来自缺陷会导致切片失败或打印报废，这是工作流结构推理，尚无用户抱怨或失败案例佐证。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较在 Blender 中逐项手工排查，该 MCP 服务器让 AI 代理自动扫描网格、列出问题并预览修复，且支持撤销，减少了人工定位缺陷和试错回滚的步骤，因此处理外来 STL/OBJ 或打印前检查的工程师会在需要快速确认网格可用性时选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪该仓库的 issue 与 discussion，收集用户报告的具体网格缺陷、修复前后结果及是否在打印或导入流程中重复使用。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -134,28 +134,31 @@
             <span class="field-k">01 · 价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决的是 3D 网格在打印或下游导入前的拓扑缺陷排查与修复需求；公开说明列出非流形边、法线翻转、面片穿插等具体缺陷及扫描、预览、撤销的交付闭环，结构推理认为不修复会导致切片失败或返工，痛点刚性成立，但缺用户反馈与量化代价。</p>
+          <p>它解决的是打印或下游导入前排查并修复网格拓扑缺陷的需求；公开说明确认可检查 Blender/STL/OBJ、预览修复并撤销。痛点刚性来自缺陷会导致切片失败或打印报废，这是工作流结构推理，尚无用户抱怨或失败案例佐证。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">02 · 共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开仓库收藏数从 67 增至 123，说明开发者社区持续关注；但收藏只属关注度，不能证明目标建模师或打印工程师已持续采用，也缺少 issue、讨论或用户评价说明强场景。</p>
+          <p>仓库收藏从 88 增至 131，说明英文开发者社区持续关注；但收藏只反映关注度，公开材料没有 issue、讨论或使用反馈说明目标用户是否在真实打印或建模流程中反复使用。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/alphadl/mesh-repair-mcp" target="_blank" rel="noopener">mesh-repair-mcp · 2026-11-28 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">03 · 模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料未披露定价、付费主体或收入路径；作为开源本地 MCP 服务器，可能的付费方是个人开发者或工作室，但这是判断而非已验证事实，缺少商业证据。</p>
+          <p>这是本地开源 MCP 服务器，公开材料没有定价、付费或采购记录；可能的付费方是希望把网格修复接入 AI 代理工作流的团队或工具厂商，但这是判断而非已验证事实，也未见融资叙事。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">04 · 求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开说明承诺扫描、预览修复与撤销，但缺少可复现的修复结果、对复杂网格的稳定性证据，以及 AI 代理自动修改网格时的人工确认与安全边界说明。</p>
+          <p>公开说明承诺检查、预览修复和撤销，但缺少可复现的修复结果、对复杂缺陷的覆盖范围以及人工确认边界；预览与撤销设计降低了误改风险，交付是否稳定仍缺公开验证。</p>
         </article>
       </div>
     </details>
@@ -178,7 +181,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-16。未发现仅限该覆盖范围。 · 2026-12-16</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-17。未发现仅限该覆盖范围。 · 2026-12-17</p>
       </div>
     </div>
   </section>
@@ -249,7 +252,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%88%9B%E4%BD%9C">
-        AI + 创作 共 457 个 →
+        AI + 创作 共 471 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -341,7 +344,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3858 个案例 · 178 份生意判断</span>
+    <span>3941 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-17</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

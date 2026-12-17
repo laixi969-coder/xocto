@@ -160,3 +160,53 @@
     manually in an editor, it takes the raw clip once and outputs a finished video, removing the subtitle-alignment
     and styling steps; suited to creators publishing talking-head videos frequently, with output quality
     and time saved unverified.'
+- id: req-full-jinchenma-ai-video-editing-2026-12-17
+  project_slug: jinchenma-ai-video-editing
+  level: full
+  reviewed_at: '2026-12-17T02:57:41Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决中文口播创作者把原片变成可发布成片的需求，痛点是逐句字幕对齐与风格化剪辑的重复手工劳动；公开仓库说明已给出输入原片、自动字幕与风格化剪辑、输出成片的闭环，属工作流结构推理，尚无用户抱怨或案例佐证痛点强度。
+    evidence_ids:
+    - ev-a5c29312bca836fb
+    - ev-3122b202e43045e8
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从 107 升至 126，说明开发者社区持续关注，但收藏与关注只反映关注度，不能证明目标创作者已持续使用或形成强场景；公开材料缺少 issue、discussion 或用户反馈来确认谁在何种场景下采用。
+    evidence_ids:
+    - ev-f11f8105c5270b97
+    - ev-a5c29312bca836fb
+  - gate: model
+    status: insufficient
+    reason: 这是开源 Agent Skill，公开材料未说明付费主体、定价或单位经济；可能的路径是创作者自用免费、或作为服务/模板的引流组件，属判断而非已验证事实，缺少付费或采购记录。
+    evidence_ids:
+    - ev-a5c29312bca836fb
+  - gate: truth
+    status: insufficient
+    reason: 产品承诺从原片直接输出可发布成片，但公开材料未提供可复现的实测输出、字幕准确率或人工校对边界说明，交付能否稳定发生尚缺公开证据。
+    evidence_ids:
+    - ev-3122b202e43045e8
+  next_validation: 追踪该 公开代码仓库 仓库的 issue、discussion 与 README 更新，确认是否有创作者报告实际使用场景、输出成片样例或对字幕准确率与人工校对边界的反馈。
+  market: ''
+  job: 中文口播短视频创作者在录完一条口播原片后，需要把原片处理成可直接发布的成片：提取并校对字幕、按纯字幕或暗黑科技风样式完成剪辑，再导出发布。
+  job_en: 'A Chinese talking-head short-video creator, after recording a raw spoken clip, needs to turn
+    it into a publishable video: extract and proofread subtitles, apply a plain-subtitle or dark-tech
+    style edit, and export for publishing.'
+  pain: 口播视频的字幕逐句对齐和风格化剪辑是重复性手工劳动，创作者要在剪辑软件里逐帧切、手动打字幕、套模板，一条几分钟的片子往往要花数倍于录制的时间；公开材料只给出产品能力描述，痛点强度属工作流结构推理，尚无用户抱怨或案例佐证。
+  pain_en: 'Aligning subtitles line by line and applying a stylized edit to talking-head footage is repetitive
+    manual labor: creators cut frame by frame, type subtitles by hand and apply templates, so a few-minute
+    clip can take several times the recording time. Public material only describes product capability;
+    pain intensity is a workflow-structure inference, with no user complaints or cases yet.'
+  current_alternative: 创作者目前通常用剪映、CapCut 等剪辑软件手动加字幕并套模板，或用通用语音转写工具出字幕后再导入剪辑软件二次加工，两步之间需要人工搬运和校对。
+  current_alternative_en: Creators today typically add subtitles and apply templates manually in editors
+    such as Jianying or CapCut, or run a generic speech-to-text tool and then re-import the transcript
+    into an editor for a second pass, with manual transfer and proofreading in between.
+  usage_reason: 推断：相较手动剪辑加字幕的两步流程，该 Skill 把原片一次性输入后直接输出带字幕的成片，省去字幕导出再导入剪辑软件、逐句对齐和套模板这几步；因此需要高频产出中文口播、又不想在剪辑上花时间的个人创作者或小团队会在批量出片时选择它。
+  usage_reason_en: 'Inference: compared with the two-step manual edit-plus-subtitle flow, the Skill takes
+    the raw clip once and outputs a finished subtitled video, removing the subtitle export/re-import,
+    line-by-line alignment and template application steps; individual creators or small teams producing
+    Chinese talking-head videos frequently and wanting to avoid editing time would choose it for batch
+    output.'

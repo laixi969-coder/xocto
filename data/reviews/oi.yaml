@@ -118,3 +118,45 @@
   usage_reason_en: Cannot be determined. The repository shows only star counts fluctuating between 178
     and 180, which is attention rather than usage motivation; without docs, issues or user feedback showing
     which step oi removes relative to existing practice, why users would choose it remains unknown.
+- id: req-full-oi-2026-12-17
+  project_slug: oi
+  level: full
+  reviewed_at: '2026-12-17T02:58:45Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 公开材料仅有“oi coding agent”标签与仓库收藏数，未说明它处理什么输入、执行什么动作、交付什么结果，也未出现用户痛点或旧替代行为，连需求与痛点都难以写出。
+    evidence_ids:
+    - ev-1900ac0f095ca939
+    - ev-06378f07a5393da3
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 https://公开代码仓库.com/egoist/oi 的 README、issue 与 discussion，确认 oi 的输入、动作与交付结果，以及是否有用户描述其替代的旧流程。
+  market: ''
+  job: 软件工程师在本地仓库中处理代码编写或调试任务时，希望由编码代理读取代码上下文并产出可用的修改或修复结果；但公开材料未说明 oi 具体接收哪些输入、执行哪些动作、交付何种结果。
+  job_en: Software engineers working in a local repository on coding or debugging tasks want a coding
+    agent to read code context and produce usable edits or fixes; public materials do not specify what
+    inputs oi takes, what actions it performs, or what it delivers.
+  pain: 公开材料只有“oi coding agent”一句描述与仓库收藏数，未出现用户对编写或调试摩擦的具体陈述，因此无法确认痛点内容、发生频率或不采用它的代价。
+  pain_en: Public materials contain only the label 'oi coding agent' and repository star counts, with
+    no user statement about coding or debugging friction, so the pain, its frequency, and the cost of
+    leaving it unsolved cannot be established.
+  current_alternative: 公开材料未说明开发者当前用什么方式完成同类任务，也未说明 oi 实际替代了哪一步旧流程。
+  current_alternative_en: Public materials do not describe how developers currently complete this kind
+    of task, nor which prior step oi actually replaces.
+  usage_reason: 由于公开材料未给出 oi 的输入、动作与交付结果，无法说明相较旧做法它减少了哪一步负担或改善了哪项可核对结果，因此用户选择它的理由目前无法成立。
+  usage_reason_en: Because public materials give no inputs, actions, or deliverables for oi, it is impossible
+    to say which step burden it removes or which checkable result it improves versus the old approach,
+    so a reason to choose it cannot yet be established.

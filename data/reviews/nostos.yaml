@@ -87,3 +87,48 @@
   usage_reason_en: Public evidence cannot explain why users would choose nostos; all available evidence
     concerns an unrelated gym, restaurant, and an Ancient Greek literary term, with no verifiable material
     on product capability, user feedback, or adoption behavior.
+- id: req-full-nostos-2026-12-17
+  project_slug: nostos
+  level: full
+  reviewed_at: '2026-12-17T02:58:40Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开证据全部指向希腊餐馆与古典文学中的“nostos”词义，未出现任何关于 AI 世界模型、持久 3D 场景记忆或目标用户痛点的材料，无法确认需求与痛点真实存在。
+    evidence_ids:
+    - ev-54ce72ac6c41c20b
+    - ev-513432c39f675385
+    - ev-2266019f1c3b2f45
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 nostos 项目官网、开源仓库或发布页的公开材料，核验其是否真实提供持久 3D 场景记忆能力，并查找 issue、讨论或可复现实测记录。
+  market: ''
+  job: 独立游戏开发者或互动内容创作者在制作可反复探索的虚拟场景时，需要让场景和角色在用户离开后仍保持一致，以完成可玩原型或演示内容。
+  job_en: Indie game developers or interactive content creators making explorable virtual scenes need
+    scenes and actors to stay consistent after the user leaves, so they can finish a playable prototype
+    or demo.
+  pain: 公开材料未提供任何用户痛点证据；现有生成式工具多产出一次性画面或短片、场景无法反复进入、角色状态不延续，创作者需手工重建或拼接素材，这一痛点目前只是基于产品摘要的推断，缺少用户反馈或案例支撑。
+  pain_en: No public user-pain evidence is provided; the claim that generative tools produce one-off images
+    or clips, scenes cannot be re-entered, and creators must manually rebuild or stitch assets is only
+    an inference from the product summary, lacking user feedback or cases.
+  current_alternative: 手工搭建 3D 场景、使用游戏引擎逐项配置，或用视频与图像生成工具拼接素材；这些替代方式同样缺少公开证据说明其实际使用情况。
+  current_alternative_en: Hand-building 3D scenes, configuring items one by one in a game engine, or stitching
+    assets from video and image generation tools; these alternatives also lack public evidence of actual
+    use.
+  usage_reason: 推断：相较手工重建场景，nostos 通过持久 3D 场景记忆让用户离开后返回仍看到一致环境、角色继续活动，减少重新搭建和拼接素材的步骤，因此需要反复探索同一世界的原型制作者可能选择它；但该因果链尚无用户反馈或实测支持。
+  usage_reason_en: 'Inference: compared with manual scene rebuilding, nostos uses persistent 3D scene
+    memory so users return to a consistent environment while actors keep moving, cutting the rebuild-and-stitch
+    step; prototype makers who need to revisit the same world might choose it, but this causal chain has
+    no user feedback or test support.'

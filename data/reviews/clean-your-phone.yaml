@@ -166,3 +166,54 @@
     chains identify-explain-confirm-reversible-remove into one conversation, removing the step of researching
     each package and lowering fear of bricking via no-root, fully reversible removal, so non-technical
     users choose it when storage is tight or after a device change.'
+- id: req-full-clean-your-phone-2026-12-17
+  project_slug: clean-your-phone
+  level: full
+  reviewed_at: '2026-12-17T02:56:18Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决手机用户清理预装应用时看不懂包名与权限、不敢删又不想留的痛点；无需 root、逐项批准、可逆卸载使交付边界清晰，属工作流结构推理，公开材料尚无用户抱怨或采用数据佐证。
+    evidence_ids:
+    - ev-1af50f25183abb6b
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有通用清理工具页面与词典、洗车等无关条目，未出现该技能自身的收藏、复刻、issue 或用户反馈，无法判断目标用户是否持续使用或形成共识。
+    evidence_ids:
+    - ev-1af50f25183abb6b
+    - ev-33994bf597d321fc
+  - gate: model
+    status: insufficient
+    reason: 这是判断不是已验证事实：该技能为 Claude Code 技能文件，无独立应用与定价页，可能的付费方是个人用户或企业 IT，但公开材料未见任何付费路径或采购记录。
+    evidence_ids:
+    - ev-b73e76bc2bbbe9fd
+  - gate: truth
+    status: insufficient
+    reason: 产品承诺无需 root 且全程可逆，但公开材料没有部署文档、可复现操作记录或安全边界说明，无法核对卸载动作是否真能确定发生并可恢复。
+    evidence_ids:
+    - ev-f75d12e4453196eb
+  next_validation: 追踪该技能的公开仓库 README、issue 与 discussion，确认实际卸载流程、可逆性说明及用户反馈。
+  market: ''
+  job: 手机持有者（尤其是非技术用户）在手机预装应用和后台权限堆积、存储与隐私担忧上升时，通过 Claude Code 调用该技能，让 AI 逐一列出已安装应用并用日常语言解释功能与风险，用户逐项批准后卸载不需要的应用，完成一次可逆的清理。
+  job_en: A phone owner (especially a non-technical user) whose device has accumulated preinstalled apps
+    and background permissions uses this Claude Code skill to have the AI list installed apps, explain
+    each app's function and risk in plain language, and uninstall only the ones the user approves, completing
+    a reversible cleanup.
+  pain: 公开材料未提供用户抱怨或使用数据；从产品说明可作结构推理：普通用户看不懂包名和权限说明，无法判断哪些预装应用可删、哪些删了会出问题，因此要么放任臃肿与隐私风险，要么冒险盲删导致功能异常。
+  pain_en: 'No public user complaints or usage data are provided; structural inference from the product
+    description: ordinary users cannot read package names or permission descriptions and cannot judge
+    which preinstalled apps are safe to remove, so they either tolerate bloat and privacy risk or delete
+    blindly and risk breaking the device.'
+  current_alternative: 公开材料未记录用户现有做法；可观察的旧路径是系统设置里手动逐个卸载、依赖论坛或教程查包名，或使用需要 root 的 debloat 脚本与通用清理工具（如 CCleaner
+    类 PC 清理软件，ev-1af50f25183abb6b 仅证明此类工具存在，不证明手机场景采用）。
+  current_alternative_en: Public materials do not record current user behavior; the observable old path
+    is manually uninstalling app by app in system settings, looking up package names in forums or guides,
+    or using root-requiring debloat scripts and generic cleaners (ev-1af50f25183abb6b only shows such
+    PC cleaners exist, not adoption for phones).
+  usage_reason: 推断：相较手动查包名或盲删，该技能把“识别—解释—逐项确认—可逆卸载”串成一步，用户不必自己查每个包名含义，也不必承担删错无法恢复的风险，因此看不懂系统应用的非技术用户会在想清理预装应用时选择它。
+  usage_reason_en: 'Inference: compared with looking up package names manually or deleting blindly, the
+    skill chains identify–explain–approve–reversible uninstall into one step, so users need not research
+    each package or bear the risk of an unrecoverable mistake; non-technical users who cannot interpret
+    system apps would choose it when they want to clean preinstalled apps.'

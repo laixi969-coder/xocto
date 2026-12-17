@@ -90,3 +90,43 @@
     so researchers can search and browse first figures by topic, skipping the step of opening PDFs one
     by one; researchers preparing submissions who need quick same-topic first-figure references would
     therefore use it before designing Figure 1.'
+- id: req-full-robofig-2026-12-17
+  project_slug: robofig
+  level: full
+  reviewed_at: '2026-12-17T02:59:40Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它解决研究者逐篇翻找顶会首图、难以比较设计的问题，但该痛点非刚性，现有检索与经验设计可替代，缺少它也能完成首图参考。
+    evidence_ids:
+    - ev-37133bf484a50fea
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 RoboFig 仓库 issue、discussion 或公开使用反馈，核对研究者是否实际检索使用及提取准确率。
+  market: ''
+  job: 机器人与图形学研究者撰写论文时，需要参考顶会论文的 Figure 1 首图设计，以制作清晰有吸引力的首图。
+  job_en: Robotics and graphics researchers writing papers need to reference top-venue Figure 1 designs
+    to produce clear, attractive first figures.
+  pain: 公开材料未提供研究者抱怨；从结构推断，顶会论文分散在各出版平台，逐篇翻找首图难以系统比较设计，但这一负担较轻且可被现有检索替代。
+  pain_en: Public material contains no researcher complaints; by inference, top-venue papers are scattered
+    across publishing platforms so comparing first figures requires paper-by-paper browsing, but this
+    burden is light and substitutable.
+  current_alternative: 研究者逐篇浏览论文 PDF、在 Google Scholar 或 arXiv 按关键词检索，或凭经验自行设计首图。
+  current_alternative_en: Researchers browse paper PDFs one by one, search Google Scholar or arXiv by
+    keyword, or design first figures from experience.
+  usage_reason: 推断：RoboFig 自动提取并打标签，让研究者按主题检索首图，省去逐篇翻找 PDF 的步骤；但缺少它也能用现有检索完成参考，因此选择动机偏弱。
+  usage_reason_en: 'Inference: RoboFig auto-extracts and tags figures so researchers can search first
+    figures by topic, skipping paper-by-paper PDF browsing; but existing search already covers this, so
+    the motivation to choose it is weak.'

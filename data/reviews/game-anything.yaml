@@ -133,3 +133,49 @@
     matching interactive material and letting users check understanding through gameplay outcomes; self-learners
     who need to convert an unfamiliar concept into practice material quickly would choose it when preparing
     for exams or entering a new field.'
+- id: req-full-game-anything-2026-12-17
+  project_slug: game-anything
+  level: full
+  reviewed_at: '2026-12-17T02:57:05Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决自学者理解抽象概念缺少即时反馈的需求，痛点在于纯文本与视频学习后无法检验是否掌握；公开材料仅给出产品定位，未提供用户抱怨，因此这是基于任务结构的工作流推理，而非用户采用证据。
+    evidence_ids:
+    - ev-6c1bc90111a38e44
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从 3,729 增至 8,048，说明开发者社区持续关注，但收藏只反映关注度，不能证明备考学生或自学者已持续使用，也缺少用户评价或案例说明强场景。
+    evidence_ids:
+    - ev-efd1686e2a15f302
+    - ev-6c1bc90111a38e44
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或收入路径；作为开源项目，可能的付费方是 to C 订阅或 to B 教育机构采购，但这只是判断，不是已验证事实。
+    evidence_ids:
+    - ev-6c1bc90111a38e44
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明生成关卡的内容准确性、可复现性与人工审核边界；AI 生成教育内容能否稳定交付正确概念，尚缺部署文档或可复现实测证据。
+    evidence_ids:
+    - ev-6c1bc90111a38e44
+  next_validation: 追踪 Game-Anything 仓库的 issue、discussion 与部署文档，确认是否有备考学生或自学者报告实际使用场景、生成关卡的内容准确性及替代的旧学习流程。
+  market: ''
+  job: 备考学生或职业自学者在自学抽象概念时，输入一个学习主题，希望获得可交互的关卡，通过闯关理解该主题的核心概念。
+  job_en: Exam-prep students or professional self-learners studying abstract concepts enter a topic and
+    want an interactive level that lets them grasp its core ideas by playing through it.
+  pain: 公开材料只给出产品定位，未提供用户抱怨；从任务结构推断，纯文本讲解和视频课程难以让自学者在抽象概念上获得即时反馈，理解是否到位缺少可操作的检验环节。
+  pain_en: Public materials give only the product positioning, not user complaints; inferred from the
+    task structure, text explanations and video courses give self-learners little immediate feedback on
+    abstract concepts, and there is no hands-on check of whether understanding is correct.
+  current_alternative: 公开材料未说明现有替代方式；按常见自学路径推断，用户目前依赖教材、视频课程、题库或通用 AI 问答来理解概念。
+  current_alternative_en: Public materials do not describe current alternatives; inferred from common
+    self-study paths, users currently rely on textbooks, video courses, question banks, or general AI
+    chat to understand concepts.
+  usage_reason: 推断：相较阅读教材或观看视频后自行做题，产品把主题直接转成可操作的关卡，让用户在闯关过程中即时检验理解，减少“看完仍不确定是否掌握”的环节；适合需要动手检验抽象概念的自学者在自学时选择。
+  usage_reason_en: 'Inference: compared with reading a textbook or watching a video and then doing exercises
+    on one''s own, the product turns a topic directly into a playable level so users can check understanding
+    while playing, removing the step of finishing study material without knowing whether the concept is
+    grasped; suited to self-learners who need hands-on checks of abstract concepts.'

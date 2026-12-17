@@ -40,3 +40,48 @@
   usage_reason_en: 'Inference: if SuperDial can identify denial reasons and conduct follow-up communication
     automatically, teams could reduce manual case review and repeated payer contact; actual collection
     results remain unverified.'
+- id: req-full-ai-revenue-cycle-automation-healthcare-startup-superdial-rai-2026-12-17
+  project_slug: ai-revenue-cycle-automation-healthcare-startup-superdial-rai
+  level: full
+  reviewed_at: '2026-12-17T02:55:25Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决医疗理赔拒付与逾期账款的回款任务，痛点是逐笔人工核对与反复联系付款方；该判断基于工作流结构推理，材料仅有融资报道，未给出具体流程与交付结果。
+    evidence_ids:
+    - ev-179b81dc5eac4dc6
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有 3850 万美元 B 轮融资这一关注度信号，未提供医院客户采用、案例或持续使用证据，无法判断场景共识是否形成。
+    evidence_ids:
+    - ev-179b81dc5eac4dc6
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、按回款结果收费或采购方式，买方可能是医院收入周期部门或诊所，但付费路径属推断而非已验证事实。
+    evidence_ids:
+    - ev-179b81dc5eac4dc6
+  - gate: truth
+    status: insufficient
+    reason: 未说明与付款方系统或理赔门户的对接能力、回款结果指标及人工确认边界，承诺能否确定性交付无法核对。
+    evidence_ids:
+    - ev-179b81dc5eac4dc6
+  next_validation: 收集 SuperDial 官网的客户案例或部署文档，核验其理赔处理流程、回款结果指标与定价方式。
+  market: ''
+  job: 医院或诊所的收入周期团队在理赔被拒付或账款逾期时，需要逐笔核对保险理赔材料、与付款方沟通并完成催收、申诉与回款。
+  job_en: Hospital or clinic revenue cycle teams, when claims are denied or accounts are overdue, must
+    review insurance claim materials case by case, communicate with payers, and complete follow-up, appeals,
+    and collection.
+  pain: 公开材料仅给出“医疗收入周期自动化”这一方向，未披露拒赔与逾期账款的具体处理量、人工核对与反复联系付款方的耗时，痛点强度属结构推理而非用户陈述。
+  pain_en: Public material only states the direction 'healthcare revenue cycle automation'; it does not
+    disclose denial or overdue volumes or the staff time spent on manual review and repeated payer contact,
+    so pain intensity is a structural inference rather than user testimony.
+  current_alternative: 现有做法是收入周期人员手工核对理赔单、通过电话或付款方门户逐笔跟进；材料未提供任何替代方案的使用规模或效果数据。
+  current_alternative_en: The current alternative is revenue cycle staff manually reviewing claims and
+    following up case by case by phone or payer portal; the material provides no usage or outcome data
+    for these alternatives.
+  usage_reason: 推断：若产品能自动识别拒赔原因并代为发起付款方沟通，团队可省去逐笔人工核对与重复拨打电话的步骤，因此处理拒赔与逾期账款的收入周期人员会在积压时选择它；实际回款效果未核验。
+  usage_reason_en: 'Inference: if the product can identify denial reasons and initiate payer communication
+    on the team''s behalf, staff could skip case-by-case manual review and repeated calls, so revenue
+    cycle staff facing denial backlogs would choose it; actual collection outcomes are unverified.'

@@ -40,3 +40,47 @@
   usage_reason_en: 'Inference: Tunesync reads libraries across platforms and matches by version, removing
     the step of searching song by song and checking manually, so collectors with large libraries on several
     platforms would choose it when migrating or organizing.'
+- id: req-full-tunesync-2026-12-17
+  project_slug: tunesync
+  level: full
+  reviewed_at: '2026-12-17T03:00:34Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多平台曲库迁移与同名歌曲版本错配的痛点，旧做法是手动重建歌单并靠人工试听区分版本，结构上成立；此为工作流推理，非用户采用证据。
+    evidence_ids:
+    - ev-b67693f34a3f1c0b
+  - gate: consensus
+    status: insufficient
+    reason: 仅有开源仓库 69 星与功能描述，缺少用户反馈、issue 或采用案例，无法判断场景共识是否形成。
+    evidence_ids:
+    - ev-b67693f34a3f1c0b
+  - gate: model
+    status: insufficient
+    reason: 自托管开源项目，公开材料未披露定价或付费路径；可能靠捐赠或托管服务，属推断而非已验证事实。
+    evidence_ids:
+    - ev-b67693f34a3f1c0b
+  - gate: truth
+    status: insufficient
+    reason: 同步准确率、平台授权限制与人工确认边界未在材料中说明，交付确定性尚无法核对。
+    evidence_ids:
+    - ev-b67693f34a3f1c0b
+  next_validation: 收集 Tunesync 仓库 issue 与讨论中关于同步准确率、版本匹配错误和平台授权限制的用户反馈。
+  market: ''
+  job: 音乐收藏者在更换或同时使用 Spotify、Apple Music、QQ 音乐、网易云等多个流媒体平台时，需要把已有歌单和曲库迁移、核对到新平台，并区分同一首歌的录音室版、现场版和 MV。
+  job_en: Music collectors switching or using multiple streaming platforms (Spotify, Apple Music, QQ Music,
+    NetEase, etc.) need to migrate and reconcile existing playlists and libraries to a new platform, and
+    distinguish studio, live and MV versions of the same song.
+  pain: 各平台曲库互不相通，手动重建歌单耗时；同名歌曲的版本容易匹配错误，导致收藏丢失或播放错版本。
+  pain_en: Platform libraries are siloed, rebuilding playlists by hand is slow, and same-title songs are
+    easily mismatched by version, causing lost favorites or wrong playback.
+  current_alternative: 用户通常手动搜索重建歌单，或使用只支持少数平台的迁移工具，版本区分靠人工试听。
+  current_alternative_en: Users typically rebuild playlists by manual search or use migration tools covering
+    only a few platforms, distinguishing versions by ear.
+  usage_reason: 推断：相较逐首搜索重建，Tunesync 直接读取多平台曲库并按曲名与版本匹配，减少逐首搜索和人工核对这一步；同时使用多个平台、曲库较大的收藏者在迁移或整理时会因此选择它。
+  usage_reason_en: 'Inference: compared with rebuilding playlists song by song, Tunesync reads libraries
+    across platforms and matches by title and version, removing the step of searching and manually checking
+    each track; collectors with large libraries on several platforms would choose it when migrating or
+    organizing.'

@@ -165,3 +165,46 @@
   usage_reason_en: 'No causal explanation is possible: no user feedback or case shows which step it removes
     or which checkable result it improves versus the old approach; inferring a usage reason from feature
     descriptions alone would just restate features.'
+- id: req-full-keystone-2026-12-17
+  project_slug: keystone
+  level: full
+  reviewed_at: '2026-12-17T02:57:48Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图让 UniFi Protect 用户用自然语言回查录像，但公开证据全部是同名照明、瓷砖与滑雪场页面，无任何用户痛点、旧替代或不采用的后果，价值结构无法成立。
+    evidence_ids:
+    - ev-7f30485f82e19a88
+    - ev-5f956855bdcd48f8
+    - ev-0ec50eabaf6da40b
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该项目的公开代码仓库（README、issue、discussion）与 UniFi Protect 社区讨论，确认实际部署者、所替代的旧回查流程及第三方摄像头兼容记录。
+  market: ''
+  job: 家庭或小型办公的 UniFi Protect 使用者，在需要回查某时段某地点是否有人经过时，用自然语言描述事件，让本地模型扫描录像并返回匹配片段与文字描述。
+  job_en: A UniFi Protect user at home or a small office who needs to check whether someone passed a given
+    area at a given time describes the event in plain language and has a local model scan footage and
+    return matching clips with text descriptions.
+  pain: 公开材料未提供任何用户痛点证据：没有用户抱怨、工单、讨论或案例说明回查录像耗时、事件描述缺失或云端上传顾虑。产品说明中的“无需上传云端”是功能宣称，不能当作痛点事实。
+  pain_en: 'Public materials contain no user pain evidence: no complaints, issues, discussions or cases
+    showing that reviewing footage is slow, that event descriptions are missing, or that cloud upload
+    is a concern. The ''no cloud upload'' claim is a product feature, not pain evidence.'
+  current_alternative: 公开材料未说明用户当前如何完成回查：UniFi Protect 自带的时间轴与移动侦测事件、人工拖动回放，或其他第三方 AI 检测方案，均无引用证据。
+  current_alternative_en: 'Public materials do not show how users currently do this: UniFi Protect''s
+    own timeline and motion events, manual scrubbing, or third-party AI detection tools are all uncited.'
+  usage_reason: 无法从公开证据说明选择理由：现有证据全部指向同名的照明厂商、瓷砖商与滑雪度假村，与 UniFi Protect 视频检索无关，因此无法说明产品相较旧做法减少了哪一步负担。
+  usage_reason_en: 'No usage reason can be supported: all cited evidence points to unrelated same-name
+    entities (a lighting maker, a tile company, a ski resort), so nothing shows which step the product
+    removes versus the old approach.'

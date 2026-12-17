@@ -92,3 +92,51 @@
     local resume and job information via MCP and produce revisions, removing repeated pasting and upload
     steps while keeping data local; job seekers who revise resumes per role and care about privacy would
     choose it for this.'
+- id: req-full-cv-maker-2026-12-17
+  project_slug: cv-maker
+  level: full
+  reviewed_at: '2026-12-17T02:56:36Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决求职者按职位反复改写简历、管理求职材料的需求；痛点在于手工复制到在线模板站费时且有隐私顾虑，Canva 公开页面亦承认排版耗时。交付闭环（本地文件经 MCP 进入 Claude
+      生成修改稿）属工作流结构推理，非用户采用证据。
+    evidence_ids:
+    - ev-5a38ea1bf82db355
+    - ev-4a8c780a95a0d708
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库一句定位描述，无 star、issue、用户反馈或采用数据；Canva 页面只证明旧替代存在，不能说明求职者已形成使用共识。
+    evidence_ids:
+    - ev-5a38ea1bf82db355
+    - ev-fee9707c795d7aff
+  - gate: model
+    status: insufficient
+    reason: 开源本地应用，未披露定价或付费路径；可能的买方是求职者个人或招聘服务机构，这是判断而非已验证事实，且无融资叙事支撑。
+    evidence_ids:
+    - ev-5a38ea1bf82db355
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明输入格式、简历生成质量、人工确认环节与交付确定性，无法核对承诺能否稳定兑现；本地优先与 MCP 读取属产品自述。
+    evidence_ids:
+    - ev-5a38ea1bf82db355
+  next_validation: 追踪该 公开代码仓库 仓库的 README、issue 与 discussion，确认简历生成的输入输出格式、人工确认流程及是否有用户使用反馈。
+  market: ''
+  job: 求职者在投递前针对具体职位整理本地简历与职位描述，需要让 Claude 读取这些材料并生成或修改简历、管理多份求职材料。
+  job_en: A job seeker preparing an application gathers local resume files and a target job description,
+    then has Claude read them to generate or revise the resume and manage multiple application materials.
+  pain: 公开材料只给出产品定位，未直接记录用户抱怨；结构推理上，针对不同职位反复改写简历、经历与职位信息分散在本地文件、手工复制进在线模板站既费时又涉及隐私，是这类任务的固有痛点。
+  pain_en: Public material gives only the product positioning, not user complaints; by structural inference,
+    the inherent pain is repeatedly rewriting a resume per role, with experience and job data scattered
+    across local files and manual copying into online template sites being both time-consuming and privacy-sensitive.
+  current_alternative: Canva 等在线简历模板站（公开页面称可免去数小时排版与字体选择）、Word 手工修改，或把经历直接粘贴进通用聊天助手。
+  current_alternative_en: Online resume template sites such as Canva (whose public page claims it removes
+    hours of formatting and font choosing), manual editing in Word, or pasting experience directly into
+    a general-purpose chat assistant.
+  usage_reason: 推断：相较把经历手工复制进 Canva 模板站或聊天窗口，它通过 MCP 让 Claude 直接读取本地简历与职位信息并产出修改稿，省去重复粘贴与上传步骤，并把材料留在本地；频繁按职位改简历且在意隐私的求职者会因此选择它。
+  usage_reason_en: 'Inference: compared with manually copying experience into Canva templates or a chat
+    window, it lets Claude read local resume and job files via MCP and produce revisions, removing repeated
+    pasting and upload steps while keeping data local; job seekers who revise resumes per role and care
+    about privacy would choose it for this.'

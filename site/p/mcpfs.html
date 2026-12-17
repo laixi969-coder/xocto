@@ -83,15 +83,15 @@
       <div>
         <p class="section-index">01</p>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-16</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-17</p>
       </div>
     </div>
     <div class="product-story-grid">
       <article class="product-panel">
         <span class="field-k">使用场景</span>
-        <p class="product-lead">构建智能体应用的开发者，在需要让模型访问本地或沙盒文件系统时，把 MCP 服务器挂载为类 Unix 文件系统，用熟悉的 ls/cat/grep 等命令读取资源与技能、调用工具，完成受限的文件系统交互。</p>
-        <p>当前替代方式是针对每个 MCP 服务器自行编写自定义文件操作与工具调用胶水代码，或直接通过 MCP 协议接口逐项调用资源与工具。</p>
-        <p>公开材料显示，MCP 服务器原本以协议接口暴露资源与工具，开发者需要为每个服务器编写自定义文件操作胶水代码；把 MCP 挂载为文件系统后，可直接复用成熟的 Unix 方法，减少逐服务器适配的负担。</p>
+        <p class="product-lead">构建智能体应用的开发者在让模型读写本地或沙盒文件系统时，通过标准 MCP 协议接口挂载文件系统，使模型以文件与命令方式访问资源、技能和工具，替代自写文件操作胶水代码。</p>
+        <p>为每个 MCP 服务器或文件操作自写适配代码，或直接调用各工具的原生接口。</p>
+        <p>公开社区讨论显示，开发者需要为模型接入文件系统而自写胶水代码；mcpfs 把 MCP 服务器挂载为只读 Linux 文件系统，使资源与技能成为文件、工具成为 shell 命令，减少自定义集成负担。痛点强度属工作流结构推理，公开材料未给出量化成本。</p>
       </article>
       <article class="product-panel product-panel-call">
         <span class="field-k">xOcto 的判断</span>
@@ -101,19 +101,19 @@
       <article class="product-panel">
         <span class="field-k">使用理由</span>
         <h3>为什么用户会选择它</h3>
-        <p>推断：相较逐服务器写胶水代码，mcpfs 通过 FUSE 或 virtiofs 把 MCP 会话、命名空间与资源缓存映射为文件，工具映射为 shell 命令，开发者挂载后即可用既有 Unix 命令完成读取与调用，省去为每个服务器单独实现文件操作适配这一步；需要让智能体在沙盒中安全访问多台 MCP 服务器的开发者会因此选择它。</p>
+        <p>推断：相较自写胶水代码，它把 MCP 服务器挂载为只读文件系统，开发者可直接用熟悉的 Unix 命令与路径操作资源、技能和工具，省去逐工具适配；因此需要快速接入多个 MCP 工具、又希望以统一文件视图调试的智能体开发者会选用。</p>
       </article>
       <article class="product-panel product-panel-question">
         <span class="field-k">还不能轻易下结论的地方</span>
         <h3>真正值得继续追问的矛盾</h3>
-        <p>追踪 openai/mcpfs 仓库的 issue、discussion 与 README 部署文档，确认实际部署场景、只读安全边界与是否出现企业采用或付费支持信息。</p>
+        <p>追踪该仓库的 issue、discussion 与部署文档，确认实际使用场景、只读限制下的交付效果及安全边界。</p>
       </article>
     </div>
 
     <div class="product-audiences">
       <div class="field field-take">
         <span class="field-k">如果你正在做这项工作</span>
-        <p><strong>值得试用</strong>。推断：相较逐服务器写胶水代码，mcpfs 通过 FUSE 或 virtiofs 把 MCP 会话、命名空间与资源缓存映射为文件，工具映射为 shell 命令，开发者挂载后即可用既有 Unix 命令完成读取与调用，省去为每个服务器单独实现文件操作适配这一步；需要让智能体在沙盒中安全访问多台 MCP 服务器的开发者会因此选择它。</p>
+        <p><strong>值得试用</strong>。推断：相较自写胶水代码，它把 MCP 服务器挂载为只读文件系统，开发者可直接用熟悉的 Unix 命令与路径操作资源、技能和工具，省去逐工具适配；因此需要快速接入多个 MCP 工具、又希望以统一文件视图调试的智能体开发者会选用。</p>
       </div>
       <div class="field">
         <span class="field-k">怎样切入 / 可以借走什么</span>
@@ -124,9 +124,9 @@
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决的需求是让智能体以受限方式读写本地或沙盒文件系统，痛点是每个 MCP 服务器都要写自定义文件操作胶水代码；公开材料显示 mcpfs 把 MCP 挂载为只读 Linux 文件系统、资源与技能变文件、工具变 shell 命令，可复用 Unix 方法，属工作流结构推理，交付路径清晰。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较逐服务器写胶水代码，mcpfs 通过 FUSE 或 virtiofs 把 MCP 会话、命名空间与资源缓存映射为文件，工具映射为 shell 命令，开发者挂载后即可用既有 Unix 命令完成读取与调用，省去为每个服务器单独实现文件操作适配这一步；需要让智能体在沙盒中安全访问多台 MCP 服务器的开发者会因此选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 openai/mcpfs 仓库的 issue、discussion 与 README 部署文档，确认实际部署场景、只读安全边界与是否出现企业采用或付费支持信息。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决智能体接入文件系统时自写胶水代码的负担，公开社区讨论记录了把 MCP 挂载为 Unix 文件系统、用熟悉命令操作工具的做法；此为工作流结构推理，公开材料未给出量化成本。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较自写胶水代码，它把 MCP 服务器挂载为只读文件系统，开发者可直接用熟悉的 Unix 命令与路径操作资源、技能和工具，省去逐工具适配；因此需要快速接入多个 MCP 工具、又希望以统一文件视图调试的智能体开发者会选用。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪该仓库的 issue、discussion 与部署文档，确认实际使用场景、只读限制下的交付效果及安全边界。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -134,28 +134,31 @@
             <span class="field-k">01 · 价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决的需求是让智能体以受限方式读写本地或沙盒文件系统，痛点是每个 MCP 服务器都要写自定义文件操作胶水代码；公开材料显示 mcpfs 把 MCP 挂载为只读 Linux 文件系统、资源与技能变文件、工具变 shell 命令，可复用 Unix 方法，属工作流结构推理，交付路径清晰。</p>
+          <p>它解决智能体接入文件系统时自写胶水代码的负担，公开社区讨论记录了把 MCP 挂载为 Unix 文件系统、用熟悉命令操作工具的做法；此为工作流结构推理，公开材料未给出量化成本。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">02 · 共识</span>
-            <strong>证据不足</strong>
+            <strong>已有支持</strong>
           </div>
-          <p>公开材料只有社区讨论与第三方介绍，仓库 star 从 3,983 增至 4,012 属关注度而非持续采用；未见部署案例、issue 讨论或用户反馈说明谁在何种场景长期使用。</p>
+          <p>仓库星标从约 3,983 增至 4,039，且社区论坛与第三方博客均有公开讨论，说明开发者关注度在上升；但星标与讨论只反映关注，不能证明持续采用或留存。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/openai/mcpfs" target="_blank" rel="noopener">mcpfs · 2026-12-02 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">03 · 模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>这是开源仓库，未见定价页、付费主体或商业授权信息；钱可能来自企业支持、托管服务或纯开源无直接收入，属判断而非已验证事实，不构成需求不成立的依据。</p>
+          <p>作为 OpenAI 开源演示项目，未见定价、付费主体或单位经济；买方可能是使用 OpenAI 生态的开发者或企业，属推断而非已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">04 · 求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料说明 mcpfs 为只读挂载并列出 FUSE 与 virtiofs 适配层，但未见可复现的部署文档、安全边界说明或实测结果，交付确定性与人工边界仍缺公开证据。</p>
+          <p>公开材料说明其为只读挂载且存在限制，但缺少可复现的部署记录与安全边界实测，交付能否确定发生仍缺公开证据。</p>
         </article>
       </div>
     </details>
@@ -178,7 +181,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-16。未发现仅限该覆盖范围。 · 2026-12-16</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-17。未发现仅限该覆盖范围。 · 2026-12-17</p>
       </div>
     </div>
   </section>
@@ -259,7 +262,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=%E5%9F%BA%E7%A1%80%E5%B1%82">
-        基础层 共 460 个 →
+        基础层 共 463 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -351,7 +354,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3858 个案例 · 178 份生意判断</span>
+    <span>3941 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-17</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

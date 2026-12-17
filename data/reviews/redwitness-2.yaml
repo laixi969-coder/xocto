@@ -179,3 +179,52 @@
     replay-verified reports, removing the burden of case construction and compliance evidence assembly,
     so security engineers who must deliver verifiable pre-launch test results to compliance are more likely
     to choose it.'
+- id: req-full-redwitness-2-2026-12-17
+  project_slug: redwitness-2
+  level: full
+  reviewed_at: '2026-12-17T02:59:35Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 LLM 应用、RAG 与 Agent 上线前的安全验证需求，痛点是提示注入、越狱、数据泄露与 MCP 工具投毒难以用常规扫描发现且合规需要可复现证据；公开说明给出输入、扫描动作与签名范围报告交付，属工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-22b921b9aa2ea52f
+    - ev-e7a64aa20189d1be
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库显示 155 至 181 个收藏并持续小幅增长，说明开发者社区注意到该项目；但收藏数只反映关注度，缺少 issue、讨论或客户案例证明安全工程师在真实上线流程中持续使用。
+    evidence_ids:
+    - ev-22b921b9aa2ea52f
+    - ev-e7a64aa20189d1be
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或采购路径；推断买方可能是需要上线前安全审计的企业安全或合规团队，但这是判断而非已验证事实，缺少付费与单位经济证据。
+    evidence_ids:
+    - ev-e7a64aa20189d1be
+  - gate: truth
+    status: insufficient
+    reason: 产品说明承诺签名范围与可复现证据，但公开材料未提供可复现的扫描结果、误报率或人工复核边界说明，交付能否稳定发生尚缺公开证据。
+    evidence_ids:
+    - ev-22b921b9aa2ea52f
+  next_validation: 追踪 RedWitness 仓库的 issue、discussion 与发布说明，确认是否有安全工程师报告在真实 LLM 应用上线前部署、替代了何种旧流程及扫描结果。
+  market: ''
+  job: 安全工程师或 AI 平台工程师在 LLM 应用、RAG 或 Agent 上线前，把端点、MCP 工具链和提示词模板交给 RedWitness，扫描提示注入、越狱、数据泄露与 MCP 工具投毒，产出带签名范围和可复现证据的报告，交给合规团队并人工复核高风险项。
+  job_en: Before launching an LLM app, RAG pipeline or agent, a security engineer or AI platform engineer
+    feeds endpoints, MCP tool chains and prompt templates into RedWitness to scan for prompt injection,
+    jailbreaks, data leaks and poisoned MCP tools, then hands a signed-scope, replay-verified report to
+    compliance and manually reviews high-risk findings.
+  pain: 公开材料显示产品针对提示注入、越狱、数据泄露与 MCP 工具投毒等风险；结构推理：这类缺陷难以靠常规代码扫描或人工逐条试提示发现，且合规团队需要可复现证据，否则上线前无法确认风险是否已覆盖。
+  pain_en: Public materials show the product targets prompt injection, jailbreaks, data leaks and poisoned
+    MCP tools; by structural inference, these defects are hard to catch with conventional code scanning
+    or manual prompt-by-prompt testing, and compliance teams need replayable evidence before sign-off.
+  current_alternative: 公开材料未说明用户当前的具体替代做法；结构推理：常见替代是人工构造提示词逐条测试、通用漏洞扫描器，或依赖模型供应商的安全评测，这些方式难以覆盖 MCP 工具链并留下可复现证据。
+  current_alternative_en: Public materials do not describe the current alternative; by structural inference,
+    common substitutes are manual prompt-by-prompt testing, generic vulnerability scanners, or model-vendor
+    safety evaluations, which struggle to cover MCP tool chains and leave replayable evidence.
+  usage_reason: 推断：相较人工逐条试提示，RedWitness 把端点、MCP 工具链和提示词模板作为输入自动扫描，并输出带签名范围和可复现证据的报告，减少手工构造用例与整理证据的步骤，因此需要在上线前向合规团队交付可复核结论的安全工程师会选择它。
+  usage_reason_en: 'Inference: compared with manual prompt-by-prompt testing, RedWitness takes endpoints,
+    MCP tool chains and prompt templates as input, scans automatically, and outputs a signed-scope, replay-verified
+    report, cutting manual case construction and evidence assembly, so security engineers who must hand
+    compliance a reviewable pre-launch conclusion would choose it.'

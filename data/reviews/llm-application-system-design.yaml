@@ -128,3 +128,51 @@
     retrieval, tools, agents, evaluation and operations in one system, so engineers can locate gaps chapter
     by chapter at kickoff or review, removing the cross-source comparison and terminology-alignment step;
     the 69→81→83 star growth only indicates attention, not a reason for adoption.'
+- id: req-full-llm-application-system-design-2026-12-17
+  project_slug: llm-application-system-design
+  level: full
+  reviewed_at: '2026-12-17T02:57:54Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 LLM 应用团队在项目启动时缺少统一工程参考的需求，痛点是知识散落于博客与会议、生产可靠性判断困难；公开事实仅为仓库定位说明，痛点强度与不采用代价属工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-d6c59f9026404aa8
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从 69 升至 84，说明开发者持续关注，但收藏属关注度而非采用或留存证据；公开材料没有 issue、讨论或案例显示团队把它留在工作流中。
+    evidence_ids:
+    - ev-d6c59f9026404aa8
+    - ev-522fb7abc4e814c5
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、赞助、企业版或任何付费路径，开源手册的变现方式不明；这是商业证据缺口，不反推需求不存在。
+    evidence_ids:
+    - ev-d6c59f9026404aa8
+  - gate: truth
+    status: insufficient
+    reason: 仓库说明列出覆盖范围，但缺少可复现的章节内容、版本更新记录与安全边界说明，无法核对交付是否稳定发生；中文生态检索亦未发现对应材料。
+    evidence_ids:
+    - ev-d6c59f9026404aa8
+    - ev-9e45d071a04dbbb3
+  next_validation: 追踪该仓库的 issue、discussion 与 README 更新记录，确认是否有团队报告在具体项目中采用它替代原有文档流程。
+  market: ''
+  job: LLM 应用工程师或技术负责人在新项目启动、需要把推理、上下文、检索、工具调用、agent 编排、评估与运维串成可上线系统时，用这份工程手册统一团队的技术选型与设计口径。
+  job_en: An LLM application engineer or tech lead starting a new project uses this engineering field
+    guide to align the team on design choices across inference, context, retrieval, tool calls, agent
+    orchestration, evaluation and operations.
+  pain: 公开材料只给出产品定位，未含用户抱怨；从工作流结构推断，痛点是相关知识散落在技术博客、会议与零散文档中，团队难以判断哪些做法在生产环境可靠，选型分歧与返工成本高。
+  pain_en: Public materials contain no user complaints; inferred from workflow structure, the pain is
+    that knowledge is scattered across blogs, talks and ad-hoc docs, so teams struggle to judge which
+    practices are production-reliable and pay for divergent choices and rework.
+  current_alternative: 公开材料未记录用户实际替代行为；结构上对应的是自行检索技术博客、会议演讲、厂商文档与零散开源示例，由个人经验拼凑设计决策。
+  current_alternative_en: Public materials do not record actual substitution behavior; structurally the
+    alternative is self-directed searching of blogs, conference talks, vendor docs and scattered open-source
+    examples, stitched together by individual experience.
+  usage_reason: 推断：相较逐篇检索博客与演讲，手册把推理、检索、工具、agent、评估与运维放进同一套结构，用户可在一次查阅中定位某环节的推荐做法与取舍，减少跨来源比对和口径不一致的步骤，因此处于项目启动或架构评审阶段的团队会选用它。
+  usage_reason_en: 'Inference: compared with reading blogs and talks one by one, the guide places inference,
+    retrieval, tools, agents, evaluation and operations in one structure, letting a user locate recommended
+    practice and trade-offs for a given stage in a single lookup and cutting cross-source comparison and
+    inconsistent terminology, so teams at project kickoff or architecture review would pick it.'

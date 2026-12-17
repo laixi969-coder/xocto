@@ -165,3 +165,51 @@
     scene breakdown, visual generation and audio sync from a single brief, removing the step of exporting
     segments and aligning picture and sound in an editor; solo creators without an editing team who need
     a finished piece with audio quickly would choose it for motion pieces or short films.'
+- id: req-full-make-the-film-2026-12-17
+  project_slug: make-the-film
+  level: full
+  reviewed_at: '2026-12-17T02:58:10Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决独立创作者用一份开放简报产出带同步音轨短片的需求，痛点是画面、剪辑与配乐分散在多个工具、音画对齐靠手工；公开说明已给出输入—拆解—生成—交付的闭环，属工作流结构推理，尚无用户抱怨或采用证据。
+    evidence_ids:
+    - ev-a51167031b6bfcab
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏从 753 增至 899，说明开发者社区持续关注该技能，但收藏只反映关注度，公开材料没有 issue、讨论或用户反馈说明谁在什么场景实际使用、是否替代了旧流程。
+    evidence_ids:
+    - ev-a51167031b6bfcab
+    - ev-27ae85e63a461b57
+  - gate: model
+    status: insufficient
+    reason: 这是开源技能仓库，公开材料未见定价、付费主体或商业路径；可能的付费方是使用该技能的创作者或团队，但属判断而非已验证事实，也未见融资叙事。
+    evidence_ids:
+    - ev-a51167031b6bfcab
+  - gate: truth
+    status: insufficient
+    reason: 公开说明承诺从开放简报交付带同步音轨的短片，但未给出输出时长、画质、音画同步的可复现样例或失败边界，交付能否稳定发生尚缺公开证据。
+    evidence_ids:
+    - ev-a51167031b6bfcab
+  next_validation: 追踪该 公开代码仓库 仓库的 README 示例输出、issue 与 discussion，确认实际交付的短片样例、音画同步效果及使用者反馈。
+  market: ''
+  job: 独立创作者或小团队在编码代理中加载该技能，把一份开放简报交给代理，由代理拆解场景、生成画面并配上同步音轨，最终拿到一段可直接使用的短片或动态画面。
+  job_en: An independent creator or small team loads the skill into a coding agent, hands over an open
+    brief, and has the agent break it into scenes, generate visuals and a synced soundtrack, and deliver
+    a usable short film or motion piece.
+  pain: 公开材料只给出产品说明，未提供用户抱怨；从工作流结构推断，痛点在于短片制作要在画面生成、剪辑、音轨与音画对齐之间反复切换工具，独立创作者缺少剪辑与混音人手，音画不同步往往要逐段手工对齐。
+  pain_en: Public materials give only the product description, not user complaints; by workflow inference,
+    the pain is that short-film production requires switching among visual generation, editing, audio
+    and sync tools, and solo creators lack editing and mixing hands, so picture-sound alignment is often
+    fixed by hand segment by segment.
+  current_alternative: 公开材料未说明用户当前做法；可推断的旧路径是分别用文生视频或图像工具出画面、用剪辑软件拼接、再单独配乐并手工对齐音轨，或外包给剪辑与配乐人员。
+  current_alternative_en: Public materials do not state the current practice; the inferable old path is
+    generating visuals with text-to-video or image tools, assembling them in an editor, adding music separately
+    and aligning audio by hand, or outsourcing editing and scoring.
+  usage_reason: 推断：相较分别出画面、剪辑、配乐再手工对齐的旧流程，该技能让代理在一次任务内完成场景拆解、画面生成与同步音轨输出，省去跨工具搬运素材和逐段对齐音轨的步骤；因此缺少剪辑人手的独立创作者在需要快速产出带声音短片时会选择它。
+  usage_reason_en: 'Inference: compared with generating visuals, editing, scoring and hand-aligning separately,
+    the skill lets the agent do scene breakdown, visual generation and synced soundtrack in one task,
+    removing the steps of moving assets across tools and aligning audio segment by segment; solo creators
+    without editing hands would pick it when they need a sound-equipped short film quickly.'

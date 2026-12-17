@@ -40,3 +40,46 @@
   usage_reason_en: 'Inference: compared with manual scrolling or cloud upload, it semantically matches
     media directly on-device, skipping browsing and upload steps, so privacy-conscious, often-offline
     or high-volume phone users would try it first.'
+- id: req-full-media-search-2026-12-17
+  project_slug: media-search
+  level: full
+  reviewed_at: '2026-12-17T02:58:14Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决本地媒体难以用自然语言定位的问题，但所引证据全是“media”一词的词典释义与维基消歧页，未提供任何用户痛点、旧替代行为或不采用的后果，价值结构无法从公开事实还原。
+    evidence_ids:
+    - ev-112c49744bc420f5
+    - ev-459c72f8f7da17c7
+    - ev-a4fea229245da4d6
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集该项目的官方仓库 README、issue/discussion 或可复现实测记录，核验离线语义搜索的准确率、索引耗时与支持的媒体类型。
+  market: ''
+  job: 手机用户在相册或本地文件中查找某张照片或某段内容时，用自然语言描述来检索，最终拿到匹配的本地媒体条目。
+  job_en: Phone users searching a photo album or local files for a specific photo or clip describe it
+    in natural language and end up with the matching local media items.
+  pain: 公开材料未提供任何用户痛点证据：所引证据均为“media”一词的词典释义与维基消歧页，无法说明本地媒体检索为何难受、用户是否已采取绕过行为。
+  pain_en: 'No public pain evidence is provided: all cited items are dictionary definitions and a Wikipedia
+    disambiguation page for the word ''media'', so nothing shows why local media search is painful or
+    what workarounds users already take.'
+  current_alternative: 公开材料未记录任何现有替代方式；相册按时间或地点翻找、系统关键词搜索或云端上传搜索均属编辑推断，无证据支持。
+  current_alternative_en: No current alternative is documented in the public material; scrolling albums
+    by date or place, system keyword search, or cloud upload search are editor inferences without supporting
+    evidence.
+  usage_reason: 推断：若产品能在设备本地对媒体做语义匹配，可省去逐张浏览与上传步骤，隐私敏感或离线用户可能试用；但公开材料未给出任何用户反馈或采用行为支持这一因果。
+  usage_reason_en: 'Inference: if the product semantically matches media on-device, it could skip manual
+    browsing and upload steps, so privacy-sensitive or offline users might try it; but no user feedback
+    or adoption behavior in the public material supports this causal link.'

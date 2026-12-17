@@ -84,13 +84,13 @@
       <div>
         <p class="section-index">01</p>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-16</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-17</p>
       </div>
     </div>
     <div class="product-story-grid">
       <article class="product-panel">
         <span class="field-k">使用场景</span>
-        <p class="product-lead">开发者在为 AI 代理接入财务文档时，需要从 PDF、Word、PowerPoint 和 HTML 中检索可引用的证据，供代理在问答或分析中定位原文。</p>
+        <p class="product-lead">开发者在为 AI 代理接入财务文档时，需要从 PDF、Word、PowerPoint 和 HTML 中检索可引用的证据，供代理回答财务问题。</p>
         <p>常见做法是使用向量数据库或 PageIndex 等文档检索方案，索引阶段往往需要调用大模型。</p>
         <p>财务文档格式多、页数长，代理直接读取全文成本高且容易漏掉关键证据；索引阶段调用大模型还会增加费用和延迟。</p>
       </article>
@@ -102,7 +102,7 @@
       <article class="product-panel">
         <span class="field-k">使用理由</span>
         <h3>为什么用户会选择它</h3>
-        <p>推断：相较需要大模型索引的旧方案，pdfctx 在索引阶段不调用大模型，并以本地 MCP 服务提供约 50 毫秒检索，减少索引费用和等待；需要本地部署、重视检索延迟的开发者会因此选择它。</p>
+        <p>推断：pdfctx 在索引阶段不调用大模型，并以本地 MCP 服务提供约 50 毫秒检索，可减少索引费用和等待；需要本地部署、重视检索延迟的开发者会因此选择它。</p>
       </article>
       <article class="product-panel product-panel-question">
         <span class="field-k">还不能轻易下结论的地方</span>
@@ -114,7 +114,7 @@
     <div class="product-audiences">
       <div class="field field-take">
         <span class="field-k">如果你正在做这项工作</span>
-        <p><strong>值得试用</strong>。推断：相较需要大模型索引的旧方案，pdfctx 在索引阶段不调用大模型，并以本地 MCP 服务提供约 50 毫秒检索，减少索引费用和等待；需要本地部署、重视检索延迟的开发者会因此选择它。</p>
+        <p><strong>值得试用</strong>。推断：pdfctx 在索引阶段不调用大模型，并以本地 MCP 服务提供约 50 毫秒检索，可减少索引费用和等待；需要本地部署、重视检索延迟的开发者会因此选择它。</p>
       </div>
       <div class="field">
         <span class="field-k">怎样切入 / 可以借走什么</span>
@@ -125,8 +125,8 @@
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决 AI 代理从多格式财务文档中检索可引用证据的需求，痛点是大模型索引成本高、全文读取易漏证据；这是基于产品说明的工作流结构推理，尚无用户反馈佐证。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较需要大模型索引的旧方案，pdfctx 在索引阶段不调用大模型，并以本地 MCP 服务提供约 50 毫秒检索，减少索引费用和等待；需要本地部署、重视检索延迟的开发者会因此选择它。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决 AI 代理从多格式财务文档中检索证据的需求，痛点是大模型索引成本高、全文读取易漏证据；这是基于产品说明的工作流结构推理，尚无用户反馈佐证。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：pdfctx 在索引阶段不调用大模型，并以本地 MCP 服务提供约 50 毫秒检索，可减少索引费用和等待；需要本地部署、重视检索延迟的开发者会因此选择它。</p></div>
         <div><span class="field-k">会改变判断的未知</span><p>收集 pdfctx 仓库中的 FinanceBench 复现实验说明或 issue 讨论，核对 97% 准确率的测试口径与本地部署要求。</p></div>
       </div>
       <div class="gate-audit">
@@ -135,21 +135,24 @@
             <span class="field-k">01 · 价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决 AI 代理从多格式财务文档中检索可引用证据的需求，痛点是大模型索引成本高、全文读取易漏证据；这是基于产品说明的工作流结构推理，尚无用户反馈佐证。</p>
+          <p>它解决 AI 代理从多格式财务文档中检索证据的需求，痛点是大模型索引成本高、全文读取易漏证据；这是基于产品说明的工作流结构推理，尚无用户反馈佐证。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">02 · 共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库关注度从 208 升至 366 再升至 563，说明有开发者关注，但缺少持续使用、客户采用或公开评价证据，无法确认已进入工作流。</p>
+          <p>仓库关注度从 208 升至 675，说明有开发者关注，但缺少持续使用、客户采用或公开评价证据，关注度不能证明已进入工作流。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://stanislavv01.github.io/pdfctx/" target="_blank" rel="noopener">pdfctx · 2026-11-27 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">03 · 模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源项目未披露定价或付费路径；本地部署可降低索引成本，但收入可能来自 to B 支持或 to VC 融资，这是判断而非已验证事实。</p>
+          <p>开源项目未披露付费路径；本地部署可降低索引成本，但商业收入来源尚不明确，这是判断而非已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -179,7 +182,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-16。未发现仅限该覆盖范围。 · 2026-12-16</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-17。未发现仅限该覆盖范围。 · 2026-12-17</p>
       </div>
     </div>
   </section>
@@ -250,7 +253,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1134 个 →
+        AI + 开发 共 1156 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -342,7 +345,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3858 个案例 · 178 份生意判断</span>
+    <span>3941 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-17</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

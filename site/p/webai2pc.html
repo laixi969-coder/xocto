@@ -83,15 +83,15 @@
       <div>
         <p class="section-index">01</p>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-16</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-17</p>
       </div>
     </div>
     <div class="product-story-grid">
       <article class="product-panel">
         <span class="field-k">使用场景</span>
-        <p class="product-lead">开发者在浏览器里用 Gemini 网页端或 ChatGPT 处理任务时，需要让模型直接读写本机文件、运行 shell 与 Python 脚本、生成或修改 Office 文档，而不必把文件上传到云端或手工复制粘贴。</p>
-        <p>手工复制粘贴代码与文件内容、把文件上传到网页端、在终端里逐条执行模型给出的命令，或改用需要付费订阅的桌面端/IDE 内置 AI 助手。</p>
-        <p>网页端模型看不到本机文件系统，用户只能手动复制粘贴内容、把文件上传到云端，或另开终端逐条执行模型给出的命令；跨文件、多步骤的本地操作因此被切成大量手工搬运，且云端上传带来隐私顾虑。</p>
+        <p class="product-lead">开发者在自己的 Windows、macOS 或 Linux 机器上部署自托管 MCP 服务器，把 Gemini 网页端与 ChatGPT 的指令接到本地文件、终端、Python 脚本和 Office 文档上，让网页端 AI 直接读取并操作本机材料完成自动化任务。</p>
+        <p>用户目前靠手动复制粘贴内容到网页端、再回到终端或编辑器执行命令与脚本，或使用各厂商的桌面端/IDE 插件把 AI 接入本地环境；公开材料未记录用户实际采用的替代方式。</p>
+        <p>网页端 AI 只能看到用户粘贴的片段，无法直接读写本机文件、跑脚本或改 Office 文档，用户要在浏览器与终端之间反复复制粘贴、手动执行命令；公开材料未给出用户抱怨或频率数据，此痛点强度属工作流结构推理。</p>
       </article>
       <article class="product-panel product-panel-call">
         <span class="field-k">xOcto 的判断</span>
@@ -101,19 +101,19 @@
       <article class="product-panel">
         <span class="field-k">使用理由</span>
         <h3>为什么用户会选择它</h3>
-        <p>推断：相较手工搬运，它通过自托管 MCP 服务器把网页端指令直接转成本机文件读写、shell 与 Python 执行，省掉复制粘贴和逐条敲命令这一步，并让文件留在本机；因此已在用 Gemini 网页端或 ChatGPT 且不愿上传文件的开发者会在需要多文件本地操作时选择它。</p>
+        <p>推断：相较手动复制粘贴与逐条执行命令，该产品通过 Streamable HTTP 与 OAuth 2.1 把网页端 AI 的指令直接路由到本机 shell、Python 与文件系统，省去在浏览器和终端之间搬运内容与手动敲命令的步骤，并在执行前要求人工确认；因此已习惯用 Gemini 网页端或 ChatGPT 网页端、又需要操作本机文件的开发者会在这种场景下选择它。</p>
       </article>
       <article class="product-panel product-panel-question">
         <span class="field-k">还不能轻易下结论的地方</span>
         <h3>真正值得继续追问的矛盾</h3>
-        <p>追踪该仓库的 issue 与 discussion，收集用户报告的实际部署场景、替代的旧流程以及执行失败或安全边界相关的公开反馈。</p>
+        <p>追踪 WebAI2PC 仓库的 issue 与 discussion，收集部署者报告的实际使用场景、执行确认与安全边界反馈。</p>
       </article>
     </div>
 
     <div class="product-audiences">
       <div class="field field-take">
         <span class="field-k">如果你正在做这项工作</span>
-        <p><strong>值得试用</strong>。推断：相较手工搬运，它通过自托管 MCP 服务器把网页端指令直接转成本机文件读写、shell 与 Python 执行，省掉复制粘贴和逐条敲命令这一步，并让文件留在本机；因此已在用 Gemini 网页端或 ChatGPT 且不愿上传文件的开发者会在需要多文件本地操作时选择它。</p>
+        <p><strong>值得试用</strong>。推断：相较手动复制粘贴与逐条执行命令，该产品通过 Streamable HTTP 与 OAuth 2.1 把网页端 AI 的指令直接路由到本机 shell、Python 与文件系统，省去在浏览器和终端之间搬运内容与手动敲命令的步骤，并在执行前要求人工确认；因此已习惯用 Gemini 网页端或 ChatGPT 网页端、又需要操作本机文件的开发者会在这种场景下选择它。</p>
       </div>
       <div class="field">
         <span class="field-k">怎样切入 / 可以借走什么</span>
@@ -124,9 +124,9 @@
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决网页端模型无法触达本机文件与终端的需求：用户只能复制粘贴、上传云端或逐条敲命令，多步骤本地任务被切碎且有隐私顾虑。自托管 MCP 把指令转成本机文件、shell、Python 与 Office 动作，执行前人工确认，交付路径可确定；此为工作流结构推理，尚无用户痛点原话。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较手工搬运，它通过自托管 MCP 服务器把网页端指令直接转成本机文件读写、shell 与 Python 执行，省掉复制粘贴和逐条敲命令这一步，并让文件留在本机；因此已在用 Gemini 网页端或 ChatGPT 且不愿上传文件的开发者会在需要多文件本地操作时选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪该仓库的 issue 与 discussion，收集用户报告的实际部署场景、替代的旧流程以及执行失败或安全边界相关的公开反馈。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决网页端 AI 无法触达本机文件、终端与 Office 文档的需求，痛点是用户要在浏览器与终端间反复复制粘贴并手动执行命令；公开说明给出输入（网页指令）、动作（MCP 调用本机 shell/Python/文件）与交付（本地自动化动作，执行前人工确认）的闭环，属工作流结构推理，尚无用户抱怨或采用数据。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较手动复制粘贴与逐条执行命令，该产品通过 Streamable HTTP 与 OAuth 2.1 把网页端 AI 的指令直接路由到本机 shell、Python 与文件系统，省去在浏览器和终端之间搬运内容与手动敲命令的步骤，并在执行前要求人工确认；因此已习惯用 Gemini 网页端或 ChatGPT 网页端、又需要操作本机文件的开发者会在这种场景下选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 WebAI2PC 仓库的 issue 与 discussion，收集部署者报告的实际使用场景、执行确认与安全边界反馈。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -134,28 +134,34 @@
             <span class="field-k">01 · 价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决网页端模型无法触达本机文件与终端的需求：用户只能复制粘贴、上传云端或逐条敲命令，多步骤本地任务被切碎且有隐私顾虑。自托管 MCP 把指令转成本机文件、shell、Python 与 Office 动作，执行前人工确认，交付路径可确定；此为工作流结构推理，尚无用户痛点原话。</p>
+          <p>它解决网页端 AI 无法触达本机文件、终端与 Office 文档的需求，痛点是用户要在浏览器与终端间反复复制粘贴并手动执行命令；公开说明给出输入（网页指令）、动作（MCP 调用本机 shell/Python/文件）与交付（本地自动化动作，执行前人工确认）的闭环，属工作流结构推理，尚无用户抱怨或采用数据。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/cosmosomo/WebAI2PC/tree/main/docs/en" target="_blank" rel="noopener">WebAI2PC · 2026-11-27 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">02 · 共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库 star 从 56 增至 113 后回落至 106，说明社区持续关注，但 star 只反映关注度，不能证明目标用户已把它留在工作流；缺少 issue、discussion 或用户反馈说明谁在何种场景部署。</p>
+          <p>仓库收藏数从 72 升至 113 后回落至 106，说明社区关注度存在，但收藏与关注只反映注意力，公开材料没有 issue、discussion 或用户反馈说明谁在何种场景部署、是否持续使用。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/cosmosomo/WebAI2PC/tree/main/docs/en" target="_blank" rel="noopener">WebAI2PC · 2026-11-27 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">03 · 模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源自托管项目，公开材料未见定价、赞助或商业授权路径；可能的付费方是愿意为托管版或企业部署付费的开发者与团队，但这是判断而非已验证事实，属每日优鲜风险的低度提示。</p>
+          <p>项目为开源自托管，公开材料未披露定价、赞助或商业授权路径；推断付费方可能是需要本地自动化的个人开发者或团队，但这是判断而非已验证事实，缺少任何付费或采购记录。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">04 · 求真</span>
-            <strong>证据不足</strong>
+            <strong>存在反证</strong>
           </div>
-          <p>产品说明称执行前需人工确认并采用 OAuth 2.1，但缺少可复现的部署文档、issue 或实测记录来验证跨平台交付稳定性与安全边界是否真正生效。</p>
+          <p>产品承诺把网页端 AI 指令落到本机 shell 与文件系统，公开说明提到执行前需人工确认，但未给出可复现的部署文档、权限边界或安全审计材料，交付确定性与安全边界尚缺公开证据。</p>
         </article>
       </div>
     </details>
@@ -178,7 +184,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-16。未发现仅限该覆盖范围。 · 2026-12-16</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-17。未发现仅限该覆盖范围。 · 2026-12-17</p>
       </div>
     </div>
   </section>
@@ -249,7 +255,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1134 个 →
+        AI + 开发 共 1156 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -341,7 +347,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3858 个案例 · 178 份生意判断</span>
+    <span>3941 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-17</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

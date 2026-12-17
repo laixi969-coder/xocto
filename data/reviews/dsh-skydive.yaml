@@ -40,3 +40,46 @@
   usage_reason_en: 'Inference: the plugin streams commands and batches actions inside an authorized window,
     removing the wait after each command, so developers running long multi-step UI tasks would choose
     it.'
+- id: req-full-dsh-skydive-2026-12-17
+  project_slug: dsh-skydive
+  level: full
+  reviewed_at: '2026-12-17T02:56:56Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决代理操作电脑时逐条命令往返等待的痛点，多步界面任务因此可连续完成；授权窗口的具体边界仍待核验。
+    evidence_ids:
+    - ev-98a703447eae5909
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星标与分叉，缺少用户反馈或采用案例，无法判断开发者是否已把它留在工作流中。
+    evidence_ids:
+    - ev-98a703447eae5909
+  - gate: model
+    status: insufficient
+    reason: 开源插件未披露定价或付费路径，买方与收费方式尚不明确。
+    evidence_ids:
+    - ev-98a703447eae5909
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明授权窗口如何界定、批量执行失败时如何回滚，交付确定性缺少公开依据。
+    evidence_ids:
+    - ev-98a703447eae5909
+  next_validation: 收集该仓库的 issue 与讨论，确认授权窗口边界、批量执行失败处理及实际使用反馈。
+  market: ''
+  job: 开发者在 DeepSeek Harness 中让代理操作电脑时，需要在一个授权窗口内连续完成多步界面操作，而不是每发一条命令就停下来等结果。
+  job_en: Developers letting an agent operate a computer in DeepSeek Harness need to complete multi-step
+    UI actions continuously inside an authorized window instead of stopping after every command.
+  pain: 逐条发送命令并等待返回，会把多步界面操作切成大量往返等待，长任务耗时且容易中断；公开材料只给出产品定位，未提供用户抱怨或实测耗时。
+  pain_en: Sending commands one at a time and waiting for each return fragments multi-step UI work into
+    many round-trip waits, making long tasks slow and easy to interrupt; public material gives only the
+    product positioning, with no user complaints or measured latency.
+  current_alternative: 现有做法是让代理逐条执行命令并等待结果，或由人手动在界面上重复点击。
+  current_alternative_en: The current approach is to have the agent execute commands one by one and wait
+    for results, or to have a person click through the interface manually.
+  usage_reason: 推断：插件把授权窗口内的命令改为流式发送并批量执行，省去每条命令后的等待环节，因此需要连续完成多步界面操作的开发者会在长任务中选择它。
+  usage_reason_en: 'Inference: the plugin streams commands and batches actions inside an authorized window,
+    removing the wait after each command, so developers running long multi-step UI tasks would choose
+    it.'

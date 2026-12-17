@@ -40,3 +40,49 @@
   usage_reason_en: 'Inference: AI generates audio ads directly from copy and brand assets, removing studio
     booking and voice-actor sessions so advertisers can swap copy quickly and produce many variants before
     launch, which is why small-budget or high-frequency testers would choose it.'
+- id: req-full-no-studio-required-acast-advertisers-build-about-500-ai-podc-2026-12-17
+  project_slug: no-studio-required-acast-advertisers-build-about-500-ai-podc
+  level: full
+  reviewed_at: '2026-12-17T02:58:39Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决播客广告主制作可播出音频广告的需求，痛点是录音棚档期、配音与后期带来的成本与周期；旧做法是外包制作公司或内部录制。报道称广告主每月产出约 500 条，说明该动作已在发生，但成本与周期改善幅度未量化，属结构推理。
+    evidence_ids:
+    - ev-5cb6c98265b19088
+  - gate: consensus
+    status: insufficient
+    reason: 报道只给出每月约 500 条的制作量，未说明广告主数量、复投或持续使用情况，无法判断是否已进入稳定工作流。
+    evidence_ids:
+    - ev-5cb6c98265b19088
+  - gate: model
+    status: insufficient
+    reason: 未披露该 AI 广告制作功能的定价与计费方式，买方可能是广告主或代理商，付费路径尚不明确。
+    evidence_ids:
+    - ev-5cb6c98265b19088
+  - gate: truth
+    status: insufficient
+    reason: 未说明生成广告的审核、品牌合规与人工确认环节，交付确定性无法核对。
+    evidence_ids:
+    - ev-5cb6c98265b19088
+  next_validation: Acast 官方关于 AI 音频广告制作功能的定价页或客户案例，说明计费方式与广告主使用情况。
+  market: ''
+  job: 播客广告主或代理商在投放前，把广告文案和品牌素材交给 AI 生成可直接播出的音频广告，替代预约录音棚、找配音演员和后期剪辑的流程。
+  job_en: Podcast advertisers or agencies hand ad copy and brand assets to AI to produce broadcast-ready
+    audio ads before a campaign, replacing studio booking, voice actors and post-production editing.
+  pain: 传统音频广告制作要排录音棚档期、约配音演员并做后期，单条成本高、周期长，难以支撑小预算或高频换稿的投放；公开报道只确认了“无需录音棚”这一环节，成本与周期幅度未量化。
+  pain_en: Traditional audio ad production requires studio scheduling, voice-actor booking and post-production,
+    making each ad costly and slow and hard to sustain for small budgets or frequent copy changes; the
+    public report confirms only the 'no studio' step, not the size of cost or time savings.
+  current_alternative: 广告主通常外包给制作公司或录音棚，或由内部团队手工录制和剪辑，再把成品交给播客平台投放。
+  current_alternative_en: Advertisers typically outsource to production houses or studios, or record and
+    edit in-house, then hand the finished files to the podcast platform for delivery.
+  usage_reason: 推断：AI 直接根据文案和品牌素材生成音频广告，省去预约录音棚和配音演员这一步，使广告主能在投放前快速换稿并批量产出多条版本，因此小预算或高频测试的广告主会优先选择；报道中每月约
+    500 条的制作量支持这一动作确实在发生，但未说明是哪些广告主、是否复投。
+  usage_reason_en: 'Inference: AI generates audio ads directly from copy and brand assets, removing studio
+    booking and voice-actor sessions so advertisers can swap copy quickly and produce many variants before
+    launch, which is why small-budget or high-frequency testers would choose it; the reported ~500 ads
+    a month supports that this action is happening, though it does not say which advertisers or whether
+    they repeat.'

@@ -174,3 +174,53 @@
     Web in as a subagent over official MCP, auto-sends tasks, verifies Task mode and fails closed with
     exit code 13 when unverifiable, then delivers local changes as sandboxed patches with rollback, removing
     manual transfer and cleanup steps; engineers pick it when quota is tight or subagents queue.'
+- id: req-full-gemlatch-2026-12-17
+  project_slug: gemlatch
+  level: full
+  reviewed_at: '2026-12-17T02:57:20Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决编码代理额度耗尽或长任务阻塞时无法并行处理代码修改的需求，痛点是流程被打断且手工搬运代码易错；公开发布记录显示界面变动即导致自动化失效并以退出码 13 拒绝发送，说明已有脚本化使用行为。此为工作流结构推理，尚无用户自述痛点。
+    evidence_ids:
+    - ev-6e804a9b1e1fbf47
+    - ev-86952ab0e310d876
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有项目自述与发布说明，未见独立用户评价、issue 讨论或采用规模数据，无法判断目标工程师是否形成持续使用共识；仓库收藏等关注度不能替代采用证据。
+    evidence_ids:
+    - ev-86952ab0e310d876
+    - ev-5e5fe118779f8c70
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或收入路径，单文件 Rust 二进制与 MCP 集成暗示面向个人开发者，但这是判断而非已验证事实；缺少 to C 或 to B 的付费证据。
+    evidence_ids:
+    - ev-5e5fe118779f8c70
+  - gate: truth
+    status: supported
+    reason: 发布记录显示发送前校验 Task 选中状态、无法确认即以退出码 13 拒绝发送，且默认启用协议安全的密钥脱敏、支持沙箱补丁与回滚，交付失败时不会静默改坏仓库，安全与人工边界有公开依据。
+    evidence_ids:
+    - ev-6e804a9b1e1fbf47
+    - ev-5e5fe118779f8c70
+  next_validation: 追踪 gemlatch 仓库的 issue 与 discussion，收集用户报告的实际使用场景、替代流程与 Gemini 界面变动导致的故障频率。
+  market: ''
+  job: 使用 Claude Code、Cursor 等本地编码代理的工程师，在代理额度耗尽或等待长任务时，需要把一段代码修改任务交给另一个模型执行，并拿到可回滚的本地补丁。
+  job_en: Engineers running local coding agents such as Claude Code or Cursor, when their agent's quota
+    is exhausted or a long task is blocking, need to hand a code-change task to another model and receive
+    a sandboxed, rollback-able local patch.
+  pain: 公开材料显示 Gemini 网页端界面会变动导致自动化失效（需按文本与无障碍属性定位 Chat/Task 控件并在无法确认时以退出码 13 拒绝发送），说明用户已在用脚本驱动网页端；结构推理上，代理额度耗尽或长任务阻塞会打断编码流程，手工复制粘贴代码到网页再贴回本地既慢又易错。
+  pain_en: Public release notes show Gemini's web UI shifts break automation (controls located by text
+    and accessibility attributes, fail-closed exit code 13 when Task cannot be verified), indicating users
+    already script the web UI; by structural inference, quota exhaustion or blocking long tasks interrupts
+    the coding loop, and manual copy-paste between web chat and local repo is slow and error-prone.
+  current_alternative: 当前替代是手工把代码粘贴进 Gemini 网页对话、再把结果贴回编辑器，或直接购买更多 API token、等待主代理完成；公开材料未提供用户自述的替代流程细节。
+  current_alternative_en: Today users manually paste code into Gemini web chat and copy results back into
+    the editor, or buy more API tokens and wait for the primary agent; public materials do not include
+    user-stated detail on these alternatives.
+  usage_reason: 推断：相较手工复制粘贴，gemlatch 通过官方 MCP 把 Gemini 网页端作为子代理接入本地代理，自动发送提示、校验 Task 状态后才发送、以沙箱补丁形式落盘并支持回滚，省去手工搬运代码与担心改坏仓库的步骤，因此额度紧张或需要并行子任务的工程师会在长任务阻塞时选择它。
+  usage_reason_en: 'Inference: versus manual copy-paste, gemlatch wires Gemini web as a subagent into
+    the local agent over official MCP, auto-sends prompts, verifies Task state before sending, and lands
+    changes as sandboxed patches with rollback, removing manual code shuttling and repo-corruption risk,
+    so quota-constrained engineers or those needing parallel subtasks pick it when a long task blocks.'

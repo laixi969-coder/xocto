@@ -40,3 +40,49 @@
   usage_reason_en: 'Inference: compared with manual extraction, handing over a file returns a summary
     or rewrite and skips reading and drafting; weekday activity above 12 million shows scale in office
     hours, though the report gives no retention or payment evidence.'
+- id: req-full-豆包工作日活用户突破1200万正成为企业-ai-办公首选-2026-12-17
+  project_slug: 豆包工作日活用户突破1200万正成为企业-ai-办公首选
+  level: full
+  reviewed_at: '2026-12-17T03:01:14Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决办公材料阅读、摘录和改写的耗时问题，旧做法是人工处理或复制到其他工具；官方页面显示支持文档解析与办公任务模式，交付路径可确定，属工作流结构推理。
+    evidence_ids:
+    - ev-906bf8b8a568da6d
+    - ev-b71a423299da4f8a
+  - gate: consensus
+    status: insufficient
+    reason: 报道称工作日活跃用户突破1200万，但该数字未在本次可引用证据中落地，且未区分企业采购与个人使用，无法确认办公时段持续采用。
+    evidence_ids:
+    - ev-906bf8b8a568da6d
+  - gate: model
+    status: insufficient
+    reason: 公开页面只说明登录即可免费使用，未披露企业版定价、席位计费或采购方；钱可能来自字节自有流量变现或企业采购，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-b71a423299da4f8a
+    - ev-906bf8b8a568da6d
+  - gate: truth
+    status: insufficient
+    reason: 缺少留存、复购与交付准确率数据，无法判断用户是否长期留在工作流里；官方页面仅证明功能存在，不构成持续使用证据。
+    evidence_ids:
+    - ev-906bf8b8a568da6d
+  next_validation: 收集豆包企业版的官方定价页或客户案例，确认按席位还是按用量计费以及企业采购规模。
+  market: ''
+  job: 企业员工在工作日拿到会议记录、表格或长文档后，需要把材料交给助手完成摘要、改写或问答，再自行核对后交付可用的文本。
+  job_en: On workdays, employees hand meeting notes, spreadsheets or long documents to an assistant for
+    summaries, rewrites or Q&A, then verify the output themselves before delivering usable text.
+  pain: 办公材料量大、格式杂，逐份通读、摘录和改写占用大量时间；通用搜索无法直接处理用户自己的文件，人工整理容易遗漏要点。
+  pain_en: Office material is voluminous and varied in format, so reading, extracting and rewriting each
+    item is time-consuming; general search cannot process the user's own files, and manual work easily
+    misses key points.
+  current_alternative: 人工通读与摘录、办公软件自带的摘要功能，或把材料复制粘贴到其他聊天工具里处理。
+  current_alternative_en: Manual reading and extraction, built-in summary features in office software,
+    or pasting material into another chat tool.
+  usage_reason: 推断：相比人工逐份摘录，把文件直接交给助手即可得到摘要或改写初稿，省掉通读和起草这一步；官方页面显示其支持文档解析与办公任务模式，因此需要快速产出初稿的员工会在赶稿或整理会议记录时选择它。
+  usage_reason_en: 'Inference: instead of manual extraction, handing over a file returns a summary or
+    draft rewrite, skipping the reading and drafting step; the official page shows document parsing and
+    office-task modes, so employees needing a quick draft would pick it when rushing a document or cleaning
+    up meeting notes.'

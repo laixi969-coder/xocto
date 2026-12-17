@@ -1201,3 +1201,42 @@
     ''source-reading to find suspicious spots'' and ''blind black-box attack'' across two AIs, removing
     the manual step of crafting and cross-checking attack cases and keeping the attacker free of source-code
     priors; most likely chosen by small teams doing pre-release self-checks or lacking security budget.'
+- id: req-full-adversarial-testing-skill-2026-12-17
+  project_slug: adversarial-testing-skill
+  level: full
+  reviewed_at: '2026-12-17T02:55:19Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“让两个 AI 对打来测你的产品：一个读源码，一个蒙着眼当黑客”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该仓库的 issue、discussion 与 README 更新，查找用户报告的实际漏洞发现案例或可复现测试记录。
+  market: ''
+  job: 开发者在发布前或代码评审阶段，把产品源码交给两个 AI 角色——一个读源码、一个盲测攻击——以发现安全漏洞和逻辑缺陷，并据此修复。
+  job_en: Before release or during code review, developers feed product source code to two AI roles—one
+    reading the source, one attacking blind—to surface security and logic flaws and fix them.
+  pain: 公开材料未提供用户痛点证据；从工作流结构推理，人工安全测试和代码审计成本高、覆盖有限，盲测攻击者视角难以由同一人稳定模拟，漏测漏洞会在上线后造成修复代价。
+  pain_en: Public materials provide no user pain evidence; by workflow-structure inference, manual security
+    testing and code audit are costly with limited coverage, a blind attacker perspective is hard for
+    one person to simulate consistently, and missed flaws become costly post-release fixes.
+  current_alternative: 公开材料未说明现有替代；结构上对应人工渗透测试、静态分析工具、代码评审或让单个 AI 做安全审查。
+  current_alternative_en: Public materials do not describe current alternatives; structurally these correspond
+    to manual penetration testing, static analysis tools, code review, or a single AI security review.
+  usage_reason: 推断：相较人工测试或单 AI 审查，该工作流把“读源码”和“盲测攻击”拆成两个独立 AI 角色对打，减少人工构造攻击用例和交叉验证的步骤，适合缺少专职安全测试的小团队在发布前自查。
+  usage_reason_en: 'Inference: versus manual testing or a single-AI review, the workflow splits source-reading
+    and blind-attack into two opposing AI roles, reducing manual attack-case construction and cross-checking,
+    suited to small teams without dedicated security testers doing pre-release self-checks.'

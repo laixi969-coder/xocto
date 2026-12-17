@@ -40,3 +40,48 @@
   usage_reason_en: 'Inference: carl-design consolidates color judgment, footage review, and redubbing
     into one skill set, reducing tool switching and item-by-item checking, so post-production teams handling
     multi-step revisions may choose it.'
+- id: req-full-carl-design-2026-12-17
+  project_slug: carl-design
+  level: full
+  reviewed_at: '2026-12-17T02:56:04Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决视觉与影像创作者在改稿、成片审查和配音中跨工具反复切换、逐项检查的痛点，任务与交付对象明确；这是基于技能清单的工作流结构推理，公开材料未记录用户痛点或采用行为。
+    evidence_ids:
+    - ev-8fc161479c916a34
+  - gate: consensus
+    status: insufficient
+    reason: 开源仓库有 40 个星标，仅说明社区关注，缺少用户评价、客户案例或讨论说明创作者是否实际采用并持续使用。
+    evidence_ids:
+    - ev-8fc161479c916a34
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露付费路径，买方可能是工作室或平台，但尚无定价、采购或收入证据，这是模式缺口而非需求不存在。
+    evidence_ids:
+    - ev-8fc161479c916a34
+  - gate: truth
+    status: insufficient
+    reason: 技能覆盖配色、导演、审查、配音与 3D 绑定多个环节，但缺少可复现实测或示例输出证明成片审查与重配音的交付质量及人工边界。
+    evidence_ids:
+    - ev-8fc161479c916a34
+  next_validation: 收集 carl-design 仓库的 issue、讨论或示例输出，核验成片审查与重配音技能的实际交付质量。
+  market: ''
+  job: 视觉与影像创作者在改稿、成片审查和配音环节处理海报、视频与 3D 资产，需要完成配色判断、导演编排、重配音和低模绑定，最终拿到可交付的修改版本。
+  job_en: Visual and video creators handling posters, footage, and 3D assets during revision, review,
+    and dubbing need color judgment, direction, redubbing, and low-poly rigging to produce deliverable
+    versions.
+  pain: 公开材料仅给出技能清单，未记录创作者的具体痛点；结构推理认为改稿、审查与配音分散在多个工具和人工环节，需反复切换并逐项检查，容易遗漏问题。
+  pain_en: Public materials only list skills and record no specific creator pain; structural inference
+    is that revision, review, and dubbing are split across tools and manual steps, forcing repeated switching
+    and item-by-item checks where omissions are likely.
+  current_alternative: 推断：创作者目前用设计软件、剪辑软件和人工审片逐项完成配色、改稿、审查与配音，公开材料未说明具体工具或流程。
+  current_alternative_en: 'Inference: creators currently use design and editing software plus manual footage
+    review to handle color, revision, review, and dubbing item by item; public materials do not name specific
+    tools or workflows.'
+  usage_reason: 推断：carl-design 把配色判断、成片审查和重配音等动作集中到同一套技能中，减少创作者在多个工具间切换和逐项检查的负担，因此处理多环节改稿的后期团队可能选择它；尚无用户反馈证实这一动机。
+  usage_reason_en: 'Inference: carl-design consolidates color judgment, footage review, and redubbing
+    into one skill set, reducing tool switching and item-by-item checking, so post-production teams handling
+    multi-step revisions may choose it; no user feedback confirms this motivation.'

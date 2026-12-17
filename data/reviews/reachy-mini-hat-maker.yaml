@@ -40,3 +40,44 @@
   usage_reason_en: 'Inference: it turns an image directly into a printable hat, skipping modeling, which
     suits hobbyists wanting quick costume changes; but a hat is optional decoration and the robot works
     without it, so the need is not rigid.'
+- id: req-full-reachy-mini-hat-maker-2026-12-17
+  project_slug: reachy-mini-hat-maker
+  level: full
+  reviewed_at: '2026-12-17T02:59:34Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它解决机器人外观定制的建模门槛，但帽子是可选装饰，不用也不影响机器人核心使用，刚性不足；公开材料仅有产品一句话说明，无用户痛点或采用证据。
+    evidence_ids:
+    - ev-7d3b0cf8568a908b
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 公开模型社区 Space 页面更新、仓库 issue/discussion 与 Reachy Mini 官方文档，核验生成模型是否可直接打印及 NFC 写入流程，并查找公开用户反馈。
+  market: ''
+  job: Reachy Mini 机器人拥有者或教学场景中的教师在给机器人换装、做展示或课堂活动时，上传一张图片，得到可 3D 打印并带 NFC 的帽子模型文件，用于给机器人定制外观。
+  job_en: Reachy Mini owners or teachers in classroom settings upload an image when dressing up the robot
+    for demos or lessons, and receive a 3D-printable NFC hat model file to customize its appearance.
+  pain: 公开材料只说明该应用把图片转成可打印帽子，未提供用户抱怨或采用记录；从工作流看，普通用户缺少建模技能，难以自行做出贴合 Reachy Mini 头部的可打印配件，这是结构推理而非已证实的痛点。
+  pain_en: Public material only states the app turns an image into a printable hat, with no user complaints
+    or adoption records; structurally, ordinary users lack modeling skills to make a printable accessory
+    that fits the Reachy Mini head, which is inference rather than documented pain.
+  current_alternative: 用户可下载现成的开源帽子模型，或用通用 3D 建模软件手工建模，再自行切片打印；公开材料未显示这些替代方式的使用规模。
+  current_alternative_en: Users can download existing open-source hat models or model manually in general
+    3D software, then slice and print themselves; public material shows no scale of use for these alternatives.
+  usage_reason: 推断：相较手工建模，它把一张图片直接转成可打印帽子模型，省去建模与尺寸适配步骤，想快速换装的爱好者或做课堂展示的教师可能因此选择它；但帽子是可选装饰，不装也不影响机器人核心使用，公开材料无用户反馈支持这一动机。
+  usage_reason_en: 'Inference: versus manual modeling, it converts an image directly into a printable
+    hat model, skipping modeling and fit adjustment, so hobbyists wanting quick costume changes or teachers
+    doing classroom demos might choose it; but a hat is optional decoration and the robot works without
+    it, and no user feedback supports this motive.'

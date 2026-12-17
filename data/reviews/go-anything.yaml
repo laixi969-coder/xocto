@@ -167,3 +167,56 @@
     the tool checks each translated piece against the original behavior immediately, moving drift detection
     from after-the-fact test failures to per-step verification and reducing manual function-by-function
     comparison; teams running a large migration with a runnable original would choose it during that migration.'
+- id: req-full-go-anything-2026-12-17
+  project_slug: go-anything
+  level: full
+  reviewed_at: '2026-12-17T02:57:21Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是把既有 TypeScript/Python 等代码库迁往 Go 时逐段翻译并逐步校验行为一致性的需求；跨语言重写的语义漂移与回归风险是刚性痛点，不解决的代价是长期维护旧栈或引入难查的行为回归。产品以“逐段翻译+每步对照原行为”的闭环交付经一致性检查的
+      Go 版本，交付物可确定；此为工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-80825a5d58230919
+    - ev-a2581c62eeaecf0b
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库星标从 378 增至 503，说明英文开发者社区持续关注该迁移工具，但星标只反映关注度，不能证明目标工程师已把它留在迁移工作流中；缺少 issue、discussion 或客户案例说明谁在何种迁移场景实际使用。
+    evidence_ids:
+    - ev-80825a5d58230919
+    - ev-a2581c62eeaecf0b
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或授权方式；按开源工具形态推断，钱可能来自企业迁移服务、托管版订阅或 to VC 融资，但这是判断而非已验证事实，缺少可核对的收费路径。
+    evidence_ids:
+    - ev-a2581c62eeaecf0b
+  - gate: truth
+    status: insufficient
+    reason: 产品承诺每步与原始行为对比校验，但公开材料未给出可复现的迁移样例、测试覆盖范围或边界情况处理说明，无法核对“一致性检查”能否稳定交付，人工审阅边界也仅被概括提及。
+    evidence_ids:
+    - ev-80825a5d58230919
+  next_validation: 追踪 go-anything 仓库的 issue 与 discussion，以及官网文档中的迁移样例与边界情况说明，确认实际迁移场景、校验覆盖范围与人工审阅边界。
+  market: ''
+  job: 后端或平台工程师在需要把现有 TypeScript、Python 等代码库迁往 Go（如为降低运行时开销、统一技术栈或替换已停止维护的服务）时，打开该工具逐段读取原代码、生成 Go 实现，并在每一步与原始行为对比校验，最终交付经一致性检查的
+    Go 版本。
+  job_en: A backend or platform engineer migrating an existing TypeScript/Python codebase to Go (e.g.
+    to cut runtime overhead, unify the stack, or replace an unmaintained service) opens the tool to read
+    the source piece by piece, generate Go implementations, and diff each step against original behavior,
+    delivering a consistency-checked Go version.
+  pain: 跨语言重写是逐文件、逐函数的手工翻译，语义差异（错误处理、并发、类型系统、边界条件）极易在迁移中悄悄改变行为，回归测试往往覆盖不到；不解决则要么长期背负旧语言栈的运维成本，要么在重写中引入难以定位的行为回归。
+  pain_en: Cross-language rewrites are manual file-by-file translation where semantic differences (error
+    handling, concurrency, type systems, edge cases) silently change behavior and regression tests rarely
+    cover them; leaving it unsolved means either carrying the old stack's maintenance cost or shipping
+    hard-to-trace behavioral regressions.
+  current_alternative: 目前主要靠人工逐段重写、通用 LLM 对话式翻译（无逐步行为对照）、或干脆不迁移而继续维护旧语言服务；部分团队用并行运行新旧服务做影子比对，但需自行搭建。
+  current_alternative_en: Today teams rely on manual piece-by-piece rewriting, generic LLM chat translation
+    without stepwise behavioral comparison, or simply not migrating and keeping the old-language service;
+    some run shadow comparisons between old and new services but must build that harness themselves.
+  usage_reason: 相较人工重写或通用 LLM 翻译，该工具把“每段翻译后立即与原始行为对比校验”固化为流程动作，把原本需要工程师自行设计对照测试的那一步负担前移给工具，因此正在做真实迁移、且担心行为回归的工程师会在迁移启动阶段选择它（推断，基于产品说明的流程结构，非用户反馈）。
+  usage_reason_en: Compared with manual rewriting or generic LLM translation, the tool bakes 'compare
+    each translated piece against original behavior immediately' into the workflow, shifting the burden
+    of designing differential tests from the engineer to the tool; engineers running a real migration
+    who fear behavioral regressions would therefore pick it at migration start (inference from the product's
+    workflow structure, not user feedback).

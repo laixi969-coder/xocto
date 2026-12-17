@@ -43,3 +43,44 @@
     review materials, investors could reduce cross-page lookup and manual aggregation; however, the candidate
     describes no specific action, data permissions, or deliverable, so the choice rationale cannot be
     judged.'
+- id: req-full-public-opens-registrations-for-public-pro-featuring-an-ai-as-2026-12-17
+  project_slug: public-opens-registrations-for-public-pro-featuring-an-ai-as
+  level: full
+  reviewed_at: '2026-12-17T02:59:23Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它可能解决持仓复盘与交易前核对的信息整理负担，但材料未说明具体节点、痛点、输入输出与交付，价值结构无法成立。
+    evidence_ids:
+    - ev-112619d60f49b446
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Public Pro 官方产品说明或定价页，确认 AI 助手的输入数据、输出内容、合规边界与订阅价格。
+  market: ''
+  job: 个人投资者在查看持仓或准备下单前，处理账户、持仓与市场信息，完成持仓复盘和交易前核对。
+  job_en: Individual investors reviewing holdings or preparing to trade handle account, portfolio, and
+    market information to complete portfolio review and pre-trade checks.
+  pain: 公开材料只称 Public Pro 订阅层级包含 AI 助手，未说明投资者在账户或交易流程中具体卡在哪一步、整理信息要花多少成本、判断失误会带来什么后果，痛点无法从证据中还原。
+  pain_en: The public material only says the Public Pro subscription tier includes an AI assistant; it
+    does not identify which step of the account or trading workflow is painful, what information-organizing
+    cost exists, or what a wrong decision costs, so the pain cannot be reconstructed from evidence.
+  current_alternative: 材料未说明现有替代方式；按券商账户常见流程推断，可能是应用内报表、人工逐页查看持仓与自行搜索市场信息，但候选证据未证实。
+  current_alternative_en: The material does not state current alternatives; by inference from common brokerage
+    workflows these may be in-app reports, manual page-by-page portfolio review, and self-directed market
+    research, but the candidate evidence does not confirm this.
+  usage_reason: 推断：若助手能读取账户与持仓并整理成可核对的复盘材料，投资者可省去跨页面查找与手工汇总；但材料未说明输入、动作与交付物，选择理由无法成立。
+  usage_reason_en: 'Inference: if the assistant could read accounts and holdings and produce verifiable
+    review material, investors would skip cross-page lookup and manual aggregation; but the material states
+    no inputs, actions, or deliverable, so the choice rationale cannot be established.'

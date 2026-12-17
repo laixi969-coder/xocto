@@ -84,15 +84,15 @@
       <div>
         <p class="section-index">01</p>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-16</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-17</p>
       </div>
     </div>
     <div class="product-story-grid">
       <article class="product-panel">
         <span class="field-k">Use case</span>
-        <p class="product-lead">Before release or a security review, a developer feeds their own codebase to two AIs — one reading the source, one attacking blind as a black-box hacker — to surface logic flaws, authorization bypasses and boundary defects, and obtain reproducible attack cases.</p>
-        <p>Public materials do not state current practice; the structurally corresponding alternatives are manual penetration testing, SAST/dependency scanners, or a developer prompting a single LLM to review code and hand-craft attack requests.</p>
-        <p>Public materials contain only product description, no user complaints; inferred from workflow structure, the pain is that manual penetration testing is costly and slow, while static scanning or a single source-reading AI misses cross-module logic and authorization flaws and lacks an attacker-perspective check.</p>
+        <p class="product-lead">Before release or during code review, developers feed product source code to two AI roles—one reading the source, one attacking blind—to surface security and logic flaws and fix them.</p>
+        <p>Public materials do not describe current alternatives; structurally these correspond to manual penetration testing, static analysis tools, code review, or a single AI security review.</p>
+        <p>Public materials provide no user pain evidence; by workflow-structure inference, manual security testing and code audit are costly with limited coverage, a blind attacker perspective is hard for one person to simulate consistently, and missed flaws become costly post-release fixes.</p>
       </article>
       <article class="product-panel product-panel-call">
         <span class="field-k">xOcto&#39;s call</span>
@@ -102,7 +102,7 @@
       <article class="product-panel">
         <span class="field-k">Reason to use it</span>
         <h3>Why users would choose it</h3>
-        <p>Inference: versus manual pentesting or single-model code review, the workflow splits &#39;source-reading to find suspicious spots&#39; and &#39;blind black-box attack&#39; across two AIs, removing the manual step of crafting and cross-checking attack cases and keeping the attacker free of source-code priors; most likely chosen by small teams doing pre-release self-checks or lacking security budget.</p>
+        <p>Inference: versus manual testing or a single-AI review, the workflow splits source-reading and blind-attack into two opposing AI roles, reducing manual attack-case construction and cross-checking, suited to small teams without dedicated security testers doing pre-release self-checks.</p>
       </article>
       <article class="product-panel product-panel-question">
         <span class="field-k">Where the easy answer breaks down</span>
@@ -114,7 +114,7 @@
     <div class="product-audiences">
       <div class="field field-take">
         <span class="field-k">If this is your job</span>
-        <p><strong>Worth dissecting</strong>. Inference: versus manual pentesting or single-model code review, the workflow splits &#39;source-reading to find suspicious spots&#39; and &#39;blind black-box attack&#39; across two AIs, removing the manual step of crafting and cross-checking attack cases and keeping the attacker free of source-code priors; most likely chosen by small teams doing pre-release self-checks or lacking security budget.</p>
+        <p><strong>Worth dissecting</strong>. Inference: versus manual testing or a single-AI review, the workflow splits source-reading and blind-attack into two opposing AI roles, reducing manual attack-case construction and cross-checking, suited to small teams without dedicated security testers doing pre-release self-checks.</p>
       </div>
       <div class="field">
         <span class="field-k">Entry and what to borrow</span>
@@ -130,7 +130,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>Pits two AIs against your product: one reads the source, the other attacks it blind, like a hacker.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: versus manual pentesting or single-model code review, the workflow splits &#39;source-reading to find suspicious spots&#39; and &#39;blind black-box attack&#39; across two AIs, removing the manual step of crafting and cross-checking attack cases and keeping the attacker free of source-code priors; most likely chosen by small teams doing pre-release self-checks or lacking security budget.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: versus manual testing or a single-AI review, the workflow splits source-reading and blind-attack into two opposing AI roles, reducing manual attack-case construction and cross-checking, suited to small teams without dedicated security testers doing pre-release self-checks.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>An English validation note will follow from the public evidence.</p></div>
       </div>
       <div class="gate-audit">
@@ -326,7 +326,7 @@ in three months.</p></article></div>
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../products.html#c=AI%20%2B%20Dev">
-        1134 in AI + Dev →
+        1156 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -418,7 +418,7 @@ in three months.</p></article></div>
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>3858 cases · 178 business reads</span>
+    <span>3941 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-17</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

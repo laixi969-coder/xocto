@@ -39,3 +39,46 @@
   usage_reason: 材料未说明产品动作、交付结果或相较旧做法的改善，无法判断用户为何选择它。
   usage_reason_en: The material does not explain the product action, deliverable or improvement over current
     practice, so the reason users would choose it cannot be judged.
+- id: req-full-dedalus-machines-2026-12-17
+  project_slug: dedalus-machines
+  level: full
+  reviewed_at: '2026-12-17T02:56:39Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 材料只有一句社区定位语“Putting the E back in EC2”，未说明用户任务、痛点、输入与交付；所引证据均为同名医疗 IT 公司 Dedalus 的官网与门户登录页，无法支撑任何需求判断。
+    evidence_ids:
+    - ev-404bda654ce49304
+    - ev-bed1d1b86c2c8284
+    - ev-3918bed59bb05a00
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Dedalus Machines 官方产品页、发布说明或仓库 README，确认其具体输入、动作、交付结果与付费方式。
+  market: ''
+  job: 公开材料未说明谁在什么工作节点打开 Dedalus Machines、处理什么输入材料、要完成什么任务；唯一线索是社区定位语“Putting the E back in EC2”，无法还原具体使用场景。
+  job_en: Public material does not identify who opens Dedalus Machines, at which work step, with what
+    input materials, or to complete what task; the only clue is the community tagline “Putting the E back
+    in EC2,” which cannot reconstruct a concrete usage scenario.
+  pain: 材料没有说明用户遇到的具体问题或不采用后的后果；所引证据均为同名医疗 IT 公司 Dedalus 的官网与门户登录页，与该项目无对应关系，不能作为痛点证据。
+  pain_en: The material states no concrete user problem or consequence of non-adoption; the cited evidence
+    is the website and portal login page of the similarly named healthcare IT company Dedalus, unrelated
+    to this project, and cannot serve as pain evidence.
+  current_alternative: 材料未说明用户目前如何完成相关任务，也未出现任何旧做法、workaround 或替代工具的描述。
+  current_alternative_en: The material does not describe how users perform the relevant task today, and
+    contains no description of prior practice, workarounds, or alternative tools.
+  usage_reason: 材料未说明产品执行什么动作、交付什么结果，或相较旧做法减少哪一步负担，因此无法判断哪类用户会在什么情况下选择它。
+  usage_reason_en: The material does not explain what action the product performs, what it delivers, or
+    which step burden it reduces versus current practice, so it cannot be judged which users would choose
+    it and when.

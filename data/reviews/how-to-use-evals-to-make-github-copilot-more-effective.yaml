@@ -41,3 +41,50 @@
   usage_reason_en: 'Inference: compared with manual spot-checking, it turns expectations for a good result
     into a repeatable eval that checks multiple inputs and models in one run, reducing line-by-line comparison
     and rework, so teams maintaining several skills would choose it at launch or when switching models.'
+- id: req-full-how-to-use-evals-to-make-github-copilot-more-effective-2026-12-17
+  project_slug: how-to-use-evals-to-make-github-copilot-more-effective
+  level: full
+  reviewed_at: '2026-12-17T02:57:40Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决技能上线后如何确认每步做对、换模型是否仍达标的问题，痛点具体且不验收的代价明确；公开材料仅见产品说明，价值判断为工作流结构推理。
+    evidence_ids:
+    - ev-8cccd9dc07b85eaa
+    - ev-8a270c6500c9d58f
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有 Copilot 与 Copilot Studio 的产品说明，未见团队采用、留存或付费的公开证据，无法判断共识是否形成。
+    evidence_ids:
+    - ev-8cccd9dc07b85eaa
+    - ev-b65ef4eccb6322ad
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与买方，可能随 Copilot 订阅提供，也可能按评测用量收费，属推断而非已验证事实。
+    evidence_ids:
+    - ev-8a270c6500c9d58f
+    - ev-b65ef4eccb6322ad
+  - gate: truth
+    status: insufficient
+    reason: 评测结果仍需人判断是否达标，公开材料未说明误判率与人工复核边界，交付确定性尚缺证据。
+    evidence_ids:
+    - ev-8cccd9dc07b85eaa
+  next_validation: 查找 Copilot Evals 的官方定价或计费说明页，确认评测是否单独收费及计价方式。
+  market: ''
+  job: 开发团队把重复性任务固化为 Copilot 技能后，在技能上线或更换模型时，用真实输入运行评测，判断技能是否稳定达标并定位需要修改之处。
+  job_en: After encoding recurring tasks as Copilot skills, development teams run evals on real inputs
+    at launch or when switching models to judge whether a skill reliably meets expectations and locate
+    what needs fixing.
+  pain: 技能日常看似可用，但换输入或换模型后是否每步都做对难以判断，问题往往到交付后才暴露；公开材料未提供用户抱怨或采用数据，此痛点为基于任务结构的工作流推理。
+  pain_en: A skill may look usable day to day, but whether it gets every step right under different inputs
+    or models is hard to judge, and problems often surface only after delivery; public materials contain
+    no user complaints or adoption data, so this pain is a workflow-structure inference.
+  current_alternative: 靠人工抽查输出、凭经验判断，或临时写脚本对比结果，缺少可重复的验收方式。
+  current_alternative_en: Manual spot-checking of outputs, judgment by experience, or ad hoc scripts to
+    compare results, without a repeatable acceptance method.
+  usage_reason: 推断：相较人工抽查，它把“好结果”的预期写成可重复运行的评测，一次运行即可对照多个输入和模型，减少逐条比对与事后返工的负担，因此维护多个技能的团队会在技能上线或换模型时选择它。
+  usage_reason_en: 'Inference: compared with manual spot-checking, it turns expectations for a good result
+    into a repeatable eval that checks multiple inputs and models in one run, reducing line-by-line comparison
+    and rework, so teams maintaining several skills would choose it at launch or when switching models.'

@@ -83,15 +83,15 @@
       <div>
         <p class="section-index">01</p>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-16</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-17</p>
       </div>
     </div>
     <div class="product-story-grid">
       <article class="product-panel">
         <span class="field-k">使用场景</span>
-        <p class="product-lead">个人电脑用户在浏览器里用 Gemini 处理本地文件、脚本或应用时，希望 AI 直接在本机 Windows/Linux 上执行文件操作、运行脚本、打开应用，而不必自己复制命令到终端逐条执行。</p>
-        <p>公开材料未说明用户现有做法；结构上可推断的替代是用户自行把 Gemini 给出的命令复制到终端执行，或使用其他本地代理/自动化脚本工具，并自行承担误操作风险。</p>
-        <p>公开材料只给出产品定位（MCP 服务器 + 本地管理面板，敏感操作需用户确认），未提供用户抱怨或案例；从工作流结构推断，痛点在于浏览器中的 AI 与本地系统之间缺少执行通道，用户需手动转译并逐条执行命令，且直接放开本地执行又有安全顾虑。</p>
+        <p class="product-lead">个人电脑用户在浏览器里用 Gemini 处理本地文件时，希望 AI 直接在本机 Windows/Linux 上执行文件操作、运行脚本或打开应用，而不必自己切到终端逐条敲命令。</p>
+        <p>公开材料未说明现有替代；结构上用户目前是让 Gemini 输出命令后自行复制到终端执行，或使用本地桌面代理类工具（如各类 computer-use/CLI 代理），前者需人工搬运与判断，后者需另行配置且缺少浏览器内 Gemini 的衔接。</p>
+        <p>公开材料只说明产品能力（MCP 服务器 + 本地管理面板、敏感操作需确认），未给出用户抱怨或案例；从工作流结构推断，痛点是浏览器里的 AI 只能给建议、不能落地执行，用户需手动复制命令、切换终端并自行判断风险，这一步负担与误操作代价是刚性摩擦。</p>
       </article>
       <article class="product-panel product-panel-call">
         <span class="field-k">xOcto 的判断</span>
@@ -101,19 +101,19 @@
       <article class="product-panel">
         <span class="field-k">使用理由</span>
         <h3>为什么用户会选择它</h3>
-        <p>推断：相较手动复制命令到终端，该工具通过 MCP 服务器把自然语言指令转译为系统命令，并在本地管理面板中对敏感操作要求用户确认，从而省去用户逐条转译与执行的一步，同时把误操作风险收敛到确认环节；需要让 AI 直接操作本机文件或脚本、又在意安全边界的个人用户会因此选择它。</p>
+        <p>推断：相较手动复制命令到终端，该工具把 Gemini 的自然语言指令经 MCP 转译为本地系统命令，并在敏感操作前要求用户确认，省去“复制—切换—粘贴—自查风险”的步骤，同时保留人工闸门；因此会在需要批量文件整理、脚本执行且在意误操作的个人用户场景中被选择。</p>
       </article>
       <article class="product-panel product-panel-question">
         <span class="field-k">还不能轻易下结论的地方</span>
         <h3>真正值得继续追问的矛盾</h3>
-        <p>追踪该仓库的 issue、discussion 与 README 部署文档，确认实际部署者、使用场景及敏感操作确认机制的可复现记录。</p>
+        <p>追踪该仓库的 issue、discussion 与 README 部署文档，确认是否有用户报告实际部署场景、替代的旧流程以及敏感操作确认机制的可复现表现。</p>
       </article>
     </div>
 
     <div class="product-audiences">
       <div class="field field-take">
         <span class="field-k">如果你正在做这项工作</span>
-        <p><strong>值得试用</strong>。推断：相较手动复制命令到终端，该工具通过 MCP 服务器把自然语言指令转译为系统命令，并在本地管理面板中对敏感操作要求用户确认，从而省去用户逐条转译与执行的一步，同时把误操作风险收敛到确认环节；需要让 AI 直接操作本机文件或脚本、又在意安全边界的个人用户会因此选择它。</p>
+        <p><strong>值得试用</strong>。推断：相较手动复制命令到终端，该工具把 Gemini 的自然语言指令经 MCP 转译为本地系统命令，并在敏感操作前要求用户确认，省去“复制—切换—粘贴—自查风险”的步骤，同时保留人工闸门；因此会在需要批量文件整理、脚本执行且在意误操作的个人用户场景中被选择。</p>
       </div>
       <div class="field">
         <span class="field-k">怎样切入 / 可以借走什么</span>
@@ -124,9 +124,9 @@
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决浏览器内 Gemini 无法直接操作本地 Windows/Linux 的需求，痛点是 AI 与本地系统间缺少执行通道、手动转译命令繁琐且直接放开执行有安全顾虑；MCP 服务器加本地管理面板与敏感操作确认构成可确定的交付闭环，属工作流结构推理，尚无用户抱怨或案例佐证。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较手动复制命令到终端，该工具通过 MCP 服务器把自然语言指令转译为系统命令，并在本地管理面板中对敏感操作要求用户确认，从而省去用户逐条转译与执行的一步，同时把误操作风险收敛到确认环节；需要让 AI 直接操作本机文件或脚本、又在意安全边界的个人用户会因此选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪该仓库的 issue、discussion 与 README 部署文档，确认实际部署者、使用场景及敏感操作确认机制的可复现记录。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决的需求是让浏览器中的 Gemini 直接操作本地文件与脚本，痛点是 AI 只能给建议、用户需手动复制命令到终端并自行判断风险；公开说明显示其以 MCP 转译指令并在敏感操作前要求确认，交付路径可确定，属工作流结构推理，尚无用户抱怨或案例佐证。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较手动复制命令到终端，该工具把 Gemini 的自然语言指令经 MCP 转译为本地系统命令，并在敏感操作前要求用户确认，省去“复制—切换—粘贴—自查风险”的步骤，同时保留人工闸门；因此会在需要批量文件整理、脚本执行且在意误操作的个人用户场景中被选择。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪该仓库的 issue、discussion 与 README 部署文档，确认是否有用户报告实际部署场景、替代的旧流程以及敏感操作确认机制的可复现表现。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -134,28 +134,37 @@
             <span class="field-k">01 · 价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决浏览器内 Gemini 无法直接操作本地 Windows/Linux 的需求，痛点是 AI 与本地系统间缺少执行通道、手动转译命令繁琐且直接放开执行有安全顾虑；MCP 服务器加本地管理面板与敏感操作确认构成可确定的交付闭环，属工作流结构推理，尚无用户抱怨或案例佐证。</p>
+          <p>它解决的需求是让浏览器中的 Gemini 直接操作本地文件与脚本，痛点是 AI 只能给建议、用户需手动复制命令到终端并自行判断风险；公开说明显示其以 MCP 转译指令并在敏感操作前要求确认，交付路径可确定，属工作流结构推理，尚无用户抱怨或案例佐证。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/AmajinXLab/gemini-pc-agent" target="_blank" rel="noopener">gemini-pc-agent · 2026-12-03 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">02 · 共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库星标从 91 增至 362 说明开发者社区持续关注，但星标只反映关注度，不能证明目标用户已将其留在工作流；公开材料缺少 issue、讨论或用户反馈说明谁在何种场景实际部署。</p>
+          <p>仓库收藏从 163 增至 367，说明英文开发者社区持续关注，但收藏与关注只反映注意力，不能证明目标用户已将其留在工作流或形成强场景共识；中文生态未检索到相关公开资料。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/AmajinXLab/gemini-pc-agent" target="_blank" rel="noopener">gemini-pc-agent · 2026-12-03 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">03 · 模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>这是开源仓库，公开材料未给出定价、付费主体或收入路径；可能的付费方是个人用户或企业开发者，但属判断而非已验证事实，存在仅靠关注度而无付费路径的风险。</p>
+          <p>这是开源仓库，公开材料未见定价、付费主体或商业路径；可能的付费方是个人用户或企业内 IT，但均为判断而非已验证事实，缺少收入与单位经济证据。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/AmajinXLab/gemini-pc-agent" target="_blank" rel="noopener">gemini-pc-agent · 2026-12-03 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">04 · 求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>产品承诺敏感操作由用户确认，但公开材料缺少部署文档、可复现演示或 issue 记录来验证命令转译的稳定性与安全边界是否真正生效，交付确定性尚未被公开证据核验。</p>
+          <p>公开说明提到敏感操作需用户确认，具备人工边界设计，但缺少部署文档、issue 或可复现实测来证明命令转译与确认机制能稳定交付，安全边界尚未被公开证据检验。</p>
         </article>
       </div>
     </details>
@@ -178,7 +187,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-16。未发现仅限该覆盖范围。 · 2026-12-16</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-17。未发现仅限该覆盖范围。 · 2026-12-17</p>
       </div>
     </div>
   </section>
@@ -249,7 +258,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E6%95%88%E7%8E%87">
-        AI + 效率 共 583 个 →
+        AI + 效率 共 592 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -341,7 +350,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3858 个案例 · 178 份生意判断</span>
+    <span>3941 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-17</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

@@ -132,3 +132,52 @@
     draft and then rebuilds each slide as editable HTML and native PPTX, offloading the design-to-editable
     conversion step and reducing page-by-page re-layout; creators and operators who need fast drafts while
     keeping text editable would choose it when rushing a presentation or carousel.'
+- id: req-full-oil-slide-2026-12-17
+  project_slug: oil-slide
+  level: full
+  reviewed_at: '2026-12-17T02:58:49Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是做品牌宣讲与小红书图文时“AI 设计稿不可改字、模板难成套”的痛点：先出整套设计稿再逐页重建为可编辑 HTML 与原生 PPTX，交付物明确可改字。这是基于产品流程的结构推理，公开材料尚无用户抱怨或采用数据佐证痛点强度。
+    evidence_ids:
+    - ev-98ddb4ee65bb9bc7
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从 290 升至 342，说明开发者社区持续关注，但收藏与关注不能证明目标创作者或运营已将其留在工作流；公开材料缺少用户评价、客户案例或重复使用记录，强场景是否成立仍缺一环。
+    evidence_ids:
+    - ev-64f3c9704ff77ec4
+    - ev-98ddb4ee65bb9bc7
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价页、付费主体或收入路径；按产品形态推断可能来自 to C 创作者订阅或 to B 市场团队采购，但这是判断而非已验证事实，单位经济与复购均无公开数据。
+    evidence_ids:
+    - ev-98ddb4ee65bb9bc7
+  - gate: truth
+    status: insufficient
+    reason: 产品承诺“先设计稿后重建为可编辑 PPTX”，但公开材料没有可复现的生成样例、重建保真度说明或人工微调边界文档，交付能否稳定发生尚缺公开证据。
+    evidence_ids:
+    - ev-98ddb4ee65bb9bc7
+  next_validation: 追踪 oil-slide 仓库的 issue、discussion 与官网样例页，收集用户对“设计稿重建为可编辑 PPTX”的实际使用反馈与可复现生成结果。
+  market: ''
+  job: 内容创作者、社媒运营或市场团队在准备品牌宣讲或小红书图文时，把主题或大纲交给工具，先得到整套视觉设计稿，再逐页重建为可编辑 HTML 与原生 PPTX，并输出 3:4 轮播图，以便后续改字和发布。
+  job_en: Content creators, social media managers, or marketing teams preparing a brand pitch or Xiaohongshu
+    carousel hand a topic or outline to the tool, receive a full visual design draft, then have each slide
+    rebuilt as editable HTML and native PPTX plus 3:4 carousel images for later text edits and publishing.
+  pain: 公开材料只说明产品流程，未直接记录用户抱怨；从工作流结构推断，痛点是 AI 生成的整套设计稿通常只是图片，改一个字就要重做整页，而传统 PPT 模板又难以一次产出整套统一视觉，导致设计稿与可编辑交付之间反复返工。
+  pain_en: Public materials describe the product flow but record no direct user complaints; inferred from
+    workflow structure, the pain is that AI-generated deck designs are usually images where changing one
+    word forces a full-page redo, while traditional PPT templates rarely yield a cohesive visual set in
+    one pass, causing rework between design draft and editable deliverable.
+  current_alternative: 公开材料未列出具体替代工具；按常见做法推断，用户会用 AI 生成图片式幻灯片后手工重排，或在 PPT/Canva 模板中逐页套版，小红书轮播图则另行裁切制作。
+  current_alternative_en: Public materials list no specific alternatives; by common practice, users generate
+    image-based AI slides and manually rebuild them, or apply PPT/Canva templates page by page, then separately
+    crop Xiaohongshu carousels.
+  usage_reason: 推断：相较图片式 AI 幻灯片需整页重做、模板需逐页套版，oil-slide 先出整套设计稿再逐页重建为可编辑 HTML 与原生 PPTX，把“改字”从重做整页降为直接编辑文本层，因此需要频繁微调文案的创作者和运营会在交付前选择它；该因果为结构推理，尚无用户反馈佐证。
+  usage_reason_en: 'Inference: compared with image-based AI slides that require full-page redo or templates
+    applied page by page, oil-slide first produces a full design draft then rebuilds each slide as editable
+    HTML and native PPTX, turning text edits from page redo into direct text-layer editing; creators and
+    operators who frequently tweak copy would choose it before delivery. This causal chain is structural
+    reasoning, not user feedback.'

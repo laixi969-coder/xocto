@@ -83,3 +83,47 @@
   usage_reason_en: 'Inference: the client forwards phone questions directly to the user''s own model server,
     removing the step of building a separate mobile access point while keeping material off third-party
     clouds, so self-hosting users would choose it while away from their desk.'
+- id: req-full-localgpt-2026-12-17
+  project_slug: localgpt
+  level: full
+  reviewed_at: '2026-12-17T02:57:58Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决自托管模型离开电脑就无法在手机上使用、又不愿把材料交给第三方云服务的需求，痛点具体且不采用的代价明确；这是基于产品说明的工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-a94debc3496830ae
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有仓库自述与检索覆盖记录，没有用户评价、下载量或社区讨论，无法判断自托管用户是否已形成采用共识。
+    evidence_ids:
+    - ev-a94debc3496830ae
+    - ev-6da8d87612d3382e
+  - gate: model
+    status: insufficient
+    reason: 开源客户端未披露定价或付费路径，钱可能来自个人自用、企业部署支持或应用商店收费，属推断而非已验证事实。
+    evidence_ids:
+    - ev-a94debc3496830ae
+  - gate: truth
+    status: insufficient
+    reason: 未核验支持的模型接口、连接鉴权与材料传输的安全边界，交付能否稳定发生尚不明确。
+    evidence_ids:
+    - ev-a94debc3496830ae
+  next_validation: 收集 LocalGPT 仓库 README 与 issue/discussion 中关于支持的模型接口、部署步骤和用户反馈的公开内容。
+  market: ''
+  job: 自建 LLM 服务器的个人或小团队在外出、离开电脑时，用手机把问题或文档材料发给自己的模型服务器，完成问答与材料处理。
+  job_en: Individuals or small teams running their own LLM server, while away from their desk, use a phone
+    to send questions or documents to their own model server and get answers back.
+  pain: 自托管模型通常只在电脑或命令行可达，离开工位就无法使用；改用第三方云端聊天应用则要把材料交给外部服务，违背自托管的初衷。
+  pain_en: Self-hosted models are typically reachable only from a desktop or command line, so they are
+    unusable away from the desk; switching to a third-party cloud chat app means handing material to an
+    external service, defeating the point of self-hosting.
+  current_alternative: 在电脑上通过命令行或网页界面访问自建模型，或临时改用第三方云端聊天应用。
+  current_alternative_en: Reaching the self-hosted model from a desktop command line or web UI, or temporarily
+    switching to a third-party cloud chat app.
+  usage_reason: 推断：客户端把手机上的提问直接转发到用户自己的模型服务器，省去在手机上自建访问入口这一步，同时材料不经过第三方云服务，因此自托管用户在外出时会选择它。
+  usage_reason_en: 'Inference: the client forwards phone questions straight to the user''s own model server,
+    removing the step of building a mobile access point while keeping material off third-party clouds,
+    so self-hosting users would pick it while away from their desk.'

@@ -1234,3 +1234,46 @@
     reconcile concepts and code across sources to run an experiment; developers and students starting
     out or moving into agent work choose it when they need hands-on practice rather than concepts alone.
     The repository''s 221 stars and 21 forks show developer attention only, not sustained use.'
+- id: req-full-ai-agent-book-2026-12-17
+  project_slug: ai-agent-book
+  level: full
+  reviewed_at: '2026-12-17T02:55:24Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“把「AI 助手怎么设计和落地」写成开源教材，配上能跟着做的实验”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 upstream 仓库 bojieli/ai-agent-book 的 issue、discussion 与 release 记录，查看读者对实验可复现性的反馈及是否有赞助或付费课程入口。
+  market: ''
+  job: 正在把 AI Agent 从原型推进到上线的开发者或技术负责人，在缺少系统化设计方法时，需要一份讲清设计原理并配可动手实验的开源教材，把「怎么设计、怎么落地」变成可复现的工程步骤。
+  job_en: Developers or tech leads moving an AI agent from prototype to production need an open textbook
+    that explains design principles and pairs them with runnable experiments, turning 'how to design and
+    ship' into reproducible engineering steps.
+  pain: 公开材料只说明教材定位与实验配套，未给出用户抱怨或案例；从工作流结构推断，Agent 落地涉及工具调用、记忆、编排与评测等分散知识，缺少成体系材料时开发者需自行拼凑博客与文档，试错成本高且难以判断方案是否可靠。
+  pain_en: Public materials only state the textbook positioning and companion experiments, with no user
+    complaints or cases; by workflow inference, shipping an agent spans tool use, memory, orchestration
+    and evaluation, so without structured material developers stitch together blogs and docs at high trial-and-error
+    cost.
+  current_alternative: 公开材料未说明用户当前做法；结构上可推断的替代是零散博客、官方文档、课程视频与自行搭建的 demo，缺少原理与实验一体的连贯路径。
+  current_alternative_en: Public materials do not state current practice; the structurally inferred alternatives
+    are scattered blog posts, official docs, course videos and self-built demos, lacking a coherent principle-plus-experiment
+    path.
+  usage_reason: 推断：相较零散资料，教材把设计原理与可跟着做的实验放在同一路径里，读者可直接运行实验验证每个设计决策，减少自行拼凑资料和从零搭 demo 的步骤，因此处于学习或落地阶段的开发者会在需要系统方法时选择它。
+  usage_reason_en: 'Inference: versus scattered material, the book places design principles and runnable
+    experiments on one path so readers can execute experiments to verify each design decision, cutting
+    the steps of assembling sources and building demos from scratch; developers in a learning or shipping
+    phase would choose it when they need a systematic method.'

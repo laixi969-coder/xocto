@@ -168,3 +168,47 @@
   usage_reason_en: The public evidence does not explain why developers would choose it for multi-agent
     workflows; the pages only support a privacy motivation for using a chat assistant, which cannot be
     used to infer adoption in a developer workflow.
+- id: req-full-lumo-2026-12-17
+  project_slug: lumo
+  level: full
+  reviewed_at: '2026-12-17T02:58:00Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开材料只说明 Lumo 是 Proton 的隐私优先 AI 助手，承诺无日志与零访问加密；未出现开发者对本地部署、插件扩展或内网 Agent 协作的具体痛点、频率或不采用代价，摘要所述多
+      Agent 工作台能力也无证据支撑，价值结构无法还原。
+    evidence_ids:
+    - ev-45ec3dff9c3e31b9
+    - ev-0455b45eb4c9b5e9
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 Proton 官方 Lumo 产品页与文档，确认是否提供本地模型、插件扩展与私有部署说明，并核对是否存在开发者客户案例或公开定价。
+  market: ''
+  job: 数据敏感团队的开发者在本机或内网处理含敏感数据的推理任务时，用本地模型加插件连接内部工具与数据源，搭建多 Agent 协作流并交付一套可在内网运行的 Agent 工作流。
+  job_en: Developers on data-sensitive teams run inference on sensitive material locally or on an intranet,
+    wiring local models and plugins to internal tools and data sources to deliver a multi-agent workflow
+    that stays inside the network boundary.
+  pain: 公开材料只说明 Lumo 是 Proton 的隐私优先 AI 助手，承诺无日志与零访问加密；未出现开发者对本地部署、插件扩展或内网 Agent 协作的具体抱怨、频率或不采用代价，痛点无法从证据中还原。
+  pain_en: Public material only describes Lumo as Proton's privacy-first assistant with a no-logs policy
+    and zero-access encryption; it contains no developer complaints, frequency, or cost of not solving
+    local deployment, plugin extension, or intranet agent orchestration, so the pain cannot be reconstructed
+    from evidence.
+  current_alternative: 公开材料未记录用户当前如何完成这类任务，也未说明它替代了云端 AI 助手、自建本地模型还是其他内网工具链。
+  current_alternative_en: Public material does not record how users currently do this work, nor whether
+    it replaces cloud AI assistants, self-hosted local models, or other intranet toolchains.
+  usage_reason: 推断：若用户确有数据不出网的需求，零访问加密与无日志承诺可能成为选择理由；但现有证据只覆盖面向个人的隐私聊天助手，未说明开发者为何选它而非其他本地部署方案。
+  usage_reason_en: 'Inference: if users genuinely need data to stay on-network, zero-access encryption
+    and a no-logs policy could be a reason to choose it; but the evidence only covers a personal privacy
+    chat assistant and does not explain why developers would pick it over other local deployment options.'

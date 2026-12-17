@@ -161,3 +161,50 @@
     up on the next step, removing the ''re-explain context after interruption'' step from the developer;
     developers running long multi-step tasks would choose it when their agent repeatedly drops the plan,
     though public materials do not yet include user feedback confirming this motive.'
+- id: req-full-hi-harness-2-2026-12-17
+  project_slug: hi-harness-2
+  level: full
+  reviewed_at: '2026-12-17T02:57:34Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者用 Codex、Pi 或 OpenClaw 跑多步任务时代理丢失计划、需手动重述上下文的问题；公开说明给出任务、痛点与交付动作，结构推理上不解决会导致步骤遗漏与重复交代，但痛点强度缺用户反馈佐证。
+    evidence_ids:
+    - ev-cd57f117ccf81d9b
+    - ev-9d732ac147692e4a
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏从 278 增至 528 说明社区关注度上升，但收藏与关注不能证明目标开发者已持续采用或将其留在工作流中；缺少 issue、讨论或用户反馈佐证强场景。
+    evidence_ids:
+    - ev-e2aaf39fde533704
+    - ev-cd57f117ccf81d9b
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或收入路径；作为开源项目，钱可能来自开发者自付、团队采购或赞助，这是判断而非已验证事实，缺定价页不反推需求不成立。
+    evidence_ids:
+    - ev-cd57f117ccf81d9b
+  - gate: truth
+    status: insufficient
+    reason: 公开说明承诺记住计划并主动跟进，但缺少部署文档、可复现实测或 issue 记录来确认交付能否稳定发生，以及人工介入与安全边界如何界定。
+    evidence_ids:
+    - ev-9d732ac147692e4a
+  next_validation: 追踪 hi-harness 仓库的 issue 与 discussion，确认是否有开发者报告在具体多步编码任务中部署、替代了手动重述计划的旧流程，以及交付是否稳定。
+  market: ''
+  job: 使用 Codex、Pi 或 OpenClaw 的开发者，在跑跨多轮、多步骤的编码任务（如重构、批量修复、长链路调试）时，需要让代理记住已制定的计划并持续推进下一步，而不是每轮重新交代上下文。
+  job_en: Developers running multi-step coding tasks with Codex, Pi, or OpenClaw need the agent to retain
+    the plan across turns and keep advancing the next step, instead of re-explaining context every round.
+  pain: 公开产品说明指出代理会丢失已制定的计划、需要用户手动重新交代上下文；结构推理上，多步编码任务中每轮重述计划会打断工作流并增加遗漏步骤的风险。该痛点强度尚无用户反馈或案例直接佐证。
+  pain_en: The public product description states the agent loses the plan and the user must manually re-explain
+    context; by structural inference, re-stating the plan each turn interrupts the workflow and risks
+    dropped steps. Pain intensity is not yet directly corroborated by user feedback or cases.
+  current_alternative: 公开材料未说明现有替代方式；结构推理上，开发者目前靠手动重述上下文、把计划写进提示词或外部笔记、或依赖代理自身的会话记忆来续接任务。
+  current_alternative_en: Public materials do not describe current alternatives; by structural inference,
+    developers currently re-state context manually, paste the plan into prompts or external notes, or
+    rely on the agent's own session memory to continue.
+  usage_reason: 推断：相较手动重述计划，hi-harness 在代理外层持久记录计划进度并主动跟进下一步，省去每轮重新交代上下文这一步，因此跑长链路多步任务的开发者会在代理频繁丢计划时选择它。
+  usage_reason_en: 'Inference: compared with manually re-stating the plan, hi-harness persists plan progress
+    outside the agent and proactively follows up on the next step, removing the per-turn re-explanation
+    step, so developers running long multi-step tasks would choose it when the agent repeatedly drops
+    the plan.'

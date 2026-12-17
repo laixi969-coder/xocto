@@ -83,15 +83,15 @@
       <div>
         <p class="section-index">01</p>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-16</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-17</p>
       </div>
     </div>
     <div class="product-story-grid">
       <article class="product-panel">
         <span class="field-k">使用场景</span>
-        <p class="product-lead">Roblox 游戏开发者在提交版本前，用 Luau 测试脚本驱动多个模拟客户端，在无界面环境中验证多人同步逻辑与 DataStore 异常处理，并拿到可复现的测试结果。</p>
-        <p>开发者在 Roblox Studio 中手动启动测试会话，或自行编写脚本模拟客户端与故障；仓库未提供与这些做法的对比数据。</p>
-        <p>公开仓库说明其目标是脱离 Studio 运行测试并注入 DataStore 故障，据此推断：旧流程需手动打开 Studio 逐个启动客户端，多人并发场景与 DataStore 故障难以稳定复现，发布前回归验证耗时且结果不一致。</p>
+        <p class="product-lead">Roblox 游戏开发者在提交版本前，用 Luau 测试脚本驱动多个模拟客户端，在无界面环境中验证多人逻辑与 DataStore 异常处理，并取得可重复的测试结果。</p>
+        <p>开发者通常在 Roblox Studio 中手动启动测试，或自行编写脚本模拟客户端和故障；公开材料未提供与这些替代方案的对比数据。</p>
+        <p>公开仓库只说明产品能力，未直接记录用户抱怨；从工作流结构推断，依赖打开 Studio 手动跑测试难以并行覆盖多个客户端，DataStore 故障也不易稳定复现，导致发布前回归验证耗时且结果不稳定。</p>
       </article>
       <article class="product-panel product-panel-call">
         <span class="field-k">xOcto 的判断</span>
@@ -101,19 +101,19 @@
       <article class="product-panel">
         <span class="field-k">使用理由</span>
         <h3>为什么用户会选择它</h3>
-        <p>推断：相较手动打开 Studio 逐个跑测试，rbx-headless 把并行 worker、模拟客户端和 DataStore 故障注入合并为一次无界面运行，省去人工启动客户端与手工构造故障的步骤，因此需要频繁做多人逻辑回归的 Roblox 团队更可能选择它。</p>
+        <p>推断：相较手动打开 Studio 逐个运行，rbx-headless 把并行 worker、模拟客户端和 DataStore 故障注入放进一次无界面测试运行，减少人工启动与故障复现步骤；需要频繁做多人逻辑回归的 Roblox 团队更可能选择它。</p>
       </article>
       <article class="product-panel product-panel-question">
         <span class="field-k">还不能轻易下结论的地方</span>
         <h3>真正值得继续追问的矛盾</h3>
-        <p>收集 rbx-headless 仓库的 issue、discussion 与发布说明，核验模拟客户端、DataStore 故障注入及测试结果可复现性的公开记录。</p>
+        <p>收集 rbx-headless 仓库的 issue、讨论或发布说明，核验其模拟客户端、DataStore 故障注入和测试结果的可复现性。</p>
       </article>
     </div>
 
     <div class="product-audiences">
       <div class="field field-take">
         <span class="field-k">如果你正在做这项工作</span>
-        <p><strong>值得试用</strong>。推断：相较手动打开 Studio 逐个跑测试，rbx-headless 把并行 worker、模拟客户端和 DataStore 故障注入合并为一次无界面运行，省去人工启动客户端与手工构造故障的步骤，因此需要频繁做多人逻辑回归的 Roblox 团队更可能选择它。</p>
+        <p><strong>值得试用</strong>。推断：相较手动打开 Studio 逐个运行，rbx-headless 把并行 worker、模拟客户端和 DataStore 故障注入放进一次无界面测试运行，减少人工启动与故障复现步骤；需要频繁做多人逻辑回归的 Roblox 团队更可能选择它。</p>
       </div>
       <div class="field">
         <span class="field-k">怎样切入 / 可以借走什么</span>
@@ -124,9 +124,9 @@
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决 Roblox 开发者在发布前验证多人逻辑与 DataStore 异常的需求，痛点是手动开 Studio 逐个跑测试、故障难复现；仓库明确以无界面并行与故障注入为交付动作，属工作流结构推理，具体覆盖范围未公开。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较手动打开 Studio 逐个跑测试，rbx-headless 把并行 worker、模拟客户端和 DataStore 故障注入合并为一次无界面运行，省去人工启动客户端与手工构造故障的步骤，因此需要频繁做多人逻辑回归的 Roblox 团队更可能选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集 rbx-headless 仓库的 issue、discussion 与发布说明，核验模拟客户端、DataStore 故障注入及测试结果可复现性的公开记录。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决 Roblox 开发者在发布前验证多人逻辑和 DataStore 异常的需求，痛点是无界面并行测试与故障复现困难；这是基于产品能力与旧流程的结构推理，具体覆盖范围仍待核验。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较手动打开 Studio 逐个运行，rbx-headless 把并行 worker、模拟客户端和 DataStore 故障注入放进一次无界面测试运行，减少人工启动与故障复现步骤；需要频繁做多人逻辑回归的 Roblox 团队更可能选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集 rbx-headless 仓库的 issue、讨论或发布说明，核验其模拟客户端、DataStore 故障注入和测试结果的可复现性。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -134,28 +134,31 @@
             <span class="field-k">01 · 价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决 Roblox 开发者在发布前验证多人逻辑与 DataStore 异常的需求，痛点是手动开 Studio 逐个跑测试、故障难复现；仓库明确以无界面并行与故障注入为交付动作，属工作流结构推理，具体覆盖范围未公开。</p>
+          <p>它解决 Roblox 开发者在发布前验证多人逻辑和 DataStore 异常的需求，痛点是无界面并行测试与故障复现困难；这是基于产品能力与旧流程的结构推理，具体覆盖范围仍待核验。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">02 · 共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库星标从 89 增至 99，仅说明开发者关注度上升；没有 issue、用户反馈或客户案例说明谁在什么场景下采用，关注度不能替代持续使用证据。</p>
+          <p>仓库星标从 89 增至 101，说明有开发者关注，但没有用户反馈、客户案例或持续使用证据，不能据此判断共识。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/Intelfy-Co/rbx-headless" target="_blank" rel="noopener">rbx-headless · 2026-12-14 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">03 · 模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源仓库未披露定价、付费路径或商业主体；可能的买方是 Roblox 工作室或独立开发者，这是判断而非已验证事实，且无融资叙事可判断续命风险。</p>
+          <p>开源仓库未披露定价、付费路径或商业主体；可能的买方是 Roblox 工作室或独立开发者，但这是判断，不是已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">04 · 求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>材料未说明模拟客户端与真实 Roblox 行为的贴近程度、DataStore 故障注入边界及测试结果可复现性，交付确定性尚无法核对。</p>
+          <p>材料未说明测试结果是否可复现、模拟客户端是否贴近真实 Roblox 行为，以及 DataStore 故障注入的边界；这些直接影响交付确定性。</p>
         </article>
       </div>
     </details>
@@ -178,7 +181,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-16。未发现仅限该覆盖范围。 · 2026-12-16</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-17。未发现仅限该覆盖范围。 · 2026-12-17</p>
       </div>
     </div>
   </section>
@@ -249,7 +252,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1134 个 →
+        AI + 开发 共 1156 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -341,7 +344,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3858 个案例 · 178 份生意判断</span>
+    <span>3941 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-17</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

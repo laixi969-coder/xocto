@@ -83,15 +83,15 @@
       <div>
         <p class="section-index">01</p>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-16</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-17</p>
       </div>
     </div>
     <div class="product-story-grid">
       <article class="product-panel">
         <span class="field-k">使用场景</span>
-        <p class="product-lead">已接入 Claude Code 的全栈或后端工程师在接手或初始化一个仓库时，需要让编码代理理解项目结构、模块边界与可执行命令，并限制其可触碰的文件与命令范围，从而让代理在该仓库内安全、可预期地改代码。</p>
-        <p>当前替代是工程师手写并提交 CLAUDE.md 与 settings 权限配置、复制其他仓库的模板、或在会话中口头纠正代理；公开材料未说明这些做法的实际使用比例与失败率。</p>
-        <p>公开材料只给出产品说明，未直接呈现用户抱怨；从工作流结构推断：CLAUDE.md、按模块划分的规则、权限与钩子需逐仓库手写并随代码演进维护，缺失时代理会误改无关文件、执行越权命令或反复询问上下文，工程师需在每次会话中重复纠正，这是持续性的摩擦而非一次性配置。</p>
+        <p class="product-lead">已接入 Claude Code 的全栈或后端工程师在把 AI 编码代理引入一个已有仓库时，需要让代理读懂项目结构、遵守模块边界与权限约束，并产出可提交的 CLAUDE.md、分模块规则、权限与钩子配置。</p>
+        <p>工程师目前通常手写 CLAUDE.md 与 .claude 规则文件，或从其他仓库复制模板再逐项改写，权限与钩子多靠默认设置或事后补加。</p>
+        <p>公开材料只给出产品能力，未直接记录用户抱怨；按工作流结构推理，痛点在于 CLAUDE.md、分模块规则、权限与钩子需逐项手写并随仓库结构变化维护，漏写会导致代理越界改动或反复纠正，且每个新仓库都要重做一遍。</p>
       </article>
       <article class="product-panel product-panel-call">
         <span class="field-k">xOcto 的判断</span>
@@ -101,19 +101,19 @@
       <article class="product-panel">
         <span class="field-k">使用理由</span>
         <h3>为什么用户会选择它</h3>
-        <p>推断：相较手写模板，它在仓库根目录一次读取目录结构与现有文件后直接产出 CLAUDE.md、按模块划分的规则、权限与钩子，省去逐文件梳理项目并手写约束的步骤，并让权限边界随仓库结构生成而非凭记忆填写；因此正在接入 Claude Code、需要快速给代理划定安全边界的工程师会在初始化或接手仓库时选择它。</p>
+        <p>推断：相较手写或复制模板，该技能读取仓库目录结构与现有文件后一次性生成与模块对应的规则、权限和钩子，省去逐文件梳理与逐条编写这一步，因此首次把代理接入已有仓库或新仓库的工程师会在初始化阶段选择它。</p>
       </article>
       <article class="product-panel product-panel-question">
         <span class="field-k">还不能轻易下结论的地方</span>
         <h3>真正值得继续追问的矛盾</h3>
-        <p>追踪该仓库的 README 与 issue/discussion，收集生成配置的实际样例、用户反馈与失败案例，确认它在哪些仓库类型上被采用及替代了何种手写流程。</p>
+        <p>追踪该仓库的 issue 与 discussion，收集工程师在真实仓库运行 /claude-ready 后的生成结果反馈与权限、钩子边界讨论。</p>
       </article>
     </div>
 
     <div class="product-audiences">
       <div class="field field-take">
         <span class="field-k">如果你正在做这项工作</span>
-        <p><strong>值得试用</strong>。推断：相较手写模板，它在仓库根目录一次读取目录结构与现有文件后直接产出 CLAUDE.md、按模块划分的规则、权限与钩子，省去逐文件梳理项目并手写约束的步骤，并让权限边界随仓库结构生成而非凭记忆填写；因此正在接入 Claude Code、需要快速给代理划定安全边界的工程师会在初始化或接手仓库时选择它。</p>
+        <p><strong>值得试用</strong>。推断：相较手写或复制模板，该技能读取仓库目录结构与现有文件后一次性生成与模块对应的规则、权限和钩子，省去逐文件梳理与逐条编写这一步，因此首次把代理接入已有仓库或新仓库的工程师会在初始化阶段选择它。</p>
       </div>
       <div class="field">
         <span class="field-k">怎样切入 / 可以借走什么</span>
@@ -124,9 +124,9 @@
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决的需求是让编码代理在具体仓库内按项目规则与权限边界工作；痛点是 CLAUDE.md、分模块规则与钩子需逐仓库手写维护，缺失时代理误改文件、越权执行命令，工程师需反复纠正。此为工作流结构推理，公开材料仅有产品说明，无用户抱怨或采用数据。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较手写模板，它在仓库根目录一次读取目录结构与现有文件后直接产出 CLAUDE.md、按模块划分的规则、权限与钩子，省去逐文件梳理项目并手写约束的步骤，并让权限边界随仓库结构生成而非凭记忆填写；因此正在接入 Claude Code、需要快速给代理划定安全边界的工程师会在初始化或接手仓库时选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪该仓库的 README 与 issue/discussion，收集生成配置的实际样例、用户反馈与失败案例，确认它在哪些仓库类型上被采用及替代了何种手写流程。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决的是把 AI 编码代理接入已有仓库时规则、权限与钩子需逐项手写并随结构维护的需求；公开说明显示其读取目录结构与现有文件后一次性生成可提交配置，属工作流结构推理，痛点刚性来自代理越界改动的后果，交付物明确。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较手写或复制模板，该技能读取仓库目录结构与现有文件后一次性生成与模块对应的规则、权限和钩子，省去逐文件梳理与逐条编写这一步，因此首次把代理接入已有仓库或新仓库的工程师会在初始化阶段选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪该仓库的 issue 与 discussion，收集工程师在真实仓库运行 /claude-ready 后的生成结果反馈与权限、钩子边界讨论。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -134,28 +134,34 @@
             <span class="field-k">01 · 价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决的需求是让编码代理在具体仓库内按项目规则与权限边界工作；痛点是 CLAUDE.md、分模块规则与钩子需逐仓库手写维护，缺失时代理误改文件、越权执行命令，工程师需反复纠正。此为工作流结构推理，公开材料仅有产品说明，无用户抱怨或采用数据。</p>
+          <p>它解决的是把 AI 编码代理接入已有仓库时规则、权限与钩子需逐项手写并随结构维护的需求；公开说明显示其读取目录结构与现有文件后一次性生成可提交配置，属工作流结构推理，痛点刚性来自代理越界改动的后果，交付物明确。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/shifulegend/claude-ready" target="_blank" rel="noopener">claude-ready · 2026-11-29 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">02 · 共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库收藏数从 154 升至 180 且持续增长，说明开发者社区注意到该工具，但收藏与关注属规模信号，不能证明目标工程师已将其留在工作流或持续使用；公开材料缺少 issue、讨论或使用反馈。</p>
+          <p>仓库收藏数从 167 升至 181，说明开发者社区持续关注，但收藏与关注只反映注意力，公开材料没有 issue、讨论或使用反馈证明目标工程师已把它留在初始化流程中。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/shifulegend/claude-ready" target="_blank" rel="noopener">claude-ready · 2026-11-29 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">03 · 模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>这是开源仓库，公开材料未给出定价、付费主体或商业路径；可能由使用 Claude Code 的团队以自用或内部工具方式采用，也可能仅靠社区维护，属判断而非已验证事实，不反推需求不存在。</p>
+          <p>这是开源技能，公开材料未显示定价、付费主体或商业路径；钱可能来自 to B 团队采购或 to VC 赞助，属判断而非已验证事实，不因此否定需求。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">04 · 求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>产品承诺一次命令生成可直接提交的配置，但公开材料未提供生成结果的可复现样例、对多语言仓库的适配范围，以及权限与钩子误配时的安全边界说明，交付确定性尚缺公开证据。</p>
+          <p>公开说明承诺生成 CLAUDE.md、分模块规则、权限与钩子，但缺少可复现的生成结果、对复杂仓库的适配记录以及权限与钩子的人工复核边界说明，交付确定性尚未被公开证据支撑。</p>
         </article>
       </div>
     </details>
@@ -178,7 +184,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-16。未发现仅限该覆盖范围。 · 2026-12-16</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-17。未发现仅限该覆盖范围。 · 2026-12-17</p>
       </div>
     </div>
   </section>
@@ -249,7 +255,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1134 个 →
+        AI + 开发 共 1156 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -341,7 +347,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3858 个案例 · 178 份生意判断</span>
+    <span>3941 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-17</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

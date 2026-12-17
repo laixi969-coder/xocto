@@ -41,3 +41,46 @@
   usage_reason_en: 'Inference: compared with manual masking, uploading one image returns a layered result
     and skips tracing and redrawing each layer; e-commerce and ad teams with frequent revisions and no
     source files would choose it, though the report gives no user feedback or retention evidence.'
+- id: req-full-花钱实测完谷歌nano-banana-3拆图层抱歉这次还是国产更能打-2026-12-17
+  project_slug: 花钱实测完谷歌nano-banana-3拆图层抱歉这次还是国产更能打
+  level: full
+  reviewed_at: '2026-12-17T03:01:12Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决合并图片无法改字换背景的痛点，旧做法是找源文件或手工抠图，交付是分层文件，结构上成立。
+    evidence_ids:
+    - ev-c74728092c5da86d
+  - gate: consensus
+    status: insufficient
+    reason: 只有一篇实测报道，没有用户评价、客户案例或重复使用证据，场景强度尚未被外部确认。
+    evidence_ids:
+    - ev-c74728092c5da86d
+  - gate: model
+    status: insufficient
+    reason: 报道未披露定价页、计费方式或买方，按张收费还是订阅制无法确认。
+    evidence_ids:
+    - ev-c74728092c5da86d
+  - gate: truth
+    status: insufficient
+    reason: 122层与省一半钱来自单篇实测，缺少可复现对比和人工修整比例，交付确定性未核验。
+    evidence_ids:
+    - ev-c74728092c5da86d
+  next_validation: 收集 RabbitVis 官方定价页或客户案例，确认按张还是按订阅计费，以及分层交付是否需要人工修整。
+  market: ''
+  job: 设计师或电商运营拿到一张已合并的海报、插画或商品图，需要把文字、人物和背景拆成可单独编辑的图层，以便改文案、换背景或复用素材。
+  job_en: A designer or e-commerce operator receives a flattened poster, illustration or product image
+    and needs text, figures and background separated into editable layers to change copy, swap backgrounds
+    or reuse assets.
+  pain: 合并后的图片无法直接改字或换背景，只能回到源文件，或者手工抠图、重画；改稿越频繁，这一步越耗时。
+  pain_en: A flattened image cannot be edited directly, so the work falls back to finding source files
+    or manually masking and redrawing, and the cost grows with each revision.
+  current_alternative: 找原始设计文件、在 Photoshop 里手工抠图分层，或用通用图像模型重新生成一张近似图。
+  current_alternative_en: Locating the original design file, manually masking and layering in Photoshop,
+    or regenerating an approximate image with a general image model.
+  usage_reason: 推断：相比手工抠图，上传一张图即可得到分层结果，省掉逐层描边和重画这一步；改稿频繁、又拿不到源文件的电商与广告团队会因此选择它，但报道未给出用户反馈或留存证据。
+  usage_reason_en: 'Inference: compared with manual masking, uploading one image returns a layered result
+    and skips tracing and redrawing each layer; e-commerce and ad teams with frequent revisions and no
+    source files would choose it, though the report gives no user feedback or retention evidence.'

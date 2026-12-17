@@ -173,3 +173,47 @@
     phone GPU (Vulkan), so users can start voice or text conversations without a network, skipping the
     ''find connectivity, then upload material'' step and keeping data on-device; Android users offline
     or handling sensitive material would therefore choose it when they need an immediate conversation.'
+- id: req-full-tensorfold-android-2026-12-17
+  project_slug: tensorfold-android
+  level: full
+  reviewed_at: '2026-12-17T03:00:29Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开材料只给出产品定位，未记录用户痛点、发生频率或不解决的后果；离线与隐私需求是结构推理，但缺少用户行为或反馈证据，价值强度存疑。
+    evidence_ids:
+    - ev-a55b65fc938feb32
+    - ev-0a06dcdd5e98408b
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 查看 TensorFold Android 仓库的 README、release 说明和 issue 讨论，确认手机 GPU 实际运行表现、用户使用反馈及是否有公开采用案例。
+  market: ''
+  job: Android 用户在离线或隐私敏感场景下打开 TensorFold App，通过语音或文字与运行在手机 GPU（Vulkan）上的 Qwen4-35B 模型对话，全部推理在设备本地完成，不依赖网络也不按量付费，数据不出设备。
+  job_en: Android users in offline or privacy-sensitive situations open the TensorFold App to converse
+    by voice or text with a Qwen4-35B model running on the phone's GPU (Vulkan), with all inference done
+    locally on-device, no network dependency, no per-use fees, and data never leaving the device.
+  pain: 公开材料只给出产品定位，未记录用户抱怨；结构推理是，离线或隐私敏感场景下用户无法使用云端对话服务，或不愿把对话内容上传云端，但公开证据未说明不解决的具体代价、发生频率或后果。
+  pain_en: Public materials give only the product positioning and record no user complaints; the structural
+    inference is that in offline or privacy-sensitive situations users cannot use cloud chat services
+    or do not want conversation content uploaded, but public evidence does not show the specific cost,
+    frequency, or consequence of leaving this unsolved.
+  current_alternative: 公开材料未说明用户目前如何完成这项工作；结构推理是，用户可能使用云端对话服务、手机自带助手或离线小模型应用，但材料未记录实际替代行为。
+  current_alternative_en: Public materials do not show how users complete this job today; the structural
+    inference is that users may use cloud chat services, built-in phone assistants, or offline small-model
+    apps, but the materials record no actual substitute behavior.
+  usage_reason: 推断：TensorFold 把 Qwen4-35B 推理放到手机 GPU 本地运行，使离线或隐私敏感场景下的用户无需联网即可对话、数据不出设备；但公开材料未说明用户相较现有替代为什么会选择它。
+  usage_reason_en: 'Inference: TensorFold runs Qwen4-35B inference locally on the phone GPU, letting users
+    in offline or privacy-sensitive situations converse without a network and keeping data on-device;
+    however, public materials do not explain why users would choose it over existing alternatives.'

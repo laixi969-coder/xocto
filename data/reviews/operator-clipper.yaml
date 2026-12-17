@@ -161,3 +161,53 @@
     detects highlights, uses Claude to judge clip value, and publishes from the user''s own accounts,
     reducing the review-and-locate and repeated-upload steps; suited to streamers who cannot clip every
     segment after a stream but need steady short-form output.'
+- id: req-full-operator-clipper-2026-12-17
+  project_slug: operator-clipper
+  level: full
+  reviewed_at: '2026-12-17T02:59:07Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决直播结束后把 2–8 小时录像剪成 30–90 秒短视频并分发到 Shorts/Reels 的需求，痛点是逐段回看筛选与逐平台上传的重复负担，不剪则直播内容无法二次分发；此为工作流结构推理，公开材料未含用户自述痛点。
+    evidence_ids:
+    - ev-c3943e2e8312a02f
+    - ev-3740442bca8b8df1
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 114 增至 134，说明英文生态开发者持续关注，但星标只反映关注度，不能证明主播或运营已将其留在工作流；缺少 issue、讨论或使用反馈说明谁在何种场景实际部署。
+    evidence_ids:
+    - ev-c3943e2e8312a02f
+    - ev-3740442bca8b8df1
+  - gate: model
+    status: insufficient
+    reason: 开源项目未见定价页或付费路径，Claude 调用成本与发布账号授权由谁承担不明；可能由自部署主播自付 API 费用，但这是判断而非已验证事实，缺少付费或采购记录。
+    evidence_ids:
+    - ev-c3943e2e8312a02f
+  - gate: truth
+    status: insufficient
+    reason: 自动检测高光、Claude 判断与自动发布能否稳定交付缺少可复现公开证据，误剪与账号发布的安全边界、人工复核环节均未在材料中说明。
+    evidence_ids:
+    - ev-c3943e2e8312a02f
+  next_validation: 追踪 operator-clipper 仓库的 issue、discussion 与 README 部署文档，确认实际部署者身份、自动发布成功率与人工复核环节。
+  market: ''
+  job: 主播或内容运营在每次 2–8 小时直播或回放结束后，需要从长录像中挑出 30–90 秒的高光片段，剪成竖版短视频并发布到 Shorts 和 Reels，以延续直播内容的二次分发。
+  job_en: A streamer or content operator, after a 2–8 hour live stream or VOD, must pick 30–90 second
+    highlight moments from the long recording, cut them into vertical clips, and publish them to Shorts
+    and Reels to keep redistributing the stream content.
+  pain: 公开说明显示产品针对的是长录像回看、挑片段、剪辑与逐平台上传的整条流程；按工作流结构推理，2–8 小时素材逐段回看并判断哪段值得剪是重复且耗时的负担，不剪则直播内容无法进入短视频分发。公开材料未给出用户自述的耗时或放弃率。
+  pain_en: The public description targets the whole chain of reviewing long recordings, picking moments,
+    cutting clips, and uploading per platform; by workflow-structure inference, scrubbing 2–8 hours of
+    footage to judge which segment is worth clipping is repetitive and time-consuming, and skipping it
+    leaves the stream out of short-form distribution. Public materials give no user-reported time cost
+    or abandonment rate.
+  current_alternative: 公开材料未直接描述用户现有做法；从任务结构推断，替代方式是人工回看录像、用剪辑软件手动截取并逐平台上传，或使用直播平台自带的片段工具与第三方剪辑服务。
+  current_alternative_en: Public materials do not directly describe current practice; by task-structure
+    inference, alternatives are manually scrubbing the recording, cutting in an editor and uploading per
+    platform, or using platform-native clip tools and third-party clipping services.
+  usage_reason: 推断：相较人工回看与逐平台上传，该工具自动检测高光时刻、由 Claude 判断哪些片段值得剪，并从用户自有账号发布，从而省去逐段回看筛选和重复上传这两步；需要定期把长直播转成短视频的主播或运营会在直播结束后选择它。
+  usage_reason_en: 'Inference: versus manual scrubbing and per-platform uploads, the tool auto-detects
+    highlight moments, has Claude judge which clips are worth cutting, and posts from the user''s own
+    accounts, removing the segment-by-segment review and repeated upload steps; streamers or operators
+    who regularly convert long streams into short clips would choose it after a stream ends.'

@@ -85,3 +85,52 @@
   usage_reason: 用户要完成的任务是：全栈开发、小团队技术负责人；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: full-stack development, small-team tech lead Public materials do not
     yet explain why users choose this product over their existing approach.'
+- id: req-full-cms-harness-2026-12-17
+  project_slug: cms-harness
+  level: full
+  reviewed_at: '2026-12-17T02:56:28Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决小团队快速上线全栈 Web 应用的需求，痛点是从选框架、写样板到配数据库的重复劳动；公开说明给出自然语言输入、AI 生成草稿、人工审核发布、单二进制交付的闭环，属工作流结构推理，尚无用户抱怨或采用证据。
+    evidence_ids:
+    - ev-03b95e9f97abfa47
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从 57 升至 161，说明开发者社区持续关注，但收藏与关注只反映关注度，不能证明目标用户已把它留在工作流中；公开材料缺少 issue、discussion 或用户反馈说明谁在何种场景使用。
+    evidence_ids:
+    - ev-03b95e9f97abfa47
+    - ev-8a64d1c61ef6f105
+  - gate: model
+    status: insufficient
+    reason: 公开材料未给出定价、付费主体或收入路径；开源仓库形态下钱可能来自 to B 支持、托管服务或 to VC，这是判断而非已验证事实，缺少付费与单位经济证据。
+    evidence_ids:
+    - ev-8a64d1c61ef6f105
+  - gate: truth
+    status: insufficient
+    reason: 产品承诺 AI 生成草稿后人工审核发布，但公开材料未提供可复现的生成质量、审核边界或安全约束证据，交付能否稳定发生尚无法核对。
+    evidence_ids:
+    - ev-03b95e9f97abfa47
+  next_validation: 追踪 cms-harness 仓库的 issue、discussion 与 README 部署文档，确认是否有用户报告实际部署场景、替代的旧流程及生成草稿的审核结果。
+  market: ''
+  job: 独立开发者或小团队技术负责人在需要上线一个内部工具或小型业务站点时，用自然语言描述页面、后端逻辑与数据结构，由 AI 生成草稿，人工审核后发布到单个 Rust 二进制中运行。
+  job_en: An indie developer or small-team tech lead who needs to ship an internal tool or small business
+    site describes pages, backend logic and data structures in natural language, has AI draft them, reviews
+    the drafts, and publishes them as a single Rust binary.
+  pain: 公开材料只给出产品定位，未提供用户抱怨；从工作流结构推断，痛点在于小团队要从零选框架、写样板代码、配数据库并部署，这些环节耗时且需要全栈技能，而小团队往往只有一两个人能承担。
+  pain_en: Public materials give only the product positioning, not user complaints; inferred from workflow
+    structure, the pain is that a small team must pick a framework, write boilerplate, configure a database
+    and deploy from scratch, which is time-consuming and requires full-stack skills that a one- or two-person
+    team rarely has.
+  current_alternative: 公开材料未说明用户当前做法；结构上对应的旧替代是手工搭建脚手架（如 Next.js 加数据库加托管平台）、使用低代码平台，或直接让通用 AI 编码助手生成代码后自行部署。
+  current_alternative_en: Public materials do not state how users work today; the structurally corresponding
+    alternatives are hand-rolled scaffolding (e.g. Next.js plus a database plus a hosting platform), low-code
+    platforms, or a general AI coding assistant whose output the user deploys manually.
+  usage_reason: 推断：相较手工搭脚手架，产品把页面、后端与数据结构一次性生成草稿并打包进单个二进制，省去选框架、写样板和配数据库这几步；相较通用 AI 编码助手，它把生成结果直接放进可发布的应用环境，减少用户自行拼装与部署的环节，因此缺全栈人手的独立开发者会在需要快速上线小工具时选择它。
+  usage_reason_en: 'Inference: versus hand-rolled scaffolding, the product drafts pages, backend and data
+    structures in one pass and packages them into a single binary, removing the framework-selection, boilerplate
+    and database-setup steps; versus a general AI coding assistant, it places the generated output inside
+    a publishable app environment, cutting the assembly and deployment work the user would otherwise do,
+    so an indie developer without full-stack hands would pick it when a small tool mus'

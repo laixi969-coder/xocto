@@ -81,3 +81,45 @@
   usage_reason_en: 'No reason for adoption can be stated: the material contains no product description,
     documentation, or user feedback, only unrelated name-collision pages, so no causal link to adoption
     can be established.'
+- id: req-full-omega-2026-12-17
+  project_slug: omega
+  level: full
+  reviewed_at: '2026-12-17T02:58:48Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开证据全部指向希腊字母、随机视频聊天网站与瑞士手表品牌，未出现任何关于多代理长周期协作的任务、痛点或替代方式，连需求本身都无法还原。
+    evidence_ids:
+    - ev-d82eed44668fefd6
+    - ev-77d2136e3738174b
+    - ev-186d24d5bf379f41
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集该开源框架的官方仓库 README、issue 与发布说明，核验其实际功能、长周期代理运行方式与用户反馈。
+  market: ''
+  job: 开发团队在需要让多个 AI 代理持续协作完成长周期任务时，配置并运行代理团队。
+  job_en: Development teams configure and run agent teams when multiple AI agents must collaborate on
+    long-running tasks.
+  pain: 公开材料未提供任何关于长周期多代理协作痛点的用户证据；现有证据全部指向希腊字母、随机视频聊天网站和瑞士手表品牌，与所述任务无关。
+  pain_en: The public materials contain no user evidence of pain in long-running multi-agent collaboration;
+    all cited evidence concerns the Greek letter, a random video chat site, and a Swiss watch brand, unrelated
+    to the stated task.
+  current_alternative: 公开材料未记录任何现有替代方式；无法确认团队当前如何编排或监控多代理长周期任务。
+  current_alternative_en: The public materials record no current alternative; it is not possible to confirm
+    how teams currently orchestrate or monitor long-running multi-agent tasks.
+  usage_reason: 公开材料未说明该框架的具体动作、交付结果或与旧做法的差异，无法解释用户为何会选择它；现有证据与产品无关。
+  usage_reason_en: The public materials do not describe the framework's concrete actions, deliverables,
+    or difference from existing practice, so no reason for adoption can be explained; the cited evidence
+    is unrelated to the product.

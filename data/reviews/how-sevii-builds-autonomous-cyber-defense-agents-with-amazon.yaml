@@ -41,3 +41,50 @@
     form and test hypotheses, then remediate confirmed threats, cutting manual triage and hypothesis-checking
     steps; because customers can bound autonomous versus approval-gated actions, security teams with high
     alert volume and thin staffing would choose it when investigations back up (inference).
+- id: req-full-how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-2026-12-17
+  project_slug: how-sevii-builds-autonomous-cyber-defense-agents-with-amazon
+  level: full
+  reviewed_at: '2026-12-17T02:57:34Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决告警量超过 SOC 调查速度、攻击者数分钟内行动的问题：分析师只能优先处理紧急检测，来不及逐一调查信号，不处理的后果是调查积压与修复延迟。该判断基于公开材料描述的工作流结构推理，非用户采用数据。
+    evidence_ids:
+    - ev-e2ace7463178265f
+  - gate: consensus
+    status: insufficient
+    reason: 材料提到一个客户部署与 Level 6 自主等级，但未给出采用规模、续用、留存或用户反馈；强场景存在而共识证据有限，公开关注度不能替代持续采用证据。
+    evidence_ids:
+    - ev-e2ace7463178265f
+  - gate: model
+    status: insufficient
+    reason: 材料称客户支付固定模型推理成本，但未披露定价、计费单位或买方合同；买方可能是企业安全团队（to B），这是判断而非已验证事实，付费路径尚不清晰。
+    evidence_ids:
+    - ev-e2ace7463178265f
+  - gate: truth
+    status: insufficient
+    reason: 自主修复贴近安全运营第一性目标，客户可限定自动与需审批动作，但材料未给出误修复率、人工审批比例或安全控制实测结果，确定性交付仍缺量化验证。
+    evidence_ids:
+    - ev-e2ace7463178265f
+  next_validation: 收集 Sevii 官方定价页或公开客户案例，确认计费方式、客户部署规模及自主修复与人工审批的实际比例。
+  market: ''
+  job: 安全运营中心分析师在告警激增、人手不足时，处理大量检测信号与威胁情报，先筛出紧急项、验证调查假设，并在攻击者数分钟内横移前对已确认威胁执行隔离或修复；安全负责人同时为代理划定可自动执行与需人工审批的动作边界。
+  job_en: SOC analysts facing alert surges with thin staffing process large volumes of detection signals
+    and threat intelligence, triage urgent items, test investigation hypotheses, and isolate or remediate
+    confirmed threats before an attacker moves laterally within minutes; security leads also set which
+    agent actions run autonomously versus require human approval.
+  pain: 公开材料称告警量增长快于 SOC 处理速度，分析师只能优先处理紧急检测，往往来不及在攻击者数分钟内行动前逐一调查每个信号，导致调查积压与修复延迟。
+  pain_en: 'The public material states alert volume outpaces SOC capacity: analysts can only prioritize
+    urgent detections and often cannot investigate every signal before an attacker moves within minutes,
+    producing investigation backlog and delayed remediation.'
+  current_alternative: 由 SOC 分析师人工排序告警、逐条调查并手动执行隔离修复，或依赖规则与编排工具做有限自动化；材料未描述具体旧工具栈。
+  current_alternative_en: SOC analysts manually rank alerts, investigate them one by one and execute isolation
+    or remediation by hand, or rely on rules and orchestration tooling for limited automation; the material
+    does not describe the specific legacy stack.
+  usage_reason: 相较人工逐条调查，代理先读取威胁情报与检测信号、形成并验证调查假设，再对已确认威胁执行修复，减少分析师在初筛与假设验证上的手工步骤；客户可限定自动与需审批动作，因此告警量大、人手紧张的安全团队会在调查积压时选择它（推断，非用户反馈）。
+  usage_reason_en: Compared with manual investigation, agents read threat intelligence and detection signals,
+    form and test hypotheses, then remediate confirmed threats, cutting manual triage and hypothesis-checking
+    steps; because customers can bound autonomous versus approval-gated actions, security teams with high
+    alert volume and thin staffing would choose it when investigations back up (inference, not user feedback).

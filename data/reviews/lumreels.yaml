@@ -173,3 +173,52 @@
     scene in HTML/SVG/WebGL and render a 9:16 MP4 with music and English/Vietnamese voiceover, reducing
     manual visual production and rendering steps between script and finished video; creators and marketing
     teams needing fast or batch vertical video output would choose it in that situation.'
+- id: req-full-lumreels-2026-12-17
+  project_slug: lumreels
+  level: full
+  reviewed_at: '2026-12-17T02:58:07Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决把文字脚本或自有素材快速做成带配乐与英/越双语旁白的 9:16 竖屏视频的需求；公开说明显示其以 AI 逐场景编码并渲染 MP4，替代人工逐场景剪辑与配音，属于工作流结构推理，痛点强度尚无用户原话佐证。
+    evidence_ids:
+    - ev-cf20e759202eeffd
+    - ev-5744d55e8cf65914
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库收藏数从 663 升至 879，说明开发者社区持续关注；但收藏与关注不能证明目标创作者或营销团队已持续采用，缺少 issue、讨论或使用案例说明具体场景。
+    evidence_ids:
+    - ev-17577adcde0a15b7
+    - ev-c60804450dbad5dc
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或收入路径；开源仓库与 MCP/CLI/REST 接口暗示开发者或 AI 代理集成方可能付费，但这是判断而非已验证事实，存在仅靠关注度续命的风险。
+    evidence_ids:
+    - ev-cf20e759202eeffd
+  - gate: truth
+    status: insufficient
+    reason: 公开说明承诺逐场景编码并渲染带音乐与双语旁白的 MP4，但缺少可复现的渲染结果、失败率或人工审核边界证据，交付确定性尚未核验。
+    evidence_ids:
+    - ev-5744d55e8cf65914
+  next_validation: 追踪 lumreels 开源仓库的 issue、discussion 与 README 部署文档，确认是否有用户报告实际渲染成片、替代的旧流程及付费或集成方式。
+  market: ''
+  job: 短视频创作者、内容营销团队或电商运营在需要把一段文字脚本快速做成可发布的 9:16 竖屏视频时，处理脚本、自有素材和长视频，完成逐场景画面、配乐与英/越双语旁白的成片交付。
+  job_en: Short-form video creators, content marketing teams, or e-commerce operators need to turn a text
+    script, their own footage, or a long video into a publishable 9:16 vertical video with per-scene visuals,
+    music, and English/Vietnamese voiceover.
+  pain: 公开材料未直接记录用户抱怨；从产品说明可推断，竖屏短视频需要逐场景设计画面、剪辑素材、配乐并配音，手工完成多语言版本耗时且依赖剪辑技能，不解决则难以持续产出多语言竖屏内容。
+  pain_en: Public materials do not record user complaints directly; the product description implies that
+    producing vertical short videos requires per-scene visual design, footage editing, music, and voiceover,
+    and that manual multi-language versions are time-consuming and skill-dependent, making sustained multi-language
+    vertical output hard without a tool.
+  current_alternative: 公开材料未说明用户当前的具体替代方式；按任务结构推断，常见旧做法是人工剪辑软件逐场景制作，或使用通用文生视频工具生成素材后再剪辑配音。
+  current_alternative_en: Public materials do not specify the current alternative; by task structure,
+    the common old approach is manual editing software for per-scene production, or generic text-to-video
+    tools followed by editing and voiceover.
+  usage_reason: 推断：相较人工逐场景剪辑，lumreels 用 AI 直接编写 HTML/SVG/WebGL 场景代码并渲染成带音乐和双语旁白的 MP4，减少逐场景设计、剪辑和配音步骤；需要批量产出多语言竖屏视频的创作者或营销团队会在脚本已就绪时选择它。
+  usage_reason_en: 'Inference: compared with manual per-scene editing, lumreels uses AI to code HTML/SVG/WebGL
+    scenes and render an MP4 with music and bilingual voiceover, reducing per-scene design, editing, and
+    voiceover steps; creators or marketing teams needing batch multi-language vertical videos would choose
+    it when a script is ready.'

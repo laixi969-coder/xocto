@@ -169,3 +169,53 @@
     can be reused across execution engines, removing the step of rewriting pipelines for each new language
     or constraint; platform engineers needing a shared build contract across teams would choose it as
     multi-language pipelines expand.'
+- id: req-full-open-factory-spec-2026-12-17
+  project_slug: open-factory-spec
+  level: full
+  reviewed_at: '2026-12-17T02:58:57Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多语言、多约束构建流水线中规格与约束难以复用、审计和追溯的需求；公开仓库说明其为声明式软件工厂规范，痛点刚性来自流水线重写与追溯成本，交付闭环为声明→引擎构建→可追溯产物，属工作流结构推理，尚无用户抱怨或案例佐证。
+    evidence_ids:
+    - ev-47aee605935fcad4
+    - ev-56d80cce2295de4c
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏从 385 增至 1,492，说明开发者关注度上升，但收藏与关注只反映注意力，公开材料没有 issue、讨论或部署记录显示目标团队在真实流水线中采用并持续使用。
+    evidence_ids:
+    - ev-47aee605935fcad4
+    - ev-56d80cce2295de4c
+  - gate: model
+    status: insufficient
+    reason: 这是开源规范，公开材料未说明谁付费；可能路径是规范背后的执行引擎或平台产品向企业平台团队收费，或由厂商以开源换生态，属判断而非已验证事实，缺定价与采购记录。
+    evidence_ids:
+    - ev-56d80cce2295de4c
+  - gate: truth
+    status: insufficient
+    reason: 公开材料只给出规范定位，未说明执行引擎、部署方式与验证机制，无法核对声明能否稳定产出可追溯构建产物，也未见人工与安全边界的公开说明。
+    evidence_ids:
+    - ev-47aee605935fcad4
+    - ev-56d80cce2295de4c
+  next_validation: 追踪该仓库的 issue、discussion 与 README/文档更新，确认是否有团队公开报告用该规范替代现有 CI 配置并给出执行引擎与可追溯产物的实测结果。
+  market: ''
+  job: 平台工程师或 CI/CD 架构师在团队需要同时维护多语言、多约束的自动化构建流水线时，打开该规范，用声明式描述产出物规格与约束，交由执行引擎完成构建与验证，最终得到可追溯的构建产物。
+  job_en: A platform engineer or CI/CD architect, when a team must maintain automated build pipelines
+    across multiple languages and constraints, opens this spec to declare artifact specs and constraints,
+    letting an execution engine build and verify them into traceable artifacts.
+  pain: 公开材料只给出规范定位，未直接记录用户抱怨；结构推理显示痛点在于多语言、多约束流水线通常以脚本和配置散落在各仓库，规格与约束难以复用、审计和追溯，团队每次新增语言或约束都要重写一遍流水线。
+  pain_en: Public materials give only the spec's positioning, not user complaints; structural inference
+    indicates the pain is that multi-language, multi-constraint pipelines scatter as scripts and configs
+    across repos, making specs and constraints hard to reuse, audit and trace, so each new language or
+    constraint forces a pipeline rewrite.
+  current_alternative: 公开材料未说明用户当前做法；按工作流结构推断，旧替代是各团队自写 CI 配置（如 公开代码仓库 Actions、Jenkinsfile）、内部模板或平台脚手架，规格与约束以文档和脚本形式分散维护。
+  current_alternative_en: Public materials do not state current practice; by workflow inference, the old
+    alternative is per-team hand-written CI configs (public code repository Actions, Jenkinsfile), internal
+    templates or platform scaffolding, with specs and constraints scattered across docs and scripts.
+  usage_reason: 推断：相较各团队自写并复制 CI 配置，该规范把产出物规格与约束抽成可组合的声明层，使同一份声明可被不同执行引擎复用并留下可追溯产物，减少新增语言或约束时重写流水线这一步；多语言、强合规约束的团队在需要统一构建口径时会选择它。
+  usage_reason_en: 'Inference: versus per-team copied CI configs, the spec extracts artifact specs and
+    constraints into a composable declarative layer so one declaration can be reused by different engines
+    and leave traceable artifacts, removing the rewrite step when adding a language or constraint; teams
+    with multi-language, compliance-heavy builds choose it to unify build definitions.'

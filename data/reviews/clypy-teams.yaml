@@ -40,3 +40,47 @@
   usage_reason_en: 'Inference: Clypy Teams centralizes saved replies as a shared team asset accessible
     across devices, reducing individual maintenance and manual copying, so multi-device support teams
     may choose it.'
+- id: req-full-clypy-teams-2026-12-17
+  project_slug: clypy-teams
+  level: full
+  reviewed_at: '2026-12-17T02:56:23Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决团队重复咨询中各自维护快捷短语、跨设备不同步和答复口径不一致的痛点；公开事实仅为产品定位，痛点与交付闭环属工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-5818f069fc502200
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 公开资料 产品发布说明，缺少用户评价、客户案例或采用数据证明团队实际使用；中文生态检索未发现相关公开资料。
+    evidence_ids:
+    - ev-5818f069fc502200
+    - ev-3245806e720db3b0
+  - gate: model
+    status: insufficient
+    reason: 未披露定价或付费路径，买方可能是客服团队或企业，但无采购证据；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-5818f069fc502200
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明 AI 是否参与回复生成或改写，也未提供可核验的交付结果或安全边界说明。
+    evidence_ids:
+    - ev-5818f069fc502200
+  next_validation: 收集 Clypy Teams 官方定价页或客户案例，核验 AI 在回复生成中的实际作用与团队付费方式。
+  market: ''
+  job: 客服或销售团队成员在处理重复咨询时，打开 Clypy Teams 调用团队共享的保存回复，在不同设备上给出统一答复。
+  job_en: Customer support or sales team members open Clypy Teams while handling repeated inquiries, invoking
+    team-shared saved replies to give consistent answers across devices.
+  pain: 公开材料只给出产品定位，未直接描述用户痛点；按工作流结构推理，重复咨询若靠成员各自维护个人快捷短语或文档，跨设备时难以同步，答复口径也容易不一致。
+  pain_en: Public material only states the product positioning and does not describe user pain directly;
+    by workflow inference, repeated inquiries handled via individually maintained shortcuts or documents
+    are hard to sync across devices and produce inconsistent answers.
+  current_alternative: 团队目前用个人快捷短语、共享文档或聊天工具手动复制粘贴回复。
+  current_alternative_en: Teams currently use personal shortcuts, shared documents, or chat tools to manually
+    copy and paste replies.
+  usage_reason: 推断：相较个人快捷短语和手动复制粘贴，Clypy Teams 把保存回复集中为团队共享资产并支持跨设备调用，省去成员各自维护和逐条复制的步骤，因此多设备协作的客服或销售团队在重复咨询场景下可能选择它。
+  usage_reason_en: 'Inference: compared with personal shortcuts and manual copy-paste, Clypy Teams centralizes
+    saved replies as a shared team asset callable across devices, removing per-member maintenance and
+    per-message copying, so multi-device support or sales teams may choose it for repeated inquiries.'

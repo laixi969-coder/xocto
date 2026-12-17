@@ -171,3 +171,55 @@
     Kanban stages, Pix collection and scheduling, cutting the owner''s per-message replies and cross-tool
     copying of order status; being free, open source and runnable on an own PC or VPS with data staying
     local attracts cost- and privacy-sensitive micro-merchants as inquiry volume grows.'
+- id: req-full-zapflow-2026-12-17
+  project_slug: zapflow
+  level: full
+  reviewed_at: '2026-12-17T03:00:57Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决小商户在 WhatsApp 里接单、跟单、收款与排期的需求，痛点在于聊天无法沉淀为销售阶段、重复咨询占时、收款排期分散；公开说明给出输入—动作—交付闭环，属工作流结构推理，尚无用户痛点原话。
+    evidence_ids:
+    - ev-5f458f213943c1e1
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 506 升至 548，说明开发者社区持续关注，但星标属关注度而非目标商户的采用或留存；缺少 issue、discussion 或部署案例说明谁在何种场景实际使用。
+    evidence_ids:
+    - ev-5f458f213943c1e1
+    - ev-03a5baf127ff5492
+  - gate: model
+    status: insufficient
+    reason: 项目免费开源，公开材料未给出定价、付费主体或单位经济；可能的付费方是自托管小商户或提供部署服务的第三方，这是判断而非已验证事实，AI 代理调用 Claude、GPT、Gemini
+      的模型成本归属亦未说明。
+    evidence_ids:
+    - ev-5f458f213943c1e1
+  - gate: truth
+    status: insufficient
+    reason: 公开材料只有一句产品描述，缺少部署文档、可复现实测与 issue 记录，无法核对 AI 代理分流准确率、Pix 收款与日程交付是否稳定，以及人工接管与安全边界如何设定。
+    evidence_ids:
+    - ev-5f458f213943c1e1
+  next_validation: 追踪 Zapflow 仓库的 README 部署文档与 issue/discussion，确认是否有商户实际部署、替代了哪套旧流程，以及 AI 代理与 Pix 收款的交付边界。
+  market: ''
+  job: 巴西小商户和家庭作坊在 WhatsApp 里接待询价客户、推进订单、收 Pix 款并安排日程，需要把散落在聊天里的客户与订单变成可跟进的销售漏斗。
+  job_en: Small Brazilian merchants and home-based workshops receive inquiries, push orders, collect Pix
+    payments and schedule appointments inside WhatsApp, and need to turn chat threads into a followable
+    sales funnel.
+  pain: 公开材料只说明产品把接待、Kanban 漏斗、Pix 与日程合并到同一界面；据此推断，痛点在于聊天记录无法沉淀为销售阶段、重复咨询占用店主时间、收款与排期分散在不同工具中，漏跟单会直接丢单。
+  pain_en: Public materials only state that the product merges reception, a Kanban funnel, Pix and scheduling
+    into one interface; by inference, the pain is that chat threads do not become sales stages, repetitive
+    inquiries consume the owner's time, and payment and scheduling live in separate tools, so missed follow-ups
+    mean lost orders.
+  current_alternative: 公开材料未描述用户现有做法；结构上推断旧流程是直接在 WhatsApp 聊天里人工回复、用纸笔或表格记订单、单独发 Pix 收款码并口头约时间，或使用需订阅的云端
+    CRM。
+  current_alternative_en: Public materials do not describe current practice; structurally inferred alternatives
+    are replying manually in WhatsApp, tracking orders on paper or spreadsheets, sending Pix codes separately
+    and agreeing times verbally, or paying for a cloud CRM subscription.
+  usage_reason: 推断：相较纯聊天加表格的旧做法，AI 代理先接住重复咨询并分流，Kanban 把每个客户固定在销售阶段，Pix 与日程在同一界面完成，减少店主逐条翻聊天记录、手工抄单和另开收款工具的步骤；数据留在自有电脑或
+    VPS 对在意隐私的小商户是额外选择理由。
+  usage_reason_en: 'Inference: versus chat-plus-spreadsheet, AI agents absorb and route repetitive inquiries,
+    the Kanban fixes each customer at a sales stage, and Pix plus scheduling happen in one interface,
+    cutting the steps of scrolling chat history, hand-copying orders and opening a separate payment tool;
+    self-hosting on a PC or VPS adds a privacy reason for merchants who care about data leaving their
+    hands.'

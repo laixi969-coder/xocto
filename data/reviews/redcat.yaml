@@ -126,3 +126,44 @@
   usage_reason_en: 'No reason for adoption can be stated: all evidence points to unrelated same-name entities
     (Red Cat drone company, Redcat Racing RC cars), with no user feedback, case, or adoption record for
     this AI red-team plugin.'
+- id: req-full-redcat-2026-12-17
+  project_slug: redcat
+  level: full
+  reviewed_at: '2026-12-17T02:59:34Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开证据全部指向同名无人机公司 Red Cat 与遥控车品牌 Redcat Racing，未出现任何关于该 AI 红队插件的用户任务、痛点或旧替代行为材料，连需求与痛点都无法从公开事实还原。
+    evidence_ids:
+    - ev-579eadbd80743f9c
+    - ev-a17e0e84b5dee14a
+    - ev-3cef7b7f239de83e
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该插件自身的公开仓库或官网页面（README、issue、discussion、定价或部署文档），确认其真实产品身份与用户使用记录。
+  market: ''
+  job: AI 安全测试工程师或红队分析师在代理上线前或监管审计前，针对代理决策链执行定向攻击向量并产出可归档的漏洞报告。
+  job_en: An AI security test engineer or red-team analyst runs targeted attack vectors against an agent's
+    decision chain before deployment or a regulatory audit and produces an archivable vulnerability report.
+  pain: 公开材料未提供任何用户痛点证据：没有用户反馈、issue、案例或旧流程描述说明手工猜测注入点、逐条记录响应究竟带来什么代价、发生频率或后果。
+  pain_en: 'Public materials contain no user pain evidence: no feedback, issues, cases, or descriptions
+    of the old workflow showing what guessing injection points and logging responses manually actually
+    costs, how often it happens, or what the consequence is.'
+  current_alternative: 公开材料未说明用户目前如何完成这项工作，也未说明 redcat 实际替代了什么旧做法。
+  current_alternative_en: Public materials do not show how users complete this job today or what existing
+    practice redcat actually replaces.
+  usage_reason: 公开材料未说明用户为何会选择它；现有证据全部指向同名但无关的无人机公司与遥控车品牌，无法支撑任何采用动机。
+  usage_reason_en: Public materials do not explain why users would choose it; all available evidence points
+    to unrelated same-name drone and RC-car brands and cannot support any adoption motive.

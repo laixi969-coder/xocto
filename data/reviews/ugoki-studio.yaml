@@ -40,3 +40,51 @@
   usage_reason_en: 'Inference: entering one Japanese sentence yields human motion, skipping keyframing
     or motion-library search, so animation previsualization or short-video creators testing motions quickly
     would try it.'
+- id: req-full-ugoki-studio-2026-12-17
+  project_slug: ugoki-studio
+  level: full
+  reviewed_at: '2026-12-17T03:00:34Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决角色动作草稿制作成本高、迭代慢的需求：公开说明支持“日语句子生成人的动作”这一输入—交付闭环，旧做法是关键帧、动捕或动作库检索；此为工作流结构推理，尚无用户痛点或采用证据。
+    evidence_ids:
+    - ev-a025b7ccbeedca38
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 公开模型社区 演示空间的公开说明，未发现创作者反馈、采用案例或社区讨论；OpenArt 等平台材料只说明存在一体化 AI 创作替代，不能证明对该产品的共识。
+    evidence_ids:
+    - ev-a025b7ccbeedca38
+    - ev-ec48367e98d58169
+  - gate: model
+    status: insufficient
+    reason: 公开材料为开源演示空间，未披露定价、付费路径或买方；可能来自订阅、按次生成或开源社区支持，属推断而非已验证事实。
+    evidence_ids:
+    - ev-a025b7ccbeedca38
+  - gate: truth
+    status: insufficient
+    reason: 公开说明未交代输出格式、可编辑程度、动作质量与人工修正流程，无法确认生成动作能否确定性进入制作管线；演示空间本身不构成交付结果证据。
+    evidence_ids:
+    - ev-a025b7ccbeedca38
+  next_validation: 追踪 Ugoki Studio 的 公开模型社区 演示空间页面更新、仓库 issue/discussion 与可复现实测，确认生成动作的输出格式、可编辑性及用户反馈。
+  market: ''
+  job: 动画或视频创作者在分镜、预演或短视频制作阶段，需要为角色设定一段具体动作时，用日语句子描述动作并生成人物运动，以便快速拿到可用的动作草稿。
+  job_en: Animation or video creators, while storyboarding, previsualizing, or producing short videos,
+    need to specify a character's motion and obtain a motion draft quickly by describing it in a Japanese
+    sentence.
+  pain: 公开材料只给出“用日语句子生成人的动作”这一产品说明，未直接记录用户抱怨；从工作流结构推断，角色动作草稿通常依赖手打关键帧、动作捕捉或动作库检索，前期试动作成本高、迭代慢，且非专业动捕用户难以快速表达动作意图。
+  pain_en: Public material only states the product turns Japanese sentences into human motion and records
+    no user complaints; by workflow inference, motion drafts usually require keyframing, motion capture,
+    or motion-library search, making early motion iteration costly and slow, especially for users without
+    mocap access.
+  current_alternative: 创作者手动打关键帧、使用动作捕捉设备，或从动作库中挑选并调整现成片段；OpenArt 等一体化 AI 创作平台也提供图像、视频与角色生成，但公开材料未显示其支持以日语句子直接生成人物运动。
+  current_alternative_en: Creators keyframe by hand, use motion capture equipment, or pick and adjust
+    clips from motion libraries; all-in-one AI studios such as OpenArt generate images, video, and characters,
+    but public material does not show sentence-to-human-motion generation.
+  usage_reason: 推断：相较手打关键帧或检索动作库，产品把动作意图压缩为一句日语描述并直接输出人物运动，省去逐帧设定或片段筛选这一步，因此需要快速试动作的预演或短视频创作者会在草稿阶段尝试它；公开材料未提供用户反馈或采用案例支持这一动机。
+  usage_reason_en: 'Inference: compared with keyframing or searching motion libraries, the product compresses
+    motion intent into one Japanese sentence and outputs human motion directly, skipping frame-by-frame
+    setup or clip selection, so previsualization or short-video creators testing motions quickly would
+    try it at the draft stage; public material offers no user feedback or adoption case for this motive.'

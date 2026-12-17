@@ -169,3 +169,51 @@
     CoreGold reduces cross-border declines and forgotten renewals by funding via USDT, locking per-cycle
     limits, and setting expiry reminders; public materials do not yet show user feedback or cases on who
     chooses it and when.'
+- id: req-full-ai-video-studio-billing-guard-2026-12-17
+  project_slug: ai-video-studio-billing-guard
+  level: full
+  reviewed_at: '2026-12-17T02:55:34Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决非美区创作者订阅 Sora、Runway、Midjourney 时本卡被跨境风控拒绝、多账号连坐与忘记取消续费的问题；不解决则无法开通或产生意外扣费。公开材料仅给出产品能力与场景描述，价值判断属工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-75de21100207d28a
+    - ev-9bdf4ea540dd8cee
+  - gate: consensus
+    status: insufficient
+    reason: 公开证据只有带邀请码的注册页与多篇采购指南，仓库收藏数在 49–87 之间波动，属关注度而非持续采用；未见目标创作者的使用反馈、复购或留存记录，无法确认共识已形成。
+    evidence_ids:
+    - ev-75de21100207d28a
+    - ev-50a89f4658064240
+  - gate: model
+    status: insufficient
+    reason: 未见定价页、开卡费或充值手续费说明，付费方推断为使用虚拟卡的非美区个人创作者（to C），但这是判断而非已验证事实；多账号隔离与风控规避机制亦无公开说明，存在合规与交付不确定风险。
+    evidence_ids:
+    - ev-9bdf4ea540dd8cee
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未提供可复现的结账成功率、风控拦截处理记录或到期提醒实际生效的证据，承诺能否确定性交付尚缺核验；安全与人工边界（如风控规避的合规性）也未说明。
+    evidence_ids:
+    - ev-01cfe243a055f80b
+  next_validation: 追踪 CoreGold 官网定价页与帮助文档，确认开卡费、充值手续费、按周期锁定额度与到期提醒的实际规则，并查找公开用户评价或结账成功案例。
+  market: ''
+  job: 非美区的内容创作者、研究者与独立开发者，在需要订阅 Sora、Runway Gen-3、Midjourney 等仅接受美区支付方式的 AI 视频/图像工具时，用一张可被这些平台结账接受的虚拟卡完成订阅，并按订阅周期控制额度与续费。
+  job_en: Non-US content creators, researchers and indie developers who need to subscribe to Sora, Runway
+    Gen-3 or Midjourney — tools that only accept US-region payment methods — use a virtual card that these
+    platforms accept at checkout, with per-cycle limits and renewal control.
+  pain: 公开材料指向的痛点是：非美区创作者的本卡在跨境风控下被拒，无法直接订阅上述平台；多账号共用一张卡时渲染任务可能连坐；订阅到期后容易忘记取消而被续费。这些是订阅流程中的具体阻断与资金损失，而非泛泛的效率问题。
+  pain_en: 'The stated pain is concrete: non-US creators'' local cards are declined by cross-border risk
+    controls, so they cannot subscribe to these platforms at all; shared cards across multiple accounts
+    risk linked render bans; and subscriptions renew unnoticed when cancellation is forgotten.'
+  current_alternative: 公开材料未记录用户当前的替代做法；从任务结构推断，常见旧路径是借用他人美区卡、使用通用虚拟卡或代充服务，这些方式通常缺少按订阅周期锁定额度与到期提醒，也无法隔离多账号。
+  current_alternative_en: Public materials do not record the current workaround; structurally, the likely
+    old paths are borrowing a US card, using generic virtual cards, or third-party top-up services, which
+    typically lack per-cycle limits, expiry reminders and multi-account isolation.
+  usage_reason: 推断：相较通用虚拟卡或代充，CoreGold 通过 USDT 充值、按订阅周期锁定额度并设到期提醒，把“结账被拒”和“忘记取消被续费”这两步负担前移到开卡时一次性处理，因此被跨境风控拦下的非美区创作者会在首次订阅或续费前选择它。
+  usage_reason_en: 'Inference: versus generic virtual cards or top-up services, CoreGold front-loads the
+    two burdens — checkout decline and forgotten renewal — into card issuance via USDT funding, per-cycle
+    limits and expiry reminders, so creators blocked by cross-border risk controls would pick it at first
+    subscription or renewal.'

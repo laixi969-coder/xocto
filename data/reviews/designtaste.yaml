@@ -170,3 +170,54 @@
     style-description step and making the style constraints injected into code generation more concrete
     and checkable; independent developers building sites quickly with AI agents who care about visual
     style would choose it.'
+- id: req-full-designtaste-2026-12-17
+  project_slug: designtaste
+  level: full
+  reviewed_at: '2026-12-17T02:56:42Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 AI 编码代理缺乏设计判断、开发者需手动浏览灵感站再口头描述风格的需求；不采用则风格描述与生成结果反复错位。此为工作流结构推理，公开材料未给出用户抱怨或返工量化数据。
+    evidence_ids:
+    - ev-1c4c2932c64f0d59
+    - ev-31b84d261e71c894
+  - gate: consensus
+    status: insufficient
+    reason: 仓库 star 从 315 增至 364 说明英文开发者社区持续关注，但 star 属关注度而非采用或留存证据；中文生态未检索到相关公开资料，强场景部署情况未见公开记录。
+    evidence_ids:
+    - ev-1c4c2932c64f0d59
+    - ev-31b84d261e71c894
+    - ev-0ab881fe093de5da
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或收入路径；零认证开放 MCP 与灵感库可能面向 to C 开发者或 to B 团队，但这是判断而非已验证事实，存在仅靠关注度而无付费路径的风险。
+    evidence_ids:
+    - ev-1c4c2932c64f0d59
+  - gate: truth
+    status: insufficient
+    reason: 产品承诺把筛选后的样例与配色注入代理上下文，但公开材料未展示可复现的 MCP 调用结果、样例质量或人工筛选边界，交付是否稳定发生尚缺证据。
+    evidence_ids:
+    - ev-1c4c2932c64f0d59
+    - ev-31b84d261e71c894
+  next_validation: 追踪 designtaste 仓库的 issue、discussion 与 README 部署文档，确认是否有开发者公开报告接入 MCP 后替代了手动浏览灵感站的流程，以及是否出现定价或赞助入口。
+  market: ''
+  job: 独立开发者或小团队前端在让 AI 编码代理生成网站页面时，需要把“某种风格”变成代理可读的具体样例与配色，才能让代理产出符合预期的界面。
+  job_en: An indie developer or small frontend team using an AI coding agent to build a website needs
+    to turn a vague 'style' into concrete, agent-readable samples and palettes so the generated UI matches
+    intent.
+  pain: 公开材料显示代理缺少设计判断，开发者只能自己浏览灵感站再口头描述风格，风格描述与代码生成之间反复返工；这是从产品说明与工作流结构推出的痛点，尚无用户抱怨或案例直接佐证。
+  pain_en: Public materials state the agent lacks design judgment, leaving developers to browse inspiration
+    sites and verbally describe a style, causing rework between description and code generation; this
+    is inferred from the product description and workflow structure, not from user complaints or cases.
+  current_alternative: 开发者手动浏览 Dribbble 等灵感站，截图或口头描述风格，再把描述粘贴进提示词；或直接让代理自由发挥后人工改样式。
+  current_alternative_en: Developers manually browse inspiration sites like Dribbble, screenshot or verbally
+    describe a style, paste that description into prompts, or let the agent improvise and then hand-fix
+    the styling.
+  usage_reason: 推断：相较手动浏览再口头描述，产品通过零认证 MCP 让代理直接查询特定风格样例，把 moodboard 与配色参考注入生成上下文，省掉开发者自己筛选、转述风格这一步，因此正在用
+    AI 代理搭站、又说不清风格的前端会尝试它。
+  usage_reason_en: 'Inference: instead of manual browsing and verbal description, the zero-auth MCP lets
+    the agent query style-specific samples directly and inject moodboards and palettes into the generation
+    context, removing the developer''s filtering-and-restating step; frontend developers building sites
+    with AI agents who cannot articulate a style would try it.'

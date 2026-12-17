@@ -39,3 +39,52 @@
   usage_reason: 无法判断用户为何会选择 Opendive：资料未给出相较 Skydive 的具体动作、交付或可核对结果。
   usage_reason_en: 'It is not possible to determine why users would choose Opendive: the material gives
     no concrete action, deliverable, or checkable result compared with Skydive.'
+- id: req-full-opendive-2026-12-17
+  project_slug: opendive
+  level: full
+  reviewed_at: '2026-12-17T02:58:58Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决跨应用桌面操作需反复手动点击输入的需求，痛点是多窗口切换与脚本门槛；公开材料显示其以语音或文字指令驱动看屏、点击、输入并循环至完成，且开源跨三平台。此为工作流结构推理，无用户抱怨或案例佐证。
+    evidence_ids:
+    - ev-f5bcdce33fd0bbc2
+    - ev-4f1d99e592b981a5
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有产品自述与定位，未出现可归因到该项目的采用、讨论、评价或收藏数据；开源跨平台与 Skydive 替代的定位能说明关注理由，但不能证明持续使用。
+    evidence_ids:
+    - ev-f5bcdce33fd0bbc2
+    - ev-4f1d99e592b981a5
+  - gate: model
+    status: insufficient
+    reason: 项目为开源，公开材料未给出定价、赞助、托管或企业版等付费路径；钱可能来自 to C 订阅或 to B 支持，但这是判断而非已验证事实，存在仅靠关注度维持的风险。
+    evidence_ids:
+    - ev-f5bcdce33fd0bbc2
+    - ev-f5a52c6629d0aa65
+  - gate: truth
+    status: insufficient
+    reason: 材料称其看屏、点击、输入并循环至完成，但未说明权限范围、误操作回滚、人工接管与安全边界；交付是否确定发生无法从公开事实核对。
+    evidence_ids:
+    - ev-4f1d99e592b981a5
+    - ev-f5bcdce33fd0bbc2
+  next_validation: 追踪 Opendive 公开代码仓库 仓库的 README、release 说明与 issue/discussion，核对实际输入、动作闭环、平台支持与安全边界，并查看是否有用户反馈或采用记录。
+  market: ''
+  job: 桌面用户（如需要跨多个应用重复操作的非技术用户或开发者）在 macOS、Windows 或 Linux 上，用语音或文字说出/写下目标，让工具查看屏幕、点击并输入，反复查看直到任务完成，从而不必手动逐步操作各应用。
+  job_en: A desktop user on macOS, Windows or Linux states a goal by voice or text and has the tool look
+    at the screen, click and type, then look again until the task is done, instead of manually stepping
+    through each app.
+  pain: 公开材料只说明产品能跨应用实时操作桌面，未给出用户抱怨或案例；从工作流结构推断，痛点是跨多个应用完成同一目标时需反复手动点击、输入和切换窗口，且现有桌面自动化工具多绑定单一平台或需编写脚本。
+  pain_en: Public material only states the product can operate the desktop across apps in real time, with
+    no user complaints or cases; by workflow inference, the pain is repeated manual clicking, typing and
+    window switching across apps, while existing desktop automation is often single-platform or script-based.
+  current_alternative: 材料将其定位为 OpenAI Skydive 的开源替代品，暗示旧做法是使用 Skydive 这类闭源桌面代理；此外用户也可手动操作或编写脚本，但材料未说明具体替代步骤。
+  current_alternative_en: The material positions it as an open-source alternative to OpenAI's Skydive,
+    implying the old approach is a closed desktop agent like Skydive; manual operation or scripting are
+    also alternatives, though the material does not specify the replaced step.
+  usage_reason: 推断：相较 Skydive 这类闭源方案，用户可因开源、可自行审查与部署，以及同时覆盖 macOS、Windows、Linux 而选择它；产品通过“看屏幕—点击输入—再看”的闭环把多步手动操作压缩为一次语音或文字指令。
+  usage_reason_en: 'Inference: versus a closed option like Skydive, users may choose it for open source,
+    self-review/deployment, and macOS/Windows/Linux coverage; the look-click-type-look loop compresses
+    multi-step manual work into one voice or text instruction.'

@@ -84,15 +84,15 @@
       <div>
         <p class="section-index">01</p>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-16</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-17</p>
       </div>
     </div>
     <div class="product-story-grid">
       <article class="product-panel">
         <span class="field-k">使用场景</span>
-        <p class="product-lead">构建多轮 AI 代理的开发者将 OKF 标记文件或 Obsidian 笔记库导入自托管 PostgreSQL，通过 MCP 协议向代理暴露检索端点，让代理自行决定哪些内容沉淀为知识。</p>
-        <p>公开材料未说明用户目前如何完成这项工作、它实际替代了什么。</p>
-        <p>公开材料未说明不解决的具体代价、发生频率或后果；只能从产品说明推断代理缺少可检索的持久知识库，但缺少用户痛点证据。</p>
+        <p class="product-lead">构建多轮 AI 代理的开发者需要把 OKF 标记文件或 Obsidian 笔记库导入自托管存储，并通过 MCP 向代理暴露语义与关键词检索端点，让代理自行决定哪些内容沉淀为知识。</p>
+        <p>公开材料未说明开发者目前如何为代理提供记忆与知识检索，也未说明 capsa 实际替代了哪种旧做法。</p>
+        <p>公开材料未记录目标用户的具体痛点、发生频率或不采用代价；摘要所述“代理自行决定知识沉淀”是产品能力描述，不能当作痛点证据。</p>
       </article>
       <article class="product-panel product-panel-call">
         <span class="field-k">xOcto 的判断</span>
@@ -102,19 +102,19 @@
       <article class="product-panel">
         <span class="field-k">使用理由</span>
         <h3>为什么用户会选择它</h3>
-        <p>公开材料未说明用户相较原有做法为什么会选择它；现有证据无法解释采用动机。</p>
+        <p>推断：自托管单二进制、纯文本存储与无额外 LLM 调用的检索可能吸引重视数据主权和推理成本的代理开发者，但缺少用户反馈或案例支持这一选择动机。</p>
       </article>
       <article class="product-panel product-panel-question">
         <span class="field-k">还不能轻易下结论的地方</span>
         <h3>真正值得继续追问的矛盾</h3>
-        <p>收集 capsa 项目的官方仓库 README、issue 与 discussion，确认目标用户、部署场景及替代的旧流程。</p>
+        <p>追踪 capsa 项目自身的 公开代码仓库 仓库 README、issue 与 discussion，确认其 MCP 检索与知识沉淀流程的真实使用场景及用户反馈。</p>
       </article>
     </div>
 
     <div class="product-audiences">
       <div class="field field-take">
         <span class="field-k">如果你正在做这项工作</span>
-        <p><strong>值得拆解</strong>。公开材料未说明用户相较原有做法为什么会选择它；现有证据无法解释采用动机。</p>
+        <p><strong>值得拆解</strong>。推断：自托管单二进制、纯文本存储与无额外 LLM 调用的检索可能吸引重视数据主权和推理成本的代理开发者，但缺少用户反馈或案例支持这一选择动机。</p>
       </div>
       <div class="field">
         <span class="field-k">怎样切入 / 可以借走什么</span>
@@ -126,8 +126,8 @@
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">公开事实</span><p>构建多轮 AI 代理的开发者将 OKF 标记文件或 Obsidian 笔记库导入自托管 PostgreSQL，通过 MCP 协议向代理暴露检索端点。搜索走语义加关键词匹配，不额外调用大模型，由代理自行决定哪些内容沉淀为知识。交付为一个可运行的 MCP 服务与纯文本存储，导入内容需人工确认。</p></div>
-        <div><span class="field-k">工作流推理</span><p>公开材料未说明用户相较原有做法为什么会选择它；现有证据无法解释采用动机。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集 capsa 项目的官方仓库 README、issue 与 discussion，确认目标用户、部署场景及替代的旧流程。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：自托管单二进制、纯文本存储与无额外 LLM 调用的检索可能吸引重视数据主权和推理成本的代理开发者，但缺少用户反馈或案例支持这一选择动机。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 capsa 项目自身的 公开代码仓库 仓库 README、issue 与 discussion，确认其 MCP 检索与知识沉淀流程的真实使用场景及用户反馈。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -179,7 +179,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-16。未发现仅限该覆盖范围。 · 2026-12-16</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-17。未发现仅限该覆盖范围。 · 2026-12-17</p>
       </div>
     </div>
   </section>
@@ -206,20 +206,25 @@
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://svetlovtech.github.io/capsa/" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">capsa</span>
-        <span class="row-desc">开源信息 · 构建多轮 AI 代理的开发者将 OKF 标记文件或 Obsidian 笔记库导入自托管 PostgreSQL，通过 MCP 协议向代理暴露检索端点。搜索走语义加关键词匹配，不额外调用大模型，由代理自行决定哪些内容沉淀为知识。交付为一个可运行的 MCP 服务与纯文本存储，导入内容需人工确认。</span>
-        <span class="row-tail">2026-12-03</span>
+      <li><a href="https://www.capsahealthcare.com/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">capsahealthcare.com</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://www.capsahealthcare.com/products/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">capsahealthcare.com</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
       </div></a></li>
       <li><a href="https://www.capsa.org/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">capsa.org</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
       </div></a></li>
-      <li><a href="https://www.capsahealthcare.com/" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">capsahealthcare.com</span>
-        <span class="row-desc">用户痛点</span>
-        <span class="row-tail"></span>
+      <li><a href="https://svetlovtech.github.io/capsa/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">capsa</span>
+        <span class="row-desc">开源信息 · 构建多轮 AI 代理的开发者将 OKF 标记文件或 Obsidian 笔记库导入自托管 PostgreSQL，通过 MCP 协议向代理暴露检索端点。搜索走语义加关键词匹配，不额外调用大模型，由代理自行决定哪些内容沉淀为知识。交付为一个可运行的 MCP 服务与纯文本存储，导入内容需人工确认。</span>
+        <span class="row-tail">2026-12-03</span>
       </div></a></li>
       <li><a href="https://www.capsa.org/get-help/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">capsa.org</span>
@@ -275,7 +280,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1134 个 →
+        AI + 开发 共 1156 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -367,7 +372,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3858 个案例 · 178 份生意判断</span>
+    <span>3941 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-17</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

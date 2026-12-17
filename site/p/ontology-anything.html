@@ -84,15 +84,15 @@
       <div>
         <p class="section-index">01</p>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-16</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-17</p>
       </div>
     </div>
     <div class="product-story-grid">
       <article class="product-panel">
         <span class="field-k">使用场景</span>
-        <p class="product-lead">数据工程师或知识图谱构建者面对企业内混杂格式的文档（PDF、Office、HWP、扫描图片、音视频），需要按既定 schema 抽取实体与关系，产出一张每个节点都能回溯到原始文件与页码的知识图谱，供检索、合规审计或下游分析使用。</p>
-        <p>公开材料未记录用户现有做法；结构上可推断的旧路径是：为每种格式单独写解析脚本，配合通用 LLM 抽取或传统 NLP 流水线，再人工校对 schema 合规性并手工补来源字段，或直接放弃来源追溯。</p>
-        <p>公开材料只给出产品说明，未提供用户抱怨；从工作流结构推断：多格式文档的实体关系抽取通常要逐格式写解析脚本、再人工对齐 schema 并手工补来源标注，格式越杂、schema 越严，返工与核对成本越高，且无来源追溯的图谱难以通过审计。</p>
+        <p class="product-lead">数据工程师或知识图谱构建者在需要把混杂格式的企业文档（PDF、Office、HWP、扫描件、音视频）接入知识图谱或检索系统时，用该 CLI/HTTP/gRPC 引擎按预定义 schema 抽取实体与关系，交付一张每个节点都能回溯到原始文件与页码的本体图。</p>
+        <p>公开材料未说明用户现状；结构上常见替代是自写 Python 解析与 LLM 抽取脚本、通用文档解析/OCR 服务加人工建图，或直接用向量库做检索而不建本体。</p>
+        <p>公开材料只给出产品说明，未含用户抱怨；从任务结构推断，痛点是多格式文档抽取需逐格式写解析与抽取脚本、schema 合规靠人工抽查、图谱节点难以回溯原文导致审计与纠错成本高，且抽取结果不可复现时下游无法信任。</p>
       </article>
       <article class="product-panel product-panel-call">
         <span class="field-k">xOcto 的判断</span>
@@ -102,19 +102,19 @@
       <article class="product-panel">
         <span class="field-k">使用理由</span>
         <h3>为什么用户会选择它</h3>
-        <p>推断：相较逐格式写脚本再人工补来源，该工具把多格式输入统一到一个按 schema 约束的抽取流程，并在输出中直接携带文件与页码级来源，省去格式适配与来源标注两步人工工作，使需要可审计图谱的数据工程师在文档格式混杂、schema 已定的场景下更可能选择它。</p>
+        <p>推断：相较自写脚本，它把多格式解析、按 schema 抽取、来源追溯和校验收敛到一个无状态 Rust 引擎，用户不必为每种格式维护解析链，也不必事后人工补来源字段；需要可审计、可复现图谱的团队在文档格式混杂且要求节点可回溯时会选择它。</p>
       </article>
       <article class="product-panel product-panel-question">
         <span class="field-k">还不能轻易下结论的地方</span>
         <h3>真正值得继续追问的矛盾</h3>
-        <p>追踪该仓库的 issue、discussion 与 README 部署文档，确认是否有用户报告在具体文档集上按 schema 抽取并替代了原有解析流程，以及是否披露抽取准确率或人工校验边界。</p>
+        <p>追踪该仓库的 README、issue 与 discussion，确认是否有真实部署案例、schema 校验准确率或来源追溯的公开实测结果。</p>
       </article>
     </div>
 
     <div class="product-audiences">
       <div class="field field-take">
         <span class="field-k">如果你正在做这项工作</span>
-        <p><strong>值得试用</strong>。推断：相较逐格式写脚本再人工补来源，该工具把多格式输入统一到一个按 schema 约束的抽取流程，并在输出中直接携带文件与页码级来源，省去格式适配与来源标注两步人工工作，使需要可审计图谱的数据工程师在文档格式混杂、schema 已定的场景下更可能选择它。</p>
+        <p><strong>值得试用</strong>。推断：相较自写脚本，它把多格式解析、按 schema 抽取、来源追溯和校验收敛到一个无状态 Rust 引擎，用户不必为每种格式维护解析链，也不必事后人工补来源字段；需要可审计、可复现图谱的团队在文档格式混杂且要求节点可回溯时会选择它。</p>
       </div>
       <div class="field">
         <span class="field-k">怎样切入 / 可以借走什么</span>
@@ -125,9 +125,9 @@
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决的是把混杂格式企业文档按既定 schema 抽成可追溯知识图谱的需求；痛点在于逐格式解析、人工对齐 schema 与补来源标注的返工成本，以及无追溯图谱难以审计。公开材料仅有产品说明，属工作流结构推理而非用户证据，但任务、旧替代与不采用后果可还原。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较逐格式写脚本再人工补来源，该工具把多格式输入统一到一个按 schema 约束的抽取流程，并在输出中直接携带文件与页码级来源，省去格式适配与来源标注两步人工工作，使需要可审计图谱的数据工程师在文档格式混杂、schema 已定的场景下更可能选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪该仓库的 issue、discussion 与 README 部署文档，确认是否有用户报告在具体文档集上按 schema 抽取并替代了原有解析流程，以及是否披露抽取准确率或人工校验边界。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决把混杂格式企业文档按 schema 抽成可回溯本体图的需求，痛点在于逐格式解析、schema 合规人工抽查与来源追溯缺失；公开说明给出输入—抽取—带来源交付的闭环，属工作流结构推理，尚无用户抱怨或案例佐证强度。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较自写脚本，它把多格式解析、按 schema 抽取、来源追溯和校验收敛到一个无状态 Rust 引擎，用户不必为每种格式维护解析链，也不必事后人工补来源字段；需要可审计、可复现图谱的团队在文档格式混杂且要求节点可回溯时会选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪该仓库的 README、issue 与 discussion，确认是否有真实部署案例、schema 校验准确率或来源追溯的公开实测结果。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -135,28 +135,31 @@
             <span class="field-k">01 · 价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决的是把混杂格式企业文档按既定 schema 抽成可追溯知识图谱的需求；痛点在于逐格式解析、人工对齐 schema 与补来源标注的返工成本，以及无追溯图谱难以审计。公开材料仅有产品说明，属工作流结构推理而非用户证据，但任务、旧替代与不采用后果可还原。</p>
+          <p>它解决把混杂格式企业文档按 schema 抽成可回溯本体图的需求，痛点在于逐格式解析、schema 合规人工抽查与来源追溯缺失；公开说明给出输入—抽取—带来源交付的闭环，属工作流结构推理，尚无用户抱怨或案例佐证强度。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">02 · 共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库收藏数从 443 升至 964，说明开发者社区持续关注，但收藏与关注属规模信号，不能证明目标用户已把它留在工作流里；公开材料缺少 issue、讨论或客户案例说明谁在何种场景实际部署。</p>
+          <p>仓库收藏从 443 增至 1,091，说明开发者关注度上升，但收藏与关注不等于目标用户持续采用；公开材料无 issue、讨论或部署案例说明谁在何种场景使用。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://goyodrive.com/" target="_blank" rel="noopener">ontology-anything · 2026-12-06 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">03 · 模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料未给出定价页、许可证条款或采购记录，付费方可能是自建图谱的企业数据团队或平台方，这是判断而非已验证事实；缺少付费路径与单位经济证据，但不影响价值关结论。</p>
+          <p>公开材料未披露定价、许可证或商业主体，付费方可能是企业数据团队或开源赞助，属判断而非事实；仅有开源仓库与关注度，无付费或采购记录。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">04 · 求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>产品说明称输出为“已验证、schema 约束”的本体，但公开材料未提供可复现的抽取准确率、schema 合规率或人工校验边界的说明，交付能否稳定发生尚缺公开证据。</p>
+          <p>产品自称输出“verified”本体且人工仍需校验 schema 合规，但公开材料无实测、基准或部署文档证明抽取准确率与来源追溯在真实文档上稳定成立。</p>
         </article>
       </div>
     </details>
@@ -179,7 +182,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-16。未发现仅限该覆盖范围。 · 2026-12-16</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-17。未发现仅限该覆盖范围。 · 2026-12-17</p>
       </div>
     </div>
   </section>
@@ -250,7 +253,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1134 个 →
+        AI + 开发 共 1156 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -342,7 +345,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3858 个案例 · 178 份生意判断</span>
+    <span>3941 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-17</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

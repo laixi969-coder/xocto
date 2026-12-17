@@ -41,3 +41,43 @@
   usage_reason_en: 'Inference: if the agent can aggregate order and shipment status, identify exceptions,
     and trigger follow-up, operations staff could reduce cross-system checking and manual chasing, making
     it attractive when exceptions are frequent or order volume is high; specific capabilities are unverified.'
+- id: req-full-物流ai智能体开发商augment完成1亿美元b轮融资-2026-12-17
+  project_slug: 物流ai智能体开发商augment完成1亿美元b轮融资
+  level: full
+  reviewed_at: '2026-12-17T03:01:07Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 材料未出现任何 Augment 物流智能体的产品说明、输入材料、执行动作或交付结果；两条官网证据分别指向 AI 课程平台与 AR 可视化平台，均非物流产品，无法还原任务、痛点与旧替代。
+    evidence_ids:
+    - ev-a6d42068042ebb8c
+    - ev-fd50298fbc853df0
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 Augment 的官网定价、客户案例、公开部署文档及 issue/discussion，补足价值闸门证据。
+  market: ''
+  job: 物流运营人员在处理订单、运输和异常事件时，协调承运商、仓库与客户信息并推进履约（该任务来自候选摘要，尚无产品材料佐证）。
+  job_en: Logistics operations staff coordinate carriers, warehouses, and customers while handling orders,
+    shipments, and exceptions to advance fulfillment (task taken from the candidate summary; no product
+    material supports it yet).
+  pain: 公开材料未提供任何物流运营痛点、用户反馈或异常处理负担的描述；摘要中的“协调多方信息”只是任务标签，不是痛点证据。
+  pain_en: No public material describes a logistics operations pain point, user feedback, or exception-handling
+    burden; the summary's 'coordinating multi-party information' is a task label, not pain evidence.
+  current_alternative: 材料未说明物流运营人员当前用什么系统、邮件、电话或表格处理订单与异常，也未说明 Augment 替代哪一步。
+  current_alternative_en: The material does not state which systems, email, phone, or spreadsheets logistics
+    staff currently use for orders and exceptions, nor which step Augment replaces.
+  usage_reason: 无法给出选择理由：现有证据中没有任何 Augment 物流智能体的产品说明、输入、动作或交付结果，无法与旧做法形成因果对比。
+  usage_reason_en: 'No usage reason can be given: the evidence contains no product description, inputs,
+    actions, or deliverables for a logistics agent, so no causal comparison with the old workflow is possible.'

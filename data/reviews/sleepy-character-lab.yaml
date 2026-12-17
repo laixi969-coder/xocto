@@ -166,3 +166,50 @@
     assets and outputs multi-view renders, cutting the steps of per-image prompt tuning and manual consistency
     alignment across parts; indie developers and character designers needing batch, reusable character
     sheets would choose it at kickoff. Final design still needs human confirmation, and no pu'
+- id: req-full-sleepy-character-lab-2026-12-17
+  project_slug: sleepy-character-lab
+  level: full
+  reviewed_at: '2026-12-17T03:00:07Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决角色设计中多视角设定与服装发型一致性反复制作的问题：公开材料显示工具提供角色卡、发型/服装/鞋款/姿态素材库与多视角渲染；结构推理下，手工逐张绘制耗时且难复用，不解决的后果具体，交付形态可确定。
+    evidence_ids:
+    - ev-dc2f2338e5bbf735
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 96 增至 195 只说明社区关注度上升，未显示角色设计师或独立开发者的实际采用、持续使用或反馈，强场景是否被目标用户认可仍缺公开证据。
+    evidence_ids:
+    - ev-dae68e6a3e540cbd
+  - gate: model
+    status: insufficient
+    reason: 项目为开源本地优先工具，未披露定价或付费路径；可能的买方是独立开发者、工作室或角色设计师个人，这是判断而非已验证事实，公开材料无采购记录。
+    evidence_ids:
+    - ev-dc2f2338e5bbf735
+  - gate: truth
+    status: insufficient
+    reason: 未说明多视角渲染的一致性与人工确认边界，最终设计仍需人工确认，交付能否稳定发生尚缺可复现证据。
+    evidence_ids:
+    - ev-dc2f2338e5bbf735
+  next_validation: 追踪该仓库的 issue、discussion 与发布说明，确认角色卡与多视角渲染的实际输出质量、人工确认流程及是否有角色设计师或独立开发者的使用反馈。
+  market: ''
+  job: 独立游戏开发者或角色设计师在制作游戏与动画角色时，把角色描述交给本地优先的角色设计工具，生成结构化角色卡并从发型、服装、鞋款、姿态素材库匹配组合，输出多视角渲染图，获得可复用的角色资产包。
+  job_en: Indie game developers or character designers producing game and animation characters feed a
+    character description into a local-first character design studio, which generates a structured character
+    card, matches hair/outfit/shoe/pose assets, and outputs multi-view renders to produce a reusable character
+    asset pack.
+  pain: 公开材料显示工具提供角色卡、发型/服装/鞋款/姿态素材库与多视角渲染；结构推理：角色设计需反复绘制多视角设定并保持服装发型一致，手工制作耗时且难以复用，不解决则独立开发者承担高额外包或重复绘制成本。
+  pain_en: 'Public material shows the tool offers character cards, hair/outfit/shoe/pose asset libraries
+    and multi-view renders; structural inference: character design requires repeated multi-view drawing
+    while keeping outfit and hair consistent, which is time-consuming and hard to reuse by hand, so leaving
+    it unsolved forces indie developers into costly outsourcing or repeated drawing.'
+  current_alternative: 角色设计师手工绘制多视角设定图，或使用通用 AI 绘图工具逐张生成再人工统一风格，独立开发者也可能外包给画师。
+  current_alternative_en: Character designers hand-draw multi-view sheets, or use general AI image tools
+    to generate images one by one and manually unify style; indie developers may also outsource to artists.
+  usage_reason: 推断：工具把角色描述转成结构化角色卡并从素材库匹配组合、一次输出多视角渲染，省去逐张绘制与人工统一服装发型一致性的步骤，因此需要快速产出可复用角色资产包的独立开发者和角色设计师会选择它；公开材料未显示实际使用或付费。
+  usage_reason_en: 'Inference: the tool turns a character description into a structured character card,
+    matches assets from libraries and outputs multi-view renders at once, removing the step of drawing
+    each view and manually keeping outfit and hair consistent, so indie developers and character designers
+    needing a reusable asset pack quickly would choose it; public material shows no actual usage or payment.'

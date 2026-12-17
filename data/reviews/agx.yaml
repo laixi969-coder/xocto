@@ -126,3 +126,50 @@
     private HTTPS MCP channel and drives the terminal TUI directly, removing manual copying between browser
     and terminal and extra quota payments, suited to developers running agent tasks frequently inside
     a private network.'
+- id: req-full-agx-2026-12-17
+  project_slug: agx
+  level: full
+  reviewed_at: '2026-12-17T02:55:16Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决开发者在私有环境运行 AI agent 时的 Gemini 配额限制与端点暴露顾虑，但所引证据全部是 AGX Hearing 与 Argan 股票页面，与该项目无关，无法确认痛点强度、发生频率与不采用代价，价值结构尚不能成立。
+    evidence_ids:
+    - ev-4a3d40cc407b8209
+    - ev-22216ed19c0914e1
+    - ev-80be5ec8746c65b3
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 agx 项目自身的公开仓库 README、issue 与 discussion，确认配额桥接机制、私有 MCP 部署方式及是否有开发者报告实际使用场景。
+  market: ''
+  job: 开发者在本地或私有网络运行 AI agent 时，需要把 Gemini Web Agent 接入 Antigravity 子代理、Tailscale 私有 HTTPS MCP 通道、Vertex
+    AI SDK 与终端 TUI，以在私有环境中完成 agent 调用与终端驱动任务。
+  job_en: Developers running AI agents locally or in a private network need to bridge the Gemini Web Agent
+    into Antigravity subagents, a Tailscale private HTTPS MCP channel, the Vertex AI SDK, and a terminal
+    TUI to drive agent tasks in a private environment.
+  pain: 项目摘要称开发者受 Gemini API 配额限制且不愿把端点暴露到公网；但现有证据全部指向 AGX Hearing 与 Argan 股票，没有任何与该项目相关的用户抱怨、配额受限记录或私有部署需求材料，痛点强度无法从公开事实确认。
+  pain_en: The summary claims developers hit Gemini API quota limits and avoid exposing endpoints publicly,
+    but every cited source concerns AGX Hearing or Argan stock; no project-related user complaints, quota-limit
+    records, or private-deployment demand material exists, so pain intensity cannot be confirmed from
+    public facts.
+  current_alternative: 公开材料未说明开发者目前如何绕过配额或私有接入问题（如自建代理、直接使用 Vertex AI、手动切换账号等），现有证据与该项目无关，无法还原旧流程。
+  current_alternative_en: Public materials do not show how developers currently work around quota or private-access
+    limits (e.g., self-built proxies, direct Vertex AI use, manual account switching); the cited evidence
+    is unrelated to the project, so the old workflow cannot be reconstructed.
+  usage_reason: 推断：若配额受限与端点暴露确为真实痛点，开发者可能因 agx 把 Web Agent 桥接进既有子代理与私有 MCP 通道、省去自建代理与公网暴露而选择它；但该动机没有任何用户反馈或客户案例支持，仅为结构推测。
+  usage_reason_en: 'Inference: if quota limits and endpoint exposure are real pain points, developers
+    might choose agx because it bridges the Web Agent into existing subagents and a private MCP channel,
+    avoiding a self-built proxy and public exposure; however, no user feedback or customer case supports
+    this motive, so it remains structural speculation.'

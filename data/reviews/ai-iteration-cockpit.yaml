@@ -171,3 +171,56 @@
     task breakdown, per-commit verification, and approval-gated PR creation into one orchestrated flow,
     so developers intervene only at approval, cutting repeated manual dispatch and commit checking; developers
     handling iteration requirements who want to batch AI coding would try it.'
+- id: req-full-ai-iteration-cockpit-2026-12-17
+  project_slug: ai-iteration-cockpit
+  level: full
+  reviewed_at: '2026-12-17T02:55:24Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决迭代需求下 AI 编码产出需人工逐提交核对、任务下发与建 PR 重复劳动的问题；公开说明给出输入（迭代需求）、动作（拆解下发、逐提交验证、人工审批）与交付（待合入 PR）的闭环，属工作流结构推理，痛点刚性来自合入前必须人工把关。
+    evidence_ids:
+    - ev-e3b482759018d6a4
+    - ev-5e894caf07ae4ac2
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从 78 增至 141 说明社区关注度上升，但收藏与关注只属规模信号，公开材料没有 issue、讨论或用户反馈说明谁在何种场景实际部署并持续使用，强场景尚未被公开行为证实。
+    evidence_ids:
+    - ev-e3b482759018d6a4
+    - ev-5e894caf07ae4ac2
+  - gate: model
+    status: insufficient
+    reason: 这是开源脚手架，公开材料未见定价、付费主体或采购记录；钱可能来自企业自建团队或开源赞助，属判断而非已验证事实，缺少付费路径证据。
+    evidence_ids:
+    - ev-e3b482759018d6a4
+  - gate: truth
+    status: insufficient
+    reason: 产品承诺按提交验收、人工审批后创建待合入 PR，但公开材料没有部署文档、可复现实测或 issue 记录证明交付能稳定发生，人工与安全边界也缺少公开证据。
+    evidence_ids:
+    - ev-e3b482759018d6a4
+    - ev-5e894caf07ae4ac2
+  next_validation: 追踪该仓库的 issue、discussion 与 README 部署文档，确认是否有团队在真实迭代中部署、替代了哪套手工流程以及审批与验证是否稳定交付。
+  market: ''
+  job: 后端开发者或工程团队负责人在接到一个迭代需求时，把需求拆解下发给 AI 编码助手，由 AI 完成编码与验证，开发者只在审批节点介入，最终得到待人工合入的 公开代码仓库 PR。
+  job_en: A backend developer or engineering lead receiving an iteration requirement breaks it into tasks
+    for an AI coding assistant, lets the AI implement and verify each commit, intervenes only at approval
+    gates, and ends with a public code repository PR awaiting human merge.
+  pain: 公开材料只说明产品编排 AI 编码助手、按提交验收并设人工审批，未给出用户抱怨或量化痛点；从工作流结构推断，痛点是 AI 编码产出需要人工逐提交核对、任务拆解与验证步骤重复，且不解决则每次迭代都要手工串联下发、验收与建
+    PR。
+  pain_en: Public materials describe orchestration, per-commit acceptance and human approval but give
+    no user complaints or quantified pain; by workflow inference, the pain is that AI coding output must
+    be checked commit by commit and task breakdown, dispatch and verification are repeated manually each
+    iteration, and leaving it unsolved means hand-chaining dispatch, acceptance and PR creation every
+    time.
+  current_alternative: 公开材料未说明用户当前做法；结构上可推断的旧做法是开发者直接在 AI 编码助手会话中手工拆解任务、逐次下发、自行检查每个提交并手动创建 PR，或依赖 CI 与代码评审流程兜底。
+  current_alternative_en: Public materials do not state the current practice; the structurally inferred
+    alternative is manually breaking tasks down in an AI coding assistant session, dispatching them one
+    by one, checking each commit by hand and opening the PR manually, or relying on CI and code review
+    to catch issues.
+  usage_reason: 推断：相较手工串联，产品把任务拆解下发、逐提交验证和 PR 创建串成一条编排流程，开发者只在审批节点介入，从而省去逐次下发与手工建 PR 的步骤；需要批量处理迭代需求、又要求人工把关合入的开发者会因此选择它。
+  usage_reason_en: 'Inference: versus manual chaining, the product sequences task breakdown and dispatch,
+    per-commit verification and PR creation into one orchestration flow with human intervention only at
+    approval gates, removing repeated dispatch and manual PR steps; developers handling iteration requirements
+    in batches who still want human control over merges would choose it.'

@@ -84,15 +84,15 @@
       <div>
         <p class="section-index">01</p>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-16</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-17</p>
       </div>
     </div>
     <div class="product-story-grid">
       <article class="product-panel">
         <span class="field-k">使用场景</span>
-        <p class="product-lead">希望用语音操作电脑、又不愿语音和屏幕数据离开本机的用户，在需要点击、输入或切换界面时，用 localdive 接收语音指令、由本地决策模型选择动作并执行点击，再用本地语音模型回应，完成本机操作。</p>
-        <p>公开材料未列出具体竞品使用情况；可识别的旧做法是云端语音助手（如仓库所对标的 OpenAI Skydive 类方案）以及手工键盘鼠标操作。</p>
-        <p>公开仓库说明该工具是“完全本地、免费开源”的语音电脑操作方案，并强调“全部在本机”；由此推断，用户痛点是云端语音助手会把语音与屏幕内容传出设备，而纯手工操作又需要持续使用键盘鼠标。这是工作流结构推理，不是用户反馈事实。</p>
+        <p class="product-lead">希望用语音操作电脑、又不愿语音和屏幕内容离开本机的用户，在需要点击、输入或切换界面时，用 localdive 接收语音指令、由本地决策模型选择动作并执行点击，再以本地语音模型回应，完成桌面操作。</p>
+        <p>使用云端语音助手（如系统语音助手或云端 computer-use 服务），或直接手工操作键盘和鼠标。</p>
+        <p>公开材料显示产品定位为 local-first 语音桌面助手（ev-4259a6e6371cde86），据此推断：依赖云端的语音助手会让用户担心语音与屏幕数据外传；纯手工操作则需持续使用键盘鼠标，在双手被占用或不便输入时负担明显。</p>
       </article>
       <article class="product-panel product-panel-call">
         <span class="field-k">xOcto 的判断</span>
@@ -102,19 +102,19 @@
       <article class="product-panel">
         <span class="field-k">使用理由</span>
         <h3>为什么用户会选择它</h3>
-        <p>推断：相较云端语音助手，localdive 把语音识别、动作决策、点击执行和语音回应都放在本机完成，省去把语音与屏幕内容上传云端这一步，因此重视数据不出本机、又需要语音操作电脑的用户会在处理敏感屏幕内容时选择它。</p>
+        <p>推断：相较云端语音助手，localdive 在本机完成语音识别、动作选择与语音回应，减少数据外传顾虑；相较手工操作，它把点击和输入交给语音指令。重视隐私且需要语音操作桌面的用户会在这些情况下选择它。</p>
       </article>
       <article class="product-panel product-panel-question">
         <span class="field-k">还不能轻易下结论的地方</span>
         <h3>真正值得继续追问的矛盾</h3>
-        <p>追踪 公开代码仓库 仓库 EschatiaLabs/localdive 的 README、安装文档与 issue/discussion，核验本地运行资源要求、支持的操作范围、误操作确认机制及用户反馈。</p>
+        <p>收集 localdive.org 的安装文档、演示或仓库 issue 讨论，核验本地运行要求、支持的操作范围和用户反馈。</p>
       </article>
     </div>
 
     <div class="product-audiences">
       <div class="field field-take">
         <span class="field-k">如果你正在做这项工作</span>
-        <p><strong>值得试用</strong>。推断：相较云端语音助手，localdive 把语音识别、动作决策、点击执行和语音回应都放在本机完成，省去把语音与屏幕内容上传云端这一步，因此重视数据不出本机、又需要语音操作电脑的用户会在处理敏感屏幕内容时选择它。</p>
+        <p><strong>值得试用</strong>。推断：相较云端语音助手，localdive 在本机完成语音识别、动作选择与语音回应，减少数据外传顾虑；相较手工操作，它把点击和输入交给语音指令。重视隐私且需要语音操作桌面的用户会在这些情况下选择它。</p>
       </div>
       <div class="field">
         <span class="field-k">怎样切入 / 可以借走什么</span>
@@ -125,9 +125,9 @@
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决本地语音操作电脑并避免语音与屏幕数据外传的需求，痛点在于云端语音助手的数据外传顾虑与纯手工键鼠操作的持续负担；仓库公开说明四部分均在本机运行，交付闭环可确定。此为工作流结构推理，具体任务范围与人工确认边界仍缺公开材料。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较云端语音助手，localdive 把语音识别、动作决策、点击执行和语音回应都放在本机完成，省去把语音与屏幕内容上传云端这一步，因此重视数据不出本机、又需要语音操作电脑的用户会在处理敏感屏幕内容时选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 公开代码仓库 仓库 EschatiaLabs/localdive 的 README、安装文档与 issue/discussion，核验本地运行资源要求、支持的操作范围、误操作确认机制及用户反馈。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决本地语音操作电脑并避免数据外传的需求，减少键盘鼠标操作和云端隐私顾虑；这是基于产品定位的工作流结构推理，具体任务范围与人工确认边界仍缺公开材料。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较云端语音助手，localdive 在本机完成语音识别、动作选择与语音回应，减少数据外传顾虑；相较手工操作，它把点击和输入交给语音指令。重视隐私且需要语音操作桌面的用户会在这些情况下选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集 localdive.org 的安装文档、演示或仓库 issue 讨论，核验本地运行要求、支持的操作范围和用户反馈。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -135,28 +135,28 @@
             <span class="field-k">01 · 价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决本地语音操作电脑并避免语音与屏幕数据外传的需求，痛点在于云端语音助手的数据外传顾虑与纯手工键鼠操作的持续负担；仓库公开说明四部分均在本机运行，交付闭环可确定。此为工作流结构推理，具体任务范围与人工确认边界仍缺公开材料。</p>
+          <p>它解决本地语音操作电脑并避免数据外传的需求，减少键盘鼠标操作和云端隐私顾虑；这是基于产品定位的工作流结构推理，具体任务范围与人工确认边界仍缺公开材料。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">02 · 共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库公开说明只能证明产品定位与开发者关注，缺少用户评价、客户案例或持续使用证据；且同名农业AI站点 localdive.tech 与该项目无关，不能作为共识证据。</p>
+          <p>公开材料仅有产品定位说明，缺少用户评价、客户案例或持续使用证据，无法判断场景共识是否形成。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">03 · 模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库标注为免费开源，未披露定价、托管服务、支持合同或捐赠等付费路径；收入可能来自 to C 捐赠或 to B 定制支持，这是判断而非已验证事实。</p>
+          <p>开源项目未披露定价、付费路径或商业交付方式，收入可能来自支持、托管或企业服务，但均无公开证据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">04 · 求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料未说明本地模型资源要求、误点击处理与人工确认机制，承诺的确定性交付尚不能核验；农业AI站点的“伴跑支持”描述属于另一产品，不能用于本项。</p>
+          <p>材料未说明本地模型资源要求、误操作处理和人工确认机制，交付确定性尚不能核验。</p>
         </article>
       </div>
     </details>
@@ -179,7 +179,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-16。未发现仅限该覆盖范围。 · 2026-12-16</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-17。未发现仅限该覆盖范围。 · 2026-12-17</p>
       </div>
     </div>
   </section>
@@ -206,6 +206,21 @@
       </div>
     </div>
     <ul class="rows desk-list">
+      <li><a href="https://localdive.org/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">localdive.org</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://localdive.tech/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">農家発のAIで、一次産業の未来をつくる | Local Dive</span>
+        <span class="row-desc">用户痛点 · NEWS 愛知県「2026年度AI活用農業地域展開促進業務」に採択されました 詳しく見る ↗ LOCAL DIVE 農業の属人知を「栽培AI」で資産化する。 .</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://localdive.tech/company/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">私たちについて | Local Dive</span>
+        <span class="row-desc">用户痛点 · 農家と開発者がともに一次産業の未来をつくるLocal Dive。</span>
+        <span class="row-tail"></span>
+      </div></a></li>
       <li><a href="https://localdive.mertkayacs.com" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">localdive</span>
         <span class="row-desc">开源信息 · 用户在希望语音操作电脑且不希望数据离开本机时打开它：工具接收语音指令，由决策模型选择动作、执行点击并让本地语音模型回应；最终完成本地计算机操作，具体任务范围和人工确认边界仍待核验。</span>
@@ -219,11 +234,6 @@
       <li><a href="https://localdive.tech/en/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">localdive.tech</span>
         <span class="row-desc">用户痛点</span>
-        <span class="row-tail"></span>
-      </div></a></li>
-      <li><a href="https://localdive.tech/" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">農家発のAIで、一次産業の未来をつくる | Local Dive</span>
-        <span class="row-desc">用户痛点 · Local Diveは、あなたの現場に最適なAI導入を伴走支援します。 まずは気軽にお話を聞かせてください。 農業の属人知を「栽培AI」で資産化する。 現場管理AI・経営判断AI・部会運営AIを一体で構築。</span>
         <span class="row-tail"></span>
       </div></a></li>
     </ul>
@@ -265,7 +275,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E6%95%88%E7%8E%87">
-        AI + 效率 共 583 个 →
+        AI + 效率 共 592 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -357,7 +367,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3858 个案例 · 178 份生意判断</span>
+    <span>3941 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-17</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

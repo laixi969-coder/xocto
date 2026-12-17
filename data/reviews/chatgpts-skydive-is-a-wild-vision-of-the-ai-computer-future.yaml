@@ -40,3 +40,47 @@
   usage_reason_en: Compared with manual keyboard input or dictation, Skydive reads the screen and executes
     spoken commands directly, removing the copy-paste and step-by-step description step; by inference,
     users who watch a screen while dictating will choose it when their hands are occupied.
+- id: req-full-chatgpts-skydive-is-a-wild-vision-of-the-ai-computer-future-2026-12-17
+  project_slug: chatgpts-skydive-is-a-wild-vision-of-the-ai-computer-future
+  level: full
+  reviewed_at: '2026-12-17T02:56:04Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决边看屏幕边操作时键盘输入慢、打断视线的问题，语音直接读取屏幕并执行动作，替代复制粘贴与逐步描述；这是基于产品能力的工作流结构推理，非用户采用数据。
+    evidence_ids:
+    - ev-67d48228f320f5f9
+  - gate: consensus
+    status: insufficient
+    reason: 仅有媒体上手体验与产品说明，缺少用户规模、留存或付费采用数据，尚不能判断共识是否形成。
+    evidence_ids:
+    - ev-67d48228f320f5f9
+  - gate: model
+    status: supported
+    reason: 需 Pro 及以上订阅（每月 100 美元），买方为个人订阅者，付费路径明确；这是判断，不是已验证的付费规模。
+    evidence_ids:
+    - ev-67d48228f320f5f9
+  - gate: truth
+    status: insufficient
+    reason: 需授权录音与屏幕内容，隐私边界和可执行任务范围仍待核验，OpenAI 称不保存屏幕图像或视频。
+    evidence_ids:
+    - ev-67d48228f320f5f9
+  next_validation: 收集 OpenAI 官方文档或发布说明中关于 Skydive 可执行任务范围、权限与数据保存政策的说明。
+  market: ''
+  job: Mac 用户在双手被占用或不便打字时，打开 ChatGPT 桌面应用，用语音说出指令，让 Skydive 读取当前屏幕内容并据此执行操作，完成原本需要键盘输入的多步电脑任务。
+  job_en: Mac users whose hands are busy or who cannot type easily open the ChatGPT desktop app, speak
+    a command, and have Skydive read the current screen and act on it, completing multi-step computer
+    tasks that would otherwise require keyboard input.
+  pain: 边看屏幕边操作时，键盘输入慢且打断视线；现有语音输入只做听写，不理解屏幕上下文，也无法直接执行动作，用户仍需手动复制粘贴并逐步描述需求。
+  pain_en: When operating while watching a screen, keyboard input is slow and breaks visual attention;
+    existing voice input only dictates, does not understand screen context, and cannot act, so users still
+    copy-paste and describe requests step by step.
+  current_alternative: 手动键盘操作、系统自带听写，或把屏幕内容复制粘贴进聊天框再描述需求。
+  current_alternative_en: Manual keyboard operation, built-in dictation, or copying screen content into
+    a chat box and describing the request.
+  usage_reason: 相较手动键盘或听写，Skydive 直接读取屏幕并执行语音指令，省去复制粘贴和逐步描述这一步；推断需要边看屏幕边口述的用户会在双手被占用时选择它。
+  usage_reason_en: Compared with manual keyboard input or dictation, Skydive reads the screen and executes
+    spoken commands directly, removing the copy-paste and step-by-step description step; by inference,
+    users who watch a screen while dictating will choose it when their hands are occupied.

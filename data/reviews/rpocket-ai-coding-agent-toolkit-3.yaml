@@ -44,3 +44,50 @@
     into one operation, developers using several coding agents could skip manual per-agent setup; however,
     the material does not specify the concrete action or verifiable result, so the reason to choose it
     is not yet established.'
+- id: req-full-rpocket-ai-coding-agent-toolkit-3-2026-12-17
+  project_slug: rpocket-ai-coding-agent-toolkit-3
+  level: full
+  reviewed_at: '2026-12-17T02:59:42Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者在本地为 Claude Code、Codex 等多个编码代理搭建可运行环境的需求，痛点是逐个安装与配置的重复劳动；公开描述仅笼统称一键安装，痛点强度属工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-c52cd05589bd7152
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星标从 50 到 51 的关注度信号，无 issue、fork、讨论或用户反馈，无法判断是否形成使用共识或持续采用。
+    evidence_ids:
+    - ev-c52cd05589bd7152
+    - ev-b3a2b23513ad9e09
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未披露定价、赞助或维护方商业模式，买方与收入来源均无公开信息；这是判断缺口，不否定需求本身。
+    evidence_ids:
+    - ev-c52cd05589bd7152
+  - gate: truth
+    status: insufficient
+    reason: 未提供 README、安装文档或可复现步骤，无法核对“一键安装”承诺实际执行的步骤、支持的代理版本及交付结果能否确定性兑现。
+    evidence_ids:
+    - ev-c52cd05589bd7152
+  next_validation: 收集该仓库的 README 与安装文档，核对一键安装实际执行的步骤、支持的代理版本及可复现的交付结果。
+  market: ''
+  job: 开发者在本地同时配置 Claude Code、OpenAI Codex 等多个编码代理时，需要处理各自的安装脚本、环境依赖与工作流配置，最终得到一套可直接运行的代理环境。
+  job_en: Developers setting up multiple coding agents such as Claude Code and OpenAI Codex locally must
+    handle each agent's install scripts, environment dependencies and workflow configuration to end up
+    with a runnable agent environment.
+  pain: 公开材料只给出“一键安装、灵活工作流”的笼统表述，未说明安装前需手工处理哪些步骤、耗时或易错点；但多代理各自安装与配置的重复劳动是结构上可推断的痛点，强度尚未被用户反馈证实。
+  pain_en: Public material only claims one-click setup and flexible workflows without naming the manual
+    steps, time cost or failure points; the repeated per-agent setup burden is structurally inferable
+    but not yet confirmed by user feedback.
+  current_alternative: 开发者通常按各编码代理的官方文档逐个手工安装并自行编写配置，或使用各自的官方安装脚本；候选材料未提供与这些做法的对比证据。
+  current_alternative_en: Developers typically install each coding agent manually following official documentation
+    and write their own configuration, or use each vendor's official install script; the candidate offers
+    no comparative evidence against these practices.
+  usage_reason: 推断：若工具包确实把多个编码代理的安装与工作流配置合并为一次操作，同时使用多个代理的开发者可省去逐个查阅文档、重复配置环境的步骤，因此会在需要快速搭建多代理环境时选择它；具体动作与可核对结果仍待文档确认。
+  usage_reason_en: 'Inference: if the toolkit truly merges installation and workflow configuration for
+    several coding agents into one operation, developers running multiple agents could skip per-agent
+    documentation lookup and repeated environment setup, so they would choose it when standing up a multi-agent
+    environment quickly; the concrete actions and verifiable results still need documentation confirmation.'

@@ -161,3 +161,45 @@
   usage_reason: 公开材料未说明用户相较原有做法为什么会选择它；现有证据无法解释采用动机。
   usage_reason_en: Public materials do not explain why users would choose it over their existing approach;
     current evidence cannot explain adoption motivation.
+- id: req-full-capsa-2026-12-17
+  project_slug: capsa
+  level: full
+  reviewed_at: '2026-12-17T02:56:04Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 摘要描述了代理记忆与知识检索的产品能力，但所引证据全部指向同名医疗设备公司 Capsa Healthcare 与反家暴机构 CAPSA，与 AI 代理记忆产品无关，无法还原用户任务、痛点、旧替代或不采用后果，价值结构缺少可引用依据。
+    evidence_ids:
+    - ev-4e3ac956577ba7ca
+    - ev-ffa0ca71f0c04335
+    - ev-7266001eb4ac613a
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 capsa 项目自身的 公开代码仓库 仓库 README、issue 与 discussion，确认其 MCP 检索与知识沉淀流程的真实使用场景及用户反馈。
+  market: ''
+  job: 构建多轮 AI 代理的开发者需要把 OKF 标记文件或 Obsidian 笔记库导入自托管存储，并通过 MCP 向代理暴露语义与关键词检索端点，让代理自行决定哪些内容沉淀为知识。
+  job_en: Developers building multi-turn AI agents need to import OKF markdown bundles or Obsidian vaults
+    into self-hosted storage and expose semantic plus keyword retrieval over MCP, letting the agent decide
+    what becomes knowledge.
+  pain: 公开材料未记录目标用户的具体痛点、发生频率或不采用代价；摘要所述“代理自行决定知识沉淀”是产品能力描述，不能当作痛点证据。
+  pain_en: Public materials record no specific user pain, frequency, or cost of leaving the job unsolved;
+    the summary's 'agent decides what becomes knowledge' is a product capability, not pain evidence.
+  current_alternative: 公开材料未说明开发者目前如何为代理提供记忆与知识检索，也未说明 capsa 实际替代了哪种旧做法。
+  current_alternative_en: Public materials do not show how developers currently supply memory and knowledge
+    retrieval to agents, nor what old approach capsa replaces.
+  usage_reason: 推断：自托管单二进制、纯文本存储与无额外 LLM 调用的检索可能吸引重视数据主权和推理成本的代理开发者，但缺少用户反馈或案例支持这一选择动机。
+  usage_reason_en: 'Inference: self-hosted single binary, plaintext storage, and retrieval without extra
+    LLM calls may attract agent developers who value data sovereignty and inference cost, but no user
+    feedback or case supports this motivation.'

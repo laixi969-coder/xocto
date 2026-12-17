@@ -84,15 +84,15 @@
       <div>
         <p class="section-index">01</p>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-16</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-17</p>
       </div>
     </div>
     <div class="product-story-grid">
       <article class="product-panel">
         <span class="field-k">使用场景</span>
-        <p class="product-lead">世界模型研究员或多模态 AI 工程师在选型或迭代一个待测世界模型时，需要把视觉理解、视频生成、交互响应和机器人控制四类能力放在同一套标准测试集上跑完，并拿到可横向对比的统一评分卡，用于决定采用哪个模型或判断迭代是否有效。</p>
-        <p>公开材料未直接描述替代方式；按结构推断，研究者目前多为各维度自建评测脚本、复用分散的公开基准（如视频生成或机器人控制各自的评测代码），再手工汇总对比。</p>
-        <p>公开材料显示该工具覆盖四个差异很大的评测维度，据此推断：旧做法需为每个维度分别搭建评测脚本、各自维护指标口径，跨维度对比时还要人工对齐分数，评测成本高且结论难以横向比较；这是工作流结构推理，尚无用户抱怨或案例直接佐证。</p>
+        <p class="product-lead">世界模型研究员或多模态 AI 工程师在选型、迭代或撰写对比报告时，拿到一个待测世界模型，需要同时评估其视觉理解、视频生成、交互响应和机器人控制表现，并产出一份可横向比较的评分结果。</p>
+        <p>公开材料未直接描述用户现有做法；从产品定位推断，旧替代方式是为视觉理解、视频生成、交互响应和机器人控制分别维护独立评测脚本与基准，再人工汇总结果。</p>
+        <p>公开材料显示该工具覆盖四个评测维度，结构上对应旧流程需为每个维度分别搭建独立评测脚本、手动拼接多套基准的负担；但公开证据未包含用户对痛点强度、发生频率或不采用后果的直接陈述，此判断为工作流结构推理。</p>
       </article>
       <article class="product-panel product-panel-call">
         <span class="field-k">xOcto 的判断</span>
@@ -102,19 +102,19 @@
       <article class="product-panel">
         <span class="field-k">使用理由</span>
         <h3>为什么用户会选择它</h3>
-        <p>推断：相较自建多套脚本，WorldAAKit 接收一个待测模型后自动跑完四个维度的标准测试集并输出统一评分卡，省去逐维度搭脚本和人工对齐指标口径的步骤，使跨维度分数可直接比较；因此需要在多个候选模型间做横向选型或跟踪迭代效果的研究者会在评测阶段选择它。</p>
+        <p>推断：相较逐维度自建脚本再人工拼接，WorldAAKit 接收一个待测模型后自动运行四维标准测试集并输出统一评分卡，减少了搭建与汇总多套基准的步骤，使需要横向对比多个世界模型的研究者在选型或迭代时更可能选择它；公开材料尚无用户反馈证实这一动机。</p>
       </article>
       <article class="product-panel product-panel-question">
         <span class="field-k">还不能轻易下结论的地方</span>
         <h3>真正值得继续追问的矛盾</h3>
-        <p>追踪 WorldAAKit 公开仓库的 issue、discussion 与 README/部署文档，确认是否有研究者报告实际用它替代自建评测脚本，以及测试集覆盖与评分口径是否可复现。</p>
+        <p>追踪 WorldAAKit 公开仓库的 issue、discussion 与发布文档，确认是否有研究团队报告实际部署、替代了哪套旧评测流程以及评分结果的使用情况。</p>
       </article>
     </div>
 
     <div class="product-audiences">
       <div class="field field-take">
         <span class="field-k">如果你正在做这项工作</span>
-        <p><strong>值得试用</strong>。推断：相较自建多套脚本，WorldAAKit 接收一个待测模型后自动跑完四个维度的标准测试集并输出统一评分卡，省去逐维度搭脚本和人工对齐指标口径的步骤，使跨维度分数可直接比较；因此需要在多个候选模型间做横向选型或跟踪迭代效果的研究者会在评测阶段选择它。</p>
+        <p><strong>值得试用</strong>。推断：相较逐维度自建脚本再人工拼接，WorldAAKit 接收一个待测模型后自动运行四维标准测试集并输出统一评分卡，减少了搭建与汇总多套基准的步骤，使需要横向对比多个世界模型的研究者在选型或迭代时更可能选择它；公开材料尚无用户反馈证实这一动机。</p>
       </div>
       <div class="field">
         <span class="field-k">怎样切入 / 可以借走什么</span>
@@ -125,9 +125,9 @@
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决世界模型选型与迭代时四类能力评测口径分散、难以横向对比的需求；公开说明显示其以统一测试集输出评分卡，据此推断可省去逐维度搭脚本与人工对齐指标的负担，属工作流结构推理，尚无用户抱怨或案例佐证痛点强度。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较自建多套脚本，WorldAAKit 接收一个待测模型后自动跑完四个维度的标准测试集并输出统一评分卡，省去逐维度搭脚本和人工对齐指标口径的步骤，使跨维度分数可直接比较；因此需要在多个候选模型间做横向选型或跟踪迭代效果的研究者会在评测阶段选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 WorldAAKit 公开仓库的 issue、discussion 与 README/部署文档，确认是否有研究者报告实际用它替代自建评测脚本，以及测试集覆盖与评分口径是否可复现。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决世界模型选型与迭代时需跨视觉理解、视频生成、交互响应、机器人控制四维评测的需求，痛点是逐维自建脚本、手动拼接基准的负担；公开说明显示其接收待测模型并输出统一评分卡，交付路径可确定，此为工作流结构推理，尚无用户痛点直述。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较逐维度自建脚本再人工拼接，WorldAAKit 接收一个待测模型后自动运行四维标准测试集并输出统一评分卡，减少了搭建与汇总多套基准的步骤，使需要横向对比多个世界模型的研究者在选型或迭代时更可能选择它；公开材料尚无用户反馈证实这一动机。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 WorldAAKit 公开仓库的 issue、discussion 与发布文档，确认是否有研究团队报告实际部署、替代了哪套旧评测流程以及评分结果的使用情况。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -135,28 +135,37 @@
             <span class="field-k">01 · 价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决世界模型选型与迭代时四类能力评测口径分散、难以横向对比的需求；公开说明显示其以统一测试集输出评分卡，据此推断可省去逐维度搭脚本与人工对齐指标的负担，属工作流结构推理，尚无用户抱怨或案例佐证痛点强度。</p>
+          <p>它解决世界模型选型与迭代时需跨视觉理解、视频生成、交互响应、机器人控制四维评测的需求，痛点是逐维自建脚本、手动拼接基准的负担；公开说明显示其接收待测模型并输出统一评分卡，交付路径可确定，此为工作流结构推理，尚无用户痛点直述。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://worldaa.sii.sh.cn/" target="_blank" rel="noopener">WorldAAKit · 2026-12-08 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">02 · 共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开仓库收藏数从 91 升至 283，说明社区关注度在增长，但收藏只反映关注而非持续采用；缺少 issue、discussion 或使用反馈证明目标研究者已把它留在评测流程中。</p>
+          <p>公开仓库收藏数从 91 增至 302，说明社区关注度上升，但收藏与关注不能证明目标研究员已持续采用或将其留在工作流中；缺少 issue、discussion 或用户反馈等采用证据。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://worldaa.sii.sh.cn/" target="_blank" rel="noopener">WorldAAKit · 2026-12-08 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">03 · 模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料未披露定价、付费主体或商业路径；作为开源评测工具，钱可能来自机构赞助、云服务或 to VC，这是判断而非已验证事实，付费与单位经济均无公开证据。</p>
+          <p>公开材料未披露定价、付费主体或采购路径；作为开源评测工具，钱可能来自研究机构或企业研发团队的内部采用，也可能依赖资助，这是判断而非已验证事实，缺少付费或采购记录。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://worldaa.sii.sh.cn/" target="_blank" rel="noopener">WorldAAKit · 2026-12-08 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">04 · 求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开说明仅列出四个评测维度，缺少可复现的部署文档、测试集覆盖范围与评分口径说明，无法核对统一评分卡能否稳定交付，也未说明人工复核与安全边界。</p>
+          <p>公开说明仅描述四维评测与统一评分卡，未提供可复现的部署文档、测试集覆盖范围或评分可靠性证据，交付能否稳定发生及人工与安全边界尚缺公开核验。</p>
         </article>
       </div>
     </details>
@@ -179,7 +188,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-16。未发现仅限该覆盖范围。 · 2026-12-16</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-17。未发现仅限该覆盖范围。 · 2026-12-17</p>
       </div>
     </div>
   </section>
@@ -250,7 +259,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1134 个 →
+        AI + 开发 共 1156 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -342,7 +351,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3858 个案例 · 178 份生意判断</span>
+    <span>3941 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-17</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

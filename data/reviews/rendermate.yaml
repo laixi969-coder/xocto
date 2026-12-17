@@ -39,3 +39,48 @@
   usage_reason_en: 'Inference: Rendermate lets agents directly call headless cloud editing and rendering,
     removing the manual handoff to software export, so teams producing short videos in batches would choose
     it when they need automated output.'
+- id: req-full-rendermate-2026-12-17
+  project_slug: rendermate
+  level: full
+  reviewed_at: '2026-12-17T02:59:40Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决批量短视频制作中智能体生成脚本后仍需人工剪辑渲染的断点，旧流程与不采用的后果可由产品定位还原，属工作流结构推理。
+    evidence_ids:
+    - ev-0866e6e82f1a441e
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品定位描述，缺少用户反馈、客户案例或公开使用数据证明团队已实际采用。
+    evidence_ids:
+    - ev-0866e6e82f1a441e
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、计费方式或付费客户；买方可能是内容团队或智能体平台，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-0866e6e82f1a441e
+  - gate: truth
+    status: insufficient
+    reason: 未说明输入格式、渲染质量、失败处理与人工确认边界，成片交付能否确定性发生无法核对。
+    evidence_ids:
+    - ev-0866e6e82f1a441e
+  next_validation: 收集 Rendermate 官方文档或定价页，确认智能体调用接口、计费方式与成片交付流程。
+  market: ''
+  job: 内容团队在批量生产短视频时，把素材和脚本交给智能体，由智能体调用云端无头编辑与渲染服务，直接取回成片，而不需要人工在剪辑软件里逐条操作。
+  job_en: Content teams producing short videos in batches hand footage and scripts to an agent, which
+    calls a headless cloud editing and rendering service to return finished videos without a person operating
+    editing software for each clip.
+  pain: 公开材料只给出产品定位，未披露用户抱怨；从工作流结构推断，批量出片时智能体生成脚本后仍需人工接手剪辑软件导出，流程被切断，重复操作成为瓶颈。
+  pain_en: Public material only states the product positioning and contains no user complaints; by workflow
+    inference, after an agent writes a script a person must still take over editing software to export,
+    breaking the batch pipeline and creating repetitive manual work.
+  current_alternative: 人工使用桌面剪辑软件逐条剪辑导出，或团队自行编写脚本调用渲染工具。
+  current_alternative_en: People edit and export videos one by one in desktop editing software, or teams
+    write their own scripts to call rendering tools.
+  usage_reason: 推断：相较人工逐条导出或自建渲染脚本，Rendermate 让智能体直接调用云端无头编辑与渲染，省去人工接手软件导出这一步，因此需要自动批量出片的内容团队会在智能体生成脚本后选择它。
+  usage_reason_en: 'Inference: compared with manual per-clip export or self-built rendering scripts, Rendermate
+    lets agents call headless cloud editing and rendering directly, removing the manual handoff to software
+    export, so content teams needing automated batch output would choose it after an agent writes the
+    script.'

@@ -155,3 +155,50 @@
   usage_reason_en: 'Inference: local execution avoids uploading footage to the cloud and four agent skills
     chain teardown to montage, potentially cutting the step of moving assets between tools; but no user
     feedback or case supports this motive, so which users would choose it remains unconfirmed.'
+- id: req-full-machinas-ugc-studio-2026-12-17
+  project_slug: machinas-ugc-studio
+  level: full
+  reviewed_at: '2026-12-17T02:58:08Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决批量产出 UGC 短视频时拆解、脚本与剪辑分散在多工具、素材需上传云端的痛点；公开材料仅给出产品说明与 287 星仓库，痛点强度属工作流结构推理，未采用代价与频率尚无用户证据。
+    evidence_ids:
+    - ev-f1b2af4c717fb414
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库记录 287 个收藏，说明开发者社区注意到该项目；但收藏与关注不等于目标营销团队持续采用，缺少 issue、讨论或使用反馈说明谁在何种场景实际部署。
+    evidence_ids:
+    - ev-f1b2af4c717fb414
+  - gate: model
+    status: insufficient
+    reason: 项目为开源本地工具，公开材料未见定价、付费主体或商业条款；钱可能来自 to B 团队自建或 to VC 叙事，这是判断而非已验证事实，缺少付费路径证据。
+    evidence_ids:
+    - ev-f1b2af4c717fb414
+  - gate: truth
+    status: insufficient
+    reason: 四个代理技能能否稳定产出可发布成片、本地运行对硬件与模型的要求、以及人工审核与安全边界，公开材料均未给出可复现的部署文档或实测结果。
+    evidence_ids:
+    - ev-f1b2af4c717fb414
+  next_validation: 追踪该项目公开代码仓库的 README、issue 与 discussion，确认是否有营销团队报告实际部署场景、替代的旧流程及成片交付结果。
+  market: ''
+  job: 品牌营销团队或独立内容工作室的运营人员，在需要为电商或社媒渠道批量产出短视频时，把已有的原始素材与参考视频交给工具，完成拆解、脚本撰写与剪辑，得到可直接发布的 UGC 成片。
+  job_en: A brand marketing team or independent content studio operator who must batch-produce short videos
+    for e-commerce or social channels takes existing raw footage and reference videos, runs teardown,
+    scripting and montage, and ends up with publishable UGC cuts.
+  pain: 公开材料只给出产品说明，未提供用户抱怨；从工作流结构推断，痛点是批量短视频的拆解、脚本与剪辑需在多个工具间手工搬运，且素材上传云端带来合规与隐私顾虑，不解决则产能受限、单条成本高。
+  pain_en: Public materials give only product description, not user complaints; inferred from workflow
+    structure, the pain is that teardown, scripting and editing for batch short video require manual hand-offs
+    across tools, and cloud upload raises compliance and privacy concerns; unsolved, throughput stays
+    low and per-video cost stays high.
+  current_alternative: 公开材料未说明现有替代；结构上推断为人工逐条拆解参考视频、用通用大模型写脚本、在剪辑软件中手工拼接，或外包给 UGC 创作者与代运营团队。
+  current_alternative_en: Public materials do not describe current alternatives; structurally inferred
+    as manually deconstructing reference videos, using general LLMs for scripts, hand-assembling in editing
+    software, or outsourcing to UGC creators and agencies.
+  usage_reason: 推断：相较在多个工具间手工搬运，四个代理技能把拆解、参考转提示词、脚本与蒙太奇串成一条本地流水线，减少跨工具复制粘贴与重复剪辑的步骤，且素材不出本机；因此对素材敏感、需批量出片的营销团队有选择动机。
+  usage_reason_en: 'Inference: versus manual hand-offs across tools, the four agent skills chain teardown,
+    ref-to-prompt, scripting and montage into one local pipeline, cutting cross-tool copy-paste and repeated
+    editing steps while footage never leaves the machine; teams with sensitive footage and batch output
+    needs have a reason to choose it.'

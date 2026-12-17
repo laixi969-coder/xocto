@@ -170,3 +170,57 @@
     orchestration and go straight to running and collecting dialogue logs and strategy outputs; researchers
     needing to quickly reproduce or compare multi-agent political-economy simulations would therefore
     pick it at the start of an experiment.'
+- id: req-full-multi-agent-political-economy-2026-12-17
+  project_slug: multi-agent-political-economy
+  level: full
+  reviewed_at: '2026-12-17T02:58:29Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是研究者搭建多智能体政治经济学模拟时缺少现成角色设定与交互流程的需求，痛点是自建提示词与编排的重复劳动及结果不可比；仓库公开提供五组预定义角色提示词与运行框架，交付物为对话记录与策略输出，属工作流结构推理，尚无用户抱怨或采用证据。
+    evidence_ids:
+    - ev-0b4d260800349d17
+    - ev-2cfe398a093c51c4
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 22 增至 64，说明英文开发者社区持续关注，但星标只反映关注度，不能证明目标研究者已将其纳入实验流程；公开材料缺少 issue、discussion 或使用反馈来显示谁在何种场景实际运行。
+    evidence_ids:
+    - ev-0b4d260800349d17
+    - ev-2cfe398a093c51c4
+  - gate: model
+    status: insufficient
+    reason: 这是 Anthropic 开源仓库，公开材料未见定价、付费主体或采购路径；可能的付费方是高校实验室、智库或研究项目预算，但属推断而非已验证事实，开源免费形态下商业路径尚未显现。
+    evidence_ids:
+    - ev-0b4d260800349d17
+  - gate: truth
+    status: insufficient
+    reason: 公开材料仅说明提供提示词与运行框架，未给出可复现的模拟输出样例、结果有效性评估或人工解读边界说明，交付能否稳定产生可解读的策略输出尚缺公开证据。
+    evidence_ids:
+    - ev-0b4d260800349d17
+    - ev-2cfe398a093c51c4
+  next_validation: 追踪该 公开代码仓库 仓库的 README、issue 与 discussion，收集实际运行者的场景描述、输出样例与结果有效性反馈，确认谁在何种研究任务中部署并替代了自建流程。
+  market: ''
+  job: 政治经济学或博弈论研究者、AI 实验工程师在检验“多主体策略互动”类假设时，需要把五组角色提示词与交互流程加载进推理环境，跑出各智能体的对话记录与策略输出，再据此判断模拟结果是否支持假设。
+  job_en: Political-economy or game-theory researchers and AI experiment engineers testing hypotheses
+    about multi-agent strategic interaction need to load five predefined role prompts and interaction
+    flows into an inference environment, run the simulation, and obtain per-agent dialogue logs and strategy
+    outputs to judge whether the results support the hypothesis.
+  pain: 公开材料只说明仓库提供五组预定义角色提示词与运行框架，未给出用户抱怨；从工作流结构推断，研究者若自行搭建多智能体政治经济学模拟，需从零设计角色设定、交互轮次与记录格式，且结果有效性仍需人工解读，重复搭建与结果不可比是主要摩擦。
+  pain_en: Public materials only state that the repo provides five predefined role prompts and a harness,
+    with no user complaints. By workflow inference, a researcher building a multi-agent political-economy
+    simulation from scratch must design role definitions, interaction rounds and log formats themselves,
+    and still interpret validity manually; repeated scaffolding and non-comparable results are the main
+    friction.
+  current_alternative: 公开材料未记录用户现有做法；结构上可推断的替代是自行编写角色提示词与多智能体编排脚本、使用通用 agent 框架，或沿用基于规则/主体的经典 ABM 仿真工具，再人工整理对话记录。
+  current_alternative_en: Public materials do not record current user practice; structurally inferable
+    alternatives are hand-writing role prompts and multi-agent orchestration scripts, using generic agent
+    frameworks, or classical rule-based/agent-based simulation tools, then manually organizing dialogue
+    logs.
+  usage_reason: 推断：相较自写提示词与编排脚本，该仓库直接给出五组预定义角色提示词和可运行的交互流程，用户省去角色设定与轮次编排的搭建步骤，并得到格式统一的对话与策略输出，便于跨实验比较；因此需要快速复现或对照多主体政治经济学场景的研究者会在探索阶段选择它。
+  usage_reason_en: 'Inference: compared with hand-written prompts and orchestration scripts, the repo
+    supplies five predefined role prompts and a runnable interaction flow, removing the role-design and
+    turn-orchestration setup step and yielding uniformly formatted dialogue and strategy outputs for cross-experiment
+    comparison; researchers needing quick replication or comparison of multi-agent political-economy scenarios
+    would therefore choose it during exploration.'

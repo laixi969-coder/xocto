@@ -977,3 +977,44 @@
   usage_reason_en: 'Inference: if one workspace preserves context and task state across model switches,
     developers skip copy-paste and prompt rebuilding; feature detail and user feedback are missing, so
     which users would choose it cannot be confirmed.'
+- id: req-full-cindy-2026-12-17
+  project_slug: cindy
+  level: full
+  reviewed_at: '2026-12-17T02:56:15Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“把不同家的写代码助手收进同一工作区，中途换模型，记忆和任务不丢”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 cindy 公开仓库的 issue、discussion 与发布说明，核验切换模型后上下文与任务状态的保留方式及用户反馈。
+  market: ''
+  job: 开发者在同一工作区里同时使用多家写代码助手，处理同一代码库任务时中途切换模型，需要保留上下文记忆与未完成任务，继续把改动做完。
+  job_en: Developers working in one workspace with coding assistants from several vendors need to switch
+    models mid-task while keeping context memory and unfinished work intact so they can finish the change.
+  pain: 公开材料只给出产品定位，未提供用户抱怨；从工作流结构推断，多助手并行时上下文、记忆与任务状态分散在不同工具里，切换模型往往要重新粘贴上下文、重述任务，未完成的工作容易丢失或重复。
+  pain_en: Public materials give only the product positioning, not user complaints; by workflow inference,
+    running several assistants splits context, memory and task state across tools, so switching models
+    forces re-pasting context and restating the task, and unfinished work is easily lost or redone.
+  current_alternative: 公开材料未说明用户现状；结构上可推断的旧做法是分别打开各家助手的独立会话或终端，手工复制上下文与任务描述，或干脆固定用一家模型不切换。
+  current_alternative_en: Public materials do not describe current practice; the structurally inferred
+    alternative is opening each vendor's assistant in separate sessions or terminals, manually copying
+    context and task descriptions, or simply sticking to one model.
+  usage_reason: 推断：相较在多个独立会话间手工搬运上下文，它把不同厂商助手收进同一工作区并保留记忆与任务状态，省去切换模型时重新粘贴上下文和重述任务这一步；需要在同一任务中比较或更换模型的开发者会因此选择它。
+  usage_reason_en: 'Inference: compared with manually moving context between separate sessions, it puts
+    assistants from different vendors in one workspace and keeps memory and task state, removing the step
+    of re-pasting context and restating the task on model switch; developers who need to compare or swap
+    models within one task would choose it.'
