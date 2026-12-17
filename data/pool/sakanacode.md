@@ -21,18 +21,18 @@ canonical_url: https://sakana.ai/code
 summary: 'Sakana Code: An open-source, extensible coding agent from Sakana AI. It includes Sakana Code
   CLI, a frontend-agnostic Rust core, and plugin SDKs.'
 first_seen: '2026-12-16T09:51:35Z'
-last_seen: '2026-12-16T09:51:35Z'
+last_seen: '2026-12-17T02:25:47Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://sakana.ai/code
-  seen_at: '2026-12-16T09:51:35Z'
+  seen_at: '2026-12-17T02:25:47Z'
   metrics:
-    stars: 210
-    forks: 19
-    open_issues: 26
+    stars: 249
+    forks: 25
+    open_issues: 24
   kind: product
 ---
 

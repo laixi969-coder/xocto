@@ -20,7 +20,7 @@ url: https://blog.bustikiller.com/2026/09/25/one-month-without-ai.html
 canonical_url: https://blog.bustikiller.com/2026/09/25/one-month-without-ai.html
 summary: One Month Without AI
 first_seen: '2026-09-26T10:08:21Z'
-last_seen: '2026-12-10T10:24:53Z'
+last_seen: '2026-12-17T02:25:42Z'
 status: pending_filter
 sources:
 - hackernews
@@ -196,6 +196,13 @@ sightings:
   seen_at: '2026-12-10T10:24:53Z'
   metrics:
     points: 86
+    comments: 96
+  kind: news
+- source: hackernews
+  url: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/
+  seen_at: '2026-12-17T02:25:42Z'
+  metrics:
+    points: 234
     comments: 96
   kind: news
 ---

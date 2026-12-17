@@ -40,16 +40,16 @@ canonical_url: https://clipy.online
 summary: The AI-native screen recorder. Record your screen and talk; the people you share it with and
   your AI agents both get it.
 first_seen: '2026-11-29T03:03:34Z'
-last_seen: '2026-12-16T09:51:35Z'
+last_seen: '2026-12-17T02:25:47Z'
 status: queued
 sources:
 - github
 sightings:
 - source: github
   url: https://clipy.online
-  seen_at: '2026-12-15T16:02:26Z'
+  seen_at: '2026-12-17T02:25:47Z'
   metrics:
-    stars: 433
+    stars: 432
     forks: 0
     open_issues: 0
   kind: product

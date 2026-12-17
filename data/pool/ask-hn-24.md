@@ -20,17 +20,17 @@ url: https://news.ycombinator.com/item?id=50906074
 canonical_url: https://news.ycombinator.com/item?id=50906074
 summary: How do I stop getting dumber
 first_seen: '2026-12-16T09:51:31Z'
-last_seen: '2026-12-16T09:51:31Z'
-status: rejected
+last_seen: '2026-12-17T02:25:42Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://news.ycombinator.com/item?id=50906074
-  seen_at: '2026-12-16T09:51:31Z'
+  seen_at: '2026-12-17T02:25:42Z'
   metrics:
-    points: 612
-    comments: 441
+    points: 661
+    comments: 460
   kind: news
 ---
 

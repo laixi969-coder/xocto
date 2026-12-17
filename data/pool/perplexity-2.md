@@ -29,17 +29,17 @@ url: https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api
 canonical_url: https://perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api
 summary: Browser in the Agent API
 first_seen: '2026-12-16T09:51:31Z'
-last_seen: '2026-12-16T09:51:31Z'
-status: watching
+last_seen: '2026-12-17T02:25:42Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api
-  seen_at: '2026-12-16T09:51:31Z'
+  seen_at: '2026-12-17T02:25:42Z'
   metrics:
-    points: 91
-    comments: 57
+    points: 98
+    comments: 58
   kind: news
 ---
 

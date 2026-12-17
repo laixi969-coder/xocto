@@ -1,0 +1,19 @@
+- id: ev-49773744516d93b6
+  project_slug: anthropics-anthropic-sdk-python-v2220
+  url: https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.22.0
+  title: 'anthropics/anthropic-sdk-python: v2.22.0'
+  published_at: '2026-12-16T16:42:17Z'
+  collected_at: '2026-12-17T02:25:47Z'
+  source_kind: market_signal
+  tier: first_party
+  fact: "### Features\n\n* **api:** add IAM user and root user caller types for Amazon Bedrock\n* **api:**\
+    \ add plugin IDs to organization plugin analytics\n* **api:** add support for telemetry destinations\
+    \ outside beta\n* **api:** remove deprecated fields from beta telemetry destinations\n\n  The beta\
+    \ telemetry destinations resource no longer sends a beta value by default and has the same fields\
+    \ as the generally available API.\n\n  Read `last_error`, `last_error_at` and `last_success_at` under\
+    \ `delivery_health.traces` instead of directly under `delivery_health`. The API's response to a delete\
+    \ has `telemetry_destination_id` instead of `id`.\n\n* **bedrock:** support token counting on the\
+    \ Bedrock client\n\n\n### Bug Fixes\n\n* **client:** correct the token usage reported for server-side\
+    \ and streamed fallbacks, including on OpenTelemetry spans\n* **client:** count a fallback during\
+    \ a stream as a resend on OpenTelemetry spans\n* **client:** trim the API key and keep it out of header\
+    \ errors\n\n  An API key or auth toke"

@@ -33,17 +33,17 @@ url: https://github.com/cleett/amda
 canonical_url: https://github.com/cleett/amda
 summary: Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)
 first_seen: '2026-12-16T09:51:31Z'
-last_seen: '2026-12-16T09:51:31Z'
+last_seen: '2026-12-17T02:25:42Z'
 status: watching
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://github.com/cleett/amda
-  seen_at: '2026-12-16T09:51:31Z'
+  seen_at: '2026-12-17T02:25:42Z'
   metrics:
-    points: 171
-    comments: 46
+    points: 197
+    comments: 59
   kind: product
 ---
 

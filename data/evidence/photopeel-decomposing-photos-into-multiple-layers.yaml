@@ -1,0 +1,14 @@
+- id: ev-1564bf0068e5c8b0
+  project_slug: photopeel-decomposing-photos-into-multiple-layers
+  url: https://machinelearning.apple.com/research/photopeel-layer-decomposition
+  title: 'PhotoPeel: Decomposing Photos into Multiple Layers'
+  published_at: '2026-12-16T00:00:00Z'
+  collected_at: '2026-12-17T02:26:13Z'
+  source_kind: market_signal
+  tier: first_party
+  fact: Image layer decomposition converts an image into editable RGBA foreground layers and a background
+    image. However, pretrained diffusion models typically use VAEs that encode only RGB images. Most decomposition
+    methods therefore train a specialized RGBA-VAE or an additional alpha decoder, which adds a separate
+    training stage before adapting the diffusion backbone. We introduce PhotoPeel, which adapts a pretrained
+    diffusion transformer for multi-layer decomposition while keeping its original RGB-VAE frozen. Representing
+    each foreground alpha matte as a grayscale image allows the same VAE to…

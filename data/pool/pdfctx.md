@@ -32,17 +32,17 @@ canonical_url: https://stanislavv01.github.io/pdfctx
 summary: Document retrieval for AI agents (PDF, Word, PowerPoint, HTML). Same FinanceBench accuracy as
   PageIndex (97%) with no LLM at indexing; local MCP server, ~50 ms search.
 first_seen: '2026-12-14T10:01:34Z'
-last_seen: '2026-12-16T09:51:35Z'
+last_seen: '2026-12-17T02:25:47Z'
 status: queued
 sources:
 - github
 sightings:
 - source: github
   url: https://stanislavv01.github.io/pdfctx/
-  seen_at: '2026-12-16T09:51:35Z'
+  seen_at: '2026-12-17T02:25:47Z'
   metrics:
-    stars: 563
-    forks: 5
+    stars: 675
+    forks: 6
     open_issues: 0
   kind: product
 ---

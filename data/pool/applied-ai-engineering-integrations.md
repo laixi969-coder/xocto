@@ -22,16 +22,16 @@ summary: ✈ Applied 🛩 AI 🚀 Engineering 🛸 Integrations 🪂 explores �
   artificial 🚜 intelligence 🛻 systems 🚢 their 🚄 integration 🚊into 🧳real 🎪 world 🏦 software 🏨 applications
   🏪 digital 🏬 platforms 🏯 enterprise 🛬 workflows ☂ intelligent ⛱ services 🏜
 first_seen: '2026-12-15T16:02:26Z'
-last_seen: '2026-12-15T16:02:26Z'
+last_seen: '2026-12-17T02:25:47Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/Hazrat-Ali9/Applied-AI-Engineering-Integrations
-  seen_at: '2026-12-15T16:02:26Z'
+  seen_at: '2026-12-17T02:25:47Z'
   metrics:
-    stars: 57
+    stars: 58
     forks: 0
     open_issues: 0
   kind: product

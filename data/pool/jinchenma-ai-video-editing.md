@@ -30,16 +30,16 @@ url: https://github.com/jinchenma94/jinchenma-ai-video-editing
 canonical_url: https://github.com/jinchenma94/jinchenma-ai-video-editing
 summary: 金尘马 AI 视频剪辑：从中文口播原片到纯字幕或暗黑科技风成片的一条龙 Agent Skill
 first_seen: '2026-12-10T10:24:57Z'
-last_seen: '2026-12-15T16:02:26Z'
+last_seen: '2026-12-17T02:25:47Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/jinchenma94/jinchenma-ai-video-editing
-  seen_at: '2026-12-15T16:02:26Z'
+  seen_at: '2026-12-17T02:25:47Z'
   metrics:
-    stars: 125
+    stars: 126
     forks: 12
     open_issues: 0
   kind: product

@@ -31,7 +31,7 @@ summary: 'Context window and token usage monitor for Google Antigravity: see wha
   why the prompt cache missed, when to compact, quota use and cost. Side pane, agy statusline and TUI,
   and VS Code extension.'
 first_seen: '2026-12-14T10:01:34Z'
-last_seen: '2026-12-16T09:51:35Z'
+last_seen: '2026-12-17T02:25:47Z'
 status: watching
 sources:
 - github
@@ -46,11 +46,11 @@ sightings:
   kind: product
 - source: github
   url: https://open-vsx.org/extension/JJordan0C/owlr
-  seen_at: '2026-12-16T09:51:35Z'
+  seen_at: '2026-12-17T02:25:47Z'
   metrics:
-    stars: 642
-    forks: 31
-    open_issues: 15
+    stars: 733
+    forks: 35
+    open_issues: 11
   kind: product
 ---
 

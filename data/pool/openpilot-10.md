@@ -31,17 +31,17 @@ url: https://blog.comma.ai/openpilot1.0/
 canonical_url: https://blog.comma.ai/openpilot1.0
 summary: ''
 first_seen: '2026-12-16T09:51:31Z'
-last_seen: '2026-12-16T09:51:31Z'
-status: watching
+last_seen: '2026-12-17T02:25:42Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://blog.comma.ai/openpilot1.0/
-  seen_at: '2026-12-16T09:51:31Z'
+  seen_at: '2026-12-17T02:25:42Z'
   metrics:
-    points: 860
-    comments: 310
+    points: 1100
+    comments: 432
   kind: news
 ---
 

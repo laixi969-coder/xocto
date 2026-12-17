@@ -23,17 +23,17 @@ url: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/l
 canonical_url: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4
 summary: Evolving music generation into co-production
 first_seen: '2026-12-16T09:51:31Z'
-last_seen: '2026-12-16T09:51:31Z'
-status: market_context
+last_seen: '2026-12-17T02:25:42Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/
-  seen_at: '2026-12-16T09:51:31Z'
+  seen_at: '2026-12-17T02:25:42Z'
   metrics:
-    points: 113
-    comments: 105
+    points: 128
+    comments: 130
   kind: news
 ---
 

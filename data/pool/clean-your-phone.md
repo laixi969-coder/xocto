@@ -31,17 +31,17 @@ summary: '🧹📱 Your AI phone technician: a Claude Code skill that safely deb
   root, fully reversible) and reviews iPhone privacy. Asks first, explains every app, removes only what
   you approve.'
 first_seen: '2026-12-01T10:55:12Z'
-last_seen: '2026-12-16T09:51:35Z'
+last_seen: '2026-12-17T02:25:47Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/Mingo07-dev/Clean_your_phone
-  seen_at: '2026-12-16T09:51:35Z'
+  seen_at: '2026-12-17T02:25:47Z'
   metrics:
-    stars: 285
-    forks: 22
+    stars: 291
+    forks: 23
     open_issues: 1
   kind: product
 ---

@@ -20,17 +20,17 @@ url: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gem
 canonical_url: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2
 summary: https:&#x2F;&#x2F;artificialanalysis.ai&#x2F;evaluations&#x2F;artificial-analysi...
 first_seen: '2026-12-16T09:51:31Z'
-last_seen: '2026-12-16T09:51:31Z'
-status: rejected
+last_seen: '2026-12-17T02:25:42Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/
-  seen_at: '2026-12-16T09:51:31Z'
+  seen_at: '2026-12-17T02:25:42Z'
   metrics:
-    points: 420
-    comments: 120
+    points: 607
+    comments: 179
   kind: news
 ---
 

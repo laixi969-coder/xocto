@@ -40,18 +40,18 @@ canonical_url: https://github.com/xsser/agx
 summary: 2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity
   Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.
 first_seen: '2026-12-14T10:01:34Z'
-last_seen: '2026-12-16T09:51:35Z'
+last_seen: '2026-12-17T02:25:47Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/xsser/agx
-  seen_at: '2026-12-16T09:51:35Z'
+  seen_at: '2026-12-17T02:25:47Z'
   metrics:
-    stars: 675
-    forks: 76
-    open_issues: 11
+    stars: 701
+    forks: 78
+    open_issues: 1
   kind: product
 ---
 

@@ -20,7 +20,7 @@ url: https://axiommath.ai/research/the-stacks-project-formalized/
 canonical_url: https://axiommath.ai/research/the-stacks-project-formalized
 summary: The Stacks Project, Formalized in Lean
 first_seen: '2026-11-06T02:26:51Z'
-last_seen: '2026-11-07T01:56:36Z'
+last_seen: '2026-12-17T02:25:42Z'
 status: pending_filter
 sources:
 - hackernews
@@ -31,6 +31,13 @@ sightings:
   metrics:
     points: 97
     comments: 26
+  kind: news
+- source: hackernews
+  url: https://axiommath.ai/research/verifying-openssl/
+  seen_at: '2026-12-17T02:25:42Z'
+  metrics:
+    points: 8
+    comments: 3
   kind: news
 ---
 

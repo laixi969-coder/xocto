@@ -36,8 +36,8 @@ url: https://mark.q1z.org
 canonical_url: https://mark.q1z.org
 summary: Dropping SynthID from 188/192 to 0/192 without changing visible text
 first_seen: '2026-08-27T17:33:24Z'
-last_seen: '2026-12-10T10:25:40Z'
-status: watching
+last_seen: '2026-12-17T02:26:13Z'
+status: pending_filter
 sources:
 - hackernews
 - marketfeeds
@@ -509,6 +509,11 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMipgFBVV95cUxPQkZBOFh2OHVjbUxZSWdweEt1ZjBNR01uSlllZnZ3ZVhESkFaUENaNU41ME9iWC1MVjBSWHpScGhTZ2RBQm1Gajd6VzRZTUVZWDAzSXJiUVRqeTV5aG5ublhzMjFycERyYlN1NEpQWV9WT0RzakpDaVRGYTVFOTRGT2FNVG5VV2N2MUdNV0h1ekZETU9OS1BnYlJtV2pETGtGYTdDbU9B?oc=5
   seen_at: '2026-12-10T10:25:40Z'
+  metrics: {}
+  kind: news
+- source: officialfeeds
+  url: https://vercel.com/blog/mark-mildenberger-joins-vercel-as-chief-legal-officer
+  seen_at: '2026-12-17T02:26:13Z'
   metrics: {}
   kind: news
 ---

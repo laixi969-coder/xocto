@@ -39,18 +39,18 @@ canonical_url: https://keystone.armstr.ng
 summary: 'A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event
   descriptions and third-party camera detections with local models.'
 first_seen: '2026-12-03T21:33:32Z'
-last_seen: '2026-12-16T09:51:35Z'
+last_seen: '2026-12-17T02:25:47Z'
 status: queued
 sources:
 - github
 sightings:
 - source: github
   url: https://keystone.armstr.ng
-  seen_at: '2026-12-16T09:51:35Z'
+  seen_at: '2026-12-17T02:25:47Z'
   metrics:
-    stars: 1566
+    stars: 1575
     forks: 177
-    open_issues: 56
+    open_issues: 55
   kind: product
 ---
 

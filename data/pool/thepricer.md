@@ -20,17 +20,17 @@ url: https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/
 canonical_url: https://thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it
 summary: AI was cheap until we couldn't work without it
 first_seen: '2026-12-16T09:51:31Z'
-last_seen: '2026-12-16T09:51:31Z'
-status: rejected
+last_seen: '2026-12-17T02:25:42Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/
-  seen_at: '2026-12-16T09:51:31Z'
+  seen_at: '2026-12-17T02:25:42Z'
   metrics:
-    points: 243
-    comments: 279
+    points: 387
+    comments: 438
   kind: news
 ---
 

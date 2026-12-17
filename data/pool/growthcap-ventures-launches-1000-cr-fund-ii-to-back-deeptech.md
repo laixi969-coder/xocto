@@ -1,0 +1,41 @@
+---
+slug: growthcap-ventures-launches-1000-cr-fund-ii-to-back-deeptech
+name: GrowthCap Ventures launches ₹1,000 Cr Fund II to back deeptech, AI and fintech startups
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZXRFOW5uSnBiTkZXa0hHUkNGU3NxcWhaS05KTTZpaGEwLVJSMGNfWllja1dPa0QyWmZtUXpYYVhWSVU5emtfTEF3LWRDNzlBOHVTcjdONHFOM3VGazJwQVR0TWtjTjNjQnZQMmF0QnozZDhFVEhLcmJNaUQzU1dyYUt2bDNjZksyS0JpVk5sME9XMkVpdjFveWg4QTNYbnRuT2lWakVzb09jRk0tNmtvZ1ZKcncxN1Nkcl9EV2VmZkVvODlkRmh2dzFaNkdBMFRueWVKRXkzZ0xIRUhBSEFXZnprRdIB6AFBVV95cUxPN0xVekV2VmpkbGVCZ3FqMW9NcGdqVm5CVkJTVUtnV1NEaGhZenFONlJEV1BuenNlTnM3TG5tZjBrZjZMUXhSZDNEQ3BqZDdabEQ1aGM3bTZPTWVZcFZBVDVQS0gyd3htU2xtYmZVTUFjMGpKM2dUQkl1RjlaSC12bld5RFNVOTg5YzEtc3ltUzBGNGVfOUZfWU9fNGZkVDRMcW0xTldxUTdrUm94ODNXQ0U4dXVoUkg3TzlIZ1NBamN1N1FTV0tYdHBvSndqRnUteEJDeWV3dGtEMndNbmlwMGNXREVEeGNI?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZXRFOW5uSnBiTkZXa0hHUkNGU3NxcWhaS05KTTZpaGEwLVJSMGNfWllja1dPa0QyWmZtUXpYYVhWSVU5emtfTEF3LWRDNzlBOHVTcjdONHFOM3VGazJwQVR0TWtjTjNjQnZQMmF0QnozZDhFVEhLcmJNaUQzU1dyYUt2bDNjZksyS0JpVk5sME9XMkVpdjFveWg4QTNYbnRuT2lWakVzb09jRk0tNmtvZ1ZKcncxN1Nkcl9EV2VmZkVvODlkRmh2dzFaNkdBMFRueWVKRXkzZ0xIRUhBSEFXZnprRdIB6AFBVV95cUxPN0xVekV2VmpkbGVCZ3FqMW9NcGdqVm5CVkJTVUtnV1NEaGhZenFONlJEV1BuenNlTnM3TG5tZjBrZjZMUXhSZDNEQ3BqZDdabEQ1aGM3bTZPTWVZcFZBVDVQS0gyd3htU2xtYmZVTUFjMGpKM2dUQkl1RjlaSC12bld5RFNVOTg5YzEtc3ltUzBGNGVfOUZfWU9fNGZkVDRMcW0xTldxUTdrUm94ODNXQ0U4dXVoUkg3TzlIZ1NBamN1N1FTV0tYdHBvSndqRnUteEJDeWV3dGtEMndNbmlwMGNXREVEeGNI?oc=5
+summary: GrowthCap Ventures launches ₹1,000 Cr Fund II to back deeptech, AI and fintech startups ET Entrepreneur
+first_seen: '2026-12-17T02:26:21Z'
+last_seen: '2026-12-17T02:26:21Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZXRFOW5uSnBiTkZXa0hHUkNGU3NxcWhaS05KTTZpaGEwLVJSMGNfWllja1dPa0QyWmZtUXpYYVhWSVU5emtfTEF3LWRDNzlBOHVTcjdONHFOM3VGazJwQVR0TWtjTjNjQnZQMmF0QnozZDhFVEhLcmJNaUQzU1dyYUt2bDNjZksyS0JpVk5sME9XMkVpdjFveWg4QTNYbnRuT2lWakVzb09jRk0tNmtvZ1ZKcncxN1Nkcl9EV2VmZkVvODlkRmh2dzFaNkdBMFRueWVKRXkzZ0xIRUhBSEFXZnprRdIB6AFBVV95cUxPN0xVekV2VmpkbGVCZ3FqMW9NcGdqVm5CVkJTVUtnV1NEaGhZenFONlJEV1BuenNlTnM3TG5tZjBrZjZMUXhSZDNEQ3BqZDdabEQ1aGM3bTZPTWVZcFZBVDVQS0gyd3htU2xtYmZVTUFjMGpKM2dUQkl1RjlaSC12bld5RFNVOTg5YzEtc3ltUzBGNGVfOUZfWU9fNGZkVDRMcW0xTldxUTdrUm94ODNXQ0U4dXVoUkg3TzlIZ1NBamN1N1FTV0tYdHBvSndqRnUteEJDeWV3dGtEMndNbmlwMGNXREVEeGNI?oc=5
+  seen_at: '2026-12-17T02:26:21Z'
+  metrics: {}
+  kind: news
+---
+
+# GrowthCap Ventures launches ₹1,000 Cr Fund II to back deeptech, AI and fintech startups
+
+GrowthCap Ventures launches ₹1,000 Cr Fund II to back deeptech, AI and fintech startups ET Entrepreneur
+
+## 笔记
+
+

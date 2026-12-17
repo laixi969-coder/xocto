@@ -33,16 +33,16 @@ canonical_url: https://bimproxy.com
 summary: 'Open source Revit MCP server: connect Claude and other AI assistants to Autodesk Revit to read,
   model and document your BIM model. Anonymization on by default. Free (Apache-2.0).'
 first_seen: '2026-12-15T16:02:26Z'
-last_seen: '2026-12-16T09:51:35Z'
+last_seen: '2026-12-17T02:25:47Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://bimproxy.com
-  seen_at: '2026-12-16T09:51:35Z'
+  seen_at: '2026-12-17T02:25:47Z'
   metrics:
-    stars: 97
+    stars: 98
     forks: 0
     open_issues: 0
   kind: product

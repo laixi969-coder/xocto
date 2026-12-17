@@ -31,16 +31,16 @@ canonical_url: https://claude-jailbreak.online
 summary: A responsible educational guide to Claude, Claude Skills, agent skills, AI jailbreaks, prompt
   injection, LLM security, red teaming, and safer AI use.
 first_seen: '2026-12-10T10:24:57Z'
-last_seen: '2026-12-16T09:51:35Z'
+last_seen: '2026-12-17T02:25:47Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://claude-jailbreak.online
-  seen_at: '2026-12-16T09:51:35Z'
+  seen_at: '2026-12-17T02:25:47Z'
   metrics:
-    stars: 61
+    stars: 77
     forks: 1
     open_issues: 1
   kind: product

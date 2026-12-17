@@ -43,16 +43,16 @@ summary: 'AI presentation generator for agents: designs the whole deck as images
   every slide as editable HTML and native PPTX. Also 3:4 Xiaohongshu carousels. 先出整套设计稿，再变成能改字的 PPT。Web
   app: slide.oiloil.org'
 first_seen: '2026-12-07T03:31:14Z'
-last_seen: '2026-12-16T09:51:35Z'
+last_seen: '2026-12-17T02:25:47Z'
 status: queued
 sources:
 - github
 sightings:
 - source: github
   url: https://slide.oiloil.org
-  seen_at: '2026-12-16T09:51:35Z'
+  seen_at: '2026-12-17T02:25:47Z'
   metrics:
-    stars: 341
+    stars: 342
     forks: 33
     open_issues: 4
   kind: product

@@ -20,16 +20,16 @@ url: https://github.com/ocelotlang/ocelot
 canonical_url: https://github.com/ocelotlang/ocelot
 summary: Compiled programming language for modelling programs with FSP
 first_seen: '2026-12-16T09:51:31Z'
-last_seen: '2026-12-16T09:51:31Z'
+last_seen: '2026-12-17T02:25:42Z'
 status: rejected
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://github.com/ocelotlang/ocelot
-  seen_at: '2026-12-16T09:51:31Z'
+  seen_at: '2026-12-17T02:25:42Z'
   metrics:
-    points: 13
+    points: 14
     comments: 0
   kind: product
 ---

@@ -28,17 +28,17 @@ url: https://github.com/Tibab222/cvMaker
 canonical_url: https://github.com/Tibab222/cvMaker
 summary: a local-first job search app that works with Claude (MCP)
 first_seen: '2026-12-15T16:02:15Z'
-last_seen: '2026-12-16T09:51:31Z'
+last_seen: '2026-12-17T02:25:42Z'
 status: watching
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://github.com/Tibab222/cvMaker
-  seen_at: '2026-12-16T09:51:31Z'
+  seen_at: '2026-12-17T02:25:42Z'
   metrics:
     points: 6
-    comments: 0
+    comments: 3
   kind: product
 ---
 

@@ -20,17 +20,17 @@ url: https://news.ycombinator.com/item?id=50905886
 canonical_url: https://news.ycombinator.com/item?id=50905886
 summary: Putting the E back in EC2
 first_seen: '2026-12-16T09:51:31Z'
-last_seen: '2026-12-16T09:51:31Z'
+last_seen: '2026-12-17T02:25:42Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://news.ycombinator.com/item?id=50905886
-  seen_at: '2026-12-16T09:51:31Z'
+  seen_at: '2026-12-17T02:25:42Z'
   metrics:
-    points: 122
-    comments: 55
+    points: 128
+    comments: 62
   kind: product
 ---
 

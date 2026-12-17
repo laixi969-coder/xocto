@@ -28,11 +28,12 @@ url: https://covenant-common.github.io/covenant-docs/
 canonical_url: https://covenant-common.github.io/covenant-docs
 summary: signed agreements for AI agents
 first_seen: '2026-10-28T01:22:30Z'
-last_seen: '2026-12-13T09:41:33Z'
-status: watching
+last_seen: '2026-12-17T02:26:13Z'
+status: pending_filter
 sources:
 - hackernews
 - newssearch
+- officialfeeds
 sightings:
 - source: hackernews
   url: https://covenant-common.github.io/covenant-docs/
@@ -56,6 +57,11 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMisgFBVV95cUxOd1FlOWVjQzljcS1EZkpMR3k5ZEhTc0NrWlFESzhreFlYRFQzQTdvWHV5NERQYjVqamk2QkRGVXNqelVhQVpmX1lhQVRDV19zaWlFUlR0eTZTRWZSTFFvSHU1RkJJckVJS2dyS0x3amY0WnBybjktQTlkdGtNeEtPVmtEbnNGY3Q2Z18xalAyc2dVd2xkUmdfbjM3alUzcWRpZmxkeGR2dkpuMDQ1THB1OTRn0gG3AUFVX3lxTE5NZEpJMUEtbWdTRFE5ei1GYloyQXE0a2ZkenhWeC1ldEhPelcwTFlWcnJKNFUzd3lzX3ZmLUhVYUVQOVlfOUp6S0toS00zMkNMeTBIM01fR2h1TzBVRllnYkJJazlBNGRHRldrUldfVGdEc2hHX1c1VHU1Y3ByenFJTm91LWdKc3BnUlFJTDVNS1NtUURJdFI0c2ZhR0ZhT05NaTFPbWxreFVfbFVGUDVKamJvaHc4bw?oc=5
   seen_at: '2026-12-13T09:41:33Z'
+  metrics: {}
+  kind: news
+- source: officialfeeds
+  url: https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents
+  seen_at: '2026-12-17T02:26:13Z'
   metrics: {}
   kind: news
 ---

@@ -20,16 +20,16 @@ url: https://github.com/LightningTruss/Uncensored-AI-Generation
 canonical_url: https://github.com/LightningTruss/Uncensored-AI-Generation
 summary: AI tool for generating uncensored images and videos! Get For Free - https://top-nsfw-ai.pages.dev/
 first_seen: '2026-12-11T11:34:52Z'
-last_seen: '2026-12-16T09:51:35Z'
+last_seen: '2026-12-17T02:25:47Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/LightningTruss/Uncensored-AI-Generation
-  seen_at: '2026-12-16T09:51:35Z'
+  seen_at: '2026-12-17T02:25:47Z'
   metrics:
-    stars: 198
+    stars: 200
     forks: 0
     open_issues: 0
   kind: product

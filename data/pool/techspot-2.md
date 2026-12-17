@@ -20,7 +20,7 @@ url: https://www.techspot.com/news/114171-nikon-photography-contest-winner-loses
 canonical_url: https://techspot.com/news/114171-nikon-photography-contest-winner-loses-title-after-scientists.html
 summary: Nikon photography contest winner loses title after scientists spot signs of AI
 first_seen: '2026-10-26T00:24:18Z'
-last_seen: '2026-11-14T02:27:33Z'
+last_seen: '2026-12-17T02:25:42Z'
 status: pending_filter
 sources:
 - hackernews
@@ -38,6 +38,13 @@ sightings:
   metrics:
     points: 89
     comments: 28
+  kind: news
+- source: hackernews
+  url: https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html
+  seen_at: '2026-12-17T02:25:42Z'
+  metrics:
+    points: 198
+    comments: 189
   kind: news
 ---
 

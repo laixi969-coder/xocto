@@ -33,17 +33,17 @@ canonical_url: https://github.com/aels/redcat
 summary: Hypothesis-driven red-team plugin for AI agents, with deterministic routing, evidence gates,
   and a curated security-skill library. For authorized security testing only.
 first_seen: '2026-12-06T03:16:02Z'
-last_seen: '2026-12-16T09:51:35Z'
+last_seen: '2026-12-17T02:25:47Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/aels/redcat
-  seen_at: '2026-12-16T09:51:35Z'
+  seen_at: '2026-12-17T02:25:47Z'
   metrics:
-    stars: 264
-    forks: 75
+    stars: 308
+    forks: 89
     open_issues: 1
   kind: product
 ---

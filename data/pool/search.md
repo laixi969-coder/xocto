@@ -20,8 +20,8 @@ url: https://search.my-yacy-node.org/
 canonical_url: https://search.my-yacy-node.org
 summary: Peer-to-peer web search over the YaCy network
 first_seen: '2026-10-09T01:02:09Z'
-last_seen: '2026-12-13T09:40:51Z'
-status: rejected
+last_seen: '2026-12-17T02:26:14Z'
+status: pending_filter
 sources:
 - hackernews
 - newssearch
@@ -440,6 +440,21 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMinwFBVV95cUxOMGZiNzRYVmtwRXlUeHJvc19hbWlNblh3THRYYnY4cXFFQTFiWUJCLTEyRllWa00wU2RsOUJ0ZHdPUkFfTUhSTTdQNDVDRTd2MUt5WnFCOXJGUHJjSGxLZDVXV1oycEEtWkFmMm9xX0QzY01KNkFuWEhWcUw4MzBZS0hVYlVxQk5HVzhZWXhsRF9yVG01blFxU2d6RFk4dWM?oc=5
   seen_at: '2026-12-12T11:52:56Z'
+  metrics: {}
+  kind: news
+- source: marketfeeds
+  url: https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/
+  seen_at: '2026-12-17T02:26:14Z'
+  metrics: {}
+  kind: news
+- source: marketfeeds
+  url: https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc
+  seen_at: '2026-12-17T02:26:14Z'
+  metrics: {}
+  kind: news
+- source: marketfeeds
+  url: https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/
+  seen_at: '2026-12-17T02:26:14Z'
   metrics: {}
   kind: news
 ---

@@ -20,17 +20,17 @@ url: https://sparkyniner.github.io/undertone/
 canonical_url: https://sparkyniner.github.io/undertone
 summary: Offline encrypted messaging using near-ultrasonic sound
 first_seen: '2026-12-16T09:51:31Z'
-last_seen: '2026-12-16T09:51:31Z'
+last_seen: '2026-12-17T02:25:42Z'
 status: rejected
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://sparkyniner.github.io/undertone/
-  seen_at: '2026-12-16T09:51:31Z'
+  seen_at: '2026-12-17T02:25:42Z'
   metrics:
-    points: 52
-    comments: 13
+    points: 121
+    comments: 30
   kind: product
 ---
 

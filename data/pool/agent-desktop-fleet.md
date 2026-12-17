@@ -21,16 +21,16 @@ canonical_url: https://github.com/CodeGeek04/agent-desktop-fleet
 summary: 'Run many lightweight sandboxed Linux desktops for AI agents on your own computer: microVMs,
   MCP tools and a live console'
 first_seen: '2026-11-30T03:27:21Z'
-last_seen: '2026-12-16T09:51:35Z'
+last_seen: '2026-12-17T02:25:47Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/CodeGeek04/agent-desktop-fleet
-  seen_at: '2026-12-16T09:51:35Z'
+  seen_at: '2026-12-17T02:25:47Z'
   metrics:
-    stars: 273
+    stars: 277
     forks: 26
     open_issues: 1
   kind: product

@@ -31,17 +31,17 @@ summary: 'The fully local, free and open source alternative to OpenAI Skydive: a
   points and clicks, listens, VoxCPM or a local voice talks back and language model answers. Use all four
   parts or only the clicker.'
 first_seen: '2026-12-16T09:51:35Z'
-last_seen: '2026-12-16T09:51:35Z'
+last_seen: '2026-12-17T02:25:47Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://localdive.mertkayacs.com
-  seen_at: '2026-12-16T09:51:35Z'
+  seen_at: '2026-12-17T02:25:47Z'
   metrics:
-    stars: 240
-    forks: 36
+    stars: 321
+    forks: 50
     open_issues: 51
   kind: product
 ---

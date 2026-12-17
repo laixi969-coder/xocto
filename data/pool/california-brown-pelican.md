@@ -22,14 +22,19 @@ summary: "California Brown Pelican, in San Mateo County, CA, US  The  Pacifica P
   \ start of June after a crack in the concrete walkway made access to the pier unsafe. \n It has since\
   \ been entirely taken over by pelicans! \n    \n    \n         Tags:  wildlife"
 first_seen: '2026-09-12T21:16:09Z'
-last_seen: '2026-09-13T00:01:15Z'
-status: rejected
+last_seen: '2026-12-17T02:26:14Z'
+status: pending_filter
 sources:
 - marketfeeds
 sightings:
 - source: marketfeeds
   url: https://simonwillison.net/2026/Sep/12/sighting-399708714/
   seen_at: '2026-09-13T00:01:15Z'
+  metrics: {}
+  kind: news
+- source: marketfeeds
+  url: https://simonwillison.net/2026/Dec/16/sighting-420517649/
+  seen_at: '2026-12-17T02:26:14Z'
   metrics: {}
   kind: news
 ---

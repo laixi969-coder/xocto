@@ -33,16 +33,16 @@ url: https://github.com/palash-alt/youtube-ai-video-editing-system
 canonical_url: https://github.com/palash-alt/youtube-ai-video-editing-system
 summary: Shape raw footage into polished stories with an AI-driven visual workflow
 first_seen: '2026-12-05T03:39:33Z'
-last_seen: '2026-12-16T09:51:35Z'
+last_seen: '2026-12-17T02:25:47Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/palash-alt/youtube-ai-video-editing-system
-  seen_at: '2026-12-16T09:51:35Z'
+  seen_at: '2026-12-17T02:25:47Z'
   metrics:
-    stars: 123
+    stars: 122
     forks: 0
     open_issues: 0
   kind: product

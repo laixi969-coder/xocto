@@ -20,17 +20,17 @@ url: https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls
 canonical_url: https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt
 summary: AI attack tools are making margin calls on tech debt
 first_seen: '2026-12-16T09:51:31Z'
-last_seen: '2026-12-16T09:51:31Z'
-status: rejected
+last_seen: '2026-12-17T02:25:42Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/
-  seen_at: '2026-12-16T09:51:31Z'
+  seen_at: '2026-12-17T02:25:42Z'
   metrics:
-    points: 216
-    comments: 138
+    points: 500
+    comments: 288
   kind: news
 ---
 

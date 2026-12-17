@@ -21,16 +21,16 @@ canonical_url: https://gemini-jailbreak.online
 summary: A responsible educational guide to Gemini, the Gemini API, Google AI Studio, AI jailbreaks, prompt
   injection, LLM security, red teaming, and safer AI use.
 first_seen: '2026-12-10T10:24:57Z'
-last_seen: '2026-12-13T09:40:55Z'
+last_seen: '2026-12-17T02:25:47Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://gemini-jailbreak.online
-  seen_at: '2026-12-13T09:40:55Z'
+  seen_at: '2026-12-17T02:25:47Z'
   metrics:
-    stars: 42
+    stars: 41
     forks: 0
     open_issues: 0
   kind: product

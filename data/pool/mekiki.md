@@ -34,16 +34,16 @@ canonical_url: https://github.com/sahenjp/mekiki
 summary: Read-only OSS discovery, comparison, inspection, and anti-slopsquatting verification MCP server,
   CLI, and Agent Skill
 first_seen: '2026-12-09T06:46:25Z'
-last_seen: '2026-12-16T09:51:35Z'
+last_seen: '2026-12-17T02:25:47Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/sahenjp/mekiki
-  seen_at: '2026-12-16T09:51:35Z'
+  seen_at: '2026-12-17T02:25:47Z'
   metrics:
-    stars: 144
+    stars: 145
     forks: 5
     open_issues: 0
   kind: product

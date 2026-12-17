@@ -35,17 +35,17 @@ summary: Calibrated paper acceptance probability & positioning for top AI confer
   ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and
   Codex/Claude/Gemini Agent Skill.
 first_seen: '2026-12-14T10:01:34Z'
-last_seen: '2026-12-16T09:51:35Z'
+last_seen: '2026-12-17T02:25:47Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/mikutyan4/P-Accept
-  seen_at: '2026-12-16T09:51:35Z'
+  seen_at: '2026-12-17T02:25:47Z'
   metrics:
-    stars: 1209
-    forks: 79
+    stars: 1245
+    forks: 81
     open_issues: 17
   kind: product
 ---

@@ -30,17 +30,17 @@ url: https://github.com/yazinsai/localgpt
 canonical_url: https://github.com/yazinsai/localgpt
 summary: a ChatGPT-style iOS/Android app for your own LLM server
 first_seen: '2026-12-16T09:51:31Z'
-last_seen: '2026-12-16T09:51:31Z'
+last_seen: '2026-12-17T02:25:42Z'
 status: watching
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://github.com/yazinsai/localgpt
-  seen_at: '2026-12-16T09:51:31Z'
+  seen_at: '2026-12-17T02:25:42Z'
   metrics:
-    points: 12
-    comments: 0
+    points: 36
+    comments: 12
   kind: product
 ---
 

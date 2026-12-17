@@ -43,8 +43,8 @@ url: https://muse.ai/
 canonical_url: https://muse.ai
 summary: Your personal AI agent that gets things done
 first_seen: '2026-09-10T05:13:24Z'
-last_seen: '2026-12-16T09:52:14Z'
-status: queued
+last_seen: '2026-12-17T02:26:21Z'
+status: pending_filter
 sources:
 - producthunt
 - marketfeeds
@@ -784,6 +784,36 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMi8wFBVV95cUxPSjMzaU1pVVhibFdYWUo2elNKSVotMGZvOWNuUmpfLUdGdEVJY2hrbl9TUWR4a0E2ZS16Y2lSc3V5Zkx1V0Q4N29FZXNVdVJ1TjdfdjBYbjJMZEJqWUZlRWNjMktiM0lDYm5lYlVzN0tUb2M1ZDVteWxaWVJZNGtMOU1kNW5tN0szQ1ZuNko2R2pmbVJXajRDUFp2dVV6aWRpMVYtemxNQjk0dmZVQnV1VTJkVnA4ZEJFSi1SdkxtR2tTM181XzFtWWtlWmdxMm1QYmZGdkxTVXlmUUN0dlZ3UTloZXZUOF9wS016a24xR21KbknSAfgBQVVfeXFMT0FJZ3dULW0zeGs2TGhEa05UVVY2WFNPVlFPLWZXTGFlR2ZTSFZfcDVzUW5hRHNZa01VUnlxdWZYM1gzcGtWMFNnZklDYUxhbURJeFlaeEpvOVlKSW9XczZ1WWE2OF8xNFpvN1RGSC1KdnBYT2s1OUNTQy1iaE43LW5kVERPZklka1ZzMEhzd0dXcU9ERXo0ZUJpYXRKakZqNFp2SFV3a3JOQkwyY0hpc1JuejdlWWVCWnkyTURRcDluSTJfS1kzU3BZZzdzVTJIOG5uZnFXSmtsajlmSmtDNm10c3J6MGctS1I4ZDF1QVNxMVBBa0hnQVE?oc=5
   seen_at: '2026-12-16T09:52:14Z'
+  metrics: {}
+  kind: news
+- source: officialfeeds
+  url: https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/
+  seen_at: '2026-12-17T02:26:13Z'
+  metrics: {}
+  kind: news
+- source: marketfeeds
+  url: https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/
+  seen_at: '2026-12-17T02:26:14Z'
+  metrics: {}
+  kind: news
+- source: marketfeeds
+  url: https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/
+  seen_at: '2026-12-17T02:26:14Z'
+  metrics: {}
+  kind: news
+- source: marketfeeds
+  url: https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse
+  seen_at: '2026-12-17T02:26:14Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMilgFBVV95cUxNRGtjYlBKRFp4N1JTeElJellBLUhkNXM3bjNUMjJ1Y3dkdFBHZFo5R3IwS0p5TFMtYU9BdFlpTnpiOHRqb2xua09vbUl4WGtNNnVPNU5CeWVVWGs5ZEpyWXdMUU11b29JckhGNUhXQlZfWW16WVM1UzVVNlpOdk1rYU1VUDc2OTNJUDVGVmFwYnVVRVVaMFE?oc=5
+  seen_at: '2026-12-17T02:26:21Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMinwFBVV95cUxPTm9xa2lLU3hXVllNQmtaN0VFTmlLMzN2LUEyTjU0ZG5qWGxjbENEa3JiYWNodEE0bHMwOHA0OUVQbzlKVmpZRW51a2Q3ZUpYMlJITDdBMWI4Sjl4UDNPWXdjblZwTl9oMmFLRHIyWVByNUx1MzZjYkxOYzZmWEx4QUZXZU1fU3o5U0xHbFFhNERkeWEtZVp3NmEtb0JJRTA?oc=5
+  seen_at: '2026-12-17T02:26:21Z'
   metrics: {}
   kind: news
 ---

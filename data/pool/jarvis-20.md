@@ -22,16 +22,16 @@ summary: Futuristic voice-controlled AI desktop assistant for Windows. Speaks En
   Gemini + Grok AI, holographic HUD, live CPU/RAM gauges, real PC control, and a customizable UI with
   your own assets. Built with Python & PySide6.
 first_seen: '2026-12-14T10:01:34Z'
-last_seen: '2026-12-16T09:51:35Z'
+last_seen: '2026-12-17T02:25:47Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/Uganesh1/JARVIS-2.0
-  seen_at: '2026-12-16T09:51:35Z'
+  seen_at: '2026-12-17T02:25:47Z'
   metrics:
-    stars: 51
+    stars: 53
     forks: 11
     open_issues: 0
   kind: product
