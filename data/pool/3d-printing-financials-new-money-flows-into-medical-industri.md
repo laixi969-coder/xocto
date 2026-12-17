@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMipwFBVV95cUxNdktlRXJTemlm
 summary: '3D Printing Financials: New Money Flows Into Medical, Industrial and AI 3D 3DPrint.com'
 first_seen: '2026-09-01T13:00:03Z'
 last_seen: '2026-09-01T14:56:33Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -22,7 +22,7 @@ summary: Fed's Bowman says circular AI data center financing may threaten financ
   Fortune
 first_seen: '2026-12-17T02:26:21Z'
 last_seen: '2026-12-17T02:26:21Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSlNhSmk2UVdE
 summary: Tech Giants Fight Over AI Agent Access in 'Land Grab' War 조선일보
 first_seen: '2026-12-17T02:26:21Z'
 last_seen: '2026-12-17T02:26:21Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

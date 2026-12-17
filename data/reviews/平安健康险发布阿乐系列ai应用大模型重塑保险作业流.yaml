@@ -1,0 +1,44 @@
+- id: req-initial-平安健康险发布阿乐系列ai应用大模型重塑保险作业流-2026-12-17
+  project_slug: 平安健康险发布阿乐系列ai应用大模型重塑保险作业流
+  level: initial
+  reviewed_at: '2026-12-17T02:26:21Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决健康险核保与理赔人员处理保单和理赔材料的任务，痛点在于人工审核耗时易错；具体智能体动作未披露，属工作流推理。
+    evidence_ids:
+    - ev-dadaaa48b8898b92
+  - gate: consensus
+    status: insufficient
+    reason: 材料只有发布报道，没有客户采用、用户反馈或持续使用证据，无法判断核保理赔人员是否已接受该应用。
+    evidence_ids:
+    - ev-dadaaa48b8898b92
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、收费方式或买方；该应用由保险公司自用，但本材料未给出可核验的付费或采购路径。
+    evidence_ids:
+    - ev-dadaaa48b8898b92
+  - gate: truth
+    status: insufficient
+    reason: 应用能否确定性完成材料审核、人工确认边界如何，材料均未说明，需看产品文档或实测。
+    evidence_ids:
+    - ev-dadaaa48b8898b92
+  next_validation: 平安健康险官网或官方发布中关于“阿乐”系列AI应用的功能说明、适用作业环节与部署情况。
+  market: ''
+  job: 健康险核保或理赔人员在处理保单与理赔材料时，完成审核与作业流转。
+  job_en: Health insurance underwriters or claims staff process policy and claims materials to complete
+    review and workflow routing.
+  pain: 健康险核保与理赔涉及大量材料审核与信息核验，人工处理耗时且易出错；材料未给出具体痛点数据，此为工作流推理。
+  pain_en: Health insurance underwriting and claims involve large volumes of document review and information
+    checks, where manual processing is time-consuming and error-prone; the material gives no pain data,
+    so this is workflow inference.
+  current_alternative: 现有做法是核保与理赔人员人工审阅材料并逐项录入系统；材料未说明“阿乐”相较旧做法的具体差异。
+  current_alternative_en: The current approach has underwriting and claims staff manually review materials
+    and enter them into systems item by item; the material does not specify how 'Ale' differs from this.
+  usage_reason: 推断：若“阿乐”能自动提取理赔或保单材料中的关键信息并给出审核建议，可减少人工逐项录入与初筛的步骤，因此核保或理赔团队在处理大量案件时可能选择它；具体动作与结果尚未披露。
+  usage_reason_en: 'Inference: if ''Ale'' can automatically extract key information from claims or policy
+    materials and suggest review outcomes, it could reduce the step of manual item-by-item entry and initial
+    screening, so underwriting or claims teams may choose it when handling large case volumes; specific
+    actions and results are not disclosed.'

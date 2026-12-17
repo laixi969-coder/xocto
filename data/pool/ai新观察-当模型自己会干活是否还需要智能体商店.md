@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiigFBVV95cUxOS3dnMFFDbGRn
 summary: AI新观察|当模型自己会干活，是否还需要智能体商店？ huacheng.gz-cmc.com
 first_seen: '2026-12-17T02:26:21Z'
 last_seen: '2026-12-17T02:26:21Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

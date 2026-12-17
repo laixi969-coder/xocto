@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfMjY0T0U0WldL
 summary: AutoGen源码深度审计：多智能体编排机制与生产落地避坑指南 CSDN
 first_seen: '2026-12-17T02:26:21Z'
 last_seen: '2026-12-17T02:26:21Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

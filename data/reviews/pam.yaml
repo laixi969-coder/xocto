@@ -1,0 +1,41 @@
+- id: req-initial-pam-2026-12-17
+  project_slug: pam
+  level: initial
+  reviewed_at: '2026-12-17T02:25:42Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它解决什么需求、什么痛点尚无法从资料还原，仅知是原生 PHP 运行时。
+    evidence_ids:
+    - ev-d6ef6e8edd1e4ad1
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：价值关证据不足，社区讨论量也不足以说明采用或持续使用。
+    evidence_ids:
+    - ev-d6ef6e8edd1e4ad1
+  - gate: model
+    status: insufficient
+    reason: 未进入：价值关证据不足，资料也未说明开源项目的付费或维护模式。
+    evidence_ids:
+    - ev-d6ef6e8edd1e4ad1
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值关证据不足，无法核对交付是否确定发生及人工边界。
+    evidence_ids:
+    - ev-d6ef6e8edd1e4ad1
+  next_validation: 收集 Pam 仓库 README 与发布说明，确认其支持的平台、具体输入输出及与现有 PHP 运行时的差异。
+  market: ''
+  job: 候选资料未说明哪位开发者在什么情况下使用 Pam，也未说明它处理什么代码或材料、完成什么任务。
+  job_en: The candidate material does not state which developer uses Pam, in what situation, with what
+    code or materials, or to complete what task.
+  pain: 资料只称其为原生 PHP 运行时，未说明现有 PHP 部署或跨端运行中的具体痛点。
+  pain_en: The material only calls it a native PHP runtime and does not describe a specific pain in current
+    PHP deployment or cross-platform execution.
+  current_alternative: 资料未说明开发者当前使用什么运行时或部署方式，也未说明替代发生在哪一步。
+  current_alternative_en: The material does not explain which runtime or deployment method developers
+    currently use or which step is being replaced.
+  usage_reason: 无法判断开发者为何会选择 Pam：资料未给出相较现有运行时的具体动作、交付或可核对结果。
+  usage_reason_en: 'It is not possible to determine why developers would choose Pam: the material gives
+    no concrete action, deliverable, or checkable result compared with existing runtimes.'

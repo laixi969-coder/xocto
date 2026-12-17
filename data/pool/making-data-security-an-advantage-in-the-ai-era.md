@@ -34,7 +34,7 @@ summary: 'From accelerating analytics to training more capable models, artificia
   fundamental questions.'
 first_seen: '2026-12-17T02:26:14Z'
 last_seen: '2026-12-17T02:26:14Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

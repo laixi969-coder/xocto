@@ -22,7 +22,7 @@ summary: 'xkcd 3338: Internet Friends Today''s xkcd is beautiful, and worth spen
   a long one). Via Lobste.rs Tags: internet-history , xkcd , ai , generative-ai , llms'
 first_seen: '2026-12-17T02:26:14Z'
 last_seen: '2026-12-17T02:26:14Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

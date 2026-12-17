@@ -21,7 +21,7 @@ canonical_url: https://sifted.eu/articles/revolut-launches-credit-cards-in-the-u
 summary: ''
 first_seen: '2026-12-17T02:26:14Z'
 last_seen: '2026-12-17T02:26:14Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

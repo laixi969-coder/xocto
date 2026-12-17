@@ -1,0 +1,41 @@
+- id: req-initial-rendermate-2026-12-17
+  project_slug: rendermate
+  level: initial
+  reviewed_at: '2026-12-17T02:25:42Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决批量短视频制作中智能体生成后仍需人工剪辑渲染的断点，旧流程和痛点可还原。
+    evidence_ids:
+    - ev-0866e6e82f1a441e
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品定位描述，缺少用户反馈或客户案例证明团队已采用。
+    evidence_ids:
+    - ev-0866e6e82f1a441e
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、计费方式或付费客户，买方与收费路径尚不明确。
+    evidence_ids:
+    - ev-0866e6e82f1a441e
+  - gate: truth
+    status: insufficient
+    reason: 未说明渲染质量、失败处理与人工确认边界，交付确定性无法核对。
+    evidence_ids:
+    - ev-0866e6e82f1a441e
+  next_validation: 收集 Rendermate 官方文档或定价页，确认其智能体调用接口、计费方式与成片交付流程。
+  market: ''
+  job: 内容团队在批量生成短视频时，把素材交给智能体完成剪辑并输出成片。
+  job_en: Content teams hand footage to an agent for batch short-video editing and final output.
+  pain: 批量剪辑需要人工在剪辑软件里反复操作，智能体生成脚本后仍要人接手渲染，流程被切断。
+  pain_en: Batch editing requires repeated manual work in editing software, and after an agent writes
+    a script a person must still take over rendering, breaking the workflow.
+  current_alternative: 人工使用桌面剪辑软件逐条剪辑导出，或自行搭建脚本调用渲染工具。
+  current_alternative_en: People edit and export videos one by one in desktop editing software, or build
+    their own scripts to call rendering tools.
+  usage_reason: 推断：Rendermate 让智能体直接调用云端无头编辑与渲染，省去人工接手软件导出这一步，因此批量生产短视频的团队会在需要自动出片时选择它。
+  usage_reason_en: 'Inference: Rendermate lets agents directly call headless cloud editing and rendering,
+    removing the manual handoff to software export, so teams producing short videos in batches would choose
+    it when they need automated output.'

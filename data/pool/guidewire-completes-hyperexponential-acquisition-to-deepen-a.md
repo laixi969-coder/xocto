@@ -1,6 +1,6 @@
 ---
 slug: guidewire-completes-hyperexponential-acquisition-to-deepen-a
-name: Guidewire completes hyperexponential acquisition to deepen AI-led insurance software capabilities
+name: Guidewire
 builder: ''
 category: ''
 summary_zh: ''
@@ -22,7 +22,7 @@ summary: Guidewire completes hyperexponential acquisition to deepen AI-led insur
   kalkine.ca
 first_seen: '2026-12-17T02:26:21Z'
 last_seen: '2026-12-17T02:26:21Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -33,7 +33,7 @@ sightings:
   kind: news
 ---
 
-# Guidewire completes hyperexponential acquisition to deepen AI-led insurance software capabilities
+# Guidewire
 
 Guidewire completes hyperexponential acquisition to deepen AI-led insurance software capabilities kalkine.ca
 

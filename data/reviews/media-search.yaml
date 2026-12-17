@@ -1,0 +1,42 @@
+- id: req-initial-media-search-2026-12-17
+  project_slug: media-search
+  level: initial
+  reviewed_at: '2026-12-17T02:25:42Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决本地媒体难以用自然语言定位的问题，旧做法是手动翻找或云端上传，痛点具体。
+    evidence_ids:
+    - ev-8000012b211dd99f
+  - gate: consensus
+    status: insufficient
+    reason: 仅有约 10 分的社区讨论且无评论，缺少用户反馈与采用证据，共识尚未形成。
+    evidence_ids:
+    - ev-8000012b211dd99f
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价与付费路径，买方可能是个人用户或设备厂商，收费方式属推断。
+    evidence_ids:
+    - ev-8000012b211dd99f
+  - gate: truth
+    status: insufficient
+    reason: 离线语义搜索的准确率、索引耗时与支持的媒体类型缺少可复现实测，交付确定性尚未核验。
+    evidence_ids:
+    - ev-8000012b211dd99f
+  next_validation: 收集该仓库的 issue、discussion 或可复现实测记录，核验离线语义搜索的准确率、索引耗时与支持的媒体类型。
+  market: ''
+  job: 手机用户在相册或本地文件中查找某张照片或某段内容时，用自然语言描述来检索，最终拿到匹配的本地媒体条目。
+  job_en: Phone users searching a photo album or local files for a specific photo or clip describe it
+    in natural language and end up with the matching local media items.
+  pain: 本地媒体数量大，逐张翻看或依赖文件名、时间筛选难以定位，云端上传又涉及隐私与网络条件。
+  pain_en: Local media piles up, scrolling or filtering by filename and date rarely locates the item,
+    and cloud upload raises privacy and connectivity concerns.
+  current_alternative: 相册按时间或地点手动翻找、系统关键词搜索，或把文件上传到云端搜索服务。
+  current_alternative_en: Manually scrolling albums by date or place, system keyword search, or uploading
+    files to a cloud search service.
+  usage_reason: 推断：相较手动翻找或云端上传，它在设备本地直接对媒体做语义匹配，省去逐张浏览和上传步骤，因此在意隐私、常处离线环境或媒体量大的手机会优先试用。
+  usage_reason_en: 'Inference: compared with manual scrolling or cloud upload, it semantically matches
+    media directly on-device, skipping browsing and upload steps, so privacy-conscious, often-offline
+    or high-volume phone users would try it first.'

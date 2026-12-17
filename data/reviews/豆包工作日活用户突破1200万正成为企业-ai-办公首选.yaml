@@ -1,0 +1,42 @@
+- id: req-initial-豆包工作日活用户突破1200万正成为企业-ai-办公首选-2026-12-17
+  project_slug: 豆包工作日活用户突破1200万正成为企业-ai-办公首选
+  level: initial
+  reviewed_at: '2026-12-17T02:26:21Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决办公材料阅读、摘录和改写的耗时问题，旧做法是人工处理或复制到其他工具，需求结构成立。
+    evidence_ids:
+    - ev-59988c0a7a34b8d0
+  - gate: consensus
+    status: supported
+    reason: 工作日活跃用户突破1200万，说明办公时段已有规模使用，但报道未区分企业采购与个人使用。
+    evidence_ids:
+    - ev-59988c0a7a34b8d0
+  - gate: model
+    status: insufficient
+    reason: 报道未披露企业版定价、席位计费或采购方，钱从哪来无法确认。
+    evidence_ids:
+    - ev-59988c0a7a34b8d0
+  - gate: truth
+    status: insufficient
+    reason: 缺少留存、复购和交付准确率数据，无法判断用户是否长期留在工作流里。
+    evidence_ids:
+    - ev-59988c0a7a34b8d0
+  next_validation: 收集豆包企业版的官方定价页或客户案例，确认按席位还是按用量计费以及企业采购规模。
+  market: ''
+  job: 企业员工在工作日处理文档、表格和会议记录时，需要把材料交给助手完成摘要、改写或问答，再自行确认结果。
+  job_en: Employees handling documents, spreadsheets and meeting notes on workdays hand the material to
+    an assistant for summaries, rewrites or Q&A, then confirm the result themselves.
+  pain: 办公材料量大且格式杂，逐份阅读、摘录和改写占用大量时间，通用搜索又无法直接处理用户自己的文件。
+  pain_en: Office material is voluminous and varied in format, so reading, extracting and rewriting each
+    item takes time, and general search cannot work on the user's own files.
+  current_alternative: 人工阅读和摘录、办公软件自带的摘要功能，或把材料复制到其他聊天工具里处理。
+  current_alternative_en: Manual reading and extraction, built-in summary features in office software,
+    or pasting material into another chat tool.
+  usage_reason: 推断：相比人工逐份摘录，把文件直接交给助手即可得到摘要或改写稿，省掉通读和初稿这一步；工作日活跃突破1200万说明办公时段已有规模使用，但报道未给出留存或付费证据。
+  usage_reason_en: 'Inference: compared with manual extraction, handing over a file returns a summary
+    or rewrite and skips reading and drafting; weekday activity above 12 million shows scale in office
+    hours, though the report gives no retention or payment evidence.'

@@ -21,7 +21,7 @@ canonical_url: https://huggingface.co/blog/huggingface/hugging-face-memo-series-
 summary: ''
 first_seen: '2026-12-17T02:26:13Z'
 last_seen: '2026-12-17T02:26:13Z'
-status: pending_filter
+status: rejected
 sources:
 - officialfeeds
 sightings:

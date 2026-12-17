@@ -1,0 +1,42 @@
+- id: req-initial-clypy-teams-2026-12-17
+  project_slug: clypy-teams
+  level: initial
+  reviewed_at: '2026-12-17T02:25:42Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决团队重复咨询中各自维护快捷短语、跨设备不同步和答复口径不一致的痛点。
+    evidence_ids:
+    - ev-5818f069fc502200
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品发布说明，缺少用户评价或客户案例证明团队实际采用。
+    evidence_ids:
+    - ev-5818f069fc502200
+  - gate: model
+    status: insufficient
+    reason: 未披露定价或付费路径，买方可能是客服团队或企业，但尚无采购证据。
+    evidence_ids:
+    - ev-5818f069fc502200
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明 AI 是否参与回复生成或改写，也未提供可核验的交付结果。
+    evidence_ids:
+    - ev-5818f069fc502200
+  next_validation: 收集 Clypy Teams 官方定价页或客户案例，核验 AI 在回复生成中的实际作用与团队付费方式。
+  market: ''
+  job: 客服或销售团队成员在处理重复咨询时调用团队共享的保存回复，在不同设备上完成一致答复。
+  job_en: Customer support or sales team members invoke team-shared saved replies when handling repeated
+    inquiries, delivering consistent answers across devices.
+  pain: 重复咨询需要成员各自撰写或维护个人快捷短语，跨设备时难以同步，答复口径容易不一致。
+  pain_en: Repeated inquiries require members to write or maintain personal shortcuts, which are hard
+    to sync across devices and lead to inconsistent answers.
+  current_alternative: 团队目前用个人快捷短语、文档或聊天工具手动复制粘贴回复。
+  current_alternative_en: Teams currently use personal shortcuts, documents, or chat tools to manually
+    copy and paste replies.
+  usage_reason: 推断：Clypy Teams 把保存回复集中为团队共享资产并跨设备调用，减少成员各自维护和手动复制的步骤，因此多设备协作的客服团队可能选择它。
+  usage_reason_en: 'Inference: Clypy Teams centralizes saved replies as a shared team asset accessible
+    across devices, reducing individual maintenance and manual copying, so multi-device support teams
+    may choose it.'

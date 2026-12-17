@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiggFBVV95cUxOS3RQcnJJaEdG
 summary: 当AI“抢答”成为常态，“问答社区”还是知乎的好生意吗？ 新浪网
 first_seen: '2026-09-01T11:31:26Z'
 last_seen: '2026-09-01T14:56:33Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

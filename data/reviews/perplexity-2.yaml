@@ -89,3 +89,51 @@
     capability into its Agent API so agents can call the browser directly for web tasks, removing the
     step of building and maintaining browser automation, which is why developers in agent scenarios needing
     web operation would choose it.'
+- id: req-initial-perplexity-2-2026-12-17
+  project_slug: perplexity-2
+  level: initial
+  reviewed_at: '2026-12-17T02:25:42Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决查证事实时逐页搜索、摘录和核对来源的负担，并让代理获得网页浏览与提取能力；旧做法是搜索引擎加人工摘录或自建爬虫，痛点具体。
+    evidence_ids:
+    - ev-8c6da3b7325984cb
+    - ev-b1faac39411770b4
+    - ev-502c27f55a1a21fa
+  - gate: consensus
+    status: insufficient
+    reason: 社区讨论有 98 分、58 条评论，说明发布受到关注，但未提供采用规模或持续使用数据，关注不等于共识。
+    evidence_ids:
+    - ev-b1faac39411770b4
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露 Agent API 浏览能力的定价、计费单位或付费客户，买方与收入路径无法核验；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-b1faac39411770b4
+    - ev-071adebb0cd9c75a
+  - gate: truth
+    status: insufficient
+    reason: 网页浏览与信息提取的准确性、失败处理和人工确认边界未在材料中说明，交付确定性尚无法核对。
+    evidence_ids:
+    - ev-b1faac39411770b4
+    - ev-8c6da3b7325984cb
+  next_validation: 收集 Perplexity Agent API 浏览器能力的官方定价页与文档，确认计费方式、调用限制及网页提取的失败处理说明。
+  market: ''
+  job: 研究、咨询或采购人员在需要快速查证事实、比较公开信息时，向 Perplexity 提问，获取带来源引用的答案；开发者则在构建代理时调用其浏览器能力完成网页浏览与信息提取。
+  job_en: Researchers, consultants or procurement staff ask Perplexity to verify facts and compare public
+    information and receive cited answers; developers call its browser capability so their agents can
+    browse and extract web information.
+  pain: 人工逐页搜索、打开链接、摘录并核对来源耗时且易漏；代理要访问网页还需自行搭建浏览与提取链路。
+  pain_en: Manually searching page by page, opening links, excerpting and checking sources is slow and
+    error-prone; agents that need web access must build their own browsing and extraction pipeline.
+  current_alternative: 传统搜索引擎加人工打开多个标签页摘录，或开发者自行用爬虫与浏览器自动化工具拼接网页访问能力。
+  current_alternative_en: Traditional search engines plus manually opening multiple tabs to excerpt, or
+    developers stitching together crawlers and browser automation tools for web access.
+  usage_reason: 相较逐页搜索摘录，Perplexity 直接返回带引用的答案，减少打开和比对来源的步骤；Agent API 的浏览器能力让开发者无需自建浏览链路即可让代理访问网页。这是基于产品能力的推断，公开材料未提供用户留存或付费证据。
+  usage_reason_en: Compared with page-by-page search and excerpting, Perplexity returns cited answers
+    directly, cutting the steps of opening and comparing sources; the Agent API browser capability lets
+    developers give agents web access without building a browsing pipeline. This is inferred from product
+    capability; public materials show no retention or payment evidence.

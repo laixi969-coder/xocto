@@ -21,7 +21,7 @@ canonical_url: https://dev.meta.ai/models/muse-ember
 summary: ''
 first_seen: '2026-12-17T02:25:42Z'
 last_seen: '2026-12-17T02:25:42Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

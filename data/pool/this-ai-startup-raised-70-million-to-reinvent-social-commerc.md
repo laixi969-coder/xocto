@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMimAFBVV95cUxPT2tvOS1pbzJG
 summary: This AI Startup Raised $70 Million to Reinvent Social Commerce. Not Everyone Is Convinced Inc.com
 first_seen: '2026-12-17T02:26:21Z'
 last_seen: '2026-12-17T02:26:21Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

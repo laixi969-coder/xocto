@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiZEFVX3lxTE1QUGVNOG4tTEpo
 summary: NHN KCP Launches 'AI Startup Coaching' to Help Users Prepare for Business 아시아경제
 first_seen: '2026-12-17T02:26:21Z'
 last_seen: '2026-12-17T02:26:21Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

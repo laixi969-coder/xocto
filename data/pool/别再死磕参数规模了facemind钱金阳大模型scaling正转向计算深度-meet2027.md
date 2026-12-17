@@ -21,7 +21,7 @@ canonical_url: https://qbitai.com/2026/12/517503.html
 summary: 重塑算力分配
 first_seen: '2026-12-17T02:26:14Z'
 last_seen: '2026-12-17T02:26:14Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

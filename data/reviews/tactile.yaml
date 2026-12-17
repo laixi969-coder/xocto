@@ -1,0 +1,44 @@
+- id: req-initial-tactile-2026-12-17
+  project_slug: tactile
+  level: initial
+  reviewed_at: '2026-12-17T02:25:42Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决地形与水文教学中水流难以直观观察的问题，但材料只有一句描述，无法确认交互方式、交付物和是否涉及 AI。
+    evidence_ids:
+    - ev-d1cf180978d22ecf
+  - gate: consensus
+    status: insufficient
+    reason: 社区讨论有 72 分和 12 条评论，只能说明关注度，不能证明教师或展陈方已采用。
+    evidence_ids:
+    - ev-d1cf180978d22ecf
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、买方或收费方式；教育采购与展陈项目可能是付费方，但这是推断。
+    evidence_ids:
+    - ev-d1cf180978d22ecf
+  - gate: truth
+    status: insufficient
+    reason: 无法确认地图是否由 AI 生成、水流是否可模拟，以及产品能否稳定交付给课堂或展陈使用。
+    evidence_ids:
+    - ev-d1cf180978d22ecf
+  next_validation: 收集 tactile.earth/cloudburst 的产品说明或演示视频，确认交互方式、是否使用 AI 生成地形或模拟水流，以及是否有学校或展陈客户案例。
+  market: ''
+  job: 地理教师或科普作者在讲解地形与水文时，用可倒水的浮雕地图演示水流路径，帮助学生理解地形对水流的影响。
+  job_en: Geography teachers or science communicators use a pour-over relief map to demonstrate water
+    flow paths and help students understand how landforms shape water.
+  pain: 静态等高线图和平面地图难以让学生直观看到水流如何随地形变化，教师常需口头描述或借助视频，学生缺少可动手观察的环节。
+  pain_en: Static contour maps and flat maps make it hard for students to see how water follows terrain;
+    teachers often rely on verbal description or video, leaving students without a hands-on observation
+    step.
+  current_alternative: 教师通常使用纸质等高线图、地形模型、视频或普通沙盘演示，部分科普场景使用实体地形沙盘。
+  current_alternative_en: Teachers typically use paper contour maps, terrain models, videos, or ordinary
+    sand tables; some science exhibits use physical terrain sand tables.
+  usage_reason: 推断：如果 Cloudburst 能让学生直接倒水并即时看到水流沿地形变化，它把教师口头描述或播放视频的环节变成可动手观察，地理教师和科普展陈方可能因此选择它；但现有材料只有一句产品描述，尚不能确认交互与交付是否成立。
+  usage_reason_en: 'Inference: if Cloudburst lets students pour water and immediately see flow change
+    with terrain, it turns verbal explanation or video playback into hands-on observation, which could
+    lead geography teachers and science exhibitors to choose it; however, the material offers only a one-line
+    description, so the interaction and deliverable cannot yet be confirmed.'

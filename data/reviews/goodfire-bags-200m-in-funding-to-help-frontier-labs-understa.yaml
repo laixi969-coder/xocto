@@ -1,0 +1,44 @@
+- id: req-initial-goodfire-bags-200m-in-funding-to-help-frontier-labs-understa-2026-12-17
+  project_slug: goodfire-bags-200m-in-funding-to-help-frontier-labs-understa
+  level: initial
+  reviewed_at: '2026-12-17T02:26:21Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决模型发布前难以观察和解释内部行为的问题，痛点在于安全审查缺少可定位的原因，旧做法是内部研究或红队测试。
+    evidence_ids:
+    - ev-f5ad4d7278dad182
+  - gate: consensus
+    status: insufficient
+    reason: 仅有融资报道，未见实验室客户名单、采用规模或对分析结果的评价，强场景存在但共识证据不足。
+    evidence_ids:
+    - ev-f5ad4d7278dad182
+  - gate: model
+    status: insufficient
+    reason: 买方应为前沿模型实验室，但公开材料未披露定价、合同形式或是否按项目收费。
+    evidence_ids:
+    - ev-f5ad4d7278dad182
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明分析结果的可核对程度与人工确认边界，无法判断承诺能否确定性交付。
+    evidence_ids:
+    - ev-f5ad4d7278dad182
+  next_validation: Goodfire 官方产品页或技术文档，需说明模型行为分析的具体流程、交付物与计价方式。
+  market: ''
+  job: 前沿模型实验室的安全与对齐团队在模型发布前，需要检查模型在敏感场景下的行为，并解释模型为何产生某些输出，以便决定是否放行。
+  job_en: Before release, a frontier model lab's safety and alignment team must inspect model behavior
+    in sensitive scenarios and explain why the model produces certain outputs, in order to decide whether
+    to ship.
+  pain: 模型内部行为难以直接观察，团队只能靠外部测试猜测问题来源，定位和修复成本高；这是从模型可解释性工作性质推出的判断。
+  pain_en: Internal model behavior is hard to observe directly, so teams can only guess at causes through
+    external testing, making localization and fixes costly. This is inferred from the nature of interpretability
+    work.
+  current_alternative: 实验室通常依靠内部研究团队、开源可解释性工具或外部红队测试来排查模型行为问题。
+  current_alternative_en: Labs typically rely on internal research teams, open-source interpretability
+    tools, or external red-team testing to investigate model behavior issues.
+  usage_reason: 推断：若 Goodfire 能直接定位模型内部导致特定输出的部分，实验室可减少靠外部测试反复猜测的排查步骤，因此安全团队会在发布前审查时选择它；公开材料未说明其具体方法。
+  usage_reason_en: 'Inference: if Goodfire can directly locate the internal parts of a model that drive
+    specific outputs, labs can cut the trial-and-error of external testing, so safety teams would choose
+    it during pre-release review; public material does not describe its method.'

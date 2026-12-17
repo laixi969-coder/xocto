@@ -29,7 +29,7 @@ canonical_url: https://covenant-common.github.io/covenant-docs
 summary: signed agreements for AI agents
 first_seen: '2026-10-28T01:22:30Z'
 last_seen: '2026-12-17T02:26:13Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 - newssearch

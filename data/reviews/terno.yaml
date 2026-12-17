@@ -1,0 +1,43 @@
+- id: req-initial-terno-2026-12-17
+  project_slug: terno
+  level: initial
+  reviewed_at: '2026-12-17T02:25:42Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决邮件隐私与跨平台使用的问题，但材料只有一句描述，无法确认本地处理范围和是否涉及 AI。
+    evidence_ids:
+    - ev-bccd89ebdcd1f352
+  - gate: consensus
+    status: insufficient
+    reason: 社区讨论只有 6 分、0 条评论，没有采用或持续使用证据。
+    evidence_ids:
+    - ev-bccd89ebdcd1f352
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、买方或收费方式；个人用户或小团队可能是付费方，但这是推断。
+    evidence_ids:
+    - ev-bccd89ebdcd1f352
+  - gate: truth
+    status: insufficient
+    reason: 无法确认邮件是否真正本地存储、是否支持常见邮箱协议，以及产品能否稳定交付。
+    evidence_ids:
+    - ev-bccd89ebdcd1f352
+  next_validation: 查看 terno.app 的产品说明或定价页，确认本地存储方式、支持的邮箱协议、是否使用 AI 以及是否有用户评价。
+  market: ''
+  job: 注重隐私的个人用户或小团队在跨平台处理邮件时，用 Terno 在本地管理收件箱，减少邮件数据上传云端。
+  job_en: Privacy-conscious individuals or small teams use Terno to manage inboxes locally across platforms,
+    reducing email data uploaded to the cloud.
+  pain: 部分用户担心邮件内容被云端服务商读取或分析，同时希望在 Mac、Windows 和 Linux 上使用一致的邮件客户端。
+  pain_en: Some users worry about cloud providers reading or analyzing email content while wanting a consistent
+    email client across Mac, Windows, and Linux.
+  current_alternative: 用户通常使用系统自带邮件客户端、网页邮箱或 Thunderbird 等跨平台客户端，部分人使用本地邮件客户端。
+  current_alternative_en: Users typically rely on built-in mail clients, webmail, or cross-platform clients
+    such as Thunderbird; some use local email clients.
+  usage_reason: 推断：如果 Terno 能把邮件处理留在本地并覆盖三大桌面系统，隐私敏感用户可能用它替代网页邮箱或云端客户端；但现有材料只有一句产品描述，无法确认本地处理范围、AI 能力和交付质量。
+  usage_reason_en: 'Inference: if Terno keeps email processing local and covers all three desktop systems,
+    privacy-sensitive users might use it instead of webmail or cloud clients; however, the material offers
+    only a one-line description, so local processing scope, AI capability, and deliverable quality cannot
+    be confirmed.'

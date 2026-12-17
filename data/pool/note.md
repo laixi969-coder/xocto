@@ -21,7 +21,7 @@ canonical_url: https://prvctice.com
 summary: a free, open-source musical instrument for Mac
 first_seen: '2026-12-17T02:25:42Z'
 last_seen: '2026-12-17T02:25:42Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

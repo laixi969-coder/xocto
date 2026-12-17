@@ -1,0 +1,42 @@
+- id: req-initial-automation-anywhere-says-ai-drives-over-70-of-new-and-upsell-2026-12-17
+  project_slug: automation-anywhere-says-ai-drives-over-70-of-new-and-upsell
+  level: initial
+  reviewed_at: '2026-12-17T02:26:21Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决跨系统单据录入与核对的人工负担，旧流程和出错后果清晰，结构上成立。
+    evidence_ids:
+    - ev-96e7598948fb0a2b
+  - gate: consensus
+    status: insufficient
+    reason: 仅有公司自述的订单占比，缺少客户案例或使用反馈说明具体场景的采用。
+    evidence_ids:
+    - ev-96e7598948fb0a2b
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、订单金额或续约数据，付费路径存在但规模无法核验。
+    evidence_ids:
+    - ev-96e7598948fb0a2b
+  - gate: truth
+    status: insufficient
+    reason: AI 在流程中的具体动作与人工确认边界未说明，交付确定性待核验。
+    evidence_ids:
+    - ev-96e7598948fb0a2b
+  next_validation: Automation Anywhere 官方发布的 AI 自动化客户案例或产品文档，说明具体流程、AI 动作与人工确认环节。
+  market: ''
+  job: 企业运营与财务人员在月末对账、发票录入等节点，处理来自多个系统的单据，需要完成录入、核对并留下可审计记录。
+  job_en: Operations and finance staff at month-end reconciliation or invoice entry handle documents from
+    multiple systems, needing to enter, check and leave an auditable record.
+  pain: 跨系统单据靠人工复制粘贴和逐条核对，量大、易错，出错后追溯成本高。
+  pain_en: Cross-system documents are copied and checked manually item by item, which is voluminous, error-prone
+    and costly to trace when wrong.
+  current_alternative: 人工操作加 Excel 模板，或部署只按固定规则运行的旧式 RPA 脚本。
+  current_alternative_en: Manual work with Excel templates, or legacy RPA scripts that run only fixed
+    rules.
+  usage_reason: 推断：相较人工逐条录入，机器人直接读取系统单据并执行录入核对，减少手工复制这一步；遇到规则外情况时 AI 判断可减少脚本维护。企业运营团队在单据量大且系统多时会选择它。
+  usage_reason_en: 'Inference: versus manual entry, bots read system documents and perform entry and checks
+    directly, removing the copy step; AI judgment on exceptions can reduce script maintenance. Operations
+    teams choose it when document volume and system count are high.'

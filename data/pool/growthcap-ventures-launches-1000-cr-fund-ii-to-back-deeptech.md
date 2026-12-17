@@ -1,6 +1,6 @@
 ---
 slug: growthcap-ventures-launches-1000-cr-fund-ii-to-back-deeptech
-name: GrowthCap Ventures launches ₹1,000 Cr Fund II to back deeptech, AI and fintech startups
+name: GrowthCap Ventures
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZXRFOW5uSnBi
 summary: GrowthCap Ventures launches ₹1,000 Cr Fund II to back deeptech, AI and fintech startups ET Entrepreneur
 first_seen: '2026-12-17T02:26:21Z'
 last_seen: '2026-12-17T02:26:21Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# GrowthCap Ventures launches ₹1,000 Cr Fund II to back deeptech, AI and fintech startups
+# GrowthCap Ventures
 
 GrowthCap Ventures launches ₹1,000 Cr Fund II to back deeptech, AI and fintech startups ET Entrepreneur
 

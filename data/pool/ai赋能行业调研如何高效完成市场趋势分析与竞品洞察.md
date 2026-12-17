@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0MTVWeHVfV0p6
 summary: AI赋能行业调研：如何高效完成市场趋势分析与竞品洞察？ Baidu AI Cloud
 first_seen: '2026-12-17T02:26:21Z'
 last_seen: '2026-12-17T02:26:21Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

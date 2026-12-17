@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMixwFBVV95cUxNVG5BaF9HUlNV
 summary: Smart ICU and ambient AI cut errors when they feed data and notes into the EMR MarketScale
 first_seen: '2026-09-01T11:50:31Z'
 last_seen: '2026-09-01T14:56:33Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

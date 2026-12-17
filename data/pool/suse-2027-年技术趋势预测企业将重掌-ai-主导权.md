@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiW0FVX3lxTFBibVFFdFRZOTZQ
 summary: SUSE 2027 年技术趋势预测：企业将重掌 AI 主导权 www.doit.com.cn
 first_seen: '2026-12-17T02:26:21Z'
 last_seen: '2026-12-17T02:26:21Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

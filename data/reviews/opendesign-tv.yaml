@@ -1,0 +1,41 @@
+- id: req-initial-opendesign-tv-2026-12-17
+  project_slug: opendesign-tv
+  level: initial
+  reviewed_at: '2026-12-17T02:25:47Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它试图减少短剧和动态漫画前期制作分镜与素材的重复劳动；模板是否真正可用仍待核验。
+    evidence_ids:
+    - ev-8afbb7d4c8c408e0
+  - gate: consensus
+    status: insufficient
+    reason: 仓库有收藏和分叉，但没有用户反馈或制作团队采用案例，不能证明持续使用。
+    evidence_ids:
+    - ev-8afbb7d4c8c408e0
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未披露收费、买方或商业交付方式；模板包或项目交付只是可能路径。
+    evidence_ids:
+    - ev-8afbb7d4c8c408e0
+  - gate: truth
+    status: insufficient
+    reason: 仓库声称可产出高观看量和高收入短剧，但未提供可核验案例，交付结果和人工边界不清。
+    evidence_ids:
+    - ev-8afbb7d4c8c408e0
+  next_validation: 收集 opendesign-tv 仓库的 issue、讨论或示例输出，核验模板实际生成的内容和人工修改流程。
+  market: ''
+  job: 短剧或动态漫画制作团队在筹备分镜和素材时，用模板配合编码代理生成可改写的制作内容，再人工筛选。
+  job_en: A short-drama or motion-comic team preparing storyboards and assets uses templates with coding
+    agents to generate editable production content, then reviews it manually.
+  pain: 短剧前期需要反复制作分镜和视觉素材，模板化能减少从零搭建的步骤；这是基于产品定位的工作流推理。
+  pain_en: Early short-drama production requires repeated storyboard and visual-asset work, and templates
+    can reduce building from scratch; this is workflow inference from the product positioning.
+  current_alternative: 手工制作分镜和素材，或使用现成的视频生成工具。
+  current_alternative_en: Manual storyboard and asset production, or existing video-generation tools.
+  usage_reason: 推断：相比从零制作，opendesign-tv 提供可改写的模板并接入编码代理，减少搭建分镜和素材的起步步骤，适合需要快速试做多个短剧方案的小团队；实际产出质量尚未核验。
+  usage_reason_en: 'Inference: compared with building from scratch, opendesign-tv offers editable templates
+    connected to coding agents, reducing the initial steps for storyboards and assets for small teams
+    testing multiple short-drama concepts; output quality is unverified.'

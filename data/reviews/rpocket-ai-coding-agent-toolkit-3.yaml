@@ -1,0 +1,46 @@
+- id: req-initial-rpocket-ai-coding-agent-toolkit-3-2026-12-17
+  project_slug: rpocket-ai-coding-agent-toolkit-3
+  level: initial
+  reviewed_at: '2026-12-17T02:25:47Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决编码代理安装与工作流配置的需求，但公开描述未说明替代了哪一步手工操作及不采用的后果，痛点强度无法确认。
+    evidence_ids:
+    - ev-c52cd05589bd7152
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星标从 50 到 51 的关注度信号，无 issue、fork 或用户反馈，无法判断是否形成使用共识。
+    evidence_ids:
+    - ev-c52cd05589bd7152
+    - ev-b3a2b23513ad9e09
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露付费路径或维护方商业模式，买方与收入来源均无公开信息。
+    evidence_ids:
+    - ev-c52cd05589bd7152
+  - gate: truth
+    status: insufficient
+    reason: 未提供安装文档、可复现步骤或交付结果，无法核对“一键安装”承诺能否确定性兑现。
+    evidence_ids:
+    - ev-c52cd05589bd7152
+  next_validation: 收集该仓库的 README 与安装文档，核对一键安装实际执行的步骤、支持的代理版本及可复现的交付结果。
+  market: ''
+  job: 开发者在本地配置 Claude Code、OpenAI Codex 等编码代理时，处理安装脚本与工作流配置，完成可运行的代理环境搭建。
+  job_en: Developers setting up coding agents such as Claude Code or OpenAI Codex locally handle installation
+    scripts and workflow configuration to get a working agent environment.
+  pain: 公开材料只给出“一键安装、灵活工作流”的笼统描述，未说明安装前需要手工处理哪些步骤、耗时多久或容易出错在哪里，痛点强度无法从现有事实确认。
+  pain_en: Public material only offers a generic claim of one-click setup and flexible workflows, without
+    stating which manual steps, time costs, or failure points precede installation, so pain intensity
+    cannot be confirmed from available facts.
+  current_alternative: 开发者通常按各编码代理的官方文档手工安装并自行编写配置；这是常见做法，但候选材料未提供对比证据。
+  current_alternative_en: Developers typically install each coding agent manually following official documentation
+    and write their own configuration; this is common practice, but the candidate provides no comparative
+    evidence.
+  usage_reason: 推断：若该工具包确实把多代理的安装与配置合并为一次操作，开发者可在同时使用多个编码代理时省去逐一手工配置；但现有材料未说明具体动作与可核对结果，选择理由尚不成立。
+  usage_reason_en: 'Inference: if the toolkit truly merges multi-agent installation and configuration
+    into one operation, developers using several coding agents could skip manual per-agent setup; however,
+    the material does not specify the concrete action or verifiable result, so the reason to choose it
+    is not yet established.'

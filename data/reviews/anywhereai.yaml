@@ -1,0 +1,42 @@
+- id: req-initial-anywhereai-2026-12-17
+  project_slug: anywhereai
+  level: initial
+  reviewed_at: '2026-12-17T02:25:47Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多代理并行时进度分散、待办易漏的问题，旧做法是逐个终端查看并手工记录，工作流结构成立。
+    evidence_ids:
+    - ev-d1ad57ca5aca4d52
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库关注度上升，缺少用户反馈或案例说明开发者是否真的用它管理多代理工作流。
+    evidence_ids:
+    - ev-f6f062bfc3fb7514
+  - gate: model
+    status: insufficient
+    reason: 开源项目，公开材料未说明付费路径或商业交付方式，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-d1ad57ca5aca4d52
+  - gate: truth
+    status: insufficient
+    reason: 尚不清楚代理任务汇总的准确性与人工确认边界，缺少可复现实测或部署文档。
+    evidence_ids:
+    - ev-d1ad57ca5aca4d52
+  next_validation: 收集该仓库的 issue 或讨论，查看开发者是否报告多代理进度汇总的实际使用与交付问题。
+  market: ''
+  job: 开发者在本地和远程服务器上同时运行多个编码代理时，需要汇总各代理的进度与待处理事项，并决定下一步交给哪个代理执行。
+  job_en: Developers running multiple coding agents across local machines and remote servers need to consolidate
+    each agent's progress and pending items and decide which agent to assign next.
+  pain: 多个代理分散在不同终端和机器上，开发者要逐个切换查看状态，容易遗漏待处理事项，也难以判断哪个任务已经完成。
+  pain_en: Agents are scattered across terminals and machines, so developers switch between them to check
+    status, risk missing pending items, and struggle to tell which task is done.
+  current_alternative: 逐个打开终端或编辑器窗口查看各代理输出，用笔记或聊天工具手工记录进度。
+  current_alternative_en: Opening each terminal or editor window to read agent output and manually tracking
+    progress in notes or chat tools.
+  usage_reason: 推断：AnywhereAI 把多个本地和远程代理的进度与待处理事项汇总到同一界面，开发者不必逐个切换窗口核对，因此同时管理多台机器上多个代理的人会在并行任务增多时选择它。
+  usage_reason_en: 'Inference: AnywhereAI consolidates progress and pending items from multiple local
+    and remote agents into one interface, so developers avoid switching windows to check each one; those
+    managing several agents across machines would choose it as parallel tasks grow.'

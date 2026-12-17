@@ -1,0 +1,42 @@
+- id: req-initial-ugoki-studio-2026-12-17
+  project_slug: ugoki-studio
+  level: initial
+  reviewed_at: '2026-12-17T02:26:13Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决角色动作草稿制作成本高的问题，旧做法是关键帧或动作捕捉，结构上成立。
+    evidence_ids:
+    - ev-a025b7ccbeedca38
+  - gate: consensus
+    status: insufficient
+    reason: 仅有演示空间少量点赞，缺少创作者反馈或采用案例。
+    evidence_ids:
+    - ev-a025b7ccbeedca38
+  - gate: model
+    status: insufficient
+    reason: 公开演示空间，付费路径未披露；可能靠订阅或按次生成，属推断。
+    evidence_ids:
+    - ev-a025b7ccbeedca38
+  - gate: truth
+    status: insufficient
+    reason: 输出格式、可编辑性与动作质量未说明，能否进入制作管线待核验。
+    evidence_ids:
+    - ev-a025b7ccbeedca38
+  next_validation: 收集演示空间的用户反馈或可复现实测，确认生成动作的输出格式与可编辑性。
+  market: ''
+  job: 动画或视频创作者在制作角色动作时，需要用日语句子描述动作并生成人物运动，以便在分镜或预演阶段得到动作草稿。
+  job_en: Animation or video creators need to describe a motion in Japanese and generate character movement
+    to obtain motion drafts during storyboarding or previsualization.
+  pain: 角色动作制作通常需要关键帧或动作捕捉，前期草稿成本高、迭代慢。
+  pain_en: Character motion usually requires keyframing or motion capture, making early drafts costly
+    and slow to iterate.
+  current_alternative: 创作者手动打关键帧、使用动作捕捉设备，或从动作库中挑选并调整现成片段。
+  current_alternative_en: Creators keyframe by hand, use motion capture equipment, or pick and adjust
+    clips from motion libraries.
+  usage_reason: 推断：输入一句日语描述即可得到人物运动，省去关键帧或动作库检索这一步，因此需要快速试动作的动画预演或短视频创作者会尝试它。
+  usage_reason_en: 'Inference: entering one Japanese sentence yields human motion, skipping keyframing
+    or motion-library search, so animation previsualization or short-video creators testing motions quickly
+    would try it.'

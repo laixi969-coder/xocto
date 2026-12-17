@@ -22,7 +22,7 @@ summary: For mixing and mastering engineers, FabFilter Pro-DS is the Windows plu
   sibilance in vocal and full-mix tracks.
 first_seen: '2026-12-17T02:25:47Z'
 last_seen: '2026-12-17T02:25:47Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

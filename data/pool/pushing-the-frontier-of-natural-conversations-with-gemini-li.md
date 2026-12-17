@@ -1,11 +1,12 @@
 ---
 slug: pushing-the-frontier-of-natural-conversations-with-gemini-li
-name: Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1
+name: Gemini Live 1
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: Google DeepMind 发布 Gemini Live 1 与 Gemini Live Duplex 1，面向实时语音对话场景提供更自然的交互能力。
 inspiration: ''
-summary_en: ''
+summary_en: Google DeepMind released Gemini Live 1 and Gemini Live Duplex 1, offering more natural interaction
+  for real-time voice conversation scenarios.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -21,7 +22,7 @@ canonical_url: https://deepmind.google/blog/introducing-gemini-live-duplex-1-and
 summary: ''
 first_seen: '2026-12-17T02:26:13Z'
 last_seen: '2026-12-17T02:26:13Z'
-status: pending_filter
+status: market_context
 sources:
 - officialfeeds
 sightings:
@@ -32,7 +33,7 @@ sightings:
   kind: news
 ---
 
-# Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1
+# Gemini Live 1
 
 _（源没给简介）_
 

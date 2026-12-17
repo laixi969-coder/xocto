@@ -1,0 +1,45 @@
+- id: req-initial-lovable-为-ai-构建的应用新增-databricks-工作区部署功能-2026-12-17
+  project_slug: lovable-为-ai-构建的应用新增-databricks-工作区部署功能
+  level: initial
+  reviewed_at: '2026-12-17T02:26:21Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 AI 生成应用进入企业 Databricks 工作区时的部署、权限和数据连接需求；团队已有手工导出与配置的旧流程。
+    evidence_ids:
+    - ev-492a1dd5b1605e95
+  - gate: consensus
+    status: insufficient
+    reason: 仅有功能发布消息，没有客户案例、使用反馈或采用数据，尚不能确认企业团队是否已将其用于实际交付。
+    evidence_ids:
+    - ev-492a1dd5b1605e95
+  - gate: model
+    status: insufficient
+    reason: 未披露该部署功能的定价、计费方式或与 Databricks 的商业分成；买方可能是使用 Lovable 的企业团队，但这是推断。
+    evidence_ids:
+    - ev-492a1dd5b1605e95
+  - gate: truth
+    status: insufficient
+    reason: 未说明部署后的权限隔离、数据访问控制、回滚和运维责任，无法确认企业环境中的交付确定性。
+    evidence_ids:
+    - ev-492a1dd5b1605e95
+  next_validation: 收集 Lovable 官方文档或 Databricks 工作区部署说明，核验部署步骤、权限控制、数据连接方式与定价。
+  market: ''
+  job: 业务或数据团队在 Databricks 工作区内，把 Lovable 生成的应用接入现有数据与权限体系，完成部署并交付给内部用户。
+  job_en: Business or data teams deploy applications generated in Lovable into existing Databricks data
+    and permission systems and deliver them to internal users.
+  pain: AI 生成的应用若不能进入企业已有工作区，团队仍需手工迁移代码、配置权限和连接数据，原型到可用应用之间多出交付步骤。
+  pain_en: If AI-generated applications cannot enter an enterprise's existing workspace, teams must manually
+    migrate code, configure permissions, and connect data, adding delivery steps between prototype and
+    usable application.
+  current_alternative: 团队通常把 Lovable 生成的应用导出后，由开发或数据工程人员手工部署到企业平台，并另行配置访问权限和数据连接。
+  current_alternative_en: Teams typically export the application generated in Lovable, have developers
+    or data engineers manually deploy it to the enterprise platform, and separately configure access permissions
+    and data connections.
+  usage_reason: 推断：若 Lovable 能把生成的应用直接部署到 Databricks 工作区，企业团队可减少导出、迁移和重复配置的步骤，因此已有 Databricks 环境且需要内部应用交付的团队会考虑使用；实际减少哪些步骤仍待核验。
+  usage_reason_en: 'Inference: if Lovable can deploy generated applications directly into a Databricks
+    workspace, enterprise teams could reduce export, migration, and repeated configuration steps, so teams
+    with existing Databricks environments and internal application delivery needs would consider it; the
+    steps actually reduced remain to be verified.'

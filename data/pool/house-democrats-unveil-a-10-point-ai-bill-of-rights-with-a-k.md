@@ -1,11 +1,14 @@
 ---
 slug: house-democrats-unveil-a-10-point-ai-bill-of-rights-with-a-k
-name: House Democrats unveil a 10-point AI Bill of Rights with a kill switch and pre-release model reviews
+name: AI Bill of Rights
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: 美国众议院民主党人于2026年12月公布一份十点《AI权利法案》提案，包含模型发布前审查和“终止开关”机制。该提案若推进，将提高前沿模型上线前的合规与审查成本，并可能改变AI应用的交付节奏与竞争门槛；目前仅为提案，尚未成为法律。
 inspiration: ''
-summary_en: ''
+summary_en: In December 2026, U.S. House Democrats unveiled a 10-point AI Bill of Rights proposal that
+  includes pre-release model reviews and a kill switch. If advanced, it would raise pre-launch compliance
+  and review costs for frontier models and could change delivery timelines and competitive barriers for
+  AI applications; it remains a proposal, not law.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -22,7 +25,7 @@ summary: House Democrats unveil a 10-point AI Bill of Rights with a kill switch 
   reviews Startup Fortune
 first_seen: '2026-12-17T02:26:21Z'
 last_seen: '2026-12-17T02:26:21Z'
-status: pending_filter
+status: market_context
 sources:
 - newssearch
 sightings:
@@ -33,7 +36,7 @@ sightings:
   kind: news
 ---
 
-# House Democrats unveil a 10-point AI Bill of Rights with a kill switch and pre-release model reviews
+# AI Bill of Rights
 
 House Democrats unveil a 10-point AI Bill of Rights with a kill switch and pre-release model reviews Startup Fortune
 

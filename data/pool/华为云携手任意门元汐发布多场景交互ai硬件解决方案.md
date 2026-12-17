@@ -1,6 +1,6 @@
 ---
 slug: 华为云携手任意门元汐发布多场景交互ai硬件解决方案
-name: 华为云携手任意门、元汐发布多场景交互AI硬件解决方案
+name: 华为云
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://qbitai.com/2026/12/517527.html
 summary: 多场景交互AI硬件解决方案发布
 first_seen: '2026-12-17T02:26:14Z'
 last_seen: '2026-12-17T02:26:14Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# 华为云携手任意门、元汐发布多场景交互AI硬件解决方案
+# 华为云
 
 多场景交互AI硬件解决方案发布
 

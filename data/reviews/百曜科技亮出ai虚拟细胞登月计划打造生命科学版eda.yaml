@@ -1,0 +1,42 @@
+- id: req-initial-百曜科技亮出ai虚拟细胞登月计划打造生命科学版eda-2026-12-17
+  project_slug: 百曜科技亮出ai虚拟细胞登月计划打造生命科学版eda
+  level: initial
+  reviewed_at: '2026-12-17T02:26:14Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图用虚拟细胞仿真替代部分湿实验筛选，痛点真实，但材料只有计划表述，未说明具体输入、交付与可核对结果。
+    evidence_ids:
+    - ev-e62e28ed8bd12fd0
+  - gate: consensus
+    status: insufficient
+    reason: 仅有公司计划发布，未见客户采用、合作或用户反馈，无法判断场景是否被接受。
+    evidence_ids:
+    - ev-e62e28ed8bd12fd0
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、付费方或收费方式；药企研发预算可能是买方，但这是推断而非已验证事实。
+    evidence_ids:
+    - ev-e62e28ed8bd12fd0
+  - gate: truth
+    status: insufficient
+    reason: 预测精度、验证结果与人工边界均未披露，无法判断承诺能否确定性交付。
+    evidence_ids:
+    - ev-e62e28ed8bd12fd0
+  next_validation: 查找百曜科技官方发布的虚拟细胞预测精度评测或与药企的公开合作案例。
+  market: ''
+  job: 药物研发团队在筛选候选分子时，需要预测细胞对候选物的反应，以决定哪些进入湿实验。
+  job_en: Drug discovery teams screening candidate molecules need to predict cellular responses to decide
+    which candidates enter wet-lab testing.
+  pain: 湿实验周期长、成本高，候选分子数量大，逐一验证负担重。
+  pain_en: Wet-lab cycles are long and costly, and with many candidate molecules, validating each one
+    is burdensome.
+  current_alternative: 目前主要依靠湿实验筛选和既有计算模型，公开材料未说明百曜科技与这些做法的差异。
+  current_alternative_en: Current practice relies mainly on wet-lab screening and existing computational
+    models; public materials do not explain how Baiyao differs from these.
+  usage_reason: 推断：若虚拟细胞能在湿实验前给出可信的细胞反应预测，研发团队可减少无效实验轮次；但材料未披露精度、交付形式或客户使用情况。
+  usage_reason_en: 'Inference: if virtual cells can give credible cellular-response predictions before
+    wet-lab work, teams could cut futile experiment rounds; but accuracy, deliverable form, and customer
+    usage are not disclosed.'

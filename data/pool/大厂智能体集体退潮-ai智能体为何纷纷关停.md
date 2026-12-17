@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMic0FVX3lxTE5TZ1pvYU10WUJ4
 summary: 大厂智能体集体退潮 AI智能体为何纷纷关停？ 潮新闻客户端
 first_seen: '2026-12-17T02:26:21Z'
 last_seen: '2026-12-17T02:26:21Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -1,0 +1,41 @@
+- id: req-initial-dedalus-machines-2026-12-17
+  project_slug: dedalus-machines
+  level: initial
+  reviewed_at: '2026-12-17T02:25:42Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 材料只有一句定位语，无法说明它解决什么需求、什么痛点，也无法还原输入、动作和交付。
+    evidence_ids:
+    - ev-95c39aaf408a5497
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：价值不成立。社区赞同和评论只能说明关注，不能证明具体工作流共识。
+    evidence_ids:
+    - ev-95c39aaf408a5497
+  - gate: model
+    status: insufficient
+    reason: 未进入：价值不成立。材料未披露定价、付费方或收入路径。
+    evidence_ids:
+    - ev-95c39aaf408a5497
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值不成立。材料未说明产品承诺、交付边界或人工确认环节。
+    evidence_ids:
+    - ev-95c39aaf408a5497
+  next_validation: 收集 Dedalus Machines 官方产品页或发布说明，确认其具体输入、动作、交付和付费方式。
+  market: ''
+  job: 材料未说明具体用户、工作节点、输入材料或交付结果，无法还原使用场景。
+  job_en: The material does not specify users, work steps, input materials or deliverables, so the usage
+    scenario cannot be reconstructed.
+  pain: 材料只有一句“Putting the E back in EC2”，没有说明用户遇到的具体问题或不采用后的后果。
+  pain_en: The material contains only the line “Putting the E back in EC2” and does not explain the user
+    problem or the consequence of not adopting it.
+  current_alternative: 材料未说明现有替代方式，无法判断用户目前如何完成相关任务。
+  current_alternative_en: The material does not describe current alternatives, so it is unclear how users
+    perform the relevant task today.
+  usage_reason: 材料未说明产品动作、交付结果或相较旧做法的改善，无法判断用户为何选择它。
+  usage_reason_en: The material does not explain the product action, deliverable or improvement over current
+    practice, so the reason users would choose it cannot be judged.

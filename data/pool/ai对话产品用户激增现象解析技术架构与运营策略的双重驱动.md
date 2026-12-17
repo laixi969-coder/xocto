@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxS3Z0Y3IwTTFn
 summary: AI对话产品用户激增现象解析：技术架构与运营策略的双重驱动 Baidu AI Cloud
 first_seen: '2026-12-17T02:26:21Z'
 last_seen: '2026-12-17T02:26:21Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

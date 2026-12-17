@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMif0FVX3lxTE1GNll6eHpQX1BF
 summary: When AI Becomes the Interface, What Happens to SaaS? Unite.AI
 first_seen: '2026-09-01T11:54:53Z'
 last_seen: '2026-09-01T14:56:33Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

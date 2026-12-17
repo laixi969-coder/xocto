@@ -21,7 +21,7 @@ canonical_url: https://seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-we
 summary: You have to be disagreeable to use AI well
 first_seen: '2026-12-17T02:25:42Z'
 last_seen: '2026-12-17T02:25:42Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

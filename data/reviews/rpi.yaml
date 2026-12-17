@@ -1,0 +1,42 @@
+- id: req-initial-rpi-2026-12-17
+  project_slug: rpi
+  level: initial
+  reviewed_at: '2026-12-17T02:25:40Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者在本地运行智能体时缺少原生桌面工作台与扩展管理的问题，旧流程可还原。
+    evidence_ids:
+    - ev-428f842f15f8488b
+  - gate: consensus
+    status: insufficient
+    reason: 仅有内测发布帖且无评论，缺少用户反馈或采用数据。
+    evidence_ids:
+    - ev-428f842f15f8488b
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露商业化路径或付费方，收入模式尚不明确。
+    evidence_ids:
+    - ev-428f842f15f8488b
+  - gate: truth
+    status: insufficient
+    reason: 未说明智能体任务范围、权限边界与交付结果，承诺能否确定性交付无法核对。
+    evidence_ids:
+    - ev-428f842f15f8488b
+  next_validation: 查看 Rpi 主仓库的 issue 与讨论，确认其智能体任务范围、扩展生态与用户实际使用反馈。
+  market: ''
+  job: 开发者在本地桌面环境中运行智能体，处理代码与项目文件并完成开发任务。
+  job_en: Developers run agents in a local desktop environment to work on code and project files and complete
+    development tasks.
+  pain: 命令行智能体缺少原生桌面界面与扩展管理，开发者需要在终端和编辑器之间来回切换。
+  pain_en: Command-line agents lack a native desktop interface and extension management, forcing developers
+    to switch between terminal and editor.
+  current_alternative: 在终端运行命令行智能体，或使用编辑器内置的智能体插件。
+  current_alternative_en: Running command-line agents in a terminal, or using agent plugins built into
+    editors.
+  usage_reason: 推断：Rpi 提供原生桌面工作台并继承 rpi 扩展生态，开发者可在同一窗口管理智能体与插件，减少终端与编辑器间的切换，因此偏好桌面环境的开发者会试用它。
+  usage_reason_en: 'Inference: Rpi offers a native desktop workbench and inherits the rpi extension ecosystem,
+    letting developers manage agents and plugins in one window and reducing switching between terminal
+    and editor, so developers who prefer desktop environments would try it.'

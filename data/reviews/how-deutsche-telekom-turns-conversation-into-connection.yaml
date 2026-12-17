@@ -1,0 +1,42 @@
+- id: req-initial-how-deutsche-telekom-turns-conversation-into-connection-2026-12-17
+  project_slug: how-deutsche-telekom-turns-conversation-into-connection
+  level: initial
+  reviewed_at: '2026-12-17T02:26:13Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决跨语言电话中客服无法即时理解对方的问题，影响通话能否完成；这是工作流推理。
+    evidence_ids:
+    - ev-2d8766e3576daad3
+  - gate: consensus
+    status: insufficient
+    reason: 仅见 Deutsche Telekom 的披露，缺少其他运营商采用或持续使用证据。
+    evidence_ids:
+    - ev-2d8766e3576daad3
+  - gate: model
+    status: insufficient
+    reason: 材料未说明该能力如何收费、由谁付费或是否对外提供。
+    evidence_ids:
+    - ev-2d8766e3576daad3
+  - gate: truth
+    status: insufficient
+    reason: 未披露翻译延迟、准确率、隐私处理及人工接管边界，交付确定性无法核对。
+    evidence_ids:
+    - ev-2d8766e3576daad3
+  next_validation: 收集 Deutsche Telekom 官方公告或产品页，核对实时翻译的通话延迟、准确率、隐私处理和上线范围。
+  market: ''
+  job: 电信客服人员在接听跨语言电话时，需要实时理解并回应对方，完成通话服务。
+  job_en: Telecom customer service agents handling cross-language calls, needing to understand and respond
+    in real time to complete the call.
+  pain: 通话双方语言不同时，客服难以即时理解对方，可能转接或中断服务。
+  pain_en: When caller and agent speak different languages, the agent may struggle to understand immediately,
+    leading to transfers or interrupted service.
+  current_alternative: 转接会双语的同事、使用人工翻译，或让用户改用文字渠道。
+  current_alternative_en: Transferring to bilingual colleagues, using human interpreters, or moving users
+    to text channels.
+  usage_reason: 推断：实时翻译直接进入通话，可减少转接或改用文字渠道的步骤，适合跨语言来电较多的电信客服；实际延迟和准确率未披露。
+  usage_reason_en: 'Inference: real-time translation inside the call reduces transfers or moves to text
+    channels; suited to telecom support with many cross-language calls, though latency and accuracy are
+    undisclosed.'

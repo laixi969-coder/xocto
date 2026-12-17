@@ -23,7 +23,7 @@ summary: Large US industrial and power technology company, Cummins, best known h
   as a L...
 first_seen: '2026-09-01T12:59:38Z'
 last_seen: '2026-09-01T14:56:29Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

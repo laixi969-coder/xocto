@@ -1,0 +1,42 @@
+- id: req-initial-ai-revenue-cycle-automation-healthcare-startup-superdial-rai-2026-12-17
+  project_slug: ai-revenue-cycle-automation-healthcare-startup-superdial-rai
+  level: initial
+  reviewed_at: '2026-12-17T02:26:21Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决医疗理赔拒付与逾期账款回款需求，痛点是人工逐笔核对和反复联系付款方。
+    evidence_ids:
+    - ev-179b81dc5eac4dc6
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 B 轮融资，未提供医院客户采用、案例或持续使用证据。
+    evidence_ids:
+    - ev-179b81dc5eac4dc6
+  - gate: model
+    status: insufficient
+    reason: 未说明定价或按回款结果收费方式，买方与付费路径未核验。
+    evidence_ids:
+    - ev-179b81dc5eac4dc6
+  - gate: truth
+    status: insufficient
+    reason: 未说明与付款方系统的对接能力、回款结果与人工确认边界。
+    evidence_ids:
+    - ev-179b81dc5eac4dc6
+  next_validation: 收集 SuperDial 官方客户案例或部署文档，核验其理赔处理流程、回款结果与定价方式。
+  market: ''
+  job: 医院或诊所的收入周期团队在理赔被拒或账款逾期时，需要处理保险理赔材料并与付款方沟通，完成催收、申诉和回款。
+  job_en: Hospital or clinic revenue cycle teams need to handle insurance claim materials and communicate
+    with payers when claims are denied or accounts are overdue, completing follow-up, appeals, and collection.
+  pain: 拒赔与逾期账款需要人工逐笔核对、反复联系付款方，流程繁琐且回款周期长。
+  pain_en: Denied and overdue claims require manual case-by-case review and repeated payer contact, which
+    is tedious and slows collection.
+  current_alternative: 现有做法是收入周期人员手工核对理赔、电话或门户跟进付款方。
+  current_alternative_en: Current alternatives are revenue cycle staff manually reviewing claims and following
+    up with payers by phone or portal.
+  usage_reason: 推断：若 SuperDial 能自动识别拒赔原因并执行跟进沟通，团队可减少逐笔人工核对与重复联系付款方的步骤；实际回款效果尚未核验。
+  usage_reason_en: 'Inference: if SuperDial can identify denial reasons and conduct follow-up communication
+    automatically, teams could reduce manual case review and repeated payer contact; actual collection
+    results remain unverified.'

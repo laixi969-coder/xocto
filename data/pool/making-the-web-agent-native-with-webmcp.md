@@ -21,7 +21,7 @@ canonical_url: https://vercel.com/blog/making-the-web-agent-native-with-webmcp
 summary: ''
 first_seen: '2026-12-17T02:26:13Z'
 last_seen: '2026-12-17T02:26:13Z'
-status: pending_filter
+status: rejected
 sources:
 - officialfeeds
 sightings:

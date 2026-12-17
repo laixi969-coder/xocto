@@ -1,0 +1,43 @@
+- id: req-initial-合见工软发布下一代eda智能体及三维设计产品-2026-12-17
+  project_slug: 合见工软发布下一代eda智能体及三维设计产品
+  level: initial
+  reviewed_at: '2026-09-01T14:56:33Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决芯片设计团队在三维设计流程中处理版图与验证数据的任务，痛点在于跨层检查耗时易漏；具体智能体动作未披露，属工作流推理。
+    evidence_ids:
+    - ev-281f9480ec5397f6
+  - gate: consensus
+    status: insufficient
+    reason: 材料只有发布报道，没有客户采用、用户反馈或持续使用证据，无法判断设计团队是否已接受该产品。
+    evidence_ids:
+    - ev-281f9480ec5397f6
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、收费方式或买方；EDA工具通常面向芯片设计企业销售，但本材料未给出可核验的付费路径。
+    evidence_ids:
+    - ev-281f9480ec5397f6
+  - gate: truth
+    status: insufficient
+    reason: 智能体能否确定性完成设计检查、人工确认边界如何，材料均未说明，需看产品文档或实测。
+    evidence_ids:
+    - ev-281f9480ec5397f6
+  next_validation: 合见工软官网或产品文档中关于智能体与三维设计产品的功能说明、适用流程与定价页。
+  market: ''
+  job: 芯片设计工程师在三维设计流程中处理版图与验证数据，完成设计检查。
+  job_en: Chip design engineers process layout and verification data in 3D design flows to complete design
+    checks.
+  pain: 三维设计涉及多层堆叠与跨层验证，人工检查与脚本调试耗时且易漏项；材料未给出具体痛点数据，此为工作流推理。
+  pain_en: 3D design involves multi-layer stacking and cross-layer verification, where manual checks and
+    script debugging are time-consuming and error-prone; the material gives no pain data, so this is workflow
+    inference.
+  current_alternative: 现有做法是使用传统EDA工具配合人工脚本与工程师逐项检查；材料未说明智能体相较旧做法的具体差异。
+  current_alternative_en: The current approach uses traditional EDA tools with manual scripts and engineer-by-engineer
+    checks; the material does not specify how the agents differ from this.
+  usage_reason: 推断：若智能体能自动执行版图检查或验证脚本生成，可减少工程师逐项编写与调试脚本的步骤，因此芯片设计团队在三维验证阶段可能选择它；具体动作与结果尚未披露。
+  usage_reason_en: 'Inference: if the agents can automatically run layout checks or generate verification
+    scripts, they could reduce the step of engineers writing and debugging scripts item by item, so chip
+    design teams may choose it during 3D verification; specific actions and results are not disclosed.'

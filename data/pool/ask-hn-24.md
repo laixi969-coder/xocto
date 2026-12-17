@@ -21,7 +21,7 @@ canonical_url: https://news.ycombinator.com/item?id=50906074
 summary: How do I stop getting dumber
 first_seen: '2026-12-16T09:51:31Z'
 last_seen: '2026-12-17T02:25:42Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

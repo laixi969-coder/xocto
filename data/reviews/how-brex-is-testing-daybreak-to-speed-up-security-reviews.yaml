@@ -1,0 +1,42 @@
+- id: req-initial-how-brex-is-testing-daybreak-to-speed-up-security-reviews-2026-12-17
+  project_slug: how-brex-is-testing-daybreak-to-speed-up-security-reviews
+  level: initial
+  reviewed_at: '2026-12-17T02:26:13Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决应用安全审查中告警多、优先级不清的问题，工程师需先判断处理顺序；这是工作流推理。
+    evidence_ids:
+    - ev-ffc512dc9e712742
+  - gate: consensus
+    status: insufficient
+    reason: 仅见 Brex 早期试用，缺少其他团队采用或持续使用证据。
+    evidence_ids:
+    - ev-ffc512dc9e712742
+  - gate: model
+    status: insufficient
+    reason: 材料未说明买方、定价或按什么结果收费。
+    evidence_ids:
+    - ev-ffc512dc9e712742
+  - gate: truth
+    status: insufficient
+    reason: 未披露排序准确率、误报处理及人工复核边界，交付确定性无法核对。
+    evidence_ids:
+    - ev-ffc512dc9e712742
+  next_validation: 收集 Daybreak 官方产品页或文档，核对告警排序的输入、输出、人工复核步骤及定价。
+  market: ''
+  job: 应用安全工程师在代码变更进入发布前，面对大量安全告警，需要判断先处理哪些风险。
+  job_en: Application security engineers triaging large volumes of alerts before code changes ship, deciding
+    which risks to address first.
+  pain: 告警数量多且优先级不清，工程师需要逐条判断，可能把时间花在低风险告警上。
+  pain_en: Alert volume is high and priority is unclear, forcing engineers to judge each item and potentially
+    spend time on low-risk alerts.
+  current_alternative: 人工逐条审查告警，或依赖现有安全扫描工具的规则排序。
+  current_alternative_en: Manual alert-by-alert review or rule-based ranking from existing security scanning
+    tools.
+  usage_reason: 推断：Daybreak 先对告警排序，可减少工程师逐条判断先处理哪一项的步骤，适合发布频繁、告警积压的团队；实际效果尚未披露。
+  usage_reason_en: 'Inference: Daybreak ranks alerts first, reducing the step of judging which item to
+    handle first; suited to teams with frequent releases and alert backlogs, though actual results are
+    undisclosed.'

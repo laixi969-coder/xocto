@@ -21,7 +21,7 @@ canonical_url: https://goldfish.getalby.com
 summary: A –$20 open-source Bitcoin signer from off-the-shelf parts
 first_seen: '2026-12-17T02:25:42Z'
 last_seen: '2026-12-17T02:25:42Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

@@ -21,7 +21,7 @@ canonical_url: https://qbitai.com/2026/12/517519.html
 summary: 怎么开的？没准你也能自己搓一个
 first_seen: '2026-12-17T02:26:14Z'
 last_seen: '2026-12-17T02:26:14Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

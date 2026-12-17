@@ -24,7 +24,7 @@ summary: '### Patch Changes
   - @ai-sdk/harness@2.0.1'
 first_seen: '2026-12-17T02:25:47Z'
 last_seen: '2026-12-17T02:25:47Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiugFBVV95cUxNOTBKcmpueU1D
 summary: Security Startup Cyera Is Now Worth $20 Billion, Making Its Founders Billionaires Forbes
 first_seen: '2026-12-17T02:26:21Z'
 last_seen: '2026-12-17T02:26:21Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

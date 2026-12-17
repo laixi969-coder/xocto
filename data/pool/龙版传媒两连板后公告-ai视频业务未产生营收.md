@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiYkFVX3lxTE5qTy1VdVVqVkN1
 summary: 龙版传媒两连板后公告 AI视频业务未产生营收 观点网
 first_seen: '2026-09-01T13:41:50Z'
 last_seen: '2026-09-01T14:56:33Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -23,7 +23,7 @@ summary: ⚽ AI ⚾ Coding 🥎 Agent 🏀 Fundamentals 🏐 is ⛸ a 🎮 compr
   📚 behind 📒 AI 📓 powered 🧮 software 🎸 development 🩳 agents 📟
 first_seen: '2026-12-16T09:51:35Z'
 last_seen: '2026-12-17T02:25:47Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

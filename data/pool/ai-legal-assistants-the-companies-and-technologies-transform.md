@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMifEFVX3lxTFBzMlByNlRGXy1X
 summary: 'AI Legal Assistants: The Companies and Technologies Transforming Legal Services Lawyer Monthly'
 first_seen: '2026-12-17T02:26:21Z'
 last_seen: '2026-12-17T02:26:21Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

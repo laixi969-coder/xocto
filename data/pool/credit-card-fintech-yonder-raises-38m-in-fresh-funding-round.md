@@ -1,6 +1,6 @@
 ---
 slug: credit-card-fintech-yonder-raises-38m-in-fresh-funding-round
-name: Credit card fintech Yonder raises £38m in fresh funding round as it eyes international expansion
+name: Yonder
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://sifted.eu/articles/credit-card-fintech-yonder-raises-38m-
 summary: ''
 first_seen: '2026-12-17T02:26:14Z'
 last_seen: '2026-12-17T02:26:14Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# Credit card fintech Yonder raises £38m in fresh funding round as it eyes international expansion
+# Yonder
 
 _（源没给简介）_
 

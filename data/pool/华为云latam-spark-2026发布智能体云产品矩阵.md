@@ -1,6 +1,6 @@
 ---
 slug: 华为云latam-spark-2026发布智能体云产品矩阵
-name: 华为云LATAM Spark 2026发布智能体云产品矩阵
+name: 华为云
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxOT1BSSDdEbUkw
 summary: 华为云LATAM Spark 2026发布智能体云产品矩阵 Sohu
 first_seen: '2026-12-17T02:26:21Z'
 last_seen: '2026-12-17T02:26:21Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# 华为云LATAM Spark 2026发布智能体云产品矩阵
+# 华为云
 
 华为云LATAM Spark 2026发布智能体云产品矩阵 Sohu
 

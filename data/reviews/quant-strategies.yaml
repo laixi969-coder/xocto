@@ -1,0 +1,42 @@
+- id: req-initial-quant-strategies-2026-12-17
+  project_slug: quant-strategies
+  level: initial
+  reviewed_at: '2026-12-17T02:25:47Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决把公开持仓数据与策略规则转成可回测代码的需求，痛点在于手工清洗与翻译耗时易错；结构上成立，但策略有效性未核验。
+    evidence_ids:
+    - ev-0cdb008034b3f5e0
+  - gate: consensus
+    status: insufficient
+    reason: 仅有280星与50次分叉，属于关注度信号，没有用户反馈或持续使用证据。
+    evidence_ids:
+    - ev-0cdb008034b3f5e0
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未见定价或付费路径，买方可能是自用研究者或小型基金，属于推断而非已验证事实。
+    evidence_ids:
+    - ev-0cdb008034b3f5e0
+  - gate: truth
+    status: challenged
+    reason: 策略是否真实有效、数据是否可获取、实盘风险与合规边界均未披露，交付确定性存疑。
+    evidence_ids:
+    - ev-0cdb008034b3f5e0
+  next_validation: 收集该仓库的 issue、讨论或 README 中的回测结果与数据来源说明，核验策略代码是否可复现运行。
+  market: ''
+  job: 量化研究员或独立交易者在研究新策略时，需要把公开的对冲基金持仓数据与策略规则转成可回测的代码并检验其表现。
+  job_en: Quant researchers or independent traders researching a new strategy need to turn public hedge
+    fund holdings data and strategy rules into backtestable code and test performance.
+  pain: 公开持仓数据格式分散、策略规则需要手工翻译成代码，回测前的数据清洗与实现耗时且易出错。
+  pain_en: Public holdings data is scattered across formats and strategy rules must be hand-translated
+    into code, making pre-backtest cleaning and implementation slow and error-prone.
+  current_alternative: 研究员通常自行下载 SEC 13F 与 CFTC 数据、用 Python 或 Excel 手工清洗，再逐条编写策略代码。
+  current_alternative_en: Researchers typically download SEC 13F and CFTC data themselves, clean it manually
+    in Python or Excel, then write strategy code rule by rule.
+  usage_reason: 推断：该仓库把策略规则与数据脚本打包，AI 编码代理可直接读取并生成可运行代码，减少从规则到回测代码的手工翻译步骤，因此缺少工程人手的独立研究者或小型团队可能选择它。
+  usage_reason_en: 'Inference: the repository bundles strategy rules with data scripts so an AI coding
+    agent can read them and generate runnable code, cutting the manual translation from rules to backtest
+    code; independent researchers or small teams without engineering staff may therefore choose it.'

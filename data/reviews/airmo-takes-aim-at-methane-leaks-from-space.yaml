@@ -1,0 +1,42 @@
+- id: req-initial-airmo-takes-aim-at-methane-leaks-from-space-2026-12-17
+  project_slug: airmo-takes-aim-at-methane-leaks-from-space
+  level: initial
+  reviewed_at: '2026-09-01T14:56:29Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决甲烷泄漏监测需求，痛点是泄漏分散难发现、人工巡检覆盖有限。
+    evidence_ids:
+    - ev-16eb4cb606f977e1
+  - gate: consensus
+    status: insufficient
+    reason: 仅有报道与行业损失估计，未提供客户采用或持续使用证据。
+    evidence_ids:
+    - ev-16eb4cb606f977e1
+  - gate: model
+    status: insufficient
+    reason: 未说明买方、定价或按监测结果收费方式，付费路径未核验。
+    evidence_ids:
+    - ev-16eb4cb606f977e1
+  - gate: truth
+    status: insufficient
+    reason: 未说明卫星数据来源、识别精度与交付确定性。
+    evidence_ids:
+    - ev-16eb4cb606f977e1
+  next_validation: 收集 AIRMO 官方产品页或公开监测案例，核验卫星数据来源、泄漏识别精度与交付报告形式。
+  market: ''
+  job: 油气运营商或能源监管机构在需要核查甲烷泄漏时，需要处理卫星遥感数据，定位泄漏点并形成可行动的监测报告。
+  job_en: Oil and gas operators or energy regulators need to process satellite remote sensing data when
+    checking methane leaks, locating leak points and producing actionable monitoring reports.
+  pain: 甲烷泄漏分散且难以现场发现，人工巡检覆盖有限，泄漏造成能源损失与排放风险。
+  pain_en: Methane leaks are dispersed and hard to find on site; manual inspection has limited coverage,
+    and leaks cause energy loss and emissions risk.
+  current_alternative: 现有做法是现场巡检、地面传感器或人工分析遥感影像。
+  current_alternative_en: Current alternatives are on-site inspection, ground sensors, or manual analysis
+    of remote sensing imagery.
+  usage_reason: 推断：若 AIRMO 能从卫星数据中自动定位泄漏点，运营商可减少大范围人工巡检与影像判读步骤；识别精度与交付形式尚未核验。
+  usage_reason_en: 'Inference: if AIRMO can automatically locate leaks from satellite data, operators
+    could reduce large-area manual inspection and image interpretation; detection accuracy and delivery
+    format remain unverified.'

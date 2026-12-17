@@ -1,0 +1,45 @@
+- id: req-initial-physical-intelligence-a-startup-building-ai-brains-for-real-2026-12-17
+  project_slug: physical-intelligence-a-startup-building-ai-brains-for-real
+  level: initial
+  reviewed_at: '2026-12-17T02:26:21Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它可能解决机器人抓取与搬运的配置和调试负担，但材料未说明具体工序、痛点、输入输出和交付，价值结构尚不能成立。
+    evidence_ids:
+    - ev-cd152b8ebbcaeb91
+  - gate: consensus
+    status: insufficient
+    reason: 只有 15 亿美元融资报道，没有客户部署、用户反馈或重复使用证据，无法判断集成商是否形成采用共识。
+    evidence_ids:
+    - ev-cd152b8ebbcaeb91
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、授权方式、买方或收入路径；融资规模只说明资本关注，不能证明商业闭环。
+    evidence_ids:
+    - ev-cd152b8ebbcaeb91
+  - gate: truth
+    status: insufficient
+    reason: 未说明抓取成功率、安全边界、人工接管机制或部署交付是否确定，无法判断承诺能否可靠兑现。
+    evidence_ids:
+    - ev-cd152b8ebbcaeb91
+  next_validation: 收集 Physical Intelligence 官方文档或客户部署案例，确认模型输入、控制输出、成功率及人工接管边界。
+  market: ''
+  job: 机器人集成商或自动化工程师在仓储、工厂部署机械臂时，处理视觉、动作和物料数据，完成抓取、搬运或分拣任务的配置与调试。
+  job_en: Robotics integrators or automation engineers deploying arms in warehouses or factories handle
+    visual, motion, and material data to configure and debug picking, handling, or sorting tasks.
+  pain: 材料只说明其为真实机器人构建 AI 大脑，未说明人工示教、换线调试或抓取失败的具体痛点及代价，无法确认它替代哪一步负担。
+  pain_en: The material only says it builds AI brains for real-world robots and does not identify the
+    specific pain or cost of manual teaching, line-change debugging, or failed grasps, so the burden it
+    replaces cannot be confirmed.
+  current_alternative: 公开材料未说明现有替代方式；按机器人部署常见流程推断，可能包括人工示教、专用视觉系统和定制控制程序，但候选未证实。
+  current_alternative_en: The public material does not state current alternatives; by inference from common
+    robot deployment, these may include manual teaching, dedicated vision systems, and custom control
+    programs, but the candidate does not confirm this.
+  usage_reason: 推断：若模型能让机械臂在新物料或新工位上减少重新示教和定制编程，集成商会在换线频繁的工序选择它；但候选未说明具体动作、成功率或交付，无法判断选择理由。
+  usage_reason_en: 'Inference: if the model lets arms reduce re-teaching and custom programming for new
+    materials or stations, integrators would choose it in frequently changing processes; however, the
+    candidate describes no specific action, success rate, or deliverable, so the choice rationale cannot
+    be judged.'

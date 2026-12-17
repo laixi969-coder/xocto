@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMi6wFBVV95cUxNN2JzQzBQc01K
 summary: Agility Robotics Highlights Growing Commercial Momentum and Advances in Physical AI GlobeNewswire
 first_seen: '2026-12-17T02:26:21Z'
 last_seen: '2026-12-17T02:26:21Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

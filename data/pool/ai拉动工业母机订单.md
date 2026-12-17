@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ETUx2UU1MZnJ4
 summary: AI拉动工业母机订单 Jiemian.com
 first_seen: '2026-09-01T12:18:43Z'
 last_seen: '2026-09-01T14:56:33Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

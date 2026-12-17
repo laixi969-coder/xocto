@@ -23,7 +23,7 @@ summary: 🎯 Warframe Hack 2026 — free Warframe cheat for Windows 10/11. Enem
   on Steam.
 first_seen: '2026-12-03T21:33:32Z'
 last_seen: '2026-12-17T02:25:47Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

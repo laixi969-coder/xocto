@@ -1,0 +1,42 @@
+- id: req-initial-axiommath-2026-12-17
+  project_slug: axiommath
+  level: initial
+  reviewed_at: '2026-12-17T02:25:42Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决安全关键代码缺少可机器检查证明的痛点，旧流程与不采用后果清晰。
+    evidence_ids:
+    - ev-9a7dde0434cd0ee7
+    - ev-8032106c8a693bc4
+  - gate: consensus
+    status: insufficient
+    reason: 有社区讨论与 OpenSSL 合作信号，但缺少付费客户或持续采用证据。
+    evidence_ids:
+    - ev-9a7dde0434cd0ee7
+  - gate: model
+    status: insufficient
+    reason: 未披露定价或商业模式，买方可能是安全团队或基金会，属推断。
+    evidence_ids:
+    - ev-9a7dde0434cd0ee7
+  - gate: truth
+    status: insufficient
+    reason: AI 在证明中的具体角色与人工复核边界未说明，交付确定性待核验。
+    evidence_ids:
+    - ev-9a7dde0434cd0ee7
+  next_validation: Axiom Math 官方关于 OpenSSL 验证的技术说明或定价页，披露 AI 承担的具体步骤与人工复核方式。
+  market: ''
+  job: 密码库维护者在发布 TLS 实现前，需要把协议规范写成可机器检查的证明，确认客户端行为符合规范。
+  job_en: Cryptographic library maintainers before releasing a TLS implementation need to turn the protocol
+    specification into machine-checkable proofs confirming client behavior matches the spec.
+  pain: 形式化证明需要专家手工编写，周期长、成本高，多数安全关键代码只能靠测试和人工审查。
+  pain_en: Formal proofs require expert manual authoring, taking long and costing much, so most security-critical
+    code relies on tests and human review.
+  current_alternative: 人工编写 Lean 或 Coq 证明，或仅依赖测试套件与代码审查。
+  current_alternative_en: Hand-writing Lean or Coq proofs, or relying only on test suites and code review.
+  usage_reason: 推断：相较专家从零手写证明，Axiom Math 的流程把规范到 Lean 证明的编写交给 AI 辅助，减少初稿编写这一步；安全团队在需要可机器检查证据的发布前会选择它。
+  usage_reason_en: 'Inference: versus experts writing proofs from scratch, Axiom Math''s workflow delegates
+    spec-to-Lean proof drafting to AI assistance, removing the first-draft step; security teams choose
+    it before releases needing machine-checkable evidence.'

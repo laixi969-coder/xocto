@@ -1,6 +1,6 @@
 ---
 slug: 李连杰已经在用seedance-26了
-name: 李连杰，已经在用Seedance 2.6了！
+name: Seedance 2.6
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://qbitai.com/2026/12/517567.html
 summary: 用上了5年前的芯片
 first_seen: '2026-12-17T02:26:14Z'
 last_seen: '2026-12-17T02:26:14Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# 李连杰，已经在用Seedance 2.6了！
+# Seedance 2.6
 
 用上了5年前的芯片
 

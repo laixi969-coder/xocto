@@ -1,0 +1,42 @@
+- id: req-initial-arden-2026-12-17
+  project_slug: arden
+  level: initial
+  reviewed_at: '2026-12-17T02:25:42Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 只知是本地优先的个人代理，说不清它处理什么材料、替代哪一步旧流程，痛点尚未识别。
+    evidence_ids:
+    - ev-24418adb502d3b7a
+  - gate: consensus
+    status: insufficient
+    reason: 社区讨论很少且无评论，没有采用或使用反馈证据。
+    evidence_ids:
+    - ev-24418adb502d3b7a
+  - gate: model
+    status: insufficient
+    reason: 开源项目，公开材料未说明付费路径或商业交付方式。
+    evidence_ids:
+    - ev-24418adb502d3b7a
+  - gate: truth
+    status: insufficient
+    reason: 缺少功能说明、部署文档或实测，无法判断交付是否确定及人工边界。
+    evidence_ids:
+    - ev-24418adb502d3b7a
+  next_validation: 收集该仓库的 README 或发布说明，确认 Arden 具体接收的材料、执行的动作与交付结果。
+  market: ''
+  job: Mac 用户在日常电脑操作中需要让本地代理读取本机文件并执行任务，同时希望数据留在本机。
+  job_en: Mac users doing everyday computer work want a local agent to read local files and carry out
+    tasks while keeping data on the machine.
+  pain: 公开材料只说明它是本地优先的个人代理，未说明具体处理什么材料、解决哪一步旧流程的麻烦，痛点尚无法确认。
+  pain_en: Public materials only describe it as a local-first personal agent, without saying what materials
+    it handles or which old workflow step it relieves, so the pain point cannot yet be confirmed.
+  current_alternative: 使用云端通用助手或 Mac 自带工具处理本机任务，但公开材料未说明 Arden 替代了其中哪一步。
+  current_alternative_en: Using cloud general assistants or built-in Mac tools for local tasks, but public
+    materials do not say which step Arden replaces.
+  usage_reason: 推断：对数据必须留在本机的 Mac 用户，本地运行可能减少把文件上传到云端的顾虑，但具体动作和交付未披露，选择理由尚不成立。
+  usage_reason_en: 'Inference: for Mac users who require data to stay on-device, local operation may reduce
+    concerns about uploading files to the cloud, but the specific actions and deliverables are undisclosed,
+    so the reason to choose it is not yet established.'

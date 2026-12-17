@@ -1,0 +1,43 @@
+- id: req-initial-anthropic-sdk-rust-2026-12-17
+  project_slug: anthropic-sdk-rust
+  level: initial
+  reviewed_at: '2026-12-17T02:25:47Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 Rust 服务接入 Claude 模型时重复封装请求、鉴权与解析的痛点，旧做法是自行封装 HTTP 或跨语言桥接，结构上成立。
+    evidence_ids:
+    - ev-8c3745eaed9e06dc
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有仓库星标与议题数，未见开发者反馈或采用案例，无法判断 Rust 团队是否已把它纳入工作流。
+    evidence_ids:
+    - ev-8c3745eaed9e06dc
+  - gate: model
+    status: insufficient
+    reason: 这是 Anthropic 官方开源客户端，未见定价或收费路径，商业上更像生态投入而非独立收入来源，属判断。
+    evidence_ids:
+    - ev-8c3745eaed9e06dc
+  - gate: truth
+    status: insufficient
+    reason: 公开测试版，重试、流式与错误处理等交付细节未在材料中说明，承诺能否确定性交付尚不清楚。
+    evidence_ids:
+    - ev-8c3745eaed9e06dc
+  next_validation: 收集该仓库的 issue 与讨论，确认开发者实际报告的重试、流式与错误处理问题及维护响应情况。
+  market: ''
+  job: Rust 后端工程师在把 Claude 模型接入已有 Rust 服务时，需要处理请求构造、鉴权、响应解析与错误处理，让模型调用能稳定跑在生产代码里。
+  job_en: Rust backend engineers integrating Claude models into existing Rust services must handle request
+    construction, auth, response parsing and error handling so model calls run reliably in production
+    code.
+  pain: 没有官方客户端时，团队要自己封装 HTTP 请求、维护鉴权与重试逻辑，模型 API 变更时还要逐处修改，这部分工作重复且容易出错。
+  pain_en: Without an official client, teams hand-roll HTTP requests and maintain auth and retry logic,
+    and must patch every call site when the model API changes; the work is repetitive and error-prone.
+  current_alternative: 团队自行用 HTTP 库封装 Claude API，或通过其他语言的 SDK 加桥接层间接调用。
+  current_alternative_en: Teams wrap the Claude API with their own HTTP library, or call it indirectly
+    through another language's SDK plus a bridge layer.
+  usage_reason: 推断：相较自行封装 HTTP 请求，官方客户端把鉴权、请求构造与响应解析收敛到一处，团队在接入或升级模型 API 时不必逐处改动调用代码，因此已有 Rust 后端的团队在新增模型调用时会优先选它。
+  usage_reason_en: 'Inference: compared with hand-rolled HTTP calls, the official client centralizes auth,
+    request construction and response parsing, so teams do not patch every call site when integrating
+    or upgrading the model API; teams with existing Rust backends would prefer it when adding model calls.'

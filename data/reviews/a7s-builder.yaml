@@ -1,0 +1,43 @@
+- id: req-initial-a7s-builder-2026-12-17
+  project_slug: a7s-builder
+  level: initial
+  reviewed_at: '2026-12-17T02:25:47Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决从需求到可部署全栈应用需跨多个技术栈搭建的问题，旧流程是手动搭模板并配置云与支付。
+    evidence_ids:
+    - ev-322e9b3d076e88ba
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星标与分叉数，缺少用户评价或案例证明生成结果被实际部署使用。
+    evidence_ids:
+    - ev-322e9b3d076e88ba
+  - gate: model
+    status: insufficient
+    reason: 开源 MIT 许可但未披露托管或付费路径，商业模式无法判断。
+    evidence_ids:
+    - ev-322e9b3d076e88ba
+  - gate: truth
+    status: insufficient
+    reason: 生成代码能否稳定部署、支付接入是否可用未说明，交付确定性待核验。
+    evidence_ids:
+    - ev-322e9b3d076e88ba
+  next_validation: 收集该仓库的 issue 与讨论，核验生成项目的实际部署成功率及支付模块可用性。
+  market: ''
+  job: 独立开发者或小团队在需要快速上线一个带支付和存储的 Web 产品时，要把需求变成可部署到 Cloudflare 的全栈代码。
+  job_en: Independent developers or small teams need to turn requirements into deployable Cloudflare full-stack
+    code when quickly launching a web product with payments and storage.
+  pain: 从零搭建前端、后端、数据库与支付接入需要跨多个技术栈，对非专业开发者门槛高，对独立开发者则耗时。
+  pain_en: Building frontend, backend, database and payment integration from scratch spans multiple stacks,
+    which is a high barrier for non-specialists and time-consuming for independent developers.
+  current_alternative: 使用通用 AI 编程助手逐文件生成代码，或手动搭建模板项目并自行配置 Cloudflare 与支付。
+  current_alternative_en: Using general AI coding assistants to generate code file by file, or manually
+    scaffolding a template project and configuring Cloudflare and payments oneself.
+  usage_reason: 推断：相较通用编程助手逐文件生成，该构建器把 Cloudflare 存储、支付与增长模块打包进生成流程，减少自行拼接基础设施和支付接入的步骤，适合想快速上线小产品的独立开发者。
+  usage_reason_en: 'Inference: compared with general coding assistants generating file by file, this builder
+    bundles Cloudflare storage, payments and growth modules into the generation flow, reducing the steps
+    of stitching infrastructure and payment integration, which suits independent developers wanting to
+    launch small products quickly.'

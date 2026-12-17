@@ -1,0 +1,41 @@
+- id: req-initial-minute-2026-12-17
+  project_slug: minute
+  level: initial
+  reviewed_at: '2026-12-17T02:26:21Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决会后整理会议纪要的需求，痛点是手工整理耗时和录音外传顾虑；具体交付质量仍待核验。
+    evidence_ids:
+    - ev-7b38ae9b33d047ec
+  - gate: consensus
+    status: insufficient
+    reason: 只有产品定位和少量社区讨论，没有用户反馈或采用案例证明场景已被接受。
+    evidence_ids:
+    - ev-7b38ae9b33d047ec
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、买方或收费方式；本地部署可能面向个人或企业，但这是判断而非事实。
+    evidence_ids:
+    - ev-7b38ae9b33d047ec
+  - gate: truth
+    status: insufficient
+    reason: 离线处理与保密边界是核心承诺，但候选未说明模型、数据留存和人工核对流程。
+    evidence_ids:
+    - ev-7b38ae9b33d047ec
+  next_validation: 收集 Minute 官方页面或文档中关于输入格式、本地模型、数据留存和定价的说明。
+  market: ''
+  job: 会议组织者在会后整理录音或记录时，用 Minute 在本地生成会议纪要，并核对后交付。
+  job_en: A meeting organizer processes recordings or notes after a meeting with Minute to generate minutes
+    locally, then reviews and delivers them.
+  pain: 会后手工整理纪要耗时，把录音交给云端服务又可能带来保密顾虑；这是基于产品定位的工作流推理。
+  pain_en: Writing minutes by hand after meetings takes time, while sending recordings to cloud services
+    can raise confidentiality concerns; this is workflow inference from the product positioning.
+  current_alternative: 人工听录音记笔记，或使用云端会议记录工具。
+  current_alternative_en: Manual note-taking from recordings, or cloud-based meeting notetakers.
+  usage_reason: 推断：相比人工整理，Minute 在本地把会议内容转成纪要，减少逐段听写和上传录音的步骤，适合对保密有要求的会议组织者；实际输出质量尚未核验。
+  usage_reason_en: 'Inference: compared with manual notes, Minute turns meeting content into minutes locally,
+    reducing transcription and recording-upload steps for organizers with confidentiality needs; output
+    quality is unverified.'

@@ -22,7 +22,7 @@ summary: 'Curated AI list to trade smarter with GPT-6.3 Astra: 37 skills, 109 on
   MCP servers & 1,050+ free tools.'
 first_seen: '2026-12-17T02:25:47Z'
 last_seen: '2026-12-17T02:25:47Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

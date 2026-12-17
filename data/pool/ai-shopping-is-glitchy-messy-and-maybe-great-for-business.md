@@ -27,7 +27,7 @@ summary: 'The spirit of enterprise was alive and well in September 1916 at a new
   Store , the change from … Read the full story at The Verge.'
 first_seen: '2026-12-17T02:26:14Z'
 last_seen: '2026-12-17T02:26:14Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

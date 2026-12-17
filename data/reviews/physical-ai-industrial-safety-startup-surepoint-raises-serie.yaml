@@ -1,0 +1,44 @@
+- id: req-initial-physical-ai-industrial-safety-startup-surepoint-raises-serie-2026-12-17
+  project_slug: physical-ai-industrial-safety-startup-surepoint-raises-serie
+  level: initial
+  reviewed_at: '2026-12-17T02:26:21Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它可能解决工业现场隐患识别与整改任务分派，但材料未说明具体痛点、输入、动作和交付，价值结构尚不能成立。
+    evidence_ids:
+    - ev-91652e7f9cd14b74
+  - gate: consensus
+    status: insufficient
+    reason: 只有融资报道，没有客户采用、用户反馈或重复使用证据，无法判断安全团队是否形成使用共识。
+    evidence_ids:
+    - ev-91652e7f9cd14b74
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、买方、部署方式或收费路径；融资只说明投资方关注，不能证明商业闭环。
+    evidence_ids:
+    - ev-91652e7f9cd14b74
+  - gate: truth
+    status: insufficient
+    reason: 未说明隐患识别准确率、人工复核边界、安全责任归属或交付是否确定，无法判断承诺能否可靠兑现。
+    evidence_ids:
+    - ev-91652e7f9cd14b74
+  next_validation: 收集 Surepoint 官方产品页或客户案例，确认其输入材料、巡检动作、交付物及人工复核边界。
+  market: ''
+  job: 工厂安全负责人或安全工程师在巡检高风险作业区域时，处理现场图像、隐患记录和整改材料，完成隐患识别与整改任务分派。
+  job_en: Plant safety managers or engineers inspect high-risk work areas, handling site images, hazard
+    records, and corrective materials to identify hazards and assign remediation tasks.
+  pain: 材料只称其为工业安全物理 AI，未说明人工巡检的具体痛点、漏检后果或现有替代方式，因此无法确认它解决的是哪一步负担。
+  pain_en: The material only calls it industrial-safety physical AI and does not identify the specific
+    pain of manual inspection, the cost of missed hazards, or current alternatives, so the burden it removes
+    cannot be confirmed.
+  current_alternative: 公开材料未说明现有替代方式；按工业安全常见流程推断，可能包括人工巡检、纸质检查表和固定摄像头，但候选未证实。
+  current_alternative_en: The public material does not state current alternatives; by inference from common
+    industrial-safety practice, these may include manual inspection, paper checklists, and fixed cameras,
+    but the candidate does not confirm this.
+  usage_reason: 推断：若系统能自动从现场图像识别隐患并生成可核对的整改任务，安全团队可减少逐项人工查看和录入；但候选未说明具体动作或结果，无法判断用户为何选择它。
+  usage_reason_en: 'Inference: if the system automatically identifies hazards from site images and generates
+    verifiable corrective tasks, safety teams could reduce manual review and data entry; however, the
+    candidate describes no specific action or result, so user choice cannot be explained.'

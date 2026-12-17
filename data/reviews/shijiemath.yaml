@@ -1,0 +1,43 @@
+- id: req-initial-shijiemath-2026-12-17
+  project_slug: shijiemath
+  level: initial
+  reviewed_at: '2026-12-17T02:25:47Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决高考数学复习材料互动化与离线可用的问题，痛点具体，旧做法是教师手工编写讲义或使用联网题库。
+    evidence_ids:
+    - ev-48ba479cca5a6d10
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星标与分叉，属于关注度，未显示教师或学生的实际采用与持续使用。
+    evidence_ids:
+    - ev-48ba479cca5a6d10
+  - gate: model
+    status: insufficient
+    reason: 项目免费开源，未披露付费路径；可能的买方是学校、教辅机构或教师个人，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-48ba479cca5a6d10
+  - gate: truth
+    status: insufficient
+    reason: 未说明 AI 生成教材的准确性与人工校对边界，数学内容出错风险需要核验。
+    evidence_ids:
+    - ev-48ba479cca5a6d10
+  next_validation: 收集该仓库的 issue、讨论或发布说明，确认 AI 套件生成教材的实际流程、人工校对方式与是否有教师使用反馈。
+  market: ''
+  job: 高中数学教师或教研人员为 2027 年安徽高考学生准备复习材料时，把教材内容交给 AI 套件生成可离线使用的互动教材，学生据此练习并核对答案。
+  job_en: High-school math teachers or curriculum staff preparing review material for 2027 Anhui gaokao
+    students hand textbook content to the AI kit to generate offline interactive textbooks that students
+    use to practice and check answers.
+  pain: 省级高考复习材料通常靠教师手工整理题目与解析，互动化需要额外制作，离线可用的成品稀缺。
+  pain_en: Provincial gaokao review material is usually assembled by teachers by hand, interactivity requires
+    extra production work, and offline-ready finished material is scarce.
+  current_alternative: 教师手工编写讲义与题库，或使用在线题库和商业教辅，后者往往需要联网且带广告。
+  current_alternative_en: Teachers hand-write handouts and question banks, or use online question banks
+    and commercial study guides, which often require internet access and carry ads.
+  usage_reason: 推断：套件把教材内容直接转成可离线打开的互动教材，省去教师逐题制作互动页面的步骤，因此需要离线复习材料的教师和学生会选择它；公开材料未显示实际使用或付费。
+  usage_reason_en: 'Inference: the kit turns textbook content directly into offline-openable interactive
+    textbooks, removing the step of building interactive pages question by question, so teachers and students
+    needing offline review material would choose it; public material shows no actual usage or payment.'

@@ -1,11 +1,13 @@
 ---
 slug: ollama-ollama-v04023
-name: 'ollama/ollama: v0.40.23'
+name: Ollama
 builder: ollama
 category: ''
-summary_zh: ''
+summary_zh: Ollama 是本地运行大模型的工具，本次更新让它能直接下载并运行三个输出选项、概率与评分的决策模型，开发者可在本机对文本或图片提问并拿到结构化判断结果。
 inspiration: ''
-summary_en: ''
+summary_en: Ollama is a tool for running large models locally; this release lets it download and run three
+  decision models that return choices, probabilities and scores, so developers can ask questions about
+  text or images on their own machine and get structured judgments.
 inspiration_en: ''
 priority_review: false
 project_type: open_source
@@ -49,7 +51,7 @@ summary: "## Nemotron 3.5 Decision 8B\r\n\r\nNVIDIA's [nemotron-3.5-decision](ht
   \ https://github.com/ollama/ollama/compare/v0.40.22...v0.40.23-rc0"
 first_seen: '2026-12-17T02:25:47Z'
 last_seen: '2026-12-17T02:25:47Z'
-status: pending_filter
+status: market_context
 sources:
 - github
 sightings:
@@ -61,7 +63,7 @@ sightings:
   kind: news
 ---
 
-# ollama/ollama: v0.40.23
+# Ollama
 
 ## Nemotron 3.5 Decision 8B
 

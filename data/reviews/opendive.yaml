@@ -1,0 +1,41 @@
+- id: req-initial-opendive-2026-12-17
+  project_slug: opendive
+  level: initial
+  reviewed_at: '2026-12-17T02:25:42Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它解决什么需求、什么痛点尚无法从资料还原，仅知是 Skydive 的跨平台替代品。
+    evidence_ids:
+    - ev-a05e0df51bb888af
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：价值关证据不足，且没有可归因到该项目的采用或讨论证据。
+    evidence_ids:
+    - ev-a05e0df51bb888af
+  - gate: model
+    status: insufficient
+    reason: 未进入：价值关证据不足，资料也未说明开源项目的付费或维护模式。
+    evidence_ids:
+    - ev-a05e0df51bb888af
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值关证据不足，无法核对交付是否确定发生及人工边界。
+    evidence_ids:
+    - ev-a05e0df51bb888af
+  next_validation: 收集 Opendive 仓库 README 与发布说明，确认其具体输入、动作、交付及与 Skydive 的差异。
+  market: ''
+  job: 候选资料未说明谁会在什么情况下打开 Opendive，也未说明它处理什么材料、完成什么任务。
+  job_en: The candidate material does not state who opens Opendive, in what situation, with what materials,
+    or to complete what task.
+  pain: 资料只称其为 Skydive 替代品，未说明现有 Skydive 或跨平台使用中的具体痛点。
+  pain_en: The material only calls it a Skydive alternative and does not describe a specific pain in using
+    Skydive or working across platforms.
+  current_alternative: 资料指向 Skydive，但未说明用户当前如何使用它，也未说明替代发生在哪一步。
+  current_alternative_en: The material points to Skydive but does not explain how users currently use
+    it or which step is being replaced.
+  usage_reason: 无法判断用户为何会选择 Opendive：资料未给出相较 Skydive 的具体动作、交付或可核对结果。
+  usage_reason_en: 'It is not possible to determine why users would choose Opendive: the material gives
+    no concrete action, deliverable, or checkable result compared with Skydive.'

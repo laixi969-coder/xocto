@@ -1,0 +1,43 @@
+- id: req-initial-google-launches-gemini-ai-assistant-to-handle-emails-and-err-2-2026-12-17
+  project_slug: google-launches-gemini-ai-assistant-to-handle-emails-and-err-2
+  level: initial
+  reviewed_at: '2026-12-17T02:26:21Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决邮件回复与日常事务逐条处理耗时、易遗漏的痛点，旧做法是手动阅读、写回复和安排日程，结构上成立。
+    evidence_ids:
+    - ev-11436fee3bec7c0e
+  - gate: consensus
+    status: insufficient
+    reason: 仅有媒体报道发布，未见用户采用、留存或重复使用数据，共识强度未知。
+    evidence_ids:
+    - ev-11436fee3bec7c0e
+    - ev-0d254576a597d0a3
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与付费路径，买方可能是个人订阅或企业席位，属推断而非已验证事实。
+    evidence_ids:
+    - ev-11436fee3bec7c0e
+  - gate: truth
+    status: insufficient
+    reason: 未说明发送前的人工确认边界与出错处理，交付确定性尚缺公开材料。
+    evidence_ids:
+    - ev-11436fee3bec7c0e
+  next_validation: 收集 Gemini 官方产品页或定价页，确认邮件与事务处理的具体流程、人工确认边界及收费方式。
+  market: ''
+  job: 个人用户在收件箱邮件堆积、日常待办零散时，让助手读取邮件内容并起草回复、安排事务，最终拿到可发送的回复草稿或已安排的日程。
+  job_en: When inboxes pile up and daily to-dos are scattered, individual users have the assistant read
+    emails, draft replies and arrange errands, receiving sendable drafts or scheduled tasks.
+  pain: 邮件回复与日常事务需要逐封阅读、逐条安排，重复且耗时，容易遗漏或拖延。
+  pain_en: Replying to emails and arranging errands requires reading each message and scheduling each
+    item, which is repetitive, time-consuming and easy to delay or miss.
+  current_alternative: 用户自己逐封阅读邮件、手动写回复、在日历或备忘录里逐条安排事务，或使用邮箱自带的简单模板与提醒。
+  current_alternative_en: Users read emails one by one, write replies manually and schedule errands in
+    calendars or notes, or rely on basic email templates and reminders.
+  usage_reason: 推断：相较逐封手动处理，助手直接读取邮件内容并生成可发送的回复草稿、代为安排事务，减少逐封阅读和起草的步骤，因此收件箱负担重的个人用户会在邮件堆积时选择它。
+  usage_reason_en: 'Inference: compared with handling each email manually, the assistant reads message
+    content, produces sendable reply drafts and arranges errands, cutting the steps of reading and drafting
+    one by one, so users with heavy inbox loads would choose it when messages pile up.'

@@ -1,0 +1,41 @@
+- id: req-initial-polyact-2026-12-17
+  project_slug: polyact
+  level: initial
+  reviewed_at: '2026-12-17T02:25:42Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它解决什么需求、什么痛点尚无法从资料还原，仅知可并行处理多个编码任务。
+    evidence_ids:
+    - ev-b708ba58b8415e39
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：价值关证据不足，且没有可归因到该项目的采用或讨论证据。
+    evidence_ids:
+    - ev-b708ba58b8415e39
+  - gate: model
+    status: insufficient
+    reason: 未进入：价值关证据不足，资料也未说明开源项目的付费或维护模式。
+    evidence_ids:
+    - ev-b708ba58b8415e39
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值关证据不足，无法核对并行任务的交付是否确定发生及人工边界。
+    evidence_ids:
+    - ev-b708ba58b8415e39
+  next_validation: 收集 PolyAct 仓库 README 与发布说明，确认其任务输入、并行执行方式、交付结果及与现有编码代理的差异。
+  market: ''
+  job: 候选资料未说明哪位开发者在什么情况下使用 PolyAct，也未说明它处理什么代码或任务、完成什么任务。
+  job_en: The candidate material does not state which developer uses PolyAct, in what situation, with
+    what code or tasks, or to complete what task.
+  pain: 资料只称其可并行处理多个任务，未说明现有编码代理或手工流程中的具体痛点。
+  pain_en: The material only says it works on multiple tasks in parallel and does not describe a specific
+    pain in current coding agents or manual workflows.
+  current_alternative: 资料未说明开发者当前使用什么编码代理或手工方式，也未说明替代发生在哪一步。
+  current_alternative_en: The material does not explain which coding agents or manual methods developers
+    currently use or which step is being replaced.
+  usage_reason: 无法判断开发者为何会选择 PolyAct：资料未给出相较现有编码代理的具体动作、交付或可核对结果。
+  usage_reason_en: 'It is not possible to determine why developers would choose PolyAct: the material
+    gives no concrete action, deliverable, or checkable result compared with existing coding agents.'

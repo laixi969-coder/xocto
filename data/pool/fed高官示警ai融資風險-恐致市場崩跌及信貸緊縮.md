@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZR0tDNnR3M2JM
 summary: Fed高官示警AI融資風險 恐致市場崩跌及信貸緊縮 世界新聞網
 first_seen: '2026-12-17T02:26:21Z'
 last_seen: '2026-12-17T02:26:21Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

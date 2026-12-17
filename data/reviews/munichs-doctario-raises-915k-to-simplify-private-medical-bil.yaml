@@ -1,0 +1,42 @@
+- id: req-initial-munichs-doctario-raises-915k-to-simplify-private-medical-bil-2026-12-17
+  project_slug: munichs-doctario-raises-915k-to-simplify-private-medical-bil
+  level: initial
+  reviewed_at: '2026-12-17T02:26:21Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决私人医疗账单中整理诊疗记录、匹配收费项目和核对保险材料的需求；诊所已有手工账单处理的旧流程。
+    evidence_ids:
+    - ev-202665aa1e8dd7a5
+  - gate: consensus
+    status: insufficient
+    reason: 仅有融资消息，没有诊所客户案例、使用反馈或采用数据，尚不能确认账单人员是否已将其用于实际工作。
+    evidence_ids:
+    - ev-202665aa1e8dd7a5
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、收费方式或客户付费数据；买方可能是私人诊所或账单服务商，但这是推断，不是已验证事实。
+    evidence_ids:
+    - ev-202665aa1e8dd7a5
+  - gate: truth
+    status: insufficient
+    reason: 未说明 AI 如何核对收费项目与保险规则、人工审核边界及账单错误责任，无法确认交付确定性。
+    evidence_ids:
+    - ev-202665aa1e8dd7a5
+  next_validation: 收集 Doctario 官方产品页、定价页或诊所客户案例，核验账单生成流程、人工审核步骤、收费方式与交付结果。
+  market: ''
+  job: 私人医疗诊所或账单人员在患者就诊后，整理诊疗记录、收费项目和保险材料，生成并核对私人医疗账单。
+  job_en: After a patient visit, private medical clinics or billing staff organize treatment records,
+    charge items, and insurance materials to generate and check private medical bills.
+  pain: 私人医疗账单需要把诊疗记录、收费项目和保险规则对应起来，人工整理与核对容易遗漏或出错，并增加诊所的行政负担。
+  pain_en: Private medical bills require matching treatment records, charge items, and insurance rules;
+    manual organization and checking can miss or misstate items and add administrative burden to clinics.
+  current_alternative: 诊所通常由账单人员或外部账单服务商手工整理诊疗记录、录入收费项目并核对保险材料，再生成账单。
+  current_alternative_en: Clinics typically have billing staff or external billing services manually organize
+    treatment records, enter charge items, check insurance materials, and generate bills.
+  usage_reason: 推断：若 Doctario 能从诊疗记录和保险材料中提取收费项目并核对账单，诊所可减少手工录入和逐项检查的步骤，因此私人诊所的账单人员会考虑使用；实际减少哪些步骤仍待核验。
+  usage_reason_en: 'Inference: if Doctario can extract charge items from treatment records and insurance
+    materials and check bills, clinics could reduce manual entry and item-by-item checking, so private
+    clinic billing staff would consider it; the steps actually reduced remain to be verified.'

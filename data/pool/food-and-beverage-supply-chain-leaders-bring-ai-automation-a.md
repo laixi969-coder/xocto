@@ -22,7 +22,7 @@ summary: Food and beverage supply chain leaders bring AI, automation and fulfill
   2026 Supply Chain Management Review
 first_seen: '2026-09-01T13:33:00Z'
 last_seen: '2026-09-01T14:56:33Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

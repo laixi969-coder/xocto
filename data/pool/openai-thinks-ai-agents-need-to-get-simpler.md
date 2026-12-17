@@ -27,7 +27,7 @@ summary: 'Since the hype around AI agents picked up speed, the industry has decl
   with The Verge , Sottiaux says OpenAI … Read the full story at The Verge.'
 first_seen: '2026-12-17T02:26:14Z'
 last_seen: '2026-12-17T02:26:14Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

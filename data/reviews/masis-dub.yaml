@@ -1,0 +1,43 @@
+- id: req-initial-masis-dub-2026-12-17
+  project_slug: masis-dub
+  level: initial
+  reviewed_at: '2026-12-17T02:25:47Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多语种视频配音的成本与周期问题，旧做法是外包配音棚或人工录制，痛点具体且交付可核对。
+    evidence_ids:
+    - ev-53d205780ced9df7
+  - gate: consensus
+    status: insufficient
+    reason: 仅有约 40 个星标的公开仓库，缺少用户评价、客户案例或重复使用证据，采用共识尚未形成。
+    evidence_ids:
+    - ev-53d205780ced9df7
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价与付费路径，买方可能是内容团队或创作者，收费方式属推断而非已验证事实。
+    evidence_ids:
+    - ev-53d205780ced9df7
+  - gate: truth
+    status: insufficient
+    reason: 600 多种语言与原声保留的承诺缺少可复现实测，音色一致性与人工校对边界尚未核验。
+    evidence_ids:
+    - ev-53d205780ced9df7
+  next_validation: 收集该仓库的 issue、discussion 或可复现实测记录，核验多语种配音的音色保留效果与实际交付流程。
+  market: ''
+  job: 内容团队在把已剪好的视频发布到多语言市场时，需要把原片翻译配音并保留原说话人音色，最终拿到可直接上线的多语种音轨。
+  job_en: Content teams publishing a finished video to multiple language markets need to translate and
+    dub the original while keeping the speaker's voice, ending with ready-to-publish multi-language audio
+    tracks.
+  pain: 多语种配音过去依赖外包配音棚或人工逐句录制，成本高、周期长，且难以保持原说话人音色一致。
+  pain_en: Multi-language dubbing has relied on outsourced studios or line-by-line human recording, which
+    is costly, slow, and hard to keep the original speaker's voice consistent.
+  current_alternative: 外包配音公司、人工录制，或使用通用翻译加语音合成工具逐段拼接。
+  current_alternative_en: Outsourced dubbing vendors, manual recording, or generic translation plus speech-synthesis
+    tools stitched together segment by segment.
+  usage_reason: 推断：相较外包配音，它把翻译、合成与音轨对齐放在同一条本地流水线里，减少逐句录制与来回返工，因此需要频繁发布多语种视频、又在意音色一致与数据不出本地的团队会优先试用。
+  usage_reason_en: 'Inference: compared with outsourced dubbing, it puts translation, synthesis and track
+    alignment in one local pipeline, cutting line-by-line recording and rework, so teams that publish
+    multilingual videos often and care about voice consistency and local data handling would try it first.'

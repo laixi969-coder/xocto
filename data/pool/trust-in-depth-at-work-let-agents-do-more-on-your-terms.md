@@ -31,7 +31,7 @@ summary: 'AI agents can now move money, make consequential decisions, and act on
   system must account for what happens when a step goes wrong. One response is keeping a person in'
 first_seen: '2026-12-17T02:26:13Z'
 last_seen: '2026-12-17T02:26:13Z'
-status: pending_filter
+status: rejected
 sources:
 - officialfeeds
 sightings:

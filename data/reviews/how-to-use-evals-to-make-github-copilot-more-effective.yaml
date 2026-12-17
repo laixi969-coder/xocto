@@ -1,0 +1,43 @@
+- id: req-initial-how-to-use-evals-to-make-github-copilot-more-effective-2026-12-17
+  project_slug: how-to-use-evals-to-make-github-copilot-more-effective
+  level: initial
+  reviewed_at: '2026-12-17T02:26:13Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决技能上线后如何确认每步做对、换模型是否仍达标的问题，痛点具体且不验收的代价明确。
+    evidence_ids:
+    - ev-105bcad05e9541e9
+  - gate: consensus
+    status: insufficient
+    reason: 官方指南说明了用法，但未见团队采用、留存或付费的公开证据。
+    evidence_ids:
+    - ev-105bcad05e9541e9
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与买方，可能随 Copilot 订阅提供，也可能按评测用量收费，属推断。
+    evidence_ids:
+    - ev-105bcad05e9541e9
+  - gate: truth
+    status: insufficient
+    reason: 评测结果仍需人判断是否达标，指南未说明误判率与人工复核边界。
+    evidence_ids:
+    - ev-105bcad05e9541e9
+  next_validation: 查找 Copilot Evals 的官方定价或计费说明页，确认评测是否单独收费及计价方式。
+  market: ''
+  job: 开发团队把重复性任务固化为 Copilot 技能后，需要用真实输入和多个模型运行评测，判断技能是否稳定达标，并定位需要修改的地方。
+  job_en: After encoding recurring tasks as Copilot skills, development teams need to run evals with real
+    inputs and multiple models to judge whether a skill reliably meets expectations and locate what needs
+    fixing.
+  pain: 技能在日常使用中看似可用，但换输入或换模型后是否每步都做对难以判断，问题往往到交付后才暴露。
+  pain_en: A skill may look usable day to day, but whether it gets every step right under different inputs
+    or models is hard to judge, and problems often surface only after delivery.
+  current_alternative: 靠人工抽查输出、凭经验判断，或临时写脚本对比结果，缺少可重复的验收方式。
+  current_alternative_en: Manual spot-checking of outputs, judgment by experience, or ad hoc scripts to
+    compare results, without a repeatable acceptance method.
+  usage_reason: 推断：相较人工抽查，它把“好结果”的预期写成可重复运行的评测，一次运行即可对照多个输入和模型，减少逐条比对与事后返工的负担，因此维护多个技能的团队会在技能上线或换模型时选择它。
+  usage_reason_en: 'Inference: compared with manual spot-checking, it turns expectations for a good result
+    into a repeatable eval that checks multiple inputs and models in one run, reducing line-by-line comparison
+    and rework, so teams maintaining several skills would choose it at launch or when switching models.'

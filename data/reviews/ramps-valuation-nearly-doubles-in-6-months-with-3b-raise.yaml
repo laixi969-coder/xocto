@@ -1,0 +1,43 @@
+- id: req-initial-ramps-valuation-nearly-doubles-in-6-months-with-3b-raise-2026-12-17
+  project_slug: ramps-valuation-nearly-doubles-in-6-months-with-3b-raise
+  level: initial
+  reviewed_at: '2026-12-17T02:26:14Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决财务团队处理票据、归类费用和走审批的旧任务，手工核对耗时易错，价值结构成立。
+    evidence_ids:
+    - ev-46135f4a479d1d1a
+  - gate: consensus
+    status: insufficient
+    reason: 材料只显示融资与估值，未给出客户采用、留存或复购数据，共识证据不足。
+    evidence_ids:
+    - ev-46135f4a479d1d1a
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与付费路径，买方可能是企业财务部门，但收入模式仍待核验。
+    evidence_ids:
+    - ev-46135f4a479d1d1a
+  - gate: truth
+    status: insufficient
+    reason: AI 工具的具体动作与交付结果未在材料中说明，确定性交付仍待核验。
+    evidence_ids:
+    - ev-46135f4a479d1d1a
+  next_validation: 收集 Ramp 官方定价页或客户案例，核验其 AI 工具的具体动作、交付结果与付费方式。
+  market: ''
+  job: 企业财务团队在月度报销和支出审批时，处理发票、收据与交易记录，完成费用归类、审批流转和支出管理。
+  job_en: Corporate finance teams process invoices, receipts, and transaction records during monthly reimbursement
+    and spend approval to complete expense categorization, approval routing, and spend management.
+  pain: 手工核对票据、归类费用和走审批流程耗时且易出错，财务团队需要可核对的支出管理结果。
+  pain_en: Manually checking receipts, categorizing expenses, and routing approvals is time-consuming
+    and error-prone; finance teams need verifiable spend management results.
+  current_alternative: 旧做法是财务人员用表格和邮件逐笔核对票据、手工归类并推动审批。
+  current_alternative_en: The old approach is for finance staff to check receipts one by one in spreadsheets
+    and email, categorize manually, and push approvals.
+  usage_reason: 推断：Ramp 把票据与交易记录集中处理并自动归类、流转审批，减少财务人员逐笔核对和手工归类这一步负担，因此需要可核对支出结果的企业财务团队会在报销与支出管理时选择它。
+  usage_reason_en: 'Inference: Ramp centralizes receipts and transaction records, automatically categorizes
+    them, and routes approvals, reducing the burden of line-by-line checking and manual categorization;
+    therefore finance teams needing verifiable spend results would choose it for reimbursement and spend
+    management.'

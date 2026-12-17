@@ -23,7 +23,7 @@ summary: 'Navigating AI Hallucination: Governance and Preventing Hallucinations 
   Analysis, 2026] Klover.ai'
 first_seen: '2026-09-01T10:08:10Z'
 last_seen: '2026-09-01T14:56:33Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

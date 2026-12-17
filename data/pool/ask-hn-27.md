@@ -21,7 +21,7 @@ canonical_url: https://news.ycombinator.com/item?id=50914832
 summary: Is the mood tense?
 first_seen: '2026-12-17T02:25:42Z'
 last_seen: '2026-12-17T02:25:42Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

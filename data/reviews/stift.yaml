@@ -1,0 +1,42 @@
+- id: req-initial-stift-2026-12-17
+  project_slug: stift
+  level: initial
+  reviewed_at: '2026-12-17T02:25:42Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它解决什么需求、什么痛点尚无法从一句定位中还原，缺少输入、动作与交付的具体描述。
+    evidence_ids:
+    - ev-7ebeb3b91738bf21
+  - gate: consensus
+    status: insufficient
+    reason: 仅有少量社区讨论，无采用或持续使用证据，无法判断场景共识。
+    evidence_ids:
+    - ev-7ebeb3b91738bf21
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、买方或收费方式，无法判断钱从哪来。
+    evidence_ids:
+    - ev-7ebeb3b91738bf21
+  - gate: truth
+    status: insufficient
+    reason: 无法核对交付是否确定发生，也未见人工确认边界或安全说明。
+    evidence_ids:
+    - ev-7ebeb3b91738bf21
+  next_validation: 收集 stift 官网的产品说明或演示文档，确认其接收的输入、执行的动作与最终交付物。
+  market: ''
+  job: 开发者在修改代码库时，需要把意图和上下文传达给编码代理并审阅其改动，以完成一次可合并的代码变更。
+  job_en: Developers modifying a codebase need to convey intent and context to a coding agent and review
+    its changes to produce a mergeable code change.
+  pain: 公开材料未说明具体痛点；从定位推断，代理改动难以在代码库中直接审阅和传达意图，但缺少用户抱怨或案例佐证。
+  pain_en: Public material states no specific pain; the positioning implies agent changes are hard to
+    review and direct in the codebase, but no user complaints or cases support this.
+  current_alternative: 推断：开发者目前在聊天窗口与代理对话，再在编辑器中手动审阅 diff。
+  current_alternative_en: 'Inference: developers currently converse with agents in chat windows and manually
+    review diffs in an editor.'
+  usage_reason: 推断：若 stift 能让意图传达与改动审阅发生在代码库内同一处，可减少在聊天窗口与编辑器之间切换和复述上下文的步骤；因功能细节未披露，尚不能确认。
+  usage_reason_en: 'Inference: if stift keeps intent handoff and change review in one place inside the
+    codebase, it could cut switching between chat and editor and restating context; unconfirmed because
+    feature details are undisclosed.'

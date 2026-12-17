@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcmpvUVZWdmlJ
 summary: Black Book Identifies Three Underreported Healthcare IT Capital Signals for 2027-2029 newswire.com
 first_seen: '2026-09-01T11:45:00Z'
 last_seen: '2026-09-01T14:56:33Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMizgFBVV95cUxQSXM2ckxTeTJu
 summary: Can You Trust the Price Tag? What AI Try-Ons Reveal About Online Product Quality Devdiscourse
 first_seen: '2026-12-17T02:26:21Z'
 last_seen: '2026-12-17T02:26:21Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

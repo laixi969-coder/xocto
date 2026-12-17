@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMipwFBVV95cUxNNzVvZEdScDlM
 summary: Making the AI-powered case for legacy modernization MIT Technology Review
 first_seen: '2026-09-01T14:00:00Z'
 last_seen: '2026-09-01T14:56:33Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

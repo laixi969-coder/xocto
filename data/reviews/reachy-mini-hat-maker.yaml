@@ -1,0 +1,42 @@
+- id: req-initial-reachy-mini-hat-maker-2026-12-17
+  project_slug: reachy-mini-hat-maker
+  level: initial
+  reviewed_at: '2026-12-17T02:26:13Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它解决机器人外观定制的建模门槛，但帽子是可选装饰，不用也不影响机器人核心使用，刚性不足。
+    evidence_ids:
+    - ev-7d3b0cf8568a908b
+  - gate: consensus
+    status: insufficient
+    reason: 仅有2个点赞，没有用户反馈或采用证据，无法判断是否形成使用场景。
+    evidence_ids:
+    - ev-7d3b0cf8568a908b
+  - gate: model
+    status: insufficient
+    reason: 未见定价或付费路径，可能由硬件厂商作为生态配套提供，属于推断。
+    evidence_ids:
+    - ev-7d3b0cf8568a908b
+  - gate: truth
+    status: insufficient
+    reason: 打印与 NFC 写入是否需人工完成、生成模型是否可直接打印均未披露。
+    evidence_ids:
+    - ev-7d3b0cf8568a908b
+  next_validation: 收集该应用的官方说明或用户反馈，核验生成模型是否可直接打印以及 NFC 写入流程。
+  market: ''
+  job: Reachy Mini 机器人拥有者或教师在给机器人定制外观时，用一张图片生成可3D打印的帽子模型。
+  job_en: Reachy Mini robot owners or teachers customizing the robot's appearance use an image to generate
+    a 3D-printable hat model.
+  pain: 机器人外观定制需要建模技能，普通用户难以自行制作可打印的配件。
+  pain_en: Customizing robot appearance requires modeling skills, so ordinary users struggle to make printable
+    accessories themselves.
+  current_alternative: 用户可下载现成的开源帽子模型，或用通用3D建模软件手工建模。
+  current_alternative_en: Users can download existing open-source hat models or model manually in general
+    3D software.
+  usage_reason: 推断：它把图片直接转成可打印帽子，省去建模步骤，适合想快速换装的机器人爱好者；但帽子属于可选装饰，没有它机器人仍可正常使用，刚性不足。
+  usage_reason_en: 'Inference: it turns an image directly into a printable hat, skipping modeling, which
+    suits hobbyists wanting quick costume changes; but a hat is optional decoration and the robot works
+    without it, so the need is not rigid.'

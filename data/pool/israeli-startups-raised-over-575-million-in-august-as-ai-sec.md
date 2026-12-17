@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiaEFVX3lxTE5TOERFOFRjRzho
 summary: Israeli startups raised over $575 million in August as AI security dominates again calcalistech.com
 first_seen: '2026-09-01T11:52:00Z'
 last_seen: '2026-09-01T14:56:33Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

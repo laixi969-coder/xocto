@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMi1wFBVV95cUxOaFV3V2RiNzRJ
 summary: 'siliconindia Startup Funding Report: SpaceTech, DeepTech, AI and CleanTech siliconindia.com'
 first_seen: '2026-09-01T10:02:09Z'
 last_seen: '2026-09-01T14:56:33Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

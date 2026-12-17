@@ -1,0 +1,42 @@
+- id: req-initial-vocalclip-2026-12-17
+  project_slug: vocalclip
+  level: initial
+  reviewed_at: '2026-09-01T14:55:58Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决求职材料难以体现口头表达的问题，旧做法是文字简历或音频附件，结构上成立。
+    evidence_ids:
+    - ev-4cf1dcbedb7ba42e
+  - gate: consensus
+    status: insufficient
+    reason: 仅有少量社区讨论，缺少求职者或招聘方采用证据。
+    evidence_ids:
+    - ev-4cf1dcbedb7ba42e
+  - gate: model
+    status: insufficient
+    reason: 付费路径未披露；可能向求职者或招聘方收费，属推断。
+    evidence_ids:
+    - ev-4cf1dcbedb7ba42e
+  - gate: truth
+    status: insufficient
+    reason: 是否含 AI 处理、语音链接的隐私与有效期未说明，交付边界待核验。
+    evidence_ids:
+    - ev-4cf1dcbedb7ba42e
+  next_validation: 收集产品页或社区讨论中关于语音链接在招聘流程中的使用反馈与隐私说明。
+  market: ''
+  job: 求职者在投递简历时录制语音自我介绍并生成链接附在申请中，招聘方在筛选时通过链接收听。
+  job_en: Job seekers record a voice self-introduction and attach a link to their application, and recruiters
+    listen via the link during screening.
+  pain: 文字简历难以体现口头表达与沟通能力，求职者缺少低成本展示声音的方式，招聘方也难以快速判断。
+  pain_en: Text resumes poorly convey spoken communication skills, job seekers lack a low-cost way to
+    showcase their voice, and recruiters struggle to judge quickly.
+  current_alternative: 求职者通常只投文字简历，或自行录制音频文件通过邮件附件发送，招聘方需下载播放。
+  current_alternative_en: Job seekers usually submit text resumes only, or record audio files and send
+    them as email attachments that recruiters must download and play.
+  usage_reason: 推断：录制后直接生成可分享链接，省去上传音频文件和邮件附件这一步，因此需要展示口头表达的求职者会在投递时选择它。
+  usage_reason_en: 'Inference: recording directly produces a shareable link, skipping audio file upload
+    and email attachments, so job seekers who need to showcase spoken communication would choose it when
+    applying.'

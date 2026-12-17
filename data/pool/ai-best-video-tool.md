@@ -22,7 +22,7 @@ summary: Create hot AI photos and videos without all the annoying limits. Realis
   and millions already using it daily. Try now and grab your free credits - https://tinyurl.com/ai-hot-git
 first_seen: '2026-12-17T02:25:47Z'
 last_seen: '2026-12-17T02:25:47Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

@@ -1,6 +1,6 @@
 ---
 slug: 刚刚openai自研芯片推理性能超过英伟达gpt参与研发
-name: 刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发
+name: OpenAI
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://qbitai.com/2026/12/517511.html
 summary: “每瓦吞吐量就是收入。”
 first_seen: '2026-12-17T02:26:14Z'
 last_seen: '2026-12-17T02:26:14Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# 刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发
+# OpenAI
 
 “每瓦吞吐量就是收入。”
 

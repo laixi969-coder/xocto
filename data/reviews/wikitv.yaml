@@ -1,0 +1,42 @@
+- id: req-initial-wikitv-2026-12-17
+  project_slug: wikitv
+  level: initial
+  reviewed_at: '2026-12-17T02:25:42Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图把维基百科条目变成可观看节目，但材料只有一句功能描述，说不清具体痛点强度与不采用的后果。
+    evidence_ids:
+    - ev-293afcc193944957
+  - gate: consensus
+    status: insufficient
+    reason: 仅有社区讨论热度，没有用户反馈或采用证据，无法判断场景是否成立。
+    evidence_ids:
+    - ev-293afcc193944957
+  - gate: model
+    status: insufficient
+    reason: 未披露定价或付费路径，买方与收费方式均未知。
+    evidence_ids:
+    - ev-293afcc193944957
+  - gate: truth
+    status: insufficient
+    reason: 未说明生成内容的事实准确性、版权处理与人工确认边界，交付确定性无法判断。
+    evidence_ids:
+    - ev-293afcc193944957
+  next_validation: 收集 WikiTV 官网的定价页或示例成片页面，确认其交付形态、收费方式与内容审核说明。
+  market: ''
+  job: 内容创作者或教师拿到一篇维基百科条目，想把它变成可观看的节目用于科普或课堂展示。
+  job_en: A content creator or teacher takes a Wikipedia article and wants it turned into a watchable
+    show for science communication or classroom use.
+  pain: 把长文本改成节目需要写脚本、配音、剪辑等多步人工，门槛高、耗时长；但公开材料未说明用户是否真的为此困扰。
+  pain_en: Turning long text into a show requires scripting, voiceover and editing by hand, which is slow
+    and skill-heavy; public material does not show users actually feel this pain.
+  current_alternative: 用户目前可能自己写脚本并用视频工具制作，或直接阅读条目；材料未给出任何现有替代行为的证据。
+  current_alternative_en: Users may currently write scripts and use video tools themselves, or simply
+    read the article; the material gives no evidence of existing alternatives.
+  usage_reason: 推断：若生成质量可用，用户可省去脚本与剪辑环节，直接得到成片；但材料未说明交付是否确定、质量是否达标，因此选择动机尚不成立。
+  usage_reason_en: 'Inference: if output quality holds, users could skip scripting and editing and get
+    a finished show directly; but the material does not show delivery is reliable or quality sufficient,
+    so the reason to choose it is not yet established.'

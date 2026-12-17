@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiuwFBVV95cUxON3FnT0hlcXJE
 summary: AI Recruiting Startup Bags $3.71 Mn Seed Funding Led by Peak XV Analytics India Magazine
 first_seen: '2026-12-17T02:26:21Z'
 last_seen: '2026-12-17T02:26:21Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

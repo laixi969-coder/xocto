@@ -1,0 +1,44 @@
+- id: req-initial-lamie-and-drei-launch-ai-shopping-protection-product-2026-12-17
+  project_slug: lamie-and-drei-launch-ai-shopping-protection-product
+  level: initial
+  reviewed_at: '2026-12-17T02:26:21Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决网购纠纷中判断保障适用、整理证据和提交申请的需求；消费者已有联系平台、商家或保险客服的旧行为，痛点具体。
+    evidence_ids:
+    - ev-52ad49f37383e673
+  - gate: consensus
+    status: insufficient
+    reason: 仅有发布消息，没有用户采用、评价或客户案例；尚不能判断消费者是否愿意把购物保障交给该产品。
+    evidence_ids:
+    - ev-52ad49f37383e673
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、承保方、赔付责任或收费方式；可能由保险方或电商平台付费，但这是推断，不是已验证事实。
+    evidence_ids:
+    - ev-52ad49f37383e673
+  - gate: truth
+    status: insufficient
+    reason: 未说明 AI 如何核验订单与商品证据、人工审核边界及赔付确定性，无法确认承诺能否稳定交付。
+    evidence_ids:
+    - ev-52ad49f37383e673
+  next_validation: 收集 LAMIE 或 Drei 的官方产品页、保障条款或定价页，核验保障范围、承保责任、AI 处理步骤与人工审核边界。
+  market: ''
+  job: 消费者在网购后遇到商品问题或纠纷时，整理订单、商品描述和问题证据，向购物保障产品提交申请并取得处理结果。
+  job_en: After a shopping problem or dispute, consumers organize orders, product descriptions, and issue
+    evidence, submit a claim to a shopping protection product, and obtain a resolution.
+  pain: 网购纠纷中，消费者需要自行判断保障是否适用、收集证据并反复联系商家或保险方；材料分散且处理周期不确定。
+  pain_en: In online shopping disputes, consumers must determine whether protection applies, gather evidence,
+    and repeatedly contact merchants or insurers; materials are scattered and resolution timing is uncertain.
+  current_alternative: 消费者通常联系电商平台客服、商家售后或保险客服，通过人工提交订单截图、商品照片和问题说明，再等待人工审核。
+  current_alternative_en: Consumers typically contact e-commerce platform support, merchant after-sales
+    teams, or insurance support, manually submitting order screenshots, product photos, and issue descriptions
+    before waiting for human review.
+  usage_reason: 推断：若产品能直接读取订单与商品材料并判断保障适用性，用户可减少自行整理证据和反复转述的步骤；但公开材料未说明其具体动作与结果，尚不能确认相较人工客服的实际改善。
+  usage_reason_en: 'Inference: if the product can directly read order and product materials and assess
+    protection eligibility, users could reduce evidence organization and repeated explanations; however,
+    public materials do not describe its actions or outcomes, so the improvement over manual support is
+    unconfirmed.'

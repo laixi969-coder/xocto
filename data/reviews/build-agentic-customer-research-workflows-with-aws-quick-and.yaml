@@ -1,0 +1,45 @@
+- id: req-initial-build-agentic-customer-research-workflows-with-aws-quick-and-2026-12-17
+  project_slug: build-agentic-customer-research-workflows-with-aws-quick-and
+  level: initial
+  reviewed_at: '2026-12-17T02:26:13Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决产品团队在文案定稿前了解客户关心什么的需求，痛点是访谈项目多道交接耗时、结论与业务数据脱节；结构上成立，属工作流推理。
+    evidence_ids:
+    - ev-669f9d8204e437a5
+  - gate: consensus
+    status: insufficient
+    reason: 材料只说明团队常在上线后做 A/B 测试、访谈能更早介入，没有客户案例或采用数据证明团队已转向这种代理式研究流程。
+    evidence_ids:
+    - ev-669f9d8204e437a5
+  - gate: model
+    status: insufficient
+    reason: 材料未披露定价、付费方或按项目收费方式；买方可能是产品营销或研究团队，但这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-669f9d8204e437a5
+  - gate: truth
+    status: supported
+    reason: 代理在启动研究前要求人工批准，发现附带引用原话，保留了人工确认边界；但 AI 主持访谈的结论质量尚无公开核验。
+    evidence_ids:
+    - ev-669f9d8204e437a5
+  next_validation: 收集 Listen Labs 官方定价页或公开客户案例，确认其按研究项目或访谈场次收费的方式及交付结果。
+  market: ''
+  job: 产品团队在正式文案上线前，围绕多个早期信息方向了解客户关心什么；用户研究员需要完成研究设计、筛选问卷、招募受访者、阅读访谈记录并整理成汇报材料。
+  job_en: Product teams need to learn what customers care about across several early messaging directions
+    before final copy ships; user researchers must design studies, write screeners, recruit respondents,
+    read transcripts and assemble a report.
+  pain: 研究目标提出后要经过写研究指南、设计筛选问题、招募受访者、读记录、做幻灯片等多道交接，每道交接都耗时，且结论停留在幻灯片里，离团队做决策用的业务数据很远。
+  pain_en: 'A research question triggers a long chain of handoffs: writing the study guide, drafting screeners,
+    recruiting respondents, reading transcripts and building slides. Each handoff takes time, and findings
+    end up in slides far from the business data used for decisions.'
+  current_alternative: 团队通常在文案上线后做 A/B 测试，或由研究员手工完成访谈项目并整理成幻灯片汇报。
+  current_alternative_en: Teams typically A/B test finished copy after launch, or have a researcher manually
+    run the interview project and compile a slide deck.
+  usage_reason: 推断：相较上线后 A/B 测试或手工访谈项目，代理在同一工作区里保留各步骤上下文，把研究设计、招募、访谈和带引用原话的发现串起来，并在启动前请人批准，减少了研究员在交接和整理记录上的负担，因此产品营销团队在文案尚未定稿时会选择它。
+  usage_reason_en: 'Inference: compared with post-launch A/B tests or manual interview projects, the agent
+    keeps context across steps in one workspace, chaining study design, recruiting, interviews and quote-backed
+    findings while asking for approval before launch. This reduces the researcher''s handoff and transcript-organizing
+    burden, so product marketing teams would choose it while copy is still being shaped.'

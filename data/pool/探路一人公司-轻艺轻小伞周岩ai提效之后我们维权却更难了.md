@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiYkFVX3lxTE02am9OQU1tSzky
 summary: 探路“一人公司”｜“轻艺”轻小伞周岩：AI提效之后，我们维权却更难了 中国经营网
 first_seen: '2026-12-17T02:26:21Z'
 last_seen: '2026-12-17T02:26:21Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

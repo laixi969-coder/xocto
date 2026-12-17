@@ -21,7 +21,7 @@ canonical_url: https://exponentialview.co/p/data-to-start-your-week-01-09-26
 summary: Nvidia doubles again; AI’s cover-up habit; the $1.50 data centre bill++
 first_seen: '2026-09-01T10:03:24Z'
 last_seen: '2026-09-01T14:56:29Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

@@ -3,40 +3,32 @@ slug: muse-by-meta
 name: Muse
 builder: Meta
 category: 通用助手
-summary_zh: 印度 iOS 用户在筹备聚会、婚礼季购物或周末出行时打开 Muse，把原本要在多个应用间比价、查选项、下单的日常任务交给它；Muse 接入 UPI 和约 20 个消费零售品牌，可代为执行预订、下单等动作，并在用户监督下完成，最终交付的是已办成的服务或行程。
-inspiration: 趋势：大厂把个人助手从聊天推进到接入支付与品牌履约的“代办”层，竞争点从模型转向本地支付、商户接入和信任边界。切入：不与 Meta 正面抢通用入口，可从印度中小商户的接入与履约工具、或垂直品类（婚礼采购、本地杂货）的代办服务切入，按成交或履约收费。
-summary_en: Indian iOS users open Muse when preparing a dinner party, wedding-season shopping or a weekend
-  trip, handing over the cross-app price checks, option sorting and ordering they used to do by hand;
-  Muse connects to UPI and nearly 20 consumer and retail brands to execute bookings and orders under user
-  oversight, delivering a completed service or itinerary.
-inspiration_en: 'Trend: big platforms are pushing personal assistants from chat into an execution layer
-  tied to payments and brand fulfillment, so competition shifts to local payment rails, merchant onboarding
-  and trust boundaries. Entry: avoid a head-on general entry point; target onboarding and fulfillment
-  tooling for Indian small merchants, or vertical concierge services such as wedding procurement or local
-  groceries, charging per transaction or fulfillment.'
+summary_zh: 普通用户在 Meta 应用或智能眼镜上打开 Muse，输入想做的图片、视频或提醒、行程、日历事项；Muse 生成或编辑内容、调用已连接应用执行动作，用户可逐轮检查修改，最终得到可分享的图片视频或已设置的提醒与事件。具体交付边界仍待核验。
+inspiration: 趋势：通用助手正从聊天框走向眼镜等随身入口，并把生成、编辑与跨设备任务接续放进同一会话。切入：不与 Meta 的入口正面竞争，可从垂直场景切入，例如为零售门店或旅行服务商做眼镜端提醒、行程与到店任务的交付层，按完成的任务收费。
+summary_en: Everyday users open Muse in Meta apps or on smart glasses and describe an image, video, reminder,
+  itinerary step, or calendar event; Muse generates or edits the content and calls connected apps to act,
+  with the user reviewing changes, ending in shareable media or a set reminder or event. Exact delivery
+  boundaries remain to be verified.
+inspiration_en: 'Trend: general assistants are moving from chat boxes to wearable entry points, folding
+  generation, editing, and cross-device task continuity into one session. Entry: rather than compete with
+  Meta''s distribution, build vertical delivery layers such as glasses-based reminders, itineraries, and
+  in-store tasks for retailers or travel providers, charged per completed task.'
 priority_review: true
 project_type: new_application
-industries:
-- 零售
-- 食品杂货
-- 旅行
-- 娱乐
-industries_en:
-- Retail
-- Grocery
-- Travel
-- Entertainment
+industries: []
+industries_en: []
 jobs:
-- 消费者在筹备聚会、婚礼季购物或周末出行时，把跨应用比价、查选项和下单的琐事交给助手完成
-- 消费者在需要发邮件或预订行程时，让助手代为执行并保留人工确认
+- 普通用户在社交平台发布内容前，用 Muse 生成或修改图片、视频并直接分享
+- 佩戴智能眼镜的用户在购物、出行或看到传单时，让 Muse 设置提醒、补充行程或添加日历事件
 jobs_en:
-- Consumers preparing a dinner party, wedding-season shopping or a weekend trip hand cross-app price checks,
-  option sorting and ordering to the assistant
-- Consumers sending an email or booking travel let the assistant execute the steps while keeping human
-  oversight
+- Everyday users generating or editing images and videos in Muse before sharing them on social platforms
+- Smart-glasses wearers asking Muse to set reminders, continue a travel itinerary, or add a calendar event
+  from a flyer
 regions:
+- 美国
 - 印度
 regions_en:
+- United States
 - India
 open_source: false
 url: https://muse.ai/
@@ -44,7 +36,7 @@ canonical_url: https://muse.ai
 summary: Your personal AI agent that gets things done
 first_seen: '2026-09-10T05:13:24Z'
 last_seen: '2026-12-17T02:26:21Z'
-status: pending_filter
+status: queued
 sources:
 - producthunt
 - marketfeeds

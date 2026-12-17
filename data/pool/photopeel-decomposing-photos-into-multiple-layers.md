@@ -1,11 +1,14 @@
 ---
 slug: photopeel-decomposing-photos-into-multiple-layers
-name: 'PhotoPeel: Decomposing Photos into Multiple Layers'
+name: PhotoPeel
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: 苹果公开的 PhotoPeel 是一项图像分层分解研究：把一张照片拆成可编辑的 RGBA 前景层和背景图，并通过冻结原有 RGB-VAE、用灰度图表示 alpha 遮罩来减少额外训练阶段。材料未显示独立应用、定价或用户交付流程。
 inspiration: ''
-summary_en: ''
+summary_en: PhotoPeel, published by Apple, is image layer decomposition research that splits a photo into
+  editable RGBA foreground layers and a background image. It keeps the original RGB-VAE frozen and represents
+  alpha mattes as grayscale images to avoid extra training stages. The materials show no standalone application,
+  pricing, or user delivery workflow.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -26,7 +29,7 @@ summary: Image layer decomposition converts an image into editable RGBA foregrou
   each foreground alpha matte as a grayscale image allows the same VAE to…
 first_seen: '2026-12-17T02:26:13Z'
 last_seen: '2026-12-17T02:26:13Z'
-status: pending_filter
+status: market_context
 sources:
 - officialfeeds
 sightings:
@@ -37,7 +40,7 @@ sightings:
   kind: news
 ---
 
-# PhotoPeel: Decomposing Photos into Multiple Layers
+# PhotoPeel
 
 Image layer decomposition converts an image into editable RGBA foreground layers and a background image. However, pretrained diffusion models typically use VAEs that encode only RGB images. Most decomposition methods therefore train a specialized RGBA-VAE or an additional alpha decoder, which adds a separate training stage before adapting the diffusion backbone. We introduce PhotoPeel, which adapts a pretrained diffusion transformer for multi-layer decomposition while keeping its original RGB-VAE frozen. Representing each foreground alpha matte as a grayscale image allows the same VAE to…
 
