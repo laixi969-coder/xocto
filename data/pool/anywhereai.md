@@ -32,18 +32,18 @@ canonical_url: https://github.com/Fanzy27/AnywhereAI
 summary: Self-hosted personal AI workspace — coordinate Claude Code, Codex & 28+ local/SSH coding agents,
   live Markdown vault, and proactive inbox across desktop, web & mobile.
 first_seen: '2026-12-16T09:51:35Z'
-last_seen: '2026-12-17T02:25:47Z'
+last_seen: '2026-12-18T01:30:44Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/Fanzy27/AnywhereAI
-  seen_at: '2026-12-17T02:25:47Z'
+  seen_at: '2026-12-18T01:30:44Z'
   metrics:
-    stars: 175
+    stars: 195
     forks: 4
-    open_issues: 6
+    open_issues: 4
   kind: product
 ---
 

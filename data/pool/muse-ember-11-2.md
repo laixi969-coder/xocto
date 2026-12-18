@@ -20,17 +20,17 @@ url: https://dev.meta.ai/models/muse-ember
 canonical_url: https://dev.meta.ai/models/muse-ember
 summary: ''
 first_seen: '2026-12-17T02:25:42Z'
-last_seen: '2026-12-17T02:25:42Z'
-status: rejected
+last_seen: '2026-12-18T01:30:15Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://dev.meta.ai/models/muse-ember
-  seen_at: '2026-12-17T02:25:42Z'
+  seen_at: '2026-12-18T01:30:15Z'
   metrics:
-    points: 127
-    comments: 53
+    points: 226
+    comments: 91
   kind: news
 ---
 

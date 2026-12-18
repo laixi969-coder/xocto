@@ -32,17 +32,17 @@ url: https://wisdomtable.ai/
 canonical_url: https://wisdomtable.ai
 summary: I'm 80 and built a wisdom playground with AI
 first_seen: '2026-12-17T02:25:42Z'
-last_seen: '2026-12-17T02:25:42Z'
+last_seen: '2026-12-18T01:30:15Z'
 status: watching
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://wisdomtable.ai/
-  seen_at: '2026-12-17T02:25:42Z'
+  seen_at: '2026-12-18T01:30:15Z'
   metrics:
-    points: 117
-    comments: 24
+    points: 476
+    comments: 141
   kind: product
 ---
 

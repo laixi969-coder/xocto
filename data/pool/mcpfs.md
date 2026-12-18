@@ -32,7 +32,7 @@ url: https://github.com/openai/mcpfs
 canonical_url: https://github.com/openai/mcpfs
 summary: MCP Filesystem Tools
 first_seen: '2026-12-02T17:28:29Z'
-last_seen: '2026-12-17T02:25:47Z'
+last_seen: '2026-12-18T01:30:44Z'
 status: queued
 sources:
 - github
@@ -40,11 +40,11 @@ sources:
 sightings:
 - source: github
   url: https://github.com/openai/mcpfs
-  seen_at: '2026-12-17T02:25:47Z'
+  seen_at: '2026-12-18T01:30:44Z'
   metrics:
-    stars: 4039
-    forks: 228
-    open_issues: 63
+    stars: 4060
+    forks: 229
+    open_issues: 66
   kind: product
 - source: hackernews
   url: https://github.com/openai/mcpfs

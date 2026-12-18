@@ -23,20 +23,23 @@ url: https://www.aicpb.com/product/腾讯元宝-「DeepSeek+」智能新体验/a
 canonical_url: https://aicpb.com/product/腾讯元宝-「DeepSeek+」智能新体验/appid1D6F37B81
 summary: AI拍题答疑P图搜索工具，深度思考写作编程学习办公助手
 first_seen: '2026-08-11T05:03:23Z'
-last_seen: '2026-12-16T09:52:21Z'
+last_seen: '2026-12-18T01:31:21Z'
 status: analyzed
 sources:
 - aicpb
 sightings:
 - source: aicpb
   url: https://www.aicpb.com/product/腾讯元宝-「DeepSeek+」智能新体验/appid1D6F37B81
-  seen_at: '2026-12-16T09:52:21Z'
+  seen_at: '2026-12-18T01:31:21Z'
   metrics:
     raw_value: 103.92M
     value: 103920000.0
     metric: mau
     mom_raw: -7.05%
     mom_percent: -7.05
+    boards:
+    - 国内总榜
+    - 全球总榜
   kind: product
 ---
 

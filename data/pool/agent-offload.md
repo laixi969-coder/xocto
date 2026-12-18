@@ -31,18 +31,18 @@ canonical_url: https://github.com/JazzuLu/agent-offload
 summary: 'Zero-dependency MCP server & CLI: keep one flagship Brain with an unbroken KV cache while offloading
   reads, reviews & scoped edits to cheap local agent CLIs with mechanical guardrails.'
 first_seen: '2026-12-16T09:51:35Z'
-last_seen: '2026-12-16T09:51:35Z'
+last_seen: '2026-12-18T01:30:44Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/JazzuLu/agent-offload
-  seen_at: '2026-12-16T09:51:35Z'
+  seen_at: '2026-12-18T01:30:44Z'
   metrics:
-    stars: 87
+    stars: 88
     forks: 6
-    open_issues: 5
+    open_issues: 8
   kind: product
 ---
 

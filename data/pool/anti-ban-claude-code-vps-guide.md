@@ -21,16 +21,16 @@ canonical_url: https://oksub.net/claude
 summary: 🚀 2026 最好的 Claude 防封技巧：Mac + 美国独立 VPS 部署 Claude Code 完全实战指南 | Best Claude Anti-Ban Guide (US
   VPS + Remote-SSH + File Sync)
 first_seen: '2026-12-09T06:46:25Z'
-last_seen: '2026-12-13T09:40:55Z'
+last_seen: '2026-12-18T01:30:44Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://oksub.net/claude
-  seen_at: '2026-12-13T09:40:55Z'
+  seen_at: '2026-12-18T01:30:44Z'
   metrics:
-    stars: 55
+    stars: 57
     forks: 2
     open_issues: 0
   kind: product

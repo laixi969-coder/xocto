@@ -35,16 +35,16 @@ summary: '面向视觉与影像创作者的 AI 设计、导演、声音与 3D �
   film-directing, audio & 3D-asset skills: color logic, film & animation direction, video review, video
   redubbing, voice acting, low-poly and rigging'
 first_seen: '2026-12-17T02:25:47Z'
-last_seen: '2026-12-17T02:25:47Z'
+last_seen: '2026-12-18T01:30:44Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/LearnPrompt/carl-design
-  seen_at: '2026-12-17T02:25:47Z'
+  seen_at: '2026-12-18T01:30:44Z'
   metrics:
-    stars: 40
+    stars: 41
     forks: 4
     open_issues: 0
   kind: product

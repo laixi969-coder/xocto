@@ -35,16 +35,16 @@ canonical_url: https://github.com/Ryze-AI-Adgent/google-ads-skills
 summary: Google Ads Claude skills by Ryze AI for account audits, search terms, Smart Bidding, and Performance
   Max.
 first_seen: '2026-12-10T10:24:57Z'
-last_seen: '2026-12-17T02:25:47Z'
+last_seen: '2026-12-18T01:30:44Z'
 status: queued
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/Ryze-AI-Adgent/google-ads-skills
-  seen_at: '2026-12-17T02:25:47Z'
+  seen_at: '2026-12-18T01:30:44Z'
   metrics:
-    stars: 272
+    stars: 271
     forks: 0
     open_issues: 0
   kind: product

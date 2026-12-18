@@ -8,3 +8,21 @@
   tier: independent
   fact: "- AI 辅助\r\n- SFTP 拖拽上传下载\r\n- docker 容器管理\r\n- 工作空间公私分离\r\n\r\n\r\n![]( https://i.v2ex.co/1S3cnVcC.png)\r\
     \n\r\nhttps://github.com/xinghelee/Berth"
+- id: ev-a82b9a748d64e57f
+  project_slug: i
+  url: https://www.v2ex.com/t/1265412
+  title: 超高性能的开源 x86 模拟器，可在 Apple Watch 上运行 Windows 98
+  published_at: '2026-12-17T03:57:00Z'
+  collected_at: '2026-12-18T01:30:14Z'
+  source_kind: product
+  tier: independent
+  fact: "现有的基于 qemu 的方案（例如 UTM），可实现在 ARM Mac 上运行 x86 Windows，然而它的效率并不是十分让人满意。\r\n\r\nqemu 的指令翻译架构决定了它的性能上限：x86\
+    \ 指令需要先翻译成 qemu 自己的 TCG 中间指令集，然后再从 TCG 翻译成 arm64 代码，导致整个翻译过程的延迟和产物性能都不是最优的。\r\n\r\n这种取舍在古法编程时代可以理解：人类不可能有足够的精力维护每一种架构组合的直接翻译器，必然需要一个中间层来降低工作量。\r\
+    \n\r\n基于 qemu/tiny386 等项目的现有经验，不断敲打 AI 实现了一个超级高效的 Rust x86 模拟方案，主要的优化技巧包括：\r\n\r\n- 直接将 x86 成 ARM64/32/RISC-V/Thumb-2\
+    \ 等指令集，没有中间层。花费了大量 token 分别实现每种翻译后端。\r\n- 高度优化的解释器作为备选。对于冷代码先解释执行，热度到达阈值后再翻译。解决了在冷代码上延迟过高、付出无意义 CPU\
+    \ 时间的问题。\r\n\r\n和 qemu 相比，r86 的 ARM64-JIT 引擎实现了最高约 2.5x 的性能提升：在 RPi5 上测试时，r86 可用 22 秒启动 ReactOS LiveCD，而\
+    \ qemu 需要 78 秒。\r\n\r\n移植到 macOS 上后，性能达到了“可以正常使用办公软件”的水平。在我的 M5 Air 上可以 10 秒进入 Windows 7：\r\n\r\n\
+    ![](https://i.v2ex.co/4o6jYMb2.gif)\r\n\r\n\r\n即使是不能 JIT、只能跑解释器的设备，r86 的性能也非常能打。在我的 Apple Watch S9\
+    \ 上可以相对流畅地运行 Windows 98：\r\n\r\n\r\n![](https://i.v2ex.co/1BX1440B.jpeg)\r\n\r\n\r\n\r\n---\r\n\r\n\
+    开源项目地址：https://github.com/tcchen2026/r86\r\n\r\n提供预先构建的 macOS、Windows on ARM 版本，watchOS/iOS 等其它版本需要自行编译。\r\
+    \n\r\n实测支持 Windows 3.1、98、2000、XP、7，后续可能会支持 Windows 10。"

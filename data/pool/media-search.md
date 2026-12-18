@@ -33,17 +33,17 @@ url: https://github.com/sohamw03/media-search
 canonical_url: https://github.com/sohamw03/media-search
 summary: Offline semantic search for Android (EmbeddingGemma 2)
 first_seen: '2026-12-17T02:25:42Z'
-last_seen: '2026-12-17T02:25:42Z'
+last_seen: '2026-12-18T01:30:15Z'
 status: watching
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://github.com/sohamw03/media-search
-  seen_at: '2026-12-17T02:25:42Z'
+  seen_at: '2026-12-18T01:30:15Z'
   metrics:
-    points: 10
-    comments: 0
+    points: 11
+    comments: 1
   kind: product
 ---
 

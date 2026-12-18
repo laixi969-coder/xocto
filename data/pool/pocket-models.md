@@ -25,16 +25,16 @@ url: https://pocketmodels.riskgaming.com/welcome
 canonical_url: https://pocketmodels.riskgaming.com/welcome
 summary: Nostalgic Open-World AI Model Catching Game
 first_seen: '2026-12-17T02:25:42Z'
-last_seen: '2026-12-17T02:25:42Z'
+last_seen: '2026-12-18T01:30:15Z'
 status: watching
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://pocketmodels.riskgaming.com/welcome
-  seen_at: '2026-12-17T02:25:42Z'
+  seen_at: '2026-12-18T01:30:15Z'
   metrics:
-    points: 6
+    points: 8
     comments: 0
   kind: product
 ---

@@ -24,17 +24,17 @@ url: https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-a
 canonical_url: https://reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16
 summary: Google to pay $1B, let schools opt out of AI mode in FTC settlement
 first_seen: '2026-12-17T02:25:42Z'
-last_seen: '2026-12-17T02:25:42Z'
-status: market_context
+last_seen: '2026-12-18T01:30:15Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/
-  seen_at: '2026-12-17T02:25:42Z'
+  seen_at: '2026-12-18T01:30:15Z'
   metrics:
-    points: 559
-    comments: 225
+    points: 617
+    comments: 260
   kind: news
 ---
 

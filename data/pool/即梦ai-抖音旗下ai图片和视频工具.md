@@ -22,20 +22,24 @@ url: https://www.aicpb.com/product/即梦AI-抖音旗下AI图片和视频工具/
 canonical_url: https://aicpb.com/product/即梦AI-抖音旗下AI图片和视频工具/appid1D6F327C1
 summary: 即刻造梦 · AI绘画 · 图片视频短片生成社区
 first_seen: '2026-08-11T05:03:23Z'
-last_seen: '2026-12-16T09:52:21Z'
+last_seen: '2026-12-18T01:31:21Z'
 status: analyzed
 sources:
 - aicpb
 sightings:
 - source: aicpb
   url: https://www.aicpb.com/product/即梦AI-抖音旗下AI图片和视频工具/appid1D6F327C1
-  seen_at: '2026-12-16T09:52:21Z'
+  seen_at: '2026-12-18T01:31:21Z'
   metrics:
     raw_value: 87.36M
     value: 87360000.0
     metric: mau
     mom_raw: -3.33%
     mom_percent: -3.33
+    boards:
+    - 国内总榜
+    - 全球总榜
+    - 国内增速榜
   kind: product
 ---
 

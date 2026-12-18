@@ -21,16 +21,16 @@ canonical_url: https://hudagraph.github.io/app-quality/demo
 summary: Standar & SOP kualitas Web/App & Game dalam format Agent Skill (SKILL.md) untuk Antigravity,
   Claude Code, Gemini Web, ChatGPT & Claude Web.
 first_seen: '2026-12-12T11:52:09Z'
-last_seen: '2026-12-12T11:52:09Z'
+last_seen: '2026-12-18T01:30:44Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://hudagraph.github.io/app-quality/demo/
-  seen_at: '2026-12-12T11:52:09Z'
+  seen_at: '2026-12-18T01:30:44Z'
   metrics:
-    stars: 44
+    stars: 45
     forks: 5
     open_issues: 1
   kind: product

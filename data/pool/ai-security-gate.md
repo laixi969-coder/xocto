@@ -21,16 +21,16 @@ canonical_url: https://github.com/McFlurry76/ai-security-gate
 summary: Zero-dependency AI Security Gate CLI and MCP server orchestrating Opengrep, Gitleaks, Trivy,
   OSV-Scanner, and OWASP ZAP
 first_seen: '2026-12-01T10:55:12Z'
-last_seen: '2026-12-14T10:01:34Z'
+last_seen: '2026-12-18T01:30:44Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/McFlurry76/ai-security-gate
-  seen_at: '2026-12-14T10:01:34Z'
+  seen_at: '2026-12-18T01:30:44Z'
   metrics:
-    stars: 47
+    stars: 48
     forks: 3
     open_issues: 0
   kind: product

@@ -32,16 +32,16 @@ url: https://github.com/14749362615/pet-digital-twin
 canonical_url: https://github.com/14749362615/pet-digital-twin
 summary: 栖野 · AI 宠物数字孪生：真实猫狗照片建档、像素动画生成与中文 Windows 自主生活客户端。
 first_seen: '2026-12-13T09:40:55Z'
-last_seen: '2026-12-17T02:25:47Z'
+last_seen: '2026-12-18T01:30:44Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/14749362615/pet-digital-twin
-  seen_at: '2026-12-17T02:25:47Z'
+  seen_at: '2026-12-18T01:30:44Z'
   metrics:
-    stars: 49
+    stars: 50
     forks: 106
     open_issues: 0
   kind: product

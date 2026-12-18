@@ -36,18 +36,18 @@ url: https://github.com/noho/dayu-research
 canonical_url: https://github.com/noho/dayu-research
 summary: AI-assisted investment research workflows, Python tools and data contracts · AI 辅助投研协议、工具与数据契约
 first_seen: '2026-12-17T02:25:47Z'
-last_seen: '2026-12-17T02:25:47Z'
+last_seen: '2026-12-18T01:30:44Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/noho/dayu-research
-  seen_at: '2026-12-17T02:25:47Z'
+  seen_at: '2026-12-18T01:30:44Z'
   metrics:
-    stars: 62
-    forks: 11
-    open_issues: 0
+    stars: 67
+    forks: 14
+    open_issues: 1
   kind: product
 ---
 

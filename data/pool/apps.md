@@ -30,8 +30,8 @@ url: https://apps.microsoft.com/detail/9mt89hd9s6sm?hl=en-US&gl=US
 canonical_url: https://apps.microsoft.com/detail/9mt89hd9s6sm?gl=US&hl=en-US
 summary: Find images by what they show, AI-rename them, and sort them easily
 first_seen: '2026-08-17T11:05:51Z'
-last_seen: '2026-12-12T11:52:56Z'
-status: watching
+last_seen: '2026-12-18T01:31:08Z'
+status: pending_filter
 sources:
 - hackernews
 - marketfeeds
@@ -282,6 +282,21 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMioAFBVV95cUxQU2c3c0V2MG5fZ0ctMS1DZE1uM1FSMG5qTzJLTnVoZXBsS3dCLUozalh2Z0xkZjZUX1FZcGNLRW5DZDN1eC1HNVFCQ0tVUnkwZVRiYXBtQk9OWWNsdV9MQ2xpT0RJbm5EQ3FWdTg0cmVYdUZPZUJJRm1WS3BVdFFlc25UUTJfNERZdFBRVk9fcHVzSjhoR21vZ2lLdjF3b3Zv?oc=5
   seen_at: '2026-12-12T11:52:56Z'
+  metrics: {}
+  kind: news
+- source: officialfeeds
+  url: https://www.meta.com/blog/peacock-3d-movies-hbo-max-paramount-plus-amc-plus-crunchyroll-kanopy-letterboxd-streaming/
+  seen_at: '2026-12-18T01:31:07Z'
+  metrics: {}
+  kind: news
+- source: marketfeeds
+  url: https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/
+  seen_at: '2026-12-18T01:31:08Z'
+  metrics: {}
+  kind: news
+- source: marketfeeds
+  url: https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation
+  seen_at: '2026-12-18T01:31:08Z'
   metrics: {}
   kind: news
 ---

@@ -30,18 +30,18 @@ canonical_url: https://futureagi.com
 summary: Next-generation open-source framework for long-running, self-improving autonomous AI agents and
   agent teams (Apache-2.0)
 first_seen: '2026-12-15T16:02:26Z'
-last_seen: '2026-12-17T02:25:47Z'
+last_seen: '2026-12-18T01:30:44Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://futureagi.com
-  seen_at: '2026-12-17T02:25:47Z'
+  seen_at: '2026-12-18T01:30:44Z'
   metrics:
-    stars: 1478
-    forks: 52
-    open_issues: 138
+    stars: 1838
+    forks: 63
+    open_issues: 109
   kind: product
 ---
 

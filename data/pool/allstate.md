@@ -22,17 +22,17 @@ url: https://www.allstate.com/serviceupdate
 canonical_url: https://allstate.com/serviceupdate
 summary: Allstate has been attacked almost continuously by AI tools
 first_seen: '2026-12-17T02:25:42Z'
-last_seen: '2026-12-17T02:25:42Z'
-status: market_context
+last_seen: '2026-12-18T01:30:15Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://www.allstate.com/serviceupdate
-  seen_at: '2026-12-17T02:25:42Z'
+  seen_at: '2026-12-18T01:30:15Z'
   metrics:
-    points: 428
-    comments: 329
+    points: 549
+    comments: 403
   kind: news
 ---
 

@@ -37,18 +37,18 @@ canonical_url: https://ael.sh
 summary: An open, machine-checked representation of a repository's intent, architecture, behavior, and
   reasoning, bound to source code.
 first_seen: '2026-12-13T09:40:55Z'
-last_seen: '2026-12-17T02:25:47Z'
+last_seen: '2026-12-18T01:30:44Z'
 status: queued
 sources:
 - github
 sightings:
 - source: github
   url: https://ael.sh
-  seen_at: '2026-12-17T02:25:47Z'
+  seen_at: '2026-12-18T01:30:44Z'
   metrics:
-    stars: 477
-    forks: 27
-    open_issues: 44
+    stars: 521
+    forks: 32
+    open_issues: 48
   kind: product
 ---
 

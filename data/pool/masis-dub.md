@@ -38,16 +38,16 @@ canonical_url: https://masis.ai
 summary: 'Open-source AI video dubbing: translate any video into 600+ languages in the original voices.
   Runs locally, with Claude, OpenAI or local LLMs.'
 first_seen: '2026-12-17T02:25:47Z'
-last_seen: '2026-12-17T02:25:47Z'
+last_seen: '2026-12-18T01:30:44Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://masis.ai
-  seen_at: '2026-12-17T02:25:47Z'
+  seen_at: '2026-12-18T01:30:44Z'
   metrics:
-    stars: 40
+    stars: 42
     forks: 5
     open_issues: 0
   kind: product

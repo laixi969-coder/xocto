@@ -461,16 +461,16 @@ summary: "## Overview\r\n\r\nllama.cpp v1.2.0 adds clef-2, Cohere Transcribe 2.0
   \ K/V and fix the FA kv_rows partial chunks (#33608)\r\nc59af87cb cuda : batch contiguous concat slices\
   \ in one launch (#33463)\r\nd8c5a344f opencl: split backend implementation by operation (#29354)"
 first_seen: '2026-12-17T02:25:47Z'
-last_seen: '2026-12-17T02:25:47Z'
+last_seen: '2026-12-18T01:30:44Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0
-  seen_at: '2026-12-17T02:25:47Z'
+  seen_at: '2026-12-18T01:30:44Z'
   metrics:
-    reactions: 27
+    reactions: 35
   kind: news
 ---
 

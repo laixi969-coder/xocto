@@ -37,18 +37,18 @@ canonical_url: https://zword.to
 summary: The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every
   answer is backed by the original bytes.
 first_seen: '2026-12-09T06:46:25Z'
-last_seen: '2026-12-17T02:25:47Z'
+last_seen: '2026-12-18T01:30:44Z'
 status: queued
 sources:
 - github
 sightings:
 - source: github
   url: https://zword.to/
-  seen_at: '2026-12-17T02:25:47Z'
+  seen_at: '2026-12-18T01:30:44Z'
   metrics:
-    stars: 3162
-    forks: 390
-    open_issues: 11
+    stars: 3233
+    forks: 398
+    open_issues: 15
   kind: product
 ---
 

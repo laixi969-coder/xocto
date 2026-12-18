@@ -20,7 +20,7 @@ url: https://www.economist.com/finance-and-economics/2026/10/22/ai-compute-is-th
 canonical_url: https://economist.com/finance-and-economics/2026/10/22/ai-compute-is-the-new-oil-and-needs-a-new-market
 summary: AI compute is the new oil–and needs a new market
 first_seen: '2026-10-24T00:43:20Z'
-last_seen: '2026-11-22T02:14:38Z'
+last_seen: '2026-12-18T01:30:15Z'
 status: pending_filter
 sources:
 - hackernews
@@ -45,6 +45,20 @@ sightings:
   metrics:
     points: 40
     comments: 7
+  kind: news
+- source: hackernews
+  url: https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day
+  seen_at: '2026-12-18T01:30:15Z'
+  metrics:
+    points: 109
+    comments: 292
+  kind: news
+- source: hackernews
+  url: https://www.economist.com/science-and-technology/2026/12/16/a-newly-discovered-material-superconducts-at-a-record-breaking-0c
+  seen_at: '2026-12-18T01:30:15Z'
+  metrics:
+    points: 85
+    comments: 1
   kind: news
 ---
 

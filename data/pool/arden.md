@@ -28,17 +28,17 @@ url: https://github.com/arden-hq/arden
 canonical_url: https://github.com/arden-hq/arden
 summary: open-source, local-first personal agent for Mac
 first_seen: '2026-12-17T02:25:42Z'
-last_seen: '2026-12-17T02:25:42Z'
+last_seen: '2026-12-18T01:30:15Z'
 status: watching
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://github.com/arden-hq/arden
-  seen_at: '2026-12-17T02:25:42Z'
+  seen_at: '2026-12-18T01:30:15Z'
   metrics:
-    points: 9
-    comments: 0
+    points: 14
+    comments: 2
   kind: product
 ---
 

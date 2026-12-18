@@ -20,16 +20,16 @@ url: https://github.com/ste1lifex/dsh-fam-pet
 canonical_url: https://github.com/ste1lifex/dsh-fam-pet
 summary: DeepSeek Harness 桌宠插件：梵·醺儿（《酒鬼女神的酒诡》非官方同人作品）— 随会话上下文变化的透明动画桌宠
 first_seen: '2026-12-16T09:51:35Z'
-last_seen: '2026-12-16T09:51:35Z'
+last_seen: '2026-12-18T01:30:44Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/ste1lifex/dsh-fam-pet
-  seen_at: '2026-12-16T09:51:35Z'
+  seen_at: '2026-12-18T01:30:44Z'
   metrics:
-    stars: 41
+    stars: 42
     forks: 5
     open_issues: 1
   kind: product

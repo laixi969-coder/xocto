@@ -1,0 +1,18 @@
+- id: ev-418ca8770583d067
+  project_slug: where-to-split-large-models-across-gpu-nodes-part-2-inferenc
+  url: https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference/
+  title: 'Where to split large models across GPU nodes, Part 2: Inference'
+  published_at: '2026-12-17T16:07:06Z'
+  collected_at: '2026-12-18T01:31:07Z'
+  source_kind: market_signal
+  tier: first_party
+  fact: 'When you serve large language models (LLMs) across GPU nodes, the microseconds the network adds
+    reach your users, because generating each token waits on a chain of small messages. In Part 1 , you
+    built a placement-aware workflow for multi-node training, where layout decided almost everything and
+    placement almost nothing. Inference turns that around. Layout shows up in time per token, and in some
+    layouts placement does too. In this post, you apply the workflow to inference on GPU nodes connected
+    by Elastic Fabric Adapter (EFA), from deciding whether to span a model at all to keeping each serving
+    replica close together on Amazon Elastic Kubernetes Service (Amazon EKS) and Amazon SageMaker HyperPod
+    . Solution overview The solution is a decision path for serving one model on more than one node: Replicate
+    if it fits – If the weights and the KV cache your traffic needs fit on one node, run one copy per
+    node. Pipeline across, tensor inside – If the model doesn’t fit, put pipeline parallelism'

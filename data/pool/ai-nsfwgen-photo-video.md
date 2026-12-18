@@ -32,16 +32,16 @@ canonical_url: https://github.com/yoan010/AI-NSFWGen-Photo-Video
 summary: AI-powered image generator for creating adult-oriented digital artwork. Customize prompts, explore
   artistic styles, and bring creative ideas to life.
 first_seen: '2026-12-14T10:01:34Z'
-last_seen: '2026-12-16T09:51:35Z'
+last_seen: '2026-12-18T01:30:44Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/yoan010/AI-NSFWGen-Photo-Video
-  seen_at: '2026-12-16T09:51:35Z'
+  seen_at: '2026-12-18T01:30:44Z'
   metrics:
-    stars: 147
+    stars: 148
     forks: 1
     open_issues: 3
   kind: product

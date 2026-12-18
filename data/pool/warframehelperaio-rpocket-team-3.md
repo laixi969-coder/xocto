@@ -22,16 +22,16 @@ summary: 🎯 Warframe Hack 2026 — free Warframe cheat for Windows 10/11. Enem
   Mode, Infinite Energy Ammo, NoClip, Z-Axis Teleport, Auto-Farm, Unlock All Mods, Streamproof. Works
   on Steam.
 first_seen: '2026-12-03T21:33:32Z'
-last_seen: '2026-12-17T02:25:47Z'
+last_seen: '2026-12-18T01:30:44Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/BelowEliteviking3728/WarframeHelperAIO-rpocket-team
-  seen_at: '2026-12-17T02:25:47Z'
+  seen_at: '2026-12-18T01:30:44Z'
   metrics:
-    stars: 41
+    stars: 42
     forks: 0
     open_issues: 0
   kind: product

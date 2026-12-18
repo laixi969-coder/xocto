@@ -20,17 +20,17 @@ url: https://news.ycombinator.com/item?id=50922488
 canonical_url: https://news.ycombinator.com/item?id=50922488
 summary: Why is there such glee for AI subsuming humanity?
 first_seen: '2026-12-17T02:25:42Z'
-last_seen: '2026-12-17T02:25:42Z'
-status: rejected
+last_seen: '2026-12-18T01:30:15Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://news.ycombinator.com/item?id=50922488
-  seen_at: '2026-12-17T02:25:42Z'
+  seen_at: '2026-12-18T01:30:15Z'
   metrics:
-    points: 137
-    comments: 225
+    points: 166
+    comments: 272
   kind: news
 ---
 

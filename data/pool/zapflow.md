@@ -40,17 +40,17 @@ canonical_url: https://github.com/matheusmongarde/zapflow
 summary: '🤖 Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes
   de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS.'
 first_seen: '2026-12-03T21:33:32Z'
-last_seen: '2026-12-17T02:25:47Z'
+last_seen: '2026-12-18T01:30:44Z'
 status: queued
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/matheusmongarde/zapflow
-  seen_at: '2026-12-17T02:25:47Z'
+  seen_at: '2026-12-18T01:30:44Z'
   metrics:
-    stars: 548
-    forks: 176
+    stars: 550
+    forks: 177
     open_issues: 4
   kind: product
 ---

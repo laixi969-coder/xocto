@@ -23,17 +23,17 @@ url: https://news.ycombinator.com/item?id=50927980
 canonical_url: https://news.ycombinator.com/item?id=50927980
 summary: Canada just passed privacy-destroying Bill C-22, companies are leaving
 first_seen: '2026-12-17T02:25:42Z'
-last_seen: '2026-12-17T02:25:42Z'
-status: market_context
+last_seen: '2026-12-18T01:30:15Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://news.ycombinator.com/item?id=50927980
-  seen_at: '2026-12-17T02:25:42Z'
+  seen_at: '2026-12-18T01:30:15Z'
   metrics:
-    points: 346
-    comments: 126
+    points: 2434
+    comments: 1017
   kind: news
 ---
 

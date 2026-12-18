@@ -31,17 +31,17 @@ summary: A general-purpose AI agent framework built on a hive architecture, enab
   cross-team collaboration, and human-in-the-loop workflows across diverse scenarios. | 基于蜂巢架构的通用 AI Agent
   协作框架，支持分层组织、团队自治、跨组协作与人机协同，适用于软件研发、研究分析和业务自动化等多种场景。
 first_seen: '2026-12-07T03:31:14Z'
-last_seen: '2026-12-15T16:02:26Z'
+last_seen: '2026-12-18T01:30:44Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/dongtl/hivescope-agent
-  seen_at: '2026-12-15T16:02:26Z'
+  seen_at: '2026-12-18T01:30:44Z'
   metrics:
-    stars: 71
-    forks: 0
+    stars: 101
+    forks: 2
     open_issues: 0
   kind: product
 ---

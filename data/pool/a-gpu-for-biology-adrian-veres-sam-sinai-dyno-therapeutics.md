@@ -30,14 +30,19 @@ summary: What’s the most valuable thing an AI model can do for a biologist? Sa
   Why Sam thinks about human relevance as an alignment problem Could Dyno solve delivery so well it puts
   itself out of business? What scientists still have to do after an agent finishes its work The
 first_seen: '2026-12-17T02:26:14Z'
-last_seen: '2026-12-17T02:26:14Z'
-status: rejected
+last_seen: '2026-12-18T01:31:08Z'
+status: pending_filter
 sources:
 - marketfeeds
 sightings:
 - source: marketfeeds
   url: https://latent.space/p/a_gpu_for_biology_adrian_veres_sam_sinai_dyno_therapeutics/
   seen_at: '2026-12-17T02:26:14Z'
+  metrics: {}
+  kind: news
+- source: marketfeeds
+  url: https://latent.space/p/dyno/
+  seen_at: '2026-12-18T01:31:08Z'
   metrics: {}
   kind: news
 ---

@@ -35,16 +35,16 @@ summary: An AI-based Electric Vehicle charging optimization system integrating s
   ESP32-based IoT monitoring, and intelligent energy management to reduce grid dependency and improve
   renewable energy utilization.
 first_seen: '2026-12-15T16:02:26Z'
-last_seen: '2026-12-16T09:51:35Z'
+last_seen: '2026-12-18T01:30:44Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/Uma1706/AI-Based-EV-Charging-Optimization-with-Renewable-Energy-Battery-Storage-
-  seen_at: '2026-12-16T09:51:35Z'
+  seen_at: '2026-12-18T01:30:44Z'
   metrics:
-    stars: 41
+    stars: 42
     forks: 1
     open_issues: 0
   kind: product

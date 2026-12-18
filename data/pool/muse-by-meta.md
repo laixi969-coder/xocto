@@ -35,8 +35,8 @@ url: https://muse.ai/
 canonical_url: https://muse.ai
 summary: Your personal AI agent that gets things done
 first_seen: '2026-09-10T05:13:24Z'
-last_seen: '2026-12-17T02:26:21Z'
-status: queued
+last_seen: '2026-12-18T01:31:15Z'
+status: pending_filter
 sources:
 - producthunt
 - marketfeeds
@@ -806,6 +806,26 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMinwFBVV95cUxPTm9xa2lLU3hXVllNQmtaN0VFTmlLMzN2LUEyTjU0ZG5qWGxjbENEa3JiYWNodEE0bHMwOHA0OUVQbzlKVmpZRW51a2Q3ZUpYMlJITDdBMWI4Sjl4UDNPWXdjblZwTl9oMmFLRHIyWVByNUx1MzZjYkxOYzZmWEx4QUZXZU1fU3o5U0xHbFFhNERkeWEtZVp3NmEtb0JJRTA?oc=5
   seen_at: '2026-12-17T02:26:21Z'
+  metrics: {}
+  kind: news
+- source: marketfeeds
+  url: https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/
+  seen_at: '2026-12-18T01:31:08Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMitwFBVV95cUxQQVJRUVhPbENLUEwwbU1mWDBxdFV0NXNDLVVld2cydElhX2ZYbVV4bUJLV3R0U1FKcXl0ak1HOW1GMFY1NmY4S3RqOXJZaVpVdHItbFhhdFMtc0tPdzFKZmhfb1YwZng3Wk5kb1NRSElMQzNOeHU2RzBDUDZkVWVMaTNPRGlZN3RVQjF6RjhBM3drdWJScDJBTUFpMnFoemNTcUUyNlJ0eGUybndXTU12SzZMQW90VW8?oc=5
+  seen_at: '2026-12-18T01:31:15Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMidkFVX3lxTE8wZDZTWl9ZbzhsV2w1NmM2b3dqX0szZldDVGE5Zkh3ZFZyZ1FOUGVrbTBSTi1PTEJwaWttQl9JcWZ0NFF0bTM2aV85eTlZYkhQMFFqNUZucXNVWnNFd2J5cVBOTXkxcTZXdUl4MDFnUmw1YVp6T2c?oc=5
+  seen_at: '2026-12-18T01:31:15Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcHVVNjk0TXduU0hybWpQMFN3bkhyMzBSNlFYeFlZSFlNUWZ5RXdmOVptbWsyN0VZd0NNSmFzZHp2SWZZVVo4anQxNVN6Ym5mSnI3LW9lSEJDWWcwcGMwOVA1UHhadXU5ek9NOW50TlFIMEtUNGVScFZaTFoyLXZRUTJpMXhnT3gxaUtCS2hYV2NkZDhHV1dsVkxVNTlaN2IxVm8xVjRld1NpYnhaVElnY1Q3NklsTkdQV2ZMcmVycUJ0cUViU1ZBLVg5UHp5c2VuUXcw?oc=5
+  seen_at: '2026-12-18T01:31:15Z'
   metrics: {}
   kind: news
 ---

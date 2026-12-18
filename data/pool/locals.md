@@ -20,18 +20,18 @@ url: https://generatedcomputers.com
 canonical_url: https://generatedcomputers.com
 summary: Run many AI agents at once on your Mac, up to 3x faster.
 first_seen: '2026-10-23T00:40:56Z'
-last_seen: '2026-11-01T01:10:29Z'
+last_seen: '2026-12-18T01:30:44Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://generatedcomputers.com
-  seen_at: '2026-11-01T01:10:29Z'
+  seen_at: '2026-12-18T01:30:44Z'
   metrics:
-    stars: 443
-    forks: 35
-    open_issues: 7
+    stars: 304
+    forks: 36
+    open_issues: 2
   kind: product
 ---
 

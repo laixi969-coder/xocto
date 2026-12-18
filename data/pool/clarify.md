@@ -45,10 +45,11 @@ summary: Named to Madrona's 2026 Intelligent Applications 40 (Early stage). Near
   with Cognition, CodeRabbit, and Zed, CRM with Clarify, quote-to-cash with Roadrunner, and design with
   Paper.
 first_seen: '2026-08-31T15:00:01+00:00'
-last_seen: '2026-09-10T16:51:24Z'
-status: watching
+last_seen: '2026-12-18T01:31:15Z'
+status: pending_filter
 sources:
 - ia40
+- newssearch
 sightings:
 - source: ia40
   url: https://clarify.ai/
@@ -57,6 +58,11 @@ sightings:
     stage: Early
     edition: '2026'
   kind: product
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMioAFBVV95cUxNaTVSbTdoTUhIb2RZRjJyWUZhVkltX01PTi1zRWZsUktSMGNwamVMSTRsdllzUEJBYjBLcV9kNDBVVHNXeGFQQXM1S3ZGOVU3TGo4NC0yX3FQY3p6TnRfem9TcXFkdGZYQXcxQllOa3hGOFZpbXdobERCdzk4Z1ZSTWRMUXh1emlicHJHNXNyTHBDMXQxZWM2SHR6QzBySVot?oc=5
+  seen_at: '2026-12-18T01:31:15Z'
+  metrics: {}
+  kind: news
 ---
 
 # Clarify

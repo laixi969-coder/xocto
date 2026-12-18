@@ -28,16 +28,16 @@ url: https://github.com/egoist/oi
 canonical_url: https://github.com/egoist/oi
 summary: oi coding agent
 first_seen: '2026-12-12T11:52:09Z'
-last_seen: '2026-12-17T02:25:47Z'
+last_seen: '2026-12-18T01:30:44Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/egoist/oi
-  seen_at: '2026-12-17T02:25:47Z'
+  seen_at: '2026-12-18T01:30:44Z'
   metrics:
-    stars: 183
+    stars: 184
     forks: 11
     open_issues: 20
   kind: product

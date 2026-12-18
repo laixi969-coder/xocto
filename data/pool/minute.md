@@ -27,8 +27,8 @@ url: https://minutenotes.app/
 canonical_url: https://minutenotes.app
 summary: An Offline Meeting Notetaker Using Local LLMs
 first_seen: '2026-11-16T02:08:18Z'
-last_seen: '2026-12-17T02:26:21Z'
-status: watching
+last_seen: '2026-12-18T01:31:15Z'
+status: pending_filter
 sources:
 - hackernews
 - marketfeeds
@@ -49,6 +49,11 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMiowFBVV95cUxPLXZ5a0w0czdUSkJhNnNyVGpESnZMcS1USVFvNWM2QjVWYjFZMGF3UU85ekk4cG5GUjhocktkcXZGODRpQ3gyOUpiSXM5T2w0SlVSRGtpaWlYZGJCQlVoNWl6OUdkLTFZQV9ERzBFT3ZNeUVRR3pmeUVMN19BUnVhRUtqa1hOUFlZMmwtOHBiT0RMSWpESmNac3pYLVQwa2t3RDE4?oc=5
   seen_at: '2026-12-17T02:26:21Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMijwFBVV95cUxQYlh6TEtoSlBud3RvVmxrOFRZRFRvMFYyUWZ4UUFUNnUwUHZ1bThpREFhWjF3ekdPU2NVd1RJazJjZ1hEeGN1aVAwenNKeU9YRXQzQWJvdzVNbFhVSTluSnQyMDNhMEtWc29lT2JFUi1sa3JqQVJ2NkZaemlxc2dZYWRxUkVOR1c2cnpFQllNMA?oc=5
+  seen_at: '2026-12-18T01:31:15Z'
   metrics: {}
   kind: news
 ---

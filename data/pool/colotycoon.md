@@ -20,17 +20,17 @@ url: https://colotycoon.com
 canonical_url: https://colotycoon.com
 summary: build and run a hosting datacenter in the browser
 first_seen: '2026-12-17T02:25:42Z'
-last_seen: '2026-12-17T02:25:42Z'
+last_seen: '2026-12-18T01:30:15Z'
 status: rejected
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://colotycoon.com
-  seen_at: '2026-12-17T02:25:42Z'
+  seen_at: '2026-12-18T01:30:15Z'
   metrics:
-    points: 5
-    comments: 2
+    points: 6
+    comments: 3
   kind: product
 ---
 

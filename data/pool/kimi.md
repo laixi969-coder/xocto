@@ -37,7 +37,7 @@ url: https://www.aicpb.com/product/Kimi/appid1D6F332E1
 canonical_url: https://aicpb.com/product/Kimi/appid1D6F332E1
 summary: K2模型,AI智能问答,翻译编程ppt表格制作全能办公工具
 first_seen: '2026-08-11T05:03:23Z'
-last_seen: '2026-12-15T16:03:09Z'
+last_seen: '2026-12-18T01:31:21Z'
 status: queued
 sources:
 - aicpb
@@ -45,13 +45,17 @@ sources:
 sightings:
 - source: aicpb
   url: https://www.aicpb.com/product/Kimi/appid1D6F332E1
-  seen_at: '2026-12-15T16:03:09Z'
+  seen_at: '2026-12-18T01:31:21Z'
   metrics:
     raw_value: 22.69M
     value: 22690000.0
     metric: mau
     mom_raw: -12.40%
     mom_percent: -12.4
+    boards:
+    - 国内总榜
+    - 全球降速榜
+    - 全球总榜
   kind: product
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wV3NyeWE5aGxSa0FnSnlBY1Rod29QZ1hDa0tEUzFNQWoycU9QZ3pvWllkd0t4TVZiVzNMNmc5MW0yS3lxMW8xSFYzVl9ZRzF1QUJN?oc=5

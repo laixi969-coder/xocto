@@ -20,17 +20,17 @@ url: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf
 canonical_url: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf
 summary: A bill to provide for federal oversight of frontier AI [pdf]
 first_seen: '2026-12-10T10:24:53Z'
-last_seen: '2026-12-11T11:34:49Z'
+last_seen: '2026-12-18T01:30:15Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf
-  seen_at: '2026-12-11T11:34:49Z'
+  seen_at: '2026-12-18T01:30:15Z'
   metrics:
-    points: 438
-    comments: 343
+    points: 42
+    comments: 18
   kind: news
 ---
 

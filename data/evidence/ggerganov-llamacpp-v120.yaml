@@ -16,3 +16,21 @@
     \ Hugging Face sign-in), and updates `ggml` to v1.3.0.\r\n\r\n### API changes\r\n\r\n- llama.h: add\
     \ `llama_model_n_layer_swa()` ([#33578](https://github.com/ggml-org/llama.cpp/pull/33578))\r\n- llama.h:\
     \ `llama_detokenize()` returns `INT32_MIN` when the result overflows `int32_t` ([#33802](htt"
+- id: ev-4f0280b1a1c971dd
+  project_slug: ggerganov-llamacpp-v120
+  url: https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0
+  title: 'ggerganov/llama.cpp: v1.2.0'
+  published_at: '2026-12-16T10:52:54Z'
+  collected_at: '2026-12-18T01:30:44Z'
+  source_kind: market_signal
+  tier: first_party
+  fact: "## Overview\r\n\r\nllama.cpp v1.2.0 adds clef-2, Cohere Transcribe 2.0, NVIDIA Nemotron 3.5 Decision\
+    \ 8B BF16 and DSpark drafts for Spark 2.5, renames Kolibri to Bienenelfe, and extends the MoE cache\
+    \ with in-graph expert lookup, pipelined direct I/O and reuse of the prefill scratch space during\
+    \ decode. It shares a draft context's compute buffers with its target, adds `llama-server` service\
+    \ mode with a `.sock` control endpoint and `llama service`, adds `--no-chat-input-special` and `/models/unload?wait=1`,\
+    \ moves multi-modal image decoding to Wuffs with new Reverb, Phonon and Fish Audio TTS models, reworks\
+    \ Llama Chat (MCP as a built-in extension, sidebar and settings redesign, tool permission modes, auto-compaction,\
+    \ Hugging Face sign-in), and updates `ggml` to v1.3.0.\r\n\r\n### API changes\r\n\r\n- llama.h: add\
+    \ `llama_model_n_layer_swa()` ([#33578](https://github.com/ggml-org/llama.cpp/pull/33578))\r\n- llama.h:\
+    \ `llama_detokenize()` returns `INT32_MIN` when the result overflows `int32_t` ([#33802](htt"

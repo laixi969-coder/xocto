@@ -20,8 +20,8 @@ url: https://search.my-yacy-node.org/
 canonical_url: https://search.my-yacy-node.org
 summary: Peer-to-peer web search over the YaCy network
 first_seen: '2026-10-09T01:02:09Z'
-last_seen: '2026-12-17T02:26:14Z'
-status: rejected
+last_seen: '2026-12-18T01:31:07Z'
+status: pending_filter
 sources:
 - hackernews
 - newssearch
@@ -455,6 +455,11 @@ sightings:
 - source: marketfeeds
   url: https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/
   seen_at: '2026-12-17T02:26:14Z'
+  metrics: {}
+  kind: news
+- source: officialfeeds
+  url: https://machinelearning.apple.com/research/relevance-gated-personalization
+  seen_at: '2026-12-18T01:31:07Z'
   metrics: {}
   kind: news
 ---

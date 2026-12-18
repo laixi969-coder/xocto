@@ -35,18 +35,18 @@ url: https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/rust
 canonical_url: https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/rust
 summary: Anthropic's client library for the Claude API (public beta)
 first_seen: '2026-12-17T02:25:47Z'
-last_seen: '2026-12-17T02:25:47Z'
+last_seen: '2026-12-18T01:30:44Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/rust
-  seen_at: '2026-12-17T02:25:47Z'
+  seen_at: '2026-12-18T01:30:44Z'
   metrics:
-    stars: 66
-    forks: 7
-    open_issues: 8
+    stars: 158
+    forks: 16
+    open_issues: 21
   kind: product
 ---
 

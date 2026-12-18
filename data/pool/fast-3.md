@@ -20,17 +20,17 @@ url: https://www.fast.ai/posts/2026-12-09-problem-finding/
 canonical_url: https://fast.ai/posts/2026-12-09-problem-finding
 summary: AI undermines decades of research on effective problem solving
 first_seen: '2026-12-17T02:25:42Z'
-last_seen: '2026-12-17T02:25:42Z'
-status: rejected
+last_seen: '2026-12-18T01:30:15Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://www.fast.ai/posts/2026-12-09-problem-finding/
-  seen_at: '2026-12-17T02:25:42Z'
+  seen_at: '2026-12-18T01:30:15Z'
   metrics:
-    points: 383
-    comments: 170
+    points: 612
+    comments: 260
   kind: news
 ---
 
