@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMidEFVX3lxTE5JS3IwczRZbVdy
 summary: Superheat AI water heater sparks doubts over costs Cybernews
 first_seen: '2026-12-18T01:31:15Z'
 last_seen: '2026-12-18T01:31:15Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -21,7 +21,7 @@ canonical_url: https://seenshot.app
 summary: Fast Screenshot App for macOS with One-Click Screenshot Sharing
 first_seen: '2026-08-31T09:56:22Z'
 last_seen: '2026-12-18T01:31:07Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 - marketfeeds

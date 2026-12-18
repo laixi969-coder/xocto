@@ -1,6 +1,6 @@
 ---
 slug: 香港理工大学联手德适科技助力ai医疗迈向智能体阶段
-name: 香港理工大学联手德适科技，助力AI医疗迈向智能体阶段
+name: 德适科技
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiigFBVV95cUxNVjJPLTZlbDRI
 summary: 香港理工大学联手德适科技，助力AI医疗迈向智能体阶段 广州日报新花城
 first_seen: '2026-09-03T07:43:38Z'
 last_seen: '2026-09-04T00:07:05Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# 香港理工大学联手德适科技，助力AI医疗迈向智能体阶段
+# 德适科技
 
 香港理工大学联手德适科技，助力AI医疗迈向智能体阶段 广州日报新花城
 

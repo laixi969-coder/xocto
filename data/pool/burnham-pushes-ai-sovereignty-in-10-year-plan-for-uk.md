@@ -21,7 +21,7 @@ canonical_url: https://sifted.eu/articles/burnham-pushes-ai-sovereignty-in-10-ye
 summary: ''
 first_seen: '2026-12-18T01:31:08Z'
 last_seen: '2026-12-18T01:31:08Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WRzhpbGl6X0x4
 summary: Sam Altman：科技理想主义者的非典型成长路径与技术治理观 Baidu AI Cloud
 first_seen: '2026-12-18T01:31:15Z'
 last_seen: '2026-12-18T01:31:15Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

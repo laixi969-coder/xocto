@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMipAFBVV95cUxQX1c0ZXJ3bFNT
 summary: 'Close the gap: Finance managers miss a sellable F&I product in 45% of deals Automotive News'
 first_seen: '2026-12-18T01:31:15Z'
 last_seen: '2026-12-18T01:31:15Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

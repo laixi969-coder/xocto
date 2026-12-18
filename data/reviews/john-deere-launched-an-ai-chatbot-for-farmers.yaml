@@ -1,0 +1,43 @@
+- id: req-initial-john-deere-launched-an-ai-chatbot-for-farmers-2026-12-18
+  project_slug: john-deere-launched-an-ai-chatbot-for-farmers
+  level: initial
+  reviewed_at: '2026-09-02T14:32:03Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决农户在作业前查询设备设置、燃料使用和收获时机的需求，痛点是把分散数据转为可执行建议；交付为基于自有数据的回答。
+    evidence_ids:
+    - ev-20272479c86f15d7
+  - gate: consensus
+    status: insufficient
+    reason: 材料显示 John Deere 正在测试，但未披露农户采用、反馈或持续使用情况。
+    evidence_ids:
+    - ev-20272479c86f15d7
+  - gate: model
+    status: insufficient
+    reason: 材料未披露定价、收费方式或买方；可能由农机厂商或农户付费，但这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-20272479c86f15d7
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明建议的准确性、人工确认边界及错误责任，无法核验交付确定性。
+    evidence_ids:
+    - ev-20272479c86f15d7
+  next_validation: 收集 John Deere 官方产品页或测试公告，确认 JD 助手的可用范围、数据接入方式、人工确认边界与收费信息。
+  market: ''
+  job: 农户在田间作业和收获前，依据自家田地、机器与运营数据查询设备设置、燃料使用和收获时机。
+  job_en: Farmers query equipment settings, fuel usage, and harvest timing based on their own field, machine,
+    and operational data before field operations and harvest.
+  pain: 农户需要把分散在设备、田地和运营记录中的信息用于作业决策，人工查询和判断可能耗时且容易遗漏。
+  pain_en: Farmers need to use information scattered across equipment, fields, and operational records
+    for operational decisions, and manual lookup and judgment can be time-consuming and error-prone.
+  current_alternative: 农户可能依赖设备手册、经销商咨询、个人经验和分散的农场记录来回答这些问题。
+  current_alternative_en: Farmers may rely on equipment manuals, dealer consultations, personal experience,
+    and scattered farm records to answer these questions.
+  usage_reason: 推断：JD 助手把农户自有田地、机器和运营数据直接用于回答设备设置、燃料使用和收获时机问题，减少农户在手册、记录和咨询之间来回查找的步骤，因此可能被需要快速作业决策的农户选择。
+  usage_reason_en: 'Inference: the JD assistant uses farmers'' own field, machine, and operational data
+    to answer questions about equipment settings, fuel usage, and harvest timing, reducing the need to
+    search across manuals, records, and consultations, so farmers needing quick operational decisions
+    may choose it.'

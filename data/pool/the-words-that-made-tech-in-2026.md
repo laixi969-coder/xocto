@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMilwFBVV95cUxOTmk5ZWpQS2JB
 summary: The words that made tech in 2026 The New Indian Express
 first_seen: '2026-12-18T01:31:15Z'
 last_seen: '2026-12-18T01:31:15Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

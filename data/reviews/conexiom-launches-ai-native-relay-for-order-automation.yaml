@@ -39,3 +39,46 @@
   usage_reason: AI 能自动提取并录入订单数据，减少人工操作，提高准确性和速度。
   usage_reason_en: AI can automatically extract and enter order data, reducing manual effort and improving
     accuracy and speed.
+- id: req-initial-conexiom-launches-ai-native-relay-for-order-automation-2026-12-18
+  project_slug: conexiom-launches-ai-native-relay-for-order-automation
+  level: initial
+  reviewed_at: '2026-09-10T05:14:03Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决订单与发票从非结构化单据转录进 ERP 的需求，人工转录慢且易错，错录会传导到库存与付款，痛点具体。
+    evidence_ids:
+    - ev-8db8d3da383e1170
+  - gate: consensus
+    status: insufficient
+    reason: 目前只有产品发布报道，未见客户采用、评价或持续使用证据，无法判断买方是否已形成共识。
+    evidence_ids:
+    - ev-8db8d3da383e1170
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价与计费方式，买方可能是使用 ERP 的批发商与制造商，但付费路径尚未核验。
+    evidence_ids:
+    - ev-8db8d3da383e1170
+  - gate: truth
+    status: insufficient
+    reason: 未见识别准确率、人工复核边界或交付结果数据，承诺能否确定性交付尚不清楚。
+    evidence_ids:
+    - ev-8db8d3da383e1170
+  next_validation: 收集 Conexiom 官方 Relay 产品页或客户案例，核验其订单与发票识别准确率、人工复核流程及定价方式。
+  market: ''
+  job: 批发商与制造商的订单录入人员收到客户发来的 PDF 或邮件订单后，需要把品项、数量与价格转录进 ERP 系统，财务人员则要把供应商发票核对后录入应付账款。
+  job_en: Order-entry staff at wholesalers and manufacturers must transcribe items, quantities and prices
+    from customer PDF or email orders into the ERP, while finance staff check supplier invoices before
+    entering them into accounts payable.
+  pain: 这类单据格式不统一，人工逐行转录耗时且易出错，错录会传导到库存、发货与付款环节，事后返工成本高。
+  pain_en: These documents come in inconsistent formats; manual line-by-line transcription is slow and
+    error-prone, and mistakes propagate into inventory, shipping and payment, making rework costly.
+  current_alternative: 目前多由订单录入员或财务人员手工转录，或使用模板匹配、OCR 加人工校验的旧式自动化工具。
+  current_alternative_en: Today this is mostly done by manual transcription by order-entry or finance
+    staff, or by older automation using template matching and OCR with human checking.
+  usage_reason: 推断：相较人工逐行转录，Relay 直接读取订单与发票并写入 ERP，省去手工录入这一步，减少错录导致的返工；处理大量非标准格式单据的批发商与制造商会在订单高峰时选择它。
+  usage_reason_en: 'Inference: compared with manual line-by-line transcription, Relay reads orders and
+    invoices and writes them into the ERP, removing the manual entry step and reducing rework from mis-entry;
+    wholesalers and manufacturers handling many non-standard documents would choose it at order peaks.'

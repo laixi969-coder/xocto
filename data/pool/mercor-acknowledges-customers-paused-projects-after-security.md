@@ -1,6 +1,6 @@
 ---
 slug: mercor-acknowledges-customers-paused-projects-after-security
-name: Mercor acknowledges customers paused projects after security incident
+name: Mercor
 builder: ''
 category: ''
 summary_zh: ''
@@ -22,7 +22,7 @@ summary: The Mercor CEO addressed allegations over the startup's China business 
   claiming to work for a competitor retracted its claims.
 first_seen: '2026-12-18T01:31:08Z'
 last_seen: '2026-12-18T01:31:08Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:
@@ -33,7 +33,7 @@ sightings:
   kind: news
 ---
 
-# Mercor acknowledges customers paused projects after security incident
+# Mercor
 
 The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.
 

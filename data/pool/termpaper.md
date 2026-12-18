@@ -21,7 +21,7 @@ canonical_url: https://github.com/hanoixan/termpaper
 summary: a modern terminal emulator with browser content in the CLI
 first_seen: '2026-12-18T01:30:15Z'
 last_seen: '2026-12-18T01:30:15Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

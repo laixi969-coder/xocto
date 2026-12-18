@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiT0FVX3lxTE4yMk8teEFJTV9o
 summary: Impartner Software - Partner Sales and Marketing yespress.io
 first_seen: '2026-12-18T01:31:15Z'
 last_seen: '2026-12-18T01:31:15Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

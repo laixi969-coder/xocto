@@ -1,0 +1,42 @@
+- id: req-initial-keyplar-2026-12-18
+  project_slug: keyplar
+  level: initial
+  reviewed_at: '2026-12-18T01:30:15Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它解决收款后许可证签发与下载交付的痛点，但材料未说明 AI 具体做什么，无法判断这是 AI 改造还是普通授权工具。
+    evidence_ids:
+    - ev-9d964e662925211b
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品发布页，没有用户反馈、客户案例或采用数据，无法判断卖家是否已采用。
+    evidence_ids:
+    - ev-9d964e662925211b
+  - gate: model
+    status: insufficient
+    reason: 未披露定价或收费方式，买方可能是独立软件卖家，但付费路径未核验。
+    evidence_ids:
+    - ev-9d964e662925211b
+  - gate: truth
+    status: insufficient
+    reason: 未说明许可证签发与下载交付的确定性、人工边界及与 Stripe 的对接方式。
+    evidence_ids:
+    - ev-9d964e662925211b
+  next_validation: 收集 Keyplar 官方定价页或产品文档，确认 AI 在许可证签发与客户门户中的具体动作及收费方式。
+  market: ''
+  job: 独立软件卖家在 Stripe 完成收款后，为买家生成许可证密钥、提供下载并管理客户门户。
+  job_en: Independent software sellers issue license keys, provide downloads and manage a customer portal
+    for buyers after collecting payment via Stripe.
+  pain: 收款之后还要手工签发许可证、发送下载链接并维护客户门户，环节分散。
+  pain_en: After payment, sellers still manually issue licenses, send download links and maintain a customer
+    portal across scattered steps.
+  current_alternative: 卖家自行搭建授权系统，或用表格与邮件手工发放许可证和下载链接。
+  current_alternative_en: Sellers build their own licensing system or manually distribute licenses and
+    download links via spreadsheets and email.
+  usage_reason: 推断：Keyplar 把许可证签发、下载和客户门户接到 Stripe 收款之后，减少卖家手工发放与维护的步骤，因此独立软件卖家会在收款后选择它；但材料未说明 AI 在其中的具体动作。
+  usage_reason_en: 'Inference: Keyplar connects license issuance, downloads and a customer portal to Stripe
+    payment, reducing manual distribution and maintenance, so independent software sellers would choose
+    it after payment; however, the material does not specify the AI action.'

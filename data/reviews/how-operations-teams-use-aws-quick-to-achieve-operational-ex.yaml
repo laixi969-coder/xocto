@@ -1,0 +1,44 @@
+- id: req-initial-how-operations-teams-use-aws-quick-to-achieve-operational-ex-2026-12-18
+  project_slug: how-operations-teams-use-aws-quick-to-achieve-operational-ex
+  level: initial
+  reviewed_at: '2026-12-18T01:31:07Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决运营团队跨系统汇总数据、按时交付报告与处理异常的需求，痛点是手工取数耗时数天、异常靠人工巡检。
+    evidence_ids:
+    - ev-047995d3a811c281
+  - gate: consensus
+    status: insufficient
+    reason: 材料只提到一个亚马逊供应链团队的使用示例，缺少外部客户案例与用户反馈，场景共识尚未核验。
+    evidence_ids:
+    - ev-047995d3a811c281
+  - gate: model
+    status: insufficient
+    reason: 材料未披露 AWS Quick 的定价与计费方式，买方可能是企业运营部门，付费路径尚未核验。
+    evidence_ids:
+    - ev-047995d3a811c281
+  - gate: truth
+    status: insufficient
+    reason: 自动生成的报告与告警是否准确、人工确认边界如何设定均无材料支持，需核验实际交付结果。
+    evidence_ids:
+    - ev-047995d3a811c281
+  next_validation: 收集 AWS Quick 官方定价页或部署文档，确认其计费方式、接入的系统范围以及报告交付的人工确认环节。
+  market: ''
+  job: 运营经理在领导询问设备、交付与合规数据时，需要从多个系统手工拉取并汇总成报告；运营团队在供应商延迟或合规升级时，需要监控阈值并触发跨系统流程。
+  job_en: Operations managers asked by leadership about equipment, delivery, and compliance data must
+    manually pull and assemble reports from several systems; operations teams facing supplier delays or
+    compliance escalations need to monitor thresholds and trigger cross-system flows.
+  pain: 设备、交付与合规数据分散在不同系统，领导提出的简单问题要花数天手工汇总；异常处理与跨团队协调占用大量时间。
+  pain_en: Equipment, delivery, and compliance data sit in separate systems, so simple leadership questions
+    take days of manual assembly; exception handling and cross-team coordination consume much of the time.
+  current_alternative: 旧做法是运营人员逐个登录系统导出数据，再用表格手工拼接报告，异常靠人工巡检与邮件协调。
+  current_alternative_en: The old approach is for staff to log into each system, export data, and stitch
+    reports together in spreadsheets, with exceptions handled by manual checks and email coordination.
+  usage_reason: 推断：相较人工逐系统取数，AWS Quick 自动执行跨系统监控、告警与按计划报告交付，省去手工拼接这一步，因此被多系统数据割裂的运营团队会在例行汇报与异常响应时选择它；持续使用尚无公开证据。
+  usage_reason_en: 'Inference: compared with manual per-system data pulls, AWS Quick automates cross-system
+    monitoring, alerting, and scheduled report delivery, removing the manual stitching step, so operations
+    teams with fragmented data would choose it for routine reporting and exception response; sustained
+    use has no public evidence yet.'

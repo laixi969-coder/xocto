@@ -1,0 +1,42 @@
+- id: req-initial-hermes-mobile-2026-12-18
+  project_slug: hermes-mobile
+  level: initial
+  reviewed_at: '2026-12-18T01:30:15Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 材料只说明它是 Hermes Agent 的移动端应用，未交代具体任务、旧流程和交付结果，无法判断它解决什么需求与痛点。
+    evidence_ids:
+    - ev-4c4c4a55bc9d17f9
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：价值关证据不足，且没有采用、评价或持续使用信号可供判断。
+    evidence_ids:
+    - ev-4c4c4a55bc9d17f9
+  - gate: model
+    status: insufficient
+    reason: 未进入：价值关证据不足，材料也未说明买方、定价或付费路径。
+    evidence_ids:
+    - ev-4c4c4a55bc9d17f9
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值关证据不足，无法核对移动端承诺的交付是否确定发生及人工边界。
+    evidence_ids:
+    - ev-4c4c4a55bc9d17f9
+  next_validation: 收集 Hermes Mobile 官方应用页或产品文档，确认其具体任务输入、执行动作、交付结果及与 Hermes Agent 的连接方式。
+  market: ''
+  job: 候选材料未说明具体使用者、触发情境、输入材料和要完成的任务，仅能确认它是 Hermes Agent 的移动端应用。
+  job_en: The candidate material does not identify the specific user, trigger situation, input materials,
+    or task to complete; it only confirms that this is the mobile app for Hermes Agent.
+  pain: 材料未说明移动端要解决哪一步旧流程的负担，也未说明不采用会失去什么，因此无法判断痛点强度。
+  pain_en: The material does not explain which step of an existing workflow the mobile app relieves or
+    what users lose without it, so pain intensity cannot be judged.
+  current_alternative: 材料未说明用户目前如何完成同一任务，也未说明 Hermes Mobile 替代的是桌面端、网页端还是其他移动工具。
+  current_alternative_en: The material does not explain how users currently complete the same task or
+    whether Hermes Mobile replaces a desktop client, a web interface, or another mobile tool.
+  usage_reason: 目前只能推断移动端可能减少离开电脑后无法发起或查看代理任务的限制，但材料没有给出具体动作、交付结果或用户反馈，无法形成使用理由。
+  usage_reason_en: It can only be inferred that mobile access might reduce the limitation of being unable
+    to start or check agent tasks away from a computer, but the material provides no concrete action,
+    delivered result, or user feedback to support a usage reason.

@@ -85,3 +85,50 @@
     actions directly through connected software and hardware interfaces, removing the manual copy-and-re-enter
     step; by inference, users whose work spans several professional tools already in its ecosystem would
     try it first.
+- id: req-initial-ai-下一场竞争谁能成为-agent-的上下文操作系统-2026-12-18
+  project_slug: ai-下一场竞争谁能成为-agent-的上下文操作系统
+  level: initial
+  reviewed_at: '2026-10-05T00:56:35Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决企业员工跨软件、跨设备处理业务时信息分散、需手动串联任务链的痛点，旧流程是人工在多个系统间搬运信息。
+    evidence_ids:
+    - ev-24a43ba074b42637
+    - ev-8e4b5e0eed08f04d
+  - gate: consensus
+    status: insufficient
+    reason: 已有软件与硬件伙伴入驻及小元AI等应用接入，说明生态在形成，但缺少企业用户持续采用或复用的公开证据。
+    evidence_ids:
+    - ev-24a43ba074b42637
+    - ev-5d85e7601d908ab7
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露 WorkBuddy 的定价、收费方式或买方付费路径，无法判断收入来自企业订阅还是生态分成。
+    evidence_ids:
+    - ev-24a43ba074b42637
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明 Agent 调用行业软件与硬件时的权限边界、人工确认环节及交付结果的可核对性。
+    evidence_ids:
+    - ev-24a43ba074b42637
+    - ev-8e4b5e0eed08f04d
+  next_validation: 收集腾讯 WorkBuddy 官方定价页或企业客户案例，确认其收费方式与交付结果。
+  market: ''
+  job: 企业员工在处理跨软件、跨设备的业务任务时，需要把行业软件中的知识与业务动作、硬件采集的现场信息组织成一条可推进的任务链。
+  job_en: Enterprise staff handling cross-software, cross-device business tasks need to organize knowledge
+    and actions from industry software together with field information captured by hardware into an actionable
+    task chain.
+  pain: 真实工作分散在不同软件、设备和账目中，员工需要在多个系统间手动搬运信息、重复录入并自行串联步骤，任务难以持续推进。
+  pain_en: Real work is scattered across different software, devices and ledgers, forcing staff to manually
+    move information between systems, re-enter data and stitch steps together, so tasks are hard to carry
+    forward.
+  current_alternative: 员工在多个专业软件与设备之间手动切换、复制粘贴，或分别使用各软件自带的助手与自动化功能。
+  current_alternative_en: Staff manually switch between professional software and devices, copy and paste
+    data, or use each application's built-in assistants and automation separately.
+  usage_reason: 推断：相较在多个系统间手动搬运信息，WorkBuddy 通过调用已接入的行业软件与硬件伙伴能力，减少员工在系统间切换和重复录入的步骤，因此跨软件处理业务的企业员工会在需要串联多系统任务时选择它。
+  usage_reason_en: 'Inference: compared with manually moving information between systems, WorkBuddy invokes
+    connected industry-software and hardware partner capabilities, reducing system switching and re-entry,
+    so enterprise staff handling cross-software work would choose it when tasks span multiple systems.'

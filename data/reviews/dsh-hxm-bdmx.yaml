@@ -1,0 +1,42 @@
+- id: req-initial-dsh-hxm-bdmx-2026-12-18
+  project_slug: dsh-hxm-bdmx
+  level: initial
+  reviewed_at: '2026-12-18T01:30:44Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图简化本地模型接入，但未说明具体旧流程的耗时、失败率或不采用的后果。
+    evidence_ids:
+    - ev-7cff4ffab38adc92
+  - gate: consensus
+    status: insufficient
+    reason: 40 星和 12 个分叉只表明部分开发者关注，不能证明持续使用或采用共识。
+    evidence_ids:
+    - ev-7cff4ffab38adc92
+  - gate: model
+    status: insufficient
+    reason: 开源插件未披露定价或商业路径，买方可能是个人开发者或需要私有部署的团队。
+    evidence_ids:
+    - ev-7cff4ffab38adc92
+  - gate: truth
+    status: insufficient
+    reason: 模型推荐依据、硬件兼容范围、下载失败处理和接入后的可核对结果均未说明。
+    evidence_ids:
+    - ev-7cff4ffab38adc92
+  next_validation: 收集该仓库的 README 或发布说明，确认模型推荐依据、硬件兼容范围、失败处理和接入后的可复现结果。
+  market: ''
+  job: 开发者在本地电脑上选择、下载并启动适配配置的模型以接入 DeepSeek Harness。
+  job_en: Developers select, download, and start a configuration-appropriate model locally to connect
+    it to DeepSeek Harness.
+  pain: 公开材料只列出推荐、下载、启动和接入动作，未说明原先配置模型时哪一步最耗时或最容易失败。
+  pain_en: Public material only lists recommendation, download, startup, and connection actions and does
+    not identify which prior setup step was most time-consuming or failure-prone.
+  current_alternative: 开发者可能手动查找模型、判断电脑配置、下载文件并配置 DeepSeek Harness 连接。
+  current_alternative_en: Developers may manually find models, assess computer configuration, download
+    files, and configure the DeepSeek Harness connection.
+  usage_reason: 推断：按配置推荐并一键接入可减少手动查找和配置步骤，但材料未说明推荐准确性、兼容性或用户反馈，选择理由仍不充分。
+  usage_reason_en: 'Inference: configuration-based recommendation and one-step connection could reduce
+    manual search and setup steps, but the material does not establish recommendation accuracy, compatibility,
+    or user feedback, so the reason to choose it remains insufficient.'

@@ -1,0 +1,42 @@
+- id: req-initial-dsh-xixi-bot-2026-12-18
+  project_slug: dsh-xixi-bot
+  level: initial
+  reviewed_at: '2026-12-18T01:30:44Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它面向个人定时任务和远程桌面操作，但未说明具体痛点、任务频率或不采用的后果。
+    evidence_ids:
+    - ev-b7bd81f787c185bf
+  - gate: consensus
+    status: insufficient
+    reason: 51 星和 10 个分叉只表明部分开发者关注，不能证明持续使用或采用共识。
+    evidence_ids:
+    - ev-b7bd81f787c185bf
+  - gate: model
+    status: insufficient
+    reason: 开源个人助手未披露定价或商业路径，买方可能是个人开发者或小团队。
+    evidence_ids:
+    - ev-b7bd81f787c185bf
+  - gate: truth
+    status: insufficient
+    reason: 定时任务的失败处理、SSH 云桌面的权限边界和人工确认机制未在材料中说明。
+    evidence_ids:
+    - ev-b7bd81f787c185bf
+  next_validation: 收集该仓库的 README、示例任务或开放议题，确认定时任务的具体输入、SSH 操作权限边界、失败处理和可复现交付。
+  market: ''
+  job: 个人用户在 DeepSeek Harness 中安排定时任务并让助手通过 SSH 云桌面处理后续工作。
+  job_en: Individual users schedule tasks in DeepSeek Harness and have an assistant handle follow-up work
+    through an SSH cloud desktop.
+  pain: 公开材料只列出子代理、记忆、定时任务和 SSH 云桌面，未说明用户原先在哪个具体任务上受阻或需要重复操作。
+  pain_en: Public material only lists subagents, memory, scheduled tasks, and an SSH cloud desktop and
+    does not identify which specific task users previously found blocked or repetitive.
+  current_alternative: 用户可能手动设置定时任务，并通过 SSH 客户端自行登录云桌面执行后续操作。
+  current_alternative_en: Users may manually set scheduled tasks and log into a cloud desktop through
+    an SSH client to perform follow-up actions.
+  usage_reason: 推断：助手把定时触发、记忆和远程桌面操作串起来，可减少手动登录与重复执行；但材料未给出具体任务结果或用户反馈，选择理由仍不充分。
+  usage_reason_en: 'Inference: the assistant connects scheduled triggers, memory, and remote-desktop actions,
+    which could reduce manual login and repeated execution; however, the material provides no specific
+    task outcome or user feedback, so the reason to choose it remains insufficient.'

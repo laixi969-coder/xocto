@@ -1,0 +1,41 @@
+- id: req-initial-sensei-environment-workflow-2026-12-18
+  project_slug: sensei-environment-workflow
+  level: initial
+  reviewed_at: '2026-12-18T01:30:44Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决参考图到可编辑 3D 场景的起步搭建需求，痛点是从零摆放资产耗时；结构上成立，但生成质量未核验。
+    evidence_ids:
+    - ev-0c3000e2c39de92c
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 48 个星标与 5 个分叉，缺少用户反馈或客户案例，无法判断是否形成采用共识。
+    evidence_ids:
+    - ev-0c3000e2c39de92c
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未披露定价、付费路径或商业交付方式，买方与收费模式不明。
+    evidence_ids:
+    - ev-0c3000e2c39de92c
+  - gate: truth
+    status: insufficient
+    reason: 未披露生成场景的实测质量、人工返工量与 Unreal 导出可用性，交付确定性待核验。
+    evidence_ids:
+    - ev-0c3000e2c39de92c
+  next_validation: 收集该仓库的 issue、讨论或可复现实测，核验从参考图生成 Blender 场景的质量与 Unreal Engine 导出可用性。
+  market: ''
+  job: 游戏或影视美术在前期概念阶段拿到一张参考图后，需要搭建可用的 3D 场景，用于镜头预演或关卡原型。
+  job_en: Game or film artists who receive a single reference image at the concept stage need a usable
+    3D scene for shot previsualization or level prototyping.
+  pain: 从零在 Blender 中摆放地形、建筑与道具耗时，且参考图到可编辑场景之间缺少直接路径。
+  pain_en: Placing terrain, buildings and props from scratch in Blender is time-consuming, and there is
+    no direct path from a reference image to an editable scene.
+  current_alternative: 美术手工建模与摆放资产，或购买现成资产包后自行调整。
+  current_alternative_en: Artists model and place assets by hand, or buy asset packs and adjust them manually.
+  usage_reason: 推断：相较手工从零搭建，该工作流让 agent 直接依据参考图生成可编辑场景，减少初始摆放与建模的起步负担，因此前期概念阶段的美术可能选择它。
+  usage_reason_en: 'Inference: compared with building from scratch by hand, the workflow lets an agent
+    generate an editable scene directly from a reference image, reducing the initial placement and modeling
+    burden, so concept-stage artists may choose it.'

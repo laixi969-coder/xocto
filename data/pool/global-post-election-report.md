@@ -22,7 +22,7 @@ summary: OpenAI reviews how ChatGPT helped voters find reliable information in 2
   efforts to curb AI misuse and protect election systems.
 first_seen: '2026-12-18T01:31:07Z'
 last_seen: '2026-12-18T01:31:07Z'
-status: pending_filter
+status: rejected
 sources:
 - officialfeeds
 sightings:

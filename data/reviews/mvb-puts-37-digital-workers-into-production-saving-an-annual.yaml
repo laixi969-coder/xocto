@@ -1,0 +1,42 @@
+- id: req-initial-mvb-puts-37-digital-workers-into-production-saving-an-annual-2026-12-18
+  project_slug: mvb-puts-37-digital-workers-into-production-saving-an-annual
+  level: initial
+  reviewed_at: '2026-12-18T01:31:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决银行后台重复操作占用人工工时的问题，年化节省 87,000 小时说明痛点真实存在。
+    evidence_ids:
+    - ev-2f8651f287d27e49
+  - gate: consensus
+    status: insufficient
+    reason: 仅有单一客户案例，缺少其他银行采用或持续使用的公开证据。
+    evidence_ids:
+    - ev-2f8651f287d27e49
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、采购方式或按结果收费的安排，买方与付费路径不明。
+    evidence_ids:
+    - ev-2f8651f287d27e49
+  - gate: truth
+    status: insufficient
+    reason: 未说明数字员工的具体流程、人工复核边界与交付确定性。
+    evidence_ids:
+    - ev-2f8651f287d27e49
+  next_validation: 收集 MVB 官方发布的数字员工部署说明或客户案例，确认其接手的具体后台流程、人工复核方式与计价安排。
+  market: ''
+  job: 银行运营团队在后台处理重复性单据与客户请求时，由数字员工接手并完成日常操作。
+  job_en: Bank operations teams hand repetitive documents and customer requests to digital workers to
+    complete routine back-office tasks.
+  pain: 后台重复操作占用大量人工工时，且容易出错；公开材料以年化节省 87,000 小时说明这一负担。
+  pain_en: Repetitive back-office work consumes large amounts of staff time and is error-prone; public
+    materials cite an annualized saving of 87,000 hours as evidence of this burden.
+  current_alternative: 由银行员工手工处理单据与请求，或使用传统规则自动化脚本。
+  current_alternative_en: Bank staff handle documents and requests manually, or use traditional rule-based
+    automation scripts.
+  usage_reason: 推断：数字员工直接接手重复操作，减少人工逐条处理与录入的步骤，因此运营团队会在处理量大、规则明确的环节选择它；具体流程与复核方式尚未披露。
+  usage_reason_en: 'Inference: digital workers take over repetitive operations directly, reducing manual
+    step-by-step processing and entry, so operations teams would choose it for high-volume, rule-based
+    tasks; the concrete process and review method are not disclosed.'

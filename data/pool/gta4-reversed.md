@@ -21,7 +21,7 @@ canonical_url: https://github.com/master4824/gta4-reversed
 summary: Clean-room C++20 runtime reimplementation of GTA IV
 first_seen: '2026-12-18T01:30:15Z'
 last_seen: '2026-12-18T01:30:15Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

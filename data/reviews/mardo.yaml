@@ -1,0 +1,42 @@
+- id: req-initial-mardo-2026-12-18
+  project_slug: mardo
+  level: initial
+  reviewed_at: '2026-12-18T01:30:15Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它解决超大 Markdown 文件打开卡顿的痛点，但材料未说明 AI 动作，价值结构尚不完整。
+    evidence_ids:
+    - ev-c7d804f2c686fd60
+  - gate: consensus
+    status: insufficient
+    reason: 社区讨论仅 5 分、5 条评论，缺少用户采用或反馈证据。
+    evidence_ids:
+    - ev-c7d804f2c686fd60
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、付费方或收费方式，商业模式不清晰。
+    evidence_ids:
+    - ev-c7d804f2c686fd60
+  - gate: truth
+    status: insufficient
+    reason: 200 毫秒打开 50 GB 文件的性能声明缺少可复现实测或基准说明。
+    evidence_ids:
+    - ev-c7d804f2c686fd60
+  next_validation: 收集 mardo 官方性能基准或可复现实测，核验 50 GB 文件打开速度与 AI 是否参与。
+  market: ''
+  job: 开发者或技术写作者在编辑超大 Markdown 文档时，快速打开并浏览数十 GB 的文件以定位内容。
+  job_en: Developers or technical writers opening and browsing multi-gigabyte Markdown files to locate
+    content while editing large documents.
+  pain: 常规编辑器打开数十 GB 的 Markdown 文件会卡顿或崩溃，用户难以快速定位内容。
+  pain_en: Conventional editors lag or crash when opening tens-of-gigabytes Markdown files, making it
+    hard to locate content quickly.
+  current_alternative: 用命令行工具如 grep、less 分段查看，或把文件切分后再用编辑器打开。
+  current_alternative_en: Using command-line tools such as grep and less to view in chunks, or splitting
+    the file before opening it in an editor.
+  usage_reason: 推断：直接打开超大文件省去切分与命令行检索的步骤，因此处理日志或知识库导出的开发者可能选择它；但 AI 作用与交付细节未说明。
+  usage_reason_en: 'Inference: opening huge files directly skips splitting and command-line searching,
+    so developers handling log or knowledge-base exports may choose it; however, the AI role and deliverable
+    details are unstated.'

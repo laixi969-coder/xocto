@@ -23,7 +23,7 @@ summary: 'Learn best practices for building production-grade, agent-based busine
   deterministic steps, applying human-in-the-loop review, and building in evaluation and observability.'
 first_seen: '2026-09-03T16:08:28Z'
 last_seen: '2026-09-04T00:06:57Z'
-status: pending_filter
+status: rejected
 sources:
 - officialfeeds
 sightings:

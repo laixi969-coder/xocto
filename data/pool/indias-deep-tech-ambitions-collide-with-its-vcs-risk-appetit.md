@@ -1,11 +1,14 @@
 ---
 slug: indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetit
-name: India’s deep tech ambitions collide with its VCs’ risk appetite
+name: India deep tech venture funding
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: 2026年印度获得首轮投资的深科技初创公司数量下降53%，Copperhead等公司融资受阻。这一变化意味着印度深科技领域的早期资本供给收紧，AI及硬科技应用类初创在种子阶段的融资难度上升，可能延缓技术商业化与交付节奏。
 inspiration: ''
-summary_en: ''
+summary_en: In 2026 the number of Indian deep tech startups securing a first investment fell 53%, with
+  companies such as Copperhead struggling to raise. The shift signals tighter early-stage capital supply
+  in Indian deep tech, making seed funding harder for AI and hard-tech application startups and potentially
+  slowing commercialization and delivery.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -22,7 +25,7 @@ summary: Copperhead's fundraising struggles come as the number of Indian deep te
   first investment fell 53% in 2026.
 first_seen: '2026-12-18T01:31:08Z'
 last_seen: '2026-12-18T01:31:08Z'
-status: pending_filter
+status: market_context
 sources:
 - marketfeeds
 sightings:
@@ -33,7 +36,7 @@ sightings:
   kind: news
 ---
 
-# India’s deep tech ambitions collide with its VCs’ risk appetite
+# India deep tech venture funding
 
 Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.
 

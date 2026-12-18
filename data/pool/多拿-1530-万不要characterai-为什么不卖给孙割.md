@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMickFVX3lxTFA0X3RBbGU4ZWpK
 summary: 多拿 1530 万不要，Character.AI 为什么不卖给孙割？ 雷峰网
 first_seen: '2026-12-18T01:31:15Z'
 last_seen: '2026-12-18T01:31:15Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

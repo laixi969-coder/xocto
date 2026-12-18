@@ -3,13 +3,13 @@ slug: reuters-6
 name: Google
 builder: malshe
 category: ''
-summary_zh: 2026 年 12 月 16 日报道，Google 在与美国联邦贸易委员会的诉讼和解中将支付 10 亿美元，并允许学校选择退出其 AI 模式。该和解为面向教育场景的 AI 功能设定了退出机制与合规成本，意味着教育类
-  AI 应用的部署需要提供可关闭选项，可能影响学校采用节奏与供应商的合规交付要求。
+summary_zh: Google 于 2026 年 12 月与美国联邦贸易委员会达成和解，将支付 10 亿美元并允许学校选择退出其 AI 模式。该监管结果意味着面向教育场景的 AI 功能需提供退出机制，可能提高合规与交付成本，并影响学校对
+  AI 功能的采用（推断：退出选项可能降低教育场景的默认使用率）。
 inspiration: ''
-summary_en: On December 16, 2026 it was reported that Google will pay $1 billion and let schools opt out
-  of its AI mode as part of an FTC settlement. The settlement sets an opt-out mechanism and compliance
-  cost for AI features in education, meaning education AI deployments must offer a disable option, which
-  may affect school adoption pace and vendors' compliance delivery requirements.
+summary_en: 'In December 2026 Google reached an FTC settlement under which it will pay $1 billion and
+  let schools opt out of its AI mode. This regulatory outcome means AI features in education settings
+  must offer an opt-out, which may raise compliance and delivery costs and affect school adoption of AI
+  features (inference: opt-out options may reduce default usage in education settings).'
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -25,7 +25,7 @@ canonical_url: https://reuters.com/business/google-pay-1-billion-let-schools-opt
 summary: Google to pay $1B, let schools opt out of AI mode in FTC settlement
 first_seen: '2026-12-17T02:25:42Z'
 last_seen: '2026-12-18T01:30:15Z'
-status: pending_filter
+status: market_context
 sources:
 - hackernews
 sightings:

@@ -1,11 +1,13 @@
 ---
 slug: introducing-embeddinggemma-for-biomedicine
-name: Introducing EmbeddingGemma for Biomedicine
+name: EmbeddingGemma for Biomedicine
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: Google 发布面向生物医学的 EmbeddingGemma，支持在文本、图像和单细胞数据上进行私有、多模态的搜索与分类；这是模型能力发布，不是独立应用产品。
 inspiration: ''
-summary_en: ''
+summary_en: Google released EmbeddingGemma for biomedicine, supporting private multimodal search and classification
+  across text, images, and single-cell data; this is a model capability release, not a standalone application
+  product.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -22,7 +24,7 @@ summary: Build private, multimodal search and classification across text, images
   with EmbeddingGemma for biomedicine.
 first_seen: '2026-12-18T01:31:07Z'
 last_seen: '2026-12-18T01:31:07Z'
-status: pending_filter
+status: market_context
 sources:
 - officialfeeds
 sightings:
@@ -33,7 +35,7 @@ sightings:
   kind: news
 ---
 
-# Introducing EmbeddingGemma for Biomedicine
+# EmbeddingGemma for Biomedicine
 
 Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.
 

@@ -1,6 +1,6 @@
 ---
 slug: lasso-security-launches-cpu-only-ai-guardrail-raises-30m
-name: Lasso Security launches CPU-only AI guardrail, raises $30M
+name: Lasso Security
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMimAFBVV95cUxPZWYtLXo1T2lq
 summary: Lasso Security launches CPU-only AI guardrail, raises $30M SiliconANGLE
 first_seen: '2026-09-02T08:00:00Z'
 last_seen: '2026-09-02T14:32:07Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# Lasso Security launches CPU-only AI guardrail, raises $30M
+# Lasso Security
 
 Lasso Security launches CPU-only AI guardrail, raises $30M SiliconANGLE
 

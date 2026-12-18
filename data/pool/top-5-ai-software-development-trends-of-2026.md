@@ -32,7 +32,7 @@ summary: 'Since we began documenting the rise of the AI engineer in 2023 , softw
   it was just months ago that most of us'
 first_seen: '2026-12-18T01:31:08Z'
 last_seen: '2026-12-18T01:31:08Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

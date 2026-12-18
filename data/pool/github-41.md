@@ -1,21 +1,39 @@
 ---
 slug: github-41
-name: Github
+name: Chimey
 builder: Code2qing
-category: ''
-summary_zh: ''
-inspiration: ''
-summary_en: ''
-inspiration_en: ''
+category: AI + 效率
+summary_zh: 群主或社群运营者在群聊里想找回某条旧消息时，Chimey 接收群聊记录并做长期记忆检索，返回答案并附原文跳转；它还能发语音、联网搜索和自动切入群聊，也可配合代理会话总结、查询微信各群与私聊消息。
+inspiration: 趋势：群聊机器人正从关键词回复走向带长期记忆和原文溯源的检索，聊天记录本身成为可查询的资产。切入：从社群运营和私域客服的“翻聊天记录找答案”环节进入，卖点是把历史消息变成可检索、可跳转原文的知识库，而非再做一个聊天助手。
+summary_en: When a group owner or community operator wants to find an old message, Chimey ingests group
+  chat records and performs long-term memory retrieval, returning an answer with a link back to the original
+  message; it also sends voice replies, searches the web and interjects in group chats, and can pair with
+  a proxy session to summarize and query WeChat group and private chats.
+inspiration_en: 'Trend: group-chat bots are moving from keyword replies to retrieval with long-term memory
+  and source traceability, making chat history a queryable asset. Entry: start from the community-operations
+  and private-domain customer-service step of digging through chat logs for answers, selling a searchable
+  knowledge base with links to original messages rather than another chat assistant.'
 priority_review: false
-project_type: new_application
-industries: []
-industries_en: []
-jobs: []
-jobs_en: []
-regions: []
-regions_en: []
-open_source: false
+project_type: open_source
+industries:
+- 社群运营
+- 即时通讯
+industries_en:
+- community operations
+- instant messaging
+jobs:
+- 群主或社群运营者在群聊中需要回溯旧消息时，让机器人检索历史聊天记录并定位到原消息
+- 个人用户想总结和查询自己微信各群与私聊消息时，通过代理会话功能处理聊天记录
+jobs_en:
+- Community owners or operators who need to trace back old messages in a group chat ask the bot to retrieve
+  chat history and jump to the original message
+- Individuals who want to summarize and query their own WeChat group and private chats use the proxy session
+  feature to process chat records
+regions:
+- 中国
+regions_en:
+- China
+open_source: true
 url: https://github.com/Code2qing/Chimey**
 canonical_url: https://github.com/Code2qing/Chimey**
 summary: "先放链接：**Github: https://github.com/Code2qing/Chimey**\r\n### 写在前面\r\n这个项目最开始是写给自己用的，两个月多来陆陆续续迭代优化，目前对一个群聊机器人来说该有的功能基本都有了，长期记忆、语音、网络搜索、自动切入等，部署和配置也力求简洁，`一键部署脚本`直接就能拉起来，目前自己数据库中已经积攒了五百多万条聊天记录没啥问题。想着自己写了这么多年代码还从来没有做过开源，不管有没有人用，放出来再说先吧\U0001F923\
@@ -34,7 +52,7 @@ summary: "先放链接：**Github: https://github.com/Code2qing/Chimey**\r\n### 
   ### 最后的最后\r\n写这个项目初心是为了自用，也希望能帮到大家，欢迎提 Issue / PR，如果觉得有意思可以给个 Star 支持一下就最好最好了\U0001F97A"
 first_seen: '2026-12-18T01:30:14Z'
 last_seen: '2026-12-18T01:30:14Z'
-status: pending_filter
+status: watching
 sources:
 - v2ex
 sightings:
@@ -46,7 +64,7 @@ sightings:
   kind: product
 ---
 
-# Github
+# Chimey
 
 先放链接：**Github: https://github.com/Code2qing/Chimey**
 ### 写在前面

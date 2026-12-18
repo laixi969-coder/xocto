@@ -1,0 +1,42 @@
+- id: req-initial-vibe-buddy-2026-12-18
+  project_slug: vibe-buddy
+  level: initial
+  reviewed_at: '2026-12-18T01:30:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它试图解决长时 AI 任务状态不可见、开发者反复检查的问题；但具体监控对象和提醒动作尚未公开。
+    evidence_ids:
+    - ev-365da8a1ce6062fc
+  - gate: consensus
+    status: insufficient
+    reason: 只有产品页的一句话描述，没有用户反馈、采用规模或持续使用证据，无法判断开发者是否已把它纳入工作流。
+    evidence_ids:
+    - ev-365da8a1ce6062fc
+  - gate: model
+    status: insufficient
+    reason: 可能面向个人开发者或团队销售硬件，但公开材料没有价格、渠道或买方信息，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-365da8a1ce6062fc
+  - gate: truth
+    status: insufficient
+    reason: 缺少与 AI 工具连接、状态读取、异常提醒和误报处理的说明，无法确认它能否稳定交付可核对的监控结果。
+    evidence_ids:
+    - ev-365da8a1ce6062fc
+  next_validation: 收集 Vibe Buddy 官方产品页或演示文档，确认它连接哪些 AI 工具、读取哪些任务状态以及如何发出异常提醒。
+  market: ''
+  job: 开发者在长时间运行 AI 编码或自动化任务时，通过桌面机器人查看任务状态，并在异常时获得提醒。
+  job_en: Developers use a desk robot to monitor long-running AI coding or automation tasks and receive
+    alerts when something goes wrong.
+  pain: 长任务运行期间，开发者需要反复切换窗口检查进度；异常若未被及时发现，会拖延修复和交付。
+  pain_en: During long-running tasks, developers repeatedly switch windows to check progress; an unnoticed
+    failure delays fixes and delivery.
+  current_alternative: 开发者通常依赖终端输出、桌面通知、聊天机器人或监控面板查看任务状态。
+  current_alternative_en: Developers typically rely on terminal output, desktop notifications, chat bots,
+    or monitoring dashboards to check task status.
+  usage_reason: 推断：若桌面机器人能把任务状态转成无需切换窗口的实体提醒，它可能减少反复查看终端的动作；但公开材料未说明连接方式、提醒准确性和误报控制，尚不能确认用户会选择它。
+  usage_reason_en: 'Inference: if the desk robot turns task status into a physical alert without window
+    switching, it may reduce repeated terminal checks. Public material does not explain connectivity,
+    alert accuracy, or false-positive control, so user choice cannot yet be confirmed.'

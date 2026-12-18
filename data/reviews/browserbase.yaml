@@ -1,0 +1,43 @@
+- id: req-initial-browserbase-2026-12-18
+  project_slug: browserbase
+  level: initial
+  reviewed_at: '2026-12-17T02:26:21Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决AI代理操作真实网页时浏览器环境、登录态与稳定性的问题，旧做法是自建无头浏览器，痛点具体。
+    evidence_ids:
+    - ev-2f506fe54f344625
+    - ev-98d637682f7d03c7
+  - gate: consensus
+    status: insufficient
+    reason: 仅有入选榜单和融资报道，缺少客户案例或使用数据，无法判断持续采用。
+    evidence_ids:
+    - ev-2f506fe54f344625
+  - gate: model
+    status: insufficient
+    reason: 材料未披露定价与付费方，融资报道不能证明收入模式。
+    evidence_ids:
+    - ev-2f506fe54f344625
+  - gate: truth
+    status: insufficient
+    reason: 未说明任务失败处理、人工确认边界与安全限制，交付确定性待核验。
+    evidence_ids:
+    - ev-98d637682f7d03c7
+  next_validation: 收集Browserbase官方定价页或客户案例，确认其按任务或浏览器时长计费及实际交付结果。
+  market: ''
+  job: 开发者在构建需要操作网页的AI代理时，处理登录、点击、填表和页面数据抓取，完成可重复的浏览器任务。
+  job_en: Developers building AI agents that operate web pages handle logins, clicks, form filling and
+    page-data extraction to complete repeatable browser tasks.
+  pain: 代理要操作真实网页，必须自行解决浏览器环境、登录态、反爬和稳定性问题，否则任务无法稳定交付。
+  pain_en: Agents operating real web pages must solve browser environments, login state, anti-bot measures
+    and stability themselves, or tasks cannot be delivered reliably.
+  current_alternative: 开发者自行搭建无头浏览器、维护代理池和登录态，或使用其他浏览器自动化服务。
+  current_alternative_en: Developers build headless browsers themselves, maintain proxy pools and login
+    state, or use other browser automation services.
+  usage_reason: 推断：相较自建无头浏览器，Browserbase把浏览器环境、登录态和并发执行封装为可调用服务，减少开发者维护基础设施的步骤，因此需要稳定运行网页任务的团队会选择它。
+  usage_reason_en: 'Inference: compared with self-built headless browsers, Browserbase packages browser
+    environments, login state and concurrent execution as a callable service, reducing infrastructure
+    maintenance, so teams needing reliable web tasks would choose it.'

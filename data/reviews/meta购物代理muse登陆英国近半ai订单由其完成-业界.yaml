@@ -1,0 +1,41 @@
+- id: req-initial-meta购物代理muse登陆英国近半ai订单由其完成-业界-2026-12-18
+  project_slug: meta购物代理muse登陆英国近半ai订单由其完成-业界
+  level: initial
+  reviewed_at: '2026-12-18T01:31:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决消费者在平台内筛选商品并下单的需求，痛点在于比较耗时与手动操作负担。
+    evidence_ids:
+    - ev-65c4cc99fb4abfa9
+  - gate: consensus
+    status: insufficient
+    reason: 报道称近半 AI 订单由其完成，但缺少订单口径与持续使用的公开数据。
+    evidence_ids:
+    - ev-65c4cc99fb4abfa9
+  - gate: model
+    status: insufficient
+    reason: 材料未披露收费方式或商家付费路径，模式无法核验。
+    evidence_ids:
+    - ev-65c4cc99fb4abfa9
+  - gate: truth
+    status: insufficient
+    reason: 代理下单的准确性、退货与人工确认边界尚未在公开材料中说明。
+    evidence_ids:
+    - ev-65c4cc99fb4abfa9
+  next_validation: 收集 Meta 官方关于 Muse 英国上线的公告或帮助文档，核验订单口径、商家接入方式与人工确认边界。
+  market: ''
+  job: 消费者在 Meta 平台内浏览商品时，由购物代理代为筛选并完成下单。
+  job_en: Consumers browsing products inside Meta platforms have a shopping agent screen items and place
+    orders on their behalf.
+  pain: 消费者在平台内比较大量商品耗时，需要反复筛选；商家则难以在代理下单的流程中被准确匹配。
+  pain_en: Consumers spend time comparing many products and filtering repeatedly; merchants struggle to
+    be accurately matched in agent-driven ordering flows.
+  current_alternative: 消费者在平台内自行搜索、浏览商品并手动下单。
+  current_alternative_en: Consumers search and browse products inside the platform and place orders manually.
+  usage_reason: 推断：代理直接接收消费者的购物需求并代为筛选下单，减少消费者逐项比较和手动操作的步骤；对希望被代理推荐的商家而言，适配代理可读的商品数据会成为被选中的前提。
+  usage_reason_en: 'Inference: the agent takes the consumer''s shopping request and screens and orders
+    on their behalf, cutting item-by-item comparison and manual steps; for merchants wanting agent recommendations,
+    product data readable by the agent becomes a precondition for selection.'

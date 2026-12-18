@@ -1,0 +1,44 @@
+- id: req-initial-gemini-desktop-commander-mcp-2026-12-18
+  project_slug: gemini-desktop-commander-mcp
+  level: initial
+  reviewed_at: '2026-12-18T01:30:44Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决本地执行工具接入时的授权配置与逐次确认痛点，把授权压缩为一次点击并延长令牌有效期，属于工作流推理。
+    evidence_ids:
+    - ev-655078179c5965d4
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星标与分叉数，属于关注度信号，没有用户反馈或采用案例说明开发者是否真的把它留在工作流里。
+    evidence_ids:
+    - ev-655078179c5965d4
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露付费路径，买方可能是开发者自用或团队内部采用，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-655078179c5965d4
+  - gate: truth
+    status: challenged
+    reason: 令牌30天有效且刷新不轮换，授权范围与本地执行边界未说明，安全与人工确认边界存在缺口。
+    evidence_ids:
+    - ev-655078179c5965d4
+  next_validation: 收集该仓库 README 与 issue 中关于授权范围、令牌轮换和本地命令执行边界的说明，以核验安全与交付确定性。
+  market: ''
+  job: 开发者在本地让 Gemini 通过 Desktop Commander 读写文件、执行命令时，需要先完成 OAuth 授权并在每次操作前确认，才能拿到一个可用的本地执行会话。
+  job_en: Developers letting Gemini read files and run commands locally through Desktop Commander must
+    first complete OAuth authorization and confirm each action to obtain a working local execution session.
+  pain: 本地执行工具的授权流程需要手工配置 OAuth 回调，且每次操作都要单独确认，反复打断连续任务；这是从项目说明与授权机制作出的推断。
+  pain_en: Authorizing a local execution tool requires manual OAuth callback setup and a separate confirmation
+    for every action, repeatedly interrupting continuous tasks; this is inferred from the project description
+    and authorization mechanism.
+  current_alternative: 手工配置 OAuth 客户端与回调地址，或直接使用 Desktop Commander 自带的授权方式，逐次点击确认。
+  current_alternative_en: Manually configuring an OAuth client and callback URL, or using Desktop Commander's
+    built-in authorization with per-action confirmation clicks.
+  usage_reason: 相较手工配置 OAuth 并逐次确认，该代理把授权收敛为一次点击、令牌30天有效，减少了每次会话前的配置与确认步骤，因此频繁在本地调用执行工具的开发者会在需要连续任务时选择它；令牌不轮换带来的安全代价仍需评估。
+  usage_reason_en: Compared with manual OAuth setup and per-action confirmation, the proxy collapses authorization
+    into one click with 30-day tokens, removing setup and confirmation steps before each session, so developers
+    who frequently invoke local execution tools would choose it for continuous tasks; the security cost
+    of non-rotating tokens still needs assessment.

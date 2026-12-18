@@ -1,0 +1,42 @@
+- id: req-initial-math-30-2026-12-18
+  project_slug: math-30
+  level: initial
+  reviewed_at: '2026-12-18T01:30:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决数学教材证明难以核验的痛点，把定理与证明写成 Lean 可检查形式，交付可机器核验的教材内容。
+    evidence_ids:
+    - ev-08630147878d63ab
+  - gate: consensus
+    status: insufficient
+    reason: 仅有约 17 分、5 条评论的社区讨论，未见教师或学生的采用与反馈，强场景尚未被公开行为证实。
+    evidence_ids:
+    - ev-08630147878d63ab
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、付费路径或买方，开源与否也未确认，商业模式只能推断为教材或课程收费。
+    evidence_ids:
+    - ev-08630147878d63ab
+  - gate: truth
+    status: insufficient
+    reason: Lean 检查能保证证明正确性，但教材覆盖范围、维护与人工审校边界均未公开，交付确定性待核验。
+    evidence_ids:
+    - ev-08630147878d63ab
+  next_validation: 收集 Math 3.0 的公开仓库或文档，确认 Lean 版本、章节覆盖范围与是否提供可复现的检查命令。
+  market: ''
+  job: 数学教师或自学者在准备形式化数学教材时，把定理与证明写成 Lean 可检查的代码，并据此核对证明是否成立。
+  job_en: Math teachers or self-learners preparing formalized math textbooks write theorems and proofs
+    as Lean-checkable code and verify whether each proof holds.
+  pain: 传统数学教材的证明靠人工审读，错误难以及时发现，读者也难以确认每一步是否成立。
+  pain_en: Proofs in conventional math textbooks are reviewed by hand, errors are hard to catch early,
+    and readers cannot easily confirm each step holds.
+  current_alternative: 现有做法是纸质或 PDF 教材配合人工校对，或读者自行把证明搬进 Lean 等证明助手重写。
+  current_alternative_en: The current practice is paper or PDF textbooks with manual proofreading, or
+    readers rewriting proofs themselves in a proof assistant such as Lean.
+  usage_reason: 推断：相较人工校对，Math 3.0 把教材内容直接写成 Lean 可检查的形式，省去读者自行搬运和重写证明的一步，因此需要可核验教材的教师与自学者会选用它。
+  usage_reason_en: 'Inference: compared with manual proofreading, Math 3.0 writes textbook content directly
+    in Lean-checkable form, removing the step where readers transcribe and rewrite proofs, so teachers
+    and self-learners who need verifiable material would choose it.'

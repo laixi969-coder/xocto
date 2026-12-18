@@ -1,0 +1,42 @@
+- id: req-initial-a-gpu-for-biology-adrian-veres-sam-sinai-dyno-therapeutics-2026-12-18
+  project_slug: a-gpu-for-biology-adrian-veres-sam-sinai-dyno-therapeutics
+  level: initial
+  reviewed_at: '2026-12-18T01:31:08Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决基因药物递送载体筛选的实验成本与周期问题，痛点具体且不采用代价高；访谈为公开事实，工作流闭环属推理。
+    evidence_ids:
+    - ev-88116bcec0afe778
+  - gate: consensus
+    status: insufficient
+    reason: 仅有创始人访谈，未见客户采用、合作方或重复使用证据，强场景存在但共识未核验。
+    evidence_ids:
+    - ev-88116bcec0afe778
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、买方或收费方式；推断买方为药企研发部门，属判断而非已验证事实。
+    evidence_ids:
+    - ev-88116bcec0afe778
+  - gate: truth
+    status: insufficient
+    reason: 实验室预测与患者结果的对齐问题被创始人自己指出，交付确定性尚缺公开验证。
+    evidence_ids:
+    - ev-88116bcec0afe778
+  next_validation: 收集 Dyno Therapeutics 官方合作公告或管线进展页，核验其模型是否已用于具体递送载体项目及合作方。
+  market: ''
+  job: 基因治疗研发团队在筛选递送载体时，需要从大量候选中决定下一轮做哪些实验，以把药物送到目标细胞。
+  job_en: Gene-therapy R&D teams screening delivery vectors must decide which experiments to run next
+    among many candidates so the medicine reaches target cells.
+  pain: 实验成本高、周期长，且实验室预测准确不等于患者体内有效，团队容易把资源投在错误候选上。
+  pain_en: Experiments are costly and slow, and accurate lab predictions do not guarantee patient efficacy,
+    so teams risk spending resources on wrong candidates.
+  current_alternative: 依靠研究者经验与逐轮湿实验筛选，失败实验的信息往往未被系统利用。
+  current_alternative_en: Relying on researcher judgment and round-by-round wet-lab screening, with information
+    from failed experiments often not systematically used.
+  usage_reason: 推断：若模型能从并行实验的失败结果中学习并缩小候选范围，团队可减少一轮无效实验，因此会在候选空间大、实验昂贵的筛选阶段选择它；公开材料未给出采用或付费证据。
+  usage_reason_en: 'Inference: if models learn from failed parallel experiments and narrow candidates,
+    teams can avoid an ineffective round, so they would choose it at screening stages with large candidate
+    spaces and costly experiments; public materials give no adoption or payment evidence.'

@@ -1,6 +1,6 @@
 ---
 slug: ai-engineering-startup-vertical-secures-15m-in-seed-funding
-name: AI Engineering Startup Vertical Secures $15M in Seed Funding
+name: Vertical
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSXdGTTJwcUZz
 summary: AI Engineering Startup Vertical Secures $15M in Seed Funding Unite.AI
 first_seen: '2026-12-18T01:31:15Z'
 last_seen: '2026-12-18T01:31:15Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# AI Engineering Startup Vertical Secures $15M in Seed Funding
+# Vertical
 
 AI Engineering Startup Vertical Secures $15M in Seed Funding Unite.AI
 

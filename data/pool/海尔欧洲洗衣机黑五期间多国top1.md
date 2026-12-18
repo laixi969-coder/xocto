@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiWEFVX3lxTE1FNEJyemJzNmxf
 summary: 海尔欧洲洗衣机“黑五”期间多国TOP1 智电网
 first_seen: '2026-12-17T02:26:21Z'
 last_seen: '2026-12-18T01:31:15Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -1,6 +1,6 @@
 ---
 slug: 零点有数依托行业know-how与知识图谱构建垂直领域ai智能体瞄准具体场景落地
-name: 零点有数：依托行业know-how与知识图谱构建垂直领域AI智能体，瞄准具体场景落地
+name: 零点有数
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Kb0RoVjFWd3hY
 summary: 零点有数：依托行业know-how与知识图谱构建垂直领域AI智能体，瞄准具体场景落地 东方财富
 first_seen: '2026-09-02T08:27:22Z'
 last_seen: '2026-09-04T14:24:01Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -37,7 +37,7 @@ sightings:
   kind: news
 ---
 
-# 零点有数：依托行业know-how与知识图谱构建垂直领域AI智能体，瞄准具体场景落地
+# 零点有数
 
 零点有数：依托行业know-how与知识图谱构建垂直领域AI智能体，瞄准具体场景落地 东方财富
 

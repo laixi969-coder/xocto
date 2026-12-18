@@ -21,7 +21,7 @@ canonical_url: https://producthunt.com/products/asa-calendar
 summary: A calm calendar for iCloud, Google and Outlook
 first_seen: '2026-12-18T01:30:15Z'
 last_seen: '2026-12-18T01:30:15Z'
-status: pending_filter
+status: rejected
 sources:
 - producthunt
 sightings:

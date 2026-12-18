@@ -1,0 +1,42 @@
+- id: req-initial-londons-vertical-exits-stealth-with-15m-to-build-ai-teammate-2026-12-18
+  project_slug: londons-vertical-exits-stealth-with-15m-to-build-ai-teammate
+  level: initial
+  reviewed_at: '2026-12-18T01:31:15Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 只披露“AI 队友”定位和融资，未说明具体任务、痛点或交付，价值关无法成立。
+    evidence_ids:
+    - ev-d639107e1c19f3b2
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：价值不成立，且没有用户采用或反馈证据。
+    evidence_ids:
+    - ev-d639107e1c19f3b2
+  - gate: model
+    status: insufficient
+    reason: 未进入：价值不成立，融资不等于付费路径或可重复交付。
+    evidence_ids:
+    - ev-d639107e1c19f3b2
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值不成立，产品功能、人工边界和交付结果均未公开。
+    evidence_ids:
+    - ev-d639107e1c19f3b2
+  next_validation: Vertical 官方产品页或发布说明，确认“AI 队友”接收的输入、执行的具体开发任务、交付物及人工验收方式。
+  market: ''
+  job: 工程团队在代码审查、缺陷排查或日常开发任务中，需要把部分工作交给 AI 队友并核对结果。
+  job_en: Engineering teams need to delegate parts of code review, bug triage, or daily development tasks
+    to an AI teammate and verify the results.
+  pain: 公开材料只称其为工程师的“AI 队友”，没有说明具体任务、现有流程中的哪一步受阻，痛点尚无法识别。
+  pain_en: Public material only calls it an “AI teammate” for engineers and does not identify the specific
+    task or which step in the existing workflow is blocked, so the pain point cannot yet be identified.
+  current_alternative: 工程师目前可能使用代码助手、代码审查工具或人工分工完成相关工作，但材料未说明 Vertical 替代哪一种。
+  current_alternative_en: Engineers may currently use coding assistants, code review tools, or manual
+    task assignment, but the material does not say which alternative Vertical replaces.
+  usage_reason: 推断：如果 Vertical 能承接可验收的重复开发任务，团队可能因减少人工分派和返工而选择它；但当前没有功能、客户或使用证据支持这一判断。
+  usage_reason_en: 'Inference: if Vertical can take on verifiable repetitive development tasks, teams
+    may choose it to reduce manual assignment and rework; however, no feature, customer, or usage evidence
+    currently supports this judgment.'

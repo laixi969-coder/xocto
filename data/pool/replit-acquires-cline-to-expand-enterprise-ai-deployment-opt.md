@@ -1,6 +1,6 @@
 ---
 slug: replit-acquires-cline-to-expand-enterprise-ai-deployment-opt
-name: Replit Acquires Cline to Expand Enterprise AI Deployment Options
+name: Replit
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMijwFBVV95cUxOLWt0V1J4RVlO
 summary: Replit Acquires Cline to Expand Enterprise AI Deployment Options Unite.AI
 first_seen: '2026-12-18T01:31:15Z'
 last_seen: '2026-12-18T01:31:15Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# Replit Acquires Cline to Expand Enterprise AI Deployment Options
+# Replit
 
 Replit Acquires Cline to Expand Enterprise AI Deployment Options Unite.AI
 

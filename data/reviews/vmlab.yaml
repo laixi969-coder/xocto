@@ -1,0 +1,42 @@
+- id: req-initial-vmlab-2026-12-18
+  project_slug: vmlab
+  level: initial
+  reviewed_at: '2026-12-18T01:30:44Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决测试或运行不可信代码时污染主机的问题，痛点是手工创建、配置和清理 Windows 虚拟机耗时且易留残留。
+    evidence_ids:
+    - ev-c7b23c9c4e12c78f
+  - gate: consensus
+    status: insufficient
+    reason: 仓库有 76 个星标和 2 个分叉，说明有开发者关注；没有用户反馈或持续使用证据，不能据此判断已进入工作流。
+    evidence_ids:
+    - ev-c7b23c9c4e12c78f
+  - gate: model
+    status: insufficient
+    reason: 开源项目可能通过托管服务、企业支持或云执行收费，但公开材料未说明买方和定价，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-c7b23c9c4e12c78f
+  - gate: truth
+    status: insufficient
+    reason: 缺少隔离边界、创建速度、脚本失败处理和删除可靠性的公开说明，尚不能确认一次性环境能否稳定交付。
+    evidence_ids:
+    - ev-c7b23c9c4e12c78f
+  next_validation: 收集 vmlab 仓库 README 或文档中关于虚拟机隔离边界、创建速度和删除清理可靠性的公开说明。
+  market: ''
+  job: 开发者在测试软件、运行不可信代码或验证安装流程时，在本机创建一次性 Windows 虚拟机，执行脚本后删除环境。
+  job_en: Developers create disposable Windows virtual machines on their own computer to test software,
+    run untrusted code, or verify installation flows, then delete the environment after scripting.
+  pain: 直接在主机上运行测试或不可信代码会污染系统；手工创建、配置和清理虚拟机又耗时，且容易留下残留环境。
+  pain_en: Running tests or untrusted code directly on the host can contaminate the system; manually creating,
+    configuring, and cleaning up VMs is slow and can leave residual environments.
+  current_alternative: 开发者通常使用 VirtualBox、Hyper-V、VMware 或云虚拟机，手工创建快照并清理环境。
+  current_alternative_en: Developers typically use VirtualBox, Hyper-V, VMware, or cloud VMs, manually
+    creating snapshots and cleaning up environments.
+  usage_reason: 推断：它把创建、脚本执行和删除合并为命令行或 MCP 调用，可能减少手工配置和清理虚拟机的步骤；但只有公开文档证明隔离强度、创建速度和清理可靠性后，开发者才会用它替代现有虚拟机工具。
+  usage_reason_en: 'Inference: it combines creation, script execution, and deletion into CLI or MCP calls,
+    potentially reducing manual VM setup and cleanup. Developers would replace existing VM tools only
+    after public documentation shows isolation strength, creation speed, and cleanup reliability.'

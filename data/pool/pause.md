@@ -2,26 +2,38 @@
 slug: pause
 name: Pause
 builder: tanaysaboo123
-category: ''
-summary_zh: ''
-inspiration: ''
-summary_en: ''
-inspiration_en: ''
+category: AI + 生活
+summary_zh: Pause 面向伦敦职场人士：用户提交资料后，由平台每周筛选并安排一次一对一咖啡会面，最终拿到具体会面对象。材料未说明 AI 如何参与筛选，也未披露匹配规模、收费或留存。
+inspiration: 趋势是职业社交从公开活动转向小规模、按周发生的线下会面。切入可放在伦敦等城市的具体职业社群，先验证匹配质量与持续参与；材料未披露收费方式，不能据此判断付费路径。
+summary_en: 'Pause targets London professionals: users submit profiles and the platform curates a weekly
+  one-to-one coffee match, delivering a specific person to meet. The material does not explain AI''s role
+  in curation or disclose matching volume, pricing, or retention.'
+inspiration_en: The trend is professional networking moving from public events toward small, weekly offline
+  meetings. An entry point is a specific occupational community in a city such as London, first testing
+  match quality and repeat participation; the material discloses no pricing model, so a payment path cannot
+  be inferred.
 priority_review: false
 project_type: new_application
-industries: []
-industries_en: []
-jobs: []
-jobs_en: []
-regions: []
-regions_en: []
+industries:
+- 职业社交服务
+industries_en:
+- professional networking services
+jobs:
+- 伦敦职场人士在希望结识同行时，提交个人资料并接受每周一对一咖啡会面匹配，以完成线下交流
+jobs_en:
+- London professionals seeking peer connections submit profiles and receive weekly one-to-one coffee matches
+  to complete offline conversations
+regions:
+- 英国伦敦
+regions_en:
+- London, United Kingdom
 open_source: false
 url: https://joinpause.co/
 canonical_url: https://joinpause.co
 summary: weekly curated 1:1 coffee matches for London professionals
 first_seen: '2026-08-27T13:45:06Z'
 last_seen: '2026-12-18T01:31:15Z'
-status: pending_filter
+status: watching
 sources:
 - hackernews
 - marketfeeds

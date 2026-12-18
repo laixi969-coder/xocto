@@ -1,0 +1,42 @@
+- id: req-initial-aina-ring-2026-12-18
+  project_slug: aina-ring
+  level: initial
+  reviewed_at: '2026-12-18T01:30:15Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决免手操作 Mac 的需求，但材料未说明具体任务、旧替代和不采用的后果，痛点强度无法判断。
+    evidence_ids:
+    - ev-5435ce6cb0a7f0c3
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：仅有产品页宣称，没有用户反馈、采用或重复使用证据。
+    evidence_ids:
+    - ev-5435ce6cb0a7f0c3
+  - gate: model
+    status: insufficient
+    reason: 未进入：公开材料未说明买方、定价或付费路径。
+    evidence_ids:
+    - ev-5435ce6cb0a7f0c3
+  - gate: truth
+    status: insufficient
+    reason: 未进入：戒指输入方式、AI 动作范围和人工确认边界均未披露，交付确定性无法判断。
+    evidence_ids:
+    - ev-5435ce6cb0a7f0c3
+  next_validation: 收集 Aina Ring 官方产品页或演示视频，确认戒指的输入方式、可触发的具体 Mac 动作及人工确认边界。
+  market: ''
+  job: 双手被占用或离开键盘的 Mac 用户，通过戒指发出指令，让 AI 控制应用或代理完成一项本机操作。
+  job_en: A Mac user whose hands are occupied or away from the keyboard issues a command through a ring
+    so AI can control an app or agent to complete a local action.
+  pain: 公开材料只给出“控制应用、代理和 Mac”的宣称，未说明具体任务、现有替代方式或不采用会失去什么，痛点强度无法判断。
+  pain_en: Public materials only claim control of apps, agents, and a Mac, without naming a specific task,
+    current alternative, or consequence of not adopting it, so pain intensity cannot be judged.
+  current_alternative: 旧做法可能是键盘快捷键、语音助手或手机遥控，但材料未说明 Aina Ring 与这些方式的差异。
+  current_alternative_en: The old approach may be keyboard shortcuts, voice assistants, or phone remotes,
+    but the materials do not explain how Aina Ring differs from them.
+  usage_reason: 推断：若戒指能在双手被占用时直接触发本机应用或代理动作，可省去放下工具去碰键盘的一步；但输入方式、动作范围和交付结果均未披露，尚不能确认用户为何选择它。
+  usage_reason_en: 'Inference: if the ring can trigger a local app or agent action while hands are occupied,
+    it could remove the step of putting down tools to reach the keyboard; however, input method, action
+    scope, and deliverable are undisclosed, so the reason users would choose it cannot yet be confirmed.'

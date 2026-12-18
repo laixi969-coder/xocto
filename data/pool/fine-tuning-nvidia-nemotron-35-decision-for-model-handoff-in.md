@@ -21,7 +21,7 @@ canonical_url: https://huggingface.co/blog/nvidia/nemotron-decide-handoff
 summary: ''
 first_seen: '2026-12-18T01:31:07Z'
 last_seen: '2026-12-18T01:31:07Z'
-status: pending_filter
+status: rejected
 sources:
 - officialfeeds
 sightings:

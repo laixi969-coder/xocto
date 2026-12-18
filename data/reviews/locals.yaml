@@ -1,0 +1,46 @@
+- id: req-initial-locals-2026-12-18
+  project_slug: locals
+  level: initial
+  reviewed_at: '2026-12-18T01:30:44Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多个 AI 代理在 Mac 上并行运行和等待时间过长的问题，旧做法是手动开终端或串行执行，结构上成立。
+    evidence_ids:
+    - ev-638d994d1cbaba9f
+    - ev-866a31f3482e6f59
+  - gate: consensus
+    status: insufficient
+    reason: 仓库关注度从约 288 升至 443，说明有开发者关注，但没有用户反馈或持续使用证据。
+    evidence_ids:
+    - ev-638d994d1cbaba9f
+    - ev-0a493572620d86c6
+  - gate: model
+    status: insufficient
+    reason: 开源项目，公开材料未说明付费路径、部署方式或商业交付，买方和收入模式尚不清楚。
+    evidence_ids:
+    - ev-866a31f3482e6f59
+  - gate: truth
+    status: insufficient
+    reason: “最高快 3 倍”和“完全运行在 GPU 内”缺少可复现实测与部署文档，交付确定性尚未核验。
+    evidence_ids:
+    - ev-638d994d1cbaba9f
+    - ev-866a31f3482e6f59
+  next_validation: 收集 Locals 仓库的 README、部署文档或可复现实测，核验其并行调度方式、支持的代理类型和“最高快 3 倍”的测试条件。
+  market: ''
+  job: 开发者在 Mac 上同时运行多个 AI 代理时，需要把多个任务放进本地环境并等待它们完成。
+  job_en: Developers running multiple AI agents on a Mac need to place several tasks in a local environment
+    and wait for them to finish.
+  pain: 多个代理逐个运行会拉长等待时间，本地算力也可能闲置或争抢；现有做法通常是手动开多个终端或串行执行。
+  pain_en: Running agents one by one lengthens waiting time, and local compute may sit idle or be contended;
+    the current workaround is usually opening multiple terminals manually or executing serially.
+  current_alternative: 手动开多个终端、串行运行代理，或依赖云端代理服务。
+  current_alternative_en: Manually opening multiple terminals, running agents serially, or relying on
+    cloud agent services.
+  usage_reason: 推断：Locals 把多个代理任务放进同一本地调度环境并行执行，减少逐个启动和等待的步骤，因此需要批量跑代理的 Mac 开发者会在本地任务积压时选择它；公开材料尚未给出用户留存或付费证据。
+  usage_reason_en: 'Inference: Locals places multiple agent tasks in one local scheduling environment
+    for parallel execution, reducing sequential startup and waiting, so Mac developers running agents
+    in batches would choose it when local tasks pile up; public materials do not yet show retention or
+    payment evidence.'

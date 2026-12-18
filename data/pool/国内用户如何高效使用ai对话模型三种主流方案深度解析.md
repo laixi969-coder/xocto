@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtX0swZ1JCRDJ1
 summary: 国内用户如何高效使用AI对话模型？三种主流方案深度解析 Baidu AI Cloud
 first_seen: '2026-12-18T01:31:15Z'
 last_seen: '2026-12-18T01:31:15Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

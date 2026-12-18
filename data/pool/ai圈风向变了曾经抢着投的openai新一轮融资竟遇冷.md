@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiSEFVX3lxTE1RQVhLbXhjemVY
 summary: AI圈风向变了！曾经抢着投的OpenAI，新一轮融资竟遇冷 财联社
 first_seen: '2026-12-18T01:31:15Z'
 last_seen: '2026-12-18T01:31:15Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

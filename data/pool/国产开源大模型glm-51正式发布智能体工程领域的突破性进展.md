@@ -1,11 +1,12 @@
 ---
 slug: 国产开源大模型glm-51正式发布智能体工程领域的突破性进展
-name: 国产开源大模型GLM-5.1正式发布：智能体工程领域的突破性进展
+name: GLM-5.1
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: GLM-5.1是本次发布的国产开源大模型，材料称其在智能体工程领域有突破性进展；具体能力、定价与交付方式未披露。
 inspiration: ''
-summary_en: ''
+summary_en: GLM-5.1 is an open-source model released in this event, described as a breakthrough in agent
+  engineering; its capabilities, pricing, and delivery are not disclosed.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -21,7 +22,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiW0FVX3lxTE55TkN6OXV0Ym4w
 summary: 国产开源大模型GLM-5.1正式发布：智能体工程领域的突破性进展 Baidu AI Cloud
 first_seen: '2026-12-18T01:31:15Z'
 last_seen: '2026-12-18T01:31:15Z'
-status: pending_filter
+status: market_context
 sources:
 - newssearch
 sightings:
@@ -32,7 +33,7 @@ sightings:
   kind: news
 ---
 
-# 国产开源大模型GLM-5.1正式发布：智能体工程领域的突破性进展
+# GLM-5.1
 
 国产开源大模型GLM-5.1正式发布：智能体工程领域的突破性进展 Baidu AI Cloud
 

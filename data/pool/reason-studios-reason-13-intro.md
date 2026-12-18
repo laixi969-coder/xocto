@@ -22,7 +22,7 @@ summary: Reason 13 Intro is a music production suite that combines a modular rac
   for composing and recording tracks.
 first_seen: '2026-12-18T01:30:44Z'
 last_seen: '2026-12-18T01:30:44Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMisAFBVV95cUxQY0RNem56RGNx
 summary: TCS and Porsche AG Partner to Accelerate theFuture of AI-Powered Mobility Biz Today
 first_seen: '2026-09-01T14:18:13Z'
 last_seen: '2026-09-01T14:56:33Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

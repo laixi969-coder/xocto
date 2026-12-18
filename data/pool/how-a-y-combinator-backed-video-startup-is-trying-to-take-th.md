@@ -22,7 +22,7 @@ summary: How a Y Combinator-backed video startup is trying to take the pain out 
   Insider
 first_seen: '2026-12-18T01:31:15Z'
 last_seen: '2026-12-18T01:31:15Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -21,7 +21,7 @@ canonical_url: https://huggingface.co/spaces/hfpolicy/ai-evaluator-rolodex
 summary: Directory of 72 organizations involved in AI evaluation
 first_seen: '2026-12-18T01:31:06Z'
 last_seen: '2026-12-18T01:31:06Z'
-status: pending_filter
+status: rejected
 sources:
 - huggingface
 sightings:

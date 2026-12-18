@@ -1,0 +1,44 @@
+- id: req-initial-impulselabs-2026-12-18
+  project_slug: impulselabs
+  level: initial
+  reviewed_at: '2026-12-18T01:30:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决数据团队在方案探索阶段反复编写、调参和评估模型代码的负担，旧流程与不采用的后果可还原，需求结构成立。
+    evidence_ids:
+    - ev-20e618b6801146c0
+  - gate: consensus
+    status: insufficient
+    reason: 只有社区讨论中的榜单宣称，没有用户评价、客户案例或持续使用证据，采用共识尚未形成。
+    evidence_ids:
+    - ev-20e618b6801146c0
+  - gate: model
+    status: insufficient
+    reason: 材料未说明买方、定价或付费路径；推断可能由数据团队按任务或订阅付费，但这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-20e618b6801146c0
+  - gate: truth
+    status: insufficient
+    reason: 榜单宣称未附快照与任务范围，无法核对真实数据上的交付质量、运行成本及人工复核边界。
+    evidence_ids:
+    - ev-20e618b6801146c0
+  next_validation: 收集 MLE-bench 官方榜单快照或 Impulse Labs 公开的评测记录，核对排名、任务范围与运行成本。
+  market: ''
+  job: 数据团队在需要快速验证建模方案时，把表格数据与任务说明交给代理，要求产出可运行的模型代码和评估结果。
+  job_en: Data teams validating modeling approaches quickly hand tabular data and task instructions to
+    the agent to produce runnable model code and evaluation results.
+  pain: 建模方案探索需要反复写代码、调参和评估，缺少专职建模人手的团队往往要排队等待或自行摸索，拖慢方案取舍。
+  pain_en: Exploring modeling approaches requires repeated coding, tuning, and evaluation; teams without
+    dedicated modeling staff often wait in a queue or experiment by hand, slowing decisions on which approach
+    to pursue.
+  current_alternative: 目前多由数据科学家手工编写和调试模型代码，或使用通用编程助手逐步生成代码后再人工评估。
+  current_alternative_en: Today data scientists usually write and debug model code by hand, or use general
+    coding assistants to generate code step by step and then evaluate it manually.
+  usage_reason: 推断：相较手工编写或逐步使用编程助手，该代理把建模、调参和评估串成一次任务交付，减少团队在方案探索阶段反复编写与调试代码的步骤，因此缺少专职建模人手的数据团队会在快速验证方案时选择它；实际交付质量尚未核验。
+  usage_reason_en: 'Inference: compared with manual coding or step-by-step use of coding assistants, the
+    agent chains modeling, tuning, and evaluation into one task delivery, reducing repeated code writing
+    and debugging during approach exploration, so data teams without dedicated modeling staff would choose
+    it for quick validation; actual delivery quality is not yet verified.'

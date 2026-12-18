@@ -23,7 +23,7 @@ summary: We introduce CodingDINO, a unified agentic reinforcement learning (RL) 
   observation-to-render consistency as a general learning principle across 2D and 3D images and videos.
 first_seen: '2026-12-18T01:30:44Z'
 last_seen: '2026-12-18T01:30:44Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

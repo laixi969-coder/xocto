@@ -22,7 +22,7 @@ summary: 'Uncensored AI image & video generator for adults (18+). Design a reali
   then get photos and short videos of them right in the chat. No GPU, no setup. Start free: https://dchai.in/g/github.com/sn'
 first_seen: '2026-12-18T01:30:44Z'
 last_seen: '2026-12-18T01:30:44Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

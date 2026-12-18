@@ -21,7 +21,7 @@ canonical_url: https://producthunt.com/products/zplayer
 summary: Zune HD-inspired Spotify player for Windows, Android and TV
 first_seen: '2026-12-18T01:30:15Z'
 last_seen: '2026-12-18T01:30:15Z'
-status: pending_filter
+status: rejected
 sources:
 - producthunt
 sightings:

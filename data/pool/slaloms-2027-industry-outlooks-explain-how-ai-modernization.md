@@ -23,7 +23,7 @@ summary: Slalom’s 2027 Industry Outlooks Explain How AI, Modernization and Cha
   are Reshaping Business Priorities The Manila Times
 first_seen: '2026-12-18T01:31:15Z'
 last_seen: '2026-12-18T01:31:15Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -1,0 +1,41 @@
+- id: req-initial-dotplane-2026-12-18
+  project_slug: dotplane
+  level: initial
+  reviewed_at: '2026-12-18T01:30:15Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它面向 SQL 查询与结果解读，但材料未说明具体痛点、AI 动作或交付，价值结构尚不完整。
+    evidence_ids:
+    - ev-efc19b7ff41ad4f2
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 6 分和 2 条评论，不能说明分析师已形成采用共识。
+    evidence_ids:
+    - ev-efc19b7ff41ad4f2
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、买方或付费路径，无法判断收入来自个人订阅还是团队采购。
+    evidence_ids:
+    - ev-efc19b7ff41ad4f2
+  - gate: truth
+    status: insufficient
+    reason: 未说明分析结果是否可核对、人工确认边界及数据安全处理。
+    evidence_ids:
+    - ev-efc19b7ff41ad4f2
+  next_validation: 收集 Dotplane 官方产品页或文档，确认内置数据分析接收什么输入、执行什么动作、输出什么结果及人工确认步骤。
+  market: ''
+  job: 数据分析师在排查业务指标时编写 SQL 查询并解读结果。
+  job_en: Data analysts write SQL queries and interpret results while investigating business metrics.
+  pain: 公开材料只说明它是带内置数据分析的 SQL 编辑器，尚未说明查询后哪一步仍需人工处理或造成负担。
+  pain_en: Public material only describes a SQL editor with built-in data analysis and does not identify
+    which post-query step remains manual or burdensome.
+  current_alternative: 分析师通常使用现有 SQL 客户端或数据库控制台编写查询，再另行整理和解读结果。
+  current_alternative_en: Analysts typically use existing SQL clients or database consoles to write queries,
+    then separately organize and interpret results.
+  usage_reason: 推断：若内置分析能直接解释查询结果，用户可少做一次结果导出和人工解读；但具体动作与交付未披露，尚不能确认选择理由。
+  usage_reason_en: 'Inference: if built-in analysis directly explains query results, users could avoid
+    an export and manual interpretation step; however, the specific actions and deliverables are undisclosed,
+    so the reason to choose it cannot yet be confirmed.'

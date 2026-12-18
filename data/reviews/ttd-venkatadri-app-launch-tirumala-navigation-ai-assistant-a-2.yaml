@@ -1,0 +1,42 @@
+- id: req-initial-ttd-venkatadri-app-launch-tirumala-navigation-ai-assistant-a-2-2026-12-18
+  project_slug: ttd-venkatadri-app-launch-tirumala-navigation-ai-assistant-a-2
+  level: initial
+  reviewed_at: '2026-12-18T01:31:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决朝圣者在山区信号差时找路、找设施和查路线的问题，离线地图与问答直接对应现场痛点，旧做法是问路和纸质指引。
+    evidence_ids:
+    - ev-049aa8f7b9e0d463
+  - gate: consensus
+    status: insufficient
+    reason: 仅有发布报道，未见朝圣者使用反馈、下载量或重复使用数据，无法判断是否形成持续采用。
+    evidence_ids:
+    - ev-049aa8f7b9e0d463
+  - gate: model
+    status: insufficient
+    reason: 由 TTD 官方应用承载，可能通过目的地服务或授权变现，但公开材料未披露定价、付费方或收入路径。
+    evidence_ids:
+    - ev-049aa8f7b9e0d463
+  - gate: truth
+    status: insufficient
+    reason: 离线地图可确定性交付，但 AI 助手的回答准确性、离线可用范围和人工兜底边界均未披露。
+    evidence_ids:
+    - ev-049aa8f7b9e0d463
+  next_validation: 收集 TTD Venkatadri App 官方应用商店页面或 TTD 公告，核验 AI 助手的功能范围、离线可用性与用户评价。
+  market: ''
+  job: 朝圣者在 Tirumala 山区信号不稳时，用离线地图和导航找到寺庙、入口与设施，并借助 AI 助手查询路线和安排。
+  job_en: Pilgrims in the Tirumala hills use offline maps and navigation to find temples, entrances, and
+    facilities, and query an AI assistant for routes and planning when connectivity is poor.
+  pain: 山区信号差使在线地图和搜索失效，朝圣者只能现场问路或依赖纸质指引，走错路和排队信息不明会直接影响行程。
+  pain_en: Poor hill connectivity breaks online maps and search, leaving pilgrims to ask on-site or rely
+    on paper guides; wrong turns and unclear queue information directly disrupt the visit.
+  current_alternative: 现场问工作人员或路人、使用通用地图应用、查看纸质或公告指引。
+  current_alternative_en: Asking staff or other visitors on site, using general map apps, and checking
+    paper or posted notices.
+  usage_reason: 推断：离线地图把路线和设施信息预先存到手机，AI 助手把分散的路线与设施问题集中回答，减少现场问路和反复切换应用的步骤；信号差的朝圣者会在出发前或途中打开它。
+  usage_reason_en: 'Inference: offline maps store routes and facility information on the phone, and the
+    AI assistant answers scattered route and facility questions in one place, cutting on-site asking and
+    app switching; pilgrims in poor-signal areas would open it before or during the trip.'

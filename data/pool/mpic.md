@@ -21,7 +21,7 @@ canonical_url: https://mpic.de/6132695/superconductivity-in-high-pressure-hydrid
 summary: Superconductivity in high-pressure hydrides confirmed near the ice point
 first_seen: '2026-12-18T01:30:15Z'
 last_seen: '2026-12-18T01:30:15Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

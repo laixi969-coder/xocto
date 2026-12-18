@@ -1,6 +1,6 @@
 ---
 slug: agility-robotics-highlights-growing-commercial-momentum-and
-name: Agility Robotics Highlights Growing Commercial Momentum and Advances in Physical AI
+name: Agility Robotics
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMi6wFBVV95cUxNN2JzQzBQc01K
 summary: Agility Robotics Highlights Growing Commercial Momentum and Advances in Physical AI GlobeNewswire
 first_seen: '2026-12-17T02:26:21Z'
 last_seen: '2026-12-18T01:31:15Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -37,7 +37,7 @@ sightings:
   kind: news
 ---
 
-# Agility Robotics Highlights Growing Commercial Momentum and Advances in Physical AI
+# Agility Robotics
 
 Agility Robotics Highlights Growing Commercial Momentum and Advances in Physical AI GlobeNewswire
 

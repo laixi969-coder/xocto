@@ -21,7 +21,7 @@ canonical_url: https://open-racer.com/sim
 summary: My Racing SIM in the Browser
 first_seen: '2026-12-18T01:30:15Z'
 last_seen: '2026-12-18T01:30:15Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

@@ -21,7 +21,7 @@ canonical_url: https://qbitai.com/2026/12/517805.html
 summary: 国产算力生态迎来新变量
 first_seen: '2026-12-18T01:31:08Z'
 last_seen: '2026-12-18T01:31:08Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

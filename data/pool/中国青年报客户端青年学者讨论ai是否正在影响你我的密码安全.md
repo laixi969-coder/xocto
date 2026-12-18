@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMic0FVX3lxTE1YS25jdkhVQTNv
 summary: 中国青年报客户端：青年学者讨论：AI是否正在影响你我的密码安全？ 南开大学新闻网
 first_seen: '2026-12-18T01:31:15Z'
 last_seen: '2026-12-18T01:31:15Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

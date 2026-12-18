@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiYkFVX3lxTFB0TGFralk2bk8w
 summary: 多空辩论更新：绿盟科技AI安全产品升级，收入占比仍小，分歧焦点未变 证券之星
 first_seen: '2026-12-18T01:31:15Z'
 last_seen: '2026-12-18T01:31:15Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

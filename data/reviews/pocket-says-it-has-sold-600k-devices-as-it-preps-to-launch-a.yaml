@@ -1,0 +1,42 @@
+- id: req-initial-pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-a-2026-12-18
+  project_slug: pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-a
+  level: initial
+  reviewed_at: '2026-12-18T01:31:08Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决口头沟通后整理纪要与待办的负担，旧做法是录音回听或会议转录，痛点具体且高频。
+    evidence_ids:
+    - ev-2709fb61e3c6e072
+  - gate: consensus
+    status: supported
+    reason: 已售 60 万台设备、年化收入约 2 亿美元，说明有真实付费规模，但未披露留存与复购。
+    evidence_ids:
+    - ev-2709fb61e3c6e072
+  - gate: model
+    status: supported
+    reason: 硬件销售加软件订阅，软件占收入 30%–40%，付费路径清晰，但具体定价未披露。
+    evidence_ids:
+    - ev-2709fb61e3c6e072
+  - gate: truth
+    status: insufficient
+    reason: 未说明录音隐私、人工确认边界与工作自动化 agent 的交付确定性，需看产品文档或实测。
+    evidence_ids:
+    - ev-2709fb61e3c6e072
+  next_validation: 收集 Pocket 官方定价页与工作自动化 agent 的产品文档，确认软件订阅价格、隐私处理与人工确认边界。
+  market: ''
+  job: 知识工作者在会议、通话或现场沟通后，需要把口头内容整理成纪要、待办和后续动作，避免遗漏。
+  job_en: After meetings, calls or field conversations, knowledge workers need verbal content turned into
+    notes, to-dos and follow-up actions without omissions.
+  pain: 口头沟通内容转瞬即逝，手工记笔记会打断交流，事后补记又容易遗漏关键承诺。
+  pain_en: Spoken content disappears quickly; manual note-taking interrupts the conversation, and reconstructing
+    notes afterward easily misses key commitments.
+  current_alternative: 手机录音加人工回听整理，或使用会议转录软件逐场处理。
+  current_alternative_en: Phone recordings reviewed and summarized by hand, or meeting transcription software
+    used session by session.
+  usage_reason: 推断：随身设备持续采集、软件自动整理成纪要与待办，省去事后回听和手工誊写这一步，因此高频口头沟通的销售与现场服务人员会在每次沟通后选择它。
+  usage_reason_en: 'Inference: a wearable that captures continuously and software that auto-produces notes
+    and to-dos removes the post-hoc replay and manual transcription step, so sales and field-service staff
+    with frequent verbal work would choose it after each conversation.'

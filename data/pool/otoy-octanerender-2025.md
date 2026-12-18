@@ -22,7 +22,7 @@ summary: Renders physically based GPU and hybrid path-traced scenes with AI deno
   workflows in the Windows build of Otoy Octanerender 2025.
 first_seen: '2026-12-18T01:30:44Z'
 last_seen: '2026-12-18T01:30:44Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

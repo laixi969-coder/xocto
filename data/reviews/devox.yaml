@@ -1,0 +1,42 @@
+- id: req-initial-devox-2026-12-18
+  project_slug: devox
+  level: initial
+  reviewed_at: '2026-12-18T01:30:44Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决安全研究中步骤分散、证据整理依赖人工的问题，旧做法是手工串联脚本与笔记，痛点具体。
+    evidence_ids:
+    - ev-5bec3a2820c98f66
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星标与分叉，缺少用户反馈或客户案例，无法判断安全团队是否已形成采用共识。
+    evidence_ids:
+    - ev-5bec3a2820c98f66
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、买方或收费方式；开源项目可能由安全服务商或企业红队内部采用，属推断。
+    evidence_ids:
+    - ev-5bec3a2820c98f66
+  - gate: truth
+    status: insufficient
+    reason: 未说明 harness 的具体输入、动作与交付物，无法核对承诺能否确定性交付及人工复核边界。
+    evidence_ids:
+    - ev-5bec3a2820c98f66
+  next_validation: 收集 devox 仓库 README 与 issue/discussion，确认其具体输入、执行动作与交付物。
+  market: ''
+  job: 安全研究人员在漏洞或渗透测试项目中，需要把侦察、验证与发现整理成可复核的研究记录。
+  job_en: Security researchers need to turn reconnaissance, validation, and findings into reviewable research
+    records during vulnerability or penetration-testing projects.
+  pain: 安全研究步骤分散、重复，发现与证据整理依赖人工串联，容易遗漏或难以复核。
+  pain_en: Security research steps are fragmented and repetitive, and linking findings to evidence relies
+    on manual work, making omissions and review difficult.
+  current_alternative: 研究人员手工组合脚本、扫描器与笔记工具，自行串联步骤并整理报告。
+  current_alternative_en: Researchers manually combine scripts, scanners, and note-taking tools, chaining
+    steps and compiling reports themselves.
+  usage_reason: 推断：devox 若能把研究步骤交给 AI 编排并沉淀为记录，可减少人工串联脚本与整理证据的环节，安全服务商和红队会在重复性研究任务中选择它；实际交付物尚未核验。
+  usage_reason_en: 'Inference: if devox lets AI orchestrate research steps and persist them as records,
+    it can reduce manual script chaining and evidence organization, so security firms and red teams would
+    choose it for repetitive research tasks; actual deliverables are unverified.'

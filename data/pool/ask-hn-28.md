@@ -21,7 +21,7 @@ canonical_url: https://news.ycombinator.com/item?id=50934336
 summary: Do you notice any change in the quality of software around you?
 first_seen: '2026-12-18T01:30:15Z'
 last_seen: '2026-12-18T01:30:15Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

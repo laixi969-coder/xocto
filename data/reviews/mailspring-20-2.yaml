@@ -1,0 +1,41 @@
+- id: req-initial-mailspring-20-2-2026-12-18
+  project_slug: mailspring-20-2
+  level: initial
+  reviewed_at: '2026-12-18T01:30:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决邮件客户端扩展受限与第三方插件访问邮件数据的安全问题，旧做法是自写脚本或导出到外部工具，结构上成立。
+    evidence_ids:
+    - ev-0c49bf2932b79086
+  - gate: consensus
+    status: insufficient
+    reason: 社区讨论仅 5 分、2 条评论，缺少开发者采用、插件数量或用户反馈证据。
+    evidence_ids:
+    - ev-0c49bf2932b79086
+  - gate: model
+    status: insufficient
+    reason: 公开材料未说明插件分发、收费或企业授权方式，付费路径不清晰。
+    evidence_ids:
+    - ev-0c49bf2932b79086
+  - gate: truth
+    status: insufficient
+    reason: 沙箱机制、权限模型与本地 AI 的实际执行边界缺少可核验文档。
+    evidence_ids:
+    - ev-0c49bf2932b79086
+  next_validation: 收集 Mailspring 2.0 仓库的插件开发文档或 issue 讨论，核验沙箱权限模型与本地 AI 执行边界。
+  market: ''
+  job: 开发者在邮件客户端中构建或安装沙箱化插件，让本地 AI 对邮件执行分类、摘要或起草任务。
+  job_en: Developers building or installing sandboxed plugins in an email client so local AI can classify,
+    summarize or draft mail.
+  pain: 邮件客户端扩展能力有限，第三方插件直接访问邮件数据带来安全风险，团队难以在本地安全地加入 AI 处理。
+  pain_en: Email clients offer limited extensibility, and third-party plugins accessing mail data directly
+    create security risk, making it hard for teams to add local AI processing safely.
+  current_alternative: 自行编写脚本调用邮件 API，或把邮件导出到外部 AI 工具处理。
+  current_alternative_en: Writing scripts against mail APIs, or exporting messages to external AI tools.
+  usage_reason: 推断：沙箱化插件让开发者在不直接暴露邮件数据的前提下扩展客户端，本地 AI 减少把敏感邮件发往云端的步骤，因此需要合规扩展的团队更可能采用。
+  usage_reason_en: 'Inference: sandboxed plugins let developers extend the client without directly exposing
+    mail data, and local AI removes the step of sending sensitive messages to the cloud, so teams needing
+    compliant extensions are more likely to adopt it.'

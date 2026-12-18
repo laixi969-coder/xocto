@@ -21,7 +21,7 @@ canonical_url: https://qbitai.com/2026/12/517821.html
 summary: 24小时AI自主科研系统，完全开源
 first_seen: '2026-12-18T01:31:08Z'
 last_seen: '2026-12-18T01:31:08Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

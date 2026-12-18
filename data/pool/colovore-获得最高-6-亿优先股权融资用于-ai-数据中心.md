@@ -1,11 +1,13 @@
 ---
 slug: colovore-获得最高-6-亿优先股权融资用于-ai-数据中心
-name: Colovore 获得最高 $6 亿优先股权融资，用于 AI 数据中心
+name: Colovore
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: Colovore 是数据中心运营商，本次获得最高 6 亿美元优先股权融资用于 AI 数据中心建设。这是算力基础设施的资本事件，不是独立 AI 应用产品，因此作为市场背景收录。
 inspiration: ''
-summary_en: ''
+summary_en: Colovore is a data center operator that raised up to $600 million in preferred equity financing
+  for AI data center buildout. This is a capital event in compute infrastructure, not a standalone AI
+  application, so it is recorded as market context.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -21,7 +23,7 @@ canonical_url: https://news.google.com/rss/articles/CBMilwFBVV95cUxNTGdQdW9ZeG43
 summary: Colovore 获得最高 $6 亿优先股权融资，用于 AI 数据中心 Unite.AI
 first_seen: '2026-12-18T01:31:15Z'
 last_seen: '2026-12-18T01:31:15Z'
-status: pending_filter
+status: market_context
 sources:
 - newssearch
 sightings:
@@ -32,7 +34,7 @@ sightings:
   kind: news
 ---
 
-# Colovore 获得最高 $6 亿优先股权融资，用于 AI 数据中心
+# Colovore
 
 Colovore 获得最高 $6 亿优先股权融资，用于 AI 数据中心 Unite.AI
 

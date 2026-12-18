@@ -21,7 +21,7 @@ canonical_url: https://vercel.com/changelog/audited-zdr-is-now-live-on-ai-gatewa
 summary: ''
 first_seen: '2026-12-18T01:31:07Z'
 last_seen: '2026-12-18T01:31:07Z'
-status: pending_filter
+status: rejected
 sources:
 - officialfeeds
 sightings:

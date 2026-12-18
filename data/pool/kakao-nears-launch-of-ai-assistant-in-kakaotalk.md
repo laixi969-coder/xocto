@@ -1,6 +1,6 @@
 ---
 slug: kakao-nears-launch-of-ai-assistant-in-kakaotalk
-name: Kakao Nears Launch of AI Assistant in KakaoTalk
+name: KakaoTalk AI assistant
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WRGZUeTFZa2xa
 summary: Kakao Nears Launch of AI Assistant in KakaoTalk www.thelec.net
 first_seen: '2026-12-18T01:31:15Z'
 last_seen: '2026-12-18T01:31:15Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# Kakao Nears Launch of AI Assistant in KakaoTalk
+# KakaoTalk AI assistant
 
 Kakao Nears Launch of AI Assistant in KakaoTalk www.thelec.net
 

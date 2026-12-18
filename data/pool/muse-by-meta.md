@@ -3,40 +3,37 @@ slug: muse-by-meta
 name: Muse
 builder: Meta
 category: 通用助手
-summary_zh: 普通用户在 Meta 应用或智能眼镜上打开 Muse，输入想做的图片、视频或提醒、行程、日历事项；Muse 生成或编辑内容、调用已连接应用执行动作，用户可逐轮检查修改，最终得到可分享的图片视频或已设置的提醒与事件。具体交付边界仍待核验。
-inspiration: 趋势：通用助手正从聊天框走向眼镜等随身入口，并把生成、编辑与跨设备任务接续放进同一会话。切入：不与 Meta 的入口正面竞争，可从垂直场景切入，例如为零售门店或旅行服务商做眼镜端提醒、行程与到店任务的交付层，按完成的任务收费。
-summary_en: Everyday users open Muse in Meta apps or on smart glasses and describe an image, video, reminder,
-  itinerary step, or calendar event; Muse generates or edits the content and calls connected apps to act,
-  with the user reviewing changes, ending in shareable media or a set reminder or event. Exact delivery
-  boundaries remain to be verified.
-inspiration_en: 'Trend: general assistants are moving from chat boxes to wearable entry points, folding
-  generation, editing, and cross-device task continuity into one session. Entry: rather than compete with
-  Meta''s distribution, build vertical delivery layers such as glasses-based reminders, itineraries, and
-  in-store tasks for retailers or travel providers, charged per completed task.'
+summary_zh: 个人用户在手机或智能眼镜上打开 Muse，用语音交代待办、查询信息或让助手代为操作，最终拿到执行结果或回答；开发者则可将同一语音模型接入自有应用。具体可执行的任务范围与人工确认环节仍待核验。
+inspiration: 趋势：大厂把通用语音助手同时推向消费硬件、开发者接口和企业版，语音入口正从问答走向代执行。切入：不要在通用助手正面竞争，可从智能眼镜上的垂直场景（如现场巡检、导购、无障碍辅助）或企业内特定系统的语音操作层进入，按结果或席位收费。
+summary_en: Individual users open Muse on a phone or smart glasses and speak tasks, queries or actions
+  for the assistant to carry out, receiving an answer or an executed result; developers can plug the same
+  voice model into their own apps. The exact task scope and where humans must confirm remain unverified.
+inspiration_en: 'Trend: a major platform is pushing a general voice assistant into consumer hardware,
+  a developer API and an enterprise edition at once, moving voice from Q&A toward delegated action. Entry:
+  avoid head-on competition with a general assistant; instead target vertical smart-glasses scenarios
+  such as field inspection, retail assistance or accessibility, or a voice layer over specific enterprise
+  systems, priced per outcome or seat.'
 priority_review: true
 project_type: new_application
 industries: []
 industries_en: []
 jobs:
-- 普通用户在社交平台发布内容前，用 Muse 生成或修改图片、视频并直接分享
-- 佩戴智能眼镜的用户在购物、出行或看到传单时，让 Muse 设置提醒、补充行程或添加日历事件
+- 个人用户在手机或智能眼镜上通过语音交代待办、查询信息并让助手代为完成操作
+- 应用开发者把 Muse 的语音交互模型接入自有应用，处理用户的口头请求
 jobs_en:
-- Everyday users generating or editing images and videos in Muse before sharing them on social platforms
-- Smart-glasses wearers asking Muse to set reminders, continue a travel itinerary, or add a calendar event
-  from a flyer
-regions:
-- 美国
-- 印度
-regions_en:
-- United States
-- India
+- Individual users dictate tasks, look up information and have the assistant carry out actions by voice
+  on phones or smart glasses
+- App developers integrate Muse's voice-interaction model into their own apps to handle users' spoken
+  requests
+regions: []
+regions_en: []
 open_source: false
 url: https://muse.ai/
 canonical_url: https://muse.ai
 summary: Your personal AI agent that gets things done
 first_seen: '2026-09-10T05:13:24Z'
 last_seen: '2026-12-18T01:31:15Z'
-status: pending_filter
+status: queued
 sources:
 - producthunt
 - marketfeeds

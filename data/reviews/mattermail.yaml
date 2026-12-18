@@ -1,0 +1,42 @@
+- id: req-initial-mattermail-2026-12-18
+  project_slug: mattermail
+  level: initial
+  reviewed_at: '2026-12-18T01:30:15Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它解决远程终端环境难以使用桌面邮件客户端的问题，但材料未说明 AI 参与的具体动作，痛点刚性也未被证实。
+    evidence_ids:
+    - ev-301e381947231abf
+  - gate: consensus
+    status: insufficient
+    reason: 仅有约 10 分、4 条评论的社区讨论，未见开发者采用或持续使用的公开证据。
+    evidence_ids:
+    - ev-301e381947231abf
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、付费路径或买方，开源与否也未确认，商业模式无法判断。
+    evidence_ids:
+    - ev-301e381947231abf
+  - gate: truth
+    status: insufficient
+    reason: 终端客户端能否稳定收发与整理邮件、AI 功能是否真实存在均未公开，交付确定性待核验。
+    evidence_ids:
+    - ev-301e381947231abf
+  next_validation: 收集 mattermail 的官方文档或仓库说明，确认终端版是否包含 AI 功能、支持哪些邮件协议与账号类型。
+  market: ''
+  job: 开发者在远程服务器或终端环境中处理邮件时，用 mattermail 终端客户端收发与整理邮件，完成日常沟通。
+  job_en: Developers handling email in remote server or terminal environments use the mattermail terminal
+    client to send, receive and organize mail for daily communication.
+  pain: 在无图形界面的远程环境中，桌面邮件客户端难以使用，开发者需要在终端里切换工具处理邮件。
+  pain_en: In headless remote environments desktop mail clients are hard to use, so developers must switch
+    tools to handle email in the terminal.
+  current_alternative: 现有做法是使用 mutt、neomutt 等终端邮件客户端，或通过网页邮箱与 SSH 端口转发访问桌面客户端。
+  current_alternative_en: The current practice is terminal clients such as mutt or neomutt, or webmail
+    and SSH port forwarding to reach a desktop client.
+  usage_reason: 推断：相较 mutt 等旧终端客户端，mattermail 把完整桌面客户端的界面与功能搬进终端，减少在远程环境中切换工具的一步，因此常在服务器上工作的开发者可能选用它。
+  usage_reason_en: 'Inference: compared with older terminal clients such as mutt, mattermail brings a
+    full desktop client''s interface and features into the terminal, removing a tool-switching step in
+    remote environments, so developers who work on servers may choose it.'

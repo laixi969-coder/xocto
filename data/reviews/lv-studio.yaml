@@ -1,0 +1,44 @@
+- id: req-initial-lv-studio-2026-12-18
+  project_slug: lv-studio
+  level: initial
+  reviewed_at: '2026-12-18T01:30:44Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决嵌入式工程师为 LVGL 9 搭建界面并导出 C 代码的需求，痛点是手写布局和反复编译烧录核对效果；真实预览与版本化导出直接对应这一旧流程。
+    evidence_ids:
+    - ev-d03cd9542d2801e1
+  - gate: consensus
+    status: insufficient
+    reason: 仅有开源仓库 76 星、3 个分叉和 2 个未关闭议题，属于关注度信号，缺少用户反馈或客户案例说明谁在持续使用。
+    evidence_ids:
+    - ev-d03cd9542d2801e1
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径；可能的收入来自企业支持或定制服务，这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-d03cd9542d2801e1
+  - gate: truth
+    status: insufficient
+    reason: 真实 LVGL 预览和 C 导出是贴近工作的承诺，但导出代码能否直接编译进工程、MCP 服务是否可用，公开材料未给出可复现结果。
+    evidence_ids:
+    - ev-d03cd9542d2801e1
+  next_validation: 收集 lv-studio 仓库的 issue 或讨论，以及可复现的导出 C 代码编译测试，确认导出结果能直接进入 LVGL 9 工程。
+  market: ''
+  job: 嵌入式工程师在开发带屏幕的设备时，需要为 LVGL 9 搭建界面布局并产出可编译的 C 代码，还要让 AI 代理能参与修改界面。
+  job_en: Embedded engineers building screen-equipped devices need to lay out LVGL 9 interfaces, produce
+    compilable C code, and let AI agents take part in editing the UI.
+  pain: LVGL 界面通常靠手写 C 代码或通用设计器拼装，布局调整后要反复编译烧录才能看到真实效果，AI 代理也难以直接改动界面代码。
+  pain_en: LVGL interfaces are usually assembled by hand-written C code or generic designers; after layout
+    changes engineers must repeatedly compile and flash to see the real result, and AI agents struggle
+    to edit UI code directly.
+  current_alternative: 手写 LVGL C 代码、使用通用 GUI 设计器，或在设备上反复编译烧录查看效果。
+  current_alternative_en: Hand-writing LVGL C code, using generic GUI designers, or repeatedly compiling
+    and flashing on the device to check results.
+  usage_reason: 推断：相较手写布局代码，lv-studio 在真实 LVGL 预览中直接调整界面并导出对应版本的 C 代码，省去反复编译烧录核对布局的步骤；MCP 服务让 AI 代理能直接改界面，适合需要快速迭代带屏设备界面的嵌入式团队。
+  usage_reason_en: 'Inference: compared with hand-writing layout code, lv-studio lets engineers adjust
+    the interface in a real LVGL preview and export C code for the matching version, removing repeated
+    compile-and-flash checks of layout; the MCP server lets AI agents edit the UI directly, which suits
+    embedded teams iterating quickly on screen-equipped device interfaces.'

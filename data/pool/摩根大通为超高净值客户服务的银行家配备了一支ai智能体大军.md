@@ -1,6 +1,6 @@
 ---
 slug: 摩根大通为超高净值客户服务的银行家配备了一支ai智能体大军
-name: 摩根大通为超高净值客户服务的银行家配备了一支AI智能体大军
+name: 摩根大通
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMijAFBVV95cUxQTVZnTk9iTmlV
 summary: 摩根大通为超高净值客户服务的银行家配备了一支AI智能体大军 Sohu
 first_seen: '2026-12-18T01:31:15Z'
 last_seen: '2026-12-18T01:31:15Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# 摩根大通为超高净值客户服务的银行家配备了一支AI智能体大军
+# 摩根大通
 
 摩根大通为超高净值客户服务的银行家配备了一支AI智能体大军 Sohu
 

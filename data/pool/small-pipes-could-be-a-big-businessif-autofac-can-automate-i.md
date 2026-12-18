@@ -24,7 +24,7 @@ summary: 'Venture capital’s push into industrial hardware tends to take a top-
   lines — the piping, typically metal, that carries […]'
 first_seen: '2026-12-18T01:31:08Z'
 last_seen: '2026-12-18T01:31:08Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

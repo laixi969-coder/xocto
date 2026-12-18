@@ -1,0 +1,42 @@
+- id: req-initial-try-the-new-google-finance-app-on-ios-for-real-time-market-d-2026-12-18
+  project_slug: try-the-new-google-finance-app-on-ios-for-real-time-market-d
+  level: initial
+  reviewed_at: '2026-12-18T01:31:07Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决个人投资者查看持仓时行情与解读分离、需自行拼接信息的问题，旧做法是逐页查看券商应用和财经网站。
+    evidence_ids:
+    - ev-f4a69db1dff308d0
+  - gate: consensus
+    status: insufficient
+    reason: 官方仅宣布 iOS 上线，未披露下载、活跃或用户反馈，采用规模无法判断。
+    evidence_ids:
+    - ev-f4a69db1dff308d0
+  - gate: model
+    status: insufficient
+    reason: 未披露定价或付费路径；作为 Google 产品可能依赖广告或生态导流，这是推断而非已验证事实。
+    evidence_ids:
+    - ev-f4a69db1dff308d0
+  - gate: truth
+    status: insufficient
+    reason: AI 解读的范围、数据时效与是否提示人工核对均未说明，交付确定性无法核验。
+    evidence_ids:
+    - ev-f4a69db1dff308d0
+  next_validation: 收集 Google Finance iOS 应用商店页面的功能说明与用户评价，核验 AI 解读的具体范围、数据时效及用户实际使用反馈。
+  market: ''
+  job: 个人投资者在查看持仓时，需要把实时行情与市场变化对应起来，判断组合发生了什么。
+  job_en: Individual investors checking holdings need to connect real-time quotes with market moves to
+    understand what happened to their portfolio.
+  pain: 行情、新闻和持仓分散在不同页面，投资者要自己拼接信息并判断哪些变化与自己的持仓相关。
+  pain_en: Quotes, news and holdings are spread across pages, so investors must stitch information together
+    and judge which changes affect their own positions.
+  current_alternative: 券商应用、财经网站和搜索，逐项查看行情与新闻后自行判断。
+  current_alternative_en: Brokerage apps, finance sites and search, checking quotes and news item by item
+    and judging for themselves.
+  usage_reason: 推断：应用把实时行情与 AI 解读放在同一持仓视图，减少投资者在多个页面间查找和拼接信息的步骤，因此会在快速查看组合变化时选择它；是否持续使用尚无公开证据。
+  usage_reason_en: 'Inference: by placing real-time quotes and AI explanations in one portfolio view,
+    the app removes the step of searching and stitching information across pages, so investors would choose
+    it for quick portfolio checks; no public evidence of sustained use yet.'

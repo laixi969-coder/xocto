@@ -1,0 +1,43 @@
+- id: req-initial-seattle-startup-neuralwatt-lands-7m-to-help-data-centers-squ-2026-12-18
+  project_slug: seattle-startup-neuralwatt-lands-7m-to-help-data-centers-squ
+  level: initial
+  reviewed_at: '2026-12-18T01:31:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决数据中心电力容量受限、AI 计算任务难以扩容的痛点，目标是在既有供电下释放更多可用算力。
+    evidence_ids:
+    - ev-e167fd11244d2f1b
+  - gate: consensus
+    status: insufficient
+    reason: 融资说明资本关注，但没有公开客户部署、采用规模或持续使用证据。
+    evidence_ids:
+    - ev-e167fd11244d2f1b
+  - gate: model
+    status: insufficient
+    reason: 材料未披露定价、收费方式或客户付费路径。
+    evidence_ids:
+    - ev-e167fd11244d2f1b
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明优化对任务稳定性、服务等级和冷却安全的影响，也未给出可核对的交付结果。
+    evidence_ids:
+    - ev-e167fd11244d2f1b
+  next_validation: 收集 Neuralwatt 官方产品文档或客户案例，核验其优化动作、可核对节能或算力结果以及服务等级边界。
+  market: ''
+  job: 数据中心运营人员在电力容量受限时，处理服务器负载、功耗和冷却数据，目标是在不新增供电的情况下安排更多 AI 计算任务。
+  job_en: Data center operators facing power capacity limits handle server load, power consumption, and
+    cooling data to schedule more AI compute without adding power supply.
+  pain: AI 计算需求增长快，但新增供电和扩容周期长，既有电力容量可能被低效调度或冷却开销占用。
+  pain_en: AI compute demand is growing fast, but adding power and capacity takes time, and existing power
+    capacity may be consumed by inefficient scheduling or cooling overhead.
+  current_alternative: 数据中心人工调度、固定功耗上限、传统冷却管理和新增供电扩容。
+  current_alternative_en: Manual data center scheduling, fixed power caps, conventional cooling management,
+    and adding new power capacity.
+  usage_reason: 推断：若软件能根据负载、功耗和冷却数据调整任务安排，运营人员可减少因供电限制造成的闲置容量，因此在扩容受限的数据中心更可能选择它；报道未说明具体优化动作和可核对结果。
+  usage_reason_en: 'Inference: if the software can adjust task scheduling based on load, power, and cooling
+    data, operators can reduce idle capacity caused by power limits, making it more likely to be chosen
+    in data centers with constrained expansion; the report does not specify the optimization actions or
+    verifiable results.'

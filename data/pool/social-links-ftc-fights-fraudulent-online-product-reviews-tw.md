@@ -23,7 +23,7 @@ summary: 'Social Links: FTC Fights Fraudulent Online Product Reviews; Twitter Ta
   Influencers Affect Everything From Cybersecurity To Career Choices Legal 500'
 first_seen: '2026-12-18T01:31:15Z'
 last_seen: '2026-12-18T01:31:15Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

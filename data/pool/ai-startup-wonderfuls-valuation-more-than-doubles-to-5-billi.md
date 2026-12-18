@@ -25,7 +25,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOGlwVV9uM2R3
 summary: AI startup Wonderful's valuation more than doubles to $5 billion in latest funding round marketscreener.com
 first_seen: '2026-09-02T13:16:36Z'
 last_seen: '2026-09-07T15:53:24Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

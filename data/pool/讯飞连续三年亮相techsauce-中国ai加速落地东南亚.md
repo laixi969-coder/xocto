@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMicEFVX3lxTE1FeVlZSlJta2RH
 summary: 讯飞连续三年亮相Techsauce 中国AI加速落地东南亚 中国科技网
 first_seen: '2026-09-02T08:05:17Z'
 last_seen: '2026-09-04T00:07:05Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

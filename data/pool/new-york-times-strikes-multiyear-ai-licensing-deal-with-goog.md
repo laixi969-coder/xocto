@@ -1,11 +1,14 @@
 ---
 slug: new-york-times-strikes-multiyear-ai-licensing-deal-with-goog
-name: New York Times Strikes Multiyear AI Licensing Deal With Google
+name: The New York Times
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: 《纽约时报》与谷歌达成多年期 AI 内容授权协议。该事实意味着新闻内容方开始以授权方式向模型厂商提供训练或检索素材，可能改变 AI 应用获取高质量内容源的成本与合规路径；具体授权范围与金额未披露，影响为推断。
 inspiration: ''
-summary_en: ''
+summary_en: The New York Times has reached a multiyear AI content licensing deal with Google. This means
+  news publishers are beginning to license content to model providers for training or retrieval, which
+  may change the cost and compliance path for AI applications sourcing high-quality content; the scope
+  and value are undisclosed, and the impact is an inference.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -21,7 +24,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTlRaWEdZeWpW
 summary: New York Times Strikes Multiyear AI Licensing Deal With Google Dosya Haber
 first_seen: '2026-12-18T01:31:15Z'
 last_seen: '2026-12-18T01:31:15Z'
-status: pending_filter
+status: market_context
 sources:
 - newssearch
 sightings:
@@ -32,7 +35,7 @@ sightings:
   kind: news
 ---
 
-# New York Times Strikes Multiyear AI Licensing Deal With Google
+# The New York Times
 
 New York Times Strikes Multiyear AI Licensing Deal With Google Dosya Haber
 

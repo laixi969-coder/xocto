@@ -22,7 +22,7 @@ summary: awesome-ai-dev-tools is a curated, CI-checked list of AI developer tool
   and freshness data
 first_seen: '2026-12-18T01:30:44Z'
 last_seen: '2026-12-18T01:30:44Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

@@ -23,7 +23,7 @@ summary: UC Berkeley professor launches platform to help academics protect and p
   AI age TechCrunch
 first_seen: '2026-12-18T01:31:15Z'
 last_seen: '2026-12-18T01:31:15Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

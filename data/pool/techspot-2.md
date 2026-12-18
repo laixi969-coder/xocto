@@ -21,7 +21,7 @@ canonical_url: https://techspot.com/news/114171-nikon-photography-contest-winner
 summary: Nikon photography contest winner loses title after scientists spot signs of AI
 first_seen: '2026-10-26T00:24:18Z'
 last_seen: '2026-12-18T01:30:15Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

@@ -1,0 +1,42 @@
+- id: req-initial-you-couldnt-build-this-in-san-francisco-how-ai-agent-startup-2026-12-18
+  project_slug: you-couldnt-build-this-in-san-francisco-how-ai-agent-startup
+  level: initial
+  reviewed_at: '2026-12-18T01:31:08Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它解决跨系统重复事务的负担，但材料未说明具体替代哪一步旧流程，价值结构只能初步推断。
+    evidence_ids:
+    - ev-a291d29ef22fcb1c
+  - gate: consensus
+    status: insufficient
+    reason: 仅有估值与融资叙事，缺少客户采用或持续使用的公开证据。
+    evidence_ids:
+    - ev-a291d29ef22fcb1c
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与付费路径，买方与收费方式不明。
+    evidence_ids:
+    - ev-a291d29ef22fcb1c
+  - gate: truth
+    status: insufficient
+    reason: 未说明交付确定性与人工确认边界，需核验代理执行结果是否可靠。
+    evidence_ids:
+    - ev-a291d29ef22fcb1c
+  next_validation: Viktor 官网的产品说明与定价页，确认其接入的系统、交付形态与收费方式。
+  market: ''
+  job: 企业团队在跨系统处理日常事务时，把重复性的查询、整理与执行交给 AI 代理完成。
+  job_en: Enterprise teams delegating repetitive lookups, compilation and execution across systems to
+    an AI agent.
+  pain: 跨系统事务需要在多个工具间切换、手工搬运信息，耗时且易出错；但候选材料未说明 Viktor 具体替代哪一步旧流程。
+  pain_en: Cross-system tasks require switching between tools and manually moving information, which is
+    slow and error-prone; the candidate material does not specify which old step Viktor replaces.
+  current_alternative: 员工手工在多个系统间查询、复制粘贴，或使用脚本与 RPA 自动化。
+  current_alternative_en: Staff manually querying and copying between systems, or using scripts and RPA
+    automation.
+  usage_reason: 推断：若代理能直接接收任务并跨系统完成查询与执行，用户可省去在多个工具间切换和手工搬运的步骤，因此会在重复性后台事务上选择它；具体能力与交付确定性尚未核验。
+  usage_reason_en: 'Inference: if the agent can take a task and complete lookups and execution across
+    systems, users skip switching tools and manual copying, so they would choose it for repetitive back-office
+    work; its actual capabilities and delivery reliability are unverified.'

@@ -1,0 +1,42 @@
+- id: req-initial-embody-2026-12-18
+  project_slug: embody
+  level: initial
+  reviewed_at: '2026-12-18T01:30:44Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决移动 QA 在真机与模拟器上执行回归和兼容排查的需求，痛点是设备分散、代理无法触达、人工逐台操作；工作流结构成立，属推理。
+    evidence_ids:
+    - ev-c738684b65c94a8f
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库 109 星、5 个分叉，仅说明开发者关注，缺少团队采用或重复使用的公开证据。
+    evidence_ids:
+    - ev-c738684b65c94a8f
+  - gate: model
+    status: insufficient
+    reason: 材料未披露定价与买方，可能按设备时长或测试任务向 QA 团队收费，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-c738684b65c94a8f
+  - gate: truth
+    status: insufficient
+    reason: 未说明代理在真机上的权限边界、失败重试与人工确认机制，交付确定性尚缺公开材料。
+    evidence_ids:
+    - ev-c738684b65c94a8f
+  next_validation: 收集 TestMu Embody 官方定价页或部署文档，确认按设备时长还是按测试任务计费，以及代理在真机上的权限与人工确认边界。
+  market: ''
+  job: 移动应用测试工程师在版本提交前，需要让 AI 代理在真实 iPhone、Android 手机和模拟器上执行回归测试并拿到运行结果。
+  job_en: Mobile QA engineers need AI agents to run regression tests on real iPhones, Android phones and
+    emulators and return results before a release.
+  pain: 真机与模拟器环境分散、配置繁琐，代理无法直接触达设备，回归和机型兼容排查大量依赖人工逐台操作。
+  pain_en: Real devices and emulators are scattered and tedious to configure, agents cannot reach them
+    directly, and regression and device-compatibility triage rely heavily on manual per-device work.
+  current_alternative: 团队自建设备农场或使用云真机平台，再由人工把测试步骤逐条执行或编写脚本驱动。
+  current_alternative_en: Teams build in-house device farms or use cloud device platforms, then run test
+    steps manually or drive them with hand-written scripts.
+  usage_reason: 推断：相比自建设备农场再人工驱动，它让代理通过一个 MCP 服务器直接调用真实设备执行动作，省去逐台配置与手工操作这一步，因此需要频繁真机回归的移动 QA 团队会在版本验证时选择它。
+  usage_reason_en: 'Inference: compared with building a device farm and driving it manually, it lets agents
+    call real devices through one MCP server, removing per-device setup and manual operation, so mobile
+    QA teams with frequent real-device regression would choose it at release verification.'

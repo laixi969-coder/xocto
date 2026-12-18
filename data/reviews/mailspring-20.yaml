@@ -1,0 +1,42 @@
+- id: req-initial-mailspring-20-2026-12-18
+  project_slug: mailspring-20
+  level: initial
+  reviewed_at: '2026-12-18T01:30:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决邮件界面与规则固定、配置繁琐及敏感邮件不宜上云的问题，旧做法是手动过滤器或复制到聊天助手，结构上成立。
+    evidence_ids:
+    - ev-983eaa70c304d4fd
+  - gate: consensus
+    status: insufficient
+    reason: 仅有发布描述与少量社区讨论，缺少用户反馈或客户案例证明该重塑方式被持续采用。
+    evidence_ids:
+    - ev-983eaa70c304d4fd
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费方或按席位/按结果收费方式，商业模式尚不清晰。
+    evidence_ids:
+    - ev-983eaa70c304d4fd
+  - gate: truth
+    status: insufficient
+    reason: 本地 AI 插件与沙箱机制的具体交付边界、人工确认环节及安全承诺缺少可核验文档。
+    evidence_ids:
+    - ev-983eaa70c304d4fd
+  next_validation: 收集 Mailspring 2.0 官方定价页或插件文档，核验本地 AI 插件的交付范围、收费方式与安全边界。
+  market: ''
+  job: 知识工作者在收件箱中处理大量邮件时，用一句话调整邮件客户端的界面与规则，并借助本地 AI 插件完成分类、撰写或整理任务。
+  job_en: Knowledge workers handling large inboxes reshape the email client's interface and rules with
+    a sentence and use local AI plugins for sorting, drafting or organizing.
+  pain: 邮件客户端界面和规则固定，用户要手动配置过滤器、切换视图；把邮件交给云端 AI 又担心敏感内容外泄。
+  pain_en: Email client interfaces and rules are fixed, forcing manual filter setup and view switching;
+    sending mail to cloud AI raises leakage concerns for sensitive content.
+  current_alternative: 手动设置邮件过滤器与标签、使用固定模板，或把邮件复制到通用聊天助手处理。
+  current_alternative_en: Manually configuring mail filters and labels, using fixed templates, or copying
+    messages into a general chat assistant.
+  usage_reason: 推断：用户用一句话描述需求即可让客户端调整视图，省去逐项配置过滤器；本地 AI 插件让敏感邮件不必离开设备即可分类或起草，因此合规敏感团队更可能选择它。
+  usage_reason_en: 'Inference: describing a need in one sentence lets the client reshape the view, skipping
+    item-by-item filter setup; local AI plugins let sensitive mail be sorted or drafted without leaving
+    the device, which is why compliance-sensitive teams may choose it.'

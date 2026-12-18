@@ -22,7 +22,7 @@ summary: Standar & SOP kualitas Web/App & Game dalam format Agent Skill (SKILL.m
   Claude Code, Gemini Web, ChatGPT & Claude Web.
 first_seen: '2026-12-12T11:52:09Z'
 last_seen: '2026-12-18T01:30:44Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

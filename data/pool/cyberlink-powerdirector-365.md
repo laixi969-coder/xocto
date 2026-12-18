@@ -22,7 +22,7 @@ summary: Cyberlink PowerDirector 365 is the company's subscription video editor 
   editing and AI-assisted tools for cutting and color work.
 first_seen: '2026-12-18T01:30:44Z'
 last_seen: '2026-12-18T01:30:44Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

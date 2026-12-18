@@ -1,0 +1,43 @@
+- id: req-initial-physika-2026-12-18
+  project_slug: physika
+  level: initial
+  reviewed_at: '2026-12-18T01:30:44Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决破坏镜头制作中物理烘焙等待和结果检查的问题，直接交付模拟结果；实际改善幅度仍缺独立实测。
+    evidence_ids:
+    - ev-2a03e61ac911c093
+  - gate: consensus
+    status: insufficient
+    reason: 仓库有 325 个星标，说明存在关注，但未披露下载、使用或重复采用，不能证明制作人员已持续使用。
+    evidence_ids:
+    - ev-2a03e61ac911c093
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未披露收费方式；可能的买方是制作团队或工具集成方，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-2a03e61ac911c093
+  - gate: truth
+    status: insufficient
+    reason: 仓库声称最高快 15 倍且更准确，但未提供可复现实测、接入文档或人工确认边界，交付确定性仍待核验。
+    evidence_ids:
+    - ev-2a03e61ac911c093
+  next_validation: 收集 physika 仓库中的可复现实测、接入文档或用户问题记录，以核验速度、准确性和实际使用情况。
+  market: ''
+  job: 动画或视觉特效制作人员在 Blender 中处理刚体、断裂和破坏镜头时，调用 physika 生成物理模拟结果，以减少烘焙等待并检查模拟是否正确。
+  job_en: Animation or visual-effects artists handling rigid-body, fracture, and destruction shots in
+    Blender call physika to generate physics simulations, reducing bake waiting time and checking simulation
+    correctness.
+  pain: 破坏类镜头需要反复烘焙和检查物理结果，等待与返工会拖慢镜头制作；仓库声称更快且更准确，但未提供用户痛点陈述或独立实测。
+  pain_en: Destruction shots require repeated baking and checking of physics results, and waiting and
+    rework slow shot production; the repository claims faster and more accurate output but provides no
+    user pain statements or independent tests.
+  current_alternative: 使用 Blender 自带的物理烘焙流程，或由制作人员手工调整模拟。
+  current_alternative_en: Using Blender's built-in physics baking workflow or manually adjusting simulations.
+  usage_reason: 推断：相较在 Blender 中反复烘焙，physika 直接为 AI 代理提供物理模拟结果，可能减少等待和返工；仓库未给出可复现实测，尚不能确认实际改善幅度。
+  usage_reason_en: 'Inference: compared with repeated baking in Blender, physika provides physics-simulation
+    results directly to AI agents and may reduce waiting and rework; the repository gives no reproducible
+    test, so the actual improvement is unconfirmed.'

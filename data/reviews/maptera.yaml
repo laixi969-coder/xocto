@@ -1,0 +1,42 @@
+- id: req-initial-maptera-2026-12-18
+  project_slug: maptera
+  level: initial
+  reviewed_at: '2026-12-18T01:30:15Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它解决熟人推荐分散、需手动整理到地图的痛点，但材料未说明 AI 具体动作，价值结构尚不完整。
+    evidence_ids:
+    - ev-9d0572ec7ced67e2
+  - gate: consensus
+    status: insufficient
+    reason: 仅有发布描述，无用户反馈、采用或留存证据。
+    evidence_ids:
+    - ev-9d0572ec7ced67e2
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、付费方或收费方式，商业模式不清晰。
+    evidence_ids:
+    - ev-9d0572ec7ced67e2
+  - gate: truth
+    status: insufficient
+    reason: 推荐来源如何验证、地图数据如何交付均缺少可核验说明。
+    evidence_ids:
+    - ev-9d0572ec7ced67e2
+  next_validation: 收集 Maptera 官方产品页或定价页，核验 AI 的具体动作、推荐来源与收费方式。
+  market: ''
+  job: 旅行者在规划行程时，从可信朋友或熟人的推荐中筛选地点，并在地图上查看与安排路线。
+  job_en: Travelers planning trips filter places recommended by trusted friends or acquaintances and view
+    or arrange routes on a map.
+  pain: 平台榜单和广告推荐难以反映熟人真实体验，用户要在聊天记录与多个地图应用之间来回整理地点。
+  pain_en: Platform rankings and ads poorly reflect friends' real experiences, forcing users to shuttle
+    between chat logs and multiple map apps to organize places.
+  current_alternative: 在聊天群里收集推荐、截图保存，再手动录入地图收藏夹或笔记。
+  current_alternative_en: Collecting recommendations in group chats, saving screenshots, then manually
+    entering them into map favorites or notes.
+  usage_reason: 推断：把熟人推荐直接汇成一张地图，省去从聊天记录逐条抄录到地图的步骤，因此重视朋友体验的旅行者可能选择它；但 AI 作用与交付细节未说明。
+  usage_reason_en: 'Inference: pooling friends'' recommendations into one map skips copying each item
+    from chat logs into a map, so travelers who value friends'' experiences may choose it; however, the
+    AI role and deliverable details are unstated.'

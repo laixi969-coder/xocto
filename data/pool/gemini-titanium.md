@@ -3,11 +3,11 @@ slug: gemini-titanium
 name: Gemini Titanium
 builder: acossta
 category: ''
-summary_zh: 谷歌于2026年12月16日发布网络安全模型 Gemini Titanium，官方称其在网络防御任务上达到最先进水平。该发布属于模型层变化，不是独立产品，具体接入方式与定价未在材料中披露。
+summary_zh: 谷歌发布的网络安全模型 Gemini Titanium，官方称其在网络防御任务上达到前沿水平。材料未说明独立产品形态、定价或客户采用情况。
 inspiration: ''
-summary_en: Google released Gemini Titanium on December 16, 2026, a cybersecurity model it describes as
-  state-of-the-art for cyber defense tasks. This is a model-layer change rather than a standalone product;
-  integration details and pricing are not disclosed in the material.
+summary_en: Gemini Titanium is a cybersecurity model released by Google, described as reaching frontier
+  performance on cyber defense tasks. The material does not describe a standalone product, pricing or
+  customer adoption.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -24,7 +24,7 @@ summary: Gemini Titanium is our frontier cybersecurity model with state-of-the-a
   defense.
 first_seen: '2026-12-17T02:25:42Z'
 last_seen: '2026-12-18T01:30:15Z'
-status: pending_filter
+status: market_context
 sources:
 - hackernews
 - officialfeeds

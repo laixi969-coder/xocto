@@ -1,0 +1,43 @@
+- id: req-initial-mercor-acknowledges-customers-paused-projects-after-security-2-2026-12-18
+  project_slug: mercor-acknowledges-customers-paused-projects-after-security-2
+  level: initial
+  reviewed_at: '2026-12-18T01:31:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决企业寻找并筛选 AI 自由职业者的需求，痛点在于筛选耗时且平台安全事件会中断项目交付。
+    evidence_ids:
+    - ev-69ebf3ffc88b6e95
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只显示部分客户暂停项目，缺少采用规模与持续使用的公开数据。
+    evidence_ids:
+    - ev-69ebf3ffc88b6e95
+  - gate: model
+    status: insufficient
+    reason: 材料未披露定价、收费方式或买方结构，付费路径无法核验。
+    evidence_ids:
+    - ev-69ebf3ffc88b6e95
+  - gate: truth
+    status: challenged
+    reason: 安全事件导致客户暂停项目，交付确定性受到挑战，安全与人工边界需要进一步核验。
+    evidence_ids:
+    - ev-69ebf3ffc88b6e95
+  next_validation: 收集 Mercor 官方发布的安全事件说明或客户公告，核验事件范围、受影响项目与恢复交付的安排。
+  market: ''
+  job: 企业项目负责人在需要外部 AI 人才时，通过平台筛选并匹配自由职业者，以完成项目交付。
+  job_en: Enterprise project leads sourcing external AI talent use a platform to screen and match freelancers
+    to deliver projects.
+  pain: 企业自行寻找并筛选 AI 自由职业者耗时且难以判断能力；平台一旦发生安全事件，客户项目会被暂停，交付中断。
+  pain_en: Finding and screening AI freelancers on their own is slow and hard to judge; when a platform
+    suffers a security incident, customer projects pause and delivery is interrupted.
+  current_alternative: 企业通过招聘网站、外包公司或内部人脉寻找 AI 自由职业者，并自行做背景与安全审查。
+  current_alternative_en: Companies find AI freelancers through job boards, outsourcing firms or internal
+    networks and run their own background and security checks.
+  usage_reason: 推断：平台把候选人筛选与匹配集中处理，减少企业逐份审阅简历的步骤；但本次事件说明安全事件会直接导致项目暂停，因此企业会在合规要求高或项目敏感时优先选择能提供安全审查与可审计记录的匹配服务。
+  usage_reason_en: 'Inference: the platform centralizes candidate screening and matching, cutting the
+    step of reviewing resumes one by one; however, this incident shows a security event can pause projects,
+    so companies with high compliance needs or sensitive projects will prefer matching services that offer
+    security review and auditable records.'

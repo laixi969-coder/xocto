@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMijAFBVV95cUxQSFE5THZSOTBN
 summary: 阿里云智能集团副总裁李强：车企要尽早做AI战略部署，未来将在产品力和生产力上拉开差距 Sohu
 first_seen: '2026-09-02T11:13:04Z'
 last_seen: '2026-09-04T00:07:05Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

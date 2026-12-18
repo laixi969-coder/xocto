@@ -82,3 +82,47 @@
   usage_reason_en: 'Cannot explain why users would choose it: all evidence points to unrelated same-name
     products (a Minecraft mod, a log platform, a meme-coin terminal), with no Axiom Math capability, delivery
     method, or user feedback to cite.'
+- id: req-initial-axiommath-2026-12-18
+  project_slug: axiommath
+  level: initial
+  reviewed_at: '2026-12-18T01:30:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决协议实现是否符合规范的问题，痛点在于形式化证明依赖稀缺专家手工完成，不验证的后果是安全缺陷进入发布版本。
+    evidence_ids:
+    - ev-418266f05ea03593
+    - ev-a27594002a3f3ac4
+  - gate: consensus
+    status: insufficient
+    reason: 仅有研究发布与社区讨论热度，未见维护者采用、持续使用或客户案例的公开证据。
+    evidence_ids:
+    - ev-418266f05ea03593
+  - gate: model
+    status: insufficient
+    reason: 候选未披露定价、买方或收费方式；推断买方为安全关键软件组织，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-418266f05ea03593
+  - gate: truth
+    status: insufficient
+    reason: 形式化验证结果可机器检查，交付较确定；但 AI 在流程中的角色与人工复核边界未在候选材料中说明。
+    evidence_ids:
+    - ev-418266f05ea03593
+  next_validation: 收集 Axiom Math 官方研究页面或 OpenSSL Foundation 公告中关于该验证流程、AI 承担步骤与人工复核方式的公开说明。
+  market: ''
+  job: 密码库维护者在发布 TLS 实现前，把协议规范写成可机器检查的证明，确认客户端行为符合规范。
+  job_en: Cryptography library maintainers writing protocol specifications as machine-checkable proofs
+    before releasing a TLS implementation to confirm client behavior conforms.
+  pain: 协议规范与实现之间的偏差往往靠人工审查和测试发现，形式化证明需要稀缺的专家手工完成，成本高、周期长。
+  pain_en: Deviations between protocol specifications and implementations are often caught by manual review
+    and testing, while formal proofs require scarce experts working by hand, making them costly and slow.
+  current_alternative: 维护者依靠人工代码审查、测试套件和少量专家手工形式化证明来确认实现符合规范。
+  current_alternative_en: Maintainers rely on manual code review, test suites, and occasional expert hand-written
+    formal proofs to confirm implementations conform.
+  usage_reason: 推断：若 Axiom Math 能把规范到可机器检查证明的生成步骤自动化，维护者就不必从零手写证明，可直接复核机器检查结果，因此有明确规范的安全关键项目会在发布前选择它；候选未披露具体流程与定价。
+  usage_reason_en: 'Inference: if Axiom Math automates turning specifications into machine-checkable proofs,
+    maintainers no longer write proofs from scratch and can review machine-checked results directly, so
+    safety-critical projects with explicit specifications would choose it before release; the candidate
+    discloses neither the workflow nor pricing.'

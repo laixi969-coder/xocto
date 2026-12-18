@@ -1,6 +1,6 @@
 ---
 slug: gemini-live-1-and-gemini-live-duplex-1-now-available-on-ai-g
-name: Gemini Live 1 and Gemini Live Duplex 1 now available on AI Gateway
+name: Gemini Live 1
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://vercel.com/changelog/gemini-live-1-and-gemini-live-duplex
 summary: ''
 first_seen: '2026-12-18T01:31:07Z'
 last_seen: '2026-12-18T01:31:07Z'
-status: pending_filter
+status: rejected
 sources:
 - officialfeeds
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# Gemini Live 1 and Gemini Live Duplex 1 now available on AI Gateway
+# Gemini Live 1
 
 _（源没给简介）_
 

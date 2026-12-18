@@ -1,0 +1,42 @@
+- id: req-initial-goodbye-electron-2026-12-18
+  project_slug: goodbye-electron
+  level: initial
+  reviewed_at: '2026-12-18T01:30:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者跨文件修改代码时反复定位、编辑和验证的负担，旧流程明确，结构上成立。
+    evidence_ids:
+    - ev-d754542d60737650
+  - gate: consensus
+    status: insufficient
+    reason: 社区讨论热度高，但只能说明关注度，缺少持续采用或用户反馈证据。
+    evidence_ids:
+    - ev-d754542d60737650
+  - gate: model
+    status: insufficient
+    reason: 开源项目可能通过托管服务或企业支持收费，但公开材料未披露定价或付费路径。
+    evidence_ids:
+    - ev-d754542d60737650
+  - gate: truth
+    status: insufficient
+    reason: 原生实现能否稳定交付修改结果、人工确认边界如何设置，公开更新日志未说明。
+    evidence_ids:
+    - ev-d754542d60737650
+  next_validation: 收集 OpenCode 官方定价页或托管服务说明，以核验其付费路径。
+  market: ''
+  job: 开发者在本地或浏览器中处理代码仓库时，用 OpenCode 读取项目文件、执行修改并查看结果，以完成编码任务。
+  job_en: Developers working on code repositories locally or in the browser use OpenCode to read project
+    files, make changes, and review results to complete coding tasks.
+  pain: 跨文件修改需要反复定位、编辑和运行验证，手工操作负担重；Electron 客户端还带来体积与性能开销。
+  pain_en: Cross-file changes require repeated locating, editing, and verification, creating heavy manual
+    burden; Electron clients also add size and performance overhead.
+  current_alternative: 开发者手动在编辑器中修改并运行测试，或使用其他编码助手与命令行代理。
+  current_alternative_en: Developers manually edit in an IDE and run tests, or use other coding assistants
+    and command-line agents.
+  usage_reason: 推断：OpenCode 直接读取仓库并执行修改，减少开发者逐文件定位和手工编辑的步骤；原生客户端则减少 Electron 带来的启动与资源负担，适合重视本地代码访问和客户端性能的开发者。
+  usage_reason_en: 'Inference: OpenCode reads the repository and applies changes directly, reducing file-by-file
+    locating and manual editing; the native client reduces Electron startup and resource overhead, appealing
+    to developers who value local code access and client performance.'

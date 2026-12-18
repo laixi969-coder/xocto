@@ -1,6 +1,6 @@
 ---
 slug: vercel-ai-ai-sdk-alibaba1082
-name: 'vercel/ai: @ai-sdk/alibaba@1.0.82'
+name: '@ai-sdk/alibaba'
 builder: vercel
 category: ''
 summary_zh: ''
@@ -24,7 +24,7 @@ summary: '### Patch Changes
   - 6e9f954: feat(alibaba): support audio file parts as `input_audio` content'
 first_seen: '2026-12-18T01:30:44Z'
 last_seen: '2026-12-18T01:30:44Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:
@@ -36,7 +36,7 @@ sightings:
   kind: news
 ---
 
-# vercel/ai: @ai-sdk/alibaba@1.0.82
+# @ai-sdk/alibaba
 
 ### Patch Changes
 

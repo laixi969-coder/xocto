@@ -41,3 +41,45 @@
     and update CRM records directly, removing the manual entry and omission step, so sales teams with
     large customer data and frequent follow-up would try it first; public materials show no retention
     or payment evidence.'
+- id: req-initial-clarify-2026-12-18
+  project_slug: clarify
+  level: initial
+  reviewed_at: '2026-12-18T01:31:15Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 候选材料只给出 CRM 类别标签，未说明解决什么需求、什么痛点，价值关无法判断。
+    evidence_ids:
+    - ev-4c14249615be315f
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：价值关证据不足，且名单入选不等于用户采用或持续使用。
+    evidence_ids:
+    - ev-4c14249615be315f
+  - gate: model
+    status: insufficient
+    reason: 未进入：价值关证据不足，候选材料未说明买方或付费路径。
+    evidence_ids:
+    - ev-4c14249615be315f
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值关证据不足，无法核对交付确定性与人工边界。
+    evidence_ids:
+    - ev-4c14249615be315f
+  next_validation: 收集 Clarify 官网产品页或官方文档，确认其具体工作流、输入材料与交付结果。
+  market: ''
+  job: 销售或客户运营人员在客户跟进后整理沟通记录并更新 CRM 中的商机状态；这是基于 CRM 类别的推断，候选材料未说明具体任务。
+  job_en: Sales or customer operations staff organizing communication records and updating opportunity
+    status in the CRM after customer follow-ups; this is inferred from the CRM category, as the candidate
+    materials do not describe the specific task.
+  pain: 候选材料未提供用户痛点或现有替代方式，无法确认 Clarify 解决的具体问题。
+  pain_en: The candidate materials provide no user pain points or current alternatives, so the specific
+    problem Clarify solves cannot be confirmed.
+  current_alternative: 候选材料未说明现有替代方式；CRM 记录通常由销售人员手工录入，但这是通用推断，不是关于 Clarify 的事实。
+  current_alternative_en: The candidate materials do not describe current alternatives; CRM records are
+    typically entered manually by sales staff, but this is a general inference, not a fact about Clarify.
+  usage_reason: 候选材料未说明产品通过什么具体动作减少哪一步负担，因此无法判断哪类用户会在什么情况下选择它。
+  usage_reason_en: The candidate materials do not explain which specific action reduces which step's burden,
+    so it is not possible to judge which users would choose it and when.

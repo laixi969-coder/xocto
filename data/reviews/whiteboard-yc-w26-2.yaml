@@ -1,0 +1,43 @@
+- id: req-initial-whiteboard-yc-w26-2-2026-12-18
+  project_slug: whiteboard-yc-w26-2
+  level: initial
+  reviewed_at: '2026-12-18T01:30:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决万行级 PR 人工难以通读、易漏风险的问题，旧做法是分段人工阅读，结构上成立。
+    evidence_ids:
+    - ev-7abfa83d32388a9e
+  - gate: consensus
+    status: insufficient
+    reason: 仅有社区讨论的点赞和评论数，属于关注度信号，不能证明持续采用或形成共识。
+    evidence_ids:
+    - ev-7abfa83d32388a9e
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、买方或收费方式，无法判断钱来自团队采购还是个人开发者。
+    evidence_ids:
+    - ev-7abfa83d32388a9e
+  - gate: truth
+    status: insufficient
+    reason: 未说明审查结果如何呈现、误报如何处理以及人工复核边界，交付确定性无法核验。
+    evidence_ids:
+    - ev-7abfa83d32388a9e
+  next_validation: 收集 Whiteboard 官方定价页或产品文档，确认其审查输出形式、误报处理方式与收费口径。
+  market: ''
+  job: 工程团队在合并万行级大型 PR 前，由审查者借助 Whiteboard 梳理改动并定位需要人工复核的风险点。
+  job_en: Before merging a 10k-line pull request, engineering teams use Whiteboard to map the changes
+    and locate risk points that need human review.
+  pain: 万行级 PR 超出人工通读能力，审查者难以在有限时间内覆盖全部改动，容易漏掉关键风险。
+  pain_en: A 10k-line pull request exceeds what a human can read through, so reviewers struggle to cover
+    all changes in limited time and easily miss key risks.
+  current_alternative: 审查者目前靠人工分段阅读、依赖通用代码助手或静态检查工具，再凭经验挑选重点。
+  current_alternative_en: Reviewers currently read in segments by hand, rely on generic coding assistants
+    or static analysis tools, and pick focus areas by experience.
+  usage_reason: 推断：相较人工分段通读，Whiteboard 直接面向超大 PR 给出审查结果，减少审查者逐段筛选改动这一步，因此合并大改动频繁的平台团队更可能选择它；是否降低漏检尚无用户反馈支持。
+  usage_reason_en: 'Inference: compared with manual segmented reading, Whiteboard reviews oversized pull
+    requests directly, removing the step of screening changes segment by segment, so platform teams that
+    merge large changes often are more likely to choose it; whether it reduces missed defects is not yet
+    supported by user feedback.'

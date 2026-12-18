@@ -1,0 +1,42 @@
+- id: req-initial-bezelcut-2026-12-18
+  project_slug: bezelcut
+  level: initial
+  reviewed_at: '2026-12-18T01:30:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决录屏直接发布显得粗糙、手工加边框费时的问题，旧做法是剪辑软件手工套框或外包，结构上成立。
+    evidence_ids:
+    - ev-934eacdc32aa781a
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品页一句说明，没有用户评价、采用或重复使用证据，无法判断是否形成持续使用。
+    evidence_ids:
+    - ev-934eacdc32aa781a
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与买方，可能是独立开发者订阅或按成片收费，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-934eacdc32aa781a
+  - gate: truth
+    status: insufficient
+    reason: 未说明 AI 具体处理环节与交付格式，无法核对成片质量是否稳定达到可发布标准。
+    evidence_ids:
+    - ev-934eacdc32aa781a
+  next_validation: 收集 Bezelcut 官方定价页或客户案例，确认其 AI 处理环节、成片交付格式与收费方式。
+  market: ''
+  job: 独立开发者或产品营销人员在 Mac 上录完应用操作后，需要把原始屏幕录像整理成可对外发布的演示视频。
+  job_en: Independent developers or product marketers who finish recording an app walkthrough on Mac need
+    to turn raw screen capture into a publishable demo video.
+  pain: 原始录屏缺少设备边框与镜头感，直接发布显得粗糙；手工加边框、调画面和导出要反复在剪辑软件里操作。
+  pain_en: Raw screen capture lacks a device frame and camera feel, so publishing it directly looks rough;
+    adding frames, adjusting footage and exporting means repeated manual work in editing software.
+  current_alternative: 用剪辑软件手工加设备边框和背景，或外包给设计师制作演示视频。
+  current_alternative_en: Manually adding device frames and backgrounds in editing software, or outsourcing
+    demo video production to a designer.
+  usage_reason: 推断：相较在剪辑软件里逐步加边框和背景，Bezelcut 直接接收录屏并输出带 3D 设备边框的成片，省去手工套框与导出环节，因此赶发布节点的独立开发者会优先尝试。
+  usage_reason_en: 'Inference: compared with adding frames and backgrounds step by step in editing software,
+    Bezelcut takes the recording directly and outputs a finished video with a 3D device frame, removing
+    manual framing and export steps, so indie developers facing a launch deadline would try it first.'

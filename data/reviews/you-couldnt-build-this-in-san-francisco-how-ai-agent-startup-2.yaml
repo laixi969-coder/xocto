@@ -1,0 +1,39 @@
+- id: req-initial-you-couldnt-build-this-in-san-francisco-how-ai-agent-startup-2-2026-12-18
+  project_slug: you-couldnt-build-this-in-san-francisco-how-ai-agent-startup-2
+  level: initial
+  reviewed_at: '2026-12-18T01:31:15Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 材料只给出公司估值变化，未说明解决什么需求、什么痛点及交付结果，无法判断价值。
+    evidence_ids:
+    - ev-a31293e438674bfb
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：价值关证据不足，且材料没有用户采用或持续使用信息。
+    evidence_ids:
+    - ev-a31293e438674bfb
+  - gate: model
+    status: insufficient
+    reason: 未进入：价值关证据不足，材料也未说明买方与付费路径。
+    evidence_ids:
+    - ev-a31293e438674bfb
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值关证据不足，无法核对承诺交付与人工边界。
+    evidence_ids:
+    - ev-a31293e438674bfb
+  next_validation: 收集 Viktor 官方产品页或客户案例，确认其具体工作流、输入材料、交付结果与付费方。
+  market: ''
+  job: 材料未说明 Viktor 的具体用户任务、输入材料或交付结果。
+  job_en: The material does not describe Viktor's specific user task, input material, or deliverable.
+  pain: 材料未说明它解决的具体痛点，也未说明不采用会失去什么。
+  pain_en: The material does not identify the specific pain it solves or what users lose without it.
+  current_alternative: 材料未说明用户目前用什么旧流程或工具完成同一任务。
+  current_alternative_en: The material does not describe the current workflow or tool users rely on for
+    the same task.
+  usage_reason: 仅凭估值变化无法解释用户为何选择它；需先核清产品动作与旧做法的差异。
+  usage_reason_en: Valuation change alone cannot explain why users choose it; the product action and its
+    difference from current practice must first be established.

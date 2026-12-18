@@ -21,7 +21,7 @@ canonical_url: https://onekeystroke.com/sounds/cherry-mx-black
 summary: Turn your keyboard into a mechanical keyboard
 first_seen: '2026-12-18T01:30:15Z'
 last_seen: '2026-12-18T01:30:15Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

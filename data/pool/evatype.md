@@ -21,7 +21,7 @@ canonical_url: https://evatype.dev
 summary: English Fonts Derived from Neon Genesis Evangelion
 first_seen: '2026-12-18T01:30:15Z'
 last_seen: '2026-12-18T01:30:15Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

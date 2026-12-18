@@ -1,0 +1,43 @@
+- id: req-initial-覆盖-25-亿真实源码anysearch-全面升级代码搜索能力-2026-12-18
+  project_slug: 覆盖-25-亿真实源码anysearch-全面升级代码搜索能力
+  level: initial
+  reviewed_at: '2026-12-18T01:31:08Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者在海量源码中按意图定位可复用实现的需求，痛点来自关键词搜索难以表达代码意图；结构上成立，但具体检索质量未核验。
+    evidence_ids:
+    - ev-a968b595a786ad0e
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品升级公告，缺少开发者使用反馈、客户案例或持续采用证据，无法判断共识是否形成。
+    evidence_ids:
+    - ev-a968b595a786ad0e
+  - gate: model
+    status: insufficient
+    reason: 公开材料未说明定价、付费方或收入路径，无法判断商业模式是否成立。
+    evidence_ids:
+    - ev-a968b595a786ad0e
+  - gate: truth
+    status: insufficient
+    reason: 未披露检索准确率、结果可追溯性或人工确认机制，交付确定性尚无法核验。
+    evidence_ids:
+    - ev-a968b595a786ad0e
+  next_validation: 收集 AnySearch 官方产品页或文档，核验其代码检索流程、结果呈现方式、是否支持私有代码库接入及定价信息。
+  market: ''
+  job: 开发者在接手陌生代码库、排查报错或寻找可复用实现时，需要从海量源码中定位相关片段并判断是否适用。
+  job_en: Developers taking over unfamiliar codebases, debugging errors, or seeking reusable implementations
+    need to locate relevant snippets from a large source corpus and judge whether they apply.
+  pain: 传统关键词搜索难以表达代码意图，开发者往往要在多个仓库、文档和问答社区之间反复切换，才能找到可参考的实现。
+  pain_en: Traditional keyword search struggles to express code intent, so developers often switch repeatedly
+    among repositories, documentation, and Q&A communities to find a usable implementation.
+  current_alternative: 使用通用搜索引擎、代码托管平台内置搜索、问答社区或直接阅读仓库源码。
+  current_alternative_en: General web search, built-in search on code hosting platforms, Q&A communities,
+    or reading repository source directly.
+  usage_reason: 推断：若 AnySearch 能按自然语言意图直接返回相关真实源码片段，开发者可减少在多个仓库和问答社区之间切换、逐层筛选的步骤，因此会在排查陌生代码或寻找参考实现时选择它；实际检索质量与结果可追溯性尚未核验。
+  usage_reason_en: 'Inference: if AnySearch returns relevant real source snippets directly from natural-language
+    intent, developers can reduce switching among repositories and Q&A communities and manual filtering,
+    so they would choose it when investigating unfamiliar code or seeking reference implementations. Actual
+    retrieval quality and traceability remain unverified.'

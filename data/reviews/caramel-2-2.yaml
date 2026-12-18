@@ -1,0 +1,42 @@
+- id: req-initial-caramel-2-2-2026-12-18
+  project_slug: caramel-2-2
+  level: initial
+  reviewed_at: '2026-12-18T01:30:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决配音成本高、周期长和合成语音机械感强的问题，旧做法是真人录制或商业合成。
+    evidence_ids:
+    - ev-895e74bafec7c9ed
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品页一句描述，缺少用户评价、下载或使用数据，无法判断采用。
+    evidence_ids:
+    - ev-895e74bafec7c9ed
+  - gate: model
+    status: insufficient
+    reason: 免费开源模型本身无直接收入路径，材料未说明商业方或托管服务。
+    evidence_ids:
+    - ev-895e74bafec7c9ed
+  - gate: truth
+    status: insufficient
+    reason: 未说明许可条款、音色授权与滥用限制，交付确定性和合规边界待核验。
+    evidence_ids:
+    - ev-895e74bafec7c9ed
+  next_validation: 收集Caramel-2的官方仓库或模型卡，确认许可条款、语言支持与可复现实测音频。
+  market: ''
+  job: 内容团队在制作配音或语音交互时，处理脚本文字，生成接近真人的语音音频。
+  job_en: Content teams producing voiceovers or voice interactions process scripts to generate near-human
+    speech audio.
+  pain: 真人配音成本高、周期长，传统合成语音机械感强，影响成品可用性。
+  pain_en: Human voiceover is costly and slow, while traditional synthetic speech sounds mechanical and
+    limits usability.
+  current_alternative: 聘请配音演员录制，或使用商业语音合成服务按量付费。
+  current_alternative_en: Hiring voice actors to record, or using commercial speech-synthesis services
+    on a pay-per-use basis.
+  usage_reason: 推断：相较聘请配音演员，Caramel-2可直接从脚本生成接近真人的音频，省去排期与录制环节；相较商业合成服务，免费开源降低试用门槛，因此预算有限的内容团队会先试用。
+  usage_reason_en: 'Inference: compared with hiring voice actors, Caramel-2 generates near-human audio
+    directly from scripts, skipping scheduling and recording; compared with commercial synthesis, being
+    free and open source lowers the trial barrier, so budget-limited content teams would try it first.'

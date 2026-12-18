@@ -1,0 +1,43 @@
+- id: req-initial-github-41-2026-12-18
+  project_slug: github-41
+  level: initial
+  reviewed_at: '2026-12-18T01:30:14Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决群聊与私聊记录难回溯、难总结的需求，痛点具体，且作者自述已自用两个多月并积累五百多万条记录，说明旧流程确实存在。
+    evidence_ids:
+    - ev-f330dbda6d12ca18
+  - gate: consensus
+    status: insufficient
+    reason: 公开讨论仅见少量社区评论，缺少其他用户采用、留存或重复使用的证据，无法判断共识是否形成。
+    evidence_ids:
+    - ev-f330dbda6d12ca18
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径，作者自用为主；可能的买方是社群运营者或私域客服团队，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-f330dbda6d12ca18
+  - gate: truth
+    status: insufficient
+    reason: 检索结果是否准确、原文跳转是否可靠、微信接入是否合规均无公开验证，交付确定性尚未核验。
+    evidence_ids:
+    - ev-f330dbda6d12ca18
+  next_validation: 收集该开源仓库的 issue、讨论或部署文档，查看是否有其他用户报告检索准确性与实际使用情况。
+  market: ''
+  job: 群主或社群运营者在群聊中需要找回某条旧消息或总结一段讨论时，让机器人检索历史聊天记录并定位到原消息；个人用户想梳理自己微信各群与私聊消息时，通过代理会话功能处理聊天记录。
+  job_en: Community owners or operators who need to find an old message or summarize a discussion ask
+    the bot to retrieve chat history and locate the original message; individuals who want to review their
+    WeChat group and private chats process the records through the proxy session feature.
+  pain: 群聊和私聊记录量大且分散，靠手动翻找或关键词搜索很难定位到具体消息，也难以快速总结一段讨论。
+  pain_en: Group and private chat records are large and scattered; manually scrolling or keyword searching
+    makes it hard to locate a specific message or quickly summarize a discussion.
+  current_alternative: 在聊天客户端内手动上翻、用关键词搜索，或把消息复制到通用聊天助手再总结。
+  current_alternative_en: Scrolling up manually in the chat client, using keyword search, or copying messages
+    into a general chat assistant to summarize.
+  usage_reason: 推断：相较手动翻找，Chimey 直接对历史消息做检索并返回原文跳转，省去逐条上翻和复制粘贴的步骤，因此需要频繁回溯群聊内容的群主和运营者会尝试它。
+  usage_reason_en: 'Inference: compared with manual scrolling, Chimey retrieves historical messages directly
+    and links back to the original, removing the step of scrolling and copy-pasting, so group owners and
+    operators who often trace back chat content would try it.'

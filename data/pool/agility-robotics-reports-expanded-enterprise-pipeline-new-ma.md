@@ -1,6 +1,6 @@
 ---
 slug: agility-robotics-reports-expanded-enterprise-pipeline-new-ma
-name: Agility Robotics Reports Expanded Enterprise Pipeline, New Market Wins and Progress on Digit 5 Development
+name: Agility Robotics
 builder: ''
 category: ''
 summary_zh: ''
@@ -22,7 +22,7 @@ summary: Agility Robotics Reports Expanded Enterprise Pipeline, New Market Wins 
   5 Development Quiver Quantitative
 first_seen: '2026-12-18T01:31:15Z'
 last_seen: '2026-12-18T01:31:15Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -33,7 +33,7 @@ sightings:
   kind: news
 ---
 
-# Agility Robotics Reports Expanded Enterprise Pipeline, New Market Wins and Progress on Digit 5 Development
+# Agility Robotics
 
 Agility Robotics Reports Expanded Enterprise Pipeline, New Market Wins and Progress on Digit 5 Development Quiver Quantitative
 

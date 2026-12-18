@@ -1,6 +1,6 @@
 ---
 slug: lyte-founded-by-ex-apple-face-id-engineers-triples-valuation
-name: Lyte, Founded by Ex-Apple Face ID Engineers, Triples Valuation to $1.6 Billion
+name: Lyte
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMixgFBVV95cUxPc1N6R3dwSUp4
 summary: Lyte, Founded by Ex-Apple Face ID Engineers, Triples Valuation to $1.6 Billion Bloomberg.com
 first_seen: '2026-09-02T09:30:03Z'
 last_seen: '2026-09-02T14:32:07Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# Lyte, Founded by Ex-Apple Face ID Engineers, Triples Valuation to $1.6 Billion
+# Lyte
 
 Lyte, Founded by Ex-Apple Face ID Engineers, Triples Valuation to $1.6 Billion Bloomberg.com
 

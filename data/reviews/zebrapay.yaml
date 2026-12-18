@@ -1,0 +1,47 @@
+- id: req-initial-zebrapay-2026-12-18
+  project_slug: zebrapay
+  level: initial
+  reviewed_at: '2026-12-18T01:30:14Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决无公司资质者收款后无法自动开通服务、需人工盯手机的问题，作者自述夜间漏单痛点，旧做法是手动开通。
+    evidence_ids:
+    - ev-a1bb4613ff5229a9
+  - gate: consensus
+    status: insufficient
+    reason: 仅见作者自述与45条社区评论，缺少其他用户的使用反馈或采用数据，无法判断共识是否形成。
+    evidence_ids:
+    - ev-a1bb4613ff5229a9
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与付费方式；推断可能向无资质的独立开发者按接入或按笔收费，但个人收款码用于经营收款存在平台规则风险。
+    evidence_ids:
+    - ev-a1bb4613ff5229a9
+  - gate: truth
+    status: challenged
+    reason: 依赖监听个人收款码到账消息，可能违反微信、支付宝规则，且金额与订单匹配、误识别与退款处理均未说明。
+    evidence_ids:
+    - ev-a1bb4613ff5229a9
+  next_validation: 收集 Zebrapay 官方接入文档或定价页，以及社区中其他用户关于到账识别准确率、订单匹配与平台封禁风险的反馈。
+  market: ''
+  job: 没有公司资质的独立开发者或小站主，在用户扫码付款后，需要把到账消息转成网站服务的自动开通，避免夜间和外出时漏单。
+  job_en: Independent developers or small site owners without a registered company who, after a customer
+    pays by QR code, need to turn the payment notification into automatic service activation and avoid
+    missed orders at night or while away.
+  pain: 没有公司账户就申请不了官方支付接口，只能把个人收款码放上网站，再靠人盯着手机手动开通；作者自述夜间付款时无法及时处理，这是其亲身经历。
+  pain_en: Without a company account they cannot apply for the official payment interface, so they place
+    a personal QR code on the site and rely on a person watching the phone to activate service manually;
+    the author describes being unable to handle night-time payments promptly, a firsthand account.
+  current_alternative: 把个人收款码放在网站上，人工看到到账消息后在后台手动开通；或借用他人公司资质申请官方接口。
+  current_alternative_en: Placing a personal QR code on the site and manually activating service in the
+    backend after seeing the payment notification; or borrowing another company's credentials to apply
+    for the official interface.
+  usage_reason: 推断：相较人工盯手机，Zebrapay 用安卓端监听到账通知并调用服务器 API 自动开通，省去人工查看与手动开通这一步，因此夜间或外出时仍有人付款的独立开发者会考虑使用；但该做法依赖个人收款码，平台规则与误识别风险未核验。
+  usage_reason_en: 'Inference: compared with watching the phone manually, Zebrapay listens for payment
+    notifications on Android and calls a server API to activate service automatically, removing the manual
+    check-and-activate step, so independent developers who receive payments at night or while away would
+    consider it; however, it relies on personal QR codes, and platform rules and misdetection risk are
+    unverified.'

@@ -1,6 +1,6 @@
 ---
 slug: chinaonchina
-name: chinaonchina
+name: StartLux
 builder: try-working
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://chinaonchina.com/article/chen-dawei-returns-enters-the-la
 summary: 'A dark horse enters China''s AI race: StartLux'
 first_seen: '2026-09-03T11:12:57Z'
 last_seen: '2026-09-04T14:23:26Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:
@@ -34,7 +34,7 @@ sightings:
   kind: news
 ---
 
-# chinaonchina
+# StartLux
 
 A dark horse enters China's AI race: StartLux
 

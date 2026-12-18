@@ -1,0 +1,44 @@
+- id: req-initial-cellebrite将genesis本地部署版带给部分网络隔离机构-2026-12-18
+  project_slug: cellebrite将genesis本地部署版带给部分网络隔离机构
+  level: initial
+  reviewed_at: '2026-12-18T01:31:15Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它解决什么需求、什么痛点尚无法从材料还原：仅有本地部署交付事实，未说明具体任务、输入材料或交付结果。
+    evidence_ids:
+    - ev-c0e04ed79921f392
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：价值关证据不足，且无机构采用规模、客户案例或持续使用信号。
+    evidence_ids:
+    - ev-c0e04ed79921f392
+  - gate: model
+    status: insufficient
+    reason: 未进入：价值关证据不足；买方与收费路径均未披露，本地部署事实不能替代付费路径。
+    evidence_ids:
+    - ev-c0e04ed79921f392
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值关证据不足；无法核对产品是否贴近取证第一性目标及人工复核边界。
+    evidence_ids:
+    - ev-c0e04ed79921f392
+  next_validation: 收集 Cellebrite 官方 Genesis 本地部署版说明或客户案例，确认其分析范围、交付报告与人工复核要求。
+  market: ''
+  job: 网络隔离机构的调查或取证人员在无法联网的环境中，整理并分析本地设备数据以完成案件调查；这是基于取证行业的推断，Genesis 的实际任务未披露。
+  job_en: Investigators or forensic staff at air-gapped organizations analyze local device data to complete
+    case investigations without internet access; this is inferred from the forensics industry, as Genesis's
+    actual task is undisclosed.
+  pain: 隔离环境无法使用云端分析工具，调查人员需在本地手工整理设备数据并撰写报告，耗时且易遗漏；候选材料未提供具体用户痛点证据。
+  pain_en: Air-gapped environments cannot use cloud analysis tools, so investigators manually organize
+    device data and write reports locally, which is time-consuming and error-prone; the candidate material
+    provides no specific user pain evidence.
+  current_alternative: 调查人员通常使用本地取证软件导出数据后人工筛选与撰写报告；候选材料未说明 Genesis 替代其中哪一步。
+  current_alternative_en: Investigators typically export data with local forensic software and then filter
+    and write reports manually; the candidate material does not say which step Genesis replaces.
+  usage_reason: 推断：若 Genesis 能在内网直接读取设备数据并生成可复核的分析草稿，调查人员可减少手工筛选与报告整理；但产品能力未披露，无法确认用户为何选择它。
+  usage_reason_en: 'Inference: if Genesis can read device data on the internal network and produce reviewable
+    analysis drafts, investigators could reduce manual filtering and report preparation; however, product
+    capabilities are undisclosed, so why users would choose it cannot be confirmed.'

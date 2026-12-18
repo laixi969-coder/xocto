@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMisAFBVV95cUxQdThOa3Mxek5O
 summary: Harvard dropout launches AI startup to help police officers, raises $6 million The American Bazaar
 first_seen: '2026-09-01T14:31:24Z'
 last_seen: '2026-09-01T14:56:33Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

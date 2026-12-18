@@ -1,0 +1,42 @@
+- id: req-initial-svgdiagram-2026-12-18
+  project_slug: svgdiagram
+  level: initial
+  reviewed_at: '2026-12-18T01:30:44Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 AI 生成图表样式不统一、不可编辑和人工重绘的问题，价值结构成立。
+    evidence_ids:
+    - ev-59601a5cb21038fc
+  - gate: consensus
+    status: insufficient
+    reason: 仅有开源关注度，缺少内容团队或报告制作方的使用反馈与持续采用证据。
+    evidence_ids:
+    - ev-59601a5cb21038fc
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露模板库授权、渲染次数或订阅定价，付费路径尚不明确。
+    evidence_ids:
+    - ev-59601a5cb21038fc
+  - gate: truth
+    status: insufficient
+    reason: 本地渲染与模板能力有说明，但缺少可复现实测验证输出质量和人工确认边界。
+    evidence_ids:
+    - ev-59601a5cb21038fc
+  next_validation: 收集 svgdiagram 的官方文档或可复现实测，核验 JSON 输入到 SVG 输出的模板覆盖与渲染质量。
+  market: ''
+  job: 内容或产品团队在制作报告和文档图表时，处理结构化数据与图表规范，需要让 AI 代理生成可编辑的 SVG 图表。
+  job_en: Content or product teams making charts for reports and documents handle structured data and
+    chart standards and need an AI agent to generate editable SVG diagrams.
+  pain: AI 直接生成图表常出现样式不统一、不可编辑或需要反复调整的问题，人工重绘又耗时。
+  pain_en: Charts generated directly by AI often have inconsistent styles, are not editable, or need repeated
+    adjustment, while manual redrawing is time-consuming.
+  current_alternative: 团队通常使用设计工具手工绘图、套用零散模板，或让 AI 输出代码后再人工修改。
+  current_alternative_en: Teams typically draw manually in design tools, use scattered templates, or have
+    AI output code and then edit it by hand.
+  usage_reason: 推断：相较让 AI 自由生成图表再人工修图，svgdiagram 用固定模板库从 JSON 本地渲染，减少样式返工和不可编辑的问题，适合需要统一图表规范的内容团队。
+  usage_reason_en: 'Inference: compared with letting AI freely generate charts and then editing them,
+    svgdiagram renders locally from JSON using a fixed template library, reducing style rework and editability
+    problems; it suits content teams needing consistent chart standards.'

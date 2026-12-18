@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMif0FVX3lxTE9rODFYUHZLQm1t
 summary: 黄仁勋发文！877亿收购全球最大AI开源平台Hugging Face 新浪网
 first_seen: '2026-09-03T16:11:08Z'
 last_seen: '2026-09-04T00:07:05Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

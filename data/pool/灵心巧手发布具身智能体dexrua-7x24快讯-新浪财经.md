@@ -1,6 +1,6 @@
 ---
 slug: 灵心巧手发布具身智能体dexrua-7x24快讯-新浪财经
-name: 灵心巧手发布具身智能体DexRUA_7x24快讯_新浪财经
+name: 灵心巧手
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiT0FVX3lxTE5PLW9ZOXdCSzlr
 summary: 灵心巧手发布具身智能体DexRUA_7x24快讯_新浪财经 手机新浪网
 first_seen: '2026-12-18T01:31:15Z'
 last_seen: '2026-12-18T01:31:15Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# 灵心巧手发布具身智能体DexRUA_7x24快讯_新浪财经
+# 灵心巧手
 
 灵心巧手发布具身智能体DexRUA_7x24快讯_新浪财经 手机新浪网
 

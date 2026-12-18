@@ -1,6 +1,6 @@
 ---
 slug: 解锁端侧ai新形态七彩虹colorfire灵创-mini-pro正式发布
-name: 解锁端侧AI新形态，七彩虹COLORFIRE灵创 Mini Pro正式发布
+name: COLORFIRE 灵创 Mini Pro
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YMUh1SWE2b0ZQ
 summary: 解锁端侧AI新形态，七彩虹COLORFIRE灵创 Mini Pro正式发布 DoNews
 first_seen: '2026-12-18T01:31:15Z'
 last_seen: '2026-12-18T01:31:15Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# 解锁端侧AI新形态，七彩虹COLORFIRE灵创 Mini Pro正式发布
+# COLORFIRE 灵创 Mini Pro
 
 解锁端侧AI新形态，七彩虹COLORFIRE灵创 Mini Pro正式发布 DoNews
 

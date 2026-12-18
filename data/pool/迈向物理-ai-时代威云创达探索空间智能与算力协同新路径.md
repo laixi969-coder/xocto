@@ -21,7 +21,7 @@ canonical_url: https://qbitai.com/2026/12/517786.html
 summary: 威云创达以空间智能与异构算力底座支撑物理AI落地
 first_seen: '2026-12-18T01:31:08Z'
 last_seen: '2026-12-18T01:31:08Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

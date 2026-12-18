@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMirwFBVV95cUxQTGFqTlBtYXpa
 summary: 'Insurance Technology in 2027: Agility, AI and the Battle for Distribution - Insurance Edge'
 first_seen: '2026-12-18T01:31:15Z'
 last_seen: '2026-12-18T01:31:15Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -1,0 +1,42 @@
+- id: req-initial-takt-2026-12-18
+  project_slug: takt
+  level: initial
+  reviewed_at: '2026-12-18T01:30:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多个编码代理并行时本地资源争抢和电脑卡顿的问题，价值结构成立。
+    evidence_ids:
+    - ev-cdd5731e7cffe65d
+  - gate: consensus
+    status: insufficient
+    reason: 仅有少量社区讨论，缺少开发者持续使用或团队采用的公开证据。
+    evidence_ids:
+    - ev-cdd5731e7cffe65d
+  - gate: model
+    status: insufficient
+    reason: 产品页未披露定价或付费方式，买方可能是个人开发者或小团队，但收入路径尚不明确。
+    evidence_ids:
+    - ev-cdd5731e7cffe65d
+  - gate: truth
+    status: insufficient
+    reason: 调度方式与资源占用改善缺少可复现实测，交付确定性仍待核验。
+    evidence_ids:
+    - ev-cdd5731e7cffe65d
+  next_validation: 收集 Takt 官方文档或可复现实测，核验多编码代理并行时的资源占用与任务完成结果。
+  market: ''
+  job: 开发者在本地同时运行多个编码代理时，处理代理任务与电脑资源，需要在不拖慢电脑的情况下完成更多编码任务。
+  job_en: Developers running multiple coding agents locally handle agent tasks and computer resources
+    and need to complete more coding tasks without slowing down the computer.
+  pain: 多个编码代理并行会争抢本地资源，导致电脑卡顿、任务互相拖慢，开发者难以同时推进多项编码工作。
+  pain_en: Multiple coding agents running in parallel compete for local resources, causing computer slowdown
+    and tasks slowing each other, making it hard for developers to advance several coding jobs at once.
+  current_alternative: 开发者通常手动减少并行代理数量、逐个运行，或依赖通用任务队列，缺少针对本地编码代理的资源调度。
+  current_alternative_en: Developers typically reduce the number of parallel agents manually, run them
+    one by one, or rely on generic task queues, lacking resource scheduling tailored to local coding agents.
+  usage_reason: 推断：相较手动逐个运行编码代理，Takt 通过调度代理任务减少本地资源争抢，让开发者在同一台电脑上并行推进更多编码任务，适合同时处理多个代码任务的开发者。
+  usage_reason_en: 'Inference: compared with running coding agents one by one manually, Takt schedules
+    agent tasks to reduce local resource contention, letting developers advance more coding tasks in parallel
+    on one computer; it suits developers handling multiple code tasks at once.'

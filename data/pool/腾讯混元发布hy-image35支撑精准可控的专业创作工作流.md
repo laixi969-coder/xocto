@@ -1,11 +1,11 @@
 ---
 slug: 腾讯混元发布hy-image35支撑精准可控的专业创作工作流
-name: 腾讯混元发布Hy Image3.5，支撑精准可控的专业创作工作流
+name: Hy Image3.5
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: 这是图像模型版本发布，不是独立应用产品。
 inspiration: ''
-summary_en: ''
+summary_en: This is an image-model version release, not a standalone application product.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -21,7 +21,7 @@ canonical_url: https://qbitai.com/2026/12/517675.html
 summary: 内部盲测显示，Hy Image3.5较上一代Hy Image3.5 preview综合能力提升超过30%
 first_seen: '2026-12-18T01:31:08Z'
 last_seen: '2026-12-18T01:31:08Z'
-status: pending_filter
+status: market_context
 sources:
 - marketfeeds
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# 腾讯混元发布Hy Image3.5，支撑精准可控的专业创作工作流
+# Hy Image3.5
 
 内部盲测显示，Hy Image3.5较上一代Hy Image3.5 preview综合能力提升超过30%
 

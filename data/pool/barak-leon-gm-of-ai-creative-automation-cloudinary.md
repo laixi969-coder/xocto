@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiREFVX3lxTE1FS1BhY2Q1VXpG
 summary: Barak Leon - GM of AI Creative Automation, Cloudinary yespress.io
 first_seen: '2026-12-18T01:31:15Z'
 last_seen: '2026-12-18T01:31:15Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

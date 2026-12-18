@@ -1,0 +1,41 @@
+- id: req-initial-google-maps-driving-simulator-2026-12-18
+  project_slug: google-maps-driving-simulator
+  level: initial
+  reviewed_at: '2026-12-18T01:30:15Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它解决在真实地点模拟驾驶的娱乐需求，但材料未说明 AI 具体作用，也未证明该需求足够刚性。
+    evidence_ids:
+    - ev-ec91bb866547f406
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品发布信息，没有用户反馈、采用规模或社区讨论证据。
+    evidence_ids:
+    - ev-ec91bb866547f406
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、付费路径或收入模式，无法判断商业闭环。
+    evidence_ids:
+    - ev-ec91bb866547f406
+  - gate: truth
+    status: insufficient
+    reason: 未说明地图数据授权、AI 生成或交互方式，交付确定性与合规边界不明。
+    evidence_ids:
+    - ev-ec91bb866547f406
+  next_validation: 收集该产品官网或发布页，核验其是否使用 AI、地图数据来源、定价及用户使用反馈。
+  market: ''
+  job: 玩家或地图爱好者想在浏览器中驾驶汽车或火车，沿真实地球地点行驶，获得模拟驾驶体验。
+  job_en: Players or map enthusiasts want to drive cars or trains in a browser along real-world locations
+    for a simulated driving experience.
+  pain: 现有驾驶游戏通常使用虚构地图，难以在真实地点自由驾驶；浏览器端即开即玩的真实地点模拟选择有限。
+  pain_en: Existing driving games usually use fictional maps, making free driving at real locations difficult;
+    browser-based instant simulation of real places is limited.
+  current_alternative: 传统驾驶游戏、地图街景浏览或专业模拟器。
+  current_alternative_en: Traditional driving games, map street-view browsing, or professional simulators.
+  usage_reason: 推断：用户可能因无需安装、可在浏览器中直接选择真实地点驾驶而尝试；但材料未说明 AI 如何参与，也未提供使用或付费证据。
+  usage_reason_en: 'Inference: users may try it because it needs no installation and lets them drive at
+    real locations in a browser; however, the material does not explain AI involvement or provide usage
+    or payment evidence.'

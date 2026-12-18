@@ -1,0 +1,43 @@
+- id: req-initial-lukstei-2026-12-18
+  project_slug: lukstei
+  level: initial
+  reviewed_at: '2026-12-18T01:30:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多步代理任务中上下文丢失和进度难跟踪的问题，旧做法是手动复制提示词或写脚本，结构上成立。
+    evidence_ids:
+    - ev-8fc86a43bff52c93
+  - gate: consensus
+    status: insufficient
+    reason: 社区讨论仅有 29 分和 2 条评论，能说明有开发者关注，但不足以证明持续采用。
+    evidence_ids:
+    - ev-8fc86a43bff52c93
+  - gate: model
+    status: insufficient
+    reason: 公开材料未说明插件是否收费、由谁付费或如何交付，商业路径尚不清楚。
+    evidence_ids:
+    - ev-8fc86a43bff52c93
+  - gate: truth
+    status: insufficient
+    reason: 插件具体输入、执行动作和交付结果未在材料中展开，需核验其与 DeepSeek Harness 的兼容性和实际效果。
+    evidence_ids:
+    - ev-8fc86a43bff52c93
+  next_validation: 收集这组插件的安装文档、示例工作流或仓库 issue，核验其与 DeepSeek Harness 的兼容性、具体输入输出和实际使用反馈。
+  market: ''
+  job: 使用 DeepSeek Harness 的开发者处理多步任务时，需要把任务拆成看板、交接和 YAML 工作流并跟踪执行。
+  job_en: Developers using DeepSeek Harness for multi-step tasks need to split work into Kanban, handoff
+    and YAML workflows and track execution.
+  pain: 多步代理任务容易丢失上下文，开发者需要反复说明背景并手动跟踪进度；现有做法是复制粘贴提示词或自行维护脚本。
+  pain_en: Multi-step agent tasks easily lose context, forcing developers to restate background and track
+    progress manually; the current workaround is copying prompts or maintaining scripts.
+  current_alternative: 手动复制提示词、在多个终端间切换，或自行编写脚本串联任务。
+  current_alternative_en: Manually copying prompts, switching between terminals, or writing scripts to
+    chain tasks.
+  usage_reason: 推断：这组插件把看板、交接和 YAML 工作流放进 DeepSeek Harness，减少手动复制上下文和跟踪任务的步骤，因此使用该框架处理多步任务的开发者会在任务变复杂时选择它；公开材料尚未给出用户留存或付费证据。
+  usage_reason_en: 'Inference: The plugin set puts Kanban, handoff and YAML workflows inside DeepSeek
+    Harness, reducing manual context copying and task tracking, so developers using the framework for
+    multi-step tasks would choose it as tasks grow complex; public materials do not yet show retention
+    or payment evidence.'

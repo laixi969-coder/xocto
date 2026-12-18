@@ -21,7 +21,7 @@ canonical_url: https://github.com/the0807/git-graph-plus
 summary: A Replacement for the Unmaintained Git Graph
 first_seen: '2026-12-10T10:24:53Z'
 last_seen: '2026-12-18T01:30:15Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

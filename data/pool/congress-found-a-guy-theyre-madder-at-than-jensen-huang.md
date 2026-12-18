@@ -27,7 +27,7 @@ summary: Commerce Secretary Howard Lutnick confronted a skeptical - and often op
   Huang (no relation), a woman suspect … Read the full story at The Verge.
 first_seen: '2026-12-18T01:31:08Z'
 last_seen: '2026-12-18T01:31:08Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

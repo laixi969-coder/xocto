@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiSEFVX3lxTFB5NkgyTkx0cXNf
 summary: AI“鬼故事”：大多收入来自循环融资，芯片、大模型和云厂商无一例外！ 财联社
 first_seen: '2026-12-18T01:31:15Z'
 last_seen: '2026-12-18T01:31:15Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

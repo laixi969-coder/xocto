@@ -23,7 +23,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiY0FVX3lxTE9QdDBzMmtraldB
 summary: 深中华A澄清：无AI业务收入、不涉及金饰零售及APEC相关业务 东方财富
 first_seen: '2026-09-02T12:51:21Z'
 last_seen: '2026-09-10T05:14:03Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

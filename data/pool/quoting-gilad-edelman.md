@@ -29,7 +29,7 @@ summary: 'The victims here are the writers who don’t cheat, the ones who choos
   , generative-ai'
 first_seen: '2026-12-18T01:31:08Z'
 last_seen: '2026-12-18T01:31:08Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

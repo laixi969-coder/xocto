@@ -1,0 +1,43 @@
+- id: req-initial-nitpick-2026-12-18
+  project_slug: nitpick
+  level: initial
+  reviewed_at: '2026-12-18T01:30:44Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决合并前审查代码时漏掉缺陷与安全泄露、又被无关风格意见干扰的问题，任务和痛点具体。
+    evidence_ids:
+    - ev-fb709b78ee2cea96
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星标和简介，缺少用户评价、客户案例或持续使用证据，无法判断团队是否已形成采用共识。
+    evidence_ids:
+    - ev-fb709b78ee2cea96
+  - gate: model
+    status: insufficient
+    reason: 开源免费，付费路径未披露；可能由团队自托管或按仓库收费，但这是推断，尚无定价或采购证据。
+    evidence_ids:
+    - ev-fb709b78ee2cea96
+  - gate: truth
+    status: insufficient
+    reason: 承诺减少无关挑刺并发现真实问题，但缺少可复现实测、误报率或安全边界说明，交付确定性尚未核验。
+    evidence_ids:
+    - ev-fb709b78ee2cea96
+  next_validation: 收集 Nitpick 仓库的 issue、讨论或可复现实测，核验其缺陷与安全泄露检出率及误报率。
+  market: ''
+  job: 开发团队在合并代码前审查拉取请求，处理代码改动，要完成识别缺陷与安全泄露并决定是否合并的任务。
+  job_en: Development teams review pull requests before merge, processing code changes to identify bugs
+    and security leaks and decide whether to merge.
+  pain: 人工逐行审查耗时，且容易漏掉缺陷或安全泄露；现有工具又常产生大量无关的风格挑刺，增加开发者筛选负担。
+  pain_en: Manual line-by-line review is time-consuming and can miss bugs or security leaks, while existing
+    tools often produce many irrelevant style nitpicks that add screening burden.
+  current_alternative: 开发者人工审查拉取请求，或使用现有代码审查工具与静态分析工具。
+  current_alternative_en: Developers manually review pull requests or use existing code review and static
+    analysis tools.
+  usage_reason: 推断：Nitpick 在合并前直接读取代码改动并只标出缺陷与安全泄露，减少开发者从大量风格意见中筛选真正问题的步骤，因此安全敏感团队或维护者可能选择它；公开材料尚未给出误报率或采用证据。
+  usage_reason_en: 'Inference: Nitpick reads code changes before merge and flags only bugs and security
+    leaks, reducing the step of filtering real issues from many style comments, so security-sensitive
+    teams or maintainers may choose it; public materials do not yet provide false-positive rates or adoption
+    evidence.'

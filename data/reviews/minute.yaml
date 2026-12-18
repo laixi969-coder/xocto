@@ -81,3 +81,45 @@
   usage_reason_en: No public user feedback or case explains why anyone would choose it; the product description
     of local LLM minute generation alone cannot support an inference that users would abandon existing
     practices.
+- id: req-initial-minute-2026-12-18
+  project_slug: minute
+  level: initial
+  reviewed_at: '2026-12-18T01:31:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决会后整理纪要耗时、录音外传有顾虑的需求；本地生成加人工复核的结构能还原旧流程，但具体输入与交付细节未披露。
+    evidence_ids:
+    - ev-d172488d31b382e6
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品描述，没有用户评价、客户案例或采用数据，无法判断团队是否已把它放进会议流程。
+    evidence_ids:
+    - ev-d172488d31b382e6
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、买方或收费方式；本地模型部署可能面向个人或企业，但公开材料无法确认付费路径。
+    evidence_ids:
+    - ev-d172488d31b382e6
+  - gate: truth
+    status: insufficient
+    reason: 未说明本地模型如何保证纪要准确、用户复核后如何分发，以及离线环境下的安装与维护边界。
+    evidence_ids:
+    - ev-d172488d31b382e6
+  next_validation: 收集 Minute 官网的定价页、部署文档或客户案例，确认其输入格式、本地模型运行方式与付费路径。
+  market: ''
+  job: 会议组织者在会后处理录音或手写笔记，整理出可分发、可复核的会议纪要。
+  job_en: A meeting organizer processes recordings or handwritten notes after a meeting to produce distributable,
+    reviewable minutes.
+  pain: 会后整理纪要耗时，且把会议录音上传云端转写会让涉及客户、患者或交易信息的团队担心数据外泄。
+  pain_en: Writing minutes after a meeting takes time, and uploading recordings to cloud transcription
+    raises data-leak concerns for teams handling client, patient, or deal information.
+  current_alternative: 人工听录音整理，或使用云端会议转写与纪要工具，再人工删改。
+  current_alternative_en: Manually listening to recordings and writing notes, or using cloud meeting transcription
+    and summarization tools followed by manual editing.
+  usage_reason: 推断：相较云端转写，Minute 在本地用大模型生成纪要，减少录音外传这一合规顾虑，并省去从零整理的时间；对不能把会议内容交给外部服务的团队更有吸引力。
+  usage_reason_en: 'Inference: compared with cloud transcription, Minute generates minutes locally with
+    an LLM, reducing the compliance concern of sending recordings out and saving time spent writing from
+    scratch; this appeals to teams that cannot hand meeting content to external services.'

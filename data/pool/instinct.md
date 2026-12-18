@@ -3,28 +3,29 @@ slug: instinct
 name: Instinct
 builder: Spear Street Technology
 category: 通用助手
-summary_zh: Instinct 面向通过短信或电话交代待办的个人用户：用户把订位、订票、改约牙医和晚餐、支付当月账单等事项发给它，它代为执行并回报航班延误等变化。官网称其可主动提醒，但具体执行流程、支付授权方式和交付确认仍待核验。
-inspiration: 趋势是个人代理从“回答问题”转向“替人跑腿”，Google 已把同类能力放进 Gemini 代理。切入可放在高频、可核验的本地事务（改约、订位、账单），以短信或电话这类无需新装应用的入口交付，并按成功完成的事务收费；通用助手覆盖不到的本地商户与支付环节是可能的差异点。
-summary_en: 'Instinct targets individuals who hand off to-dos by text or phone: they send it tasks such
-  as booking tables and flights, rescheduling dentist and dinner appointments, and paying monthly bills,
-  and it executes them and reports changes like flight delays. The site says it can act proactively, but
-  the execution flow, payment authorization and delivery confirmation remain to be verified.'
-inspiration_en: The trend is personal agents moving from answering questions to running errands, with
-  Google folding similar capability into its Gemini agent. A wedge is high-frequency, verifiable local
-  tasks such as rescheduling, reservations and bills, delivered through text or phone without a new app
-  and priced per completed task; local merchant and payment coverage that general assistants lack may
-  be the differentiator.
+summary_zh: 个人用户在临时要订食材、订火车票、买杂货、送花或找球场时，可通过短信或电话向 Instinct 提出需求；官网称它能像用户一样使用手机和电脑执行下单或预订。具体交付确认方式、覆盖地区与收费仍待核验。
+inspiration: 趋势是助理从聊天窗口走向短信和电话这类已有入口，替用户完成下单与预订。切入可放在高频、低客单的本地生活履约，如食材、杂货和场地预订，按成功订单收费；但电话与短信入口的通用助理已有成熟玩家，需靠具体履约覆盖和确认机制区分。
+summary_en: When an individual needs ingredients, a train ticket, groceries, flowers or a court on short
+  notice, they can ask Instinct by text or phone; the site says it can use a phone and computer the way
+  the user does to place orders or bookings. How delivery is confirmed, which regions are covered and
+  pricing remain unverified.
+inspiration_en: The trend is assistants moving from chat windows into existing entry points such as text
+  and phone to complete orders and bookings. A possible entry is high-frequency, low-ticket local fulfillment
+  such as ingredients, groceries and court bookings, charged per successful order; however, general assistants
+  on phone and text already have mature players, so differentiation requires concrete fulfillment coverage
+  and confirmation mechanisms.
 priority_review: true
 project_type: new_application
 industries: []
 industries_en: []
 jobs:
-- 个人用户通过短信或电话交代待办，让助手代为订位、订票、改约牙医和晚餐并支付当月账单
-- 用户与朋友共同规划行程时，让助手从选日期推进到预订住宿
+- 个人用户在临时需要订食材、订火车票或找球场时，通过短信或电话把需求交给助理，完成下单或预订
+- 个人用户在需要买杂货或给朋友送花时，通过短信或电话委托助理执行购买并确认结果
 jobs_en:
-- Individuals hand off to-dos by text or phone so the assistant books tables and flights, reschedules
-  dentist and dinner appointments, and pays monthly bills
-- Users planning a trip with friends have the assistant move from picking dates to booking the stay
+- An individual who needs ingredients, a train ticket or a court on short notice hands the request to
+  an assistant by text or phone to place the order or booking
+- An individual who needs groceries or flowers for a friend delegates the purchase by text or phone and
+  confirms the result
 regions: []
 regions_en: []
 open_source: false
@@ -33,7 +34,7 @@ canonical_url: https://instinct.com
 summary: A personal AI assistant accessed through text and phone calls.
 first_seen: '2026-08-29T03:43:29Z'
 last_seen: '2026-12-18T01:29:44Z'
-status: pending_filter
+status: watching
 sources:
 - newssearch
 - marketfeeds

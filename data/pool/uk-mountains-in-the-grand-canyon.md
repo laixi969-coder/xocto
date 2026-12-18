@@ -26,7 +26,7 @@ summary: 'Tool: UK mountains in the Grand Canyon When I visited the Grand Canyon
   , generative-ai'
 first_seen: '2026-12-18T01:31:08Z'
 last_seen: '2026-12-18T01:31:08Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

@@ -1,6 +1,6 @@
 ---
 slug: kakao-to-unveil-ai-assistant-hearts-later-this-month
-name: Kakao to Unveil AI Assistant 'Hearts' Later This Month
+name: Kakao
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMimwFBVV95cUxNUm0tZTNkRWNz
 summary: Kakao to Unveil AI Assistant 'Hearts' Later This Month Seoul Economic Daily
 first_seen: '2026-12-18T01:31:15Z'
 last_seen: '2026-12-18T01:31:15Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# Kakao to Unveil AI Assistant 'Hearts' Later This Month
+# Kakao
 
 Kakao to Unveil AI Assistant 'Hearts' Later This Month Seoul Economic Daily
 

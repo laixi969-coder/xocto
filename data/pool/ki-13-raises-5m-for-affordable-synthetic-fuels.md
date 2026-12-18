@@ -1,6 +1,6 @@
 ---
 slug: ki-13-raises-5m-for-affordable-synthetic-fuels
-name: Ki 13 raises $5M for affordable synthetic fuels
+name: Ki 13
 builder: ''
 category: ''
 summary_zh: ''
@@ -23,7 +23,7 @@ summary: UK cleantech company Ki 13 (formerly Ki Hydrogen) has raised $5 million
   G...
 first_seen: '2026-09-02T07:00:00Z'
 last_seen: '2026-09-02T14:32:03Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:
@@ -34,7 +34,7 @@ sightings:
   kind: news
 ---
 
-# Ki 13 raises $5M for affordable synthetic fuels
+# Ki 13
 
 UK cleantech company Ki 13 (formerly Ki Hydrogen) has raised $5 millionin seed funding to build an industrial pilot plant for its biomass electrolysistechnology. The round was led by HICO Investment G...
 

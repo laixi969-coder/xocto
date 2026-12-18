@@ -21,7 +21,7 @@ canonical_url: https://sifted.eu/articles/podcast-2026-highs-and-lows
 summary: ''
 first_seen: '2026-12-18T01:31:08Z'
 last_seen: '2026-12-18T01:31:08Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

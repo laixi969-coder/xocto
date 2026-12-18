@@ -3,12 +3,12 @@ slug: tell-hn-8
 name: Bill C-22
 builder: slopinthebag
 category: ''
-summary_zh: 2026年12月，加拿大通过 Bill C-22，讨论称该法案削弱隐私保护并引发企业外迁担忧。若属实，这将提高在加拿大部署 AI 应用的数据合规成本，并可能影响企业采用与交付安排；企业外迁规模尚无材料支持，属推断。
+summary_zh: 加拿大通过 Bill C-22 后，有企业表示将迁出，讨论者称该法案削弱隐私保护。若企业确实因数据合规而迁移，AI 应用的数据处理与部署地点将面临更高合规成本，但材料未给出具体企业或迁移规模，影响仅为推断。
 inspiration: ''
-summary_en: In December 2026, Canada passed Bill C-22, which discussion describes as weakening privacy
-  protections and raising concerns about companies leaving. If accurate, this would raise data-compliance
-  costs for deploying AI applications in Canada and could affect enterprise adoption and delivery arrangements;
-  the scale of company departures is not supported by the material and is an inference.
+summary_en: After Canada passed Bill C-22, some companies said they would leave, with commenters describing
+  the law as weakening privacy protections. If firms do relocate over data compliance, AI applications
+  would face higher compliance costs for data processing and deployment location, but the material names
+  no specific companies or scale of migration, so this impact is inferred.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -24,7 +24,7 @@ canonical_url: https://news.ycombinator.com/item?id=50927980
 summary: Canada just passed privacy-destroying Bill C-22, companies are leaving
 first_seen: '2026-12-17T02:25:42Z'
 last_seen: '2026-12-18T01:30:15Z'
-status: pending_filter
+status: market_context
 sources:
 - hackernews
 sightings:
