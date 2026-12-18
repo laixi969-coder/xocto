@@ -139,3 +139,54 @@
     letting the user change their mind mid-task, grab the mouse to pause, or have the agent only point
     at something lowers the cost of mistakes, so users who avoid maintaining scripts but face frequent
     interface work would pick it for ad-hoc cross-app tasks.'
+- id: req-full-freefall-2026-12-18
+  project_slug: freefall
+  level: full
+  reviewed_at: '2026-12-18T02:04:16Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决跨应用重复点击与界面导航的负担：用户语音下达指令，代理读屏并点击、输入、滚动，替代手动逐步操作。此为工作流结构推理，公开材料未给出用户抱怨或采用记录，具体支持的应用范围与交付稳定性仍缺证据。
+    evidence_ids:
+    - ev-f407a730e3bb99d1
+    - ev-e39f154c872c1968
+  - gate: consensus
+    status: insufficient
+    reason: 官网与仓库仅说明产品定位与能力，未提供用户评价、采用案例或持续使用数据；公开关注度不能证明用户已将其留在工作流中，强场景是否形成尚无证据。
+    evidence_ids:
+    - ev-f407a730e3bb99d1
+    - ev-e39f154c872c1968
+  - gate: model
+    status: insufficient
+    reason: 官网写明产品免费且开源，未披露定价、付费路径或买方；模型调用成本由谁承担、是否面向 to B 或 to C 收费均无公开依据，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-7aec1604ac3bff97
+    - ev-12b3b6c350d07a1c
+  - gate: truth
+    status: insufficient
+    reason: 语音加屏幕点击涉及误点击、系统权限与不可逆操作，公开材料未说明人工确认机制、失败回滚或安全边界，承诺能否确定性交付缺少依据。
+    evidence_ids:
+    - ev-f407a730e3bb99d1
+    - ev-e39f154c872c1968
+  next_validation: 收集 freefall 仓库的 issue 与 discussion，核验用户报告的实际跨应用操作场景、误点击频率及人工确认与权限边界机制。
+  market: ''
+  job: macOS 用户在需要跨应用完成操作时（例如在多个窗口间搬运信息、按固定路径点选菜单），用语音下达指令，让代理读取屏幕内容并执行点击、输入和滚动，从而完成原本需要自己逐步手动点击的任务。
+  job_en: macOS users who need to complete a task across apps (e.g. moving information between windows
+    or following a fixed menu path) speak a command so an agent can read the screen and click, type and
+    scroll, finishing work they would otherwise do by hand step by step.
+  pain: 公开材料只说明产品能读屏并点击、输入、滚动，未给出用户抱怨；从工作流结构推断，痛点是跨应用重复点击与界面导航耗时、易错，用户需在多个窗口间切换并记住操作路径，且这类界面操作无法被现有脚本覆盖。
+  pain_en: Public material only states the product reads the screen and clicks, types and scrolls, with
+    no user complaints cited; by workflow inference the pain is that repeated cross-app clicking and interface
+    navigation are slow and error-prone, forcing window switching and memorized paths that existing scripts
+    do not cover.
+  current_alternative: 手动逐步点击操作界面，或使用脚本、快捷键与现有自动化工具逐条配置流程；公开材料未提供用户实际采用的替代行为记录。
+  current_alternative_en: Manual step-by-step clicking, or scripts, shortcuts and existing automation
+    tools configured flow by flow; public material contains no record of users' actual substitute behavior.
+  usage_reason: 推断：相较手动点击或预先编写脚本，freefall 通过语音指令直接读取屏幕并执行点击、输入与滚动，省去逐条配置流程和手动导航这两步负担；因此需要频繁处理界面操作、又不愿维护脚本的
+    macOS 用户会在临时性跨应用任务中选择它。
+  usage_reason_en: 'Inference: compared with manual clicking or pre-written scripts, freefall reads the
+    screen and clicks, types and scrolls directly from a voice command, removing the steps of configuring
+    a flow and navigating by hand; macOS users who handle frequent interface operations without maintaining
+    scripts would choose it for ad-hoc cross-app tasks.'

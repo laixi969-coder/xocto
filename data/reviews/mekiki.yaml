@@ -215,3 +215,54 @@
     hash and release-record comparison automatically before the pull and returns a report, removing the
     per-package manual check; developers would pick it when an agent selects packages and the names are
     model-generated.'
+- id: req-full-mekiki-2026-12-18
+  project_slug: mekiki
+  level: full
+  reviewed_at: '2026-12-18T02:05:56Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 agent 工作流引入 OSS 依赖前确认包名未被仿冒的需求，痛点是不核验即拉取可能引入恶意或错误依赖；公开仓库说明其以 MCP/CLI 接收包名、检索注册表并比对源码哈希与发布记录后输出报告，交付闭环可确定。此为工作流结构推理，公开材料未量化发生频率与不采用代价。
+    evidence_ids:
+    - ev-100bd58fb796fed9
+    - ev-492efff282b5765a
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库收藏数从 136 升至 146，说明英文生态有持续关注，但收藏与关注不能证明目标用户已将其留在工作流或持续采用；中文生态覆盖检索未发现相关公开资料，场景共识仍缺用户反馈或部署记录。
+    evidence_ids:
+    - ev-100bd58fb796fed9
+    - ev-492efff282b5765a
+    - ev-338ca156dece46a7
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或采购路径；按产品形态推断可能来自使用 agent 工作流的开发团队或企业安全预算，但这是判断而非已验证事实，缺少可核对的收费或采购证据。
+    evidence_ids:
+    - ev-100bd58fb796fed9
+  - gate: truth
+    status: insufficient
+    reason: 产品声明为只读核验并输出报告，人工决策边界清晰，但公开材料未提供可复现的核验结果、误报漏报情况或部署文档，承诺能否稳定交付尚缺公开证据。
+    evidence_ids:
+    - ev-100bd58fb796fed9
+    - ev-4eef9aaaef07aa3a
+  next_validation: 追踪 mekiki 仓库的 issue、discussion 与 README 部署文档，确认是否有团队在 agent 工作流中实际部署并替代了人工核对流程。
+  market: ''
+  job: AI 工程师或全栈开发者在 agent 工作流中准备引入一个 OSS 依赖前，把候选包名交给 mekiki，检索注册表并比对源码哈希与发布记录，拿到核验报告后再决定是否拉取。
+  job_en: An AI engineer or full-stack developer about to pull an OSS dependency inside an agent workflow
+    submits the candidate package name to mekiki, which queries the registry and compares source hashes
+    and release records, returning a verification report before the pull decision.
+  pain: 公开材料显示产品定位为 anti-slopsquatting 核验，即 agent 生成的包名可能被仿冒或根本不存在，直接拉取会引入恶意或错误依赖；但公开证据未给出该风险的发生频率与不采用的具体代价，痛点强度属结构推理。
+  pain_en: 'Public materials position the product as anti-slopsquatting verification: agent-generated
+    package names may be typosquatted or nonexistent, so pulling directly can introduce malicious or wrong
+    dependencies. Public evidence does not quantify frequency or cost of not solving it; pain intensity
+    is a structural inference.'
+  current_alternative: 公开材料未说明现有替代流程；按工作流结构推断，用户目前依赖人工在注册表页面核对包名、发布者与下载量，或直接信任 agent 输出并执行安装。
+  current_alternative_en: Public materials do not describe the current alternative; by workflow inference,
+    users today manually check registry pages for name, publisher and download counts, or simply trust
+    agent output and install directly.
+  usage_reason: 推断：相较人工逐页核对或直接信任 agent 输出，mekiki 以 MCP 服务器和 CLI 形式在拉取前自动检索注册表并比对源码哈希与发布记录，把核对动作前移到依赖引入环节，减少人工查证步骤；公开材料尚无用户反馈证实这一选择。
+  usage_reason_en: 'Inference: versus manual page-by-page checks or trusting agent output, mekiki as an
+    MCP server and CLI automatically queries the registry and compares source hashes and release records
+    before the pull, moving verification ahead of dependency introduction and cutting manual lookup steps;
+    no public user feedback yet confirms this choice.'

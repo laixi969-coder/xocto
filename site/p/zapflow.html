@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-17</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-18</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未描述用户现有做法；结构上推断旧流程是直接在 WhatsApp 聊天里人工回复、用纸笔或表格记订单、单独发 Pix 收款码并口头约时间，或使用需订阅的云端 CRM。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未说明现有替代；从产品定位推断，目标用户目前主要靠 WhatsApp 聊天记录、手工备注或表格管理客户与订单，收款依赖 Pix 转账后人工核对。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势：拉美小商户的客户触点已全面迁移到 WhatsApp，但接待、跟单、收款、AI 回复仍是四件套手工串，没人把这条链自动化。切入：从巴西独立商户的 WhatsApp 群聊场景进入，按&#34;被自动接待并推进到收款的客户&#34;计次收费，避开与 HubSpot 正面竞争；下一步核验是否出现付费托管或按量计费模式。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较纯聊天加表格的旧做法，AI 代理先接住重复咨询并分流，Kanban 把每个客户固定在销售阶段，Pix 与日程在同一界面完成，减少店主逐条翻聊天记录、手工抄单和另开收款工具的步骤；数据留在自有电脑或 VPS 对在意隐私的小商户是额外选择理由。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 Zapflow 仓库的 README 部署文档与 issue/discussion，确认是否有商户实际部署、替代了哪套旧流程，以及 AI 代理与 Pix 收款的交付边界。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较在聊天记录和表格间手工搬运信息，Zapflow 把 AI 代理接待、Kanban 阶段推进、Pix 收款和日程放在同一界面，减少重复回复和手工对账步骤；需要本地或 VPS 部署、重视数据不出门的巴西小商户会在咨询量大、跟单易漏时选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 Zapflow 仓库的 issue、discussion 与部署文档，确认是否有巴西小商户公开报告实际部署、替代的旧流程及 AI 接待与 Pix 对账的运行结果。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>巴西小商户和家庭作坊在 WhatsApp 里接待询价客户、推进订单、收 Pix 款并安排日程，需要把散落在聊天里的客户与订单变成可跟进的销售漏斗。</p>
-      <p>公开材料只说明产品把接待、Kanban 漏斗、Pix 与日程合并到同一界面；据此推断，痛点在于聊天记录无法沉淀为销售阶段、重复咨询占用店主时间、收款与排期分散在不同工具中，漏跟单会直接丢单。</p>
+      <p>巴西小商户或家庭作坊的店主在 WhatsApp 上接待客户咨询、推进订单、收取 Pix 款项并安排日程时，需要把分散在聊天记录里的客户、订单和收款状态整理成可跟进的销售流程。</p>
+      <p>公开材料只说明产品把 WhatsApp 变成 CRM，未直接给出用户抱怨；从工作流结构推断，小商户在单一聊天窗口里同时处理咨询、报价、收款和排期，容易漏掉待跟进客户、重复回答相同问题，且收款与订单状态难以对账。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决小商户在 WhatsApp 里接单、跟单、收款与排期的需求，痛点在于聊天无法沉淀为销售阶段、重复咨询占时、收款排期分散；公开说明给出输入—动作—交付闭环，属工作流结构推理，尚无用户痛点原话。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较纯聊天加表格的旧做法，AI 代理先接住重复咨询并分流，Kanban 把每个客户固定在销售阶段，Pix 与日程在同一界面完成，减少店主逐条翻聊天记录、手工抄单和另开收款工具的步骤；数据留在自有电脑或 VPS 对在意隐私的小商户是额外选择理由。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 Zapflow 仓库的 README 部署文档与 issue/discussion，确认是否有商户实际部署、替代了哪套旧流程，以及 AI 代理与 Pix 收款的交付边界。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决巴西小商户在 WhatsApp 里接咨询、推单、收 Pix 款时信息分散、跟进易漏、收款难对账的需求；公开说明显示产品把接待、Kanban、Pix、日程和 AI 代理合入本地部署 CRM，交付闭环可确定。这是工作流结构推理，尚无用户抱怨或案例直接佐证痛点强度。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较在聊天记录和表格间手工搬运信息，Zapflow 把 AI 代理接待、Kanban 阶段推进、Pix 收款和日程放在同一界面，减少重复回复和手工对账步骤；需要本地或 VPS 部署、重视数据不出门的巴西小商户会在咨询量大、跟单易漏时选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 Zapflow 仓库的 issue、discussion 与部署文档，确认是否有巴西小商户公开报告实际部署、替代的旧流程及 AI 接待与 Pix 对账的运行结果。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,37 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决小商户在 WhatsApp 里接单、跟单、收款与排期的需求，痛点在于聊天无法沉淀为销售阶段、重复咨询占时、收款排期分散；公开说明给出输入—动作—交付闭环，属工作流结构推理，尚无用户痛点原话。</p>
+          <p>它解决巴西小商户在 WhatsApp 里接咨询、推单、收 Pix 款时信息分散、跟进易漏、收款难对账的需求；公开说明显示产品把接待、Kanban、Pix、日程和 AI 代理合入本地部署 CRM，交付闭环可确定。这是工作流结构推理，尚无用户抱怨或案例直接佐证痛点强度。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/matheusmongarde/zapflow" target="_blank" rel="noopener">Zapflow · 2026-12-02 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库星标从 506 升至 548，说明开发者社区持续关注，但星标属关注度而非目标商户的采用或留存；缺少 issue、discussion 或部署案例说明谁在何种场景实际使用。</p>
+          <p>仓库星标从 529 增至 550，说明开发者社区持续关注；但星标只反映关注度，不能证明巴西小商户实际部署、持续使用或形成强场景共识，公开材料缺少部署案例与用户反馈。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/matheusmongarde/zapflow" target="_blank" rel="noopener">Zapflow · 2026-12-02 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>项目免费开源，公开材料未给出定价、付费主体或单位经济；可能的付费方是自托管小商户或提供部署服务的第三方，这是判断而非已验证事实，AI 代理调用 Claude、GPT、Gemini 的模型成本归属亦未说明。</p>
+          <p>项目标注免费开源，未披露定价、付费主体或单位经济；可能的付费方是自部署小商户或托管服务商，但这是判断而非已验证事实，公开材料没有收入或采购路径。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料只有一句产品描述，缺少部署文档、可复现实测与 issue 记录，无法核对 AI 代理分流准确率、Pix 收款与日程交付是否稳定，以及人工接管与安全边界如何设定。</p>
+          <p>公开说明承诺 AI 代理接待、Pix 收款与日程合并交付，但缺少部署文档、issue 或可复现实测来确认 WhatsApp 接入稳定性、AI 回复准确率及人工接管边界，交付确定性尚未核验。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/matheusmongarde/zapflow" target="_blank" rel="noopener">Zapflow · 2026-12-02 ↗</a>
+          </div>
         </article>
       </div>
     </details>
@@ -157,7 +166,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-17。未发现仅限该覆盖范围。 · 2026-12-17</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-18。未发现仅限该覆盖范围。 · 2026-12-18</p>
       </div>
     </div>
   </section>
@@ -226,7 +235,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%95%86%E4%B8%9A">
-        AI + 商业 共 717 个 →
+        AI + 商业 共 730 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +327,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3941 个案例 · 178 份生意判断</span>
+    <span>4031 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-18</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

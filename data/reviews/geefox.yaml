@@ -171,3 +171,57 @@
     reducing manual selector authoring and maintenance; users facing frequently changing target sites
     without dedicated developer support are more likely to choose it. This causal link is structural reasoning,
     not confirmed by user feedback or cases.'
+- id: req-full-geefox-2026-12-18
+  project_slug: geefox
+  level: full
+  reviewed_at: '2026-12-18T02:04:21Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是从网页批量取结构化字段与页面回归检查的需求，痛点是手写 Selenium/Scrapy 门槛高、改版后选择器失效需反复人工修复；产品以自然语言生成并自动修复可视化流程，交付结构化数据与可重复脚本，闭环可确定。此为工作流结构推理，公开材料尚无用户口述的代价与频率。
+    evidence_ids:
+    - ev-68c2c0f65d2617c6
+    - ev-35642ea55a0bf5ae
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库 star 数从 278 增至 345，说明社区关注度在上升，但 star 只反映关注规模，不能证明目标用户持续使用或形成强场景共识；缺少 issue、discussion
+      或用户反馈说明谁在何种场景采用。
+    evidence_ids:
+    - ev-68c2c0f65d2617c6
+    - ev-35642ea55a0bf5ae
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价页、付费主体或单位经济，无法判断钱来自 to C 订阅、to B 授权还是 to VC；这是商业证据缺口，不反推需求不存在。
+    evidence_ids:
+    - ev-35642ea55a0bf5ae
+  - gate: truth
+    status: insufficient
+    reason: 产品承诺一句话生成并自动修复爬虫流程，但公开材料缺少可复现的交付结果、站点改版后的修复成功率与人工/安全边界说明，交付确定性尚未核验。
+    evidence_ids:
+    - ev-68c2c0f65d2617c6
+  next_validation: 追踪 GeeFox 仓库的 issue、discussion 与发布说明，确认是否有用户报告站点改版后自动修复选择器的实际结果与部署场景。
+  market: ''
+  job: 数据分析师、QA 测试工程师或轻技术开发者在需要从目标网页批量采集结构化字段、或对页面做自动化回归检查时，用一句自然语言描述页面与字段，让 AI Agent 生成可视化抓取流程，并在站点改版后修复失效选择器、迭代工作流，最终拿到结构化数据和可重复执行的脚本。
+  job_en: A data analyst, QA engineer, or lightly technical developer who needs to batch-extract structured
+    fields from target web pages or run automated page regression checks describes the page and fields
+    in one natural-language prompt, lets the AI agent generate a visual scraping workflow, and after a
+    site redesign has broken selectors repaired and the workflow iterated, ending with structured data
+    and a re-runnable script.
+  pain: 公开材料显示的核心痛点是手写 Selenium/Scrapy 代码门槛高，且站点改版后选择器失效需要反复人工排查修复；这是从产品说明与工作流结构推出的痛点，公开材料尚未给出用户口述的代价或频率数据。
+  pain_en: The pain stated in public materials is the high barrier of hand-writing Selenium/Scrapy code
+    and the repeated manual debugging needed when selectors break after a site redesign; this is inferred
+    from the product description and workflow structure, and public materials do not yet give user-reported
+    cost or frequency data.
+  current_alternative: 公开材料未直接描述用户现状，但产品定位指向的旧做法是手写 Selenium/Scrapy 脚本、使用可视化爬虫工具或浏览器插件抓取，并在改版后人工修复选择器；这是结构推理，不是已核验的用户行为记录。
+  current_alternative_en: Public materials do not directly describe current user behavior, but the product
+    positioning points to hand-written Selenium/Scrapy scripts, visual scraper tools or browser extensions,
+    plus manual selector repair after redesigns; this is structural inference, not a verified record of
+    user behavior.
+  usage_reason: 推断：相较手写脚本或插件抓取，GeeFox 用自然语言直接生成可视化流程，并在站点改版后自动修复失效选择器，减少了从零编写选择器与改版后逐条排查这两步负担；因此需要频繁采集或回归检查、又不想维护代码的轻技术用户会在页面结构多变时选择它。
+  usage_reason_en: 'Inference: compared with hand-written scripts or extension-based scraping, GeeFox
+    generates a visual workflow directly from natural language and automatically repairs broken selectors
+    after a redesign, removing the steps of writing selectors from scratch and manually tracing each break;
+    lightly technical users who scrape or regression-check frequently and do not want to maintain code
+    would choose it when page structures change often.'

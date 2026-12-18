@@ -121,3 +121,46 @@
   usage_reason: 公开材料未说明用户相较原有做法为什么会选择它；仅凭功能描述无法判断它减少了哪一步负担或改善了哪项可核对结果。
   usage_reason_en: Public materials do not explain why users would choose it over their existing approach;
     feature descriptions alone cannot show which step it removes or which outcome it improves.
+- id: req-full-steam-showcase-studio-2026-12-18
+  project_slug: steam-showcase-studio
+  level: full
+  reviewed_at: '2026-12-18T02:08:09Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它解决的是 Steam 玩家制作资料展示图的个性化需求，但公开证据仅涉及 Steam 商店与移动应用，未提供用户痛点、替代行为或不采用代价；展示图属于可选装饰，缺少刚性证据，存在自嗨拼凑风险。
+    evidence_ids:
+    - ev-d727487bcd6eeaf7
+    - ev-5a5047b3f202414c
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪项目官网或代码仓库的 issue、discussion 与发布说明，确认是否有 Steam 玩家实际使用该工具制作展示图并替代旧流程的公开记录。
+  market: ''
+  job: Steam 玩家在想要个性化自己资料页时，处理动漫风格素材并制作可嵌入 Steam 资料的展示图，同时可能希望外部 AI Agent 能调用该工具生成展示内容。
+  job_en: Steam players who want to personalize their profile page process anime-style assets to produce
+    showcase images embeddable in Steam profiles, and may want external AI agents to invoke the tool to
+    generate showcase content.
+  pain: 公开材料未提供任何用户痛点证据；仅从产品能力推断，用户可能面临手动抠图、排版和适配 Steam 展示位尺寸的麻烦，但材料未说明该麻烦的频率、不解决的后果或用户已采取的替代行为。
+  pain_en: Public materials provide no user pain evidence; inferred from product capability only, users
+    may face manual cutout, layout, and Steam showcase size adaptation friction, but the materials do
+    not state frequency, consequences of leaving it unsolved, or existing user workarounds.
+  current_alternative: 公开材料未说明用户目前如何完成 Steam 资料展示图制作；证据中的 Steam 移动应用和 Steam 商店页面仅涉及购买游戏、新闻和账户保护，与展示图制作无关。
+  current_alternative_en: Public materials do not describe how users currently produce Steam profile showcase
+    images; the cited Steam mobile app and store pages only cover game purchasing, news, and account protection,
+    unrelated to showcase image creation.
+  usage_reason: 推断：相较手动用图像编辑软件抠图和排版，该工具通过本地网页工作台和 AI 动漫角色抠图减少手动处理步骤，并直接产出可嵌入 Steam 的展示图；但公开材料没有用户反馈或案例支持这一选择理由。
+  usage_reason_en: 'Inference: compared with manual cutout and layout in image editors, the tool reduces
+    manual steps via a local web workbench and AI anime cutout, directly producing embeddable Steam showcase
+    images; however, no public user feedback or cases support this choice rationale.'

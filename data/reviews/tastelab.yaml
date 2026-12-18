@@ -88,3 +88,52 @@
     server usable by both humans and AI coding agents, letting teams calibrate preferences before agents
     edit interfaces and reducing page-by-page rework; product teams with design systems would choose it
     when agents frequently modify interfaces.'
+- id: req-full-tastelab-2026-12-18
+  project_slug: tastelab
+  level: full
+  reviewed_at: '2026-12-18T02:08:31Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 AI 编码代理改界面时设计与文案偏离团队规范、需反复返工的问题；仓库简介明确面向人类与代理的校准服务器，工作流结构成立，但具体校准动作与交付物仍待核验。
+    evidence_ids:
+    - ev-6e8670b82afa9e41
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 359 增至 467，说明开发者关注度上升，但星标只属关注度证据，没有团队采用、持续使用或用户反馈的公开材料。
+    evidence_ids:
+    - ev-6e8670b82afa9e41
+    - ev-250abda0ad3a0684
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未披露定价或收费方式；可能的付费方是使用设计系统的产品团队或设计工具厂商，这是推断而非已验证事实。
+    evidence_ids:
+    - ev-6e8670b82afa9e41
+  - gate: truth
+    status: insufficient
+    reason: 材料仅有仓库简介与星标，尚不能确认校准结果是否可复现、代理能否稳定读取，以及人工确认边界与安全约束。
+    evidence_ids:
+    - ev-6e8670b82afa9e41
+    - ev-250abda0ad3a0684
+  next_validation: 追踪 tastelab 仓库的 README、部署文档与 issue/discussion，确认校准流程、代理接入方式及是否有团队实际使用案例。
+  market: ''
+  job: 产品设计师或前端工程师在让 AI 编码代理修改界面时，打开 tastelab 这个交互式校准服务器，对设计、动效和 UI 文案逐项校准，再把校准结果交给人类或代理使用，避免代理产出与团队风格不一致的页面。
+  job_en: Product designers or frontend engineers, when an AI coding agent modifies an interface, open
+    the tastelab interactive calibration server to calibrate design, motion, and UI copy, then hand the
+    calibrated result to humans or the agent so pages do not diverge from team style.
+  pain: 公开仓库简介表明 tastelab 面向“人类与 AI 编码代理”的设计、动效和 UI 文案校准；由此推断，代理能改代码但难以稳定遵循团队设计系统、动效规范和文案语气，设计师与工程师需反复返工或手工修正。这是工作流结构推理，尚无用户抱怨或客户案例佐证。
+  pain_en: The public repo description positions tastelab as design, motion, and UI copy calibration for
+    humans and AI coding agents; by inference, agents can edit code but struggle to follow team design
+    systems, motion standards, and copy tone, forcing designers and engineers into rework or manual fixes.
+    This is workflow-structure reasoning, not user-reported pain.
+  current_alternative: 团队通常靠设计规范文档、组件库、截图对比和人工代码审查约束代理输出，缺少一个人类与代理都能读取的交互式校准环节。
+  current_alternative_en: Teams typically rely on design-system docs, component libraries, screenshot
+    comparison, and manual code review to constrain agent output, lacking an interactive calibration step
+    readable by both humans and agents.
+  usage_reason: 推断：相较把规范写在文档里再由人逐页审查，tastelab 把设计、动效和文案偏好做成人类与代理都能调用的交互式校准服务器，让团队在代理改界面前先确定偏好，减少事后逐页返工；有设计系统的产品团队在代理频繁改界面时会选择它。
+  usage_reason_en: 'Inference: instead of writing specs in docs and reviewing page by page, tastelab turns
+    design, motion, and copy preferences into an interactive calibration server both humans and agents
+    can call, letting teams settle preferences before agents edit interfaces and cutting page-by-page
+    rework; product teams with design systems would choose it when agents frequently modify interfaces.'

@@ -42,3 +42,43 @@
     agent chains modeling, tuning, and evaluation into one task delivery, reducing repeated code writing
     and debugging during approach exploration, so data teams without dedicated modeling staff would choose
     it for quick validation; actual delivery quality is not yet verified.'
+- id: req-full-impulselabs-2026-12-18
+  project_slug: impulselabs
+  level: full
+  reviewed_at: '2026-12-18T02:04:56Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决数据团队快速验证建模方案的任务，但公开证据只有一句 MLE-bench 榜单宣称，未说明输入、步骤、交付物与人工复核，痛点与旧替代均无材料支撑，无法确认需求刚性。
+    evidence_ids:
+    - ev-3a94a77f1689b4af
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 MLE-bench 官方榜单快照或 Impulse Labs 官网/仓库公开的评测记录与产品说明，核对排名、任务范围、输入输出与运行成本。
+  market: ''
+  job: 数据团队在需要快速验证建模方案时，把表格数据与任务说明交给机器学习工程师代理，要求产出可运行的模型代码和评估结果。
+  job_en: Data teams validating modeling approaches quickly hand tabular data and task instructions to
+    an ML engineer agent to produce runnable model code and evaluation results.
+  pain: 公开材料未提供任何用户痛点证据：没有用户反馈、客户案例或工作流描述说明建模方案探索中的具体负担。候选摘要仅称代理在 MLE-bench 上完成建模任务，未说明输入、步骤与交付，痛点只能停留在假设层面。
+  pain_en: 'No public evidence of user pain is provided: there is no user feedback, customer case, or
+    workflow description of the burden in modeling exploration. The summary only claims the agent completes
+    MLE-bench tasks without stating inputs, steps, or deliverables, so the pain remains hypothetical.'
+  current_alternative: 公开材料未记录任何现有替代方式；无法确认用户当前是手工编写模型代码、使用通用编程助手，还是依赖其他 AutoML 工具。
+  current_alternative_en: No current alternative is documented in the public material; it is unknown whether
+    users write model code by hand, use general coding assistants, or rely on other AutoML tools.
+  usage_reason: 无法说明用户为何会选择它：材料未披露代理的具体动作、交付物形态或与旧做法的差异，仅有一句榜单宣称，不足以构成选择理由。
+  usage_reason_en: 'No reason for adoption can be stated: the material discloses no concrete agent actions,
+    deliverable form, or difference from existing practice, only a single benchmark claim, which is insufficient
+    as a selection rationale.'

@@ -40,3 +40,47 @@
   usage_reason_en: 'Inference: compared with manual proofreading, Math 3.0 writes textbook content directly
     in Lean-checkable form, removing the step where readers transcribe and rewrite proofs, so teachers
     and self-learners who need verifiable material would choose it.'
+- id: req-full-math-30-2026-12-18
+  project_slug: math-30
+  level: full
+  reviewed_at: '2026-12-18T02:05:48Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决教材证明难以机器核验的痛点，但公开证据只有 Math is Fun、Khan Academy 等 K-12 数学学习网站，与形式化教材任务无关；产品本身无页面、无文档、无用户反馈，无法确认交付物与刚性，存在自嗨拼凑风险。
+    evidence_ids:
+    - ev-7c776c000a601b86
+    - ev-f1b156368ba4c9f5
+    - ev-24e28839d7f38be6
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Math 3.0 的公开仓库或文档，确认 Lean 版本、章节覆盖范围与是否提供可复现的检查命令。
+  market: ''
+  job: 数学教师或自学者在准备形式化数学教材时，把定理与证明写成 Lean 可检查的代码，并据此核对证明是否成立。
+  job_en: Math teachers or self-learners preparing formalized math textbooks write theorems and proofs
+    as Lean-checkable code and use it to verify whether each proof holds.
+  pain: 公开材料未提供任何关于 Math 3.0 的用户痛点证据；只能从任务结构推断，传统教材证明靠人工审读，错误难以及时发现，读者也难以确认每一步是否成立。
+  pain_en: Public material provides no user pain evidence for Math 3.0; only inferred from task structure,
+    proofs in conventional textbooks are reviewed by hand, errors are hard to catch early, and readers
+    cannot easily confirm each step holds.
+  current_alternative: 纸质或 PDF 教材配合人工校对，或读者自行把证明搬进 Lean 等证明助手重写；所引证据仅为 K-12 数学学习网站，并非形式化教材的替代做法。
+  current_alternative_en: Paper or PDF textbooks with manual proofreading, or readers rewriting proofs
+    themselves in a proof assistant such as Lean; the cited evidence is only K-12 math learning sites,
+    not alternatives for formalized textbooks.
+  usage_reason: 推断：相较人工校对，把教材内容直接写成 Lean 可检查形式可省去读者自行搬运和重写证明的一步，因此需要可核验教材的教师与自学者可能选用；但公开材料未说明产品实际交付形态，该理由仅为结构推断。
+  usage_reason_en: 'Inference: compared with manual proofreading, writing textbook content directly in
+    Lean-checkable form removes the step where readers transcribe and rewrite proofs, so teachers and
+    self-learners needing verifiable material might choose it; but public material does not describe the
+    actual deliverable, so this is structural inference only.'

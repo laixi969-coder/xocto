@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-17</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-18</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>当前替代是人工在 npm/PyPI 等注册表页面核对包名、下载量与仓库链接，或依赖 lockfile 与既有 SCA 工具；这些步骤在 agent 自动拉取依赖的循环里往往被跳过。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未说明现有替代流程；按工作流结构推断，用户目前依赖人工在注册表页面核对包名、发布者与下载量，或直接信任 agent 输出并执行安装。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势：agent 生态爆发后，依赖供应链安全从边缘问题变成阻塞项，类似 npm audit 但面向 MCP 技能层。切入：面向中小团队和独立开发者，把 OSS 依赖审计嵌入 CI/CD 管道，按审计次数或团队席位收费，而非卖工具本身。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较人工翻注册表，mekiki 以 MCP/CLI 形式在拉取前自动完成注册表检索与哈希、发布记录比对并输出报告，省去开发者逐个包手工核对这一步，因此会在 agent 自主选包、包名由模型生成的情况下被选用。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 mekiki 仓库的 issue、discussion 与 README 部署文档，确认是否有团队在 agent 依赖引入流程中实际接入并报告核验结果。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较人工逐页核对或直接信任 agent 输出，mekiki 以 MCP 服务器和 CLI 形式在拉取前自动检索注册表并比对源码哈希与发布记录，把核对动作前移到依赖引入环节，减少人工查证步骤；公开材料尚无用户反馈证实这一选择。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 mekiki 仓库的 issue、discussion 与 README 部署文档，确认是否有团队在 agent 工作流中实际部署并替代了人工核对流程。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>AI 工程师或全栈开发者在 agent 工作流中准备引入一个 OSS 依赖前，把待安装的包名交给 mekiki，检索注册表并比对源码哈希与发布记录，得到核验报告后再决定是否拉取。</p>
-      <p>agent 生成的包名可能并不存在或与真实包仅差一两个字符，直接安装会拉入仿冒包（slopsquatting），后果是供应链投毒与凭据泄露；公开材料只给出产品说明，痛点强度属工作流结构推理。</p>
+      <p>AI 工程师或全栈开发者在 agent 工作流中准备引入一个 OSS 依赖前，把候选包名交给 mekiki，检索注册表并比对源码哈希与发布记录，拿到核验报告后再决定是否拉取。</p>
+      <p>公开材料显示产品定位为 anti-slopsquatting 核验，即 agent 生成的包名可能被仿冒或根本不存在，直接拉取会引入恶意或错误依赖；但公开证据未给出该风险的发生频率与不采用的具体代价，痛点强度属结构推理。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决 agent 自动引入 OSS 依赖时包名可能被仿冒的问题，痛点是不核验即拉取会带来供应链投毒；公开说明给出输入包名、检索注册表、比对哈希与发布记录、输出报告的闭环，属工作流结构推理，尚无用户反馈佐证强度。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较人工翻注册表，mekiki 以 MCP/CLI 形式在拉取前自动完成注册表检索与哈希、发布记录比对并输出报告，省去开发者逐个包手工核对这一步，因此会在 agent 自主选包、包名由模型生成的情况下被选用。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 mekiki 仓库的 issue、discussion 与 README 部署文档，确认是否有团队在 agent 依赖引入流程中实际接入并报告核验结果。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决 agent 工作流引入 OSS 依赖前确认包名未被仿冒的需求，痛点是不核验即拉取可能引入恶意或错误依赖；公开仓库说明其以 MCP/CLI 接收包名、检索注册表并比对源码哈希与发布记录后输出报告，交付闭环可确定。此为工作流结构推理，公开材料未量化发生频率与不采用代价。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较人工逐页核对或直接信任 agent 输出，mekiki 以 MCP 服务器和 CLI 形式在拉取前自动检索注册表并比对源码哈希与发布记录，把核对动作前移到依赖引入环节，减少人工查证步骤；公开材料尚无用户反馈证实这一选择。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 mekiki 仓库的 issue、discussion 与 README 部署文档，确认是否有团队在 agent 工作流中实际部署并替代了人工核对流程。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,34 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决 agent 自动引入 OSS 依赖时包名可能被仿冒的问题，痛点是不核验即拉取会带来供应链投毒；公开说明给出输入包名、检索注册表、比对哈希与发布记录、输出报告的闭环，属工作流结构推理，尚无用户反馈佐证强度。</p>
+          <p>它解决 agent 工作流引入 OSS 依赖前确认包名未被仿冒的需求，痛点是不核验即拉取可能引入恶意或错误依赖；公开仓库说明其以 MCP/CLI 接收包名、检索注册表并比对源码哈希与发布记录后输出报告，交付闭环可确定。此为工作流结构推理，公开材料未量化发生频率与不采用代价。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/sahenjp/mekiki" target="_blank" rel="noopener">mekiki · 2026-12-05 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库收藏从 129 增至 145 只说明开发者关注度上升，属规模与关注度证据；缺少 issue、discussion 或客户案例说明谁在何种场景实际部署并持续使用。</p>
+          <p>公开仓库收藏数从 136 升至 146，说明英文生态有持续关注，但收藏与关注不能证明目标用户已将其留在工作流或持续采用；中文生态覆盖检索未发现相关公开资料，场景共识仍缺用户反馈或部署记录。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/sahenjp/mekiki" target="_blank" rel="noopener">mekiki · 2026-12-05 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料未披露定价、付费主体或单位经济；作为开源 MCP/CLI，钱可能来自企业安全采购或托管服务，这是判断而非已验证事实，存在仅靠关注度而无付费路径的风险。</p>
+          <p>公开材料未披露定价、付费主体或采购路径；按产品形态推断可能来自使用 agent 工作流的开发团队或企业安全预算，但这是判断而非已验证事实，缺少可核对的收费或采购证据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>产品定位为只读核验并输出报告供用户决定，人工边界清晰；但缺少可复现的公开实测或部署文档证明比对结果稳定、误报可控。</p>
+          <p>产品声明为只读核验并输出报告，人工决策边界清晰，但公开材料未提供可复现的核验结果、误报漏报情况或部署文档，承诺能否稳定交付尚缺公开证据。</p>
         </article>
       </div>
     </details>
@@ -157,7 +163,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-17。未发现仅限该覆盖范围。 · 2026-12-17</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-18。未发现仅限该覆盖范围。 · 2026-12-18</p>
       </div>
     </div>
   </section>
@@ -226,7 +232,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1156 个 →
+        AI + 开发 共 1188 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +324,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3941 个案例 · 178 份生意判断</span>
+    <span>4031 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-18</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

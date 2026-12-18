@@ -40,3 +40,49 @@
   usage_reason_en: 'Inference: a wearable that captures continuously and software that auto-produces notes
     and to-dos removes the post-hoc replay and manual transcription step, so sales and field-service staff
     with frequent verbal work would choose it after each conversation.'
+- id: req-full-pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-a-2026-12-18
+  project_slug: pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-a
+  level: full
+  reviewed_at: '2026-12-18T02:07:07Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决口头沟通后整理纪要与待办的负担，痛点具体且高频；旧做法是手机录音回听或会议转录，随身设备脱离手机采集可减少打断与遗漏，属工作流结构推理。
+    evidence_ids:
+    - ev-6c2c3b14551181bc
+    - ev-9dd5b3996806d899
+  - gate: consensus
+    status: supported
+    reason: 已售 60 万台设备、年化收入约 2 亿美元，软件占收入 30%–40%，说明有真实付费规模；但未披露留存与复购，持续采用仍缺公开证据。
+    evidence_ids:
+    - ev-6c2c3b14551181bc
+  - gate: model
+    status: supported
+    reason: 硬件销售加软件订阅，软件占收入 30%–40%，付费路径清晰；具体订阅价格与续费结构未在公开材料中披露。
+    evidence_ids:
+    - ev-6c2c3b14551181bc
+  - gate: truth
+    status: insufficient
+    reason: 未说明录音隐私处理、人工确认边界与工作自动化 agent 的交付确定性，需看产品文档或实测才能判断承诺能否稳定兑现。
+    evidence_ids:
+    - ev-6c2c3b14551181bc
+    - ev-9dd5b3996806d899
+  next_validation: 收集 Pocket 官方定价页与工作自动化 agent 的产品文档，确认软件订阅价格、录音隐私处理与人工确认边界。
+  market: ''
+  job: 知识工作者在会议、通话或现场沟通时，用随身设备记录口头内容，事后由软件整理成纪要、待办和后续动作，避免遗漏关键承诺。
+  job_en: Knowledge workers record spoken content during meetings, calls or field conversations with a
+    wearable device, then have software turn it into notes, to-dos and follow-up actions without missing
+    key commitments.
+  pain: 口头沟通内容转瞬即逝，手工记笔记会打断交流，事后补记又容易遗漏；手机应用还会被来电、通知和屏幕操作打断。
+  pain_en: Spoken content disappears quickly; manual note-taking interrupts the conversation, reconstructing
+    notes afterward misses commitments, and phone apps are interrupted by calls, notifications and screen
+    taps.
+  current_alternative: 手机录音后人工回听整理，或使用会议转录软件逐场处理，再手工誊写纪要与待办。
+  current_alternative_en: Phone recordings reviewed and summarized by hand, or meeting transcription software
+    used session by session, followed by manual writing of notes and to-dos.
+  usage_reason: 推断：随身设备脱离手机持续采集，软件自动把录音转成纪要与待办，省去事后回听和手工誊写这一步；高频口头沟通的销售与现场服务人员会在每次沟通后选择它。
+  usage_reason_en: 'Inference: a wearable that captures continuously away from the phone, with software
+    auto-producing notes and to-dos, removes the post-hoc replay and manual transcription step; sales
+    and field-service staff with frequent verbal work would choose it after each conversation.'

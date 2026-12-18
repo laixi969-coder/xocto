@@ -861,3 +861,45 @@
     and stitching; developers and writers handling long documents or hard reasoning who need higher output
     quality would choose it in that situation. This is workflow-structural reasoning, not user-feedback
     fact.'
+- id: req-full-claude-by-anthropic-2026-12-18
+  project_slug: claude-by-anthropic
+  level: full
+  reviewed_at: '2026-12-18T02:03:23Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“Anthropic 的对话助手，主攻写代码、长文和复杂推理，靠用得深来收费”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 Anthropic 官网定价页与客户案例页，确认付费档位、买方类型及公开部署结果。
+  market: ''
+  job: 开发者、写作者与研究人员在需要处理长代码库、长文档或复杂推理任务时，把代码、文档或问题交给 Claude，要求它产出可用的代码修改、长文草稿或推理结论。
+  job_en: Developers, writers, and researchers hand code, long documents, or hard problems to Claude when
+    they need usable code changes, long-form drafts, or reasoning conclusions.
+  pain: 公开材料只给出产品定位（写代码、长文、复杂推理），未提供用户抱怨或案例；从任务结构推断，痛点在于长上下文材料人工通读与改写耗时、复杂推理容易出错，且通用助手在长文档与代码上常丢失上下文。
+  pain_en: Public materials give only the product positioning (coding, long writing, hard reasoning) with
+    no user complaints or cases; by task structure, the pain is the time cost of manually reading and
+    rewriting long-context material and the error risk in hard reasoning, where generic assistants often
+    lose context.
+  current_alternative: 公开材料未说明用户当前替代方式；结构上可推断为人工通读改写、通用聊天助手、IDE 内补全工具或搜索引擎检索片段。
+  current_alternative_en: Public materials do not state current alternatives; structurally these would
+    be manual reading and rewriting, general chat assistants, in-IDE completion tools, or search-engine
+    snippets.
+  usage_reason: 推断：相较人工通读或通用助手，Claude 以长上下文窗口直接接收整份代码或文档并一次性给出修改与推理，减少分段粘贴和反复重述背景的步骤；需要处理长材料且要求输出可直接使用的开发者与写作者会在此时选择它。
+  usage_reason_en: 'Inference: versus manual reading or generic assistants, Claude accepts a whole codebase
+    or document in a long context window and returns edits and reasoning in one pass, cutting the steps
+    of chunked pasting and restating background; developers and writers handling long material who need
+    directly usable output would choose it then.'

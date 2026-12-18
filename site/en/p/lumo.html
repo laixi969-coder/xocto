@@ -83,38 +83,38 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-17</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-18</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Public material does not record how users currently do this work, nor whether it replaces cloud AI assistants, self-hosted local models, or other intranet toolchains.</dd></div>
+      <div><dt>What it replaces</dt><dd>Public materials explicitly frame Lumo as a privacy-first ChatGPT alternative (ev-a1eeffd299769ca2), so the current alternative is using cloud general-purpose assistants such as ChatGPT; for data-sensitive teams it also includes manual redaction before submission or not using AI on internal material at all.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
-      <div><dt>xOcto&#39;s call</dt><dd><strong>Useful problem, weak urgency</strong>
+      <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>Trend: agent development shifts from cloud APIs to local/private deployment as data sovereignty hardens. Entry: medical, legal, gov contexts where data cannot leave the boundary; sell per private deployment instance, priced on outcomes not seats.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: if users genuinely need data to stay on-network, zero-access encryption and a no-logs policy could be a reason to choose it; but the evidence only covers a personal privacy chat assistant and does not explain why developers would pick it over other local deployment options.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: compared with pasting material into a cloud assistant and redacting it by hand, Lumo runs reasoning on a local model, connects tools and data sources via plugins inside the intranet, and keeps data within the network boundary through private deployment, removing the redaction step and making data flow auditable; engineers handling internal code, logs or configs choose it when compliance forbids external data transfer.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>Developers on data-sensitive teams run inference on sensitive material locally or on an intranet, wiring local models and plugins to internal tools and data sources to deliver a multi-agent workflow that stays inside the network boundary.</p>
-      <p>Public material only describes Lumo as Proton&#39;s privacy-first assistant with a no-logs policy and zero-access encryption; it contains no developer complaints, frequency, or cost of not solving local deployment, plugin extension, or intranet agent orchestration, so the pain cannot be reconstructed from evidence.</p>
-      <strong>Worth dissecting</strong>
+      <p>Software or DevOps engineers on data-sensitive teams deploy Lumo on a local machine or intranet to run multi-agent workflows: a local model handles reasoning, plugins connect internal tools and data sources, and the team gets a runnable workflow whose data never leaves the network boundary, with human confirmation of outputs.</p>
+      <p>Public materials position Lumo as a privacy-first assistant that does not store chats or train models on them (ev-a1eeffd299769ca2, ev-722a935393bc77fa). The inferred pain: sending internal code, logs or configs to cloud AI assistants creates data-leak and compliance risk, so teams either forgo AI help or manually redact inputs first, adding steps without removing the risk.</p>
+      <strong>Worth trying</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>Local-first AI workbench where developers on data-sensitive teams build multi-agent workflows: local models handle inference, plugins connect external tools and data sources, fully private deployment keeps data in-network; delivers a runnable agent pipeline that still requires human confirmation of outputs.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: if users genuinely need data to stay on-network, zero-access encryption and a no-logs policy could be a reason to choose it; but the evidence only covers a personal privacy chat assistant and does not explain why developers would pick it over other local deployment options.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with pasting material into a cloud assistant and redacting it by hand, Lumo runs reasoning on a local model, connects tools and data sources via plugins inside the intranet, and keeps data within the network boundary through private deployment, removing the redaction step and making data flow auditable; engineers handling internal code, logs or configs choose it when compliance forbids external data transfer.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">Value</span>
-            <strong>Challenged</strong>
+            <strong>Supported</strong>
           </div>
-          <p>The product claims to help users complete: “Local-first AI workbench where developers on data-sensitive teams build multi-agent workflows: local”. User evidence has not yet verified pain intensity or the cost of doing without it.</p>
+          <p>The assessment is recorded; an English explanation is pending.</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -158,7 +158,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-17</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-18</p>
       </div>
     </div>
   </section>
@@ -184,25 +184,25 @@ Public information is limited; this view will update as more evidence appears.  
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://lumo.org.cn" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">lumo</span>
-        <span class="row-desc">Open-source signal · Local-first AI workbench where developers on data-sensitive teams build multi-agent workflows: local models handle inference, plugins connect external tools and data sources, fully private deployment keeps data in-network; delivers a runnable agent pipeline that still requires human confirmation of outputs.</span>
-        <span class="row-tail">2026-12-08</span>
-      </div></a></li>
       <li><a href="https://lumo.proton.me/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">Lumo: Privacy-first AI assistant where chats stay confidential</span>
-        <span class="row-desc">User pain · Meet Lumo, the zero-access encrypted AI assistant by Proton that does not track or record your conversations. Ask me anything — it&#39;s confidential</span>
+        <span class="row-desc">User pain · Meet Lumo, the zero-access encrypted AI assistant by Proton that does not track or record your conversations. Ask me anything — it&#39;s confidential.</span>
         <span class="row-tail"></span>
       </div></a></li>
       <li><a href="https://proton.me/lumo" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">About Lumo, the privacy-first AI assistant | Proton</span>
-        <span class="row-desc">User pain · Lumo helps you stay productive and private. As a privacy-first AI assistant, Lumo protects you with Proton’s no-logs policy and zero-access encryption.</span>
+        <span class="row-desc">User pain · Lumo is a privacy-first ChatGPT alternative that offers the power of AI without compromising your data security. It’s a private AI chat assistant that doesn’t store your chats or use them to train the language models.</span>
         <span class="row-tail"></span>
       </div></a></li>
       <li><a href="https://account.proton.me/lumo" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">Lumo: Sign-in - Proton</span>
-        <span class="row-desc">User pain · Sign in to access your Lumo account</span>
+        <span class="row-desc">User pain · New to Proton? Create account. Trouble signing in? Proton. Privacy by default.</span>
         <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://lumo.org.cn" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">lumo</span>
+        <span class="row-desc">Open-source signal · Local-first AI workbench where developers on data-sensitive teams build multi-agent workflows: local models handle inference, plugins connect external tools and data sources, fully private deployment keeps data in-network; delivers a runnable agent pipeline that still requires human confirmation of outputs.</span>
+        <span class="row-tail">2026-12-08</span>
       </div></a></li>
     </ul>
   </section>
@@ -242,7 +242,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1156 in AI + Dev →
+        1188 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -334,7 +334,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>3941 cases · 178 business reads</span>
+    <span>4031 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-18</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

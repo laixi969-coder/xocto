@@ -116,3 +116,53 @@
   usage_reason_en: 'Inference: instead of switching between apps, Yuanbao puts photo recognition, DeepSeek
     deep reasoning and writing/coding in one mobile entry, removing a jump and copy-paste step, so students
     and office users handling a question or draft on the phone would pick it.'
+- id: req-full-腾讯元宝-deepseek智能新体验-2026-12-18
+  project_slug: 腾讯元宝-deepseek智能新体验
+  level: full
+  reviewed_at: '2026-12-18T02:09:40Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决手机端遇到题目、写作或编程任务时缺少即时解答的需求，痛点是跨工具查找与自行组织提示词的负担；公开定位与月活一亿零四百万的采用事实支持任务真实存在，但痛点强度属工作流结构推理，缺用户抱怨原文。
+    evidence_ids:
+    - ev-cb2bb3d705cd1753
+    - ev-6376a4e3bb916458
+  - gate: consensus
+    status: supported
+    reason: 公开采用数据显示月活约1.0392亿，说明已有大规模用户在使用该入口；但环比下降7.05%，且缺留存、复购与用户评价，无法判断共识是否稳定。
+    evidence_ids:
+    - ev-6376a4e3bb916458
+    - ev-cb2bb3d705cd1753
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或收入路径；作为腾讯系产品，钱可能来自广告、会员订阅或生态导流，但这是判断而非已验证事实，单位经济无法核验。
+    evidence_ids:
+    - ev-cb2bb3d705cd1753
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明拍题答疑与深度思考的准确率、错误纠正机制及人工与安全边界，交付能否稳定发生尚缺可复现证据。
+    evidence_ids:
+    - ev-cb2bb3d705cd1753
+  next_validation: 追踪腾讯元宝官方应用商店页面与版本更新说明，核验其会员定价、拍题答疑准确率说明及安全边界披露。
+  market: ''
+  job: 学生、职场人和开发者在自己手机里遇到一道题、一段要写的文字或一段代码时，把题目照片、文本或代码贴进腾讯元宝，借助接入的 DeepSeek 深度思考能力，一次完成答疑、写作或编程辅助。
+  job_en: Students, office workers and developers who hit a homework problem, a piece of writing or a
+    coding task on their phone paste the photo, text or code into Tencent Yuanbao and use the DeepSeek-powered
+    deep reasoning to get an answer, a draft or coding help in one place.
+  pain: 公开材料只给出产品定位（拍题答疑、P图搜索、深度思考写作编程学习办公助手），未提供用户抱怨或访谈；从任务结构推断，痛点是遇到题目或写作/编程问题时缺少即时、可解释的解答，需要自己翻教材、搜网页或在多个工具间切换，且不解决会拖延学习与工作进度。
+  pain_en: Public materials only give the product positioning (photo-based homework Q&A, image search,
+    deep-reasoning writing, coding, study and office assistant) with no user complaints or interviews;
+    inferred from task structure, the pain is lacking an immediate, explainable answer when facing a problem
+    or a writing/coding task, forcing users to consult textbooks, search the web or switch among tools,
+    and leaving it unsolved delays study and work.
+  current_alternative: 通用搜索引擎、拍照搜题类 App、独立聊天机器人（如直接使用 DeepSeek 或其他大模型网页/App）、以及人工请教老师同学或同事。
+  current_alternative_en: General web search, photo-based homework-help apps, standalone chatbots (using
+    DeepSeek or other LLM web/apps directly), and asking teachers, classmates or colleagues.
+  usage_reason: 推断：相较在搜索引擎、搜题 App 和独立大模型之间来回切换，元宝把拍题、搜索、写作与编程放在同一入口并接入 DeepSeek 深度思考，用户拍下题目或贴入文本即可直接得到解答与草稿，省去跨工具搬运和自行组织提示词的步骤；因此会在手机端临时遇到题目或写作/编程任务时选择它。
+  usage_reason_en: 'Inference: compared with switching among search engines, homework apps and standalone
+    LLMs, Yuanbao puts photo Q&A, search, writing and coding in one entry with DeepSeek deep reasoning,
+    so a user can snap a problem or paste text and get an answer or draft directly, skipping cross-tool
+    copying and prompt crafting; that is why users would pick it for on-the-go homework or writing/coding
+    tasks.'

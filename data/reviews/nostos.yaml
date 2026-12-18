@@ -132,3 +132,45 @@
     memory so users return to a consistent environment while actors keep moving, cutting the rebuild-and-stitch
     step; prototype makers who need to revisit the same world might choose it, but this causal chain has
     no user feedback or test support.'
+- id: req-full-nostos-2026-12-18
+  project_slug: nostos
+  level: full
+  reviewed_at: '2026-12-18T02:06:29Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开证据仅涉及希腊文学中的“nostos”概念和同名餐厅，未提供任何用户任务、痛点或替代方式的事实，无法判断价值结构是否成立。
+    evidence_ids:
+    - ev-22e3da63945ddcfd
+    - ev-068d01eb4f57bea8
+    - ev-e7c444d8dac30a63
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 nostos 项目官网、仓库 README 或 issue/discussion 中关于持久 3D 场景记忆的用户反馈与可复现实测记录。
+  market: ''
+  job: 独立游戏开发者或互动内容创作者在制作可反复探索的虚拟场景时，需要让场景和角色在用户离开后仍保持一致，以完成可玩原型或演示内容。
+  job_en: Indie game developers or interactive content creators making explorable virtual scenes need
+    scenes and actors to stay consistent after the user leaves, so they can finish a playable prototype
+    or demo.
+  pain: 公开材料未提供任何用户痛点证据；现有证据仅涉及希腊文学中的“nostos”概念和一家同名餐厅，无法确认创作者在场景一致性上的具体痛点。
+  pain_en: No public evidence of user pain is provided; the available evidence concerns the Greek literary
+    concept of nostos and a same-named restaurant, so the specific pain around scene consistency cannot
+    be confirmed.
+  current_alternative: 公开材料未描述目标用户当前如何绕过场景一致性问题，无法确认其替代方式。
+  current_alternative_en: Public materials do not describe how target users currently work around scene
+    consistency, so the alternative cannot be confirmed.
+  usage_reason: 公开材料未提供用户反馈或采用证据，无法说明用户为何会选择 nostos；产品能力描述本身不能作为选择理由。
+  usage_reason_en: Public materials provide no user feedback or adoption evidence explaining why users
+    would choose nostos; product capability descriptions alone cannot serve as a usage reason.

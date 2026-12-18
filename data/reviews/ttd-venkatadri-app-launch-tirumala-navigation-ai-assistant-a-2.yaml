@@ -40,3 +40,55 @@
   usage_reason_en: 'Inference: offline maps store routes and facility information on the phone, and the
     AI assistant answers scattered route and facility questions in one place, cutting on-site asking and
     app switching; pilgrims in poor-signal areas would open it before or during the trip.'
+- id: req-full-ttd-venkatadri-app-launch-tirumala-navigation-ai-assistant-a-2-2026-12-18
+  project_slug: ttd-venkatadri-app-launch-tirumala-navigation-ai-assistant-a-2
+  level: full
+  reviewed_at: '2026-12-18T02:08:50Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决朝圣者在 Tirumala 山区信号不稳时找寺庙、入口与设施并查询路线安排的需求；TTD 官方页面确认该寺庙由 TTD 管理，结合山区信号差的设定，可推断在线地图失效、现场问路和纸质指引是旧做法，走错路会直接影响行程。这是工作流结构推理，尚无用户抱怨或采用数据。
+    evidence_ids:
+    - ev-54abcc9938bc75e4
+    - ev-c64d71101cd5df1d
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有 TTD 官方门户与通用 AI 定义页，未见朝圣者使用反馈、下载量、评价或重复使用数据；英文市场仅标为早期信号，无法判断是否形成持续采用。
+    evidence_ids:
+    - ev-54abcc9938bc75e4
+    - ev-d0d34ead9837d2b3
+  - gate: model
+    status: insufficient
+    reason: 产品由 TTD 官方应用承载，钱可能来自 TTD 预算、目的地服务或授权，但公开材料未披露定价、付费方或收入路径；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-54abcc9938bc75e4
+    - ev-c64d71101cd5df1d
+  - gate: truth
+    status: insufficient
+    reason: 离线地图可确定性交付，但 AI 助手的问答范围、回答准确性、离线可用范围和人工兜底边界均未披露，公开材料只有通用 AI 定义，无法核对承诺能否稳定兑现。
+    evidence_ids:
+    - ev-5fe06c47a018c969
+    - ev-5ece79c9e8e03ae1
+  next_validation: 收集 TTD Venkatadri App 官方应用商店页面或 TTD 公告，核验 AI 助手的功能范围、离线可用性与用户评价。
+  market: ''
+  job: 前往 Tirumala 的朝圣者在山区信号不稳时，用手机离线地图和导航找到寺庙、入口与设施，并借助 AI 助手查询路线和行程安排。
+  job_en: Pilgrims visiting Tirumala use offline maps and navigation on their phones to find temples,
+    entrances, and facilities when hill connectivity is poor, and query an AI assistant for routes and
+    trip planning.
+  pain: 公开材料未直接记录朝圣者抱怨，但 TTD 官方页面确认 Tirumala 寺庙由 TTD 管理，说明现场是集中管理的宗教目的地；结合山区信号不稳这一产品设定，可推断在线地图和搜索会失效，朝圣者只能现场问路或依赖纸质指引，走错路和排队信息不明会直接影响行程。这是工作流结构推理，不是用户口述。
+  pain_en: Public materials do not directly record pilgrim complaints, but TTD's official pages confirm
+    that the Tirumala temple is managed by TTD, indicating a concentrated religious destination; combined
+    with the product's poor-signal setting, it is inferred that online maps and search fail, leaving pilgrims
+    to ask on site or rely on paper guides, where wrong turns and unclear queue information directly disrupt
+    the visit. This is workflow-structure inference, not user testimony.
+  current_alternative: 现场问工作人员或路人、使用通用地图应用、查看纸质或公告指引；TTD 官方门户目前主要承载住宿、预约等事务，未见公开的离线导航替代。
+  current_alternative_en: Asking staff or other visitors on site, using general map apps, and checking
+    paper or posted notices; TTD's official portals currently mainly handle accommodation and booking
+    matters, with no public offline-navigation alternative found.
+  usage_reason: 推断：离线地图把路线和设施信息预先存到手机，AI 助手把分散的路线与设施问题集中回答，减少现场问路和反复切换应用的步骤；信号差的朝圣者会在出发前或途中打开它。公开材料尚无用户反馈证实这一选择。
+  usage_reason_en: 'Inference: offline maps store routes and facility information on the phone, and the
+    AI assistant answers scattered route and facility questions in one place, cutting on-site asking and
+    app switching; pilgrims in poor-signal areas would open it before or during the trip. Public materials
+    do not yet include user feedback confirming this choice.'

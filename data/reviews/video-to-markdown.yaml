@@ -223,3 +223,53 @@
     one input into Markdown with timestamped transcript, key moments, and screenshots in a single step,
     removing transcription, screenshotting, and formatting labor, so engineers feeding video to agents
     would choose it for meeting recordings or tutorials.'
+- id: req-full-video-to-markdown-2026-12-18
+  project_slug: video-to-markdown
+  level: full
+  reviewed_at: '2026-12-18T02:09:04Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的需求是把视频材料转成 agent 可读的带时间戳文本与画面证据，痛点是视频无法被 agent 直接消费、人工逐段摘录成本高；公开说明给出输入（YouTube/Loom/MP4）到交付（Markdown）的闭环，属工作流结构推理，尚无用户抱怨或案例佐证。
+    evidence_ids:
+    - ev-d57ab297db29fed6
+    - ev-0ed0d21b68b35eeb
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏从 72 增至 461 说明开发者关注度上升，但收藏与关注不等于目标用户持续采用；公开材料缺少 issue、讨论或使用反馈说明谁在何种场景反复使用。
+    evidence_ids:
+    - ev-d57ab297db29fed6
+    - ev-0ed0d21b68b35eeb
+  - gate: model
+    status: insufficient
+    reason: 开源、无需账号，公开材料未给出定价、付费主体或单位经济；这是商业证据缺口，不反推需求不存在，但付费路径目前无法判断。
+    evidence_ids:
+    - ev-d57ab297db29fed6
+  - gate: truth
+    status: insufficient
+    reason: 产品说明承诺输出带时间戳转录、关键片段与截图，但公开材料缺少可复现的实测输出、准确率或失败案例，交付稳定性与人工边界尚未核验。
+    evidence_ids:
+    - ev-0ed0d21b68b35eeb
+  next_validation: 追踪该开源仓库的 issue、discussion 与 README 示例输出，确认实际部署场景、输出质量与是否出现付费或托管版本。
+  market: ''
+  job: 搭建 AI agent 视频管线的工程师，在需要让 agent 读取 YouTube 会议录像、Loom 录屏或本地 MP4 教程内容时，把视频转成带时间戳的转录文本、关键片段与截图组成的
+    Markdown 文件，供 agent 直接消费。
+  job_en: Engineers building AI agent video pipelines take a YouTube meeting recording, Loom capture,
+    or local MP4 tutorial and convert it into a Markdown file with timestamped transcript, key moments,
+    and screenshots that an agent can read directly.
+  pain: 公开材料只给出产品能力，未提供用户抱怨；从工作流结构推断，视频内容无法被 agent 直接读取，需先转成文本与画面证据，否则 agent 无法定位到具体时间点或画面内容，人工逐段观看与摘录成本高。
+  pain_en: Public materials state only product capability, not user complaints; by workflow inference,
+    video cannot be read directly by an agent, so it must first become text plus visual evidence, otherwise
+    the agent cannot locate a timestamp or on-screen content and manual watching and note-taking is costly.
+  current_alternative: 公开材料未说明现有替代；结构上可推断为手动观看视频并复制字幕、用通用转录工具导出纯文本后再人工补截图与时间戳，或让 agent 直接处理原始视频。
+  current_alternative_en: Public materials do not describe existing alternatives; structurally one can
+    infer manual watching plus subtitle copying, generic transcription tools exporting plain text with
+    screenshots and timestamps added by hand, or feeding raw video to the agent.
+  usage_reason: 推断：相较手动转录加截图，该工具一次调用即输出带时间戳、关键片段与截图的单一 Markdown，省去在转录工具、截图工具与编辑器之间搬运和拼接的步骤；需要把视频作为 agent
+    输入且要求可回溯到时间点的工程师会在批量处理会议录像或教程时选择它。
+  usage_reason_en: 'Inference: versus manual transcription plus screenshots, one call yields a single
+    Markdown with timestamps, key moments, and screenshots, removing the step of moving and stitching
+    output across transcription tools, screenshot tools, and an editor; engineers who need video as agent
+    input with traceable timestamps would choose it when batch-processing recordings or tutorials.'

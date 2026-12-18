@@ -128,3 +128,46 @@
     from decompiled output and exposes saved structs to coding agents over MCP, removing manual formatting
     and repeated inference; reverse engineering teams handling sensitive binaries offline and wanting
     agents to reuse type results would choose it.'
+- id: req-full-typepatchllm-2026-12-18
+  project_slug: typepatchllm
+  level: full
+  reviewed_at: '2026-12-18T02:08:52Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决无符号二进制中结构体与字段类型恢复的痛点，旧做法是人工比对反编译输出，交付物是可供工程师和代理使用的类型定义；这是基于产品说明的工作流结构推理。
+    evidence_ids:
+    - ev-e33ab5781d4528f4
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星标和模型页描述，缺少逆向工程师的实际使用反馈或案例，无法判断类型恢复结果是否被持续采用。
+    evidence_ids:
+    - ev-e33ab5781d4528f4
+  - gate: model
+    status: insufficient
+    reason: 开源模型可本地运行、无需 API 密钥，但公开材料未说明付费路径或商业交付方式。
+    evidence_ids:
+    - ev-e33ab5781d4528f4
+  - gate: truth
+    status: insufficient
+    reason: 类型恢复准确率、人工核对边界和 MCP 查询的实际可靠性均未在材料中给出，需实测确认。
+    evidence_ids:
+    - ev-e33ab5781d4528f4
+  next_validation: 收集该开源仓库的 issue、讨论或可复现实测，核对类型恢复准确率与人工核对边界。
+  market: ''
+  job: 逆向工程师在 Ghidra 中分析缺少符号的 C/C++ 二进制时，需要从反编译结果恢复结构体与字段类型，并把已保存的类型定义交给编码代理继续分析。
+  job_en: Reverse engineers analyzing stripped C/C++ binaries in Ghidra need to recover struct and field
+    types from decompiled output and hand the saved type definitions to coding agents for further analysis.
+  pain: 缺少符号时，结构体布局和字段类型只能靠人工逐段比对反编译输出推断，耗时且容易出错；把类型结果交给代理还需要额外整理。
+  pain_en: Without symbols, struct layouts and field types must be inferred by manually comparing decompiled
+    output, which is slow and error-prone; passing type results to agents also requires extra formatting.
+  current_alternative: 工程师手工阅读反编译代码、对照头文件或调试器推断类型，再自行整理成笔记或脚本供后续使用。
+  current_alternative_en: Engineers manually read decompiled code, cross-check headers or debuggers to
+    infer types, then organize notes or scripts for later use.
+  usage_reason: 推断：相较人工逐字段比对，它在本地直接对反编译结果做类型恢复，并把已保存结构体通过 MCP 暴露给编码代理，减少手工整理和重复推断这一步；需要离线处理敏感二进制且希望代理复用类型结果的逆向团队会因此选择它。
+  usage_reason_en: 'Inference: compared with manual field-by-field comparison, it recovers types locally
+    from decompiled output and exposes saved structs to coding agents over MCP, removing manual formatting
+    and repeated inference; reverse engineering teams handling sensitive binaries offline and wanting
+    agents to reuse type results would choose it.'

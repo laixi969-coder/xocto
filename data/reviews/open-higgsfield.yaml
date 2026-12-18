@@ -218,3 +218,56 @@
     the product consolidates multi-model invocation into one workspace with CLI and MCP interfaces and
     allows self-hosting or own-GPU runs, reducing switching and subscription burden; this causal link
     is not yet confirmed by user feedback or cases.'
+- id: req-full-open-higgsfield-2026-12-18
+  project_slug: open-higgsfield
+  level: full
+  reviewed_at: '2026-12-18T02:06:48Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多模型 AI 素材制作中平台分散、切换与素材汇总的摩擦，痛点刚性来自批量出片的工作流；公开说明给出 240 余模型、CLI/MCP 与自托管交付路径，属工作流结构推理，尚无用户抱怨或案例佐证。
+    evidence_ids:
+    - ev-a3115b4d46fd4e21
+    - ev-c5611f48a7c61dd9
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 281 增至 314 说明开发者关注度上升，但星标只属关注度证据，不能证明目标创作者持续使用；公开材料缺少 issue、讨论或部署案例说明谁在何种场景采用。
+    evidence_ids:
+    - ev-a3115b4d46fd4e21
+    - ev-c5611f48a7c61dd9
+  - gate: model
+    status: insufficient
+    reason: 项目为 MIT 开源且可自托管，公开材料未说明收入来源；可能的付费方是自托管企业或托管服务订阅者，但这只是判断而非已验证事实，缺少定价页或采购记录。
+    evidence_ids:
+    - ev-a3115b4d46fd4e21
+  - gate: truth
+    status: insufficient
+    reason: 公开说明承诺多模型统一调用与自托管运行，但缺少可复现的部署文档、实测输出或 issue 记录来确认交付稳定性，以及人工审核与安全边界如何落实。
+    evidence_ids:
+    - ev-a3115b4d46fd4e21
+    - ev-915058a34d682513
+  next_validation: 追踪 Open-Higgsfield 仓库的 issue 与 discussion，确认是否有用户报告实际部署场景、替代的旧流程及交付稳定性。
+  market: ''
+  job: 独立创作者、视频剪辑师或营销团队成员在需要批量产出广告短片、短视频素材时，面对图像、视频、音频分别由不同模型生成的情况，要在本地或自托管工作区里统一调用多个模型、切换模型并导出成片或素材文件，再人工审核创意质量。
+  job_en: Independent creators, video editors, or marketing team members producing ad and short-video
+    assets in batches need to call multiple image, video, and audio models from one local or self-hosted
+    workspace, switch models, and export finished clips or assets for human creative review.
+  pain: 公开材料只说明产品提供 240 余个模型、CLI 与 MCP 接口和自托管能力，未直接记录用户抱怨；从工作流结构推断，痛点是多模型分散在各自平台、需反复切换账号与界面、按量计费且素材散落，自托管用户还要自行处理模型接入与调用编排。
+  pain_en: Public materials only describe 240+ models, CLI and MCP interfaces, and self-hosting; no user
+    complaints are recorded. Inferred from workflow structure, the pain is that models are scattered across
+    separate platforms requiring repeated account and UI switching, metered billing, and fragmented assets,
+    while self-hosters must wire up model access and orchestration themselves.
+  current_alternative: 公开材料未记录用户现有做法；从产品定位推断，旧做法是分别使用 Higgsfield 等商业工作室或各模型官方平台逐个生成，再手工汇总素材，或自行编写脚本拼接多个模型
+    API。
+  current_alternative_en: Public materials do not record current user practice; inferred from positioning,
+    the old approach is generating separately in commercial studios such as Higgsfield or each model's
+    official platform and manually collecting assets, or writing custom scripts to stitch multiple model
+    APIs.
+  usage_reason: 推断：相较逐个平台生成再手工汇总，产品把 240 余个模型收敛到一个自托管工作区，并通过 CLI 与 MCP 让脚本或 AI agent 直接调用，减少切换平台和手工搬运素材的步骤；需要本地部署、批量生成或把生成能力接入自有工具链的创作者与团队会在这种情况下选择它。
+  usage_reason_en: 'Inference: compared with generating on each platform and manually collecting assets,
+    the product consolidates 240+ models into one self-hosted workspace and exposes them via CLI and MCP
+    for scripts or AI agents, cutting platform switching and manual asset handling; creators and teams
+    needing local deployment, batch generation, or generation wired into their own toolchain would choose
+    it in that situation.'

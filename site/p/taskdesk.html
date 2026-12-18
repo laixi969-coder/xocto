@@ -83,29 +83,29 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-17</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-18</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>用户手动在多个应用间操作，或使用单点自动化脚本、浏览器插件和通用聊天助手逐步执行，代理无法进入收件箱、浏览器和账号内部。</dd></div>
+      <div><dt>替代了什么</dt><dd>用户手动在多个应用间操作，或使用单点自动化脚本、浏览器插件和通用聊天助手逐步执行，代理无法直接进入收件箱、浏览器和账号。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是代理从聊天窗口转向后台执行，并开始接管登录态和连接器。切入可放在需要自托管和权限隔离的小团队，按部署或任务量收费；但通用代理竞争激烈，需先证明具体任务能稳定完成。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较逐步操作或单点脚本，taskdesk 把工具、登录态和连接器交给后台代理持续执行，并在需要人工时返回结果，减少全程盯守和跨应用切换；自托管与任意模型选择可能吸引重视数据控制的小团队。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较逐步操作或单点脚本，taskdesk 让后台代理直接使用用户的工具、登录态和连接器持续执行，并在需要人工时返回结果，减少用户全程盯守和跨应用切换的负担；自托管与任意模型选择可能吸引重视数据控制的小团队。</dd></div>
       <div><dt>风险与下一步核验</dt><dd>收集 taskdesk 仓库的部署文档、issue 或 discussion，确认代理的权限边界、失败处理、人工确认机制及用户实际使用反馈。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>个人或小团队在收件箱、浏览器、代码仓库和多个账号之间处理重复事务时，把登录态、工具和连接器交给后台代理，让它持续执行到完成，只把需要人工确认的结果交回。</p>
-      <p>公开材料指出多数代理止步于工具边界，用户仍需在多个应用间切换、重复登录并手动搬运信息，且必须全程盯守流程，无法把整段任务交出去。</p>
+      <p>个人或小团队在收件箱、浏览器、代码仓库和多个账号之间处理重复事务时，把登录态、工具和连接器交给后台代理，由它持续执行到完成，只把需要人工确认的结果交回。</p>
+      <p>公开说明指出多数代理“止步于工具边界”，跨应用事务需要用户反复切换界面、重复登录并手动搬运信息，且必须全程盯守，难以把整段任务交出去。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决跨收件箱、浏览器、仓库和账号的重复事务需要用户全程盯守、反复登录和切换界面的问题；后台执行到完成并只返回需人工确认的结果，结构上对应明确任务，属工作流推理。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较逐步操作或单点脚本，taskdesk 把工具、登录态和连接器交给后台代理持续执行，并在需要人工时返回结果，减少全程盯守和跨应用切换；自托管与任意模型选择可能吸引重视数据控制的小团队。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决跨应用重复事务需全程盯守、反复登录和切换界面的问题；后台代理执行到完成并只返回需人工处理的结果，结构上对应明确任务与刚性痛点，属工作流推理。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较逐步操作或单点脚本，taskdesk 让后台代理直接使用用户的工具、登录态和连接器持续执行，并在需要人工时返回结果，减少用户全程盯守和跨应用切换的负担；自托管与任意模型选择可能吸引重视数据控制的小团队。</p></div>
         <div><span class="field-k">会改变判断的未知</span><p>收集 taskdesk 仓库的部署文档、issue 或 discussion，确认代理的权限边界、失败处理、人工确认机制及用户实际使用反馈。</p></div>
       </div>
       <div class="gate-audit">
@@ -114,14 +114,17 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决跨收件箱、浏览器、仓库和账号的重复事务需要用户全程盯守、反复登录和切换界面的问题；后台执行到完成并只返回需人工确认的结果，结构上对应明确任务，属工作流推理。</p>
+          <p>它解决跨应用重复事务需全程盯守、反复登录和切换界面的问题；后台代理执行到完成并只返回需人工处理的结果，结构上对应明确任务与刚性痛点，属工作流推理。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料只有产品自述与仓库说明，缺少用户反馈、客户案例或重复使用证据，不能据此判断用户已把它留在工作流里。</p>
+          <p>仓库有193个星标，说明开发者关注，但缺少用户反馈、客户案例或重复使用证据，不能据此判断用户已把它留在工作流里。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://taskdesk.dev/" target="_blank" rel="noopener">taskdesk · 2026-12-04 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -129,6 +132,9 @@
             <strong>证据不足</strong>
           </div>
           <p>开源项目未披露定价或付费路径；可能的买方是重视自托管的小团队或企业，但这是判断，不是已验证事实。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://taskdesk.dev/" target="_blank" rel="noopener">taskdesk · 2026-12-04 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -158,7 +164,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-17。未发现仅限该覆盖范围。 · 2026-12-17</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-18。未发现仅限该覆盖范围。 · 2026-12-18</p>
       </div>
     </div>
   </section>
@@ -237,7 +243,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E6%95%88%E7%8E%87">
-        AI + 效率 共 592 个 →
+        AI + 效率 共 608 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -329,7 +335,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3941 个案例 · 178 份生意判断</span>
+    <span>4031 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-18</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

@@ -83,29 +83,29 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-17</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-18</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>工程师自行检索论文与博客、手写测试提示词，或依赖模型厂商的安全文档与内部既有清单。</dd></div>
+      <div><dt>替代了什么</dt><dd>工程师通常自行检索论文与博客、手写测试提示词，或依赖模型厂商的安全文档与通用红队清单。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势：大模型进入企业应用后，提示注入与越狱测试正从研究话题变成上线前的检查项。切入：可从安全团队的红队测试报告或合规检查清单入手，把零散指南变成可交付的评估结果；该仓库目前只有说明性内容，尚无付费或采用证据。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：该指南把越狱、提示注入与红队测试说明集中到一处，工程师可省去一轮资料搜集，直接据此起草测试用例与防护说明；但材料未说明是否提供可运行工具，选择动机仍属推断。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：该指南把越狱、提示注入与红队测试的说明集中到一处，工程师可省去一轮跨来源检索，直接据此起草测试用例与防护说明；材料未说明是否提供可运行工具，因此选择动机仍属推断。</dd></div>
       <div><dt>风险与下一步核验</dt><dd>查看该仓库的 README 与 issue，确认是否提供可运行的越狱或提示注入测试用例及防护验证结果。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>安全工程师在大模型应用上线评审前，需要把越狱与提示注入的攻击面整理成测试用例，并写出防护说明交给团队评审。</p>
-      <p>公开材料把越狱、提示注入与红队方法分散在论文、博客和零散仓库中，工程师需自行拼凑，容易漏掉常见攻击面，且上线前缺少可引用的统一说明。</p>
+      <p>安全工程师在大模型应用上线评审前，需要把越狱与提示注入的攻击面整理成测试用例，并写出可供团队评审的防护说明。</p>
+      <p>公开材料只说明该指南覆盖越狱、提示注入、红队测试与更安全的 AI 使用，未提供用户抱怨或客户案例；痛点来自结构推理：这类知识散落在论文、博客与零散仓库中，工程师需自行拼凑，容易遗漏常见攻击面。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决安全工程师上线前缺少集中越狱与提示注入测试材料的需求，痛点具体且不采用会漏掉攻击面；但交付物是否可运行尚不明确，属工作流结构推理。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：该指南把越狱、提示注入与红队测试说明集中到一处，工程师可省去一轮资料搜集，直接据此起草测试用例与防护说明；但材料未说明是否提供可运行工具，选择动机仍属推断。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决安全工程师上线前缺少集中越狱与提示注入测试材料的问题，痛点具体；公开材料仅说明指南覆盖范围，交付是否可运行尚不明确，价值判断属工作流结构推理。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：该指南把越狱、提示注入与红队测试的说明集中到一处，工程师可省去一轮跨来源检索，直接据此起草测试用例与防护说明；材料未说明是否提供可运行工具，因此选择动机仍属推断。</p></div>
         <div><span class="field-k">会改变判断的未知</span><p>查看该仓库的 README 与 issue，确认是否提供可运行的越狱或提示注入测试用例及防护验证结果。</p></div>
       </div>
       <div class="gate-audit">
@@ -114,21 +114,24 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决安全工程师上线前缺少集中越狱与提示注入测试材料的需求，痛点具体且不采用会漏掉攻击面；但交付物是否可运行尚不明确，属工作流结构推理。</p>
+          <p>它解决安全工程师上线前缺少集中越狱与提示注入测试材料的问题，痛点具体；公开材料仅说明指南覆盖范围，交付是否可运行尚不明确，价值判断属工作流结构推理。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库星数从44增至77，说明有开发者关注，但无用户反馈或采用案例证明它进入实际测试流程，关注度不等于持续采用。</p>
+          <p>仓库星数从44增至80，说明有开发者关注，但无用户反馈、issue 讨论或采用案例证明它进入实际测试流程，关注度不能替代持续采用证据。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://claude-jailbreak.online" target="_blank" rel="noopener">claude-jailbreak · 2026-12-09 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料未说明付费方、定价或服务方式，安全团队是否愿意为指南或工具付费尚不清楚，这是判断而非已验证事实。</p>
+          <p>公开材料未说明付费方、定价或服务方式，安全团队是否愿意为指南或工具付费尚不清楚；这是判断，不是已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -158,7 +161,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-17。未发现仅限该覆盖范围。 · 2026-12-17</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-18。未发现仅限该覆盖范围。 · 2026-12-18</p>
       </div>
     </div>
   </section>
@@ -227,7 +230,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1156 个 →
+        AI + 开发 共 1188 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +322,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3941 个案例 · 178 份生意判断</span>
+    <span>4031 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-18</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

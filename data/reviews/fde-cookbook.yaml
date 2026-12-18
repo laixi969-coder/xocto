@@ -216,3 +216,55 @@
   usage_reason_en: 'Inference: versus scattered posts and self-assembled demos, each recipe ships as a
     runnable app, so users can run and adapt it instead of building scaffolding and debugging environments
     from scratch; engineers in transition or needing a fast client demo would choose it.'
+- id: req-full-fde-cookbook-2026-12-18
+  project_slug: fde-cookbook
+  level: full
+  reviewed_at: '2026-12-18T02:04:10Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 FDE 把客户现场 AI 需求落成可运行系统的需求，痛点是通用教程只讲代码、缺架构到部署与客户沟通的完整示范；公开说明给出 30 个配方加可运行应用，属工作流结构推理，痛点刚性与交付确定性可判成立。
+    evidence_ids:
+    - ev-bcdad5c5d84f1b62
+    - ev-6c1766223d873b44
+  - gate: consensus
+    status: supported
+    reason: 仓库收藏从 89 增至 333，说明英文开发者社区持续关注该学习资源；但收藏只反映关注度，未显示目标 FDE 是否将其留在日常工作流，共识停留在感知与想象环节。
+    evidence_ids:
+    - ev-bcdad5c5d84f1b62
+    - ev-d037c8120c401d6d
+  - gate: model
+    status: insufficient
+    reason: 公开材料只有开源仓库与 Substack 发布页，未见定价、赞助、课程付费或企业采购记录；钱可能来自作者内容变现或 to VC 关注，这是判断而非已验证事实，付费路径尚未核验。
+    evidence_ids:
+    - ev-6c1766223d873b44
+    - ev-bfde96568bd707d5
+  - gate: truth
+    status: insufficient
+    reason: 公开说明承诺每日一个配方并附可运行应用，但未见配方完成度、应用可复现运行记录或客户沟通部分的具体交付证据，承诺能否确定性兑现尚缺公开核验。
+    evidence_ids:
+    - ev-bcdad5c5d84f1b62
+    - ev-d037c8120c401d6d
+  next_validation: 追踪 fde-cookbook 仓库的 issue、discussion 与提交记录，确认 30 个配方是否按期发布、附带应用能否复现运行，以及是否有 FDE 反馈将其用于实际交付。
+  market: ''
+  job: 正在转型或刚入职的 Forward Deployed Engineer（AI 现场部署工程师），在需要独立把客户现场的 AI 需求落成可运行系统时，处理架构设计、数据管道、模型部署与客户沟通等材料，完成从方案到可演示、可交付应用的搭建。
+  job_en: A newly hired or transitioning Forward Deployed Engineer who must turn a customer-site AI requirement
+    into a working system, handling architecture design, data pipelines, model deployment and customer
+    communication to deliver a demo-ready application.
+  pain: 公开材料自述要补上“代码教不了的客户技能”，并给出 30 个系统设计配方；据此推断，FDE 的痛点是通用教程只讲模型或代码，缺少把架构、数据管道、部署与客户沟通串成一条可运行链路的示范，导致现场交付时反复试错。
+  pain_en: The public description claims to cover 'the customer skills code won't teach you' alongside
+    30 system design recipes; inferred from this, the pain is that generic tutorials cover models or code
+    but not a runnable chain linking architecture, data pipelines, deployment and customer communication,
+    forcing trial-and-error on site.
+  current_alternative: 公开材料未列出具体替代品；按工作流结构推断，从业者目前依赖通用 AI 教程、零散博客、厂商文档与同事经验拼凑方案，缺少按天推进、附带可运行应用的成套配方。
+  current_alternative_en: Public materials name no specific alternative; by workflow inference, practitioners
+    currently stitch together generic AI tutorials, scattered blog posts, vendor docs and colleague experience,
+    without a day-by-day set of recipes with runnable apps.
+  usage_reason: 推断：相较零散教程，它把每个系统设计配方配一个可运行应用并按日发布，用户可直接运行、拆解再改造成自己的交付方案，省去从零搭建示例工程与验证链路的一步，因此处于转型期或需要快速出原型的
+    FDE 会在备课时选择它。
+  usage_reason_en: 'Inference: unlike scattered tutorials, each recipe ships with a runnable app released
+    daily, so users can run, dissect and adapt it into their own delivery plan, skipping the step of building
+    a sample project and validating the chain from scratch; transitioning or prototype-focused FDEs would
+    choose it when preparing.'

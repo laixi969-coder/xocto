@@ -40,3 +40,46 @@
   usage_reason_en: 'Inference: if the desk robot turns task status into a physical alert without window
     switching, it may reduce repeated terminal checks. Public material does not explain connectivity,
     alert accuracy, or false-positive control, so user choice cannot yet be confirmed.'
+- id: req-full-vibe-buddy-2026-12-18
+  project_slug: vibe-buddy
+  level: full
+  reviewed_at: '2026-12-18T02:08:59Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开材料只有一句产品定位，未说明读取哪些状态、如何提醒或交付什么；现有证据均为 Mistral Vibe、Vibe 白板、Vibe 流媒体广告等无关产品，无法还原用户任务、痛点与替代方式。
+    evidence_ids:
+    - ev-108468540d7007b1
+    - ev-3d824e47725e1e2e
+    - ev-e12f4037c3dc830c
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Vibe Buddy 官方产品页或演示文档，确认它连接哪些 AI 工具、读取哪些任务状态以及如何发出异常提醒。
+  market: ''
+  job: 开发者在长时间运行 AI 编码或自动化任务时，通过桌面机器人查看任务状态，并在异常时获得提醒。
+  job_en: Developers use a desk robot to monitor long-running AI coding or automation tasks and receive
+    alerts when something goes wrong.
+  pain: 公开材料未提供任何用户痛点证据；仅从任务描述推断，长任务运行期间开发者可能反复切换窗口检查进度，异常未被及时发现会拖延修复。
+  pain_en: Public materials provide no user pain evidence; inferred from the task description only, developers
+    may repeatedly switch windows to check progress during long-running tasks, and unnoticed failures
+    delay fixes.
+  current_alternative: 公开材料未说明开发者当前如何绕过该问题；常见替代方式可能包括终端输出、桌面通知、聊天机器人或监控面板，但均无本项目证据支持。
+  current_alternative_en: Public materials do not describe how developers currently work around this;
+    common alternatives may include terminal output, desktop notifications, chat bots, or monitoring dashboards,
+    but none are supported by project evidence.
+  usage_reason: 推断：若桌面机器人能把任务状态转成无需切换窗口的实体提醒，可能减少反复查看终端的动作；但公开材料未说明连接方式、提醒准确性和误报控制，无法确认用户为何会选择它。
+  usage_reason_en: 'Inference: if the desk robot turns task status into a physical alert without window
+    switching, it may reduce repeated terminal checks; however, public materials do not explain connectivity,
+    alert accuracy, or false-positive control, so user choice cannot be confirmed.'

@@ -1277,3 +1277,47 @@
     experiments on one path so readers can execute experiments to verify each design decision, cutting
     the steps of assembling sources and building demos from scratch; developers in a learning or shipping
     phase would choose it when they need a systematic method.'
+- id: req-full-ai-agent-book-2026-12-18
+  project_slug: ai-agent-book
+  level: full
+  reviewed_at: '2026-12-18T02:02:11Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“把「AI 助手怎么设计和落地」写成开源教材，配上能跟着做的实验”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该仓库的 issue、discussion 与 README 更新，查看是否有读者反馈实验跑通情况、勘误记录或企业采用/赞助说明，以核验交付确定性与付费路径。
+  market: ''
+  job: 正在构建 AI Agent 的开发者或技术负责人，在需要把「助手怎么设计、怎么落地」从概念变成可运行系统时，阅读开源教材并跟着做实验，完成从原理到工程实现的转化。
+  job_en: Developers or tech leads building AI agents who need to turn 'how to design and ship an assistant'
+    from concept into a working system read an open textbook and follow its experiments to move from principles
+    to engineering implementation.
+  pain: 公开材料只说明这是开源教材加可跟做实验，未给出用户抱怨或案例；从任务结构推断，痛点是 AI Agent 设计资料分散、偏概念或偏零散代码，学习者难以把原理与可运行实现对应起来，缺少一条可复现的从设计到落地的路径。
+  pain_en: Public materials only describe an open textbook with follow-along experiments and give no user
+    complaints or cases; inferred from the task structure, the pain is that AI agent design material is
+    scattered, either conceptual or fragmented code, so learners struggle to map principles onto runnable
+    implementations and lack a reproducible path from design to deployment.
+  current_alternative: 公开材料未说明用户当前做法；按常见路径推断，替代方式是零散博客与论文、官方框架文档、视频课程，以及自行拼凑示例代码。
+  current_alternative_en: Public materials do not state current user practice; by common paths, alternatives
+    are scattered blog posts and papers, official framework docs, video courses, and self-assembled sample
+    code.
+  usage_reason: 推断：相较零散博客与框架文档，教材把设计原理与配套实验放在同一路径上，用户可边读边跑通实验，减少自行拼凑示例、在文档间跳转的负担；关注该仓库的开发者会在需要系统学习 Agent
+    工程实践时选择它。
+  usage_reason_en: 'Inference: compared with scattered blogs and framework docs, the textbook places design
+    principles and matching experiments on one path so readers can run experiments while reading, reducing
+    the burden of assembling samples and hopping between docs; developers watching the repo would choose
+    it when they need systematic agent engineering practice.'

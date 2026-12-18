@@ -39,3 +39,44 @@
   usage_reason: 材料未说明相较旧做法减少了哪一步负担或改善了哪项可核对结果，无法判断用户为何选择它。
   usage_reason_en: The material does not explain which step burden is reduced or which verifiable result
     improves versus the old approach, so user choice cannot be judged.
+- id: req-full-工业现场-坚固终端-供需错配合亿从研发到自有制造打通卫星-边缘硬件交付链路-36氪-2026-12-18
+  project_slug: 工业现场-坚固终端-供需错配合亿从研发到自有制造打通卫星-边缘硬件交付链路-36氪
+  level: full
+  reviewed_at: '2026-12-18T02:09:38Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 材料只给出坚固终端供需错配与卫星加边缘硬件交付链路，未说明终端接收什么数据、执行什么动作、交付何种结果，无法还原具体任务与痛点强度，故价值结构尚不能判定。
+    evidence_ids:
+    - ev-e9f22d58ba377534
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集合亿官网或产品页与36氪原文，核验坚固终端是否包含边缘AI处理、具体输入输出、卫星回传方式与交付案例。
+  market: ''
+  job: 工业现场运维人员在无稳定网络的偏远站点，用坚固终端采集设备状态数据并回传，以完成巡检或故障处理；但公开材料未说明终端具体采集什么数据、执行什么动作。
+  job_en: Industrial field technicians at remote sites without stable networks use rugged terminals to
+    collect equipment status data and transmit it back for inspection or fault handling; public materials
+    do not specify what data is collected or what action is performed.
+  pain: 材料只提到坚固终端供需错配，未给出痛点强度、发生频率或不采用的具体后果；无稳定网络下数据回传困难只能算行业常识推断，不是该项目公开的用户证据。
+  pain_en: The material only notes a supply-demand mismatch in rugged terminals and gives no pain intensity,
+    frequency or consequence of not solving it; difficulty transmitting data without stable networks is
+    industry inference, not public user evidence for this project.
+  current_alternative: 材料未披露现有替代方式；普通消费级终端、人工纸质记录或离线拷贝均属推断，无公开依据。
+  current_alternative_en: The material discloses no current alternative; consumer devices, paper records
+    or offline copying are all inferred without public basis.
+  usage_reason: 材料未说明相较旧做法减少了哪一步负担或改善了哪项可核对结果，无法判断用户为何选择它；卫星与边缘硬件交付链路只是产品能力描述，不是采用动机证据。
+  usage_reason_en: The material does not explain which step burden is reduced or which verifiable result
+    improves versus the old approach, so user choice cannot be judged; the satellite and edge hardware
+    delivery chain is a capability description, not evidence of adoption motive.

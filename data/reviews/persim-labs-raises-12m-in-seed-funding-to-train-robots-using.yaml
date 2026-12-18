@@ -40,3 +40,46 @@
   usage_reason_en: 'Inference: compared with per-task teleoperation, generating training data from existing
     human videos plus simulation removes much of the on-site collection step, so robotics teams short
     on collection labor would choose it before launching a new task.'
+- id: req-full-persim-labs-raises-12m-in-seed-funding-to-train-robots-using-2026-12-18
+  project_slug: persim-labs-raises-12m-in-seed-funding-to-train-robots-using
+  level: full
+  reviewed_at: '2026-12-18T02:07:01Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决机器人新任务训练数据采集慢且贵的问题，旧做法是逐条遥操作，痛点刚性且交付可指向训练数据或策略；此为工作流结构推理，公开材料仅有融资标题。
+    evidence_ids:
+    - ev-058321a29d4e0ce5
+  - gate: consensus
+    status: insufficient
+    reason: 仅有融资消息，未见客户案例、部署或采用数据，无法判断行业是否已接受该路线。
+    evidence_ids:
+    - ev-058321a29d4e0ce5
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、客户或收入，买方可能是机器人厂商或集成商，付费路径尚不明确。
+    evidence_ids:
+    - ev-058321a29d4e0ce5
+  - gate: truth
+    status: insufficient
+    reason: 未说明视频到策略的交付确定性、人工介入边界与安全验证方式，需看技术文档或实测。
+    evidence_ids:
+    - ev-058321a29d4e0ce5
+  next_validation: 收集 Persim Labs 官方技术文档或客户部署案例，确认视频加仿真训练数据的交付形态与人工介入边界。
+  market: ''
+  job: 机器人工程师在为新机械臂部署抓取、搬运等任务前，需要把人类操作视频和仿真环境转成可训练的策略或数据集，以完成新任务的训练。
+  job_en: Before deploying a new robot arm for grasping or handling tasks, robotics engineers need to
+    turn human demonstration videos and simulation environments into trainable policies or datasets.
+  pain: 公开材料只给出融资标题，未直接描述用户痛点；按工作流结构推理，逐条遥操作采集训练数据慢且贵，真实场景覆盖有限，导致新任务上线周期长。
+  pain_en: Public material only provides a funding headline and does not directly describe user pain;
+    by workflow inference, per-task teleoperation data collection is slow and costly with limited real-world
+    coverage, lengthening time-to-deploy for new tasks.
+  current_alternative: 人工遥操作采集、真机试错，或使用通用仿真平台自行搭建数据管线。
+  current_alternative_en: Manual teleoperation collection, trial-and-error on real hardware, or building
+    a data pipeline on a general simulation platform.
+  usage_reason: 推断：相较逐条遥操作，直接用现成人类视频加仿真生成训练数据，可省去大量现场采集环节，因此缺少采集人力的机器人团队会在新任务上线前选择它。
+  usage_reason_en: 'Inference: compared with per-task teleoperation, generating training data from existing
+    human videos plus simulation removes much of the on-site collection step, so robotics teams short
+    on collection labor would choose it before launching a new task.'

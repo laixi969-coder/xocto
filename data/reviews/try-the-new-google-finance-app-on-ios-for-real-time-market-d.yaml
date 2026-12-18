@@ -40,3 +40,50 @@
   usage_reason_en: 'Inference: by placing real-time quotes and AI explanations in one portfolio view,
     the app removes the step of searching and stitching information across pages, so investors would choose
     it for quick portfolio checks; no public evidence of sustained use yet.'
+- id: req-full-try-the-new-google-finance-app-on-ios-for-real-time-market-d-2026-12-18
+  project_slug: try-the-new-google-finance-app-on-ios-for-real-time-market-d
+  level: full
+  reviewed_at: '2026-12-18T02:08:48Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决个人投资者查看持仓时行情与解读分离、需自行拼接信息的问题，旧做法是逐页查看券商应用与财经网站；这是基于产品说明的工作流结构推理，尚无用户反馈佐证痛点强度。
+    evidence_ids:
+    - ev-df177aa092352d00
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料仅显示 iOS 版上线与功能描述，未披露下载量、活跃用户或用户评价，采用规模与持续使用无法判断。
+    evidence_ids:
+    - ev-df177aa092352d00
+    - ev-74890a6e1a8bec26
+  - gate: model
+    status: insufficient
+    reason: 未披露定价或付费路径；作为 Google 产品可能依赖广告或生态导流，这是推断而非已验证事实，买方与收入来源均无公开证据。
+    evidence_ids:
+    - ev-7286c11fee328e30
+  - gate: truth
+    status: insufficient
+    reason: AI 解读的范围、行情数据时效以及是否提示人工核对均未说明，交付确定性与安全边界无法核验。
+    evidence_ids:
+    - ev-df177aa092352d00
+  next_validation: 收集 Google Finance iOS 应用商店页面的功能说明与用户评价，核验 AI 解读的具体范围、数据时效及用户实际使用反馈。
+  market: ''
+  job: 个人投资者在盘中或收盘后打开手机查看自己的持仓时，需要把实时行情、相关新闻与组合涨跌对应起来，弄清今天组合发生了什么、哪些变化与自己的仓位有关。
+  job_en: Individual investors opening their phone during or after market hours to check holdings need
+    to connect real-time quotes and related news to portfolio moves, so they can tell what happened to
+    their positions today and which changes actually touch their holdings.
+  pain: 行情、新闻和持仓分散在券商应用、财经网站与搜索之间，投资者要逐页翻找并自行判断哪条消息影响自己的仓位；公开材料只给出产品说明，未提供用户抱怨或采用数据，痛点强度属结构推理。
+  pain_en: Quotes, news and holdings are scattered across brokerage apps, finance sites and search, so
+    investors must page through sources and judge for themselves which news affects their positions; public
+    material offers only product description, with no user complaints or adoption data, so pain intensity
+    is a structural inference.
+  current_alternative: 券商应用看持仓与行情、财经网站或搜索看新闻，再自行把两者对应起来；部分用户也会用通用 AI 助手询问个股解读。
+  current_alternative_en: Brokerage apps for holdings and quotes, finance sites or search for news, then
+    manually matching the two; some users also ask general-purpose AI assistants about individual stocks.
+  usage_reason: 推断：应用把实时行情与 AI 解读放在同一持仓视图内，省去投资者在券商应用、新闻页与搜索之间来回切换并自行拼接的步骤，因此会在快速核对组合变化时选择它；是否长期留在工作流中尚无公开证据。
+  usage_reason_en: 'Inference: by placing real-time quotes and AI explanations inside the same portfolio
+    view, the app removes the step of switching between brokerage app, news pages and search and stitching
+    the picture together, so investors would pick it for quick portfolio checks; no public evidence yet
+    that it stays in the workflow.'

@@ -83,30 +83,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-17</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-18</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未说明用户现有做法；结构上可推断替代方式是分别使用开源交易机器人框架、自建脚本调用模型 API、手工维护提示词与风控清单，再自行拼接部署。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未记录用户现有做法；结构上可推断的替代是自行拼装开源交易机器人、直接调用模型 API、手写提示词与风控清单，或使用商业量化平台与券商自带工具。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势：个人交易者正用开源组件自建 AI 桌面，绕过传统量化终端的高门槛，风控与合规仍是空白。切入：从散户每日风控报告与仓位管理环节卖结果，面向华人散户或加密交易者，按报告份数计费。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较分散拼装，该仓库把机器人、MCP 服务器、桌面提示词与风控清单放在同一处，用户可省去逐个寻找和对接组件的一步，因此愿意自选模型的个人交易者或小团队会在搭建自动化交易台时选择它；公开材料尚无用户反馈证实这一动机。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪该仓库的 README、issue 与 discussion，确认是否公开了从信号生成到下单的可复现部署步骤、风控清单执行方式及实际使用反馈。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较自行拼装，该仓库把机器人、MCP 服务器、桌面提示词与风控清单放在同一处，用户可少做跨仓库查找与版本对齐，并在下单前按现成清单核对风险，因此会在自建 AI 交易流程、又不想从零整合组件时选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪该仓库的 README、issue 与 discussion，确认是否披露券商接入、下单链路与风控执行方式，以及用户实际部署反馈。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>个人交易者或小型量化团队在自建自动化交易流程时，需要把模型调用、交易机器人、MCP 服务器、提示词与风控清单拼成一条从信号生成到下单的链路，并自行选择模型完成部署。</p>
-      <p>公开材料只给出仓库内容清单，未提供用户抱怨或案例；从结构推断，痛点在于这些组件分散在不同仓库与工具中，个人和小团队要自行完成模型接入、机器人编排与风控清单落地，任一环节缺失都会让自动化交易链路无法闭环。</p>
+      <p>个人交易者或小型量化团队成员在自行搭建 AI 辅助交易流程时，需要把模型调用、交易机器人、MCP 服务器、提示词与风控清单拼成一条从信号生成到下单的链路，并完成每日盘前检查与风险核对。</p>
+      <p>公开材料只说明仓库整合了这些组件，未给出用户抱怨；从工作流结构推断，痛点是模型、机器人、MCP 与风控规则分散在不同仓库和提示词里，个人或小团队要自行拼装、维护版本并手工核对风控清单，出错代价直接落在真实资金上。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决个人交易者与小团队把模型、交易机器人、MCP 服务器、提示词和风控清单拼成一条交易链路的需求；公开事实仅为仓库内容清单，痛点与不采用代价属工作流结构推理，尚无用户抱怨或案例佐证。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较分散拼装，该仓库把机器人、MCP 服务器、桌面提示词与风控清单放在同一处，用户可省去逐个寻找和对接组件的一步，因此愿意自选模型的个人交易者或小团队会在搭建自动化交易台时选择它；公开材料尚无用户反馈证实这一动机。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪该仓库的 README、issue 与 discussion，确认是否公开了从信号生成到下单的可复现部署步骤、风控清单执行方式及实际使用反馈。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决个人交易者与小团队把模型、机器人、MCP 与风控清单拼成一条交易链路的需求；公开事实仅为仓库组件清单，痛点与不采用代价属工作流结构推理，未获用户反馈佐证。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较自行拼装，该仓库把机器人、MCP 服务器、桌面提示词与风控清单放在同一处，用户可少做跨仓库查找与版本对齐，并在下单前按现成清单核对风险，因此会在自建 AI 交易流程、又不想从零整合组件时选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪该仓库的 README、issue 与 discussion，确认是否披露券商接入、下单链路与风控执行方式，以及用户实际部署反馈。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -114,28 +114,37 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决个人交易者与小团队把模型、交易机器人、MCP 服务器、提示词和风控清单拼成一条交易链路的需求；公开事实仅为仓库内容清单，痛点与不采用代价属工作流结构推理，尚无用户抱怨或案例佐证。</p>
+          <p>它解决个人交易者与小团队把模型、机器人、MCP 与风控清单拼成一条交易链路的需求；公开事实仅为仓库组件清单，痛点与不采用代价属工作流结构推理，未获用户反馈佐证。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://aidesk.trade" target="_blank" rel="noopener">ai-trading-desk · 2026-12-12 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库收藏数从 90 升至 120 说明社区关注度上升，但收藏与关注不能证明目标交易者持续使用或形成共识；公开材料缺少 issue、讨论或部署反馈来显示谁在何种场景实际采用。</p>
+          <p>仓库收藏从 90 增至 124，说明开发者社区持续关注，但收藏只反映关注度，公开材料没有部署、issue 讨论或用户反馈证明目标交易者已把它留在工作流中。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://aidesk.trade" target="_blank" rel="noopener">ai-trading-desk · 2026-12-12 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>这是开源仓库，公开材料未显示定价、付费主体或收入路径；可能的付费方为自建交易台的小型量化团队或模型服务方，但属判断而非已验证事实，存在仅靠关注度支撑的风险。</p>
+          <p>公开材料未披露定价、付费主体或收入路径；作为开源仓库，钱可能来自 to B 支持服务或 to VC，这是判断而非已验证事实，缺少付费证据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料只描述仓库包含的组件，未提供从信号生成到下单的可复现交付证据，也未说明风控清单如何强制执行及人工与安全边界，交付确定性尚无法核对。</p>
+          <p>公开材料未说明从信号生成到下单的完整交付链路、券商接入方式及人工与安全边界，无法核对承诺能否确定性交付，也未见可复现实测。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://aidesk.trade" target="_blank" rel="noopener">ai-trading-desk · 2026-12-12 ↗</a>
+          </div>
         </article>
       </div>
     </details>
@@ -158,7 +167,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-17。未发现仅限该覆盖范围。 · 2026-12-17</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-18。未发现仅限该覆盖范围。 · 2026-12-18</p>
       </div>
     </div>
   </section>
@@ -227,7 +236,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%95%86%E4%B8%9A">
-        AI + 商业 共 717 个 →
+        AI + 商业 共 730 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +328,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3941 个案例 · 178 份生意判断</span>
+    <span>4031 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-18</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

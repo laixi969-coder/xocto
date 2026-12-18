@@ -214,3 +214,54 @@
     CC BY-NC-SA 4.0 textbook with hands-on labs and editable Typst source, so teachers can adopt and adapt
     chapters directly and students can read and experiment together, reducing the burden of assembling
     materials and writing labs from scratch; no user feedback yet confirms this choice.'
+- id: req-full-ai-xue-2026-12-18
+  project_slug: ai-xue
+  level: full
+  reviewed_at: '2026-12-18T02:02:33Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决高中 AI 通识课缺结构化教材、教师需自行拼凑讲义与实验的痛点；公开材料显示已交付 178 页中文上下册、71 页英文第二册与 20 个边界练习，Typst 源码可改，交付确定。这是工作流结构推理，尚无用户抱怨或案例直接佐证痛点强度。
+    evidence_ids:
+    - ev-850a4cb1ff7de57a
+    - ev-352ab99288ff6695
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏从 858 升至 948，说明社区关注度上升，但收藏与关注只属规模信号，不能证明高中师生持续使用或已将其留在备课与自学工作流中；缺少课堂采用、复刻使用或用户评价证据。
+    evidence_ids:
+    - ev-850a4cb1ff7de57a
+    - ev-ea579dd3b626b7c1
+  - gate: model
+    status: insufficient
+    reason: 教材以 CC BY-NC-SA 4.0 免费发布，Typst 主题与脚本为 MIT，公开材料未说明谁付费、是否有学校采购或捐赠路径；这是商业证据缺口，不反推需求不存在。
+    evidence_ids:
+    - ev-850a4cb1ff7de57a
+  - gate: truth
+    status: supported
+    reason: 交付物为可下载的高清 PDF 与可编译的 Typst 源码，内容与许可公开可核对，交付确定发生；但公开材料未说明实验环境依赖、安全边界与人工审核流程，需后续文档补充。
+    evidence_ids:
+    - ev-850a4cb1ff7de57a
+    - ev-352ab99288ff6695
+  next_validation: 追踪项目仓库的 issue、discussion 与 README 更新，确认是否有高中教师公开报告课堂采用、复刻改编或实验部署记录。
+  market: ''
+  job: 高中教师准备 AI 通识课、高中生自学 LLM 数学基础时，需要一套与课标对齐、含可动手实验的结构化教材，并能在本地修改后用于备课或课堂。
+  job_en: High school teachers preparing AI literacy lessons and students self-studying LLM math foundations
+    need a curriculum-aligned, structured textbook with hands-on labs that can be locally adapted for
+    lesson prep or classroom use.
+  pain: 公开材料显示 AI 通识课教材稀缺且分散，教师需自行拼凑讲义与实验，学生缺少从数学基础到 LLM 的连贯材料；不解决的后果是备课成本高、实验难以落地。这是基于产品定位与工作流的结构推理，尚无用户抱怨或案例直接佐证。
+  pain_en: Public materials indicate AI literacy textbooks are scarce and fragmented; teachers must assemble
+    handouts and labs themselves, and students lack a coherent path from math foundations to LLMs. The
+    consequence is high prep cost and hard-to-run labs. This is structural inference from product positioning
+    and workflow, not direct user complaint or case evidence.
+  current_alternative: 教师通常自行搜集零散讲义、开源课程与在线教程拼凑课时，学生依赖通用 AI 科普文章或视频；这些替代缺少与课标对齐的结构化实验与可修改源码。
+  current_alternative_en: Teachers typically assemble scattered handouts, open courses, and online tutorials
+    into lessons, while students rely on general AI explainers or videos; these alternatives lack curriculum-aligned
+    structured labs and editable source.
+  usage_reason: 相较自行拼凑讲义，产品以 178 页中文上下册与 71 页英文第二册提供成体系的数学基础与 20 个边界练习，并开放 Typst 源码与 MIT 脚本，教师可直接改题、改实验用于课堂，学生可按册自学；因此需要现成结构化教材的师生会优先选择它。这是基于交付形态的推断，尚无用户反馈证实。
+  usage_reason_en: Compared with assembling handouts, the product offers a coherent 178-page Chinese two-volume
+    set and a 71-page English Vol. 2 with 20 boundary exercises, plus Typst source and MIT scripts so
+    teachers can adapt problems and labs for class and students can self-study by volume; teachers and
+    students needing ready structured material would choose it. This is inference from delivery form,
+    not confirmed by user feedback.

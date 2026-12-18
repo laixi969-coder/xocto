@@ -217,3 +217,57 @@
     reuse components and feed execution results back to drive correction, cutting repeated setup and manual
     evaluation logging per iteration; medical AI engineers who need fast specialty-agent iteration would
     choose it when self-built pipelines are costly.'
+- id: req-full-sage-med-harness-2026-12-18
+  project_slug: sage-med-harness
+  level: full
+  reviewed_at: '2026-12-18T02:07:34Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决医学 AI 工程师为科室搭建专科智能体时组件分散、反馈迭代需重复搭建的需求；公开材料仅给出组件生态与任务反馈定位，痛点刚性来自工作流结构推理而非用户口述，交付闭环（发现能力—组装—反馈修正）可确定。
+    evidence_ids:
+    - ev-1b7c2e40b2135bfe
+    - ev-a3d3f1a409a79969
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从 80 升至 93，说明英文开发者生态已注意到该项目，但收藏与关注只反映关注度，不能证明目标用户已持续使用或形成强场景共识；中文生态检索未发现相关公开资料。
+    evidence_ids:
+    - ev-1b7c2e40b2135bfe
+    - ev-a3d3f1a409a79969
+    - ev-8c471fb0334c27f4
+  - gate: model
+    status: insufficient
+    reason: 这是开源组件库，公开材料未披露定价、付费主体或商业路径；钱可能来自医院/医疗 IT 采购、企业定制或开源赞助，属判断而非已验证事实，缺少付费与单位经济证据。
+    evidence_ids:
+    - ev-1b7c2e40b2135bfe
+  - gate: truth
+    status: insufficient
+    reason: 公开材料只有一句产品定位与仓库收藏数，缺少部署文档、可复现的临床任务评测结果，以及医疗场景下人工复核与安全边界说明，交付能否稳定发生尚未核验。
+    evidence_ids:
+    - ev-1b7c2e40b2135bfe
+    - ev-a3d3f1a409a79969
+  next_validation: 追踪该仓库的 README、issue 与 discussion，确认是否有具体科室的部署案例、可复现的临床任务评测结果及人工复核边界说明。
+  market: ''
+  job: 医学 AI 工程师或临床信息系统开发者在为某科室搭建专科智能体时，需要把分散的模型能力、工具与评测流程组装成可运行、可迭代的临床任务智能体，并依据任务执行结果反复修正其行为。
+  job_en: A medical AI engineer or clinical informatics developer building a specialty agent for a department
+    must assemble scattered model capabilities, tools and evaluation loops into a runnable clinical-task
+    agent, then iteratively correct its behavior from task execution results.
+  pain: 公开材料只给出“发现能力—构建智能体—用任务反馈改进”的组件生态定位，未提供用户抱怨或案例；从工作流结构推断，专科智能体开发中能力接入、组件复用与反馈迭代通常分散在多个脚本和评测流程里，缺少统一组件与反馈回路会让每次迭代重复搭建，且难以判断改动是否真的改善了临床任务表现。
+  pain_en: 'Public materials give only the positioning of a component ecosystem for discovering capabilities,
+    building agents and improving via task feedback, with no user complaints or cases; by workflow inference,
+    specialty-agent development typically spreads capability integration, component reuse and feedback
+    iteration across ad-hoc scripts and evaluation pipelines, so without a unified component and feedback
+    loop each iteration is rebuilt and improvements on clinical tasks are hard '
+  current_alternative: 公开材料未说明现有替代；从结构推断，开发者通常自行编写胶水代码，把通用智能体框架、医学模型 API 与自建评测脚本拼装起来，或直接基于通用 agent 框架手工改造。
+  current_alternative_en: Public materials do not name current alternatives; by structural inference,
+    developers typically write glue code combining general agent frameworks, medical model APIs and self-built
+    evaluation scripts, or hand-modify a general agent framework.
+  usage_reason: 推断：相较自行拼装胶水代码与评测脚本，该组件库把可发现的能力组件与“任务执行结果→反馈→修正”的回路放在同一套结构中，开发者可直接组装并复用反馈信号，减少每轮迭代重新接线和重写评测的步骤，因此正在为具体科室迭代专科智能体的医学
+    AI 工程师会在需要快速验证改动效果时选择它。
+  usage_reason_en: 'Inference: compared with hand-assembled glue code and evaluation scripts, the component
+    library places discoverable capability components and a task-result-to-feedback-to-correction loop
+    in one structure, so developers can assemble and reuse feedback signals instead of rewiring and rewriting
+    evaluation each round; medical AI engineers iterating a specialty agent for a specific department
+    would choose it when they need to verify whether a change actually improves task results.'

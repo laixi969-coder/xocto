@@ -211,3 +211,48 @@
     highlight moments, has Claude judge which clips are worth cutting, and posts from the user''s own
     accounts, removing the segment-by-segment review and repeated upload steps; streamers or operators
     who regularly convert long streams into short clips would choose it after a stream ends.'
+- id: req-full-operator-clipper-2026-12-18
+  project_slug: operator-clipper
+  level: full
+  reviewed_at: '2026-12-18T02:06:53Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决直播后把长录像剪成短视频并分发到 Shorts/Reels 的需求，痛点是人工回看、剪辑与逐平台上传的重复负担；产品以检测高光、Claude 判断、自有账号发布形成闭环，属工作流结构推理。
+    evidence_ids:
+    - ev-46dd012a919ca3ee
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 122 增至 134，仅显示开发者关注，没有主播或内容运营的采用、留存或持续使用证据。
+    evidence_ids:
+    - ev-46dd012a919ca3ee
+    - ev-b776ac023bf3f89a
+  - gate: model
+    status: insufficient
+    reason: 未披露定价或付费路径；开源自部署可能由主播或内容团队自行承担 Claude 调用与部署成本，这是推断而非已验证事实。
+    evidence_ids:
+    - ev-46dd012a919ca3ee
+  - gate: truth
+    status: insufficient
+    reason: 未说明高光检测准确率、Claude 判断的误剪率、自动发布前的审核环节及账号安全边界，交付确定性缺公开证据。
+    evidence_ids:
+    - ev-46dd012a919ca3ee
+  next_validation: 追踪 operator-clipper 仓库的 README、issue 与 discussion，核验实际部署者是否为主播或内容运营、自动发布前是否有审核环节以及高光判断的误剪反馈。
+  market: ''
+  job: 主播或内容运营在每次 2–8 小时直播结束后，处理直播录像，剪出 30–90 秒高光短视频并发布到 Shorts 和 Reels。
+  job_en: A streamer or content operator, after each 2–8 hour stream, processes the recording to cut 30–90
+    second highlight clips and post them to Shorts and Reels.
+  pain: 长直播录像需要人工回看定位高光、剪辑并逐平台上传，耗时且重复；公开材料未给出具体耗时或频率数据。
+  pain_en: Long stream recordings require manual review to locate highlights, editing and per-platform
+    uploading, which is time-consuming and repetitive; public materials give no specific time or frequency
+    data.
+  current_alternative: 人工回看录像、用剪辑软件剪片，再手动上传到 Shorts 和 Reels；公开材料未说明是否使用其他自动剪辑工具。
+  current_alternative_en: Manually reviewing recordings, editing with video software, then uploading to
+    Shorts and Reels by hand; public materials do not say whether other auto-clipping tools are used.
+  usage_reason: 推断：相较人工回看整段录像再剪辑上传，该工具自动检测高光时刻、由 Claude 判断片段价值并从自有账号发布，省去回看定位和逐平台上传两步，适合直播后需要持续产出短视频的主播。
+  usage_reason_en: 'Inference: compared with manually reviewing the full recording then editing and uploading,
+    the tool auto-detects highlight moments, uses Claude to judge clip value and posts from the user''s
+    own accounts, removing the review-and-locate and per-platform upload steps; suited to streamers who
+    need steady short-video output after streams.'

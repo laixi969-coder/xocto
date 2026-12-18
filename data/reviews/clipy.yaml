@@ -182,3 +182,55 @@
     screenshots as agent context, removing the steps of taking each screenshot, cropping, and writing
     a chronological description; a developer reproducing a UI error or interaction defect for a coding
     agent would choose this one-recording delivery of context.'
+- id: req-full-clipy-2026-12-18
+  project_slug: clipy
+  level: full
+  reviewed_at: '2026-12-18T02:03:30Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者向编码代理传递界面报错与复现步骤的需求，痛点是代理只能读文本、手动截图加文字描述耗时且易漏关键帧；公开材料显示产品以录屏加语音自动产出带时间戳转写与关键帧作为代理上下文，交付路径可确定，属工作流结构推理。
+    evidence_ids:
+    - ev-c828326a0924daaf
+    - ev-32b8e95d1171ae1b
+    - ev-64dc201e67c6203e
+  - gate: consensus
+    status: supported
+    reason: 公开仓库显示面向 Codex、Claude Code 的录屏插件分别有 432、490 个星标，另有 /watch 视频插件 437 星标，说明开发者已关注并围绕编码代理的视觉输入场景形成初步共识；但星标只反映关注度，缺少持续使用与留存证据。
+    evidence_ids:
+    - ev-2c237851222632c9
+    - ev-32b8e95d1171ae1b
+    - ev-64dc201e67c6203e
+  - gate: model
+    status: insufficient
+    reason: 公开材料显示产品开源且插件标注 No account，未出现定价页、付费主体或采购记录；钱可能来自开发者个人订阅或团队采购，但这是判断而非已验证事实，缺少可核验的付费路径。
+    evidence_ids:
+    - ev-c828326a0924daaf
+    - ev-64dc201e67c6203e
+  - gate: truth
+    status: insufficient
+    reason: 公开材料只说明一键安装与 /record、/watch 命令，未见转写与关键帧准确率的可复现测试、失败处理或隐私与安全边界说明，交付能否稳定发生尚缺公开证据。
+    evidence_ids:
+    - ev-32b8e95d1171ae1b
+    - ev-64dc201e67c6203e
+  next_validation: 追踪 clipy-recorder/clipy 仓库的 issue 与 discussion，收集开发者关于转写与关键帧准确率、失败场景及实际替代旧流程的公开反馈。
+  market: ''
+  job: 全栈或前端开发者在用 Claude Code、Codex、Cursor 等编码代理排查界面报错或复现缺陷时，需要把屏幕上的视觉状态和口头说明一起交给代理，让代理据此定位并修改代码。
+  job_en: A full-stack or frontend developer debugging a UI error or reproducing a defect with Claude
+    Code, Codex, or Cursor needs to hand the agent both the on-screen visual state and a spoken explanation
+    so the agent can locate and fix the code.
+  pain: 编码代理只能读文本，开发者必须手动截图、逐张描述界面状态和复现步骤，再把图片与文字拼成上下文；报错或界面问题往往难以用文字精确表达，拼接过程耗时且容易遗漏关键帧。
+  pain_en: Coding agents only read text, so developers must manually screenshot, describe each UI state
+    and reproduction step, and stitch images plus prose into context; visual bugs are hard to express
+    precisely in words, and the stitching step is slow and drops key frames.
+  current_alternative: 手动截图后粘贴到对话并打字描述，或录屏后用外部工具转写再复制进代理；公开材料未显示已有统一的录屏转上下文流程。
+  current_alternative_en: Manually screenshot and paste into the chat with typed descriptions, or record
+    a video and transcribe it with external tools before copying into the agent; public materials show
+    no unified record-to-context flow.
+  usage_reason: 推断：Clipy 在录屏同时采集语音，自动产出带时间戳的转写和关键帧截图并直接作为代理上下文，省去手动截图、逐帧描述和拼接这一步，因此正在用编码代理排查界面问题的开发者会在需要展示而非描述时选择它。
+  usage_reason_en: 'Inference: Clipy captures speech while recording and automatically produces timestamped
+    transcripts plus keyframe screenshots as agent context, removing the manual screenshot, frame-by-frame
+    description, and stitching step; developers debugging UI issues with coding agents would choose it
+    when showing is faster than describing.'

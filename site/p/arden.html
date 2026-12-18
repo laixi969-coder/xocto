@@ -82,38 +82,41 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 工作流推理 · 2026-12-17</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-18</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未描述任何现有替代方式；按任务结构推断，用户目前可能用云端通用助手或 Mac 自带工具处理本机任务，但 Arden 具体替代其中哪一步没有证据。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未说明用户目前如何完成这项工作，也未说明 Arden 替代了云端通用助手或 Mac 自带工具中的哪一步。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
-      <div><dt>xOcto 的判断</dt><dd><strong>问题已识别，需求强度未明</strong>
+      <div><dt>xOcto 的判断</dt><dd><strong>解决问题，但需求刚性不足</strong>
         <p>趋势是个人代理从云端对话转向本地优先，隐私和本机文件访问成为卖点。切入可从对数据留在本机有硬要求的 Mac 用户入手，例如处理敏感文档的个人或小团队，卖点是本地执行而非通用问答。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：若数据必须留在本机，本地运行可减少上传文件的顾虑，但产品接收什么材料、执行什么动作、交付什么结果均未披露，选择理由尚无法成立。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集 Arden 仓库的 README 与发布说明，确认其接收的材料类型、执行动作与交付结果，并核对是否存在真实用户 issue 或 discussion。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：对数据必须留在本机的 Mac 用户，本地运行可能减少上传云端的顾虑，但具体动作与交付未披露，且现有证据与产品无关，选择理由尚不成立。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集该仓库的 README 与发布说明，确认 Arden 具体接收的材料、执行的动作与交付结果，并排除同名大学与餐厅的干扰证据。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>Mac 用户在日常电脑操作中，希望让一个本地运行的代理读取本机文件并代为执行任务，同时要求数据不离开本机。</p>
-      <p>公开材料只给出“开源、本地优先的个人代理”这一句定位，未说明它处理哪类文件、替代旧流程中的哪一步，也未出现用户抱怨或绕过行为，因此痛点无法从证据中识别。</p>
-      <strong>继续观察</strong>
+      <p>Mac 用户在日常电脑操作中希望让一个本地代理读取本机文件并执行任务，同时数据留在本机；但公开材料未说明它接收哪些文件、执行哪些动作、交付什么结果。</p>
+      <p>公开材料只把它描述为本地优先的个人代理，未说明具体处理什么材料、解决哪一步旧流程的麻烦；现有证据全部指向同名大学、餐厅与通用 AI 介绍，无法识别任何用户痛点。</p>
+      <strong>值得拆解</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">公开事实</span><p>Mac 用户在本地运行 Arden 这个开源个人代理，让它读取本机材料并执行任务，数据留在本机；具体接收哪些文件、执行哪些动作以及最终交付什么，公开材料未说明，仍待核验。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：若数据必须留在本机，本地运行可减少上传文件的顾虑，但产品接收什么材料、执行什么动作、交付什么结果均未披露，选择理由尚无法成立。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集 Arden 仓库的 README 与发布说明，确认其接收的材料类型、执行动作与交付结果，并核对是否存在真实用户 issue 或 discussion。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：对数据必须留在本机的 Mac 用户，本地运行可能减少上传云端的顾虑，但具体动作与交付未披露，且现有证据与产品无关，选择理由尚不成立。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集该仓库的 README 与发布说明，确认 Arden 具体接收的材料、执行的动作与交付结果，并排除同名大学与餐厅的干扰证据。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">价值</span>
-            <strong>证据不足</strong>
+            <strong>存在反证</strong>
           </div>
           <p>产品主张帮助用户完成：“Mac 用户在本地运行 Arden 这个开源个人代理，让它读取本机材料并执行任务，数据留在本机；具体接收哪些文件、执行哪些动作以及最终交付什么，公开材料未说明，仍待核验”。具体痛点强度与不采用代价尚未由用户证据核验。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://www.ibm.com/think/topics/artificial-intelligence" target="_blank" rel="noopener">ibm.com ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-17。未发现仅限该覆盖范围。 · 2026-12-17</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-18。未发现仅限该覆盖范围。 · 2026-12-18</p>
       </div>
     </div>
   </section>
@@ -183,11 +186,6 @@
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://github.com/arden-hq/arden" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">Arden</span>
-        <span class="row-desc">采用信号</span>
-        <span class="row-tail">2026-12-17</span>
-      </div></a></li>
       <li><a href="https://www.ibm.com/think/topics/artificial-intelligence" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">ibm.com</span>
         <span class="row-desc">市场对照</span>
@@ -203,13 +201,28 @@
         <span class="row-desc">市场对照</span>
         <span class="row-tail"></span>
       </div></a></li>
-      <li><a href="https://en.wikipedia.org/wiki/Arden" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">en.wikipedia.org</span>
+      <li><a href="https://www.ardenweho.com/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">ardenweho.com</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
       </div></a></li>
       <li><a href="https://arden.ac.uk/student-log" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">arden.ac.uk</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://www.opentable.com/r/arden-restaurant-los-angeles" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">opentable.com</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://github.com/arden-hq/arden" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">Arden</span>
+        <span class="row-desc">采用信号</span>
+        <span class="row-tail">2026-12-17</span>
+      </div></a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Arden" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">en.wikipedia.org</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
       </div></a></li>
@@ -256,7 +269,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=%E9%80%9A%E7%94%A8%E5%8A%A9%E6%89%8B">
-        通用助手 共 188 个 →
+        通用助手 共 190 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -348,7 +361,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3941 个案例 · 178 份生意判断</span>
+    <span>4031 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-18</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

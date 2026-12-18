@@ -134,3 +134,50 @@
     action selection, and voice responses on the machine, reducing data-egress concerns; compared with
     manual operation, it delegates clicks and input to spoken commands. Privacy-conscious users who need
     voice desktop control would choose it in these situations.'
+- id: req-full-localdive-2026-12-18
+  project_slug: localdive
+  level: full
+  reviewed_at: '2026-12-18T02:05:17Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决本地语音操作电脑并避免语音与屏幕数据外传的需求，痛点在于云端语音助手的数据外传顾虑和纯手工键鼠操作的持续负担；公开页面说明本地优先、跨平台语音控制，结构上可交付，但具体任务范围与人工确认边界未披露。
+    evidence_ids:
+    - ev-4259a6e6371cde86
+    - ev-308768a4dd2a2bb6
+  - gate: consensus
+    status: insufficient
+    reason: 开源仓库约 399 星只说明开发者关注，缺少用户评价、客户案例或持续使用证据；公开页面未说明强场景中的采用情况。
+    evidence_ids:
+    - ev-308768a4dd2a2bb6
+  - gate: model
+    status: insufficient
+    reason: 项目为免费开源，未披露定价、付费路径或商业交付方式；收入可能来自支持、托管或捐赠，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-308768a4dd2a2bb6
+    - ev-12346db2b403aa63
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明本地模型资源要求、误点击处理、人工确认机制或安全边界，交付确定性尚不能核验；公开页面仅说明本地运行与四组件可选。
+    evidence_ids:
+    - ev-308768a4dd2a2bb6
+    - ev-4259a6e6371cde86
+  next_validation: 收集 localdive 开源仓库的安装文档、issue 与 discussion，核验本地运行资源要求、支持的操作范围、误操作处理与用户反馈。
+  market: ''
+  job: 需要语音操作电脑且不希望语音、屏幕内容离开本机的用户，在桌面环境中说出或输入指令，由本地决策模型选择动作、执行点击并接收本地语音回应，完成计算机操作。
+  job_en: Users who want voice computer control without voice or screen data leaving the machine speak
+    or type commands in their desktop environment; a local decision model selects actions, performs clicks,
+    and returns local voice responses to complete computer tasks.
+  pain: 云端语音助手会把语音和屏幕内容传出本机，带来隐私顾虑；纯手工操作又需要持续使用键盘和鼠标。公开材料只说明本地优先定位，未提供用户痛点反馈。
+  pain_en: Cloud voice assistants send voice and screen content off-device, raising privacy concerns,
+    while manual operation requires continuous keyboard and mouse use. Public materials state a local-first
+    positioning but provide no user pain feedback.
+  current_alternative: 使用云端语音助手，或手工操作键盘和鼠标；公开材料未列出其他本地语音操作替代品。
+  current_alternative_en: Using cloud voice assistants or manually operating the keyboard and mouse; public
+    materials list no other local voice-control alternatives.
+  usage_reason: 推断：相较云端语音助手，它在本机完成语音识别、动作选择和语音回应，减少数据外传这一步顾虑；重视隐私且需要语音操作桌面的用户会因此选择它。
+  usage_reason_en: 'Inference: compared with cloud voice assistants, it performs speech recognition, action
+    selection, and voice responses on-device, reducing the data-egress concern; privacy-conscious users
+    who need voice desktop control would choose it.'

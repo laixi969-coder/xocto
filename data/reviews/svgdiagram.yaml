@@ -40,3 +40,46 @@
   usage_reason_en: 'Inference: compared with letting AI freely generate charts and then editing them,
     svgdiagram renders locally from JSON using a fixed template library, reducing style rework and editability
     problems; it suits content teams needing consistent chart standards.'
+- id: req-full-svgdiagram-2026-12-18
+  project_slug: svgdiagram
+  level: full
+  reviewed_at: '2026-12-18T02:08:22Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决报告与文档中图表样式不统一、AI 生成结果难编辑、需人工重绘的问题；公开材料显示其以 1,073 个 SVG 模板从 JSON 本地渲染，交付物为可编辑 SVG，价值结构成立，但痛点强度属工作流推理。
+    evidence_ids:
+    - ev-59601a5cb21038fc
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库 87 星的开源关注度，缺少内容团队或报告制作方的使用反馈、案例或持续采用证据，无法判断共识卡在感知、场景还是利益环节。
+    evidence_ids:
+    - ev-59601a5cb21038fc
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露模板库授权方式、渲染次数或订阅定价，付费方可能是内容团队、开发者或企业授权，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-59601a5cb21038fc
+  - gate: truth
+    status: insufficient
+    reason: CLI、MCP 服务与 SDK 的本地渲染能力有说明，但缺少可复现实测来核验模板覆盖、SVG 输出质量以及人工确认边界。
+    evidence_ids:
+    - ev-59601a5cb21038fc
+  next_validation: 收集 svgdiagram 官方文档或仓库 issue/discussion 中的可复现实测，核验 JSON 输入到 SVG 输出的模板覆盖与渲染质量。
+  market: ''
+  job: 内容或产品团队在撰写报告、文档或技术说明时，把结构化数据交给 AI 代理，需要得到样式统一、可继续编辑的 SVG 图表并嵌入文档。
+  job_en: Content or product teams writing reports, docs or technical explainers hand structured data
+    to an AI agent and need consistent, still-editable SVG diagrams to embed in the document.
+  pain: 公开材料只说明产品提供 1,073 个出版级 SVG 模板并可从 JSON 本地渲染；AI 直接生成图表时样式漂移、难以二次编辑、需人工重绘的痛点属于工作流结构推理，尚无用户抱怨或案例佐证。
+  pain_en: Public material only states the product offers 1,073 publication-grade SVG templates rendered
+    locally from JSON; the pain of AI-generated charts drifting in style, being hard to re-edit and needing
+    manual redrawing is a workflow inference, not yet backed by user complaints or cases.
+  current_alternative: 团队通常在设计工具里手工绘图、套用零散模板，或让 AI 输出图表代码后再人工修改样式。
+  current_alternative_en: Teams typically draw by hand in design tools, reuse scattered templates, or
+    let AI emit chart code and then fix the styling manually.
+  usage_reason: 推断：相较让 AI 自由生成图表再人工修图，svgdiagram 用固定模板库从 JSON 本地渲染，省去逐张调整样式和重绘的步骤，因此需要统一图表规范的内容团队会在批量出图时选择它。
+  usage_reason_en: 'Inference: instead of letting AI freely generate charts and then fixing them by hand,
+    svgdiagram renders locally from JSON against a fixed template library, removing per-chart restyling
+    and redrawing; content teams needing consistent chart standards would pick it for batch diagram production.'

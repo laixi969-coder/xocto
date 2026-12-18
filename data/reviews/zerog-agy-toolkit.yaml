@@ -163,3 +163,55 @@
     logs and account configs, aggregates per-account token consumption and switches the active session
     directly, removing manual aggregation and repeated logins, so multi-account developers would choose
     it when quota nears its limit or usage must be reconciled.'
+- id: req-full-zerog-agy-toolkit-2026-12-18
+  project_slug: zerog-agy-toolkit
+  level: full
+  reviewed_at: '2026-12-18T02:09:31Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多账号 Antigravity 开发者的配额可见性与切换需求：原生界面不聚合跨账号 token 消耗，额度耗尽会打断编码会话，用户只能手动逐个查看。产品以本地日志聚合与一键切换给出确定交付，属工作流结构推理，尚无用户抱怨或案例佐证。
+    evidence_ids:
+    - ev-40502ce8c7c18957
+    - ev-076879e35f2aee23
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从 41 升至 49 后回落至 46，说明社区有持续关注，但收藏与关注属规模信号，不能证明目标开发者已把它留在日常工作流；缺少 issue、讨论或用户反馈说明谁在何种场景使用。
+    evidence_ids:
+    - ev-40502ce8c7c18957
+    - ev-6c3452c57abcf0a3
+    - ev-dfed5077641f4319
+  - gate: model
+    status: insufficient
+    reason: 公开材料无定价页、赞助或付费记录，开源仓库本身不构成收入路径；可能的付费方是重度多账号开发者或团队（判断，非已验证事实），需观察是否出现付费版本或企业支持。
+    evidence_ids:
+    - ev-40502ce8c7c18957
+  - gate: truth
+    status: insufficient
+    reason: 功能清单声称本地优先、读取请求日志与账号配置并切换会话，但缺少部署文档、可复现实测或 issue 记录来确认交付稳定发生，以及代理与账号切换的安全边界和人工介入点。
+    evidence_ids:
+    - ev-40502ce8c7c18957
+    - ev-076879e35f2aee23
+  next_validation: 追踪该仓库的 README、issue 与 discussion，确认是否有用户报告实际部署场景、替代的旧流程及配额切换的使用结果。
+  market: ''
+  job: 使用 Google Antigravity 的 AI 应用开发者在本地处理请求日志与多账号配置，需要看清各账号的配额与 token 消耗、在额度耗尽前切换活跃账号，并让界面以母语可用，以完成持续的编码会话。
+  job_en: AI application developers using Google Antigravity handle local request logs and multi-account
+    configs to see per-account quota and token consumption, switch the active account before quota runs
+    out, and use the UI in their own language during ongoing coding sessions.
+  pain: 公开材料只给出功能清单，未提供用户抱怨；从工作流结构推断，Antigravity 原生界面缺少跨账号用量聚合与额度预警，开发者只能逐个账号查看或凭感觉切换，额度耗尽时正在进行的编码会话被打断，非英语用户还要面对未翻译界面。
+  pain_en: Public materials list features only, with no user complaints; by workflow inference, Antigravity's
+    native UI lacks cross-account usage aggregation and quota alerts, so developers check accounts one
+    by one or switch by guesswork, an exhausted quota interrupts an in-progress coding session, and non-English
+    users face an untranslated UI.
+  current_alternative: 当前替代方式是手动在 Antigravity 内切换账号、逐个查看额度页面，或自行写脚本解析本地日志；非英语用户依赖浏览器翻译或自行改界面。
+  current_alternative_en: Today users switch accounts manually inside Antigravity, check quota pages one
+    by one, or write their own scripts to parse local logs; non-English users rely on browser translation
+    or hand-editing the UI.
+  usage_reason: 推断：相较手动逐账号查看，该工具直接读取本地请求日志与账号配置，一次聚合各账号 token 消耗并输出可核对报表，把“逐个查额度再决定切换”压缩为一次查看加一次切换，因此多账号重度使用
+    Antigravity 的开发者会在额度临近耗尽时选择它。
+  usage_reason_en: 'Inference: versus checking accounts one by one, the tool reads local request logs
+    and account configs to aggregate per-account token consumption into a verifiable report, collapsing
+    ''check each quota then decide to switch'' into one view plus one switch, so heavy multi-account Antigravity
+    users adopt it when quota nears exhaustion.'

@@ -127,3 +127,48 @@
   usage_reason_en: 'Inference: compared with manually tracing connections from a drawing, it recognizes
     the schematic and gives step-by-step build guidance, reducing pin-matching and layout planning; students
     or prototypers without an existing tutorial would choose it, though recognition accuracy is unverified.'
+- id: req-full-circuitplancom-2026-12-18
+  project_slug: circuitplancom
+  level: full
+  reviewed_at: '2026-12-18T02:03:19Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决从电路原理图到面包板接线的转换需求：学生或原型制作者需把图纸上的元件与连线变成可执行的接线步骤，旧流程靠人工对照引脚和连线，初学者易接错且排查耗时。这是工作流结构推理，公开材料未提供用户抱怨或采用数据。
+    evidence_ids:
+    - ev-b9c6f5cf81692147
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料没有学生或原型制作者采用、完成搭建或重复使用的证据；市场覆盖记录显示英文生态供给新兴、需求未知，中文生态未发现，无法判断共识是否形成。
+    evidence_ids:
+    - ev-b9c6f5cf81692147
+  - gate: model
+    status: insufficient
+    reason: 未披露定价或付费路径；可能由教学实验室或硬件团队按课程、项目付费，但这是判断，不是已验证事实，公开材料没有收入或采购记录。
+    evidence_ids:
+    - ev-b9c6f5cf81692147
+  - gate: truth
+    status: insufficient
+    reason: 原理图识别范围、步骤准确性及错误接线风险均未在公开材料中核验，人工复核边界不明；现有证据仅为市场覆盖查询，不能证明产品能确定性交付。
+    evidence_ids:
+    - ev-b9c6f5cf81692147
+  next_validation: 收集项目官网或仓库中的示例、issue 与讨论，核验原理图识别准确率、面包板步骤正确性与错误接线处理方式。
+  market: ''
+  job: 电子工程学生或硬件原型制作者在拿到纸质或电子电路原理图、准备在面包板上搭建实物时，需要把原理图上的元件与连线转换成可逐步执行的接线动作，以完成实物搭建。
+  job_en: Electronics students or hardware prototypers who have a circuit schematic and want to build
+    it on a breadboard need to convert the schematic's components and connections into step-by-step wiring
+    actions to complete the physical build.
+  pain: 从原理图到面包板接线需要人工对照引脚、元件和连线，初学者容易接错，排查错误也耗时；公开材料未提供用户抱怨或采用数据，此痛点来自工作流结构推理。
+  pain_en: Moving from a schematic to breadboard wiring requires manually matching pins, components, and
+    connections; beginners often miswire and troubleshooting is time-consuming. Public materials provide
+    no user complaints or adoption data; this pain is inferred from workflow structure.
+  current_alternative: 用户通常对照原理图手工接线，或查阅教程、视频和面包板布局图；公开证据中没有直接描述这一旧做法的材料。
+  current_alternative_en: Users typically wire by hand while reading the schematic, or consult tutorials,
+    videos, and breadboard layout diagrams; no public evidence directly describes this old practice.
+  usage_reason: 推断：相较对照图纸手工推演接线，它通过拍摄原理图并识别元件与连线，直接生成逐步搭建指导，减少引脚对照和布局规划步骤；电子工程学生和硬件原型制作者在缺少现成教程时会选择它，但识别准确性尚未核验。
+  usage_reason_en: 'Inference: compared with manually tracing connections from a drawing, it photographs
+    the schematic, recognizes components and connections, and generates step-by-step build guidance, reducing
+    pin-matching and layout planning; electronics students and hardware prototypers without an existing
+    tutorial would choose it, though recognition accuracy is unverified.'

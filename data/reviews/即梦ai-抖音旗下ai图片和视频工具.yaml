@@ -113,3 +113,49 @@
   usage_reason_en: 'The task is: Make images and video in 即梦, then post the work straight to Douyin. Monthly
     actives: 87 million. Public materials do not yet explain why users choose this product over their
     existing approach.'
+- id: req-full-即梦ai-抖音旗下ai图片和视频工具-2026-12-18
+  project_slug: 即梦ai-抖音旗下ai图片和视频工具
+  level: full
+  reviewed_at: '2026-12-18T02:09:38Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是创作者与运营高频产出图片、视频素材并发布到抖音的需求，痛点是拍摄与素材采购成本高、生成与发布链路割裂；公开材料给出产品定位与八千七百万月活，说明存在真实使用，但痛点强度属工作流结构推理，缺用户原话。
+    evidence_ids:
+    - ev-e4ee087ee583f722
+    - ev-9496e46be59d3dd6
+  - gate: consensus
+    status: supported
+    reason: 公开采用数据显示月活约8736万、环比下降3.33%，说明已有大规模使用与关注；但该指标只证明规模，不能证明持续留存或复购，且环比为负提示近期活跃度回落。
+    evidence_ids:
+    - ev-e4ee087ee583f722
+    - ev-9496e46be59d3dd6
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、会员档位或付费转化，钱可能来自抖音生态内的C端订阅与创作者付费，也可能来自广告与平台导流，这是判断而非已验证事实，缺定价页与付费数据。
+    evidence_ids:
+    - ev-e4ee087ee583f722
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明生成内容的版权归属、审核与安全边界，也未给出可复现的生成质量或交付稳定性证据，无法核对承诺能否确定性交付。
+    evidence_ids:
+    - ev-9496e46be59d3dd6
+  next_validation: 追踪即梦官网或抖音内的会员定价页与公开用户评价，核验付费档位、生成额度与内容审核规则，确认月活是否转化为付费与持续使用。
+  market: ''
+  job: 短视频创作者、电商与营销运营在需要批量产出配图、封面和短片素材时，用即梦输入文字或图片提示生成画面与视频，并把成品直接发布到抖音完成内容更新。
+  job_en: 'Make images and video in 即梦, then post the work straight to Douyin. Monthly actives: 87 million.'
+  pain: 公开材料只给出产品定位与月活规模，未直接记录用户抱怨；从工作流结构推断，痛点是自拍、找素材或外包拍摄成本高、周期长，且生成工具与发布平台分离时还要下载、转码、再上传，素材产出速度跟不上日更节奏。
+  pain_en: Public materials give only positioning and MAU, not user complaints; by workflow inference
+    the pain is that shooting, stock sourcing or outsourcing is costly and slow, and when the generator
+    is separate from the publishing platform users must download, transcode and re-upload, so asset output
+    lags a daily posting cadence.
+  current_alternative: 旧做法是实拍或购买图库素材、外包剪辑，或用其他通用文生图/文生视频工具生成后再手动导出上传到抖音；公开材料未说明这些替代方式的具体占比。
+  current_alternative_en: The old route is shooting or buying stock assets, outsourcing editing, or generating
+    in generic text-to-image/video tools and then manually exporting and uploading to Douyin; public materials
+    do not quantify how much each alternative is used.
+  usage_reason: 推断：相较旧做法，即梦把提示词生成图片/视频与抖音发布放在同一链路，省去素材采购或拍摄环节以及导出、转码、二次上传的步骤，因此需要高频更新短视频素材的创作者和运营会在赶日更或做批量封面时选择它；该动机为结构推理，非用户口述。
+  usage_reason_en: 'The task is: Make images and video in 即梦, then post the work straight to Douyin. Monthly
+    actives: 87 million. Public materials do not yet explain why users choose this product over their
+    existing approach.'

@@ -1018,3 +1018,46 @@
     assistants from different vendors in one workspace and keeps memory and task state, removing the step
     of re-pasting context and restating the task on model switch; developers who need to compare or swap
     models within one task would choose it.'
+- id: req-full-cindy-2026-12-18
+  project_slug: cindy
+  level: full
+  reviewed_at: '2026-12-18T02:03:16Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“把不同家的写代码助手收进同一工作区，中途换模型，记忆和任务不丢”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 cindy 公开仓库的 issue 与 discussion，以及官网定价页或部署文档，核对跨模型切换后记忆与任务保留的可复现结果及付费路径。
+  market: ''
+  job: 开发者在同一任务中需要切换不同厂商的写代码助手（如换模型或换工具）时，把上下文、记忆和未完成的任务收进同一工作区，继续推进编码任务而不必重述背景。
+  job_en: When a developer switches between coding assistants from different vendors mid-task, they consolidate
+    context, memory and unfinished work into one workspace so the coding task can continue without restating
+    background.
+  pain: 公开材料只给出产品定位（跨厂商助手、中途换模型、记忆与任务不丢），未提供用户抱怨或案例；从工作流结构推断，痛点是换工具时上下文与任务状态断裂、需要重新粘贴背景和重做已完成的步骤，且多套助手并行时状态分散。
+  pain_en: Public materials only state the positioning (multi-vendor assistants, mid-task model switching,
+    memory and tasks preserved) with no user complaints or cases; by workflow inference, the pain is broken
+    context and task state on switching tools, forcing re-pasting background and redoing steps, plus scattered
+    state across parallel assistants.
+  current_alternative: 公开材料未说明现有替代；结构上可推断的旧做法是分别在各厂商的 IDE 插件或网页对话中工作，靠手工复制粘贴上下文、维护自己的笔记或提示词文件来衔接。
+  current_alternative_en: Public materials do not describe current alternatives; the structurally inferred
+    old practice is working separately in each vendor's IDE plugin or web chat, manually copying context
+    and keeping personal notes or prompt files to bridge sessions.
+  usage_reason: 推断：相较手工复制上下文到各家助手，cindy 把记忆与任务状态放在同一工作区，切换模型时无需重新粘贴背景或重建任务，因此频繁在多个编码助手间切换、或受限于单一模型额度的开发者会在中途换模型时选择它；此为结构推理，非用户反馈。
+  usage_reason_en: 'Inference: versus manually copying context between assistants, cindy keeps memory
+    and task state in one workspace so switching models requires no re-pasting of background or task rebuild;
+    developers who frequently switch coding assistants or hit single-model limits would choose it mid-task.
+    This is structural reasoning, not user feedback.'

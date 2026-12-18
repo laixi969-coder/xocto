@@ -82,21 +82,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-17</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-18</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>用户本可在白天用同一订阅直接让 AI 编码代理按需生成代码，或干脆不生成；公开材料未显示存在被替代的旧流程。</dd></div>
+      <div><dt>替代了什么</dt><dd>用户本可在白天用同一订阅的 AI 编码代理（如 Claude Code、Copilot）按需生成代码，或直接手动开发；公开材料未说明 sleepytoken 替代了哪一步旧流程。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>解决问题，但需求刚性不足</strong>
         <p>趋势：AI 订阅制让大量 token 配额闲置，&#39;闲置算力&#39;正成为可被调度的资源。切入：面向独立开发者与内容创作者，把&#39;白天攒 idea、夜里出初稿&#39;变成可重复的自动化流水线；若出现托管版，按交付项目数收费而非按席位，避开模型壁垒。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：夜间无人值守批量产出可省去逐条发起提示的步骤，但产出质量与可运行性未核验，且用户仍需醒来后审查返工，因此选择动机弱于直接按需使用代理。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 sleepytoken 仓库的 issue 与 discussion，查看是否有用户报告夜间生成结果被实际采用或返工，以及是否出现付费或部署需求。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：它通过读取本地会话数据库、挑选“最佳想法”、自动写计划并批量生成骨架，省去用户逐条挑选和发起提示的步骤；但输出质量与可运行性未核验，且“消耗剩余配额”本身不是用户可核对的结果改善，因此选择动机薄弱。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 sleepytoken 仓库的 issue 与 discussion，以及独立评价，确认是否有用户报告夜间生成骨架的实际可运行结果与重复使用情况。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>持有 Claude、Copilot 等 AI 订阅的开发者或独立创作者，在夜间把笔记与历史会话中尚未动手的想法交给工具，批量生成项目骨架、文档或脚本，醒来后审查并继续开发。</p>
-      <p>公开材料只说明订阅配额月末用不完，未给出用户抱怨、不采用代价或频率证据；配额闲置本身是沉没成本焦虑，而非必须完成的任务。</p>
+      <p>持有 Claude、Copilot 等 AI 订阅的开发者或独立创作者，在夜间把笔记、会话记录里积压的想法交给工具，希望醒来后拿到可审查的项目骨架（仓库、文档、脚本），再继续开发。</p>
+      <p>公开材料只说明“剩余 token 未用完”这一资源浪费，未给出用户抱怨、不采用代价或频率证据；未用完的配额本身不构成刚性痛点，因为配额到期作废并不造成实际损失。</p>
       <strong>值得拆解</strong>
     </details>
 
@@ -104,8 +104,8 @@
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">公开事实</span><p>面向持有 AI 订阅（Claude、Copilot 等）且月末配额未用尽的开发者与独立创作者。工具在夜间自动读取用户笔记与想法，调用剩余 token 批量生成项目骨架（代码仓库、文档或脚本），用户醒来后审查并继续开发。具体输出质量与可运行性仍待核验。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：夜间无人值守批量产出可省去逐条发起提示的步骤，但产出质量与可运行性未核验，且用户仍需醒来后审查返工，因此选择动机弱于直接按需使用代理。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 sleepytoken 仓库的 issue 与 discussion，查看是否有用户报告夜间生成结果被实际采用或返工，以及是否出现付费或部署需求。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：它通过读取本地会话数据库、挑选“最佳想法”、自动写计划并批量生成骨架，省去用户逐条挑选和发起提示的步骤；但输出质量与可运行性未核验，且“消耗剩余配额”本身不是用户可核对的结果改善，因此选择动机薄弱。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 sleepytoken 仓库的 issue 与 discussion，以及独立评价，确认是否有用户报告夜间生成骨架的实际可运行结果与重复使用情况。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -157,7 +157,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-17。未发现仅限该覆盖范围。 · 2026-12-17</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-18。未发现仅限该覆盖范围。 · 2026-12-18</p>
       </div>
     </div>
   </section>
@@ -236,7 +236,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1156 个 →
+        AI + 开发 共 1188 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -328,7 +328,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3941 个案例 · 178 份生意判断</span>
+    <span>4031 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-18</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

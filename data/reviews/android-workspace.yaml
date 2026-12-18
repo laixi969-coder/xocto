@@ -164,3 +164,57 @@
     the product puts agent chat, diff viewing and an Alpine terminal in one touch-friendly Material 3
     interface, cutting app switching and the effort of locating changes on a small screen, so mobile developers
     who receive agent output while commuting or away and need a quick confirmation would choose it.'
+- id: req-full-android-workspace-2026-12-18
+  project_slug: android-workspace
+  level: full
+  reviewed_at: '2026-12-18T02:02:43Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决移动开发者在离开工位时审查 AI 代码改动并执行终端命令的需求；公开说明显示产品把 Antigravity 对话、diff 查看与 Alpine Linux 终端整合进触屏界面，结构上可减少等回电脑或切换远程工具的延迟，属工作流推理，尚无用户痛点或采用证据。
+    evidence_ids:
+    - ev-74c71e9c1cec8c68
+    - ev-905d4b8a0ab62cb8
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏从 42 增至 53 说明社区有关注，但收藏不是持续使用或强场景证据；公开材料没有 issue、讨论或用户反馈说明谁在何种情况下实际使用，共识卡在场景与采用证据。
+    evidence_ids:
+    - ev-74c71e9c1cec8c68
+    - ev-905d4b8a0ab62cb8
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或收入路径；作为开源项目，可能的付费方是个人开发者或企业，但这是判断而非已验证事实，缺少定价页与采购记录。
+    evidence_ids:
+    - ev-74c71e9c1cec8c68
+  - gate: truth
+    status: insufficient
+    reason: 公开说明只列出功能，未提供部署文档、可复现实测或 issue 记录来证明 Antigravity 引擎在手机上稳定运行、diff 审查与终端命令能确定性交付，人工与安全边界也未说明。
+    evidence_ids:
+    - ev-74c71e9c1cec8c68
+    - ev-905d4b8a0ab62cb8
+  next_validation: 追踪 Android-Workspace 仓库的 issue、discussion 与 README 更新，确认是否有用户报告在手机上实际审查 AI 改动或执行终端命令的场景与结果。
+  market: ''
+  job: 移动开发者在通勤、外出或离开工位时，用 Android 手机打开 Antigravity 编码代理，处理 AI 生成的代码改动：查看对话与 diff、用语音下达指令，并在 Alpine Linux
+    终端里执行命令，完成审查与后续操作。
+  job_en: 'Mobile developers, while commuting or away from their desk, open the Antigravity coding agent
+    on an Android phone to handle AI-generated code changes: review chat and diffs, issue voice commands,
+    and run commands in an Alpine Linux terminal to complete review and follow-up work.'
+  pain: 公开材料只说明产品把 Antigravity 引擎、diff 查看和终端整合进触屏界面，未提供用户抱怨或案例；从工作流结构推断，痛点是离开工位时无法及时审查 AI 改动或执行终端命令，只能等回到电脑，导致审查与修复被延迟。
+  pain_en: Public materials only describe the product integrating the Antigravity engine, diff viewing,
+    and a terminal into a touch interface, with no user complaints or cases; inferred from workflow structure,
+    the pain is being unable to review AI changes or run terminal commands while away from the desk, forcing
+    delays until returning to a computer.
+  current_alternative: 公开材料未说明用户当前做法；结构上可推断的替代是等回到桌面环境再审查 diff 与运行命令，或通过远程桌面、SSH 客户端在手机上操作，但这些方式并非为触屏上的
+    AI 代理审查流程设计。
+  current_alternative_en: Public materials do not state current user practice; structurally inferable
+    alternatives are waiting to return to a desktop to review diffs and run commands, or using remote
+    desktop or SSH clients on a phone, which are not designed for touch-based AI agent review workflows.
+  usage_reason: 推断：相较等回电脑或通用远程桌面，产品把 AI 对话、diff 查看和终端放在同一触屏界面，减少在手机上切换多个工具、手动搬运代码改动的步骤，因此会在通勤或外出时收到 AI
+    改动、需要快速审查或执行命令的移动开发者可能选择它；公开材料尚无用户反馈证实这一动机。
+  usage_reason_en: 'Inference: compared with waiting for a desktop or using generic remote desktop, the
+    product puts AI chat, diff viewing, and a terminal in one touch interface, reducing tool switching
+    and manual code handling on a phone; thus mobile developers who receive AI changes while commuting
+    or away and need quick review or command execution may choose it, though public materials contain
+    no user feedback confirming this motive.'

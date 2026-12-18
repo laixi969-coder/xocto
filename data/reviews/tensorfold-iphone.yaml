@@ -220,3 +220,45 @@
   usage_reason_en: 'Inference: compared with cloud chat, TensorFold runs Qwen4-35B locally on an 8 GB
     iPhone with fully offline inference and data staying on device, removing connectivity and upload steps,
     so privacy-sensitive or network-limited iPhone users would choose it when they need conversation.'
+- id: req-full-tensorfold-iphone-2026-12-18
+  project_slug: tensorfold-iphone
+  level: full
+  reviewed_at: '2026-12-18T02:08:37Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 iPhone 用户在无网或隐私敏感场景下与模型对话的需求，痛点是云端对话依赖联网且需上传内容；仓库显示 8 GB iPhone 可离线运行 Qwen4-35B，交付路径可确定，属结构推理。
+    evidence_ids:
+    - ev-6606f07794652cc2
+  - gate: consensus
+    status: insufficient
+    reason: 仓库有 432 个星标，说明开发者关注，但星标不等于目标用户持续使用；缺少 issue、讨论或评价说明谁在何种场景采用。
+    evidence_ids:
+    - ev-6606f07794652cc2
+  - gate: model
+    status: insufficient
+    reason: 项目为 AGPL-3.0 应用与 Apache 2.0 引擎，未见定价或付费主体；可能靠个人订阅、企业授权或开源赞助，但均为判断而非已验证事实。
+    evidence_ids:
+    - ev-6606f07794652cc2
+  - gate: truth
+    status: insufficient
+    reason: 仓库标注为 preview，未提供可复现的 8 GB iPhone 实测、延迟或内存数据，也未说明语音输入与模型输出的安全边界，交付确定性待公开材料补足。
+    evidence_ids:
+    - ev-6606f07794652cc2
+  next_validation: 追踪 tensorfold-iphone 仓库的 issue、discussion 与发布说明，收集 8 GB iPhone 实测报告和用户使用反馈，确认离线对话的实际交付与采用情况。
+  market: ''
+  job: iPhone 用户在无网络或隐私敏感场景下，用语音或文字与本地模型对话，处理不便上传云端的内容并完成问答。
+  job_en: iPhone users in offline or privacy-sensitive situations converse by voice or text with a local
+    model to handle content they cannot upload to the cloud.
+  pain: 公开材料未记录用户抱怨；结构推理显示，云端对话需联网并上传内容，在无网或敏感材料场景下不可用或带来泄露顾虑。
+  pain_en: Public materials record no user complaints; structural inference is that cloud chat requires
+    connectivity and uploads content, making it unusable offline or risky for sensitive material.
+  current_alternative: 公开材料未说明现有替代；结构推理下，用户可能改用云端聊天应用、手机自带离线助手或放弃对话。
+  current_alternative_en: Public materials do not describe current alternatives; by structural inference
+    users may use cloud chat apps, built-in offline assistants, or abandon the task.
+  usage_reason: 推断：相较云端聊天，它在 8 GB iPhone 上本地运行 Qwen4-35B，推理不出设备，省去联网和上传步骤，使无网或敏感场景用户可直接对话。
+  usage_reason_en: 'Inference: unlike cloud chat, it runs Qwen4-35B locally on an 8 GB iPhone without
+    leaving the device, removing connectivity and upload steps so offline or sensitive-context users can
+    chat directly.'

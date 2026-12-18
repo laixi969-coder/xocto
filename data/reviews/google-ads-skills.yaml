@@ -168,3 +168,50 @@
   usage_reason: 公开材料未说明用户相较现有做法为什么会选择它；候选摘要中的功能描述不能替代使用动机证据。
   usage_reason_en: Public materials do not explain why users would choose it over their existing approach;
     feature descriptions in the candidate summary cannot substitute for usage-motivation evidence.
+- id: req-full-google-ads-skills-2026-12-18
+  project_slug: google-ads-skills
+  level: full
+  reviewed_at: '2026-12-18T02:04:38Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是投手每周巡检多账户时逐表比对搜索词、出价策略与 PMax 结构的负担，漏检会直接浪费预算；交付物是按账户的调整建议清单，人工执行改价改投，闭环可确定。此为工作流结构推理，公开材料未含用户抱怨或代价数据。
+    evidence_ids:
+    - ev-8fc8bedc4c8fda77
+  - gate: consensus
+    status: insufficient
+    reason: 英文生态仅记录为 emerging，中文生态未发现；公开证据中没有目标投手的使用反馈、部署记录或持续采用数据，无法判断共识卡在感知、场景还是利益环节。
+    evidence_ids:
+    - ev-8fc8bedc4c8fda77
+  - gate: model
+    status: insufficient
+    reason: 未见定价页、付费主体或单位经济；可能的付费方是代理机构或独立站运营方，但这只是判断而非已验证事实，公开材料未说明谁付钱。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未提供可复现的审计输出样例、Claude 执行准确率或人工复核边界说明，无法核对建议清单是否稳定可用、是否贴近账户优化的第一性目标。
+    evidence_ids: []
+  next_validation: 追踪该项目的公开仓库 README、issue 与 discussion，确认是否有投手公开贴出实际审计输出样例、部署方式与人工复核边界。
+  market: ''
+  job: 代理机构投手或独立站运营在每周账户巡检时，把 Google Ads 的搜索词报告、Smart Bidding 策略与 Performance Max 结构交给 Claude 执行审计，产出按账户列出的调整建议清单，再由人工在后台改价改投。
+  job_en: An agency PPC specialist or independent-site operator runs a weekly account review, feeding
+    Google Ads search-term reports, Smart Bidding strategies and Performance Max structures into Claude
+    to produce a per-account list of adjustment recommendations, then applies bid and budget changes manually
+    in the Ads UI.
+  pain: 搜索词报告、出价策略与 PMax 结构分散在多个报表和界面中，逐账户人工比对耗时且易漏掉浪费性搜索词或结构错配；漏检会直接消耗广告预算。这是基于任务结构的工作流推理，公开材料未提供用户抱怨或代价数据。
+  pain_en: Search-term reports, bidding strategies and PMax structures are scattered across multiple reports
+    and UIs, so manual per-account comparison is slow and easily misses wasteful search terms or structural
+    mismatches; missed checks burn ad budget directly. This is workflow-structure inference; public materials
+    contain no user complaints or cost data.
+  current_alternative: 目前主要靠投手在 Google Ads 后台逐份导出报表、用表格手工比对，或依赖代理机构内部 SOP 与第三方审计工具；公开材料未记录这些替代做法的实际使用情况。
+  current_alternative_en: Today specialists export reports from the Google Ads UI and compare them manually
+    in spreadsheets, or rely on agency SOPs and third-party audit tools; public materials do not document
+    actual use of these alternatives.
+  usage_reason: 推断：相较手工逐表比对，它把搜索词、出价策略与 PMax 结构拆成结构化审计任务交给 Claude，直接输出按账户排列的调整建议清单，省去投手自己整理报表和逐条归纳的步骤；改价改投仍由人工执行，因此适合需要快速完成多账户巡检、但不愿让模型直接动账户的投手。
+  usage_reason_en: 'Inference: versus manual report-by-report comparison, it decomposes search terms,
+    bidding strategies and PMax structures into structured audit tasks for Claude and returns a per-account
+    adjustment list, removing the step of compiling reports and summarizing findings by hand; bid and
+    budget changes stay manual, so it suits specialists who need fast multi-account reviews without letting
+    a model touch the account.'

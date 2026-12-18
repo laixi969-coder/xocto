@@ -123,3 +123,46 @@
   usage_reason_en: The public materials do not describe the framework's concrete actions, deliverables,
     or difference from existing practice, so no reason for adoption can be explained; the cited evidence
     is unrelated to the product.
+- id: req-full-omega-2026-12-18
+  project_slug: omega
+  level: full
+  reviewed_at: '2026-12-18T02:06:38Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 摘要称其解决多代理长周期协作的编排与监控痛点，但全部引用证据均为腕表品牌 OMEGA 与希腊字母释义，与代理框架无关，无法还原任务、痛点与交付闭环。
+    evidence_ids:
+    - ev-83ec4b4e34e3b442
+    - ev-f5c1c58ad7808010
+    - ev-8a12a157fc4776ee
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 定位该框架的真实仓库地址，自动抓取其 README、issue 与 release 说明，核验代理团队配置方式、长周期运行的实际交付与可靠性反馈。
+  market: ''
+  job: 开发团队在需要让多个 AI 代理持续协作完成长周期任务时，配置并运行代理团队，交付代理执行结果。
+  job_en: Development teams configure and run agent teams when multiple AI agents must collaborate on
+    long-running tasks, delivering the agents' execution results.
+  pain: 公开材料未提供任何用户痛点证据：所引证据全部指向瑞士腕表品牌 OMEGA 与希腊字母 omega 的释义，与多代理长周期协作无关，无法说明用户在哪里难受。
+  pain_en: 'No user-pain evidence is available: every cited source points to the Swiss watch brand OMEGA
+    or the Greek letter omega, unrelated to long-running multi-agent collaboration, so the pain point
+    cannot be stated.'
+  current_alternative: 公开材料未记录任何现有替代方式；仅能从摘要推断团队可能自行编写脚本或用通用代理框架拼接多个代理并人工监控，但无证据支持。
+  current_alternative_en: No current alternative is documented; only the summary hints that teams may
+    hand-write scripts or stitch agents with generic frameworks and monitor manually, which is unsupported
+    by evidence.
+  usage_reason: 无法给出有依据的使用理由：缺少产品文档、仓库说明或用户反馈，无法说明相较旧做法减少了哪一步负担或改善了哪项可核对结果。
+  usage_reason_en: 'No evidence-based usage reason can be given: without product docs, repository description
+    or user feedback, it is impossible to say which step burden is reduced or which verifiable result
+    improves versus the old approach.'

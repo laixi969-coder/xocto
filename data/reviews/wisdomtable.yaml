@@ -82,3 +82,43 @@
     users could skip hiring a ghostwriter or writing it themselves; but the material does not say what
     the AI takes in, what form the output takes or how good it is, so the reason to choose it is not yet
     established.'
+- id: req-full-wisdomtable-2026-12-18
+  project_slug: wisdomtable
+  level: full
+  reviewed_at: '2026-12-18T02:09:13Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图把人生经验整理成可对话、可分享的内容，但公开材料只有一句自述，说不清具体痛点、不采用的后果与现有替代行为，需求结构无法确认。
+    evidence_ids:
+    - ev-abf2d493de9ea2e2
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 wisdomtable 官网的产品说明或示例页面，确认其交付形态、收费方式与隐私处理说明。
+  market: ''
+  job: 年长者或普通用户想围绕人生经验与观点进行对话，把零散经历整理成可分享的内容。
+  job_en: Older adults or general users want to converse around life experience and viewpoints and turn
+    scattered experiences into shareable content.
+  pain: 人生经验多以口述或零散记忆存在，整理成可分享内容需要他人协助；但公开材料只有一句自述，未说明用户是否真的为此困扰。
+  pain_en: Life experience mostly lives in oral accounts or scattered memories, and organizing it into
+    shareable content needs help from others; but the public material is only a single self-description
+    and does not show users actually feel this pain.
+  current_alternative: 用户目前可能写回忆录、口述录音或直接与家人聊天；公开材料未给出任何现有替代行为的证据。
+  current_alternative_en: Users may currently write memoirs, record oral histories or simply chat with
+    family; the public material gives no evidence of existing alternatives.
+  usage_reason: 推断：若 AI 能引导对话并整理成文，用户可省去请人代笔的环节；但公开材料未说明产出形态与质量，选择动机尚不成立。
+  usage_reason_en: 'Inference: if the AI can guide the conversation and organize it into text, users could
+    skip hiring a ghostwriter; but the public material does not show the output form or quality, so the
+    reason to choose it is not yet established.'

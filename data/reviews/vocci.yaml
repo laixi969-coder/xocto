@@ -42,3 +42,47 @@
     tasks aimed at Claude or Codex, removing the step of item-by-item extraction and rewriting, so small
     teams with frequent requirements discussions are more likely to choose it; whether it truly reduces
     rework is not yet supported by user feedback.'
+- id: req-full-vocci-2026-12-18
+  project_slug: vocci
+  level: full
+  reviewed_at: '2026-12-18T02:09:09Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决需求讨论后待办散落、需手工拆成编码任务的问题，旧做法是人工摘录改写，结构上成立；这是基于产品定位的工作流推理。
+    evidence_ids:
+    - ev-e455573b4a5bc4bb
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品定位描述，没有用户评价、采用或重复使用证据，无法判断是否形成使用共识。
+    evidence_ids:
+    - ev-e455573b4a5bc4bb
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、买方或收费方式，无法判断钱来自个人开发者还是团队采购。
+    evidence_ids:
+    - ev-e455573b4a5bc4bb
+  - gate: truth
+    status: insufficient
+    reason: 未说明任务输出是否需人工确认、错误任务如何处理，交付确定性无法核验。
+    evidence_ids:
+    - ev-e455573b4a5bc4bb
+  next_validation: 收集 Vocci 官方定价页或产品文档，确认其输入格式、任务输出形态与是否按任务或席位收费。
+  market: ''
+  job: 开发者在与客户或同事讨论完需求后，把散落在对话里的待办整理成可交给 Claude 或 Codex 执行的任务清单。
+  job_en: After a requirements discussion with clients or colleagues, developers turn scattered conversation
+    items into a task list that can be handed to Claude or Codex.
+  pain: 需求讨论结束后，待办散落在聊天和会议记录里，开发者要手工摘录、改写并拆成编码代理能执行的任务，容易漏项或写得不完整。
+  pain_en: After a requirements discussion, to-dos are scattered across chats and meeting notes, and developers
+    must manually extract, rewrite and split them into tasks a coding agent can execute, risking omissions
+    or incomplete specs.
+  current_alternative: 开发者目前手工从聊天记录或会议纪要里摘出待办，再自己写成任务描述或提示词交给编码代理。
+  current_alternative_en: Developers currently extract to-dos by hand from chat logs or meeting notes,
+    then write task descriptions or prompts themselves for the coding agent.
+  usage_reason: 推断：相较手工摘录，Vocci 直接读取对话并输出面向 Claude 或 Codex 的任务，省去逐条摘录和改写这一步，因此需求讨论频繁、需要快速把结论转成编码任务的小团队更可能选择它；是否真的减少返工尚无用户反馈支持。
+  usage_reason_en: 'Inference: compared with manual extraction, Vocci reads the conversation and outputs
+    tasks aimed at Claude or Codex, removing the step of item-by-item extraction and rewriting, so small
+    teams with frequent requirements discussions are more likely to choose it; whether it truly reduces
+    rework is not yet supported by user feedback.'

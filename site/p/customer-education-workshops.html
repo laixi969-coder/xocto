@@ -82,38 +82,38 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-13</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-18</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>讲师自行编写临时脚本、录制静态操作视频，或依赖通用 API 文档在现场逐步调试解释。</dd></div>
+      <div><dt>替代了什么</dt><dd>讲师自行编写临时脚本、录制静态操作视频，或直接对着通用 API 文档在现场逐步调试解释。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
-      <div><dt>xOcto 的判断</dt><dd><strong>问题已识别，需求强度未明</strong>
+      <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是模型厂商正将客户赋能从纯文档转向可交互的工作坊样例，降低技术采用门槛。切入点可针对中小企业客户成功场景，提供封装好的特定行业交互演示模板与引导工作流，按客户培训坐席或交付场次计费。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断该公开样例库通过集中提供标准化示例脚本，减少培训人员自建环境的成本；但目前代码库仅为基础示例，缺少具体案例和用户采纳反馈。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>核查该代码仓库后续提交的具体演示模块代码、README 说明文档及外部使用者提交的 issue 反馈。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较临时拼脚本，该仓库把可运行的调用示例集中成一套，讲师可直接打开并让客户输入行业提示词与参数，省去现场搭环境与调试这一步，因此客户成功团队在需要让客户亲手体验调用链路时会选择它；目前仅有仓库说明与星标，尚无用户反馈佐证。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪该 公开代码仓库 仓库后续提交的演示模块代码、README 更新，以及外部使用者提交的 issue 或 discussion 反馈。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>企业技术支持或客户成功顾问在客户上线培训中，需要向非深度开发人员展示模型调用链路并完成实操教学。</p>
-      <p>现存官方文档通常偏向底层接口描述，缺乏成套的交互式教学案例，导致客户现场理解慢、部署答疑周期长。</p>
-      <strong>值得拆解</strong>
+      <p>企业客户成功团队或解决方案架构师在向新客户做模型落地培训时，需要带着客户现场跑通一次端到端模型调用，让非深度技术客户亲手输入行业提示词与参数并看到结果。</p>
+      <p>公开材料只说明这是培训用公开演示，未直接记录用户抱怨；结构推理上，客户培训现场若只有底层 API 文档，讲师需临时拼脚本、现场调试，客户理解慢、答疑周期长，且演示失败会直接损害信任。</p>
+      <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>企业客户成功团队在向新客户演示模型落地时打开该仓库；项目提供模型调用的实操示例，引导用户输入行业提示词与参数以体验交互；用户借此跑通端到端调用，但更深度的定制交付流程仍待代码库进一步公开。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断该公开样例库通过集中提供标准化示例脚本，减少培训人员自建环境的成本；但目前代码库仅为基础示例，缺少具体案例和用户采纳反馈。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>核查该代码仓库后续提交的具体演示模块代码、README 说明文档及外部使用者提交的 issue 反馈。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决客户培训现场让非深度技术客户亲手跑通模型调用的需求，痛点是临时脚本与底层文档导致理解慢、现场易出错；仓库提供可运行的实操示例，交付动作明确。此为工作流结构推理，公开材料仅有仓库说明，无用户抱怨或案例佐证。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较临时拼脚本，该仓库把可运行的调用示例集中成一套，讲师可直接打开并让客户输入行业提示词与参数，省去现场搭环境与调试这一步，因此客户成功团队在需要让客户亲手体验调用链路时会选择它；目前仅有仓库说明与星标，尚无用户反馈佐证。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪该 公开代码仓库 仓库后续提交的演示模块代码、README 更新，以及外部使用者提交的 issue 或 discussion 反馈。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">价值</span>
-            <strong>证据不足</strong>
+            <strong>已有支持</strong>
           </div>
-          <p>产品主张帮助用户完成：“企业客户成功团队在向新客户演示模型落地时打开该仓库；项目提供模型调用的实操示例，引导用户输入行业提示词与参数以体验交互；用户借此跑通端到端调用，但更深度的定制交付流程仍待代码库进一步公开”。具体痛点强度与不采用代价尚未由用户证据核验。</p>
+          <p>它解决客户培训现场让非深度技术客户亲手跑通模型调用的需求，痛点是临时脚本与底层文档导致理解慢、现场易出错；仓库提供可运行的实操示例，交付动作明确。此为工作流结构推理，公开材料仅有仓库说明，无用户抱怨或案例佐证。</p>
           <div class="gate-links" aria-label="需求证据档">
             <a href="https://github.com/xai-org/customer-education-workshops" target="_blank" rel="noopener">github.com · 2026-10-29 ↗</a>
           </div>
@@ -123,7 +123,7 @@
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库仅获 3 颗星和 9 次复刻，尚未观察到外部开发者的规模化采用或讨论。</p>
+          <p>仓库星标从 1 缓慢增至 3，属关注度而非采用证据；未见外部开发者讨论、issue 或客户案例，无法判断培训场景是否形成共识。</p>
           <div class="gate-links" aria-label="需求证据档">
             <a href="https://github.com/xai-org/customer-education-workshops" target="_blank" rel="noopener">github.com · 2026-10-29 ↗</a>
           </div>
@@ -133,14 +133,14 @@
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>属于模型厂商的免费开源教学资产，本身没有独立商业模式或付费路径支持。</p>
+          <p>这是模型厂商的免费开源教学资产，公开材料未显示独立定价或付费路径；可能的付费方是厂商自身的企业销售与客户成功团队，属判断而非已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>除简短说明外缺乏完整的演示工作流代码与交付指南，能否确定性解决培训痛点存疑。</p>
+          <p>仓库说明仅称公开演示，未公开完整演示模块代码与交付指南，能否在真实培训中确定性跑通端到端调用尚无法核对。</p>
         </article>
       </div>
     </details>
@@ -227,7 +227,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%95%86%E4%B8%9A">
-        AI + 商业 共 717 个 →
+        AI + 商业 共 730 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +319,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3941 个案例 · 178 份生意判断</span>
+    <span>4031 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-18</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

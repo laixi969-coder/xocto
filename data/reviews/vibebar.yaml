@@ -212,3 +212,50 @@
     in the system tray and reads local usage incrementally offline with zero OAuth, removing the page-switching
     and re-login step; developers running three or more assistants would glance at the tray before switching.
     This causal link is structural inference, not yet supported by user feedback.'
+- id: req-full-vibebar-2026-12-18
+  project_slug: vibebar
+  level: full
+  reviewed_at: '2026-12-18T02:09:03Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多款 AI 编码助手并行使用时配额与 token 消耗不可见的需求，痛点是额度耗尽在任务中途才暴露导致编码中断；托盘常驻汇总剩余配额与消耗曲线，交付动作明确。此为工作流结构推理，公开材料仅有产品说明，无用户抱怨或案例佐证痛点强度。
+    evidence_ids:
+    - ev-7417a00f55d082df
+    - ev-1fd536951728fc8f
+  - gate: consensus
+    status: insufficient
+    reason: 仓库 star 从 67 增至 94，说明英文开发者社区持续关注该项目，但 star 只反映关注度，不能证明目标用户已将其留在日常工作流；缺少 issue、讨论或用户反馈说明谁在何种场景持续使用。
+    evidence_ids:
+    - ev-7417a00f55d082df
+    - ev-1fd536951728fc8f
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价页、付费主体或收入路径，开源仓库形态下钱可能来自捐赠、赞助或后续商业版，这是判断而非已验证事实；缺少付费与单位经济证据，但不影响需求成立。
+    evidence_ids:
+    - ev-7417a00f55d082df
+  - gate: truth
+    status: insufficient
+    reason: 产品宣称零 OAuth 读取各平台配额并做离线 token 统计，但公开材料未给出可复现的部署文档、配额数据来源说明或安全边界描述，交付能否稳定发生尚缺公开证据。
+    evidence_ids:
+    - ev-7417a00f55d082df
+  next_validation: 追踪 VibeBar 仓库的 issue 与 discussion，确认用户报告的实际使用场景、配额数据来源与替代的旧流程。
+  market: ''
+  job: 同时使用 Claude Code、Codex、Kimi 等多款 AI 编码助手的开发者，在连续编码会话中需要随时知道每个工具还剩多少配额、已消耗多少 token，以便在切回某个工具前确认它没有跑光额度。
+  job_en: Developers running several AI coding assistants (Claude Code, Codex, Kimi, etc.) need to know,
+    during a continuous coding session, how much quota and token budget each tool has left before switching
+    back to it.
+  pain: 多款助手各自有独立配额与计费窗口，额度耗尽往往在任务中途才暴露，导致编码被打断、需临时换工具或等重置；公开材料只给出产品能力描述，痛点强度属工作流结构推理，尚无用户抱怨或案例佐证。
+  pain_en: Each assistant has its own quota and billing window, and exhaustion usually surfaces mid-task,
+    interrupting coding and forcing a switch or a wait for reset; the public material only describes product
+    capability, so pain intensity is a workflow-structure inference without user complaints or cases.
+  current_alternative: 逐个打开各工具的网页控制台或账号用量页查看，或凭记忆估算、等到报错再切换；公开材料未记录用户实际采用的替代流程。
+  current_alternative_en: Opening each tool's web console or usage page one by one, or estimating from
+    memory and only switching after an error; the public material does not record the alternatives users
+    actually use.
+  usage_reason: 推断：相较逐个打开网页控制台，托盘常驻直接汇总多工具剩余配额与 token 曲线，省去切换页面核对这一步，使多工具并行编码的开发者能在切换前一眼确认额度，因此会在同时跑三款以上助手时选择它。
+  usage_reason_en: 'Inference: instead of opening each web console, a resident tray aggregates remaining
+    quotas and token curves across tools, removing the page-switching check so developers running several
+    assistants can confirm budget at a glance before switching.'

@@ -83,3 +83,53 @@
   usage_reason: 用户要完成的任务是：独立开发者、小型工程团队；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: solo developers, small engineering teams Public materials do not yet
     explain why users choose this product over their existing approach.'
+- id: req-full-codex-castor-2026-12-18
+  project_slug: codex-castor
+  level: full
+  reviewed_at: '2026-12-18T02:03:33Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是 Codex CLI/Antigravity 长时编码任务同步阻塞、等待期间持续消耗 token 的问题；按量计费下等待即成本，且无法并行。公开说明已给出输入（编码任务）、动作（异步
+      MCP 后台执行）、交付（完成后查看 diff）的闭环，属工作流结构推理，尚无用户抱怨或案例佐证痛点强度。
+    evidence_ids:
+    - ev-20eaafb5c77e21c3
+    - ev-32e0d735a1300754
+  - gate: consensus
+    status: insufficient
+    reason: 仓库 star 从 65 增至 132 说明社区关注度上升，但 star 只反映关注而非持续采用；公开材料没有 issue、discussion 或用户反馈说明谁在何种场景实际部署、替代了哪条旧流程。
+    evidence_ids:
+    - ev-20eaafb5c77e21c3
+    - ev-32e0d735a1300754
+  - gate: model
+    status: insufficient
+    reason: 这是开源零依赖 MCP 服务端，公开材料未见定价页、付费主体或商业路径；可能的付费方是希望节省 token 成本的开发者或其所在团队，但这是判断而非已验证事实，存在仅靠关注度而无收入路径的风险。
+    evidence_ids:
+    - ev-32e0d735a1300754
+  - gate: truth
+    status: insufficient
+    reason: 公开说明承诺零依赖异步执行与实时监控，但缺少部署文档、可复现实测或 issue 记录来验证任务能否稳定后台完成、diff 交付是否可靠，以及人工审核与安全边界如何界定。
+    evidence_ids:
+    - ev-20eaafb5c77e21c3
+  next_validation: 追踪 codex-castor 仓库的 issue 与 discussion，确认是否有开发者报告实际部署场景、替代的旧流程及任务完成可靠性。
+  market: ''
+  job: 独立开发者或小型工程团队在用 Codex CLI / Antigravity 执行多步编码任务时，把长时运行的代理任务丢到后台，等待期间继续做别的工作，完成后查看结果 diff 并决定是否合入。
+  job_en: Solo developers or small engineering teams running multi-step coding tasks in Codex CLI / Antigravity
+    offload long-running agent jobs to the background, keep working meanwhile, and review the resulting
+    diff when the job finishes.
+  pain: 公开说明指出旧流程让会话同步挂起、等待期间持续消耗 token；对按量计费的 CLI 用户，等待既是时间占用也是直接成本，且无法并行处理其他任务。这是产品说明中的痛点陈述，尚无用户抱怨或案例佐证其强度。
+  pain_en: The public description states the old flow blocks the session synchronously and keeps burning
+    tokens while waiting; for metered CLI users, waiting is both lost time and direct cost, and parallel
+    work is blocked. This is the product's own pain claim, not yet corroborated by user complaints or
+    cases.
+  current_alternative: 当前替代是直接在 Codex CLI / Antigravity 会话中同步等待任务跑完，或手动开多个终端/会话并行，等待期间会话保持占用并持续计费。
+  current_alternative_en: Today users wait synchronously inside the Codex CLI / Antigravity session, or
+    manually open multiple terminals/sessions in parallel, keeping the session occupied and metered while
+    waiting.
+  usage_reason: 推断：相较同步等待，产品通过异步 MCP 服务端把任务转入后台并在完成后交付 diff，用户不必守着会话、等待期间不再消耗 token，因此按量付费且需要并行处理多个编码任务的开发者会在长时任务场景选择它。
+  usage_reason_en: 'Inference: versus synchronous waiting, the async MCP server moves the job to the background
+    and delivers the diff on completion, so users need not babysit the session and stop burning tokens
+    while waiting; metered developers running several coding tasks in parallel would choose it for long-running
+    jobs.'

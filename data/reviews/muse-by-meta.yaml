@@ -667,3 +667,51 @@
     finding an app and tapping through if it turns spoken requests into concrete cross-app actions with
     a result; developers save the cost of building their own voice model. This depends on the actual action
     scope, which public materials have not verified.'
+- id: req-full-muse-by-meta-2026-12-18
+  project_slug: muse-by-meta
+  level: full
+  reviewed_at: '2026-12-18T02:06:14Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决双手被占用时无法打字操作手机、以及开发者自建语音交互成本高的问题，痛点具体；但可执行任务范围未核验。
+    evidence_ids:
+    - ev-54c7c90bd561c1a0
+    - ev-a5e04ddb10256386
+  - gate: consensus
+    status: insufficient
+    reason: 仅有平台招商页与登录页说明，缺少用户评价、采用规模或留存数据，无法判断用户是否持续使用。
+    evidence_ids:
+    - ev-54c7c90bd561c1a0
+    - ev-a5e04ddb10256386
+  - gate: model
+    status: insufficient
+    reason: 平台页提到通过 connector 接入并合作 Stripe 收款，暗示向开发者或商家收费，但定价与付费方未披露，属判断而非已验证事实。
+    evidence_ids:
+    - ev-54c7c90bd561c1a0
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明语音代执行的任务边界、人工确认环节与失败处理，交付是否确定发生尚无法核对。
+    evidence_ids:
+    - ev-54c7c90bd561c1a0
+    - ev-a5e04ddb10256386
+  next_validation: Meta 官方发布的 Muse 企业版定价页或功能说明，用以确认可执行任务范围、人工确认环节与收费方式。
+  market: ''
+  job: 个人用户在走路、驾驶或双手被占用时，用手机或智能眼镜语音交代待办、查询信息并让助手代为完成操作；应用开发者把 Muse 的语音交互模型接入自有应用，处理用户的口头请求。
+  job_en: Individual users, while walking, driving or with hands occupied, dictate tasks, look up information
+    and have the assistant carry out actions by voice on phones or smart glasses; developers integrate
+    Muse's voice interaction model into their own apps to handle spoken requests.
+  pain: 公开材料只给出产品定位与平台招商说明，未直接记录用户抱怨；从任务结构推断，双手被占用时打字操作手机不便，开发者自建语音交互需额外模型与工程投入。
+  pain_en: Public materials give only the product positioning and platform pitch, with no recorded user
+    complaints; inferred from task structure, typing on a phone is inconvenient when hands are occupied,
+    and developers building voice interaction themselves face extra model and engineering costs.
+  current_alternative: 用户改用 Siri、Google Assistant 等手机自带语音助手，或事后手动操作；开发者自行调用通用语音 API 并自行搭建交互流程。
+  current_alternative_en: Users fall back on built-in assistants such as Siri or Google Assistant, or
+    act manually later; developers call generic speech APIs and build the interaction flow themselves.
+  usage_reason: 推断：相较手机自带助手，Muse 若能把语音请求直接落到跨应用的具体操作并给出执行结果，用户就省去解锁、找应用、逐步点击的环节；开发者则省去自建语音模型的投入。该优势取决于实际可执行范围，公开材料尚未核验。
+  usage_reason_en: 'Inference: compared with built-in assistants, Muse could save users the steps of unlocking,
+    finding an app and tapping through if it turns spoken requests into concrete cross-app actions with
+    a result; developers save the cost of building their own voice model. This depends on the actual action
+    scope, which public materials have not verified.'

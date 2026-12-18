@@ -183,3 +183,56 @@
     and existing files and generates module-scoped rules, permissions and hooks in one pass, removing
     the step of surveying files and writing each rule by hand, so engineers onboarding an agent to an
     existing or new repo would choose it at setup time.'
+- id: req-full-claude-ready-2026-12-18
+  project_slug: claude-ready
+  level: full
+  reviewed_at: '2026-12-18T02:03:27Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是把编码代理接入仓库时缺少项目约定与执行边界的问题：手写 CLAUDE.md、权限规则与钩子需逐模块梳理，遗漏会让代理越权或误读约定。公开说明已给出输入（目录结构与现有文件）、动作（审计并生成）与交付（可提交的配置），据此可作工作流结构推理判定需求成立；痛点强度与不采用代价尚无用户材料佐证。
+    evidence_ids:
+    - ev-06b786e295b62f0c
+  - gate: consensus
+    status: insufficient
+    reason: 仓库关注度从 173 升至 182 星，说明英文开发者生态已注意到该技能，但星标只反映关注度，不能证明目标工程师已把它留在工作流中；公开材料缺少 issue、discussion
+      或使用反馈来显示谁在何种场景部署、替代了什么旧流程。
+    evidence_ids:
+    - ev-06b786e295b62f0c
+    - ev-6b5b6e2057c77a1f
+  - gate: model
+    status: insufficient
+    reason: 这是开源技能，公开材料未给出定价、付费主体或任何收入路径；可能的付费方是希望统一团队代理配置的企业工程团队，但这只是判断而非已验证事实，也未见企业版或支持服务线索。
+    evidence_ids:
+    - ev-06b786e295b62f0c
+  - gate: truth
+    status: insufficient
+    reason: 公开说明只描述生成 CLAUDE.md、权限规则与钩子，未提供可复现的审计输出样例、生成配置的正确性验证或安全边界说明；交付能否稳定发生、生成规则是否误放行命令，尚缺公开证据。
+    evidence_ids:
+    - ev-06b786e295b62f0c
+  next_validation: 追踪该仓库的 issue 与 discussion，收集用户报告的实际部署场景、生成配置的问题与修复记录，以核验交付稳定性与真实使用。
+  market: ''
+  job: 已接入 Claude Code 的全栈或后端工程师，在把代理引入一个已有仓库或新仓库时，需要让代理理解项目结构、约定与可执行边界，从而在仓库根目录执行 /claude-ready，读取目录结构与现有文件，产出一套可提交的
+    CLAUDE.md、按模块划分的权限规则与钩子脚本。
+  job_en: Full-stack or backend engineers already using Claude Code who, when onboarding an agent to an
+    existing or new repository, need the agent to understand project structure, conventions and executable
+    boundaries; they run /claude-ready at the repo root, which reads the directory tree and existing files
+    and produces a committable set of CLAUDE.md, scoped permission rules and hook scripts.
+  pain: 公开说明显示该技能针对的是手写 CLAUDE.md、权限规则与钩子的摩擦：仓库结构、模块边界与允许命令需要人工逐条梳理，遗漏会导致代理越权执行或反复误解项目约定。这是从产品输入—动作—交付闭环作出的工作流结构推理，公开材料未提供用户抱怨或事故记录。
+  pain_en: 'The public description targets the friction of hand-writing CLAUDE.md, permission rules and
+    hooks: repo structure, module boundaries and allowed commands must be enumerated by hand, and omissions
+    let the agent run out-of-scope commands or repeatedly misread conventions. This is workflow-structural
+    inference from the input-action-delivery loop; no public user complaints or incident records are provided.'
+  current_alternative: 当前替代是工程师在仓库里手工编写或从模板复制 CLAUDE.md、settings 权限配置与 hook 脚本，或干脆不配置、依赖代理默认行为；公开材料未说明这些替代方式的实际使用比例。
+  current_alternative_en: The current alternative is engineers hand-writing or copying from templates
+    a CLAUDE.md, settings permission rules and hook scripts, or skipping configuration and relying on
+    the agent's defaults; public materials do not show how widely these alternatives are used.
+  usage_reason: 推断：相较手工逐条梳理，该技能一次读取目录结构与现有文件后直接生成 CLAUDE.md、按模块划分的权限规则和钩子脚本，省去从零起草与逐模块枚举允许命令的步骤，并让约束随仓库一起提交；因此刚把
+    Claude Code 接入既有仓库、又不愿手写配置的工程师会在初始化阶段选择它。
+  usage_reason_en: 'Inference: rather than enumerating rules by hand, the skill reads the directory tree
+    and existing files once and emits CLAUDE.md, module-scoped permission rules and hook scripts, removing
+    the drafting and per-module command enumeration step and letting constraints be committed with the
+    repo; engineers onboarding Claude Code to an existing repo who do not want to hand-write config would
+    choose it at setup time.'

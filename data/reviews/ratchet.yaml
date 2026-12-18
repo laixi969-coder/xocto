@@ -210,3 +210,43 @@
   usage_reason: 无法判断：缺少任何与该项目相关的公开事实，无法说明相较旧做法它通过什么具体动作减少哪一步负担或改善哪项可核对结果。
   usage_reason_en: 'Cannot be judged: there are no project-relevant public facts to explain which step
     it reduces or which verifiable result it improves compared with the current approach.'
+- id: req-full-ratchet-2026-12-18
+  project_slug: ratchet
+  level: full
+  reviewed_at: '2026-12-18T02:07:12Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决编码代理指令文件规则模糊导致误执行的问题，但公开证据只有产品摘要，未记录用户痛点、发生频率、不解决的代价或既有替代行为，价值结构无法从公开事实还原。
+    evidence_ids:
+    - ev-abd7563afb7ab0f8
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 ratchet 的公开代码仓库 issue、discussion 与 README，确认是否有开发者报告指令文件歧义导致代理误执行的具体案例及使用反馈。
+  market: ''
+  job: 使用编码代理的软件工程师或技术负责人在提交或修改 CLAUDE.md、AGENTS.md、SKILL.md 等指令文件后，需要确认这些自然语言规则没有歧义、冲突或缺失条件，以免代理误执行代码。
+  job_en: Software engineers or tech leads using coding agents need to verify that natural-language instruction
+    files (CLAUDE.md, AGENTS.md, SKILL.md) contain no ambiguity, conflicts, or missing conditions before
+    committing, so the agent does not mis-execute code.
+  pain: 公开材料只有产品摘要声称规则模糊会导致编码代理误执行代码，未提供任何用户抱怨、issue、案例或可观察行为来证明该痛点真实存在、发生频率高或不解决的代价。
+  pain_en: Public materials only contain the product summary's claim that ambiguous rules cause coding
+    agents to mis-execute code; no user complaints, issues, cases, or observable behavior show the pain
+    is real, frequent, or costly.
+  current_alternative: 公开材料未说明开发者目前如何检查指令文件，例如人工评审、代码审查、代理试运行或直接忽略，因此无法确认 ratchet 实际替代了什么旧做法。
+  current_alternative_en: Public materials do not show how developers currently check instruction files—manual
+    review, code review, trial runs, or ignoring them—so what ratchet replaces is unknown.
+  usage_reason: 推断：若静态校验能逐条定位歧义与冲突，可省去人工通读指令文件并靠试运行发现问题的步骤；但缺少用户反馈或案例支持这一选择动机。
+  usage_reason_en: 'Inference: line-level static checks could replace manually reading instruction files
+    and discovering problems through trial runs; however, no user feedback or cases support this motivation.'

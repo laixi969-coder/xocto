@@ -220,3 +220,54 @@
     an Echo Dot already running postmarketOS/Nura into a backend-swappable voice satellite via one Rust
     binary, avoiding hardware purchase and DIY assembly, so hobbyists holding the discontinued device
     would choose it when they want a custom AI stack.'
+- id: req-full-dotdot-2026-12-18
+  project_slug: dotdot
+  level: full
+  reviewed_at: '2026-12-18T02:03:56Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决已停更 Echo Dot 用户想继续使用语音输入并自由接入 ChatGPT 或开源语音栈的需求；公开说明显示设备停更、需手动刷机与配置，旧替代受厂商服务或新购硬件限制。这是工作流结构推理，尚无用户痛点或采用数据。
+    evidence_ids:
+    - ev-5e99086b77e4618b
+    - ev-181b3054744b41dc
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库显示约 100 个收藏，说明社区有关注；但收藏不是持续采用或使用共识，材料未提供 issue、讨论或用户反馈来证明目标用户已把它留在工作流中。
+    evidence_ids:
+    - ev-181b3054744b41dc
+    - ev-084206f045b97b6a
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或收入路径；这是开源硬件改造项目，可能由个人自用或社区贡献驱动，但谁付钱及能否形成可重复商业交付尚不明确。
+    evidence_ids:
+    - ev-5e99086b77e4618b
+  - gate: truth
+    status: insufficient
+    reason: 公开说明只给出单 Rust 二进制与手动刷机、Wi-Fi 配置，未提供部署文档、可复现实测或安全边界，无法确认交付能否稳定发生以及人工操作风险。
+    evidence_ids:
+    - ev-5e99086b77e4618b
+    - ev-181b3054744b41dc
+  next_validation: 追踪 dotdot 仓库的 README、issue 与 discussion，收集可复现的刷机部署步骤、用户反馈及实际接入语音栈的结果。
+  market: ''
+  job: 持有已停更的第二代 Echo Dot 的 AI 硬件爱好者，在希望把闲置音箱变成可接入 ChatGPT 或开源语音 AI 栈的 Wi-Fi 语音终端时，需要刷入并配置设备以完成语音输入。
+  job_en: AI hardware hobbyists who own a discontinued 2nd-gen Echo Dot and want to turn it into a Wi-Fi
+    voice satellite for ChatGPT or an open voice AI stack need to flash and configure the device to enable
+    voice input.
+  pain: 公开材料显示该设备已停更，用户若继续使用原厂助手会受限于厂商服务；若想接入自选语音 AI 后端，则需自行处理刷机与 Wi-Fi 配置。产品说明未提供用户抱怨或使用频率，因此痛点强度属于工作流结构推理。
+  pain_en: Public material shows the device is discontinued, so users staying on the stock assistant are
+    tied to vendor services; to use a chosen voice AI backend they must handle flashing and Wi-Fi setup
+    themselves. The product description provides no user complaints or usage frequency, so pain intensity
+    is a workflow-structure inference.
+  current_alternative: 公开材料未说明用户当前的具体替代方式；从产品定位推断，用户可能继续使用原厂助手、购买新硬件，或自行拼装开源语音终端。
+  current_alternative_en: Public material does not specify users' current alternatives; inferred from
+    the product positioning, users may keep the stock assistant, buy new hardware, or assemble an open-source
+    voice terminal themselves.
+  usage_reason: 推断：相较继续使用原厂助手或自行拼装，dotdot 以单个 Rust 二进制把已停更的 Echo Dot 变成可自由切换后端的 Wi-Fi 语音终端，减少寻找和组装替代硬件的步骤；但刷机与
+    Wi-Fi 配置仍需用户手动完成，公开材料未说明实际使用结果。
+  usage_reason_en: 'Inference: compared with keeping the stock assistant or assembling a terminal, dotdot
+    uses a single Rust binary to turn a discontinued Echo Dot into a Wi-Fi voice satellite with a swappable
+    backend, reducing the need to source and assemble replacement hardware; flashing and Wi-Fi setup remain
+    manual, and public material does not report actual usage outcomes.'

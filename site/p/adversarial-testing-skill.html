@@ -83,21 +83,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-17</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-18</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未说明现有替代；结构上对应人工渗透测试、静态分析工具、代码评审或让单个 AI 做安全审查。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未说明用户当前做法；结构上对应人工渗透测试、SAST/依赖扫描工具、以及让单个 LLM 直接做代码安全审查。</dd></div>
       <div><dt>商业模式</dt><dd>未披露。 MIT 开源，没有托管服务，没有定价页，README 未提任何商业版本。</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>设计是对的，体量是可疑的。「对抗方必须对源码盲测」这个机制是真东西，挑不出毛病；但一个 8 次提交、0 fork 的仓库自称 battle-tested framework，需要打个折。 安全工具的「battle-tested」需要别人替你打过才算数，自己说自己打过不算。</strong>
         <p>「测试方必须盲测」可以搬到任何验证类产品上——验收方不知道答案，验证结果才可信。如果你在做 AI 产品的质量或安全验收，参考这个「知情者写摘要、不知情者执行」的双 agent 分工，它比单 agent 自查可信得多。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较人工测试或单 AI 审查，该工作流把“读源码”和“盲测攻击”拆成两个独立 AI 角色对打，减少人工构造攻击用例和交叉验证的步骤，适合缺少专职安全测试的小团队在发布前自查。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较人工渗透测试需排期与预算、单模型审查易与作者共享盲区，该工作流用两个角色分离的 AI 自动完成“读源码—盲测攻击—出报告”，省去排期与人工编写攻击用例的步骤，适合预算有限、需在每次发布前快速自测的独立开发者与小团队。</dd></div>
       <div><dt>证据与风险</dt><dd>① 三个月后 fork 数是否增长——安全工具被 fork 意味着真有人拿它跑，star 可以刷，fork 刷不了; ② 有没有非作者的人公开用它的报告格式（SARIF 进 GitHub Security Tab）的案例; ③ 用它的 workflow 跑一个真实项目，Critical 是否真的能自动上传——验证「CI/CD 开箱即用」是否兑现</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>开发者在发布前或代码评审阶段，把产品源码交给两个 AI 角色——一个读源码、一个盲测攻击——以发现安全漏洞和逻辑缺陷，并据此修复。</p>
-      <p>公开材料未提供用户痛点证据；从工作流结构推理，人工安全测试和代码审计成本高、覆盖有限，盲测攻击者视角难以由同一人稳定模拟，漏测漏洞会在上线后造成修复代价。</p>
+      <p>开发者在发布前或安全评审前，把自家产品源码交给一个读源码的 AI，再让另一个不看源码的 AI 以黑盒黑客视角攻击，产出可复现的漏洞清单与修复建议。</p>
+      <p>公开材料只给出产品说明（一个读源码、一个盲测对打），未提供用户抱怨或案例；从工作流结构推断，痛点在于人工渗透测试昂贵且排期长、单模型自审容易与作者共享盲区，不测则漏洞在发布后暴露。</p>
       <strong>值得拆解</strong>
     </details>
 
@@ -105,8 +105,8 @@
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">公开事实</span><p>让两个 AI 对打来测你的产品：一个读源码，一个蒙着眼当黑客</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较人工测试或单 AI 审查，该工作流把“读源码”和“盲测攻击”拆成两个独立 AI 角色对打，减少人工构造攻击用例和交叉验证的步骤，适合缺少专职安全测试的小团队在发布前自查。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪该仓库的 issue、discussion 与 README 更新，查找用户报告的实际漏洞发现案例或可复现测试记录。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较人工渗透测试需排期与预算、单模型审查易与作者共享盲区，该工作流用两个角色分离的 AI 自动完成“读源码—盲测攻击—出报告”，省去排期与人工编写攻击用例的步骤，适合预算有限、需在每次发布前快速自测的独立开发者与小团队。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪该仓库的 README、issue 与 discussion 及公开评测记录，确认双 AI 对打的实际漏洞产出、误报率与是否有人持续用于发布前自测。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -258,7 +258,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1156 个 →
+        AI + 开发 共 1188 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -350,7 +350,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3941 个案例 · 178 份生意判断</span>
+    <span>4031 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-18</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

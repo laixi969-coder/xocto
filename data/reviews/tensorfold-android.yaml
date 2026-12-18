@@ -217,3 +217,50 @@
   usage_reason_en: 'Inference: TensorFold runs Qwen4-35B inference locally on the phone GPU, letting users
     in offline or privacy-sensitive situations converse without a network and keeping data on-device;
     however, public materials do not explain why users would choose it over existing alternatives.'
+- id: req-full-tensorfold-android-2026-12-18
+  project_slug: tensorfold-android
+  level: full
+  reviewed_at: '2026-12-18T02:08:37Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决离线或隐私敏感场景下 Android 用户无法使用云端对话、或不愿上传语音文字材料的需求；公开仓库说明 Qwen4-35B-A3B 完全在手机 GPU 上推理，交付闭环可确定。这是基于产品能力与任务的结构推理，尚无用户痛点或采用数据。
+    evidence_ids:
+    - ev-59e8387c6f4e2d50
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库显示 160 个收藏，说明开发者社区注意到该项目，但收藏只反映关注度，不能证明目标用户持续使用或形成强场景共识；缺少 issue、讨论或用户评价。
+    evidence_ids:
+    - ev-59e8387c6f4e2d50
+  - gate: model
+    status: insufficient
+    reason: App 为 AGPL-3.0、引擎为 Apache 2.0，公开材料未见定价、付费主体或收入路径；可能来自个人用户捐赠或企业支持，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-59e8387c6f4e2d50
+  - gate: truth
+    status: insufficient
+    reason: 公开材料只说明模型在手机 GPU 上运行，未提供可复现的实测性能、设备兼容范围、语音输入准确度或安全边界说明，交付确定性尚缺公开证据。
+    evidence_ids:
+    - ev-59e8387c6f4e2d50
+  next_validation: 追踪 tensorfold-android 仓库的 issue、discussion 与发布说明，确认实际部署设备、离线对话使用反馈及是否出现付费或企业支持路径。
+  market: ''
+  job: Android 用户在无网络或不便联网时（如飞行、地下、弱网地区），或处理不愿上传云端的语音/文字材料时，打开 TensorFold App，用语音或文字与本地模型对话，完成问答、草拟或整理任务。
+  job_en: An Android user in a no-network or privacy-sensitive situation opens the TensorFold app to converse
+    by voice or text with a local model, completing Q&A, drafting, or note-organizing tasks without sending
+    data off-device.
+  pain: 公开材料显示产品把 Qwen4-35B-A3B 完全放在手机 GPU 上推理，指向两类痛点：无网络时云端对话不可用，以及把语音/文字材料交给云端服务带来的隐私顾虑；但公开证据未给出用户抱怨、发生频率或不采用的具体代价。
+  pain_en: 'Public materials show the app runs Qwen4-35B-A3B entirely on the phone GPU, pointing to two
+    pains: cloud chat is unavailable without network, and sending voice/text material to cloud services
+    raises privacy concerns; however, public evidence does not quantify user complaints, frequency, or
+    the cost of not solving it.'
+  current_alternative: 公开材料未直接记录用户现有做法；从产品定位推断，旧替代是依赖网络的云端聊天应用（如通用 AI 助手），在离线时无法使用，或用户为隐私而放弃使用 AI 对话。
+  current_alternative_en: Public materials do not directly record current user behavior; inferred from
+    the product positioning, the old alternative is network-dependent cloud chat apps (general AI assistants)
+    that fail offline, or users forgoing AI chat for privacy reasons.
+  usage_reason: 推断：相较云端聊天应用，产品把模型推理放在手机 GPU 本地完成，用户无需联网即可发起语音或文字对话，也无需把材料上传到第三方服务器，因此网络受限或对数据出设备敏感的用户会在这些情况下选择它；公开材料尚无用户反馈证实这一动机。
+  usage_reason_en: 'Inference: compared with cloud chat apps, the product runs model inference locally
+    on the phone GPU, so users can start voice or text conversations without network and without uploading
+    material to third-party servers; users in network-limited or data-sensitive situations would choose
+    it for that reason, though public materials contain no user feedback confirming this motive.'

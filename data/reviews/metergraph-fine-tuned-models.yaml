@@ -42,3 +42,48 @@
     feeds production traces directly into fine-tuning, removing the data-curation and training-setup step,
     so teams with large online logs that want a model fitted to their tasks would choose it when output
     quality on specific tasks needs improvement.'
+- id: req-full-metergraph-fine-tuned-models-2026-12-18
+  project_slug: metergraph-fine-tuned-models
+  level: full
+  reviewed_at: '2026-12-18T02:06:09Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决通用模型在具体业务任务上输出不稳、团队需手工整理日志并自建微调流程的痛点，生产轨迹直接作为微调输入，输入—动作—交付闭环在结构上成立；此为工作流推理，公开材料仅有一句产品定位。
+    evidence_ids:
+    - ev-d9cf77f8efc917f8
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 公开资料 发布信息，没有用户评价、客户案例或采用数据，无法判断团队是否已把它纳入工作流，也无从确认强场景。
+    evidence_ids:
+    - ev-d9cf77f8efc917f8
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、计费单位与买方，无法判断收入来自按次微调、订阅还是企业采购；按 AI 应用团队自购工具推断为 to B，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-d9cf77f8efc917f8
+  - gate: truth
+    status: insufficient
+    reason: 未说明微调后模型的部署方式、效果核对方法与生产日志的数据安全边界，承诺能否确定性交付无法核验。
+    evidence_ids:
+    - ev-d9cf77f8efc917f8
+  next_validation: 收集 Metergraph 官方定价页或部署文档，确认微调后模型的交付方式、计费单位与效果核对方法。
+  market: ''
+  job: AI 应用团队在线上积累真实请求与响应轨迹后，用这些生产日志微调开放权重模型，让模型在自身业务任务上输出更稳定、更贴合。
+  job_en: AI application teams use accumulated production request-and-response traces to fine-tune open-weight
+    models so outputs are more stable and better fit their own business tasks.
+  pain: 公开材料只有一句产品定位（ev-d9cf77f8efc917f8），无用户抱怨；痛点属结构推理：通用模型在具体业务任务上输出不稳，团队需手工导出日志、清洗数据、写微调脚本并自建训练环境，才能把线上数据变成可用的模型改进。
+  pain_en: 'Public material offers only a one-line product positioning (ev-d9cf77f8efc917f8) with no user
+    complaints; the pain is structural inference: general-purpose models produce unstable outputs on specific
+    tasks, and teams must manually export logs, clean data, write fine-tuning scripts and stand up training
+    environments to turn online data into usable model improvements.'
+  current_alternative: 团队自行导出日志、清洗数据，用开源训练框架或云厂商微调服务手工完成，或继续用提示词工程与人工复核兜底。
+  current_alternative_en: Teams export and clean logs themselves and fine-tune manually with open-source
+    training frameworks or cloud fine-tuning services, or fall back on prompt engineering and human review.
+  usage_reason: 推断：相较手工导出日志、写训练脚本的旧做法，Metergraph 直接把生产轨迹作为微调输入，省去数据整理与训练环境搭建这一步；已有大量线上日志、又希望模型贴合自身任务的团队，在特定任务输出质量需要提升时会选择它。
+  usage_reason_en: 'Inference: compared with manually exporting logs and writing training scripts, Metergraph
+    feeds production traces directly into fine-tuning, removing the data-curation and training-setup step;
+    teams with large online logs that want a model fitted to their tasks would choose it when output quality
+    on specific tasks needs improvement.'

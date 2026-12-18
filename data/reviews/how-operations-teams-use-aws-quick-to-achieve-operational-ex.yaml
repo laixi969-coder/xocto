@@ -42,3 +42,53 @@
     monitoring, alerting, and scheduled report delivery, removing the manual stitching step, so operations
     teams with fragmented data would choose it for routine reporting and exception response; sustained
     use has no public evidence yet.'
+- id: req-full-how-operations-teams-use-aws-quick-to-achieve-operational-ex-2026-12-18
+  project_slug: how-operations-teams-use-aws-quick-to-achieve-operational-ex
+  level: full
+  reviewed_at: '2026-12-18T02:04:53Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决运营团队跨系统汇总设备、交付与合规数据并按时交付报告、按阈值处理异常的需求；痛点是简单问题要数天手工拼装、异常靠人工巡检，不采用则汇报延迟与异常漏检。此为基于产品说明的工作流结构推理，非用户采用证据。
+    evidence_ids:
+    - ev-893f3fb5c2d99adf
+    - ev-425dd58197a151f8
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只描述一个亚马逊供应链团队的使用示例，缺少外部客户案例、用户评价或可归因到该产品的使用数据，场景共识尚未核验。
+    evidence_ids:
+    - ev-893f3fb5c2d99adf
+  - gate: model
+    status: insufficient
+    reason: 材料未披露 AWS Quick 的定价与计费方式，买方可能是企业运营部门或供应链团队，付费路径属推断而非已验证事实。
+    evidence_ids:
+    - ev-425dd58197a151f8
+  - gate: truth
+    status: insufficient
+    reason: 自动生成的报告与告警是否准确、人工确认边界如何设定、接入哪些系统均无公开材料支持，交付确定性尚未核验。
+    evidence_ids:
+    - ev-893f3fb5c2d99adf
+  next_validation: 收集 AWS Quick 官方产品页或部署文档，确认其计费方式、可接入的系统范围以及报告与告警交付中的人工确认环节。
+  market: ''
+  job: 运营经理在领导追问设备、交付与合规数据时，需要从多个互不连通的系统取数并汇总成报告；运营团队在供应商延迟、班次交接或合规升级等异常出现时，需要按阈值发现并触发跨系统处理流程。
+  job_en: Operations managers asked by leadership about equipment, delivery, and compliance data must
+    pull and assemble reports from several disconnected systems; operations teams facing supplier delays,
+    shift handovers, or compliance escalations need threshold-based detection and cross-system handling
+    flows.
+  pain: 设备性能、交付指标与合规记录分散在不同仪表盘，领导一个简单问题要数天手工拼装；运营经理大量时间耗在审批流、异常处理与跨团队协调上，信息充足却没有单一入口。
+  pain_en: Equipment performance, delivery metrics, and compliance records live in separate dashboards,
+    so a simple leadership question takes days of manual assembly; operations managers spend much of their
+    time on approvals, exception handling, and cross-team coordination, with abundant information but
+    no single access point.
+  current_alternative: 旧做法是运营人员逐个登录系统导出数据，再用表格手工拼接报告，异常靠人工巡检、邮件与会议协调，跨系统交接处最容易拖延。
+  current_alternative_en: The old approach is for staff to log into each system, export data, and stitch
+    reports together in spreadsheets, with exceptions handled by manual checks, email, and meetings; delays
+    concentrate at the handoffs between systems.
+  usage_reason: 推断：相较人工逐系统取数与巡检，AWS Quick 用自动化流程接管系统之间的交接，按阈值监控并触发告警、按计划组装并交付运营报告，省去手工拼接与盯盘这一步，因此数据割裂的运营团队会在例行汇报与异常响应时选择它；持续使用尚无公开证据。
+  usage_reason_en: 'Inference: compared with manual per-system pulls and monitoring, AWS Quick uses automated
+    flows to take over the handoffs between systems, monitoring thresholds and triggering alerts and assembling
+    and delivering reports on schedule, removing the manual stitching and watching step, so operations
+    teams with fragmented data would choose it for routine reporting and exception response; sustained
+    use has no public evidence yet.'

@@ -39,3 +39,44 @@
   usage_reason_en: 'Inference: if built-in analysis directly explains query results, users could avoid
     an export and manual interpretation step; however, the specific actions and deliverables are undisclosed,
     so the reason to choose it cannot yet be confirmed.'
+- id: req-full-dotplane-2026-12-18
+  project_slug: dotplane
+  level: full
+  reviewed_at: '2026-12-18T02:03:56Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它面向 SQL 查询与结果解读，但公开材料只有一句产品定位，未说明具体痛点、内置数据分析执行什么动作、输出什么结果，价值结构尚不完整。
+    evidence_ids:
+    - ev-efc19b7ff41ad4f2
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Dotplane 官方产品页或文档，确认内置数据分析接收什么输入、执行什么动作、输出什么结果及人工确认步骤。
+  market: ''
+  job: 数据分析师在排查业务指标时，需要编写 SQL 查询并解读查询结果，以定位指标变化原因。
+  job_en: Data analysts investigating business metrics need to write SQL queries and interpret results
+    to identify why a metric changed.
+  pain: 公开材料只说明它是带内置数据分析的 SQL 编辑器，未说明查询后哪一步仍需人工处理、造成何种负担或频率如何；痛点无法从现有事实中还原。
+  pain_en: Public material only describes a SQL editor with built-in data analysis and does not identify
+    which post-query step remains manual, how burdensome it is, or how often it occurs; the pain cannot
+    be reconstructed from available facts.
+  current_alternative: 公开材料未说明用户当前如何完成这项工作；从常见工作流推断，分析师可能使用现有 SQL 客户端或数据库控制台编写查询，再另行整理和解读结果。
+  current_alternative_en: Public material does not specify how users currently complete this job; inferred
+    from common workflows, analysts may use existing SQL clients or database consoles to write queries,
+    then separately organize and interpret results.
+  usage_reason: 推断：若内置数据分析能直接解释查询结果，用户可少做一次结果导出和人工解读；但具体 AI 动作、输入材料与交付结果均未披露，尚不能确认用户为何选择它。
+  usage_reason_en: 'Inference: if built-in data analysis directly explains query results, users could
+    avoid an export and manual interpretation step; however, the specific AI actions, input materials,
+    and deliverables are undisclosed, so the reason to choose it cannot yet be confirmed.'

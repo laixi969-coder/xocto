@@ -40,3 +40,54 @@
   usage_reason_en: It can only be inferred that the product might reduce manual steps in deploying and
     connecting local inference, but the material provides no concrete action, delivered result, or user
     feedback to support a usage reason.
+- id: req-full-infercloud-2026-12-18
+  project_slug: infercloud
+  level: full
+  reviewed_at: '2026-12-18T02:04:58Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的需求是把已有本地设备与 GPU 集群接入统一推理网络，痛点是多机部署与路由重复易错；公开说明给出输入（已有机器）与交付（共享推理网络），属工作流结构推理，尚无用户痛点或采用证据。
+    evidence_ids:
+    - ev-b9ed594af202be87
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品页一句说明，无用户评价、客户案例或持续使用信号；域名 infercloud.io 为停放页，另一同名站点是无关的机房基础设施公司，无法佐证共识。
+    evidence_ids:
+    - ev-b9ed594af202be87
+    - ev-a38d17d6a0d62826
+    - ev-551eb5f62dc30ed9
+  - gate: model
+    status: insufficient
+    reason: 材料未披露定价、买方或付费路径；按产品形态推断可能向自建算力的团队或算力提供方收费，但这是判断而非已验证事实，存在只有叙事没有付费路径的风险。
+    evidence_ids:
+    - ev-401faaf42c3b620f
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明支持的模型、部署步骤、失败处理与人工边界，无法核对“配置并连接”的承诺能否确定性交付；域名停放也削弱了产品可访问性。
+    evidence_ids:
+    - ev-b9ed594af202be87
+    - ev-9f4b76d556c108b6
+  next_validation: 收集 InferCloud 官方文档或定价页（infercloud.brassinai.com 及其关联仓库 issue/discussion），确认支持的模型、部署步骤、交付结果与计费方式。
+  market: ''
+  job: 拥有本地设备或 GPU 集群的团队（如自建推理的开发者、小型算力提供方）在已有零散机器上部署模型后，需要把这些机器接入统一入口，让应用通过一个共享推理网络调用本地模型，而不必逐台配置访问方式。
+  job_en: Teams that already own local devices or GPU clusters (self-hosting developers, small compute
+    providers) need to expose models running on scattered machines through a single shared inference endpoint,
+    so applications can call local models without configuring access machine by machine.
+  pain: 公开材料只说明产品把已有机器连成一个共享推理网络，未给出用户抱怨或故障数据；从工作流结构推断，痛点在多台异构设备（从微型本地设备到 GPU 集群）各自部署、各自暴露接口、各自管理路由，接入与运维步骤重复且易出错。
+  pain_en: Public material only states that the product connects existing machines into one shared inference
+    network, with no user complaints or failure data; by workflow inference, the pain is that heterogeneous
+    machines (from tiny local devices to GPU clusters) each need separate deployment, endpoint exposure
+    and routing, making onboarding and operations repetitive and error-prone.
+  current_alternative: 材料未说明用户当前做法；按同类任务推断，替代方式是手工逐台部署推理服务并自行配置反向代理或网关，或直接改用云端推理 API 放弃本地算力。
+  current_alternative_en: The material does not describe current user practice; by analogy with the task,
+    alternatives are manually deploying inference per machine with self-configured reverse proxies or
+    gateways, or abandoning local compute for cloud inference APIs.
+  usage_reason: 推断：相较逐台手工配置，InferCloud 通过“配置并连接”这一动作把已有设备直接纳入一个共享推理网络，省去为每台机器单独暴露接口和编写路由的步骤，因此已持有本地算力、希望统一对外提供推理的团队会在扩容或接入新设备时选择它；该因果尚无用户反馈佐证。
+  usage_reason_en: 'Inference: compared with per-machine manual setup, InferCloud''s provisioning-and-connecting
+    action enrolls existing devices into one shared inference network, removing the step of exposing an
+    endpoint and writing routing for each machine, so teams already holding local compute that want a
+    unified inference endpoint would choose it when scaling or adding devices; this causal link lacks
+    user feedback.'

@@ -167,3 +167,45 @@
   usage_reason: 公开材料未说明用户为何会选择它；现有证据全部指向同名但无关的无人机公司与遥控车品牌，无法支撑任何采用动机。
   usage_reason_en: Public materials do not explain why users would choose it; all available evidence points
     to unrelated same-name drone and RC-car brands and cannot support any adoption motive.
+- id: req-full-redcat-2026-12-18
+  project_slug: redcat
+  level: full
+  reviewed_at: '2026-12-18T02:07:18Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 摘要描述了假设驱动路由与证据门控，但所引证据全部指向 Redcat Racing、Red Cat 无人机与 REDCAT 艺术中心，与 AI 红队插件无关，无法还原用户任务、痛点与旧流程。
+    evidence_ids:
+    - ev-cead00b5e8128fc4
+    - ev-db9dd84efb32597d
+    - ev-7a0244613f141fc1
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该项目的官方仓库 README、issue 与 discussion，确认是否存在真实用户报告的攻击向量执行与证据门控结果。
+  market: ''
+  job: AI 安全测试工程师或红队分析师在代理上线前或监管审计前，对代理决策链执行定向攻击向量，并整理出可归档的漏洞报告。
+  job_en: An AI security test engineer or red-team analyst runs targeted attack vectors against an agent's
+    decision chain before deployment or a regulatory audit, then produces an archivable vulnerability
+    report.
+  pain: 公开材料只有项目摘要，没有任何用户反馈、issue 或案例说明手工猜测注入点、逐条记录响应究竟带来多大代价、多高频率或何种后果；痛点目前只是摘要中的自述。
+  pain_en: Public materials contain only the project summary; no user feedback, issue, or case shows the
+    cost, frequency, or consequence of manually guessing injection points and logging responses. The pain
+    is currently only self-described.
+  current_alternative: 公开材料未说明用户现在如何完成这项工作，也未说明它实际替代了哪些工具或流程。
+  current_alternative_en: Public materials do not show how users currently complete this job or which
+    tools or workflows it replaces.
+  usage_reason: 推断：若证据门控能自动过滤不可复现结果，可减少逐条人工复核的负担；但公开材料未提供任何用户选择或采用证据，无法确认这一因果。
+  usage_reason_en: 'Inference: if evidence gating filters non-reproducible results, it could reduce manual
+    re-checking; but no public user adoption or choice evidence confirms this causal link.'

@@ -41,3 +41,51 @@
     data, operators can reduce idle capacity caused by power limits, making it more likely to be chosen
     in data centers with constrained expansion; the report does not specify the optimization actions or
     verifiable results.'
+- id: req-full-seattle-startup-neuralwatt-lands-7m-to-help-data-centers-squ-2026-12-18
+  project_slug: seattle-startup-neuralwatt-lands-7m-to-help-data-centers-squ
+  level: full
+  reviewed_at: '2026-12-18T02:07:42Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决供电受限机柜无法再上 GPU 的痛点：空闲功耗与尖峰吃掉电路余量。官网称 Optimize 每秒十次按负载调功耗，Crusoe Cloud 上 8 张 GPU 跑在原本 6
+      张的供电上，空闲功耗 125 W 降至 73 W；这是结构推理加厂商自述结果，尚无独立用户反馈。
+    evidence_ids:
+    - ev-b5c9a4a049b8fcd3
+  - gate: consensus
+    status: insufficient
+    reason: 官网给出 Crusoe Cloud 的单一部署结果，但未披露客户数量、采用规模或持续使用证据；融资报道只说明资本关注，不能证明运营方已把它留在工作流里。
+    evidence_ids:
+    - ev-b5c9a4a049b8fcd3
+    - ev-14e26c1e4473e12a
+  - gate: model
+    status: insufficient
+    reason: Neuralwatt Cloud 模型页列出开源模型与价格比较，说明存在按模型计费的云服务路径，但 Optimize 面向数据中心的授权或收费方式未公开，买方是运营方还是云厂商仍不明确。
+    evidence_ids:
+    - ev-982e2234f01eb5ec
+    - ev-b5c9a4a049b8fcd3
+  - gate: truth
+    status: insufficient
+    reason: 官网只给出功耗与 GPU 数量结果，未说明调功耗对任务延迟、服务等级和冷却安全的影响，也没有人工确认或回退流程；交付是否稳定可核对仍缺公开材料。
+    evidence_ids:
+    - ev-b5c9a4a049b8fcd3
+  next_validation: 追踪 Neuralwatt 官网或 Crusoe Cloud 公开文档中的 Optimize 部署说明与客户案例，核验其调功耗动作、任务延迟或服务等级边界以及可复现的节能结果。
+  market: ''
+  job: 数据中心运营人员或基础设施工程师在机柜供电容量已满、无法立即扩容时，处理 GPU 负载与功耗数据，目标是在同一路供电下运行更多 GPU 或 AI 任务。
+  job_en: Data center operators or infrastructure engineers, when rack power capacity is exhausted and
+    expansion is not immediately possible, handle GPU workload and power data to run more GPUs or AI tasks
+    on the same circuit.
+  pain: GPU 空闲功耗和功率尖峰占用电路余量，导致供电受限的机柜无法再上 GPU；新增供电周期长，闲置容量直接变成算力损失。
+  pain_en: Idle GPU power draw and power spikes consume circuit headroom, preventing additional GPUs from
+    being placed on power-constrained racks; adding power takes time, so idle capacity becomes lost compute.
+  current_alternative: 固定功耗上限、人工调度、按保守功率预算规划机柜，或等待新增供电扩容。
+  current_alternative_en: Fixed power caps, manual scheduling, conservative per-rack power budgeting,
+    or waiting for new power capacity.
+  usage_reason: 推断：Neuralwatt Optimize 每秒十次按 GPU 实际工作调整功耗并削平尖峰，把空闲功耗从 125 W 降到 73 W，使同一电路可多跑 GPU；在 Crusoe
+    Cloud 上 8 张 GPU 跑在原本 6 张的供电上。供电受限且无法立即扩容的运营方会因此选择它，而不是继续按保守预算闲置机柜。
+  usage_reason_en: 'Inference: Neuralwatt Optimize tunes each GPU''s power to its work ten times per second
+    and smooths spikes, cutting idle power from 125 W to 73 W so the same circuit can run more GPUs; on
+    Crusoe Cloud, 8 GPUs ran on the power that normally runs 6. Operators facing power limits without
+    immediate expansion would choose it over leaving rack headroom unused under conservative budgets.'

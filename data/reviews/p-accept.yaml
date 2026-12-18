@@ -175,3 +175,51 @@
     against blind peer rankings to place it relative to the same pool and returns concrete contribution-statement
     rewrites, removing the step of hunting for comparison papers and chasing readers, so authors near
     a deadline who need fast positioning and rewriting would pick it.'
+- id: req-full-p-accept-2026-12-18
+  project_slug: p-accept
+  level: full
+  reviewed_at: '2026-12-18T02:06:57Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决投稿前判断录用概率、选择目标会议与改写贡献段的需求；顶会低录用率与审稿不透明使误判代价高，旧做法是导师预读与经验判断。产品以盲评锚定排名给出校准概率与定位建议，交付闭环可确定；此为工作流结构推理，公开材料无痛点量化数据。
+    evidence_ids:
+    - ev-3083d8b09fbeae76
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏从 959 增至 1,300，说明社区关注度上升，但收藏只属关注度证据，不能证明目标研究者持续使用或已将其留在投稿工作流中；公开材料缺少用户评价、issue 讨论或使用案例。
+    evidence_ids:
+    - ev-3083d8b09fbeae76
+    - ev-93b1b0061bed1c0e
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或收入路径；从产品形态推断，钱可能来自研究者个人订阅、实验室或机构采购，或作为 Agent Skill 的增值服务，但这是判断而非已验证事实，缺少定价页与采购记录。
+    evidence_ids:
+    - ev-3083d8b09fbeae76
+  - gate: truth
+    status: insufficient
+    reason: 产品承诺校准录用概率，但公开材料未给出校准方法、基准数据或可复现的预测准确度证据，也未说明概率输出的人工边界与免责声明；交付能否稳定发生尚缺公开验证。
+    evidence_ids:
+    - ev-3083d8b09fbeae76
+  next_validation: 追踪 P-Accept 仓库的 README、issue 与 discussion，查找校准方法说明、预测准确度基准或用户反馈，以核验概率输出的可靠性与实际使用场景。
+  market: ''
+  job: AI 研究者或博士生在向 ICLR、NeurIPS、ICML 等顶会投稿前，处理论文摘要与贡献描述，判断录用概率、选择目标会议并改写贡献段。
+  job_en: AI researchers or PhD students, before submitting to ICLR, NeurIPS, or ICML, process a paper
+    abstract and contribution statement to estimate acceptance odds, choose a target venue, and revise
+    the contribution framing.
+  pain: 顶会录用率低、审稿标准不透明，投稿前难以判断论文相对同会论文的位置，贡献表述不清可能导致被低估；公开材料未给出痛点频率或后果的量化数据，此判断为工作流结构推理。
+  pain_en: Top-venue acceptance rates are low and review standards opaque, so authors struggle to judge
+    how their paper ranks against accepted peers, and weak contribution framing can cause undervaluation;
+    public materials give no quantified frequency or cost, so this is workflow-structure inference.
+  current_alternative: 公开材料未说明用户现有做法；从任务结构推断，常见替代是导师与同行预读、参考往届录用论文、凭经验判断投哪个会，以及用通用大模型做泛泛的论文点评。
+  current_alternative_en: Public materials do not state current practice; inferred from the task structure,
+    alternatives are advisor and peer pre-reads, comparing against past accepted papers, experience-based
+    venue choice, and generic LLM paper critique.
+  usage_reason: 推断：相较导师预读和通用点评，产品以盲评锚定排名把摘要与贡献描述对照同会论文给出校准概率和定位建议，减少作者自行搜集往届论文并主观比较的步骤，因此投稿前需要快速判断目标会议与改写贡献段的作者会尝试它。
+  usage_reason_en: 'Inference: versus advisor pre-reads and generic critique, blind peer-anchored ranking
+    compares the abstract and contribution statement against same-venue papers to output a calibrated
+    probability and positioning advice, removing the step of manually gathering past papers and comparing
+    subjectively, so authors needing a quick venue decision and contribution rewrite before submission
+    would try it.'

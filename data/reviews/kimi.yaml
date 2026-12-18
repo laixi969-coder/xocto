@@ -162,3 +162,54 @@
     individual users and enterprise developers handling complex coding, 3D modeling, or financial research
     materials would choose it when they want a multi-step task delivered in one conversation. Public materials
     provide no user feedback confirming this motive.'
+- id: req-full-kimi-2026-12-18
+  project_slug: kimi
+  level: full
+  reviewed_at: '2026-12-18T02:05:09Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决用户把文本或文件转为回答、代码、文档与研究报告的需求；公开材料显示其覆盖复杂编程、3D 建模、金融研究与日常办公，痛点在于检索、试错与手工成稿负担重，属工作流结构推理，公开材料未记录用户抱怨与不采用代价。
+    evidence_ids:
+    - ev-cef1a5bfb942edac
+    - ev-be37f4c4520ab5a3
+  - gate: consensus
+    status: insufficient
+    reason: 官网与下载页显示产品已上线并有桌面、移动与 Kimi Code 多端形态，但公开材料缺少用户评价、客户案例或持续使用证据，无法确认采用已转化为稳定工作流。
+    evidence_ids:
+    - ev-be37f4c4520ab5a3
+    - ev-74e85dc491247a1e
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价页、付费主体或单位经济，钱可能来自个人订阅、企业 API 或开发者工具，但这是判断而非已验证事实，付费路径尚未核验。
+    evidence_ids:
+    - ev-33ff3871787e895d
+    - ev-c9e10d039707a977
+  - gate: truth
+    status: insufficient
+    reason: 官网宣称智能体可完成复杂编程与金融研究，但缺少可复现的交付结果、错误率或人工与安全边界说明，承诺能否确定性交付尚无公开证据。
+    evidence_ids:
+    - ev-cef1a5bfb942edac
+    - ev-8bbf84a7bfd6c996
+  next_validation: 追踪 Kimi 官网定价页与 Kimi Code 开发者文档/更新日志，确认付费档位、API 计费与智能体任务的公开交付说明。
+  market: ''
+  job: 个人用户与企业开发者在处理日常问答、翻译、文档/PPT 制作，或复杂编程、3D 建模、金融研究等材料时，把文本或文件交给 Kimi，要求生成回答、代码或文档，以完成一次性或项目型工作产出。
+  job_en: Individual users and enterprise developers hand text or files to Kimi for everyday Q&A, translation,
+    document/PPT creation, or complex coding, 3D modeling and financial research, expecting answers, code
+    or documents as work output.
+  pain: 公开材料仅说明 Kimi 支持问答、翻译、编程、PPT 制作及复杂智能体任务，未直接记录用户抱怨、发生频率或不采用的具体代价；从任务结构推断，痛点是复杂编程、深度研究与文档制作需要大量检索、试错与手工整理，单靠人工或通用搜索难以快速得到可用产出。
+  pain_en: Public materials only describe Kimi's capabilities (Q&A, translation, coding, PPT, agentic
+    tasks) and do not record user complaints, frequency or cost of non-adoption; by structural inference,
+    the pain is the heavy search, trial-and-error and manual assembly needed for complex coding, deep
+    research and document production.
+  current_alternative: 公开材料未说明用户当前的具体替代方式；从产品形态推断，旧做法是通用搜索引擎、人工编写代码与文档、以及分散的办公软件组合，用户需自行完成检索、整理与成稿。
+  current_alternative_en: Public materials do not state the concrete current alternative; by inference
+    from the product form, the old approach is general web search, manual coding and document writing,
+    and a patchwork of office tools where the user does the retrieval, assembly and drafting.
+  usage_reason: 推断：相较搜索加手工整理的旧做法，Kimi 通过接收文本或文件输入、由模型直接生成回答、代码或文档，并把智能体能力用于复杂编程、3D 建模与金融研究，减少用户自行检索、拼接与初稿撰写这一步；需要快速产出可用初稿的个人用户与开发者在处理这类材料时会选择它。
+  usage_reason_en: 'Inference: versus search-plus-manual-assembly, Kimi takes text or file input and directly
+    generates answers, code or documents, applying agentic capability to complex coding, 3D modeling and
+    financial research, removing the step of self-directed retrieval, stitching and first-draft writing;
+    individual users and developers needing a usable first draft for such materials would choose it.'

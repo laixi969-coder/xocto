@@ -212,3 +212,49 @@
     extraction, provenance and validation into one stateless Rust engine, so users need not maintain a
     parser per format or backfill source fields by hand; teams needing an auditable, reproducible graph
     over mixed-format documents would choose it.'
+- id: req-full-ontology-anything-2026-12-18
+  project_slug: ontology-anything
+  level: full
+  reviewed_at: '2026-12-18T02:06:43Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决混杂格式企业文档按 schema 抽取实体关系并保留来源追溯的需求，痛点是人工整理耗时且来源难核；结构上成立，属工作流推理。
+    evidence_ids:
+    - ev-1177dc042b2f6425
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从 443 增至 1184 说明社区关注上升，但收藏不等于持续使用，缺少 issue、讨论或部署案例证明目标用户已将其留在工作流。
+    evidence_ids:
+    - ev-63164923f9c952d1
+    - ev-1177dc042b2f6425
+  - gate: model
+    status: insufficient
+    reason: 开源 CLI 与引擎未披露定价、付费主体或商业授权路径；这是判断，不是已验证事实，收藏增长不能替代收入证据。
+    evidence_ids:
+    - ev-1177dc042b2f6425
+  - gate: truth
+    status: insufficient
+    reason: 产品说明称输出经 schema 校验且带来源追溯，但缺少可复现的公开测试或部署文档核对抽取准确率、人工校验边界与安全处理。
+    evidence_ids:
+    - ev-1177dc042b2f6425
+  next_validation: 追踪该项目仓库的 issue、discussion 与部署文档，确认实际部署场景、替代的旧流程及 schema 校验与来源追溯的可复现结果。
+  market: ''
+  job: 数据工程师或知识图谱构建者在处理混杂格式的企业文档（PDF、Office、HWP、音视频）时，需要按预定义 schema 抽取实体与关系，产出可回溯到原始文件与页码的知识图谱。
+  job_en: Data engineers or knowledge-graph builders working with mixed-format enterprise documents (PDF,
+    Office, HWP, audio, video) need to extract entities and relations against a predefined schema and
+    produce a knowledge graph traceable to source files and pages.
+  pain: 企业文档格式混杂、非结构化，人工抽取实体关系并逐条标注来源耗时且易错；公开材料未给出用户口述的痛点强度，此判断为工作流结构推理。
+  pain_en: Enterprise documents are mixed-format and unstructured, so manually extracting entities and
+    relations and tagging provenance is slow and error-prone; public materials lack user-reported pain
+    intensity, so this is a workflow-structure inference.
+  current_alternative: 人工阅读文档并用电子表格或脚本整理实体关系，或使用通用 LLM 抽取后再人工补来源与 schema 校验。
+  current_alternative_en: Manually reading documents and organizing entities in spreadsheets or scripts,
+    or using generic LLM extraction followed by manual provenance and schema checks.
+  usage_reason: 推断：相较人工整理或通用 LLM 抽取，该工具以 Rust CLI/HTTP/gRPC 按 schema 抽取并输出带来源追溯的本体，减少逐条回查原文与补来源的步骤，因此需要可审计知识图谱的数据工程师会在文档量大、要求来源可追溯时选择它。
+  usage_reason_en: 'Inference: compared with manual organization or generic LLM extraction, the tool extracts
+    against a schema via a Rust CLI/HTTP/gRPC engine and outputs an ontology with provenance, cutting
+    the step of re-checking each node against source text, so data engineers needing auditable knowledge
+    graphs would choose it for large document sets with traceability requirements.'

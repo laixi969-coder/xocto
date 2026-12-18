@@ -40,3 +40,47 @@
   usage_reason_en: 'Inference: compared with manual page-by-page review, Stream-Next-Fest reads demo pages
     in bulk and aggregates disclosures, reducing the screening steps; it suits game publishing and market
     researchers who need to quickly assess generative AI use rates.'
+- id: req-full-stream-next-fest-2026-12-18
+  project_slug: stream-next-fest
+  level: full
+  reviewed_at: '2026-12-18T02:08:09Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决大量 Steam 试玩页面中生成式 AI 披露难以人工筛查的问题：42,793 个页面中超过五分之一披露使用生成式 AI，人工逐页核对耗时且易漏判；批量读取并汇总披露可确定交付筛查结果，价值结构成立。
+    evidence_ids:
+    - ev-ad33b0f971ef63bc
+  - gate: consensus
+    status: insufficient
+    reason: 仅有项目自述的页面读取结果和少量社区讨论，缺少发行商或审核团队采用证据，公开关注不能证明持续使用。
+    evidence_ids:
+    - ev-ad33b0f971ef63bc
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露付费路径，买方可能是发行商或平台审核团队，但尚无定价或采购证据。
+    evidence_ids:
+    - ev-ad33b0f971ef63bc
+  - gate: truth
+    status: insufficient
+    reason: 42,793 个页面的统计口径和披露识别准确性缺少可复现说明，交付确定性仍待核验。
+    evidence_ids:
+    - ev-ad33b0f971ef63bc
+  next_validation: 收集 Stream-Next-Fest 仓库中的统计脚本、数据口径说明或可复现结果，核验 42,793 个页面的披露识别准确性。
+  market: ''
+  job: 游戏发行或市场研究人员在筛选 Steam 试玩页面时，需要批量读取页面上的生成式 AI 披露信息，判断哪些试玩项目使用了生成式 AI，并形成可用于评估的统计结果。
+  job_en: Game publishing or market researchers screening Steam demo pages need to bulk-read generative
+    AI disclosures on those pages, determine which demos use generative AI, and produce statistics usable
+    for evaluation.
+  pain: 公开材料显示项目读取了 42,793 个 Steam 试玩页面，其中超过五分之一披露使用生成式 AI；页面数量大、披露位置和表述不统一，人工逐页查看耗时且容易漏判。
+  pain_en: Public material shows the project read 42,793 Steam demo pages, over one in five disclosing
+    generative AI use; with so many pages and inconsistent disclosure placement and wording, manual page-by-page
+    review is time-consuming and prone to omissions.
+  current_alternative: 研究人员通常人工浏览试玩页面、用关键词搜索或依赖零散表格，缺少覆盖大量页面的统一筛查结果。
+  current_alternative_en: Researchers typically browse demo pages manually, use keyword searches, or rely
+    on scattered spreadsheets, lacking a unified screening result across many pages.
+  usage_reason: 推断：相较人工逐页查看，Stream-Next-Fest 批量读取试玩页面并汇总披露信息，减少逐页筛查的步骤，适合需要快速判断生成式 AI 使用比例的游戏发行与市场研究人员。
+  usage_reason_en: 'Inference: compared with manual page-by-page review, Stream-Next-Fest reads demo pages
+    in bulk and aggregates disclosures, reducing the screening steps; it suits game publishing and market
+    researchers who need to quickly assess generative AI use rates.'

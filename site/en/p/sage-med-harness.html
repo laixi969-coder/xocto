@@ -83,21 +83,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-17</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-18</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Public materials do not state current alternatives; by structural inference, developers today typically hand-wire medical tools on general agent frameworks, write their own evaluation scripts and manually log task results to iterate, or buy closed medical AI suites.</dd></div>
+      <div><dt>What it replaces</dt><dd>Public materials do not name current alternatives; by structural inference, developers typically write glue code combining general agent frameworks, medical model APIs and self-built evaluation scripts, or hand-modify a general agent framework.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>Trend: medical AI is shifting from general LLMs to specialty-specific agents where feedback loops determine clinical credibility. Entry: start with one specialty (pathology, imaging) annotation-correction cycle rather than a general agent framework.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: compared with hand-wiring a general framework, the library puts capability discovery, component assembly and task-feedback iteration into one open component set, letting developers reuse components and feed execution results back to drive correction, cutting repeated setup and manual evaluation logging per iteration; medical AI engineers who need fast specialty-agent iteration would choose it when self-built pipelines are costly.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: compared with hand-assembled glue code and evaluation scripts, the component library places discoverable capability components and a task-result-to-feedback-to-correction loop in one structure, so developers can assemble and reuse feedback signals instead of rewiring and rewriting evaluation each round; medical AI engineers iterating a specialty agent for a specific department would choose it when they need to verify whether a change actually improves task results.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>A medical AI engineer or clinical informatics developer building a specialty agent for a department must assemble scattered model capabilities, tools and evaluation steps into a runnable pipeline, then iteratively correct the agent using real task-execution results before delivering a deployable component set to the department.</p>
-      <p>Public materials only describe capability discovery, component assembly and task-feedback iteration, with no user complaints or failure cases; by workflow inference, capability lookup, component wiring and feedback correction are scattered across steps in medical agent development, so lacking a unified component-and-feedback loop forces repeated rebuilding each iteration, and low error tolerance in clinical tasks makes the gap lengthen delivery and raise validation cost.</p>
+      <p>A medical AI engineer or clinical informatics developer building a specialty agent for a department must assemble scattered model capabilities, tools and evaluation loops into a runnable clinical-task agent, then iteratively correct its behavior from task execution results.</p>
+      <p>Public materials give only the positioning of a component ecosystem for discovering capabilities, building agents and improving via task feedback, with no user complaints or cases; by workflow inference, specialty-agent development typically spreads capability integration, component reuse and feedback iteration across ad-hoc scripts and evaluation pipelines, so without a unified component and feedback loop each iteration is rebuilt and improvements on clinical tasks are hard</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -105,7 +105,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>Open-source component library for medical AI developers building clinical agents. Ingests task execution results as feedback to drive iterative correction. Delivers composable agent components and feedback loops for specific department use cases.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with hand-wiring a general framework, the library puts capability discovery, component assembly and task-feedback iteration into one open component set, letting developers reuse components and feed execution results back to drive correction, cutting repeated setup and manual evaluation logging per iteration; medical AI engineers who need fast specialty-agent iteration would choose it when self-built pipelines are costly.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with hand-assembled glue code and evaluation scripts, the component library places discoverable capability components and a task-result-to-feedback-to-correction loop in one structure, so developers can assemble and reuse feedback signals instead of rewiring and rewriting evaluation each round; medical AI engineers iterating a specialty agent for a specific department would choose it when they need to verify whether a change actually improves task results.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -115,6 +115,9 @@
             <strong>Supported</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://uni-medical.github.io/sage-med-harness-homepage/" target="_blank" rel="noopener">Sage-Med-Harness · 2026-12-02 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -122,6 +125,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://uni-medical.github.io/sage-med-harness-homepage/" target="_blank" rel="noopener">Sage-Med-Harness · 2026-12-02 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -136,6 +142,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://uni-medical.github.io/sage-med-harness-homepage/" target="_blank" rel="noopener">Sage-Med-Harness · 2026-12-02 ↗</a>
+          </div>
         </article>
       </div>
     </details>
@@ -158,7 +167,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-17</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-18</p>
       </div>
     </div>
   </section>
@@ -227,7 +236,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1156 in AI + Dev →
+        1188 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +328,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>3941 cases · 178 business reads</span>
+    <span>4031 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-18</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

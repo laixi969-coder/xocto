@@ -226,3 +226,58 @@
     modeling actions through a 1.2 MB pure-Rust engine with MCP/CLI, removing the step of driving a heavy
     Blender pipeline or manually converting to CAD, and exports STEP/IGES directly; developers needing
     agents to produce manufacturable solid models would choose it in that scenario.'
+- id: req-full-sculta-2026-12-18
+  project_slug: sculta
+  level: full
+  reviewed_at: '2026-12-18T02:07:41Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 AI 代理自动产出参数化 3D 实体模型的需求，痛点是 headless Blender 管道重且输出非 B-rep；公开材料给出 MCP/CLI 输入与 STEP/IGES
+      交付闭环，属工作流结构推理，尚无用户抱怨或采用数据。
+    evidence_ids:
+    - ev-49bbc5ff9f10260e
+    - ev-aa4734706c300aaa
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有官网与仓库的功能描述，未见目标用户评价、案例或持续使用记录；英文生态仅标为 emerging，中文生态未发现，无法判断共识是否形成。
+    evidence_ids:
+    - ev-da45f3a24ccae87e
+    - ev-45c5bf13148d1a0a
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或收入路径，开源仓库与在线工作台并存但谁付钱不清；这是模式缺口，不否定已成立的需求结构。
+    evidence_ids:
+    - ev-85aa1667c1670a1d
+    - ev-3b8a74c6cccea13c
+  - gate: truth
+    status: insufficient
+    reason: 公开材料声称可导出 watertight GLB/STL/3MF/STEP 与尺寸化 SVG，但缺少可复现的实测、部署文档或 issue 记录来确认交付确定性与人工边界。
+    evidence_ids:
+    - ev-aa4734706c300aaa
+    - ev-5a659456862db4cb
+  next_validation: 追踪 公开代码仓库 仓库的 issue、discussion 与发布记录，确认是否有开发者报告实际用 MCP/CLI 产出 STEP 实体并替代 headless Blender
+    流程。
+  market: ''
+  job: AI 代理开发者或技术美术在需要让代理自动产出可制造、可导入 CAD 的参数化实体零件时，把建模指令经 MCP 或 CLI 交给引擎，得到可导出 STEP/IGES 的 B-rep 模型。
+  job_en: AI agent developers or technical artists who need an agent to produce manufacturable, CAD-importable
+    parametric solid parts send modeling instructions through MCP or CLI to the engine and receive B-rep
+    models exportable as STEP/IGES.
+  pain: 公开材料把 Sculta 定位为 headless Blender 的独立替代，并强调 1.2 MB 纯 Rust 体积；结构推理是：用 Blender 做代理建模需拉起重型 headless
+    管道且输出多为网格而非 B-rep，难以直接交付参数化实体。公开材料未给出用户抱怨或频率数据。
+  pain_en: Public materials position Sculta as an independent alternative to headless Blender and stress
+    its 1.2 MB pure-Rust footprint; the structural inference is that agent-driven modeling via Blender
+    requires a heavy headless pipeline and yields meshes rather than B-rep, making parametric solid delivery
+    hard. No public user complaints or frequency data are given.
+  current_alternative: 公开材料明确指向 headless Blender 作为旧做法；此外开发者也可能自行拼装 CAD 脚本或网格生成工具，但材料未记录这些替代的实际使用情况。
+  current_alternative_en: Public materials explicitly name headless Blender as the incumbent; developers
+    may also assemble their own CAD scripting or mesh-generation tooling, though the materials do not
+    document actual use of those alternatives.
+  usage_reason: 推断：相较拉起 headless Blender 管道，Sculta 以 1.2 MB 纯 Rust 引擎通过 MCP/CLI 直接执行 B-rep 实体创建与修改并导出
+    STEP/IGES，省去重型运行时与网格转实体的步骤；需要代理稳定产出可制造实体的开发者会因此选择它。
+  usage_reason_en: 'Inference: compared with launching a headless Blender pipeline, Sculta''s 1.2 MB pure-Rust
+    engine executes B-rep solid creation and edits directly via MCP/CLI and exports STEP/IGES, removing
+    the heavy runtime and mesh-to-solid conversion step; developers who need agents to reliably emit manufacturable
+    solids would choose it.'

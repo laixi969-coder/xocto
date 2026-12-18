@@ -218,3 +218,43 @@
   usage_reason_en: 'No causal explanation can be given: no user feedback or case shows which step burden
     is reduced or which checkable result improves versus the old approach, so it is unknown which users
     would choose it and when.'
+- id: req-full-dictator-win-2026-12-18
+  project_slug: dictator-win
+  level: full
+  reviewed_at: '2026-12-18T02:03:49Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开材料仅能确认存在一个免费开源的 AI agent 产品，未记录任何用户痛点、使用场景或替代行为，无法还原用户任务与不解决的后果，价值结构缺少依据。
+    evidence_ids:
+    - ev-c4177d60f0596e1b
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 hermesagent.com 官方文档与 公开代码仓库 仓库的 issue/discussion，确认是否有用户描述具体桌面任务、旧流程替代与部署场景。
+  market: ''
+  job: Windows 桌面用户（含开发者）在需要跨本地应用、文件和 Chrome 完成操作时，用语音说出指令，由 Hermes 代为执行，也可经 Telegram 远程下发任务。
+  job_en: Windows desktop users (including developers) speak instructions to have Hermes operate local
+    apps, files and Chrome, or dispatch tasks remotely via Telegram.
+  pain: 公开材料未记录用户的具体痛点：没有用户抱怨、工作流描述或客户案例说明手动操作桌面应用、文件与浏览器时哪里难受、发生频率如何、不解决会有什么后果。
+  pain_en: 'Public materials record no concrete user pain: no complaints, workflow descriptions or customer
+    cases show where manual operation of desktop apps, files and browsers hurts, how often, or what the
+    consequence of not solving it is.'
+  current_alternative: 公开材料未说明用户目前如何完成这类桌面操作任务，也未说明 Hermes 实际替代了什么旧做法（如手动点击、脚本、其他自动化工具）。
+  current_alternative_en: Public materials do not show how users currently complete these desktop tasks
+    or what old approach Hermes replaces (manual clicking, scripts, other automation tools).
+  usage_reason: 推断：若语音指令能可靠转化为本地应用与浏览器的操作结果，用户可省去逐步手动点击；但公开材料未提供用户反馈或案例支持这一选择，且关键步骤仍需人工确认。
+  usage_reason_en: 'Inference: if voice instructions reliably translate into operations on local apps
+    and browsers, users could skip step-by-step manual clicking; but public materials offer no user feedback
+    or cases supporting this choice, and key steps still require human confirmation.'

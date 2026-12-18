@@ -81,3 +81,46 @@
   usage_reason_en: 'Inference: if data must stay on-device, local operation could reduce concerns about
     uploading files, but what materials it accepts, what actions it performs and what it delivers are
     undisclosed, so the reason to choose it is not yet established.'
+- id: req-full-arden-2026-12-18
+  project_slug: arden
+  level: full
+  reviewed_at: '2026-12-18T02:03:01Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开材料只称其为本地优先的个人代理，未说明处理什么材料、替代哪一步旧流程；现有证据全部指向同名大学、餐厅与通用 AI 介绍，连需求与痛点都无法识别。
+    evidence_ids:
+    - ev-3b9acd8a221181d7
+    - ev-fb3d52e5a94e2915
+    - ev-2b50c25a6e57c5db
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集该仓库的 README 与发布说明，确认 Arden 具体接收的材料、执行的动作与交付结果，并排除同名大学与餐厅的干扰证据。
+  market: ''
+  job: Mac 用户在日常电脑操作中希望让一个本地代理读取本机文件并执行任务，同时数据留在本机；但公开材料未说明它接收哪些文件、执行哪些动作、交付什么结果。
+  job_en: Mac users doing everyday computer work want a local agent to read local files and carry out
+    tasks while keeping data on the machine; public materials do not say which files it takes, which actions
+    it performs, or what it delivers.
+  pain: 公开材料只把它描述为本地优先的个人代理，未说明具体处理什么材料、解决哪一步旧流程的麻烦；现有证据全部指向同名大学、餐厅与通用 AI 介绍，无法识别任何用户痛点。
+  pain_en: Public materials describe it only as a local-first personal agent, without saying what materials
+    it handles or which old workflow step it relieves; all available evidence points to a same-named university,
+    restaurant and generic AI explainers, so no user pain can be identified.
+  current_alternative: 公开材料未说明用户目前如何完成这项工作，也未说明 Arden 替代了云端通用助手或 Mac 自带工具中的哪一步。
+  current_alternative_en: Public materials do not show how users complete this job today, nor which step
+    of cloud general assistants or built-in Mac tools Arden replaces.
+  usage_reason: 推断：对数据必须留在本机的 Mac 用户，本地运行可能减少上传云端的顾虑，但具体动作与交付未披露，且现有证据与产品无关，选择理由尚不成立。
+  usage_reason_en: 'Inference: for Mac users who require data to stay on-device, local operation may reduce
+    concerns about uploading to the cloud, but the specific actions and deliverables are undisclosed and
+    the available evidence is unrelated to the product, so the reason to choose it is not yet established.'

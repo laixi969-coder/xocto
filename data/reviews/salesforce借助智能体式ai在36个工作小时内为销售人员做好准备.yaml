@@ -43,3 +43,49 @@
     verifiable preparation materials, sales managers can reduce document-by-document organization and
     repeated explanation, making it more likely to be chosen during product launches or group onboarding;
     the report does not specify the actions or human confirmation.'
+- id: req-full-salesforce借助智能体式ai在36个工作小时内为销售人员做好准备-2026-12-18
+  project_slug: salesforce借助智能体式ai在36个工作小时内为销售人员做好准备
+  level: full
+  reviewed_at: '2026-12-18T02:07:33Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决销售入职和产品培训依赖人工带教、准备周期长的痛点，目标是让销售人员更快具备客户沟通能力；这是基于任务结构的工作流推理，公开材料未给出用户痛点原话。
+    evidence_ids:
+    - ev-8d067142abd32db2
+  - gate: consensus
+    status: insufficient
+    reason: 报道给出36个工作小时的准备结果，但没有客户采用规模、持续使用或销售结果数据，公开关注不能证明持续采用。
+    evidence_ids:
+    - ev-8d067142abd32db2
+  - gate: model
+    status: insufficient
+    reason: 材料未披露该智能体功能的定价、付费方式或采购路径，只能从Salesforce企业软件定位推断买方为销售组织，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-8d067142abd32db2
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明智能体生成内容的准确性、销售经理核验方式以及错误内容的处理边界，交付确定性尚缺公开证据。
+    evidence_ids:
+    - ev-8d067142abd32db2
+  next_validation: 收集 Salesforce 官方客户案例或产品文档，核验该智能体在销售准备中的具体输入、输出和人工确认流程。
+  market: ''
+  job: 销售运营或销售经理在新员工入职或新产品上线时，处理产品资料、销售流程和历史案例，目标是让销售人员尽快具备可用的客户沟通与跟进能力；一线销售在准备客户会议时，处理客户记录和产品信息，形成可执行的销售准备材料。
+  job_en: Sales operations or sales managers onboarding new staff or launching products handle product
+    materials, sales processes, and past cases to make salespeople ready for customer conversations and
+    follow-up; frontline reps preparing for customer meetings process account records and product information
+    into actionable sales preparation materials.
+  pain: 公开材料未直接描述用户痛点；从任务结构推断，销售入职和产品培训依赖人工带教与零散资料，准备周期长，新人或新产品上线后难以及时形成一致的客户沟通能力。
+  pain_en: Public materials do not directly describe user pain; inferred from task structure, sales onboarding
+    and product training rely on manual coaching and scattered materials, making preparation slow and
+    making it hard to build consistent customer communication capability after new hires or product launches.
+  current_alternative: 销售经理人工带教、内部培训课程、产品文档和销售手册。
+  current_alternative_en: Manual coaching by sales managers, internal training courses, product documents,
+    and sales playbooks.
+  usage_reason: 推断：若智能体能读取产品资料和销售流程并生成可核验的准备材料，销售经理可减少逐份整理和重复讲解，因此在新品发布或集中入职时更可能选择它；报道未说明具体动作和人工确认方式。
+  usage_reason_en: 'Inference: if the agent can read product materials and sales processes and generate
+    verifiable preparation materials, sales managers can reduce document-by-document organization and
+    repeated explanation, making it more likely to be chosen during product launches or group onboarding;
+    the report does not specify the actions or human confirmation.'

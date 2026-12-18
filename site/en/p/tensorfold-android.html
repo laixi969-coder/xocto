@@ -82,38 +82,41 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-17</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-18</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Public materials do not show how users complete this job today; the structural inference is that users may use cloud chat services, built-in phone assistants, or offline small-model apps, but the materials record no actual substitute behavior.</dd></div>
+      <div><dt>What it replaces</dt><dd>Public materials do not directly record current user behavior; inferred from the product positioning, the old alternative is network-dependent cloud chat apps (general AI assistants) that fail offline, or users forgoing AI chat for privacy reasons.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
-      <div><dt>xOcto&#39;s call</dt><dd><strong>Useful problem, weak urgency</strong>
+      <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>On-device inference on Android is maturing but no compliance-grade offline dialogue product yet targets non-technical users. Entry: offline scenarios (flights, field work, classified offices) bundled with industry templates and offline knowledge bases, delivered as a per-scenario subscription.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: TensorFold runs Qwen4-35B inference locally on the phone GPU, letting users in offline or privacy-sensitive situations converse without a network and keeping data on-device; however, public materials do not explain why users would choose it over existing alternatives.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: compared with cloud chat apps, the product runs model inference locally on the phone GPU, so users can start voice or text conversations without network and without uploading material to third-party servers; users in network-limited or data-sensitive situations would choose it for that reason, though public materials contain no user feedback confirming this motive.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>Android users in offline or privacy-sensitive situations open the TensorFold App to converse by voice or text with a Qwen4-35B model running on the phone&#39;s GPU (Vulkan), with all inference done locally on-device, no network dependency, no per-use fees, and data never leaving the device.</p>
-      <p>Public materials give only the product positioning and record no user complaints; the structural inference is that in offline or privacy-sensitive situations users cannot use cloud chat services or do not want conversation content uploaded, but public evidence does not show the specific cost, frequency, or consequence of leaving this unsolved.</p>
-      <strong>Worth dissecting</strong>
+      <p>An Android user in a no-network or privacy-sensitive situation opens the TensorFold app to converse by voice or text with a local model, completing Q&amp;A, drafting, or note-organizing tasks without sending data off-device.</p>
+      <p>Public materials show the app runs Qwen4-35B-A3B entirely on the phone GPU, pointing to two pains: cloud chat is unavailable without network, and sending voice/text material to cloud services raises privacy concerns; however, public evidence does not quantify user complaints, frequency, or the cost of not solving it.</p>
+      <strong>Worth trying</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>Android users open TensorFold in offline or privacy-sensitive contexts to voice/text chat with a Qwen4-35B model running entirely on the phone&#39;s GPU via Vulkan. All inference stays on-device; no network, no per-token cost, no data leaves the phone.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: TensorFold runs Qwen4-35B inference locally on the phone GPU, letting users in offline or privacy-sensitive situations converse without a network and keeping data on-device; however, public materials do not explain why users would choose it over existing alternatives.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with cloud chat apps, the product runs model inference locally on the phone GPU, so users can start voice or text conversations without network and without uploading material to third-party servers; users in network-limited or data-sensitive situations would choose it for that reason, though public materials contain no user feedback confirming this motive.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">Value</span>
-            <strong>Challenged</strong>
+            <strong>Supported</strong>
           </div>
-          <p>The product claims to help users complete: “Android users open TensorFold in offline or privacy-sensitive contexts to voice/text chat with a Qwe”. User evidence has not yet verified pain intensity or the cost of doing without it.</p>
+          <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://github.com/ThinkOffApp/tensorfold-android" target="_blank" rel="noopener">tensorfold-android · 2026-12-08 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -121,6 +124,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://github.com/ThinkOffApp/tensorfold-android" target="_blank" rel="noopener">tensorfold-android · 2026-12-08 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -128,6 +134,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://github.com/ThinkOffApp/tensorfold-android" target="_blank" rel="noopener">tensorfold-android · 2026-12-08 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -135,6 +144,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://github.com/ThinkOffApp/tensorfold-android" target="_blank" rel="noopener">tensorfold-android · 2026-12-08 ↗</a>
+          </div>
         </article>
       </div>
     </details>
@@ -157,7 +169,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-17</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-18</p>
       </div>
     </div>
   </section>
@@ -241,7 +253,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=General%20assistants">
-        188 in General assistants →
+        190 in General assistants →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -333,7 +345,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>3941 cases · 178 business reads</span>
+    <span>4031 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-18</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

@@ -83,59 +83,68 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-14</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-18</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料尚未说明用户目前如何完成这项工作、它实际替代了什么。</dd></div>
+      <div><dt>替代了什么</dt><dd>当前替代是直接在 Codex CLI / Antigravity 会话中同步等待任务跑完，或手动开多个终端/会话并行，等待期间会话保持占用并持续计费。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
-      <div><dt>xOcto 的判断</dt><dd><strong>问题已识别，需求强度未明</strong>
+      <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势：AI 编码代理正从同步交互转向后台异步，&#39;等待即烧钱&#39;成为开发者核心痛点。切入：做面向小团队的按任务结果计费编码代理托管，把异步监控变成 SLA 承诺，而非让开发者自己搭服务端。</p></dd></div>
-      <div><dt>使用理由</dt><dd>用户要完成的任务是：独立开发者、小型工程团队；现有材料尚未说明，用户相较原有做法为什么会选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>公开补证：追踪项目文档、issue 和 discussion，确认谁在何种强场景部署、替代了什么旧流程。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较同步等待，产品通过异步 MCP 服务端把任务转入后台并在完成后交付 diff，用户不必守着会话、等待期间不再消耗 token，因此按量付费且需要并行处理多个编码任务的开发者会在长时任务场景选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 codex-castor 仓库的 issue 与 discussion，确认是否有开发者报告实际部署场景、替代的旧流程及任务完成可靠性。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>独立开发者、小型工程团队</p>
-      <p>它试图减少完成这项任务时的摩擦；公开用户材料尚未说明不解决的具体代价、发生频率或后果。</p>
-      <strong>值得拆解</strong>
+      <p>独立开发者或小型工程团队在用 Codex CLI / Antigravity 执行多步编码任务时，把长时运行的代理任务丢到后台，等待期间继续做别的工作，完成后查看结果 diff 并决定是否合入。</p>
+      <p>公开说明指出旧流程让会话同步挂起、等待期间持续消耗 token；对按量计费的 CLI 用户，等待既是时间占用也是直接成本，且无法并行处理其他任务。这是产品说明中的痛点陈述，尚无用户抱怨或案例佐证其强度。</p>
+      <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>开发者用 Codex CLI 或 Antigravity 执行多步编码任务时，旧流程让会话同步挂起、全程消耗 token。codex-castor 是零依赖异步 MCP 服务端加实时监控面板，把代理任务丢到后台，用户只在完成后查看结果 diff，等待期间零 token 开销。</p></div>
-        <div><span class="field-k">工作流推理</span><p>用户要完成的任务是：独立开发者、小型工程团队；现有材料尚未说明，用户相较原有做法为什么会选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>公开补证：追踪项目文档、issue 和 discussion，确认谁在何种强场景部署、替代了什么旧流程。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决的是 Codex CLI/Antigravity 长时编码任务同步阻塞、等待期间持续消耗 token 的问题；按量计费下等待即成本，且无法并行。公开说明已给出输入（编码任务）、动作（异步 MCP 后台执行）、交付（完成后查看 diff）的闭环，属工作流结构推理，尚无用户抱怨或案例佐证痛点强度。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较同步等待，产品通过异步 MCP 服务端把任务转入后台并在完成后交付 diff，用户不必守着会话、等待期间不再消耗 token，因此按量付费且需要并行处理多个编码任务的开发者会在长时任务场景选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 codex-castor 仓库的 issue 与 discussion，确认是否有开发者报告实际部署场景、替代的旧流程及任务完成可靠性。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">价值</span>
-            <strong>证据不足</strong>
+            <strong>已有支持</strong>
           </div>
-          <p>产品主张帮助用户完成：“开发者用 Codex CLI 或 Antigravity 执行多步编码任务时，旧流程让会话同步挂起、全程消耗 token”。具体痛点强度与不采用代价尚未由用户证据核验。</p>
+          <p>它解决的是 Codex CLI/Antigravity 长时编码任务同步阻塞、等待期间持续消耗 token 的问题；按量计费下等待即成本，且无法并行。公开说明已给出输入（编码任务）、动作（异步 MCP 后台执行）、交付（完成后查看 diff）的闭环，属工作流结构推理，尚无用户抱怨或案例佐证痛点强度。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://jay201368.github.io/codex-castor/" target="_blank" rel="noopener">codex-castor · 2026-11-25 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>已有采用或关注仍应记录，但不能替代痛点证据；公开代码仓库记录为 132 个收藏、6 个复刻；这说明社区注意到它，但不足以证明目标用户会持续使用或付费。</p>
+          <p>仓库 star 从 65 增至 132 说明社区关注度上升，但 star 只反映关注而非持续采用；公开材料没有 issue、discussion 或用户反馈说明谁在何种场景实际部署、替代了哪条旧流程。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://jay201368.github.io/codex-castor/" target="_blank" rel="noopener">codex-castor · 2026-11-25 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>付费主体、定价与单位经济尚未核验；这是商业证据缺口，不反推问题不存在。</p>
+          <p>这是开源零依赖 MCP 服务端，公开材料未见定价页、付费主体或商业路径；可能的付费方是希望节省 token 成本的开发者或其所在团队，但这是判断而非已验证事实，存在仅靠关注度而无收入路径的风险。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://jay201368.github.io/codex-castor/" target="_blank" rel="noopener">codex-castor · 2026-11-25 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>交付能否稳定发生、以及人工与安全边界，尚缺可复现的公开证据。</p>
+          <p>公开说明承诺零依赖异步执行与实时监控，但缺少部署文档、可复现实测或 issue 记录来验证任务能否稳定后台完成、diff 交付是否可靠，以及人工审核与安全边界如何界定。</p>
         </article>
       </div>
     </details>
@@ -227,7 +236,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1156 个 →
+        AI + 开发 共 1188 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +328,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3941 个案例 · 178 份生意判断</span>
+    <span>4031 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-18</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

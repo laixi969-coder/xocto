@@ -40,3 +40,45 @@
   usage_reason_en: 'Inference: the assistant connects scheduled triggers, memory, and remote-desktop actions,
     which could reduce manual login and repeated execution; however, the material provides no specific
     task outcome or user feedback, so the reason to choose it remains insufficient.'
+- id: req-full-dsh-xixi-bot-2026-12-18
+  project_slug: dsh-xixi-bot
+  level: full
+  reviewed_at: '2026-12-18T02:04:04Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它把子代理、记忆、定时任务与 SSH 云桌面拼在一起，公开材料未说明具体任务、痛点强度或不采用的后果；这些能力可由现有工具分别完成，属功能拼凑而非刚性需求。
+    evidence_ids:
+    - ev-b7bd81f787c185bf
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集该仓库 README、示例任务与开放 issue，确认定时任务的具体输入、SSH 操作权限边界、失败处理和可复现交付。
+  market: ''
+  job: 个人用户在 DeepSeek Harness 中安排定时任务，并让助手通过子代理、记忆和 SSH 云桌面处理后续工作。
+  job_en: Individual users schedule tasks in DeepSeek Harness and have an assistant handle follow-up work
+    through subagents, memory, and an SSH cloud desktop.
+  pain: 公开材料只罗列子代理、记忆、定时任务和 SSH 云桌面四项能力，未说明用户在哪个具体任务上受阻或需要重复操作；按结构推断，定时触发与远程桌面操作可由现有工具分别完成，缺少必须合并的刚性痛点。
+  pain_en: Public material only lists subagents, memory, scheduled tasks, and an SSH cloud desktop without
+    identifying which specific task users found blocked or repetitive; by structural inference, scheduled
+    triggers and remote-desktop actions can be handled separately by existing tools, so no rigid pain
+    requiring the combination is shown.
+  current_alternative: 用户可能用系统定时任务或 cron 触发脚本，再通过 SSH 客户端自行登录云桌面执行后续操作。
+  current_alternative_en: Users may trigger scripts with system schedulers or cron and then log into a
+    cloud desktop through an SSH client to perform follow-up actions.
+  usage_reason: 推断：助手把定时触发、记忆与远程桌面操作串成一条链，可减少手动登录与重复执行，但材料未给出具体任务结果或用户反馈，且这些能力可由现有工具分别完成，选择理由不充分。
+  usage_reason_en: 'Inference: the assistant chains scheduled triggers, memory, and remote-desktop actions,
+    which could reduce manual login and repeated execution, but the material gives no specific task outcome
+    or user feedback, and existing tools can cover these capabilities separately, so the reason to choose
+    it is weak.'

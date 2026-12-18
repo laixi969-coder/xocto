@@ -83,3 +83,45 @@
   usage_reason: 候选材料未说明产品通过什么具体动作减少哪一步负担，因此无法判断哪类用户会在什么情况下选择它。
   usage_reason_en: The candidate materials do not explain which specific action reduces which step's burden,
     so it is not possible to judge which users would choose it and when.
+- id: req-full-clarify-2026-12-18
+  project_slug: clarify
+  level: full
+  reviewed_at: '2026-12-18T02:03:21Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它解决什么需求、什么痛点均未在公开材料中出现：官网仅称“Full-Stack AI CRM”并强调数据安全，名单仅给出 CRM 类别标签，无法还原输入材料、执行动作与交付结果，价值结构无从判断。
+    evidence_ids:
+    - ev-419e5bfd6b469f07
+    - ev-b2f00d18f785c2b3
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 抓取 Clarify 官网产品页与官方文档（clarify.ai 的功能页、集成页或帮助中心），确认其具体工作流、输入材料、AI 执行动作与交付结果。
+  market: ''
+  job: 销售或客户运营人员在客户跟进后，把通话、邮件等沟通材料整理成 CRM 记录并更新商机状态；这是从 CRM 类别标签作出的推断，公开材料未说明具体工作节点。
+  job_en: Sales or customer operations staff turning call and email materials into CRM records and updating
+    opportunity status after a customer follow-up; this is inferred from the CRM category label, as public
+    materials do not describe the specific work step.
+  pain: 公开材料只有“Full-Stack AI CRM”和“企业级安全、数据归你所有”的表述，未出现任何用户痛点、抱怨或旧流程负担的描述，无法确认 Clarify 针对的具体问题。
+  pain_en: Public materials only state 'Full-Stack AI CRM' and 'enterprise-grade security, your data is
+    yours'; no user pain, complaint, or description of an old-process burden appears, so the specific
+    problem Clarify targets cannot be confirmed.
+  current_alternative: 公开材料未说明现有替代方式；销售人员手工录入 CRM 或使用传统 CRM 是通用推断，不是关于 Clarify 的事实。
+  current_alternative_en: Public materials do not describe current alternatives; manual CRM entry or legacy
+    CRM systems are a general inference, not a fact about Clarify.
+  usage_reason: 材料未说明产品通过什么具体动作减少哪一步负担或改善哪项可核对结果，因此无法判断哪类用户会在什么情况下选择它；仅凭“AI CRM”标签不足以构成使用理由。
+  usage_reason_en: Materials do not explain which concrete action reduces which step's burden or improves
+    which checkable result, so it is not possible to judge which users would choose it and when; the 'AI
+    CRM' label alone is not a usage reason.

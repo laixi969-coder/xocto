@@ -176,3 +176,51 @@
     retrieval, tools, agents, evaluation and operations in one structure, letting a user locate recommended
     practice and trade-offs for a given stage in a single lookup and cutting cross-source comparison and
     inconsistent terminology, so teams at project kickoff or architecture review would pick it.'
+- id: req-full-llm-application-system-design-2026-12-18
+  project_slug: llm-application-system-design
+  level: full
+  reviewed_at: '2026-12-18T02:05:14Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是 LLM 应用团队在架构选型时缺少统一工程参考的需求，痛点是知识散落在博客与会议、团队口径不一；公开事实仅为仓库自述覆盖推理到运维的领域清单，痛点刚性属工作流结构推理，尚无用户抱怨或案例佐证。
+    evidence_ids:
+    - ev-d6c59f9026404aa8
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从 69 升至 85，说明英文开发者社区持续关注，但收藏只反映关注度，公开材料没有 issue、讨论或使用反馈显示目标工程师把它纳入日常工作流。
+    evidence_ids:
+    - ev-d6c59f9026404aa8
+    - ev-669b5184fcaaf25e
+  - gate: model
+    status: insufficient
+    reason: 公开材料未见定价、赞助、商业授权或企业培训等付费路径，开源手册的变现方式无法从现有证据判断，这是商业证据缺口，不反推需求不存在。
+    evidence_ids:
+    - ev-d6c59f9026404aa8
+  - gate: truth
+    status: insufficient
+    reason: 仓库自述覆盖评估与运维等环节，但公开材料未展示章节内容、可复现示例或维护记录，无法核对它能否稳定交付可用的工程指导，也未说明安全与人工边界。
+    evidence_ids:
+    - ev-d6c59f9026404aa8
+    - ev-97f36b2fb1ee75ae
+  next_validation: 追踪该 公开代码仓库 仓库的 issue、discussion 与提交记录，确认是否有工程师反馈按手册落地架构、替代了哪些旧做法，以及维护者是否持续更新章节。
+  market: ''
+  job: LLM 应用工程师或技术负责人在新项目启动、需要把推理、上下文、检索、工具调用、agent 编排、评估与运维串成一套可落地架构时，处理散落在技术博客、会议演讲和框架文档中的零散材料，要产出一份团队可共用的系统设计参考。
+  job_en: An LLM application engineer or tech lead starting a new project must turn scattered blog posts,
+    conference talks and framework docs into one shared system-design reference covering inference, context,
+    retrieval, tooling, agents, evaluation and operations.
+  pain: 公开材料只给出该手册覆盖的领域清单，未提供用户抱怨或案例；从工作流结构推断，痛点是同一套架构决策要在多篇博客与会议材料间反复比对，团队缺少统一口径，选型与评估标准容易各说各话。
+  pain_en: Public materials only list the topics the guide covers, with no user complaints or cases; by
+    workflow inference, the pain is that the same architecture decisions must be cross-checked across
+    many blog posts and talks, leaving teams without a shared baseline for selection and evaluation criteria.
+  current_alternative: 公开材料未说明用户当前做法；从领域覆盖推断，替代方式是分散阅读厂商文档、技术博客、会议演讲与开源框架 README，由个人自行拼装成设计判断。
+  current_alternative_en: Public materials do not state current practice; inferred from the topic coverage,
+    the alternative is reading vendor docs, blogs, conference talks and framework READMEs separately and
+    assembling design judgment individually.
+  usage_reason: 推断：相较逐篇检索博客与会议材料，该手册把推理、检索、工具、agent、评估与运维放在同一份参考里，减少跨来源比对与术语对齐这一步，因此正在做架构选型、需要向团队解释取舍的工程师会在项目启动阶段选择它。
+  usage_reason_en: 'Inference: versus searching blogs and talks one by one, the guide puts inference,
+    retrieval, tooling, agents, evaluation and operations in one reference, removing the cross-source
+    comparison and terminology-alignment step, so engineers making architecture choices and justifying
+    trade-offs to a team would pick it at project kickoff.'

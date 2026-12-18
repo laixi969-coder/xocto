@@ -201,3 +201,53 @@
     prompts and risk checklists in one place, saving the step of locating and wiring each component, so
     a trader or small team choosing their own model would pick it when standing up an automated desk;
     no public user feedback yet confirms this motive.'
+- id: req-full-ai-trading-desk-2026-12-18
+  project_slug: ai-trading-desk
+  level: full
+  reviewed_at: '2026-12-18T02:02:21Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决个人交易者与小团队把模型、机器人、MCP 与风控清单拼成一条交易链路的需求；公开事实仅为仓库组件清单，痛点与不采用代价属工作流结构推理，未获用户反馈佐证。
+    evidence_ids:
+    - ev-61f6dc6c96d24f85
+    - ev-b5426a80528dce38
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏从 90 增至 124，说明开发者社区持续关注，但收藏只反映关注度，公开材料没有部署、issue 讨论或用户反馈证明目标交易者已把它留在工作流中。
+    evidence_ids:
+    - ev-61f6dc6c96d24f85
+    - ev-b5426a80528dce38
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或收入路径；作为开源仓库，钱可能来自 to B 支持服务或 to VC，这是判断而非已验证事实，缺少付费证据。
+    evidence_ids:
+    - ev-61f6dc6c96d24f85
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明从信号生成到下单的完整交付链路、券商接入方式及人工与安全边界，无法核对承诺能否确定性交付，也未见可复现实测。
+    evidence_ids:
+    - ev-61f6dc6c96d24f85
+    - ev-b5426a80528dce38
+  next_validation: 追踪该仓库的 README、issue 与 discussion，确认是否披露券商接入、下单链路与风控执行方式，以及用户实际部署反馈。
+  market: ''
+  job: 个人交易者或小型量化团队成员在自行搭建 AI 辅助交易流程时，需要把模型调用、交易机器人、MCP 服务器、提示词与风控清单拼成一条从信号生成到下单的链路，并完成每日盘前检查与风险核对。
+  job_en: A retail trader or small quant team member assembling an AI-assisted trading workflow needs
+    to wire model calls, trading bots, MCP servers, prompts and risk checklists into one signal-to-order
+    pipeline, and run daily pre-market and risk checks.
+  pain: 公开材料只说明仓库整合了这些组件，未给出用户抱怨；从工作流结构推断，痛点是模型、机器人、MCP 与风控规则分散在不同仓库和提示词里，个人或小团队要自行拼装、维护版本并手工核对风控清单，出错代价直接落在真实资金上。
+  pain_en: Public materials only describe the bundled components, not user complaints; by workflow inference
+    the pain is that models, bots, MCP servers and risk rules live in separate repos and prompts, so individuals
+    or small teams must assemble and maintain them by hand and check risk lists manually, with errors
+    landing on real capital.
+  current_alternative: 公开材料未记录用户现有做法；结构上可推断的替代是自行拼装开源交易机器人、直接调用模型 API、手写提示词与风控清单，或使用商业量化平台与券商自带工具。
+  current_alternative_en: Public materials do not record current user practice; structurally the alternatives
+    are hand-assembling open-source bots, calling model APIs directly, writing prompts and risk checklists
+    by hand, or using commercial quant platforms and broker tools.
+  usage_reason: 推断：相较自行拼装，该仓库把机器人、MCP 服务器、桌面提示词与风控清单放在同一处，用户可少做跨仓库查找与版本对齐，并在下单前按现成清单核对风险，因此会在自建 AI 交易流程、又不想从零整合组件时选择它。
+  usage_reason_en: 'Inference: versus hand-assembling, the repo keeps bots, MCP servers, desk prompts
+    and risk checklists in one place, cutting cross-repo lookup and version alignment and letting users
+    check risk against a ready list before ordering, so self-builders who do not want to integrate components
+    from scratch would pick it.'

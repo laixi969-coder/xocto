@@ -92,3 +92,49 @@
     step where operators check generation and storage hourly before rescheduling; small solar-plus-storage
     charging sites or campus fleets with volatile output are more likely to choose it. The repository''s
     40 to 41 stars show attention only, not usage.'
+- id: req-full-ai-based-ev-charging-optimization-with-renewable-energy-batt-2026-12-18
+  project_slug: ai-based-ev-charging-optimization-with-renewable-energy-batt
+  level: full
+  reviewed_at: '2026-12-18T02:02:12Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决充电站运营者在光伏与储能波动下安排充电时段、减少电网取电的需求，痛点来自任务结构而非用户口述，交付物为充电调度方案；此为工作流结构推理。
+    evidence_ids:
+    - ev-ff3262a434471e44
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从40增至42，但无分叉、议题、讨论或运营者反馈，无法判断是否已被用于实际调度；星标只反映关注度。
+    evidence_ids:
+    - ev-ff3262a434471e44
+    - ev-e601d3f93ba9f010
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、部署方式或买方，开源仓库本身不显示谁付费；可能的付费方是充电站运营者或园区车队，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-ff3262a434471e44
+  - gate: truth
+    status: insufficient
+    reason: 未说明优化算法、ESP32硬件闭环与安全边界，承诺能否确定性交付尚无法核对，也无站点运行记录。
+    evidence_ids:
+    - ev-ff3262a434471e44
+  next_validation: 收集该仓库README与部署文档，核验优化算法、ESP32硬件闭环及是否有实际站点运行记录。
+  market: ''
+  job: 充电站运营者在光伏出力与电池储能状态逐时波动时，处理ESP32采集的用电与储能监测数据，安排电动车充电时段，以降低电网取电并提高自发绿电利用率。
+  job_en: Charging-station operators, facing hourly swings in solar output and battery storage, process
+    ESP32-collected load and storage readings to schedule EV charging sessions so as to cut grid draw
+    and raise self-generated renewable utilization.
+  pain: 光伏与储能出力随时间变化，按固定时段排充电容易在发电低谷时从电网取电，既抬高电费又浪费自发绿电；这是从任务结构推出的痛点，公开材料尚无运营者反馈佐证。
+  pain_en: Solar and storage output varies over time, so fixed-slot charging tends to draw from the grid
+    during generation troughs, raising electricity bills and wasting self-generated green power; this
+    pain is inferred from the task structure, with no operator feedback in the public material.
+  current_alternative: 运营者目前多靠固定时段排班、人工查看逆变器与储能读数后手动调整，或使用充电桩厂商自带的简单定时功能。
+  current_alternative_en: Operators currently rely on fixed-slot scheduling, manually checking inverter
+    and storage readings before adjusting, or simple timer features bundled with charger vendors.
+  usage_reason: 推断：相较人工定时与逐时核对读数再改排班，该系统把ESP32监测数据直接接入优化环节并输出充电时段安排，省去运营者手动比对发电与储能状态的那一步；有光伏加储能的小型充电站或园区车队在出力波动明显时更可能选择它。
+  usage_reason_en: 'Inference: compared with manual timers and hourly reading checks before rescheduling,
+    the system feeds ESP32 monitoring data directly into optimization and outputs charging slots, removing
+    the step where operators manually compare generation and storage state; small solar-plus-storage charging
+    sites or campus fleets with volatile output are more likely to choose it.'

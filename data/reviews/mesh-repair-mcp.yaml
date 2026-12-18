@@ -213,3 +213,53 @@
     scan meshes, list issues, and preview fixes with undo, cutting the steps of locating defects and rolling
     back trial edits; engineers handling incoming STL/OBJ files or pre-print checks would choose it when
     they need fast confirmation that a mesh is usable.'
+- id: req-full-mesh-repair-mcp-2026-12-18
+  project_slug: mesh-repair-mcp
+  level: full
+  reviewed_at: '2026-12-18T02:06:01Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是送打印或导入引擎前排查非流形边、法线翻转、面片穿插等拓扑缺陷的需求，痛点在于缺陷留到切片阶段才暴露会造成打印失败与返工；公开仓库说明其可扫描、列出问题、预览修复并撤销，交付闭环可确定。此为工作流结构推理，尚无用户抱怨或失败案例佐证痛点强度。
+    evidence_ids:
+    - ev-354dcd15af808d32
+    - ev-556d49ebca1048dd
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从 97 增至 143，说明开发者社区持续关注该 MCP 服务器，但收藏只属关注度，不能证明目标用户已将其留在工作流；公开材料缺少 issue、讨论或用户反馈说明谁在何种场景实际使用。
+    evidence_ids:
+    - ev-354dcd15af808d32
+    - ev-556d49ebca1048dd
+  - gate: model
+    status: insufficient
+    reason: 这是开源本地 MCP 服务器，公开材料未显示定价、付费主体或收入路径；可能的付费方是希望把网格修复接入 AI 代理工作流的 3D 打印服务商或工作室，但这只是判断，不是已验证事实。
+    evidence_ids:
+    - ev-354dcd15af808d32
+  - gate: truth
+    status: insufficient
+    reason: 产品承诺扫描、预览修复与撤销，但公开材料未提供可复现的修复结果、失败率或人工复核边界说明；修复后网格是否真正可打印、哪些缺陷需人工介入，尚缺公开证据。
+    evidence_ids:
+    - ev-354dcd15af808d32
+    - ev-556d49ebca1048dd
+  next_validation: 追踪该仓库的 issue 与 discussion，确认是否有 3D 打印或建模用户报告实际修复场景、替代的旧工具及修复结果。
+  market: ''
+  job: 3D 打印工程师或建模师在把 STL/OBJ 或 Blender 网格送去切片打印或导入引擎前，需要排查非流形边、法线翻转、面片穿插等拓扑缺陷，并交付一份可打印、可渲染的干净网格文件。
+  job_en: A 3D printing engineer or modeler, before slicing an STL/OBJ or Blender mesh for printing or
+    importing it into an engine, must scan for non-manifold edges, flipped normals and intersecting faces,
+    then deliver a clean, printable mesh file.
+  pain: 公开材料只说明产品能扫描并列出拓扑缺陷，未给出用户抱怨或失败案例；从工作流结构推断，缺陷若留到切片或渲染阶段才暴露，会导致打印失败、返工或模型不可用，而逐项手工排查耗时且易漏。
+  pain_en: Public materials only state that the tool scans and lists topology defects, with no user complaints
+    or failure cases; by workflow inference, defects discovered only at slicing or rendering cause failed
+    prints, rework or unusable models, while manual inspection is slow and error-prone.
+  current_alternative: 公开材料未描述用户现有做法；结构上可推断为 Blender 的 3D-Print Toolbox、MeshLab、Netfabb 或切片软件自带的修复功能，由人工逐项检查并手动修复。
+  current_alternative_en: Public materials do not describe current practice; structurally it can be inferred
+    as manual inspection and repair via Blender's 3D-Print Toolbox, MeshLab, Netfabb or slicer built-in
+    repair tools.
+  usage_reason: 推断：相较在 Blender 或 MeshLab 中人工逐项检查，该 MCP 服务器让 AI 代理一次扫描并列出全部缺陷、先预览修复再决定是否应用，且支持撤销，减少了逐项定位和试错回滚的步骤，因此处理批量或来源不明的
+    STL/OBJ 的工程师会在送打印前选择它。
+  usage_reason_en: 'Inference: compared with manual item-by-item checks in Blender or MeshLab, the MCP
+    server lets an AI agent scan and list all defects at once, preview fixes before applying them and
+    undo edits, cutting the locate-and-rollback steps, so engineers handling batch or unknown-origin STL/OBJ
+    files would choose it before sending to print.'

@@ -40,3 +40,46 @@
   usage_reason_en: 'Inference: compared with self-written scripts and manual comparison, it puts running,
     comparison and automated regression in one platform, removing the step of aligning results across
     versions, so AI application teams doing repeated model selection before release would choose it.'
+- id: req-full-evalrouter-by-kimpton-2026-12-18
+  project_slug: evalrouter-by-kimpton
+  level: full
+  reviewed_at: '2026-12-18T02:04:05Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 AI 应用团队在模型或提示词变更前批量评测与回归的需求，痛点是结果难对齐、回归靠人工；工作流结构成立，属推理。
+    evidence_ids:
+    - ev-91d7ff25982afab1
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品定位描述，没有采用、客户案例或社区讨论的公开证据，无法判断团队是否已把它纳入上线前流程。
+    evidence_ids:
+    - ev-91d7ff25982afab1
+  - gate: model
+    status: insufficient
+    reason: 材料未披露定价与买方，可能按评测运行量或团队席位向 AI 应用团队收费，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-91d7ff25982afab1
+  - gate: truth
+    status: insufficient
+    reason: 未说明评测结果的判定方式与人工复核边界，交付确定性尚缺公开材料。
+    evidence_ids:
+    - ev-91d7ff25982afab1
+  next_validation: 收集 EvalRouter 官方定价页或产品文档，确认计费方式与评测结果的判定及人工复核机制。
+  market: ''
+  job: AI 应用团队在更换模型或提示词版本前，把评测用例交给平台批量运行，比较各版本输出并自动执行回归，以决定是否上线。
+  job_en: AI application teams, before switching models or prompt versions, batch-run evaluation cases,
+    compare outputs across versions and automate regression to decide on release.
+  pain: 模型与提示词频繁变动，评测用例散落在脚本和表格中，版本间结果难以对齐，回归靠人工重复执行，上线判断缺少可复核依据。
+  pain_en: Models and prompts change frequently; evaluation cases are scattered across scripts and spreadsheets,
+    results are hard to align across versions, and regression is rerun by hand, leaving release decisions
+    without a reviewable basis.
+  current_alternative: 团队用自写脚本、表格或通用实验管理工具拼凑评测流程，再人工比对输出。
+  current_alternative_en: Teams stitch together evaluation flows with self-written scripts, spreadsheets
+    or generic experiment tools, then compare outputs by hand.
+  usage_reason: 推断：相比自写脚本再人工比对，它把运行、比较与自动回归放在同一平台，省去跨版本对齐结果这一步，因此需要在上线前反复做模型选型的 AI 应用团队会选择它。
+  usage_reason_en: 'Inference: compared with self-written scripts and manual comparison, it puts running,
+    comparison and automated regression in one platform, removing the step of aligning results across
+    versions, so AI application teams doing repeated model selection before release would choose it.'

@@ -40,3 +40,47 @@
   usage_reason_en: 'Inference: pooling friends'' recommendations into one map skips copying each item
     from chat logs into a map, so travelers who value friends'' experiences may choose it; however, the
     AI role and deliverable details are unstated.'
+- id: req-full-maptera-2026-12-18
+  project_slug: maptera
+  level: full
+  reviewed_at: '2026-12-18T02:05:44Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决旅行者从可信熟人推荐中筛选地点并在地图上查看的需求，痛点在于榜单与广告失真、推荐分散需手动整理；产品定位为可信之人挑选地点的地图，交付为可浏览推荐地图，属结构推理。
+    evidence_ids:
+    - ev-9d0572ec7ced67e2
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 公开资料 发布描述，无用户反馈、采用或留存证据，无法判断目标旅行者是否持续使用。
+    evidence_ids:
+    - ev-9d0572ec7ced67e2
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、付费方或收费方式；钱可能来自旅行者订阅或本地商家合作，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-9d0572ec7ced67e2
+  - gate: truth
+    status: insufficient
+    reason: 推荐来源如何验证、地图数据如何交付及 AI 具体动作均缺少可核验说明，交付确定性不足。
+    evidence_ids:
+    - ev-9d0572ec7ced67e2
+  next_validation: 收集 Maptera 官方产品页、定价页或 公开资料 评论区，核验推荐来源验证方式、地图交付细节与收费方式。
+  market: ''
+  job: 旅行者在规划行程时，从可信朋友或熟人的推荐中筛选地点，并在地图上查看与安排路线。
+  job_en: Travelers planning a trip filter places recommended by trusted friends or acquaintances and
+    view or arrange routes on a map.
+  pain: 公开材料仅给出产品定位；结构上可推断，平台榜单与广告难以反映熟人真实体验，用户需在聊天记录与多个地图应用间来回整理地点。
+  pain_en: Public materials give only the product positioning; structurally inferred, platform rankings
+    and ads poorly reflect friends' real experiences, forcing users to shuttle between chat logs and multiple
+    map apps to organize places.
+  current_alternative: 公开材料未说明用户当前做法；结构上可推断为在聊天群收集推荐、截图保存，再手动录入地图收藏夹或笔记。
+  current_alternative_en: Public materials do not state current practice; structurally inferred as collecting
+    recommendations in group chats, saving screenshots, then manually entering them into map favorites
+    or notes.
+  usage_reason: 推断：相较在聊天记录中逐条抄录到地图，Maptera 把可信之人挑选的地点直接汇成一张可浏览地图，省去手动整理与录入步骤，因此重视朋友体验的旅行者可能选择它。
+  usage_reason_en: 'Inference: compared with copying items from chat logs into a map, Maptera pools places
+    chosen by trusted people into one browsable map, removing manual organizing and entry steps, so travelers
+    who value friends'' experiences may choose it.'

@@ -40,3 +40,50 @@
   usage_reason_en: 'Inference: OpenCode reads the repository and applies changes directly, reducing file-by-file
     locating and manual editing; the native client reduces Electron startup and resource overhead, appealing
     to developers who value local code access and client performance.'
+- id: req-full-goodbye-electron-2026-12-18
+  project_slug: goodbye-electron
+  level: full
+  reviewed_at: '2026-12-18T02:04:35Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者跨文件修改代码时反复定位、编辑和验证的负担，旧流程明确，结构上成立。
+    evidence_ids:
+    - ev-d5f339fe36947cf0
+    - ev-ec98eeaa07994a01
+    - ev-a4201944e99c8428
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只说明 OpenCode 可连接 200+ 模型并提供终端、桌面与 IDE 入口，缺少用户评价、持续采用或留存证据，关注度不能替代共识。
+    evidence_ids:
+    - ev-d5f339fe36947cf0
+    - ev-ec98eeaa07994a01
+  - gate: model
+    status: insufficient
+    reason: OpenCode 自身不提供模型，用户需自备模型或接入第三方提供商，可能通过托管服务或企业支持收费，但公开材料未披露定价或付费路径。
+    evidence_ids:
+    - ev-a4201944e99c8428
+    - ev-d5f339fe36947cf0
+  - gate: truth
+    status: insufficient
+    reason: 公开材料确认它能读取项目、写代码并运行 shell 命令，但未说明修改结果如何校验、人工确认边界如何设置，原生实现能否稳定交付仍缺证据。
+    evidence_ids:
+    - ev-a4201944e99c8428
+    - ev-ec98eeaa07994a01
+  next_validation: 收集 OpenCode 官方定价页或托管服务说明，以核验其付费路径。
+  market: ''
+  job: 开发者在本地或浏览器中处理代码仓库时，用 OpenCode 读取项目文件、执行修改并查看结果，以完成编码任务。
+  job_en: Developers working on code repositories locally or in the browser use OpenCode to read project
+    files, make changes, and review results to complete coding tasks.
+  pain: 跨文件修改需要反复定位、编辑和运行验证，手工操作负担重；Electron 客户端还带来体积与性能开销。
+  pain_en: Cross-file changes require repeated locating, editing, and verification, creating heavy manual
+    burden; Electron clients also add size and performance overhead.
+  current_alternative: 开发者手动在编辑器中修改并运行测试，或使用其他编码助手与命令行代理。
+  current_alternative_en: Developers manually edit in an IDE and run tests, or use other coding assistants
+    and command-line agents.
+  usage_reason: 推断：OpenCode 直接读取仓库并执行修改，减少开发者逐文件定位和手工编辑的步骤；原生客户端则减少 Electron 带来的启动与资源负担，适合重视本地代码访问和客户端性能的开发者。
+  usage_reason_en: 'Inference: OpenCode reads the repository and applies changes directly, reducing file-by-file
+    locating and manual editing; the native client reduces Electron startup and resource overhead, appealing
+    to developers who value local code access and client performance.'

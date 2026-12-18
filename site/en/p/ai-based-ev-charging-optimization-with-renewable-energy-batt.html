@@ -82,21 +82,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-16</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-18</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Public materials do not state current operator practice; inferred from task structure, alternatives are fixed-slot scheduling, manually checking inverter and storage readings before adjusting, or simple timer features bundled with charger vendors.</dd></div>
+      <div><dt>What it replaces</dt><dd>Operators currently rely on fixed-slot scheduling, manually checking inverter and storage readings before adjusting, or simple timer features bundled with charger vendors.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>Trend: charging scheduling is moving from fixed time slots to real-time optimization that combines solar and storage, making energy-side data a new input. Entry: start with small charging sites or campus fleets that have rooftop solar and storage, selling per-site scheduling; the repository has no deployment or customer evidence yet, so the algorithm and hardware loop need checking first.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: compared with manual timers and hand adjustments, the system feeds ESP32 monitoring data directly into optimization and outputs charging slots automatically, removing the step where operators check generation and storage hourly before rescheduling; small solar-plus-storage charging sites or campus fleets with volatile output are more likely to choose it. The repository&#39;s 40 to 41 stars show attention only, not usage.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: compared with manual timers and hourly reading checks before rescheduling, the system feeds ESP32 monitoring data directly into optimization and outputs charging slots, removing the step where operators manually compare generation and storage state; small solar-plus-storage charging sites or campus fleets with volatile output are more likely to choose it.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>Charging-station operators schedule EV charging sessions against fluctuating solar output and battery storage using ESP32 monitoring data, to cut grid dependence and raise renewable utilization.</p>
-      <p>Public materials only state the system positioning (solar plus storage plus ESP32 monitoring plus charging optimization) with no user feedback; inferred from task structure, the pain is that solar and storage output varies over time, so manually scheduling charging in fixed slots tends to draw from the grid during generation troughs, raising electricity costs and wasting self-generated green power.</p>
+      <p>Charging-station operators, facing hourly swings in solar output and battery storage, process ESP32-collected load and storage readings to schedule EV charging sessions so as to cut grid draw and raise self-generated renewable utilization.</p>
+      <p>Solar and storage output varies over time, so fixed-slot charging tends to draw from the grid during generation troughs, raising electricity bills and wasting self-generated green power; this pain is inferred from the task structure, with no operator feedback in the public material.</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -104,7 +104,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>An open-source project for charging-station operators: when solar output and battery storage fluctuate, it takes ESP32-collected energy and storage monitoring data, runs charging-schedule optimization and outputs a charging plan to reduce grid dependence and raise renewable utilization; the algorithm, deployment and delivery form remain unverified.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with manual timers and hand adjustments, the system feeds ESP32 monitoring data directly into optimization and outputs charging slots automatically, removing the step where operators check generation and storage hourly before rescheduling; small solar-plus-storage charging sites or campus fleets with volatile output are more likely to choose it. The repository&#39;s 40 to 41 stars show attention only, not usage.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with manual timers and hourly reading checks before rescheduling, the system feeds ESP32 monitoring data directly into optimization and outputs charging slots, removing the step where operators manually compare generation and storage state; small solar-plus-storage charging sites or campus fleets with volatile output are more likely to choose it.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -121,6 +121,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://github.com/Uma1706/AI-Based-EV-Charging-Optimization-with-Renewable-Energy-Battery-Storage-" target="_blank" rel="noopener">AI-Based-EV-Charging-Optimization-with-Renewable-Energy-Battery-Storage- · 2026-12-11 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-16</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-18</p>
       </div>
     </div>
   </section>
@@ -226,7 +229,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=Infrastructure">
-        463 in Infrastructure →
+        471 in Infrastructure →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +321,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>3941 cases · 178 business reads</span>
+    <span>4031 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-18</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

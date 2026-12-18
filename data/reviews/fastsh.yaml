@@ -175,3 +175,54 @@
   usage_reason_en: 'Inference: versus spawning a shell per call, fastsh routes agent commands to one already-running
     program, removing the per-turn process-startup step; web distillation folds post-fetch cleanup into
     the same entry point, so Windows developers with long, command-dense agent loops would pick it.'
+- id: req-full-fastsh-2026-12-18
+  project_slug: fastsh
+  level: full
+  reviewed_at: '2026-12-18T02:04:12Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 AI agent 在 Windows 上每次工具调用都新起 shell 的开销，并附带网页蒸馏与 MCP 工具暴露；痛点来自产品说明与工作流结构推理，尚无用户抱怨或案例佐证强度。
+    evidence_ids:
+    - ev-523ac2e6c031d551
+    - ev-2b06b4b84d86ed18
+  - gate: consensus
+    status: insufficient
+    reason: 仓库有 2,586 个收藏，说明社区注意到它，但收藏只反映关注度；公开材料没有 issue、讨论或用户反馈说明谁在何种场景持续使用。
+    evidence_ids:
+    - ev-70ee720474f40a2d
+  - gate: model
+    status: insufficient
+    reason: 公开材料只有 公开代码仓库 Releases 下载与 SHA-256 校验说明，没有定价页、付费主体或收入路径；这是商业证据缺口，不反推需求不存在。
+    evidence_ids:
+    - ev-0eb1283a2dfa86b5
+    - ev-2b06b4b84d86ed18
+  - gate: truth
+    status: insufficient
+    reason: 产品以独立 Rust .exe 交付并给出 x64/ARM64 构建与校验，但公开材料没有部署文档、可复现实测或安全边界说明，交付稳定性与人工边界尚未核验。
+    evidence_ids:
+    - ev-0eb1283a2dfa86b5
+    - ev-2b06b4b84d86ed18
+  next_validation: 追踪 公开代码仓库 仓库的 issue 与 discussion，确认是否有用户报告在 agent 工作流中部署 fastsh、替代了每次新起 shell 的旧做法。
+  market: ''
+  job: 在 Windows 10/11 上运行 AI agent 的开发者或运维人员，在 agent 需要反复执行本地 shell 命令、抓取并结构化网页内容时，希望把这些工具调用交给一个常驻的本地程序完成，而不是每次调用都新起一个
+    Windows shell。
+  job_en: Developers or operators running AI agents on Windows 10/11 who need the agent to repeatedly
+    execute local shell commands and extract structured web content want those tool calls handled by one
+    already-running local program instead of spawning a new Windows shell per call.
+  pain: 公开材料明确指出的痛点是每次工具调用都新起 Windows shell 带来的开销；网页蒸馏与 MCP 接口则对应 agent 需要把网页内容转成可用输入、把本地能力暴露为工具的任务摩擦。这些痛点来自产品说明与工作流结构推理，尚无用户抱怨或案例佐证其强度。
+  pain_en: The stated pain is the cost of spawning a new Windows shell for every tool call; web distillation
+    and the MCP endpoint address the friction of turning web pages into usable agent input and exposing
+    local capabilities as tools. This is drawn from product description and workflow reasoning, not user
+    complaints or cases.
+  current_alternative: 公开材料给出的旧做法是 AI agent 每次工具调用都新起一个 Windows shell；网页提取与工具暴露方面未说明现有替代方案。
+  current_alternative_en: The stated alternative is an AI agent spawning a new Windows shell for each
+    tool call; alternatives for web extraction and tool exposure are not described.
+  usage_reason: 推断：相较每次新起 shell，fastsh 让 agent 把命令发往一个已在运行的常驻程序，省去每次调用启动 shell 的步骤；需要高频调用本地命令的 Windows
+    agent 用户会因此选择它。该因果来自产品说明与结构推理，尚无用户反馈证实。
+  usage_reason_en: 'Inference: instead of spawning a shell per call, fastsh lets the agent send commands
+    to one already-running program, removing the per-call shell startup step; Windows agent users with
+    frequent local command calls would choose it for that reason. This causal link is structural reasoning,
+    not user feedback.'

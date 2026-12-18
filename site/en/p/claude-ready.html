@@ -82,21 +82,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-17</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-18</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Engineers today typically hand-write CLAUDE.md and .claude rule files, or copy a template from another repo and edit it item by item, with permissions and hooks left at defaults or added after the fact.</dd></div>
+      <div><dt>What it replaces</dt><dd>The current alternative is engineers hand-writing or copying from templates a CLAUDE.md, settings permission rules and hook scripts, or skipping configuration and relying on the agent&#39;s defaults; public materials do not show how widely these alternatives are used.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>Trend: AI coding agents are shifting from usable to governed, and teams need standardized constraint layers. Entry: package agent-config auditing and permission governance as a CI check for mid-size engineering teams, priced per repo or per run.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: versus hand-writing or copying a template, the skill reads the repo layout and existing files and generates module-scoped rules, permissions and hooks in one pass, removing the step of surveying files and writing each rule by hand, so engineers onboarding an agent to an existing or new repo would choose it at setup time.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: rather than enumerating rules by hand, the skill reads the directory tree and existing files once and emits CLAUDE.md, module-scoped permission rules and hook scripts, removing the drafting and per-module command enumeration step and letting constraints be committed with the repo; engineers onboarding Claude Code to an existing repo who do not want to hand-write config would choose it at setup time.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>Full-stack or backend engineers already using Claude Code who, when onboarding an AI coding agent to an existing repository, need the agent to understand the project layout, respect module boundaries and permission limits, and end up with committable CLAUDE.md, scoped rules, permissions and hooks.</p>
-      <p>Public materials state only product capability, not user complaints; by workflow reasoning, the pain is that CLAUDE.md, scoped rules, permissions and hooks must be hand-written and maintained as the repo evolves, and omissions let the agent make out-of-scope edits or require repeated correction, redone for every new repository.</p>
+      <p>Full-stack or backend engineers already using Claude Code who, when onboarding an agent to an existing or new repository, need the agent to understand project structure, conventions and executable boundaries; they run /claude-ready at the repo root, which reads the directory tree and existing files and produces a committable set of CLAUDE.md, scoped permission rules and hook scripts.</p>
+      <p>The public description targets the friction of hand-writing CLAUDE.md, permission rules and hooks: repo structure, module boundaries and allowed commands must be enumerated by hand, and omissions let the agent run out-of-scope commands or repeatedly misread conventions. This is workflow-structural inference from the input-action-delivery loop; no public user complaints or incident records are provided.</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -104,7 +104,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>Developers using Claude Code run /claude-ready at the repo root; it scans the codebase and auto-generates CLAUDE.md, scoped permission rules, and hook scripts, delivering a commit-ready agent constraint config without manual authoring.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: versus hand-writing or copying a template, the skill reads the repo layout and existing files and generates module-scoped rules, permissions and hooks in one pass, removing the step of surveying files and writing each rule by hand, so engineers onboarding an agent to an existing or new repo would choose it at setup time.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: rather than enumerating rules by hand, the skill reads the directory tree and existing files once and emits CLAUDE.md, module-scoped permission rules and hook scripts, removing the drafting and per-module command enumeration step and letting constraints be committed with the repo; engineers onboarding Claude Code to an existing repo who do not want to hand-write config would choose it at setup time.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -121,6 +121,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://github.com/shifulegend/claude-ready" target="_blank" rel="noopener">claude-ready · 2026-11-29 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-17</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-18</p>
       </div>
     </div>
   </section>
@@ -226,7 +229,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1156 in AI + Dev →
+        1188 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +321,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>3941 cases · 178 business reads</span>
+    <span>4031 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-18</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

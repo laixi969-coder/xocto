@@ -1,0 +1,95 @@
+{
+  "company_id": "FB7ADA9C-A4DA-454C-AB9A-8776508DCC2E",
+  "zh": {
+    "summary": "Lute 开发让机器人具备触觉感知的 AI 基础模型，面向零售、第三方物流与电商的物理自动化任务。",
+    "judgment": "Lute 的差异化在于把触觉数据采集硬件与触觉基础模型绑定，但当前公开证据只支持“已部署”的公司自述，尚不足以判断其单位经济与可复制性。",
+    "replaces": "替代依赖人工完成的分拣、拣货、补货、包装等重复性物理操作，以及传统机器人依赖预设轨迹、难以处理柔性物体的自动化方案。",
+    "segment": "具身智能 / 机器人触觉基础模型与物理自动化",
+    "product": "Lute 自述构建了一组让机器人获得触觉的基础模型，并配套紧凑型弹性体触觉传感器与便携数据采集装置。官网展示的触觉垫有 12 个传感点，可读取接触与压力，并配合左右腕部摄像头形成“触觉视频动作模型”。其覆盖场景包括零售的拣货、补货、货架审计，3PL 的配套、分拣、装载，以及电商的履约、包装与退货。官网还称 Lute-0 通过一种新的注意力机制达到与前沿模型相当的水平，并带来数据与训练效率的数量级提升；这些均为公司披露，未经独立验证。",
+    "customer": "直接使用者是零售、3PL 物流与电商仓库中执行拣选、分拣、包装等任务的机器人系统；付费者更可能是这些场景的运营方或机器人集成商。痛点是这些任务高频、重复、涉及大量形状不规则的物体，传统自动化难以稳定处理，人工成本与差错率持续存在。官网称“把硬件、软件与支持围绕你的工作流组合”，暗示其面向集成商与终端流程方，但具体客户名单、合同规模与付费结构未披露。",
+    "workflow": "从官网描述看，流程起点是客户带来现有硬件、偏好平台或具体流程；Lute 用便携采集装置在真实环境中采集触觉与视觉数据，训练触觉视频动作模型，再部署到机器人上执行拣货、分拣、包装等动作。官网展示的“Box folding 5×”与实时触觉读数表明其演示聚焦于接触密集的折叠类操作。交付形态是硬件、软件与支持的组合，但具体集成方式、部署周期与验收标准未公开。",
+    "business_model": "公开证据未披露定价、收费单位或合同结构。官网“Bring your hardware, a preferred platform, or just your process”的表述指向按客户工作流定制的硬件+软件+支持组合，可能是项目制或平台授权，但这只是推断。由于缺少定价页与客户案例，无法判断其收入是来自模型授权、传感器销售还是集成服务，也无法评估毛利率与部署成本。",
+    "traction": "公司披露称，九个月时已在欧洲最大的汽车零部件分销商上线，模型运行于医院走廊，并与部分全球大型零售商合作；官网还列出 CVPR、ICRA、NeurIPS 等会议活动与多篇研究博客。这些属于公司自述，缺少客户名称、部署机器人数量、任务成功率、正常运行时间与续约数据。融资记录显示其完成 Pre-Seed 轮，投资方包括 Seedcamp、Inovo VC、Credo Ventures 等，但投资方名单不等于领投名单。",
+    "moat": "与通用视觉语言模型相比，Lute 的潜在壁垒在于触觉传感硬件、真实接触数据采集与触觉动作模型之间的闭环，这类数据难以从公开互联网获得。与旧流程相比，它试图让机器人处理需要力反馈的柔性物体任务，而非仅靠视觉定位。但壁垒能否成立取决于数据规模是否持续领先、模型能否跨客户与跨硬件迁移，以及集成商是否愿意绑定其传感器与模型栈；目前这些条件均未被公开证据验证。",
+    "funding_read": "该轮融资说明投资方愿意在早期押注触觉基础模型这一方向，但资金用途未披露，不能推断为扩产、招人或进入新市场。下一里程碑应是可核验的部署指标：例如在已披露的汽车零部件分销商场景中，机器人数量、任务吞吐与成功率是否随时间提升，以及是否出现可复用的标准产品而非纯定制项目。",
+    "risks": "第一，触觉数据采集依赖自建硬件与现场部署，若单客户定制成本高、复制慢，规模效应难以形成。第二，机器人自动化赛道竞争激烈，通用模型与大型机器人厂商可能以更低成本覆盖同类任务，压缩其差异化空间。第三，公司披露的部署与性能数字缺少第三方验证，若实际成功率或稳定性不足，客户续约与扩张将受阻。",
+    "takeaway": "Lute 的做法提示：在具身智能中，把稀缺的物理交互数据采集能力与模型训练绑定，可能比单纯追求通用模型规模更能形成早期差异化；但必须尽早把定制项目沉淀为可复用的产品与可验证的部署指标。",
+    "watch_next": "值得跟踪的指标包括：已披露客户场景中的机器人部署数量与任务成功率、是否公开定价或标准产品包、触觉传感器是否对外销售、以及后续融资轮次与资金用途说明。",
+    "citations": [
+      {
+        "label": "Lute 官网首页（公司披露）",
+        "url": "https://www.lute.one/"
+      },
+      {
+        "label": "Lute 研究与动态页（公司披露）",
+        "url": "https://www.lute.one/research"
+      },
+      {
+        "label": "Tech.eu 融资记录",
+        "url": "https://funding.tech.eu/deals/9B00EFC4-4437-4C98-A949-DD65D309E256"
+      }
+    ]
+  },
+  "en": {
+    "summary": "Lute develops AI foundation models that give robots a sense of touch, targeting physical automation in retail, third-party logistics and e-commerce.",
+    "judgment": "Lute's differentiation lies in coupling tactile data-collection hardware with tactile foundation models, but public evidence only supports company-reported deployment claims and is insufficient to judge unit economics or replicability.",
+    "replaces": "Manual picking, sorting, replenishment and packing work, as well as conventional robotics that rely on pre-programmed trajectories and struggle with deformable objects.",
+    "segment": "Embodied AI / robotic tactile foundation models and physical automation",
+    "product": "Lute says it builds a family of foundation models that give robots a sense of touch, paired with compact elastomer-based tactile sensors and a portable data-collection rig. The site shows a tactile pad with 12 sensing points reading contact and force, combined with left and right wrist cameras to form a touch-based video action model. Claimed coverage spans retail picking, replenishment and shelf auditing; 3PL kitting, sorting and loading; and e-commerce fulfilment, packing and returns. Lute also claims its Lute-0 model matches state-of-the-art models via a novel attention mechanism with an order-of-magnitude gain in data and training efficiency; these are company-reported and unverified.",
+    "customer": "Direct users are robot systems performing picking, sorting and packing in retail, 3PL and e-commerce warehouses; payers are more likely the operators of those sites or robotics integrators. The pain is that these tasks are high-frequency, repetitive and involve many irregular objects that conventional automation handles poorly, leaving persistent labor cost and error rates. The site's offer to combine hardware, software and support around a customer's workflow suggests it sells to integrators and process owners, but customer names, contract sizes and payment structures are not disclosed.",
+    "workflow": "Per the site, the process starts with a customer bringing existing hardware, a preferred platform or just a process; Lute captures tactile and visual data in real environments with its portable rig, trains a touch-based video action model, and deploys it on robots to execute picking, sorting and packing. The demo's box-folding and real-time tactile readouts indicate a focus on contact-heavy manipulation. Delivery is a combination of hardware, software and support, but integration method, deployment timeline and acceptance criteria are not public.",
+    "business_model": "Public evidence discloses no pricing, billing unit or contract structure. The line about bringing hardware, a preferred platform or just a process points to workflow-specific bundles of hardware, software and support, possibly project-based or platform licensing, but this is inference. Without a pricing page or customer cases, it is impossible to tell whether revenue comes from model licensing, sensor sales or integration services, or to assess gross margin and deployment cost.",
+    "traction": "The company reports being live at Europe's largest automotive parts distributor nine months in, running models in hospital corridors and working with some of the world's largest retailers; the site also lists CVPR, ICRA and NeurIPS events and several research posts. These are company claims lacking customer names, robot counts, task success rates, uptime and renewal data. The funding record shows a Pre-Seed round with investors including Seedcamp, Inovo VC and Credo Ventures, but the investor list is not a lead-investor list.",
+    "moat": "Versus general vision-language models, Lute's potential moat is the closed loop between tactile sensing hardware, real contact data collection and tactile action models, data that is hard to obtain from the public internet. Versus legacy workflows, it aims to let robots handle deformable objects requiring force feedback rather than relying on vision alone. Whether the moat holds depends on sustaining a data lead, transferring models across customers and hardware, and integrators' willingness to bind to its sensor and model stack; none of these conditions is verified by public evidence.",
+    "funding_read": "The round shows investors willing to back tactile foundation models early, but use of funds is undisclosed and cannot be inferred as capacity expansion, hiring or market entry. The next milestone should be verifiable deployment metrics: robot counts, task throughput and success rates over time at the disclosed automotive-parts distributor, and whether a reusable standard product emerges rather than purely custom projects.",
+    "risks": "First, tactile data collection depends on self-built hardware and on-site deployment; if per-customer customization is costly and slow to replicate, scale effects will not materialize. Second, robotics automation is crowded, and general models or large robot vendors could cover similar tasks at lower cost, compressing differentiation. Third, the company's deployment and performance figures lack third-party validation; if real success rates or reliability fall short, renewals and expansion will stall.",
+    "takeaway": "Lute's approach suggests that in embodied AI, tying scarce physical-interaction data collection to model training may create earlier differentiation than chasing general model scale alone; but custom projects must quickly be distilled into reusable products and verifiable deployment metrics.",
+    "watch_next": "Metrics worth tracking include robot deployment counts and task success rates at disclosed customer sites, whether pricing or standard product packages are published, whether tactile sensors are sold externally, and the next funding round with its stated use of funds.",
+    "citations": [
+      {
+        "label": "Lute homepage (company-reported)",
+        "url": "https://www.lute.one/"
+      },
+      {
+        "label": "Lute research and updates page (company-reported)",
+        "url": "https://www.lute.one/research"
+      },
+      {
+        "label": "Tech.eu funding record",
+        "url": "https://funding.tech.eu/deals/9B00EFC4-4437-4C98-A949-DD65D309E256"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "url": "https://funding.tech.eu/deals/9B00EFC4-4437-4C98-A949-DD65D309E256",
+      "kind": "funding",
+      "role": "funding",
+      "status": "retrieved",
+      "text": "Lute develops AI foundation models that enable robots to sense touch and automate complex physical tasks across retail, logistics and e-commerce.",
+      "checked_on": "2026-12-18"
+    },
+    {
+      "url": "https://www.lute.one/",
+      "kind": "company_claim",
+      "role": "overview",
+      "checked_on": "2026-12-18",
+      "status": "retrieved",
+      "text": "Lute — Put intelligence to work Skip to content Lute raised a $20M seed round Read more → Company Research Careers Contact English Polski Let’s talk Let’s talk Let’s talk Put (01) intelligence (02) (03) to work Put (01) intelligence (02) (03) to work. Put intelligence to work let’s talk let’s talk (01) (02) (03) (04) (05) (06) Put intelligence to work. Put (02) (03) (04) intelligence (06) (01) to work. (05) A new family of foundational models that answers the demands of real environments. A new family of foundational models that answers the demands of real environments. A new family of foundational models that answers the demands of real environments. (01) Relentless (02) Dexterous (03) Autonomous (04) Steady (05) Helpful (01) Relentless (02) Dexterous (03) Autonomous (04) Steady (05) Helpful Lute builds a new family of foundation models allowing robots to have a sense of touch. We deploy across retail and 3PL logistics, paving a way for integrators to create a revolution in physical AI automation. Tactile pad 12 sensing points Contact 0 / 12 Press and hold the pad Force Left wrist camera Right wrist camera Box folding 5× Real time 00:00 / 00:00 Touch-based Video Action Model Proven in deployment (01) (02) (03) We built compact elastomer-based tactile sensors into a portable data-collection rig, so we can capture touch data anywhere, at scale. Lute-0 matches state-of-the-art models thanks to a novel attention mechanism, delivering an order-of-magnitude improvement in data and training efficiency. Nine months in, we are live at Europe’s largest automotive parts distributor. Our models run in hospital corridors, and we work with some of the world’s largest retailers. Industry sectors The right solution (01) (02) starts with the job. (03) Bring your hardware, a preferred platform, or just your process. We build the combination of hardware, software, and support around your workflow. Retail Order picking Replenishment Shelf auditing 3PL Logistics Kitting Sorting Loading E-commerce Order fulfilment Packing Returns See our Research New Events Aug 07, 2026 Every millisecond counts News Feb 25, 2026 From the noise to the useful signal Blog Jan 01, 2026 Benchmarking visual temporal progress for data curation New Events Aug 07, 2026 Every millisecond counts News Feb 25, 2026 From the noise to the useful signal Blog Jan 01, 2026 Benchmarking visual temporal progress for data curation Our team comes from (01) Bring the work . (02) (03) We'll build the path (04) to automate it. (01) Bring the work . (03) (02) We'll build the path (04) to automate it. (01) Bring the work . We'll build (02) the path to automate it. (03) Bring your hardware, a preferred platform, or just your process. We build the combination of hardware, software, and support around your workflow. let’s talk let’s talk Put intelligence to work. Company Research Contact Careers San Mateo, CA, USA Warsaw, Poland ©2026 Lute. All rights reserved. Privacy Policy Terms of use Terms of use Privacy Policy © 2026 Lute. All rights reserved. Cookies We use cookies to keep the site running and to understand how it's used. Read more in our Privacy Policy . Reject non-essential Reject non-essential Accept all Accept all"
+    },
+    {
+      "url": "https://www.lute.one/research",
+      "kind": "company_claim",
+      "role": "documentation",
+      "checked_on": "2026-12-18",
+      "status": "retrieved",
+      "text": "Research — Lute Skip to content Company Research Careers Contact English Polski Let’s talk Let’s talk Let’s talk Our updates (01) Categories All News Blog Events 09 entries Nov 25, 2026 News Lute raised $20M to put intelligence to work Aug 19–23, 2026 Beijing, China Events World Robot Conference 2026 Aug 07, 2026 Blog Every millisecond counts Jun 03–07, 2026 Denver, USA Events CVPR 2026 Jun 01–05, 2026 Vienna, Austria Events ICRA 2026 May 15, 2026 Warsaw, Poland Events Embodied AI for automotive at PGM Feb 25, 2026 Blog From the noise to the useful signal Jan 01, 2026 Blog Benchmarking visual temporal progress for data curation Dec 02–07, 2025 San Diego, USA Events NeurIPS 2025 — Embodied World Models Workshop No entries yet Showing 09 of 09 entries Load more Load more Put intelligence to work. Company Research Contact Careers San Mateo, CA, USA Warsaw, Poland ©2026 Lute. All rights reserved. Privacy Policy Terms of use Terms of use Privacy Policy © 2026 Lute. All rights reserved. Cookies We use cookies to keep the site running and to understand how it's used. Read more in our Privacy Policy . Reject non-essential Reject non-essential Accept all Accept all"
+    }
+  ],
+  "round_id": "9B00EFC4-4437-4C98-A949-DD65D309E256",
+  "fingerprint": "4b04eb161a213162b102c936a52abbb49d24f9332d40807d091ff09b3461c81d",
+  "analyzed_at": "2026-12-18T02:13:12Z",
+  "research_version": 2,
+  "research_fingerprint": "58dd021326b858656e83f52ff99278b2368ac347890b90959055afee69ab097b",
+  "checked_on": "2026-12-18"
+}

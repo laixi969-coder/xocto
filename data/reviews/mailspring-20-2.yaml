@@ -39,3 +39,54 @@
   usage_reason_en: 'Inference: sandboxed plugins let developers extend the client without directly exposing
     mail data, and local AI removes the step of sending sensitive messages to the cloud, so teams needing
     compliant extensions are more likely to adopt it.'
+- id: req-full-mailspring-20-2-2026-12-18
+  project_slug: mailspring-20-2
+  level: full
+  reviewed_at: '2026-12-18T02:05:33Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者在邮件客户端内安全扩展并本地处理邮件的需求，痛点是插件直读邮件数据的隐私风险与扩展受限；公开材料确认 Mailspring 开源可扩展且支持 AI 生成视图，但沙箱与本地
+      AI 细节未披露，属结构推理。
+    evidence_ids:
+    - ev-e75a46b2860e075f
+    - ev-6fd39e01f2ab17d1
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有产品介绍与下载页，缺少开发者采用、插件数量、issue 讨论或用户评价，无法判断社区是否形成使用共识。
+    evidence_ids:
+    - ev-e75a46b2860e075f
+    - ev-6fd39e01f2ab17d1
+  - gate: model
+    status: insufficient
+    reason: 公开页面仅写免费下载，未说明插件分发、收费或企业授权方式；钱可能来自 to B 企业授权或 to C 增值订阅，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-075bf4ce2a6ec831
+    - ev-8caa96e32d0f8464
+  - gate: truth
+    status: insufficient
+    reason: 沙箱机制、插件权限模型与本地 AI 的实际执行边界缺少可核验文档，无法确认承诺能否确定性交付。
+    evidence_ids:
+    - ev-e75a46b2860e075f
+    - ev-6fd39e01f2ab17d1
+  next_validation: 收集 Mailspring 2.0 仓库的插件开发文档或 issue 讨论，核验沙箱权限模型与本地 AI 执行边界。
+  market: ''
+  job: 开发者在邮件客户端内构建或安装沙箱化插件，让本地 AI 对收件箱中的邮件执行分类、摘要或起草，同时不把邮件内容交给外部服务。
+  job_en: Developers building or installing sandboxed plugins inside an email client so local AI can classify,
+    summarize or draft messages without handing mail content to external services.
+  pain: 公开材料只说明 Mailspring 是开源、可扩展的邮件客户端并支持 AI 生成的 Custom Views，未直接描述开发者痛点；结构推理是：邮件客户端扩展能力有限，第三方插件直接读取邮件数据会带来隐私与合规风险，团队难以在本地安全地加入
+    AI 处理。
+  pain_en: Public material only states that Mailspring is an open-source, extensible email client with
+    AI-built Custom Views and does not describe developer pain directly; the structural inference is that
+    limited client extensibility plus third-party plugins reading mail data creates privacy and compliance
+    risk, making local AI processing hard to add safely.
+  current_alternative: 自行编写脚本调用邮件 API，或把邮件导出到外部 AI 工具处理；公开材料未提供开发者实际采用这些替代方式的证据。
+  current_alternative_en: Writing scripts against mail APIs, or exporting messages to external AI tools;
+    public material provides no evidence of developers actually adopting these alternatives.
+  usage_reason: 推断：相较自写脚本或导出邮件，沙箱化插件让开发者在客户端内扩展功能而不直接暴露邮件数据，本地 AI 省去把敏感邮件发往云端的步骤，因此需要合规扩展的团队更可能选择它；这是基于产品能力的结构推理，不是用户反馈。
+  usage_reason_en: 'Inference: compared with self-written scripts or exporting mail, sandboxed plugins
+    let developers extend the client without directly exposing mail data, and local AI removes the step
+    of sending sensitive messages to the cloud, so teams needing compliant extensions are more likely
+    to choose it; this is structural reasoning from product capability, not user feedback.'

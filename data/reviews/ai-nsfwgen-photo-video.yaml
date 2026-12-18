@@ -130,3 +130,53 @@
     style selection directly to adult-oriented generation, removing the switch-tool and reconfigure step,
     so independent creators producing adult material in volume would pick it when mainstream tools refuse;
     no public user feedback yet confirms this motive.'
+- id: req-full-ai-nsfwgen-photo-video-2026-12-18
+  project_slug: ai-nsfwgen-photo-video
+  level: full
+  reviewed_at: '2026-12-18T02:02:20Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决独立成人内容创作者在主流AI图像工具因安全策略拒绝成人向提示词时无法出图的需求；不解决的后果是创作流程在生成环节被阻断。仓库说明确认了提示词加风格生成成人向数字艺术的定位，痛点强度与不采用代价属工作流结构推理，尚无用户抱怨或失败率数据。
+    evidence_ids:
+    - ev-a738923e0d7cd2b5
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从144升至148，说明英文生态有持续关注，但收藏只反映关注度，不能证明目标创作者持续使用或形成共识；中文生态检索未发现相关公开项目，缺少issue、讨论或用户评价来确认场景强度。
+    evidence_ids:
+    - ev-a738923e0d7cd2b5
+    - ev-d86b04a2453e51c3
+    - ev-c15206167fdcb118
+  - gate: model
+    status: insufficient
+    reason: 公开材料只有开源仓库说明，没有定价页、付费记录或采购信息；钱可能来自创作者自付订阅、成人内容平台采购或广告，这是判断而非已验证事实，单位经济与付费路径均未核验。
+    evidence_ids:
+    - ev-a738923e0d7cd2b5
+  - gate: truth
+    status: insufficient
+    reason: 仓库说明未披露生成质量、筛选后可用率、部署方式与内容安全边界；交付能否稳定发生、人工筛选负担多大，缺少可复现的公开证据，需看文档与issue中的实际使用反馈。
+    evidence_ids:
+    - ev-a738923e0d7cd2b5
+    - ev-ee9a8348b411c5c6
+  next_validation: 追踪该公开代码仓库仓库的README、issue与discussion，收集部署方式、生成质量反馈与用户实际替代的旧流程记录。
+  market: ''
+  job: 独立成人内容创作者在需要按特定提示词和画风产出成人向插画或概念图时，用文字提示词加风格选择生成候选图，再人工筛选和后期调整，完成可发布的数字作品。
+  job_en: An independent adult-content creator who needs adult-oriented illustrations or concept art matching
+    a specific prompt and style uses text prompts plus style selection to generate candidates, then manually
+    curates and retouches them into publishable digital work.
+  pain: 公开材料显示主流AI图像工具会因安全策略拒绝成人向提示词，创作者在需要这类素材时会被直接拦在生成环节；仓库说明只确认了产品定位，未提供用户抱怨或失败率数据，因此痛点强度属于结构推理。
+  pain_en: Public materials indicate mainstream AI image tools refuse adult-oriented prompts under safety
+    policies, blocking creators at the generation step when they need such material; the repository description
+    only confirms positioning and gives no user complaints or failure-rate data, so pain intensity is
+    a structural inference.
+  current_alternative: 公开材料未记录用户当前的具体替代做法；从产品定位推断，旧路径可能是反复改写提示词绕过主流工具的安全过滤、改用本地部署的开放权重模型，或转向人工约稿与手绘。
+  current_alternative_en: Public materials do not record the specific current workaround; inferred from
+    positioning, the old path is likely repeatedly rewording prompts to evade mainstream safety filters,
+    running locally deployed open-weight models, or commissioning human artists.
+  usage_reason: 推断：相较反复改写提示词绕过过滤或自行搭建本地模型，该工具把成人向生成直接做成可输入提示词并选风格的动作，省去绕过安全策略和配置环境的步骤；需要快速产出成人向概念图的独立创作者会在被主流工具拒绝时选择它。
+  usage_reason_en: 'Inference: compared with rewording prompts to evade filters or self-hosting local
+    models, the tool turns adult-oriented generation into a direct prompt-and-style action, removing the
+    evasion and environment-setup steps; independent creators needing quick adult-oriented concept art
+    would choose it when mainstream tools refuse them.'

@@ -85,3 +85,48 @@
   usage_reason_en: 'Inference: instead of scrolling a browser session list, the native client pins sessions
     as named chats so users can jump straight back to a chosen conversation, removing the identify-and-search
     step; users who frequently resume long sessions on a phone would choose it for this reason.'
+- id: req-full-dsh-android-3-2026-12-18
+  project_slug: dsh-android-3
+  level: full
+  reviewed_at: '2026-12-18T02:03:57Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决移动端用户找回并续接 DeepSeek Harness 历史会话的需求，痛点在于浏览器会话列表难辨认、长对话在手机网页操作负担重；命名固定会话与原生界面直接对应这一任务，属工作流结构推理，尚无用户抱怨原文。
+    evidence_ids:
+    - ev-32ff427ebdd16937
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星数从 139 升至约 191 后基本持平，只能说明有关注度；缺少 issue、评价或采用证据证明命名固定会话被持续使用，强场景仅由产品能力推断。
+    evidence_ids:
+    - ev-32ff427ebdd16937
+    - ev-9372c1bdcb3733e4
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未见定价或付费路径；可能的模式是团队托管同步或私有部署，但这是判断而非已验证事实，也未说明谁付钱。
+    evidence_ids:
+    - ev-32ff427ebdd16937
+  - gate: truth
+    status: insufficient
+    reason: 原生界面、无 WebView 与 2.8 MB 安装包可核对，但缺少实际使用反馈，无法确认会话固定交付稳定、用户是否长期留在工作流中。
+    evidence_ids:
+    - ev-32ff427ebdd16937
+  next_validation: 收集该仓库 issue 与讨论中关于会话固定、命名和移动端续接的实际使用反馈。
+  market: ''
+  job: 在手机上使用 DeepSeek Harness 的用户，在通勤或离开电脑时处理多个并行会话，需要把重要会话固定为命名聊天，之后能直接回到对应对话继续处理。
+  job_en: Mobile users of DeepSeek Harness who handle several parallel sessions away from a computer need
+    to pin important sessions as named chats so they can return directly to the right conversation and
+    continue.
+  pain: 公开材料只说明产品提供命名固定会话与无 WebView 的原生界面，未直接记录用户抱怨；结构推理是：手机浏览器里历史会话列表难以辨认，长对话在移动端网页中操作负担重，用户容易找错或放弃续接。
+  pain_en: Public materials only describe named session pinning and a no-WebView native UI, not user complaints;
+    the structural inference is that past sessions are hard to identify in a mobile browser list and long
+    conversations are cumbersome on mobile web, so users mis-pick or abandon resumption.
+  current_alternative: 通过手机浏览器打开 DeepSeek Harness 网页，在会话列表中手动翻找历史对话；或继续留在桌面端处理。
+  current_alternative_en: Opening the DeepSeek Harness web page in a mobile browser and manually scrolling
+    the session list, or staying on the desktop.
+  usage_reason: 推断：相较浏览器里逐个翻找会话列表，原生客户端把会话固定为命名聊天，用户可直接点回指定对话，省去辨认和滚动这一步；需要频繁在手机上续接多个长会话的用户会因此选择它。
+  usage_reason_en: 'Inference: compared with scrolling a browser session list, the native client pins
+    sessions as named chats so users can tap straight back to a chosen conversation, removing the identify-and-scroll
+    step; users who frequently resume several long sessions on a phone would choose it for this reason.'

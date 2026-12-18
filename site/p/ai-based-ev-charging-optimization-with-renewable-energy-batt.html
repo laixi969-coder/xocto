@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-16</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-18</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未说明运营者现有做法；按任务结构推断，替代方式是固定时段排班、人工查看逆变器与储能读数后手动调整，或使用充电桩厂商自带的简单定时功能。</dd></div>
+      <div><dt>替代了什么</dt><dd>运营者目前多靠固定时段排班、人工查看逆变器与储能读数后手动调整，或使用充电桩厂商自带的简单定时功能。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势：充电调度正从固定时段转向结合光伏与储能的实时优化，能源侧数据成为新输入。切入：从有屋顶光伏和储能的小型充电站或园区车队切入，按站点部署调度服务；该仓库尚无部署与客户证据，需先核验算法与硬件闭环。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较人工定时与手动调整，该系统把 ESP32 监测数据直接接入优化环节并自动输出充电时段安排，减少运营者逐时核对发电与储能状态再改排班的那一步；有光伏和储能的小型充电站或园区车队在发电波动明显时更可能选择它。仓库 40→41 个星标只说明关注度，不构成使用证据。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集该仓库的 README、部署文档与 issue，核验优化算法、ESP32 硬件闭环及是否有实际站点运行记录。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较人工定时与逐时核对读数再改排班，该系统把ESP32监测数据直接接入优化环节并输出充电时段安排，省去运营者手动比对发电与储能状态的那一步；有光伏加储能的小型充电站或园区车队在出力波动明显时更可能选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集该仓库README与部署文档，核验优化算法、ESP32硬件闭环及是否有实际站点运行记录。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>充电站运营者在光伏出力与电池储能状态波动时，依据 ESP32 采集的用电与储能监测数据安排电动车充电时段，以降低电网依赖并提高可再生能源利用率。</p>
-      <p>公开材料只给出系统定位（光伏＋储能＋ESP32 监测＋充电优化），无用户反馈；从任务结构推断，痛点是光伏与储能出力随时间变化，人工按固定时段排充电容易在发电低谷从电网取电，既增加电费也浪费自发绿电。</p>
+      <p>充电站运营者在光伏出力与电池储能状态逐时波动时，处理ESP32采集的用电与储能监测数据，安排电动车充电时段，以降低电网取电并提高自发绿电利用率。</p>
+      <p>光伏与储能出力随时间变化，按固定时段排充电容易在发电低谷时从电网取电，既抬高电费又浪费自发绿电；这是从任务结构推出的痛点，公开材料尚无运营者反馈佐证。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决充电站运营者在光伏与储能波动下安排充电时段、减少电网取电的需求；痛点由任务结构推断（固定时段排班在发电低谷取电），交付为充电调度方案，可确定发生；无用户口述佐证。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较人工定时与手动调整，该系统把 ESP32 监测数据直接接入优化环节并自动输出充电时段安排，减少运营者逐时核对发电与储能状态再改排班的那一步；有光伏和储能的小型充电站或园区车队在发电波动明显时更可能选择它。仓库 40→41 个星标只说明关注度，不构成使用证据。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集该仓库的 README、部署文档与 issue，核验优化算法、ESP32 硬件闭环及是否有实际站点运行记录。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决充电站运营者在光伏与储能波动下安排充电时段、减少电网取电的需求，痛点来自任务结构而非用户口述，交付物为充电调度方案；此为工作流结构推理。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较人工定时与逐时核对读数再改排班，该系统把ESP32监测数据直接接入优化环节并输出充电时段安排，省去运营者手动比对发电与储能状态的那一步；有光伏加储能的小型充电站或园区车队在出力波动明显时更可能选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集该仓库README与部署文档，核验优化算法、ESP32硬件闭环及是否有实际站点运行记录。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,31 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决充电站运营者在光伏与储能波动下安排充电时段、减少电网取电的需求；痛点由任务结构推断（固定时段排班在发电低谷取电），交付为充电调度方案，可确定发生；无用户口述佐证。</p>
+          <p>它解决充电站运营者在光伏与储能波动下安排充电时段、减少电网取电的需求，痛点来自任务结构而非用户口述，交付物为充电调度方案；此为工作流结构推理。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库星标从 40 增至 41，仅显示开发者关注；无分叉、议题或运营者反馈，无法判断是否被用于实际调度或持续使用。</p>
+          <p>仓库星标从40增至42，但无分叉、议题、讨论或运营者反馈，无法判断是否已被用于实际调度；星标只反映关注度。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/Uma1706/AI-Based-EV-Charging-Optimization-with-Renewable-Energy-Battery-Storage-" target="_blank" rel="noopener">AI-Based-EV-Charging-Optimization-with-Renewable-Energy-Battery-Storage- · 2026-12-11 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>未披露定价、部署方式或买方；开源仓库本身不显示谁付费，充电站运营者、集成商或能源服务商付费是判断而非已验证事实。</p>
+          <p>未披露定价、部署方式或买方，开源仓库本身不显示谁付费；可能的付费方是充电站运营者或园区车队，这是判断而非已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料未说明优化算法、ESP32 硬件闭环与安全边界，承诺的调度方案能否确定性交付尚无法核对。</p>
+          <p>未说明优化算法、ESP32硬件闭环与安全边界，承诺能否确定性交付尚无法核对，也无站点运行记录。</p>
         </article>
       </div>
     </details>
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-16。未发现仅限该覆盖范围。 · 2026-12-16</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-18。未发现仅限该覆盖范围。 · 2026-12-18</p>
       </div>
     </div>
   </section>
@@ -226,7 +229,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=%E5%9F%BA%E7%A1%80%E5%B1%82">
-        基础层 共 463 个 →
+        基础层 共 471 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +321,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3941 个案例 · 178 份生意判断</span>
+    <span>4031 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-18</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

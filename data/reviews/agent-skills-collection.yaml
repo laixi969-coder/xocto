@@ -1264,3 +1264,43 @@
   usage_reason_en: 'Inference: versus manually writing prompts or integrating tools one by one, the collection
     offers ready-made modular skills, reducing build-from-scratch steps; however, install requiring antivirus
     off and admin rights may offset convenience, so adoption depends on tolerance for install risk.'
+- id: req-full-agent-skills-collection-2026-12-18
+  project_slug: agent-skills-collection
+  level: full
+  reviewed_at: '2026-12-18T02:02:16Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 公开材料只有“模块化 agent 技能合集”的功能描述，未说明用户要完成的具体任务、痛点强度、不采用代价与现有替代方式；安装需关杀毒并以管理员权限运行，反而暴露交付风险，无法据此判断需求是否成立。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该仓库的 README、issue 与 discussion，确认安装流程是否仍要求关闭杀毒与管理员权限，以及是否有用户描述具体使用场景与替代做法。
+  market: ''
+  job: 开发者想给基于 LLM 的 agent 装配可复用的模块化技能，以便让助手完成特定任务；但公开材料只给出“技能合集”这一描述，未说明谁在什么场景下处理什么材料、要完成哪项具体任务。
+  job_en: Developers want to equip LLM-based agents with reusable modular skills so the assistant can
+    perform specific tasks; public materials only describe a 'curated skills collection' and do not show
+    who, in what situation, with what inputs, completes which concrete task.
+  pain: 公开材料未提供任何用户痛点证据；唯一可观察的摩擦是安装环节要求关闭杀毒软件并以管理员权限运行安装包，这属于产品自身交付缺陷，而非用户任务中的痛点。
+  pain_en: No user pain evidence is provided. The only observable friction is that installation asks users
+    to disable antivirus and run a setup file as administrator, which is a delivery defect of the product
+    itself rather than a pain in the user's task.
+  current_alternative: 公开材料未说明用户目前如何为 agent 添加技能，也未说明它替代了哪些旧做法（如手写 prompt、直接调用工具或使用其他技能库）。
+  current_alternative_en: Public materials do not show how users currently add skills to agents or what
+    old approach this replaces (hand-written prompts, direct tool calls, or other skill libraries).
+  usage_reason: 公开仓库有 209 个收藏、4 次复刻，仅说明开发者注意到该项目；材料未说明相较旧做法它减少了哪一步负担或改善了哪项可核对结果，因此无法判断哪类用户会在什么情况下选择它。
+  usage_reason_en: The public repository has 209 stars and 4 forks, showing developer attention only;
+    materials do not explain which step it removes or which checkable result it improves versus the old
+    approach, so it is unclear which users would choose it and when.

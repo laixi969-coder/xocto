@@ -421,3 +421,52 @@
     request by text or phone and uses a phone and computer to place the order, reducing search, form-filling
     and app-switching steps, so users needing ad hoc delegation would try it; actual completion rates
     and confirmation mechanisms have no public evidence.'
+- id: req-full-instinct-2026-12-18
+  project_slug: instinct
+  level: full
+  reviewed_at: '2026-12-18T02:05:04Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决临时订食材、订票、买杂货、送花和找球场时跨多个应用操作的负担，旧做法是用户自己逐个打开应用完成，需求结构成立；这是工作流推理，非采用数据。
+    evidence_ids:
+    - ev-16dafce58fee6bd4
+    - ev-545e4101f4b2160e
+  - gate: consensus
+    status: insufficient
+    reason: 公开报道显示产品仍处邀请制内测并引发隐私安全讨论，说明存在关注，但没有用户评价、客户案例或采用数据，无法判断是否形成持续使用习惯。
+    evidence_ids:
+    - ev-545e4101f4b2160e
+    - ev-16dafce58fee6bd4
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、收费方式或买方，按订单收费或订阅均属推断，付费路径尚未核验；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-16dafce58fee6bd4
+  - gate: truth
+    status: insufficient
+    reason: 报道称它能像用户一样使用手机和电脑，但未说明下单失败、支付授权和人工确认的边界，交付确定性无法核验。
+    evidence_ids:
+    - ev-16dafce58fee6bd4
+    - ev-545e4101f4b2160e
+  next_validation: 收集 Instinct 官网的定价页或帮助文档，确认其收费方式、覆盖地区以及下单失败与支付确认的处理规则。
+  market: ''
+  job: 个人用户在临时需要订食材、订火车票、买杂货、送花或找球场时，通过短信、电话或 WhatsApp 把需求交给 Instinct，由它代为使用手机和电脑完成下单或预订并返回结果。
+  job_en: An individual who needs ingredients, a train ticket, groceries, flowers or a court on short
+    notice hands the request to Instinct by text, phone or WhatsApp, and it uses a phone and computer
+    to place the order or booking and return the result.
+  pain: 这些任务分散在多个应用和网站，用户要逐个打开、搜索、比价、填写信息并确认，临时需求下切换和操作负担明显；公开报道还显示用户对助理代持账号与支付权限存在隐私安全顾虑。
+  pain_en: These tasks are scattered across multiple apps and websites, so users must open each one, search,
+    compare, fill in details and confirm, creating clear switching and operation burden for ad hoc needs;
+    public coverage also shows users are uneasy about an assistant holding account and payment access.
+  current_alternative: 用户自己打开外卖、生鲜、票务或场地预订应用逐项操作，或请家人朋友代办；通用聊天助手通常只能给建议，不能直接完成下单。
+  current_alternative_en: Users open delivery, grocery, ticketing or court-booking apps themselves and
+    operate step by step, or ask family and friends; general chat assistants usually only give advice
+    and cannot complete the order.
+  usage_reason: 推断：相较自己逐个打开应用操作，Instinct 通过短信或电话接收自然语言需求并代为使用手机和电脑下单，减少搜索、填写和切换应用的步骤，因此临时需要代办下单的用户会尝试它；实际完成率与确认机制尚无公开证据。
+  usage_reason_en: 'Inference: compared with opening each app manually, Instinct receives a natural-language
+    request by text or phone and uses a phone and computer to place the order, reducing search, form-filling
+    and app-switching steps, so users needing ad hoc delegation would try it; actual completion rates
+    and confirmation mechanisms have no public evidence.'

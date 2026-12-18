@@ -82,21 +82,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-16</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-18</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Developers hand-write Luau scripts, debug in Studio, and use Blender separately for assets; with generic AI assistants they copy-paste code and manually check safety.</dd></div>
+      <div><dt>What it replaces</dt><dd>Developers typically hand-write Luau scripts and debug them in Studio, build assets separately in Blender, or paste snippets from a generic AI assistant without project context or safety checks.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>The trend is coding agents plugging into concrete game-engine and modeling workflows. A possible entry is serving Roblox indie developers with safety-checked script generation and scene building, rather than a generic coding assistant.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: versus manual copy-paste and hand review, the toolkit&#39;s local MCP server lets Claude Code read the project and drive Studio and Blender directly, while the Luau safety hook intercepts risky code, removing code shuttling and per-block safety checks, so fast-iterating Roblox developers would pick it when making batch script and scene changes.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: versus hand-coding or pasting from a generic assistant, the toolkit lets Claude Code read the Studio project and Blender workflow through a local MCP server and intercepts risky code with a Luau safety hook before changes land, cutting copy-paste and after-the-fact manual review, so Roblox indie developers in rapid iteration would try it.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>Roblox indie developers or small teams iterating on Luau scripts and scenes in Studio need Claude Code to read the project, drive Studio and Blender to produce code and asset changes, and end up with runnable results.</p>
-      <p>Public material only states the toolkit ships 19 skills, 15 agents, a Luau safety hook and Studio/Blender workflows; inferred pain is that Luau authoring/debugging and scene asset work are split across Studio and Blender, and AI-generated code carries safety risk requiring manual review.</p>
+      <p>Roblox indie developers or small teams iterating on a game project in Studio need Claude Code to read existing Luau scripts and scene structure, generate runnable script changes and Blender assets, and land those changes back into the Studio project.</p>
+      <p>Public material only states the toolkit ships 19 skills, 15 agents, a Luau safety hook and MCP links to Studio and Blender; inferred pain is hand-writing and debugging Luau, switching between Studio and Blender for scenes and assets, and the security risk of AI-generated code. This is workflow-structure reasoning, not user feedback.</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -104,7 +104,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>Roblox game developers writing Luau scripts and building scenes in Studio can use this toolkit to let Claude Code invoke skills and agents, connect to Studio and Blender to process the project, and pass a Luau safety hook, receiving code or scene changes that still need human confirmation.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: versus manual copy-paste and hand review, the toolkit&#39;s local MCP server lets Claude Code read the project and drive Studio and Blender directly, while the Luau safety hook intercepts risky code, removing code shuttling and per-block safety checks, so fast-iterating Roblox developers would pick it when making batch script and scene changes.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: versus hand-coding or pasting from a generic assistant, the toolkit lets Claude Code read the Studio project and Blender workflow through a local MCP server and intercepts risky code with a Luau safety hook before changes land, cutting copy-paste and after-the-fact manual review, so Roblox indie developers in rapid iteration would try it.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -121,6 +121,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://github.com/PROROBLOX43/roblox-devkit-ai" target="_blank" rel="noopener">roblox-devkit-ai · 2026-12-03 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-16</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-18</p>
       </div>
     </div>
   </section>
@@ -226,7 +229,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1156 in AI + Dev →
+        1188 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +321,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>3941 cases · 178 business reads</span>
+    <span>4031 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-18</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

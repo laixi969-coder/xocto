@@ -220,3 +220,55 @@
     sensitive actions, removing the copy-switch-paste-self-check loop while keeping a human gate; that
     is why individual users doing batch file work or script runs who care about mis-execution would pick
     it.'
+- id: req-full-gemini-pc-agent-2026-12-18
+  project_slug: gemini-pc-agent
+  level: full
+  reviewed_at: '2026-12-18T02:04:27Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决浏览器内 Gemini 无法直接操作本地文件与脚本的需求，痛点是聊天框与终端之间反复搬运指令、放开权限又有误操作风险；公开说明给出 MCP 转译加本地确认的交付闭环，属工作流结构推理，尚无用户抱怨或案例佐证。
+    evidence_ids:
+    - ev-45dc0174faf0bfcc
+    - ev-51784fe88cde0549
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏从 236 增至 378，说明开发者社区持续关注，但收藏与关注只反映注意力，公开材料没有 issue、讨论或用户反馈证明目标用户已把它留在日常工作流中。
+    evidence_ids:
+    - ev-45dc0174faf0bfcc
+    - ev-51784fe88cde0549
+  - gate: model
+    status: insufficient
+    reason: 这是开源仓库，公开材料未见定价、赞助或商业授权信息；付费方可能是个人开发者自用或企业采购，属判断而非已验证事实，缺少可核对的收入路径。
+    evidence_ids:
+    - ev-45dc0174faf0bfcc
+  - gate: truth
+    status: insufficient
+    reason: 产品承诺敏感操作由用户确认，但公开材料未提供部署文档、可复现实测或安全边界说明，无法核对命令转译的准确性与误操作防护是否稳定发生。
+    evidence_ids:
+    - ev-45dc0174faf0bfcc
+  next_validation: 追踪该仓库的 issue、discussion 与 README 部署文档，确认实际部署者描述的使用场景、替代的旧流程以及敏感操作确认机制的可复现记录。
+  market: ''
+  job: 个人电脑用户在浏览器里用 Gemini 处理本地文件、脚本或应用时，希望 Gemini 能直接在本机 Windows/Linux 上执行文件操作、运行脚本、打开应用，而不是把内容复制粘贴到聊天框再手动回到终端或资源管理器操作。
+  job_en: A PC user working with Gemini in the browser wants Gemini to act directly on their local Windows/Linux
+    machine—file operations, running scripts, opening apps—instead of copying content into the chat and
+    then manually switching to a terminal or file manager.
+  pain: 公开材料只给出产品定位（MCP 服务器 + 本地管理面板，让 Gemini Web 安全控制本机），未提供用户抱怨或案例；从工作流结构推断，痛点是浏览器里的 AI 与本地系统之间缺少执行通道，用户需在聊天框、终端、文件管理器之间反复搬运指令与结果，且直接放开系统权限又带来误操作风险。
+  pain_en: Public materials only state the product positioning (an MCP server plus local admin dashboard
+    letting Gemini Web safely control the PC) with no user complaints or cases; by workflow inference,
+    the pain is the missing execution channel between browser AI and the local OS—users shuttle commands
+    and results between chat, terminal and file manager, while granting raw system access raises mis-operation
+    risk.
+  current_alternative: 公开材料未说明用户现有做法；结构上可推断的替代是手动复制粘贴命令到终端/脚本、使用本地桌面 AI 客户端或 IDE 内置代理，以及自行编写脚本或 MCP 配置。
+  current_alternative_en: Public materials do not describe current practice; structurally inferable alternatives
+    are manually copying commands into a terminal or script, using local desktop AI clients or IDE-embedded
+    agents, or hand-writing scripts and MCP configurations.
+  usage_reason: 推断：相较手动复制命令到终端，该工具把 Gemini 的自然语言指令经 MCP 转译为系统命令，并在本地管理面板中对敏感操作要求用户确认，从而省去用户自己翻译指令、切换窗口和逐条核对命令的步骤；需要让浏览器
+    AI 直接操作本机、又担心权限失控的个人用户或远程办公人员会因此选择它。
+  usage_reason_en: 'Inference: versus manually pasting commands into a terminal, the tool translates Gemini''s
+    natural-language instructions into system commands via MCP and requires user confirmation for sensitive
+    operations in a local admin dashboard, removing the steps of translating instructions, switching windows
+    and checking each command; PC users or remote workers who want browser AI to act on their machine
+    but fear uncontrolled permissions would choose it.'

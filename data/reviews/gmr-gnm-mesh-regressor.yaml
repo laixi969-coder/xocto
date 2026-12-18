@@ -40,3 +40,48 @@
   usage_reason_en: 'Inference: compared with modeling from scratch, it turns a photo directly into a head
     mesh, skipping base topology setup so artists only refine; solo artists and outsourcing studios with
     photo-only assets would try it first.'
+- id: req-full-gmr-gnm-mesh-regressor-2026-12-18
+  project_slug: gmr-gnm-mesh-regressor
+  level: full
+  reviewed_at: '2026-12-18T02:04:33Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决只有一张照片、没有扫描数据时从零建头部网格的耗时问题，旧做法是手工建模或通用重建后修形；公开材料仅给出单图到 GNM 头部网格的输入输出，价值判断属工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-56c62d09d4381958
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有一句产品说明，没有用户评价、采用记录或社区讨论，无法判断美术是否真的把它放进流程；中文生态检索也未发现相关公开资料。
+    evidence_ids:
+    - ev-56c62d09d4381958
+    - ev-c8f33b626b0960e2
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、许可与导出方式，买方可能是美术个人、外包工作室或虚拟形象制作方，付费路径在公开材料中无法确认，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-56c62d09d4381958
+  - gate: truth
+    status: insufficient
+    reason: 未说明网格精度、是否可导出及人工修形量，交付确定性无法核对；GNM 头部网格能否直接进入 Blender/Maya 流程也缺少文档支持。
+    evidence_ids:
+    - ev-56c62d09d4381958
+  next_validation: 收集该 公开模型社区 Space 的模型卡或关联仓库说明，确认许可、导出格式与网格精度。
+  market: ''
+  job: 游戏或动画美术在只有一张角色照片、没有三维扫描数据时，把照片输入该模型，得到一张可继续编辑的 GNM 头部网格，作为后续建模与修形的起点；虚拟形象制作方在客户只提供自拍时也用它先出基础头模。
+  job_en: Game or animation artists who have only one character photo and no 3D scan feed the photo into
+    the model to obtain an editable GNM head mesh as a starting point for modeling and refinement; avatar
+    makers likewise use it to get a base head from a client selfie.
+  pain: 从零手工搭建头部基础网格耗时，且客户常只提供照片；没有扫描数据时只能凭照片目测比例，反复调整轮廓与五官位置。
+  pain_en: Hand-building a base head mesh from scratch is time-consuming, and clients often supply only
+    a photo; without scan data, proportions must be eyeballed from the image and contours and feature
+    placement reworked repeatedly.
+  current_alternative: 美术在 Blender 或 Maya 中手工建基础头模，或使用通用三维重建/扫描工具生成后再手工修形。
+  current_alternative_en: Artists hand-build a base head in Blender or Maya, or use general 3D reconstruction/scanning
+    tools and then clean up the result manually.
+  usage_reason: 推断：相较从零建模，它把单张照片直接回归为 GNM 头部网格，省去搭建基础拓扑与目测比例这一步，美术只需在此基础上修形；因此只有照片素材的独立美术和外包工作室会先试用它。
+  usage_reason_en: 'Inference: compared with modeling from scratch, it regresses a single photo directly
+    into a GNM head mesh, skipping base topology setup and eyeballed proportions so artists only refine
+    from there; solo artists and outsourcing studios with photo-only assets would try it first.'

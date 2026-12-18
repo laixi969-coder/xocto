@@ -1237,3 +1237,48 @@
     reviews structured artifacts before release, turning post-hoc rollback of out-of-scope changes into
     pre-node interception; teams that want agents on real repositories with auditable delivery would choose
     it at high-risk change nodes.'
+- id: req-full-approving-2026-12-18
+  project_slug: approving
+  level: full
+  reviewed_at: '2026-12-18T02:03:01Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“让写代码的 AI 在隔离环境里干活，关键节点停下来等人批准才能继续”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该仓库的部署文档、issue 与 discussion，以及是否出现沙箱运行与批准节点的实测记录或用户反馈，确认交付稳定性与人工边界。
+  market: ''
+  job: 使用编码代理的开发者或团队在让 AI 修改真实代码库时，需要代理在 Docker 沙箱中运行、在关键节点暂停等待人工批准，并保留可恢复的结构化产物，以便在合并前审查每一步。
+  job_en: Developers or teams using coding agents need the agent to run in Docker sandboxes, pause for
+    human approval at critical nodes, and keep structured, recoverable artifacts so each step can be reviewed
+    before merge.
+  pain: 公开材料显示产品针对编码代理在真实环境中执行时的不可控与不可审查；结构推理：代理直接改代码库出错后难以回滚、缺少人工把关点，会导致返工与信任成本，但公开材料未给出用户事故或返工代价的量化证据。
+  pain_en: Public materials show the product targets the uncontrollability and un-reviewability of coding
+    agents acting in real environments; by structural inference, agents editing a codebase directly are
+    hard to roll back and lack human checkpoints, causing rework and trust cost, though no quantified
+    incident or rework evidence is public.
+  current_alternative: 开发者目前通常让编码代理直接在本地或 CI 中运行，靠 git 分支、人工 diff 审查或事后回滚兜底；公开材料未说明 Approving 实际替代了其中哪一步。
+  current_alternative_en: Developers today let coding agents run directly locally or in CI, relying on
+    git branches, manual diff review or post-hoc rollback; public materials do not say which of these
+    steps Approving replaces.
+  usage_reason: 推断：相较让代理直接改仓库再靠 git 回滚，Approving 把代理放进 Docker 沙箱并在关键节点强制人工批准，使错误动作在发生前被拦下、产物可恢复，因此需要在合并前审查代理改动的团队会在代理触及生产或共享代码库时选用它；77
+    个收藏与 3 次复刻只说明关注度。
+  usage_reason_en: 'Inference: versus letting the agent edit the repo and relying on git rollback, Approving
+    runs it in a Docker sandbox and forces human approval at critical nodes, stopping wrong actions before
+    they happen and keeping artifacts recoverable, so teams that must review agent changes before merge
+    would pick it when the agent touches production or shared code; 77 stars and 3 forks show attention
+    only.'

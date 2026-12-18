@@ -40,3 +40,43 @@
   usage_reason_en: 'Inference: compared with older terminal clients such as mutt, mattermail brings a
     full desktop client''s interface and features into the terminal, removing a tool-switching step in
     remote environments, so developers who work on servers may choose it.'
+- id: req-full-mattermail-2026-12-18
+  project_slug: mattermail
+  level: full
+  reviewed_at: '2026-12-18T02:05:45Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它解决远程终端环境难以使用桌面邮件客户端的问题，但公开材料只有一句“把桌面客户端移植到终端，因为为什么不”，未说明界面、协议支持或与 mutt 的差异，痛点刚性与交付确定性均无依据，更像开发者自嗨移植。
+    evidence_ids:
+    - ev-301e381947231abf
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 mattermail 官方仓库或文档，确认终端版支持的邮件协议、账号类型、界面截图与 issue 讨论，判断其相对 mutt/neomutt 的实际差异。
+  market: ''
+  job: 在无图形界面的远程服务器或 SSH 会话中工作的开发者，需要收发、整理邮件并完成日常沟通，希望不离开终端就能处理邮件。
+  job_en: Developers working in headless remote servers or SSH sessions need to send, receive and organize
+    email for daily communication without leaving the terminal.
+  pain: 远程环境没有图形界面，桌面邮件客户端无法直接使用，开发者要么切到网页邮箱，要么用 SSH 端口转发，处理邮件时被迫中断终端工作流。
+  pain_en: Headless remote environments cannot run desktop mail clients, so developers must switch to
+    webmail or SSH port forwarding, interrupting their terminal workflow whenever they handle email.
+  current_alternative: mutt、neomutt 等成熟终端邮件客户端，或网页邮箱、SSH 端口转发访问桌面客户端。
+  current_alternative_en: Mature terminal clients such as mutt and neomutt, or webmail and SSH port forwarding
+    to reach a desktop client.
+  usage_reason: 推断：相较 mutt 等旧终端客户端，mattermail 把桌面客户端的界面与功能搬进终端，减少在远程环境中切换工具的一步，因此常在服务器上工作的开发者可能选用它；但公开材料只有一句移植说明，未给出界面、协议支持或用户反馈来支撑这一选择。
+  usage_reason_en: 'Inference: compared with older terminal clients such as mutt, mattermail brings a
+    desktop client''s interface and features into the terminal, removing a tool-switching step in remote
+    environments, so developers who work on servers may choose it; however, the only public material is
+    a one-line porting note with no interface, protocol support or user feedback to support that choice.'

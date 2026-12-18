@@ -173,3 +173,52 @@
     might choose agx because it bridges the Web Agent into existing subagents and a private MCP channel,
     avoiding a self-built proxy and public exposure; however, no user feedback or customer case supports
     this motive, so it remains structural speculation.'
+- id: req-full-agx-2026-12-18
+  project_slug: agx
+  level: full
+  reviewed_at: '2026-12-18T02:02:16Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者在私有环境运行 Gemini/Antigravity 子代理时配额受限与端点暴露公网的需求；配额截断会中断编码任务，公网暴露有安全代价，产品以桥接子代理、Tailscale
+      私有 HTTPS MCP 与终端 TUI 形成可确定交付闭环，属工作流结构推理。
+    evidence_ids:
+    - ev-f59cb9b7f260180e
+  - gate: consensus
+    status: insufficient
+    reason: 仓库 740 个收藏说明开发者关注度较高，但公开材料没有 issue、讨论或用户反馈说明谁在何种强场景部署、是否持续使用；关注度不能替代采用证据。
+    evidence_ids:
+    - ev-f59cb9b7f260180e
+  - gate: model
+    status: insufficient
+    reason: 公开材料未给出定价、付费主体或收入路径；按定位推断可能由个人开发者或团队自用，或依赖上游 Gemini 订阅，但这是判断而非已验证事实，存在依赖上游配额政策的风险。
+    evidence_ids:
+    - ev-f59cb9b7f260180e
+  - gate: truth
+    status: insufficient
+    reason: “2x 配额”的机制与稳定性缺少可复现公开证据，桥接 Web Agent 可能受上游条款与接口变动影响；Tailscale 私有通道降低暴露风险，但安全与人工边界仍需部署文档或 issue
+      佐证。
+    evidence_ids:
+    - ev-f59cb9b7f260180e
+  next_validation: 追踪该仓库的 issue、discussion 与 README 部署文档，确认“2x 配额”机制是否可复现、是否有用户报告实际部署场景与上游条款风险。
+  market: ''
+  job: 开发者在本地或私有网络中运行 Antigravity/Gemini 子代理时，需要把 Gemini Web Agent 能力接入子代理、通过私有 HTTPS MCP 通道暴露端点，并在终端
+    TUI 中直接驱动 agent 完成编码任务。
+  job_en: Developers running Antigravity/Gemini subagents locally or in a private network need to bridge
+    Gemini Web Agent capability into subagents, expose endpoints over a private HTTPS MCP channel, and
+    drive the agent from a terminal TUI to complete coding tasks.
+  pain: 公开仓库描述指向两类摩擦：Gemini API 配额受限导致 agent 调用被截断，以及把 MCP 端点暴露到公网带来的安全顾虑；但材料未给出用户抱怨或量化损失，痛点强度属结构推理。
+  pain_en: 'The repository description points to two frictions: Gemini API quota limits truncating agent
+    calls, and security concerns about exposing MCP endpoints publicly; no user complaints or quantified
+    loss are given, so pain intensity is a structural inference.'
+  current_alternative: 公开材料未直接说明旧做法；按产品定位推断，用户此前可能直接消耗 Gemini API 配额、手动在浏览器与终端间切换，或自行搭建公网隧道暴露 MCP 端点。
+  current_alternative_en: Public materials do not state the old approach; inferred from positioning, users
+    likely consumed Gemini API quota directly, switched manually between browser and terminal, or self-built
+    public tunnels to expose MCP endpoints.
+  usage_reason: 推断：相较直接消耗 API 配额或自建公网隧道，agx 把 Web Agent 能力桥接进子代理并通过 Tailscale 私有 HTTPS 提供 MCP，减少配额耗尽后的中断与公网暴露的配置步骤；740
+    个收藏只说明关注度，不证明持续使用。
+  usage_reason_en: 'Inference: versus burning API quota or self-building public tunnels, agx bridges Web
+    Agent capability into subagents and serves MCP over Tailscale private HTTPS, removing quota-exhaustion
+    interruptions and public-exposure setup steps; 740 stars show attention, not sustained use.'

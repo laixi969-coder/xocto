@@ -213,3 +213,58 @@
     a stateless MCP server, smart tunneling and cross-agent dispatch into one cross-platform desktop client,
     removing separate deployment and connectivity upkeep, so developers using several AI engines who need
     local system access would pick it for local orchestration.'
+- id: req-full-local-mcp-2-2026-12-18
+  project_slug: local-mcp-2
+  level: full
+  reviewed_at: '2026-12-18T02:05:19Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多 AI 引擎接入本地 MCP 能力与跨 agent 调度的需求，痛点是逐引擎重复配置、本机能力远程暴露需自建隧道、多 agent 缺统一调度；公开仓库说明已给出输入—动作—交付闭环，属工作流结构推理，尚无用户抱怨或案例佐证痛点强度。
+    evidence_ids:
+    - ev-e257ffa66ff3a8cf
+    - ev-26d6b5aed374c869
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 210 增至 369、fork 26 个，说明英文开发者社区持续关注，但星标与 fork 只反映关注度，缺少 issue、discussion 或用户反馈证明目标开发者已把它留在工作流中。
+    evidence_ids:
+    - ev-d3134a4cc4312fa3
+    - ev-26d6b5aed374c869
+  - gate: model
+    status: insufficient
+    reason: 公开材料无定价页、无客户案例，付费方可能是使用桌面客户端的个人开发者或企业团队，属判断而非已验证事实；开源仓库本身不显示收入路径，存在靠关注度而非付费续命的风险。
+    evidence_ids:
+    - ev-d3134a4cc4312fa3
+    - ev-e257ffa66ff3a8cf
+  - gate: truth
+    status: insufficient
+    reason: 产品宣称无状态 MCP 服务端、智能隧道与跨 67+ 引擎编排，但缺少部署文档、可复现实测或安全边界说明，无法确认隧道暴露本机能力时承诺能否稳定交付。
+    evidence_ids:
+    - ev-e257ffa66ff3a8cf
+    - ev-f189cba7f532b957
+  next_validation: 追踪该开源仓库的 issue 与 discussion 及官网部署文档，确认是否有开发者报告实际部署场景、替代的旧流程与隧道安全边界。
+  market: ''
+  job: AI 应用开发者在本地同时接入多个 AI 引擎与本地系统工具时，需要把 MCP 服务端、跨 agent 调度和远程隧道串成一条可用的调用链，让不同 agent 能安全调用本机能力并互相协作完成任务。
+  job_en: AI application developers wiring several AI engines and local system tools together need to
+    run an MCP server, cross-agent orchestration and remote tunneling as one working call chain, so different
+    agents can safely invoke local capabilities and cooperate on a task.
+  pain: 公开材料只给出产品定位（无状态 MCP 服务端、跨平台桌面客户端、智能隧道、跨 agent 编排），未提供用户抱怨或案例；按工作流结构推理，痛点在于每个引擎各自配置 MCP、本机能力暴露到远程需自建隧道、多
+    agent 之间缺少统一调度，导致重复配置与安全边界难控。
+  pain_en: Public material gives only the product positioning (stateless MCP server, cross-platform desktop
+    client, smart tunneling, cross-agent orchestration) with no user complaints or cases; by workflow-structure
+    inference, the pain is that each engine needs its own MCP setup, exposing local capabilities remotely
+    requires a self-built tunnel, and multi-agent handoffs lack unified scheduling, producing repeated
+    configuration and hard-to-control security boundaries.
+  current_alternative: 公开材料未说明用户现有做法；按结构推理，替代方式是逐个引擎手工配置 MCP 服务端、自行搭建反向代理或隧道暴露本机端口、用脚本或人工在多个 agent 之间传递上下文。
+  current_alternative_en: Public material does not describe current practice; by structural inference,
+    alternatives are hand-configuring an MCP server per engine, building one's own reverse proxy or tunnel
+    to expose local ports, and passing context between agents via scripts or manual steps.
+  usage_reason: 推断：相较逐引擎手工配置加自建隧道，产品把 MCP 运行时、隧道与跨 agent 调度收进一个桌面客户端，减少逐个引擎重复配置和自建隧道这两步负担，并让本机能力在受控边界内被多个
+    agent 调用；因此同时使用多个 AI 引擎、又需要调用本机工具的开发者会在搭建本地编排环境时选择它。
+  usage_reason_en: 'Inference: compared with per-engine manual setup plus a self-built tunnel, the product
+    folds the MCP runtime, tunneling and cross-agent orchestration into one desktop client, removing the
+    repeated per-engine configuration and the tunnel-building step, and lets multiple agents call local
+    capabilities within a controlled boundary; developers running several AI engines who also need local
+    tools would pick it when standing up a local orchestration environment.'

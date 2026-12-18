@@ -212,3 +212,50 @@
     and lighting piece by piece; 3D artists or concept designers who need to turn a reference image into
     a renderable scene quickly and are willing to review and tweak code would choose it for concept exploration
     or fast image output.'
+- id: req-full-unrender-2026-12-18
+  project_slug: unrender
+  level: full
+  reviewed_at: '2026-12-18T02:08:58Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 3D 美术按参考照片在 Blender 中建模、调材质、布光耗时数小时的需求；痛点刚性来自手工还原照片的反复试错，交付为可编辑的 Blender 代码与 Cycles 渲染图。此为工作流结构推理，公开材料无用户痛点或案例直接佐证。
+    evidence_ids:
+    - ev-042cfaa9bd70ddfd
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 210 增至 269，说明社区关注度上升，但星标只反映关注而非持续采用；缺少用户评价、issue 讨论或客户案例证明 3D 美术已将其纳入工作流。
+    evidence_ids:
+    - ev-042cfaa9bd70ddfd
+    - ev-611981e31d2db2dd
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未披露定价、商业主体或付费路径；可能由工作室或电商团队以内部部署或服务方式付费，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-042cfaa9bd70ddfd
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明生成代码的渲染质量、可复现性及人工审查边界，无法核对交付是否稳定达到照片级效果；代码仍需人工微调是公开事实，但微调成本未量化。
+    evidence_ids:
+    - ev-042cfaa9bd70ddfd
+  next_validation: 追踪 unrender 仓库的 issue、discussion 与 README 示例，核对是否有用户报告实际渲染结果、人工微调成本及部署场景。
+  market: ''
+  job: 3D 美术或概念设计师在拿到一张参考照片、需要快速产出可继续编辑的 Blender 场景时，把照片中的物体、材质与布光还原为可渲染的 3D 场景，用于概念验证、电商视觉或镜头预演。
+  job_en: A 3D artist or concept designer who has a reference photo and needs a quickly editable Blender
+    scene converts the photo's objects, materials and lighting into a renderable 3D scene for concept
+    validation, e-commerce visuals or shot previs.
+  pain: 按参考照片在 Blender 中手动建模、调材质、布光通常耗时数小时起，且需要反复试错才能接近照片效果；这是基于公开产品说明与 3D 工作流结构作出的推断，尚无用户抱怨或案例直接佐证。
+  pain_en: Manually modeling, texturing and lighting a Blender scene to match a reference photo typically
+    takes hours of trial and error; this is inferred from the public product description and 3D workflow
+    structure, not from user complaints or cases.
+  current_alternative: 现有做法是 3D 美术在 Blender 中从零手动建模、调材质与布光，或使用图像生成 3D 重建工具导入模型；公开材料未说明用户具体使用哪些替代工具。
+  current_alternative_en: Current practice is manual modeling, texturing and lighting in Blender from
+    scratch, or importing models from image-to-3D reconstruction tools; the material does not name specific
+    alternatives.
+  usage_reason: 推断：unrender 把照片直接转成定义网格、材质与灯光的 Blender Python 代码并调用 Cycles 渲染，用户可跳过从零建模与布光的第一步，在需要快速得到可编辑场景草稿时选择它；代码仍需人工审查微调，公开材料未说明实际节省的工时。
+  usage_reason_en: 'Inference: unrender turns a photo into Blender Python code defining meshes, materials
+    and lights and renders it in Cycles, letting users skip the first pass of modeling and lighting from
+    scratch when they need an editable scene draft quickly; code still needs human review, and the material
+    does not quantify time saved.'

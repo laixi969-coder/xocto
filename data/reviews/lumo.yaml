@@ -212,3 +212,55 @@
   usage_reason_en: 'Inference: if users genuinely need data to stay on-network, zero-access encryption
     and a no-logs policy could be a reason to choose it; but the evidence only covers a personal privacy
     chat assistant and does not explain why developers would pick it over other local deployment options.'
+- id: req-full-lumo-2026-12-18
+  project_slug: lumo
+  level: full
+  reviewed_at: '2026-12-18T02:05:26Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决数据敏感团队用 AI 处理内部代码、日志与配置时的数据外泄与合规痛点，公开材料明确其为不存储对话、不用于训练的隐私优先 ChatGPT 替代品（ev-a1eeffd299769ca2、ev-722a935393bc77fa）。本地模型、插件与私有部署构成输入—动作—交付闭环，属工作流结构推理；不采用的代价是放弃
+      AI 辅助或承担外泄风险。
+    evidence_ids:
+    - ev-a1eeffd299769ca2
+    - ev-722a935393bc77fa
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只说明产品定位与登录入口（ev-d0fb2673b18b30b4），未见目标开发者群体的采用、留存或重复使用证据；英文生态仅记录为 emerging，中文生态未发现覆盖，无法判断共识是否形成。
+    evidence_ids:
+    - ev-d0fb2673b18b30b4
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或单位经济；按产品形态推断买方可能是数据敏感行业的企业或团队（to B），但这是判断而非已验证事实，缺少付费路径证据。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未提供可复现的部署文档、插件与本地模型的实际交付结果，也未说明人工确认与安全边界如何落地；承诺能否确定性交付尚缺公开证据。
+    evidence_ids: []
+  next_validation: 追踪 Lumo 官网定价页与私有部署/插件文档，以及公开仓库的 issue、discussion 与客户案例，确认实际部署场景、替代的旧流程与付费方式。
+  market: ''
+  job: 数据敏感团队的软件工程师或 DevOps 工程师在需要把内部代码、日志或配置交给 AI 处理时，用本机或内网部署的 Lumo 搭建多 Agent 协作流，让本地模型完成推理、插件连接内部工具与数据源，最终交付一套数据不出网络边界的可运行工作流，输出再由人工确认。
+  job_en: 'Software or DevOps engineers on data-sensitive teams deploy Lumo on a local machine or intranet
+    to run multi-agent workflows: a local model handles reasoning, plugins connect internal tools and
+    data sources, and the team gets a runnable workflow whose data never leaves the network boundary,
+    with human confirmation of outputs.'
+  pain: 公开材料显示 Lumo 定位为不存储对话、不用对话训练模型的隐私优先 AI 助手（ev-a1eeffd299769ca2、ev-722a935393bc77fa）。据此推断，痛点在于：把内部代码、日志或配置交给云端
+    AI 助手会带来数据外泄与合规风险，团队要么放弃 AI 辅助，要么手工脱敏后再提交，增加额外步骤且仍不放心。
+  pain_en: 'Public materials position Lumo as a privacy-first assistant that does not store chats or train
+    models on them (ev-a1eeffd299769ca2, ev-722a935393bc77fa). The inferred pain: sending internal code,
+    logs or configs to cloud AI assistants creates data-leak and compliance risk, so teams either forgo
+    AI help or manually redact inputs first, adding steps without removing the risk.'
+  current_alternative: 公开材料把 Lumo 明确定位为 ChatGPT 的隐私优先替代品（ev-a1eeffd299769ca2），说明当前替代方式是直接使用 ChatGPT 等云端通用助手；对数据敏感团队而言，替代做法还包括人工脱敏后提交，或干脆不用
+    AI 处理内部材料。
+  current_alternative_en: Public materials explicitly frame Lumo as a privacy-first ChatGPT alternative
+    (ev-a1eeffd299769ca2), so the current alternative is using cloud general-purpose assistants such as
+    ChatGPT; for data-sensitive teams it also includes manual redaction before submission or not using
+    AI on internal material at all.
+  usage_reason: 推断：相较把材料直接贴进云端助手再人工脱敏，Lumo 通过本地模型接收推理任务、插件在内网连接工具与数据源、私有部署使数据不出网络边界，省去脱敏这一步并让合规团队可核对数据流向；因此处理内部代码、日志或配置的工程师在合规不允许外发数据时会选择它。
+  usage_reason_en: 'Inference: compared with pasting material into a cloud assistant and redacting it
+    by hand, Lumo runs reasoning on a local model, connects tools and data sources via plugins inside
+    the intranet, and keeps data within the network boundary through private deployment, removing the
+    redaction step and making data flow auditable; engineers handling internal code, logs or configs choose
+    it when compliance forbids external data transfer.'

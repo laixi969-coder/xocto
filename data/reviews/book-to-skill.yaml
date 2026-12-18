@@ -416,3 +416,43 @@
   usage_reason_en: 'Inference: if book content becomes a skill callable while coding, it could remove
     repeated searching inside a PDF; but public material gives no usage scenario or retention evidence,
     so why users choose it cannot be confirmed.'
+- id: req-full-book-to-skill-2026-12-18
+  project_slug: book-to-skill
+  level: full
+  reviewed_at: '2026-12-18T02:03:04Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“工程师在学习技术书时打开它，把技术书 PDF 转成可在编码工作中调用的 Claude Code 技能，用于学习、查阅和参考；交付是转换后的技能文件，具体转换流程与效果仍待核验”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集该仓库 README 与 issue，确认转换流程、实际使用场景与产出质量。
+  market: ''
+  job: 工程师在阅读技术书 PDF 并准备在编码工作中应用时，把书的内容转成可在 Claude Code 中调用的技能，以便在写代码时直接查阅书中方法。
+  job_en: Engineers reading a technical book PDF convert its content into a Claude Code skill so they
+    can consult the book's methods directly while coding.
+  pain: 公开材料只说明可把 PDF 转成技能，未说明原查阅流程中哪一步费时；从任务结构推断，痛点在技术书内容与编码现场分离，需在 PDF 阅读器与编辑器间反复切换检索。
+  pain_en: Public material only says a PDF can be turned into a skill and does not identify which step
+    of the lookup workflow is slow; inferred from the task structure, the pain is that book content is
+    separated from the coding context, forcing repeated switching and searching between a PDF reader and
+    the editor.
+  current_alternative: 工程师在 PDF 阅读器中搜索关键词、手工摘录笔记到文档，或把书的内容复制进提示词。
+  current_alternative_en: Engineers search keywords in a PDF reader, manually copy notes into documents,
+    or paste book content into prompts.
+  usage_reason: 推断：若转换后的技能能在编码时被直接调用，用户可省去在 PDF 中反复检索并手工搬运内容的步骤；但公开材料未给出使用场景与留存证据，选择动机仍属结构推理。
+  usage_reason_en: 'Inference: if the converted skill can be called directly while coding, users avoid
+    repeatedly searching the PDF and manually moving content; but public material gives no usage scenario
+    or retention evidence, so the choice motive remains structural reasoning.'

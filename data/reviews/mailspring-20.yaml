@@ -40,3 +40,56 @@
   usage_reason_en: 'Inference: describing a need in one sentence lets the client reshape the view, skipping
     item-by-item filter setup; local AI plugins let sensitive mail be sorted or drafted without leaving
     the device, which is why compliance-sensitive teams may choose it.'
+- id: req-full-mailspring-20-2026-12-18
+  project_slug: mailspring-20
+  level: full
+  reviewed_at: '2026-12-18T02:05:35Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多账户收件箱中视图与规则固定、过滤器需逐项手动配置，以及敏感邮件不宜交给云端 AI 的痛点；公开材料显示产品提供统一账户、智能搜索与 AI 生成的自定义视图，结构上能完成从一句话描述到视图调整与本地插件执行的交付，属工作流推理。
+    evidence_ids:
+    - ev-da4c83f8ed2c380a
+    - ev-794cee6d3b4d3b32
+    - ev-f5ed11a67a47fe70
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有产品描述与下载页，缺少用户评价、客户案例或社区讨论证明一句话重塑视图与本地 AI 插件被持续采用；现有证据只能说明产品能力，不能说明共识已形成。
+    evidence_ids:
+    - ev-da4c83f8ed2c380a
+    - ev-f5ed11a67a47fe70
+  - gate: model
+    status: insufficient
+    reason: 公开页面写明免费下载，但未披露付费方、按席位或按插件收费方式；钱可能来自个人订阅或团队席位，这是判断而非已验证事实，缺少定价页与采购记录。
+    evidence_ids:
+    - ev-0c0c68ccce5700a9
+    - ev-a720d79aba0004ae
+  - gate: truth
+    status: insufficient
+    reason: 公开材料提到开源、可扩展与 AI 生成自定义视图，但未给出沙箱化本地 AI 插件的部署文档、权限边界与人工确认环节，承诺能否确定性交付缺少可核验依据。
+    evidence_ids:
+    - ev-f5ed11a67a47fe70
+    - ev-da4c83f8ed2c380a
+  next_validation: 收集 Mailspring 2.0 官方插件文档或 公开代码仓库 仓库 issue/discussion，核验本地 AI 插件的沙箱权限边界、人工确认环节与收费方式。
+  market: ''
+  job: 每天在收件箱处理大量邮件的知识工作者，在需要按项目、客户或优先级快速切换邮件视图并批量分类、起草回复时，用一句话描述想要的界面或规则，让客户端调整视图并借助本地 AI 插件完成分类、撰写或整理。
+  job_en: Knowledge workers handling large inboxes who need to switch views by project, client or priority
+    and batch-sort or draft replies describe the desired interface or rule in one sentence, letting the
+    client reshape the view and use local AI plugins for sorting, drafting or organizing.
+  pain: 公开材料显示 Mailspring 主打统一账户、智能搜索与自定义视图，说明用户需要在多账户收件箱中反复切换视图；旧式邮件客户端规则固定，配置过滤器需逐项手动设置，把邮件复制到通用聊天助手又增加搬运步骤并带来敏感内容外泄顾虑。这是基于产品能力与工作流的结构推理，尚无用户抱怨原文。
+  pain_en: Public materials show Mailspring emphasizes unified accounts, smart search and custom Views,
+    indicating users must repeatedly switch views across multi-account inboxes; legacy clients have fixed
+    rules requiring item-by-item manual filter setup, while copying mail into a general chat assistant
+    adds a transfer step and raises leakage concerns for sensitive content. This is structural inference
+    from product capability and workflow, not user complaint text.
+  current_alternative: 手动设置邮件过滤器与标签、使用固定模板，或把邮件复制到通用聊天助手处理；公开材料未提供用户实际采用这些替代方式的反馈。
+  current_alternative_en: Manually configuring mail filters and labels, using fixed templates, or copying
+    messages into a general chat assistant; public materials provide no user feedback on actual adoption
+    of these alternatives.
+  usage_reason: 推断：相较逐项配置过滤器，用户用一句话描述需求即可让客户端生成或调整自定义视图，省去手动搭建规则这一步；本地 AI 插件让敏感邮件不必离开设备即可分类或起草，因此合规敏感团队在收件箱量大、视图切换频繁时更可能选择它。
+  usage_reason_en: 'Inference: compared with item-by-item filter setup, describing a need in one sentence
+    lets the client generate or adjust custom Views, removing the manual rule-building step; local AI
+    plugins let sensitive mail be sorted or drafted without leaving the device, so compliance-sensitive
+    teams with high inbox volume and frequent view switching are more likely to choose it.'

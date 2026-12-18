@@ -40,3 +40,51 @@
   usage_reason_en: 'Inference: if the agent can take a task and complete lookups and execution across
     systems, users skip switching tools and manual copying, so they would choose it for repetitive back-office
     work; its actual capabilities and delivery reliability are unverified.'
+- id: req-full-you-couldnt-build-this-in-san-francisco-how-ai-agent-startup-2026-12-18
+  project_slug: you-couldnt-build-this-in-san-francisco-how-ai-agent-startup
+  level: full
+  reviewed_at: '2026-12-18T02:09:23Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决企业团队跨系统重复事务的负担：员工需在多个工具间查询、整理并执行，手工切换与搬运耗时易错。官网称代理驻留 Slack/Teams、连接 9,800+ 工具并直接完成报告、仪表盘、代码与营销活动，交付闭环可确定；此为工作流结构推理，尚无用户痛点原话。
+    evidence_ids:
+    - ev-b1d56960f11bd417
+  - gate: consensus
+    status: insufficient
+    reason: 官网仅提供产品定位与“Start free”入口，未披露客户案例、采用规模或持续使用数据；公开关注度不能证明团队已把代理留在工作流中，强场景存在但共识证据缺失。
+    evidence_ids:
+    - ev-b1d56960f11bd417
+  - gate: model
+    status: insufficient
+    reason: 官网出现“Start free”免费入口，但未披露定价页、付费档位或按席位/用量收费方式；买方可能是企业团队或 IT 采购，这是判断而非已验证事实，付费路径尚不清晰。
+    evidence_ids:
+    - ev-b1d56960f11bd417
+  - gate: truth
+    status: insufficient
+    reason: 官网未说明代理执行跨系统写操作时的人工确认、权限边界与失败回滚机制；连接 9,800+ 工具的能力声明不能证明交付结果可靠，安全与人工边界仍是缺口。
+    evidence_ids:
+    - ev-b1d56960f11bd417
+  next_validation: 追踪 Viktor 官网定价页与客户案例页，确认其收费档位、接入系统清单、交付形态及人工确认与权限边界说明。
+  market: ''
+  job: 企业团队员工在 Slack 或 Microsoft Teams 中处理跨系统日常事务时，把需要查询多个工具、汇总信息并产出报告、仪表盘、代码或营销活动的重复任务交给 AI 代理，由代理完成查询、整理与执行并交付结果。
+  job_en: Enterprise team members working in Slack or Microsoft Teams hand repetitive cross-system tasks—lookups
+    across tools, compilation, and producing reports, dashboards, code, or campaigns—to an AI agent that
+    performs the lookups, compilation, and execution and delivers the result.
+  pain: 公开材料只说明 Viktor 能连接 9,800+ 工具并完成工作，未直接描述用户痛点；结构推理是：跨系统事务需要在多个工具间切换、手工搬运信息并逐步执行，重复且易出错，而现有通用助手不直接操作业务系统，用户仍需自己完成最后一步。
+  pain_en: Public material only states that Viktor connects to 9,800+ tools and does the work, without
+    directly describing user pain; the structural inference is that cross-system tasks require switching
+    between tools, manually moving information, and executing step by step—repetitive and error-prone—while
+    general assistants do not operate business systems directly, leaving the final step to the user.
+  current_alternative: 员工手工在多个系统间查询、复制粘贴并整理；或使用脚本、RPA 与工作流自动化工具；或使用 Gemini 等通用 AI 助手生成文本与计划，但需人工把结果搬回业务系统执行。
+  current_alternative_en: Staff manually querying, copying, and compiling across systems; or using scripts,
+    RPA, and workflow automation tools; or using general AI assistants such as Gemini to draft text and
+    plans, with humans still moving results back into business systems to execute.
+  usage_reason: 推断：相较手工切换工具或通用助手只给建议，Viktor 在 Slack/Teams 内直接接收任务并连接 9,800+ 工具执行查询与产出，省去用户把指令翻译成多步操作、再把结果搬回系统的环节；因此处理重复性跨系统事务的团队会在需要直接交付报告、仪表盘或代码时选择它。该因果基于产品能力推断，尚无用户反馈佐证。
+  usage_reason_en: 'Inference: compared with manually switching tools or general assistants that only
+    advise, Viktor receives the task inside Slack/Teams and executes lookups and outputs across 9,800+
+    connected tools, removing the step of translating a request into multi-step operations and moving
+    results back into systems; teams handling repetitive cross-system work would therefore choose it when
+    they need reports, dashboards, or code delivered directly. This causal link is inferred from produc'

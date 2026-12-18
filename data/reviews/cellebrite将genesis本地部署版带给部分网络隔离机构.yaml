@@ -42,3 +42,53 @@
   usage_reason_en: 'Inference: if Genesis can read device data on the internal network and produce reviewable
     analysis drafts, investigators could reduce manual filtering and report preparation; however, product
     capabilities are undisclosed, so why users would choose it cannot be confirmed.'
+- id: req-full-cellebrite将genesis本地部署版带给部分网络隔离机构-2026-12-18
+  project_slug: cellebrite将genesis本地部署版带给部分网络隔离机构
+  level: full
+  reviewed_at: '2026-12-18T02:03:17Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决隔离机构取证人员把本地设备数据整理成可举证分析材料的需求，痛点是云端工具不可用、人工筛选耗时易漏；Cellebrite 平台以“数据转化为可辩护证据”服务 7,000+ 客户，本地部署版正是对该约束的回应。此为工作流结构推理，具体输入与交付未披露。
+    evidence_ids:
+    - ev-40eb7bcd1f8aceb7
+    - ev-42960e088bacc7fb
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料仅有 Cellebrite 整体覆盖 150 国、7,000+ 客户的规模事实，未给出 Genesis 本地部署版的采用机构数量、客户案例或持续使用信号，无法判断隔离机构是否已形成采用共识。
+    evidence_ids:
+    - ev-40eb7bcd1f8aceb7
+    - ev-42960e088bacc7fb
+  - gate: model
+    status: insufficient
+    reason: 买方推断为执法、国防等网络隔离机构的采购预算（to G/to B），但公开材料未披露 Genesis 本地部署版的定价、授权方式或采购记录，付费路径属判断而非已验证事实。
+    evidence_ids:
+    - ev-42960e088bacc7fb
+  - gate: truth
+    status: insufficient
+    reason: 取证第一性目标是产出可辩护证据，材料未说明 Genesis 的分析动作、报告形式及人工复核边界，无法核对 AI 分析结果是否可追溯、是否需人工确认后才进入证据链。
+    evidence_ids:
+    - ev-40eb7bcd1f8aceb7
+  next_validation: 收集 Cellebrite 官方 Genesis 本地部署版产品页或客户案例，确认其输入数据范围、分析动作、报告交付与人工复核要求。
+  market: ''
+  job: 网络隔离机构（如涉密执法、国防或关键基础设施单位）的调查或取证人员，在无法联网的内网环境中，需要把从手机、计算机等设备提取的本地数据整理成可用于案件调查与举证的分析材料。
+  job_en: Investigators or forensic staff at air-gapped organizations (e.g., classified law-enforcement,
+    defense, or critical-infrastructure units) must turn locally extracted device data into analysis usable
+    for case investigation and evidentiary purposes, without internet access.
+  pain: 公开材料显示 Cellebrite 平台面向数字取证与调查，帮助 7,000+ 客户把数据转化为可辩护的证据（ev-40eb7bcd1f8aceb7），说明该任务的核心痛点是海量设备数据难以快速整理成可举证结论；隔离机构无法使用云端分析，只能本地处理，这一约束由“本地部署版”这一公开事实间接支持，具体痛点细节未披露。
+  pain_en: Public material states Cellebrite's platform helps 7,000+ customers turn data into defensible
+    evidence (ev-40eb7bcd1f8aceb7), indicating the core pain is turning large volumes of device data into
+    defensible conclusions; air-gapped units cannot use cloud analysis and must process locally, a constraint
+    indirectly supported by the disclosed on-premises edition, though specific pain details are undisclosed.
+  current_alternative: 公开材料未说明 Genesis 替代的具体旧做法；按取证行业结构推断，隔离机构通常用本地取证软件导出数据后由人工筛选、比对并撰写报告，或把数据带出隔离环境处理（后者往往不被允许）。
+  current_alternative_en: Public material does not state which prior practice Genesis replaces; by forensic-industry
+    structure, air-gapped units typically export data with local forensic tools and manually filter, cross-check,
+    and write reports, or move data out of the isolated environment (often not permitted).
+  usage_reason: 推断：若 Genesis 本地部署版能在内网直接对已提取的设备数据执行分析并产出可复核的结论草稿，调查人员可省去人工逐条筛选与报告整理这一步，并避免把敏感数据带出隔离环境；因此网络隔离的执法或取证单位在需要本地完成分析时会选择它。该因果为结构推理，产品具体能力未披露。
+  usage_reason_en: 'Inference: if the on-premises Genesis can analyze extracted device data inside the
+    isolated network and produce reviewable draft conclusions, investigators skip manual item-by-item
+    filtering and report drafting while keeping sensitive data inside the air gap; air-gapped law-enforcement
+    or forensic units would therefore choose it when analysis must stay local. This causal link is structural
+    reasoning; specific product capabilities are undisclosed.'

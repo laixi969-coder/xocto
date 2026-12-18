@@ -39,3 +39,49 @@
   usage_reason: 推断：若其单次检索成本确实显著低于 Exa，开发者会在高频、低价值检索任务中改用它，以减少每次调用的费用负担。
   usage_reason_en: 'Inference: if its per-query cost is materially below Exa, developers would switch
     for high-frequency, low-value retrieval tasks to reduce the cost burden of each call.'
+- id: req-full-ateve-2026-12-18
+  project_slug: ateve
+  level: full
+  reviewed_at: '2026-12-18T02:02:50Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 AI 代理外部检索的调用成本问题：代理检索量随任务放大，单次费用累积成负担，开发者现用 Exa 等搜索 API 或自建抓取流程绕过。产品以更低单次成本交付可调用搜索结果，属工作流结构推理，尚无用户账单或评价佐证。
+    evidence_ids:
+    - ev-7ced158189be3305
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品页一句成本对比，缺少开发者采用、公开评价、客户案例或讨论，无法判断是否形成使用共识；市场覆盖查询也未返回可归因到该产品的使用信号。
+    evidence_ids:
+    - ev-7ced158189be3305
+    - ev-b6a0eb7ff29c2e30
+  - gate: model
+    status: insufficient
+    reason: 未披露定价页、计费方式与买方，成本优势无法核对；按产品定位推断买方为调用搜索 API 的开发者或 AI 应用团队，属判断而非已验证事实。
+    evidence_ids:
+    - ev-7ced158189be3305
+  - gate: truth
+    status: insufficient
+    reason: 未说明检索结果质量、延迟、稳定性与限流规则，承诺的“成本仅为 Exa 一小部分”缺少可核对口径，交付确定性无法确认。
+    evidence_ids:
+    - ev-7ced158189be3305
+  next_validation: 收集 Ateve 官方定价页与检索 API 文档，核对单次调用价格、计费方式、结果质量与延迟说明。
+  market: ''
+  job: 开发者在构建需要外部检索的 AI 代理时，在代理执行信息查找任务的过程中，把查询交给搜索 API 并取回可用的网页结果，以完成代理的检索环节。
+  job_en: Developers building AI agents that need external retrieval pass queries to a search API and
+    receive usable web results so the agent can complete its information-finding step.
+  pain: 代理检索的调用量随任务量放大，单次调用费用会累积成显著成本，开发者被迫在结果质量与费用之间取舍；公开材料仅以“成本仅为 Exa 一小部分”一句表述该痛点，属产品自述，尚无用户抱怨或账单数据佐证。
+  pain_en: Agent retrieval volume scales with task volume, so per-call fees accumulate into a material
+    cost and developers must trade off result quality against expense; the public material states this
+    only as a one-line product claim of costing a fraction of Exa, with no user complaints or billing
+    data behind it.
+  current_alternative: 使用 Exa 等现有搜索 API，或自行拼接搜索与抓取流程来为代理提供检索能力。
+  current_alternative_en: Using existing search APIs such as Exa, or assembling search-and-scrape pipelines
+    in-house to give agents retrieval capability.
+  usage_reason: 推断：若其单次检索价格确实显著低于 Exa，开发者会在高频、单次价值较低的代理检索任务中改用它，因为可直接减少每次调用的费用支出，而无需改动代理的检索调用方式；该因果目前仅由产品页一句成本对比支撑，尚无定价页或用户反馈证实。
+  usage_reason_en: 'Inference: if its per-query price is materially below Exa, developers would switch
+    for high-frequency, low-value agent retrieval tasks because it directly cuts the per-call fee without
+    changing how the agent calls retrieval; this causal link rests only on a one-line cost comparison
+    on the product page, with no pricing page or user feedback confirming it.'

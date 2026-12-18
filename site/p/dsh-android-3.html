@@ -82,29 +82,29 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-16</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-18</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>通过手机浏览器打开 DeepSeek Harness 网页，在会话列表中手动翻找历史对话。</dd></div>
+      <div><dt>替代了什么</dt><dd>通过手机浏览器打开 DeepSeek Harness 网页，在会话列表中手动翻找历史对话；或继续留在桌面端处理。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势：模型厂商的编程与代理工具开始出现第三方原生移动客户端，说明用户希望把长会话带离桌面。切入：从需要随时回看、续接长会话的移动开发者或运维人员入手，做会话命名、固定与快速恢复；开源项目本身尚无付费路径，可考虑面向团队的托管同步或私有部署。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较浏览器里逐个翻找会话，原生客户端把会话固定为命名聊天，用户可直接点回指定对话，省去辨认和翻找这一步；需要频繁在手机上续接长会话的用户会因此选择它。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较浏览器里逐个翻找会话列表，原生客户端把会话固定为命名聊天，用户可直接点回指定对话，省去辨认和滚动这一步；需要频繁在手机上续接多个长会话的用户会因此选择它。</dd></div>
       <div><dt>风险与下一步核验</dt><dd>收集该仓库 issue 与讨论中关于会话固定、命名和移动端续接的实际使用反馈。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>在手机上使用 DeepSeek Harness 的用户，在通勤或离开电脑时处理多个并行项目会话，需要把重要会话固定为命名聊天，之后能直接回到对应对话继续处理。</p>
-      <p>公开材料只说明产品提供命名固定会话与原生界面；痛点来自结构推理：手机浏览器里历史会话难以辨认，长对话在移动端网页中操作负担重，用户容易找错或放弃续接。</p>
+      <p>在手机上使用 DeepSeek Harness 的用户，在通勤或离开电脑时处理多个并行会话，需要把重要会话固定为命名聊天，之后能直接回到对应对话继续处理。</p>
+      <p>公开材料只说明产品提供命名固定会话与无 WebView 的原生界面，未直接记录用户抱怨；结构推理是：手机浏览器里历史会话列表难以辨认，长对话在移动端网页中操作负担重，用户容易找错或放弃续接。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决移动端用户找回并续接 DeepSeek Harness 历史会话的需求，痛点在于浏览器会话列表难辨认、长对话在手机网页操作负担重；这是基于产品能力与旧流程的结构推理，非用户口述。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较浏览器里逐个翻找会话，原生客户端把会话固定为命名聊天，用户可直接点回指定对话，省去辨认和翻找这一步；需要频繁在手机上续接长会话的用户会因此选择它。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决移动端用户找回并续接 DeepSeek Harness 历史会话的需求，痛点在于浏览器会话列表难辨认、长对话在手机网页操作负担重；命名固定会话与原生界面直接对应这一任务，属工作流结构推理，尚无用户抱怨原文。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较浏览器里逐个翻找会话列表，原生客户端把会话固定为命名聊天，用户可直接点回指定对话，省去辨认和滚动这一步；需要频繁在手机上续接多个长会话的用户会因此选择它。</p></div>
         <div><span class="field-k">会改变判断的未知</span><p>收集该仓库 issue 与讨论中关于会话固定、命名和移动端续接的实际使用反馈。</p></div>
       </div>
       <div class="gate-audit">
@@ -113,28 +113,31 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决移动端用户找回并续接 DeepSeek Harness 历史会话的需求，痛点在于浏览器会话列表难辨认、长对话在手机网页操作负担重；这是基于产品能力与旧流程的结构推理，非用户口述。</p>
+          <p>它解决移动端用户找回并续接 DeepSeek Harness 历史会话的需求，痛点在于浏览器会话列表难辨认、长对话在手机网页操作负担重；命名固定会话与原生界面直接对应这一任务，属工作流结构推理，尚无用户抱怨原文。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库约 189 星且近期基本持平，只能说明有关注度，缺少用户反馈、issue 或采用证据证明命名固定会话被持续使用。</p>
+          <p>仓库星数从 139 升至约 191 后基本持平，只能说明有关注度；缺少 issue、评价或采用证据证明命名固定会话被持续使用，强场景仅由产品能力推断。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/bekov001/dsh-android" target="_blank" rel="noopener">dsh-android · 2026-11-30 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源项目未见定价或付费路径；可能的模式是团队托管同步或私有部署，但这是判断而非已验证事实。</p>
+          <p>开源仓库未见定价或付费路径；可能的模式是团队托管同步或私有部署，但这是判断而非已验证事实，也未说明谁付钱。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>原生界面与命名固定会话可核对，但缺少实际使用反馈，无法确认交付稳定性和用户是否长期留在工作流中。</p>
+          <p>原生界面、无 WebView 与 2.8 MB 安装包可核对，但缺少实际使用反馈，无法确认会话固定交付稳定、用户是否长期留在工作流中。</p>
         </article>
       </div>
     </details>
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-16。未发现仅限该覆盖范围。 · 2026-12-16</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-18。未发现仅限该覆盖范围。 · 2026-12-18</p>
       </div>
     </div>
   </section>
@@ -226,7 +229,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E6%95%88%E7%8E%87">
-        AI + 效率 共 592 个 →
+        AI + 效率 共 608 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +321,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3941 个案例 · 178 份生意判断</span>
+    <span>4031 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-18</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

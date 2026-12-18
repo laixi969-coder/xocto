@@ -42,3 +42,52 @@
     Studio outputs multitrack MIDI so producers can edit track by track in a DAW or pass it to Synth V
     or Suno Cover for vocals, removing the step of reverse-engineering stems from finished audio; this
     suits arrangers and cover creators who need to keep editing control.'
+- id: req-full-madiroom-studio-2026-12-18
+  project_slug: madiroom-studio
+  level: full
+  reviewed_at: '2026-12-18T02:05:26Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决音乐制作人获取可编辑多轨 MIDI 并接入 DAW、Synth V 或 Suno Cover 的需求；从工作流结构推断，痛点是手写 MIDI 耗时、整首歌生成工具只给成品音频，用户需要可逐轨修改的中间产物，交付形态明确。
+    evidence_ids:
+    - ev-17862833151e561b
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品发布页的一句话说明，没有用户评价、采用规模或客户案例，无法判断创作者是否已把它纳入制作流程；公开关注度不能替代持续采用证据。
+    evidence_ids:
+    - ev-17862833151e561b
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、计费方式或付费路径；可能的收入来自创作者订阅或按生成次数收费，这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-17862833151e561b
+  - gate: truth
+    status: insufficient
+    reason: 多轨 MIDI 能否直接导入 DAW、与 Synth V 和 Suno Cover 的衔接是否可用，公开材料未给出可复现结果，承诺的确定性交付尚未核验。
+    evidence_ids:
+    - ev-17862833151e561b
+  next_validation: 收集 Madiroom Studio 官方定价页或可复现的导出测试，确认多轨 MIDI 能直接导入 DAW 并用于 Synth V 或 Suno Cover。
+  market: ''
+  job: 音乐制作人在编曲阶段需要一套可逐轨修改的多轨 MIDI 作为编曲底稿，翻唱或虚拟歌手创作者需要把 MIDI 轨道交给 Synth V 或 Suno Cover 生成人声，因此他们要在 DAW
+    中继续编辑或直接用于人声合成。
+  job_en: Music producers arranging a track need editable multitrack MIDI as an arrangement base, and
+    cover or virtual-singer creators need to hand MIDI tracks to Synth V or Suno Cover for vocal generation,
+    so they can keep editing in a DAW or feed the tracks directly into vocal synthesis.
+  pain: 公开材料只给出产品定位，未直接描述用户痛点；从工作流结构推断，从零编写多轨 MIDI 耗时，而整首歌生成工具通常只交付成品音频，难以在 DAW 中逐轨修改或替换人声，用户需要可编辑的中间产物。
+  pain_en: The public material only states the product positioning and does not describe user pain directly;
+    inferred from the workflow structure, writing multitrack MIDI from scratch is time-consuming, while
+    whole-song generators typically deliver finished audio that is hard to edit track by track or swap
+    vocals in a DAW, so users need an editable intermediate artifact.
+  current_alternative: 手动编写 MIDI、使用整首歌生成工具，或在 DAW 中用模板和循环素材拼装轨道；公开材料未说明这些替代方式的具体使用情况。
+  current_alternative_en: Writing MIDI by hand, using whole-song generators, or assembling tracks from
+    templates and loops in a DAW; the public material does not describe how these alternatives are actually
+    used.
+  usage_reason: 推断：相较整首歌生成工具只给成品音频，Madiroom Studio 输出多轨 MIDI，让制作人能在 DAW 里逐轨修改，或直接交给 Synth V、Suno Cover
+    生成人声，省去从成品音频反推分轨的步骤；适合需要保留编辑权的编曲和翻唱创作者。
+  usage_reason_en: 'Inference: compared with whole-song generators that only return finished audio, Madiroom
+    Studio outputs multitrack MIDI so producers can edit track by track in a DAW or pass it to Synth V
+    or Suno Cover for vocals, removing the step of reverse-engineering stems from finished audio; this
+    suits arrangers and cover creators who need to keep editing control.'

@@ -82,21 +82,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-17</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-18</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Testing, static analysis tools and manual code review, or hiring formal verification experts to hand-write proofs.</dd></div>
+      <div><dt>What it replaces</dt><dd>Test suites, static analysis tools and manual code review, or hiring formal verification experts to hand-write proofs; public material discloses no comparison of code-proof against these practices.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>The trend is formal verification moving from academic tools to bug checking in real codebases. A possible entry is safety-critical software teams in automotive, aviation, and medical devices, charged per project or verification service, but proof coverage and engineering usability need verification.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: if it brings Lean 4 proofs into real C code checking, it removes the step of hand-writing proofs and item-by-item review and yields verifiable evidence of bug absence, so teams that must submit safety evidence to reviewers or certifiers would choose it before submission; proof coverage and engineering usability are unverified.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: whereas tests and manual review only yield &#39;no problem found&#39;, code-proof runs Lean 4 checks on real C code and attempts to generate proofs of bug absence, converting item-by-item manual argumentation into a verifiable proof artifact, so teams that must submit safety evidence to reviewers or certifiers would choose it before submission; proof coverage and engineering usability remain unverified.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>Software engineers on safety-critical systems hand C code to the tool before submission, using Lean 4 to find bugs and attempt verifiable proofs of their absence to support the safety argument.</p>
-      <p>Public material only states the tool finds bugs in real code with Lean 4 and proves their absence; C bug checking has long relied on testing and manual review, which cannot yield verifiable evidence that a class of bugs is absent, making safety-critical verification costly (structural inference, not user testimony).</p>
+      <p>Software engineers on safety-critical systems hand their C code to code-proof before submission, using Lean 4 to find bugs and attempt to prove the absence of certain bugs, producing a verifiable proof as submission evidence.</p>
+      <p>Public material only states the tool uses Lean 4 to find bugs and prove their absence; inferring from this, C code checking has long relied on tests, static analysis and manual review, which can only report that no problem was found rather than produce a verifiable proof that a class of bugs is absent, making verification costly and hard to evidence in safety-critical settings.</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -104,7 +104,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>Software engineers on safety-critical systems hand C code to it before submission to find bugs with Lean 4 and attempt to prove their absence. The candidate only states this capability; input scope, proof delivery, and human confirmation remain unverified.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: if it brings Lean 4 proofs into real C code checking, it removes the step of hand-writing proofs and item-by-item review and yields verifiable evidence of bug absence, so teams that must submit safety evidence to reviewers or certifiers would choose it before submission; proof coverage and engineering usability are unverified.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: whereas tests and manual review only yield &#39;no problem found&#39;, code-proof runs Lean 4 checks on real C code and attempts to generate proofs of bug absence, converting item-by-item manual argumentation into a verifiable proof artifact, so teams that must submit safety evidence to reviewers or certifiers would choose it before submission; proof coverage and engineering usability remain unverified.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -121,6 +121,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://github.com/facebookresearch/code-proof" target="_blank" rel="noopener">code-proof · 2026-12-09 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-17</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-18</p>
       </div>
     </div>
   </section>
@@ -226,7 +229,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1156 in AI + Dev →
+        1188 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +321,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>3941 cases · 178 business reads</span>
+    <span>4031 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-18</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

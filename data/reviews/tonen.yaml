@@ -40,3 +40,45 @@
   usage_reason_en: 'Inference: comments pinned to page locations remove the steps of screenshotting, describing
     positions, and cross-referencing, so reviewers see context in one place; product teams that review
     websites and prototypes frequently would try it first.'
+- id: req-full-tonen-2026-12-18
+  project_slug: tonen
+  level: full
+  reviewed_at: '2026-12-18T02:08:44Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决评审意见难以对应页面位置的问题，旧做法是截图加聊天群，痛点具体且可还原。
+    evidence_ids:
+    - ev-861fd37716d58f03
+  - gate: consensus
+    status: insufficient
+    reason: 只有发布信息，没有用户反馈或采用数据，尚不能判断团队是否愿意改变评审习惯。
+    evidence_ids:
+    - ev-861fd37716d58f03
+  - gate: model
+    status: insufficient
+    reason: 材料未说明定价、买方或收费方式，付费路径无法判断。
+    evidence_ids:
+    - ev-861fd37716d58f03
+  - gate: truth
+    status: insufficient
+    reason: 未说明 AI 在评论流程中的具体动作，也未说明评论如何交付与确认，确定性交付待核验。
+    evidence_ids:
+    - ev-861fd37716d58f03
+  next_validation: 收集 Tonen 官方产品页或定价页，确认 AI 在评论流程中的具体动作、交付形式与收费方式。
+  market: ''
+  job: 产品经理或设计师在评审网站和原型时，需要把页面上的问题标到具体位置并让团队看到，以便完成修改。
+  job_en: Product managers or designers reviewing websites and prototypes need to mark issues at specific
+    page locations so the team can see them and make revisions.
+  pain: 评审意见常散落在聊天群和截图里，难以对应到页面上的具体位置，容易遗漏或反复确认。
+  pain_en: Review feedback often scatters across chat groups and screenshots, making it hard to tie to
+    specific page locations and easy to miss or re-confirm.
+  current_alternative: 截图加聊天群、文档批注或设计工具内的评论。
+  current_alternative_en: Screenshots plus chat groups, document annotations, or comments inside design
+    tools.
+  usage_reason: 推断：评论直接贴在页面位置，省去截图、描述位置和来回对照的步骤，评审者能在同一处看到上下文，因此需要频繁评审网站与原型的产品团队会优先尝试。
+  usage_reason_en: 'Inference: comments pinned to page locations remove the steps of screenshotting, describing
+    positions, and cross-referencing, so reviewers see context in one place; product teams that review
+    websites and prototypes frequently would try it first.'

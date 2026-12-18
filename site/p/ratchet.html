@@ -82,21 +82,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-17</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-18</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未说明开发者目前如何完成这项任务，例如人工代码评审指令文件、依赖编码代理自身理解、或在 CI 中运行其他 linter；现有证据（词典、五金工具、俚语条目）与该项目无关。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未说明开发者目前如何检查指令文件，例如人工评审、代码审查、代理试运行或直接忽略，因此无法确认 ratchet 实际替代了什么旧做法。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>解决问题，但需求刚性不足</strong>
         <p>趋势：编码代理正从个人工具走向团队工作流，指令文件正确性成为工程基础设施问题。切入：面向 DevOps 团队和 CI 流水线，将指令文件校验嵌入代码提交环节，按仓库或团队席位收费；向合规审计方向延伸，为受监管行业提供代理行为可追溯性。</p></dd></div>
-      <div><dt>使用理由</dt><dd>无法判断：缺少任何与该项目相关的公开事实，无法说明相较旧做法它通过什么具体动作减少哪一步负担或改善哪项可核对结果。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 ratchet 项目官网或代码仓库的 README、issue 与 discussion，确认其规则解析能力、实际使用场景与用户反馈。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：若静态校验能逐条定位歧义与冲突，可省去人工通读指令文件并靠试运行发现问题的步骤；但缺少用户反馈或案例支持这一选择动机。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 ratchet 的公开代码仓库 issue、discussion 与 README，确认是否有开发者报告指令文件歧义导致代理误执行的具体案例及使用反馈。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>使用编码代理的开发者（软件工程师、DevOps 工程师、技术负责人）在提交或修改 CLAUDE.md、AGENTS.md、SKILL.md 等指令文件后，需要确认这些自然语言规则没有歧义、冲突或缺失条件，以便编码代理按预期执行。</p>
-      <p>公开材料未提供任何用户痛点证据：没有用户反馈、issue、讨论或案例说明指令文件模糊或冲突导致编码代理误执行代码的具体代价、频率或后果。摘要中的痛点描述来自产品功能说明，不能作为痛点证据。</p>
+      <p>使用编码代理的软件工程师或技术负责人在提交或修改 CLAUDE.md、AGENTS.md、SKILL.md 等指令文件后，需要确认这些自然语言规则没有歧义、冲突或缺失条件，以免代理误执行代码。</p>
+      <p>公开材料只有产品摘要声称规则模糊会导致编码代理误执行代码，未提供任何用户抱怨、issue、案例或可观察行为来证明该痛点真实存在、发生频率高或不解决的代价。</p>
       <strong>值得拆解</strong>
     </details>
 
@@ -104,8 +104,8 @@
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">公开事实</span><p>使用编码代理的开发者在提交或修改 CLAUDE.md、AGENTS.md 等指令文件后，运行 ratchet 做静态校验；工具将自然语言规则解析为确定性约束，逐条检测语法歧义、规则冲突和缺失条件，输出定位到具体行的错误报告。开发者据此修正指令，减少编码代理因规则模糊而误执行代码的情况。</p></div>
-        <div><span class="field-k">工作流推理</span><p>无法判断：缺少任何与该项目相关的公开事实，无法说明相较旧做法它通过什么具体动作减少哪一步负担或改善哪项可核对结果。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 ratchet 项目官网或代码仓库的 README、issue 与 discussion，确认其规则解析能力、实际使用场景与用户反馈。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：若静态校验能逐条定位歧义与冲突，可省去人工通读指令文件并靠试运行发现问题的步骤；但缺少用户反馈或案例支持这一选择动机。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 ratchet 的公开代码仓库 issue、discussion 与 README，确认是否有开发者报告指令文件歧义导致代理误执行的具体案例及使用反馈。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -157,7 +157,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-17。未发现仅限该覆盖范围。 · 2026-12-17</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-18。未发现仅限该覆盖范围。 · 2026-12-18</p>
       </div>
     </div>
   </section>
@@ -183,20 +183,25 @@
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://github.com/itsthecsguy/ratchet" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">ratchet</span>
-        <span class="row-desc">开源信息 · 使用编码代理的开发者在提交或修改 CLAUDE.md、AGENTS.md 等指令文件后，运行 ratchet 做静态校验；工具将自然语言规则解析为确定性约束，逐条检测语法歧义、规则冲突和缺失条件，输出定位到具体行的错误报告。开发者据此修正指令，减少编码代理因规则模糊而误执行代码的情况。</span>
-        <span class="row-tail">2026-11-28</span>
+      <li><a href="https://en.m.wikipedia.org/wiki/Ratchet_(slang)" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">en.m.wikipedia.org</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
       </div></a></li>
       <li><a href="https://www.merriam-webster.com/dictionary/ratchet" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">merriam-webster.com</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
       </div></a></li>
-      <li><a href="https://en.m.wikipedia.org/wiki/Ratchet_(slang)" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">en.m.wikipedia.org</span>
+      <li><a href="https://www.amazon.com/ratchet/s?k=ratchet" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">amazon.com</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://github.com/itsthecsguy/ratchet" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">ratchet</span>
+        <span class="row-desc">开源信息 · 使用编码代理的开发者在提交或修改 CLAUDE.md、AGENTS.md 等指令文件后，运行 ratchet 做静态校验；工具将自然语言规则解析为确定性约束，逐条检测语法歧义、规则冲突和缺失条件，输出定位到具体行的错误报告。开发者据此修正指令，减少编码代理因规则模糊而误执行代码的情况。</span>
+        <span class="row-tail">2026-11-28</span>
       </div></a></li>
       <li><a href="https://www.harborfreight.com/hand-tools/sockets-ratchets/ratchets.html" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">harborfreight.com</span>
@@ -251,7 +256,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1156 个 →
+        AI + 开发 共 1188 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -343,7 +348,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3941 个案例 · 178 份生意判断</span>
+    <span>4031 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-18</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

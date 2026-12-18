@@ -118,3 +118,50 @@
     answers questions and summarizes stored files inside the drive, removing the steps of recalling filenames,
     browsing folders and downloading; users with large archives who cannot recall where a file sits or
     need a quick summary of long documents would choose it when searching or reading.'
+- id: req-full-百度网盘-2026-12-18
+  project_slug: 百度网盘
+  level: full
+  reviewed_at: '2026-12-18T02:09:38Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是历史资料难以找回、难以从大量旧文件中提取信息的需求；公开材料显示产品定位为让沉睡文件可被提问与总结，痛点在于资料量大、命名混乱导致检索成本高。此为工作流结构推理，尚无用户抱怨或案例佐证痛点强度。
+    evidence_ids:
+    - ev-9d6de8b3bec282e4
+  - gate: consensus
+    status: insufficient
+    reason: 公开数据仅显示月活约1.01亿、环比下降1.35%，属规模与关注度证据，不能说明用户为何选择或是否持续使用该问答总结能力；缺少公开评价、客户案例或功能级使用数据。
+    evidence_ids:
+    - ev-17a00b3f112ecb84
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露该能力的定价、付费主体或单位经济；按网盘行业惯例推断可能来自个人会员订阅与企业版采购，但这是判断而非已验证事实，缺少定价页与采购记录。
+    evidence_ids:
+    - ev-17a00b3f112ecb84
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明问答总结的准确率、对文件格式与规模的覆盖范围、隐私与安全边界及人工介入方式，交付能否稳定发生缺少可复现证据。
+    evidence_ids:
+    - ev-9d6de8b3bec282e4
+  next_validation: 追踪百度网盘官网及会员页对“文件问答/总结”能力的定价与功能说明，并收集应用商店公开评价中关于该能力的实际使用反馈。
+  market: ''
+  job: 个人与团队用户把多年积累的照片、文档、视频等资料长期存放在网盘里，当需要找回某份旧文件或从大量历史资料中提取信息时，要完成“定位并取用沉睡文件”的任务；产品宣称可让这些文件被提问、被总结。
+  job_en: Individual and team users keep years of photos, documents and videos in cloud storage and, when
+    they need to retrieve an old file or extract information from a large archive, must locate and use
+    dormant files; the product claims these files can be queried and summarized.
+  pain: 公开材料只给出产品定位与月活规模，未提供用户抱怨或案例；从任务结构推断，痛点是历史资料量大、命名混乱、时间久远后难以凭记忆检索，用户往往只记得“大概存过”却找不到具体文件，重新翻找或重建资料代价高。
+  pain_en: Public materials give only positioning and MAU, with no user complaints or cases; inferred
+    from task structure, the pain is that large, poorly named, long-ago archives are hard to retrieve
+    from memory, so users recall only that something was stored but cannot find the file, and re-searching
+    or rebuilding is costly.
+  current_alternative: 旧做法是依靠文件夹层级、文件名关键词搜索、按时间排序翻找，或把资料另存到本地与聊天记录中；公开材料未说明用户当前具体如何绕过这一检索难题。
+  current_alternative_en: The old approach is folder hierarchy, filename keyword search, sorting by date,
+    or keeping copies locally and in chat history; public materials do not show how users currently work
+    around this retrieval problem.
+  usage_reason: 推断：相较逐层翻文件夹和关键词搜索，产品通过自然语言提问直接对已存文件做定位与总结，减少用户回忆文件名、逐层浏览和打开多个文件比对这几步；当用户只记得内容大意、不记得文件名时更可能选择它。此为结构推理，非用户反馈事实。
+  usage_reason_en: 'Inference: compared with browsing folders and keyword search, the product locates
+    and summarizes stored files via natural-language questions, removing the steps of recalling filenames,
+    drilling through folders and opening multiple files to compare; users who remember the gist but not
+    the filename are more likely to choose it. This is structural reasoning, not user feedback.'

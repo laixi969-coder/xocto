@@ -40,3 +40,48 @@
   usage_reason_en: 'Inference: digital workers take over repetitive operations directly, reducing manual
     step-by-step processing and entry, so operations teams would choose it for high-volume, rule-based
     tasks; the concrete process and review method are not disclosed.'
+- id: req-full-mvb-puts-37-digital-workers-into-production-saving-an-annual-2026-12-18
+  project_slug: mvb-puts-37-digital-workers-into-production-saving-an-annual
+  level: full
+  reviewed_at: '2026-12-18T02:06:23Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决银行后台重复单据与客户请求占用人工工时的问题，公开材料以年化节省 87,000 小时说明该负担；但具体流程、材料与复核方式未披露，价值判断基于工作流结构推理而非用户反馈。
+    evidence_ids:
+    - ev-0963e7321e820021
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 MVB 单一部署案例与自报工时节省，缺少其他银行采用、持续使用或重复部署的公开证据；现有银行页面只说明个人银行业务，无法归因到数字员工产品。
+    evidence_ids:
+    - ev-0963e7321e820021
+    - ev-aba77e631fd71747
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、采购方式或按结果收费安排，买方可能是银行运营部门，但付费路径与可重复交付的商业条款均无公开证据，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-0963e7321e820021
+  - gate: truth
+    status: insufficient
+    reason: 未说明数字员工接手的具体后台流程、处理材料、人工复核边界与交付确定性，87,000 小时为自报数字且无第三方核验，无法确认承诺能否确定性交付。
+    evidence_ids:
+    - ev-0963e7321e820021
+  next_validation: 追踪 MVB 官方新闻稿或 Business Wire 原文及后续客户案例，确认数字员工接手的具体后台流程、人工复核方式与计价安排。
+  market: ''
+  job: 银行运营团队在后台处理重复性单据与客户请求时，把日常操作交给数字员工完成，从而腾出人工处理需要判断的例外与客户沟通。
+  job_en: Bank operations teams hand repetitive documents and customer requests to digital workers so
+    staff can focus on exceptions and customer-facing judgment work.
+  pain: 公开材料以年化节省 87,000 小时说明后台重复操作占用大量人工工时；具体是哪些流程、哪些材料、错误率如何，公开材料未披露，痛点强度目前只有这一条自报数字支撑。
+  pain_en: Public materials cite an annualized saving of 87,000 hours as evidence that repetitive back-office
+    work consumes large amounts of staff time; which processes, materials, and error rates are involved
+    is not disclosed, so pain intensity rests on this single self-reported figure.
+  current_alternative: 银行员工手工处理单据与客户请求，或使用传统规则自动化脚本；公开材料未说明 MVB 此前采用的具体替代方案。
+  current_alternative_en: Bank staff handle documents and requests manually, or use traditional rule-based
+    automation scripts; public materials do not describe MVB's prior alternative.
+  usage_reason: 推断：数字员工直接接手重复操作，减少人工逐条处理与录入的步骤，因此运营团队会在处理量大、规则明确的环节选择它；具体流程与人工复核方式尚未披露，选择动机属于结构推理而非用户反馈。
+  usage_reason_en: 'Inference: digital workers take over repetitive operations directly, reducing manual
+    step-by-step processing and entry, so operations teams would choose it for high-volume, rule-based
+    tasks; the concrete process and human review method are not disclosed, so the adoption motive is structural
+    reasoning rather than user feedback.'

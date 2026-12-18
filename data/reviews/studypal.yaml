@@ -116,3 +116,52 @@
   usage_reason: 用户要完成的任务是：中学生、大学生；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: High school students, Undergraduate students Public materials do not
     yet explain why users choose this product over their existing approach.'
+- id: req-full-studypal-2026-12-18
+  project_slug: studypal
+  level: full
+  reviewed_at: '2026-12-18T02:08:17Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决学生做纸质题卡在某一步时缺少即时、局部提示的需求；痛点在于整题答案跳过思考、问人需等待。公开材料仅有产品说明，价值判断属工作流结构推理，尚无用户抱怨或案例佐证痛点强度。
+    evidence_ids:
+    - ev-946387244655bab5
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从 48 增至 85，说明开发者社区有关注，但收藏属关注度而非目标学生采用；缺少学生使用反馈、issue 或案例证明其进入学习工作流。
+    evidence_ids:
+    - ev-2fd499669b875515
+    - ev-946387244655bab5
+  - gate: model
+    status: insufficient
+    reason: 公开材料无定价页、付费主体或收入信息；可能由学生个人订阅或家长付费，但这是推断而非已验证事实，单位经济与付费路径均未核验。
+    evidence_ids:
+    - ev-946387244655bab5
+  - gate: truth
+    status: insufficient
+    reason: 产品承诺只给所指步骤的提示，但公开材料未提供识别准确率、多步推理表现或可复现实测，交付能否稳定发生及误答边界尚缺证据。
+    evidence_ids:
+    - ev-946387244655bab5
+  next_validation: 追踪 Studypal 仓库的 README、issue 与 discussion，查找可复现的纸面步骤识别演示或用户反馈，确认提示是否稳定定位到所指步骤。
+  market: ''
+  job: 中学生或大学生在纸质作业、练习册或刷题卡上做到某一步卡住时，用手机对准纸面该步骤并口头说出疑问，需要在不离开纸面的情况下得到只针对这一步的下一步提示，而不是整题答案。
+  job_en: A high-school or university student stuck at a specific step on a paper worksheet or problem
+    set points a phone at that step, asks aloud, and needs a next-step hint for that step alone without
+    leaving the paper or receiving the full answer.
+  pain: 公开材料只给出产品说明，未提供用户抱怨或案例；从工作流结构推断，卡在中间步骤时，查整题答案会跳过思考过程，问老师或同学要等待且打断节奏，拍照搜题又常直接给出完整解答，学生需要的是保留自己思考的局部提示。
+  pain_en: Public materials offer only the product description, no user complaints or cases; by workflow
+    inference, when stuck mid-step, looking up a full solution skips the reasoning, asking a teacher or
+    peer requires waiting and breaks rhythm, and photo-search apps often return the whole answer, so the
+    student needs a localized hint that preserves their own reasoning.
+  current_alternative: 公开材料未说明用户现有做法；结构上可推断的替代是拍照搜题类 App（常给整题解答）、问老师或同学、翻看答案册，以及把纸面内容手动输入通用聊天机器人。
+  current_alternative_en: Public materials do not describe current user behavior; structurally inferable
+    alternatives are photo-search homework apps (which often return full solutions), asking a teacher
+    or classmate, checking the answer key, and manually typing the paper content into a general chatbot.
+  usage_reason: 推断：相较拍照搜题给整题答案或手动输入聊天机器人，Studypal 通过摄像头读取纸面并接收语音，直接定位到所指步骤并只返回该步提示，省去把题目重新录入和从整题解答中自行筛出相关一步的负担；因此卡在中间步骤、希望保留自己推理过程的学生会在做纸质题时选择它。
+  usage_reason_en: 'Inference: compared with photo-search apps that return a full solution or manually
+    typing into a chatbot, Studypal reads the paper via camera and takes voice input, locates the pointed
+    step and returns only that step''s hint, removing the burden of re-entering the problem and filtering
+    a full solution down to the relevant step; students stuck mid-step who want to keep their own reasoning
+    would choose it while working on paper.'

@@ -40,3 +40,46 @@
   usage_reason_en: 'Inference: opentv chains templates, coding agents and local or low-cost models into
     a reusable generation flow, reducing manual asset transfer between tools; teams that need to test
     multiple short-drama versions quickly would choose it.'
+- id: req-full-opentv-2026-12-18
+  project_slug: opentv
+  level: full
+  reviewed_at: '2026-12-18T02:06:49Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 摘要声称解决短剧团队用模板和编码代理生成分镜、画面与剪辑素材的需求，但全部可引用证据均指向 IPTV 播放器、TV Time 替代品或数字电视服务，与短剧制作无关，无法还原用户任务、痛点或旧替代方式。
+    evidence_ids:
+    - ev-5ebba05c30c77ec4
+    - ev-1758fab3bb1195ba
+    - ev-7d3af9293b27ceb2
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 opentv 短剧模板仓库的 README、issue、discussion 或示例成片，核验其是否真实存在并记录模板生成质量、人工审核步骤与用户反馈。
+  market: ''
+  job: 短剧制作团队在筹备竖屏短剧时，希望用模板和编码代理生成分镜、画面与剪辑素材，最终得到可发布的成片工程。
+  job_en: Short-drama teams preparing vertical dramas want to use templates and coding agents to generate
+    storyboards, visuals and editing assets, ending with a publishable cut project.
+  pain: 公开材料没有提供任何短剧团队关于反复生成素材、跨工具搬运或模型成本的具体抱怨、案例或行为记录；摘要中的痛点描述来自产品宣传，不能作为用户痛点证据。
+  pain_en: The public material contains no specific complaints, cases or observed behavior from short-drama
+    teams about repeated asset generation, cross-tool transfer or model costs; the pain described in the
+    summary comes from product marketing and cannot serve as user-pain evidence.
+  current_alternative: 公开证据中没有任何短剧团队当前使用的替代方式记录；摘要提到的 Higgsfield、LibTV 只是产品自我定位的竞品名称，没有用户实际使用这些替代品的证据。
+  current_alternative_en: The public evidence records no current alternative used by short-drama teams;
+    Higgsfield and LibTV mentioned in the summary are only competitor names from the product's self-positioning,
+    with no evidence of actual user use.
+  usage_reason: 无法从公开证据说明用户为什么会选择它：所有可引用材料均指向 IPTV 播放器、TV Time 替代品或数字电视服务，与短剧制作无关，缺少任何用户选择该产品的动机证据。
+  usage_reason_en: 'There is no public evidence explaining why users would choose it: all citable material
+    points to an IPTV player, a TV Time alternative or digital television services, unrelated to short-drama
+    production, and lacks any evidence of user motivation to adopt this product.'

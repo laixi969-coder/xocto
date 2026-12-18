@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-17</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-18</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>逐个登录各平台控制台或用量页查看，或在命令行里跑各自的用量命令；部分用户干脆凭经验估算，直到被限流才发现。公开材料未记录用户实际采用的替代方式。</dd></div>
+      <div><dt>替代了什么</dt><dd>逐个打开各工具的网页控制台或账号用量页查看，或凭记忆估算、等到报错再切换；公开材料未记录用户实际采用的替代流程。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势：AI 编码助手从单一走向多工具并行，用量管理变成日常操作而非偶尔查看。切入：从免费个人桌面端起步建立习惯，下一步按团队坐席卖配额告警和成本归因 SaaS，服务同时跑多工具的小团队，定价锚定每月省下的超额 token 费用。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较逐个平台登录查询，VibeBar 在系统托盘常驻显示多工具配额，并以零 OAuth 方式读取本地用量做增量离线统计，省去切换页面与重复登录这一步，因此同时跑三款以上助手的开发者在切换工具前会先看托盘。该因果为结构推断，尚无用户反馈佐证。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 VibeBar 仓库的 issue 与 discussion，确认是否有开发者报告实际部署场景、配额数据来源可靠性及替代的旧查询流程。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较逐个打开网页控制台，托盘常驻直接汇总多工具剩余配额与 token 曲线，省去切换页面核对这一步，使多工具并行编码的开发者能在切换前一眼确认额度，因此会在同时跑三款以上助手时选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 VibeBar 仓库的 issue 与 discussion，确认用户报告的实际使用场景、配额数据来源与替代的旧流程。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>同时使用 Claude Code、Codex、Kimi、Grok 等多款 AI 编码助手的开发者，在切换工具或开始新一轮编码任务前，需要确认各工具剩余配额与 token 消耗，避免任务中途被额度打断。</p>
-      <p>多款助手各自有独立配额与计费口径，开发者要逐个打开平台页面或命令行查询才能知道还剩多少额度；额度耗尽往往在长任务中途才暴露，导致返工或临时换工具。这是基于产品说明与多工具并行工作流的结构推理，尚无用户抱怨或案例直接佐证。</p>
+      <p>同时使用 Claude Code、Codex、Kimi 等多款 AI 编码助手的开发者，在连续编码会话中需要随时知道每个工具还剩多少配额、已消耗多少 token，以便在切回某个工具前确认它没有跑光额度。</p>
+      <p>多款助手各自有独立配额与计费窗口，额度耗尽往往在任务中途才暴露，导致编码被打断、需临时换工具或等重置；公开材料只给出产品能力描述，痛点强度属工作流结构推理，尚无用户抱怨或案例佐证。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决多款 AI 编码助手并行时配额与 token 消耗分散、需逐个平台查询的需求，痛点在于额度耗尽常在任务中途才暴露。产品以托盘常驻配额与离线增量统计交付该信息，属工作流结构推理，尚无用户抱怨或案例直接佐证。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较逐个平台登录查询，VibeBar 在系统托盘常驻显示多工具配额，并以零 OAuth 方式读取本地用量做增量离线统计，省去切换页面与重复登录这一步，因此同时跑三款以上助手的开发者在切换工具前会先看托盘。该因果为结构推断，尚无用户反馈佐证。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 VibeBar 仓库的 issue 与 discussion，确认是否有开发者报告实际部署场景、配额数据来源可靠性及替代的旧查询流程。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决多款 AI 编码助手并行使用时配额与 token 消耗不可见的需求，痛点是额度耗尽在任务中途才暴露导致编码中断；托盘常驻汇总剩余配额与消耗曲线，交付动作明确。此为工作流结构推理，公开材料仅有产品说明，无用户抱怨或案例佐证痛点强度。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较逐个打开网页控制台，托盘常驻直接汇总多工具剩余配额与 token 曲线，省去切换页面核对这一步，使多工具并行编码的开发者能在切换前一眼确认额度，因此会在同时跑三款以上助手时选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 VibeBar 仓库的 issue 与 discussion，确认用户报告的实际使用场景、配额数据来源与替代的旧流程。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,34 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决多款 AI 编码助手并行时配额与 token 消耗分散、需逐个平台查询的需求，痛点在于额度耗尽常在任务中途才暴露。产品以托盘常驻配额与离线增量统计交付该信息，属工作流结构推理，尚无用户抱怨或案例直接佐证。</p>
+          <p>它解决多款 AI 编码助手并行使用时配额与 token 消耗不可见的需求，痛点是额度耗尽在任务中途才暴露导致编码中断；托盘常驻汇总剩余配额与消耗曲线，交付动作明确。此为工作流结构推理，公开材料仅有产品说明，无用户抱怨或案例佐证痛点强度。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/NanmiCoder/VibeBar/releases/latest" target="_blank" rel="noopener">VibeBar · 2026-12-01 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库收藏数从 63 升至 93，说明社区持续关注，但收藏与关注只反映注意力，不能证明目标开发者已把它留在日常工作流；缺少 issue、讨论或用户评价说明实际使用场景与持续采用。</p>
+          <p>仓库 star 从 67 增至 94，说明英文开发者社区持续关注该项目，但 star 只反映关注度，不能证明目标用户已将其留在日常工作流；缺少 issue、讨论或用户反馈说明谁在何种场景持续使用。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/NanmiCoder/VibeBar/releases/latest" target="_blank" rel="noopener">VibeBar · 2026-12-01 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料只有开源仓库与功能说明，未见定价页、赞助或商业授权信息，付费主体与收入路径无法判断；这是商业证据缺口，不反推需求不存在。</p>
+          <p>公开材料未披露定价页、付费主体或收入路径，开源仓库形态下钱可能来自捐赠、赞助或后续商业版，这是判断而非已验证事实；缺少付费与单位经济证据，但不影响需求成立。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>零 OAuth 读取本地用量、配额数据来源与多平台接口稳定性均无部署文档或可复现实测佐证，交付能否稳定发生、以及读取本地凭据的安全边界尚未核验。</p>
+          <p>产品宣称零 OAuth 读取各平台配额并做离线 token 统计，但公开材料未给出可复现的部署文档、配额数据来源说明或安全边界描述，交付能否稳定发生尚缺公开证据。</p>
         </article>
       </div>
     </details>
@@ -157,7 +163,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-17。未发现仅限该覆盖范围。 · 2026-12-17</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-18。未发现仅限该覆盖范围。 · 2026-12-18</p>
       </div>
     </div>
   </section>
@@ -226,7 +232,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1156 个 →
+        AI + 开发 共 1188 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +324,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3941 个案例 · 178 份生意判断</span>
+    <span>4031 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-18</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

@@ -170,3 +170,50 @@
     a machine-checkable spec bound to code lines, turning architecture-conformance checking from manual
     comparison into an automatable step, suited to teams needing a quick architecture baseline before
     legacy takeover or refactor.'
+- id: req-full-ael-2026-12-18
+  project_slug: ael
+  level: full
+  reviewed_at: '2026-12-18T02:02:07Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决架构漂移难发现的需求：设计文档与代码脱节、逐文件 review 依赖人的记忆，团队扩张或重构时漂移后果是返工与技术债。公开说明给出输入（仓库源码）、动作（生成绑定代码行的规格）与交付（可机器校验的规格文件），属结构推理，校验引擎机制仍待核验。
+    evidence_ids:
+    - ev-678bf2de3020c1f0
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库记录 521 个收藏，说明英文开发者社区已注意到该项目，但收藏属关注度，不能证明目标用户已持续将其留在工作流中。
+    evidence_ids:
+    - ev-678bf2de3020c1f0
+  - gate: model
+    status: insufficient
+    reason: 付费主体、定价与单位经济未公开；从形态推断可能由企业研发团队采购或开源赞助，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-678bf2de3020c1f0
+  - gate: truth
+    status: insufficient
+    reason: 规格生成与机器校验能否稳定检出真实架构漂移、误报如何控制，公开材料缺少可复现实测或部署文档；且现有证据中大量 ael.com 等条目指向无关机构，不能作为产品证据。
+    evidence_ids:
+    - ev-678bf2de3020c1f0
+  next_validation: 追踪 ael.sh 仓库的 README、issue 与 discussion 及公开实测记录，确认规格生成与校验引擎的实际检出效果、误报情况与是否有团队在真实仓库中持续使用。
+  market: ''
+  job: 技术负责人或资深工程师在接手遗留仓库、做架构重构或团队扩张时，把仓库源码交给 ael，生成一份绑定到具体代码行的机器可校验意图与行为规格，用于自动检测代码是否偏离架构。
+  job_en: A tech lead or senior engineer taking over a legacy repo, refactoring architecture, or scaling
+    a team feeds the repository source to ael to generate a machine-checked intent and behavior spec bound
+    to specific code lines, used to automatically detect architecture drift.
+  pain: 公开材料只有产品说明与 521 个收藏，无用户抱怨；结构上推断痛点是设计文档与代码脱节、逐文件 review 靠人记忆架构约束，团队扩张或重构时架构漂移难以及时发现，不解决的后果是返工与隐性技术债。
+  pain_en: Public materials contain only the product description and 521 stars, no user complaints; structurally
+    the pain is that design docs drift from code and file-by-file review relies on human memory of architectural
+    constraints, so drift goes unnoticed during team growth or refactors, causing rework and hidden tech
+    debt.
+  current_alternative: 公开材料未说明用户当前做法；结构上对应人工阅读设计文档、逐文件 code review、架构评审会议，以及依赖 linter 或架构测试等静态规则。
+  current_alternative_en: Public materials do not state current practice; structurally the alternatives
+    are reading design docs, file-by-file code review, architecture review meetings, and static rules
+    such as linters or architecture tests.
+  usage_reason: 推断：相较靠人读文档和逐文件 review 记住架构约束，ael 把意图与行为规格绑定到代码行并机器校验，使架构漂移可被自动检出，减少人工比对文档与代码的步骤；适合接手遗留仓库或团队快速扩张、需要持续守住架构边界的负责人。
+  usage_reason_en: 'Inference: versus relying on humans to read docs and remember constraints during file-by-file
+    review, ael binds intent and behavior specs to code lines and machine-checks them so drift is detected
+    automatically, removing manual doc-versus-code comparison; suited to leads taking over legacy repos
+    or scaling teams who must hold architectural boundaries.'

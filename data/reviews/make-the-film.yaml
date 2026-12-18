@@ -213,3 +213,49 @@
     the skill lets the agent do scene breakdown, visual generation and synced soundtrack in one task,
     removing the steps of moving assets across tools and aligning audio segment by segment; solo creators
     without editing hands would pick it when they need a sound-equipped short film quickly.'
+- id: req-full-make-the-film-2026-12-18
+  project_slug: make-the-film
+  level: full
+  reviewed_at: '2026-12-18T02:05:44Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决独立创作者从开放简报产出带同步音画短片的需求，痛点在于多工具切换与手动音画对齐；公开仓库说明代理可拆解场景并生成同步画面与音轨，交付闭环可确定，属工作流结构推理。
+    evidence_ids:
+    - ev-062e0b4e52f13703
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从796升至910，说明社区关注度上升，但星标只反映关注，缺少用户反馈、issue讨论或案例证明目标创作者持续使用。
+    evidence_ids:
+    - ev-062e0b4e52f13703
+    - ev-ca3aecf6ea9db543
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费方或收费方式；作为开源技能，钱可能来自创作者自付工具费或团队采购，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-062e0b4e52f13703
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明输出时长、质量稳定性及人工与安全边界，交付能否稳定发生缺少可复现证据。
+    evidence_ids:
+    - ev-062e0b4e52f13703
+  next_validation: 追踪该仓库的 issue、discussion 与 README 更新，收集用户实际产出的短片样例、输出时长与质量反馈，确认谁在何种场景使用。
+  market: ''
+  job: 独立创作者或小团队在编码代理中加载该技能后，输入一份开放简报，让代理拆解场景、生成画面与同步音轨，交付一段带声音的短片或动态画面。
+  job_en: An independent creator or small team loads the skill into a coding agent, supplies an open brief,
+    and has the agent break down scenes, generate visuals and synced audio, and deliver a short film or
+    motion piece with sound.
+  pain: 公开材料只说明产品能力，未直接记录用户痛点；从工作流结构推断，短片制作需要画面、音轨、剪辑与同步多环节协作，独立创作者常需在多个工具间切换并手动对齐音画，不采用则要承担这些协调成本。
+  pain_en: Public materials describe product capability rather than user pain; inferred from workflow
+    structure, short-film production requires coordinating visuals, audio, editing and sync across tools,
+    so independent creators face manual alignment and tool-switching costs if they do not adopt it.
+  current_alternative: 公开材料未说明用户当前做法；结构上可推断为分别使用视频生成、音频生成与剪辑软件，再手动拼接与对齐音画。
+  current_alternative_en: Public materials do not state current user practice; structurally inferred as
+    using separate video generation, audio generation and editing tools, then manually assembling and
+    syncing picture and sound.
+  usage_reason: 推断：相较分别使用多个工具再手动对齐，该技能让编码代理从一份简报直接拆解场景并生成同步音画，减少跨工具切换与手动同步这一步负担，因此需要快速产出带声音短片的独立创作者可能选择它。
+  usage_reason_en: 'Inference: compared with using separate tools and manually syncing, the skill lets
+    a coding agent break down scenes from one brief and generate synced picture and sound, removing tool-switching
+    and manual sync steps, so independent creators needing quick sound-equipped shorts may choose it.'

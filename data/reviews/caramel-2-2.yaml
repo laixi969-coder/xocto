@@ -40,3 +40,47 @@
   usage_reason_en: 'Inference: compared with hiring voice actors, Caramel-2 generates near-human audio
     directly from scripts, skipping scheduling and recording; compared with commercial synthesis, being
     free and open source lowers the trial barrier, so budget-limited content teams would try it first.'
+- id: req-full-caramel-2-2-2026-12-18
+  project_slug: caramel-2-2
+  level: full
+  reviewed_at: '2026-12-18T02:03:13Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决把文字脚本转为接近真人语音的需求：真人配音排期长成本高、传统合成机械感强。公开产品页说明这是免费开源、听感接近真人的语音模型，输入脚本输出音频的交付路径清晰；此为工作流结构推理，尚无用户抱怨或采用数据。
+    evidence_ids:
+    - ev-895e74bafec7c9ed
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 公开资料 产品页一句描述，缺少用户评价、下载量、使用数据或社区讨论，无法判断内容团队是否实际采用或持续使用。
+    evidence_ids:
+    - ev-895e74bafec7c9ed
+  - gate: model
+    status: insufficient
+    reason: 免费开源模型本身无直接收入路径，公开材料未说明商业方、托管服务或企业授权；钱可能来自托管 API 或支持服务，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-895e74bafec7c9ed
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明许可条款、语言支持、音色授权与滥用限制，也缺少可复现实测音频，交付确定性与合规边界尚未核验。
+    evidence_ids:
+    - ev-895e74bafec7c9ed
+  next_validation: 收集 Caramel-2 的官方仓库或模型卡，确认许可条款、语言支持与可复现实测音频。
+  market: ''
+  job: 内容团队或开发者在制作配音、有声内容或语音交互时，把文字脚本输入语音模型，生成接近真人听感的语音音频。
+  job_en: Content teams or developers producing voiceovers, audio content or voice interactions feed text
+    scripts into a voice model to generate near-human-sounding speech audio.
+  pain: 公开材料只有一句产品描述，未记录用户抱怨；结构推理上，真人配音排期长、成本高，传统合成语音机械感强导致成品需返工，是配音任务中的常见负担。
+  pain_en: Public materials contain only a one-line product description with no user complaints; by structural
+    inference, human voiceover involves long scheduling and high cost, while traditional synthetic speech
+    sounds mechanical and forces rework.
+  current_alternative: 公开材料未说明现有做法；结构推理上，常见替代是聘请配音演员录制，或使用按量付费的商业语音合成服务。
+  current_alternative_en: Public materials do not state current practice; by structural inference, common
+    alternatives are hiring voice actors to record or using pay-per-use commercial speech-synthesis services.
+  usage_reason: 推断：相较聘请配音演员，模型可直接从脚本生成接近真人的音频，省去排期与录制环节；相较商业合成服务，免费开源降低试用门槛，因此预算有限、需要快速试听脚本效果的内容团队会先试用。
+  usage_reason_en: 'Inference: compared with hiring voice actors, the model generates near-human audio
+    directly from scripts, skipping scheduling and recording; compared with commercial synthesis, being
+    free and open source lowers the trial barrier, so budget-limited content teams wanting quick script
+    previews would try it first.'

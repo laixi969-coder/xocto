@@ -40,3 +40,50 @@
   usage_reason_en: 'Inference: opening huge files directly skips splitting and command-line searching,
     so developers handling log or knowledge-base exports may choose it; however, the AI role and deliverable
     details are unstated.'
+- id: req-full-mardo-2026-12-18
+  project_slug: mardo
+  level: full
+  reviewed_at: '2026-12-18T02:05:39Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是打开并浏览数十 GB Markdown 文件以定位内容的需求，痛点在于常规编辑器加载即卡死、只能退回命令行分段检索；按工作流结构推理，直接呈现文档视图可省去切分步骤，交付物明确为可打开的文档视图，故价值结构成立，但属推理而非用户采用证据。
+    evidence_ids:
+    - ev-c7d804f2c686fd60
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料仅有官网一句性能声明，没有社区讨论、用户反馈或采用记录，无法判断开发者是否真的在超大 Markdown 场景下形成使用共识；中文生态检索亦未发现相关讨论。
+    evidence_ids:
+    - ev-c7d804f2c686fd60
+    - ev-abc36ea79ade1b9e
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、付费方或收费方式；按产品形态推断买方可能是处理大文件的开发者个人或团队，但这是判断而非已验证事实，公开材料中也没有采购或付费路径。
+    evidence_ids:
+    - ev-c7d804f2c686fd60
+  - gate: truth
+    status: insufficient
+    reason: “50 GB 文件 200 毫秒内打开”仅为官网声明，缺少基准说明、可复现实测或部署文档，无法核对承诺能否确定性交付；材料也未说明 AI 是否参与及人工边界。
+    evidence_ids:
+    - ev-c7d804f2c686fd60
+  next_validation: 追踪 mardo 官网是否发布性能基准说明或可复现实测（含测试文件构造方式与硬件环境），并查看其定价页与客户案例是否上线。
+  market: ''
+  job: 开发者在排查日志导出、知识库导出或大型文档仓库时，需要打开数十 GB 的 Markdown 文件并快速定位其中某段内容，以完成检索与核对。
+  job_en: Developers investigating log exports, knowledge-base dumps, or large documentation repositories
+    need to open tens-of-gigabytes Markdown files and quickly locate a specific passage to complete search
+    and verification.
+  pain: 公开材料只给出“50 GB Markdown 文件 200 毫秒内打开”的产品声明，未提供用户抱怨或案例；按工作流结构推断，常规编辑器加载此类文件会卡死或崩溃，用户只能退回到命令行分段检索，定位过程被拆成多步。
+  pain_en: Public material only states the product claim of opening a 50 GB Markdown file in under 200
+    ms, with no user complaints or cases; by workflow inference, conventional editors stall or crash on
+    such files, forcing users back to chunked command-line searching and splitting the locating task into
+    multiple steps.
+  current_alternative: 用 grep、less、head/tail 等命令行工具分段查看，或先把文件切分、抽样后再用编辑器打开。
+  current_alternative_en: Using command-line tools such as grep, less, head/tail to view in chunks, or
+    splitting and sampling the file before opening it in an editor.
+  usage_reason: 推断：相较先切分再用编辑器打开，产品直接以文档视图呈现超大文件，省去切分与命令行来回切换这一步，因此处理日志或知识库导出的开发者在需要整体浏览而非仅关键字命中时会选择它；该动机尚无用户反馈佐证。
+  usage_reason_en: 'Inference: compared with splitting the file before opening it in an editor, the product
+    renders the huge file directly as a document view, removing the splitting and command-line switching
+    step, so developers handling log or knowledge-base exports would choose it when they need to browse
+    the whole file rather than only keyword hits; this motive has no user feedback backing yet.'

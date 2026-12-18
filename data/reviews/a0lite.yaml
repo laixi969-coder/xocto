@@ -121,3 +121,44 @@
   usage_reason_en: 'Inference: if the lightweight agent completes a defined task with fewer dependencies
     and produces reviewable output, developers may choose it under resource constraints or to reduce setup;
     current material does not show a task loop, so the reason for choosing it cannot be confirmed.'
+- id: req-full-a0lite-2026-12-18
+  project_slug: a0lite
+  level: full
+  reviewed_at: '2026-12-18T02:02:04Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 材料只称其为高效 AI 代理，未说明具体任务、输入、动作和交付，无法还原旧工作流与不解决的后果，连需求和痛点都写不出来。
+    evidence_ids:
+    - ev-20a1636001821e52
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集仓库 README 中的具体任务示例、运行依赖和可复现输出。
+  market: ''
+  job: 开发者希望在本地或受限环境中运行轻量 AI 代理，处理代码或开发任务并取得可核对结果；公开材料未说明它接收什么材料、执行哪些动作、交付什么。
+  job_en: Developers want to run a lightweight AI agent locally or in constrained environments to handle
+    code or development tasks and obtain checkable results; the public material does not state what inputs
+    it takes, what actions it performs or what it delivers.
+  pain: 公开材料只称其为“最高效的 AI 代理”，未说明具体痛点或失败场景；通用代理依赖较多组件或资源只是推测，缺少用户抱怨或工作流证据。
+  pain_en: The public material only calls it 'the most efficient AI agent' and identifies no specific
+    pain point or failure scenario; the idea that general agents need many components or resources is
+    speculation, lacking user complaints or workflow evidence.
+  current_alternative: 使用通用代理框架、脚本或手工执行开发任务。
+  current_alternative_en: Using general agent frameworks, scripts or manual execution for development
+    tasks.
+  usage_reason: 推断：若轻量代理能在较少依赖下完成明确任务并给出可复核输出，开发者会在资源受限或希望减少配置时选择它；当前材料未证明任务闭环。
+  usage_reason_en: 'Inference: if the lightweight agent completes a defined task with fewer dependencies
+    and produces reviewable output, developers may choose it under resource constraints or to reduce setup;
+    current material does not show a task loop.'

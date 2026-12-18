@@ -82,21 +82,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-17</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-18</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未记录现有替代方式；按任务结构推断，可能为人工排查日志或使用需上传数据的云端安全分析工具。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未记录安全运维人员当前如何绕过该问题；候选摘要未提及人工排查日志或云端分析工具等旧做法。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>解决问题，但需求刚性不足</strong>
         <p>趋势是安全监控开始把 AI 调查放到本地数据旁，减少告警外传；切入可从中小团队的安全值守或托管安全服务商入手，按调查次数或值守结果收费，但需先核验其调查闭环。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：若本地 AI 调查员能直接在监控数据旁生成可复核的初步研判，可减少人工翻查日志和上传敏感数据的步骤，适合不愿外传数据的安全团队；但输入格式、调查动作与交付均未核验。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集 Superfluid Defence 官网或仓库 README、部署文档与 issue 讨论，核验本地 AI 调查员的输入格式、调查动作、输出研判与人工确认流程。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：若本地 AI 调查员能直接读取监控数据并给出可复核的初步研判，可减少人工翻查日志和上传敏感数据的步骤，适合不愿外传数据的安全团队；但输入格式、调查动作与交付结果均未核验。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集 Superfluid Defence 官网或仓库 README、部署文档与 issue 讨论，核验本地 AI 调查员的输入格式、调查动作、输出研判及人工确认流程。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>安全运维人员在收到告警后，需要处理日志与监控数据，完成初步研判并决定是否升级处置。</p>
-      <p>公开材料未提供任何用户痛点证据；仅从任务结构推断，告警初筛需人工翻查日志，且将敏感数据交给外部 AI 服务存在外传顾虑。</p>
+      <p>安全运维人员在收到告警后，打开 Superfluid Defence，让本地运行的 AI 调查员读取监控数据与日志，完成初步研判并决定是否升级处置。</p>
+      <p>公开材料未提供任何用户痛点证据；候选摘要仅描述产品能力，未说明告警排查中具体哪一步难受、不采用会有什么后果。</p>
       <strong>值得拆解</strong>
     </details>
 
@@ -104,8 +104,8 @@
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">公开事实</span><p>安全运维人员在收到告警后打开 Superfluid Defence，由本地运行的 AI 调查员读取监控数据并给出初步研判；具体输入格式、调查动作与最终交付仍待核验。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：若本地 AI 调查员能直接在监控数据旁生成可复核的初步研判，可减少人工翻查日志和上传敏感数据的步骤，适合不愿外传数据的安全团队；但输入格式、调查动作与交付均未核验。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集 Superfluid Defence 官网或仓库 README、部署文档与 issue 讨论，核验本地 AI 调查员的输入格式、调查动作、输出研判与人工确认流程。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：若本地 AI 调查员能直接读取监控数据并给出可复核的初步研判，可减少人工翻查日志和上传敏感数据的步骤，适合不愿外传数据的安全团队；但输入格式、调查动作与交付结果均未核验。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集 Superfluid Defence 官网或仓库 README、部署文档与 issue 讨论，核验本地 AI 调查员的输入格式、调查动作、输出研判及人工确认流程。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -157,7 +157,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-17。未发现仅限该覆盖范围。 · 2026-12-17</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-18。未发现仅限该覆盖范围。 · 2026-12-18</p>
       </div>
     </div>
   </section>
@@ -183,11 +183,6 @@
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://github.com/basecompute/sfd" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">github.com</span>
-        <span class="row-desc">开源信息 · 安全运维人员在收到告警后打开 Superfluid Defence，由本地运行的 AI 调查员读取监控数据并给出初步研判；具体输入格式、调查动作与最终交付仍待核验。</span>
-        <span class="row-tail">2026-12-15</span>
-      </div></a></li>
       <li><a href="https://en.wikipedia.org/wiki/Superfluidity" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">en.wikipedia.org</span>
         <span class="row-desc">用户痛点</span>
@@ -202,6 +197,11 @@
         <span class="row-name">superfluid.org</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://github.com/basecompute/sfd" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">github.com</span>
+        <span class="row-desc">开源信息 · 安全运维人员在收到告警后打开 Superfluid Defence，由本地运行的 AI 调查员读取监控数据并给出初步研判；具体输入格式、调查动作与最终交付仍待核验。</span>
+        <span class="row-tail">2026-12-15</span>
       </div></a></li>
     </ul>
   </section>
@@ -241,7 +241,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1156 个 →
+        AI + 开发 共 1188 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -333,7 +333,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3941 个案例 · 178 份生意判断</span>
+    <span>4031 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-18</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

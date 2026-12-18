@@ -123,3 +123,45 @@
   usage_reason_en: 'Inference: compared with cloud transcription, Minute generates minutes locally with
     an LLM, reducing the compliance concern of sending recordings out and saving time spent writing from
     scratch; this appeals to teams that cannot hand meeting content to external services.'
+- id: req-full-minute-2026-12-18
+  project_slug: minute
+  level: full
+  reviewed_at: '2026-12-18T02:06:06Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 候选摘要描述了会后整理录音生成纪要的任务，但所引证据均为 minute 词典释义或 AI 通识介绍，未提供任何用户痛点、旧替代行为或采用证据，无法判断需求强度。
+    evidence_ids:
+    - ev-44bde5109ac18388
+    - ev-9f5d2ec84f4aad0b
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Minute 官网或仓库的 README、部署文档与定价页，确认其输入格式、本地模型运行方式、纪要交付结构与付费路径。
+  market: ''
+  job: 会议组织者在会后拿到会议录音或手写笔记，需要整理成可分发、可复核的会议纪要。
+  job_en: A meeting organizer takes the meeting recording or handwritten notes after a meeting and turns
+    them into distributable, reviewable minutes.
+  pain: 公开材料没有提供任何用户痛点证据：现有证据只解释 minute 一词的词典含义，或泛泛介绍 AI，未说明会后整理纪要耗时、录音外传顾虑或人工复核负担。
+  pain_en: 'No public evidence of user pain is provided: the evidence only defines the word ''minute''
+    or describes AI in general, and does not document time spent writing minutes, data-leak concerns,
+    or manual review burden.'
+  current_alternative: 公开材料未记录会议组织者当前如何整理纪要，既没有人工听录音、手写记录的证据，也没有云端转写或纪要工具的使用证据。
+  current_alternative_en: 'The public material does not record how organizers currently produce minutes:
+    there is no evidence of manual listening, handwritten notes, or use of cloud transcription or summarization
+    tools.'
+  usage_reason: 推断：若产品确实能在本地用大模型生成纪要，用户可能因避免录音外传而选择它；但公开材料未说明输入格式、纪要结构或交付方式，无法确认这一选择理由。
+  usage_reason_en: 'Inference: if the product truly generates minutes locally with an LLM, users might
+    choose it to avoid sending recordings out; however, the public material does not specify input format,
+    minutes structure, or delivery, so this reason cannot be confirmed.'

@@ -40,3 +40,47 @@
   usage_reason_en: 'Inference: compared with running coding agents one by one manually, Takt schedules
     agent tasks to reduce local resource contention, letting developers advance more coding tasks in parallel
     on one computer; it suits developers handling multiple code tasks at once.'
+- id: req-full-takt-2026-12-18
+  project_slug: takt
+  level: full
+  reviewed_at: '2026-12-18T02:08:25Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决本地多编码代理并行时的资源争抢与卡顿，但公开证据只有 Takt 仓库智能平台、takt time 词条和一条无结果的搜索查询，均与编码代理调度无关，无法还原任务、痛点或交付闭环。
+    evidence_ids:
+    - ev-f9f4d3695cd79d1b
+    - ev-8c5a0aef8fd05eaa
+    - ev-613475c07d8a380d
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Takt 编码代理调度产品的官方仓库 README、发布说明或 issue/discussion，核验其调度动作、输入材料与多代理并行时的资源占用实测结果。
+  market: ''
+  job: 开发者在本机同时运行多个编码代理时，需要调度这些代理任务，以便在不拖慢电脑的前提下完成更多编码工作。
+  job_en: Developers running multiple coding agents locally need to schedule those agent tasks so they
+    can complete more coding work without slowing down the computer.
+  pain: 公开材料没有提供任何用户抱怨、使用记录或案例来证明多代理并行确实造成卡顿或任务互相拖慢；现有证据只描述了产品想解决的问题，没有证明该痛点真实发生。
+  pain_en: The public materials contain no user complaints, usage records, or cases showing that parallel
+    agents actually cause slowdowns or tasks slowing each other; the evidence only states the problem
+    the product intends to solve, not that the pain occurs.
+  current_alternative: 公开材料未记录开发者当前如何绕过该问题，例如手动减少并行数量、逐个运行或使用通用任务队列，均无证据支持。
+  current_alternative_en: The public materials do not record how developers currently work around the
+    issue, such as manually reducing parallelism, running agents one by one, or using generic task queues;
+    none of these is evidenced.
+  usage_reason: 推断：若 Takt 能调度本地编码代理任务以减少资源争抢，同时处理多个代码任务的开发者可能选择它；但公开材料未说明其调度动作、输入材料或交付结果，选择理由无法核对。
+  usage_reason_en: 'Inference: if Takt can schedule local coding-agent tasks to reduce resource contention,
+    developers handling several code tasks at once might choose it; however, the public materials do not
+    describe its scheduling actions, inputs, or delivered results, so the reason for choosing it cannot
+    be checked.'

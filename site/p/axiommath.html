@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#f3f4f7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0f1520" media="(prefers-color-scheme: dark)">
 <title>Axiom Math · x-octo</title>
-<meta name="description" content="密码库维护者在发布 TLS 实现前，把协议规范交给 Axiom Math 的形式化流程，产出可机器检查的 Lean 证明，确认客户端行为符合规范；AI 具体承担哪一步、人工如何复核，材料未说明。">
+<meta name="description" content="密码库维护者在发布 TLS 实现前，需要把协议规范写成可机器检查的证明，确认客户端行为符合规范。Axiom Math 的研究称，其与 OpenSSL Foundation 一起对 OpenSSL 的 TLS 1.3 客户端做了形式化验证；具体由 AI 承担哪些步骤、交付物如何被维护者复核，候选材料未…">
 <link rel="canonical" href="https://xocto.vercel.app/p/axiommath.html"><link rel="alternate" hreflang="zh-Hans" href="https://xocto.vercel.app/p/axiommath.html">
 <link rel="alternate" hreflang="en" href="https://xocto.vercel.app/en/p/axiommath.html">
 <link rel="alternate" hreflang="x-default" href="https://xocto.vercel.app/p/axiommath.html">
@@ -14,13 +14,13 @@
 <meta property="og:site_name" content="x-octo">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:title" content="Axiom Math · x-octo">
-<meta property="og:description" content="密码库维护者在发布 TLS 实现前，把协议规范交给 Axiom Math 的形式化流程，产出可机器检查的 Lean 证明，确认客户端行为符合规范；AI 具体承担哪一步、人工如何复核，材料未说明。">
+<meta property="og:description" content="密码库维护者在发布 TLS 实现前，需要把协议规范写成可机器检查的证明，确认客户端行为符合规范。Axiom Math 的研究称，其与 OpenSSL Foundation 一起对 OpenSSL 的 TLS 1.3 客户端做了形式化验证；具体由 AI 承担哪些步骤、交付物如何被维护者复核，候选材料未…">
 <meta property="og:url" content="https://xocto.vercel.app/p/axiommath.html"><meta property="og:image" content="https://xocto.vercel.app/logo/logo-on-light.png">
 <meta property="og:image:alt" content="x-octo · AI 应用的生意判断">
 <meta name="twitter:card" content="summary">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="icon" type="image/png" href="../logo/mark-on-light.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@id": "https://xocto.vercel.app/p/axiommath.html#webpage", "@type": "WebPage", "description": "\u5bc6\u7801\u5e93\u7ef4\u62a4\u8005\u5728\u53d1\u5e03 TLS \u5b9e\u73b0\u524d\uff0c\u628a\u534f\u8bae\u89c4\u8303\u4ea4\u7ed9 Axiom Math \u7684\u5f62\u5f0f\u5316\u6d41\u7a0b\uff0c\u4ea7\u51fa\u53ef\u673a\u5668\u68c0\u67e5\u7684 Lean \u8bc1\u660e\uff0c\u786e\u8ba4\u5ba2\u6237\u7aef\u884c\u4e3a\u7b26\u5408\u89c4\u8303\uff1bAI \u5177\u4f53\u627f\u62c5\u54ea\u4e00\u6b65\u3001\u4eba\u5de5\u5982\u4f55\u590d\u6838\uff0c\u6750\u6599\u672a\u8bf4\u660e\u3002", "inLanguage": "zh-CN", "isPartOf": {"@id": "https://xocto.vercel.app/#website"}, "name": "Axiom Math", "url": "https://xocto.vercel.app/p/axiommath.html"}, {"@id": "https://xocto.vercel.app/p/axiommath.html#software", "@type": "SoftwareApplication", "applicationCategory": "AI + \u5f00\u53d1", "dateModified": "2026-12-18", "datePublished": "2026-11-06", "description": "\u5bc6\u7801\u5e93\u7ef4\u62a4\u8005\u5728\u53d1\u5e03 TLS \u5b9e\u73b0\u524d\uff0c\u628a\u534f\u8bae\u89c4\u8303\u4ea4\u7ed9 Axiom Math \u7684\u5f62\u5f0f\u5316\u6d41\u7a0b\uff0c\u4ea7\u51fa\u53ef\u673a\u5668\u68c0\u67e5\u7684 Lean \u8bc1\u660e\uff0c\u786e\u8ba4\u5ba2\u6237\u7aef\u884c\u4e3a\u7b26\u5408\u89c4\u8303\uff1bAI \u5177\u4f53\u627f\u62c5\u54ea\u4e00\u6b65\u3001\u4eba\u5de5\u5982\u4f55\u590d\u6838\uff0c\u6750\u6599\u672a\u8bf4\u660e\u3002", "inLanguage": "zh-CN", "mainEntityOfPage": {"@id": "https://xocto.vercel.app/p/axiommath.html#webpage"}, "name": "Axiom Math", "url": "https://xocto.vercel.app/p/axiommath.html"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://xocto.vercel.app/", "name": "\u4eca\u65e5\u673a\u4f1a", "position": 1}, {"@type": "ListItem", "item": "https://xocto.vercel.app/products.html", "name": "\u673a\u4f1a\u5e93", "position": 2}, {"@type": "ListItem", "item": "https://xocto.vercel.app/p/axiommath.html", "name": "Axiom Math", "position": 3}]}]}</script><link rel="stylesheet" href="../style.css?v=5474137fbb55">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@id": "https://xocto.vercel.app/p/axiommath.html#webpage", "@type": "WebPage", "description": "\u5bc6\u7801\u5e93\u7ef4\u62a4\u8005\u5728\u53d1\u5e03 TLS \u5b9e\u73b0\u524d\uff0c\u9700\u8981\u628a\u534f\u8bae\u89c4\u8303\u5199\u6210\u53ef\u673a\u5668\u68c0\u67e5\u7684\u8bc1\u660e\uff0c\u786e\u8ba4\u5ba2\u6237\u7aef\u884c\u4e3a\u7b26\u5408\u89c4\u8303\u3002Axiom Math \u7684\u7814\u7a76\u79f0\uff0c\u5176\u4e0e OpenSSL Foundation \u4e00\u8d77\u5bf9 OpenSSL \u7684 TLS 1.3 \u5ba2\u6237\u7aef\u505a\u4e86\u5f62\u5f0f\u5316\u9a8c\u8bc1\uff1b\u5177\u4f53\u7531 AI \u627f\u62c5\u54ea\u4e9b\u6b65\u9aa4\u3001\u4ea4\u4ed8\u7269\u5982\u4f55\u88ab\u7ef4\u62a4\u8005\u590d\u6838\uff0c\u5019\u9009\u6750\u6599\u672a\u2026", "inLanguage": "zh-CN", "isPartOf": {"@id": "https://xocto.vercel.app/#website"}, "name": "Axiom Math", "url": "https://xocto.vercel.app/p/axiommath.html"}, {"@id": "https://xocto.vercel.app/p/axiommath.html#software", "@type": "SoftwareApplication", "applicationCategory": "AI + \u5f00\u53d1", "dateModified": "2026-12-18", "datePublished": "2026-11-06", "description": "\u5bc6\u7801\u5e93\u7ef4\u62a4\u8005\u5728\u53d1\u5e03 TLS \u5b9e\u73b0\u524d\uff0c\u9700\u8981\u628a\u534f\u8bae\u89c4\u8303\u5199\u6210\u53ef\u673a\u5668\u68c0\u67e5\u7684\u8bc1\u660e\uff0c\u786e\u8ba4\u5ba2\u6237\u7aef\u884c\u4e3a\u7b26\u5408\u89c4\u8303\u3002Axiom Math \u7684\u7814\u7a76\u79f0\uff0c\u5176\u4e0e OpenSSL Foundation \u4e00\u8d77\u5bf9 OpenSSL \u7684 TLS 1.3 \u5ba2\u6237\u7aef\u505a\u4e86\u5f62\u5f0f\u5316\u9a8c\u8bc1\uff1b\u5177\u4f53\u7531 AI \u627f\u62c5\u54ea\u4e9b\u6b65\u9aa4\u3001\u4ea4\u4ed8\u7269\u5982\u4f55\u88ab\u7ef4\u62a4\u8005\u590d\u6838\uff0c\u5019\u9009\u6750\u6599\u672a\u8bf4\u660e\u3002", "inLanguage": "zh-CN", "mainEntityOfPage": {"@id": "https://xocto.vercel.app/p/axiommath.html#webpage"}, "name": "Axiom Math", "url": "https://xocto.vercel.app/p/axiommath.html"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://xocto.vercel.app/", "name": "\u4eca\u65e5\u673a\u4f1a", "position": 1}, {"@type": "ListItem", "item": "https://xocto.vercel.app/products.html", "name": "\u673a\u4f1a\u5e93", "position": 2}, {"@type": "ListItem", "item": "https://xocto.vercel.app/p/axiommath.html", "name": "Axiom Math", "position": 3}]}]}</script><link rel="stylesheet" href="../style.css?v=5474137fbb55">
 <link rel="stylesheet" href="../funding.css?v=5474137fbb55">
 <script>
   (function () {
@@ -66,7 +66,7 @@
       <div class="product-title-row">
         <h1>Axiom Math</h1>
       </div>
-      <p class="product-lede">密码库维护者在发布 TLS 实现前，把协议规范交给 Axiom Math 的形式化流程，产出可机器检查的 Lean 证明，确认客户端行为符合规范；AI 具体承担哪一步、人工如何复核，材料未说明。</p>
+      <p class="product-lede">密码库维护者在发布 TLS 实现前，需要把协议规范写成可机器检查的证明，确认客户端行为符合规范。Axiom Math 的研究称，其与 OpenSSL Foundation 一起对 OpenSSL 的 TLS 1.3 客户端做了形式化验证；具体由 AI 承担哪些步骤、交付物如何被维护者复核，候选材料未说明。</p>
       <div class="meta product-meta">
 <span class="tag sig">收费待核实</span>        <span class="tag">早期</span>
 <span class="tag">新应用 / 服务</span><span class="tag">AI + 开发</span>      </div>
@@ -82,59 +82,71 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-17</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 工作流推理 · 2026-12-18</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开证据未记录任何现有替代方式；人工编写 Lean/Coq 证明或依赖测试与代码审查均属推断，无引用支撑。</dd></div>
+      <div><dt>替代了什么</dt><dd>维护者依靠人工代码审查、测试套件和少量专家手工形式化证明来确认实现符合规范。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
-      <div><dt>xOcto 的判断</dt><dd><strong>解决问题，但需求刚性不足</strong>
-        <p>趋势：形式化验证从学术项目走向密码库等安全关键代码。切入：面向安全审计与合规团队，按被验证的模块或证明交付收费，而非卖通用定理证明工具。</p></dd></div>
-      <div><dt>使用理由</dt><dd>无法说明用户为何选择它：所有证据均指向同名但无关的产品（Minecraft 模组、日志平台、meme 币交易终端），没有 Axiom Math 的产品能力、交付方式或用户反馈可引用。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集 Axiom Math 官网或官方博客关于 TLS/Lean 形式化验证的技术说明与客户案例，确认其产品能力、交付方式与买方。</dd></div>
+      <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
+        <p>趋势：形式化验证正从数学研究走向安全关键软件，AI 参与证明生成可能压低原本依赖专家手工写证明的成本。切入：从密码库、协议实现等有明确规范可对照的环节进入，卖“可机器检查的验证结果”而非通用助手；窗口与定价未披露。</p></dd></div>
+      <div><dt>使用理由</dt><dd>推断：若 Axiom Math 能把规范到可机器检查证明的生成步骤自动化，维护者就不必从零手写证明，可直接复核机器检查结果，因此有明确规范的安全关键项目会在发布前选择它；候选未披露具体流程与定价。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集 Axiom Math 官方研究页面或 OpenSSL Foundation 公告中关于该验证流程、AI 承担步骤与人工复核方式的公开说明。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>密码库维护者在发布 TLS 实现前，需要把协议规范转成可机器检查的 Lean 证明，确认客户端行为符合规范。</p>
-      <p>公开材料未提供任何用户痛点证据；形式化证明需专家手工编写、周期长成本高只是摘要中的任务描述，不是可引用的用户反馈或案例。</p>
-      <strong>值得拆解</strong>
+      <p>密码库维护者在发布 TLS 1.3 客户端实现前，把协议规范转成可机器检查的证明，确认客户端行为符合规范。</p>
+      <p>协议规范与实现之间的偏差通常靠人工审查和测试发现，形式化证明又依赖稀缺专家手工完成，成本高、周期长；不验证的后果是安全缺陷进入发布版本。</p>
+      <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>密码库维护者在发布 TLS 实现前，把协议规范交给 Axiom Math 的形式化流程，产出可机器检查的 Lean 证明，确认客户端行为符合规范；AI 具体承担哪一步、人工如何复核，材料未说明。</p></div>
-        <div><span class="field-k">工作流推理</span><p>无法说明用户为何选择它：所有证据均指向同名但无关的产品（Minecraft 模组、日志平台、meme 币交易终端），没有 Axiom Math 的产品能力、交付方式或用户反馈可引用。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集 Axiom Math 官网或官方博客关于 TLS/Lean 形式化验证的技术说明与客户案例，确认其产品能力、交付方式与买方。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决协议实现是否符合规范的问题，痛点在于形式化证明依赖稀缺专家手工完成，不验证的后果是安全缺陷进入发布版本；这是基于任务与替代方式的结构推理。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：若 Axiom Math 能把规范到可机器检查证明的生成步骤自动化，维护者就不必从零手写证明，可直接复核机器检查结果，因此有明确规范的安全关键项目会在发布前选择它；候选未披露具体流程与定价。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集 Axiom Math 官方研究页面或 OpenSSL Foundation 公告中关于该验证流程、AI 承担步骤与人工复核方式的公开说明。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">价值</span>
-            <strong>存在反证</strong>
+            <strong>已有支持</strong>
           </div>
-          <p>产品主张帮助用户完成：“密码库维护者在发布 TLS 实现前，把协议规范交给 Axiom Math 的形式化流程，产出可机器检查的 Lean 证明，确认客户端行为符合规范；AI 具体承担哪一步、人工如何复核，材料未说明”。具体痛点强度与不采用代价尚未由用户证据核验。</p>
+          <p>它解决协议实现是否符合规范的问题，痛点在于形式化证明依赖稀缺专家手工完成，不验证的后果是安全缺陷进入发布版本；这是基于任务与替代方式的结构推理。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://axiommath.ai/research/verifying-openssl/" target="_blank" rel="noopener">axiommath.ai · 2026-12-17 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>价值闸门未通过，共识闸门未进入。</p>
+          <p>仅有研究发布与社区讨论热度，未见维护者采用、持续使用或客户案例的公开证据，无法判断共识卡在感知、场景还是利益环节。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://axiommath.ai/research/verifying-openssl/" target="_blank" rel="noopener">axiommath.ai · 2026-12-17 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>价值闸门未通过，模式闸门未进入。</p>
+          <p>候选未披露定价、买方或收费方式；推断买方为安全关键软件组织，但这是判断而非已验证事实。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://axiommath.ai/research/verifying-openssl/" target="_blank" rel="noopener">axiommath.ai · 2026-12-17 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>价值闸门未通过，求真闸门未进入。</p>
+          <p>形式化验证结果可机器检查，交付较确定；但 AI 在流程中的角色与人工复核边界未在候选材料中说明。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://axiommath.ai/research/verifying-openssl/" target="_blank" rel="noopener">axiommath.ai · 2026-12-17 ↗</a>
+          </div>
         </article>
       </div>
     </details>
@@ -147,7 +159,7 @@
         <p class="note">市场对照 · 跨国机会</p>
       </div>
     </div>
-    <div class="meta">        <span class="tag">信息安全</span><span class="tag">数学研究</span><span class="tag">密码库维护者在发布 TLS 实现前，需要把协议规范写成可机器检查的证明，确认客户端行为符合规范</span><span class="tag">美国</span><span class="tag sig">跨国机会</span><span class="tag sig">社区热度 11</span>    </div>
+    <div class="meta">        <span class="tag">信息安全</span><span class="tag">数学研究</span><span class="tag">密码库维护者在发布 TLS 实现前，把协议规范写成可机器检查的证明，确认客户端行为符合规范</span><span class="tag sig">跨国机会</span><span class="tag sig">社区热度 11</span>    </div>
     <div class="product-markets">
       <div class="field">
         <span class="field-k">英文生态 · English-language market</span>
@@ -157,7 +169,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-17。未发现仅限该覆盖范围。 · 2026-12-17</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-18。未发现仅限该覆盖范围。 · 2026-12-18</p>
       </div>
     </div>
   </section>
@@ -183,11 +195,6 @@
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://axiommath.ai/research/verifying-openssl/" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">axiommath.ai</span>
-        <span class="row-desc">market_signal</span>
-        <span class="row-tail">2026-12-17</span>
-      </div></a></li>
       <li><a href="https://axiom.trade/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">axiom.trade</span>
         <span class="row-desc">用户痛点</span>
@@ -197,6 +204,16 @@
         <span class="row-name">modrinth.com</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Axiom" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">en.wikipedia.org</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://axiommath.ai/research/verifying-openssl/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">axiommath.ai</span>
+        <span class="row-desc">market_signal</span>
+        <span class="row-tail">2026-12-17</span>
       </div></a></li>
       <li><a href="https://axiom.co/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">axiom.co</span>
@@ -246,7 +263,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1156 个 →
+        AI + 开发 共 1188 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -338,7 +355,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3941 个案例 · 178 份生意判断</span>
+    <span>4031 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-18</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

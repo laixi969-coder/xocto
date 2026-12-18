@@ -82,21 +82,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-17</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-18</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未说明用户目前如何完成这项工作：是手写脚本、在 IDE 里逐次提示代理，还是使用现成的代理编排框架，均无记录。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未说明开发者现在如何完成这件事：可能是手工按顺序提示代理、写一次性脚本、用 CI 或通用编排工具，但没有任何证据确认实际替代对象。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>问题已识别，需求强度未明</strong>
         <p>趋势是编码代理正从自由对话走向被确定性流程约束的节点。切入可放在把某类重复工程任务（如依赖升级、测试补齐）固化成可审计流水线，按仓库或按次交付结果，而不是再做一个通用代理界面。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：若用户已在仓库中反复调用编码代理，确定性 Python 图可减少每次手工重排步骤与结果漂移；但公开材料未给出任何用户选择它的动机或案例，因此该理由仅为结构推断。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪该项目的公开仓库 README、issue 与 discussion，确认是否有开发者在具体仓库中部署该工作流、替代了哪种手工串联代理的做法。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较手工逐次提示代理，确定性 Python 图把步骤顺序和边界写进代码，可减少每次重跑时重新交代顺序的负担；但公开材料未给出用户反馈或案例，无法确认哪类用户会因此选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪该项目的公开仓库 issue、discussion 与 README 部署文档，确认是否有开发者报告在真实仓库中固化代理流程、替代了何种旧做法。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>开发者在已有代码仓库中，需要把编码代理的调用顺序固定下来时使用它：由确定性 Python 掌管流程编排，编码代理作为受约束节点执行具体步骤，产出可重复运行的代理加代码工作流。</p>
-      <p>公开材料只给出产品机制（确定性编排、代理受约束），未说明用户当前在仓库里手动串联代理时具体卡在哪一步、出错频率或不采用的代价；产品能力不能当作痛点证据。</p>
+      <p>开发者在已有代码仓库中，需要把编码代理的调用顺序固定成可重复执行的流程时，打开它：由确定性 Python 掌管编排图，编码代理作为受约束节点执行具体步骤，最终产出可重复运行的代理加代码工作流。</p>
+      <p>公开材料只给出产品形态（确定性编排加受约束代理节点），没有用户抱怨、issue 或案例说明不固定调用顺序会造成什么具体代价、发生多频繁；痛点强度目前只能从工作流结构推断，缺少用户侧证据。</p>
       <strong>值得拆解</strong>
     </details>
 
@@ -104,8 +104,8 @@
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">公开事实</span><p>开发者在已有代码仓库里需要把编码代理的调用顺序固定下来时打开它：由确定性 Python 掌管流程编排，编码代理作为受约束的节点执行具体步骤，最终产出可重复运行的代理加代码工作流。具体交付形态与人工确认环节仍待核验。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：若用户已在仓库中反复调用编码代理，确定性 Python 图可减少每次手工重排步骤与结果漂移；但公开材料未给出任何用户选择它的动机或案例，因此该理由仅为结构推断。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪该项目的公开仓库 README、issue 与 discussion，确认是否有开发者在具体仓库中部署该工作流、替代了哪种手工串联代理的做法。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较手工逐次提示代理，确定性 Python 图把步骤顺序和边界写进代码，可减少每次重跑时重新交代顺序的负担；但公开材料未给出用户反馈或案例，无法确认哪类用户会因此选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪该项目的公开仓库 issue、discussion 与 README 部署文档，确认是否有开发者报告在真实仓库中固化代理流程、替代了何种旧做法。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -114,6 +114,9 @@
             <strong>证据不足</strong>
           </div>
           <p>产品主张帮助用户完成：“开发者在已有代码仓库里需要把编码代理的调用顺序固定下来时打开它：由确定性 Python 掌管流程编排，编码代理作为受约束的节点执行具体步骤，最终产出可重复运行的代理加代码工作流”。具体痛点强度与不采用代价尚未由用户证据核验。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://youtu.be/4k7oZA1oZlw" target="_blank" rel="noopener">youtu.be · 2026-12-04 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-17。未发现仅限该覆盖范围。 · 2026-12-17</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-18。未发现仅限该覆盖范围。 · 2026-12-18</p>
       </div>
     </div>
   </section>
@@ -236,7 +239,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1156 个 →
+        AI + 开发 共 1188 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -328,7 +331,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3941 个案例 · 178 份生意判断</span>
+    <span>4031 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-18</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

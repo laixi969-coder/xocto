@@ -82,21 +82,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-17</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-18</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Spawning a fresh Windows shell process per tool call (cmd/PowerShell child process), plus separate scraping scripts or tools that must be cleaned up manually, and a self-built MCP bridge.</dd></div>
+      <div><dt>What it replaces</dt><dd>The stated alternative is an AI agent spawning a new Windows shell for each tool call; alternatives for web extraction and tool exposure are not described.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>MCP is turning local tools into agent-callable endpoints, but Windows lacks a lightweight standalone bridge. Entry: package common CLI utilities and web scrapers as per-tool-pack MCP endpoints for Windows developers, priced per tool pack rather than per seat, replacing the three-step terminal-plus-script-plus-server flow.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: versus spawning a shell per call, fastsh routes agent commands to one already-running program, removing the per-turn process-startup step; web distillation folds post-fetch cleanup into the same entry point, so Windows developers with long, command-dense agent loops would pick it.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: instead of spawning a shell per call, fastsh lets the agent send commands to one already-running program, removing the per-call shell startup step; Windows agent users with frequent local command calls would choose it for that reason. This causal link is structural reasoning, not user feedback.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>A developer running an AI coding agent on Windows 10/11 hands shell commands and URLs to a single resident Rust executable, receiving command output, distilled web content, and an MCP tool endpoint the agent can call repeatedly.</p>
-      <p>The public repo states the old approach spawns a new Windows shell for every tool call, so multi-turn agent loops pay repeated process-startup cost; the agent also needs web pages distilled into usable input, and Windows lacks a lightweight native resident command runner plus MCP bridge.</p>
+      <p>Developers or operators running AI agents on Windows 10/11 who need the agent to repeatedly execute local shell commands and extract structured web content want those tool calls handled by one already-running local program instead of spawning a new Windows shell per call.</p>
+      <p>The stated pain is the cost of spawning a new Windows shell for every tool call; web distillation and the MCP endpoint address the friction of turning web pages into usable agent input and exposing local capabilities as tools. This is drawn from product description and workflow reasoning, not user complaints or cases.</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -104,7 +104,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>A standalone Rust .exe for Windows 10/11 that runs local commands, extracts structured web content, and exposes an MCP server endpoint for AI agents. Users get instant command output, distilled summaries, and a callable tool interface. Specific interaction flows and delivery details remain to be verified.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: versus spawning a shell per call, fastsh routes agent commands to one already-running program, removing the per-turn process-startup step; web distillation folds post-fetch cleanup into the same entry point, so Windows developers with long, command-dense agent loops would pick it.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: instead of spawning a shell per call, fastsh lets the agent send commands to one already-running program, removing the per-call shell startup step; Windows agent users with frequent local command calls would choose it for that reason. This causal link is structural reasoning, not user feedback.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -121,6 +121,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://github.com/QwinkleTee/fastsh" target="_blank" rel="noopener">fastsh · 2026-12-06 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-17</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-18</p>
       </div>
     </div>
   </section>
@@ -236,7 +239,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1156 in AI + Dev →
+        1188 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -328,7 +331,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>3941 cases · 178 business reads</span>
+    <span>4031 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-18</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

@@ -86,3 +86,52 @@
   usage_reason_en: 'Inference: compared with manual file-by-file edits, Sakana Code completes reading,
     editing, and checking in one command-line invocation, reducing switching and repetition; teams favoring
     an open, extensible core and plugin SDK would choose it when they need custom integrations.'
+- id: req-full-sakanacode-2026-12-18
+  project_slug: sakanacode
+  level: full
+  reviewed_at: '2026-12-18T02:07:31Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者在代码库中完成缺陷修复或功能改动的需求，痛点是多文件定位、修改与验证的手工串联负担；命令行代理把读取、修改与检查串成一次调用，交付边界可确定。此为工作流结构推理，公开材料无用户抱怨或案例。
+    evidence_ids:
+    - ev-e6ed911b39fddd35
+    - ev-bc5d99cc483d6241
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料显示仓库约 246 星、Magnitude 5.4，说明有开发者关注与安装入口；但无用户反馈、issue 讨论或持续使用证据，关注度不能证明采用。
+    evidence_ids:
+    - ev-8152c7591e812c28
+    - ev-df98dd504785ab0b
+  - gate: model
+    status: insufficient
+    reason: 项目为开源仓库，公开材料未披露定价、商业主体或收入来源；可能的付费方是采用插件 SDK 做定制集成的团队或企业，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-14476ee6e98150b1
+    - ev-8261f072072e9e51
+  - gate: truth
+    status: insufficient
+    reason: 公开材料只说明 CLI、Rust 核心与插件 SDK 的存在，未提供可复现的编码任务结果或检查覆盖范围，无法核对代理交付的代码变更能否确定性通过验证。
+    evidence_ids:
+    - ev-b66b8dededa7d38e
+    - ev-f369021fab7d1e8e
+  next_validation: 收集 SakanaAI/SakanaCode 仓库的 issue、discussion 与发布说明，核对编码代理在真实代码库任务中的可复现交付结果与检查覆盖范围。
+  market: ''
+  job: 开发者在代码库中处理缺陷修复或功能改动时，通过命令行调用编码代理读取仓库、修改代码并运行检查，完成一次可提交的代码变更。
+  job_en: Developers handling bug fixes or feature changes in a codebase invoke the coding agent from
+    the command line to read the repository, edit code, and run checks, completing a committable change.
+  pain: 公开材料只说明它是可扩展的开源编码代理，未给出用户抱怨或案例；从工作流结构推断，痛点是多文件定位、修改与验证需手工串联，且现有代理难以嵌入自有工具链。
+  pain_en: Public materials only describe an extensible open-source coding agent with no user complaints
+    or cases; by workflow inference, the pain is that multi-file locating, editing and verification must
+    be chained by hand, and existing agents are hard to embed in a team's own toolchain.
+  current_alternative: 开发者使用现有编码代理或 IDE 助手逐文件修改并手动运行测试，或自行编写脚本串联读取、修改与检查；候选材料未提供与这些替代品的对比数据。
+  current_alternative_en: Developers use existing coding agents or IDE assistants to edit file by file
+    and run tests manually, or write scripts to chain reading, editing and checking; the candidate provides
+    no comparative data against these alternatives.
+  usage_reason: 推断：相较手工逐文件修改或脚本拼接，Sakana Code 以命令行一次调用完成读取、修改与检查，并通过 Rust 核心与插件 SDK 让团队把代理接入自有前端与工具链，减少切换与重复操作；需要定制集成的团队会在这种情况下选择它。
+  usage_reason_en: 'Inference: compared with manual file-by-file edits or script glue, Sakana Code completes
+    reading, editing and checking in one command-line invocation and, via its Rust core and plugin SDKs,
+    lets teams embed the agent in their own frontend and toolchain, reducing switching and repetition;
+    teams needing custom integration would choose it in that situation.'

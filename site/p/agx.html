@@ -82,59 +82,71 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-17</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-18</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未说明开发者目前如何绕过配额或私有接入问题（如自建代理、直接使用 Vertex AI、手动切换账号等），现有证据与该项目无关，无法还原旧流程。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未直接说明旧做法；按产品定位推断，用户此前可能直接消耗 Gemini API 配额、手动在浏览器与终端间切换，或自行搭建公网隧道暴露 MCP 端点。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
-      <div><dt>xOcto 的判断</dt><dd><strong>问题已识别，需求强度未明</strong>
+      <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势：开发者正把 AI agent 部署到私有基础设施（Tailscale、本地 TUI），但各家 agent 框架互不联通、配额碎片化。切入：需要私有 agent 部署的中小企业 IT 团队是首批用户，桥接模式可扩展为统一 agent 网关，按连接数或 agent 调用量收费，壁垒在私有网络集成经验。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：若配额受限与端点暴露确为真实痛点，开发者可能因 agx 把 Web Agent 桥接进既有子代理与私有 MCP 通道、省去自建代理与公网暴露而选择它；但该动机没有任何用户反馈或客户案例支持，仅为结构推测。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 agx 项目自身的公开仓库 README、issue 与 discussion，确认配额桥接机制、私有 MCP 部署方式及是否有开发者报告实际使用场景。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较直接消耗 API 配额或自建公网隧道，agx 把 Web Agent 能力桥接进子代理并通过 Tailscale 私有 HTTPS 提供 MCP，减少配额耗尽后的中断与公网暴露的配置步骤；740 个收藏只说明关注度，不证明持续使用。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪该仓库的 issue、discussion 与 README 部署文档，确认“2x 配额”机制是否可复现、是否有用户报告实际部署场景与上游条款风险。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>开发者在本地或私有网络运行 AI agent 时，需要把 Gemini Web Agent 接入 Antigravity 子代理、Tailscale 私有 HTTPS MCP 通道、Vertex AI SDK 与终端 TUI，以在私有环境中完成 agent 调用与终端驱动任务。</p>
-      <p>项目摘要称开发者受 Gemini API 配额限制且不愿把端点暴露到公网；但现有证据全部指向 AGX Hearing 与 Argan 股票，没有任何与该项目相关的用户抱怨、配额受限记录或私有部署需求材料，痛点强度无法从公开事实确认。</p>
-      <strong>值得拆解</strong>
+      <p>开发者在本地或私有网络中运行 Antigravity/Gemini 子代理时，需要把 Gemini Web Agent 能力接入子代理、通过私有 HTTPS MCP 通道暴露端点，并在终端 TUI 中直接驱动 agent 完成编码任务。</p>
+      <p>公开仓库描述指向两类摩擦：Gemini API 配额受限导致 agent 调用被截断，以及把 MCP 端点暴露到公网带来的安全顾虑；但材料未给出用户抱怨或量化损失，痛点强度属结构推理。</p>
+      <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>开发者在本地或私有网络中运行 AI agent 时，受限于 Gemini API 配额且不愿将端点暴露到公网；agx 把 Gemini Web Agent 的能力桥接到 Antigravity 子代理、Tailscale 私有 HTTPS MCP 通道、Vertex AI SDK 和终端 TUI，让开发者在私有环境中以项目宣称的两倍配额操作 agent 并直接驱动终端，具体配额机制仍待核验。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：若配额受限与端点暴露确为真实痛点，开发者可能因 agx 把 Web Agent 桥接进既有子代理与私有 MCP 通道、省去自建代理与公网暴露而选择它；但该动机没有任何用户反馈或客户案例支持，仅为结构推测。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 agx 项目自身的公开仓库 README、issue 与 discussion，确认配额桥接机制、私有 MCP 部署方式及是否有开发者报告实际使用场景。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决开发者在私有环境运行 Gemini/Antigravity 子代理时配额受限与端点暴露公网的需求；配额截断会中断编码任务，公网暴露有安全代价，产品以桥接子代理、Tailscale 私有 HTTPS MCP 与终端 TUI 形成可确定交付闭环，属工作流结构推理。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较直接消耗 API 配额或自建公网隧道，agx 把 Web Agent 能力桥接进子代理并通过 Tailscale 私有 HTTPS 提供 MCP，减少配额耗尽后的中断与公网暴露的配置步骤；740 个收藏只说明关注度，不证明持续使用。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪该仓库的 issue、discussion 与 README 部署文档，确认“2x 配额”机制是否可复现、是否有用户报告实际部署场景与上游条款风险。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">价值</span>
-            <strong>证据不足</strong>
+            <strong>已有支持</strong>
           </div>
-          <p>产品主张帮助用户完成：“开发者在本地或私有网络中运行 AI agent 时，受限于 Gemini API 配额且不愿将端点暴露到公网；agx 把 Gemini Web Agent 的能力桥接到 Antigravity 子代理”。具体痛点强度与不采用代价尚未由用户证据核验。</p>
+          <p>它解决开发者在私有环境运行 Gemini/Antigravity 子代理时配额受限与端点暴露公网的需求；配额截断会中断编码任务，公网暴露有安全代价，产品以桥接子代理、Tailscale 私有 HTTPS MCP 与终端 TUI 形成可确定交付闭环，属工作流结构推理。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/xsser/agx" target="_blank" rel="noopener">agx · 2026-12-12 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>价值闸门未通过，共识闸门未进入。</p>
+          <p>仓库 740 个收藏说明开发者关注度较高，但公开材料没有 issue、讨论或用户反馈说明谁在何种强场景部署、是否持续使用；关注度不能替代采用证据。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/xsser/agx" target="_blank" rel="noopener">agx · 2026-12-12 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>价值闸门未通过，模式闸门未进入。</p>
+          <p>公开材料未给出定价、付费主体或收入路径；按定位推断可能由个人开发者或团队自用，或依赖上游 Gemini 订阅，但这是判断而非已验证事实，存在依赖上游配额政策的风险。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/xsser/agx" target="_blank" rel="noopener">agx · 2026-12-12 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>价值闸门未通过，求真闸门未进入。</p>
+          <p>“2x 配额”的机制与稳定性缺少可复现公开证据，桥接 Web Agent 可能受上游条款与接口变动影响；Tailscale 私有通道降低暴露风险，但安全与人工边界仍需部署文档或 issue 佐证。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/xsser/agx" target="_blank" rel="noopener">agx · 2026-12-12 ↗</a>
+          </div>
         </article>
       </div>
     </details>
@@ -157,7 +169,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-17。未发现仅限该覆盖范围。 · 2026-12-17</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-18。未发现仅限该覆盖范围。 · 2026-12-18</p>
       </div>
     </div>
   </section>
@@ -256,7 +268,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1156 个 →
+        AI + 开发 共 1188 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -348,7 +360,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3941 个案例 · 178 份生意判断</span>
+    <span>4031 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-18</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

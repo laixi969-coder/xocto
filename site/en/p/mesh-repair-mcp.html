@@ -82,21 +82,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-17</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-18</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Public materials do not describe the current workflow; by inference from the product positioning, the old approach is manual inspection and repair in Blender or relying on slicer built-in repair, which is fragmented and judgment-heavy.</dd></div>
+      <div><dt>What it replaces</dt><dd>Public materials do not describe current practice; structurally it can be inferred as manual inspection and repair via Blender&#39;s 3D-Print Toolbox, MeshLab, Netfabb or slicer built-in repair tools.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>Trend: MCP is breaking 3D toolchains into AI-callable micro-services, removing the need to manually fix topology inside Blender. Entry: target 3D-printing contract manufacturers or CAD QC pipelines; sell per-mesh inspection reports, sidestepping the Blender ecosystem.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: compared with manual inspection in Blender, the MCP server lets an AI agent scan meshes, list issues, and preview fixes with undo, cutting the steps of locating defects and rolling back trial edits; engineers handling incoming STL/OBJ files or pre-print checks would choose it when they need fast confirmation that a mesh is usable.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: compared with manual item-by-item checks in Blender or MeshLab, the MCP server lets an AI agent scan and list all defects at once, preview fixes before applying them and undo edits, cutting the locate-and-rollback steps, so engineers handling batch or unknown-origin STL/OBJ files would choose it before sending to print.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>A 3D modeler or 3D printing engineer preparing Blender, STL, or OBJ meshes for slicing or downstream import must detect non-manifold edges, flipped normals, and intersecting faces, then deliver a clean mesh file.</p>
-      <p>The public description confirms inspection and repair capability but offers no user complaints or failure cases; by workflow inference, topology defects cause slicing failures, wasted prints, or import errors, while manual inspection is slow and error-prone.</p>
+      <p>A 3D printing engineer or modeler, before slicing an STL/OBJ or Blender mesh for printing or importing it into an engine, must scan for non-manifold edges, flipped normals and intersecting faces, then deliver a clean, printable mesh file.</p>
+      <p>Public materials only state that the tool scans and lists topology defects, with no user complaints or failure cases; by workflow inference, defects discovered only at slicing or rendering cause failed prints, rework or unusable models, while manual inspection is slow and error-prone.</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -104,7 +104,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>3D modelers and print engineers inspect STL/OBJ meshes for non-manifold edges, flipped normals, and intersecting faces. This open-source MCP server lets an AI agent scan the mesh, list defects, preview fixes, and undo edits, delivering a clean file.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with manual inspection in Blender, the MCP server lets an AI agent scan meshes, list issues, and preview fixes with undo, cutting the steps of locating defects and rolling back trial edits; engineers handling incoming STL/OBJ files or pre-print checks would choose it when they need fast confirmation that a mesh is usable.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with manual item-by-item checks in Blender or MeshLab, the MCP server lets an AI agent scan and list all defects at once, preview fixes before applying them and undo edits, cutting the locate-and-rollback steps, so engineers handling batch or unknown-origin STL/OBJ files would choose it before sending to print.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -114,6 +114,9 @@
             <strong>Supported</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://github.com/alphadl/mesh-repair-mcp" target="_blank" rel="noopener">mesh-repair-mcp · 2026-11-28 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -121,6 +124,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://github.com/alphadl/mesh-repair-mcp" target="_blank" rel="noopener">mesh-repair-mcp · 2026-11-28 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -135,6 +141,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://github.com/alphadl/mesh-repair-mcp" target="_blank" rel="noopener">mesh-repair-mcp · 2026-11-28 ↗</a>
+          </div>
         </article>
       </div>
     </details>
@@ -157,7 +166,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-17</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-18</p>
       </div>
     </div>
   </section>
@@ -226,7 +235,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Creative">
-        471 in AI + Creative →
+        482 in AI + Creative →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +327,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>3941 cases · 178 business reads</span>
+    <span>4031 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-18</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

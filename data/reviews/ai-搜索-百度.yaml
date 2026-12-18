@@ -1278,3 +1278,46 @@
     on one conversational page, cutting the steps of switching between search results, chat tools and
     creation tools and copying context, so PC users with multi-turn questions would choose it; public
     materials show no retention or payment evidence.'
+- id: req-full-ai-搜索-百度-2026-12-18
+  project_slug: ai-搜索-百度
+  level: full
+  reviewed_at: '2026-12-18T02:02:40Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“把百度搜索改成对话入口，边答问题边往下挖，写作做图也在同一页”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集百度 AI 搜索官方帮助文档或更新日志，确认答案引用来源、错误反馈机制与是否披露会员或企业定价。
+  market: ''
+  job: 普通用户在 PC 端遇到需要多步查证或需要产出的复杂问题时，把百度搜索当作对话入口，边追问边下挖，并在同一页面完成写作、做图或阅读材料，最终拿到可直接使用的答案或初稿。
+  job_en: PC users facing a multi-step question or a deliverable turn Baidu search into a chat entry point,
+    drilling down through follow-ups and finishing writing, image creation or reading on the same page
+    to get a usable answer or draft.
+  pain: 传统关键词搜索只给链接列表，用户要自己点开多篇结果、拼凑信息、再切到别的工具写作或做图，遇到需要连续追问的问题时反复改写关键词，信息整合与产出的负担落在用户身上。
+  pain_en: Keyword search returns a list of links, so users must open several results, stitch information
+    together and switch to other tools to write or draw; for questions needing follow-ups they keep rewriting
+    queries, leaving the integration and production burden on them.
+  current_alternative: 用户目前用百度关键词搜索加人工点开结果，再配合独立写作工具、图片工具或通用聊天机器人分步完成；公开材料未说明这些替代方式的具体使用比例。
+  current_alternative_en: Users currently combine keyword search with manually opening results, then separate
+    writing tools, image tools or general chatbots in steps; public materials do not show how often each
+    alternative is used.
+  usage_reason: 推断：相较关键词搜索后自行拼接链接，产品把问答、追问下挖与写作做图放在同一对话页，省去改写关键词、跨工具搬运上下文和二次整理这几步，因此需要连续追问并当场产出内容的 PC
+    用户会在复杂问题上选择它；公开材料未提供留存或付费证据。
+  usage_reason_en: 'Inference: compared with stitching links after keyword search, the product keeps Q&A,
+    follow-up drilling and writing/image creation on one chat page, removing query rewriting, cross-tool
+    context transfer and re-organizing; PC users who need follow-ups plus immediate output would choose
+    it for complex questions. No public retention or payment evidence is available.'

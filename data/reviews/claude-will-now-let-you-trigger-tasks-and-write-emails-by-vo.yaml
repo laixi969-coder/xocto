@@ -43,3 +43,51 @@
     input step, letting users speak an email or instruction while their hands are busy and confirm Claude''s
     draft afterward; live translation removes the back-and-forth of typing into a translation app sentence
     by sentence, suiting cross-border sales and frontline service staff who need immediate communication.'
+- id: req-full-claude-will-now-let-you-trigger-tasks-and-write-emails-by-vo-2026-12-18
+  project_slug: claude-will-now-let-you-trigger-tasks-and-write-emails-by-vo
+  level: full
+  reviewed_at: '2026-12-18T02:03:25Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决双手被占用时写邮件、下任务，以及跨语言面对面交谈的即时沟通需求；旧做法是手动打字或依赖人工翻译，痛点具体。
+    evidence_ids:
+    - ev-4dff71e897e3c3c2
+    - ev-8913b5f0b4274208
+  - gate: consensus
+    status: insufficient
+    reason: 材料只说明 Claude 具备任务交付与写作能力，没有语音入口的使用量、留存或用户反馈，无法判断用户是否形成持续使用。
+    evidence_ids:
+    - ev-4dff71e897e3c3c2
+    - ev-80cca4058c8af932
+  - gate: model
+    status: insufficient
+    reason: Claude 已有订阅付费路径，但材料未说明语音功能是否单独计价或包含在现有订阅中，付费归属未核验。
+    evidence_ids:
+    - ev-80cca4058c8af932
+    - ev-8913b5f0b4274208
+  - gate: truth
+    status: insufficient
+    reason: 邮件和任务结果需用户确认，人工边界清楚；但语音识别准确率、实时翻译延迟和误触发处理没有公开数据。
+    evidence_ids:
+    - ev-4dff71e897e3c3c2
+  next_validation: 查找 Anthropic 官方发布说明或帮助文档，确认语音功能的可用地区、订阅层级与实时翻译的延迟和准确率说明。
+  market: ''
+  job: 通勤、开车或双手被占用的用户，用语音口述邮件内容或任务指令，由 Claude 起草邮件、触发任务；与说另一种语言的人面对面交谈时，用 Claude 实时翻译对话。
+  job_en: A user commuting, driving, or with hands occupied dictates an email or task by voice so Claude
+    drafts it or triggers the task; when talking face to face with someone speaking another language,
+    the user relies on Claude for live translation.
+  pain: 旧做法要求用户停下手中事务、打开键盘逐字输入邮件或指令；跨语言面对面交谈依赖人工翻译或事后转述，沟通慢且容易遗漏。
+  pain_en: The old way requires users to stop what they are doing and type emails or instructions character
+    by character; cross-language face-to-face talks rely on human interpreters or later retelling, which
+    is slow and lossy.
+  current_alternative: 手动打字写邮件和下达任务；跨语言交谈使用人工翻译、翻译应用逐句输入或事后转述。
+  current_alternative_en: Typing emails and task instructions by hand; for cross-language talks, using
+    human interpreters, typing sentence by sentence into translation apps, or retelling afterward.
+  usage_reason: 推断：相较手动打字，语音口述省去逐字输入这一步，用户可在双手被占用时直接说出邮件或指令，由 Claude 生成草稿后再确认；实时翻译省去逐句输入翻译应用的往返，适合需要即时沟通的跨境销售和一线服务人员。
+  usage_reason_en: 'Inference: compared with typing, voice dictation removes the character-by-character
+    input step, letting users speak an email or instruction while their hands are busy and confirm Claude''s
+    draft afterward; live translation removes the back-and-forth of typing into a translation app sentence
+    by sentence, suiting cross-border sales and frontline service staff who need immediate communication.'

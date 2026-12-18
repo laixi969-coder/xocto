@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-17</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-18</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未直接描述旧做法；从仓库定位推断，替代方式是用户自行编写回测脚本、手动整理多空观点，并在 Alpaca 网页或 API 上单独下单，或直接使用 TradingAgents 等单一代理项目。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料指向的替代方式是个人在笔记本上手动拼回测脚本、分别使用 Vibe-Trading、TradingAgents 或 OpenAI Agents SDK，再手动在 Alpaca 下单；仓库本身也提供从零学习量化交易的路径。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势：散户量化正从手写策略代码转向用自然语言指挥多代理协作，券商 API 把实盘门槛拉低。切入：面向资产 10 万美金以下的散户做&#34;自然语言→多代理投票→Alpaca 执行&#34;的按月订阅或按份决策报告收费，避开机构量化正面竞争。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较手动拼脚本与分散下单，该仓库把多空委员会投票、回测与 Alpaca 模拟/实盘下单放进同一流程并输出决策日志，减少用户在多个工具间搬运数据和手工记录理由的步骤，因此想快速验证策略的个人交易者或学生会在学习或试跑阶段选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪该仓库的 README、issue 与 discussion，确认是否有用户公开报告实际部署、回测结果或替代旧流程的具体场景。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较手动拼接脚本和分散下单，该仓库把多空委员会投票、回测和 Alpaca 模拟/实盘下单串成一条流程并输出交易决策日志，减少脚本与订单之间的手工搬运，同时保留人工确认仓位；因此想快速搭建可复核 AI 交易流程的个人量化者或学生会选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪该 公开代码仓库 仓库的 issue、discussion 与 README 部署文档，确认是否有用户报告实际部署、替代了哪套旧流程，以及回测与实盘下单的可复现结果。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>个人量化交易者或金融专业学生，在笔记本上处理行情与策略想法时，需要把多空观点、回测脚本和 Alpaca 模拟/实盘下单串成一条可复现的决策流程，并留下可回看的交易决策日志。</p>
-      <p>公开材料显示该仓库把 Vibe-Trading、TradingAgents、OpenAI Agents SDK 与 Alpaca 串成一条链路，说明旧做法需要用户自己拼装回测脚本、多空论证与下单接口；不解决的代价是决策依据散落、难以复现和复盘。这是从产品结构推出的痛点，尚无用户抱怨或案例佐证。</p>
+      <p>个人量化交易者或金融专业学生，在笔记本上处理行情与回测脚本、准备 Alpaca 模拟或实盘下单时，需要把多空观点、回测结果和下单动作串成一条可复核的交易决策流程，并保留人工确认最终仓位。</p>
+      <p>公开材料显示旧流程需要手动拼回测脚本、分别接入代理并手动下单；结构推理下，多空判断、回测与下单分散会带来重复搬运、决策依据难追溯和误下单风险，但公开材料没有用户抱怨或损失数据来量化痛点强度。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决个人交易者把多空论证、回测与 Alpaca 下单串成可复现决策日志的需求；痛点在于旧流程需手工拼脚本与分散下单，不解决则决策依据难复盘。此为工作流结构推理，尚无用户抱怨或案例佐证。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较手动拼脚本与分散下单，该仓库把多空委员会投票、回测与 Alpaca 模拟/实盘下单放进同一流程并输出决策日志，减少用户在多个工具间搬运数据和手工记录理由的步骤，因此想快速验证策略的个人交易者或学生会在学习或试跑阶段选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪该仓库的 README、issue 与 discussion，确认是否有用户公开报告实际部署、回测结果或替代旧流程的具体场景。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决个人量化者把多空判断、回测与 Alpaca 下单串成可复核流程的需求，痛点是手动拼脚本、分散下单和决策依据难追溯；公开仓库说明已给出输入、动作与交付闭环，属工作流结构推理，尚无用户抱怨或损失数据量化痛点强度。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较手动拼接脚本和分散下单，该仓库把多空委员会投票、回测和 Alpaca 模拟/实盘下单串成一条流程并输出交易决策日志，减少脚本与订单之间的手工搬运，同时保留人工确认仓位；因此想快速搭建可复核 AI 交易流程的个人量化者或学生会选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪该 公开代码仓库 仓库的 issue、discussion 与 README 部署文档，确认是否有用户报告实际部署、替代了哪套旧流程，以及回测与实盘下单的可复现结果。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,40 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决个人交易者把多空论证、回测与 Alpaca 下单串成可复现决策日志的需求；痛点在于旧流程需手工拼脚本与分散下单，不解决则决策依据难复盘。此为工作流结构推理，尚无用户抱怨或案例佐证。</p>
+          <p>它解决个人量化者把多空判断、回测与 Alpaca 下单串成可复核流程的需求，痛点是手动拼脚本、分散下单和决策依据难追溯；公开仓库说明已给出输入、动作与交付闭环，属工作流结构推理，尚无用户抱怨或损失数据量化痛点强度。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/51bodila/awesome-chatgpt-trading" target="_blank" rel="noopener">awesome-chatgpt-trading · 2026-12-12 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库收藏从 576 增至 1,153，说明社区关注度上升，但收藏与复刻只反映关注，不能证明目标用户持续使用或形成强场景共识；缺少 issue、讨论或用户反馈。</p>
+          <p>仓库收藏从 576 增至 1,166，说明英文开发者社区持续关注；但收藏只反映关注度，公开材料没有 issue、讨论或用户反馈证明目标用户已把它留在交易工作流中，强场景仍待观察。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/51bodila/awesome-chatgpt-trading" target="_blank" rel="noopener">awesome-chatgpt-trading · 2026-12-12 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源仓库无定价页与付费记录，钱可能来自个人自用、课程教学或后续商业封装，属判断而非已验证事实；缺少买方与单位经济的公开证据。</p>
+          <p>这是开源仓库，公开材料未给出定价、付费主体或收入路径；可能的钱来自个人用户为托管服务或模板付费，或交易平台合作，但均为判断而非已验证事实，存在仅靠关注度续命的风险。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/51bodila/awesome-chatgpt-trading" target="_blank" rel="noopener">awesome-chatgpt-trading · 2026-12-12 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库声称支持回测、多空委员会与 Alpaca 模拟/实盘下单，但缺少可复现的部署文档、实测结果与人工确认仓位的安全边界说明，交付确定性尚未核验。</p>
+          <p>仓库声称支持回测、多空委员会和 Alpaca 模拟/实盘下单并保留人工确认，但公开材料没有可复现的回测结果、部署文档或安全边界说明，无法确认交付稳定发生及实盘风险控制是否到位。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/51bodila/awesome-chatgpt-trading" target="_blank" rel="noopener">awesome-chatgpt-trading · 2026-12-12 ↗</a>
+          </div>
         </article>
       </div>
     </details>
@@ -157,7 +169,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-17。未发现仅限该覆盖范围。 · 2026-12-17</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-18。未发现仅限该覆盖范围。 · 2026-12-18</p>
       </div>
     </div>
   </section>
@@ -226,7 +238,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%95%86%E4%B8%9A">
-        AI + 商业 共 717 个 →
+        AI + 商业 共 730 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +330,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3941 个案例 · 178 份生意判断</span>
+    <span>4031 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-18</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

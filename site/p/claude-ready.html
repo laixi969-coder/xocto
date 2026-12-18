@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-17</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-18</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>工程师目前通常手写 CLAUDE.md 与 .claude 规则文件，或从其他仓库复制模板再逐项改写，权限与钩子多靠默认设置或事后补加。</dd></div>
+      <div><dt>替代了什么</dt><dd>当前替代是工程师在仓库里手工编写或从模板复制 CLAUDE.md、settings 权限配置与 hook 脚本，或干脆不配置、依赖代理默认行为；公开材料未说明这些替代方式的实际使用比例。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势：AI 编码代理正从能用进入需治理阶段，团队需要标准化约束层。切入：面向中型工程团队，把代理配置审计与权限治理打包成 CI 检查项，按仓库或按次收费。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较手写或复制模板，该技能读取仓库目录结构与现有文件后一次性生成与模块对应的规则、权限和钩子，省去逐文件梳理与逐条编写这一步，因此首次把代理接入已有仓库或新仓库的工程师会在初始化阶段选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪该仓库的 issue 与 discussion，收集工程师在真实仓库运行 /claude-ready 后的生成结果反馈与权限、钩子边界讨论。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较手工逐条梳理，该技能一次读取目录结构与现有文件后直接生成 CLAUDE.md、按模块划分的权限规则和钩子脚本，省去从零起草与逐模块枚举允许命令的步骤，并让约束随仓库一起提交；因此刚把 Claude Code 接入既有仓库、又不愿手写配置的工程师会在初始化阶段选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪该仓库的 issue 与 discussion，收集用户报告的实际部署场景、生成配置的问题与修复记录，以核验交付稳定性与真实使用。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>已接入 Claude Code 的全栈或后端工程师在把 AI 编码代理引入一个已有仓库时，需要让代理读懂项目结构、遵守模块边界与权限约束，并产出可提交的 CLAUDE.md、分模块规则、权限与钩子配置。</p>
-      <p>公开材料只给出产品能力，未直接记录用户抱怨；按工作流结构推理，痛点在于 CLAUDE.md、分模块规则、权限与钩子需逐项手写并随仓库结构变化维护，漏写会导致代理越界改动或反复纠正，且每个新仓库都要重做一遍。</p>
+      <p>已接入 Claude Code 的全栈或后端工程师，在把代理引入一个已有仓库或新仓库时，需要让代理理解项目结构、约定与可执行边界，从而在仓库根目录执行 /claude-ready，读取目录结构与现有文件，产出一套可提交的 CLAUDE.md、按模块划分的权限规则与钩子脚本。</p>
+      <p>公开说明显示该技能针对的是手写 CLAUDE.md、权限规则与钩子的摩擦：仓库结构、模块边界与允许命令需要人工逐条梳理，遗漏会导致代理越权执行或反复误解项目约定。这是从产品输入—动作—交付闭环作出的工作流结构推理，公开材料未提供用户抱怨或事故记录。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决的是把 AI 编码代理接入已有仓库时规则、权限与钩子需逐项手写并随结构维护的需求；公开说明显示其读取目录结构与现有文件后一次性生成可提交配置，属工作流结构推理，痛点刚性来自代理越界改动的后果，交付物明确。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较手写或复制模板，该技能读取仓库目录结构与现有文件后一次性生成与模块对应的规则、权限和钩子，省去逐文件梳理与逐条编写这一步，因此首次把代理接入已有仓库或新仓库的工程师会在初始化阶段选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪该仓库的 issue 与 discussion，收集工程师在真实仓库运行 /claude-ready 后的生成结果反馈与权限、钩子边界讨论。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决的是把编码代理接入仓库时缺少项目约定与执行边界的问题：手写 CLAUDE.md、权限规则与钩子需逐模块梳理，遗漏会让代理越权或误读约定。公开说明已给出输入（目录结构与现有文件）、动作（审计并生成）与交付（可提交的配置），据此可作工作流结构推理判定需求成立；痛点强度与不采用代价尚无用户材料佐证。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较手工逐条梳理，该技能一次读取目录结构与现有文件后直接生成 CLAUDE.md、按模块划分的权限规则和钩子脚本，省去从零起草与逐模块枚举允许命令的步骤，并让约束随仓库一起提交；因此刚把 Claude Code 接入既有仓库、又不愿手写配置的工程师会在初始化阶段选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪该仓库的 issue 与 discussion，收集用户报告的实际部署场景、生成配置的问题与修复记录，以核验交付稳定性与真实使用。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,31 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决的是把 AI 编码代理接入已有仓库时规则、权限与钩子需逐项手写并随结构维护的需求；公开说明显示其读取目录结构与现有文件后一次性生成可提交配置，属工作流结构推理，痛点刚性来自代理越界改动的后果，交付物明确。</p>
+          <p>它解决的是把编码代理接入仓库时缺少项目约定与执行边界的问题：手写 CLAUDE.md、权限规则与钩子需逐模块梳理，遗漏会让代理越权或误读约定。公开说明已给出输入（目录结构与现有文件）、动作（审计并生成）与交付（可提交的配置），据此可作工作流结构推理判定需求成立；痛点强度与不采用代价尚无用户材料佐证。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库收藏数从 167 升至 181，说明开发者社区持续关注，但收藏与关注只反映注意力，公开材料没有 issue、讨论或使用反馈证明目标工程师已把它留在初始化流程中。</p>
+          <p>仓库关注度从 173 升至 182 星，说明英文开发者生态已注意到该技能，但星标只反映关注度，不能证明目标工程师已把它留在工作流中；公开材料缺少 issue、discussion 或使用反馈来显示谁在何种场景部署、替代了什么旧流程。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/shifulegend/claude-ready" target="_blank" rel="noopener">claude-ready · 2026-11-29 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>这是开源技能，公开材料未显示定价、付费主体或商业路径；钱可能来自 to B 团队采购或 to VC 赞助，属判断而非已验证事实，不因此否定需求。</p>
+          <p>这是开源技能，公开材料未给出定价、付费主体或任何收入路径；可能的付费方是希望统一团队代理配置的企业工程团队，但这只是判断而非已验证事实，也未见企业版或支持服务线索。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开说明承诺生成 CLAUDE.md、分模块规则、权限与钩子，但缺少可复现的生成结果、对复杂仓库的适配记录以及权限与钩子的人工复核边界说明，交付确定性尚未被公开证据支撑。</p>
+          <p>公开说明只描述生成 CLAUDE.md、权限规则与钩子，未提供可复现的审计输出样例、生成配置的正确性验证或安全边界说明；交付能否稳定发生、生成规则是否误放行命令，尚缺公开证据。</p>
         </article>
       </div>
     </details>
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-17。未发现仅限该覆盖范围。 · 2026-12-17</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-18。未发现仅限该覆盖范围。 · 2026-12-18</p>
       </div>
     </div>
   </section>
@@ -226,7 +229,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1156 个 →
+        AI + 开发 共 1188 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +321,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3941 个案例 · 178 份生意判断</span>
+    <span>4031 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-18</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

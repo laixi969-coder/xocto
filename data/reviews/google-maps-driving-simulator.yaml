@@ -39,3 +39,44 @@
   usage_reason_en: 'Inference: users may try it because it needs no installation and lets them drive at
     real locations in a browser; however, the material does not explain AI involvement or provide usage
     or payment evidence.'
+- id: req-full-google-maps-driving-simulator-2026-12-18
+  project_slug: google-maps-driving-simulator
+  level: full
+  reviewed_at: '2026-12-18T02:04:41Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图满足在真实地点模拟驾驶的娱乐需求，但现有证据仅为产品摘要与 Google 搜索首页等无关页面，未说明用户痛点、旧替代行为或不采用的后果，无法判断需求刚性。
+    evidence_ids:
+    - ev-9424ab632df942e7
+    - ev-46a47fbacfdd44ab
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集该产品官网或发布页，核验其地图数据来源、AI 参与方式、定价及用户使用反馈。
+  market: ''
+  job: 玩家或地图爱好者想在浏览器中打开产品，选择地球上的真实地点，驾驶汽车或火车沿该地点行驶，获得模拟驾驶体验。
+  job_en: Players or map enthusiasts want to open the product in a browser, pick a real location on Earth,
+    and drive a car or train along it for a simulated driving experience.
+  pain: 公开材料只有一句产品摘要，未提供任何用户抱怨、使用行为或替代方案记录，无法确认“在真实地点自由驾驶”对用户构成何种具体痛点或损失。
+  pain_en: The public material contains only a one-line product summary, with no user complaints, usage
+    behavior, or records of alternatives, so it cannot establish what specific pain or loss 'free driving
+    at real locations' causes for users.
+  current_alternative: 按摘要推断的旧做法是传统驾驶游戏、地图街景浏览或专业模拟器，但材料未记录用户实际如何绕过该需求。
+  current_alternative_en: The inferred old approach is traditional driving games, map street-view browsing,
+    or professional simulators, but the material records no actual user workaround.
+  usage_reason: 推断：用户可能因无需安装、可在浏览器中直接选择真实地点驾驶而尝试；但材料未说明产品如何交付、AI 参与方式及任何使用或付费证据，选择动机无法核实。
+  usage_reason_en: 'Inference: users may try it because it needs no installation and lets them drive at
+    real locations in a browser; however, the material does not explain delivery, AI involvement, or any
+    usage or payment evidence, so the motivation cannot be verified.'

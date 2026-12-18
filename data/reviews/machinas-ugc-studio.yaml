@@ -202,3 +202,53 @@
     ref-to-prompt, scripting and montage into one local pipeline, cutting cross-tool copy-paste and repeated
     editing steps while footage never leaves the machine; teams with sensitive footage and batch output
     needs have a reason to choose it.'
+- id: req-full-machinas-ugc-studio-2026-12-18
+  project_slug: machinas-ugc-studio
+  level: full
+  reviewed_at: '2026-12-18T02:05:30Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决批量短视频生产中素材拆解、脚本撰写与剪辑分散在多工具、需反复搬运素材的痛点；公开材料显示四个代理技能串成本地流程，结构上可减少跨工具切换与云端上传，属工作流推理，尚无用户抱怨或案例佐证。
+    evidence_ids:
+    - ev-f1b2af4c717fb414
+    - ev-12900e36ee8cc8b6
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库记录显示收藏数从 287 增至 290，说明社区有初步关注，但缺少 issue、discussion 或用户反馈证明目标营销团队实际采用并持续使用；关注度不能替代采用证据。
+    evidence_ids:
+    - ev-f1b2af4c717fb414
+    - ev-12900e36ee8cc8b6
+  - gate: model
+    status: insufficient
+    reason: 项目为开源本地工具，公开材料未说明付费主体、定价或商业路径；可能由团队自建自用或由工具厂商集成，这是判断而非已验证事实，缺少收入与单位经济证据。
+    evidence_ids:
+    - ev-f1b2af4c717fb414
+  - gate: truth
+    status: insufficient
+    reason: 公开材料只列出四个技能名称，未提供部署文档、可复现实测或成片样例，无法核对本地流程能否稳定交付可发布成片，以及人工审核与安全边界如何设置。
+    evidence_ids:
+    - ev-f1b2af4c717fb414
+    - ev-12900e36ee8cc8b6
+  next_validation: 追踪该开源仓库的 issue、discussion 与 README 更新，确认是否有营销团队报告实际部署场景、替代的旧流程及成片交付结果。
+  market: ''
+  job: 品牌营销团队或独立内容工作室的运营人员，在需要为电商或社媒渠道批量产出短视频时，处理已有的产品素材与参考视频，完成拆解、脚本撰写和剪辑，交付可发布的 UGC 成片。
+  job_en: Marketing operators at brand teams or independent content studios, when they need to batch-produce
+    short videos for e-commerce or social channels, process existing product footage and reference videos
+    to complete teardown, scripting, and editing, and deliver publishable UGC cuts.
+  pain: 公开材料只说明产品把拆解、参考转提示词、脚本和剪辑串成本地流程，未提供用户抱怨或案例；从工作流结构推断，批量短视频生产需要在多个工具间搬运素材、反复写脚本和手工剪辑，且云端上传素材存在隐私与合规顾虑。
+  pain_en: Public materials only describe a local pipeline chaining teardown, reference-to-prompt, scripting,
+    and montage, with no user complaints or cases; inferred from workflow structure, batch short-video
+    production requires moving assets across tools, rewriting scripts, and manual editing, while cloud
+    uploads raise privacy and compliance concerns.
+  current_alternative: 公开材料未说明用户当前的具体替代方式；从行业常见做法推断，团队通常用通用视频剪辑软件配合人工脚本撰写，或使用云端 AI 视频生成服务，并手动在多个工具间传递素材。
+  current_alternative_en: Public materials do not specify current alternatives; inferred from common industry
+    practice, teams typically use general video editors with manual scripting, or cloud AI video generation
+    services, passing assets manually between tools.
+  usage_reason: 推断：相较在多个工具间手工搬运素材和逐条写脚本，该产品把拆解、参考转提示词、脚本和蒙太奇剪辑串成一条本地代理流程，减少素材上传与跨工具切换的步骤；对素材敏感或需要批量出片的团队，会在本地完成全流程时选择它。
+  usage_reason_en: 'Inference: compared with manually moving assets across tools and writing scripts one
+    by one, the product chains teardown, reference-to-prompt, scripting, and montage into one local agent
+    pipeline, reducing uploads and tool switching; teams with sensitive assets or batch output needs would
+    choose it to keep the whole flow local.'

@@ -83,21 +83,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-17</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-18</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Engineers search papers and blogs themselves, hand-write test prompts, or rely on model vendors&#39; safety documentation and existing internal checklists.</dd></div>
+      <div><dt>What it replaces</dt><dd>Engineers typically search papers and blogs themselves, hand-write test prompts, or rely on model vendors&#39; safety documentation and generic red-team checklists.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>Trend: as LLMs enter enterprise applications, prompt-injection and jailbreak testing is moving from research topic to pre-launch checklist item. Entry: start from security teams&#39; red-team reports or compliance checklists and turn scattered guidance into deliverable assessments; the repository currently offers explanatory content only, with no payment or adoption evidence.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: the guide consolidates jailbreak, prompt-injection and red-team material in one place, letting engineers skip a round of searching and draft test cases and mitigation notes directly; the material does not state whether runnable tooling is provided, so the motivation remains inferred.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: the guide consolidates jailbreak, prompt-injection and red-team material in one place, letting engineers skip a round of cross-source searching and draft test cases and mitigation notes directly; the material does not state whether runnable tooling is provided, so the motivation remains inferred.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>Before an LLM application ships, security engineers must turn jailbreak and prompt-injection attack surfaces into test cases and write mitigation notes for team review.</p>
-      <p>Jailbreak, prompt-injection and red-team material is scattered across papers, blogs and ad-hoc repositories, so engineers assemble it themselves and risk missing common attack surfaces before launch.</p>
+      <p>Before an LLM application&#39;s launch review, security engineers need to turn jailbreak and prompt-injection attack surfaces into test cases and write mitigation notes for team review.</p>
+      <p>Public material only states the guide covers jailbreaks, prompt injection, red teaming and safer AI use, with no user complaints or customer cases; the pain is inferred structurally: such knowledge is scattered across papers, blogs and ad-hoc repositories, so engineers must assemble it themselves and risk missing common attack surfaces.</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -105,7 +105,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>Before deploying an LLM application, security engineers open this open-source guide to review material on jailbreaks, prompt injection and red-team testing, using it to draft test cases and mitigation notes; whether it ships runnable test tooling or concrete deliverables is not stated.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: the guide consolidates jailbreak, prompt-injection and red-team material in one place, letting engineers skip a round of searching and draft test cases and mitigation notes directly; the material does not state whether runnable tooling is provided, so the motivation remains inferred.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: the guide consolidates jailbreak, prompt-injection and red-team material in one place, letting engineers skip a round of cross-source searching and draft test cases and mitigation notes directly; the material does not state whether runnable tooling is provided, so the motivation remains inferred.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -122,6 +122,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://claude-jailbreak.online" target="_blank" rel="noopener">claude-jailbreak · 2026-12-09 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -158,7 +161,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-17</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-18</p>
       </div>
     </div>
   </section>
@@ -227,7 +230,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1156 in AI + Dev →
+        1188 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +322,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>3941 cases · 178 business reads</span>
+    <span>4031 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-18</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

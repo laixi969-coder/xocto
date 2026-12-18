@@ -219,3 +219,55 @@
     unified scorecard, removing the setup and aggregation steps across multiple benchmarks; researchers
     comparing world models during selection or iteration would thus be more likely to choose it, though
     public materials contain no user feedback confirming this motive.'
+- id: req-full-worldaakit-2026-12-18
+  project_slug: worldaakit
+  level: full
+  reviewed_at: '2026-12-18T02:09:14Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决世界模型选型时四类能力需分别评测、结果难以横向对比的需求；公开说明给出输入一个待测模型、自动跑四维测试集、输出统一评分卡的交付闭环，属工作流结构推理，尚无用户抱怨或案例佐证痛点强度。
+    evidence_ids:
+    - ev-988672f8206e48a1
+    - ev-396df8a02a5969c3
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库收藏数从 148 增至 302 后回落至 290，说明社区持续关注；但收藏与关注只反映注意力，缺少 issue、讨论或客户案例证明目标研究员已把它留在评测工作流中。
+    evidence_ids:
+    - ev-988672f8206e48a1
+    - ev-8e4cfb8a45163ce8
+    - ev-396df8a02a5969c3
+  - gate: model
+    status: insufficient
+    reason: 公开材料只有开源仓库与收藏数据，未见定价页、商业授权或采购记录；付费方可能是模型研发团队或企业实验室，但这是判断而非已验证事实，存在仅靠开源关注而无付费路径的风险。
+    evidence_ids:
+    - ev-988672f8206e48a1
+    - ev-3e34c7c8deb15801
+  - gate: truth
+    status: insufficient
+    reason: 公开说明承诺四维统一评分卡，但缺少可复现的评测输出样例、基准版本与人工复核边界说明，无法核对评分是否稳定可重复，也未说明机器人控制维度评测的安全限制。
+    evidence_ids:
+    - ev-988672f8206e48a1
+    - ev-f4d39b348ee5397c
+  next_validation: 追踪 WorldAAKit 仓库的 issue、discussion 与 README 评测输出样例，确认是否有团队公开报告用它替代自建脚本并给出可复现的评分卡结果。
+  market: ''
+  job: 世界模型研究员或多模态 AI 工程师在选型或迭代一个待测世界模型时，需要同时处理视觉理解、视频生成、交互响应和机器人控制四类评测材料，产出一份可横向对比的统一评分卡，以决定是否采用或继续改进该模型。
+  job_en: A world-model researcher or multimodal AI engineer evaluating or iterating on a candidate world
+    model must run visual understanding, video generation, interactive response and robotic control evaluations
+    and produce one comparable scorecard to decide adoption or next iteration.
+  pain: 公开说明显示四类能力分属不同评测维度，团队通常要为每一维分别搭建独立评测脚本；结构推理上，这意味着同一模型要维护多套输入格式、指标与结果汇总，跨维度对比时口径不一致，选型结论难以复现。
+  pain_en: The public description shows four distinct capability dimensions; by workflow inference, teams
+    typically maintain separate evaluation scripts per dimension, so one model requires multiple input
+    formats, metrics and result aggregations, making cross-dimension comparison inconsistent and selection
+    conclusions hard to reproduce.
+  current_alternative: 公开材料未列出具体替代工具；从产品定位推断，旧做法是团队自建或拼接多套单维度评测脚本与基准，再手工汇总成对比表。
+  current_alternative_en: Public materials do not name specific alternatives; inferred from the product
+    positioning, the old approach is teams building or stitching together several single-dimension evaluation
+    scripts and benchmarks, then manually assembling comparison tables.
+  usage_reason: 推断：相较逐维自建脚本，WorldAAKit 接收一个待测模型后自动跑完四个维度的标准测试集并输出统一评分卡，省去为每类能力分别写评测脚本和手工对齐指标这两步，因此需要快速横向比较多个世界模型的研发团队会在选型或版本迭代时选择它。
+  usage_reason_en: 'Inference: versus building per-dimension scripts, WorldAAKit takes one candidate model,
+    runs the four standard test suites automatically and emits a unified scorecard, removing the steps
+    of writing separate evaluation scripts and manually aligning metrics; teams comparing several world
+    models during selection or iteration would choose it for that reason.'

@@ -87,3 +87,46 @@
     hierarchical organization and cross-team collaboration could reduce the step of a human relaying tasks
     between agents; but the material gives no concrete scenario, input materials, or delivered results,
     so it cannot say which users would choose it and when.'
+- id: req-full-hivescope-agent-2026-12-18
+  project_slug: hivescope-agent
+  level: full
+  reviewed_at: '2026-12-18T02:04:49Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它解决多代理分层协作并保留人工确认的需求，但公开材料只有通用框架描述，未说明具体旧流程、哪一步痛苦及不采用的后果，痛点刚性与交付确定性均无法成立。
+    evidence_ids:
+    - ev-5352405c94305e4a
+    - ev-a578a3c713c7fbc1
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集仓库 README、issue 或 discussion 中关于具体行业场景、输入材料、交付结果与人工确认边界的公开记录。
+  market: ''
+  job: 开发团队在需要多个 AI 代理分层分工、跨组协作并保留人工确认时，用它组织代理团队并拿到分工完成的任务结果。
+  job_en: Development teams that need multiple AI agents to divide work in tiers, collaborate across groups,
+    and keep human confirmation use it to organize agent teams and obtain a task result produced by divided
+    labor.
+  pain: 公开材料只给出通用框架描述，未说明旧流程中哪一步由人工协调、哪一步出错或耗时，痛点强度无法从公开事实判断。
+  pain_en: The public material gives only a generic framework description and does not identify which
+    step of the old workflow is manually coordinated, error-prone, or slow, so pain intensity cannot be
+    judged from public facts.
+  current_alternative: 材料未说明现有替代方式；结构上可能的旧做法是单代理工具串联，或由人手工编排多个代理的调用与确认。
+  current_alternative_en: The material does not state current alternatives; structurally, the old approach
+    would be chaining single-agent tools or manually orchestrating multiple agents' calls and confirmations.
+  usage_reason: 推断：若团队确需多代理分工并保留人工确认，分层组织可减少人工编排与确认环节的负担；但材料未给出具体场景、输入材料与交付形式，无法说明哪类用户会在什么情况下选择它。
+  usage_reason_en: 'Inference: if a team truly needs multi-agent division of labor with human confirmation,
+    tiered organization could reduce the burden of manual orchestration and confirmation; but the material
+    gives no concrete scenario, input material, or deliverable, so it cannot say which users would choose
+    it and when.'

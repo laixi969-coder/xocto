@@ -42,3 +42,54 @@
   usage_reason_en: 'Inference: compared with shooting or stock libraries, users get playable clips directly
     from text or images, skipping filming and licensing, so creators who need to test ideas or fill shots
     will try it first; sustained use depends on usable-output rate, which public materials do not provide.'
+- id: req-full-ai-video-startup-higgsfield-reportedly-prepares-funding-at-a-2026-12-18
+  project_slug: ai-video-startup-higgsfield-reportedly-prepares-funding-at-a
+  level: full
+  reviewed_at: '2026-12-18T02:02:27Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决视频创作中镜头素材获取慢、成本高的问题：用户以文字或图片换可播放片段，旧替代是实拍、素材库或其他生成工具，不采用则提案与补镜头周期拉长。此为工作流结构推理，公开材料仅有产品能力说明，无用户痛点原话。
+    evidence_ids:
+    - ev-7797261e520dc1f9
+    - ev-fd53b4b4a212d2b2
+    - ev-bd503e67c1712bdb
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有官网功能描述与融资传闻，没有用户评价、客户案例或采用数据，无法判断创作者是否已把它纳入日常出片流程；关注度不能替代持续使用证据。
+    evidence_ids:
+    - ev-7797261e520dc1f9
+    - ev-fd53b4b4a212d2b2
+  - gate: model
+    status: insufficient
+    reason: 报道未披露定价、付费客户或收入，买方与收费方式不明；估值传闻不能替代付费路径证据，钱可能来自创作者订阅或广告团队采购，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-7797261e520dc1f9
+    - ev-bd503e67c1712bdb
+  - gate: truth
+    status: insufficient
+    reason: 缺少成片可用率、版权归属与人工审核边界的公开说明，交付确定性无法核对；多模型与 Cinema Studio 只说明能力，不证明输出稳定可用。
+    evidence_ids:
+    - ev-fd53b4b4a212d2b2
+    - ev-bd503e67c1712bdb
+  next_validation: 收集 Higgsfield 官方定价页或客户案例，核对按什么计价、交付何种成片以及是否有公开付费客户。
+  market: ''
+  job: 短视频创作者在需要批量产出镜头素材时，用文字或图片生成视频片段并挑选可用镜头；广告团队在提案阶段需要快速做出可播放的动态样片，用于向客户确认创意方向。
+  job_en: Short-video creators generate video clips from text or images and pick usable shots when they
+    need many shots in bulk; ad teams need a playable motion mockup quickly during the pitch stage to
+    confirm creative direction with clients.
+  pain: 公开材料只说明产品可从文字或图片生成视频、提供多模型与 Cinema Studio 等工具，未直接记录用户痛点；结构推理是：实拍与素材库授权需要场地、演员、后期或采购周期，提案阶段难以快速试多个创意方向，镜头不够时只能重拍或买素材。
+  pain_en: Public materials only describe text/image-to-video generation, multiple models and tools like
+    Cinema Studio, not user-reported pain; the structural inference is that live shooting and stock licensing
+    require locations, talent, post-production or procurement cycles, making it hard to test several creative
+    directions at pitch stage, and short footage forces reshoots or stock purchases.
+  current_alternative: 实拍加剪辑、购买素材库授权，或使用其他 AI 视频工具逐条生成后人工筛选可用镜头。
+  current_alternative_en: Live shooting plus editing, licensed stock footage, or generating clips one
+    by one with other AI video tools and manually filtering usable shots.
+  usage_reason: 推断：相较实拍与素材库，用户输入文字或图片即可直接得到可播放片段，省去拍摄、采购与等待环节，因此需要快速试创意或补镜头的创作者与广告团队会先试用；是否持续使用取决于成片可用率，公开材料未提供。
+  usage_reason_en: 'Inference: compared with shooting or stock libraries, users get playable clips directly
+    from text or images, skipping filming, licensing and waiting, so creators and ad teams needing to
+    test ideas or fill shots will try it first; sustained use depends on usable-output rate, which public
+    materials do not provide.'

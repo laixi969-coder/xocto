@@ -222,3 +222,55 @@
     skipping per-model prompt rewriting and manual script assembly; independent developers needing runnable
     video-generation code quickly would choose it when switching models or reverse-engineering prompts
     from a reference video.'
+- id: req-full-gpt-code-video-skills-2026-12-18
+  project_slug: gpt-code-video-skills
+  level: full
+  reviewed_at: '2026-12-18T02:04:47Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决独立开发者和 AI 应用工程师把视频创意转成可运行代码、并跨 GPT/Claude/Gemini/豆包等模型复用的需求；公开仓库显示 662 个纯代码视频技能、10 大分类手册与零依赖本地脚本，结构上可推断逐模型重写提示词和从零拼装代码的痛点真实，交付路径可确定。
+    evidence_ids:
+    - ev-b64db97222d2b771
+    - ev-190dfaa7dca37193
+  - gate: consensus
+    status: supported
+    reason: 公开 公开代码仓库 仓库收藏数从 271 持续升至 1,075，说明开发者社区对该技能包有明确关注和采用意愿；但收藏属于关注度信号，尚不能证明目标用户已将其长期留在工作流中，持续使用证据仍缺。
+    evidence_ids:
+    - ev-b64db97222d2b771
+    - ev-190dfaa7dca37193
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或收入路径；作为开源技能包，钱可能来自 to B 定制、to C 增值服务或 to VC 赞助，但这是判断而非已验证事实，付费路径与单位经济尚未核验。
+    evidence_ids:
+    - ev-b64db97222d2b771
+  - gate: truth
+    status: insufficient
+    reason: 公开仓库说明提供零依赖本地脚本和多模型调用，但缺少可复现的部署文档、issue 或实测结果来确认视频代码能否稳定生成、跨模型输出是否一致，以及人工与安全边界如何界定。
+    evidence_ids:
+    - ev-190dfaa7dca37193
+  next_validation: 追踪该 公开代码仓库 仓库的 issue、discussion 与 README 更新，确认是否有用户报告实际部署场景、跨模型生成结果与替代的旧流程。
+  market: ''
+  job: 独立开发者或 AI 应用工程师在需要为产品演示、营销短片或数据可视化生成视频时，面对 GPT、Claude、Gemini、豆包等不同模型，需要把视频创意转成可运行的代码或提示词，并完成跨模型适配。
+  job_en: Independent developers or AI application engineers who need to generate videos for product demos,
+    marketing clips, or data visualizations must turn video ideas into runnable code or prompts across
+    models such as GPT, Claude, Gemini, and Doubao, and handle cross-model adaptation.
+  pain: 公开仓库说明该技能包整合 662 个纯代码视频技能并支持多模型调用，结构上可推断：用户若从零编写视频生成代码或逐模型重写提示词，需要反复试错、处理模型差异，且缺少可复用的分类手册与本地脚本，导致从创意到可运行视频的路径长且不稳定。
+  pain_en: The public repository states it bundles 662 pure-code video skills and supports multiple models.
+    Structurally, users who write video-generation code from scratch or rewrite prompts per model face
+    repeated trial-and-error, model-specific differences, and a lack of reusable categorized manuals and
+    local scripts, making the path from idea to runnable video long and unstable.
+  current_alternative: 公开材料未直接描述用户现有做法；从任务结构推断，替代方式包括直接向各模型提问生成视频代码、手工维护提示词模板、参考零散开源示例，或使用通用视频生成工具而非代码化技能库。
+  current_alternative_en: Public materials do not directly describe current user practice; structurally,
+    alternatives include asking each model directly for video code, manually maintaining prompt templates,
+    consulting scattered open-source examples, or using general video-generation tools instead of a code-based
+    skill library.
+  usage_reason: 推断：相较逐模型手写提示词或从零拼装视频代码，该技能包通过 10 大分类手册和零依赖本地脚本，让用户按分类选取现成技能并直接调用多模型，减少提示词重写与跨模型适配步骤；需要快速产出代码化视频的独立开发者和
+    AI 应用工程师会在多模型切换或复用视频技能时选择它。
+  usage_reason_en: 'Inference: compared with hand-writing prompts per model or assembling video code from
+    scratch, the skill pack uses 10 categorized manuals and zero-dependency local scripts so users can
+    select ready-made skills by category and call multiple models directly, reducing prompt rewriting
+    and cross-model adaptation; independent developers and AI application engineers who need to produce
+    code-based videos quickly would choose it when switching models or reusing video skills.'

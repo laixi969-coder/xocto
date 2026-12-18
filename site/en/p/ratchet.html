@@ -82,21 +82,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-17</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-18</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Public materials do not show how developers handle this today, e.g. manual review of instruction files, relying on the agent&#39;s own interpretation, or other linters in CI; the existing evidence (dictionary, hand tools, slang entries) is unrelated to this project.</dd></div>
+      <div><dt>What it replaces</dt><dd>Public materials do not show how developers currently check instruction files—manual review, code review, trial runs, or ignoring them—so what ratchet replaces is unknown.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Useful problem, weak urgency</strong>
         <p>Trend: coding agents move into team workflows, making instruction-file correctness an infra problem. Entry: embed validation into CI pipelines for DevOps teams, charge per repo or seat; extend to compliance auditing in regulated industries needing agent traceability.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Cannot be judged: there are no project-relevant public facts to explain which step it reduces or which verifiable result it improves compared with the current approach.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: line-level static checks could replace manually reading instruction files and discovering problems through trial runs; however, no user feedback or cases support this motivation.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>Developers using coding agents (software engineers, DevOps engineers, engineering leads) who, after editing CLAUDE.md, AGENTS.md or SKILL.md instruction files, need to confirm the natural-language rules contain no ambiguity, conflicts or missing conditions so the agent behaves as intended.</p>
-      <p>Public materials contain no user pain evidence: no feedback, issues, discussions or cases showing the cost, frequency or consequence of ambiguous or conflicting instruction files causing coding agents to mis-execute code. The pain described in the summary comes from product capability text, not user evidence.</p>
+      <p>Software engineers or tech leads using coding agents need to verify that natural-language instruction files (CLAUDE.md, AGENTS.md, SKILL.md) contain no ambiguity, conflicts, or missing conditions before committing, so the agent does not mis-execute code.</p>
+      <p>Public materials only contain the product summary&#39;s claim that ambiguous rules cause coding agents to mis-execute code; no user complaints, issues, cases, or observable behavior show the pain is real, frequent, or costly.</p>
       <strong>Worth dissecting</strong>
     </details>
 
@@ -104,7 +104,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>Developers using coding agents run ratchet after editing CLAUDE.md or AGENTS.md instruction files. It parses natural-language rules into deterministic constraints, flags ambiguities and conflicts with line-level errors, so teams fix instructions before agents misbehave.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Cannot be judged: there are no project-relevant public facts to explain which step it reduces or which verifiable result it improves compared with the current approach.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: line-level static checks could replace manually reading instruction files and discovering problems through trial runs; however, no user feedback or cases support this motivation.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -157,7 +157,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-17</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-18</p>
       </div>
     </div>
   </section>
@@ -183,20 +183,25 @@ Public information is limited; this view will update as more evidence appears.  
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://github.com/itsthecsguy/ratchet" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">ratchet</span>
-        <span class="row-desc">Open-source signal · Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses. | repository stars: 586</span>
-        <span class="row-tail">2026-11-28</span>
+      <li><a href="https://en.m.wikipedia.org/wiki/Ratchet_(slang)" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">Ratchet (slang) - Wikipedia</span>
+        <span class="row-desc">User pain · Ratchet is a slang term in American hip hop culture that, in its original sense, [1] was a derogatory term used to refer to an uncouth woman, and may be a Louisianan dialect form of the word &#34;wretched&#34;.</span>
+        <span class="row-tail"></span>
       </div></a></li>
       <li><a href="https://www.merriam-webster.com/dictionary/ratchet" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">RATCHET Definition &amp; Meaning - Merriam-Webster</span>
         <span class="row-desc">User pain · The meaning of RATCHET is a mechanism that consists of a bar or wheel having inclined teeth into which a pawl drops so that motion can be imparted to the wheel or bar, governed, or prevented and that is used in a hand tool (such as a wrench or screwdriver) to allow effective motion in one direction only.</span>
         <span class="row-tail"></span>
       </div></a></li>
-      <li><a href="https://en.m.wikipedia.org/wiki/Ratchet_(slang)" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">Ratchet (slang) - Wikipedia</span>
-        <span class="row-desc">User pain · Ratchet is a slang term in American hip hop culture that, in its original sense, [1] was a derogatory term used to refer to an uncouth woman, and may be a Louisianan dialect form of the word &#34;wretched&#34;.</span>
+      <li><a href="https://www.amazon.com/ratchet/s?k=ratchet" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">Amazon.com: Ratchet</span>
+        <span class="row-desc">User pain · Ratchet wrenches in multiple drive sizes for automotive repair and household projects. Manual and cordless models available.</span>
         <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://github.com/itsthecsguy/ratchet" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">ratchet</span>
+        <span class="row-desc">Open-source signal · Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses. | repository stars: 586</span>
+        <span class="row-tail">2026-11-28</span>
       </div></a></li>
       <li><a href="https://www.harborfreight.com/hand-tools/sockets-ratchets/ratchets.html" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">Ratchets - Harbor Freight Tools</span>
@@ -251,7 +256,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1156 in AI + Dev →
+        1188 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -343,7 +348,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>3941 cases · 178 business reads</span>
+    <span>4031 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-18</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

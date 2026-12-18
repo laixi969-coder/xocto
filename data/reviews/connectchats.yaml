@@ -212,3 +212,54 @@
   usage_reason_en: 'Inference: versus manual copy-paste, the MCP server merges forwarding and reply push-back
     into one action, removing the tab switch and second paste, so developers or small-team admins already
     working inside a chat thread would pick it when they do not want to leave the conversation.'
+- id: req-full-connectchats-2026-12-18
+  project_slug: connectchats
+  level: full
+  reviewed_at: '2026-12-18T02:03:38Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的需求是在已有聊天线程内直接调用 Claude/ChatGPT/Gemini 并取回回复，痛点推断为每次调用都要切窗口、复制粘贴上下文；不解决的后果是上下文搬运与线程归属丢失。开源
+      MCP 服务器把消息转发与回复回推闭环，交付路径可确定，属工作流结构推理，尚无用户抱怨或采用证据。
+    evidence_ids:
+    - ev-65079b2775f29a0c
+    - ev-0159c1b260ccd80f
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从 201 升至 333，说明英文开发者社区持续关注该开源项目，但收藏属关注度而非持续使用；公开材料没有部署案例、issue 讨论或用户反馈说明谁在何种场景实际接入并留在工作流里。
+    evidence_ids:
+    - ev-65079b2775f29a0c
+    - ev-0159c1b260ccd80f
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、托管服务或任何付费路径，开源仓库本身不构成收入来源；可能的付费方是自托管的小团队或未来的托管订阅，但这只是判断而非已验证事实，存在仅靠社区关注而无商业闭环的风险。
+    evidence_ids:
+    - ev-0159c1b260ccd80f
+  - gate: truth
+    status: insufficient
+    reason: 产品说明承诺跨 WhatsApp、Telegram、Signal、Slack 转发消息并回推回复，但公开材料没有部署文档、可复现实测或安全边界说明，无法核对多平台接入的稳定性、消息权限与人工介入边界是否确定交付。
+    evidence_ids:
+    - ev-65079b2775f29a0c
+  next_validation: 追踪 ConnectChats 仓库的 issue、discussion 与 README 部署文档，确认实际接入的平台、部署方式与用户反馈的替代流程。
+  market: ''
+  job: 独立开发者或小团队管理员在 WhatsApp、Telegram、Signal、Slack 等已有聊天线程里处理一段待分析或待起草的文本时，希望不离开当前窗口就把这段内容交给 Claude、ChatGPT
+    或 Gemini，并把模型回复直接推回同一线程。
+  job_en: An independent developer or small-team admin handling a piece of text inside an existing WhatsApp,
+    Telegram, Signal or Slack thread wants to hand that text to Claude, ChatGPT or Gemini without leaving
+    the window, and get the model's reply pushed back into the same thread.
+  pain: 公开材料只给出产品定位，未记录用户抱怨；从工作流结构推断，痛点是每次调用 LLM 都要切出聊天窗口、另开浏览器标签页并复制粘贴上下文，在多线程并行时反复丢失上下文与归属。
+  pain_en: Public materials state only the product positioning and record no user complaints; inferred
+    from workflow structure, the pain is that each LLM call requires leaving the chat window, opening
+    a browser tab and copy-pasting context, repeatedly losing context and thread attribution when several
+    conversations run in parallel.
+  current_alternative: 公开材料未描述用户现有做法；结构上可推断的旧替代是手动复制文本到网页版 Claude/ChatGPT/Gemini 再粘回聊天，或为每个平台单独配置机器人/脚本。
+  current_alternative_en: Public materials do not describe current user practice; the structurally inferred
+    alternative is manually copying text into the web versions of Claude/ChatGPT/Gemini and pasting back,
+    or wiring a separate bot/script per platform.
+  usage_reason: 推断：相较手动复制粘贴，该 MCP 服务器把消息转发与回复回推做成一次动作，省掉切换窗口和搬运上下文这一步，因此已在聊天线程里处理文本的独立开发者或小团队管理员会在需要即时调用模型时选择它；公开材料尚无用户反馈证实这一动机。
+  usage_reason_en: 'Inference: versus manual copy-paste, the MCP server turns forwarding and reply push-back
+    into a single action, removing the window switch and context transport step, so developers or small-team
+    admins already working inside a chat thread would pick it when they need an immediate model call;
+    no public user feedback yet confirms this motive.'

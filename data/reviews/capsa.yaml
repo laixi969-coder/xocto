@@ -203,3 +203,55 @@
   usage_reason_en: 'Inference: self-hosted single binary, plaintext storage, and retrieval without extra
     LLM calls may attract agent developers who value data sovereignty and inference cost, but no user
     feedback or case supports this motivation.'
+- id: req-full-capsa-2026-12-18
+  project_slug: capsa
+  level: full
+  reviewed_at: '2026-12-18T02:03:13Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多轮代理跨会话记忆与笔记库检索的需求：代理需反复取用项目笔记却无法直接检索，旧做法是粘贴提示词或自建向量脚本。公开仓库说明以单二进制、单 PostgreSQL 库经 MCP
+      提供语义加关键词检索且不调用额外 LLM，交付闭环可确定；此为工作流结构推理，尚无用户抱怨或采用数据。
+    evidence_ids:
+    - ev-9fd30427fb365b6c
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库记录 49 个收藏，说明开发者注意到该项目，但缺少 issue、讨论、部署案例或评价，无法判断目标用户是否持续使用；收藏数只属关注度，不能证明采用。
+    evidence_ids:
+    - ev-9fd30427fb365b6c
+  - gate: model
+    status: insufficient
+    reason: 项目为 Apache-2.0 自托管开源，公开材料未见定价、托管服务或付费主体；钱可能来自开发者自用、企业自托管支持或托管版，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-9fd30427fb365b6c
+  - gate: truth
+    status: insufficient
+    reason: 仓库说明导入内容需人工确认、存储为纯文本，但缺少部署文档、可复现实测与安全边界说明，检索质量与代理写入知识的确定性交付尚未核验。
+    evidence_ids:
+    - ev-9fd30427fb365b6c
+  next_validation: 追踪 capsa 公开仓库的 issue、discussion 与 README 部署文档，确认是否有开发者报告实际部署场景、替代的旧流程及检索效果。
+  market: ''
+  job: 构建多轮 AI 代理的开发者或小团队，在代理需要跨会话记住项目笔记、决策与知识时，把 OKF Markdown 或 Obsidian 笔记库导入自托管 PostgreSQL，并通过 MCP
+    向代理暴露语义与关键词检索端点，让代理自行决定哪些内容沉淀为知识。
+  job_en: Developers or small teams building multi-turn AI agents need the agent to retain project notes,
+    decisions and knowledge across sessions; they import OKF Markdown or an Obsidian vault into a self-hosted
+    PostgreSQL database and expose semantic plus keyword search over MCP so the agent decides what becomes
+    knowledge.
+  pain: 公开材料显示产品面向“个人或小团队”的记忆与知识库需求，但未给出用户抱怨或采用数据；结构推理上，代理跨会话丢失上下文、笔记库无法被代理直接检索、把检索交给外部 LLM 带来成本与数据外流，是这类用户要绕开的负担。
+  pain_en: Public materials position the product for personal or small-team memory and knowledge bases
+    but give no user complaints or adoption data; by structural inference, agents losing context across
+    sessions, note vaults not being directly searchable by agents, and routing retrieval through an external
+    LLM (cost and data egress) are the burdens such users work around.
+  current_alternative: 公开材料未记录用户现有做法；结构推理上，常见替代是把笔记或文档粘贴进提示词、自建向量库加检索脚本，或使用托管记忆服务，这些都需要额外拼接检索与存储环节。
+  current_alternative_en: Public materials do not record current user practice; by structural inference,
+    common alternatives are pasting notes into prompts, hand-rolling a vector store plus retrieval script,
+    or using hosted memory services, each requiring extra glue between storage and retrieval.
+  usage_reason: 推断：相较把笔记塞进提示词或自建向量检索脚本，capsa 以单个二进制加单个 PostgreSQL 库提供 MCP 检索端点，语义与关键词搜索不额外调用大模型，省去拼接检索服务与把内容外发给第三方
+    LLM 的步骤；重视数据留在自有数据库、且代理需跨会话取用笔记的开发者会在这种情况下选择它。
+  usage_reason_en: 'Inference: compared with pasting notes into prompts or hand-rolling a vector retrieval
+    script, capsa serves an MCP retrieval endpoint from one binary and one PostgreSQL database, with semantic
+    and keyword search that calls no extra LLM, removing the glue work and the need to send content to
+    a third-party LLM; developers who want data to stay in their own database and need agents to pull
+    notes across sessions would choose it.'

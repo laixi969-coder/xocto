@@ -39,3 +39,52 @@
   usage_reason_en: 'Inference: the agent takes the consumer''s shopping request and screens and orders
     on their behalf, cutting item-by-item comparison and manual steps; for merchants wanting agent recommendations,
     product data readable by the agent becomes a precondition for selection.'
+- id: req-full-meta购物代理muse登陆英国近半ai订单由其完成-业界-2026-12-18
+  project_slug: meta购物代理muse登陆英国近半ai订单由其完成-业界
+  level: full
+  reviewed_at: '2026-12-18T02:06:09Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决消费者在平台内筛选商品并下单的需求，痛点是信息流商品庞杂、需反复滑动比价并跳转外部站点手动填单；Meta AI 已公开购物助手能力，代理承接筛选与下单在结构上成立，但属工作流推理，无用户抱怨或采用数据。
+    evidence_ids:
+    - ev-352ab2ec3c5ea57e
+    - ev-40d4bad3f4c55b1e
+  - gate: consensus
+    status: insufficient
+    reason: 标题所称“近半 AI 订单由其完成”与英国上线均无对应一手来源，现有证据仅为 Meta 公司页、账户页与 Meta AI 购物能力介绍，缺少订单口径、使用规模与持续采用数据。
+    evidence_ids:
+    - ev-352ab2ec3c5ea57e
+    - ev-4c66b849618f805b
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露 Muse 的收费方式、商家佣金或广告分成路径；按 Meta 广告与交易抽成的常见结构推断收入可能来自商家侧，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-40d4bad3f4c55b1e
+  - gate: truth
+    status: insufficient
+    reason: 代理代为下单的准确性、支付与退货责任、人工确认边界及商家接入方式均未在公开材料中说明，交付确定性无法核对。
+    evidence_ids:
+    - ev-352ab2ec3c5ea57e
+  next_validation: 收集 Meta 官方关于 Muse 英国上线的公告或帮助中心文档，核验订单统计口径、商家接入方式与人工确认边界。
+  market: ''
+  job: 消费者在 Meta 系应用（Instagram、Facebook、WhatsApp）内浏览商品时，把“找什么、预算多少、什么风格”的购物意图交给 Muse，由代理筛选候选商品并代为完成下单。
+  job_en: Consumers browsing products inside Meta apps (Instagram, Facebook, WhatsApp) hand their shopping
+    intent — what they want, budget, style — to Muse, which screens candidate items and places the order
+    on their behalf.
+  pain: 公开材料只支持 Meta AI 具备购物与找地点等助手能力（ev-352ab2ec3c5ea57e），未给出消费者抱怨或行为数据；痛点属结构推理：平台内商品信息流庞杂，消费者需反复滑动、比价、跳转外部站点并手动填单，决策与操作负担落在自己身上。
+  pain_en: 'Public material only shows Meta AI offers shopping and place-finding assistant capabilities
+    (ev-352ab2ec3c5ea57e), with no consumer complaints or behavior data; the pain is structural inference:
+    in-feed product information is dense, so consumers must repeatedly scroll, compare prices, jump to
+    external sites and fill order forms manually, carrying the decision and operation burden themselves.'
+  current_alternative: 消费者在 Meta 应用内自行搜索、滑动信息流、点击广告跳转商家站点或 Marketplace 手动比价下单；或改用站外搜索与电商平台完成购买。
+  current_alternative_en: Consumers search and scroll the feed themselves, tap ads to jump to merchant
+    sites or Marketplace to compare and order manually, or leave for external search and e-commerce platforms
+    to complete the purchase.
+  usage_reason: 推断：相较自行滑动信息流并跳转外部站点，代理直接接收购物意图、在平台内完成筛选与下单，省去逐条比较和跨站填单的步骤；对在 Meta 应用内已被种草、但不愿离开当前界面完成购买的消费者，这种“说需求即得结果”的路径是选择理由。
+  usage_reason_en: 'Inference: compared with scrolling the feed and jumping to external sites, the agent
+    takes the shopping intent directly and screens and orders inside the platform, removing item-by-item
+    comparison and cross-site form filling; consumers already inspired inside Meta apps who do not want
+    to leave the current surface to buy would choose this ''state the need, get the result'' path.'

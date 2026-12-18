@@ -878,3 +878,45 @@
   usage_reason_en: 'Inference: if users already call coding agents repeatedly in a repo, a deterministic
     Python graph could cut manual re-sequencing and result drift; but no public user motivation or case
     exists, so this remains structural inference.'
+- id: req-full-super-simple-software-factory-2026-12-18
+  project_slug: super-simple-software-factory
+  level: full
+  reviewed_at: '2026-12-18T02:08:16Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它解决的需求是把编码代理调用顺序固化为可重复流程，痛点可结构推断为手工重跑时顺序漂移；但公开证据只有产品说明与仓库收藏数，缺少用户抱怨、issue 或案例，痛点强度与不采用代价无法核实。
+    evidence_ids:
+    - ev-5c727882626426ab
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该项目的公开仓库 issue、discussion 与 README 部署文档，确认是否有开发者报告在真实仓库中固化代理流程、替代了何种旧做法。
+  market: ''
+  job: 开发者在已有代码仓库中，需要把编码代理的调用顺序固定成可重复执行的流程时，打开它：由确定性 Python 掌管编排图，编码代理作为受约束节点执行具体步骤，最终产出可重复运行的代理加代码工作流。
+  job_en: 'A developer working in an existing repository opens it when they need to fix the order of coding-agent
+    calls into a repeatable pipeline: deterministic Python owns the orchestration graph, coding agents
+    act as bounded nodes, and the output is a re-runnable agents-plus-code workflow.'
+  pain: 公开材料只给出产品形态（确定性编排加受约束代理节点），没有用户抱怨、issue 或案例说明不固定调用顺序会造成什么具体代价、发生多频繁；痛点强度目前只能从工作流结构推断，缺少用户侧证据。
+  pain_en: Public materials only describe the product shape (deterministic orchestration with bounded
+    agent nodes); no user complaints, issues, or cases show the concrete cost or frequency of leaving
+    agent call order unfixed, so pain intensity is only a workflow-structure inference.
+  current_alternative: 公开材料未说明开发者现在如何完成这件事：可能是手工按顺序提示代理、写一次性脚本、用 CI 或通用编排工具，但没有任何证据确认实际替代对象。
+  current_alternative_en: 'Public materials do not show how developers do this today: possibly manual
+    sequential prompting, one-off scripts, CI, or generic orchestration tools, but no evidence confirms
+    the actual alternative.'
+  usage_reason: 推断：相较手工逐次提示代理，确定性 Python 图把步骤顺序和边界写进代码，可减少每次重跑时重新交代顺序的负担；但公开材料未给出用户反馈或案例，无法确认哪类用户会因此选择它。
+  usage_reason_en: 'Inference: versus manually prompting agents step by step, a deterministic Python graph
+    encodes step order and boundaries in code, reducing the burden of restating the sequence on each rerun;
+    however, no user feedback or cases confirm which users would choose it.'

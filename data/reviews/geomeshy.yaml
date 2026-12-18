@@ -166,3 +166,52 @@
     into one generation-and-import step, so indie developers or small teams lacking art headcount and
     needing fast placeholder iteration would pick it during prototyping; this causal claim is not yet
     confirmed by user feedback.'
+- id: req-full-geomeshy-2026-12-18
+  project_slug: geomeshy
+  level: full
+  reviewed_at: '2026-12-18T02:04:30Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决原型期需要大量可导入引擎网格资产、而手工建模耗时且依赖 Blender/GPU 的需求；公开说明给出无 Blender、无 GPU、无图像生成器的交付路径，结构上可确定交付，但痛点强度属工作流推理，缺用户抱怨或案例佐证。
+    evidence_ids:
+    - ev-d4189d9dda3f67cd
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 191 增至 210 说明开发者社区注意到该项目，但星标只反映关注度，公开材料没有 issue、讨论或用户反馈证明目标用户已持续使用或形成强场景。
+    evidence_ids:
+    - ev-d4189d9dda3f67cd
+    - ev-5bedcac92605e3be
+  - gate: model
+    status: insufficient
+    reason: 这是开源仓库，未见定价页、付费路径或商业授权说明；钱可能来自 to B 游戏团队或 to VC 融资，属判断而非已验证事实，存在仅靠关注度续命的风险。
+    evidence_ids:
+    - ev-d4189d9dda3f67cd
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未提供可复现的生成结果、引擎兼容性测试或部署文档，无法确认 mesh 代码能否稳定导入引擎，也未说明人工审核与安全边界。
+    evidence_ids:
+    - ev-d4189d9dda3f67cd
+  next_validation: 追踪 GeoMeshy 仓库的 issue、discussion 与 README 更新，确认是否有用户报告实际导入引擎的生成结果、替代了哪条旧流程，以及是否出现付费或商业授权说明。
+  market: ''
+  job: 独立游戏开发者或小团队的美术/程序在原型期需要大量可直接导入引擎的网格资产（道具、场景件、占位模型）时，用 AI 代理编写代码生成 mesh，替代手工建模或下载现成资产。
+  job_en: Indie game developers or small-team artists/programmers who need many engine-ready mesh assets
+    (props, set pieces, placeholder models) during prototyping use AI agents to write mesh-generating
+    code instead of hand-modeling or downloading stock assets.
+  pain: 公开材料只给出产品定位（无需 Blender、GPU 或图像生成器），未提供用户抱怨；从工作流结构推断，痛点是原型期资产需求量大而手工建模耗时、需要 GPU 与 3D 软件环境，且图像/3D
+    生成器产出常需重拓扑才能进引擎。
+  pain_en: Public materials only state the product positioning (no Blender, GPU, or image generators)
+    with no user complaints; inferred from workflow structure, the pain is high asset volume during prototyping
+    versus slow manual modeling, GPU/3D-software requirements, and image/3D generator output needing retopology
+    before engine import.
+  current_alternative: 公开材料未描述用户现有做法；常见替代是 Blender 手工建模、资产商店购买或下载现成模型、以及图像/3D 生成器加人工清理。
+  current_alternative_en: Public materials do not describe current user practice; common alternatives
+    are manual modeling in Blender, buying or downloading stock assets, and image/3D generators followed
+    by manual cleanup.
+  usage_reason: 推断：相较手工建模或生成器后处理，产品让 AI 代理直接产出可导入引擎的 mesh 代码，省去打开 3D 软件、GPU 渲染和重拓扑清理这几步，因此缺少美术人力、需要快速铺量占位资产的独立开发者或小团队会在原型期选择它。
+  usage_reason_en: 'Inference: versus manual modeling or post-processing generator output, the product
+    has AI agents emit engine-importable mesh code directly, skipping opening 3D software, GPU rendering,
+    and retopology cleanup, so indie developers or small teams lacking art headcount who need to populate
+    placeholder assets quickly would choose it during prototyping.'

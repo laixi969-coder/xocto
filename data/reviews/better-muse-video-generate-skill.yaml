@@ -89,3 +89,47 @@
     script, pacing, and camera requirements into generation instructions at once, merges segments, and
     runs a pre-delivery check, cutting repeated regeneration and per-segment review; teams needing recurring
     characters in short dramas and ads would choose it for multi-segment cuts.'
+- id: req-full-better-muse-video-generate-skill-2026-12-18
+  project_slug: better-muse-video-generate-skill
+  level: full
+  reviewed_at: '2026-12-18T02:02:57Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多段 AI 视频角色与声音不一致、需反复重生成和手工拼接的痛点，交付物是连贯成片，旧流程与不采用的后果清晰。
+    evidence_ids:
+    - ev-e5e35c36c5751e64
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 40 星和 3 次分叉，属关注度信号，缺少用户评价或客户案例说明团队是否真的采用。
+    evidence_ids:
+    - ev-e5e35c36c5751e64
+  - gate: model
+    status: insufficient
+    reason: 开源免费，未披露付费路径；可能由内容团队自用或按成片收费，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-e5e35c36c5751e64
+  - gate: truth
+    status: insufficient
+    reason: 终检与一致性效果缺少可复现实测和交付结果证据，人工复核边界也未说明。
+    evidence_ids:
+    - ev-e5e35c36c5751e64
+  next_validation: 收集该仓库的 issue、讨论或可复现实测，核对多段合并后角色与声音一致性的实际交付结果。
+  market: ''
+  job: 短视频与营销内容团队在需要多段生成、角色与声音必须前后一致时，用该技能处理完整脚本、时间节奏与镜头运动要求，完成分段生成、合并和交付前终检，拿到一条连贯成片。
+  job_en: Short-video and marketing teams use the skill when multi-segment generation must keep characters
+    and voices consistent, processing full scripts, timing, and camera-movement requirements to generate
+    segments, merge them, and run a pre-delivery check for one coherent cut.
+  pain: AI 视频单条生成容易，但多段拼接时角色长相、声音和镜头节奏常对不上，团队要反复重生成、手工剪辑和逐段核对，交付前还要人工检查遗漏。
+  pain_en: Single AI video clips are easy, but across segments characters, voices, and pacing often drift,
+    forcing teams to regenerate, hand-edit, and check each segment, plus a manual review before delivery.
+  current_alternative: 目前多靠人工在生成工具里逐段写提示词、反复重生成，再用剪辑软件拼接并人工核对角色与声音是否一致。
+  current_alternative_en: Today teams mostly write prompts segment by segment in generation tools, regenerate
+    repeatedly, then stitch in editing software and manually check character and voice consistency.
+  usage_reason: 相较逐段手写提示词再手工拼接，该技能把脚本、节奏和镜头要求一次性转成生成指令，并自动合并多段、在交付前做终检，减少反复重生成和逐段核对这两步负担；推断需要角色连续出镜的短剧与广告团队会因此选择它。
+  usage_reason_en: Compared with writing prompts per segment and stitching by hand, the skill converts
+    script, pacing, and camera requirements into generation instructions at once, merges segments, and
+    runs a pre-delivery check, cutting repeated regeneration and per-segment review; teams needing recurring
+    characters in short dramas and ads would likely choose it (inference).

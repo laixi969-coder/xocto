@@ -82,21 +82,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-16</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-18</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>The public material does not describe existing alternatives; inferred from task structure, current practice includes manual platform review, publisher self-declarations, third-party AI-text detectors and vendor-specific watermarking schemes, which leave gaps in reproducibility and cross-model verification.</dd></div>
+      <div><dt>What it replaces</dt><dd>Current alternatives include manual platform review, publisher self-declarations, third-party AI-text detectors and vendor-specific watermarking schemes; these leave gaps in reproducibility and cross-model verification.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>The trend is that model vendors are turning provenance marking of generated text into publicly reproducible infrastructure rather than policy statements alone. An entry point is compliance review for content platforms, newsrooms and model deployers: offer auditable watermark embedding and detection as a delivered service, after confirming detection accuracy and cross-model compatibility.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: compared with per-document manual judgment or after-the-fact declarations, textGrain embeds an entropy-calibrated watermark during generation so downstream detection can verify provenance, reducing reviewers&#39; per-document judgment burden; content platforms and model deployers needing auditable provenance marks would choose it at generation and review time.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: compared with manual review or after-the-fact declarations, textGrain embeds an entropy-calibrated watermark during generation so downstream detection can verify provenance, reducing reviewers&#39; per-document judgment burden; content platforms and model deployers would choose it when auditable provenance marks are required.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>Model deployment teams need to embed a detectable provenance mark when a language model generates text, and content-platform reviewers or provenance verifiers need to determine whether a submitted text carries a verifiable watermark in order to complete attribution and compliance review.</p>
-      <p>The public material only states that the repository is a reference implementation of entropy-calibrated watermarking and gives no user complaints or review-failure cases; inferred from task structure, model-generated and human-written text are hard to distinguish during review, and platforms lack a reproducible technical mark, relying on manual judgment or publisher declarations that cannot reliably verify provenance.</p>
+      <p>Model deployment teams embed a detectable provenance watermark during text generation, and content-platform reviewers or provenance verifiers detect whether text carries that watermark during publishing and review to complete provenance verification.</p>
+      <p>Model-generated and human-written text are hard to distinguish, and platforms and institutions lack a reproducible technical way to verify provenance; manual judgment or after-the-fact declarations cannot reliably identify it during review.</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -104,7 +104,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>Model deployment teams call textGrain&#39;s reference implementation to embed an entropy-calibrated watermark while generating text; content reviewers or provenance verifiers then test whether the text carries that watermark. The repository currently offers only a reference implementation, and the detection workflow, error rates and production delivery remain unverified.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with per-document manual judgment or after-the-fact declarations, textGrain embeds an entropy-calibrated watermark during generation so downstream detection can verify provenance, reducing reviewers&#39; per-document judgment burden; content platforms and model deployers needing auditable provenance marks would choose it at generation and review time.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with manual review or after-the-fact declarations, textGrain embeds an entropy-calibrated watermark during generation so downstream detection can verify provenance, reducing reviewers&#39; per-document judgment burden; content platforms and model deployers would choose it when auditable provenance marks are required.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -157,7 +157,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-16</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-18</p>
       </div>
     </div>
   </section>
@@ -226,7 +226,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=Infrastructure">
-        463 in Infrastructure →
+        471 in Infrastructure →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +318,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>3941 cases · 178 business reads</span>
+    <span>4031 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-18</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

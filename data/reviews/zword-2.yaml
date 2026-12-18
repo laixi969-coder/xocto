@@ -223,3 +223,52 @@
     users can click a pseudocode line to check the raw bytes, removing repeated jumps between decompiler
     and disassembly views and manual note-taking; reverse engineers who must quickly map an unfamiliar
     binary with traceable conclusions would choose it.'
+- id: req-full-zword-2-2026-12-18
+  project_slug: zword-2
+  level: full
+  reviewed_at: '2026-12-18T02:09:30Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决逆向工程师在无源码二进制中定位函数、追踪调用并理解控制流的需求；公开材料显示旧流程需逐函数阅读 Ghidra/IDA 输出并手动核对字节，zword 以一次调用返回函数、调用者、伪代码和字节证据，交付闭环可确定。此为工作流结构推理。
+    evidence_ids:
+    - ev-d18478834ecf9843
+    - ev-60c414bed0cb315f
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库显示 3,233 个收藏，说明开发者社区已注意到该项目，但收藏属于关注度信号，不能证明逆向工程师已将其持续用于实际分析工作流；缺少 issue、讨论或用户反馈中的持续使用证据。
+    evidence_ids:
+    - ev-46d045524a5d5634
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或单位经济；可能由个人逆向工程师、安全团队或企业采购付费，但这是判断而非已验证事实。缺少付费路径不否定需求，只降低商业证据档。
+    evidence_ids:
+    - ev-7e120a39413f5d33
+  - gate: truth
+    status: insufficient
+    reason: 产品承诺数秒内反编译整个二进制并让每条答案可追溯到原始字节，但公开材料未提供可复现的准确率测试、大型二进制处理结果或人工复核边界说明，交付确定性尚缺量化验证。
+    evidence_ids:
+    - ev-d41826dbbea93dae
+    - ev-60c414bed0cb315f
+  next_validation: 追踪 zword 的 公开代码仓库 issue、discussion 与发布说明，收集逆向工程师在真实二进制分析中报告的使用场景、准确率反馈及与 Ghidra/IDA
+    的对比结果。
+  market: ''
+  job: 逆向工程师或安全研究员在分析无源码的可执行文件、库、固件或应用包时，需要定位函数、追踪调用关系并理解控制流与数据结构，以判断程序行为或排查漏洞。
+  job_en: A reverse engineer or security researcher analyzing a binary, library, firmware, or app package
+    without source needs to locate functions, trace callers, and understand control flow and data structures
+    to determine program behavior or investigate vulnerabilities.
+  pain: 公开材料显示，旧流程需要逐函数阅读 Ghidra 或 IDA 的反编译输出，并在伪代码与原始指令、字节之间反复切换核对；这一核对步骤耗时且容易在大型二进制中丢失上下文。
+  pain_en: Public materials indicate the old workflow requires reading Ghidra or IDA decompiler output
+    function by function and repeatedly cross-checking pseudocode against raw instructions and bytes;
+    this verification step is time-consuming and loses context in large binaries.
+  current_alternative: 使用 Ghidra、IDA 等反编译工具逐函数查看伪代码，再手动跳转到对应指令和字节进行核对；或把二进制片段交给通用 AI 代理，但缺少字节级溯源。
+  current_alternative_en: Using Ghidra or IDA to inspect pseudocode function by function and manually
+    jumping to the corresponding instructions and bytes for verification, or feeding binary snippets to
+    a general AI agent without byte-level provenance.
+  usage_reason: 推断：zword 在一次调用中返回函数、调用者、伪代码以及每条答案背后的原始字节证据，用户无需在反编译视图与字节视图之间手动切换核对，因此处理大型二进制或需要可审计结论的逆向工程师会在初步分析阶段选择它。
+  usage_reason_en: 'Inference: zword returns the function, its callers, pseudocode, and the original byte
+    evidence behind each answer in one call, removing the manual switching between decompiler and byte
+    views; reverse engineers handling large binaries or needing auditable conclusions would therefore
+    choose it for initial analysis.'

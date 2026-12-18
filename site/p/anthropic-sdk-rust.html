@@ -83,30 +83,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-17</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-18</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>团队自行用 HTTP 库封装 Claude API，或通过其他语言的 SDK 加桥接层间接调用；这是基于常见工程做法的推断，公开材料未记录具体替代行为。</dd></div>
+      <div><dt>替代了什么</dt><dd>团队自行用 HTTP 库封装 Claude API，或通过其他语言 SDK 加桥接层间接调用。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势：模型厂商开始为 Rust 这类系统语言补齐官方客户端，说明模型调用正从脚本原型进入生产服务。切入：可从 Rust 服务端的模型接入与可观测性环节进入，例如面向已有 Rust 后端的调用封装与成本监控，而非再做通用 SDK。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较自行封装 HTTP 请求，官方客户端把鉴权、请求构造与响应解析收敛到一处，团队在接入或升级模型 API 时不必逐处改动调用代码，因此已有 Rust 后端的团队在新增模型调用时会优先选它；尚无用户反馈证实这一选择。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集该仓库的 issue 与讨论，确认开发者实际报告的重试、流式与错误处理问题及维护响应情况。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较自行封装 HTTP，官方客户端把鉴权、请求构造与响应解析收敛到一处，接入或升级模型 API 时不必逐处改动调用代码，因此已有 Rust 后端的团队在新增模型调用时会优先选它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集该仓库的 issue 与 discussion，确认开发者实际报告的重试、流式与错误处理问题及维护响应情况。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>Rust 后端工程师在把 Claude 模型接入已有 Rust 服务时，需要处理请求构造、鉴权、响应解析与错误处理，让模型调用能稳定跑在生产代码里。</p>
-      <p>公开材料只确认这是 Anthropic 官方 Rust 客户端库（公开测试版）；没有官方客户端时团队需自行封装 HTTP、维护鉴权与重试逻辑，这一痛点属于工作流结构推理，尚无用户反馈佐证。</p>
+      <p>Rust 后端工程师在把 Claude 模型接入已有 Rust 服务时，需要构造请求、携带鉴权、解析响应并处理错误，让模型调用能稳定跑在生产代码里。</p>
+      <p>公开材料只说明这是 Anthropic 官方 Rust 客户端（公开测试版）；痛点来自工作流推理：没有官方客户端时，团队要自行封装 HTTP、维护鉴权与重试，API 变更时逐处修改，重复且易错。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决 Rust 服务接入 Claude 模型时重复封装请求、鉴权与解析的痛点，旧做法是自行封装 HTTP 或跨语言桥接；这是基于官方客户端定位的工作流结构推理，尚无用户反馈佐证。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较自行封装 HTTP 请求，官方客户端把鉴权、请求构造与响应解析收敛到一处，团队在接入或升级模型 API 时不必逐处改动调用代码，因此已有 Rust 后端的团队在新增模型调用时会优先选它；尚无用户反馈证实这一选择。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集该仓库的 issue 与讨论，确认开发者实际报告的重试、流式与错误处理问题及维护响应情况。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决 Rust 服务接入 Claude 时重复封装请求、鉴权与解析的痛点，旧做法是自行封装 HTTP 或跨语言桥接；此为工作流结构推理，非用户采用证据。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较自行封装 HTTP，官方客户端把鉴权、请求构造与响应解析收敛到一处，接入或升级模型 API 时不必逐处改动调用代码，因此已有 Rust 后端的团队在新增模型调用时会优先选它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集该仓库的 issue 与 discussion，确认开发者实际报告的重试、流式与错误处理问题及维护响应情况。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -114,21 +114,24 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决 Rust 服务接入 Claude 模型时重复封装请求、鉴权与解析的痛点，旧做法是自行封装 HTTP 或跨语言桥接；这是基于官方客户端定位的工作流结构推理，尚无用户反馈佐证。</p>
+          <p>它解决 Rust 服务接入 Claude 时重复封装请求、鉴权与解析的痛点，旧做法是自行封装 HTTP 或跨语言桥接；此为工作流结构推理，非用户采用证据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料只有仓库星标数，未见开发者反馈、采用案例或讨论，无法判断 Rust 团队是否已把它纳入工作流；星标只反映关注度，不证明持续采用。</p>
+          <p>公开材料只有仓库星标（66→158）与官方文档条目，未见开发者反馈、issue 或采用案例，无法判断 Rust 团队是否已把它纳入工作流。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/rust" target="_blank" rel="noopener">anthropic-sdk-rust · 2026-11-28 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>这是 Anthropic 官方开源客户端，未见定价或收费路径，商业上更像生态投入而非独立收入来源；这是判断，不是已验证事实。</p>
+          <p>这是 Anthropic 官方开源客户端，未见定价或收费路径，商业上更像生态投入而非独立收入来源，属判断而非已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -158,7 +161,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-17。未发现仅限该覆盖范围。 · 2026-12-17</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-18。未发现仅限该覆盖范围。 · 2026-12-18</p>
       </div>
     </div>
   </section>
@@ -227,7 +230,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1156 个 →
+        AI + 开发 共 1188 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +322,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3941 个案例 · 178 份生意判断</span>
+    <span>4031 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-18</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

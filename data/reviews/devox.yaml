@@ -40,3 +40,43 @@
   usage_reason_en: 'Inference: if devox lets AI orchestrate research steps and persist them as records,
     it can reduce manual script chaining and evidence organization, so security firms and red teams would
     choose it for repetitive research tasks; actual deliverables are unverified.'
+- id: req-full-devox-2026-12-18
+  project_slug: devox
+  level: full
+  reviewed_at: '2026-12-18T02:03:51Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开材料只有“AI 安全研究 harness”一句定位，未说明输入、动作与交付物，无法还原具体任务、痛点与旧替代，需求强度存疑。
+    evidence_ids:
+    - ev-5bec3a2820c98f66
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 devox 仓库 README 与 issue/discussion，确认其具体输入、执行动作与交付物。
+  market: ''
+  job: 安全研究人员在漏洞或渗透测试项目中，需要把侦察、验证与发现整理成可复核的研究记录。
+  job_en: Security researchers need to turn reconnaissance, validation, and findings into reviewable research
+    records during vulnerability or penetration-testing projects.
+  pain: 公开材料仅给出“AI 安全研究 harness”这一句描述，未说明研究步骤如何分散、证据整理具体卡在哪一步，痛点无法从事实中还原。
+  pain_en: Public material offers only the phrase 'AI security-research harness' and does not describe
+    how research steps are fragmented or where evidence organization breaks down, so the pain cannot be
+    reconstructed from facts.
+  current_alternative: 材料未披露研究人员当前用什么方式串联扫描器、脚本与笔记，替代方式只能推测。
+  current_alternative_en: The material does not disclose how researchers currently chain scanners, scripts
+    and notes; the alternative can only be guessed.
+  usage_reason: 推断：若 devox 能把研究步骤交给 AI 编排并沉淀为记录，可减少人工串联脚本与整理证据的环节；但仓库未说明输入、动作与交付物，选择理由尚无法成立。
+  usage_reason_en: 'Inference: if devox lets AI orchestrate research steps and persist them as records,
+    it could reduce manual script chaining and evidence organization; but the repository does not describe
+    inputs, actions or deliverables, so the reason to choose it cannot yet be established.'

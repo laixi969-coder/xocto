@@ -127,3 +127,45 @@
   usage_reason_en: 'Cannot be assessed: no harbor documentation, repository, or user feedback describes
     how it retains context or blocks actions, so no reduction of effort versus the old approach can be
     stated.'
+- id: req-full-harbor-2-2026-12-18
+  project_slug: harbor-2
+  level: full
+  reviewed_at: '2026-12-18T02:04:43Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 摘要声称解决编码代理跨会话失忆与越界修改，但全部公开证据指向 Harbor-UCLA 医疗中心与 Harbor Freight 工具零售，与编码代理产品无关，无法还原用户任务、痛点或旧替代。
+    evidence_ids:
+    - ev-66c61cd730e0b408
+    - ev-58e4a37a095fba89
+    - ev-a9c4984e232670bf
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 harbor 编码代理产品的官方仓库 README、issue/discussion 或官网文档，确认其记忆保存范围、防护栏拦截规则与代理操作示例。
+  market: ''
+  job: 开发团队在编码代理跨会话修改代码时，希望保存项目上下文并限制代理可执行的操作，以完成连续、可控的代码修改任务。
+  job_en: Development teams want to retain project context and constrain coding-agent actions across sessions
+    so that code edits remain continuous and controlled.
+  pain: 公开材料未提供任何关于编码代理失忆、重复说明或越界修改的用户痛点证据；现有证据均指向医疗中心或工具零售商，与编码代理无关。
+  pain_en: No public evidence supports user pain around coding-agent amnesia, repeated instructions, or
+    out-of-scope edits; all collected evidence concerns medical centers or a tool retailer, unrelated
+    to coding agents.
+  current_alternative: 公开材料未描述开发者当前如何绕过该问题，无法确认旧替代方式（如重复粘贴说明或人工审查）是否真实存在。
+  current_alternative_en: Public materials do not describe how developers currently work around this problem,
+    so it is unconfirmed whether alternatives such as re-pasting instructions or manual review actually
+    exist.
+  usage_reason: 由于没有任何可归因到 harbor 产品的公开事实，无法说明用户为何会选择它；摘要中的能力描述不能作为采用理由。
+  usage_reason_en: With no public facts attributable to the harbor product, there is no basis to explain
+    why users would choose it; capability descriptions in the summary cannot serve as adoption rationale.

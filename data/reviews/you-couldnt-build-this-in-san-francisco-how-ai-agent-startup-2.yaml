@@ -37,3 +37,47 @@
   usage_reason: 仅凭估值变化无法解释用户为何选择它；需先核清产品动作与旧做法的差异。
   usage_reason_en: Valuation change alone cannot explain why users choose it; the product action and its
     difference from current practice must first be established.
+- id: req-full-you-couldnt-build-this-in-san-francisco-how-ai-agent-startup-2-2026-12-18
+  project_slug: you-couldnt-build-this-in-san-francisco-how-ai-agent-startup-2
+  level: full
+  reviewed_at: '2026-12-18T02:09:18Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 材料只给出“AI 员工”定位、Slack/Teams 入口与 9,800+ 工具连接，未说明具体用户任务、输入材料、不采用的后果或任何用户痛点证据，无法判断需求是否刚性。
+    evidence_ids:
+    - ev-b064124b5ff94235
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Viktor 官网客户案例或部署文档，确认具体团队场景、输入材料、交付结果与付费方。
+  market: ''
+  job: 公开材料仅显示 Viktor 是驻留在 Slack 和 Microsoft Teams 中、连接 9,800+ 工具的“AI 员工”，可产出报告、仪表盘、代码和营销活动；但未说明具体是哪类团队、在什么触发条件下、处理什么输入材料、完成哪一项可核对的任务，因此无法还原具体工作场景。
+  job_en: Public material only shows Viktor as an 'AI employee' living in Slack and Microsoft Teams, connecting
+    to 9,800+ tools and producing reports, dashboards, code and campaigns; it does not identify which
+    team, under what trigger, handling what input material, to complete which verifiable task, so no concrete
+    job can be reconstructed.
+  pain: 材料未给出任何用户痛点证据：没有用户抱怨、旧流程耗时、错误率或客户案例说明不采用 Viktor 会失去什么。产品功能清单本身不能作为痛点证据。
+  pain_en: 'The material provides no user pain evidence: no complaints, old-workflow time cost, error
+    rates or customer cases showing what is lost without Viktor. A feature list is not pain evidence.'
+  current_alternative: 材料未说明用户目前如何完成同一任务；可推断的旧做法是团队成员在 Slack/Teams 中手动调用多个 SaaS 工具并自行整理报告、仪表盘或代码，但这只是结构推理，缺少公开事实支撑。
+  current_alternative_en: The material does not state how users currently complete the same task; the
+    inferable alternative is team members manually calling multiple SaaS tools inside Slack/Teams and
+    assembling reports, dashboards or code themselves, but this is structural inference without public
+    factual support.
+  usage_reason: 推断：若团队已在 Slack/Teams 中工作，Viktor 通过直接连接 9,800+ 工具并在对话内产出报告、仪表盘、代码或营销活动，可省去在多个工具间切换与手工汇总的步骤，因此需要跨工具产出交付物的团队可能选择它；但公开材料没有用户反馈或案例证实这一动机。
+  usage_reason_en: 'Inference: if a team already works in Slack/Teams, Viktor could remove tool-switching
+    and manual aggregation by connecting 9,800+ tools and producing reports, dashboards, code or campaigns
+    in-conversation, so teams needing cross-tool deliverables might choose it; however, no public user
+    feedback or case confirms this motivation.'

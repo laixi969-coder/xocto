@@ -41,3 +41,53 @@
     intent, developers can reduce switching among repositories and Q&A communities and manual filtering,
     so they would choose it when investigating unfamiliar code or seeking reference implementations. Actual
     retrieval quality and traceability remain unverified.'
+- id: req-full-覆盖-25-亿真实源码anysearch-全面升级代码搜索能力-2026-12-18
+  project_slug: 覆盖-25-亿真实源码anysearch-全面升级代码搜索能力
+  level: full
+  reviewed_at: '2026-12-18T02:09:40Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者按意图在海量源码中定位可复用实现的需求，痛点是关键词搜索难以表达代码意图、需跨仓库与问答社区反复切换；公开产品说明与 公开代码仓库 技能仓库支持该任务结构，属工作流推理，检索质量未核验。
+    evidence_ids:
+    - ev-b4739f2537d20855
+    - ev-48d8b501bd9fe8f4
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品介绍与 公开代码仓库 技能仓库，缺开发者使用反馈、issue 讨论或客户案例，无法判断共识是否形成；市场检索未发现该产品在中文或英文生态的公开采用记录。
+    evidence_ids:
+    - ev-b4739f2537d20855
+    - ev-0c8d60aff4bb9fd2
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费方或收入路径；公开代码仓库 技能仓库提到 API key 可选、匿名访问可用，暗示可能有 API 收费，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-b4739f2537d20855
+  - gate: truth
+    status: insufficient
+    reason: 未披露检索准确率、结果可追溯性或人工确认机制，交付确定性尚无法核验；公开代码仓库 仓库仅说明输入、调用与输出示例，未给出质量指标。
+    evidence_ids:
+    - ev-b4739f2537d20855
+  next_validation: 追踪 AnySearch 官方产品页与 公开代码仓库 仓库的 issue、discussion 及 README 更新，核验代码检索流程、结果可追溯性与定价信息。
+  market: ''
+  job: 开发者在接手陌生代码库、排查报错或寻找可复用实现时，打开 AnySearch 输入自然语言问题，由 AI 在覆盖2.5亿以上真实源码的库中检索并返回相关代码片段，再自行判断是否适用。
+  job_en: Developers taking over an unfamiliar codebase, debugging an error or looking for a reusable
+    implementation open AnySearch, type a natural-language question, and let the AI search a corpus of
+    over 250 million real source files and return relevant snippets for them to judge.
+  pain: 公开材料未提供开发者抱怨原文；从任务结构推断，痛点是关键词搜索难以表达代码意图，开发者需在多个仓库、文档和问答社区之间反复切换并逐层筛选，才能找到可参考的实现，不解决会拖慢排查与复用进度。
+  pain_en: Public materials provide no developer complaints; inferred from task structure, the pain is
+    that keyword search poorly expresses code intent, forcing developers to switch repeatedly among repositories,
+    docs and Q&A communities and filter layer by layer to find a usable implementation, which slows debugging
+    and reuse.
+  current_alternative: 通用搜索引擎、公开代码仓库 等代码托管平台内置搜索、Stack Overflow 等问答社区，或直接克隆并阅读仓库源码。
+  current_alternative_en: General web search, built-in search on code hosting platforms such as public
+    code repository, Q&A communities such as Stack Overflow, or cloning and reading repository source
+    directly.
+  usage_reason: 推断：相较在搜索引擎、代码托管平台搜索和问答社区之间切换并逐层筛选，AnySearch 通过自然语言意图直接在海量真实源码中检索并返回相关片段，减少跨站点搬运与人工过滤的步骤；因此开发者在排查陌生代码或寻找参考实现时会选择它，实际检索质量与结果可追溯性尚未核验。
+  usage_reason_en: 'Inference: compared with switching among search engines, code-hosting search and Q&A
+    communities and filtering layer by layer, AnySearch uses natural-language intent to search a large
+    real-source corpus and return relevant snippets directly, cutting cross-site copying and manual filtering;
+    that is why developers would choose it when investigating unfamiliar code or seeking reference implementations,
+    though actual retrieval quality and traceability remain unverified.'

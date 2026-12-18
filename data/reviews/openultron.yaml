@@ -222,3 +222,58 @@
     commands through a ~0.1s local path without a model call, and can fall back to local Ollama, removing
     the connectivity wait and speech upload; privacy-conscious or network-constrained PC users would pick
     it offline or on weak networks.'
+- id: req-full-openultron-2026-12-18
+  project_slug: openultron
+  level: full
+  reviewed_at: '2026-12-18T02:06:52Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决个人 PC 用户用语音完成问答与系统指令的需求，痛点是云端语音需上传、弱网不可用与误唤醒；公开材料显示离线唤醒、本地回退与仅响应本人声音的交付闭环，属工作流结构推理，尚无用户抱怨或案例直接佐证。
+    evidence_ids:
+    - ev-8e6707833cf3bb7c
+    - ev-32b90f78cfb9493f
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有项目自述与聚合页描述，未见用户评价、issue 讨论或持续使用记录；英文生态仅标为 emerging，中文生态未发现，无法判断目标用户是否形成采用共识。
+    evidence_ids:
+    - ev-3719d3c43c93501d
+    - ev-8e6707833cf3bb7c
+  - gate: model
+    status: insufficient
+    reason: 产品宣称 $0 使用并依赖免费模型与本地 Ollama，公开材料未说明谁付费、是否有订阅或企业版；这是模式缺口，不否定需求，但存在仅靠免费资源与开发者热情维持的风险。
+    evidence_ids:
+    - ev-8e6707833cf3bb7c
+    - ev-5fdf0c78292cabea
+  - gate: truth
+    status: insufficient
+    reason: 公开材料列出桌面控制、屏幕读取、Gmail 与密钥脱敏等能力，但未见部署文档、可复现实测或安全边界说明；语音指令执行系统操作能否确定性交付、误操作如何拦截尚缺公开证据。
+    evidence_ids:
+    - ev-32b90f78cfb9493f
+    - ev-3719d3c43c93501d
+  next_validation: 追踪 OpenUltron 仓库的 issue、discussion 与 README 部署文档，确认是否有用户报告实际部署场景、替代的旧流程及语音执行系统指令的失败或安全边界记录。
+  market: ''
+  job: 个人 PC 用户在桌面办公或居家环境中，对着电脑说出问题或指令，处理语音输入、屏幕内容与日历/邮件等材料，完成问答、查资料、提醒与系统操作，并得到本地语音回复。
+  job_en: A personal PC user, while working at the desktop or at home, speaks questions or commands to
+    the computer, processing voice input, screen content, calendar and email material to complete Q&A,
+    lookups, reminders and system actions, and receives a local voice reply.
+  pain: 公开材料强调语音助手要“只认你的声音、不响应电视或陌生人”，并支持离线唤醒与本地 Ollama 回退；这指向云端语音助手需上传语音、弱网或断网时不可用、以及误唤醒打断工作的痛点。这是从产品能力与任务结构作出的推断，尚无用户抱怨或案例直接佐证。
+  pain_en: Public materials stress that the assistant should know only the user's voice and not respond
+    to the TV or a stranger, and support offline wake word with local Ollama fallback; this points to
+    pain from cloud assistants uploading voice, being unusable on weak or no network, and false wake-ups
+    interrupting work. This is inferred from product capability and task structure, not from user complaints
+    or cases.
+  current_alternative: 公开材料未直接描述旧做法；按任务结构推断，用户目前会用云端语音助手或手动键鼠操作完成同类问答与系统指令，前者依赖网络与账号，后者需要切换窗口和输入。
+  current_alternative_en: Public materials do not directly describe the old approach; by task structure,
+    users currently rely on cloud voice assistants or manual keyboard and mouse work for similar Q&A and
+    system commands, the former depending on network and accounts, the latter requiring window switching
+    and typing.
+  usage_reason: 推断：相较云端语音助手，OpenUltron 用离线唤醒词在本地判定是否响应，并用免费模型或本地 Ollama 完成推理，减少语音上传与联网依赖；相较手动操作，它把唤醒、识别、执行与语音回复串成一次对话。在意隐私或处于弱网环境的
+    PC 用户会在这些情况下选择它。
+  usage_reason_en: 'Inference: compared with cloud voice assistants, OpenUltron uses an offline wake word
+    to decide locally whether to respond and uses free models or local Ollama for inference, reducing
+    voice upload and network dependence; compared with manual operation, it chains wake, recognition,
+    execution and voice reply into one conversation. Privacy-conscious or weak-network PC users would
+    choose it in those situations.'

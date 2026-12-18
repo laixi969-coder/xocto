@@ -84,3 +84,48 @@
     command-line tools while keeping the main KV cache unbroken, reducing repeated context loading and
     manual switching; teams facing high main-agent cost or context pressure would choose it when working
     on a codebase.'
+- id: req-full-agent-offload-2026-12-18
+  project_slug: agent-offload
+  level: full
+  reviewed_at: '2026-12-18T02:02:04Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决主代理处理代码库时上下文占用与调用成本高的问题，把读取、审查和限定编辑分派给本地代理命令行并保持缓存连续；旧流程与交付对象可还原，属工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-cc630f0893cdaa24
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 87 增至 88 只反映关注度，缺少 issue、讨论或用户反馈说明开发者是否实际采用并持续使用。
+    evidence_ids:
+    - ev-cc630f0893cdaa24
+    - ev-42c671e9f3689050
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未说明付费方、收费方式或商业服务边界；可能由使用该工具的开发团队自用或企业支持，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-cc630f0893cdaa24
+  - gate: truth
+    status: insufficient
+    reason: 说明提到机械护栏，但未公开编辑范围限制、失败回退与人工确认机制，限定编辑能否确定性交付仍缺文档支撑。
+    evidence_ids:
+    - ev-cc630f0893cdaa24
+  next_validation: 收集仓库 README、issue 与 discussion 中关于护栏配置、限定编辑示例和失败处理机制的公开说明。
+  market: ''
+  job: 开发团队在运行主代理处理代码库时，把读取、审查和限定编辑分派给本地代理命令行，同时保留主代理上下文。
+  job_en: Development teams running a main agent on a codebase dispatch reads, reviews and scoped edits
+    to local agent command-line tools while preserving the main context.
+  pain: 公开说明指出主代理需保持 KV 缓存不中断，而读取、审查和限定编辑若全部由主代理承担会占用上下文并推高调用成本；这是从产品说明与工作流结构推出的痛点，尚无用户抱怨或案例佐证。
+  pain_en: The public description states the main agent must keep an unbroken KV cache, and routing all
+    reads, reviews and scoped edits through it consumes context and raises call costs; this pain is inferred
+    from the product description and workflow structure, with no user complaints or cases yet.
+  current_alternative: 由主代理直接完成全部读取、审查和编辑，或开发者手工切换到本地命令行代理并自行搬运结果。
+  current_alternative_en: Having the main agent perform all reads, reviews and edits directly, or developers
+    manually switching to local command-line agents and copying results back.
+  usage_reason: 推断：相较主代理全量处理或手工切换，它通过 MCP 服务把读取、审查和限定编辑分派给本地代理命令行并保持主代理缓存连续，减少上下文重复加载与手工搬运；主代理成本或上下文压力高的开发团队会在处理大代码库时选择它。
+  usage_reason_en: 'Inference: compared with handling everything in the main agent or switching manually,
+    it dispatches reads, reviews and scoped edits to local agent CLIs via an MCP server while keeping
+    the main cache continuous, reducing repeated context loading and manual copying; teams facing high
+    main-agent cost or context pressure would choose it on large codebases.'

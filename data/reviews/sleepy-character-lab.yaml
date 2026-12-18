@@ -213,3 +213,52 @@
     matches assets from libraries and outputs multi-view renders at once, removing the step of drawing
     each view and manually keeping outfit and hair consistent, so indie developers and character designers
     needing a reusable asset pack quickly would choose it; public material shows no actual usage or payment.'
+- id: req-full-sleepy-character-lab-2026-12-18
+  project_slug: sleepy-character-lab
+  level: full
+  reviewed_at: '2026-12-18T02:07:53Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决角色设定从文字到多视角资产包的产出需求，痛点在于逐张出图与跨视角对齐的重复劳动；公开说明给出角色卡、素材库匹配、多视角渲染与人工确认的完整输入—动作—交付闭环，属工作流结构推理，尚无用户抱怨或案例佐证。
+    evidence_ids:
+    - ev-9a7c3ae526866438
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 114 增至 195，说明英文开发者社区持续关注，但星标只反映关注度，不能证明目标用户已把它留在角色设计工作流中；中文生态检索未发现相关公开资料，缺少 issue、讨论或使用反馈。
+    evidence_ids:
+    - ev-9a7c3ae526866438
+    - ev-dae68e6a3e540cbd
+    - ev-a8a7bdbc233ebcd6
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未披露定价、付费主体或收入路径；可能由独立开发者自用或工作室内部采用，属判断而非已验证事实，缺少任何付费或采购公开记录。
+    evidence_ids:
+    - ev-9a7c3ae526866438
+  - gate: truth
+    status: insufficient
+    reason: 公开说明称最终设计仍需人工确认，边界表述清楚，但缺少可复现的渲染输出样例、部署文档或 issue 记录，无法核对多视角一致性与素材匹配的稳定交付程度。
+    evidence_ids:
+    - ev-9a7c3ae526866438
+  next_validation: 追踪该仓库的 issue、discussion 与 README 更新，查找用户提交的渲染输出样例或使用反馈，以核对多视角一致性与素材匹配的实际交付效果。
+  market: ''
+  job: 独立游戏开发者或角色设计师在立项早期需要为多个角色确定外观设定时，把一段文字描述转成结构化角色卡，并从发型、服装、鞋款、姿态素材库中组合出多视角渲染图，形成可复用的角色资产包，再人工确认定稿。
+  job_en: An indie game developer or character designer in early production needs to turn a text description
+    into a structured character card, combine hair/outfit/shoe/pose library assets into multi-view renders,
+    and produce a reusable character asset pack for human sign-off.
+  pain: 公开材料只说明产品能力，未给出用户抱怨；从工作流结构推断，角色设定需要反复手绘或逐张生成再对齐多视角，发型、服装、鞋款与姿态分散在不同文件里，改一处设定就要重做多张图，且不同角色之间难以保持一致的资产复用。
+  pain_en: Public materials describe capabilities, not user complaints; by workflow inference, character
+    design requires repeated hand-drawing or per-image generation with multi-view alignment, hair/outfit/shoe/pose
+    assets scattered across files, and rework of many images whenever one setting changes.
+  current_alternative: 公开材料未记录用户现有做法；结构上对应的旧方式是手绘设定稿、用通用文生图工具逐张出图后人工对齐，或在 Blender/PSD 等工具中手工拼装素材并自行整理资产文件。
+  current_alternative_en: Public materials do not record current practice; the structurally corresponding
+    alternatives are hand-drawn concept sheets, per-image generation with general text-to-image tools
+    followed by manual alignment, or manual asset assembly in Blender/PSD with self-managed files.
+  usage_reason: 推断：相较逐张出图再人工对齐，它把角色描述先固化为结构化角色卡，再从发型、服装、鞋款、姿态素材库中按卡匹配组合并输出多视角渲染，减少重复出图与跨视角对齐的手工步骤，并留下可复用的资产包；独立开发者在需要批量产出多个角色设定、又希望本地保存资产时更可能选择它。
+  usage_reason_en: 'Inference: instead of generating images one by one and aligning them by hand, it fixes
+    the description into a structured character card, matches and combines hair/outfit/shoe/pose library
+    assets, and outputs multi-view renders, cutting repeated generation and cross-view alignment while
+    leaving a reusable asset pack; indie developers producing multiple character sheets who want assets
+    kept locally are the likely adopters.'

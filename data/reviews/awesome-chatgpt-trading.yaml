@@ -215,3 +215,57 @@
     committee voting, backtests and Alpaca paper/live orders in one flow with a decision log, cutting
     the step of moving data and manually recording rationale across tools; individual traders or students
     testing strategies would pick it at the learning or trial stage.'
+- id: req-full-awesome-chatgpt-trading-2026-12-18
+  project_slug: awesome-chatgpt-trading
+  level: full
+  reviewed_at: '2026-12-18T02:02:53Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决个人量化者把多空判断、回测与 Alpaca 下单串成可复核流程的需求，痛点是手动拼脚本、分散下单和决策依据难追溯；公开仓库说明已给出输入、动作与交付闭环，属工作流结构推理，尚无用户抱怨或损失数据量化痛点强度。
+    evidence_ids:
+    - ev-0da121c0a4dc9a62
+    - ev-da036af8da5d8cfc
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏从 576 增至 1,166，说明英文开发者社区持续关注；但收藏只反映关注度，公开材料没有 issue、讨论或用户反馈证明目标用户已把它留在交易工作流中，强场景仍待观察。
+    evidence_ids:
+    - ev-0da121c0a4dc9a62
+    - ev-da036af8da5d8cfc
+  - gate: model
+    status: insufficient
+    reason: 这是开源仓库，公开材料未给出定价、付费主体或收入路径；可能的钱来自个人用户为托管服务或模板付费，或交易平台合作，但均为判断而非已验证事实，存在仅靠关注度续命的风险。
+    evidence_ids:
+    - ev-da036af8da5d8cfc
+  - gate: truth
+    status: insufficient
+    reason: 仓库声称支持回测、多空委员会和 Alpaca 模拟/实盘下单并保留人工确认，但公开材料没有可复现的回测结果、部署文档或安全边界说明，无法确认交付稳定发生及实盘风险控制是否到位。
+    evidence_ids:
+    - ev-0da121c0a4dc9a62
+    - ev-da036af8da5d8cfc
+  next_validation: 追踪该 公开代码仓库 仓库的 issue、discussion 与 README 部署文档，确认是否有用户报告实际部署、替代了哪套旧流程，以及回测与实盘下单的可复现结果。
+  market: ''
+  job: 个人量化交易者或金融专业学生，在笔记本上处理行情与回测脚本、准备 Alpaca 模拟或实盘下单时，需要把多空观点、回测结果和下单动作串成一条可复核的交易决策流程，并保留人工确认最终仓位。
+  job_en: An individual quant trader or finance student, working on a laptop with market data and backtest
+    scripts before placing Alpaca paper or live orders, needs to turn bull/bear views, backtest results
+    and order actions into one reviewable trading-decision workflow while retaining human confirmation
+    of final positions.
+  pain: 公开材料显示旧流程需要手动拼回测脚本、分别接入代理并手动下单；结构推理下，多空判断、回测与下单分散会带来重复搬运、决策依据难追溯和误下单风险，但公开材料没有用户抱怨或损失数据来量化痛点强度。
+  pain_en: Public materials show the old workflow requires manually stitching backtest scripts, wiring
+    agents separately and placing orders by hand; by structural inference, splitting bull/bear judgment,
+    backtesting and order placement creates repeated handoffs, hard-to-trace rationale and order-entry
+    risk, though public materials contain no user complaints or loss data to quantify intensity.
+  current_alternative: 公开材料指向的替代方式是个人在笔记本上手动拼回测脚本、分别使用 Vibe-Trading、TradingAgents 或 OpenAI Agents SDK，再手动在
+    Alpaca 下单；仓库本身也提供从零学习量化交易的路径。
+  current_alternative_en: The alternative indicated by public materials is manually stitching backtest
+    scripts on a laptop, using Vibe-Trading, TradingAgents or OpenAI Agents SDK separately, and then placing
+    Alpaca orders by hand; the repository also offers a learn-quant-from-zero path.
+  usage_reason: 推断：相较手动拼接脚本和分散下单，该仓库把多空委员会投票、回测和 Alpaca 模拟/实盘下单串成一条流程并输出交易决策日志，减少脚本与订单之间的手工搬运，同时保留人工确认仓位；因此想快速搭建可复核
+    AI 交易流程的个人量化者或学生会选择它。
+  usage_reason_en: 'Inference: compared with manually stitching scripts and placing orders separately,
+    the repository chains bull/bear committee voting, backtesting and Alpaca paper/live order placement
+    into one flow and outputs a trading-decision log, reducing manual handoffs between scripts and orders
+    while keeping human position confirmation; individual quant traders or students wanting a reviewable
+    AI trading workflow would therefore choose it.'

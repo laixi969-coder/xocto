@@ -167,3 +167,49 @@
     matching, and frame rendering into a single agent-skill invocation, removing frame-by-frame editing
     and template-fitting steps, so creators or marketing teams needing a data-recap video on a short deadline
     would choose it at annual or quarterly moments.'
+- id: req-full-wrap-anything-2026-12-18
+  project_slug: wrap-anything
+  level: full
+  reviewed_at: '2026-12-18T02:09:17Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决年度回顾节点把结构化数据做成 Wrapped 风格短视频的需求，痛点在于手工筛选数据、套模板、逐帧剪辑耗时且门槛高；公开说明已给出输入—动作—交付闭环，属工作流结构推理，尚无用户抱怨或采用证据。
+    evidence_ids:
+    - ev-92104ea13d307c72
+  - gate: consensus
+    status: insufficient
+    reason: 仓库 star 从 354 增至 403 仅说明开发者关注度上升，属规模与关注度证据；缺少 issue、discussion 或用户反馈说明谁在何种场景实际使用，不能证明持续采用。
+    evidence_ids:
+    - ev-92104ea13d307c72
+    - ev-a144b4e879910b5e
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或收入路径；这是判断而非已验证事实，可能来自创作者订阅或营销团队采购，但均无公开证据支撑。
+    evidence_ids:
+    - ev-92104ea13d307c72
+  - gate: truth
+    status: insufficient
+    reason: 公开说明称可输出 30–90 秒视频，但缺少可复现的渲染结果、部署文档或失败案例，交付确定性与人工审核边界尚未核验。
+    evidence_ids:
+    - ev-92104ea13d307c72
+  next_validation: 追踪该仓库的 issue 与 discussion，确认实际使用场景、输出视频样例及是否出现付费或部署记录。
+  market: ''
+  job: 内容创作者或营销团队在年度回顾、数据复盘节点，把用户行为日志、业务 KPI 等结构化数据交给 agent 技能，生成一条 30–90 秒的 Wrapped 风格短视频并直接发布到社媒。
+  job_en: A content creator or marketing team at a year-in-review or data-recap moment hands structured
+    data (user behavior logs, business KPIs) to an agent skill to produce a 30–90 second Wrapped-style
+    short video and publish it to social media.
+  pain: 公开材料只说明产品能力，未给出用户抱怨；从工作流结构推断，旧做法需人工筛选数据、套模板、逐帧剪辑，年度回顾节点时间紧、数据叙事门槛高，不做的代价是错过社媒年度内容窗口。
+  pain_en: Public materials state only product capability, not user complaints; by workflow inference,
+    the old path requires manual data selection, template matching and frame-by-frame editing, and the
+    year-end window is tight, so skipping it means missing the social year-in-review moment.
+  current_alternative: 公开材料未说明用户现有做法；结构上可推断为剪辑软件（如剪映、Premiere）手工套模板，或外包给视频制作方，或直接放弃数据可视化视频。
+  current_alternative_en: Public materials do not describe current practice; structurally it is likely
+    manual template editing in tools like CapCut or Premiere, outsourcing to video producers, or skipping
+    data-visualization video entirely.
+  usage_reason: 推断：相较手工剪辑，agent 技能把数据筛选、模板匹配和逐帧渲染合并为一次调用，省去逐帧剪辑与模板对齐步骤，因此手上有结构化数据、又缺剪辑人力的创作者或营销团队会在年度节点选择它。
+  usage_reason_en: 'Inference: versus manual editing, the agent skill collapses data selection, template
+    matching and frame rendering into one call, removing frame-by-frame editing and template alignment,
+    so creators or marketing teams with structured data but no editing capacity would pick it at year-end.'

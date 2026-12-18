@@ -1240,3 +1240,45 @@
   usage_reason_en: 'Inference: versus manual testing or a single-AI review, the workflow splits source-reading
     and blind-attack into two opposing AI roles, reducing manual attack-case construction and cross-checking,
     suited to small teams without dedicated security testers doing pre-release self-checks.'
+- id: req-full-adversarial-testing-skill-2026-12-18
+  project_slug: adversarial-testing-skill
+  level: full
+  reviewed_at: '2026-12-18T02:02:07Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“让两个 AI 对打来测你的产品：一个读源码，一个蒙着眼当黑客”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该仓库的 README、issue 与 discussion 及公开评测记录，确认双 AI 对打的实际漏洞产出、误报率与是否有人持续用于发布前自测。
+  market: ''
+  job: 开发者在发布前或安全评审前，把自家产品源码交给一个读源码的 AI，再让另一个不看源码的 AI 以黑盒黑客视角攻击，产出可复现的漏洞清单与修复建议。
+  job_en: A developer, before release or a security review, hands their product source to one AI that
+    reads the code and a second AI that attacks it blind as a black-box hacker, to produce a reproducible
+    vulnerability list and fixes.
+  pain: 公开材料只给出产品说明（一个读源码、一个盲测对打），未提供用户抱怨或案例；从工作流结构推断，痛点在于人工渗透测试昂贵且排期长、单模型自审容易与作者共享盲区，不测则漏洞在发布后暴露。
+  pain_en: Public materials give only the product description (one AI reads source, one attacks blind)
+    with no user complaints or cases; by workflow inference the pain is that manual pentesting is costly
+    and slow to schedule and single-model self-review shares the author's blind spots, while skipping
+    testing lets vulnerabilities surface after release.
+  current_alternative: 公开材料未说明用户当前做法；结构上对应人工渗透测试、SAST/依赖扫描工具、以及让单个 LLM 直接做代码安全审查。
+  current_alternative_en: Public materials do not state current practice; structurally the alternatives
+    are manual pentesting, SAST/dependency scanners, and asking a single LLM to review code for security.
+  usage_reason: 推断：相较人工渗透测试需排期与预算、单模型审查易与作者共享盲区，该工作流用两个角色分离的 AI 自动完成“读源码—盲测攻击—出报告”，省去排期与人工编写攻击用例的步骤，适合预算有限、需在每次发布前快速自测的独立开发者与小团队。
+  usage_reason_en: 'Inference: versus scheduling and paying for manual pentests, or a single model that
+    shares the author''s blind spots, the workflow uses two role-separated AIs to run read-source, blind-attack,
+    and report automatically, removing scheduling and manual attack-case writing; suited to indie developers
+    and small teams needing quick pre-release self-testing.'

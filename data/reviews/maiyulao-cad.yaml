@@ -99,3 +99,58 @@
     checks inside an AI coding environment, reducing the steps of installing CAD software, converting
     formats and manually checking items; engineering or manufacturing teams needing fast DWG/DXF processing
     without CAD licenses may choose it.'
+- id: req-full-maiyulao-cad-2026-12-18
+  project_slug: maiyulao-cad
+  level: full
+  reviewed_at: '2026-12-18T02:05:37Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决工程图纸算量、审图、改图依赖 CAD 软件与人工核对的问题：输入 DWG/DXF，动作是读取、测量、比对与修改，交付为材料清单、尺寸、矢量 PDF 或差异结果，闭环可还原；此为工作流结构推理，具体精度未核验。
+    evidence_ids:
+    - ev-247dfe14558a1872
+    - ev-9d65139186ac07bd
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标由 128 增至 256 再到 411，仅说明开发者关注度上升，属规模与关注度证据；材料中没有用户评价、客户案例或重复使用记录，无法证明工程团队已将其留在工作流中。
+    evidence_ids:
+    - ev-247dfe14558a1872
+    - ev-4728c1e85b63454c
+    - ev-9d65139186ac07bd
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未披露定价、付费客户或收入路径；可能的买方是工程与制造团队或使用 AI 编程环境的开发者，但这是判断而非已验证事实，存在只有关注没有付费路径的风险。
+    evidence_ids:
+    - ev-247dfe14558a1872
+    - ev-9d65139186ac07bd
+  - gate: truth
+    status: insufficient
+    reason: 材料只列出绘图、算量、审图、差异检查等能力，未说明算量与审图的精度、人工复核边界及错误责任归属，尚不能确认交付可确定性发生。
+    evidence_ids:
+    - ev-247dfe14558a1872
+    - ev-4728c1e85b63454c
+  next_validation: 收集仓库 issue、discussion 或可复现实测，核验 DWG/DXF 算量、审图与改图结果的精度及人工复核边界。
+  market: ''
+  job: 工程或制造团队收到 DWG/DXF 图纸后，在 Claude Code、Cursor 等 AI 编程环境中让模型读取图纸，完成算量、审图、材料清单与版本差异检查，并输出尺寸、矢量 PDF 或
+    GIS 瓦片；设计人员在没有 AutoCAD 或 ODA 的机器上修改图纸并导出矢量 PDF。
+  job_en: Engineering or manufacturing teams receiving DWG/DXF drawings use an AI coding environment (Claude
+    Code, Cursor, etc.) to have the model read the drawing, run quantity takeoff, drawing review, bill-of-materials
+    and version diff checks, and output dimensions, vector PDF or GIS tiles; designers edit drawings and
+    export vector PDFs on machines without AutoCAD or ODA.
+  pain: 公开材料显示该工具以“无需 AutoCAD 或 ODA”为前提，说明旧流程中处理 DWG/DXF 需要 CAD 许可、格式转换和人工逐项测量统计；不解决则团队在没有 CAD 环境时无法直接读取图纸，算量与审图只能靠人工核对，版本差异也难以及时发现。
+  pain_en: The public material frames the tool around 'no AutoCAD or ODA required', implying the old workflow
+    needs CAD licenses, format conversion and manual item-by-item measurement; without a fix, teams lacking
+    a CAD environment cannot read drawings directly, quantity takeoff and review fall back to manual checking,
+    and version differences are hard to catch.
+  current_alternative: 使用 AutoCAD、ODA 工具或人工在图纸中测量、统计材料并比对版本，再把结果整理成表格或 PDF；没有许可时则依赖他人代看或转换格式。
+  current_alternative_en: Using AutoCAD, ODA tools or manual measurement and material counting in drawings,
+    then comparing versions and compiling results into spreadsheets or PDFs; without a license, relying
+    on others to view the drawing or on format conversion.
+  usage_reason: 推断：它把图纸读取、测量、材料清单和差异检查直接放进 AI 编程环境，省去先安装 CAD 软件、转换格式再人工逐项核对的步骤；缺少 CAD 许可、又需要快速处理 DWG/DXF
+    的工程或制造团队会在这种情形下选择它。
+  usage_reason_en: 'Inference: it places drawing reading, measurement, bill-of-materials and diff checks
+    directly inside an AI coding environment, removing the steps of installing CAD software, converting
+    formats and manually checking items; engineering or manufacturing teams without CAD licenses that
+    need fast DWG/DXF processing would choose it in that situation.'

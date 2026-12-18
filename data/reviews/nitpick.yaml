@@ -41,3 +41,47 @@
     leaks, reducing the step of filtering real issues from many style comments, so security-sensitive
     teams or maintainers may choose it; public materials do not yet provide false-positive rates or adoption
     evidence.'
+- id: req-full-nitpick-2026-12-18
+  project_slug: nitpick
+  level: full
+  reviewed_at: '2026-12-18T02:06:30Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决合并前审查代码时漏掉缺陷与安全泄露、又被无关风格意见干扰的问题，但公开证据只有词典对 nitpick 的定义和一条市场覆盖查询，没有任何产品说明、用户反馈或旧流程记录，无法确认痛点强度与交付确定性。
+    evidence_ids:
+    - ev-69546d5bb8597d52
+    - ev-b5dd80af1644eeea
+    - ev-f64b900be117379d
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Nitpick 官方仓库的 README、issue、discussion 或可复现实测，核验其缺陷与安全泄露检出率、误报率及实际审查流程。
+  market: ''
+  job: 开发团队在合并拉取请求前，由维护者或审查者处理代码改动，识别缺陷与安全泄露并决定是否合并。
+  job_en: Development teams, through maintainers or reviewers, process code changes before merging a pull
+    request to identify bugs and security leaks and decide whether to merge.
+  pain: 公开材料没有提供任何关于人工审查耗时、漏检缺陷或安全泄露、或现有工具产生大量无关风格挑刺的用户反馈、案例或可观察行为；仅有产品简介声称要减少 nitpick，这属于功能承诺而非痛点证据。
+  pain_en: Public materials provide no user feedback, cases, or observable behavior about manual review
+    time, missed bugs or security leaks, or existing tools producing irrelevant style nitpicks; only the
+    product summary claims to reduce nitpicks, which is a feature promise rather than pain evidence.
+  current_alternative: 公开材料未记录开发团队当前实际使用的替代方式；只能从行业常识推断为人工审查、现有代码审查工具或静态分析工具，但没有任何证据说明这些替代方式在具体团队中的使用情况或不足。
+  current_alternative_en: Public materials do not record the alternatives development teams actually use
+    today; only industry common sense suggests manual review, existing code review tools, or static analysis
+    tools, but there is no evidence of their use or shortcomings in specific teams.
+  usage_reason: 推断：若 Nitpick 能在合并前直接读取代码改动并只标出缺陷与安全泄露，它可减少开发者从大量风格意见中筛选真正问题的步骤，因此安全敏感团队或维护者可能选择它；但公开材料没有误报率、检出率或采用证据，无法确认这一选择理由成立。
+  usage_reason_en: 'Inference: if Nitpick can read code changes before merge and flag only bugs and security
+    leaks, it could reduce the step of filtering real issues from many style comments, so security-sensitive
+    teams or maintainers might choose it; however, public materials provide no false-positive rate, detection
+    rate, or adoption evidence to confirm this rationale.'

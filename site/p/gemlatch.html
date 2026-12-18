@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-17</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-18</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>当前替代是手工把代码粘贴进 Gemini 网页对话、再把结果贴回编辑器，或直接购买更多 API token、等待主代理完成；公开材料未提供用户自述的替代流程细节。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未直接说明旧做法；从产品定位推断，工程师当前可能手动在 Gemini 网页端复制粘贴代码、直接消耗主代理 token 调用子代理，或使用其他 MCP 桥接工具。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势：免费网页端模型正被拆解为可嵌入本地流水线的子代理节点，开发者不再按 token 为每个辅助任务付费。切入：面向跑多代理编码流水线的团队，把免费额度池化做成调度层，按交付 patch 数而非席位收费。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较手工复制粘贴，gemlatch 通过官方 MCP 把 Gemini 网页端作为子代理接入本地代理，自动发送提示、校验 Task 状态后才发送、以沙箱补丁形式落盘并支持回滚，省去手工搬运代码与担心改坏仓库的步骤，因此额度紧张或需要并行子任务的工程师会在长任务阻塞时选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 gemlatch 仓库的 issue 与 discussion，收集用户报告的实际使用场景、替代流程与 Gemini 界面变动导致的故障频率。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较手动复制粘贴或消耗主代理 token，gemlatch 通过官方 MCP 把 Gemini 网页端接入本地编码代理，并以沙箱补丁和回滚减少手动搬运与修改失控的负担；当工程师希望用 Gemini 免费额度执行子任务且需要可回滚的代码修改时，会选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 gemlatch 仓库的 issue、discussion 与 release 记录，收集目标工程师在何种编码任务中部署、替代了哪一步旧流程以及是否持续使用的公开证据。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>使用 Claude Code、Cursor 等本地编码代理的工程师，在代理额度耗尽或等待长任务时，需要把一段代码修改任务交给另一个模型执行，并拿到可回滚的本地补丁。</p>
-      <p>公开材料显示 Gemini 网页端界面会变动导致自动化失效（需按文本与无障碍属性定位 Chat/Task 控件并在无法确认时以退出码 13 拒绝发送），说明用户已在用脚本驱动网页端；结构推理上，代理额度耗尽或长任务阻塞会打断编码流程，手工复制粘贴代码到网页再贴回本地既慢又易错。</p>
+      <p>使用 Claude Code、Cursor 等本地编码代理的工程师，在需要让子代理执行代码修改但主代理 token 额度紧张或等待成本高时，把 Gemini 网页端作为子代理接入本地工作区，完成代码修改并安全回滚。</p>
+      <p>公开材料显示产品主打“0-token-wait subagent”和“省额子代理”，并强调沙箱补丁与回滚；结构推理表明，工程师在本地编码代理中调用子代理时面临 token 消耗、等待和修改不可控的痛点，但公开用户抱怨或量化代价尚未出现。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决编码代理额度耗尽或长任务阻塞时无法并行处理代码修改的需求，痛点是流程被打断且手工搬运代码易错；公开发布记录显示界面变动即导致自动化失效并以退出码 13 拒绝发送，说明已有脚本化使用行为。此为工作流结构推理，尚无用户自述痛点。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较手工复制粘贴，gemlatch 通过官方 MCP 把 Gemini 网页端作为子代理接入本地代理，自动发送提示、校验 Task 状态后才发送、以沙箱补丁形式落盘并支持回滚，省去手工搬运代码与担心改坏仓库的步骤，因此额度紧张或需要并行子任务的工程师会在长任务阻塞时选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 gemlatch 仓库的 issue 与 discussion，收集用户报告的实际使用场景、替代流程与 Gemini 界面变动导致的故障频率。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决工程师在本地编码代理中调用子代理时的 token 消耗、等待与修改不可控问题；公开材料显示其以官方 MCP 接入 Gemini 网页端并提供沙箱补丁与回滚，结构推理可还原旧流程与不采用代价，但缺少用户痛点原话。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较手动复制粘贴或消耗主代理 token，gemlatch 通过官方 MCP 把 Gemini 网页端接入本地编码代理，并以沙箱补丁和回滚减少手动搬运与修改失控的负担；当工程师希望用 Gemini 免费额度执行子任务且需要可回滚的代码修改时，会选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 gemlatch 仓库的 issue、discussion 与 release 记录，收集目标工程师在何种编码任务中部署、替代了哪一步旧流程以及是否持续使用的公开证据。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,37 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决编码代理额度耗尽或长任务阻塞时无法并行处理代码修改的需求，痛点是流程被打断且手工搬运代码易错；公开发布记录显示界面变动即导致自动化失效并以退出码 13 拒绝发送，说明已有脚本化使用行为。此为工作流结构推理，尚无用户自述痛点。</p>
+          <p>它解决工程师在本地编码代理中调用子代理时的 token 消耗、等待与修改不可控问题；公开材料显示其以官方 MCP 接入 Gemini 网页端并提供沙箱补丁与回滚，结构推理可还原旧流程与不采用代价，但缺少用户痛点原话。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/DicSeek/gemlatch" target="_blank" rel="noopener">gemlatch · 2026-11-30 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料只有项目自述与发布说明，未见独立用户评价、issue 讨论或采用规模数据，无法判断目标工程师是否形成持续使用共识；仓库收藏等关注度不能替代采用证据。</p>
+          <p>公开仓库显示 457 个 star，说明开发者社区有关注；但缺少 issue、discussion 或用户评价证明目标工程师持续采用，关注度不能替代共识证据。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/DicSeek/gemlatch" target="_blank" rel="noopener">gemlatch · 2026-11-30 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料未披露定价、付费主体或收入路径，单文件 Rust 二进制与 MCP 集成暗示面向个人开发者，但这是判断而非已验证事实；缺少 to C 或 to B 的付费证据。</p>
+          <p>公开材料未披露定价、付费主体或收入路径；从开源单文件工具形态推断可能面向个人开发者免费使用或后续商业化，但这是判断而非已验证事实。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/DicSeek/gemlatch" target="_blank" rel="noopener">gemlatch · 2026-11-30 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>已有支持</strong>
           </div>
-          <p>发布记录显示发送前校验 Task 选中状态、无法确认即以退出码 13 拒绝发送，且默认启用协议安全的密钥脱敏、支持沙箱补丁与回滚，交付失败时不会静默改坏仓库，安全与人工边界有公开依据。</p>
+          <p>公开 release 说明显示其通过文本与无障碍属性定位 Gemini 的 Chat/Task 控件，切换后校验选中状态，无法验证 Task 时以退出码 13 失败关闭且不发送提示；默认密钥脱敏与沙箱补丁回滚提供了可核对的安全边界。</p>
         </article>
       </div>
     </details>
@@ -157,7 +166,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-17。未发现仅限该覆盖范围。 · 2026-12-17</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-18。未发现仅限该覆盖范围。 · 2026-12-18</p>
       </div>
     </div>
   </section>
@@ -236,7 +245,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1156 个 →
+        AI + 开发 共 1188 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -328,7 +337,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3941 个案例 · 178 份生意判断</span>
+    <span>4031 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-18</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

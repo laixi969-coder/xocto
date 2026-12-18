@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-17</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-18</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未直接描述用户现有做法；从产品定位推断，旧替代是云端语音助手（需联网与订阅、语音上传）以及手动键盘鼠标操作或系统自带快捷方式。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未直接描述旧做法；按任务结构推断，用户目前会用云端语音助手或手动键鼠操作完成同类问答与系统指令，前者依赖网络与账号，后者需要切换窗口和输入。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势：本地推理成本骤降让零云端、零订阅的个人 AI 助手从极客玩具变成大众可用选项。切入：从隐私敏感行业（医疗、律所、政府）的本地语音交互需求入手，把离线唤醒加本地推理打包成按部署节点收费的企业版，而非只服务开发者社区。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较云端语音助手，产品用离线唤醒词在本地触发、把系统指令走约 0.1 秒的本地路径而不调用模型，并允许切到本地 Ollama，从而省去联网等待与语音上传这一步；在意隐私或网络受限的 PC 用户会在离线或弱网时选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 OpenUltron 的 公开代码仓库 仓库 issue、discussion 与 release 说明，确认实际部署场景、离线唤醒与本地回退的可复现结果，以及是否有用户报告持续使用。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较云端语音助手，OpenUltron 用离线唤醒词在本地判定是否响应，并用免费模型或本地 Ollama 完成推理，减少语音上传与联网依赖；相较手动操作，它把唤醒、识别、执行与语音回复串成一次对话。在意隐私或处于弱网环境的 PC 用户会在这些情况下选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 OpenUltron 仓库的 issue、discussion 与 README 部署文档，确认是否有用户报告实际部署场景、替代的旧流程及语音执行系统指令的失败或安全边界记录。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>个人 PC 用户在桌面办公或居家场景下，对着电脑说出时间、音量、媒体、亮度、锁屏、启动应用等系统指令，或提出问答与查资料请求，希望无需键盘操作即可得到本地语音回复。</p>
-      <p>公开材料显示产品把时间、音量、媒体、亮度、锁屏、启动应用等指令走约 0.1 秒的本地路径、不调用模型，并支持离线唤醒词与本地 Ollama 回退；据此推断，痛点在于云端语音助手需联网、需订阅、语音上传云端，以及简单系统指令也要等待模型往返。</p>
+      <p>个人 PC 用户在桌面办公或居家环境中，对着电脑说出问题或指令，处理语音输入、屏幕内容与日历/邮件等材料，完成问答、查资料、提醒与系统操作，并得到本地语音回复。</p>
+      <p>公开材料强调语音助手要“只认你的声音、不响应电视或陌生人”，并支持离线唤醒与本地 Ollama 回退；这指向云端语音助手需上传语音、弱网或断网时不可用、以及误唤醒打断工作的痛点。这是从产品能力与任务结构作出的推断，尚无用户抱怨或案例直接佐证。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决 PC 用户免键盘完成系统指令与问答的需求，痛点是云端助手需联网订阅、上传语音且简单指令也要等模型；公开材料显示本地路径约 0.1 秒、离线唤醒与本地 Ollama 回退，交付为本地语音回复，属工作流结构推理。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较云端语音助手，产品用离线唤醒词在本地触发、把系统指令走约 0.1 秒的本地路径而不调用模型，并允许切到本地 Ollama，从而省去联网等待与语音上传这一步；在意隐私或网络受限的 PC 用户会在离线或弱网时选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 OpenUltron 的 公开代码仓库 仓库 issue、discussion 与 release 说明，确认实际部署场景、离线唤醒与本地回退的可复现结果，以及是否有用户报告持续使用。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决个人 PC 用户用语音完成问答与系统指令的需求，痛点是云端语音需上传、弱网不可用与误唤醒；公开材料显示离线唤醒、本地回退与仅响应本人声音的交付闭环，属工作流结构推理，尚无用户抱怨或案例直接佐证。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较云端语音助手，OpenUltron 用离线唤醒词在本地判定是否响应，并用免费模型或本地 Ollama 完成推理，减少语音上传与联网依赖；相较手动操作，它把唤醒、识别、执行与语音回复串成一次对话。在意隐私或处于弱网环境的 PC 用户会在这些情况下选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 OpenUltron 仓库的 issue、discussion 与 README 部署文档，确认是否有用户报告实际部署场景、替代的旧流程及语音执行系统指令的失败或安全边界记录。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,28 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决 PC 用户免键盘完成系统指令与问答的需求，痛点是云端助手需联网订阅、上传语音且简单指令也要等模型；公开材料显示本地路径约 0.1 秒、离线唤醒与本地 Ollama 回退，交付为本地语音回复，属工作流结构推理。</p>
+          <p>它解决个人 PC 用户用语音完成问答与系统指令的需求，痛点是云端语音需上传、弱网不可用与误唤醒；公开材料显示离线唤醒、本地回退与仅响应本人声音的交付闭环，属工作流结构推理，尚无用户抱怨或案例直接佐证。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料只有产品说明与仓库描述，未见用户评价、issue 讨论或持续使用记录；英文生态仅标为 emerging，中文生态未发现，无法判断目标用户是否形成稳定使用共识。</p>
+          <p>公开材料只有项目自述与聚合页描述，未见用户评价、issue 讨论或持续使用记录；英文生态仅标为 emerging，中文生态未发现，无法判断目标用户是否形成采用共识。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>产品主打 $0 与免费云端模型，公开材料未说明谁付费、是否有订阅或企业授权；这是判断而非已验证事实，付费路径与单位经济均未核验。</p>
+          <p>产品宣称 $0 使用并依赖免费模型与本地 Ollama，公开材料未说明谁付费、是否有订阅或企业版；这是模式缺口，不否定需求，但存在仅靠免费资源与开发者热情维持的风险。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料未提供可复现的部署文档、实测结果或安全边界说明，无法确认离线唤醒与本地回退在真实设备上能否确定性交付，也未说明系统指令执行的权限与人工边界。</p>
+          <p>公开材料列出桌面控制、屏幕读取、Gmail 与密钥脱敏等能力，但未见部署文档、可复现实测或安全边界说明；语音指令执行系统操作能否确定性交付、误操作如何拦截尚缺公开证据。</p>
         </article>
       </div>
     </details>
@@ -157,7 +157,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-17。未发现仅限该覆盖范围。 · 2026-12-17</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-18。未发现仅限该覆盖范围。 · 2026-12-18</p>
       </div>
     </div>
   </section>
@@ -183,25 +183,25 @@
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://github.com/codeWithNitish01/OpenUltron" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">OpenUltron</span>
-        <span class="row-desc">开源信息 · 面向在意隐私或网络受限的用户，OpenUltron 在本地 PC 上跑一套免订阅语音助手：离线唤醒词触发，用 NVIDIA Nemotron 或 OpenRouter 免费模型做推理，也可切到本地 Ollama。用户对着电脑说话即可完成问答、查资料、执行系统指令，全程无需把语音上传云端，最终交付是一段本地语音回复。</span>
-        <span class="row-tail">2026-11-28</span>
+      <li><a href="https://github.com/codeWithNitish01/OpenUltron/tree/main" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">github.com</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://github.com/TerraRoot3/OpenUltron" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">github.com</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
       </div></a></li>
       <li><a href="https://skillsllm.com/skill/openultron" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">skillsllm.com</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
       </div></a></li>
-      <li><a href="https://github.com/TerraRoot3/OpenUltron" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">github.com</span>
-        <span class="row-desc">用户痛点 · 如果你想要的是“能执行、能交付、能持续协作”的 AI 桌面平台，OpenUltron 就是为此而生。 Super-agent desktop: multi-model, tools &amp; MCP, sub-agent dispatch, Feishu/Telegram/DingTalk in-chat. . - TerraRoot3/OpenUltron.</span>
-        <span class="row-tail"></span>
-      </div></a></li>
-      <li><a href="https://github.com/codeWithNitish01/OpenUltron/tree/main" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">github.com</span>
-        <span class="row-desc">用户痛点</span>
-        <span class="row-tail"></span>
+      <li><a href="https://github.com/codeWithNitish01/OpenUltron" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">OpenUltron</span>
+        <span class="row-desc">开源信息 · 面向在意隐私或网络受限的用户，OpenUltron 在本地 PC 上跑一套免订阅语音助手：离线唤醒词触发，用 NVIDIA Nemotron 或 OpenRouter 免费模型做推理，也可切到本地 Ollama。用户对着电脑说话即可完成问答、查资料、执行系统指令，全程无需把语音上传云端，最终交付是一段本地语音回复。</span>
+        <span class="row-tail">2026-11-28</span>
       </div></a></li>
     </ul>
   </section>
@@ -241,7 +241,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E7%94%9F%E6%B4%BB">
-        AI + 生活 共 351 个 →
+        AI + 生活 共 359 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -333,7 +333,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3941 个案例 · 178 份生意判断</span>
+    <span>4031 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-18</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

@@ -83,30 +83,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-17</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-18</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未说明现有替代方式；结构推理上，开发者目前靠手动重述上下文、把计划写进提示词或外部笔记、或依赖代理自身的会话记忆来续接任务。</dd></div>
+      <div><dt>替代了什么</dt><dd>开发者目前靠手动重写提示、把计划贴进文件或 README、依赖代理自带的长上下文与记忆功能来续接任务；公开材料未说明 hi-harness 具体替代其中哪一步。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势：AI 编码代理正从单次对话走向长任务执行，持久计划记忆成为刚需层。切入：从多步开发工作流（自动部署、跨文件重构）切入，按任务完成度收费而非按席位，比卖通用 agent 框架更窄更准。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较手动重述计划，hi-harness 在代理外层持久记录计划进度并主动跟进下一步，省去每轮重新交代上下文这一步，因此跑长链路多步任务的开发者会在代理频繁丢计划时选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 hi-harness 仓库的 issue 与 discussion，确认是否有开发者报告在具体多步编码任务中部署、替代了手动重述计划的旧流程，以及交付是否稳定。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：若 hi-harness 能在代理外层持久保存计划与进度并在下一轮自动注入，开发者就不必每次中断后重写上下文，长任务可跨会话续跑；这属于结构推理，尚无用户反馈证实。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 hi-harness 仓库的 README、issue 与 discussion，确认实际集成方式、部署案例及用户对跨会话续跑效果的公开反馈。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>使用 Codex、Pi 或 OpenClaw 的开发者，在跑跨多轮、多步骤的编码任务（如重构、批量修复、长链路调试）时，需要让代理记住已制定的计划并持续推进下一步，而不是每轮重新交代上下文。</p>
-      <p>公开产品说明指出代理会丢失已制定的计划、需要用户手动重新交代上下文；结构推理上，多步编码任务中每轮重述计划会打断工作流并增加遗漏步骤的风险。该痛点强度尚无用户反馈或案例直接佐证。</p>
+      <p>使用 Codex、Pi 或 OpenClaw 跑多步编码任务的开发者，在会话中断或上下文窗口耗尽后，需要让代理继续按原计划推进下一步，而不是重新交代目标与进度。</p>
+      <p>公开说明称代理会“记住计划并主动跟进”，反向说明旧流程中计划与进度会随会话丢失，开发者需手动重述上下文；这是产品说明加工作流推理，尚无用户抱怨或案例直接佐证强度。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决开发者用 Codex、Pi 或 OpenClaw 跑多步任务时代理丢失计划、需手动重述上下文的问题；公开说明给出任务、痛点与交付动作，结构推理上不解决会导致步骤遗漏与重复交代，但痛点强度缺用户反馈佐证。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较手动重述计划，hi-harness 在代理外层持久记录计划进度并主动跟进下一步，省去每轮重新交代上下文这一步，因此跑长链路多步任务的开发者会在代理频繁丢计划时选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 hi-harness 仓库的 issue 与 discussion，确认是否有开发者报告在具体多步编码任务中部署、替代了手动重述计划的旧流程，以及交付是否稳定。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决多步编码代理中途丢失计划、需手动重述上下文的问题；不解决的后果是长任务反复重启。公开说明仅给出能力承诺，痛点强度属工作流结构推理，尚无用户抱怨或案例佐证。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：若 hi-harness 能在代理外层持久保存计划与进度并在下一轮自动注入，开发者就不必每次中断后重写上下文，长任务可跨会话续跑；这属于结构推理，尚无用户反馈证实。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 hi-harness 仓库的 README、issue 与 discussion，确认实际集成方式、部署案例及用户对跨会话续跑效果的公开反馈。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -114,28 +114,31 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决开发者用 Codex、Pi 或 OpenClaw 跑多步任务时代理丢失计划、需手动重述上下文的问题；公开说明给出任务、痛点与交付动作，结构推理上不解决会导致步骤遗漏与重复交代，但痛点强度缺用户反馈佐证。</p>
+          <p>它解决多步编码代理中途丢失计划、需手动重述上下文的问题；不解决的后果是长任务反复重启。公开说明仅给出能力承诺，痛点强度属工作流结构推理，尚无用户抱怨或案例佐证。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库收藏从 278 增至 528 说明社区关注度上升，但收藏与关注不能证明目标开发者已持续采用或将其留在工作流中；缺少 issue、讨论或用户反馈佐证强场景。</p>
+          <p>仓库收藏从 326 增至 563，说明英文开发者社区持续关注，但收藏属关注度而非采用或留存证据；中文生态未检索到相关公开资料，强场景与持续使用仍缺证据。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://hi-harness.com/" target="_blank" rel="noopener">hi-harness · 2026-11-30 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料未披露定价、付费主体或收入路径；作为开源项目，钱可能来自开发者自付、团队采购或赞助，这是判断而非已验证事实，缺定价页不反推需求不成立。</p>
+          <p>公开材料未披露定价、付费主体或商业模式；作为开源项目，钱可能来自开发者自付、企业采购或赞助，这是判断而非已验证事实，付费路径尚未核验。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开说明承诺记住计划并主动跟进，但缺少部署文档、可复现实测或 issue 记录来确认交付能否稳定发生，以及人工介入与安全边界如何界定。</p>
+          <p>公开说明未给出集成方式、部署文档或可复现的交付结果，计划记忆能否稳定跨会话生效、人工与安全边界如何界定均缺公开证据。</p>
         </article>
       </div>
     </details>
@@ -158,7 +161,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-17。未发现仅限该覆盖范围。 · 2026-12-17</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-18。未发现仅限该覆盖范围。 · 2026-12-18</p>
       </div>
     </div>
   </section>
@@ -227,7 +230,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1156 个 →
+        AI + 开发 共 1188 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +322,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3941 个案例 · 178 份生意判断</span>
+    <span>4031 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-18</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

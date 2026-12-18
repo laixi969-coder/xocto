@@ -39,3 +39,48 @@
   usage_reason_en: 'Inference: compared with building from scratch by hand, the workflow lets an agent
     generate an editable scene directly from a reference image, reducing the initial placement and modeling
     burden, so concept-stage artists may choose it.'
+- id: req-full-sensei-environment-workflow-2026-12-18
+  project_slug: sensei-environment-workflow
+  level: full
+  reviewed_at: '2026-12-18T02:07:43Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决参考图到可编辑 3D 场景的起步搭建需求，痛点是从零摆放地形、建筑与道具耗时；这是工作流结构推理，生成质量与返工量未核验。
+    evidence_ids:
+    - ev-0c3000e2c39de92c
+  - gate: consensus
+    status: insufficient
+    reason: 仓库仅有 48 个星标，缺少用户反馈、客户案例或讨论，无法判断是否形成采用共识；星标只反映关注度。
+    evidence_ids:
+    - ev-0c3000e2c39de92c
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未披露定价、付费路径或商业交付方式，买方与收费模式不明；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-0c3000e2c39de92c
+  - gate: truth
+    status: insufficient
+    reason: 未披露生成场景的实测质量、人工返工量与 Unreal 导出可用性，交付确定性缺少可核对结果。
+    evidence_ids:
+    - ev-0c3000e2c39de92c
+  next_validation: 收集该仓库的 issue、discussion 或可复现实测，核验从参考图生成 Blender 场景的质量与 Unreal Engine 导出可用性。
+  market: ''
+  job: 游戏或影视环境美术在前期概念阶段拿到一张参考图后，需要在 Blender 中搭出可继续编辑的 3D 场景，用于镜头预演或关卡原型，并可能再导入 Unreal Engine 继续制作。
+  job_en: Game or film environment artists who receive a single reference image at the concept stage need
+    an editable 3D scene in Blender for shot previsualization or level prototyping, possibly exported
+    to Unreal Engine for further work.
+  pain: 公开材料只说明该工作流从一张参考图生成写实环境；从零摆放地形、建筑与道具的耗时属于工作流结构推理，仓库未提供用户抱怨或返工数据。
+  pain_en: Public material only states the workflow builds photoreal environments from one reference image;
+    the time cost of placing terrain, buildings and props from scratch is a workflow-structure inference,
+    as the repo offers no user complaints or rework data.
+  current_alternative: 美术手工建模与摆放资产，或购买现成资产包后自行调整；这是对常规做法的推断，公开材料未记录具体替代流程。
+  current_alternative_en: Artists model and place assets by hand, or buy asset packs and adjust them manually;
+    this is an inference about common practice, not a documented alternative in the public material.
+  usage_reason: 推断：相较手工从零搭建，该工作流让 agent 直接依据参考图生成可编辑场景并可选导出 Unreal，减少初始摆放与建模的起步负担，因此前期概念阶段的美术可能选择它；尚无用户反馈证实这一动机。
+  usage_reason_en: 'Inference: compared with building from scratch by hand, the workflow lets an agent
+    generate an editable scene from a reference image with optional Unreal export, reducing initial placement
+    and modeling burden, so concept-stage artists may choose it; no user feedback confirms this motive
+    yet.'

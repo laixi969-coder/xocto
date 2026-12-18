@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-17</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-18</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>当前替代是手动在 Claude/Codex 与 Gemini CLI、OpenCode 等免费工具之间切换，自行判断任务难度并复制上下文；或直接全部用付费端、接受额度耗尽。公开材料未提供用户实际采用这些替代方式的记录。</dd></div>
+      <div><dt>替代了什么</dt><dd>开发者目前手动在 Claude Desktop、Codex 与 Gemini CLI、OpenCode 等免费工具之间切换，或直接全部使用付费 IDE 承担额度消耗；公开材料未展示其他自动路由方案。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势：AI 编程工具转向按用量计费后，成本路由成为开发者工作流的核心环节。切入：从不想为简单补全付高级费用这一具体痛点入手，做 AI IDE 工具链中间件；远期可走团队版按节省额度抽成。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较手动切换，freemux 通过一个 MCP 服务器把付费 IDE 变成路由器，按任务难度自动把简单与中等任务分发给免费 CLI，复杂任务留在付费端，省去判断难度、切换工具和搬运上下文这几步，因此额度紧张的重度用户会在日常编码中选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 freemux 仓库的 issue 与 discussion，确认是否有用户报告实际部署、路由准确性与额度节省结果，以及是否出现付费或赞助路径。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较手动切换，freemux 通过一个 Rust MCP 服务器把付费 IDE 变成路由器，按任务复杂度自动把简单与中等任务分发给免费 CLI，开发者无需离开当前 IDE 或复制上下文，因此额度紧张的重度用户会在日常编码中选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 freemux 仓库的 issue 与 discussion，确认是否有用户报告实际部署场景、额度节省结果或路由误判问题。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>使用 Claude Desktop、Codex 或 Antigravity 等付费 AI 编程工具的开发者，在写代码过程中遇到简单补全、样板代码和中等规模重构时，需要把这些任务交给更便宜的模型执行，同时把复杂推理留在付费端，以完成日常开发而不提前耗尽高级额度。</p>
-      <p>公开说明指出，简单与中等任务同样消耗高级额度，额度用尽后要么降级体验、要么额外付费；开发者需要手动在多个 CLI 之间切换、复制粘贴上下文，负担落在每次任务分发上。这是产品说明与工作流结构推理，尚无用户抱怨或案例直接佐证强度。</p>
+      <p>使用 Claude Desktop、Codex 或 Antigravity 等付费 AI IDE 的开发者，在写代码时遇到简单补全、样板代码和中等规模重构等任务，需要把这些任务交给合适的模型完成，同时把高级额度留给复杂推理。</p>
+      <p>公开说明指出，简单与中等任务同样消耗高级额度，开发者需要手动在多个 CLI 与 IDE 之间切换、复制上下文，额度耗尽后要么等待重置要么额外付费；这是产品说明支持的事实，痛点强度属于工作流结构推理。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决付费 AI 编程额度被简单任务消耗、需手动跨工具切换的痛点；不采用则额度提前耗尽或额外付费。公开说明已给出输入（任务）、动作（MCP 路由分发）与交付（终端一条命令完成），属工作流结构推理，尚无用户反馈佐证强度。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较手动切换，freemux 通过一个 MCP 服务器把付费 IDE 变成路由器，按任务难度自动把简单与中等任务分发给免费 CLI，复杂任务留在付费端，省去判断难度、切换工具和搬运上下文这几步，因此额度紧张的重度用户会在日常编码中选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 freemux 仓库的 issue 与 discussion，确认是否有用户报告实际部署、路由准确性与额度节省结果，以及是否出现付费或赞助路径。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决付费 AI IDE 中简单与中等任务消耗高级额度的需求，痛点是额度受限与手动切换多工具的摩擦；公开说明给出输入（IDE 任务）、动作（MCP 路由分发）与交付（终端一条命令完成分发），结构上成立，属工作流推理。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较手动切换，freemux 通过一个 Rust MCP 服务器把付费 IDE 变成路由器，按任务复杂度自动把简单与中等任务分发给免费 CLI，开发者无需离开当前 IDE 或复制上下文，因此额度紧张的重度用户会在日常编码中选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 freemux 仓库的 issue 与 discussion，确认是否有用户报告实际部署场景、额度节省结果或路由误判问题。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,37 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决付费 AI 编程额度被简单任务消耗、需手动跨工具切换的痛点；不采用则额度提前耗尽或额外付费。公开说明已给出输入（任务）、动作（MCP 路由分发）与交付（终端一条命令完成），属工作流结构推理，尚无用户反馈佐证强度。</p>
+          <p>它解决付费 AI IDE 中简单与中等任务消耗高级额度的需求，痛点是额度受限与手动切换多工具的摩擦；公开说明给出输入（IDE 任务）、动作（MCP 路由分发）与交付（终端一条命令完成分发），结构上成立，属工作流推理。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/adam0307a/freemux" target="_blank" rel="noopener">freemux · 2026-12-08 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库收藏数从 78 增至 181，说明开发者社区持续关注，但收藏与关注只反映注意力，不能证明目标用户已将其留在工作流或持续使用；缺少 issue、讨论或用户反馈说明实际采用场景。</p>
+          <p>仓库收藏从 78 增至 191，说明英文开发者社区持续关注，但收藏与关注不能证明目标用户已将其留在工作流或持续使用；缺少 issue、discussion 或用户反馈佐证强场景。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/adam0307a/freemux" target="_blank" rel="noopener">freemux · 2026-12-08 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源项目未见定价页或付费路径，钱可能来自开发者自用节省额度、企业采购或赞助，均属推断而非已验证事实；缺少任何收入或采购公开记录。</p>
+          <p>开源项目未披露定价、付费主体或单位经济；可能的路径是 to C 开发者自用或 to B 团队采购，但这是判断而非已验证事实，缺少付费与复购证据。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/adam0307a/freemux" target="_blank" rel="noopener">freemux · 2026-12-08 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料只有一句话产品说明，缺少部署文档、可复现实测或 issue，无法核对路由准确性、免费 CLI 额度限制与安全边界，交付确定性尚未被公开证据支撑。</p>
+          <p>公开材料未提供可复现的路由准确率、额度节省结果或安全边界说明；交付能否稳定发生、复杂任务是否被误分发，尚缺公开验证。</p>
         </article>
       </div>
     </details>
@@ -157,7 +166,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-17。未发现仅限该覆盖范围。 · 2026-12-17</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-18。未发现仅限该覆盖范围。 · 2026-12-18</p>
       </div>
     </div>
   </section>
@@ -226,7 +235,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1156 个 →
+        AI + 开发 共 1188 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +327,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3941 个案例 · 178 份生意判断</span>
+    <span>4031 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-18</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

@@ -83,30 +83,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-17</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-18</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未直接描述用户现有做法；从任务结构推断，替代方式是人工回看录像、用剪辑软件手动截取并逐平台上传，或使用直播平台自带的片段工具与第三方剪辑服务。</dd></div>
+      <div><dt>替代了什么</dt><dd>人工回看录像、用剪辑软件剪片，再手动上传到 Shorts 和 Reels；公开材料未说明是否使用其他自动剪辑工具。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势：短视频分发已成流主增长主引擎，但「直播→剪辑→多平台发布」仍靠人工。切入：做直播高光到短视频的自动化管线，按发布条数收费，先吃游戏与技术类高频直播者，再扩展电商直播。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较人工回看与逐平台上传，该工具自动检测高光时刻、由 Claude 判断哪些片段值得剪，并从用户自有账号发布，从而省去逐段回看筛选和重复上传这两步；需要定期把长直播转成短视频的主播或运营会在直播结束后选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 operator-clipper 仓库的 issue、discussion 与 README 部署文档，确认实际部署者身份、自动发布成功率与人工复核环节。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较人工回看整段录像再剪辑上传，该工具自动检测高光时刻、由 Claude 判断片段价值并从自有账号发布，省去回看定位和逐平台上传两步，适合直播后需要持续产出短视频的主播。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 operator-clipper 仓库的 README、issue 与 discussion，核验实际部署者是否为主播或内容运营、自动发布前是否有审核环节以及高光判断的误剪反馈。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>主播或内容运营在每次 2–8 小时直播或回放结束后，需要从长录像中挑出 30–90 秒的高光片段，剪成竖版短视频并发布到 Shorts 和 Reels，以延续直播内容的二次分发。</p>
-      <p>公开说明显示产品针对的是长录像回看、挑片段、剪辑与逐平台上传的整条流程；按工作流结构推理，2–8 小时素材逐段回看并判断哪段值得剪是重复且耗时的负担，不剪则直播内容无法进入短视频分发。公开材料未给出用户自述的耗时或放弃率。</p>
+      <p>主播或内容运营在每次 2–8 小时直播结束后，处理直播录像，剪出 30–90 秒高光短视频并发布到 Shorts 和 Reels。</p>
+      <p>长直播录像需要人工回看定位高光、剪辑并逐平台上传，耗时且重复；公开材料未给出具体耗时或频率数据。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决直播结束后把 2–8 小时录像剪成 30–90 秒短视频并分发到 Shorts/Reels 的需求，痛点是逐段回看筛选与逐平台上传的重复负担，不剪则直播内容无法二次分发；此为工作流结构推理，公开材料未含用户自述痛点。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较人工回看与逐平台上传，该工具自动检测高光时刻、由 Claude 判断哪些片段值得剪，并从用户自有账号发布，从而省去逐段回看筛选和重复上传这两步；需要定期把长直播转成短视频的主播或运营会在直播结束后选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 operator-clipper 仓库的 issue、discussion 与 README 部署文档，确认实际部署者身份、自动发布成功率与人工复核环节。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决直播后把长录像剪成短视频并分发到 Shorts/Reels 的需求，痛点是人工回看、剪辑与逐平台上传的重复负担；产品以检测高光、Claude 判断、自有账号发布形成闭环，属工作流结构推理。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较人工回看整段录像再剪辑上传，该工具自动检测高光时刻、由 Claude 判断片段价值并从自有账号发布，省去回看定位和逐平台上传两步，适合直播后需要持续产出短视频的主播。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 operator-clipper 仓库的 README、issue 与 discussion，核验实际部署者是否为主播或内容运营、自动发布前是否有审核环节以及高光判断的误剪反馈。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -114,28 +114,31 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决直播结束后把 2–8 小时录像剪成 30–90 秒短视频并分发到 Shorts/Reels 的需求，痛点是逐段回看筛选与逐平台上传的重复负担，不剪则直播内容无法二次分发；此为工作流结构推理，公开材料未含用户自述痛点。</p>
+          <p>它解决直播后把长录像剪成短视频并分发到 Shorts/Reels 的需求，痛点是人工回看、剪辑与逐平台上传的重复负担；产品以检测高光、Claude 判断、自有账号发布形成闭环，属工作流结构推理。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库星标从 114 增至 134，说明英文生态开发者持续关注，但星标只反映关注度，不能证明主播或运营已将其留在工作流；缺少 issue、讨论或使用反馈说明谁在何种场景实际部署。</p>
+          <p>仓库星标从 122 增至 134，仅显示开发者关注，没有主播或内容运营的采用、留存或持续使用证据。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://theoperatorlogs.com" target="_blank" rel="noopener">operator-clipper · 2026-11-28 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源项目未见定价页或付费路径，Claude 调用成本与发布账号授权由谁承担不明；可能由自部署主播自付 API 费用，但这是判断而非已验证事实，缺少付费或采购记录。</p>
+          <p>未披露定价或付费路径；开源自部署可能由主播或内容团队自行承担 Claude 调用与部署成本，这是推断而非已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>自动检测高光、Claude 判断与自动发布能否稳定交付缺少可复现公开证据，误剪与账号发布的安全边界、人工复核环节均未在材料中说明。</p>
+          <p>未说明高光检测准确率、Claude 判断的误剪率、自动发布前的审核环节及账号安全边界，交付确定性缺公开证据。</p>
         </article>
       </div>
     </details>
@@ -158,7 +161,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-17。未发现仅限该覆盖范围。 · 2026-12-17</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-18。未发现仅限该覆盖范围。 · 2026-12-18</p>
       </div>
     </div>
   </section>
@@ -227,7 +230,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%88%9B%E4%BD%9C">
-        AI + 创作 共 471 个 →
+        AI + 创作 共 482 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +322,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3941 个案例 · 178 份生意判断</span>
+    <span>4031 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-18</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

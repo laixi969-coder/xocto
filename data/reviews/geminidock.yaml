@@ -225,3 +225,55 @@
     removing window switching and manual confirmation; compared with the API path, it reuses the local
     app without adding API billing. Thus macOS developers using Claude Code, Cursor, or Codex who need
     Gemini long-context capability would choose it when they want the agent loop to stay uninterrupted.'
+- id: req-full-geminidock-2026-12-18
+  project_slug: geminidock
+  level: full
+  reviewed_at: '2026-12-18T02:04:25Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是 macOS 编程代理需要 Gemini 长上下文时，手动开 GUI 弹窗打断自动流程或另付 API 费的问题；零弹窗 MCP/CLI 子代理让代理直接调用并取回结果。该判断基于产品说明与工作流结构推理，尚无用户抱怨或案例直接佐证痛点强度。
+    evidence_ids:
+    - ev-b7ff2f0bd59de030
+    - ev-bdcc21aed0484345
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏从 153 增至 889，说明开发者社区持续关注；但收藏只反映关注度，公开材料没有 issue、讨论或用户反馈证明目标用户已把它留在工作流中。
+    evidence_ids:
+    - ev-b7ff2f0bd59de030
+    - ev-bdcc21aed0484345
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或收入路径；作为开源 MCP/CLI 工具，可能的付费方是个人开发者或团队，但这是判断而非已验证事实，也未见融资叙事。
+    evidence_ids:
+    - ev-b7ff2f0bd59de030
+  - gate: truth
+    status: insufficient
+    reason: 公开说明承诺零弹窗后台调用，但缺少部署文档、可复现实测或 issue 记录来确认 Gemini.app 任务模式在无人值守下稳定返回结果，以及登录、配额与安全边界如何处理。
+    evidence_ids:
+    - ev-b7ff2f0bd59de030
+  next_validation: 追踪 GeminiDock 仓库的 issue、discussion 与 README 部署文档，确认是否有用户报告在 Claude Code/Cursor/Codex
+    中实际部署、替代了手动弹窗或 API，以及零弹窗调用的稳定性与边界。
+  market: ''
+  job: 在 macOS 上用 Claude Code、Cursor 或 Codex 跑代理任务时，开发者需要把长上下文分析或子任务交给 Gemini，并让结果自动回到当前工作流，而不是切到 Gemini.app
+    手动操作。
+  job_en: While running agent tasks in Claude Code, Cursor, or Codex on macOS, a developer needs to hand
+    long-context analysis or subtasks to Gemini and have the result return to the current workflow without
+    manually operating Gemini.app.
+  pain: 公开说明指出，过去调用 Gemini 长上下文能力只能手动打开 GUI 弹窗或支付 API 费用；前者打断代理自动执行，后者增加成本。这是产品说明与工作流结构推理，尚无用户抱怨或案例直接佐证痛点强度。
+  pain_en: The public description states that using Gemini's long-context capability previously required
+    manually opening a GUI popup or paying API fees; the former interrupts autonomous agent execution
+    and the latter adds cost. This is product description plus workflow inference, not direct user complaint
+    or case evidence.
+  current_alternative: 公开材料列出的旧做法是手动打开 Gemini.app 的 GUI 弹窗，或直接调用付费 Gemini API；未提供其他替代工具或用户实际采用比例。
+  current_alternative_en: The public material lists manually opening the Gemini.app GUI popup or calling
+    the paid Gemini API directly; it provides no other alternatives or adoption shares.
+  usage_reason: 推断：相较手动开弹窗，GeminiDock 把本机 Gemini.app 任务模式封装成零弹窗的 CLI/MCP 子代理，代理可直接调用并取回结果，省去人工切换与确认；相较
+    API，它复用本机应用。需要 Gemini 长上下文且已在 macOS 上使用这些编程代理的开发者，会在希望不中断自动流程时选择它。
+  usage_reason_en: 'Inference: versus manually opening a popup, GeminiDock wraps the local Gemini.app
+    task mode as a zero-popup CLI/MCP subagent that agents can call and retrieve results from, removing
+    manual switching and confirmation; versus the API, it reuses the local app. Developers who need Gemini
+    long context and already run these coding agents on macOS would choose it when they want the automated
+    flow uninterrupted.'

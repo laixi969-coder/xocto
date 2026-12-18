@@ -82,3 +82,49 @@
   usage_reason_en: 'Inference: AnywhereAI consolidates progress and pending items from multiple local
     and remote agents into one interface, so developers avoid switching windows to check each one; those
     managing several agents across machines would choose it as parallel tasks grow.'
+- id: req-full-anywhereai-2026-12-18
+  project_slug: anywhereai
+  level: full
+  reviewed_at: '2026-12-18T02:02:44Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多代理并行时进度分散、待办易漏的需求，旧做法是逐个终端查看并手工记录，工作流结构成立；此为结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-d1ad57ca5aca4d52
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从165升至195只反映关注度，缺少 issue、讨论或用户反馈说明开发者是否真的用它管理多代理工作流。
+    evidence_ids:
+    - ev-930925573a2ce03e
+  - gate: model
+    status: insufficient
+    reason: 自托管开源项目，公开材料未说明付费路径或商业交付方式，钱可能来自 to B 或 to VC，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-d1ad57ca5aca4d52
+  - gate: truth
+    status: insufficient
+    reason: 代理进度汇总的准确性与人工确认边界尚不清楚，缺少可复现实测或部署文档来核对承诺能否确定性交付。
+    evidence_ids:
+    - ev-d1ad57ca5aca4d52
+  next_validation: 收集该仓库的 issue 与 discussion，查看开发者是否报告多代理进度汇总的实际使用、误报或人工确认问题。
+  market: ''
+  job: 开发者在本地机器与远程服务器上同时运行 Claude Code、Codex 等多个编码代理时，需要把各代理的进度与待处理事项汇总到一处，并决定下一步把任务交给哪个代理执行。
+  job_en: Developers running several coding agents (Claude Code, Codex, etc.) across local machines and
+    remote servers need to consolidate each agent's progress and pending items in one place and decide
+    which agent to assign the next task to.
+  pain: 代理分散在不同终端和机器上，开发者要逐个切换窗口查看输出，容易漏掉待处理事项，也难以判断哪个任务已完成、哪个在等待人工确认；这是从产品说明与多代理并行工作流推出的结构判断，尚无用户反馈佐证。
+  pain_en: Agents are scattered across terminals and machines, so developers switch windows to read output,
+    risk missing pending items, and struggle to tell which task is done or awaiting human confirmation;
+    this is a structural inference from the product description and multi-agent workflow, not yet backed
+    by user feedback.
+  current_alternative: 逐个打开终端或编辑器窗口查看各代理输出，用笔记或聊天工具手工记录进度，或依赖各代理自带的会话界面。
+  current_alternative_en: Opening each terminal or editor window to read agent output, manually tracking
+    progress in notes or chat tools, or relying on each agent's own session UI.
+  usage_reason: 推断：AnywhereAI 把多个本地与 SSH 代理的进度和待处理事项汇总到同一界面，并通过桌面、网页、移动端访问，开发者不必逐个切换窗口核对状态，因此同时管理多台机器上多个代理、并行任务增多的人会在需要随时查看与分派时选择它。
+  usage_reason_en: 'Inference: AnywhereAI consolidates progress and pending items from multiple local
+    and SSH agents into one interface reachable from desktop, web and mobile, so developers avoid switching
+    windows to check status; those managing several agents across machines would choose it when parallel
+    tasks grow and they need to check and dispatch from anywhere.'

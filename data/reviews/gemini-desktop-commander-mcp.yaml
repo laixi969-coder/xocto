@@ -42,3 +42,48 @@
     into one click with 30-day tokens, removing setup and confirmation steps before each session, so developers
     who frequently invoke local execution tools would choose it for continuous tasks; the security cost
     of non-rotating tokens still needs assessment.
+- id: req-full-gemini-desktop-commander-mcp-2026-12-18
+  project_slug: gemini-desktop-commander-mcp
+  level: full
+  reviewed_at: '2026-12-18T02:04:20Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决本地执行工具接入时的授权配置与逐次确认痛点，把授权压缩为一次点击并延长令牌有效期，属于工作流结构推理；公开材料未给出用户抱怨或采用行为。
+    evidence_ids:
+    - ev-655078179c5965d4
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星标数，属于关注度信号，没有用户反馈、issue 讨论或采用案例说明开发者是否真的把它留在工作流里。
+    evidence_ids:
+    - ev-655078179c5965d4
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露付费路径，买方可能是开发者自用或团队内部采用，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-655078179c5965d4
+  - gate: truth
+    status: challenged
+    reason: 令牌30天有效且刷新不轮换，授权范围与本地命令执行边界未说明，安全与人工确认边界存在缺口。
+    evidence_ids:
+    - ev-655078179c5965d4
+  next_validation: 收集该仓库 README 与 issue 中关于授权范围、令牌轮换和本地命令执行边界的说明，以核验安全与交付确定性。
+  market: ''
+  job: 开发者在本地把 Gemini 通过 MCP 接到 Desktop Commander，处理本地文件与命令，需要先完成 OAuth 授权并逐次确认操作，才能拿到一个可用的本地执行会话。
+  job_en: Developers connecting Gemini to Desktop Commander over MCP locally must complete OAuth authorization
+    and confirm each action before obtaining a working local execution session for reading files and running
+    commands.
+  pain: 公开说明显示授权需手工配置 OAuth 回调、令牌30天有效且刷新不轮换、确认被压缩为一次点击，可推断旧流程中反复配置与逐次确认会打断连续任务；这是从项目说明与授权机制作出的结构推理，尚无用户抱怨或反馈佐证。
+  pain_en: The public description shows manual OAuth callback setup, 30-day tokens with non-rotating refresh,
+    and one-click approval; this implies repeated setup and per-action confirmation interrupt continuous
+    tasks, but it is a structural inference from the project description, not user-reported pain.
+  current_alternative: 手工配置 OAuth 客户端与回调地址，或直接使用 Desktop Commander 自带授权方式并逐次点击确认。
+  current_alternative_en: Manually configuring an OAuth client and callback URL, or using Desktop Commander's
+    built-in authorization with per-action confirmation clicks.
+  usage_reason: 相较手工配置 OAuth 并逐次确认，该代理把授权收敛为一次点击、令牌30天有效，减少了每次会话前的配置与确认步骤，因此频繁在本地调用执行工具的开发者会在需要连续任务时选择它；令牌不轮换的安全代价仍需评估。
+  usage_reason_en: Compared with manual OAuth setup and per-action confirmation, the proxy collapses authorization
+    into one click with 30-day tokens, removing setup and confirmation steps before each session, so developers
+    who frequently invoke local execution tools would choose it for continuous tasks; the security cost
+    of non-rotating tokens still needs assessment.

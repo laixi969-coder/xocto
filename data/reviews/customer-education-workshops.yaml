@@ -40,3 +40,53 @@
   usage_reason: 推断该公开样例库通过集中提供标准化示例脚本，减少培训人员自建环境的成本；但目前代码库仅为基础示例，缺少具体案例和用户采纳反馈。
   usage_reason_en: Inferred that the repository reduces preparation overhead by providing standardized
     demo scripts; however, current materials are minimal with limited adoption evidence.
+- id: req-full-customer-education-workshops-2026-12-18
+  project_slug: customer-education-workshops
+  level: full
+  reviewed_at: '2026-12-18T02:03:44Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决客户培训现场让非深度技术客户亲手跑通模型调用的需求，痛点是临时脚本与底层文档导致理解慢、现场易出错；仓库提供可运行的实操示例，交付动作明确。此为工作流结构推理，公开材料仅有仓库说明，无用户抱怨或案例佐证。
+    evidence_ids:
+    - ev-bea0c981b003e333
+    - ev-df281b955f3fa0fd
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 1 缓慢增至 3，属关注度而非采用证据；未见外部开发者讨论、issue 或客户案例，无法判断培训场景是否形成共识。
+    evidence_ids:
+    - ev-532c6005051b1fd8
+    - ev-df281b955f3fa0fd
+  - gate: model
+    status: insufficient
+    reason: 这是模型厂商的免费开源教学资产，公开材料未显示独立定价或付费路径；可能的付费方是厂商自身的企业销售与客户成功团队，属判断而非已验证事实。
+    evidence_ids:
+    - ev-bea0c981b003e333
+  - gate: truth
+    status: insufficient
+    reason: 仓库说明仅称公开演示，未公开完整演示模块代码与交付指南，能否在真实培训中确定性跑通端到端调用尚无法核对。
+    evidence_ids:
+    - ev-bea0c981b003e333
+    - ev-16c618e5711f7fe2
+  next_validation: 追踪该 公开代码仓库 仓库后续提交的演示模块代码、README 更新，以及外部使用者提交的 issue 或 discussion 反馈。
+  market: ''
+  job: 企业客户成功团队或解决方案架构师在向新客户做模型落地培训时，需要带着客户现场跑通一次端到端模型调用，让非深度技术客户亲手输入行业提示词与参数并看到结果。
+  job_en: Customer success teams or solution architects running onboarding workshops need to walk a new
+    client through an end-to-end model call live, letting non-deep-technical attendees enter industry
+    prompts and parameters and see the output.
+  pain: 公开材料只说明这是培训用公开演示，未直接记录用户抱怨；结构推理上，客户培训现场若只有底层 API 文档，讲师需临时拼脚本、现场调试，客户理解慢、答疑周期长，且演示失败会直接损害信任。
+  pain_en: Public material only states these are public demos for workshops and records no user complaints;
+    by structural inference, a live training session backed only by low-level API docs forces the instructor
+    to assemble ad-hoc scripts and debug on the spot, slowing client comprehension and eroding trust if
+    the demo breaks.
+  current_alternative: 讲师自行编写临时脚本、录制静态操作视频，或直接对着通用 API 文档在现场逐步调试解释。
+  current_alternative_en: Instructors write ad-hoc scripts, record static walkthrough videos, or debug
+    step by step against generic API documentation during the session.
+  usage_reason: 推断：相较临时拼脚本，该仓库把可运行的调用示例集中成一套，讲师可直接打开并让客户输入行业提示词与参数，省去现场搭环境与调试这一步，因此客户成功团队在需要让客户亲手体验调用链路时会选择它；目前仅有仓库说明与星标，尚无用户反馈佐证。
+  usage_reason_en: 'Inference: compared with assembling ad-hoc scripts, the repository bundles runnable
+    call examples so the instructor can open them and let the client enter industry prompts and parameters,
+    removing the on-site setup and debugging step; that is why customer success teams would pick it when
+    clients must try the call chain themselves. Only the repo description and stars exist today, with
+    no user feedback yet.'

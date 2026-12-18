@@ -41,3 +41,51 @@
     merchants can reduce waiting for funds and manually checking settlement records, making it more likely
     to be chosen as agent-shopping transaction volume rises; the report does not specify the payment actions
     or settlement timing.'
+- id: req-full-stablecoin-startup-coinflow-raises-42-million-to-speed-up-pa-2026-12-18
+  project_slug: stablecoin-startup-coinflow-raises-42-million-to-speed-up-pa
+  level: full
+  reviewed_at: '2026-12-18T02:08:04Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决智能体代用户下单后支付结算慢、人工对账负担重的问题；公开材料显示 Coinflow 提供 160+ 国家收款和 40+ 国家付款基础设施，结构推理认为商户需要更快到账和更少核对，痛点刚性且交付可确定。
+    evidence_ids:
+    - ev-51832245f0fadbfc
+    - ev-65e93d68ba17bda1
+  - gate: consensus
+    status: insufficient
+    reason: 融资报道说明资本关注，但公开材料没有商户采用、交易规模、持续使用或客户案例，无法判断智能体购物支付场景是否形成共识。
+    evidence_ids:
+    - ev-51832245f0fadbfc
+    - ev-65e93d68ba17bda1
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、收费方式或商户付费路径；按支付基础设施推断可能向商户或平台按交易收费，但这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-65e93d68ba17bda1
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明智能体交易的授权、退款、拒付责任和人工确认边界，无法核验承诺能否确定性交付以及安全与人工边界。
+    evidence_ids:
+    - ev-51832245f0fadbfc
+  next_validation: 收集 Coinflow 官方产品文档或商户案例，核验智能体购物支付的授权、结算时效和退款拒付处理流程。
+  market: ''
+  job: 电商或支付运营人员在 AI 智能体代用户下单后，处理订单、支付和结算信息，目标是让交易资金更快到账并减少人工对账。
+  job_en: E-commerce or payment operators handle orders, payments, and settlement information after AI
+    agents place purchases for users, aiming to speed up fund arrival and reduce manual reconciliation.
+  pain: 公开材料只说明 Coinflow 提供覆盖 160+ 国家的收款和 40+ 国家的付款基础设施，未直接描述智能体购物场景的痛点；结构推理认为，智能体下单后若支付与结算仍走传统网关和人工对账，商户会承担到账延迟、退款拒付核对和结算记录不一致的处理负担。
+  pain_en: 'Public materials only state that Coinflow offers pay-ins in 160+ countries and payouts in
+    40+; they do not directly describe agent-shopping pain. Structural inference: if payments and settlement
+    after agent orders still rely on traditional gateways and manual reconciliation, merchants bear delayed
+    fund arrival, refund/chargeback checking, and settlement-record mismatch burdens.'
+  current_alternative: 传统支付网关、银行卡结算、人工对账和商户后台处理。
+  current_alternative_en: Traditional payment gateways, card settlement, manual reconciliation, and merchant
+    back-office processing.
+  usage_reason: 推断：Coinflow 通过一次集成连接主要支付网络并支持全球收款与付款，若其稳定币结算能缩短智能体订单的资金到账时间，商户可减少等待到账和逐笔核对结算记录的步骤，因此在智能体购物交易量上升时更可能选择它；报道未说明具体支付动作和结算时效。
+  usage_reason_en: 'Inference: Coinflow connects to major payment networks through one integration and
+    supports global pay-ins and payouts; if its stablecoin settlement shortens fund arrival for agent
+    orders, merchants can reduce waiting for funds and manually checking settlement records, making it
+    more likely to be chosen as agent-shopping volume rises; the report does not specify the payment actions
+    or settlement timing.'

@@ -86,3 +86,51 @@
     alignment into one local pipeline, removing line-by-line recording and rework and supporting local
     LLMs; teams that publish multilingual videos often and care about voice consistency and local data
     handling would try it first.'
+- id: req-full-masis-dub-2026-12-18
+  project_slug: masis-dub
+  level: full
+  reviewed_at: '2026-12-18T02:05:48Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决已剪好视频发往多语言市场时的翻译配音需求，痛点是外包配音棚或人工逐句录制成本高、周期长且难保原说话人音色；产品以本地流水线完成翻译、合成与音轨对齐，交付物可核对。此为工作流结构推理，公开材料仅有产品说明，无用户抱怨或案例。
+    evidence_ids:
+    - ev-53d205780ced9df7
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库仅约 40 余星标，属关注度而非采用证据；未见用户评价、客户案例或重复使用记录，强场景是否被真实用户认可尚未形成公开共识。
+    evidence_ids:
+    - ev-53d205780ced9df7
+    - ev-9235780457bfbfc9
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价、付费路径或买方；钱可能来自内容团队或创作者的自用与自托管，也可能来自企业定制，这属于推断而非已验证事实。
+    evidence_ids:
+    - ev-53d205780ced9df7
+  - gate: truth
+    status: insufficient
+    reason: 600 多种语言与原声保留的承诺缺少可复现实测，音色一致性、音轨对齐质量与人工校对边界均未公开核验，交付确定性仍待确认。
+    evidence_ids:
+    - ev-53d205780ced9df7
+    - ev-9235780457bfbfc9
+  next_validation: 收集该仓库的 issue、discussion 或可复现实测记录，核验多语种配音的音色保留效果与实际交付流程。
+  market: ''
+  job: 内容团队在把已剪好的视频发往多语言市场时，输入原视频与字幕或文本，由模型完成翻译、语音合成与音轨对齐，输出保留原说话人音色的多语种配音视频。
+  job_en: Content teams publishing a finished video to multiple language markets feed in the original
+    video plus subtitles or text, and the model handles translation, speech synthesis and track alignment
+    to output multi-language dubbed video that keeps the original speaker's voice.
+  pain: 公开材料只给出产品能力描述，未提供用户抱怨或案例；从工作流结构推断，多语种配音若走外包配音棚或人工逐句录制，成本高、周期长，且难以保持原说话人音色一致，这是该任务的核心痛点。
+  pain_en: Public material only states product capability, with no user complaints or cases; inferred
+    from workflow structure, multi-language dubbing via outsourced studios or line-by-line human recording
+    is costly, slow, and hard to keep the original speaker's voice consistent, which is the core pain
+    of this task.
+  current_alternative: 外包配音公司、人工逐句录制，或用通用翻译加语音合成工具逐段拼接后再手动对齐音轨。
+  current_alternative_en: Outsourced dubbing vendors, line-by-line human recording, or generic translation
+    plus speech-synthesis tools stitched together segment by segment with manual track alignment.
+  usage_reason: 推断：相较外包配音，它把翻译、语音合成与音轨对齐放进同一条本地流水线，省去逐句录制与多工具间搬运对齐的步骤，并让音色与原说话人保持一致；因此需要频繁发布多语种视频、又在意音色一致与数据不出本地的团队会优先试用。
+  usage_reason_en: 'Inference: compared with outsourced dubbing, it puts translation, speech synthesis
+    and track alignment in one local pipeline, removing line-by-line recording and manual alignment across
+    tools while keeping the voice consistent with the original speaker; teams that publish multilingual
+    videos often and care about voice consistency and local data handling would try it first.'

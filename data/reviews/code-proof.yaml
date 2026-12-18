@@ -130,3 +130,52 @@
     of hand-writing proofs and item-by-item review and yields verifiable evidence of bug absence, so teams
     that must submit safety evidence to reviewers or certifiers would choose it before submission; proof
     coverage and engineering usability are unverified.'
+- id: req-full-code-proof-2026-12-18
+  project_slug: code-proof
+  level: full
+  reviewed_at: '2026-12-18T02:03:33Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 C 代码提交前的缺陷检查与不存在性证明需求，痛点是测试与人工审查难以给出可核验证明；该判断基于仓库说明的工作流结构推理，非用户采用证据。
+    evidence_ids:
+    - ev-fb6d0e5eaa96cdb8
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 252 增至 388 只反映关注度，缺少 issue、讨论或客户案例说明工程师是否在真实提交流程中采用。
+    evidence_ids:
+    - ev-fb6d0e5eaa96cdb8
+    - ev-e7ef21822f65c0dd
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未披露定价、支持服务或买方；按能力推断，付费方可能是安全关键行业的企业工程团队或认证相关预算，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-fb6d0e5eaa96cdb8
+  - gate: truth
+    status: insufficient
+    reason: 缺少可复现实测、证明覆盖范围与人工确认流程文档，无法确认对真实 C 代码库能否确定性交付证明。
+    evidence_ids:
+    - ev-fb6d0e5eaa96cdb8
+  next_validation: 收集 code-proof 仓库的 issue、discussion 与 README 中的可复现实测记录，核验 Lean 4 证明对真实 C 代码的覆盖范围与工程可用性。
+  market: ''
+  job: 安全关键系统的软件工程师在提交 C 代码前，把待提交的 C 代码交给 code-proof，用 Lean 4 查找缺陷并尝试证明某类缺陷不存在，以产出可核验的证明作为提交依据。
+  job_en: Software engineers on safety-critical systems hand their C code to code-proof before submission,
+    using Lean 4 to find bugs and attempt to prove the absence of certain bugs, producing a verifiable
+    proof as submission evidence.
+  pain: 公开材料只说明该工具用 Lean 4 查找缺陷并证明其不存在；据此推断，C 代码的缺陷检查长期依赖测试、静态分析和人工审查，这些手段只能给出未发现问题的结论，难以给出“某类缺陷不存在”的可核验证明，安全关键场景的验证成本与举证负担因此很高。
+  pain_en: Public material only states the tool uses Lean 4 to find bugs and prove their absence; inferring
+    from this, C code checking has long relied on tests, static analysis and manual review, which can
+    only report that no problem was found rather than produce a verifiable proof that a class of bugs
+    is absent, making verification costly and hard to evidence in safety-critical settings.
+  current_alternative: 测试套件、静态分析工具与人工代码审查，或聘请形式化验证专家手工编写证明；公开材料未披露 code-proof 与这些做法的对比结果。
+  current_alternative_en: Test suites, static analysis tools and manual code review, or hiring formal
+    verification experts to hand-write proofs; public material discloses no comparison of code-proof against
+    these practices.
+  usage_reason: 推断：相较测试与人工审查只能给出“未发现问题”，code-proof 通过 Lean 4 对真实 C 代码执行检查并尝试生成缺陷不存在性的证明，把“逐项人工论证”这一步转成可核验的证明产物，因此需要向评审或认证方提交安全证据的团队会在提交前选择它；证明覆盖率与工程可用性尚未核验。
+  usage_reason_en: 'Inference: whereas tests and manual review only yield ''no problem found'', code-proof
+    runs Lean 4 checks on real C code and attempts to generate proofs of bug absence, converting item-by-item
+    manual argumentation into a verifiable proof artifact, so teams that must submit safety evidence to
+    reviewers or certifiers would choose it before submission; proof coverage and engineering usability
+    remain unverified.'

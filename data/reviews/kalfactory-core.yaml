@@ -40,3 +40,46 @@
   usage_reason_en: 'Inference: KalFactory lets the agent produce changes directly in the local codebase
     and enter the PR workflow, reducing the copying and reorganizing between cloud assistants and local
     repositories; compliance-constrained teams needing self-hosting would choose it for local development.'
+- id: req-full-kalfactory-core-2026-12-18
+  project_slug: kalfactory-core
+  level: full
+  reviewed_at: '2026-12-18T02:05:04Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决本地代码库中让代理生成改动并走 PR 的需求，痛点是把改动在云端助手与本地仓库间搬运；公开材料仅列功能，属工作流结构推理。
+    evidence_ids:
+    - ev-18004babd3b81b6e
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 48 个仓库星标，缺少用户反馈、客户案例或讨论，无法判断团队是否已把它纳入日常开发流程。
+    evidence_ids:
+    - ev-18004babd3b81b6e
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未披露定价或付费路径；自托管可能面向企业采购，但这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-18004babd3b81b6e
+  - gate: truth
+    status: insufficient
+    reason: 未披露代理改动是否经过测试、人工审核边界如何设定，交付确定性仍缺公开材料。
+    evidence_ids:
+    - ev-18004babd3b81b6e
+  next_validation: 收集 KalFactory 官方文档或仓库 issue 中关于自托管部署、PR 审核流程与测试验证的公开说明。
+  market: ''
+  job: 开发团队在本地代码库中处理缺陷或需求时，让编码代理读取代码并生成改动，再经 Factory 与 PR 流程由开发者审核合并。
+  job_en: Development teams working on a local codebase ask a coding agent to read the code and produce
+    changes, then run them through the Factory and PR workflow for developer review and merge.
+  pain: 公开材料只说明产品提供本地编码代理与 PR 流程，未直接描述用户痛点；结构推理是：改动需在本地环境、分支与 PR 之间搬运，若代理只能云端运行，受合规约束的团队难以接入。
+  pain_en: Public material only describes local coding agents and PR workflows, not user pain directly;
+    the structural inference is that changes must be shuttled between local environments, branches and
+    PRs, and compliance-constrained teams cannot adopt cloud-only agents.
+  current_alternative: 开发者手动在本地编辑并提交 PR，或使用云端编码助手后自行复制改动回本地仓库。
+  current_alternative_en: Developers edit locally and submit PRs by hand, or use cloud coding assistants
+    and copy changes back into the local repository themselves.
+  usage_reason: 推断：KalFactory 让代理直接在本地代码库生成改动并接入 PR 流程，省去开发者在云端助手与本地仓库之间复制、整理改动的步骤，因此需要自托管、受合规约束的团队会在本地开发时选择它。
+  usage_reason_en: 'Inference: KalFactory lets the agent produce changes directly in the local codebase
+    and enter the PR workflow, removing the copying and reorganizing between cloud assistants and local
+    repositories; compliance-constrained teams needing self-hosting would choose it for local development.'

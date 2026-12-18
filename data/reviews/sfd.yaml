@@ -123,3 +123,47 @@
   usage_reason_en: 'Inference: if a local AI investigator can produce a reviewable initial assessment
     next to the monitoring data, it reduces manual log review and sensitive-data uploads, suiting teams
     unwilling to send data out; however, input format, investigation actions, and deliverables are unverified.'
+- id: req-full-sfd-2026-12-18
+  project_slug: sfd
+  level: full
+  reviewed_at: '2026-12-18T02:07:48Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 候选摘要只描述本地 AI 调查员读取监控数据并给出初步研判，未提供任何用户痛点、旧替代行为或不采用后果的公开证据；所引证据均为超流体物理与区块链协议页面，与安全运维无关，无法支撑需求结构。
+    evidence_ids:
+    - ev-8b1b1d34bcd3a783
+    - ev-38eefe45a53497a1
+    - ev-65d3624d9a978c61
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Superfluid Defence 官网或仓库 README、部署文档与 issue 讨论，核验本地 AI 调查员的输入格式、调查动作、输出研判及人工确认流程。
+  market: ''
+  job: 安全运维人员在收到告警后，打开 Superfluid Defence，让本地运行的 AI 调查员读取监控数据与日志，完成初步研判并决定是否升级处置。
+  job_en: Security operations staff receiving an alert open Superfluid Defence, have a locally running
+    AI investigator read monitoring data and logs, complete an initial assessment, and decide whether
+    to escalate.
+  pain: 公开材料未提供任何用户痛点证据；候选摘要仅描述产品能力，未说明告警排查中具体哪一步难受、不采用会有什么后果。
+  pain_en: No public evidence of user pain is provided; the candidate summary only describes product capability
+    and does not state which step of alert triage is painful or what happens if the product is not adopted.
+  current_alternative: 公开材料未记录安全运维人员当前如何绕过该问题；候选摘要未提及人工排查日志或云端分析工具等旧做法。
+  current_alternative_en: Public materials do not record how security operations staff currently work
+    around this problem; the candidate summary does not mention manual log review or cloud analytics tools
+    as existing alternatives.
+  usage_reason: 推断：若本地 AI 调查员能直接读取监控数据并给出可复核的初步研判，可减少人工翻查日志和上传敏感数据的步骤，适合不愿外传数据的安全团队；但输入格式、调查动作与交付结果均未核验。
+  usage_reason_en: 'Inference: if a local AI investigator can read monitoring data directly and produce
+    a reviewable initial assessment, it could reduce manual log review and sensitive-data uploads, suiting
+    teams unwilling to send data out; however, input formats, investigation actions, and deliverables
+    are unverified.'

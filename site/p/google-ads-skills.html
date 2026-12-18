@@ -82,59 +82,59 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-17</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-18</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未说明用户目前如何完成账户审计与调整建议，也未说明它实际替代了什么旧流程。</dd></div>
+      <div><dt>替代了什么</dt><dd>目前主要靠投手在 Google Ads 后台逐份导出报表、用表格手工比对，或依赖代理机构内部 SOP 与第三方审计工具；公开材料未记录这些替代做法的实际使用情况。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
-      <div><dt>xOcto 的判断</dt><dd><strong>问题已识别，需求强度未明</strong>
+      <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>中小电商与本地商家雇不起专职投手，但 Google Ads 后台复杂度逐年上升。切入：面向 5–50 人代理机构或独立站卖家，把周巡检做成每账户固定价的交付服务，卖的是账户健康分而非软件席位。</p></dd></div>
-      <div><dt>使用理由</dt><dd>公开材料未说明用户相较现有做法为什么会选择它；候选摘要中的功能描述不能替代使用动机证据。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>xOcto 下一步应自动收集该项目的公开仓库 README、issue 与 discussion，确认其实际输入输出、部署方式与用户反馈，以补足价值关所需的事实。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较手工逐表比对，它把搜索词、出价策略与 PMax 结构拆成结构化审计任务交给 Claude，直接输出按账户排列的调整建议清单，省去投手自己整理报表和逐条归纳的步骤；改价改投仍由人工执行，因此适合需要快速完成多账户巡检、但不愿让模型直接动账户的投手。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪该项目的公开仓库 README、issue 与 discussion，确认是否有投手公开贴出实际审计输出样例、部署方式与人工复核边界。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>代理机构投手或独立站运营在每周账户巡检时，处理 Google Ads 的搜索词报告、Smart Bidding 策略与 Performance Max 结构，完成账户审计并产出按账户列出的调整建议清单。</p>
-      <p>公开材料未提供任何用户痛点证据；候选摘要只描述了产品功能，未说明巡检中具体哪里难受、发生频率或不采用的具体代价。</p>
-      <strong>值得拆解</strong>
+      <p>代理机构投手或独立站运营在每周账户巡检时，把 Google Ads 的搜索词报告、Smart Bidding 策略与 Performance Max 结构交给 Claude 执行审计，产出按账户列出的调整建议清单，再由人工在后台改价改投。</p>
+      <p>搜索词报告、出价策略与 PMax 结构分散在多个报表和界面中，逐账户人工比对耗时且易漏掉浪费性搜索词或结构错配；漏检会直接消耗广告预算。这是基于任务结构的工作流推理，公开材料未提供用户抱怨或代价数据。</p>
+      <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>代理机构投手或独立站运营在每周账户巡检时打开它；它把 Google Ads 的搜索词报告、Smart Bidding 策略与 Performance Max 结构拆成结构化任务交给 Claude 执行审计，交付按账户列出的调整建议清单；改价改投仍由人工在后台操作。</p></div>
-        <div><span class="field-k">工作流推理</span><p>公开材料未说明用户相较现有做法为什么会选择它；候选摘要中的功能描述不能替代使用动机证据。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>xOcto 下一步应自动收集该项目的公开仓库 README、issue 与 discussion，确认其实际输入输出、部署方式与用户反馈，以补足价值关所需的事实。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决的是投手每周巡检多账户时逐表比对搜索词、出价策略与 PMax 结构的负担，漏检会直接浪费预算；交付物是按账户的调整建议清单，人工执行改价改投，闭环可确定。此为工作流结构推理，公开材料未含用户抱怨或代价数据。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较手工逐表比对，它把搜索词、出价策略与 PMax 结构拆成结构化审计任务交给 Claude，直接输出按账户排列的调整建议清单，省去投手自己整理报表和逐条归纳的步骤；改价改投仍由人工执行，因此适合需要快速完成多账户巡检、但不愿让模型直接动账户的投手。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪该项目的公开仓库 README、issue 与 discussion，确认是否有投手公开贴出实际审计输出样例、部署方式与人工复核边界。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">价值</span>
-            <strong>证据不足</strong>
+            <strong>已有支持</strong>
           </div>
-          <p>产品主张帮助用户完成：“代理机构投手或独立站运营在每周账户巡检时打开它；它把 Google Ads 的搜索词报告、Smart Bidding 策略与 Performance Max 结构拆成结构化任务交给 Claude 执行”。具体痛点强度与不采用代价尚未由用户证据核验。</p>
+          <p>它解决的是投手每周巡检多账户时逐表比对搜索词、出价策略与 PMax 结构的负担，漏检会直接浪费预算；交付物是按账户的调整建议清单，人工执行改价改投，闭环可确定。此为工作流结构推理，公开材料未含用户抱怨或代价数据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>价值闸门未通过，共识闸门未进入。</p>
+          <p>英文生态仅记录为 emerging，中文生态未发现；公开证据中没有目标投手的使用反馈、部署记录或持续采用数据，无法判断共识卡在感知、场景还是利益环节。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>价值闸门未通过，模式闸门未进入。</p>
+          <p>未见定价页、付费主体或单位经济；可能的付费方是代理机构或独立站运营方，但这只是判断而非已验证事实，公开材料未说明谁付钱。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>价值闸门未通过，求真闸门未进入。</p>
+          <p>公开材料未提供可复现的审计输出样例、Claude 执行准确率或人工复核边界说明，无法核对建议清单是否稳定可用、是否贴近账户优化的第一性目标。</p>
         </article>
       </div>
     </details>
@@ -157,7 +157,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-17。未发现仅限该覆盖范围。 · 2026-12-17</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-18。未发现仅限该覆盖范围。 · 2026-12-18</p>
       </div>
     </div>
   </section>
@@ -183,13 +183,13 @@
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://github.com/Ryze-AI-Adgent/google-ads-skills" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">github.com</span>
-        <span class="row-desc">开源信息 · 代理机构投手或独立站运营在每周账户巡检时打开它；它把 Google Ads 的搜索词报告、Smart Bidding 策略与 Performance Max 结构拆成结构化任务交给 Claude 执行审计，交付按账户列出的调整建议清单；改价改投仍由人工在后台操作。</span>
-        <span class="row-tail">2026-12-03</span>
-      </div></a></li>
       <li><a href="https://www.google.com/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">google.com</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://search.google/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">search.google</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
       </div></a></li>
@@ -198,13 +198,13 @@
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
       </div></a></li>
+      <li><a href="https://github.com/Ryze-AI-Adgent/google-ads-skills" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">github.com</span>
+        <span class="row-desc">开源信息 · 代理机构投手或独立站运营在每周账户巡检时打开它；它把 Google Ads 的搜索词报告、Smart Bidding 策略与 Performance Max 结构拆成结构化任务交给 Claude 执行审计，交付按账户列出的调整建议清单；改价改投仍由人工在后台操作。</span>
+        <span class="row-tail">2026-12-03</span>
+      </div></a></li>
       <li><a href="https://accounts.google.com/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">accounts.google.com</span>
-        <span class="row-desc">用户痛点</span>
-        <span class="row-tail"></span>
-      </div></a></li>
-      <li><a href="https://search.google/" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">search.google</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
       </div></a></li>
@@ -251,7 +251,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%95%86%E4%B8%9A">
-        AI + 商业 共 717 个 →
+        AI + 商业 共 730 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -343,7 +343,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>3941 个案例 · 178 份生意判断</span>
+    <span>4031 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-18</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

@@ -214,3 +214,55 @@
     by UI, frontend, backend, AI and Git, each with an interactive example and exercise, so users see
     the definition, an example and can try it on one page, reducing jumps across search results and self-assembly;
     beginners hitting unfamiliar terms would therefore choose it while coding.'
+- id: req-full-vibe-hub-2026-12-18
+  project_slug: vibe-hub
+  level: full
+  reviewed_at: '2026-12-18T02:09:03Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是 Vibe Coding 初学者在写界面、前后端代码或做 Git 操作时被陌生术语卡住、需要当场理解后继续写代码的需求；公开材料显示 413 个概念配双语可视化解释、可交互示例与练习，交付形态明确。痛点刚性来自术语不理解就无法判断
+      AI 生成代码是否正确，属工作流结构推理，尚无用户自述佐证。
+    evidence_ids:
+    - ev-e0a58752cb11d9ef
+    - ev-f660b954fae7d5f1
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库收藏数从 45 增至 58，说明社区持续注意到该项目，但收藏只反映关注度，不能证明目标初学者已把它留在查术语的工作流中；缺少 issue、讨论或用户评价说明谁在什么场景下反复使用。
+    evidence_ids:
+    - ev-e0a58752cb11d9ef
+    - ev-f660b954fae7d5f1
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或任何收入路径，开源仓库形态下可能的付费方（个人订阅、训练营或教育机构采购）均属推断，这是商业证据缺口，不反推需求不存在。
+    evidence_ids:
+    - ev-e0a58752cb11d9ef
+  - gate: truth
+    status: insufficient
+    reason: 产品承诺的 413 个概念、可交互示例与练习是否真实可运行、内容是否准确，公开证据只有项目自述与收藏数，缺少可复现的实测记录或内容勘误反馈，交付确定性尚未核验。
+    evidence_ids:
+    - ev-e0a58752cb11d9ef
+    - ev-c3d3f72db59113a0
+  next_validation: 追踪 vibe-hub 仓库的 issue 与 discussion，以及官网是否出现用户反馈或使用说明，确认目标初学者是否在查术语场景中实际使用并复访。
+  market: ''
+  job: 刚接触 Vibe Coding 的零基础转码者和业余编程学习者，在用 AI 生成或手写界面、前后端代码、执行 Git 操作时遇到陌生术语，需要当场弄懂该术语的含义与用法，然后继续把代码写完。
+  job_en: Zero-to-code career switchers and hobbyist learners new to Vibe Coding who hit unfamiliar terms
+    while generating or writing UI, frontend/backend code or running Git operations, and need to understand
+    the term on the spot so they can keep coding.
+  pain: 公开材料显示产品面向 413 个界面、前端、后端、AI 与 Git 概念提供双语可视化解释与可交互示例，说明其针对的痛点是术语陌生导致的中断；但公开证据未包含用户对中断代价、发生频率的自述，痛点强度目前是工作流结构推理而非用户口述。
+  pain_en: Public materials show the product covers 413 UI, frontend, backend, AI and Git concepts with
+    bilingual visual explanations and interactive examples, implying the pain is interruption caused by
+    unfamiliar terminology; however, no public user statements document the cost or frequency of that
+    interruption, so pain intensity is a workflow-structure inference rather than user testimony.
+  current_alternative: 公开材料未直接描述用户现有做法；按任务结构推断，初学者通常逐个去搜索引擎、Stack Overflow 或直接向 AI 助手追问术语，再回到代码中继续。
+  current_alternative_en: Public materials do not directly describe current user behavior; by task structure,
+    beginners typically search each term on search engines, Stack Overflow, or ask an AI assistant, then
+    return to their code.
+  usage_reason: 推断：相较逐个搜索或向 AI 追问，图鉴把术语解释、可交互示例和练习放在同一页，用户查到一个词即可看到可运行示例并做练习，省去在搜索结果间跳转和把解释再翻译回代码的步骤，因此遇到陌生术语且希望当场理解而非仅得到一句定义的初学者会选择它。
+  usage_reason_en: 'Inference: compared with searching term by term or asking an AI assistant, the glossary
+    places the explanation, an interactive example and an exercise on one page, so a user who looks up
+    a term immediately sees a runnable example and can practice, removing the jump between search results
+    and the step of translating an explanation back into code; beginners who want to understand a term
+    on the spot rather than get a one-line definition would choose it.'

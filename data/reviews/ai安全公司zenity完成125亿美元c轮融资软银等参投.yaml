@@ -41,3 +41,55 @@
   usage_reason_en: The material does not explain which concrete action reduces which step of burden, so
     why users would choose it cannot be judged; only investor attention is confirmed, which is not a usage
     reason.
+- id: req-full-ai安全公司zenity完成125亿美元c轮融资软银等参投-2026-12-18
+  project_slug: ai安全公司zenity完成125亿美元c轮融资软银等参投
+  level: full
+  reviewed_at: '2026-12-18T02:02:38Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是安全团队在AI代理上线前看不清其权限与行为的需求；公开材料显示Zenity治理代理的构建、可访问范围与行为，痛点在于代理跨系统自主操作后传统应用层检查覆盖不到，不采用则只能靠人工清单放行。此为工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-d8f02f3aa5795756
+    - ev-63ea2941cde8698c
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只显示Zenity Labs参与OWASP代理应用Top 10与MITRE ATLAS，属行业影响力而非客户采用；缺少客户案例、部署文档或使用反馈，无法判断安全团队是否已把它留在上线审查流程中。
+    evidence_ids:
+    - ev-6e748269550ac810
+  - gate: model
+    status: insufficient
+    reason: 推断买方为企业安全或平台团队，属to B订阅；F5计划收购Zenity显示战略买方存在，但公开材料未披露定价、收费方式或付费客户，付费路径尚未核验。
+    evidence_ids:
+    - ev-6e748269550ac810
+    - ev-63ea2941cde8698c
+  - gate: truth
+    status: insufficient
+    reason: 产品说明称覆盖代理构建、访问与行为各阶段，但未披露检测准确率、误报处理或人工复核边界；F5收购计划也提示交付可能并入更大平台，确定性交付尚缺可核对材料。
+    evidence_ids:
+    - ev-d8f02f3aa5795756
+    - ev-6e748269550ac810
+  next_validation: 收集Zenity官网客户案例或部署文档，确认其审查对象、交付物、部署方式与人工复核边界。
+  market: ''
+  job: 企业安全团队在把AI代理、低代码/无代码自动化流程投入生产前，需要审查代理被如何构建、能访问哪些数据与系统、会执行什么操作，并据此完成上线前的安全评估与放行。
+  job_en: Enterprise security teams, before putting AI agents and low-code/no-code automations into production,
+    must review how each agent is built, what data and systems it can access, and what actions it will
+    take, in order to complete a pre-launch security assessment and sign-off.
+  pain: 公开材料显示Zenity聚焦代理本身，治理其构建方式、可访问范围与行为；由此推断，当代理获得跨系统权限并自主执行操作时，安全团队难以在放行前看清其权限边界与行为，而传统以应用为中心的检查覆盖不到代理这一层。
+  pain_en: Public material shows Zenity focuses on the agent itself, governing how it is built, what it
+    can access and what it does; inferred from this, once agents hold cross-system permissions and act
+    autonomously, security teams struggle to see permission boundaries and behavior before approval, and
+    traditional application-centric checks do not cover the agent layer.
+  current_alternative: 公开材料未直接描述旧做法；从产品定位推断，替代方式可能是人工梳理权限清单、通用身份与访问管理工具，或依赖低代码平台自带的基础权限设置，但这些均未获材料证实。
+  current_alternative_en: Public material does not directly describe the old practice; inferred from positioning,
+    alternatives may be manual permission inventories, general identity and access management tools, or
+    relying on the basic permission settings built into low-code platforms, none of which is confirmed
+    by the material.
+  usage_reason: 推断：相较人工逐项核对权限清单，Zenity把审查对象从应用转向代理本身，在构建、访问与行为三个环节给出统一视图，使安全团队在代理上线前就能定位越权访问与异常操作，从而减少放行前逐系统排查的负担；这一因果基于产品说明的结构推理，尚无用户反馈证实。
+  usage_reason_en: 'Inference: compared with manually checking permission lists item by item, Zenity shifts
+    the review object from the application to the agent itself and gives a unified view across build,
+    access and behavior, letting security teams spot over-privileged access and anomalous actions before
+    launch and reducing the burden of system-by-system pre-approval checks; this causal link is structural
+    reasoning from product descriptions, not yet confirmed by user feedback.'

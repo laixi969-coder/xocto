@@ -189,3 +189,48 @@
     declare per-step routing, timeout decay, and handoff triggers in one plain-text contract, so workflow
     changes take effect by editing the document—avoiding code edits, redeploys, and scattered timeout
     checks; teams that frequently adjust multi-agent workflows would choose it during iteration.'
+- id: req-full-sopmd-2026-12-18
+  project_slug: sopmd
+  level: full
+  reviewed_at: '2026-12-18T02:08:57Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决编排3+个AI Agent时改流程不改调度代码的需求：开发者声明路由条件、超时衰减与交接触发点。公开证据仅有SOP通用定义（Wikipedia、Atlassian），缺SOP.md自身用户痛点或采用案例，价值判断基于工作流结构推理。
+    evidence_ids:
+    - ev-154594f57ee94bc8
+    - ev-27ce933bb6406d22
+  - gate: consensus
+    status: insufficient
+    reason: 98 star/14 fork为早期关注信号，未见公开讨论、issue或用户反馈确认持续采用。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 未定价、未识别付费主体（to C vs to B）；属判断而非已验证事实。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: Agent是否可靠遵循契约、超时衰减是否实际生效，缺可复现测试或部署文档。
+    evidence_ids: []
+  next_validation: 追踪SOP.md仓库的issue/discussion及部署文档，确认是否有用户在强场景（生产多Agent管线）中实际部署并记录了替代的旧流程。
+  market: ''
+  job: AI工程师或平台架构师在构建包含3个以上Agent的多步工作流时，需要定义和迭代编排逻辑（路由条件、超时衰减规则、Agent间交接触发点），完成'改流程不改调度代码'的任务。
+  job_en: AI engineers or platform architects building multi-step workflows with 3+ agents need to define
+    and iterate on orchestration logic (routing conditions, timeout decay rules, inter-agent handoff triggers)
+    without rewriting scheduling code.
+  pain: 编排流程变更（新增Agent、调整路由、修改超时）时，旧做法需修改内嵌代码或框架YAML/JSON配置、重新测试整条管线并重新部署，流程定义与执行逻辑紧耦合，迭代成本高。（工作流结构推理，非用户口述）
+  pain_en: When the orchestration flow changes (adding an agent, adjusting routing, modifying timeouts),
+    the old approach requires editing embedded code or framework-specific YAML/JSON configs, re-testing
+    the full pipeline, and redeploying. Flow definition is tightly coupled with execution logic, raising
+    iteration cost. (Workflow structural reasoning, not user testimony)
+  current_alternative: 将路由与超时逻辑内嵌于Python/JS编排脚本，或使用LangChain、CrewAI、AutoGen等框架的YAML/JSON配置；流程变更即代码变更。
+  current_alternative_en: Embedding routing and timeout logic in Python/JS orchestration scripts, or using
+    framework-specific YAML/JSON configs (LangChain, CrewAI, AutoGen); flow changes become code changes.
+  usage_reason: （推断）SOP.md将流程定义移至纯文本契约，开发者改路由或超时只需编辑.md文件，Agent重新读取契约即生效，省去了'改代码→重测→重部署'循环。频繁迭代Agent工作流设计的开发者（原型期、A/B测试不同路由策略）会因此选择它。无用户反馈或客户案例确认此动机。
+  usage_reason_en: (Inferred) SOP.md moves flow definition into a plain-text contract; developers editing
+    routing or timeouts only modify the .md file, and agents re-read the contract to take effect, eliminating
+    the 'edit code → re-test → redeploy' cycle. Developers who frequently iterate on agent workflow designs
+    (prototyping, A/B testing routing strategies) would choose it for this reason. No user feedback or
+    customer cases confirm this motivation.

@@ -41,3 +41,47 @@
     requests directly, removing the step of screening changes segment by segment, so platform teams that
     merge large changes often are more likely to choose it; whether it reduces missed defects is not yet
     supported by user feedback.'
+- id: req-full-whiteboard-yc-w26-2-2026-12-18
+  project_slug: whiteboard-yc-w26-2
+  level: full
+  reviewed_at: '2026-12-18T02:09:13Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决万行级 PR 人工难以通读、易漏风险的问题，但公开证据全部指向通用在线白板产品，未出现任何关于代码审查能力、用户痛点或现有替代行为的材料，无法确认需求结构。
+    evidence_ids:
+    - ev-6b6e5137311b1d01
+    - ev-3b62c6cb978b5680
+    - ev-3ed90dc446db77d1
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Whiteboard 官方产品页或文档，确认其是否具备万行级 PR 代码审查能力、审查输出形式与误报处理说明。
+  market: ''
+  job: 工程团队的审查者在合并万行级 PR 前，需要处理大量代码改动，梳理变更并定位需要人工复核的风险点。
+  job_en: Before merging a 10k-line pull request, reviewers on an engineering team need to process a large
+    set of code changes, map the diff, and locate risk points that require human review.
+  pain: 万行级 PR 超出人工通读能力，审查者在有限时间内难以覆盖全部改动，容易漏掉关键风险；但公开材料未提供任何用户抱怨或采用证据来确认这一痛点真实存在。
+  pain_en: A 10k-line pull request exceeds what a human can read through, so reviewers struggle to cover
+    all changes in limited time and easily miss key risks; however, the public material provides no user
+    complaints or adoption evidence confirming this pain is real.
+  current_alternative: 审查者目前靠人工分段阅读、依赖通用代码助手或静态检查工具，再凭经验挑选重点；公开材料未记录任何针对超大 PR 的现有替代行为。
+  current_alternative_en: Reviewers currently read in segments by hand, rely on generic coding assistants
+    or static analysis tools, and pick focus areas by experience; the public material records no existing
+    alternative behavior specific to oversized PRs.
+  usage_reason: 推断：若 Whiteboard 能直接面向超大 PR 给出审查结果，审查者可省去逐段筛选改动这一步，因此合并大改动频繁的平台团队更可能选择它；但公开材料未说明其审查输出形式与误报处理，选择动机尚不成立。
+  usage_reason_en: 'Inference: if Whiteboard can review oversized pull requests directly, reviewers could
+    skip the step of screening changes segment by segment, so platform teams that merge large changes
+    often are more likely to choose it; but the public material does not describe its review output form
+    or false-positive handling, so the reason to choose it is not yet established.'

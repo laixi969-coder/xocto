@@ -228,3 +228,51 @@
     batch of modeling commands, so modelers or indie developers running dozens of consecutive tool calls
     are more likely to choose it for batch asset work; this causal link rests on product positioning and
     workflow inference, with no user feedback yet.'
+- id: req-full-rust-blender-mcp-2026-12-18
+  project_slug: rust-blender-mcp
+  level: full
+  reviewed_at: '2026-12-18T02:07:30Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是用 AI 助手批量驱动 Blender 执行多步建模指令时桥接层延迟累积、等待过长的问题；公开仓库说明以 Rust 重写并宣称工具调用快约 20 倍，可还原输入—动作—交付闭环，痛点刚性属工作流结构推理，尚无用户抱怨或采用数据佐证。
+    evidence_ids:
+    - ev-e1354a0ebdb8a832
+    - ev-ae69dd4107be1745
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库收藏数从 1,353 增至 1,583，说明开发者社区持续关注，但收藏与关注只反映关注度，不能证明目标建模师或独立开发者已将其留在工作流中；缺少 issue、discussion
+      或用户反馈说明实际使用场景。
+    evidence_ids:
+    - ev-e1354a0ebdb8a832
+    - ev-a62d32c2cee587ae
+  - gate: model
+    status: insufficient
+    reason: 这是开源仓库，未披露定价、付费主体或单位经济；钱可能来自 to B 工具链集成或 to VC 赞助，属判断而非已验证事实，公开材料没有付费或采购路径证据。
+    evidence_ids:
+    - ev-ae69dd4107be1745
+  - gate: truth
+    status: insufficient
+    reason: 仓库宣称 20 倍加速但未提供可复现基准、部署文档或安全边界说明；交付能否稳定发生、AI 驱动 Blender 操作的人工与安全边界尚缺公开证据。
+    evidence_ids:
+    - ev-e1354a0ebdb8a832
+  next_validation: 追踪该仓库的 README 基准测试与 issue/discussion，确认是否有可复现的延迟对比数据及真实用户报告的多步建模使用场景。
+  market: ''
+  job: 3D 建模师或独立游戏开发者在 Blender 中通过 AI 助手批量执行多步建模指令（如批量生成、调整、导出资产）时，需要让每次工具调用快速返回，以便在可接受时间内完成整批资产操作。
+  job_en: 3D modelers or indie game developers driving Blender through an AI assistant to run multi-step
+    modeling instructions (batch asset creation, adjustment, export) need each tool call to return quickly
+    so a whole batch finishes in acceptable time.
+  pain: 公开材料显示该桥接层以 Rust 重写并宣称单次工具调用快约 20 倍，说明旧桥接层在批量多步调用时延迟累积、等待时间长；但公开材料未给出用户抱怨、频率或不采用的具体代价，痛点强度属工作流结构推理。
+  pain_en: Public materials state the bridge is rewritten in Rust and claims roughly 20x faster tool calls,
+    implying the old bridge accumulates latency across batch multi-step calls; no user complaints, frequency,
+    or cost of not solving it are published, so pain intensity is a workflow-structure inference.
+  current_alternative: 现有做法是使用原版 Blender MCP 桥接层（Python 实现）驱动 AI 助手，或在 Blender 窗口内手动逐步操作、反复切换窗口完成建模指令。
+  current_alternative_en: The current approach is the original Blender MCP bridge (Python implementation)
+    driving the AI assistant, or manually stepping through modeling operations in the Blender window with
+    repeated window switching.
+  usage_reason: 推断：相较原版桥接层，Rust 重写把单次工具调用的桥接开销压缩，使批量多步指令的累计等待时间下降，减少用户在长批次操作中的等待与手动接管；需要批量驱动 Blender 的建模师或独立开发者会在多步调用场景下选择它。
+  usage_reason_en: 'Inference: versus the original bridge, the Rust rewrite cuts per-call bridge overhead,
+    reducing cumulative wait time across batch multi-step instructions and the need for manual takeover;
+    modelers or indie developers running batch Blender operations would choose it in multi-step call scenarios.'
