@@ -21,16 +21,16 @@ canonical_url: https://github.com/QuantGeekDev/awesome-ai-archviz
 summary: 'A curated list of open-source and source-available AI tools for architectural visualization:
   photo → plan → 3D → render → walkthrough.'
 first_seen: '2026-12-06T03:16:02Z'
-last_seen: '2026-12-18T01:30:44Z'
+last_seen: '2026-12-19T01:18:08Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/QuantGeekDev/awesome-ai-archviz
-  seen_at: '2026-12-18T01:30:44Z'
+  seen_at: '2026-12-19T01:18:08Z'
   metrics:
-    stars: 143
+    stars: 145
     forks: 4
     open_issues: 2
   kind: product

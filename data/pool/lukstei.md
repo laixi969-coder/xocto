@@ -29,17 +29,17 @@ url: https://lukstei.com/dsh-plugins/
 canonical_url: https://lukstei.com/dsh-plugins
 summary: 'My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows'
 first_seen: '2026-12-18T01:30:15Z'
-last_seen: '2026-12-18T01:30:15Z'
+last_seen: '2026-12-19T01:18:04Z'
 status: watching
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://lukstei.com/dsh-plugins/
-  seen_at: '2026-12-18T01:30:15Z'
+  seen_at: '2026-12-19T01:18:04Z'
   metrics:
-    points: 29
-    comments: 2
+    points: 79
+    comments: 15
   kind: product
 ---
 

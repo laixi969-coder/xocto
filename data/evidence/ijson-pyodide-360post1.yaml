@@ -1,0 +1,14 @@
+- id: ev-5f35ca232a43ab46
+  project_slug: ijson-pyodide-360post1
+  url: https://simonwillison.net/2026/Dec/18/ijson-pyodide/
+  title: ijson-pyodide 3.6.0.post1
+  published_at: '2026-12-18T17:30:39Z'
+  collected_at: '2026-12-19T01:18:33Z'
+  source_kind: market_signal
+  tier: independent
+  fact: 'Release: ijson-pyodide 3.6.0.post1 See alse re2-pyodide the other day - the ijson Python streaming
+    JSON parser library doesn''t yet have a WebAssembly/Pyodide wheel on PyPI, so I''ve published this
+    one as a stop-gap until they have their own. You can use it in pyproject.toml like this: dependencies
+    = [ "ijson; sys_platform != ''emscripten''", "ijson-pyodide; sys_platform == ''emscripten''", ] Now
+    that Datasette plugins work in Datasette Lite I keep finding dependencies like this that need a Pyodide
+    wheel. Tags: pyodide , webassembly , python , projects , json , datasette-lite'

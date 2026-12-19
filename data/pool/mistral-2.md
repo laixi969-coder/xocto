@@ -23,17 +23,17 @@ url: https://mistral.ai/news/mistral-5/
 canonical_url: https://mistral.ai/news/mistral-5
 summary: Mistral 5 Nano and Flash
 first_seen: '2026-12-18T01:30:15Z'
-last_seen: '2026-12-18T01:30:15Z'
-status: market_context
+last_seen: '2026-12-19T01:18:04Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://mistral.ai/news/mistral-5/
-  seen_at: '2026-12-18T01:30:15Z'
+  seen_at: '2026-12-19T01:18:04Z'
   metrics:
-    points: 942
-    comments: 255
+    points: 1644
+    comments: 389
   kind: news
 ---
 

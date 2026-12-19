@@ -30,17 +30,17 @@ url: https://whiteboard.build/
 canonical_url: https://whiteboard.build
 summary: code review for the 10k-line PR
 first_seen: '2026-12-18T01:30:15Z'
-last_seen: '2026-12-18T01:30:15Z'
+last_seen: '2026-12-19T01:18:04Z'
 status: watching
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://whiteboard.build/
-  seen_at: '2026-12-18T01:30:15Z'
+  seen_at: '2026-12-19T01:18:04Z'
   metrics:
-    points: 29
-    comments: 12
+    points: 61
+    comments: 29
   kind: product
 ---
 

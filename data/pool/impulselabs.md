@@ -29,16 +29,16 @@ url: https://www.impulselabs.ai/
 canonical_url: https://impulselabs.ai
 summary: We built an ML engineer agent that topped OpenAI's MLE-bench
 first_seen: '2026-12-18T01:30:15Z'
-last_seen: '2026-12-18T01:30:15Z'
+last_seen: '2026-12-19T01:18:04Z'
 status: watching
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://www.impulselabs.ai/
-  seen_at: '2026-12-18T01:30:15Z'
+  seen_at: '2026-12-19T01:18:04Z'
   metrics:
-    points: 22
+    points: 31
     comments: 3
   kind: product
 ---

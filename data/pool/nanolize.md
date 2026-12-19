@@ -38,18 +38,18 @@ canonical_url: https://nvlabs.github.io/nanolize
 summary: 'Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord:
   https://discord.com/invite/dfVuTAB4GD'
 first_seen: '2026-12-08T07:43:07Z'
-last_seen: '2026-12-18T01:30:44Z'
+last_seen: '2026-12-19T01:18:08Z'
 status: queued
 sources:
 - github
 sightings:
 - source: github
   url: https://nvlabs.github.io/nanolize/
-  seen_at: '2026-12-18T01:30:44Z'
+  seen_at: '2026-12-19T01:18:08Z'
   metrics:
-    stars: 1451
-    forks: 86
-    open_issues: 27
+    stars: 1481
+    forks: 89
+    open_issues: 26
   kind: product
 ---
 

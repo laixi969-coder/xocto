@@ -29,17 +29,17 @@ url: https://mattermail.app/terminal
 canonical_url: https://mattermail.app/terminal
 summary: We ported our full desktop email client to terminal, because why not?
 first_seen: '2026-12-18T01:30:15Z'
-last_seen: '2026-12-18T01:30:15Z'
+last_seen: '2026-12-19T01:18:04Z'
 status: watching
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://mattermail.app/terminal
-  seen_at: '2026-12-18T01:30:15Z'
+  seen_at: '2026-12-19T01:18:04Z'
   metrics:
-    points: 10
-    comments: 4
+    points: 11
+    comments: 5
   kind: product
 ---
 

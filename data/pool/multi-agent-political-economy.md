@@ -38,17 +38,17 @@ url: https://github.com/anthropics/multi-agent-political-economy
 canonical_url: https://github.com/anthropics/multi-agent-political-economy
 summary: Prompts and harness for five simulated multi-agent experiments.
 first_seen: '2026-12-10T10:24:57Z'
-last_seen: '2026-12-18T01:30:44Z'
+last_seen: '2026-12-19T01:18:08Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/anthropics/multi-agent-political-economy
-  seen_at: '2026-12-18T01:30:44Z'
+  seen_at: '2026-12-19T01:18:08Z'
   metrics:
-    stars: 66
-    forks: 7
+    stars: 69
+    forks: 8
     open_issues: 2
   kind: product
 ---

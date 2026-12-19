@@ -21,18 +21,18 @@ canonical_url: https://github.com/NHTanvir/awesome-ai-dev-tools
 summary: awesome-ai-dev-tools is a curated, CI-checked list of AI developer tools with direct links, licenses
   and freshness data
 first_seen: '2026-12-18T01:30:44Z'
-last_seen: '2026-12-18T01:30:44Z'
+last_seen: '2026-12-19T01:18:08Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/NHTanvir/awesome-ai-dev-tools
-  seen_at: '2026-12-18T01:30:44Z'
+  seen_at: '2026-12-19T01:18:08Z'
   metrics:
-    stars: 66
-    forks: 10
-    open_issues: 6
+    stars: 82
+    forks: 14
+    open_issues: 10
   kind: product
 ---
 

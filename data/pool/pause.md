@@ -32,8 +32,8 @@ url: https://joinpause.co/
 canonical_url: https://joinpause.co
 summary: weekly curated 1:1 coffee matches for London professionals
 first_seen: '2026-08-27T13:45:06Z'
-last_seen: '2026-12-18T01:31:15Z'
-status: watching
+last_seen: '2026-12-19T01:18:40Z'
+status: pending_filter
 sources:
 - hackernews
 - marketfeeds
@@ -64,6 +64,11 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMiqgFBVV95cUxOd3dRWGFQc1pSLU9tZE45UEY1Y1lrZ21MdmlFWFp2VzhFcHdUZ0NHTDliVDdKRVJUODZQYkIydlJVSUxkYUNsZlR0NWplZnh1b015VDRyaTUxUXprYUJySnd3UG5CTFJZVE5UTTRyay1nQmIzVVhGajdIbm0xRFNEWFJCRVlBazVINzJEN2s0N0hNLXhDbG9ZOFpVclZmQzRMTGZLMHBQTGwtdw?oc=5
   seen_at: '2026-12-18T01:31:15Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMiygFBVV95cUxQYktnNGVWVmZVTWhBWDNmalhKYWtLWTF5S0tIMUo2amtWRGY4SGFIWU8tYVJvczI2VDE3RmRWTXNRRWZpQWVvZ2QzMUtJSC1iNmlZeXFMTkpFT3FvZ09FdFZnQVFMTU5kNHpwV2RHYkxld1dzZzJockM0cFk4MU5teVJVaklSZ0trZnlKZ0J1YjF6RDJCaHVMV3Vsc2RIYW9oZkxRSjc0TWRZWkJVNnN3N1BlNUhNbTd3QzdUclVpcnVOUTM2UzJfUUFB?oc=5
+  seen_at: '2026-12-19T01:18:40Z'
   metrics: {}
   kind: news
 ---

@@ -20,16 +20,16 @@ url: https://www.vista.tw/maps
 canonical_url: https://vista.tw/maps
 summary: 臺灣學術研究資源地圖：給研究生與研究者的十站研究路線，每站整理可用的 AI 工具與使用界線（繁中／简中／English／日本語）
 first_seen: '2026-12-08T07:43:07Z'
-last_seen: '2026-12-11T11:34:52Z'
+last_seen: '2026-12-19T01:18:08Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://www.vista.tw/maps
-  seen_at: '2026-12-11T11:34:52Z'
+  seen_at: '2026-12-19T01:18:08Z'
   metrics:
-    stars: 109
+    stars: 110
     forks: 10
     open_issues: 1
   kind: product

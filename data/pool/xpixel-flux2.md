@@ -21,16 +21,16 @@ canonical_url: https://outtascope.com/writing/flux2-pixel-art-lora
 summary: True 1x native pixel-art and transparent RGBA sprite generation on FLUX.2-klein-4B (CUDA & Apple
   Silicon MLX)
 first_seen: '2026-12-08T07:43:07Z'
-last_seen: '2026-12-18T01:30:44Z'
+last_seen: '2026-12-19T01:18:08Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://outtascope.com/writing/flux2-pixel-art-lora/
-  seen_at: '2026-12-18T01:30:44Z'
+  seen_at: '2026-12-19T01:18:08Z'
   metrics:
-    stars: 116
+    stars: 117
     forks: 8
     open_issues: 0
   kind: product

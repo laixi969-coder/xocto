@@ -36,16 +36,16 @@ canonical_url: https://github.com/LucasLuchetta/GeoMeshy
 summary: Game-ready 3D models written as code by AI agents. No image or 3D generators, no Blender, no
   GPU.
 first_seen: '2026-12-13T09:40:55Z'
-last_seen: '2026-12-18T01:30:44Z'
+last_seen: '2026-12-19T01:18:08Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/LucasLuchetta/GeoMeshy
-  seen_at: '2026-12-18T01:30:44Z'
+  seen_at: '2026-12-19T01:18:08Z'
   metrics:
-    stars: 210
+    stars: 213
     forks: 26
     open_issues: 2
   kind: product

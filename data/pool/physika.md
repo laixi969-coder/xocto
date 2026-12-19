@@ -32,17 +32,17 @@ canonical_url: https://github.com/voyager-so/physika
 summary: Physics engine for AI agents. Rigid bodies, fracture and destruction for Blender, up to 15x faster
   and more correct than Blender bake
 first_seen: '2026-12-18T01:30:44Z'
-last_seen: '2026-12-18T01:30:44Z'
+last_seen: '2026-12-19T01:18:08Z'
 status: queued
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/voyager-so/physika
-  seen_at: '2026-12-18T01:30:44Z'
+  seen_at: '2026-12-19T01:18:08Z'
   metrics:
-    stars: 325
-    forks: 17
+    stars: 468
+    forks: 30
     open_issues: 1
   kind: product
 ---

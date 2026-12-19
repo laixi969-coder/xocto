@@ -23,16 +23,16 @@ url: https://docs.mistral.ai/models/mistral-5-flash
 canonical_url: https://docs.mistral.ai/models/mistral-5-flash
 summary: ''
 first_seen: '2026-12-18T01:30:15Z'
-last_seen: '2026-12-18T01:30:15Z'
-status: market_context
+last_seen: '2026-12-19T01:18:04Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://docs.mistral.ai/models/mistral-5-flash
-  seen_at: '2026-12-18T01:30:15Z'
+  seen_at: '2026-12-19T01:18:04Z'
   metrics:
-    points: 81
+    points: 83
     comments: 10
   kind: news
 ---

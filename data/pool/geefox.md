@@ -37,17 +37,17 @@ summary: GeeFox — AI Agent 驱动的无代码可视化爬虫，一句话即可
   no-code visual web scraper that generates, fixes, and iterates scraping workflows with a single natural
   language prompt, designed for data collection, web scraping, and automated testing.
 first_seen: '2026-12-03T21:33:32Z'
-last_seen: '2026-12-18T01:30:44Z'
+last_seen: '2026-12-19T01:18:08Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://geefox.org
-  seen_at: '2026-12-18T01:30:44Z'
+  seen_at: '2026-12-19T01:18:08Z'
   metrics:
-    stars: 345
-    forks: 80
+    stars: 349
+    forks: 83
     open_issues: 4
   kind: product
 ---

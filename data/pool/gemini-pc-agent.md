@@ -34,16 +34,16 @@ url: https://github.com/AmajinXLab/gemini-pc-agent
 canonical_url: https://github.com/AmajinXLab/gemini-pc-agent
 summary: MCP server + Local Admin Dashboard to let Gemini Web safely control a Windows - Linux PC
 first_seen: '2026-12-06T03:16:02Z'
-last_seen: '2026-12-18T01:30:44Z'
+last_seen: '2026-12-19T01:18:08Z'
 status: queued
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/AmajinXLab/gemini-pc-agent
-  seen_at: '2026-12-18T01:30:44Z'
+  seen_at: '2026-12-19T01:18:08Z'
   metrics:
-    stars: 378
+    stars: 388
     forks: 49
     open_issues: 5
   kind: product

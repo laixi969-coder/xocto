@@ -35,16 +35,16 @@ url: https://lumo.org.cn
 canonical_url: https://lumo.org.cn
 summary: Lumo · 本地优先的 AI 工作台，支持 Agent 协作、插件扩展与私有部署
 first_seen: '2026-12-13T09:40:55Z'
-last_seen: '2026-12-18T01:30:44Z'
+last_seen: '2026-12-19T01:18:08Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://lumo.org.cn
-  seen_at: '2026-12-18T01:30:44Z'
+  seen_at: '2026-12-19T01:18:08Z'
   metrics:
-    stars: 518
+    stars: 578
     forks: 3
     open_issues: 4
   kind: product

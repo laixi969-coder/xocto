@@ -20,8 +20,8 @@ url: https://search.my-yacy-node.org/
 canonical_url: https://search.my-yacy-node.org
 summary: Peer-to-peer web search over the YaCy network
 first_seen: '2026-10-09T01:02:09Z'
-last_seen: '2026-12-18T01:31:07Z'
-status: rejected
+last_seen: '2026-12-19T01:18:33Z'
+status: pending_filter
 sources:
 - hackernews
 - newssearch
@@ -460,6 +460,21 @@ sightings:
 - source: officialfeeds
   url: https://machinelearning.apple.com/research/relevance-gated-personalization
   seen_at: '2026-12-18T01:31:07Z'
+  metrics: {}
+  kind: news
+- source: marketfeeds
+  url: https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/
+  seen_at: '2026-12-19T01:18:33Z'
+  metrics: {}
+  kind: news
+- source: marketfeeds
+  url: https://simonwillison.net/2026/Dec/18/search-open-data-portals/
+  seen_at: '2026-12-19T01:18:33Z'
+  metrics: {}
+  kind: news
+- source: marketfeeds
+  url: https://simonwillison.net/2026/Dec/18/datasette-open-data-search/
+  seen_at: '2026-12-19T01:18:33Z'
   metrics: {}
   kind: news
 ---

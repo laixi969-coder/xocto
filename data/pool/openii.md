@@ -20,17 +20,17 @@ url: https://openii.gs/
 canonical_url: https://openii.gs
 summary: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM
 first_seen: '2026-12-18T01:30:15Z'
-last_seen: '2026-12-18T01:30:15Z'
+last_seen: '2026-12-19T01:18:04Z'
 status: rejected
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://openii.gs/
-  seen_at: '2026-12-18T01:30:15Z'
+  seen_at: '2026-12-19T01:18:04Z'
   metrics:
-    points: 50
-    comments: 15
+    points: 62
+    comments: 19
   kind: product
 ---
 

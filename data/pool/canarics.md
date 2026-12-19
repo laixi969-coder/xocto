@@ -25,17 +25,17 @@ url: https://canarics.com/blog/google-suspended-our-gcp-project
 canonical_url: https://canarics.com/blog/google-suspended-our-gcp-project
 summary: Google suspended our whole GCP project on a suspected Gemini terms violation
 first_seen: '2026-12-18T01:30:15Z'
-last_seen: '2026-12-18T01:30:15Z'
-status: market_context
+last_seen: '2026-12-19T01:18:04Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://canarics.com/blog/google-suspended-our-gcp-project
-  seen_at: '2026-12-18T01:30:15Z'
+  seen_at: '2026-12-19T01:18:04Z'
   metrics:
-    points: 394
-    comments: 184
+    points: 456
+    comments: 198
   kind: news
 ---
 

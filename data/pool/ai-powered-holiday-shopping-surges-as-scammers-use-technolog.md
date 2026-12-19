@@ -26,8 +26,8 @@ canonical_url: https://news.google.com/rss/articles/CBMi4wJBVV95cUxQcXdadGFaUG1G
 summary: AI-powered holiday shopping surges as scammers use technology to create fake online stores KOKI
   FOX 23
 first_seen: '2026-12-17T02:26:21Z'
-last_seen: '2026-12-18T01:31:15Z'
-status: market_context
+last_seen: '2026-12-19T01:18:40Z'
+status: pending_filter
 sources:
 - newssearch
 sightings:
@@ -44,6 +44,11 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMi_wJBVV95cUxOTFJrX05McW9mbFVGNGoycllOZTFhZzh3MWlIdFlFSUVsTWljU1Fia0FpVTU0d1JVWEdBN1pORC1ITGJJbTY3VFZPVE5lOU9uM3NrYkRMcUd4SzRScFJyRzlnWXBzeXROWHl5R3RlT1lVT0Y0b1BpakpPTC0yNElKdndId283ZFgxR1ZHTzRsSVZBUVdwMGFseW1OOFkxbFNxeGdKSGVUcWZla3FTRHJfWVpDaW5VLVRGeDhaOXN4ZVhjTzZvQWFmRkY0WDFscmY0R29TSFpHdmNlcWpyRU5DbGxiNGxPeU1KRHFtX3plcGJQcHJTZnNFVGdDcFJYMVRkQXpQajhWOW9rVHg5T0k0Qk5qaURSLThsdDA4bmRTamczeWFCR3YzVEZTUXBySkVvV0JsV1QzTUF2Y3hKLWdvMG81MElVWVJaeWRfT3hyMHV5WWIyM3pmNGZDUldwZzlGMHpQaUFiU2ZDYmdoNE5DaGJ5QllvRWVMd1ZFaW03Zw?oc=5
   seen_at: '2026-12-18T01:31:15Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMi_wJBVV95cUxQLXhsXzlpMVZ6a1hWMV9IcW8zWkRvVU5sckRocERZelhsT2JzajYwX2NhX2dBWm9xdmd4ZmhDbzM5S0IxdGtpNUZONVZwSVlhQmFjODVudTdrUndsN212cEd0a3ZxQ2xJUzBBMVk1ZmN2dWtlVVF6dklpenE0cm53b1c4bVdnSW9mMEFVN2lhLTViSWFWdTl0cWhzZmV6cFpMRmFlbGpTdlBSRjJUQ1hYTk5rN1ZOS3gzNWdQLVpLdTBVMjU5d19XWHlILUZuQUJRMHlycTIxekJmVVBqX3FCN09xbXp3UzVvX1pqNnZmMGZwcl84N1ktbnA0ZE0zSTVRZ0FPcVpxUVJUem9xQjVRMEhwS3hnaG5GRHBMNXNhRnlIV0o4TFhlaDZZVnVDd096WXVsczVXSzJvdzlyRTNUM1VlcHB1cDlBRVlMaUF0eTdONXpxUkJ0ZnFyZ3g2RXpaeUROZUNsbHJKMzR5eWJmb2p5ZFlhWHVVRDVHM2ZPQQ?oc=5
+  seen_at: '2026-12-19T01:18:40Z'
   metrics: {}
   kind: news
 ---

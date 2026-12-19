@@ -29,16 +29,16 @@ url: https://github.com/NitpickCode/Nitpick
 canonical_url: https://github.com/NitpickCode/Nitpick
 summary: Free, open-source AI code reviewer that catches real bugs and security leaks—with zero nitpicks.
 first_seen: '2026-12-18T01:30:44Z'
-last_seen: '2026-12-18T01:30:44Z'
+last_seen: '2026-12-19T01:18:08Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/NitpickCode/Nitpick
-  seen_at: '2026-12-18T01:30:44Z'
+  seen_at: '2026-12-19T01:18:08Z'
   metrics:
-    stars: 42
+    stars: 45
     forks: 3
     open_issues: 20
   kind: product

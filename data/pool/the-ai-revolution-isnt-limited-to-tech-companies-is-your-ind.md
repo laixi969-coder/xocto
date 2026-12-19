@@ -1,0 +1,42 @@
+---
+slug: the-ai-revolution-isnt-limited-to-tech-companies-is-your-ind
+name: 'The AI revolution isn''t limited to tech companies: Is your industry overlooking its biggest breakthroughs?'
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMi-wFBVV95cUxOMFowTVZuVGNHaWk0RC0xanIyR3pxUDU3T1gyX3prSFlmTHdMUVQ0dGlQb3JCTTZ5cFhHOS1FbnRoRHhsZmFRYTN1NUk0S2lkdjRTcjVUMjlvaFhCUDJTM05QS2JHWWg2LVNpdDFrcUQ1bXJNR3AwMEtFci1nejVkdUNZNjdLbHc0SXIyMmJLaDJIUjhNMXF3MmRGVTlKZm1DeGJoZWU1M1kxd2MxRFN4MUNnaUhrLWpnWjFweVNfRGdVeUM2Y1Y2RG9CbU1haklLRHNQUTE2eFczZWpySWZhYTdDS1hRZTgyQlc0R3NEY1ZUclpSb29pdmc1VdIBgAJBVV95cUxQUy1ZZkE3eTZrc2pLN19GTXdzUXBQNjJsQjNXWnRGaGs0aFYxUk9IV3FUUktWUzRjaEFsUVRTRFRhS2YyV2luallVLXNrdG9uNjVkR3RtM0k5M3VwekpkNGhmcWdhVl9nZXhoLVNEbmVuR1Zyd2huRVJpUTdDYTdEaVNGYnJFekJieV9kNDhKOUtSaUdybXNRaUFBaFM1Q0JGWTF3RnNyY0xPWjNhZ2NsUHZUS2I4dy1FLXpBUFlGYXlxaHh2RW80cWN0UWJRTDBLWmdkMkZ2bG5zU1hHbmdXTzkzcFJjMFduSmVZT0VnUS1leDRkekxzQjV3S0hCTS1i?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMi-wFBVV95cUxOMFowTVZuVGNHaWk0RC0xanIyR3pxUDU3T1gyX3prSFlmTHdMUVQ0dGlQb3JCTTZ5cFhHOS1FbnRoRHhsZmFRYTN1NUk0S2lkdjRTcjVUMjlvaFhCUDJTM05QS2JHWWg2LVNpdDFrcUQ1bXJNR3AwMEtFci1nejVkdUNZNjdLbHc0SXIyMmJLaDJIUjhNMXF3MmRGVTlKZm1DeGJoZWU1M1kxd2MxRFN4MUNnaUhrLWpnWjFweVNfRGdVeUM2Y1Y2RG9CbU1haklLRHNQUTE2eFczZWpySWZhYTdDS1hRZTgyQlc0R3NEY1ZUclpSb29pdmc1VdIBgAJBVV95cUxQUy1ZZkE3eTZrc2pLN19GTXdzUXBQNjJsQjNXWnRGaGs0aFYxUk9IV3FUUktWUzRjaEFsUVRTRFRhS2YyV2luallVLXNrdG9uNjVkR3RtM0k5M3VwekpkNGhmcWdhVl9nZXhoLVNEbmVuR1Zyd2huRVJpUTdDYTdEaVNGYnJFekJieV9kNDhKOUtSaUdybXNRaUFBaFM1Q0JGWTF3RnNyY0xPWjNhZ2NsUHZUS2I4dy1FLXpBUFlGYXlxaHh2RW80cWN0UWJRTDBLWmdkMkZ2bG5zU1hHbmdXTzkzcFJjMFduSmVZT0VnUS1leDRkekxzQjV3S0hCTS1i?oc=5
+summary: 'The AI revolution isn''t limited to tech companies: Is your industry overlooking its biggest
+  breakthroughs? The Economic Times'
+first_seen: '2026-12-19T01:18:40Z'
+last_seen: '2026-12-19T01:18:40Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMi-wFBVV95cUxOMFowTVZuVGNHaWk0RC0xanIyR3pxUDU3T1gyX3prSFlmTHdMUVQ0dGlQb3JCTTZ5cFhHOS1FbnRoRHhsZmFRYTN1NUk0S2lkdjRTcjVUMjlvaFhCUDJTM05QS2JHWWg2LVNpdDFrcUQ1bXJNR3AwMEtFci1nejVkdUNZNjdLbHc0SXIyMmJLaDJIUjhNMXF3MmRGVTlKZm1DeGJoZWU1M1kxd2MxRFN4MUNnaUhrLWpnWjFweVNfRGdVeUM2Y1Y2RG9CbU1haklLRHNQUTE2eFczZWpySWZhYTdDS1hRZTgyQlc0R3NEY1ZUclpSb29pdmc1VdIBgAJBVV95cUxQUy1ZZkE3eTZrc2pLN19GTXdzUXBQNjJsQjNXWnRGaGs0aFYxUk9IV3FUUktWUzRjaEFsUVRTRFRhS2YyV2luallVLXNrdG9uNjVkR3RtM0k5M3VwekpkNGhmcWdhVl9nZXhoLVNEbmVuR1Zyd2huRVJpUTdDYTdEaVNGYnJFekJieV9kNDhKOUtSaUdybXNRaUFBaFM1Q0JGWTF3RnNyY0xPWjNhZ2NsUHZUS2I4dy1FLXpBUFlGYXlxaHh2RW80cWN0UWJRTDBLWmdkMkZ2bG5zU1hHbmdXTzkzcFJjMFduSmVZT0VnUS1leDRkekxzQjV3S0hCTS1i?oc=5
+  seen_at: '2026-12-19T01:18:40Z'
+  metrics: {}
+  kind: news
+---
+
+# The AI revolution isn't limited to tech companies: Is your industry overlooking its biggest breakthroughs?
+
+The AI revolution isn't limited to tech companies: Is your industry overlooking its biggest breakthroughs? The Economic Times
+
+## 笔记
+
+

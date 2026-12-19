@@ -20,17 +20,17 @@ url: https://github.com/FedNazar/KittenRed
 canonical_url: https://github.com/FedNazar/KittenRed
 summary: compression ratios close to zlib -9, LZ4-like decode speed
 first_seen: '2026-12-18T01:30:15Z'
-last_seen: '2026-12-18T01:30:15Z'
+last_seen: '2026-12-19T01:18:04Z'
 status: rejected
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://github.com/FedNazar/KittenRed
-  seen_at: '2026-12-18T01:30:15Z'
+  seen_at: '2026-12-19T01:18:04Z'
   metrics:
-    points: 37
-    comments: 9
+    points: 77
+    comments: 32
   kind: product
 ---
 

@@ -28,17 +28,17 @@ url: https://dotplane.ai/app
 canonical_url: https://dotplane.ai/app
 summary: SQL editor with built-in data analysis
 first_seen: '2026-12-18T01:30:15Z'
-last_seen: '2026-12-18T01:30:15Z'
+last_seen: '2026-12-19T01:18:04Z'
 status: watching
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://dotplane.ai/app
-  seen_at: '2026-12-18T01:30:15Z'
+  seen_at: '2026-12-19T01:18:04Z'
   metrics:
-    points: 6
-    comments: 2
+    points: 14
+    comments: 12
   kind: product
 ---
 

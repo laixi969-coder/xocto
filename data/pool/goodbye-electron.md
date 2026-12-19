@@ -29,17 +29,17 @@ url: https://opencode.ai/changelog/v2.6.0
 canonical_url: https://opencode.ai/changelog/v2.6.0
 summary: Native desktop and web on Rune
 first_seen: '2026-12-18T01:30:15Z'
-last_seen: '2026-12-18T01:30:15Z'
-status: queued
+last_seen: '2026-12-19T01:18:04Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://opencode.ai/changelog/v2.6.0
-  seen_at: '2026-12-18T01:30:15Z'
+  seen_at: '2026-12-19T01:18:04Z'
   metrics:
-    points: 803
-    comments: 467
+    points: 1020
+    comments: 606
   kind: news
 ---
 

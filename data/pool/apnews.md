@@ -20,7 +20,7 @@ url: https://apnews.com/article/united-airlines-outage-5a5e5f75bb07f11ffb8750901
 canonical_url: https://apnews.com/article/united-airlines-outage-5a5e5f75bb07f11ffb8750901f0076ff
 summary: United Airlines has a widespread system outage
 first_seen: '2026-11-17T04:29:14Z'
-last_seen: '2026-12-12T11:52:04Z'
+last_seen: '2026-12-19T01:18:04Z'
 status: pending_filter
 sources:
 - hackernews
@@ -45,6 +45,13 @@ sightings:
   metrics:
     points: 277
     comments: 175
+  kind: news
+- source: hackernews
+  url: https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc
+  seen_at: '2026-12-19T01:18:04Z'
+  metrics:
+    points: 103
+    comments: 56
   kind: news
 ---
 

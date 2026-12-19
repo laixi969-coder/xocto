@@ -35,17 +35,17 @@ canonical_url: https://aicraft4injection.com/studio
 summary: Open-source Injection Molding & Smart Manufacturing HMI — Scientific Molding First-Shot Calculator,
   Printable A4 Setup Sheet & 25-Defect Process Optimization (Local-First Vue 3)
 first_seen: '2026-12-14T10:01:34Z'
-last_seen: '2026-12-15T16:02:26Z'
+last_seen: '2026-12-19T01:18:08Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://aicraft4injection.com/studio/
-  seen_at: '2026-12-15T16:02:26Z'
+  seen_at: '2026-12-19T01:18:08Z'
   metrics:
     stars: 54
-    forks: 0
+    forks: 1
     open_issues: 3
   kind: product
 ---

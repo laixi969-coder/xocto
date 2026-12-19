@@ -1,0 +1,41 @@
+---
+slug: indias-startup-funding-funnel-narrows-beyond-the-seed-stage
+name: India’s startup funding funnel narrows beyond the seed stage
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMi0AFBVV95cUxPd0RiS0l0MDlnb2hlbkgycXhiMzZ2RWRrN1lsUGQ1T2JscGRjTVlFR3IwQUY1UHFQNXc4TmkzTWM2dTcxekprZEhwc0RWSU1wRmpFRFY1eEpLN2hIb0dLamY3OE9hZE5za05WazlSNHMzMlBveGhqVWhpSGVhTnpINkpVRlZ5OUtKaURLNGgybXpNSU5BWExoN3UzQ1o3RXdVa2hmYlYtb3JPQkczMjVQMHl0dDhSRTVEYy1aUkphaEJuSXcyZGhLYm5UNGpTTUYt0gHWAUFVX3lxTE5idlJZYWRKUnpodjBoSldHUEJfemVqYkEtc1g1czVBdE9BbnUwUU5WUVJQUWxmUmdUb2MwRWh0TGRVcWU5aG82NFJSUENsYjZUVXdfcjVKQTRmR3hGc2hlTC1HNHZfRXpsQ0NYOUtsOE9aaGtRM1hwV0RwcjU5WEt1aW5LcVpycDN4OTNuRkdveVlUNlFOdVJUWUhPTjFiUHI2OGJWcUJVdUhmQnM0NEswS2NWcjFXcnJVMmRUMFNqTlhLQ1ZYb3dHMGk1em80U3BOUkl6eEE?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMi0AFBVV95cUxPd0RiS0l0MDlnb2hlbkgycXhiMzZ2RWRrN1lsUGQ1T2JscGRjTVlFR3IwQUY1UHFQNXc4TmkzTWM2dTcxekprZEhwc0RWSU1wRmpFRFY1eEpLN2hIb0dLamY3OE9hZE5za05WazlSNHMzMlBveGhqVWhpSGVhTnpINkpVRlZ5OUtKaURLNGgybXpNSU5BWExoN3UzQ1o3RXdVa2hmYlYtb3JPQkczMjVQMHl0dDhSRTVEYy1aUkphaEJuSXcyZGhLYm5UNGpTTUYt0gHWAUFVX3lxTE5idlJZYWRKUnpodjBoSldHUEJfemVqYkEtc1g1czVBdE9BbnUwUU5WUVJQUWxmUmdUb2MwRWh0TGRVcWU5aG82NFJSUENsYjZUVXdfcjVKQTRmR3hGc2hlTC1HNHZfRXpsQ0NYOUtsOE9aaGtRM1hwV0RwcjU5WEt1aW5LcVpycDN4OTNuRkdveVlUNlFOdVJUWUhPTjFiUHI2OGJWcUJVdUhmQnM0NEswS2NWcjFXcnJVMmRUMFNqTlhLQ1ZYb3dHMGk1em80U3BOUkl6eEE?oc=5
+summary: India’s startup funding funnel narrows beyond the seed stage ET Entrepreneur
+first_seen: '2026-12-19T01:18:40Z'
+last_seen: '2026-12-19T01:18:40Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMi0AFBVV95cUxPd0RiS0l0MDlnb2hlbkgycXhiMzZ2RWRrN1lsUGQ1T2JscGRjTVlFR3IwQUY1UHFQNXc4TmkzTWM2dTcxekprZEhwc0RWSU1wRmpFRFY1eEpLN2hIb0dLamY3OE9hZE5za05WazlSNHMzMlBveGhqVWhpSGVhTnpINkpVRlZ5OUtKaURLNGgybXpNSU5BWExoN3UzQ1o3RXdVa2hmYlYtb3JPQkczMjVQMHl0dDhSRTVEYy1aUkphaEJuSXcyZGhLYm5UNGpTTUYt0gHWAUFVX3lxTE5idlJZYWRKUnpodjBoSldHUEJfemVqYkEtc1g1czVBdE9BbnUwUU5WUVJQUWxmUmdUb2MwRWh0TGRVcWU5aG82NFJSUENsYjZUVXdfcjVKQTRmR3hGc2hlTC1HNHZfRXpsQ0NYOUtsOE9aaGtRM1hwV0RwcjU5WEt1aW5LcVpycDN4OTNuRkdveVlUNlFOdVJUWUhPTjFiUHI2OGJWcUJVdUhmQnM0NEswS2NWcjFXcnJVMmRUMFNqTlhLQ1ZYb3dHMGk1em80U3BOUkl6eEE?oc=5
+  seen_at: '2026-12-19T01:18:40Z'
+  metrics: {}
+  kind: news
+---
+
+# India’s startup funding funnel narrows beyond the seed stage
+
+India’s startup funding funnel narrows beyond the seed stage ET Entrepreneur
+
+## 笔记
+
+

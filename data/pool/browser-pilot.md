@@ -21,17 +21,17 @@ canonical_url: https://github.com/kasonye/browser-pilot
 summary: Ultra-fast, high-accuracy native CDP interactive browser QA engine & MCP server for AI coding
   agents.
 first_seen: '2026-12-03T21:33:32Z'
-last_seen: '2026-12-18T01:30:44Z'
+last_seen: '2026-12-19T01:18:08Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/kasonye/browser-pilot
-  seen_at: '2026-12-18T01:30:44Z'
+  seen_at: '2026-12-19T01:18:08Z'
   metrics:
-    stars: 165
-    forks: 0
+    stars: 166
+    forks: 1
     open_issues: 0
   kind: product
 ---

@@ -20,8 +20,8 @@ url: https://tools.techtransit.org/nginx-generator
 canonical_url: https://tools.techtransit.org/nginx-generator
 summary: Browser-based Nginx config generator with live preview
 first_seen: '2026-09-09T00:22:27Z'
-last_seen: '2026-12-18T01:31:07Z'
-status: rejected
+last_seen: '2026-12-19T01:18:40Z'
+status: pending_filter
 sources:
 - hackernews
 - newssearch
@@ -585,6 +585,11 @@ sightings:
 - source: officialfeeds
   url: https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/
   seen_at: '2026-12-18T01:31:07Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMitwFBVV95cUxONDFGQUVBSU1EeU9admRLRTQ0cy1YVzJYMTZXVnlnNzFSUmFYRFh5bEhhMnpvSk00S0dLOGtWUjUxZHFZX0lZWUc3NGdZVnpFSDI0dXdqTjZadHZ4QUI1c1RsWUhNU0ZoUHFNVy1jdmpHamZ2bjdwWXA5eTZGdDNhQ3pzQ0lsSWRpUVoyTUpFbklkclBkWlFNZUJiYnBDeVJuMlIxdnloc1JBRzZ4MldZOTRPaEI2MUk?oc=5
+  seen_at: '2026-12-19T01:18:40Z'
   metrics: {}
   kind: news
 ---

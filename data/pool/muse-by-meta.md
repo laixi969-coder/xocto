@@ -32,8 +32,8 @@ url: https://muse.ai/
 canonical_url: https://muse.ai
 summary: Your personal AI agent that gets things done
 first_seen: '2026-09-10T05:13:24Z'
-last_seen: '2026-12-18T01:31:15Z'
-status: queued
+last_seen: '2026-12-19T01:18:40Z'
+status: pending_filter
 sources:
 - producthunt
 - marketfeeds
@@ -823,6 +823,46 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcHVVNjk0TXduU0hybWpQMFN3bkhyMzBSNlFYeFlZSFlNUWZ5RXdmOVptbWsyN0VZd0NNSmFzZHp2SWZZVVo4anQxNVN6Ym5mSnI3LW9lSEJDWWcwcGMwOVA1UHhadXU5ek9NOW50TlFIMEtUNGVScFZaTFoyLXZRUTJpMXhnT3gxaUtCS2hYV2NkZDhHV1dsVkxVNTlaN2IxVm8xVjRld1NpYnhaVElnY1Q3NklsTkdQV2ZMcmVycUJ0cUViU1ZBLVg5UHp5c2VuUXcw?oc=5
   seen_at: '2026-12-18T01:31:15Z'
+  metrics: {}
+  kind: news
+- source: officialfeeds
+  url: https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/
+  seen_at: '2026-12-19T01:18:32Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZGFjaHFuNGFmOTlZYmhFeERiVHAwSHlXbWRpSGdJRXNqTEdraTF1OVdCaW8xNHRuUm8xODdqVFdaWXV1Sjl2Q1MyRnlabmQxbHRGeDdXZmRjU0JpZTZSd1VlZEFhSWtCX0xYS002NlhWZ2ltRlpDRmhPTVN0cEpDYXJ4amxYV1NEeXRkX0xLdW1xaHZfdDgwVGlBaVEtQUtQVjFDOFBGYUY?oc=5
+  seen_at: '2026-12-19T01:18:40Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMivgFBVV95cUxNVnlxSXdOMHktRDlvVFNRVmc4aUVIdWdDUS01ckFuNDdxdUtyUzhFeXhQLVJLSmF1cjJ0bnQzcHhzWkgtdFV2bHpaV0FFUllLZFdKdUx3TUVqdFpIMXFfMWJrelZKNExqQzQ0SmVmNE1hRV9NOGtWWFdQcXdNeDBWOXI4eHBOdHNSNHFlNjA0c0ZaQmdZQ0FFbEgzd2lWdE82MU9vWmdrSDlSS3lBQTZMbWM1ZHpqeEVqaUJ2VkNB0gHDAUFVX3lxTFBkRzR0c0xEbi1oZVEzYzJkMGgzcEx3dGZ5VjJlOHdKRzRpSTZlWHV4MUlqeDlhMmNWdDdGYVhWS0RSN0J3Z01jVUdFbW1wejRFMXRxOVRVeTlNeGpjUjU0VVJvZHV1VFFGejJycjBBRDJoUnBtY0ZzMnl3U254U2tGMWR3UWlGMjZtNUpHeVM4XzFmVGc3Nk1qQmRfQUNFWkVDZVcwb1dIc2Y2bW1lVUJZdmpWMFp4Z1k1ZHJsM1prbl9rNA?oc=5
+  seen_at: '2026-12-19T01:18:40Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMizgFBVV95cUxPQ0xqSUJieW9tWXJhMGREZFljUlF5ZGoxTl90cUZESmFRX0JEMDhuc1BmTWpkOFZEdGxkSG9OSHpXNmoydkd3RUUwZkpRVzhSXzFmY3BCN0I2d1o2TllYNXpRQnJUOXhWeHl0WDdlNmV4LWxYUV8wamdaNmktUmNSSmw3dk9seWRJRTM0aXdNR2lKN1p0a2U3d1h5RWhLcGI2RnpzcmpZRTRhdVJidGYxbzZGWjNXLWUyckZTNnRNcnJoMXBzM3pCTXQ1ODFUUdIB0wFBVV95cUxPajd1OTh4a3lQRGNjcFRNMTd0WjFQTWxsd0tQdzVxeHNMNGxnVGRLdUNZaDJ0N3FDX25MQ1dUTVhYS0FPdnpoM2RMVlBaWWctSHZUX1JORzQybVg2TXV5bEVyTFRyaDdZM0hjZnNQSUROQWZXZEhMdmFVc2RTc0hpSHVHcG5DbVZRTnNLMGRrSnhtSm1rLTN1TlJUd2s0VXVsREJqUFZDZ0NpT0NMeHl1OFZXZDdjbG5YV2NycFFiV3NxUGNIdHFpakhJWjZiaVV2VnZF?oc=5
+  seen_at: '2026-12-19T01:18:40Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMivAFBVV95cUxPOHN5QkpjOGVoOE1zOWVPSkJJRHc0eGpwT254TS1DeTFvTUVSaEdDQ1luLXMtblVCUUdMV0dhbk1BQUc0cGJmRTN0TnUyWHg2ZmU0YjJqekpER0UzSjJFQUo2NzFiUXJTS2hmY2ZMRHFuZEFqMFpRaUtKWEhiN0xycmhoZFJDSGdIcXpDSlNsMUhvblh0dnlha29OM1lpUG9HUXNuajdkTUlmZlF4VENsWUFpRnFIUTF2SGFjYw?oc=5
+  seen_at: '2026-12-19T01:18:40Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVC04T01KWXN5U3JXQS1lb281OElGUk9USG1aZThxcExJZERrMDRZLWxsQ2VNSDV6Tk1XQTBvLWNpYnhleElzZmh3cUY4Ql83UHNZaWJtZzk1SFFHQ3pmQU1TcHpWNjV4aW5jQlpJZVdxRXNRd2VGbkxaT0d3ZnpESWx6WnFvOW1HbjQybElSR19uQ0gwRkc5QUZhc0JUOTV4QVBITlZyVWtUQk9TcW03UDhwdjJYM3lnY0RCdU84UHJ6MWVQbjdxY0lEUFRiZHNHbVhwS2RqdVluT2xOTUpOZFo3RHhndy1WUlQ00gHwAUFVX3lxTE1mc3BUckFIdkh2aEZEYmdHZjdDblAwMFVHY0ZCM3l0MDQzNDIxZTFjc3lkbFczVGtGcHlzY2Q4a1pHYnNnX2s4VmktQ1h2dDRvSjZKek53Y2szaFJYeG9WNk5fUmFadEVuUURDbUVtNWtYckZFaU5LUlRmQ2FKdEhBa2k3Y0p3d0NGR094ZGNfZUZIZ1dtY3R0QmlKZ2k5QU9pU0hUNTUydl9wbTVVbEEzMmkyN2JiYlN5S1FlRmh3VkVUOUQ4TFFOV05KM3NVU29Kbk5oc0VWUEMxcGdpZnVoLUJRanVOUHZ6YnRlNEhfUw?oc=5
+  seen_at: '2026-12-19T01:18:40Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMlpjMENDSzd5cUpyaG9KaGp0Z2ljUldwUzVVRVhvbjZ2WXJCTGJucmJ6dTliSEhjTGRBNTFXb25rdWJremRxLUx1UVlpSVU0NzF1Nm9qbVplLUQyYl9xTkl2V255QzZ1WE5RWHhUYlZHc3BIV2l2S01GQS1adWxjSTR4U2x5UGJwdTVabU1hT1NtQ1VLS25DZEROMDFHckJmSGh0aWJ0SnFxOWs?oc=5
+  seen_at: '2026-12-19T01:18:40Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMimgFBVV95cUxQMWZKZFBnVG92eEliWnpYdHdOR25SY3hWYUlKRFRFSDc3Sk50cFdZX3l6MFVHM2ppUkFwSTUwd2NXaEN6SHItbURmY0RWQnFFV0xLTGZlUm5rZ042VXI3NTdNLU9sRzU3SU9jOHRnY3NJX3lERG9Jc0ZFX2d0OXg1SmpvaG82YzN4WC1OdlAxWE5yUkwzM0FXWjZB?oc=5
+  seen_at: '2026-12-19T01:18:40Z'
   metrics: {}
   kind: news
 ---
