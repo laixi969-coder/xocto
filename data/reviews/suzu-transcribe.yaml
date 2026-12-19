@@ -40,3 +40,45 @@
   usage_reason_en: 'Inference: compared with manual track-by-track transcription, it converts audio directly
     into per-instrument scores, removing the from-scratch notation step so teachers and arrangers can
     proofread a draft; that is why they would choose it when they need multi-part scores quickly.'
+- id: req-full-suzu-transcribe-2026-12-19
+  project_slug: suzu-transcribe
+  level: full
+  reviewed_at: '2026-12-19T01:48:54Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决录音转多乐器乐谱的任务，但公开证据只有一句产品定位，没有任何用户痛点、旧替代行为或不采用后果的陈述，价值结构无法从公开事实还原。
+    evidence_ids:
+    - ev-8aed726e38c237bc
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Suzu Transcribe 官网产品页与定价页，确认支持乐器范围、谱面准确度说明及按曲收费方式。
+  market: ''
+  job: 音乐教师或编曲者拿到一首录音歌曲，需要为各乐器整理出可读的乐谱，用于教学、排练或改编。
+  job_en: A music teacher or arranger has a recorded song and needs readable sheet music for each instrument
+    for teaching, rehearsal, or arrangement.
+  pain: 公开证据中没有出现任何关于扒谱耗时、听音门槛或校对负担的用户陈述、评价或案例；现有材料只有一句产品定位，无法确认痛点真实存在及其强度。
+  pain_en: No public evidence contains any user statement, review, or case about transcription time cost,
+    ear-training barriers, or proofreading burden; only a one-line product positioning exists, so the
+    pain's existence and intensity cannot be confirmed.
+  current_alternative: 公开材料未记录任何现有替代行为，人工扒谱、请编曲者代写或单旋律转谱工具加手工补声部均属编辑推断，无证据支持。
+  current_alternative_en: Public materials record no existing alternative behavior; manual transcription,
+    hiring an arranger, or single-melody tools plus hand-adding parts are editorial inference without
+    evidence.
+  usage_reason: 推断：若产品真能把音频直接转成分乐器谱面，教师和编曲者可在初稿上校对而省去从零记谱；但支持乐器范围、谱面准确度与人工校对流程均未披露，选择理由无法落到可核对的结果。
+  usage_reason_en: 'Inference: if the product truly converts audio into per-instrument scores, teachers
+    and arrangers could proofread a draft instead of notating from scratch; however, supported instruments,
+    accuracy, and human-proofreading workflow are undisclosed, so the reason to choose it cannot be tied
+    to a checkable result.'

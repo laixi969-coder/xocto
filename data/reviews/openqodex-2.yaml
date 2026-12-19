@@ -41,3 +41,46 @@
     at the merge-request stage and generates review comments, removing the step of waiting for a senior
     colleague to read line by line; using an existing AI subscription avoids buying another review service.
     Whether false positives actually drop still needs testing.'
+- id: req-full-openqodex-2-2026-12-19
+  project_slug: openqodex-2
+  level: full
+  reviewed_at: '2026-12-19T01:48:11Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决合并前代码审查缺人手、排队等待的问题，旧流程是同事人工逐行审查，痛点具体。
+    evidence_ids:
+    - ev-515aef8232eea297
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品发布信息，没有用户评价、采用或持续使用证据，尚不能判断团队是否愿意把它放进审查流程。
+    evidence_ids:
+    - ev-515aef8232eea297
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径；可能由团队自部署或按服务收费，但这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-515aef8232eea297
+  - gate: truth
+    status: insufficient
+    reason: 未披露支持的代码托管平台、审查准确率和人工确认边界，交付是否稳定尚无法核对。
+    evidence_ids:
+    - ev-515aef8232eea297
+  next_validation: 收集 OpenQodex 官方仓库的 README 与 issue 讨论，核验其支持的代码托管平台、审查流程和用户反馈。
+  market: ''
+  job: 开发团队在提交代码或合并请求时，需要有人先检查改动中的缺陷和风险，再决定是否合并。
+  job_en: Development teams need changes checked for defects and risks before deciding whether to merge
+    a code submission or merge request.
+  pain: 人工代码审查依赖资深开发者逐行阅读，合并请求排队等待，小团队和开源维护者常缺少足够审查人手。
+  pain_en: Manual code review relies on senior developers reading line by line, merge requests queue up,
+    and small teams and open-source maintainers often lack enough reviewers.
+  current_alternative: 由同事人工审查、使用代码托管平台内置的静态检查，或购买商业 AI 审查服务。
+  current_alternative_en: Colleague manual review, built-in static checks on code hosting platforms, or
+    paid commercial AI review services.
+  usage_reason: 推断：相较人工排队审查，OpenQodex 在合并请求环节先自动读取改动并生成审查意见，减少等待资深同事逐行阅读的一步；使用自有 AI 订阅也避免另购审查服务。是否真正减少误报仍需实测。
+  usage_reason_en: 'Inference: compared with queuing for manual review, OpenQodex first reads changes
+    at the merge-request stage and generates review comments, removing the step of waiting for a senior
+    colleague to read line by line; using an existing AI subscription avoids buying another review service.
+    Whether false positives actually drop still needs testing.'

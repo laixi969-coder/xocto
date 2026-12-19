@@ -40,3 +40,46 @@
   usage_reason_en: 'Inference: if conversational adjustments directly change the next image, creators
     avoid prompt rewriting and tool switching. The materials do not prove stable continuity, so the choice
     depends on verifiable visual outcomes.'
+- id: req-full-neural-canvas-2026-12-19
+  project_slug: neural-canvas
+  level: full
+  reviewed_at: '2026-12-19T01:47:53Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决创作者构思画面时反复改提示词、难以控制画面走向的问题；但公开证据只有产品口号，未说明输入材料、可调整元素和交付格式，无法确认交付是否确定。
+    evidence_ids:
+    - ev-e934149a6a94f771
+    - ev-c38a57fdb2d83320
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Neural Canvas 官方演示或作品案例，核验多轮对话调整后的画面一致性及可导出结果。
+  market: ''
+  job: 插画师或内容创作者在构思画面时，通过对话描述场景并实时调整下一幅画面，以确定可继续制作的视觉方向。
+  job_en: An illustrator or content creator developing a visual idea uses conversation to describe a scene
+    and adjust the next image in real time, aiming to settle a visual direction that can be taken into
+    production.
+  pain: 公开材料未提供任何用户痛点证据；仅从任务结构推断，反复改写提示词和逐张生成可能打断构思，且难以控制下一张画面的变化。
+  pain_en: The public materials provide no user pain evidence; inferred only from task structure, repeated
+    prompt rewriting and one-by-one generation may interrupt ideation and make it hard to control how
+    the next image changes.
+  current_alternative: 公开材料未说明现有替代方式；按任务结构推断，创作者可能使用通用图像生成工具逐张写提示词，或在绘图软件中手工修改。
+  current_alternative_en: The public materials do not describe current alternatives; inferred from task
+    structure, creators may use general image generators with repeated prompts or edit manually in drawing
+    software.
+  usage_reason: 推断：若对话中的调整能直接改变下一幅画面，创作者可少做提示词重写和跨工具切换；但材料未说明输入材料、可调整元素和交付格式，选择理由无法核验。
+  usage_reason_en: 'Inference: if conversational adjustments directly change the next image, creators
+    avoid prompt rewriting and tool switching; however, the materials do not specify inputs, adjustable
+    elements or output format, so the choice rationale cannot be verified.'

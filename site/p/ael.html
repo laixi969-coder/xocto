@@ -83,59 +83,59 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-18</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-19</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未说明用户当前做法；结构上对应人工阅读设计文档、逐文件 code review、架构评审会议，以及依赖 linter 或架构测试等静态规则。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未说明用户目前如何完成这项工作；摘要提到的“人读设计文档和逐文件 review”只是产品描述中的旧流程假设，没有独立证据支持。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
-      <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
+      <div><dt>xOcto 的判断</dt><dd><strong>解决问题，但需求刚性不足</strong>
         <p>趋势：大型代码库的架构漂移正从边缘问题变成团队级风险，靠人 review 已不可持续。切入：金融、医疗等受监管行业已有强制性架构文档要求，ael 的机器校验可嵌入合规审计流程，按次审计或按仓库订阅收费，把合规成本从季度巡检压到每次合并前。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较靠人读文档和逐文件 review 记住架构约束，ael 把意图与行为规格绑定到代码行并机器校验，使架构漂移可被自动检出，减少人工比对文档与代码的步骤；适合接手遗留仓库或团队快速扩张、需要持续守住架构边界的负责人。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 ael.sh 仓库的 README、issue 与 discussion 及公开实测记录，确认规格生成与校验引擎的实际检出效果、误报情况与是否有团队在真实仓库中持续使用。</dd></div>
+      <div><dt>使用理由</dt><dd>公开材料没有用户选择该产品的证据；摘要所述“生成机器可校验规格并绑定代码行”是产品能力描述，不能证明用户为何会用它替代旧做法。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>xOcto 应重新定位 ael 的真实项目来源（官网、代码仓库或发布页），并自动收集其 README、issue/discussion 与客户案例，确认是否存在目标用户、旧流程替代与部署记录；当前证据集全部为同名无关实体，需先替换。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>技术负责人或资深工程师在接手遗留仓库、做架构重构或团队扩张时，把仓库源码交给 ael，生成一份绑定到具体代码行的机器可校验意图与行为规格，用于自动检测代码是否偏离架构。</p>
-      <p>公开材料只有产品说明与 521 个收藏，无用户抱怨；结构上推断痛点是设计文档与代码脱节、逐文件 review 靠人记忆架构约束，团队扩张或重构时架构漂移难以及时发现，不解决的后果是返工与隐性技术债。</p>
-      <strong>值得试用</strong>
+      <p>技术负责人或资深工程师在接手遗留仓库、做架构重构或团队扩张时，需要处理仓库源码与设计文档，确认代码实现没有偏离既定架构，并持续发现架构漂移。</p>
+      <p>公开材料没有记录用户痛点：没有用户反馈、issue、客户案例或可观察的替代行为说明人工读文档和逐文件 review 的具体代价、发生频率或后果。</p>
+      <strong>值得拆解</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决架构漂移难发现的需求：设计文档与代码脱节、逐文件 review 依赖人的记忆，团队扩张或重构时漂移后果是返工与技术债。公开说明给出输入（仓库源码）、动作（生成绑定代码行的规格）与交付（可机器校验的规格文件），属结构推理，校验引擎机制仍待核验。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较靠人读文档和逐文件 review 记住架构约束，ael 把意图与行为规格绑定到代码行并机器校验，使架构漂移可被自动检出，减少人工比对文档与代码的步骤；适合接手遗留仓库或团队快速扩张、需要持续守住架构边界的负责人。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 ael.sh 仓库的 README、issue 与 discussion 及公开实测记录，确认规格生成与校验引擎的实际检出效果、误报情况与是否有团队在真实仓库中持续使用。</p></div>
+        <div><span class="field-k">公开事实</span><p>技术负责人或资深工程师在接手遗留仓库、做架构重构或团队扩张时，原来靠人读设计文档和逐文件 review 确认代码没有偏离架构；ael 接收仓库源码，用 AI 生成一份机器可校验的意图与行为规格并绑定到对应代码行，用户拿到一份可自动检测架构漂移的规格文件，具体校验引擎机制仍待核验。</p></div>
+        <div><span class="field-k">工作流推理</span><p>公开材料没有用户选择该产品的证据；摘要所述“生成机器可校验规格并绑定代码行”是产品能力描述，不能证明用户为何会用它替代旧做法。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>xOcto 应重新定位 ael 的真实项目来源（官网、代码仓库或发布页），并自动收集其 README、issue/discussion 与客户案例，确认是否存在目标用户、旧流程替代与部署记录；当前证据集全部为同名无关实体，需先替换。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">价值</span>
-            <strong>已有支持</strong>
+            <strong>存在反证</strong>
           </div>
-          <p>它解决架构漂移难发现的需求：设计文档与代码脱节、逐文件 review 依赖人的记忆，团队扩张或重构时漂移后果是返工与技术债。公开说明给出输入（仓库源码）、动作（生成绑定代码行的规格）与交付（可机器校验的规格文件），属结构推理，校验引擎机制仍待核验。</p>
+          <p>产品主张帮助用户完成：“技术负责人或资深工程师在接手遗留仓库、做架构重构或团队扩张时，原来靠人读设计文档和逐文件 review 确认代码没有偏离架构；ael 接收仓库源码，用 AI 生成一份机器可校验的意图与行为规格并绑定到”。具体痛点强度与不采用代价尚未由用户证据核验。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开仓库记录 521 个收藏，说明英文开发者社区已注意到该项目，但收藏属关注度，不能证明目标用户已持续将其留在工作流中。</p>
+          <p>价值闸门未通过，共识闸门未进入。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>付费主体、定价与单位经济未公开；从形态推断可能由企业研发团队采购或开源赞助，这是判断而非已验证事实。</p>
+          <p>价值闸门未通过，模式闸门未进入。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>规格生成与机器校验能否稳定检出真实架构漂移、误报如何控制，公开材料缺少可复现实测或部署文档；且现有证据中大量 ael.com 等条目指向无关机构，不能作为产品证据。</p>
+          <p>价值闸门未通过，求真闸门未进入。</p>
         </article>
       </div>
     </details>
@@ -158,7 +158,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-18。未发现仅限该覆盖范围。 · 2026-12-18</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-19。未发现仅限该覆盖范围。 · 2026-12-19</p>
       </div>
     </div>
   </section>
@@ -184,11 +184,6 @@
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://ael.sh" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">ael</span>
-        <span class="row-desc">开源信息 · 技术负责人或资深工程师在接手遗留仓库、做架构重构或团队扩张时，原来靠人读设计文档和逐文件 review 确认代码没有偏离架构；ael 接收仓库源码，用 AI 生成一份机器可校验的意图与行为规格并绑定到对应代码行，用户拿到一份可自动检测架构漂移的规格文件，具体校验引擎机制仍待核验。</span>
-        <span class="row-tail">2026-12-02</span>
-      </div></a></li>
       <li><a href="https://www.ael.com/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">ael.com</span>
         <span class="row-desc">用户痛点</span>
@@ -198,6 +193,16 @@
         <span class="row-name">ael.com</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://www.fema.gov/grants/tools/authorized-equipment-list" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">fema.gov</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://ael.sh" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">ael</span>
+        <span class="row-desc">开源信息 · 技术负责人或资深工程师在接手遗留仓库、做架构重构或团队扩张时，原来靠人读设计文档和逐文件 review 确认代码没有偏离架构；ael 接收仓库源码，用 AI 生成一份机器可校验的意图与行为规格并绑定到对应代码行，用户拿到一份可自动检测架构漂移的规格文件，具体校验引擎机制仍待核验。</span>
+        <span class="row-tail">2026-12-02</span>
       </div></a></li>
       <li><a href="https://ael.education/Account/Login" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">ael.education</span>
@@ -211,11 +216,6 @@
       </div></a></li>
       <li><a href="https://www.ael.com/patients/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">ael.com</span>
-        <span class="row-desc">用户痛点</span>
-        <span class="row-tail"></span>
-      </div></a></li>
-      <li><a href="https://www.fema.gov/grants/tools/authorized-equipment-list" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">fema.gov</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
       </div></a></li>
@@ -257,7 +257,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1188 个 →
+        AI + 开发 共 1222 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -349,7 +349,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4031 个案例 · 178 份生意判断</span>
+    <span>4134 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-19</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

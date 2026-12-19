@@ -82,21 +82,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-16</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-19</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Public materials do not describe current practice; by workflow inference the old approach is manually copy-pasting a summary, rewriting the prompt, or staying in one session and forgoing the switch.</dd></div>
+      <div><dt>What it replaces</dt><dd>Public materials do not describe current user practice; by structural inference the alternatives are manually copying and pasting the prior session&#39;s summary and constraints, relying on the assistant&#39;s own session memory or project instruction files, or simply not switching and staying with one assistant.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>Multi-agent coding workflows are maturing; context handoff is a required step, not optional. Entry: extend session relay to team-shared coding context and relay audit, billing by handoff count or team seat rather than tool license. Window narrows once major vendors bake handoff into their assistants natively.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: instead of manual copy-paste, the product records each session&#39;s savepoint automatically so new chats already know it, and the desktop app hands a Codex chat to Claude in one click, removing the summarize-and-paste step and reducing the risk of dropping open issues; developers who switch between the two assistants mid-task would choose it at that moment.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: compared with manual copy-paste, the product automatically records the savepoint of each Claude Code project and Codex chat, lets new chats already know it, and hands a Codex chat to Claude in one click, removing the re-organising and pasting step on every switch; developers who use both assistants and switch often within one project would therefore pick it when changing sessions or assistants, though no public user feedback yet confirms this motive.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>A developer who uses both Claude Code and Codex, mid-task on a project, needs to carry the prior session&#39;s code progress, open questions and project constraints into the new chat so the new assistant continues rather than restarts.</p>
-      <p>The public description states that switching sessions requires manually copying code progress, unresolved issues and project constraints into the new chat; dropped context makes the new session re-ask, redo settled decisions or contradict project constraints. This is inferred from the product description and workflow structure, not from user complaints or cases.</p>
+      <p>A developer who uses both Claude Code and Codex on the same project, when switching from one session to another or handing work to the other assistant, needs the prior session&#39;s code progress, open issues and project constraints carried into the new chat so it continues rather than restarts.</p>
+      <p>Public materials only state that the product targets the friction of manually copying context when switching sessions, with no user complaints, cases or frequency data; by workflow-structure inference, leaving it unsolved means re-pasting progress and constraints into each new chat, or the assistant re-asking and proposing changes that violate existing constraints, a cost that accumulates with each switch.</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -104,7 +104,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>When switching between Claude Code and Codex sessions, developers must manually copy code progress, open issues, and project constraints into a new chat. This tool auto-captures each AI coding session&#39;s breakpoint; a desktop app hands a Codex chat to Claude in one click. No MCP server or API key needed; works with any language project.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: instead of manual copy-paste, the product records each session&#39;s savepoint automatically so new chats already know it, and the desktop app hands a Codex chat to Claude in one click, removing the summarize-and-paste step and reducing the risk of dropping open issues; developers who switch between the two assistants mid-task would choose it at that moment.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with manual copy-paste, the product automatically records the savepoint of each Claude Code project and Codex chat, lets new chats already know it, and hands a Codex chat to Claude in one click, removing the re-organising and pasting step on every switch; developers who use both assistants and switch often within one project would therefore pick it when changing sessions or assistants, though no public user feedback yet confirms this motive.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -114,6 +114,9 @@
             <strong>Supported</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://github.com/YildizDikme/ai-savepoint" target="_blank" rel="noopener">ai-savepoint · 2026-11-29 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -121,6 +124,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://github.com/YildizDikme/ai-savepoint" target="_blank" rel="noopener">ai-savepoint · 2026-11-29 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -157,7 +163,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-16</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-19</p>
       </div>
     </div>
   </section>
@@ -226,7 +232,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1188 in AI + Dev →
+        1222 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +324,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4031 cases · 178 business reads</span>
+    <span>4134 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-19</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

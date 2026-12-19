@@ -83,30 +83,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-18</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-19</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>用电脑连接手机加 ADB、跑模拟器，或对设备 root 后自行搭建远程控制；也可用云真机服务。</dd></div>
+      <div><dt>替代了什么</dt><dd>用电脑连接手机加 ADB、跑模拟器，或对设备做 root 后自行搭建远程控制。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是代理从浏览器和终端走向真实设备，手机成为可被调用的执行端。切入可面向移动应用测试、自动化运营等需要真机操作的团队，按设备或按任务收费，而非只卖开源工具。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相比配电脑、模拟器或 root，droidpod 用一个 APK 就把闲置手机变成代理可调用的远程 MCP 服务器，并内置 Tailscale Funnel 与 OAuth 2.0 处理远程接入与鉴权，省去搭环境与自建隧道这一步，因此手边有闲置 Android、又需要真机动作的开发者会选它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集 droidpod 仓库的 issue 与 README/部署文档，核对代理可执行的设备动作、连接稳定性及 OAuth 与 Tailscale 的安全边界。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相比配电脑、模拟器或 root，droidpod 用一个 APK 就把闲置手机变成代理可调用的远程 MCP 服务器，省去搭环境这一步，因此需要真机操作的开发者在手边有闲置 Android 时会选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集 droidpod 仓库的 issue 与文档，核对代理可执行的设备动作、连接稳定性及安全边界。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>需要让 AI 代理操作真实手机应用的开发者，在测试或自动化场景下，把一台闲置 Android 手机接入代理，让代理完成点击、输入、读取界面等设备端任务。</p>
-      <p>公开材料显示代理要操作真机通常得配电脑、模拟器或 root 权限，环境搭建步骤多，闲置手机难以直接成为代理的执行端；这是从产品说明与旧流程推出的结构判断，尚无用户抱怨原文。</p>
+      <p>需要让 AI 代理操作真实手机应用的开发者在测试或自动化场景下，把闲置 Android 手机接入代理，完成点击、输入等设备端任务。</p>
+      <p>公开材料显示代理要操作真实手机通常需配电脑、模拟器或 root，搭环境步骤多，闲置手机难以直接成为代理执行端；这是从产品说明与旧流程推导的结构性痛点，尚无用户抱怨原文。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决代理操作真实手机时需配电脑、模拟器或 root 的痛点，旧做法是 ADB 加电脑或模拟器；一个 APK 即交付远程 MCP 服务器，属工作流结构推理，尚无用户反馈佐证。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相比配电脑、模拟器或 root，droidpod 用一个 APK 就把闲置手机变成代理可调用的远程 MCP 服务器，并内置 Tailscale Funnel 与 OAuth 2.0 处理远程接入与鉴权，省去搭环境与自建隧道这一步，因此手边有闲置 Android、又需要真机动作的开发者会选它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集 droidpod 仓库的 issue 与 README/部署文档，核对代理可执行的设备动作、连接稳定性及 OAuth 与 Tailscale 的安全边界。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决代理操作真实手机时需配电脑、模拟器或 root 的痛点，旧做法是 ADB 加电脑或模拟器，结构上成立。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相比配电脑、模拟器或 root，droidpod 用一个 APK 就把闲置手机变成代理可调用的远程 MCP 服务器，省去搭环境这一步，因此需要真机操作的开发者在手边有闲置 Android 时会选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集 droidpod 仓库的 issue 与文档，核对代理可执行的设备动作、连接稳定性及安全边界。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -114,28 +114,31 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决代理操作真实手机时需配电脑、模拟器或 root 的痛点，旧做法是 ADB 加电脑或模拟器；一个 APK 即交付远程 MCP 服务器，属工作流结构推理，尚无用户反馈佐证。</p>
+          <p>它解决代理操作真实手机时需配电脑、模拟器或 root 的痛点，旧做法是 ADB 加电脑或模拟器，结构上成立。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库星数 527 只说明关注度，缺少 issue 讨论、用户反馈或客户案例说明实际采用与持续使用。</p>
+          <p>仓库星数从 527 增至 567 只说明关注度，缺少 issue 讨论或用户反馈说明实际采用。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://hyunseob.github.io/droidpod/" target="_blank" rel="noopener">droidpod · 2026-12-10 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源项目未披露定价、付费路径或买方，是否有人为设备端代理能力付费属于推断。</p>
+          <p>开源项目未披露付费路径或买方，是否有人为设备端代理能力付费属于推断。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料只列出 Accessibility tree、Notification RemoteInput 等能力，未说明可执行动作范围、连接稳定性与安全边界，交付确定性无法核对。</p>
+          <p>未说明代理可执行哪些设备动作、连接稳定性与安全边界，交付确定性无法核对。</p>
         </article>
       </div>
     </details>
@@ -158,7 +161,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-18。未发现仅限该覆盖范围。 · 2026-12-18</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-19。未发现仅限该覆盖范围。 · 2026-12-19</p>
       </div>
     </div>
   </section>
@@ -242,7 +245,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1188 个 →
+        AI + 开发 共 1222 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -334,7 +337,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4031 个案例 · 178 份生意判断</span>
+    <span>4134 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-19</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

@@ -82,38 +82,38 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-18</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-19</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Public materials do not state current practice; under structural inference the old alternatives are applying for an official X API key, maintaining cookie sessions oneself, or using third-party scraping libraries and handling their dependencies and version adaptation.</dd></div>
+      <div><dt>What it replaces</dt><dd>Public materials do not show how developers currently obtain X data, nor what the toolkit actually replaces: the official API, third-party scraping libraries, or ad-hoc scripts.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
-      <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
+      <div><dt>xOcto&#39;s call</dt><dd><strong>Useful problem, weak urgency</strong>
         <p>Trend: real-time social media data demand from AI agents is outpacing official API supply, leaving a no-credential read layer as an infrastructure gap. Entry: serve small teams doing sentiment or competitor tracking with a per-record data pipeline priced by volume, avoiding head-on competition with big-data platforms.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: compared with applying for keys and maintaining cookies, the toolkit returns posts, comments, and trend lists using only the Python standard library with no key or cookie, removing credential application and API adaptation steps, so agent developers needing quick X data access would choose it for prototypes or lightweight monitoring.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: a key-free, stdlib-only reader could remove credential-application and dependency-install steps, but no user feedback or case supports this motivation, so it is unconfirmed that developers would choose it.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>AI agent developers building agents that need X posts, comments, or trending topics integrate this Python toolkit as a data-reading module in their pipeline, handling posts and trend lists in five languages to complete social data collection.</p>
-      <p>Public materials record no user complaints; structural inference indicates the pain is that accessing X data usually requires applying for API keys and maintaining cookies and API version adaptation, and this credential and adaptation burden slows building the agent&#39;s data module.</p>
-      <strong>Worth trying</strong>
+      <p>AI agent developers building agents that need X posts, comments, or trending topics embed this Python toolkit as a social-data reading module in their pipeline to complete content-fetching and trend-monitoring tasks.</p>
+      <p>Public materials record no user pain: no developer statement about X API access barriers, key maintenance, or endpoint version churn, and no issue, review, or customer case showing the cost of leaving the problem unsolved.</p>
+      <strong>Worth dissecting</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>A Python stdlib-only toolkit that lets AI agents read X posts, comments, and trending lists in five languages without API keys or cookies. Developers embed it into agent pipelines to pull social data without maintaining credentials or adapting to API version changes.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with applying for keys and maintaining cookies, the toolkit returns posts, comments, and trend lists using only the Python standard library with no key or cookie, removing credential application and API adaptation steps, so agent developers needing quick X data access would choose it for prototypes or lightweight monitoring.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: a key-free, stdlib-only reader could remove credential-application and dependency-install steps, but no user feedback or case supports this motivation, so it is unconfirmed that developers would choose it.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">Value</span>
-            <strong>Supported</strong>
+            <strong>Challenged</strong>
           </div>
-          <p>The assessment is recorded; an English explanation is pending.</p>
+          <p>The product claims to help users complete: “A Python stdlib-only toolkit that lets AI agents read X posts, comments, and trending lists in five”. User evidence has not yet verified pain intensity or the cost of doing without it.</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -157,7 +157,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-18</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-19</p>
       </div>
     </div>
   </section>
@@ -183,15 +183,25 @@ Public information is limited; this view will update as more evidence appears.  
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://github.com/Jonnyhlkw/muse-xkit" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">muse-xkit</span>
-        <span class="row-desc">Open-source signal · Free, login-free X toolkit for AI agents: read posts &amp; comments, search X in 5 languages, track trends &amp; hot lists. No API key, no cookies — Python stdlib only. | repository stars: 523</span>
-        <span class="row-tail">2026-12-10</span>
-      </div></a></li>
       <li><a href="https://muse.ai/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">Muse — Your Personal AI Agent from Meta</span>
         <span class="row-desc">User pain · Try Muse, your personal AI agent that gets things done. Give Muse a goal or an everyday task and it handles the rest, from finances and health to shopping and the people you care about.</span>
         <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://ai.meta.com/muse/download/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">Download Muse: Free AI Agent for Mac, Windows &amp; Mobile | AI ...</span>
+        <span class="row-desc">User pain · Download Muse and get your free personal AI agent on your device. Organize files, handle tasks and connect Messages, Calendar and Notes. Download now.</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://www.muse.mu/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">Muse Official Website</span>
+        <span class="row-desc">User pain · Signal&#39; is out now | The official Muse website. Home of tour dates, music, discography, store.</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://github.com/Jonnyhlkw/muse-xkit" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">muse-xkit</span>
+        <span class="row-desc">Open-source signal · Free, login-free X toolkit for AI agents: read posts &amp; comments, search X in 5 languages, track trends &amp; hot lists. No API key, no cookies — Python stdlib only. | repository stars: 523</span>
+        <span class="row-tail">2026-12-10</span>
       </div></a></li>
       <li><a href="https://platform.muse.ai/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">Muse Platform</span>
@@ -246,7 +256,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1188 in AI + Dev →
+        1222 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -338,7 +348,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4031 cases · 178 business reads</span>
+    <span>4134 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-19</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

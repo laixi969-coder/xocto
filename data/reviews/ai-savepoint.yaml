@@ -170,3 +170,55 @@
     automatically so new chats already know it, and the desktop app hands a Codex chat to Claude in one
     click, removing the summarize-and-paste step and reducing the risk of dropping open issues; developers
     who switch between the two assistants mid-task would choose it at that moment.'
+- id: req-full-ai-savepoint-2026-12-19
+  project_slug: ai-savepoint
+  level: full
+  reviewed_at: '2026-12-19T01:45:13Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是多助手开发者在会话切换时丢失代码进度、未解决问题与项目约束的需求；公开说明给出输入（各会话断点）、动作（自动记录、新会话已知、一键交接）与交付（新对话接着做），按工作流结构推理，不解决就要重复粘贴或让助手重复提问，属刚性摩擦；此为推理，尚无用户抱怨或案例佐证。
+    evidence_ids:
+    - ev-dbcecd8627b84642
+    - ev-e349f94bdf72e771
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从 46 缓慢升至 58，说明有开发者关注，但收藏只属关注度，不能证明目标用户持续使用或已把它留在工作流里；公开材料没有 issue、讨论或用户评价说明谁在什么场景下采用。
+    evidence_ids:
+    - ev-dbcecd8627b84642
+    - ev-e349f94bdf72e771
+  - gate: model
+    status: insufficient
+    reason: 这是开源仓库，公开材料没有定价页、付费主体或收入路径；可能的付费方是个人开发者或团队订阅，但这是判断而非已验证事实，缺少任何采购或付费记录。
+    evidence_ids:
+    - ev-dbcecd8627b84642
+  - gate: truth
+    status: insufficient
+    reason: 产品宣称无需 MCP 服务器与 API key、支持任意语言，但公开材料没有部署文档、可复现实测或 issue 记录来核对断点记录是否完整、跨助手交接是否稳定，以及会话内容本地存储的安全边界。
+    evidence_ids:
+    - ev-dbcecd8627b84642
+  next_validation: 追踪该 公开代码仓库 仓库的 issue、discussion 与 README 更新，确认是否有开发者报告实际切换场景、断点记录与一键交接的可复现结果，以及是否出现定价或赞助入口。
+  market: ''
+  job: 同时使用 Claude Code 和 Codex 的开发者，在同一个项目里从一个会话切到另一个会话或换用另一个助手时，需要把上一个会话的代码进度、未解决问题和项目约束带进新对话，让新会话接着做而不是从零开始。
+  job_en: A developer who uses both Claude Code and Codex on the same project, when switching from one
+    session to another or handing work to the other assistant, needs the prior session's code progress,
+    open issues and project constraints carried into the new chat so it continues rather than restarts.
+  pain: 公开材料只说明产品要解决“切换会话时手动复制上下文”的摩擦，没有用户抱怨、案例或频率数据；按工作流结构推理，不解决就要在新会话里重新粘贴进度与约束，或让助手在缺少上下文时重复提问、给出与既有约束冲突的改动，代价随会话切换次数累积。
+  pain_en: Public materials only state that the product targets the friction of manually copying context
+    when switching sessions, with no user complaints, cases or frequency data; by workflow-structure inference,
+    leaving it unsolved means re-pasting progress and constraints into each new chat, or the assistant
+    re-asking and proposing changes that violate existing constraints, a cost that accumulates with each
+    switch.
+  current_alternative: 公开材料未描述用户现有做法；按结构推理，替代方式是手动复制粘贴上一个会话的摘要与约束、依赖助手自带的会话记忆或项目说明文件，或干脆不切换、只用单一助手。
+  current_alternative_en: Public materials do not describe current user practice; by structural inference
+    the alternatives are manually copying and pasting the prior session's summary and constraints, relying
+    on the assistant's own session memory or project instruction files, or simply not switching and staying
+    with one assistant.
+  usage_reason: 推断：相较手动复制粘贴，产品自动记录每个 Claude Code 项目与 Codex 会话的断点，并让新会话直接带上这些信息、一键把 Codex 对话交给 Claude，省掉每次切换时重新整理和粘贴上下文这一步，因此同时用两个助手、且在同一项目里频繁切换的开发者会在换会话或换助手时选择它；公开材料尚无用户反馈证实这一动机。
+  usage_reason_en: 'Inference: compared with manual copy-paste, the product automatically records the
+    savepoint of each Claude Code project and Codex chat, lets new chats already know it, and hands a
+    Codex chat to Claude in one click, removing the re-organising and pasting step on every switch; developers
+    who use both assistants and switch often within one project would therefore pick it when changing
+    sessions or assistants, though no public user feedback yet confirms this motive.'

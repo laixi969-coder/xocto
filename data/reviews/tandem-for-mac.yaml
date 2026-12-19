@@ -38,3 +38,43 @@
   usage_reason_en: 'Inference: if the agent reliably performs local actions, users could skip manual clicking
     and window switching; but the actions and deliverables are undisclosed, so the reason to choose it
     is not yet established.'
+- id: req-full-tandem-for-mac-2026-12-19
+  project_slug: tandem-for-mac
+  level: full
+  reviewed_at: '2026-12-19T01:48:57Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图用语音代理完成 Mac 本机操作，但公开材料未说明具体任务、旧流程与不采用的后果，痛点强度无法判断。
+    evidence_ids:
+    - ev-76e8d851dfbc19b1
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Tandem for Mac 的官方仓库 README 或演示，确认其可执行的本机动作、权限边界与交付结果。
+  market: ''
+  job: Mac 用户在不方便使用键盘时（如双手被占用、身体受限或正在处理其他事务），通过语音向本机代理下达指令，让代理在 Mac 上完成具体操作任务。
+  job_en: Mac users who cannot easily use a keyboard (hands occupied, physical limitation, or multitasking)
+    issue voice commands to a local agent to complete concrete tasks on the Mac.
+  pain: 公开材料只给出“语音代理”这一产品定位，未说明它替代了哪一步手工操作、该步骤的频率与出错代价，也未说明不采用会失去什么；因此痛点强度无法从公开事实判断。
+  pain_en: Public materials only give the positioning 'voice agent'; they do not state which manual step
+    it replaces, how often that step occurs, or the cost of errors, so pain intensity cannot be judged
+    from public facts.
+  current_alternative: Mac 自带的语音听写、Siri 语音助手，或直接手动用键盘与触控板操作。
+  current_alternative_en: Mac built-in dictation, Siri voice assistant, or manual keyboard and trackpad
+    operation.
+  usage_reason: 推断：若代理能稳定执行本机动作并给出可核对结果，用户可省去手动点击与切换窗口；但公开材料未披露可执行动作范围与交付结果，选择理由尚不成立。
+  usage_reason_en: 'Inference: if the agent reliably performs local actions with verifiable results, users
+    could skip manual clicking and window switching; but the executable action scope and deliverables
+    are undisclosed, so the reason to choose it is not yet established.'

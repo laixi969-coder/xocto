@@ -40,3 +40,49 @@
   usage_reason_en: 'Inference: if agents directly complete pages, products and launch checks, owners avoid
     cross-tool configuration and handoffs. The materials do not prove reliable delivery, so the choice
     depends on verifiable launch outcomes.'
+- id: req-full-nanocorp-2026-12-19
+  project_slug: nanocorp
+  level: full
+  reviewed_at: '2026-12-19T01:47:48Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它宣称用 AI 代理搭建并运营网店，但公开材料只有“一句话创办公司”“代理雇员工”的叙事，未说明店主具体卡在哪一步、不采用会失去什么；公开资料 评论也质疑“雇员工”缺乏解释，痛点与交付边界均不清，属自嗨拼凑。
+    evidence_ids:
+    - ev-9a11011b7bbe671c
+    - ev-df353658f5ce028a
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 NanoCorp 官方产品页或演示文档，核验代理实际完成的步骤、人工确认点及可复现的上线结果。
+  market: ''
+  job: 个体创业者或小店主在准备开设网店时，把商品信息、店铺页面和上线步骤交给 AI 代理处理，并确认最终店铺可正常营业。
+  job_en: An individual founder or small shop owner preparing to open an online store hands product information,
+    store pages and launch steps to AI agents, then confirms the store can operate normally.
+  pain: 公开材料只给出“一句话创办公司”“AI 代理雇员工、按计划跑任务”的宣称，没有说明店主在商品录入、页面搭建、支付配置或上线检查中具体卡在哪一步；公开资料 评论也质疑“AI agents hire
+    staff”缺乏解释。痛点强度缺少用户侧证据。
+  pain_en: Public materials only claim 'found a company in one sentence' and 'AI agents hire staff, run
+    tasks on schedules'; they do not show where store owners actually get stuck in product entry, page
+    building, payment setup or launch checks. A public reporting comment questions what 'AI agents hire
+    staff' means, so pain intensity lacks user-side evidence.
+  current_alternative: 公开资料 的替代品页列出 Happycapy、Taskade、Base44、MindPal、Pickaxe 等 AI 建站或代理工作流工具，说明用户已有多种现成路径；材料未说明
+    NanoCorp 相对这些替代品减少了哪一步。
+  current_alternative_en: public reporting's alternatives page lists Happycapy, Taskade, Base44, MindPal
+    and Pickaxe as AI site-building or agent-workflow tools, showing users already have multiple existing
+    paths; the materials do not say which step NanoCorp removes relative to them.
+  usage_reason: 推断：若代理能直接完成页面、商品和上线检查，店主可少做跨工具配置与交接；但现有材料未证明这些动作能稳定交付，且“雇员工、按计划跑任务”的叙事更像自嗨拼凑，因此选择理由不成立。
+  usage_reason_en: 'Inference: if agents directly complete pages, products and launch checks, owners avoid
+    cross-tool configuration and handoffs. But the materials do not prove reliable delivery, and the ''hire
+    staff, run scheduled tasks'' narrative looks like self-referential assembly, so the choice rationale
+    does not hold.'

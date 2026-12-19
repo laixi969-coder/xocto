@@ -271,3 +271,55 @@
     in one structure, so developers can assemble and reuse feedback signals instead of rewiring and rewriting
     evaluation each round; medical AI engineers iterating a specialty agent for a specific department
     would choose it when they need to verify whether a change actually improves task results.'
+- id: req-full-sage-med-harness-2026-12-19
+  project_slug: sage-med-harness
+  level: full
+  reviewed_at: '2026-12-19T01:48:36Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决医学 AI 开发者为科室搭建专科智能体时组件重复搭建、任务结果难以回流修正的需求；公开说明给出组件发现、组装与任务反馈迭代的交付闭环，痛点刚性来自临床任务需可核对迭代，属工作流结构推理，尚无用户抱怨或案例佐证。
+    evidence_ids:
+    - ev-1966707863212e51
+    - ev-1627056f477cba8d
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库收藏从 83 增至 96，说明开发者社区注意到该项目，但收藏与关注只反映关注度，不能证明目标用户持续使用或形成共识；缺少 issue、discussion 或部署案例说明谁在何种场景采用。
+    evidence_ids:
+    - ev-1966707863212e51
+    - ev-1627056f477cba8d
+  - gate: model
+    status: insufficient
+    reason: 这是开源组件库，公开材料未披露定价、付费主体或商业路径；钱可能来自医院/厂商的 to B 采购或开源赞助，但这是判断而非已验证事实，缺少付费与单位经济证据。
+    evidence_ids:
+    - ev-1966707863212e51
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明组件在真实临床任务上的可复现交付结果，也未交代人工复核与安全边界；医疗场景对错误后果敏感，缺少部署文档或实测记录无法确认承诺能否确定性交付。
+    evidence_ids:
+    - ev-1966707863212e51
+    - ev-77ab8a0c0e901df0
+  next_validation: 追踪该项目 公开代码仓库 仓库的 issue、discussion 与 README/部署文档，确认是否有团队在具体科室场景部署、替代了何种旧流程，以及是否披露人工复核与安全边界。
+  market: ''
+  job: 医学 AI 工程师或临床信息系统开发者在为某科室搭建专科智能体时，需要把病历、检验、指南等临床材料接入可组合的组件，并依据任务执行结果反复修正智能体行为，最终交付一套可部署到该科室的智能体。
+  job_en: A medical AI engineer or clinical informatics developer building a specialty agent for a department
+    must wire clinical materials (records, labs, guidelines) into composable components and iteratively
+    correct agent behavior from task execution results, then deliver a deployable agent for that department.
+  pain: 公开材料只说明产品提供组件发现、组装与任务反馈迭代能力，未给出用户抱怨或案例；从工作流结构推断，医疗智能体开发中组件重复搭建、临床任务结果难以回流为修正信号，是开发者需要自行绕过的摩擦，不解决的后果是每个科室智能体都要从零重写并缺少可核对的迭代依据。
+  pain_en: Public materials only describe component discovery, assembly and task-feedback iteration, with
+    no user complaints or cases; by workflow inference, rebuilding components and lacking a path to turn
+    clinical task results into correction signals are frictions developers must work around, and leaving
+    them unsolved means each department agent is rewritten from scratch without a checkable iteration
+    basis.
+  current_alternative: 公开材料未说明现有替代；结构上开发者通常自行拼装通用 agent 框架与医疗数据接口，或直接调用通用大模型提示词，缺少面向医疗任务的组件复用与反馈回路。
+  current_alternative_en: Public materials do not name current alternatives; structurally, developers
+    typically hand-assemble general agent frameworks with medical data interfaces or rely on generic LLM
+    prompts, without medical-task component reuse or a feedback loop.
+  usage_reason: 推断：相较自行拼装通用框架，该组件库让开发者直接发现并组合医疗能力组件，并把任务执行结果作为反馈信号驱动修正，减少从零搭建组件和手工比对迭代结果这两步负担，因此需要快速迭代专科智能体的医学
+    AI 工程师会在搭建阶段选择它。
+  usage_reason_en: 'Inference: versus hand-assembling a general framework, the component ecosystem lets
+    developers discover and compose medical capability components and feed task results back as correction
+    signals, removing the steps of building components from scratch and manually comparing iterations,
+    so medical AI engineers iterating specialty agents would choose it at build time.'

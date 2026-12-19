@@ -40,3 +40,48 @@
   usage_reason_en: 'Inference: if stepinside can generate a walkable tour directly from existing listing
     photos, agents skip booking professional 3D scans and let buyers judge layout online first, so they
     would choose it at the listing-preparation stage.'
+- id: req-full-stepinside-2026-12-19
+  project_slug: stepinside
+  level: full
+  reviewed_at: '2026-12-19T01:48:54Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决买家远程判断房屋空间关系、经纪人反复协调看房的需求；公开材料仅确认产品定位，痛点与旧替代由工作流结构推理得出，属结构成立而非用户口述。
+    evidence_ids:
+    - ev-7d2ac3ea0364a699
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 公开资料 产品发布信息，没有经纪人采用、客户案例或使用反馈，场景强度尚未被外部行为印证；中文生态检索也未发现相关公开资料。
+    evidence_ids:
+    - ev-7d2ac3ea0364a699
+    - ev-8b2556614d38ed20
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、计费方式或买方；按房源收费、订阅或经纪公司采购均属推断，付费路径尚未核验，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-7d2ac3ea0364a699
+  - gate: truth
+    status: insufficient
+    reason: 从照片生成可步行 3D 导览的输入格式、还原度、交付确定性与人工修正边界均未说明，承诺能否确定性交付缺少公开依据。
+    evidence_ids:
+    - ev-7d2ac3ea0364a699
+  next_validation: 收集 stepinside 官网的定价页或真实房源案例，核验其从挂牌照片生成 3D 导览的输入要求、交付质量与计费方式。
+  market: ''
+  job: 房产经纪人在准备挂牌时，把房源照片和户型资料交给 stepinside，生成可步行浏览的 3D 导览，供买家远程看房。
+  job_en: Real estate agents preparing a listing turn property photos and floor-plan materials into a
+    walkable 3D tour for remote buyer viewing.
+  pain: 公开材料只给出产品定位，未提供用户抱怨或案例；从任务结构推断，买家仅凭静态照片难以判断房间之间的空间关系，经纪人需反复协调实地看房时间，远程买家可能在到访前流失。
+  pain_en: Public materials give only the product positioning, with no user complaints or cases; inferred
+    from the task structure, buyers struggle to judge spatial relationships between rooms from static
+    photos, agents repeatedly coordinate viewing times, and remote buyers may drop off before visiting.
+  current_alternative: 公开材料未描述旧做法；按行业常见流程推断，经纪人使用静态照片、平面图和视频，或聘请专业团队做 3D 扫描，后者成本与周期更高。
+  current_alternative_en: Public materials do not describe the old practice; inferred from common industry
+    workflow, agents use static photos, floor plans and video, or hire professional teams for 3D scans,
+    which cost more and take longer.
+  usage_reason: 推断：若 stepinside 能直接用现有挂牌照片生成可步行导览，经纪人可省去预约专业 3D 扫描这一环节，买家在到访前即可完成空间判断，因此会在挂牌准备阶段选择它；该因果尚未被用户反馈印证。
+  usage_reason_en: 'Inference: if stepinside can generate a walkable tour directly from existing listing
+    photos, agents skip booking a professional 3D scan and buyers can judge layout before visiting, so
+    they would choose it at listing preparation; this causal link is not yet confirmed by user feedback.'

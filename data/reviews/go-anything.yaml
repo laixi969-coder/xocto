@@ -277,3 +277,55 @@
     the engineer''s burden of building comparison tests and manually checking semantic drift per segment,
     and making each migrated segment verifiable; engineers running a real migration who are sensitive
     to behavioural parity would therefore pick it at migration kickoff.'
+- id: req-full-go-anything-2026-12-19
+  project_slug: go-anything
+  level: full
+  reviewed_at: '2026-12-19T01:46:56Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是把既有 TypeScript/Python 等代码库迁往 Go 时逐段翻译并与原行为对比校验的需求，痛点是手工重写易漏边界语义、回归代价高；官网说明支持输入—动作—交付闭环，属工作流结构推理，尚无用户抱怨或案例佐证强度。
+    evidence_ids:
+    - ev-c527d6bee639897b
+    - ev-3663024f1d8fa273
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏从 480 增至 509，说明开发者社区持续关注，但收藏与关注属规模信号，不能证明目标用户已把它留在迁移工作流中；缺少 issue、discussion 或客户案例说明谁在何种场景实际使用。
+    evidence_ids:
+    - ev-c527d6bee639897b
+    - ev-3663024f1d8fa273
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或采购路径，开源仓库形态下钱可能来自企业支持、托管服务或纯社区；这是判断而非已验证事实，付费路径尚未核验。
+    evidence_ids:
+    - ev-3663024f1d8fa273
+  - gate: truth
+    status: insufficient
+    reason: 官网承诺每步与原始行为对比校验，但未公开可复现的迁移结果、边界情况处理说明或安全边界文档，交付能否稳定发生尚缺公开证据。
+    evidence_ids:
+    - ev-c527d6bee639897b
+  next_validation: 追踪 go-anything 仓库的 issue 与 discussion，以及官网文档中的迁移案例或实测记录，确认是否有团队在真实代码库上完成迁移并说明替代了何种旧流程。
+  market: ''
+  job: 后端或平台工程师在需要把现有 TypeScript、Python 等代码库迁往 Go（如为降低运行时资源占用、统一技术栈或替换已停止维护的服务）时，打开该工具逐段读取原代码，执行翻译并在每一步与原始行为对比校验，最终交付经一致性检查的
+    Go 版本，边界情况由人工审阅。
+  job_en: A backend or platform engineer migrating an existing TypeScript/Python codebase to Go (e.g.
+    to cut runtime footprint, unify the stack, or replace an unmaintained service) opens the tool, which
+    reads the original code piece by piece, translates it, and checks each step against the original behavior,
+    delivering a consistency-checked Go version with edge cases left for human review.
+  pain: 跨语言重写是高风险、高成本工作：手工逐文件翻译容易遗漏边界行为，语义差异（并发、错误处理、类型系统）在测试后才暴露，回归代价大；公开材料未给出用户抱怨或失败案例，此痛点强度属工作流结构推理。
+  pain_en: 'Cross-language rewrites are high-risk and costly: manual file-by-file translation misses edge-case
+    behavior, semantic differences (concurrency, error handling, type systems) surface only after testing,
+    and regressions are expensive. Public materials contain no user complaints or failure cases, so this
+    pain intensity is a workflow-structure inference.'
+  current_alternative: 当前替代方式是人工逐文件重写并配合测试套件回归、用通用 LLM 直接生成 Go 代码后人工比对，或干脆不迁移、继续维护原语言服务；公开材料未记录用户实际采用哪种替代。
+  current_alternative_en: Current alternatives are manual file-by-file rewriting with test-suite regression,
+    using a general-purpose LLM to generate Go code and diffing it by hand, or not migrating at all and
+    continuing to maintain the original-language service; public materials do not record which alternative
+    users actually take.
+  usage_reason: 推断：相较人工重写或通用 LLM 一次性生成，该工具把“翻译”和“与原始行为逐步对比校验”绑定在同一流程中，减少事后靠测试套件才发现语义偏差的返工；需要在不中断线上服务的前提下渐进迁移、且对行为一致性要求高的团队会在这种情况下选择它。
+  usage_reason_en: 'Inference: compared with manual rewriting or one-shot LLM generation, the tool binds
+    translation and step-by-step behavioral comparison against the original into one loop, reducing rework
+    from semantic drift discovered only later by test suites; teams that must migrate incrementally without
+    service disruption and demand behavioral parity would choose it in that situation.'

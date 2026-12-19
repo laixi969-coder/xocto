@@ -269,3 +269,55 @@
     into one flow and outputs a trading-decision log, reducing manual handoffs between scripts and orders
     while keeping human position confirmation; individual quant traders or students wanting a reviewable
     AI trading workflow would therefore choose it.'
+- id: req-full-awesome-chatgpt-trading-2026-12-19
+  project_slug: awesome-chatgpt-trading
+  level: full
+  reviewed_at: '2026-12-19T01:45:36Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决个人交易者把回测、多空论证与券商下单串成一条可复核链路的需求；公开材料显示仓库提供回测、多空委员会、Alpaca 模拟/实盘与决策日志，人工仍确认最终仓位。痛点是判断依据分散、下单前验证易被跳过，属工作流结构推理，尚无用户抱怨或案例佐证。
+    evidence_ids:
+    - ev-8ac55edb686b68db
+    - ev-dd22b33740edb350
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从 1,018 升至 1,184，说明社区持续关注，但收藏只反映关注度，不能证明目标用户已把它留在交易工作流里；公开材料没有 issue、讨论或使用反馈说明谁在何种场景实际运行。
+    evidence_ids:
+    - ev-8ac55edb686b68db
+    - ev-dd22b33740edb350
+  - gate: model
+    status: insufficient
+    reason: 这是开源仓库，公开材料没有定价、付费或采购记录；可能的付费方是自付 API 与数据费用的个人交易者，或后续商业化订阅，但均为判断而非已验证事实，缺少任何收入路径证据。
+    evidence_ids:
+    - ev-8ac55edb686b68db
+  - gate: truth
+    status: challenged
+    reason: 仓库宣称接入 GPT-6.3 Astra 并支持实盘下单，但公开材料没有可复现的回测结果、成交记录或风控与人工确认边界的文档；AI 代理直接驱动实盘的资金安全与承诺能否确定性交付均未核验。
+    evidence_ids:
+    - ev-8ac55edb686b68db
+    - ev-1c4015dd7ea2673f
+  next_validation: 追踪该仓库的 issue、discussion 与 README 更新，确认是否有用户报告实际运行回测/模拟盘的结果、风控与人工确认边界，以及是否出现付费或商业化的公开说明。
+  market: ''
+  job: 个人量化交易者或金融专业学生在笔记本上处理行情与策略代码，需要跑回测、形成多空判断并决定是否在 Alpaca 模拟或实盘下单，同时把每次决策留成可复核的日志。
+  job_en: An individual quant trader or finance student working on a laptop with market data and strategy
+    code needs to run backtests, form a bull/bear view, decide whether to place an Alpaca paper or live
+    order, and keep a reviewable decision log.
+  pain: 公开材料只给出产品能力，未直接记录用户抱怨；从工作流结构推断，个人交易者要自己拼回测脚本、自己写多空论证、再手动对接券商下单，判断依据散落在聊天记录与脚本里，事后难以复盘，且容易在情绪化时跳过验证步骤。
+  pain_en: Public materials state capabilities rather than user complaints; by workflow inference, a solo
+    trader must stitch together backtest scripts, write the bull/bear case by hand, and manually wire
+    broker orders, leaving the reasoning scattered across chats and scripts so post-hoc review is hard
+    and verification steps get skipped under emotion.
+  current_alternative: 公开材料未描述用户现状；可观察的旧做法是直接用 ChatGPT/Codex 对话问交易意见、自己写 Python 回测脚本，或在 TradingView 等平台手工看指标后到券商界面下单，多空论证与下单之间没有固定流程。
+  current_alternative_en: Public materials do not describe current user behavior; the observable baseline
+    is asking ChatGPT/Codex for trade opinions, hand-writing Python backtest scripts, or eyeballing indicators
+    on TradingView and then ordering manually in a broker UI, with no fixed link between the bull/bear
+    argument and the order.
+  usage_reason: 推断：相较在聊天窗口里零散提问再手动下单，该仓库把回测、多空委员会投票和 Alpaca 模拟/实盘下单串成一条可重复执行的链路，并产出决策日志，省去用户自己拼装代理与券商接口的步骤；需要可复核交易依据、又不想从零搭框架的个人交易者会在做策略验证或模拟盘时选择它。
+  usage_reason_en: 'Inference: versus scattered chat prompts plus manual ordering, the repo chains backtesting,
+    a bull-vs-bear committee vote, and Alpaca paper/live execution into one repeatable pipeline that emits
+    a decision log, removing the work of wiring agents and broker APIs yourself; solo traders who want
+    auditable trade rationale without building a framework from scratch would pick it for strategy validation
+    or paper trading.'

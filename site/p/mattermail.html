@@ -83,21 +83,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-18</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-19</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>mutt、neomutt 等成熟终端邮件客户端，或网页邮箱、SSH 端口转发访问桌面客户端。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未提及现有替代方式；按终端邮件任务的常见做法推断，可能是 mutt、neomutt 等终端客户端或网页邮箱，但无证据支持。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>解决问题，但需求刚性不足</strong>
         <p>趋势：邮件客户端向终端与远程开发环境迁移，工作流工具开始适配无图形界面的场景。切入：面向运维与远程开发团队，做终端内可脚本化的邮件处理，而非通用桌面客户端。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较 mutt 等旧终端客户端，mattermail 把桌面客户端的界面与功能搬进终端，减少在远程环境中切换工具的一步，因此常在服务器上工作的开发者可能选用它；但公开材料只有一句移植说明，未给出界面、协议支持或用户反馈来支撑这一选择。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集 mattermail 官方仓库或文档，确认终端版支持的邮件协议、账号类型、界面截图与 issue 讨论，判断其相对 mutt/neomutt 的实际差异。</dd></div>
+      <div><dt>使用理由</dt><dd>无法说明用户为何选择它：现有证据指向的是 Mattermost 邮件集成服务与一款 iOS/Mac 原生邮件应用，均非终端客户端，产品身份与交付动作未确认。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集 mattermail 官方仓库 README 与发布说明，确认其是否为终端邮件客户端、支持哪些邮件协议与账号类型，以及是否存在可复现的收发与整理流程。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>在无图形界面的远程服务器或 SSH 会话中工作的开发者，需要收发、整理邮件并完成日常沟通，希望不离开终端就能处理邮件。</p>
-      <p>远程环境没有图形界面，桌面邮件客户端无法直接使用，开发者要么切到网页邮箱，要么用 SSH 端口转发，处理邮件时被迫中断终端工作流。</p>
+      <p>开发者在远程服务器或终端环境中处理邮件时，用 mattermail 终端客户端收发与整理邮件，完成日常沟通。</p>
+      <p>公开材料未提供任何用户痛点证据：仓库与站点均未说明终端邮件场景下的具体困难，也没有用户反馈或使用记录。</p>
       <strong>值得拆解</strong>
     </details>
 
@@ -105,8 +105,8 @@
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">公开事实</span><p>开发者在远程服务器或终端环境中处理邮件时，打开 mattermail 终端客户端收发与整理邮件；材料未说明其中 AI 具体接收什么、执行什么动作，具体流程与交付仍待核验。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较 mutt 等旧终端客户端，mattermail 把桌面客户端的界面与功能搬进终端，减少在远程环境中切换工具的一步，因此常在服务器上工作的开发者可能选用它；但公开材料只有一句移植说明，未给出界面、协议支持或用户反馈来支撑这一选择。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集 mattermail 官方仓库或文档，确认终端版支持的邮件协议、账号类型、界面截图与 issue 讨论，判断其相对 mutt/neomutt 的实际差异。</p></div>
+        <div><span class="field-k">工作流推理</span><p>无法说明用户为何选择它：现有证据指向的是 Mattermost 邮件集成服务与一款 iOS/Mac 原生邮件应用，均非终端客户端，产品身份与交付动作未确认。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集 mattermail 官方仓库 README 与发布说明，确认其是否为终端邮件客户端、支持哪些邮件协议与账号类型，以及是否存在可复现的收发与整理流程。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -158,7 +158,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-18。未发现仅限该覆盖范围。 · 2026-12-18</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-19。未发现仅限该覆盖范围。 · 2026-12-19</p>
       </div>
     </div>
   </section>
@@ -184,6 +184,21 @@
       </div>
     </div>
     <ul class="rows desk-list">
+      <li><a href="https://mattermail.app/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">mattermail.app</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://github.com/rodcorsi/mattermail" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">github.com</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://www.mattermail.com/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">mattermail.com</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
       <li><a href="https://mattermail.app/terminal" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">mattermail</span>
         <span class="row-desc">采用信号</span>
@@ -227,7 +242,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E6%95%88%E7%8E%87">
-        AI + 效率 共 608 个 →
+        AI + 效率 共 633 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +334,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4031 个案例 · 178 份生意判断</span>
+    <span>4134 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-19</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

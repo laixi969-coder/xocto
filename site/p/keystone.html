@@ -83,21 +83,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-18</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-19</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未记录用户当前如何完成回查：是逐路拖动时间轴回放、依赖 UniFi Protect 自带的事件与移动侦测标记，还是用其他 NVR 检索方式，均无证据。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未说明用户当前如何完成录像回查；可推断的旧做法是 UniFi Protect 自带的时间轴回放、移动侦测告警和人工逐段查看。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
-      <div><dt>xOcto 的判断</dt><dd><strong>解决问题，但需求刚性不足</strong>
+      <div><dt>xOcto 的判断</dt><dd><strong>问题已识别，需求强度未明</strong>
         <p>本地化安防 AI 正从云订阅转向家用 NVR 内嵌；可从 UniFi 社区或安防集成商切入，按每路摄像头按月卖检索结果而非卖软件许可证。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：若本地模型能直接按时间与地点返回片段并附文字描述，用户可省去逐路拖动时间轴、逐段目视筛查的步骤，因此在意隐私不愿上传云端、又需要快速回查的 UniFi Protect 用户可能选择它；但公开材料未给出任何用户反馈或案例支持这一动机。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪该项目的公开代码仓库与发布页（README、issue、discussion），确认其真实存在、部署方式与用户反馈，替换当前指向同名实体的证据。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：若本地模型能按自然语言直接返回匹配片段与文字描述，用户可跳过逐段拖动时间轴和人工辨认的步骤，且无需上传云端；但第三方摄像头兼容范围与多路并发延迟未公开，尚不能确认其实际优于现有回放方式。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪该项目的官方仓库或发布页（README、issue、discussion），核验其与 UniFi Protect 的实际集成方式、第三方摄像头兼容范围及本地模型延迟的公开说明。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>家庭或小型办公场所的 UniFi Protect 用户，在需要回查某时段某区域是否有人经过时，用自然语言描述时间与地点，从多路录像中定位匹配片段并得到文字描述。</p>
-      <p>公开材料未提供任何用户痛点证据：没有用户抱怨、工单、讨论或案例说明逐路回放录像找片段有多耗时、多容易漏看，也没有说明不解决的后果。产品说明本身不能当作痛点证据。</p>
+      <p>家庭摄像头用户或小型办公安防部署者在需要回查某时段录像时，用自然语言描述事件（如“下午三点有人经过后院”），从 UniFi Protect 录像中定位匹配片段并获取文字描述。</p>
+      <p>公开材料未提供用户痛点证据；仅从产品说明可推断，人工拖动时间轴逐段回看录像、或依赖固定规则告警筛选，在查找特定事件时负担较重，但发生频率与不采用的后果均无公开事实支撑。</p>
       <strong>值得拆解</strong>
     </details>
 
@@ -105,14 +105,14 @@
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">公开事实</span><p>UniFi Protect 用户输入自然语言查询（如&#39;下午三点有人经过后院&#39;），本地模型扫描录像后返回匹配片段与文字描述，无需将视频上传云端；第三方摄像头兼容范围与多路并发延迟仍待核验。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：若本地模型能直接按时间与地点返回片段并附文字描述，用户可省去逐路拖动时间轴、逐段目视筛查的步骤，因此在意隐私不愿上传云端、又需要快速回查的 UniFi Protect 用户可能选择它；但公开材料未给出任何用户反馈或案例支持这一动机。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪该项目的公开代码仓库与发布页（README、issue、discussion），确认其真实存在、部署方式与用户反馈，替换当前指向同名实体的证据。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：若本地模型能按自然语言直接返回匹配片段与文字描述，用户可跳过逐段拖动时间轴和人工辨认的步骤，且无需上传云端；但第三方摄像头兼容范围与多路并发延迟未公开，尚不能确认其实际优于现有回放方式。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪该项目的官方仓库或发布页（README、issue、discussion），核验其与 UniFi Protect 的实际集成方式、第三方摄像头兼容范围及本地模型延迟的公开说明。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">价值</span>
-            <strong>存在反证</strong>
+            <strong>证据不足</strong>
           </div>
           <p>产品主张帮助用户完成：“UniFi Protect 用户输入自然语言查询（如&#39;下午三点有人经过后院&#39;），本地模型扫描录像后返回匹配片段与文字描述，无需将视频上传云端；第三方摄像头兼容范围与多路并发延迟仍待核验”。具体痛点强度与不采用代价尚未由用户证据核验。</p>
         </article>
@@ -158,7 +158,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-18。未发现仅限该覆盖范围。 · 2026-12-18</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-19。未发现仅限该覆盖范围。 · 2026-12-19</p>
       </div>
     </div>
   </section>
@@ -184,15 +184,25 @@
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://keystone.armstr.ng" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">Keystone</span>
-        <span class="row-desc">开源信息 · UniFi Protect 用户输入自然语言查询（如&#39;下午三点有人经过后院&#39;），本地模型扫描录像后返回匹配片段与文字描述，无需将视频上传云端；第三方摄像头兼容范围与多路并发延迟仍待核验。</span>
-        <span class="row-tail">2026-12-02</span>
+      <li><a href="https://keystonelogin.pa.gov/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">keystonelogin.pa.gov</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://keystonecollects.com/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">keystonecollects.com</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
       </div></a></li>
       <li><a href="https://www.keystoneresort.com/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">keystoneresort.com</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://keystone.armstr.ng" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">Keystone</span>
+        <span class="row-desc">开源信息 · UniFi Protect 用户输入自然语言查询（如&#39;下午三点有人经过后院&#39;），本地模型扫描录像后返回匹配片段与文字描述，无需将视频上传云端；第三方摄像头兼容范围与多路并发延迟仍待核验。</span>
+        <span class="row-tail">2026-12-02</span>
       </div></a></li>
       <li><a href="https://www.keystoneresort.com/the-mountain/mountain-conditions/mountain-cams.aspx" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">keystoneresort.com</span>
@@ -272,7 +282,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E7%94%9F%E6%B4%BB">
-        AI + 生活 共 359 个 →
+        AI + 生活 共 371 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -364,7 +374,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4031 个案例 · 178 份生意判断</span>
+    <span>4134 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-19</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

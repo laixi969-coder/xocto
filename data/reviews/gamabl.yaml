@@ -41,3 +41,51 @@
   usage_reason_en: 'Inference: if users can directly generate playable or editable 3D games with natural
     language, it could reduce manual steps for building scenes and rules from scratch; however, generation
     quality, editability, and delivery format are not disclosed.'
+- id: req-full-gamabl-2026-12-19
+  project_slug: gamabl
+  level: full
+  reviewed_at: '2026-12-19T01:46:41Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是非专业用户把玩法想法变成可玩 3D 游戏的需求，痛点在于引擎、建模与脚本门槛高、原型周期长；公开材料仅有“聊天制作 3D 游戏”一句定位，未给用户抱怨或替代行为，故价值成立属工作流结构推理，非量化验证。
+    evidence_ids:
+    - ev-b6844d53e0e744dc
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 公开资料 产品页一句定位，无用户评价、采用规模或持续使用证据，无法判断创作者是否形成稳定使用；中文生态检索也未发现相关讨论。
+    evidence_ids:
+    - ev-b6844d53e0e744dc
+    - ev-15a46f549ad7a619
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、订阅或付费路径，买方可能是个人创作者、教育机构或游戏团队，均无公开依据；这是判断缺口，不否定需求本身。
+    evidence_ids:
+    - ev-b6844d53e0e744dc
+  - gate: truth
+    status: insufficient
+    reason: 未说明生成游戏的可编辑性、导出格式、版权归属与人工审核边界，聊天输入能否稳定交付可游玩且可继续编辑的 3D 游戏尚无法核验。
+    evidence_ids:
+    - ev-b6844d53e0e744dc
+  next_validation: 收集 Gamabl 官方产品页或演示视频，核验聊天输入如何转化为可游玩、可编辑或可导出的 3D 游戏，并查看是否披露定价与用户案例。
+  market: ''
+  job: 独立游戏创作者或没有编程、建模背景的非专业用户，在只有玩法想法、缺少美术与代码资源时，用聊天描述场景、规则和内容，产出一个可游玩、可继续修改的 3D 游戏原型。
+  job_en: Indie creators or non-professional users who have a gameplay idea but no coding or 3D modeling
+    resources describe scenes, rules and content in chat to produce a playable, further-editable 3D game
+    prototype.
+  pain: 公开材料只给出“聊天制作 3D 游戏”这一句定位，未描述具体痛点；从任务结构推断，旧流程需要同时掌握引擎、建模与脚本，想法到可玩原型之间门槛高、周期长，非专业用户往往在动手前就放弃。
+  pain_en: The public material gives only the one-line positioning 'play and make 3D games by chatting'
+    and names no specific pain; inferred from the task structure, the old path requires engine, modeling
+    and scripting skills at once, so the gap between an idea and a playable prototype is high-friction
+    and slow, and non-professionals often give up before starting.
+  current_alternative: 公开材料未列出替代方式；按常见做法推断，用户会用 Unity、Unreal、Godot 等引擎配合教程手工搭建，或使用 Roblox、Dreams 一类平台内建工具，或干脆停留在纸面构想。
+  current_alternative_en: The public material lists no alternatives; by common practice, users would hand-build
+    in Unity, Unreal or Godot with tutorials, use in-platform tools such as Roblox or Dreams, or leave
+    the idea on paper.
+  usage_reason: 推断：相较在引擎里逐步搭建场景与规则，聊天式生成把“描述玩法”直接变成可运行内容，省去建模、写脚本和配置场景这几步；因此只有想法、不会引擎的非专业创作者在需要快速看到可玩原型时会选择它。该因果基于产品定位推断，尚无用户反馈佐证。
+  usage_reason_en: 'Inference: compared with assembling scenes and rules step by step in an engine, chat-based
+    generation turns a gameplay description directly into runnable content, skipping modeling, scripting
+    and scene setup; non-professional creators with only an idea would pick it when they need to see a
+    playable prototype quickly. This causal link is inferred from positioning, with no user feedback yet.'

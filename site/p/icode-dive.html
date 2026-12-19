@@ -83,30 +83,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-18</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-19</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>继续用键盘和终端逐条输入，或切到手机等远程界面手动操作；公开材料未记录开发者已有的语音替代行为。</dd></div>
+      <div><dt>替代了什么</dt><dd>继续使用键盘和终端输入，或切换到手机等远程界面手动操作；公开材料未描述其他语音替代方案。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是编码代理从文本终端扩展到语音和本地计算机操作；切入可从需要免手操作或本地隐私的开发者工作流进入，围绕语音控制、本地执行和代理兼容性提供付费支持或企业部署。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较键盘逐条输入，它把语音指令直接送入本地编码代理并让代理语音回应，省去离开键盘时的输入与盯屏两步；需要免手操作或本地执行的开发者会在这些情况下选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集该仓库的 README、部署文档与 issue/discussion 讨论，核验语音操作的实际动作范围、权限与人工确认边界以及用户反馈。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较键盘逐条输入，它把语音指令直接交给本地编码代理并让代理语音回应，减少离开键盘时的输入和查看负担；需要免手操作或本地执行的开发者会因此选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集该项目的使用文档、演示或 issue 讨论，核验语音操作的实际动作范围、权限边界和用户反馈。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>开发者在双手被占用或离开键盘时（如调试等待、走动、多任务并行），用语音向本机运行的 Claude Code、Cursor、Codex 等编码代理下达指令，并听代理语音回报，完成编码代理的交互任务。</p>
-      <p>编码代理的交互默认依赖键盘输入和盯屏查看，一旦离开键盘或双手被占用，指令下达与结果查看都会中断；公开材料未提供用户抱怨或反馈，此痛点属工作流结构推理。</p>
+      <p>开发者在双手被占用、离开键盘或需要边做其他事边推进编码任务时，用语音向 Claude Code、Cursor 等本地编码代理下达指令，并听取代理的语音反馈以完成交互任务。</p>
+      <p>编码代理通常依赖键盘输入和屏幕查看，开发者在双手不便或需要多任务操作时难以持续下达指令和接收反馈；公开材料未提供用户抱怨或采用数据，此痛点判断为基于工作流结构的推理。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决开发者离开键盘时向编码代理下达指令并接收反馈的需求，痛点是键盘输入与盯屏查看中断交互；公开材料仅给出产品定位，痛点与不采用后果属工作流结构推理，非用户口述。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较键盘逐条输入，它把语音指令直接送入本地编码代理并让代理语音回应，省去离开键盘时的输入与盯屏两步；需要免手操作或本地执行的开发者会在这些情况下选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集该仓库的 README、部署文档与 issue/discussion 讨论，核验语音操作的实际动作范围、权限与人工确认边界以及用户反馈。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决开发者免手操作编码代理并接收语音反馈的需求，减少键盘输入和屏幕查看负担；具体动作范围仍待核验。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较键盘逐条输入，它把语音指令直接交给本地编码代理并让代理语音回应，减少离开键盘时的输入和查看负担；需要免手操作或本地执行的开发者会因此选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集该项目的使用文档、演示或 issue 讨论，核验语音操作的实际动作范围、权限边界和用户反馈。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -114,28 +114,28 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决开发者离开键盘时向编码代理下达指令并接收反馈的需求，痛点是键盘输入与盯屏查看中断交互；公开材料仅给出产品定位，痛点与不采用后果属工作流结构推理，非用户口述。</p>
+          <p>它解决开发者免手操作编码代理并接收语音反馈的需求，减少键盘输入和屏幕查看负担；具体动作范围仍待核验。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库关注数从 459 升至 545，只能说明开发者关注度上升，缺少用户评价、客户案例或持续使用证据，无法判断是否形成稳定采用。</p>
+          <p>仓库关注数约 459，只能说明开发者关注，缺少用户评价、客户案例或持续使用证据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源项目未披露定价、付费路径或商业交付方式，收入可能来自托管、支持或企业服务，这是判断而非已验证事实。</p>
+          <p>开源项目未披露定价、付费路径或商业交付方式，无法判断收入来自服务、托管还是支持。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>材料未说明语音识别错误处理、本地权限边界与人工确认机制，语音指令误触发时的安全边界和交付确定性尚不能核验。</p>
+          <p>材料未说明语音识别错误处理、本地权限边界和人工确认机制，交付确定性尚不能核验。</p>
         </article>
       </div>
     </details>
@@ -158,7 +158,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-18。未发现仅限该覆盖范围。 · 2026-12-18</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-19。未发现仅限该覆盖范围。 · 2026-12-19</p>
       </div>
     </div>
   </section>
@@ -227,7 +227,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1188 个 →
+        AI + 开发 共 1222 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +319,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4031 个案例 · 178 份生意判断</span>
+    <span>4134 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-19</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

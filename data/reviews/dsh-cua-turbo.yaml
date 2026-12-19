@@ -85,3 +85,52 @@
     merging one-by-one triggering and waiting into one continuous run while keeping the command stream
     reviewable, so developers who need an agent to operate a desktop continuously yet still audit the
     run would choose it.'
+- id: req-full-dsh-cua-turbo-2026-12-19
+  project_slug: dsh-cua-turbo
+  level: full
+  reviewed_at: '2026-12-19T01:46:17Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者在 DeepSeek Harness 中让代理操作电脑时逐条触发慢、批量动作难检查的需求；公开说明给出流式命令与授权窗口内批量执行，属工作流结构推理，痛点强度与失败后果仍缺用户反馈。
+    evidence_ids:
+    - ev-120cafc81be6071b
+    - ev-3cb5f375f8084d6b
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 154 增至 170 只表明开发者关注度，且 README 自述仍在建设中、禁止用于生产环境，不能证明持续采用或形成共识。
+    evidence_ids:
+    - ev-120cafc81be6071b
+    - ev-3cb5f375f8084d6b
+  - gate: model
+    status: insufficient
+    reason: 开源插件未披露定价或商业路径，买方可能是使用 DeepSeek Harness 的开发者个人或团队，这是推断而非已验证事实，尚无付费证据。
+    evidence_ids:
+    - ev-120cafc81be6071b
+  - gate: truth
+    status: challenged
+    reason: 仓库自述为 WIP 且禁止用于生产环境，授权窗口的边界、批量动作失败后的回滚与人工确认机制均未在公开材料中说明，交付确定性存疑。
+    evidence_ids:
+    - ev-3cb5f375f8084d6b
+  next_validation: 追踪该仓库 README、发布说明与开放 issue，确认授权窗口边界、批量动作失败处理与是否已脱离 WIP 状态。
+  market: ''
+  job: 开发者在 DeepSeek Harness 中让代理操作电脑时，安装该插件，在授权窗口内流式执行命令并批量处理动作，同时检查命令流以确认代理做了什么。
+  job_en: Developers running an agent that operates the computer inside DeepSeek Harness install this
+    plugin to stream commands and batch actions within an authorized window while reviewing the command
+    stream.
+  pain: 公开材料只说明插件用于“更快地执行电脑操作”，未说明原先哪一步慢、易错或需要人工重复；从工作流结构推断，逐条触发并等待代理动作会拖慢多步桌面任务，且批量动作缺少可检查的命令流会放大误操作风险。
+  pain_en: Public material only says the plugin makes computer use faster and does not identify which
+    prior step was slow, error-prone, or manually repeated; by workflow inference, triggering agent actions
+    one at a time slows multi-step desktop tasks, and batching without a reviewable command stream raises
+    misoperation risk.
+  current_alternative: 开发者在 DeepSeek Harness 中逐条执行电脑操作，或使用其他桌面自动化脚本（如通用 GUI 自动化工具）自行编排批量动作。
+  current_alternative_en: Developers execute computer actions one by one through DeepSeek Harness, or
+    use other desktop automation scripts (e.g. generic GUI automation tools) to orchestrate batched actions
+    themselves.
+  usage_reason: 推断：相较逐条触发并等待，插件把命令流式下发并在授权窗口内批量执行，减少逐条确认与等待的步骤，同时保留命令流供检查；需要让代理完成多步桌面操作、又要求动作可审计的开发者会在这种情况下选择它。
+  usage_reason_en: 'Inference: compared with one-by-one triggering and waiting, the plugin streams commands
+    and batches actions inside an authorized window, cutting per-step confirmation and waiting while keeping
+    a command stream for review; developers who need an agent to complete multi-step desktop work with
+    auditable actions would choose it in that situation.'

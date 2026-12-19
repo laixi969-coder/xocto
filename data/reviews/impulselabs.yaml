@@ -82,3 +82,45 @@
   usage_reason_en: 'No reason for adoption can be stated: the material discloses no concrete agent actions,
     deliverable form, or difference from existing practice, only a single benchmark claim, which is insufficient
     as a selection rationale.'
+- id: req-full-impulselabs-2026-12-19
+  project_slug: impulselabs
+  level: full
+  reviewed_at: '2026-12-19T01:47:10Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 候选材料仅称代理在 MLE-bench 上完成建模任务，未说明用户任务、痛点、当前替代方式或不采用的后果；所引证据均为 NSK 气动打磨机页面，与机器学习代理无关，无法还原需求结构。
+    evidence_ids:
+    - ev-de6a5142b51717c5
+    - ev-2c5b52038db1a069
+    - ev-ee5c6010bf424cd5
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Impulse Labs 官网或 MLE-bench 官方榜单快照，核对代理的输入输出、任务范围、排名与运行成本。
+  market: ''
+  job: 数据团队在需要快速验证建模方案时，把表格数据与任务说明交给机器学习工程师代理，要求产出可运行的模型代码和评估结果。
+  job_en: Data teams validating modeling approaches quickly hand tabular data and task instructions to
+    an ML engineer agent to produce runnable model code and evaluation results.
+  pain: 公开材料未提供任何用户痛点证据；候选摘要仅称代理在 MLE-bench 上完成建模任务，未说明用户当前如何反复编写、调参和评估模型代码，也未说明不采用该代理会带来什么后果。
+  pain_en: No public evidence of user pain is provided; the candidate summary only claims the agent completes
+    modeling tasks on MLE-bench, without describing how users currently write, tune, and evaluate model
+    code or what happens if they do not adopt the agent.
+  current_alternative: 公开材料未说明当前替代方式；无法确认数据团队是手工编写模型代码、使用通用编程助手，还是依赖其他 AutoML 工具。
+  current_alternative_en: Public materials do not describe current alternatives; it is unclear whether
+    data teams write model code by hand, use general coding assistants, or rely on other AutoML tools.
+  usage_reason: 公开材料未说明代理接收哪些数据、执行哪些步骤、交付代码还是报告，也未说明人工复核环节；无法判断用户相较旧做法会因哪一步负担减少而选择它。
+  usage_reason_en: Public materials do not state what data the agent accepts, what steps it performs,
+    or whether it delivers code or a report, nor any human review step; it is impossible to judge which
+    burden reduction would lead users to choose it over current practice.

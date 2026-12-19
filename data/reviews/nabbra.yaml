@@ -40,3 +40,46 @@
   usage_reason_en: 'Inference: if Nabbra enhances the other speaker''s voice in real time on a phone and
     reduces background interference, users can avoid asking for repetition or manually adjusting volume;
     actual value depends on latency, noise conditions and whether text is offered.'
+- id: req-full-nabbra-2026-12-19
+  project_slug: nabbra
+  level: full
+  reviewed_at: '2026-12-19T01:47:46Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决听障用户在通话和面对面交流中听不清语音的需求，痛点明确且不采用会中断沟通；交付细节仍待核验。
+    evidence_ids:
+    - ev-d7c7d8eb0a1b2f5f
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品页一句定位描述，没有用户反馈、采用规模或重复使用证据，无法判断听障用户是否持续使用。
+    evidence_ids:
+    - ev-d7c7d8eb0a1b2f5f
+  - gate: model
+    status: insufficient
+    reason: 可能向个人订阅或与听力服务机构合作收费，但公开材料未给出定价、付费方或交付边界，属于判断而非已验证事实。
+    evidence_ids:
+    - ev-d7c7d8eb0a1b2f5f
+  - gate: truth
+    status: insufficient
+    reason: 未说明语音增强的延迟、隐私处理、医疗边界和人工确认方式，交付确定性尚不明确。
+    evidence_ids:
+    - ev-d7c7d8eb0a1b2f5f
+  next_validation: 收集 Nabbra 官方产品页或应用商店说明，核验语音处理方式、延迟、隐私边界与定价。
+  market: ''
+  job: 听障用户在手机通话或面对面交谈时，把对方语音实时处理成更清晰的语音或文字，以完成日常沟通。
+  job_en: Hearing-loss users need speech from phone calls or in-person conversation processed in real
+    time into clearer audio or text so they can complete everyday communication.
+  pain: 背景噪声、语速和发音差异会让听障用户漏听或误听，反复请对方重复会打断交流；这是公开产品定位所指向的痛点，具体强度尚无用户反馈佐证。
+  pain_en: Background noise, fast speech and pronunciation differences cause missed or misheard speech,
+    and asking for repetition interrupts conversation; this pain is implied by the product positioning,
+    with no user feedback yet on its intensity.
+  current_alternative: 调高手机音量、使用助听设备、请对方重复，或依赖实时字幕应用。
+  current_alternative_en: Raising phone volume, using hearing devices, asking others to repeat, or relying
+    on live-caption apps.
+  usage_reason: 推断：若 Nabbra 能在手机端实时增强对方语音并压低背景干扰，听障用户可省去请对方重复或手动调音量这一步；实际效果取决于延迟、噪声环境和是否提供文字。
+  usage_reason_en: 'Inference: if Nabbra enhances the other speaker''s voice in real time on a phone and
+    suppresses background interference, users can skip asking for repetition or manually adjusting volume;
+    actual value depends on latency, noise conditions and whether text is offered.'

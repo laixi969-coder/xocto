@@ -225,3 +225,52 @@
     after a redesign, removing the steps of writing selectors from scratch and manually tracing each break;
     lightly technical users who scrape or regression-check frequently and do not want to maintain code
     would choose it when page structures change often.'
+- id: req-full-geefox-2026-12-19
+  project_slug: geefox
+  level: full
+  reviewed_at: '2026-12-19T01:46:47Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决从网页稳定取结构化数据、并在站点改版后维持抓取流程的需求；痛点是手写选择器成本高、改版即失效。公开材料仅有产品说明，价值判断属工作流结构推理，尚无用户抱怨或案例佐证。
+    evidence_ids:
+    - ev-e731ab29e15128d2
+  - gate: consensus
+    status: insufficient
+    reason: 仓库 star 从 312 增至 349 只说明开发者关注度上升，不能证明目标用户持续使用；中文生态检索未发现相关公开资料，缺少 issue、讨论或使用反馈。
+    evidence_ids:
+    - ev-e731ab29e15128d2
+    - ev-fba59398cfe67009
+    - ev-d92a58d43e473f24
+  - gate: model
+    status: insufficient
+    reason: 公开材料未给出定价、付费主体或单位经济；开源仓库形态下钱可能来自 to B 订阅或 to VC，这是判断而非已验证事实，付费路径尚未核验。
+    evidence_ids:
+    - ev-e731ab29e15128d2
+  - gate: truth
+    status: insufficient
+    reason: AI 自动修复选择器的成功率、交付稳定性及反爬与合规边界均无公开可复现证据，承诺能否确定性交付尚不清楚。
+    evidence_ids:
+    - ev-e731ab29e15128d2
+  next_validation: 追踪 GeeFox 仓库的 issue 与 discussion，确认是否有用户报告站点改版后自动修复选择器的实际效果与部署场景。
+  market: ''
+  job: 数据分析师或 QA 工程师在需要从改版频繁的网页批量取数、或为页面回归测试准备抓取脚本时，用自然语言描述目标页面与字段，让 GeeFox 生成可视化抓取流程并输出结构化数据与可重复执行的脚本。
+  job_en: A data analyst or QA engineer who must pull structured data from frequently changing web pages,
+    or prepare scraping scripts for page regression tests, describes the target page and fields in natural
+    language so GeeFox generates a visual scraping workflow and delivers structured data plus a re-runnable
+    script.
+  pain: 公开材料只给出产品说明，未提供用户抱怨；按工作流结构推理，痛点在于手写 Selenium/Scrapy 选择器成本高，且站点改版后选择器失效需要人工逐条排查修复，取数或测试流程因此中断。
+  pain_en: Public materials contain only product descriptions, no user complaints; by workflow-structure
+    inference the pain is that hand-writing Selenium/Scrapy selectors is costly and, after a site redesign,
+    broken selectors must be manually traced and fixed, interrupting the data or test pipeline.
+  current_alternative: 公开材料未描述用户现有做法；结构上可推断的旧替代是手写 Selenium/Scrapy 脚本、浏览器插件式录制工具或通用无代码爬虫，改版后靠人工调试选择器。
+  current_alternative_en: Public materials do not describe current user practice; the structurally inferable
+    alternatives are hand-written Selenium/Scrapy scripts, browser-extension recorders, or generic no-code
+    scrapers, with manual selector debugging after redesigns.
+  usage_reason: 推断：相较手写脚本，GeeFox 用一句话生成流程并在改版后自动修复失效选择器，省去人工定位和重写选择器这一步，因此需要频繁维护抓取流程的数据分析师与 QA 工程师会在页面结构变动时选择它；该动机尚无用户反馈佐证。
+  usage_reason_en: 'Inference: versus hand-written scripts, GeeFox generates the workflow from one prompt
+    and auto-repairs broken selectors after redesigns, removing the manual locate-and-rewrite step, so
+    analysts and QA engineers who must keep scraping workflows alive would pick it when page structure
+    changes; this motive is not yet backed by user feedback.'

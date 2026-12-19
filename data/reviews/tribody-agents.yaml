@@ -134,3 +134,48 @@
     aggregates quota and activity into one cockpit with automatic sync, removing the manual polling step
     so developers running parallel tasks can see which agent is available before assigning work; this
     motivation is not yet backed by user feedback or customer cases.'
+- id: req-full-tribody-agents-2026-12-19
+  project_slug: tribody-agents
+  level: full
+  reviewed_at: '2026-12-19T01:49:09Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多代理并行时额度与忙闲状态分散、任务分配靠人工切换查看的问题；公开描述支持自动同步额度与忙闲的交付闭环，但具体接入范围与痛点强度属工作流结构推理。
+    evidence_ids:
+    - ev-9ac7ddd32dc12b39
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星数从 309 增至 361，说明开发者关注，但无团队采用、持续使用或用户反馈证据，关注度不能替代共识。
+    evidence_ids:
+    - ev-9ac7ddd32dc12b39
+    - ev-c84c561a2e2bf9e5
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未披露定价或商业收费方式；可能的付费方是使用多个编码代理的开发者团队，这是推断，不是已验证事实。
+    evidence_ids:
+    - ev-9ac7ddd32dc12b39
+  - gate: truth
+    status: insufficient
+    reason: 材料只有仓库简介和视频标题，尚不能确认支持哪些代理、额度同步是否可靠，以及 3D 视图是否影响实际使用。
+    evidence_ids:
+    - ev-9ac7ddd32dc12b39
+  next_validation: 查看 TriBody-Agents 仓库的 README 和 issue 讨论，确认支持的代理列表、额度同步机制以及是否有团队实际部署案例。
+  market: ''
+  job: 使用多个 AI 编码代理的开发者或团队在同时运行多个任务时，打开 TriBody-Agents 监工台查看各代理的额度与忙闲状态，决定下一步把任务分配给哪个代理。
+  job_en: Developers or teams running multiple AI coding agents open the TriBody-Agents cockpit to view
+    each agent's quota and activity status when running tasks concurrently, deciding which agent to assign
+    next.
+  pain: 多个编码代理并行运行时，额度和忙闲状态分散在不同界面，开发者需要手动切换查看，容易把任务派给已满额或忙碌的代理；公开材料只给出产品描述，这一痛点属工作流结构推理。
+  pain_en: When multiple coding agents run in parallel, quota and activity status are scattered across
+    interfaces, forcing manual switching and risking assignment to a full or busy agent; public materials
+    only give the product description, so this pain is a workflow inference.
+  current_alternative: 逐个打开各代理的控制台或终端查看状态，或用表格和聊天工具人工同步。
+  current_alternative_en: Opening each agent's console or terminal to check status, or manually syncing
+    via spreadsheets and chat tools.
+  usage_reason: 推断：TriBody-Agents 把多个代理的额度和忙闲状态汇总到一个监工台并自动同步，减少逐个切换查看的步骤，让团队在并行任务时更快决定分配；使用多个编码代理的开发者团队可能因此选择它。
+  usage_reason_en: 'Inference: TriBody-Agents aggregates multiple agents'' quota and activity status into
+    one cockpit with automatic sync, reducing interface switching and helping teams decide allocation
+    faster during parallel tasks; developer teams using multiple coding agents may therefore choose it.'

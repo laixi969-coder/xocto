@@ -39,3 +39,45 @@
   usage_reason_en: 'Inference: if the phone terminal can take over server agents without external network
     dependencies, users could skip manual installation and desktop login on restricted networks; but installation
     and supported scope are undisclosed, so the reason to choose it is not yet established.'
+- id: req-full-termexo-server-2026-12-19
+  project_slug: termexo-server
+  level: full
+  reviewed_at: '2026-12-19T01:49:04Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决受限网络服务器上代理的手机操作问题，但公开材料只有一句产品定位，未说明具体受阻任务、旧流程与不采用的后果，痛点刚性无法判断。
+    evidence_ids:
+    - ev-eeb1020faae1a7c9
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Termexo Server 的官方文档或代码仓库，确认其安装方式、支持的代理类型、手机端可执行的操作范围与安全边界。
+  market: ''
+  job: 运维或开发人员在服务器无法访问 npm 的情况下，用手机终端连接服务器上的代理并下达操作指令，完成原本需要在服务器上执行的运维或开发任务。
+  job_en: Ops staff or developers use a phone terminal to connect to agents on servers that cannot reach
+    npm and issue commands, completing ops or development tasks that would otherwise run on the server.
+  pain: 公开材料只给出“服务器无法访问 npm”这一条件，未说明因此哪一步操作被卡住、用户现在如何绕过、不采用会损失什么，痛点强度无法从公开事实判断。
+  pain_en: Public materials only state that the server cannot reach npm; they do not say which operation
+    is blocked, how users currently work around it, or what is lost without it, so pain intensity cannot
+    be judged from public facts.
+  current_alternative: 公开材料未提及替代方式；按工作流结构推断，常见旧做法是 SSH 客户端、桌面终端登录服务器，或在受限网络上手动安装依赖。
+  current_alternative_en: Public materials mention no alternative; by workflow inference, the usual old
+    approach is an SSH client or desktop terminal login to the server, or manually installing dependencies
+    on the restricted network.
+  usage_reason: 推断：若手机终端能免外网依赖地接管服务器上的代理，用户可省去在受限网络上手动安装依赖与桌面登录这一步；但支持的代理类型、安装方式与交付结果均未披露，选择理由尚不成立。
+  usage_reason_en: 'Inference: if the phone terminal can take over server agents without external network
+    dependencies, users could skip manual dependency installation and desktop login on restricted networks;
+    but supported agent types, installation method and delivered result are undisclosed, so the reason
+    to choose it is not yet established.'

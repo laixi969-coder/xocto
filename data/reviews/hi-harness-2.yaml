@@ -256,3 +256,50 @@
   usage_reason_en: 'Inference: if hi-harness persists the plan and progress outside the agent and re-injects
     them on the next turn, developers avoid rewriting context after each interruption and long tasks can
     resume across sessions; this is structural reasoning, not confirmed by user feedback.'
+- id: req-full-hi-harness-2-2026-12-19
+  project_slug: hi-harness-2
+  level: full
+  reviewed_at: '2026-12-19T01:47:05Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多步编码代理丢失计划后需人工重述上下文的需求，痛点是重复交代与步骤遗漏；旧替代为手动重贴计划或依赖代理自带记忆。此为产品说明加工作流结构推理，尚无用户抱怨或案例佐证强度。
+    evidence_ids:
+    - ev-d8abf17348db22c0
+    - ev-cd57f117ccf81d9b
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从401增至573，说明开发者社区持续关注；但星标只反映关注度，没有issue、讨论或用户反馈证明目标用户已把它留在工作流中。
+    evidence_ids:
+    - ev-d8abf17348db22c0
+    - ev-11f98fe878c87db6
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或部署形态，开源仓库本身不构成收入路径；买方可能是个人开发者或团队，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-11f98fe878c87db6
+  - gate: truth
+    status: insufficient
+    reason: 未公开记忆持久化的实现方式、跨会话恢复的可靠性以及代理自主跟进的安全边界，承诺能否确定性交付无法核对。
+    evidence_ids:
+    - ev-d8abf17348db22c0
+  next_validation: 追踪 hi-harness 仓库的 README、issue 与 discussion，确认持久记忆的实际集成方式、跨会话恢复的可靠性说明及是否出现定价或付费部署信息。
+  market: ''
+  job: 使用 Codex、Pi 或 OpenClaw 跑多步编码任务的开发者，在代理会话中断或上下文丢失后，需要让代理继续按原计划推进下一步，而不是重新交代目标与进度。
+  job_en: Developers running multi-step coding tasks with Codex, Pi, or OpenClaw need the agent to resume
+    the original plan after a session break or context loss, instead of re-explaining goals and progress.
+  pain: 公开说明指出代理会忘记目标、需要人工重新交代计划；多步任务中断后重述上下文是重复劳动，且容易漏掉已完成的步骤。这是产品说明与工作流结构推理，尚无用户抱怨或案例佐证强度。
+  pain_en: The public description states the agent forgets goals and the user must re-explain the plan;
+    restating context after a multi-step break is repeated work and risks dropping completed steps. This
+    is product description plus workflow inference, not user-reported pain.
+  current_alternative: 开发者目前靠手动重贴计划、在会话里复述进度，或依赖代理自身的上下文窗口与记忆功能；公开材料未说明这些替代方式的具体失败率。
+  current_alternative_en: Developers currently re-paste the plan, restate progress in the session, or
+    rely on the agent's own context window and memory features; public materials do not quantify how often
+    these fail.
+  usage_reason: 推断：若外层持久记忆能自动记录计划进度并在下一步主动跟进，开发者就不必在每次中断后手动重述上下文，因此会在长链路、跨会话的编码任务中选择它；实际集成方式与交付形态尚未公开核验。
+  usage_reason_en: 'Inference: if the outer persistent memory records plan progress and proactively follows
+    up on the next step, developers avoid manually restating context after each break, so they would choose
+    it for long, cross-session coding tasks; actual integration and delivery form are not yet publicly
+    verified.'

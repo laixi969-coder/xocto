@@ -40,3 +40,45 @@
   usage_reason_en: 'Inference: if the product extracts store information from video and generates pages
     directly, owners skip copywriting and layout, so they would choose it when footage exists and launch
     is urgent; output quality is unverified.'
+- id: req-full-snap-by-brila-2026-12-19
+  project_slug: snap-by-brila
+  level: full
+  reviewed_at: '2026-12-19T01:48:46Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 摘要提出用门店视频生成介绍网站，但所引证据全部是 Snapchat 网页与登录页，与 Snap by Brila 无关，无法确认产品存在、输入输出或用户痛点，价值结构缺少公开事实支撑。
+    evidence_ids:
+    - ev-aed725095780d4e9
+    - ev-a5654c9496718dbc
+    - ev-e3633412f6e32d7b
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 Snap by Brila 的官网定价、客户案例、公开部署文档及 issue/discussion，补足价值闸门证据。
+  market: ''
+  job: 小店主在需要对外展示门店或产品时，用手机拍摄的门店或产品视频生成一个可上线的介绍网站，替代手工搭建页面。
+  job_en: A small business owner who needs a public presence uses phone-shot store or product video to
+    generate a launchable introduction website instead of building pages by hand.
+  pain: 公开材料未提供任何关于该产品用户痛点的证据：没有用户反馈、客户案例或旧流程描述，只能从摘要推断小店主缺少建站时间与技能，这一推断尚无公开事实支撑。
+  pain_en: 'No public evidence documents the pain of this product''s users: there is no user feedback,
+    customer case, or description of the old workflow; the inference that small owners lack time and web
+    skills is unsupported by public facts.'
+  current_alternative: 公开材料未记录用户当前的替代做法；摘要仅提出“手工搭建页面”，但无证据显示小店主实际使用模板建站、外包或社交主页。
+  current_alternative_en: Public materials record no current alternative behavior; the summary only mentions
+    manual page building, with no evidence that owners actually use templates, agencies, or social profiles.
+  usage_reason: 无法说明用户为何选择它：公开证据中没有产品页面、演示或用户反馈，无法确认视频到网站的提取与交付动作，因此选择动机只能停留在摘要假设。
+  usage_reason_en: 'No reason for adoption can be established: public evidence contains no product page,
+    demo, or user feedback confirming the video-to-site extraction and delivery, so the motivation remains
+    a summary assumption.'

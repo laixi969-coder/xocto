@@ -764,3 +764,54 @@
     documents directly and produces a summary or draft removes the step of opening and organizing each
     file, so enterprise teams handling internal material frequently would choose it for retrieval and
     drafting; actual integration scope and delivery quality are not yet public.'
+- id: req-full-muse-by-meta-2026-12-19
+  project_slug: muse-by-meta
+  level: full
+  reviewed_at: '2026-12-19T01:47:43Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决个人用户整理文件、处理日常事务并协调消息、日历与笔记的需求，痛点是材料分散、手工搬运耗时；基于任务结构推理成立，具体交付仍待核验。
+    evidence_ids:
+    - ev-45e8999b7602a0d8
+    - ev-6a8233d2a5c89ccc
+  - gate: consensus
+    status: insufficient
+    reason: 官方下载页与产品页显示已提供免费个人助手并连接消息、日历和笔记，但无用户评价、采用规模或持续使用反馈，强场景尚未被公开行为证实。
+    evidence_ids:
+    - ev-6a8233d2a5c89ccc
+    - ev-45e8999b7602a0d8
+  - gate: model
+    status: insufficient
+    reason: 官方页面只说明免费下载，未披露订阅定价、增值收费或企业采购路径；个人免费加企业版计划是判断，不是已验证的付费事实。
+    evidence_ids:
+    - ev-6a8233d2a5c89ccc
+    - ev-3d58e42641b7c855
+  - gate: truth
+    status: insufficient
+    reason: 官方页面未说明助手可访问哪些数据、输出是否可核对、涉及财务与健康任务时的人工确认边界，交付确定性无法判断。
+    evidence_ids:
+    - ev-45e8999b7602a0d8
+    - ev-6a8233d2a5c89ccc
+  next_validation: Meta 官方 Muse 产品页或帮助文档，披露可连接的系统范围、任务交付形式与人工确认边界。
+  market: ''
+  job: 个人用户在需要整理文件、处理日常事务或协调消息、日历与笔记时，把目标或零散材料交给助手，要求它完成整理、安排或起草并给出可用结果。
+  job_en: When individuals need to organize files, handle everyday tasks or coordinate messages, calendar
+    and notes, they hand a goal or scattered material to the assistant and expect it to complete the organization,
+    scheduling or drafting with a usable result.
+  pain: 文件、消息、日历和笔记分散在不同应用中，用户需要逐个打开、复制、比对再手工整理，耗时且容易遗漏；这是基于助手任务结构的工作流推理，公开材料未提供用户抱怨或使用反馈。
+  pain_en: Files, messages, calendar and notes are scattered across different apps, so users open, copy,
+    compare and manually organize them one by one, which is slow and error-prone; this is workflow reasoning
+    based on the structure of assistant tasks, and public material provides no user complaints or usage
+    feedback.
+  current_alternative: 用户目前用通用聊天助手粘贴片段、手动翻找文件与应用，再自行汇总或安排；公开材料中的 Gemini 等通用助手是同类替代。
+  current_alternative_en: Users currently paste snippets into general chat assistants, manually search
+    files and apps, then compile or schedule themselves; general assistants such as Gemini in the public
+    material are comparable alternatives.
+  usage_reason: 推断：相较手动翻找与粘贴，Muse 若能直接连接消息、日历和笔记并整理文件，可省去逐份打开与搬运的一步，因此需要频繁处理零散个人事务的用户会在整理与安排场景选择它；实际接入范围与交付质量尚未公开。
+  usage_reason_en: 'Inference: compared with manual searching and pasting, if Muse can directly connect
+    messages, calendar and notes and organize files, it removes the step of opening and moving each item,
+    so users handling scattered personal tasks frequently would choose it for organizing and scheduling;
+    actual integration scope and delivery quality are not yet public.'

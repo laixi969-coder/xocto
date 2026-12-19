@@ -85,3 +85,53 @@
     Harness, reducing manual context copying and task tracking, so developers using the framework for
     multi-step tasks would choose it as tasks grow complex; public materials do not yet show retention
     or payment evidence.'
+- id: req-full-lukstei-2026-12-19
+  project_slug: lukstei
+  level: full
+  reviewed_at: '2026-12-19T01:47:26Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多步代理任务中上下文在代理间丢失、进度需人工跟踪的需求；公开材料仅列出 Kanban、Handoff、Sidecar、YAML 工作流四个插件名，旧做法是手动复制提示词或自写脚本，不采用则每步都要重述背景并人工核对，属工作流结构推理而非用户口述。
+    evidence_ids:
+    - ev-8fc86a43bff52c93
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有作者自述的插件清单页，未见开发者讨论、安装量、issue 或使用反馈，无法判断是否形成持续采用；中文生态检索亦未发现相关公开资料。
+    evidence_ids:
+    - ev-8fc86a43bff52c93
+    - ev-2a2a3e762807fdfe
+  - gate: model
+    status: insufficient
+    reason: 材料未说明插件是否收费、由个人开发者还是团队付费，也未给出分发渠道；按开源插件常见路径推断可能由 to B 团队或 to C 开发者付费，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-8fc86a43bff52c93
+  - gate: truth
+    status: insufficient
+    reason: 插件具体输入、执行动作与交付结果未在材料中展开，Handoff 与 Sidecar 的实际行为、与 DeepSeek Harness 的兼容性及失败处理均无公开说明，承诺能否确定性交付尚不可核对。
+    evidence_ids:
+    - ev-8fc86a43bff52c93
+  next_validation: 追踪 lukstei.com/dsh-plugins 页面的安装文档与示例 YAML 工作流，并收集对应仓库的 issue/discussion 与公开使用反馈，核验插件与
+    DeepSeek Harness 的兼容性及实际交付结果。
+  market: ''
+  job: 使用 DeepSeek Harness 的开发者，在把多步代理任务拆成多个子任务并交给不同代理执行时，需要把任务排成看板、在代理之间交接上下文、用 YAML 定义工作流并跟踪每一步执行结果。
+  job_en: Developers using DeepSeek Harness, when splitting a multi-step agent task into subtasks handled
+    by different agents, need to lay tasks out on a Kanban board, hand off context between agents, define
+    workflows in YAML, and track each step's execution.
+  pain: 公开材料只给出插件名称（Kanban、Handoff、Sidecar、YAML Workflows），未记录用户抱怨；从任务结构推断，多步代理任务中上下文在代理之间丢失、进度需人工盯守，开发者要反复重述背景并手动核对每一步是否完成。
+  pain_en: Public material only lists plugin names (Kanban, Handoff, Sidecar, YAML Workflows) with no
+    recorded user complaints; inferred from task structure, context is lost between agents in multi-step
+    runs and progress must be watched manually, forcing developers to restate background and check each
+    step by hand.
+  current_alternative: 手动复制粘贴提示词、在多个终端或会话间切换、自行编写脚本串联代理步骤，或用通用任务看板工具人工同步状态。
+  current_alternative_en: Manually copying prompts, switching between terminals or sessions, writing ad-hoc
+    scripts to chain agent steps, or syncing status by hand in a generic task board.
+  usage_reason: 推断：相较手动复制提示词和自写脚本，这组插件把看板、交接、Sidecar 与 YAML 工作流直接放进 DeepSeek Harness，使上下文随任务卡片在代理间传递、步骤由
+    YAML 声明而非临时脚本，减少重述背景和人工核对进度这两步负担；因此当任务步骤增多、需要多个代理协作时，使用该框架的开发者会选用它。公开材料尚无留存或付费证据。
+  usage_reason_en: 'Inference: versus copying prompts and writing ad-hoc scripts, the plugin set puts
+    Kanban, handoff, Sidecar and YAML workflows inside DeepSeek Harness so context travels with task cards
+    between agents and steps are declared in YAML rather than improvised scripts, removing the burden
+    of restating background and manually checking progress; developers on this framework would pick it
+    once tasks span many steps and multiple agents. Public material shows no retention or payment evid'

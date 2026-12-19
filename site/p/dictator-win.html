@@ -83,21 +83,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-18</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-19</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未说明用户目前如何完成这类桌面操作任务，也未说明 Hermes 实际替代了什么旧做法（如手动点击、脚本、其他自动化工具）。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未说明用户目前如何完成这类桌面操作，也未说明 Hermes 实际替代了哪种旧做法。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>解决问题，但需求刚性不足</strong>
         <p>趋势：桌面 agent 正从&#34;聊天框&#34;走向&#34;替你操作电脑&#34;，本地沙箱成为信任门槛。切入：面向高频跨应用操作岗位（运营、客服、财务），按&#34;完成一次完整桌面任务&#34;计价而非按席位，与纯云端 agent 形成安全差异。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：若语音指令能可靠转化为本地应用与浏览器的操作结果，用户可省去逐步手动点击；但公开材料未提供用户反馈或案例支持这一选择，且关键步骤仍需人工确认。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 hermesagent.com 官方文档与 公开代码仓库 仓库的 issue/discussion，确认是否有用户描述具体桌面任务、旧流程替代与部署场景。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：若用户需要免手操作或远程触发本机任务，语音指令加沙箱执行可能减少手动点击和切换；但公开材料没有用户反馈或案例支持这一选择，无法确认用户为何会选它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 Hermes Agent 官方仓库的 issue、discussion 与发布说明，确认是否有用户描述语音操作本地应用的具体场景、旧流程与采用反馈。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>Windows 桌面用户（含开发者）在需要跨本地应用、文件和 Chrome 完成操作时，用语音说出指令，由 Hermes 代为执行，也可经 Telegram 远程下发任务。</p>
-      <p>公开材料未记录用户的具体痛点：没有用户抱怨、工作流描述或客户案例说明手动操作桌面应用、文件与浏览器时哪里难受、发生频率如何、不解决会有什么后果。</p>
+      <p>Windows 桌面用户在处理本地应用、文件和 Chrome 页面时，通过语音说出指令，让 Hermes 代为执行操作，并可在关键步骤确认，或经 Telegram 远程下发任务。</p>
+      <p>公开材料没有记录用户的具体痛点、发生频率或不采用该产品的代价；摘要中的“语音转操作”是产品能力描述，不能当作痛点证据。</p>
       <strong>值得拆解</strong>
     </details>
 
@@ -105,8 +105,8 @@
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">公开事实</span><p>Windows 桌面用户通过语音说出指令，Hermes 将话语转为对本地应用、文件和 Chrome 的操作，在 Docker 沙箱内执行，也可经 Telegram 远程下发任务。最终交付为本机应用内的自动操作结果，用户仍需确认关键步骤；具体工作流与可靠性细节待核验。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：若语音指令能可靠转化为本地应用与浏览器的操作结果，用户可省去逐步手动点击；但公开材料未提供用户反馈或案例支持这一选择，且关键步骤仍需人工确认。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 hermesagent.com 官方文档与 公开代码仓库 仓库的 issue/discussion，确认是否有用户描述具体桌面任务、旧流程替代与部署场景。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：若用户需要免手操作或远程触发本机任务，语音指令加沙箱执行可能减少手动点击和切换；但公开材料没有用户反馈或案例支持这一选择，无法确认用户为何会选它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 Hermes Agent 官方仓库的 issue、discussion 与发布说明，确认是否有用户描述语音操作本地应用的具体场景、旧流程与采用反馈。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -158,7 +158,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-18。未发现仅限该覆盖范围。 · 2026-12-18</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-19。未发现仅限该覆盖范围。 · 2026-12-19</p>
       </div>
     </div>
   </section>
@@ -184,11 +184,6 @@
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://diktator.uz/" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">diktator.uz</span>
-        <span class="row-desc">开源信息 · Windows 桌面用户通过语音说出指令，Hermes 将话语转为对本地应用、文件和 Chrome 的操作，在 Docker 沙箱内执行，也可经 Telegram 远程下发任务。最终交付为本机应用内的自动操作结果，用户仍需确认关键步骤；具体工作流与可靠性细节待核验。</span>
-        <span class="row-tail">2026-12-03</span>
-      </div></a></li>
       <li><a href="https://www.hermes.com/us/en/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">hermes.com</span>
         <span class="row-desc">用户痛点</span>
@@ -199,13 +194,18 @@
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
       </div></a></li>
-      <li><a href="https://www.hermes.com/us/en/content/342043-homepagesept2025p2usen/" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">hermes.com</span>
+      <li><a href="https://en.m.wikipedia.org/wiki/Hermes" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">en.m.wikipedia.org</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
       </div></a></li>
-      <li><a href="https://en.m.wikipedia.org/wiki/Hermes" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">en.m.wikipedia.org</span>
+      <li><a href="https://diktator.uz/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">diktator.uz</span>
+        <span class="row-desc">开源信息 · Windows 桌面用户通过语音说出指令，Hermes 将话语转为对本地应用、文件和 Chrome 的操作，在 Docker 沙箱内执行，也可经 Telegram 远程下发任务。最终交付为本机应用内的自动操作结果，用户仍需确认关键步骤；具体工作流与可靠性细节待核验。</span>
+        <span class="row-tail">2026-12-03</span>
+      </div></a></li>
+      <li><a href="https://www.hermes.com/us/en/content/342043-homepagesept2025p2usen/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">hermes.com</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
       </div></a></li>
@@ -262,7 +262,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E6%95%88%E7%8E%87">
-        AI + 效率 共 608 个 →
+        AI + 效率 共 633 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -354,7 +354,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4031 个案例 · 178 份生意判断</span>
+    <span>4134 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-19</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

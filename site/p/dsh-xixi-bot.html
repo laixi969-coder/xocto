@@ -82,59 +82,62 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-18</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-19</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>用户可能用系统定时任务或 cron 触发脚本，再通过 SSH 客户端自行登录云桌面执行后续操作。</dd></div>
+      <div><dt>替代了什么</dt><dd>用户自行用 cron 或系统计划任务触发脚本，再通过 SSH 客户端手动登录云主机执行命令，上下文靠人工记录或脚本硬编码。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
-      <div><dt>xOcto 的判断</dt><dd><strong>解决问题，但需求刚性不足</strong>
+      <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是个人助手开始把记忆、定时任务和远程桌面串成持续工作流；切入可面向需要定时处理服务器或云端任务的独立开发者，卖按任务执行的托管服务，而非通用聊天助手。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：助手把定时触发、记忆与远程桌面操作串成一条链，可减少手动登录与重复执行，但材料未给出具体任务结果或用户反馈，且这些能力可由现有工具分别完成，选择理由不充分。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集该仓库 README、示例任务与开放 issue，确认定时任务的具体输入、SSH 操作权限边界、失败处理和可复现交付。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较 cron 加手动 SSH 的旧做法，汐汐把定时触发、记忆和 SSH 云桌面操作串成一次调用，省去人工登录和重复交代上下文这一步，因此需要无人值守远程操作的个人开发者会在设定周期性任务时选择它；材料未提供用户反馈佐证。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集该仓库 README、示例任务配置与开放 issue/discussion，核对定时任务的输入材料、SSH 操作权限边界、失败处理与可复现交付。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>个人用户在 DeepSeek Harness 中安排定时任务，并让助手通过子代理、记忆和 SSH 云桌面处理后续工作。</p>
-      <p>公开材料只罗列子代理、记忆、定时任务和 SSH 云桌面四项能力，未说明用户在哪个具体任务上受阻或需要重复操作；按结构推断，定时触发与远程桌面操作可由现有工具分别完成，缺少必须合并的刚性痛点。</p>
-      <strong>值得拆解</strong>
+      <p>个人开发者在 DeepSeek Harness 中设定定时任务，让助手按计划调用子代理、读取记忆并通过 SSH 云桌面登录远程机器，完成巡检、脚本执行或后续处理等需要无人值守的远程操作。</p>
+      <p>公开材料只列出子代理、记忆、定时任务和 SSH 云桌面四项能力，未给出用户抱怨或案例；从工作流结构推断，痛点是定时触发的远程操作需要人守着终端手动登录、重复输入上下文，且跨会话状态容易丢失。</p>
+      <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>个人用户在 DeepSeek Harness 中安排定时任务时使用汐汐，助手可调用子代理、记忆和 SSH 云桌面处理后续工作；具体输入材料、执行动作和最终交付仍待核验。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：助手把定时触发、记忆与远程桌面操作串成一条链，可减少手动登录与重复执行，但材料未给出具体任务结果或用户反馈，且这些能力可由现有工具分别完成，选择理由不充分。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集该仓库 README、示例任务与开放 issue，确认定时任务的具体输入、SSH 操作权限边界、失败处理和可复现交付。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决个人开发者定时触发远程操作时需人工登录、重复交代上下文的痛点；仓库公开列出定时任务、记忆与 SSH 云桌面，可还原输入—动作—交付闭环，属工作流结构推理，尚无用户抱怨或案例佐证。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较 cron 加手动 SSH 的旧做法，汐汐把定时触发、记忆和 SSH 云桌面操作串成一次调用，省去人工登录和重复交代上下文这一步，因此需要无人值守远程操作的个人开发者会在设定周期性任务时选择它；材料未提供用户反馈佐证。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集该仓库 README、示例任务配置与开放 issue/discussion，核对定时任务的输入材料、SSH 操作权限边界、失败处理与可复现交付。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">价值</span>
-            <strong>存在反证</strong>
+            <strong>已有支持</strong>
           </div>
-          <p>产品主张帮助用户完成：“个人用户在 DeepSeek Harness 中安排定时任务时使用汐汐，助手可调用子代理、记忆和 SSH 云桌面处理后续工作；具体输入材料、执行动作和最终交付仍待核验”。具体痛点强度与不采用代价尚未由用户证据核验。</p>
+          <p>它解决个人开发者定时触发远程操作时需人工登录、重复交代上下文的痛点；仓库公开列出定时任务、记忆与 SSH 云桌面，可还原输入—动作—交付闭环，属工作流结构推理，尚无用户抱怨或案例佐证。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>价值闸门未通过，共识闸门未进入。</p>
+          <p>仓库 51 至 61 星仅表明部分开发者关注，属关注度而非持续采用；缺少 issue、讨论或使用反馈说明谁在什么场景下反复使用。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/UltimateJob/dsh-xixi-bot" target="_blank" rel="noopener">github.com · 2026-12-17 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>价值闸门未通过，模式闸门未进入。</p>
+          <p>开源个人助手未披露定价或商业路径，买方可能是个人开发者或小团队，属判断而非已验证事实；无付费或采购记录。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>价值闸门未通过，求真闸门未进入。</p>
+          <p>材料未说明定时任务失败处理、SSH 云桌面的权限边界与人工确认机制，承诺能否确定性交付尚无法核对。</p>
         </article>
       </div>
     </details>
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-18。未发现仅限该覆盖范围。 · 2026-12-18</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-19。未发现仅限该覆盖范围。 · 2026-12-19</p>
       </div>
     </div>
   </section>
@@ -226,7 +229,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=%E9%80%9A%E7%94%A8%E5%8A%A9%E6%89%8B">
-        通用助手 共 190 个 →
+        通用助手 共 191 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +321,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4031 个案例 · 178 份生意判断</span>
+    <span>4134 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-19</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

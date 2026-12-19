@@ -1061,3 +1061,43 @@
     and task state in one workspace so switching models requires no re-pasting of background or task rebuild;
     developers who frequently switch coding assistants or hit single-model limits would choose it mid-task.
     This is structural reasoning, not user feedback.'
+- id: req-full-cindy-2026-12-19
+  project_slug: cindy
+  level: full
+  reviewed_at: '2026-12-19T01:45:44Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 候选未提供任何证据条目，仅有“把不同家写代码助手收进同一工作区、换模型不丢记忆”的产品说明，无法确认痛点强度、不采用代价与现有替代行为。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 cindy 的公开代码仓库 README、issue 与 discussion，确认跨厂商模型切换的实际实现、用户报告的上下文丢失场景与部署方式。
+  market: ''
+  job: 开发者在同一工作区里调用多家厂商的写代码助手处理同一份代码任务时，需要在中途更换模型而不丢失上下文、记忆与未完成的工作。
+  job_en: Developers working on one coding task across several vendors' coding assistants need to switch
+    models mid-task without losing context, memory or unfinished work.
+  pain: 公开材料只有一句产品定位，没有任何用户反馈、issue 或案例说明换模型时丢失上下文造成的具体损失、发生频率或用户当前的绕行方式，痛点强度无法判断。
+  pain_en: Public material is a single positioning line with no user feedback, issue or case describing
+    the concrete loss, frequency or current workaround when context is lost on a model switch, so pain
+    intensity cannot be judged.
+  current_alternative: 公开材料未记录开发者当前做法；结构上可能的替代是分别使用各家 IDE 插件或聊天窗口并手工复制上下文，但这是推理而非已核验行为。
+  current_alternative_en: Public materials record no current practice; structurally, developers may use
+    each vendor's IDE plugin or chat window and copy context by hand, but that is inference, not verified
+    behavior.
+  usage_reason: 无法从现有证据说明选择理由：统一工作区与记忆保留是产品说明，缺少用户材料表明它相较手工复制上下文减少了哪一步负担，因此只能作为推断。
+  usage_reason_en: 'The reason for choosing it cannot be shown: a unified workspace with retained memory
+    is a product claim, and no user material shows which step it removes versus manually copying context,
+    so it stays inference.'

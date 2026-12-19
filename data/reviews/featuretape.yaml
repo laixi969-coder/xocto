@@ -38,3 +38,50 @@
   usage_reason: 推断：若提示词能直接产出可发布的成片，团队可省去录屏与剪辑环节，在每次发版时快速拿到演示视频，因此发版频繁的独立软件团队会尝试它。
   usage_reason_en: 'Inference: if a prompt yields a publishable video, teams skip recording and editing
     and get a demo video at each release, so frequently shipping software teams would try it.'
+- id: req-full-featuretape-2026-12-19
+  project_slug: featuretape
+  level: full
+  reviewed_at: '2026-12-19T01:46:32Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决软件团队为新功能制作演示视频与发布文案的需求，痛点是录屏、剪辑、配音、写帖多环节串行耗时；公开材料显示产品把录制真实应用、剪辑、起草帖子合并为一次运行并需用户批准（ev-6ea5d5cca784c8f1、ev-9f969e326d0b78c3），交付闭环可确定，属工作流结构推理，尚无用户采用证据。
+    evidence_ids:
+    - ev-6ea5d5cca784c8f1
+    - ev-9f969e326d0b78c3
+  - gate: consensus
+    status: insufficient
+    reason: 仅有官网与 Capterra 的产品自述，Twitch 页面只显示社区入口（ev-e02770fd9656b55c），没有用户评价、采用案例或持续使用证据；强场景存在但共识未形成。
+    evidence_ids:
+    - ev-6ea5d5cca784c8f1
+    - ev-e02770fd9656b55c
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价与买方；推断可能向软件创业团队按订阅收费，且产品依赖用户自带的 Claude Code、Codex 或 Grok 账号（ev-6ea5d5cca784c8f1），成本结构不清，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-6ea5d5cca784c8f1
+  - gate: truth
+    status: insufficient
+    reason: 官网说明成片与帖子需用户批准（ev-6ea5d5cca784c8f1），人工边界存在，但未公开示例成片、生成质量或失败处理方式，交付确定性无法核对。
+    evidence_ids:
+    - ev-6ea5d5cca784c8f1
+  next_validation: 收集 FeatureTape 官网公开的示例成片或客户案例，核对端到端生成质量、人工批准环节与收费方式。
+  market: ''
+  job: 软件创业团队的产品营销人员在每次新功能上线时，处理真实应用的录屏素材，制作可发布的演示视频与配套发布文案，以配合发版节奏完成对外宣传。
+  job_en: Product marketers at software startups, when a new feature ships, take recordings of the real
+    app and turn them into publishable demo videos and launch posts to keep pace with the release cadence.
+  pain: 公开材料显示演示视频需要录屏、剪辑、字幕、配音、写帖与准备上传素材等多个环节（ev-9f969e326d0b78c3）；发版频繁时这些环节串行且耗时，容易拖慢上线宣传。这是基于工作流结构的推断，尚无用户抱怨或案例直接佐证。
+  pain_en: Public material shows demo videos require screen recording, editing, captioning, voiceover,
+    post writing and upload-kit preparation (ev-9f969e326d0b78c3); when releases are frequent these serial
+    steps are slow and can delay launch promotion. This is a workflow-structure inference, not yet backed
+    by user complaints or cases.
+  current_alternative: 团队自行录屏后用剪辑软件逐项制作，或外包给视频制作方；公开材料未描述具体替代工具或外包成本。
+  current_alternative_en: Teams record the screen and edit manually, or outsource to video producers;
+    public material does not describe specific alternative tools or outsourcing costs.
+  usage_reason: 推断：相较自行录屏剪辑或外包，FeatureTape 通过调用用户自己的 Claude Code、Codex 或 Grok 直接录制真实应用、剪辑视频并起草帖子，把录屏、剪辑、写帖几步合并为一次运行，且成片需用户批准后才发布（ev-6ea5d5cca784c8f1）；因此发版频繁、没有专职视频人员的独立软件团队会在每次上线时选择它。
+  usage_reason_en: 'Inference: compared with in-house recording/editing or outsourcing, FeatureTape runs
+    the user''s own Claude Code, Codex or Grok to record the real app, edit the video and draft posts
+    in one run, with output requiring user approval before publishing (ev-6ea5d5cca784c8f1); so frequently
+    shipping software teams without dedicated video staff would choose it at each launch.'

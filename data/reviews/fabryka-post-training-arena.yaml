@@ -41,3 +41,49 @@
   usage_reason_en: 'Inference: if the leaderboard provides unified evaluation and reproducible recipes,
     engineers could reduce the steps of building evaluations and reproducing experiments; public materials
     do not show whether benchmarks are unified, recipes run, or results verifiable.'
+- id: req-full-fabryka-post-training-arena-2026-12-19
+  project_slug: fabryka-post-training-arena
+  level: full
+  reviewed_at: '2026-12-19T01:46:26Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决工程师比较 SFT 与 RL 后训练方法时结果分散、复现成本高的问题；排行榜加复现配方与手册构成输入—动作—交付闭环，不采用则需自行搭评测与复现。此为工作流结构推理，公开材料仅有一句定位，无用户抱怨或评测标准。
+    evidence_ids:
+    - ev-090fd2cdaa51e867
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有一句产品定位，未提供提交量、复现记录、用户反馈或讨论，无法判断工程师是否实际使用或持续采用；关注度数据不能替代采用证据。
+    evidence_ids:
+    - ev-090fd2cdaa51e867
+  - gate: model
+    status: insufficient
+    reason: 公开材料未说明付费方、定价或商业路径；作为开源项目，可能的模式是赞助或企业评测服务，但这是推断而非已验证事实。
+    evidence_ids:
+    - ev-090fd2cdaa51e867
+  - gate: truth
+    status: insufficient
+    reason: 未说明评测基准、提交规则、复现环境与结果核验方式，无法核对排行榜结果是否可靠、配方是否可确定性交付。
+    evidence_ids:
+    - ev-090fd2cdaa51e867
+  next_validation: 收集 Fabryka Post-Training Arena 的 公开模型社区 Space 页面或仓库文档，确认评测基准、提交规则、复现配方与结果核验方式。
+  market: ''
+  job: 模型训练工程师在决定采用 SFT 还是 RL 等后训练方案时，需要横向比较各方法的效果，并拿到能跑通的复现配方与操作手册，以确定自己项目的训练路线。
+  job_en: Model training engineers deciding between SFT and RL post-training approaches need to compare
+    method results side by side and obtain runnable reproduction recipes and a playbook to settle their
+    own training route.
+  pain: 后训练方法的结果分散在论文、模型卡和零散代码中，评测口径不一致，工程师要自己搭评测脚本、复现实验才能比较，试错成本高；公开材料只有一句定位，未给出评测标准或用户抱怨，痛点强度属结构推理。
+  pain_en: Post-training results are scattered across papers, model cards and ad-hoc code with inconsistent
+    evaluation protocols, so engineers must build their own evaluation scripts and reproduce experiments
+    to compare methods, at high trial-and-error cost; public material offers only a one-line positioning
+    with no evaluation standards or user complaints, so pain intensity is a structural inference.
+  current_alternative: 工程师通常阅读论文与模型卡、翻看开源仓库，或自行搭建评测脚本和复现实验来比较 SFT 与 RL 方法。
+  current_alternative_en: Engineers typically read papers and model cards, browse open-source repositories,
+    or build their own evaluation scripts and reproduction experiments to compare SFT and RL methods.
+  usage_reason: 推断：相较自行读论文并搭评测脚本，该产品把 SFT 与 RL 结果集中到同一排行榜，并附带复现配方与操作手册，可省去逐个方法复现和自建评测的步骤，因此正在选型、需要快速横向比较的工程师会优先查看；公开材料未说明基准是否统一、配方是否可运行。
+  usage_reason_en: 'Inference: compared with reading papers and building evaluation scripts, the product
+    consolidates SFT and RL results into one leaderboard with reproduction recipes and a playbook, removing
+    the step of reproducing each method and building evaluations, so engineers in method-selection mode
+    would check it first; public material does not show whether benchmarks are unified or recipes runnable.'

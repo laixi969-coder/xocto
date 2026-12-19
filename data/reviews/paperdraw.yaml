@@ -88,3 +88,51 @@
   usage_reason_en: 'Inference: PaperDraw lets coding agents such as Claude Code and Codex receive data
     and generate figures directly, reducing manual switching between plotting scripts and typesetting
     tools; researchers who need multiple paper-figure versions quickly would choose it.'
+- id: req-full-paperdraw-2026-12-19
+  project_slug: paperdraw
+  level: full
+  reviewed_at: '2026-12-19T01:48:11Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决科研人员把实验数据转成论文图表和表格的需求，痛点在于图表需反复调整数据、样式与排版并在多种工具间手工切换，不采用会增加稿件准备负担；此为基于任务结构的工作流推理，公开材料未直接描述用户痛点。
+    evidence_ids:
+    - ev-166638db5c038453
+    - ev-bcfcec5c641793c3
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标显示开发者关注，但公开材料没有科研团队采用、投稿使用或重复使用的证据，关注度不能证明持续采用。
+    evidence_ids:
+    - ev-4ad6f8c79af717ab
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径；可能由实验室按稿件或图表服务付费，但这是推断而非已验证事实。
+    evidence_ids:
+    - ev-166638db5c038453
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明生成图表的数据准确性、期刊格式兼容性和人工校对边界，交付确定性尚无法核对。
+    evidence_ids:
+    - ev-bcfcec5c641793c3
+  next_validation: 收集 PaperDraw 仓库的 README、示例输出或 issue，核验它接收的数据格式、生成图表的准确性以及人工校对步骤。
+  market: ''
+  job: 科研人员在撰写论文时，把实验数据交给 Claude Code、Codex 等编码代理，由代理操作 PaperDraw 生成论文所需的图表和表格，最终得到可放入稿件的图形。
+  job_en: Researchers writing a paper hand experimental data to coding agents such as Claude Code or Codex,
+    which operate PaperDraw to produce the paper's figures and tables, ending with graphics ready to place
+    in the manuscript.
+  pain: 公开材料只说明 PaperDraw 是供编码代理绘制论文图表和表格的 harness，未直接描述用户痛点；从任务结构推断，论文图表需反复调整数据、样式与排版，科研人员常在绘图脚本、表格软件与排版工具之间手工切换，且图表质量直接影响投稿。
+  pain_en: Public material only states that PaperDraw is a harness for agents to draw paper figures and
+    tables and does not describe user pain directly; inferred from the task structure, paper figures need
+    repeated adjustment of data, style and layout, researchers switch manually between plotting scripts,
+    spreadsheets and typesetting tools, and figure quality directly affects submission.
+  current_alternative: 科研人员通常手写 matplotlib 等绘图脚本、用表格软件整理数据、请合作者修改图表，再手工放入论文排版；公开材料未提供 PaperDraw 与这些旧做法的对比数据。
+  current_alternative_en: Researchers typically write plotting scripts such as matplotlib by hand, tidy
+    data in spreadsheet software, ask collaborators to revise figures, then place them into the paper
+    manually; public material gives no comparison data against these old practices.
+  usage_reason: 推断：相较手写绘图脚本再手工贴入论文，PaperDraw 让编码代理直接接收数据并生成图表与表格，减少科研人员在脚本、表格软件和排版工具之间来回切换的步骤；需要快速产出多版论文图表的科研人员会因此选择它。
+  usage_reason_en: 'Inference: compared with hand-writing plotting scripts and pasting figures into the
+    paper, PaperDraw lets coding agents receive data and generate figures and tables directly, cutting
+    the back-and-forth between scripts, spreadsheets and typesetting tools; researchers who need multiple
+    paper-figure versions quickly would choose it.'

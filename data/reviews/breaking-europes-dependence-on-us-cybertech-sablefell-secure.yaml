@@ -40,3 +40,53 @@
   usage_reason_en: 'Inference: if Sablefell provides auditable sovereign AI defense deployment, buyers
     could reduce reliance on a single foreign vendor and simplify compliance review; however, product
     capabilities and delivery form are undisclosed, so the reason to choose it remains unverified.'
+- id: req-full-breaking-europes-dependence-on-us-cybertech-sablefell-secure-2026-12-19
+  project_slug: breaking-europes-dependence-on-us-cybertech-sablefell-secure
+  level: full
+  reviewed_at: '2026-12-19T01:45:45Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决欧洲采购方降低对美国网络安全技术依赖的需求，痛点是供应链与合规风险；公开材料称其训练定制防御模型并部署于关键国家基础设施，但具体检测对象与 AI 动作未披露，此为结构推理。
+    evidence_ids:
+    - ev-f97935b8ef34b7fd
+    - ev-ce4088b45f70f098
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料仅有官网与招聘页描述，未见政府或关键基础设施客户的采用、采购或持续使用证据；招聘信息不能证明客户共识。
+    evidence_ids:
+    - ev-f97935b8ef34b7fd
+    - ev-ce4088b45f70f098
+  - gate: model
+    status: insufficient
+    reason: 未披露定价或合同模式；买方可能是政府或关键基础设施机构，这是判断而非已验证事实，融资报道不构成付费路径证据。
+    evidence_ids:
+    - ev-ce4088b45f70f098
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明防御效果、误报处理与人工确认边界，定制模型能否确定性交付尚缺可核对证据。
+    evidence_ids:
+    - ev-f97935b8ef34b7fd
+    - ev-ce4088b45f70f098
+  next_validation: 收集 Sablefell 官方产品页或客户案例，核验其 AI 防御的具体检测对象、部署方式与欧洲公共部门采购记录。
+  market: ''
+  job: 欧洲政府或关键基础设施的安全团队在采购防御工具时，需要评估并部署不依赖美国供应商的定制 AI 防御模型，以保护其控制的网络。
+  job_en: Security teams at European governments or critical infrastructure, when procuring defense tools,
+    need to evaluate and deploy custom AI defense models that do not depend on US vendors, to protect
+    the networks they control.
+  pain: 公开材料称任何国家都不应依赖他国防御其网络，并强调防御方控制所防御网络这一优势；从任务结构推断，痛点是依赖外国供应商带来的供应链与合规风险，以及通用模型难以贴合自有网络。
+  pain_en: Public material states no country should rely on another to defend its networks and stresses
+    the defender's advantage of controlling the networks they defend; inferred from the task structure,
+    the pain is supply-chain and compliance risk from foreign vendors plus generic models not fitting
+    one's own networks.
+  current_alternative: 公开材料未说明用户目前如何完成这项工作；从任务结构推断，替代方式是采购美国厂商的网络安全产品，或由内部团队自行集成开源工具。
+  current_alternative_en: Public material does not show how users complete this job today; inferred from
+    the task structure, the alternative is procuring US vendor cybersecurity products or having internal
+    teams integrate open-source tools themselves.
+  usage_reason: 推断：相较采购美国厂商产品或内部自行集成开源工具，Sablefell 以定制防御模型部署在客户自有网络上，利用防御方控制网络的优势，减少对外国供应商的依赖；需要主权合规的欧洲公共部门安全团队会在这种场景下选择它。
+  usage_reason_en: 'Inference: compared with procuring US vendor products or integrating open-source tools
+    internally, Sablefell deploys custom defense models on the customer''s own networks, leveraging the
+    defender''s control of the network to reduce reliance on foreign vendors; European public-sector security
+    teams needing sovereign compliance would choose it in that situation.'

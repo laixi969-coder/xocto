@@ -82,21 +82,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-18</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-19</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未说明用户现在如何完成这项工作，也未说明它实际替代了哪些工具或流程。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未说明用户当前如何完成代理红队测试，也未记录任何既有替代行为（如手工测试、通用扫描器或内部脚本）。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>解决问题，但需求刚性不足</strong>
         <p>趋势：AI 代理规模化部署后安全测试对象从 API 端点扩展到决策链，可复现红队工具需求增长；切入：从 AI 代理安全合规切入按漏洞报告份数收费，面向需向监管证明代理安全的部署方</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：若证据门控能自动过滤不可复现结果，可减少逐条人工复核的负担；但公开材料未提供任何用户选择或采用证据，无法确认这一因果。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪该项目的官方仓库 README、issue 与 discussion，确认是否存在真实用户报告的攻击向量执行与证据门控结果。</dd></div>
+      <div><dt>使用理由</dt><dd>无法说明用户为何选择它：缺少用户反馈、案例或可观察行为，产品能力描述本身不构成选择理由。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 redcat 项目自身的官方仓库与文档页（README、issue、discussion），确认其是否真实存在并记录目标用户的使用场景与旧流程替代。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>AI 安全测试工程师或红队分析师在代理上线前或监管审计前，对代理决策链执行定向攻击向量，并整理出可归档的漏洞报告。</p>
-      <p>公开材料只有项目摘要，没有任何用户反馈、issue 或案例说明手工猜测注入点、逐条记录响应究竟带来多大代价、多高频率或何种后果；痛点目前只是摘要中的自述。</p>
+      <p>AI 安全测试工程师或红队分析师在代理上线前或监管审计前，对代理决策链执行定向攻击向量并产出可归档的漏洞报告。</p>
+      <p>公开材料未提供任何用户痛点证据：没有用户抱怨、案例或工作流记录说明手工猜测注入点、逐条记录响应究竟造成什么代价或频率。摘要中的痛点描述来自产品自述，不能作为痛点事实。</p>
       <strong>值得拆解</strong>
     </details>
 
@@ -104,8 +104,8 @@
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">公开事实</span><p>AI 安全工程师在部署前或监管审计前，用 redcat 按假设驱动路由对代理决策链执行定向攻击向量，证据门控自动过滤不可复现结果，替代手工猜测注入点、逐条记录响应的旧流程，产出可归档的确定性漏洞报告</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：若证据门控能自动过滤不可复现结果，可减少逐条人工复核的负担；但公开材料未提供任何用户选择或采用证据，无法确认这一因果。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪该项目的官方仓库 README、issue 与 discussion，确认是否存在真实用户报告的攻击向量执行与证据门控结果。</p></div>
+        <div><span class="field-k">工作流推理</span><p>无法说明用户为何选择它：缺少用户反馈、案例或可观察行为，产品能力描述本身不构成选择理由。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 redcat 项目自身的官方仓库与文档页（README、issue、discussion），确认其是否真实存在并记录目标用户的使用场景与旧流程替代。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -157,7 +157,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-18。未发现仅限该覆盖范围。 · 2026-12-18</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-19。未发现仅限该覆盖范围。 · 2026-12-19</p>
       </div>
     </div>
   </section>
@@ -183,16 +183,6 @@
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://github.com/aels/redcat" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">redcat</span>
-        <span class="row-desc">开源信息 · AI 安全工程师在部署前或监管审计前，用 redcat 按假设驱动路由对代理决策链执行定向攻击向量，证据门控自动过滤不可复现结果，替代手工猜测注入点、逐条记录响应的旧流程，产出可归档的确定性漏洞报告</span>
-        <span class="row-tail">2026-12-01</span>
-      </div></a></li>
-      <li><a href="https://www.redcat.org/" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">redcat.org</span>
-        <span class="row-desc">用户痛点</span>
-        <span class="row-tail"></span>
-      </div></a></li>
       <li><a href="https://www.redcatracing.com/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">redcatracing.com</span>
         <span class="row-desc">用户痛点</span>
@@ -203,13 +193,23 @@
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
       </div></a></li>
-      <li><a href="https://www.redcatracing.com/collections/vehicles" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">redcatracing.com</span>
+      <li><a href="https://ir.redcatholdings.com/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">ir.redcatholdings.com</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
       </div></a></li>
-      <li><a href="https://ir.redcatholdings.com/" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">ir.redcatholdings.com</span>
+      <li><a href="https://github.com/aels/redcat" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">redcat</span>
+        <span class="row-desc">开源信息 · AI 安全工程师在部署前或监管审计前，用 redcat 按假设驱动路由对代理决策链执行定向攻击向量，证据门控自动过滤不可复现结果，替代手工猜测注入点、逐条记录响应的旧流程，产出可归档的确定性漏洞报告</span>
+        <span class="row-tail">2026-12-01</span>
+      </div></a></li>
+      <li><a href="https://www.redcat.org/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">redcat.org</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://www.redcatracing.com/collections/vehicles" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">redcatracing.com</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
       </div></a></li>
@@ -251,7 +251,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1188 个 →
+        AI + 开发 共 1222 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -343,7 +343,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4031 个案例 · 178 份生意判断</span>
+    <span>4134 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-19</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

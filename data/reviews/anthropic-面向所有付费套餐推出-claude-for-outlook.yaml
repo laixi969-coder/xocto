@@ -40,3 +40,52 @@
   usage_reason_en: 'Inference: Claude reads email and calendar inside Outlook and produces drafts or schedule
     entries, removing copy-paste and window-switching steps, so heavy email users would choose it for
     daily communication.'
+- id: req-full-anthropic-面向所有付费套餐推出-claude-for-outlook-2026-12-19
+  project_slug: anthropic-面向所有付费套餐推出-claude-for-outlook
+  level: full
+  reviewed_at: '2026-12-19T01:45:26Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决邮件与日程处理中逐封阅读、起草回复和协调时间的重复负担，痛点在于重复劳动与遗漏风险；旧做法是手动处理或复制到独立助手。此为工作流结构推理，公开材料仅有 Claude 通用助手定位，无
+      Outlook 用户痛点记录。
+    evidence_ids:
+    - ev-3bb2a318dc60261d
+    - ev-c4a8fafb49c884c1
+  - gate: consensus
+    status: insufficient
+    reason: 公开证据只有 Claude 通用助手的产品定位与付费套餐报道，未见 Outlook 集成的用户评价、采用规模或持续使用数据，强场景是否被用户接受尚无公开支撑。
+    evidence_ids:
+    - ev-3bb2a318dc60261d
+    - ev-40af12eaf8bf763d
+  - gate: model
+    status: insufficient
+    reason: 付费套餐覆盖说明存在订阅付费路径，但公开材料未披露该集成的单独定价、收入贡献或企业采购记录，买方与付费规模仍属判断而非已验证事实。
+    evidence_ids:
+    - ev-40af12eaf8bf763d
+    - ev-c4a8fafb49c884c1
+  - gate: truth
+    status: insufficient
+    reason: 邮件与日历读取涉及隐私与发送权限，公开材料未说明读取范围、数据留存与人工确认边界，承诺能否确定性交付尚缺官方文档支撑。
+    evidence_ids:
+    - ev-3bb2a318dc60261d
+  next_validation: 收集 Anthropic 官方关于 Claude for Outlook 的功能说明、权限与数据安全文档，确认其读取范围、人工确认边界与付费套餐覆盖情况。
+  market: ''
+  job: 知识工作者在 Outlook 中面对成堆往来邮件与日程时，需要逐封读懂上下文、起草回复、梳理邮件线索并协调会议时间，最终产出可直接发送的邮件草稿或日程安排。
+  job_en: Knowledge workers facing a backlog of Outlook threads and calendar items need to read context,
+    draft replies, summarize threads, and coordinate meeting times, ending with send-ready drafts or scheduled
+    meetings.
+  pain: 公开材料只给出 Claude 通用助手定位，未直接记录 Outlook 用户抱怨；从工作流结构推断，逐封阅读、起草与来回协调时间重复且易遗漏，邮件与日历分散在多个窗口会放大这一负担。
+  pain_en: Public materials only describe Claude as a general assistant and record no Outlook user complaints;
+    by workflow inference, reading, drafting, and back-and-forth time coordination is repetitive and error-prone,
+    and splitting email from calendar across windows amplifies the burden.
+  current_alternative: 手动在 Outlook 中逐封处理，或把邮件内容复制到独立聊天助手生成草稿后再粘贴回 Outlook，日程则靠人工比对日历。
+  current_alternative_en: Handling messages one by one in Outlook, or copying email text into a standalone
+    chat assistant and pasting drafts back, with calendar times compared manually.
+  usage_reason: 推断：相较复制粘贴到独立助手的旧做法，Claude 在 Outlook 内直接读取邮件与日历并生成草稿或日程，省去切换窗口与搬运上下文这一步，因此高频处理邮件的知识工作者会在日常沟通中选择它；公开材料尚无用户反馈证实该动机。
+  usage_reason_en: 'Inference: versus copy-pasting into a standalone assistant, Claude reads email and
+    calendar inside Outlook and produces drafts or schedule entries, removing window-switching and context
+    transport, so heavy email users would choose it for daily communication; no public user feedback yet
+    confirms this motive.'

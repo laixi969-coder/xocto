@@ -40,3 +40,48 @@
   usage_reason_en: 'Inference: compared with searching, cropping, and printing images themselves, if Yakatale
     lets parents directly generate or customize card icons matching their child''s preferences, it removes
     image sourcing and layout steps; Yoto families with many story cards are more likely to choose it.'
+- id: req-full-yakatale-2026-12-19
+  project_slug: yakatale
+  level: full
+  reviewed_at: '2026-12-19T01:49:27Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决家长整理 Yoto 故事卡片时图标难辨认、手工制图麻烦的问题，孩子自主选内容有明确场景；这是基于定位句的工作流结构推理，非用户口述。
+    evidence_ids:
+    - ev-063428fece3369dd
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品发布页一句定位，没有用户评价、使用量或家长社群反馈，无法判断是否形成采用共识。
+    evidence_ids:
+    - ev-063428fece3369dd
+  - gate: model
+    status: insufficient
+    reason: 材料未披露定价、按图标还是按主题包收费，也未说明家长个人付费或与硬件方合作的可能路径；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-063428fece3369dd
+  - gate: truth
+    status: insufficient
+    reason: 未说明 AI 接收什么输入、生成什么图标、输出尺寸是否适配 Yoto 卡片、家长是否需人工确认，交付确定性尚不清楚。
+    evidence_ids:
+    - ev-063428fece3369dd
+  next_validation: 追踪 Yakatale 的官网定价、客户案例、公开部署文档及 issue/discussion。
+  market: ''
+  job: 使用 Yoto 儿童音频播放器的家长在整理故事卡片时，为每张卡片制作或定制孩子能凭图辨认的图标，让孩子能自己挑选想听的故事。
+  job_en: Parents using a Yoto children's audio player, while organizing story cards, create or customize
+    icons their child can recognize by picture, so the child can pick stories independently.
+  pain: 公开材料只给出“Build-A-Bear for your kid's Yoto card icons”这一句定位，未直接记录家长抱怨；结构推理是：卡片增多后默认图标难以区分故事，家长手工找图、裁剪、打印费时，孩子也可能认不出内容。
+  pain_en: Public material offers only the positioning line 'Build-A-Bear for your kid's Yoto card icons'
+    and records no parent complaints; the structural inference is that with many cards default icons blur
+    together, manual image search, cropping and printing is tedious, and children may not recognize content.
+  current_alternative: 公开材料未描述旧做法；推断家长通常沿用 Yoto 自带图标、自行搜图后编辑打印，或在家长社群交换现成图标。
+  current_alternative_en: Public material does not describe existing workarounds; inferred alternatives
+    are using built-in Yoto icons, searching and editing images to print at home, or exchanging ready-made
+    icons in parent communities.
+  usage_reason: 推断：相较自行搜图、裁剪和打印，若 Yakatale 能让家长直接生成或定制贴合孩子喜好的卡片图标，就省去选图与排版步骤；故事卡片较多的 Yoto 家庭更可能选择它。该因果尚未被用户反馈证实。
+  usage_reason_en: 'Inference: compared with searching, cropping and printing images themselves, if Yakatale
+    lets parents directly generate or customize icons matching their child''s preferences it removes image-sourcing
+    and layout steps; Yoto families with many story cards are more likely to choose it. This causal link
+    is not yet confirmed by user feedback.'

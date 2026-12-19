@@ -275,3 +275,54 @@
     five already-orchestrated role prompts and interaction flows, letting researchers skip the role-design
     and turn-scheduling debugging step and go straight to running and interpreting results — which is
     why they would pick it when they need to reproduce multi-party strategic interaction experiments quickly.'
+- id: req-full-multi-agent-political-economy-2026-12-19
+  project_slug: multi-agent-political-economy
+  level: full
+  reviewed_at: '2026-12-19T01:47:42Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多智能体政治经济学模拟中角色提示词与交互流程需从零搭建、实验难复现的需求；公开仓库提供五组预定义实验的提示词与 harness，结构上可减少重复编排，但痛点强度与不采用代价属工作流推理，尚无用户证据。
+    evidence_ids:
+    - ev-ee8388e3d19ca2f3
+    - ev-289c39cb0c5d90e0
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从 56 增至 69，说明社区关注度上升，但收藏不等于持续使用；公开材料没有 issue、讨论或用户反馈说明谁在何种场景实际运行并保留该实验。
+    evidence_ids:
+    - ev-ee8388e3d19ca2f3
+    - ev-289c39cb0c5d90e0
+  - gate: model
+    status: insufficient
+    reason: 这是 Anthropic 开源仓库，公开材料未给出定价、付费方或商业交付路径；可能由研究机构或企业以内部采用或赞助方式使用，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-ee8388e3d19ca2f3
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明 harness 的运行依赖、结果可复现性、人工解读边界与安全约束；交付能否稳定发生尚缺可复现的公开证据。
+    evidence_ids:
+    - ev-ee8388e3d19ca2f3
+  next_validation: 追踪该 公开代码仓库 仓库的 README、issue 与 discussion，核验五组实验的运行依赖、可复现性说明及是否有研究者报告实际使用场景。
+  market: ''
+  job: 政治经济学或博弈论研究者、AI 实验工程师在搭建多智能体模拟实验时，需要把多个角色提示词与交互流程接入推理环境，运行后获得各智能体的对话记录与策略输出，并判断结果是否有效。
+  job_en: Political-economy or game-theory researchers and AI experiment engineers building multi-agent
+    simulations need to load role prompts and interaction flows into an inference environment, run the
+    simulation, and obtain agent dialogue and strategy outputs for validity assessment.
+  pain: 公开材料只说明仓库提供五组预定义实验的提示词与 harness，未提供用户抱怨或采用记录；从工作流结构推断，研究者若自行从零编写角色提示词、交互编排与运行脚本，需重复处理提示词一致性和实验可复现性，且结果仍需人工解读。
+  pain_en: Public materials only state that the repository provides prompts and a harness for five predefined
+    experiments, with no user complaints or adoption records; by workflow inference, researchers writing
+    role prompts, interaction orchestration and run scripts from scratch must repeatedly handle prompt
+    consistency and reproducibility, and still interpret results manually.
+  current_alternative: 研究者通常自行编写提示词与脚本、使用通用多智能体框架（如 AutoGen、CrewAI）或手工组织对话记录；公开材料未说明本仓库实际替代了哪一种旧流程。
+  current_alternative_en: Researchers typically write prompts and scripts themselves, use general multi-agent
+    frameworks such as AutoGen or CrewAI, or manually organize dialogue logs; public materials do not
+    show which prior workflow this repository replaces.
+  usage_reason: 推断：相较自行编写提示词与编排脚本，该仓库直接提供五组预定义角色提示词和可运行的 harness，研究者可跳过从零设计角色与交互流程的一步，直接运行并得到对话记录；是否真正减少工作量取决于
+    harness 的可复现性与结果质量，公开材料尚未核验。
+  usage_reason_en: 'Inference: compared with writing prompts and orchestration scripts from scratch, the
+    repository supplies five predefined role prompts and a runnable harness, letting researchers skip
+    designing roles and interaction flows and go straight to running and collecting dialogue logs; whether
+    this actually reduces effort depends on harness reproducibility and output quality, which public materials
+    do not yet verify.'

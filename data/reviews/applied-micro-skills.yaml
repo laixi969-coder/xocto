@@ -1284,3 +1284,40 @@
     cutting manual number-shuffling and later mismatch rework, so researchers who must hand coauthors
     reproducible results would pick it at submission or replication-check time; repository stars show
     attention only, not a reason to choose it.'
+- id: req-full-applied-micro-skills-2026-12-19
+  project_slug: applied-micro-skills
+  level: full
+  reviewed_at: '2026-12-19T01:45:33Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮经济学研究者从拿数据、做回归到出论文表并复现数字，但公开材料只有一句产品说明，缺少用户痛点、不采用代价与现有替代方式，无法判断需求强度。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集该技能的公开仓库 README、issue 与讨论，查看研究者是否报告复现审计、回归或论文表格的实际使用与失败案例。
+  market: ''
+  job: 应用微观经济学研究者用 Claude Code 或 Codex 技能完成从获取数据、跑回归到生成论文表格，并让数字可复现。
+  job_en: Applied microeconomics researchers use Claude Code or Codex skills to go from data acquisition
+    and regressions to publication tables, with numbers that reproduce.
+  pain: 公开材料只有一句产品说明，没有用户陈述、抱怨或案例说明复现失败、表格出错或不采用的具体代价与发生频率。
+  pain_en: Public material is a single product description; no user statements, complaints or cases show
+    the cost or frequency of failed reproduction, table errors or leaving the job unsolved.
+  current_alternative: 公开材料未说明研究者目前如何完成这项工作，也未说明它替代了哪些现有做法。
+  current_alternative_en: Public materials do not show how researchers complete this job today or what
+    existing practice the product replaces.
+  usage_reason: 公开材料未提供用户反馈或案例，无法说明研究者为何选择它；产品能力描述本身不构成使用理由。
+  usage_reason_en: No user feedback or cases are public, so why researchers would choose it cannot be
+    stated; product capability descriptions alone are not a usage reason.

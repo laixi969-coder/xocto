@@ -166,3 +166,47 @@
   usage_reason_en: 'No evidence-based usage reason can be given: without product docs, repository description
     or user feedback, it is impossible to say which step burden is reduced or which verifiable result
     improves versus the old approach.'
+- id: req-full-omega-2026-12-19
+  project_slug: omega
+  level: full
+  reviewed_at: '2026-12-19T01:48:01Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开证据全部指向希腊字母、OMEGA 手表品牌与 OMEGA 政府协作组织，与多代理长周期运行无关，无法确认用户任务、痛点与不采用后果，价值结构无从建立。
+    evidence_ids:
+    - ev-eaa458e7dfb0a877
+    - ev-8919283e070b6b56
+    - ev-dab285c15563ced0
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集该框架的官方仓库 README、issue 与发布说明，核验其代理团队配置方式、长周期运行的实际交付与可靠性反馈。
+  market: ''
+  job: 开发团队在需要让多个 AI 代理持续协作完成长周期任务时，配置并运行代理团队，交付代理执行结果。
+  job_en: Development teams configure and run agent teams when multiple AI agents must collaborate on
+    long-running tasks, delivering the agents' execution results.
+  pain: 公开材料未提供任何用户痛点证据：现有证据全部指向希腊字母、OMEGA 手表品牌与 OMEGA 政府协作组织，与多代理长周期运行无关，因此无法确认该任务中哪里难受、不采用会失去什么。
+  pain_en: 'No user-pain evidence is available: every cited source concerns the Greek letter, the OMEGA
+    watch brand, or the OMEGA government collaborative body, none of which relates to long-running multi-agent
+    execution, so what hurts or what is lost by not adopting cannot be established.'
+  current_alternative: 公开材料未记录任何现有替代方式；仅能从摘要推断团队可能自行编写脚本或用通用代理框架拼接多个代理并人工监控，这属于结构推理而非已观察到的行为。
+  current_alternative_en: No current alternative is documented; only an inference from the summary that
+    teams may hand-write scripts or stitch agents with generic frameworks and monitor runs manually, which
+    is structural reasoning rather than observed behavior.
+  usage_reason: 推断：若框架能把代理团队的组织与长周期运行封装为可配置结构，团队可减少手工编排与恢复步骤；但公开证据未说明其输入、动作与交付闭环，无法确认用户为何会选择它。
+  usage_reason_en: 'Inference: if the framework packages agent-team organization and long-running execution
+    into a configurable structure, teams could cut manual orchestration and recovery steps; but public
+    evidence does not describe its input-action-delivery loop, so why users would choose it cannot be
+    confirmed.'

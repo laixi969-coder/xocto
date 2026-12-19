@@ -37,3 +37,45 @@
   usage_reason: 推断：把待办并入事件可减少一次应用切换，但材料未说明 AI 的具体动作，无法判断它相较现有日历备注有何不可替代之处。
   usage_reason_en: 'Inference: merging to-dos into events saves one app switch, but the material does
     not describe the AI action, so it is unclear what makes it irreplaceable versus existing event notes.'
+- id: req-full-id6479947874-2-2026-12-19
+  project_slug: id6479947874-2
+  level: full
+  reviewed_at: '2026-12-19T01:47:07Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决待办与日程分离、需来回切换并手动对齐时间的痛点；把待办写进事件使任务与时间一次确定，属于工作流结构推理，材料未给出用户抱怨或采用数据。
+    evidence_ids:
+    - ev-470c16bdbae6397d
+  - gate: consensus
+    status: insufficient
+    reason: 仅有应用商店页面的自述式介绍，没有下载量、评分、用户评价或留存证据，无法判断是否形成持续使用共识。
+    evidence_ids:
+    - ev-470c16bdbae6397d
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价或内购信息，个人订阅或一次性购买只是推断，付费路径尚未核验。
+    evidence_ids:
+    - ev-470c16bdbae6397d
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明 AI 在任务拆解或排期中承担什么动作，交付是否确定发生无法核对，只能确认日历内嵌待办这一基础能力。
+    evidence_ids:
+    - ev-470c16bdbae6397d
+  next_validation: 抓取 Zesfy 的 App Store 页面，收集其定价/内购信息、AI 功能说明与用户评分评价。
+  market: ''
+  job: 个人用户在安排当天或某段时间的日程时，打开日历应用，把要做的事直接写进对应的事件里，完成一份可执行的时间规划。
+  job_en: An individual, while planning a day or a time block, opens the calendar app and writes the to-dos
+    directly into the matching event, producing an actionable time plan.
+  pain: 待办清单和日程分属两个应用，用户需要来回切换并手动把任务对齐到时间上，容易出现任务没有时间落点、日程里看不到具体要做的事。
+  pain_en: To-dos and schedules live in two separate apps, so users switch back and forth and manually
+    align tasks to time; tasks end up without a time slot and events show no concrete actions.
+  current_alternative: 同时使用日历应用和待办应用，或把待办写在日程备注里，再靠人工对照。
+  current_alternative_en: Using a calendar app and a to-do app side by side, or writing to-dos into event
+    notes and reconciling them by hand.
+  usage_reason: 推断：把待办作为事件的一部分录入，用户在一次编辑动作里同时确定“做什么”和“什么时候做”，省掉在待办应用与日历之间复制、对照的那一步；因此需要按时间块执行任务、又不想维护两套清单的个人用户会在规划当天时选择它。
+  usage_reason_en: 'Inference: entering to-dos as part of the event lets the user fix both what and when
+    in a single edit, removing the copy-and-reconcile step between a to-do app and a calendar; individuals
+    who execute tasks in time blocks without maintaining two lists would pick it when planning their day.'

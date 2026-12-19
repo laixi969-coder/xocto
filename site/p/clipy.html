@@ -83,30 +83,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-18</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 商业验证 · 2026-12-19</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>手动截图后粘贴到对话并打字描述，或录屏后用外部工具转写再复制进代理；公开材料未显示已有统一的录屏转上下文流程。</dd></div>
+      <div><dt>替代了什么</dt><dd>手动截图加文字描述粘贴进代理对话，或把录屏文件另行转写后再整理成上下文；公开材料未说明用户当前具体如何完成这一步。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势：AI 编码代理成为开发主力后，把屏幕上下文喂给代理将成为高频刚需。切入：从录屏到结构化上下文的中间层入手，先绑死 Claude Code 生态，再向设计、客服、培训等需展示屏幕的岗位延伸，按团队席位或云存储收费。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：Clipy 在录屏同时采集语音，自动产出带时间戳的转写和关键帧截图并直接作为代理上下文，省去手动截图、逐帧描述和拼接这一步，因此正在用编码代理排查界面问题的开发者会在需要展示而非描述时选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 clipy-recorder/clipy 仓库的 issue 与 discussion，收集开发者关于转写与关键帧准确率、失败场景及实际替代旧流程的公开反馈。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：Clipy 在录屏同时采集语音，自动产出带时间戳的转写和关键帧截图并直接作为代理上下文，省去手动截图、裁剪和逐条描述这一步，因此需要向代理展示界面问题的开发者会在调试时选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 Clipy 主仓库及 Claude Code/Codex 插件的公开 issue 与 discussion，收集用户报告的实际使用场景、转写与关键帧准确度反馈及是否持续使用。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>全栈或前端开发者在用 Claude Code、Codex、Cursor 等编码代理排查界面报错或复现缺陷时，需要把屏幕上的视觉状态和口头说明一起交给代理，让代理据此定位并修改代码。</p>
-      <p>编码代理只能读文本，开发者必须手动截图、逐张描述界面状态和复现步骤，再把图片与文字拼成上下文；报错或界面问题往往难以用文字精确表达，拼接过程耗时且容易遗漏关键帧。</p>
-      <strong>值得试用</strong>
+      <p>全栈或前端开发者在用 Claude Code、Codex、Cursor 等 AI 编码代理排查界面报错或复现 bug 时，需要把屏幕上的视觉状态和口头说明一起交给代理，让它定位并修复问题。</p>
+      <p>AI 编码代理只能读文本，开发者必须手动截图、裁剪、逐条描述界面现象再粘贴进对话，步骤繁琐且容易遗漏关键视觉信息；公开材料未给出该痛点的量化频率或代价，此判断为工作流结构推理。</p>
+      <strong>值得深入研究</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决开发者向编码代理传递界面报错与复现步骤的需求，痛点是代理只能读文本、手动截图加文字描述耗时且易漏关键帧；公开材料显示产品以录屏加语音自动产出带时间戳转写与关键帧作为代理上下文，交付路径可确定，属工作流结构推理。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：Clipy 在录屏同时采集语音，自动产出带时间戳的转写和关键帧截图并直接作为代理上下文，省去手动截图、逐帧描述和拼接这一步，因此正在用编码代理排查界面问题的开发者会在需要展示而非描述时选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 clipy-recorder/clipy 仓库的 issue 与 discussion，收集开发者关于转写与关键帧准确率、失败场景及实际替代旧流程的公开反馈。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决开发者向 AI 编码代理传递屏幕视觉信息的需求，痛点是手动截图加文字描述繁琐且易漏关键信息；Clipy 录屏同时讲话并自动产出带时间戳转写与关键帧作为代理上下文，交付闭环可确定。此为工作流结构推理，公开材料无量化痛点数据。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：Clipy 在录屏同时采集语音，自动产出带时间戳的转写和关键帧截图并直接作为代理上下文，省去手动截图、裁剪和逐条描述这一步，因此需要向代理展示界面问题的开发者会在调试时选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 Clipy 主仓库及 Claude Code/Codex 插件的公开 issue 与 discussion，收集用户报告的实际使用场景、转写与关键帧准确度反馈及是否持续使用。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -114,28 +114,32 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决开发者向编码代理传递界面报错与复现步骤的需求，痛点是代理只能读文本、手动截图加文字描述耗时且易漏关键帧；公开材料显示产品以录屏加语音自动产出带时间戳转写与关键帧作为代理上下文，交付路径可确定，属工作流结构推理。</p>
+          <p>它解决开发者向 AI 编码代理传递屏幕视觉信息的需求，痛点是手动截图加文字描述繁琐且易漏关键信息；Clipy 录屏同时讲话并自动产出带时间戳转写与关键帧作为代理上下文，交付闭环可确定。此为工作流结构推理，公开材料无量化痛点数据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>已有支持</strong>
           </div>
-          <p>公开仓库显示面向 Codex、Claude Code 的录屏插件分别有 432、490 个星标，另有 /watch 视频插件 437 星标，说明开发者已关注并围绕编码代理的视觉输入场景形成初步共识；但星标只反映关注度，缺少持续使用与留存证据。</p>
+          <p>Claude Code 与 Codex 录屏插件仓库收藏数在数日内从约 432/490 升至 473/519，说明目标开发者已注意到并关注该场景；但收藏只反映关注度，缺少持续使用或留存证据，共识强度有限。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://clipy.online" target="_blank" rel="noopener">clipy.online · 2026-12-06 ↗</a>
+            <a href="https://clipy.online/docs/claude-code" target="_blank" rel="noopener">clipy.online · 2026-12-06 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料显示产品开源且插件标注 No account，未出现定价页、付费主体或采购记录；钱可能来自开发者个人订阅或团队采购，但这是判断而非已验证事实，缺少可核验的付费路径。</p>
+          <p>产品为开源且文档写明无需账号，公开材料未见定价页、付费主体或收入路径；钱可能来自开发者自付或企业采购，但这是判断而非已验证事实，缺少付费证据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料只说明一键安装与 /record、/watch 命令，未见转写与关键帧准确率的可复现测试、失败处理或隐私与安全边界说明，交付能否稳定发生尚缺公开证据。</p>
+          <p>公开材料仅说明一键安装与 /record、/watch 命令，未见可复现的转写与关键帧准确率、代理实际修复结果，也未说明录屏涉及敏感代码时的安全与人工边界。</p>
         </article>
       </div>
     </details>
@@ -158,7 +162,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-18。未发现仅限该覆盖范围。 · 2026-12-18</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-19。未发现仅限该覆盖范围。 · 2026-12-19</p>
       </div>
     </div>
   </section>
@@ -252,7 +256,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1188 个 →
+        AI + 开发 共 1222 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -344,7 +348,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4031 个案例 · 178 份生意判断</span>
+    <span>4134 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-19</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

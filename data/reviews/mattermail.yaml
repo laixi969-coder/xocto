@@ -80,3 +80,43 @@
     desktop client''s interface and features into the terminal, removing a tool-switching step in remote
     environments, so developers who work on servers may choose it; however, the only public material is
     a one-line porting note with no interface, protocol support or user feedback to support that choice.'
+- id: req-full-mattermail-2026-12-19
+  project_slug: mattermail
+  level: full
+  reviewed_at: '2026-12-19T01:47:32Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 候选称其为终端邮件客户端，但所引证据实为 Mattermost 邮件集成服务与 iOS/Mac 原生邮件应用，均非终端客户端；材料未说明用户任务中的具体痛点、现有替代与不解决的后果，无法还原需求结构。
+    evidence_ids:
+    - ev-ecbaf34a1ae9c9e4
+    - ev-539b79de3f9f17ac
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 mattermail 官方仓库 README 与发布说明，确认其是否为终端邮件客户端、支持哪些邮件协议与账号类型，以及是否存在可复现的收发与整理流程。
+  market: ''
+  job: 开发者在远程服务器或终端环境中处理邮件时，用 mattermail 终端客户端收发与整理邮件，完成日常沟通。
+  job_en: Developers handling email in remote server or terminal environments use the mattermail terminal
+    client to send, receive and organize mail for daily communication.
+  pain: 公开材料未提供任何用户痛点证据：仓库与站点均未说明终端邮件场景下的具体困难，也没有用户反馈或使用记录。
+  pain_en: 'No public evidence of user pain: neither the repository nor the sites describe concrete difficulties
+    in terminal email workflows, and there are no user reports or usage records.'
+  current_alternative: 公开材料未提及现有替代方式；按终端邮件任务的常见做法推断，可能是 mutt、neomutt 等终端客户端或网页邮箱，但无证据支持。
+  current_alternative_en: Public materials mention no existing alternative; by inference from common terminal
+    email practice it might be mutt, neomutt or webmail, but this is unsupported by evidence.
+  usage_reason: 无法说明用户为何选择它：现有证据指向的是 Mattermost 邮件集成服务与一款 iOS/Mac 原生邮件应用，均非终端客户端，产品身份与交付动作未确认。
+  usage_reason_en: 'No basis to explain why users would choose it: the available evidence points to a
+    Mattermost email integration service and a native iOS/Mac mail app, neither a terminal client, so
+    the product identity and delivered action are unconfirmed.'

@@ -41,3 +41,47 @@
     chats, files, and notes on a self-hosted server and exposes an MCP interface, reducing cross-service
     searching and data-leak concerns, so privacy-conscious individuals or small teams needing agent access
     would choose it.'
+- id: req-full-rave-2026-12-19
+  project_slug: rave
+  level: full
+  reviewed_at: '2026-12-19T01:48:20Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 候选摘要描述了自托管聚合邮件、聊天、文件与笔记并通过 MCP 供 AI 代理访问的功能，但所引证据均为同名无关产品（紧急通知、观影派对），无任何用户痛点、替代行为或采用证据，无法确认需求刚性。
+    evidence_ids:
+    - ev-9abf28459381baec
+    - ev-8ad12d6de763df23
+    - ev-9298609c7cddab29
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 rave 项目自身的官方仓库 README、部署文档或官网页面，确认其自托管聚合与 MCP 功能的真实存在及用户使用反馈。
+  market: ''
+  job: 个人或小团队在自建服务器上，把邮件、WhatsApp/Signal/Slack 聊天、日历、联系人、任务板、文件与笔记集中到一个可搜索的收件箱，并让 AI 代理通过 MCP 访问这些数据以完成查询与整理。
+  job_en: Individuals or small teams self-hosting a server to consolidate email, WhatsApp/Signal/Slack
+    chats, calendar, contacts, task boards, files, and notes into one searchable inbox, and letting AI
+    agents access that data via MCP for queries and organization.
+  pain: 公开材料未提供任何用户痛点证据；候选摘要仅描述产品功能，无法确认用户是否因数据分散、隐私顾虑或 AI 代理难以统一访问而采取过替代行为。
+  pain_en: No public evidence of user pain is provided; the candidate summary only describes product features,
+    so it cannot be confirmed whether users have acted on data fragmentation, privacy concerns, or difficulty
+    giving AI agents unified access.
+  current_alternative: 公开材料未记录用户当前的替代方式；候选摘要暗示可能分别使用 Gmail、Slack、WhatsApp 等云服务或自行搭建多个自托管工具，但无证据支持。
+  current_alternative_en: No current alternatives are documented in the public evidence; the candidate
+    summary hints at using separate cloud services such as Gmail, Slack, and WhatsApp or self-hosting
+    multiple tools, but this is unsupported.
+  usage_reason: 推断：若产品确实能把多源数据聚合到自建服务器并暴露 MCP 接口，重视隐私且需要 AI 代理访问数据的个人或小团队可能选择它；但公开材料未提供任何用户反馈或采用证据支持这一动机。
+  usage_reason_en: 'Inference: if the product truly aggregates multi-source data on a self-hosted server
+    and exposes an MCP interface, privacy-conscious individuals or small teams needing AI agent access
+    might choose it; however, no public user feedback or adoption evidence supports this motivation.'

@@ -42,3 +42,49 @@
     visitors drop an image straight into the detection widget and returns a judgment, removing the step
     of finding a detection tool and criteria; site owners running check sites and ordinary users doubting
     an image would choose it when needed.'
+- id: req-full-ai-image-check-hugo-site-2026-12-19
+  project_slug: ai-image-check-hugo-site
+  level: full
+  reviewed_at: '2026-12-19T01:45:08Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决访客判断图片是否为 AI 生成或深度伪造的需求，痛点在于肉眼难辨、误信有诈骗与信任损失风险；页面拖入即得判断，交付路径清晰。此为基于产品说明与任务结构的工作流推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-b48b2b6bf192732f
+  - gate: consensus
+    status: insufficient
+    reason: 仓库有 47 星，属关注度信号，不能证明持续使用；缺少访客使用反馈、站点流量或客户案例，无法判断是否真的有人反复使用该检测入口。
+    evidence_ids:
+    - ev-b48b2b6bf192732f
+  - gate: model
+    status: insufficient
+    reason: 检测能力来自第三方 FaceOnLive 服务，仓库未披露定价、调用额度或商业条款；站长是否付费、成本如何转嫁均无公开依据，付费路径不明。
+    evidence_ids:
+    - ev-b48b2b6bf192732f
+  - gate: truth
+    status: insufficient
+    reason: 未披露检测准确率、误判处理方式或人工复核边界，承诺能否确定性交付尚无法核对；第三方检测结果的可信度与责任归属也缺少公开说明。
+    evidence_ids:
+    - ev-b48b2b6bf192732f
+  next_validation: 收集该仓库的 issue、discussion 或 README 中关于检测准确率、误判案例与 FaceOnLive 接入方式的公开记录。
+  market: ''
+  job: 运营图片核验站点的站长在访客怀疑某张人物照片或头像时，让访客把图片拖入页面上的检测组件，快速得到是否为 AI 生成或深度伪造的判断，以决定是否继续互动或复核。
+  job_en: A site owner running an image-check site lets a visitor drop a suspicious portrait or avatar
+    into the on-page detection widget to get a quick AI-generated or deepfake judgment before deciding
+    whether to continue interacting or escalate for review.
+  pain: 公开材料显示该站点面向“想核验图片”的访客提供人脸搜索与 AI/深度伪造检测；在社交与交易场景中，肉眼难以分辨合成图片，误信可能带来诈骗与信任损失。这是基于产品说明与任务结构作出的推断，尚无用户抱怨或案例直接佐证。
+  pain_en: Public material shows the site targets visitors who want to check an image, offering face search
+    and AI/deepfake detection; in social and transaction contexts synthetic images are hard to spot by
+    eye and misplaced trust can bring fraud and trust loss. This is inferred from the product description
+    and task structure, with no user complaints or cases directly confirming it.
+  current_alternative: 用户目前主要靠肉眼观察图片细节、反向图片搜索，或依赖社交平台自带的风控与举报机制，缺少随手可用的检测入口。
+  current_alternative_en: Users currently rely on visual inspection of image details, reverse image search,
+    or platform-native risk controls and reporting, lacking a readily available detection entry point.
+  usage_reason: 推断：相较肉眼观察或反向搜图，页面让访客把图片直接拖入检测组件并返回判断，省去自行寻找检测工具、比对判断标准的一步，因此运营核验站点的站长和怀疑图片真伪的普通用户会在需要时选择它。
+  usage_reason_en: 'Inference: compared with visual inspection or reverse image search, the page lets
+    visitors drop an image straight into the detection widget and returns a judgment, removing the step
+    of finding a detection tool and comparison criteria; site owners running check sites and ordinary
+    users doubting an image would choose it when needed.'

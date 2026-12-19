@@ -40,3 +40,47 @@
   usage_reason_en: 'Inference: if the product turns discussion directly into a working prototype, teams
     skip post-meeting manual coding, so they would choose it when rapid validation is needed; output quality
     is unverified.'
+- id: req-full-spitball-2026-12-19
+  project_slug: spitball
+  level: full
+  reviewed_at: '2026-12-19T01:48:51Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决头脑风暴想法难以快速变成可运行原型的问题，痛点来自手工原型耗时；这是基于产品定位的工作流结构推理，具体交付仍待核验。
+    evidence_ids:
+    - ev-979aa16cbafa585a
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 公开资料 发布信息，没有团队采用、评价或持续使用证据，无法判断共识是否形成。
+    evidence_ids:
+    - ev-979aa16cbafa585a
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与付费方式，买方可能是产品团队，但收入路径尚未核验，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-979aa16cbafa585a
+  - gate: truth
+    status: insufficient
+    reason: 未说明生成原型的完整度、可运行范围及人工确认环节，交付确定性未知。
+    evidence_ids:
+    - ev-979aa16cbafa585a
+  next_validation: 追踪 Spitball 的官网定价、客户案例、公开部署文档及 issue/discussion。
+  market: ''
+  job: 产品团队在头脑风暴结束后，把会议讨论记录或白板内容整理成可运行原型，用于验证想法或向利益相关方演示。
+  job_en: After a brainstorm, product teams turn meeting notes or whiteboard content into a working prototype
+    to validate ideas or demo to stakeholders.
+  pain: 公开材料仅说明产品定位为把团队头脑风暴转成可运行原型；痛点来自工作流结构推理：想法停留在文档或白板，手工搭建原型耗时，导致验证被推迟。
+  pain_en: 'Public material only states the positioning of turning team brainstorms into working prototypes;
+    the pain is inferred from workflow structure: ideas stay in docs or whiteboards and hand-building
+    prototypes is slow, delaying validation.'
+  current_alternative: 会后由设计师或开发者手工搭建原型，或使用通用建站与原型工具；这是基于产品定位的推断，公开材料未描述具体替代流程。
+  current_alternative_en: Designers or developers hand-build prototypes after the meeting, or teams use
+    general website and prototyping tools; this is inferred from the positioning, as public material does
+    not describe the alternative workflow.
+  usage_reason: 推断：若产品能把讨论内容直接转成可运行原型，团队可省去会后手工编码这一步，因此会在需要快速验证想法时选择它；生成质量与可运行范围尚未核验。
+  usage_reason_en: 'Inference: if the product turns discussion directly into a working prototype, teams
+    skip post-meeting manual coding, so they would choose it when rapid validation is needed; output quality
+    and runnable scope are unverified.'

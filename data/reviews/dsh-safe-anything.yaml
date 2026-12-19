@@ -42,3 +42,47 @@
     returns panel results, developers can check at the same moment they configure an agent, reducing switches
     to standalone scanners and configuration copying; public materials do not show accuracy or remediation
     closure.'
+- id: req-full-dsh-safe-anything-2026-12-19
+  project_slug: dsh-safe-anything
+  level: full
+  reviewed_at: '2026-12-19T01:46:18Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者在提交代码或配置 AI agent 前发现密钥、漏洞依赖和不安全设置的需求；不检查可能导致泄露或错误配置，结构上成立。
+    evidence_ids:
+    - ev-47dae473f65ca249
+  - gate: consensus
+    status: insufficient
+    reason: 40 个星标只说明关注度，未提供用户反馈、安装量或持续使用证据，不能证明开发者已将其留在工作流。
+    evidence_ids:
+    - ev-47dae473f65ca249
+  - gate: model
+    status: insufficient
+    reason: 公开材料未说明付费方或定价；作为开源插件，可能的模式是赞助、企业支持或增值规则包，但这是推断。
+    evidence_ids:
+    - ev-47dae473f65ca249
+  - gate: truth
+    status: insufficient
+    reason: 未说明扫描规则来源、误报处理、修复建议和人工确认边界，无法核对结果是否可靠。
+    evidence_ids:
+    - ev-47dae473f65ca249
+  next_validation: 收集 safe-anything 仓库的 issue、讨论或发布记录，确认扫描规则、误报反馈和用户实际使用情况。
+  market: ''
+  job: 开发者在配置 AI agent 或提交代码前，用扫描工具检查代码、密钥、云配置和依赖，以发现并处理不安全设置。
+  job_en: Developers scan code, secrets, cloud configuration, and dependencies before configuring an AI
+    agent or committing code to find and address unsafe settings.
+  pain: 密钥泄露、漏洞依赖和不安全的 agent 配置可能在提交或部署前未被发现，事后修复成本更高；公开材料未提供用户抱怨或事故数据。
+  pain_en: Leaked secrets, vulnerable dependencies, and unsafe agent configurations may go unnoticed before
+    commit or deployment, raising later remediation costs; public materials provide no user complaints
+    or incident data.
+  current_alternative: 开发者通常依赖代码托管平台的密钥扫描、依赖审计工具、云配置检查器或人工审查，并在多个工具间切换。
+  current_alternative_en: Developers typically rely on code hosting secret scanning, dependency audit
+    tools, cloud configuration checkers, or manual review, switching among multiple tools.
+  usage_reason: 推断：若扫描能在 DeepSeek Harness 内通过 MCP 工具直接运行并返回面板结果，开发者可在配置 agent 的同一现场完成检查，减少切换独立扫描工具和复制配置的步骤；公开材料未说明结果准确性或修复闭环。
+  usage_reason_en: 'Inference: if scanning runs directly through MCP tools inside DeepSeek Harness and
+    returns panel results, developers can check at the same moment they configure an agent, reducing switches
+    to standalone scanners and configuration copying; public materials do not show accuracy or remediation
+    closure.'

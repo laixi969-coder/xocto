@@ -220,3 +220,46 @@
   usage_reason_en: Because the public evidence does not match the described frontend workflow at all,
     there is no basis to explain why users would choose this product over existing practice; the materials
     only show users using random-topic generators for speaking practice.
+- id: req-full-unprompted-2-2026-12-19
+  project_slug: unprompted-2
+  level: full
+  reviewed_at: '2026-12-19T01:49:13Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开证据全部指向随机话题生成器（572 条话题库、口语练习计时器），与所述 AI 编码 UI 门禁产品完全无关；无法从公开材料还原前端用户任务、痛点、旧替代或不解决的后果，价值结构无法成立。
+    evidence_ids:
+    - ev-0a7d5b1f783742b5
+    - ev-f12a18b414ddd24d
+    - ev-c75442e827712670
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: xOcto 应追踪 unprompted 官方仓库或官网的 README、issue 与 discussion，确认是否存在与 AI 编码 UI 门禁相关的实际部署记录或用户反馈，以排除证据错配。
+  market: ''
+  job: 前端开发者在 AI 编码代理生成 Web 界面后，需要把代理输出的 UI 代码送入规则门禁，自动修复无障碍缺陷与组件偏差，并导出 Tailwind v4 或 shadcn 合规组件。
+  job_en: Frontend developers, after an AI coding agent generates a web UI, need to run the agent's UI
+    code through a rule gate, auto-fix accessibility defects and component deviations, and export Tailwind
+    v4 or shadcn compliant components.
+  pain: 公开材料未记录用户对 AI 生成 UI 代码的具体痛点，如无障碍缺陷、组件偏差或不修复的后果；现有证据全部指向随机话题生成器，与所述前端任务无关。
+  pain_en: Public materials do not record specific user pain around AI-generated UI code, such as accessibility
+    defects, component deviations, or consequences of not fixing them; all evidence points to random topic
+    generators unrelated to the stated frontend task.
+  current_alternative: 公开材料未说明前端开发者目前如何完成 UI 代码合规检查与修复，也未记录任何替代工具或手工流程。
+  current_alternative_en: Public materials do not describe how frontend developers currently perform UI
+    code compliance checks and fixes, nor any alternative tools or manual workflows.
+  usage_reason: 由于公开证据与所述产品能力完全错配，无法说明用户相较旧做法为什么会选择它；现有证据仅显示用户使用随机话题生成器进行口语练习。
+  usage_reason_en: Because public evidence is entirely mismatched with the stated product capability,
+    it is impossible to explain why users would choose it over existing approaches; existing evidence
+    only shows users using random topic generators for speaking practice.

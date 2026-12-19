@@ -130,3 +130,51 @@
   usage_reason_en: 'Inference: versus manual switching, OpenCode lets the agent read the repository, apply
     edits, and run commands directly, cutting context-copying and command-by-command input; developers
     who want their own model or open-source local runs would choose it for private repositories.'
+- id: req-full-goodbye-electron-2026-12-19
+  project_slug: goodbye-electron
+  level: full
+  reviewed_at: '2026-12-19T01:46:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者跨文件修改代码与执行命令时反复切换工具、手工搬运上下文的需求，痛点具体且旧流程明确；这是基于产品说明的工作流结构推理，公开材料未直接记录用户抱怨。
+    evidence_ids:
+    - ev-50f274affd5e8925
+    - ev-7689297b2b644847
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只说明产品可接入 200+ 模型提供商并支持免费开始，缺少采用规模、留存或客户案例，无法判断是否形成持续使用。
+    evidence_ids:
+    - ev-7689297b2b644847
+  - gate: model
+    status: insufficient
+    reason: 开源且不自带模型，付费路径未在材料中披露；Console 提到推理服务与团队控制，可能来自托管推理或企业服务，属推断而非已验证事实。
+    evidence_ids:
+    - ev-e219329178a8a110
+    - ev-50f274affd5e8925
+  - gate: truth
+    status: insufficient
+    reason: 代理会直接修改代码并执行 shell 命令，安全边界与人工确认机制在材料中未说明，承诺能否确定性交付尚缺公开依据。
+    evidence_ids:
+    - ev-50f274affd5e8925
+  next_validation: 收集 OpenCode 官方定价或企业支持页面，确认其付费路径与部署方式。
+  market: ''
+  job: 开发者在本地终端、桌面端或 IDE 中打开代码仓库时，让编码代理读取项目文件、跨文件修改代码并执行 shell 命令，以完成具体编码任务并自行确认是否合入。
+  job_en: Developers working in a code repository from a local terminal, desktop app, or IDE have a coding
+    agent read project files, edit code across files, and run shell commands to complete a coding task,
+    then confirm whether to merge the changes.
+  pain: 跨文件修改与命令执行需要在编辑器、终端和文档之间反复切换并手工搬运上下文；公开材料未直接记录用户抱怨，但产品说明明确其动作是读取项目、写代码并运行 shell 命令，说明旧流程中这些步骤由开发者逐项承担。
+  pain_en: Cross-file edits and command execution require repeated switching among editor, terminal, and
+    docs while manually moving context. Public materials do not record user complaints directly, but the
+    product description states it reads the project, writes code, and runs shell commands, implying developers
+    previously carried these steps one by one.
+  current_alternative: 开发者手工在编辑器与终端间切换，或使用其他闭源编码代理与 IDE 内置助手；OpenCode 自身不提供模型，需接入外部模型。
+  current_alternative_en: Developers manually switch between editor and terminal, or use other closed-source
+    coding agents and built-in IDE assistants; OpenCode ships no model of its own and requires connecting
+    an external model.
+  usage_reason: 推断：相较手工切换，OpenCode 让代理直接读取仓库、执行修改并运行命令，减少开发者搬运上下文与逐条输入命令的步骤；需要接入自选模型或偏好开源、本地运行的开发者会在处理私有仓库时选择它。
+  usage_reason_en: 'Inference: versus manual switching, OpenCode lets the agent read the repository, apply
+    edits, and run commands directly, cutting context-copying and command-by-command input; developers
+    who want their own model or open-source local runs would choose it for private repositories.'

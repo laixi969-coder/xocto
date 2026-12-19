@@ -268,3 +268,48 @@
     and is fully reversible, removing the step of looking up package names and judging risk and lowering
     fear of breaking the phone; non-technical users who want a cleaner phone but fear mistakes would choose
     it.'
+- id: req-full-clean-your-phone-2026-12-19
+  project_slug: clean-your-phone
+  level: full
+  reviewed_at: '2026-12-19T01:45:49Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决手机应用清理时看不懂应用用途、怕误删的痛点，但全部引用证据均为宾州警方 CLEAN 系统与词典释义，与手机清理无关，无法支撑痛点刚性或交付确定性。
+    evidence_ids:
+    - ev-43957e208837c884
+    - ev-f4928aa58c88f348
+    - ev-6a283831f9a7970d
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该项目在 公开代码仓库 或 Claude Code 技能目录的仓库页面、README、issue 与 discussion，确认实际安装量、用户反馈及无 root
+    可逆卸载的部署文档。
+  market: ''
+  job: 手机持有者在换机或存储告急时，通过 Claude Code 调用该技能，让 AI 逐一列出已安装应用并解释功能与风险，用户逐项批准后卸载不需要的应用。
+  job_en: A phone owner, when storage is tight or after switching devices, invokes this Claude Code skill
+    to have the AI list installed apps, explain each app's function and risk, and uninstall only the apps
+    the user approves.
+  pain: 公开材料未提供任何用户痛点证据；现有证据全部指向宾夕法尼亚州警方的 CLEAN 执法网络和词典释义，与手机清理无关，无法说明用户为何需要逐项解释应用。
+  pain_en: No user pain evidence is provided; all cited evidence concerns Pennsylvania State Police's
+    CLEAN law-enforcement network and a dictionary definition, unrelated to phone cleanup, so it cannot
+    show why users need per-app explanations.
+  current_alternative: 公开材料未说明用户当前如何清理手机应用；常见做法是系统设置中手动卸载或使用厂商自带清理工具，但这一点没有本项目证据支持。
+  current_alternative_en: Public materials do not show how users currently clean phone apps; common practice
+    is manual uninstall in system settings or built-in vendor cleaners, but this is not supported by project
+    evidence.
+  usage_reason: 推断：相较在设置中逐个翻找应用名称，该技能用日常语言解释每个应用并让用户逐项批准，可能降低误删风险；但缺少任何用户反馈或案例支持这一动机。
+  usage_reason_en: 'Inference: compared with scrolling through app names in settings, the skill explains
+    each app in plain language and requires per-item approval, potentially reducing accidental deletion
+    risk; but no user feedback or case supports this motive.'

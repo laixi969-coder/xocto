@@ -40,3 +40,42 @@
   usage_reason_en: 'Inference: if Bombastra can turn world settings directly into a shareable world, creators
     can skip manually assembling scenes and continue collaborating in the same world; public material
     currently has only a positioning statement and no specific actions.'
+- id: req-full-bombastra-2026-12-19
+  project_slug: bombastra
+  level: full
+  reviewed_at: '2026-12-19T01:45:40Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开材料只有一句定位，未说明输入材料、生成动作与交付形态；多人共建虚拟世界并非刚性任务，现有引擎与地图编辑器已能完成，缺少必须采用它的理由。
+    evidence_ids:
+    - ev-048c9fc299691791
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 Bombastra 的官网定价、客户案例、公开部署文档及 issue/discussion，补足价值闸门证据。
+  market: ''
+  job: 独立游戏创作者或内容作者在需要多人共同搭建一个可探索的虚拟世界时，处理世界设定与场景素材，要产出可共享、可继续编辑的世界。
+  job_en: Indie game creators or content authors building an explorable virtual world together, processing
+    world settings and scene assets to produce a shareable, editable world.
+  pain: 多人共同搭建虚拟世界需要反复对齐设定与场景，手工制作与同步成本高。
+  pain_en: Co-building a virtual world requires repeated alignment on settings and scenes, with high manual
+    production and synchronization cost.
+  current_alternative: 创作者目前用游戏引擎、地图编辑器或文档共享设定，再人工拼装场景。
+  current_alternative_en: Creators currently use game engines, map editors or shared documents for settings,
+    then manually assemble scenes.
+  usage_reason: 推断：若 Bombastra 能把世界设定直接转成可共享的世界，创作者可省去手工拼装场景的步骤，并在同一世界内继续协作；目前公开材料只有定位描述，具体动作未披露。
+  usage_reason_en: 'Inference: if Bombastra can turn world settings directly into a shareable world, creators
+    can skip manually assembling scenes and continue collaborating in the same world; public material
+    currently has only a positioning statement and no specific actions.'

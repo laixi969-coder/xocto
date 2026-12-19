@@ -40,3 +40,46 @@
   usage_reason_en: 'Inference: compared with reading news item by item, the interactive map presents funding
     relationships together and lets users expand them layer by layer, cutting manual chain-building steps,
     so investors or researchers needing a quick view of AI capital flows would use it.'
+- id: req-full-valuationvertigo-2026-12-19
+  project_slug: valuationvertigo
+  level: full
+  reviewed_at: '2026-12-19T01:49:18Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 AI 融资关系分散、手工拼接资金链条耗时易漏的问题，交互地图对应投资研究中的真实任务；痛点强度为工作流结构推理，公开材料未含用户抱怨。
+    evidence_ids:
+    - ev-a1c8e80a8644c4a0
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品自述与少量公开关注，缺少投资人或研究者的使用反馈与案例，无法判断该地图是否被持续使用。
+    evidence_ids:
+    - ev-a1c8e80a8644c4a0
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与付费路径；推断可能向投资机构或分析师按数据订阅收费，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-a1c8e80a8644c4a0
+  - gate: truth
+    status: insufficient
+    reason: 未说明数据来源、更新频率与准确性，关系图的可靠性尚不清楚，无法核对交付是否确定发生。
+    evidence_ids:
+    - ev-a1c8e80a8644c4a0
+  next_validation: 追踪 valuationvertigo 的官网定价、客户案例、公开部署文档及 issue/discussion。
+  market: ''
+  job: 投资人或行业研究者在追踪 AI 融资关系时，打开交互地图查看谁投资了谁，并沿关系层层展开，以梳理资金链条。
+  job_en: Investors or industry researchers tracking AI funding relationships open an interactive map
+    to see who funded whom and expand relationships layer by layer to trace capital chains.
+  pain: AI 融资关系分散在新闻、公告与数据库里，手工拼接投资链条耗时且容易遗漏；这是基于工作流结构的推断，公开材料未给出用户抱怨。
+  pain_en: AI funding relationships are scattered across news, announcements, and databases, so manually
+    reconstructing capital chains is slow and error-prone; this is a workflow inference, not documented
+    user complaints.
+  current_alternative: 查阅新闻、融资公告与融资数据库，手工整理投资关系。
+  current_alternative_en: Reading news, funding announcements, and funding databases, then manually compiling
+    investment relationships.
+  usage_reason: 推断：相比逐条翻新闻，交互地图把投资关系集中呈现并可层层展开，减少手工拼接链条的步骤，因此需要快速梳理 AI 资金关系的投资人或研究者会使用它。
+  usage_reason_en: 'Inference: compared with reading news item by item, the interactive map presents funding
+    relationships together and lets users expand them layer by layer, cutting manual chain-building steps,
+    so investors or researchers needing a quick view of AI capital flows would use it.'

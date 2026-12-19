@@ -83,59 +83,62 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-18</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-19</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未说明现有替代；按常见自学路径推断，用户目前依赖教材、视频课程、题库刷题或通用聊天机器人问答，这些方式把“理解”留给用户自己完成，缺少可交互的检验环节。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未说明用户现在如何完成这项工作；结构上可推断的旧做法是教材、视频课、题库与间隔重复卡片，但候选证据没有记录任何用户实际采用的替代行为。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
-      <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
+      <div><dt>xOcto 的判断</dt><dd><strong>解决问题，但需求刚性不足</strong>
         <p>趋势：游戏化学习正从固定课件走向即时生成，每个学习者都能获得专属关卡。切入：从备考场景（驾照、职业资格、医学继续教育）入手，按科目或考点收费，比通用学任何东西更易找到付费用户。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较阅读教材或看视频后自行消化，产品把主题直接转成一个可玩的关卡，用户通过操作和闯关结果即时检验理解，省去“读完再自己想办法练习”的一步；对需要快速建立概念直觉、又缺少现成练习材料的自学者更有吸引力。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪项目仓库的 issue、discussion 与 README 更新，确认是否有真实学习者报告使用场景、生成关卡的教学效果与部署方式。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：若 AI 能按主题即时生成可玩关卡，学习者可省去自己设计练习或寻找互动素材的步骤；但生成逻辑、关卡质量与是否贴合考点均未披露，且星标增长只反映关注度，不能说明用户为何选择或持续使用它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 Game-Anything 仓库的 README、issue 与 discussion，收集真实用户对生成关卡质量、考点覆盖与使用场景的公开反馈。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>备考学生或职业自学者在自学一门抽象概念密集的主题（如算法、物理、编程基础）时，打开项目输入主题名称，获得一个可交互的游戏关卡，通过闯关理解该主题的核心概念。</p>
-      <p>公开材料只给出项目定位“Play Games. Learn Anything”与仓库关注度，未提供用户抱怨或案例；从任务结构推断，痛点是抽象概念靠阅读教材或视频难以形成可操作的直觉，学习者需要反复回看却仍无法检验自己是否真正理解。</p>
-      <strong>值得试用</strong>
+      <p>备考学生或职业自学者在选定一个学习主题后，希望把抽象概念转成可交互的闯关游戏，通过玩关卡来理解并记住该主题的核心概念。</p>
+      <p>公开材料只给出“Play Games. Learn Anything”的口号与仓库星标，没有用户反馈、案例或行为证据说明学习者在理解抽象概念时具体卡在哪一步、不采用会付出什么代价；产品能力说明不能替代痛点证据。</p>
+      <strong>值得拆解</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决自学者把抽象主题转成可交互理解的需求，痛点是阅读式学习难以检验理解；公开事实仅有项目定位与仓库关注度，缺少用户抱怨与案例，故价值成立属工作流结构推理而非采用证据。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较阅读教材或看视频后自行消化，产品把主题直接转成一个可玩的关卡，用户通过操作和闯关结果即时检验理解，省去“读完再自己想办法练习”的一步；对需要快速建立概念直觉、又缺少现成练习材料的自学者更有吸引力。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪项目仓库的 issue、discussion 与 README 更新，确认是否有真实学习者报告使用场景、生成关卡的教学效果与部署方式。</p></div>
+        <div><span class="field-k">公开事实</span><p>学生或自学者选定学习主题后打开此项目，AI 接收主题名称并生成一个可交互的游戏关卡，用户通过闯关理解该主题核心概念。具体游戏形式、生成逻辑与最终交付物仍需核验。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：若 AI 能按主题即时生成可玩关卡，学习者可省去自己设计练习或寻找互动素材的步骤；但生成逻辑、关卡质量与是否贴合考点均未披露，且星标增长只反映关注度，不能说明用户为何选择或持续使用它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 Game-Anything 仓库的 README、issue 与 discussion，收集真实用户对生成关卡质量、考点覆盖与使用场景的公开反馈。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">价值</span>
-            <strong>已有支持</strong>
+            <strong>存在反证</strong>
           </div>
-          <p>它解决自学者把抽象主题转成可交互理解的需求，痛点是阅读式学习难以检验理解；公开事实仅有项目定位与仓库关注度，缺少用户抱怨与案例，故价值成立属工作流结构推理而非采用证据。</p>
+          <p>产品主张帮助用户完成：“学生或自学者选定学习主题后打开此项目，AI 接收主题名称并生成一个可交互的游戏关卡，用户通过闯关理解该主题核心概念。具体游戏形式、生成逻辑与最终交付物仍需核验”。具体痛点强度与不采用代价尚未由用户证据核验。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://agx.cool" target="_blank" rel="noopener">Game-Anything · 2026-12-06 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库收藏从 6,052 增至 8,225，说明开发者社区持续关注，但收藏与关注属规模信号，不能证明备考学生或自学者已把它留在学习流程中，缺少使用反馈与案例。</p>
+          <p>价值闸门未通过，共识闸门未进入。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料未披露定价、付费主体或收入路径，开源仓库形态下钱可能来自 to C 订阅、to B 教育机构或 to VC，这是判断而非已验证事实，付费路径尚未核验。</p>
+          <p>价值闸门未通过，模式闸门未进入。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料未说明生成关卡的教学正确性、难度适配与人工审核边界，也无可复现的交付结果，承诺能否稳定兑现尚缺证据。</p>
+          <p>价值闸门未通过，求真闸门未进入。</p>
         </article>
       </div>
     </details>
@@ -158,7 +161,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-18。未发现仅限该覆盖范围。 · 2026-12-18</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-19。未发现仅限该覆盖范围。 · 2026-12-19</p>
       </div>
     </div>
   </section>
@@ -227,7 +230,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E6%95%88%E7%8E%87">
-        AI + 效率 共 608 个 →
+        AI + 效率 共 633 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +322,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4031 个案例 · 178 份生意判断</span>
+    <span>4134 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-19</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

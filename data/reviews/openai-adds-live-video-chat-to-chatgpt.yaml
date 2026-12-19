@@ -40,3 +40,45 @@
   usage_reason_en: 'Inference: compared with photo-plus-text, live video lets the model see the exact
     part the user points at and ask follow-ups immediately, cutting the describe-correct-redescribe loop,
     so users with the object in hand prefer it.'
+- id: req-full-openai-adds-live-video-chat-to-chatgpt-2026-12-19
+  project_slug: openai-adds-live-video-chat-to-chatgpt
+  level: full
+  reviewed_at: '2026-12-19T01:48:07Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决用户面对实物时难以用文字描述、需要即时识别与操作建议的需求，痛点具体且已有拍照加文字描述的旧行为；这是基于产品能力与旧流程的结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-d8e3a78ff63ca8eb
+  - gate: consensus
+    status: insufficient
+    reason: ChatGPT 已是大众默认入口，但本次视频对话尚无采用规模或用户反馈数据，强场景是否成立未核验。
+    evidence_ids:
+    - ev-d8e3a78ff63ca8eb
+  - gate: model
+    status: insufficient
+    reason: ChatGPT 的订阅与 API 付费路径成熟，但视频对话是否单独计价、成本如何分摊未披露。
+    evidence_ids:
+    - ev-d8e3a78ff63ca8eb
+  - gate: truth
+    status: insufficient
+    reason: 实时视频识别在复杂场景下的准确度、延迟与误判责任边界均无公开材料，交付确定性未核验。
+    evidence_ids:
+    - ev-d8e3a78ff63ca8eb
+  next_validation: 收集 OpenAI 官方发布页或帮助文档中关于实时视频对话的可用范围、定价与准确度说明。
+  market: ''
+  job: 普通用户在维修、购物或现场操作时，用手机摄像头把眼前的实物或环境实时展示给 ChatGPT，请它识别并给出下一步操作建议。
+  job_en: Everyday users point a phone camera at an object or setting during repair, shopping or hands-on
+    tasks and ask ChatGPT to identify it and suggest the next step.
+  pain: 用户面对不认识的零件、故障或商品时，需要先用文字描述再拍照上传，描述不清就答非所问；实时视频省去转述这一步。
+  pain_en: When facing an unfamiliar part, fault or product, users must describe it in text and upload
+    photos; vague descriptions yield off-target answers, and live video removes the retelling step.
+  current_alternative: 拍照上传后文字追问、搜索教程视频，或直接问身边懂行的人。
+  current_alternative_en: Uploading photos with follow-up text, searching tutorial videos, or asking a
+    knowledgeable person nearby.
+  usage_reason: 推断：相较拍照加文字描述，实时视频让模型直接看到用户所指的部位并即时追问，减少“描述—纠正—再描述”的往返，因此手边有实物、需要边看边问的用户会优先选择。
+  usage_reason_en: 'Inference: compared with photo-plus-text, live video lets the model see the exact
+    part the user points at and ask follow-ups immediately, cutting the describe-correct-redescribe loop,
+    so users with the object in hand prefer it.'

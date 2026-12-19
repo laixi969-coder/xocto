@@ -85,3 +85,48 @@
     leaks, it could reduce the step of filtering real issues from many style comments, so security-sensitive
     teams or maintainers might choose it; however, public materials provide no false-positive rate, detection
     rate, or adoption evidence to confirm this rationale.'
+- id: req-full-nitpick-2026-12-19
+  project_slug: nitpick
+  level: full
+  reviewed_at: '2026-12-19T01:47:53Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决合并前审查 PR 时漏掉缺陷与安全泄露、又被无关风格意见干扰的问题；任务与痛点具体，交付为合并前的缺陷与泄露标注，属工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-523f456c46583506
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库简介与 45 个星标，属关注度而非采用证据；缺少用户评价、客户案例或持续使用记录，无法判断团队是否已形成采用共识。
+    evidence_ids:
+    - ev-523f456c46583506
+  - gate: model
+    status: insufficient
+    reason: 项目自述免费开源，付费路径未披露；可能由团队自托管或按仓库收费，但这是推断，尚无定价页或采购记录。
+    evidence_ids:
+    - ev-523f456c46583506
+  - gate: truth
+    status: insufficient
+    reason: 承诺零挑刺并发现真实缺陷与安全泄露，但缺少可复现实测、误报率或安全边界说明，交付确定性尚未核验。
+    evidence_ids:
+    - ev-523f456c46583506
+  next_validation: 收集 Nitpick 仓库的 issue、讨论或可复现实测，核验其缺陷与安全泄露检出率及误报率。
+  market: ''
+  job: 开发团队在合并拉取请求前，由维护者或审查者读取 PR 中的代码改动，标出缺陷与安全泄露，并据此决定是否合并。
+  job_en: Before merging a pull request, maintainers or reviewers read the code changes in the PR, flag
+    bugs and security leaks, and decide whether to merge.
+  pain: 公开材料只给出产品自述“捕获真实缺陷与安全泄露、零挑刺”，未提供用户抱怨或案例；从任务结构推断，人工逐行审查耗时且易漏掉缺陷与泄露，而现有审查工具常输出大量无关风格意见，增加筛选负担。
+  pain_en: Public materials only offer the product's own claim of catching real bugs and security leaks
+    with zero nitpicks, with no user complaints or cases; by task-structure inference, manual line-by-line
+    review is slow and misses bugs and leaks, while existing review tools emit many irrelevant style comments
+    that add screening burden.
+  current_alternative: 开发者人工审查 PR，或使用现有代码审查工具与静态分析工具（如通用 linter、SAST）在合并前检查改动。
+  current_alternative_en: Developers manually review PRs, or use existing code review and static analysis
+    tools (generic linters, SAST) to check changes before merge.
+  usage_reason: 推断：相较人工审查和通用静态分析，Nitpick 直接读取 PR 改动并只输出缺陷与安全泄露类意见，省去开发者从大量风格挑刺中筛选真问题的步骤，因此安全敏感团队或维护者会在合并前选择它；公开材料尚无误报率或采用证据。
+  usage_reason_en: 'Inference: compared with manual review and generic static analysis, Nitpick reads
+    PR changes directly and outputs only bug and security-leak comments, removing the step of filtering
+    real issues out of many style nitpicks, so security-sensitive teams or maintainers would choose it
+    before merge; public materials lack false-positive rates or adoption evidence.'

@@ -259,3 +259,52 @@
   usage_reason_en: 'Inference: instead of opening each web console, a resident tray aggregates remaining
     quotas and token curves across tools, removing the page-switching check so developers running several
     assistants can confirm budget at a glance before switching.'
+- id: req-full-vibebar-2026-12-19
+  project_slug: vibebar
+  level: full
+  reviewed_at: '2026-12-19T01:49:18Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多款 AI 编码助手配额分散、任务中途被断的需求；公开说明显示托盘常驻汇总实时配额与离线 token 曲线，零 OAuth 免登录，交付动作明确。痛点刚性属工作流结构推理，尚无用户抱怨或中断频率的量化数据。
+    evidence_ids:
+    - ev-573e2e303da32ae0
+    - ev-cdbd854fb26d3417
+  - gate: consensus
+    status: insufficient
+    reason: 仓库 star 从 74 增至 100 说明开发者社区持续关注，但 star 只属关注度，不能证明目标用户已把它留在日常工作流；缺少 issue、讨论或用户评价说明实际使用场景与留存。
+    evidence_ids:
+    - ev-573e2e303da32ae0
+    - ev-cdbd854fb26d3417
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或收入路径，开源仓库形态下钱可能来自捐赠、赞助或后续商业版，这是判断而非已验证事实；缺少定价页与采购记录。
+    evidence_ids:
+    - ev-573e2e303da32ae0
+  - gate: truth
+    status: insufficient
+    reason: 产品承诺实时配额与离线 token 统计，但公开材料未说明各平台配额数据的获取方式、准确性边界与失败时的降级行为，也缺少可复现的实测或部署文档验证交付是否稳定发生。
+    evidence_ids:
+    - ev-573e2e303da32ae0
+    - ev-944166e1b41679de
+  next_validation: 追踪 VibeBar 仓库的 issue 与 discussion，确认用户报告的实际使用场景、配额数据准确性反馈及是否出现付费或赞助诉求。
+  market: ''
+  job: 同时使用 Claude Code、Codex、Kimi 等多款 AI 编码助手的开发者，在长时间编码会话中需要随时知道每个工具还剩多少配额、已消耗多少 token，以便在切换工具前决定用哪一个继续干活。
+  job_en: Developers running several AI coding assistants (Claude Code, Codex, Kimi, etc.) need to know,
+    during long coding sessions, how much quota each tool has left and how many tokens have been consumed,
+    so they can decide which tool to switch to before continuing work.
+  pain: 多款助手的配额分散在各自平台后台，开发者要逐个登录查看，且常在任务中途才发现某个工具额度耗尽被中断；公开材料只给出产品能力，未提供用户抱怨或中断频率的量化数据，因此痛点强度属工作流结构推理。
+  pain_en: Quotas are scattered across each vendor's own dashboard, so developers must log in to each
+    one separately and often discover mid-task that a tool has run out of quota and been cut off; public
+    materials show only product capability, not user complaints or measured interruption frequency, so
+    pain intensity is a workflow-structure inference.
+  current_alternative: 逐个打开各平台网页后台或命令行查看用量，或凭记忆估算剩余额度，额度耗尽后被动切换工具。
+  current_alternative_en: Opening each vendor's web dashboard or CLI to check usage one by one, or estimating
+    remaining quota from memory and switching tools only after being cut off.
+  usage_reason: 推断：相较逐个登录后台，托盘常驻直接汇总各工具实时配额与离线 token 曲线，省去切换窗口和登录这一步，并让开发者在发起长任务前就能看到哪个工具快跑光，因此同时跑三款以上助手的开发者会在长会话开始前选择它。
+  usage_reason_en: 'Inference: instead of logging into each dashboard, a resident tray aggregates live
+    quotas and offline token curves across tools, removing the window-switching and login step and showing
+    which tool is nearly exhausted before a long task starts, so developers running three or more assistants
+    would pick it before long sessions.'

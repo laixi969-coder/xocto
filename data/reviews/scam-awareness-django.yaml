@@ -40,3 +40,45 @@
   usage_reason_en: 'Inference: compared with fragmented reverse image search, the project embeds reverse
     face search and deepfake detection in one page so users upload a photo and get verification leads,
     reducing tool-switching; dating users worried about scams would try it on suspicious photos.'
+- id: req-full-scam-awareness-django-2026-12-19
+  project_slug: scam-awareness-django
+  level: full
+  reviewed_at: '2026-12-19T01:48:37Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决网络交友中核查对方照片是否盗用、是否深度伪造的需求；公开材料指出诈骗者盗用真人照片，受害者常在转账或投入感情后才发现，现有以图搜图手段零散。
+    evidence_ids:
+    - ev-385249deb882ddac
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星标与分叉，无用户评价或使用案例，无法判断是否形成持续使用。
+    evidence_ids:
+    - ev-385249deb882ddac
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未披露定价或付费路径，可能靠嵌入的第三方检测服务收费，属推断。
+    evidence_ids:
+    - ev-385249deb882ddac
+  - gate: truth
+    status: insufficient
+    reason: 页面未说明检测准确率、误报处理与人工复核边界，交付确定性未核验。
+    evidence_ids:
+    - ev-385249deb882ddac
+  next_validation: 收集该仓库的 README、部署文档或 issue 讨论，确认是否存在可用界面、检测准确率说明与人工复核边界。
+  market: ''
+  job: 在网络交友中收到对方发来的照片后，普通用户希望核查照片是否盗用真人或经过深度伪造，以判断是否可能遭遇恋爱诈骗。
+  job_en: After receiving photos from an online dating contact, everyday users want to check whether the
+    photos are stolen from real people or deepfaked, to assess romance-scam risk.
+  pain: 公开材料指出诈骗者会盗用真人照片；受害者往往在转账或投入感情后才发现，缺少低成本、可自行操作的核查手段。
+  pain_en: Public materials state that scammers borrow real people's photos; victims often discover this
+    only after transferring money or investing emotion, lacking a low-cost check they can run themselves.
+  current_alternative: 靠肉眼观察、通用搜索引擎以图搜图或向朋友求助，步骤零散且难以判断深度伪造。
+  current_alternative_en: Relying on visual inspection, generic reverse image search, or asking friends,
+    which is fragmented and poor at spotting deepfakes.
+  usage_reason: 推断：相较零散的以图搜图，该项目把反向人脸搜索与深度伪造检测组件嵌入同一页面，用户上传照片即可得到核查线索，减少在多个工具间切换的负担，因此担心受骗的交友者会在收到可疑照片时尝试。
+  usage_reason_en: 'Inference: compared with fragmented reverse image search, the project embeds reverse
+    face search and deepfake detection in one page so users upload a photo and get verification leads,
+    reducing tool-switching; dating users worried about scams would try it on suspicious photos.'

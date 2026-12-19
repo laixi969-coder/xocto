@@ -83,21 +83,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-18</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-19</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Mature terminal clients such as mutt and neomutt, or webmail and SSH port forwarding to reach a desktop client.</dd></div>
+      <div><dt>What it replaces</dt><dd>Public materials mention no existing alternative; by inference from common terminal email practice it might be mutt, neomutt or webmail, but this is unsupported by evidence.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Useful problem, weak urgency</strong>
         <p>Trend: email clients are moving into terminals and remote dev environments as workflow tools adapt to headless settings. Entry: target ops and remote-dev teams with scriptable in-terminal mail handling rather than a generic desktop client.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: compared with older terminal clients such as mutt, mattermail brings a desktop client&#39;s interface and features into the terminal, removing a tool-switching step in remote environments, so developers who work on servers may choose it; however, the only public material is a one-line porting note with no interface, protocol support or user feedback to support that choice.</dd></div>
+      <div><dt>Reason to use it</dt><dd>No basis to explain why users would choose it: the available evidence points to a Mattermost email integration service and a native iOS/Mac mail app, neither a terminal client, so the product identity and delivered action are unconfirmed.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>Developers working in headless remote servers or SSH sessions need to send, receive and organize email for daily communication without leaving the terminal.</p>
-      <p>Headless remote environments cannot run desktop mail clients, so developers must switch to webmail or SSH port forwarding, interrupting their terminal workflow whenever they handle email.</p>
+      <p>Developers handling email in remote server or terminal environments use the mattermail terminal client to send, receive and organize mail for daily communication.</p>
+      <p>No public evidence of user pain: neither the repository nor the sites describe concrete difficulties in terminal email workflows, and there are no user reports or usage records.</p>
       <strong>Worth dissecting</strong>
     </details>
 
@@ -105,7 +105,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>Developers handling email in remote server or terminal environments open the mattermail terminal client to send, receive and organize mail; the material does not say what AI receives or does, so the concrete workflow and delivery still need verification.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with older terminal clients such as mutt, mattermail brings a desktop client&#39;s interface and features into the terminal, removing a tool-switching step in remote environments, so developers who work on servers may choose it; however, the only public material is a one-line porting note with no interface, protocol support or user feedback to support that choice.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>No basis to explain why users would choose it: the available evidence points to a Mattermost email integration service and a native iOS/Mac mail app, neither a terminal client, so the product identity and delivered action are unconfirmed.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -158,7 +158,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-18</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-19</p>
       </div>
     </div>
   </section>
@@ -184,6 +184,21 @@ Public information is limited; this view will update as more evidence appears.  
       </div>
     </div>
     <ul class="rows desk-list">
+      <li><a href="https://mattermail.app/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">Matter Mail · Mac, iPhone and iPad mail for what matters</span>
+        <span class="row-desc">User pain · A native mail app for Mac, iPhone and iPad. Keep ongoing emails in Matters until they&#39;re done, swipe through your inbox card by card, and join early access.</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://github.com/rodcorsi/mattermail" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">GitHub - rodcorsi/mattermail: Email Integration for Mattermost</span>
+        <span class="row-desc">User pain · MatterMail MatterMail is an integration service for Mattermost, MatterMail listen an email box and publish all received emails in channels or users in Mattermost.</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://www.mattermail.com/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">www.mattermail.com</span>
+        <span class="row-desc">User pain · We would like to show you a description here but the site won’t allow us.</span>
+        <span class="row-tail"></span>
+      </div></a></li>
       <li><a href="https://mattermail.app/terminal" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">mattermail</span>
         <span class="row-desc">Adoption signal · We ported our full desktop email client to terminal, because why not?</span>
@@ -227,7 +242,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Productivity">
-        608 in AI + Productivity →
+        633 in AI + Productivity →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +334,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4031 cases · 178 business reads</span>
+    <span>4134 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-19</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

@@ -254,3 +254,48 @@
     from a time-and-place query, users skip scrubbing each camera''s timeline and visually screening segments,
     so privacy-conscious UniFi Protect users needing fast lookups might choose it; but no public user
     feedback or case supports this motive.'
+- id: req-full-keystone-2026-12-19
+  project_slug: keystone
+  level: full
+  reviewed_at: '2026-12-19T01:47:16Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 候选摘要描述了自然语言回查录像的任务，但所引证据全部指向同名税务机构、滑雪场和州登录门户，与 UniFi Protect 产品无关，无法确认痛点、旧替代或不采用的后果。
+    evidence_ids:
+    - ev-1313e3d37074737a
+    - ev-db2ecc1d838cc088
+    - ev-98ef1def70681549
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该项目的官方仓库或发布页（README、issue、discussion），核验其与 UniFi Protect 的实际集成方式、第三方摄像头兼容范围及本地模型延迟的公开说明。
+  market: ''
+  job: 家庭摄像头用户或小型办公安防部署者在需要回查某时段录像时，用自然语言描述事件（如“下午三点有人经过后院”），从 UniFi Protect 录像中定位匹配片段并获取文字描述。
+  job_en: Home camera owners or small-office security deployers who need to review footage from a specific
+    period describe an event in plain language (e.g., 'someone passed the backyard at 3pm') to locate
+    matching clips in UniFi Protect recordings and get text descriptions.
+  pain: 公开材料未提供用户痛点证据；仅从产品说明可推断，人工拖动时间轴逐段回看录像、或依赖固定规则告警筛选，在查找特定事件时负担较重，但发生频率与不采用的后果均无公开事实支撑。
+  pain_en: Public materials provide no user pain evidence; only from the product description can one infer
+    that manually scrubbing timelines or relying on rule-based alerts is burdensome when locating a specific
+    event, but frequency and consequences of not solving it lack public factual support.
+  current_alternative: 公开材料未说明用户当前如何完成录像回查；可推断的旧做法是 UniFi Protect 自带的时间轴回放、移动侦测告警和人工逐段查看。
+  current_alternative_en: Public materials do not describe how users currently review footage; the inferable
+    old approach is UniFi Protect's built-in timeline playback, motion alerts, and manual clip-by-clip
+    review.
+  usage_reason: 推断：若本地模型能按自然语言直接返回匹配片段与文字描述，用户可跳过逐段拖动时间轴和人工辨认的步骤，且无需上传云端；但第三方摄像头兼容范围与多路并发延迟未公开，尚不能确认其实际优于现有回放方式。
+  usage_reason_en: 'Inference: if local models can return matching clips and text descriptions directly
+    from natural-language queries, users skip scrubbing timelines and manual identification without uploading
+    to the cloud; however, third-party camera compatibility and multi-stream latency are undisclosed,
+    so superiority over existing playback is unconfirmed.'

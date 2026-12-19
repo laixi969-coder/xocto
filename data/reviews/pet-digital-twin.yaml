@@ -207,3 +207,44 @@
   usage_reason: 推断：相较静态照片或通用桌面宠物，栖野用真实照片生成像素形象并让其在桌面自主活动，可能让用户获得更贴近自家宠物的陪伴感；但公开材料没有用户反馈或案例说明这一差异足以促成选择。
   usage_reason_en: 'The task is: pet owners Public materials do not yet explain why users choose this
     product over their existing approach.'
+- id: req-full-pet-digital-twin-2026-12-19
+  project_slug: pet-digital-twin
+  level: full
+  reviewed_at: '2026-12-19T01:48:16Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它解决的需求是把真实猫狗照片变成桌面像素动画形象并观察其自主活动，但公开材料只有产品说明与仓库星标，没有用户痛点、使用反馈或旧流程证据；该任务属于可选娱乐，缺少刚性痛点与不采用代价，结构上更像自嗨拼凑。
+    evidence_ids:
+    - ev-281c7cbdaf3981c4
+    - ev-ee761b2a71a6e88d
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该 公开代码仓库 仓库的 README、issue 与 discussion，确认是否有宠物主人报告实际使用场景、替代的旧做法及生成效果反馈。
+  market: ''
+  job: 宠物主人在 Windows 桌面工作时，把自家猫狗的真实照片上传，生成像素动画形象并观察其自主活动，以陪伴或展示宠物。
+  job_en: Pet owners on Windows upload real photos of their cats or dogs to generate pixel-animated avatars
+    and watch them live autonomously on the desktop, for companionship or display.
+  pain: 公开材料只说明产品能生成像素动画和桌面自主活动，未给出用户痛点：没有用户反馈、案例或旧流程描述说明宠物主人为何需要把真实宠物变成桌面像素形象，也未说明不采用会损失什么。
+  pain_en: Public materials only describe pixel animation and autonomous desktop activity; no user feedback,
+    case, or old-workflow description shows why pet owners need their real pet turned into a desktop pixel
+    avatar or what they lose by not adopting it.
+  current_alternative: 公开材料未说明现有替代方式；从常见做法推断，用户可用宠物照片作壁纸、使用现成桌面宠物或像素头像工具，但材料未证实这些替代与栖野的差异。
+  current_alternative_en: Public materials do not yet show how users complete this job today or what they
+    replace.
+  usage_reason: 推断：用户可能因想看到自家宠物以像素形象在桌面活动而试用；但公开材料未说明相较壁纸或现成桌面宠物，产品通过哪一步减少负担或改善可核对结果，因此选择理由不成立。
+  usage_reason_en: 'Inference: users might try it to see their own pet as a pixel avatar moving on the
+    desktop; however, public materials do not explain which step it reduces or which checkable result
+    it improves versus wallpaper or existing desktop pets, so the choice rationale is not established.'

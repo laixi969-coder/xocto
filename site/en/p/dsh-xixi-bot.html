@@ -82,38 +82,38 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-18</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-19</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Users may trigger scripts with system schedulers or cron and then log into a cloud desktop through an SSH client to perform follow-up actions.</dd></div>
+      <div><dt>What it replaces</dt><dd>Users trigger scripts with cron or system schedulers and then log into cloud hosts manually through an SSH client, keeping context in notes or hard-coded scripts.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
-      <div><dt>xOcto&#39;s call</dt><dd><strong>Useful problem, weak urgency</strong>
+      <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>The trend is for personal assistants to connect memory, scheduled tasks, and remote desktops into continuous workflows; an entry could serve independent developers needing scheduled server or cloud tasks, selling task-based managed execution rather than a generic chat assistant.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: the assistant chains scheduled triggers, memory, and remote-desktop actions, which could reduce manual login and repeated execution, but the material gives no specific task outcome or user feedback, and existing tools can cover these capabilities separately, so the reason to choose it is weak.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: compared with cron plus manual SSH, Xixi chains scheduled triggers, memory, and SSH cloud-desktop actions into one call, removing the manual login and context re-entry step, so individual developers needing unattended remote operations would choose it when setting recurring tasks; no user feedback supports this yet.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>Individual users schedule tasks in DeepSeek Harness and have an assistant handle follow-up work through subagents, memory, and an SSH cloud desktop.</p>
-      <p>Public material only lists subagents, memory, scheduled tasks, and an SSH cloud desktop without identifying which specific task users found blocked or repetitive; by structural inference, scheduled triggers and remote-desktop actions can be handled separately by existing tools, so no rigid pain requiring the combination is shown.</p>
-      <strong>Worth dissecting</strong>
+      <p>An individual developer schedules tasks in DeepSeek Harness and has the assistant, on a schedule, invoke subagents, recall memory, and log into a remote machine via an SSH cloud desktop to run checks, scripts, or follow-up work unattended.</p>
+      <p>Public material lists only subagents, memory, scheduled tasks, and an SSH cloud desktop, with no user complaints or cases; inferred from workflow structure, the pain is that scheduled remote operations require a person to stay at a terminal, log in manually, re-enter context, and lose state across sessions.</p>
+      <strong>Worth trying</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>Individual users use Xixi when scheduling tasks in DeepSeek Harness; the assistant can use subagents, memory, and an SSH cloud desktop to handle follow-up work, while specific inputs, actions, and final deliverables still need verification.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: the assistant chains scheduled triggers, memory, and remote-desktop actions, which could reduce manual login and repeated execution, but the material gives no specific task outcome or user feedback, and existing tools can cover these capabilities separately, so the reason to choose it is weak.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with cron plus manual SSH, Xixi chains scheduled triggers, memory, and SSH cloud-desktop actions into one call, removing the manual login and context re-entry step, so individual developers needing unattended remote operations would choose it when setting recurring tasks; no user feedback supports this yet.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">Value</span>
-            <strong>Challenged</strong>
+            <strong>Supported</strong>
           </div>
-          <p>The product claims to help users complete: “Individual users use Xixi when scheduling tasks in DeepSeek Harness; the assistant can use subagents”. User evidence has not yet verified pain intensity or the cost of doing without it.</p>
+          <p>The assessment is recorded; an English explanation is pending.</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -121,6 +121,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://github.com/UltimateJob/dsh-xixi-bot" target="_blank" rel="noopener">dsh-xixi-bot · 2026-12-17 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-18</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-19</p>
       </div>
     </div>
   </section>
@@ -226,7 +229,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=General%20assistants">
-        190 in General assistants →
+        191 in General assistants →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +321,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4031 cases · 178 business reads</span>
+    <span>4134 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-19</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

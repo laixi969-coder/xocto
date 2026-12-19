@@ -82,21 +82,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-18</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-19</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Public materials do not state current practice; the structurally inferable alternative is team-maintained CI configs, scripts and internal templates, or existing CI/CD platforms&#39; declarative configuration.</dd></div>
+      <div><dt>What it replaces</dt><dd>Public materials do not state current practice; the structurally inferred alternatives are per-team CI configs (public code repository Actions, Jenkinsfile), internal platform templates, or Terraform-style declarative tools, with constraints held by docs and manual review.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>Trend: AI coding-agent orchestration is moving from imperative scripts to vendor-neutral declarative specs; the &#39;software factory&#39; is emerging as a standalone abstraction layer. Entry: target mid-to-large engineering teams needing cross-language automated builds, charge per declared deliverable rather than per seat.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: compared with scattered team-maintained scripts and configs, the spec extracts artifact specs and constraints into a composable declarative layer so one description can be reused by an execution engine to produce traceable build results, reducing per-team rewriting and config alignment; platform engineers seeking unified multi-language pipelines would choose it for this reason.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: versus hand-written per-team pipeline configs, the spec lifts artifact specs and constraints into a composable declarative layer so one description is reused across languages and built/verified uniformly by an execution engine, cutting the repeated authoring and review of config per language and per compliance rule; platform teams governing multi-language pipelines would therefore pick it when creating or consolidating pipelines.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>A platform engineer or CI/CD architect, when a team must maintain multi-language, multi-constraint automated build pipelines, opens the spec to declaratively describe artifact specs and constraints, hands them to an execution engine for build and verification, and obtains traceable build artifacts.</p>
-      <p>Public materials only state the spec&#39;s positioning and record no user complaints; by workflow-structure inference, multi-language pipelines are typically maintained as scattered team-written scripts and configs, so specs and constraints are hard to express uniformly and trace, causing duplicated work and inconsistency on change.</p>
+      <p>A platform engineer or CI/CD architect, when a team must produce multi-language build pipelines under multiple compliance and security constraints, opens the spec to declaratively describe artifact specs and constraints, lets an execution engine build and verify, and ends with traceable build artifacts.</p>
+      <p>Public materials only state the spec&#39;s positioning (a declarative, composable description of software factories) with no user complaints or cases; by workflow inference, the pain is that multi-language, multi-constraint pipelines are hand-assembled from per-team YAML and scripts, so constraints scatter and are hard to reuse or audit, and each new language or compliance rule forces rework.</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -104,7 +104,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>A platform engineer who needs a multi-language, multi-constraint automated build pipeline opens this spec; it decomposes the software factory into composable declarative layers. The engineer declares deliverable specs and constraints; an execution engine performs the build and verification, producing traceable artifacts. Execution engines and deployment specifics remain unverified.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with scattered team-maintained scripts and configs, the spec extracts artifact specs and constraints into a composable declarative layer so one description can be reused by an execution engine to produce traceable build results, reducing per-team rewriting and config alignment; platform engineers seeking unified multi-language pipelines would choose it for this reason.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: versus hand-written per-team pipeline configs, the spec lifts artifact specs and constraints into a composable declarative layer so one description is reused across languages and built/verified uniformly by an execution engine, cutting the repeated authoring and review of config per language and per compliance rule; platform teams governing multi-language pipelines would therefore pick it when creating or consolidating pipelines.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -114,6 +114,9 @@
             <strong>Supported</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://github.com/warpdotdev/open-factory-spec" target="_blank" rel="noopener">open-factory-spec · 2026-12-10 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -121,6 +124,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://github.com/warpdotdev/open-factory-spec" target="_blank" rel="noopener">open-factory-spec · 2026-12-10 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -157,7 +163,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-18</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-19</p>
       </div>
     </div>
   </section>
@@ -226,7 +232,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1188 in AI + Dev →
+        1222 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +324,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4031 cases · 178 business reads</span>
+    <span>4134 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-19</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

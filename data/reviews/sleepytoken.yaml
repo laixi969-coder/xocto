@@ -249,3 +249,46 @@
     and batch-generates skeletons, saving the step of manually selecting and prompting each idea; but
     output quality and runnability are unverified, and ''spending leftover quota'' is not a checkable
     outcome improvement, so the reason to choose it is weak.'
+- id: req-full-sleepytoken-2026-12-19
+  project_slug: sleepytoken
+  level: full
+  reviewed_at: '2026-12-19T01:48:47Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它解决的是“月末配额将作废”与“笔记想法未落地”两个需求，但公开材料只给出产品说明，未显示用户因配额作废产生实际损失或已采取补救行为；配额属沉没成本，不采用并无刚性代价，属可做可不做。
+    evidence_ids:
+    - ev-7ac00d1251bbfe8d
+    - ev-a583860c65bf4d1d
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 sleepytoken 仓库的 issue 与 discussion，查看是否有用户报告夜间生成产物的实际可用率、审查负担与重复使用情况。
+  market: ''
+  job: 持有 Claude、Copilot 等 AI 订阅的开发者或独立创作者，在月末配额即将作废的夜间，让工具读取本地笔记与历史会话数据库，自动挑选想法、写计划并生成项目骨架，醒来后审查继续开发。
+  job_en: A developer or indie creator with a Claude/Copilot subscription whose monthly quota is about
+    to expire lets a CLI read local notes and session databases overnight, pick ideas, write plans and
+    generate project skeletons to review in the morning.
+  pain: 公开材料只说明配额会过期作废，未给出用户因此产生的具体损失、频率或已采取的补救行为；笔记里想法堆积是常见状态，但公开证据未显示它构成刚性痛点。
+  pain_en: Public materials only state that quota expires unused; they show no concrete loss, frequency,
+    or existing user remedy. Idea backlog in notes is common, but no public evidence shows it is a rigid
+    pain.
+  current_alternative: 用户目前可自行在白天用同一订阅驱动 Claude Code、Copilot 等代理按需生成代码，或直接放弃未用配额；公开材料未显示存在必须夜间批量生成的旧流程。
+  current_alternative_en: Users can already drive Claude Code or Copilot agents on demand during the day
+    with the same subscription, or simply let quota lapse; public materials show no existing workflow
+    that requires overnight batch generation.
+  usage_reason: 推断：唯一可核对的差异是把生成挪到夜间以消耗将作废的配额，但配额本身是沉没成本，用户并未因此少做一步工作，反而多出审查与筛选生成产物的负担，故难以说明为何选择它。
+  usage_reason_en: 'Inference: the only checkable difference is shifting generation to night to burn expiring
+    quota, but that quota is a sunk cost; users save no step and instead add review and triage burden,
+    so the reason to choose it is weak.'

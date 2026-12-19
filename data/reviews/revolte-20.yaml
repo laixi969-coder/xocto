@@ -41,3 +41,50 @@
     an always-on agent continuously produces pending changes and concentrates approval at the pre-release
     step, cutting scheduling and per-item triggering burden, so teams needing steady delivery cadence
     would try it.'
+- id: req-full-revolte-20-2026-12-19
+  project_slug: revolte-20
+  level: full
+  reviewed_at: '2026-12-19T01:48:27Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决持续交付中例行变更产出与发布把关的需求，痛点是人工排期与逐项审查负担重；官方页说明规划、测试、安全修复与升级以受治理工作流运行并由团队审批，旧流程可还原，属工作流结构推理。
+    evidence_ids:
+    - ev-eedbca9520fbf4af
+    - ev-5636514a7c8c3520
+  - gate: consensus
+    status: insufficient
+    reason: 仅有官网一句话产品描述，无采用数据、用户反馈或客户案例；同名的动漫维基与服装站证据与该项目无关，不能作为场景接受度依据。
+    evidence_ids:
+    - ev-eedbca9520fbf4af
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与计费方式，买方可能是工程团队或研发负责人，属推断而非已验证事实；官网仅描述工作流能力。
+    evidence_ids:
+    - ev-5636514a7c8c3520
+  - gate: truth
+    status: insufficient
+    reason: 未说明代理产出质量、审批边界、回滚与安全治理细节，承诺能否确定性交付无法核对；官网只称团队审批每个结果。
+    evidence_ids:
+    - ev-540f7e7d2ce885a9
+  next_validation: 追踪 revolte.ai 官网定价页与发布说明/文档，核对计费方式、审批流程与代理产出的交付边界。
+  market: ''
+  job: 开发团队在持续交付软件时，让常驻代理持续产出待发布变更（规划、测试、安全修复与升级），由团队在发布前统一审批后上线。
+  job_en: Development teams continuously shipping software have an always-on agent produce pending changes
+    (planning, testing, security fixes, upgrades) that the team approves before release.
+  pain: 公开材料只说明产品把规划、测试、安全修复与升级做成受治理的 AI 工作流，未直接陈述用户痛点；结构推理：持续交付中这些例行工作依赖人工排期与逐项触发，审批负担集中在发布前，不做的后果是交付节奏被拖慢或把关失守。
+  pain_en: 'Public material only states the product runs planning, testing, security fixes and upgrades
+    as governed AI workflows, without stating user pain; structural inference: in continuous delivery
+    these routine tasks rely on manual scheduling and per-item triggering, concentrating approval burden
+    before release, and skipping them means slower cadence or failed gating.'
+  current_alternative: 团队通常用人工排期加代码评审，或逐次调用通用编码助手生成变更再由人合并；公开材料未给出与这些旧做法的对比数据。
+  current_alternative_en: Teams typically use manual scheduling plus code review, or invoke a general
+    coding assistant per change and merge manually; public material gives no comparison data against these
+    practices.
+  usage_reason: 推断：相较人工排期与逐次触发编码助手，它把规划、测试、安全修复与升级作为常驻受治理工作流持续产出待发布变更，并把人工审批集中到发布前一步，减少逐项触发与分散把关的负担，因此需要稳定交付节奏的团队会尝试。
+  usage_reason_en: 'Inference: compared with manual scheduling and per-change assistant invocation, it
+    runs planning, testing, security fixes and upgrades as always-on governed workflows producing pending
+    changes, concentrating human approval at the pre-release step and cutting per-item triggering and
+    scattered gating burden, so teams needing steady delivery cadence would try it.'

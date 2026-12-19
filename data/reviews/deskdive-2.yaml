@@ -138,3 +138,58 @@
   usage_reason_en: 'Inference: DeskDive captures screen content in under 6 ms and passes it directly to
     a chosen model or MCP tool, reducing screenshot, copy and application-switching steps; technical support
     staff or knowledge workers who frequently handle screen context would therefore choose it.'
+- id: req-full-deskdive-2-2026-12-19
+  project_slug: deskdive-2
+  level: full
+  reviewed_at: '2026-12-19T01:46:02Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决屏幕信息交给 AI 前需手工截图、复制和切换工具的问题，公开材料显示 OpenAI Skydive 受 macOS 与订阅限制，DeskDive 以快速捕获连接多模型和 MCP
+      工具，结构上成立。
+    evidence_ids:
+    - ev-0240ffeab3fce57a
+    - ev-d2f083667e0d43d4
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有产品说明和下载页，没有用户评价、客户案例或持续使用证据，无法确认具体工作流共识；仓库关注度不能替代采用证据。
+    evidence_ids:
+    - ev-80d92e2a8be39f24
+    - ev-8d2e17cd24588616
+  - gate: model
+    status: insufficient
+    reason: 材料未披露定价、付费方或收入路径；开源工具的关注度不能证明商业付费，谁付钱仍是判断而非已验证事实。
+    evidence_ids:
+    - ev-582aa681b71bc7bd
+    - ev-87fb24d2c6202393
+  - gate: truth
+    status: insufficient
+    reason: 捕获延迟和模型接入有明确说明，但屏幕隐私、输出质量、人工确认和跨平台交付边界仍待核验，公开材料未给出可核对的交付结果。
+    evidence_ids:
+    - ev-4a4ce82e39a1729d
+    - ev-b512585fafcc8e87
+  next_validation: 收集 DeskDive 官方文档中的隐私处理、模型输出格式和人工确认流程。
+  market: ''
+  job: 桌面用户在处理屏幕上的文档、网页或应用界面时，用 DeskDive 捕获画面并交给所选模型或 MCP 工具，完成信息提取、解释或操作辅助；技术支持或知识工作者在排查软件界面问题时，处理屏幕截图与上下文，借助模型生成说明或下一步操作建议。
+  job_en: Desktop users handling documents, web pages or application interfaces on screen use DeskDive
+    to capture the view and pass it to a chosen model or MCP tool for extraction, explanation or operation
+    assistance; technical support staff or knowledge workers troubleshooting software interface issues
+    process screenshots and context with a model to generate explanations or next-step suggestions.
+  pain: 公开材料显示 OpenAI Skydive 需要 macOS ChatGPT 桌面应用和 ChatGPT Pro 或 Business Premium 订阅，且仅限 macOS；用户若在
+    Linux 或 Windows 上处理屏幕内容，或希望使用自有 API key、本地模型，就必须手工截图、复制粘贴并切换工具，跨应用上下文容易丢失。
+  pain_en: Public materials show OpenAI Skydive requires the macOS ChatGPT desktop app and a ChatGPT Pro
+    or Business Premium subscription and is macOS-only; users on Linux or Windows, or those wanting their
+    own API key or local model, must manually screenshot, copy-paste and switch tools, losing context
+    across applications.
+  current_alternative: 用户通常用系统截图、复制粘贴或浏览器扩展把屏幕内容送入聊天工具，再手工整理模型输出；在 macOS 上也可使用 OpenAI Skydive，但受平台和订阅限制。
+  current_alternative_en: Users typically use system screenshots, copy-paste or browser extensions to
+    send screen content to chat tools and then manually organize model output; on macOS they may also
+    use OpenAI Skydive, subject to platform and subscription limits.
+  usage_reason: 推断：DeskDive 以低于 6 毫秒的捕获把屏幕内容直接交给所选模型或 stdio MCP 工具，减少截图、复制和切换应用的步骤；需要频繁处理屏幕上下文、使用 Linux/Windows
+    或希望自选模型与本地安全控制的用户会因此选择它。
+  usage_reason_en: 'Inference: DeskDive captures screen content in under 6 ms and passes it directly to
+    a chosen model or stdio MCP tool, reducing screenshot, copy and application-switching steps; users
+    who frequently handle screen context, run Linux/Windows, or want model choice and local safety controls
+    would therefore choose it.'

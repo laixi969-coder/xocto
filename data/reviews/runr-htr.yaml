@@ -38,3 +38,43 @@
   usage_reason: 推断：若 RunR-HTR 能针对卢恩文手稿给出可用转写，可减少人工逐字录入这一步，适合需要批量数字化手稿的档案馆和研究者。
   usage_reason_en: 'Inference: if RunR-HTR produces usable transcriptions for Runic manuscripts, it removes
     manual character entry, suiting archives and researchers digitizing manuscripts at scale.'
+- id: req-full-runr-htr-2026-12-19
+  project_slug: runr-htr
+  level: full
+  reviewed_at: '2026-12-19T01:48:31Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决中世纪卢恩文手稿转写的需求，痛点在于人工逐字转写耗时且需专门知识；这是基于任务结构的推理，准确率仍待核验。
+    evidence_ids:
+    - ev-edc58272d37c53e6
+  - gate: consensus
+    status: insufficient
+    reason: 仅有演示页和少量关注，缺少研究者反馈或采用案例，无法判断场景共识。
+    evidence_ids:
+    - ev-edc58272d37c53e6
+  - gate: model
+    status: insufficient
+    reason: 未披露定价或买方，开源演示的付费路径不明；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-edc58272d37c53e6
+  - gate: truth
+    status: insufficient
+    reason: 未说明识别准确率、支持的手稿范围和人工校对边界，交付确定性无法核验。
+    evidence_ids:
+    - ev-edc58272d37c53e6
+  next_validation: 收集 RunR-HTR 演示页或仓库中的模型说明与评测结果，核验其识别准确率、支持的手稿范围和输出格式。
+  market: ''
+  job: 档案或历史研究人员处理中世纪卢恩文手稿扫描件时，需要将其转写为可检索、可引用的文本。
+  job_en: Archivists or historical researchers handling scans of medieval Runic manuscripts need to transcribe
+    them into searchable, citable text.
+  pain: 卢恩文手稿依赖人工逐字转写，耗时且需要专门知识；这是基于任务结构的推断。
+  pain_en: Runic manuscripts require manual character-by-character transcription, which is time-consuming
+    and needs specialist knowledge; this is inferred from the task structure.
+  current_alternative: 人工转写，或使用通用 OCR 工具后人工校对。
+  current_alternative_en: Manual transcription, or general OCR tools followed by manual correction.
+  usage_reason: 推断：若 RunR-HTR 能针对卢恩文手稿给出可用转写，可减少人工逐字录入这一步，适合需要批量数字化手稿的档案馆和研究者。
+  usage_reason_en: 'Inference: if RunR-HTR produces usable transcriptions for Runic manuscripts, it removes
+    manual character entry, suiting archives and researchers digitizing manuscripts at scale.'

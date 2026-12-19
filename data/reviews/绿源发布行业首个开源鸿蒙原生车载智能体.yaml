@@ -39,3 +39,50 @@
   usage_reason_en: 'Inference: the in-vehicle agent puts voice interaction directly into the vehicle,
     reducing the need to pull out a phone or stop while riding, which suits riders who need information
     on the move.'
+- id: req-full-绿源发布行业首个开源鸿蒙原生车载智能体-2026-12-19
+  project_slug: 绿源发布行业首个开源鸿蒙原生车载智能体
+  level: full
+  reviewed_at: '2026-12-19T01:49:36Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决骑行中不便操作手机、需语音完成交互与车辆操作的需求；公开材料仅证实发布事实，痛点与交付闭环属工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-a473c7523e05c96d
+  - gate: consensus
+    status: insufficient
+    reason: 仅有汽车之家一则发布报道，缺少骑行者采用、评价或持续使用证据；检索查询未返回相关行业资料，关注度不能替代采用证据。
+    evidence_ids:
+    - ev-a473c7523e05c96d
+    - ev-497c1324865920e6
+  - gate: model
+    status: insufficient
+    reason: 未披露该智能体随车销售、单独订阅还是由绿源承担成本，付费路径不明；按整车厂商配套推断为 to B 整车增值，属判断而非已验证事实。
+    evidence_ids:
+    - ev-a473c7523e05c96d
+  - gate: truth
+    status: insufficient
+    reason: 发布稿未说明智能体可完成哪些具体任务、搭载哪些车型、是否开放第三方，交付确定性无法核对；开源鸿蒙原生仅说明技术栈。
+    evidence_ids:
+    - ev-a473c7523e05c96d
+  next_validation: 追踪绿源官网或官方发布稿中的该车载智能体产品页，核对具体功能清单、搭载车型与开放方式。
+  market: ''
+  job: 两轮电动车骑行者在骑行途中（双手握把、不便看屏）需要处理导航、车辆状态查询与车辆控制等事项，希望不掏手机、不停车就完成语音交互与车辆相关操作。
+  job_en: Two-wheeled electric vehicle riders, mid-ride with both hands on the handlebars, need to handle
+    navigation, vehicle status checks and vehicle controls without pulling out a phone or stopping, completing
+    voice interaction and vehicle operations hands-free.
+  pain: 公开材料仅确认绿源发布了开源鸿蒙原生车载智能体这一事实，未披露具体痛点；从骑行任务结构推断，骑行中操作手机需停车或单手扶把，存在安全与操作负担，车辆状态与导航信息分散在手机与车体之间。
+  pain_en: Public material confirms only that Luyuan launched an OpenHarmony-native in-vehicle agent and
+    states no pain point; inferred from the riding task structure, operating a phone mid-ride requires
+    stopping or one-handed riding, creating safety and effort costs, while vehicle status and navigation
+    are split between phone and vehicle.
+  current_alternative: 停车后操作手机、使用手机支架上的通用语音助手，或依赖车辆原有仪表与按键完成有限操作。
+  current_alternative_en: Stopping to use the phone, using a general voice assistant on a phone mount,
+    or relying on the vehicle's existing dashboard and buttons for limited operations.
+  usage_reason: 推断：相较手机支架加通用语音助手，车载智能体把语音入口直接嵌入车辆，使骑行者无需掏手机、无需停车即可发起交互并触达车辆状态与控制，减少骑行中腾手操作这一步负担；适合通勤途中需要边骑边获取信息或调整车辆设置的骑行者。
+  usage_reason_en: 'Inference: compared with a phone mount plus a general voice assistant, an in-vehicle
+    agent embeds the voice entry point in the vehicle itself, so riders can initiate interaction and reach
+    vehicle status and controls without pulling out a phone or stopping, removing the hands-off-the-bars
+    step; suited to commuters who need information or vehicle adjustments while riding.'

@@ -39,3 +39,46 @@
   usage_reason: 缺少功能、输入输出和替代对象，无法解释用户为何会选择它；星标和分叉只反映关注度，不能作为使用理由。
   usage_reason_en: Without features, inputs and outputs, or the replaced alternative, there is no basis
     to explain why users would choose it; stars and forks reflect attention only, not usage reasons.
+- id: req-full-rattle-2026-12-19
+  project_slug: rattle
+  level: full
+  reviewed_at: '2026-12-19T01:48:22Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它解决什么需求、什么痛点均未披露，现有证据为词典释义、R 语言 GUI 与诗歌刊物等同名对象，无法还原任务与旧流程，价值关证据不足。
+    evidence_ids:
+    - ev-624b112c52886d59
+    - ev-ed1698c786469a14
+    - ev-80324ff5fff71f0a
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 rattle 仓库的 README、发布说明或文档页，确认其输入、动作、交付物及替代的旧工作流。
+  market: ''
+  job: 候选材料未说明 rattle 面向谁、在什么工作节点处理什么材料、要完成什么任务；现有证据只指向词典释义、R 语言数据科学 GUI 与诗歌刊物等同名对象，无法还原具体使用场景。
+  job_en: The candidate material does not state who rattle serves, at what work step it handles what material,
+    or what task it completes; the available evidence only points to a dictionary entry, an R data-science
+    GUI and a poetry journal sharing the name, so no concrete use case can be reconstructed.
+  pain: 材料未披露 rattle 解决的具体痛点，也未说明不采用会失去什么；星标与分叉只反映关注度，不能说明痛点强度。
+  pain_en: The material discloses neither the specific pain rattle addresses nor what is lost without
+    it; stars and forks reflect attention only and cannot indicate pain intensity.
+  current_alternative: 材料未说明 rattle 替代的旧工具、旧流程或人工做法；同名对象（Rattle GUI、Rattle Poetry）与该项目的关系未获证实。
+  current_alternative_en: The material does not identify the old tool, workflow or manual practice rattle
+    replaces; the relationship of the same-named objects (Rattle GUI, Rattle Poetry) to this project is
+    unconfirmed.
+  usage_reason: 缺少功能、输入输出与替代对象，无法解释用户为何会选择它；仓库星标与分叉只反映开发者关注，不能作为使用理由。
+  usage_reason_en: Without features, inputs and outputs, or the replaced alternative, there is no basis
+    to explain why users would choose it; repository stars and forks reflect developer attention only,
+    not usage reasons.

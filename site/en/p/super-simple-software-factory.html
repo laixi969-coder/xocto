@@ -82,38 +82,41 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-18</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-19</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Public materials do not show how developers do this today: possibly manual sequential prompting, one-off scripts, CI, or generic orchestration tools, but no evidence confirms the actual alternative.</dd></div>
+      <div><dt>What it replaces</dt><dd>Public material does not describe the prior practice directly; the structurally inferred alternative is prompting the coding agent step by step in a session, hand-chaining render scripts, or writing steps into one-off prompts and ad-hoc scripts that must be re-aligned each time.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
-      <div><dt>xOcto&#39;s call</dt><dd><strong>Problem identified, demand strength unclear</strong>
+      <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>The trend is coding agents moving from free-form chat to bounded nodes inside deterministic pipelines. The opening is to fix one class of repetitive engineering task, such as dependency upgrades or test backfill, into an auditable pipeline sold per repository or per run, rather than shipping another general agent interface.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: versus manually prompting agents step by step, a deterministic Python graph encodes step order and boundaries in code, reducing the burden of restating the sequence on each rerun; however, no user feedback or cases confirm which users would choose it.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: versus manual step-by-step prompting, the skill lets deterministic Python own the ordering while coding agents act as bounded nodes, removing the need to re-sequence steps and re-check the render path each run; developers who must repeat the same render task in a repo with consistent results would choose it.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>A developer working in an existing repository opens it when they need to fix the order of coding-agent calls into a repeatable pipeline: deterministic Python owns the orchestration graph, coding agents act as bounded nodes, and the output is a re-runnable agents-plus-code workflow.</p>
-      <p>Public materials only describe the product shape (deterministic orchestration with bounded agent nodes); no user complaints, issues, or cases show the concrete cost or frequency of leaving agent call order unfixed, so pain intensity is only a workflow-structure inference.</p>
-      <strong>Worth dissecting</strong>
+      <p>Developers working in an existing repository need coding agents such as Claude Code to run the same ordered steps repeatedly (e.g. turning gaussian splat assets into controllable video) and to fix that flow as a repeatable agents-plus-code workflow.</p>
+      <p>Public material shows the skill targets Claude Code and other coding agents and renders via Remotion, HyperFrames or PlayCanvas; by inference, without deterministic orchestration the agent&#39;s call order and render path drift between runs, making the same task hard to reproduce and forcing manual re-runs and checks. This is workflow-structural inference, not user testimony.</p>
+      <strong>Worth trying</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>Developers open it when they need to fix the order in which coding agents are invoked inside an existing repository: deterministic Python owns the orchestration graph while coding agents act as bounded nodes, producing a repeatable agents-plus-code workflow. The exact deliverable and human confirmation step still need verification.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: versus manually prompting agents step by step, a deterministic Python graph encodes step order and boundaries in code, reducing the burden of restating the sequence on each rerun; however, no user feedback or cases confirm which users would choose it.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: versus manual step-by-step prompting, the skill lets deterministic Python own the ordering while coding agents act as bounded nodes, removing the need to re-sequence steps and re-check the render path each run; developers who must repeat the same render task in a repo with consistent results would choose it.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">Value</span>
-            <strong>Insufficient evidence</strong>
+            <strong>Supported</strong>
           </div>
-          <p>The product claims to help users complete: “Developers open it when they need to fix the order in which coding agents are invoked inside an exis”. User evidence has not yet verified pain intensity or the cost of doing without it.</p>
+          <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://youtu.be/4k7oZA1oZlw" target="_blank" rel="noopener">splat-walkthrough · 2026-12-04 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -121,6 +124,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://youtu.be/4k7oZA1oZlw" target="_blank" rel="noopener">splat-walkthrough · 2026-12-04 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -128,6 +134,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://youtu.be/4k7oZA1oZlw" target="_blank" rel="noopener">splat-walkthrough · 2026-12-04 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -135,6 +144,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://youtu.be/4k7oZA1oZlw" target="_blank" rel="noopener">splat-walkthrough · 2026-12-04 ↗</a>
+          </div>
         </article>
       </div>
     </details>
@@ -157,7 +169,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-18</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-19</p>
       </div>
     </div>
   </section>
@@ -236,7 +248,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1188 in AI + Dev →
+        1222 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -328,7 +340,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4031 cases · 178 business reads</span>
+    <span>4134 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-19</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

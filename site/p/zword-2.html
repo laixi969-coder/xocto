@@ -83,30 +83,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-18</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-19</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>使用 Ghidra、IDA 等反编译工具逐函数查看伪代码，再手动跳转到对应指令和字节进行核对；或把二进制片段交给通用 AI 代理，但缺少字节级溯源。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料指向的旧做法是使用 Ghidra 或 IDA 等反汇编/反编译工具，由工程师逐函数阅读伪代码、手工追踪调用者与引用；zword 的 README 将其定位为替代这一逐函数手读步骤。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势：AI 代理正在从写代码扩展到读二进制，安全分析工具链被 LLM 驱动的工作流重编，反编译引擎成为可被自然语言直接查询的中间件。切入：面向安全团队和个体逆向工程师的</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：zword 在一次调用中返回函数、调用者、伪代码以及每条答案背后的原始字节证据，用户无需在反编译视图与字节视图之间手动切换核对，因此处理大型二进制或需要可审计结论的逆向工程师会在初步分析阶段选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 zword 的 公开代码仓库 issue、discussion 与发布说明，收集逆向工程师在真实二进制分析中报告的使用场景、准确率反馈及与 Ghidra/IDA 的对比结果。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较在 Ghidra/IDA 中逐函数手读，zword 通过一次调用完成整体反编译并返回函数、调用者、伪代码及每条答案背后的原始字节证据，减少手工追踪引用和跨工具核对字节的步骤；需要快速判断未知二进制行为且要求结论可回溯到字节的逆向工程师会因此选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 zword 仓库的 issue、discussion 与 release 说明，查找目标逆向工程师对实际二进制分析任务的使用反馈、可复现实测或部署案例，以核验持续采用与交付确定性。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>逆向工程师或安全研究员在分析无源码的可执行文件、库、固件或应用包时，需要定位函数、追踪调用关系并理解控制流与数据结构，以判断程序行为或排查漏洞。</p>
-      <p>公开材料显示，旧流程需要逐函数阅读 Ghidra 或 IDA 的反编译输出，并在伪代码与原始指令、字节之间反复切换核对；这一核对步骤耗时且容易在大型二进制中丢失上下文。</p>
+      <p>逆向工程师或安全研究员在分析来源不明的可执行文件、固件或应用包时，需要把机器码还原为可读的 C 伪代码，并定位函数、调用者与控制流，以判断程序行为。</p>
+      <p>公开材料未给出用户抱怨或量化耗时，但 README 显示旧流程需在 Ghidra/IDA 中逐函数阅读反编译输出并手工追踪引用；结构推理下，这种逐函数手读与引用追踪是分析大型二进制时的主要摩擦，且缺少字节级溯源会增加误判风险。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决逆向工程师在无源码二进制中定位函数、追踪调用并理解控制流的需求；公开材料显示旧流程需逐函数阅读 Ghidra/IDA 输出并手动核对字节，zword 以一次调用返回函数、调用者、伪代码和字节证据，交付闭环可确定。此为工作流结构推理。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：zword 在一次调用中返回函数、调用者、伪代码以及每条答案背后的原始字节证据，用户无需在反编译视图与字节视图之间手动切换核对，因此处理大型二进制或需要可审计结论的逆向工程师会在初步分析阶段选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 zword 的 公开代码仓库 issue、discussion 与发布说明，收集逆向工程师在真实二进制分析中报告的使用场景、准确率反馈及与 Ghidra/IDA 的对比结果。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决逆向工程师分析未知二进制时逐函数手读反编译输出、手工追踪引用的需求；公开 README 显示产品以一次调用返回函数、调用者、伪代码及字节证据，结构推理下可减少手读与核对负担，痛点刚性来自分析未知代码的必要性。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较在 Ghidra/IDA 中逐函数手读，zword 通过一次调用完成整体反编译并返回函数、调用者、伪代码及每条答案背后的原始字节证据，减少手工追踪引用和跨工具核对字节的步骤；需要快速判断未知二进制行为且要求结论可回溯到字节的逆向工程师会因此选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 zword 仓库的 issue、discussion 与 release 说明，查找目标逆向工程师对实际二进制分析任务的使用反馈、可复现实测或部署案例，以核验持续采用与交付确定性。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -114,28 +114,31 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决逆向工程师在无源码二进制中定位函数、追踪调用并理解控制流的需求；公开材料显示旧流程需逐函数阅读 Ghidra/IDA 输出并手动核对字节，zword 以一次调用返回函数、调用者、伪代码和字节证据，交付闭环可确定。此为工作流结构推理。</p>
+          <p>它解决逆向工程师分析未知二进制时逐函数手读反编译输出、手工追踪引用的需求；公开 README 显示产品以一次调用返回函数、调用者、伪代码及字节证据，结构推理下可减少手读与核对负担，痛点刚性来自分析未知代码的必要性。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开仓库显示 3,233 个收藏，说明开发者社区已注意到该项目，但收藏属于关注度信号，不能证明逆向工程师已将其持续用于实际分析工作流；缺少 issue、讨论或用户反馈中的持续使用证据。</p>
+          <p>公开仓库显示约 3,283 个收藏，说明开发者社区有关注，但收藏与关注不能证明目标逆向工程师已持续采用或将其留在工作流；缺少 issue、讨论或用户评价中的实际使用反馈。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://zword.to/" target="_blank" rel="noopener">zword · 2026-12-07 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料未披露定价、付费主体或单位经济；可能由个人逆向工程师、安全团队或企业采购付费，但这是判断而非已验证事实。缺少付费路径不否定需求，只降低商业证据档。</p>
+          <p>公开材料未披露定价、付费主体或单位经济；可能的付费方是安全团队、逆向工程从业者或企业采购，但这是判断而非已验证事实，缺少定价页或采购记录。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>产品承诺数秒内反编译整个二进制并让每条答案可追溯到原始字节，但公开材料未提供可复现的准确率测试、大型二进制处理结果或人工复核边界说明，交付确定性尚缺量化验证。</p>
+          <p>README 声称数秒内完成整体反编译且每条答案有原始字节依据，但公开材料缺少可复现的实测、部署文档或安全边界说明，无法核验交付确定性与人工复核边界。</p>
         </article>
       </div>
     </details>
@@ -158,7 +161,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-18。未发现仅限该覆盖范围。 · 2026-12-18</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-19。未发现仅限该覆盖范围。 · 2026-12-19</p>
       </div>
     </div>
   </section>
@@ -242,7 +245,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1188 个 →
+        AI + 开发 共 1222 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -334,7 +337,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4031 个案例 · 178 份生意判断</span>
+    <span>4134 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-19</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

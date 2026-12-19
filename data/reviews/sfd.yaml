@@ -167,3 +167,46 @@
     a reviewable initial assessment, it could reduce manual log review and sensitive-data uploads, suiting
     teams unwilling to send data out; however, input formats, investigation actions, and deliverables
     are unverified.'
+- id: req-full-sfd-2026-12-19
+  project_slug: sfd
+  level: full
+  reviewed_at: '2026-12-19T01:48:41Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开证据全部指向超流物理与链上资金流协议，与告警排查无关；产品输入格式、调查动作与交付物均无公开材料，无法确认痛点刚性与交付确定性。
+    evidence_ids:
+    - ev-5b630fed913f9c33
+    - ev-4ce80fb01aff43b0
+    - ev-d1f8b6a1ab36e572
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Superfluid Defence 官方仓库 README、部署文档与 issue 讨论，核验本地 AI 调查员的输入格式、调查动作、输出研判与人工确认流程。
+  market: ''
+  job: 安全运维人员在收到告警后，需要读取日志与监控数据，完成初步研判并决定是否升级处置。
+  job_en: Security operations staff receiving an alert must read logs and monitoring data, complete an
+    initial assessment, and decide whether to escalate.
+  pain: 公开材料未提供任何用户痛点证据：现有证据全部指向超流物理与链上资金流协议，与告警排查无关，无法确认告警量大、人工翻查日志或数据外传顾虑是否被真实用户表达过。
+  pain_en: 'No user pain evidence exists in the public material: every cited source concerns superfluidity
+    physics or an on-chain money-streaming protocol, so it is unconfirmed whether alert volume, manual
+    log review, or data-egress concerns are expressed by real users.'
+  current_alternative: 公开材料未记录任何现有替代方式；按工作流结构推断，安全团队通常以人工翻查日志或云端安全分析工具完成初筛，但无引用支持。
+  current_alternative_en: No current alternative is documented in the public material; by workflow inference,
+    security teams typically triage manually through logs or cloud analytics tools, but this is uncited.
+  usage_reason: 推断：若本地 AI 调查员能直接读取监控数据并产出可复核的初步研判，可省去人工逐条翻查日志与上传敏感数据的步骤，适合不愿外传数据的安全团队；但产品输入、动作与交付均未在公开材料中出现，该理由仅为结构推理。
+  usage_reason_en: 'Inference: if a local AI investigator reads monitoring data directly and produces
+    a reviewable initial assessment, it would remove manual log-by-log review and sensitive-data uploads,
+    suiting teams unwilling to export data; however the product''s inputs, actions and deliverables appear
+    nowhere in the public material, so this remains structural reasoning only.'

@@ -42,3 +42,47 @@
     lets the model read documents and generate internal checking tools, removing a step of manual searching
     and item-by-item comparison, so small wealth firms with heavy paperwork and limited staff would choose
     it at onboarding and compliance points.'
+- id: req-full-how-a-small-wealth-firm-puts-chatgpt-codex-and-dots-to-work-2026-12-19
+  project_slug: how-a-small-wealth-firm-puts-chatgpt-codex-and-dots-to-work
+  level: full
+  reviewed_at: '2026-12-19T01:47:03Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 证据仅为词典释义、通用AI首页与检索查询页，未出现该公司的文书流程、痛点或旧做法，需求与痛点无法从公开事实还原，仅剩候选摘要转述。
+    evidence_ids:
+    - ev-a4b5f4b38c71f4d8
+    - ev-07782a95ab6cad8b
+    - ev-687460db885bc470
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该案例的原始出处（如dots或OpenAI官方客户案例页、Abundance Wealth Counselors官网博客），获取描述开户与合规文书流程、人工复核环节及部署方式的完整正文。
+  market: ''
+  job: 小型财富管理公司的顾问在客户开户与合规材料堆积时，用ChatGPT、Codex与dots整理文书、搭建内部核对工具，并在问题扩大前发现异常。
+  job_en: Advisors at a small wealth management firm, facing a backlog of client onboarding and compliance
+    documents, use ChatGPT, Codex and dots to organize paperwork, build internal checking tools and catch
+    anomalies before they grow.
+  pain: 公开证据中没有该公司的任何一手材料：所引证据为词典释义、通用AI产品首页与检索查询页，均未描述文书堆积、人工核对耗时或异常发现滞后等具体痛点，痛点只能来自候选摘要的转述。
+  pain_en: 'No first-hand material about the firm exists in the evidence: cited items are dictionary definitions,
+    generic AI product homepages and search query pages, none describing document backlogs, manual checking
+    burden or delayed anomaly detection; the pain comes only from the candidate summary.'
+  current_alternative: 公开材料未披露该公司此前如何整理开户与合规文书，无法确认旧做法是手工逐份处理、表格核对还是外部顾问，替代方式只能推测。
+  current_alternative_en: Public material does not disclose how the firm previously handled onboarding
+    and compliance paperwork, so the prior practice (manual processing, spreadsheets or outside consultants)
+    can only be guessed.
+  usage_reason: 推断：若模型能直接读取文书并生成内部核对工具，可减少人工翻找与逐项比对，但缺少任何用户反馈或案例正文支持这一因果，无法确认哪类用户会因此选择它。
+  usage_reason_en: 'Inference: if the model reads documents and generates internal checking tools it could
+    cut manual searching and item-by-item comparison, but no user feedback or case text supports this
+    causal link, so which users would choose it cannot be confirmed.'

@@ -217,3 +217,47 @@
     review, ael binds intent and behavior specs to code lines and machine-checks them so drift is detected
     automatically, removing manual doc-versus-code comparison; suited to leads taking over legacy repos
     or scaling teams who must hold architectural boundaries.'
+- id: req-full-ael-2026-12-19
+  project_slug: ael
+  level: full
+  reviewed_at: '2026-12-19T01:44:56Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 摘要描述了接手遗留仓库时确认架构漂移的任务，但全部公开证据均指向美国实验室检测机构 AEL 与 FEMA 授权设备清单，与代码规格产品无关；没有用户痛点、旧替代行为或不采用后果的公开事实，价值结构无法成立。
+    evidence_ids:
+    - ev-8cf70d161512c5d6
+    - ev-8c19fbf163ea50b0
+    - ev-d1c172f14d058f9c
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: xOcto 应重新定位 ael 的真实项目来源（官网、代码仓库或发布页），并自动收集其 README、issue/discussion 与客户案例，确认是否存在目标用户、旧流程替代与部署记录；当前证据集全部为同名无关实体，需先替换。
+  market: ''
+  job: 技术负责人或资深工程师在接手遗留仓库、做架构重构或团队扩张时，需要处理仓库源码与设计文档，确认代码实现没有偏离既定架构，并持续发现架构漂移。
+  job_en: A tech lead or senior engineer taking over a legacy repository, refactoring architecture, or
+    scaling a team needs to work with repository source code and design documents to confirm implementation
+    has not drifted from the intended architecture and to detect drift continuously.
+  pain: 公开材料没有记录用户痛点：没有用户反馈、issue、客户案例或可观察的替代行为说明人工读文档和逐文件 review 的具体代价、发生频率或后果。
+  pain_en: 'Public materials record no user pain: there is no user feedback, issue, customer case, or
+    observable workaround showing the concrete cost, frequency, or consequence of manually reading design
+    docs and reviewing files one by one.'
+  current_alternative: 公开材料未说明用户目前如何完成这项工作；摘要提到的“人读设计文档和逐文件 review”只是产品描述中的旧流程假设，没有独立证据支持。
+  current_alternative_en: Public materials do not show how users complete this job today; the 'manual
+    design-doc reading and file-by-file review' mentioned in the summary is only an assumed old workflow
+    in the product description, with no independent evidence.
+  usage_reason: 公开材料没有用户选择该产品的证据；摘要所述“生成机器可校验规格并绑定代码行”是产品能力描述，不能证明用户为何会用它替代旧做法。
+  usage_reason_en: Public materials contain no evidence of users choosing this product; the summary's
+    'generate machine-checkable specs bound to code lines' is a product capability description, not proof
+    of why users would adopt it over existing practice.

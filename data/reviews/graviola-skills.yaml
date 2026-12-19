@@ -86,3 +86,49 @@
     and outreach drafting in one flow and reducing source-switching and manual aggregation, so investment
     or recruiting staff screening candidates in bulk may choose it; actual accuracy and human-confirmation
     steps are unverified.'
+- id: req-full-graviola-skills-2026-12-19
+  project_slug: graviola-skills
+  level: full
+  reviewed_at: '2026-12-19T01:47:00Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决投资或招聘人员检索人物资料、比对证据并准备外联的需求，痛点是人工跨来源检索耗时且易遗漏；公开材料仅给出产品定位，价值判断基于工作流结构推理。
+    evidence_ids:
+    - ev-7800d37781e881ca
+  - gate: consensus
+    status: insufficient
+    reason: 仅有开源项目描述与 112 个仓库星标，缺少用户评价、客户案例或持续使用证据，无法判断投资与招聘人员是否已接受这种工作流。
+    evidence_ids:
+    - ev-7800d37781e881ca
+  - gate: model
+    status: insufficient
+    reason: 未披露定价或付费路径，无法判断收入来自 Graviola 工作区订阅、按席位收费还是其他方式；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-7800d37781e881ca
+  - gate: truth
+    status: insufficient
+    reason: 未说明人物数据来源、证据比对准确性及人工确认边界，交付确定性无法核对。
+    evidence_ids:
+    - ev-7800d37781e881ca
+  next_validation: 查看 Graviola 官方文档或定价页，确认人物搜索工作区的数据来源、MCP 接入方式、使用限制与付费方式。
+  market: ''
+  job: 投资或招聘人员在筛选候选人、评估创始人或准备外联时，通过 MCP 连接 Graviola 人物搜索工作区，让 AI 助手检索人物资料、比对证据并起草外联内容。
+  job_en: Investment or recruiting staff screening candidates, evaluating founders, or preparing outreach
+    connect the Graviola people-search workspace via MCP so an AI assistant can retrieve people data,
+    compare evidence, and draft outreach.
+  pain: 人物背景分散在多个公开来源，人工检索、交叉比对和整理证据耗时且容易遗漏关键信息；公开材料只给出产品定位，未提供用户抱怨或案例，痛点是基于工作流结构的推断。
+  pain_en: People's backgrounds are scattered across public sources; manual retrieval, cross-checking,
+    and evidence compilation are time-consuming and prone to missing key information. Public materials
+    only give the product positioning, with no user complaints or cases, so the pain is inferred from
+    workflow structure.
+  current_alternative: 人员手动在搜索引擎、LinkedIn 等公开来源逐条搜索，整理到表格或文档中，再人工撰写外联邮件。
+  current_alternative_en: Staff manually search public sources such as search engines and LinkedIn, compile
+    findings into spreadsheets or documents, and write outreach emails by hand.
+  usage_reason: 推断：若助手能通过 MCP 直接调用 Graviola 人物搜索工作区并比对证据，人员可省去逐条搜索与手工整理表格的步骤，因此在批量筛选候选人时可能选择它；实际检索准确性与人工确认环节尚未披露。
+  usage_reason_en: 'Inference: if the assistant can call the Graviola people-search workspace via MCP
+    and compare evidence, staff can skip step-by-step searching and manual spreadsheet compilation, so
+    they may choose it when screening candidates in bulk; actual retrieval accuracy and human confirmation
+    steps are not disclosed.'

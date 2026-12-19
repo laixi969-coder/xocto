@@ -903,3 +903,42 @@
     or document in a long context window and returns edits and reasoning in one pass, cutting the steps
     of chunked pasting and restating background; developers and writers handling long material who need
     directly usable output would choose it then.'
+- id: req-full-claude-by-anthropic-2026-12-19
+  project_slug: claude-by-anthropic
+  level: full
+  reviewed_at: '2026-12-19T01:45:44Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 候选未提供任何证据条目，仅有“主攻写代码、长文和复杂推理”的定位描述，无法确认具体任务材料、痛点强度与现有替代行为。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 Anthropic 官网的 Claude 定价页与客户案例页，确认付费档位、企业采购路径与公开披露的交付结果。
+  market: ''
+  job: 开发者与写作者在需要写代码、处理长文或做复杂推理时，把具体任务材料交给对话助手，要求产出可用的代码、文稿或分析结论。
+  job_en: Developers and writers hand concrete task materials to a chat assistant when coding, handling
+    long documents or doing hard reasoning, expecting usable code, drafts or analysis.
+  pain: 候选未提供任何证据条目，只有一句产品定位；没有用户反馈或案例说明手工完成这些任务的具体代价、发生频率，以及用户为何需要助手介入。
+  pain_en: The candidate supplies no evidence items, only a positioning line; no user feedback or case
+    shows the concrete cost and frequency of doing these tasks manually or why users need an assistant.
+  current_alternative: 公开材料未记录用户当前做法；结构上可能的替代是搜索引擎、IDE 补全或其他对话助手，但这是推理而非已核验行为。
+  current_alternative_en: Public materials record no current practice; structurally, search engines, IDE
+    completion or other chat assistants are plausible substitutes, but that is inference, not verified
+    behavior.
+  usage_reason: 无法从现有证据说明选择理由：候选未附任何可引用的使用、留存或付费材料，产品定位本身不能解释用户为何在具体情境下选择它。
+  usage_reason_en: 'The reason for choosing it cannot be shown: the candidate attaches no citable usage,
+    retention or payment material, and a positioning line does not explain why users pick it in a specific
+    situation.'

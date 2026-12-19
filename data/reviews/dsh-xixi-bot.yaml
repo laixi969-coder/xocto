@@ -82,3 +82,49 @@
     which could reduce manual login and repeated execution, but the material gives no specific task outcome
     or user feedback, and existing tools can cover these capabilities separately, so the reason to choose
     it is weak.'
+- id: req-full-dsh-xixi-bot-2026-12-19
+  project_slug: dsh-xixi-bot
+  level: full
+  reviewed_at: '2026-12-19T01:46:21Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决个人开发者定时触发远程操作时需人工登录、重复交代上下文的痛点；仓库公开列出定时任务、记忆与 SSH 云桌面，可还原输入—动作—交付闭环，属工作流结构推理，尚无用户抱怨或案例佐证。
+    evidence_ids:
+    - ev-b7bd81f787c185bf
+  - gate: consensus
+    status: insufficient
+    reason: 仓库 51 至 61 星仅表明部分开发者关注，属关注度而非持续采用；缺少 issue、讨论或使用反馈说明谁在什么场景下反复使用。
+    evidence_ids:
+    - ev-b7bd81f787c185bf
+    - ev-23fd8e4205a039cb
+  - gate: model
+    status: insufficient
+    reason: 开源个人助手未披露定价或商业路径，买方可能是个人开发者或小团队，属判断而非已验证事实；无付费或采购记录。
+    evidence_ids:
+    - ev-b7bd81f787c185bf
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明定时任务失败处理、SSH 云桌面的权限边界与人工确认机制，承诺能否确定性交付尚无法核对。
+    evidence_ids:
+    - ev-b7bd81f787c185bf
+  next_validation: 收集该仓库 README、示例任务配置与开放 issue/discussion，核对定时任务的输入材料、SSH 操作权限边界、失败处理与可复现交付。
+  market: ''
+  job: 个人开发者在 DeepSeek Harness 中设定定时任务，让助手按计划调用子代理、读取记忆并通过 SSH 云桌面登录远程机器，完成巡检、脚本执行或后续处理等需要无人值守的远程操作。
+  job_en: An individual developer schedules tasks in DeepSeek Harness and has the assistant, on a schedule,
+    invoke subagents, recall memory, and log into a remote machine via an SSH cloud desktop to run checks,
+    scripts, or follow-up work unattended.
+  pain: 公开材料只列出子代理、记忆、定时任务和 SSH 云桌面四项能力，未给出用户抱怨或案例；从工作流结构推断，痛点是定时触发的远程操作需要人守着终端手动登录、重复输入上下文，且跨会话状态容易丢失。
+  pain_en: Public material lists only subagents, memory, scheduled tasks, and an SSH cloud desktop, with
+    no user complaints or cases; inferred from workflow structure, the pain is that scheduled remote operations
+    require a person to stay at a terminal, log in manually, re-enter context, and lose state across sessions.
+  current_alternative: 用户自行用 cron 或系统计划任务触发脚本，再通过 SSH 客户端手动登录云主机执行命令，上下文靠人工记录或脚本硬编码。
+  current_alternative_en: Users trigger scripts with cron or system schedulers and then log into cloud
+    hosts manually through an SSH client, keeping context in notes or hard-coded scripts.
+  usage_reason: 推断：相较 cron 加手动 SSH 的旧做法，汐汐把定时触发、记忆和 SSH 云桌面操作串成一次调用，省去人工登录和重复交代上下文这一步，因此需要无人值守远程操作的个人开发者会在设定周期性任务时选择它；材料未提供用户反馈佐证。
+  usage_reason_en: 'Inference: compared with cron plus manual SSH, Xixi chains scheduled triggers, memory,
+    and SSH cloud-desktop actions into one call, removing the manual login and context re-entry step,
+    so individual developers needing unattended remote operations would choose it when setting recurring
+    tasks; no user feedback supports this yet.'

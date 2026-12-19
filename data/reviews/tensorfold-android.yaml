@@ -264,3 +264,51 @@
     on the phone GPU, so users can start voice or text conversations without network and without uploading
     material to third-party servers; users in network-limited or data-sensitive situations would choose
     it for that reason, though public materials contain no user feedback confirming this motive.'
+- id: req-full-tensorfold-android-2026-12-19
+  project_slug: tensorfold-android
+  level: full
+  reviewed_at: '2026-12-19T01:49:02Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 Android 用户在离线或隐私敏感场景下与 AI 对话的需求，痛点是无网不可用、按量付费与数据上传；TensorFold 以手机 GPU 本地推理交付，属工作流结构推理，公开材料未记录用户抱怨。
+    evidence_ids:
+    - ev-86c5b84b4946f4ad
+    - ev-d3ace6ba00391536
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料仅显示 TensorFold 是开源本地推理引擎并发布 v1.4.2，未见 Android 端用户评价、下载量或持续使用证据，社区是否形成强场景共识尚不明确。
+    evidence_ids:
+    - ev-86c5b84b4946f4ad
+    - ev-185f4afe6286a926
+  - gate: model
+    status: insufficient
+    reason: App 为 AGPL-3.0、引擎为 Apache 2.0，公开材料未见定价或付费主体；可能路径是个人消费者为隐私/离线付费或企业授权，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-86c5b84b4946f4ad
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未提供 Qwen4-35B 在手机 GPU 上的可复现实测、延迟与内存占用数据，也未说明安全与人工边界，交付能否确定发生尚缺证据。
+    evidence_ids:
+    - ev-86c5b84b4946f4ad
+  next_validation: 追踪 TensorFold 公开代码仓库 仓库的 issue、discussion 与 release notes，确认 Android 端实际部署反馈、可复现实测数据及用户替代的旧流程。
+  market: ''
+  job: Android 用户在无网络或不便联网、且对话内容涉及隐私敏感信息时，打开 TensorFold App，用语音或文字与本地运行的 Qwen4-35B 模型对话，完成问答或文本处理任务。
+  job_en: An Android user in an offline or privacy-sensitive situation opens the TensorFold app and talks
+    to a locally running Qwen4-35B model by voice or text to complete Q&A or text tasks without sending
+    data off-device.
+  pain: 公开材料显示 TensorFold 定位为本地运行 AI 的开源引擎，但未直接记录用户抱怨；从任务结构推断，痛点在于云端对话在无网时不可用、需按量付费，且隐私内容必须上传到第三方服务器。
+  pain_en: Public materials position TensorFold as an open-source engine for running AI locally but do
+    not record user complaints; inferred from the task structure, the pain is that cloud chat is unavailable
+    offline, billed per use, and requires uploading private content to third-party servers.
+  current_alternative: 公开材料未说明用户当前的具体替代方式；结构上可推断为云端聊天应用（需联网、按量付费、数据上传）或在电脑上运行本地模型（无法在手机上随时使用）。
+  current_alternative_en: Public materials do not state the current alternative; structurally it can be
+    inferred as cloud chat apps (online, metered, data uploaded) or running local models on a computer
+    (not available on the phone on the go).
+  usage_reason: 推断：相较云端聊天，TensorFold 把推理放在手机 GPU（Vulkan）本地完成，用户无需联网、无需按量付费，对话数据不出设备；因此网络受限或处理隐私材料的 Android
+    用户会在这些情况下选择它。
+  usage_reason_en: 'Inference: compared with cloud chat, TensorFold runs inference locally on the phone
+    GPU (Vulkan), so users need no network, pay no per-use fees, and keep conversation data on-device;
+    Android users in network-limited or privacy-sensitive situations would therefore choose it.'

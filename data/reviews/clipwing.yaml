@@ -40,3 +40,47 @@
   usage_reason_en: 'Inference: compared with outsourcing or manual editing, it turns existing text directly
     into finished video, skipping script rewriting and asset gathering, which suits early-stage startups
     without video capacity.'
+- id: req-full-clipwing-2026-12-19
+  project_slug: clipwing
+  level: full
+  reviewed_at: '2026-12-19T01:45:49Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决创业公司文字内容多而视频产能不足的痛点，旧做法是外包剪辑或手工剪辑，成本高周期长；产品页一句说明可还原输入文字、输出短视频的闭环，属工作流结构推理而非用户采用证据。
+    evidence_ids:
+    - ev-ea1bac4be6f30283
+  - gate: consensus
+    status: insufficient
+    reason: 仅见 公开资料 产品页一句说明，没有用户评价、客户案例或采用数据，无法确认目标用户是否持续使用或场景强度。
+    evidence_ids:
+    - ev-ea1bac4be6f30283
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与买方；按订阅或按成片收费只是判断而非已验证事实，付费路径与单位经济均无公开材料。
+    evidence_ids:
+    - ev-ea1bac4be6f30283
+  - gate: truth
+    status: insufficient
+    reason: 成片质量、人工确认环节与交付确定性均无公开材料支持，无法核对产品是否贴近内容负责人的第一性目标。
+    evidence_ids:
+    - ev-ea1bac4be6f30283
+  next_validation: 收集 Clipwing 官方定价页或客户案例，确认输入格式、成片交付方式、人工确认环节与收费口径。
+  market: ''
+  job: 创业公司内容负责人在需要持续更新短视频渠道时，把已有的博客文章、产品介绍等文字材料交给 Clipwing，生成可直接发布的短视频。
+  job_en: A startup content lead who must keep short-video channels updated hands existing blog posts
+    and product write-ups to Clipwing to produce publishable short videos.
+  pain: 公开材料仅有一句产品说明，未直接记录痛点；结构推理：文字内容多而视频产能不足，外包剪辑或自建拍摄团队成本高、周期长，导致已有内容无法转化为视频分发。
+  pain_en: 'Public materials contain only a one-line product description and no direct pain evidence;
+    structural inference: written content is plentiful but video capacity is thin, and outsourced editing
+    or an in-house shoot team is costly and slow, leaving existing content unconverted to video distribution.'
+  current_alternative: 公开材料未说明现有替代；常见做法是外包剪辑、自建拍摄团队或用通用视频编辑软件手工剪辑，均无本项目证据支持。
+  current_alternative_en: Public materials do not describe current alternatives; common practice is outsourced
+    editing, an in-house shoot team, or manual editing in general-purpose video software, none supported
+    by project evidence.
+  usage_reason: 推断：相较外包或手工剪辑，它把已有文字直接转成成片，省去脚本改写与素材整理环节，适合没有视频产能的早期创业公司；但缺少用户反馈或案例验证这一动机。
+  usage_reason_en: 'Inference: compared with outsourcing or manual editing, it turns existing text directly
+    into finished video, skipping script rewriting and asset gathering, which suits early-stage startups
+    without video capacity; but no user feedback or case validates this motive.'

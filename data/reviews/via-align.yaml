@@ -85,3 +85,48 @@
     directly, users avoid format conversion across tools and manual result curation, so research teams
     with large screening volumes would choose it for initial candidate triage; the material does not state
     input formats or algorithms.'
+- id: req-full-via-align-2026-12-19
+  project_slug: via-align
+  level: full
+  reviewed_at: '2026-12-19T01:49:18Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决结构生物学家对大量蛋白质结构做搜索与比对的筛选需求，候选量大时多工具拼接成本高；痛点强度为工作流结构推理，公开材料未含用户抱怨。
+    evidence_ids:
+    - ev-68c3e926d2625e07
+    - ev-377c6fcf9c218bcf
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星标从 21 增至 56，属关注度而非采用证据，缺少用户评价、客户案例或研究团队使用记录。
+    evidence_ids:
+    - ev-68c3e926d2625e07
+    - ev-377c6fcf9c218bcf
+  - gate: model
+    status: insufficient
+    reason: 开源代码库，未披露定价、商业主体或付费路径；可能由研究机构或药企以内部部署方式付费，这是判断而非事实。
+    evidence_ids:
+    - ev-68c3e926d2625e07
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明算法、输入格式与结果可复现性，无法核对比对结果是否达到实验筛选所需的确定性。
+    evidence_ids:
+    - ev-68c3e926d2625e07
+  next_validation: 读取 via-align 仓库的 README 与文档，核对其输入格式、算法说明及是否提供可复现的比对示例。
+  market: ''
+  job: 结构生物学家在筛选候选蛋白或分析结构相似性时，对大量蛋白质结构文件做搜索与比对，以确定值得进一步实验验证的对象。
+  job_en: Structural biologists search and align large sets of protein structure files when screening
+    candidates or analyzing structural similarity, to decide which structures merit experimental follow-up.
+  pain: 结构比对与搜索常需在多个工具间转换格式、手工整理结果，候选量大时耗时且难以复现；这是基于工作流结构的推断，公开材料未给出用户抱怨。
+  pain_en: Structure alignment and search often require format conversion across tools and manual result
+    curation; with many candidates this is slow and hard to reproduce. This is a workflow inference, not
+    documented user complaints.
+  current_alternative: 使用通用结构比对软件、脚本拼接流程，或依赖结构数据库的检索功能；具体替代工具未在材料中说明。
+  current_alternative_en: General structure-alignment software, scripted pipelines, or structure-database
+    search features; the specific alternatives are not stated in the material.
+  usage_reason: 推断：若 via-align 能在同一流程内完成搜索与比对并直接给出对齐结果，用户可省去在多个工具间转换格式和手工整理结果的步骤，因此结构筛选量大的研究团队会在候选初筛时选择它。
+  usage_reason_en: 'Inference: if via-align performs search and alignment in one flow and returns alignments
+    directly, users avoid format conversion across tools and manual result curation, so research teams
+    with large screening volumes would choose it for initial candidate triage.'

@@ -181,3 +181,52 @@
   usage_reason_en: 'Inference: compared with cloud voice assistants, it performs speech recognition, action
     selection, and voice responses on-device, reducing the data-egress concern; privacy-conscious users
     who need voice desktop control would choose it.'
+- id: req-full-localdive-2026-12-19
+  project_slug: localdive
+  level: full
+  reviewed_at: '2026-12-19T01:47:22Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决用语音操作电脑且不让语音与屏幕数据离开本机的需求，痛点是不愿上传敏感内容又不想全程用键鼠；公开材料显示本地听取、决策、点击与语音回应的闭环，属工作流结构推理，具体任务范围与人工确认边界未披露。
+    evidence_ids:
+    - ev-308768a4dd2a2bb6
+    - ev-f11417ae40887331
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 399 增至 423，仅说明开发者关注度上升，不能证明持续采用；缺少用户评价、issue 讨论或客户案例说明谁在什么场景下实际使用。
+    evidence_ids:
+    - ev-308768a4dd2a2bb6
+    - ev-f11417ae40887331
+  - gate: model
+    status: insufficient
+    reason: 项目以免费开源形式发布并提供 npx、Homebrew、Scoop 安装，未披露定价、付费路径或商业交付方式；收入可能来自支持或托管服务，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-f11417ae40887331
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明本地模型的硬件资源要求、误点击后的撤销方式与人工确认机制，语音控制桌面涉及误操作风险，交付确定性尚不能核验。
+    evidence_ids:
+    - ev-308768a4dd2a2bb6
+    - ev-f11417ae40887331
+  next_validation: 收集该开源仓库的 README 与 issue/discussion，核验本地模型硬件要求、支持的操作范围、误操作确认机制及用户实际反馈。
+  market: ''
+  job: 希望用语音操作电脑、又不愿语音和屏幕内容离开本机的用户，在桌面工作场景中说出指令，由本地模型听取、选择动作、点击并语音回应，完成一次桌面操作。
+  job_en: A user who wants voice control of a desktop without voice or screen content leaving the machine
+    speaks an instruction; local models listen, choose the action, click, and answer by voice to complete
+    a desktop task.
+  pain: 云端语音助手需要上传语音与屏幕内容，带来隐私顾虑；纯手工操作则要持续使用键盘鼠标。公开材料只说明产品在本地完成听取、动作选择与点击，未提供用户抱怨或采用数据，痛点强度属结构推理。
+  pain_en: Cloud voice assistants require uploading voice and screen content, raising privacy concerns,
+    while manual operation requires continuous keyboard and mouse use. Public material only describes
+    local listening, action selection, and clicking; no user complaints or adoption data are given, so
+    pain intensity is a structural inference.
+  current_alternative: 使用云端语音助手（如 OpenAI 的 Skydive 类产品）或直接手工操作键盘鼠标。
+  current_alternative_en: Using cloud voice assistants (such as OpenAI's Skydive-style products) or manually
+    operating the keyboard and mouse.
+  usage_reason: 推断：相较云端语音助手，它在本机完成语音识别、动作决策、点击与语音回应，省去把语音和屏幕内容上传到云端的步骤，因此重视隐私、又需要语音操作桌面的用户会在处理敏感材料时选择它。
+  usage_reason_en: 'Inference: compared with cloud voice assistants, it performs speech recognition, action
+    selection, clicking, and voice response on the machine, removing the step of uploading voice and screen
+    content to the cloud; privacy-conscious users who need voice desktop control would choose it when
+    handling sensitive material.'

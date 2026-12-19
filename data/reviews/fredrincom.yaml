@@ -40,3 +40,44 @@
   usage_reason_en: The material offers only the one-line positioning 'multiplayer software factory' and
     cannot show which step it removes compared with existing collaboration, so the usage reason cannot
     yet be judged.
+- id: req-full-fredrincom-2026-12-19
+  project_slug: fredrincom
+  level: full
+  reviewed_at: '2026-12-19T01:46:37Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 材料只有“多人软件工厂”一句定位，未说明具体用户任务与痛点，无法判断它相较现有协作方式的价值。
+    evidence_ids:
+    - ev-d1353f4de0666223
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Fredrin.com 官网的功能说明与定价页，核验其多人协作开发的具体流程与交付形式。
+  market: ''
+  job: 需要多人协作开发软件的小团队，在共同推进项目时通过 Fredrin.com 分工、合并与交付代码；但公开材料未说明具体输入、流程与交付物。
+  job_en: Small teams developing software together use Fredrin.com to divide work, merge, and deliver
+    code while advancing a shared project; however, public material does not describe the concrete inputs,
+    workflow, or deliverables.
+  pain: 公开材料只有“多人软件工厂”一句定位，未说明多人协作开发中的具体痛点，无法判断它比现有协作方式多解决了什么。
+  pain_en: The public material offers only the one-line positioning 'multiplayer software factory' and
+    does not state a specific pain in multi-person software development, so it is unclear what it solves
+    beyond existing collaboration methods.
+  current_alternative: 使用代码托管平台、分支合并与代码评审等现有协作方式。
+  current_alternative_en: Using existing collaboration methods such as code hosting platforms, branch
+    merging, and code review.
+  usage_reason: 材料只有一句定位，无法说明相较现有协作方式减少了哪一步负担或改善了哪项可核对结果，使用理由尚无法判断。
+  usage_reason_en: The material offers only a one-line positioning and cannot show which step it removes
+    or which verifiable result it improves compared with existing collaboration, so the usage reason cannot
+    yet be judged.

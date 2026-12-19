@@ -83,30 +83,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-18</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 商业验证 · 2026-12-19</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>将路由与超时逻辑内嵌于Python/JS编排脚本，或使用LangChain、CrewAI、AutoGen等框架的YAML/JSON配置；流程变更即代码变更。</dd></div>
+      <div><dt>替代了什么</dt><dd>当前替代方式是把编排逻辑硬编码在调度代码或框架配置里（如自建状态机、工作流引擎），或用通用 SOP 文档人工约束流程；公开材料仅说明组织普遍使用 SOP 文档管理日常流程，未说明开发者具体如何绕过这一负担。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势：多 Agent 编排正从框架内部硬编码走向可审阅的文本契约，调试与交接成本在下降。切入：面向频繁调整 Agent 流程的中小团队做&#39;工作流即文档&#39;的托管执行层，按任务条数计费而非卖框架许可。</p></dd></div>
-      <div><dt>使用理由</dt><dd>（推断）SOP.md将流程定义移至纯文本契约，开发者改路由或超时只需编辑.md文件，Agent重新读取契约即生效，省去了&#39;改代码→重测→重部署&#39;循环。频繁迭代Agent工作流设计的开发者（原型期、A/B测试不同路由策略）会因此选择它。无用户反馈或客户案例确认此动机。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪SOP.md仓库的issue/discussion及部署文档，确认是否有用户在强场景（生产多Agent管线）中实际部署并记录了替代的旧流程。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较把路由与交接写死在调度代码里，SOP.md 让开发者用一份纯文本声明每步路由条件、超时衰减与交接触发点，改流程时只改文档而不动调度代码，省去改代码、重新部署和排查卡死步骤的负担；因此当团队频繁调整多 Agent 流程、又希望流程可读可审时，会选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 SOP.md 公开仓库的 README、issue 与 discussion，确认是否有团队在真实多 Agent 流程中部署、替代了哪套调度代码，以及超时衰减与交接规则的可复现执行记录。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>AI工程师或平台架构师在构建包含3个以上Agent的多步工作流时，需要定义和迭代编排逻辑（路由条件、超时衰减规则、Agent间交接触发点），完成&#39;改流程不改调度代码&#39;的任务。</p>
-      <p>编排流程变更（新增Agent、调整路由、修改超时）时，旧做法需修改内嵌代码或框架YAML/JSON配置、重新测试整条管线并重新部署，流程定义与执行逻辑紧耦合，迭代成本高。（工作流结构推理，非用户口述）</p>
-      <strong>值得试用</strong>
+      <p>AI 工程师或平台架构师在编排 3 个以上 AI Agent 协作完成多步任务时，需要把每一步的路由条件、超时衰减规则和交接触发点写成一份可读的纯文本契约，让各 Agent 按约定顺序执行，并在流程变更时只改文档而不改调度代码。</p>
+      <p>多 Agent 协作时，步骤顺序、路由条件和交接点通常散落在调度代码里，流程一改就要改代码并重新部署，且超时后没有明确的衰减与交接规则，容易卡在某个 Agent 上；公开材料只证明 SOP 作为文档化流程被组织用于保证一致性，未直接记录多 Agent 场景的痛点强度。</p>
+      <strong>值得深入研究</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决编排3+个AI Agent时改流程不改调度代码的需求：开发者声明路由条件、超时衰减与交接触发点。公开证据仅有SOP通用定义（Wikipedia、Atlassian），缺SOP.md自身用户痛点或采用案例，价值判断基于工作流结构推理。</p></div>
-        <div><span class="field-k">工作流推理</span><p>（推断）SOP.md将流程定义移至纯文本契约，开发者改路由或超时只需编辑.md文件，Agent重新读取契约即生效，省去了&#39;改代码→重测→重部署&#39;循环。频繁迭代Agent工作流设计的开发者（原型期、A/B测试不同路由策略）会因此选择它。无用户反馈或客户案例确认此动机。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪SOP.md仓库的issue/discussion及部署文档，确认是否有用户在强场景（生产多Agent管线）中实际部署并记录了替代的旧流程。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决多 Agent 协作时流程逻辑散落在调度代码、改流程需改代码重部署、超时无交接规则的问题；公开材料证明 SOP 文档被组织用于保证流程一致性，结合产品纯文本契约与超时衰减路由的交付方式，可作工作流结构推理成立，但缺多 Agent 场景的直接痛点证据。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较把路由与交接写死在调度代码里，SOP.md 让开发者用一份纯文本声明每步路由条件、超时衰减与交接触发点，改流程时只改文档而不动调度代码，省去改代码、重新部署和排查卡死步骤的负担；因此当团队频繁调整多 Agent 流程、又希望流程可读可审时，会选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 SOP.md 公开仓库的 README、issue 与 discussion，确认是否有团队在真实多 Agent 流程中部署、替代了哪套调度代码，以及超时衰减与交接规则的可复现执行记录。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -114,28 +114,28 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决编排3+个AI Agent时改流程不改调度代码的需求：开发者声明路由条件、超时衰减与交接触发点。公开证据仅有SOP通用定义（Wikipedia、Atlassian），缺SOP.md自身用户痛点或采用案例，价值判断基于工作流结构推理。</p>
+          <p>它解决多 Agent 协作时流程逻辑散落在调度代码、改流程需改代码重部署、超时无交接规则的问题；公开材料证明 SOP 文档被组织用于保证流程一致性，结合产品纯文本契约与超时衰减路由的交付方式，可作工作流结构推理成立，但缺多 Agent 场景的直接痛点证据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>98 star/14 fork为早期关注信号，未见公开讨论、issue或用户反馈确认持续采用。</p>
+          <p>公开材料只有 SOP 通用定义与组织使用惯例，未见开发者对 SOP.md 的采用、讨论或持续使用记录；市场覆盖显示英文生态供给新兴、需求未知，中文生态未发现，无法判断共识是否形成。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>未定价、未识别付费主体（to C vs to B）；属判断而非已验证事实。</p>
+          <p>公开材料未出现定价、付费主体或采购路径，钱可能来自使用它的开发团队或平台方，但这是判断而非已验证事实；SOP 通用文档被企业用于流程管理只说明存在组织预算习惯，不能证明本产品可收费。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>Agent是否可靠遵循契约、超时衰减是否实际生效，缺可复现测试或部署文档。</p>
+          <p>未见可复现的部署文档、issue 或实测记录，无法核对 Agent 是否真按契约顺序执行、超时衰减规则是否确定性生效，以及人工介入与安全边界如何界定。</p>
         </article>
       </div>
     </details>
@@ -158,7 +158,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-18。未发现仅限该覆盖范围。 · 2026-12-18</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-19。未发现仅限该覆盖范围。 · 2026-12-19</p>
       </div>
     </div>
   </section>
@@ -184,18 +184,8 @@
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://hooosberg.com/sop/" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">SOP.md</span>
-        <span class="row-desc">开源信息 · 编排 3 个以上 AI Agent 协作时，开发者用 SOP.md 写一份纯文本契约，声明每一步的路由条件、超时衰减规则与交接触发点，Agent 按约定顺序执行，改流程只改文档不改调度代码。</span>
-        <span class="row-tail">2026-12-05</span>
-      </div></a></li>
       <li><a href="https://workflowautomation.net/blog/standard-operating-procedure-sop" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">workflowautomation.net</span>
-        <span class="row-desc">用户痛点</span>
-        <span class="row-tail"></span>
-      </div></a></li>
-      <li><a href="https://en.m.wikipedia.org/wiki/Standard_operating_procedure" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">en.m.wikipedia.org</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
       </div></a></li>
@@ -204,13 +194,23 @@
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
       </div></a></li>
-      <li><a href="https://www.systemhub.com/guides/sop-examples/" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">systemhub.com</span>
+      <li><a href="https://en.wikipedia.org/wiki/Standard_operating_procedure" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">en.wikipedia.org</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
       </div></a></li>
-      <li><a href="https://en.wikipedia.org/wiki/Standard_operating_procedure" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">en.wikipedia.org</span>
+      <li><a href="https://hooosberg.com/sop/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">SOP.md</span>
+        <span class="row-desc">开源信息 · 编排 3 个以上 AI Agent 协作时，开发者用 SOP.md 写一份纯文本契约，声明每一步的路由条件、超时衰减规则与交接触发点，Agent 按约定顺序执行，改流程只改文档不改调度代码。</span>
+        <span class="row-tail">2026-12-05</span>
+      </div></a></li>
+      <li><a href="https://en.m.wikipedia.org/wiki/Standard_operating_procedure" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">en.m.wikipedia.org</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://www.systemhub.com/guides/sop-examples/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">systemhub.com</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
       </div></a></li>
@@ -252,7 +252,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1188 个 →
+        AI + 开发 共 1222 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -344,7 +344,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4031 个案例 · 178 份生意判断</span>
+    <span>4134 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-19</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

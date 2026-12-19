@@ -174,3 +174,49 @@
   usage_reason_en: 'Inference: aigit puts several agents'' conversations into one local group chat, reducing
     window switching and manual context transfer, so developers running multiple coding agents would choose
     it when they need to compare outputs in one place; sustained use has no public evidence yet.'
+- id: req-full-aigit-2026-12-19
+  project_slug: aigit
+  level: full
+  reviewed_at: '2026-12-19T01:45:22Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多编码代理并行时对话分散、结果难比对的需求；公开定位显示其把多个代理对话汇入本地群聊，结构推理上可减少切换与手工搬运，痛点刚性中等且交付路径可描述。
+    evidence_ids:
+    - ev-6cc62bc7da812276
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 168 增至 190，说明有开发者关注，但星标只属关注度，缺少用户反馈、案例或重复使用证据证明群聊已进入稳定工作流。
+    evidence_ids:
+    - ev-6cc62bc7da812276
+    - ev-1dcf52c2c42c0190
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未披露定价或付费路径；可能的买方是使用多代理的开发者或团队，这是判断而非已验证事实，且无收入或采购记录。
+    evidence_ids:
+    - ev-6cc62bc7da812276
+  - gate: truth
+    status: insufficient
+    reason: 材料只说明本地群聊与接入的代理名单，未说明冲突如何裁决、结果如何合并，也未披露人工确认边界与安全约束。
+    evidence_ids:
+    - ev-6cc62bc7da812276
+  next_validation: 收集 aigit 仓库的 README、issue 与 discussion，确认多代理对话如何汇总、冲突如何呈现，以及是否有用户报告重复使用或付费意愿。
+  market: ''
+  job: 开发者在同一代码库上同时运行 Claude Code、Codex 等多个编码代理时，需要把各代理的对话与输出集中到一处，比较差异、判断采纳哪份结果并协调冲突。
+  job_en: When developers run several coding agents such as Claude Code and Codex on the same codebase,
+    they need to bring the agents' conversations and outputs into one place, compare differences, decide
+    which results to accept and coordinate conflicts.
+  pain: 公开材料只给出产品定位，未直接记录用户抱怨；结构推理上，多代理分散在不同窗口和会话中，开发者需来回切换、复制上下文并手工比对，容易遗漏冲突或重复劳动。
+  pain_en: Public material gives only the product positioning, not recorded user complaints; structurally,
+    agents scattered across windows and sessions force developers to switch back and forth, copy context
+    and compare manually, risking missed conflicts or duplicated work.
+  current_alternative: 开发者通常分别打开各代理的终端或聊天窗口，靠人工复制粘贴、截图和笔记汇总结果，再自行判断合并。
+  current_alternative_en: Developers typically open each agent's terminal or chat window separately and
+    aggregate results through manual copy-paste, screenshots and notes, then judge and merge themselves.
+  usage_reason: 推断：aigit 把多个代理的对话放进同一本地群聊，省去开发者在窗口间切换和手工搬运上下文这一步，因此同时运行多个编码代理、需要集中比对输出的开发者会在该情境下选择它；是否长期留在工作流中尚无公开证据。
+  usage_reason_en: 'Inference: aigit puts several agents'' conversations into one local group chat, removing
+    the step of switching windows and manually transferring context, so developers running multiple coding
+    agents who need to compare outputs in one place would choose it in that situation; no public evidence
+    yet that it stays in the workflow long term.'

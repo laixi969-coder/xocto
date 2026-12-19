@@ -271,3 +271,53 @@
     uses a single Rust binary to turn a discontinued Echo Dot into a Wi-Fi voice satellite with a swappable
     backend, reducing the need to source and assemble replacement hardware; flashing and Wi-Fi setup remain
     manual, and public material does not report actual usage outcomes.'
+- id: req-full-dotdot-2026-12-19
+  project_slug: dotdot
+  level: full
+  reviewed_at: '2026-12-19T01:46:09Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决闲置停更 Echo Dot 无法接入自选语音 AI 后端的需求，痛点是原厂固件锁定生态、另购硬件有成本；公开仓库说明单文件即可把设备变为可换后端的 Wi-Fi 语音终端，交付路径可确定，属工作流结构推理。
+    evidence_ids:
+    - ev-0a1ef9e4476e3547
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏从 88 增至 103，说明开发者社区持续关注，但收藏只反映关注度，不能证明目标用户已形成持续使用共识；缺少 issue、讨论或部署反馈说明谁在何种场景实际使用。
+    evidence_ids:
+    - ev-0a1ef9e4476e3547
+    - ev-176b705789d9f962
+  - gate: model
+    status: insufficient
+    reason: 这是开源单文件项目，公开材料未披露定价、赞助或商业路径；钱可能来自爱好者自用或捐赠，属判断而非已验证事实，缺少付费或采购证据。
+    evidence_ids:
+    - ev-0a1ef9e4476e3547
+  - gate: truth
+    status: insufficient
+    reason: 公开说明承认刷机与 Wi-Fi 配置仍需用户手动完成，但缺少可复现的部署文档、issue 或实测记录来确认刷机成功率、语音延迟与安全边界，交付确定性尚未核验。
+    evidence_ids:
+    - ev-0a1ef9e4476e3547
+  next_validation: 追踪 dotdot 仓库的 issue、discussion 与 README 部署文档，确认实际部署者数量、刷机成功率与语音链路可复现性。
+  market: ''
+  job: 持有已停更的 2nd-gen Echo Dot 的 AI 硬件爱好者，在希望把闲置音箱接入 ChatGPT 或开源语音 AI 栈时，刷入 postmarketOS/Nura 与 dotdot
+    单文件，把设备变成可自由切换后端的 Wi-Fi 语音输入点。
+  job_en: AI hardware hobbyists who own a discontinued 2nd-gen Echo Dot flash postmarketOS/Nura and the
+    dotdot single binary to turn the idle speaker into a Wi-Fi voice satellite that can switch between
+    ChatGPT and open voice AI stacks.
+  pain: 公开事实只说明设备已停更、需刷机与手动配置 Wi-Fi；痛点强度与不采用代价属工作流结构推理：原厂固件把语音入口锁在 Alexa 生态，用户想用自选语音 AI 后端时缺少可改造的硬件入口，只能另购新硬件或放弃该设备。
+  pain_en: 'Public facts only show the device is discontinued and requires flashing plus manual Wi-Fi
+    setup; pain intensity is a workflow inference: stock firmware locks the voice entry point to Alexa,
+    so users wanting a self-chosen voice AI backend lack a modifiable hardware entry and must buy new
+    hardware or abandon the device.'
+  current_alternative: 公开材料未直接说明旧做法；结构推理下的替代是继续使用原厂 Alexa 固件、另购支持自定义后端的语音硬件，或自行拼装树莓派等语音终端。
+  current_alternative_en: Public materials do not state the prior approach directly; inferred alternatives
+    are keeping stock Alexa firmware, buying new voice hardware that supports custom backends, or assembling
+    a Raspberry Pi-style voice terminal by hand.
+  usage_reason: 推断：相较另购硬件或自行拼装，dotdot 以单个 Rust 二进制把已刷 postmarketOS 的 Echo Dot 变成可换后端的 Wi-Fi 语音终端，省去为新语音入口付费和从零搭建语音栈的步骤；持有闲置
+    Dot 且已接受刷机的爱好者会在想接入自选语音 AI 时选择它。
+  usage_reason_en: 'Inference: versus buying new hardware or assembling a stack from scratch, dotdot''s
+    single Rust binary turns a postmarketOS-flashed Echo Dot into a backend-switchable Wi-Fi voice terminal,
+    removing the cost of a new voice entry point and the work of building a voice stack; hobbyists with
+    an idle Dot who accept flashing would choose it when they want a self-chosen voice AI backend.'

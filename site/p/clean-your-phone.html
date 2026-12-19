@@ -82,59 +82,59 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-18</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-19</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开证据显示旧做法是 PC 端清理软件（CCleaner 等）扫描并清理临时文件与垃圾数据，以及手机设置中手动逐个卸载应用；前者不解释应用用途，后者要求用户自行判断哪些可删。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未说明用户当前如何清理手机应用；常见做法是系统设置中手动卸载或使用厂商自带清理工具，但这一点没有本项目证据支持。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
-      <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
+      <div><dt>xOcto 的判断</dt><dd><strong>解决问题，但需求刚性不足</strong>
         <p>趋势：&#39;AI 先解释再动手&#39;的谨慎技师模式可泛化到 PC 清理、智能家居审计、旧系统迁移等低频高恐惧场景。切入：面向 50 岁以上用户或刚换手机人群，做&#39;帮我把新手机收拾利索&#39;的单次付费服务，按卸载结果（清了什么、省了多少空间）收费而非订阅。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较手动逐个卸载或通用清理软件，该技能在卸载前先用日常语言解释每个应用的功能与风险，并只在用户逐项批准后执行、且全程可逆，从而省去用户自行查证包名与判断风险的步骤，降低误删系统组件的担忧；怕删错又想让手机变干净的非技术用户会因此选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪该技能公开仓库的 README、issue 与 discussion，核对是否披露支持机型、卸载可逆的恢复步骤及用户实际使用反馈。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较在设置中逐个翻找应用名称，该技能用日常语言解释每个应用并让用户逐项批准，可能降低误删风险；但缺少任何用户反馈或案例支持这一动机。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪该项目在 公开代码仓库 或 Claude Code 技能目录的仓库页面、README、issue 与 discussion，确认实际安装量、用户反馈及无 root 可逆卸载的部署文档。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>手机持有者（尤其是不懂技术、担心误删系统组件的普通用户）在手机预装应用多、存储吃紧或担心隐私时，通过 Claude Code 调用该技能，让 AI 逐一列出已安装应用并用日常语言解释功能与风险，用户逐项批准后完成卸载或隐私审查。</p>
-      <p>公开材料未提供用户抱怨原文，但结构推理可见痛点：预装与冗余应用占用存储、后台耗电并带来隐私风险，而用户看不懂包名与权限说明，不敢自行卸载，怕删掉系统组件导致手机异常；不处理的后果是存储持续紧张、隐私暴露面扩大。</p>
-      <strong>值得试用</strong>
+      <p>手机持有者在换机或存储告急时，通过 Claude Code 调用该技能，让 AI 逐一列出已安装应用并解释功能与风险，用户逐项批准后卸载不需要的应用。</p>
+      <p>公开材料未提供任何用户痛点证据；现有证据全部指向宾夕法尼亚州警方的 CLEAN 执法网络和词典释义，与手机清理无关，无法说明用户为何需要逐项解释应用。</p>
+      <strong>值得拆解</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决手机用户清理预装与冗余应用的需求，痛点是看不懂包名与权限、怕误删系统组件而不敢动手；公开证据显示旧做法是 CCleaner 类清理软件或手动卸载，均不解释应用用途。产品以逐项解释加批准后卸载、可逆交付，属工作流结构推理，非用户采用数据。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较手动逐个卸载或通用清理软件，该技能在卸载前先用日常语言解释每个应用的功能与风险，并只在用户逐项批准后执行、且全程可逆，从而省去用户自行查证包名与判断风险的步骤，降低误删系统组件的担忧；怕删错又想让手机变干净的非技术用户会因此选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪该技能公开仓库的 README、issue 与 discussion，核对是否披露支持机型、卸载可逆的恢复步骤及用户实际使用反馈。</p></div>
+        <div><span class="field-k">公开事实</span><p>手机持有者通过 Claude Code 调用该技能，AI 逐一列出已安装应用，用日常语言解释每个应用的功能与风险，用户逐项批准后 AI 才执行卸载。无需 root、全程可逆。当前仅为 Claude Code 技能文件，无独立应用形态或定价页。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较在设置中逐个翻找应用名称，该技能用日常语言解释每个应用并让用户逐项批准，可能降低误删风险；但缺少任何用户反馈或案例支持这一动机。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪该项目在 公开代码仓库 或 Claude Code 技能目录的仓库页面、README、issue 与 discussion，确认实际安装量、用户反馈及无 root 可逆卸载的部署文档。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">价值</span>
-            <strong>已有支持</strong>
+            <strong>存在反证</strong>
           </div>
-          <p>它解决手机用户清理预装与冗余应用的需求，痛点是看不懂包名与权限、怕误删系统组件而不敢动手；公开证据显示旧做法是 CCleaner 类清理软件或手动卸载，均不解释应用用途。产品以逐项解释加批准后卸载、可逆交付，属工作流结构推理，非用户采用数据。</p>
+          <p>产品主张帮助用户完成：“手机持有者通过 Claude Code 调用该技能，AI 逐一列出已安装应用，用日常语言解释每个应用的功能与风险，用户逐项批准后 AI 才执行卸载”。具体痛点强度与不采用代价尚未由用户证据核验。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料只有 CCleaner 等旧替代的说明与词典释义，未出现该技能自身的下载、收藏、issue 或用户评价，无法判断目标用户是否已注意到并持续使用；市场覆盖记录显示英文生态仅见项目发布、中文生态未发现。</p>
+          <p>价值闸门未通过，共识闸门未进入。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>这是判断而非已验证事实：该技能目前只是 Claude Code 技能文件，无独立应用形态与定价页，付费方可能是个人用户订阅或开发者赞助，但公开材料未给出任何付费路径或单位经济。</p>
+          <p>价值闸门未通过，模式闸门未进入。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>承诺的“无需 root、全程可逆、逐项批准”缺少可复现的公开验证：未见部署文档、issue 或实测记录说明卸载后如何恢复、哪些机型与系统版本适用，安全与人工边界尚不可核对。</p>
+          <p>价值闸门未通过，求真闸门未进入。</p>
         </article>
       </div>
     </details>
@@ -157,7 +157,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-18。未发现仅限该覆盖范围。 · 2026-12-18</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-19。未发现仅限该覆盖范围。 · 2026-12-19</p>
       </div>
     </div>
   </section>
@@ -183,15 +183,25 @@
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://github.com/Mingo07-dev/Clean_your_phone" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">Clean_your_phone</span>
-        <span class="row-desc">开源信息 · 手机持有者通过 Claude Code 调用该技能，AI 逐一列出已安装应用，用日常语言解释每个应用的功能与风险，用户逐项批准后 AI 才执行卸载。无需 root、全程可逆。当前仅为 Claude Code 技能文件，无独立应用形态或定价页。</span>
-        <span class="row-tail">2026-11-30</span>
+      <li><a href="https://www.pa.gov/agencies/psp/programs/law-enforcement-services/commonwealth-law-enforcement-assistance-network" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">pa.gov</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://cleannextest.pa.gov/nextest/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">cleannextest.pa.gov</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
       </div></a></li>
       <li><a href="https://www.merriam-webster.com/dictionary/clean" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">merriam-webster.com</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://github.com/Mingo07-dev/Clean_your_phone" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">Clean_your_phone</span>
+        <span class="row-desc">开源信息 · 手机持有者通过 Claude Code 调用该技能，AI 逐一列出已安装应用，用日常语言解释每个应用的功能与风险，用户逐项批准后 AI 才执行卸载。无需 root、全程可逆。当前仅为 Claude Code 技能文件，无独立应用形态或定价页。</span>
+        <span class="row-tail">2026-11-30</span>
       </div></a></li>
       <li><a href="https://www.ccleaner.com/ccleaner/download" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">ccleaner.com</span>
@@ -256,7 +266,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E7%94%9F%E6%B4%BB">
-        AI + 生活 共 359 个 →
+        AI + 生活 共 371 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -348,7 +358,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4031 个案例 · 178 份生意判断</span>
+    <span>4134 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-19</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

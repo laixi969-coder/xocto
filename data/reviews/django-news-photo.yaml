@@ -40,3 +40,48 @@
   usage_reason_en: 'Inference: compared with judging by eye or waiting for platform labels, uploading
     an image invokes face search and deepfake detection widgets to get an initial conclusion, lowering
     the barrier to self-checking and suiting quick pre-share checks and editorial triage.'
+- id: req-full-django-news-photo-2026-12-19
+  project_slug: django-news-photo
+  level: full
+  reviewed_at: '2026-12-19T01:46:05Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决转发前难以判断新闻照片真伪的需求，痛点是伪造图片逼真、误转有声誉与传播风险；旧做法是肉眼判断或依赖平台标注。仓库说明显示上传图片即调用人脸搜索与深度伪造检测组件，属工作流结构推理，检测准确度未核验。
+    evidence_ids:
+    - ev-b733fa833459e5eb
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星标等关注度指标，缺少用户评价、机构采用或事实核查团队使用案例，无法说明实际使用与持续采用。
+    evidence_ids:
+    - ev-b733fa833459e5eb
+  - gate: model
+    status: insufficient
+    reason: 开源项目，依赖第三方 FaceOnLive 检测组件，付费路径未披露；可能来自机构订阅或按次核查，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-b733fa833459e5eb
+  - gate: truth
+    status: challenged
+    reason: 深度伪造检测存在误判风险，结果需人工复核，且交付依赖第三方组件，承诺能否确定性交付未核验。
+    evidence_ids:
+    - ev-b733fa833459e5eb
+  next_validation: 收集该仓库 issue 与讨论中用户对检测准确度、误判情况和实际使用场景的公开反馈。
+  market: ''
+  job: 普通用户在社交平台看到流传的新闻照片、准备转发前，或事实核查编辑在核实热点图片时，上传图片核查其是否为 AI 生成或深度伪造，再决定是否转发或采信。
+  job_en: Ordinary users about to share a circulating news photo on social platforms, or fact-checking
+    editors verifying a trending image, upload it to check whether it is AI-generated or deepfaked before
+    deciding to share or trust it.
+  pain: 深度伪造图片日益逼真，转发错误信息会带来声誉与传播风险，而普通人缺少快速判断手段；编辑做初筛也需在多个取证工具间切换。
+  pain_en: Deepfaked images are increasingly convincing, sharing misinformation carries reputational and
+    spread risk, and ordinary people lack a quick way to judge; editors triaging also switch among multiple
+    forensics tools.
+  current_alternative: 凭肉眼判断、翻看评论区或依赖平台标注；编辑则用专业取证工具人工分析，或直接放弃核查。
+  current_alternative_en: Judging by eye, reading comment sections or relying on platform labels; editors
+    manually analyze with professional forensics tools, or skip verification altogether.
+  usage_reason: 推断：相较肉眼判断或等待平台标注，上传图片即可调用内嵌的人脸搜索与深度伪造检测组件得到初步结论，省去自行取证与多工具切换的门槛，适合普通用户转发前快速核查和编辑做初筛。
+  usage_reason_en: 'Inference: compared with judging by eye or waiting for platform labels, uploading
+    an image invokes the embedded face-search and deepfake-detection widgets to get an initial conclusion,
+    removing the barrier of self-forensics and tool switching, suiting quick pre-share checks and editorial
+    triage.'

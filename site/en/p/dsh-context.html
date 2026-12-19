@@ -82,21 +82,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-18</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-19</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Today users scroll raw transcripts, manually estimate token usage, or infer context state from whether the model&#39;s answers drift; DeepSeek Harness itself offers no visual panel for context composition and evolution.</dd></div>
+      <div><dt>What it replaces</dt><dd>Today users read raw session logs, restart the session and restate constraints, or rely indirectly on sibling context-workbench plugins such as dsh-damping&#39;s auto-compaction and local context dashboard.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>The trend is people needing to see an AI&#39;s working memory, or long chats fail silently. The entry is long writing, contracts, and code, where context must be watched, as a ledger a person can read. Judgment: a dashboard is hard to sell alone; pair it with an alert when context is full.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: instead of scrolling raw transcripts and guessing, the plugin&#39;s Context panel and command list context composition plus compaction and pruning events, turning post-hoc inference from bad answers into pre-emptive inspection of what was dropped—so developers debugging long sessions or needing stable constraints would reach for it when context nears its limit or answers drift.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: instead of reading logs, the plugin surfaces context composition, evolution and compaction/pruning events as a panel and command output, removing the step of comparing raw records line by line so developers can confirm what was cut and decide whether to re-supply it; the presence of several sibling context/workflow plugins suggests users are actively seeking this capability.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>Developers running long multi-turn or coding sessions in DeepSeek Harness need to inspect what the context currently contains—messages, tool outputs, file snippets—and what was dropped after compaction or pruning, so they can judge whether key facts survived and decide what to restore.</p>
-      <p>Context compaction and pruning happen silently in long sessions; the model can quietly drop earlier constraints or file contents, and users only notice through degraded answers, making diagnosis costly and error-prone.</p>
+      <p>Developers running long or multi-turn DeepSeek Harness sessions need to see what the context currently holds and what was dropped after compaction or pruning, so they can judge whether key facts survived and what to re-supply next.</p>
+      <p>Compaction and pruning happen silently: users only notice degraded answers or a model that &#39;forgot&#39; an earlier constraint, without being able to locate which content was cut; diagnosis means digging through raw logs or restarting the session, costing rework and unpredictable answer drift.</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -104,7 +104,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>See what this round of AI chat is holding and what it dropped, so key facts do not vanish quietly.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: instead of scrolling raw transcripts and guessing, the plugin&#39;s Context panel and command list context composition plus compaction and pruning events, turning post-hoc inference from bad answers into pre-emptive inspection of what was dropped—so developers debugging long sessions or needing stable constraints would reach for it when context nears its limit or answers drift.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: instead of reading logs, the plugin surfaces context composition, evolution and compaction/pruning events as a panel and command output, removing the step of comparing raw records line by line so developers can confirm what was cut and decide whether to re-supply it; the presence of several sibling context/workflow plugins suggests users are actively seeking this capability.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -114,6 +114,9 @@
             <strong>Supported</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://www.npmjs.com/package/dsh-damping" target="_blank" rel="noopener">dsh-damping · 2026-12-15 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -122,6 +125,7 @@
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
           <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://www.npmjs.com/package/dsh-damping" target="_blank" rel="noopener">dsh-damping · 2026-12-15 ↗</a>
             <a href="https://www.npmjs.com/package/dsh-workflow-canvas" target="_blank" rel="noopener">dsh-workflow-canvas · 2026-11-20 ↗</a>
           </div>
         </article>
@@ -160,7 +164,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-18</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-19</p>
       </div>
     </div>
   </section>
@@ -484,7 +488,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1188 in AI + Dev →
+        1222 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -576,7 +580,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4031 cases · 178 business reads</span>
+    <span>4134 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-19</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

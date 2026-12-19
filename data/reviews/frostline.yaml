@@ -41,3 +41,46 @@
   usage_reason_en: 'Inference: if it lets developers run iOS Simulator apps directly on their existing
     Linux development machines, it could reduce device switching or remote debugging steps; however, the
     specific actions and verifiable results are not disclosed.'
+- id: req-full-frostline-2026-12-19
+  project_slug: frostline
+  level: full
+  reviewed_at: '2026-12-19T01:46:39Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决在 ARM64 Linux 开发机上运行 iOS 模拟器应用的任务，但公开材料未说明旧流程痛点、失败后果或替代行为，价值结构无法还原。
+    evidence_ids:
+    - ev-2e58f91137ca83ed
+    - ev-2c39fc2c42fca3fd
+    - ev-a72eec8747d27226
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Frostline 官方文档或发布说明，核验其支持的 iOS 模拟器版本、运行限制、部署方式和许可条款。
+  market: ''
+  job: 移动应用开发者在 ARM64 Linux 开发机上处理 iOS 模拟器应用，以完成跨平台调试和测试。
+  job_en: Mobile app developers run iOS Simulator apps on ARM64 Linux development machines to complete
+    cross-platform debugging and testing.
+  pain: 公开材料未说明在 Linux 上运行 iOS 模拟器应用时具体卡在哪一步、失败后果是什么，也未说明用户已采取何种替代行为；现有证据只复述了任务，没有支持痛点强度。
+  pain_en: The public material does not describe which step fails when running iOS Simulator apps on Linux,
+    what the consequences are, or what alternatives users already adopt; the evidence only restates the
+    task and does not support pain intensity.
+  current_alternative: 公开材料未说明现有替代方式；使用 Mac 或远程设备是常见做法，但候选证据未支持这一点。
+  current_alternative_en: The public material does not describe current alternatives; using a Mac or a
+    remote device is common practice, but the candidate evidence does not support this.
+  usage_reason: 推断：若产品能让开发者在现有 Linux 开发机上直接运行 iOS 模拟器应用，可减少切换设备或远程调试的步骤；但具体输入、操作动作和可核对结果均未披露，无法说明用户为何会选择它。
+  usage_reason_en: 'Inference: if the product lets developers run iOS Simulator apps directly on their
+    existing Linux machines, it could reduce device switching or remote debugging steps; however, the
+    specific inputs, actions, and verifiable results are not disclosed, so the reason users would choose
+    it cannot be established.'

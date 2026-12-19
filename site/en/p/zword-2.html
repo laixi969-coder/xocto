@@ -83,21 +83,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-18</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-19</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Using Ghidra or IDA to inspect pseudocode function by function and manually jumping to the corresponding instructions and bytes for verification, or feeding binary snippets to a general AI agent without byte-level provenance.</dd></div>
+      <div><dt>What it replaces</dt><dd>The old approach indicated by public materials is using disassemblers/decompilers such as Ghidra or IDA, with engineers reading pseudocode function by function and manually tracing callers and references; zword&#39;s README positions itself as replacing that per-function manual reading step.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>Trend: AI agents are expanding from code generation into binary analysis, turning decompilation engines into natural-language-queryable middleware. Entry: sell per-analysis-task pricing to security teams or solo reverse engineers; embed into existing SOC/DFIR pipelines so analysts only confirm anomalous branches.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: zword returns the function, its callers, pseudocode, and the original byte evidence behind each answer in one call, removing the manual switching between decompiler and byte views; reverse engineers handling large binaries or needing auditable conclusions would therefore choose it for initial analysis.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: compared with reading function by function in Ghidra/IDA, zword decompiles the whole binary in one call and returns functions, callers, pseudocode, and the original bytes behind each answer, reducing manual reference tracing and cross-tool byte checking; reverse engineers who need to quickly determine unknown binary behavior with byte-traceable conclusions would choose it.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>A reverse engineer or security researcher analyzing a binary, library, firmware, or app package without source needs to locate functions, trace callers, and understand control flow and data structures to determine program behavior or investigate vulnerabilities.</p>
-      <p>Public materials indicate the old workflow requires reading Ghidra or IDA decompiler output function by function and repeatedly cross-checking pseudocode against raw instructions and bytes; this verification step is time-consuming and loses context in large binaries.</p>
+      <p>A reverse engineer or security researcher analyzing an unknown executable, firmware, or app package needs to recover readable C pseudocode, locate functions, callers, and control flow to determine what the program does.</p>
+      <p>Public materials contain no user complaints or quantified time cost, but the README implies the old workflow requires reading decompiled output function by function in Ghidra/IDA and manually following references; by structural inference, this per-function reading and reference tracing is the main friction in large-binary analysis, and missing byte-level provenance raises misjudgment risk.</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -105,7 +105,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>Reverse engineers feed a compiled binary to zword&#39;s AI agent, which decompiles the whole file in seconds and answers control-flow or data-structure questions with byte-level provenance, replacing the manual function-by-function reading of Ghidra or IDA output.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: zword returns the function, its callers, pseudocode, and the original byte evidence behind each answer in one call, removing the manual switching between decompiler and byte views; reverse engineers handling large binaries or needing auditable conclusions would therefore choose it for initial analysis.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with reading function by function in Ghidra/IDA, zword decompiles the whole binary in one call and returns functions, callers, pseudocode, and the original bytes behind each answer, reducing manual reference tracing and cross-tool byte checking; reverse engineers who need to quickly determine unknown binary behavior with byte-traceable conclusions would choose it.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -122,6 +122,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://zword.to/" target="_blank" rel="noopener">zword · 2026-12-07 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -158,7 +161,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-18</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-19</p>
       </div>
     </div>
   </section>
@@ -242,7 +245,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1188 in AI + Dev →
+        1222 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -334,7 +337,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4031 cases · 178 business reads</span>
+    <span>4134 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-19</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

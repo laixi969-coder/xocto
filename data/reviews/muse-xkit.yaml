@@ -266,3 +266,45 @@
     posts, comments, and trend lists using only the Python standard library with no key or cookie, removing
     credential application and API adaptation steps, so agent developers needing quick X data access would
     choose it for prototypes or lightweight monitoring.'
+- id: req-full-muse-xkit-2026-12-19
+  project_slug: muse-xkit
+  level: full
+  reviewed_at: '2026-12-19T01:47:46Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图让 AI agent 开发者免密钥读取 X 帖文与趋势，但公开证据中没有任何用户痛点、旧替代行为或不采用的后果，价值结构只能靠功能说明推测，无法确认需求刚性。
+    evidence_ids:
+    - ev-061c4ddc5e0b6aed
+    - ev-ccfcefa2d1f7959f
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该工具包的公开代码仓库（README、issue、discussion 与 star/复刻记录），确认开发者实际部署场景、替代的旧流程及抓取稳定性反馈。
+  market: ''
+  job: AI agent 开发者在搭建需要读取 X 帖文、评论或热搜的 agent 时，引入该 Python 工具包，把社交数据读取模块嵌入自己的管线，以完成内容抓取与趋势监控任务。
+  job_en: AI agent developers building agents that need X posts, comments, or trending topics embed this
+    Python toolkit as a social-data reading module in their pipeline to complete content-fetching and
+    trend-monitoring tasks.
+  pain: 公开材料未记录任何用户痛点：没有开发者抱怨 X API 申请门槛、密钥维护或接口版本适配的公开陈述，也没有 issue、评价或客户案例说明不解决该问题的代价。
+  pain_en: 'Public materials record no user pain: no developer statement about X API access barriers,
+    key maintenance, or endpoint version churn, and no issue, review, or customer case showing the cost
+    of leaving the problem unsolved.'
+  current_alternative: 公开材料未说明开发者目前如何获取 X 数据，也未说明该工具包实际替代了官方 API、第三方抓取库还是手工脚本。
+  current_alternative_en: 'Public materials do not show how developers currently obtain X data, nor what
+    the toolkit actually replaces: the official API, third-party scraping libraries, or ad-hoc scripts.'
+  usage_reason: 推断：免密钥、仅标准库的读取模块可省去凭证申请与依赖安装步骤，但缺少任何用户反馈或案例支持这一选择动机，无法确认开发者会因此选用它。
+  usage_reason_en: 'Inference: a key-free, stdlib-only reader could remove credential-application and
+    dependency-install steps, but no user feedback or case supports this motivation, so it is unconfirmed
+    that developers would choose it.'

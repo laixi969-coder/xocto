@@ -39,3 +39,47 @@
   usage_reason_en: 'Inference: if the menu bar aggregates usage across agents and resumes chats in one
     click, users could skip opening each dashboard to check; but supported agents and counting method
     are undisclosed, so the reason to choose it is not yet established.'
+- id: req-full-tinytoken-2026-12-19
+  project_slug: tinytoken
+  level: full
+  reviewed_at: '2026-12-19T01:49:09Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多代理并行时用量分散、对话中断后难以续接的需求；公开描述支持菜单栏查看用量与恢复对话的交付闭环，但痛点强度与不采用后果属工作流结构推理，缺少用户反馈佐证。
+    evidence_ids:
+    - ev-3669a0c2079c69af
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 公开资料 发布信息，无用户评价、采用数据或持续使用证据，无法判断多代理并行场景是否形成共识。
+    evidence_ids:
+    - ev-3669a0c2079c69af
+  - gate: model
+    status: insufficient
+    reason: 未披露定价或付费路径；可能的付费方是使用多个 AI 代理的 Mac 个人开发者或小团队，这是推断，不是已验证事实。
+    evidence_ids:
+    - ev-3669a0c2079c69af
+  - gate: truth
+    status: insufficient
+    reason: 未说明支持哪些代理、用量统计口径与对话恢复的可靠性，交付确定性无法核对；菜单栏形态本身不构成风险，但缺少部署文档或实测。
+    evidence_ids:
+    - ev-3669a0c2079c69af
+  next_validation: 收集 tinytoken 官方产品页或文档，确认支持的代理列表、用量统计口径与对话恢复方式。
+  market: ''
+  job: Mac 用户同时运行多个 AI 代理处理不同任务时，从菜单栏查看各代理的用量，并在某个对话中断后恢复该对话继续工作。
+  job_en: Mac users running multiple AI agents on different tasks check each agent's usage from the menu
+    bar and resume an interrupted chat to continue work.
+  pain: 公开材料只给出“追踪用量、恢复对话”的产品描述，未说明当前用量分散在何处、恢复对话为何困难；从多代理并行的工作流推断，用户需要在多个代理界面间切换核对用量，中断后还要重新定位会话，存在上下文丢失和重复操作的风险。
+  pain_en: Public materials only state that the product tracks usage and resumes chats, without saying
+    where usage currently lives or why resuming is hard; inferred from the parallel-agent workflow, users
+    must switch between agent interfaces to check usage and relocate sessions after interruption, risking
+    lost context and repeated steps.
+  current_alternative: 各代理自带的后台页面、命令行输出或手动记录；中断后重新打开原会话或凭记忆重建上下文。
+  current_alternative_en: Each agent's own dashboard, command-line output, or manual notes; after interruption,
+    reopening the original session or reconstructing context from memory.
+  usage_reason: 推断：若菜单栏能汇总多代理用量并直接恢复中断对话，用户可省去逐个打开后台核对和重新定位会话的步骤；但支持的代理范围与统计口径未披露，选择理由目前只建立在产品描述上。
+  usage_reason_en: 'Inference: if the menu bar aggregates usage across agents and resumes interrupted
+    chats directly, users skip opening each dashboard and relocating sessions; but supported agents and
+    counting method are undisclosed, so the reason to choose it rests only on the product description.'

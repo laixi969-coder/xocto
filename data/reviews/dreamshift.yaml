@@ -41,3 +41,44 @@
     a self-hosted background agent runs continuously on the user''s tools and connectors and returns only
     pending items, reducing monitoring steps and credential-leak concerns, which suits small teams that
     care about data boundaries.'
+- id: req-full-dreamshift-2026-12-19
+  project_slug: dreamshift
+  level: full
+  reviewed_at: '2026-12-19T01:46:08Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 候选声称解决跨系统重复操作与盯守痛点，但全部公开证据均为 Minecraft 恐怖模组说明，未出现任何代理、连接器或自托管产品事实，连需求与痛点都无法从证据还原。
+    evidence_ids:
+    - ev-f0f0b1ce5db315ba
+    - ev-e28bd23edde27947
+    - ev-3d83be76bfb8893e
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 检索 dreamshift 自托管代理产品的官网、公开代码仓库 仓库 README 与 issue，确认是否存在与 Minecraft 模组同名的独立产品及其实际功能描述。
+  market: ''
+  job: 候选摘要声称运营或行政人员处理跨系统重复任务时，让后台代理登录工具并执行多步操作，只交回待确认结果；但公开证据中没有任何材料描述这一任务。
+  job_en: The candidate summary claims operations or admin staff let a background agent log into tools
+    and run multi-step actions on repetitive cross-system tasks, returning only items needing confirmation;
+    however, no public evidence describes this job.
+  pain: 公开证据未提供任何关于跨系统重复操作耗时、盯守代理或凭据顾虑的用户痛点材料；现有证据全部指向 Minecraft 恐怖模组，与所述任务无关。
+  pain_en: No public evidence provides user pain about time-consuming cross-system work, supervising agents,
+    or credential concerns; all evidence points to a Minecraft horror mod unrelated to the claimed job.
+  current_alternative: 公开材料未显示任何替代方式；证据仅描述 Minecraft 玩家通过 slippage 进入 Dreamspace 的模组玩法，无法对应所述工作流。
+  current_alternative_en: No alternative is shown in public materials; the evidence only describes Minecraft
+    players entering Dreamspaces through slippages, which cannot map to the claimed workflow.
+  usage_reason: 无法从公开证据说明用户为何会选择该产品：所有引用证据均为 Minecraft 模组说明，未出现代理、连接器、自托管或待确认事项等任何产品事实。
+  usage_reason_en: 'No usage reason can be derived from public evidence: all cited evidence describes
+    a Minecraft mod, with no facts about agents, connectors, self-hosting, or pending confirmations.'

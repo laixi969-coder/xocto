@@ -83,59 +83,59 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-18</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-19</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料把 Lumo 明确定位为 ChatGPT 的隐私优先替代品（ev-a1eeffd299769ca2），说明当前替代方式是直接使用 ChatGPT 等云端通用助手；对数据敏感团队而言，替代做法还包括人工脱敏后提交，或干脆不用 AI 处理内部材料。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未记录目标开发者当前的替代做法；从产品定位看，可能的旧做法是直接使用云端通用 AI 助手或自建本地模型脚本，但这属于推断，未见用户行为证据。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
-      <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
+      <div><dt>xOcto 的判断</dt><dd><strong>解决问题，但需求刚性不足</strong>
         <p>趋势：Agent 开发正从云端 API 转向本地与私有部署，数据主权成为硬性约束。切入：医疗、律所、政务等数据不出境场景，按私有部署实例卖 Agent 平台，结果收费而非按席位。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较把材料直接贴进云端助手再人工脱敏，Lumo 通过本地模型接收推理任务、插件在内网连接工具与数据源、私有部署使数据不出网络边界，省去脱敏这一步并让合规团队可核对数据流向；因此处理内部代码、日志或配置的工程师在合规不允许外发数据时会选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 Lumo 官网定价页与私有部署/插件文档，以及公开仓库的 issue、discussion 与客户案例，确认实际部署场景、替代的旧流程与付费方式。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：若团队因合规不能把代码或日志发往云端，本地优先、数据不出边界的助手可省去自建模型服务与脱敏环节，因此合规受限的开发者可能选择它；但公开材料未提供任何用户选择或采用证据。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 Lumo 官网产品页与文档，确认是否真实提供多 Agent 协作、插件与私有部署能力，并查找公开客户案例或部署说明。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>数据敏感团队的软件工程师或 DevOps 工程师在需要把内部代码、日志或配置交给 AI 处理时，用本机或内网部署的 Lumo 搭建多 Agent 协作流，让本地模型完成推理、插件连接内部工具与数据源，最终交付一套数据不出网络边界的可运行工作流，输出再由人工确认。</p>
-      <p>公开材料显示 Lumo 定位为不存储对话、不用对话训练模型的隐私优先 AI 助手（ev-a1eeffd299769ca2、ev-722a935393bc77fa）。据此推断，痛点在于：把内部代码、日志或配置交给云端 AI 助手会带来数据外泄与合规风险，团队要么放弃 AI 辅助，要么手工脱敏后再提交，增加额外步骤且仍不放心。</p>
-      <strong>值得试用</strong>
+      <p>数据敏感团队的软件工程师或 DevOps 工程师，在需要把内部代码、日志或配置交给模型推理时，希望在本机或内网跑多 Agent 协作流并连接内部工具，完成分析或自动化任务且数据不出网络边界。</p>
+      <p>公开材料只说明 Lumo 是 Proton 的隐私优先 AI 助手，主打零访问加密与不记录对话；没有出现开发者对多 Agent 编排、插件扩展或私有部署的抱怨、workaround 或客户案例，因此“内网 Agent 工作流”这一痛点缺少公开证据。</p>
+      <strong>值得拆解</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决数据敏感团队用 AI 处理内部代码、日志与配置时的数据外泄与合规痛点，公开材料明确其为不存储对话、不用于训练的隐私优先 ChatGPT 替代品（ev-a1eeffd299769ca2、ev-722a935393bc77fa）。本地模型、插件与私有部署构成输入—动作—交付闭环，属工作流结构推理；不采用的代价是放弃 AI 辅助或承担外泄风险。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较把材料直接贴进云端助手再人工脱敏，Lumo 通过本地模型接收推理任务、插件在内网连接工具与数据源、私有部署使数据不出网络边界，省去脱敏这一步并让合规团队可核对数据流向；因此处理内部代码、日志或配置的工程师在合规不允许外发数据时会选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 Lumo 官网定价页与私有部署/插件文档，以及公开仓库的 issue、discussion 与客户案例，确认实际部署场景、替代的旧流程与付费方式。</p></div>
+        <div><span class="field-k">公开事实</span><p>数据敏感团队的开发者用它在本机或内网搭建多 Agent 协作流：本地模型接收推理任务，插件连接外部工具与数据源，私有部署后数据不出网络边界；交付一套可在内网运行的 Agent 工作流，输出仍需人工确认。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：若团队因合规不能把代码或日志发往云端，本地优先、数据不出边界的助手可省去自建模型服务与脱敏环节，因此合规受限的开发者可能选择它；但公开材料未提供任何用户选择或采用证据。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 Lumo 官网产品页与文档，确认是否真实提供多 Agent 协作、插件与私有部署能力，并查找公开客户案例或部署说明。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">价值</span>
-            <strong>已有支持</strong>
+            <strong>存在反证</strong>
           </div>
-          <p>它解决数据敏感团队用 AI 处理内部代码、日志与配置时的数据外泄与合规痛点，公开材料明确其为不存储对话、不用于训练的隐私优先 ChatGPT 替代品（ev-a1eeffd299769ca2、ev-722a935393bc77fa）。本地模型、插件与私有部署构成输入—动作—交付闭环，属工作流结构推理；不采用的代价是放弃 AI 辅助或承担外泄风险。</p>
+          <p>产品主张帮助用户完成：“数据敏感团队的开发者用它在本机或内网搭建多 Agent 协作流：本地模型接收推理任务，插件连接外部工具与数据源，私有部署后数据不出网络边界；交付一套可在内网运行的 Agent 工作流，输出仍需人工确认”。具体痛点强度与不采用代价尚未由用户证据核验。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料只说明产品定位与登录入口（ev-d0fb2673b18b30b4），未见目标开发者群体的采用、留存或重复使用证据；英文生态仅记录为 emerging，中文生态未发现覆盖，无法判断共识是否形成。</p>
+          <p>价值闸门未通过，共识闸门未进入。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料未披露定价、付费主体或单位经济；按产品形态推断买方可能是数据敏感行业的企业或团队（to B），但这是判断而非已验证事实，缺少付费路径证据。</p>
+          <p>价值闸门未通过，模式闸门未进入。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料未提供可复现的部署文档、插件与本地模型的实际交付结果，也未说明人工确认与安全边界如何落地；承诺能否确定性交付尚缺公开证据。</p>
+          <p>价值闸门未通过，求真闸门未进入。</p>
         </article>
       </div>
     </details>
@@ -158,7 +158,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-18。未发现仅限该覆盖范围。 · 2026-12-18</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-19。未发现仅限该覆盖范围。 · 2026-12-19</p>
       </div>
     </div>
   </section>
@@ -184,11 +184,6 @@
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://lumo.org.cn" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">lumo</span>
-        <span class="row-desc">开源信息 · 数据敏感团队的开发者用它在本机或内网搭建多 Agent 协作流：本地模型接收推理任务，插件连接外部工具与数据源，私有部署后数据不出网络边界；交付一套可在内网运行的 Agent 工作流，输出仍需人工确认。</span>
-        <span class="row-tail">2026-12-08</span>
-      </div></a></li>
       <li><a href="https://lumo.proton.me/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">lumo.proton.me</span>
         <span class="row-desc">用户痛点</span>
@@ -203,6 +198,11 @@
         <span class="row-name">account.proton.me</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://lumo.org.cn" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">lumo</span>
+        <span class="row-desc">开源信息 · 数据敏感团队的开发者用它在本机或内网搭建多 Agent 协作流：本地模型接收推理任务，插件连接外部工具与数据源，私有部署后数据不出网络边界；交付一套可在内网运行的 Agent 工作流，输出仍需人工确认。</span>
+        <span class="row-tail">2026-12-08</span>
       </div></a></li>
     </ul>
   </section>
@@ -242,7 +242,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1188 个 →
+        AI + 开发 共 1222 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -294,9 +294,9 @@
         <span class="pager-n">OpenGCUA</span>
       </a>
 
-      <a class="pager-item pager-next" href="../p/hi-harness-2.html">
+      <a class="pager-item pager-next" href="../p/openboard.html">
         <span class="pager-k">下一个</span>
-        <span class="pager-n">hi-harness</span>
+        <span class="pager-n">openboard</span>
       </a>
     </div>
   </nav>
@@ -334,7 +334,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4031 个案例 · 178 份生意判断</span>
+    <span>4134 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-19</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

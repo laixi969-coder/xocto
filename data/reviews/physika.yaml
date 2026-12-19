@@ -85,3 +85,45 @@
   usage_reason_en: 'Inference: compared with repeated baking in Blender, physika provides physics-simulation
     results directly to AI agents and may reduce waiting and rework; the repository gives no reproducible
     test, so the actual improvement is unconfirmed.'
+- id: req-full-physika-2026-12-19
+  project_slug: physika
+  level: full
+  reviewed_at: '2026-12-19T01:48:15Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决 Blender 破坏镜头中物理烘焙等待和结果检查的问题，但公开证据只有仓库摘要声称最高快 15 倍且更准确，缺少用户痛点陈述、旧流程描述或独立实测，无法确认痛点刚性与交付确定性。
+    evidence_ids:
+    - ev-2a1a0029bbecae78
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 physika 仓库中的可复现实测、接入文档或用户问题记录，以核验速度、准确性和实际使用情况。
+  market: ''
+  job: 动画或视觉特效制作人员在 Blender 中处理刚体、断裂和破坏镜头时，需要生成物理模拟结果并检查模拟是否正确，以减少烘焙等待。
+  job_en: Animation or VFX artists handling rigid-body, fracture, and destruction shots in Blender need
+    to generate physics-simulation results and check their correctness while reducing bake waiting time.
+  pain: 公开材料未提供任何用户痛点陈述、客户案例或独立实测；仓库摘要声称比 Blender 烘焙最高快 15 倍且更准确，但该声称本身不是用户痛点证据。
+  pain_en: The public materials provide no user pain statements, customer cases, or independent tests;
+    the repository summary claims up to 15x faster and more accurate than Blender bake, but that claim
+    is not itself evidence of user pain.
+  current_alternative: 公开材料未说明制作人员当前如何绕过该问题；按工作流结构推断，旧做法可能是使用 Blender 自带物理烘焙流程或手工调整模拟，但缺少公开事实确认。
+  current_alternative_en: The public materials do not state how artists currently work around this problem;
+    by workflow-structure inference, the old approach may be Blender's built-in physics baking or manual
+    simulation adjustment, but no public fact confirms it.
+  usage_reason: 推断：若 physika 能直接为 AI 代理提供物理模拟结果并减少 Blender 烘焙等待，制作人员可能在反复调整破坏镜头时选择它；但公开材料未给出接入流程、可复现实测或用户反馈，无法确认选择动机。
+  usage_reason_en: 'Inference: if physika can directly provide physics-simulation results to AI agents
+    and reduce Blender bake waiting, artists might choose it when iterating on destruction shots; however,
+    the public materials give no integration workflow, reproducible test, or user feedback, so the adoption
+    motive cannot be confirmed.'

@@ -38,3 +38,49 @@
   usage_reason_en: 'Inference: if the return format fits agents better, developers could skip parsing
     and cleaning web pages; but the return format and pricing are undisclosed, so the reason to choose
     it is not yet established.'
+- id: req-full-tinysearch-2026-12-19
+  project_slug: tinysearch
+  level: full
+  reviewed_at: '2026-12-19T01:49:07Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决代理需要联网检索网页信息的需求，痛点是通用搜索接口返回结果需额外解析清洗才能喂给模型；不采用的后果是开发者自建抓取与清洗管线。公开材料仅一句产品定位，故此为工作流结构推理，非用户陈述。
+    evidence_ids:
+    - ev-dabdc1cb1cf7d0f1
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 公开资料 发布页一条产品定位信息，无开发者调用量、讨论或案例，无法判断代理检索场景是否已被真实采用；中文生态检索亦未发现相关公开资料。
+    evidence_ids:
+    - ev-dabdc1cb1cf7d0f1
+    - ev-fe2838fa662cc239
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、计费方式或付费路径；按产品形态推断买方可能是调用 API 的开发者或其所在团队（to B/to C），但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-dabdc1cb1cf7d0f1
+  - gate: truth
+    status: insufficient
+    reason: 未说明返回格式、数据来源、延迟与稳定性，无法核对代理检索这一交付能否确定性发生；产品定位本身贴近代理检索的第一性目标，但承诺细节缺失。
+    evidence_ids:
+    - ev-dabdc1cb1cf7d0f1
+  next_validation: 收集 TinySearch 官方 API 文档或定价页，确认返回格式、数据来源与计费方式。
+  market: ''
+  job: 开发者在构建需要联网检索的代理时，把代理的查询请求交给 TinySearch 的搜索 API，取回网页信息供代理继续推理或生成答案。
+  job_en: Developers building agents that need web retrieval route the agent's queries through TinySearch's
+    search API to get web information back for further reasoning or answer generation.
+  pain: 公开材料只有一句“面向代理的搜索 API”，未说明现有搜索接口在代理场景下的具体不足；从工作流结构推断，代理需要机器可读、可直接喂给模型的检索结果，而通用搜索接口返回的网页结果通常需要额外解析与清洗，这是推断而非用户陈述。
+  pain_en: Public material is a single line, 'web search API built for agents', and does not state where
+    existing search interfaces fall short; by workflow inference, agents need machine-readable results
+    that can be fed to a model directly, while general search APIs typically return web results requiring
+    extra parsing and cleaning. This is inference, not a user statement.
+  current_alternative: 通用搜索 API（如 Bing、Google 搜索接口）、搜索引擎抓取，或自建检索与爬取管线。
+  current_alternative_en: General search APIs (e.g. Bing, Google search endpoints), search engine scraping,
+    or a self-built retrieval and crawling pipeline.
+  usage_reason: 推断：若 TinySearch 直接返回适配代理消费的结构化结果，开发者可省去自行抓取、解析与清洗网页这一步，因此在搭建联网代理、不想维护检索管线时会选择它；但返回格式与计费未披露，这一选择理由目前只是结构推断。
+  usage_reason_en: 'Inference: if TinySearch returns structured results ready for agent consumption, developers
+    skip the step of scraping, parsing and cleaning pages themselves, so they would pick it when building
+    web-enabled agents without wanting to maintain a retrieval pipeline; however the return format and
+    pricing are undisclosed, so this reason remains structural inference.'

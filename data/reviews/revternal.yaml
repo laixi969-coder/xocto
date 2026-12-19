@@ -39,3 +39,46 @@
   usage_reason: 推断：若 Revternal 能从演示内容直接输出结构化名单，可减少人工逐条记录和整理这一步，适合演示量大、需要快速筛选线索的销售团队。
   usage_reason_en: 'Inference: if Revternal outputs a structured list directly from demo content, it removes
     manual note-taking and compilation, suiting sales teams with many demos that need quick lead screening.'
+- id: req-full-revternal-2026-12-19
+  project_slug: revternal
+  level: full
+  reviewed_at: '2026-12-19T01:48:28Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决从产品演示中识别潜在客户并整理名单的需求，痛点在于人工观看、记录与汇总耗时且易遗漏；这是基于任务结构的推理，公开材料仅有一句定位说明。
+    evidence_ids:
+    - ev-0b653e00d255fa77
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品页一句话定位，缺少用户反馈、客户案例或采用数据，无法判断该场景是否形成共识或已有持续使用。
+    evidence_ids:
+    - ev-0b653e00d255fa77
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、买方或收费方式，无法判断收入路径；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-0b653e00d255fa77
+  - gate: truth
+    status: insufficient
+    reason: 未说明识别依据、输出名单格式、准确率与人工确认边界，交付能否确定性发生无法核验。
+    evidence_ids:
+    - ev-0b653e00d255fa77
+  next_validation: 收集 Revternal 官方产品页或定价页，核验其输入材料、输出名单格式、识别依据与收费方式。
+  market: ''
+  job: 销售或市场人员在观看或收到产品演示内容后，需要从演示中识别出潜在客户并整理成可跟进的名单。
+  job_en: Sales or marketing staff, after watching or receiving a product demo, need to identify potential
+    customers from the demo content and compile a follow-up list.
+  pain: 公开材料仅有一句产品定位，未提供用户抱怨或案例；从任务结构推断，人工反复观看演示、逐条记录线索并整理名单耗时且易遗漏，演示量大时筛选成本更高。
+  pain_en: Public material offers only a one-line positioning with no user complaints or cases; inferred
+    from task structure, manually re-watching demos, logging leads one by one and compiling lists is time-consuming
+    and error-prone, especially at high demo volume.
+  current_alternative: 人工观看演示并手工记录，或借助通用转录工具与表格软件整理线索。
+  current_alternative_en: Manually watching demos and taking notes, or using general transcription tools
+    and spreadsheets to compile leads.
+  usage_reason: 推断：若 Revternal 能从演示内容直接输出结构化潜在客户名单，就省去人工逐条记录与汇总这一步，适合演示量大、需要快速筛选线索的销售或市场团队；该动机尚无用户反馈佐证。
+  usage_reason_en: 'Inference: if Revternal outputs a structured prospect list directly from demo content,
+    it removes the manual note-taking and compilation step, suiting sales or marketing teams with many
+    demos needing quick lead screening; this motive lacks user-feedback support.'

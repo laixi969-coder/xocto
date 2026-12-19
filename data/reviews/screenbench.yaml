@@ -273,3 +273,50 @@
     before generating code — removing the step of compiling and pasting specs screen by screen and making
     cross-screen consistency checkable. Developers already using local agents on multi-screen UIs would
     pick it when a shared design system must hold.'
+- id: req-full-screenbench-2026-12-19
+  project_slug: screenbench
+  level: full
+  reviewed_at: '2026-12-19T01:48:37Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多屏应用开发中把设计系统交给 AI 编码代理的需求；公开材料显示开发者需手动粘贴设计系统，多屏组件与状态难以完整传递，导致代理生成不一致代码。
+    evidence_ids:
+    - ev-f87c88cc4ca3bc14
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 371 增至 400，说明社区关注；但无用户评价或使用案例，无法判断是否形成持续使用。
+    evidence_ids:
+    - ev-f87c88cc4ca3bc14
+    - ev-8026309a65d58088
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价或付费路径，可能面向开发者个人或团队收费，属推断。
+    evidence_ids:
+    - ev-f87c88cc4ca3bc14
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明 MCP 接入的稳定性、生成代码的一致性结果与人工审查边界，交付确定性未核验。
+    evidence_ids:
+    - ev-f87c88cc4ca3bc14
+  next_validation: 收集 Screenbench 官网定价页、部署文档或仓库 issue/discussion，确认 MCP 接入流程、生成一致性结果与付费路径。
+  market: ''
+  job: 前端工程师或全栈开发者使用 Claude Code、Cursor 等本地 AI 编码代理开发多屏应用时，需要把多屏 UI 设计系统中的组件与状态交给代理，使其生成跨屏一致的代码。
+  job_en: Frontend or full-stack developers using local AI coding agents such as Claude Code or Cursor
+    to build multi-screen apps need to hand the agent the components and states of a multi-screen UI design
+    system so it generates consistent code across screens.
+  pain: 公开材料显示，开发者需手动把设计系统粘进对话；多屏组件与状态难以完整传递，代理容易生成不一致的界面代码。
+  pain_en: Public materials show developers must manually paste the design system into the conversation;
+    multi-screen components and states are hard to convey fully, so the agent tends to generate inconsistent
+    UI code.
+  current_alternative: 手动复制粘贴设计系统到对话、在多个文件间切换，或依赖代理自行猜测组件与状态。
+  current_alternative_en: Manually copying and pasting the design system into the chat, switching between
+    files, or letting the agent guess components and states.
+  usage_reason: 推断：相较手动粘贴设计系统，Screenbench 通过 MCP 协议把多屏组件与状态以可视化工作台接入代理，代理可直接读取这些材料，减少逐屏复制粘贴和反复纠正不一致代码的步骤，因此使用本地
+    AI 编码代理做多屏应用的前端开发者会在需要跨屏一致时选择它。
+  usage_reason_en: 'Inference: compared with manually pasting the design system, Screenbench connects
+    multi-screen components and states to the agent via MCP as a visual workbench, so the agent can read
+    them directly, reducing per-screen copy-paste and repeated fixes for inconsistent code; frontend developers
+    using local AI coding agents for multi-screen apps would choose it when cross-screen consistency matters.'

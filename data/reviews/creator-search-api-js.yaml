@@ -40,3 +40,45 @@
   usage_reason_en: 'Inference: compared with manual platform-by-platform searching, it wraps photo search
     and deepfake detection into one call, cutting the step of checking each platform, which suits creators
     who need to report fake accounts quickly.'
+- id: req-full-creator-search-api-js-2026-12-19
+  project_slug: creator-search-api-js
+  level: full
+  reviewed_at: '2026-12-19T01:45:53Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决照片被盗用后难以定位假账号的问题，旧做法是逐平台手动搜索；这是基于产品说明的结构推理，检索覆盖与举报受理仍缺公开材料。
+    evidence_ids:
+    - ev-9b6dba718dcf54e0
+  - gate: consensus
+    status: insufficient
+    reason: 仓库有 48 星，属关注度信号，不能证明创作者持续使用或已形成稳定采用。
+    evidence_ids:
+    - ev-9b6dba718dcf54e0
+  - gate: model
+    status: insufficient
+    reason: 未披露定价，可能按检索次数向创作者或品牌方收费，属判断而非已验证事实。
+    evidence_ids:
+    - ev-9b6dba718dcf54e0
+  - gate: truth
+    status: insufficient
+    reason: 检索覆盖范围、误报率与举报是否被平台受理均无公开材料支持。
+    evidence_ids:
+    - ev-9b6dba718dcf54e0
+  next_validation: 收集该仓库的 README 或 issue 讨论，确认检索覆盖平台、调用成本与举报流程。
+  market: ''
+  job: 创作者或品牌方在发现自己的照片被盗用后，用该 Node.js 客户端检索照片出现的位置，并据此举报假账号。
+  job_en: Creators or brands whose photos are misused use this Node.js client to find where the photos
+    appear and report fake accounts.
+  pain: 假账号盗用照片冒充本人，逐平台人工搜索耗时且难以覆盖，举报前难以确认哪些账号在冒用。
+  pain_en: Fake accounts steal photos to impersonate the person; manual searching platform by platform
+    is slow and hard to cover, and it is hard to confirm which accounts are impersonating before reporting.
+  current_alternative: 在各平台手动搜索、使用平台举报入口，或雇人排查。
+  current_alternative_en: Manual searching on each platform, using platform report forms, or hiring someone
+    to investigate.
+  usage_reason: 推断：相较逐平台手动搜索，它把照片检索与深度伪造检测封装成一次调用，减少逐个平台查找的步骤，适合需要快速举报假账号的创作者。
+  usage_reason_en: 'Inference: compared with manual platform-by-platform searching, it wraps photo search
+    and deepfake detection into one call, cutting the step of checking each platform, which suits creators
+    who need to report fake accounts quickly.'

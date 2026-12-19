@@ -281,3 +281,54 @@
     engine executes B-rep solid creation and edits directly via MCP/CLI and exports STEP/IGES, removing
     the heavy runtime and mesh-to-solid conversion step; developers who need agents to reliably emit manufacturable
     solids would choose it.'
+- id: req-full-sculta-2026-12-19
+  project_slug: sculta
+  level: full
+  reviewed_at: '2026-12-19T01:48:38Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 AI 代理批量生成支架、外壳等结构化实体模型的需求，痛点是 headless Blender 的 953 MB 栈与脆弱 bpy 脚本；公开材料给出旧替代与交付路径，属工作流结构推理，尚无用户采用数据。
+    evidence_ids:
+    - ev-ed8f92bc89e71be5
+    - ev-9087bc14cfb3038d
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料仅说明项目定位为 headless Blender 的轻量替代，未见目标用户持续使用、部署案例或社区讨论证据，无法确认共识已形成。
+    evidence_ids:
+    - ev-490b5b3a401af30b
+    - ev-089ae3b5784865b1
+  - gate: model
+    status: insufficient
+    reason: 项目为开源引擎，公开材料未披露定价、付费主体或单位经济；钱可能来自开发者自用、企业集成或托管服务，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-7d53f66f96654b07
+    - ev-99f0b9194460052f
+  - gate: truth
+    status: insufficient
+    reason: 公开材料声称支持严格流形 CSG 布尔与事务快照，但缺少可复现的导出 STEP/IGES 结果、失败率或人工边界说明，交付确定性尚未核验。
+    evidence_ids:
+    - ev-b41d13fd6bbf9b50
+    - ev-c659e70e26b4886c
+  next_validation: 追踪 公开代码仓库 仓库的 issue、discussion 与 release 说明，确认是否有用户报告实际部署场景、替代的旧流程及 STEP/IGES 导出结果。
+  market: ''
+  job: AI 代理开发者或脚本化建模工程师在需要让代理批量生成支架、外壳等结构化零件变体时，把参数化建模指令交给引擎，产出可导出 STEP/IGES 的实体模型。
+  job_en: AI agent developers or scripted-modeling engineers need an agent to generate variations of structured
+    parts such as brackets or enclosures, feeding parametric modeling instructions to an engine that outputs
+    solid models exportable as STEP/IGES.
+  pain: 公开材料指出旧做法依赖 953 MB 的 headless Blender 桌面栈和脆弱的 bpy 脚本，代理执行布尔与网格建模时容易失败且管道沉重；不解决则代理无法稳定产出可用的参数化实体。
+  pain_en: Public materials state the old approach relies on a 953 MB headless Blender desktop stack and
+    brittle bpy scripting, making agent-driven boolean and mesh modeling fragile and the pipeline heavy;
+    without a fix, agents cannot reliably produce usable parametric solids.
+  current_alternative: 当前替代是 headless Blender 加 bpy 脚本，或由建模师在桌面编辑器中手动逐件摆放零件。
+  current_alternative_en: The current alternative is headless Blender with bpy scripting, or a modeler
+    manually positioning each part in a desktop editor.
+  usage_reason: 推断：相较 headless Blender 的 bpy 脚本，Sculta 用单一 1.2 MB 纯 Rust 二进制、声明式 Sculta-Pipe 语言、语义边/面选择器和默认严格流形
+    CSG 布尔，减少代理在脚本脆弱性和重型依赖上的失败步骤，因此需要代理稳定生成结构化零件变体的开发者会在自动化建模管道中选择它。
+  usage_reason_en: 'Inference: compared with headless Blender''s bpy scripting, Sculta uses a single 1.2
+    MB pure-Rust binary, a declarative Sculta-Pipe language, semantic edge/face selectors, and strict-by-default
+    manifold CSG booleans, reducing the fragile scripting and heavy-dependency steps; developers who need
+    agents to reliably generate structured part variations would therefore choose it in automated modeling
+    pipelines.'

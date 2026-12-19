@@ -85,3 +85,45 @@
     skip the step of screening changes segment by segment, so platform teams that merge large changes
     often are more likely to choose it; but the public material does not describe its review output form
     or false-positive handling, so the reason to choose it is not yet established.'
+- id: req-full-whiteboard-yc-w26-2-2026-12-19
+  project_slug: whiteboard-yc-w26-2
+  level: full
+  reviewed_at: '2026-12-19T01:49:21Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 万行级 PR 审查任务可从摘要推断，但所引证据全是通用在线白板页面，未出现任何代码审查能力、用户痛点或旧替代行为，需求与痛点无法由公开事实支撑。
+    evidence_ids:
+    - ev-9b11d7513eefbde9
+    - ev-7df0be9af2fde212
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Whiteboard 官方产品页或文档，确认其是否提供万行级 PR 代码审查功能、审查输出形式与误报处理方式。
+  market: ''
+  job: 工程团队的审查者在合并万行级 PR 前，需要处理大量代码改动，梳理变更范围并定位需要人工复核的风险点。
+  job_en: Before merging a 10k-line pull request, reviewers on engineering teams need to process a large
+    set of code changes, map the scope of the change, and locate risk points that require human review.
+  pain: 公开材料没有提供任何关于万行级 PR 审查痛点的用户反馈、案例或行为证据；只能从任务规模推断人工通读负担重，但无法确认这是否构成刚性痛点。
+  pain_en: The public materials provide no user feedback, case, or behavioral evidence about the pain
+    of reviewing 10k-line pull requests; the burden of manual reading can only be inferred from task size,
+    and it is not confirmed as a rigid pain point.
+  current_alternative: 公开材料未描述审查者当前如何绕过这一任务；所引证据均为通用在线白板产品页面，与代码审查替代方式无关。
+  current_alternative_en: The public materials do not describe how reviewers currently work around this
+    task; the cited evidence consists of generic online whiteboard product pages unrelated to code review
+    alternatives.
+  usage_reason: 无法判断用户为何会选择它：现有证据没有说明 Whiteboard 针对代码审查的具体动作、输出或相较旧做法的改善，因此使用理由缺少可核对依据。
+  usage_reason_en: 'It is not possible to judge why users would choose it: the available evidence does
+    not describe Whiteboard''s specific actions, outputs, or improvements over existing practice for code
+    review, so the usage rationale lacks verifiable support.'

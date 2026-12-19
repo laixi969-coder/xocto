@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#f3f4f7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0f1520" media="(prefers-color-scheme: dark)">
 <title>OpenCode · x-octo</title>
-<meta name="description" content="开发者在本地或浏览器中打开 OpenCode，让它读取代码仓库、执行修改并返回结果，以完成编码任务。本次 v2.6.0 将桌面端与网页端改为基于 Rune 的原生实现，具体交付流程与人工确认环节仍待核验。">
+<meta name="description" content="开发者在本地终端、桌面端或 IDE 中打开代码仓库时，OpenCode 让代理读取项目文件、修改代码并执行 shell 命令，用户拿到的是改动后的代码与命令结果，仍需自行确认是否合入。它本身不提供模型，需接入外部模型。">
 <link rel="canonical" href="https://xocto.vercel.app/p/goodbye-electron.html"><link rel="alternate" hreflang="zh-Hans" href="https://xocto.vercel.app/p/goodbye-electron.html">
 <link rel="alternate" hreflang="en" href="https://xocto.vercel.app/en/p/goodbye-electron.html">
 <link rel="alternate" hreflang="x-default" href="https://xocto.vercel.app/p/goodbye-electron.html">
@@ -14,13 +14,13 @@
 <meta property="og:site_name" content="x-octo">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:title" content="OpenCode · x-octo">
-<meta property="og:description" content="开发者在本地或浏览器中打开 OpenCode，让它读取代码仓库、执行修改并返回结果，以完成编码任务。本次 v2.6.0 将桌面端与网页端改为基于 Rune 的原生实现，具体交付流程与人工确认环节仍待核验。">
+<meta property="og:description" content="开发者在本地终端、桌面端或 IDE 中打开代码仓库时，OpenCode 让代理读取项目文件、修改代码并执行 shell 命令，用户拿到的是改动后的代码与命令结果，仍需自行确认是否合入。它本身不提供模型，需接入外部模型。">
 <meta property="og:url" content="https://xocto.vercel.app/p/goodbye-electron.html"><meta property="og:image" content="https://xocto.vercel.app/logo/logo-on-light.png">
 <meta property="og:image:alt" content="x-octo · AI 应用的生意判断">
 <meta name="twitter:card" content="summary">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="icon" type="image/png" href="../logo/mark-on-light.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@id": "https://xocto.vercel.app/p/goodbye-electron.html#webpage", "@type": "WebPage", "description": "\u5f00\u53d1\u8005\u5728\u672c\u5730\u6216\u6d4f\u89c8\u5668\u4e2d\u6253\u5f00 OpenCode\uff0c\u8ba9\u5b83\u8bfb\u53d6\u4ee3\u7801\u4ed3\u5e93\u3001\u6267\u884c\u4fee\u6539\u5e76\u8fd4\u56de\u7ed3\u679c\uff0c\u4ee5\u5b8c\u6210\u7f16\u7801\u4efb\u52a1\u3002\u672c\u6b21 v2.6.0 \u5c06\u684c\u9762\u7aef\u4e0e\u7f51\u9875\u7aef\u6539\u4e3a\u57fa\u4e8e Rune \u7684\u539f\u751f\u5b9e\u73b0\uff0c\u5177\u4f53\u4ea4\u4ed8\u6d41\u7a0b\u4e0e\u4eba\u5de5\u786e\u8ba4\u73af\u8282\u4ecd\u5f85\u6838\u9a8c\u3002", "inLanguage": "zh-CN", "isPartOf": {"@id": "https://xocto.vercel.app/#website"}, "name": "OpenCode", "url": "https://xocto.vercel.app/p/goodbye-electron.html"}, {"@id": "https://xocto.vercel.app/p/goodbye-electron.html#software", "@type": "SoftwareApplication", "applicationCategory": "AI + \u5f00\u53d1", "dateModified": "2026-12-19", "datePublished": "2026-12-18", "description": "\u5f00\u53d1\u8005\u5728\u672c\u5730\u6216\u6d4f\u89c8\u5668\u4e2d\u6253\u5f00 OpenCode\uff0c\u8ba9\u5b83\u8bfb\u53d6\u4ee3\u7801\u4ed3\u5e93\u3001\u6267\u884c\u4fee\u6539\u5e76\u8fd4\u56de\u7ed3\u679c\uff0c\u4ee5\u5b8c\u6210\u7f16\u7801\u4efb\u52a1\u3002\u672c\u6b21 v2.6.0 \u5c06\u684c\u9762\u7aef\u4e0e\u7f51\u9875\u7aef\u6539\u4e3a\u57fa\u4e8e Rune \u7684\u539f\u751f\u5b9e\u73b0\uff0c\u5177\u4f53\u4ea4\u4ed8\u6d41\u7a0b\u4e0e\u4eba\u5de5\u786e\u8ba4\u73af\u8282\u4ecd\u5f85\u6838\u9a8c\u3002", "inLanguage": "zh-CN", "mainEntityOfPage": {"@id": "https://xocto.vercel.app/p/goodbye-electron.html#webpage"}, "name": "OpenCode", "url": "https://xocto.vercel.app/p/goodbye-electron.html"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://xocto.vercel.app/", "name": "\u4eca\u65e5\u673a\u4f1a", "position": 1}, {"@type": "ListItem", "item": "https://xocto.vercel.app/products.html", "name": "\u673a\u4f1a\u5e93", "position": 2}, {"@type": "ListItem", "item": "https://xocto.vercel.app/p/goodbye-electron.html", "name": "OpenCode", "position": 3}]}]}</script><link rel="stylesheet" href="../style.css?v=5474137fbb55">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@id": "https://xocto.vercel.app/p/goodbye-electron.html#webpage", "@type": "WebPage", "description": "\u5f00\u53d1\u8005\u5728\u672c\u5730\u7ec8\u7aef\u3001\u684c\u9762\u7aef\u6216 IDE \u4e2d\u6253\u5f00\u4ee3\u7801\u4ed3\u5e93\u65f6\uff0cOpenCode \u8ba9\u4ee3\u7406\u8bfb\u53d6\u9879\u76ee\u6587\u4ef6\u3001\u4fee\u6539\u4ee3\u7801\u5e76\u6267\u884c shell \u547d\u4ee4\uff0c\u7528\u6237\u62ff\u5230\u7684\u662f\u6539\u52a8\u540e\u7684\u4ee3\u7801\u4e0e\u547d\u4ee4\u7ed3\u679c\uff0c\u4ecd\u9700\u81ea\u884c\u786e\u8ba4\u662f\u5426\u5408\u5165\u3002\u5b83\u672c\u8eab\u4e0d\u63d0\u4f9b\u6a21\u578b\uff0c\u9700\u63a5\u5165\u5916\u90e8\u6a21\u578b\u3002", "inLanguage": "zh-CN", "isPartOf": {"@id": "https://xocto.vercel.app/#website"}, "name": "OpenCode", "url": "https://xocto.vercel.app/p/goodbye-electron.html"}, {"@id": "https://xocto.vercel.app/p/goodbye-electron.html#software", "@type": "SoftwareApplication", "applicationCategory": "AI + \u5f00\u53d1", "dateModified": "2026-12-19", "datePublished": "2026-12-18", "description": "\u5f00\u53d1\u8005\u5728\u672c\u5730\u7ec8\u7aef\u3001\u684c\u9762\u7aef\u6216 IDE \u4e2d\u6253\u5f00\u4ee3\u7801\u4ed3\u5e93\u65f6\uff0cOpenCode \u8ba9\u4ee3\u7406\u8bfb\u53d6\u9879\u76ee\u6587\u4ef6\u3001\u4fee\u6539\u4ee3\u7801\u5e76\u6267\u884c shell \u547d\u4ee4\uff0c\u7528\u6237\u62ff\u5230\u7684\u662f\u6539\u52a8\u540e\u7684\u4ee3\u7801\u4e0e\u547d\u4ee4\u7ed3\u679c\uff0c\u4ecd\u9700\u81ea\u884c\u786e\u8ba4\u662f\u5426\u5408\u5165\u3002\u5b83\u672c\u8eab\u4e0d\u63d0\u4f9b\u6a21\u578b\uff0c\u9700\u63a5\u5165\u5916\u90e8\u6a21\u578b\u3002", "inLanguage": "zh-CN", "mainEntityOfPage": {"@id": "https://xocto.vercel.app/p/goodbye-electron.html#webpage"}, "name": "OpenCode", "url": "https://xocto.vercel.app/p/goodbye-electron.html"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://xocto.vercel.app/", "name": "\u4eca\u65e5\u673a\u4f1a", "position": 1}, {"@type": "ListItem", "item": "https://xocto.vercel.app/products.html", "name": "\u673a\u4f1a\u5e93", "position": 2}, {"@type": "ListItem", "item": "https://xocto.vercel.app/p/goodbye-electron.html", "name": "OpenCode", "position": 3}]}]}</script><link rel="stylesheet" href="../style.css?v=5474137fbb55">
 <link rel="stylesheet" href="../funding.css?v=5474137fbb55">
 <script>
   (function () {
@@ -66,7 +66,7 @@
       <div class="product-title-row">
         <h1>OpenCode</h1>
       </div>
-      <p class="product-lede">开发者在本地或浏览器中打开 OpenCode，让它读取代码仓库、执行修改并返回结果，以完成编码任务。本次 v2.6.0 将桌面端与网页端改为基于 Rune 的原生实现，具体交付流程与人工确认环节仍待核验。</p>
+      <p class="product-lede">开发者在本地终端、桌面端或 IDE 中打开代码仓库时，OpenCode 让代理读取项目文件、修改代码并执行 shell 命令，用户拿到的是改动后的代码与命令结果，仍需自行确认是否合入。它本身不提供模型，需接入外部模型。</p>
       <div class="meta product-meta">
 <span class="tag sig">收费待核实</span>        <span class="tag">早期</span>
 <span class="tag">开源项目</span><span class="tag">AI + 开发</span>      </div>
@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-18</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-19</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>开发者手动在编辑器中修改并运行测试，或使用其他编码助手与命令行代理。</dd></div>
+      <div><dt>替代了什么</dt><dd>开发者手工在编辑器与终端间切换，或使用其他闭源编码代理与 IDE 内置助手；OpenCode 自身不提供模型，需接入外部模型。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
-        <p>趋势是编码代理的客户端开始摆脱 Electron，转向原生运行时以降低分发与性能负担。切入可从需要本地代码访问和可控交付的团队入手，卖点放在可审计的修改结果，而非再做一个通用编码助手。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：OpenCode 直接读取仓库并执行修改，减少开发者逐文件定位和手工编辑的步骤；原生客户端则减少 Electron 带来的启动与资源负担，适合重视本地代码访问和客户端性能的开发者。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集 OpenCode 官方定价页或托管服务说明，以核验其付费路径。</dd></div>
+        <p>趋势：编码代理正从单一终端界面扩展到桌面与 IDE，并开始替换 Electron 这类通用外壳以降低分发与资源开销。切入：不与通用编码代理正面竞争，可从受监管行业的私有代码库入手，卖可审计的改动记录与本地部署，而非按席位收费。</p></dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较手工切换，OpenCode 让代理直接读取仓库、执行修改并运行命令，减少开发者搬运上下文与逐条输入命令的步骤；需要接入自选模型或偏好开源、本地运行的开发者会在处理私有仓库时选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集 OpenCode 官方定价或企业支持页面，确认其付费路径与部署方式。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>开发者在本地或浏览器中处理代码仓库时，用 OpenCode 读取项目文件、执行修改并查看结果，以完成编码任务。</p>
-      <p>跨文件修改需要反复定位、编辑和运行验证，手工操作负担重；Electron 客户端还带来体积与性能开销。</p>
+      <p>开发者在本地终端、桌面端或 IDE 中打开代码仓库时，让编码代理读取项目文件、跨文件修改代码并执行 shell 命令，以完成具体编码任务并自行确认是否合入。</p>
+      <p>跨文件修改与命令执行需要在编辑器、终端和文档之间反复切换并手工搬运上下文；公开材料未直接记录用户抱怨，但产品说明明确其动作是读取项目、写代码并运行 shell 命令，说明旧流程中这些步骤由开发者逐项承担。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决开发者跨文件修改代码时反复定位、编辑和验证的负担，旧流程明确，结构上成立。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：OpenCode 直接读取仓库并执行修改，减少开发者逐文件定位和手工编辑的步骤；原生客户端则减少 Electron 带来的启动与资源负担，适合重视本地代码访问和客户端性能的开发者。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集 OpenCode 官方定价页或托管服务说明，以核验其付费路径。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决开发者跨文件修改代码与执行命令时反复切换工具、手工搬运上下文的需求，痛点具体且旧流程明确；这是基于产品说明的工作流结构推理，公开材料未直接记录用户抱怨。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较手工切换，OpenCode 让代理直接读取仓库、执行修改并运行命令，减少开发者搬运上下文与逐条输入命令的步骤；需要接入自选模型或偏好开源、本地运行的开发者会在处理私有仓库时选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集 OpenCode 官方定价或企业支持页面，确认其付费路径与部署方式。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,28 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决开发者跨文件修改代码时反复定位、编辑和验证的负担，旧流程明确，结构上成立。</p>
+          <p>它解决开发者跨文件修改代码与执行命令时反复切换工具、手工搬运上下文的需求，痛点具体且旧流程明确；这是基于产品说明的工作流结构推理，公开材料未直接记录用户抱怨。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料只说明 OpenCode 可连接 200+ 模型并提供终端、桌面与 IDE 入口，缺少用户评价、持续采用或留存证据，关注度不能替代共识。</p>
+          <p>公开材料只说明产品可接入 200+ 模型提供商并支持免费开始，缺少采用规模、留存或客户案例，无法判断是否形成持续使用。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>OpenCode 自身不提供模型，用户需自备模型或接入第三方提供商，可能通过托管服务或企业支持收费，但公开材料未披露定价或付费路径。</p>
+          <p>开源且不自带模型，付费路径未在材料中披露；Console 提到推理服务与团队控制，可能来自托管推理或企业服务，属推断而非已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料确认它能读取项目、写代码并运行 shell 命令，但未说明修改结果如何校验、人工确认边界如何设置，原生实现能否稳定交付仍缺证据。</p>
+          <p>代理会直接修改代码并执行 shell 命令，安全边界与人工确认机制在材料中未说明，承诺能否确定性交付尚缺公开依据。</p>
         </article>
       </div>
     </details>
@@ -147,7 +147,7 @@
         <p class="note">市场对照 · 跨国机会</p>
       </div>
     </div>
-    <div class="meta">        <span class="tag">软件开发</span><span class="tag">开发者在本地或浏览器中处理代码仓库时，用 OpenCode 读取项目文件、执行修改并查看结果，以完成编码任务</span><span class="tag sig">跨国机会</span><span class="tag sig">社区热度 1020</span>    </div>
+    <div class="meta">        <span class="tag">软件开发</span><span class="tag">开发者在本地终端、桌面端或 IDE 中处理代码仓库时，让代理读取项目文件、修改代码并运行命令，以完成编码任务</span><span class="tag sig">跨国机会</span><span class="tag sig">社区热度 1020</span>    </div>
     <div class="product-markets">
       <div class="field">
         <span class="field-k">英文生态 · English-language market</span>
@@ -157,7 +157,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-18。未发现仅限该覆盖范围。 · 2026-12-18</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-19。未发现仅限该覆盖范围。 · 2026-12-19</p>
       </div>
     </div>
   </section>
@@ -183,10 +183,20 @@
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://opencode.ai/changelog/v2.6.0" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">opencode.ai</span>
-        <span class="row-desc">market_signal</span>
-        <span class="row-tail">2026-12-17</span>
+      <li><a href="https://www.perplexity.ai/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">perplexity.ai</span>
+        <span class="row-desc">市场对照</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://www.bing.com/ai" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">bing.com</span>
+        <span class="row-desc">市场对照</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://gemini.google/us/about/?hl=en" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">gemini.google</span>
+        <span class="row-desc">市场对照</span>
+        <span class="row-tail"></span>
       </div></a></li>
       <li><a href="https://opencode.uk.com/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">opencode.uk.com</span>
@@ -197,6 +207,16 @@
         <span class="row-name">opencode.ai</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://console.opencode.ai/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">console.opencode.ai</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://opencode.ai/changelog/v2.6.0" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">opencode.ai</span>
+        <span class="row-desc">market_signal</span>
+        <span class="row-tail">2026-12-17</span>
       </div></a></li>
       <li><a href="https://opencode.ai/download" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">opencode.ai</span>
@@ -241,7 +261,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1188 个 →
+        AI + 开发 共 1222 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -333,7 +353,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4031 个案例 · 178 份生意判断</span>
+    <span>4134 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-19</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

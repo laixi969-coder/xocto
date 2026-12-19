@@ -265,3 +265,53 @@
     teachers can adapt problems and labs for class and students can self-study by volume; teachers and
     students needing ready structured material would choose it. This is inference from delivery form,
     not confirmed by user feedback.
+- id: req-full-ai-xue-2026-12-19
+  project_slug: ai-xue
+  level: full
+  reviewed_at: '2026-12-19T01:45:22Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决高中 AI 通识课缺结构化教材与可动手实验的需求，痛点在于教师需自行拼凑课标内容与实验、学生缺连贯数学基础路径；公开材料显示已交付 178 页中文与 71 页英文第二册及 20
+      个边界练习，交付可确定，属工作流结构推理。
+    evidence_ids:
+    - ev-096587938f943031
+    - ev-81cd9f1a5670914d
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏从 920 增至 956 说明社区关注度上升，但收藏与复刻只反映关注，未见教师课堂部署、学生持续使用或公开评价，无法确认目标用户已将其留在工作流。
+    evidence_ids:
+    - ev-096587938f943031
+    - ev-81cd9f1a5670914d
+  - gate: model
+    status: insufficient
+    reason: 文本以 CC BY-NC-SA 4.0 免费发布、主题与脚本为 MIT，公开材料未见定价、付费主体或采购路径；这是商业证据缺口，不反推需求不存在，但付费方仍不清。
+    evidence_ids:
+    - ev-096587938f943031
+  - gate: truth
+    status: supported
+    reason: 公开仓库提供可下载的 Typst 源码与高清 PDF，实验与边界练习内容可复现，交付物确定存在；但课堂实际使用效果与人工边界尚无公开记录，属交付可确定而非效果已验证。
+    evidence_ids:
+    - ev-096587938f943031
+    - ev-81cd9f1a5670914d
+  next_validation: 追踪项目仓库的 issue、discussion 与 release 记录，查找教师课堂部署、学生使用反馈或学校采购的公开证据。
+  market: ''
+  job: 高中教师备 AI 通识课时，需要一套与课标对齐、含可动手实验的结构化教材；高中生自学 LLM 数学基础时，需要能读懂、能改、能练的材料。
+  job_en: High-school teachers preparing AI literacy lessons need a structured, curriculum-aligned textbook
+    with hands-on labs; students self-studying LLM math foundations need readable, editable, practice-ready
+    material.
+  pain: 公开材料显示 AI 通识课教材稀缺且多为零散讲义，教师需自行拼凑课标内容与实验，学生缺少从数学基础到边界练习的连贯路径；不解决的后果是备课成本高、实验难落地。
+  pain_en: Public materials show AI literacy textbooks are scarce and mostly scattered handouts; teachers
+    must assemble curriculum content and labs themselves, and students lack a coherent path from math
+    foundations to boundary exercises, raising prep cost and making labs hard to run.
+  current_alternative: 教师通常自行搜集零散讲义、开源课件或商业教材片段拼凑；学生依赖通用科普文章或视频，缺少可自改源码、可复现实验的结构化文本。
+  current_alternative_en: Teachers typically stitch together scattered handouts, open courseware, or commercial
+    textbook excerpts; students rely on general science articles or videos, lacking structured text with
+    editable source and reproducible labs.
+  usage_reason: 相较拼凑旧讲义，产品以 CC BY-NC-SA 4.0 免费提供上下两册 178 页中文与 71 页英文第二册（含 20 个边界练习），并开放 Typst 源码与交互实验，教师可直接改主题与脚本适配课堂，学生可边读边跑实验，减少找材料与搭实验两步负担（推断）。
+  usage_reason_en: Compared with assembling old handouts, the product offers free CC BY-NC-SA 4.0 Chinese
+    Vol. 1–2 (178p) and English Vol. 2 (71p, 20 boundary exercises) with open Typst source and interactive
+    labs, so teachers can retheme and adapt scripts for class and students can run labs while reading,
+    cutting the steps of sourcing material and building labs (inference).

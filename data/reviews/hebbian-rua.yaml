@@ -41,3 +41,47 @@
     actions, engineers avoid rewriting scripts for each new task and skip a programming and teaching step
     when tasks change, so they would choose it in frequent task-switching debugging; actual control precision
     and safety confirmation are not disclosed.'
+- id: req-full-hebbian-rua-2026-12-19
+  project_slug: hebbian-rua
+  level: full
+  reviewed_at: '2026-12-19T01:47:00Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决机器人调试中把任务指令转成控制动作的需求，痛点是改任务就要重写脚本或重新示教，旧流程明确；公开材料仅有一句定位，价值判断基于工作流结构推理。
+    evidence_ids:
+    - ev-a03fa58d37574c33
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品发布页的一句定位，没有用户评价、客户案例或采用数据，无法判断工程师是否已接受这种控制方式。
+    evidence_ids:
+    - ev-a03fa58d37574c33
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、买方是机器人厂商还是集成商，也未说明按席位还是按部署收费，付费路径不明。
+    evidence_ids:
+    - ev-a03fa58d37574c33
+  - gate: truth
+    status: insufficient
+    reason: 未说明支持哪些机器人、控制接口和安全边界，承诺能否确定性交付无法核对。
+    evidence_ids:
+    - ev-a03fa58d37574c33
+  next_validation: 收集 Hebbian RUA 官方文档或演示，确认其支持的机器人类型、控制接口与安全确认机制。
+  market: ''
+  job: 机器人集成工程师在调试机械臂或移动机器人时，把自然语言或高层任务指令转成机器人可执行的控制动作，并确认动作安全落地。
+  job_en: Robotics integration engineers debugging arms or mobile robots turn natural-language or high-level
+    task instructions into executable robot control actions and confirm safe execution.
+  pain: 现有做法要手写控制脚本或逐条示教，改一个任务就要重新编程和测试，调试周期长且依赖熟练工程师；公开材料只有一句产品定位，痛点是基于工作流结构的推断。
+  pain_en: The current approach requires hand-written control scripts or point-by-point teaching; changing
+    a task means reprogramming and retesting, which is slow and depends on skilled engineers. Public materials
+    only give a one-line positioning, so the pain is inferred from workflow structure.
+  current_alternative: 手写 ROS 或厂商 SDK 脚本、示教器逐点编程，以及通用大模型加人工转译。
+  current_alternative_en: Hand-written ROS or vendor SDK scripts, teach-pendant point programming, and
+    general-purpose LLMs with manual translation.
+  usage_reason: 推断：若它能把自然语言指令直接转成可执行控制动作，工程师就不必为每个新任务重写脚本，改任务时少一步编程和示教，因此会在频繁换任务的调试场景选择它；实际控制精度与安全确认尚未披露。
+  usage_reason_en: 'Inference: if it turns natural-language instructions directly into executable control
+    actions, engineers avoid rewriting scripts for each new task and skip a programming and teaching step
+    when tasks change, so they would choose it in frequent task-switching debugging; actual control precision
+    and safety confirmation are not disclosed.'

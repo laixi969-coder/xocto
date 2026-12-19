@@ -39,3 +39,44 @@
   usage_reason_en: 'Inference: if generated scenes are editable and importable into training pipelines,
     teams skip modeling from scratch and would choose it when rapidly expanding test scenes; output compatibility
     is unverified.'
+- id: req-full-infinomni-2026-12-19
+  project_slug: infinomni
+  level: full
+  reviewed_at: '2026-12-19T01:47:10Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开材料仅有一句产品描述，未说明用户任务、痛点、当前替代方式或不采用的后果；无法确认手工搭建仿真场景的痛点强度，也无法还原产品如何完成交付。
+    evidence_ids:
+    - ev-32083c2f69d5053f
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Infinomni 官方文档或演示中关于输入输出格式、物理仿真精度及与主流训练管线兼容性的公开说明。
+  market: ''
+  job: 机器人或自动驾驶团队在训练前，用文字或素材搭建可编辑的 3D 仿真场景，用于测试和训练。
+  job_en: Robotics or autonomous-driving teams build editable 3D simulation scenes from text or assets
+    before training, for testing and training.
+  pain: 公开材料仅有一句产品描述，未提供用户痛点证据；无法确认手工搭建仿真场景是否耗时、场景多样性是否不足，或团队当前遇到的具体障碍。
+  pain_en: Public materials contain only a one-line product description with no user pain evidence; it
+    is unclear whether manually building simulation scenes is time-consuming, whether scene diversity
+    is insufficient, or what specific obstacles teams face.
+  current_alternative: 公开材料未说明当前替代方式；无法确认团队是使用仿真软件手工建模、采购现成场景库，还是采用其他生成工具。
+  current_alternative_en: Public materials do not describe current alternatives; it is unclear whether
+    teams manually model in simulation software, buy existing scene libraries, or use other generation
+    tools.
+  usage_reason: 公开材料未说明输入格式、输出格式、是否可编辑以及能否接入训练管线；无法判断用户相较旧做法会因哪一步负担减少而选择它。
+  usage_reason_en: Public materials do not state input format, output format, editability, or training-pipeline
+    compatibility; it is impossible to judge which burden reduction would lead users to choose it over
+    current practice.

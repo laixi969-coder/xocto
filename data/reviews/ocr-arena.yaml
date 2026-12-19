@@ -41,3 +41,49 @@
   usage_reason_en: 'Inference: if OCR Arena lets users upload their own samples and directly get side-by-side
     results, it removes the step of integrating each service and manually collating comparisons, so developers
     selecting or migrating OCR would try it on real documents.'
+- id: req-full-ocr-arena-2026-12-19
+  project_slug: ocr-arena
+  level: full
+  reviewed_at: '2026-12-19T01:47:56Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 OCR 选型时厂商演示与真实文档不符、逐个接入测试成本高的问题；公开材料显示 OCR 准确率受版式、语言和图像质量影响，免费在线工具只做单次识别，结构上成立但具体评测流程尚未披露。
+    evidence_ids:
+    - ev-10029761dbe41243
+    - ev-6c7af62faffad431
+    - ev-dc59521d20de630a
+  - gate: consensus
+    status: insufficient
+    reason: 仅有少量社区讨论，没有用户反馈或客户案例说明谁在使用、是否重复使用；公开关注不能替代持续采用证据。
+    evidence_ids:
+    - ev-72cb50520f5e259d
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、付费方或按次收费方式；开发者工具可能由个人或团队付费，但这是推断，不是已验证事实。
+    evidence_ids:
+    - ev-fd7ce8d42eeb1d2d
+  - gate: truth
+    status: insufficient
+    reason: 未说明评测是否可复现、是否保留样本、结果如何评分，交付确定性尚无法核对。
+    evidence_ids:
+    - ev-6c7af62faffad431
+  next_validation: 收集 OCR Arena 官方页面或文档中的评测流程、支持模型与定价信息，确认其是否允许用户上传自有样本并输出可复现的对比结果。
+  market: ''
+  job: 开发者在 OCR 选型或迁移前，用同一批扫描件、票据或文档图片比较多个 OCR 服务的识别结果，以决定采用哪套方案。
+  job_en: Before selecting or migrating an OCR service, developers compare multiple OCR services on the
+    same batch of scans, receipts, or document images to decide which option to adopt.
+  pain: OCR 准确率高度依赖文档版式、语言和图像质量，厂商演示难以代表真实样本；逐个接入测试需要写脚本、整理结果，选型成本高。
+  pain_en: OCR accuracy depends heavily on document layout, language, and image quality, so vendor demos
+    poorly represent real samples; testing each service requires scripting and result collation, making
+    selection costly.
+  current_alternative: 开发者通常自行写脚本调用多个 OCR 接口并人工比对输出，或依赖厂商公开基准和口碑；PDF24、OnlineOCR 等免费在线工具只做单次识别，不提供多服务对比。
+  current_alternative_en: Developers typically write scripts to call multiple OCR APIs and compare outputs
+    manually, or rely on vendor-published benchmarks and word of mouth; free online tools such as PDF24
+    and OnlineOCR only perform single-service recognition and do not offer multi-service comparison.
+  usage_reason: 推断：若 OCR Arena 能让用户上传自有样本并直接得到并排识别结果，就省去逐个接入和人工整理比对这一步，因此正在做 OCR 选型或迁移的开发者会在真实文档上试用它。
+  usage_reason_en: 'Inference: if OCR Arena lets users upload their own samples and directly get side-by-side
+    recognition results, it removes the step of integrating each service and manually collating comparisons,
+    so developers selecting or migrating OCR would try it on real documents.'

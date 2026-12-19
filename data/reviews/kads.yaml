@@ -40,3 +40,43 @@
   usage_reason_en: 'Inference: if KADS can read account data and output budget-increase or pause recommendations,
     marketers could skip item-by-item report comparison; however, public materials do not describe inputs,
     outputs, or accuracy, so it is not yet confirmed to be less work than existing reporting tools.'
+- id: req-full-kads-2026-12-19
+  project_slug: kads
+  level: full
+  reviewed_at: '2026-12-19T01:47:09Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决效果营销人员判断预算与素材的问题，但公开材料只有一句定位，未说明输入数据、具体动作和交付结果，痛点与旧流程无法还原。
+    evidence_ids:
+    - ev-28b13d7b33693959
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 KADS 官方产品页或文档，确认其读取哪些广告账户数据、输出何种建议以及是否有人工确认环节。
+  market: ''
+  job: 效果营销人员或投放负责人在复盘广告账户时，需要从投放数据中判断哪些素材和受众值得加预算，并据此调整投放计划。
+  job_en: Performance marketers or media buyers reviewing an ad account need to judge from campaign data
+    which creatives and audiences deserve more budget, then adjust the plan.
+  pain: 公开材料只有一句定位“Turn your AI into a top 1% performance marketer”，未说明投放数据如何输入、AI 输出什么、人工如何确认，因此无法从公开事实还原具体痛点；只能推断人工比对报表耗时且易漏掉下滑广告组。
+  pain_en: Public material offers only the tagline 'Turn your AI into a top 1% performance marketer' and
+    does not describe data inputs, AI outputs, or human confirmation, so no concrete pain can be established
+    from public facts; the slow, error-prone manual report comparison is only an inference.
+  current_alternative: 公开材料未提及现有替代方式；按行业惯例推断为广告平台后台报表、电子表格与人工经验判断。
+  current_alternative_en: Public material names no current alternative; by industry convention it is inferred
+    to be ad platform dashboards, spreadsheets, and manual judgment.
+  usage_reason: 推断：若 KADS 能直接读取账户数据并输出加预算或停投建议，营销人员可省去逐项比对报表的步骤；但公开材料未说明输入、输出与准确性，无法确认它比现有报表工具更省事。
+  usage_reason_en: 'Inference: if KADS can read account data and output budget-increase or pause recommendations,
+    marketers could skip item-by-item report comparison; however, public materials do not describe inputs,
+    outputs, or accuracy, so it is not confirmed to be less work than existing reporting tools.'

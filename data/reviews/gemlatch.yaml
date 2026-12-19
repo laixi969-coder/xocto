@@ -277,3 +277,56 @@
     connects Gemini Web to local coding agents via official MCP and uses sandboxed patches and rollback
     to reduce manual transfer and uncontrolled edits; engineers choose it when they want to use Gemini
     free quota for subtasks with rollbackable code changes.'
+- id: req-full-gemlatch-2026-12-19
+  project_slug: gemlatch
+  level: full
+  reviewed_at: '2026-12-19T01:46:52Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决工程师在本地编码代理中调用子代理时主代理 token 消耗高、等待久的问题，并针对 Gemini 网页端界面变动设置 fail-closed 发送门禁。公开材料未给出用户抱怨或案例，但产品定位、MCP
+      接入、沙箱补丁与回滚足以还原任务闭环，属工作流结构推理。
+    evidence_ids:
+    - ev-f67edb6a390c924e
+    - ev-96ece31722d8bffe
+  - gate: consensus
+    status: insufficient
+    reason: 公开代码仓库 仓库有 457 至 468 个 star，说明开发者社区注意到该项目；但 star 只反映关注度，公开材料没有 issue、discussion 或用户反馈证明目标工程师已持续把它留在编码工作流中。
+    evidence_ids:
+    - ev-f67edb6a390c924e
+    - ev-4d5f528ed7f88e00
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或收入路径；从产品形态推断，可能由使用免费 Gemini 额度节省主代理 token 的个人开发者或团队付费，但这是判断而非已验证事实，缺少定价页与采购记录。
+    evidence_ids:
+    - ev-ea4f8817e8dba856
+  - gate: truth
+    status: supported
+    reason: 发布说明显示产品通过文本与无障碍属性定位 Gemini 的 Chat/Task 控件，切换后校验选中状态，无法验证 Task 时以退出码 13 阻止发送；仓库说明默认启用协议安全的密钥脱敏，并支持沙箱补丁与回滚，交付与安全边界有公开依据。
+    evidence_ids:
+    - ev-96ece31722d8bffe
+    - ev-ea4f8817e8dba856
+  next_validation: 追踪 公开代码仓库 仓库的 issue 与 discussion，收集目标工程师在何种编码任务中部署 gemlatch、替代了哪一步旧流程，以及是否出现持续使用或付费意愿的公开记录。
+  market: ''
+  job: 使用 Claude Code、Cursor 等本地编码代理的工程师，在需要让子代理批量修改代码但主代理 token 额度紧张或等待成本高时，把 Gemini 网页端接入本地工作区，完成代码修改并安全回滚。
+  job_en: Engineers using local coding agents such as Claude Code or Cursor, when they need a subagent
+    to batch-edit code but main-agent token quota is tight or waiting is costly, connect Gemini Web to
+    the local workspace to perform edits with safe rollback.
+  pain: 公开材料显示产品主打“0-token-wait subagent”和“省额子代理”，说明目标痛点是主编码代理的 token 消耗与等待成本；同时 Gemini 网页端界面会变动，需要 fail-closed
+    发送门禁，说明接入稳定性也是实际摩擦。这是从产品定位与发布说明作出的结构推理，尚无用户抱怨或案例直接佐证。
+  pain_en: Public materials position the product as a '0-token-wait subagent' and quota-saving subagent,
+    indicating the target pain is main coding agent token consumption and waiting cost; Gemini Web UI
+    changes also require a fail-closed send gate, indicating integration stability is a real friction.
+    This is structural inference from positioning and release notes, not direct user complaints or cases.
+  current_alternative: 公开材料未直接描述旧流程；从产品定位推断，用户当前可能手动在 Gemini 网页端复制粘贴代码、在多个工具间切换，或直接消耗主编码代理的付费 token 完成子任务。
+  current_alternative_en: Public materials do not directly describe the old workflow; inferred from positioning,
+    users may currently copy-paste code manually in Gemini Web, switch between tools, or spend paid main-agent
+    tokens on subtasks.
+  usage_reason: 推断：相较手动复制粘贴或消耗主代理 token，gemlatch 通过官方 MCP 把 Gemini 网页端作为本地子代理接入，直接在工作区执行沙箱补丁并支持回滚，减少手动搬运代码和主代理额度消耗；在
+    Gemini 界面变动时以退出码 13 阻止未验证发送，降低误操作风险。
+  usage_reason_en: 'Inference: compared with manual copy-paste or spending main-agent tokens, gemlatch
+    connects Gemini Web as a local subagent via official MCP, applies sandboxed patches in the workspace
+    with rollback, reducing manual code transfer and main-agent quota use; when Gemini UI changes, it
+    exits with code 13 instead of sending unverified prompts, lowering misoperation risk.'

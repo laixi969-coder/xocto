@@ -40,3 +40,48 @@
   usage_reason_en: 'Inference: if outputs can enter concept discussion directly, users skip the first
     step of modeling from scratch and would choose it when comparing several residential schemes quickly;
     whether drawings are usable for permits is unverified.'
+- id: req-full-ichi-go-2026-12-19
+  project_slug: ichi-go
+  level: full
+  reviewed_at: '2026-12-19T01:47:03Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决住宅方案初期把文字需求转成三维模型与报建图纸的需求，痛点是从零建模和反复改图；官方称设计与审批共用同一套规范与文档。此为工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-da93f26b2541fc9d
+    - ev-8b2fc99e7cfa7d1a
+  - gate: consensus
+    status: insufficient
+    reason: 仅有官网一句定位描述，没有用户评价、客户案例或采用数据，强场景是否成立尚不清楚；同名的 WHO 分类与服装店证据与该项目无关。
+    evidence_ids:
+    - ev-da93f26b2541fc9d
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价与买方，可能由设计工作室、施工方或自建房业主付费，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-0691a06c2d377152
+  - gate: truth
+    status: insufficient
+    reason: 报建图纸需满足当地规范并由人工复核，官网未说明输出图纸格式、适用地区及人工复核环节，交付确定性尚未核验。
+    evidence_ids:
+    - ev-da93f26b2541fc9d
+  next_validation: 收集 Ichi 官网或演示中关于输出图纸格式、适用地区报建规范及人工复核流程的公开说明。
+  market: ''
+  job: 住宅设计或自建房报建人员在方案初期，把口头或文字需求交给工具，生成可讨论的 3D 房屋模型和报建图纸，用于与业主或审批方沟通方案。
+  job_en: Residential designers or self-build permit applicants hand a verbal or written brief to the
+    tool at concept stage to produce a discussable 3D house model and permit drawings for discussion with
+    owners or reviewers.
+  pain: 公开材料只说明 Ichi 面向设计与施工团队及审批部门、共享同一套规范与文档；从文字到三维模型和报建图纸通常需反复建模改图，沟通与返工成本高，这是工作流结构推理，尚无用户抱怨或案例佐证。
+  pain_en: Public material only states that Ichi serves design/build teams and approving departments with
+    shared codes and documents; turning a brief into a 3D model and permit drawings usually means repeated
+    modeling and redrawing with high rework cost — a workflow inference, not user-reported pain.
+  current_alternative: 设计人员用 CAD 或建模软件手工建模出图，或委托设计院出方案；审批方另行核对图纸与规范。
+  current_alternative_en: Designers manually model and draw in CAD or modeling software, or commission
+    a design institute; reviewers separately check drawings against codes.
+  usage_reason: 推断：若生成结果可直接进入方案讨论，用户可省去从零建模的第一步，在需要快速比较多个住宅方案时选择它；图纸能否满足当地报建要求尚未核验。
+  usage_reason_en: 'Inference: if outputs can enter concept discussion directly, users skip modeling from
+    scratch and would choose it when comparing several residential schemes quickly; whether drawings meet
+    local permit requirements is unverified.'

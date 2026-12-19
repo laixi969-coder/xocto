@@ -258,3 +258,55 @@
     against a schema via a Rust CLI/HTTP/gRPC engine and outputs an ontology with provenance, cutting
     the step of re-checking each node against source text, so data engineers needing auditable knowledge
     graphs would choose it for large document sets with traceability requirements.'
+- id: req-full-ontology-anything-2026-12-19
+  project_slug: ontology-anything
+  level: full
+  reviewed_at: '2026-12-19T01:48:04Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决把混杂格式企业文档转成可查询、可审计知识图谱的需求，痛点是人工抽取与 schema 对齐负担重、结果难回溯原文。公开说明给出输入格式、schema 约束与来源追溯的交付闭环，属工作流结构推理，尚无用户痛点或案例佐证。
+    evidence_ids:
+    - ev-6cc65c176daff1c1
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从 586 升至 1,253，说明开发者社区持续关注，但收藏属关注度而非采用或留存证据；公开材料没有部署案例、issue 讨论或用户评价说明谁在何种场景实际使用。
+    evidence_ids:
+    - ev-6cc65c176daff1c1
+    - ev-f7510130d5736486
+  - gate: model
+    status: insufficient
+    reason: 这是判断而非已验证事实：开源 CLI 的付费方可能是企业数据团队采购支持或托管服务，也可能是 to VC 叙事；公开材料无定价页、无商业授权或采购记录，付费路径未核验。
+    evidence_ids:
+    - ev-6cc65c176daff1c1
+  - gate: truth
+    status: insufficient
+    reason: 公开说明称输出为经 schema 校验且带来源的本体，但未给出可复现的抽取准确率、schema 合规率或人工校验边界；交付能否稳定发生缺少实测证据。
+    evidence_ids:
+    - ev-6cc65c176daff1c1
+  next_validation: 追踪该仓库的 issue、discussion 与 README 部署文档，确认是否有团队在真实文档批次上部署、替代了何种旧流程，以及是否出现定价或商业授权页面。
+  market: ''
+  job: 数据工程师或知识图谱构建者在需要把一批混杂格式的企业文档（PDF、Office、HWP、扫描件、音视频）转成可查询知识图谱时，用该 CLI 按既定 schema 抽取实体与关系，并交付每个节点都能回溯到原文件与页码的本体。
+  job_en: A data engineer or knowledge-graph builder who must turn a batch of mixed-format enterprise
+    documents (PDF, Office, HWP, scans, audio/video) into a queryable knowledge graph runs this CLI to
+    extract entities and relations against a predefined schema and deliver an ontology where every node
+    traces back to a source file and page.
+  pain: 公开说明显示输入格式高度混杂且要求 schema 合规与来源可追溯，人工逐份阅读抽取并手工对齐 schema 的负担重，且抽取结果一旦无法回溯原文就难以被审计或纠错；这是从产品输入与交付要求推出的工作流推理，尚无用户抱怨或案例佐证。
+  pain_en: The public description shows highly heterogeneous inputs plus schema-conformance and provenance
+    requirements; manual reading, extraction and schema alignment is heavy, and results that cannot be
+    traced to source text are hard to audit or correct. This is workflow inference from the stated inputs
+    and deliverables, not user-reported pain.
+  current_alternative: 公开材料未直接描述旧做法；按任务结构推断，当前替代是人工阅读加 Excel/脚本整理、通用 LLM 抽取后人工校对，或既有知识图谱平台的自定义抽取管线，这些做法通常缺少统一的来源追溯与
+    schema 校验。
+  current_alternative_en: Public materials do not describe the incumbent practice; by task structure the
+    alternatives are manual reading plus spreadsheets/scripts, generic LLM extraction followed by manual
+    review, or custom pipelines in existing knowledge-graph platforms, which typically lack unified provenance
+    and schema validation.
+  usage_reason: 推断：相较人工整理或通用 LLM 抽取后逐条核对，该工具把多格式解析、按 schema 抽取和来源标注合并为一次 CLI 调用，省去逐份转换与事后补来源的步骤，并让每个节点自带文件与页码引用，因此需要交付可审计图谱的数据工程师会在批量文档入库时选择它；公开材料尚无用户反馈证实这一动机。
+  usage_reason_en: 'Inference: versus manual curation or generic LLM extraction followed by line-by-line
+    checking, the tool folds multi-format parsing, schema-guided extraction and provenance tagging into
+    one CLI call, removing per-file conversion and after-the-fact source hunting, and each node carries
+    a file and page citation. A data engineer delivering an auditable graph would therefore pick it for
+    batch ingestion; no public user feedback confirms this motive yet.'

@@ -268,3 +268,56 @@
     daily, so users can run, dissect and adapt it into their own delivery plan, skipping the step of building
     a sample project and validating the chain from scratch; transitioning or prototype-focused FDEs would
     choose it when preparing.'
+- id: req-full-fde-cookbook-2026-12-19
+  project_slug: fde-cookbook
+  level: full
+  reviewed_at: '2026-12-19T01:46:30Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决FDE岗位需要同时具备AI系统设计与客户沟通能力的需求，痛点在于通用教程不覆盖客户现场交付；公开说明给出每日配方加可运行应用的交付形态，属工作流结构推理，尚无用户抱怨或采用后果的直接证据。
+    evidence_ids:
+    - ev-9b1e1a6be4764f96
+    - ev-e076088dc57a9358
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏从165增至338显示开发者关注度上升，但收藏与关注只属规模信号，公开材料没有issue、讨论或评价说明目标用户是否持续跟做或将其留在学习工作流中。
+    evidence_ids:
+    - ev-9b1e1a6be4764f96
+    - ev-e076088dc57a9358
+  - gate: model
+    status: insufficient
+    reason: 公开材料只有开源仓库与Substack发布，未见定价、赞助、课程付费或企业采购信息；钱可能来自个人学习者订阅或企业培训，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-9b1e1a6be4764f96
+  - gate: truth
+    status: insufficient
+    reason: 说明承诺30个配方与可运行应用，但公开证据未展示配方完成度、应用可复现性，也未说明客户沟通部分的人工边界与安全约束，交付确定性尚缺可核对材料。
+    evidence_ids:
+    - ev-9b1e1a6be4764f96
+    - ev-bf37b8300f0f5baa
+  next_validation: 追踪该开源仓库的issue、discussion与README更新，核对30个配方是否按期发布、可运行应用是否可复现，以及是否出现订阅或赞助等付费入口。
+  market: ''
+  job: 想转岗或刚入职的AI工程师、咨询顾问在准备Forward Deployed Engineer岗位时，需要把客户现场需求拆成可运行的AI系统（架构、数据管道、模型部署），同时补上代码之外的客户沟通能力，以便在真实客户项目中独立交付。
+  job_en: Aspiring or newly hired AI engineers and consultants preparing for Forward Deployed Engineer
+    roles need to turn client-site requirements into runnable AI systems (architecture, data pipelines,
+    model deployment) while also building the client-facing skills code alone does not teach, so they
+    can deliver independently in real customer engagements.
+  pain: 公开材料显示该资源定位为“如何成为前1%的FDE”，并强调“代码教不会的客户技能”，说明FDE岗位要求系统设计与客户沟通双重能力；但公开证据未给出用户抱怨、不采用的具体代价或发生频率，痛点强度目前是结构推理而非用户口述。
+  pain_en: The public description positions the resource as 'how to become a top 1% Forward Deployed Engineer'
+    and stresses 'customer skills code won't teach you', implying the role demands both system design
+    and client-facing ability; however, no user complaints, concrete cost of not adopting, or frequency
+    are published, so pain intensity is a structural inference rather than user testimony.
+  current_alternative: 公开材料未直接描述旧做法；从岗位性质推断，学习者通常依赖零散博客、通用AI教程、公司内部文档或在实际客户项目中边做边学，缺少按日推进、带可运行应用的系统化配方。
+  current_alternative_en: Public materials do not describe the prior approach directly; inferred from
+    the role, learners typically rely on scattered blog posts, generic AI tutorials, internal company
+    docs, or on-the-job trial and error in client projects, lacking a day-by-day set of recipes with runnable
+    apps.
+  usage_reason: 推断：相较零散教程，它按12月1日至30日每日一个配方并附可运行应用，把架构设计、数据管道、模型部署和客户沟通串成可跟做的序列，减少学习者自行拼凑项目与筛选资料的一步，因此准备FDE面试或刚接手客户项目的工程师会在需要快速补齐端到端样例时选择它。
+  usage_reason_en: 'Inference: compared with scattered tutorials, it sequences one recipe per day from
+    1–30 December with runnable apps, chaining architecture, data pipelines, model deployment and client
+    communication into a followable path, removing the step of assembling projects and filtering sources;
+    engineers preparing for FDE interviews or newly owning client projects would pick it when they need
+    end-to-end examples quickly.'

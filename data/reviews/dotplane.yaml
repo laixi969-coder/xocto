@@ -80,3 +80,43 @@
   usage_reason_en: 'Inference: if built-in data analysis directly explains query results, users could
     avoid an export and manual interpretation step; however, the specific AI actions, input materials,
     and deliverables are undisclosed, so the reason to choose it cannot yet be confirmed.'
+- id: req-full-dotplane-2026-12-19
+  project_slug: dotplane
+  level: full
+  reviewed_at: '2026-12-19T01:46:09Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 公开材料仅一句“带内置数据分析的 SQL 编辑器”，未说明内置分析接收什么输入、执行什么动作、输出什么结果，也说不清查询后哪一步负担被消除，价值结构不完整。
+    evidence_ids:
+    - ev-efc19b7ff41ad4f2
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Dotplane 官方产品页或文档，确认内置数据分析接收什么输入、执行什么动作、输出什么结果及人工确认步骤。
+  market: ''
+  job: 数据分析师在排查业务指标异常时，打开 Dotplane 的 SQL 编辑器编写查询，并借助内置数据分析查看和解读结果。
+  job_en: Data analysts investigating a business metric anomaly open Dotplane's SQL editor, write queries,
+    and use the built-in data analysis to view and interpret results.
+  pain: 公开材料只有一句“带内置数据分析的 SQL 编辑器”，未说明查询后哪一步仍需人工处理、造成什么负担或不采用有何代价；痛点强度无法从公开事实判断。
+  pain_en: Public material is only the phrase 'SQL editor with built-in data analysis' and does not identify
+    which post-query step remains manual, what burden it causes, or the cost of not solving it; pain intensity
+    cannot be judged from public facts.
+  current_alternative: 公开材料未说明；结构推理下分析师通常用现有 SQL 客户端或数据库控制台写查询，再另行导出和人工解读结果。
+  current_alternative_en: Not stated publicly; by inference analysts typically write queries in existing
+    SQL clients or database consoles, then separately export and manually interpret results.
+  usage_reason: 推断：若内置分析能直接解释查询结果，用户可少做一次结果导出和人工解读；但具体 AI 动作、输入材料与交付结果均未披露，无法确认选择理由。
+  usage_reason_en: 'Inference: if the built-in analysis directly explains query results, users could skip
+    an export and manual interpretation step; however, the specific AI actions, inputs, and deliverables
+    are undisclosed, so the reason to choose it cannot be confirmed.'

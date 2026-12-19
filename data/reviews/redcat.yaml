@@ -209,3 +209,44 @@
   usage_reason: 推断：若证据门控能自动过滤不可复现结果，可减少逐条人工复核的负担；但公开材料未提供任何用户选择或采用证据，无法确认这一因果。
   usage_reason_en: 'Inference: if evidence gating filters non-reproducible results, it could reduce manual
     re-checking; but no public user adoption or choice evidence confirms this causal link.'
+- id: req-full-redcat-2026-12-19
+  project_slug: redcat
+  level: full
+  reviewed_at: '2026-12-19T01:48:25Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决代理决策链红队测试与可归档漏洞报告的需求，但公开证据全部指向同名无人机公司 Red Cat Holdings 与遥控车品牌 Redcat Racing，无任何材料说明用户痛点、旧替代或不采用的后果，连需求与痛点都无法从公开事实还原。
+    evidence_ids:
+    - ev-f736682e03c5794e
+    - ev-2e8096db7d6186b9
+    - ev-129204208d3c9356
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 redcat 项目自身的官方仓库与文档页（README、issue、discussion），确认其是否真实存在并记录目标用户的使用场景与旧流程替代。
+  market: ''
+  job: AI 安全测试工程师或红队分析师在代理上线前或监管审计前，对代理决策链执行定向攻击向量并产出可归档的漏洞报告。
+  job_en: An AI security test engineer or red-team analyst runs targeted attack vectors against an agent's
+    decision chain before deployment or a regulatory audit and produces an archivable vulnerability report.
+  pain: 公开材料未提供任何用户痛点证据：没有用户抱怨、案例或工作流记录说明手工猜测注入点、逐条记录响应究竟造成什么代价或频率。摘要中的痛点描述来自产品自述，不能作为痛点事实。
+  pain_en: 'Public materials contain no user pain evidence: no complaints, cases, or workflow records
+    show what cost or frequency manual injection-point guessing and per-response logging actually cause.
+    The pain in the summary is product self-description, not pain fact.'
+  current_alternative: 公开材料未说明用户当前如何完成代理红队测试，也未记录任何既有替代行为（如手工测试、通用扫描器或内部脚本）。
+  current_alternative_en: Public materials do not show how users currently perform agent red-teaming,
+    nor any existing alternative behavior such as manual testing, generic scanners, or in-house scripts.
+  usage_reason: 无法说明用户为何选择它：缺少用户反馈、案例或可观察行为，产品能力描述本身不构成选择理由。
+  usage_reason_en: 'No reason for adoption can be stated: user feedback, cases, and observable behavior
+    are absent, and product capability descriptions alone are not a reason to choose it.'

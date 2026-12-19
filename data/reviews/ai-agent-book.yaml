@@ -1321,3 +1321,42 @@
     principles and matching experiments on one path so readers can run experiments while reading, reducing
     the burden of assembling samples and hopping between docs; developers watching the repo would choose
     it when they need systematic agent engineering practice.'
+- id: req-full-ai-agent-book-2026-12-19
+  project_slug: ai-agent-book
+  level: full
+  reviewed_at: '2026-12-19T01:45:05Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图用开源教材加实验帮助开发者学习 AI Agent 设计与落地，但公开材料只有一句简介，未说明学习者的具体痛点、不采用代价与当前替代方式，无法完成价值结构判断。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集该仓库 README、目录与实验说明，以及 issue/discussion 中学习者反馈的公开记录，确认教材覆盖的任务与使用情况。
+  market: ''
+  job: 想学习 AI Agent 设计与工程落地的开发者，在阅读开源教材时跟着做配套实验，把设计原理转化为可运行的实现。
+  job_en: Developers learning AI agent design and engineering follow the experiments in an open textbook
+    to turn design principles into runnable implementations.
+  pain: 公开材料只有一句教材简介，未说明学习者在设计 AI Agent 时遇到的具体困难、不解决的代价或发生频率；产品说明不能代替痛点证据。
+  pain_en: Public materials contain only a one-line textbook description and do not show the specific
+    difficulties learners face when designing AI agents, the cost of leaving them unsolved, or how often
+    they occur; product description cannot substitute for pain evidence.
+  current_alternative: 公开材料未说明学习者目前如何完成这项工作，也未说明该教材实际替代了什么。
+  current_alternative_en: Public materials do not show how learners currently complete this job or what
+    the textbook actually replaces.
+  usage_reason: 公开材料未提供用户反馈或案例；仅凭教材与实验的形态推断，学习者可能在需要系统化入门 AI Agent 工程时选择它，但缺少采用动机的公开证据。
+  usage_reason_en: Public materials provide no user feedback or cases; inferred only from the textbook-plus-experiments
+    format, learners might choose it when seeking a systematic introduction to AI agent engineering, but
+    public evidence of adoption motivation is absent.

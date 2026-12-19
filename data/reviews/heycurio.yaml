@@ -40,3 +40,49 @@
   usage_reason_en: 'Inference: if it is open source and self-hostable, users avoid a monthly fee for highlight
     review and keep their data in their own hands, so readers sensitive to subscription cost and data
     ownership would choose it; what AI actually does is not disclosed.'
+- id: req-full-heycurio-2026-12-19
+  project_slug: heycurio
+  level: full
+  reviewed_at: '2026-12-19T01:46:59Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决阅读高亮集中保存与定期回顾的需求，痛点是笔记分散在各应用、回顾需逐个翻找，旧替代 Readwise 订阅明确；这是基于定位句的工作流结构推理，尚无用户抱怨或案例佐证。
+    evidence_ids:
+    - ev-c6dc28ddd009a9c8
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有“Readwise 开源替代品”一句定位，没有用户评价、社区讨论或采用数据，无法判断读者是否已从 Readwise 或手动复制转向它。
+    evidence_ids:
+    - ev-c6dc28ddd009a9c8
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露托管版定价或付费路径，买方可能是自托管个人或小团队，这是判断而非已验证事实；中文市场检索也未发现相关供给或需求信号。
+    evidence_ids:
+    - ev-c6dc28ddd009a9c8
+    - ev-b90285a1eebd27bf
+  - gate: truth
+    status: insufficient
+    reason: 未说明支持哪些阅读来源、AI 具体接收什么并执行什么动作、导出格式如何，交付能否确定发生无法核对。
+    evidence_ids:
+    - ev-c6dc28ddd009a9c8
+  next_validation: 收集 heycurio 仓库的 README 与 issue 讨论，确认其支持的阅读来源、AI 功能与自托管部署方式。
+  market: ''
+  job: 知识工作者在阅读文章、书籍和邮件时，把划线和高亮集中保存并定期回顾，避免笔记散落在各应用里。
+  job_en: Knowledge workers reading articles, books, and email need to collect highlights in one place
+    and review them regularly instead of leaving notes scattered across apps.
+  pain: 公开材料只给出“Readwise 的开源替代品”这一句定位，未提供用户抱怨或案例；痛点来自结构推理：高亮分散在浏览器、阅读器和邮件中，回顾需逐个应用翻找，且订阅工具按月收费、数据导出受限。
+  pain_en: 'Public material only states ''a better open-source alternative of Readwise'' with no user
+    complaints or cases; the pain is inferred structurally: highlights are scattered across browsers,
+    readers, and email, review requires searching app by app, and subscription tools charge monthly with
+    limited export.'
+  current_alternative: Readwise 订阅、浏览器书签与笔记应用手动复制，或自建脚本同步。
+  current_alternative_en: A Readwise subscription, manual copying into bookmarks and note apps, or self-built
+    sync scripts.
+  usage_reason: 推断：若它开源且可自托管，用户可省去 Readwise 月费并把高亮数据留在自己手里，因此在意订阅成本和数据归属的读者会在需要集中回顾高亮时选择它；AI 具体动作尚未披露。
+  usage_reason_en: 'Inference: if it is open source and self-hostable, users avoid Readwise''s monthly
+    fee and keep highlight data in their own hands, so readers sensitive to subscription cost and data
+    ownership would choose it when they need to review highlights in one place; what the AI actually does
+    is not disclosed.'

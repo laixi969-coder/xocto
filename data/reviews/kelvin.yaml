@@ -42,3 +42,45 @@
     could script repetitive layout operations and reduce manual clicking; however, public materials do
     not describe AI capabilities or automation scope, so it is not yet confirmed to be less work than
     KiCad''s own tools.'
+- id: req-full-kelvin-2026-12-19
+  project_slug: kelvin
+  level: full
+  reviewed_at: '2026-12-19T01:47:11Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决硬件工程师处理 KiCad 工程文件时的手工重复操作，但公开材料只说明用 Rust 实现 PCB 设计并兼容 KiCad 10 文件，未说明 AI 动作和具体交付。
+    evidence_ids:
+    - ev-ffa41156e4856eda
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 查看 Kelvin 仓库的 README 与 issue，确认其 AI 相关能力、KiCad 10 文件兼容范围和实际使用反馈。
+  market: ''
+  job: 硬件工程师在修改已有电路板设计时，需要打开并保存 KiCad 10 工程文件，并希望用脚本或自动化方式处理版图。
+  job_en: Hardware engineers modifying an existing board need to open and save KiCad 10 project files
+    and want to handle layouts through scripts or automation.
+  pain: 公开材料未提供任何用户痛点证据；现有 EDA 工具以图形界面为主、批量或脚本化修改不便只是摘要中的推断，没有用户抱怨、workaround 或客户案例支撑。
+  pain_en: No user pain evidence is provided in the public materials; the claim that GUI-centric EDA tools
+    make batch or scripted edits inconvenient is only an inference in the summary, with no user complaints,
+    workarounds, or customer cases.
+  current_alternative: 工程师目前主要使用 KiCad 自带的图形界面和命令行工具处理工程文件。
+  current_alternative_en: Engineers currently use KiCad's own graphical interface and command-line tools
+    to handle project files.
+  usage_reason: 推断：若 Kelvin 能以代码方式打开并保存 KiCad 10 文件，工程师可把重复的版图操作写成脚本，减少手工点击；但公开材料未说明 AI 能力或自动化范围，尚不能确认它比
+    KiCad 自带工具更省事。
+  usage_reason_en: 'Inference: if Kelvin can open and save KiCad 10 files programmatically, engineers
+    could script repetitive layout operations and reduce manual clicking; however, public materials do
+    not describe AI capabilities or automation scope, so it is not yet confirmed to be less work than
+    KiCad''s own tools.'

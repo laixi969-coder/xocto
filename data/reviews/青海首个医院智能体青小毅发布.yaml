@@ -41,3 +41,43 @@
   usage_reason_en: 'Inference: if the agent can directly answer common care questions and give guidance,
     it could reduce queuing and repeated manual replies; the report does not describe its functions or
     output, so the concrete improvement over staffed triage cannot be confirmed.'
+- id: req-full-青海首个医院智能体青小毅发布-2026-12-19
+  project_slug: 青海首个医院智能体青小毅发布
+  level: full
+  reviewed_at: '2026-12-19T01:49:39Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 报道仅称“青小毅”作为青海首个医院智能体发布，未说明它解决什么患者任务、针对什么痛点、交付什么结果，价值结构无法还原。
+    evidence_ids:
+    - ev-d7592e644045219e
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 青小毅 的官网定价、客户案例、公开部署文档及 issue/discussion，补足价值闸门证据。
+  market: ''
+  job: 医院患者服务人员在就诊咨询或导诊环节处理患者提问，需要给出准确的就医指引。
+  job_en: Hospital patient-service staff handle patient inquiries during consultation or triage and need
+    to give accurate care guidance.
+  pain: 公开材料只说明“青小毅”作为青海首个医院智能体发布，未说明它针对什么患者任务、解决什么痛点；患者咨询量大、重复问题多只是从医院智能体常见定位作出的推断，没有公开证据支持。
+  pain_en: The public material only says Qingxiaoyi was released as Qinghai's first hospital agent; it
+    does not state what patient task or pain point it targets. High-volume, repetitive patient inquiries
+    are only an inference from typical hospital-agent positioning, without public evidence.
+  current_alternative: 公开材料未披露现有替代方式；人工导诊台、电话咨询或院内自助机都只是推断，没有证据支持。
+  current_alternative_en: The public material does not disclose current alternatives; staffed triage desks,
+    phone consultation, or self-service kiosks are only inferences without evidence.
+  usage_reason: 推断：如果智能体能直接回答常见就医问题并给出指引，可减少患者排队询问和人工重复答复；但报道未说明其功能与交付，无法确认相较人工导诊的具体改善。
+  usage_reason_en: 'Inference: if the agent could directly answer common care questions and give guidance,
+    it could reduce queuing and repeated manual replies; the report does not describe its functions or
+    output, so the concrete improvement over staffed triage cannot be confirmed.'

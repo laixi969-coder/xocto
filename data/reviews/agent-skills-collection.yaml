@@ -1304,3 +1304,43 @@
   usage_reason_en: The public repository has 209 stars and 4 forks, showing developer attention only;
     materials do not explain which step it removes or which checkable result it improves versus the old
     approach, so it is unclear which users would choose it and when.
+- id: req-full-agent-skills-collection-2026-12-19
+  project_slug: agent-skills-collection
+  level: full
+  reviewed_at: '2026-12-19T01:45:04Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“自称给 AI 助手装技能，安装却要关杀毒、用管理员权限跑安装包”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该项目的公开仓库 README 与 issue，确认是否提供无需关闭杀毒或提权的安装方式，以及是否有用户反馈说明其相较官方技能机制的具体收益。
+  market: ''
+  job: 想给 LLM agent 增加模块化技能的用户，在安装技能包时需关闭杀毒软件并以管理员权限运行安装程序，才能把技能装进助手。
+  job_en: Users who want to add modular skills to an LLM agent must disable antivirus and run an installer
+    as administrator to get the skills into their assistant.
+  pain: 公开材料只描述安装摩擦（关杀毒、管理员权限），未给出用户抱怨或采用证据；从结构推断，用户真正想要的是低成本扩展 agent 能力，而该安装方式带来的安全风险与权限要求本身构成阻力，而非被解决的痛点。
+  pain_en: Public materials describe only install friction (disabling antivirus, admin rights) with no
+    user complaints or adoption evidence; by inference users want low-cost agent capability extension,
+    and this install path's security risk and privilege demand is itself a barrier rather than a solved
+    pain.
+  current_alternative: 旧做法是直接使用官方或社区维护的 agent 技能/插件机制、提示词模板或 MCP 服务，通常无需关闭杀毒或提权即可安装。
+  current_alternative_en: The old approach is using official or community agent skill/plugin mechanisms,
+    prompt templates or MCP servers, which typically install without disabling antivirus or elevation.
+  usage_reason: 推断：相较官方技能机制，该集合未展示任何减少步骤或改善可核对结果的动作，反而要求用户关闭杀毒并提权，用户没有理由在存在更安全替代时选择它；因此难以判断哪类用户会在何种情况下采用。
+  usage_reason_en: 'Inference: versus official skill mechanisms, the collection shows no action that removes
+    a step or improves a checkable result, and instead asks users to disable antivirus and elevate; users
+    have no reason to choose it over safer alternatives, so which users would adopt it is unclear.'

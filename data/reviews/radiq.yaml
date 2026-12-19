@@ -40,3 +40,49 @@
   usage_reason_en: 'Inference: compared with manually configuring automation rules, it claims to automatically
     discover repetitive work and generate flows, reducing identification and configuration steps, so office
     staff unfamiliar with automation tools would choose it; the specific mechanism remains to be verified.'
+- id: req-full-radiq-2026-12-19
+  project_slug: radiq
+  level: full
+  reviewed_at: '2026-12-19T01:48:22Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决办公人员反复执行相同操作、又难以自行搭建自动化的问题；重复劳动耗时且配置门槛高，不采用则持续手工消耗。此为基于产品描述的工作流结构推理，识别与交付细节未披露。
+    evidence_ids:
+    - ev-e2e84824343e0c97
+  - gate: consensus
+    status: insufficient
+    reason: 仅有一条产品页描述，无用户评价、采用案例或讨论，无法判断共识卡在感知、场景还是利益环节，也无强场景的公开佐证。
+    evidence_ids:
+    - ev-e2e84824343e0c97
+  - gate: model
+    status: insufficient
+    reason: 公开材料未说明定价、目标客户与付费方式，钱可能来自 to B 办公团队或 to C 个人订阅，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-e2e84824343e0c97
+  - gate: truth
+    status: insufficient
+    reason: 未披露可识别的重复操作类型、生成流程的准确性与人工确认边界，承诺能否确定性交付无法核对。
+    evidence_ids:
+    - ev-e2e84824343e0c97
+  next_validation: 收集 Radiq 官方产品页或文档中关于可识别的重复工作类型、生成流程的交付形式与定价的公开说明。
+  market: ''
+  job: 办公或运营人员在日常工作中反复执行同一套操作（如跨表格搬运数据、批量整理文件、重复录入与转发）时，希望工具识别出这些重复动作并生成可运行的自动化流程，从而不再逐次手工执行。
+  job_en: Office or operations staff who repeatedly perform the same actions at work (moving data across
+    spreadsheets, batch-organizing files, repeated entry and forwarding) want a tool to identify those
+    repeated actions and generate a runnable automation flow so they stop doing them by hand each time.
+  pain: 公开材料仅有一句产品描述，未披露用户抱怨；从任务结构推断，痛点是重复操作占用大量时间，而自行搭建自动化需要理解触发条件、字段映射与工具配置，门槛高，导致多数人退回手工。
+  pain_en: The public material is a single product line with no user complaints; inferred from task structure,
+    the pain is that repetitive actions consume time while self-building automation requires understanding
+    triggers, field mapping and tool configuration, so most people fall back to manual work.
+  current_alternative: 继续手工重复操作，或使用 Zapier、Make 等工具由用户自己梳理步骤并手动配置规则；公开材料未说明 Radiq 替代的具体旧流程。
+  current_alternative_en: Continuing manual repetition, or using tools such as Zapier or Make where the
+    user must map out steps and configure rules by hand; the public material does not state which old
+    workflow Radiq replaces.
+  usage_reason: 推断：相较手工配置规则，Radiq 声称由工具自己发现重复动作并生成流程，省去用户先识别模式、再逐条配置触发与动作的步骤，因此不熟悉自动化配置的办公人员会在重复任务频繁出现时选择它；具体识别与生成机制未公开。
+  usage_reason_en: 'Inference: compared with hand-configuring rules, Radiq claims the tool itself discovers
+    repeated actions and builds the flow, removing the steps of spotting the pattern and then configuring
+    triggers and actions one by one, so office staff unfamiliar with automation configuration would choose
+    it when repetitive tasks recur; the discovery and generation mechanism is not disclosed.'

@@ -82,59 +82,71 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-18</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-19</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未记录开发团队当前实际使用的替代方式；只能从行业常识推断为人工审查、现有代码审查工具或静态分析工具，但没有任何证据说明这些替代方式在具体团队中的使用情况或不足。</dd></div>
+      <div><dt>替代了什么</dt><dd>开发者人工审查 PR，或使用现有代码审查工具与静态分析工具（如通用 linter、SAST）在合并前检查改动。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
-      <div><dt>xOcto 的判断</dt><dd><strong>解决问题，但需求刚性不足</strong>
+      <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是代码审查从人工逐行检查转向由 AI 先筛出缺陷与泄露。切入可从安全敏感的中小开发团队或开源维护者入手，按仓库或审查次数收费，但需先证明误报率低于现有审查工具。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：若 Nitpick 能在合并前直接读取代码改动并只标出缺陷与安全泄露，它可减少开发者从大量风格意见中筛选真正问题的步骤，因此安全敏感团队或维护者可能选择它；但公开材料没有误报率、检出率或采用证据，无法确认这一选择理由成立。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集 Nitpick 官方仓库的 README、issue、discussion 或可复现实测，核验其缺陷与安全泄露检出率、误报率及实际审查流程。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较人工审查和通用静态分析，Nitpick 直接读取 PR 改动并只输出缺陷与安全泄露类意见，省去开发者从大量风格挑刺中筛选真问题的步骤，因此安全敏感团队或维护者会在合并前选择它；公开材料尚无误报率或采用证据。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集 Nitpick 仓库的 issue、讨论或可复现实测，核验其缺陷与安全泄露检出率及误报率。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>开发团队在合并拉取请求前，由维护者或审查者处理代码改动，识别缺陷与安全泄露并决定是否合并。</p>
-      <p>公开材料没有提供任何关于人工审查耗时、漏检缺陷或安全泄露、或现有工具产生大量无关风格挑刺的用户反馈、案例或可观察行为；仅有产品简介声称要减少 nitpick，这属于功能承诺而非痛点证据。</p>
-      <strong>值得拆解</strong>
+      <p>开发团队在合并拉取请求前，由维护者或审查者读取 PR 中的代码改动，标出缺陷与安全泄露，并据此决定是否合并。</p>
+      <p>公开材料只给出产品自述“捕获真实缺陷与安全泄露、零挑刺”，未提供用户抱怨或案例；从任务结构推断，人工逐行审查耗时且易漏掉缺陷与泄露，而现有审查工具常输出大量无关风格意见，增加筛选负担。</p>
+      <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>开发团队在合并代码前打开 Nitpick，让它读取拉取请求中的代码改动，标出缺陷与安全泄露，并减少无关的风格挑刺；最终是否合并仍由开发者确认。具体审查流程与交付形式仍待核验。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：若 Nitpick 能在合并前直接读取代码改动并只标出缺陷与安全泄露，它可减少开发者从大量风格意见中筛选真正问题的步骤，因此安全敏感团队或维护者可能选择它；但公开材料没有误报率、检出率或采用证据，无法确认这一选择理由成立。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集 Nitpick 官方仓库的 README、issue、discussion 或可复现实测，核验其缺陷与安全泄露检出率、误报率及实际审查流程。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决合并前审查 PR 时漏掉缺陷与安全泄露、又被无关风格意见干扰的问题；任务与痛点具体，交付为合并前的缺陷与泄露标注，属工作流结构推理，尚无用户反馈佐证。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较人工审查和通用静态分析，Nitpick 直接读取 PR 改动并只输出缺陷与安全泄露类意见，省去开发者从大量风格挑刺中筛选真问题的步骤，因此安全敏感团队或维护者会在合并前选择它；公开材料尚无误报率或采用证据。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集 Nitpick 仓库的 issue、讨论或可复现实测，核验其缺陷与安全泄露检出率及误报率。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">价值</span>
-            <strong>存在反证</strong>
+            <strong>已有支持</strong>
           </div>
-          <p>产品主张帮助用户完成：“开发团队在合并代码前打开 Nitpick，让它读取拉取请求中的代码改动，标出缺陷与安全泄露，并减少无关的风格挑刺；最终是否合并仍由开发者确认。具体审查流程与交付形式仍待核验”。具体痛点强度与不采用代价尚未由用户证据核验。</p>
+          <p>它解决合并前审查 PR 时漏掉缺陷与安全泄露、又被无关风格意见干扰的问题；任务与痛点具体，交付为合并前的缺陷与泄露标注，属工作流结构推理，尚无用户反馈佐证。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/NitpickCode/Nitpick" target="_blank" rel="noopener">Nitpick · 2026-12-16 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>价值闸门未通过，共识闸门未进入。</p>
+          <p>仅有仓库简介与 45 个星标，属关注度而非采用证据；缺少用户评价、客户案例或持续使用记录，无法判断团队是否已形成采用共识。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/NitpickCode/Nitpick" target="_blank" rel="noopener">Nitpick · 2026-12-16 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>价值闸门未通过，模式闸门未进入。</p>
+          <p>项目自述免费开源，付费路径未披露；可能由团队自托管或按仓库收费，但这是推断，尚无定价页或采购记录。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/NitpickCode/Nitpick" target="_blank" rel="noopener">Nitpick · 2026-12-16 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>价值闸门未通过，求真闸门未进入。</p>
+          <p>承诺零挑刺并发现真实缺陷与安全泄露，但缺少可复现实测、误报率或安全边界说明，交付确定性尚未核验。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/NitpickCode/Nitpick" target="_blank" rel="noopener">Nitpick · 2026-12-16 ↗</a>
+          </div>
         </article>
       </div>
     </details>
@@ -157,7 +169,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-18。未发现仅限该覆盖范围。 · 2026-12-18</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-19。未发现仅限该覆盖范围。 · 2026-12-19</p>
       </div>
     </div>
   </section>
@@ -241,7 +253,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1188 个 →
+        AI + 开发 共 1222 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -288,9 +300,9 @@
     </ul>
 
     <div class="pager">
-      <a class="pager-item pager-prev" href="../p/herdr-pocket.html">
+      <a class="pager-item pager-prev" href="../p/nightskill.html">
         <span class="pager-k">上一个</span>
-        <span class="pager-n">herdr-pocket</span>
+        <span class="pager-n">nightskill</span>
       </a>
 
       <a class="pager-item pager-next" href="../p/oyama-ai-video-studio.html">
@@ -333,7 +345,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4031 个案例 · 178 份生意判断</span>
+    <span>4134 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-19</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

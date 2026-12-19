@@ -40,3 +40,46 @@
   usage_reason_en: 'Inference: openboard keeps the task store local and exposes an MCP interface, so agents
     can read and update tasks directly, removing manual copying and script maintenance; development teams
     prioritizing local data or already using MCP agents would choose it.'
+- id: req-full-openboard-2026-12-19
+  project_slug: openboard
+  level: full
+  reviewed_at: '2026-12-19T01:48:08Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 候选摘要称其解决本地任务看板与 AI 代理缺少直接接口、需手工同步的痛点，但全部公开证据均为 OpenBoard 交互式白板教学软件，与所述项目管理及 MCP 场景不符，无法还原用户任务、旧替代与不采用后果。
+    evidence_ids:
+    - ev-fcae920730de3071
+    - ev-120ad3f80c6f9c49
+    - ev-b7ddddff536e7988
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 检索该本地项目管理产品的官方仓库或发布页，确认其与 OpenBoard 教学白板是否同一项目，并获取 MCP 接口文档与权限、冲突处理说明。
+  market: ''
+  job: 开发团队在本地管理项目任务时，让 AI 代理通过 MCP 读取和更新任务状态，以减少手工同步看板与代理上下文的工作。
+  job_en: When managing project tasks locally, development teams let AI agents read and update task status
+    through MCP to reduce manual syncing between boards and agent context.
+  pain: 公开材料未提供任何用户痛点证据；候选摘要所称“任务看板与 AI 代理之间缺少直接接口、需要手工同步”没有对应的公开事实支撑。
+  pain_en: The public materials provide no user pain evidence; the candidate summary's claim of a missing
+    direct interface between task boards and AI agents and manual syncing is not supported by any public
+    fact.
+  current_alternative: 公开材料未描述开发团队当前如何管理本地项目任务或如何把任务传给 AI 代理，无法确认旧替代方式。
+  current_alternative_en: The public materials do not describe how development teams currently manage
+    local project tasks or pass tasks to AI agents, so the current alternative cannot be confirmed.
+  usage_reason: 无法判断用户为何会选择它：现有证据全部指向 OpenBoard 交互式白板教学软件，与候选摘要所述本地项目管理及 MCP 代理接口不是同一产品，缺少可归因的产品能力与使用反馈。
+  usage_reason_en: 'It is not possible to judge why users would choose it: all available evidence points
+    to OpenBoard, an interactive whiteboard teaching application, not the local project manager with MCP
+    agent interface described in the candidate summary, so attributable product capability and usage feedback
+    are absent.'

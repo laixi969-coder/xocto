@@ -228,3 +228,47 @@
     the product turns a topic directly into a playable level so the learner tests understanding through
     actions and level outcomes, removing the ''read then figure out practice yourself'' step; it appeals
     to self-learners who need quick concept intuition and lack ready-made exercises.'
+- id: req-full-game-anything-2026-12-19
+  project_slug: game-anything
+  level: full
+  reviewed_at: '2026-12-19T01:46:46Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它想解决学习者理解抽象概念枯燥、缺少互动练习的需求，但公开材料只有口号与仓库星标，未说明具体痛点强度、不采用代价或用户已采取的替代行为；按结构推理，游戏化学习对备考属可选增益而非刚性必需，价值关存疑。
+    evidence_ids:
+    - ev-3a32c927be1c6098
+    - ev-f31ce68eff3f84c0
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 Game-Anything 仓库的 README、issue 与 discussion，收集真实用户对生成关卡质量、考点覆盖与使用场景的公开反馈。
+  market: ''
+  job: 备考学生或职业自学者在选定一个学习主题后，希望把抽象概念转成可交互的闯关游戏，通过玩关卡来理解并记住该主题的核心概念。
+  job_en: Exam-prep students or professional self-learners who have chosen a study topic want to turn
+    abstract concepts into an interactive level-based game and understand the topic's core ideas by playing
+    through it.
+  pain: 公开材料只给出“Play Games. Learn Anything”的口号与仓库星标，没有用户反馈、案例或行为证据说明学习者在理解抽象概念时具体卡在哪一步、不采用会付出什么代价；产品能力说明不能替代痛点证据。
+  pain_en: Public material offers only the slogan 'Play Games. Learn Anything' and repository stars; no
+    user feedback, case, or behavioral evidence shows where learners actually get stuck understanding
+    abstract concepts or what they lose by not adopting it. Product capability claims are not pain evidence.
+  current_alternative: 公开材料未说明用户现在如何完成这项工作；结构上可推断的旧做法是教材、视频课、题库与间隔重复卡片，但候选证据没有记录任何用户实际采用的替代行为。
+  current_alternative_en: Public material does not describe how users currently do this job; structurally
+    inferable alternatives are textbooks, video courses, question banks and spaced-repetition cards, but
+    the candidate evidence records no actual user alternative behavior.
+  usage_reason: 推断：若 AI 能按主题即时生成可玩关卡，学习者可省去自己设计练习或寻找互动素材的步骤；但生成逻辑、关卡质量与是否贴合考点均未披露，且星标增长只反映关注度，不能说明用户为何选择或持续使用它。
+  usage_reason_en: 'Inference: if the AI can instantly generate playable levels per topic, learners could
+    skip designing exercises or hunting for interactive material; however, generation logic, level quality
+    and exam alignment are undisclosed, and star growth reflects attention only, not why users choose
+    or keep using it.'

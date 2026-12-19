@@ -169,3 +169,47 @@
     Airbnb cabin rental pages, the Wikipedia ''Cabin'' disambiguation page, and one Chinese market-coverage
     query, none of which relate to the product''s isolation mechanism or AI workflow, so no checkable
     causal comparison against prior practice can be made.'
+- id: req-full-cabin-2026-12-19
+  project_slug: cabin
+  level: full
+  reviewed_at: '2026-12-19T01:45:44Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 多账户隔离本身是可理解的任务，但所引证据全是词典、维基消歧与民宿租赁页，无一条涉及该产品或其用户，无法确认痛点强度、不采用代价与现有替代行为。
+    evidence_ids:
+    - ev-32ef928d3cb6bc1b
+    - ev-775bb36d2c6eefe7
+    - ev-74fd4c536dfc761e
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 Cabin 的公开代码仓库 README、issue 与 discussion，确认隔离配置文件的实现方式、用户报告的实际串号或封号场景，以及 AI 工作流的具体动作。
+  market: ''
+  job: 多账户运营人员或技术型运营者在同一台设备上同时登录多个平台账户、处理不同账户的运营材料时，需要让各账户的会话、Cookie 与登录状态互不串号，并完成日常操作。
+  job_en: Multi-account operators or technical operators who need to stay logged into several platform
+    accounts on one machine while handling each account's materials, keeping sessions, cookies and login
+    state isolated.
+  pain: 公开证据中没有一条来自该产品用户或运营者的材料：现有证据是词典释义、维基消歧页和 Airbnb 民宿租赁页，均与多账户隔离无关，因此无法说明串号、封号或反复切换登录带来的具体代价与发生频率。
+  pain_en: 'No public evidence comes from this product''s users or operators: the cited items are a dictionary
+    entry, a Wikipedia disambiguation page and an Airbnb cabin-rental page, none about multi-account isolation,
+    so the cost and frequency of account cross-contamination or repeated re-login cannot be established.'
+  current_alternative: 公开材料未记录运营者当前的做法；从任务结构看，常见替代是浏览器多用户配置文件、多个浏览器或虚拟机，但这是推理，不是已核验的替代行为。
+  current_alternative_en: Public materials record no current practice; structurally, browser profiles,
+    multiple browsers or virtual machines are plausible substitutes, but that is inference, not verified
+    behavior.
+  usage_reason: 无法从现有证据说明用户为何选择它：隔离配置文件与本地运行只是产品说明，缺少用户反馈、issue 或案例表明它相较旧做法减少了哪一步负担，因此选择理由目前只能停留在推断层面。
+  usage_reason_en: 'Why users would choose it cannot be shown from current evidence: isolated profiles
+    and local-first operation are product claims, and no user feedback, issue or case shows which step
+    it removes versus the old approach, so the reason remains inference only.'

@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-16</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-19</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未描述用户现有做法；按工作流结构推断，旧做法是手动复制粘贴摘要、重写提示词，或干脆在同一会话里硬撑、放弃切换。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未描述用户现有做法；按结构推理，替代方式是手动复制粘贴上一个会话的摘要与约束、依赖助手自带的会话记忆或项目说明文件，或干脆不切换、只用单一助手。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>多 Agent 编码工作流正在成型，上下文交接是必经环节而非可选功能。切入可从「跨工具会话接力」延伸到团队共享编码上下文与接力审计，按接力次数或团队席位收费而非卖工具本身；早期窗口在个人开发者习惯尚未被大厂内置功能覆盖之前。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较手动复制粘贴，产品自动记录每个会话的断点，并让新对话直接读取，桌面应用一键把 Codex 对话交给 Claude，省掉整理与粘贴上下文这一步，也降低漏掉未解决问题的风险；因此频繁在两种助手间切换的开发者会在换工具继续同一任务时选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪该 公开代码仓库 仓库的 README、issue 与 discussion，确认是否有用户报告实际切换场景、替代的手动复制流程及断点交接的复现结果。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较手动复制粘贴，产品自动记录每个 Claude Code 项目与 Codex 会话的断点，并让新会话直接带上这些信息、一键把 Codex 对话交给 Claude，省掉每次切换时重新整理和粘贴上下文这一步，因此同时用两个助手、且在同一项目里频繁切换的开发者会在换会话或换助手时选择它；公开材料尚无用户反馈证实这一动机。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪该 公开代码仓库 仓库的 issue、discussion 与 README 更新，确认是否有开发者报告实际切换场景、断点记录与一键交接的可复现结果，以及是否出现定价或赞助入口。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>同时使用 Claude Code 与 Codex 的开发者，在某个项目做到一半、需要换用另一个助手继续时，要把上一个会话的代码进度、未解决问题和项目约束带进新对话，让新会话接着干而不是从零开始。</p>
-      <p>公开说明指出，切换会话时需手动把上一个会话的代码进度、未解决问题和项目约束复制到新对话；这类上下文一旦漏掉，新会话会重复提问、重做已完成的判断或给出与项目约束冲突的改动。这是从产品说明与工作流结构推出的痛点，尚无用户抱怨或案例直接佐证。</p>
+      <p>同时使用 Claude Code 和 Codex 的开发者，在同一个项目里从一个会话切到另一个会话或换用另一个助手时，需要把上一个会话的代码进度、未解决问题和项目约束带进新对话，让新会话接着做而不是从零开始。</p>
+      <p>公开材料只说明产品要解决“切换会话时手动复制上下文”的摩擦，没有用户抱怨、案例或频率数据；按工作流结构推理，不解决就要在新会话里重新粘贴进度与约束，或让助手在缺少上下文时重复提问、给出与既有约束冲突的改动，代价随会话切换次数累积。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决的需求是：开发者在 Claude Code 与 Codex 间切换时，把代码进度、未解决问题和项目约束带进新会话，避免新对话重复提问或违背约束。公开说明给出了输入、动作与交付闭环，痛点刚性属工作流结构推理，尚无用户抱怨或案例佐证。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较手动复制粘贴，产品自动记录每个会话的断点，并让新对话直接读取，桌面应用一键把 Codex 对话交给 Claude，省掉整理与粘贴上下文这一步，也降低漏掉未解决问题的风险；因此频繁在两种助手间切换的开发者会在换工具继续同一任务时选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪该 公开代码仓库 仓库的 README、issue 与 discussion，确认是否有用户报告实际切换场景、替代的手动复制流程及断点交接的复现结果。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决的是多助手开发者在会话切换时丢失代码进度、未解决问题与项目约束的需求；公开说明给出输入（各会话断点）、动作（自动记录、新会话已知、一键交接）与交付（新对话接着做），按工作流结构推理，不解决就要重复粘贴或让助手重复提问，属刚性摩擦；此为推理，尚无用户抱怨或案例佐证。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较手动复制粘贴，产品自动记录每个 Claude Code 项目与 Codex 会话的断点，并让新会话直接带上这些信息、一键把 Codex 对话交给 Claude，省掉每次切换时重新整理和粘贴上下文这一步，因此同时用两个助手、且在同一项目里频繁切换的开发者会在换会话或换助手时选择它；公开材料尚无用户反馈证实这一动机。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪该 公开代码仓库 仓库的 issue、discussion 与 README 更新，确认是否有开发者报告实际切换场景、断点记录与一键交接的可复现结果，以及是否出现定价或赞助入口。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,34 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决的需求是：开发者在 Claude Code 与 Codex 间切换时，把代码进度、未解决问题和项目约束带进新会话，避免新对话重复提问或违背约束。公开说明给出了输入、动作与交付闭环，痛点刚性属工作流结构推理，尚无用户抱怨或案例佐证。</p>
+          <p>它解决的是多助手开发者在会话切换时丢失代码进度、未解决问题与项目约束的需求；公开说明给出输入（各会话断点）、动作（自动记录、新会话已知、一键交接）与交付（新对话接着做），按工作流结构推理，不解决就要重复粘贴或让助手重复提问，属刚性摩擦；此为推理，尚无用户抱怨或案例佐证。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/YildizDikme/ai-savepoint" target="_blank" rel="noopener">ai-savepoint · 2026-11-29 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库星标从 40 增至 57，说明社区注意到该项目，但星标只反映关注度，不能证明目标用户持续使用；公开材料缺少 issue、讨论或用户反馈说明谁在何种场景采用。</p>
+          <p>仓库收藏数从 46 缓慢升至 58，说明有开发者关注，但收藏只属关注度，不能证明目标用户持续使用或已把它留在工作流里；公开材料没有 issue、讨论或用户评价说明谁在什么场景下采用。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/YildizDikme/ai-savepoint" target="_blank" rel="noopener">ai-savepoint · 2026-11-29 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料未给出定价、付费主体或收入路径；按产品形态推断可能由个人开发者自付或开源免费，但这是判断而非已验证事实，缺少付费与单位经济证据。</p>
+          <p>这是开源仓库，公开材料没有定价页、付费主体或收入路径；可能的付费方是个人开发者或团队订阅，但这是判断而非已验证事实，缺少任何采购或付费记录。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>产品宣称无需 MCP 服务器与 API key、支持任意语言项目，但公开材料缺少部署文档、可复现实测或 issue 记录，无法核对断点记录与一键交接是否稳定发生，以及人工与安全边界。</p>
+          <p>产品宣称无需 MCP 服务器与 API key、支持任意语言，但公开材料没有部署文档、可复现实测或 issue 记录来核对断点记录是否完整、跨助手交接是否稳定，以及会话内容本地存储的安全边界。</p>
         </article>
       </div>
     </details>
@@ -157,7 +163,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-16。未发现仅限该覆盖范围。 · 2026-12-16</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-19。未发现仅限该覆盖范围。 · 2026-12-19</p>
       </div>
     </div>
   </section>
@@ -226,7 +232,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1188 个 →
+        AI + 开发 共 1222 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +324,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4031 个案例 · 178 份生意判断</span>
+    <span>4134 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-19</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

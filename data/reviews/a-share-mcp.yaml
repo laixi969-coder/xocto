@@ -137,3 +137,50 @@
     assistant call interfaces and assemble data directly, removing the page-by-page lookup and copying
     step, which suits individual investors already reviewing inside assistants like Claude Code; no public
     user feedback confirms this choice.'
+- id: req-full-a-share-mcp-2026-12-19
+  project_slug: a-share-mcp
+  level: full
+  reviewed_at: '2026-12-19T01:44:56Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决收盘后复盘需跨多个行情页汇总连板、龙虎榜与资金数据的需求，痛点具体且旧流程明确；公开材料仅见功能描述，价值判断属工作流结构推理。
+    evidence_ids:
+    - ev-d6290f679d1d13c8
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星标与功能描述，缺少用户评价或使用反馈证明复盘者已实际采用；星标只反映关注度，不能证明持续使用。
+    evidence_ids:
+    - ev-d6290f679d1d13c8
+    - ev-543735fdfcb2ff9a
+  - gate: model
+    status: insufficient
+    reason: 未披露定价或付费路径，数据来源与授权方式不明，商业模式无法判断；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-d6290f679d1d13c8
+  - gate: truth
+    status: insufficient
+    reason: 数据口径、更新时效与准确性未说明，复盘结论若出错会直接影响投资判断；公开材料未给出可核对的交付结果。
+    evidence_ids:
+    - ev-d6290f679d1d13c8
+  next_validation: 收集该仓库 README 中的数据来源说明与 issue 讨论，核验行情数据授权、更新频率及用户反馈。
+  market: ''
+  job: 个人投资者或投研人员在收盘后复盘时，把连板天梯、游资龙虎榜、板块主力资金和美股产业映射等分散行情材料交给接入编程助手的 a-share-mcp，由助手调用接口取数并整理成次日观察名单或复盘笔记。
+  job_en: After market close, individual investors or research analysts feed scattered market materials
+    such as limit-up ladders, dragon-tiger lists, sector fund flows and US-industry mappings into a coding
+    assistant connected to a-share-mcp, which calls interfaces and assembles them into a next-day watchlist
+    or review notes.
+  pain: 这些数据分散在多个行情终端和网页，人工逐页翻找、复制和对照耗时，且容易漏掉跨市场映射关系；公开材料只给出功能描述，未提供用户抱怨或使用反馈，痛点强度属于工作流结构推理。
+  pain_en: This data is scattered across multiple quote terminals and web pages, so manually browsing,
+    copying and cross-checking is time-consuming and easily misses cross-market mappings; public materials
+    only describe features and provide no user complaints or feedback, so pain intensity is a workflow-structure
+    inference.
+  current_alternative: 使用券商行情软件、财经网站或付费数据终端手动查询，再自行整理成复盘笔记。
+  current_alternative_en: Manually querying brokerage quote software, financial websites or paid data
+    terminals, then compiling review notes by hand.
+  usage_reason: 推断：相较手动翻多个行情页，该工具让编程助手直接调用接口取数并整理，减少逐页查找和复制这一步，适合已在 Claude Code 等助手中做复盘的个人投资者。
+  usage_reason_en: 'Inference: compared with manually browsing multiple quote pages, the tool lets a coding
+    assistant call interfaces and assemble data directly, removing the page-by-page lookup and copying
+    step, which suits individual investors already reviewing inside assistants like Claude Code.'

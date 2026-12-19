@@ -1282,3 +1282,40 @@
     they happen and keeping artifacts recoverable, so teams that must review agent changes before merge
     would pick it when the agent touches production or shared code; 77 stars and 3 forks show attention
     only.'
+- id: req-full-approving-2026-12-19
+  project_slug: approving
+  level: full
+  reviewed_at: '2026-12-19T01:45:33Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图让编码代理在隔离环境运行并在关键节点等人批准，但公开材料只有一句产品说明，缺少用户痛点、不采用代价与现有替代方式，无法判断需求强度。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集该仓库的公开 issue、讨论与部署文档，查看开发者是否报告沙箱运行、人工批准节点与恢复流程的实际使用情况。
+  market: ''
+  job: 开发者在让编码代理执行改动时，需要代理在隔离环境中运行，并在关键节点停下来等待人工批准后再继续。
+  job_en: Developers running coding agents need the agent to work inside an isolated sandbox and pause
+    at critical nodes until a human approves before continuing.
+  pain: 公开材料只有一句产品说明，没有用户陈述或案例说明代理误改、越权操作或不采用的具体代价与发生频率。
+  pain_en: Public material is a single product description; no user statements or cases show the cost
+    or frequency of agent mis-edits, unauthorized actions or leaving the job unsolved.
+  current_alternative: 公开材料未说明开发者目前如何完成这项工作，也未说明它替代了哪些现有做法。
+  current_alternative_en: Public materials do not show how developers complete this job today or what
+    existing practice the product replaces.
+  usage_reason: 公开材料未提供用户反馈或案例，无法说明开发者为何选择它；产品能力描述本身不构成使用理由。
+  usage_reason_en: No user feedback or cases are public, so why developers would choose it cannot be stated;
+    product capability descriptions alone are not a usage reason.

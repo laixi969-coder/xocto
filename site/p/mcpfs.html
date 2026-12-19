@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-18</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 商业验证 · 2026-12-19</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>当前替代方式是自行编写自定义文件操作胶水代码，或直接调用各 MCP 服务器的工具接口；公开教程展示了用 FUSE 挂载 MCP 服务器后以 shell 命令运行 BigQuery 等工具的做法。</dd></div>
+      <div><dt>替代了什么</dt><dd>当前替代方式是使用 MCP 客户端库、为每个 MCP 服务器编写自定义文件操作或工具调用胶水代码，或直接在智能体框架内集成 MCP 协议。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是智能体工具调用从私有封装向开放标准协议（MCP）收敛；切入点应避开基础文件读写通用零件，转向带合规审计与细粒度权限管控的企业级专属数据挂载器。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较手写胶水代码，mcpfs 通过 mcpfs-vfs 统一管理 MCP 会话、命名空间、资源与技能缓存及打开的文件句柄，再由 mcpfs-fusefs 暴露为本地 FUSE 挂载点，使开发者可直接用 Unix 读写与遍历命令操作 MCP 工具，省去逐工具适配这一步；需要让智能体以文件语义访问多个 MCP 工具的开发者会在该场景选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 openai/mcpfs 仓库的 issue、discussion 与 release 记录，确认实际部署场景、替代的旧流程及安全边界反馈。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较为每个 MCP 服务器编写客户端库或胶水代码，mcpfs 通过挂载把工具目录直接暴露为可执行脚本和文件，使已有 shell 能力的智能体或脚本无需新增 MCP 客户端依赖即可调用工具，减少集成与适配步骤；因此已有 shell 工作流、需要快速接入多个 MCP 服务器的开发者会在原型或内部自动化场景选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 openai/mcpfs 仓库的 issue、discussion 与 release 说明，确认是否有生产部署案例、故障隔离改进或安全边界文档。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>AI 应用开发者在构建智能体时，需要让模型安全地读写本地或沙盒文件系统，并遍历目录、检索文件，以完成代码修改、数据读取等任务。</p>
-      <p>公开材料显示，开发者此前需要为每个 MCP 工具或文件操作手写自定义胶水代码，把工具调用映射为文件读写与遍历；社区讨论把 mcpfs 描述为“挂载后即可用成熟的 Unix 方法操作 MCP 工具与技能”，说明旧做法存在重复适配负担（结构推理）。</p>
-      <strong>值得试用</strong>
+      <p>AI 应用开发者在构建智能体或自动化脚本时，需要让模型或脚本调用多个 MCP 服务器提供的工具与资源，并希望用已有的 shell 命令完成调用，而不为每个 MCP 服务器编写客户端库或胶水代码。</p>
+      <p>公开材料显示，调用 MCP 工具通常需要 MCP 客户端库或自定义集成代码；mcpfs 把每个工具变成可执行 Bash 脚本、每个资源变成文件，使任何能运行 shell 的智能体或脚本都能调用 MCP 工具。这是从产品能力与旧流程推导出的结构性痛点，尚无用户抱怨或采用数据佐证。</p>
+      <strong>值得深入研究</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决智能体安全读写本地或沙盒文件系统、并以统一接口调用 MCP 工具的需求；公开材料显示旧做法需手写胶水代码，社区讨论称挂载后可用成熟 Unix 方法操作 MCP 工具，属工作流结构推理，痛点刚性中等但交付闭环可确定。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较手写胶水代码，mcpfs 通过 mcpfs-vfs 统一管理 MCP 会话、命名空间、资源与技能缓存及打开的文件句柄，再由 mcpfs-fusefs 暴露为本地 FUSE 挂载点，使开发者可直接用 Unix 读写与遍历命令操作 MCP 工具，省去逐工具适配这一步；需要让智能体以文件语义访问多个 MCP 工具的开发者会在该场景选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 openai/mcpfs 仓库的 issue、discussion 与 release 记录，确认实际部署场景、替代的旧流程及安全边界反馈。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决的是智能体或脚本调用 MCP 工具时需自写客户端库与胶水代码的集成负担；公开材料显示 mcpfs 把工具变成可执行 Bash 脚本、资源变成文件，使任何能运行 shell 的智能体或脚本可直接调用，替代自定义集成。该判断为工作流结构推理，尚无用户采用或抱怨数据。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较为每个 MCP 服务器编写客户端库或胶水代码，mcpfs 通过挂载把工具目录直接暴露为可执行脚本和文件，使已有 shell 能力的智能体或脚本无需新增 MCP 客户端依赖即可调用工具，减少集成与适配步骤；因此已有 shell 工作流、需要快速接入多个 MCP 服务器的开发者会在原型或内部自动化场景选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 openai/mcpfs 仓库的 issue、discussion 与 release 说明，确认是否有生产部署案例、故障隔离改进或安全边界文档。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,28 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决智能体安全读写本地或沙盒文件系统、并以统一接口调用 MCP 工具的需求；公开材料显示旧做法需手写胶水代码，社区讨论称挂载后可用成熟 Unix 方法操作 MCP 工具，属工作流结构推理，痛点刚性中等但交付闭环可确定。</p>
+          <p>它解决的是智能体或脚本调用 MCP 工具时需自写客户端库与胶水代码的集成负担；公开材料显示 mcpfs 把工具变成可执行 Bash 脚本、资源变成文件，使任何能运行 shell 的智能体或脚本可直接调用，替代自定义集成。该判断为工作流结构推理，尚无用户采用或抱怨数据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仅有 OpenAI 演示、社区讨论与第三方教程，未见部署量、持续使用、复购或公开用户反馈，无法判断是否形成共识；关注度不等于采用。</p>
+          <p>公开材料只有 OpenAI 演示与第三方介绍，未见部署量、持续使用、复购或用户反馈，无法判断是否形成采用共识；社区讨论仅显示关注，不能证明长期留在工作流。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料未披露定价、付费主体或单位经济；作为开源工具，钱可能来自企业支持或云服务捆绑，这是判断而非已验证事实。</p>
+          <p>公开材料未说明付费主体、定价或单位经济；项目被官方定位为开发者演示且非生产可用，钱可能来自 to B 工具订阅或 to VC 支持，但这是判断而非已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
-            <strong>证据不足</strong>
+            <strong>存在反证</strong>
           </div>
-          <p>仓库说明显示 mcpfs-vfs 管理会话、命名空间与文件句柄，mcpfs-fusefs 适配 FUSE，但缺少可复现的部署与安全边界证据，交付确定性尚未核验。</p>
+          <p>官方仓库明确说明 mcpfs 是开发者演示、非生产可用，且挂载时会立即处理服务器目录，慢或故障服务器会拖慢同一挂载下所有服务器启动；交付确定性与安全边界尚未被公开证据证明。</p>
         </article>
       </div>
     </details>
@@ -157,7 +157,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-18。未发现仅限该覆盖范围。 · 2026-12-18</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-19。未发现仅限该覆盖范围。 · 2026-12-19</p>
       </div>
     </div>
   </section>
@@ -184,9 +184,9 @@
     </div>
     <ul class="rows desk-list">
       <li><a href="https://github.com/openai/mcpfs" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">mcpfs</span>
-        <span class="row-desc">开源信息 · 面向构建智能体应用的开发者，在需要模型安全读写本地或沙盒文件系统时提供标准 MCP 协议接口。AI 接收标准化读写与遍历指令，替代自定义文件操作胶水代码，直接交付受限的文件系统交互与状态反馈。</span>
-        <span class="row-tail">2026-12-02</span>
+        <span class="row-name">github.com</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
       </div></a></li>
       <li><a href="https://community.openai.com/t/mcp-filesystem-mcpfs-openai-demo/1425838" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">community.openai.com</span>
@@ -241,7 +241,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=%E5%9F%BA%E7%A1%80%E5%B1%82">
-        基础层 共 471 个 →
+        基础层 共 476 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -333,7 +333,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4031 个案例 · 178 份生意判断</span>
+    <span>4134 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-19</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

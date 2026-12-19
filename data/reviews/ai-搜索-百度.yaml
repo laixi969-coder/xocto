@@ -1321,3 +1321,43 @@
     follow-up drilling and writing/image creation on one chat page, removing query rewriting, cross-tool
     context transfer and re-organizing; PC users who need follow-ups plus immediate output would choose
     it for complex questions. No public retention or payment evidence is available.'
+- id: req-full-ai-搜索-百度-2026-12-19
+  project_slug: ai-搜索-百度
+  level: full
+  reviewed_at: '2026-12-19T01:45:22Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“把百度搜索改成对话入口，边答问题边往下挖，写作做图也在同一页”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 查找百度 AI 搜索的官方定价页、公开用户评价或第三方使用数据，确认付费路径与持续使用证据。
+  market: ''
+  job: 普通用户在百度搜索框里遇到复杂问题时，希望边问边深挖、并在同一页完成写作与做图，而不必在多个工具间切换。
+  job_en: Ordinary users facing complex questions in Baidu search want to dig deeper while asking and
+    finish writing and image tasks on the same page without switching tools.
+  pain: 公开材料仅描述产品功能，未提供用户痛点证据；从搜索行为结构推断，传统关键词搜索需多次翻页筛选、写作与做图要另开工具，切换成本高，但痛点强度与不采用代价未被公开材料证实。
+  pain_en: Public materials only describe features, not user pain; structurally inferred, traditional
+    keyword search requires multiple page flips and writing/image tasks need separate tools, creating
+    switching cost, but pain intensity and cost of not adopting are unverified publicly.
+  current_alternative: 用户目前用传统百度关键词搜索加多个独立工具（写作、做图、阅读）组合完成，或转向其他对话式 AI 助手。
+  current_alternative_en: Users currently combine traditional Baidu keyword search with separate writing,
+    image, and reading tools, or turn to other conversational AI assistants.
+  usage_reason: 相较关键词搜索需多次翻页筛选、写作做图另开工具，产品把对话式追问、灵感探索与写作做图放在同一页，减少切换与筛选步骤；但这是基于功能结构的推断，公开材料未给出用户选择动机或留存证据。
+  usage_reason_en: Compared with keyword search requiring multiple page flips and separate writing/image
+    tools, the product keeps conversational follow-up, inspiration exploration, and writing/image creation
+    on one page, cutting switching and filtering steps; this is inferred from feature structure, with
+    no public user motivation or retention evidence.

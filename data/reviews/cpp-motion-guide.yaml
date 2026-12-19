@@ -171,3 +171,48 @@
   usage_reason_en: 'Inference: rather than iterating on raw prompts, it fixes camera moves and cut points
     into two scenes with ready prompts that creators can adapt before generating, cutting blind retries;
     suited to short-film and ad makers who need stable camera control.'
+- id: req-full-cpp-motion-guide-2026-12-19
+  project_slug: cpp-motion-guide
+  level: full
+  reviewed_at: '2026-12-19T01:45:52Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决 AI 视频生成前镜头运动与剪辑点难控制的问题，但公开材料只有功能描述与仓库星标，没有用户痛点、旧替代行为或采用证据；两个场景的起步项目更像技术演示，难以证明刚性需求。
+    evidence_ids:
+    - ev-59b02c7125a30e76
+    - ev-1566234657608abb
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集该仓库的 README 与 issue/discussion，确认镜头规划如何接入具体 AI 视频生成模型，以及是否有创作者反馈实际使用。
+  market: ''
+  job: 视频创作者在调用 AI 视频生成模型前，需要先确定镜头如何运动、在哪些点剪辑，再把这份规划交给生成模型出片。
+  job_en: Before calling an AI video generation model, video creators need to decide how the camera moves
+    and where to cut, then hand that plan to the generation model.
+  pain: 公开材料只说明产品用于“生成前规划镜头运动与剪辑点”，未提供任何用户反馈、案例或行为证据说明直接写提示词生成时运镜与剪辑点确实难以控制、需要反复重试；痛点目前是功能描述而非被证实的用户抱怨。
+  pain_en: Public materials only state that the product plans camera moves and cuts before generation;
+    there is no user feedback, case, or behavioral evidence that direct prompt-based generation makes
+    camera moves and cut points hard to control or forces repeated retries. The pain is a feature description,
+    not a documented user complaint.
+  current_alternative: 公开材料未记录创作者当前如何绕过该问题；按工作流结构推断，常见替代是手写提示词在生成工具内反复试错，或用通用剪辑软件手动排镜头，但这一替代行为本身也未被证据确认。
+  current_alternative_en: Public materials do not record how creators currently work around this; by workflow
+    inference, common alternatives are hand-writing prompts and iterating inside generation tools, or
+    manually arranging shots in general editing software, but this alternative behavior itself is unconfirmed
+    by evidence.
+  usage_reason: 推断：相较直接写提示词反复试错，它把镜头运动与剪辑点固化为两个场景和现成提示词，创作者可在此基础上修改规划再生成，减少盲试轮次；但公开材料未说明规划结果如何接入具体生成模型，也未显示创作者实际采用，因此选择理由仅为结构推断。
+  usage_reason_en: 'Inference: rather than iterating on raw prompts, it fixes camera moves and cut points
+    into two scenes with ready prompts that creators can adapt before generating, reducing blind retries;
+    however, public materials do not explain how the plan connects to a specific generation model or show
+    actual adoption, so the reason to choose it remains structural inference only.'

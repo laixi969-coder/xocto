@@ -145,3 +145,55 @@
   usage_reason: 公开记录显示月活跃用户 139.08M，表明大量用户关注和使用，但留存与付费尚未核验。
   usage_reason_en: Public records show 139.08M MAU, indicating significant attention and usage, but retention
     and payment are not yet verified.
+- id: req-full-deepseek-ai-智能助手-2026-12-19
+  project_slug: deepseek-ai-智能助手
+  level: full
+  reviewed_at: '2026-12-19T01:45:58Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决用户在手机或网页上即时解题、翻译、写作、读长文档和写代码的需求；公开材料显示支持文件上传与长文本对话，结构上可减少逐条搜索和人工处理的负担，但痛点强度与不采用代价仍属工作流推理，缺少用户反馈佐证。
+    evidence_ids:
+    - ev-f6fbf2145fdcecc5
+    - ev-ef6d7ef3a5395d31
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有产品说明与 API 平台入口，未见用户评价、客户案例、部署记录或持续使用数据；无法判断解题、写作等场景是否已形成稳定使用共识。
+    evidence_ids:
+    - ev-f6fbf2145fdcecc5
+    - ev-dc7aeb371e6ce663
+  - gate: model
+    status: insufficient
+    reason: 公开材料显示存在 API 平台供开发者接入，但未披露定价、付费主体、调用量或收入；to C 免费使用与 to B API 付费的路径只是判断，不是已验证事实。
+    evidence_ids:
+    - ev-dc7aeb371e6ce663
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未提供可复现的交付结果、错误率、人工边界或安全说明；解题与代码生成能否稳定交付、长文本处理是否可靠，尚缺公开证据。
+    evidence_ids:
+    - ev-f6fbf2145fdcecc5
+    - ev-ef6d7ef3a5395d31
+  next_validation: 追踪 DeepSeek 官方 API 平台的公开定价页与调用文档，确认付费主体、计费方式及是否有公开调用量或客户案例。
+  market: ''
+  job: 学生、写作者、程序员和普通用户在手机或网页上遇到解题、翻译、写作、读长文档或写代码等即时任务时，把题目、草稿或文件交给 DeepSeek 对话助手，要求它给出答案、改写、摘要或代码。
+  job_en: Students, writers, programmers and general users on mobile or web hand a problem, draft or document
+    to the DeepSeek chat assistant to get an answer, rewrite, summary or code for immediate tasks such
+    as problem-solving, translation, writing, long-document reading or coding.
+  pain: 公开材料只说明产品支持解题、翻译、写作、文件上传与长文本对话，未直接记录用户痛点；从任务结构推断，用户在没有现成答案或需要快速处理长材料时，自行搜索、逐段阅读或反复改写会耗费时间，且难以一次获得可用的初稿或解释。
+  pain_en: Public materials only state that the product supports problem-solving, translation, writing,
+    file upload and long-context chat, without directly recording user pain; inferred from the task structure,
+    users lacking a ready answer or needing to process long material quickly spend time searching, reading
+    section by section or rewriting repeatedly, and struggle to get a usable draft or explanation in one
+    pass.
+  current_alternative: 公开材料未说明用户当前替代方式；按任务结构推断，旧做法包括搜索引擎逐条查资料、人工翻译或写作、在多个工具间复制粘贴，以及向同事或同学求助。
+  current_alternative_en: Public materials do not state current alternatives; inferred from the task structure,
+    old practices include searching result by result, translating or writing manually, copying and pasting
+    across multiple tools, and asking colleagues or classmates for help.
+  usage_reason: 推断：相较逐条搜索或人工处理，DeepSeek 把提问、上传文件、长文本对话和代码生成放在同一对话入口，用户可在一次会话中拿到解释、改写或代码初稿，减少在多个工具间切换和重复输入材料的步骤；需要即时答案或处理长文档的用户会在这种情况下选择它。
+  usage_reason_en: 'Inference: compared with searching result by result or handling material manually,
+    DeepSeek puts questioning, file upload, long-context conversation and code generation in one chat
+    entry, so users can get an explanation, rewrite or code draft in a single session, reducing tool-switching
+    and repeated input; users needing an immediate answer or processing a long document would choose it
+    in such situations.'

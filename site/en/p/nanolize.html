@@ -83,21 +83,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-18</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-19</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Public materials do not record the current alternative; inferred from the task structure, the usual old approaches are manually selecting a subset of files or directories for the assistant, relying on retrieval-based context tools, or letting the agent read the whole repo and absorb the token cost, none of which yields a runnable slim repo with verifiable behavior.</dd></div>
+      <div><dt>What it replaces</dt><dd>Public materials do not name specific prior tools, but structurally developers currently hand-trim files, feed only selected directories to the agent, or let the agent burn large context on the full repository; the paper explicitly notes that line-count compression alone does not fix structural clutter.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>Trend: context limits in AI coding are spawning a code-diet niche; pricing may shift to per-compressed-line or behavior-fidelity tiers. Entry: target teams modernizing monoliths or auditing legacy systems who must hand millions of lines to an LLM. The wedge is halving context without losing verified behaviors, not generic minification.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: compared with manually slicing files or retrieval-based context tools, nanolize acts as a harness that drives the user&#39;s existing coding agent to rewrite the whole repository from scratch, collapsing the steps of picking files, worrying about missed dependencies and manually checking runnability into one behavior-selected rewrite that delivers a runnable slim repo; maintainers who need an agent to grasp the full project within limited context and care about token c</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: compared with manual trimming or feeding the whole repo, nanolize acts as a harness that lets the user&#39;s existing coding agent perform the rewrite; the user names a repository and selects behavior paths to preserve, receiving a runnable repo at roughly half the code size, removing the step of file-by-file selection and behavior verification, so developers maintaining large libraries and using coding agents frequently would choose it when the agent needs to understa</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>Engineers maintaining large open-source or legacy repositories, before handing the project to an AI coding assistant to understand, modify and run, need the repo rewritten into a roughly half-token slim version that preserves the selected behavior paths, yielding a runnable nano repository.</p>
-      <p>The paper states that modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth; the bloat directly raises token costs and cognitive load for coding agents to understand, modify and run code, and line-count compression alone does not remove this structural clutter.</p>
+      <p>Developers maintaining large open-source or legacy repositories need a runnable, behavior-preserving slimmed repository before handing it to coding agents such as Claude Code or Gemini, so the agent can understand, modify and run the code within limited context and token budgets.</p>
+      <p>The public paper states that years of optional features, compatibility layers and scattered abstractions in modern open-source libraries, accelerated by agent-written code, directly raise token costs and cognitive load for coding agents to understand, modify and run code; line-count compression alone does not remove this structural clutter.</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -105,7 +105,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>When developers feed large codebases to AI coding assistants, context limits and inference costs force manual trimming. Nanolize compresses a repo to roughly half its code while preserving user-selected behavioral paths, outputting a smaller repo an LLM can process at lower cost.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with manually slicing files or retrieval-based context tools, nanolize acts as a harness that drives the user&#39;s existing coding agent to rewrite the whole repository from scratch, collapsing the steps of picking files, worrying about missed dependencies and manually checking runnability into one behavior-selected rewrite that delivers a runnable slim repo; maintainers who need an agent to grasp the full project within limited context and care about token c</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with manual trimming or feeding the whole repo, nanolize acts as a harness that lets the user&#39;s existing coding agent perform the rewrite; the user names a repository and selects behavior paths to preserve, receiving a runnable repo at roughly half the code size, removing the step of file-by-file selection and behavior verification, so developers maintaining large libraries and using coding agents frequently would choose it when the agent needs to understa</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -158,7 +158,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-18</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-19</p>
       </div>
     </div>
   </section>
@@ -184,14 +184,14 @@ Public information is limited; this view will update as more evidence appears.  
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://nvlabs.github.io/nanolize/" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">nanolize</span>
-        <span class="row-desc">Open-source signal · Rewrite any repo into a nano one. https://discord.com/invite/dfVuTAB4GD | repository stars: 1,481</span>
-        <span class="row-tail">2026-12-05</span>
-      </div></a></li>
       <li><a href="https://github.com/NVlabs/nanolize" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">GitHub - NVlabs/nanolize: Nanolize any repository into a nano one. Half ...</span>
-        <span class="row-desc">User pain · 💡 TLDR: nanolize rewrites a repository from scratch into a nano one. Half the tokens, and preserve all (selected) behaviors.</span>
+        <span class="row-name">GitHub - NVlabs/nanolize: Rewrite any repo into a nano one. https ...</span>
+        <span class="row-desc">User pain · nanolize needs Python 3.11+, Git, and a logged-in coding agent. Claude Code and Gemini runners also need bwrap (bubblewrap). Install the runtime and put nanolize on the PATH your agent starts with:</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://nvlabs.github.io/nanolize/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">nanolize - nvlabs.github.io</span>
+        <span class="row-desc">User pain · nanolize tutorial in 3 minutes nanolize your repo in one line nanolize is a harness, not a model. Install it once, name a repository, and the coding agent you already use does the rewrite.</span>
         <span class="row-tail"></span>
       </div></a></li>
       <li><a href="https://arxiv.org/abs/2612.10354" target="_blank" rel="noopener"><div class="row-head desk-row">
@@ -242,7 +242,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1188 in AI + Dev →
+        1222 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -334,7 +334,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4031 cases · 178 business reads</span>
+    <span>4134 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-19</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

@@ -138,3 +138,52 @@
     textbooks, removing the step of building interactive pages question by question and letting students
     without internet practice and check answers, so teachers and students needing offline review material
     would choose it; public material shows no actual usage or payment.'
+- id: req-full-shijiemath-2026-12-19
+  project_slug: shijiemath
+  level: full
+  reviewed_at: '2026-12-19T01:48:43Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决高考数学复习材料互动化与离线可用的问题：教师手工把讲义做成互动练习成本高，在线题库依赖联网且带广告，学生缺少可离线练习并核对答案的成品；这是基于产品定位与旧流程的结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-48ba479cca5a6d10
+    - ev-dff245f1c363a83e
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 119 增至 150 只反映关注度，不能证明教师或学生实际采用；公开材料未显示使用反馈、案例或持续使用证据，强场景是否被真实用户接受仍缺一环。
+    evidence_ids:
+    - ev-48ba479cca5a6d10
+    - ev-dff245f1c363a83e
+  - gate: model
+    status: insufficient
+    reason: 项目定位为免费、离线、无广告，未披露定价或付费路径；可能的买方是学校、教辅机构或教师个人，这是判断而非已验证事实，存在只靠开源关注而无收入来源的风险。
+    evidence_ids:
+    - ev-48ba479cca5a6d10
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明 AI 套件生成教材的流程、数学内容准确性与人工校对边界，也未给出可复现的交付结果，承诺能否确定性交付尚无法核对。
+    evidence_ids:
+    - ev-48ba479cca5a6d10
+    - ev-78b84f52d561ec4e
+  next_validation: 收集该仓库的 issue、discussion 与发布说明，确认 AI 套件生成教材的实际流程、人工校对方式，以及是否有教师或学生的使用反馈。
+  market: ''
+  job: 高中数学教师或教研人员为 2027 年新高考全国Ⅰ卷学生准备复习材料时，把教材内容交给 AI 创作套件，生成可离线打开的互动教材；学生在断网或低网环境下打开教材完成练习并核对答案。
+  job_en: High-school math teachers or curriculum staff preparing review material for 2027 gaokao students
+    feed textbook content into the AI creation kit to produce offline-openable interactive textbooks;
+    students then open them offline to practice and check answers.
+  pain: 公开材料显示产品定位为免费、离线、无广告的高中数学互动教材，说明其针对的痛点是复习材料互动化制作成本高、在线题库依赖联网且夹带广告；教师手工把讲义做成可交互页面需逐题投入，学生端缺少可离线反复练习并即时核对答案的成品。
+  pain_en: 'The public positioning as free, offline, ad-free interactive math textbooks points to the
+    pain: making review material interactive is costly, online question banks require connectivity and
+    carry ads, and students lack finished offline material they can practice on and check answers against.'
+  current_alternative: 教师手工编写讲义与题库、使用在线题库或商业教辅，这些替代往往需要联网、带广告，或缺少可离线打开的互动练习形式。
+  current_alternative_en: Teachers hand-write handouts and question banks, or use online question banks
+    and commercial study guides, which typically require internet access, carry ads, or lack an offline-openable
+    interactive practice format.
+  usage_reason: 推断：套件把已有教材内容直接转成可离线打开的互动教材，省去教师逐题手工制作互动页面的步骤，并让学生在没有网络时也能练习和核对答案，因此需要离线复习材料的教师与学生会选择它；公开材料未显示实际使用或付费。
+  usage_reason_en: 'Inference: the kit converts existing textbook content directly into offline-openable
+    interactive textbooks, removing the step of hand-building interactive pages question by question and
+    letting students practice and check answers without connectivity, so teachers and students needing
+    offline review material would choose it; public material shows no actual usage or payment.'

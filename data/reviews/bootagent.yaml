@@ -1050,3 +1050,44 @@
   usage_reason_en: 'Inference: the product collapses multi-tool configuration into one repeatable local
     setup action, removing the step of editing each file; developers who frequently switch machines or
     reinstall systems would choose it at initialization.'
+- id: req-full-bootagent-2026-12-19
+  project_slug: bootagent
+  level: full
+  reviewed_at: '2026-12-19T01:45:45Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“新电脑到手，把常用的AI助手一次配好，不用再逐个改设置”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集该仓库的 README、部署文档与 issue，核验配置覆盖范围、可重复性与失败处理方式。
+  market: ''
+  job: 开发者拿到一台新机器或重装系统后，需要把常用的多个 AI 助手一次配置好，使其可直接使用，而不必逐个手工编辑各工具专属的配置文件。
+  job_en: After getting a new machine or reinstalling the OS, a developer needs to configure several commonly
+    used AI assistants at once so they are usable, without hand-editing each tool's specific config files.
+  pain: 公开材料说明痛点是逐个手工编辑多个工具专属配置文件；从任务结构推断，不解决的后果是每台新机器都要重复这套手工配置，且容易遗漏或写错。
+  pain_en: Public material states the pain as hand-editing several tool-specific config files; inferred
+    from the task structure, leaving it unsolved means repeating this manual setup on every new machine,
+    with risk of omissions or mistakes.
+  current_alternative: 公开材料未说明用户目前如何完成这项工作；从任务结构推断，替代方式是逐个手工编辑各工具的配置文件，或自行编写脚本。
+  current_alternative_en: Public material does not show how users complete this job today; inferred from
+    the task structure, the alternative is hand-editing each tool's config files or writing one's own
+    scripts.
+  usage_reason: 推断：相较逐个手工编辑各工具专属配置文件，该工具把新机器上的多助手配置收敛为一次可重复的本地设置，省去逐文件修改这一步；频繁换机或需要统一配置多台开发机的开发者会在这种场景下选择它。
+  usage_reason_en: 'Inference: compared with hand-editing each tool''s config files, the tool collapses
+    multi-assistant setup on a fresh machine into one repeatable local setup, removing the per-file editing
+    step; developers who frequently switch machines or standardize several dev machines would choose it
+    in that situation.'

@@ -39,3 +39,45 @@
   usage_reason: 推断：若能在现场对物品给出识别与估价参考，淘货者可当场决定买或不买，省去事后比价和误买损失，因此常跑车库拍卖的人会尝试它。
   usage_reason_en: 'Inference: if it gives on-site recognition and valuation reference, pickers can decide
     on the spot, avoiding later price checks and bad buys, so frequent garage-sale pickers would try it.'
+- id: req-full-findmeprofit-2026-12-19
+  project_slug: findmeprofit
+  level: full
+  reviewed_at: '2026-12-19T01:46:33Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决淘货者现场判断物品是否值得买的需求，痛点是信息不足易误判；公开材料仅一句自述，价值成立属工作流结构推理，具体交付未核验。
+    evidence_ids:
+    - ev-05ce8e22a4dfd68a
+  - gate: consensus
+    status: insufficient
+    reason: 仅有发布页自述，无用户评价、采用或持续使用证据；场景具体但共识未形成。
+    evidence_ids:
+    - ev-05ce8e22a4dfd68a
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与买方；推断可能向个人淘货者按次或订阅收费，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-05ce8e22a4dfd68a
+  - gate: truth
+    status: insufficient
+    reason: 未说明估价依据与准确度，无法核对建议是否可靠、是否需人工复核。
+    evidence_ids:
+    - ev-05ce8e22a4dfd68a
+  next_validation: 追踪 FindMeProfit 的官网定价、客户案例、公开部署文档及 issue/discussion。
+  market: ''
+  job: 二手淘货者在车库拍卖现场面对一堆待售物品，需要在有限时间内判断哪些值得买入转卖。
+  job_en: Secondhand pickers at garage sales must decide, under time pressure, which of the items on sale
+    are worth buying to resell.
+  pain: 现场物品杂、停留时间短，仅凭经验容易漏掉值钱货或买错；公开材料只有一句产品自述，痛点强度属工作流结构推理。
+  pain_en: Items are mixed and time on site is short, so relying on experience risks missing valuable
+    finds or buying wrong; the only public material is a one-line product claim, so pain intensity is
+    a workflow inference.
+  current_alternative: 凭个人经验判断，或事后用二手平台搜索比价，现场无法即时核对。
+  current_alternative_en: Judging by personal experience, or searching resale platforms afterward to compare
+    prices, with no on-the-spot check.
+  usage_reason: 推断：若能在现场对物品给出识别与估价参考，淘货者可当场决定买或不买，省去事后比价和误买损失，因此常跑车库拍卖的人会尝试它。
+  usage_reason_en: 'Inference: if it gives on-site recognition and valuation reference, pickers can decide
+    on the spot, avoiding later price checks and bad buys, so frequent garage-sale pickers would try it.'

@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-18</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-19</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未描述旧做法；按结构推断，开发者通常逐个打开各代理的控制台或终端查看额度与状态，或用表格、聊天工具人工同步。</dd></div>
+      <div><dt>替代了什么</dt><dd>逐个打开各代理的控制台或终端查看状态，或用表格和聊天工具人工同步。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势：多 Agent 并行开发让额度、忙闲和任务分配成为新的管理负担。切入：从使用多个编码代理的开发者团队进入，把额度与忙闲监控做成团队级看板，按席位或用量收费，而不是只做个人可视化玩具。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较逐个切换各代理界面，TriBody-Agents 把多个代理的额度与忙闲自动汇总到一个监工台，省去人工轮询这一步，使并行跑任务的开发者能在派活前直接看到哪个代理可用；该选择动机尚无用户反馈或客户案例佐证。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>查看 TriBody-Agents 仓库的 README 与 issue/discussion，确认支持的代理列表、额度同步机制，以及是否有团队实际部署或使用反馈。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：TriBody-Agents 把多个代理的额度和忙闲状态汇总到一个监工台并自动同步，减少逐个切换查看的步骤，让团队在并行任务时更快决定分配；使用多个编码代理的开发者团队可能因此选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>查看 TriBody-Agents 仓库的 README 和 issue 讨论，确认支持的代理列表、额度同步机制以及是否有团队实际部署案例。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>同时运行多个 AI 编码代理的开发者或团队，在并行推进多个编码任务时，需要查看各代理的剩余额度与忙闲状态，据此决定下一个任务派给哪个代理。</p>
-      <p>公开材料只说明产品会自动同步反重力额度与忙闲状态，未直接记录用户抱怨；从工作流结构推断，多代理并行时额度与忙闲分散在各代理界面，逐个切换查看容易把任务派给已满额或忙碌的代理，造成等待或返工。</p>
+      <p>使用多个 AI 编码代理的开发者或团队在同时运行多个任务时，打开 TriBody-Agents 监工台查看各代理的额度与忙闲状态，决定下一步把任务分配给哪个代理。</p>
+      <p>多个编码代理并行运行时，额度和忙闲状态分散在不同界面，开发者需要手动切换查看，容易把任务派给已满额或忙碌的代理；公开材料只给出产品描述，这一痛点属工作流结构推理。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决多代理并行时额度与忙闲分散、任务分配靠人工切换查看的问题；公开材料仅给出产品说明，价值判断基于工作流结构推理，具体接入范围与同步可靠性仍缺证据。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较逐个切换各代理界面，TriBody-Agents 把多个代理的额度与忙闲自动汇总到一个监工台，省去人工轮询这一步，使并行跑任务的开发者能在派活前直接看到哪个代理可用；该选择动机尚无用户反馈或客户案例佐证。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>查看 TriBody-Agents 仓库的 README 与 issue/discussion，确认支持的代理列表、额度同步机制，以及是否有团队实际部署或使用反馈。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决多代理并行时额度与忙闲状态分散、任务分配靠人工切换查看的问题；公开描述支持自动同步额度与忙闲的交付闭环，但具体接入范围与痛点强度属工作流结构推理。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：TriBody-Agents 把多个代理的额度和忙闲状态汇总到一个监工台并自动同步，减少逐个切换查看的步骤，让团队在并行任务时更快决定分配；使用多个编码代理的开发者团队可能因此选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>查看 TriBody-Agents 仓库的 README 和 issue 讨论，确认支持的代理列表、额度同步机制以及是否有团队实际部署案例。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,28 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决多代理并行时额度与忙闲分散、任务分配靠人工切换查看的问题；公开材料仅给出产品说明，价值判断基于工作流结构推理，具体接入范围与同步可靠性仍缺证据。</p>
+          <p>它解决多代理并行时额度与忙闲状态分散、任务分配靠人工切换查看的问题；公开描述支持自动同步额度与忙闲的交付闭环，但具体接入范围与痛点强度属工作流结构推理。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库星数从 309 增至 325，说明开发者关注度上升，但星标只反映关注，缺少团队采用、持续使用或用户评价的公开证据。</p>
+          <p>仓库星数从 309 增至 361，说明开发者关注，但无团队采用、持续使用或用户反馈证据，关注度不能替代共识。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源仓库未披露定价或收费方式；可能的付费方是使用多个编码代理的开发者团队，这是推断而非已验证事实。</p>
+          <p>开源仓库未披露定价或商业收费方式；可能的付费方是使用多个编码代理的开发者团队，这是推断，不是已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>材料只有仓库简介与视频标题，无法确认支持哪些代理、额度同步是否准确，以及 3D 轨道视图是否真正影响任务分配决策。</p>
+          <p>材料只有仓库简介和视频标题，尚不能确认支持哪些代理、额度同步是否可靠，以及 3D 视图是否影响实际使用。</p>
         </article>
       </div>
     </details>
@@ -157,7 +157,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-18。未发现仅限该覆盖范围。 · 2026-12-18</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-19。未发现仅限该覆盖范围。 · 2026-12-19</p>
       </div>
     </div>
   </section>
@@ -211,7 +211,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1188 个 →
+        AI + 开发 共 1222 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -258,9 +258,9 @@
     </ul>
 
     <div class="pager">
-      <a class="pager-item pager-prev" href="../p/agents-universe.html">
+      <a class="pager-item pager-prev" href="../p/kelvin-2.html">
         <span class="pager-k">上一个</span>
-        <span class="pager-n">agents-universe</span>
+        <span class="pager-n">kelvin</span>
       </a>
 
       <a class="pager-item pager-next" href="../p/loopera.html">
@@ -303,7 +303,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4031 个案例 · 178 份生意判断</span>
+    <span>4134 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-19</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

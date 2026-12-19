@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-18</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-19</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料给出的旧做法是 AI agent 每次工具调用都新起一个 Windows shell；网页提取与工具暴露方面未说明现有替代方案。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料指向的旧做法是让 agent 每次调用都新起 Windows shell 进程；网页抓取与摘要通常由 agent 自行拉取原始 HTML 或另配抓取脚本；MCP 工具则依赖各 agent 客户端自带的 shell 工具或单独部署的 MCP server。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>MCP 协议正把本地工具变成 agent 可直接调用的端点，但 Windows 桌面缺少轻量独立桥。切入：面向 Windows 桌面开发者和独立软件工程师，把常用 CLI 工具和网页抓取打包为按工具包计价的 MCP 端点，替代&#39;终端+脚本+独立 server&#39;三步，按工具包而非席位收费。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较每次新起 shell，fastsh 让 agent 把命令发往一个已在运行的常驻程序，省去每次调用启动 shell 的步骤；需要高频调用本地命令的 Windows agent 用户会因此选择它。该因果来自产品说明与结构推理，尚无用户反馈证实。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 公开代码仓库 仓库的 issue 与 discussion，确认是否有用户报告在 agent 工作流中部署 fastsh、替代了每次新起 shell 的旧做法。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较每次新起 shell，fastsh 让 agent 把命令发往一个已在运行的单进程，省去每次调用的进程启动步骤并保持会话连续；同时把网页蒸馏和 MCP 端点收进同一个 .exe，用户不必再分别配置抓取脚本与 MCP server。正在 Windows 上跑高频工具调用的 agent 用户会因此选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 公开代码仓库 仓库的 issue 与 discussion，确认是否有 Windows agent 用户报告实际部署、替代了哪种旧流程以及命令执行与 MCP 端点的稳定性问题。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>在 Windows 10/11 上运行 AI agent 的开发者或运维人员，在 agent 需要反复执行本地 shell 命令、抓取并结构化网页内容时，希望把这些工具调用交给一个常驻的本地程序完成，而不是每次调用都新起一个 Windows shell。</p>
-      <p>公开材料明确指出的痛点是每次工具调用都新起 Windows shell 带来的开销；网页蒸馏与 MCP 接口则对应 agent 需要把网页内容转成可用输入、把本地能力暴露为工具的任务摩擦。这些痛点来自产品说明与工作流结构推理，尚无用户抱怨或案例佐证其强度。</p>
+      <p>在 Windows 10/11 上运行 AI 编码 agent 的开发者，当 agent 需要反复执行 shell 命令、抓取网页并调用本地工具时，把命令和 URL 交给一个常驻的 Rust 可执行程序，取回命令输出、结构化网页摘要和可被 agent 调用的 MCP 工具端点。</p>
+      <p>公开 README 明确写出旧做法的摩擦：agent 每次工具调用都要新起一个 Windows shell，带来进程启动开销与状态不连续；网页内容需要先蒸馏成结构化摘要才能喂给 agent；MCP 工具接口在 Windows 上缺少轻量常驻宿主。这是产品说明陈述的痛点，尚无用户抱怨或案例佐证其强度。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决 AI agent 在 Windows 上每次工具调用都新起 shell 的开销，并附带网页蒸馏与 MCP 工具暴露；痛点来自产品说明与工作流结构推理，尚无用户抱怨或案例佐证强度。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较每次新起 shell，fastsh 让 agent 把命令发往一个已在运行的常驻程序，省去每次调用启动 shell 的步骤；需要高频调用本地命令的 Windows agent 用户会因此选择它。该因果来自产品说明与结构推理，尚无用户反馈证实。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 公开代码仓库 仓库的 issue 与 discussion，确认是否有用户报告在 agent 工作流中部署 fastsh、替代了每次新起 shell 的旧做法。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决 Windows 上 AI agent 每次工具调用新起 shell 的启动开销与会话断裂，并把网页蒸馏和 MCP 端点收进单个常驻 .exe。README 明确写出旧做法与替代动作，属工作流结构推理；尚无用户抱怨或案例佐证痛点强度。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较每次新起 shell，fastsh 让 agent 把命令发往一个已在运行的单进程，省去每次调用的进程启动步骤并保持会话连续；同时把网页蒸馏和 MCP 端点收进同一个 .exe，用户不必再分别配置抓取脚本与 MCP server。正在 Windows 上跑高频工具调用的 agent 用户会因此选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 公开代码仓库 仓库的 issue 与 discussion，确认是否有 Windows agent 用户报告实际部署、替代了哪种旧流程以及命令执行与 MCP 端点的稳定性问题。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,31 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决 AI agent 在 Windows 上每次工具调用都新起 shell 的开销，并附带网页蒸馏与 MCP 工具暴露；痛点来自产品说明与工作流结构推理，尚无用户抱怨或案例佐证强度。</p>
+          <p>它解决 Windows 上 AI agent 每次工具调用新起 shell 的启动开销与会话断裂，并把网页蒸馏和 MCP 端点收进单个常驻 .exe。README 明确写出旧做法与替代动作，属工作流结构推理；尚无用户抱怨或案例佐证痛点强度。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库有 2,586 个收藏，说明社区注意到它，但收藏只反映关注度；公开材料没有 issue、讨论或用户反馈说明谁在何种场景持续使用。</p>
+          <p>仓库收藏从 2,586 增至 2,643，说明开发者社区注意到该项目，但收藏与下载只反映关注度，不能证明目标用户已把它留在工作流里；缺少 issue、discussion 或用户评价说明实际使用场景。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/QwinkleTee/fastsh" target="_blank" rel="noopener">fastsh · 2026-12-06 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料只有 公开代码仓库 Releases 下载与 SHA-256 校验说明，没有定价页、付费主体或收入路径；这是商业证据缺口，不反推需求不存在。</p>
+          <p>公开材料只有 公开代码仓库 Releases 与下载页，未披露定价、付费主体或收入路径；开源 .exe 可能靠赞助、托管服务或企业支持变现，这是判断而非已验证事实，存在仅靠关注度续命的风险。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>产品以独立 Rust .exe 交付并给出 x64/ARM64 构建与校验，但公开材料没有部署文档、可复现实测或安全边界说明，交付稳定性与人工边界尚未核验。</p>
+          <p>下载页要求校验 SHA-256 并按规则安装，说明有发布流程，但缺少可复现的实测或部署文档证明命令执行、网页蒸馏与 MCP 端点能稳定交付，也未说明命令执行的安全与人工边界。</p>
         </article>
       </div>
     </details>
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-18。未发现仅限该覆盖范围。 · 2026-12-18</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-19。未发现仅限该覆盖范围。 · 2026-12-19</p>
       </div>
     </div>
   </section>
@@ -236,7 +239,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1188 个 →
+        AI + 开发 共 1222 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -328,7 +331,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4031 个案例 · 178 份生意判断</span>
+    <span>4134 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-19</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

@@ -41,3 +41,45 @@
   usage_reason_en: 'Inference: if the chat interface surfaces project summaries and opens originals directly,
     it could reduce cross-site searching and link copying; public materials do not show filtering quality
     or whether users choose it for this reason.'
+- id: req-full-dsh-explore-2026-12-19
+  project_slug: dsh-explore
+  level: full
+  reviewed_at: '2026-12-19T01:46:17Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图减少开发者找项目灵感时的跨站搜索，但公开材料只有一句产品描述，未说明筛选、引用或交付如何发生；灵感浏览属可选行为，不用也不会失去什么，痛点刚性不足。
+    evidence_ids:
+    - ev-3da6bebc07ff9b9c
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 DSH Explore 的官方仓库 README、issue 或讨论，确认项目来源、筛选规则及是否有用户实际用它发现并复现项目。
+  market: ''
+  job: 开发者在寻找下一个构建方向时，在 DeepSeek Harness 聊天界面中浏览来自网络的 AI 项目，打开原项目查看细节，以决定下一步要构建什么。
+  job_en: Developers looking for their next build browse external AI projects inside the DeepSeek Harness
+    chat interface and open originals to decide what to build next.
+  pain: 公开材料只说明“在聊天中找灵感、打开原项目”，未给出任何用户抱怨、采用行为或可核对结果；从结构推断，灵感分散在多个站点、需要反复跳转筛选，但这一负担是否刚性、不采用会失去什么均无证据。
+  pain_en: Public material only says users find inspiration in chat and open originals, with no user complaints,
+    adoption behavior, or verifiable outcomes; by structural inference, inspiration is scattered across
+    sites requiring repeated jumping and filtering, but whether this burden is rigid or what is lost by
+    not using it is unsupported.
+  current_alternative: 开发者直接浏览项目榜单、代码托管平台（如 公开代码仓库 Trending）和社区讨论，再手动收藏或搜索原项目。
+  current_alternative_en: Developers browse project leaderboards, code hosting platforms (e.g. public
+    code repository Trending), and community discussions, then manually save or search for originals.
+  usage_reason: 推断：若聊天界面能直接呈现项目摘要并一键打开原项目，可减少跨站搜索与复制链接的步骤；但公开材料未说明筛选质量、项目来源或用户是否因此选择它，选择理由不成立。
+  usage_reason_en: 'Inference: if the chat interface surfaces project summaries and opens originals in
+    one step, it could reduce cross-site searching and link copying; but public material shows no filtering
+    quality, project sourcing, or evidence users choose it for this reason, so the usage case does not
+    hold.'

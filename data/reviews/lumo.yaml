@@ -264,3 +264,49 @@
     the intranet, and keeps data within the network boundary through private deployment, removing the
     redaction step and making data flow auditable; engineers handling internal code, logs or configs choose
     it when compliance forbids external data transfer.'
+- id: req-full-lumo-2026-12-19
+  project_slug: lumo
+  level: full
+  reviewed_at: '2026-12-19T01:47:26Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开证据只显示 Lumo 是 Proton 的隐私优先 AI 助手，主打零访问加密与不记录对话；摘要所称的多 Agent 协作、插件扩展与私有部署在证据中无对应材料，且无用户痛点、替代行为或客户案例，价值结构无法成立。
+    evidence_ids:
+    - ev-d91c7d6320176d19
+    - ev-1586417790840cf5
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 Lumo 官网产品页与文档，确认是否真实提供多 Agent 协作、插件与私有部署能力，并查找公开客户案例或部署说明。
+  market: ''
+  job: 数据敏感团队的软件工程师或 DevOps 工程师，在需要把内部代码、日志或配置交给模型推理时，希望在本机或内网跑多 Agent 协作流并连接内部工具，完成分析或自动化任务且数据不出网络边界。
+  job_en: Software or DevOps engineers on data-sensitive teams who need model reasoning over internal
+    code, logs, or configs want to run multi-agent workflows locally or on an intranet, connecting internal
+    tools while keeping data inside the network boundary.
+  pain: 公开材料只说明 Lumo 是 Proton 的隐私优先 AI 助手，主打零访问加密与不记录对话；没有出现开发者对多 Agent 编排、插件扩展或私有部署的抱怨、workaround 或客户案例，因此“内网
+    Agent 工作流”这一痛点缺少公开证据。
+  pain_en: Public materials only describe Lumo as Proton's privacy-first AI assistant with zero-access
+    encryption and no-logging; there is no developer complaint, workaround, or customer case about multi-agent
+    orchestration, plugin extension, or private deployment, so the intranet-agent pain point lacks public
+    evidence.
+  current_alternative: 公开材料未记录目标开发者当前的替代做法；从产品定位看，可能的旧做法是直接使用云端通用 AI 助手或自建本地模型脚本，但这属于推断，未见用户行为证据。
+  current_alternative_en: Public materials do not record what target developers do today; by positioning,
+    the likely alternatives are cloud general-purpose AI assistants or self-built local model scripts,
+    but this is inference without user-behavior evidence.
+  usage_reason: 推断：若团队因合规不能把代码或日志发往云端，本地优先、数据不出边界的助手可省去自建模型服务与脱敏环节，因此合规受限的开发者可能选择它；但公开材料未提供任何用户选择或采用证据。
+  usage_reason_en: 'Inference: if a team cannot send code or logs to the cloud for compliance reasons,
+    a local-first assistant that keeps data inside the boundary could remove the need to self-host models
+    and redact data, so compliance-constrained developers might choose it; however, public materials provide
+    no user adoption evidence.'

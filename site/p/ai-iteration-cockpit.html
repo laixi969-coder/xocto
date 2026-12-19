@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-18</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-19</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>开发者目前通常手动在 IDE 或聊天式 AI 助手中逐轮下指令、自行运行测试并人工整理提交，再手动开 PR；公开材料未说明该产品实际替代了哪套具体旧流程。</dd></div>
+      <div><dt>替代了什么</dt><dd>开发者目前多半在 IDE 或聊天窗口里逐轮驱动 AI 编码助手，自己拆任务、逐次检查 diff、手工开分支并提交 PR，或依赖 CI 与代码评审兜底。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势：AI 编码助手已能完成单步任务，但多轮迭代仍靠人手工串接，市场正需要一层轻量的编排加门禁中间件。切入：面向已有 AI 编码习惯的中小工程团队，按迭代轮次或 pull request 数计费而非按月订阅；避开与头部编码助手正面竞争，只做它们不做的流程编排层。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较手动逐轮驱动 AI 助手，该脚手架把任务拆解、逐提交验证和人工审批串成一条流水线，开发者只需在审批节点介入，省去逐轮下指令与手工整理提交的步骤，因此接到迭代需求、希望把 AI 产出直接变成待合入 PR 的开发者会尝试它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪该 公开代码仓库 仓库的 README、issue 与 discussion，确认是否有团队公开描述部署场景、替代的旧流程及按提交验收的实际运行结果。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较逐轮对话，该脚手架把任务拆解、逐提交验证与审批节点固化为编排流程，审批通过后自动创建待人工合入的 PR，省去开发者手工整理提交与开 PR 的步骤，并让验收粒度落到单个提交；需要把 AI 产出纳入受控合入流程的团队会在迭代需求场景选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪该 公开代码仓库 仓库的 issue、discussion 与 README 部署文档，确认是否有团队公开报告在迭代需求中实际部署、替代了何种旧流程及审批边界。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>后端开发者或工程团队负责人在接到一个迭代需求时，把需求拆解下发给 AI 编码助手，由 AI 完成编码与验证，开发者只在审批节点介入，最终得到可合入的 公开代码仓库 PR。</p>
-      <p>公开材料只说明产品能力，未直接记录用户抱怨；从工作流结构推断，痛点是 AI 编码助手产出需要人工逐段盯守、逐提交核对，且 AI 改动缺少审批与合入前的把关，导致开发者仍需承担大量编排与验收负担。</p>
+      <p>后端开发者或工程团队负责人在接到一个迭代需求时，把需求拆解下发给 AI 编码助手，由 AI 完成编码与逐提交验证，自己只在审批节点介入，最终得到待人工合入的 公开代码仓库 PR。</p>
+      <p>公开材料只给出产品能力，未直接记录用户抱怨；从工作流结构推断，痛点是 AI 编码助手逐轮对话式产出难以按提交验收、缺少人工审批闸口，开发者需反复盯守与手工整理 PR，不解决则 AI 产出难以进入受控的合入流程。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决的需求是把迭代需求交给 AI 编码助手完成开发与验证、人工只在审批节点介入；痛点是 AI 产出需逐提交核对且缺少合入前把关，不采用则开发者仍需手动编排与验收。此为工作流结构推理，公开材料未含用户抱怨或客户案例。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较手动逐轮驱动 AI 助手，该脚手架把任务拆解、逐提交验证和人工审批串成一条流水线，开发者只需在审批节点介入，省去逐轮下指令与手工整理提交的步骤，因此接到迭代需求、希望把 AI 产出直接变成待合入 PR 的开发者会尝试它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪该 公开代码仓库 仓库的 README、issue 与 discussion，确认是否有团队公开描述部署场景、替代的旧流程及按提交验收的实际运行结果。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决迭代需求下 AI 编码产出难以按提交验收、缺少人工审批闸口的问题；公开仓库说明其编排开发与验证、按提交验收、人工审批后创建待合入 PR，旧做法是逐轮对话加手工开 PR，不采用则 AI 产出难进受控合入流程。此为工作流结构推理，非用户口述。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较逐轮对话，该脚手架把任务拆解、逐提交验证与审批节点固化为编排流程，审批通过后自动创建待人工合入的 PR，省去开发者手工整理提交与开 PR 的步骤，并让验收粒度落到单个提交；需要把 AI 产出纳入受控合入流程的团队会在迭代需求场景选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪该 公开代码仓库 仓库的 issue、discussion 与 README 部署文档，确认是否有团队公开报告在迭代需求中实际部署、替代了何种旧流程及审批边界。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,34 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决的需求是把迭代需求交给 AI 编码助手完成开发与验证、人工只在审批节点介入；痛点是 AI 产出需逐提交核对且缺少合入前把关，不采用则开发者仍需手动编排与验收。此为工作流结构推理，公开材料未含用户抱怨或客户案例。</p>
+          <p>它解决迭代需求下 AI 编码产出难以按提交验收、缺少人工审批闸口的问题；公开仓库说明其编排开发与验证、按提交验收、人工审批后创建待合入 PR，旧做法是逐轮对话加手工开 PR，不采用则 AI 产出难进受控合入流程。此为工作流结构推理，非用户口述。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/tongxuanrui/ai-iteration-cockpit" target="_blank" rel="noopener">ai-iteration-cockpit · 2026-12-01 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库收藏数从 91 增至 148 说明社区关注度上升，但收藏与关注只反映关注度，不能证明目标开发者已持续使用或形成强场景共识；公开材料缺少 issue、discussion 或使用反馈。</p>
+          <p>公开仓库收藏数从 116 升至 157，说明社区持续关注；但收藏与关注只反映注意力，缺少 issue、discussion 或客户案例证明目标团队已把它留在迭代工作流中。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/tongxuanrui/ai-iteration-cockpit" target="_blank" rel="noopener">ai-iteration-cockpit · 2026-12-01 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>这是开源脚手架，公开材料未给出定价、付费主体或单位经济；钱可能来自 to B 团队采购或 to VC 融资，属判断而非已验证事实，缺少付费路径证据。</p>
+          <p>开源脚手架，公开材料未见定价、付费主体或商业授权信息；钱可能来自企业自建部署或后续商业支持，这是判断而非已验证事实，缺付费路径证据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>产品承诺按提交验收、人工审批后创建待合入 PR，但公开材料未提供可复现的部署文档、运行结果或人工与安全边界说明，交付能否稳定发生尚缺证据。</p>
+          <p>产品承诺按提交验收、人工审批与自动创建待合入 PR，但公开材料未提供可复现的部署文档或运行结果，交付稳定性与人工安全边界尚未核验。</p>
         </article>
       </div>
     </details>
@@ -157,7 +163,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-18。未发现仅限该覆盖范围。 · 2026-12-18</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-19。未发现仅限该覆盖范围。 · 2026-12-19</p>
       </div>
     </div>
   </section>
@@ -226,7 +232,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1188 个 →
+        AI + 开发 共 1222 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +324,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4031 个案例 · 178 份生意判断</span>
+    <span>4134 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-19</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

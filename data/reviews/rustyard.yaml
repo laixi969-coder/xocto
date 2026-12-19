@@ -40,3 +40,54 @@
   usage_reason_en: 'Inference: if rustyard provides a unified registry and agent-callable interfaces,
     it removes source-by-source searching and manual installation, suiting developers or agents acquiring
     Rust apps at scale.'
+- id: req-full-rustyard-2026-12-19
+  project_slug: rustyard
+  level: full
+  reviewed_at: '2026-12-19T01:48:31Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 Rust 应用查找、替代评估与跨平台安装缺少统一入口的需求，痛点是来源分散、替代程度难判断；公开说明支持一键安装与校验和核对，但审核机制未披露，此为工作流结构推理。
+    evidence_ids:
+    - ev-aaa2ba9189fe2e40
+    - ev-0d87fb0528e70633
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料仅有产品自述与仓库页面，缺少开发者反馈、采用案例或讨论，无法判断场景共识；Poki 同名游戏条目与产品无关，不能作为证据。
+    evidence_ids:
+    - ev-aaa2ba9189fe2e40
+    - ev-0d87fb0528e70633
+  - gate: model
+    status: insufficient
+    reason: 项目免费开源，未披露付费路径或买方；可能来自 to B 或 to VC 的赞助与生态投入，这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-aaa2ba9189fe2e40
+    - ev-0d87fb0528e70633
+  - gate: truth
+    status: insufficient
+    reason: 公开说明提到校验和核对与一键安装，但未披露应用审核、安全验证和安装交付边界，交付确定性无法核验。
+    evidence_ids:
+    - ev-aaa2ba9189fe2e40
+  next_validation: 收集 rustyard 官方文档或仓库说明，核验其应用审核、安全验证与安装流程。
+  market: ''
+  job: Rust 开发者或 AI 代理在需要把现有工具（如 VS Code、grep、TeamViewer）替换为 Rust 实现时，通过 rustyard 检索替代品、查看替代程度与功能缺口，并在
+    Windows、macOS 或 Linux 上完成安装。
+  job_en: Rust developers or AI agents replacing existing tools (e.g., VS Code, grep, TeamViewer) with
+    Rust implementations use rustyard to search alternatives, compare replacement fidelity and feature
+    gaps, and install them on Windows, macOS, or Linux.
+  pain: 公开材料显示 Rust 应用分散在不同来源，用户需要逐个查找替代品并自行判断能否替代现有工具；这是基于产品说明与任务结构的推断，尚无用户抱怨或采用数据佐证。
+  pain_en: Public materials show Rust apps are scattered across sources, requiring users to search for
+    alternatives one by one and judge replacement fitness themselves; this is inferred from product descriptions
+    and task structure, without user complaints or adoption data.
+  current_alternative: 从代码仓库、个人网站、包管理器或搜索引擎分别查找 Rust 应用，再手工下载安装并自行核对校验和。
+  current_alternative_en: Searching code repositories, personal sites, package managers, or search engines
+    separately, then manually downloading, installing, and verifying checksums.
+  usage_reason: 推断：相较逐个来源查找和手工安装，rustyard 通过输入已有程序名直接列出 Rust 替代品、替代程度与功能缺口，并一键安装且核对已发布校验和，减少了查找、比较和安装校验这几步负担；需要快速评估或批量获取
+    Rust 替代应用的开发者或代理会在这种场景下选择它。
+  usage_reason_en: 'Inference: compared with source-by-source searching and manual installation, rustyard
+    lists Rust alternatives, replacement fidelity, and feature gaps from an existing program name, then
+    installs in one click with checksum verification, reducing search, comparison, and install-verification
+    steps; developers or agents needing quick evaluation or bulk acquisition of Rust alternatives would
+    choose it in such scenarios.'

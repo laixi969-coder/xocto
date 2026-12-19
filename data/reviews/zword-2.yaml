@@ -272,3 +272,55 @@
     evidence behind each answer in one call, removing the manual switching between decompiler and byte
     views; reverse engineers handling large binaries or needing auditable conclusions would therefore
     choose it for initial analysis.'
+- id: req-full-zword-2-2026-12-19
+  project_slug: zword-2
+  level: full
+  reviewed_at: '2026-12-19T01:49:33Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决逆向工程师分析未知二进制时逐函数手读反编译输出、手工追踪引用的需求；公开 README 显示产品以一次调用返回函数、调用者、伪代码及字节证据，结构推理下可减少手读与核对负担，痛点刚性来自分析未知代码的必要性。
+    evidence_ids:
+    - ev-d18478834ecf9843
+    - ev-0ee2b18fd4cca972
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库显示约 3,283 个收藏，说明开发者社区有关注，但收藏与关注不能证明目标逆向工程师已持续采用或将其留在工作流；缺少 issue、讨论或用户评价中的实际使用反馈。
+    evidence_ids:
+    - ev-86a5e5d8caaa6315
+    - ev-46d045524a5d5634
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或单位经济；可能的付费方是安全团队、逆向工程从业者或企业采购，但这是判断而非已验证事实，缺少定价页或采购记录。
+    evidence_ids:
+    - ev-7e120a39413f5d33
+    - ev-0ee2b18fd4cca972
+  - gate: truth
+    status: insufficient
+    reason: README 声称数秒内完成整体反编译且每条答案有原始字节依据，但公开材料缺少可复现的实测、部署文档或安全边界说明，无法核验交付确定性与人工复核边界。
+    evidence_ids:
+    - ev-d18478834ecf9843
+    - ev-0ee2b18fd4cca972
+  next_validation: 追踪 zword 仓库的 issue、discussion 与 release 说明，查找目标逆向工程师对实际二进制分析任务的使用反馈、可复现实测或部署案例，以核验持续采用与交付确定性。
+  market: ''
+  job: 逆向工程师或安全研究员在分析来源不明的可执行文件、固件或应用包时，需要把机器码还原为可读的 C 伪代码，并定位函数、调用者与控制流，以判断程序行为。
+  job_en: A reverse engineer or security researcher analyzing an unknown executable, firmware, or app
+    package needs to recover readable C pseudocode, locate functions, callers, and control flow to determine
+    what the program does.
+  pain: 公开材料未给出用户抱怨或量化耗时，但 README 显示旧流程需在 Ghidra/IDA 中逐函数阅读反编译输出并手工追踪引用；结构推理下，这种逐函数手读与引用追踪是分析大型二进制时的主要摩擦，且缺少字节级溯源会增加误判风险。
+  pain_en: Public materials contain no user complaints or quantified time cost, but the README implies
+    the old workflow requires reading decompiled output function by function in Ghidra/IDA and manually
+    following references; by structural inference, this per-function reading and reference tracing is
+    the main friction in large-binary analysis, and missing byte-level provenance raises misjudgment risk.
+  current_alternative: 公开材料指向的旧做法是使用 Ghidra 或 IDA 等反汇编/反编译工具，由工程师逐函数阅读伪代码、手工追踪调用者与引用；zword 的 README 将其定位为替代这一逐函数手读步骤。
+  current_alternative_en: The old approach indicated by public materials is using disassemblers/decompilers
+    such as Ghidra or IDA, with engineers reading pseudocode function by function and manually tracing
+    callers and references; zword's README positions itself as replacing that per-function manual reading
+    step.
+  usage_reason: 推断：相较在 Ghidra/IDA 中逐函数手读，zword 通过一次调用完成整体反编译并返回函数、调用者、伪代码及每条答案背后的原始字节证据，减少手工追踪引用和跨工具核对字节的步骤；需要快速判断未知二进制行为且要求结论可回溯到字节的逆向工程师会因此选择它。
+  usage_reason_en: 'Inference: compared with reading function by function in Ghidra/IDA, zword decompiles
+    the whole binary in one call and returns functions, callers, pseudocode, and the original bytes behind
+    each answer, reducing manual reference tracing and cross-tool byte checking; reverse engineers who
+    need to quickly determine unknown binary behavior with byte-traceable conclusions would choose it.'

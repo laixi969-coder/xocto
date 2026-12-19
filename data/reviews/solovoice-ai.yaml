@@ -188,3 +188,55 @@
     sample for target-speaker separation and outputs a clean single-speaker track, removing the step of
     asking others to be quiet or re-recording afterward; users who cannot control their environment would
     choose it when they need to speak live.'
+- id: req-full-solovoice-ai-2026-12-19
+  project_slug: solovoice-ai
+  level: full
+  reviewed_at: '2026-12-19T01:48:51Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决共享空间里开会或录音时背景人声混入的问题：用户需交付只含自己声音的音轨，旧做法是请室友安静、换地点或事后剪辑，不解决则音频不可用或需重录。公开材料仅有产品说明与仓库描述，痛点强度与不采用代价属工作流结构推理，尚无用户抱怨或案例佐证。
+    evidence_ids:
+    - ev-8c3040e78cfb58fb
+    - ev-8dddf35c77e13cd4
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏从 43 增至 51，说明开发者社区持续关注，但收藏属关注度而非采用；公开材料没有 issue、讨论或用户反馈说明谁在何种强场景使用、替代了什么旧流程，也未显示持续使用。
+    evidence_ids:
+    - ev-8c3040e78cfb58fb
+    - ev-8dddf35c77e13cd4
+  - gate: model
+    status: insufficient
+    reason: 公开材料未给出定价、许可或付费路径，买方可能是个人订阅、教育机构或企业采购，均属推断而非已验证事实；仓库为开源项目，变现方式与单位经济尚不可见。
+    evidence_ids:
+    - ev-8c3040e78cfb58fb
+  - gate: truth
+    status: insufficient
+    reason: 产品承诺实时分离目标说话者，但公开材料没有可复现的延迟、分离质量或部署文档，也未说明多人同时说话、样本质量差时的失败边界与人工介入方式，交付确定性尚缺证据。
+    evidence_ids:
+    - ev-8c3040e78cfb58fb
+  next_validation: 追踪 SoloVoice-AI 仓库的 README、issue 与 discussion，收集用户报告的部署场景、实时延迟与分离效果反馈，以及是否出现定价或许可说明。
+  market: ''
+  job: 合租学生、远程工作者或独立内容创作者在宿舍、合租屋或嘈杂开放工位里，需要参加视频会议、录制播客或直播时，处理自己说话时混入的室友聊天、环境人声与噪音，输出一条只含自己声音的干净音轨，同时不必让室友停止说话。
+  job_en: A student in shared housing, remote worker, or independent creator who must join a video call,
+    record a podcast, or livestream from a dorm, shared flat, or noisy open office needs to capture their
+    own speech while roommates talk and ambient noise is present, and deliver a clean single-speaker track
+    without asking others to stop talking.
+  pain: 公开材料只给出产品说明（12 秒人声样本、实时分离目标说话者），未提供用户抱怨或案例；痛点强度属于工作流结构推理：在共享空间里，背景人声会直接进入会议或录音，用户要么请室友安静、要么改到别处、要么事后剪辑，否则交付的音频不可用或需要重录。
+  pain_en: 'Public materials provide only the product description (a 12-second voice sample, real-time
+    target-speaker separation) with no user complaints or cases; pain intensity is a workflow inference:
+    in shared spaces background chatter enters the call or recording directly, so users must ask roommates
+    to be quiet, relocate, or edit afterwards, or else deliver unusable audio or re-record.'
+  current_alternative: 公开材料未说明用户当前做法；按任务结构推断，旧替代包括请室友安静或错开时间、去图书馆或会议室、使用耳机麦克风与会议软件的降噪/静音、以及事后用剪辑软件或分离工具处理录音。
+  current_alternative_en: Public materials do not state current user practice; by task structure the alternatives
+    are asking roommates to be quiet or scheduling around them, relocating to a library or meeting room,
+    using headset mics with conferencing noise suppression/mute, or post-editing recordings with editing
+    or separation tools.
+  usage_reason: 推断：相较请室友安静或事后剪辑，产品用 12 秒样本锁定目标说话者，在采集端实时把背景人声从输出中剥离，省去协调他人安静和事后逐段剪辑这两步，因此室友无法配合安静、又必须当场交付干净音轨的合租学生与远程工作者会在会议或录制前选择它。
+  usage_reason_en: 'Inference: compared with asking roommates to be quiet or editing afterwards, the product
+    locks onto the target speaker from a 12-second sample and strips background voices at capture time
+    in real time, removing the steps of coordinating silence and cutting recordings segment by segment;
+    students and remote workers who cannot get roommates to quiet down yet must deliver clean audio on
+    the spot would choose it before a call or recording.'

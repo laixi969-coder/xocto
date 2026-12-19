@@ -83,3 +83,45 @@
   usage_reason_en: 'There is no public evidence explaining why users would choose it: all citable material
     points to an IPTV player, a TV Time alternative or digital television services, unrelated to short-drama
     production, and lacks any evidence of user motivation to adopt this product.'
+- id: req-full-opentv-2026-12-19
+  project_slug: opentv
+  level: full
+  reviewed_at: '2026-12-19T01:48:11Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 摘要声称用模板和编码代理生成短剧分镜与素材，但全部引用证据指向同名 IPTV 播放器、剧集追踪器和登录页，无法还原用户任务、痛点与旧替代，价值结构不成立。
+    evidence_ids:
+    - ev-bca28a320416a5af
+    - ev-3c8067bffe95fa30
+    - ev-4f42fdfe5047c6de
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 定位 opentv 短剧模板项目的官方仓库或发布页，核验其 README、示例成片与 issue 讨论是否真实存在并对应短剧制作任务。
+  market: ''
+  job: 短剧制作团队在筹备竖屏短剧时，需要把剧本转成分镜、画面和剪辑素材，并交付可发布的成片。
+  job_en: Short-drama teams preparing vertical dramas need to turn scripts into storyboards, visuals and
+    editing assets and deliver a publishable cut.
+  pain: 公开材料未提供任何短剧制作团队的实际痛点证据；现有引用全部指向同名 IPTV 播放器、剧集追踪器和登录页，与该任务无关。
+  pain_en: The public materials provide no evidence of pain from short-drama production teams; all cited
+    sources point to unrelated same-name IPTV players, TV trackers and login pages.
+  current_alternative: 无法从公开材料确认当前替代方式；材料中出现的替代品是 VLC 类播放器和 TV Time 类剧集追踪器，与短剧制作无关。
+  current_alternative_en: The current alternative cannot be confirmed from public materials; the alternatives
+    appearing in the sources are VLC-like players and TV Time-like show trackers, unrelated to short-drama
+    production.
+  usage_reason: 无法判断用户为何选择它：摘要中的模板与编码代理能力没有任何可引用的公开证据支撑，且引用来源均属同名其他产品。
+  usage_reason_en: 'Why users would choose it cannot be judged: the template and coding-agent capabilities
+    in the summary have no citable public evidence, and all cited sources belong to other products sharing
+    the name.'

@@ -1662,3 +1662,49 @@
     panel and command list context composition plus compaction and pruning events, turning post-hoc inference
     from bad answers into pre-emptive inspection of what was dropped—so developers debugging long sessions
     or needing stable constraints would reach for it when context nears its limit or answers drift.'
+- id: req-full-dsh-context-2026-12-19
+  project_slug: dsh-context
+  level: full
+  reviewed_at: '2026-12-19T01:46:14Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决长会话中上下文被静默压缩、剪枝后无法定位丢失内容的需求，痛点在于答案漂移只能靠翻日志排查；同生态已出现多个上下文工作台类插件，说明该任务真实存在。此为工作流结构推理，非用户采用证据。
+    evidence_ids:
+    - ev-ca3f9f957a0a3328
+    - ev-0b14dc5d17f3c47e
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只显示同生态插件（dsh-damping、dsh-workflow-canvas）的收藏数增长，属于邻近产品的关注度，不能归因到 dsh-context 本身的持续使用或社区共识。
+    evidence_ids:
+    - ev-0b14dc5d17f3c47e
+    - ev-86b06c8b3a3ab727
+  - gate: model
+    status: insufficient
+    reason: 未见定价页、付费主体或采购记录；可能的付费方是使用 DeepSeek Harness 的开发者个人或团队，但这是判断而非已验证事实，公开材料未给出任何收入路径。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 缺少可复现的公开证据说明面板与命令输出是否准确反映真实压缩/剪枝事件，也未说明对上下文数据的读取边界与安全处理方式。
+    evidence_ids: []
+  next_validation: 追踪 dsh-context 自身的 npm 页面与代码仓库的 README、issue 和 discussion，确认实际安装使用反馈、面板输出是否与真实压缩事件一致，以及是否出现付费或团队部署记录。
+  market: ''
+  job: 使用 DeepSeek Harness 跑长对话或多轮任务的开发者，在上下文被压缩、剪枝或接近上限时，需要查看这一轮上下文里装了什么、哪些内容被丢弃，以便判断关键信息是否还在、下一步该补什么。
+  job_en: Developers running long or multi-turn DeepSeek Harness sessions need to see what the context
+    currently holds and what was dropped after compaction or pruning, so they can judge whether key facts
+    survived and what to re-supply next.
+  pain: 上下文压缩与剪枝是静默发生的，用户只能看到结果变差或模型“忘了”早先约束，却无法定位是哪段内容被裁掉；排查只能靠翻原始日志或重开会话，代价是返工和不可控的答案漂移。
+  pain_en: 'Compaction and pruning happen silently: users only notice degraded answers or a model that
+    ''forgot'' an earlier constraint, without being able to locate which content was cut; diagnosis means
+    digging through raw logs or restarting the session, costing rework and unpredictable answer drift.'
+  current_alternative: 当前替代是直接翻看 DeepSeek Harness 的原始会话日志、手动重开会话重述约束，或依赖同生态的上下文工作台类插件（如 dsh-damping 的自动压缩与本地上下文面板）间接观察。
+  current_alternative_en: Today users read raw session logs, restart the session and restate constraints,
+    or rely indirectly on sibling context-workbench plugins such as dsh-damping's auto-compaction and
+    local context dashboard.
+  usage_reason: 推断：相较翻日志，插件把上下文组成、演进与压缩/剪枝事件直接呈现为面板和命令输出，省去逐条比对原始记录的步骤，让开发者在长会话中快速确认被裁内容并决定是否补回；同生态已出现多个上下文/工作流插件，说明这类用户确实在寻找该能力。
+  usage_reason_en: 'Inference: instead of reading logs, the plugin surfaces context composition, evolution
+    and compaction/pruning events as a panel and command output, removing the step of comparing raw records
+    line by line so developers can confirm what was cut and decide whether to re-supply it; the presence
+    of several sibling context/workflow plugins suggests users are actively seeking this capability.'

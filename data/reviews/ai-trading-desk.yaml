@@ -251,3 +251,45 @@
     and risk checklists in one place, cutting cross-repo lookup and version alignment and letting users
     check risk against a ready list before ordering, so self-builders who do not want to integrate components
     from scratch would pick it.'
+- id: req-full-ai-trading-desk-2026-12-19
+  project_slug: ai-trading-desk
+  level: full
+  reviewed_at: '2026-12-19T01:45:18Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它想解决个人交易者拼装 AI 交易工作台的整合需求，但公开材料只有组件清单与仓库收藏数，未说明用户痛点、旧流程摩擦或不采用代价；组件堆叠且交付链路未核验，属自嗨拼凑风险。
+    evidence_ids:
+    - ev-f2df9085e67cabc5
+    - ev-ae209028430db5dd
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该仓库的 issue、discussion 与 README 部署文档，确认是否有用户报告实际部署、替代的旧流程及从信号到下单的交付结果。
+  market: ''
+  job: 个人交易者或小型量化团队在自行选定模型后，把 Grok Bots、开源交易机器人、MCP 服务器、桌面提示词与风控清单拼装成一套可运行的交易工作台，用于生成信号、执行下单并做风控检查。
+  job_en: A retail trader or small quant team, after choosing a model themselves, assembles Grok Bots,
+    open-source trading bots, MCP servers, desk prompts and risk checklists into a runnable trading desk
+    to generate signals, place orders and run risk checks.
+  pain: 公开材料只说明仓库把多类组件放在一起，未给出用户抱怨、旧流程摩擦或不下单的代价；从结构看，用户仍需自行选模型、拼装组件并承担交易风险，整合本身没有消除关键负担。
+  pain_en: Public materials only say the repo bundles several components; they show no user complaints,
+    old-workflow friction or cost of not acting. Structurally, users still pick a model, wire components
+    and bear trading risk, so bundling removes no key burden.
+  current_alternative: 公开材料未说明用户当前如何完成这项工作；可推断的旧做法是分别使用开源交易机器人、券商或交易所自带工具、手工提示词与自建风控脚本。
+  current_alternative_en: Public materials do not say how users do this today; the inferable old approach
+    is using open-source bots, broker or exchange tools, manual prompts and self-built risk scripts separately.
+  usage_reason: 推断：用户可能因仓库把提示词、MCP 服务器与风控清单集中在一处而试用，但公开材料未说明它相较旧做法减少了哪一步负担或改善了哪项可核对结果，因此选择理由不成立。
+  usage_reason_en: 'Inference: users may try it because prompts, MCP servers and risk checklists sit in
+    one repo, but public materials do not show which step it removes or which checkable result it improves
+    versus the old approach, so the reason to choose it is not established.'

@@ -42,3 +42,45 @@
   usage_reason_en: 'Inference: if Gesit can unify screen perception, audio input, and action execution,
     it could reduce steps developers spend integrating multiple capabilities separately; however, the
     specific interfaces, platforms, and verifiable results are not disclosed.'
+- id: req-full-gesit-2026-12-19
+  project_slug: gesit
+  level: full
+  reviewed_at: '2026-12-19T01:46:54Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图让 AI 应用获得屏幕感知、声音输入与操作执行能力，但公开材料仅有一句定位语，未说明具体任务、旧流程痛点、不采用的后果或现有替代行为，价值结构无法还原。
+    evidence_ids:
+    - ev-df92286f6296eca1
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Gesit 官方文档或演示页，核验手、眼、耳能力的具体接口、支持平台、权限与隐私边界及交付形式。
+  market: ''
+  job: AI 应用开发者或无障碍用户希望让应用读取屏幕内容、听取声音并代为执行点击、输入等操作，从而完成跨应用的交互任务。
+  job_en: AI app developers or accessibility users want an app to read screen content, hear audio, and
+    perform clicks or input on their behalf to complete cross-application interaction tasks.
+  pain: 公开材料只有一句定位语，未说明具体场景、旧流程中哪一步最费时、失败会造成什么后果，也未说明用户已采取何种替代行为；因此痛点强度无法从公开事实判断。
+  pain_en: The public material offers only a one-line positioning statement; it does not describe specific
+    scenarios, which step of the existing workflow is most costly, what failure causes, or what workarounds
+    users already adopt, so pain intensity cannot be judged from public facts.
+  current_alternative: 公开材料未提及替代方式。结构上可能的旧做法是分别接入屏幕读取、语音识别与自动化操作工具，但这属于推断，未获候选证据支持。
+  current_alternative_en: The public material names no alternatives. Structurally, the likely old approach
+    is integrating screen reading, speech recognition, and automation tools separately, but this is inference
+    not supported by candidate evidence.
+  usage_reason: 推断：若 Gesit 能把屏幕感知、声音输入与操作执行统一为一套接入，开发者可省去分别集成多类能力的步骤；但接口、支持平台与可核对结果均未披露，无法确认用户为何会选择它。
+  usage_reason_en: 'Inference: if Gesit unifies screen perception, audio input, and action execution into
+    one integration, developers could skip integrating several capabilities separately; however, interfaces,
+    supported platforms, and verifiable outcomes are undisclosed, so why users would choose it cannot
+    be confirmed.'

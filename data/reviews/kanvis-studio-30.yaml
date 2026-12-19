@@ -177,3 +177,48 @@
     timeline and built-in SVG motion catalog directly in the browser, removing installation and per-animation
     building steps, while local processing reduces upload concerns, so solo creators and small studios
     would choose it for lightweight editing.'
+- id: req-full-kanvis-studio-30-2026-12-19
+  project_slug: kanvis-studio-30
+  level: full
+  reviewed_at: '2026-12-19T01:47:10Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决创作者在浏览器内剪辑并套用动效的需求，痛点是不装桌面软件、不逐个手动做动画；结构推理成立，但 AI 环节价值未明。
+    evidence_ids:
+    - ev-5f0f2bdaefef566b
+  - gate: consensus
+    status: insufficient
+    reason: 仅有开源仓库星标从 219 增至 229，属关注度信号，缺少用户评价或采用案例说明谁在用、为何留下。
+    evidence_ids:
+    - ev-5f0f2bdaefef566b
+    - ev-3eddc6c1f7bf55cf
+  - gate: model
+    status: insufficient
+    reason: 开源项目，未披露定价或付费路径；可能靠模板包、托管或服务收费，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-5f0f2bdaefef566b
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明 AI 具体执行哪一步、导出结果是否需人工确认，也未披露安全与人工边界。
+    evidence_ids:
+    - ev-5f0f2bdaefef566b
+  next_validation: 收集该开源仓库的 README 与 issue/discussion，确认 AI 在剪辑流程中的具体动作、导出交付方式及用户反馈。
+  market: ''
+  job: 短视频创作者或剪辑师在浏览器中打开工作台，导入本地素材，沿与剪映对齐的时间线完成剪辑并套用内置 SVG 动效，最终导出成片。
+  job_en: Short-video creators or editors open a browser workbench, import local footage, cut along a
+    CapCut-aligned timeline, apply built-in SVG motion presets, and export a finished video.
+  pain: 公开材料只说明产品形态，未直接记录用户抱怨；结构推理是：桌面剪辑软件需安装与较高配置，动效常要逐个手动制作或外购模板，素材上传云端也有隐私顾虑。
+  pain_en: Public materials do not record user complaints directly; the structural inference is that desktop
+    editors require installation and capable hardware, motion effects are often built manually or bought
+    as templates, and cloud uploads raise privacy concerns.
+  current_alternative: 剪映、Premiere 等桌面剪辑软件，配合手动制作或外购的动效模板；部分创作者用在线剪辑工具但需上传素材。
+  current_alternative_en: Desktop editors such as CapCut and Premiere with manually built or purchased
+    motion templates; some creators use online editors that require uploading footage.
+  usage_reason: 推断：相较桌面软件加手动动效，它在浏览器内直接提供对齐剪映的时间线和内置 SVG 动效目录，省去安装配置与逐个制作动画的步骤，本地处理减少上传顾虑，因此独立创作者和小工作室在轻量剪辑时会选择它。
+  usage_reason_en: 'Inference: compared with desktop software plus manual motion work, it offers a CapCut-aligned
+    timeline and built-in SVG motion catalog in the browser, removing installation and per-animation building
+    steps, while local processing reduces upload concerns, so solo creators and small studios would choose
+    it for lightweight editing.'

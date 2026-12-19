@@ -224,3 +224,55 @@
     retrieval, tooling, agents, evaluation and operations in one reference, removing the cross-source
     comparison and terminology-alignment step, so engineers making architecture choices and justifying
     trade-offs to a team would pick it at project kickoff.'
+- id: req-full-llm-application-system-design-2026-12-19
+  project_slug: llm-application-system-design
+  level: full
+  reviewed_at: '2026-12-19T01:47:18Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是 LLM 应用团队把推理、检索、工具、agent、评估与运维知识拼成可上线方案的需求；公开材料仅给出覆盖领域清单，痛点强度属工作流结构推理，但任务、旧替代与不解决的返工后果可还原，交付形态为一份可查阅的工程参考。
+    evidence_ids:
+    - ev-d6c59f9026404aa8
+    - ev-0062cb1f1c4d81d6
+  - gate: consensus
+    status: insufficient
+    reason: 仓库 star 从 69 增至 86 说明英文开发者社区持续关注，但公开材料没有 issue、discussion、引用或客户案例，无法判断目标团队是否把它纳入实际项目流程，关注度不能替代采用证据。
+    evidence_ids:
+    - ev-d6c59f9026404aa8
+    - ev-0062cb1f1c4d81d6
+  - gate: model
+    status: insufficient
+    reason: 这是开源仓库形态的参考手册，公开材料未见定价、赞助、商业授权或企业服务信息；钱可能来自 to B 培训咨询或 to VC 赞助，属判断而非已验证事实，缺少付费路径证据。
+    evidence_ids:
+    - ev-97f36b2fb1ee75ae
+  - gate: truth
+    status: insufficient
+    reason: 公开材料只有仓库简介与 star 数，未见目录结构、章节更新记录、勘误或可复现实测，无法核对内容是否覆盖承诺的八个环节以及评估与运维建议能否确定性交付。
+    evidence_ids:
+    - ev-aa60f69854b5b107
+    - ev-522fb7abc4e814c5
+  next_validation: 追踪该 公开代码仓库 仓库的 README 目录、issue 与 discussion，确认是否有团队报告按章节落地并替代原有博客检索流程。
+  market: ''
+  job: LLM 应用工程师或技术负责人在新项目启动、需要把推理、检索、工具调用、agent 编排、评估与运维串成一套可上线方案时，处理散落在技术博客、会议演讲和框架文档中的零散知识，要产出一份团队可共用的架构与工程决策参考。
+  job_en: An LLM application engineer or tech lead starting a new project must turn scattered blog posts,
+    conference talks and framework docs into one shared architecture and engineering-decision reference
+    covering inference, retrieval, tool use, agent orchestration, evaluation and operations.
+  pain: 公开材料只给出该指南覆盖的领域清单，未提供用户抱怨或案例；从工作流结构推断，痛点是同一套系统设计知识分散在多个来源、版本与口径不一，团队需要反复检索、比对并自行拼装，且评估与运维环节常被遗漏，导致上线后可靠性问题返工。
+  pain_en: Public materials only list the topics the guide covers and contain no user complaints or cases;
+    by workflow inference, the pain is that system-design knowledge is scattered across sources with inconsistent
+    versions and terminology, so teams repeatedly search, reconcile and assemble it themselves, often
+    omitting evaluation and operations and reworking reliability problems after launch.
+  current_alternative: 当前替代方式是工程师自行检索技术博客、会议演讲、框架官方文档与开源仓库示例，或依赖团队内部零散笔记与资深同事口头经验，缺少统一索引的工程参考。
+  current_alternative_en: Today engineers search blogs, conference talks, framework docs and open-source
+    examples on their own, or rely on scattered internal notes and senior colleagues' tacit knowledge,
+    with no unified engineering reference.
+  usage_reason: 推断：相较逐篇检索博客与会议材料，该指南把推理、上下文、检索、工具、工作流、agent、评估与运维放在同一份结构化参考中，工程师在项目启动和架构评审时可直接按章节定位决策点，减少跨来源比对与遗漏评估环节的负担；69
+    至 86 的 star 增长只说明关注度上升，不证明持续使用。
+  usage_reason_en: 'Inference: compared with searching blogs and talks one by one, the guide places inference,
+    context, retrieval, tools, workflows, agents, evaluation and operations in one structured reference,
+    so engineers can locate decision points by chapter during project kickoff and architecture review,
+    cutting cross-source comparison and missed evaluation steps; the star growth from 69 to 86 shows attention,
+    not sustained use.'

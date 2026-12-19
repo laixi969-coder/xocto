@@ -223,3 +223,53 @@
     probability and positioning advice, removing the step of manually gathering past papers and comparing
     subjectively, so authors needing a quick venue decision and contribution rewrite before submission
     would try it.'
+- id: req-full-p-accept-2026-12-19
+  project_slug: p-accept
+  level: full
+  reviewed_at: '2026-12-19T01:48:12Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决投稿前判断投哪个会、贡献段如何定位的需求，痛点是顶会录用率低且审稿噪声大、投错代价高；公开说明已给出输入（摘要与贡献描述）、动作（盲评锚定排名）与交付（校准概率与定位建议），旧替代为导师同门口头评审与通用大模型打分。此为工作流结构推理，尚无用户抱怨或案例佐证。
+    evidence_ids:
+    - ev-3083d8b09fbeae76
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从 959 升至 1,366，说明社区关注度在增长，但收藏与排名只反映关注规模，不能证明目标研究者已持续使用或将其留在投稿工作流中；公开材料缺少 issue、讨论或用户反馈来确认强场景。
+    evidence_ids:
+    - ev-3083d8b09fbeae76
+    - ev-82bfdb2d32dc8354
+  - gate: model
+    status: insufficient
+    reason: 公开材料只有开源仓库与功能说明，未见定价页、付费主体或采购路径；可能路径是研究者个人自用或实验室/机构采购，但这是判断而非已验证事实，缺少收入与单位经济证据。
+    evidence_ids:
+    - ev-3083d8b09fbeae76
+  - gate: truth
+    status: insufficient
+    reason: 产品承诺输出“校准”录用概率，但公开材料未给出校准方法、基准数据或可复现的准确度结果，也未说明人工与安全边界；交付能否稳定发生尚缺公开证据。
+    evidence_ids:
+    - ev-3083d8b09fbeae76
+  next_validation: 追踪 P-Accept 仓库的 issue、discussion 与 README 更新，查找用户对录用概率校准准确度的反馈、实际投稿结果对照或部署使用记录。
+  market: ''
+  job: AI 研究者或博士生在向 ICLR、NeurIPS、ICML 等顶会投稿前，把论文摘要与贡献描述输入本地 Web GUI 或 Agent Skill，判断该投哪个会、录用概率大致如何，并据此改写贡献段与定位。
+  job_en: AI researchers and PhD students, before submitting to ICLR/NeurIPS/ICML, feed a paper abstract
+    and contribution statement into a local Web GUI or Agent Skill to decide which venue to target, gauge
+    acceptance odds, and rewrite the contribution framing.
+  pain: 顶会录用率低、审稿噪声大，投稿前缺少可对照的校准参考，研究者只能凭导师、同门或往届审稿意见猜测定位；一旦投错会或贡献段写偏，代价是数月返工与错过投稿周期。公开材料未给出用户抱怨原文，此痛点为工作流结构推理。
+  pain_en: Top-venue acceptance rates are low and review noise is high, leaving authors with no calibrated
+    pre-submission reference; they guess venue fit from advisors, labmates or past reviews, and a mis-targeted
+    venue or mis-framed contribution costs months of rework and a missed cycle. No verbatim user complaints
+    are public, so this pain is a workflow-structure inference.
+  current_alternative: 公开材料未直接描述旧做法；从任务结构推断，研究者目前依赖导师与同门口头评审、往届审稿意见、会议录用率统计，以及直接向通用大模型提问来估计定位。
+  current_alternative_en: Public materials do not describe the incumbent practice directly; inferred from
+    the task structure, authors rely on advisor and labmate verbal review, past review comments, acceptance-rate
+    statistics, and ad-hoc prompting of general LLMs to estimate positioning.
+  usage_reason: 推断：相较口头评审与通用大模型泛泛打分，产品用盲评锚定排名把摘要与贡献段对照同类已投稿件给出校准概率与定位建议，减少作者自行搜集录用率、反复找人试读的步骤，并可在 Codex/Claude/Gemini
+    工作流内直接调用；因此临近截稿、需要快速判断投哪个会的研究者会尝试它。
+  usage_reason_en: 'Inference: versus verbal review and generic LLM scoring, blind peer-anchored ranking
+    compares the abstract and contribution statement against comparable submissions to give calibrated
+    odds and positioning advice, removing the step of manually gathering acceptance statistics and soliciting
+    trial reads, and it runs inside Codex/Claude/Gemini workflows; authors near a deadline who must quickly
+    pick a venue would try it.'

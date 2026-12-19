@@ -176,3 +176,47 @@
     can search teasers by topic, removing the step of opening PDFs one by one and manually collecting
     references, so researchers preparing a submission who need quick comparison of teaser styles would
     use it before designing.'
+- id: req-full-robofig-2026-12-19
+  project_slug: robofig
+  level: full
+  reviewed_at: '2026-12-19T01:48:31Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决研究者逐篇翻找顶会论文首图、难以系统比较设计的问题，自动提取并打标签形成可检索图库；这是基于任务结构的推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-37133bf484a50fea
+  - gate: consensus
+    status: insufficient
+    reason: 仓库关注度从 114 升至 278，说明有开发者关注，但缺少研究者使用反馈或案例，无法确认持续使用。
+    evidence_ids:
+    - ev-37133bf484a50fea
+    - ev-3a90911f4be7ab58
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径，买方可能是投稿研究者或科研绘图服务商，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-37133bf484a50fea
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明图库覆盖范围与提取准确率，能否稳定提供可用参考仍需核验。
+    evidence_ids:
+    - ev-37133bf484a50fea
+  next_validation: 收集 RoboFig 仓库 issue、discussion 或公开使用反馈，核对图库覆盖范围、提取准确率与研究者实际检索使用情况。
+  market: ''
+  job: 机器人与图形学研究者撰写顶会论文时，需要从大量已发表论文中收集并比较 Figure 1 首图设计，以制作清晰、有吸引力的首图。
+  job_en: Robotics and graphics researchers writing top-venue papers need to collect and compare Figure
+    1 designs from published papers to produce clear, attractive first figures.
+  pain: 顶会论文分散在各出版平台，研究者需逐篇打开 PDF 翻找首图，难以按主题系统比较哪些首图清晰且有吸引力；这是基于任务结构的推断。
+  pain_en: Top-venue papers are scattered across publishing platforms, so researchers must open PDFs one
+    by one to find first figures and cannot systematically compare what makes a first figure clear and
+    attractive; this is inferred from the task structure.
+  current_alternative: 研究者通常逐篇浏览论文 PDF，或凭经验自行设计首图。
+  current_alternative_en: Researchers typically browse paper PDFs one by one or design first figures from
+    experience.
+  usage_reason: 推断：RoboFig 自动提取顶会论文的 Figure 1 并打标签，研究者可按主题检索图库，省去逐篇翻找 PDF 的步骤，因此准备投稿的研究者会在设计首图前用它找参考。
+  usage_reason_en: 'Inference: RoboFig automatically extracts and tags Figure 1 from top-venue papers
+    so researchers can search the gallery by topic, skipping paper-by-paper PDF browsing; researchers
+    preparing submissions would use it for references before designing a first figure.'

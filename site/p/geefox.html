@@ -83,30 +83,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-18</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-19</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未直接描述用户现状，但产品定位指向的旧做法是手写 Selenium/Scrapy 脚本、使用可视化爬虫工具或浏览器插件抓取，并在改版后人工修复选择器；这是结构推理，不是已核验的用户行为记录。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未描述用户现有做法；结构上可推断的旧替代是手写 Selenium/Scrapy 脚本、浏览器插件式录制工具或通用无代码爬虫，改版后靠人工调试选择器。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势：无代码工具正从拖拽配置转向对话生成加自动修复，把维护成本交给 AI。切入：先锁定需高频监测竞品价格或政策文件的中小卖家和分析师，按监测次数或数据量计费，而非卖工具席位。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较手写脚本或插件抓取，GeeFox 用自然语言直接生成可视化流程，并在站点改版后自动修复失效选择器，减少了从零编写选择器与改版后逐条排查这两步负担；因此需要频繁采集或回归检查、又不想维护代码的轻技术用户会在页面结构多变时选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 GeeFox 仓库的 issue、discussion 与发布说明，确认是否有用户报告站点改版后自动修复选择器的实际结果与部署场景。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较手写脚本，GeeFox 用一句话生成流程并在改版后自动修复失效选择器，省去人工定位和重写选择器这一步，因此需要频繁维护抓取流程的数据分析师与 QA 工程师会在页面结构变动时选择它；该动机尚无用户反馈佐证。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 GeeFox 仓库的 issue 与 discussion，确认是否有用户报告站点改版后自动修复选择器的实际效果与部署场景。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>数据分析师、QA 测试工程师或轻技术开发者在需要从目标网页批量采集结构化字段、或对页面做自动化回归检查时，用一句自然语言描述页面与字段，让 AI Agent 生成可视化抓取流程，并在站点改版后修复失效选择器、迭代工作流，最终拿到结构化数据和可重复执行的脚本。</p>
-      <p>公开材料显示的核心痛点是手写 Selenium/Scrapy 代码门槛高，且站点改版后选择器失效需要反复人工排查修复；这是从产品说明与工作流结构推出的痛点，公开材料尚未给出用户口述的代价或频率数据。</p>
+      <p>数据分析师或 QA 工程师在需要从改版频繁的网页批量取数、或为页面回归测试准备抓取脚本时，用自然语言描述目标页面与字段，让 GeeFox 生成可视化抓取流程并输出结构化数据与可重复执行的脚本。</p>
+      <p>公开材料只给出产品说明，未提供用户抱怨；按工作流结构推理，痛点在于手写 Selenium/Scrapy 选择器成本高，且站点改版后选择器失效需要人工逐条排查修复，取数或测试流程因此中断。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决的是从网页批量取结构化字段与页面回归检查的需求，痛点是手写 Selenium/Scrapy 门槛高、改版后选择器失效需反复人工修复；产品以自然语言生成并自动修复可视化流程，交付结构化数据与可重复脚本，闭环可确定。此为工作流结构推理，公开材料尚无用户口述的代价与频率。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较手写脚本或插件抓取，GeeFox 用自然语言直接生成可视化流程，并在站点改版后自动修复失效选择器，减少了从零编写选择器与改版后逐条排查这两步负担；因此需要频繁采集或回归检查、又不想维护代码的轻技术用户会在页面结构多变时选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 GeeFox 仓库的 issue、discussion 与发布说明，确认是否有用户报告站点改版后自动修复选择器的实际结果与部署场景。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决从网页稳定取结构化数据、并在站点改版后维持抓取流程的需求；痛点是手写选择器成本高、改版即失效。公开材料仅有产品说明，价值判断属工作流结构推理，尚无用户抱怨或案例佐证。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较手写脚本，GeeFox 用一句话生成流程并在改版后自动修复失效选择器，省去人工定位和重写选择器这一步，因此需要频繁维护抓取流程的数据分析师与 QA 工程师会在页面结构变动时选择它；该动机尚无用户反馈佐证。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 GeeFox 仓库的 issue 与 discussion，确认是否有用户报告站点改版后自动修复选择器的实际效果与部署场景。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -114,28 +114,31 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决的是从网页批量取结构化字段与页面回归检查的需求，痛点是手写 Selenium/Scrapy 门槛高、改版后选择器失效需反复人工修复；产品以自然语言生成并自动修复可视化流程，交付结构化数据与可重复脚本，闭环可确定。此为工作流结构推理，公开材料尚无用户口述的代价与频率。</p>
+          <p>它解决从网页稳定取结构化数据、并在站点改版后维持抓取流程的需求；痛点是手写选择器成本高、改版即失效。公开材料仅有产品说明，价值判断属工作流结构推理，尚无用户抱怨或案例佐证。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开仓库 star 数从 278 增至 345，说明社区关注度在上升，但 star 只反映关注规模，不能证明目标用户持续使用或形成强场景共识；缺少 issue、discussion 或用户反馈说明谁在何种场景采用。</p>
+          <p>仓库 star 从 312 增至 349 只说明开发者关注度上升，不能证明目标用户持续使用；中文生态检索未发现相关公开资料，缺少 issue、讨论或使用反馈。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://geefox.org" target="_blank" rel="noopener">GeeFox · 2026-11-30 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料未披露定价页、付费主体或单位经济，无法判断钱来自 to C 订阅、to B 授权还是 to VC；这是商业证据缺口，不反推需求不存在。</p>
+          <p>公开材料未给出定价、付费主体或单位经济；开源仓库形态下钱可能来自 to B 订阅或 to VC，这是判断而非已验证事实，付费路径尚未核验。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>产品承诺一句话生成并自动修复爬虫流程，但公开材料缺少可复现的交付结果、站点改版后的修复成功率与人工/安全边界说明，交付确定性尚未核验。</p>
+          <p>AI 自动修复选择器的成功率、交付稳定性及反爬与合规边界均无公开可复现证据，承诺能否确定性交付尚不清楚。</p>
         </article>
       </div>
     </details>
@@ -158,7 +161,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-18。未发现仅限该覆盖范围。 · 2026-12-18</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-19。未发现仅限该覆盖范围。 · 2026-12-19</p>
       </div>
     </div>
   </section>
@@ -227,7 +230,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1188 个 →
+        AI + 开发 共 1222 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +322,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4031 个案例 · 178 份生意判断</span>
+    <span>4134 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-19</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

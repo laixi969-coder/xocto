@@ -41,3 +41,48 @@
   usage_reason_en: 'Inference: if a single binary with DuckDB and object storage reduces the number of
     components and operational burden of self-hosted monitoring, cost-sensitive or data-residency-constrained
     teams may choose it; public materials do not show deployment complexity, query capability, or alerting.'
+- id: req-full-duckparq-2026-12-19
+  project_slug: duckparq
+  level: full
+  reviewed_at: '2026-12-19T01:46:23Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决自托管开发者收集和查询应用日志与指标的需求，痛点是托管监控成本与数据外流、自建多组件运维负担；公开定位给出单二进制加 DuckDB 与对象存储的交付形态，属工作流结构推理。
+    evidence_ids:
+    - ev-d236f396079098fc
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有一句产品定位，没有开发者讨论、采用案例或重复使用记录，无法判断是否已形成使用共识。
+    evidence_ids:
+    - ev-d236f396079098fc
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与买方；按自托管监控的常见路径，钱可能来自运维团队采购或托管服务订阅，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-d236f396079098fc
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明采集协议、查询准确性、告警可靠性与部署要求，无法核对交付是否确定发生。
+    evidence_ids:
+    - ev-d236f396079098fc
+  next_validation: 收集 Duckparq 官方文档或仓库 README，确认采集协议、查询与告警能力、部署方式及许可证。
+  market: ''
+  job: 自托管环境中的开发者在排查线上故障或核对服务状态时，需要收集并查询应用日志与指标，以替代 Datadog 等托管监控服务。
+  job_en: Developers in self-hosted environments need to collect and query application logs and metrics
+    when troubleshooting incidents or checking service health, as an alternative to hosted monitoring
+    services like Datadog.
+  pain: 公开材料只有一句定位，未给出用户抱怨；从工作流结构推断，托管监控的账单随日志与指标量增长，且数据需离开自有环境，自建 Prometheus、Grafana、Loki 又需维护多套组件。
+  pain_en: Public materials contain only a one-line positioning with no user complaints; inferred from
+    workflow structure, hosted monitoring bills grow with log and metric volume while data leaves the
+    user's environment, and self-hosting Prometheus, Grafana and Loki requires maintaining multiple components.
+  current_alternative: 使用 Datadog 等托管监控服务，或自建 Prometheus、Grafana、Loki 等开源组件组合。
+  current_alternative_en: Using hosted monitoring services like Datadog, or self-hosting open-source components
+    such as Prometheus, Grafana and Loki.
+  usage_reason: 推断：相比自建多组件监控栈，单个二进制配合 DuckDB 与对象存储把采集、存储和查询收敛到一套部署里，减少需要运维的组件数量；成本敏感或要求数据留在自有环境的团队在搭建监控时会因此选择它。
+  usage_reason_en: 'Inference: compared with a multi-component self-hosted stack, a single binary with
+    DuckDB and object storage consolidates collection, storage and query into one deployment, reducing
+    the number of components to operate; cost-sensitive teams or those requiring data to stay in their
+    own environment would choose it when standing up monitoring.'

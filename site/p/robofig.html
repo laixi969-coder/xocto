@@ -83,30 +83,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-18</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-19</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>研究者通常逐篇浏览论文 PDF 或凭经验自行绘制首图，也有在 Google 图片、Twitter 论文推文中零散收集参考图的做法。</dd></div>
+      <div><dt>替代了什么</dt><dd>研究者通常逐篇浏览论文 PDF，或凭经验自行设计首图。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是学术写作开始把顶会论文的视觉表达拆成可检索素材；切入可从科研绘图服务入手，按论文或图件收费，帮研究者生成符合顶会风格的首图，而非只做图库。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：RoboFig 自动抽取顶会 Figure 1 并打标签，研究者可按主题直接检索首图，省去逐篇打开 PDF 翻找和手工整理参考图的步骤，因此准备投稿、需要快速对比同类首图做法的研究者会在设计前使用它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 RoboFig 仓库的 issue/discussion 与 README 更新，核对图库覆盖的会议范围、抽取准确率说明及研究者公开使用反馈。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：RoboFig 自动提取顶会论文的 Figure 1 并打标签，研究者可按主题检索图库，省去逐篇翻找 PDF 的步骤，因此准备投稿的研究者会在设计首图前用它找参考。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集 RoboFig 仓库 issue、discussion 或公开使用反馈，核对图库覆盖范围、提取准确率与研究者实际检索使用情况。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>机器人与图形学方向的研究生在投稿前撰写论文时，需要处理自己论文的 Figure 1 设计，参考顶会论文首图的构图与信息组织，完成一张清晰、有吸引力的 teaser 图。</p>
-      <p>顶会论文分散在 arXiv、CVF、ACM 等平台，首图只能逐篇打开 PDF 翻找，无法按主题横向比较；首图又直接影响审稿人对论文的第一印象，设计不佳的代价落在投稿结果上。</p>
+      <p>机器人与图形学研究者撰写顶会论文时，需要从大量已发表论文中收集并比较 Figure 1 首图设计，以制作清晰、有吸引力的首图。</p>
+      <p>顶会论文分散在各出版平台，研究者需逐篇打开 PDF 翻找首图，难以按主题系统比较哪些首图清晰且有吸引力；这是基于任务结构的推断。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决投稿前设计 Figure 1 时缺少可比较参考的问题：顶会首图分散在各出版平台，只能逐篇翻 PDF，首图又影响审稿第一印象。自动抽取加标签的图库把这一检索动作变成按主题浏览，属工作流结构推理，非用户采用证据。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：RoboFig 自动抽取顶会 Figure 1 并打标签，研究者可按主题直接检索首图，省去逐篇打开 PDF 翻找和手工整理参考图的步骤，因此准备投稿、需要快速对比同类首图做法的研究者会在设计前使用它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 RoboFig 仓库的 issue/discussion 与 README 更新，核对图库覆盖的会议范围、抽取准确率说明及研究者公开使用反馈。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决研究者逐篇翻找顶会论文首图、难以系统比较设计的问题，自动提取并打标签形成可检索图库；这是基于任务结构的推理，尚无用户反馈佐证。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：RoboFig 自动提取顶会论文的 Figure 1 并打标签，研究者可按主题检索图库，省去逐篇翻找 PDF 的步骤，因此准备投稿的研究者会在设计首图前用它找参考。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集 RoboFig 仓库 issue、discussion 或公开使用反馈，核对图库覆盖范围、提取准确率与研究者实际检索使用情况。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -114,28 +114,31 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决投稿前设计 Figure 1 时缺少可比较参考的问题：顶会首图分散在各出版平台，只能逐篇翻 PDF，首图又影响审稿第一印象。自动抽取加标签的图库把这一检索动作变成按主题浏览，属工作流结构推理，非用户采用证据。</p>
+          <p>它解决研究者逐篇翻找顶会论文首图、难以系统比较设计的问题，自动提取并打标签形成可检索图库；这是基于任务结构的推理，尚无用户反馈佐证。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库 star 从 114 增至 245 只反映关注度，不能证明研究者持续使用；公开材料缺少使用反馈、检索行为或客户案例，无法确认图库已进入投稿工作流。</p>
+          <p>仓库关注度从 114 升至 278，说明有开发者关注，但缺少研究者使用反馈或案例，无法确认持续使用。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://fig.leanrobo.com" target="_blank" rel="noopener">RoboFig · 2026-12-09 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源项目未披露定价或付费路径；可能的买方是投稿研究者、课题组或科研绘图服务商，这是判断而非已验证事实，也未见任何付费或采购记录。</p>
+          <p>开源项目未披露定价或付费路径，买方可能是投稿研究者或科研绘图服务商，这是判断而非已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>材料未说明图库覆盖的会议范围、抽取准确率与标签质量，也未给出首图是否真的更清晰的交付结果，承诺能否确定性兑现尚缺公开核验。</p>
+          <p>材料未说明图库覆盖范围与提取准确率，能否稳定提供可用参考仍需核验。</p>
         </article>
       </div>
     </details>
@@ -158,7 +161,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-18。未发现仅限该覆盖范围。 · 2026-12-18</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-19。未发现仅限该覆盖范围。 · 2026-12-19</p>
       </div>
     </div>
   </section>
@@ -227,7 +230,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%88%9B%E4%BD%9C">
-        AI + 创作 共 482 个 →
+        AI + 创作 共 494 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +322,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4031 个案例 · 178 份生意判断</span>
+    <span>4134 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-19</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

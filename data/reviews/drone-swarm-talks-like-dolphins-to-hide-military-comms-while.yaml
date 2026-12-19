@@ -42,3 +42,51 @@
     lets multiple vehicles coordinate via encrypted dolphin-like signals, removing the trade-off of exposing
     position when networking, so defense and cable-protection users needing covert coordination across
     wide sea areas would consider it.'
+- id: req-full-drone-swarm-talks-like-dolphins-to-hide-military-comms-while-2026-12-19
+  project_slug: drone-swarm-talks-like-dolphins-to-hide-military-comms-while
+  level: full
+  reviewed_at: '2026-12-19T01:46:11Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多台水下航行器协同探测时通信暴露位置的问题，反潜与护缆任务对隐蔽性有刚性要求，不采用则协同探测难以成立。
+    evidence_ids:
+    - ev-b6ae0c7c99b9aaa4
+    - ev-e024e892f67c7ac5
+  - gate: consensus
+    status: insufficient
+    reason: 已有两个未具名欧洲政府作为首批客户并计划年底前交付，但无公开使用规模或持续采用数据。
+    evidence_ids:
+    - ev-9949501a1064dc10
+  - gate: model
+    status: insufficient
+    reason: 买方为政府防务采购，路径清晰但合同金额、定价与交付条款未公开。
+    evidence_ids:
+    - ev-9949501a1064dc10
+  - gate: truth
+    status: insufficient
+    reason: 仿海豚加密通信的实际隐蔽效果与探测准确率尚无独立验证，2027年巡逻计划仍属预期。
+    evidence_ids:
+    - ev-e024e892f67c7ac5
+  next_validation: 查找 Euroatlas 或 EvoLogics 官方发布的 Greyshark 技术规格与交付公告，核实通信隐蔽性与探测能力的公开测试结果。
+  market: ''
+  job: 欧洲海军与海底电缆运营方在反潜和护缆巡逻中，派出多台 Greyshark 自主水下航行器，处理水下声学与传感器数据，协同探测潜艇和爆炸物，并在不暴露自身位置的前提下向操作方回传发现。
+  job_en: European navies and subsea-cable operators deploy multiple Greyshark autonomous underwater vehicles
+    on anti-submarine and cable-patrol missions, processing underwater acoustic and sensor data to jointly
+    detect submarines and explosives while reporting findings to operators without revealing their own
+    positions.
+  pain: 公开材料与报道显示，水下航行器若用常规通信组网，信号会暴露位置和探测结果，反潜任务因此失败；人工巡逻又覆盖不了广阔海域。这是任务结构推理，尚无用户反馈或测试数据佐证。
+  pain_en: Public materials and reporting indicate that if underwater vehicles network with conventional
+    communications, signals reveal position and findings and the anti-submarine mission fails; human patrols
+    cannot cover wide sea areas. This is a task-structure inference, not yet backed by user feedback or
+    test data.
+  current_alternative: 单艇独立作业、水面舰艇与有人潜艇巡逻，或依赖常规声学通信组网。
+  current_alternative_en: Single-vehicle independent operation, surface-ship and crewed-submarine patrols,
+    or networking via conventional acoustic communications.
+  usage_reason: 推断：相较单艇或常规声学组网，Greyshark 让多台航行器以模仿海豚叫声的加密信号协同，减少“组网即暴露”的取舍，因此需要在广阔海域同时隐蔽与协同的防务和护缆用户会考虑它。
+  usage_reason_en: 'Inference: compared with single vehicles or conventional acoustic networking, Greyshark
+    lets multiple vehicles coordinate via encrypted dolphin-like signals, removing the trade-off of exposing
+    position when networking, so defense and cable-protection users needing covert coordination across
+    wide sea areas would consider it.'

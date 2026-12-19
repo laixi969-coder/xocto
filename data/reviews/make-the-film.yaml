@@ -259,3 +259,53 @@
   usage_reason_en: 'Inference: compared with using separate tools and manually syncing, the skill lets
     a coding agent break down scenes from one brief and generate synced picture and sound, removing tool-switching
     and manual sync steps, so independent creators needing quick sound-equipped shorts may choose it.'
+- id: req-full-make-the-film-2026-12-19
+  project_slug: make-the-film
+  level: full
+  reviewed_at: '2026-12-19T01:47:30Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的需求是从一份开放简报直接得到画面与声音同步的短片，痛点在于画面与音轨分开生成后需手动对齐、简报拆解与剪辑分散在多个工具；公开仓库说明该技能可在编码代理中完成这一闭环，属工作流结构推理，尚无用户抱怨或采用数据佐证。
+    evidence_ids:
+    - ev-8f4555e70b2651b6
+    - ev-fed2cbaeec07b932
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库收藏数从 834 升至 923，说明开发者社区持续关注该技能，但收藏与关注属于规模信号，不能证明目标创作者已将其留在工作流中；缺少 issue、discussion 或用户反馈说明谁在何种场景实际使用。
+    evidence_ids:
+    - ev-8f4555e70b2651b6
+    - ev-fed2cbaeec07b932
+  - gate: model
+    status: insufficient
+    reason: 这是开源技能仓库，公开材料未显示定价、付费主体或收入路径；可能的付费方是使用编码代理的独立创作者或小团队，但这是判断而非已验证事实，缺少商业化或赞助证据。
+    evidence_ids:
+    - ev-8f4555e70b2651b6
+  - gate: truth
+    status: insufficient
+    reason: 公开材料只说明技能可从开放简报产出带同步声音的短片，未给出输出时长、画质、音画同步稳定性或人工与安全边界的可复现证据，交付能否确定性发生仍缺公开核验。
+    evidence_ids:
+    - ev-8f4555e70b2651b6
+    - ev-c5dd2ece0055fc82
+  next_validation: 追踪该 公开代码仓库 仓库的 issue、discussion 与 README 更新，收集用户提交的实际产出案例与失败反馈，确认输出时长、音画同步质量及使用场景。
+  market: ''
+  job: 独立创作者或小团队在编码代理中加载该技能，把一份开放简报交给代理，由代理拆解场景、生成画面并配上同步音轨，最终拿到一段带声音的短片或动态画面。
+  job_en: An independent creator or small team loads the skill into a coding agent, hands over an open
+    brief, and the agent breaks it into scenes, generates visuals and a synced soundtrack, delivering
+    a short film or motion piece with sound.
+  pain: 公开材料只说明该技能能从开放简报直接产出带同步声音的短片，未给出用户抱怨、频率或不采用代价；从工作流结构推断，痛点在于画面与音轨需分别生成再手动对齐，且简报拆解、剪辑与混音分散在多个工具中。
+  pain_en: Public materials only state that the skill turns an open brief into a short film with synced
+    sound; no user complaints, frequency or cost of not solving it are shown. By workflow inference, the
+    pain is that visuals and audio are generated separately and manually aligned, with brief breakdown,
+    editing and mixing spread across tools.
+  current_alternative: 公开材料未说明用户当前的具体替代做法；从结构推断，旧做法是分别使用文生视频、配音或音乐生成工具，再在剪辑软件中手动对齐画面与声音。
+  current_alternative_en: Public materials do not describe the current alternative; by inference, the
+    old approach is using separate text-to-video, voice or music tools and manually aligning picture and
+    sound in an editor.
+  usage_reason: 推断：相较分别生成画面与音轨再手动对齐，该技能让代理在一次任务内完成场景拆解、画面生成与同步音轨，减少跨工具切换和手动对轨这一步；需要快速产出带声音短片、又已在编码代理中工作的独立创作者会因此选择它。
+  usage_reason_en: 'Inference: compared with generating visuals and audio separately and aligning them
+    by hand, the skill lets the agent handle scene breakdown, visuals and synced audio in one task, removing
+    tool switching and manual sync; independent creators already working in a coding agent who need a
+    sound-synced short film quickly would choose it.'

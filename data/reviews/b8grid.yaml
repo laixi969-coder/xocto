@@ -40,3 +40,45 @@
   usage_reason_en: 'Inference: if B8Grid automatically isolates and records each agent''s changes, teams
     can skip sorting branches one by one and keep reviewable version history before merging; public material
     currently has only a positioning statement and no specific actions.'
+- id: req-full-b8grid-2026-12-19
+  project_slug: b8grid
+  level: full
+  reviewed_at: '2026-12-19T01:45:36Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多个编码代理并行修改代码时的冲突与追溯问题，属于软件交付中的具体旧流程负担；这是基于产品定位的工作流结构推理。
+    evidence_ids:
+    - ev-140420f304a31882
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品定位描述，无用户评价、客户案例或采用数据，社区共识未形成。
+    evidence_ids:
+    - ev-140420f304a31882
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与买方；可能按团队席位或代理并发数向软件团队收费，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-140420f304a31882
+  - gate: truth
+    status: insufficient
+    reason: 冲突隔离、合并与人工确认的具体交付方式未披露，确定性交付未核验。
+    evidence_ids:
+    - ev-140420f304a31882
+  next_validation: 收集 B8Grid 官方产品页或文档，确认其与 Git 的集成方式、冲突处理流程及定价页。
+  market: ''
+  job: 软件团队在多个 AI 编码代理同时修改同一代码库时，处理并行产生的分支与变更，要合并、审查并保留可追溯的版本记录。
+  job_en: Software teams running multiple AI coding agents on the same codebase, handling parallel branches
+    and changes to merge, review and retain traceable version history.
+  pain: 多个代理并行改代码会产生冲突与难以追溯的变更，人工用 Git 逐个整理分支负担重且容易漏审。
+  pain_en: Parallel agent edits create conflicts and hard-to-trace changes; manually sorting branches
+    with Git is burdensome and easy to miss in review.
+  current_alternative: 团队目前用 Git 分支、人工合并与代码审查来管理代理产生的变更。
+  current_alternative_en: Teams currently use Git branches, manual merges and code review to manage changes
+    produced by agents.
+  usage_reason: 推断：若 B8Grid 能自动隔离并记录每个代理的变更，团队可省去逐个整理分支的步骤，并在合并前保留可审查的版本记录；目前公开材料只有定位描述，具体动作未披露。
+  usage_reason_en: 'Inference: if B8Grid automatically isolates and records each agent''s changes, teams
+    can skip sorting branches one by one and keep reviewable version history before merging; public material
+    currently has only a positioning statement and no specific actions.'

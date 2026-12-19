@@ -185,3 +185,42 @@
   usage_reason_en: 'Inference: if the agent can set breakpoints and read variables directly in the terminal,
     it removes the step of manually relaying logs and stack traces, so teams doing agent-driven Android
     development might try it; user feedback or cases are missing, so the choice motive is unconfirmed.'
+- id: req-full-debroid-2026-12-19
+  project_slug: debroid
+  level: full
+  reviewed_at: '2026-12-19T01:45:58Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图让 AI 编码代理在终端调试运行中的安卓应用，但公开材料只有一句定位，未说明不解决的代价、发生频率与当前替代方式，痛点强度无法确认。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 debroid 的公开仓库 README、issue 与 discussion，确认支持的安卓版本、调试动作范围及开发者实际使用反馈。
+  market: ''
+  job: 使用 AI 编码代理的安卓开发者在终端里调试正在运行的应用：下断点、查看运行时内存与变量、抓取崩溃，以定位缺陷。
+  job_en: 'Android developers using AI coding agents debug a live app from the terminal: setting breakpoints,
+    inspecting runtime memory and variables, and capturing crashes to locate defects.'
+  pain: 公开材料只有一句产品定位，未说明不解决的具体代价、发生频率或后果；痛点强度无法从公开事实确认，仅能推断 AI 代理缺少运行时调试手段会拖慢缺陷定位。
+  pain_en: Public materials contain only a one-line positioning and do not show the cost, frequency or
+    consequence of leaving the job unsolved; pain intensity cannot be confirmed from public facts and
+    can only be inferred from AI agents lacking runtime debugging access.
+  current_alternative: 公开材料未说明用户目前如何完成这项工作，也未说明它实际替代了哪些旧做法。
+  current_alternative_en: Public materials do not show how users complete this job today or what existing
+    practices it replaces.
+  usage_reason: 推断：若 AI 代理能在终端直接下断点、读变量，开发者可省去在 IDE 与代理之间来回切换、手工转述运行时状态的步骤；但公开材料未给出用户反馈或案例支持这一动机。
+  usage_reason_en: 'Inference: if an AI agent can set breakpoints and read variables from the terminal,
+    developers avoid switching between IDE and agent and manually relaying runtime state; but public materials
+    give no user feedback or case supporting this motive.'

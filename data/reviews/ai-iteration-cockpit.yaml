@@ -274,3 +274,54 @@
     chains task decomposition, per-commit verification and human approval into one pipeline, so developers
     intervene only at approval points and skip repeated prompting and manual commit tidying; developers
     handling iteration requirements who want AI output turned into a mergeable PR would try it.'
+- id: req-full-ai-iteration-cockpit-2026-12-19
+  project_slug: ai-iteration-cockpit
+  level: full
+  reviewed_at: '2026-12-19T01:45:10Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决迭代需求下 AI 编码产出难以按提交验收、缺少人工审批闸口的问题；公开仓库说明其编排开发与验证、按提交验收、人工审批后创建待合入 PR，旧做法是逐轮对话加手工开 PR，不采用则
+      AI 产出难进受控合入流程。此为工作流结构推理，非用户口述。
+    evidence_ids:
+    - ev-8ddbe950bfb5b23e
+    - ev-01214ef777e2471e
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库收藏数从 116 升至 157，说明社区持续关注；但收藏与关注只反映注意力，缺少 issue、discussion 或客户案例证明目标团队已把它留在迭代工作流中。
+    evidence_ids:
+    - ev-8ddbe950bfb5b23e
+    - ev-01214ef777e2471e
+  - gate: model
+    status: insufficient
+    reason: 开源脚手架，公开材料未见定价、付费主体或商业授权信息；钱可能来自企业自建部署或后续商业支持，这是判断而非已验证事实，缺付费路径证据。
+    evidence_ids:
+    - ev-8ddbe950bfb5b23e
+  - gate: truth
+    status: insufficient
+    reason: 产品承诺按提交验收、人工审批与自动创建待合入 PR，但公开材料未提供可复现的部署文档或运行结果，交付稳定性与人工安全边界尚未核验。
+    evidence_ids:
+    - ev-8ddbe950bfb5b23e
+  next_validation: 追踪该 公开代码仓库 仓库的 issue、discussion 与 README 部署文档，确认是否有团队公开报告在迭代需求中实际部署、替代了何种旧流程及审批边界。
+  market: ''
+  job: 后端开发者或工程团队负责人在接到一个迭代需求时，把需求拆解下发给 AI 编码助手，由 AI 完成编码与逐提交验证，自己只在审批节点介入，最终得到待人工合入的 公开代码仓库 PR。
+  job_en: A backend developer or engineering lead receiving an iteration requirement hands the decomposed
+    task to an AI coding assistant, lets it code and verify commit by commit, intervenes only at approval
+    points, and ends with a public code repository PR awaiting human merge.
+  pain: 公开材料只给出产品能力，未直接记录用户抱怨；从工作流结构推断，痛点是 AI 编码助手逐轮对话式产出难以按提交验收、缺少人工审批闸口，开发者需反复盯守与手工整理 PR，不解决则 AI 产出难以进入受控的合入流程。
+  pain_en: Public materials state product capabilities rather than user complaints; by workflow inference,
+    the pain is that conversational AI coding output is hard to accept commit by commit and lacks an approval
+    gate, forcing developers to babysit runs and hand-assemble PRs, without which AI output cannot enter
+    a controlled merge flow.
+  current_alternative: 开发者目前多半在 IDE 或聊天窗口里逐轮驱动 AI 编码助手，自己拆任务、逐次检查 diff、手工开分支并提交 PR，或依赖 CI 与代码评审兜底。
+  current_alternative_en: Developers today mostly drive the AI assistant turn by turn in an IDE or chat
+    window, decomposing tasks themselves, reviewing diffs one at a time, and manually opening branches
+    and PRs, or relying on CI and code review as the safety net.
+  usage_reason: 推断：相较逐轮对话，该脚手架把任务拆解、逐提交验证与审批节点固化为编排流程，审批通过后自动创建待人工合入的 PR，省去开发者手工整理提交与开 PR 的步骤，并让验收粒度落到单个提交；需要把
+    AI 产出纳入受控合入流程的团队会在迭代需求场景选择它。
+  usage_reason_en: 'Inference: versus turn-by-turn chat, the scaffold fixes task decomposition, per-commit
+    verification and approval gates into an orchestrated flow and auto-creates a PR awaiting human merge,
+    removing manual commit assembly and PR creation and making acceptance commit-level; teams that must
+    route AI output through a controlled merge process would pick it for iteration work.'

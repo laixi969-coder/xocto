@@ -40,3 +40,57 @@
   usage_reason_en: 'Inference: it consolidates an agent''s permissions and data reach into one check and
     returns an approval verdict, removing the step of manually mapping the tool list, so data-sensitive
     sectors would choose it at agent launch approval.'
+- id: req-full-cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-2-2026-12-19
+  project_slug: cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-2
+  level: full
+  reviewed_at: '2026-12-19T01:45:57Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决智能体上线前权限与数据触达审查的需求，痛点在于传统账号级审查覆盖不到自主行为路径，越权泄露难以追回。Cyera 官网称其帮助组织保护数据、治理身份并保障 AI 智能体安全，DSPM
+      页称对本地、云、SaaS 与数据库提供一致的分类、上下文与修复能力。此为工作流结构推理，公开材料未给出安全团队痛点陈述或客户案例。
+    evidence_ids:
+    - ev-a14478796ebbc6fc
+    - ev-7b3eae889595dcbc
+    - ev-33ece362a9caec20
+  - gate: consensus
+    status: insufficient
+    reason: 仅有官网产品说明与融资报道，未见客户采用、安全团队使用反馈或公开评价，智能体安全检查场景的强度缺少公开佐证；融资规模只属关注度证据。
+    evidence_ids:
+    - ev-a14478796ebbc6fc
+    - ev-33ece362a9caec20
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、计费方式或买方采购路径；按企业安全软件惯例，钱可能来自企业安全预算的 to B 采购，但这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-a14478796ebbc6fc
+    - ev-33ece362a9caec20
+  - gate: truth
+    status: insufficient
+    reason: 未见产品文档或实测，无法确认智能体安全检查的具体流程、交付物，以及放行结论能否确定性交付、人工复核边界在哪里。
+    evidence_ids:
+    - ev-a14478796ebbc6fc
+    - ev-7b3eae889595dcbc
+  next_validation: 收集 Cyera 官方智能体安全产品页或文档，核验其检查流程、交付物、定价与客户案例。
+  market: ''
+  job: 企业安全团队在把 AI 智能体接入内部系统前，梳理该智能体可触达的数据与权限范围，判断是否存在越权或数据泄露风险，并据此决定是否放行上线。
+  job_en: Enterprise security teams, before connecting an AI agent to internal systems, map which data
+    and permissions the agent can reach, judge overreach or leakage risk, and decide whether to approve
+    it for launch.
+  pain: 智能体会自主调用工具、读取数据，传统按账号做的权限审查覆盖不到它的行为路径；一旦越权，数据泄露难以事后追回。公开材料只说明 Cyera 提供数据、身份与 AI 智能体安全能力，未给出安全团队的具体痛点陈述，此痛点为工作流结构推理。
+  pain_en: Agents autonomously call tools and read data, so account-based permission review does not cover
+    their behavior paths; once overreach occurs, leakage is hard to undo. Public materials only state
+    that Cyera offers data, identity and AI agent security capabilities and give no explicit pain statement
+    from security teams; this pain is a workflow-structure inference.
+  current_alternative: 安全团队靠人工梳理智能体的工具清单与数据访问范围，或用通用安全工具做静态权限检查；公开材料未描述 Cyera 客户此前具体如何绕过。
+  current_alternative_en: Security teams manually map an agent's tool list and data access scope, or run
+    static permission checks with general security tools; public materials do not describe how Cyera customers
+    previously worked around this.
+  usage_reason: 推断：Cyera 把数据分类、身份治理与智能体安全检查放在同一平台，安全团队可在放行前集中查看智能体可触达的数据与权限，省去逐项人工梳理工具清单的一步，因此数据敏感行业在智能体上线审批时会选择它。公开材料未提供客户反馈佐证这一动机。
+  usage_reason_en: 'Inference: Cyera puts data classification, identity governance and agent security
+    checks on one platform, so security teams can review an agent''s reachable data and permissions in
+    one place before approval, removing the step of manually mapping the tool list; data-sensitive sectors
+    would therefore choose it at agent launch approval. Public materials provide no customer feedback
+    confirming this motive.'

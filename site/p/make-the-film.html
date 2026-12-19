@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-18</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-19</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未说明用户当前做法；结构上可推断为分别使用视频生成、音频生成与剪辑软件，再手动拼接与对齐音画。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未说明用户当前的具体替代做法；从结构推断，旧做法是分别使用文生视频、配音或音乐生成工具，再在剪辑软件中手动对齐画面与声音。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势：编码代理正从写代码扩展到直接交付多媒体内容，「技能」成为可复用的创作工作流单元。切入：面向独立品牌与 SaaS 市场团队做 15-30 秒产品动态短片，按条计费，省去剪辑师排期。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较分别使用多个工具再手动对齐，该技能让编码代理从一份简报直接拆解场景并生成同步音画，减少跨工具切换与手动同步这一步负担，因此需要快速产出带声音短片的独立创作者可能选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪该仓库的 issue、discussion 与 README 更新，收集用户实际产出的短片样例、输出时长与质量反馈，确认谁在何种场景使用。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较分别生成画面与音轨再手动对齐，该技能让代理在一次任务内完成场景拆解、画面生成与同步音轨，减少跨工具切换和手动对轨这一步；需要快速产出带声音短片、又已在编码代理中工作的独立创作者会因此选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪该 公开代码仓库 仓库的 issue、discussion 与 README 更新，收集用户提交的实际产出案例与失败反馈，确认输出时长、音画同步质量及使用场景。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>独立创作者或小团队在编码代理中加载该技能后，输入一份开放简报，让代理拆解场景、生成画面与同步音轨，交付一段带声音的短片或动态画面。</p>
-      <p>公开材料只说明产品能力，未直接记录用户痛点；从工作流结构推断，短片制作需要画面、音轨、剪辑与同步多环节协作，独立创作者常需在多个工具间切换并手动对齐音画，不采用则要承担这些协调成本。</p>
+      <p>独立创作者或小团队在编码代理中加载该技能，把一份开放简报交给代理，由代理拆解场景、生成画面并配上同步音轨，最终拿到一段带声音的短片或动态画面。</p>
+      <p>公开材料只说明该技能能从开放简报直接产出带同步声音的短片，未给出用户抱怨、频率或不采用代价；从工作流结构推断，痛点在于画面与音轨需分别生成再手动对齐，且简报拆解、剪辑与混音分散在多个工具中。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决独立创作者从开放简报产出带同步音画短片的需求，痛点在于多工具切换与手动音画对齐；公开仓库说明代理可拆解场景并生成同步画面与音轨，交付闭环可确定，属工作流结构推理。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较分别使用多个工具再手动对齐，该技能让编码代理从一份简报直接拆解场景并生成同步音画，减少跨工具切换与手动同步这一步负担，因此需要快速产出带声音短片的独立创作者可能选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪该仓库的 issue、discussion 与 README 更新，收集用户实际产出的短片样例、输出时长与质量反馈，确认谁在何种场景使用。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决的需求是从一份开放简报直接得到画面与声音同步的短片，痛点在于画面与音轨分开生成后需手动对齐、简报拆解与剪辑分散在多个工具；公开仓库说明该技能可在编码代理中完成这一闭环，属工作流结构推理，尚无用户抱怨或采用数据佐证。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较分别生成画面与音轨再手动对齐，该技能让代理在一次任务内完成场景拆解、画面生成与同步音轨，减少跨工具切换和手动对轨这一步；需要快速产出带声音短片、又已在编码代理中工作的独立创作者会因此选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪该 公开代码仓库 仓库的 issue、discussion 与 README 更新，收集用户提交的实际产出案例与失败反馈，确认输出时长、音画同步质量及使用场景。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,34 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决独立创作者从开放简报产出带同步音画短片的需求，痛点在于多工具切换与手动音画对齐；公开仓库说明代理可拆解场景并生成同步画面与音轨，交付闭环可确定，属工作流结构推理。</p>
+          <p>它解决的需求是从一份开放简报直接得到画面与声音同步的短片，痛点在于画面与音轨分开生成后需手动对齐、简报拆解与剪辑分散在多个工具；公开仓库说明该技能可在编码代理中完成这一闭环，属工作流结构推理，尚无用户抱怨或采用数据佐证。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/JamesDimachkie/make-the-film" target="_blank" rel="noopener">make-the-film · 2026-11-29 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库星标从796升至910，说明社区关注度上升，但星标只反映关注，缺少用户反馈、issue讨论或案例证明目标创作者持续使用。</p>
+          <p>公开仓库收藏数从 834 升至 923，说明开发者社区持续关注该技能，但收藏与关注属于规模信号，不能证明目标创作者已将其留在工作流中；缺少 issue、discussion 或用户反馈说明谁在何种场景实际使用。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/JamesDimachkie/make-the-film" target="_blank" rel="noopener">make-the-film · 2026-11-29 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料未披露定价、付费方或收费方式；作为开源技能，钱可能来自创作者自付工具费或团队采购，但这是判断而非已验证事实。</p>
+          <p>这是开源技能仓库，公开材料未显示定价、付费主体或收入路径；可能的付费方是使用编码代理的独立创作者或小团队，但这是判断而非已验证事实，缺少商业化或赞助证据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料未说明输出时长、质量稳定性及人工与安全边界，交付能否稳定发生缺少可复现证据。</p>
+          <p>公开材料只说明技能可从开放简报产出带同步声音的短片，未给出输出时长、画质、音画同步稳定性或人工与安全边界的可复现证据，交付能否确定性发生仍缺公开核验。</p>
         </article>
       </div>
     </details>
@@ -157,7 +163,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-18。未发现仅限该覆盖范围。 · 2026-12-18</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-19。未发现仅限该覆盖范围。 · 2026-12-19</p>
       </div>
     </div>
   </section>
@@ -226,7 +232,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%88%9B%E4%BD%9C">
-        AI + 创作 共 482 个 →
+        AI + 创作 共 494 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +324,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4031 个案例 · 178 份生意判断</span>
+    <span>4134 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-19</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

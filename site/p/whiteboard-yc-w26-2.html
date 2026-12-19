@@ -83,21 +83,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-18</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-19</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>审查者目前靠人工分段阅读、依赖通用代码助手或静态检查工具，再凭经验挑选重点；公开材料未记录任何针对超大 PR 的现有替代行为。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未描述审查者当前如何绕过这一任务；所引证据均为通用在线白板产品页面，与代码审查替代方式无关。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
-      <div><dt>xOcto 的判断</dt><dd><strong>问题已识别，需求强度未明</strong>
+      <div><dt>xOcto 的判断</dt><dd><strong>解决问题，但需求刚性不足</strong>
         <p>趋势是代码审查开始针对超大 PR 这一人工难以通读的环节，而不是泛化的代码助手。切入可从需要频繁合并大改动的平台团队或外包交付团队做起，按审查次数或仓库收费，但需先确认它能否稳定定位真实风险而非制造噪音。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：若 Whiteboard 能直接面向超大 PR 给出审查结果，审查者可省去逐段筛选改动这一步，因此合并大改动频繁的平台团队更可能选择它；但公开材料未说明其审查输出形式与误报处理，选择动机尚不成立。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集 Whiteboard 官方产品页或文档，确认其是否具备万行级 PR 代码审查能力、审查输出形式与误报处理说明。</dd></div>
+      <div><dt>使用理由</dt><dd>无法判断用户为何会选择它：现有证据没有说明 Whiteboard 针对代码审查的具体动作、输出或相较旧做法的改善，因此使用理由缺少可核对依据。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集 Whiteboard 官方产品页或文档，确认其是否提供万行级 PR 代码审查功能、审查输出形式与误报处理方式。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>工程团队的审查者在合并万行级 PR 前，需要处理大量代码改动，梳理变更并定位需要人工复核的风险点。</p>
-      <p>万行级 PR 超出人工通读能力，审查者在有限时间内难以覆盖全部改动，容易漏掉关键风险；但公开材料未提供任何用户抱怨或采用证据来确认这一痛点真实存在。</p>
+      <p>工程团队的审查者在合并万行级 PR 前，需要处理大量代码改动，梳理变更范围并定位需要人工复核的风险点。</p>
+      <p>公开材料没有提供任何关于万行级 PR 审查痛点的用户反馈、案例或行为证据；只能从任务规模推断人工通读负担重，但无法确认这是否构成刚性痛点。</p>
       <strong>值得拆解</strong>
     </details>
 
@@ -105,14 +105,14 @@
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">公开事实</span><p>工程团队在合并万行级大型 PR 前打开 Whiteboard，把改动交给它做代码审查，最终拿到审查结果供人工复核；具体审查输出形式、误报处理和定价仍待核验。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：若 Whiteboard 能直接面向超大 PR 给出审查结果，审查者可省去逐段筛选改动这一步，因此合并大改动频繁的平台团队更可能选择它；但公开材料未说明其审查输出形式与误报处理，选择动机尚不成立。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集 Whiteboard 官方产品页或文档，确认其是否具备万行级 PR 代码审查能力、审查输出形式与误报处理说明。</p></div>
+        <div><span class="field-k">工作流推理</span><p>无法判断用户为何会选择它：现有证据没有说明 Whiteboard 针对代码审查的具体动作、输出或相较旧做法的改善，因此使用理由缺少可核对依据。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集 Whiteboard 官方产品页或文档，确认其是否提供万行级 PR 代码审查功能、审查输出形式与误报处理方式。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">价值</span>
-            <strong>证据不足</strong>
+            <strong>存在反证</strong>
           </div>
           <p>产品主张帮助用户完成：“工程团队在合并万行级大型 PR 前打开 Whiteboard，把改动交给它做代码审查，最终拿到审查结果供人工复核；具体审查输出形式、误报处理和定价仍待核验”。具体痛点强度与不采用代价尚未由用户证据核验。</p>
         </article>
@@ -158,7 +158,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-18。未发现仅限该覆盖范围。 · 2026-12-18</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-19。未发现仅限该覆盖范围。 · 2026-12-19</p>
       </div>
     </div>
   </section>
@@ -184,13 +184,13 @@
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://whiteboard.build/" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">whiteboard.build</span>
-        <span class="row-desc">采用信号</span>
-        <span class="row-tail">2026-12-18</span>
-      </div></a></li>
       <li><a href="https://onlinewhiteboard.org/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">onlinewhiteboard.org</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://whiteboard.cloud.microsoft/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">whiteboard.cloud.microsoft</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
       </div></a></li>
@@ -198,6 +198,11 @@
         <span class="row-name">microsoft.com</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://whiteboard.build/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">whiteboard.build</span>
+        <span class="row-desc">采用信号</span>
+        <span class="row-tail">2026-12-18</span>
       </div></a></li>
       <li><a href="https://www.tutorialspoint.com/whiteboard.htm" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">tutorialspoint.com</span>
@@ -242,7 +247,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1188 个 →
+        AI + 开发 共 1222 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -334,7 +339,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4031 个案例 · 178 份生意判断</span>
+    <span>4134 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-19</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>
