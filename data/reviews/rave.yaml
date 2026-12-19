@@ -1,0 +1,43 @@
+- id: req-initial-rave-2026-12-19
+  project_slug: rave
+  level: initial
+  reviewed_at: '2026-12-19T01:18:08Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决个人数据分散、不在自己手中且 AI 代理难以统一访问的问题，自托管聚合加 MCP 的路径清晰。
+    evidence_ids:
+    - ev-9eaaf0074f2517ad
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星标与分叉，缺少用户评价或部署案例，无法判断持续采用。
+    evidence_ids:
+    - ev-9eaaf0074f2517ad
+  - gate: model
+    status: insufficient
+    reason: 开源项目，公开材料未说明托管服务或商业收费路径。
+    evidence_ids:
+    - ev-9eaaf0074f2517ad
+  - gate: truth
+    status: insufficient
+    reason: 多服务接入的稳定性、权限控制与安全边界未在材料中说明。
+    evidence_ids:
+    - ev-9eaaf0074f2517ad
+  next_validation: 收集 rave 仓库 README 或文档中关于部署方式、各服务接入配置与权限控制的公开说明。
+  market: ''
+  job: 个人或小团队在自建服务器上集中管理邮件、聊天、文件与笔记，并让 AI 代理访问这些数据以完成查询与整理。
+  job_en: Individuals or small teams self-hosting a server to consolidate email, chats, files, and notes,
+    and letting AI agents access that data for queries and organization.
+  pain: 邮件、聊天与文件分散在多个服务中，数据不在自己手里，AI 代理也难以统一访问。
+  pain_en: Email, chats, and files are scattered across services, data is not under one's control, and
+    AI agents struggle to access it uniformly.
+  current_alternative: 分别使用 Gmail、Slack、WhatsApp 等云服务，或自行搭建多个自托管工具。
+  current_alternative_en: Using separate cloud services such as Gmail, Slack, and WhatsApp, or self-hosting
+    multiple tools separately.
+  usage_reason: 推断：相比在多个云服务间切换，它把邮件、聊天、文件与笔记聚合到自建服务器并暴露 MCP 接口，减少跨服务查找与数据外泄顾虑，因此重视隐私且需要代理访问数据的个人或小团队会选择它。
+  usage_reason_en: 'Inference: compared with switching among multiple cloud services, it aggregates email,
+    chats, files, and notes on a self-hosted server and exposes an MCP interface, reducing cross-service
+    searching and data-leak concerns, so privacy-conscious individuals or small teams needing agent access
+    would choose it.'

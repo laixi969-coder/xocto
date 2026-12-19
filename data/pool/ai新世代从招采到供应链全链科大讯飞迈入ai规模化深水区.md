@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdkpUZFdPTkR1
 summary: 「AI新世代」从招采到供应链全链，科大讯飞迈入AI规模化深水区 Sohu
 first_seen: '2026-12-19T01:18:40Z'
 last_seen: '2026-12-19T01:18:40Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

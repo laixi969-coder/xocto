@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiTkFVX3lxTE9LdUZnWllmb2V5
 summary: AI没有杀死SaaS，却照出了中国智能体生态的软肋 36氪
 first_seen: '2026-12-19T01:18:40Z'
 last_seen: '2026-12-19T01:18:40Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

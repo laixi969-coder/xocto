@@ -21,7 +21,7 @@ canonical_url: https://apnews.com/article/united-airlines-outage-5a5e5f75bb07f11
 summary: United Airlines has a widespread system outage
 first_seen: '2026-11-17T04:29:14Z'
 last_seen: '2026-12-19T01:18:04Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

@@ -24,7 +24,7 @@ summary: museum-lookup-react-component (React component). A research page for ex
   across platforms for identity verification.
 first_seen: '2026-12-19T01:18:08Z'
 last_seen: '2026-12-19T01:18:08Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

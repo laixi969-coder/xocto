@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiigFBVV95cUxNWDc2NWo0MENY
 summary: DEPT outlines three retail trends for 2027 https://marketingreport.one/
 first_seen: '2026-12-19T01:18:40Z'
 last_seen: '2026-12-19T01:18:40Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

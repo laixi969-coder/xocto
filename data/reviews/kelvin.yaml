@@ -1,0 +1,44 @@
+- id: req-initial-kelvin-2026-12-19
+  project_slug: kelvin
+  level: initial
+  reviewed_at: '2026-12-19T01:18:04Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决硬件工程师处理 KiCad 工程文件时的手工重复操作，但公开材料只说明用 Rust 实现 PCB 设计并兼容 KiCad 10 文件，未说明 AI 动作和具体交付。
+    evidence_ids:
+    - ev-ffa41156e4856eda
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：价值关证据不足，社区讨论仅 5 分且无评论，没有采用或用户反馈信号。
+    evidence_ids:
+    - ev-ffa41156e4856eda
+  - gate: model
+    status: insufficient
+    reason: 未进入：价值关证据不足，开源项目未披露付费路径或商业主体。
+    evidence_ids:
+    - ev-ffa41156e4856eda
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值关证据不足，无法核对脚本化操作能否稳定保存 KiCad 10 文件及人工确认边界。
+    evidence_ids:
+    - ev-ffa41156e4856eda
+  next_validation: 查看 Kelvin 仓库的 README 与 issue，确认其 AI 相关能力、KiCad 10 文件兼容范围和实际使用反馈。
+  market: ''
+  job: 硬件工程师在修改已有电路板设计时，需要打开并保存 KiCad 10 工程文件，并希望用脚本或自动化方式处理版图。
+  job_en: Hardware engineers modifying an existing board need to open and save KiCad 10 project files
+    and want to handle layouts through scripts or automation.
+  pain: 现有 EDA 工具以图形界面为主，批量处理或脚本化修改工程文件不便，工程师常需手工重复操作。
+  pain_en: Existing EDA tools are mostly graphical, making batch or scripted edits to project files inconvenient,
+    so engineers often repeat manual steps.
+  current_alternative: 工程师目前主要使用 KiCad 自带的图形界面和命令行工具处理工程文件。
+  current_alternative_en: Engineers currently use KiCad's own graphical interface and command-line tools
+    to handle project files.
+  usage_reason: 推断：若 Kelvin 能以代码方式打开并保存 KiCad 10 文件，工程师可把重复的版图操作写成脚本，减少手工点击；但公开材料未说明 AI 能力或自动化范围，尚不能确认它比
+    KiCad 自带工具更省事。
+  usage_reason_en: 'Inference: if Kelvin can open and save KiCad 10 files programmatically, engineers
+    could script repetitive layout operations and reduce manual clicking; however, public materials do
+    not describe AI capabilities or automation scope, so it is not yet confirmed to be less work than
+    KiCad''s own tools.'

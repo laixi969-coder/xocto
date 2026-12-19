@@ -22,7 +22,7 @@ summary: Look back on a year of progress at Google that transformed how people w
   problems.
 first_seen: '2026-12-19T01:18:32Z'
 last_seen: '2026-12-19T01:18:32Z'
-status: pending_filter
+status: rejected
 sources:
 - officialfeeds
 sightings:

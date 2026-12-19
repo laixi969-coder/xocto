@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMikgFBVV95cUxQeFowUDhzcks5
 summary: A Design Study Maps Twelve Dimensions of Human–AI Collaboration Bioengineer.org
 first_seen: '2026-12-19T01:18:40Z'
 last_seen: '2026-12-19T01:18:40Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

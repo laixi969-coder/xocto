@@ -1,0 +1,42 @@
+- id: req-initial-ulpaso-2-2026-12-19
+  project_slug: ulpaso-2
+  level: initial
+  reviewed_at: '2026-12-19T01:18:04Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 AI 生成音乐难以局部修改的问题，逐轨编辑对应创作者保留控制权的真实任务。
+    evidence_ids:
+    - ev-f831fec5a3c420c6
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品自述，缺少用户评价或使用案例，无法判断创作者是否认可逐轨编辑这一环节。
+    evidence_ids:
+    - ev-f831fec5a3c420c6
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与付费路径；推断可能向独立音乐人或内容创作者按成品或订阅收费，但尚无公开证据。
+    evidence_ids:
+    - ev-f831fec5a3c420c6
+  - gate: truth
+    status: insufficient
+    reason: 未说明分轨导出格式、版权归属与人工确认边界，交付确定性尚不清楚。
+    evidence_ids:
+    - ev-f831fec5a3c420c6
+  next_validation: 收集 ulpaso 官方定价页或分轨导出说明，确认其交付格式与收费方式。
+  market: ''
+  job: 独立音乐人或短视频创作者在需要原创配乐时，用 AI 生成歌曲初稿，再逐轨调整乐器与段落，得到可用的编曲。
+  job_en: Independent musicians or short-video creators needing original music use AI to generate a song
+    draft, then adjust instruments and sections track by track to get a usable arrangement.
+  pain: 整首生成的音乐难以单独修改某一轨，创作者往往要重做整首或放弃 AI 结果；逐轨编辑能减少返工。
+  pain_en: Whole-song generation makes it hard to change a single track, so creators often redo the whole
+    song or abandon the AI output; track-level editing reduces rework.
+  current_alternative: 使用通用音乐生成工具整首重生成，或在数字音频工作站中手工编曲。
+  current_alternative_en: Regenerating whole songs in general music generators, or arranging manually
+    in a digital audio workstation.
+  usage_reason: 推断：相比整首重生成，逐轨编辑让用户只改不满意的声部，减少从头再来的步骤，因此需要保留后期控制权的独立音乐人会在做小样时选择它。
+  usage_reason_en: 'Inference: compared with regenerating a whole song, track-level editing lets users
+    change only the parts they dislike, cutting restart steps, so independent musicians who want post-production
+    control would choose it for demos.'

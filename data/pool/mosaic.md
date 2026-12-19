@@ -21,7 +21,7 @@ canonical_url: https://onsi.github.io/mosaic
 summary: a tiny macOS window tiler
 first_seen: '2026-12-19T01:18:04Z'
 last_seen: '2026-12-19T01:18:04Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

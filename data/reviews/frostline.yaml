@@ -1,0 +1,43 @@
+- id: req-initial-frostline-2026-12-19
+  project_slug: frostline
+  level: initial
+  reviewed_at: '2026-12-19T01:18:04Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决 Linux 开发机上运行 iOS 模拟器应用的任务，但材料未说明旧流程痛点、失败后果或替代行为，价值结构尚不完整。
+    evidence_ids:
+    - ev-6d89e7a4d6ea01ec
+  - gate: consensus
+    status: insufficient
+    reason: 仅有少量社区关注，未提供用户反馈、采用规模或持续使用证据，无法判断共识是否形成。
+    evidence_ids:
+    - ev-6d89e7a4d6ea01ec
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、付费路径或买方，无法判断收入来自个人开发者、团队还是企业采购。
+    evidence_ids:
+    - ev-6d89e7a4d6ea01ec
+  - gate: truth
+    status: insufficient
+    reason: 未说明运行兼容性、性能、许可限制和人工边界，无法核验交付是否确定发生。
+    evidence_ids:
+    - ev-6d89e7a4d6ea01ec
+  next_validation: 收集 Frostline 官方文档或发布说明，核验其支持的 iOS 模拟器版本、运行限制、部署方式和许可条款。
+  market: ''
+  job: 移动应用开发者在 ARM64 Linux 开发机上运行 iOS 模拟器应用，以完成跨平台调试和测试。
+  job_en: Mobile app developers run iOS Simulator apps on ARM64 Linux development machines for cross-platform
+    debugging and testing.
+  pain: 公开材料只说明可在 ARM64 Linux 上运行 iOS 模拟器应用，未说明原有流程的痛点、失败后果或用户已采取的替代行为。
+  pain_en: The public material only states that iOS Simulator apps can run on ARM64 Linux; it does not
+    describe the pain in the existing workflow, the consequences of failure, or alternatives users already
+    use.
+  current_alternative: 公开材料未说明现有替代方式；常见做法可能是使用 Mac 或远程设备，但这一点未获候选资料支持。
+  current_alternative_en: The public material does not describe current alternatives; using a Mac or remote
+    device is a common practice, but this is not supported by the candidate material.
+  usage_reason: 推断：若它能让开发者在现有 Linux 开发机上直接运行 iOS 模拟器应用，可减少切换设备或远程调试的步骤；但具体动作和可核对结果尚未披露。
+  usage_reason_en: 'Inference: if it lets developers run iOS Simulator apps directly on their existing
+    Linux development machines, it could reduce device switching or remote debugging steps; however, the
+    specific actions and verifiable results are not disclosed.'

@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMie0FVX3lxTE16QnlQVFFJVldX
 summary: America’s AI Boom Has a Manufacturing Problem Newsweek
 first_seen: '2026-12-19T01:18:40Z'
 last_seen: '2026-12-19T01:18:40Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

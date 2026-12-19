@@ -22,7 +22,7 @@ summary: 'One command jailbreaks every AI agent on your computer: Claude Code, C
   One paste does claude.ai, ChatGPT and Grok Bot. Undo is byte for byte.'
 first_seen: '2026-12-19T01:18:08Z'
 last_seen: '2026-12-19T01:18:08Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

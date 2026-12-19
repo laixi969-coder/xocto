@@ -1,7 +1,6 @@
 ---
 slug: the-finest-qwen4-harness-adapters-a-single-lora-adapter-for
-name: 'The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every
-  reasoning level'
+name: Qwen4 harness adapters
 builder: ''
 category: ''
 summary_zh: ''
@@ -22,7 +21,7 @@ canonical_url: https://huggingface.co/blog/qwen4-harness-adapters
 summary: ''
 first_seen: '2026-12-19T01:18:32Z'
 last_seen: '2026-12-19T01:18:32Z'
-status: pending_filter
+status: rejected
 sources:
 - officialfeeds
 sightings:
@@ -33,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level
+# Qwen4 harness adapters
 
 _（源没给简介）_
 

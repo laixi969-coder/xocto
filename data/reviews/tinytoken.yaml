@@ -1,0 +1,41 @@
+- id: req-initial-tinytoken-2026-12-19
+  project_slug: tinytoken
+  level: initial
+  reviewed_at: '2026-12-19T01:18:04Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决多代理用量查看与对话恢复，但未说明现有做法的具体负担与不采用的后果。
+    evidence_ids:
+    - ev-3669a0c2079c69af
+  - gate: consensus
+    status: insufficient
+    reason: 仅有发布信息，无用户反馈或采用数据，无法判断场景是否成立。
+    evidence_ids:
+    - ev-3669a0c2079c69af
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、付费路径或商业交付方式。
+    evidence_ids:
+    - ev-3669a0c2079c69af
+  - gate: truth
+    status: insufficient
+    reason: 未说明支持的代理范围、用量统计口径与对话恢复的可靠性，交付确定性未知。
+    evidence_ids:
+    - ev-3669a0c2079c69af
+  next_validation: 收集 tinytoken 的官方产品页或文档，确认支持的代理范围、用量统计口径与对话恢复方式。
+  market: ''
+  job: Mac 用户在多代理并行时，从菜单栏查看代理用量并恢复中断的对话。
+  job_en: Mac users check agent usage and resume interrupted chats from the menu bar when running multiple
+    agents in parallel.
+  pain: 公开材料只说明可追踪用量与恢复对话，未说明当前在哪里查看、恢复对话为何困难。
+  pain_en: Public materials only say it tracks usage and resumes chats; they do not state where usage
+    is currently checked or why resuming chats is difficult.
+  current_alternative: 各代理自带的后台页面、命令行输出或手动记录。
+  current_alternative_en: Each agent's own dashboard, command-line output, or manual notes.
+  usage_reason: 推断：若菜单栏能汇总多代理用量并一键恢复对话，用户可省去逐个打开后台核对；但支持的代理与统计口径未披露，选择理由尚不成立。
+  usage_reason_en: 'Inference: if the menu bar aggregates usage across agents and resumes chats in one
+    click, users could skip opening each dashboard to check; but supported agents and counting method
+    are undisclosed, so the reason to choose it is not yet established.'

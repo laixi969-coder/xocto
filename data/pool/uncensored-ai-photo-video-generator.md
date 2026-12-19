@@ -22,7 +22,7 @@ summary: 'Best AI For Generating Images And Videos For Free. Realistic results, 
   already using it daily here: https://aicompaniondesk.com'
 first_seen: '2026-12-19T01:18:08Z'
 last_seen: '2026-12-19T01:18:08Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

@@ -1,6 +1,6 @@
 ---
 slug: former-tech-mahindra-strategy-head-jagdish-mitras-ai-startup
-name: Former Tech Mahindra strategy head Jagdish Mitra's AI startup humanizetech.ai raises Rs 25 crore
+name: humanizetech.ai
 builder: ''
 category: ''
 summary_zh: ''
@@ -22,7 +22,7 @@ summary: Former Tech Mahindra strategy head Jagdish Mitra's AI startup humanizet
   Indian Startup News
 first_seen: '2026-12-19T01:18:40Z'
 last_seen: '2026-12-19T01:18:40Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -33,7 +33,7 @@ sightings:
   kind: news
 ---
 
-# Former Tech Mahindra strategy head Jagdish Mitra's AI startup humanizetech.ai raises Rs 25 crore
+# humanizetech.ai
 
 Former Tech Mahindra strategy head Jagdish Mitra's AI startup humanizetech.ai raises Rs 25 crore Indian Startup News
 

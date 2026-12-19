@@ -22,7 +22,7 @@ summary: Bessemer and Creandum set to back new AI infrastructure startup at $600
   Sifted
 first_seen: '2026-09-04T11:39:39Z'
 last_seen: '2026-09-05T00:07:08Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 - newssearch

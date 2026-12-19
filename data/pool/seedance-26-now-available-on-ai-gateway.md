@@ -21,7 +21,7 @@ canonical_url: https://vercel.com/changelog/seedance-2-6-now-available-on-ai-gat
 summary: ''
 first_seen: '2026-12-19T01:18:32Z'
 last_seen: '2026-12-19T01:18:32Z'
-status: pending_filter
+status: rejected
 sources:
 - officialfeeds
 sightings:

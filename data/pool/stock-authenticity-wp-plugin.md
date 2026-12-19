@@ -23,7 +23,7 @@ summary: stock-authenticity-wp-plugin. A quick pre-purchase check for AI-generat
   on the page. FaceOnLive face recognition and liveness across platforms for identity verification.
 first_seen: '2026-12-19T01:18:08Z'
 last_seen: '2026-12-19T01:18:08Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

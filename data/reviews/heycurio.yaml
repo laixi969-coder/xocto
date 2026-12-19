@@ -1,0 +1,42 @@
+- id: req-initial-heycurio-2026-12-19
+  project_slug: heycurio
+  level: initial
+  reviewed_at: '2026-12-19T01:18:04Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决阅读高亮集中保存与回顾的需求，痛点是笔记分散和订阅费，旧替代 Readwise 明确。
+    evidence_ids:
+    - ev-c6dc28ddd009a9c8
+  - gate: consensus
+    status: insufficient
+    reason: 社区讨论仅6个点赞和1条评论，没有用户评价或采用数据，无法判断读者是否已转向它。
+    evidence_ids:
+    - ev-c6dc28ddd009a9c8
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露托管版定价或付费路径，买方可能是自托管个人或小团队，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-c6dc28ddd009a9c8
+  - gate: truth
+    status: insufficient
+    reason: 未说明支持哪些阅读来源、AI 具体动作和导出格式，交付能否确定无法核对。
+    evidence_ids:
+    - ev-c6dc28ddd009a9c8
+  next_validation: 收集 heycurio 仓库的 README 与 issue 讨论，确认其支持的阅读来源、AI 功能与自托管部署方式。
+  market: ''
+  job: 知识工作者在阅读文章、书籍和邮件时，需要把划线和高亮集中保存并定期回顾，避免笔记散落在各应用里。
+  job_en: Knowledge workers reading articles, books, and newsletters need to collect highlights in one
+    place and review them regularly instead of leaving notes scattered across apps.
+  pain: 高亮分散在浏览器、阅读器和邮件里，回顾要逐个应用翻找；Readwise 等订阅工具按月收费且数据导出受限。
+  pain_en: Highlights are scattered across browsers, readers, and email, so review means searching app
+    by app; subscription tools like Readwise charge monthly and limit data export.
+  current_alternative: Readwise 订阅、浏览器书签与笔记应用手动复制，或自建脚本同步。
+  current_alternative_en: A Readwise subscription, manual copying into bookmarks and note apps, or self-built
+    sync scripts.
+  usage_reason: 推断：若它开源且可自托管，用户就不必为高亮回顾付月费，也能把数据留在自己手里，因此会在意订阅成本和数据归属的读者中选择它；AI 具体做什么尚未披露。
+  usage_reason_en: 'Inference: if it is open source and self-hostable, users avoid a monthly fee for highlight
+    review and keep their data in their own hands, so readers sensitive to subscription cost and data
+    ownership would choose it; what AI actually does is not disclosed.'

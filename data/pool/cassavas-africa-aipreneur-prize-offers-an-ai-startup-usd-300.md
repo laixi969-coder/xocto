@@ -1,11 +1,13 @@
 ---
 slug: cassavas-africa-aipreneur-prize-offers-an-ai-startup-usd-300
-name: Cassava’s Africa AiPreneur Prize offers an AI startup USD 300,000
+name: Cassava
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: 2026年12月18日，Cassava的Africa AiPreneur Prize向AI创业公司提供30万美元奖金。该奖项为非洲AI创业团队提供非稀释性资金，可能降低早期AI应用的启动成本并提升项目存活率。
 inspiration: ''
-summary_en: ''
+summary_en: On December 18, 2026, Cassava's Africa AiPreneur Prize offered USD 300,000 to an AI startup.
+  The prize provides non-dilutive funding to African AI teams, potentially lowering startup costs and
+  improving survival rates for early-stage AI applications.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -21,7 +23,7 @@ canonical_url: https://news.google.com/rss/articles/CBMigAFBVV95cUxNYmVQaEZVNDBM
 summary: Cassava’s Africa AiPreneur Prize offers an AI startup USD 300,000 Techish Kenya
 first_seen: '2026-12-19T01:18:40Z'
 last_seen: '2026-12-19T01:18:40Z'
-status: pending_filter
+status: market_context
 sources:
 - newssearch
 sightings:
@@ -32,7 +34,7 @@ sightings:
   kind: news
 ---
 
-# Cassava’s Africa AiPreneur Prize offers an AI startup USD 300,000
+# Cassava
 
 Cassava’s Africa AiPreneur Prize offers an AI startup USD 300,000 Techish Kenya
 

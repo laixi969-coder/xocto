@@ -36,7 +36,7 @@ summary: '## [3.8.0](https://github.com/openai/openai-python/compare/v3.7.0...v3
   * add canonical SDK security model ([#3778](https://github.com/openai/openai-python/issues/3778)) ([2a097b9](https://github.com/openai/openai-python/commit/2a097b991bb23a26bde9da8ea286f850ac1329f1))'
 first_seen: '2026-09-03T19:50:24Z'
 last_seen: '2026-09-04T00:06:39Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

@@ -1,0 +1,42 @@
+- id: req-initial-ichi-go-2026-12-19
+  project_slug: ichi-go
+  level: initial
+  reviewed_at: '2026-12-19T01:18:04Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决住宅方案初期从文字到三维模型和报建图纸的转换需求，痛点是从零建模和反复改图。
+    evidence_ids:
+    - ev-5cd5671b36d9d019
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品页一句描述，没有用户反馈或采用数据，强场景是否成立尚不清楚。
+    evidence_ids:
+    - ev-5cd5671b36d9d019
+  - gate: model
+    status: insufficient
+    reason: 未披露定价和买方，可能由设计工作室或自建房业主付费，这是判断而非事实。
+    evidence_ids:
+    - ev-5cd5671b36d9d019
+  - gate: truth
+    status: insufficient
+    reason: 报建图纸需满足当地规范并由人工复核，生成结果能否确定性交付尚未核验。
+    evidence_ids:
+    - ev-5cd5671b36d9d019
+  next_validation: 收集 Ichi Go 官方页面或演示中关于输出图纸格式、是否满足具体地区报建规范及人工复核流程的公开说明。
+  market: ''
+  job: 住宅设计或自建房报建人员在方案初期，把口头或文字需求转成可讨论的 3D 房屋模型和报建图纸。
+  job_en: Residential designers or self-build permit applicants turn a verbal or written brief into a
+    discussable 3D house model and permit drawings at the concept stage.
+  pain: 方案初期从文字到三维模型和报建图纸通常要反复建模、改图，沟通和返工成本高。
+  pain_en: Moving from a brief to a 3D model and permit drawings early on usually means repeated modeling
+    and redrawing, with high communication and rework cost.
+  current_alternative: 由设计人员用 CAD 或建模软件手工建模出图，或委托设计院出方案。
+  current_alternative_en: Designers manually model and draw in CAD or modeling software, or commission
+    a design institute for the concept.
+  usage_reason: 推断：若生成结果可直接进入方案讨论，用户可省去从零建模的第一步，在需要快速比较多个住宅方案时选择它；图纸能否用于报建尚未核验。
+  usage_reason_en: 'Inference: if outputs can enter concept discussion directly, users skip the first
+    step of modeling from scratch and would choose it when comparing several residential schemes quickly;
+    whether drawings are usable for permits is unverified.'

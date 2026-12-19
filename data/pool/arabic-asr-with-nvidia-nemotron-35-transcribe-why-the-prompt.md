@@ -21,7 +21,7 @@ canonical_url: https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-pro
 summary: ''
 first_seen: '2026-12-19T01:18:32Z'
 last_seen: '2026-12-19T01:18:32Z'
-status: pending_filter
+status: rejected
 sources:
 - officialfeeds
 sightings:

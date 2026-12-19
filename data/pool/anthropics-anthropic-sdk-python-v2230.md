@@ -1,11 +1,17 @@
 ---
 slug: anthropics-anthropic-sdk-python-v2230
-name: 'anthropics/anthropic-sdk-python: v2.23.0'
+name: Anthropic SDK for Python
 builder: anthropics
 category: ''
-summary_zh: ''
+summary_zh: 这是 Anthropic 官方 Python SDK 的一次版本更新，属于开发者接口与平台能力变化，而非独立应用。它让用量与成本报表可按产品筛选、用户分析可统计连接器文件与标记请求，并让
+  MCP 工具结果支持图片、Workspace 支持零数据保留配置。对 AI 应用而言，这降低了成本归因、用量审计与数据保留合规的实现门槛；但仅凭一次 SDK 发布不能推断行业整体转向。
 inspiration: ''
-summary_en: ''
+summary_en: This is a version update to Anthropic's official Python SDK, a developer interface and platform
+  capability change rather than a standalone application. It lets usage and cost reports filter by product,
+  lets user analytics count connector files and tagged requests, and adds image support in MCP tool results
+  plus a zero-data-retention option for Workspace. For AI applications this lowers the effort of cost
+  attribution, usage auditing and data-retention compliance; a single SDK release does not show the whole
+  industry has shifted.
 inspiration_en: ''
 priority_review: false
 project_type: open_source
@@ -84,7 +90,7 @@ summary: "### Features\n\n* **api:** add Claude Science to the product filter of
   \ cause."
 first_seen: '2026-12-19T01:18:08Z'
 last_seen: '2026-12-19T01:18:08Z'
-status: pending_filter
+status: market_context
 sources:
 - github
 sightings:
@@ -96,7 +102,7 @@ sightings:
   kind: news
 ---
 
-# anthropics/anthropic-sdk-python: v2.23.0
+# Anthropic SDK for Python
 
 ### Features
 

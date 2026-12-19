@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiowFBVV95cUxQbjF2VHZrUk12
 summary: Boardy – AI Networking Assistant, Mutual-Consent Introductions & Meeting Scheduling Quasa.io
 first_seen: '2026-12-19T01:18:40Z'
 last_seen: '2026-12-19T01:18:40Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

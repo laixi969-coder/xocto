@@ -1,0 +1,42 @@
+- id: req-initial-yakatale-2026-12-19
+  project_slug: yakatale
+  level: initial
+  reviewed_at: '2026-12-19T01:18:04Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决家长整理儿童音频卡片时图标难辨认、手工制图麻烦的问题，孩子自主选内容有明确使用场景，结构上成立。
+    evidence_ids:
+    - ev-063428fece3369dd
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品发布页的一句定位，没有用户评价、使用量或家长社群反馈，无法判断是否形成采用共识。
+    evidence_ids:
+    - ev-063428fece3369dd
+  - gate: model
+    status: insufficient
+    reason: 材料未披露定价、按图标还是按主题包收费，也未说明家长个人付费或与硬件方合作的可能路径。
+    evidence_ids:
+    - ev-063428fece3369dd
+  - gate: truth
+    status: insufficient
+    reason: 未说明 AI 如何生成图标、输出尺寸是否适配 Yoto 卡片、家长是否需要人工确认，交付确定性尚不清楚。
+    evidence_ids:
+    - ev-063428fece3369dd
+  next_validation: 收集 Yakatale 官方页面的可复现实测，记录输入故事名称或图片后生成的图标样式、尺寸适配和交付方式。
+  market: ''
+  job: 家长在为孩子整理 Yoto 故事卡片时，需要给卡片配上孩子能看懂的图标，以便孩子自己选择想听的内容。
+  job_en: Parents organizing Yoto story cards for their children need icons children can understand, so
+    children can choose what to listen to themselves.
+  pain: 卡片内容多时，默认图标难以区分故事，家长手工找图、裁剪和打印又麻烦，孩子也可能认不出内容。
+  pain_en: With many cards, default icons make stories hard to distinguish; manually finding, cropping,
+    and printing images is troublesome for parents, and children may not recognize the content.
+  current_alternative: 家长通常使用 Yoto 自带图标、在网上搜索图片后自行编辑打印，或在家长社群里交换现成图标。
+  current_alternative_en: Parents typically use built-in Yoto icons, search for images online and edit
+    and print them themselves, or exchange ready-made icons in parent communities.
+  usage_reason: 推断：相较自行搜图、裁剪和打印，Yakatale 若能让家长直接生成或定制符合孩子喜好的卡片图标，就省去找图和排版步骤；拥有较多故事卡片的 Yoto 家庭更可能选择它。
+  usage_reason_en: 'Inference: compared with searching, cropping, and printing images themselves, if Yakatale
+    lets parents directly generate or customize card icons matching their child''s preferences, it removes
+    image sourcing and layout steps; Yoto families with many story cards are more likely to choose it.'

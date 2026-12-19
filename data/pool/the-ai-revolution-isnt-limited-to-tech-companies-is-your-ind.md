@@ -22,7 +22,7 @@ summary: 'The AI revolution isn''t limited to tech companies: Is your industry o
   breakthroughs? The Economic Times'
 first_seen: '2026-12-19T01:18:40Z'
 last_seen: '2026-12-19T01:18:40Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

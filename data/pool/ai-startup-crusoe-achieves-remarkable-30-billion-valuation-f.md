@@ -24,7 +24,7 @@ summary: AI startup Crusoe achieves remarkable $30 billion valuation following r
   ET CIO
 first_seen: '2026-09-04T05:30:00Z'
 last_seen: '2026-09-26T00:38:20Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 - marketfeeds

@@ -1,0 +1,42 @@
+- id: req-initial-snap-by-brila-2026-12-19
+  project_slug: snap-by-brila
+  level: initial
+  reviewed_at: '2026-12-19T01:18:04Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决小店主没有时间或技能搭建介绍页的需求，痛点来自建站外包慢且贵；具体交付质量仍待核验。
+    evidence_ids:
+    - ev-5e74735020681284
+  - gate: consensus
+    status: insufficient
+    reason: 仅有发布信息，没有用户评价、采用或持续使用证据，无法判断场景是否被接受。
+    evidence_ids:
+    - ev-5e74735020681284
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与付费方式，买方可能是小店主，但收入路径尚未核验。
+    evidence_ids:
+    - ev-5e74735020681284
+  - gate: truth
+    status: insufficient
+    reason: 未说明生成网站能否直接上线、是否需人工确认，交付确定性未知。
+    evidence_ids:
+    - ev-5e74735020681284
+  next_validation: 收集 Snap by Brila 官方产品页或演示，确认从视频生成网站的输入、输出页面及是否可直接上线。
+  market: ''
+  job: 没有建站人员的小店主在准备上线介绍页时，用手机拍的门店或产品视频生成网站，完成对外展示。
+  job_en: Small business owners without web staff use phone-shot store or product videos to generate an
+    introduction website for public display.
+  pain: 小店主通常没有时间写文案、选模板和配置页面，建站外包又慢且贵，导致介绍页长期缺失或过时。
+  pain_en: Small owners lack time to write copy, pick templates and configure pages, while outsourcing
+    is slow and costly, leaving introduction pages missing or outdated.
+  current_alternative: 使用建站模板手工填写，或委托自由职业者、建站公司制作。
+  current_alternative_en: Manually filling in website-builder templates, or hiring freelancers or web
+    agencies.
+  usage_reason: 推断：若产品能从视频中提取门店信息并直接生成页面，店主可省去写文案和排版步骤，因此会在已有视频素材、急需上线时选择它；生成质量尚未核验。
+  usage_reason_en: 'Inference: if the product extracts store information from video and generates pages
+    directly, owners skip copywriting and layout, so they would choose it when footage exists and launch
+    is urgent; output quality is unverified.'

@@ -23,7 +23,7 @@ summary: next-osint-directory. A curated page of tools for verifying photos, wit
   across platforms for identity verification.
 first_seen: '2026-12-19T01:18:08Z'
 last_seen: '2026-12-19T01:18:08Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

@@ -1,11 +1,14 @@
 ---
 slug: indias-startup-funding-funnel-narrows-beyond-the-seed-stage
-name: India’s startup funding funnel narrows beyond the seed stage
+name: India startup funding
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: 2026 年 12 月 18 日报道显示，印度初创企业的融资漏斗在种子轮之后收窄，后续轮次资金获取难度上升。这意味着早期 AI 应用与初创团队在种子轮之后的扩张和交付资金更受限，可能延长其商业化验证周期（推断）。
 inspiration: ''
-summary_en: ''
+summary_en: A December 18, 2026 report indicates that India's startup funding funnel narrows beyond the
+  seed stage, making later rounds harder to raise. This implies early-stage AI application and startup
+  teams face tighter expansion and delivery funding after seed, potentially lengthening their commercialization
+  validation cycle (inference).
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -21,7 +24,7 @@ canonical_url: https://news.google.com/rss/articles/CBMi0AFBVV95cUxPd0RiS0l0MDln
 summary: India’s startup funding funnel narrows beyond the seed stage ET Entrepreneur
 first_seen: '2026-12-19T01:18:40Z'
 last_seen: '2026-12-19T01:18:40Z'
-status: pending_filter
+status: market_context
 sources:
 - newssearch
 sightings:
@@ -32,7 +35,7 @@ sightings:
   kind: news
 ---
 
-# India’s startup funding funnel narrows beyond the seed stage
+# India startup funding
 
 India’s startup funding funnel narrows beyond the seed stage ET Entrepreneur
 

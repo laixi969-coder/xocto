@@ -1,0 +1,42 @@
+- id: req-initial-openboard-2026-12-19
+  project_slug: openboard
+  level: initial
+  reviewed_at: '2026-12-19T01:18:08Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决本地项目任务与 AI 代理之间缺少直接接口、需要手工同步的问题；价值结构成立，但实际使用反馈尚未提供。
+    evidence_ids:
+    - ev-be2308c65aa23e16
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标和分叉显示关注度，但没有用户评价或案例说明团队是否持续使用。
+    evidence_ids:
+    - ev-be2308c65aa23e16
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露付费路径；可能通过托管、支持或企业部署收费，但这是推断。
+    evidence_ids:
+    - ev-be2308c65aa23e16
+  - gate: truth
+    status: insufficient
+    reason: 未说明 MCP 接口的权限控制、冲突处理和任务同步边界，交付确定性尚无法核对。
+    evidence_ids:
+    - ev-be2308c65aa23e16
+  next_validation: 查看 openboard 仓库的 MCP 文档与开放议题，确认代理读写任务的权限、冲突处理和实际使用反馈。
+  market: ''
+  job: 开发团队在本地管理项目任务时，让 AI 代理通过 MCP 读取和更新任务状态，以减少手工同步看板与代理上下文的工作。
+  job_en: When managing project tasks locally, development teams let AI agents read and update task status
+    through MCP to reduce manual syncing between boards and agent context.
+  pain: 任务看板与 AI 代理之间缺少直接接口，团队需要手工复制任务、维护上下文，或把项目数据放到云端服务中。
+  pain_en: There is no direct interface between task boards and AI agents, so teams manually copy tasks,
+    maintain context, or place project data in cloud services.
+  current_alternative: 团队通常使用云端项目管理工具，再通过复制粘贴或自定义脚本把任务传给 AI 代理。
+  current_alternative_en: Teams typically use cloud project management tools and then pass tasks to AI
+    agents through copy-paste or custom scripts.
+  usage_reason: 推断：openboard 把任务库放在本地并提供 MCP 接口，代理可直接读取和更新任务，省去手工复制与脚本维护；重视本地数据或已在用 MCP 代理的开发团队会因此选择它。
+  usage_reason_en: 'Inference: openboard keeps the task store local and exposes an MCP interface, so agents
+    can read and update tasks directly, removing manual copying and script maintenance; development teams
+    prioritizing local data or already using MCP agents would choose it.'

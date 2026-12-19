@@ -1,0 +1,41 @@
+- id: req-initial-rattle-2026-12-19
+  project_slug: rattle
+  level: initial
+  reviewed_at: '2026-12-19T01:18:08Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它解决什么需求、什么痛点均未披露，无法还原任务与旧流程，价值关证据不足。
+    evidence_ids:
+    - ev-8d1b15301881817d
+  - gate: consensus
+    status: insufficient
+    reason: 两天内 8,890 星显示开发者关注，但无功能说明或用户反馈，无法判断共识卡在哪一环。
+    evidence_ids:
+    - ev-8d1b15301881817d
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、付费方或交付方式，无法判断收入来自 to C、to B、to G 还是 to VC。
+    evidence_ids:
+    - ev-8d1b15301881817d
+  - gate: truth
+    status: insufficient
+    reason: 缺少功能文档与可复现实测，无法核对承诺能否确定性交付及人工边界。
+    evidence_ids:
+    - ev-8d1b15301881817d
+  next_validation: 收集 rattle 仓库的 README、发布说明或文档页，确认其输入、动作、交付物及替代的旧工作流。
+  market: ''
+  job: 候选材料未说明 rattle 面向谁、在什么工作节点处理什么材料、要完成什么任务，具体使用场景无法还原。
+  job_en: The candidate material does not state who rattle serves, at what work step it handles what material,
+    or what task it completes, so the concrete use case cannot be reconstructed.
+  pain: 材料未披露它解决的具体痛点，也未说明不采用会失去什么，无法判断需求强度。
+  pain_en: The material discloses neither the specific pain it addresses nor what is lost without it,
+    so demand strength cannot be judged.
+  current_alternative: 材料未说明 rattle 替代的旧工具、旧流程或人工做法。
+  current_alternative_en: The material does not identify the old tool, workflow, or manual practice that
+    rattle replaces.
+  usage_reason: 缺少功能、输入输出和替代对象，无法解释用户为何会选择它；星标和分叉只反映关注度，不能作为使用理由。
+  usage_reason_en: Without features, inputs and outputs, or the replaced alternative, there is no basis
+    to explain why users would choose it; stars and forks reflect attention only, not usage reasons.

@@ -1,0 +1,42 @@
+- id: req-initial-with-over-1000-corporate-customers-simpleclub-secures-10-mil-2026-12-19
+  project_slug: with-over-1000-corporate-customers-simpleclub-secures-10-mil
+  level: initial
+  reviewed_at: '2026-12-19T01:18:40Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决企业为分散员工持续制作、更新和交付岗位培训材料的需求，人工维护与进度跟踪是明确痛点。
+    evidence_ids:
+    - ev-f6b3b9bc052c61af
+  - gate: consensus
+    status: supported
+    reason: 报道显示已有超过 1,000 家企业客户，说明企业培训场景存在采用；但未披露续约或重复使用。
+    evidence_ids:
+    - ev-f6b3b9bc052c61af
+  - gate: model
+    status: insufficient
+    reason: 企业客户表明存在 B 端付费路径，但材料未披露定价、收入或 AI 功能是否单独收费。
+    evidence_ids:
+    - ev-f6b3b9bc052c61af
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明 AI 在课程制作或交付中的具体动作，也未提供学习效果或人工确认边界。
+    evidence_ids:
+    - ev-f6b3b9bc052c61af
+  next_validation: 收集 simpleclub 官方产品页或客户案例，核验 AI 具体处理哪些培训材料、交付什么结果以及人工确认环节。
+  market: ''
+  job: 企业培训负责人需要在员工入职、岗位变化或技能更新时，为分散员工准备并更新培训材料，完成学习交付和进度跟踪。
+  job_en: Corporate training leads need to prepare and update training materials for distributed employees
+    during onboarding, role changes, or skill updates, and deliver learning with progress tracking.
+  pain: 分散员工的培训材料需要持续维护，人工制作和更新耗时，且难以确认学习是否覆盖到每个岗位。
+  pain_en: Training materials for distributed employees require continuous maintenance; manual creation
+    and updates are time-consuming, and coverage by role is hard to confirm.
+  current_alternative: 企业通常由培训团队手工制作课件、采购通用课程或使用学习管理系统组织培训。
+  current_alternative_en: Companies typically have training teams manually build courseware, buy generic
+    courses, or use learning management systems to organize training.
+  usage_reason: 推断：若 simpleclub 能把岗位材料转化为可交付课程并集中跟踪进度，培训负责人可减少逐份制作和人工催学，因此在多岗位、分散员工的企业中会选择它；材料未披露 AI 具体动作。
+  usage_reason_en: 'Inference: if simpleclub turns role materials into deliverable courses and centralizes
+    progress tracking, training leads can reduce one-off content production and manual follow-up, so multi-role
+    companies with distributed staff would choose it; the material does not disclose the specific AI action.'

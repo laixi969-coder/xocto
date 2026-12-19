@@ -25,7 +25,7 @@ summary: 'Unlike previous methods of building products from simple MVPs to big a
   Xu , with the perfect illustration of working with coding agents Tags: coding-agents , llms , ai , generative-ai'
 first_seen: '2026-12-19T01:18:33Z'
 last_seen: '2026-12-19T01:18:33Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

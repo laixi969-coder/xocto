@@ -1,11 +1,12 @@
 ---
 slug: wolters-kluwer-completes-acquisition-of-legal-ai-startup-zen
-name: Wolters Kluwer Completes Acquisition of Legal AI Startup Zeno
+name: Wolters Kluwer
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: Wolters Kluwer 完成收购法律 AI 初创公司 Zeno，属于法律信息服务商的并购事件，不是独立产品发布。
 inspiration: ''
-summary_en: ''
+summary_en: Wolters Kluwer completed its acquisition of legal AI startup Zeno, a legal information services
+  acquisition rather than an independent product launch.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -21,7 +22,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMkFILWhhMlZp
 summary: Wolters Kluwer Completes Acquisition of Legal AI Startup Zeno Unite.AI
 first_seen: '2026-12-19T01:18:40Z'
 last_seen: '2026-12-19T01:18:40Z'
-status: pending_filter
+status: market_context
 sources:
 - newssearch
 sightings:
@@ -32,7 +33,7 @@ sightings:
   kind: news
 ---
 
-# Wolters Kluwer Completes Acquisition of Legal AI Startup Zeno
+# Wolters Kluwer
 
 Wolters Kluwer Completes Acquisition of Legal AI Startup Zeno Unite.AI
 

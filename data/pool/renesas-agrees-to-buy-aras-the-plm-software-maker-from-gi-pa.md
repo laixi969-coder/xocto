@@ -1,6 +1,6 @@
 ---
 slug: renesas-agrees-to-buy-aras-the-plm-software-maker-from-gi-pa
-name: Renesas agrees to buy Aras, the PLM software maker, from GI Partners
+name: Aras
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMimgFBVV95cUxNSTBwZjUwbnBu
 summary: Renesas agrees to buy Aras, the PLM software maker, from GI Partners Startup Fortune
 first_seen: '2026-12-19T01:18:40Z'
 last_seen: '2026-12-19T01:18:40Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# Renesas agrees to buy Aras, the PLM software maker, from GI Partners
+# Aras
 
 Renesas agrees to buy Aras, the PLM software maker, from GI Partners Startup Fortune
 

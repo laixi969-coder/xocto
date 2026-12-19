@@ -1,0 +1,43 @@
+- id: req-initial-host-check-liquid-2026-12-19
+  project_slug: host-check-liquid
+  level: initial
+  reviewed_at: '2026-12-19T01:18:08Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决短租房客付款前核对房东头像是否盗用的需求，痛点是假房东诈骗和肉眼难辨，旧替代明确。
+    evidence_ids:
+    - ev-c9a333f1b3378e5f
+  - gate: consensus
+    status: insufficient
+    reason: 仓库有49个星标和47个分叉，但无用户评价或客户案例，无法判断房客是否实际使用该检查。
+    evidence_ids:
+    - ev-c9a333f1b3378e5f
+  - gate: model
+    status: insufficient
+    reason: 未披露定价或付费路径，买方可能是短租平台、房东社群或房客本人，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-c9a333f1b3378e5f
+  - gate: truth
+    status: insufficient
+    reason: 未说明检测准确率、误报处理和人脸数据隐私边界，承诺能否确定性交付无法核对。
+    evidence_ids:
+    - ev-c9a333f1b3378e5f
+  next_validation: 收集该仓库的 README 与 issue 讨论，确认检测准确率、误报处理及人脸数据隐私说明。
+  market: ''
+  job: 度假短租房客在平台外直接向房东付款前，需要核对对方头像是否盗用他人照片，以判断是否遭遇假房东。
+  job_en: Holiday-rental guests about to pay a host outside the platform need to check whether the host's
+    profile photo is stolen, to judge whether they face a fake host.
+  pain: 假房东盗用他人照片行骗，房客付款前只能凭肉眼判断头像真假，被骗后钱款难以追回。
+  pain_en: Fake hosts reuse other people's photos to defraud; before paying, guests can only judge the
+    photo by eye, and money is hard to recover once lost.
+  current_alternative: 肉眼比对头像、在社交平台搜索照片，或依赖短租平台内的身份验证。
+  current_alternative_en: Eyeballing the photo, searching it on social platforms, or relying on in-platform
+    identity verification.
+  usage_reason: 推断：若它能在付款前用一次人脸搜索和深度伪造检测给出头像是否盗用的结果，房客就不必自己跨平台搜图，因此会在平台外私下付款的场景选择它；检测准确率与误报处理尚未披露。
+  usage_reason_en: 'Inference: if it gives a stolen-photo verdict before payment via one face search and
+    deepfake check, guests avoid searching images across platforms themselves, so they would choose it
+    when paying privately outside the platform; detection accuracy and false-positive handling are not
+    disclosed.'

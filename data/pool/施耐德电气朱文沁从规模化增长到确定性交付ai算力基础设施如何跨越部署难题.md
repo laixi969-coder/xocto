@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMibkFVX3lxTE1Kay1DWm1XbkxM
 summary: 施耐德电气朱文沁：从规模化增长到确定性交付，AI算力基础设施如何跨越部署难题？ 中华网
 first_seen: '2026-12-19T01:18:40Z'
 last_seen: '2026-12-19T01:18:40Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

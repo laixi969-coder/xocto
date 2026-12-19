@@ -1,11 +1,12 @@
 ---
 slug: 刚刚minimax发布金融ai终极考卷40位专家联手共创
-name: 刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创
+name: MiniMax
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: MiniMax发布金融AI评测集属于模型评测基准变化，不是独立AI应用产品，因此作为市场背景记录。
 inspiration: ''
-summary_en: ''
+summary_en: MiniMax's release of a financial AI benchmark is a model-evaluation change rather than a standalone
+  AI application, so it is recorded as market context.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -21,7 +22,7 @@ canonical_url: https://qbitai.com/2026/12/517972.html
 summary: 大Bench理论是对的
 first_seen: '2026-12-19T01:18:33Z'
 last_seen: '2026-12-19T01:18:33Z'
-status: pending_filter
+status: market_context
 sources:
 - marketfeeds
 sightings:
@@ -32,7 +33,7 @@ sightings:
   kind: news
 ---
 
-# 刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创
+# MiniMax
 
 大Bench理论是对的
 

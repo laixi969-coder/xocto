@@ -1,0 +1,44 @@
+- id: req-initial-青小毅智能体领衔-首届青海省高原医学科技创新会议举行-2026-12-19
+  project_slug: 青小毅智能体领衔-首届青海省高原医学科技创新会议举行
+  level: initial
+  reviewed_at: '2026-12-19T01:18:40Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决高原地区基层医疗中症状处理与健康咨询的需求，痛点是医疗资源有限、缺少便捷参考与分诊支持；该判断基于场景结构推理。
+    evidence_ids:
+    - ev-266240ef7b4d468f
+  - gate: consensus
+    status: insufficient
+    reason: 材料只有一次会议报道，没有用户反馈、客户案例或采用规模，无法判断基层医务人员是否已形成使用共识。
+    evidence_ids:
+    - ev-266240ef7b4d468f
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与收费方式；推断买方可能为地方卫生机构或政府，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-266240ef7b4d468f
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明智能体具体执行哪些动作、交付何种建议以及人工确认边界，医疗场景下的确定性交付尚无法核对。
+    evidence_ids:
+    - ev-266240ef7b4d468f
+  next_validation: 收集青小毅智能体的官方介绍或会议发布材料，核对其具体功能、使用方与人工复核机制。
+  market: ''
+  job: 高原地区基层医务人员在接诊或健康咨询时，需要处理患者症状与高原相关健康问题并给出就医或健康建议。
+  job_en: Primary healthcare staff in plateau regions handling consultations or health inquiries need
+    to process patient symptoms and plateau-related health issues and give care or health advice.
+  pain: 高原地区医疗资源相对有限，基层人员面对高原相关健康问题时缺少便捷的参考与分诊支持；这是从场景结构作出的推断，材料未提供用户抱怨。
+  pain_en: Medical resources in plateau regions are relatively limited, and primary staff lack convenient
+    reference and triage support for plateau-related health issues; this is an inference from the scenario
+    structure, as the material provides no user complaints.
+  current_alternative: 目前多由基层医务人员凭经验判断或转诊至上级医院，材料未说明具体替代工具。
+  current_alternative_en: Today primary healthcare staff largely rely on experience or refer patients
+    to higher-level hospitals; the material does not name specific alternative tools.
+  usage_reason: 推断：若智能体能直接读取患者症状描述并给出分诊或健康建议，基层人员可省去自行查阅资料和判断的步骤，因此在接诊量大或经验不足时会选择它；实际动作与交付尚未核验。
+  usage_reason_en: 'Inference: if the agent can directly read symptom descriptions and give triage or
+    health advice, primary staff can skip looking up references and judging on their own, so they would
+    choose it when caseloads are high or experience is limited; actual actions and deliverables are not
+    yet verified.'

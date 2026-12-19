@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiY0FVX3lxTE9xdDROUjhzenVi
 summary: 欢瑞世纪：上半年AI短剧业务营收占整体营收比例不足1% 东方财富
 first_seen: '2026-09-04T11:58:09Z'
 last_seen: '2026-09-05T00:07:08Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

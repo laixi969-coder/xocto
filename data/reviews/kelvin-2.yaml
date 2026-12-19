@@ -1,0 +1,43 @@
+- id: req-initial-kelvin-2-2026-12-19
+  project_slug: kelvin-2
+  level: initial
+  reviewed_at: '2026-12-19T01:18:08Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决硬件工程师在 KiCad 工程中让 AI 代理读取和修改设计数据的需求，痛点在于工程格式封闭、信息需手工搬运；交付能否确定仍待核验。
+    evidence_ids:
+    - ev-8fc4ebf67213dcd2
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星标与分叉数，属于关注度信号，缺少用户反馈或客户案例说明谁在什么场景下使用。
+    evidence_ids:
+    - ev-8fc4ebf67213dcd2
+  - gate: model
+    status: insufficient
+    reason: 开源免费，未披露付费路径或商业主体；可能的买方是硬件团队或 EDA 厂商，这是推断而非已验证事实。
+    evidence_ids:
+    - ev-8fc4ebf67213dcd2
+  - gate: truth
+    status: insufficient
+    reason: 未说明 MCP 服务器能执行哪些具体动作、编辑结果是否可靠、人工确认边界在哪里，交付确定性无法核对。
+    evidence_ids:
+    - ev-8fc4ebf67213dcd2
+  next_validation: 收集 kelvin 仓库的 issue 与讨论，确认 MCP 服务器实际支持哪些编辑动作及用户反馈。
+  market: ''
+  job: 硬件工程师在修改或新建电路板设计时，打开并编辑 KiCad 10 工程文件，完成原理图与版图调整并保存回原格式；或让 AI 代理通过 MCP 服务器读取工程数据做检查与修改。
+  job_en: Hardware engineers open and edit KiCad 10 project files to revise schematics and layouts and
+    save back in the original format, or let an AI agent read the project data via the MCP server for
+    review and modification.
+  pain: 电路板设计文件格式封闭、工具链重，AI 代理难以直接读取工程数据；工程师在检查与改版时要在多个工具间手工搬运信息。
+  pain_en: Board design files use closed formats and heavy toolchains, so AI agents struggle to read project
+    data directly; engineers manually move information between tools during review and revision.
+  current_alternative: 继续使用 KiCad 等现有 EDA 软件手工编辑，AI 辅助多停留在对话窗口里，需要人工复制粘贴设计信息。
+  current_alternative_en: Continuing to edit manually in existing EDA software such as KiCad, with AI
+    help confined to chat windows and design information copied by hand.
+  usage_reason: 推断：kelvin 直接读写 KiCad 10 工程并通过 MCP 把工程数据交给代理，省去工程师手工导出、复制设计信息再回填的步骤，因此需要 AI 参与改版的硬件工程师会尝试它。
+  usage_reason_en: 'Inference: kelvin reads and writes KiCad 10 projects directly and hands project data
+    to agents via MCP, removing the manual export, copy and re-entry steps, so hardware engineers who
+    want AI in revision work would try it.'

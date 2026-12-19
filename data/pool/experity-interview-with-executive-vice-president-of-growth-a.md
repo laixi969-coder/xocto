@@ -23,7 +23,7 @@ summary: 'Experity: Interview With Executive Vice President Of Growth And Partne
   AI-Powered Urgent Care And On-Demand Healthcare Pulse 2.0'
 first_seen: '2026-12-19T01:18:40Z'
 last_seen: '2026-12-19T01:18:40Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -1,0 +1,42 @@
+- id: req-initial-suzu-transcribe-2026-12-19
+  project_slug: suzu-transcribe
+  level: initial
+  reviewed_at: '2026-12-19T01:18:04Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多乐器扒谱耗时且依赖专业听音的需求，旧做法是人工记谱或单旋律工具加手工补声部，结构上成立。
+    evidence_ids:
+    - ev-360c919e1b7a43d0
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品页一句说明，没有用户评价、案例或采用数据，无法判断教师与编曲者是否已形成使用共识。
+    evidence_ids:
+    - ev-360c919e1b7a43d0
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与付费方式，买方可能是音乐教师、学校或编曲工作室，但收费路径尚无公开证据。
+    evidence_ids:
+    - ev-360c919e1b7a43d0
+  - gate: truth
+    status: insufficient
+    reason: 未说明谱面准确度、支持乐器范围与人工校对边界，交付能否确定发生尚不可核对。
+    evidence_ids:
+    - ev-360c919e1b7a43d0
+  next_validation: 收集 Suzu Transcribe 官方定价页或客户案例，确认按曲收费方式与多乐器谱面的准确度说明。
+  market: ''
+  job: 音乐教师或编曲者拿到一首录音歌曲，需要为各乐器整理出可读的乐谱，用于教学、排练或改编。
+  job_en: A music teacher or arranger has a recorded song and needs readable sheet music for each instrument
+    for teaching, rehearsal, or arrangement.
+  pain: 多乐器扒谱需要逐轨听辨、记谱和校对，耗时且依赖专业听音能力，非专业者难以完成。
+  pain_en: Multi-instrument transcription requires listening track by track, notating, and proofreading;
+    it is time-consuming and depends on trained ears, so non-specialists struggle.
+  current_alternative: 人工扒谱、请编曲者代写，或用单旋律转谱工具再手工补其他声部。
+  current_alternative_en: Manual transcription, hiring an arranger, or using single-melody transcription
+    tools and hand-adding the other parts.
+  usage_reason: 推断：相较人工逐轨扒谱，它把音频直接转成分乐器谱面，省去从零记谱这一步，教师和编曲者可在初稿上校对，因此会在需要快速拿到多声部谱面时选择它。
+  usage_reason_en: 'Inference: compared with manual track-by-track transcription, it converts audio directly
+    into per-instrument scores, removing the from-scratch notation step so teachers and arrangers can
+    proofread a draft; that is why they would choose it when they need multi-part scores quickly.'

@@ -1,0 +1,42 @@
+- id: req-initial-laravel-creator-guard-2026-12-19
+  project_slug: laravel-creator-guard
+  level: initial
+  reviewed_at: '2026-12-19T01:18:08Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决创作者照片被冒用后查找来源和整理举报证据的需求，痛点具体，旧流程是人工搜索与截图。
+    evidence_ids:
+    - ev-3a7f9ac875a8f202
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库关注度，没有创作者使用反馈、举报成功率或持续采用证据。
+    evidence_ids:
+    - ev-3a7f9ac875a8f202
+  - gate: model
+    status: insufficient
+    reason: 开源包本身未披露定价或付费路径；可能由创作者、平台或检测服务商付费，但这是推断。
+    evidence_ids:
+    - ev-3a7f9ac875a8f202
+  - gate: truth
+    status: insufficient
+    reason: 检索覆盖、检测准确性和举报交付未公开，无法确认承诺能否稳定兑现。
+    evidence_ids:
+    - ev-3a7f9ac875a8f202
+  next_validation: 收集该仓库的 README、issue 或演示页面，核验人脸搜索覆盖范围、检测准确性和举报输出。
+  market: ''
+  job: 创作者在发现照片被复制到假账号后，需要查找照片出现位置并整理证据，向平台举报。
+  job_en: After finding photos copied to fake accounts, creators need to locate appearances and organize
+    evidence for platform reports.
+  pain: 人工逐平台搜索和截图比对耗时，且难以判断图片是否经过深度伪造处理。
+  pain_en: Manual cross-platform searching and screenshot comparison is slow, and deepfake manipulation
+    is hard to judge.
+  current_alternative: 创作者通常手动搜索、截图并逐一向平台举报，或依赖平台自带的反冒用流程。
+  current_alternative_en: Creators typically search manually, take screenshots, and report platform by
+    platform, or rely on platform anti-impersonation flows.
+  usage_reason: 推断：该包把照片检索和深度伪造检测嵌入举报页面，减少逐平台搜索与人工比对步骤；但检索覆盖和误报率未公开，尚不能确认其优于手动流程。
+  usage_reason_en: 'Inference: the package embeds photo search and deepfake detection into a reporting
+    page, reducing manual cross-platform searching and comparison; coverage and false-positive rates are
+    undisclosed, so superiority over manual work is unconfirmed.'

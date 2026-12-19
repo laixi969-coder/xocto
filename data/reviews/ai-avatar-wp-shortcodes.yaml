@@ -1,0 +1,44 @@
+- id: req-initial-ai-avatar-wp-shortcodes-2026-12-19
+  project_slug: ai-avatar-wp-shortcodes
+  level: initial
+  reviewed_at: '2026-12-19T01:18:08Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 WordPress 社区站长判断用户头像是否为 AI 生成人脸的需求，虚假账号带来的诈骗与信任问题真实存在，检测结果可用于注册审核。
+    evidence_ids:
+    - ev-5f521a160711192e
+  - gate: consensus
+    status: insufficient
+    reason: 仓库有 47 星和 46 分叉，但缺少站长使用反馈、安装量或客户案例，无法判断是否真的接入社区审核流程。
+    evidence_ids:
+    - ev-5f521a160711192e
+  - gate: model
+    status: insufficient
+    reason: 检测能力来自第三方 FaceOnLive 服务，仓库未披露定价、调用额度或商业条款，付费路径与成本结构不明。
+    evidence_ids:
+    - ev-5f521a160711192e
+  - gate: truth
+    status: insufficient
+    reason: 未披露检测准确率、误判处理方式或人工复核边界，承诺能否确定性交付尚无法核对。
+    evidence_ids:
+    - ev-5f521a160711192e
+  next_validation: 收集该仓库的 issue、讨论或 README 中关于检测准确率、误判案例与 FaceOnLive 接入方式的公开记录。
+  market: ''
+  job: 运营 WordPress 社区或论坛的站长在用户注册或发帖时，通过短代码嵌入的检测组件让版主或用户上传头像，判断是否为 AI 生成人脸，以决定是否放行或复核。
+  job_en: Site owners running WordPress communities or forums use the shortcode-embedded detection widget
+    at registration or posting so moderators or users can upload avatars and judge whether the face is
+    AI-generated, deciding whether to allow or review.
+  pain: 虚假账号用 AI 生成人脸混入社区，站长缺少现成的检测手段，靠人工审核成本高，放任则带来诈骗、刷帖和信任问题。
+  pain_en: Fake accounts with AI-generated faces infiltrate communities; site owners lack ready detection
+    tools, manual review is costly, and letting them through brings fraud, spam, and trust problems.
+  current_alternative: 站长目前主要靠人工查看头像、依赖 WordPress 插件市场中的通用反垃圾插件，或没有专门的头像真伪检查。
+  current_alternative_en: Site owners currently rely on manual avatar inspection, generic anti-spam plugins
+    from the WordPress plugin market, or have no dedicated avatar authenticity check.
+  usage_reason: 推断：相比人工查看头像或安装通用反垃圾插件，短代码把检测组件直接嵌入现有 WordPress 页面，站长无需自建检测服务即可在注册或发帖环节获得判断，因此已有用户体系的社区站长会在怀疑头像时选择它。
+  usage_reason_en: 'Inference: compared with manual avatar inspection or generic anti-spam plugins, the
+    shortcode embeds the detection widget directly into existing WordPress pages, so site owners get a
+    judgment at registration or posting without building their own detection service; owners of communities
+    with existing user bases would choose it when avatars look suspicious.'

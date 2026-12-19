@@ -1,0 +1,40 @@
+- id: req-initial-sprocket-2026-12-19
+  project_slug: sprocket
+  level: initial
+  reviewed_at: '2026-12-19T01:18:04Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 仅知是构建硬件产品的 AI 代理，无法说清解决哪一步具体任务与痛点。
+    evidence_ids:
+    - ev-0284fd5eac137bd3
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：价值不成立，且无采用或评价证据。
+    evidence_ids:
+    - ev-0284fd5eac137bd3
+  - gate: model
+    status: insufficient
+    reason: 未进入：价值不成立，定价与付费方式未披露。
+    evidence_ids:
+    - ev-0284fd5eac137bd3
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值不成立，交付内容与人工边界未知。
+    evidence_ids:
+    - ev-0284fd5eac137bd3
+  next_validation: 收集 Sprocket 官方产品页或演示，确认它接收的硬件材料、执行的具体动作及交付结果。
+  market: ''
+  job: 硬件团队在产品开发阶段，用 Sprocket 处理设计或规格材料，推进硬件产品构建。
+  job_en: Hardware teams use Sprocket during product development to process design or specification materials
+    and advance hardware product construction.
+  pain: 公开材料未说明硬件开发中具体哪一步耗时或出错，痛点无法确认。
+  pain_en: Public materials do not identify which hardware development step is slow or error-prone, so
+    the pain point cannot be confirmed.
+  current_alternative: 公开材料未说明现有替代方式。
+  current_alternative_en: Public materials do not describe current alternatives.
+  usage_reason: 公开材料仅称其为构建硬件产品的 AI 代理，无法判断它相较旧做法减少了哪一步负担，使用理由尚不成立。
+  usage_reason_en: Public materials only call it an AI agent for building hardware products, so it is
+    unclear which step it reduces versus current practice; the usage reason is not yet established.

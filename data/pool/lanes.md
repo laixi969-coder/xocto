@@ -3,26 +3,27 @@ slug: lanes
 name: lanes
 builder: s-xyz
 category: AI + 开发
-summary_zh: 面向开发者的 agent 数据与上下文管理工具，宣称可为每个 agent 配置数据、访问权限和上下文，但具体工作节点、输入输出和交付物未在公开资料中说明，实际使用流程仍待核验。
-inspiration: 趋势是 agent 从单点工具走向需要统一治理的协作网络，切入点是帮助团队管理多个 agent 的数据权限与上下文，可考虑按团队席位或数据量收费。
-summary_en: A developer-facing tool for managing agent data, access, and context, claiming to give every
-  agent the right setup, but specific workflows, inputs, outputs, and deliverables are not detailed in
-  public materials; actual usage flow remains to be verified.
-inspiration_en: The trend is agents evolving from point tools to collaborative networks requiring unified
-  governance. An entry point is helping teams manage data permissions and context across multiple agents,
-  potentially charging per team seat or data volume.
+summary_zh: lanes 面向同时运行多个编码代理的开发团队：团队在并行推进任务时，把数据、访问权限和上下文交给各个代理，由代理执行编码工作，用户最终拿到代码改动并需自行核对。候选材料只有一句产品定位和一条更新日志，具体输入、权限控制方式与交付流程仍待核验。
+inspiration: 趋势是编码代理从单个助手变成需要统一配置数据与权限的“代理舰队”，管理成本正从写代码转向给代理配上下文和审改动。切入可从需要合规审计的中小软件团队入手，卖代理权限与改动的可核对记录，而非再做一个编码代理。
+summary_en: 'lanes targets development teams running several coding agents at once: while tasks proceed
+  in parallel, the team hands data, access, and context to each agent, the agents do the coding work,
+  and users receive code changes they must review themselves. The candidate material offers only a one-line
+  positioning and a changelog, so the concrete inputs, permission controls, and delivery flow remain unverified.'
+inspiration_en: The trend is coding agents shifting from a single assistant to an agent fleet that needs
+  unified data and permission configuration, moving the cost from writing code to supplying context and
+  reviewing changes. A possible entry is small software teams needing compliance audits, selling verifiable
+  records of agent permissions and changes rather than another coding agent.
 priority_review: false
 project_type: new_application
 industries:
 - 软件开发
 industries_en:
-- Software Development
+- software development
 jobs:
-- 开发者
-- AI 工程师
+- 开发团队在并行运行多个编码代理时，需要为每个代理配置数据访问与上下文，并核对它们产出的代码改动
 jobs_en:
-- Developers
-- AI Engineers
+- Development teams running multiple coding agents in parallel need to configure each agent's data access
+  and context and review the code changes they produce
 regions: []
 regions_en: []
 open_source: false
@@ -31,7 +32,7 @@ canonical_url: https://lanes.sh/showcase/agentic-fleet
 summary: Give every agent the right data, access and context to get work done
 first_seen: '2026-09-04T14:43:47Z'
 last_seen: '2026-09-10T05:13:24Z'
-status: pending_filter
+status: watching
 sources:
 - hackernews
 sightings:

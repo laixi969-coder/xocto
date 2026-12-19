@@ -1,11 +1,13 @@
 ---
 slug: amazon-connect-为聊天服务新增-ai-智能体追踪
-name: Amazon Connect 为聊天服务新增 AI 智能体追踪
+name: Amazon Connect
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: Amazon Connect 为其聊天服务新增 AI 智能体追踪，属于既有客服平台的功能更新，而非独立新产品；材料未说明追踪的具体对象与交付方式。
 inspiration: ''
-summary_en: ''
+summary_en: Amazon Connect added AI agent tracking to its chat service, a feature update to an existing
+  customer-service platform rather than a standalone product; the material does not specify what is tracked
+  or how it is delivered.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -21,7 +23,7 @@ canonical_url: https://news.google.com/rss/articles/CBMigwFBVV95cUxOT21YMGxpd25L
 summary: Amazon Connect 为聊天服务新增 AI 智能体追踪 remio
 first_seen: '2026-12-19T01:18:40Z'
 last_seen: '2026-12-19T01:18:40Z'
-status: pending_filter
+status: market_context
 sources:
 - newssearch
 sightings:
@@ -32,7 +34,7 @@ sightings:
   kind: news
 ---
 
-# Amazon Connect 为聊天服务新增 AI 智能体追踪
+# Amazon Connect
 
 Amazon Connect 为聊天服务新增 AI 智能体追踪 remio
 

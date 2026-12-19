@@ -22,7 +22,7 @@ summary: Andreessen Horowitz's star AI investor Martin Casado says of all the th
   AI (and he has his list), cybersecurity doesn't scare him.
 first_seen: '2026-12-19T01:18:33Z'
 last_seen: '2026-12-19T01:18:33Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

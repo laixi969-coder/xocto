@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiakFVX3lxTFAwR3RqZFF5NnpN
 summary: 技嘉以"AGENTIC IN ACTION"为主题参加 CES 2027 至顶网
 first_seen: '2026-12-19T01:18:40Z'
 last_seen: '2026-12-19T01:18:40Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

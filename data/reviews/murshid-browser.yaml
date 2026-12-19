@@ -1,0 +1,42 @@
+- id: req-initial-murshid-browser-2026-12-19
+  project_slug: murshid-browser
+  level: initial
+  reviewed_at: '2026-12-19T01:18:04Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决浏览器用户在多标签页中找回和整理网页信息的需求，痛点来自手动切换与复制；具体交付仍待核验。
+    evidence_ids:
+    - ev-0a6da591c0efbb3a
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品页描述，没有用户反馈、采用规模或重复使用证据，无法判断用户是否形成稳定习惯。
+    evidence_ids:
+    - ev-0a6da591c0efbb3a
+  - gate: model
+    status: insufficient
+    reason: 开源浏览器可能通过订阅或企业部署收费，但公开材料未给出定价、付费方或交付边界，属于判断而非已验证事实。
+    evidence_ids:
+    - ev-0a6da591c0efbb3a
+  - gate: truth
+    status: insufficient
+    reason: 未说明 WebBrain 的数据来源、隐私边界、结果可核对性和人工确认方式，交付确定性尚不明确。
+    evidence_ids:
+    - ev-0a6da591c0efbb3a
+  next_validation: 收集 Murshid 官方文档或仓库说明，核验 WebBrain 的输入范围、输出形式、隐私边界与定价。
+  market: ''
+  job: 浏览器用户在新建标签页时，需要从已打开的多个网页中找回信息或整理资料，并得到可继续使用的检索结果。
+  job_en: Browser users opening a new tab need to retrieve information or organize material across many
+    open pages and get a usable result.
+  pain: 网页分散在多个标签页，用户常靠手动切换、复制和搜索来拼凑信息，重复回看成本高。
+  pain_en: Pages are scattered across tabs, so users manually switch, copy and search to piece information
+    together, making repeated review costly.
+  current_alternative: 手动切换标签页、浏览器历史记录、书签或把内容复制到笔记与聊天工具中。
+  current_alternative_en: Manually switching tabs, browser history, bookmarks, or copying content into
+    notes and chat tools.
+  usage_reason: 推断：若 WebBrain 能直接读取当前浏览上下文并在新建标签页返回可核对的检索结果，用户可少做一次跨标签复制与搜索；是否真正减少步骤取决于其输入范围和结果质量。
+  usage_reason_en: 'Inference: if WebBrain reads the current browsing context and returns verifiable results
+    from the new tab, users can avoid one round of cross-tab copying and searching; the actual reduction
+    depends on input scope and result quality.'

@@ -1,0 +1,49 @@
+- id: req-initial-ai-iam-2026-12-19
+  project_slug: ai-iam
+  level: initial
+  reviewed_at: '2026-12-19T01:18:08Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决企业让 AI 代理访问内部系统时的身份与权限治理需求，代理持有过宽密钥带来的越权与审计问题真实存在，令牌交换和网关控制可直接收敛权限。
+    evidence_ids:
+    - ev-dd49d4b88ed529bf
+    - ev-a4783c904ac3b990
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星数从 451 增至 754，有 13 个开放 issue，说明有开发者关注，但缺少企业采用、部署案例或用户反馈，无法判断是否进入生产环境。
+    evidence_ids:
+    - ev-dd49d4b88ed529bf
+    - ev-a4783c904ac3b990
+  - gate: model
+    status: insufficient
+    reason: 仓库未披露商业版本、定价或企业支持条款，付费路径可能是企业部署或网关接入，但这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-dd49d4b88ed529bf
+    - ev-a4783c904ac3b990
+  - gate: truth
+    status: insufficient
+    reason: 未披露生产部署案例、安全审计或与 APISIX、MCP 网关的兼容性验证，承诺能否确定性交付尚无法核对。
+    evidence_ids:
+    - ev-dd49d4b88ed529bf
+    - ev-a4783c904ac3b990
+  next_validation: 收集该仓库的 issue、讨论或文档中关于生产部署案例、APISIX 与 MCP 网关兼容性及企业支持方式的公开记录。
+  market: ''
+  job: 企业安全或平台团队在让 AI 代理调用内部系统时，为代理签发和交换令牌、配置角色权限，并通过网关控制其可访问的接口与数据。
+  job_en: Enterprise security or platform teams letting AI agents call internal systems issue and exchange
+    tokens and configure role permissions for agents, controlling accessible APIs and data through gateways.
+  pain: AI 代理需要访问企业系统，但若直接持有过宽密钥或复用人类账号，权限难以收敛、调用难以审计，带来数据泄露和越权风险。
+  pain_en: AI agents need access to enterprise systems, but if they hold overly broad keys or reuse human
+    accounts, permissions are hard to narrow and calls hard to audit, creating data-leak and privilege-escalation
+    risks.
+  current_alternative: 企业目前多靠现有 IAM 系统手工为代理建账号、发放长期密钥，或在网关层临时配置访问规则，缺少面向代理的令牌交换与权限治理。
+  current_alternative_en: Enterprises currently rely on existing IAM systems to manually create agent
+    accounts and issue long-lived keys, or configure ad hoc gateway access rules, lacking agent-oriented
+    token exchange and permission governance.
+  usage_reason: 推断：相比手工为代理建账号和发放长期密钥，AI-IAM 通过令牌交换和角色权限把代理访问收敛到具体接口，并接入 APISIX 与 MCP 网关统一管理，减少密钥扩散和越权风险，因此已使用这些网关的企业平台团队会在代理接入内部系统时选择它。
+  usage_reason_en: 'Inference: compared with manually creating agent accounts and issuing long-lived keys,
+    AI-IAM narrows agent access to specific APIs through token exchange and role permissions and manages
+    it through APISIX and MCP gateways, reducing key sprawl and privilege-escalation risk; enterprise
+    platform teams already using these gateways would choose it when agents connect to internal systems.'

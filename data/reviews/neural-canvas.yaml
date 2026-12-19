@@ -1,0 +1,42 @@
+- id: req-initial-neural-canvas-2026-12-19
+  project_slug: neural-canvas
+  level: initial
+  reviewed_at: '2026-12-19T01:18:04Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决创作者在构思阶段反复改提示词、难以控制画面走向的问题；具体可调整元素和交付格式仍不清。
+    evidence_ids:
+    - ev-7d4bf57aa05fc930
+  - gate: consensus
+    status: insufficient
+    reason: 只有发布说明，没有用户反馈、作品案例或采用数据，无法判断创作者是否认可这种交互。
+    evidence_ids:
+    - ev-7d4bf57aa05fc930
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、买方或收费方式；可能向创作者收费，也可能按生成量计费，均属推断。
+    evidence_ids:
+    - ev-7d4bf57aa05fc930
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明连续调整能否保持角色、风格和构图一致，无法核验交付是否稳定。
+    evidence_ids:
+    - ev-7d4bf57aa05fc930
+  next_validation: 收集 Neural Canvas 官方演示或作品案例，核验多轮对话调整后的画面一致性及可导出结果。
+  market: ''
+  job: 插画师或内容创作者在构思画面时，需要通过对话探索并调整视觉方向，形成可继续制作的画面。
+  job_en: An illustrator or content creator developing a visual idea needs to explore and adjust visual
+    direction through conversation into an image suitable for further production.
+  pain: 反复改写提示词和逐张生成会打断构思，且难以控制下一张画面如何变化。
+  pain_en: Repeated prompt rewriting and one-by-one generation interrupt ideation and make it hard to
+    control how the next image changes.
+  current_alternative: 使用通用图像生成工具逐张写提示词，或在绘图软件中手工修改。
+  current_alternative_en: Using general image generators with repeated prompts, or editing manually in
+    drawing software.
+  usage_reason: 推断：若对话中的调整能直接改变下一幅画面，创作者可少做提示词重写和跨工具切换；但材料未证明连续调整的稳定性，选择理由仍取决于可核验的画面结果。
+  usage_reason_en: 'Inference: if conversational adjustments directly change the next image, creators
+    avoid prompt rewriting and tool switching. The materials do not prove stable continuity, so the choice
+    depends on verifiable visual outcomes.'

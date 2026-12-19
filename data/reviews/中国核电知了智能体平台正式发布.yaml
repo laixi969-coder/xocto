@@ -1,0 +1,41 @@
+- id: req-initial-中国核电知了智能体平台正式发布-2026-12-19
+  project_slug: 中国核电知了智能体平台正式发布
+  level: initial
+  reviewed_at: '2026-09-10T05:14:03Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它解决什么需求、什么痛点未在材料中说明，仅能推断核电文档检索与流程办理存在人工负担。
+    evidence_ids:
+    - ev-7538b63af3dabb3d
+  - gate: consensus
+    status: insufficient
+    reason: 仅有发布报道，未见使用部门、部署范围或采用数据，无法判断共识是否形成。
+    evidence_ids:
+    - ev-94911cc5887eb3b0
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、采购方式或付费方，无法判断商业模式。
+    evidence_ids:
+    - ev-82198122b5bfc163
+  - gate: truth
+    status: insufficient
+    reason: 未披露平台实际交付结果与人工边界，无法核验承诺能否确定性交付。
+    evidence_ids:
+    - ev-7538b63af3dabb3d
+  next_validation: 收集中国核电“知了”智能体平台的官方发布稿或部署文档，确认其覆盖的具体工作流、使用部门与交付结果。
+  market: ''
+  job: 核电企业员工在内部知识查询与流程办理场景中处理规程文档与工单，完成信息检索与任务流转。
+  job_en: Nuclear power enterprise staff handle procedure documents and work orders for internal knowledge
+    lookup and task routing.
+  pain: 公开材料未说明平台解决的具体痛点，仅能推断核电行业规程文档多、检索与流转依赖人工。
+  pain_en: Public materials do not state the specific pain point; it can only be inferred that nuclear
+    power has many procedure documents and that retrieval and routing rely on manual work.
+  current_alternative: 公开材料未披露原有替代方式，可能为人工查阅文档或内部系统，属推断。
+  current_alternative_en: Public materials do not disclose the prior alternative; it may be manual document
+    lookup or internal systems, which is an inference.
+  usage_reason: 材料未提供用户选择该平台的具体理由，无法说明相较旧做法减少了哪一步负担。
+  usage_reason_en: The materials give no specific reason users would choose the platform, so it is unclear
+    which step burden it reduces versus the old approach.

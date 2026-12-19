@@ -715,3 +715,52 @@
     finding an app and tapping through if it turns spoken requests into concrete cross-app actions with
     a result; developers save the cost of building their own voice model. This depends on the actual action
     scope, which public materials have not verified.'
+- id: req-initial-muse-by-meta-2026-12-19
+  project_slug: muse-by-meta
+  level: initial
+  reviewed_at: '2026-12-19T01:18:40Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决企业员工检索内部资料、汇总文档并起草材料的需求，痛点是资料分散、手工整理耗时；基于任务结构推理成立，具体交付仍待核验。
+    evidence_ids:
+    - ev-cfb318931cf03d85
+    - ev-452b844c5e9157f7
+  - gate: consensus
+    status: insufficient
+    reason: 多家媒体报道Meta计划2027年上半年推出企业版，说明厂商在推动商业化，但尚无企业客户采用或员工使用反馈。
+    evidence_ids:
+    - ev-cfb318931cf03d85
+    - ev-f169c849423b1493
+    - ev-3cc2a95cda281875
+  - gate: model
+    status: insufficient
+    reason: 报道只提到企业版计划与加快商业化，未披露定价、计费方式或买方采购路径，付费模式无法核验。
+    evidence_ids:
+    - ev-f169c849423b1493
+    - ev-a936669974981a8b
+  - gate: truth
+    status: insufficient
+    reason: 企业版尚未发布，接入哪些系统、输出是否可核对、人工确认边界均未说明，交付确定性无法判断。
+    evidence_ids:
+    - ev-452b844c5e9157f7
+    - ev-87d7e1307fd9e359
+  next_validation: Meta官方博客或企业版产品页，披露Muse企业版的接入系统、交付形式与定价。
+  market: ''
+  job: 企业员工在需要检索内部资料、汇总文档或起草材料时，把散落在多个系统中的文件交给助手，要求产出可直接使用的摘要或草稿。
+  job_en: When enterprise staff need to retrieve internal material, summarize documents or draft content,
+    they hand files scattered across systems to the assistant and expect a usable summary or draft.
+  pain: 内部资料分散在邮件、文档库和业务系统中，员工要逐个打开、复制、比对再手工整理，耗时且容易遗漏；这是基于通用助手任务结构的工作流推理。
+  pain_en: Internal material is scattered across email, document repositories and business systems, so
+    staff open, copy, compare and manually organize it one by one, which is slow and error-prone; this
+    is workflow reasoning based on the general structure of assistant tasks.
+  current_alternative: 员工目前用通用聊天助手粘贴片段、用企业搜索或人工翻找文档，再自行汇总成稿。
+  current_alternative_en: Staff currently paste snippets into general chat assistants, use enterprise
+    search or manually search documents, then compile the draft themselves.
+  usage_reason: 推断：相较手动翻找与粘贴，助手若能直接读取企业文档并产出摘要或草稿，可省去逐份打开与整理的一步，因此需要频繁处理内部资料的企业团队会在检索与起草场景选择它；实际接入范围与交付质量尚未公开。
+  usage_reason_en: 'Inference: compared with manual searching and pasting, an assistant that reads enterprise
+    documents directly and produces a summary or draft removes the step of opening and organizing each
+    file, so enterprise teams handling internal material frequently would choose it for retrieval and
+    drafting; actual integration scope and delivery quality are not yet public.'

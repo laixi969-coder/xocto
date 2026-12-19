@@ -1,6 +1,6 @@
 ---
 slug: metametaus2027ai扩张蓝图曝光拟上半年推企业版muse拓whatsapp商业服务-全球市场-财经
-name: Meta(META.US)2027AI扩张蓝图曝光：拟上半年推企业版Muse，拓WhatsApp商业服务_全球市场_财经
+name: Meta
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE1wR3o1WkFTeXJC
 summary: Meta(META.US)2027AI扩张蓝图曝光：拟上半年推企业版Muse，拓WhatsApp商业服务_全球市场_财经 证券之星
 first_seen: '2026-12-19T01:18:40Z'
 last_seen: '2026-12-19T01:18:40Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# Meta(META.US)2027AI扩张蓝图曝光：拟上半年推企业版Muse，拓WhatsApp商业服务_全球市场_财经
+# Meta
 
 Meta(META.US)2027AI扩张蓝图曝光：拟上半年推企业版Muse，拓WhatsApp商业服务_全球市场_财经 证券之星
 

@@ -32,7 +32,7 @@ summary: 'When Jason Duboe first pitched Mike Gamson on starting a venture firm 
   in August announced a $200 million second fund . By the time'
 first_seen: '2026-12-19T01:18:33Z'
 last_seen: '2026-12-19T01:18:33Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

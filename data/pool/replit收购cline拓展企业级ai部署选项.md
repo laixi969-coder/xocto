@@ -1,6 +1,6 @@
 ---
 slug: replit收购cline拓展企业级ai部署选项
-name: Replit收购Cline，拓展企业级AI部署选项
+name: Replit
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMilwFBVV95cUxPM0RHN01IcGsw
 summary: Replit收购Cline，拓展企业级AI部署选项 Unite.AI
 first_seen: '2026-12-19T01:18:40Z'
 last_seen: '2026-12-19T01:18:40Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# Replit收购Cline，拓展企业级AI部署选项
+# Replit
 
 Replit收购Cline，拓展企业级AI部署选项 Unite.AI
 

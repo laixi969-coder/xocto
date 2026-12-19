@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE5TOElOUi1LLTV1
 summary: Palantir(PLTR.US)迎来“逢低买入”时刻? 智能体引爆AI商业化浪潮，华尔街继续押注“AI应用神话” 证券之星
 first_seen: '2026-12-19T01:18:40Z'
 last_seen: '2026-12-19T01:18:40Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

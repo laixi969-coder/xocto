@@ -22,7 +22,7 @@ summary: Europe wants to scale AI deployment in factories. But is its certificat
   Newswav
 first_seen: '2026-12-19T01:18:40Z'
 last_seen: '2026-12-19T01:18:40Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

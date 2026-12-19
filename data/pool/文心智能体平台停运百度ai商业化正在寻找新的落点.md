@@ -1,6 +1,6 @@
 ---
 slug: 文心智能体平台停运百度ai商业化正在寻找新的落点
-name: 文心智能体平台停运，百度AI商业化正在寻找新的落点
+name: 文心智能体平台
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiUEFVX3lxTE5pLUxGMkZvcDd0
 summary: 文心智能体平台停运，百度AI商业化正在寻找新的落点 维科号
 first_seen: '2026-12-19T01:18:40Z'
 last_seen: '2026-12-19T01:18:40Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# 文心智能体平台停运，百度AI商业化正在寻找新的落点
+# 文心智能体平台
 
 文心智能体平台停运，百度AI商业化正在寻找新的落点 维科号
 

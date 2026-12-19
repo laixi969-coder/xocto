@@ -22,7 +22,7 @@ summary: Open-source LLM gateway and router. Use any model in Claude Code, Codex
   routed on Artificial Analysis benchmarks. Self-hosted, with observability, budgets and failover.
 first_seen: '2026-12-19T01:18:08Z'
 last_seen: '2026-12-19T01:18:08Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

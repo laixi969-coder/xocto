@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiQkFVX3lxTE84c1VMNGpsZS1x
 summary: RTS Labs - Applied AI Consulting yespress.io
 first_seen: '2026-12-19T01:18:40Z'
 last_seen: '2026-12-19T01:18:40Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

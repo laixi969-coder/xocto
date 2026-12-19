@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcHBxTGF6TFhS
 summary: 曝深圳某网赚游戏业务公司宣布全面转型AI：全员协商解除劳动关系，重新面试、择优聘用 Sohu
 first_seen: '2026-12-19T01:18:40Z'
 last_seen: '2026-12-19T01:18:40Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

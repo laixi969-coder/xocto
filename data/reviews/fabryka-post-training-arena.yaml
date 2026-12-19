@@ -1,0 +1,43 @@
+- id: req-initial-fabryka-post-training-arena-2026-12-19
+  project_slug: fabryka-post-training-arena
+  level: initial
+  reviewed_at: '2026-12-19T01:18:31Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助工程师比较后训练方法，但公开材料未说明评测基准、复现条件和交付结果，无法判断痛点强度。
+    evidence_ids:
+    - ev-090fd2cdaa51e867
+  - gate: consensus
+    status: insufficient
+    reason: 4 个点赞只说明少量关注，未提供提交量、复现记录或用户反馈，不能证明持续使用。
+    evidence_ids:
+    - ev-090fd2cdaa51e867
+  - gate: model
+    status: insufficient
+    reason: 公开材料未说明付费方、定价或商业路径；作为开源项目，可能的模式是赞助或企业评测服务，但这是推断。
+    evidence_ids:
+    - ev-090fd2cdaa51e867
+  - gate: truth
+    status: insufficient
+    reason: 未说明评测基准、提交规则、复现环境和结果核验方式，无法核对排行榜是否可靠。
+    evidence_ids:
+    - ev-090fd2cdaa51e867
+  next_validation: 收集 Fabryka Post-Training Arena 的仓库或页面文档，确认评测基准、提交规则、复现配方和结果核验方式。
+  market: ''
+  job: 模型训练工程师在比较后训练方法时，查看 SFT 与 RL 排行榜、复现配方和操作手册，以选择训练方案。
+  job_en: Model training engineers comparing post-training methods review SFT and RL leaderboards, reproducible
+    recipes, and a playbook to choose a training approach.
+  pain: 后训练方法的结果分散在论文和代码中，复现成本高；但公开材料只有一句定位，未说明评测标准、复现难度或用户抱怨。
+  pain_en: Post-training results are scattered across papers and code, and reproduction is costly; however,
+    public materials contain only a one-line positioning and no evaluation standards, reproduction difficulty,
+    or user complaints.
+  current_alternative: 工程师通常阅读论文、查看模型卡和开源代码，或自行搭建评测脚本比较方法。
+  current_alternative_en: Engineers typically read papers, review model cards and open-source code, or
+    build their own evaluation scripts to compare methods.
+  usage_reason: 推断：若排行榜提供统一评测和可复现配方，工程师可减少自行搭建评测与复现实验的步骤；公开材料未说明基准是否统一、配方是否可运行或结果是否可核对。
+  usage_reason_en: 'Inference: if the leaderboard provides unified evaluation and reproducible recipes,
+    engineers could reduce the steps of building evaluations and reproducing experiments; public materials
+    do not show whether benchmarks are unified, recipes run, or results verifiable.'

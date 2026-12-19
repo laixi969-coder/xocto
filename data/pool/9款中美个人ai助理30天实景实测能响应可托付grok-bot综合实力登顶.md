@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiU0FVX3lxTFBUV292Y2pfWHpo
 summary: 9款中美个人AI助理30天实景实测：能响应≠可托付，Grok Bot综合实力登顶 36Kr
 first_seen: '2026-12-19T01:18:40Z'
 last_seen: '2026-12-19T01:18:40Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

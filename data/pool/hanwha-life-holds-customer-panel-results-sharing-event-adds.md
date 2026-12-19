@@ -23,7 +23,7 @@ summary: Hanwha Life Holds Customer Panel Results-Sharing Event... Adds Illustra
   Criteria" to Product Descriptions in Response to Customer Feedback 아시아경제
 first_seen: '2026-12-19T01:18:40Z'
 last_seen: '2026-12-19T01:18:40Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

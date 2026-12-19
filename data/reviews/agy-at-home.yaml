@@ -1,0 +1,43 @@
+- id: req-initial-agy-at-home-2026-12-19
+  project_slug: agy-at-home
+  level: initial
+  reviewed_at: '2026-12-19T01:18:08Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者在终端调用网页端编码代理并隔离工具执行的需求，痛点具体，旧替代是手动复制或自建容器。
+    evidence_ids:
+    - ev-350350f93ffee95d
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星标与简介，缺少用户反馈或采用案例，无法判断开发者是否形成稳定使用。
+    evidence_ids:
+    - ev-350350f93ffee95d
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露付费路径，可能靠自托管服务或支持收费，属于推断而非已验证事实。
+    evidence_ids:
+    - ev-350350f93ffee95d
+  - gate: truth
+    status: insufficient
+    reason: 沙箱隔离与工具调用是否可靠、是否依赖 Gemini 网页端条款，公开材料未说明。
+    evidence_ids:
+    - ev-350350f93ffee95d
+  next_validation: 收集仓库 README 与 issue 中关于沙箱配置、支持任务范围和用户实际使用反馈的公开记录。
+  market: ''
+  job: 开发者在终端或编辑器里处理代码修改任务时，希望调用 Gemini 网页应用作为编码代理，同时让代理的工具调用在自己控制的沙箱中执行。
+  job_en: Developers modifying code in a terminal or editor want to use the Gemini web app as a coding
+    agent while keeping its tool calls inside a sandbox they control.
+  pain: 直接在本地或云端让代理执行命令存在越权与环境污染风险，而把网页应用接入终端工作流需要自行搭建协议桥接和沙箱，步骤繁琐。
+  pain_en: Letting an agent run commands locally or in the cloud risks overreach and environment contamination,
+    while wiring a web app into a terminal workflow requires building protocol bridging and sandboxing
+    by hand.
+  current_alternative: 开发者通常使用 IDE 内置编码助手、命令行代理，或手动复制粘贴 Gemini 网页输出，并自行配置容器隔离。
+  current_alternative_en: Developers typically use built-in IDE coding assistants, command-line agents,
+    or manually copy Gemini web output and configure container isolation themselves.
+  usage_reason: 推断：agy-at-home 把 Gemini 网页应用接入 ACP 客户端，并把工具调用统一路由到自建沙箱 MCP 服务器，省去开发者自行编写桥接与隔离配置的步骤，因此重视执行隔离的开发者会在需要复用网页端模型能力时选择它。
+  usage_reason_en: 'Inference: agy-at-home connects the Gemini web app to ACP clients and routes tool
+    calls through a self-hosted sandboxed MCP server, removing the need to write bridging and isolation
+    setup, so developers who value execution isolation would choose it when reusing web-side model access.'

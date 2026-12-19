@@ -1,0 +1,44 @@
+- id: req-initial-gesit-2026-12-19
+  project_slug: gesit
+  level: initial
+  reviewed_at: '2026-12-19T01:18:04Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图为 AI 应用和无障碍场景提供感知与操作能力，但材料未说明具体任务、旧流程痛点或替代行为，价值结构尚不完整。
+    evidence_ids:
+    - ev-df92286f6296eca1
+  - gate: consensus
+    status: insufficient
+    reason: 未提供用户反馈、采用规模或持续使用证据，无法判断开发者或无障碍用户是否形成稳定使用。
+    evidence_ids:
+    - ev-df92286f6296eca1
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、付费路径或买方，无法判断收入来自应用开发者、无障碍机构还是企业采购。
+    evidence_ids:
+    - ev-df92286f6296eca1
+  - gate: truth
+    status: insufficient
+    reason: 未说明支持平台、权限边界、隐私处理和人工确认机制，无法核验操作执行是否安全确定。
+    evidence_ids:
+    - ev-df92286f6296eca1
+  next_validation: 收集 Gesit 官方文档或演示，核验其手、眼、耳能力的具体接口、支持平台、权限边界和交付形式。
+  market: ''
+  job: AI 应用开发者或无障碍用户需要让应用感知屏幕、听取声音并执行操作时，接入 Gesit 的手、眼、耳能力以完成交互任务。
+  job_en: AI app developers or accessibility users need an app to perceive the screen, hear audio, and
+    perform actions, integrating Gesit's hands, eyes, and ears to complete interaction tasks.
+  pain: 公开材料只说明提供手、眼、耳能力，未说明具体使用场景、旧流程痛点、失败后果或用户已采取的替代行为。
+  pain_en: The public material only states that hands, eyes, and ears capabilities are provided; it does
+    not describe specific use cases, pain in existing workflows, consequences of failure, or alternatives
+    users already use.
+  current_alternative: 公开材料未说明现有替代方式；常见做法可能是分别接入屏幕读取、语音识别和自动化操作工具，但这一点未获候选资料支持。
+  current_alternative_en: The public material does not describe current alternatives; separately integrating
+    screen reading, speech recognition, and automation tools is common, but this is not supported by the
+    candidate material.
+  usage_reason: 推断：若 Gesit 能把屏幕感知、声音输入和操作执行统一接入，可减少开发者分别集成多类能力的步骤；但具体接口、平台和可核对结果尚未披露。
+  usage_reason_en: 'Inference: if Gesit can unify screen perception, audio input, and action execution,
+    it could reduce steps developers spend integrating multiple capabilities separately; however, the
+    specific interfaces, platforms, and verifiable results are not disclosed.'

@@ -1,0 +1,41 @@
+- id: req-initial-termexo-server-2026-12-19
+  project_slug: termexo-server
+  level: initial
+  reviewed_at: '2026-12-19T01:18:04Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决受限网络服务器上代理的手机操作问题，但未说明具体受阻任务与旧流程，痛点强度无法判断。
+    evidence_ids:
+    - ev-eeb1020faae1a7c9
+  - gate: consensus
+    status: insufficient
+    reason: 仅有发布信息，无用户反馈或采用数据，无法判断场景是否成立。
+    evidence_ids:
+    - ev-eeb1020faae1a7c9
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、付费路径或商业交付方式。
+    evidence_ids:
+    - ev-eeb1020faae1a7c9
+  - gate: truth
+    status: insufficient
+    reason: 未说明安装方式、支持的代理类型与安全边界，交付确定性未知。
+    evidence_ids:
+    - ev-eeb1020faae1a7c9
+  next_validation: 收集 Termexo Server 的官方文档或仓库，确认其安装方式、支持的代理类型与手机端操作范围。
+  market: ''
+  job: 运维或开发人员在服务器无法访问 npm 时，用手机终端连接并操作服务器上的代理。
+  job_en: Ops staff or developers use a phone terminal to connect to and operate agents on servers that
+    cannot reach npm.
+  pain: 公开材料只说明服务器无法访问 npm，未说明这造成哪一步操作受阻、不采用会失去什么。
+  pain_en: Public materials only say the server cannot reach npm; they do not state which operation is
+    blocked or what is lost by not using it.
+  current_alternative: SSH 客户端、桌面终端或手动在服务器上安装依赖。
+  current_alternative_en: SSH clients, desktop terminals, or manually installing dependencies on the server.
+  usage_reason: 推断：若手机终端能免外网依赖地接管服务器代理，用户可省去在受限网络上手动安装与桌面登录；但安装方式与支持范围未披露，选择理由尚不成立。
+  usage_reason_en: 'Inference: if the phone terminal can take over server agents without external network
+    dependencies, users could skip manual installation and desktop login on restricted networks; but installation
+    and supported scope are undisclosed, so the reason to choose it is not yet established.'

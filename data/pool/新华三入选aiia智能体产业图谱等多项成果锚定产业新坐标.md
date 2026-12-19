@@ -22,7 +22,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbUdOVW55M0hX
 summary: 新华三入选AIIA智能体产业图谱等多项成果，锚定产业新坐标 Sohu
 first_seen: '2026-09-04T08:44:00Z'
 last_seen: '2026-09-07T15:53:24Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -1,12 +1,17 @@
 ---
 slug: ollama-ollama-v04024
-name: 'ollama/ollama: v0.40.24'
+name: Ollama
 builder: ollama
-category: ''
-summary_zh: ''
-inspiration: ''
-summary_en: ''
-inspiration_en: ''
+category: 基础层
+summary_zh: 开发者在本地部署模型时，用 Ollama 拉取并运行模型；本次更新后可拉取 MolmoWeb2 浏览器代理模型，由模型读取网页截图完成任务，并修复了工具调用与内存跟踪问题，最终交付是本地可调用的模型服务。
+inspiration: 趋势是浏览器代理模型开始能在本地运行，截图理解与工具调用的可靠性成为关键；切入可放在对数据不出本机有要求的旧流程，如内部系统录入、合规网页巡检，按任务结果收费，而不是再做一个模型运行时。
+summary_en: Developers deploying models locally use Ollama to pull and run them; this release adds the
+  MolmoWeb2 browser-agent models that read website screenshots to complete tasks, plus fixes to tool calling
+  and memory tracking, delivering a locally callable model service.
+inspiration_en: The trend is browser-agent models becoming runnable locally, with screenshot understanding
+  and tool-call reliability as the bottleneck; the opening is legacy workflows that require data to stay
+  on-device, such as internal system entry or compliance web checks, priced per completed task rather
+  than another model runtime.
 priority_review: false
 project_type: open_source
 industries: []
@@ -39,7 +44,7 @@ summary: "## MolmoWeb2\r\n\r\nAi2's [molmoweb2](https://ollama.com/library/molmo
   \ Changelog**: https://github.com/ollama/ollama/compare/v0.40.23...v0.40.24-rc0"
 first_seen: '2026-12-19T01:18:08Z'
 last_seen: '2026-12-19T01:18:08Z'
-status: pending_filter
+status: watching
 sources:
 - github
 sightings:
@@ -51,7 +56,7 @@ sightings:
   kind: news
 ---
 
-# ollama/ollama: v0.40.24
+# Ollama
 
 ## MolmoWeb2
 

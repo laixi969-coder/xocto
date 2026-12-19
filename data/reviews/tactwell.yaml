@@ -1,0 +1,41 @@
+- id: req-initial-tactwell-2026-12-19
+  project_slug: tactwell
+  level: initial
+  reviewed_at: '2026-12-19T01:18:04Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 材料只说明在 Windows 上运行家庭自动化助手，未写清具体用户任务与痛点强度，价值结构尚不完整。
+    evidence_ids:
+    - ev-c7a9491e809cfe92
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库一句说明与少量社区讨论，没有用户反馈或采用数据，需求共识无证据。
+    evidence_ids:
+    - ev-c7a9491e809cfe92
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露收费方式，买方可能是个人用户或托管服务方，付费路径尚无公开证据。
+    evidence_ids:
+    - ev-c7a9491e809cfe92
+  - gate: truth
+    status: insufficient
+    reason: 未说明支持的设备、AI 能力与安全边界，交付能否确定发生尚不可核对。
+    evidence_ids:
+    - ev-c7a9491e809cfe92
+  next_validation: 收集 Tactwell 仓库 README 与 issue，确认支持的设备、AI 能力及本地部署交付方式。
+  market: ''
+  job: Windows 电脑用户想在本机运行家庭自动化助手，需要把设备控制与自动化规则部署在自己的电脑上。
+  job_en: A Windows PC user wants to run a home automation assistant locally and deploy device control
+    and automation rules on their own computer.
+  pain: 家庭自动化通常需要专用主机或云端服务，用户希望复用已有 Windows 电脑，但材料未说明具体痛点强度。
+  pain_en: Home automation usually needs a dedicated hub or cloud service; users want to reuse an existing
+    Windows PC, but the material does not show how strong the pain is.
+  current_alternative: 购买专用家庭自动化主机，或使用云端智能家居平台。
+  current_alternative_en: Buying a dedicated home automation hub, or using a cloud smart-home platform.
+  usage_reason: 推断：相较购买专用主机，它让用户在已有 Windows 电脑上运行助手，省去额外硬件；但材料未说明 AI 具体动作与设备支持，选择理由尚不充分。
+  usage_reason_en: 'Inference: compared with buying a dedicated hub, it lets users run the assistant on
+    an existing Windows PC, saving extra hardware; but the material does not specify the AI actions or
+    device support, so the reason to choose it is not yet sufficient.'

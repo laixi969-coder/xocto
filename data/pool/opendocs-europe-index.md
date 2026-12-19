@@ -21,7 +21,7 @@ canonical_url: https://github.com/inoion/Opendocs-Europe-Index
 summary: I crawled 999 EU government sites to count ODF vs. Word documents
 first_seen: '2026-12-19T01:18:04Z'
 last_seen: '2026-12-19T01:18:04Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

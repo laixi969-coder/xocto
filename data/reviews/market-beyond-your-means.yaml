@@ -1,0 +1,43 @@
+- id: req-initial-market-beyond-your-means-2026-12-19
+  project_slug: market-beyond-your-means
+  level: initial
+  reviewed_at: '2026-12-19T01:18:32Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决营销人员把客户研究转化为活动简报与投放素材的需求，痛点是跨工具转写与品牌调性走样。
+    evidence_ids:
+    - ev-39f197f4ae91b9b1
+  - gate: consensus
+    status: insufficient
+    reason: 仅有官方发布说明，未披露使用量、客户案例或用户反馈，采用共识无法判断。
+    evidence_ids:
+    - ev-39f197f4ae91b9b1
+  - gate: model
+    status: insufficient
+    reason: 未说明 Marketing 插件是否单独收费、包含在何种订阅中，付费路径无法判断。
+    evidence_ids:
+    - ev-39f197f4ae91b9b1
+  - gate: truth
+    status: insufficient
+    reason: 未说明生成素材的品牌一致性如何保证、是否需要人工审核，交付确定性无法核验。
+    evidence_ids:
+    - ev-39f197f4ae91b9b1
+  next_validation: 查看 OpenAI 官方文档中 Marketing 插件的定价与使用说明，确认其是否单独收费以及品牌规范与人工审核的具体机制。
+  market: ''
+  job: 营销人员在完成客户研究后，需要把研究结论转化为活动简报、品牌邮件、广告文案与视频素材，并保持品牌调性一致。
+  job_en: After completing customer research, marketers need to turn findings into campaign briefs, brand
+    emails, ad copy, and video assets while keeping brand tone consistent.
+  pain: 研究结论到可投放素材之间需要多次转写与跨工具制作，品牌调性容易走样；这是基于营销生产流程的结构推理。
+  pain_en: Moving from research findings to publishable assets requires repeated rewriting and cross-tool
+    production, and brand tone easily drifts; this is structural reasoning about marketing production
+    workflows.
+  current_alternative: 人工撰写简报与文案，配合设计工具制作广告和视频，再经品牌审核。
+  current_alternative_en: Manually writing briefs and copy, using design tools for ads and video, then
+    passing brand review.
+  usage_reason: 推断：插件直接读取客户研究并一次产出简报、邮件、广告与视频，减少在多个工具间转写和排版的步骤，因此营销团队会在活动筹备期选择它；实际品牌一致性尚未核验。
+  usage_reason_en: 'Inference: the plugin reads customer research directly and produces briefs, emails,
+    ads, and video in one pass, reducing rewriting and layout steps across tools, so marketing teams would
+    choose it during campaign preparation; actual brand consistency is not yet verified.'

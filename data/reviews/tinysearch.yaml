@@ -1,0 +1,40 @@
+- id: req-initial-tinysearch-2026-12-19
+  project_slug: tinysearch
+  level: initial
+  reviewed_at: '2026-12-19T01:18:04Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图为代理提供网页搜索接口，但未说明现有搜索接口的具体不足与不采用的后果。
+    evidence_ids:
+    - ev-dabdc1cb1cf7d0f1
+  - gate: consensus
+    status: insufficient
+    reason: 仅有发布信息，无开发者采用或调用数据，无法判断场景是否成立。
+    evidence_ids:
+    - ev-dabdc1cb1cf7d0f1
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、计费方式或付费路径。
+    evidence_ids:
+    - ev-dabdc1cb1cf7d0f1
+  - gate: truth
+    status: insufficient
+    reason: 未说明返回格式、数据来源与稳定性，交付确定性未知。
+    evidence_ids:
+    - ev-dabdc1cb1cf7d0f1
+  next_validation: 收集 TinySearch 的官方定价页或 API 文档，确认返回格式、计费方式与数据来源。
+  market: ''
+  job: 开发者在构建代理时，调用 TinySearch 的搜索 API 让代理检索网页信息。
+  job_en: Developers building agents call TinySearch's search API so agents can retrieve web information.
+  pain: 公开材料只说明它是面向代理的搜索 API，未说明现有搜索接口在代理场景下哪里不够用。
+  pain_en: Public materials only say it is a search API for agents; they do not state where existing search
+    interfaces fall short in agent scenarios.
+  current_alternative: 通用搜索 API、搜索引擎抓取或自建检索。
+  current_alternative_en: General search APIs, search engine scraping, or self-built retrieval.
+  usage_reason: 推断：若返回格式更适配代理，开发者可省去解析与清洗网页的步骤；但返回格式与计费未披露，选择理由尚不成立。
+  usage_reason_en: 'Inference: if the return format fits agents better, developers could skip parsing
+    and cleaning web pages; but the return format and pricing are undisclosed, so the reason to choose
+    it is not yet established.'

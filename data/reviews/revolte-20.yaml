@@ -1,0 +1,43 @@
+- id: req-initial-revolte-20-2026-12-19
+  project_slug: revolte-20
+  level: initial
+  reviewed_at: '2026-12-19T01:18:04Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决持续交付中变更产出与发布把关的需求，痛点是人工排期和逐项审查负担重，旧流程可还原。
+    evidence_ids:
+    - ev-5ab8bc64e308b13f
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品页一句话描述，无采用数据或用户反馈，场景接受度未知。
+    evidence_ids:
+    - ev-5ab8bc64e308b13f
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与计费方式，买方可能是工程团队，属推断。
+    evidence_ids:
+    - ev-5ab8bc64e308b13f
+  - gate: truth
+    status: insufficient
+    reason: 未说明代理产出质量、审批边界与回滚机制，交付确定性无法核对。
+    evidence_ids:
+    - ev-5ab8bc64e308b13f
+  next_validation: 收集官方定价页或发布说明，核对计费方式、审批流程与代理产出的交付边界。
+  market: ''
+  job: 开发团队在持续交付软件时，让常驻代理产出待发布变更，由人审批后上线。
+  job_en: Development teams continuously shipping software have an always-on agent produce pending changes,
+    which humans approve before release.
+  pain: 变更产出与发布把关依赖人工排期和逐项审查，节奏慢且审批负担集中；不做的后果是交付延迟或把关失守。
+  pain_en: Producing changes and gating releases relies on manual scheduling and item-by-item review,
+    slowing cadence and concentrating approval burden; skipping it means delayed delivery or failed gating.
+  current_alternative: 团队通常用人工排期加代码评审，或使用通用编码助手逐次生成再由人合并。
+  current_alternative_en: Teams typically use manual scheduling plus code review, or a general coding
+    assistant generating changes one at a time for human merging.
+  usage_reason: 推断：相较人工排期与逐次调用编码助手，它让常驻代理持续产出待发布变更并把审批集中到发布前一步，减少排期与逐项触发负担，因此需要稳定交付节奏的团队会尝试。
+  usage_reason_en: 'Inference: compared with manual scheduling and invoking a coding assistant per change,
+    an always-on agent continuously produces pending changes and concentrates approval at the pre-release
+    step, cutting scheduling and per-item triggering burden, so teams needing steady delivery cadence
+    would try it.'

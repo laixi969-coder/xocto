@@ -1,0 +1,44 @@
+- id: req-initial-gamedev-craft-2026-12-19
+  project_slug: gamedev-craft
+  level: initial
+  reviewed_at: '2026-12-19T01:18:08Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图为 AI 编码代理补充游戏开发知识，但材料未说明旧流程痛点、失败后果或替代行为，价值结构尚不完整。
+    evidence_ids:
+    - ev-091f378f447d93f3
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标和分叉只能说明关注度，未提供用户反馈、采用规模或持续使用证据。
+    evidence_ids:
+    - ev-091f378f447d93f3
+  - gate: model
+    status: insufficient
+    reason: 作为开源项目未披露付费路径或买方，无法判断收入来自个人开发者、游戏团队还是企业支持。
+    evidence_ids:
+    - ev-091f378f447d93f3
+  - gate: truth
+    status: insufficient
+    reason: 未说明指南覆盖的引擎、版本、兼容性和人工审核边界，无法核验生成代码是否可运行。
+    evidence_ids:
+    - ev-091f378f447d93f3
+  next_validation: 收集 gamedev-craft 仓库文档或 issue，核验其技能与指南覆盖的引擎、使用方式及用户反馈。
+  market: ''
+  job: 游戏开发者在用 AI 编码代理制作游戏时，向代理提供游戏开发技能与指南，以约束实现过程并完成可运行的游戏代码。
+  job_en: Game developers provide game development skills and guidelines to AI coding agents to constrain
+    implementation and produce runnable game code.
+  pain: 公开材料只说明提供游戏开发技能与指南，未说明通用编码代理在游戏开发中的具体失败、痛点或用户已采取的替代行为。
+  pain_en: The public material only states that game development skills and guidelines are provided; it
+    does not describe specific failures of general coding agents in game development, pain points, or
+    alternatives users already use.
+  current_alternative: 公开材料未说明现有替代方式；常见做法可能是直接向编码代理写提示或查阅游戏开发文档，但这一点未获候选资料支持。
+  current_alternative_en: The public material does not describe current alternatives; directly prompting
+    coding agents or consulting game development documentation is common, but this is not supported by
+    the candidate material.
+  usage_reason: 推断：若这些技能与指南能让编码代理在游戏开发中遵循更具体的实现约束，可减少开发者反复纠正代理输出的步骤；但指南内容和效果尚未披露。
+  usage_reason_en: 'Inference: if these skills and guidelines make coding agents follow more specific
+    implementation constraints in game development, they could reduce steps developers spend correcting
+    agent output; however, the guideline content and effects are not disclosed.'

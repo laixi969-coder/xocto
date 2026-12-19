@@ -1,0 +1,42 @@
+- id: req-initial-mod-avatar-checks-2026-12-19
+  project_slug: mod-avatar-checks
+  level: initial
+  reviewed_at: '2026-12-19T01:18:08Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决版主识别马甲号和诈骗账号时头像盗用、深度伪造难判断的问题，旧流程是人工比对。
+    evidence_ids:
+    - ev-f25f41afc28e1284
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库关注度，没有版主使用反馈、审核结果或持续采用证据。
+    evidence_ids:
+    - ev-f25f41afc28e1284
+  - gate: model
+    status: insufficient
+    reason: 开源工具页面未披露定价或付费路径；可能由社区平台或审核团队付费，但这是推断。
+    evidence_ids:
+    - ev-f25f41afc28e1284
+  - gate: truth
+    status: insufficient
+    reason: 检测准确性、误报处理和封禁或上报交付未公开，无法确认承诺能否稳定兑现。
+    evidence_ids:
+    - ev-f25f41afc28e1284
+  next_validation: 收集该仓库的 README、issue 或演示页面，核验头像检索范围、深度伪造检测准确性和审核处置输出。
+  market: ''
+  job: 社区版主在处理疑似马甲号或诈骗账号时，需要检索头像并检测深度伪造，以决定是否封禁或上报。
+  job_en: Community moderators handling suspected sock puppets or scam accounts need to search avatars
+    and detect deepfakes before banning or escalating.
+  pain: 人工查看头像难以发现跨账号盗用和深度伪造，容易漏判或误封。
+  pain_en: Manual avatar review struggles to spot cross-account reuse and deepfakes, leading to missed
+    cases or wrongful bans.
+  current_alternative: 版主通常人工比对头像、查看举报记录，或依赖平台自带的风控规则。
+  current_alternative_en: Moderators typically compare avatars manually, review reports, or rely on platform
+    risk rules.
+  usage_reason: 推断：该页面把头像检索和深度伪造检测放在审核入口，减少人工比对步骤；但检测准确性和误报处理未公开，尚不能确认其能稳定改善审核结果。
+  usage_reason_en: 'Inference: the page places avatar search and deepfake detection at the review entry,
+    reducing manual comparison; accuracy and false-positive handling are undisclosed, so stable improvement
+    in review outcomes is unconfirmed.'

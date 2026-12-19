@@ -1,0 +1,41 @@
+- id: req-initial-infinomni-2026-12-19
+  project_slug: infinomni
+  level: initial
+  reviewed_at: '2026-12-19T01:18:04Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决仿真场景手工搭建耗时、多样性不足的需求，痛点明确。
+    evidence_ids:
+    - ev-32083c2f69d5053f
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品页一句描述，没有用户反馈或采用数据。
+    evidence_ids:
+    - ev-32083c2f69d5053f
+  - gate: model
+    status: insufficient
+    reason: 未披露定价和买方，可能由机器人或自动驾驶团队付费，这是判断而非事实。
+    evidence_ids:
+    - ev-32083c2f69d5053f
+  - gate: truth
+    status: insufficient
+    reason: 生成场景的物理真实性和训练管线兼容性尚未核验。
+    evidence_ids:
+    - ev-32083c2f69d5053f
+  next_validation: 收集 Infinomni 官方文档或演示中关于输出格式、物理仿真精度及与主流训练管线兼容性的公开说明。
+  market: ''
+  job: 机器人或自动驾驶团队在训练前，用文字或素材搭建可编辑的 3D 仿真场景，用于测试和训练。
+  job_en: Robotics or autonomous-driving teams build editable 3D simulation scenes from text or assets
+    before training, for testing and training.
+  pain: 手工搭建逼真仿真场景耗时，场景数量和多样性往往不足。
+  pain_en: Manually building realistic simulation scenes is time-consuming, and scene count and diversity
+    are often insufficient.
+  current_alternative: 由工程师用仿真软件手工建模，或采购现成场景库。
+  current_alternative_en: Engineers manually model in simulation software, or buy existing scene libraries.
+  usage_reason: 推断：若生成场景可直接编辑并导入训练管线，团队可省去从零建模，在需要快速扩充测试场景时选择它；输出兼容性尚未核验。
+  usage_reason_en: 'Inference: if generated scenes are editable and importable into training pipelines,
+    teams skip modeling from scratch and would choose it when rapidly expanding test scenes; output compatibility
+    is unverified.'

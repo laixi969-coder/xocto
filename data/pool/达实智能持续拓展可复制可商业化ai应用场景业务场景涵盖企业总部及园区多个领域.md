@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiYkFVX3lxTE9tSXJLcW84YUs2
 summary: 达实智能持续拓展可复制、可商业化AI应用场景，业务场景涵盖企业总部及园区多个领域 同花顺财经
 first_seen: '2026-09-04T11:54:28Z'
 last_seen: '2026-09-04T14:24:01Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

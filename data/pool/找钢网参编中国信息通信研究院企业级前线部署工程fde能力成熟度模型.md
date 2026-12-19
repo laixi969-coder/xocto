@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiUkFVX3lxTE1URFE1MHhZRHBu
 summary: 找钢网参编中国信息通信研究院《企业级前线部署工程（FDE）能力成熟度模型》 www.icloudnews.net
 first_seen: '2026-12-19T01:18:40Z'
 last_seen: '2026-12-19T01:18:40Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

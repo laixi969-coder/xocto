@@ -1,11 +1,15 @@
 ---
 slug: openai-曝光-gpt-6能力超群微信公关总监回应好友超-1-万可查看单删好友联合国超强而厄尔尼诺将冲击全球经济-极
-name: OpenAI 曝光 GPT-6，能力超群；微信公关总监回应「好友超 1 万可查看单删好友」；联合国：超强而厄尔尼诺将冲击全球经济 ｜ 极客早知道
+name: GPT-6 Astra
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: OpenAI 于 2026 年 9 月 3 日发布 GPT-6 Astra 模型，可直接看屏幕像素并移动鼠标、敲击键盘，官方演示覆盖 KiCad 电路布局走线、Blender 建模并导入
+  Unreal Engine 5 生成可漫游场景，以及找猫咪看护、求职准备等综合任务。
 inspiration: ''
-summary_en: ''
+summary_en: On September 3, 2026, OpenAI released the GPT-6 Astra model, which reads screen pixels and
+  moves the mouse and types on the keyboard; official demos cover circuit layout and routing in KiCad,
+  building a house in Blender and importing it into Unreal Engine 5 for a walkable scene, plus composite
+  tasks such as finding a cat sitter and job-application prep.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -69,7 +73,7 @@ summary: "GPT-6 曝光，OpenAI 总裁说：AGI 来了 \n 当地时间 9 月 3 �
   \ \n 危地马拉、洪都拉斯、萨尔瓦多遭遇反常天气与干旱。乐施会一份报告指出，该现象与厄尔尼诺相关，已经造成农作物严重减产；与此同时，印度尼西亚正遭遇破坏力巨大的山林大火。印度季风季节强度偏弱，水稻、食糖、棉花、大豆等作物生长受到抑制；秘鲁的鳀鱼渔业遭到「毁灭性打击」，鳀鱼是动物饲料的重要原料。（消息来源：环球市场播报）"
 first_seen: '2026-09-04T00:25:05Z'
 last_seen: '2026-09-04T14:23:54Z'
-status: pending_filter
+status: market_context
 sources:
 - marketfeeds
 sightings:
@@ -80,7 +84,7 @@ sightings:
   kind: news
 ---
 
-# OpenAI 曝光 GPT-6，能力超群；微信公关总监回应「好友超 1 万可查看单删好友」；联合国：超强而厄尔尼诺将冲击全球经济 ｜ 极客早知道
+# GPT-6 Astra
 
 GPT-6 曝光，OpenAI 总裁说：AGI 来了 
  当地时间 9 月 3 日，GPT-6 Astra 正式发布。OpenAI 总裁 Greg Brockman 在发布会结束后，说了一句在 AI 行业极为罕见的话：「我个人认为，我们可能已经到达 AGI 了，我觉得就是这个模型。」 

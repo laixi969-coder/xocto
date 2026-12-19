@@ -1,0 +1,42 @@
+- id: req-initial-kads-2026-12-19
+  project_slug: kads
+  level: initial
+  reviewed_at: '2026-12-19T01:18:04Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决效果营销人员判断预算与素材的问题，但公开材料只有一句定位，未说明输入数据、具体动作和交付结果，痛点与旧流程无法还原。
+    evidence_ids:
+    - ev-c884e9840a236514
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：价值关证据不足，且没有用户评价、客户案例或采用信号可判断共识。
+    evidence_ids:
+    - ev-c884e9840a236514
+  - gate: model
+    status: insufficient
+    reason: 未进入：价值关证据不足，公开材料未说明买方、定价或收费方式。
+    evidence_ids:
+    - ev-c884e9840a236514
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值关证据不足，无法核对交付是否确定发生及人工确认边界。
+    evidence_ids:
+    - ev-c884e9840a236514
+  next_validation: 收集 KADS 官方产品页或文档，确认其读取哪些广告账户数据、输出何种建议以及是否有人工确认环节。
+  market: ''
+  job: 效果营销人员在复盘广告账户时，需要从投放数据中判断哪些素材和受众值得加预算，并据此调整投放计划。
+  job_en: Performance marketers reviewing an ad account need to judge from campaign data which creatives
+    and audiences deserve more budget, then adjust the plan.
+  pain: 投放数据分散在多个报表中，人工逐项比对素材与受众表现耗时，且容易漏掉表现下滑的广告组。
+  pain_en: Campaign data is scattered across reports; manually comparing creative and audience performance
+    is slow and easily misses declining ad sets.
+  current_alternative: 营销人员目前依靠广告平台后台报表、电子表格和人工经验做预算判断。
+  current_alternative_en: Marketers currently rely on ad platform dashboards, spreadsheets, and manual
+    judgment to set budgets.
+  usage_reason: 推断：若 KADS 能直接读取账户数据并输出加预算或停投建议，营销人员可省去逐项比对报表的步骤；但公开材料未说明输入、输出和准确性，尚不能确认它比现有报表工具更省事。
+  usage_reason_en: 'Inference: if KADS can read account data and output budget-increase or pause recommendations,
+    marketers could skip item-by-item report comparison; however, public materials do not describe inputs,
+    outputs, or accuracy, so it is not yet confirmed to be less work than existing reporting tools.'

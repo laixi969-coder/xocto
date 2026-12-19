@@ -1,0 +1,46 @@
+- id: req-initial-知乎ai-works完成功能迭代-项目广场新增一键部署功能-2026-12-19
+  project_slug: 知乎ai-works完成功能迭代-项目广场新增一键部署功能
+  level: initial
+  reviewed_at: '2026-09-05T13:28:57Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者试用AI项目时手动配置环境、部署繁琐的痛点，一键部署直接减少准备步骤。
+    evidence_ids:
+    - ev-4d63e6bc5b20a960
+    - ev-8788d83d3a2cdac6
+  - gate: consensus
+    status: insufficient
+    reason: 仅有功能迭代报道，缺少部署次数、用户评价或持续使用证据。
+    evidence_ids:
+    - ev-4d63e6bc5b20a960
+    - ev-8788d83d3a2cdac6
+  - gate: model
+    status: insufficient
+    reason: 未披露部署是否收费、资源由谁承担，付费路径不明确。
+    evidence_ids:
+    - ev-4d63e6bc5b20a960
+    - ev-8788d83d3a2cdac6
+  - gate: truth
+    status: insufficient
+    reason: 支持哪些项目类型、部署环境与运行稳定性未说明，交付确定性待核。
+    evidence_ids:
+    - ev-4d63e6bc5b20a960
+    - ev-8788d83d3a2cdac6
+  next_validation: 查找知乎AI Works官方项目广场页面或部署文档，核对一键部署支持的项目类型、运行环境与收费方式。
+  market: ''
+  job: 开发者在项目广场看到感兴趣的AI项目后，需要把它跑起来验证效果，而不是只看代码。
+  job_en: After spotting an interesting AI project in the plaza, developers need to run it to verify results
+    rather than just read the code.
+  pain: 手动克隆代码、配置环境、安装依赖再部署，步骤繁琐且容易失败。
+  pain_en: Manually cloning code, configuring environments, installing dependencies and deploying is tedious
+    and failure-prone.
+  current_alternative: 本地手动配置环境运行，或借助云平台自行部署。
+  current_alternative_en: Running locally with manual environment setup, or deploying on a cloud platform
+    by oneself.
+  usage_reason: 推断：一键部署把环境配置和部署步骤合并为一次操作，减少开发者试用项目前的准备负担，适合想快速验证项目效果的人。
+  usage_reason_en: 'Inference: one-click deployment merges environment setup and deployment into a single
+    action, reducing preparation before trying a project, which suits developers who want to quickly verify
+    results.'

@@ -1,6 +1,6 @@
 ---
 slug: former-google-applied-ai-expert-launches-ai-startup-guickly
-name: Former Google applied AI expert launches AI startup Guickly, raises $4.2M in seed funding
+name: Guickly
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMioAFBVV95cUxOVGF4SHkzUUs2
 summary: Former Google applied AI expert launches AI startup Guickly, raises $4.2M in seed funding YourStory.com
 first_seen: '2026-09-01T14:09:33Z'
 last_seen: '2026-09-01T14:56:33Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# Former Google applied AI expert launches AI startup Guickly, raises $4.2M in seed funding
+# Guickly
 
 Former Google applied AI expert launches AI startup Guickly, raises $4.2M in seed funding YourStory.com
 

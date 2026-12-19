@@ -21,7 +21,7 @@ canonical_url: https://economist.com/finance-and-economics/2026/10/22/ai-compute
 summary: AI compute is the new oil–and needs a new market
 first_seen: '2026-10-24T00:43:20Z'
 last_seen: '2026-12-19T01:18:04Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

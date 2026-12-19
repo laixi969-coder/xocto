@@ -1,0 +1,43 @@
+- id: req-initial-gamabl-2026-12-19
+  project_slug: gamabl
+  level: initial
+  reviewed_at: '2026-12-19T01:18:04Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图把 3D 游戏制作转为聊天式生成，但材料未说明旧流程痛点、失败后果或替代行为，价值结构尚不完整。
+    evidence_ids:
+    - ev-b6844d53e0e744dc
+  - gate: consensus
+    status: insufficient
+    reason: 未提供用户反馈、采用规模或持续使用证据，无法判断创作者是否形成稳定使用。
+    evidence_ids:
+    - ev-b6844d53e0e744dc
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、付费路径或买方，无法判断收入来自个人创作者、教育机构还是游戏团队。
+    evidence_ids:
+    - ev-b6844d53e0e744dc
+  - gate: truth
+    status: insufficient
+    reason: 未说明生成游戏的可编辑性、导出能力、版权归属和人工审核边界，无法核验交付是否确定发生。
+    evidence_ids:
+    - ev-b6844d53e0e744dc
+  next_validation: 收集 Gamabl 官方产品页或演示，核验聊天输入如何转化为可游玩、可编辑或可导出的 3D 游戏。
+  market: ''
+  job: 独立游戏创作者或非专业用户在需要制作 3D 游戏时，通过聊天描述玩法与内容，生成可游玩或可继续编辑的游戏。
+  job_en: Indie game creators or non-professional users describe gameplay and content through chat to
+    generate a playable or editable 3D game.
+  pain: 公开材料只说明可通过聊天游玩和制作 3D 游戏，未说明传统制作流程中的具体痛点、失败后果或用户已采取的替代行为。
+  pain_en: The public material only states that 3D games can be played and made through chat; it does
+    not describe specific pain in traditional production, consequences of failure, or alternatives users
+    already use.
+  current_alternative: 公开材料未说明现有替代方式；常见做法可能是使用游戏引擎或现成游戏平台，但这一点未获候选资料支持。
+  current_alternative_en: The public material does not describe current alternatives; using a game engine
+    or existing game platform is common, but this is not supported by the candidate material.
+  usage_reason: 推断：若用户能用自然语言直接生成可游玩或可编辑的 3D 游戏，可减少从零搭建场景和规则的手工步骤；但生成质量、可编辑性和交付形式尚未披露。
+  usage_reason_en: 'Inference: if users can directly generate playable or editable 3D games with natural
+    language, it could reduce manual steps for building scenes and rules from scratch; however, generation
+    quality, editability, and delivery format are not disclosed.'

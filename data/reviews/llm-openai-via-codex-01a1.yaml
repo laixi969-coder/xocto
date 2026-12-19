@@ -1,0 +1,43 @@
+- id: req-initial-llm-openai-via-codex-01a1-2026-12-19
+  project_slug: llm-openai-via-codex-01a1
+  level: initial
+  reviewed_at: '2026-12-19T01:18:33Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者命令行调用模型时重复配置 API 密钥与计费的需求，痛点是已有订阅无法直接用于脚本化调用。
+    evidence_ids:
+    - ev-7755c7499ba46981
+  - gate: consensus
+    status: insufficient
+    reason: 仅有作者发布说明，未提供下载量、用户反馈或社区讨论，采用共识无法判断。
+    evidence_ids:
+    - ev-7755c7499ba46981
+  - gate: model
+    status: challenged
+    reason: 插件依赖复用订阅会话，未说明是否获得平台许可，存在条款风险，且无独立收费路径。
+    evidence_ids:
+    - ev-7755c7499ba46981
+  - gate: truth
+    status: insufficient
+    reason: 未说明会话复用是否稳定、是否受速率限制或可能被平台封禁，交付确定性无法核验。
+    evidence_ids:
+    - ev-7755c7499ba46981
+  next_validation: 查看该插件仓库的 README 与 issue 讨论，确认其会话复用方式是否符合 OpenAI 使用条款以及是否存在速率限制或封禁报告。
+  market: ''
+  job: 开发者在终端或脚本中批量调用模型做测试、摘要或数据处理时，希望不必另开 API 计费账户。
+  job_en: When developers call models in bulk from a terminal or script for testing, summarization, or
+    data processing, they want to avoid opening a separate API billing account.
+  pain: 已有 ChatGPT/Codex 订阅但命令行工具需要单独配置 API 密钥与计费，重复付费和配置负担是主要痛点；这是基于插件说明的结构推理。
+  pain_en: Developers already pay for a ChatGPT/Codex subscription but the command-line tool requires
+    a separate API key and billing setup, so duplicate payment and configuration burden are the main pain
+    points; this is structural reasoning from the plugin description.
+  current_alternative: 单独申请 OpenAI API 密钥并按 token 付费，或手动在网页端复制粘贴。
+  current_alternative_en: Applying for a separate OpenAI API key and paying per token, or manually copying
+    and pasting in the web interface.
+  usage_reason: 推断：插件直接复用现有会话，省去申请 API 密钥和单独计费这一步，因此已有订阅的开发者会在脚本化调用时选择它；但平台条款是否允许复用尚未核验。
+  usage_reason_en: 'Inference: the plugin reuses the existing session directly, removing the step of applying
+    for an API key and separate billing, so developers with an existing subscription would choose it for
+    scripted calls; whether platform terms permit such reuse is not yet verified.'

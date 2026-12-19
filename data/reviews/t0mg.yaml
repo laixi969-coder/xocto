@@ -1,0 +1,42 @@
+- id: req-initial-t0mg-2026-12-19
+  project_slug: t0mg
+  level: initial
+  reviewed_at: '2026-12-19T01:18:04Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决从照片到人仔零件清单的手工选件痛点，旧做法是商城逐件比对，结构上成立。
+    evidence_ids:
+    - ev-37e250d79c4e64e9
+  - gate: consensus
+    status: insufficient
+    reason: 仅有项目页一句说明与少量社区讨论，没有用户反馈或采用数据，需求共识未形成证据。
+    evidence_ids:
+    - ev-37e250d79c4e64e9
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与收费方式，买方可能是个人爱好者或礼品定制方，付费路径尚无公开证据。
+    evidence_ids:
+    - ev-37e250d79c4e64e9
+  - gate: truth
+    status: insufficient
+    reason: 未说明零件识别精度、库存匹配与下单是否闭环，交付确定性尚不可核对。
+    evidence_ids:
+    - ev-37e250d79c4e64e9
+  next_validation: 收集 t0mg 项目页或仓库中的零件匹配说明与用户反馈，确认清单能否直接下单及识别准确度。
+  market: ''
+  job: 积木爱好者拿到一张人物照片，需要整理出可下单的乐高人仔零件清单，用于自建或送礼。
+  job_en: A building-block hobbyist has a portrait photo and needs an orderable Lego Minifig parts list
+    for a custom build or gift.
+  pain: 从照片到人仔需要逐件挑选颜色与零件并核对库存，手工选件繁琐且容易买错。
+  pain_en: Going from a photo to a minifig means picking colors and parts one by one and checking stock;
+    manual selection is tedious and error-prone.
+  current_alternative: 在积木零件商城手工比对选件，或参考社区教程自行拼配。
+  current_alternative_en: Manually comparing parts in a brick marketplace, or following community tutorials
+    to assemble a list by hand.
+  usage_reason: 推断：相较手工逐件选配，它把照片直接转成可下单的零件清单，省去比对颜色与库存这一步，因此想快速定制人仔或送礼的爱好者会选择它。
+  usage_reason_en: 'Inference: compared with picking parts by hand, it converts a photo directly into
+    an orderable parts list, removing the color and stock comparison step; that is why hobbyists wanting
+    a quick custom minifig or gift would choose it.'

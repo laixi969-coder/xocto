@@ -1,0 +1,42 @@
+- id: req-initial-clipwing-2026-12-19
+  project_slug: clipwing
+  level: initial
+  reviewed_at: '2026-12-19T01:18:04Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决文字内容多而视频产能不足的问题，旧做法是外包剪辑或手工剪辑，结构上成立。
+    evidence_ids:
+    - ev-ea1bac4be6f30283
+  - gate: consensus
+    status: insufficient
+    reason: 仅见产品页一句说明，没有用户评价、案例或采用数据，场景强度无法确认。
+    evidence_ids:
+    - ev-ea1bac4be6f30283
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与买方，可能按订阅或按成片收费，属判断而非已验证事实。
+    evidence_ids:
+    - ev-ea1bac4be6f30283
+  - gate: truth
+    status: insufficient
+    reason: 成片质量、人工确认环节与交付确定性均无公开材料支持。
+    evidence_ids:
+    - ev-ea1bac4be6f30283
+  next_validation: 收集 Clipwing 官方定价页或客户案例，确认输入格式、成片交付方式与收费口径。
+  market: ''
+  job: 创业公司内容负责人把已有的博客、产品介绍等文字材料交给工具，生成可发布的短视频。
+  job_en: Startup content leads hand existing blog posts and product write-ups to a tool to produce publishable
+    short videos.
+  pain: 文字内容多但视频产能不足，外包剪辑或自建拍摄团队成本高、周期长。
+  pain_en: Written content is plentiful but video capacity is thin; outsourced editing or an in-house
+    shoot team is costly and slow.
+  current_alternative: 外包剪辑、自建拍摄团队，或用通用视频编辑软件手工剪辑。
+  current_alternative_en: Outsourced editing, an in-house shoot team, or manual editing in general-purpose
+    video software.
+  usage_reason: 推断：相较外包或手工剪辑，它把已有文字直接转成成片，省去脚本改写与素材整理环节，适合没有视频产能的早期创业公司。
+  usage_reason_en: 'Inference: compared with outsourcing or manual editing, it turns existing text directly
+    into finished video, skipping script rewriting and asset gathering, which suits early-stage startups
+    without video capacity.'

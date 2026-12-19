@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiREFVX3lxTE8zV1BWOS0zMWNx
 summary: Sean Maney - CEO and Co-Founder, BookedBy yespress.io
 first_seen: '2026-12-19T01:18:40Z'
 last_seen: '2026-12-19T01:18:40Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

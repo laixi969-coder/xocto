@@ -21,7 +21,7 @@ canonical_url: https://computer.org/csdl/magazine/co/2012/02/mco2012020007/13rRU
 summary: Designing a Language in 10 Days
 first_seen: '2026-12-19T01:18:04Z'
 last_seen: '2026-12-19T01:18:04Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

@@ -24,7 +24,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaHJEWUNoZ3lM
 summary: 'Samsara Q2 FY27 slides: beat and raise sends shares up 16% Investing.com Canada'
 first_seen: '2026-09-03T22:17:08Z'
 last_seen: '2026-09-26T00:38:27Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMijAFBVV95cUxPcnNMckZIcnlN
 summary: 【立方基金通】“中国版星舰”再获近亿元融资/AI融资热潮明年或见顶/5家私募收警示函 Sohu
 first_seen: '2026-12-19T01:18:40Z'
 last_seen: '2026-12-19T01:18:40Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -21,7 +21,7 @@ canonical_url: https://producthunt.com/products/drift-one-life
 summary: Play a whole life from inside the human body
 first_seen: '2026-12-19T01:18:04Z'
 last_seen: '2026-12-19T01:18:04Z'
-status: pending_filter
+status: rejected
 sources:
 - producthunt
 sightings:

@@ -1,0 +1,44 @@
+- id: req-initial-ai-image-check-hugo-site-2026-12-19
+  project_slug: ai-image-check-hugo-site
+  level: initial
+  reviewed_at: '2026-12-19T01:18:08Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决普通用户和站长判断图片是否为 AI 生成或深度伪造的需求，社交与交易场景中的误信风险真实存在，检测结果可直接用于是否继续互动或复核。
+    evidence_ids:
+    - ev-b48b2b6bf192732f
+  - gate: consensus
+    status: insufficient
+    reason: 仓库有 47 星和 50 分叉，但缺少访客使用反馈、站点流量或客户案例，无法判断是否真的有人持续使用。
+    evidence_ids:
+    - ev-b48b2b6bf192732f
+  - gate: model
+    status: insufficient
+    reason: 检测能力来自第三方 FaceOnLive 服务，仓库未披露定价、调用额度或商业条款，付费路径与成本结构不明。
+    evidence_ids:
+    - ev-b48b2b6bf192732f
+  - gate: truth
+    status: insufficient
+    reason: 未披露检测准确率、误判处理方式或人工复核边界，承诺能否确定性交付尚无法核对。
+    evidence_ids:
+    - ev-b48b2b6bf192732f
+  next_validation: 收集该仓库的 issue、讨论或 README 中关于检测准确率、误判案例与 FaceOnLive 接入方式的公开记录。
+  market: ''
+  job: 运营图片核验站点的站长在访客怀疑某张图片时，让其在页面拖入图片交给检测组件，获得是否为 AI 生成或深度伪造的快速判断。
+  job_en: Site owners running image-check sites let visitors drop a suspicious image into the page's detection
+    widget to get a quick judgment on whether it is AI-generated or a deepfake.
+  pain: AI 生成图片和深度伪造在社交与交易场景中增多，普通用户和站长缺少快速判断手段，靠肉眼难以分辨，误信可能带来诈骗和信任损失。
+  pain_en: AI-generated images and deepfakes are increasing in social and transaction contexts; ordinary
+    users and site owners lack quick judgment tools, cannot reliably tell by eye, and misplaced trust
+    can bring fraud and trust loss.
+  current_alternative: 用户目前主要靠肉眼观察图片细节、搜索图片来源，或依赖平台自带的风控，缺少随手可用的检测入口。
+  current_alternative_en: Users currently rely on visual inspection of image details, reverse image search,
+    or platform-native risk controls, lacking a readily available detection entry point.
+  usage_reason: 推断：相比肉眼观察或搜索图片来源，页面让访客把图片直接拖入检测组件并返回判断，省去自行寻找检测工具和判断标准的一步，因此运营核验站点的站长和怀疑图片真伪的普通用户会在需要时选择它。
+  usage_reason_en: 'Inference: compared with visual inspection or reverse image search, the page lets
+    visitors drop an image straight into the detection widget and returns a judgment, removing the step
+    of finding a detection tool and criteria; site owners running check sites and ordinary users doubting
+    an image would choose it when needed.'

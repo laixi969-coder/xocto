@@ -21,7 +21,7 @@ canonical_url: https://producthunt.com/products/purrsuit-2
 summary: A cozy 3D cat-petting game you can play with friends
 first_seen: '2026-12-19T01:18:04Z'
 last_seen: '2026-12-19T01:18:04Z'
-status: pending_filter
+status: rejected
 sources:
 - producthunt
 sightings:

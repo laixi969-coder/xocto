@@ -23,7 +23,7 @@ summary: 'Inside Track - Deployment by default, governance by design: Using AI t
   at Microsoft Microsoft'
 first_seen: '2026-12-19T01:18:40Z'
 last_seen: '2026-12-19T01:18:40Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

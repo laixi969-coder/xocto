@@ -21,7 +21,7 @@ canonical_url: https://sqlite.org/forum/forumpost/3609795cdc8d
 summary: SQLite's canonical JavaScript/WASM now builds without Emscripten
 first_seen: '2026-12-19T01:18:04Z'
 last_seen: '2026-12-19T01:18:04Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

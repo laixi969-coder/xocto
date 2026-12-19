@@ -22,7 +22,7 @@ summary: 'AI Decoded: Building Catalyst Labs: Talent, Culture, And Getting Close
   Legal 500'
 first_seen: '2026-12-19T01:18:40Z'
 last_seen: '2026-12-19T01:18:40Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

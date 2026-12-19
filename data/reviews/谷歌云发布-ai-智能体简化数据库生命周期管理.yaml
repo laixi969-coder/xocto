@@ -1,0 +1,44 @@
+- id: req-initial-谷歌云发布-ai-智能体简化数据库生命周期管理-2026-12-19
+  project_slug: 谷歌云发布-ai-智能体简化数据库生命周期管理
+  level: initial
+  reviewed_at: '2026-09-04T14:24:01Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决数据库生命周期管理中配置与变更操作的需求，痛点是步骤多、易出错且人工核对耗时；该判断基于任务结构推理。
+    evidence_ids:
+    - ev-0d8db330800ac9a2
+  - gate: consensus
+    status: insufficient
+    reason: 材料只有一次发布报道，没有客户案例、用户反馈或采用规模，无法判断运维人员是否已形成使用共识。
+    evidence_ids:
+    - ev-0d8db330800ac9a2
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与收费方式；推断买方为使用谷歌云数据库的企业，可能随云服务计费，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-0d8db330800ac9a2
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明智能体具体执行哪些动作、交付何种结果以及人工确认边界，承诺能否确定性交付尚无法核对。
+    evidence_ids:
+    - ev-0d8db330800ac9a2
+  next_validation: 收集谷歌云该数据库智能体的官方文档或发布稿，核对其具体功能、权限范围与人工确认机制。
+  market: ''
+  job: 运维工程师在数据库创建、扩容、备份与下线等生命周期节点，需要处理配置与变更任务并完成管理操作。
+  job_en: Operations engineers handling database creation, scaling, backup and decommissioning need to
+    process configuration and change tasks and complete management actions.
+  pain: 数据库生命周期操作步骤多、配置易错，人工执行和核对耗时且出错代价高；这是从任务结构作出的推断，材料未提供用户抱怨。
+  pain_en: Database lifecycle operations involve many steps and error-prone configuration, so manual execution
+    and checking is time-consuming and costly when wrong; this is an inference from the task structure,
+    as the material provides no user complaints.
+  current_alternative: 目前多由运维工程师通过云控制台、脚本和人工复核完成数据库生命周期操作，材料未说明具体替代工具。
+  current_alternative_en: Today operations engineers largely use cloud consoles, scripts and manual review
+    for database lifecycle operations; the material does not name specific alternative tools.
+  usage_reason: 推断：若智能体能直接读取数据库配置与状态并代为执行或建议变更，运维工程师可省去逐项查文档和手工配置的步骤，因此在变更频繁或团队人手紧张时会选择它；实际动作与交付尚未核验。
+  usage_reason_en: 'Inference: if the agent can directly read database configuration and state and execute
+    or suggest changes, operations engineers can skip looking up documentation item by item and configuring
+    manually, so they would choose it when changes are frequent or teams are short-staffed; actual actions
+    and deliverables are not yet verified.'

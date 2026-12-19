@@ -3,28 +3,28 @@ slug: muse-by-meta
 name: Muse
 builder: Meta
 category: 通用助手
-summary_zh: 个人用户在手机或智能眼镜上打开 Muse，用语音交代待办、查询信息或让助手代为操作，最终拿到执行结果或回答；开发者则可将同一语音模型接入自有应用。具体可执行的任务范围与人工确认环节仍待核验。
-inspiration: 趋势：大厂把通用语音助手同时推向消费硬件、开发者接口和企业版，语音入口正从问答走向代执行。切入：不要在通用助手正面竞争，可从智能眼镜上的垂直场景（如现场巡检、导购、无障碍辅助）或企业内特定系统的语音操作层进入，按结果或席位收费。
-summary_en: Individual users open Muse on a phone or smart glasses and speak tasks, queries or actions
-  for the assistant to carry out, receiving an answer or an executed result; developers can plug the same
-  voice model into their own apps. The exact task scope and where humans must confirm remain unverified.
-inspiration_en: 'Trend: a major platform is pushing a general voice assistant into consumer hardware,
-  a developer API and an enterprise edition at once, moving voice from Q&A toward delegated action. Entry:
-  avoid head-on competition with a general assistant; instead target vertical smart-glasses scenarios
-  such as field inspection, retail assistance or accessibility, or a voice layer over specific enterprise
-  systems, priced per outcome or seat.'
+summary_zh: Meta的Muse是一款个人AI助手，官方定位为替用户把事情做完的代理。企业版计划2027年上半年推出，届时企业员工可能把内部文档与知识检索任务交给它汇总、起草；具体接入哪些系统、交付什么结果、如何计费，公开材料尚未说明，流程与交付仍待核验。
+inspiration: 趋势：大厂正把消费级助手推向企业采购，通用助手的竞争会转向内部系统接入与合规交付。切入：不与Meta正面拼通用助手，而是从某个垂直行业的旧流程进入，例如律所或财税团队把合同、票据交给助手产出可核对的结果，按产出或部署收费。
+summary_en: Muse is Meta's personal AI assistant, positioned as an agent that gets things done for the
+  user. An enterprise version is planned for the first half of 2027, when enterprise staff may hand internal
+  documents and knowledge-retrieval tasks to it for summarization and drafting; which systems it connects
+  to, what it delivers and how it is priced are not yet disclosed, so the workflow and delivery remain
+  to be verified.
+inspiration_en: 'Trend: a major platform is pushing a consumer assistant into enterprise procurement,
+  so competition among general assistants will shift to internal-system integration and compliant delivery.
+  Entry: rather than compete head-on with Meta on general assistants, enter through an old workflow in
+  one vertical, such as a law firm or tax team handing contracts and invoices to an assistant for checkable
+  outputs, priced per output or per deployment.'
 priority_review: true
 project_type: new_application
 industries: []
 industries_en: []
 jobs:
-- 个人用户在手机或智能眼镜上通过语音交代待办、查询信息并让助手代为完成操作
-- 应用开发者把 Muse 的语音交互模型接入自有应用，处理用户的口头请求
+- 企业员工在内部知识检索与文档处理场景中，把散落的资料交给助手完成汇总与起草
+- 企业员工在内部知识检索与文档处理场景中，把散落的资料交给助手完成汇总与起草
 jobs_en:
-- Individual users dictate tasks, look up information and have the assistant carry out actions by voice
-  on phones or smart glasses
-- App developers integrate Muse's voice-interaction model into their own apps to handle users' spoken
-  requests
+- Enterprise staff hand scattered internal documents to the assistant for summarization and drafting
+- Enterprise staff hand scattered internal documents to the assistant for summarization and drafting
 regions: []
 regions_en: []
 open_source: false
@@ -33,7 +33,7 @@ canonical_url: https://muse.ai
 summary: Your personal AI agent that gets things done
 first_seen: '2026-09-10T05:13:24Z'
 last_seen: '2026-12-19T01:18:40Z'
-status: pending_filter
+status: queued
 sources:
 - producthunt
 - marketfeeds

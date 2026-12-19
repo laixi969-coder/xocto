@@ -3,10 +3,10 @@ slug: ggerganov-llamacpp-v120
 name: llama.cpp
 builder: ggerganov
 category: ''
-summary_zh: llama.cpp 是开源大模型推理引擎，v1.2.0 扩展了模型支持、MoE 缓存与服务模式，属于基础层运行时更新，不是独立应用产品。
+summary_zh: llama.cpp 是本地推理引擎，v1.2.0 扩展了可运行的模型与语音、多模态输入范围，并改进 MoE 缓存的显存与 I/O 使用。
 inspiration: ''
-summary_en: llama.cpp is an open-source LLM inference engine; v1.2.0 expands model support, MoE caching
-  and service mode. It is a foundational runtime update, not a standalone application product.
+summary_en: llama.cpp is a local inference engine; v1.2.0 widens the range of runnable models and speech/multimodal
+  inputs and improves MoE cache memory and I/O usage.
 inspiration_en: ''
 priority_review: false
 project_type: open_source
@@ -463,7 +463,7 @@ summary: "## Overview\r\n\r\nllama.cpp v1.2.0 adds clef-2, Cohere Transcribe 2.0
   \ in one launch (#33463)\r\nd8c5a344f opencl: split backend implementation by operation (#29354)"
 first_seen: '2026-12-17T02:25:47Z'
 last_seen: '2026-12-19T01:18:08Z'
-status: pending_filter
+status: market_context
 sources:
 - github
 sightings:

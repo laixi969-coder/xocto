@@ -1,0 +1,43 @@
+- id: req-initial-assert-2026-12-19
+  project_slug: assert
+  level: initial
+  reviewed_at: '2026-12-19T01:18:04Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 材料只有一句“一种新的软件审查方式”，未说明解决什么需求、什么痛点，也未说明输入、动作与交付，无法形成价值判断。
+    evidence_ids:
+    - ev-9f0fb659bf577e93
+  - gate: consensus
+    status: insufficient
+    reason: 社区讨论有8个赞和10条评论，只能说明有人关注，不能说明持续采用或强场景。
+    evidence_ids:
+    - ev-9f0fb659bf577e93
+  - gate: model
+    status: insufficient
+    reason: 材料未说明买方、定价或收费方式，无法判断钱可能来自哪一方。
+    evidence_ids:
+    - ev-9f0fb659bf577e93
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明产品如何交付审查结果、人工确认边界在哪里，无法判断承诺能否确定性交付。
+    evidence_ids:
+    - ev-9f0fb659bf577e93
+  next_validation: 收集 Assert 的官方产品页或文档，确认其审查输入、AI 执行动作与交付结果。
+  market: ''
+  job: 开发团队在合并代码前审查变更，需要判断改动是否引入缺陷或偏离需求。
+  job_en: Development teams review code changes before merge to judge whether they introduce defects or
+    deviate from requirements.
+  pain: 材料未说明 Assert 针对的具体痛点；仅从软件审查这一任务看，人工逐行阅读差异耗时且容易漏看，但这是工作流推理，不是候选材料陈述的事实。
+  pain_en: The material does not state the specific pain Assert targets; from the software-review task
+    alone, manual line-by-line reading of diffs is time-consuming and error-prone, but this is workflow
+    inference, not a fact stated in the candidate material.
+  current_alternative: 材料未提及现有替代方式；软件团队通常使用人工代码审查或既有审查工具，但候选未说明 Assert 与它们的关系。
+  current_alternative_en: The material mentions no current alternative; software teams typically use manual
+    code review or existing review tools, but the candidate does not explain how Assert relates to them.
+  usage_reason: 无法判断。材料只有一句“一种新的软件审查方式”，没有说明产品通过什么具体动作减少哪一步负担，也没有用户反馈或客户案例支持选择动机。
+  usage_reason_en: Cannot be judged. The material offers only 'a new way to review software' and does
+    not explain what concrete action reduces which step's burden, nor is there user feedback or a customer
+    case supporting the choice motive.

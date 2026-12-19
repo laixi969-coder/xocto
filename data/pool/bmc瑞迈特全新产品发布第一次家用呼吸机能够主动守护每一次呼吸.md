@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZzF3N0gtc0o2
 summary: BMC瑞迈特全新产品发布：第一次，家用呼吸机能够主动守护每一次呼吸 Sohu
 first_seen: '2026-09-04T16:19:00Z'
 last_seen: '2026-09-05T00:07:08Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

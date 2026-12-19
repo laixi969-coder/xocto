@@ -1,6 +1,6 @@
 ---
 slug: datasette-import-from-url-01a1
-name: datasette-import-from-url 0.1a1
+name: datasette-import-from-url
 builder: ''
 category: ''
 summary_zh: ''
@@ -22,7 +22,7 @@ summary: 'Release: datasette-import-from-url 0.1a1 The other of the two new plug
   advent video . Tags: datasette'
 first_seen: '2026-12-19T01:18:33Z'
 last_seen: '2026-12-19T01:18:33Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:
@@ -33,7 +33,7 @@ sightings:
   kind: news
 ---
 
-# datasette-import-from-url 0.1a1
+# datasette-import-from-url
 
 Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today's advent video . Tags: datasette
 

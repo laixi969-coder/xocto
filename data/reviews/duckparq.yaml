@@ -1,0 +1,43 @@
+- id: req-initial-duckparq-2026-12-19
+  project_slug: duckparq
+  level: initial
+  reviewed_at: '2026-12-19T01:18:04Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图替代托管监控服务，但公开材料未说明采集、查询、告警和交付如何发生，无法判断痛点强度与使用价值。
+    evidence_ids:
+    - ev-d236f396079098fc
+  - gate: consensus
+    status: insufficient
+    reason: 社区讨论仅 6 分、1 条评论，属于关注度信号，不能证明开发者已采用或持续使用。
+    evidence_ids:
+    - ev-d236f396079098fc
+  - gate: model
+    status: insufficient
+    reason: 公开材料未说明付费方、定价或商业路径；作为开源项目，可能的模式是托管服务或企业支持，但这是推断。
+    evidence_ids:
+    - ev-d236f396079098fc
+  - gate: truth
+    status: insufficient
+    reason: 未说明数据采集协议、查询准确性、告警可靠性和部署要求，无法核对交付是否确定。
+    evidence_ids:
+    - ev-d236f396079098fc
+  next_validation: 收集 Duckparq 官方文档或仓库 README，确认采集协议、查询与告警能力、部署方式及许可证。
+  market: ''
+  job: 开发者在自托管环境中收集和查询应用日志与指标，以替代 Datadog 等托管监控服务。
+  job_en: Developers collect and query application logs and metrics in self-hosted environments as an
+    alternative to hosted monitoring services like Datadog.
+  pain: 托管监控服务可能带来成本、数据驻留或供应商锁定问题；但公开材料只有一句定位，未说明具体痛点、用户抱怨或采用行为。
+  pain_en: Hosted monitoring services may bring cost, data residency, or vendor lock-in issues; however,
+    public materials contain only a one-line positioning and no specific pain points, user complaints,
+    or adoption behavior.
+  current_alternative: 开发者通常使用 Datadog 等托管监控服务，或自建 Prometheus、Grafana、Loki 等开源组件。
+  current_alternative_en: Developers typically use hosted monitoring services like Datadog or self-host
+    open-source components such as Prometheus, Grafana, and Loki.
+  usage_reason: 推断：若单个二进制配合 DuckDB 和对象存储能减少自建监控的组件数量与运维负担，成本敏感或需数据驻留的团队可能选择它；公开材料未说明部署复杂度、查询能力或告警是否可用。
+  usage_reason_en: 'Inference: if a single binary with DuckDB and object storage reduces the number of
+    components and operational burden of self-hosted monitoring, cost-sensitive or data-residency-constrained
+    teams may choose it; public materials do not show deployment complexity, query capability, or alerting.'

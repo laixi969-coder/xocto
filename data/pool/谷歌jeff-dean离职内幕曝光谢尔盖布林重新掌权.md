@@ -21,7 +21,7 @@ canonical_url: https://qbitai.com/2026/12/517864.html
 summary: 还是算力的问题
 first_seen: '2026-12-19T01:18:33Z'
 last_seen: '2026-12-19T01:18:33Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

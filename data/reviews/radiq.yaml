@@ -1,0 +1,42 @@
+- id: req-initial-radiq-2026-12-19
+  project_slug: radiq
+  level: initial
+  reviewed_at: '2026-12-19T01:18:04Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它针对重复性办公操作耗时且自动化配置门槛高的问题，需求结构成立，但具体识别与交付方式未披露。
+    evidence_ids:
+    - ev-e2e84824343e0c97
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品页一句描述，缺少用户评价、采用或案例证据。
+    evidence_ids:
+    - ev-e2e84824343e0c97
+  - gate: model
+    status: insufficient
+    reason: 公开材料未说明定价、目标客户与付费方式。
+    evidence_ids:
+    - ev-e2e84824343e0c97
+  - gate: truth
+    status: insufficient
+    reason: 自动生成流程的准确性与人工确认边界未披露，交付确定性无法判断。
+    evidence_ids:
+    - ev-e2e84824343e0c97
+  next_validation: 收集 Radiq 官方产品页或文档中关于可识别的重复工作类型、生成流程的交付形式与定价的公开说明。
+  market: ''
+  job: 办公人员或运营人员在日常工作中反复执行相同操作时，需要识别重复工作并生成自动化流程，减少手工重复。
+  job_en: Office or operations staff who repeatedly perform the same actions at work need to identify
+    repetitive work and generate automation flows to reduce manual repetition.
+  pain: 重复性操作占用大量时间，而自行搭建自动化流程需要理解工具配置，门槛较高。
+  pain_en: Repetitive actions consume significant time, while building automation flows oneself requires
+    understanding tool configuration and has a high barrier.
+  current_alternative: 手工重复操作，或使用 Zapier 等工具手动配置自动化规则。
+  current_alternative_en: Manual repetition, or manually configuring automation rules in tools such as
+    Zapier.
+  usage_reason: 推断：相比手工配置自动化规则，它声称能自动发现重复工作并生成流程，减少识别与配置步骤，因此不熟悉自动化工具的办公人员会选择它；具体机制仍待核验。
+  usage_reason_en: 'Inference: compared with manually configuring automation rules, it claims to automatically
+    discover repetitive work and generate flows, reducing identification and configuration steps, so office
+    staff unfamiliar with automation tools would choose it; the specific mechanism remains to be verified.'

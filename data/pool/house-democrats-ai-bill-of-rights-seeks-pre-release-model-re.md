@@ -1,11 +1,13 @@
 ---
 slug: house-democrats-ai-bill-of-rights-seeks-pre-release-model-re
-name: House Democrats' AI Bill of Rights seeks pre-release model reviews
+name: AI Bill of Rights
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: 美国众议院民主党人于 2026 年 12 月 16 日提出 AI 权利法案，要求模型在发布前接受审查。若该提案推进，模型发布节奏与合规成本将上升，AI 应用的交付周期和上线门槛也会随之改变；目前仅为提案，尚未成为生效政策。
 inspiration: ''
-summary_en: ''
+summary_en: U.S. House Democrats introduced an AI Bill of Rights on December 16, 2026 that seeks pre-release
+  reviews of models. If advanced, it would raise compliance costs and slow model release cadence, changing
+  delivery timelines and launch barriers for AI applications; it remains a proposal, not enacted policy.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -21,7 +23,7 @@ canonical_url: https://news.google.com/rss/articles/CBMilwFBVV95cUxPZUt3cXV1NlBE
 summary: House Democrats' AI Bill of Rights seeks pre-release model reviews MLQ.ai
 first_seen: '2026-12-19T01:18:40Z'
 last_seen: '2026-12-19T01:18:40Z'
-status: pending_filter
+status: market_context
 sources:
 - newssearch
 sightings:
@@ -32,7 +34,7 @@ sightings:
   kind: news
 ---
 
-# House Democrats' AI Bill of Rights seeks pre-release model reviews
+# AI Bill of Rights
 
 House Democrats' AI Bill of Rights seeks pre-release model reviews MLQ.ai
 

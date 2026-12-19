@@ -1,0 +1,42 @@
+- id: req-initial-cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-2-2026-12-19
+  project_slug: cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-2
+  level: initial
+  reviewed_at: '2026-12-19T01:18:40Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决智能体上线前权限与数据触达审查的需求，痛点在于传统账号级审查覆盖不到自主行为路径。
+    evidence_ids:
+    - ev-66324eb630b5d9a0
+  - gate: consensus
+    status: insufficient
+    reason: 仅有融资报道，未见客户采用或安全团队使用反馈，场景强度尚缺公开佐证。
+    evidence_ids:
+    - ev-66324eb630b5d9a0
+  - gate: model
+    status: insufficient
+    reason: 报道未披露定价、计费方式或买方采购路径，收入模式无法核验。
+    evidence_ids:
+    - ev-66324eb630b5d9a0
+  - gate: truth
+    status: insufficient
+    reason: 未见产品文档或实测，无法确认检查能否确定性交付放行结论及人工复核边界。
+    evidence_ids:
+    - ev-66324eb630b5d9a0
+  next_validation: 收集 Cyera 官方产品页或文档，核验其智能体安全检查的具体流程、交付物与定价。
+  market: ''
+  job: 企业安全团队在把 AI 智能体接入内部系统前，检查它能触达哪些数据与权限，判断越权或泄露风险并决定是否放行。
+  job_en: Enterprise security teams inspect which data and permissions an AI agent can reach before connecting
+    it to internal systems, judge overreach or leakage risk, and decide whether to approve it.
+  pain: 智能体会自主调用工具和读取数据，传统按账号做的权限审查覆盖不到它的行为路径，一旦越权，泄露难以事后追回。
+  pain_en: Agents autonomously call tools and read data, so traditional account-based permission review
+    does not cover their behavior paths; once overreach happens, leakage is hard to undo.
+  current_alternative: 安全团队靠人工梳理智能体的工具清单与数据访问范围，或用通用安全工具做静态权限检查。
+  current_alternative_en: Security teams manually map an agent's tool list and data access scope, or run
+    static permission checks with general security tools.
+  usage_reason: 推断：它把智能体的权限与数据触达范围集中检查并给出放行判断，省去安全团队逐项人工梳理工具清单的一步，因此数据敏感行业在智能体上线审批时会选择它。
+  usage_reason_en: 'Inference: it consolidates an agent''s permissions and data reach into one check and
+    returns an approval verdict, removing the step of manually mapping the tool list, so data-sensitive
+    sectors would choose it at agent launch approval.'

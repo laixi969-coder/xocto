@@ -1,0 +1,42 @@
+- id: req-initial-rustyard-2026-12-19
+  project_slug: rustyard
+  level: initial
+  reviewed_at: '2026-12-19T01:18:08Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 Rust 应用查找、安装和分发缺少统一入口的需求，痛点在于来源分散；安装与审核机制仍待核验。
+    evidence_ids:
+    - ev-c929e142ef0737af
+  - gate: consensus
+    status: insufficient
+    reason: 有仓库关注度，但缺少开发者反馈或采用案例，无法判断场景共识。
+    evidence_ids:
+    - ev-c929e142ef0737af
+  - gate: model
+    status: insufficient
+    reason: 项目免费开源，未披露付费路径或买方；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-c929e142ef0737af
+  - gate: truth
+    status: insufficient
+    reason: 未说明应用审核、安全验证和安装交付边界，交付确定性无法核验。
+    evidence_ids:
+    - ev-c929e142ef0737af
+  next_validation: 收集 rustyard 官方文档或仓库说明，核验其应用审核、安全验证与安装流程。
+  market: ''
+  job: Rust 开发者或 AI 代理需要查找、安装和分发 Rust 应用，并获取可用的应用清单。
+  job_en: Rust developers or AI agents need to find, install, and distribute Rust apps and obtain a usable
+    app listing.
+  pain: Rust 应用分散在不同来源，缺少统一的分发入口，代理也难以直接检索和获取；这是基于任务结构的推断。
+  pain_en: Rust apps are scattered across sources without a unified distribution entry, and agents struggle
+    to search and retrieve them directly; this is inferred from the task structure.
+  current_alternative: 从代码仓库、个人网站或包管理器分别查找和安装。
+  current_alternative_en: Searching and installing separately from code repositories, personal sites,
+    or package managers.
+  usage_reason: 推断：若 rustyard 提供统一注册表和代理可调用的接口，可减少逐个来源查找和手工安装这一步，适合需要批量获取 Rust 应用的开发者或代理。
+  usage_reason_en: 'Inference: if rustyard provides a unified registry and agent-callable interfaces,
+    it removes source-by-source searching and manual installation, suiting developers or agents acquiring
+    Rust apps at scale.'

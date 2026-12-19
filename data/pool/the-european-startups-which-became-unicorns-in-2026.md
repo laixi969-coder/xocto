@@ -21,7 +21,7 @@ canonical_url: https://sifted.eu/articles/the-european-startups-which-became-uni
 summary: ''
 first_seen: '2026-12-19T01:18:33Z'
 last_seen: '2026-12-19T01:18:33Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

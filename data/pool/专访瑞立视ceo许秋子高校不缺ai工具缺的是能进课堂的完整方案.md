@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSXZaVTBsOXJY
 summary: 专访瑞立视CEO许秋子：高校不缺AI工具，缺的是能进课堂的完整方案 Sohu
 first_seen: '2026-12-19T01:18:40Z'
 last_seen: '2026-12-19T01:18:40Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

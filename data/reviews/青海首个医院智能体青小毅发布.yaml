@@ -1,0 +1,43 @@
+- id: req-initial-青海首个医院智能体青小毅发布-2026-12-19
+  project_slug: 青海首个医院智能体青小毅发布
+  level: initial
+  reviewed_at: '2026-12-19T01:18:40Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 报道仅称“医院智能体”发布，未说明解决什么患者任务、痛点与交付，价值结构无法还原。
+    evidence_ids:
+    - ev-d7592e644045219e
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：缺少使用规模、患者反馈或医院采用范围，无法判断场景共识。
+    evidence_ids:
+    - ev-d7592e644045219e
+  - gate: model
+    status: insufficient
+    reason: 未进入：未披露建设方、付费方或采购方式，商业模式无从判断。
+    evidence_ids:
+    - ev-d7592e644045219e
+  - gate: truth
+    status: insufficient
+    reason: 未进入：缺少功能说明与医疗场景下的人工确认边界，交付确定性无法核验。
+    evidence_ids:
+    - ev-d7592e644045219e
+  next_validation: 查找发布该智能体的医院或青海卫健部门的官方公告，确认其具体功能、上线科室与患者使用范围。
+  market: ''
+  job: 医院患者服务人员在患者就诊咨询或导诊时处理患者提问，需要给出准确的就医指引。
+  job_en: Hospital patient-service staff handle patient inquiries during consultation or triage and need
+    to give accurate care guidance.
+  pain: 公开材料未说明“青小毅”针对的具体痛点；从医院智能体的常见定位推断，患者咨询量大、重复问题多，人工答复占用导诊与客服人力。
+  pain_en: The public material does not state the specific pain point Qingxiaoyi targets; inferring from
+    typical hospital-agent positioning, patient inquiries are high-volume and repetitive, consuming triage
+    and service staff time.
+  current_alternative: 公开材料未披露现有替代方式；推断医院目前依靠人工导诊台、电话咨询或院内自助机处理同类问题。
+  current_alternative_en: The public material does not disclose current alternatives; inferred that hospitals
+    currently rely on staffed triage desks, phone consultation, or self-service kiosks for similar questions.
+  usage_reason: 推断：若该智能体能直接回答常见就医问题并给出指引，可减少患者排队询问和人工重复答复；但报道未说明其功能与交付，无法确认相较人工导诊的具体改善。
+  usage_reason_en: 'Inference: if the agent can directly answer common care questions and give guidance,
+    it could reduce queuing and repeated manual replies; the report does not describe its functions or
+    output, so the concrete improvement over staffed triage cannot be confirmed.'

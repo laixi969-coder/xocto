@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiW0FVX3lxTE9OaEJKTGQwak5y
 summary: AI服务灰色交易揭秘：闲鱼平台上的暗语生态与规避策略 Baidu AI Cloud
 first_seen: '2026-12-19T01:18:40Z'
 last_seen: '2026-12-19T01:18:40Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

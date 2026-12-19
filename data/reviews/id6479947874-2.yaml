@@ -1,0 +1,39 @@
+- id: req-initial-id6479947874-2-2026-12-19
+  project_slug: id6479947874-2
+  level: initial
+  reviewed_at: '2026-12-19T01:18:04Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它解决待办与日程分离的切换负担，但材料未说明 AI 动作，价值可能只是普通日历功能。
+    evidence_ids:
+    - ev-470c16bdbae6397d
+  - gate: consensus
+    status: insufficient
+    reason: 仅有社区帖子的少量讨论，没有采用或留存证据。
+    evidence_ids:
+    - ev-470c16bdbae6397d
+  - gate: model
+    status: insufficient
+    reason: 未披露定价，个人订阅或应用内购买是判断而非事实。
+    evidence_ids:
+    - ev-470c16bdbae6397d
+  - gate: truth
+    status: insufficient
+    reason: AI 是否参与任务拆解或排期尚未核验，交付确定性不明。
+    evidence_ids:
+    - ev-470c16bdbae6397d
+  next_validation: 收集 Zesfy 应用商店页面或官方说明中关于 AI 功能、定价和用户评价的公开内容。
+  market: ''
+  job: 个人用户在安排日程时，把待办事项直接写进对应事件，完成当天的时间规划。
+  job_en: Individuals write to-dos directly into the matching event while scheduling, completing their
+    daily time plan.
+  pain: 待办和日程分属两个应用，用户需要在两者之间来回切换并手动同步。
+  pain_en: To-dos and schedules live in two apps, forcing users to switch back and forth and sync manually.
+  current_alternative: 同时使用日历应用和待办应用，或把待办写在日程备注里。
+  current_alternative_en: Using a calendar app and a to-do app together, or writing to-dos in event notes.
+  usage_reason: 推断：把待办并入事件可减少一次应用切换，但材料未说明 AI 的具体动作，无法判断它相较现有日历备注有何不可替代之处。
+  usage_reason_en: 'Inference: merging to-dos into events saves one app switch, but the material does
+    not describe the AI action, so it is unclear what makes it irreplaceable versus existing event notes.'

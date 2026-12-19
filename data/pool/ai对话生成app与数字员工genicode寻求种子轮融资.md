@@ -1,6 +1,6 @@
 ---
 slug: ai对话生成app与数字员工genicode寻求种子轮融资
-name: AI对话生成APP与数字员工，GeniCode寻求种子轮融资
+name: GeniCode
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiUEFVX3lxTE1IRmRtTHVMVVBQ
 summary: AI对话生成APP与数字员工，GeniCode寻求种子轮融资 36Kr
 first_seen: '2026-12-19T01:18:40Z'
 last_seen: '2026-12-19T01:18:40Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# AI对话生成APP与数字员工，GeniCode寻求种子轮融资
+# GeniCode
 
 AI对话生成APP与数字员工，GeniCode寻求种子轮融资 36Kr
 

@@ -1,0 +1,43 @@
+- id: req-initial-axiomzero-2026-12-19
+  project_slug: axiomzero
+  level: initial
+  reviewed_at: '2026-12-19T01:18:04Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决数千万条规则无法逐条手写证明、有限枚举又不能给出普遍证明的问题，属于形式化验证中的刚性任务。
+    evidence_ids:
+    - ev-6b41f2301c3080ea
+  - gate: consensus
+    status: insufficient
+    reason: 社区讨论仅 5 分、0 评论，尚无研究者采用、引用或复现的公开记录。
+    evidence_ids:
+    - ev-6b41f2301c3080ea
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未披露付费路径；可能来自研究资助、高校采购或验证服务，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-6b41f2301c3080ea
+  - gate: truth
+    status: insufficient
+    reason: 规模声明尚无独立复现或证明检查记录，交付确定性未核验。
+    evidence_ids:
+    - ev-6b41f2301c3080ea
+  next_validation: 收集该仓库的 README、证明脚本与可复现的 Lean 4 检查记录，确认 34,846,916 条证明可被独立复现。
+  market: ''
+  job: 形式化验证研究者或数学软件工程师在需要批量核验可逆二维 Moore 元胞自动机性质时，处理候选规则集与 Lean 4 证明脚本，要得到可机器检查的证明结果。
+  job_en: Formal verification researchers or mathematical software engineers batch-checking reversibility
+    properties of 2D Moore cellular automata, processing candidate rule sets and Lean 4 proof scripts
+    to obtain machine-checkable proofs.
+  pain: 逐条手写或人工推导数千万个规则的证明不可行，且人工检查容易遗漏边界情形。
+  pain_en: Hand-writing or manually deriving proofs for tens of millions of rules is infeasible, and human
+    checking easily misses boundary cases.
+  current_alternative: 研究者通常针对单个规则手写 Lean 证明，或用脚本做有限枚举测试，后者不能给出机器可检查的普遍证明。
+  current_alternative_en: Researchers typically hand-write Lean proofs for individual rules or run scripted
+    finite enumeration tests, which cannot yield machine-checkable universal proofs.
+  usage_reason: 推断：若该仓库确实提供可复现的批量证明生成流程，研究者可直接获得 Lean 4 可检查的证明，省去逐条构造证明的步骤；目前公开材料只有规模声明，缺少输入输出与复现说明。
+  usage_reason_en: 'Inference: if the repository truly provides a reproducible batch proof-generation
+    workflow, researchers can directly obtain Lean 4-checkable proofs and skip constructing proofs one
+    by one; public material currently has only a scale claim and lacks input-output and reproduction details.'

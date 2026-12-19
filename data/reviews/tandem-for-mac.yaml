@@ -1,0 +1,40 @@
+- id: req-initial-tandem-for-mac-2026-12-19
+  project_slug: tandem-for-mac
+  level: initial
+  reviewed_at: '2026-12-19T01:18:04Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图用语音代理完成 Mac 本机操作，但未说明具体任务、旧流程与不采用的后果，痛点强度无法判断。
+    evidence_ids:
+    - ev-fb000aae7d61db57
+  - gate: consensus
+    status: insufficient
+    reason: 仅有发布信息，无用户反馈、采用或使用数据，无法判断场景是否成立。
+    evidence_ids:
+    - ev-fb000aae7d61db57
+  - gate: model
+    status: insufficient
+    reason: 开源项目，未披露定价、付费路径或商业交付方式。
+    evidence_ids:
+    - ev-fb000aae7d61db57
+  - gate: truth
+    status: insufficient
+    reason: 未说明代理可执行的动作范围、权限边界与人工确认方式，交付确定性未知。
+    evidence_ids:
+    - ev-fb000aae7d61db57
+  next_validation: 收集 Tandem for Mac 的官方仓库 README 或演示，确认其可执行的本机动作、权限边界与交付结果。
+  market: ''
+  job: Mac 用户在不方便用键盘时，用语音让代理完成本机操作任务。
+  job_en: Mac users use voice to have an agent complete local tasks when typing is inconvenient.
+  pain: 公开材料只说明它是语音代理，未说明替代了哪一步手工操作，也未说明不采用会失去什么。
+  pain_en: Public materials only say it is a voice agent; they do not state which manual step it replaces
+    or what is lost by not using it.
+  current_alternative: Mac 自带的语音听写、Siri 或手动键盘操作。
+  current_alternative_en: Mac built-in dictation, Siri, or manual keyboard operation.
+  usage_reason: 推断：若代理能稳定执行本机动作，用户可省去手动点击和切换窗口；但具体动作与交付未披露，选择理由尚不成立。
+  usage_reason_en: 'Inference: if the agent reliably performs local actions, users could skip manual clicking
+    and window switching; but the actions and deliverables are undisclosed, so the reason to choose it
+    is not yet established.'

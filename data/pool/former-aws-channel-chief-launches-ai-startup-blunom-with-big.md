@@ -1,6 +1,6 @@
 ---
 slug: former-aws-channel-chief-launches-ai-startup-blunom-with-big
-name: Former AWS Channel Chief Launches AI Startup Blunom With Big Partner Plans
+name: Blunom
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZkFsS1dTb1ZQ
 summary: Former AWS Channel Chief Launches AI Startup Blunom With Big Partner Plans CRN
 first_seen: '2026-12-19T01:18:40Z'
 last_seen: '2026-12-19T01:18:40Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# Former AWS Channel Chief Launches AI Startup Blunom With Big Partner Plans
+# Blunom
 
 Former AWS Channel Chief Launches AI Startup Blunom With Big Partner Plans CRN
 

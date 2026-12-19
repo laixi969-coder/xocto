@@ -1,0 +1,42 @@
+- id: req-initial-深圳龙岗发布龙爱企人工智能体-2026-12-19
+  project_slug: 深圳龙岗发布龙爱企人工智能体
+  level: initial
+  reviewed_at: '2026-09-05T00:07:08Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决企业办事中的政策查询与材料准备问题，但公开材料未说明具体动作与交付，痛点强度无法判断。
+    evidence_ids:
+    - ev-7cf54e50711eb914
+  - gate: consensus
+    status: insufficient
+    reason: 仅有发布报道，未见企业使用反馈或采用数据，无法判断场景是否被接受。
+    evidence_ids:
+    - ev-7cf54e50711eb914
+  - gate: model
+    status: insufficient
+    reason: 未披露由谁付费、是否收费或政府采购安排，商业模式无法判断。
+    evidence_ids:
+    - ev-7cf54e50711eb914
+  - gate: truth
+    status: insufficient
+    reason: 未说明人工审核边界与办理结果是否可核对，交付确定性无法评估。
+    evidence_ids:
+    - ev-7cf54e50711eb914
+  next_validation: 查找龙岗区政府或人民网关于龙爱企的完整发布稿，确认其接收的材料、执行动作与交付结果。
+  market: ''
+  job: 中小企业主在办理政务或政策申报时，需要把企业材料交给一个能给出办理指引的助手，以完成申报或咨询任务。
+  job_en: Small-business owners handling government or policy filings need an assistant that takes company
+    materials and returns filing guidance to complete an application or consultation.
+  pain: 企业办事常需在多个窗口和网站间反复查询政策、准备材料，公开材料未说明龙爱企具体缓解哪一步。
+  pain_en: Firms often shuttle between counters and websites to check policies and prepare materials;
+    public materials do not say which step Long'aiqi eases.
+  current_alternative: 线下政务窗口、政府网站与电话咨询，以及企业自行检索政策文件。
+  current_alternative_en: In-person government counters, official websites and phone hotlines, plus firms
+    searching policy documents themselves.
+  usage_reason: 推断：若该智能体能直接读取企业材料并给出可执行的办理指引，企业可省去逐项比对政策与材料清单的步骤；但公开材料未披露其输入与交付，尚无法确认这一因果。
+  usage_reason_en: 'Inference: if the agent can read company materials and return actionable filing guidance,
+    firms could skip manually cross-checking policies against checklists; public materials do not disclose
+    its inputs or outputs, so this causal link is unconfirmed.'

@@ -1,6 +1,6 @@
 ---
 slug: 创造奇迹腾势z量产电车纽北圈速第一
-name: 创造奇迹！腾势Z量产电车纽北圈速第一
+name: 腾势Z Racing
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://qbitai.com/2026/12/517984.html
 summary: 腾势Z Racing赛道版在纽北赛道以量产交付规格完成完整圈速挑战，夺得量产电车纽北圈速第一
 first_seen: '2026-12-19T01:18:33Z'
 last_seen: '2026-12-19T01:18:33Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# 创造奇迹！腾势Z量产电车纽北圈速第一
+# 腾势Z Racing
 
 腾势Z Racing赛道版在纽北赛道以量产交付规格完成完整圈速挑战，夺得量产电车纽北圈速第一
 

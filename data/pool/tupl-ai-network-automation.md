@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiPEFVX3lxTE1WQTMzXzdjU2Fn
 summary: Tupl - AI network automation yespress.io
 first_seen: '2026-12-19T01:18:40Z'
 last_seen: '2026-12-19T01:18:40Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

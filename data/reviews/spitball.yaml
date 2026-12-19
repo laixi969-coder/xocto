@@ -1,0 +1,42 @@
+- id: req-initial-spitball-2026-12-19
+  project_slug: spitball
+  level: initial
+  reviewed_at: '2026-12-19T01:18:04Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决头脑风暴想法难以快速变成可运行原型的问题，痛点来自手工原型耗时；具体交付仍待核验。
+    evidence_ids:
+    - ev-979aa16cbafa585a
+  - gate: consensus
+    status: insufficient
+    reason: 仅有发布信息，没有团队采用、评价或持续使用证据。
+    evidence_ids:
+    - ev-979aa16cbafa585a
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与付费方式，买方可能是产品团队，但收入路径尚未核验。
+    evidence_ids:
+    - ev-979aa16cbafa585a
+  - gate: truth
+    status: insufficient
+    reason: 未说明生成原型的完整度、可运行范围及人工确认环节，交付确定性未知。
+    evidence_ids:
+    - ev-979aa16cbafa585a
+  next_validation: 收集 Spitball 官方产品页或演示，确认头脑风暴输入格式、生成原型的可运行范围及人工确认环节。
+  market: ''
+  job: 产品团队在头脑风暴后，把讨论记录转化为可运行原型，用于验证想法或向利益相关方演示。
+  job_en: Product teams convert brainstorm notes into working prototypes after discussions, to validate
+    ideas or demo to stakeholders.
+  pain: 头脑风暴产出的想法常停留在文档或白板，手工做原型耗时，导致想法验证被推迟。
+  pain_en: Brainstorm ideas often stay in documents or whiteboards, and hand-building prototypes is slow,
+    delaying validation.
+  current_alternative: 会后由设计师或开发者手工搭建原型，或使用通用建站与原型工具。
+  current_alternative_en: Designers or developers hand-build prototypes after the meeting, or teams use
+    general website and prototyping tools.
+  usage_reason: 推断：若产品能把讨论内容直接转成可运行原型，团队可省去会后手工编码这一步，因此会在需要快速验证想法时选择它；生成质量尚未核验。
+  usage_reason_en: 'Inference: if the product turns discussion directly into a working prototype, teams
+    skip post-meeting manual coding, so they would choose it when rapid validation is needed; output quality
+    is unverified.'

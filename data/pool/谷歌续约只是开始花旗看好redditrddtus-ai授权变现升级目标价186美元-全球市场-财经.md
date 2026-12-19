@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiYEFVX3lxTFBERVpadGJJakdZ
 summary: 谷歌续约只是开始？花旗看好Reddit(RDDT.US) AI授权变现升级，目标价186美元_全球市场_财经 证券之星
 first_seen: '2026-12-19T01:18:40Z'
 last_seen: '2026-12-19T01:18:40Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

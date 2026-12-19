@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9HZi1uRk9lSHNF
 summary: 创投新一线 | 成立仅一个月，北斗副总师创办的时空AI公司获融资 泰伯网
 first_seen: '2026-12-19T01:18:40Z'
 last_seen: '2026-12-19T01:18:40Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

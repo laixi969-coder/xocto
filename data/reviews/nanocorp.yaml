@@ -1,0 +1,42 @@
+- id: req-initial-nanocorp-2026-12-19
+  project_slug: nanocorp
+  level: initial
+  reviewed_at: '2026-12-19T01:18:04Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决非技术店主把商品资料变成可营业网店的需求，痛点在上线配置与多步骤返工；具体交付边界仍不清。
+    evidence_ids:
+    - ev-44b96b5e2740e749
+  - gate: consensus
+    status: insufficient
+    reason: 只有发布说明，没有用户反馈、客户案例或采用数据，无法判断店主是否认可代理执行。
+    evidence_ids:
+    - ev-44b96b5e2740e749
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、买方或收费方式；可能向店主收费，也可能是代理平台订阅，均属推断。
+    evidence_ids:
+    - ev-44b96b5e2740e749
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明代理如何处理支付、合规和人工确认，无法核验上线结果能否确定性交付。
+    evidence_ids:
+    - ev-44b96b5e2740e749
+  next_validation: 收集 NanoCorp 官方产品页或演示，核验代理实际完成的步骤、人工确认点及可复现的上线结果。
+  market: ''
+  job: 个体创业者或小店主在准备开网店时，需要把商品资料变成可营业的店铺并完成上线。
+  job_en: An individual founder or small shop owner preparing to open an online store needs to turn product
+    materials into an operating store and complete launch.
+  pain: 开店涉及页面搭建、商品录入、支付与上线检查等多个步骤，非技术店主容易卡在配置和反复返工上。
+  pain_en: Opening a store involves page building, product entry, payments and launch checks; nontechnical
+    owners can get stuck in configuration and rework.
+  current_alternative: 使用建站平台模板、外包给自由职业者或代运营公司，或自己逐步配置。
+  current_alternative_en: Using website-builder templates, hiring freelancers or agencies, or configuring
+    each step manually.
+  usage_reason: 推断：若代理能直接完成页面、商品和上线检查，店主可少做跨工具配置与交接；但现有材料未证明这些动作能稳定交付，因此选择理由仍取决于可核验的上线结果。
+  usage_reason_en: 'Inference: if agents directly complete pages, products and launch checks, owners avoid
+    cross-tool configuration and handoffs. The materials do not prove reliable delivery, so the choice
+    depends on verifiable launch outcomes.'

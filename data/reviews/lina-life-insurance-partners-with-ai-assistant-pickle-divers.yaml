@@ -1,0 +1,45 @@
+- id: req-initial-lina-life-insurance-partners-with-ai-assistant-pickle-divers-2026-12-19
+  project_slug: lina-life-insurance-partners-with-ai-assistant-pickle-divers
+  level: initial
+  reviewed_at: '2026-12-19T01:18:40Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决保险客户咨询与保单解释的需求，痛点是条款复杂、人工坐席重复答复与转接；具体助手动作未披露，属结构推理。
+    evidence_ids:
+    - ev-eb3f599cf9ff845f
+  - gate: consensus
+    status: insufficient
+    reason: 仅有一则合作报道，未披露客户使用量、满意度或渠道覆盖范围，无法判断采用共识。
+    evidence_ids:
+    - ev-eb3f599cf9ff845f
+  - gate: model
+    status: insufficient
+    reason: 报道未说明 Pickle 的收费方式、由谁付费或与保险公司的分成安排，商业模式无法判断。
+    evidence_ids:
+    - ev-eb3f599cf9ff845f
+  - gate: truth
+    status: insufficient
+    reason: 未披露助手是否直接给出保险建议、是否需人工复核以及合规边界，交付确定性无法核验。
+    evidence_ids:
+    - ev-eb3f599cf9ff845f
+  next_validation: 查找 Lina Life Insurance 或 Pickle 官方发布的合作公告或服务页面，确认该助手承担的具体环节、上线渠道与人工复核安排。
+  market: ''
+  job: 投保人或保单持有人通过保险公司服务渠道咨询产品、解释保单条款或提交理赔材料时，需要得到准确答复并推进后续办理。
+  job_en: When policyholders or prospects contact an insurer's service channel to ask about products,
+    understand policy terms, or submit claims materials, they need accurate answers and progress toward
+    completion.
+  pain: 保险条款复杂、咨询量大，人工坐席需要反复解释同类问题并转接，客户等待时间长；这是基于保险服务流程的结构推理，报道未提供具体痛点数据。
+  pain_en: Insurance terms are complex and inquiry volume is high, so human agents repeatedly explain
+    similar questions and transfer cases while customers wait; this is structural reasoning about insurance
+    service workflows, and the report provides no specific pain-point data.
+  current_alternative: 电话客服、线下网点、官网 FAQ 与人工坐席转接。
+  current_alternative_en: Phone customer service, branch offices, website FAQs, and transfers to human
+    agents.
+  usage_reason: 推断：若 Pickle 能直接读取保单与客户问题并给出条款解释或办理指引，可减少客户在 FAQ 与人工坐席之间的往返；但报道未说明其具体动作，因此该选择理由尚未被事实支持。
+  usage_reason_en: 'Inference: if Pickle can directly read policies and customer questions to explain
+    terms or guide processing, it could reduce back-and-forth between FAQs and human agents; however,
+    the report does not describe its concrete actions, so this reason for choosing it is not yet factually
+    supported.'

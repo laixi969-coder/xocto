@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMicEFVX3lxTE15c3ZTQ3RpQWg1
 summary: CyberStrikeAI 替代方案：6 款智能体控制台与命令行工具 OrcaRouter
 first_seen: '2026-12-19T01:18:40Z'
 last_seen: '2026-12-19T01:18:40Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

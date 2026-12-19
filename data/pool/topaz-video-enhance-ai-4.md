@@ -23,7 +23,7 @@ summary: Topaz Video Enhance Ai 4; AI video upscaling and restoration for Window
   teams.
 first_seen: '2026-12-19T01:18:08Z'
 last_seen: '2026-12-19T01:18:08Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

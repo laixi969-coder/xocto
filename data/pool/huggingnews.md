@@ -3,13 +3,12 @@ slug: huggingnews
 name: Mistral 5 Flash and Nano
 builder: m0do1
 category: ''
-summary_zh: Mistral AI 于 2026 年 12 月发布 Mistral 5 Flash 与 Nano 两款模型，并宣称支持 100 万 token 上下文窗口。更长的上下文窗口意味着应用方可在单次调用中处理更大规模的文档与代码，可能降低分块与检索管线的工程成本；但输入未给出定价、吞吐或基准数据，对成本与竞争格局的实际影响尚无法判断（推断）。
+summary_zh: Mistral AI 于 2026 年 12 月 17 日发布 Mistral 5 Flash 与 Nano 两款模型，并宣称支持 1M 上下文窗口。该发布为应用开发者提供了新的长上下文模型选项，可能加剧长上下文推理场景的模型竞争；其对成本与采用的实际影响尚需后续数据验证（推断）。
 inspiration: ''
-summary_en: Mistral AI released the Mistral 5 Flash and Nano models in December 2026, stating a 1M-token
-  context window. Longer context windows let applications process larger documents and codebases in a
-  single call, potentially reducing chunking and retrieval pipeline engineering costs; however, the input
-  gives no pricing, throughput or benchmark data, so the actual effect on cost and competition cannot
-  be determined (inference).
+summary_en: Mistral AI released the Mistral 5 Flash and Nano models on December 17, 2026, with a claimed
+  1M context window. The release gives application developers new long-context model options and may intensify
+  competition in long-context inference; its actual effect on cost and adoption still requires later data
+  (inference).
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -25,7 +24,7 @@ canonical_url: https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-an
 summary: Mistral 5 Flash and Nano
 first_seen: '2026-12-18T01:30:15Z'
 last_seen: '2026-12-19T01:18:04Z'
-status: pending_filter
+status: market_context
 sources:
 - hackernews
 sightings:

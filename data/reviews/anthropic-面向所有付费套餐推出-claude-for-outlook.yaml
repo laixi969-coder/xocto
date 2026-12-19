@@ -1,0 +1,42 @@
+- id: req-initial-anthropic-面向所有付费套餐推出-claude-for-outlook-2026-12-19
+  project_slug: anthropic-面向所有付费套餐推出-claude-for-outlook
+  level: initial
+  reviewed_at: '2026-12-19T01:18:40Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决邮件与日程处理中逐封阅读、起草和协调时间的重复负担，旧做法是手动处理或复制到独立助手，结构上成立。
+    evidence_ids:
+    - ev-f28dd4e72bc4fba4
+  - gate: consensus
+    status: insufficient
+    reason: 仅见面向所有付费套餐推出的报道，缺少用户采用、评价或持续使用证据，强场景尚待观察。
+    evidence_ids:
+    - ev-f28dd4e72bc4fba4
+  - gate: model
+    status: insufficient
+    reason: 付费套餐覆盖说明存在订阅付费路径，但未披露该功能的单独定价或收入贡献。
+    evidence_ids:
+    - ev-f28dd4e72bc4fba4
+  - gate: truth
+    status: insufficient
+    reason: 邮件与日历操作涉及隐私与发送权限，材料未说明人工确认边界与数据安全措施。
+    evidence_ids:
+    - ev-f28dd4e72bc4fba4
+  next_validation: 收集 Anthropic 官方关于 Claude for Outlook 的功能说明与权限、数据安全文档，确认其读取范围与人工确认边界。
+  market: ''
+  job: 知识工作者在 Outlook 中面对大量往来邮件与日程时，需要起草回复、梳理邮件线索并安排会议。
+  job_en: Knowledge workers facing heavy email and calendar volume in Outlook need to draft replies, summarize
+    threads, and schedule meetings.
+  pain: 邮件与日程处理占用大量时间，逐封阅读、起草和协调时间重复且易遗漏。
+  pain_en: Email and calendar handling consumes substantial time; reading, drafting, and coordinating
+    times is repetitive and error-prone.
+  current_alternative: 手动在 Outlook 中逐封处理，或复制内容到独立聊天助手再粘贴回来。
+  current_alternative_en: Handling messages one by one in Outlook, or copying content into a standalone
+    chat assistant and pasting back.
+  usage_reason: 推断：Claude 直接在 Outlook 内读取邮件与日历并生成草稿或日程，省去复制粘贴与切换窗口的步骤，因此高频处理邮件的知识工作者会在日常沟通中选择它。
+  usage_reason_en: 'Inference: Claude reads email and calendar inside Outlook and produces drafts or schedule
+    entries, removing copy-paste and window-switching steps, so heavy email users would choose it for
+    daily communication.'

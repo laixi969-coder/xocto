@@ -21,7 +21,7 @@ canonical_url: https://sapphire-lang.org/playground
 summary: static language with arena-scoped prototypes (Python/Lua)
 first_seen: '2026-12-19T01:18:04Z'
 last_seen: '2026-12-19T01:18:04Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

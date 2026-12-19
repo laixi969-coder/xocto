@@ -1,0 +1,43 @@
+- id: req-initial-dreamshift-2026-12-19
+  project_slug: dreamshift
+  level: initial
+  reviewed_at: '2026-12-19T01:18:08Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决跨系统重复操作耗时、需人工盯守的问题，旧做法是人工复制粘贴或监督云端代理，结构上成立。
+    evidence_ids:
+    - ev-5ff26d0520b2cbf6
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标与分叉数显示关注，但缺少用户评价或客户案例说明持续使用。
+    evidence_ids:
+    - ev-5ff26d0520b2cbf6
+  - gate: model
+    status: insufficient
+    reason: 开源项目，付费路径未披露；可能来自企业自托管支持或托管服务，但这是判断而非事实。
+    evidence_ids:
+    - ev-5ff26d0520b2cbf6
+  - gate: truth
+    status: challenged
+    reason: 代理使用用户登录凭据执行操作，存在误操作与安全边界风险，交付确定性未核验。
+    evidence_ids:
+    - ev-5ff26d0520b2cbf6
+  next_validation: 收集仓库 issue 与讨论中用户对代理执行可靠性和安全边界的反馈。
+  market: ''
+  job: 运营或行政人员在处理跨系统重复任务时，让后台代理登录工具、执行多步操作，只把需要确认的结果交回。
+  job_en: Operations or admin staff handling repetitive cross-system tasks let a background agent log
+    into tools and run multi-step actions, returning only results that need confirmation.
+  pain: 跨系统重复操作耗时，人工盯着代理逐步执行又占用注意力，且把登录凭据交给云端代理有数据顾虑。
+  pain_en: Repetitive cross-system work is time-consuming, watching an agent step by step consumes attention,
+    and handing login credentials to a cloud agent raises data concerns.
+  current_alternative: 人工在多个后台系统间复制粘贴，或使用云端代理工具逐步监督执行。
+  current_alternative_en: Manually copying and pasting across back-office systems, or supervising cloud
+    agent tools step by step.
+  usage_reason: 推断：相较人工逐步操作或全程监督云端代理，自托管后台代理在用户工具与连接器上持续执行并只交回待确认项，减少盯守步骤并缓解凭据外泄顾虑，适合重视数据边界的小团队。
+  usage_reason_en: 'Inference: compared with manual step-by-step work or fully supervised cloud agents,
+    a self-hosted background agent runs continuously on the user''s tools and connectors and returns only
+    pending items, reducing monitoring steps and credential-leak concerns, which suits small teams that
+    care about data boundaries.'

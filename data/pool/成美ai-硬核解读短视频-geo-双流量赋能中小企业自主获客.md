@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiXkFVX3lxTE5YZWdGM3A1OU4x
 summary: 成美AI 硬核解读：短视频 + GEO 双流量赋能中小企业自主获客 CSDN
 first_seen: '2026-12-19T01:18:40Z'
 last_seen: '2026-12-19T01:18:40Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

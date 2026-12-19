@@ -1,0 +1,43 @@
+- id: req-initial-wisetom-2026-12-19
+  project_slug: wisetom
+  level: initial
+  reviewed_at: '2026-12-19T01:18:04Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决学习材料难以转化为练习和回忆检验的问题，复习是高频任务，手工制卡耗时且效果难核对，结构上成立。
+    evidence_ids:
+    - ev-d2b517c860be31bd
+  - gate: consensus
+    status: insufficient
+    reason: 仅有社区讨论的 13 个积分和 4 条评论，能说明有人关注，但没有用户反馈或采用规模证明复习者已形成使用共识。
+    evidence_ids:
+    - ev-d2b517c860be31bd
+  - gate: model
+    status: insufficient
+    reason: 公开材料未说明定价、付费方或按什么计费；学生个人付费或学校采购都是可能路径，但尚无事实支持。
+    evidence_ids:
+    - ev-d2b517c860be31bd
+  - gate: truth
+    status: insufficient
+    reason: 材料只给出“帮助学习和记住”的定位，未说明练习如何生成、答案如何核对以及记忆效果如何验证，交付确定性尚不清楚。
+    evidence_ids:
+    - ev-d2b517c860be31bd
+  next_validation: 收集 WiseTom 官方练习页面的可复现实测，记录输入一份学习材料后生成的练习形式、答案核对方式和输出结果。
+  market: ''
+  job: 学生或自学者在复习课程笔记、教材或阅读材料时，需要把材料转成可练习的问题并检验自己是否记住，以完成阶段性复习。
+  job_en: Students or self-learners reviewing course notes, textbooks, or reading materials need to turn
+    the material into practice questions and test whether they remember it, completing a review cycle.
+  pain: 仅靠重读材料容易产生“看懂了”的错觉，手工制作抽认卡或练习题又耗时，复习效果难以核对。
+  pain_en: Rereading material easily creates an illusion of understanding, while manually making flashcards
+    or practice questions is time-consuming and makes review results hard to check.
+  current_alternative: 用户通常用纸质笔记、Anki 等抽认卡工具手工录入，或直接让通用聊天助手出题，再自行整理和追踪。
+  current_alternative_en: Users typically use paper notes, manually enter cards into flashcard tools such
+    as Anki, or ask a general chat assistant for questions and then organize and track them themselves.
+  usage_reason: 推断：相较手工制卡或临时向聊天助手提问，WiseTom 若能把学习材料直接转成练习并给出回忆检验，就省去用户拆题、录入和整理答案的步骤；需要定期复习的学生或自学者更可能选择它。
+  usage_reason_en: 'Inference: compared with manual card-making or ad hoc chat prompts, if WiseTom turns
+    study material directly into exercises and tests recall, it removes the steps of breaking material
+    into questions, entering them, and organizing answers; students or self-learners with regular review
+    needs are more likely to choose it.'

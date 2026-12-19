@@ -1,0 +1,44 @@
+- id: req-initial-how-a-small-wealth-firm-puts-chatgpt-codex-and-dots-to-work-2026-12-19
+  project_slug: how-a-small-wealth-firm-puts-chatgpt-codex-and-dots-to-work
+  level: initial
+  reviewed_at: '2026-12-19T01:18:32Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决小机构文书与合规材料人工整理核对耗时、异常发现滞后的问题，旧做法是手工逐份处理，痛点具体。
+    evidence_ids:
+    - ev-497cde2759c6e821
+  - gate: consensus
+    status: insufficient
+    reason: 仅有厂商客户案例，未披露使用人数、采用范围或持续使用情况，无法判断共识强度。
+    evidence_ids:
+    - ev-497cde2759c6e821
+  - gate: model
+    status: insufficient
+    reason: 案例未说明买方、付费方式与金额，也未说明是自建还是采购，收入路径不明。
+    evidence_ids:
+    - ev-497cde2759c6e821
+  - gate: truth
+    status: insufficient
+    reason: 未披露核对结果的准确率与人工复核边界，交付能否稳定发生尚缺证据。
+    evidence_ids:
+    - ev-497cde2759c6e821
+  next_validation: 收集该客户案例的完整正文或后续公开材料，确认其文书整理与异常核对的具体流程、人工复核环节及是否披露付费或部署方式。
+  market: ''
+  job: 小型财富管理公司的顾问在客户开户与合规材料堆积时，用AI整理文书、搭建内部核对工具，并在问题扩大前发现异常。
+  job_en: Advisors at a small wealth management firm, facing a backlog of client onboarding and compliance
+    documents, use AI to organize paperwork, build internal checking tools and catch issues before they
+    grow.
+  pain: 文书与合规材料靠人工逐份整理和核对，耗时且容易漏掉异常，问题往往在扩大后才被发现。
+  pain_en: Paperwork and compliance materials are organized and checked manually one by one, which is
+    slow and prone to missing anomalies that surface only after they grow.
+  current_alternative: 顾问手工整理文书、用表格或现成办公软件逐项核对，或依赖外部顾问与通用聊天工具临时处理。
+  current_alternative_en: Advisors manually organize documents and check items in spreadsheets or off-the-shelf
+    office software, or rely on outside consultants and general chat tools for ad hoc work.
+  usage_reason: 推断：相较手工逐份整理与核对，该做法让模型直接读取文书并生成内部核对工具，减少人工翻找与逐项比对的一步，因此文书量大、人手有限的小型财富管理机构会在开户与合规节点选择它。
+  usage_reason_en: 'Inference: compared with manual document-by-document organizing and checking, this
+    lets the model read documents and generate internal checking tools, removing a step of manual searching
+    and item-by-item comparison, so small wealth firms with heavy paperwork and limited staff would choose
+    it at onboarding and compliance points.'

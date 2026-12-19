@@ -31,7 +31,7 @@ summary: What’s the most valuable thing an AI model can do for a biologist? Sa
   itself out of business? What scientists still have to do after an agent finishes its work The
 first_seen: '2026-12-19T01:18:33Z'
 last_seen: '2026-12-19T01:18:33Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

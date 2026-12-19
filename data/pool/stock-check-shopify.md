@@ -23,7 +23,7 @@ summary: 'stock-check-shopify. You run a site for editors and buyers of stock im
   images. FaceOnLive face recognition and liveness across platforms for identity verification.'
 first_seen: '2026-12-19T01:18:08Z'
 last_seen: '2026-12-19T01:18:08Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

@@ -1,0 +1,42 @@
+- id: req-initial-nightskill-2026-12-19
+  project_slug: nightskill
+  level: initial
+  reviewed_at: '2026-12-19T01:18:08Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决无 API 旧软件难以被代理调用的问题，痛点在手写封装与自动化脚本的维护；具体测试范围仍不清。
+    evidence_ids:
+    - ev-887b1370345ad6f3
+  - gate: consensus
+    status: insufficient
+    reason: 只有项目说明和仓库关注度，没有用户反馈、客户案例或持续使用证据，无法判断开发者是否认可。
+    evidence_ids:
+    - ev-887b1370345ad6f3
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露商业收费方式；可能靠企业部署或服务收费，也可能是社区项目，均属推断。
+    evidence_ids:
+    - ev-887b1370345ad6f3
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明沙箱学习如何处理登录、权限、异常和界面变化，无法核验工具能否稳定执行。
+    evidence_ids:
+    - ev-887b1370345ad6f3
+  next_validation: 收集 nightskill 仓库的 issue、讨论或可复现实测，核验生成工具在登录、权限和异常场景下的执行结果。
+  market: ''
+  job: 开发者在需要让 AI 代理操作没有 API 的内部网页或桌面软件时，要把应用变成可调用的工具。
+  job_en: A developer who needs an AI agent to operate internal web or desktop software without APIs must
+    turn the app into callable tools.
+  pain: 旧软件没有接口，开发者要手工封装或编写自动化脚本，登录、权限和界面变化都会增加维护负担。
+  pain_en: Legacy software lacks interfaces, so developers manually wrap them or write automation scripts;
+    login, permissions and UI changes add maintenance burden.
+  current_alternative: 手工编写接口封装、RPA 脚本或浏览器自动化，或要求软件厂商提供 API。
+  current_alternative_en: Manually writing interface wrappers, RPA scripts or browser automation, or asking
+    vendors for APIs.
+  usage_reason: 推断：若沙箱学习能一次生成可测试的工具，开发者可少做逐接口封装和脚本维护；但材料未证明测试覆盖与稳定性，选择理由仍取决于可核验的执行结果。
+  usage_reason_en: 'Inference: if sandbox learning generates testable tools in one pass, developers avoid
+    per-interface wrapping and script maintenance. The materials do not prove coverage or stability, so
+    the choice depends on verifiable execution outcomes.'

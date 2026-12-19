@@ -74,3 +74,44 @@
   usage_reason: 它承诺用更直接的方式完成这项任务：开发者、AI 工程师；具体采用动机与持续使用情况尚未核验。
   usage_reason_en: 'It promises a simpler way to complete this job: Developers, AI Engineers The exact
     adoption motive and repeat use are not yet verified.'
+- id: req-initial-lanes-2026-12-19
+  project_slug: lanes
+  level: initial
+  reviewed_at: '2026-09-10T05:13:24Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决并行编码代理的数据与权限配置及改动核对问题，旧做法是手工复制密钥与上下文，痛点具体；但交付细节未披露。
+    evidence_ids:
+    - ev-d73705fa671f0811
+  - gate: consensus
+    status: insufficient
+    reason: 仅有少量社区讨论和一条更新日志，没有用户反馈或客户案例说明团队是否真的采用。
+    evidence_ids:
+    - ev-d73705fa671f0811
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、买方或收费方式，无法判断钱来自团队订阅还是其他路径。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 权限控制与改动追溯能否确定性交付未在材料中说明，安全边界也缺少证据。
+    evidence_ids:
+    - ev-d73705fa671f0811
+  next_validation: 收集 lanes 官方文档或定价页，确认其代理权限配置与改动追溯的具体交付方式及收费模式。
+  market: ''
+  job: 开发团队在并行运行多个编码代理时，需要为每个代理配置数据访问与上下文，并核对它们产出的代码改动。
+  job_en: Development teams running multiple coding agents in parallel need to configure each agent's
+    data access and context and review the code changes they produce.
+  pain: 多个代理各自持有不同的数据与权限，配置分散且容易越权，改动来源难以追溯，团队要花时间逐项核对。
+  pain_en: Multiple agents each hold different data and permissions, configuration is scattered and prone
+    to overreach, change provenance is hard to trace, and teams spend time checking each item.
+  current_alternative: 团队通常手动为每个代理复制密钥和上下文，或依赖各代理自带的配置，再靠代码评审人工把关。
+  current_alternative_en: Teams typically copy keys and context to each agent by hand, or rely on each
+    agent's own configuration, then rely on manual code review for control.
+  usage_reason: 推断：lanes 把数据、访问与上下文集中配置给每个代理，减少逐个代理手工配权限和事后追查改动来源的步骤，因此并行运行多个代理且需要审计的团队会在任务量上升时选择它。
+  usage_reason_en: 'Inference: lanes centralizes data, access, and context configuration for each agent,
+    cutting the steps of manually setting permissions per agent and tracing change provenance afterward,
+    so teams running many agents in parallel with audit needs would choose it as task volume grows.'

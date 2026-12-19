@@ -1,0 +1,43 @@
+- id: req-initial-ai-stock-screener-2026-12-19
+  project_slug: ai-stock-screener
+  level: initial
+  reviewed_at: '2026-12-19T01:18:08Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决自定义因子筛选美股的需求，痛点是把条件手工搭在表格或券商筛选器里难以复用；旧流程清晰，属工作流推理。
+    evidence_ids:
+    - ev-f414d4de10265981
+  - gate: consensus
+    status: insufficient
+    reason: 约160星只说明开发者关注，没有用户反馈或采用证据，无法判断是否形成使用共识。
+    evidence_ids:
+    - ev-f414d4de10265981
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径，买方可能是个人投资者或投研团队，属判断而非已验证事实。
+    evidence_ids:
+    - ev-f414d4de10265981
+  - gate: truth
+    status: insufficient
+    reason: 未说明数据来源、筛选口径与回测可信度，交付结果能否确定发生尚不清楚。
+    evidence_ids:
+    - ev-f414d4de10265981
+  next_validation: 收集该仓库 README 与 issue/discussion，确认数据来源、筛选口径及是否有用户报告实际使用结果。
+  market: ''
+  job: 个人投资者或量化研究者在筛选美股标的时，把自定的因子条件写成 YAML 策略，交给工具或 AI 代理执行筛选，拿到候选股票清单。
+  job_en: Individual investors or quant researchers screening US equities write their own factor conditions
+    as YAML strategies, have the tool or an AI agent run the screen, and receive a candidate stock list.
+  pain: 自选因子筛选通常要在表格软件或券商筛选器里手工搭条件、反复导出比对，条件一多就难以复用和版本管理。
+  pain_en: Custom factor screening usually means hand-building conditions in spreadsheets or broker screeners
+    and repeatedly exporting and comparing; once conditions multiply they are hard to reuse or version.
+  current_alternative: 券商自带筛选器、Excel 表格手工筛选，或自己写脚本调数据接口。
+  current_alternative_en: Broker-provided screeners, manual filtering in Excel, or self-written scripts
+    calling data APIs.
+  usage_reason: 推断：把筛选条件写成可版本化的 YAML 策略并由代理直接执行，省去在表格里手工搭条件、导出再比对的一步，适合需要反复调整因子口径的独立投资者和小型投研团队。
+  usage_reason_en: 'Inference: writing screening conditions as versionable YAML strategies and letting
+    an agent execute them removes the manual step of building conditions in spreadsheets and exporting
+    to compare, which suits independent investors and small research teams who repeatedly adjust factor
+    definitions.'

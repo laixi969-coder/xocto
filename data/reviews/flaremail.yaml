@@ -1,0 +1,42 @@
+- id: req-initial-flaremail-2026-12-19
+  project_slug: flaremail
+  level: initial
+  reviewed_at: '2026-12-19T01:18:04Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决用户希望邮箱托管在自有 Cloudflare 账户、同时保留可用收发界面的需求，旧做法是大厂邮箱或自行拼装。
+    evidence_ids:
+    - ev-b903b145a48c4707
+  - gate: consensus
+    status: insufficient
+    reason: 社区讨论仅 11 分、3 条评论，没有用户评价或采用案例，无法判断是否形成使用共识。
+    evidence_ids:
+    - ev-b903b145a48c4707
+  - gate: model
+    status: insufficient
+    reason: 未披露定价或付费路径；可能向个人或小团队收取托管费，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-b903b145a48c4707
+  - gate: truth
+    status: insufficient
+    reason: 材料只有一句定位，未说明邮件收发可靠性、数据归属与人工边界，交付能否确定发生尚不清楚。
+    evidence_ids:
+    - ev-b903b145a48c4707
+  next_validation: 收集 Flaremail 官网的功能说明与定价页，核验其邮件收发能力、数据归属及是否提供付费方案。
+  market: ''
+  job: 希望把邮箱托管在自有 Cloudflare 账户上的个人或小团队，在收发邮件时管理收件箱、发信与域名配置。
+  job_en: Individuals or small teams wanting to host email on their own Cloudflare account manage inbox,
+    sending, and domain setup while handling mail.
+  pain: 使用大厂邮箱意味着数据与账号受制于服务商，自行搭建邮件系统又要处理复杂的收发与域名配置。
+  pain_en: Using a big-provider mailbox ties data and accounts to the vendor, while self-hosting email
+    requires handling complex sending and domain setup.
+  current_alternative: 使用 Gmail 等大厂邮箱，或自行组合 Cloudflare 邮件路由与第三方客户端。
+  current_alternative_en: Using a big-provider mailbox such as Gmail, or manually combining Cloudflare
+    email routing with third-party clients.
+  usage_reason: 推断：相较自行拼装 Cloudflare 邮件路由与客户端，Flaremail 把收件箱和发信界面放在同一处，减少配置与切换步骤，因此重视数据自主的独立开发者会在自建邮箱时选择它。
+  usage_reason_en: 'Inference: compared with manually stitching Cloudflare email routing to a client,
+    Flaremail puts inbox and sending in one place, cutting setup and switching steps, so privacy-minded
+    indie developers would choose it when self-hosting email.'

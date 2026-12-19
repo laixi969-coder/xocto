@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxORjRPX2pNRlVE
 summary: AI威胁传统加密体系，微软高管称“关乎存亡”！年内两度提前“后量子加密”部署 Sohu
 first_seen: '2026-12-19T01:18:40Z'
 last_seen: '2026-12-19T01:18:40Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

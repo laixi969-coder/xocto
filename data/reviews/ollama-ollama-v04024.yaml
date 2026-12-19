@@ -1,0 +1,44 @@
+- id: req-initial-ollama-ollama-v04024-2026-12-19
+  project_slug: ollama-ollama-v04024
+  level: initial
+  reviewed_at: '2026-12-19T01:18:08Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决本地运行模型时环境搭建与工具调用兼容的痛点，交付是本地可调用的模型服务，结构上成立。
+    evidence_ids:
+    - ev-1c7fde8684ffeb2f
+  - gate: consensus
+    status: insufficient
+    reason: 仅有发布说明与少量社区反应，缺少采用规模或用户反馈，无法判断共识强度。
+    evidence_ids:
+    - ev-1c7fde8684ffeb2f
+  - gate: model
+    status: insufficient
+    reason: 开源项目，未披露定价或付费路径，商业模式未在材料中体现。
+    evidence_ids:
+    - ev-1c7fde8684ffeb2f
+  - gate: truth
+    status: insufficient
+    reason: 发布说明未给出任务成功率或人工确认边界，浏览器代理的确定性交付仍缺证据。
+    evidence_ids:
+    - ev-1c7fde8684ffeb2f
+  next_validation: 收集 MolmoWeb2 在 Ollama 上的公开使用反馈或可复现实测，核验截图任务的成功率与工具调用稳定性。
+  market: ''
+  job: 需要在本地或内网运行模型的开发者，在数据不能外传的场景下，用 Ollama 拉取并运行模型，处理网页截图或调用工具，最终拿到本地可调用的模型服务。
+  job_en: Developers who must run models locally or on-premise pull and run models with Ollama where data
+    cannot leave the environment, processing website screenshots or invoking tools, and end up with a
+    locally callable model service.
+  pain: 把模型部署到本机需要自行处理运行时、依赖与工具调用兼容性；工具调用不稳定或内存跟踪出错会让自动化任务中断。
+  pain_en: Running a model on a local machine requires handling the runtime, dependencies and tool-call
+    compatibility oneself; unstable tool calling or faulty memory tracking breaks automated tasks.
+  current_alternative: 手动配置推理框架与依赖、直接调用云端 API，或自行编译模型权重并写脚本封装。
+  current_alternative_en: Manually configuring inference frameworks and dependencies, calling cloud APIs
+    directly, or compiling model weights and writing wrapper scripts oneself.
+  usage_reason: 推断：相较手动配置推理环境，Ollama 用一条拉取命令完成模型下载与本地运行，并统一了工具调用接口，减少了环境搭建与兼容性排查的步骤，因此对数据不能出本机的团队更有吸引力。
+  usage_reason_en: 'Inference: compared with manually configuring an inference environment, Ollama downloads
+    and runs a model with one pull command and unifies the tool-calling interface, cutting environment
+    setup and compatibility debugging, which is why teams whose data cannot leave the machine would choose
+    it.'

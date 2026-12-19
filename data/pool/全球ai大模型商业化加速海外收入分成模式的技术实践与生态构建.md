@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kenNiYUdBbUtN
 summary: 全球AI大模型商业化加速：海外收入分成模式的技术实践与生态构建 Baidu AI Cloud
 first_seen: '2026-12-19T01:18:40Z'
 last_seen: '2026-12-19T01:18:40Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
