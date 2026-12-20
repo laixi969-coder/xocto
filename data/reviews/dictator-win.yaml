@@ -297,3 +297,59 @@
   usage_reason_en: 'Inference: if users need hands-free operation or remote triggering of local tasks,
     voice commands plus sandboxed execution might reduce manual clicking and switching; but public materials
     contain no user feedback or cases supporting this choice, so why users would pick it cannot be confirmed.'
+- id: req-full-dictator-win-2026-12-20
+  project_slug: dictator-win
+  level: full
+  reviewed_at: '2026-12-20T01:20:58Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的需求是：Windows 桌面用户用语音把话语转成对本地应用、文件和 Chrome 的操作并在沙箱内执行，减少逐项点击与切换窗口的负担，同时缓解让 AI 直接操作本机的安全顾虑。官方页面确认了语音、桌面应用与沙箱执行能力，但痛点强度与频率属工作流结构推理，尚无用户抱怨或采用证据。
+    evidence_ids:
+    - ev-9b084975bb0a3558
+    - ev-c86e888e4a36bb7c
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有 Nous Research 官方站点与桌面文档，说明产品存在且免费开源，但未见目标用户评价、社区讨论或持续使用记录；hermes.com 为同名时尚品牌，与本品无关，不能作为共识证据。
+    evidence_ids:
+    - ev-9b084975bb0a3558
+    - ev-c86e888e4a36bb7c
+  - gate: model
+    status: insufficient
+    reason: 官方页面写明产品免费开源，未见定价、付费主体或单位经济；可能的付费方是 to B 团队或 to VC 融资，但这只是判断而非已验证事实，属模式缺口而非需求不存在。
+    evidence_ids:
+    - ev-9b084975bb0a3558
+  - gate: truth
+    status: insufficient
+    reason: 官方文档确认桌面应用具备语音、文件浏览与工具输出，但未公开沙箱隔离边界、关键步骤人工确认机制或可复现的交付结果；摘要中“用户仍需确认关键步骤”的说法在现有证据中无对应出处。
+    evidence_ids:
+    - ev-c86e888e4a36bb7c
+  next_validation: 追踪 Hermes Agent 官方文档与 公开代码仓库 仓库的 issue/discussion，确认是否有用户报告在 Windows 上用语音驱动本地应用与 Chrome
+    的实际部署、替代的旧流程及沙箱与人工确认边界。
+  market: ''
+  job: Windows 桌面用户（含开发者）在双手被占用或需跨多个本地应用、文件与 Chrome 页面操作时，用语音说出指令，让 Hermes 把话语转成对本地应用、文件和浏览器的具体操作，并在 Docker
+    沙箱内执行，也可经 Telegram 远程下发任务，最终在本机应用内得到操作结果。
+  job_en: A Windows desktop user (including developers) whose hands are busy or who must act across several
+    local apps, files and Chrome pages speaks an instruction so Hermes turns speech into concrete operations
+    on local apps, files and the browser, executes them in a Docker sandbox, and can also accept tasks
+    remotely via Telegram, delivering the result inside the local app.
+  pain: 公开材料只说明产品具备语音、桌面应用与沙箱执行能力，未记录用户抱怨、不采用的具体代价或发生频率；从工作流结构推断，痛点是键盘/鼠标逐项点击与切换窗口的重复负担，以及让 AI 直接操作本机时的安全顾虑，但这是推理而非用户口述。
+  pain_en: Public materials only describe voice, desktop app and sandboxed execution capabilities; they
+    record no user complaints, cost of not adopting, or frequency. By workflow-structure inference, the
+    pain is the repetitive burden of clicking and switching windows by keyboard/mouse and the safety concern
+    of letting an AI operate the local machine — this is inference, not user testimony.
+  current_alternative: 公开材料未说明用户当前如何完成这项工作；可观察的旧做法是手动键盘鼠标操作、系统自带听写或语音输入工具，以及通用聊天式 AI 助手（需用户自行复制粘贴结果到应用），Hermes
+    官方页面本身也定位为带记忆与技能的通用开源 agent。
+  current_alternative_en: Public materials do not state how users currently do this job; the observable
+    old approaches are manual keyboard/mouse operation, built-in OS dictation or voice-input tools, and
+    general chat-style AI assistants where the user copies results into apps by hand — Hermes' own official
+    page positions it as a general open-source agent with memory and skills.
+  usage_reason: 推断：相较手动逐项点击或把聊天结果复制粘贴回应用，Hermes 通过语音直接触发对本地应用、文件和 Chrome 的操作并在 Docker 沙箱内执行，减少了“说—复制—粘贴—再操作”的中间步骤，并降低了直接让
+    AI 操作本机的风险；因此双手被占用或需跨应用批量操作、又在意本机安全的 Windows 桌面用户会在这些情况下选择它。公开材料尚无用户反馈证实这一动机。
+  usage_reason_en: 'Inference: compared with clicking item by item or copy-pasting chat output back into
+    apps, Hermes turns speech directly into operations on local apps, files and Chrome and runs them in
+    a Docker sandbox, removing the speak-copy-paste-act steps and lowering the risk of letting an AI drive
+    the local machine; Windows desktop users whose hands are busy or who need cross-app batch actions
+    and care about local safety would choose it in those situations. Public materials contain no u'

@@ -43,3 +43,51 @@
     interfaces in one framework, potentially reducing the steps needed to build and connect these layers
     separately; enterprise teams needing fast admin-backend delivery with AI-tool access may choose it
     for that reason.'
+- id: req-full-github-42-2026-12-20
+  project_slug: github-42
+  level: full
+  reviewed_at: '2026-12-20T01:21:27Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决企业团队重复搭建中后台多租户、权限、审批与接口层的问题，并把 AI 助手与 MCP 接入纳入同一框架；这是基于产品说明的工作流结构推理，尚无用户反馈佐证痛点强度。
+    evidence_ids:
+    - ev-892cce345de4d051
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有一篇 V2EX 发布帖，未提供评论、用户反馈、客户案例或持续使用数据，无法判断开发团队是否形成稳定采用。
+    evidence_ids:
+    - ev-892cce345de4d051
+  - gate: model
+    status: insufficient
+    reason: 开源框架可能通过企业支持、定制开发或托管服务收费，但公开材料未披露定价、付费客户或收入路径；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-892cce345de4d051
+  - gate: truth
+    status: insufficient
+    reason: 材料只列出框架能力，未提供可复现部署、性能结果、安全边界或人工确认流程，无法核验多租户、权限与 MCP 接口承诺能否稳定交付。
+    evidence_ids:
+    - ev-892cce345de4d051
+  next_validation: 收集 XiHan 官方 公开代码仓库/Gitee 仓库的部署示例、issue 讨论与发布说明，核验多租户、权限、审批和 MCP 接口的实际交付结果与安全边界。
+  market: ''
+  job: 企业开发团队在搭建多租户中后台系统时，需要处理权限、审批、表单与接口层等基础材料，并让同一套业务同时对外提供 HTTP、gRPC、MCP 和命令行接口，以完成可交付的后台系统。
+  job_en: Enterprise development teams building multi-tenant admin backends must handle permissions, approvals,
+    forms and API layers, and expose one business implementation as HTTP, gRPC, MCP and CLI interfaces
+    to deliver a working backend.
+  pain: 公开材料显示中后台通常要重复搭建多租户、RBAC/ABAC、审批、表单报表和接口层，并分别维护网页、API 与 AI 工具接入，带来重复开发与一致性维护负担；这是从产品能力反推的工作流痛点，尚无用户抱怨或案例佐证。
+  pain_en: Public material shows admin backends typically require repeatedly building multi-tenancy, RBAC/ABAC,
+    approvals, forms and API layers, then separately maintaining web, API and AI-tool access, creating
+    duplicate work and consistency burden; this is inferred from product capability, not backed by user
+    complaints or cases.
+  current_alternative: 开发团队通常组合通用后台模板、UI 组件库、权限框架与自建接口层，再手工接入 AI 助手或 MCP，分别维护多套接口与前端实现。
+  current_alternative_en: Teams typically combine generic admin templates, UI component libraries, permission
+    frameworks and custom API layers, then manually wire AI assistants or MCP, maintaining multiple interface
+    and frontend implementations.
+  usage_reason: 推断：XiHan 把多租户、权限、审批、组件与 HTTP/gRPC/MCP/CLI 多接口收敛到同一框架，减少团队分别搭建和对接这些基础层的步骤；需要快速交付中后台并接入
+    AI 工具的企业团队可能因此选择它，但公开材料未提供采用或留存证据。
+  usage_reason_en: 'Inference: XiHan consolidates multi-tenancy, permissions, approvals, components and
+    HTTP/gRPC/MCP/CLI interfaces into one framework, reducing the steps of building and wiring these layers
+    separately; enterprise teams needing fast admin-backend delivery with AI-tool access may choose it,
+    though no adoption or retention evidence is public.'

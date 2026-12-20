@@ -1101,3 +1101,42 @@
   usage_reason_en: 'The reason for choosing it cannot be shown: a unified workspace with retained memory
     is a product claim, and no user material shows which step it removes versus manually copying context,
     so it stays inference.'
+- id: req-full-cindy-2026-12-20
+  project_slug: cindy
+  level: full
+  reviewed_at: '2026-12-20T01:20:39Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 公开材料只有一句产品标语，没有用户痛点、旧替代行为或不采用后果的证据；无法确认切换模型丢上下文是否构成刚性痛点，也无法确认交付能否确定发生。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 cindy 官方仓库的 README、issue/discussion 与发布说明，确认跨模型切换时记忆保留的实际行为及是否有用户使用反馈。
+  market: ''
+  job: 开发者把不同厂商的写代码助手收进同一工作区，在任务中途切换模型，同时保留记忆与任务上下文。
+  job_en: Developers put coding assistants from different vendors in one workspace and switch models mid-task
+    while keeping memory and task context.
+  pain: 公开材料未提供用户痛点证据；仅从产品说明推断，切换模型时上下文与记忆丢失、多助手分散在不同工具中是潜在摩擦，但发生频率与不采用代价未核验。
+  pain_en: Public materials provide no user pain evidence; inferred from the product description only,
+    losing context and memory when switching models and having assistants scattered across tools is potential
+    friction, but frequency and cost of not solving are unverified.
+  current_alternative: 公开材料未说明用户当前如何完成这项工作；常见旧做法是在单一厂商助手内工作，或手动复制上下文到另一个工具。
+  current_alternative_en: Public materials do not show how users currently complete this job; common alternatives
+    are working within a single vendor's assistant or manually copying context into another tool.
+  usage_reason: 推断：相比在单一助手内工作或手动搬运上下文，cindy 把多家助手放进同一工作区并在切换模型时保留记忆与任务，减少重新描述任务的步骤，因此需要跨模型比较或切换的开发者会尝试它。
+  usage_reason_en: 'Inference: compared with working in one assistant or manually moving context, cindy
+    puts multiple assistants in one workspace and preserves memory and task across model switches, reducing
+    the step of re-describing the task, so developers who need to compare or switch models would try it.'

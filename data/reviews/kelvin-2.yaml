@@ -85,3 +85,48 @@
   usage_reason_en: 'Inference: if kelvin can read and write KiCad 10 projects directly and hand project
     data to agents via MCP, it would remove manual export, copy and re-entry steps, so hardware engineers
     wanting AI in revision work might try it; public evidence does not support this motive.'
+- id: req-full-kelvin-2-2026-12-20
+  project_slug: kelvin-2
+  level: full
+  reviewed_at: '2026-12-20T01:21:40Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开证据全部是“kelvin”温度单位的百科与词典条目，与 PCB 设计无关；摘要所述 KiCad 工程编辑与 MCP 代理能力没有任何可引用事实支撑，连用户任务、痛点与现有替代都无法从公开材料还原，价值结构无法成立。
+    evidence_ids:
+    - ev-633d18bfb28d1f4f
+    - ev-565ea27eb4b4fbe6
+    - ev-e3ded3850645a056
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 kelvin 项目官网或代码仓库的 README、issue 与 discussion，确认其是否真实存在 KiCad 10 工程读写与 MCP 服务器能力，以及用户反馈。
+  market: ''
+  job: 硬件工程师在修改或新建电路板设计时，打开并编辑 KiCad 10 工程文件，完成原理图与版图调整并保存回原格式；或让 AI 代理通过 MCP 服务器读取工程数据做检查与修改。
+  job_en: Hardware engineers open and edit KiCad 10 project files to revise schematics and layouts and
+    save back in the original format, or let an AI agent read the project data via the MCP server for
+    review and modification.
+  pain: 公开材料未提供任何用户痛点证据：所引证据全部是“kelvin”作为温度单位的百科与词典条目，与 PCB 设计无关。摘要中“工程格式封闭、信息需手工搬运”的说法没有公开事实支撑，无法确认用户实际遇到的困难。
+  pain_en: 'No public pain evidence is provided: every cited source is an encyclopedia or dictionary entry
+    about kelvin as a temperature unit, unrelated to PCB design. The summary''s claim of closed formats
+    and manual information transfer has no public factual support, so the actual user difficulty cannot
+    be confirmed.'
+  current_alternative: 公开材料未记录任何现有替代方式。摘要暗示用户目前使用 KiCad 等 EDA 软件手工编辑，但没有任何证据说明工程师在 AI 辅助改版时如何绕过格式限制。
+  current_alternative_en: No current alternative is documented in the public material. The summary implies
+    users edit manually in EDA software such as KiCad, but no evidence shows how engineers work around
+    format limits when using AI for revision.
+  usage_reason: 无法从公开证据判断用户为何会选择它。摘要称 kelvin 直接读写 KiCad 10 工程并通过 MCP 把工程数据交给代理，但没有任何用户反馈、案例或可核对结果说明这一动作减少了哪一步负担，因此使用理由无法成立。
+  usage_reason_en: Public evidence cannot explain why users would choose it. The summary says kelvin reads
+    and writes KiCad 10 projects and hands project data to agents via MCP, but no user feedback, case,
+    or verifiable result shows which step this removes, so a usage reason cannot be established.

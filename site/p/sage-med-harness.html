@@ -83,30 +83,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-19</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-20</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未说明现有替代；结构上开发者通常自行拼装通用 agent 框架与医疗数据接口，或直接调用通用大模型提示词，缺少面向医疗任务的组件复用与反馈回路。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未说明现有替代；结构上推断开发者目前多以通用智能体框架（如通用 agent 编排库）自行拼装医疗工具，或为单个科室定制一次性脚本，反馈改进靠人工评测与手工改提示词。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势：医疗 AI 正从通用大模型走向专科智能体，反馈回路是决定临床可信度的关键一环。切入：从某一专科（病理、影像）的标注-修正闭环入手，比通用医疗 agent 框架更容易验证结果，也更容易向科室主任证明 ROI。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较自行拼装通用框架，该组件库让开发者直接发现并组合医疗能力组件，并把任务执行结果作为反馈信号驱动修正，减少从零搭建组件和手工比对迭代结果这两步负担，因此需要快速迭代专科智能体的医学 AI 工程师会在搭建阶段选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪该项目 公开代码仓库 仓库的 issue、discussion 与 README/部署文档，确认是否有团队在具体科室场景部署、替代了何种旧流程，以及是否披露人工复核与安全边界。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较通用框架自行拼装，该组件库把医疗能力做成可发现、可组合的单元，并把任务执行结果直接作为反馈信号驱动迭代，减少了从零封装医疗工具和人工逐轮评测这两步负担；因此需要快速搭建并持续修正专科智能体的医学 AI 工程师会在新科室智能体立项或迭代期选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪该开源仓库的 issue、discussion 与部署文档，确认是否有团队在具体科室场景中实际部署并替代原有拼装流程。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>医学 AI 工程师或临床信息系统开发者在为某科室搭建专科智能体时，需要把病历、检验、指南等临床材料接入可组合的组件，并依据任务执行结果反复修正智能体行为，最终交付一套可部署到该科室的智能体。</p>
-      <p>公开材料只说明产品提供组件发现、组装与任务反馈迭代能力，未给出用户抱怨或案例；从工作流结构推断，医疗智能体开发中组件重复搭建、临床任务结果难以回流为修正信号，是开发者需要自行绕过的摩擦，不解决的后果是每个科室智能体都要从零重写并缺少可核对的迭代依据。</p>
+      <p>医学 AI 工程师或临床信息系统开发者在为某科室搭建专科智能体时，需要把病历、检验与临床指南等材料接入可复用的能力组件，并依据任务执行结果反复修正智能体行为，最终交付可部署到科室的智能体。</p>
+      <p>公开材料只给出产品定位（发现能力、组装智能体、用任务反馈改进），未提供用户抱怨或案例；从工作流结构推断，医疗智能体开发中能力组件分散、临床任务反馈难以回流到迭代环节，导致每个专科智能体都要从零拼装与手工调优，且医疗场景对错误容忍度低，不修正的代价是临床输出不可靠。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决医学 AI 开发者为科室搭建专科智能体时组件重复搭建、任务结果难以回流修正的需求；公开说明给出组件发现、组装与任务反馈迭代的交付闭环，痛点刚性来自临床任务需可核对迭代，属工作流结构推理，尚无用户抱怨或案例佐证。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较自行拼装通用框架，该组件库让开发者直接发现并组合医疗能力组件，并把任务执行结果作为反馈信号驱动修正，减少从零搭建组件和手工比对迭代结果这两步负担，因此需要快速迭代专科智能体的医学 AI 工程师会在搭建阶段选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪该项目 公开代码仓库 仓库的 issue、discussion 与 README/部署文档，确认是否有团队在具体科室场景部署、替代了何种旧流程，以及是否披露人工复核与安全边界。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决医学 AI 工程师为专科搭建智能体时能力组件分散、临床任务反馈难回流迭代的需求；公开材料仅给出产品定位，痛点刚性来自医疗低容错与逐科室重复拼装的结构推理，尚无用户抱怨或案例佐证。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较通用框架自行拼装，该组件库把医疗能力做成可发现、可组合的单元，并把任务执行结果直接作为反馈信号驱动迭代，减少了从零封装医疗工具和人工逐轮评测这两步负担；因此需要快速搭建并持续修正专科智能体的医学 AI 工程师会在新科室智能体立项或迭代期选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪该开源仓库的 issue、discussion 与部署文档，确认是否有团队在具体科室场景中实际部署并替代原有拼装流程。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -114,28 +114,37 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决医学 AI 开发者为科室搭建专科智能体时组件重复搭建、任务结果难以回流修正的需求；公开说明给出组件发现、组装与任务反馈迭代的交付闭环，痛点刚性来自临床任务需可核对迭代，属工作流结构推理，尚无用户抱怨或案例佐证。</p>
+          <p>它解决医学 AI 工程师为专科搭建智能体时能力组件分散、临床任务反馈难回流迭代的需求；公开材料仅给出产品定位，痛点刚性来自医疗低容错与逐科室重复拼装的结构推理，尚无用户抱怨或案例佐证。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://uni-medical.github.io/sage-med-harness-homepage/" target="_blank" rel="noopener">Sage-Med-Harness · 2026-12-02 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开仓库收藏从 83 增至 96，说明开发者社区注意到该项目，但收藏与关注只反映关注度，不能证明目标用户持续使用或形成共识；缺少 issue、discussion 或部署案例说明谁在何种场景采用。</p>
+          <p>公开仓库收藏数从 87 升至 97，说明开发者社区持续关注，但这是关注度而非采用证据；缺少 issue、discussion 或部署记录说明目标用户是否在真实科室场景中持续使用。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://uni-medical.github.io/sage-med-harness-homepage/" target="_blank" rel="noopener">Sage-Med-Harness · 2026-12-02 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>这是开源组件库，公开材料未披露定价、付费主体或商业路径；钱可能来自医院/厂商的 to B 采购或开源赞助，但这是判断而非已验证事实，缺少付费与单位经济证据。</p>
+          <p>这是开源组件生态，公开材料未见定价、商业授权或采购路径；钱可能来自医院/医疗 IT 厂商的 to B 集成或开源转商业支持，但属判断而非已验证事实，存在仅靠社区热度而无付费路径的风险。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料未说明组件在真实临床任务上的可复现交付结果，也未交代人工复核与安全边界；医疗场景对错误后果敏感，缺少部署文档或实测记录无法确认承诺能否确定性交付。</p>
+          <p>产品承诺以任务反馈驱动智能体迭代，但公开材料未给出可复现的评测结果、临床安全边界或人工复核机制，交付能否稳定发生尚缺证据。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://uni-medical.github.io/sage-med-harness-homepage/" target="_blank" rel="noopener">Sage-Med-Harness · 2026-12-02 ↗</a>
+          </div>
         </article>
       </div>
     </details>
@@ -158,7 +167,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-19。未发现仅限该覆盖范围。 · 2026-12-19</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-20。未发现仅限该覆盖范围。 · 2026-12-20</p>
       </div>
     </div>
   </section>
@@ -227,7 +236,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1222 个 →
+        AI + 开发 共 1235 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +328,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4134 个案例 · 178 份生意判断</span>
+    <span>4173 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-20</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

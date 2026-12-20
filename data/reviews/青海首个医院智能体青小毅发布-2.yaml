@@ -40,3 +40,47 @@
     avoid queuing or digging through menus and hospitals can offload repetitive inquiries from staff;
     the report does not say whether it connects to registration systems, so this rationale remains structural
     inference.'
+- id: req-full-青海首个医院智能体青小毅发布-2-2026-12-20
+  project_slug: 青海首个医院智能体青小毅发布-2
+  level: full
+  reviewed_at: '2026-12-20T01:23:33Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决患者不清楚挂哪个科室、导诊问询重复且高峰排队的痛点，旧做法是人工导诊台、电话与公众号菜单；报道确认智能体已发布并承接挂号与科室指引问询，交付闭环在结构上成立，但属工作流推理。
+    evidence_ids:
+    - ev-eb354e5a54866ac2
+  - gate: consensus
+    status: insufficient
+    reason: 仅有中国新闻网的发布报道，未见医院实际部署范围、患者使用量或反馈，场景是否被接受无法从公开材料核对。
+    evidence_ids:
+    - ev-eb354e5a54866ac2
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、采购方或收费方式；医院作为买方属判断而非已验证事实，报道也未说明是自建还是采购第三方产品。
+    evidence_ids:
+    - ev-eb354e5a54866ac2
+  - gate: truth
+    status: insufficient
+    reason: 未说明是否接入挂号与院内系统，答复准确性、误分诊风险、人工兜底与医疗安全边界均无法核对，承诺能否确定性交付尚不清楚。
+    evidence_ids:
+    - ev-eb354e5a54866ac2
+  next_validation: 追踪该医院或发布方的官方公告与部署说明，确认“青小毅”接入的系统、实际使用科室、答复准确性与人工兜底机制，以及是否公开收费或采购信息。
+  market: ''
+  job: 患者到院或线上咨询时，由医院导诊人员或患者本人向“青小毅”提出挂号、科室指引类问询，完成科室分流与答复。
+  job_en: When patients arrive or ask online, hospital triage staff or the patients themselves put registration
+    and department-guidance questions to Qingxiaoyi to obtain routing and answers.
+  pain: 导诊问询量大且高度重复，人工窗口在高峰时段排队，患者因不清楚该挂哪个科室而反复询问、来回跑动；公开报道仅确认智能体已发布，未给出问询量或排队数据。
+  pain_en: Triage inquiries are high-volume and repetitive; manual desks queue at peak times and patients
+    repeatedly ask or walk back and forth because they do not know which department to register with.
+    The public report confirms only the launch, with no inquiry-volume or queue data.
+  current_alternative: 人工导诊台、电话咨询、医院公众号菜单与自助机，患者需自行翻找科室信息或排队询问。
+  current_alternative_en: Manual triage desks, phone lines, hospital WeChat menus and self-service kiosks,
+    where patients must search department information themselves or queue to ask.
+  usage_reason: 推断：相较排队问窗口或翻公众号菜单，智能体在患者提问当下直接给出科室与挂号指引，省去排队和逐层查找这一步；报道未说明是否接入挂号系统，故选择理由属结构推断而非用户反馈。
+  usage_reason_en: 'Inference: compared with queuing at a desk or digging through WeChat menus, the agent
+    answers department and registration guidance at the moment of the question, removing the queue and
+    menu-search step; the report does not state whether it connects to registration systems, so this rationale
+    is structural inference, not user feedback.'

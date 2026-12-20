@@ -81,3 +81,55 @@
   usage_reason_en: 'Inference: compared with buying a dedicated hub, it lets users run the assistant on
     an existing Windows PC, saving extra hardware; but the material does not specify the AI actions or
     device support, so the reason to choose it is not yet sufficient.'
+- id: req-full-tactwell-2026-12-20
+  project_slug: tactwell
+  level: full
+  reviewed_at: '2026-12-20T01:23:11Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的需求是在已有 Windows 电脑上本地运行家庭自动化助手并执行设备动作；痛点是家庭自动化通常需专用主机或云端平台，用户已有 PC 却要额外购置硬件或交出设备控制权。这是基于定位的工作流结构推理，非用户口述；不采用则需另购主机或依赖云。
+    evidence_ids:
+    - ev-c7a9491e809cfe92
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料仅有仓库一句定位与检索覆盖记录，没有用户反馈、issue 讨论、下载或采用数据，无法判断是否形成需求共识；关注度类指标也不能替代采用证据。
+    evidence_ids:
+    - ev-c7a9491e809cfe92
+    - ev-4266f0600b9923e6
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或收费方式，付费方可能是个人用户、托管服务方或赞助，属判断而非已验证事实；目前只有开源发布这一条路径，无付费或采购记录。
+    evidence_ids:
+    - ev-c7a9491e809cfe92
+  - gate: truth
+    status: insufficient
+    reason: 仓库未说明支持的设备协议、AI 指令到设备动作的闭环、安装部署步骤与安全边界，交付能否确定发生无法核对；本地运行涉及设备控制权限，人工边界也未见说明。
+    evidence_ids:
+    - ev-c7a9491e809cfe92
+  next_validation: 抓取 Tactwell 仓库 README 与 issue/discussion，核对支持的设备协议、AI 指令到设备动作的闭环、Windows 安装步骤与安全边界。
+  market: ''
+  job: 拥有 Windows 电脑的家庭自动化用户，在已有智能设备（灯、插座、传感器等）的情况下，想在本机运行一个能接收指令并执行设备动作的助手，把设备控制与自动化规则部署在自己的电脑上，而不必另购主机。
+  job_en: A home-automation user who already owns a Windows PC and some smart devices wants to run an
+    assistant locally that accepts commands and executes device actions, deploying device control and
+    automation rules on that PC instead of buying another hub.
+  pain: 公开材料只给出“在 Windows 上运行的开源家庭自动化助手”这一句定位，未记录用户抱怨；从工作流结构推断，痛点在于家庭自动化通常要专用主机（树莓派/NAS）或依赖云端平台，用户已有 Windows
+    电脑却要额外购置硬件或把设备控制交给第三方云。
+  pain_en: Public material gives only the one-line positioning 'open-source Home Assistant that runs on
+    your Windows PC' and records no user complaints; by workflow inference, the pain is that home automation
+    usually requires a dedicated hub (Raspberry Pi/NAS) or a cloud platform, so a user with an existing
+    Windows PC must buy extra hardware or hand device control to a third-party cloud.
+  current_alternative: 购买树莓派、NAS 等专用主机运行 Home Assistant，或直接使用厂商云端智能家居 App/平台；也可在 Windows 上手动装 Docker 跑
+    Home Assistant。
+  current_alternative_en: Buying a dedicated hub such as a Raspberry Pi or NAS to run Home Assistant,
+    or using a vendor cloud smart-home app/platform; alternatively manually installing Docker on Windows
+    to run Home Assistant.
+  usage_reason: 推断：相较另购专用主机，它让用户在已有 Windows 电脑上直接运行助手，省去采购与配置额外硬件这一步；相较云端平台，本地运行把设备控制留在本机。但仓库未说明支持的设备协议、AI
+    具体动作与安装步骤，因此选择理由目前只建立在定位层面。
+  usage_reason_en: 'Inference: versus buying a dedicated hub, it runs the assistant directly on an existing
+    Windows PC, removing the step of purchasing and configuring extra hardware; versus a cloud platform,
+    local execution keeps device control on the machine. However, the repo does not state supported device
+    protocols, concrete AI actions, or install steps, so the reason to choose it rests only on positioning
+    for now.'

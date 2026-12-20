@@ -272,3 +272,53 @@
     skip designing exercises or hunting for interactive material; however, generation logic, level quality
     and exam alignment are undisclosed, and star growth reflects attention only, not why users choose
     or keep using it.'
+- id: req-full-game-anything-2026-12-20
+  project_slug: game-anything
+  level: full
+  reviewed_at: '2026-12-20T01:21:19Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决自学抽象概念时缺少可操作反馈的需求，痛点是纯文本/视频学习难以验证理解；公开定位“Play Games. Learn Anything”与仓库持续增长说明有人关注，但痛点强度属工作流结构推理，尚无用户反馈直接佐证。
+    evidence_ids:
+    - ev-89c641e41f11c11f
+    - ev-3a5b002bf43f3876
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏从 7,669 增至 8,552 说明开发者社区持续关注，但收藏属关注度而非目标学习者采用；公开材料没有学生或自学者使用、留存或评价证据，共识卡在场景验证环节。
+    evidence_ids:
+    - ev-89c641e41f11c11f
+    - ev-3a5b002bf43f3876
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或收入路径；按开源项目形态推断可能面向 to C 学习者或 to B 教育机构，但这是判断而非已验证事实，缺少付费路径证据。
+    evidence_ids:
+    - ev-89c641e41f11c11f
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未展示生成关卡的实际质量、概念覆盖准确性或可复现交付结果，也没有安全与人工边界说明；无法确认闯关是否真能稳定传达核心概念。
+    evidence_ids:
+    - ev-89c641e41f11c11f
+  next_validation: 追踪 Game-Anything 仓库的 issue、discussion 与 README 更新，查找目标学习者实际使用反馈、生成关卡示例或部署文档，以确认场景与交付质量。
+  market: ''
+  job: 备考学生或职业自学者在自学抽象概念（如算法、物理定律、编程语法）时，打开 Game-Anything 输入主题名称，获得一个可交互的游戏关卡，通过闯关操作理解该主题的核心概念，而不是只读文字或看视频。
+  job_en: Exam-prep students or professional self-learners studying abstract concepts (e.g., algorithms,
+    physics laws, programming syntax) open Game-Anything, enter a topic name, receive an interactive game
+    level, and understand the topic's core concepts by playing through it rather than only reading text
+    or watching videos.
+  pain: 公开材料仅给出产品定位“Play Games. Learn Anything”与仓库收藏数，未直接记录用户抱怨；但结构推理显示，抽象概念自学时纯文本/视频材料缺少可操作反馈，学习者难以判断自己是否真正理解，容易停留在被动阅读。
+  pain_en: Public materials only give the positioning 'Play Games. Learn Anything' and repository star
+    counts, with no direct user complaints; structural inference suggests that self-studying abstract
+    concepts via text/video lacks actionable feedback, so learners cannot tell whether they truly understand
+    and tend to stay in passive reading.
+  current_alternative: 公开材料未说明用户当前替代方式；按常见自学路径推断，用户会用教材、视频课程、刷题或通用 AI 聊天问答来理解概念，这些方式不提供针对该主题的交互式闯关反馈。
+  current_alternative_en: Public materials do not state current alternatives; by common self-study paths,
+    users would use textbooks, video courses, practice questions, or general AI chat Q&A, none of which
+    provide topic-specific interactive level feedback.
+  usage_reason: 推断：相较读教材或看视频，用户只需输入主题名即可得到一个可玩的关卡，把“理解概念”转化为可操作的闯关动作，省去自己设计练习或寻找互动素材的步骤；当用户面对抽象、需要动手验证理解的主题时更可能选择它。
+  usage_reason_en: 'Inference: compared with reading textbooks or watching videos, the user only enters
+    a topic name to get a playable level, turning ''understanding a concept'' into operable level actions
+    and removing the step of designing exercises or finding interactive material; users facing abstract
+    topics that need hands-on verification are more likely to choose it.'

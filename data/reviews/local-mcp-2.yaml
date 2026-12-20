@@ -321,3 +321,52 @@
     setup and separate port exposure step while a guarded mode constrains what is exposed; developers
     running several local AI engines who do not want to build their own gateway would pick it for local
     orchestration.'
+- id: req-full-local-mcp-2-2026-12-20
+  project_slug: local-mcp-2
+  level: full
+  reviewed_at: '2026-12-20T01:21:45Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多 AI 引擎本地协作时 MCP 服务端重复部署与跨引擎调度的需求，痛点在于逐引擎配置与隧道搭建的摩擦；公开定位给出无状态服务端、桌面客户端与智能隧道，交付路径可推断，但属工作流结构推理，缺用户痛点与采用证据。
+    evidence_ids:
+    - ev-977787ae049f3dc5
+    - ev-b0cfa0af87f9e41d
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 261 增至 432、有 26 fork，说明开发者社区持续关注；但星标与 fork 只反映关注度，缺少 issue、讨论或用户反馈证明目标开发者已在具体场景中持续使用。
+    evidence_ids:
+    - ev-b0cfa0af87f9e41d
+    - ev-977787ae049f3dc5
+  - gate: model
+    status: insufficient
+    reason: 公开材料无定价页、付费记录或采购信息，开源仓库本身不构成收入路径；可能由企业版、托管隧道或支持服务向 to B 收费，但这只是判断而非已验证事实，付费主体与单位经济均未核验。
+    evidence_ids:
+    - ev-b0cfa0af87f9e41d
+  - gate: truth
+    status: insufficient
+    reason: 产品宣称无状态服务端、智能隧道与跨 67+ 引擎编排，但公开材料缺少部署文档、可复现实测与安全边界说明，无法确认跨引擎调度与隧道在真实环境中能否稳定交付。
+    evidence_ids:
+    - ev-977787ae049f3dc5
+  next_validation: 追踪 LocalMCP 仓库的 issue 与 discussion 及官网部署文档，确认是否有开发者在具体多引擎场景中报告部署结果、替代的旧流程与隧道安全边界。
+  market: ''
+  job: AI 应用开发者在本地同时接入多个 AI 引擎与本地系统工具时，需要让不同 agent 共享同一套 MCP 工具运行时并跨引擎调度任务，而不必为每个引擎单独部署服务端。
+  job_en: AI application developers running multiple AI engines locally need to let different agents share
+    one MCP tool runtime and orchestrate tasks across engines without deploying a separate server per
+    engine.
+  pain: 公开材料只给出产品定位（无状态 MCP 服务端、跨平台桌面客户端、隧道连接、跨 agent 编排），未提供用户抱怨或案例；从工作流结构推断，痛点是多引擎各自配置 MCP 服务端、本地工具难以被远程或跨引擎调用、隧道与权限边界需自行搭建，导致重复配置与集成摩擦。
+  pain_en: Public materials only state the product positioning (stateless MCP server, cross-platform desktop
+    client, tunneling, cross-agent orchestration) with no user complaints or cases; by workflow inference,
+    the pain is per-engine MCP server setup, local tools hard to reach across engines or remotely, and
+    self-built tunneling and permission boundaries, causing repeated configuration and integration friction.
+  current_alternative: 公开材料未说明用户当前做法；按 MCP 生态的常见结构推断，替代方式是每个 AI 引擎单独配置 MCP 服务端、用脚本或手工隧道暴露本地工具、或依赖各引擎自带的工具调用机制。
+  current_alternative_en: Public materials do not state current user practice; by common MCP ecosystem
+    structure, alternatives are configuring a separate MCP server per AI engine, exposing local tools
+    via scripts or manual tunnels, or relying on each engine's built-in tool calling.
+  usage_reason: 推断：相较逐引擎配置服务端与手工隧道，LocalMCP 以单一无状态 MCP 运行时加桌面客户端统一接入 67+ AI 引擎并提供智能隧道，减少重复部署与网络打通步骤；需要本地多引擎协作的开发者会在跨引擎调度或远程访问本地工具时选择它。
+  usage_reason_en: 'Inference: compared with per-engine server setup and manual tunneling, LocalMCP unifies
+    access to 67+ AI engines through one stateless MCP runtime plus a desktop client with smart tunneling,
+    cutting repeated deployment and network setup; developers needing local multi-engine collaboration
+    would choose it when orchestrating across engines or reaching local tools remotely.'

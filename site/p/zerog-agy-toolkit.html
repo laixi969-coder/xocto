@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-19</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-20</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未说明用户当前如何完成这些任务；按工作流推断，旧做法是逐个账号查看用量、手动改配置切换会话、借助通用代理或翻译工具。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未说明现有替代方式；结构上推断为逐个账号查看 Antigravity 自带用量界面、手工翻查请求日志与配置文件，或自行写脚本统计，代理与账号切换也需手动处理。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势：平台型 AI 工具的配额管理与多账号运维正从手写脚本走向产品化；切入：可沿 Antigravity 生态扩展到同类多账号 AI 平台，按席位或用量计费。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较逐账号手动核对与改配置，它在本地读取请求日志与账号配置，聚合各账号 token 消耗并直接切换活跃会话，省去手工汇总与改配置的步骤，需要同时管理多个 Antigravity 账号的开发者更可能选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪该仓库的 issue 与 discussion，查看开发者对配额统计准确性、多账号切换与代理稳定性的实际反馈。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较逐账号手工核对，该工具直接读取本地请求日志与账号配置，自动聚合各账号 token 消耗并输出可核对报表，同时在同一处完成活跃会话切换，省去手工翻查日志与配置这一步，因此多账号并行、需要控制额度的开发者会在配额紧张或对账时选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪该仓库的 issue、discussion 与 README 部署文档，确认是否有用户报告多账号配额核对场景、替代了何种手工流程及报表准确性反馈。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>使用 Google Antigravity 的 AI 应用开发者在本地处理请求日志与账号配置，需要看清各账号的配额与 token 消耗、在多个账号间切换活跃会话，并让界面以母语显示，以完成日常编码与用量核对。</p>
-      <p>公开说明显示产品针对配额与 token 用量不透明、多账号需手动切换、界面仅英文等摩擦；但材料未给出用户抱怨、发生频率或不采用的具体代价，痛点强度属结构推理而非用户陈述。</p>
+      <p>使用 Google Antigravity 的 AI 应用开发者在本地同时维护多个账号、跑代理并持续调用模型时，需要读取请求日志与账号配置，汇总各账号的配额与 token 消耗，并切换活跃会话，以完成用量核对与账号调度。</p>
+      <p>公开材料只给出功能清单，未提供用户抱怨；从工作流结构推断，多账号并行时配额与 token 消耗分散在各账号，开发者缺少统一视图，容易在额度耗尽或账号切换时中断调用，且需手工翻查日志与配置来核对用量。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决多账号 Antigravity 开发者看不清配额与 token 消耗、切换会话需手改配置的痛点；公开说明给出本地读取日志与账号配置、聚合消耗并切换会话的交付闭环，属工作流结构推理，尚无用户抱怨或采用证据。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较逐账号手动核对与改配置，它在本地读取请求日志与账号配置，聚合各账号 token 消耗并直接切换活跃会话，省去手工汇总与改配置的步骤，需要同时管理多个 Antigravity 账号的开发者更可能选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪该仓库的 issue 与 discussion，查看开发者对配额统计准确性、多账号切换与代理稳定性的实际反馈。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决多账号使用 Antigravity 时配额与 token 消耗分散、需手工翻查日志配置的核对痛点；公开仓库说明其读取本地请求日志与账号配置并聚合输出用量报表，交付路径可确定。此为工作流结构推理，尚无用户抱怨或采用证据。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较逐账号手工核对，该工具直接读取本地请求日志与账号配置，自动聚合各账号 token 消耗并输出可核对报表，同时在同一处完成活跃会话切换，省去手工翻查日志与配置这一步，因此多账号并行、需要控制额度的开发者会在配额紧张或对账时选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪该仓库的 issue、discussion 与 README 部署文档，确认是否有用户报告多账号配额核对场景、替代了何种手工流程及报表准确性反馈。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,28 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决多账号 Antigravity 开发者看不清配额与 token 消耗、切换会话需手改配置的痛点；公开说明给出本地读取日志与账号配置、聚合消耗并切换会话的交付闭环，属工作流结构推理，尚无用户抱怨或采用证据。</p>
+          <p>它解决多账号使用 Antigravity 时配额与 token 消耗分散、需手工翻查日志配置的核对痛点；公开仓库说明其读取本地请求日志与账号配置并聚合输出用量报表，交付路径可确定。此为工作流结构推理，尚无用户抱怨或采用证据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库星标从 44 升至 53 后回落至 46，说明有开发者关注，但无 issue、讨论或用户反馈证明目标用户持续使用或已将其留在工作流中。</p>
+          <p>仓库收藏数在 46–53 间波动，仅说明社区关注度，不能证明目标开发者持续使用或形成共识；公开材料缺少 issue、讨论或用户反馈说明谁在何种场景下依赖它。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源仓库未披露定价、付费主体或收入路径；可能来自开发者个人或团队的自愿付费与赞助，这是判断而非已验证事实。</p>
+          <p>公开材料未披露定价、付费主体或收入路径，开源仓库本身不构成商业模式证据；这是商业证据缺口，不反推需求不存在。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料未说明代理与账号切换的稳定性、日志读取权限边界及安全处理方式，交付能否确定发生缺少可复现证据。</p>
+          <p>公开材料未提供部署文档、可复现实测或 issue 记录，无法核对用量报表准确性、多账号切换稳定性及本地读取日志的安全边界。</p>
         </article>
       </div>
     </details>
@@ -157,7 +157,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-19。未发现仅限该覆盖范围。 · 2026-12-19</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-20。未发现仅限该覆盖范围。 · 2026-12-20</p>
       </div>
     </div>
   </section>
@@ -226,7 +226,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1222 个 →
+        AI + 开发 共 1235 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +318,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4134 个案例 · 178 份生意判断</span>
+    <span>4173 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-20</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

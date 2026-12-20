@@ -40,3 +40,48 @@
   usage_reason_en: 'Inference: if WPS Lingxi 2.0 processes materials inside the document editor while
     preserving format, users skip copy-paste and reformatting, so office workers with strict formatting
     needs would choose it near deadlines; the report gives no user feedback.'
+- id: req-full-ai干活人类返工wps灵犀20盯上了打工人痛点-2026-12-20
+  project_slug: ai干活人类返工wps灵犀20盯上了打工人痛点
+  level: full
+  reviewed_at: '2026-12-20T01:20:23Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决办公文档生成后需人工逐段返工、核对格式与措辞的问题，痛点具体且交付目标明确；但报道未说明具体输入、动作与交付结果，此判断基于工作流结构推理。
+    evidence_ids:
+    - ev-660b5a05297aef4f
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有WPS Office通用能力说明与报道标题，未见灵犀2.0的用户评价、客户案例或采用数据，无法判断用户是否已形成使用共识。
+    evidence_ids:
+    - ev-660b5a05297aef4f
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露灵犀2.0的定价、付费方或收费方式；钱可能来自个人订阅或企业采购，这属于推断而非已验证事实。
+    evidence_ids:
+    - ev-660b5a05297aef4f
+  - gate: truth
+    status: insufficient
+    reason: 未见灵犀2.0的版本功能说明、实测结果或人工确认边界，无法核对返工是否真的减少、格式是否保留。
+    evidence_ids:
+    - ev-660b5a05297aef4f
+  next_validation: 收集WPS灵犀2.0官方版本说明或定价页，核对它处理哪些文档、是否保留格式及如何收费。
+  market: ''
+  job: 办公人员在撰写或整理文档时，把已有材料交给WPS灵犀2.0生成初稿，再人工核对修改，最终交付一份格式与措辞可用的文档。
+  job_en: Office workers hand existing materials to WPS Lingxi 2.0 to produce a draft, then manually check
+    and revise it into a deliverable document with usable formatting and wording.
+  pain: 公开报道标题直接指向“AI干活、人类返工”：AI生成的文档常需逐段重写、核对格式与事实，返工时间抵消了生成带来的节省；报道未给出返工比例或用户原话。
+  pain_en: 'The report title points to ''AI does the work, humans redo it'': AI-generated documents often
+    need paragraph-level rewriting and format/fact checking, so rework eats the time the generation saved;
+    the report gives no rework rate or user quotes.'
+  current_alternative: 旧做法是人工从零撰写，或把通用AI助手的输出复制进文档软件后逐项修改格式与措辞；公开材料中只有WPS Office通用办公能力说明，未见灵犀2.0的具体替代流程描述。
+  current_alternative_en: The old approach is writing from scratch, or pasting output from a general AI
+    assistant into a document editor and fixing format and wording item by item; public material only
+    describes WPS Office's general capabilities, not Lingxi 2.0's specific workflow.
+  usage_reason: 推断：若灵犀2.0能在文档软件内直接读取已有材料并保留原有格式生成初稿，用户可省去复制粘贴与重排格式这一步，因此格式要求严格、临近交付的办公人员会优先选择它；报道未提供用户反馈或实测结果。
+  usage_reason_en: 'Inference: if Lingxi 2.0 reads existing materials inside the document editor and keeps
+    formatting while drafting, users skip the copy-paste and reformatting step, so office workers with
+    strict formatting needs near deadlines would prefer it; the report provides no user feedback or test
+    results.'

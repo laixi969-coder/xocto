@@ -323,3 +323,54 @@
     model switching and asset management into one step and cutting cross-platform switching and duplicate
     subscriptions; creators and teams needing multi-model comparison, batch asset production or local
     data control would choose it in that situation.'
+- id: req-full-open-higgsfield-2026-12-20
+  project_slug: open-higgsfield
+  level: full
+  reviewed_at: '2026-12-20T01:22:23Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多模型 AI 素材制作中跨平台切换、重复付费与素材分散的痛点；公开材料显示其以 MIT 开源、自托管与自有 GPU 方式交付 240 余个模型及 CLI/MCP 接口，交付闭环可确定。此为工作流结构推理，尚无用户口述佐证。
+    evidence_ids:
+    - ev-c6b715e19b8403ce
+    - ev-e1f283aafe255c9b
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库收藏数从 299 升至 321，说明开发者社区持续关注，但收藏属关注度而非采用或留存证据；缺少 issue、discussion 或部署案例说明谁在何种场景实际使用。
+    evidence_ids:
+    - ev-c6b715e19b8403ce
+    - ev-e1f283aafe255c9b
+  - gate: model
+    status: insufficient
+    reason: 项目为 MIT 开源且免费，公开材料未说明收入来源；推断可能来自自托管支持、托管服务或企业定制，但这是判断而非已验证事实，缺少定价页或付费记录。
+    evidence_ids:
+    - ev-c6b715e19b8403ce
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未提供可复现的部署文档、生成质量评测或人工审核边界说明，无法核对多模型输出是否稳定达到成片可用水平，也未见安全与内容合规处理。
+    evidence_ids:
+    - ev-c6b715e19b8403ce
+  next_validation: 追踪 Open-Higgsfield 仓库的 issue 与 discussion 及官方部署文档，确认实际部署者、所替代的旧流程与生成结果可用性。
+  market: ''
+  job: 独立创作者、视频剪辑师或营销团队在需要批量产出广告短片、短视频素材时，要在本地或自托管环境里调用多个图像、视频、音频生成模型，完成从提示词到成片素材的制作与模型切换。
+  job_en: Independent creators, video editors, or marketing teams producing ad and short-form video assets
+    need to call multiple image, video, and audio generation models from a local or self-hosted workspace,
+    moving from prompt to finished assets while switching between models.
+  pain: 公开材料显示产品定位为 Higgsfield 的开源替代并支持自托管与自有 GPU，据此推断：用户同时使用多个闭源生成平台时，需在多个订阅、额度和界面间切换，素材与提示词分散，成本与数据归属不可控；不解决的后果是重复付费、流程割裂与素材外流。此为工作流结构推理，非用户口述。
+  pain_en: Public materials position it as an open-source, self-hostable alternative to Higgsfield with
+    own-GPU support; by inference, users juggling several closed generation platforms face multiple subscriptions
+    and quotas, scattered prompts and assets, and unclear cost and data ownership. The consequence of
+    not solving this is duplicate spend, fragmented workflow, and asset leakage. This is workflow-structural
+    inference, not user testimony.
+  current_alternative: 公开材料指向的旧做法是直接使用 Higgsfield 等闭源 SaaS 生成平台，或分别订阅 Kling、Veo、FLUX 等单一模型服务，在多个网页界面间手动搬运提示词与素材。
+  current_alternative_en: The old approach implied by public materials is using closed SaaS platforms
+    such as Higgsfield directly, or subscribing separately to single-model services like Kling, Veo, and
+    FLUX and manually moving prompts and assets between web UIs.
+  usage_reason: 推断：相较逐个登录闭源平台，它把 240 余个模型、Ads/Shorts 工作室与 CLI/MCP 接口收进同一自托管工作区，用户可在一处切换模型并复用同一套提示词与素材，省去跨平台重复登录、重复付费与手动搬运文件这几步，因此需要多模型对比且在意成本与数据归属的创作者会选它。
+  usage_reason_en: 'Inference: versus logging into each closed platform, it consolidates 240+ models,
+    Ads/Shorts studios, and CLI/MCP interfaces into one self-hosted workspace, letting users switch models
+    and reuse the same prompts and assets in one place, removing repeated logins, duplicate subscriptions,
+    and manual file transfer; creators who compare multiple models and care about cost and data ownership
+    would choose it.'

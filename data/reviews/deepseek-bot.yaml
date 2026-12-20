@@ -120,3 +120,43 @@
   usage_reason: 缺少任务编排与交付说明，无法解释相较自建多代理方案减少了哪一步负担。
   usage_reason_en: With no description of task orchestration or deliverables, there is no basis to explain
     which step it removes versus building a multi-agent setup in house.
+- id: req-full-deepseek-bot-2026-12-20
+  project_slug: deepseek-bot
+  level: full
+  reviewed_at: '2026-12-20T01:20:54Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 公开材料只有长期运行机器人、主机器人与群聊的功能描述，未说明用户任务、痛点、旧替代与不采用后果，连需求与痛点都写不出来，价值关无法成立。
+    evidence_ids:
+    - ev-8ca1cb8f930a8a08
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 抓取该仓库 README 与 issue/discussion，确认它编排什么任务、产出什么交付、是否有真实业务使用记录。
+  market: ''
+  job: 公开材料只说明这是面向 DeepSeek Harness 的长期运行机器人团队，未说明谁在什么情况下处理什么材料、要完成什么任务；从描述推断可能是搭建多代理系统的开发者组织主机器人与群聊，但具体任务未披露。
+  job_en: The public material only describes a team of long-lived bots for DeepSeek Harness; it does not
+    state who, in what situation, handles what material, or what task is to be completed. It may be developers
+    building multi-agent systems organising main bots and group chats, but the concrete task is undisclosed.
+  pain: 公开材料未说明任何具体痛点，无法判断缺少多机器人协作会造成什么后果或负担。
+  pain_en: The public material states no concrete pain point, so the consequence or burden of lacking
+    multi-bot collaboration cannot be judged.
+  current_alternative: 公开材料未给出旧做法，无法确认此前是自建脚本、使用其他代理框架还是人工分派。
+  current_alternative_en: No prior practice is given; whether teams previously wrote their own scripts,
+    used another agent framework or assigned work manually cannot be confirmed.
+  usage_reason: 缺少任务编排与交付说明，无法解释相较自建多代理方案减少了哪一步负担，也无法说明哪类用户会在什么情况下选择它。
+  usage_reason_en: With no description of task orchestration or deliverables, there is no basis to explain
+    which step it removes versus building a multi-agent setup in house, or which users would choose it
+    in which situation.

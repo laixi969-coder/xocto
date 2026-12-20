@@ -79,3 +79,48 @@
   usage_reason_en: 'Inference: entering to-dos as part of the event lets the user fix both what and when
     in a single edit, removing the copy-and-reconcile step between a to-do app and a calendar; individuals
     who execute tasks in time blocks without maintaining two lists would pick it when planning their day.'
+- id: req-full-id6479947874-2-2026-12-20
+  project_slug: id6479947874-2
+  level: full
+  reviewed_at: '2026-12-20T01:21:37Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决个人排期时待办与日程分离、需来回切换并手动对齐的痛点；把待办并入事件使时间与任务一次录入，交付路径清晰。此为工作流结构推理，材料未提供用户抱怨或采用证据，且未说明 AI 动作。
+    evidence_ids:
+    - ev-470c16bdbae6397d
+  - gate: consensus
+    status: insufficient
+    reason: 仅有应用商店页面的产品自述，没有下载量、评价、留存或社区讨论等采用与持续使用证据；中文生态检索未发现相关公开资料。
+    evidence_ids:
+    - ev-470c16bdbae6397d
+    - ev-2c3741fef7aa6763
+  - gate: model
+    status: insufficient
+    reason: 材料未披露定价、内购或订阅信息，个人用户订阅或应用内购买只是推断而非已验证事实；买方与付费路径均无公开证据。
+    evidence_ids:
+    - ev-470c16bdbae6397d
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明 AI 是否参与任务拆解或排期，也未提供部署文档或可复现实测，承诺能否确定性交付尚不明确。
+    evidence_ids:
+    - ev-470c16bdbae6397d
+  next_validation: 收集 Zesfy 应用商店页面中的定价与内购信息、用户评价，以及官方说明中关于 AI 功能与任务排期流程的公开内容。
+  market: ''
+  job: 个人用户在规划当天或某段时间时，打开日历把要做的待办事项直接写进对应的事件里，让时间安排和具体要做的事落在同一处，完成可执行的时间规划。
+  job_en: An individual planning their day opens the calendar and writes to-dos directly into the matching
+    event, so time slots and concrete tasks live in one place and the plan is executable.
+  pain: 公开材料只说明产品把待办并入事件，未提供用户抱怨或案例；从工作流结构推断，待办与日程分属两个应用时，用户需要来回切换并手动把任务对齐到时间段，容易漏掉或错配。
+  pain_en: Public material only states that to-dos are part of the event, with no user complaints or cases;
+    by workflow inference, when to-dos and schedules live in two apps the user must switch back and forth
+    and manually align tasks to time slots, risking omissions or mismatches.
+  current_alternative: 同时使用日历应用和待办应用，或把待办写在日程事件的备注里；材料未提供用户实际采用这些替代方式的证据。
+  current_alternative_en: Using a calendar app and a to-do app together, or writing to-dos into event
+    notes; the material provides no evidence of users actually doing so.
+  usage_reason: 推断：相较在两个应用间切换或把待办塞进事件备注，产品把待办作为事件结构的一部分，用户在排期时一次录入即可同时确定时间与任务，省去事后同步这一步；适合每天需要把任务落到具体时间段的个人用户。
+  usage_reason_en: 'Inference: versus switching between two apps or stuffing to-dos into event notes,
+    the product makes to-dos part of the event structure, so one entry during scheduling fixes both time
+    and task and removes the later sync step; suited to individuals who need tasks placed into concrete
+    time slots daily.'

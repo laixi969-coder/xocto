@@ -83,21 +83,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-19</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-20</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Public materials do not show how users complete this job today; the &#39;manual design-doc reading and file-by-file review&#39; mentioned in the summary is only an assumed old workflow in the product description, with no independent evidence.</dd></div>
+      <div><dt>What it replaces</dt><dd>Public materials do not show how users currently complete this job or what existing practice ael actually replaces.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Useful problem, weak urgency</strong>
         <p>Trend: architectural drift in large codebases is becoming a team-level risk that human review can&#39;t sustain. Entry: regulated industries (fintech, healthtech) already mandate architecture docs; embedding ael&#39;s machine checks into compliance audits enables per-audit or per-repo subscription pricing, shifting cost from quarterly audits to pre-merge checks.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Public materials contain no evidence of users choosing this product; the summary&#39;s &#39;generate machine-checkable specs bound to code lines&#39; is a product capability description, not proof of why users would adopt it over existing practice.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Public materials do not explain why users would choose ael over their existing approach; the product capability description in the summary cannot substitute for evidence of user motivation.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>A tech lead or senior engineer taking over a legacy repository, refactoring architecture, or scaling a team needs to work with repository source code and design documents to confirm implementation has not drifted from the intended architecture and to detect drift continuously.</p>
-      <p>Public materials record no user pain: there is no user feedback, issue, customer case, or observable workaround showing the concrete cost, frequency, or consequence of manually reading design docs and reviewing files one by one.</p>
+      <p>Tech leads or senior engineers taking over a legacy repository, refactoring architecture, or scaling a team need to work with repository source code and design documents to confirm that code has not drifted from architectural intent.</p>
+      <p>Public materials provide no user pain evidence; the summary&#39;s description of reading design docs and file-by-file review is only a task description, not evidence of the cost, frequency, or consequence of leaving it unsolved.</p>
       <strong>Worth dissecting</strong>
     </details>
 
@@ -105,7 +105,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>Tech leads and senior engineers onboarding to a legacy repo or refactoring architecture previously relied on human doc review and file-by-file checks. ael takes repository source code and uses AI to generate a machine-checkable spec of intent and behavior bound to code lines, delivering an auto-detection file for architectural drift. The verification engine mechanics remain unconfirmed.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Public materials contain no evidence of users choosing this product; the summary&#39;s &#39;generate machine-checkable specs bound to code lines&#39; is a product capability description, not proof of why users would adopt it over existing practice.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Public materials do not explain why users would choose ael over their existing approach; the product capability description in the summary cannot substitute for evidence of user motivation.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -158,7 +158,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-19</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-20</p>
       </div>
     </div>
   </section>
@@ -184,15 +184,25 @@ Public information is limited; this view will update as more evidence appears.  
       </div>
     </div>
     <ul class="rows desk-list">
+      <li><a href="https://www.ael.com/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">Home | American Esoteric Laboratories (AEL)</span>
+        <span class="row-desc">User pain · American Esoteric Laboratories is the Mid-South Division of Sonic Healthcare USA and is accredited by the College of American Pathologists, CLIA approved, and licensed by the State of Tennessee. Everyone deserves to live a healthy life, regardless of age, income, insurance coverage, or location.</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://www.ael.com/patients/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">Patients | American Esoteric Laboratories (AEL)</span>
+        <span class="row-desc">User pain · AEL delivers access to laboratory testing and empowers patients to make informed decisions for themselves and their families. Locate your nearest Patient Service Center from over 50 locations. Access our appointment booking system and choose a time that works with your schedule.</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://ael.education/Account/Login" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">Log in - AEL</span>
+        <span class="row-desc">User pain · Forgot your password? © 2026 Texas Education Agency (TEA). All Rights Reserved.</span>
+        <span class="row-tail"></span>
+      </div></a></li>
       <li><a href="https://ael.sh" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">ael</span>
         <span class="row-desc">Open-source signal · An open, machine-checked representation of a repository&#39;s intent, architecture, behavior, and reasoning, bound to source code. | repository stars: 539</span>
         <span class="row-tail">2026-12-02</span>
-      </div></a></li>
-      <li><a href="https://www.ael.com/" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">Home | American Esoteric Laboratories (AEL)</span>
-        <span class="row-desc">User pain · AEL provides access to laboratory testing and empowers patients to make informed decisions for themselves and their families. Visit our Cost-Saving Options page to learn about the resources available to help you manage your bills.</span>
-        <span class="row-tail"></span>
       </div></a></li>
       <li><a href="https://www.ael.com/clinicians/test-directory/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">Test Collection Manual - ael.com</span>
@@ -204,19 +214,9 @@ Public information is limited; this view will update as more evidence appears.  
         <span class="row-desc">User pain · The Authorized Equipment List (AEL) is a tool for emergency managers, first responders and homeland security professionals. It contains approved equipment types allowed under FEMA’s preparedness grant programs.</span>
         <span class="row-tail"></span>
       </div></a></li>
-      <li><a href="https://ael.education/Account/Login" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">Log in - AEL</span>
-        <span class="row-desc">User pain · Forgot your password? © 2026 Texas Education Agency (TEA). All Rights Reserved.</span>
-        <span class="row-tail"></span>
-      </div></a></li>
       <li><a href="https://www.ameleague.com/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">AEL - Amateur Esports League</span>
         <span class="row-desc">User pain · Welcome to AEL, the largest COD League in Europe.</span>
-        <span class="row-tail"></span>
-      </div></a></li>
-      <li><a href="https://www.ael.com/patients/" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">Patients | American Esoteric Laboratories (AEL)</span>
-        <span class="row-desc">User pain · AEL delivers access to laboratory testing and empowers patients to make informed decisions for themselves and their families. Locate your nearest Patient Service Center from over 50 locations. Access our appointment booking system and choose a time that works with your schedule.</span>
         <span class="row-tail"></span>
       </div></a></li>
     </ul>
@@ -257,7 +257,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1222 in AI + Dev →
+        1235 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -349,7 +349,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4134 cases · 178 business reads</span>
+    <span>4173 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-20</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

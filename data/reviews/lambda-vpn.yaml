@@ -41,3 +41,46 @@
     on serverless functions, so users avoid maintaining an always-on server and may pay per invocation;
     developers with temporary, low-frequency egress needs would try it, though actual cost and stability
     are unverified.'
+- id: req-full-lambda-vpn-2026-12-20
+  project_slug: lambda-vpn
+  level: full
+  reviewed_at: '2026-12-20T01:21:42Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开证据全部指向同名无关对象（Lambda GPU 云、希腊字母 λ、AI 概念页），无任何项目说明、用户痛点或替代行为记录，无法还原任务与不解决的后果。
+    evidence_ids:
+    - ev-4f34f4b9f09a5ebe
+    - ev-4a6734ff6b7fd28a
+    - ev-9ee16e51a2953e14
+    - ev-a42c3e8868aebae7
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 抓取该开源仓库的 README、issue 与 discussion，确认实际部署步骤、延迟与云厂商计费/条款的公开说明。
+  market: ''
+  job: Mac 开发者在需要临时改变网络出口时，部署并连接一个由 AWS Lambda 或 Google Runner 承载的 VPN，完成一次性的网络访问任务。
+  job_en: A Mac developer who needs to temporarily change network egress deploys and connects a VPN carried
+    by AWS Lambda or Google Runner to complete a one-off network access task.
+  pain: 公开材料未提供任何用户痛点证据：没有用户抱怨、issue、讨论或案例说明临时改出口时订阅或自建 VPS 的固定成本与配置负担确实构成问题。
+  pain_en: 'The public material contains no user pain evidence: no complaints, issues, discussions or
+    cases showing that fixed costs and setup burden of subscriptions or self-hosted VPS are actually a
+    problem for temporary egress changes.'
+  current_alternative: 公开材料未记录任何替代行为；按常识可推测为商业 VPN 订阅、自建 VPS 配 WireGuard 或云厂商托管网络服务，但这属于推断而非证据。
+  current_alternative_en: No alternative behavior is recorded in the public material; commercial VPN subscriptions,
+    self-hosted VPS with WireGuard or managed cloud networking are plausible but inferred, not evidenced.
+  usage_reason: 推断：若把 VPN 承载放到无服务器函数上，用户可省去维护常驻服务器并按调用量付费；但公开材料未说明部署步骤、计费与稳定性，无法确认用户为何会选择它。
+  usage_reason_en: 'Inference: placing VPN carriage on serverless functions could avoid maintaining an
+    always-on server and bill per invocation; however, the public material does not describe deployment
+    steps, billing or stability, so why users would choose it cannot be confirmed.'

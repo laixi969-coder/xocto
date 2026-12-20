@@ -332,3 +332,57 @@
     manifold CSG booleans, reducing the fragile scripting and heavy-dependency steps; developers who need
     agents to reliably generate structured part variations would therefore choose it in automated modeling
     pipelines.'
+- id: req-full-sculta-2026-12-20
+  project_slug: sculta
+  level: full
+  reviewed_at: '2026-12-20T01:22:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决代理自动产出参数化实体模型的需求：旧做法是 headless Blender 或手工建模，网格结果无法直接进 CAD，需人工返工。公开材料给出 B-rep、MCP/CLI 与
+      STEP/IGES 导出，交付闭环可确定；此为工作流结构推理，尚无用户口述。
+    evidence_ids:
+    - ev-867541a6da83de6e
+    - ev-a61e881f11d9f34e
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有官网与仓库的功能描述，未见目标用户的使用反馈、issue 讨论或部署案例，无法判断代理开发者是否真的把它接入工作流；关注度不等于持续采用。
+    evidence_ids:
+    - ev-78ee2800361d866c
+    - ev-867541a6da83de6e
+  - gate: model
+    status: insufficient
+    reason: 官网写明浏览器端导出 GLB/STL/3MF/STEP/SVG 免费，仓库为开源，未见付费主体、定价或单位经济；钱可能来自 to B 的引擎授权或托管服务，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-5ebfbfc153ec2447
+    - ev-6c3708b38ed5f1fc
+  - gate: truth
+    status: insufficient
+    reason: B-rep 建模与 STEP/IGES 导出是公开宣称，但缺少可复现的实测或部署文档证明代理调用后能稳定产出水密实体，人工与安全边界也未说明。
+    evidence_ids:
+    - ev-a61e881f11d9f34e
+    - ev-867541a6da83de6e
+  next_validation: 追踪 公开代码仓库 仓库的 issue/discussion 与发布说明，确认是否有代理开发者公开报告接入 MCP 后替代 headless Blender 的实际部署与导出结果。
+  market: ''
+  job: AI 代理开发者或技术美术在需要让代理自动产出可制造的参数化实体零件时，把建模指令经 MCP/CLI 交给引擎，得到可导出 STEP/IGES 的 B-rep 实体模型，而不是只拿到网格或需要人工在
+    Blender 里补做。
+  job_en: An AI agent developer or technical artist who needs an agent to produce manufacturable parametric
+    solid parts sends modeling instructions through MCP/CLI to the engine and receives a B-rep solid exportable
+    as STEP/IGES, rather than a mesh or manual Blender cleanup.
+  pain: 公开材料显示现有做法是 headless Blender 或浏览器手工建模：Blender 体积重、以网格为主，代理难以稳定产出可导出的参数化实体；不解决则代理生成的 3D 结果无法直接进入
+    CAD/制造流程，需要人工返工。此为工作流结构推理，非用户口述。
+  pain_en: 'Public materials show the existing route is headless Blender or manual browser modeling: Blender
+    is heavy and mesh-oriented, so agents struggle to emit exportable parametric solids; unsolved, agent
+    output cannot enter CAD/manufacturing without manual rework. This is workflow-structural inference,
+    not user testimony.'
+  current_alternative: 运行 headless Blender 管道、在浏览器里手工建模，或使用只输出网格的生成式 3D 工具后再人工转换。
+  current_alternative_en: Running a headless Blender pipeline, modeling manually in the browser, or using
+    mesh-only generative 3D tools and converting by hand afterward.
+  usage_reason: 推断：相较 headless Blender，Sculta 以 1.2 MB 纯 Rust 引擎直接提供 B-rep 建模与 MCP/CLI 接口，代理可一次调用完成实体创建与修改并直接导出
+    STEP/IGES，省去安装重型运行时和网格转实体的返工步骤；需要代理自动产出可制造零件的开发者会因此选择它。
+  usage_reason_en: 'Inference: versus headless Blender, Sculta exposes B-rep modeling plus MCP/CLI from
+    a 1.2 MB pure-Rust engine, so an agent can create and modify solids in one call and export STEP/IGES
+    directly, removing the heavy runtime install and mesh-to-solid rework; developers needing agent-produced
+    manufacturable parts would choose it.'

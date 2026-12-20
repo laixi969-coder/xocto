@@ -248,3 +248,48 @@
   usage_reason_en: 'Inference: users might try it to see their own pet as a pixel avatar moving on the
     desktop; however, public materials do not explain which step it reduces or which checkable result
     it improves versus wallpaper or existing desktop pets, so the choice rationale is not established.'
+- id: req-full-pet-digital-twin-2026-12-20
+  project_slug: pet-digital-twin
+  level: full
+  reviewed_at: '2026-12-20T01:22:32Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它解决的是宠物主人把自家猫狗照片变成桌面像素形象并观看其自主活动的娱乐需求，但公开材料只有功能说明，无用户痛点、评价或案例；结构上属于没有也行、可被相册与现成桌面宠物替代的轻度偏好，痛点不刚性。
+    evidence_ids:
+    - ev-ee761b2a71a6e88d
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该 公开代码仓库 仓库的 README、issue 与 discussion，确认是否有真实宠物主人报告使用场景、生成效果与持续使用，以及是否出现定价或付费相关讨论。
+  market: ''
+  job: 宠物主人（尤其是想记录或纪念自家猫狗的人）在 Windows 桌面上处理自己拍摄的真实宠物照片，希望把照片转成像素动画形象，并让它在桌面上持续自主活动，以便随时看到与自家宠物相似的桌面陪伴。
+  job_en: Pet owners, especially those wanting to record or memorialize their own cats and dogs, take
+    real pet photos on Windows and want them turned into pixel-animated avatars that keep living autonomously
+    on the desktop, so they can see a pet-like companion resembling their own animal at any time.
+  pain: 公开材料只给出产品功能说明，没有用户抱怨、评价或案例说明宠物主人在记录或陪伴宠物时存在何种具体摩擦；从任务结构推断，痛点至多是“想让桌面宠物像自家宠物”的轻度个性化偏好，而非刚性需求，不采用也不会造成可核对的损失。
+  pain_en: Public materials only describe product features; no user complaints, reviews, or cases show
+    a concrete friction pet owners face when recording or accompanying their pets. By structural inference
+    the pain is at most a mild preference for a desktop pet that resembles one's own animal, not a rigid
+    need, and not adopting it causes no verifiable loss.
+  current_alternative: 公开材料未说明用户当前如何完成这件事；按常见做法推断，用户可用手机相册、社交平台宠物账号、现成桌面宠物软件或像素头像生成工具替代，这些替代已能满足记录与轻度陪伴，且多为免费或已在使用。
+  current_alternative_en: Public materials do not state how users do this today; by common practice they
+    can use phone photo albums, pet accounts on social platforms, existing desktop pet software, or pixel-avatar
+    generators, which already cover recording and light companionship and are mostly free or already in
+    use.
+  usage_reason: 推断：相较相册或现成桌面宠物，栖野的具体动作是把真实照片转成像素动画并在桌面自主活动，减少的是手动制作像素形象这一步；但公开材料未显示用户反馈或案例支持这一动机，且该收益属于可选娱乐，用户没有必须选择的理由。
+  usage_reason_en: 'Inference: compared with photo albums or off-the-shelf desktop pets, the product''s
+    concrete action is converting real photos into pixel animation that lives autonomously on the desktop,
+    saving the manual step of making a pixel avatar; however, public materials show no user feedback or
+    cases supporting this motivation, and the benefit is optional entertainment with no must-choose reason.'

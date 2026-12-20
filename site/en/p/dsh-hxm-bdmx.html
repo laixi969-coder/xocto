@@ -83,21 +83,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-19</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-20</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Developers manually search for models, judge whether their machine can run them, download files from model repositories, and configure connection parameters per DeepSeek Harness documentation.</dd></div>
+      <div><dt>What it replaces</dt><dd>Developers manually look up model docs, judge VRAM and compute themselves, download model files, and hand-configure the DeepSeek Harness connection.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>The trend is moving local-model setup from manual configuration toward automatic matching to device capability; an entry could serve small teams needing offline or private deployment by selling preconfigured devices plus connection service rather than only a model downloader.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: versus manually searching models, judging hardware fit, downloading, and configuring the connection item by item, the plugin merges recommend-by-configuration, download, start, and DSH connection into one action, removing the hardware-vs-model comparison and manual parameter entry; developers with limited local compute who are unfamiliar with DSH setup details would choose it when first standing up a local environment.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: versus manual doc lookup and step-by-step configuration, the plugin derives a model recommendation from local hardware and chains download, startup, and connection, removing the selection-judgment and manual-configuration steps, so developers who just installed DSH and want a local model running quickly would pick it at first setup; this causal chain is structural reasoning without user feedback.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>A developer preparing to connect DeepSeek Harness on a local machine must pick a model that fits the machine&#39;s hardware, download and start it, and wire it into DSH so local use can begin.</p>
-      <p>Public material only lists recommendation, download, startup, and connection actions without naming the most time-consuming or failure-prone step; by workflow inference, the pain is that hardware-fit judgment, download sourcing, and DSH wiring are scattered across steps, and a failure in any one leaves the local model unable to start or be called by DSH.</p>
+      <p>A developer preparing to connect DeepSeek Harness on a local machine must pick a model that fits the hardware, download and start it, and wire it into DSH so local inference works.</p>
+      <p>Public material lists only recommend, download, start, and connect actions without timing or failure rates; by workflow inference, the pain is that local model choice depends on hardware judgment and download/startup configuration is scattered, so a wrong pick or misconfiguration blocks running and forces trial and error.</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -105,7 +105,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>Developers open this plugin when preparing to connect a local model to DeepSeek Harness, receive a model recommendation based on their computer configuration, and download, start, and connect it in one step; recommendation criteria, compatibility, and failure handling still need verification.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: versus manually searching models, judging hardware fit, downloading, and configuring the connection item by item, the plugin merges recommend-by-configuration, download, start, and DSH connection into one action, removing the hardware-vs-model comparison and manual parameter entry; developers with limited local compute who are unfamiliar with DSH setup details would choose it when first standing up a local environment.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: versus manual doc lookup and step-by-step configuration, the plugin derives a model recommendation from local hardware and chains download, startup, and connection, removing the selection-judgment and manual-configuration steps, so developers who just installed DSH and want a local model running quickly would pick it at first setup; this causal chain is structural reasoning without user feedback.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -122,6 +122,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://bdmx.ai" target="_blank" rel="noopener">dsh-hxm-bdmx · 2026-12-10 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -158,7 +161,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-19</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-20</p>
       </div>
     </div>
   </section>
@@ -227,7 +230,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1222 in AI + Dev →
+        1235 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +322,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4134 cases · 178 business reads</span>
+    <span>4173 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-20</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

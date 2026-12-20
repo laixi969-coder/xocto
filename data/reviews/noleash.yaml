@@ -179,3 +179,50 @@
   usage_reason_en: 'Inference: compared with generic assistants, noleash drafts in the user''s voice inside
     Telegram and can run offline, removing cross-tool copying and rewriting, so creators who value voice
     consistency and privacy would try it.'
+- id: req-full-noleash-2026-12-20
+  project_slug: noleash
+  level: full
+  reviewed_at: '2026-12-20T01:22:13Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决个人创作者持续发帖时口吻不一致、草稿外传的痛点：旧做法是手写或粘贴给通用助手再改写，需跨工具复制且口吻反复调整。产品在 Telegram 内按用户口吻出草稿并可离线运行，交付物是帖子草稿，属工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-5ffa8ae5aee3af7b
+    - ev-c5828c0044de0e7a
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有仓库星数从 57 增至 66 的关注度变化，缺少用户评价、issue 讨论或客户案例，无法判断是否被持续使用；星数只说明关注，不能解释采用动机。
+    evidence_ids:
+    - ev-5ffa8ae5aee3af7b
+    - ev-d054f7f6f83fb04d
+  - gate: model
+    status: insufficient
+    reason: 未披露定价页或付费路径；推断可能来自个人创作者订阅或本地部署服务，但这是判断而非已验证事实，公开材料也未说明谁付钱。
+    evidence_ids:
+    - ev-5ffa8ae5aee3af7b
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明口吻学习的数据来源、离线模型与硬件要求，也未界定发布前的人工确认边界，交付确定性尚无法核对。
+    evidence_ids:
+    - ev-5ffa8ae5aee3af7b
+    - ev-c5828c0044de0e7a
+  next_validation: 收集 noleash 仓库 README 与 issue 中关于口吻学习方式、离线模型要求和发布前人工确认的说明，核验交付确定性。
+  market: ''
+  job: 在 Telegram 上维护个人账号的独立创作者，在需要发帖时把零散想法交给本地 AI，生成符合自己口吻的帖子草稿，再自行确认后发布。
+  job_en: Independent creators maintaining personal accounts on Telegram hand rough ideas to a local AI
+    when they need to post, receive draft posts in their own voice, and publish after their own review.
+  pain: 公开材料只给出产品定位：持续发帖需要保持个人口吻，通用助手写出的内容千篇一律，把草稿交给云端服务又有隐私顾虑。这是从产品说明与工作流结构推出的痛点，尚无用户抱怨或案例直接佐证。
+  pain_en: 'Public material only states the positioning: consistent posting requires a personal voice,
+    generic assistants produce uniform text, and sending drafts to cloud services raises privacy concerns.
+    This pain is inferred from the product description and workflow structure, not from user complaints
+    or cases.'
+  current_alternative: 手动写帖，或把想法粘贴给通用聊天助手生成后再改写；两种做法都要跨工具复制，且口吻需要反复调整。
+  current_alternative_en: Writing posts by hand, or pasting ideas into a generic chat assistant and rewriting
+    afterward; both require cross-tool copying and repeated voice adjustment.
+  usage_reason: 推断：相较通用聊天助手，noleash 在 Telegram 内直接按用户口吻生成草稿并可离线运行，省去跨工具复制与反复改写这一步，因此重视口吻一致与草稿不外传的个人创作者会在发帖前选择它。
+  usage_reason_en: 'Inference: compared with generic chat assistants, noleash drafts in the user''s voice
+    inside Telegram and can run offline, removing the cross-tool copying and repeated rewriting step,
+    so creators who value voice consistency and keeping drafts local would choose it before posting.'

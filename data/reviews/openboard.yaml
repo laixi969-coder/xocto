@@ -83,3 +83,46 @@
     to OpenBoard, an interactive whiteboard teaching application, not the local project manager with MCP
     agent interface described in the candidate summary, so attributable product capability and usage feedback
     are absent.'
+- id: req-full-openboard-2026-12-20
+  project_slug: openboard
+  level: full
+  reviewed_at: '2026-12-20T01:22:23Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开证据全部指向 OpenBoard 教学白板软件，与候选摘要所述本地项目管理及 MCP 代理任务接口不符；没有可归因于该产品的用户任务、痛点或替代行为证据，无法确认需求结构成立。
+    evidence_ids:
+    - ev-ec6c153147ad7a5a
+    - ev-cc742dcd40aaf567
+    - ev-b26b89ec441f0be9
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 查找 openboard 项目管理产品的官方仓库或文档，确认其 MCP 服务器说明、权限与同步规则，并核对是否存在可归因于该产品的用户 issue 或使用反馈。
+  market: ''
+  job: 开发团队在本地管理项目任务时，希望 AI 代理能直接读取和更新任务状态，以减少手工同步看板与代理上下文的工作。
+  job_en: When managing project tasks locally, development teams want AI agents to read and update task
+    status directly, reducing manual syncing between boards and agent context.
+  pain: 公开材料未提供任何用户痛点证据；候选摘要描述的“看板与代理之间缺少直接接口、需要手工同步”属于产品功能说明，不能作为用户已感受到的痛点事实。
+  pain_en: The public materials provide no user pain evidence; the candidate summary's claim of a missing
+    interface between boards and agents and manual syncing is a product description, not a documented
+    user pain.
+  current_alternative: 公开材料未记录开发团队当前如何绕过该问题；候选摘要提到的云端项目管理工具加复制粘贴或自定义脚本只是推断，没有用户行为或评价支撑。
+  current_alternative_en: The public materials do not document how development teams currently work around
+    this problem; the candidate summary's mention of cloud project tools plus copy-paste or custom scripts
+    is an inference without user behavior or review support.
+  usage_reason: 公开材料未说明用户为何会选择 openboard 而非现有替代；候选摘要中的“本地任务库加 MCP 接口省去手工复制”是功能描述，缺少用户反馈或案例证明该动作确实减少了负担。
+  usage_reason_en: The public materials do not explain why users would choose openboard over existing
+    alternatives; the candidate summary's claim that a local task store plus MCP interface removes manual
+    copying is a feature description, lacking user feedback or cases showing the burden is actually reduced.

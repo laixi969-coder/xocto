@@ -84,3 +84,43 @@
     existing Linux machines, it could reduce device switching or remote debugging steps; however, the
     specific inputs, actions, and verifiable results are not disclosed, so the reason users would choose
     it cannot be established.'
+- id: req-full-frostline-2026-12-20
+  project_slug: frostline
+  level: full
+  reviewed_at: '2026-12-20T01:21:16Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决在 ARM64 Linux 开发机上运行 iOS 模拟器应用的任务，但公开材料未说明旧流程痛点、失败后果或替代行为，价值结构尚不完整。
+    evidence_ids:
+    - ev-170011788bd7399f
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Frostline 官方文档或发布说明，核验其支持的 iOS 模拟器版本、运行限制、部署方式和许可条款。
+  market: ''
+  job: 移动应用开发者在 ARM64 Linux 开发机上运行 iOS 模拟器应用，以完成跨平台调试和测试。
+  job_en: Mobile app developers run iOS Simulator apps on ARM64 Linux development machines for cross-platform
+    debugging and testing.
+  pain: 公开材料只给出“在 ARM64 Linux 上运行 iOS 模拟器应用”这一目标，未说明现有流程中哪一步受阻、失败后果或用户已采取的绕过行为，痛点强度无法从证据中还原。
+  pain_en: The public material only states the goal of running iOS Simulator apps on ARM64 Linux; it does
+    not describe which step of the existing workflow is blocked, the consequences of failure, or workarounds
+    users already adopt, so pain intensity cannot be reconstructed from the evidence.
+  current_alternative: 候选证据未说明现有替代方式；使用 Mac 或远程设备是常见做法，但未获本项目证据支持。
+  current_alternative_en: The candidate evidence does not describe current alternatives; using a Mac or
+    remote device is common practice but is not supported by this project's evidence.
+  usage_reason: 推断：若它能让开发者在现有 Linux 开发机上直接运行 iOS 模拟器应用，可减少切换设备或远程调试的步骤；但具体动作与可核对结果尚未披露。
+  usage_reason_en: 'Inference: if it lets developers run iOS Simulator apps directly on their existing
+    Linux development machines, it could reduce device switching or remote debugging steps; however, the
+    specific actions and verifiable results are not disclosed.'

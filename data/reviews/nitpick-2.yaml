@@ -40,3 +40,45 @@
   usage_reason_en: 'Inference: compared with manual line-by-line review, Nitpick automatically scans changes
     before merge and flags only bugs and security leaks, reducing the step of filtering irrelevant comments;
     adoption depends on false-positive rate and integration cost.'
+- id: req-full-nitpick-2-2026-12-20
+  project_slug: nitpick-2
+  level: full
+  reviewed_at: '2026-12-20T01:22:12Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决合并前审查漏缺陷与安全泄露的问题，但全部证据仅为“nitpick”的词典释义，未提供任何用户痛点、旧流程或采用行为，无法确认需求刚性。
+    evidence_ids:
+    - ev-34ef70b872d06852
+    - ev-52e29c2f8592ee28
+    - ev-f27e2291efffa6be
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Nitpick 官方仓库的 README、issue 与 discussion，核实其实际审查流程、误报率与团队集成反馈。
+  market: ''
+  job: 开发团队在合并拉取请求前，由工具扫描代码变更并标出缺陷与安全泄露，开发者确认后修改。
+  job_en: Development teams have a tool scan code changes before merging a pull request, flag bugs and
+    security leaks, and developers confirm and fix them.
+  pain: 公开材料未提供任何用户痛点证据；现有证据只是“nitpick”一词的词典释义，无法说明人工审查耗时、漏检或噪音问题是否真实存在。
+  pain_en: No public evidence of user pain is provided; the evidence only gives dictionary definitions
+    of the word 'nitpick' and cannot establish whether slow manual review, missed defects, or noisy comments
+    are real problems.
+  current_alternative: 公开材料未记录任何现有替代方式；无法确认团队目前使用人工审查、静态分析还是通用 AI 助手。
+  current_alternative_en: No current alternative is documented in the public materials; it is unknown
+    whether teams use manual review, static analysis, or general AI assistants.
+  usage_reason: 公开材料未说明产品通过什么具体动作减少哪一步负担，也未提供用户反馈或客户案例；无法判断哪类用户会因何种可核对结果选择它。
+  usage_reason_en: The public materials do not explain which concrete action reduces which step of burden,
+    nor provide user feedback or customer cases; it is impossible to judge which users would choose it
+    for which verifiable result.

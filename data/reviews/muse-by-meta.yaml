@@ -859,3 +859,54 @@
   usage_reason_en: 'Inference: compared with pulling out and operating a phone, the on-glasses voice entry
     skips unlocking and typing, fitting hands-busy moments such as field work; the enterprise case still
     needs checking on whether it can actually reach internal materials and produce usable drafts.'
+- id: req-full-muse-by-meta-2026-12-20
+  project_slug: muse-by-meta
+  level: full
+  reviewed_at: '2026-12-20T01:22:02Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决双手被占用时无法方便操作手机、以及内部资料分散需人工汇总的痛点，旧替代是手机语音助手与人工翻找文档；此为基于产品说明的工作流结构推理，非用户采用证据。
+    evidence_ids:
+    - ev-c9b3fb310505cda4
+    - ev-e2413b3325a8a1fa
+    - ev-78acd0b35a6d5096
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有官方产品介绍与测试版发布描述，缺少用户反馈、采用规模或留存证据，无法判断眼镜端语音场景是否被广泛接受。
+    evidence_ids:
+    - ev-c9b3fb310505cda4
+    - ev-78acd0b35a6d5096
+  - gate: model
+    status: insufficient
+    reason: 官方页面未披露定价、付费方或企业版收费方式；平台页仅说明第三方可通过 connector 接入，收入来自 to C 订阅还是 to B 分成属推断而非已验证事实。
+    evidence_ids:
+    - ev-9ba382a5c2257f5b
+    - ev-e2413b3325a8a1fa
+  - gate: truth
+    status: insufficient
+    reason: 测试版仍处早期，语音识别准确率与任务执行的确定性交付未公开核验，出错时的人工确认边界与数据接入范围不明。
+    evidence_ids:
+    - ev-78acd0b35a6d5096
+    - ev-c9b3fb310505cda4
+  next_validation: 追踪 Meta 官方 Muse 智能眼镜测试版的功能说明与限制清单，以及企业版是否公布接入内部知识库的部署文档或定价页。
+  market: ''
+  job: 佩戴智能眼镜的用户在双手被占用（如搬运、骑行、现场作业）时，用语音让助手查询信息、记录事项或完成简单任务，并直接拿到语音或眼镜端结果；企业员工则把散落资料交给助手完成汇总与起草（后者为候选资料提及，流程未核验）。
+  job_en: A smart-glasses wearer whose hands are occupied (carrying, riding, field work) uses voice to
+    look up information, note items or complete simple tasks and receives a voice or on-glasses result;
+    enterprise staff hand scattered materials to an assistant for summarization and drafting (the latter
+    is only mentioned in candidate material and unverified).
+  pain: 双手被占用时掏手机、解锁、打字会打断正在做的事，信息查询与记录被迫延后或放弃；企业内部资料分散，人工检索与汇总耗时。
+  pain_en: When hands are occupied, pulling out a phone, unlocking and typing interrupts the task at hand,
+    so lookups and notes get delayed or dropped; inside firms, scattered materials make manual search
+    and summarization time-consuming.
+  current_alternative: 手机上的通用语音助手或聊天应用（如 Gemini 类助手）；企业内部则靠人工翻找文档、复制粘贴到聊天工具里整理。
+  current_alternative_en: General voice assistants or chat apps on a phone (e.g. Gemini-style assistants);
+    inside firms, people manually search documents and copy-paste into chat tools to organize them.
+  usage_reason: 推断：相较掏出手机再解锁、打字，眼镜端语音入口把查询与记录压缩为一次说话动作，省去解锁与输入步骤，适合现场作业等双手被占用的时刻；企业场景是否真能接入内部资料并产出可用草稿仍缺公开证据。
+  usage_reason_en: 'Inference: compared with pulling out and unlocking a phone and typing, the on-glasses
+    voice entry compresses lookup and note-taking into a single spoken action, skipping unlock and input
+    steps, which fits hands-busy moments such as field work; whether the enterprise case can actually
+    reach internal materials and produce usable drafts still lacks public evidence.'

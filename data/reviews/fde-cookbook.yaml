@@ -321,3 +321,58 @@
     communication into a followable path, removing the step of assembling projects and filtering sources;
     engineers preparing for FDE interviews or newly owning client projects would pick it when they need
     end-to-end examples quickly.'
+- id: req-full-fde-cookbook-2026-12-20
+  project_slug: fde-cookbook
+  level: full
+  reviewed_at: '2026-12-20T01:21:11Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 FDE 需同时掌握 AI 系统设计、数据管道、模型部署与客户沟通的需求，痛点是代码教程不教客户侧技能、技能链需自行拼装；公开材料未给用户抱怨或频率，价值判断为工作流结构推理，交付为每日配方加可运行应用。
+    evidence_ids:
+    - ev-6c1766223d873b44
+    - ev-b8675b6f2498522a
+  - gate: consensus
+    status: supported
+    reason: 公开仓库收藏从 275 增至 340，说明英文开发者生态持续关注该资源；但收藏只反映关注度，不能证明目标用户已将其长期留在工作流，公开材料缺少使用反馈与留存证据。
+    evidence_ids:
+    - ev-6c1766223d873b44
+    - ev-b8675b6f2498522a
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或收入路径；作为开源学习资源，钱可能来自作者个人品牌、咨询或课程转化，但这是判断而非已验证事实，缺少付费与单位经济证据。
+    evidence_ids:
+    - ev-6c1766223d873b44
+  - gate: truth
+    status: insufficient
+    reason: 公开材料只说明每日发布配方并附带可运行应用，未提供配方完成度、应用可复现性、部署文档或安全与人工边界证据，交付能否稳定发生尚缺可核对材料。
+    evidence_ids:
+    - ev-6c1766223d873b44
+    - ev-bf37b8300f0f5baa
+  next_validation: 追踪 fde-cookbook 公开仓库的 issue、discussion 与发布记录，核对 30 个配方是否按期交付、可运行应用能否复现，以及是否有用户反馈将其用于实际
+    FDE 工作流。
+  market: ''
+  job: 一名准备或正在从事 Forward Deployed Engineer（AI 现场部署工程师）工作的开发者，在需要把 AI 系统设计、数据管道、模型部署和客户沟通串成可交付方案时，借助每日一个带可运行应用的配方，完成从零搭建完整
+    FDE 技能链的任务。
+  job_en: A developer preparing for or working as a Forward Deployed Engineer, when needing to turn AI
+    system design, data pipelines, model deployment and customer communication into a deliverable, uses
+    one runnable recipe per day to build a complete FDE skill chain from scratch.
+  pain: 公开材料显示 FDE 需要同时掌握 AI 系统设计、数据管道、模型部署与客户沟通，但现有代码教程通常只覆盖工程部分，客户侧技能“code won't teach you”；公开材料未给出用户抱怨或频率数据，痛点强度属于工作流结构推理。
+  pain_en: Public materials show FDEs must combine AI system design, data pipelines, model deployment
+    and customer communication, while code tutorials usually cover only engineering and the customer-facing
+    skills are what 'code won't teach you'; no user complaints or frequency data are public, so pain intensity
+    is a workflow-structure inference.
+  current_alternative: 公开材料未直接描述旧做法；按结构推理，用户当前依赖零散的官方文档、通用 AI 教程、开源示例和岗位经验自学，缺少把系统设计配方、可运行应用与客户沟通技能串成一条链的公开资源。
+  current_alternative_en: Public materials do not directly describe the old approach; by structural inference,
+    users currently rely on scattered official docs, generic AI tutorials, open-source samples and on-the-job
+    experience, lacking a public resource that chains system-design recipes, runnable apps and customer
+    skills together.
+  usage_reason: 推断：相较零散教程，产品以每日一个配方加可运行应用的方式，把架构设计、数据管道、模型部署和客户沟通放进同一交付闭环，减少用户自行拼装示例和补齐客户侧技能的步骤，因此准备 FDE
+    岗位或需要快速复现 AI 部署方案的开发者会在学习与项目准备阶段选择它。
+  usage_reason_en: 'Inference: compared with scattered tutorials, the product puts architecture design,
+    data pipelines, model deployment and customer communication into one delivery loop via a daily recipe
+    with a runnable app, reducing the steps of assembling samples and filling customer-skill gaps, so
+    developers preparing for FDE roles or reproducing AI deployment plans would choose it during learning
+    and project preparation.'

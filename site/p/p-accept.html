@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-19</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-20</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未直接描述旧做法；从任务结构推断，研究者目前依赖导师与同门口头评审、往届审稿意见、会议录用率统计，以及直接向通用大模型提问来估计定位。</dd></div>
+      <div><dt>替代了什么</dt><dd>靠导师与同门口头意见、往届录用论文的阅读比对、社区经验帖，或直接让通用大模型给一个笼统的“能中/不能中”判断。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势：顶会投稿自评正从导师经验走向工具化，零样本迁移到建筑等邻域说明方法可跨学科复用。切入：面向医疗、法律等垂直领域做审稿模拟与定位工具，按生成一份投稿前 checklist 收费，而非卖席位。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较口头评审与通用大模型泛泛打分，产品用盲评锚定排名把摘要与贡献段对照同类已投稿件给出校准概率与定位建议，减少作者自行搜集录用率、反复找人试读的步骤，并可在 Codex/Claude/Gemini 工作流内直接调用；因此临近截稿、需要快速判断投哪个会的研究者会尝试它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 P-Accept 仓库的 issue、discussion 与 README 更新，查找用户对录用概率校准准确度的反馈、实际投稿结果对照或部署使用记录。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较口头意见和通用模型的一句话判断，它把摘要与贡献描述对照盲评锚定排名给出可比较的定位与改写建议，让投稿者在决定投哪个会、改哪段贡献时少一轮盲猜；仓库收藏从 1,161 增至 1,427 说明研究者持续关注，但尚无用户反馈证明其判断被采纳。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 P-Accept 仓库的 issue、discussion 与 README 更新，寻找用户报告的实际投稿决策案例或预测与真实评审结果的对照记录。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>AI 研究者或博士生在向 ICLR、NeurIPS、ICML 等顶会投稿前，把论文摘要与贡献描述输入本地 Web GUI 或 Agent Skill，判断该投哪个会、录用概率大致如何，并据此改写贡献段与定位。</p>
-      <p>顶会录用率低、审稿噪声大，投稿前缺少可对照的校准参考，研究者只能凭导师、同门或往届审稿意见猜测定位；一旦投错会或贡献段写偏，代价是数月返工与错过投稿周期。公开材料未给出用户抱怨原文，此痛点为工作流结构推理。</p>
+      <p>AI 研究者或博士生在向 ICLR、NeurIPS、ICML 等顶会投稿前，拿着论文摘要与贡献段，判断该投哪个会、录用概率大致如何、贡献表述如何改写才能匹配会议口味。</p>
+      <p>顶会录用率低、审稿口味差异大，投稿前缺少可对照的定位参照；投错会或贡献段写得不对味，代价是数月修改与一轮投稿周期，而现有反馈要等到正式评审才出现。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决投稿前判断投哪个会、贡献段如何定位的需求，痛点是顶会录用率低且审稿噪声大、投错代价高；公开说明已给出输入（摘要与贡献描述）、动作（盲评锚定排名）与交付（校准概率与定位建议），旧替代为导师同门口头评审与通用大模型打分。此为工作流结构推理，尚无用户抱怨或案例佐证。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较口头评审与通用大模型泛泛打分，产品用盲评锚定排名把摘要与贡献段对照同类已投稿件给出校准概率与定位建议，减少作者自行搜集录用率、反复找人试读的步骤，并可在 Codex/Claude/Gemini 工作流内直接调用；因此临近截稿、需要快速判断投哪个会的研究者会尝试它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 P-Accept 仓库的 issue、discussion 与 README 更新，查找用户对录用概率校准准确度的反馈、实际投稿结果对照或部署使用记录。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决投稿前判断投哪个会、贡献段如何定位的需求；顶会录用率低、审稿口味差异大，投错代价是一轮投稿周期，现有替代是导师口头意见与通用模型笼统判断。公开材料只给出产品能力，价值成立属工作流结构推理，尚无用户痛点自述。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较口头意见和通用模型的一句话判断，它把摘要与贡献描述对照盲评锚定排名给出可比较的定位与改写建议，让投稿者在决定投哪个会、改哪段贡献时少一轮盲猜；仓库收藏从 1,161 增至 1,427 说明研究者持续关注，但尚无用户反馈证明其判断被采纳。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 P-Accept 仓库的 issue、discussion 与 README 更新，寻找用户报告的实际投稿决策案例或预测与真实评审结果的对照记录。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,34 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决投稿前判断投哪个会、贡献段如何定位的需求，痛点是顶会录用率低且审稿噪声大、投错代价高；公开说明已给出输入（摘要与贡献描述）、动作（盲评锚定排名）与交付（校准概率与定位建议），旧替代为导师同门口头评审与通用大模型打分。此为工作流结构推理，尚无用户抱怨或案例佐证。</p>
+          <p>它解决投稿前判断投哪个会、贡献段如何定位的需求；顶会录用率低、审稿口味差异大，投错代价是一轮投稿周期，现有替代是导师口头意见与通用模型笼统判断。公开材料只给出产品能力，价值成立属工作流结构推理，尚无用户痛点自述。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/mikutyan4/P-Accept" target="_blank" rel="noopener">P-Accept · 2026-12-08 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库收藏数从 959 升至 1,366，说明社区关注度在增长，但收藏与排名只反映关注规模，不能证明目标研究者已持续使用或将其留在投稿工作流中；公开材料缺少 issue、讨论或用户反馈来确认强场景。</p>
+          <p>仓库收藏从 1,161 增至 1,427，说明英文开发者社区持续关注，但收藏只反映关注度，不能证明目标研究者已把它留在投稿工作流中；缺少 issue、讨论或用户反馈说明实际使用场景。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/mikutyan4/P-Accept" target="_blank" rel="noopener">P-Accept · 2026-12-08 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料只有开源仓库与功能说明，未见定价页、付费主体或采购路径；可能路径是研究者个人自用或实验室/机构采购，但这是判断而非已验证事实，缺少收入与单位经济证据。</p>
+          <p>公开材料未见定价页、付费主体或采购记录，开源仓库形态下钱可能来自研究者个人、实验室或机构，也可能仅靠关注度；这是判断而非已验证事实，不反推需求不存在。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>产品承诺输出“校准”录用概率，但公开材料未给出校准方法、基准数据或可复现的准确度结果，也未说明人工与安全边界；交付能否稳定发生尚缺公开证据。</p>
+          <p>“校准录用概率”与零样本迁移到架构类会议能否稳定交付，公开材料只有功能描述，没有可复现的预测准确度或与真实评审结果的对照，人工边界也未说明。</p>
         </article>
       </div>
     </details>
@@ -157,7 +163,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-19。未发现仅限该覆盖范围。 · 2026-12-19</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-20。未发现仅限该覆盖范围。 · 2026-12-20</p>
       </div>
     </div>
   </section>
@@ -226,7 +232,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1222 个 →
+        AI + 开发 共 1235 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +324,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4134 个案例 · 178 份生意判断</span>
+    <span>4173 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-20</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

@@ -210,3 +210,45 @@
     into a configurable structure, teams could cut manual orchestration and recovery steps; but public
     evidence does not describe its input-action-delivery loop, so why users would choose it cannot be
     confirmed.'
+- id: req-full-omega-2026-12-20
+  project_slug: omega
+  level: full
+  reviewed_at: '2026-12-20T01:22:18Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决多代理长周期协作的编排与监控痛点，但所引证据全部是手表品牌 OMEGA 与希腊字母条目，无任何材料说明用户任务、痛点强度或现有替代，价值结构无法从公开事实还原。
+    evidence_ids:
+    - ev-afafd298ad015269
+    - ev-81f234fc3b400d11
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集该框架的官方仓库 README、issue 与 discussion，核验其代理团队配置方式、长周期运行的实际交付与可靠性反馈。
+  market: ''
+  job: 开发团队在需要让多个 AI 代理持续协作完成长周期任务时，配置并运行代理团队，最终拿到代理执行结果。
+  job_en: Development teams configure and run agent teams when multiple AI agents must collaborate on
+    long-running tasks, and receive the agents' execution results.
+  pain: 公开材料未提供任何用户痛点证据：所引证据全部指向瑞士手表品牌 OMEGA 与希腊字母 Ω，与多代理框架无关，无法说明长周期任务中人工编排、监控或恢复代理的具体负担。
+  pain_en: 'No user-pain evidence is available: every cited source points to the Swiss watch brand OMEGA
+    or the Greek letter Ω, unrelated to a multi-agent framework, so the burden of manually orchestrating,
+    monitoring or recovering agents on long-running tasks cannot be established.'
+  current_alternative: 公开材料未记录任何现有替代方式；仅能从摘要推断团队可能自行编写脚本或用通用代理框架拼接多个代理并人工监控，但无证据支持。
+  current_alternative_en: No current alternative is documented; only an inference from the summary that
+    teams may hand-write scripts or stitch agents with generic frameworks and monitor runs manually, unsupported
+    by evidence.
+  usage_reason: 推断：若框架真能把代理团队组织与长周期运行封装为可配置结构，可减少手工编排与恢复步骤；但现有证据无法确认该能力存在，也无法说明哪类用户会在何种情况下选择它。
+  usage_reason_en: 'Inference: if the framework truly packages agent-team organization and long-running
+    execution into a configurable structure, it could cut manual orchestration and recovery steps; but
+    the evidence neither confirms that capability nor shows which users would choose it and when.'

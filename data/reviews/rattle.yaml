@@ -82,3 +82,43 @@
   usage_reason_en: Without features, inputs and outputs, or the replaced alternative, there is no basis
     to explain why users would choose it; repository stars and forks reflect developer attention only,
     not usage reasons.
+- id: req-full-rattle-2026-12-20
+  project_slug: rattle
+  level: full
+  reviewed_at: '2026-12-20T01:22:39Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它解决什么需求、什么痛点均未披露，仓库页面只有通用贡献提示，无法还原任务、旧流程与不采用的后果，价值关证据不足。
+    evidence_ids:
+    - ev-5756961bf474d108
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 anthropics/rattle 仓库的 README、发布说明或文档页，确认其输入、动作、交付物及所替代的旧工作流。
+  market: ''
+  job: 候选材料只显示 Anthropic 公开了一个名为 rattle 的 公开代码仓库 仓库，未说明谁在什么工作节点、处理什么材料、要完成什么任务，具体使用场景无法还原。
+  job_en: The candidate material only shows that Anthropic published a public code repository repository
+    named rattle; it does not state who uses it, at what work step, on what material, or to complete what
+    task, so the concrete job cannot be reconstructed.
+  pain: 材料未披露 rattle 解决的具体痛点，也未说明不采用会失去什么；仓库页面仅有“参与贡献”的通用提示，无法判断需求强度。
+  pain_en: The material discloses no specific pain rattle addresses and no consequence of not adopting
+    it; the repository page only carries a generic contribution prompt, so demand strength cannot be judged.
+  current_alternative: 材料未说明 rattle 替代的旧工具、旧流程或人工做法；词典释义与诗歌网站均与该项目无关，不能作为替代方式证据。
+  current_alternative_en: The material does not identify any old tool, workflow, or manual practice that
+    rattle replaces; the dictionary entry and poetry site are unrelated to the project and cannot serve
+    as alternative evidence.
+  usage_reason: 缺少功能、输入输出与替代对象，无法解释用户为何会选择它；星标与分叉只反映关注度，不能作为使用理由。
+  usage_reason_en: Without features, inputs and outputs, or a replaced alternative, there is no basis
+    to explain why users would choose it; stars and forks reflect attention only, not usage reasons.

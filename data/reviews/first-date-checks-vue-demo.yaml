@@ -82,3 +82,48 @@
   usage_reason_en: 'Inference: compared with manual reverse image search and guesswork, the component
     puts photo matching and deepfake detection into one pre-meeting checklist, cutting the steps of hunting
     for separate tools, so safety-conscious dating users would choose it before a date.'
+- id: req-full-first-date-checks-vue-demo-2026-12-20
+  project_slug: first-date-checks-vue-demo
+  level: full
+  reviewed_at: '2026-12-20T01:21:12Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决交友用户见面前判断对方照片是否真实的需求，痛点涉及人身与财产风险，旧做法是自行搜图或依赖平台事后处理；这是基于产品说明的工作流结构推理。
+    evidence_ids:
+    - ev-d4a1e8e2938ffc49
+  - gate: consensus
+    status: insufficient
+    reason: 仓库有 50 至 60 个星标，仅反映开发者关注度，无用户评价、采用案例或重复使用证据，无法判断是否形成使用共识。
+    evidence_ids:
+    - ev-d4a1e8e2938ffc49
+    - ev-4da86950d72bd0b5
+  - gate: model
+    status: insufficient
+    reason: 未披露定价或付费路径；可能由交友平台采购或用户按次付费，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-d4a1e8e2938ffc49
+  - gate: truth
+    status: insufficient
+    reason: 检测准确率、误报处理与人工确认边界均未披露，交付能否确定发生尚不清楚。
+    evidence_ids:
+    - ev-d4a1e8e2938ffc49
+  next_validation: 收集该仓库的 README、issue 或演示页面，核验人脸搜索与深度伪造检测的准确率说明及是否提供可复现的检测结果。
+  market: ''
+  job: 准备与交友应用认识的人线下见面的用户，在出发前处理对方资料照片与身份线索，核对照片是否盗用或伪造，决定是否赴约。
+  job_en: A user preparing to meet someone from a dating app processes the other person's profile photos
+    and identity clues before leaving, checking whether the photos are stolen or forged, and decides whether
+    to go.
+  pain: 线下见面存在人身与财产风险，而用户通常只能凭直觉和平台资料判断对方是否真实；平台举报与封禁发生在事后，无法在赴约前给出判断。
+  pain_en: Meeting offline carries personal and financial risk, yet users usually judge authenticity only
+    by intuition and the platform profile; platform reporting and bans happen after the fact and cannot
+    inform the decision before the date.
+  current_alternative: 用户自行反向搜图、查看社交账号，或依赖平台的事后举报与封禁。
+  current_alternative_en: Users run reverse image searches themselves, inspect social accounts, or rely
+    on the platform's after-the-fact reporting and bans.
+  usage_reason: 推断：相较手动反向搜图和凭经验判断，组件把照片比对与深度伪造检测放进同一份见面前清单，减少用户逐个工具查找的步骤，因此注重安全的交友用户会在赴约前选择它。
+  usage_reason_en: 'Inference: compared with manual reverse image search and guesswork, the component
+    puts photo matching and deepfake detection into one pre-meeting checklist, cutting the steps of hunting
+    for separate tools, so safety-conscious dating users would choose it before a date.'

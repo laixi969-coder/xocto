@@ -40,3 +40,47 @@
   usage_reason_en: 'Inference: compared with self-built scripts, Agentrail puts call records, evals and
     a gateway in one place, so teams can compare failures against eval results and skip manual log assembly
     and reproduction, which is why teams with live agents would choose it for debugging and quality checks.'
+- id: req-full-agentrail-2026-12-20
+  project_slug: agentrail
+  level: full
+  reviewed_at: '2026-12-20T01:20:03Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 Agent 上线后排障与质量评估的需求，痛点在于日志分散、评测靠手工，属工作流结构推理；公开材料仅有产品定位描述，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-689b47ab7f743a9e
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品发现页的定位描述，未见用户评价、客户案例或采用数据，无法判断团队是否持续使用。
+    evidence_ids:
+    - ev-689b47ab7f743a9e
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与买方；可能按调用量或席位向开发团队收费，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-689b47ab7f743a9e
+  - gate: truth
+    status: insufficient
+    reason: 评测与网关能否确定性交付、是否贴近排障第一性目标，公开材料未说明，缺少可核对的交付结果。
+    evidence_ids:
+    - ev-689b47ab7f743a9e
+  next_validation: 收集 Agentrail 官方定价页或文档，确认评测与网关的计费方式、交付内容与部署要求。
+  market: ''
+  job: 开发团队在把 AI Agent 接入生产环境后，需要查看调用记录、排查失败并评估输出质量时，处理 Agent 运行日志与评测样本，完成问题定位与质量把关。
+  job_en: Development teams running AI agents in production review agent logs and evaluation samples to
+    trace failures and assess output quality.
+  pain: 公开定位显示产品覆盖分析、评测与网关；据此推断多步 Agent 调用出错时团队需翻散落日志、手工拼评测集并反复复现，质量缺少可核对依据，但尚无用户抱怨或案例佐证。
+  pain_en: The public positioning covers analytics, evals and a gateway; by inference, when multi-step
+    agent calls fail, teams dig through scattered logs, hand-assemble eval sets and repeatedly reproduce
+    failures with little verifiable basis for quality, though no user complaints or cases yet support
+    this.
+  current_alternative: 自建日志与追踪脚本、通用可观测平台，或人工抽查对话记录。
+  current_alternative_en: Self-built logging and tracing scripts, general observability platforms, or
+    manual spot checks of conversation records.
+  usage_reason: 推断：相较自建脚本，它把调用记录、评测与网关放在同一处，团队排查失败时可直接对照评测结果，减少手工拼日志与复现步骤；已上线 Agent 的团队会在排障与质量把关时选择它。
+  usage_reason_en: 'Inference: compared with self-built scripts, it puts call records, evals and a gateway
+    in one place so teams can compare failures against eval results and skip manual log assembly and reproduction;
+    teams with live agents would choose it for debugging and quality checks.'

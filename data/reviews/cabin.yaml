@@ -213,3 +213,48 @@
   usage_reason_en: 'Why users would choose it cannot be shown from current evidence: isolated profiles
     and local-first operation are product claims, and no user feedback, issue or case shows which step
     it removes versus the old approach, so the reason remains inference only.'
+- id: req-full-cabin-2026-12-20
+  project_slug: cabin
+  level: full
+  reviewed_at: '2026-12-20T01:20:41Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决多账户同机登录不串号的需求，但公开证据只有产品摘要，未说明旧流程、痛点频率或不采用后果；现有证据甚至指向度假木屋与维基消歧页，无法支撑价值结构。
+    evidence_ids:
+    - ev-a80d592099f1bbf5
+    - ev-427e7ce0684f53a2
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Cabin 官方仓库 README、issue 与 discussion，确认隔离配置文件的实际交付流程、目标用户场景及是否有人工确认边界。
+  market: ''
+  job: 多账户运营人员或技术型运营者在同一台电脑上同时登录多个平台账户、处理运营材料并避免串号时，需要一个隔离的浏览器环境来完成日常操作。
+  job_en: Multi-account operators or technical operators who need to stay logged into multiple platform
+    accounts on one machine while handling operational materials without account crossover need an isolated
+    browser environment for daily work.
+  pain: 公开材料只给出产品摘要，未提供用户抱怨或案例；结构推理是：同一浏览器同时登录多个账户可能串号、共享 Cookie 或误操作，导致账号关联或运营事故，但公开证据未说明该痛点的发生频率与后果。
+  pain_en: Public material gives only a product summary and no user complaints or cases; by structural
+    inference, logging into multiple accounts in one browser can cause account crossover, shared cookies,
+    or misoperation, leading to account linkage or operational incidents, but public evidence does not
+    show the frequency or consequence of this pain.
+  current_alternative: 公开材料未说明用户当前如何完成多账户隔离；常见旧做法可能是多浏览器、多设备或手工切换账户，但本项目证据未记录这些行为。
+  current_alternative_en: Public material does not show how users currently isolate multiple accounts;
+    common old approaches may be multiple browsers, multiple devices, or manual account switching, but
+    this project's evidence does not record those behaviors.
+  usage_reason: 推断：若 Cabin 能为每个账户提供独立本地配置文件，用户可省去手工切换浏览器或设备的步骤，并降低串号风险；需要同时运营多个平台账户且重视本地运行的用户更可能选择它。公开材料未给出实际使用场景或留存证据。
+  usage_reason_en: 'Inference: if Cabin gives each account an isolated local profile, users can skip manually
+    switching browsers or devices and reduce crossover risk; users who operate multiple platform accounts
+    and value local execution are more likely to choose it. Public material gives no actual usage scenario
+    or retention evidence.'

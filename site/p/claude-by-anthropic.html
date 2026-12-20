@@ -82,21 +82,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-19</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-20</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未记录用户当前做法；结构上可能的替代是搜索引擎、IDE 补全或其他对话助手，但这是推理而非已核验行为。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未说明用户当前替代方式；结构上可推断为搜索引擎加手工编写、IDE 补全工具、其他通用对话助手，或人工逐段审阅长文档。</dd></div>
       <div><dt>商业模式</dt><dd>企业 + API 是基本盘，按「深度使用」收费。; 收入构成（2025，Sacra/Reuters 引用）：企业 55%、Claude Code 20%、; Claude Pro 20%、其他 5%; 消费订阅：Pro 约 $20/月、Team 约 $30/人/月; API：按 token 计费，Sonnet 级约 $3/百万输入 token、$6/百万输出 token; 席位订阅 + API 按量双轨</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>稳定头部，没有水分——它代表通用助手赛道的另一条活法。</strong>
         <p>把「重复性知识工作」做成可委派的动作。 Claude Code 教的不是「写更多代码」而是「把什么交给 agent」—— 修技术债、升依赖、跑验证这类规则明确、量大、不依赖创造力的工作， 是最先适合自动化的部分。这个「先挑规则明确的活」的顺序可以迁移到任何工作流。</p></dd></div>
-      <div><dt>使用理由</dt><dd>无法从现有证据说明选择理由：候选未附任何可引用的使用、留存或付费材料，产品定位本身不能解释用户为何在具体情境下选择它。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较搜索加手工编写或逐段人工审阅，Claude 通过一次接收长上下文并直接产出代码修改、长文草稿或推理结论，减少拼接资料与反复重写的步骤；需要处理长材料且要求单次输出质量的开发者与写作者会在这种情况下选择它。</dd></div>
       <div><dt>证据与风险</dt><dd>① 2026 年公司收入能否从 $60 亿继续翻倍——企业 API 的消耗是否见顶; ② Claude Code 的收入占比是否继续上升——它决定了「AI 编程」是不是真正的现金牛; ③ 流量榜 月活能否站稳 4000 万并保持正增长——验证消费端的口碑是否可持续</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>开发者与写作者在需要写代码、处理长文或做复杂推理时，把具体任务材料交给对话助手，要求产出可用的代码、文稿或分析结论。</p>
-      <p>候选未提供任何证据条目，只有一句产品定位；没有用户反馈或案例说明手工完成这些任务的具体代价、发生频率，以及用户为何需要助手介入。</p>
+      <p>开发者、写作者和分析人员在处理代码库、长文档或复杂推理任务时，把材料交给 Claude，要求它产出可用的代码修改、长文草稿或推理结论。</p>
+      <p>公开材料只给出产品定位（写代码、长文、复杂推理），未提供用户抱怨或案例；从任务结构推断，痛点是这类工作手工完成耗时长、上下文长易丢失、单次推理质量不稳定，且不解决的代价是返工与交付延迟。</p>
       <strong>值得拆解</strong>
     </details>
 
@@ -104,8 +104,8 @@
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">公开事实</span><p>Anthropic 的对话助手，主攻写代码、长文和复杂推理，靠用得深来收费</p></div>
-        <div><span class="field-k">工作流推理</span><p>无法从现有证据说明选择理由：候选未附任何可引用的使用、留存或付费材料，产品定位本身不能解释用户为何在具体情境下选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 Anthropic 官网的 Claude 定价页与客户案例页，确认付费档位、企业采购路径与公开披露的交付结果。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较搜索加手工编写或逐段人工审阅，Claude 通过一次接收长上下文并直接产出代码修改、长文草稿或推理结论，减少拼接资料与反复重写的步骤；需要处理长材料且要求单次输出质量的开发者与写作者会在这种情况下选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 Anthropic 官方定价页与客户案例/部署文档，确认付费主体、用量计费方式及可核对的交付结果。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -310,7 +310,7 @@ Claude Code 教的不是「写更多代码」而是「把什么交给 agent」�
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E6%95%88%E7%8E%87">
-        AI + 效率 共 633 个 →
+        AI + 效率 共 640 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -402,7 +402,7 @@ Claude Code 教的不是「写更多代码」而是「把什么交给 agent」�
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4134 个案例 · 178 份生意判断</span>
+    <span>4173 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-20</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

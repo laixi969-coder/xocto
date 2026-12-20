@@ -88,3 +88,49 @@
     import, the agent generates source-linked lessons, questions and cards directly from notes, removing
     the question-writing and card-making steps while keeping traceable sources, so students racing a deadline
     would choose it.'
+- id: req-full-recallforge-2026-12-20
+  project_slug: recallforge
+  level: full
+  reviewed_at: '2026-12-20T01:22:42Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决期末复习中把笔记转成可练可背材料的需求，痛点是手工出题制卡耗时且丢失出处，旧流程清晰；此为工作流结构推理，公开材料未含学生反馈。
+    evidence_ids:
+    - ev-fe662b08035ae26d
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库关注度（42→48 stars），缺少学生使用反馈、课程案例或讨论，无法判断场景是否被广泛接受。
+    evidence_ids:
+    - ev-fe662b08035ae26d
+    - ev-6185fe978a3cf516
+  - gate: model
+    status: insufficient
+    reason: 开源项目，公开材料未说明付费路径或部署方式，买方可能是学生自付或学校采购，属推断而非已验证事实。
+    evidence_ids:
+    - ev-fe662b08035ae26d
+  - gate: truth
+    status: insufficient
+    reason: 未披露生成质量、出处准确性及人工校对边界，交付确定性尚无法核对。
+    evidence_ids:
+    - ev-fe662b08035ae26d
+  next_validation: 收集 RecallForge 仓库 issue、讨论区或 README 中的实际使用反馈与生成样例，核对带出处讲义和题目的准确性。
+  market: ''
+  job: 大学生在期末复习时，把零散的课程笔记交给自带 AI agent 处理，生成带出处的讲义、练习题、模拟考和 Anki 卡片，以完成系统复习。
+  job_en: University students during exam revision feed scattered course notes to a bundled AI agent to
+    produce source-linked lessons, practice questions, mock exams and Anki cards for systematic review.
+  pain: 公开材料只给出产品定位，未直接记录学生抱怨；结构推理上，期末复习需要把笔记转成可练可背材料，手工摘录、出题、制卡耗时且容易丢失出处，不做的后果是复习覆盖不全、无法回溯原文。
+  pain_en: Public material gives only the product positioning, not student complaints; by structural inference,
+    exam revision requires turning notes into practice and memorization material, and manual excerpting,
+    question writing and card making is time-consuming and loses source traceability, leaving coverage
+    incomplete and no way back to the original text.
+  current_alternative: 学生通常手工整理笔记、用通用聊天助手生成题目，再手动导入 Anki，或直接依赖现成题库。
+  current_alternative_en: Students typically compile notes by hand, use general chat assistants to generate
+    questions, then manually import into Anki, or rely on existing question banks.
+  usage_reason: 推断：相较手工摘录加通用助手再手动导入 Anki 的多步流程，它由 agent 直接从笔记生成带出处的讲义、题目和卡片，省去出题与制卡两步并保留可回溯出处，因此期末赶进度的学生会选择它。
+  usage_reason_en: 'Inference: compared with manual excerpting plus a general assistant plus manual Anki
+    import, the agent generates source-linked lessons, questions and cards directly from notes, removing
+    the question-writing and card-making steps while keeping traceable sources, so students racing a deadline
+    would choose it.'

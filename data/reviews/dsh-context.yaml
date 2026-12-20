@@ -1708,3 +1708,56 @@
     and compaction/pruning events as a panel and command output, removing the step of comparing raw records
     line by line so developers can confirm what was cut and decide whether to re-supply it; the presence
     of several sibling context/workflow plugins suggests users are actively seeking this capability.'
+- id: req-full-dsh-context-2026-12-20
+  project_slug: dsh-context
+  level: full
+  reviewed_at: '2026-12-20T01:21:04Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决长对话中上下文被静默压缩、剪枝后关键信息丢失却无法定位的需求；不解决的后果是任务返工与不可解释的遗忘。公开材料仅见同类插件描述，未给出用户抱怨或案例，故此为基于产品输入—动作—交付闭环的工作流结构推理，而非采用证据。
+    evidence_ids:
+    - ev-ca3f9f957a0a3328
+    - ev-2a56892c457db097
+  - gate: consensus
+    status: insufficient
+    reason: 公开证据只覆盖同生态相邻插件（dsh-damping 星标 42→53、dsh-workflow-canvas 45→49）的关注度，未见 dsh-context 自身的下载、收藏、issue
+      或用户反馈，无法判断目标用户是否持续使用。
+    evidence_ids:
+    - ev-2a56892c457db097
+    - ev-86b06c8b3a3ab727
+  - gate: model
+    status: insufficient
+    reason: 未见定价页、付费主体或采购记录；按插件形态推断可能由 DeepSeek Harness 个人开发者免费使用或由企业团队为调试工具付费，但这是判断而非已验证事实，缺少可核验的收费路径。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 产品承诺的上下文组成、演进与压缩事件可视化是否与实际压缩行为一致、能否确定性交付，缺少可复现的公开演示或文档；也未说明是否涉及会话内容的安全与人工边界。
+    evidence_ids:
+    - ev-ca3f9f957a0a3328
+  next_validation: 追踪 dsh-context 在 npm 与代码仓库的公开页面：下载量、issue/discussion 中关于压缩后信息丢失的复现记录，以及 README 是否给出可复现的上下文面板演示。
+  market: ''
+  job: 使用 DeepSeek Harness 跑长对话或多轮任务的开发者，在上下文被压缩、剪枝或接近上限时，需要查看当前上下文由哪些内容组成、哪些信息被丢弃、压缩前后如何变化，以便判断关键指令或事实是否还在，并决定是否补回或调整。
+  job_en: Developers running long or multi-turn tasks in DeepSeek Harness need to inspect what the context
+    currently contains, which items were dropped during compaction or pruning, and how it evolved, so
+    they can judge whether key instructions or facts survived and decide whether to restore or adjust
+    them.
+  pain: 上下文压缩与剪枝是静默发生的，用户只能看到模型突然忘记关键信息或答非所问，却无法定位是哪一步丢掉了什么；排查只能靠反复重述、重开会话或翻看原始日志，代价是任务返工和不可解释的失败。
+  pain_en: 'Compaction and pruning happen silently: users only notice the model suddenly forgetting key
+    facts or answering off-target, with no way to locate which step dropped what; diagnosis falls back
+    to restating instructions, restarting sessions, or reading raw logs, costing rework and unexplained
+    failures.'
+  current_alternative: 目前主要靠模型自带的上下文用量提示、手动翻看会话记录或日志、重开会话并重新粘贴关键信息，或干脆换用带自动压缩与用量面板的同类插件（如 dsh-damping
+    提供的自动压缩与本地用量/上下文面板）。
+  current_alternative_en: Today users rely on the model's own context-usage indicator, manually scrolling
+    session logs, restarting the session and re-pasting key facts, or switching to sibling plugins such
+    as dsh-damping that bundle automatic compaction with local usage/context dashboards.
+  usage_reason: 推断：相较翻日志或重开会话，该插件把上下文组成、压缩与剪枝事件直接呈现为面板和命令输出，用户在一次压缩后即可核对哪条指令被丢弃并针对性补回，省去逐条比对原始记录的步骤；因此正在调试长任务、遇到模型遗忘的
+    DeepSeek Harness 用户会在压缩发生后选择它。
+  usage_reason_en: 'Inference: versus scrolling logs or restarting sessions, the plugin surfaces context
+    composition and compaction/pruning events directly in a panel and command output, so after a compaction
+    a user can check which instruction was dropped and restore it specifically, skipping line-by-line
+    log comparison; DeepSeek Harness users debugging long tasks after a forgetting incident would pick
+    it for that reason.'

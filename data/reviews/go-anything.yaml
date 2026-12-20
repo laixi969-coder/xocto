@@ -329,3 +329,51 @@
     translation and step-by-step behavioral comparison against the original into one loop, reducing rework
     from semantic drift discovered only later by test suites; teams that must migrate incrementally without
     service disruption and demand behavioral parity would choose it in that situation.'
+- id: req-full-go-anything-2026-12-20
+  project_slug: go-anything
+  level: full
+  reviewed_at: '2026-12-20T01:21:31Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决跨语言迁移中逐段翻译与行为一致性核对的痛点；公开说明支持逐段翻译并在每步对比原行为，边界仍需人工审阅。旧做法是手工重写或通用生成后整体排查，不采用则边界遗漏风险高；此为工作流结构推理，非用户采用证据。
+    evidence_ids:
+    - ev-3f0428714da1509b
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库收藏从 495 增至 519，说明开发者社区持续关注；但收藏只反映关注度，缺少 issue、讨论或客户案例证明目标用户已在迁移工作流中持续使用。
+    evidence_ids:
+    - ev-3f0428714da1509b
+    - ev-2d30af78793a5319
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或采购路径；按开源工具形态推断可能由使用团队自建或企业赞助，但这是判断而非已验证事实，缺少收入与单位经济证据。
+    evidence_ids:
+    - ev-3f0428714da1509b
+  - gate: truth
+    status: insufficient
+    reason: 产品说明承认边界情况仍需人工审阅，但公开材料缺少可复现的迁移案例、测试通过率或部署文档，无法核验交付能否稳定发生及人工与安全边界。
+    evidence_ids:
+    - ev-3f0428714da1509b
+  next_validation: 追踪 go-anything 仓库的 issue 与 discussion，收集目标用户报告的实际迁移场景、行为一致性校验结果及人工介入边界。
+  market: ''
+  job: 后端或平台工程师在需要把现有 TypeScript、Python 等代码库迁往 Go 时，逐段处理原代码，完成翻译并核对行为一致性，交付可运行的 Go 版本。
+  job_en: Backend or platform engineers migrating an existing TypeScript, Python, or other codebase to
+    Go process the original code piece by piece, translate it, and verify behavioral parity to deliver
+    a working Go version.
+  pain: 跨语言重写需要逐段理解原逻辑、手工翻译并反复比对行为，边界情况容易遗漏；公开材料未给出量化痛点数据，但产品说明明确把“每步与原始行为对比校验”作为核心动作，说明一致性核对是主要负担（结构推理）。
+  pain_en: Cross-language rewrites require understanding original logic, hand-translating, and repeatedly
+    comparing behavior, with edge cases easily missed; public materials give no quantified pain data,
+    but the product's core action of checking against the original at every step indicates parity verification
+    is the main burden (structural inference).
+  current_alternative: 公开材料未直接描述旧做法；按任务结构推断，工程师通常手工重写、借助通用代码生成工具或逐模块对照测试，缺少逐段与原行为绑定的校验流程。
+  current_alternative_en: Public materials do not directly describe the old approach; by task structure,
+    engineers typically rewrite by hand, use generic code-generation tools, or compare module by module
+    with tests, lacking a step-by-step parity check tied to the original behavior.
+  usage_reason: 相较手工重写或通用生成工具，该产品在每段翻译后立即与原始行为对比，把“翻译后再整体排查差异”的负担前移到每一步，降低边界情况遗漏的风险；需要迁移遗留服务且重视行为一致性的后端团队会因此选择它（推断）。
+  usage_reason_en: Compared with hand rewriting or generic generation tools, the product compares each
+    translated piece against the original behavior immediately, moving the burden of post-hoc diff hunting
+    to each step and reducing missed edge cases; backend teams migrating legacy services who care about
+    behavioral parity would choose it (inference).

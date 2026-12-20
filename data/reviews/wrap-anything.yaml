@@ -213,3 +213,53 @@
   usage_reason_en: 'Inference: versus manual editing, the agent skill collapses data selection, template
     matching and frame rendering into one call, removing frame-by-frame editing and template alignment,
     so creators or marketing teams with structured data but no editing capacity would pick it at year-end.'
+- id: req-full-wrap-anything-2026-12-20
+  project_slug: wrap-anything
+  level: full
+  reviewed_at: '2026-12-20T01:23:27Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决年度回顾节点把结构化数据变成可发布短视频的需求，痛点在于人工筛选数据与逐帧剪辑耗时且集中在年末；公开说明显示技能可在 Claude Code、Codex、Cursor 中自动完成筛选、模板匹配与渲染，交付路径可确定，属工作流结构推理。
+    evidence_ids:
+    - ev-059ea36bb8efadb4
+    - ev-1c21692c30c95b23
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏从 396 增至 404，说明开发者社区持续关注，但收藏与关注只反映注意力，未显示目标创作者或营销团队的实际使用、留存或重复调用，强场景采用仍缺公开证据。
+    evidence_ids:
+    - ev-059ea36bb8efadb4
+    - ev-1c21692c30c95b23
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或收入路径；这是判断而非已验证事实：可能的付费方是使用该技能的创作者或营销团队，或通过 butter.video 平台订阅，但均无公开证据支撑。
+    evidence_ids:
+    - ev-059ea36bb8efadb4
+  - gate: truth
+    status: insufficient
+    reason: 公开说明只描述能力，未提供可复现的渲染输出样例、失败率或人工介入边界；年度回顾视频的视觉质量与数据准确性能否稳定交付，尚缺公开验证材料。
+    evidence_ids:
+    - ev-059ea36bb8efadb4
+    - ev-74fc34e616e7c5ab
+  next_validation: 追踪 wrap-anything 仓库的 issue、discussion 与 README 示例输出，确认是否有创作者或营销团队公开报告实际生成的年度回顾视频及替代的旧流程。
+  market: ''
+  job: 内容创作者或营销团队在年度回顾、季度复盘或活动总结节点，把用户行为日志、业务 KPI 等结构化数据交给 agent，生成一条 30–90 秒的 Wrapped 风格短视频并直接发布到社媒。
+  job_en: Content creators or marketing teams at year-in-review, quarterly recap or campaign wrap-up moments
+    hand structured data such as user behavior logs or business KPIs to an agent and get a 30–90 second
+    Wrapped-style short video ready to publish on social media.
+  pain: 公开材料只说明产品能力，未提供用户抱怨；从工作流结构推断，旧流程需要人工筛选数据、挑选模板、逐帧剪辑与渲染，在年度节点集中爆发且交付周期长，不做的代价是错过年度回顾这一社媒传播窗口。
+  pain_en: Public materials describe only product capability, not user complaints; by workflow inference,
+    the old process requires manual data filtering, template selection and frame-by-frame editing and
+    rendering, which spikes at year-end and delays delivery, with the cost of missing the annual recap
+    social window.
+  current_alternative: 公开材料未直接说明旧做法；从任务结构推断，替代方式是人工在剪辑软件中逐帧制作，或使用 Canva、CapCut 等模板工具手动套用数据，或外包给视频制作方。
+  current_alternative_en: Public materials do not state the old approach directly; by task structure inference,
+    alternatives are manual frame-by-frame editing in video software, template tools like Canva or CapCut
+    with data applied by hand, or outsourcing to video producers.
+  usage_reason: 推断：相较手动剪辑或模板套用，该技能在 Claude Code、Codex、Cursor 中直接读取结构化数据，自动完成数据筛选、模板匹配和逐帧渲染，省去人工筛选与逐帧剪辑步骤，因此需要在短时间内产出年度回顾视频的创作者和营销团队会在复盘节点选择它。
+  usage_reason_en: 'Inference: compared with manual editing or template filling, the skill reads structured
+    data inside Claude Code, Codex or Cursor and automates data filtering, template matching and frame-by-frame
+    rendering, removing manual filtering and editing steps, so creators and marketing teams needing a
+    recap video quickly would choose it at review moments.'

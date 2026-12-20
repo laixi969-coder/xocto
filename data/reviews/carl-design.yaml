@@ -130,3 +130,45 @@
     into one call, they could cut tool switching and item-by-item checking, so post-production teams handling
     multi-step revisions might try it; but the repo shows no sample outputs or tests, so this causal link
     is unsupported by public facts.'
+- id: req-full-carl-design-2026-12-20
+  project_slug: carl-design
+  level: full
+  reviewed_at: '2026-12-20T01:20:37Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决改稿、审查与配音分散在多工具的问题，但公开材料只有功能罗列，未说明旧流程、不采用的后果或交付确定性，痛点属自述式拼凑，刚性不足。
+    evidence_ids:
+    - ev-8fc161479c916a34
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 carl-design 仓库的 issue、discussion 与示例输出，核验成片审查、重配音技能是否有可复现的交付结果与用户反馈。
+  market: ''
+  job: 视觉与影像创作者在改稿、成片审查和配音环节，把海报、视频与 3D 素材交给 carl-design，完成配色判断、导演编排、重配音和低模绑定，拿到可交付的修改版本。
+  job_en: Visual and video creators hand posters, footage, and 3D assets to carl-design during revision,
+    review, and dubbing to get color judgment, direction, redubbing, and low-poly rigging, ending with
+    deliverable versions.
+  pain: 公开材料只列出配色判断、成片审查、重配音、低模绑定等能力，未给出用户抱怨、改稿返工或人工审片耗时的任何事实；痛点只能从功能清单反推，缺少用户侧证据。
+  pain_en: Public material only lists capabilities such as color judgment, footage review, redubbing,
+    and low-poly rigging; it contains no user complaints, rework, or manual review time, so the pain is
+    inferred from a feature list rather than evidenced.
+  current_alternative: 公开材料未描述旧做法；按行业常识推断，创作者目前用设计软件、剪辑软件、配音工具和人工审片逐项完成这些环节。
+  current_alternative_en: Public material describes no prior workflow; by industry inference, creators
+    currently use design and editing software, dubbing tools, and manual review to handle these steps
+    one by one.
+  usage_reason: 推断：若技能真能把配色判断、成片审查与重配音集中到同一入口，可减少在多个工具间切换；但仓库只给出功能罗列，未说明具体动作如何替代旧流程中的哪一步，因此选择理由尚不成立。
+  usage_reason_en: 'Inference: if the skills truly consolidate color judgment, footage review, and redubbing
+    into one entry point, they could cut tool switching; but the repo only lists features and never shows
+    which step of the old workflow is replaced, so the reason to choose it is not established.'

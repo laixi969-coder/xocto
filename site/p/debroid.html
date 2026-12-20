@@ -83,21 +83,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-19</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-20</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未说明用户目前如何完成这项工作，也未说明它实际替代了哪些旧做法。</dd></div>
+      <div><dt>替代了什么</dt><dd>旧做法是人工在 Android Studio 或 adb logcat 中复现问题、手动下断点并把变量值抄回给 AI；或让代理仅凭堆栈与源码推断。公开材料未说明这些替代方式的具体使用情况。</dd></div>
       <div><dt>商业模式</dt><dd>无。 Apache-2.0 开源，免费，无托管服务，无定价。作者推测另有本职工作。</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>执行质量在同期小项目里是顶尖的，但品类的商业化时机还早。</strong>
         <p>给 agent&#34;手&#34;时，优先找领域里最成熟的确定性协议（调试协议、脚本协议、CLI）， 包装成 JSON 接口，而不是自建插桩或视觉方案——复用协议省十年试错。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：若 AI 代理能在终端直接下断点、读变量，开发者可省去在 IDE 与代理之间来回切换、手工转述运行时状态的步骤；但公开材料未给出用户反馈或案例支持这一动机。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较人工复现后转述，产品让代理自己在终端里对运行中的应用下断点并读取变量，省掉“人类复现—抄写状态—回传”这一环，使崩溃定位结果可直接进入修复循环；因此正在用 AI 代理做安卓调试、且无法把运行态交给代理的团队会在遇到崩溃或状态相关缺陷时选择它。</dd></div>
       <div><dt>证据与风险</dt><dd>① 三个月后 stars 是否破 1000——周初的热度有没有变成持续采用; ② 是否有人把 debroid 接进真实 CI/模拟器流程并公开（博客、issue、demo）——有没有真用; ③ 是否扩展 iOS/web 调试或出托管 daemon——单平台是硬上限，突破点在这</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>使用 AI 编码代理的安卓开发者在终端里调试正在运行的应用：下断点、查看运行时内存与变量、抓取崩溃，以定位缺陷。</p>
-      <p>公开材料只有一句产品定位，未说明不解决的具体代价、发生频率或后果；痛点强度无法从公开事实确认，仅能推断 AI 代理缺少运行时调试手段会拖慢缺陷定位。</p>
+      <p>AI 编码代理在终端里接手一个正在运行的安卓应用时，需要定位崩溃或异常行为：下断点、读取运行时变量与内存、抓取崩溃现场，并把结论反馈回代码修改，全程不依赖图形界面调试器。</p>
+      <p>公开材料只给出产品能力（无头调试、断点、内存检查、崩溃抓取），未提供用户抱怨或案例；从工作流结构推断，AI 代理目前只能读源码和日志，无法观察运行态，只能靠猜测或反复让人类手动在 Android Studio 里复现，崩溃定位因此被卡在人工环节。</p>
       <strong>值得拆解</strong>
     </details>
 
@@ -105,8 +105,8 @@
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">公开事实</span><p>让写代码的 AI 在终端里调试正在运行的安卓应用：下断点、看变量、抓崩溃</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：若 AI 代理能在终端直接下断点、读变量，开发者可省去在 IDE 与代理之间来回切换、手工转述运行时状态的步骤；但公开材料未给出用户反馈或案例支持这一动机。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集 debroid 的公开仓库 README、issue 与 discussion，确认支持的安卓版本、调试动作范围及开发者实际使用反馈。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较人工复现后转述，产品让代理自己在终端里对运行中的应用下断点并读取变量，省掉“人类复现—抄写状态—回传”这一环，使崩溃定位结果可直接进入修复循环；因此正在用 AI 代理做安卓调试、且无法把运行态交给代理的团队会在遇到崩溃或状态相关缺陷时选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 debroid 公开仓库的 issue 与 discussion，以及官网或 README 中的部署文档与定价页，确认真实使用场景、付费路径与无头调试的可复现交付结果。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -287,7 +287,7 @@ daemon 无认证监听 localhost、暴露实时 JVM 操作能力——只能跑�
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=%E5%9F%BA%E7%A1%80%E5%B1%82">
-        基础层 共 476 个 →
+        基础层 共 477 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -379,7 +379,7 @@ daemon 无认证监听 localhost、暴露实时 JVM 操作能力——只能跑�
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4134 个案例 · 178 份生意判断</span>
+    <span>4173 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-20</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

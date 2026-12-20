@@ -83,21 +83,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-19</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-20</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Public materials do not describe current user practice; the structurally inferable alternatives are hand-written Selenium/Scrapy scripts, browser-extension recorders, or generic no-code scrapers, with manual selector debugging after redesigns.</dd></div>
+      <div><dt>What it replaces</dt><dd>Public material does not directly describe current user practice; by task structure, alternatives are hand-written Selenium/Scrapy scripts, visual scraping tools or browser extensions, and manual selector debugging and rewriting after site redesigns.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>Trend: no-code tools are shifting from drag-and-drop to conversational generation with auto-repair, offloading maintenance to AI. Entry: target SMEs and analysts monitoring competitor pricing or regulatory filings; charge per monitoring run or data volume, not per seat.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: versus hand-written scripts, GeeFox generates the workflow from one prompt and auto-repairs broken selectors after redesigns, removing the manual locate-and-rewrite step, so analysts and QA engineers who must keep scraping workflows alive would pick it when page structure changes; this motive is not yet backed by user feedback.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: compared with hand-written scripts and manual selector rewriting after redesigns, GeeFox generates a visual workflow directly from natural language and auto-repairs and iterates when selectors break, cutting the coding and debugging steps between describing fields and running a script, so lightly technical users would choose it when they need to build or maintain scraping workflows quickly; public material has no user feedback confirming this motive.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>A data analyst or QA engineer who must pull structured data from frequently changing web pages, or prepare scraping scripts for page regression tests, describes the target page and fields in natural language so GeeFox generates a visual scraping workflow and delivers structured data plus a re-runnable script.</p>
-      <p>Public materials contain only product descriptions, no user complaints; by workflow-structure inference the pain is that hand-writing Selenium/Scrapy selectors is costly and, after a site redesign, broken selectors must be manually traced and fixed, interrupting the data or test pipeline.</p>
+      <p>A data analyst, QA engineer, or lightly technical developer who needs to extract structured fields (prices, listings, test-page elements) from target web pages describes the page and fields in one natural-language prompt, lets GeeFox generate a visual scraping workflow, and after a site redesign has it repair broken selectors and iterate the workflow to deliver repeatable structured data or scripts.</p>
+      <p>Public material shows GeeFox markets one-prompt generation, repair, and iteration of scraping workflows, pointing to the pain of costly hand-written Selenium/Scrapy selectors and repeated maintenance when selectors break after site redesigns; however, public evidence is limited to product description and repository attention, with no user complaints, tickets, or cases stating pain intensity or the cost of leaving it unsolved, so rigidity is a workflow-structure inference.</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -105,7 +105,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>GeeFox lets non-engineers describe target pages and fields in plain language; an AI agent generates a visual scraping workflow, auto-repairs broken selectors after site redesigns, and delivers structured data plus a rerunnable script without writing Selenium or Scrapy code.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: versus hand-written scripts, GeeFox generates the workflow from one prompt and auto-repairs broken selectors after redesigns, removing the manual locate-and-rewrite step, so analysts and QA engineers who must keep scraping workflows alive would pick it when page structure changes; this motive is not yet backed by user feedback.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with hand-written scripts and manual selector rewriting after redesigns, GeeFox generates a visual workflow directly from natural language and auto-repairs and iterates when selectors break, cutting the coding and debugging steps between describing fields and running a script, so lightly technical users would choose it when they need to build or maintain scraping workflows quickly; public material has no user feedback confirming this motive.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -115,6 +115,9 @@
             <strong>Supported</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://geefox.org" target="_blank" rel="noopener">geefox · 2026-11-30 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -122,6 +125,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://geefox.org" target="_blank" rel="noopener">geefox · 2026-11-30 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -136,6 +142,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://geefox.org" target="_blank" rel="noopener">geefox · 2026-11-30 ↗</a>
+          </div>
         </article>
       </div>
     </details>
@@ -158,7 +167,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-19</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-20</p>
       </div>
     </div>
   </section>
@@ -227,7 +236,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1222 in AI + Dev →
+        1235 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +328,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4134 cases · 178 business reads</span>
+    <span>4173 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-20</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

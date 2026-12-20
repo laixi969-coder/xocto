@@ -61,11 +61,11 @@
 <div class="wrap edition">
   <header class="cover">
     <div>
-      <p class="dateline"><span>数据速报</span><time>2026-12-20</time><span class="read-time">约 4 分钟</span></p>
-      <h1>开源速报 · anthropics/rattle 比上次采样多了 12,121 个星标</h1>
-<p class="snapshot-note">本期先看开源项目的关注度变化。完整产品分析尚未完成，星标不代表使用量或付费意愿。</p>      <div class="edition-links">
-        <a class="daily-cta" href="r/2026-12-20.html">查看项目与统计口径 <span aria-hidden="true">→</span></a>
-        <a href="r/2026-12-19.html">完整分析 · 2026-12-19</a>
+      <p class="dateline"><span>今日判断</span><time>2026-12-20</time><span class="read-time">约 4 分钟</span></p>
+      <h1>智能体成企业AI主要交付形态，可穿戴助手与生产级评测同步升温</h1>
+      <div class="edition-links">
+        <a class="daily-cta" href="r/2026-12-20.html">读完整判断 <span aria-hidden="true">→</span></a>
+        <a href="reports.html">判断档案</a>
       </div>
     </div>
 <svg class="tide" viewBox="0 0 460 300" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -112,7 +112,171 @@
   </g>
 </svg>  </header>
   <ul class="signals" aria-label="本期证据">
-<li>anthropics/rattle  ·  新增 12,121 个星标，累计 21,011 个星标  ·  Rust</li><li>walidboulanouar/freefall  ·  新增 3,125 个星标，累计 33,834 个星标  ·  Python</li><li>wrong-nebula/sculta  ·  新增 863 个星标，累计 33,185 个星标  ·  Rust</li>  </ul>
+<li>OpenAI披露印度已测量企业AI产出中智能体占83%，采用重心从对话转向执行</li><li>Meta将Muse定位为个人AI智能体并推进智能眼镜，语音与第一视角成为新入口</li><li>Agentrail、arcglass等围绕上线后排障、评测与转化诊断形成交付环节需求</li>  </ul>
+    <aside class="next-step">
+      <strong>下一步核验</strong>
+      <p>收集该 公开代码仓库 仓库 README 与 issue 中关于本地模型支持范围、任务准确率与误点击处理的公开说明。</p>
+      <a href="p/localdive-2.html">localdive →</a>
+    </aside>
+  <section id="today-cases">
+    <div class="section-title"><h2>今日新发现</h2><a href="products.html">机会库 →</a></div>
+      <article class="dispatch">
+    <div>
+      <h3><a href="p/localdive-2.html">localdive <span aria-hidden="true">↗</span></a></h3>
+      <small>2026-12-20 · 开源项目</small>
+    </div>
+    <div>
+      <p class="field-what"><span class="sr-only">这是什么</span>macOS、Windows 或 Linux 用户在希望数据留在本机时，可用语音指令让电脑回答问题、指向并点击屏幕控件。项目用本地模型完成听、答、指、点，用户最终得到一次桌面操作；具体支持的任务范围与交付可靠性仍待核验。</p>
+      <details>
+        <summary>本期关注理由</summary>
+        <p>趋势：桌面操作代理开始强调完全本地运行，隐私成为与云端助手竞争的差异点。切入：面向注重数据不出本机的个人用户或小团队，卖本地部署与任务模板而非模型调用；价格未披露，需先核验本地模型的实际可用性。</p>
+<p><strong>下一步核验</strong> · 收集该 公开代码仓库 仓库 README 与 issue 中关于本地模型支持范围、任务准确率与误点击处理的公开说明。</p>      </details>
+    </div>
+    <div class="decision"><strong>继续跟踪</strong><p>需求有依据</p></div>
+  </article>
+  <article class="dispatch">
+    <div>
+      <h3><a href="p/web2cli.html">web2cli <span aria-hidden="true">↗</span></a></h3>
+      <small>2026-12-20 · 开源项目</small>
+    </div>
+    <div>
+      <p class="field-what"><span class="sr-only">这是什么</span>运营或开发人员在需要反复操作某个没有开放接口的网站时，录制一次网页操作，工具将其编译为本地命令行与 MCP 服务，之后可直接调用完成取数或提交，运行时不再消耗 LLM token；录制覆盖范围与稳定性仍待核验。</p>
+      <details>
+        <summary>本期关注理由</summary>
+        <p>趋势是 AI 代理需要稳定调用没有接口的旧网站，而每次让模型实时操作网页既慢又费 token。切入可面向电商运营、财务对账等需要重复取数的团队，把录制好的操作打包成按站点或按次收费的自动化任务。</p>
+<p><strong>下一步核验</strong> · 收集该仓库 README 或 issue 中关于录制覆盖范围、页面改版后失效处理与稳定性的公开说明。</p>      </details>
+    </div>
+    <div class="decision"><strong>继续跟踪</strong><p>需求有依据</p></div>
+  </article>
+  <article class="dispatch">
+    <div>
+      <h3><a href="p/bob.html">bob <span aria-hidden="true">↗</span></a></h3>
+      <small>2026-12-20 · 开源项目</small>
+    </div>
+    <div>
+      <p class="field-what"><span class="sr-only">这是什么</span>bob 是面向 AI 代理的 3D 建模、布光与路径追踪工具，以单个 1.08 MB、无依赖的文件交付。三维美术或游戏开发者可在需要让代理批量生成或修改场景时调用它，处理模型、灯光与渲染参数，拿到可检查的 3D 场景或渲染图；具体输入格式与交付流程仍待核验。</p>
+      <details>
+        <summary>本期关注理由</summary>
+        <p>趋势是 AI 代理开始直接操作三维场景而非只生成图片，渲染与建模成为代理可调用的动作。切入可从游戏关卡、电商产品三维展示等需要批量出场景的环节进入，按场景或渲染结果收费；但代理调用 3D 工具的稳定性与美术验收标准仍是缺口。</p>
+<p><strong>下一步核验</strong> · 定位 bob 项目自身的官方仓库或发布页（而非同名 HiBob、Bob&#39;s Discount Furniture 页面），收集其 README、issue 与 discussion 中代理调用建模、布光与渲染的复现记录或用户反馈。</p>      </details>
+    </div>
+    <div class="decision"><strong>暂不投入</strong><p>解决问题，但需求刚性不足</p></div>
+  </article>
+
+  </section>
+  <section id="important-updates">
+    <h2>重要更新</h2>
+      <article class="dispatch">
+    <div>
+      <h3><a href="p/skydivekit.html">SkydiveKit <span aria-hidden="true">↗</span></a></h3>
+      <small>2026-12-20 · 开源项目</small>
+    </div>
+    <div>
+      <p class="field-what"><span class="sr-only">这是什么</span>开发者在调试或演示电脑操作代理时打开 SkydiveKit，输入操作指令后，它通过 Rust 与 Tauri 执行可中断的界面动作，并在屏幕状态过期时检查，最终给出操作结果；具体交付与人工确认流程仍待核验。</p>
+<p>信号由“初步成立”调整为“需求存疑”；当前停在价值闸门：它试图解决桌面代理误操作与调试难复现的问题，但公开材料仅自述为受 OpenAI Skydive 启发的实验，未给出用户痛点、失败案例或旧做法失效证据，刚性不足。</p>      <details>
+        <summary>本期关注理由</summary>
+        <p>趋势是电脑操作代理开始把可中断执行和屏幕状态校验做成基础能力。切入可面向需要安全演示或测试桌面自动化的开发团队，先卖可复现的测试与演示环境，而非通用代理。</p>
+<p><strong>下一步核验</strong> · 收集 SkydiveKit 仓库的 issue、discussion 与可复现实测记录，核验可中断动作和过期屏幕检查的实际交付结果及用户反馈。</p>      </details>
+    </div>
+    <div class="decision"><strong>暂不投入</strong><p>解决问题，但需求刚性不足</p></div>
+  </article>
+  <article class="dispatch">
+    <div>
+      <h3><a href="p/physika.html">physika <span aria-hidden="true">↗</span></a></h3>
+      <small>2026-12-20 · 开源项目</small>
+    </div>
+    <div>
+      <p class="field-what"><span class="sr-only">这是什么</span>physika 面向在 Blender 中制作刚体、断裂和破坏镜头的动画或视觉特效人员：它接收物理模拟任务并生成结果，仓库声称比 Blender 烘焙最高快 15 倍且更准确。具体接入流程、人工确认环节和实测结果仍待核验。</p>
+<p>信号由“需求存疑”调整为“初步成立”；当前停在共识闸门：仓库有 533 个星标，说明存在关注，但未披露下载、使用或重复采用，不能证明制作人员已持续使用。</p>      <details>
+        <summary>本期关注理由</summary>
+        <p>趋势是 AI 代理开始调用可验证的物理模拟，而不只生成画面。切入可放在动画与视觉特效的破坏镜头制作，先解决烘焙等待和结果检查；仓库未披露收费方式，不能据此判断商业模式。</p>
+<p><strong>下一步核验</strong> · 收集 physika 仓库中的可复现实测、接入文档或用户问题记录，以核验速度、准确性和实际使用情况。</p>      </details>
+    </div>
+    <div class="decision"><strong>继续跟踪</strong><p>需求有依据</p></div>
+  </article>
+  <article class="dispatch">
+    <div>
+      <h3><a href="p/opentv.html">opentv <span aria-hidden="true">↗</span></a></h3>
+      <small>2026-12-20 · 开源项目</small>
+    </div>
+    <div>
+      <p class="field-what"><span class="sr-only">这是什么</span>短剧或动态漫画制作团队在筹备竖屏内容时，可打开 opentv 选择模板，让编码代理按模板生成画面、分镜和剪辑素材，最终得到可继续修改的成片工程；实际交付质量与人工审核环节仍待核验。</p>
+<p>信号由“需求存疑”调整为“初步成立”；当前停在共识闸门：仓库星标显示开发者关注，但没有制作团队采用、成片交付或重复使用的公开证据。</p>      <details>
+        <summary>本期关注理由</summary>
+        <p>趋势是短剧生产开始把模板、模型调用和编码代理串成可复用的制作流水线。切入可从面向短剧工作室的模板库与成片质检服务做起，按项目或成片交付收费，而不是只卖工具席位。</p>
+<p><strong>下一步核验</strong> · 收集 opentv 仓库的 issue、讨论或示例成片，核验模板实际生成质量、人工审核步骤和用户反馈。</p>      </details>
+    </div>
+    <div class="decision"><strong>继续跟踪</strong><p>需求有依据</p></div>
+  </article>
+  <article class="dispatch">
+    <div>
+      <h3><a href="p/muse-xkit.html">Muse XKit <span aria-hidden="true">↗</span></a></h3>
+      <small>2026-12-20 · 开源项目</small>
+    </div>
+    <div>
+      <p class="field-what"><span class="sr-only">这是什么</span>开发者在搭建需要读取 X 帖文、评论或热搜的 AI agent 时引入这个 Python 工具包，它无需 API 密钥或 Cookie，仅用标准库抓取五种语言的帖文与趋势列表，用户拿到的是可直接嵌入 agent 管线的社交数据读取模块，免去凭证申请、维护与接口版本适配。</p>
+<p>信号由“需求存疑”调整为“初步成立”；当前停在共识闸门：公开材料仅显示英文生态存在相关项目发布与开发者讨论，未给出该工具包被目标开发者持续采用、复刻或部署的可归因数据，关注度不能替代采用证据。</p>      <details>
+        <summary>本期关注理由</summary>
+        <p>趋势：AI agent 对社媒数据的实时需求正超过官方 API 供给能力，免凭证读取层成为基础设施缺口。切入：面向做舆情监控与竞品追踪的中小团队，把多语言 X 数据接入做成按条数计费的 SaaS 数据管道，避开与大厂数据平台正面竞争。</p>
+<p><strong>下一步核验</strong> · 追踪该工具包的公开代码仓库 issue、discussion 与 README 更新，确认实际部署场景、抓取稳定性与对 X 接口变更的响应记录。</p>      </details>
+    </div>
+    <div class="decision"><strong>继续跟踪</strong><p>需求有依据</p></div>
+  </article>
+
+  </section>
+  <section id="market-summary">
+    <h2>本期市场摘要</h2>
+    <div class="brief"><strong>Physical Intelligence</strong><p>Physical Intelligence 是一家机器人公司，本次报道仅披露其完成15亿美元融资、估值206亿美元，未说明具体产品、工作流或交付结果。</p>
+<a class="citation-source" href="https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRkJISHV0c3U0SzcxUXhVYmh1NXRfS2RUS1ZheVN2TXBkQWRoOG8zVHcweWZ5VlprakhMNlVNWlNJYkxHMndZeEk2TWhQTm5WVW9ISkNNaE92SHZCRHYzN3RMemdFZC1peG5NZ05fUU12R3pLSlY4SU91ZFVNU1R4R2dUcGtfSy1HaXN1QmxnRWxUUkhZMEExb2xYemtWdnFKTHptT2dqUTBOd1NfYXluUW10ckVCVjh4aFYtaE5udWJ4NWJkcjNueQ?oc=5">Forbes Middle East ↗</a>    </div>
+    <div class="brief"><strong>Anthropic</strong><p>2026年12月19日报道称，Anthropic 将阻止 Claude 用户开展 AI 预训练研究，但豁免其自有实验室。该限制意味着前沿模型厂商对模型能力的开放范围进一步收窄，外部团队获取前沿模型用于预训练研究的门槛上升，可能推高相关研究的成本并改变竞争格局。</p>
+<a class="citation-source" href="https://news.google.com/rss/articles/CBMirwFBVV95cUxOaGt1Zk50YzhKUHpPQzB6UFJ6RkdXR2hrdURUN21aZ25aTlRYd213cnhxNVY5bVpFbEZPbmZIQzRmbWRJazhrU0NOWG0wT1Rkem5oSGFRTHJxSDZXOUphNzBURUpnanYxV3VUNjBrYTBpU3Q3ck5DTFFmWlZmVWRTTVNYSjJWX2dhLXU2UFVFcjIyVFNEeDVPMXoySlBmMFIwdGxqV0JGaHJLcDkxN3Qw?oc=5">Arageek ↗</a>    </div>
+    <div class="brief"><strong>Marvell</strong><p>Marvell 发布面向 AI 数据中心的有源电缆，属于数据中心互连硬件，不是独立 AI 应用。</p>
+<a class="citation-source" href="https://news.google.com/rss/articles/CBMihgFBVV95cUxQa1NGLUlvUDNiYmNpSk1CUkN0azVDTkt6YUNROExJMVMxazk4RDFGajF3b21vSllNZXJzUk9IQndOMUNtVFEydDVxem5xM3VWd2o2LUw4aTlUZmx6TDJ1WDRmQk1YZFVUUmR4X1R1WVRhazdSNmVuUHVrby1COHM5WnFxRXRmZw?oc=5">IT Brief Australia ↗</a>    </div>
+<details class="more-news"><summary>显示更多 (22)</summary>    <div class="brief"><strong>OpenAI</strong><p>OpenAI 于 2026 年 12 月 18 日披露，在印度已测量的企业 AI 产出中，AI 智能体贡献了 83%。这一数据表明智能体已成为企业 AI 应用的主要交付形态，意味着企业采用重心从对话式工具转向可自主执行任务的智能体，对 AI 应用的交付方式与竞争格局具有参考意义；该数据仅覆盖印度已测量范围，不能据此推断全球行业已整体转向。</p>
+<a class="citation-source" href="https://news.google.com/rss/articles/CBMirwFBVV95cUxONjd5VHMxeDRMYlVRMzJDdFhJV2ZhSThmOFQ4MEw5UVVFREVOSnhsREg5N0JLc3lWTTlOSnoxWWpfblZCLWl2UTBza3JFem1uODhFMl9nQXhOcmRSSkpBeFJ5TDVpV0U3N0lRWTZ6bjdqVzZMZGE2dXFrbjdqWmRnMjV0QnQzR3F4U2tjazlMaUxJdEYxSlJiMjRmZGFtMmN1V1BHZ05BbnN1YUlXcm4w0gGvAUFVX3lxTE42N3lUczF4NExiVVEzMkN0WElXZmFJOGY4VDgwTDlRVUVERU5KeGxESDk3QktzeVZNOU5KejFZal9uVkItaXZRMHNrckV6bW44OEUyX2dBeE5yZFJKSkF4UnlMNWlXRTc3SVFZNnpuN2pXNkxkYTZ1cWtuN2paZGcyNXRCdDNHcXhTa2NrOUxpTEl0RjFKUmIyNGZkYW0yY3VXUEdnTkFuc3VhSVdybjA?oc=5">DQ ↗</a>    </div>
+    <div class="brief"><strong>Robinhood</strong><p>2026年12月19日，Robinhood 允许用户授权 AI 助手 Grok 自动买卖股票、期权和加密货币，符合条件的交易无需逐笔确认；材料未说明授权额度、适用条件或风控限制。</p>
+<a class="citation-source" href="https://news.google.com/rss/articles/CBMijAFBVV95cUxONFdVZ2E1dHd4RVpfSXV1WF9vX0VOX19VWjA5djhjeUNHLWM3WE9DRjdlOXpQRl9PM1RrWldiQmVqNXdTTmxvWFZ2TWpLT05mdjhhVHlGR0t3S2pmWThXa2Rjb3ZsdXl1aW83OXpSWmlFWmFtLXd6MkdxYk1hRFl4NnlKQTNXNmxIczRwTw?oc=5">21财经 ↗</a>    </div>
+    <div class="brief"><strong>韩国AI补贴政策</strong><p>韩国政府将AI补贴与用户数量挂钩，SK电讯、KT、Kakao三家企业在1700亿韩元GPU预算下角逐市场份额。该政策变化意味着AI算力资源的分配将更多取决于用户规模，可能加剧头部运营商之间的竞争，并影响中小AI应用的算力获取成本。</p>
+<a class="citation-source" href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE1HSUEyY3NYV3B1NzFXZkV0b2VWLVlteDR3TWJsWi0wVmRqazJfb0V2Uks0VVNPNzYtX0FLeDZDdWlmVWNtY0FEVEFaSG1fS1VIQnZpNlMwOEs?oc=5">经济观察网 ↗</a>    </div>
+    <div class="brief"><strong>NVIDIA</strong><p>英伟达于2026年12月扩大其出口管制合规范围，要求AI云服务商审查“客户的客户”，即对下游最终用户进行穿透式核查。这意味着AI算力租赁与云服务的交付链条将增加合规审查环节，可能抬高云厂商的合规成本并延长客户接入周期，对依赖第三方算力开展AI应用的企业形成采用门槛。</p>
+<a class="citation-source" href="https://news.google.com/rss/articles/CBMia0FVX3lxTE5LUVhBdU16dU1pcGhWQTdpaDFiX0FzWTliOV90OGFzdDFWU0NwM2JPNjZaWklMbXRYZ1NOa2lyS2MyZHZmZ1hSckttWDFMeXZkUEJjMENZU1F1NXU4OC1qLXJMZ24tbDZlV3hr?oc=5">联合早报 ↗</a>    </div>
+    <div class="brief"><strong>中国游戏市场</strong><p>2026年12月19日报道显示，中国游戏市场2026年收入达3714.19亿元，报道同时强调在AI浪潮下守住创作本心。该数据表明游戏行业整体规模仍在扩张，但材料未给出AI相关收入或成本拆分，因此只能说明AI应用在游戏内容生产中的讨论正在升温，尚不能判断其对成本或交付的具体影响。</p>
+<a class="citation-source" href="https://news.google.com/rss/articles/CBMiXkFVX3lxTE05ekJ1SHlVNno4WjluckdrR180ZWVfbDkzLW1hdnNXYWx3MTVkeEhXb1B3OHh1WkJjb2xkSW5ULWNQMzdaeDAwQXpra3BXVE9TWjZFNDRTT3NmRGc4cXc?oc=5">上观新闻 ↗</a>    </div>
+    <div class="brief"><strong>SHARON AI</strong><p>SHARON AI 本次报道仅披露其与 Brookfield 签署4亿美元 GPU 抵押债务融资，未说明具体产品、工作流或交付结果。</p>
+<a class="citation-source" href="https://news.google.com/rss/articles/CBMiTkFVX3lxTE00VWxmampJMFQzNTdTTUtIbHVneUpPWC1pZUVybVdqZjhWZWN6U1NRQ0t3NDNTR0h0a2tSSGJINXVTbmg2d1BTOFdEc1pGZw?oc=5">观点网 ↗</a>    </div>
+    <div class="brief"><strong>Khazna</strong><p>阿布扎比数据中心运营商 Khazna 获得13.3亿美元 AI 机房融资，反映区域算力基础设施仍在扩张；资金用途、项目规模与客户未披露。</p>
+<a class="citation-source" href="https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVb2d4RVQwSkpXVmVxMXUyMldqTms3NlUzcHNqcFRxaEtIdTZhOWhqWjhNcHFXZ3BzNy1VOG9aVlZOdzdqVEZkVmVBRnYwTVZ0Z0dleg?oc=5">见道网 ↗</a>    </div>
+    <div class="brief"><strong>MiniMax</strong><p>MiniMax 发布金融智能体评测基准 FLE，用于衡量智能体在金融专业任务上的表现，属于评测基础设施。</p>
+<a class="citation-source" href="https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SdDFlSWhqa2UzNGdhZmFOUVJ0ZFZRSlRjOGpWYkVsRktfb04yY1ozbkttY0VaZ3NUcUo3WUVmWWluVENGNnZOaE5RUjJGbWxlSUpjN2t2ODFQU2J0c3NTNWFQbnQzUQ?oc=5">东方财富 ↗</a>    </div>
+    <div class="brief"><strong>Microsoft</strong><p>微软于2026年12月年内第二次提前后量子加密部署，以应对AI带来的安全挑战。这一变化意味着大型云与平台厂商正在把后量子密码迁移前置，可能抬高企业客户对加密合规与迁移周期的预期，并影响AI系统在政企场景中的安全交付要求；具体部署范围与时间表材料未披露，属推断。</p>
+<a class="citation-source" href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vMkd2c0hEYXFGQlhNVWVOMzZ4RU93UktDbWJhdy1Ub3NJMDZVallkdUstQl9NLUhvdmc2WHVhMHNOam00X1M3Q3F6aEswSG5mRWNETUNvMTE0c1dZbWhuOXVDTQ?oc=5">东方财富 ↗</a>    </div>
+    <div class="brief"><strong>Replit</strong><p>2026年12月19日，Replit 宣布收购 Cline 以扩大企业 AI 编程业务，材料未给出交易金额、Cline 的用户规模或整合方式。</p>
+<a class="citation-source" href="https://news.google.com/rss/articles/CBMihgFBVV95cUxPNHp2MlZPaXZQV2RZLWY4VVBmZWlFU0hSQjhwWE50azk4djg5blczZXI5WGRhNks4Tmh1UG53bFVpN2EteTl1WmFyemREaXhCRGVNc21uRVo4LTRObkhzeWMtOG9wa21hWWdha1BZamItVDAwREJkSEpIczY2WkIyeHJPb3pEUQ?oc=5">remio ↗</a>    </div>
+    <div class="brief"><strong>Muse Glimmer 1.5</strong><p>Vercel 的 AI Gateway 新增 Muse Glimmer 1.5 模型入口，开发者可在该网关下调用；具体计费与接入方式本次材料未提供。</p>
+<a class="citation-source" href="https://vercel.com/changelog/muse-glimmer-1-5-now-available-on-ai-gateway">Vercel ↗</a>    </div>
+    <div class="brief"><strong>Vercel Sandbox</strong><p>Vercel Sandbox 是 Vercel 提供的沙箱执行环境；本次更新宣布其可运行 Android，具体使用流程、限制与交付结果未在材料中说明。</p>
+<a class="citation-source" href="https://vercel.com/changelog/run-android-in-vercel-sandbox">Vercel ↗</a>    </div>
+    <div class="brief"><strong>Gemini</strong><p>谷歌于2026年12月发布新一代Gemini，主打并行开发场景，报道称编程成本下降约30%。这一变化意味着AI编程工具的单位成本进一步下探，可能推动更多开发团队在并行任务中采用模型辅助编码，并加剧编程类AI产品的价格与效率竞争；成本降幅的适用范围与统计口径材料未说明，属推断。</p>
+<a class="citation-source" href="https://www.qbitai.com/2026/12/517989.html">QbitAI ↗</a>    </div>
+    <div class="brief"><strong>Gemini Live Duplex 1</strong><p>2026 年 12 月，Google 发布全双工视听模型 Gemini Live Duplex 1 及生产版 Live 1，Thinking Machines 推出 Inkling Interaction，OpenAI 的 GPT-Live-1.2 将全双工音频扩展到视频。多家厂商在数日内密集推出实时全双工语音与视频模型，意味着实时交互应用的模型选择增多、延迟与多语言能力成为竞争焦点，推断将压低实时语音应用的接入成本并加快其落地。</p>
+<a class="citation-source" href="https://latent.space/p/ainews-gpt-live-1-2/">Latent Space ↗</a>    </div>
+    <div class="brief"><strong>FAA SMART system</strong><p>2026年12月，美国联邦航空管理局一名空管人员公开表示，AI 工具 SMART 系统的“仓促整合”让同事“困惑且沮丧”。该事件反映政府机构在关键安全场景中部署 AI 时，交付与人员采用环节的摩擦可能削弱工具效果，也提示此类部署需要更充分的培训与变更管理（推断）。</p>
+<a class="citation-source" href="https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/">TechCrunch AI ↗</a>    </div>
+    <div class="brief"><strong>NVIDIA Nemotron Cascade-3 Studio</strong><p>2026年12月19日，NVIDIA 发布 Nemotron Cascade-3 Studio，为 Nemotron Cascade-3 模型提供 ZeroGPU 聊天与工作流界面。这是模型配套的演示入口，不是独立应用产品；对应用层而言，它降低了试用该模型的门槛，但未披露定价或采用数据。</p>
+<a class="citation-source" href="https://huggingface.co/spaces/nvidia/Nemotron-Labs-Cascade-3-30B-A3B">huggingface.co ↗</a>    </div>
+    <div class="brief"><strong>DeepSeek-V4.1-Flash-1214</strong><p>DeepSeek 于 2026 年 12 月 14 日发布开放权重模型 DeepSeek-V4.1-Flash-1214，支持 100 万上下文与并行工具调用；这是模型发布，不是独立产品，进入市场背景流。</p>
+<a class="citation-source" href="https://www.producthunt.com/products/deepseek">www.producthunt.com ↗</a>    </div>
+    <div class="brief"><strong>chonk.cpp</strong><p>chonk.cpp 是面向本地推理的模型运行实现，公开称在单张 RTX 3090 上以 107.9 tok/s 运行 Mistral 5 Nano（95B）。这是推理效率层面的基础变化，不是独立应用产品；对 AI 应用而言，若该吞吐可复现，意味着更大模型可在单卡本地部署，降低推理成本与部署门槛，但该影响为推断，尚待独立复现。</p>
+<a class="citation-source" href="https://github.com/V3sr/chonk.cpp">github.com ↗</a>    </div>
+    <div class="brief"><strong>Muse Video 2</strong><p>Meta 发布 Muse Video 2 视频生成模型，供开发者接入视频类应用；本次材料未提供具体能力、定价或交付细节。</p>
+<a class="citation-source" href="https://dev.meta.ai/models/muse-video">dev.meta.ai ↗</a>    </div>
+    <div class="brief"><strong>Flock Safety</strong><p>宾夕法尼亚州报道称 Flock 车牌识别摄像头可能违反该州反监控法律，涉及执法机构部署的自动车牌识别系统合规问题；该变化意味着此类监控产品在州级监管下面临部署与合规风险，但材料未提供具体执法或产品调整细节。</p>
+<a class="citation-source" href="https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/">www.mcall.com ↗</a>    </div>
+    <div class="brief"><strong>本期首次发现涉及的行业</strong><p>本期首次发现项目涉及：三维内容制作、企业运营、游戏、软件与互联网服务。</p>
+    </div>
+    <div class="brief"><strong>跨国供给差异</strong><p>已形成带覆盖范围的跨国机会判断：localdive、web2cli、bob、SkydiveKit、physika。</p>
+    </div>
+</details>  </section>
   <section id="ai-funding">
     <div class="section-title"><h2>资本正在为哪些工作买单</h2><a href="funding.html">查看融资雷达 →</a></div>
     <a class="brief" href="f/ai-clearing-1ed365ed.html"><strong>AI Clearing</strong><span>AI Clearing 是面向大型基础设施与可再生能源项目的 AI 原生施工智能平台，把无人机影像、BIM/CAD、进度计划与现场数据汇入统一系统，自动比对实际施工与设计并输出进度、质量与风险判断。</span><b class="num">€29.90M ↗</b></a>
@@ -172,9 +336,9 @@
   </section>
   <section id="case-spotlight">
     <h2>谁在为它付钱</h2>
-    <a class="brief" href="c/how-i-started-a-six-figure-niche-book-blog.html"><strong>OrderOfBooks 图书系列排序站群</strong><span>Graeme McGaw 从 2011 年起做面向小说读者的站群，把作者与系列的出版顺序、时间顺序整理成可检索的列表，靠读者点进亚马逊购书的联盟佣金赚钱，自称年收入六位数。</span><b>真需求 ↗</b></a>
-    <a class="brief" href="c/i-built-a-timer-app-that-generates-66k-year-in-profit.html"><strong>Session 专注计时与网站屏蔽应用</strong><span>雅加达的独立开发者 Philip 做了一款 macOS/iOS 专注计时应用，通过屏蔽干扰网站和应用帮创意工作者进入深度工作，靠 freemium 订阅收费，2021 年 5 月约 5800 美元/月，2022 年自报 10 万美元 ARR。</span><b>真需求 ↗</b></a>
-    <a class="brief" href="c/we-built-a-180k-year-learn-to-code-community.html"><strong>Frontend Mentor</strong><span>前 General Assembly 讲师 Matt Studdert 用专业设计师出的前端挑战项目，让学员动手做作品集，靠 PRO 订阅把免费用户转成付费。</span><b>真需求 ↗</b></a>
+    <a class="brief" href="c/goutsnap-gout-app.html"><strong>Goutsnap</strong><span>面向痛风人群的 AI 拍照识餐应用，用户拍下餐食获得嘌呤分析并记录个人触发食物，目前有 1.3 万+ 用户，Stripe 验证月收入 309 美元。</span><b>想要非必需 ↗</b></a>
+    <a class="brief" href="c/fightlens.html"><strong>FightLens</strong><span>面向拳击、踢拳、摔跤和 MMA 训练者的 AI 技术教练，用户上传一段训练短片，应用指出最大的动作问题并给一个针对性练习。</span><b>想要非必需 ↗</b></a>
+    <a class="brief" href="c/your20s.html"><strong>Your 20s – Daily Motivation</strong><span>面向二十多岁年轻人的每日激励类订阅 App，靠短视频内容做自然流量增长，目前月收入约 1.04 万美元。</span><b>想要非必需 ↗</b></a>
   </section>
   <section id="past-calls">
     <div class="section-title"><h2>往期判断</h2><a href="reports.html">判断档案 →</a></div>
@@ -202,7 +366,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4134 个案例 · 178 份生意判断</span>
+    <span>4173 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-20</span>
     <span>·</span>
     <a href="reports.html">判断档案</a>

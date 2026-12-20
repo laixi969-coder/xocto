@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-19</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-20</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>当前替代是直接翻看 DeepSeek Harness 的原始会话日志、手动重开会话重述约束，或依赖同生态的上下文工作台类插件（如 dsh-damping 的自动压缩与本地上下文面板）间接观察。</dd></div>
+      <div><dt>替代了什么</dt><dd>目前主要靠模型自带的上下文用量提示、手动翻看会话记录或日志、重开会话并重新粘贴关键信息，或干脆换用带自动压缩与用量面板的同类插件（如 dsh-damping 提供的自动压缩与本地用量/上下文面板）。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是人开始要看见AI的工作记忆，不然长对话会无声出错。切入是给写长文、审合同、改代码这些必须盯上下文的人做一本看得懂的账。判断：仪表盘难单独卖，可跟上下文用满了就告警绑在一起。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较翻日志，插件把上下文组成、演进与压缩/剪枝事件直接呈现为面板和命令输出，省去逐条比对原始记录的步骤，让开发者在长会话中快速确认被裁内容并决定是否补回；同生态已出现多个上下文/工作流插件，说明这类用户确实在寻找该能力。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 dsh-context 自身的 npm 页面与代码仓库的 README、issue 和 discussion，确认实际安装使用反馈、面板输出是否与真实压缩事件一致，以及是否出现付费或团队部署记录。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较翻日志或重开会话，该插件把上下文组成、压缩与剪枝事件直接呈现为面板和命令输出，用户在一次压缩后即可核对哪条指令被丢弃并针对性补回，省去逐条比对原始记录的步骤；因此正在调试长任务、遇到模型遗忘的 DeepSeek Harness 用户会在压缩发生后选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 dsh-context 在 npm 与代码仓库的公开页面：下载量、issue/discussion 中关于压缩后信息丢失的复现记录，以及 README 是否给出可复现的上下文面板演示。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>使用 DeepSeek Harness 跑长对话或多轮任务的开发者，在上下文被压缩、剪枝或接近上限时，需要查看这一轮上下文里装了什么、哪些内容被丢弃，以便判断关键信息是否还在、下一步该补什么。</p>
-      <p>上下文压缩与剪枝是静默发生的，用户只能看到结果变差或模型“忘了”早先约束，却无法定位是哪段内容被裁掉；排查只能靠翻原始日志或重开会话，代价是返工和不可控的答案漂移。</p>
+      <p>使用 DeepSeek Harness 跑长对话或多轮任务的开发者，在上下文被压缩、剪枝或接近上限时，需要查看当前上下文由哪些内容组成、哪些信息被丢弃、压缩前后如何变化，以便判断关键指令或事实是否还在，并决定是否补回或调整。</p>
+      <p>上下文压缩与剪枝是静默发生的，用户只能看到模型突然忘记关键信息或答非所问，却无法定位是哪一步丢掉了什么；排查只能靠反复重述、重开会话或翻看原始日志，代价是任务返工和不可解释的失败。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决长会话中上下文被静默压缩、剪枝后无法定位丢失内容的需求，痛点在于答案漂移只能靠翻日志排查；同生态已出现多个上下文工作台类插件，说明该任务真实存在。此为工作流结构推理，非用户采用证据。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较翻日志，插件把上下文组成、演进与压缩/剪枝事件直接呈现为面板和命令输出，省去逐条比对原始记录的步骤，让开发者在长会话中快速确认被裁内容并决定是否补回；同生态已出现多个上下文/工作流插件，说明这类用户确实在寻找该能力。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 dsh-context 自身的 npm 页面与代码仓库的 README、issue 和 discussion，确认实际安装使用反馈、面板输出是否与真实压缩事件一致，以及是否出现付费或团队部署记录。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决长对话中上下文被静默压缩、剪枝后关键信息丢失却无法定位的需求；不解决的后果是任务返工与不可解释的遗忘。公开材料仅见同类插件描述，未给出用户抱怨或案例，故此为基于产品输入—动作—交付闭环的工作流结构推理，而非采用证据。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较翻日志或重开会话，该插件把上下文组成、压缩与剪枝事件直接呈现为面板和命令输出，用户在一次压缩后即可核对哪条指令被丢弃并针对性补回，省去逐条比对原始记录的步骤；因此正在调试长任务、遇到模型遗忘的 DeepSeek Harness 用户会在压缩发生后选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 dsh-context 在 npm 与代码仓库的公开页面：下载量、issue/discussion 中关于压缩后信息丢失的复现记录，以及 README 是否给出可复现的上下文面板演示。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,15 +113,19 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决长会话中上下文被静默压缩、剪枝后无法定位丢失内容的需求，痛点在于答案漂移只能靠翻日志排查；同生态已出现多个上下文工作台类插件，说明该任务真实存在。此为工作流结构推理，非用户采用证据。</p>
+          <p>它解决长对话中上下文被静默压缩、剪枝后关键信息丢失却无法定位的需求；不解决的后果是任务返工与不可解释的遗忘。公开材料仅见同类插件描述，未给出用户抱怨或案例，故此为基于产品输入—动作—交付闭环的工作流结构推理，而非采用证据。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://www.npmjs.com/package/dsh-damping" target="_blank" rel="noopener">npmjs.com · 2026-12-15 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料只显示同生态插件（dsh-damping、dsh-workflow-canvas）的收藏数增长，属于邻近产品的关注度，不能归因到 dsh-context 本身的持续使用或社区共识。</p>
+          <p>公开证据只覆盖同生态相邻插件（dsh-damping 星标 42→53、dsh-workflow-canvas 45→49）的关注度，未见 dsh-context 自身的下载、收藏、issue 或用户反馈，无法判断目标用户是否持续使用。</p>
           <div class="gate-links" aria-label="需求证据档">
+            <a href="https://www.npmjs.com/package/dsh-damping" target="_blank" rel="noopener">npmjs.com · 2026-12-15 ↗</a>
             <a href="https://www.npmjs.com/package/dsh-workflow-canvas" target="_blank" rel="noopener">npmjs.com · 2026-11-20 ↗</a>
           </div>
         </article>
@@ -130,14 +134,14 @@
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>未见定价页、付费主体或采购记录；可能的付费方是使用 DeepSeek Harness 的开发者个人或团队，但这是判断而非已验证事实，公开材料未给出任何收入路径。</p>
+          <p>未见定价页、付费主体或采购记录；按插件形态推断可能由 DeepSeek Harness 个人开发者免费使用或由企业团队为调试工具付费，但这是判断而非已验证事实，缺少可核验的收费路径。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>缺少可复现的公开证据说明面板与命令输出是否准确反映真实压缩/剪枝事件，也未说明对上下文数据的读取边界与安全处理方式。</p>
+          <p>产品承诺的上下文组成、演进与压缩事件可视化是否与实际压缩行为一致、能否确定性交付，缺少可复现的公开演示或文档；也未说明是否涉及会话内容的安全与人工边界。</p>
         </article>
       </div>
     </details>
@@ -160,7 +164,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-19。未发现仅限该覆盖范围。 · 2026-12-19</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-20。未发现仅限该覆盖范围。 · 2026-12-20</p>
       </div>
     </div>
   </section>
@@ -484,7 +488,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1222 个 →
+        AI + 开发 共 1235 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -576,7 +580,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4134 个案例 · 178 份生意判断</span>
+    <span>4173 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-20</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

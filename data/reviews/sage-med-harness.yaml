@@ -323,3 +323,56 @@
     developers discover and compose medical capability components and feed task results back as correction
     signals, removing the steps of building components from scratch and manually comparing iterations,
     so medical AI engineers iterating specialty agents would choose it at build time.'
+- id: req-full-sage-med-harness-2026-12-20
+  project_slug: sage-med-harness
+  level: full
+  reviewed_at: '2026-12-20T01:22:51Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决医学 AI 工程师为专科搭建智能体时能力组件分散、临床任务反馈难回流迭代的需求；公开材料仅给出产品定位，痛点刚性来自医疗低容错与逐科室重复拼装的结构推理，尚无用户抱怨或案例佐证。
+    evidence_ids:
+    - ev-8a1cfc849cf10772
+    - ev-34a7f6edafb381d7
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库收藏数从 87 升至 97，说明开发者社区持续关注，但这是关注度而非采用证据；缺少 issue、discussion 或部署记录说明目标用户是否在真实科室场景中持续使用。
+    evidence_ids:
+    - ev-8a1cfc849cf10772
+    - ev-34a7f6edafb381d7
+  - gate: model
+    status: insufficient
+    reason: 这是开源组件生态，公开材料未见定价、商业授权或采购路径；钱可能来自医院/医疗 IT 厂商的 to B 集成或开源转商业支持，但属判断而非已验证事实，存在仅靠社区热度而无付费路径的风险。
+    evidence_ids:
+    - ev-8a1cfc849cf10772
+  - gate: truth
+    status: insufficient
+    reason: 产品承诺以任务反馈驱动智能体迭代，但公开材料未给出可复现的评测结果、临床安全边界或人工复核机制，交付能否稳定发生尚缺证据。
+    evidence_ids:
+    - ev-8a1cfc849cf10772
+    - ev-34a7f6edafb381d7
+  next_validation: 追踪该开源仓库的 issue、discussion 与部署文档，确认是否有团队在具体科室场景中实际部署并替代原有拼装流程。
+  market: ''
+  job: 医学 AI 工程师或临床信息系统开发者在为某科室搭建专科智能体时，需要把病历、检验与临床指南等材料接入可复用的能力组件，并依据任务执行结果反复修正智能体行为，最终交付可部署到科室的智能体。
+  job_en: A medical AI engineer or clinical informatics developer building a specialty agent for a department
+    must wire clinical materials (records, labs, guidelines) into reusable capability components, then
+    iteratively correct agent behavior from task execution results before deploying it to the department.
+  pain: 公开材料只给出产品定位（发现能力、组装智能体、用任务反馈改进），未提供用户抱怨或案例；从工作流结构推断，医疗智能体开发中能力组件分散、临床任务反馈难以回流到迭代环节，导致每个专科智能体都要从零拼装与手工调优，且医疗场景对错误容忍度低，不修正的代价是临床输出不可靠。
+  pain_en: Public materials give only the product positioning (discover capabilities, build agents, improve
+    via task feedback) with no user complaints or cases; by workflow inference, medical agent development
+    suffers from scattered capability components and clinical task feedback that rarely flows back into
+    iteration, so each specialty agent is assembled and hand-tuned from scratch, and in a low-error-tolerance
+    clinical setting the cost of not fixing this is unreliable clinical output.
+  current_alternative: 公开材料未说明现有替代；结构上推断开发者目前多以通用智能体框架（如通用 agent 编排库）自行拼装医疗工具，或为单个科室定制一次性脚本，反馈改进靠人工评测与手工改提示词。
+  current_alternative_en: Public materials do not name current alternatives; by structural inference developers
+    today assemble medical tools on general-purpose agent frameworks, or write one-off scripts per department,
+    with feedback handled by manual evaluation and hand-edited prompts.
+  usage_reason: 推断：相较通用框架自行拼装，该组件库把医疗能力做成可发现、可组合的单元，并把任务执行结果直接作为反馈信号驱动迭代，减少了从零封装医疗工具和人工逐轮评测这两步负担；因此需要快速搭建并持续修正专科智能体的医学
+    AI 工程师会在新科室智能体立项或迭代期选择它。
+  usage_reason_en: 'Inference: versus hand-assembling on general frameworks, the component ecosystem packages
+    medical capabilities as discoverable, composable units and feeds task execution results directly back
+    as iteration signals, removing the steps of wrapping medical tools from scratch and manual round-by-round
+    evaluation; medical AI engineers who must quickly stand up and keep correcting a specialty agent would
+    choose it at project kickoff or during iteration.'

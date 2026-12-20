@@ -39,3 +39,46 @@
   usage_reason_en: 'Inference: compared with searching catalogs institution by institution, the page centralizes
     image retrieval and matches, reducing the first manual comparison step; data sources and reliability
     are unverified, so adoption depends on match quality.'
+- id: req-full-museum-lookup-vue-2026-12-20
+  project_slug: museum-lookup-vue
+  level: full
+  reviewed_at: '2026-12-20T01:22:06Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决肖像溯源中跨馆比对耗时的问题，但公开材料只有仓库简介与嵌入的人脸搜索、深度伪造检测组件，未说明检索数据来源、匹配结果或交付物；组件面向身份核验，与艺术史归属任务错位，痛点与交付均未落到该项目上，属功能拼凑。
+    evidence_ids:
+    - ev-eb210afc31bd0677
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该仓库 README 与 issue/discussion，核实检索数据来源、匹配结果示例及是否有研究员或机构的使用反馈。
+  market: ''
+  job: 博物馆研究员或艺术史学生在核对一幅肖像的来源与相关作品时，上传或检索图像并查看匹配结果，以缩小作品归属范围。
+  job_en: Museum researchers or art-history students checking a portrait's origin and related works upload
+    or search an image and review matches to narrow attribution.
+  pain: 公开材料只说明页面嵌入人脸搜索与 AI/深度伪造检测组件，未给出任何研究员或机构的痛点陈述、使用反馈或案例；肖像溯源依赖人工翻查馆藏目录与图像档案的负担属于行业常识推断，而非该项目证据。
+  pain_en: Public material only states that the page embeds face-search and AI/deepfake-detector widgets;
+    it contains no pain statements, usage feedback, or cases from researchers or institutions. The burden
+    of manually searching collection catalogs and image archives is an industry inference, not evidence
+    about this project.
+  current_alternative: 人工检索馆藏数据库、图像档案或向同行请教；公开材料未说明本页面相较这些旧做法的具体差异。
+  current_alternative_en: Manual searches of collection databases and image archives, or asking colleagues;
+    public material does not describe how this page differs from those practices.
+  usage_reason: 推断：页面把第三方人脸搜索与检测组件嵌入一个 Vue 研究页，可能减少逐馆翻查目录的第一步；但组件面向身份核验与深度伪造检测，与肖像归属研究的目标错位，且无数据来源、匹配质量或用户采用证据，因此难以判断研究员会因此选择它。
+  usage_reason_en: 'Inference: the page embeds third-party face-search and detection widgets in a Vue
+    research page, which might reduce the first step of searching catalogs institution by institution;
+    however, the widgets target identity verification and deepfake detection rather than portrait attribution,
+    and there is no evidence of data sources, match quality, or adoption, so it is unclear why a researcher
+    would choose it.'

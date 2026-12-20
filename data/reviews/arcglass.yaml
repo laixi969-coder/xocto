@@ -40,3 +40,48 @@
   usage_reason_en: 'Inference: compared with manual trials and heatmaps, arcglass outputs page issues
     directly from a buyer''s perspective, skipping test coordination and session-by-session review for
     sellers doing a quick pre-redesign check; actual deliverable quality is unverified.'
+- id: req-full-arcglass-2026-12-20
+  project_slug: arcglass
+  level: full
+  reviewed_at: '2026-12-20T01:20:31Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决卖家在改版或投放前判断陌生买家视角页面问题的需求，痛点在于人工可用性测试成本高、周期长，改版常凭经验；公开页面仅给出“从买家视角看网站”的定位，交付是否含逐条修改建议尚未说明，价值判断属工作流结构推理。
+    evidence_ids:
+    - ev-f2539cb034868f2a
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有产品定位语，没有用户反馈、客户案例或采用数据，无法判断卖家是否已形成使用共识或强场景。
+    evidence_ids:
+    - ev-f2539cb034868f2a
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与买方；按次或按页向独立站卖家收费只是推断，不是已验证事实，公开材料也未说明是否存在订阅或代理机构采购路径。
+    evidence_ids:
+    - ev-f2539cb034868f2a
+  - gate: truth
+    status: insufficient
+    reason: 无法确认评审是否给出可核对的具体修改建议，也无人工确认边界说明；公开页面未展示样例输出或交付形式。
+    evidence_ids:
+    - ev-f2539cb034868f2a
+  next_validation: 收集 arcglass 官方评审页的样例输出或定价页，确认交付是否包含逐条可执行修改建议及人工确认环节。
+  market: ''
+  job: 独立站卖家在改版或投放前，把现有网站页面交给 arcglass，从陌生买家视角检查页面，找出买家可能卡住或流失的位置，并得到可执行的修改清单。
+  job_en: Independent-site sellers submit their existing website pages to arcglass before a redesign or
+    ad campaign to review them from an unfamiliar buyer's perspective, identify where buyers may get stuck
+    or drop off, and obtain an actionable list of changes.
+  pain: 卖家难以判断陌生买家打开页面时卡在哪一步；人工可用性测试成本高、周期长，改版往往只能凭经验。这是从页面评审任务推导出的痛点，公开材料未提供用户抱怨或测试数据。
+  pain_en: Sellers struggle to see where unfamiliar buyers get stuck on a page; manual usability testing
+    is costly and slow, so redesigns often rely on guesswork. This pain is inferred from the page-review
+    task; the public material provides no user complaints or testing data.
+  current_alternative: 请朋友或同事试用、使用热力图与录屏工具、或凭经验改版；公开材料未说明这些替代方式的具体使用情况。
+  current_alternative_en: Asking friends or colleagues to try the site, using heatmap and session-recording
+    tools, or redesigning based on experience; the public material does not describe actual use of these
+    alternatives.
+  usage_reason: 推断：相较人工试用和逐条看录屏，arcglass 直接以买家视角输出页面问题，省去组织测试和逐条回放录屏的步骤，适合改版前快速自查的卖家；实际交付质量尚未核验。
+  usage_reason_en: 'Inference: compared with manual trials and session-by-session recording review, arcglass
+    outputs page issues directly from a buyer''s perspective, skipping test coordination and replay review
+    for sellers doing a quick pre-redesign check; actual deliverable quality is unverified.'

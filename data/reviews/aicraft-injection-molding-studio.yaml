@@ -140,3 +140,49 @@
     machine parameters directly into initial settings and a printable setup sheet, cutting trial rounds
     and handwritten records; defect-type adjustment guidance lets less experienced technicians self-check
     before adjusting the machine.'
+- id: req-full-aicraft-injection-molding-studio-2026-12-20
+  project_slug: aicraft-injection-molding-studio
+  level: full
+  reviewed_at: '2026-12-20T01:20:22Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决注塑换模首件设定与缺陷排查依赖老师傅经验、反复试模的痛点，旧流程与交付物（可打印设置单、缺陷调整建议）清晰；此为工作流结构推理，公开材料仅有仓库描述与星标。
+    evidence_ids:
+    - ev-803542031c73fa4f
+  - gate: consensus
+    status: insufficient
+    reason: 仅有开源仓库约 53–55 星，缺少车间采用、用户反馈或客户案例，无法判断共识是否形成。
+    evidence_ids:
+    - ev-803542031c73fa4f
+    - ev-033b4ddb6ba7c754
+  - gate: model
+    status: insufficient
+    reason: 开源本地优先工具，未见定价或付费路径；推断买方可能是注塑厂或设备服务商，但无公开证据，属判断而非已验证事实。
+    evidence_ids:
+    - ev-803542031c73fa4f
+  - gate: truth
+    status: insufficient
+    reason: 计算器与缺陷建议的准确性、是否真正使用 AI 以及车间安全边界均未在材料中说明。
+    evidence_ids:
+    - ev-803542031c73fa4f
+  next_validation: 收集该开源仓库的 issue、讨论或发布说明，确认计算器与缺陷建议的准确性反馈及实际车间使用案例。
+  market: ''
+  job: 注塑工艺工程师在换模或首件试产时，输入材料与设备参数计算初始工艺设定并生成可打印的 A4 设置单；车间技术员遇到缩水、飞边等缺陷时按缺陷类型查询工艺调整方向。
+  job_en: Injection molding process engineers enter material and machine parameters during mold change
+    or first-shot trials to compute initial process settings and print an A4 setup sheet; shop technicians
+    look up adjustment directions by defect type for sink marks, flash and similar defects.
+  pain: 初始工艺设定与缺陷排查长期依赖老师傅经验和纸质工艺卡，换模试产需反复调机，经验难在车间传递；缺陷排查靠翻手册或问人，响应慢。
+  pain_en: Initial settings and defect troubleshooting rely on veteran operators' experience and paper
+    process cards; mold-change trials need repeated machine adjustments, experience is hard to transfer,
+    and defect lookup means digging through manuals or asking people.
+  current_alternative: 老师傅凭经验试模、纸质工艺卡、设备厂商手册，以及通用电子表格记录参数。
+  current_alternative_en: Veteran operators trialing molds by experience, paper process cards, machine
+    vendor manuals, and generic spreadsheets for recording parameters.
+  usage_reason: 推断：相较凭经验反复试模，它把材料与设备参数直接换算成初始设定并输出可打印设置单，减少试模轮次与手写记录；缺陷按 25 类给出调整方向，让经验不足的技术员先自查。
+  usage_reason_en: 'Inference: versus repeated experience-based trials, it converts material and machine
+    parameters into initial settings and a printable setup sheet, cutting trial rounds and handwritten
+    records; 25 defect categories give adjustment directions so less experienced technicians can self-check
+    first.'

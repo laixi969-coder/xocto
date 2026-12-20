@@ -293,3 +293,46 @@
   usage_reason_en: 'Inference: users may try it because prompts, MCP servers and risk checklists sit in
     one repo, but public materials do not show which step it removes or which checkable result it improves
     versus the old approach, so the reason to choose it is not established.'
+- id: req-full-ai-trading-desk-2026-12-20
+  project_slug: ai-trading-desk
+  level: full
+  reviewed_at: '2026-12-20T01:20:16Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它想解决个人交易者拼装 AI 交易链路的需求，但公开材料只有组件清单与仓库描述，未说明具体痛点、不采用代价或交付闭环，属于功能拼凑而非可核对的用户任务。
+    evidence_ids:
+    - ev-7b58c4c54f5c1b3a
+    - ev-3fc392215f7a9ab3
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该仓库的 README、issue 与 discussion，确认是否有用户报告实际部署的交易链路、替代的旧流程及风控边界。
+  market: ''
+  job: 个人交易者或小型量化团队成员在自行搭建 AI 辅助交易流程时，需要把模型调用、交易机器人、MCP 服务器、提示词与风控清单拼成一条从信号到下单的链路，并自行决定用哪个模型、接哪个券商。
+  job_en: A retail trader or small quant team member assembling an AI-assisted trading workflow needs
+    to stitch model calls, trading bots, MCP servers, prompts and risk checklists into a signal-to-order
+    chain, choosing the model and broker themselves.
+  pain: 公开材料只给出组件清单，未说明用户当前在拼装交易链路时具体卡在哪一步、错误下单或风控缺失会造成什么代价；仓库说明本身不能证明痛点强度。
+  pain_en: Public materials only list components and do not show which step users are stuck on or what
+    a wrong order or missing risk check costs; the repository description alone cannot establish pain
+    intensity.
+  current_alternative: 公开材料未说明用户现在如何完成这项工作；从结构推断，个人交易者通常直接用券商 App 手动下单，量化团队则用现成框架或自建脚本，本仓库只是把若干开源组件放在一起。
+  current_alternative_en: Public materials do not show how users do this today; by structural inference
+    retail traders order manually in broker apps and quant teams use existing frameworks or self-built
+    scripts, while this repo merely bundles open-source components.
+  usage_reason: 推断：用户可能因想快速试用多种模型与机器人而克隆仓库，但材料未说明它相较手动下单或现成框架减少了哪一步负担、改善了哪项可核对结果，因此选择理由不成立。
+  usage_reason_en: 'Inference: users might clone the repo to try multiple models and bots quickly, but
+    materials do not show which step it removes versus manual ordering or existing frameworks, or which
+    verifiable result improves, so the reason to choose it is not established.'

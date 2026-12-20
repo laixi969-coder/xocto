@@ -497,3 +497,45 @@
     converts the whole book once into a skill callable inside the coding session, removing the editor
     switch and manual context transfer; engineers who repeatedly consult the same technical book while
     coding would choose it in that situation.'
+- id: req-full-book-to-skill-2026-12-20
+  project_slug: book-to-skill
+  level: full
+  reviewed_at: '2026-12-20T01:20:41Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“工程师在学习技术书时打开它，把技术书 PDF 转成可在编码工作中调用的 Claude Code 技能，用于学习、查阅和参考；交付是转换后的技能文件，具体转换流程与效果仍待核验”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集该仓库的 README、issue 与 discussion，确认 PDF 转换流程、实际使用场景、产出质量及是否有人工确认边界。
+  market: ''
+  job: 工程师在阅读技术书 PDF 并准备在编码工作中查阅时，把书中的方法、API 或配置说明转成可在 Claude Code 中调用的技能，以便在写代码时直接参考。
+  job_en: Engineers reading a technical book PDF convert its methods, APIs, or configuration guidance
+    into a Claude Code skill they can call while coding, so they can reference it directly during implementation.
+  pain: 公开材料只说明可把 PDF 转成技能，未说明原查阅流程中哪一步最费时；结构推理是：在 PDF 阅读器里按关键词搜索、翻页定位并手工摘录到笔记，会打断编码上下文，且书中的长段落难以直接变成可执行参考。
+  pain_en: Public material only says a PDF can be turned into a skill and does not identify the slowest
+    step in the old lookup flow; by structural inference, searching keywords, paging through a PDF, and
+    manually copying excerpts into notes interrupts coding context and makes long book passages hard to
+    use as actionable reference.
+  current_alternative: 工程师通常在 PDF 阅读器中搜索关键词、翻页定位，或把笔记手工整理进文档、Wiki 与代码注释。
+  current_alternative_en: Engineers typically search keywords and page through a PDF reader, or manually
+    organize notes into documents, wikis, and code comments.
+  usage_reason: 推断：若转换后的技能能在编码会话中直接调用书中的相关段落，用户可省去切出编辑器、在 PDF 中反复检索和手工摘录的步骤；经常查阅同一本技术书、且已在 Claude Code
+    中工作的工程师更可能选择它。公开材料未给出实际使用场景或留存证据。
+  usage_reason_en: 'Inference: if the converted skill can surface relevant book passages inside a coding
+    session, users can skip leaving the editor, repeatedly searching the PDF, and manually copying excerpts;
+    engineers who consult the same technical book often and already work in Claude Code are more likely
+    to choose it. Public material gives no actual usage scenario or retention evidence.'

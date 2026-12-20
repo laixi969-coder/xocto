@@ -41,3 +41,47 @@
   usage_reason_en: 'Inference: reviewers submit an avatar to the detection widget and get an AI-generation
     and liveness judgment, skipping manual comparison and model building, so trust-and-safety teams choose
     it for bulk new-account review.'
+- id: req-full-vue-ai-avatar-2026-12-20
+  project_slug: vue-ai-avatar
+  level: full
+  reviewed_at: '2026-12-20T01:23:22Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决平台审核员判断头像是否为 AI 生成人脸、识别虚假账号的需求；公开说明指出虚假账号大量使用 AI 人脸，人工肉眼难辨且需逐张比对，这是工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-46e57869289c3fff
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 45 增至 56 只反映开发者关注，缺少平台审核团队采用、issue 讨论或用户反馈，无法确认审核场景已形成共识。
+    evidence_ids:
+    - ev-46e57869289c3fff
+    - ev-79b69c2ae9b935fd
+  - gate: model
+    status: insufficient
+    reason: 材料未说明检测能力由 FaceOnLive 提供时如何计费，也未说明平台按次付费、SDK 授权或采购的路径，买方与收费方式均未公开。
+    evidence_ids:
+    - ev-46e57869289c3fff
+  - gate: truth
+    status: insufficient
+    reason: 未披露检测准确率、误判处理与人工复核边界，无法确认审核结论能否确定性交付，也无法判断安全与人工边界是否清晰。
+    evidence_ids:
+    - ev-46e57869289c3fff
+  next_validation: 收集该仓库 README 或 FaceOnLive 官方文档中关于检测准确率、误判处理与接口计费的公开说明。
+  market: ''
+  job: 平台审核人员在注册审核或举报处理时，把用户头像交给检测组件，判断头像是否为 AI 生成人脸并核验活体信息，以决定账号是否真实。
+  job_en: Platform reviewers submit a user avatar to a detection widget during registration review or
+    abuse handling to judge whether it is an AI-generated face and verify liveness, deciding account authenticity.
+  pain: 公开说明指出虚假账号大量使用 AI 生成人脸冒充真人；人工肉眼难以分辨，审核员需逐张比对头像与资料，耗时且易漏判。
+  pain_en: The public description states that many fake accounts use AI-generated faces to impersonate
+    real people; reviewers cannot easily tell by eye and must compare avatars with profiles one by one,
+    which is slow and error-prone.
+  current_alternative: 人工查看头像与资料、依赖用户举报，或采购完整的人脸识别与活体检测 SDK。
+  current_alternative_en: Manual avatar and profile review, reliance on user reports, or purchasing a
+    full face-recognition and liveness SDK.
+  usage_reason: 推断：审核员把头像直接交给内嵌检测组件即可得到 AI 生成与活体判断，省去人工逐张比对和自行搭建模型的步骤，因此信任与安全团队在批量审核新账号时会选择它。
+  usage_reason_en: 'Inference: reviewers submit an avatar to the embedded detection widget and get an
+    AI-generation and liveness judgment, skipping manual comparison and model building, so trust-and-safety
+    teams choose it for bulk new-account review.'

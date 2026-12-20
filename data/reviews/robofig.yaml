@@ -220,3 +220,50 @@
   usage_reason_en: 'Inference: RoboFig automatically extracts and tags Figure 1 from top-venue papers
     so researchers can search the gallery by topic, skipping paper-by-paper PDF browsing; researchers
     preparing submissions would use it for references before designing a first figure.'
+- id: req-full-robofig-2026-12-20
+  project_slug: robofig
+  level: full
+  reviewed_at: '2026-12-20T01:22:45Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决研究者撰写论文时难以系统参考顶会首图设计的问题：首图分散在 PDF 内页，逐篇翻找无法横向比较，而首图直接影响审稿第一印象。产品以自动抽取加标签检索完成交付，属工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-37133bf484a50fea
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 114 升至 307 说明关注度上升，但星标只反映关注，缺少研究者使用反馈、检索行为或案例，无法确认它已进入投稿工作流并被持续使用。
+    evidence_ids:
+    - ev-37133bf484a50fea
+    - ev-716fbb5f5f7880cd
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径；买方可能是投稿研究者、实验室或科研绘图服务商，这是判断而非已验证事实，公开材料中也没有收入或采购记录。
+    evidence_ids:
+    - ev-37133bf484a50fea
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明图库覆盖的会议范围、抽取准确率与标签质量，也未交代论文图片的版权与使用边界，能否稳定交付可用参考图集尚缺公开核验。
+    evidence_ids:
+    - ev-37133bf484a50fea
+  next_validation: 追踪 RoboFig 仓库的 issue、discussion 与 README 更新，核对图库覆盖的会议范围、抽取准确率说明及研究者实际检索使用的公开反馈。
+  market: ''
+  job: 机器人与图形学方向的研究生在投稿截止前撰写论文时，需要处理自己论文的 Figure 1 设计，参考顶会论文首图，完成一张能一眼说清贡献的预告图。
+  job_en: Robotics and graphics graduate students writing a paper before a submission deadline need to
+    design their own Figure 1, using top-venue teaser figures as reference to produce a first figure that
+    conveys the contribution at a glance.
+  pain: 顶会论文分散在 arXiv、CVF、IEEE 等平台，首图藏在 PDF 内页，逐篇翻找难以横向比较构图与信息密度；首图直接影响审稿人对贡献的第一印象，但缺少可检索的范例库。
+  pain_en: Top-venue papers are scattered across arXiv, CVF and IEEE, with teaser figures buried inside
+    PDFs, so paper-by-paper browsing makes it hard to compare composition and information density; the
+    first figure shapes reviewers' first impression of the contribution, yet no searchable example pool
+    exists.
+  current_alternative: 研究者逐篇打开论文 PDF 截图保存，或在 Google Images、Twitter 上零散收集，再凭经验自行设计首图。
+  current_alternative_en: Researchers open paper PDFs one by one to screenshot figures, or collect them
+    piecemeal from Google Images and Twitter, then design the first figure from experience.
+  usage_reason: 推断：RoboFig 自动从顶会论文中抽取 Figure 1 并打标签，研究者可按主题直接检索首图，省去逐篇翻 PDF 截图与手工归档的步骤，因此临近截稿、需要快速找同类首图范例的研究者会选用它。
+  usage_reason_en: 'Inference: RoboFig automatically extracts and tags Figure 1 from top-venue papers
+    so researchers can search teaser figures by topic, removing the step of opening PDFs one by one and
+    manually archiving screenshots, so researchers near a deadline who need comparable examples quickly
+    would choose it.'

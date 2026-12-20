@@ -303,3 +303,52 @@
     up on the next step, developers avoid manually restating context after each break, so they would choose
     it for long, cross-session coding tasks; actual integration and delivery form are not yet publicly
     verified.'
+- id: req-full-hi-harness-2-2026-12-20
+  project_slug: hi-harness-2
+  level: full
+  reviewed_at: '2026-12-20T01:21:33Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者用编码代理跑多步任务时计划丢失、需手动重述上下文的需求，痛点刚性在于任务中断与重复输入；产品以持久记忆与主动跟进交付，属工作流结构推理，尚无用户抱怨或案例佐证强度。
+    evidence_ids:
+    - ev-ae1f3e639d42a906
+    - ev-cd57f117ccf81d9b
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏从458增至582，说明社区持续关注，但收藏属关注度而非采用或留存证据；公开材料未见用户评价、案例或部署记录，无法确认目标开发者是否把它留在工作流中。
+    evidence_ids:
+    - ev-ae1f3e639d42a906
+    - ev-8d1fd266fb734998
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或收入路径；作为开源项目，钱可能来自开发者自付、企业采购或赞助，这是判断而非已验证事实，缺少付费与单位经济证据。
+    evidence_ids:
+    - ev-ae1f3e639d42a906
+  - gate: truth
+    status: insufficient
+    reason: 产品说明称能记住目标并主动跟进，但公开材料缺少集成方式、部署文档与可复现的交付结果，无法确认计划记忆与跟进能否稳定发生，以及人工与安全边界如何划定。
+    evidence_ids:
+    - ev-cd57f117ccf81d9b
+  next_validation: 追踪 hi-harness 仓库的 issue、discussion 与 README 部署文档，确认实际集成方式、用户报告的计划丢失场景与可复现的交付结果。
+  market: ''
+  job: 使用 Codex、Pi 或 OpenClaw 跑多步编码任务的开发者，在长会话或跨天推进时，需要让代理记住已制定的计划与目标，并在下一步该继续时被提醒或自动接续，从而把多步任务真正做完。
+  job_en: Developers running multi-step coding tasks with Codex, Pi, or OpenClaw need the agent to retain
+    the plan and goals across long or multi-day sessions and to resume or follow up on the next step,
+    so the multi-step task actually gets finished.
+  pain: 公开产品说明指出代理会丢失已制定的计划与目标，开发者必须手动重新交代上下文、反复续写提示；不解决的后果是计划中断、重复输入与任务半途而废。这是基于产品说明与工作流结构推理，尚无用户抱怨或案例直接佐证强度。
+  pain_en: The product description states that agents lose the plan and goals, forcing developers to re-explain
+    context and re-prompt; the consequence is broken plans, repeated input, and abandoned tasks. This
+    is a workflow-structure inference from the product description, not yet backed by user complaints
+    or cases.
+  current_alternative: 当前替代方式是开发者手动在会话中重述计划、把计划写进文件或 README 再粘贴回提示、或依赖代理自身的上下文窗口与记忆功能；公开材料未说明这些替代做法的实际使用情况。
+  current_alternative_en: Today developers manually restate the plan in the session, write it into a file
+    or README and paste it back into prompts, or rely on the agent's own context window and memory features;
+    public materials do not show how these alternatives are actually used.
+  usage_reason: 推断：相较手动重述计划，hi-harness 在代理外层持久记录计划进度并主动跟进下一步，省去每次续写上下文这一步，并让多步任务在中断后能接着推进；因此跑长任务、跨会话推进的开发者会在计划频繁丢失时选择它。
+  usage_reason_en: 'Inference: compared with manually restating the plan, hi-harness persists plan progress
+    outside the agent and proactively follows up on the next step, removing the re-prompting step and
+    letting interrupted multi-step tasks resume; developers running long or cross-session tasks would
+    choose it when plans are repeatedly lost.'

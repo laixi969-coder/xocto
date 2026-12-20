@@ -41,3 +41,47 @@
   usage_reason_en: 'Inference: compared with blocking or forbidding access, chicane diverts agents into
     fake credentials and simulated writes, letting security teams observe agent behavior without exposing
     real systems, so enterprises that want agents to use internal APIs but fear mistakes would try it.'
+- id: req-full-chicane-2026-12-20
+  project_slug: chicane
+  level: full
+  reviewed_at: '2026-12-20T01:20:39Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 公开证据只有同名音乐人、词典释义与道路减速弯的无关条目，没有任何产品说明、用户痛点或旧替代行为；无法确认它解决什么需求、痛点是否刚性、交付能否确定。
+    evidence_ids:
+    - ev-51604f8feb1123a2
+    - ev-6d9d0e6f0e087a10
+    - ev-f9c797a01e14219e
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 chicane 官方仓库的 README、部署文档与 issue/discussion，确认其实际拦截范围、安全边界及是否有企业部署记录。
+  market: ''
+  job: 企业安全工程师在自主 AI 代理可能误触生产凭证或 API 时，处理代理发出的请求，将其引向假凭证与诱饵接口，产出可观察的代理行为记录并避免真实写入。
+  job_en: Enterprise security engineers, when autonomous AI agents may touch production credentials or
+    APIs, process agent requests by diverting them to fake credentials and decoy endpoints, producing
+    observable agent behavior records while avoiding real writes.
+  pain: 公开材料未提供用户痛点证据；仅从产品说明推断，代理自主调用凭证与 API 时可能误写入或泄露，传统防火墙只拦截而难以观察代理意图。
+  pain_en: Public materials provide no user pain evidence; inferred from the product description only,
+    autonomous agents calling credentials and APIs may cause real writes or leaks, and traditional firewalls
+    block without observing agent intent.
+  current_alternative: 公开材料未说明用户当前如何完成这项工作；产品说明暗示的旧做法是防火墙、最小权限或人工审批拦截，或直接禁止代理访问生产系统。
+  current_alternative_en: Public materials do not show how users currently complete this job; the product
+    description implies firewalls, least-privilege permissions, manual approval, or outright bans on agent
+    access to production systems.
+  usage_reason: 推断：相比直接拦截或禁止访问，chicane 把代理引向假凭证与模拟写入，让安全团队在不暴露真实系统的前提下观察代理行为，因此需要让代理访问内部 API 又担心误操作的企业会尝试它。
+  usage_reason_en: 'Inference: compared with blocking or forbidding access, chicane diverts agents into
+    fake credentials and simulated writes, letting security teams observe agent behavior without exposing
+    real systems, so enterprises that want agents to use internal APIs but fear mistakes would try it.'

@@ -322,3 +322,48 @@
     a unified scorecard, removing per-dimension script setup and manual benchmark stitching so results
     are directly comparable; researchers comparing multiple models during selection or iteration would
     choose it at the evaluation stage.'
+- id: req-full-worldaakit-2026-12-20
+  project_slug: worldaakit
+  level: full
+  reviewed_at: '2026-12-20T01:23:25Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决世界模型选型时四个维度分别搭评测脚本、手动拼接基准的痛点，统一评分卡交付可确定；这是基于产品说明的工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-51a21fd319e20cf6
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 261 增至 381，说明社区关注度上升，但缺少实际使用反馈或团队采用案例，无法确认该工作流已被广泛接受。
+    evidence_ids:
+    - ev-d1dc6dbf3c2449c5
+    - ev-51a21fd319e20cf6
+  - gate: model
+    status: insufficient
+    reason: 材料未说明开源许可、商业版本或收费方式，买方与付费路径尚不明确。
+    evidence_ids:
+    - ev-51a21fd319e20cf6
+  - gate: truth
+    status: insufficient
+    reason: 未披露标准测试集覆盖范围、评分卡可复现性与人工边界，交付确定性尚不明确。
+    evidence_ids:
+    - ev-51a21fd319e20cf6
+  next_validation: 收集该仓库 README 或 issue 中关于标准测试集覆盖范围、评分卡可复现性与人工边界的公开说明。
+  market: ''
+  job: 世界模型研发团队在选型或迭代时，用 WorldAAKit 接收一个待测世界模型，自动运行视觉理解、视频生成、交互响应和机器人控制四个维度的标准测试集，输出统一评分卡，供研究者横向对比模型表现。
+  job_en: World-model research teams evaluating or iterating a candidate model run WorldAAKit to execute
+    standard test sets across visual understanding, video generation, interactive response, and robotic
+    control, producing a unified scorecard for cross-model comparison.
+  pain: 公开说明显示团队原来要为四个维度分别搭建独立评测脚本，手动拼接多套基准；这是基于产品说明的工作流结构推理，尚无用户反馈说明痛点强度与不采用代价。
+  pain_en: The public description indicates teams previously built separate evaluation scripts for four
+    dimensions and manually stitched multiple benchmarks; this is a workflow-structure inference without
+    user feedback on pain intensity or cost of not solving.
+  current_alternative: 为视觉理解、视频生成、交互响应和机器人控制分别搭建独立评测脚本，手动拼接多套基准。
+  current_alternative_en: Building separate evaluation scripts for visual understanding, video generation,
+    interactive response, and robotic control, and manually stitching multiple benchmarks.
+  usage_reason: 推断：相较分别搭建四套评测脚本，WorldAAKit 用一个待测模型自动跑完四个维度并输出统一评分卡，省去拼接基准与汇总分数的手工步骤，因此需要横向对比世界模型的研发团队会选择它。
+  usage_reason_en: 'Inference: compared with building four separate evaluation scripts, WorldAAKit runs
+    one candidate model through all four dimensions and outputs a unified scorecard, removing manual benchmark
+    stitching and score aggregation, so research teams comparing world models choose it.'

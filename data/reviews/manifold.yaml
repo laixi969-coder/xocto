@@ -39,3 +39,43 @@
   usage_reason: Chicane 通过部署 Web 诱饵收集攻击者交互信号，帮助团队在规则之外识别自动化流量；这是基于产品说明的推断。
   usage_reason_en: Chicane deploys web decoys to collect attacker interaction signals, helping teams identify
     automated traffic beyond static rules; this is an inference from the product description.
+- id: req-full-manifold-2026-12-20
+  project_slug: manifold
+  level: full
+  reviewed_at: '2026-12-20T01:21:48Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 摘要给出安全团队识别自动化攻击的任务，但所引证据均为“manifold”词典释义与数学流形条目，无 Chicane 产品说明、用户痛点或旧替代行为，无法确认需求与交付。
+    evidence_ids:
+    - ev-ed375260e3f9ceda
+    - ev-219c51b90a3e5689
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Manifold 官方仓库或官网中 Chicane 的 README、部署文档与 issue 讨论，确认诱饵部署方式、误报处理及实际使用反馈。
+  market: ''
+  job: 安全团队在部署面向互联网的 Web 服务时，需要识别并干扰自动化攻击流量，以保护应用和账号。
+  job_en: Security teams deploying internet-facing web services need to identify and disrupt automated
+    attack traffic to protect applications and accounts.
+  pain: 公开证据中没有可归因到 Chicane 的用户痛点、攻击案例或旧流程描述；摘要仅给出任务设定，未说明自动化攻击绕过现有规则的具体后果。
+  pain_en: No public evidence attributable to Chicane describes user pain, attack cases, or the legacy
+    workflow; the summary only states the task, not the concrete consequences of automated attacks bypassing
+    existing rules.
+  current_alternative: 公开材料未记录安全团队当前使用的替代方式；WAF、验证码、限流等只是行业常见做法，不能作为该项目的证据。
+  current_alternative_en: Public materials do not record the alternatives security teams currently use;
+    WAFs, CAPTCHAs, and rate limiting are common industry practices, not evidence for this project.
+  usage_reason: 无法从现有证据说明用户为何会选择 Chicane；缺少产品说明、部署方式或用户反馈来支撑采用动机。
+  usage_reason_en: Existing evidence cannot explain why users would choose Chicane; product documentation,
+    deployment details, or user feedback supporting adoption motivation are missing.

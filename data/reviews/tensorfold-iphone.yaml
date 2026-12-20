@@ -312,3 +312,52 @@
     local GPU, letting users get voice/text answers without network access or uploading conversation content,
     so privacy-sensitive or network-limited iPhone users would choose it in those situations; public materials
     still lack user adoption evidence.'
+- id: req-full-tensorfold-iphone-2026-12-20
+  project_slug: tensorfold-iphone
+  level: full
+  reviewed_at: '2026-12-20T01:23:14Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 iPhone 用户在无网或隐私敏感场景下无法安全使用对话 AI 的需求，痛点是联网依赖与数据出设备；公开仓库显示已有 Metal 推理引擎与本地运行说明，交付路径可确定，属工作流结构推理，尚无用户抱怨或采用证据。
+    evidence_ids:
+    - ev-8b36dc1b49bed155
+    - ev-fede8cf3d52fad34
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有仓库与发布说明，未见下载量、issue 讨论或用户评价，无法判断目标用户是否形成持续使用共识；社区关注度不能替代采用证据。
+    evidence_ids:
+    - ev-8b36dc1b49bed155
+    - ev-724af1f52e733912
+  - gate: model
+    status: insufficient
+    reason: 应用为 AGPL-3.0、引擎为 Apache 2.0，公开材料未说明付费主体、定价或收入路径；这是模式缺口，不影响需求成立，但存在开源项目靠捐赠或融资续命的风险。
+    evidence_ids:
+    - ev-46c3cf4ab4527618
+    - ev-f2c14b5a47f1aa05
+  - gate: truth
+    status: insufficient
+    reason: 摘要称 8 GB iPhone 可运行 Qwen4-35B-A3B，但公开证据只有引擎仓库与发布说明，缺少可复现的实测、内存占用与生成速度数据，交付确定性尚未核验。
+    evidence_ids:
+    - ev-8b36dc1b49bed155
+    - ev-fede8cf3d52fad34
+  next_validation: 追踪 TensorFold 公开代码仓库 仓库的 issue、discussion 与 release notes，收集 iPhone 端实际部署反馈、内存与速度实测以及用户报告的使用场景。
+  market: ''
+  job: iPhone 用户在无网络、弱网或不愿把对话内容交给云端服务的场景下，用语音或文字处理个人敏感材料（如健康、财务、工作草稿），完成一次可用的本地问答或写作辅助。
+  job_en: An iPhone user in an offline, weak-network, or privacy-sensitive situation uses voice or text
+    to work through personal sensitive material (health, finance, work drafts) and complete a usable local
+    Q&A or writing task.
+  pain: 公开材料只给出产品能力，未记录用户抱怨；从工作流结构推断，痛点是云端对话必须联网、内容离开设备，在飞行模式、地下室或不愿上传敏感文本时无法使用或不敢使用。
+  pain_en: Public materials state product capability, not user complaints; inferred from workflow structure,
+    the pain is that cloud chat requires connectivity and sends content off-device, so it is unusable
+    or unsafe in airplane mode, basements, or when sensitive text should not be uploaded.
+  current_alternative: 公开材料未记录用户现有做法；结构上对应的是联网调用云端聊天服务，或在无网时放弃使用 AI、改用本地笔记与搜索。
+  current_alternative_en: Public materials do not record current user behavior; structurally the alternative
+    is calling a cloud chat service online, or giving up AI and falling back to local notes and search
+    when offline.
+  usage_reason: 推断：相较云端聊天，TensorFold 把模型推理放在手机 GPU 上完成，用户无需联网、无需上传文本即可得到回答，因此在飞行模式或处理敏感草稿时会选择它；公开材料尚无用户反馈证实这一动机。
+  usage_reason_en: 'Inference: compared with cloud chat, TensorFold runs inference on the phone GPU, so
+    users get answers without connectivity or uploading text, which is why they would choose it in airplane
+    mode or with sensitive drafts; public materials contain no user feedback confirming this motive.'

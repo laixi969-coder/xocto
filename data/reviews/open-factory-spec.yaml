@@ -321,3 +321,51 @@
     and built/verified uniformly by an execution engine, cutting the repeated authoring and review of
     config per language and per compliance rule; platform teams governing multi-language pipelines would
     therefore pick it when creating or consolidating pipelines.'
+- id: req-full-open-factory-spec-2026-12-20
+  project_slug: open-factory-spec
+  level: full
+  reviewed_at: '2026-12-20T01:22:20Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多语言、多约束构建流水线难以统一描述与追溯的需求；公开事实仅有规范定位与仓库说明，痛点强度与不采用代价属工作流结构推理，尚无用户抱怨或案例佐证。
+    evidence_ids:
+    - ev-ce38898ba29fc266
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏从 1,384 增至 1,697，说明开发者关注度上升，但收藏属关注度证据，不能证明目标用户持续采用或形成共识；缺少 issue、讨论或部署案例。
+    evidence_ids:
+    - ev-ce38898ba29fc266
+    - ev-b4c211dea9b29c59
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或商业路径；作为开放规范，钱可能来自执行引擎或平台产品，这是判断而非已验证事实，缺少定价页与采购记录。
+    evidence_ids:
+    - ev-ce38898ba29fc266
+  - gate: truth
+    status: insufficient
+    reason: 规范能否确定性交付取决于执行引擎，而公开材料未给出引擎实现、部署文档或可复现构建结果，人工与安全边界亦无公开证据。
+    evidence_ids:
+    - ev-ce38898ba29fc266
+  next_validation: 追踪 open-factory-spec 仓库的 README、issue 与 discussion，确认是否出现执行引擎实现、部署文档或真实团队采用案例。
+  market: ''
+  job: 平台工程师或 CI/CD 架构师在团队需要为多语言、多约束的构建流水线统一描述产出物规格与约束时，打开该规范，把“软件工厂”拆成可组合的声明层，交由执行引擎完成构建与验证，最终交付可追溯的构建产物。
+  job_en: A platform engineer or CI/CD architect, when a team needs one description for multi-language,
+    multi-constraint build pipelines, opens the spec to decompose the 'software factory' into composable
+    declarative layers, letting an execution engine build and verify and deliver traceable artifacts.
+  pain: 公开材料只给出规范定位，未提供用户抱怨；从工作流结构推断，多语言、多约束流水线通常靠各团队手写 YAML 与脚本拼装，规格与约束分散、难以复用和追溯，规范缺失时每次新增语言或约束都要重复改造流水线。
+  pain_en: Public materials give only the spec's positioning, not user complaints; inferred from workflow
+    structure, multi-language, multi-constraint pipelines are usually hand-assembled from per-team YAML
+    and scripts, so specs and constraints scatter and are hard to reuse or trace, and each new language
+    or constraint forces rework.
+  current_alternative: 公开材料未说明用户当前做法；结构上可推断的旧替代是各团队自建 CI 配置（如 公开代码仓库 Actions、Jenkins 流水线脚本）加内部平台模板，规范本身不替代执行引擎。
+  current_alternative_en: Public materials do not state current practice; the structurally inferred alternative
+    is per-team CI configuration (e.g. public code repository Actions, Jenkins pipeline scripts) plus
+    internal platform templates, with the spec not replacing the execution engine.
+  usage_reason: 推断：相较各团队各自维护流水线脚本，该规范把产出物规格与约束抽成可组合的声明层，使平台工程师在新增语言或约束时只需改声明而非重写流水线，并让构建产物可追溯；具体执行引擎与部署方式仍待核验，因此该理由为结构推断而非用户反馈。
+  usage_reason_en: 'Inference: versus each team maintaining its own pipeline scripts, the spec extracts
+    artifact specs and constraints into composable declarative layers, so platform engineers change declarations
+    rather than rewrite pipelines when adding a language or constraint, and artifacts stay traceable;
+    the execution engine and deployment remain unverified, so this is structural inference, not user feedback.'

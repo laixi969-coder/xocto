@@ -1360,3 +1360,41 @@
   usage_reason_en: Public materials provide no user feedback or cases; inferred only from the textbook-plus-experiments
     format, learners might choose it when seeking a systematic introduction to AI agent engineering, but
     public evidence of adoption motivation is absent.
+- id: req-full-ai-agent-book-2026-12-20
+  project_slug: ai-agent-book
+  level: full
+  reviewed_at: '2026-12-20T01:20:06Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图用开源教材加实验帮助开发者学习 AI Agent 设计与落地，但公开材料只有一句简介，未说明学习者痛点、不采用代价与当前替代方式，无法形成结构判断。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 查找 ai-agent-book 上游仓库 bojieli/ai-agent-book 的 README、目录与 issue，确认教材覆盖范围、实验可运行性及读者反馈。
+  market: ''
+  job: 想学习 AI Agent 设计与工程实践的开发者，在自学或团队培训时阅读开源教材并跟着做实验，以掌握如何设计和落地 AI 助手。
+  job_en: Developers who want to learn AI agent design and engineering read an open textbook and follow
+    its experiments during self-study or team training, to learn how to design and ship AI assistants.
+  pain: 公开材料只有一句教材简介，未说明学习者当前遇到的具体困难、不采用该教材的代价或发生频率；只能推断自学 AI Agent 工程缺乏系统材料，但痛点强度无公开证据。
+  pain_en: Public materials contain only a one-line description of the textbook and do not show the specific
+    difficulty learners face, the cost of not using it, or how often it occurs; one can only infer that
+    self-study of AI agent engineering lacks systematic material, with no public evidence of pain intensity.
+  current_alternative: 公开材料未说明学习者目前如何完成这项工作，也未说明该教材实际替代了什么。
+  current_alternative_en: Public materials do not show how learners currently complete this job or what
+    the textbook actually replaces.
+  usage_reason: 公开材料未给出用户选择它的理由；仓库收藏与复刻只说明社区注意到它，不能解释学习者为何会持续使用。
+  usage_reason_en: Public materials give no reason users choose it; repository stars and forks show only
+    community attention and do not explain why learners would keep using it.

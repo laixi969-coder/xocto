@@ -315,3 +315,55 @@
     Vol. 1–2 (178p) and English Vol. 2 (71p, 20 boundary exercises) with open Typst source and interactive
     labs, so teachers can retheme and adapt scripts for class and students can run labs while reading,
     cutting the steps of sourcing material and building labs (inference).
+- id: req-full-ai-xue-2026-12-20
+  project_slug: ai-xue
+  level: full
+  reviewed_at: '2026-12-20T01:20:20Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决高中 AI 通识课缺少与课标对齐、含可动手实验的结构化教材这一需求；教师需自拼讲义、学生缺连贯路径，不采用则备课与自学成本高。公开材料给出 178 页中文上下册、71 页英文第二册与
+      20 个边界练习及可改 Typst 源码，交付形态确定；此为工作流结构推理，尚无用户痛点直接证据。
+    evidence_ids:
+    - ev-518e7845dd92b22f
+    - ev-e34d8c4fd88aeeb8
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏从 931 增至 963，说明社区持续关注，但收藏与关注不能证明高中师生已将其纳入备课或自学流程；公开材料缺少课堂使用、教师采用或学生反馈，强场景是否成立仍缺一环。
+    evidence_ids:
+    - ev-518e7845dd92b22f
+    - ev-e34d8c4fd88aeeb8
+  - gate: model
+    status: insufficient
+    reason: 教材以 CC BY-NC-SA 4.0 免费发布、源码 MIT，公开材料未见定价、采购或付费路径；钱可能来自学校/教育机构采购改编版或作者侧资助，这是判断而非已验证事实，存在仅靠关注度而无付费路径的风险。
+    evidence_ids:
+    - ev-518e7845dd92b22f
+  - gate: truth
+    status: supported
+    reason: 公开页面给出可下载的上下册 PDF 与 Typst 源码，教材内容与实验结构可核对，交付形态确定；但课堂实际使用效果、实验可复现性与安全边界尚无公开证据，确定性交付仅停留在内容层面。
+    evidence_ids:
+    - ev-518e7845dd92b22f
+    - ev-e34d8c4fd88aeeb8
+  next_validation: 追踪 AI-Xue 仓库的 issue/discussion 与官网更新，查找教师或学校公开报告的使用、改编或课堂部署记录，以核验强场景与付费路径。
+  market: ''
+  job: 高中教师备 AI 通识课时，需要把 LLM 数学基础讲成可动手实验的课堂材料；高中生自学时，需要一套与课标对齐、能边读边做的结构化教材。
+  job_en: High-school teachers preparing AI literacy lessons need classroom-ready material that turns
+    LLM math foundations into hands-on labs; self-studying students need a structured, curriculum-aligned
+    textbook they can read and practice with.
+  pain: 公开材料显示 AI 通识课缺少与课标对齐、含可动手实验的结构化教材；教师需自行拼凑讲义与实验，学生面对零散资料难以形成连贯学习路径。这是从产品定位与教材结构作出的工作流推理，尚无用户抱怨或课堂反馈的直接证据。
+  pain_en: 'Public materials indicate a gap in curriculum-aligned, lab-based structured textbooks for
+    AI literacy: teachers must assemble handouts and labs themselves, and students face fragmented resources
+    without a coherent path. This is a workflow inference from the product''s positioning and structure,
+    not direct evidence of user complaints or classroom feedback.'
+  current_alternative: 公开材料未说明用户当前的具体替代方式；从任务结构推断，教师可能自行拼凑讲义、PPT 与在线实验，学生可能依赖零散网课、科普视频或通用 AI 教程。
+  current_alternative_en: Public materials do not specify current alternatives; inferred from the task
+    structure, teachers likely assemble handouts, slides and online labs themselves, while students rely
+    on scattered courses, explainer videos or generic AI tutorials.
+  usage_reason: 推断：相较自行拼凑讲义与实验，AI-Xue 以 178 页中文上下册、71 页英文第二册及 20 个边界练习提供现成结构化内容，Typst 源码可改，教师可直接改出校本讲义、学生可按册自学，减少从零组织内容与实验的负担；尚无用户反馈证实这一选择。
+  usage_reason_en: 'Inference: compared with assembling handouts and labs from scratch, AI-Xue offers
+    ready structured content (178-page Chinese Vols. 1–2, 71-page English Vol. 2, 20 bounds exercises)
+    with editable Typst source, letting teachers adapt it into school-specific handouts and students self-study
+    by volume, reducing the burden of organizing content and labs from zero; no user feedback yet confirms
+    this choice.'

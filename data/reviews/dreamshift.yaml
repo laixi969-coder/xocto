@@ -82,3 +82,48 @@
   usage_reason: 无法从公开证据说明用户为何会选择该产品：所有引用证据均为 Minecraft 模组说明，未出现代理、连接器、自托管或待确认事项等任何产品事实。
   usage_reason_en: 'No usage reason can be derived from public evidence: all cited evidence describes
     a Minecraft mod, with no facts about agents, connectors, self-hosting, or pending confirmations.'
+- id: req-full-dreamshift-2026-12-20
+  project_slug: dreamshift
+  level: full
+  reviewed_at: '2026-12-20T01:21:00Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开证据中的 Dreamshift 是 Minecraft 恐怖模组，只说明玩家进入 Dreamspace 的体验；摘要所称跨系统后台代理任务与痛点均无对应材料，无法确认需求与交付。
+    evidence_ids:
+    - ev-8755875286b0a3d9
+    - ev-6c00ef7727ab1b5d
+    - ev-6fa3b752a139ce1f
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 dreamshift 官方仓库或官网是否发布后台代理产品的部署文档、issue 讨论或客户案例，以确认摘要所述产品与 Minecraft 模组是否为同一项目。
+  market: ''
+  job: 候选摘要声称运营或行政人员处理跨系统重复任务时，让后台代理登录工具并执行多步操作，只交回待确认项；但公开证据中同名项目均为 Minecraft 恐怖模组，无法确认该任务对应真实产品。
+  job_en: The candidate summary claims operations or admin staff let a background agent log into tools
+    and run multi-step tasks across systems, returning only items needing confirmation; however, all public
+    evidence for the same-named project describes a Minecraft horror mod, so this job cannot be tied to
+    a real product.
+  pain: 公开材料只描述 Minecraft 玩家探索 Dreamspace 的体验，没有跨系统重复操作耗时、凭据托管顾虑或人工盯守代理的痛点证据；摘要中的痛点无法由现有证据支持。
+  pain_en: The public materials only describe Minecraft players exploring Dreamspaces; there is no evidence
+    of time-consuming cross-system work, credential-hosting concerns, or the burden of supervising agents.
+    The pain points in the summary are unsupported by the available evidence.
+  current_alternative: 公开证据显示用户当前替代方式是游玩 Minecraft 原版或其他恐怖模组；没有材料说明运营人员如何用人工复制粘贴或云端代理完成跨系统任务。
+  current_alternative_en: The public evidence shows the current alternative is playing vanilla Minecraft
+    or other horror mods; no material describes how operations staff use manual copy-paste or cloud agents
+    for cross-system tasks.
+  usage_reason: 无法从公开证据判断用户为何会选择该产品：现有页面只说明玩家会进入 Dreamspace 体验恐怖氛围，未提供任何后台代理、自托管或跨系统交付的使用理由。
+  usage_reason_en: 'There is no public evidence explaining why users would choose this product: the pages
+    only describe players entering Dreamspaces for a horror atmosphere, with no usage rationale for background
+    agents, self-hosting, or cross-system delivery.'

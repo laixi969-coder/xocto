@@ -83,21 +83,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-19</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-20</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Public materials do not show how users do this job today; common practice might be manual code audit, penetration testing services or general AI assistants, but none is evidenced.</dd></div>
+      <div><dt>What it replaces</dt><dd>Public materials do not describe existing alternatives; structurally these would be manual security audits, outsourced pentesting, static analysis tools, or a developer prompting a single AI to review code.</dd></div>
       <div><dt>Business model</dt><dd>Not disclosed. MIT open source, no hosted service, no pricing page, no mention of a commercial; edition anywhere in the README.</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>The design is right; the scale is suspicious. &#34;The adversary must test blind against the source&#34; is real and I cannot fault it. But a repo with 8 commits and 0 forks calling itself battle-tested deserves a discount. For a security tool, &#34;battle-tested&#34; only counts if someone else did the battling; s…</strong>
         <p>&#34;the tester must test blind&#34; transfers to any verification product — when the verifier does not know the answer, the verification is credible. If you are building quality or security acceptance for AI products, copy this known-writer/unknowing-executor split between two agents; it is far more credible than a single agent auditing itself.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: compared with manual audit or penetration testing, two AIs sparring could auto-generate attack perspectives and cut manual effort, so budget-constrained developers might try it before launch; but no public user feedback supports this motive.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: versus a single AI review or manual audit, the workflow splits source reading and blind attack between two AIs, cutting the step of hand-crafting attack cases and keeping the attacker free of implementation bias, so developers needing low-cost pre-release security review would try it; no user feedback yet confirms this motive.</dd></div>
       <div><dt>Evidence and risk</dt><dd>① Whether forks grow in three months — a security tool being forked means people actually run it;; stars can be bought, forks cannot; ② Whether anyone other than the author publicly uses its report formats (SARIF into the GitHub; Security Tab); ③ Run its workflow against a real project and check whe…</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>Developers wanting adversarial security testing before launch pit two AIs against their product: one reads the source, one plays a blindfolded hacker, to surface vulnerabilities.</p>
-      <p>Public materials contain only a one-line product description and do not show the specific pain, frequency or consequence of leaving security testing unsolved; one can only infer that manual security testing and penetration testing are costly.</p>
+      <p>When preparing a release, a developer needs a security and robustness review of their codebase: one AI reads the source while a second AI attacks it blind, producing a reproducible list of vulnerabilities and failing cases to prioritize fixes.</p>
+      <p>Public materials offer only the product description and 43 repository stars, with no user complaints or cases; by workflow inference, manual pentesting and code audit are costly and slow, and a single AI reviewer shares the implementation&#39;s blind spots, so the consequence of skipping is defects reaching production.</p>
       <strong>Worth dissecting</strong>
     </details>
 
@@ -105,7 +105,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>Pits two AIs against your product: one reads the source, the other attacks it blind, like a hacker.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with manual audit or penetration testing, two AIs sparring could auto-generate attack perspectives and cut manual effort, so budget-constrained developers might try it before launch; but no public user feedback supports this motive.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: versus a single AI review or manual audit, the workflow splits source reading and blind attack between two AIs, cutting the step of hand-crafting attack cases and keeping the attacker free of implementation bias, so developers needing low-cost pre-release security review would try it; no user feedback yet confirms this motive.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -299,7 +299,7 @@ in three months.</p></article></div>
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1222 in AI + Dev →
+        1235 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -391,7 +391,7 @@ in three months.</p></article></div>
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4134 cases · 178 business reads</span>
+    <span>4173 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-20</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

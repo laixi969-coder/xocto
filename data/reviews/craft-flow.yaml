@@ -175,3 +175,49 @@
   usage_reason_en: 'Inference: craft-flow puts generation and local layer and timeline editing in one
     workspace and uses Google Flow credits directly, removing export-import steps and key setup; creators
     who frequently produce multiple asset versions would therefore choose it.'
+- id: req-full-craft-flow-2026-12-20
+  project_slug: craft-flow
+  level: full
+  reviewed_at: '2026-12-20T01:20:46Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决生成素材与后期剪辑分离、素材反复搬运的问题，并让创作者在本地继续编辑图层和时间线；这是基于产品说明的工作流结构推理，导出与审核流程仍待核验。
+    evidence_ids:
+    - ev-6a6799e2317d72c2
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有项目说明和仓库关注度，没有用户评价、客户案例或持续使用证据，无法判断创作者是否已形成稳定采用。
+    evidence_ids:
+    - ev-6a6799e2317d72c2
+    - ev-ca223d7ee50b8c65
+  - gate: model
+    status: insufficient
+    reason: 材料未披露定价、付费路径或收入来源；使用 Google Flow 额度可能形成成本约束，但谁付费及如何收费尚未核验。
+    evidence_ids:
+    - ev-6a6799e2317d72c2
+  - gate: truth
+    status: insufficient
+    reason: 本地编辑和无需密钥的生成流程有明确承诺，但导出格式、素材版权、额度消耗和人工审核边界未在材料中说明。
+    evidence_ids:
+    - ev-6a6799e2317d72c2
+  next_validation: 收集 craft-flow 官方文档或演示中的导出格式、Google Flow 额度消耗规则及人工审核边界。
+  market: ''
+  job: 内容创作者或营销团队在制作短视频、广告素材时，把生成的图片、视频、字幕和音乐放进同一工作区，在本地完成图层与时间线编辑，交付可发布或可审核的成片。
+  job_en: Content creators or marketing teams producing short videos and ad assets place generated images,
+    video, captions and music in one workspace, edit layers and timelines locally, and deliver publishable
+    or reviewable cuts.
+  pain: 公开说明显示生成与后期编辑分处不同工具，素材需反复下载、导入和整理；调用生成额度还要配置 API 密钥或浏览器扩展，增加上手负担。这是从产品说明与工作流结构推出的痛点，尚无用户抱怨或案例佐证。
+  pain_en: The public description shows generation and post-production living in separate tools, forcing
+    repeated downloading, importing and organizing; using generation credits also requires API keys or
+    browser extensions. This pain is inferred from the product description and workflow structure, not
+    from user complaints or cases.
+  current_alternative: 创作者通常在图像或视频生成工具中产出素材，再下载到剪辑软件处理图层、字幕和时间线；部分流程依赖 API 密钥或浏览器扩展。
+  current_alternative_en: Creators typically generate assets in image or video tools, download them into
+    editing software for layers, captions and timelines, and sometimes rely on API keys or browser extensions.
+  usage_reason: 推断：craft-flow 把生成与本地图层、时间线编辑放在同一工作区，并直接使用 Google Flow 额度，省去素材导出再导入和配置密钥的步骤；需要频繁产出多版本素材的创作者会因此选择它。
+  usage_reason_en: 'Inference: craft-flow puts generation and local layer and timeline editing in one
+    workspace and uses Google Flow credits directly, removing export-import steps and key setup; creators
+    who frequently produce multiple asset versions would therefore choose it.'

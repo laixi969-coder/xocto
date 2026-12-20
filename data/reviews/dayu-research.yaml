@@ -175,3 +175,51 @@
     records so AI produces traceable drafts on structured materials, cutting manual transfer and later
     source-by-source tracing; researchers who repeatedly organize multi-company materials would therefore
     choose it.'
+- id: req-full-dayu-research-2026-12-20
+  project_slug: dayu-research
+  level: full
+  reviewed_at: '2026-12-20T01:20:49Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决投研资料分散、手工整理耗时以及 AI 结论难追溯的问题，数据契约与 Python 工具指向可复核的研究底稿；此为工作流结构推理，仓库描述未给出用户抱怨或案例。
+    evidence_ids:
+    - ev-3fcaa847a574f013
+    - ev-8758531311c9a645
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 62 增至 83 只说明开发者关注度上升，材料没有投研人员评价、客户案例或持续使用证据，无法确认工作流共识。
+    evidence_ids:
+    - ev-3fcaa847a574f013
+    - ev-8758531311c9a645
+  - gate: model
+    status: insufficient
+    reason: 材料未说明定价、付费方或商业交付方式；开源仓库本身不能证明券商、基金或独立研究者会付费，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-3fcaa847a574f013
+  - gate: truth
+    status: insufficient
+    reason: 数据契约的具体字段、数据来源、AI 分析动作和人工复核边界未在材料中展开，交付确定性仍缺公开文档支撑。
+    evidence_ids:
+    - ev-3fcaa847a574f013
+  next_validation: 收集 dayu-research 仓库 README 与文档中的示例数据契约、输入数据来源和人工复核流程说明。
+  market: ''
+  job: 投资研究人员在整理某家公司的财报、公告与市场数据时，用 Python 工具和数据契约把材料结构化，再让 AI 辅助生成带来源记录、可供同事复核的研究底稿。
+  job_en: Investment researchers organizing a company's financials, filings and market data use Python
+    tools and data contracts to structure the material, then let AI assist in producing a source-linked
+    research draft that colleagues can review.
+  pain: 投研材料分散在公告、财报和市场数据中，手工搬运与核对耗时；直接让 AI 总结又难以追溯来源和计算过程，复核成本高。公开材料只给出仓库定位，未提供用户抱怨或案例，痛点为工作流结构推理。
+  pain_en: Research material is scattered across filings, financial statements and market data, so manual
+    transfer and checking is slow; letting AI summarize directly makes sources and calculations hard to
+    trace and expensive to review. Public material gives only the repository positioning, with no user
+    complaints or cases, so the pain is a workflow-structure inference.
+  current_alternative: 研究人员通常用电子表格、自写脚本和文档手工整理数据，再在聊天工具里让 AI 总结，来源与计算过程另行核对。
+  current_alternative_en: Researchers typically organize data manually with spreadsheets, self-written
+    scripts and documents, then ask AI in chat tools to summarize, checking sources and calculations separately.
+  usage_reason: 推断：相较手工表格加聊天式 AI，dayu-research 用数据契约约束输入字段与来源记录，使 AI 在结构化材料上产出可追溯底稿，减少手工搬运和事后回溯来源的步骤；需要反复整理多家公司资料的投研人员会因此选择它。
+  usage_reason_en: 'Inference: compared with manual spreadsheets plus chat-based AI, dayu-research uses
+    data contracts to constrain input fields and source records so AI produces traceable drafts on structured
+    material, cutting manual transfer and later source tracing; researchers who repeatedly organize multi-company
+    material would therefore choose it.'

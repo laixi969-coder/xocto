@@ -40,3 +40,48 @@
   usage_reason_en: 'Inference: if the 50% token reduction holds on real repositories, teams can review
     more merge requests on the same budget and skip fewer reviews to control cost, so cost-sensitive engineering
     teams would try it first.'
+- id: req-full-qodo-reviews-code-15x-as-fast-with-50-fewer-tokens-2-2026-12-20
+  project_slug: qodo-reviews-code-15x-as-fast-with-50-fewer-tokens-2
+  level: full
+  reviewed_at: '2026-12-20T01:22:36Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决合并请求进入主干前的代码审查需求，痛点是人工审查慢、依赖资深工程师，模型审查按 token 计费；旧做法是同事人工审查或通用助手逐段提问。此为工作流结构推理，材料未含用户抱怨。
+    evidence_ids:
+    - ev-b89ea159bcb9b261
+    - ev-526246cc75626104
+  - gate: consensus
+    status: insufficient
+    reason: 材料只有速度与 token 数字，没有客户案例或用户反馈说明团队是否已把它放进审查流程；登录页的 14 天试用只说明可注册，不构成采用证据。
+    evidence_ids:
+    - ev-b89ea159bcb9b261
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与买方，按席位还是按审查量收费不明；登录页显示免费试用且无需信用卡，付费路径只能推断为工程团队订阅，属判断而非已验证事实。
+    evidence_ids:
+    - ev-b89ea159bcb9b261
+  - gate: truth
+    status: insufficient
+    reason: 未说明测试集、对比基线与误报率，审查意见是否可直接采纳无法核对；材料也未交代安全与人工复核边界。
+    evidence_ids:
+    - ev-b89ea159bcb9b261
+    - ev-526246cc75626104
+  next_validation: Qodo 官方定价页或客户案例，说明按什么计价以及审查意见的采纳情况。
+  market: ''
+  job: 开发团队在合并请求进入主干前，需要有人逐行检查代码变更并给出可逐条处理的修改意见，Qodo 承担这一步审查。
+  job_en: Before merge requests reach the main branch, development teams need someone to inspect code
+    changes line by line and give itemized revision feedback; Qodo takes on this review step.
+  pain: 公开材料只给出速度与 token 用量变化，未直接陈述用户抱怨；按工作流推理，人工审查依赖资深工程师、等待时间长，通用模型审查按 token 计费，改动大时成本与等待同时上升。
+  pain_en: Public material only reports speed and token changes, not user complaints; by workflow inference,
+    manual review depends on senior engineers and is slow, while model-based review is billed by token,
+    so large changes raise both cost and waiting time.
+  current_alternative: 由同事人工审查合并请求，或使用通用代码助手逐段提问。
+  current_alternative_en: Colleagues manually reviewing merge requests, or using a general code assistant
+    to ask about code section by section.
+  usage_reason: 推断：若 50% 的 token 降幅在真实仓库上成立，团队可在同样预算下审查更多合并请求，减少为控制成本而跳过审查的情况，因此成本敏感的工程团队会优先试用。
+  usage_reason_en: 'Inference: if the 50% token reduction holds on real repositories, teams can review
+    more merge requests on the same budget and skip fewer reviews to control cost, so cost-sensitive engineering
+    teams would try it first.'

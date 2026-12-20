@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-19</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-20</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>开发者常用固定坐标脚本、RPA 工具、人工操作，或自行拼装视觉模型加控制循环的代码来驱动桌面与机械臂。</dd></div>
+      <div><dt>替代了什么</dt><dd>开发者通常用固定坐标脚本、RPA 工具、基于 DOM 的浏览器自动化，或直接人工操作；机械臂场景则多用专用示教或视觉抓取管线，均需为每个界面或物体单独配置规则。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是视觉模型把“看屏幕再操作”的代理能力压缩到极小代码量；切入可面向需要重复操作桌面软件的运营、测试或机器人集成团队，按可复现任务或部署支持收费，但需先证明稳定交付。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：它用两个现成视觉模型加一个小循环直接读画面决定动作，省去为每个界面写固定规则或自行搭建模型调用与动作执行链路的一步；需要快速验证桌面或机械臂自动化的开发者会先试用它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集 NanoSkydive 仓库的 issue、discussion 与演示或可复现实测记录，核验桌面与机械臂任务的成功率、失败恢复和人工接管方式。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较固定规则脚本，它用两个现成视觉模型直接读取画面并决定下一步动作，省去为每个界面或物体编写坐标与规则的一步，且约900行、无需训练即可接入，因此需要快速验证桌面或机械臂自动化的开发者会先试用它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集 NanoSkydive 仓库的 issue、discussion、演示视频或可复现实测，核验桌面与机械臂任务的成功率、失败恢复和人工接管方式。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>开发者在需要让程序操作桌面软件、网页或机械臂时，输入屏幕截图或摄像头画面，由视觉模型决定并执行点击、输入或机械臂动作，以完成重复性操作任务。</p>
-      <p>这类操作通常靠固定坐标脚本、RPA 规则或人工完成，界面一改或场景稍有变化规则就失效，需要重写或人工接管；机械臂场景还要额外处理视觉判断。</p>
+      <p>开发者在需要让程序自动操作桌面软件、网页或机械臂时，输入屏幕截图或摄像头画面，由视觉模型决定并执行点击、输入或机械臂移动，完成原本需人工逐步操作的流程。</p>
+      <p>公开材料只说明产品形态，未直接记录用户抱怨；结构推理上，这类操作若靠固定坐标脚本或 RPA 规则，界面改版、弹窗或视觉判断变化就会让规则失效，需人工重写或接管，而纯人工执行则无法规模化。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决桌面、网页和机械臂重复操作依赖人工或脆弱固定规则的问题，输入画面、模型决策、执行动作的闭环可还原；这是工作流结构推理，尚无用户反馈佐证痛点强度。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：它用两个现成视觉模型加一个小循环直接读画面决定动作，省去为每个界面写固定规则或自行搭建模型调用与动作执行链路的一步；需要快速验证桌面或机械臂自动化的开发者会先试用它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集 NanoSkydive 仓库的 issue、discussion 与演示或可复现实测记录，核验桌面与机械臂任务的成功率、失败恢复和人工接管方式。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决桌面、网页与机械臂重复操作需人工或脆弱脚本的问题：输入画面、模型决策、执行动作的闭环可还原，界面变化时固定规则失效的痛点刚性，交付形态明确；此为工作流结构推理，非用户口述。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较固定规则脚本，它用两个现成视觉模型直接读取画面并决定下一步动作，省去为每个界面或物体编写坐标与规则的一步，且约900行、无需训练即可接入，因此需要快速验证桌面或机械臂自动化的开发者会先试用它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集 NanoSkydive 仓库的 issue、discussion、演示视频或可复现实测，核验桌面与机械臂任务的成功率、失败恢复和人工接管方式。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,31 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决桌面、网页和机械臂重复操作依赖人工或脆弱固定规则的问题，输入画面、模型决策、执行动作的闭环可还原；这是工作流结构推理，尚无用户反馈佐证痛点强度。</p>
+          <p>它解决桌面、网页与机械臂重复操作需人工或脆弱脚本的问题：输入画面、模型决策、执行动作的闭环可还原，界面变化时固定规则失效的痛点刚性，交付形态明确；此为工作流结构推理，非用户口述。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库星标从108增至149，说明开发者关注度上升，但无 issue、讨论、客户案例或持续使用证据，无法判断是否进入真实工作流。</p>
+          <p>仓库星标从108升至156，说明开发者关注度上升，但无issue、用户反馈、客户案例或持续使用证据，无法判断是否形成稳定采用。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/TianyuCodings/NanoSkydive" target="_blank" rel="noopener">NanoSkydive · 2026-12-16 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源项目未披露定价或付费路径；可能通过部署支持、集成服务或托管版收费，这是判断而非已验证事实，买方与收入来源均未公开。</p>
+          <p>开源项目未披露定价或付费路径；可能通过部署支持、集成服务或企业定制收费，但这是判断而非已验证事实，也无采购记录。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>材料未给出任务成功率、失败恢复机制或人工接管边界，约900行无训练的实现能否确定性交付桌面与机械臂动作仍缺公开验证。</p>
+          <p>材料未给出任务成功率、失败恢复机制或人工接管边界，约900行与无需训练只是形态描述，确定性交付尚未被公开结果核验。</p>
         </article>
       </div>
     </details>
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-19。未发现仅限该覆盖范围。 · 2026-12-19</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-20。未发现仅限该覆盖范围。 · 2026-12-20</p>
       </div>
     </div>
   </section>
@@ -226,7 +229,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1222 个 →
+        AI + 开发 共 1235 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +321,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4134 个案例 · 178 份生意判断</span>
+    <span>4173 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-20</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

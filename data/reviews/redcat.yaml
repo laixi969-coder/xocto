@@ -250,3 +250,44 @@
   usage_reason: 无法说明用户为何选择它：缺少用户反馈、案例或可观察行为，产品能力描述本身不构成选择理由。
   usage_reason_en: 'No reason for adoption can be stated: user feedback, cases, and observable behavior
     are absent, and product capability descriptions alone are not a reason to choose it.'
+- id: req-full-redcat-2026-12-20
+  project_slug: redcat
+  level: full
+  reviewed_at: '2026-12-20T01:22:43Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 候选摘要描述了代理安全测试任务，但公开证据全部指向同名无人机、车轮安全产品或遥控车，未覆盖该 AI 红队插件，无法确认其用户痛点、旧替代与交付闭环。
+    evidence_ids:
+    - ev-574b0a04143d3f14
+    - ev-eb5c0745e55dbb9c
+    - ev-6ee44d5e98fed770
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该 AI 红队插件自身的公开仓库、文档或发布页，确认其产品说明、issue/discussion 中的使用场景与旧流程替代证据。
+  market: ''
+  job: AI 安全测试工程师或红队分析师在代理部署前或监管审计前，针对代理决策链执行定向攻击向量，并整理可归档的漏洞报告。
+  job_en: AI security test engineers or red team analysts run targeted attack vectors against an agent's
+    decision chain before deployment or regulatory audit, and produce an archivable vulnerability report.
+  pain: 公开材料未提供用户痛点证据；候选摘要仅描述产品功能，未说明手工猜测注入点、逐条记录响应造成何种具体代价、频率或后果。
+  pain_en: Public materials provide no user-pain evidence; the candidate summary only describes product
+    features and does not show the cost, frequency, or consequence of manually guessing injection points
+    and recording responses.
+  current_alternative: 公开材料未说明用户当前如何完成代理安全测试，也未记录任何既有替代流程或 workaround。
+  current_alternative_en: Public materials do not describe how users currently perform agent security
+    testing or record any existing alternative workflow or workaround.
+  usage_reason: 无法从公开证据判断用户为何选择它；现有证据均指向同名但无关的无人机、车轮安全产品和遥控车，未覆盖该 AI 红队插件。
+  usage_reason_en: Public evidence does not explain why users would choose it; all available evidence
+    points to unrelated same-name drone, wheel-safety, and RC-car products, not this AI red-team plugin.

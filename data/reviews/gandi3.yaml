@@ -143,3 +143,52 @@
     a debugger, so teachers need not hunt for separate tools or hand-write code per effect and students
     can go from assembly to debugging in one interface; coding-class teachers and block learners would
     choose it when they need to ship a complete 2D game.'
+- id: req-full-gandi3-2026-12-20
+  project_slug: gandi3
+  level: full
+  reviewed_at: '2026-12-20T01:21:20Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决编程课教师和积木学习者做完整 2D 游戏时积木层能力不足、需在多个工具间搬运素材与脚本的痛点，交付是可运行可调试的游戏项目；这是基于产品说明的工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-51f08aabcafa8637
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有仓库约 40 至 53 星，未见教师、学校或课程方的采用与评价，无法判断教学场景共识是否形成；星数只反映关注度，不能证明持续使用。
+    evidence_ids:
+    - ev-51f08aabcafa8637
+    - ev-8ad3297c47d047e4
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价、授权或付费路径；可能的买方是学校、培训机构或课程包采购，这是判断而非已验证事实，公开材料中也没有收入或采购记录。
+    evidence_ids:
+    - ev-51f08aabcafa8637
+  - gate: truth
+    status: insufficient
+    reason: 命令行接口供 AI 编码代理调用是新增点，但未见导出发布流程、调试器实测或教学场景下的交付结果证据，承诺能否确定性交付仍缺公开核验。
+    evidence_ids:
+    - ev-51f08aabcafa8637
+  next_validation: 收集 gandi3 官方文档或仓库 README 中关于游戏导出与发布流程、调试器实测以及面向教学场景的示例或使用反馈的公开材料。
+  market: ''
+  job: 编程课教师或积木编程学习者在课堂上要把一个 2D 小游戏从想法做成能运行、能调试的作品，处理的是积木脚本、场景素材和动画逻辑，最终要拿到可演示、可导出的游戏。
+  job_en: Coding-class teachers or block-programming learners need to turn a 2D mini-game idea into a
+    runnable, debuggable work in class, handling block scripts, scene assets and animation logic to end
+    up with a demoable, exportable game.
+  pain: Scratch 适合入门，但做带物理、光照、瓦片地图和动画状态机的完整 2D 游戏时，积木层缺少这些能力，教师往往要在多个工具间搬运素材和脚本，学生作品停在演示级别。
+  pain_en: Scratch suits beginners, but building a full 2D game with physics, lighting, tilemaps and animation
+    state machines exceeds what its block layer offers; teachers often shuttle assets and scripts between
+    tools and student work stalls at demo level.
+  current_alternative: 用 Scratch 做简单项目，或改用 Godot、Unity 等专业引擎并配合文本编程教学；前者能力不足，后者对初学者门槛高。
+  current_alternative_en: Simple projects in Scratch, or switching to professional engines such as Godot
+    or Unity with text-based programming instruction; the former lacks capability, the latter is steep
+    for beginners.
+  usage_reason: 推断：相较在 Scratch 与专业引擎之间切换，gandi3 把物理、光照、瓦片地图和动画状态机直接放进积木编辑器并配调试器，教师不必为每个效果另找工具或手写代码，学生能在同一界面里完成从搭建到调试的闭环，因此编程课教师和积木学习者会在需要产出完整
+    2D 游戏时选择它。
+  usage_reason_en: 'Inference: compared with switching between Scratch and professional engines, gandi3
+    puts physics, lighting, tilemaps and animation state machines directly inside the block editor with
+    a debugger, so teachers need not hunt for separate tools or hand-write code per effect and students
+    can go from assembly to debugging in one interface; coding-class teachers and block learners would
+    choose it when they need to ship a complete 2D game.'

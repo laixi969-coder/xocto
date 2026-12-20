@@ -40,3 +40,43 @@
   usage_reason_en: 'Inference: it merges asset selection and layout into one generation step, removing
     manual collage work, so independent creators and small merchants needing quick retro material would
     try it.'
+- id: req-full-postermaker2000-2026-12-20
+  project_slug: postermaker2000
+  level: full
+  reviewed_at: '2026-12-20T01:22:37Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它解决的是生成2005年风格剪贴画文字海报的需求，但公开材料只有一句产品说明，没有用户痛点、旧流程耗时或不采用后果的证据；复古风格更像可选审美，缺少刚性，属于自嗨式风格工具。
+    evidence_ids:
+    - ev-882c4adff384e9bd
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 postermaker2000 官网的示例海报输出与定价页，核验其交付格式、收费方式及是否有用户评价或使用案例。
+  market: ''
+  job: 独立设计师或小商家在需要复古风格宣传物料时，输入文字并选择剪贴画素材，生成一张2005年风格文字海报。
+  job_en: When independent designers or small merchants need retro promotional material, they enter text
+    and pick clip-art assets to generate a 2005-style word poster.
+  pain: 公开材料只说明产品能生成2005年风格剪贴画文字海报，未提供任何用户抱怨、旧流程耗时或返工的证据；复古风格本身更像审美偏好而非刚性痛点。
+  pain_en: Public material only states the product generates 2005-style clip-art word posters; there is
+    no user complaint, slow-workflow or rework evidence, and retro styling reads as an aesthetic preference
+    rather than a rigid pain.
+  current_alternative: 用 Photoshop、Canva 或现成模板手动拼贴剪贴画并排版，或直接使用免费复古字体与剪贴画素材库。
+  current_alternative_en: Manually assembling clip art and typography in Photoshop or Canva, applying
+    ready-made templates, or using free retro fonts and clip-art libraries.
+  usage_reason: 推断：它把选素材与排版合并为一次生成动作，省去手动拼贴步骤，因此需要快速产出复古宣传物料的独立创作者和小商家可能尝试；但公开材料未显示用户实际选择或持续使用。
+  usage_reason_en: 'Inference: it merges asset selection and layout into one generation step, removing
+    manual collage work, so independent creators and small merchants needing quick retro material might
+    try it; public material shows no actual user choice or continued use.'

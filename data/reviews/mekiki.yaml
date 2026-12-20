@@ -266,3 +266,53 @@
     MCP server and CLI automatically queries the registry and compares source hashes and release records
     before the pull, moving verification ahead of dependency introduction and cutting manual lookup steps;
     no public user feedback yet confirms this choice.'
+- id: req-full-mekiki-2026-12-20
+  project_slug: mekiki
+  level: full
+  reviewed_at: '2026-12-20T01:21:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 agent 工作流引入 OSS 依赖前确认包名未被仿冒的需求，痛点是恶意包进入构建环境；公开仓库说明其以 MCP/CLI 接收包名、检索注册表并比对源码哈希与发布记录，交付闭环可确定，属工作流结构推理，尚无用户痛点材料。
+    evidence_ids:
+    - ev-fd36993ed92e8eae
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库显示 141 至 147 个收藏，说明开发者社区持续关注，但收藏只反映关注度，缺少 issue、讨论或客户案例证明目标用户已在工作流中持续使用。
+    evidence_ids:
+    - ev-fd36993ed92e8eae
+    - ev-fef39e8dab5d993c
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或采购路径；作为开源 MCP/CLI 工具，钱可能来自企业安全采购、托管服务或赞助，这是判断而非已验证事实，缺少付费证据。
+    evidence_ids:
+    - ev-fd36993ed92e8eae
+  - gate: truth
+    status: insufficient
+    reason: 公开仓库仅说明只读检索与哈希比对能力，缺少可复现的核验准确率、误报漏报数据及人工复核边界说明，交付能否稳定发生尚未核验。
+    evidence_ids:
+    - ev-fd36993ed92e8eae
+  next_validation: 追踪 mekiki 仓库的 issue 与 discussion，确认是否有用户报告实际部署场景、替代的旧流程及核验结果。
+  market: ''
+  job: AI 工程师或全栈开发者在 agent 工作流中准备引入一个 OSS 依赖时，处理 agent 给出的包名与版本信息，在拉取安装前完成包名真实性核验与源码比对，以决定是否采用该依赖。
+  job_en: An AI engineer or full-stack developer about to add an OSS dependency inside an agent workflow
+    handles the package name and version proposed by the agent, verifying name authenticity and source
+    provenance before pulling it, to decide whether to adopt the dependency.
+  pain: agent 生成的包名可能不存在或被仿冒（slopsquatting），一旦直接拉取安装，恶意包会进入构建与运行环境；公开材料只给出产品定位，未提供用户抱怨或事故案例，因此痛点强度属于工作流结构推理。
+  pain_en: Agent-generated package names may be nonexistent or typosquatted (slopsquatting); pulling them
+    directly lets a malicious package into the build and runtime. Public materials only state the product
+    positioning and give no user complaints or incident cases, so pain intensity is a workflow-structure
+    inference.
+  current_alternative: 公开材料未说明用户现有做法；按工作流推断，常见替代是人工到注册表页面核对包名与发布者、依赖 lockfile 与哈希校验，或直接信任 agent 输出后安装。
+  current_alternative_en: Public materials do not describe current user practice; by workflow inference,
+    common alternatives are manually checking the registry page for name and publisher, relying on lockfiles
+    and hash checks, or simply trusting the agent output and installing.
+  usage_reason: 推断：相较人工逐个打开注册表页面核对，mekiki 以 MCP 服务器和 CLI 接收待验证包名，自动检索注册表并比对源码哈希与发布记录，输出核验报告，把“逐个手工查证”压缩为一次调用，因此会在
+    agent 自动引入依赖、人工来不及逐个核对的场景下被选择。
+  usage_reason_en: 'Inference: compared with manually opening registry pages one by one, mekiki takes
+    the package name via an MCP server or CLI, queries the registry, compares source hashes and release
+    records, and returns a verification report, collapsing per-package manual checking into one call;
+    it would therefore be chosen when agents add dependencies automatically and manual checking cannot
+    keep up.'

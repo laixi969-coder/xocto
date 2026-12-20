@@ -330,3 +330,52 @@
     connects Gemini Web as a local subagent via official MCP, applies sandboxed patches in the workspace
     with rollback, reducing manual code transfer and main-agent quota use; when Gemini UI changes, it
     exits with code 13 instead of sending unverified prompts, lowering misoperation risk.'
+- id: req-full-gemlatch-2026-12-20
+  project_slug: gemlatch
+  level: full
+  reviewed_at: '2026-12-20T01:21:27Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决主力编码代理额度紧张时把子任务卸载到 Gemini 网页端的需求，痛点是手工复制粘贴与补丁不可回滚；公开材料显示其通过官方 MCP 接入、沙箱补丁与回滚、默认密钥脱敏，交付路径可确定，属工作流结构推理。
+    evidence_ids:
+    - ev-f67edb6a390c924e
+    - ev-5cf1c863e3c5beb9
+    - ev-ce533b4b07a1ee42
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从 457 增至 475，说明社区有持续关注，但缺少 issue、讨论或用户反馈证明目标工程师已将其留在工作流中，关注度不能替代采用证据。
+    evidence_ids:
+    - ev-f67edb6a390c924e
+    - ev-ce533b4b07a1ee42
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或收入路径，开源仓库本身不构成商业模式证据；这是商业证据缺口，不反推需求不存在。
+    evidence_ids:
+    - ev-96ece31722d8bffe
+  - gate: truth
+    status: supported
+    reason: 发布记录显示 Task 模式切换后校验选中状态，无法确认时以退出码 13 拒绝发送，属 fail-closed 安全边界；默认密钥脱敏与沙箱补丁回滚也支持交付确定性，但缺少可复现实测。
+    evidence_ids:
+    - ev-96ece31722d8bffe
+    - ev-5cf1c863e3c5beb9
+  next_validation: 追踪 公开代码仓库 仓库的 issue 与 discussion，确认工程师在何种场景部署、替代了哪条旧流程，以及是否出现持续使用与付费意愿的公开记录。
+  market: ''
+  job: 使用 Claude Code、Cursor 等本地编码代理的工程师，在主力模型额度紧张或需要并行处理多个子任务时，把 Gemini 网页端接入为子代理，处理代码修改、补丁生成与回滚，完成多路并行编码任务。
+  job_en: Engineers using local coding agents such as Claude Code or Cursor, when main-model quota is
+    tight or multiple subtasks need to run in parallel, attach Gemini Web as a subagent to handle code
+    edits, patch generation and rollback for parallel coding work.
+  pain: 公开材料显示主力编码代理的 token 额度是稀缺资源，用户希望把子任务卸载到 Gemini 网页端免费额度上，同时避免手工在浏览器与本地仓库之间复制粘贴代码、担心补丁改坏文件无法回退。
+  pain_en: Public materials indicate main-agent token quota is scarce; users want to offload subtasks
+    to Gemini Web's free quota while avoiding manual copy-paste between browser and local repo and fearing
+    patches that cannot be rolled back.
+  current_alternative: 当前替代是手工在 Gemini 网页端与本地编辑器之间复制粘贴代码，或直接消耗主力代理额度，或自行编写脚本桥接浏览器与 MCP。
+  current_alternative_en: Current alternatives are manually copying code between Gemini Web and the local
+    editor, burning main-agent quota directly, or writing custom scripts to bridge the browser and MCP.
+  usage_reason: 推断：相较手工复制粘贴，gemlatch 通过官方 MCP 把 Gemini 网页端作为子代理接入本地代理，自动完成提示发送、补丁应用与回滚，并默认做密钥脱敏，减少手工搬运与改坏代码的风险，因此额度紧张且需要并行子任务的工程师会选用它。
+  usage_reason_en: 'Inference: versus manual copy-paste, gemlatch attaches Gemini Web as a subagent via
+    official MCP, automating prompt dispatch, patch application and rollback with default secret redaction,
+    reducing manual transfer and code-corruption risk, so quota-constrained engineers needing parallel
+    subtasks would choose it.'

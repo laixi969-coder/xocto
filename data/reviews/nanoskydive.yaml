@@ -221,3 +221,50 @@
     and decide actions directly, removing the step of writing fixed rules per interface or hand-building
     the model-call and action-execution chain; developers who want to quickly test desktop or robot-arm
     automation would try it first.'
+- id: req-full-nanoskydive-2026-12-20
+  project_slug: nanoskydive
+  level: full
+  reviewed_at: '2026-12-20T01:22:10Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决桌面、网页与机械臂重复操作需人工或脆弱脚本的问题：输入画面、模型决策、执行动作的闭环可还原，界面变化时固定规则失效的痛点刚性，交付形态明确；此为工作流结构推理，非用户口述。
+    evidence_ids:
+    - ev-6c9e80985f253247
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从108升至156，说明开发者关注度上升，但无issue、用户反馈、客户案例或持续使用证据，无法判断是否形成稳定采用。
+    evidence_ids:
+    - ev-6c9e80985f253247
+    - ev-704f8cb9bcd90c6a
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径；可能通过部署支持、集成服务或企业定制收费，但这是判断而非已验证事实，也无采购记录。
+    evidence_ids:
+    - ev-6c9e80985f253247
+  - gate: truth
+    status: insufficient
+    reason: 材料未给出任务成功率、失败恢复机制或人工接管边界，约900行与无需训练只是形态描述，确定性交付尚未被公开结果核验。
+    evidence_ids:
+    - ev-6c9e80985f253247
+  next_validation: 收集 NanoSkydive 仓库的 issue、discussion、演示视频或可复现实测，核验桌面与机械臂任务的成功率、失败恢复和人工接管方式。
+  market: ''
+  job: 开发者在需要让程序自动操作桌面软件、网页或机械臂时，输入屏幕截图或摄像头画面，由视觉模型决定并执行点击、输入或机械臂移动，完成原本需人工逐步操作的流程。
+  job_en: Developers who need a program to operate desktop software, web pages, or a robot arm feed in
+    screen or camera frames and have vision models decide and execute clicks, input, or arm movements,
+    completing a workflow that otherwise requires step-by-step manual operation.
+  pain: 公开材料只说明产品形态，未直接记录用户抱怨；结构推理上，这类操作若靠固定坐标脚本或 RPA 规则，界面改版、弹窗或视觉判断变化就会让规则失效，需人工重写或接管，而纯人工执行则无法规模化。
+  pain_en: The public material states only the product form, not user complaints; by structural inference,
+    fixed-coordinate scripts or RPA rules break when interfaces change, pop-ups appear, or visual judgment
+    is needed, forcing manual rewriting or takeover, while purely manual execution does not scale.
+  current_alternative: 开发者通常用固定坐标脚本、RPA 工具、基于 DOM 的浏览器自动化，或直接人工操作；机械臂场景则多用专用示教或视觉抓取管线，均需为每个界面或物体单独配置规则。
+  current_alternative_en: Developers typically use fixed-coordinate scripts, RPA tools, DOM-based browser
+    automation, or manual operation; robot-arm scenarios rely on dedicated teach-in or vision-grasping
+    pipelines, each requiring per-interface or per-object rule configuration.
+  usage_reason: 推断：相较固定规则脚本，它用两个现成视觉模型直接读取画面并决定下一步动作，省去为每个界面或物体编写坐标与规则的一步，且约900行、无需训练即可接入，因此需要快速验证桌面或机械臂自动化的开发者会先试用它。
+  usage_reason_en: 'Inference: compared with fixed-rule scripts, it uses two off-the-shelf vision models
+    to read frames and decide the next action directly, removing the step of writing coordinates and rules
+    per interface or object, and at ~900 lines with no training it is quick to wire in, so developers
+    testing desktop or robot-arm automation would try it first.'

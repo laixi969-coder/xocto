@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-18</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-20</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未说明用户现有做法；结构上可推断的替代是拍照搜题类 App（常给整题解答）、问老师或同学、翻看答案册，以及把纸面内容手动输入通用聊天机器人。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未说明用户当前做法；按常见流程推断，替代方式是拍照搜题或通用聊天机器人（得到整题解答）、翻看答案册与解析、问同学老师或家长，以及直接跳过该步。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>纸质学习场景未被屏幕端 AI 覆盖，是模型能力溢出到实体工作流的早期窗口。切入教育硬件（学习平板、电子纸）厂商，把看纸加语音提示做成 SDK 或预装应用，按学期订阅收费。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较拍照搜题给整题答案或手动输入聊天机器人，Studypal 通过摄像头读取纸面并接收语音，直接定位到所指步骤并只返回该步提示，省去把题目重新录入和从整题解答中自行筛出相关一步的负担；因此卡在中间步骤、希望保留自己推理过程的学生会在做纸质题时选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 Studypal 仓库的 README、issue 与 discussion，查找可复现的纸面步骤识别演示或用户反馈，确认提示是否稳定定位到所指步骤。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较拍照搜题直接给出整题答案，Studypal 通过摄像头读取纸面并接收语音，把输出限定为所指步骤的提示，省去学生重新打字描述题目和从整题解答中自行筛出相关一步的负担，因此卡在中间步骤、希望保留自己推理过程的学生会在做题现场选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 Studypal 仓库的 README、issue 与 discussion，查找可复现的纸面步骤识别演示或实测记录，以及学生使用反馈与定价信息。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>中学生或大学生在纸质作业、练习册或刷题卡上做到某一步卡住时，用手机对准纸面该步骤并口头说出疑问，需要在不离开纸面的情况下得到只针对这一步的下一步提示，而不是整题答案。</p>
-      <p>公开材料只给出产品说明，未提供用户抱怨或案例；从工作流结构推断，卡在中间步骤时，查整题答案会跳过思考过程，问老师或同学要等待且打断节奏，拍照搜题又常直接给出完整解答，学生需要的是保留自己思考的局部提示。</p>
+      <p>中学生或大学生在纸质作业、练习册或刷题卡上做到某一步卡住时，用手机对准该步骤并口头提问，要在不离开纸面的前提下拿到只针对这一步的下一步提示，继续自己把题做完。</p>
+      <p>公开材料只给出产品说明，未含用户抱怨；从任务结构推断，卡在中间步骤时，整题答案会跳过学生自己想通的那一步，而翻书、查解析或问人需要中断书写、重新描述题目，且常得到整题解答而非局部提示。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决学生做纸质题卡在某一步时缺少即时、局部提示的需求；痛点在于整题答案跳过思考、问人需等待。公开材料仅有产品说明，价值判断属工作流结构推理，尚无用户抱怨或案例佐证痛点强度。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较拍照搜题给整题答案或手动输入聊天机器人，Studypal 通过摄像头读取纸面并接收语音，直接定位到所指步骤并只返回该步提示，省去把题目重新录入和从整题解答中自行筛出相关一步的负担；因此卡在中间步骤、希望保留自己推理过程的学生会在做纸质题时选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 Studypal 仓库的 README、issue 与 discussion，查找可复现的纸面步骤识别演示或用户反馈，确认提示是否稳定定位到所指步骤。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决学生做纸质题卡在某一步时缺少局部提示的需求，痛点在于整题答案跳过思考、问人需中断书写并重述题目；产品以摄像头读纸面加语音提问、只返回该步提示来交付，属工作流结构推理，公开材料尚无用户痛点或采用证据。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较拍照搜题直接给出整题答案，Studypal 通过摄像头读取纸面并接收语音，把输出限定为所指步骤的提示，省去学生重新打字描述题目和从整题解答中自行筛出相关一步的负担，因此卡在中间步骤、希望保留自己推理过程的学生会在做题现场选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 Studypal 仓库的 README、issue 与 discussion，查找可复现的纸面步骤识别演示或实测记录，以及学生使用反馈与定价信息。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,34 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决学生做纸质题卡在某一步时缺少即时、局部提示的需求；痛点在于整题答案跳过思考、问人需等待。公开材料仅有产品说明，价值判断属工作流结构推理，尚无用户抱怨或案例佐证痛点强度。</p>
+          <p>它解决学生做纸质题卡在某一步时缺少局部提示的需求，痛点在于整题答案跳过思考、问人需中断书写并重述题目；产品以摄像头读纸面加语音提问、只返回该步提示来交付，属工作流结构推理，公开材料尚无用户痛点或采用证据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库收藏数从 48 增至 85，说明开发者社区有关注，但收藏属关注度而非目标学生采用；缺少学生使用反馈、issue 或案例证明其进入学习工作流。</p>
+          <p>仓库星标从48升至85后回落至81，说明开发者社区有持续关注，但星标属关注度而非目标学生采用；公开材料无学生使用反馈、留存或复购，无法判断共识卡在感知、场景还是利益环节。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/zjmdong/studypal" target="_blank" rel="noopener">Studypal · 2026-12-04 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料无定价页、付费主体或收入信息；可能由学生个人订阅或家长付费，但这是推断而非已验证事实，单位经济与付费路径均未核验。</p>
+          <p>公开材料无定价页、付费主体或采购记录；按产品形态推断可能由学生或家长直接付费，或学校、机构采购，但这是判断而非已验证事实，单位经济与可重复交付均未核验。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>产品承诺只给所指步骤的提示，但公开材料未提供识别准确率、多步推理表现或可复现实测，交付能否稳定发生及误答边界尚缺证据。</p>
+          <p>产品承诺只给所指步骤的提示而非整题答案，但公开材料未提供识别准确率、多步推理表现或可复现实测，交付能否稳定发生以及误判步骤时的安全与人工边界均未核验。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/zjmdong/studypal" target="_blank" rel="noopener">Studypal · 2026-12-04 ↗</a>
+          </div>
         </article>
       </div>
     </details>
@@ -157,7 +163,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-18。未发现仅限该覆盖范围。 · 2026-12-18</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-20。未发现仅限该覆盖范围。 · 2026-12-20</p>
       </div>
     </div>
   </section>
@@ -226,7 +232,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E7%94%9F%E6%B4%BB">
-        AI + 生活 共 371 个 →
+        AI + 生活 共 378 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +324,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4134 个案例 · 178 份生意判断</span>
+    <span>4173 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-20</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

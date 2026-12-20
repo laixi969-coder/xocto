@@ -131,3 +131,50 @@
     in spreadsheets, this tool runs batch factor screening, risk sizing and point-in-time backtests in
     one command, cutting re-entry and inconsistent methodology; script-oriented quant hobbyists would
     pick it for first-pass strategy screening.'
+- id: req-full-ai-trading-agent-2026-12-20
+  project_slug: ai-trading-agent
+  level: full
+  reviewed_at: '2026-12-20T01:20:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决从大量美股中按因子筛选、定仓位并回测的需求，旧做法是券商筛选器加表格手算，痛点具体；预测准确性本身未被验证。
+    evidence_ids:
+    - ev-0f301533d6b03356
+  - gate: consensus
+    status: insufficient
+    reason: 仅见仓库星数从约一百升至约二百九十四，属关注度而非采用证据；无用户评价、客户案例或持续使用记录，无法判断是否形成采用共识。
+    evidence_ids:
+    - ev-0f301533d6b03356
+    - ev-91746902529f6520
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径；可能的买方是个人投资者或小型投顾，属推断而非已验证事实。
+    evidence_ids:
+    - ev-0f301533d6b03356
+  - gate: truth
+    status: challenged
+    reason: 预测引擎与回测是否避免未来数据泄漏、结果是否可复现均无公开验证，金融预测类承诺的确定性存疑。
+    evidence_ids:
+    - ev-0f301533d6b03356
+  next_validation: 收集该仓库的 issue、讨论或文档中关于回测方法与预测结果的可复现实测记录。
+  market: ''
+  job: 个人投资者或小型投顾在筛选美股标的时，需要从两千五百余只股票中按因子条件批量筛出候选、按风险确定仓位，并用时点回测检验历史表现，最终得到可复核的候选清单与预测结果。
+  job_en: Individual investors or small advisors screening US stocks need to batch-filter 2,500+ tickers
+    by factor conditions, size positions by risk and check historical performance with point-in-time backtests,
+    ending with a reviewable candidate list and prediction output.
+  pain: 公开材料只说明工具具备批量因子筛选、风险仓位与时点回测能力，未提供用户抱怨或案例；从工作流结构推断，旧做法需在券商筛选器逐条件点选、再用表格手算仓位与回测，重复录入多、口径难统一，散户缺少可复现的风控流程。
+  pain_en: Public material only documents batch factor screening, risk sizing and point-in-time backtesting,
+    with no user complaints or cases; inferred from workflow structure, the old path means clicking filters
+    in a broker screener then hand-computing sizing and backtests in spreadsheets, causing repeated entry,
+    inconsistent methodology and no reproducible risk process for retail investors.
+  current_alternative: 券商自带筛选器、Excel 表格手算仓位与回测、付费选股软件，或人工盯盘。
+  current_alternative_en: Broker screeners, Excel spreadsheets for manual sizing and backtesting, paid
+    stock-picking software, or manual monitoring.
+  usage_reason: 推断：相较在券商筛选器里逐条件点选、再用表格手算仓位与回测，该工具用一条命令完成批量因子筛选、风险仓位与时点回测，减少重复录入和口径不一致；偏好脚本化、可复现流程的量化爱好者会在做策略初筛时选择它。
+  usage_reason_en: 'Inference: versus clicking filters in a broker screener and hand-computing sizing
+    and backtests in spreadsheets, this tool runs batch factor screening, risk sizing and point-in-time
+    backtests in one command, cutting re-entry and inconsistent methodology; script-oriented quant hobbyists
+    would pick it for first-pass strategy screening.'

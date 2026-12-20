@@ -132,3 +132,45 @@
   usage_reason_en: 'Inference: compared with custom scripts, SkydiveKit packages interruptible actions
     and stale-screen checks into a runnable experiment, removing the work of building a safe demo and
     reproducible debugging environment; it suits developers validating desktop-agent reliability.'
+- id: req-full-skydivekit-2026-12-20
+  project_slug: skydivekit
+  level: full
+  reviewed_at: '2026-12-20T01:22:58Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决桌面代理误操作与调试难复现的问题，但公开材料仅自述为受 OpenAI Skydive 启发的实验，未给出用户痛点、失败案例或旧做法失效证据，刚性不足。
+    evidence_ids:
+    - ev-c157f0629591228c
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 SkydiveKit 仓库的 issue、discussion 与可复现实测记录，核验可中断动作和过期屏幕检查的实际交付结果及用户反馈。
+  market: ''
+  job: 开发电脑操作代理的工程师在调试或演示桌面任务时，处理界面截图与操作指令，需要让代理执行动作并在屏幕状态变化时安全中断。
+  job_en: Engineers building computer-use agents, while debugging or demonstrating desktop tasks, handle
+    interface screenshots and action instructions and need the agent to act and safely interrupt when
+    screen state changes.
+  pain: 桌面代理若在屏幕已变化后继续点击，可能造成误操作；中断与恢复过程在调试时也难复现。但公开材料只说明这是受 OpenAI Skydive 启发的实验，未给出用户抱怨、失败案例或采用行为。
+  pain_en: A desktop agent that keeps clicking after the screen has changed can cause wrong actions, and
+    interrupt/recovery behavior is hard to reproduce in debugging. Yet public material only describes
+    an experiment inspired by OpenAI Skydive, with no user complaints, failure cases, or adoption behavior.
+  current_alternative: 开发者通常自写脚本、录制演示或使用通用代理框架；公开材料未说明这些旧做法在何处失效，也未说明 SkydiveKit 相对它们的具体改进。
+  current_alternative_en: Developers typically write their own scripts, record demos, or use general agent
+    frameworks; public material does not show where these fail or what SkydiveKit concretely improves
+    over them.
+  usage_reason: 推断：可中断动作与过期屏幕检查可能减少自建安全演示环境的步骤，但项目自述为实验且无用户反馈或案例，尚不能确认哪类用户会因此选择它。
+  usage_reason_en: 'Inference: interruptible actions and stale-screen checks might reduce the work of
+    building a safe demo environment, but the project self-describes as an experiment with no user feedback
+    or cases, so it is unconfirmed which users would choose it.'

@@ -286,3 +286,54 @@
   usage_reason_en: 'Inference: Clipy captures speech while recording the screen and automatically produces
     timestamped transcripts and keyframe screenshots as agent context, removing the manual screenshot-crop-describe
     step, so developers who need to show an agent a UI problem would choose it while debugging.'
+- id: req-full-clipy-2026-12-20
+  project_slug: clipy
+  level: full
+  reviewed_at: '2026-12-20T01:20:45Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者把屏幕报错或界面问题交给 AI 编码代理时需手动截图加文字描述的需求，痛点是复述繁琐且易漏界面细节；公开仓库说明“showing is faster than writing
+      it down”并列出 bug 报告等场景，交付为带时间戳转写与关键帧截图，属工作流结构推理，尚无用户痛点证据。
+    evidence_ids:
+    - ev-2a4de28aaee80c23
+    - ev-2a4debf693cbe36f
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料仅有仓库自述的适用场景，未提供目标开发者的采用、评价或持续使用记录；仓库收藏等关注度不能证明用户会持续使用，强场景是否成立仍缺用户侧证据。
+    evidence_ids:
+    - ev-2a4de28aaee80c23
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未披露定价、付费主体或收入路径，无法判断钱来自个人开发者、团队还是企业采购；这是商业证据缺口，不反推需求不存在。
+    evidence_ids:
+    - ev-2a4de28aaee80c23
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未提供可复现的转写与关键帧质量、代理上下文实际可用性、隐私与安全边界证据，交付能否稳定发生尚未核验。
+    evidence_ids:
+    - ev-2a4de28aaee80c23
+  next_validation: 追踪 clipy-recorder/clipy 仓库的 issue、discussion 与 README 更新，确认是否有开发者报告实际用它替代手动截图流程、以及转写与关键帧在代理上下文中的可用性。
+  market: ''
+  job: 开发者在用 Claude Code、Codex 或 Cursor 等 AI 编码代理排查报错或界面问题时，需要把屏幕上的错误信息、界面状态和口头说明一起交给代理，让代理理解问题并给出修复。
+  job_en: Developers debugging errors or UI issues with AI coding agents such as Claude Code, Codex or
+    Cursor need to hand the agent the on-screen error, UI state and their spoken explanation together
+    so the agent can understand the problem and propose a fix.
+  pain: 公开材料显示产品定位为“showing is faster than writing it down”，即把屏幕问题转述给代理时，手动截图、裁剪、再逐条打字描述报错和复现步骤很繁琐，且文字描述容易遗漏界面细节；这是从产品说明与工作流结构推出的痛点，尚无用户抱怨或案例直接佐证。
+  pain_en: 'Public materials position the product as ''showing is faster than writing it down'': relaying
+    an on-screen problem to an agent requires manual screenshots, cropping and typing out errors and repro
+    steps, which is tedious and easily omits UI detail. This is inferred from the product description
+    and workflow structure, not from user complaints or cases.'
+  current_alternative: 当前替代方式是手动截图或录屏，再在提示词里粘贴图片并逐条打字描述报错、复现步骤和期望结果；公开材料未提供用户实际使用这些替代方式的记录。
+  current_alternative_en: The current alternative is manual screenshots or screen recording, then pasting
+    images into the prompt and typing out errors, repro steps and expected results; public materials contain
+    no record of users actually doing this.
+  usage_reason: 推断：相较手动截图加文字描述，Clipy 在录屏同时采集语音，自动产出带时间戳的转写和关键帧截图并直接作为代理上下文，省去逐张截图、裁剪和打字复述报错与复现步骤的步骤；正在用
+    AI 编码代理排查界面或报错问题的开发者会在需要把屏幕状态完整交给代理时选择它。
+  usage_reason_en: 'Inference: compared with manual screenshots plus typed descriptions, Clipy records
+    the screen while capturing speech and automatically produces timestamped transcripts and keyframe
+    screenshots as agent context, removing the steps of taking and cropping screenshots and typing out
+    errors and repro steps; developers using AI coding agents to debug UI or error issues would choose
+    it when they need to hand the full on-screen state to the agent.'

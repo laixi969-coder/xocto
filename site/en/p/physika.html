@@ -82,38 +82,41 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-19</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-20</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>The public materials do not state how artists currently work around this problem; by workflow-structure inference, the old approach may be Blender&#39;s built-in physics baking or manual simulation adjustment, but no public fact confirms it.</dd></div>
+      <div><dt>What it replaces</dt><dd>Using Blender&#39;s built-in physics baking workflow, with artists manually adjusting simulation parameters and repeatedly checking results.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
-      <div><dt>xOcto&#39;s call</dt><dd><strong>Useful problem, weak urgency</strong>
+      <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>The trend is AI agents calling verifiable physics simulation rather than only generating images. An entry point is destruction-shot production in animation and visual effects, first addressing bake waiting time and result checking; the repository discloses no pricing, so a business model cannot be inferred.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: if physika can directly provide physics-simulation results to AI agents and reduce Blender bake waiting, artists might choose it when iterating on destruction shots; however, the public materials give no integration workflow, reproducible test, or user feedback, so the adoption motive cannot be confirmed.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: compared with repeated baking in Blender, physika uses an AI-agent-oriented physics engine to generate rigid-body, fracture, and destruction simulation results directly, potentially reducing bake waiting and manual inspection steps; the repository provides no reproducible test, so the actual improvement is unconfirmed.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>Animation or VFX artists handling rigid-body, fracture, and destruction shots in Blender need to generate physics-simulation results and check their correctness while reducing bake waiting time.</p>
-      <p>The public materials provide no user pain statements, customer cases, or independent tests; the repository summary claims up to 15x faster and more accurate than Blender bake, but that claim is not itself evidence of user pain.</p>
-      <strong>Worth dissecting</strong>
+      <p>Animation or VFX artists working on rigid-body, fracture, and destruction shots in Blender repeatedly run and inspect physics simulations to confirm that object motion and breakage are usable for the shot.</p>
+      <p>Destruction shots usually require repeated parameter adjustments and re-baking, and waiting for simulations plus checking results consumes production time; the repository claims up to 15x faster and more correct results than Blender bake, but public materials provide no user pain statements or independent tests.</p>
+      <strong>Worth trying</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>physika targets animation or visual-effects artists making rigid-body, fracture, and destruction shots in Blender: it takes physics-simulation tasks and produces results, with the repository claiming up to 15x faster and more accurate output than Blender baking. The integration workflow, human checks, and measured results remain unverified.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: if physika can directly provide physics-simulation results to AI agents and reduce Blender bake waiting, artists might choose it when iterating on destruction shots; however, the public materials give no integration workflow, reproducible test, or user feedback, so the adoption motive cannot be confirmed.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with repeated baking in Blender, physika uses an AI-agent-oriented physics engine to generate rigid-body, fracture, and destruction simulation results directly, potentially reducing bake waiting and manual inspection steps; the repository provides no reproducible test, so the actual improvement is unconfirmed.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">Value</span>
-            <strong>Challenged</strong>
+            <strong>Supported</strong>
           </div>
-          <p>The product claims to help users complete: “physika targets animation or visual-effects artists making rigid-body, fracture, and destruction sho”. User evidence has not yet verified pain intensity or the cost of doing without it.</p>
+          <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://github.com/voyager-so/physika" target="_blank" rel="noopener">physika · 2026-12-16 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -121,6 +124,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://github.com/voyager-so/physika" target="_blank" rel="noopener">physika · 2026-12-16 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -128,6 +134,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://github.com/voyager-so/physika" target="_blank" rel="noopener">physika · 2026-12-16 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -135,6 +144,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://github.com/voyager-so/physika" target="_blank" rel="noopener">physika · 2026-12-16 ↗</a>
+          </div>
         </article>
       </div>
     </details>
@@ -157,7 +169,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-19</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-20</p>
       </div>
     </div>
   </section>
@@ -241,7 +253,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Creative">
-        494 in AI + Creative →
+        497 in AI + Creative →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -333,7 +345,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4134 cases · 178 business reads</span>
+    <span>4173 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-20</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

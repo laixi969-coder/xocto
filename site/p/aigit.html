@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-19</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-20</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>开发者通常分别打开各代理的终端或聊天窗口，靠人工复制粘贴、截图和笔记汇总结果，再自行判断合并。</dd></div>
+      <div><dt>替代了什么</dt><dd>开发者分别打开各代理的终端或聊天窗口，靠人工复制粘贴、截图和笔记汇总结果；公开材料未记录其他替代工具。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是多代理并行编码后，比较和协调各代理输出成为新的手工负担；切入可从需要审计多代理改动的开发团队或代码审查环节进入，卖本地协作记录与结果比对，而非再做一个编码代理。</p></dd></div>
       <div><dt>使用理由</dt><dd>推断：aigit 把多个代理的对话放进同一本地群聊，省去开发者在窗口间切换和手工搬运上下文这一步，因此同时运行多个编码代理、需要集中比对输出的开发者会在该情境下选择它；是否长期留在工作流中尚无公开证据。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集 aigit 仓库的 README、issue 与 discussion，确认多代理对话如何汇总、冲突如何呈现，以及是否有用户报告重复使用或付费意愿。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集 aigit 仓库的 README、issue 与 discussion，确认多代理对话如何汇总、冲突如何呈现、结果如何合并，以及是否有用户报告重复使用。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>开发者在同一代码库上同时运行 Claude Code、Codex 等多个编码代理时，需要把各代理的对话与输出集中到一处，比较差异、判断采纳哪份结果并协调冲突。</p>
-      <p>公开材料只给出产品定位，未直接记录用户抱怨；结构推理上，多代理分散在不同窗口和会话中，开发者需来回切换、复制上下文并手工比对，容易遗漏冲突或重复劳动。</p>
+      <p>开发者在同一代码库上同时运行 Claude Code、Codex 等多个编码代理时，需要把各代理的对话与改动集中到一处，比较输出、判断采纳哪一份并协调冲突。</p>
+      <p>公开材料只给出产品定位，未直接记录用户抱怨；从结构推理看，多代理分散在各自终端或聊天窗口，开发者需来回切换、复制上下文并手工比对，容易遗漏冲突或重复劳动。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决多编码代理并行时对话分散、结果难比对的需求；公开定位显示其把多个代理对话汇入本地群聊，结构推理上可减少切换与手工搬运，痛点刚性中等且交付路径可描述。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决多编码代理并行时对话分散、结果难比对的需求；公开材料显示产品把 Claude Code、Codex 等代理对话汇入同一本地群聊，旧做法是分窗口人工汇总，结构推理成立，但无用户抱怨或案例佐证。</p></div>
         <div><span class="field-k">工作流推理</span><p>推断：aigit 把多个代理的对话放进同一本地群聊，省去开发者在窗口间切换和手工搬运上下文这一步，因此同时运行多个编码代理、需要集中比对输出的开发者会在该情境下选择它；是否长期留在工作流中尚无公开证据。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集 aigit 仓库的 README、issue 与 discussion，确认多代理对话如何汇总、冲突如何呈现，以及是否有用户报告重复使用或付费意愿。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集 aigit 仓库的 README、issue 与 discussion，确认多代理对话如何汇总、冲突如何呈现、结果如何合并，以及是否有用户报告重复使用。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,31 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决多编码代理并行时对话分散、结果难比对的需求；公开定位显示其把多个代理对话汇入本地群聊，结构推理上可减少切换与手工搬运，痛点刚性中等且交付路径可描述。</p>
+          <p>它解决多编码代理并行时对话分散、结果难比对的需求；公开材料显示产品把 Claude Code、Codex 等代理对话汇入同一本地群聊，旧做法是分窗口人工汇总，结构推理成立，但无用户抱怨或案例佐证。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库星标从 168 增至 190，说明有开发者关注，但星标只属关注度，缺少用户反馈、案例或重复使用证据证明群聊已进入稳定工作流。</p>
+          <p>仓库星标从 168 增至 202，说明有开发者关注，但星标只属关注度，公开材料没有用户反馈、案例或重复使用证据证明群聊已进入稳定工作流。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/beyondworks/aigit" target="_blank" rel="noopener">aigit · 2026-12-01 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源仓库未披露定价或付费路径；可能的买方是使用多代理的开发者或团队，这是判断而非已验证事实，且无收入或采购记录。</p>
+          <p>开源仓库未披露定价或付费路径；可能的买方是使用多代理的开发者或团队，这是判断而非已验证事实，也未见融资叙事支撑。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>材料只说明本地群聊与接入的代理名单，未说明冲突如何裁决、结果如何合并，也未披露人工确认边界与安全约束。</p>
+          <p>公开材料只说明本地群聊与接入的代理名单，未说明冲突如何裁决、结果如何合并，也未披露人工确认边界与确定性交付流程。</p>
         </article>
       </div>
     </details>
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-19。未发现仅限该覆盖范围。 · 2026-12-19</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-20。未发现仅限该覆盖范围。 · 2026-12-20</p>
       </div>
     </div>
   </section>
@@ -226,7 +229,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1222 个 →
+        AI + 开发 共 1235 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +321,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4134 个案例 · 178 份生意判断</span>
+    <span>4173 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-20</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

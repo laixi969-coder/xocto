@@ -127,3 +127,49 @@
     as a record, it removes manual script chaining and per-finding evidence collation so findings trace
     back to concrete actions; security firms or red teams repeating similar research tasks would choose
     it in that situation. This causal link is inferred from positioning, with no user feedback yet.'
+- id: req-full-devox-2026-12-20
+  project_slug: devox
+  level: full
+  reviewed_at: '2026-12-20T01:20:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决安全研究中步骤分散、证据整理依赖人工的问题，旧做法是手工串联脚本与笔记，痛点具体；此为工作流结构推理，仓库仅给出定位与星标。
+    evidence_ids:
+    - ev-5bec3a2820c98f66
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星标从44增至54，缺少用户反馈、issue 讨论或客户案例，无法判断安全团队是否已形成采用共识。
+    evidence_ids:
+    - ev-5bec3a2820c98f66
+    - ev-138e8572b99061df
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、买方或收费方式；开源项目可能由安全服务商或企业红队内部采用，属推断而非已验证事实。
+    evidence_ids:
+    - ev-5bec3a2820c98f66
+  - gate: truth
+    status: insufficient
+    reason: 未说明 harness 的具体输入、动作与交付物，无法核对承诺能否确定性交付及人工复核边界。
+    evidence_ids:
+    - ev-5bec3a2820c98f66
+  next_validation: 收集 devox 仓库 README 与 issue/discussion，确认其具体输入、执行动作与交付物。
+  market: ''
+  job: 安全研究人员在漏洞挖掘或渗透测试项目中，面对目标资产与测试范围，需要把侦察、验证、复现等步骤串成可追溯的流程，并整理成可复核的研究记录。
+  job_en: Security researchers working on vulnerability discovery or penetration-testing engagements need
+    to chain reconnaissance, validation, and reproduction steps against a target scope and turn them into
+    reviewable research records.
+  pain: 公开材料只给出“AI security-research harness”的定位，未描述具体痛点；从工作流结构推断，安全研究步骤分散、重复，发现与证据靠人工串联，容易遗漏且难以复核。
+  pain_en: Public material only states the positioning as an AI security-research harness and describes
+    no specific pain; inferred from workflow structure, security research steps are fragmented and repetitive,
+    and linking findings to evidence is manual, making omissions and review difficult.
+  current_alternative: 研究人员手工组合脚本、扫描器与笔记工具，自行串联步骤并整理报告；公开材料未展示 devox 与这些旧做法的对比。
+  current_alternative_en: Researchers manually combine scripts, scanners, and note-taking tools, chaining
+    steps and compiling reports themselves; public material shows no comparison between devox and these
+    practices.
+  usage_reason: 推断：若 devox 能把研究步骤交给 AI 编排并沉淀为记录，可减少人工串联脚本与整理证据的环节，安全服务商和红队会在重复性研究任务中选择它；实际输入、动作与交付物尚未核验。
+  usage_reason_en: 'Inference: if devox lets AI orchestrate research steps and persist them as records,
+    it can reduce manual script chaining and evidence organization, so security firms and red teams would
+    choose it for repetitive research tasks; actual inputs, actions, and deliverables are unverified.'

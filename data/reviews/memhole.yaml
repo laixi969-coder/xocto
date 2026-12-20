@@ -40,3 +40,47 @@
   usage_reason_en: 'Inference: memhole automatically records handoffs and decision reversals locally with
     receipts, reducing manual restatement and searching old sessions, so developers with frequent cross-session
     work would choose it when switching agents or restarting sessions.'
+- id: req-full-memhole-2026-12-20
+  project_slug: memhole
+  level: full
+  reviewed_at: '2026-12-20T01:21:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决编码代理跨会话丢失上下文、决策反转难追溯的痛点，旧做法是手动粘贴背景或翻找历史会话；产品以本地记录交接与凭据的方式交付，属工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-2aa0ccb9d70098f6
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库 111 星与自述基准，缺少 issue、讨论或客户案例证明开发者已持续把它留在跨会话工作流中。
+    evidence_ids:
+    - ev-2aa0ccb9d70098f6
+  - gate: model
+    status: insufficient
+    reason: 开源且本机运行、无需账号与 API key，公开材料未见定价、托管版或付费路径，买方与收入来源未披露。
+    evidence_ids:
+    - ev-2aa0ccb9d70098f6
+  - gate: truth
+    status: insufficient
+    reason: 99.1% LongMemEval 召回率为项目自述，缺少独立复现与真实交接场景下的交付结果验证，安全与人工边界亦未说明。
+    evidence_ids:
+    - ev-2aa0ccb9d70098f6
+  next_validation: 追踪 memhole 仓库的 issue 与 discussion，核验真实用户对跨会话交接与决策反转追溯的使用反馈及复现情况。
+  market: ''
+  job: 开发者在 Claude Code、Codex、opencode 等编码代理之间切换或开启新会话时，需要把上一轮会话中已定的方案、交接事项和决策反转带入新会话，让新会话接着做而不是从头解释。
+  job_en: Developers switching between coding agents such as Claude Code, Codex and opencode, or starting
+    a new session, need prior decisions, handoffs and decision reversals carried into the new session
+    so work continues instead of restarting from scratch.
+  pain: 编码代理每次新会话都会丢失上下文，开发者要手动复述背景；方案被推翻时也缺少可追溯的凭据，容易重复讨论或推翻已定决策。
+  pain_en: Coding agents lose context on every new session, forcing developers to restate background manually;
+    when a decision is reversed there is no traceable receipt, so settled choices get re-litigated or
+    silently overturned.
+  current_alternative: 开发者通常手动粘贴上下文、维护笔记或 CLAUDE.md 之类的说明文件，或依赖代理自带的会话历史与压缩摘要。
+  current_alternative_en: Developers typically paste context manually, keep notes or CLAUDE.md-style instruction
+    files, or rely on the agent's built-in session history and compaction summaries.
+  usage_reason: 推断：memhole 在本机自动记录交接与决策反转并附凭据，新会话可直接调取，省去开发者手动粘贴背景和翻找旧会话这一步，因此频繁切换代理或重启会话的开发者会在交接时选择它。
+  usage_reason_en: 'Inference: memhole records handoffs and decision reversals locally with receipts that
+    a new session can retrieve, removing the manual paste-and-search step, so developers who frequently
+    switch agents or restart sessions would pick it at handoff time.'

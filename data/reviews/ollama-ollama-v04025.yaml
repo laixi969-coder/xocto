@@ -40,3 +40,50 @@
   usage_reason_en: This release removes the browser dependency for headless Linux sign-in and directly
     supports new model import, cutting manual workarounds during deployment; teams needing private deployment
     would likely choose it, as an inference.
+- id: req-full-ollama-ollama-v04025-2026-12-20
+  project_slug: ollama-ollama-v04025
+  level: full
+  reviewed_at: '2026-12-20T01:22:16Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决无头 Linux 部署时登录卡住与新模型导入繁琐的问题，部署失败会直接阻断本地推理任务；这是基于发布说明与产品说明的工作流结构推理，非用户采用数据。
+    evidence_ids:
+    - ev-36ddbaec3eb42915
+    - ev-96f4276eddadca3e
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料仅有官网产品说明与下载页，缺少部署采用、持续使用或社区反馈的公开数据，无法确认共识强度。
+    evidence_ids:
+    - ev-36ddbaec3eb42915
+    - ev-7517668be1485564
+  - gate: model
+    status: insufficient
+    reason: 官网提到本地或云端运行，但材料未给出定价或付费路径，钱可能来自 to B 私有化部署或 to C 订阅，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-e8365c7d69290e6e
+    - ev-96f4276eddadca3e
+  - gate: truth
+    status: supported
+    reason: 改动直接对应无头登录与模型导入两个可核对步骤，交付结果明确；但缺少部署文档与 issue 反馈佐证实际落地。
+    evidence_ids:
+    - ev-36ddbaec3eb42915
+    - ev-7517668be1485564
+  next_validation: 收集 Ollama 官方文档或发布说明中关于无头部署与新模型导入的完整步骤，以及 公开代码仓库 issue 中部署成功或失败的公开反馈。
+  market: ''
+  job: 开发者在无头 Linux 服务器或本机环境上部署开源大模型时，需要完成登录与模型导入，以便在数据不出本机的条件下运行推理。
+  job_en: Developers deploying open models on headless Linux servers or local machines need to complete
+    sign-in and model import so inference runs with data staying on the machine.
+  pain: 公开材料显示旧版本在无头 Linux 上登录会尝试打开浏览器，而服务器没有浏览器，部署因此卡住；新模型还需额外导入步骤，直接阻断推理任务。
+  pain_en: Public material shows older versions tried to open a browser for sign-in on headless Linux,
+    where none exists, stalling deployment; new models also needed extra import steps, blocking inference.
+  current_alternative: 用户此前需手动绕过浏览器登录、自行转换或导入模型权重，或改用其他本地推理框架。
+  current_alternative_en: Users previously had to work around browser sign-in manually, convert or import
+    model weights themselves, or switch to another local inference framework.
+  usage_reason: 推断：相较手动绕过浏览器登录与自行转换权重，本次版本让无头 Linux 登录不再依赖浏览器并直接支持新模型导入，减少了部署中的手工步骤，因此需要私有化部署的团队会在服务器环境选择它。
+  usage_reason_en: 'Inference: compared with manually bypassing browser sign-in and converting weights,
+    this release removes the browser dependency for headless Linux sign-in and directly supports new model
+    import, cutting manual deployment steps, so teams needing private deployment would choose it on server
+    environments.'

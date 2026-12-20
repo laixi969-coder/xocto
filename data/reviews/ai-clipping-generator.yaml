@@ -78,3 +78,46 @@
   usage_reason: 用户要完成的任务是：独立视频创作者、短视频运营；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: independent video creator, short-form content operator Public materials
     do not yet explain why users choose this product over their existing approach.'
+- id: req-full-ai-clipping-generator-2026-12-20
+  project_slug: ai-clipping-generator
+  level: full
+  reviewed_at: '2026-12-20T01:20:08Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决长视频转竖版短视频时人工挑选高光与裁剪的负担，公开说明支持自动扫描并渲染竖版短片；痛点强度与不采用代价属工作流结构推理，尚无用户抱怨或量化数据。
+    evidence_ids:
+    - ev-717508ce498bc40f
+  - gate: consensus
+    status: insufficient
+    reason: 仓库有 110 星，说明社区注意到它，但缺少创作者使用反馈、安装量或客户案例，无法判断是否真正进入剪辑工作流。
+    evidence_ids:
+    - ev-717508ce498bc40f
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未披露定价、付费主体或与商业剪辑工具的差异，付费路径与单位经济不明；这是商业证据缺口，不反推问题不存在。
+    evidence_ids:
+    - ev-717508ce498bc40f
+  - gate: truth
+    status: insufficient
+    reason: 未披露高光识别准确率、渲染质量或人工复核边界，交付能否稳定发生尚缺可复现的公开证据。
+    evidence_ids:
+    - ev-717508ce498bc40f
+  next_validation: 追踪该仓库的 README、issue 与 discussion，收集关于高光识别准确率、渲染输出质量与创作者实际使用场景的公开记录。
+  market: ''
+  job: 独立视频创作者或短视频运营在录完 YouTube 长视频后，用该工具扫描长视频定位高光片段并渲染竖版短视频，再逐条审核裁剪点后发布到 TikTok、Reels。
+  job_en: Independent video creators or short-form operators scan a long YouTube video for highlight segments
+    and render vertical shorts, then review each cut before publishing to TikTok or Reels.
+  pain: 长视频转竖版短视频需要人工逐段回看、挑选高光并手动裁剪，耗时且依赖经验；公开材料未给出用户抱怨或量化代价，此痛点强度为工作流结构推理。
+  pain_en: Turning long videos into vertical shorts requires manually rewatching, picking highlights,
+    and cutting by hand, which is time-consuming and skill-dependent; public materials give no user complaints
+    or quantified cost, so pain intensity is a workflow inference.
+  current_alternative: 创作者目前用视频编辑软件手动剪辑，或使用 Opus Clip、Descript 等商业自动剪辑工具；公开材料未说明该工具实际替代了哪一种。
+  current_alternative_en: Creators currently cut manually in video editors or use commercial auto-clipping
+    tools such as Opus Clip or Descript; public materials do not show which one this tool actually replaces.
+  usage_reason: 推断：相比手动回看和剪辑，该工具自动扫描长视频定位高光并直接渲染竖版短视频，减少逐段挑选和手动裁剪的步骤，因此需要批量产出短视频的创作者会在长视频素材多时选择它。
+  usage_reason_en: 'Inference: compared with manual rewatching and editing, the tool scans the long video
+    for highlights and renders vertical shorts directly, removing the step of picking segments and cutting
+    by hand, so creators needing batch short-form output would choose it when long-video material is plentiful.'

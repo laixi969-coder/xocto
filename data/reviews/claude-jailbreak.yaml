@@ -223,3 +223,49 @@
   usage_reason_en: 'Inference: the guide consolidates jailbreak, prompt-injection and red-team material
     in one place, letting engineers skip a round of searching and draft test cases directly; the material
     does not state whether runnable tooling is provided, so the motivation remains inferred.'
+- id: req-full-claude-jailbreak-2026-12-20
+  project_slug: claude-jailbreak
+  level: full
+  reviewed_at: '2026-12-20T01:20:42Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决安全工程师上线前缺少集中越狱与提示注入测试材料的需求，痛点具体且不采用会漏测攻击面；但交付物是否可运行尚不明确，属工作流结构推理。
+    evidence_ids:
+    - ev-f0a9b245d70daa52
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星数从47增至111，说明有开发者关注，但无用户反馈、issue 讨论或采用案例证明它进入实际测试流程。
+    evidence_ids:
+    - ev-b16eedb1e7e611a1
+    - ev-f0a9b245d70daa52
+  - gate: model
+    status: insufficient
+    reason: 公开材料未说明付费方、定价或服务方式，安全团队是否愿意为指南或工具付费尚不清楚，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-f0a9b245d70daa52
+  - gate: truth
+    status: insufficient
+    reason: 指南自称教育用途，但未说明是否提供可复现的测试用例或防护验证结果，交付确定性无法核对。
+    evidence_ids:
+    - ev-f0a9b245d70daa52
+  next_validation: 查看该仓库的 README 与 issue，确认是否提供可运行的越狱或提示注入测试用例及防护验证结果。
+  market: ''
+  job: 安全工程师在大模型应用上线评审前，需要把越狱与提示注入的攻击面整理成测试用例，并写出可供团队评审的防护说明。
+  job_en: Before an LLM application's launch review, a security engineer must turn jailbreak and prompt-injection
+    attack surfaces into test cases and write mitigation notes for team review.
+  pain: 公开材料只说明该指南覆盖越狱、提示注入与红队测试主题，未给出用户抱怨或案例；从任务结构推断，这类知识分散在论文、博客与零散仓库中，工程师需自行拼凑，容易漏掉常见攻击面，且上线前缺少可引用的防护依据。
+  pain_en: 'Public material only states the guide covers jailbreaks, prompt injection and red teaming;
+    no user complaints or cases are given. Inferred from the task structure: such knowledge is scattered
+    across papers, blogs and ad-hoc repositories, so engineers must assemble it themselves, risk missing
+    common attack surfaces, and lack citable mitigation rationale before launch.'
+  current_alternative: 工程师通常自行检索论文与博客、手写测试提示词，或依赖模型厂商的安全文档与通用红队清单。
+  current_alternative_en: Engineers typically search papers and blogs themselves, hand-write test prompts,
+    or rely on model vendors' safety documentation and generic red-team checklists.
+  usage_reason: 推断：该指南把越狱、提示注入与红队测试的说明集中到一处，工程师可省去一轮跨来源检索并据此起草测试用例；但材料未说明是否提供可运行工具或验证结果，因此选择动机仍属推断。
+  usage_reason_en: 'Inference: the guide consolidates jailbreak, prompt-injection and red-team material
+    in one place, letting engineers skip a round of cross-source searching and draft test cases from it;
+    the material does not state whether runnable tooling or validation results are provided, so the motivation
+    remains inferred.'

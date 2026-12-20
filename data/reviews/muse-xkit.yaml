@@ -308,3 +308,50 @@
   usage_reason_en: 'Inference: a key-free, stdlib-only reader could remove credential-application and
     dependency-install steps, but no user feedback or case supports this motivation, so it is unconfirmed
     that developers would choose it.'
+- id: req-full-muse-xkit-2026-12-20
+  project_slug: muse-xkit
+  level: full
+  reviewed_at: '2026-12-20T01:22:06Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是 agent 开发者读取 X 帖文、评论与热搜时需申请密钥、维护 Cookie、适配接口版本的痛点；免凭证、仅标准库的交付方式使任务闭环可确定，属工作流结构推理，公开材料尚无用户口述痛点。
+    evidence_ids:
+    - ev-ec6d15c46ce7567b
+    - ev-0384c18fdb3be75f
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料仅显示英文生态存在相关项目发布与开发者讨论，未给出该工具包被目标开发者持续采用、复刻或部署的可归因数据，关注度不能替代采用证据。
+    evidence_ids:
+    - ev-3420bbb84a4e93e5
+  - gate: model
+    status: insufficient
+    reason: 这是判断而非已验证事实：工具包免费且无登录，可能的付费方是希望嵌入 agent 管线的开发者或团队，但公开材料未见定价、付费主体或单位经济。
+    evidence_ids:
+    - ev-0384c18fdb3be75f
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未提供可复现的抓取结果、失败率或对 X 反爬与条款边界的说明，交付能否稳定发生及安全人工边界尚缺证据。
+    evidence_ids:
+    - ev-ec6d15c46ce7567b
+  next_validation: 追踪该工具包的公开代码仓库 issue、discussion 与 README 更新，确认实际部署场景、抓取稳定性与对 X 接口变更的响应记录。
+  market: ''
+  job: AI agent 开发者在搭建需要读取 X 帖文、评论或热搜的 agent 时，把 Muse XKit 作为数据读取模块接入管线，处理五种语言的帖文与趋势列表，完成社交数据抓取与监控任务。
+  job_en: AI agent developers building agents that need X posts, comments or trending topics plug Muse
+    XKit into their pipeline as a data-reading module, handling posts and trend lists in five languages
+    to complete social data ingestion and monitoring.
+  pain: 公开材料显示，接入 X 数据通常要先申请 API 密钥、维护 Cookie 并跟随接口版本变化；Muse XKit 以免密钥、免 Cookie、仅标准库的方式消除这些前置摩擦（结构推理，非用户口述）。
+  pain_en: Public materials indicate that pulling X data normally requires applying for API keys, maintaining
+    cookies and tracking API version changes; Muse XKit removes that setup friction by being key-free,
+    cookie-free and stdlib-only (structural inference, not user testimony).
+  current_alternative: 当前替代方式是申请 X 官方 API 凭证并自行维护客户端，或使用第三方抓取库并处理 Cookie 与接口变更；公开材料未记录具体的替代使用数据。
+  current_alternative_en: The current alternative is applying for official X API credentials and maintaining
+    a client, or using third-party scraping libraries while handling cookies and API changes; public materials
+    do not record concrete usage data for these alternatives.
+  usage_reason: 推断：相较申请密钥并维护 Cookie 的旧做法，该工具包让开发者直接以标准库调用读取帖文与趋势，省去凭证申请与接口适配步骤，因此需要快速接入 X 数据的 agent 开发者会在原型或轻量监控场景选择它。
+  usage_reason_en: 'Inference: compared with applying for keys and maintaining cookies, the toolkit lets
+    developers read posts and trends directly via the standard library, skipping credential setup and
+    API adaptation, so agent developers needing quick X data access would choose it for prototypes or
+    lightweight monitoring.'

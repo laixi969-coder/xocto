@@ -83,21 +83,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-19</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-20</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Searching code repositories, personal sites, package managers, or search engines separately, then manually downloading, installing, and verifying checksums.</dd></div>
+      <div><dt>What it replaces</dt><dd>Searching, downloading, and manually installing separately from public code repository repositories, personal sites, platform release pages, or general package managers, with alternative comparison done by ad-hoc search.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>The trend is app distribution adding interfaces for AI agents rather than only human users. A possible entry is agent-facing software registries and installation verification, priced through private registries or review services, but installation and security mechanisms must first be verified.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: compared with source-by-source searching and manual installation, rustyard lists Rust alternatives, replacement fidelity, and feature gaps from an existing program name, then installs in one click with checksum verification, reducing search, comparison, and install-verification steps; developers or agents needing quick evaluation or bulk acquisition of Rust alternatives would choose it in such scenarios.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: versus source-by-source searching and manual installation, rustyard lists Rust alternatives in one registry and exposes a REST API and MCP server so agents can query and fetch directly, removing source switching and manual downloads; developers replacing tools at scale or letting agents fetch apps would choose it then.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>Rust developers or AI agents replacing existing tools (e.g., VS Code, grep, TeamViewer) with Rust implementations use rustyard to search alternatives, compare replacement fidelity and feature gaps, and install them on Windows, macOS, or Linux.</p>
-      <p>Public materials show Rust apps are scattered across sources, requiring users to search for alternatives one by one and judge replacement fitness themselves; this is inferred from product descriptions and task structure, without user complaints or adoption data.</p>
+      <p>Rust developers or AI agents replacing everyday desktop tools, or fetching Rust apps for automated workflows, handle app listings scattered across repositories and release pages to find, install, and update them.</p>
+      <p>Public material only shows Rust apps scattered across repositories, personal sites, and platform release pages without a unified entry; developers must compare alternatives source by source and install manually, and AI agents cannot directly query an installable listing. This is inferred from task structure, with no user complaints or feedback yet.</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -105,7 +105,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>Rust developers or AI agents looking for and installing Rust apps can search and retrieve them through rustyard&#39;s open registry, REST API, or MCP server; installation flow, review process, and delivery boundaries remain unverified.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with source-by-source searching and manual installation, rustyard lists Rust alternatives, replacement fidelity, and feature gaps from an existing program name, then installs in one click with checksum verification, reducing search, comparison, and install-verification steps; developers or agents needing quick evaluation or bulk acquisition of Rust alternatives would choose it in such scenarios.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: versus source-by-source searching and manual installation, rustyard lists Rust alternatives in one registry and exposes a REST API and MCP server so agents can query and fetch directly, removing source switching and manual downloads; developers replacing tools at scale or letting agents fetch apps would choose it then.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -158,7 +158,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-19</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-20</p>
       </div>
     </div>
   </section>
@@ -184,24 +184,29 @@ Public information is limited; this view will update as more evidence appears.  
       </div>
     </div>
     <ul class="rows desk-list">
+      <li><a href="https://github.com/rustyardorg/rustyard" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">GitHub - rustyardorg/rustyard: Free, open-source app store and package ...</span>
+        <span class="row-desc">User pain · Rustyard The app store for software written in Rust. Find, install and update Rust alternatives to the programs you already use. Rustyard is a free, open-source app store and package manager for applications written in Rust.</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://www.opensourcealternatives.to/item/rustyard" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">Rustyard: Browse and install Rust alternatives to your everyday</span>
+        <span class="row-desc">User pain · Browse a curated directory of Rust-written apps, see the alternatives to your current tools, and install them on Windows, macOS or Linux.</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://github.com/rustyardorg/rustyard/releases" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">Releases · rustyardorg/rustyard · GitHub</span>
+        <span class="row-desc">User pain · Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry. - Releases · rustyardorg/rustyard</span>
+        <span class="row-tail"></span>
+      </div></a></li>
       <li><a href="https://rustyard.store/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">rustyard</span>
         <span class="row-desc">Open-source signal · Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry. | repository stars: 663</span>
         <span class="row-tail">2026-12-14</span>
       </div></a></li>
-      <li><a href="https://www.perplexity.ai/" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">Perplexity AI</span>
-        <span class="row-desc">Market comparison · Perplexity is a free AI-powered answer engine that provides accurate, trusted, and real-time answers to any question.</span>
-        <span class="row-tail"></span>
-      </div></a></li>
       <li><a href="https://poki.com/en/g/rustyard" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">Rustyard - Play Online for Free! | Poki</span>
         <span class="row-desc">User pain · Rustyard is a puzzle platformer that requires you to guide a robot through a steampunk world. Solve mechanical puzzles, use switches, and collect fuses to advance. Play smart!</span>
-        <span class="row-tail"></span>
-      </div></a></li>
-      <li><a href="https://github.com/rustyardorg/rustyard" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">GitHub - rustyardorg/rustyard: Free, open-source app store and package ...</span>
-        <span class="row-desc">User pain · Rustyard is a free, open-source app store and package manager for applications written in Rust. Type the name of a program you already use, such as VS Code, grep or TeamViewer, and Rustyard shows the Rust alternatives (Zed, ripgrep, RustDesk), how closely each one replaces it, and what it can&#39;t do yet. One click installs it on Windows, macOS or Linux, checked against its published checksum ...</span>
         <span class="row-tail"></span>
       </div></a></li>
     </ul>
@@ -242,7 +247,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1222 in AI + Dev →
+        1235 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -334,7 +339,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4134 cases · 178 business reads</span>
+    <span>4173 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-20</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

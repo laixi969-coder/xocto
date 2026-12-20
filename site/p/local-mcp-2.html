@@ -83,30 +83,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-19</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-20</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未直接描述替代方案；按结构推断，开发者目前是逐个引擎手写 MCP 服务端配置、用 ngrok 类隧道或自建网关暴露本机能力，并用脚本或人工在 agent 之间搬运上下文。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未说明用户当前做法；按 MCP 生态的常见结构推断，替代方式是每个 AI 引擎单独配置 MCP 服务端、用脚本或手工隧道暴露本地工具、或依赖各引擎自带的工具调用机制。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>多 agent 编排正从实验走向生产，但跨平台隧道与无状态服务端仍是空白切口；若能在企业内多工具联动这一垂直场景跑出首个付费部署，即可验证是否有人愿为编排层买单。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较逐引擎配置服务端与手工开隧道，产品用一个桌面客户端统一托管本地 MCP 运行时并自动建立隧道，省掉每个引擎重复配置与单独暴露本机端口这一步，同时以“guarded”方式约束暴露面；因此同时使用多个本地 AI 引擎、又不想自建网关的开发者会在本地编排场景选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪该开源仓库的 issue 与 discussion，以及官网文档中的部署说明，确认实际部署场景、所替代的旧流程与隧道安全边界。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较逐引擎配置服务端与手工隧道，LocalMCP 以单一无状态 MCP 运行时加桌面客户端统一接入 67+ AI 引擎并提供智能隧道，减少重复部署与网络打通步骤；需要本地多引擎协作的开发者会在跨引擎调度或远程访问本地工具时选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 LocalMCP 仓库的 issue 与 discussion 及官网部署文档，确认是否有开发者在具体多引擎场景中报告部署结果、替代的旧流程与隧道安全边界。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>AI 应用开发者在本地同时驱动多个 AI 引擎/智能体时，需要把本机文件、系统工具与 MCP 服务安全地暴露给各 agent，并让它们跨引擎协同完成一次任务，而不必为每个引擎单独搭服务器、配隧道。</p>
-      <p>公开说明显示产品主打“零服务器跨 67+ AI 引擎编排”与“本地系统 MCP 运行时 + 智能隧道”，据此推断旧做法的痛点是：每个引擎各自配置 MCP 服务端、手工开隧道、跨 agent 传递上下文，配置重复且本机能力暴露缺少统一守卫；不解决的后果是编排链路搭不起来或维护成本高。此为工作流结构推理，非用户口述。</p>
+      <p>AI 应用开发者在本地同时接入多个 AI 引擎与本地系统工具时，需要让不同 agent 共享同一套 MCP 工具运行时并跨引擎调度任务，而不必为每个引擎单独部署服务端。</p>
+      <p>公开材料只给出产品定位（无状态 MCP 服务端、跨平台桌面客户端、隧道连接、跨 agent 编排），未提供用户抱怨或案例；从工作流结构推断，痛点是多引擎各自配置 MCP 服务端、本地工具难以被远程或跨引擎调用、隧道与权限边界需自行搭建，导致重复配置与集成摩擦。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决的需求是让本地多 AI 引擎共享本机工具与 MCP 能力并跨 agent 编排，痛点是逐引擎配置服务端、手工开隧道与暴露面失控；公开说明给出零服务器编排、本地 MCP 运行时与智能隧道，可还原输入—动作—交付闭环，属工作流结构推理，尚无用户口述佐证。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较逐引擎配置服务端与手工开隧道，产品用一个桌面客户端统一托管本地 MCP 运行时并自动建立隧道，省掉每个引擎重复配置与单独暴露本机端口这一步，同时以“guarded”方式约束暴露面；因此同时使用多个本地 AI 引擎、又不想自建网关的开发者会在本地编排场景选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪该开源仓库的 issue 与 discussion，以及官网文档中的部署说明，确认实际部署场景、所替代的旧流程与隧道安全边界。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决多 AI 引擎本地协作时 MCP 服务端重复部署与跨引擎调度的需求，痛点在于逐引擎配置与隧道搭建的摩擦；公开定位给出无状态服务端、桌面客户端与智能隧道，交付路径可推断，但属工作流结构推理，缺用户痛点与采用证据。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较逐引擎配置服务端与手工隧道，LocalMCP 以单一无状态 MCP 运行时加桌面客户端统一接入 67+ AI 引擎并提供智能隧道，减少重复部署与网络打通步骤；需要本地多引擎协作的开发者会在跨引擎调度或远程访问本地工具时选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 LocalMCP 仓库的 issue 与 discussion 及官网部署文档，确认是否有开发者在具体多引擎场景中报告部署结果、替代的旧流程与隧道安全边界。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -114,28 +114,37 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决的需求是让本地多 AI 引擎共享本机工具与 MCP 能力并跨 agent 编排，痛点是逐引擎配置服务端、手工开隧道与暴露面失控；公开说明给出零服务器编排、本地 MCP 运行时与智能隧道，可还原输入—动作—交付闭环，属工作流结构推理，尚无用户口述佐证。</p>
+          <p>它解决多 AI 引擎本地协作时 MCP 服务端重复部署与跨引擎调度的需求，痛点在于逐引擎配置与隧道搭建的摩擦；公开定位给出无状态服务端、桌面客户端与智能隧道，交付路径可推断，但属工作流结构推理，缺用户痛点与采用证据。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://localmcp.net" target="_blank" rel="noopener">localmcp.net · 2026-12-03 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库星标从 217 升至 394 说明开发者社区持续关注，但星标只反映关注度，不能证明目标用户已把它留在工作流；公开材料缺少 issue、讨论或使用反馈来说明谁在何种场景采用。</p>
+          <p>仓库星标从 261 增至 432、有 26 fork，说明开发者社区持续关注；但星标与 fork 只反映关注度，缺少 issue、讨论或用户反馈证明目标开发者已在具体场景中持续使用。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://localmcp.net" target="_blank" rel="noopener">localmcp.net · 2026-12-03 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料无定价页、无客户案例，付费方可能是个人开发者、团队或企业采购，均未核验；开源仓库本身不构成收入路径，这是商业证据缺口，不反推需求不存在。</p>
+          <p>公开材料无定价页、付费记录或采购信息，开源仓库本身不构成收入路径；可能由企业版、托管隧道或支持服务向 to B 收费，但这只是判断而非已验证事实，付费主体与单位经济均未核验。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>“guarded”与智能隧道的安全边界、跨 67+ 引擎的兼容性均只有官网自述，缺少部署文档、可复现实测或 issue 记录来确认交付能否稳定发生。</p>
+          <p>产品宣称无状态服务端、智能隧道与跨 67+ 引擎编排，但公开材料缺少部署文档、可复现实测与安全边界说明，无法确认跨引擎调度与隧道在真实环境中能否稳定交付。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://localmcp.net" target="_blank" rel="noopener">localmcp.net · 2026-12-03 ↗</a>
+          </div>
         </article>
       </div>
     </details>
@@ -158,7 +167,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-19。未发现仅限该覆盖范围。 · 2026-12-19</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-20。未发现仅限该覆盖范围。 · 2026-12-20</p>
       </div>
     </div>
   </section>
@@ -227,7 +236,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1222 个 →
+        AI + 开发 共 1235 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +328,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4134 个案例 · 178 份生意判断</span>
+    <span>4173 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-20</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

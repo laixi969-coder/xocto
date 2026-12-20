@@ -82,21 +82,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-19</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-20</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Public materials do not directly describe the old approach; inferred from the project positioning, users currently use the original Blender MCP (Python implementation) or manually operate item by item in the Blender UI, the former with higher latency and the latter requiring repeated window switching.</dd></div>
+      <div><dt>What it replaces</dt><dd>Public materials do not describe the prior workflow directly; the inferable alternatives are the existing Python Blender MCP bridge, running scripts manually inside Blender, or the modeler performing steps by hand while switching between the AI chat and Blender.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>MCP is becoming the standard way AI agents drive pro 3D software; the bottleneck shifts from model quality to bridge latency. Entry point: 3D outsourcing studios or game-asset pipelines charged per delivered asset, with industry-specific instruction sets as moat.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: compared with the original Python bridge, rust-blender-mcp rewrites the MCP bridge in Rust, compressing per-call round-trip latency by about 20x and reducing cumulative waiting across multi-step batch operations; modelers or indie developers who need an AI assistant to run many modeling instructions consecutively would choose it in batch scenarios.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: versus the Python bridge, rust-blender-mcp rewrites the MCP bridge layer in Rust to cut per-call round-trip overhead, so a single AI instruction triggering many modeling calls no longer waits step by step, reducing waiting and window switching in batch work; modelers or indie developers running many consecutive tool calls would choose it for bulk asset tasks.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>A 3D modeler or indie game developer driving Blender through an AI assistant for multi-step batch modeling instructions (e.g., batch generation, renaming, asset organization) needs each tool call to return quickly so the whole batch finishes in acceptable time.</p>
-      <p>Public materials only state &#39;20x faster tool calls&#39; in the repo description, with no user complaints or latency data; inferred from workflow structure, AI-driven multi-step modeling generates many serial tool calls, and bridge-layer latency accumulates per call, slowing the whole batch and breaking modeling rhythm.</p>
+      <p>A 3D modeler or indie game developer driving Blender through an AI assistant for multi-step batch modeling instructions (bulk generate, adjust, export assets) needs the assistant to chain Blender tool calls without each call stalling, so a batch of asset operations finishes in acceptable time.</p>
+      <p>Public materials only state the product claim &#39;20x faster tool calls&#39; with no user complaints or cases; by workflow inference, each tool call in multi-step AI-driven modeling incurs a bridge round-trip, so latency accumulates linearly across many calls, forcing users to switch repeatedly between the AI chat and Blender or finish steps by hand.</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -104,7 +104,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>rust-blender-mcp rewrites Blender&#39;s MCP bridge in Rust, cutting tool-call latency ~20x so multi-step AI-assisted 3D asset operations complete within acceptable response time. Commercial pricing undisclosed.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with the original Python bridge, rust-blender-mcp rewrites the MCP bridge in Rust, compressing per-call round-trip latency by about 20x and reducing cumulative waiting across multi-step batch operations; modelers or indie developers who need an AI assistant to run many modeling instructions consecutively would choose it in batch scenarios.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: versus the Python bridge, rust-blender-mcp rewrites the MCP bridge layer in Rust to cut per-call round-trip overhead, so a single AI instruction triggering many modeling calls no longer waits step by step, reducing waiting and window switching in batch work; modelers or indie developers running many consecutive tool calls would choose it for bulk asset tasks.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -114,6 +114,9 @@
             <strong>Supported</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://github.com/EL4CTEO/rust-blender-mcp" target="_blank" rel="noopener">rust-blender-mcp · 2026-12-04 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -121,6 +124,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://github.com/EL4CTEO/rust-blender-mcp" target="_blank" rel="noopener">rust-blender-mcp · 2026-12-04 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -157,7 +163,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-19</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-20</p>
       </div>
     </div>
   </section>
@@ -226,7 +232,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Creative">
-        494 in AI + Creative →
+        497 in AI + Creative →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +324,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4134 cases · 178 business reads</span>
+    <span>4173 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-20</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

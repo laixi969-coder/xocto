@@ -321,3 +321,55 @@
     a decision log, removing the work of wiring agents and broker APIs yourself; solo traders who want
     auditable trade rationale without building a framework from scratch would pick it for strategy validation
     or paper trading.'
+- id: req-full-awesome-chatgpt-trading-2026-12-20
+  project_slug: awesome-chatgpt-trading
+  level: full
+  reviewed_at: '2026-12-20T01:20:34Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决个人交易者把多空观点、回测与 Alpaca 下单串成可回溯决策日志的需求；公开说明显示仓库已把委员会投票、回测与模拟/实盘下单连成闭环，痛点与交付路径可由工作流结构推理得出，但缺用户抱怨与不采用代价的直接证据。
+    evidence_ids:
+    - ev-281f064e8ccbdc7a
+    - ev-c6e7e404510db8ae
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从 1,106 升至 1,192，说明社区持续关注，但收藏只属关注度，公开材料没有 issue、讨论或用户反馈证明目标用户已把它留在交易工作流中。
+    evidence_ids:
+    - ev-281f064e8ccbdc7a
+    - ev-c6e7e404510db8ae
+  - gate: model
+    status: insufficient
+    reason: 这是开源仓库，公开材料未见定价、付费或采购记录；可能的付费方是自付 API 与 Alpaca 费用的个人交易者，或为教学采购的院校，但均属推断而非已验证事实。
+    evidence_ids:
+    - ev-281f064e8ccbdc7a
+  - gate: truth
+    status: insufficient
+    reason: 公开说明称人工仍需确认最终仓位，但缺少可复现的回测结果、实盘表现或安全边界文档，无法核对多空委员会输出与下单交付是否稳定发生。
+    evidence_ids:
+    - ev-c6e7e404510db8ae
+  next_validation: 追踪该仓库的 issue、discussion 与 README 更新，确认是否有用户报告实际部署、回测结果或替代了哪套旧流程。
+  market: ''
+  job: 个人量化交易者或金融专业学生在笔记本上处理行情与回测数据，需要把多空观点整理成一份可回测、可复核的交易决策日志，并在 Alpaca 模拟或实盘账户上完成下单前的仓位确认。
+  job_en: An individual quant trader or finance student working on a laptop with market and backtest data
+    needs to turn bull/bear views into a backtestable, auditable trading decision log and confirm positions
+    before paper or live orders on Alpaca.
+  pain: 公开材料只说明仓库把多空委员会、回测与 Alpaca 下单串成一条流程，未给出用户抱怨；从工作流结构推断，痛点是手动拼回测脚本、逐条比对多空论据、再手工下单的重复劳动，以及决策过程缺少可回溯记录，出错后难以复盘。
+  pain_en: Public materials only describe the repo chaining a bull/bear committee, backtests and Alpaca
+    orders; no user complaints are given. By workflow inference, the pain is the repetitive work of hand-assembling
+    backtest scripts, weighing bull/bear arguments and placing orders manually, plus the lack of a traceable
+    decision record that makes post-hoc review hard.
+  current_alternative: 公开材料未记录用户现有做法；结构上可推断的替代是自行编写回测脚本、用 ChatGPT 或 Codex 对话式分析行情、再手动在 Alpaca 下单，或直接使用
+    TradingAgents、Vibe-Trading 等单一代理项目。
+  current_alternative_en: Public materials do not record current user practice; the structurally inferred
+    alternatives are writing one's own backtest scripts, using ChatGPT or Codex conversationally for market
+    analysis and then ordering manually on Alpaca, or using a single agent project such as TradingAgents
+    or Vibe-Trading.
+  usage_reason: 推断：相较手动拼脚本和逐条对话，该仓库把多空委员会投票、回测与 Alpaca 下单串成一次可复现的流程并留下决策日志，减少用户在脚本拼接与论据比对上的手工步骤，因此想快速验证策略又需要留痕的个人交易者或学生会选择它；公开材料尚无用户反馈证实这一动机。
+  usage_reason_en: 'Inference: compared with hand-assembling scripts and one-off chat analysis, the repo
+    chains bull/bear committee voting, backtests and Alpaca orders into one reproducible flow that leaves
+    a decision log, cutting manual script stitching and argument comparison, so individual traders or
+    students wanting fast strategy checks with an audit trail would pick it; public materials contain
+    no user feedback confirming this motive.'

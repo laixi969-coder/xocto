@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-18</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-20</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>由主代理直接完成全部读取、审查和编辑，或开发者手工切换到本地命令行代理并自行搬运结果。</dd></div>
+      <div><dt>替代了什么</dt><dd>由主代理直接完成全部读取、审查和编辑，或开发者手工切换到本地命令行工具执行这些步骤。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是代理工作流开始拆分主脑与廉价执行器，以控制上下文和调用成本。切入可面向需要频繁代码审查的团队，按任务或调用量计费，但必须先证明分派结果可追溯、编辑范围可控。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较主代理全量处理或手工切换，它通过 MCP 服务把读取、审查和限定编辑分派给本地代理命令行并保持主代理缓存连续，减少上下文重复加载与手工搬运；主代理成本或上下文压力高的开发团队会在处理大代码库时选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集仓库 README、issue 与 discussion 中关于护栏配置、限定编辑示例和失败处理机制的公开说明。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较主代理全量处理或手工切换，它把读取、审查和限定编辑分派给本地命令行并保持主缓存不中断，减少上下文重复加载与手工切换；主代理成本或上下文压力高的开发团队会在处理代码库时选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集 agent-offload 仓库 README 与 issue 中的护栏配置、限定编辑示例和失败处理说明，确认交付确定性。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
       <p>开发团队在运行主代理处理代码库时，把读取、审查和限定编辑分派给本地代理命令行，同时保留主代理上下文。</p>
-      <p>公开说明指出主代理需保持 KV 缓存不中断，而读取、审查和限定编辑若全部由主代理承担会占用上下文并推高调用成本；这是从产品说明与工作流结构推出的痛点，尚无用户抱怨或案例佐证。</p>
+      <p>公开说明显示主代理需维持不中断的 KV 缓存，若所有读取与审查都交给主代理，会占用上下文并推高调用成本；这是从产品定位与工作流结构推出的痛点，尚无用户抱怨或案例佐证。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决主代理处理代码库时上下文占用与调用成本高的问题，把读取、审查和限定编辑分派给本地代理命令行并保持缓存连续；旧流程与交付对象可还原，属工作流结构推理，尚无用户反馈佐证。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较主代理全量处理或手工切换，它通过 MCP 服务把读取、审查和限定编辑分派给本地代理命令行并保持主代理缓存连续，减少上下文重复加载与手工搬运；主代理成本或上下文压力高的开发团队会在处理大代码库时选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集仓库 README、issue 与 discussion 中关于护栏配置、限定编辑示例和失败处理机制的公开说明。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决主代理处理代码库时上下文与调用成本高的问题，把读取、审查和限定编辑分派给本地执行器并保留主缓存；旧流程与交付对象可还原，属工作流结构推理，尚无用户反馈佐证。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较主代理全量处理或手工切换，它把读取、审查和限定编辑分派给本地命令行并保持主缓存不中断，减少上下文重复加载与手工切换；主代理成本或上下文压力高的开发团队会在处理代码库时选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集 agent-offload 仓库 README 与 issue 中的护栏配置、限定编辑示例和失败处理说明，确认交付确定性。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,31 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决主代理处理代码库时上下文占用与调用成本高的问题，把读取、审查和限定编辑分派给本地代理命令行并保持缓存连续；旧流程与交付对象可还原，属工作流结构推理，尚无用户反馈佐证。</p>
+          <p>它解决主代理处理代码库时上下文与调用成本高的问题，把读取、审查和限定编辑分派给本地执行器并保留主缓存；旧流程与交付对象可还原，属工作流结构推理，尚无用户反馈佐证。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库星标从 87 增至 88 只反映关注度，缺少 issue、讨论或用户反馈说明开发者是否实际采用并持续使用。</p>
+          <p>仓库星标从 87 增至 93 只反映关注度，缺少用户评价、issue 讨论或持续使用证据，无法判断开发者是否真正把它留在工作流里。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/JazzuLu/agent-offload" target="_blank" rel="noopener">agent-offload · 2026-12-10 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源仓库未说明付费方、收费方式或商业服务边界；可能由使用该工具的开发团队自用或企业支持，但这是判断而非已验证事实。</p>
+          <p>开源项目未说明付费方、收费方式或商业服务边界；可能由开发团队自用或企业采购，这是判断而非已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>说明提到机械护栏，但未公开编辑范围限制、失败回退与人工确认机制，限定编辑能否确定性交付仍缺文档支撑。</p>
+          <p>说明提到机械护栏，但未公开编辑范围限制、失败处理与人工确认机制，限定编辑能否确定性交付仍缺可核对材料。</p>
         </article>
       </div>
     </details>
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-18。未发现仅限该覆盖范围。 · 2026-12-18</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-20。未发现仅限该覆盖范围。 · 2026-12-20</p>
       </div>
     </div>
   </section>
@@ -226,7 +229,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1222 个 →
+        AI + 开发 共 1235 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +321,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4134 个案例 · 178 份生意判断</span>
+    <span>4173 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-20</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

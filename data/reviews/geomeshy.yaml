@@ -265,3 +265,54 @@
     has agents emit engine-importable mesh code directly, removing the steps of opening modeling software,
     exporting, and converting formats without needing a GPU; indie developers short on art headcount who
     need to fill prototypes quickly would pick it at the prototype stage.'
+- id: req-full-geomeshy-2026-12-20
+  project_slug: geomeshy
+  level: full
+  reviewed_at: '2026-12-20T01:21:29Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决游戏团队在原型期快速获得可导入引擎网格的需求，痛点在于手工建模、重拓扑与引擎适配耗时且依赖 GPU；公开说明给出“AI 代理写代码、无需 Blender/GPU”的交付路径，结构上成立，但属工作流推理，缺用户痛点与交付质量证据。
+    evidence_ids:
+    - ev-d4189d9dda3f67cd
+    - ev-61b9c0514a3d88e6
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 191 增至 214，说明开发者社区有关注，但星标只反映关注度，不能证明目标美术/开发者持续使用或形成共识；缺 issue、讨论或用户案例说明谁在何种场景采用。
+    evidence_ids:
+    - ev-d4189d9dda3f67cd
+    - ev-61b9c0514a3d88e6
+  - gate: model
+    status: insufficient
+    reason: 公开材料只有开源仓库，未见定价页、许可证商业条款或付费路径；钱可能来自游戏团队 to B 或开源赞助，这是判断而非已验证事实，缺买方与单位经济证据。
+    evidence_ids:
+    - ev-d4189d9dda3f67cd
+  - gate: truth
+    status: insufficient
+    reason: “游戏就绪”与引擎兼容性尚无公开可复现的交付证据，缺导出格式、面数/拓扑质量说明及人工审核边界；代码生成网格能否稳定满足引擎要求仍未知。
+    evidence_ids:
+    - ev-d4189d9dda3f67cd
+    - ev-8e6937c3a0d93bbd
+  next_validation: 追踪 GeoMeshy 仓库的 README、issue 与 discussion，收集用户报告的引擎导入结果、网格质量反馈及是否出现付费或商业使用记录。
+  market: ''
+  job: 独立游戏开发者或小型游戏团队的美术/程序在原型期或批量制作道具、场景件时，需要把网格模型直接导入游戏引擎使用，而不是先做高模再手工重拓扑、减面、导出。
+  job_en: An indie game developer or small-team artist/programmer in prototype or asset-batch mode needs
+    mesh models that can be imported straight into a game engine, rather than building high-poly models
+    and then manually retopologizing, decimating and exporting.
+  pain: 公开材料只说明产品定位为“游戏就绪、无需 Blender/GPU/图像生成器”，未提供用户抱怨或案例；从工作流结构推断，痛点在于传统 3D 资产流程中建模软件操作、重拓扑与引擎适配是重复且耗时的环节，且依赖
+    GPU 或图像生成器会限制无显卡环境下的产出。
+  pain_en: Public materials only state the positioning (game-ready, no Blender/GPU/image generators) without
+    user complaints or cases; inferred from workflow structure, the pain is that modeling-software operation,
+    retopology and engine adaptation are repetitive, time-consuming steps, and GPU or image-generator
+    dependence blocks output in GPU-less environments.
+  current_alternative: 公开材料未描述用户现有做法；按行业常规推断，替代方式是使用 Blender/Maya 等建模软件手工制作，或使用图像/3D 生成器产出后再人工清理与导出。
+  current_alternative_en: Public materials do not describe current user practice; by industry convention
+    the alternatives are manual modeling in Blender/Maya or image/3D generators followed by manual cleanup
+    and export.
+  usage_reason: 推断：相较手工建模或生成器后处理，GeoMeshy 让 AI 代理直接写出网格代码，省去打开建模软件、重拓扑和导出适配这几步，并可在无 GPU 环境运行；因此缺少美术人力或需要快速产出可导入网格的小团队/独立开发者会在原型期选择它。此为结构推理，非用户反馈事实。
+  usage_reason_en: 'Inference: versus manual modeling or post-processing generator output, GeoMeshy has
+    AI agents write mesh code directly, skipping opening modeling software, retopology and export adaptation,
+    and runs without a GPU; small teams or indie developers lacking art headcount or needing importable
+    meshes fast would choose it in prototyping. This is structural reasoning, not user feedback.'

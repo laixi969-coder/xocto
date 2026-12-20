@@ -1,0 +1,440 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f3f4f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1520" media="(prefers-color-scheme: dark)">
+<title>was-this-made-by-ai · x-octo</title>
+<meta name="description" content="内容审核员或平台运营在收到疑似伪造图片时，把图片拖入该静态页面，页面调用内嵌的 FaceOnLive 人脸搜索与 AI/深度伪造检测组件，返回是否为 AI 生成或深度伪造的快速判断；检测准确率与后续处置流程仍待核验。">
+<link rel="canonical" href="https://xocto.vercel.app/p/was-this-made-by-ai.html"><link rel="alternate" hreflang="zh-Hans" href="https://xocto.vercel.app/p/was-this-made-by-ai.html">
+<link rel="alternate" hreflang="en" href="https://xocto.vercel.app/en/p/was-this-made-by-ai.html">
+<link rel="alternate" hreflang="x-default" href="https://xocto.vercel.app/p/was-this-made-by-ai.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="x-octo">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="was-this-made-by-ai · x-octo">
+<meta property="og:description" content="内容审核员或平台运营在收到疑似伪造图片时，把图片拖入该静态页面，页面调用内嵌的 FaceOnLive 人脸搜索与 AI/深度伪造检测组件，返回是否为 AI 生成或深度伪造的快速判断；检测准确率与后续处置流程仍待核验。">
+<meta property="og:url" content="https://xocto.vercel.app/p/was-this-made-by-ai.html"><meta property="og:image" content="https://xocto.vercel.app/logo/logo-on-light.png">
+<meta property="og:image:alt" content="x-octo · AI 应用的生意判断">
+<meta name="twitter:card" content="summary">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="icon" type="image/png" href="../logo/mark-on-light.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@id": "https://xocto.vercel.app/p/was-this-made-by-ai.html#webpage", "@type": "WebPage", "description": "\u5185\u5bb9\u5ba1\u6838\u5458\u6216\u5e73\u53f0\u8fd0\u8425\u5728\u6536\u5230\u7591\u4f3c\u4f2a\u9020\u56fe\u7247\u65f6\uff0c\u628a\u56fe\u7247\u62d6\u5165\u8be5\u9759\u6001\u9875\u9762\uff0c\u9875\u9762\u8c03\u7528\u5185\u5d4c\u7684 FaceOnLive \u4eba\u8138\u641c\u7d22\u4e0e AI/\u6df1\u5ea6\u4f2a\u9020\u68c0\u6d4b\u7ec4\u4ef6\uff0c\u8fd4\u56de\u662f\u5426\u4e3a AI \u751f\u6210\u6216\u6df1\u5ea6\u4f2a\u9020\u7684\u5feb\u901f\u5224\u65ad\uff1b\u68c0\u6d4b\u51c6\u786e\u7387\u4e0e\u540e\u7eed\u5904\u7f6e\u6d41\u7a0b\u4ecd\u5f85\u6838\u9a8c\u3002", "inLanguage": "zh-CN", "isPartOf": {"@id": "https://xocto.vercel.app/#website"}, "name": "was-this-made-by-ai", "url": "https://xocto.vercel.app/p/was-this-made-by-ai.html"}, {"@id": "https://xocto.vercel.app/p/was-this-made-by-ai.html#software", "@type": "SoftwareApplication", "applicationCategory": "AI + \u5546\u4e1a", "dateModified": "2026-12-20", "datePublished": "2026-12-19", "description": "\u5185\u5bb9\u5ba1\u6838\u5458\u6216\u5e73\u53f0\u8fd0\u8425\u5728\u6536\u5230\u7591\u4f3c\u4f2a\u9020\u56fe\u7247\u65f6\uff0c\u628a\u56fe\u7247\u62d6\u5165\u8be5\u9759\u6001\u9875\u9762\uff0c\u9875\u9762\u8c03\u7528\u5185\u5d4c\u7684 FaceOnLive \u4eba\u8138\u641c\u7d22\u4e0e AI/\u6df1\u5ea6\u4f2a\u9020\u68c0\u6d4b\u7ec4\u4ef6\uff0c\u8fd4\u56de\u662f\u5426\u4e3a AI \u751f\u6210\u6216\u6df1\u5ea6\u4f2a\u9020\u7684\u5feb\u901f\u5224\u65ad\uff1b\u68c0\u6d4b\u51c6\u786e\u7387\u4e0e\u540e\u7eed\u5904\u7f6e\u6d41\u7a0b\u4ecd\u5f85\u6838\u9a8c\u3002", "inLanguage": "zh-CN", "mainEntityOfPage": {"@id": "https://xocto.vercel.app/p/was-this-made-by-ai.html#webpage"}, "name": "was-this-made-by-ai", "url": "https://xocto.vercel.app/p/was-this-made-by-ai.html"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://xocto.vercel.app/", "name": "\u4eca\u65e5\u673a\u4f1a", "position": 1}, {"@type": "ListItem", "item": "https://xocto.vercel.app/products.html", "name": "\u673a\u4f1a\u5e93", "position": 2}, {"@type": "ListItem", "item": "https://xocto.vercel.app/p/was-this-made-by-ai.html", "name": "was-this-made-by-ai", "position": 3}]}]}</script><link rel="stylesheet" href="../style.css?v=5474137fbb55">
+<link rel="stylesheet" href="../funding.css?v=5474137fbb55">
+<script>
+  (function () {
+    var saved = localStorage.getItem('xocto-theme');
+    if (saved) document.documentElement.setAttribute('data-theme', saved);
+  })();
+</script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<div class="top">
+  <div class="top-inner">
+    <div class="brand-block">
+      <a class="brand" href="../index.html" aria-label="x-octo 首页"><span>x-octo 首页</span></a>
+      <span class="brand-tag">AI 应用的生意判断</span>
+    </div>
+    <nav class="nav">
+      <a href="../index.html" class=""><svg class="ico" data-ico="home" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M3 11 L12 3 L21 11"/><path d="M5 10 L5 21 L10 21 L10 14 L14 14 L14 21 L19 21 L19 10"/></svg><span>今日机会</span></a>
+      <a href="../products.html" class="on" aria-current="page"><svg class="ico" data-ico="grid" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M3 3 L10 3 L10 10 L3 10 Z"/><path d="M14 3 L21 3 L21 10 L14 10 Z"/><path d="M3 14 L10 14 L10 21 L3 21 Z"/><path d="M14 14 L21 14 L21 21 L14 21 Z"/></svg><span>机会库</span></a>
+      <a href="../funding.html" class=""><svg class="ico" data-ico="trend" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M3 17 L9 11 L13 15 L21 5"/><path d="M15 5 L21 5 L21 11"/></svg><span>AI 融资</span></a>
+      <a href="../takeaways.html" class=""><svg class="ico" data-ico="bookmark" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M6 3 L18 3 L18 21 L12 16 L6 21 Z"/></svg><span>打法库</span></a>
+    </nav>
+    <div class="top-tools">
+      <a class="lang-btn" href="../en/p/was-this-made-by-ai.html" lang="en"
+         hreflang="en" aria-label="Switch to English"><svg class="ico" data-ico="globe" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12 L21 12"/><path d="M12 3 C15 6 16.5 9 16.5 12 C16.5 15 15 18 12 21 C9 18 7.5 15 7.5 12 C7.5 9 9 6 12 3 Z"/></svg><span>EN</span></a>
+      <button class="theme-btn" id="theme-btn" type="button" aria-label="深色模式">
+        <span class="theme-ico theme-ico-sun" aria-hidden="true"><svg class="ico" data-ico="sun" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2 L12 4"/><path d="M12 20 L12 22"/><path d="M4.93 4.93 L6.34 6.34"/><path d="M17.66 17.66 L19.07 19.07"/><path d="M2 12 L4 12"/><path d="M20 12 L22 12"/><path d="M4.93 19.07 L6.34 17.66"/><path d="M17.66 6.34 L19.07 4.93"/></svg></span>
+        <span class="theme-ico theme-ico-moon" aria-hidden="true"><svg class="ico" data-ico="moon" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M20 15 A8.5 8.5 0 1 1 9 4 A7 7 0 0 0 20 15 Z"/></svg></span>
+        <span>明 / 暗</span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<main id="main">
+<div class="wrap product-desk">
+
+  <header class="lede-bar desk-command product-command">
+    <div class="lede-main">
+      <a class="backlink" href="../products.html">← 机会库</a>
+      <div class="product-title-row">
+        <h1>was-this-made-by-ai</h1>
+      </div>
+      <p class="product-lede">内容审核员或平台运营在收到疑似伪造图片时，把图片拖入该静态页面，页面调用内嵌的 FaceOnLive 人脸搜索与 AI/深度伪造检测组件，返回是否为 AI 生成或深度伪造的快速判断；检测准确率与后续处置流程仍待核验。</p>
+      <div class="meta product-meta">
+<span class="tag sig">收费待核实</span>        <span class="tag">早期</span>
+<span class="tag">开源项目</span><span class="tag">AI + 商业</span>      </div>
+    </div>
+    <dl class="product-kv desk-stats">
+      <div><dt>团队 / 作者</dt><dd>przemekadamski84-boop</dd></div>
+      <div><dt>本站首次收录</dt><dd class="num">2026-12-19</dd></div>
+      <div><dt>本站最近更新</dt><dd class="num">2026-12-20</dd></div>
+    </dl>
+  </header>
+
+  <section class="band desk-band product-story">
+    <div class="sec-head desk-sec">
+      <div>
+        <h2>它为什么会被需要</h2>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-20</p>
+      </div>
+    </div>
+    <dl class="decision-list">
+      <div><dt>替代了什么</dt><dd>公开材料未描述旧流程；按任务结构推断，审核员当前依赖肉眼查看图片细节、依赖用户举报，或使用通用图像取证工具与平台自带的风控模型。</dd></div>
+      <div><dt>商业模式</dt><dd>收费待核实</dd></div>
+      <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
+        <p>趋势是深度伪造图片进入日常内容审核，审核员需要随手可用的快速筛查入口。切入可面向内容平台与招聘平台的审核团队，把检测嵌入举报与入驻流程并按次收费，而非停留在公开检测页。</p></dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较肉眼比对细节或切换取证工具，该页面把图片拖入即调用内嵌检测组件返回 AI 生成/深度伪造判断，省去人工逐项比对与工具切换这一步，因此处理大量举报图片的审核员会在初筛环节选择它；仓库星标增长只反映关注度，不构成使用理由。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集 FaceOnLive 官方文档或该仓库 README 中关于 AI/深度伪造检测准确率、误判处理与接口计费的公开说明。</dd></div>
+    </dl>
+    <details class="use-case">
+      <summary>如果你正在做这项工作</summary>
+      <p>内容审核员或招聘、交友平台运营在收到疑似伪造的用户上传照片时，把图片拖入该静态页面，借助内嵌的 FaceOnLive 人脸搜索与 AI/深度伪造检测组件，快速判断图片是否由 AI 生成或深度伪造，再决定是否拦截或转人工复核。</p>
+      <p>公开材料显示该页面以“拖入图片即得快速判断”为核心动作，说明其针对的是 AI 生成与深度伪造图片肉眼难辨、逐张人工核查耗时且易漏判的痛点；但材料未给出审核员抱怨或误判案例，痛点强度属工作流结构推理。</p>
+      <strong>值得试用</strong>
+    </details>
+
+    <details class="product-evidence" open>
+      <summary>我们凭什么这样判断</summary>
+      <div class="product-evidence-grid">
+        <div><span class="field-k">公开事实</span><p>它解决审核员判断图片是否 AI 生成或深度伪造的需求，痛点是肉眼难辨、逐张人工核查耗时易漏判；拖入即得判断的交付闭环清晰，属工作流结构推理，无用户反馈佐证。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较肉眼比对细节或切换取证工具，该页面把图片拖入即调用内嵌检测组件返回 AI 生成/深度伪造判断，省去人工逐项比对与工具切换这一步，因此处理大量举报图片的审核员会在初筛环节选择它；仓库星标增长只反映关注度，不构成使用理由。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集 FaceOnLive 官方文档或该仓库 README 中关于 AI/深度伪造检测准确率、误判处理与接口计费的公开说明。</p></div>
+      </div>
+      <div class="gate-audit">
+        <article class="gate-row">
+          <div class="gate-head">
+            <span class="field-k">价值</span>
+            <strong>已有支持</strong>
+          </div>
+          <p>它解决审核员判断图片是否 AI 生成或深度伪造的需求，痛点是肉眼难辨、逐张人工核查耗时易漏判；拖入即得判断的交付闭环清晰，属工作流结构推理，无用户反馈佐证。</p>
+        </article>
+        <article class="gate-row">
+          <div class="gate-head">
+            <span class="field-k">共识</span>
+            <strong>证据不足</strong>
+          </div>
+          <p>仅有仓库星标从 47 增至 57 的关注度变化，缺少内容平台审核团队采用、用户评价或讨论，无法确认审核场景已形成共识。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/przemekadamski84-boop/was-this-made-by-ai" target="_blank" rel="noopener">was-this-made-by-ai · 2026-12-15 ↗</a>
+          </div>
+        </article>
+        <article class="gate-row">
+          <div class="gate-head">
+            <span class="field-k">模式</span>
+            <strong>证据不足</strong>
+          </div>
+          <p>材料只说明页面内嵌 FaceOnLive 组件，未披露该组件由谁收费、按次还是订阅，也未说明平台采购或审核员自付的路径，付费方属推断。</p>
+        </article>
+        <article class="gate-row">
+          <div class="gate-head">
+            <span class="field-k">求真</span>
+            <strong>证据不足</strong>
+          </div>
+          <p>未披露检测准确率、误判处理与人工复核边界，静态页仅转发第三方组件结果，无法确认审核结论能否确定性交付。</p>
+        </article>
+      </div>
+    </details>
+  </section>
+
+  <section class="band desk-band">
+    <div class="sec-head desk-sec">
+      <div>
+        <h2>中英文生态与跨国机会</h2>
+        <p class="note">市场对照 · 跨国机会</p>
+      </div>
+    </div>
+    <div class="meta">        <span class="tag">内容审核</span><span class="tag">身份验证</span><span class="tag">内容审核员在收到疑似伪造图片时拖入检测页，判断图片是否由 AI 生成或深度伪造</span><span class="tag">招聘或交友平台运营在审核用户上传照片时快速筛查 AI 生成图像</span><span class="tag sig">跨国机会</span><span class="tag sig">开源关注 57</span>    </div>
+    <div class="product-markets">
+      <div class="field">
+        <span class="field-k">英文生态 · English-language market</span>
+        <p>本地供给：早期出现<br>需求证据：尚未核验</p>
+        <p class="note">已覆盖的英文生态公开项目发布与开发者讨论。 · 2026-12-20</p>
+      </div>
+      <div class="field">
+        <span class="field-k">中文生态 · CN</span>
+        <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-20。未发现仅限该覆盖范围。 · 2026-12-20</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band desk-band">
+    <div class="noanalysis">
+      <p class="noanalysis-lead">完整分析尚未完成，可先阅读上方的方向判断。</p>
+      <p class="noanalysis-sub">
+目前公开信息有限，判断会随新证据更新。        它刚被收录，尚缺可验证的使用数据。
+      </p>
+      <p class="noanalysis-sub">
+        同类产品的完整分析：
+        <a href="../p/getopen.html">getopen</a>、        <a href="../p/gtm-cofounder.html">gtm-cofounder</a>      </p>
+    </div>
+  </section>
+
+
+  <section class="band desk-band">
+    <div class="sec-head desk-sec">
+      <div>
+        <h2>可核验公开证据</h2>
+        <p class="note">证据链</p>
+      </div>
+    </div>
+    <ul class="rows desk-list">
+      <li><a href="https://github.com/przemekadamski84-boop/was-this-made-by-ai" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">was-this-made-by-ai</span>
+        <span class="row-desc">开源信息 · 内容审核员或平台运营在收到疑似伪造图片时，把图片拖入该静态页面，页面调用内嵌的 FaceOnLive 人脸搜索与 AI/深度伪造检测组件，返回是否为 AI 生成或深度伪造的快速判断；检测准确率与后续处置流程仍待核验。</span>
+        <span class="row-tail">2026-12-15</span>
+      </div></a></li>
+    </ul>
+  </section>
+
+  <section class="band desk-band">
+    <div class="sec-head desk-sec">
+      <div>
+        <h2>从产品名直接追到一手材料</h2>
+        <p class="note">产品官网缺失或当前链接只是线索时，从这些检索入口继续核验。</p>
+      </div>
+    </div>
+    <ul class="rows desk-list">
+      <li><a href="https://www.google.com/search?q=%22was-this-made-by-ai%22+official+documentation" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">官网与文档</span>
+        <span class="row-tail">↗</span>
+      </div></a></li>
+      <li><a href="https://www.google.com/search?q=%22was-this-made-by-ai%22+pricing+plans" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">定价与套餐</span>
+        <span class="row-tail">↗</span>
+      </div></a></li>
+      <li><a href="https://www.google.com/search?q=%22was-this-made-by-ai%22+customer+reviews+complaints" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">用户评价与抱怨</span>
+        <span class="row-tail">↗</span>
+      </div></a></li>
+      <li><a href="https://www.google.com/search?q=%22was-this-made-by-ai%22+customer+case+study+results" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">客户案例与结果</span>
+        <span class="row-tail">↗</span>
+      </div></a></li>
+      <li><a href="https://www.google.com/search?q=%22was-this-made-by-ai%22+alternatives+comparison" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">替代品与对比</span>
+        <span class="row-tail">↗</span>
+      </div></a></li>
+    </ul>
+  </section>
+
+  <nav class="onward product-onward" aria-label="继续浏览">
+    <div class="sec-head desk-sec">
+      <div><h2>同类产品</h2></div>
+      <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%95%86%E4%B8%9A">
+        AI + 商业 共 752 个 →
+      </a>
+    </div>
+    <ul class="rows desk-list">
+      <li>
+        <a href="../p/getopen.html">
+          <div class="row-head desk-row">
+            <span class="row-name">getopen</span>
+            <span class="row-desc">独立站卖家查清哪个页面带来付费，还能开口问昨天到底发生了什么</span>
+            <span class="row-tail">
+<span class="tag sig">开始收费</span><span class="tag">已分析</span>            </span>
+          </div>
+        </a>
+      </li>
+      <li>
+        <a href="../p/gtm-cofounder.html">
+          <div class="row-head desk-row">
+            <span class="row-name">gtm-cofounder</span>
+            <span class="row-desc">没有商业合伙人的技术创始人，被追问谁会买、为什么付钱、怎么开口</span>
+            <span class="row-tail">
+<span class="tag sig">收费待核实</span><span class="tag">已分析</span>            </span>
+          </div>
+        </a>
+      </li>
+      <li>
+        <a href="../p/discoveredmaterials.html">
+          <div class="row-head desk-row">
+            <span class="row-name">discoveredmaterials</span>
+            <span class="row-desc">用一群 AI 替半导体行业筛新材料，人只审最后能不能进实验室</span>
+            <span class="row-tail">
+<span class="tag sig">收费待核实</span><span class="tag">已分析</span>            </span>
+          </div>
+        </a>
+      </li>
+      <li>
+        <a href="../p/veerhost.html">
+          <div class="row-head desk-row">
+            <span class="row-name">VeerHost</span>
+            <span class="row-desc">网页托管首年每月一美元，用限量名额把先试一下的门槛压到接近零</span>
+            <span class="row-tail">
+<span class="tag sig">开始收费</span><span class="tag">已分析</span>            </span>
+          </div>
+        </a>
+      </li>
+    </ul>
+
+    <div class="pager">
+      <a class="pager-item pager-prev" href="../p/vendo.html">
+        <span class="pager-k">上一个</span>
+        <span class="pager-n">Vendo</span>
+      </a>
+
+      <a class="pager-item pager-next" href="../p/agentic-resource-discovery.html">
+        <span class="pager-k">下一个</span>
+        <span class="pager-n">Agentic Resource Discovery</span>
+      </a>
+    </div>
+  </nav>
+
+</div>
+
+<script>
+  (function () {
+    var prev = document.querySelector('.pager-prev');
+    var next = document.querySelector('.pager-next');
+    document.addEventListener('keydown', function (e) {
+      if (e.metaKey || e.ctrlKey || e.altKey) return;
+      var tag = (e.target.tagName || '').toLowerCase();
+      if (tag === 'input' || tag === 'textarea') return;
+      if (e.key === 'ArrowLeft' && prev) location.href = prev.href;
+      if (e.key === 'ArrowRight' && next) location.href = next.href;
+    });
+  })();
+</script>
+</main>
+
+<aside class="analytics-consent" id="analytics-consent" hidden aria-label="帮助我们改进 x-octo">
+  <p><strong>帮助我们改进 x-octo</strong> 允许后，我们会用匿名汇总数据了解哪些页面有用、读者从哪里来以及停留多久。</p>
+  <div class="analytics-consent-actions">
+    <button class="linkish" id="analytics-decline" type="button">暂不允许</button>
+    <button class="consent-allow" id="analytics-allow" type="button">允许统计</button>
+  </div>
+</aside>
+
+<button class="totop" id="totop" type="button" aria-label="回到顶部">
+  <svg aria-hidden="true" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3v10M3 8l5-5 5 5"/></svg>
+</button>
+
+<div class="wrap">
+  <footer>
+    <span>x-octo · AI 应用的生意判断</span>
+    <span>·</span>
+    <span>4173 个案例 · 178 份生意判断</span>
+    <span class="gen">数据截至 2026-12-20</span>
+    <span>·</span>
+    <a href="../reports.html">判断档案</a>
+    <span>·</span>
+    <a href="../methodology.html">方法与口径</a>
+    <span>·</span>
+    <a href="../privacy.html">隐私与统计</a>
+  </footer>
+</div>
+
+<script>
+  // 回到顶部：列表页很长，滚下去之后没有回头的路
+  (function () {
+    var btn = document.getElementById('totop');
+    var ticking = false;
+    function update() {
+      btn.classList.toggle('show', window.scrollY > window.innerHeight);
+      ticking = false;
+    }
+    window.addEventListener('scroll', function () {
+      if (!ticking) { ticking = true; requestAnimationFrame(update); }
+    }, { passive: true });
+    btn.addEventListener('click', function () {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  })();
+
+  // 主题切换：aria-pressed 要在初始就说对当前状态，
+  // 不然读屏用户听到的是"未按下"而实际正在暗色模式
+  (function () {
+    var btn = document.getElementById('theme-btn');
+    var el = document.documentElement;
+    function current() {
+      return el.getAttribute('data-theme') ||
+        (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    }
+    function sync() { btn.setAttribute('aria-pressed', current() === 'dark' ? 'true' : 'false'); }
+    sync();
+    btn.addEventListener('click', function () {
+      var next = current() === 'dark' ? 'light' : 'dark';
+      el.setAttribute('data-theme', next);
+      localStorage.setItem('xocto-theme', next);
+      sync();
+    });
+    // 没手动选过的时候跟随系统，系统变了状态也要跟着变
+    window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', function () {
+      if (!el.getAttribute('data-theme')) sync();
+    });
+  })();
+
+  // 访问统计默认关闭。用户明确同意后才加载第三方脚本，拒绝也会被记住。
+  (function () {
+    var choiceKey = 'xocto-analytics-consent';
+    var measurementId = 'G-T8XFHL174W';
+    var clarityProjectId = 'y1spwygzjf';
+    var banner = document.getElementById('analytics-consent');
+    var choice = localStorage.getItem(choiceKey);
+    var enabled = false;
+
+    window.xoctoTrack = function (name, params) {
+      if (typeof window.gtag === 'function') window.gtag('event', name, params || {});
+    };
+
+    function loadScript(src) {
+      var script = document.createElement('script');
+      script.async = true;
+      script.src = src;
+      document.head.appendChild(script);
+    }
+
+    function enable() {
+      if (enabled) return;
+      enabled = true;
+      loadScript('/_vercel/insights/script.js');
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { window.dataLayer.push(arguments); };
+      window.gtag('js', new Date());
+      window.gtag('config', measurementId);
+      loadScript('https://www.googletagmanager.com/gtag/js?id=' + measurementId);
+      (function(c, l, a, r, i, t, y) {
+        c[a] = c[a] || function() { (c[a].q = c[a].q || []).push(arguments); };
+        t = l.createElement(r); t.async = 1; t.src = 'https://www.clarity.ms/tag/' + i;
+        y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
+      })(window, document, 'clarity', 'script', clarityProjectId);
+      bindEvents();
+    }
+
+    function bindEvents() {
+      document.addEventListener('click', function (event) {
+        var product = event.target.closest('a.card, .pick-id, .name a, .card-list a');
+        if (product) {
+          window.xoctoTrack('select_content', { content_type: 'product', item_id: product.getAttribute('href') });
+          return;
+        }
+        var report = event.target.closest('.obs-item, .pick-cta, .report-list a');
+        if (report) window.xoctoTrack('select_content', { content_type: 'daily_observation', item_id: report.getAttribute('href') });
+      });
+    }
+
+    if (choice === 'granted') enable();
+    else if (!choice) banner.hidden = false;
+
+    document.getElementById('analytics-allow').addEventListener('click', function () {
+      localStorage.setItem(choiceKey, 'granted');
+      banner.hidden = true;
+      enable();
+    });
+    document.getElementById('analytics-decline').addEventListener('click', function () {
+      localStorage.setItem(choiceKey, 'denied');
+      banner.hidden = true;
+    });
+  })();
+</script>
+
+</body>
+</html>

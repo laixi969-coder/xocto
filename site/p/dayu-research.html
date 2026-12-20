@@ -82,7 +82,7 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-19</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-20</p>
       </div>
     </div>
     <dl class="decision-list">
@@ -90,22 +90,22 @@
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是投研中的 AI 使用开始从聊天问答转向可追溯的数据契约和工具链。切入可从券商、基金或独立研究者的公告与财务数据整理做起，把来源记录和复核步骤做成交付物；但需先核验数据覆盖、分析动作和付费方。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：dayu-research 用数据契约约束输入字段与来源记录，使 AI 在结构化材料上产出可回溯的底稿，减少手工搬运和事后逐条追溯来源的步骤；需要反复整理多家公司资料的投研人员会因此选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集 dayu-research 仓库 README 与文档中的示例数据契约、输入数据来源说明和人工复核流程，确认交付闭环是否可复现。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较手工表格加聊天式 AI，dayu-research 用数据契约约束输入字段与来源记录，使 AI 在结构化材料上产出可追溯底稿，减少手工搬运和事后回溯来源的步骤；需要反复整理多家公司资料的投研人员会因此选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集 dayu-research 仓库 README 与文档中的示例数据契约、输入数据来源和人工复核流程说明。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>投资研究人员在撰写公司研究底稿时，把分散的财报、公告和市场数据整理成结构化材料，并让 AI 在带来源记录的前提下辅助分析，最终交付可复核、可追溯的研究结论。</p>
-      <p>投研材料分散在公告、财务表和市场数据中，手工搬运与核对耗时；直接让 AI 总结又难以追溯来源和计算过程，复核成本高。公开材料只给出产品定位，痛点强度属工作流结构推理。</p>
+      <p>投资研究人员在整理某家公司的财报、公告与市场数据时，用 Python 工具和数据契约把材料结构化，再让 AI 辅助生成带来源记录、可供同事复核的研究底稿。</p>
+      <p>投研材料分散在公告、财报和市场数据中，手工搬运与核对耗时；直接让 AI 总结又难以追溯来源和计算过程，复核成本高。公开材料只给出仓库定位，未提供用户抱怨或案例，痛点为工作流结构推理。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决投研资料分散、手工整理耗时以及 AI 结论难追溯的问题；数据契约与 Python 工具指向可复核底稿，痛点刚性来自研究结论必须可追溯这一工作流要求，属结构推理而非用户口述。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：dayu-research 用数据契约约束输入字段与来源记录，使 AI 在结构化材料上产出可回溯的底稿，减少手工搬运和事后逐条追溯来源的步骤；需要反复整理多家公司资料的投研人员会因此选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集 dayu-research 仓库 README 与文档中的示例数据契约、输入数据来源说明和人工复核流程，确认交付闭环是否可复现。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决投研资料分散、手工整理耗时以及 AI 结论难追溯的问题，数据契约与 Python 工具指向可复核的研究底稿；此为工作流结构推理，仓库描述未给出用户抱怨或案例。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较手工表格加聊天式 AI，dayu-research 用数据契约约束输入字段与来源记录，使 AI 在结构化材料上产出可追溯底稿，减少手工搬运和事后回溯来源的步骤；需要反复整理多家公司资料的投研人员会因此选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集 dayu-research 仓库 README 与文档中的示例数据契约、输入数据来源和人工复核流程说明。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,34 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决投研资料分散、手工整理耗时以及 AI 结论难追溯的问题；数据契约与 Python 工具指向可复核底稿，痛点刚性来自研究结论必须可追溯这一工作流要求，属结构推理而非用户口述。</p>
+          <p>它解决投研资料分散、手工整理耗时以及 AI 结论难追溯的问题，数据契约与 Python 工具指向可复核的研究底稿；此为工作流结构推理，仓库描述未给出用户抱怨或案例。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/noho/dayu-research" target="_blank" rel="noopener">dayu-research · 2026-12-13 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库星标从 62 增至 77 只说明开发者关注度上升，材料没有投研人员评价、客户案例或持续使用记录，无法确认该工作流已形成采用共识。</p>
+          <p>仓库星标从 62 增至 83 只说明开发者关注度上升，材料没有投研人员评价、客户案例或持续使用证据，无法确认工作流共识。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/noho/dayu-research" target="_blank" rel="noopener">dayu-research · 2026-12-13 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>材料未披露定价、付费方或商业交付方式；开源仓库本身不能证明券商、基金或独立研究者会付费，这是判断而非已验证事实。</p>
+          <p>材料未说明定价、付费方或商业交付方式；开源仓库本身不能证明券商、基金或独立研究者会付费，这是判断而非已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>数据契约的具体字段、输入数据来源、AI 分析动作与人工复核边界均未在公开材料中展开，交付能否稳定发生仍缺可复现证据。</p>
+          <p>数据契约的具体字段、数据来源、AI 分析动作和人工复核边界未在材料中展开，交付确定性仍缺公开文档支撑。</p>
         </article>
       </div>
     </details>
@@ -157,7 +163,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-19。未发现仅限该覆盖范围。 · 2026-12-19</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-20。未发现仅限该覆盖范围。 · 2026-12-20</p>
       </div>
     </div>
   </section>
@@ -226,7 +232,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%95%86%E4%B8%9A">
-        AI + 商业 共 744 个 →
+        AI + 商业 共 752 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +324,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4134 个案例 · 178 份生意判断</span>
+    <span>4173 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-20</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

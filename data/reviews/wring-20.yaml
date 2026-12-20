@@ -40,3 +40,45 @@
   usage_reason_en: 'Inference: Wring performs detection and masking offline before pasting, removing manual
     find-and-replace and reducing the risk of secrets reaching AI tools, so developers handling logs with
     keys would prefer it.'
+- id: req-full-wring-20-2026-12-20
+  project_slug: wring-20
+  level: full
+  reviewed_at: '2026-12-20T01:23:26Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 摘要描述了粘贴前脱敏的任务，但全部引用证据均为“wring”一词的词典释义，与密钥脱敏、开发者痛点或现有替代行为无关；缺少任何可归因到该产品的公开事实，无法确认需求与痛点。
+    evidence_ids:
+    - ev-fcad6d3a524a091d
+    - ev-aa6759409a8f28ce
+    - ev-a44bf839ae813e77
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Wring 2.0 的官方产品页或发布说明（含识别范围、离线机制与定价），替换当前仅有的词典释义证据。
+  market: ''
+  job: 开发者在调试或向 AI 助手提问时，需要把日志、配置或代码片段交给模型，同时避免密钥等敏感信息外泄。
+  job_en: While debugging or asking an AI assistant, developers need to hand logs, configuration or code
+    snippets to a model without leaking secrets.
+  pain: 公开材料未提供任何用户痛点证据：所引证据全部是英文词典对“wring”一词的释义，与密钥脱敏无关；摘要中的“痛点”只是产品功能描述，不能当作痛点事实。
+  pain_en: 'No user pain evidence is provided: every cited source is a dictionary definition of the word
+    ''wring'', unrelated to secret redaction; the summary''s ''pain'' is only a product feature description,
+    not pain evidence.'
+  current_alternative: 公开材料未记录任何现有替代行为（如手工删改、正则脚本或干脆不粘贴），无法确认开发者当前如何绕过该问题。
+  current_alternative_en: No current alternative behavior is documented (manual editing, regex scripts,
+    or avoiding pasting), so how developers currently work around the problem is unknown.
+  usage_reason: 无法从公开证据说明用户为何选择它：证据中没有产品页面、用户反馈或客户案例，只有词典释义，无法建立“具体动作减少哪一步负担”的因果链。
+  usage_reason_en: 'No public evidence explains why users would choose it: there is no product page, user
+    feedback, or customer case, only dictionary definitions, so no causal link from a concrete action
+    to reduced burden can be established.'

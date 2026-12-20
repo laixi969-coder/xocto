@@ -88,3 +88,54 @@
   usage_reason_en: 'Inference: compared with manual one-by-one export, it renders HTML templates directly
     to MP4 and uses batch export and render presets to reduce repetitive work; production teams needing
     reliable batch output would choose it.'
+- id: req-full-hyperframes-studio-plus-2026-12-20
+  project_slug: hyperframes-studio-plus
+  level: full
+  reviewed_at: '2026-12-20T01:21:35Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 HTML 模板视频的批量渲染与导出需求，痛点在于逐条剪辑导出和模板改动后重跑多版本；公开材料仅给出功能描述，价值判断属工作流结构推理，模板编辑与人工确认流程仍缺公开说明。
+    evidence_ids:
+    - ev-25139f9ac6f5c18f
+    - ev-a5b8f363e7172c49
+  - gate: consensus
+    status: insufficient
+    reason: 仓库关注数约 203–205 且基本持平，只能说明开发者关注，缺少用户评价、客户案例或持续使用证据，无法判断是否形成强场景共识。
+    evidence_ids:
+    - ev-25139f9ac6f5c18f
+    - ev-10a9f02868d1aea6
+    - ev-c2ec505b4d09066d
+  - gate: model
+    status: insufficient
+    reason: 开源分支未披露定价、付费路径或商业交付方式，收入可能来自托管、支持或服务，这是判断而非已验证事实；中文生态检索未发现相关供给。
+    evidence_ids:
+    - ev-25139f9ac6f5c18f
+    - ev-b24d029eb82ca65c
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明渲染失败处理、输出质量与人工确认边界，批量导出的确定性交付尚不能核验；作为社区分支，与上游的差异维护也缺少公开记录。
+    evidence_ids:
+    - ev-25139f9ac6f5c18f
+    - ev-a5b8f363e7172c49
+  next_validation: 收集该仓库的发布说明、README 使用文档与 issue/discussion，核验批量渲染流程、失败处理、与上游 HyperFrames 的差异及实际用户反馈。
+  market: ''
+  job: 视频制作人员在需要把一批 HTML 模板（如数据驱动的片头、字幕卡、信息图动画）转成成片时，打开该工具渲染 MP4 并批量导出，交付可直接发布的视频文件。
+  job_en: Video producers who need to turn a batch of HTML templates (data-driven intros, caption cards,
+    infographic animations) into finished videos open this tool to render MP4 and batch-export publishable
+    files.
+  pain: 公开材料只说明它是 HTML 写、渲染 MP4 的编辑器分支并附带批量导出与渲染预设；据此推断，旧流程中每条视频都要在剪辑软件里手工套模板、逐条导出，模板一改就要重跑多个版本，重复劳动且版本一致性难保证。
+  pain_en: Public material only states it is a fork of an HTML-to-MP4 editor with batch export and render
+    presets; by inference, the old workflow requires manually applying templates and exporting one by
+    one in an editor, and any template change forces re-rendering multiple versions, creating repetitive
+    work and version-consistency risk.
+  current_alternative: 在传统剪辑软件里手工套模板逐条导出，或自行编写无头浏览器/FFmpeg 渲染脚本，或直接使用上游 HyperFrames 原版。
+  current_alternative_en: Manually applying templates and exporting one by one in traditional editors,
+    writing custom headless-browser/FFmpeg render scripts, or using the upstream HyperFrames original.
+  usage_reason: 推断：相较手工逐条导出或自写脚本，它把 HTML 模板直接渲染为 MP4，并以批量导出和额外渲染预设减少重复操作与脚本维护；需要稳定批量出片的制作团队在模板改动后重跑多版本时会选择它。
+  usage_reason_en: 'Inference: compared with manual one-by-one export or self-written scripts, it renders
+    HTML templates directly to MP4 and uses batch export plus extra render presets to cut repetitive steps
+    and script maintenance; production teams needing reliable batch output would choose it when re-running
+    multiple versions after a template change.'

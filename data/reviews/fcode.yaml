@@ -41,3 +41,45 @@
   usage_reason_en: 'Inference: fcode puts the CLI, terminal UI, desktop app and MCP/ACP connections in
     one runtime and includes /swarm collaboration, potentially reducing interface switching and manual
     task splitting; developers needing multi-agent coordination may choose it for that reason.'
+- id: req-full-fcode-2026-12-20
+  project_slug: fcode
+  level: full
+  reviewed_at: '2026-12-20T01:21:10Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决开发者在本地运行编码代理并协调多代理任务的需求，但所引证据均为地理数据 FCode 编码表与 Fcode Labs 公司，与产品无关，痛点、旧替代与不采用后果均无公开事实支撑，无法形成结构判断。
+    evidence_ids:
+    - ev-6063aefba064af90
+    - ev-02f1c36bb3edacd7
+    - ev-5aed8b80c1c8659c
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 fcode 官方仓库或官网的 README、发布说明与 issue 讨论，核验其编码代理的实际交付结果、人工确认流程与安全边界。
+  market: ''
+  job: 开发者在本地终端或桌面环境中，把代码库修改、命令执行和多代理协作任务交给编码代理，并通过 MCP、ACP 接入外部工具完成开发工作。
+  job_en: Developers assign codebase edits, command execution and multi-agent tasks to a coding agent
+    in a local terminal or desktop environment, connecting external tools via MCP and ACP to complete
+    development work.
+  pain: 公开材料未提供任何用户痛点证据；现有证据全部指向地理数据 FCode 编码表与 Fcode Labs 公司，与编码代理产品无关，无法确认开发者遇到的具体困难。
+  pain_en: 'No user-pain evidence is available: all cited sources concern NHD geographic FCode attribute
+    lists and Fcode Labs, unrelated to a coding-agent product, so the specific developer difficulty cannot
+    be established.'
+  current_alternative: 公开材料未记录开发者当前如何绕过该问题；仅能从产品描述推测其面对的是现有编码代理 CLI 或编辑器插件，但无证据支持。
+  current_alternative_en: Public materials record no current workaround; only the product description
+    hints at existing coding-agent CLIs or editor plugins, which is unsupported by evidence.
+  usage_reason: 无法判断：缺少任何与 fcode 编码代理相关的用户反馈、案例或可复现交付结果，无法说明相较旧做法减少了哪一步负担。
+  usage_reason_en: 'Cannot be determined: there is no user feedback, case or reproducible delivery result
+    tied to the fcode coding agent, so no reduction of burden versus existing practice can be explained.'

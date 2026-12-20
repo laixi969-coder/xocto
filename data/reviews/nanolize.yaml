@@ -353,3 +353,52 @@
     and selects behavior paths to preserve, receiving a runnable repo at roughly half the code size, removing
     the step of file-by-file selection and behavior verification, so developers maintaining large libraries
     and using coding agents frequently would choose it when the agent needs to understa'
+- id: req-full-nanolize-2026-12-20
+  project_slug: nanolize
+  level: full
+  reviewed_at: '2026-12-20T01:22:09Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决大型仓库交给 AI 编码助手时上下文窗口有限、token 成本高而只能截取部分文件的需求与痛点；公开说明支持“重写为保留所选行为的精简仓库”这一交付闭环，属于工作流结构推理，尚无用户反馈或量化损失。
+    evidence_ids:
+    - ev-57ec62b934789f95
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料仅显示项目有 Discord/微信社区入口和 27 个 公开代码仓库 仓库，说明存在关注与组织活动，但未提供目标用户持续使用、部署或复用的证据，无法判断共识是否形成。
+    evidence_ids:
+    - ev-ad7c1fe44caa6697
+    - ev-84a88f576358fd8b
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或单位经济；钱可能来自使用该工具的开发者个人、企业研发团队或开源赞助，但这是判断而非已验证事实，付费路径尚未核验。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 公开说明承诺保留用户勾选的行为并输出可运行仓库，但未见可复现的测试结果、行为保持验证方法或人工/安全边界说明，交付确定性尚缺公开证据。
+    evidence_ids:
+    - ev-57ec62b934789f95
+  next_validation: 追踪 NVlabs/nanolize 仓库的 issue、discussion 与发布说明，收集用户报告的实际仓库压缩案例、行为保持验证结果及部署/付费线索。
+  market: ''
+  job: 维护大型代码库的开发者或工程师，在把项目交给 AI 编码助手前，需要处理整个仓库的代码材料，将其压缩成仍可运行、且保留所选行为路径的精简仓库，以便 LLM 在有限上下文内理解完整项目。
+  job_en: Developers or engineers maintaining large repositories need to process the whole codebase before
+    handing it to an AI coding assistant, compressing it into a runnable slim repository that preserves
+    selected behavior paths so the LLM can understand the full project within a limited context window.
+  pain: 公开材料显示，大型仓库超出 LLM 上下文窗口或推高推理 token 成本时，用户只能截取部分文件；这会丢失项目整体结构，使 AI 助手难以基于完整代码作答。该痛点由上下文限制与成本约束直接推出，属于工作流结构推理，公开材料未给出频率或量化损失。
+  pain_en: Public materials indicate that when a large repository exceeds the LLM context window or raises
+    inference token costs, users can only select partial files; this loses overall project structure and
+    prevents the assistant from reasoning over the full codebase. The pain follows structurally from context
+    and cost constraints; public materials give no frequency or quantified loss.
+  current_alternative: 当前替代方式是手动挑选或截取部分文件、依赖检索式上下文拼接，或直接让 AI 助手处理不完整仓库；公开材料未记录这些做法的具体使用比例或用户抱怨。
+  current_alternative_en: The current alternative is manually selecting or truncating files, relying on
+    retrieval-based context stitching, or feeding the assistant an incomplete repository; public materials
+    do not record usage shares or user complaints about these practices.
+  usage_reason: 推断：相较手动截取文件，Nanolize 接收整个仓库并输出约一半代码量、保留用户勾选行为的可运行精简仓库，减少逐文件筛选和上下文拼接的负担，并让 LLM 看到完整项目结构；因此维护大型仓库、需要把完整项目交给
+    AI 助手的开发者会在上下文受限或 token 成本敏感时选择它。公开材料未提供用户反馈或采用数据来证实这一动机。
+  usage_reason_en: 'Inference: compared with manually truncating files, Nanolize takes the whole repository
+    and outputs a runnable slim repository with roughly half the code while preserving user-selected behaviors,
+    reducing file-by-file selection and context stitching and letting the LLM see the full project structure.
+    Developers maintaining large repositories who need to hand the whole project to an AI assistant would
+    choose it when context limits or token costs bind. Public materials provide '

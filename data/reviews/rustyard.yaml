@@ -91,3 +91,53 @@
     installs in one click with checksum verification, reducing search, comparison, and install-verification
     steps; developers or agents needing quick evaluation or bulk acquisition of Rust alternatives would
     choose it in such scenarios.'
+- id: req-full-rustyard-2026-12-20
+  project_slug: rustyard
+  level: full
+  reviewed_at: '2026-12-20T01:22:49Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 Rust 应用查找、安装与更新的统一入口需求，痛点是应用分散在仓库与发布页、代理无法直接检索；这是工作流结构推理，尚无用户反馈佐证，安装与审核机制未披露。
+    evidence_ids:
+    - ev-b2d67e3862b317b4
+    - ev-6cc98f1ce6996e15
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有项目自述与目录收录，未见开发者评价、采用案例或讨论，无法判断场景共识是否形成；目录收录本身不是持续使用证据。
+    evidence_ids:
+    - ev-92f31cd384e66e4a
+    - ev-c05cc2b6370528d3
+  - gate: model
+    status: insufficient
+    reason: 项目自述为免费开源，未披露定价、赞助或付费路径，买方可能是开发者、企业或赞助方，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-d064cd5572bdac8b
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明应用审核、安全验证、签名与安装交付边界，无法核验承诺能否确定性交付；MCP 与 REST 接口的实际可用性也未见文档佐证。
+    evidence_ids:
+    - ev-c05cc2b6370528d3
+    - ev-b2d67e3862b317b4
+  next_validation: 收集 rustyard 官方仓库 README 与文档，核验应用审核、安全验证、安装流程及 MCP/REST 接口的实际可用性。
+  market: ''
+  job: Rust 开发者或 AI 代理在需要替换日常桌面工具、或为自动化流程获取 Rust 应用时，处理分散在各仓库与发布页的应用清单，完成查找、安装与更新。
+  job_en: Rust developers or AI agents replacing everyday desktop tools, or fetching Rust apps for automated
+    workflows, handle app listings scattered across repositories and release pages to find, install, and
+    update them.
+  pain: 公开材料只说明 Rust 应用分散在代码仓库、个人站点与各平台发布页，缺少统一入口；开发者需逐个来源比对替代品并手工安装，AI 代理也无法直接检索可安装清单。这是基于任务结构的推断，尚无用户抱怨或反馈佐证。
+  pain_en: Public material only shows Rust apps scattered across repositories, personal sites, and platform
+    release pages without a unified entry; developers must compare alternatives source by source and install
+    manually, and AI agents cannot directly query an installable listing. This is inferred from task structure,
+    with no user complaints or feedback yet.
+  current_alternative: 从 公开代码仓库 仓库、个人网站、各平台发布页或通用包管理器分别查找、下载并手工安装，替代品对比靠自行搜索。
+  current_alternative_en: Searching, downloading, and manually installing separately from public code
+    repository repositories, personal sites, platform release pages, or general package managers, with
+    alternative comparison done by ad-hoc search.
+  usage_reason: 推断：相较逐个来源查找和手工安装，rustyard 通过统一注册表列出 Rust 替代品，并以 REST API 与 MCP 服务器让代理直接检索和获取，减少来源切换与手工下载这一步；需要批量替换工具或让代理自动获取应用的开发者会在此时选择它。
+  usage_reason_en: 'Inference: versus source-by-source searching and manual installation, rustyard lists
+    Rust alternatives in one registry and exposes a REST API and MCP server so agents can query and fetch
+    directly, removing source switching and manual downloads; developers replacing tools at scale or letting
+    agents fetch apps would choose it then.'

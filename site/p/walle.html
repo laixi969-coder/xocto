@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-19</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-20</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>手动执行 git status、git clean 或逐个删除残留文件，或干脆忽略未追踪产物任其堆积；公开材料未记录用户实际采用的替代流程。</dd></div>
+      <div><dt>替代了什么</dt><dd>手动运行 git status 逐条检查、逐个删除残留文件，或依赖代理自身的清理行为。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>编码代理的本地残留正在成为新的数字卫生需求，类似当年清理浏览器缓存。切入：从编码代理生态的配套工具做起，绑定高频使用场景；下一步可观察是否出现按清理量或团队席位收费的 SaaS 化版本。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较逐条检查 git 状态再手动删除，Walle 以本地菜单栏工具在会话结束后一次性扫描并清理代理残留，省去逐项核对与删除的步骤，并降低残留混入提交的风险；因此高频使用编码代理、且在意工作区干净的开发者会在会话结束时选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 Walle 仓库的 issue 与 discussion，收集用户报告的清理结果、误删或安全边界反馈，以核验交付确定性与持续使用。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：Walle 以本地菜单栏工具和 skill 形式自动扫描并清理代理残留，省去开发者逐条检查版本状态和逐个删除的步骤，因此频繁使用编码代理、希望会话后工作区保持干净的开发者会在每次会话结束时选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪该仓库的 issue 与 discussion，确认用户报告的清理范围、误删风险与人工确认边界。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>日常用 Claude Code、Codex 等编码代理改代码的开发者，在代理会话结束后处理本地仓库里被代理留下的临时文件、残留配置和未追踪产物，把工作区恢复到可提交、可继续开发的状态。</p>
-      <p>编码代理会在本地目录写入临时文件、残留配置和未追踪产物，开发者需要逐条检查 git 状态并手动删除，否则这些残留会混入提交、污染 diff 或长期堆积；公开材料只给出产品说明，痛点强度属工作流结构推理。</p>
+      <p>日常使用 Claude Code、Codex 等编码代理的开发者，在会话结束后处理代理在本地目录留下的临时文件、残留配置和未追踪产物，需要把工作区恢复到干净状态。</p>
+      <p>公开说明称编码代理会在本地目录留下临时文件、残留配置和未追踪产物；不清理会污染版本状态、干扰后续提交，而逐条检查版本状态或逐个删除是重复的手工负担（结构推理）。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决编码代理在本地目录留下临时文件、残留配置和未追踪产物后需逐条检查删除的需求，不清理会污染 diff 或混入提交；公开仓库说明其以本地工具在会话后扫描清理，属工作流结构推理，痛点强度尚无用户反馈佐证。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较逐条检查 git 状态再手动删除，Walle 以本地菜单栏工具在会话结束后一次性扫描并清理代理残留，省去逐项核对与删除的步骤，并降低残留混入提交的风险；因此高频使用编码代理、且在意工作区干净的开发者会在会话结束时选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 Walle 仓库的 issue 与 discussion，收集用户报告的清理结果、误删或安全边界反馈，以核验交付确定性与持续使用。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决编码代理会话后本地目录残留临时文件与未追踪产物、需手动逐条清理的需求；公开说明给出输入与清理动作，不清理会污染版本状态，属工作流结构推理，尚无用户抱怨佐证。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：Walle 以本地菜单栏工具和 skill 形式自动扫描并清理代理残留，省去开发者逐条检查版本状态和逐个删除的步骤，因此频繁使用编码代理、希望会话后工作区保持干净的开发者会在每次会话结束时选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪该仓库的 issue 与 discussion，确认用户报告的清理范围、误删风险与人工确认边界。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,31 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决编码代理在本地目录留下临时文件、残留配置和未追踪产物后需逐条检查删除的需求，不清理会污染 diff 或混入提交；公开仓库说明其以本地工具在会话后扫描清理，属工作流结构推理，痛点强度尚无用户反馈佐证。</p>
+          <p>它解决编码代理会话后本地目录残留临时文件与未追踪产物、需手动逐条清理的需求；公开说明给出输入与清理动作，不清理会污染版本状态，属工作流结构推理，尚无用户抱怨佐证。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库收藏数从 637 升至 647 后回落至 646，说明英文开发者社区持续关注，但收藏与关注属规模信号，不能证明目标用户已将其留在工作流或持续使用。</p>
+          <p>仓库星标从 640 增至 651 仅说明开发者关注，缺少 issue、discussion 或用户反馈证明目标用户已持续使用或形成场景共识。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/sidharthrajaram/walle" target="_blank" rel="noopener">Walle · 2026-12-02 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料只有开源仓库与本地工具定位，未披露定价、付费主体或任何收入路径；这是商业证据缺口，不反推需求不存在。</p>
+          <p>材料未说明该本地工具是否有付费版本、赞助或企业授权路径，谁付钱与单位经济均未公开，这是商业证据缺口而非需求不成立。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>产品承诺自动扫描并清理代理残留，但公开材料未给出可复现的清理结果、误删边界或人工确认机制，交付确定性尚缺证据。</p>
+          <p>未披露清理范围、误删风险与人工确认边界，无法确认自动清理能否稳定交付而不破坏用户文件。</p>
         </article>
       </div>
     </details>
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-19。未发现仅限该覆盖范围。 · 2026-12-19</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-20。未发现仅限该覆盖范围。 · 2026-12-20</p>
       </div>
     </div>
   </section>
@@ -226,7 +229,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1222 个 →
+        AI + 开发 共 1235 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +321,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4134 个案例 · 178 份生意判断</span>
+    <span>4173 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-20</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

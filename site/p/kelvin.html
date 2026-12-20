@@ -82,21 +82,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-19</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-20</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>工程师目前主要使用 KiCad 自带的图形界面和命令行工具处理工程文件。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未说明工程师当前用什么方式处理 KiCad 工程文件；只能从产品摘要推断为 KiCad 自带图形界面与命令行工具，但无证据支持。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>问题已识别，需求强度未明</strong>
         <p>趋势：PCB 设计工具开始出现可脚本化、可自动化的开源替代。切入：从需要批量处理 KiCad 工程文件的硬件团队进入，卖自动化版图检查或文件转换，而不是再做一个通用 EDA 界面。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：若 Kelvin 能以代码方式打开并保存 KiCad 10 文件，工程师可把重复的版图操作写成脚本，减少手工点击；但公开材料未说明 AI 能力或自动化范围，尚不能确认它比 KiCad 自带工具更省事。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>查看 Kelvin 仓库的 README 与 issue，确认其 AI 相关能力、KiCad 10 文件兼容范围和实际使用反馈。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：若 Kelvin 能以代码方式打开并保存 KiCad 10 文件，工程师可把重复版图操作写成脚本；但公开材料未说明 AI 动作、自动化范围或交付结果，无法确认它相较 KiCad 自带工具减少哪一步负担。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 Kelvin 项目仓库的 README、release 说明与 issue/discussion，确认其 KiCad 10 文件读写范围、脚本化接口与真实使用反馈。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
       <p>硬件工程师在修改已有电路板设计时，需要打开并保存 KiCad 10 工程文件，并希望用脚本或自动化方式处理版图。</p>
-      <p>公开材料未提供任何用户痛点证据；现有 EDA 工具以图形界面为主、批量或脚本化修改不便只是摘要中的推断，没有用户抱怨、workaround 或客户案例支撑。</p>
+      <p>公开材料未提供任何关于 KiCad 工程文件手工重复操作、脚本化不便或版图批量处理痛点的用户证据；现有证据均为温度单位“开尔文”的百科与词典条目，与 PCB 设计无关。</p>
       <strong>值得拆解</strong>
     </details>
 
@@ -104,8 +104,8 @@
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">公开事实</span><p>硬件工程师在修改已有电路板时用 Kelvin 打开并保存 KiCad 10 工程文件，以 Rust 实现 PCB 设计操作；公开材料未说明 AI 在其中承担什么动作，具体流程和交付仍待核验。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：若 Kelvin 能以代码方式打开并保存 KiCad 10 文件，工程师可把重复的版图操作写成脚本，减少手工点击；但公开材料未说明 AI 能力或自动化范围，尚不能确认它比 KiCad 自带工具更省事。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>查看 Kelvin 仓库的 README 与 issue，确认其 AI 相关能力、KiCad 10 文件兼容范围和实际使用反馈。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：若 Kelvin 能以代码方式打开并保存 KiCad 10 文件，工程师可把重复版图操作写成脚本；但公开材料未说明 AI 动作、自动化范围或交付结果，无法确认它相较 KiCad 自带工具减少哪一步负担。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 Kelvin 项目仓库的 README、release 说明与 issue/discussion，确认其 KiCad 10 文件读写范围、脚本化接口与真实使用反馈。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -157,7 +157,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-19。未发现仅限该覆盖范围。 · 2026-12-19</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-20。未发现仅限该覆盖范围。 · 2026-12-20</p>
       </div>
     </div>
   </section>
@@ -183,23 +183,28 @@
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://github.com/hridaya423/kelvin" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">Kelvin</span>
-        <span class="row-desc">采用信号</span>
-        <span class="row-tail">2026-12-19</span>
-      </div></a></li>
       <li><a href="https://en.wikipedia.org/wiki/Kelvin" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">en.wikipedia.org</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
       </div></a></li>
-      <li><a href="https://www.metric-conversions.org/temperature/kelvin-to-celsius.htm" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">metric-conversions.org</span>
+      <li><a href="https://www.britannica.com/science/kelvin" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">britannica.com</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
       </div></a></li>
-      <li><a href="https://www.britannica.com/science/kelvin" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">britannica.com</span>
+      <li><a href="https://www.merriam-webster.com/dictionary/kelvin" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">merriam-webster.com</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://github.com/hridaya423/kelvin" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">Kelvin</span>
+        <span class="row-desc">采用信号</span>
+        <span class="row-tail">2026-12-19</span>
+      </div></a></li>
+      <li><a href="https://www.metric-conversions.org/temperature/kelvin-to-celsius.htm" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">metric-conversions.org</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
       </div></a></li>
@@ -241,7 +246,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1222 个 →
+        AI + 开发 共 1235 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -293,9 +298,9 @@
         <span class="pager-n">Keen Code</span>
       </a>
 
-      <a class="pager-item pager-next" href="../p/livediff.html">
+      <a class="pager-item pager-next" href="../p/lambda-vpn.html">
         <span class="pager-k">下一个</span>
-        <span class="pager-n">livediff</span>
+        <span class="pager-n">Lambda VPN</span>
       </a>
     </div>
   </nav>
@@ -333,7 +338,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4134 个案例 · 178 份生意判断</span>
+    <span>4173 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-20</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

@@ -310,3 +310,48 @@
     a local-first assistant that keeps data inside the boundary could remove the need to self-host models
     and redact data, so compliance-constrained developers might choose it; however, public materials provide
     no user adoption evidence.'
+- id: req-full-lumo-2026-12-20
+  project_slug: lumo
+  level: full
+  reviewed_at: '2026-12-20T01:21:48Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开证据只说明 Proton Lumo 是隐私优先的加密 AI 助手，未出现开发者、Agent 协作、插件或私有部署的任何用户任务与痛点记录；候选摘要描述的工作流与所引证据不对应，连需求与痛点都无法从公开材料还原。
+    evidence_ids:
+    - ev-c563ceaec5d5ec6f
+    - ev-1019c3e2c6a121c1
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 lumo 项目官网与仓库的部署文档、README 及 issue/discussion，确认是否存在本地模型、插件与私有部署的实际使用记录，并核对所引证据是否指向同一产品。
+  market: ''
+  job: 候选摘要描述的是数据敏感团队的开发者在本机或内网用本地模型与插件搭建多 Agent 协作流、私有部署后交付内网可运行的 Agent 工作流；但公开证据只覆盖 Proton 的隐私优先 AI
+    助手，未出现任何开发者、Agent 编排或私有部署场景。
+  job_en: The candidate summary describes developers in data-sensitive teams building multi-agent workflows
+    on local or intranet models with plugins and private deployment; however, the public evidence only
+    covers Proton's privacy-first AI assistant and shows no developer, agent-orchestration, or private-deployment
+    scenario.
+  pain: 公开材料仅称 Lumo 提供无日志政策与零访问加密、不记录对话，属于隐私担忧的泛化表述；没有用户反馈、案例或旧流程记录说明数据敏感团队在搭建 Agent 工作流时具体卡在哪一步、不解决会付出什么代价。
+  pain_en: Public materials only state that Lumo offers a no-logs policy and zero-access encryption and
+    does not record conversations, a generic privacy concern; no user feedback, case, or old-workflow
+    record shows where data-sensitive teams actually get stuck when building agent workflows or what the
+    cost of not solving it is.
+  current_alternative: 公开材料未说明用户目前如何完成这项工作；可观察到的只有 Proton 账号登录入口，无法据此还原被替代的旧做法。
+  current_alternative_en: Public materials do not show how users complete this job today; the only observable
+    item is a Proton account sign-in entry, which cannot reconstruct the replaced practice.
+  usage_reason: 公开事实只支持“对话不被记录、零访问加密”这一隐私卖点，无法说明相较旧做法减少了哪一步负担或改善了哪项可核对结果，因此用户为何选择它仍属推断而非有依据的判断。
+  usage_reason_en: Public facts support only the privacy claim of unrecorded, zero-access encrypted chats
+    and cannot show which step burden is reduced or which checkable result improves versus the old practice,
+    so why users choose it remains inference rather than a grounded judgment.

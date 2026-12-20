@@ -82,21 +82,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-19</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-20</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Public materials do not state how users do this today; by workflow inference the old approach is checking usage account by account, manually editing configs to switch sessions, and relying on generic proxies or translation tools.</dd></div>
+      <div><dt>What it replaces</dt><dd>Public materials do not describe current alternatives; structurally inferred as checking each account&#39;s built-in Antigravity usage view, manually reading request logs and config files, or writing ad-hoc scripts, with proxy and account switching handled by hand.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>Trend: quota management and multi-account ops for platform AI tools are moving from hand-written scripts to productized utilities. Entry: extend the pattern to other multi-account AI platforms, charging per seat or per usage tier.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: instead of checking accounts one by one and editing configs by hand, it reads local request logs and account configs, aggregates per-account token consumption, and switches the active session directly, removing manual tallying and config edits; developers juggling multiple Antigravity accounts are more likely to choose it.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: versus manual per-account checking, the tool reads local request logs and account configs directly, aggregates token consumption per account into a verifiable report, and switches the active session in one place, removing the manual log and config inspection step; developers running parallel accounts and managing quota would choose it when quota is tight or reconciling usage.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>AI application developers using Google Antigravity handle local request logs and account configs to see per-account quota and token consumption, switch the active session across accounts, and read the UI in their own language while doing daily coding and usage checks.</p>
-      <p>The public description targets opaque quota and token usage, manual multi-account switching, and an English-only UI; however, no user complaints, frequency, or cost of not solving it are published, so pain intensity is a structural inference rather than user testimony.</p>
+      <p>AI application developers using Google Antigravity who run multiple accounts, a proxy and continuous model calls need to read request logs and account configs, aggregate quota and token consumption per account, and switch the active session to reconcile usage and schedule accounts.</p>
+      <p>Public materials list features only, with no user complaints; inferred from workflow structure, parallel accounts scatter quota and token consumption, leaving developers without a unified view, risking interrupted calls when quota runs out or accounts switch, and forcing manual log and config inspection to reconcile usage.</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -104,7 +104,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>A local-first toolkit for Google Antigravity developers: token dashboards, multi-account switching, standalone proxy, and 12-language UI. It aggregates token consumption across accounts and outputs verifiable usage reports.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: instead of checking accounts one by one and editing configs by hand, it reads local request logs and account configs, aggregates per-account token consumption, and switches the active session directly, removing manual tallying and config edits; developers juggling multiple Antigravity accounts are more likely to choose it.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: versus manual per-account checking, the tool reads local request logs and account configs directly, aggregates token consumption per account into a verifiable report, and switches the active session in one place, removing the manual log and config inspection step; developers running parallel accounts and managing quota would choose it when quota is tight or reconciling usage.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -157,7 +157,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-19</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-20</p>
       </div>
     </div>
   </section>
@@ -226,7 +226,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1222 in AI + Dev →
+        1235 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +318,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4134 cases · 178 business reads</span>
+    <span>4173 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-20</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

@@ -40,3 +40,47 @@
   usage_reason_en: 'Inference: compared with manual step-by-step work or custom scripts, bob''s dependency-free
     single file lets agents directly invoke modeling, lighting and path tracing actions, removing environment
     setup and script writing, so teams needing batch scene output would try it in agent workflows.'
+- id: req-full-bob-2026-12-20
+  project_slug: bob
+  level: full
+  reviewed_at: '2026-12-20T01:20:34Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开证据全部指向 HiBob 人事系统与 Bob's Discount Furniture 家具零售，与三维建模、布光、路径追踪无关，无法还原用户任务、痛点与旧替代，价值结构无事实支撑。
+    evidence_ids:
+    - ev-a655706de8be2a91
+    - ev-57abbfc2d710960a
+    - ev-42b58486236cae61
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 定位 bob 项目自身的官方仓库或发布页（而非同名 HiBob、Bob's Discount Furniture 页面），收集其 README、issue 与 discussion
+    中代理调用建模、布光与渲染的复现记录或用户反馈。
+  market: ''
+  job: 三维美术或游戏开发者在需要让 AI 代理批量生成或修改场景时，处理模型、灯光与渲染参数，产出可检查的 3D 场景或渲染图。
+  job_en: 3D artists or game developers who need an AI agent to batch-generate or modify scenes, processing
+    models, lighting and render settings to produce inspectable 3D scenes or renders.
+  pain: 公开材料未提供任何用户痛点证据：现有证据全部指向 HiBob 人事系统与 Bob's Discount Furniture 家具零售，与三维建模、布光或路径追踪无关，无法确认代理操作三维场景的痛点强度。
+  pain_en: 'No user pain evidence is available: all cited sources point to HiBob HR software and Bob''s
+    Discount Furniture retail, unrelated to 3D modeling, lighting or path tracing, so the intensity of
+    any agent-operates-3D-scene pain cannot be established.'
+  current_alternative: 公开材料未记录任何现有替代方式；按任务结构推断，旧做法可能是人工在 Blender 等建模软件中操作，或开发者自写脚本调用渲染引擎，但无证据支持。
+  current_alternative_en: No current alternative is documented; by task structure one might infer manual
+    work in modeling software such as Blender or custom scripts calling a render engine, but this is unsupported
+    by evidence.
+  usage_reason: 无法给出有依据的使用理由：现有证据与产品无关，既无用户反馈也无客户案例说明为何选择它；仅能从“单文件无依赖”推测可能减少环境配置，但这属于推断且缺乏任务闭环证据。
+  usage_reason_en: 'No evidence-based usage reason can be given: the cited sources are unrelated to the
+    product, with no user feedback or customer cases explaining adoption; only the ''single dependency-free
+    file'' hints at reduced setup, which is inference without evidence of a task loop.'

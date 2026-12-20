@@ -86,3 +86,51 @@
     weather, warnings, forecasts, and historical data into unified CLI, AI Skill, and MCP interfaces,
     reducing data integration and format conversion steps, so developers needing quick access to Chinese
     meteorological data would choose it.'
+- id: req-full-qc-meteo-2026-12-20
+  project_slug: qc-meteo
+  level: full
+  reviewed_at: '2026-12-20T01:22:35Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者接入中国城市天气、预警与数值预报时来源分散、格式不一的痛点，输入—动作—结构化交付闭环清晰；此为工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-e99e0e0fbea0cfad
+    - ev-963c78327c63fa52
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星标从 160 增至 178 的关注度信号，缺少用户评价、issue 讨论或客户案例，无法判断是否被持续采用。
+    evidence_ids:
+    - ev-e99e0e0fbea0cfad
+    - ev-963c78327c63fa52
+  - gate: model
+    status: insufficient
+    reason: 公开材料标注免费，但未说明数据授权、更新频率与收费方式，买方与付费路径不明，属判断而非已验证事实。
+    evidence_ids:
+    - ev-e99e0e0fbea0cfad
+  - gate: truth
+    status: insufficient
+    reason: 多源气象数据与预警的授权合规性、更新频率和服务稳定性缺少公开说明，承诺能否确定性交付尚未核验。
+    evidence_ids:
+    - ev-e99e0e0fbea0cfad
+    - ev-963c78327c63fa52
+  next_validation: 收集 qc-meteo 仓库 README 与部署文档中关于数据来源授权、更新频率与服务稳定性的公开说明。
+  market: ''
+  job: 开发者在构建天气相关应用或让 AI 代理查询气象数据时，需要把中国 3577 个城市的实时天气、中央气象台预警、ECMWF/GFS/GRAPES 数值预报与 ERA5 历史数据接入自己的程序，并拿到可直接使用的结构化结果。
+  job_en: Developers building weather-related applications, or letting AI agents query meteorological
+    data, need to pull Chinese city-level weather, CMA warnings, ECMWF/GFS/GRAPES numerical forecasts
+    and ERA5 history into their own programs as structured output.
+  pain: 公开材料显示这些数据分散在多个来源、格式与授权口径不一；对开发者而言，逐个对接、解析和清洗是重复且易错的接入负担（此为工作流结构推理，非用户口述）。
+  pain_en: Public material shows the data is spread across multiple sources with inconsistent formats
+    and licensing; for developers, integrating, parsing and cleaning each source is repetitive and error-prone
+    work (workflow inference, not user testimony).
+  current_alternative: 调用商业天气 API、抓取气象网站页面，或自行对接多个数据源并编写解析脚本。
+  current_alternative_en: Calling commercial weather APIs, scraping weather websites, or integrating multiple
+    data sources with self-written parsing scripts.
+  usage_reason: 推断：相较自行抓取与拼接多源数据，它把城市天气、预警、数值预报与历史数据封装成零依赖 CLI、AI Skill 与远程 MCP 三种入口，开发者无需再写抓取与格式转换代码即可直接拿到结构化结果，因此需要快速接入中国气象数据的开发者会选择它。
+  usage_reason_en: 'Inference: instead of scraping and stitching sources, it packages city weather, warnings,
+    forecasts and history behind a zero-dependency CLI, an AI Skill and a remote MCP server, so developers
+    skip scraping and format-conversion code and get structured output directly; that is why developers
+    needing quick access to Chinese meteorological data would choose it.'

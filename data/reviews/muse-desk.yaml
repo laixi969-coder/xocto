@@ -320,3 +320,54 @@
     state sync, removing the re-login and window/profile-switching steps on every switch; users maintaining
     several Muse AI accounts who switch often would choose it when handling multiple accounts'' sessions
     in parallel.'
+- id: req-full-muse-desk-2026-12-20
+  project_slug: muse-desk
+  level: full
+  reviewed_at: '2026-12-20T01:22:04Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是同时操作多个 Muse AI 账号时反复登录、切换浏览器配置文件与会话丢失的摩擦；Muse AI 自身不提供多账号统一工作区，不解决的代价是每次切换都要重建登录态。这是基于产品定位与任务结构的工作流推理，尚无用户抱怨原文佐证。
+    evidence_ids:
+    - ev-4b209c31a97230bd
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从 113 增至 126 说明开发者社区持续关注，但收藏与关注只反映关注度，不能证明目标用户已把它留在工作流或形成持续采用；缺少 issue、discussion 或用户评价说明实际使用场景。
+    evidence_ids:
+    - ev-4b209c31a97230bd
+    - ev-a737146203f2b289
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或收入路径；按开源桌面工具形态，钱可能来自个人用户捐赠、付费分发或团队授权，这是判断而非已验证事实，缺少定价页或采购记录。
+    evidence_ids:
+    - ev-4b209c31a97230bd
+  - gate: truth
+    status: insufficient
+    reason: 产品承诺一键切换与状态同步，但公开材料未提供部署文档、可复现演示或 issue 记录来验证同步是否稳定发生，也未说明多账号操作与 Muse AI 服务条款之间的安全与合规边界。
+    evidence_ids:
+    - ev-4b209c31a97230bd
+  next_validation: 追踪 公开代码仓库 仓库 Uki1206/muse-desk 的 issue 与 discussion，确认是否有用户报告实际多账号使用场景、替代的旧流程及同步稳定性问题。
+  market: ''
+  job: 同时运营多个 Muse AI 账号的用户（如内容创作者、AI 工具重度使用者或小团队运营者）在需要并行处理多个账号的会话与登录状态时，打开 MuseDesk 桌面端，把各账号的登录态与会话集中到一个界面，完成一键切换与状态同步，得到即时可用的多账号工作区。
+  job_en: Users who run several Muse AI accounts at once (content creators, heavy AI-tool users, or small-team
+    operators) open the MuseDesk desktop app when they need to work across multiple accounts' sessions
+    and login states, consolidating them into one interface to switch accounts and sync state, ending
+    with an immediately usable multi-account workspace.
+  pain: 公开材料只给出产品定位（多账号桌面管理器），未提供用户抱怨原文；从任务结构推断，痛点是多账号并行时反复登录、切换浏览器配置文件、会话状态丢失带来的中断与时间损耗，且 Muse AI 本身不提供多账号统一工作区。
+  pain_en: Public materials give only the product positioning (a multi-account desktop manager) with no
+    verbatim user complaints; inferred from the task structure, the pain is repeated logins, browser-profile
+    switching, and lost session state when running accounts in parallel, plus Muse AI itself offering
+    no unified multi-account workspace.
+  current_alternative: 公开材料未记录用户现有做法；结构上可推断的替代方式是多个浏览器配置文件、无痕窗口、手动登出再登录，或分别在不同设备上维护各账号。
+  current_alternative_en: Public materials do not record current user practice; structurally inferable
+    alternatives are multiple browser profiles, incognito windows, manual logout/login, or maintaining
+    accounts on separate devices.
+  usage_reason: 推断：相较手动切换浏览器配置文件或反复登录，MuseDesk 把各账号登录态与会话保存在桌面端并支持一键切换与状态同步，省去每次重新登录和重建会话这一步，因此需要频繁在多个
+    Muse AI 账号间往返的用户会在并行操作时选择它；该动机尚无用户反馈或案例直接证实。
+  usage_reason_en: 'Inference: compared with manually switching browser profiles or re-logging in, MuseDesk
+    keeps each account''s login state and session in the desktop app with one-click switching and state
+    sync, removing the re-login and session-rebuild step, so users who shuttle between several Muse AI
+    accounts would pick it during parallel work; this motive is not yet directly confirmed by user feedback
+    or cases.'

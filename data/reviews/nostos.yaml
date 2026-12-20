@@ -218,3 +218,47 @@
   usage_reason_en: 'Inference: if persistent 3D scene memory truly keeps the environment consistent on
     return and lets actors keep moving, prototype makers who revisit the same world might save rebuild
     steps; however, public materials provide no user feedback or reproducible test supporting that choice.'
+- id: req-full-nostos-2026-12-20
+  project_slug: nostos
+  level: full
+  reviewed_at: '2026-12-20T01:22:13Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决可探索虚拟场景无法反复进入、角色状态不延续的问题，但公开证据全部指向同名餐厅与古希腊文学概念，没有任何材料支持目标用户、痛点或现有替代方式，需求结构无法从公开事实还原。
+    evidence_ids:
+    - ev-5c45154f053bbdcf
+    - ev-df7086a6dfc8f932
+    - ev-e30f549266d7dd21
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 nostos 产品官网、开源仓库或发布页的公开材料，核验其是否真实存在并披露目标用户、使用场景与持久 3D 场景记忆的可复现演示。
+  market: ''
+  job: 独立游戏开发者或互动内容创作者在制作可反复探索的虚拟场景原型时，需要让场景与角色在用户离开后仍保持一致，以完成可玩原型或演示内容。
+  job_en: Indie game developers or interactive content creators building explorable virtual-scene prototypes
+    need scenes and actors to remain consistent after the user leaves, so they can finish a playable prototype
+    or demo.
+  pain: 公开材料未提供任何用户痛点证据；候选摘要所称“生成式工具多产出一次性画面、场景无法反复进入、角色状态不延续”属于产品能力描述，不是用户抱怨或采用行为。
+  pain_en: No public user-pain evidence is provided; the claimed pain that generative tools produce one-off
+    images and scenes cannot be re-entered is a product-capability description, not a user complaint or
+    adoption behavior.
+  current_alternative: 公开材料未记录目标用户当前如何绕过该问题；候选摘要提到的“手工搭建 3D 场景、用游戏引擎逐项配置、拼接视频与图像素材”没有对应证据支持。
+  current_alternative_en: No public material records how target users currently work around this problem;
+    the claimed alternatives of hand-building 3D scenes, configuring items in a game engine, or stitching
+    video and image assets are unsupported by evidence.
+  usage_reason: 无法从公开证据说明用户为何会选择它；现有证据均指向同名餐厅或古希腊文学概念，与产品功能、用户任务和替代方案无关。
+  usage_reason_en: Public evidence cannot explain why users would choose it; all available evidence points
+    to a same-named restaurant or the Ancient Greek literary concept, unrelated to the product's function,
+    user task, or alternatives.

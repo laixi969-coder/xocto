@@ -312,3 +312,52 @@
   usage_reason_en: 'Inference: compared with cloud chat, TensorFold runs inference locally on the phone
     GPU (Vulkan), so users need no network, pay no per-use fees, and keep conversation data on-device;
     Android users in network-limited or privacy-sensitive situations would therefore choose it.'
+- id: req-full-tensorfold-android-2026-12-20
+  project_slug: tensorfold-android
+  level: full
+  reviewed_at: '2026-12-20T01:23:12Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 Android 用户在离线或隐私敏感场景下与本地模型对话的需求，痛点是无网不可用、上传云端有泄露顾虑、按量计费；公开仓库确认 Vulkan 本地推理引擎存在，交付路径可确定。此为工作流结构推理，尚无用户抱怨或采用记录。
+    evidence_ids:
+    - ev-d3df2400e33d8634
+    - ev-195389f5ba48a2a6
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有引擎仓库与官网发布说明，未见目标用户的使用反馈、下载量或持续使用证据；社区关注度不能证明离线对话场景已被稳定采用。
+    evidence_ids:
+    - ev-b6170e8489bbd0a5
+    - ev-d3df2400e33d8634
+  - gate: model
+    status: insufficient
+    reason: App 为 AGPL-3.0、引擎为 Apache 2.0，公开材料未见定价、付费主体或收入路径；可能靠捐赠、企业支持或 to VC，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-879b40b023dac4bd
+    - ev-e5cb61e567374008
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未给出 35B 模型在手机 GPU 上的实测速度、内存占用与可复现部署文档，交付能否在常见机型上确定发生尚缺证据；安全与人工边界也未说明。
+    evidence_ids:
+    - ev-b6170e8489bbd0a5
+    - ev-195389f5ba48a2a6
+  next_validation: 追踪 TensorFold 公开代码仓库 仓库的 issue/discussion 与 release notes，收集 Android 端 Vulkan 推理的实测机型、速度与用户反馈，确认离线对话场景的实际使用与替代旧流程。
+  market: ''
+  job: Android 用户在无网络、弱网或不便把内容上传云端的场景下，用语音或文字向手机本地运行的 Qwen 模型提问、整理笔记或处理敏感材料，需要当场得到回答且数据不出设备。
+  job_en: Android users in offline, weak-network or privacy-sensitive situations use voice or text to
+    query a Qwen model running on the phone's GPU, needing an immediate answer while keeping data on-device.
+  pain: 公开材料只说明引擎支持 Metal/CUDA/Vulkan 本地推理，未记录用户抱怨；结构推理是：云端对话在无网时不可用，敏感内容上传第三方有泄露顾虑，按量计费也带来成本负担。
+  pain_en: Public materials only state the engine supports Metal/CUDA/Vulkan local inference and record
+    no user complaints; by structural inference, cloud chat is unusable offline, uploading sensitive content
+    to third parties raises leak concerns, and per-token billing adds cost.
+  current_alternative: 公开材料未记录用户现有做法；结构推理的替代是云端聊天 App（需联网、数据上传）、手机端小型模型或通用本地推理工具（需自行配置模型与后端）。
+  current_alternative_en: Public materials do not record current user practice; by structural inference
+    the alternatives are cloud chat apps (need network, upload data), small on-device models, or generic
+    local inference tools requiring manual model and backend setup.
+  usage_reason: 推断：相较云端 App，它把推理放在手机 GPU 上，用户无需联网、无需上传对话内容即可获得回答，因此无网或处理敏感材料时会选择它；相较自行配置本地推理工具，App 直接提供语音/文字对话入口，省去模型与后端配置步骤。
+  usage_reason_en: 'Inference: versus cloud apps it runs inference on the phone GPU so users get answers
+    without network or uploading conversations, which is why offline or sensitive-material users would
+    pick it; versus self-configured local inference tools, the app offers a direct voice/text chat entry,
+    removing model and backend setup.'

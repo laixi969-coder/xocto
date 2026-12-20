@@ -87,3 +87,56 @@
   usage_reason_en: 'Inference: if OCR Arena lets users upload their own samples and directly get side-by-side
     recognition results, it removes the step of integrating each service and manually collating comparisons,
     so developers selecting or migrating OCR would try it on real documents.'
+- id: req-full-ocr-arena-2026-12-20
+  project_slug: ocr-arena
+  level: full
+  reviewed_at: '2026-12-20T01:22:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 OCR 选型时厂商演示与真实文档不符、逐个接入测试成本高的问题；公开材料仅说明 OCR 对字体和图像敏感，价值结构由工作流推理成立，具体评测流程尚未披露。
+    evidence_ids:
+    - ev-27666e53b738693c
+    - ev-39c0d10f00d67121
+    - ev-ab2b09776e629d1f
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有 OCR 技术背景和单服务在线工具，没有 OCR Arena 的用户反馈、客户案例或重复使用证据，无法判断谁在使用及是否持续使用。
+    evidence_ids:
+    - ev-27666e53b738693c
+    - ev-39c0d10f00d67121
+    - ev-ab2b09776e629d1f
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、付费方或按次收费方式；开发者工具可能由个人或团队付费，但这是推断，公开材料中的免费在线 OCR 工具不能说明 OCR Arena 的收费路径。
+    evidence_ids:
+    - ev-943010918c8f0963
+    - ev-46e8deeb11e03d29
+  - gate: truth
+    status: insufficient
+    reason: 未说明评测是否可复现、是否保留样本、结果如何评分，交付确定性尚无法核对；公开材料只证明 OCR 识别本身存在，不能证明对比评测的交付质量。
+    evidence_ids:
+    - ev-27666e53b738693c
+    - ev-ab2b09776e629d1f
+  next_validation: 收集 OCR Arena 官方页面或文档中的评测流程、支持模型与定价信息，确认其是否允许用户上传自有样本并输出可复现的对比结果。
+  market: ''
+  job: 开发者在选型或上线前，把同一批扫描件、票据或文档图片交给多个 OCR 服务，比较识别结果，以决定采用或更换哪套方案。
+  job_en: Before selection or launch, developers feed the same batch of scans, receipts, or document images
+    to multiple OCR services and compare recognition results to decide which option to adopt or switch
+    to.
+  pain: OCR 准确率高度依赖文档版式、语言和图像质量，厂商演示难以代表真实样本；逐个接入测试需要写脚本、整理结果，选型成本高。公开材料只说明 OCR 技术本身对字体和图像敏感，未提供用户抱怨或选型成本数据，此痛点为工作流结构推理。
+  pain_en: OCR accuracy depends heavily on document layout, language, and image quality, so vendor demos
+    poorly represent real samples; testing each service requires scripting and result collation, making
+    selection costly. Public materials only show OCR's sensitivity to fonts and images, not user complaints
+    or selection-cost data; this pain is a workflow-structure inference.
+  current_alternative: 开发者通常自行写脚本调用多个 OCR 接口并人工比对输出，或依赖厂商公开基准和口碑；公开材料中的 iLovePDF、OnlineOCR 等在线工具只做单次识别，不提供多服务对比。
+  current_alternative_en: Developers typically write scripts to call multiple OCR APIs and compare outputs
+    manually, or rely on vendor-published benchmarks and word of mouth; public online tools such as iLovePDF
+    and OnlineOCR only perform single-service recognition, not multi-service comparison.
+  usage_reason: 推断：若 OCR Arena 能让用户上传自有样本并直接得到并排结果，就省去逐个接入和人工整理比对这一步，因此正在做 OCR 选型或迁移的开发者会在真实文档上试用它。公开材料未披露其输入格式、评分方式和交付报告，采用动机尚无用户反馈支持。
+  usage_reason_en: 'Inference: if OCR Arena lets users upload their own samples and directly get side-by-side
+    results, it removes the step of integrating each service and manually collating comparisons, so developers
+    selecting or migrating OCR would try it on real documents. Public materials do not disclose its input
+    formats, scoring, or report delivery, and adoption motivation lacks user feedback.'

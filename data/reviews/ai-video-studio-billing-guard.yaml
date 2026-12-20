@@ -316,3 +316,53 @@
     spending controls, CoreGold uses USDT top-up, per-cycle spending locks, and expiry reminders to reduce
     the burden of payment rejection and forgotten renewals; thus non-US subscribers blocked by risk controls
     and needing cost control would choose it at checkout.'
+- id: req-full-ai-video-studio-billing-guard-2026-12-20
+  project_slug: ai-video-studio-billing-guard
+  level: full
+  reviewed_at: '2026-12-20T01:20:19Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决非美区创作者订阅 Sora、Runway、Midjourney 时被跨境风控拒付、多账号连坐及忘记取消续费的痛点；公开材料给出 USDT 充值虚拟卡、周期锁额与到期提醒的交付闭环，属工作流结构推理，痛点刚性较高。
+    evidence_ids:
+    - ev-30e826769b440b96
+    - ev-bd6378ea85683b3a
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库记录显示 57–86 个收藏，说明社区注意到该产品，但收藏数只反映关注度，不能证明目标创作者已持续使用或形成稳定共识；缺少用户评价或客户案例。
+    evidence_ids:
+    - ev-f899c43783a4dca4
+    - ev-ee387c2254f9d98f
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、开卡费、充值手续费或付费主体；按虚拟卡业务结构推断收入可能来自 to C 创作者的开卡与充值费，但这是判断而非已验证事实，存在依赖融资叙事的风险。
+    evidence_ids:
+    - ev-30e826769b440b96
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未提供可复现的结账成功率、风控规避机制说明或安全边界文档；多账号隔离与风控规避仍待核验，交付能否确定发生缺少公开证据。
+    evidence_ids:
+    - ev-bd6378ea85683b3a
+    - ev-58835c310a82dac8
+  next_validation: 追踪 CoreGold 官网定价页与客户案例，确认开卡/充值费率、付费主体及结账成功率等公开交付证据。
+  market: ''
+  job: 非美区的内容创作者、研究者和独立开发者在订阅 Sora、Runway Gen-3、Midjourney 等仅接受美区支付方式的 AI 视频/图像工具时，需要一张能通过结账风控的支付卡，并希望按订阅周期控制额度、避免忘记取消续费。
+  job_en: Non-US content creators, researchers, and indie developers subscribing to US-only AI video/image
+    tools such as Sora, Runway Gen-3, and Midjourney need a payment card that passes checkout risk controls,
+    with per-cycle spending caps and renewal reminders.
+  pain: 公开材料称非美区创作者因跨境风控被拒，无法直接订阅上述平台；同时存在多账号渲染连坐和忘记取消续费的风险。这些痛点属于支付失败与资金损失，刚性较高，但公开证据未给出发生频率或损失金额。
+  pain_en: Public materials state that non-US creators are declined by cross-border risk controls and
+    cannot directly subscribe to these platforms, with additional risks of multi-account rendering linkage
+    and forgotten renewals. These are payment-failure and money-loss pains with high rigidity, though
+    public evidence gives no frequency or loss amounts.
+  current_alternative: 公开材料未说明用户当前如何绕过，结构上可推断的替代方式包括借用他人美区卡、使用其他虚拟卡服务、通过代购或共享账号订阅，以及手动管理续费提醒。
+  current_alternative_en: Public materials do not state how users currently work around this; structurally
+    inferable alternatives include borrowing a US card, using other virtual card services, buying through
+    resellers or shared accounts, and manually tracking renewals.
+  usage_reason: 推断：相较借用他人卡或代购，CoreGold 通过 USDT 充值生成可直接用于上述平台结账的虚拟卡，并按订阅周期锁定额度、设置到期提醒，减少结账被拒和忘记取消续费这两步负担；非美区且无法直接订阅的创作者会在首次订阅或续费时选择它。
+  usage_reason_en: 'Inference: compared with borrowing a card or using resellers, CoreGold issues a virtual
+    card funded by USDT that can be used directly at these platforms'' checkout, with per-cycle caps and
+    expiry reminders, reducing checkout declines and forgotten renewals; non-US creators unable to subscribe
+    directly would choose it at first subscription or renewal.'

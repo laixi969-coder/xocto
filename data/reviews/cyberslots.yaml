@@ -40,3 +40,48 @@
   usage_reason_en: 'Inference: consolidating several agents'' sessions into one desktop window reduces
     switching between terminals and manual aggregation, so developers running multiple agents and comparing
     outputs would try it; the material does not describe the presentation or provide user feedback.'
+- id: req-full-cyberslots-2026-12-20
+  project_slug: cyberslots
+  level: full
+  reviewed_at: '2026-12-20T01:20:48Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多编码代理并行时切换界面、人工比对输出的负担，旧做法是开多个终端手动切换，痛点具体；此为工作流结构推理，材料未给出用户抱怨或采用数据。
+    evidence_ids:
+    - ev-5c67c6fd83299053
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 52 个星标，没有用户评价、issue 讨论或采用案例，无法判断开发者是否持续使用；星标只反映关注度。
+    evidence_ids:
+    - ev-5c67c6fd83299053
+  - gate: model
+    status: insufficient
+    reason: 开源项目，材料未说明付费路径、商业主体或收入来源，谁付钱尚不清楚；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-5c67c6fd83299053
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明会话呈现、结果对比或合并的具体交付方式，也未说明多代理并行时的安全与人工边界。
+    evidence_ids:
+    - ev-5c67c6fd83299053
+  next_validation: 收集该仓库的 README 与 issue 讨论，确认多代理会话的呈现与结果对比方式，以及是否有用户报告实际使用。
+  market: ''
+  job: 开发者在同一台电脑上并行运行 Codex、Claude Code、Kimi Code 等多个编码代理时，需要在一个窗口内查看各代理的会话与输出，并汇总比较结果以决定采用哪份产出。
+  job_en: Developers running several coding agents (Codex, Claude Code, Kimi Code, etc.) in parallel on
+    one machine need to review each agent's session and output in one window and compare results to decide
+    which output to adopt.
+  pain: 公开材料只说明产品是多引擎桌面客户端，未直接描述用户抱怨；从工作流结构推断，各代理各有独立终端或界面，来回切换并人工比对输出会打断节奏，也容易漏看某个代理的结果。
+  pain_en: The public material only describes a multi-engine desktop client and gives no direct user complaints;
+    by workflow inference, each agent has its own terminal or interface, so switching back and forth and
+    manually comparing outputs interrupts flow and risks missing one agent's result.
+  current_alternative: 分别打开多个终端或编辑器窗口手动切换查看，或把各代理输出复制到别处比对；材料未提及已有的统一客户端替代方案。
+  current_alternative_en: Opening several terminal or editor windows and switching manually, or copying
+    each agent's output elsewhere to compare; the material names no existing unified client alternative.
+  usage_reason: 推断：把多个代理的会话收进一个桌面窗口，可省去在多个终端间切换和人工汇总的步骤，因此同时跑多个代理并需要比较产出的开发者会尝试它；材料未说明具体呈现方式，也无用户反馈。
+  usage_reason_en: 'Inference: consolidating several agents'' sessions into one desktop window removes
+    the steps of switching between terminals and manually aggregating, so developers running multiple
+    agents and comparing outputs would try it; the material does not describe the presentation and offers
+    no user feedback.'

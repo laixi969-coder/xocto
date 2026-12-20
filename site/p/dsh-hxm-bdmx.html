@@ -83,30 +83,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-19</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-20</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>开发者手动查找模型、自行判断电脑配置是否够用、从模型仓库下载文件，再按 DeepSeek Harness 文档配置连接参数。</dd></div>
+      <div><dt>替代了什么</dt><dd>开发者手动查找模型说明、自行判断显存与算力、下载模型文件，再手工配置 DeepSeek Harness 的连接参数。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是本地模型接入从手动配置转向按设备能力自动匹配；切入可面向需要离线或私有部署的中小团队，卖预配置设备加接入服务，而非只做模型下载器。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较手动查模型、判断配置、下载并逐项配置连接，该插件把“按配置推荐—下载—启动—接入 DSH”合并为一次操作，省去开发者自行比对硬件与模型规格、以及手动填写接入参数这两步；因此本地算力有限、又不熟悉 DSH 配置细节的开发者会在首次搭建本地环境时选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集该仓库 README 与 release notes，核对模型推荐所依据的硬件指标、支持的模型与量化范围、下载/启动失败处理，以及接入 DSH 后可复现的调用结果。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较手动查文档和逐项配置，插件按本机配置直接给出模型推荐并串联下载、启动与接入，减少选型判断和手工配置这两步负担，因此刚装好 DSH、想快速跑起本地模型的开发者会在首次配置时选择它；该因果为结构推理，尚无用户反馈佐证。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集该仓库的 README、release notes 与 issue/discussion，核对模型推荐依据、硬件兼容范围、下载失败处理及接入后的可复现结果。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>开发者在本地电脑上准备接入 DeepSeek Harness 时，需要根据本机硬件配置挑选一个能跑得动的本地模型，完成下载、启动并把模型接入 DSH，以便在本地开始使用。</p>
-      <p>公开材料只列出“推荐、下载、启动、接入”四个动作，未说明旧流程中哪一步最耗时或最易失败；从工作流结构推断，痛点在于模型与显存/内存的匹配判断、下载来源选择以及 DSH 接入配置分散在多个环节，任一步出错都会导致本地模型无法启动或无法被 DSH 调用。</p>
+      <p>开发者在本地电脑上准备接入 DeepSeek Harness 时，需要根据本机硬件配置挑选可运行的本地模型，完成下载、启动并把模型接入 DSH，使本地推理环境可用。</p>
+      <p>公开材料只列出推荐、下载、启动、接入四个动作，未给出旧流程的耗时或失败率；从工作流结构推断，痛点在于本地模型选择依赖硬件判断、下载与启动配置分散，选错模型或配置不当会导致无法运行，需要反复试错。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决开发者在本地电脑上为 DeepSeek Harness 挑选并接入可用模型的需求，痛点在于硬件适配判断、下载与接入配置分散且易出错；公开材料已给出输入（电脑配置）到交付（下载、启动、接入 DSH）的闭环，属工作流结构推理，尚无用户反馈佐证。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较手动查模型、判断配置、下载并逐项配置连接，该插件把“按配置推荐—下载—启动—接入 DSH”合并为一次操作，省去开发者自行比对硬件与模型规格、以及手动填写接入参数这两步；因此本地算力有限、又不熟悉 DSH 配置细节的开发者会在首次搭建本地环境时选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集该仓库 README 与 release notes，核对模型推荐所依据的硬件指标、支持的模型与量化范围、下载/启动失败处理，以及接入 DSH 后可复现的调用结果。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决开发者在本地电脑上为 DeepSeek Harness 选型、下载、启动并接入适配模型的需求；公开材料只给出功能动作，痛点强度与旧流程耗时属工作流结构推理，未采用代价是本地推理环境无法跑通，交付闭环可确定。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较手动查文档和逐项配置，插件按本机配置直接给出模型推荐并串联下载、启动与接入，减少选型判断和手工配置这两步负担，因此刚装好 DSH、想快速跑起本地模型的开发者会在首次配置时选择它；该因果为结构推理，尚无用户反馈佐证。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集该仓库的 README、release notes 与 issue/discussion，核对模型推荐依据、硬件兼容范围、下载失败处理及接入后的可复现结果。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -114,28 +114,31 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决开发者在本地电脑上为 DeepSeek Harness 挑选并接入可用模型的需求，痛点在于硬件适配判断、下载与接入配置分散且易出错；公开材料已给出输入（电脑配置）到交付（下载、启动、接入 DSH）的闭环，属工作流结构推理，尚无用户反馈佐证。</p>
+          <p>它解决开发者在本地电脑上为 DeepSeek Harness 选型、下载、启动并接入适配模型的需求；公开材料只给出功能动作，痛点强度与旧流程耗时属工作流结构推理，未采用代价是本地推理环境无法跑通，交付闭环可确定。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库星标从 40 增至 43 只表明部分开发者关注，属关注度而非持续采用；公开材料没有 issue、讨论或用户评价说明谁在什么场景下反复使用，采用共识尚未形成。</p>
+          <p>仓库星数从 40 增至 44 仅表明少量开发者关注，属关注度而非持续采用；公开材料没有 issue、讨论或用户反馈说明谁在什么场景下反复使用，共识环节卡在场景与采用证据。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://bdmx.ai" target="_blank" rel="noopener">dsh-hxm-bdmx · 2026-12-10 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源插件未披露定价、赞助或商业路径；按产品形态推断，付费方可能是需要私有本地部署的个人开发者或团队，但这是判断而非已验证事实，公开材料无采购或付费记录。</p>
+          <p>开源插件未披露定价、赞助或商业路径；按产品形态推断，付费方可能是个人开发者或需要私有部署的团队，但这是判断而非已验证事实，缺少可核对的收费或采购记录。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>推荐依据（显存、内存、量化等级）、支持的硬件与模型范围、下载失败或启动失败的处理方式，以及接入后 DSH 能否实际调用模型，公开材料均未说明，交付确定性无法核对。</p>
+          <p>推荐依据、硬件兼容范围、下载失败处理与接入后的可复现结果均未在公开材料中说明，承诺能否确定性交付尚无法核对，需仓库 README 或发布说明补足。</p>
         </article>
       </div>
     </details>
@@ -158,7 +161,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-19。未发现仅限该覆盖范围。 · 2026-12-19</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-20。未发现仅限该覆盖范围。 · 2026-12-20</p>
       </div>
     </div>
   </section>
@@ -227,7 +230,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1222 个 →
+        AI + 开发 共 1235 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +322,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4134 个案例 · 178 份生意判断</span>
+    <span>4173 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-20</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

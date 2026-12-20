@@ -264,3 +264,51 @@
     reads local request logs and account configs, aggregates per-account token consumption, and switches
     the active session directly, removing manual tallying and config edits; developers juggling multiple
     Antigravity accounts are more likely to choose it.'
+- id: req-full-zerog-agy-toolkit-2026-12-20
+  project_slug: zerog-agy-toolkit
+  level: full
+  reviewed_at: '2026-12-20T01:23:30Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多账号使用 Antigravity 时配额与 token 消耗分散、需手工翻查日志配置的核对痛点；公开仓库说明其读取本地请求日志与账号配置并聚合输出用量报表，交付路径可确定。此为工作流结构推理，尚无用户抱怨或采用证据。
+    evidence_ids:
+    - ev-6c3452c57abcf0a3
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数在 46–53 间波动，仅说明社区关注度，不能证明目标开发者持续使用或形成共识；公开材料缺少 issue、讨论或用户反馈说明谁在何种场景下依赖它。
+    evidence_ids:
+    - ev-6c3452c57abcf0a3
+    - ev-f2881de85751cff6
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或收入路径，开源仓库本身不构成商业模式证据；这是商业证据缺口，不反推需求不存在。
+    evidence_ids:
+    - ev-6c3452c57abcf0a3
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未提供部署文档、可复现实测或 issue 记录，无法核对用量报表准确性、多账号切换稳定性及本地读取日志的安全边界。
+    evidence_ids:
+    - ev-6c3452c57abcf0a3
+  next_validation: 追踪该仓库的 issue、discussion 与 README 部署文档，确认是否有用户报告多账号配额核对场景、替代了何种手工流程及报表准确性反馈。
+  market: ''
+  job: 使用 Google Antigravity 的 AI 应用开发者在本地同时维护多个账号、跑代理并持续调用模型时，需要读取请求日志与账号配置，汇总各账号的配额与 token 消耗，并切换活跃会话，以完成用量核对与账号调度。
+  job_en: AI application developers using Google Antigravity who run multiple accounts, a proxy and continuous
+    model calls need to read request logs and account configs, aggregate quota and token consumption per
+    account, and switch the active session to reconcile usage and schedule accounts.
+  pain: 公开材料只给出功能清单，未提供用户抱怨；从工作流结构推断，多账号并行时配额与 token 消耗分散在各账号，开发者缺少统一视图，容易在额度耗尽或账号切换时中断调用，且需手工翻查日志与配置来核对用量。
+  pain_en: Public materials list features only, with no user complaints; inferred from workflow structure,
+    parallel accounts scatter quota and token consumption, leaving developers without a unified view,
+    risking interrupted calls when quota runs out or accounts switch, and forcing manual log and config
+    inspection to reconcile usage.
+  current_alternative: 公开材料未说明现有替代方式；结构上推断为逐个账号查看 Antigravity 自带用量界面、手工翻查请求日志与配置文件，或自行写脚本统计，代理与账号切换也需手动处理。
+  current_alternative_en: Public materials do not describe current alternatives; structurally inferred
+    as checking each account's built-in Antigravity usage view, manually reading request logs and config
+    files, or writing ad-hoc scripts, with proxy and account switching handled by hand.
+  usage_reason: 推断：相较逐账号手工核对，该工具直接读取本地请求日志与账号配置，自动聚合各账号 token 消耗并输出可核对报表，同时在同一处完成活跃会话切换，省去手工翻查日志与配置这一步，因此多账号并行、需要控制额度的开发者会在配额紧张或对账时选择它。
+  usage_reason_en: 'Inference: versus manual per-account checking, the tool reads local request logs and
+    account configs directly, aggregates token consumption per account into a verifiable report, and switches
+    the active session in one place, removing the manual log and config inspection step; developers running
+    parallel accounts and managing quota would choose it when quota is tight or reconciling usage.'

@@ -261,3 +261,45 @@
   usage_reason_en: Public materials contain no evidence of users choosing this product; the summary's
     'generate machine-checkable specs bound to code lines' is a product capability description, not proof
     of why users would adopt it over existing practice.
+- id: req-full-ael-2026-12-20
+  project_slug: ael
+  level: full
+  reviewed_at: '2026-12-20T01:19:58Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开证据全部指向美国实验室与德州教育登录页，与仓库意图规格产品无关；无任何用户痛点、旧替代或采用行为证据，连需求与痛点都无法从公开材料还原。
+    evidence_ids:
+    - ev-0ceffcb47842a4b2
+    - ev-19bfa7060041dd64
+    - ev-955b63c2f151f445
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 ael 项目自身的公开仓库、README、issue 与 discussion，确认其校验引擎机制、目标用户场景及是否有真实使用或部署记录。
+  market: ''
+  job: 技术负责人或资深工程师在接手遗留仓库、做架构重构或团队扩张时，需要处理仓库源码与设计文档，完成确认代码未偏离架构意图的任务。
+  job_en: Tech leads or senior engineers taking over a legacy repository, refactoring architecture, or
+    scaling a team need to work with repository source code and design documents to confirm that code
+    has not drifted from architectural intent.
+  pain: 公开材料未提供任何用户痛点证据；摘要所述“靠人读设计文档和逐文件 review”只是任务描述，未说明不解决的具体代价、发生频率或后果。
+  pain_en: Public materials provide no user pain evidence; the summary's description of reading design
+    docs and file-by-file review is only a task description, not evidence of the cost, frequency, or consequence
+    of leaving it unsolved.
+  current_alternative: 公开材料未说明用户目前如何完成这项工作，也未说明 ael 实际替代了什么旧做法。
+  current_alternative_en: Public materials do not show how users currently complete this job or what existing
+    practice ael actually replaces.
+  usage_reason: 公开材料未说明用户相较现有做法为什么会选择 ael；摘要中的产品能力描述不能替代用户选择动机的证据。
+  usage_reason_en: Public materials do not explain why users would choose ael over their existing approach;
+    the product capability description in the summary cannot substitute for evidence of user motivation.

@@ -82,21 +82,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-19</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-20</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Engineers currently use KiCad&#39;s own graphical interface and command-line tools to handle project files.</dd></div>
+      <div><dt>What it replaces</dt><dd>Public materials do not state what engineers currently use to handle KiCad project files; only the product summary implies KiCad&#39;s own GUI and command-line tools, without supporting evidence.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Problem identified, demand strength unclear</strong>
         <p>Trend: PCB design tools are seeing scriptable, automatable open-source alternatives. Entry: start with hardware teams that need batch processing of KiCad project files, selling automated layout checks or file conversion rather than another generic EDA interface.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: if Kelvin can open and save KiCad 10 files programmatically, engineers could script repetitive layout operations and reduce manual clicking; however, public materials do not describe AI capabilities or automation scope, so it is not yet confirmed to be less work than KiCad&#39;s own tools.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: if Kelvin can open and save KiCad 10 files programmatically, engineers could script repetitive layout operations; however, public materials do not describe AI actions, automation scope, or delivery results, so it is unconfirmed which step it reduces versus KiCad&#39;s own tools.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
       <p>Hardware engineers modifying an existing board need to open and save KiCad 10 project files and want to handle layouts through scripts or automation.</p>
-      <p>No user pain evidence is provided in the public materials; the claim that GUI-centric EDA tools make batch or scripted edits inconvenient is only an inference in the summary, with no user complaints, workarounds, or customer cases.</p>
+      <p>Public materials contain no user evidence of pain from manual, repetitive KiCad project-file handling or inconvenient scripting; all cited evidence is encyclopedia and dictionary entries about the kelvin temperature unit, unrelated to PCB design.</p>
       <strong>Worth dissecting</strong>
     </details>
 
@@ -104,7 +104,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>Hardware engineers use Kelvin to open and save KiCad 10 project files while modifying existing boards, with PCB design operations implemented in Rust; public materials do not say what role AI plays, so the workflow and deliverable remain to be verified.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: if Kelvin can open and save KiCad 10 files programmatically, engineers could script repetitive layout operations and reduce manual clicking; however, public materials do not describe AI capabilities or automation scope, so it is not yet confirmed to be less work than KiCad&#39;s own tools.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: if Kelvin can open and save KiCad 10 files programmatically, engineers could script repetitive layout operations; however, public materials do not describe AI actions, automation scope, or delivery results, so it is unconfirmed which step it reduces versus KiCad&#39;s own tools.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -157,7 +157,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-19</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-20</p>
       </div>
     </div>
   </section>
@@ -183,24 +183,29 @@ Public information is limited; this view will update as more evidence appears.  
       </div>
     </div>
     <ul class="rows desk-list">
+      <li><a href="https://en.wikipedia.org/wiki/Kelvin" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">Kelvin - Wikipedia</span>
+        <span class="row-desc">User pain · The kelvin (symbol: K) is the base unit for temperature in the International System of Units (SI).</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://www.britannica.com/science/kelvin" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">Kelvin (K) | Definition &amp; Facts | Britannica</span>
+        <span class="row-desc">User pain · The Kelvin (K) scale, an absolute temperature scale (obtained by shifting the Celsius scale by −273.15° so that absolute zero coincides with 0 K), is recognized as the international standard for scientific temperature measurement.</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://www.merriam-webster.com/dictionary/kelvin" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">KELVIN Definition &amp; Meaning - Merriam-Webster</span>
+        <span class="row-desc">User pain · : relating to, conforming to, or having a thermometric scale on which the unit of measurement equals the Celsius degree and according to which absolute zero is 0 K, the equivalent of −273.15°C. Examples are automatically compiled from online sources to show current usage. Read More.</span>
+        <span class="row-tail"></span>
+      </div></a></li>
       <li><a href="https://github.com/hridaya423/kelvin" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">Kelvin</span>
         <span class="row-desc">Adoption signal · PCB design in Rust, opens and saves KiCad 10 files</span>
         <span class="row-tail">2026-12-19</span>
       </div></a></li>
-      <li><a href="https://en.wikipedia.org/wiki/Kelvin" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">Kelvin - Wikipedia</span>
-        <span class="row-desc">User pain · The kelvin (symbol: K) is the base unit for temperature in the International System of Units (SI). The Kelvin scale is an absolute temperature scale that starts at the lowest possible temperature (absolute zero), taken to be 0 K. [1][2][3][4] By definition, the units of the Celsius scale (symbol °C) and the Kelvin scale have the same magnitude (that is, a rise in temperature of one kelvin and ...</span>
-        <span class="row-tail"></span>
-      </div></a></li>
       <li><a href="https://www.metric-conversions.org/temperature/kelvin-to-celsius.htm" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">Kelvin to Celsius conversion: K to °C calculator</span>
         <span class="row-desc">User pain · Kelvin to Celsius (? to ?) conversion calculator for temperature conversions with additional tables and formulas.</span>
-        <span class="row-tail"></span>
-      </div></a></li>
-      <li><a href="https://www.britannica.com/science/kelvin" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">Kelvin (K) | Definition &amp; Facts | Britannica</span>
-        <span class="row-desc">User pain · Kelvin, base unit of thermodynamic temperature measurement in the International System of Units (SI). It is the fundamental unit of the Kelvin scale and has as its zero point absolute zero (−273.15 degrees on the Celsius temperature scale and −459.67 degrees on the Fahrenheit temperature scale).</span>
         <span class="row-tail"></span>
       </div></a></li>
     </ul>
@@ -241,7 +246,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1222 in AI + Dev →
+        1235 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -293,9 +298,9 @@ Public information is limited; this view will update as more evidence appears.  
         <span class="pager-n">Keen Code</span>
       </a>
 
-      <a class="pager-item pager-next" href="../../en/p/livediff.html">
+      <a class="pager-item pager-next" href="../../en/p/lambda-vpn.html">
         <span class="pager-k">Next</span>
-        <span class="pager-n">livediff</span>
+        <span class="pager-n">Lambda VPN</span>
       </a>
     </div>
   </nav>
@@ -333,7 +338,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4134 cases · 178 business reads</span>
+    <span>4173 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-20</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

@@ -83,30 +83,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-19</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-20</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未直接描述旧做法；按任务结构推断，当前替代是人工阅读加 Excel/脚本整理、通用 LLM 抽取后人工校对，或既有知识图谱平台的自定义抽取管线，这些做法通常缺少统一的来源追溯与 schema 校验。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未说明用户当前的具体替代方式；从任务结构推断，旧做法可能是人工阅读文档后手工录入图谱，或使用通用 LLM 抽取但缺少 schema 约束与来源追溯。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势：企业知识图谱构建正从专家手工建模转向自动化多模态管道，音视频纳入本体化是下一步。切入：面向韩国及东亚 HWP/Office 文档密集型企业，按交付本体条数或验证准确率收费，避开与通用 NLP 管线正面竞争。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较人工整理或通用 LLM 抽取后逐条核对，该工具把多格式解析、按 schema 抽取和来源标注合并为一次 CLI 调用，省去逐份转换与事后补来源的步骤，并让每个节点自带文件与页码引用，因此需要交付可审计图谱的数据工程师会在批量文档入库时选择它；公开材料尚无用户反馈证实这一动机。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪该仓库的 issue、discussion 与 README 部署文档，确认是否有团队在真实文档批次上部署、替代了何种旧流程，以及是否出现定价或商业授权页面。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较人工逐份阅读建图，该工具通过 CLI/HTTP/gRPC 按 schema 批量抽取实体关系并附带文件与页码来源，减少手工录入和事后核对来源的步骤；需要审计可追溯图谱的数据工程师会在处理多格式文档集时选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪该开源仓库的 issue 与 discussion，确认是否有目标用户报告实际部署场景、替代的旧流程及抽取准确率反馈。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>数据工程师或知识图谱构建者在需要把一批混杂格式的企业文档（PDF、Office、HWP、扫描件、音视频）转成可查询知识图谱时，用该 CLI 按既定 schema 抽取实体与关系，并交付每个节点都能回溯到原文件与页码的本体。</p>
-      <p>公开说明显示输入格式高度混杂且要求 schema 合规与来源可追溯，人工逐份阅读抽取并手工对齐 schema 的负担重，且抽取结果一旦无法回溯原文就难以被审计或纠错；这是从产品输入与交付要求推出的工作流推理，尚无用户抱怨或案例佐证。</p>
+      <p>数据工程师或知识图谱构建者在需要把混杂格式的企业文档（PDF、Office、HWP、音视频）整理成可查询、可审计的知识图谱时，按预定义 schema 抽取实体与关系，并让每个节点回溯到原始文件与页码。</p>
+      <p>公开材料未提供用户抱怨，但产品说明显示其针对的痛点是：多格式文档的实体关系抽取通常需要人工逐份阅读、手工建图，且抽取结果难以核对来源；不解决则图谱构建慢、错误难追溯。这是基于产品能力与任务结构的工作流推理，不是用户口述。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决把混杂格式企业文档转成可查询、可审计知识图谱的需求，痛点是人工抽取与 schema 对齐负担重、结果难回溯原文。公开说明给出输入格式、schema 约束与来源追溯的交付闭环，属工作流结构推理，尚无用户痛点或案例佐证。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较人工整理或通用 LLM 抽取后逐条核对，该工具把多格式解析、按 schema 抽取和来源标注合并为一次 CLI 调用，省去逐份转换与事后补来源的步骤，并让每个节点自带文件与页码引用，因此需要交付可审计图谱的数据工程师会在批量文档入库时选择它；公开材料尚无用户反馈证实这一动机。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪该仓库的 issue、discussion 与 README 部署文档，确认是否有团队在真实文档批次上部署、替代了何种旧流程，以及是否出现定价或商业授权页面。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决把混杂格式企业文档按 schema 抽成可追溯知识图谱的需求，痛点是人工建图慢且来源难核对；产品以 CLI/HTTP/gRPC 完成抽取并附来源，交付路径可确定。此为工作流结构推理，公开材料缺用户痛点原话。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较人工逐份阅读建图，该工具通过 CLI/HTTP/gRPC 按 schema 批量抽取实体关系并附带文件与页码来源，减少手工录入和事后核对来源的步骤；需要审计可追溯图谱的数据工程师会在处理多格式文档集时选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪该开源仓库的 issue 与 discussion，确认是否有目标用户报告实际部署场景、替代的旧流程及抽取准确率反馈。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -114,28 +114,37 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决把混杂格式企业文档转成可查询、可审计知识图谱的需求，痛点是人工抽取与 schema 对齐负担重、结果难回溯原文。公开说明给出输入格式、schema 约束与来源追溯的交付闭环，属工作流结构推理，尚无用户痛点或案例佐证。</p>
+          <p>它解决把混杂格式企业文档按 schema 抽成可追溯知识图谱的需求，痛点是人工建图慢且来源难核对；产品以 CLI/HTTP/gRPC 完成抽取并附来源，交付路径可确定。此为工作流结构推理，公开材料缺用户痛点原话。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://goyodrive.com/" target="_blank" rel="noopener">ontology-anything · 2026-12-06 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库收藏数从 586 升至 1,253，说明开发者社区持续关注，但收藏属关注度而非采用或留存证据；公开材料没有部署案例、issue 讨论或用户评价说明谁在何种场景实际使用。</p>
+          <p>仓库收藏从 676 增至 1,345，说明开发者关注度上升，但收藏只反映关注，不能证明目标用户持续使用或已将其留在工作流；公开材料缺 issue、讨论或客户案例。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://goyodrive.com/" target="_blank" rel="noopener">ontology-anything · 2026-12-06 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>这是判断而非已验证事实：开源 CLI 的付费方可能是企业数据团队采购支持或托管服务，也可能是 to VC 叙事；公开材料无定价页、无商业授权或采购记录，付费路径未核验。</p>
+          <p>公开材料未披露定价、付费主体或单位经济；开源 CLI 可能通过企业支持、托管服务或 to VC 变现，但这是判断而非已验证事实，付费路径尚未核验。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://goyodrive.com/" target="_blank" rel="noopener">ontology-anything · 2026-12-06 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开说明称输出为经 schema 校验且带来源的本体，但未给出可复现的抽取准确率、schema 合规率或人工校验边界；交付能否稳定发生缺少实测证据。</p>
+          <p>产品说明称输出经 schema 验证且带来源追溯，但公开材料缺可复现的抽取准确率、人工校验边界与安全处理说明，交付能否稳定发生尚未核验。</p>
         </article>
       </div>
     </details>
@@ -158,7 +167,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-19。未发现仅限该覆盖范围。 · 2026-12-19</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-20。未发现仅限该覆盖范围。 · 2026-12-20</p>
       </div>
     </div>
   </section>
@@ -227,7 +236,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1222 个 →
+        AI + 开发 共 1235 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +328,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4134 个案例 · 178 份生意判断</span>
+    <span>4173 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-20</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

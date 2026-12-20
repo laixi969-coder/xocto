@@ -82,21 +82,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-19</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-20</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Manually running git status, git clean or deleting leftover files one by one, or simply ignoring untracked artifacts until they pile up; public material does not record the alternative users actually follow.</dd></div>
+      <div><dt>What it replaces</dt><dd>Manually running git status to inspect entries, deleting leftover files one by one, or relying on the agent&#39;s own cleanup behavior.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>Local residue from coding agents is becoming a new digital-hygiene need, analogous to browser cache cleanup. Entry: build companion utilities for the agent ecosystem tied to high-frequency sessions; watch for SaaS variants charging per cleanup or per team seat.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: versus inspecting git status item by item and deleting manually, Walle as a local menu-bar utility scans and cleans agent residue in one pass after a session, removing the per-item check-and-delete step and lowering the risk of residue entering commits; developers who run coding agents frequently and care about a clean working tree would pick it at session end.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: Walle, as a local menu-bar utility and skill, automatically scans and cleans agent leftovers, removing the steps of checking version status entry by entry and deleting files one by one, so developers who frequently use coding agents and want a clean workspace choose it after each session.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>Developers who run coding agents such as Claude Code and Codex on local repos, after a session ends, must deal with temp files, leftover config and untracked artifacts the agent left behind so the working tree returns to a committable, resumable state.</p>
-      <p>Coding agents write temp files, leftover config and untracked artifacts into local directories; developers must inspect git status item by item and delete them manually, otherwise residue leaks into commits, pollutes diffs or accumulates. Public material only gives the product description, so pain intensity is a workflow-structure inference.</p>
+      <p>Developers who use coding agents such as Claude Code and Codex after a session need to deal with temporary files, leftover configs and untracked artifacts the agents left in local directories, restoring a clean workspace.</p>
+      <p>The public description says coding agents leave temporary files, leftover configs and untracked artifacts in local directories; leaving them pollutes version state and interferes with later commits, while checking status or deleting one by one is repetitive manual work (structural inference).</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -104,7 +104,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>Developers who run AI coding agents open Walle, a local menu-bar utility, after each session. It scans and removes temp files, leftover configs, and untracked artifacts the agents leave behind, replacing the manual per-file cleanup loop.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: versus inspecting git status item by item and deleting manually, Walle as a local menu-bar utility scans and cleans agent residue in one pass after a session, removing the per-item check-and-delete step and lowering the risk of residue entering commits; developers who run coding agents frequently and care about a clean working tree would pick it at session end.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: Walle, as a local menu-bar utility and skill, automatically scans and cleans agent leftovers, removing the steps of checking version status entry by entry and deleting files one by one, so developers who frequently use coding agents and want a clean workspace choose it after each session.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -121,6 +121,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://github.com/sidharthrajaram/walle" target="_blank" rel="noopener">walle · 2026-12-02 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-19</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-20</p>
       </div>
     </div>
   </section>
@@ -226,7 +229,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1222 in AI + Dev →
+        1235 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +321,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4134 cases · 178 business reads</span>
+    <span>4173 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-20</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

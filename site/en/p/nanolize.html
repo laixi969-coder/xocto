@@ -83,21 +83,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-19</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-20</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Public materials do not name specific prior tools, but structurally developers currently hand-trim files, feed only selected directories to the agent, or let the agent burn large context on the full repository; the paper explicitly notes that line-count compression alone does not fix structural clutter.</dd></div>
+      <div><dt>What it replaces</dt><dd>The current alternative is manually selecting or truncating files, relying on retrieval-based context stitching, or feeding the assistant an incomplete repository; public materials do not record usage shares or user complaints about these practices.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>Trend: context limits in AI coding are spawning a code-diet niche; pricing may shift to per-compressed-line or behavior-fidelity tiers. Entry: target teams modernizing monoliths or auditing legacy systems who must hand millions of lines to an LLM. The wedge is halving context without losing verified behaviors, not generic minification.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: compared with manual trimming or feeding the whole repo, nanolize acts as a harness that lets the user&#39;s existing coding agent perform the rewrite; the user names a repository and selects behavior paths to preserve, receiving a runnable repo at roughly half the code size, removing the step of file-by-file selection and behavior verification, so developers maintaining large libraries and using coding agents frequently would choose it when the agent needs to understa</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: compared with manually truncating files, Nanolize takes the whole repository and outputs a runnable slim repository with roughly half the code while preserving user-selected behaviors, reducing file-by-file selection and context stitching and letting the LLM see the full project structure. Developers maintaining large repositories who need to hand the whole project to an AI assistant would choose it when context limits or token costs bind. Public materials provide</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>Developers maintaining large open-source or legacy repositories need a runnable, behavior-preserving slimmed repository before handing it to coding agents such as Claude Code or Gemini, so the agent can understand, modify and run the code within limited context and token budgets.</p>
-      <p>The public paper states that years of optional features, compatibility layers and scattered abstractions in modern open-source libraries, accelerated by agent-written code, directly raise token costs and cognitive load for coding agents to understand, modify and run code; line-count compression alone does not remove this structural clutter.</p>
+      <p>Developers or engineers maintaining large repositories need to process the whole codebase before handing it to an AI coding assistant, compressing it into a runnable slim repository that preserves selected behavior paths so the LLM can understand the full project within a limited context window.</p>
+      <p>Public materials indicate that when a large repository exceeds the LLM context window or raises inference token costs, users can only select partial files; this loses overall project structure and prevents the assistant from reasoning over the full codebase. The pain follows structurally from context and cost constraints; public materials give no frequency or quantified loss.</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -105,7 +105,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>When developers feed large codebases to AI coding assistants, context limits and inference costs force manual trimming. Nanolize compresses a repo to roughly half its code while preserving user-selected behavioral paths, outputting a smaller repo an LLM can process at lower cost.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with manual trimming or feeding the whole repo, nanolize acts as a harness that lets the user&#39;s existing coding agent perform the rewrite; the user names a repository and selects behavior paths to preserve, receiving a runnable repo at roughly half the code size, removing the step of file-by-file selection and behavior verification, so developers maintaining large libraries and using coding agents frequently would choose it when the agent needs to understa</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with manually truncating files, Nanolize takes the whole repository and outputs a runnable slim repository with roughly half the code while preserving user-selected behaviors, reducing file-by-file selection and context stitching and letting the LLM see the full project structure. Developers maintaining large repositories who need to hand the whole project to an AI assistant would choose it when context limits or token costs bind. Public materials provide</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -158,7 +158,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-19</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-20</p>
       </div>
     </div>
   </section>
@@ -184,24 +184,24 @@ Public information is limited; this view will update as more evidence appears.  
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://nvlabs.github.io/nanolize/" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">nanolize</span>
-        <span class="row-desc">Open-source signal · Start nano. Stay nano. https://discord.com/invite/dfVuTAB4GD | repository stars: 1,515</span>
-        <span class="row-tail">2026-12-05</span>
-      </div></a></li>
       <li><a href="https://github.com/NVlabs/nanolize" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">GitHub - NVlabs/nanolize: Rewrite any repo into a nano one. https ...</span>
-        <span class="row-desc">User pain · nanolize needs Python 3.11+, Git, and a logged-in coding agent. Claude Code and Gemini runners also need bwrap (bubblewrap). Install the runtime and put nanolize on the PATH your agent starts with:</span>
+        <span class="row-desc">User pain · nanolize rewrites any existing repository into a compact nano repo while preserving every behavior you select. 🎬 Watch the nanolize video on YouTube. 🎓 Watch the nanolize tutorial video on YouTube.</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://nvlabs.github.io/nanolize/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">nanolize - nvlabs.github.io</span>
+        <span class="row-desc">User pain · Join the nanolize community Ask questions, share nano repositories, and discuss ideas. Scan to join Discord or WeChat.</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://github.com/nanolize/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">nanolize - GitHub</span>
+        <span class="row-desc">User pain · nanolize has 27 repositories available. Follow their code on GitHub.</span>
         <span class="row-tail"></span>
       </div></a></li>
       <li><a href="https://arxiv.org/abs/2612.10354" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">[2612.10354] Nanolize Code with Agents - arXiv.org</span>
         <span class="row-desc">User pain · Modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth. This bloat raises cognitive load, leading directly to higher token costs for coding agents to understand, modify and run code. Simply compressing line counts does not remove this structural clutter. We present nanolize, which ...</span>
-        <span class="row-tail"></span>
-      </div></a></li>
-      <li><a href="https://github.com/nanolize/" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">nanolize - GitHub</span>
-        <span class="row-desc">User pain · nanolize has 25 repositories available. Follow their code on GitHub.</span>
         <span class="row-tail"></span>
       </div></a></li>
     </ul>
@@ -242,7 +242,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1222 in AI + Dev →
+        1235 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -334,7 +334,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4134 cases · 178 business reads</span>
+    <span>4173 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-20</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

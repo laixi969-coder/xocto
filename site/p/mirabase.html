@@ -83,30 +83,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-19</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 商业验证 · 2026-12-20</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>把文件放在网盘或聊天记录里，再手动复制粘贴给代理，或为每个代理单独配置资料。</dd></div>
+      <div><dt>替代了什么</dt><dd>把文件放在网盘或聊天记录里，再手动复制粘贴给代理，或为每个代理单独配置资料与记忆。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是代理开始需要跨会话、跨成员共享的上下文，文件存储正被改造成代理的记忆入口。切入可从已有大量项目文档的咨询、设计或研发团队入手，卖“代理可读的项目记忆”而非网盘席位；价格未披露。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较手动复制粘贴，mirabase 让代理直接从共享位置读取带引用的版本化文件与记忆，减少每次任务前的资料搬运，因此需要反复给代理喂资料的小团队会尝试它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集 mirabase 官方文档或定价页，核验代理读取共享文件的权限模型、引用机制与计费方式。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较手动搬运，mirabase 通过 MCP 或 REST API 让多个代理从同一 Space 读取版本化文件、抽取的知识与记忆，并带来源检索、按 Space 授权，减少每次任务前的资料搬运与重复配置，因此需要反复给多个代理喂同一批资料的小团队会尝试它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集 mirabase 官方文档或定价页，核验 Space 权限模型、代理读取与来源追溯的确定性，以及计费方式。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>使用 AI 代理处理项目文件的团队成员，在代理需要读取共享资料时，把文件、知识或记忆交给代理并取得可用上下文。</p>
-      <p>代理每次任务都要重新粘贴或上传资料，成员之间也难以共享同一份上下文，导致重复整理和结果不一致。</p>
-      <strong>值得试用</strong>
+      <p>使用 Claude Code、Codex 等代理处理项目文件的团队成员，在代理需要读取共享资料时，把版本化文件、知识库与长期记忆放进同一个 Space，让多个代理按权限读取并取得可用上下文。</p>
+      <p>公开材料显示代理需要跨客户端共享同一份文件、知识与记忆；结构推理下，若不解决，成员需为每个代理重复粘贴或上传资料，且不同代理拿到的上下文不一致、来源难以追溯。</p>
+      <strong>值得深入研究</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决代理反复获取项目资料、成员间上下文不共享的问题；公开说明给出文件与记忆共享、代理取得带引用上下文的交付闭环，痛点具体且旧流程可还原，属工作流结构推理。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较手动复制粘贴，mirabase 让代理直接从共享位置读取带引用的版本化文件与记忆，减少每次任务前的资料搬运，因此需要反复给代理喂资料的小团队会尝试它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集 mirabase 官方文档或定价页，核验代理读取共享文件的权限模型、引用机制与计费方式。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决代理反复获取项目资料、多代理间上下文不共享的问题：公开材料显示文件、知识与记忆需跨 Claude Code、Codex 等客户端共享，结构推理下不解决就要为每个代理重复搬运资料且结果不一致。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较手动搬运，mirabase 通过 MCP 或 REST API 让多个代理从同一 Space 读取版本化文件、抽取的知识与记忆，并带来源检索、按 Space 授权，减少每次任务前的资料搬运与重复配置，因此需要反复给多个代理喂同一批资料的小团队会尝试它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集 mirabase 官方文档或定价页，核验 Space 权限模型、代理读取与来源追溯的确定性，以及计费方式。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -114,28 +114,28 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决代理反复获取项目资料、成员间上下文不共享的问题；公开说明给出文件与记忆共享、代理取得带引用上下文的交付闭环，痛点具体且旧流程可还原，属工作流结构推理。</p>
+          <p>它解决代理反复获取项目资料、多代理间上下文不共享的问题：公开材料显示文件、知识与记忆需跨 Claude Code、Codex 等客户端共享，结构推理下不解决就要为每个代理重复搬运资料且结果不一致。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库星数从 255 增至 733 只反映关注度，缺少用户反馈、客户案例或团队持续采用证据，无法判断是否已进入工作流。</p>
+          <p>公开材料只有产品说明与 API/MCP 接入方式，未见用户反馈、客户案例或团队实际纳入工作流的证据，无法判断采用是否已发生。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料未披露定价与付费路径；推断可能按团队席位或存储收费，但这是判断而非已验证事实，买方仍不清晰。</p>
+          <p>材料只提到注册获取 API key，未披露定价、计费单位或付费客户；推断可能按 Space、席位或存储向开发者团队收费，这是判断而非已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>权限控制、代理读取的确定性以及人工确认边界均未在公开材料中说明，承诺能否稳定兑现尚缺证据。</p>
+          <p>材料提到按 Space 权限与带来源检索，但未说明权限模型细节、代理读取的确定性以及人工确认边界，交付是否稳定可核对仍缺公开依据。</p>
         </article>
       </div>
     </details>
@@ -158,7 +158,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-19。未发现仅限该覆盖范围。 · 2026-12-19</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-20。未发现仅限该覆盖范围。 · 2026-12-20</p>
       </div>
     </div>
   </section>
@@ -184,6 +184,21 @@
       </div>
     </div>
     <ul class="rows desk-list">
+      <li><a href="https://mirabase.io/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">mirabase.io</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://github.com/mirabase/mirabase" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">github.com</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://mirabase.dev/en" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">mirabase.dev</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
       <li><a href="https://mirabase.io" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">mirabase</span>
         <span class="row-desc">开源信息 · mirabase 面向使用 AI 代理处理项目文件的团队：成员把文件、知识和记忆放进同一处，代理按需读取并获得上下文。最终交付是代理可用的上下文，具体共享方式、权限与交付流程仍待核验。</span>
@@ -227,7 +242,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E6%95%88%E7%8E%87">
-        AI + 效率 共 633 个 →
+        AI + 效率 共 640 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +334,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4134 个案例 · 178 份生意判断</span>
+    <span>4173 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-20</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

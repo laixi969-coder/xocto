@@ -82,21 +82,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-19</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-20</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Relying on unit tests and code review, or having a specialist hand-write TLA+ specs and run model checking separately.</dd></div>
+      <div><dt>What it replaces</dt><dd>Relying on unit, integration tests and code review, or having a specialist hand-write a TLA+ spec and run TLC; the public material does not describe actual use of these alternatives.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>Trend: formal verification is moving down from academic tools into everyday development languages. Entry: sell model checking wired into commit workflows to teams sensitive to concurrency correctness, such as payments or distributed systems; the material shows no AI capability, pricing, or usage data.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: compared with hand-writing TLA+ specs, TLA-ts transpiles the existing TypeScript file into TLA+ and model-checks it, removing the step of rewriting logic in another language, so developers sensitive to concurrency correctness would choose it before committing; public material has no user feedback confirming this motive.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: compared with hand-writing a TLA+ spec, TLA-ts reads the existing TypeScript file, transpiles it into a TLA+ module and model-checks it, removing the step of rewriting the logic in another language; developers sensitive to concurrency correctness who do not want to maintain a separate spec would therefore choose it before committing critical code, though no user feedback yet confirms this motive.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>TypeScript developers writing concurrent or state-machine logic run TLA-ts before committing critical code, transpiling a TypeScript file into a TLA+ module and model-checking it to find errors in the state space.</p>
-      <p>Concurrency and state-machine bugs are hard to cover with unit tests, while hand-writing TLA+ specs requires another language and toolchain with a high barrier; the public material gives only product description, no user complaints or cases, so pain intensity is a workflow-structure inference.</p>
+      <p>TypeScript developers writing concurrent or state-machine logic hand an existing .ts file to TLA-ts before committing critical code, so it transpiles the file into a TLA+ module and model-checks it to surface errors in the state space that tests rarely reach.</p>
+      <p>Public material only describes the transpile-and-model-check capability, not user complaints; the pain is a structural inference: concurrency and state-machine defects surface only under specific interleavings that unit tests rarely enumerate, while hand-writing TLA+ specs demands a separate language and toolchain with a high barrier.</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -104,7 +104,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>TypeScript developers writing concurrent or state-machine logic run TLA-ts before committing critical code; it transpiles the file into a TLA+ module and model-checks it to report errors in the state space. Check scope and output format remain unverified.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with hand-writing TLA+ specs, TLA-ts transpiles the existing TypeScript file into TLA+ and model-checks it, removing the step of rewriting logic in another language, so developers sensitive to concurrency correctness would choose it before committing; public material has no user feedback confirming this motive.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with hand-writing a TLA+ spec, TLA-ts reads the existing TypeScript file, transpiles it into a TLA+ module and model-checks it, removing the step of rewriting the logic in another language; developers sensitive to concurrency correctness who do not want to maintain a separate spec would therefore choose it before committing critical code, though no user feedback yet confirms this motive.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -157,7 +157,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-19</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-20</p>
       </div>
     </div>
   </section>
@@ -211,7 +211,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1222 in AI + Dev →
+        1235 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -303,7 +303,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4134 cases · 178 business reads</span>
+    <span>4173 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-20</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

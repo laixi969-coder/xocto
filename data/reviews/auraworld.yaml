@@ -41,3 +41,50 @@
   usage_reason_en: 'Inference: if AuraWorld can generate a runnable world directly from code, developers
     could skip manual scene building and asset setup, so they would choose it when rapidly validating
     gameplay prototypes; this causal link is not yet supported by public cases.'
+- id: req-full-auraworld-2026-12-20
+  project_slug: auraworld
+  level: full
+  reviewed_at: '2026-12-20T01:20:32Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是把代码原型变成可运行可交互世界的需求，痛点是手工搭场景、配资源、调运行环境拖慢原型验证；公开材料仅给出定位与仓库，未说明具体输入与交付边界，故价值结构为工作流推理而非用户口述。
+    evidence_ids:
+    - ev-e033f386b7216c04
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库 193 星这一关注度信号，可说明开发者注意到该项目，但没有 issue、讨论、下载或案例表明它已进入持续使用的工作流，共识尚未形成。
+    evidence_ids:
+    - ev-e033f386b7216c04
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、托管服务或商业授权，买方可能是使用该 harness 的开发者或工作室，也可能靠开源生态变现，这属于判断而非已验证事实。
+    evidence_ids:
+    - ev-e033f386b7216c04
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明生成世界的确定性、失败重试、人工确认环节与安全边界，无法核对“代码到可运行世界”的承诺能否稳定交付。
+    evidence_ids:
+    - ev-e033f386b7216c04
+  next_validation: 追踪 AuraWorld 官方仓库的 README、示例与 issue/discussion，确认输入代码格式、生成结果示例与人工确认步骤，以核对它实际替代了哪一步场景搭建工作。
+  market: ''
+  job: 游戏或互动内容开发者在已有代码原型、需要验证玩法或叙事时，把自演化代码交给 AuraWorld，由 agent 生成或改造可交互世界，得到能直接运行、可试玩的场景。
+  job_en: Game or interactive-content developers with an existing code prototype hand self-evolving code
+    to AuraWorld so its agent generates or modifies an interactive world, yielding a directly runnable,
+    playable scene for validating gameplay or narrative.
+  pain: 公开材料只给出“代码到世界”的定位，未描述具体痛点；结构推理是：从代码原型到可运行场景通常要手工搭场景、配资源、调运行环境，原型验证被拖慢，而 AuraWorld 声称由 agent 承担生成与改造这一步。
+  pain_en: The public material only states a 'code to world' positioning and names no specific pain; by
+    structural inference, going from a code prototype to a runnable scene usually requires manual scene
+    building, asset setup and runtime configuration, slowing prototype validation, and AuraWorld claims
+    its agent takes over the generation and modification step.
+  current_alternative: 开发者通常在游戏引擎中手工搭建场景并配置资源，或先用代码生成工具产出代码再自行配置运行环境与调试。
+  current_alternative_en: Developers typically build scenes and configure assets manually in a game engine,
+    or use code-generation tools and then configure the runtime environment and debug themselves.
+  usage_reason: 推断：相较手工在引擎里搭场景再配资源，AuraWorld 以 agent 直接读取代码并产出可交互世界，省去场景搭建与运行环境配置这两步，因此会在需要快速试玩验证玩法或叙事的原型阶段被选择；该因果尚无公开案例或用户反馈证实。
+  usage_reason_en: 'Inference: compared with manually building scenes and wiring assets in an engine,
+    AuraWorld''s agent reads the code and emits an interactive world directly, removing the scene-building
+    and runtime-configuration steps, so it would be chosen at the prototype stage when rapid playable
+    validation of gameplay or narrative is needed; this causal link is not yet supported by public cases
+    or user feedback.'

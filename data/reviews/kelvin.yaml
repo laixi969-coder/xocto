@@ -84,3 +84,47 @@
     could script repetitive layout operations and reduce manual clicking; however, public materials do
     not describe AI capabilities or automation scope, so it is not yet confirmed to be less work than
     KiCad''s own tools.'
+- id: req-full-kelvin-2026-12-20
+  project_slug: kelvin
+  level: full
+  reviewed_at: '2026-12-20T01:21:40Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决硬件工程师脚本化处理 KiCad 10 工程文件的需求，但公开证据全部是温度单位“开尔文”的百科与词典条目，未说明用户痛点、旧替代行为或产品交付，连需求与痛点都无法从公开事实还原。
+    evidence_ids:
+    - ev-d222b2da218aafb1
+    - ev-f9776f10d39c1371
+    - ev-0d024f0f7c6a61ae
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 Kelvin 项目仓库的 README、release 说明与 issue/discussion，确认其 KiCad 10 文件读写范围、脚本化接口与真实使用反馈。
+  market: ''
+  job: 硬件工程师在修改已有电路板设计时，需要打开并保存 KiCad 10 工程文件，并希望用脚本或自动化方式处理版图。
+  job_en: Hardware engineers modifying an existing board need to open and save KiCad 10 project files
+    and want to handle layouts through scripts or automation.
+  pain: 公开材料未提供任何关于 KiCad 工程文件手工重复操作、脚本化不便或版图批量处理痛点的用户证据；现有证据均为温度单位“开尔文”的百科与词典条目，与 PCB 设计无关。
+  pain_en: Public materials contain no user evidence of pain from manual, repetitive KiCad project-file
+    handling or inconvenient scripting; all cited evidence is encyclopedia and dictionary entries about
+    the kelvin temperature unit, unrelated to PCB design.
+  current_alternative: 公开材料未说明工程师当前用什么方式处理 KiCad 工程文件；只能从产品摘要推断为 KiCad 自带图形界面与命令行工具，但无证据支持。
+  current_alternative_en: Public materials do not state what engineers currently use to handle KiCad project
+    files; only the product summary implies KiCad's own GUI and command-line tools, without supporting
+    evidence.
+  usage_reason: 推断：若 Kelvin 能以代码方式打开并保存 KiCad 10 文件，工程师可把重复版图操作写成脚本；但公开材料未说明 AI 动作、自动化范围或交付结果，无法确认它相较
+    KiCad 自带工具减少哪一步负担。
+  usage_reason_en: 'Inference: if Kelvin can open and save KiCad 10 files programmatically, engineers
+    could script repetitive layout operations; however, public materials do not describe AI actions, automation
+    scope, or delivery results, so it is unconfirmed which step it reduces versus KiCad''s own tools.'

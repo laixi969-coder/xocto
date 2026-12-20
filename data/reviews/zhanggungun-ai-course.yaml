@@ -84,3 +84,49 @@
   usage_reason_en: 'Inference: compared with assembling tutorials themselves, it organizes 107 lessons
     into 8 stages with scripts, exercises, and source code, removing the steps of filtering materials
     and planning order; Chinese learners seeking a systematic introduction are more likely to choose it.'
+- id: req-full-zhanggungun-ai-course-2026-12-20
+  project_slug: zhanggungun-ai-course
+  level: full
+  reviewed_at: '2026-12-20T01:23:30Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决零基础中文学习者面对零散 AI 教程时不知从何学起、缺少练习与源码验证理解的问题；8 阶段 107 集加讲稿、练习、源码的交付结构可确定，属工作流结构推理，尚无学习者反馈佐证。
+    evidence_ids:
+    - ev-e330e51451992dd5
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 40 增至 72，说明关注度上升，但星标只反映关注而非持续采用；公开材料没有学习者反馈、完课率或重复使用证据。
+    evidence_ids:
+    - ev-e330e51451992dd5
+    - ev-253986a215520092
+  - gate: model
+    status: insufficient
+    reason: 课程免费开源，公开材料未说明任何收费路径；企业内训、认证或配套服务只是可能方向，尚无事实支持，属判断而非已验证事实。
+    evidence_ids:
+    - ev-e330e51451992dd5
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明练习如何批改、源码是否可运行以及课程是否持续更新，学习结果能否确定交付尚不清楚；课程贴近入门学习目标，但交付确定性缺少公开证据。
+    evidence_ids:
+    - ev-e330e51451992dd5
+  next_validation: 收集该开源课程仓库的 issue 或 discussion，查看学习者对练习、源码运行和课程更新的实际反馈。
+  market: ''
+  job: 零基础中文学习者在自学 AI 时，需要按顺序掌握提示词、知识库、自动化、智能体和编程，并通过练习与源码检验自己是否真的学会。
+  job_en: Chinese-speaking beginners learning AI need to master prompting, knowledge bases, automation,
+    agents, and programming in sequence, and verify their understanding with exercises and source code.
+  pain: 公开材料显示课程面向零基础并覆盖 8 个阶段、107 集，说明其针对的是初学者面对零散 AI 教程时不知从何学起、缺少配套练习与源码来验证理解的问题；这是从课程结构作出的推断，尚无学习者抱怨或反馈的直接证据。
+  pain_en: The public material shows the course targets beginners with 8 stages and 107 lessons, implying
+    the pain is that scattered AI tutorials leave beginners unsure where to start and without exercises
+    or source code to verify understanding; this is inferred from course structure, with no direct learner
+    complaints or feedback yet.
+  current_alternative: 学习者通常自行搜索视频和文章、购买付费课程，或在社群里跟着零散分享学习；公开材料未提供这些替代方式的对比数据。
+  current_alternative_en: Learners typically search for videos and articles themselves, buy paid courses,
+    or follow scattered community shares; the public material provides no comparison data on these alternatives.
+  usage_reason: 推断：相较自行拼凑教程，这套课程把 107 集内容按 8 个阶段组织，并附讲稿、字幕、练习和源码，省去初学者筛选资料和安排学习顺序的步骤；需要系统入门的中文学习者更可能选择它。
+  usage_reason_en: 'Inference: compared with assembling tutorials themselves, this course organizes 107
+    lessons into 8 stages with scripts, subtitles, exercises, and source code, removing the steps of filtering
+    materials and planning learning order; Chinese learners seeking a systematic introduction are more
+    likely to choose it.'

@@ -82,3 +82,51 @@
   usage_reason_en: 'Inference: compared with manual platform-by-platform searching, it wraps photo search
     and deepfake detection into one call, cutting the step of checking each platform, which suits creators
     who need to report fake accounts quickly.'
+- id: req-full-creator-search-api-js-2026-12-20
+  project_slug: creator-search-api-js
+  level: full
+  reviewed_at: '2026-12-20T01:20:48Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决照片被盗用后难以定位假账号的需求，痛点是不采用则冒充与诈骗风险持续、逐平台人工搜索覆盖有限；旧做法是手动搜索与平台举报入口。这是基于产品说明的工作流结构推理，尚无用户抱怨或案例佐证。
+    evidence_ids:
+    - ev-9b6dba718dcf54e0
+  - gate: consensus
+    status: insufficient
+    reason: 仓库 48 至 59 星属关注度信号，不能证明创作者持续使用；公开材料没有用户评价、客户案例或重复调用证据，强场景仅能从任务结构推断。
+    evidence_ids:
+    - ev-9b6dba718dcf54e0
+    - ev-0223f498abe35f74
+  - gate: model
+    status: insufficient
+    reason: 未披露定价或计费方式；钱可能来自按检索次数向创作者或品牌方收费，或来自 FaceOnLive 组件授权，这是判断而非已验证事实，存在依赖上游供应商的风险。
+    evidence_ids:
+    - ev-9b6dba718dcf54e0
+  - gate: truth
+    status: insufficient
+    reason: 检索覆盖哪些平台、误报率、深度伪造检测准确度以及举报是否被平台受理均无公开材料支持，交付确定性尚未核验。
+    evidence_ids:
+    - ev-9b6dba718dcf54e0
+  next_validation: 收集该仓库 README 与 issue/discussion，确认检索覆盖平台、调用成本、误报处理与举报流程。
+  market: ''
+  job: 创作者或品牌方在发现自己的照片被假账号盗用、冒充本人或品牌时，用该 Node.js 客户端调用人脸搜索与深度伪造检测组件，定位照片出现在哪些平台，并据此向平台举报假账号。
+  job_en: When creators or brands discover their photos are being used by fake accounts to impersonate
+    them, they use this Node.js client to call face-search and deepfake-detection widgets, locate where
+    the photos appear, and report the fake accounts to platforms.
+  pain: 公开材料只说明产品用于查找照片出现位置并快速举报假账号；盗用照片冒充本人会带来名誉与诈骗风险，而逐平台人工搜索覆盖有限、耗时，这是从任务结构推出的痛点，尚无用户抱怨或案例佐证。
+  pain_en: Public material only states the product finds where photos appear so fake accounts can be reported
+    quickly; photo theft for impersonation carries reputational and fraud risk, and manual platform-by-platform
+    searching is slow and incomplete. This pain is inferred from the task structure, with no user complaints
+    or cases yet.
+  current_alternative: 在各社交平台手动搜索自己的照片、使用平台自带的举报入口，或雇人排查；公开材料未描述这些旧做法的实际使用情况。
+  current_alternative_en: Manually searching one's own photos on each social platform, using platform-native
+    report forms, or hiring someone to investigate; public material does not describe actual use of these
+    alternatives.
+  usage_reason: 推断：相较逐平台手动搜索，该客户端把照片检索与深度伪造检测封装成一次 API 调用，减少逐个平台查找的步骤，使需要快速定位并举报假账号的创作者或品牌方更可能选择它；尚无用户反馈证实这一动机。
+  usage_reason_en: 'Inference: compared with manual platform-by-platform searching, the client wraps photo
+    search and deepfake detection into a single API call, cutting the step of checking each platform,
+    which makes it more likely to be chosen by creators or brands who need to locate and report fake accounts
+    quickly; no user feedback confirms this motive yet.'

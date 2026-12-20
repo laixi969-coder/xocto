@@ -1319,3 +1319,46 @@
   usage_reason: 公开材料未提供用户反馈或案例，无法说明开发者为何选择它；产品能力描述本身不构成使用理由。
   usage_reason_en: No user feedback or cases are public, so why developers would choose it cannot be stated;
     product capability descriptions alone are not a usage reason.
+- id: req-full-approving-2026-12-20
+  project_slug: approving
+  level: full
+  reviewed_at: '2026-12-20T01:20:30Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“让写代码的 AI 在隔离环境里干活，关键节点停下来等人批准才能继续”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 approving 公开仓库的 issue、discussion 与 README 部署文档，确认是否有真实用户报告在编码 Agent 工作流中启用审批节点，以及沙箱隔离与恢复机制的可复现说明。
+  market: ''
+  job: 开发者在让编码 Agent 修改真实代码库时，需要把 Agent 放进隔离沙箱执行，并在关键节点（如合并、部署、执行高风险命令）暂停，由人审阅结构化产物后批准，才能继续交付。
+  job_en: When letting a coding agent modify a real codebase, developers need the agent to run in an isolated
+    sandbox and pause at critical nodes (merge, deploy, risky commands) so a human can review structured
+    artifacts and approve before delivery continues.
+  pain: 编码 Agent 自主执行时可能越权改动、误删或直接推送，人工难以在长流程中逐条盯住；缺少可审阅的中间产物与可回滚的检查点，出错后难以恢复，导致团队不敢把 Agent 接入真实交付流程。
+  pain_en: Autonomous coding agents can overreach, delete files, or push directly, and humans cannot watch
+    every step of a long run; without reviewable intermediate artifacts and recoverable checkpoints, failures
+    are hard to undo, so teams hesitate to put agents into real delivery pipelines.
+  current_alternative: 目前常见做法是本地直接运行 Agent 并靠人工盯终端、用 git 分支与 PR 事后审查，或自行拼装容器与 CI 脚本做隔离，缺少统一的审批节点与结构化产物交换。
+  current_alternative_en: Common practice today is running the agent locally while watching the terminal,
+    relying on git branches and PR review after the fact, or hand-rolling containers and CI scripts for
+    isolation, with no unified approval nodes or structured artifact exchange.
+  usage_reason: 推断：相较人工盯终端或事后 PR 审查，它把 Agent 放进真实 Docker 沙箱并在关键节点强制暂停等待 Approve，使审阅发生在动作之前而非之后，并保留可恢复的检查点；因此需要把编码
+    Agent 接入真实仓库、又必须保留人工把关的团队会在高风险改动或长流程任务中选择它。
+  usage_reason_en: 'Inference: versus watching a terminal or post-hoc PR review, it runs the agent in
+    a real Docker sandbox and forces a pause for Approve at critical nodes, so review happens before the
+    action rather than after, with recoverable checkpoints retained; teams that want coding agents on
+    real repos but must keep human sign-off would choose it for risky changes or long-running tasks.'

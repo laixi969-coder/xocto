@@ -324,3 +324,56 @@
     the whole binary in one call and returns functions, callers, pseudocode, and the original bytes behind
     each answer, reducing manual reference tracing and cross-tool byte checking; reverse engineers who
     need to quickly determine unknown binary behavior with byte-traceable conclusions would choose it.'
+- id: req-full-zword-2-2026-12-20
+  project_slug: zword-2
+  level: full
+  reviewed_at: '2026-12-20T01:23:34Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的需求是：逆向工程师在分析编译后二进制时，要快速得到函数、调用者与伪代码，且每条结论能回溯到原始字节。公开材料显示旧做法是逐函数手读反编译器输出，而通用大模型答案无法溯源、需人工复核；不解决则分析慢且结论不可采信。此为工作流结构推理，非用户口述。
+    evidence_ids:
+    - ev-6cf43e79790b3458
+    - ev-238922ab7606bef4
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有官网与仓库的功能描述，未见目标用户的使用反馈、客户案例或部署记录，无法判断逆向工程师是否真的把它纳入日常分析流程；仓库星标与复刻数属关注度，不能替代持续采用证据。
+    evidence_ids:
+    - ev-238922ab7606bef4
+    - ev-69a40340dc0b2088
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或授权方式，终端工具与 MCP 服务器形态暗示可能面向个人逆向工程师或安全团队，但这是判断而非已验证事实；缺少付费路径证据，不构成需求不成立。
+    evidence_ids:
+    - ev-34c5805c4abd85d1
+    - ev-097df25f6b7db7b7
+  - gate: truth
+    status: insufficient
+    reason: “数秒完成整体反编译、每条答案有字节溯源”目前仅为官方自述，缺少可复现的公开测试、issue 讨论或第三方评测来确认交付是否稳定发生，以及大模型输出在安全分析中的人工复核边界。
+    evidence_ids:
+    - ev-6cf43e79790b3458
+    - ev-238922ab7606bef4
+  next_validation: 追踪 公开代码仓库.com/sai2fast/zword 的 issue、discussion 与 release notes，寻找真实用户报告的分析场景、失败案例与部署方式，以核验持续使用与交付确定性。
+  market: ''
+  job: 逆向工程师或安全研究员拿到来源不明的编译后二进制（恶意样本、闭源组件、固件），需要弄清某个函数的调用者、控制流与数据结构，并给出可追溯到原始字节的结论，用于漏洞定位或行为判定。
+  job_en: A reverse engineer or security researcher receives a compiled binary of unknown origin (malware
+    sample, closed-source component, firmware) and must establish a function's callers, control flow and
+    data structures, with conclusions traceable to the original bytes, to locate vulnerabilities or judge
+    behavior.
+  pain: 公开材料只给出产品能力，未记录用户口述的痛点；从工作流结构推断：手工在 Ghidra/IDA 中逐函数阅读反编译输出、跨函数追踪调用者耗时且易漏，而把二进制交给通用大模型时答案无法回溯到具体字节，结论不可采信，必须再人工复核一遍。
+  pain_en: 'Public material states product capability, not user-reported pain; inferred from workflow
+    structure: reading decompiler output function by function in Ghidra/IDA and tracing callers by hand
+    is slow and error-prone, while handing a binary to a general LLM yields answers that cannot be traced
+    back to specific bytes, so the result is untrustworthy and must be re-checked manually.'
+  current_alternative: Ghidra、IDA Pro 等反编译器配合人工逐函数阅读与交叉引用追踪；或把片段贴给通用大模型，再人工回查汇编与字节确认。
+  current_alternative_en: Decompilers such as Ghidra and IDA Pro with manual function-by-function reading
+    and cross-reference tracing; or pasting snippets into a general LLM and then manually re-checking
+    the assembly and bytes.
+  usage_reason: 推断：相较逐函数手读，zword 一次调用即返回函数、调用者、伪代码及每条答案背后的字节证据，省去在反编译器中反复跳转与回查汇编的步骤；相较通用大模型，字节级溯源让结论可直接核对，因此需要给出可采信结论的逆向工程师会在样本初筛或漏洞定位时选择它。
+  usage_reason_en: 'Inference: versus manual function-by-function reading, zword returns the function,
+    its callers, pseudocode and the byte evidence behind each answer in one call, removing repeated jumps
+    and assembly re-checks in the decompiler; versus a general LLM, byte-level provenance makes conclusions
+    directly verifiable, so reverse engineers who must deliver defensible findings would choose it during
+    sample triage or vulnerability localization.'

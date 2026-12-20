@@ -942,3 +942,45 @@
   usage_reason_en: 'The reason for choosing it cannot be shown: the candidate attaches no citable usage,
     retention or payment material, and a positioning line does not explain why users pick it in a specific
     situation.'
+- id: req-full-claude-by-anthropic-2026-12-20
+  project_slug: claude-by-anthropic
+  level: full
+  reviewed_at: '2026-12-20T01:20:41Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“Anthropic 的对话助手，主攻写代码、长文和复杂推理，靠用得深来收费”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 Anthropic 官方定价页与客户案例/部署文档，确认付费主体、用量计费方式及可核对的交付结果。
+  market: ''
+  job: 开发者、写作者和分析人员在处理代码库、长文档或复杂推理任务时，把材料交给 Claude，要求它产出可用的代码修改、长文草稿或推理结论。
+  job_en: Developers, writers, and analysts hand codebases, long documents, or hard reasoning problems
+    to Claude and need usable code changes, long-form drafts, or reasoned conclusions back.
+  pain: 公开材料只给出产品定位（写代码、长文、复杂推理），未提供用户抱怨或案例；从任务结构推断，痛点是这类工作手工完成耗时长、上下文长易丢失、单次推理质量不稳定，且不解决的代价是返工与交付延迟。
+  pain_en: Public materials give only the product positioning (coding, long writing, hard reasoning) with
+    no user complaints or cases; by task structure, the pain is that such work is slow by hand, loses
+    context over long inputs, and yields unstable single-pass reasoning, with rework and delayed delivery
+    as the cost of not solving it.
+  current_alternative: 公开材料未说明用户当前替代方式；结构上可推断为搜索引擎加手工编写、IDE 补全工具、其他通用对话助手，或人工逐段审阅长文档。
+  current_alternative_en: Public materials do not state the current alternative; structurally it can be
+    inferred as search plus manual writing, IDE autocomplete tools, other general chat assistants, or
+    manual section-by-section review of long documents.
+  usage_reason: 推断：相较搜索加手工编写或逐段人工审阅，Claude 通过一次接收长上下文并直接产出代码修改、长文草稿或推理结论，减少拼接资料与反复重写的步骤；需要处理长材料且要求单次输出质量的开发者与写作者会在这种情况下选择它。
+  usage_reason_en: 'Inference: versus search-plus-manual-writing or section-by-section review, Claude
+    accepts long context in one pass and returns code changes, long drafts, or reasoned conclusions, cutting
+    the steps of assembling sources and rewriting; developers and writers handling long material who need
+    single-pass output quality would choose it in that situation.'

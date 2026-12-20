@@ -84,3 +84,50 @@
   usage_reason_en: 'Inference: the package embeds photo search and deepfake detection widgets into a reporting
     page, reducing cross-platform searching and manual comparison steps; however, search coverage, false-positive
     rates, and report output are undisclosed, so superiority over manual work is unconfirmed.'
+- id: req-full-laravel-creator-guard-2026-12-20
+  project_slug: laravel-creator-guard
+  level: full
+  reviewed_at: '2026-12-20T01:21:45Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决创作者照片被冒用后查找来源并整理举报证据的需求，痛点是跨平台人工搜索与截图比对耗时、难判深度伪造；旧流程为手动搜索与平台申诉，属工作流结构推理。
+    evidence_ids:
+    - ev-3a7f9ac875a8f202
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星标等关注度数据，没有创作者使用反馈、举报成功率或持续采用证据，无法判断共识是否形成。
+    evidence_ids:
+    - ev-3a7f9ac875a8f202
+    - ev-3719c55b24eeddbc
+  - gate: model
+    status: insufficient
+    reason: 开源包未披露定价或付费路径；可能由创作者、平台或检测服务商付费，这是推断而非已验证事实。
+    evidence_ids:
+    - ev-3a7f9ac875a8f202
+  - gate: truth
+    status: insufficient
+    reason: 检索覆盖范围、检测准确性与举报输出格式均未公开，无法确认承诺能否稳定兑现。
+    evidence_ids:
+    - ev-3a7f9ac875a8f202
+  next_validation: 收集该仓库 README、issue 或演示页面，核验人脸搜索覆盖范围、检测准确性与举报输出格式。
+  market: ''
+  job: 创作者在发现自己的照片被复制到假账号后，用该 Laravel 包调用人脸搜索与深度伪造检测组件，查找照片出现位置并整理举报线索，向平台举报假账号。
+  job_en: After discovering their photos copied onto fake accounts, creators use this Laravel package
+    to run face search and deepfake detection, locate where their photos appear, and assemble evidence
+    for platform reports.
+  pain: 公开材料只给出仓库自述：照片被冒用后需跨平台查找来源并判断是否经过深度伪造，人工逐平台搜索、截图比对耗时且难以判断篡改；这是仓库自述与工作流推理，尚无用户抱怨或案例佐证。
+  pain_en: 'The repo only states the scenario: after photos are misused, the creator must locate appearances
+    across platforms and judge deepfake manipulation; manual cross-platform searching and screenshot comparison
+    is slow and tampering is hard to judge. This is repo self-description plus workflow inference, with
+    no user complaints or cases yet.'
+  current_alternative: 创作者通常手动在平台内搜索、截图比对并逐一向平台举报，或依赖平台自带的反冒用申诉流程。
+  current_alternative_en: Creators typically search manually within platforms, compare screenshots, and
+    report platform by platform, or rely on platforms' own impersonation-report flows.
+  usage_reason: 推断：该包把人脸搜索与深度伪造检测组件嵌入举报页面，使创作者在一个页面内完成检索与线索整理，减少逐平台搜索和人工比对的步骤；检索覆盖与误报率未公开，尚不能确认优于手动流程。
+  usage_reason_en: 'Inference: the package embeds face-search and deepfake-detection widgets into a reporting
+    page so creators can search and assemble leads in one place, cutting the per-platform search and manual
+    comparison steps; coverage and false-positive rates are undisclosed, so superiority over manual work
+    is unconfirmed.'

@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-19</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-20</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>版主通常人工比对头像、查看举报记录，或依赖平台自带的风控规则。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未描述旧流程；按审核工作常规推断，版主依赖人工比对头像、查看举报记录或平台自带风控规则。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是平台审核从人工查看头像转向可嵌入的检索与检测；切入可从社区或交易平台的账号审核环节进入，按审核量或结果收费，但需先核验误报与处置闭环。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：该页面把头像检索和深度伪造检测放在审核入口，减少人工比对步骤；但检测准确性和误报处理未公开，尚不能确认其能稳定改善审核结果。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集该仓库的 README、issue 或演示页面，核验头像检索范围、深度伪造检测准确性和审核处置输出。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：该页面把头像检索与深度伪造检测组件直接放在审核入口，版主无需离开审核流程即可获得比对线索，减少逐张人工比对这一步；但检测准确性与误报处理未公开，能否稳定改善审核结果尚不能确认。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集该仓库 README、issue 与演示页面，核验头像检索范围、深度伪造检测准确性和审核处置输出。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>社区版主在处理疑似马甲号或诈骗账号时，用该页面检索头像并检测深度伪造，以决定是否封禁或上报。</p>
-      <p>人工查看头像难以发现跨账号盗用和深度伪造，容易漏判或误封。</p>
+      <p>社区版主在收到疑似马甲号或诈骗账号举报时，需要比对涉事账号头像与站内其他账号头像、判断头像是否为盗用或深度伪造，以决定封禁、放行还是上报。</p>
+      <p>公开材料只说明该页面面向处理马甲号和诈骗账号的版主，未给出用户抱怨；从任务结构推断，人工逐张比对头像难以发现跨账号盗用和深度伪造，误判会带来漏封或误封。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决版主识别马甲号和诈骗账号时头像盗用、深度伪造难判断的问题；公开说明给出嵌入人脸搜索与深度伪造检测组件的审核入口，旧流程是人工比对，属结构推理。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：该页面把头像检索和深度伪造检测放在审核入口，减少人工比对步骤；但检测准确性和误报处理未公开，尚不能确认其能稳定改善审核结果。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集该仓库的 README、issue 或演示页面，核验头像检索范围、深度伪造检测准确性和审核处置输出。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决版主处理马甲号和诈骗账号时头像盗用、深度伪造难判断的问题；公开材料显示页面嵌入人脸搜索与深度伪造检测组件，旧流程为人工比对，不采用则易漏判或误封。此为工作流结构推理，非用户口述。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：该页面把头像检索与深度伪造检测组件直接放在审核入口，版主无需离开审核流程即可获得比对线索，减少逐张人工比对这一步；但检测准确性与误报处理未公开，能否稳定改善审核结果尚不能确认。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集该仓库 README、issue 与演示页面，核验头像检索范围、深度伪造检测准确性和审核处置输出。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,31 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决版主识别马甲号和诈骗账号时头像盗用、深度伪造难判断的问题；公开说明给出嵌入人脸搜索与深度伪造检测组件的审核入口，旧流程是人工比对，属结构推理。</p>
+          <p>它解决版主处理马甲号和诈骗账号时头像盗用、深度伪造难判断的问题；公开材料显示页面嵌入人脸搜索与深度伪造检测组件，旧流程为人工比对，不采用则易漏判或误封。此为工作流结构推理，非用户口述。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库仅 47 星，属关注度而非采用证据；没有版主使用反馈、审核结果或持续采用记录，无法判断是否被纳入审核流程。</p>
+          <p>仓库仅有 47 至 58 个 star 的关注度变化，属于规模信号；没有版主使用反馈、审核结果或持续采用证据，无法判断是否进入实际审核工作流。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/jutex123/mod-avatar-checks" target="_blank" rel="noopener">mod-avatar-checks · 2026-12-15 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源工具页面未披露定价或付费路径；可能由社区平台或审核团队付费，但这是推断，买方与收费方式均未公开。</p>
+          <p>开源工具页面未披露定价或付费路径；可能由社区平台或审核团队付费，也可能依赖 FaceOnLive 组件分成，均为推断而非已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>检测准确性、误报处理和封禁或上报交付未公开，无法确认承诺能否稳定兑现，也未见人工复核边界说明。</p>
+          <p>公开材料未说明检测准确性、误报处理、人工复核边界及封禁或上报的处置输出，无法确认承诺能否稳定兑现。</p>
         </article>
       </div>
     </details>
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-19。未发现仅限该覆盖范围。 · 2026-12-19</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-20。未发现仅限该覆盖范围。 · 2026-12-20</p>
       </div>
     </div>
   </section>
@@ -226,7 +229,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%95%86%E4%B8%9A">
-        AI + 商业 共 744 个 →
+        AI + 商业 共 752 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -278,9 +281,9 @@
         <span class="pager-n">littleaibox</span>
       </a>
 
-      <a class="pager-item pager-next" href="../p/vibe-hub.html">
+      <a class="pager-item pager-next" href="../p/portfolio-guard-laravel.html">
         <span class="pager-k">下一个</span>
-        <span class="pager-n">vibe-hub</span>
+        <span class="pager-n">portfolio-guard-laravel</span>
       </a>
     </div>
   </nav>
@@ -318,7 +321,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4134 个案例 · 178 份生意判断</span>
+    <span>4173 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-20</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

@@ -83,3 +83,55 @@
   usage_reason_en: 'Inference: if sandbox learning generates testable tools in one pass, developers avoid
     per-interface wrapping and script maintenance; however, the materials do not prove coverage or stability,
     so the choice depends on verifiable execution outcomes.'
+- id: req-full-nightskill-2026-12-20
+  project_slug: nightskill
+  level: full
+  reviewed_at: '2026-12-20T01:22:10Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决无 API 的内部网页或桌面软件无法被 AI 代理调用的问题，痛点是手工封装接口与自动化脚本的编写和维护；公开说明给出“沙箱学习一次→生成可测试 MCP 工具/Agent Skills”的交付闭环，属工作流结构推理，具体测试范围仍不清。
+    evidence_ids:
+    - ev-887b1370345ad6f3
+  - gate: consensus
+    status: insufficient
+    reason: 仅有项目说明与仓库关注度（45→53 星），没有用户反馈、客户案例或持续使用证据，无法判断开发者是否真正采用；关注度只反映关注，不解释选择理由。
+    evidence_ids:
+    - ev-887b1370345ad6f3
+    - ev-ee5b4caa9a0995a6
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或收费方式；钱可能来自企业部署、托管服务或支持合同，也可能是纯社区项目，这属于推断而非已验证事实。
+    evidence_ids:
+    - ev-887b1370345ad6f3
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明沙箱学习如何处理登录、权限、异常与界面变化，也未给出生成工具的测试覆盖与失败率，无法核验“经过测试”的承诺能否确定性交付。
+    evidence_ids:
+    - ev-887b1370345ad6f3
+  next_validation: 收集 nightskill 仓库的 issue、discussion 或可复现实测记录，核验生成工具在登录、权限与界面变化场景下的执行结果与测试覆盖。
+  market: ''
+  job: 开发者在需要让 AI 代理操作没有 API 的内部网页或桌面软件时，把该应用交给沙箱学习一次，取得可被 Claude Code、Codex、Gemini CLI 等 MCP 客户端调用的工具或
+    Agent Skills，从而让代理完成原本只能人工点击的操作。
+  job_en: A developer who needs an AI agent to operate internal web or desktop software that has no API
+    hands the app to a sandbox once and obtains callable MCP tools or Agent Skills for Claude Code, Codex,
+    Gemini CLI or other MCP clients, so the agent can perform actions that previously required manual
+    clicking.
+  pain: 公开说明指出目标应用可能完全没有 API；按此结构推理，开发者只能手工封装接口或编写浏览器/桌面自动化脚本，登录、权限、界面改版都会带来持续维护负担，且这类脚本难以直接暴露给 MCP 客户端复用。
+  pain_en: The public description states the target app may have no API at all; by structural inference,
+    developers must hand-wrap interfaces or write browser/desktop automation scripts, and login, permissions
+    and UI changes create ongoing maintenance burden, while such scripts are hard to expose for reuse
+    by MCP clients.
+  current_alternative: 手工编写接口封装、RPA 或浏览器自动化脚本（如 Playwright/Selenium），或要求软件厂商开放 API；也可用通用计算机操作代理直接点界面，但缺少可复用的工具定义。
+  current_alternative_en: Hand-written interface wrappers, RPA or browser automation scripts (e.g. Playwright/Selenium),
+    or asking the vendor to expose an API; alternatively a general computer-use agent clicks the UI directly
+    but leaves no reusable tool definition.
+  usage_reason: 推断：相较逐个接口手写封装或维护脚本，nightskill 宣称在沙箱中学习应用一次即生成经过测试的 MCP 工具与 Agent Skills，且无需 Docker，减少了从“能操作”到“可被
+    MCP 客户端调用”之间的封装与测试步骤；因此需要把无 API 内部系统接入代理的开发者会优先尝试它，但该理由取决于生成工具的实际测试覆盖与稳定性，公开材料尚未证明。
+  usage_reason_en: 'Inference: compared with wrapping each interface by hand or maintaining scripts, nightskill
+    claims to learn the app once in a sandbox and emit tested MCP tools and Agent Skills without Docker,
+    cutting the wrapping-and-testing step between ''can operate'' and ''callable by an MCP client''. Developers
+    integrating no-API internal systems into agents would therefore try it first, but this depends on
+    the generated tools'' actual test coverage and stability, which the public materials d'

@@ -1321,3 +1321,46 @@
   usage_reason_en: 'Inference: compared with manual audit or penetration testing, two AIs sparring could
     auto-generate attack perspectives and cut manual effort, so budget-constrained developers might try
     it before launch; but no public user feedback supports this motive.'
+- id: req-full-adversarial-testing-skill-2026-12-20
+  project_slug: adversarial-testing-skill
+  level: full
+  reviewed_at: '2026-12-20T01:19:59Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“让两个 AI 对打来测你的产品：一个读源码，一个蒙着眼当黑客”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该仓库的 issue、discussion 与 README 更新，查找用户报告的实际漏洞产出、误报反馈或使用案例，以核验交付确定性与持续使用。
+  market: ''
+  job: 开发者在发布前需要对自己的代码库做安全与健壮性审查时，让一个 AI 读取源码、另一个 AI 在不知实现细节的情况下扮演攻击者，产出可复现的漏洞与失败用例清单，以决定修复优先级。
+  job_en: 'When preparing a release, a developer needs a security and robustness review of their codebase:
+    one AI reads the source while a second AI attacks it blind, producing a reproducible list of vulnerabilities
+    and failing cases to prioritize fixes.'
+  pain: 公开材料只给出产品说明与仓库 43 个收藏，未提供用户抱怨或案例；从工作流结构推断，人工渗透测试与代码审计成本高、周期长，而单一 AI 审查容易与实现同源、漏掉盲区，不做的后果是缺陷进入生产。
+  pain_en: Public materials offer only the product description and 43 repository stars, with no user complaints
+    or cases; by workflow inference, manual pentesting and code audit are costly and slow, and a single
+    AI reviewer shares the implementation's blind spots, so the consequence of skipping is defects reaching
+    production.
+  current_alternative: 公开材料未说明现有替代；结构上可推断为人工安全审计、渗透测试外包、静态分析工具，或开发者自己用单个 AI 对话式审查代码。
+  current_alternative_en: Public materials do not describe existing alternatives; structurally these would
+    be manual security audits, outsourced pentesting, static analysis tools, or a developer prompting
+    a single AI to review code.
+  usage_reason: 推断：相较单个 AI 审查或人工审计，该工作流把“读源码”与“盲测攻击”拆给两个 AI，减少人工构造攻击用例的步骤，并让攻击方不受实现细节影响，因此发布前需要低成本安全审查的开发者会尝试它；尚无用户反馈证实这一动机。
+  usage_reason_en: 'Inference: versus a single AI review or manual audit, the workflow splits source reading
+    and blind attack between two AIs, cutting the step of hand-crafting attack cases and keeping the attacker
+    free of implementation bias, so developers needing low-cost pre-release security review would try
+    it; no user feedback yet confirms this motive.'

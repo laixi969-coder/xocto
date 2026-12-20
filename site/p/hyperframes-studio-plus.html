@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-16</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-20</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>使用传统视频剪辑软件手工套模板、逐条导出，或自行编写渲染脚本。</dd></div>
+      <div><dt>替代了什么</dt><dd>在传统剪辑软件里手工套模板逐条导出，或自行编写无头浏览器/FFmpeg 渲染脚本，或直接使用上游 HyperFrames 原版。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是视频生产从时间线剪辑转向可编程模板与批量渲染；切入可从需要稳定批量出片的营销团队或内容工作室进入，围绕模板复用、渲染预设和成片交付收费，而非只卖编辑器。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较手工逐条导出，它把 HTML 模板直接渲染为 MP4，并用批量导出和渲染预设减少重复操作；需要稳定批量出片的制作团队会因此选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集该仓库的发布说明、使用文档或 issue 讨论，核验批量渲染流程、失败处理和实际用户反馈。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较手工逐条导出或自写脚本，它把 HTML 模板直接渲染为 MP4，并以批量导出和额外渲染预设减少重复操作与脚本维护；需要稳定批量出片的制作团队在模板改动后重跑多版本时会选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集该仓库的发布说明、README 使用文档与 issue/discussion，核验批量渲染流程、失败处理、与上游 HyperFrames 的差异及实际用户反馈。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>视频制作人员在需要把 HTML 模板批量转成视频时，用该工具渲染 MP4 并导出成片。</p>
-      <p>批量出片时，逐条在传统剪辑软件里调整时间线和导出会重复劳动，模板改动后还要重新渲染多个版本。</p>
+      <p>视频制作人员在需要把一批 HTML 模板（如数据驱动的片头、字幕卡、信息图动画）转成成片时，打开该工具渲染 MP4 并批量导出，交付可直接发布的视频文件。</p>
+      <p>公开材料只说明它是 HTML 写、渲染 MP4 的编辑器分支并附带批量导出与渲染预设；据此推断，旧流程中每条视频都要在剪辑软件里手工套模板、逐条导出，模板一改就要重跑多个版本，重复劳动且版本一致性难保证。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决 HTML 模板视频的批量渲染与导出需求，减少逐条剪辑和重复导出；具体模板编辑流程仍待核验。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较手工逐条导出，它把 HTML 模板直接渲染为 MP4，并用批量导出和渲染预设减少重复操作；需要稳定批量出片的制作团队会因此选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集该仓库的发布说明、使用文档或 issue 讨论，核验批量渲染流程、失败处理和实际用户反馈。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决 HTML 模板视频的批量渲染与导出需求，痛点在于逐条剪辑导出和模板改动后重跑多版本；公开材料仅给出功能描述，价值判断属工作流结构推理，模板编辑与人工确认流程仍缺公开说明。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较手工逐条导出或自写脚本，它把 HTML 模板直接渲染为 MP4，并以批量导出和额外渲染预设减少重复操作与脚本维护；需要稳定批量出片的制作团队在模板改动后重跑多版本时会选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集该仓库的发布说明、README 使用文档与 issue/discussion，核验批量渲染流程、失败处理、与上游 HyperFrames 的差异及实际用户反馈。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,31 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决 HTML 模板视频的批量渲染与导出需求，减少逐条剪辑和重复导出；具体模板编辑流程仍待核验。</p>
+          <p>它解决 HTML 模板视频的批量渲染与导出需求，痛点在于逐条剪辑导出和模板改动后重跑多版本；公开材料仅给出功能描述，价值判断属工作流结构推理，模板编辑与人工确认流程仍缺公开说明。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库关注数约 204，只能说明开发者关注，缺少用户评价、客户案例或持续使用证据。</p>
+          <p>仓库关注数约 203–205 且基本持平，只能说明开发者关注，缺少用户评价、客户案例或持续使用证据，无法判断是否形成强场景共识。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/Spymcconnector/hyperframes-studio-plus" target="_blank" rel="noopener">hyperframes-studio-plus · 2026-12-04 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源项目未披露定价、付费路径或商业交付方式，无法判断收入来自服务、托管还是支持。</p>
+          <p>开源分支未披露定价、付费路径或商业交付方式，收入可能来自托管、支持或服务，这是判断而非已验证事实；中文生态检索未发现相关供给。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>材料未说明渲染失败处理、人工确认边界和输出质量，交付确定性尚不能核验。</p>
+          <p>材料未说明渲染失败处理、输出质量与人工确认边界，批量导出的确定性交付尚不能核验；作为社区分支，与上游的差异维护也缺少公开记录。</p>
         </article>
       </div>
     </details>
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-16。未发现仅限该覆盖范围。 · 2026-12-16</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-20。未发现仅限该覆盖范围。 · 2026-12-20</p>
       </div>
     </div>
   </section>
@@ -226,7 +229,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%88%9B%E4%BD%9C">
-        AI + 创作 共 494 个 →
+        AI + 创作 共 497 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +321,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4134 个案例 · 178 份生意判断</span>
+    <span>4173 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-20</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

@@ -325,3 +325,54 @@
     verification and approval gates into an orchestrated flow and auto-creates a PR awaiting human merge,
     removing manual commit assembly and PR creation and making acceptance commit-level; teams that must
     route AI output through a controlled merge process would pick it for iteration work.'
+- id: req-full-ai-iteration-cockpit-2026-12-20
+  project_slug: ai-iteration-cockpit
+  level: full
+  reviewed_at: '2026-12-20T01:20:13Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决迭代需求下 AI 编码产出需人工逐段盯守、逐提交核对并手工开 PR 的痛点；公开仓库说明已给出输入（迭代需求）、动作（拆解下发、逐提交验证、人工审批）与交付（待合入 PR）的闭环，属工作流结构推理，痛点强度与不采用代价尚无用户材料佐证。
+    evidence_ids:
+    - ev-d77aacdb99782152
+    - ev-a23189fd2f31057f
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从 125 升至 169，说明开发者社区持续关注该脚手架，但收藏与关注只反映注意力，公开材料没有 issue、讨论或客户案例说明目标团队在何种场景实际部署并持续使用。
+    evidence_ids:
+    - ev-d77aacdb99782152
+    - ev-a23189fd2f31057f
+  - gate: model
+    status: insufficient
+    reason: 这是开源脚手架，公开材料未见定价、付费主体或商业授权信息；钱可能来自团队自建自用或后续托管服务，属判断而非已验证事实，付费路径尚未核验。
+    evidence_ids:
+    - ev-d77aacdb99782152
+  - gate: truth
+    status: insufficient
+    reason: 产品承诺按提交验收、人工审批后创建待合入 PR，但公开材料未提供可复现的部署文档或运行结果，验证是否稳定、人工与安全边界如何划定仍缺证据。
+    evidence_ids:
+    - ev-d77aacdb99782152
+    - ev-5e894caf07ae4ac2
+  next_validation: 追踪该 公开代码仓库 仓库的 issue、discussion 与 README 部署文档，确认是否有团队公开报告在迭代需求中实际部署、替代了何种旧流程及验证结果。
+  market: ''
+  job: 后端开发者或工程团队负责人在接到一个迭代需求时，把需求拆解后交给 AI 编码助手完成编码与验证，自己只在审批节点介入，最终得到逐提交可验收、待人工合入的 公开代码仓库 PR。
+  job_en: A backend developer or engineering lead receiving an iteration requirement hands the decomposed
+    task to an AI coding assistant for implementation and verification, intervening only at approval points,
+    and ends with a per-commit verifiable public code repository PR awaiting human merge.
+  pain: 公开材料只给出产品能力，未提供用户抱怨；从工作流结构推断，痛点是 AI 编码助手产出需要人工逐段盯守、逐提交核对与手工开 PR，验证与合入前的把关负担落在开发者身上，且 AI 产出不可信时返工代价高。
+  pain_en: Public materials give only product capability, not user complaints; inferred from workflow
+    structure, the pain is that AI coding output must be watched, checked commit by commit and manually
+    turned into a PR, so verification and pre-merge gating burden falls on the developer, with high rework
+    cost when output is unreliable.
+  current_alternative: 开发者直接在 IDE 或终端里与 AI 编码助手交互，自行拆解任务、逐次检查 diff、手动跑测试并手工创建 PR；或使用通用 agent 框架自行拼装编排脚本。
+  current_alternative_en: Developers interact with AI coding assistants directly in the IDE or terminal,
+    decomposing tasks themselves, reviewing diffs one by one, running tests manually and opening PRs by
+    hand; or they assemble orchestration scripts on generic agent frameworks.
+  usage_reason: 推断：相较手动逐次驱动 AI 助手，该脚手架把任务拆解、逐提交验证和 PR 创建串成固定流程，开发者只需在审批节点确认，省去逐段盯守与手工开 PR 的步骤，因此需要把 AI
+    产出纳入受控合入流程的团队会在迭代需求场景选择它。
+  usage_reason_en: 'Inference: versus manually driving the assistant step by step, the scaffold chains
+    task decomposition, per-commit verification and PR creation into a fixed flow where the developer
+    only confirms at approval points, removing the watch-and-open-PR steps, so teams that must gate AI
+    output before merge would choose it for iteration requirements.'

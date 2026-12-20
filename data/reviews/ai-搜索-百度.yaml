@@ -1361,3 +1361,45 @@
     tools, the product keeps conversational follow-up, inspiration exploration, and writing/image creation
     on one page, cutting switching and filtering steps; this is inferred from feature structure, with
     no public user motivation or retention evidence.
+- id: req-full-ai-搜索-百度-2026-12-20
+  project_slug: ai-搜索-百度
+  level: full
+  reviewed_at: '2026-12-20T01:20:22Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“把百度搜索改成对话入口，边答问题边往下挖，写作做图也在同一页”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪百度 AI 搜索官方页面与应用商店/公开评价中的用户反馈，确认对话式搜索的实际使用与留存表现。
+  market: ''
+  job: 普通用户在 PC 端遇到需要多轮追问的复杂问题（如学习、办公写作、资料阅读）时，把百度搜索当作对话入口，边问边深挖，并在同一页完成写作或做图。
+  job_en: PC users facing multi-step questions (study, office writing, document reading) use Baidu search
+    as a chat entry point, drilling down through follow-ups and finishing writing or image tasks on the
+    same page.
+  pain: 传统关键词搜索只返回链接列表，用户需自行打开多页、筛选并拼接答案；复杂问题要反复改写关键词，写作与做图还要切换到其他工具，步骤割裂。
+  pain_en: Keyword search returns link lists that users must open, filter and stitch together themselves;
+    complex questions require repeated query rewrites, and writing or image work forces a switch to other
+    tools, fragmenting the flow.
+  current_alternative: 传统百度关键词搜索加人工翻页筛选；或跳转到独立 AI 对话产品、写作工具、绘图工具分别完成。
+  current_alternative_en: Classic Baidu keyword search with manual page-by-page filtering; or jumping
+    to separate AI chat, writing and image tools.
+  usage_reason: 推断：相较关键词搜索，它把问题直接转成对话式回答并支持继续追问，省去改写关键词与逐页筛选；写作、做图、AI 阅读留在同一页，减少跨工具切换。习惯百度入口、需要一次完成查—写—做的
+    PC 用户会因此选择它。
+  usage_reason_en: 'Inference: versus keyword search, it turns the question into a conversational answer
+    with follow-ups, removing query rewriting and page filtering; writing, image and reading tools stay
+    on one page, cutting tool switching. PC users already using Baidu who want to search, write and create
+    in one pass would choose it.'

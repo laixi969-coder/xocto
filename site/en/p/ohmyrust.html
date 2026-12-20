@@ -83,21 +83,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-19</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-20</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Developers typically run cargo build, cargo clippy, and tests manually, or let the agent invoke those commands itself, without a unified caching and verification wrapper.</dd></div>
+      <div><dt>What it replaces</dt><dd>Developers typically run cargo build, cargo clippy, and tests manually, or let the agent invoke compile commands on its own, without a unified caching and verification wrapper.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>The trend is AI coding agents gaining language-level build caching and strict checking tools rather than only generating code. A possible entry is the agent delivery verification step for Rust teams, offering reproducible build and check services per project or team; the open-source tool itself discloses no pricing.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: compared with manually running cargo commands one by one, ohmyrust packages build caching, strict Clippy, and porting verification as an agent-callable skill and zero-dependency CLI, cutting repeated full builds and manual step-by-step check review, so developers who need AI agents to reliably deliver Rust code would try it.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: ohmyrust packages build caching, strict Clippy checks, and verified porting as an agent-callable skill and zero-dependency CLI, reducing repeated full builds and manual step-by-step checks, so developers who need AI agents to reliably deliver Rust code would try it.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>Rust developers, when an AI coding agent modifies or ports a Rust project, need the agent to repeatedly build, run Clippy, and verify porting results so the delivered code compiles and passes checks.</p>
-      <p>Public material only states the product packages build caching, strict Clippy, and verified porting; by inference, repeated full builds, Clippy errors, and hard-to-check porting results slow iteration and add manual review burden when an AI agent edits Rust code.</p>
+      <p>Rust developers, when having an AI coding agent modify or port a Rust project, need to handle build caching, strict Clippy checks, and compile verification to deliver code that builds and passes checks.</p>
+      <p>Public materials show the tool targets AI agents modifying or porting Rust code; by structural inference, repeated full builds, Clippy errors, and unverifiable porting results slow iteration, though no user complaints or measured data are provided.</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -105,7 +105,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>Rust developers open ohmyrust when having an AI coding agent modify or port a project; it packages build caching, fast iteration, strict Clippy lints, and verified porting as an agent skill and zero-dependency CLI toolkit. Users ultimately get Rust code that builds and passes checks, though the exact verification flow still needs confirmation.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with manually running cargo commands one by one, ohmyrust packages build caching, strict Clippy, and porting verification as an agent-callable skill and zero-dependency CLI, cutting repeated full builds and manual step-by-step check review, so developers who need AI agents to reliably deliver Rust code would try it.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: ohmyrust packages build caching, strict Clippy checks, and verified porting as an agent-callable skill and zero-dependency CLI, reducing repeated full builds and manual step-by-step checks, so developers who need AI agents to reliably deliver Rust code would try it.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -115,6 +115,9 @@
             <strong>Supported</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://agnogad.github.io/ohmyrust/" target="_blank" rel="noopener">ohmyrust · 2026-12-06 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -122,6 +125,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://agnogad.github.io/ohmyrust/" target="_blank" rel="noopener">ohmyrust · 2026-12-06 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -158,7 +164,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-19</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-20</p>
       </div>
     </div>
   </section>
@@ -188,11 +194,6 @@ Public information is limited; this view will update as more evidence appears.  
         <span class="row-name">ohmyrust</span>
         <span class="row-desc">Open-source signal · AI coding agent skill &amp; zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting. | repository stars: 569</span>
         <span class="row-tail">2026-12-06</span>
-      </div></a></li>
-      <li><a href="https://www.perplexity.ai/" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">Perplexity AI</span>
-        <span class="row-desc">Market comparison · Perplexity is a free AI-powered answer engine that provides accurate, trusted, and real-time answers to any question.</span>
-        <span class="row-tail"></span>
       </div></a></li>
     </ul>
   </section>
@@ -232,7 +233,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1222 in AI + Dev →
+        1235 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -324,7 +325,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4134 cases · 178 business reads</span>
+    <span>4173 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-20</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

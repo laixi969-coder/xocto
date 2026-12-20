@@ -310,3 +310,53 @@
     one CLI call, removing per-file conversion and after-the-fact source hunting, and each node carries
     a file and page citation. A data engineer delivering an auditable graph would therefore pick it for
     batch ingestion; no public user feedback confirms this motive yet.'
+- id: req-full-ontology-anything-2026-12-20
+  project_slug: ontology-anything
+  level: full
+  reviewed_at: '2026-12-20T01:22:20Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决把混杂格式企业文档按 schema 抽成可追溯知识图谱的需求，痛点是人工建图慢且来源难核对；产品以 CLI/HTTP/gRPC 完成抽取并附来源，交付路径可确定。此为工作流结构推理，公开材料缺用户痛点原话。
+    evidence_ids:
+    - ev-4b9922277a2cd55d
+    - ev-5d82f8fb5a32307c
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏从 676 增至 1,345，说明开发者关注度上升，但收藏只反映关注，不能证明目标用户持续使用或已将其留在工作流；公开材料缺 issue、讨论或客户案例。
+    evidence_ids:
+    - ev-4b9922277a2cd55d
+    - ev-5d82f8fb5a32307c
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或单位经济；开源 CLI 可能通过企业支持、托管服务或 to VC 变现，但这是判断而非已验证事实，付费路径尚未核验。
+    evidence_ids:
+    - ev-5d82f8fb5a32307c
+  - gate: truth
+    status: insufficient
+    reason: 产品说明称输出经 schema 验证且带来源追溯，但公开材料缺可复现的抽取准确率、人工校验边界与安全处理说明，交付能否稳定发生尚未核验。
+    evidence_ids:
+    - ev-4b9922277a2cd55d
+  next_validation: 追踪该开源仓库的 issue 与 discussion，确认是否有目标用户报告实际部署场景、替代的旧流程及抽取准确率反馈。
+  market: ''
+  job: 数据工程师或知识图谱构建者在需要把混杂格式的企业文档（PDF、Office、HWP、音视频）整理成可查询、可审计的知识图谱时，按预定义 schema 抽取实体与关系，并让每个节点回溯到原始文件与页码。
+  job_en: A data engineer or knowledge-graph builder, when needing to turn mixed-format enterprise documents
+    (PDF, Office, HWP, audio/video) into a queryable, auditable knowledge graph, extracts entities and
+    relations against a predefined schema and traces every node back to the source file and page.
+  pain: 公开材料未提供用户抱怨，但产品说明显示其针对的痛点是：多格式文档的实体关系抽取通常需要人工逐份阅读、手工建图，且抽取结果难以核对来源；不解决则图谱构建慢、错误难追溯。这是基于产品能力与任务结构的工作流推理，不是用户口述。
+  pain_en: Public materials contain no user complaints, but the product description targets the pain that
+    entity-relation extraction from mixed-format documents usually requires manual reading and hand-built
+    graphs, with results hard to verify against sources; leaving it unsolved means slow graph construction
+    and untraceable errors. This is workflow-structural inference from product capability and task, not
+    user testimony.
+  current_alternative: 公开材料未说明用户当前的具体替代方式；从任务结构推断，旧做法可能是人工阅读文档后手工录入图谱，或使用通用 LLM 抽取但缺少 schema 约束与来源追溯。
+  current_alternative_en: Public materials do not state the concrete current alternative; structurally
+    inferred alternatives are manual reading and hand-entry into a graph, or generic LLM extraction without
+    schema constraints and provenance.
+  usage_reason: 推断：相较人工逐份阅读建图，该工具通过 CLI/HTTP/gRPC 按 schema 批量抽取实体关系并附带文件与页码来源，减少手工录入和事后核对来源的步骤；需要审计可追溯图谱的数据工程师会在处理多格式文档集时选择它。
+  usage_reason_en: 'Inference: compared with manual reading and graph building, the tool batch-extracts
+    entities and relations against a schema via CLI/HTTP/gRPC with file-and-page provenance, reducing
+    manual entry and post-hoc source checking; data engineers needing auditable, traceable graphs would
+    choose it when processing mixed-format document sets.'

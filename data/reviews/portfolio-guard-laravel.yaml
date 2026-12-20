@@ -40,3 +40,48 @@
   usage_reason_en: 'Inference: if the package integrates face search and deepfake detection, agencies
     could replace platform-by-platform manual checks with one query that locates the source and helps
     judge whether the counterparty is fake, so they would choose it when misuse is found.'
+- id: req-full-portfolio-guard-laravel-2026-12-20
+  project_slug: portfolio-guard-laravel
+  level: full
+  reviewed_at: '2026-12-20T01:22:34Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决模特照片被假经纪公司冒用后难以溯源与辨伪的需求，痛点具体且不采用会持续损害声誉与接单；旧做法是人工反向搜图与逐平台翻查。此为基于仓库说明的工作流结构推理，非用户采用证据。
+    evidence_ids:
+    - ev-99f2e41fb4b56a6f
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库说明与 58 个星标，属关注度而非持续采用；无用户反馈、客户案例或讨论，场景认可度未核验。
+    evidence_ids:
+    - ev-99f2e41fb4b56a6f
+  - gate: model
+    status: insufficient
+    reason: 未披露定价或收费方式；买方可能是经纪公司或模特本人，也可能依赖 FaceOnLive 等第三方服务计费，付费路径属判断而非已验证事实。
+    evidence_ids:
+    - ev-99f2e41fb4b56a6f
+  - gate: truth
+    status: insufficient
+    reason: 仓库未说明面部搜索与深度伪造检测是否真正集成、准确率如何、误判时的人工复核边界，交付可靠性无法核对。
+    evidence_ids:
+    - ev-99f2e41fb4b56a6f
+  next_validation: 追踪该仓库的 README、部署文档与 issue/discussion，确认面部搜索与深度伪造检测是否真正集成可用，并查看是否出现定价或客户案例。
+  market: ''
+  job: 模特或经纪公司在发现自己的照片被陌生账号或所谓经纪公司冒用后，需要查清照片被用在哪些平台与账号上，并判断对方是否为假经纪公司，以便维权或止损。
+  job_en: After discovering their photos reused by unknown accounts or purported agencies, models or agencies
+    need to trace where the photos appear and judge whether the counterparty is a fake agency, in order
+    to act or stop the misuse.
+  pain: 公开材料称假经纪公司会复用模特照片招揽客户；模特与经纪公司难以追踪照片流向，也难以辨别对方真伪，冒用会损害其声誉与接单机会。
+  pain_en: Public material states fake agencies reuse model photos to attract clients; models and agencies
+    struggle to trace where photos go and to tell real from fake counterparties, and the misuse harms
+    reputation and booking opportunities.
+  current_alternative: 人工用搜索引擎反向搜图，或逐平台翻查账号与照片，再凭经验判断对方是否可信。
+  current_alternative_en: Manually running reverse-image searches or checking accounts and photos platform
+    by platform, then judging credibility by experience.
+  usage_reason: 推断：相较逐平台人工翻查，该包把面部搜索与深度伪造检测封装为可嵌入 Laravel 的组件，经纪公司可在发现盗图时一次查询定位来源并辅助辨伪，减少逐平台检索与人工比对的步骤，因此会在冒用发生时选择它。
+  usage_reason_en: 'Inference: compared with platform-by-platform manual checks, the package wraps face
+    search and deepfake detection as embeddable Laravel components, so an agency facing misuse can run
+    one query to locate sources and assist authenticity judgment, cutting the per-platform search and
+    manual comparison steps.'

@@ -83,21 +83,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-19</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-20</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Current alternatives are manual file-by-file rewriting with test-suite regression, using a general-purpose LLM to generate Go code and diffing it by hand, or not migrating at all and continuing to maintain the original-language service; public materials do not record which alternative users actually take.</dd></div>
+      <div><dt>What it replaces</dt><dd>Public materials do not directly describe the old approach; by task structure, engineers typically rewrite by hand, use generic code-generation tools, or compare module by module with tests, lacking a step-by-step parity check tied to the original behavior.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>The shift from polyglot stacks to Go single binaries is accelerating, but module-by-module translation plus regression verification remains manual. Entry: sell a fixed-price migration service to SaaS infrastructure teams, charging per delivered module, not per seat.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: compared with manual rewriting or one-shot LLM generation, the tool binds translation and step-by-step behavioral comparison against the original into one loop, reducing rework from semantic drift discovered only later by test suites; teams that must migrate incrementally without service disruption and demand behavioral parity would choose it in that situation.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Compared with hand rewriting or generic generation tools, the product compares each translated piece against the original behavior immediately, moving the burden of post-hoc diff hunting to each step and reducing missed edge cases; backend teams migrating legacy services who care about behavioral parity would choose it (inference).</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>A backend or platform engineer migrating an existing TypeScript/Python codebase to Go (e.g. to cut runtime footprint, unify the stack, or replace an unmaintained service) opens the tool, which reads the original code piece by piece, translates it, and checks each step against the original behavior, delivering a consistency-checked Go version with edge cases left for human review.</p>
-      <p>Cross-language rewrites are high-risk and costly: manual file-by-file translation misses edge-case behavior, semantic differences (concurrency, error handling, type systems) surface only after testing, and regressions are expensive. Public materials contain no user complaints or failure cases, so this pain intensity is a workflow-structure inference.</p>
+      <p>Backend or platform engineers migrating an existing TypeScript, Python, or other codebase to Go process the original code piece by piece, translate it, and verify behavioral parity to deliver a working Go version.</p>
+      <p>Cross-language rewrites require understanding original logic, hand-translating, and repeatedly comparing behavior, with edge cases easily missed; public materials give no quantified pain data, but the product&#39;s core action of checking against the original at every step indicates parity verification is the main burden (structural inference).</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -105,7 +105,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>Backend engineers porting a TypeScript or Python codebase to Go open this tool; it reads original code segment by segment, translates each piece, and verifies against original behavior at every step, delivering a checked Go version. Edge cases still need human review.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with manual rewriting or one-shot LLM generation, the tool binds translation and step-by-step behavioral comparison against the original into one loop, reducing rework from semantic drift discovered only later by test suites; teams that must migrate incrementally without service disruption and demand behavioral parity would choose it in that situation.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Compared with hand rewriting or generic generation tools, the product compares each translated piece against the original behavior immediately, moving the burden of post-hoc diff hunting to each step and reducing missed edge cases; backend teams migrating legacy services who care about behavioral parity would choose it (inference).</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -122,6 +122,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://go-anything.com" target="_blank" rel="noopener">go-anything · 2026-12-02 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -158,7 +161,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-19</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-20</p>
       </div>
     </div>
   </section>
@@ -227,7 +230,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1222 in AI + Dev →
+        1235 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +322,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4134 cases · 178 business reads</span>
+    <span>4173 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-20</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

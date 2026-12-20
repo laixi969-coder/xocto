@@ -1321,3 +1321,42 @@
   usage_reason: 公开材料未提供用户反馈或案例，无法说明研究者为何选择它；产品能力描述本身不构成使用理由。
   usage_reason_en: No user feedback or cases are public, so why researchers would choose it cannot be
     stated; product capability descriptions alone are not a usage reason.
+- id: req-full-applied-micro-skills-2026-12-20
+  project_slug: applied-micro-skills
+  level: full
+  reviewed_at: '2026-12-20T01:20:28Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮经济学研究者从拿数据、做回归到出论文表并复现数字，但公开材料只有一句产品说明，未说明具体痛点、频率与不采用代价，连需求与痛点都难以还原。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 查找该技能的公开仓库 README、issue 或讨论，确认研究者报告的具体痛点、现有替代做法与实际使用反馈。
+  market: ''
+  job: 经济学研究者用 Claude Code 或 Codex 技能完成应用微观实证研究：从获取数据、跑回归到生成论文级表格，并让数字可复现。
+  job_en: 'Applied economics researchers use Claude Code or Codex skills to run empirical applied-micro
+    research: from obtaining data and running regressions to producing publication-grade tables, with
+    reproducible numbers.'
+  pain: 公开材料只有一句产品说明，未说明研究者当前在数据获取、回归或复现环节遇到的具体摩擦、发生频率与不采用的代价；产品能力描述不能当作痛点证据。
+  pain_en: Public materials contain only a one-line product description and do not show the specific friction,
+    frequency, or cost of leaving unsolved the data, regression, or reproducibility steps; a capability
+    description is not pain evidence.
+  current_alternative: 公开材料未说明研究者目前如何完成这项工作，也未说明它实际替代了什么旧做法。
+  current_alternative_en: Public materials do not show how researchers complete this job today or what
+    existing practice the product replaces.
+  usage_reason: 公开材料仅有产品说明，未提供用户反馈或案例说明研究者为何选择它；仓库关注度属于关注信号，不能解释使用动机。
+  usage_reason_en: Public materials offer only a product description, with no user feedback or cases explaining
+    why researchers would choose it; repository attention is an attention signal, not a usage motive.

@@ -130,3 +130,49 @@
     potentially removing snippet-by-snippet pasting and whole-repository syncing. Developers would choose
     it for real projects only after public documentation shows permission isolation, write confirmation,
     and auditability.'
+- id: req-full-unlimited-astra-2026-12-20
+  project_slug: unlimited-astra
+  level: full
+  reviewed_at: '2026-12-20T01:23:16Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 AI 助手跨文件读取和修改项目材料的需求，痛点是把文件逐段粘贴或整库同步到云端；具体权限与写入边界尚未公开。
+    evidence_ids:
+    - ev-4a15a591575d1133
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 76 增至 92，说明有开发者关注；但没有用户反馈、issue 讨论或持续使用证据，不能据此判断已进入工作流。
+    evidence_ids:
+    - ev-4a15a591575d1133
+    - ev-6c484be48be6396d
+  - gate: model
+    status: insufficient
+    reason: 开源项目可能通过托管服务、企业部署或支持收费，但公开材料未说明买方和定价，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-4a15a591575d1133
+  - gate: truth
+    status: insufficient
+    reason: 单项目文件夹范围是明确边界，但缺少权限隔离、写入确认、审计和失败处理文档，尚不能确认交付是否安全确定。
+    evidence_ids:
+    - ev-4a15a591575d1133
+  next_validation: 收集该仓库 README 或部署文档中关于单项目权限隔离、写入确认和审计日志的公开说明。
+  market: ''
+  job: 开发者在远程协作或本机环境受限时，把 Unlimited-Astra 作为 MCP 服务接入 AI 客户端，让助手读取并修改指定项目文件夹中的代码与文档，完成跨文件任务。
+  job_en: Developers connect Unlimited-Astra as an MCP server to an AI client so the assistant can read
+    and edit code and documents in one designated project folder, completing cross-file tasks when remote
+    collaboration or local environment access is constrained.
+  pain: 公开材料只说明它提供单项目文件夹的远程文件访问；据此推断，若助手只能看到聊天中粘贴的片段，就难以处理跨文件依赖，而把整个项目同步到云端又增加配置与权限暴露。
+  pain_en: Public material only states that it offers remote file access for one project folder; by inference,
+    an assistant limited to pasted snippets struggles with cross-file dependencies, while syncing the
+    whole project to the cloud adds setup and permission exposure.
+  current_alternative: 开发者通常手动复制文件内容、使用远程仓库或云同步盘，再让助手在本地或云端环境中操作。
+  current_alternative_en: Developers typically copy file contents manually, use remote repositories or
+    cloud sync drives, and then let assistants operate in local or cloud environments.
+  usage_reason: 推断：它把单个项目文件夹直接暴露为 MCP 文件访问入口，可能减少逐段粘贴和整库同步这两步；但只有公开文档证明权限隔离、写入确认和可审计性后，开发者才会在真实项目中选用。
+  usage_reason_en: 'Inference: it exposes one project folder directly as an MCP file-access endpoint,
+    potentially removing snippet-by-snippet pasting and whole-repository syncing. Developers would choose
+    it for real projects only after public documentation shows permission isolation, write confirmation,
+    and auditability.'

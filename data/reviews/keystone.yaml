@@ -299,3 +299,46 @@
     from natural-language queries, users skip scrubbing timelines and manual identification without uploading
     to the cloud; however, third-party camera compatibility and multi-stream latency are undisclosed,
     so superiority over existing playback is unconfirmed.'
+- id: req-full-keystone-2026-12-20
+  project_slug: keystone
+  level: full
+  reviewed_at: '2026-12-20T01:21:41Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 公开证据全部指向同名音乐场馆、汽配商与滑雪度假村，与 UniFi Protect 录像检索无关；无任何材料说明用户任务、痛点、现有替代或不解决的后果，无法形成价值判断。
+    evidence_ids:
+    - ev-29e9c8adfeb056b7
+    - ev-6dbf8cfccc899fda
+    - ev-b357bcd511eb8e66
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: xOcto 应重新采集该项目自身的公开证据：公开代码仓库 仓库 README、issue/discussion、发布说明与部署文档，确认其实际功能、用户反馈与部署场景，替换当前同名无关实体证据。
+  market: ''
+  job: 家庭摄像头用户或小型办公安防部署者在需要回查录像时，用自然语言描述时间与场景（如“下午三点有人经过后院”），从 UniFi Protect 录像中定位匹配片段并获取文字描述。
+  job_en: Home camera owners or small-office security deployers, when they need to review footage, describe
+    a time and scene in plain English (e.g., 'someone passed the backyard at 3pm') to locate matching
+    clips in UniFi Protect recordings and get text descriptions.
+  pain: 公开材料未提供用户痛点证据；按产品说明推断，旧流程需人工拖动时间轴逐段回看，且云端 AI 方案需上传视频，但这两点均无用户反馈或案例佐证。
+  pain_en: Public materials provide no user pain evidence; inferred from the product description, the
+    old workflow requires manually scrubbing timelines and cloud AI requires uploading video, but neither
+    is backed by user feedback or cases.
+  current_alternative: 公开材料未说明用户当前如何完成录像检索；可推断的旧做法是 UniFi Protect 自带时间轴回看或云端 AI 服务，但无证据确认。
+  current_alternative_en: Public materials do not state how users currently search footage; the inferable
+    alternatives are UniFi Protect's built-in timeline scrubbing or cloud AI services, but this is unconfirmed.
+  usage_reason: 推断：相较手动回看，自然语言查询可跳过逐段拖动时间轴；相较云端方案，本地模型可避免上传视频。但无用户反馈或案例支持这一选择动机。
+  usage_reason_en: 'Inference: compared with manual review, natural-language search could skip scrubbing
+    through segments; compared with cloud options, local models could avoid uploading video. But no user
+    feedback or cases support this motivation.'

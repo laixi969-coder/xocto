@@ -328,3 +328,54 @@
     plus prompt reverse-engineering, letting users pick a skill by category and invoke it directly, reducing
     cross-model prompt rewriting and dependency setup; independent developers and AI application engineers
     who need to produce video code quickly would choose it when switching models or reusin'
+- id: req-full-gpt-code-video-skills-2026-12-20
+  project_slug: gpt-code-video-skills
+  level: full
+  reviewed_at: '2026-12-20T01:21:31Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是让大模型稳定产出可运行视频代码的需求，痛点是跨模型提示词需逐模型重写、缺少可复用技能模板；公开仓库显示已整合 662 个技能与零依赖脚本，结构上能确定交付，属工作流推理。
+    evidence_ids:
+    - ev-c150461c1d9211db
+    - ev-104eee8188337271
+  - gate: consensus
+    status: supported
+    reason: 公开仓库收藏数从 905 持续升至 1,171，说明开发者社区持续关注并收藏该技能库；但收藏只反映关注度，缺少 issue、讨论或使用反馈证明其被长期留在工作流中。
+    evidence_ids:
+    - ev-c150461c1d9211db
+    - ev-104eee8188337271
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或收入路径，开源仓库本身不说明谁付钱；这是商业证据缺口，不反推需求不存在。
+    evidence_ids:
+    - ev-c150461c1d9211db
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未提供可复现的生成结果、脚本运行记录或人工与安全边界说明，交付能否稳定发生尚缺公开证据。
+    evidence_ids:
+    - ev-c150461c1d9211db
+  next_validation: 追踪该 公开代码仓库 仓库的 issue、discussion 与 README 更新，确认是否有用户报告实际部署场景、替代的旧流程及脚本可复现的运行结果。
+  market: ''
+  job: 独立开发者或 AI 应用工程师在需要让大模型生成可运行的视频代码（如动画、数据可视化、程序化短视频）时，面对 GPT、Claude、Gemini、豆包等不同模型，需要一套可复用的提示词与本地脚本，把“生成视频”的模糊需求转成可执行的代码交付。
+  job_en: Independent developers or AI application engineers who need an LLM to produce runnable video
+    code (animations, data visualizations, programmatic short videos) across GPT, Claude, Gemini, Doubao
+    and other models need a reusable set of prompts and local scripts that turn a vague 'make a video'
+    request into executable code.
+  pain: 公开材料显示该库整合了 662 个开源纯代码视频技能并支持反推视频提示词与逆向拆解，说明用户面临的核心痛点是：不同模型的视频代码提示词需要逐模型重写、从零调试，且缺少按场景分类的可复用技能模板，导致每次生成视频代码都要重复试错。
+  pain_en: 'The public repo bundles 662 open-source code-only video skills and supports reverse-engineering
+    video prompts, indicating the core pain: video-code prompts must be rewritten per model and debugged
+    from scratch, with no reusable scenario-classified skill templates, so every video-code generation
+    repeats trial and error.'
+  current_alternative: 当前替代方式是用户自行在各模型对话中手写提示词、零散搜集开源示例，或直接使用视频生成模型（文生视频）而非代码生成视频；公开材料未说明这些替代方式的具体使用比例。
+  current_alternative_en: The current alternative is users hand-writing prompts in each model's chat,
+    collecting scattered open-source examples, or using text-to-video models instead of code-generated
+    video; public materials do not show the usage share of these alternatives.
+  usage_reason: 推断：相较逐模型手写提示词，该库通过 10 大分类手册和零依赖本地脚本，让用户按场景直接选取现成技能并跨模型调用，减少了“为每个模型重写提示词”和“从零调试脚本”这两步负担，因此需要在多模型间快速产出视频代码的独立开发者会在原型开发或内容自动化场景选择它。
+  usage_reason_en: 'Inference: compared with hand-writing prompts per model, the library''s 10-category
+    handbook and zero-dependency local scripts let users pick ready-made skills by scenario and call them
+    across models, removing the ''rewrite prompts per model'' and ''debug scripts from scratch'' steps,
+    so independent developers who need fast video-code output across models would choose it for prototyping
+    or content automation.'

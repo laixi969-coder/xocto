@@ -210,3 +210,46 @@
     a reviewable initial assessment, it would remove manual log-by-log review and sensitive-data uploads,
     suiting teams unwilling to export data; however the product''s inputs, actions and deliverables appear
     nowhere in the public material, so this remains structural reasoning only.'
+- id: req-full-sfd-2026-12-20
+  project_slug: sfd
+  level: full
+  reviewed_at: '2026-12-20T01:22:56Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开证据全部指向超流物理与 Superfluid 资金流协议，与安全告警研判无关；摘要所述痛点与交付闭环无任何可引用事实支撑，无法确认需求刚性。
+    evidence_ids:
+    - ev-184add505b603400
+    - ev-4325edb9a8b6fe6d
+    - ev-9f2bc95560c5b359
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 Superfluid Defence 官网或代码仓库的 README、部署文档与 issue 讨论，核验本地 AI 调查员的输入格式、调查动作与研判输出。
+  market: ''
+  job: 安全运维人员在收到告警后，需要读取日志与监控数据，完成初步研判并决定是否升级处置；但公开材料未说明输入格式、调查动作与交付物。
+  job_en: Security operations staff receiving an alert must read logs and monitoring data, complete an
+    initial assessment, and decide whether to escalate; public material does not specify input formats,
+    investigation actions, or deliverables.
+  pain: 公开证据中没有用户抱怨、工单或案例；只能从摘要推断告警量大、人工翻查日志耗时、云端 AI 分析涉及敏感数据外传，这属于结构推理而非事实。
+  pain_en: No user complaints, tickets, or cases appear in the public evidence; the pain of high alert
+    volume, manual log review, and sensitive-data exposure from cloud AI is only a structural inference
+    from the summary, not a fact.
+  current_alternative: 公开材料未记录任何现有替代行为；只能推测为人工排查日志或使用需上传数据的云端安全分析工具。
+  current_alternative_en: Public material records no observed alternative behavior; only a guess of manual
+    log review or cloud security analytics tools requiring data upload.
+  usage_reason: 推断：本地 AI 调查员在监控数据旁生成初步研判，可省去人工翻查日志与上传敏感数据两步；但产品能力未获公开证据支持，无法确认哪类用户会因此选择它。
+  usage_reason_en: 'Inference: a local AI investigator producing an initial assessment beside the monitoring
+    data could remove manual log review and sensitive-data upload; but no public evidence supports the
+    product capability, so which users would choose it cannot be confirmed.'

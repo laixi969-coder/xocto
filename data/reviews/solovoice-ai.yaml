@@ -240,3 +240,56 @@
     in real time, removing the steps of coordinating silence and cutting recordings segment by segment;
     students and remote workers who cannot get roommates to quiet down yet must deliver clean audio on
     the spot would choose it before a call or recording.'
+- id: req-full-solovoice-ai-2026-12-20
+  project_slug: solovoice-ai
+  level: full
+  reviewed_at: '2026-12-20T01:23:04Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是在宿舍、合租房或开放工位里按时开会、录音时背景人声盖住本人语音的需求；公开说明明确室友无需停止说话，痛点在于普通降噪去不掉人声、只能请人安静或事后重录。产品以 12 秒样本实时分离目标说话人并输出单人音轨，交付路径可确定。此为工作流结构推理，尚无用户自述或案例佐证。
+    evidence_ids:
+    - ev-8c3040e78cfb58fb
+    - ev-91be73d1e15dc410
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库收藏数从 43 增至 51 后回落至 50，说明开发者社区注意到该项目，但收藏与关注属于规模信号，不能证明目标用户已把它留在会议或录制工作流里；缺少 issue、discussion
+      或用户评价说明谁在何种场景实际使用。
+    evidence_ids:
+    - ev-8c3040e78cfb58fb
+    - ev-91be73d1e15dc410
+  - gate: model
+    status: insufficient
+    reason: 公开材料只有开源仓库说明，没有定价页、付费主体或授权方式；钱可能来自个人订阅、团队席位或开源赞助，这是判断而非已验证事实，缺少任何付费或采购记录。
+    evidence_ids:
+    - ev-8c3040e78cfb58fb
+  - gate: truth
+    status: insufficient
+    reason: 仓库说明承诺实时分离与 12 秒样本，但公开材料没有可复现的延迟、分离质量或部署文档，也未说明多人同时说话、样本质量差时的人工边界，交付能否稳定发生尚未核验。
+    evidence_ids:
+    - ev-8c3040e78cfb58fb
+    - ev-5a4cc040384ae706
+  next_validation: 追踪 SoloVoice-AI 仓库的 issue、discussion 与 README 更新，确认是否有用户报告在会议或录制中实际部署、替代了何种旧流程，以及是否出现定价或赞助入口。
+  market: ''
+  job: 合租学生、远程工作者或独立创作者在宿舍、合租房或开放工位里，需要开视频会议、录播客或直播时，用 12 秒自己的声音样本让软件实时把本人语音从室友聊天、键盘声等背景中分离出来，交付一条可直接接入会议或录音的干净单人音轨。
+  job_en: A student in shared housing, remote worker, or solo creator who must join a video call, record
+    a podcast, or go live from a dorm, shared flat, or open office uses a 12-second voice sample so the
+    software isolates their own speech from roommates' chatter and keyboard noise in real time, delivering
+    a clean single-speaker track that can feed directly into the call or recording.
+  pain: 公开材料把场景明确指向宿舍与嘈杂房间：室友无需停止说话，用户仍要完成通话或录制。结构推理上，痛点在于背景人声无法靠普通降噪去除，用户要么请室友闭嘴、要么换地方、要么事后剪辑，否则会议对方听不清、录音需重录。
+  pain_en: The public description targets dorms and noisy rooms where roommates keep talking while the
+    user still needs to complete a call or recording. By structural inference, the pain is that ordinary
+    noise suppression cannot remove competing human speech, so the user must silence roommates, relocate,
+    or edit afterwards, or else the other party cannot hear them and the recording must be redone.
+  current_alternative: 公开材料未列出具体替代品；从任务结构推断，现有做法是请室友安静或离开房间、使用耳机麦克风与会议软件的普通降噪、事后用剪辑软件删剪重录，或干脆取消/推迟录制。
+  current_alternative_en: Public materials name no specific substitute; by task structure the existing
+    options are asking roommates to be quiet or leaving the room, using a headset mic with the call app's
+    ordinary noise suppression, cutting and re-recording afterwards in an editor, or postponing the session.
+  usage_reason: 推断：相较请室友闭嘴或事后剪辑，产品用 12 秒样本锁定目标说话人，在通话进行中直接输出单人音轨，省去协调他人安静和后期删剪重录这两步，因此住在合租房、无法控制环境声的学生和远程工作者会在必须按时开会或录制时选择它。
+  usage_reason_en: 'Inference: compared with silencing roommates or editing afterwards, the product locks
+    onto the target speaker from a 12-second sample and outputs a single-speaker track during the call,
+    removing the steps of coordinating others'' silence and cutting/re-recording later, so students and
+    remote workers who cannot control their room noise would pick it when a call or recording must happen
+    on schedule.'

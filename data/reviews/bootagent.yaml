@@ -1091,3 +1091,44 @@
     multi-assistant setup on a fresh machine into one repeatable local setup, removing the per-file editing
     step; developers who frequently switch machines or standardize several dev machines would choose it
     in that situation.'
+- id: req-full-bootagent-2026-12-20
+  project_slug: bootagent
+  level: full
+  reviewed_at: '2026-12-20T01:20:41Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“新电脑到手，把常用的AI助手一次配好，不用再逐个改设置”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 查找 BootAgent 的官方部署文档、README 与 issue，确认初始化流程、可重复交付结果及密钥与人工确认边界。
+  market: ''
+  job: 开发者在拿到新电脑或重装系统后，需要把常用的多个 AI 助手一次配置好，使其达到可重复使用的状态，而不必逐个手工编辑各工具专属的配置文件。
+  job_en: After getting a new machine or reinstalling the OS, developers need to configure their usual
+    AI assistants once into a repeatable setup, without hand-editing each tool-specific config file.
+  pain: 公开材料只说明要避免逐个手工改配置，未给出用户抱怨或频率；结构推理是：多个 AI 工具各有配置文件，新机初始化时逐项查找路径、复制密钥和参数容易遗漏或写错，导致助手不可用或行为不一致。
+  pain_en: Public material only says the tool avoids hand-editing each config and gives no user complaints
+    or frequency; by structural inference, multiple AI tools each have their own config files, so during
+    machine setup, locating paths and copying keys and parameters one by one is error-prone and can leave
+    assistants unusable or inconsistent.
+  current_alternative: 开发者通常手工编辑各工具的配置文件，或依赖个人笔记、dotfiles 仓库与脚本逐项复制设置。
+  current_alternative_en: Developers typically hand-edit each tool's config files, or rely on personal
+    notes, dotfiles repositories, and scripts to copy settings one by one.
+  usage_reason: 推断：若 BootAgent 能把多个 AI 助手的配置收敛为一次可重复执行的本地初始化，用户可省去逐工具查找配置路径、复制密钥和核对参数的手工步骤；频繁换机、重装系统或需要统一团队开发环境的开发者更可能选择它。公开材料未给出实际使用或留存证据。
+  usage_reason_en: 'Inference: if BootAgent consolidates multiple AI assistant configs into one repeatable
+    local setup, users can skip locating each tool''s config path, copying keys, and checking parameters
+    by hand; developers who frequently switch machines, reinstall systems, or need a consistent team environment
+    are more likely to choose it. Public material gives no actual usage or retention evidence.'

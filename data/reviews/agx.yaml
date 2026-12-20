@@ -275,3 +275,53 @@
     and offers a terminal TUI, reducing tool switching and context copying when quota runs out while avoiding
     a self-hosted public tunnel; local agent developers who hit quota limits and care about endpoint privacy
     would choose it in that situation.'
+- id: req-full-agx-2026-12-20
+  project_slug: agx
+  level: full
+  reviewed_at: '2026-12-20T01:20:03Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者在本地运行 Antigravity 子代理时 Gemini 配额受限、且不愿公网暴露端点的需求；仓库标题明确指向配额翻倍与私有 HTTPS MCP 通道，痛点刚性来自配额硬上限与安全约束，交付路径（桥接、Tailscale、TUI）可确定。此为工作流结构推理，尚无用户抱怨或案例直接佐证。
+    evidence_ids:
+    - ev-2cc6f12e96ff495f
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料仅有 公开代码仓库 仓库标题与描述，未提供可归因到该产品的收藏、下载、issue 讨论或用户评价，无法判断目标开发者是否形成持续采用共识；市场覆盖记录也标注需求状态未知。
+    evidence_ids:
+    - ev-2cc6f12e96ff495f
+  - gate: model
+    status: insufficient
+    reason: 仓库未披露定价、付费主体或商业模式；从产品形态推断可能是开发者自用开源工具、靠赞助或增值服务变现，但这是判断而非已验证事实，公开材料中无收入或采购路径。
+    evidence_ids:
+    - ev-2cc6f12e96ff495f
+  - gate: truth
+    status: insufficient
+    reason: 仓库描述声称可桥接 Gemini Web Agent 并实现两倍配额，但公开材料未提供部署文档、可复现实测或 issue 反馈来验证配额机制是否稳定交付，也未说明安全与人工边界。
+    evidence_ids:
+    - ev-2cc6f12e96ff495f
+  next_validation: 追踪 xsser/agx 仓库的 README、部署文档与 issue/discussion，核实配额桥接机制是否可复现、是否有用户报告实际部署场景与替代旧流程。
+  market: ''
+  job: 开发者在本地或私有网络中运行 Antigravity 子代理时，需要把 Gemini Web Agent 的 Deep Think 能力接入自己的 agent 工作流，并通过私有 HTTPS
+    MCP 通道和终端 TUI 驱动任务完成。
+  job_en: Developers running Antigravity subagents locally or in a private network need to bring Gemini
+    Web Agent Deep Think capability into their agent workflow and drive tasks through a private HTTPS
+    MCP channel and terminal TUI.
+  pain: 公开仓库标题直接指向“2x your Antigravity & Gemini quota”，说明配额上限是目标用户的核心摩擦；同时私有网络运行 agent 时不愿把端点暴露到公网，需要额外的安全通道。这是从产品说明与工作流结构推断的痛点，尚无用户抱怨或案例直接佐证。
+  pain_en: The public repository title directly points to '2x your Antigravity & Gemini quota', indicating
+    quota ceilings are the core friction; running agents in private networks also requires a secure channel
+    without exposing endpoints publicly. This pain is inferred from product description and workflow structure,
+    not yet backed by user complaints or cases.
+  current_alternative: 公开材料未说明用户当前的具体替代做法；从产品定位推断，旧做法可能是直接消耗 Gemini API 配额、手动在 Web Agent 与本地 agent 之间复制结果，或自行搭建公网暴露的
+    MCP 端点。
+  current_alternative_en: Public materials do not describe the current alternative; inferred from positioning,
+    users likely consume Gemini API quota directly, manually copy results between Web Agent and local
+    agents, or self-host publicly exposed MCP endpoints.
+  usage_reason: 推断：相较直接消耗 API 配额或手动搬运结果，agx 通过桥接 Gemini Web Agent 的 Deep Think 能力到 Antigravity 子代理、经 Tailscale
+    提供私有 HTTPS MCP 通道并在终端 TUI 中驱动，减少配额受限时的等待与跨工具复制步骤，因此配额紧张且重视私有部署的开发者会在本地 agent 工作流中选择它。
+  usage_reason_en: 'Inference: compared with consuming API quota directly or manually moving results,
+    agx bridges Gemini Web Agent Deep Think into Antigravity subagents, exposes a private HTTPS MCP channel
+    via Tailscale, and drives it from a terminal TUI, reducing quota-wait and cross-tool copying; developers
+    facing quota limits and valuing private deployment would choose it in local agent workflows.'

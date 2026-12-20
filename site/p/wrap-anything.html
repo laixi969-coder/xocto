@@ -83,30 +83,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-18</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-20</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未说明用户现有做法；结构上可推断为剪辑软件（如剪映、Premiere）手工套模板，或外包给视频制作方，或直接放弃数据可视化视频。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未直接说明旧做法；从任务结构推断，替代方式是人工在剪辑软件中逐帧制作，或使用 Canva、CapCut 等模板工具手动套用数据，或外包给视频制作方。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势：个性化数据视频正从平台专属（Spotify、YouTube）走向任意数据源，营销团队需要把业务数据变成可传播的视频资产。切入：面向中小企业营销团队或独立创作者，按一条视频计价，绕开动效设计外包，从数据到可分享视频的最短链路切入。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较手工剪辑，agent 技能把数据筛选、模板匹配和逐帧渲染合并为一次调用，省去逐帧剪辑与模板对齐步骤，因此手上有结构化数据、又缺剪辑人力的创作者或营销团队会在年度节点选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪该仓库的 issue 与 discussion，确认实际使用场景、输出视频样例及是否出现付费或部署记录。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较手动剪辑或模板套用，该技能在 Claude Code、Codex、Cursor 中直接读取结构化数据，自动完成数据筛选、模板匹配和逐帧渲染，省去人工筛选与逐帧剪辑步骤，因此需要在短时间内产出年度回顾视频的创作者和营销团队会在复盘节点选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 wrap-anything 仓库的 issue、discussion 与 README 示例输出，确认是否有创作者或营销团队公开报告实际生成的年度回顾视频及替代的旧流程。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>内容创作者或营销团队在年度回顾、数据复盘节点，把用户行为日志、业务 KPI 等结构化数据交给 agent 技能，生成一条 30–90 秒的 Wrapped 风格短视频并直接发布到社媒。</p>
-      <p>公开材料只说明产品能力，未给出用户抱怨；从工作流结构推断，旧做法需人工筛选数据、套模板、逐帧剪辑，年度回顾节点时间紧、数据叙事门槛高，不做的代价是错过社媒年度内容窗口。</p>
+      <p>内容创作者或营销团队在年度回顾、季度复盘或活动总结节点，把用户行为日志、业务 KPI 等结构化数据交给 agent，生成一条 30–90 秒的 Wrapped 风格短视频并直接发布到社媒。</p>
+      <p>公开材料只说明产品能力，未提供用户抱怨；从工作流结构推断，旧流程需要人工筛选数据、挑选模板、逐帧剪辑与渲染，在年度节点集中爆发且交付周期长，不做的代价是错过年度回顾这一社媒传播窗口。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决年度回顾节点把结构化数据做成 Wrapped 风格短视频的需求，痛点在于手工筛选数据、套模板、逐帧剪辑耗时且门槛高；公开说明已给出输入—动作—交付闭环，属工作流结构推理，尚无用户抱怨或采用证据。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较手工剪辑，agent 技能把数据筛选、模板匹配和逐帧渲染合并为一次调用，省去逐帧剪辑与模板对齐步骤，因此手上有结构化数据、又缺剪辑人力的创作者或营销团队会在年度节点选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪该仓库的 issue 与 discussion，确认实际使用场景、输出视频样例及是否出现付费或部署记录。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决年度回顾节点把结构化数据变成可发布短视频的需求，痛点在于人工筛选数据与逐帧剪辑耗时且集中在年末；公开说明显示技能可在 Claude Code、Codex、Cursor 中自动完成筛选、模板匹配与渲染，交付路径可确定，属工作流结构推理。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较手动剪辑或模板套用，该技能在 Claude Code、Codex、Cursor 中直接读取结构化数据，自动完成数据筛选、模板匹配和逐帧渲染，省去人工筛选与逐帧剪辑步骤，因此需要在短时间内产出年度回顾视频的创作者和营销团队会在复盘节点选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 wrap-anything 仓库的 issue、discussion 与 README 示例输出，确认是否有创作者或营销团队公开报告实际生成的年度回顾视频及替代的旧流程。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -114,28 +114,34 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决年度回顾节点把结构化数据做成 Wrapped 风格短视频的需求，痛点在于手工筛选数据、套模板、逐帧剪辑耗时且门槛高；公开说明已给出输入—动作—交付闭环，属工作流结构推理，尚无用户抱怨或采用证据。</p>
+          <p>它解决年度回顾节点把结构化数据变成可发布短视频的需求，痛点在于人工筛选数据与逐帧剪辑耗时且集中在年末；公开说明显示技能可在 Claude Code、Codex、Cursor 中自动完成筛选、模板匹配与渲染，交付路径可确定，属工作流结构推理。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://www.butter.video/dashboard/wrap-anything" target="_blank" rel="noopener">wrap-anything · 2026-11-30 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库 star 从 354 增至 403 仅说明开发者关注度上升，属规模与关注度证据；缺少 issue、discussion 或用户反馈说明谁在何种场景实际使用，不能证明持续采用。</p>
+          <p>仓库收藏从 396 增至 404，说明开发者社区持续关注，但收藏与关注只反映注意力，未显示目标创作者或营销团队的实际使用、留存或重复调用，强场景采用仍缺公开证据。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://www.butter.video/dashboard/wrap-anything" target="_blank" rel="noopener">wrap-anything · 2026-11-30 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料未披露定价、付费主体或收入路径；这是判断而非已验证事实，可能来自创作者订阅或营销团队采购，但均无公开证据支撑。</p>
+          <p>公开材料未披露定价、付费主体或收入路径；这是判断而非已验证事实：可能的付费方是使用该技能的创作者或营销团队，或通过 butter.video 平台订阅，但均无公开证据支撑。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开说明称可输出 30–90 秒视频，但缺少可复现的渲染结果、部署文档或失败案例，交付确定性与人工审核边界尚未核验。</p>
+          <p>公开说明只描述能力，未提供可复现的渲染输出样例、失败率或人工介入边界；年度回顾视频的视觉质量与数据准确性能否稳定交付，尚缺公开验证材料。</p>
         </article>
       </div>
     </details>
@@ -158,7 +164,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-18。未发现仅限该覆盖范围。 · 2026-12-18</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-20。未发现仅限该覆盖范围。 · 2026-12-20</p>
       </div>
     </div>
   </section>
@@ -227,7 +233,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%88%9B%E4%BD%9C">
-        AI + 创作 共 494 个 →
+        AI + 创作 共 497 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +325,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4134 个案例 · 178 份生意判断</span>
+    <span>4173 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-20</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>
