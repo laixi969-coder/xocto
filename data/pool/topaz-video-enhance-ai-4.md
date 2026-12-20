@@ -22,16 +22,16 @@ summary: Topaz Video Enhance Ai 4; AI video upscaling and restoration for Window
   resizing to 4K and 8K, deinterlacing, denoise and sharpening passes. Post-production and archival restoration
   teams.
 first_seen: '2026-12-19T01:18:08Z'
-last_seen: '2026-12-19T01:18:08Z'
+last_seen: '2026-12-20T00:58:27Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://xuem1ller.github.io/topaz-video-enhance-ai-4/
-  seen_at: '2026-12-19T01:18:08Z'
+  seen_at: '2026-12-20T00:58:27Z'
   metrics:
-    stars: 266
+    stars: 390
     forks: 0
     open_issues: 0
   kind: product

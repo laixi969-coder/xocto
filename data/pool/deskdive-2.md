@@ -35,18 +35,18 @@ canonical_url: https://lymvista.github.io/DeskDive
 summary: Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture,
   DeepSeek / Gemini Live / Ollama / any model + stdio MCP.
 first_seen: '2026-12-17T02:25:47Z'
-last_seen: '2026-12-19T01:18:08Z'
+last_seen: '2026-12-20T00:58:27Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://lymvista.github.io/DeskDive/
-  seen_at: '2026-12-19T01:18:08Z'
+  seen_at: '2026-12-20T00:58:27Z'
   metrics:
-    stars: 3326
-    forks: 368
-    open_issues: 74
+    stars: 4013
+    forks: 433
+    open_issues: 73
   kind: product
 ---
 

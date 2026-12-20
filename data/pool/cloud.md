@@ -23,13 +23,14 @@ summary: "这个网站注册就送 15 美元额度，用来注册 Muse 只用几
   \ 也可以直接地址栏输入这个路径:  https://cloud.browser-use.com/browser\r\n- 点击右上角 “Launch & Open” ,   这时候会弹出一个浏览器窗口,\
   \ 地址栏输入 http://muse.ai ,  \r\n- 按正常流程注册即可\r\n- 结束后记得右上角关闭这个实例，确保安全"
 first_seen: '2026-09-25T04:43:34Z'
-last_seen: '2026-12-16T09:52:14Z'
-status: rejected
+last_seen: '2026-12-20T00:59:00Z'
+status: pending_filter
 sources:
 - v2ex
 - newssearch
 - marketfeeds
 - officialfeeds
+- hackernews
 sightings:
 - source: v2ex
   url: https://cloud.browser-use.com
@@ -440,6 +441,18 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMihwFBVV95cUxQUVRJWVNCUnZJTXBERFM2b0g4ZXc3dmFkWk15bzRsTkNUdjROTjJJYWhWSElONkNJNDBMZjdQUE5SLWp6MEpCbDl2OXRkc2tJeEFqN0FpejN4TFVvRlotWFpUdUthZURscXZKYVdKV1hnVmItVFdFWVRxZzZGOU5kOHN6U1Vqd28?oc=5
   seen_at: '2026-12-16T09:52:14Z'
+  metrics: {}
+  kind: news
+- source: hackernews
+  url: https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner
+  seen_at: '2026-12-20T00:58:23Z'
+  metrics:
+    points: 94
+    comments: 26
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aVlVwZGthMnZPaHpzVW1PLUdzUE55TTI0MFNaY3BMaV9LbmxZdjdndm85OWF4Sm44UF8zVFR0ODB5STV1Mkg2aGtCWlNTY182TTdPajN2Nm1GdzN2VF9z?oc=5
+  seen_at: '2026-12-20T00:59:00Z'
   metrics: {}
   kind: news
 ---

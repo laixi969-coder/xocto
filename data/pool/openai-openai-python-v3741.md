@@ -126,16 +126,16 @@ summary: '## [3.74.1](https://github.com/openai/openai-python/compare/v3.74.0...
   * validate response events against the matching model ([#4471](https://github.com/openai/openai-python/issues/4471))
   ([174265b](https://github.com/openai/openai-python/commit/174265b5ee7e0189b84501ecc697b511418cfd17))'
 first_seen: '2026-12-19T01:18:08Z'
-last_seen: '2026-12-19T01:18:08Z'
-status: rejected
+last_seen: '2026-12-20T00:58:27Z'
+status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/openai/openai-python/releases/tag/v3.74.1
-  seen_at: '2026-12-19T01:18:08Z'
+  seen_at: '2026-12-20T00:58:27Z'
   metrics:
-    reactions: 0
+    reactions: 1
   kind: news
 ---
 

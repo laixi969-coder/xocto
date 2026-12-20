@@ -21,16 +21,16 @@ canonical_url: https://latasanchez.github.io/cyberlink-powerdirector-365
 summary: Cyberlink PowerDirector 365 is the company's subscription video editor for Windows, with timeline-based
   editing and AI-assisted tools for cutting and color work.
 first_seen: '2026-12-18T01:30:44Z'
-last_seen: '2026-12-19T01:18:08Z'
+last_seen: '2026-12-20T00:58:27Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://latasanchez.github.io/cyberlink-powerdirector-365/
-  seen_at: '2026-12-19T01:18:08Z'
+  seen_at: '2026-12-20T00:58:27Z'
   metrics:
-    stars: 267
+    stars: 389
     forks: 0
     open_issues: 0
   kind: product

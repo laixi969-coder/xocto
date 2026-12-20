@@ -29,18 +29,18 @@ canonical_url: https://mirabase.io
 summary: 'Agentic Dropbox. Files in, memory out: people and AI agents share files, knowledge and memory
   in one place, and each agent gets precise context.'
 first_seen: '2026-12-15T16:02:26Z'
-last_seen: '2026-12-19T01:18:08Z'
+last_seen: '2026-12-20T00:58:27Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://mirabase.io
-  seen_at: '2026-12-19T01:18:08Z'
+  seen_at: '2026-12-20T00:58:27Z'
   metrics:
-    stars: 733
-    forks: 6
-    open_issues: 42
+    stars: 916
+    forks: 25
+    open_issues: 79
   kind: product
 ---
 

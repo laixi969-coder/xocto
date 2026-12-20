@@ -34,16 +34,16 @@ summary: 'safe-anything for DeepSeek Harness: scan code, secrets, mobile/cloud c
   and unsafe AI agent setups through MCP tools (mcp__safe-anything__scan), with a bilingual panel, verified
   one-click install, tool on/off switches and plugin self-update.'
 first_seen: '2026-12-19T01:18:08Z'
-last_seen: '2026-12-19T01:18:08Z'
+last_seen: '2026-12-20T00:58:27Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/Fanqi89/dsh-safe-anything
-  seen_at: '2026-12-19T01:18:08Z'
+  seen_at: '2026-12-20T00:58:27Z'
   metrics:
-    stars: 40
+    stars: 42
     forks: 2
     open_issues: 1
   kind: product

@@ -29,16 +29,16 @@ url: https://github.com/benkilcoyne10-dev/tactwell
 canonical_url: https://github.com/benkilcoyne10-dev/tactwell
 summary: Open-source Home Assistant that runs on your Windows PC
 first_seen: '2026-12-19T01:18:04Z'
-last_seen: '2026-12-19T01:18:04Z'
+last_seen: '2026-12-20T00:58:23Z'
 status: watching
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://github.com/benkilcoyne10-dev/tactwell
-  seen_at: '2026-12-19T01:18:04Z'
+  seen_at: '2026-12-20T00:58:23Z'
   metrics:
-    points: 5
+    points: 7
     comments: 0
   kind: product
 ---

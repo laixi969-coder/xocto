@@ -40,17 +40,17 @@ canonical_url: https://github.com/kevinke1203/a-share-mcp
 summary: 🔥 A股 & 美股跨市场盯盘 MCP Server / AI Skill — 支持连板天梯、游资龙虎榜、板块主力资金、期货金价、美股产业映射A股题材与产业链拆解 | Claude Code
   / Cursor / OpenClaw 炒股复盘插件 (Powered by 马上雷达)
 first_seen: '2026-12-17T02:25:47Z'
-last_seen: '2026-12-19T01:18:08Z'
+last_seen: '2026-12-20T00:58:27Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/kevinke1203/a-share-mcp
-  seen_at: '2026-12-19T01:18:08Z'
+  seen_at: '2026-12-20T00:58:27Z'
   metrics:
     stars: 147
-    forks: 7
+    forks: 8
     open_issues: 0
   kind: product
 ---

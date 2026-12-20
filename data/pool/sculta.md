@@ -41,18 +41,18 @@ canonical_url: https://github.com/wrong-nebula/sculta
 summary: A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine,
   CLI, and MCP server
 first_seen: '2026-12-08T07:43:07Z'
-last_seen: '2026-12-19T01:18:08Z'
+last_seen: '2026-12-20T00:58:27Z'
 status: queued
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/wrong-nebula/sculta
-  seen_at: '2026-12-19T01:18:08Z'
+  seen_at: '2026-12-20T00:58:27Z'
   metrics:
-    stars: 32322
-    forks: 2463
-    open_issues: 297
+    stars: 33185
+    forks: 2541
+    open_issues: 302
   kind: product
 ---
 

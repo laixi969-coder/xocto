@@ -33,17 +33,17 @@ url: https://github.com/OliverWalker1122/Cabin
 canonical_url: https://github.com/OliverWalker1122/Cabin
 summary: An open-source, local-first browser for isolated account profiles and AI-assisted workflows.
 first_seen: '2026-12-11T11:34:52Z'
-last_seen: '2026-12-19T01:18:08Z'
+last_seen: '2026-12-20T00:58:27Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/OliverWalker1122/Cabin
-  seen_at: '2026-12-19T01:18:08Z'
+  seen_at: '2026-12-20T00:58:27Z'
   metrics:
-    stars: 133
-    forks: 37
+    stars: 136
+    forks: 38
     open_issues: 0
   kind: product
 ---

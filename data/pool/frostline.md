@@ -29,16 +29,16 @@ url: https://frostline.sh
 canonical_url: https://frostline.sh
 summary: Run iOS Simulator Apps on ARM64 Linux
 first_seen: '2026-12-19T01:18:04Z'
-last_seen: '2026-12-19T01:18:04Z'
+last_seen: '2026-12-20T00:58:23Z'
 status: watching
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://frostline.sh
-  seen_at: '2026-12-19T01:18:04Z'
+  seen_at: '2026-12-20T00:58:23Z'
   metrics:
-    points: 5
+    points: 6
     comments: 1
   kind: product
 ---

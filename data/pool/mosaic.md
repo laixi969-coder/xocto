@@ -20,16 +20,16 @@ url: https://onsi.github.io/mosaic/
 canonical_url: https://onsi.github.io/mosaic
 summary: a tiny macOS window tiler
 first_seen: '2026-12-19T01:18:04Z'
-last_seen: '2026-12-19T01:18:04Z'
+last_seen: '2026-12-20T00:58:23Z'
 status: rejected
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://onsi.github.io/mosaic/
-  seen_at: '2026-12-19T01:18:04Z'
+  seen_at: '2026-12-20T00:58:23Z'
   metrics:
-    points: 5
+    points: 6
     comments: 2
   kind: product
 ---

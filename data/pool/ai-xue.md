@@ -34,16 +34,16 @@ url: https://aporiafox.github.io/AI-Xue/
 canonical_url: https://aporiafox.github.io/AI-Xue
 summary: 《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0）
 first_seen: '2026-12-08T07:43:07Z'
-last_seen: '2026-12-19T01:18:08Z'
+last_seen: '2026-12-20T00:58:27Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://aporiafox.github.io/AI-Xue/
-  seen_at: '2026-12-19T01:18:08Z'
+  seen_at: '2026-12-20T00:58:27Z'
   metrics:
-    stars: 956
+    stars: 963
     forks: 118
     open_issues: 1
   kind: product

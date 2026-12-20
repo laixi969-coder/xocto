@@ -29,16 +29,16 @@ url: https://github.com/basecompute/sfd
 canonical_url: https://github.com/basecompute/sfd
 summary: 'Superfluid Defence: local-first security monitoring with private AI investigators'
 first_seen: '2026-12-16T09:51:35Z'
-last_seen: '2026-12-19T01:18:08Z'
+last_seen: '2026-12-20T00:58:27Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/basecompute/sfd
-  seen_at: '2026-12-19T01:18:08Z'
+  seen_at: '2026-12-20T00:58:27Z'
   metrics:
-    stars: 74
+    stars: 80
     forks: 11
     open_issues: 0
   kind: product

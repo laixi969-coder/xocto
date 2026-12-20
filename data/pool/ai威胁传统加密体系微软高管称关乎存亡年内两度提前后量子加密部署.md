@@ -20,14 +20,19 @@ url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxORjRPX2pNRlVENGc4SlZKVT
 canonical_url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxORjRPX2pNRlVENGc4SlZKVTI5U1ZyYkhuOVhqVkJFd09Gbm9ZWWlqVjVMVWI1Z1JvYXRnazBORTdRZWZBcjlWUlI0VVl1Q29mOGd3dWpoWVlsTTdZajloRmh2cEpSdFlLaEdndjJBQ2ZRQlFoX0FwaDg3T0RtSGk1LUREdlRqaXBo?oc=5
 summary: AI威胁传统加密体系，微软高管称“关乎存亡”！年内两度提前“后量子加密”部署 Sohu
 first_seen: '2026-12-19T01:18:40Z'
-last_seen: '2026-12-19T01:18:40Z'
-status: rejected
+last_seen: '2026-12-20T00:59:00Z'
+status: pending_filter
 sources:
 - newssearch
 sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxORjRPX2pNRlVENGc4SlZKVTI5U1ZyYkhuOVhqVkJFd09Gbm9ZWWlqVjVMVWI1Z1JvYXRnazBORTdRZWZBcjlWUlI0VVl1Q29mOGd3dWpoWVlsTTdZajloRmh2cEpSdFlLaEdndjJBQ2ZRQlFoX0FwaDg3T0RtSGk1LUREdlRqaXBo?oc=5
   seen_at: '2026-12-19T01:18:40Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMitgFBVV95cUxPcklQc2xfNXNOeVo3REV3WVQ2TFR1aXF5NTJMWm9oYS1XS2ZGTnZPYjlKOURjX3ljNExtQl9oZmVQeUdmaHNFWmRKbFBZZXFtR1FQRlF5dnFKYnVIR1FTbGxlUDM5RS1ZX0V0Y0dvczFzUUVWNzhfaFVFUEhEaTRIc2xHeG43U1JBZVRUYzduYUtOTjJrTUhvenlJdDNzRmtjbzhBQmMzMjcxU1FtT2wtSWo2NjNadw?oc=5
+  seen_at: '2026-12-20T00:59:00Z'
   metrics: {}
   kind: news
 ---

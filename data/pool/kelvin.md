@@ -31,16 +31,16 @@ url: https://github.com/hridaya423/kelvin
 canonical_url: https://github.com/hridaya423/kelvin
 summary: PCB design in Rust, opens and saves KiCad 10 files
 first_seen: '2026-12-19T01:18:04Z'
-last_seen: '2026-12-19T01:18:04Z'
+last_seen: '2026-12-20T00:58:23Z'
 status: watching
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://github.com/hridaya423/kelvin
-  seen_at: '2026-12-19T01:18:04Z'
+  seen_at: '2026-12-20T00:58:23Z'
   metrics:
-    points: 5
+    points: 6
     comments: 0
   kind: product
 ---

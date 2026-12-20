@@ -20,17 +20,17 @@ url: https://femto.style
 canonical_url: https://femto.style
 summary: Pico CSS rewritten as vanilla CSS
 first_seen: '2026-12-19T01:18:04Z'
-last_seen: '2026-12-19T01:18:04Z'
+last_seen: '2026-12-20T00:58:23Z'
 status: rejected
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://femto.style
-  seen_at: '2026-12-19T01:18:04Z'
+  seen_at: '2026-12-20T00:58:23Z'
   metrics:
-    points: 11
-    comments: 0
+    points: 22
+    comments: 4
   kind: product
 ---
 

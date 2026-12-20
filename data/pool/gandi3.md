@@ -40,18 +40,18 @@ canonical_url: https://gandi.kuke.ink
 summary: 'Scratch, turned into a visual 2D game engine: dockable editor, physics, 2D lighting, particles,
   tilemaps, animation state machines, a debugger, and a CLI for AI coding agents.'
 first_seen: '2026-12-18T01:30:44Z'
-last_seen: '2026-12-19T01:18:08Z'
+last_seen: '2026-12-20T00:58:27Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://gandi.kuke.ink
-  seen_at: '2026-12-19T01:18:08Z'
+  seen_at: '2026-12-20T00:58:27Z'
   metrics:
-    stars: 46
-    forks: 6
-    open_issues: 3
+    stars: 53
+    forks: 9
+    open_issues: 8
   kind: product
 ---
 

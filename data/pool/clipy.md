@@ -40,32 +40,32 @@ canonical_url: https://clipy.online
 summary: The AI-native screen recorder. Record your screen and talk; the people you share it with and
   your AI agents both get it.
 first_seen: '2026-11-29T03:03:34Z'
-last_seen: '2026-12-19T01:18:08Z'
+last_seen: '2026-12-20T00:58:27Z'
 status: queued
 sources:
 - github
 sightings:
 - source: github
   url: https://clipy.online
-  seen_at: '2026-12-19T01:18:08Z'
+  seen_at: '2026-12-20T00:58:27Z'
   metrics:
-    stars: 473
+    stars: 506
     forks: 0
     open_issues: 0
   kind: product
 - source: github
   url: https://clipy.online/docs/claude-code
-  seen_at: '2026-12-19T01:18:08Z'
+  seen_at: '2026-12-20T00:58:27Z'
   metrics:
-    stars: 519
+    stars: 552
     forks: 1
     open_issues: 0
   kind: product
 - source: github
   url: https://clipy.online/ai-watch-videos
-  seen_at: '2026-12-19T01:18:08Z'
+  seen_at: '2026-12-20T00:58:27Z'
   metrics:
-    stars: 476
+    stars: 504
     forks: 1
     open_issues: 0
   kind: product

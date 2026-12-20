@@ -20,17 +20,17 @@ url: https://news.ycombinator.com/item?id=50954030
 canonical_url: https://news.ycombinator.com/item?id=50954030
 summary: What is the point of LICENCE in the AI age?
 first_seen: '2026-12-19T01:18:04Z'
-last_seen: '2026-12-19T01:18:04Z'
-status: rejected
+last_seen: '2026-12-20T00:58:23Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://news.ycombinator.com/item?id=50954030
-  seen_at: '2026-12-19T01:18:04Z'
+  seen_at: '2026-12-20T00:58:23Z'
   metrics:
-    points: 138
-    comments: 210
+    points: 190
+    comments: 268
   kind: news
 ---
 

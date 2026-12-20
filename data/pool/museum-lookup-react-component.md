@@ -23,17 +23,17 @@ summary: museum-lookup-react-component (React component). A research page for ex
   search widget and ai and deepfake detector widget on the page. FaceOnLive face recognition and liveness
   across platforms for identity verification.
 first_seen: '2026-12-19T01:18:08Z'
-last_seen: '2026-12-19T01:18:08Z'
+last_seen: '2026-12-20T00:58:27Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/lucss76/museum-lookup-react-component
-  seen_at: '2026-12-19T01:18:08Z'
+  seen_at: '2026-12-20T00:58:27Z'
   metrics:
-    stars: 49
-    forks: 49
+    stars: 59
+    forks: 57
     open_issues: 0
   kind: product
 ---

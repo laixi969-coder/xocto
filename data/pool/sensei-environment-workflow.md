@@ -37,16 +37,16 @@ canonical_url: https://github.com/UnrealSensei/sensei-environment-workflow
 summary: An AI-agent workflow that builds complete photoreal 3D environments in Blender from one reference
   image, with an optional Unreal Engine export.
 first_seen: '2026-12-18T01:30:44Z'
-last_seen: '2026-12-19T01:18:08Z'
+last_seen: '2026-12-20T00:58:27Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/UnrealSensei/sensei-environment-workflow
-  seen_at: '2026-12-19T01:18:08Z'
+  seen_at: '2026-12-20T00:58:27Z'
   metrics:
-    stars: 53
+    stars: 55
     forks: 5
     open_issues: 0
   kind: product

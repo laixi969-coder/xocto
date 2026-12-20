@@ -35,17 +35,17 @@ summary: Hi HN, I&#x27;m Aiden. I built TLA-ts, a way to formally verify your Ty
   You can test it by running `npx tla counter.ts`. It transpiles the file into a TLA+ module, then model
   checks it. Here is a …
 first_seen: '2026-12-19T01:18:04Z'
-last_seen: '2026-12-19T01:18:04Z'
+last_seen: '2026-12-20T00:58:23Z'
 status: watching
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://news.ycombinator.com/item?id=50954111
-  seen_at: '2026-12-19T01:18:04Z'
+  seen_at: '2026-12-20T00:58:23Z'
   metrics:
-    points: 6
-    comments: 1
+    points: 9
+    comments: 2
   kind: product
 ---
 

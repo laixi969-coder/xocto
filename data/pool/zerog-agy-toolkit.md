@@ -34,16 +34,16 @@ canonical_url: https://github.com/swttttt/ZeroG-AGY-Toolkit
 summary: Local-first enhancement toolkit for Google Antigravity — quota & token analytics, multi-account
   switcher, standalone proxy, 12-lang UI translation, AI helpers & native window effects.
 first_seen: '2026-12-10T10:24:57Z'
-last_seen: '2026-12-19T01:18:08Z'
+last_seen: '2026-12-20T00:58:27Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/swttttt/ZeroG-AGY-Toolkit
-  seen_at: '2026-12-19T01:18:08Z'
+  seen_at: '2026-12-20T00:58:27Z'
   metrics:
-    stars: 53
+    stars: 51
     forks: 1
     open_issues: 2
   kind: product

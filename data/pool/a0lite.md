@@ -27,18 +27,18 @@ url: https://agent-zero.ai
 canonical_url: https://agent-zero.ai
 summary: Agent Zero Lite - the most efficient AI agent.
 first_seen: '2026-12-16T09:51:35Z'
-last_seen: '2026-12-18T01:30:44Z'
+last_seen: '2026-12-20T00:58:27Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://agent-zero.ai
-  seen_at: '2026-12-18T01:30:44Z'
+  seen_at: '2026-12-20T00:58:27Z'
   metrics:
-    stars: 309
-    forks: 26
-    open_issues: 3
+    stars: 350
+    forks: 29
+    open_issues: 1
   kind: product
 ---
 

@@ -29,17 +29,17 @@ url: https://www.ocrarena.ai
 canonical_url: https://ocrarena.ai
 summary: the fastest way to benchmark OCR
 first_seen: '2026-12-19T01:18:04Z'
-last_seen: '2026-12-19T01:18:04Z'
+last_seen: '2026-12-20T00:58:23Z'
 status: watching
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://www.ocrarena.ai
-  seen_at: '2026-12-19T01:18:04Z'
+  seen_at: '2026-12-20T00:58:23Z'
   metrics:
-    points: 6
-    comments: 2
+    points: 7
+    comments: 3
   kind: product
 ---
 

@@ -22,8 +22,8 @@ url: https://arxiv.org/abs/2609.15369
 canonical_url: https://arxiv.org/abs/2609.15369
 summary: Training a model to identify AI web content from structure alone
 first_seen: '2026-09-22T13:00:49Z'
-last_seen: '2026-12-19T01:18:04Z'
-status: rejected
+last_seen: '2026-12-20T00:58:23Z'
+status: pending_filter
 sources:
 - hackernews
 - marketfeeds
@@ -91,10 +91,10 @@ sightings:
   kind: news
 - source: hackernews
   url: https://arxiv.org/abs/2612.28930
-  seen_at: '2026-12-19T01:18:04Z'
+  seen_at: '2026-12-20T00:58:23Z'
   metrics:
-    points: 25
-    comments: 0
+    points: 108
+    comments: 11
   kind: news
 ---
 

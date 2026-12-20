@@ -37,17 +37,17 @@ canonical_url: https://github.com/minpeter/agent-iphone
 summary: Let AI agents control a real iPhone from Linux. Read the screen, tap buttons, and type text over
   USB or Wi-Fi with the CLI or MCP server.
 first_seen: '2026-12-06T03:16:02Z'
-last_seen: '2026-12-19T01:18:08Z'
+last_seen: '2026-12-20T00:58:27Z'
 status: queued
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/minpeter/agent-iphone
-  seen_at: '2026-12-19T01:18:08Z'
+  seen_at: '2026-12-20T00:58:27Z'
   metrics:
-    stars: 219
-    forks: 20
+    stars: 222
+    forks: 22
     open_issues: 0
   kind: product
 ---

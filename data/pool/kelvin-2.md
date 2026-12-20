@@ -35,18 +35,18 @@ canonical_url: https://trykelvin.app
 summary: PCB design, reimagined. A free, open-source PCB design tool in Rust that opens and saves KiCad
   10 projects, with an MCP server for AI agents.
 first_seen: '2026-12-19T01:18:08Z'
-last_seen: '2026-12-19T01:18:08Z'
+last_seen: '2026-12-20T00:58:27Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://trykelvin.app/
-  seen_at: '2026-12-19T01:18:08Z'
+  seen_at: '2026-12-20T00:58:27Z'
   metrics:
-    stars: 362
-    forks: 29
-    open_issues: 4
+    stars: 540
+    forks: 45
+    open_issues: 8
   kind: product
 ---
 

@@ -1,0 +1,41 @@
+---
+slug: homegrown-startup-launches-garbage-collection-app-internet-r
+name: Homegrown startup launches garbage collection app, internet reacts
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMizgFBVV95cUxNVHNabUpOQXAzcUxyT0JuZDVfOFlXSGk4bUoxVlF2cEVGZTFPVkFJNjg3MWV1THg0bU80Q0xZdS1Jd2Nab0Z4ZjVXUW9CbTVfRm1yaTYtODBGbGZKbE91b1FSSVZXaTY2QmFuRjFaVnZoQWMzS244aVY1blczRl9hT1pRcER1RFEwNlhTVXZodmFXMnlzWnpfSjFQZmEyR2l3a0h2LXppRU1WSWhFaHF2NnVlNGVRLWN3Q1B2b2JobE1ZUTFVSUgwc1E5SUd5UdIB0wFBVV95cUxQSVpGQXdfNE9fb1EzUkNvZ3BfU3h1MkVDbTJDdGVkLW5RTmFoeGhQQ2tfMk5zZmJUdVk4eWRLUXlhdGszQTBMOUVqMHpteTd5S3VhOWw2MTRBNVVHYkpCa3hjZ3pQeUZkTEx6clpwN2x3SDZlNVdPWThDemo2SlhVRlZTcUJ5eDFyeEVvWFdwdkNlVDV5SzlwOFpycVNHQVNndDJIR2c2YXlSbXpzT1Bqa21OSFlUM2Y5YVlGSkJXQlJZMldkbzF5UjFUQXRWMHV5QVRz?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMizgFBVV95cUxNVHNabUpOQXAzcUxyT0JuZDVfOFlXSGk4bUoxVlF2cEVGZTFPVkFJNjg3MWV1THg0bU80Q0xZdS1Jd2Nab0Z4ZjVXUW9CbTVfRm1yaTYtODBGbGZKbE91b1FSSVZXaTY2QmFuRjFaVnZoQWMzS244aVY1blczRl9hT1pRcER1RFEwNlhTVXZodmFXMnlzWnpfSjFQZmEyR2l3a0h2LXppRU1WSWhFaHF2NnVlNGVRLWN3Q1B2b2JobE1ZUTFVSUgwc1E5SUd5UdIB0wFBVV95cUxQSVpGQXdfNE9fb1EzUkNvZ3BfU3h1MkVDbTJDdGVkLW5RTmFoeGhQQ2tfMk5zZmJUdVk4eWRLUXlhdGszQTBMOUVqMHpteTd5S3VhOWw2MTRBNVVHYkpCa3hjZ3pQeUZkTEx6clpwN2x3SDZlNVdPWThDemo2SlhVRlZTcUJ5eDFyeEVvWFdwdkNlVDV5SzlwOFpycVNHQVNndDJIR2c2YXlSbXpzT1Bqa21OSFlUM2Y5YVlGSkJXQlJZMldkbzF5UjFUQXRWMHV5QVRz?oc=5
+summary: Homegrown startup launches garbage collection app, internet reacts The Economic Times
+first_seen: '2026-12-20T00:59:00Z'
+last_seen: '2026-12-20T00:59:00Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMizgFBVV95cUxNVHNabUpOQXAzcUxyT0JuZDVfOFlXSGk4bUoxVlF2cEVGZTFPVkFJNjg3MWV1THg0bU80Q0xZdS1Jd2Nab0Z4ZjVXUW9CbTVfRm1yaTYtODBGbGZKbE91b1FSSVZXaTY2QmFuRjFaVnZoQWMzS244aVY1blczRl9hT1pRcER1RFEwNlhTVXZodmFXMnlzWnpfSjFQZmEyR2l3a0h2LXppRU1WSWhFaHF2NnVlNGVRLWN3Q1B2b2JobE1ZUTFVSUgwc1E5SUd5UdIB0wFBVV95cUxQSVpGQXdfNE9fb1EzUkNvZ3BfU3h1MkVDbTJDdGVkLW5RTmFoeGhQQ2tfMk5zZmJUdVk4eWRLUXlhdGszQTBMOUVqMHpteTd5S3VhOWw2MTRBNVVHYkpCa3hjZ3pQeUZkTEx6clpwN2x3SDZlNVdPWThDemo2SlhVRlZTcUJ5eDFyeEVvWFdwdkNlVDV5SzlwOFpycVNHQVNndDJIR2c2YXlSbXpzT1Bqa21OSFlUM2Y5YVlGSkJXQlJZMldkbzF5UjFUQXRWMHV5QVRz?oc=5
+  seen_at: '2026-12-20T00:59:00Z'
+  metrics: {}
+  kind: news
+---
+
+# Homegrown startup launches garbage collection app, internet reacts
+
+Homegrown startup launches garbage collection app, internet reacts The Economic Times
+
+## 笔记
+
+

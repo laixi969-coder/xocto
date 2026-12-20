@@ -20,17 +20,17 @@ url: https://blog.google/innovation-and-ai/models-and-research/gemini-models/int
 canonical_url: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium
 summary: ''
 first_seen: '2026-12-19T01:18:04Z'
-last_seen: '2026-12-19T01:18:04Z'
+last_seen: '2026-12-20T00:58:23Z'
 status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
-  seen_at: '2026-12-19T01:18:04Z'
+  seen_at: '2026-12-20T00:58:23Z'
   metrics:
-    points: 601
-    comments: 481
+    points: 810
+    comments: 659
   kind: news
 ---
 

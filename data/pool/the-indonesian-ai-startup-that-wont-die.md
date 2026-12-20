@@ -20,14 +20,19 @@ url: https://news.google.com/rss/articles/CBMidEFVX3lxTE05dWt2eDJKQUpqOER4bWxjbF
 canonical_url: https://news.google.com/rss/articles/CBMidEFVX3lxTE05dWt2eDJKQUpqOER4bWxjbF90Vmo2aS1yMVpTYmNWRnh3RnhJUDBQUVFuN1MxcGlBd0RLMFRVSFpDdDBva1FPd0szdjFFd2lieEx6S05hY0xhemZtM293TDBBRWhKTU5MLUhLNXkyMHlqR2lI?oc=5
 summary: The Indonesian AI startup that won’t die Tech in Asia
 first_seen: '2026-12-19T01:18:40Z'
-last_seen: '2026-12-19T01:18:40Z'
-status: rejected
+last_seen: '2026-12-20T00:59:00Z'
+status: pending_filter
 sources:
 - newssearch
 sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMidEFVX3lxTE05dWt2eDJKQUpqOER4bWxjbF90Vmo2aS1yMVpTYmNWRnh3RnhJUDBQUVFuN1MxcGlBd0RLMFRVSFpDdDBva1FPd0szdjFFd2lieEx6S05hY0xhemZtM293TDBBRWhKTU5MLUhLNXkyMHlqR2lI?oc=5
   seen_at: '2026-12-19T01:18:40Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMihAFBVV95cUxOa2Jkel9kU2J2RXExR3JDUXpuU2g5MmVXdm5GOHVQcnVJUG9QckF4OUg3MXN3MXVtc256QWJCOGVzY3BjUXdvcGVwS01taFBwU2Nac19zNGNKbFhVUnBXSTRBVUtFQ0p2ekRnWFZ2ZHg0OU80VWdxaWtIRVdjVk01NVMzNkw?oc=5
+  seen_at: '2026-12-20T00:59:00Z'
   metrics: {}
   kind: news
 ---

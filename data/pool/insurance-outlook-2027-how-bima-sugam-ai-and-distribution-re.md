@@ -1,0 +1,42 @@
+---
+slug: insurance-outlook-2027-how-bima-sugam-ai-and-distribution-re
+name: 'Insurance Outlook 2027: How Bima Sugam, AI and distribution reforms can bring more Indians under...'
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMiggJBVV95cUxQTGcyRkRlWlNpaUVtUlQzdDI3aHNXbTQ0cVVpOV9ScVpCbHJPWHNYNFRmU0ZxTmFfbmZPb0FTZ2Fia2c2MUxnbW1NenRrbEw2SzZLQnBWY3BhelpXclpxXzItaFY4bHZpT0NlbDZXSjI4NTA2Q1oyLXNxRG5Jb18tbnhXTHlGcDJZT1llYldmRVpQY1RFcm9JeUJrb1ZRczlCYmxfYXVZcW9PMmRtSVVKWFhpMTZUNVJKUnRZRDJ3VmVBaHJzdTdldldSS1RVZXp2U190LWtsb0tDdm1EakJ1akdVZy1lWmN6VkZpUUN1RWJ3cHdqejhuV01qTjFDeFFrSlHSAYcCQVVfeXFMT0JwNk9TT1JmQzJmckJENkt4MU1MUHZ2YlpFX081Z0staG9QMUlzVWIydC1rdW5ldHdKUEpUS3dQNFZUZEhYNEdSZzNkU0lWTDRsb192cDBLQVotMnIzVVhCX0JBemVSaXFHWFJZeGo5eWsycnFlWDR0SUYwMy12V1UxR0ZxbVVxYTJETlFWemtXVmptT3FpbFJuVmt4M29hM3dZWWFoOFpnekJnb2NOa0Y0TTQ2eFEyd0gyM3dUcktocmpOWFZSNG1FUFBFUUJMNU1WWFAyUm1Qc2lWSjcwV0F5R1BfVGVpUUZaTTRGTU9qbGxYVml4T01TbkREVXBIRzg1Wml1ZE0?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMiggJBVV95cUxQTGcyRkRlWlNpaUVtUlQzdDI3aHNXbTQ0cVVpOV9ScVpCbHJPWHNYNFRmU0ZxTmFfbmZPb0FTZ2Fia2c2MUxnbW1NenRrbEw2SzZLQnBWY3BhelpXclpxXzItaFY4bHZpT0NlbDZXSjI4NTA2Q1oyLXNxRG5Jb18tbnhXTHlGcDJZT1llYldmRVpQY1RFcm9JeUJrb1ZRczlCYmxfYXVZcW9PMmRtSVVKWFhpMTZUNVJKUnRZRDJ3VmVBaHJzdTdldldSS1RVZXp2U190LWtsb0tDdm1EakJ1akdVZy1lWmN6VkZpUUN1RWJ3cHdqejhuV01qTjFDeFFrSlHSAYcCQVVfeXFMT0JwNk9TT1JmQzJmckJENkt4MU1MUHZ2YlpFX081Z0staG9QMUlzVWIydC1rdW5ldHdKUEpUS3dQNFZUZEhYNEdSZzNkU0lWTDRsb192cDBLQVotMnIzVVhCX0JBemVSaXFHWFJZeGo5eWsycnFlWDR0SUYwMy12V1UxR0ZxbVVxYTJETlFWemtXVmptT3FpbFJuVmt4M29hM3dZWWFoOFpnekJnb2NOa0Y0TTQ2eFEyd0gyM3dUcktocmpOWFZSNG1FUFBFUUJMNU1WWFAyUm1Qc2lWSjcwV0F5R1BfVGVpUUZaTTRGTU9qbGxYVml4T01TbkREVXBIRzg1Wml1ZE0?oc=5
+summary: 'Insurance Outlook 2027: How Bima Sugam, AI and distribution reforms can bring more Indians under...
+  Moneycontrol.com'
+first_seen: '2026-12-20T00:59:00Z'
+last_seen: '2026-12-20T00:59:00Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMiggJBVV95cUxQTGcyRkRlWlNpaUVtUlQzdDI3aHNXbTQ0cVVpOV9ScVpCbHJPWHNYNFRmU0ZxTmFfbmZPb0FTZ2Fia2c2MUxnbW1NenRrbEw2SzZLQnBWY3BhelpXclpxXzItaFY4bHZpT0NlbDZXSjI4NTA2Q1oyLXNxRG5Jb18tbnhXTHlGcDJZT1llYldmRVpQY1RFcm9JeUJrb1ZRczlCYmxfYXVZcW9PMmRtSVVKWFhpMTZUNVJKUnRZRDJ3VmVBaHJzdTdldldSS1RVZXp2U190LWtsb0tDdm1EakJ1akdVZy1lWmN6VkZpUUN1RWJ3cHdqejhuV01qTjFDeFFrSlHSAYcCQVVfeXFMT0JwNk9TT1JmQzJmckJENkt4MU1MUHZ2YlpFX081Z0staG9QMUlzVWIydC1rdW5ldHdKUEpUS3dQNFZUZEhYNEdSZzNkU0lWTDRsb192cDBLQVotMnIzVVhCX0JBemVSaXFHWFJZeGo5eWsycnFlWDR0SUYwMy12V1UxR0ZxbVVxYTJETlFWemtXVmptT3FpbFJuVmt4M29hM3dZWWFoOFpnekJnb2NOa0Y0TTQ2eFEyd0gyM3dUcktocmpOWFZSNG1FUFBFUUJMNU1WWFAyUm1Qc2lWSjcwV0F5R1BfVGVpUUZaTTRGTU9qbGxYVml4T01TbkREVXBIRzg1Wml1ZE0?oc=5
+  seen_at: '2026-12-20T00:59:00Z'
+  metrics: {}
+  kind: news
+---
+
+# Insurance Outlook 2027: How Bima Sugam, AI and distribution reforms can bring more Indians under...
+
+Insurance Outlook 2027: How Bima Sugam, AI and distribution reforms can bring more Indians under... Moneycontrol.com
+
+## 笔记
+
+

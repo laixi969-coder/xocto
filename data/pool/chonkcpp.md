@@ -25,17 +25,17 @@ url: https://github.com/V3sr/chonk.cpp
 canonical_url: https://github.com/V3sr/chonk.cpp
 summary: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)
 first_seen: '2026-12-19T01:18:04Z'
-last_seen: '2026-12-19T01:18:04Z'
+last_seen: '2026-12-20T00:58:23Z'
 status: market_context
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://github.com/V3sr/chonk.cpp
-  seen_at: '2026-12-19T01:18:04Z'
+  seen_at: '2026-12-20T00:58:23Z'
   metrics:
-    points: 198
-    comments: 71
+    points: 412
+    comments: 116
   kind: product
 ---
 
