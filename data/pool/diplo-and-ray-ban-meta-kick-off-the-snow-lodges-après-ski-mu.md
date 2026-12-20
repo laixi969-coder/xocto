@@ -21,7 +21,7 @@ canonical_url: https://meta.com/blog/diplo-ray-ban-meta-snow-lodge-aspen-apres-s
 summary: ''
 first_seen: '2026-12-20T00:58:53Z'
 last_seen: '2026-12-20T00:58:53Z'
-status: pending_filter
+status: rejected
 sources:
 - officialfeeds
 sightings:

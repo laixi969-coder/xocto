@@ -27,7 +27,7 @@ summary: Hi, friends! Welcome to Installer No. 156, your guide to the best and V
   close to buying an iPhone Duo . … Read the full story at The Verge.
 first_seen: '2026-12-20T00:58:53Z'
 last_seen: '2026-12-20T00:58:53Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

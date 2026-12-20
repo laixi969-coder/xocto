@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vNllLM2lXanpU
 summary: AI网站构建器全解析：从生成原理到工程落地 CSDN
 first_seen: '2026-12-20T00:59:00Z'
 last_seen: '2026-12-20T00:59:00Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

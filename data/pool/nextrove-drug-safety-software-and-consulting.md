@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiQkFVX3lxTE16Tzh2YUp4Sjhm
 summary: Nextrove - Drug safety software and consulting yespress.io
 first_seen: '2026-12-20T00:59:00Z'
 last_seen: '2026-12-20T00:59:00Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

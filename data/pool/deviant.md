@@ -21,7 +21,7 @@ canonical_url: https://youtube.com/watch?v=WTbYRsC8NZw
 summary: Sci-Fi Thriller Movie about the Threat/Promise of AI
 first_seen: '2026-09-06T21:00:55Z'
 last_seen: '2026-09-07T15:52:45Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

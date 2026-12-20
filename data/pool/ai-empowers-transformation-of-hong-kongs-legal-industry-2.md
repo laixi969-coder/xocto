@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiWkFVX3lxTFBJbjdoVk1jUl9R
 summary: AI empowers transformation of Hong Kong’s legal industry chinadailyhk.com
 first_seen: '2026-09-06T00:49:00Z'
 last_seen: '2026-09-07T15:53:24Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

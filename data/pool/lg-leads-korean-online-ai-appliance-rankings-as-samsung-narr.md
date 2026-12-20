@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiekFVX3lxTE9sZThiU0owQl9C
 summary: LG leads Korean online AI appliance rankings as Samsung narrows gap Chosunbiz
 first_seen: '2026-12-20T00:59:00Z'
 last_seen: '2026-12-20T00:59:00Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

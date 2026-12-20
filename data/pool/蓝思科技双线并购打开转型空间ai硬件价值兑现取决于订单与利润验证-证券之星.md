@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xeWNlQ1V2VWw4
 summary: 蓝思科技双线并购打开转型空间，AI硬件价值兑现取决于订单与利润验证-证券之星 证券之星
 first_seen: '2026-12-20T00:59:00Z'
 last_seen: '2026-12-20T00:59:00Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

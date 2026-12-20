@@ -23,7 +23,7 @@ summary: stock-authenticity-nextjs (Next.js page). A quick pre-purchase check fo
   for identity verification.
 first_seen: '2026-12-20T00:58:27Z'
 last_seen: '2026-12-20T00:58:27Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

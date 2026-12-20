@@ -3,12 +3,11 @@ slug: ggerganov-llamacpp-v040
 name: llama.cpp
 builder: ggerganov
 category: ''
-summary_zh: llama.cpp 是一个本地大模型推理引擎，开发者用它把开源权重模型跑在自己的机器或服务器上。0.4.0 版本新增了若干模型支持、按需张量读取、按槽位上下文上限和视频输入选项，并升级了底层
-  ggml 计算库。
+summary_zh: llama.cpp 是开源的大模型本地推理引擎。v0.4.0 让开发者能在本地或自建服务器上运行新模型、按需读取张量并按槽位限制上下文，属于模型运行基础设施的更新，而非面向终端用户的独立产品。
 inspiration: ''
-summary_en: llama.cpp is a local large-model inference engine that developers use to run open-weight models
-  on their own machines or servers. Version 0.4.0 adds several model backends, on-demand tensor reading,
-  per-slot context limits and video input options, and upgrades the underlying ggml compute library.
+summary_en: llama.cpp is an open-source local inference engine for large language models. v0.4.0 lets
+  developers run new models locally or on self-hosted servers, read tensors on demand, and cap context
+  per slot; it is an update to model-running infrastructure rather than a standalone end-user product.
 inspiration_en: ''
 priority_review: false
 project_type: open_source
@@ -230,7 +229,7 @@ summary: "## Overview\r\n\r\nllama.cpp 0.4.0 adds initial Qwen3.8-Flash-Next and
   \ ESLint config updates (#27700)\r\n3737e4137 metal : null-check buffer alloc to fix OOM crash (#25371)"
 first_seen: '2026-09-04T19:56:47Z'
 last_seen: '2026-09-28T00:46:41Z'
-status: pending_filter
+status: market_context
 sources:
 - github
 - officialfeeds

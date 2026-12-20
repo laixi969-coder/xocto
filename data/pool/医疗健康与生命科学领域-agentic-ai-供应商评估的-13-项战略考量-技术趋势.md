@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tb2VEcGpDM3Fh
 summary: 医疗健康与生命科学领域 Agentic AI 供应商评估的 13 项战略考量 ｜ 技术趋势 InfoQ.cn
 first_seen: '2026-12-20T00:59:00Z'
 last_seen: '2026-12-20T00:59:00Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

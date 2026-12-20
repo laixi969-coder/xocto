@@ -1,0 +1,42 @@
+- id: req-initial-cyberslots-2026-12-20
+  project_slug: cyberslots
+  level: initial
+  reviewed_at: '2026-12-20T00:58:27Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多编码代理并行时切换界面、人工比对输出的负担，旧做法是开多个终端手动切换，痛点具体。
+    evidence_ids:
+    - ev-5c67c6fd83299053
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 52 个星标和 9 个分叉，没有用户评价或采用案例，无法判断开发者是否持续使用。
+    evidence_ids:
+    - ev-5c67c6fd83299053
+  - gate: model
+    status: insufficient
+    reason: 开源项目，材料未说明付费路径或商业主体，收入来源不明。
+    evidence_ids:
+    - ev-5c67c6fd83299053
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明会话呈现、结果对比或合并的具体交付方式，也未说明安全边界。
+    evidence_ids:
+    - ev-5c67c6fd83299053
+  next_validation: 收集该仓库的 README 与 issue 讨论，确认多代理会话的呈现与结果对比方式，以及是否有用户报告实际使用。
+  market: ''
+  job: 开发者在同一台电脑上并行运行多个编码代理时，需要分别查看各代理的会话与输出，并汇总比较结果。
+  job_en: Developers running several coding agents in parallel on one machine need to review each agent's
+    session and output separately and then compare results.
+  pain: 多个代理各自有独立界面或终端，来回切换并人工比对输出会打断工作节奏，也容易漏看某个代理的结果。
+  pain_en: Each agent has its own interface or terminal, so switching back and forth and manually comparing
+    outputs interrupts the work rhythm and makes it easy to miss one agent's result.
+  current_alternative: 分别打开多个终端或编辑器窗口，手动切换查看，或把输出复制到别处比对。
+  current_alternative_en: Opening several terminal or editor windows separately, switching manually, or
+    copying outputs elsewhere to compare.
+  usage_reason: 推断：把多个代理的会话收进一个桌面窗口，可减少在多个终端间切换和人工汇总的步骤，因此同时跑多个代理并需要比较产出的开发者会尝试它；材料未说明具体呈现方式，也未提供用户反馈。
+  usage_reason_en: 'Inference: consolidating several agents'' sessions into one desktop window reduces
+    switching between terminals and manual aggregation, so developers running multiple agents and comparing
+    outputs would try it; the material does not describe the presentation or provide user feedback.'

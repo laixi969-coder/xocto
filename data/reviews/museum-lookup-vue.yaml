@@ -1,0 +1,41 @@
+- id: req-initial-museum-lookup-vue-2026-12-20
+  project_slug: museum-lookup-vue
+  level: initial
+  reviewed_at: '2026-12-20T00:58:27Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决肖像溯源中跨馆人工比对耗时的问题，旧流程依赖翻阅目录与图像档案，结构上成立。
+    evidence_ids:
+    - ev-eb210afc31bd0677
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库关注度，缺少研究员或机构实际使用的公开反馈。
+    evidence_ids:
+    - ev-eb210afc31bd0677
+  - gate: model
+    status: insufficient
+    reason: 未披露定价或付费路径；可能由博物馆、拍卖行或研究机构采购，属推断。
+    evidence_ids:
+    - ev-eb210afc31bd0677
+  - gate: truth
+    status: insufficient
+    reason: 嵌入第三方人脸搜索与检测组件，数据来源、匹配准确性和人工复核边界均未说明。
+    evidence_ids:
+    - ev-eb210afc31bd0677
+  next_validation: 收集该仓库的 README 与 issue 讨论，核实检索数据来源、匹配准确性和实际使用反馈。
+  market: ''
+  job: 博物馆研究员或艺术史学生在核对一幅肖像的来源与相关作品时，上传或检索图像并查看匹配结果，以缩小作品归属范围。
+  job_en: Museum researchers or art-history students checking a portrait's origin and related works upload
+    or search an image and review matches to narrow attribution.
+  pain: 肖像溯源通常依赖人工翻阅馆藏目录和图像档案，跨馆比对耗时且容易漏掉相关作品。
+  pain_en: Portrait provenance usually relies on manually searching collection catalogs and image archives;
+    cross-institution comparison is slow and easily misses related works.
+  current_alternative: 人工检索馆藏数据库、图像档案或向同行请教。
+  current_alternative_en: Manual searches of collection databases and image archives, or asking colleagues.
+  usage_reason: 推断：相较逐馆翻查目录，页面把图像检索与匹配结果集中呈现，减少人工比对的第一步负担；但数据来源与结果可靠性未核验，研究员是否采用取决于匹配质量。
+  usage_reason_en: 'Inference: compared with searching catalogs institution by institution, the page centralizes
+    image retrieval and matches, reducing the first manual comparison step; data sources and reliability
+    are unverified, so adoption depends on match quality.'

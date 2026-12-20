@@ -1,11 +1,12 @@
 ---
 slug: marvell-launches-active-cables-for-ai-data-centres
-name: Marvell launches active cables for AI data centres
+name: Marvell
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: Marvell 发布面向 AI 数据中心的有源电缆，属于数据中心互连硬件，不是独立 AI 应用。
 inspiration: ''
-summary_en: ''
+summary_en: Marvell launched active cables for AI data centres, a data-centre interconnect hardware product
+  rather than a standalone AI application.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -21,7 +22,7 @@ canonical_url: https://news.google.com/rss/articles/CBMihgFBVV95cUxQa1NGLUlvUDNi
 summary: Marvell launches active cables for AI data centres IT Brief Australia
 first_seen: '2026-12-20T00:59:00Z'
 last_seen: '2026-12-20T00:59:00Z'
-status: pending_filter
+status: market_context
 sources:
 - newssearch
 sightings:
@@ -32,7 +33,7 @@ sightings:
   kind: news
 ---
 
-# Marvell launches active cables for AI data centres
+# Marvell
 
 Marvell launches active cables for AI data centres IT Brief Australia
 

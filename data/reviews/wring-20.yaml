@@ -1,0 +1,42 @@
+- id: req-initial-wring-20-2026-12-20
+  project_slug: wring-20
+  level: initial
+  reviewed_at: '2026-12-20T00:58:23Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决把含密钥材料交给 AI 前的脱敏需求，痛点明确且不脱敏有泄露后果。
+    evidence_ids:
+    - ev-90f3c56c76034fe8
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品发布说明，缺少用户反馈或采用数据，无法判断开发者是否已形成使用习惯。
+    evidence_ids:
+    - ev-90f3c56c76034fe8
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与买方，可能面向个人开发者或团队，付费路径尚不明确。
+    evidence_ids:
+    - ev-90f3c56c76034fe8
+  - gate: truth
+    status: insufficient
+    reason: 离线脱敏承诺可核对，但识别准确率、漏报处理与人工复核边界未公开。
+    evidence_ids:
+    - ev-90f3c56c76034fe8
+  next_validation: 收集 Wring 官方定价页或团队部署说明，确认买方与计费方式。
+  market: ''
+  job: 开发者在调试或向 AI 助手提问时，需要把日志、配置或代码片段交给模型，同时避免密钥等敏感信息外泄。
+  job_en: While debugging or asking an AI assistant, developers need to hand logs, configuration or code
+    snippets to a model without leaking secrets.
+  pain: 直接粘贴可能泄露密钥；手工逐条查找和替换既慢又容易漏，尤其在长日志中。
+  pain_en: Pasting directly can leak secrets, while manually finding and replacing them is slow and error-prone,
+    especially in long logs.
+  current_alternative: 开发者目前多靠手工删改、正则脚本或干脆不粘贴敏感材料。
+  current_alternative_en: Developers currently rely on manual editing, regex scripts, or simply not pasting
+    sensitive material.
+  usage_reason: 推断：Wring 在粘贴前本地离线完成识别和遮盖，省去手工逐条查找替换，并降低敏感信息进入 AI 工具的风险，因此处理含密钥日志的开发者会优先选择它。
+  usage_reason_en: 'Inference: Wring performs detection and masking offline before pasting, removing manual
+    find-and-replace and reducing the risk of secrets reaching AI tools, so developers handling logs with
+    keys would prefer it.'

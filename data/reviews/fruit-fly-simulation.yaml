@@ -1,0 +1,42 @@
+- id: req-initial-fruit-fly-simulation-2026-12-20
+  project_slug: fruit-fly-simulation
+  level: initial
+  reviewed_at: '2026-09-07T15:53:15Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它展示浏览器中的果蝇模拟，但未说明具体用户任务、旧流程痛点或不采用的后果，价值关未成立。
+    evidence_ids:
+    - ev-ae082b445b428928
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：价值不成立。公开页面仅有 12 个点赞，不能证明教学或研究场景的采用。
+    evidence_ids:
+    - ev-ae082b445b428928
+  - gate: model
+    status: insufficient
+    reason: 未进入：价值不成立。材料未披露付费方、定价或商业路径。
+    evidence_ids:
+    - ev-ae082b445b428928
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值不成立。材料未说明模拟的生物学依据、参数、结果可复现性或人工使用边界。
+    evidence_ids:
+    - ev-ae082b445b428928
+  next_validation: 收集 Fruit Fly Simulation 的官方说明、模型来源或演示文档，核验它对应的具体教学或研究任务、可调参数与结果可复现性。
+  market: ''
+  job: 研究者或教师在浏览器中运行果蝇模拟，观察模型行为，用于教学或实验演示。
+  job_en: Researchers or teachers run a fruit-fly simulation in the browser and observe model behavior
+    for teaching or experiment demonstrations.
+  pain: 公开材料只说明可在浏览器中模拟果蝇，未说明它替代了哪项具体教学或研究任务，也未说明旧流程的痛点。
+  pain_en: The public material only says a fruit fly can be simulated in the browser; it does not identify
+    a specific teaching or research task replaced or the pain in the old workflow.
+  current_alternative: 可能的替代是本地模拟软件、视频演示或课堂讲解，但材料未说明当前用户实际使用什么。
+  current_alternative_en: Possible alternatives are local simulation software, video demonstrations or
+    classroom explanation, but the material does not say what current users actually use.
+  usage_reason: 推断：浏览器运行可能降低安装门槛，但材料未说明模拟结果是否可用于教学或研究，也未说明用户为何会选择它而非现有演示。
+  usage_reason_en: 'Inference: browser execution may lower installation barriers, but the material does
+    not show whether results are usable for teaching or research or why users would choose it over existing
+    demonstrations.'

@@ -22,7 +22,7 @@ summary: 'Africa AiPreneur Prize 2027: $900,000 in Cash, AI Compute and Cassava 
   Startups Global South Opportunities'
 first_seen: '2026-12-20T00:59:00Z'
 last_seen: '2026-12-20T00:59:00Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

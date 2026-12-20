@@ -1,0 +1,43 @@
+- id: req-initial-blunderbase-2026-12-20
+  project_slug: blunderbase
+  level: initial
+  reviewed_at: '2026-09-07T15:52:45Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决个人棋局复盘时记录分散、失误难找的问题，但公开材料未说明具体输入、AI 动作和交付物，价值结构尚无法还原。
+    evidence_ids:
+    - ev-37e5f759bebb1e1e
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 5 个社区积分且无评论，不能证明棋手已采用或形成共识。
+    evidence_ids:
+    - ev-37e5f759bebb1e1e
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、付费路径或买方；开源项目可能靠托管或训练服务收费，但这是判断而非事实。
+    evidence_ids:
+    - ev-37e5f759bebb1e1e
+  - gate: truth
+    status: insufficient
+    reason: 未说明失误识别是否准确、是否需人工确认，以及数据导入的确定性，无法判断承诺能否稳定交付。
+    evidence_ids:
+    - ev-37e5f759bebb1e1e
+  next_validation: 收集 Blunderbase 仓库 README 或演示中的棋局导入示例与失误识别结果，确认它是否使用 AI 以及实际交付什么。
+  market: ''
+  job: 业余国际象棋棋手在复盘自己的对局时，把棋局记录交给 Blunderbase，整理成可查询的数据库并定位失误，以改进后续对局。
+  job_en: Amateur chess players reviewing their own games give game records to Blunderbase to organize
+    them into a searchable database and locate blunders for improving later play.
+  pain: 棋手的对局记录分散在多个平台或文件中，回看失误需要手工翻找；公开材料未说明 Blunderbase 是否用 AI 自动识别失误。
+  pain_en: Players' game records are scattered across platforms or files, and revisiting blunders requires
+    manual searching; the public material does not say whether Blunderbase uses AI to identify blunders
+    automatically.
+  current_alternative: 棋手通常用棋类平台自带的复盘功能、棋谱软件或手工整理的文件来回顾对局。
+  current_alternative_en: Players typically use built-in review features on chess platforms, chess software,
+    or manually organized files to revisit games.
+  usage_reason: 推断：若 Blunderbase 能把分散棋局汇总成个人数据库并标出失误，棋手可省去跨平台翻找和手工整理的一步，因此会在长期复盘时选择它；该因果尚未被公开案例证实。
+  usage_reason_en: 'Inference: if Blunderbase can consolidate scattered games into a personal database
+    and flag blunders, players could skip cross-platform searching and manual organizing, so they would
+    choose it for long-term review; this causal link is not yet supported by public cases.'

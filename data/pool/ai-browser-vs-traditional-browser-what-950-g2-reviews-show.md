@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ESjh5NHRxRkNu
 summary: 'AI Browser vs. Traditional Browser: What 950+ G2 Reviews Show G2 Learn Hub'
 first_seen: '2026-12-20T00:59:00Z'
 last_seen: '2026-12-20T00:59:00Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

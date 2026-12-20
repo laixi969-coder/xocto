@@ -27,7 +27,7 @@ summary: The biggest and most influential piece of culture from this year is not
   little human input, despite no evidence to … Read the full story at The Verge.
 first_seen: '2026-12-20T00:58:53Z'
 last_seen: '2026-12-20T00:58:53Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

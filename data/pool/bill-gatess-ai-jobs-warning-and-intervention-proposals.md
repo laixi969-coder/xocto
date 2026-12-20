@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiogFBVV95cUxQb29NVFB6M1ZN
 summary: Bill Gates’s AI Jobs Warning and Intervention Proposals quasa.io
 first_seen: '2026-09-05T03:20:31Z'
 last_seen: '2026-09-07T15:53:24Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

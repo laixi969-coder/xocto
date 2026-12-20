@@ -22,7 +22,7 @@ canonical_url: https://isaraerospace.com/press/history-for-european-spaceflight-
 summary: Isar Aerospace reaches orbit and deploys payloads on second flight
 first_seen: '2026-09-06T07:21:06Z'
 last_seen: '2026-09-07T15:52:45Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

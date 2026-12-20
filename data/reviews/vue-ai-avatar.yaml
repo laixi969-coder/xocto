@@ -1,0 +1,43 @@
+- id: req-initial-vue-ai-avatar-2026-12-20
+  project_slug: vue-ai-avatar
+  level: initial
+  reviewed_at: '2026-12-20T00:58:27Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决平台审核员判断头像是否为 AI 生成人脸、识别虚假账号的需求，人工肉眼审核耗时且易漏判。
+    evidence_ids:
+    - ev-46e57869289c3fff
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星标增长，缺少平台审核团队采用或用户反馈，无法确认审核场景已形成共识。
+    evidence_ids:
+    - ev-46e57869289c3fff
+    - ev-79b69c2ae9b935fd
+  - gate: model
+    status: insufficient
+    reason: 材料未说明检测能力由谁提供、如何收费，也未说明平台按次付费或采购的路径。
+    evidence_ids:
+    - ev-46e57869289c3fff
+  - gate: truth
+    status: insufficient
+    reason: 未披露检测准确率、误判处理与人工复核边界，无法确认审核结论能否确定性交付。
+    evidence_ids:
+    - ev-46e57869289c3fff
+  next_validation: 收集该仓库 README 或 FaceOnLive 官方文档中关于检测准确率、误判处理与接口计费的公开说明。
+  market: ''
+  job: 平台审核人员在注册审核或举报处理时，检查用户头像是否为 AI 生成人脸，以判断账号是否真实。
+  job_en: Platform reviewers check whether a user avatar is an AI-generated face during registration review
+    or abuse handling to judge account authenticity.
+  pain: 虚假账号用 AI 生成人脸冒充真人，人工肉眼难以分辨，审核员需要逐个比对头像与活体信息，耗时且容易漏判。
+  pain_en: Fake accounts use AI-generated faces to impersonate real people; reviewers cannot easily tell
+    by eye and must compare avatars with liveness data one by one, which is slow and error-prone.
+  current_alternative: 人工查看头像与资料、依赖用户举报，或采购完整的人脸识别与活体检测 SDK。
+  current_alternative_en: Manual avatar and profile review, reliance on user reports, or purchasing a
+    full face-recognition and liveness SDK.
+  usage_reason: 推断：审核员把头像直接交给检测组件即可得到 AI 生成与活体判断，省去人工逐张比对和自行搭建模型的步骤，因此信任与安全团队在批量审核新账号时会选择它。
+  usage_reason_en: 'Inference: reviewers submit an avatar to the detection widget and get an AI-generation
+    and liveness judgment, skipping manual comparison and model building, so trust-and-safety teams choose
+    it for bulk new-account review.'

@@ -21,7 +21,7 @@ canonical_url: https://mlnews.fyi
 summary: Hacker News for machine learning related content
 first_seen: '2026-12-20T00:58:23Z'
 last_seen: '2026-12-20T00:58:23Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

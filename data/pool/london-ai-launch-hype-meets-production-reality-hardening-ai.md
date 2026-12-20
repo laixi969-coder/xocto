@@ -23,7 +23,7 @@ summary: 'London AI Launch Hype Meets Production Reality: Hardening AI Startup S
   Hits + Video Howl.link'
 first_seen: '2026-12-20T00:59:00Z'
 last_seen: '2026-12-20T00:59:00Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

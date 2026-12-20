@@ -23,7 +23,7 @@ summary: secnews-py. Readers asked for hands-on tools mentioned in our coverage.
   verification.
 first_seen: '2026-12-20T00:58:27Z'
 last_seen: '2026-12-20T00:58:27Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

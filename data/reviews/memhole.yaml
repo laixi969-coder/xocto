@@ -1,0 +1,42 @@
+- id: req-initial-memhole-2026-12-20
+  project_slug: memhole
+  level: initial
+  reviewed_at: '2026-12-20T00:58:27Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决编码代理跨会话丢失上下文、决策难追溯的痛点，旧做法是手动复述与翻找历史，结构上成立。
+    evidence_ids:
+    - ev-2aa0ccb9d70098f6
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星标与自述基准，缺少用户反馈或客户案例证明持续采用。
+    evidence_ids:
+    - ev-2aa0ccb9d70098f6
+  - gate: model
+    status: insufficient
+    reason: 开源本地运行，未见定价或付费路径，商业模式未披露。
+    evidence_ids:
+    - ev-2aa0ccb9d70098f6
+  - gate: truth
+    status: insufficient
+    reason: 99.1% 召回率为自述基准，缺少独立复现与真实工作流交付验证。
+    evidence_ids:
+    - ev-2aa0ccb9d70098f6
+  next_validation: 收集 memhole 仓库的 issue 与讨论，核验真实用户对跨会话交接与决策追溯的使用反馈。
+  market: ''
+  job: 开发者在多个编码代理会话之间交接任务时，需要让新会话继承此前的决策与上下文，避免重复说明或推翻已定方案。
+  job_en: Developers handing off tasks between coding-agent sessions need the new session to inherit prior
+    decisions and context, avoiding repeated explanations or reversed decisions.
+  pain: 编码代理每次新会话都会丢失上下文，开发者需手动复述背景，且决策被推翻时难以追溯原因。
+  pain_en: Coding agents lose context with each new session, forcing developers to restate background
+    manually, and reversed decisions are hard to trace.
+  current_alternative: 开发者通常手动粘贴上下文、维护笔记或依赖代理自带的会话历史。
+  current_alternative_en: Developers typically paste context manually, keep notes, or rely on the agent's
+    built-in session history.
+  usage_reason: 推断：memhole 在本地自动记录交接与决策反转并附凭据，减少开发者手动复述背景和翻找旧会话的步骤，因此跨会话协作频繁的开发者会在切换代理或重启会话时选择它。
+  usage_reason_en: 'Inference: memhole automatically records handoffs and decision reversals locally with
+    receipts, reducing manual restatement and searching old sessions, so developers with frequent cross-session
+    work would choose it when switching agents or restarting sessions.'

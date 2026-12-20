@@ -23,7 +23,7 @@ summary: 'Every free AI in one place: free LLM APIs, chat apps, coding agents, i
   JSON API.'
 first_seen: '2026-12-20T00:58:27Z'
 last_seen: '2026-12-20T00:58:27Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

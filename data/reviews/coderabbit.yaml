@@ -155,3 +155,50 @@
   usage_reason_en: Compared with reading every diff manually, it triages the diff and produces line-level
     comments, removing the 'which alert matters' step from the reviewer; inference is that engineers on
     teams with high false-positive rates and review backlogs would choose it for this reason.
+- id: req-initial-coderabbit-2026-12-20
+  project_slug: coderabbit
+  level: initial
+  reviewed_at: '2026-11-10T04:08:13Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决合并前审查 AI 生成代码安全风险的需求，痛点在于人工审查难以覆盖复杂代码库，漏检代价高。
+    evidence_ids:
+    - ev-f1801b2803ab9c4f
+    - ev-0eab97485b74d668
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料显示 OpenAI 与 CodeRabbit 的合作及交付量说法，但缺少独立用户评价或客户案例佐证采用动机。
+    evidence_ids:
+    - ev-f1801b2803ab9c4f
+    - ev-0eab97485b74d668
+    - ev-905f27768c2f3fb4
+  - gate: model
+    status: insufficient
+    reason: 未披露定价页或付费路径，买方可能是工程团队，但收入模式与按什么计价仍未知。
+    evidence_ids:
+    - ev-f1801b2803ab9c4f
+  - gate: truth
+    status: insufficient
+    reason: 安全代理的发现与修复建议需人工复核，交付确定性尚缺独立实测或客户结果材料。
+    evidence_ids:
+    - ev-f1801b2803ab9c4f
+    - ev-0eab97485b74d668
+  next_validation: 收集 CodeRabbit 官方定价页或公开客户案例，核验其安全审查的计价方式与交付结果。
+  market: ''
+  job: 开发团队在合并代码前，需要审查 AI 生成或人工提交的代码变更，排查复杂代码库中的安全风险，并决定是否放行。
+  job_en: Before merging code, development teams need to review AI-generated or human-submitted changes,
+    investigate security risks in complex codebases, and decide whether to release.
+  pain: AI 生成代码增多后，人工逐行审查难以覆盖复杂代码库的安全风险，漏检会带来上线后的安全与返工成本。
+  pain_en: As AI-generated code grows, manual line-by-line review struggles to cover security risks in
+    complex codebases, and missed issues create post-release security and rework costs.
+  current_alternative: 人工代码审查、静态分析工具，以及开发者自行用通用模型检查代码。
+  current_alternative_en: Manual code review, static analysis tools, and developers checking code themselves
+    with general-purpose models.
+  usage_reason: 推断：相较人工审查和静态分析，CodeRabbit 的安全代理直接读取代码变更与代码库上下文，先给出风险发现和修复建议，开发者只需复核结论，减少从零排查的步骤，因此受监管或大型代码库团队会在合并前选择它。
+  usage_reason_en: 'Inference: compared with manual review and static analysis, CodeRabbit''s security
+    agent reads code changes and codebase context to surface risk findings and proposed fixes first, so
+    developers only review conclusions, reducing the from-scratch investigation step; regulated or large-codebase
+    teams would therefore choose it before merge.'

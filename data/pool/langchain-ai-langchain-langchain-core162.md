@@ -35,7 +35,7 @@ summary: 'Changes since langchain-core==1.6.1
   fix(core): avoid mutation in bedrock converse standard content (#40022)'
 first_seen: '2026-09-04T21:29:42Z'
 last_seen: '2026-09-07T15:52:49Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

@@ -25,7 +25,7 @@ summary: 'How datasette.io (and the Datasette advent calendar) are built on top 
   , datasette , baked-data'
 first_seen: '2026-12-20T00:58:53Z'
 last_seen: '2026-12-20T00:58:53Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

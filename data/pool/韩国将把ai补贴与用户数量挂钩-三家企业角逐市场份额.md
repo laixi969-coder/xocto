@@ -1,11 +1,13 @@
 ---
 slug: 韩国将把ai补贴与用户数量挂钩-三家企业角逐市场份额
-name: 韩国将把AI补贴与用户数量挂钩 三家企业角逐市场份额
+name: 韩国AI补贴政策
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: 韩国政府将AI补贴与用户数量挂钩，SK电讯、KT、Kakao三家企业角逐市场份额。该政策变化意味着AI算力资源的分配将更多取决于用户规模，可能加剧头部运营商之间的竞争，并影响中小AI应用的算力获取成本。
 inspiration: ''
-summary_en: ''
+summary_en: South Korea is tying AI subsidies to user numbers, with SK Telecom, KT and Kakao competing
+  for market share. The policy shift means AI compute allocation will depend more on user scale, likely
+  intensifying competition among major operators and affecting compute costs for smaller AI applications.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -21,7 +23,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZRzc4OFZLeXpF
 summary: 韩国将把AI补贴与用户数量挂钩 三家企业角逐市场份额 大河财立方
 first_seen: '2026-12-20T00:59:00Z'
 last_seen: '2026-12-20T00:59:00Z'
-status: pending_filter
+status: market_context
 sources:
 - newssearch
 sightings:
@@ -37,7 +39,7 @@ sightings:
   kind: news
 ---
 
-# 韩国将把AI补贴与用户数量挂钩 三家企业角逐市场份额
+# 韩国AI补贴政策
 
 韩国将把AI补贴与用户数量挂钩 三家企业角逐市场份额 大河财立方
 

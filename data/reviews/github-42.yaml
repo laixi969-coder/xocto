@@ -1,0 +1,45 @@
+- id: req-initial-github-42-2026-12-20
+  project_slug: github-42
+  level: initial
+  reviewed_at: '2026-12-20T00:58:21Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决企业团队重复搭建中后台权限、多租户、审批和接口层的问题，并把 AI 助手与 MCP 接入纳入同一框架，结构上成立。
+    evidence_ids:
+    - ev-892cce345de4d051
+  - gate: consensus
+    status: insufficient
+    reason: 社区帖子没有评论，材料未提供用户反馈、客户案例或持续使用证据，无法判断开发团队是否形成稳定采用。
+    evidence_ids:
+    - ev-892cce345de4d051
+  - gate: model
+    status: insufficient
+    reason: 开源框架可能通过企业支持、定制开发或托管服务收费，但公开材料未披露定价、付费客户或收入路径；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-892cce345de4d051
+  - gate: truth
+    status: insufficient
+    reason: 材料只列出框架能力，未提供可复现部署、性能结果、安全边界或人工确认流程，无法核验承诺能否稳定交付。
+    evidence_ids:
+    - ev-892cce345de4d051
+  next_validation: 收集 XiHan 官方仓库或文档中的部署示例、issue 讨论与发布说明，核验多租户、权限、审批和 MCP 接口的实际交付结果与安全边界。
+  market: ''
+  job: 企业开发团队在搭建中后台系统时，用 XiHan 框架和组件库实现多租户、权限、审批及 AI 助手，并同时提供 HTTP、gRPC、MCP 和命令行接口。
+  job_en: Enterprise development teams use the XiHan framework and component library to build admin backends
+    with multi-tenancy, permissions, approvals and an AI assistant while exposing HTTP, gRPC, MCP and
+    CLI interfaces.
+  pain: 中后台系统通常需要重复搭建权限、多租户、审批、表单和接口层，并分别维护网页、API 与 AI 工具接入，增加开发和一致性维护负担。
+  pain_en: Admin backends often require repeatedly building permissions, multi-tenancy, approvals, forms
+    and API layers, then separately maintaining web, API and AI-tool access, adding development and consistency
+    burden.
+  current_alternative: 开发团队通常组合使用通用后台模板、UI 组件库、权限框架和自建接口层，再手工接入 AI 助手或 MCP。
+  current_alternative_en: Development teams typically combine generic admin templates, UI component libraries,
+    permission frameworks and custom API layers, then manually connect AI assistants or MCP.
+  usage_reason: 推断：XiHan 把多租户、权限、审批、组件和多种接口放在同一套框架中，可能减少团队分别搭建和对接这些基础层的步骤；需要快速交付中后台并接入 AI 工具的企业团队可能因此选择它。
+  usage_reason_en: 'Inference: XiHan puts multi-tenancy, permissions, approvals, components and multiple
+    interfaces in one framework, potentially reducing the steps needed to build and connect these layers
+    separately; enterprise teams needing fast admin-backend delivery with AI-tool access may choose it
+    for that reason.'

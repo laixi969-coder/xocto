@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiT0FVX3lxTFBuUjcwRHprX3dK
 summary: 小罗代言米乐体育app发布：本地AI部署走向“好用”，行业场景加速落地-体坛网_体坛+ 体坛加
 first_seen: '2026-09-06T17:46:44Z'
 last_seen: '2026-09-07T15:53:24Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

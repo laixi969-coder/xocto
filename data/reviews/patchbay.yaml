@@ -1,0 +1,42 @@
+- id: req-initial-patchbay-2026-12-20
+  project_slug: patchbay
+  level: initial
+  reviewed_at: '2026-12-20T00:58:23Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决并行代理运行时进度分散、卡住难发现的问题，旧做法是逐个翻终端与日志，痛点具体。
+    evidence_ids:
+    - ev-687382033a22954c
+  - gate: consensus
+    status: insufficient
+    reason: 仅有约22个赞和7条评论的公开讨论，没有用户反馈或采用案例说明开发者是否真的需要它。
+    evidence_ids:
+    - ev-687382033a22954c
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价、付费方或商业路径，买方可能是开发团队，但这是判断而非事实。
+    evidence_ids:
+    - ev-687382033a22954c
+  - gate: truth
+    status: insufficient
+    reason: 材料只有一句定位描述，未说明它如何接入代理、展示哪些状态，交付是否确定仍不清楚。
+    evidence_ids:
+    - ev-687382033a22954c
+  next_validation: 收集该开源仓库的 README 与 issue 讨论，确认它接入哪些代理、展示哪些状态，以及是否有开发者报告实际使用。
+  market: ''
+  job: 开发者在同时运行多个 AI 编码代理时，需要查看每个代理当前执行到哪一步、是否卡住，并决定是否人工介入。
+  job_en: Developers running several AI coding agents in parallel need to see which step each agent is
+    on, whether it is stuck, and whether to intervene manually.
+  pain: 并行代理的输出分散在多个终端或日志里，开发者要逐个翻看才能判断进度，卡住时难以及时发现。
+  pain_en: Output from parallel agents is scattered across terminals or logs, so developers must inspect
+    each one to judge progress and may miss a stuck agent.
+  current_alternative: 逐个查看终端输出、日志文件或代理自带的运行记录。
+  current_alternative_en: Checking terminal output, log files, or each agent's own run records one by
+    one.
+  usage_reason: 推断：它把多个代理的动作汇总成一张实时地图，省去逐个翻日志的步骤，让并行运行代理的开发者更快发现卡住或需介入的代理，因此会在代理数量增多时选择它。
+  usage_reason_en: 'Inference: it aggregates actions from multiple agents into one live map, removing
+    the step of reading logs one by one so developers running parallel agents spot stuck or intervention-needing
+    agents faster, which is why they would choose it as agent count grows.'

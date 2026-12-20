@@ -1,0 +1,42 @@
+- id: req-initial-bob-2026-12-20
+  project_slug: bob
+  level: initial
+  reviewed_at: '2026-12-20T00:58:27Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决代理无法直接操作三维场景、人工调灯光与渲染参数耗时的问题，旧流程是建模软件手工操作或自写脚本。
+    evidence_ids:
+    - ev-08162e006f1bdd29
+  - gate: consensus
+    status: insufficient
+    reason: 仓库有 1,236 星与 109 次分叉，说明开发者关注，但缺少代理实际调用与美术验收的公开反馈。
+    evidence_ids:
+    - ev-08162e006f1bdd29
+  - gate: model
+    status: insufficient
+    reason: 开源项目，付费路径未披露；可能来自团队定制或托管服务，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-08162e006f1bdd29
+  - gate: truth
+    status: insufficient
+    reason: 单文件无依赖便于交付，但代理调用后的渲染结果是否可确定复现、是否需要人工确认，公开材料未说明。
+    evidence_ids:
+    - ev-08162e006f1bdd29
+  next_validation: 收集 bob 仓库的 issue 与 discussion，查看是否有代理实际调用建模、布光与渲染的复现记录或用户反馈。
+  market: ''
+  job: 三维美术或游戏开发者在需要让 AI 代理批量生成或修改场景时，处理模型、灯光与渲染参数，产出可检查的 3D 场景或渲染图。
+  job_en: 3D artists or game developers who need an AI agent to batch-generate or modify scenes, processing
+    models, lighting and render settings to produce inspectable 3D scenes or renders.
+  pain: 代理只能输出文本或图片，无法直接操作三维场景；人工在建模软件里逐步调整灯光与渲染参数耗时且难以批量重复。
+  pain_en: Agents can only output text or images and cannot directly operate 3D scenes; manually adjusting
+    lighting and render settings in modeling software is slow and hard to repeat in batches.
+  current_alternative: 人工在 Blender 等建模软件中操作，或由开发者自行编写脚本调用渲染引擎。
+  current_alternative_en: Manual work in modeling software such as Blender, or developers writing their
+    own scripts to call a render engine.
+  usage_reason: 推断：相比人工逐步操作或自写脚本，bob 以无依赖单文件让代理直接调用建模、布光与路径追踪动作，减少环境配置与脚本编写这一步，因此需要批量出场景的团队会在代理工作流中尝试它。
+  usage_reason_en: 'Inference: compared with manual step-by-step work or custom scripts, bob''s dependency-free
+    single file lets agents directly invoke modeling, lighting and path tracing actions, removing environment
+    setup and script writing, so teams needing batch scene output would try it in agent workflows.'

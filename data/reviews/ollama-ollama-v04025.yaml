@@ -1,0 +1,42 @@
+- id: req-initial-ollama-ollama-v04025-2026-12-20
+  project_slug: ollama-ollama-v04025
+  level: initial
+  reviewed_at: '2026-12-20T00:58:27Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决本地部署时无头服务器登录卡住、新模型导入繁琐的问题，部署失败会直接阻断推理任务。
+    evidence_ids:
+    - ev-3a04e7ee9066c98f
+  - gate: consensus
+    status: insufficient
+    reason: 仅有版本发布与少量社区反应，缺少部署采用或持续使用的公开数据。
+    evidence_ids:
+    - ev-3a04e7ee9066c98f
+  - gate: model
+    status: insufficient
+    reason: 开源工具，付费路径未在材料中说明，商业模式无法判断。
+    evidence_ids:
+    - ev-3a04e7ee9066c98f
+  - gate: truth
+    status: supported
+    reason: 改动直接对应无头登录与模型导入两个可核对步骤，交付结果明确。
+    evidence_ids:
+    - ev-3a04e7ee9066c98f
+  next_validation: 收集 Ollama 官方文档或发布说明中关于无头部署与新模型导入的完整步骤，以及社区 issue 中部署成功或失败的反馈。
+  market: ''
+  job: 开发者在无头 Linux 服务器上部署本地模型时，需要完成登录与模型导入，以便在数据不出本机的环境中运行推理。
+  job_en: Developers deploying local models on headless Linux servers need to complete sign-in and model
+    import so inference runs in an environment where data stays on the machine.
+  pain: 旧版本在无头 Linux 上登录会尝试打开浏览器，服务器环境没有浏览器，导致部署卡住；新模型也需要额外导入步骤。
+  pain_en: Older versions tried to open a browser for sign-in on headless Linux, where no browser exists,
+    stalling deployment; new models also required extra import steps.
+  current_alternative: 用户此前需手动绕过浏览器登录、自行转换或导入模型权重，或改用其他本地推理框架。
+  current_alternative_en: Users previously had to work around browser sign-in manually, convert or import
+    model weights themselves, or switch to another local inference framework.
+  usage_reason: 本次版本让无头 Linux 登录不再依赖浏览器，并直接支持新模型导入，减少了部署时的手工绕过步骤；推断需要私有化部署的团队会因此选择它。
+  usage_reason_en: This release removes the browser dependency for headless Linux sign-in and directly
+    supports new model import, cutting manual workarounds during deployment; teams needing private deployment
+    would likely choose it, as an inference.

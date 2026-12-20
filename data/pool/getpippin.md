@@ -21,7 +21,7 @@ canonical_url: https://getpippin.dev
 summary: Linux Client for macOS High-Performance Screen Sharing, built in Rust
 first_seen: '2026-12-20T00:58:23Z'
 last_seen: '2026-12-20T00:58:23Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

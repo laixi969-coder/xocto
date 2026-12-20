@@ -21,7 +21,7 @@ canonical_url: https://twitter.com/Sam_McCandlish/status/2134118897267728668
 summary: Anthropic Expands Blocks on LLM Research
 first_seen: '2026-12-20T00:58:23Z'
 last_seen: '2026-12-20T00:58:23Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

@@ -24,7 +24,7 @@ summary: shopify-docs-portal. Quick-start docs, plus live widgets to see what th
   for identity verification.
 first_seen: '2026-12-20T00:58:27Z'
 last_seen: '2026-12-20T00:58:27Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

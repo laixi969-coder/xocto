@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMicEFVX3lxTE1HLUJ6QmFXNnJM
 summary: 中国台湾AI融资热潮创历史纪录，2027年面临多重风险 提供者 Investing.com 英为财情 Investing.com
 first_seen: '2026-12-20T00:59:00Z'
 last_seen: '2026-12-20T00:59:00Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

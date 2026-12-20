@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMijAFBVV95cUxNUlZQUF91NXBQ
 summary: 以“原生安全”贯穿AI落地，安全部署融入系统生态助力政企更有序调用 Sohu
 first_seen: '2026-11-17T04:29:47Z'
 last_seen: '2026-12-20T00:59:00Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

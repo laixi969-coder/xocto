@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiU0FVX3lxTE5fZDRRWGxyRC0z
 summary: WPS AI深度解析：破解PPT排版难题 全场景智能办公AI落地实践指南 36 Kr
 first_seen: '2026-09-06T18:32:00Z'
 last_seen: '2026-09-07T15:53:24Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

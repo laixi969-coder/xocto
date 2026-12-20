@@ -23,7 +23,7 @@ summary: 'GPT-6 Astra: A Major Leap in AI Agents — and a Credible Step Toward 
   | Sep, 2026 Medium'
 first_seen: '2026-09-05T23:42:42Z'
 last_seen: '2026-09-07T15:53:24Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

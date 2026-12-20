@@ -1,0 +1,41 @@
+- id: req-initial-workidai-2026-12-20
+  project_slug: workidai
+  level: initial
+  reviewed_at: '2026-09-10T05:13:24Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 仅有一句定位语，未说明验证什么材料、解决哪一步痛点，需求结构无法还原。
+    evidence_ids:
+    - ev-f944870a15e869f5
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：价值关未成立，且无采用或用户反馈证据。
+    evidence_ids:
+    - ev-f944870a15e869f5
+  - gate: model
+    status: insufficient
+    reason: 未进入：价值关未成立，且未披露定价或买方。
+    evidence_ids:
+    - ev-f944870a15e869f5
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值关未成立，且未披露验证方式与交付结果。
+    evidence_ids:
+    - ev-f944870a15e869f5
+  next_validation: 收集 WorkID.ai 官网或产品页中关于验证材料、验证方式与定价的公开说明。
+  market: ''
+  job: 招聘方在筛选候选人时核验其身份与资历真实性，以减少虚假简历带来的误招。
+  job_en: Recruiters verify candidate identity and credential authenticity during screening to reduce
+    mis-hires caused by fake resumes.
+  pain: 材料仅称以信任为基础招聘，未说明虚假简历或身份造假的具体痛点与发生频率。
+  pain_en: The material only claims trust-based hiring and does not describe the specific pain or frequency
+    of fake resumes or identity fraud.
+  current_alternative: 材料未说明现有替代方式，如背景调查服务、学历核验或人工面试。
+  current_alternative_en: The material does not describe current alternatives such as background-check
+    services, credential verification, or manual interviews.
+  usage_reason: 材料未说明产品通过什么具体动作减少哪一步负担，无法判断招聘方为何会选择它而非现有背调方式。
+  usage_reason_en: The material does not explain what concrete action reduces which step's burden, so
+    it is unclear why recruiters would choose it over existing background checks.

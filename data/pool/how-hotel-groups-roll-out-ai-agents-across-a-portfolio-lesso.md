@@ -23,7 +23,7 @@ summary: 'How Hotel Groups Roll Out AI Agents Across a Portfolio: Lessons From D
   50+ Property Chain Hospitality Net'
 first_seen: '2026-12-20T00:59:00Z'
 last_seen: '2026-12-20T00:59:00Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

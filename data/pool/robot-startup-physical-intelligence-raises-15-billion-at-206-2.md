@@ -1,11 +1,12 @@
 ---
 slug: robot-startup-physical-intelligence-raises-15-billion-at-206-2
-name: Robot Startup Physical Intelligence Raises $1.5 Billion At $20.6 Billion Valuation
+name: Physical Intelligence
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: Physical Intelligence 是一家机器人公司，本次报道仅披露其完成15亿美元融资、估值206亿美元，未说明具体产品、工作流或交付结果。
 inspiration: ''
-summary_en: ''
+summary_en: Physical Intelligence is a robotics company; this report only discloses a $1.5 billion raise
+  at a $20.6 billion valuation, without describing a specific product, workflow or delivery result.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -22,7 +23,7 @@ summary: Robot Startup Physical Intelligence Raises $1.5 Billion At $20.6 Billio
   East
 first_seen: '2026-12-20T00:59:00Z'
 last_seen: '2026-12-20T00:59:00Z'
-status: pending_filter
+status: market_context
 sources:
 - newssearch
 sightings:
@@ -33,7 +34,7 @@ sightings:
   kind: news
 ---
 
-# Robot Startup Physical Intelligence Raises $1.5 Billion At $20.6 Billion Valuation
+# Physical Intelligence
 
 Robot Startup Physical Intelligence Raises $1.5 Billion At $20.6 Billion Valuation Forbes Middle East
 

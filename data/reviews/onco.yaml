@@ -373,3 +373,49 @@
   usage_reason_en: 'Inference: if entries really are individually cited and lead with mechanism and solution,
     researchers could skip cross-database searching and terminology translation; but the candidate material
     provides no user feedback or usage data, so real adoption cannot be confirmed.'
+- id: req-initial-onco-2026-12-20
+  project_slug: onco
+  level: initial
+  reviewed_at: '2026-10-01T01:19:01Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决肿瘤学资料分散、机制难懂、出处难核的问题，按条目组织并附引用，对家属和研究助理有明确查阅价值。
+    evidence_ids:
+    - ev-c7709a1730828c22
+    - ev-b76f181c72a4ce3f
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有产品自述，未见用户评价、客户案例或使用数据，无法判断是否形成持续查阅习惯。
+    evidence_ids:
+    - ev-b76f181c72a4ce3f
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、付费方或收入路径；可能面向个人免费查阅或机构接口采购，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-c7709a1730828c22
+  - gate: truth
+    status: insufficient
+    reason: 条目是否由人工审核、引用是否准确、医疗信息边界如何界定均未说明，需核验交付确定性。
+    evidence_ids:
+    - ev-df1664f1f2003fd8
+  next_validation: 收集 OnCo 官网的条目样例与引用来源说明，核对单条癌症页面的出处是否可追溯、是否标注审核与医疗免责边界。
+  market: ''
+  job: 肿瘤科医生、患者家属或研究助理在查某种癌症的疗法与机制时，需要把分散在试验、靶点和机构资料里的信息整理成带出处的通俗说明。
+  job_en: Oncologists, patients' families or research assistants looking up a cancer's treatments and
+    mechanisms need scattered trial, target and institution information turned into a plain-English explanation
+    with sources.
+  pain: 肿瘤学资料分散在论文、试验注册库和机构页面，非专业读者难以读懂机制，专业读者也要逐条核对出处，整理成本高。
+  pain_en: Oncology material is scattered across papers, trial registries and institution pages; lay readers
+    struggle with mechanisms and professionals must check sources one by one, making compilation costly.
+  current_alternative: 用通用搜索引擎或聊天助手检索，再人工打开论文与试验页面核对；或依赖专业数据库，但界面与术语门槛较高。
+  current_alternative_en: Searching with general search engines or chat assistants and then manually opening
+    papers and trial pages to verify; or relying on specialist databases whose interfaces and terminology
+    are hard to use.
+  usage_reason: 推断：相较通用搜索后逐页核对，OnCo 把癌症、疗法、靶点与试验按条目关联并附引用，用户可直接从机制说明跳到出处，减少整理与核对步骤，因此需要可追溯说明的家属和研究助理会优先尝试。
+  usage_reason_en: 'Inference: compared with searching and checking pages one by one, OnCo links cancers,
+    treatments, targets and trials into cited entries, letting users jump from mechanism explanations
+    to sources and cutting compilation and verification steps, so families and research assistants needing
+    traceable explanations would try it first.'

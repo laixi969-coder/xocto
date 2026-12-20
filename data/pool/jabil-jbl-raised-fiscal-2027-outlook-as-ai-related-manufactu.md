@@ -23,7 +23,7 @@ summary: 'JABIL (JBL): Raised Fiscal 2027 Outlook As Ai-Related Manufacturing De
   Investors Are Watching Next kalkine.ca'
 first_seen: '2026-12-20T00:59:00Z'
 last_seen: '2026-12-20T00:59:00Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

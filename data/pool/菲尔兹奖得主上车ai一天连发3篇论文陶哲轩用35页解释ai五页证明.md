@@ -21,7 +21,7 @@ canonical_url: https://qbitai.com/2026/12/517995.html
 summary: 未来数学论文的价值更多体现在叙事上
 first_seen: '2026-12-20T00:58:53Z'
 last_seen: '2026-12-20T00:58:53Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

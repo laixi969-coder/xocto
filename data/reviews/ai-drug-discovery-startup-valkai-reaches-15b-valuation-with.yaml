@@ -1,0 +1,42 @@
+- id: req-initial-ai-drug-discovery-startup-valkai-reaches-15b-valuation-with-2026-12-20
+  project_slug: ai-drug-discovery-startup-valkai-reaches-15b-valuation-with
+  level: initial
+  reviewed_at: '2026-12-20T00:59:00Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它面向药物早期筛选，痛点明确：实验周期长、成本高，错误推进代价大。
+    evidence_ids:
+    - ev-ef2b30495d81bb01
+  - gate: consensus
+    status: insufficient
+    reason: 仅有融资与估值报道，缺少客户采用或合作药企的公开证据。
+    evidence_ids:
+    - ev-ef2b30495d81bb01
+  - gate: model
+    status: insufficient
+    reason: 未披露收入模式，可能来自药企合作、里程碑付款或授权，付费路径尚不明确。
+    evidence_ids:
+    - ev-ef2b30495d81bb01
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明模型预测的验证方式与实验命中率，交付确定性无法核对。
+    evidence_ids:
+    - ev-ef2b30495d81bb01
+  next_validation: 收集 Valkai 官方合作或客户案例，确认其筛选结果是否经过实验验证。
+  market: ''
+  job: 药物研发团队在早期发现阶段需要从大量候选分子或靶点中筛选值得推进的项目，并决定下一步实验。
+  job_en: Drug discovery teams in early-stage research need to screen large sets of candidate molecules
+    or targets and decide which projects to advance to experiments.
+  pain: 早期筛选依赖大量实验和专家判断，周期长、成本高，错误推进代价大。
+  pain_en: Early screening relies on extensive experiments and expert judgment, with long cycles, high
+    costs and costly wrong advances.
+  current_alternative: 团队目前多靠高通量实验、计算化学工具和专家评审组合完成筛选。
+  current_alternative_en: Teams currently combine high-throughput experiments, computational chemistry
+    tools and expert review for screening.
+  usage_reason: 推断：若 Valkai 能用模型先缩小候选范围，团队可减少无效实验，把资源集中到更可能成功的项目上，因此研发负责人会在早期立项时选择它。
+  usage_reason_en: 'Inference: if Valkai can narrow candidates with models first, teams can cut wasted
+    experiments and focus resources on more promising projects, so research leads would choose it at early
+    project initiation.'

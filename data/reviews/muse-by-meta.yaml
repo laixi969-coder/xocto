@@ -815,3 +815,47 @@
     messages, calendar and notes and organize files, it removes the step of opening and moving each item,
     so users handling scattered personal tasks frequently would choose it for organizing and scheduling;
     actual integration scope and delivery quality are not yet public.'
+- id: req-initial-muse-by-meta-2026-12-20
+  project_slug: muse-by-meta
+  level: initial
+  reviewed_at: '2026-12-20T00:59:00Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决双手被占用时无法方便操作手机、以及内部资料分散需人工汇总的痛点，旧替代是手机助手与人工翻找文档。
+    evidence_ids:
+    - ev-b4246216103a79f6
+    - ev-05538dc85cd30374
+  - gate: consensus
+    status: insufficient
+    reason: 目前只有测试版发布报道，缺少用户反馈、采用规模或留存证据，尚不能判断场景是否被广泛接受。
+    evidence_ids:
+    - ev-b4246216103a79f6
+  - gate: model
+    status: insufficient
+    reason: 候选资料未披露定价、付费方或企业版收费方式，企业版仅称计划于2027年上半年推出，属判断而非已验证事实。
+    evidence_ids:
+    - ev-3d58e42641b7c855
+  - gate: truth
+    status: insufficient
+    reason: 报道称测试版仍有局限，语音识别与任务执行的确定性交付尚未核验，人工确认边界不明。
+    evidence_ids:
+    - ev-b4246216103a79f6
+  next_validation: 收集 Meta 官方关于 Muse 智能眼镜测试版的功能说明与限制清单，以及企业版是否公布接入内部知识库的部署文档。
+  market: ''
+  job: 佩戴智能眼镜的用户在双手不便操作手机时，用语音让助手查询信息、记录事项或完成简单任务；企业员工则把散落资料交给助手汇总与起草。
+  job_en: A smart-glasses wearer with hands occupied uses voice to look up information, note items or
+    complete simple tasks; enterprise staff hand scattered materials to an assistant for summarization
+    and drafting.
+  pain: 双手被占用时掏手机、解锁、打字会打断正在做的事；企业内部资料分散，人工检索与汇总耗时。
+  pain_en: When hands are occupied, pulling out a phone, unlocking and typing interrupts the task at hand;
+    internal materials are scattered and manual search and summarization take time.
+  current_alternative: 手机上的通用语音助手或聊天应用；企业内部则靠人工翻找文档、复制粘贴到聊天工具里整理。
+  current_alternative_en: General voice assistants or chat apps on a phone; inside firms, people manually
+    search documents and copy-paste into chat tools to organize them.
+  usage_reason: 推断：相较掏出手机再操作，眼镜端语音入口省去解锁与打字步骤，适合现场作业等双手被占用的时刻；企业场景则需核验其是否真能接入内部资料并给出可用草稿。
+  usage_reason_en: 'Inference: compared with pulling out and operating a phone, the on-glasses voice entry
+    skips unlocking and typing, fitting hands-busy moments such as field work; the enterprise case still
+    needs checking on whether it can actually reach internal materials and produce usable drafts.'

@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiZkFVX3lxTFByMHBDSFJ0bzhB
 summary: Skydive“时薪”高达1200美元，比美国平均薪酬高30倍！AI智能体商业化撞上成本高墙，算力缺口恐进一步扩大 每日经济新闻
 first_seen: '2026-12-20T00:59:00Z'
 last_seen: '2026-12-20T00:59:00Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

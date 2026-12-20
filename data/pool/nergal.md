@@ -21,7 +21,7 @@ canonical_url: https://nergal.se
 summary: Voxel Car Game (WebGL)
 first_seen: '2026-12-20T00:58:23Z'
 last_seen: '2026-12-20T00:58:23Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

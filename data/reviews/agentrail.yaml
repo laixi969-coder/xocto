@@ -1,0 +1,42 @@
+- id: req-initial-agentrail-2026-12-20
+  project_slug: agentrail
+  level: initial
+  reviewed_at: '2026-12-20T00:58:23Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 Agent 上线后排障与质量评估的需求，痛点在于日志分散、评测靠手工，属于工作流推理。
+    evidence_ids:
+    - ev-689b47ab7f743a9e
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品发现页的定位描述，未见用户评价、客户案例或采用数据。
+    evidence_ids:
+    - ev-689b47ab7f743a9e
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与买方，可能按调用量或席位向开发团队收费，这是判断而非事实。
+    evidence_ids:
+    - ev-689b47ab7f743a9e
+  - gate: truth
+    status: insufficient
+    reason: 评测与网关能否确定性交付、是否贴近排障第一性目标，公开材料未说明。
+    evidence_ids:
+    - ev-689b47ab7f743a9e
+  next_validation: 收集 Agentrail 官方定价页或文档，确认其评测与网关的计费方式及交付内容。
+  market: ''
+  job: 开发团队在把 AI Agent 接入生产环境后，需要查看调用记录、排查失败并评估输出质量时，处理 Agent 运行日志与评测样本，完成问题定位与质量把关。
+  job_en: Development teams running AI agents in production review agent logs and evaluation samples to
+    trace failures and assess output quality.
+  pain: Agent 多步调用出错时，团队只能翻散落的日志和手工拼评测集，定位一次失败往往要反复复现，质量好坏缺少可核对的依据。
+  pain_en: When multi-step agent calls fail, teams dig through scattered logs and hand-assemble eval sets,
+    repeatedly reproducing failures with little verifiable basis for quality.
+  current_alternative: 自建日志与追踪脚本、通用可观测平台，或人工抽查对话记录。
+  current_alternative_en: Self-built logging and tracing scripts, general observability platforms, or
+    manual spot checks of conversation records.
+  usage_reason: 推断：相较自建脚本，Agentrail 把调用记录、评测与网关放在同一处，团队在排查失败时可直接对照评测结果，减少手工拼日志与复现的步骤，因此已上线 Agent 的团队会在排障与质量把关时选择它。
+  usage_reason_en: 'Inference: compared with self-built scripts, Agentrail puts call records, evals and
+    a gateway in one place, so teams can compare failures against eval results and skip manual log assembly
+    and reproduction, which is why teams with live agents would choose it for debugging and quality checks.'

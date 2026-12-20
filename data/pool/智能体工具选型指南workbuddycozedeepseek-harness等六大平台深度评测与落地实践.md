@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE1FaUZRNjl6RWhK
 summary: 智能体工具选型指南：WorkBuddy、Coze、DeepSeek Harness等六大平台深度评测与落地实践 CSDN
 first_seen: '2026-12-20T00:59:00Z'
 last_seen: '2026-12-20T00:59:00Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

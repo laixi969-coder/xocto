@@ -1,11 +1,12 @@
 ---
 slug: muse-glimmer-15-now-available-on-ai-gateway
-name: Muse Glimmer 1.5 now available on AI Gateway
+name: Muse Glimmer 1.5
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: Vercel 的 AI Gateway 新增 Muse Glimmer 1.5 模型入口，开发者可在该网关下调用；具体计费与接入方式本次材料未提供。
 inspiration: ''
-summary_en: ''
+summary_en: Vercel's AI Gateway added a Muse Glimmer 1.5 model entry that developers can call; the material
+  does not provide billing or integration details.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -21,7 +22,7 @@ canonical_url: https://vercel.com/changelog/muse-glimmer-1-5-now-available-on-ai
 summary: ''
 first_seen: '2026-12-20T00:58:53Z'
 last_seen: '2026-12-20T00:58:53Z'
-status: pending_filter
+status: market_context
 sources:
 - officialfeeds
 sightings:
@@ -32,7 +33,7 @@ sightings:
   kind: news
 ---
 
-# Muse Glimmer 1.5 now available on AI Gateway
+# Muse Glimmer 1.5
 
 _（源没给简介）_
 

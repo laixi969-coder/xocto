@@ -1,6 +1,6 @@
 ---
 slug: munich-based-defencetech-startup-ats-to-be-acquired-by-austr
-name: Munich-based DefenceTech startup ATS to be acquired by Australia's EOS in €50 million deal
+name: ATS
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMixAFBVV95cUxOb21teTZvVHY5
 summary: Munich-based DefenceTech startup ATS to be acquired by Australia's EOS in €50 million deal EU-Startups
 first_seen: '2026-12-20T00:59:00Z'
 last_seen: '2026-12-20T00:59:00Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# Munich-based DefenceTech startup ATS to be acquired by Australia's EOS in €50 million deal
+# ATS
 
 Munich-based DefenceTech startup ATS to be acquired by Australia's EOS in €50 million deal EU-Startups
 

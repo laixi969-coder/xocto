@@ -3,28 +3,28 @@ slug: muse-by-meta
 name: Muse
 builder: Meta
 category: 通用助手
-summary_zh: Meta的Muse是一款个人AI助手，官方定位为替用户把事情做完的代理。企业版计划2027年上半年推出，届时企业员工可能把内部文档与知识检索任务交给它汇总、起草；具体接入哪些系统、交付什么结果、如何计费，公开材料尚未说明，流程与交付仍待核验。
-inspiration: 趋势：大厂正把消费级助手推向企业采购，通用助手的竞争会转向内部系统接入与合规交付。切入：不与Meta正面拼通用助手，而是从某个垂直行业的旧流程进入，例如律所或财税团队把合同、票据交给助手产出可核对的结果，按产出或部署收费。
-summary_en: Muse is Meta's personal AI assistant, positioned as an agent that gets things done for the
-  user. An enterprise version is planned for the first half of 2027, when enterprise staff may hand internal
-  documents and knowledge-retrieval tasks to it for summarization and drafting; which systems it connects
-  to, what it delivers and how it is priced are not yet disclosed, so the workflow and delivery remain
-  to be verified.
-inspiration_en: 'Trend: a major platform is pushing a consumer assistant into enterprise procurement,
-  so competition among general assistants will shift to internal-system integration and compliant delivery.
-  Entry: rather than compete head-on with Meta on general assistants, enter through an old workflow in
-  one vertical, such as a law firm or tax team handing contracts and invoices to an assistant for checkable
-  outputs, priced per output or per deployment.'
+summary_zh: Meta 在智能眼镜上推出 Muse 助手测试版：佩戴者在双手不便时用语音让助手查询、记录或执行简单任务，最终拿到语音或眼镜端的结果。候选资料还提到面向企业员工的知识检索与文档汇总起草场景，但具体输入、动作与交付仍待核验。
+inspiration: 趋势是助手从手机屏幕迁到可穿戴设备，交互入口变成语音与第一视角。切入可看现场作业、巡检、零售导购等双手被占用的岗位，按设备或坐席收费；通用个人助手正面竞争已很拥挤，不宜从大众入口打。
+summary_en: 'Meta launched a beta of its Muse assistant on smart glasses: a wearer with hands occupied
+  uses voice to look up, note or perform simple tasks and gets a voice or on-glasses result. Candidate
+  material also mentions enterprise knowledge search and document drafting, but the specific inputs, actions
+  and deliverables remain unverified.'
+inspiration_en: The trend is assistants moving from phone screens to wearables, with voice and first-person
+  view as the entry point. A viable wedge is hands-busy roles such as field work, inspection and retail
+  floor staff, priced per device or seat; competing head-on as a general personal assistant is crowded,
+  so avoid the mass-market entry.
 priority_review: true
 project_type: new_application
 industries: []
 industries_en: []
 jobs:
-- 企业员工在内部知识检索与文档处理场景中，把散落的资料交给助手完成汇总与起草
-- 企业员工在内部知识检索与文档处理场景中，把散落的资料交给助手完成汇总与起草
+- 佩戴智能眼镜的用户在双手不便操作手机时，通过语音让助手查询信息、记录事项或完成简单任务
+- 企业员工在内部知识检索与文档处理场景中，把散落资料交给助手完成汇总与起草（候选资料提及，具体流程待核验）
 jobs_en:
-- Enterprise staff hand scattered internal documents to the assistant for summarization and drafting
-- Enterprise staff hand scattered internal documents to the assistant for summarization and drafting
+- A smart-glasses wearer with hands occupied asks the assistant by voice to look up information, note
+  items or complete simple tasks
+- Enterprise staff hand scattered materials to the assistant for summarization and drafting in internal
+  knowledge search and document work (mentioned in candidate material; specific workflow unverified)
 regions: []
 regions_en: []
 open_source: false
@@ -33,7 +33,7 @@ canonical_url: https://muse.ai
 summary: Your personal AI agent that gets things done
 first_seen: '2026-09-10T05:13:24Z'
 last_seen: '2026-12-20T00:59:00Z'
-status: pending_filter
+status: queued
 sources:
 - producthunt
 - marketfeeds

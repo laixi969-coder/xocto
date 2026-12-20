@@ -31,7 +31,7 @@ summary: 'Today, Verge senior AI reporter Hayden Field is back for our end-of-ye
   a lot of ground to cover, especially at CES, and I’m excited to sit'
 first_seen: '2026-12-20T00:58:53Z'
 last_seen: '2026-12-20T00:58:53Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

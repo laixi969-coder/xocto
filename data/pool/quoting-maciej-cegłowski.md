@@ -27,7 +27,7 @@ summary: 'There was a sharp divide between participants who used AI coding assis
   , coding-agents , generative-ai , ai , llms'
 first_seen: '2026-12-20T00:58:53Z'
 last_seen: '2026-12-20T00:58:53Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

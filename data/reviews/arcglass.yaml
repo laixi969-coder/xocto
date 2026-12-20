@@ -1,0 +1,42 @@
+- id: req-initial-arcglass-2026-12-20
+  project_slug: arcglass
+  level: initial
+  reviewed_at: '2026-12-20T00:58:23Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决卖家在改版前判断买家视角页面问题的需求，痛点真实；但交付是否可执行尚未核验。
+    evidence_ids:
+    - ev-f2539cb034868f2a
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 5 分、1 条评论的社区讨论，没有用户反馈或客户案例支持采用。
+    evidence_ids:
+    - ev-f2539cb034868f2a
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与买方，判断可能按次或按页向独立站卖家收费，属推断而非事实。
+    evidence_ids:
+    - ev-f2539cb034868f2a
+  - gate: truth
+    status: insufficient
+    reason: 无法确认评审是否给出可核对的具体修改建议，也无人工确认边界说明。
+    evidence_ids:
+    - ev-f2539cb034868f2a
+  next_validation: 收集 arcglass 官方评审页的样例输出或定价页，确认交付是否包含逐条可执行修改建议。
+  market: ''
+  job: 独立站卖家在改版或投放前，把现有网站交给 arcglass，从买家视角检查页面并得到修改清单。
+  job_en: Independent-site sellers submit their existing website to arcglass before a redesign or ad campaign
+    to get a buyer-perspective review and a list of changes.
+  pain: 卖家难以判断陌生买家打开页面时卡在哪一步，人工可用性测试成本高、周期长，往往只能凭经验改版。
+  pain_en: Sellers struggle to see where unfamiliar buyers get stuck on a page; manual usability testing
+    is costly and slow, so redesigns often rely on guesswork.
+  current_alternative: 请朋友或同事试用、看热力图与录屏工具、或凭经验改版。
+  current_alternative_en: Asking friends or colleagues to try the site, using heatmap and session-recording
+    tools, or redesigning based on experience.
+  usage_reason: 推断：相较人工试用和热力图，arcglass 直接以买家视角输出页面问题，省去组织测试和逐条看录屏的步骤，适合改版前快速自查的卖家；实际交付质量尚未核验。
+  usage_reason_en: 'Inference: compared with manual trials and heatmaps, arcglass outputs page issues
+    directly from a buyer''s perspective, skipping test coordination and session-by-session review for
+    sellers doing a quick pre-redesign check; actual deliverable quality is unverified.'

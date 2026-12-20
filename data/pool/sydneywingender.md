@@ -21,7 +21,7 @@ canonical_url: https://sydneywingender.com/posts/ais-shouldn-t-be-landlords
 summary: AIs Shouldn't Be Landlords
 first_seen: '2026-12-20T00:58:23Z'
 last_seen: '2026-12-20T00:58:23Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

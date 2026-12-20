@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiWEFVX3lxTE11R1FhS1NEczRj
 summary: 从AI产品到AI场景，海尔冷柜拓宽储鲜场景边界- 科技快讯 智电网
 first_seen: '2026-12-20T00:59:00Z'
 last_seen: '2026-12-20T00:59:00Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -1,0 +1,42 @@
+- id: req-initial-web2cli-2026-12-20
+  project_slug: web2cli
+  level: initial
+  reviewed_at: '2026-12-20T00:58:27Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决反复操作无接口网站时人工点击慢、AI 代理实时操作费 token 的问题，录制一次即可复用。
+    evidence_ids:
+    - ev-a029c725db0387c4
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星标，缺少实际使用反馈或团队采用案例，无法确认该工作流已被广泛接受。
+    evidence_ids:
+    - ev-a029c725db0387c4
+  - gate: model
+    status: insufficient
+    reason: 材料未说明开源许可、商业版本或收费方式，买方与付费路径尚不明确。
+    evidence_ids:
+    - ev-a029c725db0387c4
+  - gate: truth
+    status: insufficient
+    reason: 未披露录制覆盖的网站类型、页面改版后的失效处理与稳定性，交付确定性尚不明确。
+    evidence_ids:
+    - ev-a029c725db0387c4
+  next_validation: 收集该仓库 README 或 issue 中关于录制覆盖范围、页面改版后失效处理与稳定性的公开说明。
+  market: ''
+  job: 运营或开发人员在需要反复从某个没有开放接口的网站取数或提交表单时，录制一次操作并生成可重复调用的本地命令。
+  job_en: Operations staff or developers who repeatedly pull data or submit forms on a website without
+    an open API record the action once and generate a reusable local command.
+  pain: 没有接口的网站只能靠人工重复点击，或让 AI 代理每次实时操作浏览器，既慢又持续消耗 token，且结果不稳定。
+  pain_en: Websites without APIs require repeated manual clicking or live browser operation by an AI agent
+    each time, which is slow, burns tokens continuously, and is unstable.
+  current_alternative: 人工重复操作网页、编写并维护爬虫脚本，或让 AI 代理实时驱动浏览器。
+  current_alternative_en: Manual repeated web operations, writing and maintaining scraper scripts, or
+    letting an AI agent drive the browser live.
+  usage_reason: 推断：录制一次后编译为本地命令，后续调用不再经过模型实时操作网页，省去每次重复点击和 token 消耗，因此需要高频取数的运营与自动化团队会选择它。
+  usage_reason_en: 'Inference: recording once and compiling to a local command means later calls skip
+    live model-driven browser operation, saving repeated clicking and token spend, so operations and automation
+    teams with frequent data pulls choose it.'

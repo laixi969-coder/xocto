@@ -23,7 +23,7 @@ summary: 'AI porn generator & NSFW AI generator list 2026, ranked by category at
   and hosted platforms (Candy AI, OurDream AI, Joi AI). Adults 18+.'
 first_seen: '2026-12-20T00:58:27Z'
 last_seen: '2026-12-20T00:58:27Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

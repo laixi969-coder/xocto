@@ -21,7 +21,7 @@ canonical_url: https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm
 summary: Notes from atop the A.I. summit
 first_seen: '2026-12-20T00:58:23Z'
 last_seen: '2026-12-20T00:58:23Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

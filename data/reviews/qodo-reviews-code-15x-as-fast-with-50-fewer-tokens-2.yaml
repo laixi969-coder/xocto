@@ -1,0 +1,42 @@
+- id: req-initial-qodo-reviews-code-15x-as-fast-with-50-fewer-tokens-2-2026-12-20
+  project_slug: qodo-reviews-code-15x-as-fast-with-50-fewer-tokens-2
+  level: initial
+  reviewed_at: '2026-12-20T00:59:00Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决合并请求进入主干前的代码审查需求，痛点是人工审查慢、模型审查按 token 计费，旧做法是同事人工审查或通用助手逐段提问。
+    evidence_ids:
+    - ev-7c3cc1821cbe44db
+  - gate: consensus
+    status: insufficient
+    reason: 材料只有速度与 token 数字，没有客户案例或用户反馈说明团队是否已把它放进审查流程。
+    evidence_ids:
+    - ev-7c3cc1821cbe44db
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与买方，按席位还是按审查量收费不明，付费路径只能推断。
+    evidence_ids:
+    - ev-7c3cc1821cbe44db
+  - gate: truth
+    status: insufficient
+    reason: 未说明测试集、对比基线与误报率，审查意见是否可直接采纳无法核对。
+    evidence_ids:
+    - ev-7c3cc1821cbe44db
+  next_validation: Qodo 官方定价页或客户案例，说明按什么计价以及审查意见的采纳情况。
+  market: ''
+  job: 开发团队在合并请求进入主干前，需要有人逐行检查代码变更并给出修改意见，Qodo 承担这一步审查。
+  job_en: Before merge requests reach the main branch, development teams need someone to inspect code
+    changes line by line and give revision feedback; Qodo takes on this review step.
+  pain: 人工审查慢且依赖资深工程师，模型审查则按 token 计费，改动大时成本与等待时间同时上升。
+  pain_en: Manual review is slow and depends on senior engineers, while model-based review is billed by
+    token, so large changes raise both cost and waiting time.
+  current_alternative: 由同事人工审查合并请求，或使用通用代码助手逐段提问。
+  current_alternative_en: Colleagues manually reviewing merge requests, or using a general code assistant
+    to ask about code section by section.
+  usage_reason: 推断：若 50% 的 token 降幅在真实仓库上成立，团队可在同样预算下审查更多合并请求，减少为控制成本而跳过审查的情况，因此成本敏感的工程团队会优先试用。
+  usage_reason_en: 'Inference: if the 50% token reduction holds on real repositories, teams can review
+    more merge requests on the same budget and skip fewer reviews to control cost, so cost-sensitive engineering
+    teams would try it first.'

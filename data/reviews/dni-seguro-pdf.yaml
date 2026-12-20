@@ -1,0 +1,42 @@
+- id: req-initial-dni-seguro-pdf-2026-12-20
+  project_slug: dni-seguro-pdf
+  level: initial
+  reviewed_at: '2026-12-20T00:58:23Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决提交证件扫描件前加水印和遮盖敏感字段的需求，旧做法是手动编辑或上传在线网站，痛点具体。
+    evidence_ids:
+    - ev-aa3c17515eefcefe
+  - gate: consensus
+    status: insufficient
+    reason: 仅有少量社区关注且无评论，没有用户评价或采用案例，无法判断持续使用。
+    evidence_ids:
+    - ev-aa3c17515eefcefe
+  - gate: model
+    status: insufficient
+    reason: 开源单文件工具，材料未说明付费路径或商业主体，收入来源不明。
+    evidence_ids:
+    - ev-aa3c17515eefcefe
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明遮盖是否可逆、是否使用 AI 识别字段，也未说明输出格式与安全边界。
+    evidence_ids:
+    - ev-aa3c17515eefcefe
+  next_validation: 收集该仓库的 README 与 issue 讨论，确认遮盖方式、是否使用 AI 识别字段以及输出格式。
+  market: ''
+  job: 个人或机构在向房东、银行或平台提交身份证扫描件前，需要给证件加水印并遮盖号码等敏感字段。
+  job_en: Individuals or organizations submitting ID card scans to landlords, banks or platforms need
+    to watermark the card and redact sensitive fields such as the ID number.
+  pain: 直接提交未处理的证件扫描件有被冒用或信息泄露的风险，而用图片编辑软件手动遮盖既麻烦又容易漏掉字段。
+  pain_en: Submitting an unprocessed ID scan risks misuse or data leakage, while manually redacting with
+    image editors is tedious and easy to miss fields.
+  current_alternative: 用图片编辑软件手动加文字水印和色块遮盖，或把证件上传到在线处理网站。
+  current_alternative_en: Manually adding text watermarks and color blocks in image editors, or uploading
+    the ID to online processing websites.
+  usage_reason: 推断：离线单文件网页在本地完成加水印和遮盖，省去安装软件或上传到第三方网站的步骤，也避免证件离开本机，因此注重隐私的个人或机构会尝试它；材料未提供用户反馈。
+  usage_reason_en: 'Inference: an offline single-file page watermarks and redacts locally, avoiding software
+    installation or uploading to third-party sites and keeping the ID on the device, so privacy-conscious
+    individuals or organizations would try it; the material provides no user feedback.'

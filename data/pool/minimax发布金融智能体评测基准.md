@@ -1,11 +1,12 @@
 ---
 slug: minimax发布金融智能体评测基准
-name: MiniMax发布金融智能体评测基准
+name: MiniMax
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: MiniMax 发布金融智能体评测基准 FLE，用于衡量智能体在金融专业任务上的表现，属于评测基础设施。
 inspiration: ''
-summary_en: ''
+summary_en: MiniMax released FLE, a benchmark for evaluating financial agents on professional tasks; it
+  is evaluation infrastructure rather than a standalone product.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -21,7 +22,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SdDFlSWhqa2Uz
 summary: MiniMax发布金融智能体评测基准 东方财富
 first_seen: '2026-12-20T00:59:00Z'
 last_seen: '2026-12-20T00:59:00Z'
-status: pending_filter
+status: market_context
 sources:
 - newssearch
 sightings:
@@ -32,7 +33,7 @@ sightings:
   kind: news
 ---
 
-# MiniMax发布金融智能体评测基准
+# MiniMax
 
 MiniMax发布金融智能体评测基准 东方财富
 

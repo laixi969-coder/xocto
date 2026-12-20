@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiTEFVX3lxTFBkTEZGMnhXMVo5
 summary: 湖南福彩登录网站发布‘因果智能体’新版本，AI角色从信息回响向行动驱动转型- 体坛网_体坛+ 体坛加
 first_seen: '2026-09-06T19:34:01Z'
 last_seen: '2026-09-07T15:53:24Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

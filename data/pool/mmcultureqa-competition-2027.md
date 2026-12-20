@@ -21,7 +21,7 @@ canonical_url: https://huggingface.co/spaces/SakinaSaif/Competition-MMCultureQA-
 summary: ''
 first_seen: '2026-12-20T00:58:52Z'
 last_seen: '2026-12-20T00:58:52Z'
-status: pending_filter
+status: rejected
 sources:
 - huggingface
 sightings:

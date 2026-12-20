@@ -22,7 +22,7 @@ summary: AI智能体商业化撞上成本墙：Skydive“时薪”达1200美元�
   每日经济新闻
 first_seen: '2026-12-20T00:59:00Z'
 last_seen: '2026-12-20T00:59:00Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

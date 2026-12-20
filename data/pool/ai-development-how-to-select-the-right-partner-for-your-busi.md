@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMingFBVV95cUxPNU9vdVlZU2Vp
 summary: 'AI Development: How to Select the Right Partner for Your Business Nasscom'
 first_seen: '2026-09-05T07:00:00Z'
 last_seen: '2026-09-07T15:53:24Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -23,7 +23,7 @@ summary: 'A Place for Mom: Interview With Chief Product Officer Nidhin George Ab
   Senior Care Pulse 2.0'
 first_seen: '2026-12-20T00:59:00Z'
 last_seen: '2026-12-20T00:59:00Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

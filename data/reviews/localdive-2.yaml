@@ -1,0 +1,44 @@
+- id: req-initial-localdive-2-2026-12-20
+  project_slug: localdive-2
+  level: initial
+  reviewed_at: '2026-12-20T00:58:27Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决本地语音控制桌面的需求，痛点是云端助手需上传语音与屏幕内容、隐私敏感用户不愿交出材料；结构上成立。
+    evidence_ids:
+    - ev-a5b441d054d8bf4d
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标与分叉显示关注度，但缺少用户反馈或采用证据，不能证明持续使用。
+    evidence_ids:
+    - ev-a5b441d054d8bf4d
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露付费路径；可能的买方是愿为隐私桌面工具付费的个人或小团队，这是判断而非事实。
+    evidence_ids:
+    - ev-a5b441d054d8bf4d
+  - gate: truth
+    status: insufficient
+    reason: 本地模型在真实桌面任务上的准确率、误点击风险与安全边界未核验，交付确定性存疑。
+    evidence_ids:
+    - ev-a5b441d054d8bf4d
+  next_validation: 收集该仓库 README 与 issue 中关于本地模型支持范围、任务准确率与误操作处理的公开说明。
+  market: ''
+  job: macOS、Windows 或 Linux 用户在希望数据不出本机时，用语音指令让电脑完成回答、指向和点击等桌面任务。
+  job_en: macOS, Windows, or Linux users who want data to stay on-device use voice commands to have the
+    computer answer, point, and click to complete desktop tasks.
+  pain: 云端桌面助手需要上传语音与屏幕内容，隐私敏感用户不愿把工作材料交给外部服务；手动操作重复桌面任务也耗时。
+  pain_en: Cloud desktop assistants require uploading voice and screen content, and privacy-sensitive
+    users are unwilling to hand work materials to external services; manually performing repetitive desktop
+    tasks is also time-consuming.
+  current_alternative: 云端语音助手、系统自带辅助功能、宏脚本或手动键盘鼠标操作。
+  current_alternative_en: Cloud voice assistants, built-in system accessibility features, macro scripts,
+    or manual keyboard and mouse operation.
+  usage_reason: 推断：相较云端助手，它在本机用本地模型完成听、答、指、点，用户无需上传语音和屏幕内容，因此处理敏感材料的个人用户会在需要桌面操作时选择它；本地模型的实际可用性尚未核验。
+  usage_reason_en: 'Inference: compared with cloud assistants, it uses local models on-device to listen,
+    answer, point, and click, so users do not upload voice or screen content; individual users handling
+    sensitive materials would choose it for desktop operations, though the practical usability of local
+    models is unverified.'

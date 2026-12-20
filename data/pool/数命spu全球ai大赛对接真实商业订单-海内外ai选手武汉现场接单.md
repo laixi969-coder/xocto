@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMicEFVX3lxTE1Gdkp4LU9FcEhD
 summary: 数命SPU全球AI大赛对接真实商业订单 海内外AI选手武汉现场“接单” 武汉市人民政府
 first_seen: '2026-12-20T00:59:00Z'
 last_seen: '2026-12-20T00:59:00Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

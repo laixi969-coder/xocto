@@ -1,0 +1,42 @@
+- id: req-initial-青海首个医院智能体青小毅发布-2-2026-12-20
+  project_slug: 青海首个医院智能体青小毅发布-2
+  level: initial
+  reviewed_at: '2026-12-20T00:59:00Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决医院导诊问询重复、患者找不到科室的痛点，旧流程是人工导诊台与公众号菜单，结构上成立。
+    evidence_ids:
+    - ev-eb354e5a54866ac2
+  - gate: consensus
+    status: insufficient
+    reason: 仅有发布报道，未见医院实际部署、患者使用或反馈，场景是否被接受尚不清楚。
+    evidence_ids:
+    - ev-eb354e5a54866ac2
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、采购方或收费方式；医院作为买方是判断，不是已验证事实。
+    evidence_ids:
+    - ev-eb354e5a54866ac2
+  - gate: truth
+    status: insufficient
+    reason: 未说明是否接入挂号与院内系统，答复准确性、人工兜底与安全边界均无法核对。
+    evidence_ids:
+    - ev-eb354e5a54866ac2
+  next_validation: 收集该医院或发布方的官方公告与部署说明，确认“青小毅”接入的系统、实际使用科室与是否公开收费或采购信息。
+  market: ''
+  job: 医院导诊或患者咨询人员在患者到院或线上咨询时，处理挂号、科室指引等问询，完成分流与答复。
+  job_en: Hospital triage or patient-service staff handle registration and department-guidance inquiries
+    during patient visits or online consultations to route and answer them.
+  pain: 导诊问询量大且重复，人工窗口在高峰时段排队，患者常因不清楚科室而反复询问。
+  pain_en: Triage inquiries are high-volume and repetitive; manual desks queue at peak times, and patients
+    repeatedly ask because they do not know which department to visit.
+  current_alternative: 人工导诊台、电话咨询、医院公众号菜单或自助机。
+  current_alternative_en: Manual triage desks, phone lines, hospital WeChat menus, or self-service kiosks.
+  usage_reason: 推断：若智能体能直接回答科室与挂号问题，患者无需在窗口排队或翻找菜单，医院可把重复问询从人工台分流；报道未说明其是否接入挂号系统，因此选择理由仍属结构推断。
+  usage_reason_en: 'Inference: if the agent answers department and registration questions directly, patients
+    avoid queuing or digging through menus and hospitals can offload repetitive inquiries from staff;
+    the report does not say whether it connects to registration systems, so this rationale remains structural
+    inference.'

@@ -1,0 +1,46 @@
+- id: req-initial-比亚迪超级智能体迪迪虾暨腾势-n8l-纯电上市发布会定档-9-月-14-日-2026-12-20
+  project_slug: 比亚迪超级智能体迪迪虾暨腾势-n8l-纯电上市发布会定档-9-月-14-日
+  level: initial
+  reviewed_at: '2026-09-22T00:50:51Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决车主在车内用语音完成导航、车控与服务请求的需求，痛点是菜单层级多、驾驶中手动操作分心；具体可执行动作仍待核验。
+    evidence_ids:
+    - ev-317aa970e3fbd25e
+    - ev-bb3f0ef2398c57a1
+  - gate: consensus
+    status: insufficient
+    reason: 目前只有发布与OTA计划报道，没有车主使用反馈、采用规模或重复使用证据，场景强度尚不能确认。
+    evidence_ids:
+    - ev-6f889ba37e691f68
+    - ev-317aa970e3fbd25e
+  - gate: model
+    status: insufficient
+    reason: 智能体随整车销售与OTA交付，买方是购车用户，但未披露是否单独收费、订阅定价或与经销商的结算方式。
+    evidence_ids:
+    - ev-bb3f0ef2398c57a1
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明智能体可执行动作的边界、失败时的兜底与人工接管方式，交付确定性无法核对。
+    evidence_ids:
+    - ev-322e4b286c8f856b
+    - ev-317aa970e3fbd25e
+  next_validation: 收集比亚迪或腾势官方发布的迪迪虾功能说明与OTA推送公告，核对可执行动作清单、适用车型与是否单独收费。
+  market: ''
+  job: 车主在驾驶或驻车时，用语音处理导航、车控和车内服务请求，不必逐层翻找车机菜单或手机应用。
+  job_en: Car owners use voice while driving or parked to handle navigation, vehicle control and in-car
+    service requests without digging through head-unit menus or phone apps.
+  pain: 车机功能分散在多层菜单，驾驶中手动操作既慢又分心；固定语音指令覆盖不了组合任务，用户往往退回手机。
+  pain_en: Head-unit functions are buried in nested menus, so manual operation while driving is slow and
+    distracting; fixed voice commands cannot cover multi-step tasks, pushing users back to their phones.
+  current_alternative: 现有做法是固定语音指令、手机导航与车控应用，或到店由人工处理服务请求。
+  current_alternative_en: The current alternatives are fixed voice commands, phone navigation and vehicle-control
+    apps, or visiting a dealer for manual service handling.
+  usage_reason: 推断：相较固定指令，智能体可把一句自然语言请求拆成多个车机动作并连续执行，省去逐层点选菜单的步骤，因此驾驶中或驻车时想一次完成组合任务的车主会尝试它；公开材料未给出用户反馈或留存数据。
+  usage_reason_en: 'Inference: unlike fixed commands, an agent can break one natural-language request
+    into several head-unit actions and run them in sequence, removing the step of tapping through menus,
+    so owners wanting a combined task done in one go while driving or parked would try it; public materials
+    give no user feedback or retention data.'

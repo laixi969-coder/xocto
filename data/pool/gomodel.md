@@ -21,7 +21,7 @@ canonical_url: https://producthunt.com/products/gomodel
 summary: Open-source OpenRouter
 first_seen: '2026-09-06T19:52:57Z'
 last_seen: '2026-09-10T05:13:24Z'
-status: pending_filter
+status: rejected
 sources:
 - producthunt
 sightings:

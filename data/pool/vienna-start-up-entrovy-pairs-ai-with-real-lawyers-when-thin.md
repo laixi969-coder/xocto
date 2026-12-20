@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMib0FVX3lxTE5kUUVRU0d1MHZf
 summary: Vienna Start-up Entrovy Pairs A.I. With Real Lawyers When Things Get Tricky www.trendingtopics.eu
 first_seen: '2026-12-20T00:59:00Z'
 last_seen: '2026-12-20T00:59:00Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -1,0 +1,44 @@
+- id: req-initial-lingyu-2026-12-20
+  project_slug: lingyu
+  level: initial
+  reviewed_at: '2026-12-20T00:58:27Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决免手或快速控制 Windows 桌面的需求，痛点是键盘鼠标不便与通用语音助手延迟高、定位不准；结构上成立。
+    evidence_ids:
+    - ev-20f7c9156fc00dc0
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星标等关注度数据，缺少用户反馈或采用证据，不能证明持续使用。
+    evidence_ids:
+    - ev-20f7c9156fc00dc0
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露付费路径；可能的买方是愿意为无障碍或效率工具付费的个人或机构，这是判断而非事实。
+    evidence_ids:
+    - ev-20f7c9156fc00dc0
+  - gate: truth
+    status: insufficient
+    reason: 动作缓存的准确率、误操作风险与安全边界未核验，交付确定性存疑。
+    evidence_ids:
+    - ev-20f7c9156fc00dc0
+  next_validation: 收集该仓库 README 与 issue 中关于支持任务范围、动作准确率与误操作处理的公开说明。
+  market: ''
+  job: Windows 桌面用户在双手不便或需要快速操作时，用语音和屏幕视觉指令控制电脑，完成点击、输入等桌面任务。
+  job_en: Windows desktop users who cannot easily use their hands or need fast operation control the computer
+    with voice and screen-vision commands to complete clicking, typing, and other desktop tasks.
+  pain: 键盘鼠标操作对行动不便者不友好，重复桌面操作也耗时；通用语音助手延迟高且难以精确落到屏幕上的具体控件。
+  pain_en: Keyboard and mouse operation is unfriendly to people with limited mobility, and repetitive
+    desktop operations are time-consuming; general voice assistants have high latency and struggle to
+    target specific on-screen controls precisely.
+  current_alternative: Windows 自带语音识别、系统辅助功能工具、宏脚本或手动键盘鼠标操作。
+  current_alternative_en: Windows built-in speech recognition, system accessibility tools, macro scripts,
+    or manual keyboard and mouse operation.
+  usage_reason: 推断：相较通用语音助手，它在本地完成语音识别并缓存已验证的动作，减少每次指令的识别与定位延迟，因此行动不便或高频重复操作的用户会在需要精确点击屏幕控件时选择它；准确率尚未核验。
+  usage_reason_en: 'Inference: compared with general voice assistants, it performs speech recognition
+    locally and caches verified actions, reducing recognition and targeting latency per command, so users
+    with limited mobility or frequent repetitive operations would choose it when precise on-screen control
+    is needed; accuracy is unverified.'

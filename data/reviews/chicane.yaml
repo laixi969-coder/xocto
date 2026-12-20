@@ -1,0 +1,43 @@
+- id: req-initial-chicane-2026-12-20
+  project_slug: chicane
+  level: initial
+  reviewed_at: '2026-12-20T00:58:27Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决代理自主调用凭证与 API 时误写入或泄露的风险，旧流程是防火墙拦截、最小权限或人工审批。
+    evidence_ids:
+    - ev-4cdd4c20b51bd361
+  - gate: consensus
+    status: insufficient
+    reason: 仓库有 111 星与 6 次分叉，关注度有限，缺少企业部署或代理行为观察的公开案例。
+    evidence_ids:
+    - ev-4cdd4c20b51bd361
+  - gate: model
+    status: insufficient
+    reason: 开源项目，付费路径未披露；可能来自企业支持或托管服务，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-4cdd4c20b51bd361
+  - gate: truth
+    status: insufficient
+    reason: 欺骗代理能否覆盖代理绕过代理层、误判诱饵等边界，公开材料未说明，安全边界需人工确认。
+    evidence_ids:
+    - ev-4cdd4c20b51bd361
+  next_validation: 收集 chicane 仓库的 issue 与 discussion，查看是否有企业部署记录、代理拦截范围说明或安全边界讨论。
+  market: ''
+  job: 企业安全工程师在自主 AI 代理可能误触生产凭证或 API 时，处理代理发出的请求，将其引向假凭证与诱饵接口，产出可观察的代理行为记录并避免真实写入。
+  job_en: Enterprise security engineers, when autonomous AI agents may touch production credentials or
+    APIs, process agent requests by diverting them to fake credentials and decoy endpoints, producing
+    observable agent behavior records while avoiding real writes.
+  pain: 代理会自主调用凭证与 API，一旦误操作可能造成真实写入或数据泄露；传统防火墙只做拦截，难以观察代理意图。
+  pain_en: Agents autonomously call credentials and APIs, and a mistake can cause real writes or data
+    leaks; traditional firewalls only block and cannot observe agent intent.
+  current_alternative: 用防火墙、权限最小化或人工审批拦截代理请求，或直接禁止代理访问生产系统。
+  current_alternative_en: Blocking agent requests with firewalls, least-privilege permissions or manual
+    approval, or simply forbidding agents from accessing production systems.
+  usage_reason: 推断：相比直接拦截或禁止访问，chicane 把代理引向假凭证与模拟写入，让安全团队在不暴露真实系统的前提下观察代理行为，因此需要让代理访问内部 API 又担心误操作的企业会尝试它。
+  usage_reason_en: 'Inference: compared with blocking or forbidding access, chicane diverts agents into
+    fake credentials and simulated writes, letting security teams observe agent behavior without exposing
+    real systems, so enterprises that want agents to use internal APIs but fear mistakes would try it.'

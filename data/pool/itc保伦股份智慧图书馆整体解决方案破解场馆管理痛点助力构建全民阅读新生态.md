@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiXkFVX3lxTFB3N011NVVWSVRX
 summary: itc保伦股份智慧图书馆整体解决方案破解场馆管理痛点，助力构建全民阅读新生态 CSDN
 first_seen: '2026-12-20T00:59:00Z'
 last_seen: '2026-12-20T00:59:00Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

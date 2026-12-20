@@ -1,0 +1,43 @@
+- id: req-initial-was-this-made-by-ai-2026-12-20
+  project_slug: was-this-made-by-ai
+  level: initial
+  reviewed_at: '2026-12-20T00:58:27Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决审核员判断图片是否为 AI 生成或深度伪造的需求，人工肉眼核查耗时且易漏判。
+    evidence_ids:
+    - ev-ebca74f22e5b691a
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星标增长，缺少内容平台审核团队采用或用户反馈，无法确认审核场景已形成共识。
+    evidence_ids:
+    - ev-ebca74f22e5b691a
+    - ev-f401c2da273d0e04
+  - gate: model
+    status: insufficient
+    reason: 材料未说明检测组件由谁提供、如何收费，也未说明平台按次付费或采购的路径。
+    evidence_ids:
+    - ev-ebca74f22e5b691a
+  - gate: truth
+    status: insufficient
+    reason: 未披露检测准确率、误判处理与人工复核边界，无法确认审核结论能否确定性交付。
+    evidence_ids:
+    - ev-ebca74f22e5b691a
+  next_validation: 收集该仓库 README 或 FaceOnLive 官方文档中关于检测准确率、误判处理与接口计费的公开说明。
+  market: ''
+  job: 内容审核员在收到疑似伪造图片时，把图片拖入检测页，判断其是否为 AI 生成或深度伪造。
+  job_en: Content moderators drop a suspected forged image into the checker to judge whether it is AI-generated
+    or a deepfake.
+  pain: AI 生成与深度伪造图片越来越逼真，审核员肉眼难以判断，逐张人工核查耗时且容易放过伪造内容。
+  pain_en: AI-generated and deepfake images are increasingly convincing; reviewers cannot judge by eye,
+    and manual checks are slow and prone to letting forgeries through.
+  current_alternative: 人工查看图片细节、依赖用户举报，或使用通用图像取证工具。
+  current_alternative_en: Manual inspection of image details, reliance on user reports, or generic image
+    forensics tools.
+  usage_reason: 推断：审核员拖入图片即可得到 AI 生成或深度伪造的判断，省去人工比对细节和切换取证工具的步骤，因此内容平台审核团队在批量处理举报图片时会选择它。
+  usage_reason_en: 'Inference: reviewers drop in an image and get an AI-generation or deepfake judgment,
+    skipping manual detail comparison and tool switching, so content-platform moderation teams choose
+    it for bulk reported images.'

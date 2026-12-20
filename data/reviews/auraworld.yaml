@@ -1,0 +1,43 @@
+- id: req-initial-auraworld-2026-12-20
+  project_slug: auraworld
+  level: initial
+  reviewed_at: '2026-12-20T00:58:27Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图把代码原型变成可运行世界，但公开材料未说明具体输入、交付物和替代了哪一步手工工作，价值结构尚无法还原。
+    evidence_ids:
+    - ev-e033f386b7216c04
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星数和分叉数，属于关注度信号，不能证明开发者已持续采用或形成共识。
+    evidence_ids:
+    - ev-e033f386b7216c04
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、付费路径或买方；开源项目可能靠服务或托管收费，但这是判断而非事实。
+    evidence_ids:
+    - ev-e033f386b7216c04
+  - gate: truth
+    status: insufficient
+    reason: 未说明生成世界的确定性、人工确认边界和安全限制，无法判断承诺能否稳定交付。
+    evidence_ids:
+    - ev-e033f386b7216c04
+  next_validation: 收集 AuraWorld 官方文档或演示中的输入示例、生成结果与人工确认步骤，确认它实际替代了哪一步场景搭建工作。
+  market: ''
+  job: 游戏或互动内容开发者在已有代码原型、需要快速得到可运行场景时，把代码交给 AuraWorld，生成可交互世界以验证玩法或叙事。
+  job_en: Game or interactive-content developers with a code prototype hand it to AuraWorld to generate
+    an interactive world for validating gameplay or narrative.
+  pain: 从代码到可运行场景通常要手工搭建场景、配置资源并反复调试，原型验证周期长；但公开材料未说明 AuraWorld 具体减少了哪一步。
+  pain_en: Turning code into a runnable scene usually requires manual scene building, asset setup, and
+    repeated debugging, slowing prototype validation; the public material does not say which step AuraWorld
+    actually removes.
+  current_alternative: 开发者通常用游戏引擎手工搭建场景，或使用代码生成工具后再自行配置运行环境。
+  current_alternative_en: Developers typically build scenes manually in a game engine, or use code-generation
+    tools and then configure the runtime environment themselves.
+  usage_reason: 推断：若 AuraWorld 能直接从代码生成可运行世界，开发者可省去手工搭建场景和配置资源的一步，因此会在快速验证玩法原型时选择它；该因果尚未被公开案例证实。
+  usage_reason_en: 'Inference: if AuraWorld can generate a runnable world directly from code, developers
+    could skip manual scene building and asset setup, so they would choose it when rapidly validating
+    gameplay prototypes; this causal link is not yet supported by public cases.'

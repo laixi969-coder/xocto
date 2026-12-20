@@ -1,18 +1,29 @@
 ---
 slug: ai-drug-discovery-startup-valkai-reaches-15b-valuation-with
-name: AI Drug Discovery Startup Valkai Reaches $1.5B Valuation With Backing From Sequoia, Index and a16z
+name: Valkai
 builder: ''
-category: ''
-summary_zh: ''
-inspiration: ''
-summary_en: ''
-inspiration_en: ''
+category: AI + 商业
+summary_zh: 药物研发团队在早期发现阶段使用 Valkai 处理候选分子或靶点数据，以筛选值得推进的项目；其具体输入、AI 动作与交付结果在现有材料中未披露，流程仍待核验。
+inspiration: 趋势是 AI 药物发现公司获得大额估值，说明资本愿意为缩短早期筛选付费。切入可面向中小型研发团队，按筛选项目或实验验证结果收费，而非只卖软件席位。
+summary_en: Drug discovery teams use Valkai in early-stage research to process candidate molecule or target
+  data and screen projects worth advancing; the specific inputs, AI actions and deliverables are not disclosed
+  in the available material and need verification.
+inspiration_en: The trend is that AI drug discovery companies are attracting large valuations, showing
+  capital will pay to shorten early screening. An entry point is small and mid-sized research teams, charging
+  per screening project or validated experimental result rather than per software seat.
 priority_review: false
 project_type: new_application
-industries: []
-industries_en: []
-jobs: []
-jobs_en: []
+industries:
+- 生物医药
+- 药物研发
+industries_en:
+- Biopharmaceuticals
+- Drug Discovery
+jobs:
+- 药物研发团队在早期发现阶段需要从大量候选分子或靶点中筛选值得推进的项目，并决定下一步实验
+jobs_en:
+- Drug discovery teams in early-stage research need to screen large sets of candidate molecules or targets
+  and decide which projects to advance to experiments
 regions: []
 regions_en: []
 open_source: false
@@ -22,7 +33,7 @@ summary: AI Drug Discovery Startup Valkai Reaches $1.5B Valuation With Backing F
   a16z AI Insider
 first_seen: '2026-12-20T00:59:00Z'
 last_seen: '2026-12-20T00:59:00Z'
-status: pending_filter
+status: watching
 sources:
 - newssearch
 sightings:
@@ -33,7 +44,7 @@ sightings:
   kind: news
 ---
 
-# AI Drug Discovery Startup Valkai Reaches $1.5B Valuation With Backing From Sequoia, Index and a16z
+# Valkai
 
 AI Drug Discovery Startup Valkai Reaches $1.5B Valuation With Backing From Sequoia, Index and a16z AI Insider
 

@@ -1,11 +1,12 @@
 ---
 slug: replit-收购-cline扩大企业-ai-编程业务
-name: Replit 收购 Cline，扩大企业 AI 编程业务
+name: Replit
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: 2026年12月19日，Replit 宣布收购 Cline 以扩大企业 AI 编程业务，材料未给出交易金额、Cline 的用户规模或整合方式。
 inspiration: ''
-summary_en: ''
+summary_en: On December 19, 2026, Replit announced acquiring Cline to expand its enterprise AI coding
+  business; the material gives no deal value, Cline user scale, or integration plan.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -21,7 +22,7 @@ canonical_url: https://news.google.com/rss/articles/CBMihgFBVV95cUxPNHp2MlZPaXZQ
 summary: Replit 收购 Cline，扩大企业 AI 编程业务 remio
 first_seen: '2026-12-20T00:59:00Z'
 last_seen: '2026-12-20T00:59:00Z'
-status: pending_filter
+status: market_context
 sources:
 - newssearch
 sightings:
@@ -32,7 +33,7 @@ sightings:
   kind: news
 ---
 
-# Replit 收购 Cline，扩大企业 AI 编程业务
+# Replit
 
 Replit 收购 Cline，扩大企业 AI 编程业务 remio
 

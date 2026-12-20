@@ -21,7 +21,7 @@ canonical_url: https://antoinemopa.github.io/tree-2026?m=eyJ0IjoiTWVycnkgQ2hyaXN
 summary: Infinite Christmas Tree Zoom
 first_seen: '2026-12-20T00:58:23Z'
 last_seen: '2026-12-20T00:58:23Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

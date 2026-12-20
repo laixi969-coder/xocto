@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMirAFBVV95cUxPdTdwdG5GX1dR
 summary: Why healthcare services struggle to count the cost and success of AI The Business Times
 first_seen: '2026-09-04T23:00:00Z'
 last_seen: '2026-09-07T15:53:24Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

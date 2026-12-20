@@ -21,7 +21,7 @@ canonical_url: https://huggingface.co/spaces/prashant-AI-ML/Minimax-H3-Pro-Super
 summary: Amazing Fast Generation with H3
 first_seen: '2026-12-20T00:58:52Z'
 last_seen: '2026-12-20T00:58:52Z'
-status: pending_filter
+status: rejected
 sources:
 - huggingface
 sightings:

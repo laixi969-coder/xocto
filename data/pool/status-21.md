@@ -21,7 +21,7 @@ canonical_url: https://twitter.com/NeelNanda5/status/2134011578966216936
 summary: I resigned from Google today. I ran the AI interpretability team for 3 years
 first_seen: '2026-12-19T01:18:04Z'
 last_seen: '2026-12-20T00:58:23Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

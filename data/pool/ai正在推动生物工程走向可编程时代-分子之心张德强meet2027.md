@@ -21,7 +21,7 @@ canonical_url: https://qbitai.com/2026/12/517993.html
 summary: 从预测结构到设计功能，生命科学迎来关键跃迁
 first_seen: '2026-12-20T00:58:53Z'
 last_seen: '2026-12-20T00:58:53Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

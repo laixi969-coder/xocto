@@ -2,22 +2,20 @@
 slug: onco
 name: OnCo
 builder: judegomila
-category: 基础层
-summary_zh: 肿瘤学研究者或临床医生在需要快速了解某个癌种、疗法、靶点或临床试验时，打开 OnCo 的公开知识图谱，按癌种、疗法、靶点、试验、机构等实体逐页查询；它提供网页、JSON API、MCP
-  server 与 CLI，输出以通俗英文优先、先讲解决方案与机制的结构化条目。具体引用来源与人工复核流程仍待核验。
-inspiration: 趋势：把某个专业领域的公开文献与试验信息整理成可被 AI 调用的结构化知识图谱，正在成为垂直领域的基础供给。切入：可从肿瘤学这类信息更新快、术语门槛高的领域进入，面向药企医学事务、临床研究协调或患者教育团队，按查询或按数据授权收费；但引用可追溯性与医学准确性是必须先解决的一环。
-summary_en: When an oncology researcher or clinician needs to quickly understand a cancer type, treatment,
-  target or trial, they open OnCo's public knowledge graph and look up one page per cancer, treatment,
-  target, trial, institution or person; it ships a website, JSON API, MCP server and CLI, returning plain-English-first
-  entries that lead with the solution and mechanism. The citation and human-review workflow still needs
-  verification.
-inspiration_en: 'Trend: turning a profession''s public literature and trial data into a structured knowledge
-  graph that AI can call is becoming vertical infrastructure. Entry: oncology is attractive because information
-  changes fast and terminology is dense; sell to pharma medical affairs, clinical research coordination
-  or patient education teams by query or data licence, but citation traceability and medical accuracy
-  must be solved first.'
+category: AI + 生活
+summary_zh: 肿瘤科医生、患者家属或研究助理在查某种癌症的疗法与机制时，打开 OnCo 的知识图谱页面；它把癌症、疗法、靶点、试验、机构和人物按条目组织，用通俗英语先讲解决方案与机制，并附引用，用户拿到可追溯的条目说明，也可通过接口或命令行取用。具体流程与交付仍待核验。
+inspiration: 趋势：肿瘤学知识正被拆成带引用的结构化条目，供人和程序共同调用。切入：从患者家属查疗法、研究助理写试验背景这类需要出处的高频查阅环节进入，卖可核验的条目与接口，而非通用问答。
+summary_en: Oncologists, patients' families or research assistants checking a cancer's treatments and
+  mechanisms open OnCo's knowledge-graph pages; it organizes cancers, treatments, targets, trials, institutions
+  and people into entries that lead with plain-English solutions and mechanisms and carry citations, giving
+  users traceable entry-level explanations also reachable via API or CLI. The exact workflow and deliverable
+  remain to be verified.
+inspiration_en: 'Trend: oncology knowledge is being broken into cited structured entries callable by both
+  people and programs. Entry point: start from high-frequency lookups that need sources, such as families
+  checking treatments or research assistants writing trial background, selling verifiable entries and
+  an API rather than generic Q&A.'
 priority_review: false
-project_type: open_source
+project_type: new_application
 industries:
 - 医疗健康
 - 生物医药
@@ -25,14 +23,16 @@ industries_en:
 - Healthcare
 - Biopharma
 jobs:
-- 肿瘤学研究者
-- 临床医生
+- 肿瘤科医生或患者家属在查阅某种癌症的疗法与机制时，需要把分散的试验、靶点和机构信息整理成可引用的通俗说明
+- 临床研究助理在准备试验背景材料时，需要核对靶点、疗法与相关机构之间的关联并保留出处
 jobs_en:
-- Oncology researcher
-- Clinician
+- Oncologists or patients' families looking up treatments and mechanisms for a cancer need scattered trial,
+  target and institution information turned into a citable plain-English explanation
+- Clinical research associates preparing trial background materials need to check links among targets,
+  treatments and institutions while keeping sources
 regions: []
 regions_en: []
-open_source: true
+open_source: false
 url: https://onco.cc
 canonical_url: https://onco.cc
 summary: 'OnCo: total information dominance on cancer. A public, cited knowledge graph of oncology with
@@ -40,7 +40,7 @@ summary: 'OnCo: total information dominance on cancer. A public, cited knowledge
   person and idea, plain English first, solution and mechanism first.'
 first_seen: '2026-09-05T01:41:54Z'
 last_seen: '2026-10-01T01:19:01Z'
-status: pending_filter
+status: watching
 sources:
 - github
 - newssearch

@@ -1,0 +1,43 @@
+- id: req-initial-lambda-vpn-2026-12-20
+  project_slug: lambda-vpn
+  level: initial
+  reviewed_at: '2026-12-20T00:58:23Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决临时改变网络出口的需求，痛点是传统 VPN 的固定成本与配置负担；结构上成立，但实际成本与稳定性未核验。
+    evidence_ids:
+    - ev-066af849bd9b94df
+  - gate: consensus
+    status: insufficient
+    reason: 仅有少量社区讨论，缺少用户反馈或采用数据，无法判断是否形成使用共识。
+    evidence_ids:
+    - ev-066af849bd9b94df
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露付费路径；可能的买方是愿意为部署托管付费的开发者，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-066af849bd9b94df
+  - gate: truth
+    status: insufficient
+    reason: 无服务器函数承载 VPN 的延迟、稳定性与云厂商条款合规性均未核验，交付确定性存疑。
+    evidence_ids:
+    - ev-066af849bd9b94df
+  next_validation: 收集该仓库 README 与 issue 中关于实际部署步骤、延迟与云厂商计费/条款的公开说明。
+  market: ''
+  job: Mac 用户在需要临时改变网络出口时，部署并连接一个由 AWS Lambda 或 Google Runner 承载的 VPN，完成网络访问。
+  job_en: Mac users who need to temporarily change their network egress deploy and connect a VPN carried
+    by AWS Lambda or Google Runner to complete network access.
+  pain: 传统 VPN 需要长期租用服务器或订阅服务，临时、低频使用时存在固定成本与配置负担；用户希望按实际用量承担网络出口成本。
+  pain_en: Traditional VPNs require long-term server rental or subscriptions, creating fixed costs and
+    setup burden for temporary, low-frequency use; users want to pay for egress according to actual usage.
+  current_alternative: 购买商业 VPN 订阅、自建 VPS 并配置 WireGuard 等协议，或直接使用云厂商的托管网络服务。
+  current_alternative_en: Buying commercial VPN subscriptions, self-hosting a VPS with WireGuard or similar
+    protocols, or using cloud providers' managed network services directly.
+  usage_reason: 推断：相较订阅或自建 VPS，它把 VPN 承载放到无服务器函数上，用户无需长期维护一台常驻服务器，可能按调用量付费，因此临时、低频需要网络出口的开发者会尝试；实际成本与稳定性尚未核验。
+  usage_reason_en: 'Inference: compared with subscriptions or self-hosted VPS, it places VPN carriage
+    on serverless functions, so users avoid maintaining an always-on server and may pay per invocation;
+    developers with temporary, low-frequency egress needs would try it, though actual cost and stability
+    are unverified.'

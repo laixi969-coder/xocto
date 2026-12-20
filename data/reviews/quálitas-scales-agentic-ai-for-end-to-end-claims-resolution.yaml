@@ -1,0 +1,42 @@
+- id: req-initial-quálitas-scales-agentic-ai-for-end-to-end-claims-resolution-2026-12-20
+  project_slug: quálitas-scales-agentic-ai-for-end-to-end-claims-resolution
+  level: initial
+  reviewed_at: '2026-09-07T15:53:24Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决车险报案后的理赔处理需求，痛点是环节多、人工逐项核对慢，旧做法是理赔员人工接听录入或规则化电话菜单分流。
+    evidence_ids:
+    - ev-71be5d9238184b48
+  - gate: consensus
+    status: insufficient
+    reason: 材料只有扩大使用的宣布，没有理赔量、处理时长或客户反馈，无法判断是否已进入常态流程。
+    evidence_ids:
+    - ev-71be5d9238184b48
+  - gate: model
+    status: insufficient
+    reason: 未披露 SoundHound AI 平台的收费方式，Quálitas 是买方还是合作方不明。
+    evidence_ids:
+    - ev-71be5d9238184b48
+  - gate: truth
+    status: insufficient
+    reason: 未说明代理在定损、赔付等环节的权限与人工确认边界，交付确定性无法核对。
+    evidence_ids:
+    - ev-71be5d9238184b48
+  next_validation: SoundHound AI 或 Quálitas 的官方新闻稿，披露理赔处理量、时长变化或人工审核边界。
+  market: ''
+  job: 车险理赔人员在接到报案后，需要收集事故信息、核对保单并推进理赔结案，Quálitas 用代理平台承担其中部分环节。
+  job_en: After a report comes in, auto insurance claims staff must collect accident details, check policies,
+    and advance claims to closure; Quálitas uses an agent platform for part of this.
+  pain: 理赔环节多、依赖人工逐项核对，报案高峰时处理慢，客户等待结案时间长。
+  pain_en: Claims involve many steps and manual checks, so processing slows at reporting peaks and customers
+    wait longer for closure.
+  current_alternative: 理赔员人工接听报案、逐项录入并核对保单，或使用规则化的电话菜单分流。
+  current_alternative_en: Adjusters manually taking reports, entering details, and checking policies,
+    or using rule-based phone menus to route calls.
+  usage_reason: 推断：若代理能直接接收报案并推进后续步骤，理赔员可少做重复录入与转接，高峰时报案不必排队等待人工，因此理赔量大的保险公司会优先采用。
+  usage_reason_en: 'Inference: if the agent can take reports directly and advance later steps, adjusters
+    do less duplicate entry and handoff, and peak-time reports avoid queues for staff, so high-volume
+    insurers would adopt it first.'

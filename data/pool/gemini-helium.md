@@ -21,7 +21,7 @@ canonical_url: https://blog.google/innovation-and-ai/models-and-research/gemini-
 summary: ''
 first_seen: '2026-12-19T01:18:04Z'
 last_seen: '2026-12-20T00:58:23Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

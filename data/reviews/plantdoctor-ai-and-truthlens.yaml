@@ -1,0 +1,42 @@
+- id: req-initial-plantdoctor-ai-and-truthlens-2026-12-20
+  project_slug: plantdoctor-ai-and-truthlens
+  level: initial
+  reviewed_at: '2026-12-20T00:58:52Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 名称暗示病害识别，但未说明输入、输出与使用场景，无法确认它解决的具体任务与痛点。
+    evidence_ids:
+    - ev-385d70e402719bc0
+  - gate: consensus
+    status: insufficient
+    reason: 仅有少量点赞，无用户反馈或采用证据，无法判断场景是否被认可。
+    evidence_ids:
+    - ev-385d70e402719bc0
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、买方或收费方式，付费路径不明。
+    evidence_ids:
+    - ev-385d70e402719bc0
+  - gate: truth
+    status: insufficient
+    reason: 未说明识别准确性与人工确认边界，交付是否可靠无法核对。
+    evidence_ids:
+    - ev-385d70e402719bc0
+  next_validation: 收集该演示空间的说明页或可复现实测，确认其输入、输出与病害识别结果。
+  market: ''
+  job: 种植者在发现作物叶片出现斑点或枯萎时，拍摄病叶照片，希望判断病害类型并决定是否施药。
+  job_en: A grower who sees spots or wilting on crop leaves photographs the affected leaf to identify
+    the disease and decide whether to apply treatment.
+  pain: 病害判断依赖经验或等待农技员，误判可能导致错过防治时机或滥用农药。
+  pain_en: Disease diagnosis relies on experience or waiting for an agronomist; misjudgment can miss the
+    treatment window or lead to pesticide misuse.
+  current_alternative: 请教农技员、在种植社群发图询问，或自行搜索比对病害图鉴。
+  current_alternative_en: Asking an agronomist, posting photos in grower communities, or searching disease
+    reference guides themselves.
+  usage_reason: 推断：若演示能对病叶照片给出病害名称与处理建议，种植者可省去等待农技员或翻图鉴比对的步骤；但公开材料未说明其实际输出，无法确认这一因果。
+  usage_reason_en: 'Inference: if the demo returns a disease name and treatment advice from a leaf photo,
+    growers could skip waiting for an agronomist or comparing reference guides; but public material does
+    not describe its actual output, so this causal link is unconfirmed.'

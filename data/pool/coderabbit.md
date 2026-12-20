@@ -3,36 +3,36 @@ slug: coderabbit
 name: CodeRabbit
 builder: cebert
 category: AI + 开发
-summary_zh: 开发团队在提交合并请求后，由 CodeRabbit 自动读取代码差异并生成逐行审查意见与问题分类，把原本堆积在 PR 收件箱里的告警按优先级整理出来，最终交付一份可直接处理的审查清单，仍需工程师确认后合并。具体定价与交付边界仍待核验。
-inspiration: 趋势是代码审查这一环正从“人逐条读 diff”变成“机器先分诊、人只做裁决”，模型换代还会持续压低单次审查成本。切入可考虑面向中小研发团队或外包交付方，按仓库或按审查量计费，把分诊结果直接对接现有代码托管平台的合并流程，而不是再做一个通用聊天式编程助手。
-summary_en: After a merge request is opened, CodeRabbit reads the diff and produces line-level review
-  comments and issue triage, turning a noisy PR inbox into a prioritized review list that engineers still
-  confirm before merging. Pricing and delivery boundaries remain unverified.
-inspiration_en: The trend is that code review is shifting from humans reading every diff to machines triaging
-  first and humans adjudicating; newer models keep lowering per-review cost. An entry point is small or
-  outsourced engineering teams billed per repository or per review, wiring triage output into existing
-  code-hosting merge flows rather than building another general chat coding assistant.
+summary_zh: 开发团队在合并代码前打开 CodeRabbit，让它读取代码变更与复杂代码库，由安全代理排查风险并给出修复建议，开发者再复核发现与修复方案后决定是否放行；具体流程与交付仍待核验。
+inspiration: 趋势是 AI 生成代码变多后，审查与安全治理成为新的瓶颈环节。切入可从受监管行业或大型遗留代码库的合并前安全审查做起，按审查结果或风险报告收费，而不是再做一个通用代码助手。
+summary_en: Before merging code, development teams open CodeRabbit so it reads code changes and complex
+  codebases, with a security agent investigating risks and proposing fixes that developers review before
+  deciding whether to release; the exact workflow and deliverables still need verification.
+inspiration_en: The trend is that as AI-generated code grows, review and security governance become the
+  new bottleneck. A viable entry is pre-merge security review for regulated industries or large legacy
+  codebases, charging per review result or risk report rather than building another general coding assistant.
 priority_review: false
 project_type: new_application
 industries:
-- 软件与信息服务
+- 软件与信息技术服务
 industries_en:
 - Software and IT services
 jobs:
-- 软件工程师
+- 开发团队在合并代码前审查 AI 生成代码的安全风险并决定是否放行
+- 工程负责人在 AI 辅助编码后治理代码质量与交付节奏
 jobs_en:
-- Software engineers
-regions:
-- 美国
-regions_en:
-- United States
+- Development teams reviewing security risks in AI-generated code before merge and deciding whether to
+  release it
+- Engineering leads governing code quality and delivery pace after AI-assisted coding
+regions: []
+regions_en: []
 open_source: false
 url: https://www.coderabbit.ai/blog/gpt-6-astra-code-review-evaluation
 canonical_url: https://coderabbit.ai/blog/gpt-6-astra-code-review-evaluation
 summary: 'GPT-6 Astra in code review: Gains, privacy, and cost'
 first_seen: '2026-09-05T03:38:56Z'
 last_seen: '2026-11-10T04:08:13Z'
-status: pending_filter
+status: queued
 sources:
 - hackernews
 - ia40

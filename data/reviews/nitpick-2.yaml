@@ -1,0 +1,42 @@
+- id: req-initial-nitpick-2-2026-12-20
+  project_slug: nitpick-2
+  level: initial
+  reviewed_at: '2026-12-20T00:58:27Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决合并前人工审查耗时且易漏缺陷与安全泄露的问题，旧流程依赖人工逐行检查。
+    evidence_ids:
+    - ev-fde31b2b686c9eed
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库关注度，缺少团队实际采用或用户反馈的公开证据。
+    evidence_ids:
+    - ev-fde31b2b686c9eed
+  - gate: model
+    status: insufficient
+    reason: 工具免费开源，未披露付费路径；可能由团队订阅或企业支持收费，属推断。
+    evidence_ids:
+    - ev-fde31b2b686c9eed
+  - gate: truth
+    status: insufficient
+    reason: 宣称减少无关挑刺，但误报率、安全检测准确性和人工复核边界未公开。
+    evidence_ids:
+    - ev-fde31b2b686c9eed
+  next_validation: 收集该仓库的 issue 与讨论，核实误报率、安全检测准确性和团队集成反馈。
+  market: ''
+  job: 开发团队在合并代码前审查拉取请求时，让工具扫描变更并标出缺陷与安全泄露，由开发者确认后修改。
+  job_en: Development teams reviewing pull requests before merge have the tool scan changes and flag bugs
+    and security leaks, which developers confirm and fix.
+  pain: 人工逐行审查拉取请求耗时，容易漏掉缺陷与安全泄露，且大量无关挑刺增加噪音。
+  pain_en: Manual line-by-line pull-request review is slow, easily misses bugs and security leaks, and
+    noisy nitpicks add friction.
+  current_alternative: 人工代码审查、静态分析工具或通用 AI 助手逐段检查。
+  current_alternative_en: Manual code review, static analysis tools, or general AI assistants checking
+    code section by section.
+  usage_reason: 推断：相较人工逐行审查，Nitpick 在合并前自动扫描变更并只标出缺陷与安全泄露，减少开发者筛选无关意见的步骤；团队是否采用取决于误报率与集成成本。
+  usage_reason_en: 'Inference: compared with manual line-by-line review, Nitpick automatically scans changes
+    before merge and flags only bugs and security leaks, reducing the step of filtering irrelevant comments;
+    adoption depends on false-positive rate and integration cost.'
