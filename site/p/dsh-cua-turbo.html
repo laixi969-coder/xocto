@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-19</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-21</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>开发者在 DeepSeek Harness 中逐条执行电脑操作，或使用其他桌面自动化脚本（如通用 GUI 自动化工具）自行编排批量动作。</dd></div>
+      <div><dt>替代了什么</dt><dd>在 DeepSeek Harness 中逐条执行电脑操作，或使用其他桌面自动化脚本（如通用 GUI 自动化工具）自行编排批量动作。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是电脑操作代理开始把命令流和批量动作作为可观察接口；切入可面向需要重复操作桌面软件的测试或运维团队，卖带审计记录的受控执行服务，而非通用代理框架。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较逐条触发并等待，插件把命令流式下发并在授权窗口内批量执行，减少逐条确认与等待的步骤，同时保留命令流供检查；需要让代理完成多步桌面操作、又要求动作可审计的开发者会在这种情况下选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪该仓库 README、发布说明与开放 issue，确认授权窗口边界、批量动作失败处理与是否已脱离 WIP 状态。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较逐条触发，插件在授权窗口内流式输出命令并批量执行动作，减少每步之间的等待与手动触发，同时让开发者能边看命令流边核对执行进度，因此需要连续多步桌面操作并希望保留可见执行轨迹的 Harness 用户会在这种情况下选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪该 公开代码仓库 仓库的 README、发布说明与开放 issue/discussion，确认授权窗口边界、批量动作失败处理与是否出现可复现的任务结果或用户反馈。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>开发者在 DeepSeek Harness 中让代理操作电脑时，安装该插件，在授权窗口内流式执行命令并批量处理动作，同时检查命令流以确认代理做了什么。</p>
-      <p>公开材料只说明插件用于“更快地执行电脑操作”，未说明原先哪一步慢、易错或需要人工重复；从工作流结构推断，逐条触发并等待代理动作会拖慢多步桌面任务，且批量动作缺少可检查的命令流会放大误操作风险。</p>
+      <p>使用 DeepSeek Harness 的开发者，在需要让代理操作本机或授权窗口内的桌面环境时，安装该插件，把一串电脑操作（点击、输入、命令）交给代理批量执行，并实时查看命令流以确认执行过程。</p>
+      <p>公开材料只说明插件用于“更快地执行电脑操作”，未给出用户抱怨或案例；从工作流结构推断，逐条触发、逐条等待代理动作会让多步桌面任务被拆成大量往返，且命令流不可见时难以判断代理执行到哪一步、是否出错。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决开发者在 DeepSeek Harness 中让代理操作电脑时逐条触发慢、批量动作难检查的需求；公开说明给出流式命令与授权窗口内批量执行，属工作流结构推理，痛点强度与失败后果仍缺用户反馈。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较逐条触发并等待，插件把命令流式下发并在授权窗口内批量执行，减少逐条确认与等待的步骤，同时保留命令流供检查；需要让代理完成多步桌面操作、又要求动作可审计的开发者会在这种情况下选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪该仓库 README、发布说明与开放 issue，确认授权窗口边界、批量动作失败处理与是否已脱离 WIP 状态。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决开发者在 DeepSeek Harness 中让代理连续操作电脑时逐条触发、等待且命令流不可见的问题；仓库说明提供授权窗口内流式命令与批量动作，属工作流结构推理，尚无用户抱怨或案例佐证痛点强度。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较逐条触发，插件在授权窗口内流式输出命令并批量执行动作，减少每步之间的等待与手动触发，同时让开发者能边看命令流边核对执行进度，因此需要连续多步桌面操作并希望保留可见执行轨迹的 Harness 用户会在这种情况下选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪该 公开代码仓库 仓库的 README、发布说明与开放 issue/discussion，确认授权窗口边界、批量动作失败处理与是否出现可复现的任务结果或用户反馈。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,34 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决开发者在 DeepSeek Harness 中让代理操作电脑时逐条触发慢、批量动作难检查的需求；公开说明给出流式命令与授权窗口内批量执行，属工作流结构推理，痛点强度与失败后果仍缺用户反馈。</p>
+          <p>它解决开发者在 DeepSeek Harness 中让代理连续操作电脑时逐条触发、等待且命令流不可见的问题；仓库说明提供授权窗口内流式命令与批量动作，属工作流结构推理，尚无用户抱怨或案例佐证痛点强度。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库星标从 154 增至 170 只表明开发者关注度，且 README 自述仍在建设中、禁止用于生产环境，不能证明持续采用或形成共识。</p>
+          <p>仓库星标从 154 增至 170 后回落至 169，仅表明开发者关注度，未出现 issue、讨论或用户反馈证明持续采用；且 README 标注 WIP、禁止用于生产环境，共识尚未形成。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/howtomakeaname/dsh-cua-turbo" target="_blank" rel="noopener">dsh-cua-turbo · 2026-12-16 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源插件未披露定价或商业路径，买方可能是使用 DeepSeek Harness 的开发者个人或团队，这是推断而非已验证事实，尚无付费证据。</p>
+          <p>开源插件未披露定价、赞助或商业授权路径；买方可能是使用 Harness 的开发者个人或团队，但这是判断而非已验证事实，公开材料无付费或采购证据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>存在反证</strong>
           </div>
-          <p>仓库自述为 WIP 且禁止用于生产环境，授权窗口的边界、批量动作失败后的回滚与人工确认机制均未在公开材料中说明，交付确定性存疑。</p>
+          <p>仓库自述仍在建设中且明确禁止用于生产环境，授权窗口的边界、批量动作失败后的回滚与人工确认机制均未在公开材料中说明，交付确定性存疑。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/howtomakeaname/dsh-cua-turbo" target="_blank" rel="noopener">dsh-cua-turbo · 2026-12-16 ↗</a>
+          </div>
         </article>
       </div>
     </details>
@@ -157,7 +163,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-19。未发现仅限该覆盖范围。 · 2026-12-19</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-21。未发现仅限该覆盖范围。 · 2026-12-21</p>
       </div>
     </div>
   </section>
@@ -226,7 +232,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1235 个 →
+        AI + 开发 共 1246 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +324,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4173 个案例 · 178 份生意判断</span>
+    <span>4219 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-21</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

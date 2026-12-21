@@ -271,3 +271,52 @@
     why cache misses occur, giving developers a basis before compacting or switching sessions and reducing
     wasted tokens; this causal link is inferred from product capability and task structure, not yet confirmed
     by user feedback.'
+- id: req-full-antigravity-context-intelligence-2-2026-12-21
+  project_slug: antigravity-context-intelligence-2
+  level: full
+  reviewed_at: '2026-12-21T01:40:54Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 AI 编码代理长会话中上下文膨胀与缓存未命中导致成本上升、回答质量下降的痛点，旧替代是手动清空会话与事后查账单；公开材料仅有功能说明，价值判断为工作流结构推理。
+    evidence_ids:
+    - ev-370f375fe8743807
+  - gate: consensus
+    status: insufficient
+    reason: 公开证据仅有 Open VSX 扩展页与约 57 个仓库星标，属于关注度而非采用证据；缺少开发者评价、issue 讨论或持续使用记录，无法判断共识是否形成。
+    evidence_ids:
+    - ev-370f375fe8743807
+  - gate: model
+    status: insufficient
+    reason: 开源扩展未见定价页或付费路径；推断买方可能是使用 Antigravity 的团队或重度个人开发者，但这是判断而非已验证事实，公开材料无收入或采购证据。
+    evidence_ids:
+    - ev-370f375fe8743807
+  - gate: truth
+    status: insufficient
+    reason: 扩展页未说明上下文占用与缓存未命中数据的来源、准确性，也未说明是否依赖 Antigravity 未公开接口；承诺能否确定性交付缺少部署文档或实测证据。
+    evidence_ids:
+    - ev-370f375fe8743807
+  next_validation: 收集该扩展在 Open VSX 与代码仓库的 issue、讨论和发布说明，确认上下文与缓存数据的来源、准确性及开发者实际使用反馈。
+  market: ''
+  job: 使用 Google Antigravity 的开发者在一轮对话变慢、回答质量下降或 token 费用上升时，查看上下文窗口被哪些文件与对话占满、提示缓存为何未命中，并据此决定何时压缩上下文或开启新会话。
+  job_en: Developers using Google Antigravity, when a session slows down, answer quality drops, or token
+    costs rise, inspect which files and turns fill the context window and why prompt cache misses occur,
+    then decide when to compact the context or start a new session.
+  pain: 公开材料只给出产品功能描述，未提供用户抱怨或案例；从工作流结构推断，长会话中上下文被无关内容占满会降低回答质量，缓存未命中会推高 token 成本，而代理界面本身不解释占用来源与未命中原因，开发者只能凭感觉清空或重启会话。
+  pain_en: Public materials only describe product features and contain no user complaints or cases; inferred
+    from workflow structure, irrelevant content filling the context in long sessions degrades answers
+    and cache misses raise token costs, while the agent interface does not explain what fills the context
+    or why misses occur, leaving developers to clear or restart sessions by guesswork.
+  current_alternative: 依赖 Antigravity 自带的状态栏与配额显示、手动清空或重启会话、事后查看账单，以及凭经验判断何时压缩上下文。
+  current_alternative_en: Relying on Antigravity's built-in status bar and quota display, manually clearing
+    or restarting sessions, checking bills after the fact, and judging by experience when to compact the
+    context.
+  usage_reason: 推断：相较盲目清空会话或事后看账单，它把上下文占用来源与缓存未命中原因直接呈现在侧边栏、状态栏或 VS Code 中，让开发者在压缩或换会话前有可核对依据，减少无效 token
+    消耗与质量下降；该选择动机为结构推断，尚无用户反馈证实。
+  usage_reason_en: 'Inference: compared with blindly clearing sessions or checking bills afterward, it
+    surfaces what fills the context and why cache misses occur directly in a side pane, statusline, or
+    VS Code, giving developers a checkable basis before compacting or switching sessions and reducing
+    wasted tokens and quality loss; this motivation is structural inference, not yet confirmed by user
+    feedback.'

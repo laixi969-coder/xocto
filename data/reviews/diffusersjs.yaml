@@ -40,3 +40,46 @@
   usage_reason_en: 'Inference: compared with cloud APIs, this fork runs models in the browser via WebGPU
     so assets need not be uploaded to servers, cutting upload and queue steps, so creators or web app
     developers requiring on-device data would choose it.'
+- id: req-full-diffusersjs-2026-12-21
+  project_slug: diffusersjs
+  level: full
+  reviewed_at: '2026-12-21T01:41:40Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决浏览器内本地生成图像、视频与音乐的需求，但所引证据全是精油香薰机零售页、上游 公开模型社区 Diffusers 文档和一条通用检索，未出现该分支的用户痛点、旧替代行为或不采用的后果，价值结构无法从公开事实还原。
+    evidence_ids:
+    - ev-a4328075be449f99
+    - ev-c2191aac97c5b8ae
+    - ev-75dc96a120c65c52
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 diffusers.js 分支仓库的 README、许可证文件与集成指南，确认所支持模型范围、WebGPU 兼容性与商用许可条款。
+  market: ''
+  job: 内容创作者或前端开发者在浏览器中生成图像、视频或音乐素材，或把生成能力嵌入网页应用时，通过 WebGPU 运行模型并取得可下载成品。
+  job_en: Content creators or front-end developers generating image, video or music assets in the browser,
+    or embedding generation into a web app, run models via WebGPU and obtain downloadable outputs.
+  pain: 公开证据中没有该分支的用户痛点材料：所引证据均为精油香薰机零售页、公开模型社区 上游 Diffusers 文档与一条通用市场检索，未出现浏览器内生成的具体抱怨、等待或隐私诉求。
+  pain_en: 'No user-pain evidence for this fork exists in the cited material: the evidence is essential-oil
+    diffuser retail pages, upstream public model community Diffusers docs, and a generic market query,
+    with no concrete complaint about in-browser generation, waiting, or privacy.'
+  current_alternative: 公开材料未记录该分支用户的实际替代做法；可观察的相邻事实是上游 公开模型社区 Diffusers 提供 Python 推理与微调文档，云端生成 API 与在线生成网站是行业常见做法，但均非本项目证据。
+  current_alternative_en: The material records no actual alternative used by this fork's users; the adjacent
+    observable fact is that upstream public model community Diffusers documents Python inference and fine-tuning,
+    while cloud APIs and online generators are common industry practice but not project evidence.
+  usage_reason: 推断：若该分支真能让模型在浏览器内通过 WebGPU 运行，则可省去上传素材与排队调用云端 API 的步骤，对数据不出本机的创作者或需在网页内嵌入生成能力的开发者有吸引力；但公开材料未证实这一交付闭环。
+  usage_reason_en: 'Inference: if the fork truly runs models in-browser via WebGPU, it would skip uploading
+    assets and queuing on cloud APIs, appealing to creators needing on-device data or developers embedding
+    generation in a web page; but the public material does not confirm this delivery loop.'

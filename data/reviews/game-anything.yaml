@@ -322,3 +322,52 @@
     a topic name to get a playable level, turning ''understanding a concept'' into operable level actions
     and removing the step of designing exercises or finding interactive material; users facing abstract
     topics that need hands-on verification are more likely to choose it.'
+- id: req-full-game-anything-2026-12-21
+  project_slug: game-anything
+  level: full
+  reviewed_at: '2026-12-21T01:42:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决自学者把抽象主题练成可操作理解的需求，痛点是教材与视频缺少即时反馈的练习环境；公开材料仅有项目口号与仓库关注度，价值判断基于工作流结构推理，交付物形态仍待公开文档确认。
+    evidence_ids:
+    - ev-a4f1a180cffedabe
+    - ev-b2b01c3edd18b25b
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏从 7,939 增至 8,688，说明开发者社区持续关注，但收藏属关注度而非目标学习者采用；缺少用户评价、案例或使用记录证明学生与自学者真的在用它学习。
+    evidence_ids:
+    - ev-a4f1a180cffedabe
+    - ev-b2b01c3edd18b25b
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或部署方式，无法判断是 to C 订阅、to B 学校采购还是开源免费；这是商业证据缺口，不反推需求不存在。
+    evidence_ids:
+    - ev-a4f1a180cffedabe
+  - gate: truth
+    status: insufficient
+    reason: 生成关卡能否稳定对应主题核心概念、是否有人工与安全边界，公开材料未给出可复现的生成样例或文档；口号式说明不足以确认交付确定性。
+    evidence_ids:
+    - ev-a4f1a180cffedabe
+  next_validation: 追踪项目仓库 README、issue 与 discussion 中的真实生成关卡样例与用户反馈，确认谁在何种学习场景使用、替代了什么旧流程。
+  market: ''
+  job: 备考学生或职业自学者在自学一门抽象概念密集的主题（如算法、统计、物理）时，打开项目输入主题名称，让 AI 生成一个可交互关卡，通过闯关把概念练到能理解并应用。
+  job_en: An exam-prep student or professional self-learner studying a concept-dense topic opens the project,
+    enters the topic name, and has the AI generate an interactive level so they can practice the concept
+    until they can apply it.
+  pain: 公开材料只给出项目口号与仓库关注度，未呈现用户抱怨；从任务结构推断，痛点是抽象概念靠阅读教材和看视频难以形成可操作的直觉，自学者缺少能即时反馈的练习环境，卡住时无人纠错。
+  pain_en: Public materials show only the tagline and repository attention, not user complaints; inferred
+    from task structure, the pain is that abstract concepts are hard to turn into working intuition from
+    textbooks and videos, and self-learners lack an immediate-feedback practice environment with no one
+    to correct them when stuck.
+  current_alternative: 现有做法是教材、视频课程、题库刷题，或让通用聊天机器人讲解概念；这些替代给出解释与题目，但不把概念包进可交互、可反复试错的关卡。
+  current_alternative_en: Current alternatives are textbooks, video courses, question banks, or asking
+    a general chatbot to explain the concept; these give explanations and problems but do not wrap the
+    concept in an interactive, retryable level.
+  usage_reason: 推断：相较读教材或看视频，产品把主题直接转成可操作的关卡，用户不必自己设计练习或等待讲解，而是在闯关中即时看到概念如何运作；因此概念抽象、缺少练习反馈的自学者会在备考或入门阶段选择它。
+  usage_reason_en: 'Inference: versus reading a textbook or watching a video, the product turns the topic
+    directly into an operable level, so the user does not have to design practice or wait for an explanation
+    and instead sees the concept in action while playing; self-learners facing abstract concepts without
+    practice feedback would choose it during exam prep or onboarding.'

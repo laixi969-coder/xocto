@@ -40,3 +40,48 @@
   usage_reason_en: 'Inference: if FolderKlick reliably syncs the save dialog to the current Finder window,
     users can skip re-navigating to the directory in the save dialog, so Mac users who save files frequently
     may choose it. The material does not prove this action occurs or outperforms system alternatives.'
+- id: req-full-folderklick-2026-12-21
+  project_slug: folderklick
+  level: full
+  reviewed_at: '2026-12-21T01:42:02Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是保存对话框与 Finder 当前目录不同步、用户需重新逐层导航的痛点；该步骤在每次保存时重复出现，不采用就要多走一遍目录树。公开材料仅有一句功能描述，无用户抱怨或采用数据，因此这是工作流结构推理而非已验证事实。
+    evidence_ids:
+    - ev-33087eebfe1c6ed6
+  - gate: consensus
+    status: insufficient
+    reason: 只有 公开资料 产品页的一句功能描述，没有用户评价、评论、客户案例或可归因的使用数据，无法判断用户是否形成稳定使用习惯或口碑传播。
+    evidence_ids:
+    - ev-33087eebfe1c6ed6
+  - gate: model
+    status: insufficient
+    reason: 公开材料未给出定价、付费方或分发方式；按 Mac 工具惯例，钱可能来自 to C 一次性买断或订阅，但这是判断而非已验证事实，也未见融资叙事。
+    evidence_ids:
+    - ev-33087eebfe1c6ed6
+  - gate: truth
+    status: insufficient
+    reason: 未说明实现方式、macOS 版本兼容性、对沙盒应用保存对话框是否生效，以及多 Finder 窗口并存时以哪个窗口为准；承诺能否稳定交付无法从公开材料核验。
+    evidence_ids:
+    - ev-33087eebfe1c6ed6
+  next_validation: 收集 FolderKlick 官方产品页或发布说明，核验其实现方式、macOS 兼容性、多窗口行为边界及定价。
+  market: ''
+  job: Mac 用户在 Finder 中定位好目标文件夹后，从其他应用打开保存对话框，需要把文件直接存到该文件夹，而不是在保存对话框里重新逐层导航。
+  job_en: A Mac user locates a target folder in Finder, then opens a save dialog from another app and
+    needs the file saved into that folder without re-navigating the dialog's directory tree.
+  pain: 保存对话框通常停留在上次使用的目录，用户必须重新逐层点进目标文件夹，或在 Finder 与对话框之间来回切换；公开材料只有一句功能描述，没有用户抱怨或采用数据，痛点强度属于工作流结构推理。
+  pain_en: Save dialogs usually open in the last-used directory, forcing users to click back down to the
+    target folder or switch repeatedly between Finder and the dialog; the public material is a single
+    feature line with no user complaints or adoption data, so pain intensity is a workflow-structure inference.
+  current_alternative: 在保存对话框中手动逐层导航、使用 Cmd+Shift+G 输入路径、把文件夹拖到对话框侧栏，或先保存再在 Finder 中移动文件。
+  current_alternative_en: Manually navigating the save dialog tree, using Cmd+Shift+G to type a path,
+    dragging the folder into the dialog sidebar, or saving first and moving the file in Finder afterward.
+  usage_reason: 推断：相较手动逐层导航或输入路径，点击已定位的 Finder 窗口即可让保存对话框直接跳到该目录，省去在对话框中重建路径的步骤；因此频繁从多个应用保存文件、且习惯先用 Finder
+    定位目录的 Mac 用户会在这种情境下选择它。
+  usage_reason_en: 'Inference: instead of navigating the dialog tree or typing a path, clicking the already-located
+    Finder window makes the save dialog jump straight to that directory, removing the step of rebuilding
+    the path inside the dialog; Mac users who save files from many apps and habitually locate folders
+    in Finder first would choose it in that situation.'

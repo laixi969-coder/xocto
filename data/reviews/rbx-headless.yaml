@@ -288,3 +288,52 @@
     rbx-headless folds parallel workers, simulated clients, and DataStore fault injection into a single
     headless run, removing manual startup and fault-construction steps; Roblox teams doing frequent multiplayer
     regression checks are more likely to choose it.'
+- id: req-full-rbx-headless-2026-12-21
+  project_slug: rbx-headless
+  level: full
+  reviewed_at: '2026-12-21T01:44:02Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 Roblox 开发者在发布前验证多人逻辑与 DataStore 异常的需求，痛点是无界面并行测试与故障复现困难；仓库自述支持并行 worker、模拟客户端与故障注入，属工作流结构推理，具体覆盖范围未核验。
+    evidence_ids:
+    - ev-911f438600ae22ce
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 99 增至 106，说明有开发者关注，但无 issue、用户反馈或客户案例，星标不能证明持续采用或形成共识。
+    evidence_ids:
+    - ev-f1674d3c96efbcbd
+    - ev-911f438600ae22ce
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未披露定价、付费路径或商业主体；可能的买方是 Roblox 工作室或独立开发者，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-911f438600ae22ce
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明模拟客户端是否贴近真实 Roblox 行为、测试结果是否可复现，以及 DataStore 故障注入的边界，这些直接影响交付确定性。
+    evidence_ids:
+    - ev-911f438600ae22ce
+  next_validation: 收集 rbx-headless 仓库的 issue、discussion 与发布说明，核验模拟客户端、DataStore 故障注入及测试结果的可复现性。
+  market: ''
+  job: Roblox 游戏开发者在提交版本前，用 Luau 测试脚本驱动多个模拟客户端，在无界面环境中验证多人逻辑与 DataStore 异常处理，并拿到可复现的测试结果。
+  job_en: Before shipping a build, Roblox developers drive multiple simulated clients with Luau test scripts
+    in a headless environment to validate multiplayer logic and DataStore failure handling and obtain
+    reproducible test results.
+  pain: 公开仓库说明其目标是无需打开 Studio 即可运行 Luau 测试，并支持并行 worker、模拟客户端与 DataStore 故障注入；据此推断，旧流程中手动启动 Studio、逐个拉起客户端、人为制造存储故障的步骤繁琐且难以稳定复现，发布前回归验证因此容易漏测。
+  pain_en: The repository states it runs Luau tests without opening Studio and offers parallel workers,
+    simulated clients, and DataStore fault injection; by inference, the old flow of manually launching
+    Studio, spinning up clients one by one, and hand-crafting storage faults is tedious and hard to reproduce,
+    so pre-release regression checks are prone to gaps.
+  current_alternative: 开发者在 Roblox Studio 中手动启动本地多人测试，或自行编写脚本模拟客户端与 DataStore 故障；公开材料未给出与这些做法的对比数据。
+  current_alternative_en: Developers start local multiplayer tests manually in Roblox Studio or write
+    their own scripts to simulate clients and DataStore faults; the public material provides no comparison
+    data against these approaches.
+  usage_reason: 推断：相较手动打开 Studio 逐个运行，rbx-headless 把并行 worker、模拟客户端和 DataStore 故障注入合并进一次无界面测试运行，省去人工启动与手工制造故障的步骤，并让故障场景可重复触发；需要频繁做多人逻辑回归的
+    Roblox 团队更可能选择它。
+  usage_reason_en: 'Inference: compared with manually opening Studio and running tests one by one, rbx-headless
+    folds parallel workers, simulated clients, and DataStore fault injection into a single headless run,
+    removing manual startup and hand-crafted fault steps and making failure scenarios repeatable; Roblox
+    teams doing frequent multiplayer regression checks are more likely to choose it.'

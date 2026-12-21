@@ -40,3 +40,45 @@
   usage_reason_en: 'Inference: it lets teams review code with their own models and cloud environments,
     reducing the step of building a review workflow themselves, so it suits development teams with control
     requirements over models or data environments.'
+- id: req-full-rocky-2026-12-21
+  project_slug: rocky
+  level: full
+  reviewed_at: '2026-12-21T01:44:19Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决合并前代码审查中模型与云环境不可控的问题，但所引证据全部是1976年拳击电影《Rocky》的IMDb与维基条目，与代码审查产品无关，无法支撑痛点刚性、替代方式或交付确定性。
+    evidence_ids:
+    - ev-c4cdb0704b5b760c
+    - ev-61f4338d73871215
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Rocky 代码审查产品的官方产品页或文档，确认其输入范围、版本库集成方式、自有模型与云环境部署选项及定价。
+  market: ''
+  job: 开发团队在代码合并前，用自有模型或云环境审查代码变更，拿到审查意见并处理问题。
+  job_en: Development teams review code changes with their own models or cloud environments before merging,
+    then act on the review findings.
+  pain: 公开材料未提供任何用户痛点证据：没有用户反馈、客户案例或工作流描述说明人工审查或通用审查工具在模型与云环境可控性上造成何种具体负担。
+  pain_en: 'No public evidence of user pain is available: there are no user reports, customer cases, or
+    workflow descriptions showing what burden manual review or generic review tools impose regarding model
+    and cloud-environment control.'
+  current_alternative: 公开材料未记录团队当前的替代做法；只能从产品定位推断为人工代码审查、通用审查服务或自建审查脚本，这属于推断而非事实。
+  current_alternative_en: Public materials record no current alternatives; manual review, generic review
+    services, or self-built review scripts are only inferred from the product positioning, not documented
+    facts.
+  usage_reason: 推断：若团队对模型或数据环境有控制要求，使用自有模型和云环境可省去自建审查流程这一步；但缺少用户反馈或案例支持这一动机，无法确认用户会因此选择它。
+  usage_reason_en: 'Inference: teams with control requirements over models or data environments could
+    skip building their own review workflow by using their own models and cloud environments; however,
+    no user feedback or case supports this motive, so adoption cannot be confirmed.'

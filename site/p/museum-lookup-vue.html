@@ -82,21 +82,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-20</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-21</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>人工检索馆藏数据库、图像档案或向同行请教；公开材料未说明本页面相较这些旧做法的具体差异。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未记录研究员当前如何绕过该问题；按任务结构推断，旧做法是人工检索馆藏数据库、图像档案或向同行请教。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>解决问题，但需求刚性不足</strong>
         <p>趋势是文化遗产机构开始把图像检索用于肖像溯源；切入可从博物馆藏品库或拍卖行的作品归属核对环节进入，卖检索与比对结果而非通用工具。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：页面把第三方人脸搜索与检测组件嵌入一个 Vue 研究页，可能减少逐馆翻查目录的第一步；但组件面向身份核验与深度伪造检测，与肖像归属研究的目标错位，且无数据来源、匹配质量或用户采用证据，因此难以判断研究员会因此选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪该仓库 README 与 issue/discussion，核实检索数据来源、匹配结果示例及是否有研究员或机构的使用反馈。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：页面把图像检索与匹配结果集中呈现，理论上可减少逐馆翻查目录的第一步负担；但仓库未说明检索数据来源、匹配准确性与人工复核边界，且嵌入的是面向身份核验的人脸识别组件，与肖像归属研究的目标并不贴合，因此难以判断研究员会因此选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪该仓库 README 与 issue/discussion，核实检索数据来源、匹配结果交付方式及是否有研究员实际使用反馈。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
       <p>博物馆研究员或艺术史学生在核对一幅肖像的来源与相关作品时，上传或检索图像并查看匹配结果，以缩小作品归属范围。</p>
-      <p>公开材料只说明页面嵌入人脸搜索与 AI/深度伪造检测组件，未给出任何研究员或机构的痛点陈述、使用反馈或案例；肖像溯源依赖人工翻查馆藏目录与图像档案的负担属于行业常识推断，而非该项目证据。</p>
+      <p>公开材料只说明页面嵌入人脸搜索与 AI/深度伪造检测组件，未给出任何研究员对跨馆比对耗时、漏检或归属困难的反馈；痛点目前只是从任务描述反推的假设。</p>
       <strong>值得拆解</strong>
     </details>
 
@@ -104,8 +104,8 @@
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">公开事实</span><p>博物馆研究员或艺术史学生在核对一幅肖像的来源与相关作品时，打开这个页面检索图像并查看匹配结果，以缩小作品归属范围。页面嵌入了人脸搜索和 AI/深度伪造检测组件，但具体检索流程、数据来源与交付结果仍待核验。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：页面把第三方人脸搜索与检测组件嵌入一个 Vue 研究页，可能减少逐馆翻查目录的第一步；但组件面向身份核验与深度伪造检测，与肖像归属研究的目标错位，且无数据来源、匹配质量或用户采用证据，因此难以判断研究员会因此选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪该仓库 README 与 issue/discussion，核实检索数据来源、匹配结果示例及是否有研究员或机构的使用反馈。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：页面把图像检索与匹配结果集中呈现，理论上可减少逐馆翻查目录的第一步负担；但仓库未说明检索数据来源、匹配准确性与人工复核边界，且嵌入的是面向身份核验的人脸识别组件，与肖像归属研究的目标并不贴合，因此难以判断研究员会因此选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪该仓库 README 与 issue/discussion，核实检索数据来源、匹配结果交付方式及是否有研究员实际使用反馈。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -114,6 +114,9 @@
             <strong>存在反证</strong>
           </div>
           <p>产品主张帮助用户完成：“博物馆研究员或艺术史学生在核对一幅肖像的来源与相关作品时，打开这个页面检索图像并查看匹配结果，以缩小作品归属范围”。具体痛点强度与不采用代价尚未由用户证据核验。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/Demro7/museum-lookup-vue" target="_blank" rel="noopener">museum-lookup-vue · 2026-12-15 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-20。未发现仅限该覆盖范围。 · 2026-12-20</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-21。未发现仅限该覆盖范围。 · 2026-12-21</p>
       </div>
     </div>
   </section>
@@ -226,7 +229,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E7%94%9F%E6%B4%BB">
-        AI + 生活 共 378 个 →
+        AI + 生活 共 382 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +321,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4173 个案例 · 178 份生意判断</span>
+    <span>4219 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-21</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

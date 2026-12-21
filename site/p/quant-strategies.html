@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-20</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-21</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>研究员通常自行下载 SEC 13F 与 CFTC 数据，用 Python 或 Excel 手工清洗，再逐条编写策略代码，或直接使用 QuantConnect、Backtrader 等回测框架自行搭建。</dd></div>
+      <div><dt>替代了什么</dt><dd>研究员通常自行下载 SEC 13F 与 CFTC 数据，用 Python 或 Excel 手工清洗，再逐条编写策略代码，或直接使用 QuantConnect、Backtrader 等回测框架自行搭建数据管道。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是把公开机构持仓数据与 AI 编码代理接成可复现的策略研究流水线；切入可从合规数据清洗、回测审计或面向小型基金的研究交付入手，而非直接卖交易信号。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：该仓库把 14 条公开策略说明与 10 个基于 13F/CFTC 数据的脚本打包成 AI 编码代理可直接读取的 playbook，代理据此生成可运行代码，省去从规则到回测代码的手工翻译与数据脚本搭建步骤，因此缺少工程人手的独立研究者或小型团队会在快速验证策略想法时选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪该仓库的 issue、discussion 与 README 更新，收集回测结果、数据来源说明及用户反馈，核验策略代码是否可复现运行。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：该仓库把策略规则与 13F/CFTC 数据脚本打包成 AI 编码代理可直接读取的 playbook，代理据此生成并运行策略代码，省去从规则到回测代码的手工翻译与数据脚本编写步骤；缺少工程人手的独立研究者或小型团队在需要快速把公开策略落成可回测代码时会选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集该仓库的 issue、discussion 与 README 中的回测结果、数据来源说明和可复现运行记录，核验策略代码能否实际跑通并产出可核对结果。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>量化研究员或独立交易者在回测与实盘前，需要把 AQR、Bridgewater、WorldQuant 等公开策略规则与 SEC 13F、CFTC 对冲基金持仓数据，转成可运行、可回测的策略代码并检验其表现。</p>
-      <p>公开持仓数据格式分散、策略规则需逐条手工翻译成代码，回测前的数据清洗与实现耗时且易出错；策略是否有效、数据是否可用仍需人工核验。</p>
+      <p>量化研究员或独立交易者在回测与实盘前，处理 SEC 13F 与 CFTC 公开对冲基金持仓数据，把 AQR、Bridgewater、WorldQuant 等公开策略规则转成可运行、可回测的策略代码，以完成策略筛选与验证。</p>
+      <p>公开持仓数据分散在 SEC 13F 与 CFTC 等不同来源、格式不一，策略规则需要手工翻译成代码，回测前的数据清洗与实现耗时且易出错；这是从仓库所描述的数据脚本与策略说明结构推出的痛点，尚无用户抱怨或反馈直接佐证。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决把公开策略规则与 13F/CFTC 持仓数据转成可回测代码的需求，痛点是数据清洗与规则翻译耗时易错；仓库已打包 14 条策略与 10 个数据脚本，交付路径可确定，此为工作流结构推理，策略有效性未核验。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：该仓库把 14 条公开策略说明与 10 个基于 13F/CFTC 数据的脚本打包成 AI 编码代理可直接读取的 playbook，代理据此生成可运行代码，省去从规则到回测代码的手工翻译与数据脚本搭建步骤，因此缺少工程人手的独立研究者或小型团队会在快速验证策略想法时选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪该仓库的 issue、discussion 与 README 更新，收集回测结果、数据来源说明及用户反馈，核验策略代码是否可复现运行。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决把公开持仓数据与策略规则转成可回测代码的需求，痛点在于手工清洗与翻译耗时易错；仓库已打包策略说明与 13F/CFTC 数据脚本，交付路径可确定，属工作流结构推理，策略有效性未核验。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：该仓库把策略规则与 13F/CFTC 数据脚本打包成 AI 编码代理可直接读取的 playbook，代理据此生成并运行策略代码，省去从规则到回测代码的手工翻译与数据脚本编写步骤；缺少工程人手的独立研究者或小型团队在需要快速把公开策略落成可回测代码时会选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集该仓库的 issue、discussion 与 README 中的回测结果、数据来源说明和可复现运行记录，核验策略代码能否实际跑通并产出可核对结果。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,31 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决把公开策略规则与 13F/CFTC 持仓数据转成可回测代码的需求，痛点是数据清洗与规则翻译耗时易错；仓库已打包 14 条策略与 10 个数据脚本，交付路径可确定，此为工作流结构推理，策略有效性未核验。</p>
+          <p>它解决把公开持仓数据与策略规则转成可回测代码的需求，痛点在于手工清洗与翻译耗时易错；仓库已打包策略说明与 13F/CFTC 数据脚本，交付路径可确定，属工作流结构推理，策略有效性未核验。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库星标从 280 增至 392，属关注度信号，可说明有人关注；但无 issue、讨论、用户反馈或持续使用证据，无法判断是否被留在研究工作流中。</p>
+          <p>仓库星标从 280 增至 404，属关注度信号，不能证明持续采用；公开材料没有 issue、讨论、用户反馈或客户案例说明谁在用、用后是否留存。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/Carm1ne6/quant-strategies" target="_blank" rel="noopener">quant-strategies · 2026-12-11 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源仓库未见定价、付费或商业授权路径；买方可能是自用研究者、小型基金或量化团队，属推断而非已验证事实，存在仅靠关注度而无付费路径的风险。</p>
+          <p>开源仓库未见定价、赞助或付费路径；买方可能是自用研究者、小型基金或量化团队，这是推断而非已验证事实，存在只有关注没有付费的风险。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>存在反证</strong>
           </div>
-          <p>仓库宣称 AI 代理可独立完成交易台工作，但未披露回测结果、数据来源与实盘风险边界；策略是否真实有效、数据是否可获取均未核验，交付确定性存疑。</p>
+          <p>仓库宣称 14 个策略与 10 个机器人，但未披露回测结果、数据获取方式与实盘风险边界；策略是否真实有效、代码能否复现运行均未公开，交付确定性存疑。</p>
         </article>
       </div>
     </details>
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-20。未发现仅限该覆盖范围。 · 2026-12-20</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-21。未发现仅限该覆盖范围。 · 2026-12-21</p>
       </div>
     </div>
   </section>
@@ -226,7 +229,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%95%86%E4%B8%9A">
-        AI + 商业 共 752 个 →
+        AI + 商业 共 760 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +321,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4173 个案例 · 178 份生意判断</span>
+    <span>4219 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-21</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

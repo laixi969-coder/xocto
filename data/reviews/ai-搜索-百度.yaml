@@ -1403,3 +1403,47 @@
     with follow-ups, removing query rewriting and page filtering; writing, image and reading tools stay
     on one page, cutting tool switching. PC users already using Baidu who want to search, write and create
     in one pass would choose it.'
+- id: req-full-ai-搜索-百度-2026-12-21
+  project_slug: ai-搜索-百度
+  level: full
+  reviewed_at: '2026-12-21T01:40:47Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“把百度搜索改成对话入口，边答问题边往下挖，写作做图也在同一页”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪百度 AI 搜索官方页面与帮助文档中的定价/会员说明，以及公开应用商店评价或官方客户案例，确认付费路径与真实使用反馈。
+  market: ''
+  job: 普通用户在 PC 端遇到需要多步查证或需要产出的复杂问题时，把问题丢进百度搜索，希望在同一页面里得到答案、继续追问深挖，并顺手完成写作或配图，而不必在多个标签页和工具之间来回切换。
+  job_en: A PC user with a multi-step question or a deliverable to produce drops it into Baidu search,
+    expecting an answer, follow-up digging, and writing or image output on the same page instead of hopping
+    between tabs and tools.
+  pain: 公开产品说明显示其定位是「一站式解决复杂问题」并强调「灵感探索」深入剖析问题核心，可推断痛点是传统关键词搜索只给链接列表、用户需自行拼接信息并另开写作/绘图工具，切换与整理成本高；但公开材料未给出用户抱怨、频率或不采用的具体代价，痛点强度属工作流结构推理。
+  pain_en: The public description positions it as one-stop resolution of complex questions with an 'inspiration
+    exploration' mode that digs into the core of a problem, implying the pain is that keyword search returns
+    link lists the user must stitch together and then leave for separate writing/image tools; no public
+    user complaints, frequency, or cost-of-not-solving data is given, so pain intensity is a workflow-structure
+    inference.
+  current_alternative: 旧做法是传统百度关键词搜索加人工翻页筛选，再切换到独立写作工具或绘图工具；另一类替代是直接使用其他对话式 AI 助手。公开材料未说明用户实际如何组合这些替代。
+  current_alternative_en: The old way is keyword search plus manual link sifting, then switching to standalone
+    writing or image tools; another substitute is a conversational AI assistant. Public materials do not
+    show how users actually combine these.
+  usage_reason: 推断：相较关键词搜索后自行拼接链接再换工具，它在同一页把回答、追问深挖与写作/做图串成一条动作链，省去复制粘贴和跨工具切换这一步，因此需要边查边产出的 PC 用户会在复杂问题上选择它；此为结构推理，非用户反馈事实。
+  usage_reason_en: 'Inference: versus sifting links and then switching tools, it chains answer, follow-up
+    digging, and writing/image output on one page, removing copy-paste and tool-switching steps, so PC
+    users who must research and produce in one sitting would pick it for complex questions; this is structural
+    reasoning, not user feedback.'

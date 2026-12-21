@@ -361,3 +361,53 @@
     and balance dialogue against music, reducing manual cueing and level-adjustment steps; video editors
     or sound designers who have finished a rough cut and need a reviewable audio track quickly would choose
     it in that situation.'
+- id: req-full-reelcue-2-2026-12-21
+  project_slug: reelcue-2
+  level: full
+  reviewed_at: '2026-12-21T01:44:12Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决粗剪后配乐、音效逐帧对齐与对白音乐电平平衡的需求，痛点在于手动对齐与反复调平耗时且依赖人工判断；公开说明已给出输入（成片与参考轨道）、动作（生成配乐、对齐音效、平衡电平）与交付（完整音轨供审核导出），属工作流结构推理，尚无用户痛点或采用证据。
+    evidence_ids:
+    - ev-e0ccd1a843d8c9f0
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库收藏数从 265 升至 277，说明开发者社区持续关注，但收藏与关注只属规模或关注度证据，不能证明视频编辑或声音设计师在真实工作流中持续采用，也缺少用户评价或客户案例。
+    evidence_ids:
+    - ev-e0ccd1a843d8c9f0
+    - ev-d17b6e10c3282e6d
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或单位经济；按产品形态推断，钱可能来自使用该 skill 的独立剪辑师或后期工作室（to B/to C），也可能来自 AI 代理平台分成，但这是判断而非已验证事实，缺少定价页与采购记录。
+    evidence_ids:
+    - ev-e0ccd1a843d8c9f0
+  - gate: truth
+    status: insufficient
+    reason: 公开说明承诺输出完整音轨供人工审核后导出，但缺少可复现的实测、部署文档或 issue 讨论来核验逐帧对齐精度、对白与音乐电平平衡的稳定性，以及人工审核与安全边界是否被明确界定。
+    evidence_ids:
+    - ev-e0ccd1a843d8c9f0
+  next_validation: 追踪 ReelCue 公开仓库的 issue、discussion 与 README 部署文档，确认是否有真实剪辑师或声音设计师报告逐帧对齐与电平平衡的实际交付结果及替代的旧流程。
+  market: ''
+  job: 视频编辑或声音设计师在完成粗剪后，把成片和参考音轨交给 ReelCue，由 AI 代理生成匹配配乐、把音效逐帧对齐到画面切换点、自动平衡对白与音乐电平，输出完整音轨供人工审核后导出。
+  job_en: After a rough cut, a video editor or sound designer hands the cut and a reference track to ReelCue;
+    the AI agent generates matching score, frame-aligns sound effects to picture cuts, and balances dialogue
+    against music, delivering a full audio track for human review and export.
+  pain: 公开材料只给出产品能力，没有用户抱怨或案例；从工作流结构推断，痛点在于粗剪后配乐与音效需要逐帧手动对齐、对白与音乐电平需反复试听调整，且参考轨道与成片之间的匹配依赖人工判断，不解决则后期音轨制作耗时且一致性难保证。
+  pain_en: Public materials state only product capability, with no user complaints or cases; inferred
+    from workflow structure, the pain is that post-rough-cut scoring and SFX require frame-by-frame manual
+    alignment and repeated listening to balance dialogue against music, while matching a reference track
+    to the cut relies on human judgment; leaving it unsolved makes audio finishing slow and consistency
+    hard to guarantee.
+  current_alternative: 公开材料未说明现有替代方式；按行业常规推断，用户目前依赖 NLE 或 DAW 手动铺配乐、逐帧拖拽音效、手动调整对白与音乐电平，或外包给声音设计师完成。
+  current_alternative_en: Public materials do not describe current alternatives; by industry convention,
+    users currently lay in score manually in an NLE or DAW, drag SFX frame by frame, adjust dialogue and
+    music levels by hand, or outsource the work to a sound designer.
+  usage_reason: 推断：相较手动在 NLE/DAW 中逐帧对齐与反复调平，ReelCue 以参考轨道为输入自动生成配乐、把音效对齐到画面切换点并平衡对白与音乐电平，减少逐帧拖拽和反复试听调平这两步负担，因此时间紧、需要快速产出可用音轨的剪辑师或小团队会在粗剪后选择它。
+  usage_reason_en: 'Inference: compared with manual frame-by-frame alignment and repeated level balancing
+    in an NLE/DAW, ReelCue takes a reference track as input to auto-generate score, align SFX to picture
+    cuts, and balance dialogue against music, removing the frame-dragging and repeated listening steps;
+    editors or small teams under time pressure who need a usable track quickly would choose it after a
+    rough cut.'

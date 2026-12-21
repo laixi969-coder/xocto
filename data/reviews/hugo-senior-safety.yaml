@@ -40,3 +40,50 @@
   usage_reason_en: 'Inference: hugo-senior-safety places face search and deepfake detection on one page
     with short guided steps, reducing the burden of finding tools and explaining the process, so family
     members receiving suspicious photos would choose it before verifying.'
+- id: req-full-hugo-senior-safety-2026-12-21
+  project_slug: hugo-senior-safety
+  level: full
+  reviewed_at: '2026-12-21T01:42:31Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决老年人和家属收到陌生人照片时难以判断是否盗用或深度伪造的需求，痛点在于肉眼无法分辨且误信会导致转账或信息泄露；旧做法是肉眼判断、电话核实或口头提醒。此为工作流结构推理，仓库仅证明组件存在。
+    evidence_ids:
+    - ev-2c81e6006e102bc9
+  - gate: consensus
+    status: insufficient
+    reason: 仓库有 68 个 star，仅反映开发者关注度，不能归因到老年用户或家属的实际使用；公开材料缺少用户反馈、案例或使用记录说明该场景是否被真实采用。
+    evidence_ids:
+    - ev-2c81e6006e102bc9
+  - gate: model
+    status: insufficient
+    reason: 这是开源 Hugo shortcode 仓库，公开材料未说明付费路径、服务交付方式或由谁承担检测成本；人脸搜索与深度伪造检测依赖 FaceOnLive 等外部能力，商业归属未披露。
+    evidence_ids:
+    - ev-2c81e6006e102bc9
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未给出检测组件的准确率、误判率或可复现实测，也未说明检测结果如何转化为人工确认步骤；对老年用户而言误判风险直接决定承诺能否确定性交付。
+    evidence_ids:
+    - ev-2c81e6006e102bc9
+  next_validation: 追踪该仓库的 issue、discussion 与 README 更新，收集检测组件准确率、误判案例及老年用户或家属实际使用的公开记录。
+  market: ''
+  job: 老年人和家属在收到陌生人发来的照片（如自称亲友、投资顾问或网恋对象）时，需要判断这张照片是否盗用他人或经过深度伪造，以决定是否继续联系、转账或提供个人信息。
+  job_en: When older adults and their family members receive a photo from a stranger (e.g. a self-described
+    relative, investment adviser or online partner), they need to judge whether the photo is stolen or
+    deepfaked before continuing contact, transferring money or sharing personal information.
+  pain: 公开材料只说明页面提供人脸搜索与深度伪造检测组件，未记录用户抱怨；从任务结构推断，老年人凭肉眼难以分辨合成或盗用照片，家属也缺少现成检测入口，误信照片的后果是转账或泄露信息。
+  pain_en: Public material only describes the face-search and deepfake-detection widgets, with no recorded
+    user complaints; inferred from task structure, older adults cannot reliably spot synthetic or stolen
+    photos by eye and families lack a ready detection entry point, with the consequence of trusting a
+    photo being money transfers or leaked information.
+  current_alternative: 公开材料未描述旧做法；按常见流程推断，家属通常靠肉眼观察、打电话或视频核实，或口头提醒老人不要轻信陌生人。
+  current_alternative_en: Public material does not describe prior practice; inferred from common workflows,
+    families typically rely on visual inspection, phone or video verification, or verbal reminders not
+    to trust strangers.
+  usage_reason: 推断：相较肉眼判断和电话核实，该页面把人脸搜索与深度伪造检测放在同一处并用简短步骤引导，家属在收到可疑照片时无需自行寻找并解释多个工具，可直接得到检测结果作为核实依据，因此会在转账前选择它。
+  usage_reason_en: 'Inference: compared with visual judgment and phone verification, the page puts face
+    search and deepfake detection in one place with short guided steps, so a family member receiving a
+    suspicious photo need not locate and explain several tools and can obtain a detection result as verification
+    evidence before any transfer.'

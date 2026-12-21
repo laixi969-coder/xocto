@@ -366,3 +366,54 @@
     query style-specific samples and receive a moodboard and palette directly, removing the developer''s
     step of picking and relaying the style and making the injected reference checkable; independent developers
     who need an agent to produce pages in a specified style would choose it when building a site.'
+- id: req-full-designtaste-2026-12-21
+  project_slug: designtaste
+  level: full
+  reviewed_at: '2026-12-21T01:41:33Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 AI 编码代理缺乏设计判断、生成页面同质化的问题：开发者需手动浏览灵感站再口头描述风格，筛选与转述负担重且易失真。公开材料显示产品以人工筛选参考库和零认证 MCP 服务把风格样例直接注入代理上下文，交付路径可确定；此为工作流结构推理，尚无用户痛点或采用反馈佐证。
+    evidence_ids:
+    - ev-fc8e2308547ed8e4
+    - ev-13d34c66a5ba032c
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 362 增至 377，说明英文开发者社区持续关注，但星标只反映关注度，不能证明目标用户已把 MCP 查询纳入日常生成流程；缺少 issue、discussion 或用户反馈说明谁在何种场景实际使用。
+    evidence_ids:
+    - ev-fc8e2308547ed8e4
+    - ev-13d34c66a5ba032c
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或收入路径；零认证开放 MCP 与开源仓库暗示可能走免费引流或 to VC 路线，但这是判断而非已验证事实，缺少付费或采购证据。
+    evidence_ids:
+    - ev-fc8e2308547ed8e4
+  - gate: truth
+    status: insufficient
+    reason: 产品承诺代理可通过 MCP 查询风格样例并返回 moodboard 与配色参考，但公开材料未提供部署文档、可复现实测或交付结果，无法确认查询稳定性、参考质量及人工筛选边界是否可靠。
+    evidence_ids:
+    - ev-fc8e2308547ed8e4
+    - ev-13d34c66a5ba032c
+  next_validation: 追踪 designtaste 仓库的 issue 与 discussion，确认是否有开发者报告实际将 MCP 查询接入 AI 编码代理工作流、替代了手动浏览灵感站，以及查询返回的参考是否被用于生成页面。
+  market: ''
+  job: 独立开发者或前端开发者在用 AI 编码代理生成网站页面时，需要把具体的设计风格、配色和版式参考注入代理上下文，让代理产出符合预期的界面，而不是自行猜测设计方向。
+  job_en: Independent developers or frontend developers using AI coding agents to generate website pages
+    need to inject concrete design style, color, and layout references into the agent context so the agent
+    produces the intended interface instead of guessing design direction.
+  pain: AI 编码代理缺乏设计判断，容易生成通用、同质化的页面；开发者若手动浏览 Dribbble 等灵感站再口头描述风格，需要反复筛选、截图和转述，且描述与视觉参考之间容易失真。
+  pain_en: AI coding agents lack design judgment and tend to produce generic, homogeneous pages; if developers
+    manually browse inspiration sites like Dribbble and then verbally describe a style, they must repeatedly
+    filter, screenshot, and paraphrase, and the description often diverges from the visual reference.
+  current_alternative: 开发者手动浏览 Dribbble、Behance 等灵感站，截图或收藏后以文字提示词向 AI 代理描述风格；或直接接受代理的默认输出再反复修改。
+  current_alternative_en: Developers manually browse inspiration sites such as Dribbble or Behance, screenshot
+    or bookmark references, and describe the style to the AI agent in text prompts; or accept the agent's
+    default output and iterate repeatedly.
+  usage_reason: 推断：相较手动浏览再口头转述，designtaste 通过零认证 MCP 服务让代理直接查询经人工筛选的风格样例，并把 moodboard 与配色参考注入生成上下文，省去开发者筛选、截图和转述风格这一步，使代理拿到的参考与最终页面风格更一致；因此正在用
+    AI 代理搭建网站、又对视觉风格有要求的独立开发者会在生成页面前选择它。
+  usage_reason_en: 'Inference: compared with manual browsing and verbal paraphrase, designtaste lets the
+    agent query human-curated style samples directly through a zero-auth MCP server and inject moodboard
+    and color references into the generation context, removing the developer''s filtering, screenshotting,
+    and paraphrasing step and making the reference the agent receives more consistent with the final page
+    style; independent developers building sites with AI agents who care about visual style wo'

@@ -276,3 +276,53 @@
     so engineers can locate decision points by chapter during project kickoff and architecture review,
     cutting cross-source comparison and missed evaluation steps; the star growth from 69 to 86 shows attention,
     not sustained use.'
+- id: req-full-llm-application-system-design-2026-12-21
+  project_slug: llm-application-system-design
+  level: full
+  reviewed_at: '2026-12-21T01:42:48Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的需求是把 LLM 应用从推理到评估运维的设计知识集中成一份可查参考，痛点是知识分散、口径不一且评估运维易被跳过；仓库说明覆盖这些环节，属工作流结构推理，尚无用户抱怨或案例佐证痛点强度。
+    evidence_ids:
+    - ev-97f36b2fb1ee75ae
+    - ev-663f0c1b12880402
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 81 增至 88，说明有开发者关注并收藏，但星标只反映关注度，不能证明目标工程师已把它用于实际项目或持续查阅；缺少 issue、讨论或使用反馈。
+    evidence_ids:
+    - ev-97f36b2fb1ee75ae
+    - ev-663f0c1b12880402
+  - gate: model
+    status: insufficient
+    reason: 公开材料未显示定价、赞助、企业培训或任何付费路径，钱可能来自 to C 读者或 to B 团队采购，这是判断而非已验证事实；开源文档类项目存在靠关注度而非付费支撑的风险。
+    evidence_ids:
+    - ev-522fb7abc4e814c5
+  - gate: truth
+    status: insufficient
+    reason: 仓库说明列出覆盖主题，但未见目录结构、更新记录或可复现实测，无法确认内容是否持续维护、能否稳定交付可靠设计指导，也未说明安全与人工边界。
+    evidence_ids:
+    - ev-97f36b2fb1ee75ae
+  next_validation: 追踪该 公开代码仓库 仓库的 issue、discussion 与提交记录，确认是否有工程师报告按指南完成设计或指出章节缺口，以核验实际使用与内容维护情况。
+  market: ''
+  job: LLM 应用工程师或技术负责人在新项目启动、需要把推理、上下文、检索、工具调用、agent 编排、评估与运维串成一套可落地架构时，处理散落在技术博客、会议演讲与框架文档中的零散材料，要产出一份团队可共同遵循的系统设计参考。
+  job_en: An LLM application engineer or tech lead starting a new project must turn scattered blog posts,
+    conference talks and framework docs into one coherent architecture reference covering inference, context,
+    retrieval, tooling, agents, evaluation and operations.
+  pain: 公开材料只给出该指南覆盖的主题范围，未提供用户抱怨或案例；从工作流结构推断，痛点是同一套设计决策分散在多个来源、版本与口径不一，团队需反复检索比对，且评估与运维环节常被遗漏，导致上线后可靠性问题返工。
+  pain_en: Public materials only state the guide's topic coverage, with no user complaints or cases; by
+    workflow inference the pain is that design decisions are scattered across sources with inconsistent
+    versions, forcing repeated cross-checking, while evaluation and operations are often skipped, causing
+    reliability rework after launch.
+  current_alternative: 公开材料未记录用户当前做法；结构上可推断的替代是自行拼凑技术博客、会议演讲、框架官方文档与内部 wiki，或直接照搬某个框架的示例工程。
+  current_alternative_en: Public materials do not record current user practice; the structurally inferred
+    alternative is stitching together blog posts, conference talks, framework docs and internal wikis,
+    or copying a framework's sample project.
+  usage_reason: 推断：相较逐篇检索博客与会议材料，该指南把推理、检索、工具、agent、评估与运维放在同一份按主题组织的参考中，用户可在设计评审前一次定位到对应章节，减少跨来源比对与遗漏评估环节的负担；正在做架构选型或需要统一团队口径的工程师更可能选择它。
+  usage_reason_en: 'Inference: compared with searching blog posts and talks one by one, the guide places
+    inference, retrieval, tooling, agents, evaluation and operations in one topically organized reference,
+    so a user can locate the relevant section before a design review, cutting cross-source comparison
+    and the risk of skipping evaluation; engineers doing architecture selection or aligning a team are
+    more likely to choose it.'

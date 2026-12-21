@@ -82,21 +82,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-20</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-21</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>使用 AutoCAD、ODA 工具或人工在图纸中测量、统计材料并比对版本，再把结果整理成表格或 PDF；无许可时往往先转换格式或请人代看。</dd></div>
+      <div><dt>替代了什么</dt><dd>使用 AutoCAD、天正、ODA 工具或人工在图纸中测量、统计材料并比对版本，再把结果整理成表格或 PDF；公开材料未提供其他替代方案的对比数据。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是 CAD 图纸开始通过 MCP 和命令行进入 AI 编程工作流，模型可直接处理工程文件而非只生成文字。切入可从中小工程、制造企业的算量与审图环节进入，按图纸或报告交付，但需先证明几何精度和可复核性。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：它把图纸读取、测量、材料清单和差异检查放进 AI 编程环境，省去先安装 CAD 软件、转换格式再人工逐项核对的步骤；需要快速处理 DWG/DXF 且缺少 CAD 许可的工程或制造团队可能因此选择它。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：它把图纸读取、测量、材料清单和差异检查放进 AI 编程环境，减少先安装 CAD 软件、转换格式再人工逐项核对的步骤；需要快速处理 DWG/DXF 且缺少 CAD 许可的工程或制造团队可能因此选择它。仓库星标增长只说明开发者关注，不能证明持续使用。</dd></div>
       <div><dt>风险与下一步核验</dt><dd>收集仓库 issue、讨论或可复现实测，核验 DWG/DXF 算量、审图和改图结果的精度及人工复核边界。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>工程或制造团队收到 DWG/DXF 图纸后，在 Claude Code、Cursor 等 AI 编程环境中让模型读取图纸，完成算量、材料清单、尺寸与差异检查、审图，并在没有 AutoCAD 或 ODA 的机器上改图、导出矢量 PDF。</p>
-      <p>公开材料显示，图纸算量、审图和改图通常要依赖 AutoCAD、ODA 或人工逐项核对，许可成本、格式转换和重复检查拖慢交付；没有这些工具时团队难以直接处理 DWG/DXF。这是从产品说明与旧流程推出的结构判断，尚无用户抱怨或客户案例佐证。</p>
+      <p>工程或制造团队收到 DWG/DXF 图纸后，在 Claude Code、Cursor 等 AI 编程环境中读取图纸，完成材料清单、尺寸提取、算量、审图或差异检查，并导出矢量 PDF 或 GIS 瓦片；设计人员在没有 AutoCAD 或 ODA 的环境中修改图纸并导出矢量 PDF。</p>
+      <p>公开仓库说明该工具面向“不装 AutoCAD/天正看 DWG”“自动算量”“AI 审图查假尺寸”“DWG 批量转 PDF”等任务，表明图纸处理通常依赖 CAD 软件许可、格式转换和人工逐项核对；没有这些工具时，团队难以直接读取和测量 DWG/DXF。这是从产品说明与工作流结构作出的推断，尚无用户抱怨或客户案例直接佐证。</p>
       <strong>值得试用</strong>
     </details>
 
@@ -104,7 +104,7 @@
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">公开事实</span><p>它解决工程图纸算量、审图和改图依赖 CAD 软件及人工核对的问题，输入、动作和交付可还原；具体精度仍待核验。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：它把图纸读取、测量、材料清单和差异检查放进 AI 编程环境，省去先安装 CAD 软件、转换格式再人工逐项核对的步骤；需要快速处理 DWG/DXF 且缺少 CAD 许可的工程或制造团队可能因此选择它。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：它把图纸读取、测量、材料清单和差异检查放进 AI 编程环境，减少先安装 CAD 软件、转换格式再人工逐项核对的步骤；需要快速处理 DWG/DXF 且缺少 CAD 许可的工程或制造团队可能因此选择它。仓库星标增长只说明开发者关注，不能证明持续使用。</p></div>
         <div><span class="field-k">会改变判断的未知</span><p>收集仓库 issue、讨论或可复现实测，核验 DWG/DXF 算量、审图和改图结果的精度及人工复核边界。</p></div>
       </div>
       <div class="gate-audit">
@@ -120,7 +120,10 @@
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库星标从128增至602，说明开发者关注上升，但没有用户评价或客户案例证明工程团队已持续采用。</p>
+          <p>仓库星标从 411 增至 628，说明开发者关注上升，但没有用户评价或客户案例证明工程团队已持续采用。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/daugf2527/maiyulao-cad" target="_blank" rel="noopener">maiyulao-cad · 2026-12-09 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -135,6 +138,9 @@
             <strong>证据不足</strong>
           </div>
           <p>材料未说明算量、审图和改图的精度、人工复核边界及错误责任，尚不能确认交付可确定性发生。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/daugf2527/maiyulao-cad" target="_blank" rel="noopener">maiyulao-cad · 2026-12-09 ↗</a>
+          </div>
         </article>
       </div>
     </details>
@@ -157,7 +163,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-20。未发现仅限该覆盖范围。 · 2026-12-20</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-21。未发现仅限该覆盖范围。 · 2026-12-21</p>
       </div>
     </div>
   </section>
@@ -183,15 +189,15 @@
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://github.com/daugf2527/maiyulao-cad" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">maiyulao-cad</span>
-        <span class="row-desc">开源信息 · 工程或制造团队收到 DWG/DXF 图纸后，可在 Claude Code、Cursor 等 AI 编程环境中调用 maiyulao-cad，让模型读取图纸并执行绘图、改图、算量、审图、材料清单和差异检查，再输出尺寸、矢量 PDF 或 GIS 瓦片；无需 AutoCAD 或 ODA。具体交付质量与人工复核边界仍待核验。</span>
-        <span class="row-tail">2026-12-09</span>
-      </div></a></li>
       <li><a href="https://www.sas.com/en_us/insights/analytics/what-is-artificial-intelligence.html" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">sas.com</span>
         <span class="row-desc">市场对照</span>
         <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://github.com/daugf2527/maiyulao-cad" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">maiyulao-cad</span>
+        <span class="row-desc">开源信息 · 工程或制造团队收到 DWG/DXF 图纸后，可在 Claude Code、Cursor 等 AI 编程环境中调用 maiyulao-cad，让模型读取图纸并执行绘图、改图、算量、审图、材料清单和差异检查，再输出尺寸、矢量 PDF 或 GIS 瓦片；无需 AutoCAD 或 ODA。具体交付质量与人工复核边界仍待核验。</span>
+        <span class="row-tail">2026-12-09</span>
       </div></a></li>
     </ul>
   </section>
@@ -231,7 +237,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1235 个 →
+        AI + 开发 共 1246 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -323,7 +329,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4173 个案例 · 178 份生意判断</span>
+    <span>4219 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-21</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

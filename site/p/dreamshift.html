@@ -83,59 +83,59 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-20</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 商业验证 · 2026-12-21</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开证据显示用户当前替代方式是游玩 Minecraft 原版或其他恐怖模组；没有材料说明运营人员如何用人工复制粘贴或云端代理完成跨系统任务。</dd></div>
+      <div><dt>替代了什么</dt><dd>在本地终端手动启动并盯着 Claude Code、Codex 等代理逐步执行，或使用云端托管代理服务并接受代码与凭据外置。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
-      <div><dt>xOcto 的判断</dt><dd><strong>解决问题，但需求刚性不足</strong>
+      <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势：代理从对话式问答转向后台持续执行，并强调自托管与自带模型以回应数据顾虑。切入：从需要登录多个后台系统的运营、行政和客服跟进环节进入，卖点放在自托管与人工确认边界，而非通用代理平台。</p></dd></div>
-      <div><dt>使用理由</dt><dd>无法从公开证据判断用户为何会选择该产品：现有页面只说明玩家会进入 Dreamspace 体验恐怖氛围，未提供任何后台代理、自托管或跨系统交付的使用理由。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 dreamshift 官方仓库或官网是否发布后台代理产品的部署文档、issue 讨论或客户案例，以确认摘要所述产品与 Minecraft 模组是否为同一项目。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较本地终端需保持会话并逐步盯守，dreamshift 把代理放到自有服务器上 24/7 运行并在需要人工时主动询问，减少“守着终端等结果”这一步；相较云端代理，自托管让代码与登录凭据留在自己的服务器上，因此重视数据边界又需要长时无人值守编码代理的小团队会选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集 dreamshift 官方仓库的 issue 与 discussion，查看用户对代理无人值守执行可靠性、权限隔离与人工确认边界的公开反馈。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>候选摘要声称运营或行政人员处理跨系统重复任务时，让后台代理登录工具并执行多步操作，只交回待确认项；但公开证据中同名项目均为 Minecraft 恐怖模组，无法确认该任务对应真实产品。</p>
-      <p>公开材料只描述 Minecraft 玩家探索 Dreamspace 的体验，没有跨系统重复操作耗时、凭据托管顾虑或人工盯守代理的痛点证据；摘要中的痛点无法由现有证据支持。</p>
-      <strong>值得拆解</strong>
+      <p>小团队负责人或开发者把 Claude Code、Codex 等编码代理部署在自己的服务器上，让它们在无人值守时持续处理多步开发任务，只在代理需要人工决策时通过网页或手机端介入确认。</p>
+      <p>公开材料只说明代理会“工作到完成并在需要时询问”，未直接陈述用户痛点；结构推理是：本地运行编码代理需要终端常开、会话中断后任务停摆，而云端代理又要求把代码与凭据交给第三方，用户需要在持续盯守与数据边界之间取舍。</p>
+      <strong>值得深入研究</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>运营或行政人员在处理跨系统重复任务时，把工具登录与连接器交给 dreamshift 的后台代理，由它持续执行多步操作，只把需要人工确认的部分交回；自托管、支持任意模型，具体交付流程仍待核验。</p></div>
-        <div><span class="field-k">工作流推理</span><p>无法从公开证据判断用户为何会选择该产品：现有页面只说明玩家会进入 Dreamspace 体验恐怖氛围，未提供任何后台代理、自托管或跨系统交付的使用理由。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 dreamshift 官方仓库或官网是否发布后台代理产品的部署文档、issue 讨论或客户案例，以确认摘要所述产品与 Minecraft 模组是否为同一项目。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决的是编码代理需人工盯守、会话中断即停摆、云端托管又涉及代码与凭据外置的需求；官网公开说明可在自有服务器 24/7 运行 Claude Code、Codex 等代理并只在需要时询问，旧做法是本地终端逐步监督或云端托管，结构推理成立，但缺少用户痛点自述。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较本地终端需保持会话并逐步盯守，dreamshift 把代理放到自有服务器上 24/7 运行并在需要人工时主动询问，减少“守着终端等结果”这一步；相较云端代理，自托管让代码与登录凭据留在自己的服务器上，因此重视数据边界又需要长时无人值守编码代理的小团队会选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集 dreamshift 官方仓库的 issue 与 discussion，查看用户对代理无人值守执行可靠性、权限隔离与人工确认边界的公开反馈。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">价值</span>
-            <strong>存在反证</strong>
+            <strong>已有支持</strong>
           </div>
-          <p>产品主张帮助用户完成：“运营或行政人员在处理跨系统重复任务时，把工具登录与连接器交给 dreamshift 的后台代理，由它持续执行多步操作，只把需要人工确认的部分交回；自托管、支持任意模型，具体交付流程仍待核验”。具体痛点强度与不采用代价尚未由用户证据核验。</p>
+          <p>它解决的是编码代理需人工盯守、会话中断即停摆、云端托管又涉及代码与凭据外置的需求；官网公开说明可在自有服务器 24/7 运行 Claude Code、Codex 等代理并只在需要时询问，旧做法是本地终端逐步监督或云端托管，结构推理成立，但缺少用户痛点自述。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>价值闸门未通过，共识闸门未进入。</p>
+          <p>官网仅陈述产品能力，未提供用户评价、客户案例或持续使用数据；Modrinth 与 CurseForge 上的 Dreamshift 是同名 Minecraft 恐怖模组，与该项目无关，不能作为采用或关注证据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>价值闸门未通过，模式闸门未进入。</p>
+          <p>官网定位为开源 AI 工作区，未披露定价、付费档位或商业支持；钱可能来自小团队自托管后的企业支持或托管服务，但这是判断而非已验证事实，且缺少付费路径公开证据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
-            <strong>证据不足</strong>
+            <strong>存在反证</strong>
           </div>
-          <p>价值闸门未通过，求真闸门未进入。</p>
+          <p>官网称代理在自有服务器上使用用户工具与登录凭据持续执行，但未公开权限隔离、误操作回滚或人工确认边界文档；交付确定性依赖代理在无人值守下的可靠性，目前无公开证据核验。</p>
         </article>
       </div>
     </details>
@@ -158,7 +158,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-20。未发现仅限该覆盖范围。 · 2026-12-20</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-21。未发现仅限该覆盖范围。 · 2026-12-21</p>
       </div>
     </div>
   </section>
@@ -184,11 +184,6 @@
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://dreamshift.dev" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">dreamshift</span>
-        <span class="row-desc">开源信息 · 运营或行政人员在处理跨系统重复任务时，把工具登录与连接器交给 dreamshift 的后台代理，由它持续执行多步操作，只把需要人工确认的部分交回；自托管、支持任意模型，具体交付流程仍待核验。</span>
-        <span class="row-tail">2026-12-04</span>
-      </div></a></li>
       <li><a href="https://www.curseforge.com/minecraft/mc-mods/dreamshift" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">curseforge.com</span>
         <span class="row-desc">用户痛点</span>
@@ -198,6 +193,16 @@
         <span class="row-name">modrinth.com</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://dreamshift.dev/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">dreamshift.dev</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://dreamshift.dev" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">dreamshift</span>
+        <span class="row-desc">开源信息 · 运营或行政人员在处理跨系统重复任务时，把工具登录与连接器交给 dreamshift 的后台代理，由它持续执行多步操作，只把需要人工确认的部分交回；自托管、支持任意模型，具体交付流程仍待核验。</span>
+        <span class="row-tail">2026-12-04</span>
       </div></a></li>
       <li><a href="https://www.multision.dev/dreamshift" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">multision.dev</span>
@@ -242,7 +247,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E6%95%88%E7%8E%87">
-        AI + 效率 共 640 个 →
+        AI + 效率 共 649 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -334,7 +339,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4173 个案例 · 178 份生意判断</span>
+    <span>4219 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-21</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

@@ -86,55 +86,64 @@
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料尚未说明用户目前如何完成这项工作、它实际替代了什么。</dd></div>
+      <div><dt>替代了什么</dt><dd>Blender 内置的材质编辑、雕刻笔刷、UV 展开与贴图绘制，或把模型导出到外部 AI 生成工具再导回；这些做法需要手动限定范围，或依赖 API key 与云端上传。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
-      <div><dt>xOcto 的判断</dt><dd><strong>问题已识别，需求强度未明</strong>
+      <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势：3D 局部编辑正在替代全模型重跑，本地推理去掉了 API 成本和隐私顾虑。切入：面向独立游戏工作室和 Blender+ZBrush 混合管线，按每批可交付的贴图或雕刻结果收费，或做团队协作版。</p></dd></div>
-      <div><dt>使用理由</dt><dd>用户要完成的任务是：3D 美术师、独立游戏开发者；现有材料尚未说明，用户相较原有做法为什么会选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>公开补证：追踪项目文档、issue 和 discussion，确认谁在何种强场景部署、替代了什么旧流程。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较手动重做局部，产品让用户直接框选或点选目标区域后由本地模型执行改动，省去重新展开 UV、重画贴图或整模重生成再裁切的步骤，并因无需 API key、数据不出本机而降低配置与上传负担；需要频繁做局部变体（换材质、换风格、替换部件）的美术师在迭代阶段更可能选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪该 公开代码仓库 仓库的 issue、discussion 与 README 更新，确认用户报告的实际使用场景、局部编辑的交付质量与失败边界。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>3D 美术师、独立游戏开发者</p>
-      <p>它试图减少完成这项任务时的摩擦；公开用户材料尚未说明不解决的具体代价、发生频率或后果。</p>
-      <strong>值得拆解</strong>
+      <p>3D 美术师或独立游戏开发者在 Blender 中制作角色或场景时，需要只改动模型的某个局部（如某个面、某块区域或某个物体）的材质、风格、雕刻形态或替换该部件，同时保持模型其余部分不变。</p>
+      <p>公开材料只说明产品能做什么，未直接记录用户抱怨；从工作流结构推断，局部改材质或改风格通常要重新展开 UV、重画贴图或重做雕刻，改动容易波及未选中区域，返工成本高，且依赖外部 AI 服务需要 API key 与上传模型，带来配置与数据外泄顾虑。</p>
+      <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>Blender 用户在制作角色或场景时，框选或点选模型的一个面/区域，工具在本地对该区域执行换材质、改风格、雕刻或替换，未选中部分保持不变；无需 API key，数据不出本机。</p></div>
-        <div><span class="field-k">工作流推理</span><p>用户要完成的任务是：3D 美术师、独立游戏开发者；现有材料尚未说明，用户相较原有做法为什么会选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>公开补证：追踪项目文档、issue 和 discussion，确认谁在何种强场景部署、替代了什么旧流程。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决 Blender 用户只改模型局部（换材质、改风格、雕刻、替换部件）而不动其余部分的需求；痛点在于局部改动通常要重做 UV、贴图或雕刻且易波及未选中区域，本地运行还免去 API key 与上传。此为工作流结构推理，公开材料未含用户抱怨或采用数据。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较手动重做局部，产品让用户直接框选或点选目标区域后由本地模型执行改动，省去重新展开 UV、重画贴图或整模重生成再裁切的步骤，并因无需 API key、数据不出本机而降低配置与上传负担；需要频繁做局部变体（换材质、换风格、替换部件）的美术师在迭代阶段更可能选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪该 公开代码仓库 仓库的 issue、discussion 与 README 更新，确认用户报告的实际使用场景、局部编辑的交付质量与失败边界。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">价值</span>
-            <strong>证据不足</strong>
+            <strong>已有支持</strong>
           </div>
-          <p>产品主张帮助用户完成：“Blender 用户在制作角色或场景时，框选或点选模型的一个面/区域，工具在本地对该区域执行换材质、改风格、雕刻或替换，未选中部分保持不变；无需 API key，数据不出本机”。具体痛点强度与不采用代价尚未由用户证据核验。</p>
+          <p>它解决 Blender 用户只改模型局部（换材质、改风格、雕刻、替换部件）而不动其余部分的需求；痛点在于局部改动通常要重做 UV、贴图或雕刻且易波及未选中区域，本地运行还免去 API key 与上传。此为工作流结构推理，公开材料未含用户抱怨或采用数据。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/onuncapca1973/patchmind-free-api-for-blender" target="_blank" rel="noopener">github.com · 2026-12-07 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>已有采用或关注仍应记录，但不能替代痛点证据；公开代码仓库记录为 718 个收藏、8 个复刻；这说明社区注意到它，但不足以证明目标用户会持续使用或付费。</p>
+          <p>仓库收藏从 437 增至 718，说明社区关注度上升，但收藏只反映关注而非持续使用；公开材料缺少 issue、discussion 或用户反馈，无法判断目标美术师是否在真实项目中反复使用。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/onuncapca1973/patchmind-free-api-for-blender" target="_blank" rel="noopener">github.com · 2026-12-07 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>付费主体、定价与单位经济尚未核验；这是商业证据缺口，不反推问题不存在。</p>
+          <p>项目以免费、无需 API key 为卖点，公开材料未说明付费主体、定价或收入路径；这是商业证据缺口，不反推需求不存在。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/onuncapca1973/patchmind-free-api-for-blender" target="_blank" rel="noopener">github.com · 2026-12-07 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>交付能否稳定发生、以及人工与安全边界，尚缺可复现的公开证据。</p>
+          <p>产品承诺本地对选中区域执行换材质、改风格、雕刻或替换且未选中部分不变，但公开材料缺少可复现的交付结果、失败案例或人工边界说明，交付确定性尚未核验。</p>
         </article>
       </div>
     </details>
@@ -157,7 +166,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-14。未发现仅限该覆盖范围。 · 2026-12-14</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-21。未发现仅限该覆盖范围。 · 2026-12-21</p>
       </div>
     </div>
   </section>
@@ -226,7 +235,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%88%9B%E4%BD%9C">
-        AI + 创作 共 497 个 →
+        AI + 创作 共 505 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +327,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4173 个案例 · 178 份生意判断</span>
+    <span>4219 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-21</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

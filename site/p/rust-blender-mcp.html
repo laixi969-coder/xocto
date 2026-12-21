@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-20</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-21</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未直接描述旧流程；可推断的替代方式是使用现有 Python 版 Blender MCP 桥接、在 Blender 内手动执行脚本，或由建模师逐步手动操作并自行在 AI 对话与 Blender 之间切换。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未描述旧流程；结构上可推断的替代是原版 Python Blender MCP 桥接层、直接在 Blender 内手动执行建模步骤，或让 AI 只生成脚本再由人粘贴运行。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>MCP 生态正让 AI 助手直接操控专业 3D 软件成为标配，瓶颈从模型能力转向桥接层性能。切入：面向 3D 外包工作室或游戏资产管线，按交付资产数收费的 AI 建模代理；Rust 性能层是可复制机制，行业专属指令集与质检环节是壁垒。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较 Python 桥接的旧做法，rust-blender-mcp 以 Rust 重写 MCP 桥接层，把单次工具调用的往返开销压低，使一次 AI 指令触发的多步建模调用不必逐步等待，从而减少批处理中的等待与窗口切换；需要连续执行大量工具调用的建模师或独立开发者会在批量资产任务中选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 rust-blender-mcp 仓库的 issue、discussion 与 README 基准测试章节，确认是否有可复现的延迟对比数据及真实用户部署场景记录。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较原版 Python 桥接层，Rust 重写把单次工具调用延迟压缩约 20 倍，使 AI 连续下发的一串建模指令能在可接受时间内跑完，减少等待与手动切换窗口的步骤；因此已在用 AI 驱动 Blender 做批量资产操作的用户会在多步指令场景下选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪该 公开代码仓库 仓库的 README 基准测试数据、issue 与 discussion，确认是否有用户报告实际部署场景、延迟对比结果及替代的旧流程。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>3D 建模师或独立游戏开发者在 Blender 中通过 AI 助手批量执行多步建模指令（如批量生成、调整、导出资产）时，需要让助手连续调用 Blender 工具而不被单次调用延迟拖住，从而在可接受时间内完成一批资产操作。</p>
-      <p>公开材料只给出“20x faster tool calls”这一产品声明，未提供用户抱怨或案例；从工作流结构推断，多步 AI 驱动建模中每次工具调用都要经过桥接层往返，调用次数一多，等待时间线性累积，用户被迫在 AI 对话与 Blender 窗口间反复切换或手动补做步骤。</p>
+      <p>3D 建模师或独立游戏开发者在 Blender 中借助 AI 助手执行多步建模指令（批量创建、修改、整理资产）时，需要让 AI 的每次工具调用快速返回，以便连续完成一串建模操作而不必手动在窗口间切换。</p>
+      <p>公开材料只给出“20x faster tool calls”这一产品主张，未提供用户抱怨或延迟实测；从工作流结构推断，AI 驱动的多步建模会把单次调用延迟乘以调用次数，桥接层慢会让批量资产操作卡在等待上，用户被迫退回手动操作或拆成多次会话。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决的是 AI 助手驱动 Blender 执行多步建模指令时单次工具调用延迟累积的问题；公开仓库说明以 Rust 重写 MCP 桥接层并宣称工具调用快约 20 倍，据此可推断批量资产操作中等待与窗口切换的负担真实存在，属工作流结构推理，尚无用户抱怨或案例佐证。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较 Python 桥接的旧做法，rust-blender-mcp 以 Rust 重写 MCP 桥接层，把单次工具调用的往返开销压低，使一次 AI 指令触发的多步建模调用不必逐步等待，从而减少批处理中的等待与窗口切换；需要连续执行大量工具调用的建模师或独立开发者会在批量资产任务中选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 rust-blender-mcp 仓库的 issue、discussion 与 README 基准测试章节，确认是否有可复现的延迟对比数据及真实用户部署场景记录。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决 AI 助手驱动 Blender 执行多步建模指令时桥接层调用慢、批量资产操作被等待拖住的问题；公开事实仅有仓库自述“20x faster tool calls”，痛点强度与不采用代价属工作流结构推理，尚无用户抱怨或延迟实测佐证。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较原版 Python 桥接层，Rust 重写把单次工具调用延迟压缩约 20 倍，使 AI 连续下发的一串建模指令能在可接受时间内跑完，减少等待与手动切换窗口的步骤；因此已在用 AI 驱动 Blender 做批量资产操作的用户会在多步指令场景下选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪该 公开代码仓库 仓库的 README 基准测试数据、issue 与 discussion，确认是否有用户报告实际部署场景、延迟对比结果及替代的旧流程。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,31 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决的是 AI 助手驱动 Blender 执行多步建模指令时单次工具调用延迟累积的问题；公开仓库说明以 Rust 重写 MCP 桥接层并宣称工具调用快约 20 倍，据此可推断批量资产操作中等待与窗口切换的负担真实存在，属工作流结构推理，尚无用户抱怨或案例佐证。</p>
+          <p>它解决 AI 助手驱动 Blender 执行多步建模指令时桥接层调用慢、批量资产操作被等待拖住的问题；公开事实仅有仓库自述“20x faster tool calls”，痛点强度与不采用代价属工作流结构推理，尚无用户抱怨或延迟实测佐证。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开仓库收藏数从 1,510 增至 1,624，说明开发者社区持续关注该项目，但收藏与关注只反映关注度，不能证明目标建模师已把它留在日常工作流中；缺少 issue、discussion 或使用反馈说明谁在何种场景实际部署。</p>
+          <p>仓库收藏数从 1,529 升至 1,660，说明开发者社区持续关注该桥接层；但收藏只反映关注度，缺少 issue、discussion 或用户反馈证明目标建模师已把它留在工作流中。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/EL4CTEO/rust-blender-mcp" target="_blank" rel="noopener">rust-blender-mcp · 2026-12-04 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>这是开源仓库，公开材料未披露定价、付费主体或商业交付方案；可能的付费方是使用 Blender 的独立开发者或工作室（to B/to C），但这是判断而非已验证事实，缺少赞助、商业授权或采购记录。</p>
+          <p>这是开源仓库，公开材料未披露定价、付费主体或商业交付方案；可能的付费方是采用 AI 建模管线的独立开发者或工作室，但属判断而非已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>“20x faster”仅为仓库自述，缺少可复现的基准测试、部署文档或 issue 记录来确认桥接层在真实 Blender 场景下稳定交付，以及 AI 批量操作时的人工与安全边界。</p>
+          <p>“20x faster”仅为仓库自述，缺少可复现的基准测试、部署文档与安全边界说明，无法核对交付是否稳定发生以及 AI 批量操作 Blender 场景时的人工介入边界。</p>
         </article>
       </div>
     </details>
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-20。未发现仅限该覆盖范围。 · 2026-12-20</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-21。未发现仅限该覆盖范围。 · 2026-12-21</p>
       </div>
     </div>
   </section>
@@ -226,7 +229,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%88%9B%E4%BD%9C">
-        AI + 创作 共 497 个 →
+        AI + 创作 共 505 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -278,9 +281,9 @@
         <span class="pager-n">chat-on-steroids</span>
       </a>
 
-      <a class="pager-item pager-next" href="../p/joyai-video-edit.html">
+      <a class="pager-item pager-next" href="../p/tern-2.html">
         <span class="pager-k">下一个</span>
-        <span class="pager-n">JoyAI-Video-Edit</span>
+        <span class="pager-n">tern</span>
       </a>
     </div>
   </nav>
@@ -318,7 +321,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4173 个案例 · 178 份生意判断</span>
+    <span>4219 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-21</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

@@ -82,21 +82,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-20</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-21</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Windows built-in speech recognition, system accessibility tools, macro scripts, or manual keyboard and mouse operation.</dd></div>
+      <div><dt>What it replaces</dt><dd>Windows built-in speech recognition and accessibility tools, macro scripts or key-recording tools, and plain manual keyboard and mouse operation.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>Trend: local speech recognition combined with screen vision shifts desktop operation from keyboard and mouse to voice commands, with an emphasis on low latency. Entry: target accessibility users or Windows users doing frequent repetitive operations, selling verifiable action execution rather than a general assistant; pricing is undisclosed and action accuracy needs verification first.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: compared with general voice assistants, it performs speech recognition locally and caches verified actions, reducing recognition and targeting latency per command, so users with limited mobility or frequent repetitive operations would choose it when precise on-screen control is needed; accuracy is unverified.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: unlike general voice assistants that re-recognize and re-locate on every command, it runs speech recognition locally (~35 ms) and caches verified actions as pixel-level targets (~0.187 ms), removing the per-command recognition and control-targeting wait, so users with limited mobility or frequent repeated clicks on the same control would choose it when precise on-screen targeting matters; accuracy and mis-click rates are unverified.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>Windows desktop users who cannot easily use their hands or need fast operation control the computer with voice and screen-vision commands to complete clicking, typing, and other desktop tasks.</p>
-      <p>The repo only states the scenario: keyboard and mouse are unfriendly to limited-mobility users, repetitive desktop operations are time-consuming, and general voice assistants have high latency and struggle to target specific on-screen controls. This is repo self-description plus workflow inference, with no user feedback yet.</p>
+      <p>Windows desktop users who cannot easily use their hands or need fast operation speak commands at the screen, and local speech recognition plus screen-vision targeting maps each command onto a specific on-screen control to complete clicking, typing, and other desktop tasks.</p>
+      <p>Keyboard and mouse are unfriendly to users with limited mobility and repetitive desktop operations are time-consuming; general voice assistants have high latency and struggle to hit specific on-screen controls, forcing users to repeat commands or finish with manual clicks.</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -104,7 +104,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>Windows desktop users who need fast or hands-free operation can control their computer with voice and screen-vision commands. The project runs speech recognition locally and caches verified actions, and the user ends up with a desktop click or input action; the supported task range and delivery reliability still need verification.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with general voice assistants, it performs speech recognition locally and caches verified actions, reducing recognition and targeting latency per command, so users with limited mobility or frequent repetitive operations would choose it when precise on-screen control is needed; accuracy is unverified.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: unlike general voice assistants that re-recognize and re-locate on every command, it runs speech recognition locally (~35 ms) and caches verified actions as pixel-level targets (~0.187 ms), removing the per-command recognition and control-targeting wait, so users with limited mobility or frequent repeated clicks on the same control would choose it when precise on-screen targeting matters; accuracy and mis-click rates are unverified.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -121,6 +121,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://github.com/zejazefugob456-ctrl/lingyu" target="_blank" rel="noopener">lingyu · 2026-12-19 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-20</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-21</p>
       </div>
     </div>
   </section>
@@ -226,7 +229,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Productivity">
-        640 in AI + Productivity →
+        649 in AI + Productivity →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -273,9 +276,9 @@ Public information is limited; this view will update as more evidence appears.  
     </ul>
 
     <div class="pager">
-      <a class="pager-item pager-prev" href="../../en/p/cyber-cloud-skills.html">
+      <a class="pager-item pager-prev" href="../../en/p/dsh-realvoice.html">
         <span class="pager-k">Previous</span>
-        <span class="pager-n">cyber-cloud-skills</span>
+        <span class="pager-n">dsh-realvoice</span>
       </a>
 
       <a class="pager-item pager-next" href="../../en/p/ordewell.html">
@@ -318,7 +321,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4173 cases · 178 business reads</span>
+    <span>4219 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-21</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

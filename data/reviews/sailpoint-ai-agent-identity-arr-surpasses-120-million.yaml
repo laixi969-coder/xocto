@@ -40,3 +40,54 @@
   usage_reason_en: 'Inference: compared with manual approvals and scripted configuration, SailPoint centralizes
     agent identity, permission grants and access audits, reducing item-by-item setup and after-the-fact
     tracing; the $120 million ARR shows enterprises pay for it.'
+- id: req-full-sailpoint-ai-agent-identity-arr-surpasses-120-million-2026-12-21
+  project_slug: sailpoint-ai-agent-identity-arr-surpasses-120-million
+  level: full
+  reviewed_at: '2026-12-21T01:44:25Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 AI 代理接入内部系统时的身份与权限治理需求：代理需独立身份、最小权限与可审计访问，否则权限扩散和越权难追踪。公开材料仅显示 IAM 岗位承担身份生命周期与访问治理（ev-22cc65dbbc4ae3b5），代理场景的痛点属工作流结构推理，非用户口述。
+    evidence_ids:
+    - ev-22cc65dbbc4ae3b5
+    - ev-20ffcec7b0679be5
+  - gate: consensus
+    status: insufficient
+    reason: 公开证据中没有可归因到该产品的采用、客户案例或使用反馈；现有条目是招聘岗位描述与通用 AI 科普页（ev-5beb2efb78e58c22），无法说明企业是否已把代理身份治理纳入常规工作流。
+    evidence_ids:
+    - ev-22cc65dbbc4ae3b5
+    - ev-5beb2efb78e58c22
+  - gate: model
+    status: insufficient
+    reason: 标题所称 1.2 亿美元 ARR 未出现在任何可引用证据中，公开材料也无定价页、合同结构或采购记录；买方可能是企业安全预算，但这只是判断而非已验证事实。
+    evidence_ids:
+    - ev-9c40fe8266e35a5e
+    - ev-c192a1d332c6a617
+  - gate: truth
+    status: insufficient
+    reason: 缺少产品文档说明代理权限如何回收、审计记录如何交付，以及最终权限策略由人工确认的边界；现有证据无法核对最小权限是否被确定性执行。
+    evidence_ids:
+    - ev-9c40fe8266e35a5e
+    - ev-c192a1d332c6a617
+  next_validation: 收集 SailPoint 官网关于 AI 代理身份管理的产品文档与客户案例页，核对权限回收机制、审计交付与人工确认边界，并确认 ARR 数字的原始出处。
+  market: ''
+  job: 企业安全与 IT 管理员在把 AI 代理接入内部系统与数据时，为每个代理建立独立身份、按最小权限授予并回收访问权，并留下可审计的访问记录，确保代理只触达被授权的系统与数据。
+  job_en: Enterprise security and IT administrators wiring AI agents into internal systems and data must
+    give each agent its own identity, grant and revoke least-privilege access, and keep auditable access
+    records so agents reach only authorized systems and data.
+  pain: 公开材料只显示 IAM 岗位日常承担身份生命周期、访问治理与 SailPoint IdentityIQ 运维（ev-22cc65dbbc4ae3b5），未直接描述代理越权事故；据此推断，代理若复用人工账号或宽泛授权，权限扩散与越权访问难以追踪，离职或任务结束后权限也难以及时回收。
+  pain_en: Public evidence only shows IAM roles handling identity lifecycle, access governance and SailPoint
+    IdentityIQ operations (ev-22cc65dbbc4ae3b5), not agent over-permission incidents; inferred from that,
+    agents reusing human accounts or broad grants make permission sprawl and unauthorized access hard
+    to trace, and access is hard to revoke when a task ends.
+  current_alternative: 企业沿用现有 IAM 与身份治理平台（如 IdentityIQ）、人工审批和脚本化权限配置来管理访问，代理身份往往被塞进同一套人工账号流程（ev-20ffcec7b0679be5）。
+  current_alternative_en: Enterprises reuse existing IAM and identity governance platforms such as IdentityIQ,
+    manual approvals and scripted permission configuration, often pushing agent identities through the
+    same human-account workflow (ev-20ffcec7b0679be5).
+  usage_reason: 推断：相较人工审批加脚本配置，把代理身份、授权与访问审计放进同一治理流程，可减少逐项手工配置和事后逐条追查的负担，并让权限回收有确定入口；安全团队在代理数量增长、审计要求收紧时会选择它。
+  usage_reason_en: 'Inference: versus manual approval plus scripted configuration, putting agent identity,
+    grants and access audit in one governance flow cuts item-by-item setup and after-the-fact tracing
+    and gives revocation a definite entry point; security teams choose it as agent counts grow and audit
+    demands tighten.'

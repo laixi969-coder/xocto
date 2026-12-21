@@ -40,3 +40,45 @@
   usage_reason_en: 'Inference: the agent can directly receive and first-pass submitted materials, cutting
     manual collection and routing steps, so insurers may choose it when case volume rises or review queues
     grow; actual results are not publicly documented.'
+- id: req-full-infinitewatch-launches-ai-agent-for-arag-rent-insurance-in-s-2026-12-21
+  project_slug: infinitewatch-launches-ai-agent-for-arag-rent-insurance-in-s
+  level: full
+  reviewed_at: '2026-12-21T01:42:34Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决租金险投保与理赔中材料收集、核对和流转的人工负担，痛点具体且旧流程明确；此为工作流结构推理，公开材料仅确认 ARAG 部署该代理。
+    evidence_ids:
+    - ev-dd84a8d23cc3a7b4
+  - gate: consensus
+    status: insufficient
+    reason: 已有 ARAG 这一保险公司合作信号，但缺少用户采用规模、持续使用或留存证据，无法判断是否形成稳定共识。
+    evidence_ids:
+    - ev-dd84a8d23cc3a7b4
+  - gate: model
+    status: insufficient
+    reason: 买方可能是保险公司，但报道未披露定价、收费方式或合同金额，付费路径尚未核验。
+    evidence_ids:
+    - ev-dd84a8d23cc3a7b4
+  - gate: truth
+    status: insufficient
+    reason: 代理的决策权限、人工复核边界与赔付准确性均未披露，交付确定性待核。
+    evidence_ids:
+    - ev-dd84a8d23cc3a7b4
+  next_validation: 查找 InfiniteWatch 或 ARAG 的官方公告或案例页，确认该代理处理的具体材料、决策权限与人工复核流程。
+  market: ''
+  job: 租客或房东在西班牙租金保险投保或理赔时，提交租赁合同、损失证明等材料，需要完成资格判断与赔付处理。
+  job_en: Tenants or landlords in Spain submit lease contracts and loss evidence during rent insurance
+    underwriting or claims and need eligibility decisions and payout handling.
+  pain: 租金险案件材料零散，人工逐份核对与流转耗时，投保人和理赔人需等待处理结果；公开材料仅确认 ARAG 部署了该代理，未披露具体痛点数据。
+  pain_en: Rent insurance cases involve scattered documents; manual review and routing take time and applicants
+    wait for outcomes. Public material only confirms ARAG deployed the agent, without pain-point data.
+  current_alternative: 保险公司客服与理赔人员通过电话、邮件和内部系统人工收集并审核材料。
+  current_alternative_en: Insurer staff manually collect and review materials by phone, email, and internal
+    systems.
+  usage_reason: 推断：AI 代理可直接接收并初步处理提交的材料，减少人工逐份收集与转交的步骤，因此保险公司在案件量上升或人工审核排队时会选择它；实际效果尚无公开数据。
+  usage_reason_en: 'Inference: the agent can directly receive and first-pass submitted materials, cutting
+    manual collection and routing steps, so insurers may choose it when case volume rises or review queues
+    grow; actual results are not publicly documented.'

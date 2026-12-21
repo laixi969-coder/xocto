@@ -291,3 +291,44 @@
   usage_reason: 无法从公开证据判断用户为何选择它；现有证据均指向同名但无关的无人机、车轮安全产品和遥控车，未覆盖该 AI 红队插件。
   usage_reason_en: Public evidence does not explain why users would choose it; all available evidence
     points to unrelated same-name drone, wheel-safety, and RC-car products, not this AI red-team plugin.
+- id: req-full-redcat-2026-12-21
+  project_slug: redcat
+  level: full
+  reviewed_at: '2026-12-21T01:44:06Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开证据全部指向同名无人机公司 Red Cat Holdings 与遥控车品牌 Redcat Racing，未出现任何关于 AI 红队插件的用户任务、痛点或替代行为记录，无法还原需求结构。
+    evidence_ids:
+    - ev-98ee4084e683c4f4
+    - ev-3d9ae97a1318ac9e
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 redcat 项目自身的官方文档、代码仓库 issue/discussion 与 README，确认其真实产品页面与用户使用记录，而非同名无人机或遥控车品牌。
+  market: ''
+  job: AI 安全测试工程师或红队分析师在代理上线前或监管审计前，针对代理决策链执行定向攻击向量，并整理出可归档的漏洞结论。
+  job_en: An AI security test engineer or red-team analyst runs targeted attack vectors against an agent's
+    decision chain before deployment or a regulatory audit, and compiles archivable vulnerability findings.
+  pain: 公开材料只有项目摘要，未出现任何用户痛点陈述、客户案例或既有替代行为的记录；无法确认手工猜测注入点、逐条记录响应是否构成真实且刚性的负担。
+  pain_en: The public material contains only the project summary, with no user pain statements, customer
+    cases, or records of existing workarounds; it cannot be confirmed that manually guessing injection
+    points and logging responses is a real, rigid burden.
+  current_alternative: 公开材料未说明用户目前如何完成这项工作，也未说明 redcat 实际替代了什么旧流程。
+  current_alternative_en: Public materials do not show how users complete this job today or what old workflow
+    redcat actually replaces.
+  usage_reason: 推断：若证据门控能自动过滤不可复现结果，可减少人工复核与记录负担；但公开材料未提供用户反馈或案例支持这一动机，无法确认哪类用户会在何种情况下选择它。
+  usage_reason_en: 'Inference: if the evidence gate automatically filters non-reproducible results, it
+    could reduce manual review and logging burden; however, public materials provide no user feedback
+    or cases supporting this motive, so it is unclear which users would choose it and when.'

@@ -361,3 +361,53 @@
   usage_reason_en: 'Inference: compared with cloud chat, TensorFold runs inference on the phone GPU, so
     users get answers without connectivity or uploading text, which is why they would choose it in airplane
     mode or with sensitive drafts; public materials contain no user feedback confirming this motive.'
+- id: req-full-tensorfold-iphone-2026-12-21
+  project_slug: tensorfold-iphone
+  level: full
+  reviewed_at: '2026-12-21T01:44:53Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 iPhone 用户在无网络或隐私敏感场景下与本地大模型对话的需求，痛点是云端助手断网不可用、内容需上传第三方且按量计费；公开材料显示引擎支持 Metal/CUDA/Vulkan
+      并可在 8 GB 手机 GPU 上运行 Qwen4-35B，交付路径可确定。此为工作流结构推理，尚无用户抱怨或采用数据。
+    evidence_ids:
+    - ev-58fe7c6e6488ee97
+    - ev-015838149a564ea1
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有仓库与官网的产品说明和版本发布记录，未见目标用户的使用反馈、社区讨论或持续采用证据；英文生态仅标为 emerging，中文生态未发现相关供给，无法判断共识是否形成。
+    evidence_ids:
+    - ev-58fe7c6e6488ee97
+    - ev-015838149a564ea1
+  - gate: model
+    status: insufficient
+    reason: App 为 AGPL-3.0、引擎为 Apache 2.0，公开材料未见定价页、付费主体或收入路径；可能来自 to C 应用内购买或 to B 引擎授权，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-58fe7c6e6488ee97
+  - gate: truth
+    status: insufficient
+    reason: 产品标注为 preview，公开材料未提供可复现的 8 GB iPhone 实测、推理速度与内存占用数据，也未说明模型输出错误或安全边界的人工处理方式，交付确定性尚缺公开证据。
+    evidence_ids:
+    - ev-015838149a564ea1
+  next_validation: 追踪 TensorFold 公开代码仓库 仓库的 issue/discussion 与 App Store 页面，收集 8 GB iPhone 上的实测反馈、用户使用场景描述及是否出现付费或订阅入口。
+  market: ''
+  job: iPhone 用户在无网络或隐私敏感场景下（如飞行途中、地下/弱网环境、处理不便上传云端的个人或工作材料），打开 TensorFold 用语音或文字与本地运行的 Qwen4-35B 模型对话，完成问答、整理或草拟任务。
+  job_en: An iPhone user in an offline or privacy-sensitive situation (in-flight, weak-signal, or handling
+    material they cannot upload to a cloud) opens TensorFold to converse by voice or text with a locally
+    running Qwen4-35B model for Q&A, drafting, or summarization.
+  pain: 云端对话助手需要联网并把输入内容上传到第三方服务器，在无网络时不可用，在隐私敏感材料上带来数据外泄顾虑；同时按量付费与订阅构成持续成本。公开材料未给出用户抱怨或频率数据，此痛点为基于产品形态的工作流结构推理。
+  pain_en: Cloud chat assistants require connectivity and upload inputs to third-party servers, so they
+    fail offline and raise data-exposure concerns for sensitive material, while metered or subscription
+    pricing adds recurring cost. Public materials contain no user complaints or frequency data; this pain
+    is a workflow-structure inference from the product form.
+  current_alternative: 当前替代是云端对话助手（需联网、上传内容、按量或订阅付费），以及在手机上完全放弃本地大模型对话、改用离线笔记或搜索。公开材料未记录用户实际采用的替代行为。
+  current_alternative_en: The current alternative is cloud chat assistants (connectivity required, content
+    uploaded, metered or subscription cost), or forgoing on-device LLM chat on the phone in favor of offline
+    notes or search. Public materials do not record actual user workaround behavior.
+  usage_reason: 推断：相较云端助手，TensorFold 把推理放在 8 GB iPhone 的 GPU 上本地完成，用户无需等待联网、无需把材料上传出去，也不按 token 计费，因此在无网络或不愿上传内容的情况下会优先选择它；这一因果来自产品能力与任务结构，尚无用户反馈佐证。
+  usage_reason_en: 'Inference: versus cloud assistants, TensorFold runs inference locally on the 8 GB
+    iPhone GPU, so the user skips waiting for connectivity, avoids uploading material, and pays no per-token
+    fee, which is why they would pick it offline or when unwilling to upload; this causal link comes from
+    product capability and task structure, not user feedback.'

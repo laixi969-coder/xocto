@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-20</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-21</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>人工代码评审、单元测试，或由工程师手工编写形式化规格与证明。</dd></div>
+      <div><dt>替代了什么</dt><dd>人工代码评审、单元测试与属性测试，或由工程师手工编写形式化规格与证明（如 TLA+、Coq、Lean 等工具链）。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是编码代理开始承担关键代码，验证与证明成为新的把关环节。切入可从金融、嵌入式等对正确性要求高的团队进入，按验证任务或席位收费，但需先证明它比人工评审更可靠。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：它让编码代理在交付前先产出规格与证明，把正确性检查前移到生成环节，减少工程师逐行评审和事后补测试的负担，因此对正确性要求高的团队会在关键代码改动时选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集该仓库 README 与 issue/discussion，确认它支持的语言、证明检查方式，以及是否有团队报告在真实代码库中使用。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较逐行评审和事后补测试，它让编码代理在生成阶段就产出规格与证明，把正确性检查前移到交付之前，减少工程师事后追查缺陷的负担；对正确性要求高、又已在用编码代理的团队，会在关键代码改动时选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集该开源仓库的 README、部署文档与 issue/discussion，确认支持的语言、证明检查方式，以及是否有团队报告在真实代码库中使用。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>软件工程师在让编码代理修改关键代码前，要求代理先写出规格并给出形式化证明，再交付可验证的代码。</p>
-      <p>编码代理生成的代码难以确认正确性，工程师要人工逐行评审或事后补测试，关键代码出错代价高，而手工写形式化规格与证明门槛又很高。</p>
+      <p>软件工程师在让编码代理修改支付、并发、权限等关键代码前，需要代理先写出可检查的规格并给出形式化证明，再交付可验证的代码。</p>
+      <p>编码代理生成的代码难以确认正确性，工程师只能逐行评审或事后补测试，关键代码出错代价高；公开材料只给出产品定位，未提供用户抱怨或案例，痛点强度属工作流结构推理。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决编码代理产出难以确认正确性的问题，旧做法是人工评审与补测试，关键代码出错代价高；这是基于产品定位的工作流结构推理，尚无用户反馈佐证。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：它让编码代理在交付前先产出规格与证明，把正确性检查前移到生成环节，减少工程师逐行评审和事后补测试的负担，因此对正确性要求高的团队会在关键代码改动时选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集该仓库 README 与 issue/discussion，确认它支持的语言、证明检查方式，以及是否有团队报告在真实代码库中使用。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决编码代理改动关键代码时正确性难以确认的痛点，旧做法是人工评审、补测试或手工写形式化证明，关键代码出错代价高；这是基于产品定位与工作流的结构推理，尚无用户反馈佐证。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较逐行评审和事后补测试，它让编码代理在生成阶段就产出规格与证明，把正确性检查前移到交付之前，减少工程师事后追查缺陷的负担；对正确性要求高、又已在用编码代理的团队，会在关键代码改动时选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集该开源仓库的 README、部署文档与 issue/discussion，确认支持的语言、证明检查方式，以及是否有团队报告在真实代码库中使用。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,31 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决编码代理产出难以确认正确性的问题，旧做法是人工评审与补测试，关键代码出错代价高；这是基于产品定位的工作流结构推理，尚无用户反馈佐证。</p>
+          <p>它解决编码代理改动关键代码时正确性难以确认的痛点，旧做法是人工评审、补测试或手工写形式化证明，关键代码出错代价高；这是基于产品定位与工作流的结构推理，尚无用户反馈佐证。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库约252个星标只反映关注度，没有用户反馈、客户案例或讨论说明团队是否真的把它用于关键代码改动。</p>
+          <p>仓库星标从252增至411只反映关注度上升，没有用户反馈、客户案例或讨论说明团队是否真正采用，强场景是否成立仍缺证据。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/githubnext/pdd-kit" target="_blank" rel="noopener">pdd-kit · 2026-12-09 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源项目未披露定价或付费方；买方可能是对正确性要求高的工程团队，但这是判断而非已验证事实。</p>
+          <p>开源仓库未披露定价或付费方，买方可能是对正确性要求高的工程团队，但这是判断而非已验证事实；中文生态检索未发现相关供给。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>材料只有一句定位描述，未说明支持哪些语言、证明由谁检查、代理如何调用，交付是否确定仍不清楚。</p>
+          <p>材料只有一句定位描述，未说明支持哪些语言、证明由谁检查、代理能否稳定产出可验证结果，交付确定性尚不清楚。</p>
         </article>
       </div>
     </details>
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-20。未发现仅限该覆盖范围。 · 2026-12-20</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-21。未发现仅限该覆盖范围。 · 2026-12-21</p>
       </div>
     </div>
   </section>
@@ -226,7 +229,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1235 个 →
+        AI + 开发 共 1246 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +321,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4173 个案例 · 178 份生意判断</span>
+    <span>4219 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-21</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

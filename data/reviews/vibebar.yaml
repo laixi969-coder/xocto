@@ -356,3 +356,51 @@
   usage_reason_en: 'Inference: instead of opening each vendor console, a resident tray merges multi-vendor
     quota and token curves in one place and zero-OAuth removes the per-platform login step, so developers
     running three or more assistants check the tray before switching tools.'
+- id: req-full-vibebar-2026-12-21
+  project_slug: vibebar
+  level: full
+  reviewed_at: '2026-12-21T01:45:10Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多款 AI 编码助手并行时配额分散、切换前无法判断剩余额度的问题，痛点刚性来自额度耗尽即任务中断；零 OAuth 托盘聚合与离线 token 统计构成可确定的交付闭环。此为工作流结构推理，尚无用户抱怨或采用原文佐证。
+    evidence_ids:
+    - ev-2f8a50c73a54f721
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从 92 升至 107 说明社区注意到该项目，但收藏与关注属规模信号，不能证明目标开发者已持续使用或形成共识；缺少 issue、discussion 或用户评价说明谁在何种场景下实际依赖它。
+    evidence_ids:
+    - ev-944166e1b41679de
+    - ev-2f8a50c73a54f721
+  - gate: model
+    status: insufficient
+    reason: 公开材料未给出定价页、付费主体或收入路径，开源仓库形态下钱可能来自捐赠、赞助或后续商业版，这是判断而非已验证事实；缺少付费与单位经济证据，但不影响价值关成立。
+    evidence_ids:
+    - ev-2f8a50c73a54f721
+  - gate: truth
+    status: insufficient
+    reason: 产品说明提到签名自动更新与离线增量统计，但缺少部署文档、可复现实测或 issue 反馈来核验配额读取在各平台上的准确性与稳定性，也未说明读取本地凭据的安全边界。
+    evidence_ids:
+    - ev-944166e1b41679de
+  next_validation: 追踪 VibeBar 仓库的 issue 与 discussion，以及官网或 README 中的定价与部署文档，确认实际使用场景、配额读取准确性与付费路径。
+  market: ''
+  job: 同时使用 Claude Code、Codex、Kimi、Grok 等多款 AI 编码助手的开发者，在切换工具或开始新一轮编码任务前，需要确认各工具剩余配额与 token 消耗，避免中途被限流打断。
+  job_en: Developers running several AI coding assistants (Claude Code, Codex, Kimi, Grok) need to check
+    each tool's remaining quota and token burn before switching tools or starting a new coding session,
+    so they are not cut off mid-task.
+  pain: 多款助手各自有独立配额与计费口径，开发者要逐个打开网页或登录各平台查看，切换前无法一眼判断哪个工具还有额度；额度耗尽时任务中途被断，需临时换工具或等待重置。这是从产品说明与多工具并行工作流推出的结构判断，尚无用户抱怨原文。
+  pain_en: Each assistant has its own quota and billing view, so developers must open each platform separately
+    and cannot tell at a glance which tool still has headroom; running out mid-task forces a switch or
+    a wait. This is a structural inference from the product description and multi-tool workflow, not user
+    testimony.
+  current_alternative: 逐个登录各平台网页查看用量、依赖各工具自带的用量页或 CLI 输出、凭经验估算剩余额度，或干脆只用一款工具。
+  current_alternative_en: Logging into each platform's usage page one by one, relying on each tool's own
+    usage screen or CLI output, estimating remaining quota from experience, or simply sticking to a single
+    tool.
+  usage_reason: 推断：托盘常驻并零 OAuth 读取本地数据，把多平台配额与 token 曲线合并到一个无需登录的视图，省去逐个打开网页核对这一步，并能在切换前直接看到哪个工具接近耗尽；因此同时跑三款以上助手的开发者会在切换工具或长任务开始前选择它。
+  usage_reason_en: 'Inference: a tray-resident, zero-OAuth reader of local data merges multi-platform
+    quotas and token curves into one login-free view, removing the step of opening each platform''s page
+    and letting users see which tool is near exhaustion before switching; developers running three or
+    more assistants would pick it at tool-switch or long-task start.'

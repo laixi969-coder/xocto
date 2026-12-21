@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-20</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-21</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>科研人员通常手写 matplotlib 等绘图脚本、使用表格软件或请合作者修改图表，再手工放入论文；公开材料未提供 PaperDraw 与这些旧做法的对比或用户反馈。</dd></div>
+      <div><dt>替代了什么</dt><dd>科研人员通常手写 matplotlib 等绘图脚本、用表格软件整理实验表，再手工把图放进 LaTeX 稿件并反复改版。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是科研写作中的图表制作开始交给编码代理，数据到图形的链路被自动化。切入可从面向实验室的论文图表生成与格式校对服务做起，按稿件或图表交付收费，而不是只提供开源工具。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：PaperDraw 让编码代理直接接收实验数据并生成论文图表和表格，减少科研人员在绘图脚本与排版工具之间手工切换的步骤；需要快速产出多版论文图表的科研人员会因此选择它。这是基于产品能力与任务的结构推理，不是用户采用证据。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集 PaperDraw 仓库的 README、示例输出或 issue，核验它接收的数据格式、生成图表的准确性以及人工校对步骤。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：PaperDraw 让 Claude Code、Codex 等编码代理直接驱动图表生成，把“写脚本—导出—手工排版”的多步切换压缩为一次代理调用，因此需要快速产出多版论文图表的科研人员会在改稿阶段选择它；公开材料未给出用户反馈佐证这一动机。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集 PaperDraw 仓库的 README 示例输出与 issue/discussion，核验其接收的数据格式、生成图表的数值准确性及人工校对步骤。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>撰写论文的科研人员在整理完实验数据、准备投稿稿件时，需要把数据转成符合期刊要求的图表和表格，并反复调整样式与排版，最终得到可放入稿件的图形。</p>
-      <p>公开材料只说明 PaperDraw 是供 Claude Code、Codex 等编码代理操作、用于绘制论文图表的 harness，未直接记录用户抱怨；从工作流结构推断，论文图表需要多轮调整数据、样式和排版，科研人员常在绘图脚本、表格软件与排版工具之间手工切换，不解决会拖慢稿件准备。</p>
+      <p>撰写 LaTeX 论文的科研人员在整理完实验数据后，需要产出 Figure 1、实验图、实验表格和附录图表，并让这些图表能直接放进可投稿的稿件。</p>
+      <p>论文图表要反复调整数据、样式与排版，科研人员常在绘图脚本、表格软件和 LaTeX 排版之间手工切换；公开材料只说明产品覆盖这些图表类型，未提供用户抱怨或采用数据，痛点强度属工作流结构推理。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决科研人员把实验数据转成论文图表和表格、反复调整样式排版的需求；公开材料说明 PaperDraw 是供编码代理操作、绘制论文图表的 harness，旧流程需在绘图脚本、表格软件与排版工具间手工切换，不解决会增加稿件准备负担。此为工作流结构推理，非用户口述。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：PaperDraw 让编码代理直接接收实验数据并生成论文图表和表格，减少科研人员在绘图脚本与排版工具之间手工切换的步骤；需要快速产出多版论文图表的科研人员会因此选择它。这是基于产品能力与任务的结构推理，不是用户采用证据。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集 PaperDraw 仓库的 README、示例输出或 issue，核验它接收的数据格式、生成图表的准确性以及人工校对步骤。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决科研人员把实验数据转成论文图表与表格、并让图表进入 LaTeX 稿件的需求；旧流程需在绘图脚本、表格软件与排版间手工切换，不解决会增加改稿负担。此为工作流结构推理，公开材料仅说明覆盖 Figure 1、实验图、实验表与附录。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：PaperDraw 让 Claude Code、Codex 等编码代理直接驱动图表生成，把“写脚本—导出—手工排版”的多步切换压缩为一次代理调用，因此需要快速产出多版论文图表的科研人员会在改稿阶段选择它；公开材料未给出用户反馈佐证这一动机。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集 PaperDraw 仓库的 README 示例输出与 issue/discussion，核验其接收的数据格式、生成图表的数值准确性及人工校对步骤。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,28 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决科研人员把实验数据转成论文图表和表格、反复调整样式排版的需求；公开材料说明 PaperDraw 是供编码代理操作、绘制论文图表的 harness，旧流程需在绘图脚本、表格软件与排版工具间手工切换，不解决会增加稿件准备负担。此为工作流结构推理，非用户口述。</p>
+          <p>它解决科研人员把实验数据转成论文图表与表格、并让图表进入 LaTeX 稿件的需求；旧流程需在绘图脚本、表格软件与排版间手工切换，不解决会增加改稿负担。此为工作流结构推理，公开材料仅说明覆盖 Figure 1、实验图、实验表与附录。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库星标从 876 增至 955 显示开发者关注，但公开材料没有科研团队采用、投稿使用或重复使用的证据；星标只属关注度，不能证明持续采用。</p>
+          <p>公开材料只有仓库自述与产品说明，未见科研团队采用、投稿使用或重复使用的证据；仓库关注度不能替代持续采用信号。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源仓库未披露定价或付费路径；可能由实验室按稿件或图表服务付费，但这是推断而非已验证事实。另需注意 paperdraw.dev 页面描述的是系统设计模拟器，与论文图表 harness 并非同一产品，不能作为其定价证据。</p>
+          <p>仓库未披露定价或付费路径；可能由实验室按稿件或图表服务付费，也可能依赖编码代理订阅，这是推断而非已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料未说明 PaperDraw 接收的数据格式、生成图表的准确性、期刊格式兼容性以及人工校对边界，无法确认承诺能否确定性交付。</p>
+          <p>材料未说明输入数据格式、生成图表的数值准确性、期刊格式兼容性以及人工校对边界，交付确定性尚无法核对。</p>
         </article>
       </div>
     </details>
@@ -157,7 +157,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-20。未发现仅限该覆盖范围。 · 2026-12-20</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-21。未发现仅限该覆盖范围。 · 2026-12-21</p>
       </div>
     </div>
   </section>
@@ -184,9 +184,9 @@
     </div>
     <ul class="rows desk-list">
       <li><a href="https://github.com/xzx34/PaperDraw" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">PaperDraw</span>
-        <span class="row-desc">开源信息 · 科研人员在撰写论文时，可让 Claude Code、Codex 等编码代理操作 PaperDraw，把实验数据转成论文图表和表格，最终得到可放入稿件的图形；具体输入格式和人工校对环节仍待核验。</span>
-        <span class="row-tail">2026-12-17</span>
+        <span class="row-name">github.com</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
       </div></a></li>
       <li><a href="https://paperdraw.dev/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">paperdraw.dev</span>
@@ -236,7 +236,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1235 个 →
+        AI + 开发 共 1246 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -328,7 +328,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4173 个案例 · 178 份生意判断</span>
+    <span>4219 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-21</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

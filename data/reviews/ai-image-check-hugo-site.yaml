@@ -138,3 +138,51 @@
     a detection tool and comparison criteria, so site owners running check sites and ordinary users doubting
     an image would choose it when needed; however detection is supplied by third-party FaceOnLive and
     accuracy or false-positive handling is undisclosed, so the strength of this reason depends o'
+- id: req-full-ai-image-check-hugo-site-2026-12-21
+  project_slug: ai-image-check-hugo-site
+  level: full
+  reviewed_at: '2026-12-21T01:40:35Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决访客判断可疑头像是否为 AI 生成或深度伪造的需求，痛点是肉眼难辨、误信可能带来诈骗与信任损失；仓库说明提供拖入即检的页面入口，交付动作明确，属工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-b48b2b6bf192732f
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 47 增至 68，仅反映开发者关注度，缺少访客使用反馈、站点流量或客户案例，无法判断是否有人持续使用该检测入口。
+    evidence_ids:
+    - ev-b48b2b6bf192732f
+    - ev-b1e9b241ae0cf1cf
+  - gate: model
+    status: insufficient
+    reason: 检测能力来自第三方 FaceOnLive 服务，仓库未披露定价、调用额度或商业条款，站长是否付费、成本如何转嫁均无公开依据，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-b48b2b6bf192732f
+  - gate: truth
+    status: insufficient
+    reason: 未披露检测准确率、误判处理方式或人工复核边界，拖入即得的判断能否确定性交付尚无法核对，安全与人工边界也未说明。
+    evidence_ids:
+    - ev-b48b2b6bf192732f
+  next_validation: 收集该仓库 README、issue 或 discussion 中关于 FaceOnLive 接入方式、检测准确率与误判案例的公开记录。
+  market: ''
+  job: 运营图片核验站点的站长在访客怀疑某张头像或人物照片时，让访客把图片拖入页面上的检测组件，快速得到是否为 AI 生成或深度伪造的判断，以决定是否继续互动或复核。
+  job_en: A site owner running an image-check site lets a visitor drop a suspicious avatar or portrait
+    into the on-page detector to get a quick read on whether it is AI-generated or a deepfake, so the
+    visitor can decide whether to keep interacting or escalate for review.
+  pain: 公开材料只说明站点提供拖入即检的入口，未给出用户抱怨或案例；从任务结构推断，AI 生成头像与深度伪造在社交、交友和交易场景中增多，肉眼难以分辨，误信可能带来诈骗与信任损失，而站长也缺少现成的核验入口。
+  pain_en: Public material only describes a drop-in detection entry point, with no user complaints or
+    cases; by structural inference, AI-generated avatars and deepfakes are rising in social, dating and
+    transaction contexts, are hard to spot by eye, and misplaced trust can bring fraud and trust loss,
+    while site owners lack a ready-made verification entry point.
+  current_alternative: 用户目前主要靠肉眼观察图片细节、反向搜图，或依赖平台自带的风控；站长若要提供核验入口，需要自行接入第三方检测服务。
+  current_alternative_en: Users currently rely on visual inspection of image details, reverse image search,
+    or platform-native risk controls; site owners wanting to offer a check entry point must integrate
+    a third-party detection service themselves.
+  usage_reason: 推断：相较肉眼观察或反向搜图，页面把图片直接拖入检测组件并返回判断，省去用户自行寻找检测工具、站长自行搭建检测接口的一步，因此怀疑图片真伪的访客和想提供核验入口的站长会在需要时选择它。
+  usage_reason_en: 'Inference: compared with visual inspection or reverse image search, the page lets
+    a visitor drop an image straight into the detector and returns a judgment, removing the step of finding
+    a detection tool and of the site owner building a detection backend; visitors doubting an image and
+    site owners wanting a check entry point would choose it when needed.'

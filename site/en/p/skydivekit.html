@@ -83,38 +83,38 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-20</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-21</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Developers typically write their own scripts, record demos, or use general agent frameworks; public material does not show where these fail or what SkydiveKit concretely improves over them.</dd></div>
+      <div><dt>What it replaces</dt><dd>Developers typically write their own scripts, record demos, or rely on general agent frameworks, lacking a ready-made experiment environment with interruptible actions and stale-screen checks.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
-      <div><dt>xOcto&#39;s call</dt><dd><strong>Useful problem, weak urgency</strong>
+      <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>The trend is that computer-use agents are turning interruptible execution and screen-state validation into baseline capabilities. A possible entry is teams that need safe demos or tests of desktop automation, selling a reproducible test and demo environment rather than a general-purpose agent.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: interruptible actions and stale-screen checks might reduce the work of building a safe demo environment, but the project self-describes as an experiment with no user feedback or cases, so it is unconfirmed which users would choose it.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: compared with custom scripts, SkydiveKit packages interruptible actions and stale-screen checks into a runnable experiment, removing the work of building a safe demo and reproducible debugging setup, so developers validating desktop-agent reliability would pick it when debugging or demonstrating.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>Engineers building computer-use agents, while debugging or demonstrating desktop tasks, handle interface screenshots and action instructions and need the agent to act and safely interrupt when screen state changes.</p>
-      <p>A desktop agent that keeps clicking after the screen has changed can cause wrong actions, and interrupt/recovery behavior is hard to reproduce in debugging. Yet public material only describes an experiment inspired by OpenAI Skydive, with no user complaints, failure cases, or adoption behavior.</p>
-      <strong>Worth dissecting</strong>
+      <p>Engineers building computer-use agents, while debugging or demonstrating desktop tasks, feed action instructions and interface screenshots and need the agent to execute interruptible UI actions, stop safely when the screen state is stale, and report the outcome.</p>
+      <p>A desktop agent that keeps clicking after the screen has changed causes wrong actions, and interrupt/recovery behavior is hard to reproduce during debugging, forcing developers to build their own safe demo and reproduction setup.</p>
+      <strong>Worth trying</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>Developers open SkydiveKit when debugging or demonstrating computer-use agents; after receiving an instruction, it executes interruptible interface actions through Rust and Tauri, checks for stale screen state, and returns the action result. The exact deliverable and human-confirmation flow still need verification.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: interruptible actions and stale-screen checks might reduce the work of building a safe demo environment, but the project self-describes as an experiment with no user feedback or cases, so it is unconfirmed which users would choose it.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with custom scripts, SkydiveKit packages interruptible actions and stale-screen checks into a runnable experiment, removing the work of building a safe demo and reproducible debugging setup, so developers validating desktop-agent reliability would pick it when debugging or demonstrating.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">Value</span>
-            <strong>Challenged</strong>
+            <strong>Supported</strong>
           </div>
-          <p>The product claims to help users complete: “Developers open SkydiveKit when debugging or demonstrating computer-use agents; after receiving an i”. User evidence has not yet verified pain intensity or the cost of doing without it.</p>
+          <p>The assessment is recorded; an English explanation is pending.</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -122,6 +122,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://weishuyue.github.io/SkydiveKit/" target="_blank" rel="noopener">SkydiveKit · 2026-12-15 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -158,7 +161,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-20</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-21</p>
       </div>
     </div>
   </section>
@@ -227,7 +230,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1235 in AI + Dev →
+        1246 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +322,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4173 cases · 178 business reads</span>
+    <span>4219 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-21</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

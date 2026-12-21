@@ -176,3 +176,49 @@
     AGENTS.md, a phased plan and security gates in one pass, reducing drafting and formatting work and
     giving the coding agent constraints to follow before starting; small teams needing pre-code documents
     and security gates are more likely to choose it.'
+- id: req-full-project-blueprint-2026-12-21
+  project_slug: project-blueprint
+  level: full
+  reviewed_at: '2026-12-21T01:43:53Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决编码代理开工前缺少统一项目文档与安全约束的需求，痛点具体、交付物明确；此为工作流结构推理，代理是否实际遵循仍缺证据。
+    evidence_ids:
+    - ev-b4a3751e64507f22
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从70升至99属关注度信号，缺少用户反馈、issue或客户案例证明持续采用与强场景。
+    evidence_ids:
+    - ev-b4a3751e64507f22
+    - ev-e8da0d4b014ca30d
+  - gate: model
+    status: insufficient
+    reason: 开源免费，未披露付费路径；可能由团队按项目购买配套评审或模板服务，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-b4a3751e64507f22
+  - gate: truth
+    status: insufficient
+    reason: 文档生成质量、安全检查点效果与代理遵循程度缺少可复现实测或用户案例，承诺能否确定性交付未核验。
+    evidence_ids:
+    - ev-b4a3751e64507f22
+  next_validation: 收集该仓库的 issue、discussion 或用户案例，核验生成的文档与安全检查点是否被编码代理实际遵循并减少返工。
+  market: ''
+  job: 独立开发者或小团队在让编码代理（Claude Code、Cursor、Codex 等）动手写代码前，把项目想法交给代理，生成需求、架构、分阶段计划与安全约束文档，供代理遵循并供团队评审。
+  job_en: Independent developers or small teams, before letting a coding agent (Claude Code, Cursor, Codex,
+    etc.) write code, hand the project idea to the agent to produce requirements, architecture, phased
+    plan and security-constraint documents that the agent can follow and the team can review.
+  pain: 公开材料只说明产品生成文档，未直接记录用户抱怨；结构推理：编码代理直接开工容易偏离需求、遗漏安全约束导致返工，而手工逐份写 README、架构文档和 AGENTS.md 耗时且格式不统一。
+  pain_en: 'Public material only describes what the product generates, not user complaints; structural
+    inference: coding agents that start immediately drift from requirements and miss security constraints,
+    causing rework, while hand-writing READMEs, architecture docs and AGENTS.md is slow and inconsistent.'
+  current_alternative: 开发者手工编写 README、架构文档与 AGENTS.md，或在对话中临时补充约束，缺少统一的前置文档包。
+  current_alternative_en: Developers hand-write READMEs, architecture docs and AGENTS.md, or add constraints
+    ad hoc in conversation, without a unified pre-code document pack.
+  usage_reason: 推断：相较手工逐份起草，它一次生成 14 份项目文档、AGENTS.md、分阶段计划与安全检查点，减少从零起草和格式统一的工作，让代理在开工前拿到可遵循的约束；需要前置文档与安全门的小团队更可能选择它。
+  usage_reason_en: 'Inference: compared with drafting each document by hand, it generates 14 project documents,
+    AGENTS.md, a phased plan and security gates in one pass, reducing drafting and formatting work and
+    giving the agent constraints to follow before starting; small teams needing pre-code documents and
+    security gates are more likely to choose it.'

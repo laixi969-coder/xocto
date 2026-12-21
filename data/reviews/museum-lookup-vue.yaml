@@ -82,3 +82,46 @@
     however, the widgets target identity verification and deepfake detection rather than portrait attribution,
     and there is no evidence of data sources, match quality, or adoption, so it is unclear why a researcher
     would choose it.'
+- id: req-full-museum-lookup-vue-2026-12-21
+  project_slug: museum-lookup-vue
+  level: full
+  reviewed_at: '2026-12-21T01:43:20Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决肖像溯源中跨馆人工比对耗时的问题，但公开材料只有仓库简介与嵌入组件说明，未说明检索数据来源、匹配结果如何交付，也未给出研究员痛点或旧流程证据；嵌入的人脸识别与深度伪造检测面向身份核验，与艺术史归属任务错位，价值结构目前靠拼凑成立。
+    evidence_ids:
+    - ev-eb210afc31bd0677
+    - ev-530a4f492e0da1c3
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该仓库 README 与 issue/discussion，核实检索数据来源、匹配结果交付方式及是否有研究员实际使用反馈。
+  market: ''
+  job: 博物馆研究员或艺术史学生在核对一幅肖像的来源与相关作品时，上传或检索图像并查看匹配结果，以缩小作品归属范围。
+  job_en: Museum researchers or art-history students checking a portrait's origin and related works upload
+    or search an image and review matches to narrow attribution.
+  pain: 公开材料只说明页面嵌入人脸搜索与 AI/深度伪造检测组件，未给出任何研究员对跨馆比对耗时、漏检或归属困难的反馈；痛点目前只是从任务描述反推的假设。
+  pain_en: Public material only states that the page embeds face-search and AI/deepfake detection widgets;
+    there is no researcher feedback on slow cross-institution comparison, missed matches, or attribution
+    difficulty, so the pain remains an assumption inferred from the task description.
+  current_alternative: 公开材料未记录研究员当前如何绕过该问题；按任务结构推断，旧做法是人工检索馆藏数据库、图像档案或向同行请教。
+  current_alternative_en: Public material records no current workaround; by task structure, the old practice
+    is manual searching of collection databases and image archives or consulting colleagues.
+  usage_reason: 推断：页面把图像检索与匹配结果集中呈现，理论上可减少逐馆翻查目录的第一步负担；但仓库未说明检索数据来源、匹配准确性与人工复核边界，且嵌入的是面向身份核验的人脸识别组件，与肖像归属研究的目标并不贴合，因此难以判断研究员会因此选择它。
+  usage_reason_en: 'Inference: the page centralizes image retrieval and matches, which could reduce the
+    first step of searching catalogs institution by institution; however, the repository does not state
+    data sources, match accuracy, or human-review boundaries, and it embeds face-recognition components
+    aimed at identity verification rather than portrait attribution, so it is unclear why researchers
+    would choose it.'

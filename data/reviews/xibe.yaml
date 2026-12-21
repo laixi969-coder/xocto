@@ -40,3 +40,47 @@
   usage_reason_en: 'Inference: Xibe starts in 47 milliseconds and runs in 21MB of RAM, reducing waits
     and resource use for low-spec machines or frequent invocation; performance metrics alone do not show
     users will keep choosing it.'
+- id: req-full-xibe-2026-12-21
+  project_slug: xibe
+  level: full
+  reviewed_at: '2026-12-21T01:45:22Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决编码代理启动慢、占内存高的问题，旧做法是忍受较重代理的等待；公开材料仅有 47ms 启动与 21MB 内存两项指标，痛点强度属工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-75a8b4544590ee4f
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有仓库简介中的性能指标，没有采用、持续使用或开发者讨论证据；中文生态检索也未发现相关公开资料。
+    evidence_ids:
+    - ev-75a8b4544590ee4f
+    - ev-5129677e463b9bac
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未说明定价、付费路径或商业授权方式，钱可能来自 to B 授权或 to VC，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-75a8b4544590ee4f
+  - gate: truth
+    status: insufficient
+    reason: 未说明代码修改的准确性、测试验证方式与人工确认边界，47ms 与 21MB 只覆盖启动与内存，交付确定性尚不清楚。
+    evidence_ids:
+    - ev-75a8b4544590ee4f
+  next_validation: 收集 Xibe 仓库的 README、issue 与 discussion，确认代码修改任务的准确性、测试验证方式与人工确认边界。
+  market: ''
+  job: 开发者在低配机器、容器或需要频繁以脚本方式调用编码代理时，用 Xibe 处理代码修改任务，希望代理能快速启动、低内存运行并完成改动。
+  job_en: Developers on low-spec machines, containers, or in scripted workflows that invoke a coding agent
+    frequently use Xibe to perform code-editing tasks, expecting fast startup and low memory use.
+  pain: 公开材料只给出 47ms 启动与 21MB 内存两项指标，未描述用户抱怨；从工作流结构推断，较重的编码代理在低配机器或高频调用时会带来启动等待与内存压力，但这一痛点尚无用户反馈佐证。
+  pain_en: Public material only states 47ms startup and 21MB RAM with no user complaints; by workflow
+    inference, heavier coding agents impose startup waits and memory pressure on low-spec machines or
+    under frequent invocation, but this pain lacks user-feedback support.
+  current_alternative: 开发者通常使用较重的编码代理或编辑器插件，忍受启动等待与内存占用；公开材料未说明 Xibe 具体替代了哪一个工具。
+  current_alternative_en: Developers typically use heavier coding agents or editor plugins and tolerate
+    startup waits and memory use; public material does not say which specific tool Xibe replaces.
+  usage_reason: 推断：相较旧做法，Xibe 以 47ms 启动和 21MB 内存运行，减少每次调用前的等待与机器资源占用，因此低配机器或高频脚本调用的开发者会在意这两项指标；但仅凭性能指标不足以说明用户会持续选择它。
+  usage_reason_en: 'Inference: versus the old approach, Xibe starts in 47ms and runs in 21MB of RAM, cutting
+    per-invocation waits and machine resource use, so developers on low-spec machines or in frequent scripted
+    calls would care about these metrics; performance metrics alone do not show sustained adoption.'

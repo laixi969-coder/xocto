@@ -84,3 +84,52 @@
   usage_reason_en: 'Inference: memhole records handoffs and decision reversals locally with receipts that
     a new session can retrieve, removing the manual paste-and-search step, so developers who frequently
     switch agents or restart sessions would pick it at handoff time.'
+- id: req-full-memhole-2026-12-21
+  project_slug: memhole
+  level: full
+  reviewed_at: '2026-12-21T01:43:02Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决编码代理跨会话丢失上下文、决策难追溯的需求，痛点是每次新会话需手动复述且推翻决策无凭据；旧做法是粘贴上下文、记笔记或依赖单代理历史。此为工作流结构推理，公开材料仅支持产品能力，尚无用户痛点直接证据。
+    evidence_ids:
+    - ev-fd14e70fdbd5d4b8
+    - ev-7cb30e80e9224f41
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有仓库自述与官网功能说明，未见用户反馈、客户案例或持续采用数据；99.1% 召回率为自述基准，不能证明开发者已将其留在工作流中。
+    evidence_ids:
+    - ev-7cb30e80e9224f41
+    - ev-fd14e70fdbd5d4b8
+  - gate: model
+    status: insufficient
+    reason: 产品开源、本机运行、无需账号与 API key，公开材料未见定价页或付费路径；钱可能来自 to C 开发者自愿付费或 to VC 融资，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-fd14e70fdbd5d4b8
+    - ev-7cb30e80e9224f41
+  - gate: truth
+    status: insufficient
+    reason: 产品承诺本机保存并检索多代理聊天、记录决策反转凭据，但公开材料未提供独立复现的召回基准、真实交接交付结果或安全边界说明，承诺能否确定性交付尚未核验。
+    evidence_ids:
+    - ev-7cb30e80e9224f41
+    - ev-fd14e70fdbd5d4b8
+  next_validation: 追踪 memhole 仓库的 issue 与 discussion，收集开发者对跨会话交接、决策追溯的实际使用反馈与复现记录。
+  market: ''
+  job: 开发者在 Claude Code、Codex、pi、opencode 等编码代理之间切换或开启新会话时，需要把此前会话中的决策、交接信息与上下文带入新会话，让新会话继续推进同一任务而不推翻已定方案。
+  job_en: Developers switching between coding agents such as Claude Code, Codex, pi and opencode, or starting
+    a new session, need prior decisions, handoffs and context carried into the new session so work continues
+    without reversing settled choices.
+  pain: 公开材料显示编码代理的会话彼此隔离，每次新会话都要重新说明背景；决策被推翻时缺少可追溯的凭据。这是从产品说明与工作流结构推出的痛点，尚无用户抱怨或案例直接佐证。
+  pain_en: Public materials show coding-agent sessions are isolated, so each new session requires restating
+    background, and reversed decisions lack traceable receipts. This pain is inferred from product description
+    and workflow structure, not from user complaints or cases.
+  current_alternative: 开发者通常手动粘贴上下文、维护笔记或依赖各代理自带的会话历史，跨代理时这些历史互不连通。
+  current_alternative_en: Developers typically paste context manually, keep notes, or rely on each agent's
+    built-in session history, which does not carry across agents.
+  usage_reason: 推断：memhole 在本机索引各代理的全部聊天记录，支持按语义和精确词检索，并记录交接与决策反转的凭据，从而省去开发者手动复述背景和翻找旧会话的步骤；跨代理切换或重启会话频繁的开发者会在这种情境下选择它。
+  usage_reason_en: 'Inference: memhole indexes every chat from multiple agents locally, supports semantic
+    and exact-word search, and records handoffs and decision reversals with receipts, removing manual
+    restatement and searching of old sessions; developers who frequently switch agents or restart sessions
+    would choose it in that situation.'

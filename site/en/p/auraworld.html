@@ -83,38 +83,38 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-20</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-21</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Developers typically build scenes and configure assets manually in a game engine, or use code-generation tools and then configure the runtime environment and debug themselves.</dd></div>
+      <div><dt>What it replaces</dt><dd>Public materials do not describe how researchers currently perform this improvement work or which manual step AuraWorld replaces.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
-      <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
+      <div><dt>xOcto&#39;s call</dt><dd><strong>Problem identified, demand strength unclear</strong>
         <p>The trend is moving code generation from producing files to producing runnable environments. An entry point is teams in indie games, interactive storytelling, or teaching simulations that need to validate scenes quickly, charging per runnable scene or project; first confirm whether it truly replaces manual scene building.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: compared with manually building scenes and wiring assets in an engine, AuraWorld&#39;s agent reads the code and emits an interactive world directly, removing the scene-building and runtime-configuration steps, so it would be chosen at the prototype stage when rapid playable validation of gameplay or narrative is needed; this causal link is not yet supported by public cases or user feedback.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: if agents can review and iterate the renderer automatically, researchers could skip manual tuning and repeated retraining, so they would try it when iterating world-rendering quality; this causal link lacks public case or user feedback support.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>Game or interactive-content developers with an existing code prototype hand self-evolving code to AuraWorld so its agent generates or modifies an interactive world, yielding a directly runnable, playable scene for validating gameplay or narrative.</p>
-      <p>The public material only states a &#39;code to world&#39; positioning and names no specific pain; by structural inference, going from a code prototype to a runnable scene usually requires manual scene building, asset setup and runtime configuration, slowing prototype validation, and AuraWorld claims its agent takes over the generation and modification step.</p>
-      <strong>Worth trying</strong>
+      <p>Paper authors (researchers) building code-defined world models let agents use their coding and review capabilities to continually improve the video diffusion model that renders those worlds; the concrete input format, human confirmation steps, and delivery boundary are not stated in public materials.</p>
+      <p>Public materials only state that agents continually improve the video diffusion model; they do not describe the specific pain researchers face when improving the renderer, its frequency, or the cost of not improving it, so pain intensity cannot be reconstructed from available facts.</p>
+      <strong>Worth dissecting</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>AuraWorld targets developers who need to turn code prototypes into runnable scenes: it takes self-evolving code and uses an agent to generate or modify an interactive world, delivering a runnable world. Its input format, human confirmation step, and delivery boundary remain unverified.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with manually building scenes and wiring assets in an engine, AuraWorld&#39;s agent reads the code and emits an interactive world directly, removing the scene-building and runtime-configuration steps, so it would be chosen at the prototype stage when rapid playable validation of gameplay or narrative is needed; this causal link is not yet supported by public cases or user feedback.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: if agents can review and iterate the renderer automatically, researchers could skip manual tuning and repeated retraining, so they would try it when iterating world-rendering quality; this causal link lacks public case or user feedback support.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">Value</span>
-            <strong>Supported</strong>
+            <strong>Insufficient evidence</strong>
           </div>
-          <p>The assessment is recorded; an English explanation is pending.</p>
+          <p>The product claims to help users complete: “AuraWorld targets developers who need to turn code prototypes into runnable scenes: it takes self-ev”. User evidence has not yet verified pain intensity or the cost of doing without it.</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -158,7 +158,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-20</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-21</p>
       </div>
     </div>
   </section>
@@ -184,6 +184,21 @@ Public information is limited; this view will update as more evidence appears.  
       </div>
     </div>
     <ul class="rows desk-list">
+      <li><a href="https://auraworld.com.sg/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">Curated Luxury Tours &amp; Unique Asia Travel - Aura World, Singapore</span>
+        <span class="row-desc">User pain · Whisk away the hassle of travel planning with Aura World - your premier choice for luxury tours. We let you concentrate on enjoying an extraordinary, stress-free journey everywhere. Leave the details to us and get ready for an experience that&#39;s as seamless as it is.</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://arxiv.org/abs/2612.26709" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">AuraWorld: An Agent Harness for Self-Evolving Code to World</span>
+        <span class="row-desc">User pain · We introduce AuraWorld, an agent harness for self-evolving code world models in which agents leverage their coding and review capabilities to continually improve the video diffusion model that renders code-defined worlds.</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://www.auraworld.ca/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">AuraWorld Solutions — Enterprise Food, Water &amp; Print Solutions</span>
+        <span class="row-desc">User pain · AuraWorld delivers mission-critical food, water, and printing solutions designed for high-scale corporate environments across Canada.</span>
+        <span class="row-tail"></span>
+      </div></a></li>
       <li><a href="https://auraworld-project.github.io/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">AuraWorld</span>
         <span class="row-desc">Open-source signal · 🌍 AuraWorld: An Agent Harness for Self-Evolving Code to World | repository stars: 286</span>
@@ -227,7 +242,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1235 in AI + Dev →
+        1246 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +334,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4173 cases · 178 business reads</span>
+    <span>4219 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-21</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

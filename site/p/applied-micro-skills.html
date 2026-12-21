@@ -83,21 +83,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-20</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-21</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未说明研究者目前如何完成这项工作，也未说明它实际替代了什么旧做法。</dd></div>
+      <div><dt>替代了什么</dt><dd>研究者目前通常自己写 Stata do-file、手工整理 LaTeX 表格、用复制粘贴或零散脚本核对数字，复现检查靠人工重跑或同事互查。</dd></div>
       <div><dt>商业模式</dt><dd>未披露。 MIT 开源，无付费服务、无 SaaS、无赞助页。</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>这是&#34;研究者给 AI 辅助研究上护栏&#34;的样本，洞察真实，但还停留在个人项目阶段。</strong>
         <p>做 AI 辅助工具时，把&#34;验证&#34;做成显式产品功能而非隐式承诺。 三个动作可以照搬：给每个输出步骤加可复现的检查点（金丝雀测试）； 失败时先诊断是输入质量问题还是模型问题，再决定改哪里； 对证据一致性做字节级保证，不给&#34;大概一致&#34;留空间。</p></dd></div>
-      <div><dt>使用理由</dt><dd>公开材料仅有产品说明，未提供用户反馈或案例说明研究者为何选择它；仓库关注度属于关注信号，不能解释使用动机。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较手工写 do-file 与逐表排版，该技能包把取数、回归、出表与复现审计串成可重复执行的步骤，减少表格排版和数字核对这两步人工负担，因此会在赶论文、回应审稿复现要求时被研究者选用；尚无公开用户反馈证实这一因果。</dd></div>
       <div><dt>证据与风险</dt><dd>① 三个月内是否出现 fork 和真实采用案例——有没有人真的在自己的论文工作流里用它; ② 是否新增技能或更新既有技能（项目还在动说明作者自己还在用）; ③ 是否进入知名实验室/课程的推荐清单——学术工具的传播靠口碑背书，不靠榜单</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>经济学研究者用 Claude Code 或 Codex 技能完成应用微观实证研究：从获取数据、跑回归到生成论文级表格，并让数字可复现。</p>
-      <p>公开材料只有一句产品说明，未说明研究者当前在数据获取、回归或复现环节遇到的具体摩擦、发生频率与不采用的代价；产品能力描述不能当作痛点证据。</p>
+      <p>应用微观经济学研究者（博士生、助理教授、研究助理）在拿到 WRDS 等微观数据后，用 Stata 跑事件研究或回归、生成论文级表格，并需要把结果数字复现出来时，借助 Claude Code/Codex 技能包完成从取数到出表再到复现审计的整条流程。</p>
+      <p>公开材料显示该技能包针对的是复现审计、事件研究、WRDS/Stata 与论文级表格这些环节；推断其痛点在于：数据清洗、回归脚本与表格排版分散在多个手工步骤，且论文数字一旦无法复现就要返工甚至撤稿，代价高、频率高（每篇论文、每次审稿意见都要重跑）。</p>
       <strong>值得拆解</strong>
     </details>
 
@@ -105,8 +105,8 @@
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">公开事实</span><p>帮经济学研究者从拿数据、做回归到出论文表，并把数字复现出来</p></div>
-        <div><span class="field-k">工作流推理</span><p>公开材料仅有产品说明，未提供用户反馈或案例说明研究者为何选择它；仓库关注度属于关注信号，不能解释使用动机。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>查找该技能的公开仓库 README、issue 或讨论，确认研究者报告的具体痛点、现有替代做法与实际使用反馈。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较手工写 do-file 与逐表排版，该技能包把取数、回归、出表与复现审计串成可重复执行的步骤，减少表格排版和数字核对这两步人工负担，因此会在赶论文、回应审稿复现要求时被研究者选用；尚无公开用户反馈证实这一因果。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪该仓库的 README/issue/discussion 与示例输出，确认是否公开了可复现的端到端示例（取数→回归→出表→复现审计）及使用反馈。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -291,7 +291,7 @@ eventstudy2 验证到浮点精度）、<code>wrds</code>（WRDS 查询模式：C
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1235 个 →
+        AI + 开发 共 1246 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -383,7 +383,7 @@ eventstudy2 验证到浮点精度）、<code>wrds</code>（WRDS 查询模式：C
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4173 个案例 · 178 份生意判断</span>
+    <span>4219 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-21</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

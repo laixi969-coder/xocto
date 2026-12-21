@@ -380,3 +380,57 @@
     familiar Unix commands (ls, running scripts), reducing client-library adaptation and glue-code burden
     when onboarding new MCP servers; developers already running agents or scripts in a shell who need
     to quickly connect multiple MCP servers would choose it for prototyping or internal tooling.'
+- id: req-full-mcpfs-2026-12-21
+  project_slug: mcpfs
+  level: full
+  reviewed_at: '2026-12-21T01:42:59Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的需求是让智能体或脚本无需 MCP 客户端库即可调用 MCP 工具与资源；痛点是每个服务器都要写协议适配胶水代码。公开材料显示 mcpfs 把工具变成可执行 Bash 脚本、资源变成文件，任何能运行
+      shell 的智能体都可调用，交付路径可确定。这是工作流结构推理，公开材料未提供用户抱怨或采用数据。
+    evidence_ids:
+    - ev-8afa5356c42101fa
+    - ev-e161586b7a193255
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有仓库 star 数（4,114 至 4,148）和社区讨论帖，属于关注度证据；未见部署案例、持续使用、复购或用户反馈，无法判断是否形成共识。
+    evidence_ids:
+    - ev-5a5c16d907bd4b36
+    - ev-1227fefb0c96be3e
+    - ev-512e3be2b219f6d4
+  - gate: model
+    status: insufficient
+    reason: 这是 OpenAI 发布的开发者 demo，公开材料明确标注非生产可用，未见定价、付费主体或商业交付路径；谁付钱尚不清晰，但这是模式缺口，不是需求不存在。
+    evidence_ids:
+    - ev-e161586b7a193255
+  - gate: truth
+    status: challenged
+    reason: 公开材料明确说明 mcpfs 是开发者 demo、非生产可用，只应与可信 MCP 服务器配合使用，且挂载时会立即处理服务器目录，慢或故障服务器会拖慢同一挂载下所有服务器的启动；交付确定性与安全边界存在公开风险。
+    evidence_ids:
+    - ev-e161586b7a193255
+  next_validation: 追踪 openai/mcpfs 仓库的 issue、discussion 与 README 更新，确认是否有生产部署案例、安全边界说明或社区反馈，以核验持续使用与交付确定性。
+  market: ''
+  job: AI 应用开发者在构建智能体或自动化脚本时，需要让模型或脚本调用 MCP 服务器上的工具与资源；他们希望用 shell 命令、ls 和文件路径直接操作这些工具，而不必为每个 MCP 服务器编写客户端库或胶水代码。
+  job_en: AI application developers building agents or automation scripts need to invoke tools and resources
+    exposed by MCP servers; they want to call those tools through shell commands, ls, and file paths instead
+    of writing a client library or glue code for each MCP server.
+  pain: 公开材料显示，调用 MCP 工具通常需要 MCP 客户端库或自定义集成代码；mcpfs 把每个工具变成可执行 Bash 脚本、每个资源变成文件，使任何能运行 shell 的智能体或脚本都能调用
+    MCP 工具。这是基于产品说明与工作流结构作出的推断，公开材料未给出用户抱怨或采用数据。
+  pain_en: Public materials indicate that calling MCP tools normally requires an MCP client library or
+    custom integration code; mcpfs turns each tool into an executable Bash script and each resource into
+    a file so any agent or script that can run a shell can call MCP tools. This is an inference from product
+    documentation and workflow structure, not from user complaints or adoption data.
+  current_alternative: 当前替代方式是为每个 MCP 服务器编写或引入 MCP 客户端库、自定义工具调用胶水代码，或在智能体框架内单独集成 MCP 协议；公开材料未说明这些替代方式的具体使用规模。
+  current_alternative_en: The current alternative is to write or import an MCP client library, build custom
+    tool-calling glue code per MCP server, or integrate the MCP protocol separately inside an agent framework;
+    public materials do not quantify how widely these alternatives are used.
+  usage_reason: 推断：相较为每个 MCP 服务器编写客户端库或胶水代码，mcpfs 通过挂载把工具目录直接暴露为可执行脚本和文件，用户可用已有的 shell 与 Unix 方法调用工具，减少编写和维护协议适配代码的步骤；因此已在
+    shell 或脚本环境中运行智能体的开发者，在需要快速接入多个 MCP 服务器时会选择它。
+  usage_reason_en: 'Inference: compared with writing a client library or glue code per MCP server, mcpfs
+    mounts the tool catalog as executable scripts and files, letting users invoke tools with existing
+    shell and Unix methods and reducing the step of writing and maintaining protocol adapter code; developers
+    already running agents in shell or script environments would choose it when they need to quickly connect
+    multiple MCP servers.'

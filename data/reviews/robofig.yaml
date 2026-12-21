@@ -267,3 +267,44 @@
     so researchers can search teaser figures by topic, removing the step of opening PDFs one by one and
     manually archiving screenshots, so researchers near a deadline who need comparable examples quickly
     would choose it.'
+- id: req-full-robofig-2026-12-21
+  project_slug: robofig
+  level: full
+  reviewed_at: '2026-12-21T01:44:15Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它解决研究者逐篇翻找顶会首图、难以系统比较设计的问题，但公开材料只说明图库功能，未证明首图设计是刚性痛点或不用会失去什么；缺少它研究者仍可凭经验或直接浏览论文完成投稿，属可有可无的辅助参考。
+    evidence_ids:
+    - ev-4c6a459c600ca18d
+    - ev-7123c5ee33a84531
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 RoboFig 仓库的 issue、discussion 与 README 更新，核对图库覆盖范围、提取准确率及研究者实际检索使用的公开反馈。
+  market: ''
+  job: 机器人与图形学研究者撰写投稿论文时，需要从顶会论文中收集并比较 Figure 1 首图，以设计自己论文的预告图。
+  job_en: Robotics and graphics researchers preparing a submission need to collect and compare Figure
+    1 teaser images from top-venue papers in order to design their own paper's teaser figure.
+  pain: 公开材料只说明顶会论文首图分散、逐篇翻找不便；没有用户反馈或案例证明首图设计是投稿中的刚性痛点，也没有证据表明不解决会造成可核对的后果。
+  pain_en: Public material only states that top-venue teaser figures are scattered and tedious to browse
+    paper by paper; no user feedback or case shows that teaser-figure design is a rigid pain point or
+    that failing to solve it has a checkable consequence.
+  current_alternative: 研究者通常直接浏览论文 PDF、会议论文集或项目主页，凭经验参考首图；也可用通用图片搜索或 AI 绘图工具找参考。
+  current_alternative_en: Researchers typically browse paper PDFs, proceedings, or project pages and draw
+    on experience; generic image search or AI image tools also serve as references.
+  usage_reason: 推断：RoboFig 自动提取并打标签，让研究者按主题检索首图，省去逐篇翻找 PDF 的步骤；但首图设计并非必须依赖专门图库，缺少它也能完成论文，因此选择动机偏弱。
+  usage_reason_en: 'Inference: RoboFig auto-extracts and tags figures so researchers can search teaser
+    images by topic, skipping paper-by-paper PDF browsing; however, teaser design does not require a dedicated
+    gallery and papers can be completed without it, so the motivation to adopt is weak.'

@@ -514,3 +514,53 @@
     or booking, and Instinct executes it and returns the result, removing the steps of finding the right
     entry point, filling forms, and back-and-forth communication; people who handle such errands often
     and prefer not to operate several apps would choose it.'
+- id: req-full-instinct-2026-12-21
+  project_slug: instinct
+  level: full
+  reviewed_at: '2026-12-21T01:42:39Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决个人改约、预订、查航班和付账单时要在多个应用间逐项操作的需求，痛点具体且旧替代行为明确；这是基于产品说明与任务结构的工作流推理，尚无用户采用数据。
+    evidence_ids:
+    - ev-ed431a8e3132821f
+    - ev-6bdb0ee266d32f15
+  - gate: consensus
+    status: insufficient
+    reason: 官网与报道显示其为邀请制、通过短信、电话或 WhatsApp 交互，但无用户评价、采用规模或重复使用证据，无法判断用户是否持续使用。
+    evidence_ids:
+    - ev-ed431a8e3132821f
+    - ev-6bdb0ee266d32f15
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、付费方或按次收费方式；个人订阅或与商家合作收费都只是推断，不是已验证事实。
+    evidence_ids:
+    - ev-ed431a8e3132821f
+  - gate: truth
+    status: insufficient
+    reason: 官网未说明付款授权、改约失败处理和人工确认边界，代付账单与代订能否确定性交付仍不清楚。
+    evidence_ids:
+    - ev-ed431a8e3132821f
+    - ev-6bdb0ee266d32f15
+  next_validation: 收集 Instinct 官方定价页或帮助文档，确认其收费方式、付款授权与改约失败处理流程。
+  market: ''
+  job: 个人用户在需要改约牙医或晚餐、预订餐厅、查找航班、整理并支付账单，或与朋友规划行程时，通过短信或电话把待办交给 Instinct，由它代为完成预订、改约或付款安排并返回结果。
+  job_en: An individual who needs to reschedule a dentist or dinner appointment, book a restaurant, find
+    a flight, sort and pay bills, or plan a trip with friends hands the to-do to Instinct by text or phone
+    call, and it completes the booking, rescheduling, or payment arrangement and returns the result.
+  pain: 这些事务分散在电话、多个应用和账单页面之间，用户要逐个打开、填写并跟进，改约和比价尤其耗时；公开材料还显示部分用户对代理直接操作设备应用感到不安，说明授权与信任本身也是痛点。
+  pain_en: These errands are scattered across phone calls, multiple apps, and billing pages, so users
+    must open, fill in, and follow up on each one, with rescheduling and price comparison especially time-consuming;
+    public coverage also notes some users are uneasy about an agent operating device applications, so
+    authorization and trust are themselves part of the pain.
+  current_alternative: 用户自己打电话或打开餐厅、航司、诊所和银行应用逐项操作，或请家人朋友代办；通用 AI 助手（如 Gemini）只能给建议，不能代为完成预订与付款。
+  current_alternative_en: Users call or open restaurant, airline, clinic, and banking apps themselves
+    to handle each item, or ask family and friends to do it; general AI assistants such as Gemini can
+    advise but cannot carry out the booking and payment.
+  usage_reason: 推断：相较逐个打开应用，用户只需发一条消息说明要改约或预订，Instinct 直接跨设备应用执行并返回结果，省去查找入口、填写表单和来回沟通的步骤；需要频繁处理此类事务、又不愿自己操作多个应用的人会因此选择它。
+  usage_reason_en: 'Inference: instead of opening each app, the user sends one message stating the reschedule
+    or booking, and Instinct executes it across device applications and returns the result, removing the
+    steps of finding the right entry point, filling forms, and back-and-forth communication; people who
+    handle such errands often and prefer not to operate several apps would choose it.'

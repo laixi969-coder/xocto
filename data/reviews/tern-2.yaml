@@ -35,3 +35,44 @@
   usage_reason: 推断：把工作区上下文直接接入终端可能减少在窗口间复制路径和上下文的动作，但缺少具体动作与结果证据。
   usage_reason_en: 'Inference: wiring workspace context into the terminal may reduce copying paths and
     context between windows, but concrete actions and outcome evidence are missing.'
+- id: req-full-tern-2-2026-12-21
+  project_slug: tern-2
+  level: full
+  reviewed_at: '2026-12-21T01:44:53Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 候选只说明终端接入了工作区，未说明相较现有终端加代理组合减少了哪一步负担，也缺少用户痛点或旧流程证据，需求强度无法成立。
+    evidence_ids:
+    - ev-dc1677822a6a1053
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 tern 官方页面或仓库文档，确认工作区上下文的具体输入、执行动作与交付结果，以及是否有公开 issue 或用户反馈描述旧流程摩擦。
+  market: ''
+  job: 开发者在终端里切换项目时，需要把当前工作区上下文接入命令行，让 AI 在已有项目环境中执行编码任务。
+  job_en: Developers switching projects in the terminal need the current workspace context wired into
+    the command line so an AI can execute coding tasks inside the existing project environment.
+  pain: 公开材料只有一句产品定位，未说明现有终端加编码代理组合在哪一步造成负担，也没有用户抱怨、workaround 或客户案例支撑痛点强度。
+  pain_en: Public material offers only a one-line positioning statement; it does not identify which step
+    of existing terminal-plus-agent setups causes burden, and no user complaints, workarounds, or customer
+    cases support pain intensity.
+  current_alternative: 开发者通常用终端配合独立编码代理或编辑器内助手完成同一任务，但候选材料未描述这一旧流程的具体摩擦点。
+  current_alternative_en: Developers typically combine a terminal with a separate coding agent or an in-editor
+    assistant for the same task, but the candidate material does not describe the concrete friction in
+    that old workflow.
+  usage_reason: 推断：把工作区上下文直接接入终端可能减少在窗口间复制路径和上下文的动作，但缺少具体输入、执行动作与交付结果证据，无法确认用户为何选择它。
+  usage_reason_en: 'Inference: wiring workspace context into the terminal may reduce copying paths and
+    context between windows, but concrete inputs, actions, and delivered outcomes are missing, so why
+    users would choose it cannot be confirmed.'

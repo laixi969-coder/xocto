@@ -148,3 +148,56 @@
     narrows agent access to specific APIs via token exchange and role permissions and manages it through
     APISIX and MCP gateways, reducing key sprawl and privilege-escalation risk; platform teams already
     using these gateways would choose it when agents connect to internal systems.'
+- id: req-full-ai-iam-2026-12-21
+  project_slug: ai-iam
+  level: full
+  reviewed_at: '2026-12-21T01:40:34Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决企业让 AI 代理访问内部系统时的身份与权限治理需求：代理持有过宽密钥或复用人类账号会导致越权与审计困难，令牌交换与网关控制可收敛权限。此为基于公开功能说明的工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-dd49d4b88ed529bf
+    - ev-765894ba9806cd66
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星数从 451 增至 876，说明开发者关注度上升，但公开材料没有企业部署案例、issue 讨论或用户反馈，无法判断是否进入生产工作流；星数只属关注度证据。
+    evidence_ids:
+    - ev-dd49d4b88ed529bf
+    - ev-765894ba9806cd66
+  - gate: model
+    status: insufficient
+    reason: 仓库未披露商业版本、定价或企业支持条款；付费方可能是采用 APISIX 或 MCP 网关的企业平台与安全团队，但这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-dd49d4b88ed529bf
+    - ev-e2384461c5ee1d33
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未提供生产部署案例、安全审计或与 APISIX、MCP 网关的兼容性验证，令牌交换与权限收敛能否确定性交付尚无法核对。
+    evidence_ids:
+    - ev-dd49d4b88ed529bf
+    - ev-765894ba9806cd66
+  next_validation: 追踪该仓库的 issue、discussion 与部署文档，收集关于生产部署案例、APISIX 与 MCP 网关兼容性及企业支持方式的公开记录。
+  market: ''
+  job: 企业安全或平台团队在让 AI 代理调用内部系统时，为代理签发和交换令牌、配置角色权限，并通过 APISIX 与 MCP 网关限定代理可访问的接口与数据，最终得到一套人类与代理共用的身份和密钥治理配置。
+  job_en: Enterprise security or platform teams letting AI agents call internal systems issue and exchange
+    tokens for agents, configure role permissions, and use APISIX and MCP gateways to limit which APIs
+    and data agents can reach, ending with one identity and key governance configuration shared by humans
+    and agents.
+  pain: 公开仓库说明该产品面向人类与 AI 代理的身份、RBAC 与网关治理，并列出 OIDC/JWT、Token Exchange 与 sk_live 密钥；据此推断，代理若直接持有长期密钥或复用人类账号，权限难以收敛、调用难以审计，越权与数据泄露风险高。
+  pain_en: The public repository positions the product for identity, RBAC and gateway governance of humans
+    and AI agents, listing OIDC/JWT, Token Exchange and sk_live keys; the inference is that agents holding
+    long-lived keys or reusing human accounts make permissions hard to narrow and calls hard to audit,
+    raising privilege-escalation and data-leak risk.
+  current_alternative: 公开材料未描述用户现状；按工作流推断，企业通常用现有 IAM 手工为代理建账号、发放长期密钥，或在网关层临时配置访问规则，缺少面向代理的令牌交换与权限收敛。
+  current_alternative_en: Public material does not describe current user practice; by workflow inference,
+    enterprises typically create agent accounts and issue long-lived keys manually in existing IAM, or
+    configure ad hoc gateway rules, lacking agent-oriented token exchange and permission narrowing.
+  usage_reason: 推断：相比手工建代理账号和发放长期密钥，AI-IAM 通过令牌交换与角色权限把代理访问收敛到具体接口，并在 APISIX 与 MCP 网关统一管理，减少密钥扩散与越权面，因此已使用这些网关、需要让代理接入内部系统的平台团队会在该场景选择它。
+  usage_reason_en: 'Inference: compared with manually creating agent accounts and issuing long-lived keys,
+    AI-IAM narrows agent access to specific APIs through token exchange and role permissions and manages
+    it through APISIX and MCP gateways, reducing key sprawl and privilege-escalation surface; platform
+    teams already using these gateways that need agents to reach internal systems would choose it in that
+    situation.'

@@ -365,3 +365,51 @@
     from hair, outfit, shoe, and pose libraries to output multi-view renders, reducing manual alignment
     across tools and repeated rendering; indie developers who need consistent character settings and fast
     iteration would choose it in early concept stages.'
+- id: req-full-sleepy-character-lab-2026-12-21
+  project_slug: sleepy-character-lab
+  level: full
+  reviewed_at: '2026-12-21T01:44:40Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决角色设定阶段从文字描述到可复用角色卡与多视角渲染的需求，痛点在于素材拼装与多视角一致性需反复人工对齐；公开说明显示其以结构化角色卡和素材库匹配完成交付，属工作流结构推理，尚无用户抱怨或案例直接佐证痛点强度。
+    evidence_ids:
+    - ev-ff91b1bae96a61df
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从 194 升至 256 仅说明开发者关注度上升，不能证明目标角色设计师或独立开发者已持续采用；公开材料缺少 issue、讨论或使用反馈来确认强场景与留存。
+    evidence_ids:
+    - ev-ff91b1bae96a61df
+    - ev-e9853ad796f364a5
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或收入路径；作为本地优先开源工具，可能来自 to B 授权、to C 订阅或 to VC 赞助，但这只是判断而非已验证事实，缺少付费与单位经济证据。
+    evidence_ids:
+    - ev-ff91b1bae96a61df
+  - gate: truth
+    status: insufficient
+    reason: 公开说明称最终设计仍需人工确认，但缺少可复现的渲染输出、多视角一致性实测或部署文档，无法核验交付是否稳定发生及人工边界是否清晰。
+    evidence_ids:
+    - ev-ff91b1bae96a61df
+  next_validation: 追踪该 公开代码仓库 仓库的 issue、discussion 与 release 说明，收集目标用户对角色卡与多视角渲染输出的一致性反馈及实际使用场景记录。
+  market: ''
+  job: 独立游戏开发者或角色设计师在需要为项目快速产出可复用角色设定时，输入角色文字描述，处理发型、服装、鞋款、姿态等素材，生成结构化角色卡与多视角渲染图，供后续建模或绘制使用。
+  job_en: An indie game developer or character designer who needs reusable character designs for a project
+    inputs a text description, works with hair, outfit, shoe, and pose assets, and produces a structured
+    character card plus multi-view renders for later modeling or illustration.
+  pain: 公开材料只说明产品能力，未直接记录用户抱怨；从工作流结构推断，角色设定需在文字描述、多视角参考图和可复用资产之间反复对齐，手工拼装素材与保持多视角一致性是主要摩擦点。
+  pain_en: Public materials describe product capabilities rather than user complaints; inferred from workflow
+    structure, character design requires repeatedly aligning text descriptions, multi-view references,
+    and reusable assets, with manual asset assembly and multi-view consistency as the main friction.
+  current_alternative: 公开材料未说明现有替代；结构上对应的是手工绘制多视角设定图、在素材库中逐项拼装，或使用通用图像生成工具后人工筛选与修正。
+  current_alternative_en: Public materials do not state current alternatives; structurally these are hand-drawing
+    multi-view sheets, manually assembling assets from libraries, or using general image generators followed
+    by manual filtering and correction.
+  usage_reason: 推断：相较逐项手工拼装或通用生成后人工筛选，产品把角色描述转成结构化角色卡，并从发型、服装、鞋款、姿态库中匹配组合后输出多视角渲染，减少素材对齐与重复出图步骤；需要可复用角色资产包且接受人工终审的独立开发者或设计师会在早期设定阶段选择它。
+  usage_reason_en: 'Inference: compared with manual assembly or general generation plus filtering, the
+    product turns a description into a structured character card, matches assets from hair/outfit/shoe/pose
+    libraries, and outputs multi-view renders, reducing asset alignment and repeated rendering steps;
+    indie developers or designers needing reusable character asset packs and accepting human final review
+    would choose it at early concept stage.'

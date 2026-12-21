@@ -216,3 +216,47 @@
     via camera and takes voice input, scoping output to a hint for the pointed step, removing the need
     to retype the problem and to filter a whole solution down to the relevant step; students stuck mid-problem
     who want to keep their own reasoning would choose it at the desk.'
+- id: req-full-studypal-2026-12-21
+  project_slug: studypal
+  level: full
+  reviewed_at: '2026-12-21T01:44:47Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决学生卡在某一步时既要提示又不被整题答案替代的需求；公开说明可还原输入与交付，痛点强度与不采用后果属工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-1520b03d766e01d8
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星数从 61 增至 100 只反映开发者关注度上升，未提供学生使用评价、案例或持续使用证据，不能证明目标用户已采用。
+    evidence_ids:
+    - ev-1520b03d766e01d8
+    - ev-51be2555bbc23483
+  - gate: model
+    status: insufficient
+    reason: 未披露定价或付费路径；买方可能是学生、家长或学校，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-1520b03d766e01d8
+  - gate: truth
+    status: insufficient
+    reason: 未说明纸面识别准确率、多步推理能力与提示是否真的只给该步，交付能否稳定发生尚缺可复现公开证据。
+    evidence_ids:
+    - ev-1520b03d766e01d8
+  next_validation: 追踪仓库 issue 与 discussion，确认学生实际使用场景、识别准确率反馈与替代的旧流程。
+  market: ''
+  job: 中学生或大学生做纸质作业、刷题卡在某一步时，用手机对准该步骤并口头提问，获得只针对这一步的提示而非整题答案。
+  job_en: A high school or university student stuck on a step of paper homework points a phone at that
+    step and asks aloud, receiving a hint for that step rather than the full answer.
+  pain: 公开材料未给出用户抱怨；从任务结构推断，卡在某一步时查答案会跳过思考、问人需等待，且离开纸面切换设备会打断解题节奏。
+  pain_en: Public material gives no user complaints; by task structure, looking up answers skips the reasoning,
+    asking a person means waiting, and leaving the paper to switch devices breaks the solving flow.
+  current_alternative: 公开材料未描述旧流程；按任务结构推断，学生通常查答案 App、拍照搜题或问同学老师，这些做法多给整题解答或需要等待。
+  current_alternative_en: Public material does not describe the old workflow; by task structure, students
+    typically use answer apps, photo search or ask classmates and teachers, which give full solutions
+    or require waiting.
+  usage_reason: 推断：产品通过摄像头读取纸面并接收语音，只返回该步骤的提示，省去拍照搜整题和切换设备的步骤，适合想保留思考过程的学生。
+  usage_reason_en: 'Inference: the product reads the paper via camera and takes voice input, returning
+    only a step-level hint, removing the photo-search and device-switching steps, suited to students who
+    want to keep the reasoning process.'

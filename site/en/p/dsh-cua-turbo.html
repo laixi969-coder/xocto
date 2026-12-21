@@ -82,21 +82,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-19</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-21</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Developers execute computer actions one by one through DeepSeek Harness, or use other desktop automation scripts (e.g. generic GUI automation tools) to orchestrate batched actions themselves.</dd></div>
+      <div><dt>What it replaces</dt><dd>Executing computer actions one by one in DeepSeek Harness, or hand-writing other desktop automation scripts (generic GUI automation tools) to orchestrate batched actions.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>The trend is for computer-use agents to expose command streams and batched actions as observable interfaces; an entry could serve testing or operations teams that repeatedly operate desktop software, selling controlled execution with audit records rather than a generic agent framework.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: compared with one-by-one triggering and waiting, the plugin streams commands and batches actions inside an authorized window, cutting per-step confirmation and waiting while keeping a command stream for review; developers who need an agent to complete multi-step desktop work with auditable actions would choose it in that situation.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: compared with one-by-one triggering, the plugin streams commands and batches actions inside an authorized window, cutting waiting and manual triggering between steps while letting developers check progress against the command stream, so Harness users running multi-step desktop operations who want a visible execution trace would choose it.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>Developers running an agent that operates the computer inside DeepSeek Harness install this plugin to stream commands and batch actions within an authorized window while reviewing the command stream.</p>
-      <p>Public material only says the plugin makes computer use faster and does not identify which prior step was slow, error-prone, or manually repeated; by workflow inference, triggering agent actions one at a time slows multi-step desktop tasks, and batching without a reviewable command stream raises misoperation risk.</p>
+      <p>Developers using DeepSeek Harness who need an agent to operate a desktop environment inside an authorized window install this plugin to batch a sequence of computer actions (clicks, typing, commands) and watch the command stream to confirm execution.</p>
+      <p>Public material only says the plugin makes computer use faster, with no user complaints or cases; inferred from workflow structure, triggering and waiting on each action one by one splits a multi-step desktop task into many round trips, and an invisible command stream makes it hard to tell where the agent is or whether it failed.</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -104,7 +104,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>Developers install this plugin when they need an agent to operate a computer in DeepSeek Harness, streaming commands and batching actions inside an authorized window; task inputs, failure handling, and final deliverables still need verification.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with one-by-one triggering and waiting, the plugin streams commands and batches actions inside an authorized window, cutting per-step confirmation and waiting while keeping a command stream for review; developers who need an agent to complete multi-step desktop work with auditable actions would choose it in that situation.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with one-by-one triggering, the plugin streams commands and batches actions inside an authorized window, cutting waiting and manual triggering between steps while letting developers check progress against the command stream, so Harness users running multi-step desktop operations who want a visible execution trace would choose it.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -121,6 +121,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://github.com/howtomakeaname/dsh-cua-turbo" target="_blank" rel="noopener">dsh-cua-turbo · 2026-12-16 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -135,6 +138,9 @@
             <strong>Challenged</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://github.com/howtomakeaname/dsh-cua-turbo" target="_blank" rel="noopener">dsh-cua-turbo · 2026-12-16 ↗</a>
+          </div>
         </article>
       </div>
     </details>
@@ -157,7 +163,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-19</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-21</p>
       </div>
     </div>
   </section>
@@ -226,7 +232,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1235 in AI + Dev →
+        1246 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +324,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4173 cases · 178 business reads</span>
+    <span>4219 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-21</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

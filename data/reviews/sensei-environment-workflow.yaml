@@ -176,3 +176,49 @@
   usage_reason_en: 'Inference: compared with building from scratch by hand, the workflow lets an agent
     generate an editable scene file directly from a reference image, reducing the initial placement and
     modeling burden, so concept-stage artists may choose it; no user feedback yet confirms this motive.'
+- id: req-full-sensei-environment-workflow-2026-12-21
+  project_slug: sensei-environment-workflow
+  level: full
+  reviewed_at: '2026-12-21T01:44:29Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决参考图到可编辑 3D 场景的起步搭建需求，痛点是从零摆放地形、建筑与道具耗时；这是基于工作流结构的推理，生成质量尚未核验。
+    evidence_ids:
+    - ev-0c3000e2c39de92c
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 48 增至 58，仅反映关注度；缺少用户反馈、issue 讨论或客户案例，无法判断是否形成采用共识。
+    evidence_ids:
+    - ev-0c3000e2c39de92c
+    - ev-85760f0f9764e339
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未披露定价、付费路径或商业交付方式，买方与收费模式不明；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-0c3000e2c39de92c
+  - gate: truth
+    status: insufficient
+    reason: 未披露生成场景的实测质量、人工返工量与 Unreal 导出可用性，承诺能否确定性交付缺少公开证据。
+    evidence_ids:
+    - ev-0c3000e2c39de92c
+  next_validation: 收集该仓库的 issue、discussion 或可复现实测，核验从参考图生成 Blender 场景的质量与 Unreal Engine 导出可用性。
+  market: ''
+  job: 游戏或影视美术在前期概念阶段拿到一张参考图后，需要在 Blender 中搭出可继续编辑的写实 3D 环境，用于镜头预演或关卡原型，并视情况导出到 Unreal Engine 继续制作。
+  job_en: Game or film artists who receive a single reference image at the concept stage need to build
+    an editable photoreal 3D environment in Blender for shot previsualization or level prototyping, then
+    optionally export it to Unreal Engine.
+  pain: 公开材料只说明工作流从一张参考图生成完整写实环境；据此推断，痛点在于参考图到可编辑场景之间缺少直接路径，美术需手工摆放地形、建筑与道具，前期起步耗时且难以快速验证构图。
+  pain_en: Public material only states the workflow builds a complete photoreal environment from one reference
+    image; by inference, the pain is the missing direct path from reference image to editable scene, forcing
+    artists to hand-place terrain, buildings and props and slowing early composition checks.
+  current_alternative: 美术在 Blender 中手工建模与摆放资产，或购买现成资产包后自行调整；公开材料未提供其他替代方式的对比数据。
+  current_alternative_en: Artists model and place assets by hand in Blender, or buy asset packs and adjust
+    them manually; the public material provides no comparison data on other alternatives.
+  usage_reason: 推断：相较手工从零搭建，该工作流让 AI agent 直接依据参考图在 Blender 中生成可编辑场景，省去初始摆放与建模的起步步骤，因此前期概念阶段需要快速出场景的美术可能选择它；生成质量与返工量尚无公开证据。
+  usage_reason_en: 'Inference: compared with building from scratch by hand, the workflow lets an AI agent
+    generate an editable scene in Blender directly from a reference image, skipping the initial placement
+    and modeling step, so concept-stage artists needing a quick scene may choose it; generation quality
+    and rework volume have no public evidence.'

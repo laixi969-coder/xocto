@@ -83,30 +83,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-20</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-21</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>当前替代方式是手动挑选或截取部分文件、依赖检索式上下文拼接，或直接让 AI 助手处理不完整仓库；公开材料未记录这些做法的具体使用比例或用户抱怨。</dd></div>
+      <div><dt>替代了什么</dt><dd>当前替代做法是只截取部分文件或依赖编码代理自行浏览仓库，但公开材料指出这会在上下文窗口有限或推理 token 成本高时丢失完整项目视图；论文也指出简单压缩行数无法去除结构杂乱。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势：AI 编码的上下文瓶颈正催生「代码瘦身」细分赛道，未来可能按压缩后代码量或行为保真度分级收费。切入：从大型单体仓库现代化、遗留系统审计、或企业内部百万行级代码交给 LLM 的场景进入，卖点是「不丢已验证行为地缩小 50% 上下文」，而非通用代码压缩器。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较手动截取文件，Nanolize 接收整个仓库并输出约一半代码量、保留用户勾选行为的可运行精简仓库，减少逐文件筛选和上下文拼接的负担，并让 LLM 看到完整项目结构；因此维护大型仓库、需要把完整项目交给 AI 助手的开发者会在上下文受限或 token 成本敏感时选择它。公开材料未提供用户反馈或采用数据来证实这一动机。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 NVlabs/nanolize 仓库的 issue、discussion 与发布说明，收集用户报告的实际仓库压缩案例、行为保持验证结果及部署/付费线索。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较截取文件或让代理自行浏览，nanolize 以 harness 形式调用用户已有的编码代理，按用户勾选的行为路径重写整个仓库，输出可运行的精简仓库，从而减少代理理解无关兼容层和可选功能所需的 token 与上下文负担；维护大型库并频繁使用编码代理的开发者会在需要完整项目视图时选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 NVlabs/nanolize 的 公开代码仓库 issue、discussion 与论文附录，收集可复现的行为保持测试结果、用户部署案例或公开使用反馈，以核验交付确定性与持续采用。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>维护大型代码库的开发者或工程师，在把项目交给 AI 编码助手前，需要处理整个仓库的代码材料，将其压缩成仍可运行、且保留所选行为路径的精简仓库，以便 LLM 在有限上下文内理解完整项目。</p>
-      <p>公开材料显示，大型仓库超出 LLM 上下文窗口或推高推理 token 成本时，用户只能截取部分文件；这会丢失项目整体结构，使 AI 助手难以基于完整代码作答。该痛点由上下文限制与成本约束直接推出，属于工作流结构推理，公开材料未给出频率或量化损失。</p>
+      <p>维护大型开源库或长期演进代码库的开发者，在把仓库交给 AI 编码助手理解、修改和运行前，需要把仓库重写为保留所选行为路径的精简可运行版本，以便助手在有限上下文和 token 预算内处理完整项目。</p>
+      <p>公开论文指出，现代开源库积累多年可选功能、兼容层和分散抽象，AI 生成代码又加速膨胀，直接抬高编码代理理解、修改和运行代码的 token 成本与认知负担；仅压缩行数不能消除结构杂乱。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决大型仓库交给 AI 编码助手时上下文窗口有限、token 成本高而只能截取部分文件的需求与痛点；公开说明支持“重写为保留所选行为的精简仓库”这一交付闭环，属于工作流结构推理，尚无用户反馈或量化损失。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较手动截取文件，Nanolize 接收整个仓库并输出约一半代码量、保留用户勾选行为的可运行精简仓库，减少逐文件筛选和上下文拼接的负担，并让 LLM 看到完整项目结构；因此维护大型仓库、需要把完整项目交给 AI 助手的开发者会在上下文受限或 token 成本敏感时选择它。公开材料未提供用户反馈或采用数据来证实这一动机。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 NVlabs/nanolize 仓库的 issue、discussion 与发布说明，收集用户报告的实际仓库压缩案例、行为保持验证结果及部署/付费线索。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决大型代码库交给 AI 编码助手时上下文有限、token 成本高且结构杂乱的问题；公开论文说明膨胀直接抬高代理理解与修改成本，产品以 harness 调用已有代理重写仓库并保留所选行为，交付闭环可确定，属工作流结构推理。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较截取文件或让代理自行浏览，nanolize 以 harness 形式调用用户已有的编码代理，按用户勾选的行为路径重写整个仓库，输出可运行的精简仓库，从而减少代理理解无关兼容层和可选功能所需的 token 与上下文负担；维护大型库并频繁使用编码代理的开发者会在需要完整项目视图时选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 NVlabs/nanolize 的 公开代码仓库 issue、discussion 与论文附录，收集可复现的行为保持测试结果、用户部署案例或公开使用反馈，以核验交付确定性与持续采用。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -114,28 +114,28 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决大型仓库交给 AI 编码助手时上下文窗口有限、token 成本高而只能截取部分文件的需求与痛点；公开说明支持“重写为保留所选行为的精简仓库”这一交付闭环，属于工作流结构推理，尚无用户反馈或量化损失。</p>
+          <p>它解决大型代码库交给 AI 编码助手时上下文有限、token 成本高且结构杂乱的问题；公开论文说明膨胀直接抬高代理理解与修改成本，产品以 harness 调用已有代理重写仓库并保留所选行为，交付闭环可确定，属工作流结构推理。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料仅显示项目有 Discord/微信社区入口和 27 个 公开代码仓库 仓库，说明存在关注与组织活动，但未提供目标用户持续使用、部署或复用的证据，无法判断共识是否形成。</p>
+          <p>公开材料显示项目由 NVlabs 发布、有论文与 公开代码仓库 仓库，说明开发者社区已注意到该方向；但缺少目标用户持续使用、重复运行或将其留在工作流中的公开证据，关注度不能替代采用。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料未披露定价、付费主体或单位经济；钱可能来自使用该工具的开发者个人、企业研发团队或开源赞助，但这是判断而非已验证事实，付费路径尚未核验。</p>
+          <p>公开材料未给出定价、付费主体或单位经济；从产品形态推断，付费方可能是使用编码代理的开发者或企业研发团队，但这是判断而非已验证事实，缺少可核对的收费路径。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开说明承诺保留用户勾选的行为并输出可运行仓库，但未见可复现的测试结果、行为保持验证方法或人工/安全边界说明，交付确定性尚缺公开证据。</p>
+          <p>产品承诺保留用户勾选的行为路径并输出可运行仓库，但公开材料未提供可复现的测试结果、行为保持率或人工审核边界；交付是否确定发生尚缺量化与实测证据。</p>
         </article>
       </div>
     </details>
@@ -158,7 +158,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-20。未发现仅限该覆盖范围。 · 2026-12-20</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-21。未发现仅限该覆盖范围。 · 2026-12-21</p>
       </div>
     </div>
   </section>
@@ -184,23 +184,23 @@
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://nvlabs.github.io/nanolize/" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">Nanolize</span>
-        <span class="row-desc">开源信息 · 开发者维护大型代码库并需把项目交给 AI 编码助手时，常因上下文窗口有限或推理 token 成本高而只能截取部分文件。Nanolize 接收整个仓库，将其代码量压缩至约一半，同时保留用户勾选的行为路径，最终输出一份可运行的精简仓库，让 LLM 以更低成本理解完整项目。</span>
-        <span class="row-tail">2026-12-05</span>
-      </div></a></li>
       <li><a href="https://github.com/NVlabs/nanolize" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">github.com</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
       </div></a></li>
-      <li><a href="https://github.com/nanolize/" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">github.com</span>
+      <li><a href="https://nvlabs.github.io/nanolize/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">nvlabs.github.io</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
       </div></a></li>
       <li><a href="https://arxiv.org/abs/2612.10354" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">arxiv.org</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://github.com/nanolize/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">github.com</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
       </div></a></li>
@@ -242,7 +242,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1235 个 →
+        AI + 开发 共 1246 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -334,7 +334,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4173 个案例 · 178 份生意判断</span>
+    <span>4219 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-21</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

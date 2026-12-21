@@ -43,3 +43,43 @@
   usage_reason_en: 'Inference: AI-assisted coding can cut the step of writing prototype code from scratch
     and help a solo developer reach a playable build faster; however, the candidate does not specify the
     AI actions or delivered result, so the reason to choose it is not yet established.'
+- id: req-full-tiberava-2026-12-21
+  project_slug: tiberava
+  level: full
+  reviewed_at: '2026-12-21T01:45:00Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图让个人开发者用 AI 辅助完成城市建造游戏，但材料未说明具体玩法、AI 承担哪一步及交付结果，痛点与价值闭环尚不清晰。
+    evidence_ids:
+    - ev-5df398f63d4bff2e
+    - ev-df107d5797ce2199
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Tiberava 官网或游戏页面的可玩版本说明、玩法介绍与玩家评价，以核验实际交付和 AI 参与环节。
+  market: ''
+  job: 独立游戏开发者在制作古代城市建造游戏时，用 AI 辅助编写和迭代游戏代码，以完成可玩的游戏版本。
+  job_en: Indie game developers use AI-assisted coding to write and iterate on a city-builder game and
+    ship a playable build.
+  pain: 个人开发者缺少工程与美术资源，独立完成城市建造类游戏的原型、数值和内容迭代负担重。
+  pain_en: Solo developers lack engineering and art resources, making prototype, balance and content iteration
+    for a city-builder heavy to complete alone.
+  current_alternative: 使用游戏引擎手工编程、购买素材包，或借助通用 AI 编程助手逐段生成代码。
+  current_alternative_en: Hand-coding in a game engine, buying asset packs, or using general AI coding
+    assistants to generate code piece by piece.
+  usage_reason: 推断：AI 辅助编程可减少从零编写原型代码的步骤，让个人开发者更快得到可试玩版本；但候选未说明具体 AI 动作与交付结果，选择理由尚不充分。
+  usage_reason_en: 'Inference: AI-assisted coding can cut the step of writing prototype code from scratch
+    and help a solo developer reach a playable build faster; however, the candidate does not specify the
+    AI actions or delivered result, so the reason to choose it is not yet established.'

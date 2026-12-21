@@ -271,3 +271,47 @@
   usage_reason_en: 'Inference: compared with outsourcing or hand-building scene by scene, the skill has
     coding agents generate renderable Three.js and Canvas animation code, reducing the animator''s scene-by-scene
     setup; budget-limited science or course teams needing consistent style are more likely to choose it.'
+- id: req-full-explainer-video-2-2026-12-21
+  project_slug: explainer-video-2
+  level: full
+  reviewed_at: '2026-12-21T01:41:55Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决解释性动画制作慢、成本高的问题，交付是可渲染的动画代码与成片，痛点具体。
+    evidence_ids:
+    - ev-bd8917e591d4c465
+    - ev-98b3a813acbc6e47
+  - gate: consensus
+    status: supported
+    reason: 仓库星标从 3,203 增至 4,429，显示创作者对低成本解释动画的明确关注，但尚无持续使用证据。
+    evidence_ids:
+    - ev-bd8917e591d4c465
+    - ev-98b3a813acbc6e47
+  - gate: model
+    status: insufficient
+    reason: 开源免费，未披露付费路径；可能由频道或课程方为成片制作、模板授权付费，这是判断而非事实。
+    evidence_ids:
+    - ev-98b3a813acbc6e47
+  - gate: truth
+    status: insufficient
+    reason: 生成代码能否稳定渲染成可用成片、风格复现是否涉及版权边界，公开材料未给出可核对结果。
+    evidence_ids:
+    - ev-bd8917e591d4c465
+  next_validation: 收集仓库 issue、讨论或示例成片，核验生成动画的可渲染性与实际交付质量。
+  market: ''
+  job: 科普视频创作者或课程制作人在制作解释性动画时，需要把脚本或概念转成具有特定视觉风格的动画成片，以完成视频交付。
+  job_en: Science-video creators or course producers need to turn scripts or concepts into styled explainer
+    animation videos for delivery.
+  pain: 解释性动画制作依赖动画师逐帧或逐场景手工完成，周期长、成本高，小团队难以稳定产出。
+  pain_en: Explainer animation relies on animators working frame by frame or scene by scene, making production
+    slow and costly for small teams to sustain.
+  current_alternative: 外包给动画工作室、使用 After Effects 等工具手工制作，或使用通用 AI 视频生成工具。
+  current_alternative_en: Outsourcing to animation studios, hand-building in tools such as After Effects,
+    or using generic AI video generators.
+  usage_reason: 推断：相较外包或手工逐场景制作，该技能让编码代理直接生成可渲染的 Three.js 与 Canvas 动画代码，减少动画师逐场景搭建的步骤；需要稳定风格且预算有限的科普或课程团队更可能选择它。
+  usage_reason_en: 'Inference: compared with outsourcing or hand-building scene by scene, the skill has
+    coding agents generate renderable Three.js and Canvas animation code, reducing the animator''s scene-by-scene
+    setup; budget-limited science or course teams needing consistent style are more likely to choose it.'

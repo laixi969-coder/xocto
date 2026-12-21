@@ -265,3 +265,59 @@
     checks inside an AI coding environment, removing the steps of installing CAD software, converting
     formats and manually checking items; engineering or manufacturing teams needing fast DWG/DXF processing
     without CAD licenses may choose it.'
+- id: req-full-maiyulao-cad-2026-12-21
+  project_slug: maiyulao-cad
+  level: full
+  reviewed_at: '2026-12-21T01:42:53Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决工程图纸算量、审图和改图依赖 CAD 软件及人工核对的问题，输入、动作和交付可还原；具体精度仍待核验。
+    evidence_ids:
+    - ev-9d65139186ac07bd
+    - ev-2e57ee145c029211
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 411 增至 628，说明开发者关注上升，但没有用户评价或客户案例证明工程团队已持续采用。
+    evidence_ids:
+    - ev-9d65139186ac07bd
+    - ev-feecf80ee4269284
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未披露定价、付费客户或收入路径；可能的买方是工程与制造团队，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-2e57ee145c029211
+    - ev-13b509865ea38bf5
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明算量、审图和改图的精度、人工复核边界及错误责任，尚不能确认交付可确定性发生。
+    evidence_ids:
+    - ev-13b509865ea38bf5
+    - ev-feecf80ee4269284
+  next_validation: 收集仓库 issue、讨论或可复现实测，核验 DWG/DXF 算量、审图和改图结果的精度及人工复核边界。
+  market: ''
+  job: 工程或制造团队收到 DWG/DXF 图纸后，在 Claude Code、Cursor 等 AI 编程环境中读取图纸，完成材料清单、尺寸提取、算量、审图或差异检查，并导出矢量 PDF 或 GIS
+    瓦片；设计人员在没有 AutoCAD 或 ODA 的环境中修改图纸并导出矢量 PDF。
+  job_en: Engineering or manufacturing teams receiving DWG/DXF drawings use an AI coding environment such
+    as Claude Code or Cursor to read the drawings, extract bills of materials, dimensions, quantity takeoff,
+    drawing review or difference checks, and export vector PDFs or GIS tiles; designers edit drawings
+    and export vector PDFs without AutoCAD or ODA.
+  pain: 公开仓库说明该工具面向“不装 AutoCAD/天正看 DWG”“自动算量”“AI 审图查假尺寸”“DWG 批量转 PDF”等任务，表明图纸处理通常依赖 CAD 软件许可、格式转换和人工逐项核对；没有这些工具时，团队难以直接读取和测量
+    DWG/DXF。这是从产品说明与工作流结构作出的推断，尚无用户抱怨或客户案例直接佐证。
+  pain_en: 'The public repository positions the tool around viewing DWG without AutoCAD/Tianzheng, automatic
+    quantity takeoff, AI drawing review for fake dimensions and batch DWG-to-PDF conversion, implying
+    that drawing processing usually depends on CAD licenses, format conversion and manual item-by-item
+    checks; without these tools teams struggle to read and measure DWG/DXF directly. This is an inference
+    from product descriptions and workflow structure, not yet backed by user complaints '
+  current_alternative: 使用 AutoCAD、天正、ODA 工具或人工在图纸中测量、统计材料并比对版本，再把结果整理成表格或 PDF；公开材料未提供其他替代方案的对比数据。
+  current_alternative_en: Using AutoCAD, Tianzheng, ODA tools or manual measurement and material counting
+    in drawings, then comparing versions and compiling results into spreadsheets or PDFs; the public material
+    provides no comparison data on other alternatives.
+  usage_reason: 推断：它把图纸读取、测量、材料清单和差异检查放进 AI 编程环境，减少先安装 CAD 软件、转换格式再人工逐项核对的步骤；需要快速处理 DWG/DXF 且缺少 CAD 许可的工程或制造团队可能因此选择它。仓库星标增长只说明开发者关注，不能证明持续使用。
+  usage_reason_en: 'Inference: it places drawing reading, measurement, bill-of-materials and difference
+    checks inside an AI coding environment, reducing the steps of installing CAD software, converting
+    formats and manually checking items; engineering or manufacturing teams needing fast DWG/DXF processing
+    without CAD licenses may choose it. Repository star growth only indicates developer attention, not
+    sustained use.'

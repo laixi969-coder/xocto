@@ -231,3 +231,53 @@
     over 13F/CFTC data as a playbook an AI coding agent can read directly and turn into runnable code,
     removing the manual rule-to-code translation and data-script setup; independent researchers or small
     teams without engineering staff would therefore pick it when quickly testing a strategy idea.'
+- id: req-full-quant-strategies-2026-12-21
+  project_slug: quant-strategies
+  level: full
+  reviewed_at: '2026-12-21T01:43:58Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决把公开持仓数据与策略规则转成可回测代码的需求，痛点在于手工清洗与翻译耗时易错；仓库已打包策略说明与 13F/CFTC 数据脚本，交付路径可确定，属工作流结构推理，策略有效性未核验。
+    evidence_ids:
+    - ev-0cdb008034b3f5e0
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 280 增至 404，属关注度信号，不能证明持续采用；公开材料没有 issue、讨论、用户反馈或客户案例说明谁在用、用后是否留存。
+    evidence_ids:
+    - ev-0cdb008034b3f5e0
+    - ev-8003b139dacc0ef2
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未见定价、赞助或付费路径；买方可能是自用研究者、小型基金或量化团队，这是推断而非已验证事实，存在只有关注没有付费的风险。
+    evidence_ids:
+    - ev-0cdb008034b3f5e0
+  - gate: truth
+    status: challenged
+    reason: 仓库宣称 14 个策略与 10 个机器人，但未披露回测结果、数据获取方式与实盘风险边界；策略是否真实有效、代码能否复现运行均未公开，交付确定性存疑。
+    evidence_ids:
+    - ev-0cdb008034b3f5e0
+  next_validation: 收集该仓库的 issue、discussion 与 README 中的回测结果、数据来源说明和可复现运行记录，核验策略代码能否实际跑通并产出可核对结果。
+  market: ''
+  job: 量化研究员或独立交易者在回测与实盘前，处理 SEC 13F 与 CFTC 公开对冲基金持仓数据，把 AQR、Bridgewater、WorldQuant 等公开策略规则转成可运行、可回测的策略代码，以完成策略筛选与验证。
+  job_en: Quant researchers or independent traders, before backtesting or live trading, process public
+    SEC 13F and CFTC hedge fund holdings data and turn published AQR, Bridgewater and WorldQuant strategy
+    rules into runnable, backtestable strategy code to screen and validate strategies.
+  pain: 公开持仓数据分散在 SEC 13F 与 CFTC 等不同来源、格式不一，策略规则需要手工翻译成代码，回测前的数据清洗与实现耗时且易出错；这是从仓库所描述的数据脚本与策略说明结构推出的痛点，尚无用户抱怨或反馈直接佐证。
+  pain_en: Public holdings data is scattered across SEC 13F and CFTC sources in inconsistent formats,
+    and strategy rules must be hand-translated into code, making pre-backtest cleaning and implementation
+    slow and error-prone; this pain is inferred from the repository's described data scripts and strategy
+    notes, with no direct user complaints or feedback yet.
+  current_alternative: 研究员通常自行下载 SEC 13F 与 CFTC 数据，用 Python 或 Excel 手工清洗，再逐条编写策略代码，或直接使用 QuantConnect、Backtrader
+    等回测框架自行搭建数据管道。
+  current_alternative_en: Researchers typically download SEC 13F and CFTC data themselves, clean it manually
+    in Python or Excel, then write strategy code rule by rule, or build their own data pipeline on backtesting
+    frameworks such as QuantConnect or Backtrader.
+  usage_reason: 推断：该仓库把策略规则与 13F/CFTC 数据脚本打包成 AI 编码代理可直接读取的 playbook，代理据此生成并运行策略代码，省去从规则到回测代码的手工翻译与数据脚本编写步骤；缺少工程人手的独立研究者或小型团队在需要快速把公开策略落成可回测代码时会选择它。
+  usage_reason_en: 'Inference: the repository bundles strategy rules with 13F/CFTC data scripts as a playbook
+    an AI coding agent can read directly and use to generate and run strategy code, removing the manual
+    translation from rules to backtest code and the data-script writing step; independent researchers
+    or small teams without engineering staff would choose it when they need to turn published strategies
+    into backtestable code quickly.'

@@ -174,3 +174,50 @@
   usage_reason_en: 'Inference: interruptible actions and stale-screen checks might reduce the work of
     building a safe demo environment, but the project self-describes as an experiment with no user feedback
     or cases, so it is unconfirmed which users would choose it.'
+- id: req-full-skydivekit-2026-12-21
+  project_slug: skydivekit
+  level: full
+  reviewed_at: '2026-12-21T01:44:34Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决桌面代理执行中屏幕已变化仍继续点击的误操作，以及中断与恢复难复现的调试痛点；可中断动作与过期屏幕检查构成可确定的交付闭环，属工作流结构推理。
+    evidence_ids:
+    - ev-c157f0629591228c
+  - gate: consensus
+    status: insufficient
+    reason: 仅有开源仓库关注度（星标从43增至71），缺少用户反馈、issue 讨论或客户案例证明开发者已持续采用，关注度不能替代采用证据。
+    evidence_ids:
+    - ev-c157f0629591228c
+    - ev-fef57e53fc7ae4f5
+  - gate: model
+    status: insufficient
+    reason: 开源实验未披露定价、付费路径或商业交付方式，买方与收入来源尚不明确；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-c157f0629591228c
+  - gate: truth
+    status: insufficient
+    reason: 可中断动作与过期屏幕检查是明确能力，但缺少可复现实测、部署文档或人工确认边界说明来验证其确定性交付。
+    evidence_ids:
+    - ev-c157f0629591228c
+  next_validation: 追踪 SkydiveKit 仓库的 issue、discussion 与发布说明，收集可复现实测记录或部署文档，核验可中断动作与过期屏幕检查的实际交付结果。
+  market: ''
+  job: 开发电脑操作代理的工程师在调试或演示桌面任务时，输入操作指令并处理界面截图，需要让代理执行可中断的界面动作，并在屏幕状态过期时安全停下并给出结果。
+  job_en: Engineers building computer-use agents, while debugging or demonstrating desktop tasks, feed
+    action instructions and interface screenshots and need the agent to execute interruptible UI actions,
+    stop safely when the screen state is stale, and report the outcome.
+  pain: 桌面代理若在屏幕已变化后继续点击，会产生误操作；中断与恢复过程在调试时也难以复现，开发者需要自己搭建安全演示与复现环境。
+  pain_en: A desktop agent that keeps clicking after the screen has changed causes wrong actions, and
+    interrupt/recovery behavior is hard to reproduce during debugging, forcing developers to build their
+    own safe demo and reproduction setup.
+  current_alternative: 开发者通常自行编写脚本、录制演示，或依赖通用代理框架，缺少现成的可中断动作与过期屏幕检查实验环境。
+  current_alternative_en: Developers typically write their own scripts, record demos, or rely on general
+    agent frameworks, lacking a ready-made experiment environment with interruptible actions and stale-screen
+    checks.
+  usage_reason: 推断：相较自写脚本，SkydiveKit 把可中断动作与过期屏幕检查封装成可运行实验，省去搭建安全演示与复现调试环境的步骤，因此需要验证桌面代理可靠性的开发者会在调试或演示时选择它。
+  usage_reason_en: 'Inference: compared with custom scripts, SkydiveKit packages interruptible actions
+    and stale-screen checks into a runnable experiment, removing the work of building a safe demo and
+    reproducible debugging setup, so developers validating desktop-agent reliability would pick it when
+    debugging or demonstrating.'

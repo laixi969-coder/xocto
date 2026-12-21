@@ -41,3 +41,48 @@
     and pins feedback to specific locations for return, reducing tab switching and text-based location
     descriptions, so front-end developers who frequently review agent output would choose it when comparing
     options.'
+- id: req-full-html-canvas-2026-12-21
+  project_slug: html-canvas
+  level: full
+  reviewed_at: '2026-12-21T01:42:34Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决编码代理批量产出 HTML 原型后难以并排比较、反馈位置说不清的问题；旧做法是切换标签页和手写文字反馈。这是基于仓库说明的工作流结构推理，尚无用户评价佐证。
+    evidence_ids:
+    - ev-cf3d7cdf87986c86
+  - gate: consensus
+    status: insufficient
+    reason: 仓库有 196 个 star，只说明关注度，缺少用户评价或案例说明开发者是否真的在评审环节采用。
+    evidence_ids:
+    - ev-cf3d7cdf87986c86
+  - gate: model
+    status: insufficient
+    reason: 开源项目，公开材料未说明付费路径或商业交付方式，买方与计费方式均未知。
+    evidence_ids:
+    - ev-cf3d7cdf87986c86
+  - gate: truth
+    status: insufficient
+    reason: 反馈能否被编码代理稳定接收并正确修改尚未核验，缺少可复现实测或 issue 记录。
+    evidence_ids:
+    - ev-cf3d7cdf87986c86
+  next_validation: 收集 html-canvas 仓库 issue 或讨论中关于带位置反馈被编码代理接收并正确修改的实测记录。
+  market: ''
+  job: 前端开发者在编码代理一次生成多个交互式 HTML 原型后，需要把这些原型放在同一画布上并排查看交互效果，并把针对具体位置的修改意见交回编码代理继续修改。
+  job_en: After a coding agent generates several interactive HTML prototypes at once, front-end developers
+    need to view and compare their interactions side by side on one canvas and return location-specific
+    revision notes to the coding agent.
+  pain: 公开仓库说明支持并排比较与带位置反馈这两个动作，据此推断：多个原型分散在文件或浏览器标签页中，逐一切换比较费时；反馈只能靠文字描述位置，编码代理容易改错地方。
+  pain_en: The public repository description supports side-by-side comparison and pinned feedback; inferred
+    from this, prototypes scattered across files or browser tabs make switching to compare slow, and text-only
+    feedback about location makes the coding agent prone to editing the wrong place.
+  current_alternative: 推断：开发者通常在浏览器标签页间切换查看各原型，或截图后手写文字反馈给编码代理。
+  current_alternative_en: 'Inferred: developers typically switch between browser tabs to view each prototype,
+    or take screenshots and write text feedback to the coding agent.'
+  usage_reason: 推断：html-canvas 把多个原型放在同一画布并排比较，并把反馈钉在具体位置回传，减少切换标签和用文字描述位置的步骤，因此频繁评审代理产出的前端开发者会在多方案比较时选择它。
+  usage_reason_en: 'Inferred: html-canvas places multiple prototypes on one canvas for side-by-side comparison
+    and pins feedback to specific locations for return, reducing tab switching and text-based location
+    descriptions, so front-end developers who frequently review agent output would choose it when comparing
+    options.'

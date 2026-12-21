@@ -377,3 +377,57 @@
     and assembly re-checks in the decompiler; versus a general LLM, byte-level provenance makes conclusions
     directly verifiable, so reverse engineers who must deliver defensible findings would choose it during
     sample triage or vulnerability localization.'
+- id: req-full-zword-2-2026-12-21
+  project_slug: zword-2
+  level: full
+  reviewed_at: '2026-12-21T01:45:28Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决逆向工程师分析无源码二进制时逐函数手读反编译输出、并在伪代码与字节间反复核对的需求；公开材料显示 zword 可整体反编译并以原始字节为据回答，且桌面端支持点击伪代码行查看底层指令与字节，交付路径可确定。此为工作流结构推理，尚无用户反馈佐证痛点强度。
+    evidence_ids:
+    - ev-8215e3c6db66420f
+    - ev-848cac9d33980171
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料仅有官方页面与 公开代码仓库 仓库的功能描述，未见用户评价、客户案例或持续使用数据，无法判断目标逆向工程师是否已将其纳入工作流；关注度不能替代采用证据。
+    evidence_ids:
+    - ev-848cac9d33980171
+    - ev-e848da101b7ef01d
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或单位经济；可能的付费方是安全团队、逆向工具采购方或企业安全预算，但这只是推断而非已验证事实，属于模式缺口而非需求不存在。
+    evidence_ids:
+    - ev-92d46fdb2188ed42
+    - ev-afd52809a6250ec9
+  - gate: truth
+    status: insufficient
+    reason: 官方称数秒内完成整体反编译且每条回答有字节溯源，但缺少可复现的公开测试、准确率数据或安全边界说明，无法确认交付是否稳定发生以及人工复核边界如何划定。
+    evidence_ids:
+    - ev-8215e3c6db66420f
+    - ev-3226bf70758e295b
+  next_validation: 追踪 公开代码仓库 仓库 sai2fast/zword 的 issue 与 discussion，收集逆向工程师对反编译准确率、字节溯源可用性及实际替代 Ghidra/IDA
+    流程的公开反馈。
+  market: ''
+  job: 逆向工程师或安全研究员在分析无源码的编译后二进制文件（如恶意样本、闭源组件）时，需要还原函数控制流与数据结构，并核实每条结论对应的原始指令与字节，以完成漏洞定位或行为判定。
+  job_en: A reverse engineer or security researcher analyzing a compiled binary without source (e.g.,
+    a malware sample or closed-source component) must reconstruct function control flow and data structures
+    and verify each conclusion against the original instructions and bytes, to locate vulnerabilities
+    or determine behavior.
+  pain: 公开材料显示，旧流程需要逐函数阅读 Ghidra 或 IDA 的反编译输出，并手动在伪代码与汇编/字节之间来回跳转核对；AI 给出的分析结论若无法回溯到原始字节，逆向人员无法采信，必须重新手工验证，这是该工作的核心摩擦。
+  pain_en: Public materials show the old workflow requires reading Ghidra or IDA decompiler output function
+    by function and manually jumping between pseudocode and assembly/bytes to verify; an AI conclusion
+    that cannot be traced back to original bytes cannot be trusted by a reverse engineer and must be re-verified
+    by hand, which is the core friction of the job.
+  current_alternative: 当前替代方式是使用 Ghidra、IDA 等反编译器逐函数人工阅读伪代码，再对照汇编与十六进制字节核对；或直接向通用 AI 提问，但结论缺少字节级溯源，需要人工复核。
+  current_alternative_en: The current alternative is reading pseudocode function by function in Ghidra
+    or IDA and cross-checking against assembly and hex bytes, or asking a general-purpose AI whose answers
+    lack byte-level provenance and must be manually re-verified.
+  usage_reason: 推断：相较逐函数手读反编译输出，zword 一次性反编译整个二进制，并让代理在回答控制流、数据结构问题时附带原始字节与指令作为依据，用户可直接点击伪代码行查看底层字节，省去在伪代码与汇编之间反复跳转核对这一步，因此需要快速定位并核实结论的逆向工程师会在分析陌生二进制时选择它。
+  usage_reason_en: 'Inference: compared with reading decompiler output function by function, zword decompiles
+    the whole binary at once and has the agent back each control-flow or data-structure answer with the
+    original bytes and instructions, letting users click a pseudocode line to see the underlying bytes;
+    this removes the step of repeatedly jumping between pseudocode and assembly to verify, so reverse
+    engineers who need to locate and confirm findings quickly would choose it when analyzing an '

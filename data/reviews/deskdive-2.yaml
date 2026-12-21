@@ -246,3 +246,55 @@
     users on Linux, Windows and macOS use their own API key or local model; technical support staff or
     knowledge workers who frequently handle screen context and do not want a single subscription would
     therefore choose it.'
+- id: req-full-deskdive-2-2026-12-21
+  project_slug: deskdive-2
+  level: full
+  reviewed_at: '2026-12-21T01:41:36Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决屏幕信息交给 AI 前需手工截图、复制和切换工具的问题，并以快速捕获连接多模型和 MCP 工具；物理输入暂停与本地确认回应了桌面操作的安全痛点。这是基于产品说明的工作流结构推理，公开材料尚无用户抱怨或采用数据。
+    evidence_ids:
+    - ev-08f0773ed01f4b2b
+    - ev-8cb1900d1361c4bd
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有产品说明、安装指南和下载页，没有用户评价、客户案例或持续使用证据；无法确认技术支持或知识工作者是否已形成具体工作流共识。
+    evidence_ids:
+    - ev-4bdf05fcf2b779c2
+    - ev-8cb1900d1361c4bd
+  - gate: model
+    status: insufficient
+    reason: 材料未披露定价、付费方或收入路径，开源下载不能证明商业付费；可能的付费方是希望自托管或集成 MCP 的开发者与企业，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-a0637eb4a7ee434a
+    - ev-6a6733fd01a4ea8a
+  - gate: truth
+    status: insufficient
+    reason: 捕获延迟、跨平台安装和本地确认有明确说明，但屏幕隐私处理、模型输出质量、人工确认流程及跨平台交付边界仍缺少公开文档或实测证据。
+    evidence_ids:
+    - ev-08f0773ed01f4b2b
+    - ev-4bdf05fcf2b779c2
+  next_validation: 收集 DeskDive 官方文档或 公开代码仓库 issue 中关于屏幕隐私处理、模型输出格式和人工确认流程的公开说明。
+  market: ''
+  job: 桌面用户或技术支持人员在排查软件界面问题、处理屏幕上的文档或网页时，需要把当前画面及上下文交给 AI 模型或 MCP 工具，以获得信息提取、解释或下一步操作建议。
+  job_en: Desktop users or technical support staff troubleshooting a software interface or handling on-screen
+    documents and web pages need to pass the current screen and context to an AI model or MCP tool to
+    obtain extraction, explanation or next-step guidance.
+  pain: 公开材料未包含用户抱怨，但产品说明显示屏幕信息需经截图、复制和切换应用才能交给模型；工作流推理认为跨应用上下文易丢失，且让模型直接操作桌面时缺少可中断、可确认的安全边界。
+  pain_en: Public materials contain no user complaints, but the product description shows screen content
+    must be screenshotted, copied and moved across apps before reaching a model; workflow inference suggests
+    context is easily lost across applications and direct model control of the desktop lacks an interruptible,
+    confirmable safety boundary.
+  current_alternative: 用户通常用系统截图、复制粘贴或浏览器扩展把内容送入聊天工具，再手工整理模型输出；若要让模型操作桌面，则依赖远程控制或脚本工具，缺少本地确认环节。
+  current_alternative_en: Users typically use system screenshots, copy-paste or browser extensions to
+    send content to chat tools and then manually organize output; letting a model operate the desktop
+    relies on remote-control or scripting tools without a local confirmation step.
+  usage_reason: 推断：DeskDive 以低于 6 毫秒的捕获把屏幕内容直接交给所选模型或 MCP 工具，减少截图、复制和切换应用的步骤；物理键鼠输入可立即暂停执行、风险动作需本地确认，使需要频繁处理屏幕上下文且在意操作安全的技术支持或知识工作者更可能选择它。
+  usage_reason_en: 'Inference: DeskDive captures screen content in under 6 ms and passes it directly to
+    a chosen model or MCP tool, cutting screenshot, copy and app-switching steps; physical input pauses
+    execution immediately and risky actions require local confirmation, making it more likely to be chosen
+    by technical support staff or knowledge workers who frequently handle screen context and care about
+    control safety.'

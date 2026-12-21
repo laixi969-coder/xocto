@@ -127,3 +127,54 @@
   usage_reason_en: 'There is no public evidence explaining why users would choose this product: the pages
     only describe players entering Dreamspaces for a horror atmosphere, with no usage rationale for background
     agents, self-hosting, or cross-system delivery.'
+- id: req-full-dreamshift-2026-12-21
+  project_slug: dreamshift
+  level: full
+  reviewed_at: '2026-12-21T01:41:49Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是编码代理需人工盯守、会话中断即停摆、云端托管又涉及代码与凭据外置的需求；官网公开说明可在自有服务器 24/7 运行 Claude Code、Codex 等代理并只在需要时询问，旧做法是本地终端逐步监督或云端托管，结构推理成立，但缺少用户痛点自述。
+    evidence_ids:
+    - ev-5cb2ea9b1788b210
+    - ev-293cf843164d2078
+  - gate: consensus
+    status: insufficient
+    reason: 官网仅陈述产品能力，未提供用户评价、客户案例或持续使用数据；Modrinth 与 CurseForge 上的 Dreamshift 是同名 Minecraft 恐怖模组，与该项目无关，不能作为采用或关注证据。
+    evidence_ids:
+    - ev-5cb2ea9b1788b210
+    - ev-d94780ba7dddaa0b
+  - gate: model
+    status: insufficient
+    reason: 官网定位为开源 AI 工作区，未披露定价、付费档位或商业支持；钱可能来自小团队自托管后的企业支持或托管服务，但这是判断而非已验证事实，且缺少付费路径公开证据。
+    evidence_ids:
+    - ev-5cb2ea9b1788b210
+    - ev-575663a13aa7a97f
+  - gate: truth
+    status: challenged
+    reason: 官网称代理在自有服务器上使用用户工具与登录凭据持续执行，但未公开权限隔离、误操作回滚或人工确认边界文档；交付确定性依赖代理在无人值守下的可靠性，目前无公开证据核验。
+    evidence_ids:
+    - ev-5cb2ea9b1788b210
+    - ev-611133ba65d09a3d
+  next_validation: 收集 dreamshift 官方仓库的 issue 与 discussion，查看用户对代理无人值守执行可靠性、权限隔离与人工确认边界的公开反馈。
+  market: ''
+  job: 小团队负责人或开发者把 Claude Code、Codex 等编码代理部署在自己的服务器上，让它们在无人值守时持续处理多步开发任务，只在代理需要人工决策时通过网页或手机端介入确认。
+  job_en: A small-team lead or developer runs coding agents such as Claude Code and Codex on their own
+    server so the agents keep working through multi-step tasks unattended and only surface items that
+    need human confirmation via web or phone.
+  pain: 公开材料只说明代理会“工作到完成并在需要时询问”，未直接陈述用户痛点；结构推理是：本地运行编码代理需要终端常开、会话中断后任务停摆，而云端代理又要求把代码与凭据交给第三方，用户需要在持续盯守与数据边界之间取舍。
+  pain_en: Public material only states that agents 'work until done and ask when they need you' without
+    stating user pain directly; the structural inference is that running coding agents locally requires
+    a terminal kept open and tasks stall when sessions drop, while cloud agents require handing code and
+    credentials to a third party, forcing a trade-off between constant supervision and data boundaries.
+  current_alternative: 在本地终端手动启动并盯着 Claude Code、Codex 等代理逐步执行，或使用云端托管代理服务并接受代码与凭据外置。
+  current_alternative_en: Manually launching and watching Claude Code, Codex and similar agents step by
+    step in a local terminal, or using cloud-hosted agent services that keep code and credentials off-premises.
+  usage_reason: 推断：相较本地终端需保持会话并逐步盯守，dreamshift 把代理放到自有服务器上 24/7 运行并在需要人工时主动询问，减少“守着终端等结果”这一步；相较云端代理，自托管让代码与登录凭据留在自己的服务器上，因此重视数据边界又需要长时无人值守编码代理的小团队会选择它。
+  usage_reason_en: 'Inference: compared with a local terminal that must stay open and be watched step
+    by step, dreamshift runs agents 24/7 on the user''s own server and pings only when human input is
+    needed, removing the ''babysit the terminal'' step; compared with cloud agents, self-hosting keeps
+    code and logins on the user''s own server, so small teams that care about data boundaries but need
+    long unattended agent runs would choose it.'

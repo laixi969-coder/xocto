@@ -129,3 +129,46 @@
     entry, so moderators get comparison leads without leaving the review flow, cutting the manual side-by-side
     step; accuracy and false-positive handling are undisclosed, so stable improvement in review outcomes
     is unconfirmed.'
+- id: req-full-mod-avatar-checks-2026-12-21
+  project_slug: mod-avatar-checks
+  level: full
+  reviewed_at: '2026-12-21T01:43:09Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决版主识别马甲号和诈骗账号时头像盗用、深度伪造难判断的问题，旧流程是人工比对；这是工作流结构推理，公开材料未给出用户痛点原话。
+    evidence_ids:
+    - ev-f25f41afc28e1284
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库关注度，没有版主使用反馈、审核结果或持续采用证据。
+    evidence_ids:
+    - ev-f25f41afc28e1284
+  - gate: model
+    status: insufficient
+    reason: 开源工具页面未披露定价或付费路径；可能由社区平台或审核团队付费，但这是推断。
+    evidence_ids:
+    - ev-f25f41afc28e1284
+  - gate: truth
+    status: insufficient
+    reason: 检测准确性、误报处理和封禁或上报交付未公开，无法确认承诺能否稳定兑现。
+    evidence_ids:
+    - ev-f25f41afc28e1284
+  next_validation: 收集该仓库的 README、issue 或演示页面，核验头像检索范围、深度伪造检测准确性和审核处置输出。
+  market: ''
+  job: 社区版主在收到疑似马甲号或诈骗账号举报时，需要比对头像是否跨账号盗用、判断头像是否深度伪造，以决定封禁或上报。
+  job_en: Community moderators handling reports of suspected sock puppets or scam accounts need to compare
+    avatars for cross-account reuse and check for deepfakes before banning or escalating.
+  pain: 公开材料只说明该页面面向处理马甲号和诈骗账号的版主；人工比对头像难以发现跨账号盗用和深度伪造，容易漏判或误封，这是工作流结构推理。
+  pain_en: Public materials only state the page targets moderators handling sock puppets and scam accounts;
+    manual avatar comparison struggles to spot cross-account reuse and deepfakes, risking missed cases
+    or wrongful bans, which is a workflow inference.
+  current_alternative: 版主通常人工比对头像、查看举报记录，或依赖平台自带的风控规则；公开材料未说明这些旧做法的具体效果。
+  current_alternative_en: Moderators typically compare avatars manually, review reports, or rely on platform
+    risk rules; public materials do not describe how well these old practices work.
+  usage_reason: 推断：该页面把头像检索和深度伪造检测放在审核入口，减少版主逐张人工比对的步骤；但检测准确性和误报处理未公开，尚不能确认能稳定改善审核结果。
+  usage_reason_en: 'Inference: the page places avatar search and deepfake detection at the review entry,
+    reducing step-by-step manual comparison; accuracy and false-positive handling are undisclosed, so
+    stable improvement in review outcomes is unconfirmed.'

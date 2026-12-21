@@ -41,3 +41,53 @@
   usage_reason_en: 'Inference: if voice commands let the agent directly complete clicks and typing, users
     may reduce manual window switching and repetitive operations; however, public materials provide no
     task success rate or user feedback.'
+- id: req-full-opendive-2-2026-12-21
+  project_slug: opendive-2
+  level: full
+  reviewed_at: '2026-12-21T01:43:38Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 macOS 用户用语音驱动代理完成跨应用多步桌面操作的需求，痛点是手动点击、输入与窗口切换的负担；官网与仓库说明代理可看屏并点击、输入、滚动，旧替代为快捷键、脚本或手动操作，结构上成立，但属工作流推理，无用户反馈或耗时数据。
+    evidence_ids:
+    - ev-a4439326d3a3b228
+    - ev-6fd26d554b4cee33
+  - gate: consensus
+    status: insufficient
+    reason: 仅有官网与 公开代码仓库 仓库的产品说明，未提供用户评价、客户案例、下载或持续使用数据；公开关注度不能证明采用，强场景是否成立仍缺用户侧证据。
+    evidence_ids:
+    - ev-a4439326d3a3b228
+    - ev-6fd26d554b4cee33
+  - gate: model
+    status: insufficient
+    reason: 官网称产品免费开源，仓库说明原型直连 Gemini Live 并采用自带 API 密钥，推断成本由用户自付 API 费用；未披露定价、付费路径或商业交付方式，属判断而非已验证事实。
+    evidence_ids:
+    - ev-944230e9b1b7c802
+    - ev-f3b22b8bcdabbcc2
+  - gate: truth
+    status: challenged
+    reason: 仓库明确提示原型会在真实桌面点击和输入、需用户全程注视，未说明受约束操作如何确认、失败如何回滚及人工边界，交付确定性无法判断。
+    evidence_ids:
+    - ev-6fd26d554b4cee33
+  next_validation: 收集 OpenDive 仓库 README、issue 与演示中的具体任务示例、权限与人工确认机制、失败处理方式及可复现实测结果。
+  market: ''
+  job: macOS 用户在桌面处理跨应用的多步操作时（如整理文件、填写表单、在多个窗口间复制粘贴），用语音或文字下达指令，让代理查看屏幕并点击、输入、滚动，完成一项具体任务。
+  job_en: macOS users handling multi-step cross-application desktop tasks (e.g., organizing files, filling
+    forms, copying between windows) issue voice or text commands so an agent can see the screen and click,
+    type, and scroll to complete a specific task.
+  pain: 公开材料只说明代理能看屏并点击、输入、滚动，未给出用户抱怨或耗时数据；从工作流结构推断，痛点是跨窗口重复点击、输入与切换带来的手工负担，以及现有自动化脚本难以覆盖无 API 的图形界面。
+  pain_en: Public materials only state that the agent can see the screen and click, type, and scroll,
+    with no user complaints or timing data; inferred from workflow structure, the pain is the manual burden
+    of repeated clicking, typing, and window switching, plus the difficulty of scripting GUI-only apps
+    that lack APIs.
+  current_alternative: 键盘快捷键、AppleScript/Shell 脚本、RPA 工具或纯手动操作；材料未说明 OpenDive 具体替代其中哪一步。
+  current_alternative_en: Keyboard shortcuts, AppleScript/Shell scripts, RPA tools, or purely manual operation;
+    the materials do not specify which step OpenDive replaces.
+  usage_reason: 推断：相较手动逐步点击或为每个应用编写脚本，OpenDive 通过按住 ⌃Space 说话、由代理直接看屏并执行点击与输入，省去用户自己定位控件和逐窗切换的步骤；需要快速完成一次性、跨应用图形界面任务的
+    macOS 用户会在这种情境下选择它。
+  usage_reason_en: 'Inference: compared with clicking step by step manually or writing a script per app,
+    OpenDive lets the user hold ⌃Space and speak while the agent sees the screen and performs clicks and
+    typing, removing the need to locate controls and switch windows; macOS users needing to finish one-off
+    cross-app GUI tasks would choose it in that situation.'

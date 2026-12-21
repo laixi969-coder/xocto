@@ -40,3 +40,47 @@
   usage_reason_en: 'Inference: compared with filtering imagery layer by layer in specialist software,
     it lets users describe the area and change question in natural language, reducing retrieval and comparison
     steps for analysts needing a quick initial observation.'
+- id: req-full-aureum-2026-12-21
+  project_slug: aureum
+  level: full
+  reviewed_at: '2026-12-21T01:40:57Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决分析师针对特定区域向卫星数据提问并追踪地表变化的需求；公开材料仅有定位语，痛点与旧替代（专业软件检索、人工比对、委托团队）属工作流结构推理，但任务、输入与交付闭环可还原，痛点刚性成立。
+    evidence_ids:
+    - ev-c4b79ae4a3b77f26
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品定位描述，没有用户评价、采用规模或持续使用证据，无法判断分析人员是否已把它留在监测工作流中；中文生态检索也未发现相关公开讨论。
+    evidence_ids:
+    - ev-c4b79ae4a3b77f26
+    - ev-78929f170c95edf5
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、买方或收费方式；可能面向企业按监测区域或报告收费，也可能面向政府或研究机构，但这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-c4b79ae4a3b77f26
+  - gate: truth
+    status: insufficient
+    reason: 未说明接入哪些卫星数据源、结果如何验证以及人工确认边界，无法核验“可核对的观察结论”能否确定性交付，存在把自然语言回答当作事实的风险。
+    evidence_ids:
+    - ev-c4b79ae4a3b77f26
+  next_validation: 收集 Aureum 官网或文档中的卫星数据来源、结果验证方式与交付示例，并查找公开客户案例或定价页。
+  market: ''
+  job: 分析师在监测某片地表变化时，需要针对特定区域向卫星影像数据提问并追踪其实际变化，以形成可核对的观察结论。
+  job_en: When monitoring surface change, an analyst needs to query satellite imagery about a specific
+    area and track actual change there to form a verifiable observation.
+  pain: 公开材料只有一句定位描述，未给出用户抱怨；从工作流结构推断，卫星影像检索与多时相比对门槛高、步骤多，非遥感专业用户难以快速定位变化区域。
+  pain_en: Public material offers only a one-line positioning statement and no user complaints; inferred
+    from workflow structure, satellite imagery retrieval and multi-date comparison are high-threshold
+    and multi-step, making it hard for non-specialists to locate change quickly.
+  current_alternative: 使用遥感专业软件逐层筛选影像、人工比对多期影像，或委托地理信息团队出具分析报告。
+  current_alternative_en: Using specialist remote-sensing software to filter imagery layer by layer, manually
+    comparing multi-date imagery, or commissioning a geospatial team to produce analysis reports.
+  usage_reason: 推断：相较在专业软件中逐层筛选并人工比对影像，它让用户用自然语言描述关注区域和变化问题，减少检索与比对步骤，适合需要快速形成初步观察的分析人员；尚无用户反馈证实该动机。
+  usage_reason_en: 'Inference: compared with filtering and manually comparing imagery in specialist software,
+    it lets users describe the area and change question in natural language, cutting retrieval and comparison
+    steps for analysts needing a quick initial observation; no user feedback yet confirms this motive.'

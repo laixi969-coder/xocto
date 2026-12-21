@@ -379,3 +379,56 @@
     across models, removing the ''rewrite prompts per model'' and ''debug scripts from scratch'' steps,
     so independent developers who need fast video-code output across models would choose it for prototyping
     or content automation.'
+- id: req-full-gpt-code-video-skills-2026-12-21
+  project_slug: gpt-code-video-skills
+  level: full
+  reviewed_at: '2026-12-21T01:42:25Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决独立开发者和 AI 应用工程师跨模型生成视频代码时提示词与脚本需反复适配的痛点；公开材料显示 662 个技能、10 大分类与零依赖脚本，结构推理下可减少从零编写和逐模型调试，交付路径可确定。
+    evidence_ids:
+    - ev-0e4553093757d7e4
+    - ev-81bb938006e0e642
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库收藏从 985 增至 1,229，说明社区关注度上升，但收藏不等于持续使用；缺少 issue、discussion 或用户反馈证明目标用户已将其留在工作流中。
+    evidence_ids:
+    - ev-0e4553093757d7e4
+    - ev-81bb938006e0e642
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或收入路径；作为开源技能库，钱可能来自 to B 定制、to C 赞助或 to VC，但这只是判断而非已验证事实，缺少付费或采购证据。
+    evidence_ids:
+    - ev-0e4553093757d7e4
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未提供可复现的部署文档、脚本运行结果或 issue 反馈，无法确认 662 个技能与零依赖脚本在不同模型下能否稳定交付，人工与安全边界也未说明。
+    evidence_ids:
+    - ev-0e4553093757d7e4
+    - ev-293937a3e8114c01
+  next_validation: 追踪该 公开代码仓库 仓库的 issue、discussion 与 README 部署文档，确认是否有用户报告实际运行 662 个技能脚本、替代了何种旧流程以及是否出现付费或定制需求。
+  market: ''
+  job: 独立开发者或 AI 应用工程师在需要为短视频生成可运行代码时，面对 GPT、Claude、Gemini、豆包等不同模型，需要从 662 个开源视频技能中按 10 大分类选取提示词与零依赖本地脚本，完成视频生成代码的编写与调试。
+  job_en: Independent developers or AI application engineers who need runnable code for short-video generation
+    must select prompts and zero-dependency local scripts from 662 open-source video skills across 10
+    categories, then write and debug video-generation code across GPT, Claude, Gemini, Doubao and other
+    models.
+  pain: 公开材料显示产品整合了 662 个技能、10 大分类手册与零依赖脚本，并支持反推视频提示词与逆向拆解；结构推理表明，用户若逐模型手写提示词、逐个寻找可运行脚本，会在提示词适配和脚本调试上反复试错，且不同模型间迁移成本高。
+  pain_en: Public materials show 662 skills, 10 category handbooks and zero-dependency scripts, plus reverse
+    prompt extraction and deconstruction; by structural inference, users who hand-write prompts per model
+    and hunt for runnable scripts face repeated trial-and-error in prompt adaptation and script debugging,
+    with high migration cost across models.
+  current_alternative: 公开材料未直接描述用户现有做法；结构推理下，替代方式是自行编写或从多个开源仓库零散收集视频生成提示词与脚本，再针对每个模型手动改写和调试。
+  current_alternative_en: Public materials do not directly describe current user practice; by structural
+    inference, the alternative is writing prompts and scripts by hand or gathering them piecemeal from
+    multiple open-source repositories, then manually rewriting and debugging for each model.
+  usage_reason: 推断：相较逐模型手写提示词和零散找脚本，产品通过按 10 大分类集中提供 662 个技能与零依赖本地脚本，并支持反推视频提示词与逆向拆解，减少用户从零编写提示词和逐个适配脚本的步骤，因此需要跨模型生成视频代码的独立开发者和
+    AI 应用工程师会在搭建视频生成功能时选择它。
+  usage_reason_en: 'Inference: compared with hand-writing prompts per model and gathering scripts piecemeal,
+    the product centralizes 662 skills and zero-dependency local scripts under 10 categories and supports
+    reverse prompt extraction and deconstruction, reducing the steps of writing prompts from scratch and
+    adapting scripts one by one; independent developers and AI application engineers building video-generation
+    features across models would therefore choose it.'

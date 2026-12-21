@@ -308,3 +308,53 @@
     materials, and lights as Blender Python code in one pass, reducing initial modeling and lighting steps;
     a 3D artist who needs a renderable scene from a photo quickly and is willing to review and tweak code
     would choose it in that situation.'
+- id: req-full-unrender-2026-12-21
+  project_slug: unrender
+  level: full
+  reviewed_at: '2026-12-21T01:45:06Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是 3D 美术按参考照片在 Blender 中手动建模、调材质、布光耗时数小时起的需求与痛点；公开仓库说明其以代码定义网格、材质、灯光并调用 Cycles 渲染，交付路径可确定。这是基于产品说明与工作流的结构推理，尚无用户反馈或客户案例佐证痛点强度。
+    evidence_ids:
+    - ev-001d8974a87ceffa
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库显示 261 至 273 个 star，说明社区有关注，但 star 只属关注度证据，不能证明目标 3D 美术持续使用或形成强场景共识；缺少 issue、discussion
+      或用户评价说明谁在何种场景采用。
+    evidence_ids:
+    - ev-001d8974a87ceffa
+    - ev-cf65761c5b04fd7c
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或收入路径；作为开源 agent skill，钱可能来自 to B 团队授权、to C 订阅或 to VC 融资，但均无公开证据，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-001d8974a87ceffa
+  - gate: truth
+    status: insufficient
+    reason: 公开仓库说明代码生成后仍需人工审查微调，但缺少可复现的渲染结果、失败率或人工边界说明，无法核验交付是否稳定发生；也未说明生成代码的安全与版权边界。
+    evidence_ids:
+    - ev-001d8974a87ceffa
+  next_validation: 追踪 unrender 仓库的 issue 与 discussion，收集用户报告的实际使用场景、渲染结果与人工微调工作量，以核验交付稳定性与持续采用。
+  market: ''
+  job: 3D 美术或概念设计师在拿到一张参考照片、需要快速产出可编辑的 Blender 场景或概念图时，用 unrender 把照片转成 Blender Python 代码并渲染出照片级画面，再人工审查微调后交付。
+  job_en: A 3D artist or concept designer who has a reference photo and needs a quick, editable Blender
+    scene or concept render uses unrender to turn the photo into Blender Python code and render a photorealistic
+    image in Cycles, then reviews and fine-tunes the code before delivery.
+  pain: 公开材料显示，按参考照片在 Blender 中手动建模、调材质、布光耗时数小时起；unrender 的代码化交付把这一整段手工搭建压缩为生成代码加人工审查微调，减少从照片到可渲染场景的重复劳动。
+  pain_en: Public materials indicate that manually modeling, texturing, and lighting a Blender scene from
+    a reference photo takes hours; unrender's code-based delivery compresses that manual setup into generated
+    code plus human review and fine-tuning, reducing repetitive work from photo to renderable scene.
+  current_alternative: 当前替代方式是 3D 美术在 Blender 中按参考照片手动建模、调材质、布光，或使用 3D 重建/导入模型工具；unrender 明确不做 3D 重建、不导入模型，所有网格、材质和灯光都以代码定义。
+  current_alternative_en: The current alternative is manual modeling, texturing, and lighting in Blender
+    from a reference photo, or 3D reconstruction/import tools; unrender explicitly does no 3D reconstruction
+    and imports no models—every mesh, material, and light is defined in code.
+  usage_reason: 推断：相较手动从零搭建，unrender 直接生成可审查的 Blender Python 代码并调用 Cycles 渲染，把“建模—调材质—布光”的重复步骤交给代码生成，用户只需审查和微调代码即可出图；需要快速概念验证、且能接受代码化工作流的
+    3D 美术或概念设计师会在这种情况下选择它。
+  usage_reason_en: 'Inference: compared with building from scratch manually, unrender generates reviewable
+    Blender Python code and renders in Cycles, offloading the repetitive modeling–texturing–lighting steps
+    to code generation so users only review and fine-tune code to produce an image; 3D artists or concept
+    designers needing fast concept validation and comfortable with a code-based workflow would choose
+    it in that situation.'

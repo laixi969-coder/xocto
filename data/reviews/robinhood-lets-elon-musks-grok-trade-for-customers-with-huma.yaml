@@ -40,3 +40,50 @@
   usage_reason_en: 'Inference: compared with manual order entry, Grok can turn natural-language instructions
     into trade actions, reducing monitoring and keystroke effort; switching off human approval also means
     accepting higher error risk, and the authorization boundary remains to be verified.'
+- id: req-full-robinhood-lets-elon-musks-grok-trade-for-customers-with-huma-2026-12-21
+  project_slug: robinhood-lets-elon-musks-grok-trade-for-customers-with-huma
+  level: full
+  reviewed_at: '2026-12-21T01:44:10Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决零售投资者盯盘和逐笔下单耗时的问题，AI 直接生成或执行交易动作，痛点具体；但公开证据仅见券商通用页面，Grok 功能细节缺失，属结构推理。
+    evidence_ids:
+    - ev-187ca374fcbbe658
+    - ev-1832dfdccf8e096d
+  - gate: consensus
+    status: insufficient
+    reason: 仅有报道标题和券商通用页面，缺少该功能的客户采用规模、交易量或用户反馈，无法判断共识强度。
+    evidence_ids:
+    - ev-187ca374fcbbe658
+    - ev-1832dfdccf8e096d
+  - gate: model
+    status: insufficient
+    reason: 未披露该功能的定价、收费方式或券商与模型方的分成安排；Robinhood 通用页面仅说明免佣金交易，无法归因到 Grok 功能。
+    evidence_ids:
+    - ev-187ca374fcbbe658
+  - gate: truth
+    status: challenged
+    reason: 关闭人工审批涉及误单、授权和合规边界，公开材料未说明风控与责任归属，交付确定性存疑。
+    evidence_ids:
+    - ev-187ca374fcbbe658
+    - ev-1832dfdccf8e096d
+  next_validation: 追踪 Robinhood 的官网定价、客户案例、公开部署文档及 issue/discussion。
+  market: ''
+  job: 零售投资者在 Robinhood 账户中处理买卖指令时，希望由 Grok 根据自然语言指令生成或执行交易，并可选择关闭人工审批，以完成下单任务。
+  job_en: Retail investors handling buy/sell instructions in a Robinhood account want Grok to generate
+    or execute trades from natural-language instructions, optionally with human approval switched off,
+    to complete order placement.
+  pain: 公开材料未提供用户痛点证据；从任务结构推断，手动盯盘、逐笔输入和确认耗时，而关闭人工审批又带来误单与失控风险。
+  pain_en: Public materials provide no user pain evidence; inferred from task structure, manual monitoring,
+    order entry and confirmation take time, while switching off human approval raises erroneous or runaway
+    order risk.
+  current_alternative: 投资者自行在券商应用下单，或使用条件单、止损单和第三方交易信号。
+  current_alternative_en: Investors place orders themselves in brokerage apps, or use conditional orders,
+    stop-loss orders and third-party trading signals.
+  usage_reason: 推断：相较手动逐笔下单，Grok 可将自然语言指令直接转为交易动作，减少盯盘和输入步骤；但用户需接受关闭人工审批带来的误操作风险，具体授权边界尚未公开。
+  usage_reason_en: 'Inference: compared with manual order entry, Grok can turn natural-language instructions
+    directly into trade actions, reducing monitoring and input steps; however, users must accept error
+    risk from disabling human approval, and the authorization boundary is not yet public.'

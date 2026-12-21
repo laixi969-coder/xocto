@@ -134,3 +134,51 @@
     running and API exposure into one command, and this release adds quantized trunk import and a headless
     sign-in fix, cutting deployment and troubleshooting steps, so teams needing private deployment choose
     it when wiring models into internal applications.'
+- id: req-full-ollama-ollama-v04025-2026-12-21
+  project_slug: ollama-ollama-v04025
+  level: full
+  reviewed_at: '2026-12-21T01:43:28Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决私有环境运行开源模型的需求，痛点是把模型导入、推理与接口暴露拼成可用服务；本次修复无头登录与分词问题直接对应部署环节。
+    evidence_ids:
+    - ev-344a2604d7e533fd
+    - ev-c1eb082a17e54c67
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有发布说明与官网定位，没有可归因到该版本的使用量、下载或留存数据，无法判断采用强度。
+    evidence_ids:
+    - ev-c1eb082a17e54c67
+    - ev-344a2604d7e533fd
+  - gate: model
+    status: insufficient
+    reason: 官网称可本地或云端运行，但未披露定价与付费路径，开源免费与云端收费如何分工属于判断而非已验证事实。
+    evidence_ids:
+    - ev-b31bbf98c374c0fd
+    - ev-a836579032d61355
+  - gate: truth
+    status: supported
+    reason: 发布说明列出具体代码改动，交付物是可直接安装的运行器版本，承诺可核对；安全边界依赖用户自行部署环境。
+    evidence_ids:
+    - ev-344a2604d7e533fd
+    - ev-c1eb082a17e54c67
+  next_validation: 收集 Ollama 官方定价页或云端服务说明，确认本地免费与云端收费的边界及付费路径。
+  market: ''
+  job: 开发者在本地或私有服务器上部署开源模型，为内部应用提供推理接口；运维人员在无头 Linux 服务器上配置模型服务并完成登录授权。
+  job_en: Developers deploy open models locally or on private servers to serve inference APIs for internal
+    applications; operations staff configure model services and complete sign-in on headless Linux servers.
+  pain: 自建模型运行环境要处理模型格式导入、推理速度、分词边界和服务器登录等细节，任何一步出错都会让内部应用无法稳定调用模型。
+  pain_en: Self-hosted model runtimes require handling model format import, inference speed, tokenization
+    boundaries and server sign-in; a failure in any step leaves internal applications unable to call the
+    model reliably.
+  current_alternative: 直接用 llama.cpp、vLLM 等底层工具自行编译配置，或调用云端模型 API 但受数据外流与成本约束。
+  current_alternative_en: Compiling and configuring low-level tools such as llama.cpp or vLLM directly,
+    or calling cloud model APIs at the cost of data egress and spend.
+  usage_reason: 推断：相较自行编译底层推理工具，Ollama 把模型拉取、运行和 API 暴露合成一条命令，本次又补上量化主干导入与无头登录修复，减少部署与排障步骤，因此需要私有化部署的团队会在内部应用接入模型时选择它。
+  usage_reason_en: 'Inference: compared with compiling low-level inference tools, Ollama folds model pulling,
+    running and API exposure into one command, and this release adds quantized trunk import and a headless
+    sign-in fix, cutting deployment and troubleshooting steps, so teams needing private deployment choose
+    it when wiring models into internal applications.'

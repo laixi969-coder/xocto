@@ -83,30 +83,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-20</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-21</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>依赖代理自带的状态栏、手动清空或重启会话，以及事后查看账单或配额页面。</dd></div>
+      <div><dt>替代了什么</dt><dd>依赖 Antigravity 自带的状态栏与配额显示、手动清空或重启会话、事后查看账单，以及凭经验判断何时压缩上下文。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是 AI 编码代理的上下文与缓存成本开始成为可观测对象。切入可从团队级成本治理进入，把上下文占用与缓存未命中做成按项目或按月的用量报告，而非单个开发者的侧边栏。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较盲目清空会话或事后看账单，它通过侧边栏、状态栏和 VS Code 扩展直接指出上下文占用来源与缓存未命中原因，让开发者在压缩或换会话前有依据，减少无效 token 消耗；该因果基于产品能力与任务结构推理，尚无用户反馈证实。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集该扩展在 Open VSX 或开源仓库的 issue、讨论与发布说明，确认上下文与缓存数据的来源、准确性及开发者实际使用反馈。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较盲目清空会话或事后看账单，它把上下文占用来源与缓存未命中原因直接呈现在侧边栏、状态栏或 VS Code 中，让开发者在压缩或换会话前有可核对依据，减少无效 token 消耗与质量下降；该选择动机为结构推断，尚无用户反馈证实。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集该扩展在 Open VSX 与代码仓库的 issue、讨论和发布说明，确认上下文与缓存数据的来源、准确性及开发者实际使用反馈。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>使用 Google Antigravity 的开发者在一轮对话变慢、回答质量下降或 token 费用上升时，查看上下文窗口被哪些内容占满、提示缓存为何未命中，并据此决定何时压缩上下文或重启会话。</p>
-      <p>上下文被无关内容占满会降低回答质量，缓存未命中会推高 token 成本，而代理界面本身不解释这些原因；开发者只能凭感觉清空会话或事后查账单，难以定位浪费来源。</p>
+      <p>使用 Google Antigravity 的开发者在一轮对话变慢、回答质量下降或 token 费用上升时，查看上下文窗口被哪些文件与对话占满、提示缓存为何未命中，并据此决定何时压缩上下文或开启新会话。</p>
+      <p>公开材料只给出产品功能描述，未提供用户抱怨或案例；从工作流结构推断，长会话中上下文被无关内容占满会降低回答质量，缓存未命中会推高 token 成本，而代理界面本身不解释占用来源与未命中原因，开发者只能凭感觉清空或重启会话。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决 AI 编码代理上下文膨胀与缓存未命中导致成本和质量下降的痛点，旧替代是手动清空、重启会话与事后查账单；这是基于产品说明与工作流结构的推理，尚无用户反馈佐证。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较盲目清空会话或事后看账单，它通过侧边栏、状态栏和 VS Code 扩展直接指出上下文占用来源与缓存未命中原因，让开发者在压缩或换会话前有依据，减少无效 token 消耗；该因果基于产品能力与任务结构推理，尚无用户反馈证实。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集该扩展在 Open VSX 或开源仓库的 issue、讨论与发布说明，确认上下文与缓存数据的来源、准确性及开发者实际使用反馈。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决 AI 编码代理长会话中上下文膨胀与缓存未命中导致成本上升、回答质量下降的痛点，旧替代是手动清空会话与事后查账单；公开材料仅有功能说明，价值判断为工作流结构推理。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较盲目清空会话或事后看账单，它把上下文占用来源与缓存未命中原因直接呈现在侧边栏、状态栏或 VS Code 中，让开发者在压缩或换会话前有可核对依据，减少无效 token 消耗与质量下降；该选择动机为结构推断，尚无用户反馈证实。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集该扩展在 Open VSX 与代码仓库的 issue、讨论和发布说明，确认上下文与缓存数据的来源、准确性及开发者实际使用反馈。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -114,28 +114,40 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决 AI 编码代理上下文膨胀与缓存未命中导致成本和质量下降的痛点，旧替代是手动清空、重启会话与事后查账单；这是基于产品说明与工作流结构的推理，尚无用户反馈佐证。</p>
+          <p>它解决 AI 编码代理长会话中上下文膨胀与缓存未命中导致成本上升、回答质量下降的痛点，旧替代是手动清空会话与事后查账单；公开材料仅有功能说明，价值判断为工作流结构推理。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://open-vsx.org/extension/souhhcong/antigravity-context-monitor" target="_blank" rel="noopener">antigravity-context-intelligence · 2026-12-03 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仅有 Open VSX 扩展页与约 56 星的开源仓库，缺少开发者评价、issue 讨论或持续使用证据；星数只反映关注度，不能证明采用。</p>
+          <p>公开证据仅有 Open VSX 扩展页与约 57 个仓库星标，属于关注度而非采用证据；缺少开发者评价、issue 讨论或持续使用记录，无法判断共识是否形成。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://open-vsx.org/extension/souhhcong/antigravity-context-monitor" target="_blank" rel="noopener">antigravity-context-intelligence · 2026-12-03 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源扩展，未见定价页或付费路径；推断买方可能是使用 Antigravity 的团队或开发者，但公开材料无付费或采购证据，这是判断而非已验证事实。</p>
+          <p>开源扩展未见定价页或付费路径；推断买方可能是使用 Antigravity 的团队或重度个人开发者，但这是判断而非已验证事实，公开材料无收入或采购证据。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://open-vsx.org/extension/souhhcong/antigravity-context-monitor" target="_blank" rel="noopener">antigravity-context-intelligence · 2026-12-03 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>监控数据的来源、准确性以及是否依赖 Antigravity 未公开接口均未说明，交付确定性无法从公开材料核对。</p>
+          <p>扩展页未说明上下文占用与缓存未命中数据的来源、准确性，也未说明是否依赖 Antigravity 未公开接口；承诺能否确定性交付缺少部署文档或实测证据。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://open-vsx.org/extension/souhhcong/antigravity-context-monitor" target="_blank" rel="noopener">antigravity-context-intelligence · 2026-12-03 ↗</a>
+          </div>
         </article>
       </div>
     </details>
@@ -158,7 +170,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-20。未发现仅限该覆盖范围。 · 2026-12-20</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-21。未发现仅限该覆盖范围。 · 2026-12-21</p>
       </div>
     </div>
   </section>
@@ -184,16 +196,6 @@
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://open-vsx.org/extension/JJordan0C/owlr" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">open-vsx.org</span>
-        <span class="row-desc">开源信息 · 使用 Google Antigravity 的开发者在一轮对话变慢或费用上升时打开它，查看上下文窗口被什么占满、提示缓存为何未命中、配额与成本，并据此决定何时压缩上下文。具体数据来源与准确性仍待核验。</span>
-        <span class="row-tail">2026-12-08</span>
-      </div></a></li>
-      <li><a href="https://open-vsx.org/extension/souhhcong/antigravity-context-monitor" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">antigravity-context-intelligence</span>
-        <span class="row-desc">开源信息 · 使用 Google Antigravity 的开发者在一轮对话变慢或费用上升时打开它，查看上下文窗口被什么占满、提示缓存为何未命中、配额与成本，并据此决定何时压缩上下文。具体数据来源与准确性仍待核验。</span>
-        <span class="row-tail">2026-12-03</span>
-      </div></a></li>
       <li><a href="https://gemini.google.com/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">gemini.google.com</span>
         <span class="row-desc">市场对照</span>
@@ -203,6 +205,16 @@
         <span class="row-name">cloud.google.com</span>
         <span class="row-desc">市场对照</span>
         <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://open-vsx.org/extension/JJordan0C/owlr" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">open-vsx.org</span>
+        <span class="row-desc">开源信息 · 使用 Google Antigravity 的开发者在一轮对话变慢或费用上升时打开它，查看上下文窗口被什么占满、提示缓存为何未命中、配额与成本，并据此决定何时压缩上下文。具体数据来源与准确性仍待核验。</span>
+        <span class="row-tail">2026-12-08</span>
+      </div></a></li>
+      <li><a href="https://open-vsx.org/extension/souhhcong/antigravity-context-monitor" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">antigravity-context-intelligence</span>
+        <span class="row-desc">开源信息 · 使用 Google Antigravity 的开发者在一轮对话变慢或费用上升时打开它，查看上下文窗口被什么占满、提示缓存为何未命中、配额与成本，并据此决定何时压缩上下文。具体数据来源与准确性仍待核验。</span>
+        <span class="row-tail">2026-12-03</span>
       </div></a></li>
     </ul>
   </section>
@@ -242,7 +254,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1235 个 →
+        AI + 开发 共 1246 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -334,7 +346,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4173 个案例 · 178 份生意判断</span>
+    <span>4219 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-21</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

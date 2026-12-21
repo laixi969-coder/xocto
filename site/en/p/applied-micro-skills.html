@@ -83,21 +83,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-20</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-21</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Public materials do not show how researchers complete this job today or what existing practice the product replaces.</dd></div>
+      <div><dt>What it replaces</dt><dd>Researchers today write their own Stata do-files, hand-format LaTeX tables, check numbers by copy-paste or ad-hoc scripts, and rely on manual reruns or colleague spot-checks for reproducibility.</dd></div>
       <div><dt>Business model</dt><dd>Not disclosed. MIT open source, no paid service, no SaaS, no sponsor page.</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>This is a guardrail system for AI-assisted research, with a real insight but no evidence of traction yet.</strong>
         <p>when building AI-assisted tooling, make verification an explicit product feature, not an implicit promise. Three moves to copy: add a reproducible checkpoint to every output step (canary tests); when a gate fails, diagnose whether it is input quality or model quality before deciding what to change; and demand byte-level evidence parity, leaving no room for &#34;approximately consistent.&#34;</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Public materials offer only a product description, with no user feedback or cases explaining why researchers would choose it; repository attention is an attention signal, not a usage motive.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: compared with hand-written do-files and table-by-table formatting, the skill pack chains data pull, regression, table generation, and reproducibility auditing into repeatable steps, cutting the manual burden of table formatting and number checking — so researchers would pick it when rushing a paper or answering referee reproducibility requests; no public user feedback yet confirms this.</dd></div>
       <div><dt>Evidence and risk</dt><dd>① Whether forks and real adoption cases appear in three months — someone actually using it in; their paper workflow; ② Whether skills are added or updated (a moving project means the author is still using it); ③ Whether it appears in a known lab&#39;s or course&#39;s recommended list — academic tools spread…</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>Applied economics researchers use Claude Code or Codex skills to run empirical applied-micro research: from obtaining data and running regressions to producing publication-grade tables, with reproducible numbers.</p>
-      <p>Public materials contain only a one-line product description and do not show the specific friction, frequency, or cost of leaving unsolved the data, regression, or reproducibility steps; a capability description is not pain evidence.</p>
+      <p>Applied microeconomics researchers (PhD students, assistant professors, RAs) who, after pulling micro data from WRDS, run event studies or regressions in Stata, produce publication-grade tables, and must make the reported numbers reproducible, use these Claude Code/Codex skills to cover the pipeline from data pull to tables to reproducibility auditing.</p>
+      <p>The public description targets reproducibility auditing, event studies, WRDS/Stata, and publication-grade tables; the inferred pain is that data cleaning, regression scripts, and table formatting are scattered across manual steps, and non-reproducible numbers force rework or even retraction — high cost and high frequency (every paper, every referee round).</p>
       <strong>Worth dissecting</strong>
     </details>
 
@@ -105,7 +105,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>Helps applied economics researchers go from data and regressions to paper tables, and checks that the numbers actually reproduce.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Public materials offer only a product description, with no user feedback or cases explaining why researchers would choose it; repository attention is an attention signal, not a usage motive.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with hand-written do-files and table-by-table formatting, the skill pack chains data pull, regression, table generation, and reproducibility auditing into repeatable steps, cutting the manual burden of table formatting and number checking — so researchers would pick it when rushing a paper or answering referee reproducibility requests; no public user feedback yet confirms this.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -315,7 +315,7 @@ tool. Revisit in three months against the checks above.</p></article></div>
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1235 in AI + Dev →
+        1246 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -407,7 +407,7 @@ tool. Revisit in three months against the checks above.</p></article></div>
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4173 cases · 178 business reads</span>
+    <span>4219 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-21</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

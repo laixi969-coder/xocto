@@ -39,3 +39,45 @@
   usage_reason_en: 'Inference: if Helmo can centralize coding agents in the notch and reduce window switching,
     Mac developers who frequently use multiple agents may choose it. The material does not explain the
     specific actions, supported scope, or steps actually saved.'
+- id: req-full-helmo-2026-12-21
+  project_slug: helmo
+  level: full
+  reviewed_at: '2026-12-21T01:42:28Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它想减少查看和切换编码代理的步骤，但公开材料只有一句刘海入口标语，未说明输入、动作、交付结果或支持范围；终端标签、IDE 面板、菜单栏已能完成同一任务，缺少必须使用它的刚性理由，属可选的界面便利而非刚性痛点。
+    evidence_ids:
+    - ev-124160b7ac8813c8
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Helmo 官方产品页或发布说明，核验其支持的编码代理、具体交互动作、系统兼容性与定价。
+  market: ''
+  job: Mac 开发者在同时运行多个编码代理（如终端里的 Claude Code、Cursor 等）时，需要查看各代理的任务状态并在它们之间切换，以决定下一步把注意力放到哪个任务上。
+  job_en: A Mac developer running several coding agents at once needs to see each agent's task status
+    and switch between them to decide where to focus next.
+  pain: 公开材料只有一句“Your coding agents, in the MacBook notch”，未提供任何用户抱怨、采用行为或工作流描述；多代理状态分散、反复切换窗口的痛点属于编辑推断，而非公开事实。
+  pain_en: The only public material is the tagline 'Your coding agents, in the MacBook notch'; there are
+    no user complaints, adoption behavior, or workflow descriptions. The pain of scattered agent status
+    and repeated window switching is an editorial inference, not a public fact.
+  current_alternative: 推断：开发者通常用终端标签、IDE 面板、浏览器标签或菜单栏工具查看和切换编码代理，这些入口已能完成同一任务。
+  current_alternative_en: 'Inference: developers typically use terminal tabs, IDE panels, browser tabs,
+    or menu-bar tools to view and switch coding agents, and these entry points already accomplish the
+    same task.'
+  usage_reason: 推断：若 Helmo 能把代理状态集中到刘海区域并减少一次窗口切换，频繁并行使用多个代理的 Mac 开发者可能选择它；但材料未说明它接收什么输入、执行什么动作、支持哪些代理，无法核对它相较旧做法减少了哪一步负担。
+  usage_reason_en: 'Inference: if Helmo centralizes agent status in the notch and removes a window switch,
+    Mac developers running many agents in parallel might choose it. But the material does not say what
+    inputs it takes, what actions it performs, or which agents it supports, so the step saved versus the
+    old approach cannot be checked.'

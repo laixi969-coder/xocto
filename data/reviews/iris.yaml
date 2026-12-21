@@ -43,3 +43,48 @@
     agent take data and graphical-abstract requests and return artwork while checking color accessibility,
     cutting layout adjustment and compliance rework, so researchers under submission or poster deadlines
     would choose it.'
+- id: req-full-iris-2026-12-21
+  project_slug: iris
+  level: full
+  reviewed_at: '2026-12-21T01:42:37Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决科研人员制作科学插图、图形摘要并检查配色可访问性的任务，但公开证据全部指向美国国税局 IRIS 申报系统与 Iris Shaders 模组，无一条涉及科研绘图痛点、旧替代行为或不采用的后果，需求结构无法由公开事实支撑。
+    evidence_ids:
+    - ev-6c765c4049df00e1
+    - ev-e9ba749377466551
+    - ev-05a08c90f8233b59
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Iris 开源仓库的 README、issue 与 discussion，以及科研人员对其生成图稿与配色检查结果的实际反馈，替换当前指向国税局 IRIS 与 Iris
+    Shaders 的无关证据。
+  market: ''
+  job: 科研人员在论文投稿或会议海报阶段，把实验数据、图表与图形摘要需求交给 Claude Code 或 Codex 中的 Iris 技能，生成可编辑的科学插图并检查配色可访问性。
+  job_en: At paper submission or conference-poster stage, researchers hand experimental data, figures
+    and graphical-abstract needs to Iris skills inside Claude Code or Codex to produce editable scientific
+    artwork and check color accessibility.
+  pain: 公开材料未提供任何科研人员对绘图返工、配色不合规被期刊退回或图形摘要耗时的抱怨、案例或行为记录；现有证据全部指向美国国税局 IRIS 申报系统与 Iris Shaders 模组，与本产品无关。
+  pain_en: No public material records researchers complaining about figure rework, journal rejection over
+    non-compliant color schemes, or graphical-abstract time cost; all collected evidence points to the
+    IRS IRIS filing system and the Iris Shaders mod, unrelated to this product.
+  current_alternative: 公开材料未记录该产品的现有替代方式；按任务结构推断，研究者通常用 R/Python 绘图脚本配合 Illustrator 或 BioRender 手工排版并自行检查对比度，但这是推理而非有引用的公开事实。
+  current_alternative_en: No public material documents the current alternative; by task structure one
+    would infer R/Python plotting scripts plus Illustrator or BioRender with manual contrast checks, but
+    that is inference, not cited public fact.
+  usage_reason: 推断：若 Iris 能让 AI 代理直接接收数据与图形摘要需求并产出图稿、同时检查配色可访问性，可减少版式调整与合规返工两步，赶投稿的科研人员可能因此选择它；但缺少任何用户反馈或案例支持这一动机。
+  usage_reason_en: 'Inference: if Iris lets an AI agent take data and graphical-abstract requests and
+    return artwork while checking color accessibility, it could cut layout adjustment and compliance rework,
+    so researchers under deadline might choose it; no user feedback or case supports this motive.'

@@ -369,3 +369,56 @@
     and format conversion, reducing export-reimport and manual re-layout steps; solo workers or small
     teams delivering editable formal files would choose it for that reason. This causal link comes from
     product capability and task structure, not user feedback.'
+- id: req-full-mrnote-2026-12-21
+  project_slug: mrnote
+  level: full
+  reviewed_at: '2026-12-21T01:43:10Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决独立工作者和小团队在交付混合格式文件时跨 Notion、Miro、Office 切换并手动搬运内容的需求，痛点指向跨工具搬运与格式转换；公开材料未给出用户抱怨或频率，刚性属工作流结构推理，但输入、动作与可编辑
+      Office/PDF 交付闭环可确定。
+    evidence_ids:
+    - ev-06141ebfd9248957
+    - ev-cd018bc5102a6b3c
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库收藏数从 3,216 增至 3,857，说明开发者社区持续关注；但收藏只反映关注度，不能证明目标用户已把产品用于混合格式交付或形成持续使用，缺少 issue、讨论或客户案例中的实际使用描述。
+    evidence_ids:
+    - ev-06141ebfd9248957
+    - ev-cd018bc5102a6b3c
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价页、付费主体或收入路径；可能来自个人订阅、小团队席位或开源托管服务，这是判断而非已验证事实，缺少可核对的收费与单位经济证据。
+    evidence_ids:
+    - ev-06141ebfd9248957
+  - gate: truth
+    status: insufficient
+    reason: 产品宣称基于开源编辑器提供真实 Word、Excel、PPT 与 PDF 编辑，但公开材料没有可复现的格式保真测试、AI 排版与计算结果的准确性记录，也没有人工复核与安全边界说明，交付确定性尚未核验。
+    evidence_ids:
+    - ev-06141ebfd9248957
+    - ev-9b7ece859075b4af
+  next_validation: 追踪 MRNote 公开仓库的 issue 与 discussion，查找用户报告的实际混合格式交付流程、格式保真问题与替代旧工具的使用描述。
+  market: ''
+  job: 独立知识工作者或小团队负责人在向客户或协作者交付混合格式材料时，需要在同一工作区里处理文字、图表、表格与演示稿，并最终产出可直接编辑的 Word、Excel、PPT 或 PDF 文件。
+  job_en: Solo knowledge workers or small team leads delivering mixed-format materials to clients or collaborators
+    need to handle text, diagrams, spreadsheets and slides in one workspace and end up with directly editable
+    Word, Excel, PPT or PDF files.
+  pain: 公开材料显示，用户过去要在 Notion、Miro 和 Microsoft Office 之间来回切换并手动搬运内容；这种跨工具搬运和格式转换是产品说明明确指向的摩擦，但公开材料没有给出用户抱怨、发生频率或不采用的具体代价，痛点强度属于工作流结构推理。
+  pain_en: Public materials state that users previously switched among Notion, Miro and Microsoft Office
+    and manually moved content between them; this cross-tool transfer and format conversion is the friction
+    the product explicitly targets, but public materials give no user complaints, frequency or concrete
+    cost of not solving it, so pain intensity is a workflow-structure inference.
+  current_alternative: 公开材料点名的旧做法是同时使用 Notion、Miro 和 Microsoft Office，在多个工具间切换并手动搬运内容；材料没有说明用户是否还使用其他替代方式。
+  current_alternative_en: The old approach named in public materials is using Notion, Miro and Microsoft
+    Office together, switching between tools and manually moving content; materials do not say whether
+    users rely on other alternatives as well.
+  usage_reason: 推断：相较在 Notion、Miro 和 Office 间切换并手动搬运，MRNote 把写作、绘图、规划和真实 Office/PDF 编辑放进同一画布，并由 AI 执行排版、计算和格式转换，减少跨工具复制粘贴与格式重排这一步；需要交付可编辑
+    Office 文件的独立工作者或小团队会在混合格式交付场景下选择它。
+  usage_reason_en: 'Inference: compared with switching among Notion, Miro and Office and moving content
+    by hand, MRNote puts writing, drawing, planning and real Office/PDF editing on one canvas and uses
+    AI for layout, calculation and format conversion, removing the cross-tool copy-paste and reformatting
+    step; solo workers or small teams who must deliver editable Office files would choose it in mixed-format
+    delivery situations.'

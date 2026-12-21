@@ -82,21 +82,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-20</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-21</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Developers interact with AI coding assistants directly in the IDE or terminal, decomposing tasks themselves, reviewing diffs one by one, running tests manually and opening PRs by hand; or they assemble orchestration scripts on generic agent frameworks.</dd></div>
+      <div><dt>What it replaces</dt><dd>Public materials do not describe existing alternatives; structurally this corresponds to developers interacting turn-by-turn with an AI coding assistant in an IDE or chat, manually breaking down tasks, inspecting diffs, and creating PRs themselves.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>Trend: AI coding tools handle single steps but multi-round iteration remains manually stitched; the market needs a lightweight orchestration-and-gate layer. Entry: serve small teams already using AI coders, charge per iteration cycle or PR rather than monthly seats; own the workflow-orchestration layer major assistants skip.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: versus manually driving the assistant step by step, the scaffold chains task decomposition, per-commit verification and PR creation into a fixed flow where the developer only confirms at approval points, removing the watch-and-open-PR steps, so teams that must gate AI output before merge would choose it for iteration requirements.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: compared with turn-by-turn manual interaction, the scaffold chains task breakdown, per-commit verification, and PR creation into one orchestrated flow, so developers intervene only at the manual approval node, reducing manual breakdown and repeated inspection; developers handling iteration requirements in batches while keeping human oversight would choose it in that situation.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>A backend developer or engineering lead receiving an iteration requirement hands the decomposed task to an AI coding assistant for implementation and verification, intervening only at approval points, and ends with a per-commit verifiable public code repository PR awaiting human merge.</p>
-      <p>Public materials give only product capability, not user complaints; inferred from workflow structure, the pain is that AI coding output must be watched, checked commit by commit and manually turned into a PR, so verification and pre-merge gating burden falls on the developer, with high rework cost when output is unreliable.</p>
+      <p>A backend developer or engineering team lead receiving an iteration requirement breaks it down and dispatches it to an AI coding assistant, which implements and verifies the code; the developer reviews per-commit output, approves manually, and a public code repository PR is created for human merge.</p>
+      <p>No public user complaints or cases are provided; structural inference from the product description: with AI coding assistants, task breakdown, per-commit verification, approval, and PR creation are scattered across manual steps, forcing developers to switch context repeatedly and gate output quality themselves.</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -104,7 +104,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>Developers using AI coding assistants open this scaffold for iteration tasks: it dispatches subtasks to the AI, verifies output commit-by-commit, and auto-creates a pull request after human approval. The developer intervenes only at approval gates.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: versus manually driving the assistant step by step, the scaffold chains task decomposition, per-commit verification and PR creation into a fixed flow where the developer only confirms at approval points, removing the watch-and-open-PR steps, so teams that must gate AI output before merge would choose it for iteration requirements.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with turn-by-turn manual interaction, the scaffold chains task breakdown, per-commit verification, and PR creation into one orchestrated flow, so developers intervene only at the manual approval node, reducing manual breakdown and repeated inspection; developers handling iteration requirements in batches while keeping human oversight would choose it in that situation.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -121,6 +121,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://github.com/tongxuanrui/ai-iteration-cockpit" target="_blank" rel="noopener">ai-iteration-cockpit · 2026-12-01 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-20</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-21</p>
       </div>
     </div>
   </section>
@@ -226,7 +229,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1235 in AI + Dev →
+        1246 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +321,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4173 cases · 178 business reads</span>
+    <span>4219 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-21</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

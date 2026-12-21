@@ -355,3 +355,50 @@
   usage_reason_en: Public facts support only the privacy claim of unrecorded, zero-access encrypted chats
     and cannot show which step burden is reduced or which checkable result improves versus the old practice,
     so why users choose it remains inference rather than a grounded judgment.
+- id: req-full-lumo-2026-12-21
+  project_slug: lumo
+  level: full
+  reviewed_at: '2026-12-21T01:42:52Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开材料只证明 Lumo 是 Proton 的零访问加密、无日志 AI 助手，未出现开发者在内网搭建多 Agent 流的具体任务、痛点或旧替代行为；候选摘要中的插件与私有部署能力属产品描述，无法据此还原用户任务与不采用的后果。
+    evidence_ids:
+    - ev-0beec13c4499ab1a
+    - ev-f696a29be5c65444
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 Lumo 官方产品页与文档是否出现开发者向的本地模型、插件与私有部署说明，以及仓库 issue/discussion 中关于内网 Agent 工作流的实际使用记录。
+  market: ''
+  job: 数据敏感团队的软件工程师或 DevOps 工程师，在需要把内部代码、日志或配置交给模型推理时，希望在本机或内网搭建多 Agent 协作流，用插件连接内部工具与数据源，并交付一套数据不出网络边界的
+    Agent 工作流。
+  job_en: Software or DevOps engineers on data-sensitive teams who need model reasoning over internal
+    code, logs or configs want to stand up a multi-agent workflow on a local machine or intranet, connect
+    internal tools and data sources via plugins, and deliver an agent workflow whose data never leaves
+    the network boundary.
+  pain: 公开材料只说明 Lumo 是 Proton 的零访问加密、无日志 AI 助手，未记录开发者在内网搭建 Agent 流时遇到的具体阻碍、发生频率或不采用的代价；候选摘要中的多 Agent、插件与私有部署能力属于产品描述，不能当作痛点证据。
+  pain_en: Public materials only describe Lumo as Proton's zero-access encrypted, no-logs AI assistant;
+    they record no specific obstacle, frequency or cost faced by developers building intranet agent workflows.
+    The multi-agent, plugin and private-deployment capabilities in the candidate summary are product descriptions,
+    not pain evidence.
+  current_alternative: 公开材料未说明开发者目前如何完成内网 Agent 协作，也未说明 Lumo 实际替代了哪种旧做法（如自建脚本、云端助手或本地模型直连）。
+  current_alternative_en: Public materials do not show how developers currently run intranet agent collaboration,
+    nor which prior approach Lumo replaces (self-built scripts, cloud assistants, or direct local-model
+    calls).
+  usage_reason: 推断：若 Lumo 真能本地运行模型并私有部署，开发者可能因数据不出网络边界而选择它；但公开证据只支持“加密聊天助手”这一形态，缺少开发者工作流层面的采用或反馈，无法说明相较旧做法减少了哪一步负担。
+  usage_reason_en: 'Inference: if Lumo truly runs models locally with private deployment, developers might
+    choose it to keep data inside the network boundary. But public evidence only supports an encrypted
+    chat-assistant form, with no developer-workflow adoption or feedback showing which step it removes
+    versus the old approach.'

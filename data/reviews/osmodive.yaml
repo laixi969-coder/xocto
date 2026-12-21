@@ -41,3 +41,54 @@
   usage_reason_en: 'Inference: if voice commands let the agent directly complete clicks and typing, users
     may reduce manual window switching and repetitive operations; however, public materials provide no
     task success rate or user feedback.'
+- id: req-full-osmodive-2026-12-21
+  project_slug: osmodive
+  level: full
+  reviewed_at: '2026-12-21T01:43:42Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的需求是让用户用语音驱动代理在桌面应用中完成多步点击、输入与滚动；痛点在于跨应用操作需反复切换窗口和手动输入，而聊天式助手只能给建议不能执行。公开材料确认了输入（语音）、动作（点击/输入/滚动）与交付（完成界面操作）的闭环，属工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-8f53b138de1c8024
+    - ev-99f55d8c92b20d09
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料仅有仓库与目录页的产品描述，未出现用户评价、客户案例、issue 讨论或持续使用数据；关注度不能替代采用证据，因此场景共识尚未形成。
+    evidence_ids:
+    - ev-8f53b138de1c8024
+    - ev-b3cda3551e79f439
+  - gate: model
+    status: insufficient
+    reason: 项目为免费开源，可复用用户已有的 Claude、ChatGPT 订阅、本地模型或 API 密钥，推断成本由模型提供方承担；但公开材料未披露任何付费路径、赞助或商业交付方式，属判断而非已验证事实。
+    evidence_ids:
+    - ev-1c1ce6880a689130
+    - ev-600b0913d70b55ba
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明代理的操作权限范围、人工确认节点、失败回滚与跨平台一致性，语音指令到界面动作的确定性交付无法核对；早期 Windows 版本也提示成熟度有限。
+    evidence_ids:
+    - ev-400a582e9c70c3c7
+    - ev-db19724c0ba1ecfa
+  next_validation: 追踪 osmodive 公开代码仓库 仓库的 README、Releases 说明与 issue/discussion，收集具体任务示例、权限与人工确认机制、失败处理方式及可复现实测记录。
+  market: ''
+  job: macOS 用户（早期 Windows 版本）在桌面处理跨应用的多步操作时，用语音下达指令，让代理在应用界面中点击、输入和滚动，从而完成一项具体任务，而不必自己逐步操作。
+  job_en: A macOS user (with an early Windows build) handling a multi-step, cross-application desktop
+    task speaks an instruction and lets the agent click, type, and scroll through application interfaces
+    to finish that task without performing each step manually.
+  pain: 公开材料只说明代理能操作界面，未给出用户抱怨或案例；从工作流结构推断，痛点是跨应用多步操作需要反复切换窗口、手动点击和输入，且现有 AI 助手只能给建议、不能直接落到界面动作上。
+  pain_en: Public materials only state that the agent can operate interfaces and give no user complaints
+    or cases; by workflow inference, the pain is that multi-step cross-application work requires repeated
+    window switching and manual clicking and typing, while existing AI assistants only advise and cannot
+    act on the interface.
+  current_alternative: 手动操作应用、键盘快捷键、AppleScript 或 RPA 脚本，以及只输出文本建议的聊天式 AI 助手；材料未说明 osmodive 具体替代其中哪一步。
+  current_alternative_en: Manual application use, keyboard shortcuts, AppleScript or RPA scripts, and
+    chat-style AI assistants that only return text advice; the materials do not say which of these steps
+    osmodive replaces.
+  usage_reason: 推断：相较手动逐步点击或编写脚本，用户用一句语音指令即可让代理直接执行点击、输入和滚动，省去自己定位控件和重复输入的动作；已持有 Claude、ChatGPT 订阅或本地模型的用户无需另购模型即可试用，因此会在重复性桌面操作场景下选择它。
+  usage_reason_en: 'Inference: compared with clicking step by step or writing scripts, a single spoken
+    instruction lets the agent perform the clicks, typing, and scrolling, removing the need to locate
+    controls and retype manually; users who already hold a Claude or ChatGPT plan or a local model can
+    try it without buying another model, so they would choose it for repetitive desktop operations.'

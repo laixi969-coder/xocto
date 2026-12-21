@@ -82,21 +82,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-20</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-21</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>用户当前的做法是白天按需手动向 AI 助手提出想法、生成代码骨架，或干脆不处理这些笔记；公开材料未显示存在必须夜间批量处理的旧流程。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未说明用户目前如何把笔记变成项目骨架；常见旧做法是白天手动用 AI 助手逐条生成，或干脆让配额过期，但项目未记录任何替代行为或 workaround 证据。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>解决问题，但需求刚性不足</strong>
         <p>趋势：AI 订阅制让大量 token 配额闲置，&#39;闲置算力&#39;正成为可被调度的资源。切入：面向独立开发者与内容创作者，把&#39;白天攒 idea、夜里出初稿&#39;变成可重复的自动化流水线；若出现托管版，按交付项目数收费而非按席位，避开模型壁垒。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：产品通过夜间自动读取笔记并批量生成骨架，省去用户逐条手动发起提示的步骤；但公开材料未说明生成结果的质量、可运行性，也未说明用户为何不直接在白天按需生成，因此选择动机不成立。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪该仓库的 issue 与 discussion，查找用户对生成骨架可运行性、实际使用场景及是否持续使用的公开反馈。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：若夜间批量生成能产出可运行骨架，用户可省去逐条手动提示的步骤；但公开材料未给出输出质量、可运行性或用户反馈，无法确认相较旧做法减少了哪一步负担，因此选择理由仅为结构推测。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 sleepytoken 仓库的 issue 与 discussion，查找用户报告夜间生成骨架的实际可运行性、审查负担与重复使用情况。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>持有 Claude、Copilot 等 AI 订阅且月末配额未用尽的开发者或独立创作者，在夜间让工具读取自己的笔记与想法，批量生成项目骨架（代码仓库、文档或脚本），醒来后审查并继续开发。</p>
-      <p>公开材料只说明“剩余 token 会被浪费”，未提供用户抱怨、不采用的具体代价或发生频率；配额未用尽本身不构成刚性痛点，因为多数订阅配额本就允许不用完。</p>
+      <p>持有 Claude、Copilot 等 AI 订阅且月末配额未用尽的开发者或独立创作者，在夜间让工具读取本地笔记与想法，批量生成项目骨架（代码仓库、文档或脚本），醒来后审查并继续开发。</p>
+      <p>公开材料只说明工具会读取本地 SQLite 会话数据库并跳过子代理、归档会话与 fork 复制消息，未出现用户对配额浪费、想法积压或手动搭骨架的抱怨、频率或不采用代价；痛点强度无公开证据。</p>
       <strong>值得拆解</strong>
     </details>
 
@@ -104,8 +104,8 @@
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">公开事实</span><p>面向持有 AI 订阅（Claude、Copilot 等）且月末配额未用尽的开发者与独立创作者。工具在夜间自动读取用户笔记与想法，调用剩余 token 批量生成项目骨架（代码仓库、文档或脚本），用户醒来后审查并继续开发。具体输出质量与可运行性仍待核验。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：产品通过夜间自动读取笔记并批量生成骨架，省去用户逐条手动发起提示的步骤；但公开材料未说明生成结果的质量、可运行性，也未说明用户为何不直接在白天按需生成，因此选择动机不成立。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪该仓库的 issue 与 discussion，查找用户对生成骨架可运行性、实际使用场景及是否持续使用的公开反馈。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：若夜间批量生成能产出可运行骨架，用户可省去逐条手动提示的步骤；但公开材料未给出输出质量、可运行性或用户反馈，无法确认相较旧做法减少了哪一步负担，因此选择理由仅为结构推测。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 sleepytoken 仓库的 issue 与 discussion，查找用户报告夜间生成骨架的实际可运行性、审查负担与重复使用情况。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -114,6 +114,9 @@
             <strong>存在反证</strong>
           </div>
           <p>产品主张帮助用户完成：“面向持有 AI 订阅（Claude、Copilot 等）且月末配额未用尽的开发者与独立创作者”。具体痛点强度与不采用代价尚未由用户证据核验。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/sleepytoken-app/sleepytoken" target="_blank" rel="noopener">github.com ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-20。未发现仅限该覆盖范围。 · 2026-12-20</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-21。未发现仅限该覆盖范围。 · 2026-12-21</p>
       </div>
     </div>
   </section>
@@ -236,7 +239,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1235 个 →
+        AI + 开发 共 1246 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -328,7 +331,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4173 个案例 · 178 份生意判断</span>
+    <span>4219 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-21</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

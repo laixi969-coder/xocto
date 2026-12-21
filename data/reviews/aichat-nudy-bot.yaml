@@ -40,3 +40,49 @@
   usage_reason_en: 'Inference: compared with manually combining chat, voice, and image tools, it places
     persona setup, conversation, and photo generation in one entry point, reducing tool switching and
     setup steps for individuals wanting to try a custom character quickly.'
+- id: req-full-aichat-nudy-bot-2026-12-21
+  project_slug: aichat-nudy-bot
+  level: full
+  reviewed_at: '2026-12-21T01:40:48Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决个人用户在独处时获得可定制角色陪伴的需求，痛点是想互动却缺少稳定人设与文字、语音、图像一体的入口；这是从仓库功能说明反推的工作流结构推理，公开材料无用户反馈，但任务、旧替代与不采用的后果可还原。
+    evidence_ids:
+    - ev-82bc85c7ef419b75
+  - gate: consensus
+    status: insufficient
+    reason: 仓库有78个星标，仅说明开发者关注度，不能证明持续使用或付费；缺少用户评价、issue 讨论或留存证据，无法判断强场景是否已被真实用户采纳。
+    evidence_ids:
+    - ev-82bc85c7ef419b75
+  - gate: model
+    status: insufficient
+    reason: 仓库说明为免费平台，未披露定价或付费路径；钱可能来自个人订阅、创作者托管或广告，这是判断而非已验证事实，需看定价页或付费功能说明。
+    evidence_ids:
+    - ev-82bc85c7ef419b75
+  - gate: truth
+    status: insufficient
+    reason: 未披露内容安全策略、人工边界与生成照片的交付稳定性，无法确认陪伴承诺能否确定性交付；仓库说明只描述功能，不含部署文档或运行结果。
+    evidence_ids:
+    - ev-82bc85c7ef419b75
+  next_validation: 追踪该仓库的 issue、discussion 与发布说明，核验角色配置流程、内容安全边界及是否有用户持续使用或付费反馈。
+  market: ''
+  job: 个人用户在独处或休闲时，打开一个可自定义的虚拟角色，通过文字聊天、语音消息和生成照片与之互动，完成陪伴式娱乐。
+  job_en: An individual user, while alone or at leisure, opens a customizable virtual character and interacts
+    through text chat, voice messages, and generated photos for companion-style entertainment.
+  pain: 公开材料只说明产品提供可定制角色、文字、语音与生成照片的组合；用户想获得稳定人设且多模态的陪伴体验，而通用聊天工具缺少角色设定与语音、图像的一体入口，自行拼接模型与图像工具又有配置门槛——这是从产品能力反推的工作流结构推理，尚无用户抱怨或反馈佐证。
+  pain_en: Public material only states the product offers customizable characters with text, voice, and
+    generated photos; the inferred pain is that users wanting a stable persona with multimodal companionship
+    find generic chat tools lacking a unified persona-plus-voice-plus-image entry, while self-assembling
+    models and image tools carries setup friction. This is workflow-structure inference, not user-reported
+    pain.
+  current_alternative: 使用通用聊天助手、角色扮演社区或现成陪伴应用，或自行拼接对话模型与图像生成工具。
+  current_alternative_en: Using generic chat assistants, role-play communities, existing companion apps,
+    or manually combining chat models with image-generation tools.
+  usage_reason: 推断：相较自行拼接对话、语音和图像工具，它把角色设定、对话与生成照片收进同一入口，省去在多工具间切换和配置的步骤，因此想快速体验定制角色的个人用户会在休闲时选择它；公开材料未提供用户反馈佐证这一动机。
+  usage_reason_en: 'Inference: compared with manually combining chat, voice, and image tools, it consolidates
+    persona setup, conversation, and photo generation into one entry point, removing tool-switching and
+    configuration steps, so individuals wanting to try a custom character quickly would pick it at leisure;
+    public material offers no user feedback confirming this motive.'

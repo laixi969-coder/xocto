@@ -164,3 +164,47 @@
   usage_reason_en: 'Inference: compared with manual cutout and layout in image editors, the tool reduces
     manual steps via a local web workbench and AI anime cutout, directly producing embeddable Steam showcase
     images; however, no public user feedback or cases support this choice rationale.'
+- id: req-full-steam-showcase-studio-2026-12-21
+  project_slug: steam-showcase-studio
+  level: full
+  reviewed_at: '2026-12-21T01:44:44Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它解决的是 Steam 玩家美化个人资料展示页的需求，痛点是手工抠图与排版繁琐；但公开证据全部是 Steam 商店、移动应用与维基百科条目，未记录任何用户抱怨、替代行为或不采用的代价，属于没有也行、自嗨拼凑的装饰性需求。
+    evidence_ids:
+    - ev-670c35c8e8b70483
+    - ev-9b8df7a8f329557b
+    - ev-d9a60bec4b7cc08f
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该项目的公开仓库 issue、discussion 与发布说明，确认是否有 Steam 玩家实际提交展示图成品或反馈抠图与排版流程，以判断需求是否真实存在。
+  market: ''
+  job: Steam 玩家在整理个人资料时，把动漫风格素材抠成角色图，再在本地网页工作台里拼成展示图并嵌入 Steam 资料页，以美化自己的主页形象。
+  job_en: A Steam player preparing their profile cuts anime-style art into character cutouts, assembles
+    a showcase image in a local web workbench, and embeds it into the Steam profile page to decorate their
+    public identity.
+  pain: 公开材料未记录任何用户抱怨或痛点证据；从任务结构推断，痛点是手工抠图与排版需要图像编辑软件，且 Steam 资料展示位对尺寸和格式有限制，但材料未说明这一摩擦的强度、频率或不采用的代价。
+  pain_en: No public user complaint or pain evidence is recorded; by structural inference the friction
+    is that manual cutout and layout require image-editing software and Steam showcase slots constrain
+    size and format, but the materials do not show the intensity, frequency, or cost of leaving it unsolved.
+  current_alternative: 公开材料未说明玩家当前如何制作展示图；可推断的旧做法是 Photoshop、在线抠图工具或现成模板，但证据中没有任何一条记录这类替代行为。
+  current_alternative_en: Public materials do not show how players currently produce showcase images;
+    the inferable old approach is Photoshop, online cutout tools, or ready-made templates, but no evidence
+    item records such behavior.
+  usage_reason: 推断：相较手工抠图加排版，产品把抠图、排版和导出合成一个本地工作台，省去在多个工具间切换的步骤，因此想快速换主页装饰的玩家可能试用；但公开材料没有用户反馈或案例支持这一动机。
+  usage_reason_en: 'Inference: versus manual cutout plus layout, the product merges cutout, layout, and
+    export into one local workbench, removing tool-switching steps, so players wanting a quick profile
+    refresh might try it; but no public feedback or case supports this motive.'

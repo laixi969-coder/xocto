@@ -35,3 +35,40 @@
   usage_reason: 推断：本地运行可能吸引在意数据留在本机的用户，但缺少任务与交付证据，无法判断是否构成选择理由。
   usage_reason_en: 'Inference: local execution may attract users who want data to stay on their machine,
     but without task and deliverable evidence it cannot be judged a reason to choose it.'
+- id: req-full-tarry-2026-12-21
+  project_slug: tarry
+  level: full
+  reviewed_at: '2026-12-21T01:44:48Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 候选只说明 AI 运行在用户自己的 PC 上，未说明解决什么需求、替代哪一步旧工作；现有证据均为词典释义，无法支撑任务与痛点。
+    evidence_ids:
+    - ev-05b3d3c01b38c004
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 Tarry 的官网定价、客户案例、公开部署文档及 issue/discussion，补足价值闸门证据。
+  market: ''
+  job: 候选未说明用户在什么情况下打开 Tarry、处理什么材料、要完成什么任务。
+  job_en: The candidate does not say when a user opens Tarry, what materials it handles or what task it
+    completes.
+  pain: 未说明本地运行解决了哪一步具体负担，只给出部署位置。
+  pain_en: It does not state which concrete burden local execution removes; it only gives a deployment
+    location.
+  current_alternative: 未说明用户此前用什么方式完成同一任务。
+  current_alternative_en: The prior way users completed the same task is not described.
+  usage_reason: 推断：本地运行可能吸引在意数据留在本机的用户，但缺少任务与交付证据，无法判断是否构成选择理由。
+  usage_reason_en: 'Inference: local execution may attract users who want data to stay on their machine,
+    but without task and deliverable evidence it cannot be judged a reason to choose it.'

@@ -82,38 +82,41 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-20</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-21</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>No prior practice is given; whether teams previously wrote their own scripts, used another agent framework or assigned work manually cannot be confirmed.</dd></div>
+      <div><dt>What it replaces</dt><dd>No prior practice is given publicly; the structurally inferred alternative is developers writing their own scripts or using other agent frameworks to hand-build bot identity, message forwarding and group-chat scheduling.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
-      <div><dt>xOcto&#39;s call</dt><dd><strong>Problem identified, demand strength unclear</strong>
+      <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>The trend is open-source communities turning one-off chat agents into long-lived agent teams that message each other; a possible entry is an orchestration layer for customer support shifts, community operations or internal tickets that need multiple persistent roles, though no public evidence yet shows real business adoption of this repository.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>With no description of task orchestration or deliverables, there is no basis to explain which step it removes versus building a multi-agent setup in house, or which users would choose it in which situation.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: versus self-built scripts, the product supplies main bots, bot-to-bot messaging and group chats as ready mechanisms, so developers skip implementing message routing and group coordination themselves and are more likely to choose it when several long-lived bots must keep collaborating; no public user feedback yet confirms this motive.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>The public material only describes a team of long-lived bots for DeepSeek Harness; it does not state who, in what situation, handles what material, or what task is to be completed. It may be developers building multi-agent systems organising main bots and group chats, but the concrete task is undisclosed.</p>
-      <p>The public material states no concrete pain point, so the consequence or burden of lacking multi-bot collaboration cannot be judged.</p>
-      <strong>Worth dissecting</strong>
+      <p>Developers building multi-agent systems on DeepSeek Harness who need several long-lived bots to split work and pass results to each other use it to organise main bots, bot-to-bot messages and group chats into a collaborating team.</p>
+      <p>Public material only states that the product offers long-lived bots, bot-to-bot messages and group chats, with no user complaints or cases; by workflow inference, the pain is that a single agent cannot split work in parallel, while a self-built multi-agent setup must handle bot identity, message routing and group coordination itself, so collaboration is hard to sustain without ready-made mechanisms.</p>
+      <strong>Worth trying</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>DeepSeek-Bot provides a team of long-lived bots for DeepSeek Harness, with main bots, bot-to-bot messages and group chats, aimed at developers building multi-agent systems; how tasks are orchestrated, what is delivered and where humans confirm are not described, so the workflow remains unverified.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>With no description of task orchestration or deliverables, there is no basis to explain which step it removes versus building a multi-agent setup in house, or which users would choose it in which situation.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: versus self-built scripts, the product supplies main bots, bot-to-bot messaging and group chats as ready mechanisms, so developers skip implementing message routing and group coordination themselves and are more likely to choose it when several long-lived bots must keep collaborating; no public user feedback yet confirms this motive.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">Value</span>
-            <strong>Insufficient evidence</strong>
+            <strong>Supported</strong>
           </div>
-          <p>The product claims to help users complete: “DeepSeek-Bot provides a team of long-lived bots for DeepSeek Harness, with main bots, bot-to-bot mes”. User evidence has not yet verified pain intensity or the cost of doing without it.</p>
+          <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://github.com/FeiZhuLulu/DeepSeek-Bot" target="_blank" rel="noopener">DeepSeek-Bot · 2026-10-07 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -121,6 +124,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://github.com/FeiZhuLulu/DeepSeek-Bot" target="_blank" rel="noopener">DeepSeek-Bot · 2026-10-07 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -135,6 +141,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://github.com/FeiZhuLulu/DeepSeek-Bot" target="_blank" rel="noopener">DeepSeek-Bot · 2026-10-07 ↗</a>
+          </div>
         </article>
       </div>
     </details>
@@ -226,7 +235,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1235 in AI + Dev →
+        1246 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +327,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4173 cases · 178 business reads</span>
+    <span>4219 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-21</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

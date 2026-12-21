@@ -266,3 +266,53 @@
     a term immediately sees a runnable example and can practice, removing the jump between search results
     and the step of translating an explanation back into code; beginners who want to understand a term
     on the spot rather than get a one-line definition would choose it.'
+- id: req-full-vibe-hub-2026-12-21
+  project_slug: vibe-hub
+  level: full
+  reviewed_at: '2026-12-21T01:45:10Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 Vibe Coding 新手在写界面、前后端代码或 Git 操作时被陌生术语卡住、需逐个查词的需求；公开材料显示产品以 413 个（后增至 500 个）双语可视化概念配可交互示例与练习交付，结构上能减少搜索跳转，痛点刚性属工作流推理，缺用户抱怨的直接证据。
+    evidence_ids:
+    - ev-d803798534c7e47d
+    - ev-919e90c7a168ce4d
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库显示收藏数从 51 增至 59，说明社区有持续关注，但收藏与关注只反映关注度，不能证明目标新手已将其留在学习工作流中；缺少 issue、讨论或用户评价说明实际使用场景与持续采用。
+    evidence_ids:
+    - ev-d803798534c7e47d
+    - ev-919e90c7a168ce4d
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或收入路径，可能面向 to C 学习者或 to B 培训机构，这是判断而非已验证事实；开源仓库形态下付费路径不清，但这是商业证据缺口，不反推需求不存在。
+    evidence_ids:
+    - ev-d803798534c7e47d
+  - gate: truth
+    status: insufficient
+    reason: 公开材料显示概念数从 413 增至 500 并新增实景画廊，说明内容在持续扩充，但缺少可复现的示例与练习实测、部署文档或用户反馈来确认交付质量与学习效果是否稳定发生。
+    evidence_ids:
+    - ev-d803798534c7e47d
+    - ev-919e90c7a168ce4d
+  next_validation: 追踪 vibe-hub 公开仓库的 issue、discussion 与 README 更新，确认是否有新手用户报告具体使用场景、替代了哪些搜索或 AI 追问流程，以及是否出现付费或赞助路径。
+  market: ''
+  job: 刚接触 Vibe Coding 的零基础转码者和业余编程学习者，在写界面、前后端代码或执行 Git 操作时遇到陌生术语，需要快速弄懂概念含义并继续写代码。
+  job_en: Zero-to-code career switchers and hobbyist programmers new to Vibe Coding who encounter unfamiliar
+    terms while writing UI, frontend/backend code, or running Git operations, and need to understand the
+    concept quickly to keep coding.
+  pain: 公开材料显示产品面向 Vibe Coding 新手提供 413 个（后增至 500 个）核心概念的双语可视化解释，说明其针对的是新手在编码过程中被术语卡住、需要逐个查词的问题；但公开材料未给出用户抱怨或卡顿频率的直接证据，痛点强度属于结构推理。
+  pain_en: Public materials show the product offers bilingual visual explanations for 413 (later 500)
+    core concepts aimed at Vibe Coding beginners, indicating it targets novices getting blocked by terminology
+    while coding; however, no direct user complaints or frequency data are public, so pain intensity is
+    a structural inference.
+  current_alternative: 公开材料未直接描述用户现有做法；按任务结构推断，新手通常逐个用搜索引擎或 Stack Overflow 查术语，或直接向 AI 编程助手追问，这些方式需要多次跳转且解释分散。
+  current_alternative_en: Public materials do not directly describe current user behavior; by task structure,
+    novices typically look up each term via search engines or Stack Overflow, or ask an AI coding assistant,
+    requiring multiple context switches with scattered explanations.
+  usage_reason: 推断：相较逐个搜索或追问 AI，图鉴把 413 个概念集中为双语条目并配可交互示例与练习，用户可在同一页面完成“查词—看示例—做练习”闭环，减少跳转和重复提问，因此会在编码中遇到陌生术语时选择它。
+  usage_reason_en: 'Inference: compared with searching term by term or asking an AI, the glossary consolidates
+    413 concepts into bilingual entries with interactive examples and exercises, letting users complete
+    look-up, example, and practice in one place and reducing context switching, so novices would choose
+    it when hitting unfamiliar terms mid-coding.'

@@ -82,3 +82,55 @@
   usage_reason: 用户要完成的任务是：3D 美术师、独立游戏开发者；现有材料尚未说明，用户相较原有做法为什么会选择它。
   usage_reason_en: 'The task is: 3D Artists, Indie Game Developers Public materials do not yet explain
     why users choose this product over their existing approach.'
+- id: req-full-patchmind-free-api-for-blender-2026-12-21
+  project_slug: patchmind-free-api-for-blender
+  level: full
+  reviewed_at: '2026-12-21T01:43:50Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 Blender 用户只改模型局部（换材质、改风格、雕刻、替换部件）而不动其余部分的需求；痛点在于局部改动通常要重做 UV、贴图或雕刻且易波及未选中区域，本地运行还免去 API
+      key 与上传。此为工作流结构推理，公开材料未含用户抱怨或采用数据。
+    evidence_ids:
+    - ev-010d0a0e97755f55
+    - ev-12f2906e2262660a
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏从 437 增至 718，说明社区关注度上升，但收藏只反映关注而非持续使用；公开材料缺少 issue、discussion 或用户反馈，无法判断目标美术师是否在真实项目中反复使用。
+    evidence_ids:
+    - ev-010d0a0e97755f55
+    - ev-12f2906e2262660a
+  - gate: model
+    status: insufficient
+    reason: 项目以免费、无需 API key 为卖点，公开材料未说明付费主体、定价或收入路径；这是商业证据缺口，不反推需求不存在。
+    evidence_ids:
+    - ev-12f2906e2262660a
+  - gate: truth
+    status: insufficient
+    reason: 产品承诺本地对选中区域执行换材质、改风格、雕刻或替换且未选中部分不变，但公开材料缺少可复现的交付结果、失败案例或人工边界说明，交付确定性尚未核验。
+    evidence_ids:
+    - ev-010d0a0e97755f55
+  next_validation: 追踪该 公开代码仓库 仓库的 issue、discussion 与 README 更新，确认用户报告的实际使用场景、局部编辑的交付质量与失败边界。
+  market: ''
+  job: 3D 美术师或独立游戏开发者在 Blender 中制作角色或场景时，需要只改动模型的某个局部（如某个面、某块区域或某个物体）的材质、风格、雕刻形态或替换该部件，同时保持模型其余部分不变。
+  job_en: A 3D artist or indie game developer working on a character or scene in Blender needs to change
+    only a local part of the model — a face, a region, or an object — by retexturing, restyling, sculpting,
+    or swapping it, while leaving the rest of the mesh untouched.
+  pain: 公开材料只说明产品能做什么，未直接记录用户抱怨；从工作流结构推断，局部改材质或改风格通常要重新展开 UV、重画贴图或重做雕刻，改动容易波及未选中区域，返工成本高，且依赖外部 AI 服务需要
+    API key 与上传模型，带来配置与数据外泄顾虑。
+  pain_en: Public materials describe only product capability, not user complaints; by workflow inference,
+    local retexturing or restyling usually requires re-unwrapping UVs, repainting textures, or resculpting,
+    changes can bleed into unselected areas, rework is costly, and external AI services require an API
+    key and uploading the model, raising setup and data-leak concerns.
+  current_alternative: Blender 内置的材质编辑、雕刻笔刷、UV 展开与贴图绘制，或把模型导出到外部 AI 生成工具再导回；这些做法需要手动限定范围，或依赖 API key 与云端上传。
+  current_alternative_en: Blender's built-in material editing, sculpt brushes, UV unwrapping and texture
+    painting, or exporting the model to an external AI generator and re-importing; these require manual
+    scoping or depend on an API key and cloud upload.
+  usage_reason: 推断：相较手动重做局部，产品让用户直接框选或点选目标区域后由本地模型执行改动，省去重新展开 UV、重画贴图或整模重生成再裁切的步骤，并因无需 API key、数据不出本机而降低配置与上传负担；需要频繁做局部变体（换材质、换风格、替换部件）的美术师在迭代阶段更可能选择它。
+  usage_reason_en: 'Inference: versus manually redoing a local part, the product lets users draw or click
+    the target region and have a local model apply the edit, skipping UV re-unwrapping, texture repainting,
+    or full-model regeneration and cropping, and removing API-key setup and upload burden since data stays
+    on the machine; artists who frequently iterate on local variants (retexture, restyle, part swap) are
+    more likely to choose it during iteration.'

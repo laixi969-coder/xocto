@@ -381,3 +381,52 @@
     in Rust to cut per-call round-trip overhead, so a single AI instruction triggering many modeling calls
     no longer waits step by step, reducing waiting and window switching in batch work; modelers or indie
     developers running many consecutive tool calls would choose it for bulk asset tasks.'
+- id: req-full-rust-blender-mcp-2026-12-21
+  project_slug: rust-blender-mcp
+  level: full
+  reviewed_at: '2026-12-21T01:44:21Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 AI 助手驱动 Blender 执行多步建模指令时桥接层调用慢、批量资产操作被等待拖住的问题；公开事实仅有仓库自述“20x faster tool calls”，痛点强度与不采用代价属工作流结构推理，尚无用户抱怨或延迟实测佐证。
+    evidence_ids:
+    - ev-999f1cd62dcdda52
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从 1,529 升至 1,660，说明开发者社区持续关注该桥接层；但收藏只反映关注度，缺少 issue、discussion 或用户反馈证明目标建模师已把它留在工作流中。
+    evidence_ids:
+    - ev-999f1cd62dcdda52
+    - ev-4846df5c0b5b1daf
+  - gate: model
+    status: insufficient
+    reason: 这是开源仓库，公开材料未披露定价、付费主体或商业交付方案；可能的付费方是采用 AI 建模管线的独立开发者或工作室，但属判断而非已验证事实。
+    evidence_ids:
+    - ev-999f1cd62dcdda52
+  - gate: truth
+    status: insufficient
+    reason: “20x faster”仅为仓库自述，缺少可复现的基准测试、部署文档与安全边界说明，无法核对交付是否稳定发生以及 AI 批量操作 Blender 场景时的人工介入边界。
+    evidence_ids:
+    - ev-999f1cd62dcdda52
+  next_validation: 追踪该 公开代码仓库 仓库的 README 基准测试数据、issue 与 discussion，确认是否有用户报告实际部署场景、延迟对比结果及替代的旧流程。
+  market: ''
+  job: 3D 建模师或独立游戏开发者在 Blender 中借助 AI 助手执行多步建模指令（批量创建、修改、整理资产）时，需要让 AI 的每次工具调用快速返回，以便连续完成一串建模操作而不必手动在窗口间切换。
+  job_en: A 3D modeler or indie game developer driving Blender through an AI assistant for multi-step
+    modeling instructions needs each tool call to return quickly so a chain of asset operations can run
+    without manual window switching.
+  pain: 公开材料只给出“20x faster tool calls”这一产品主张，未提供用户抱怨或延迟实测；从工作流结构推断，AI 驱动的多步建模会把单次调用延迟乘以调用次数，桥接层慢会让批量资产操作卡在等待上，用户被迫退回手动操作或拆成多次会话。
+  pain_en: Public material only states the product claim '20x faster tool calls' with no user complaints
+    or latency measurements; by workflow inference, multi-step AI-driven modeling multiplies per-call
+    latency by call count, so a slow bridge stalls batch asset work and pushes users back to manual editing
+    or split sessions.
+  current_alternative: 公开材料未描述旧流程；结构上可推断的替代是原版 Python Blender MCP 桥接层、直接在 Blender 内手动执行建模步骤，或让 AI 只生成脚本再由人粘贴运行。
+  current_alternative_en: Public material does not describe the prior workflow; structurally inferable
+    alternatives are the original Python Blender MCP bridge, manual modeling inside Blender, or having
+    the AI emit scripts that a human pastes and runs.
+  usage_reason: 推断：相较原版 Python 桥接层，Rust 重写把单次工具调用延迟压缩约 20 倍，使 AI 连续下发的一串建模指令能在可接受时间内跑完，减少等待与手动切换窗口的步骤；因此已在用
+    AI 驱动 Blender 做批量资产操作的用户会在多步指令场景下选择它。
+  usage_reason_en: 'Inference: versus the original Python bridge, the Rust rewrite claims ~20x lower per-call
+    latency, letting a chain of AI-issued modeling commands finish in acceptable time and cutting waiting
+    and manual window switching; users already driving Blender with AI for batch asset work would pick
+    it for multi-step instruction runs.'

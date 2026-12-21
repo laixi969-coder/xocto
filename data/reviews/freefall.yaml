@@ -278,3 +278,53 @@
   usage_reason_en: 'Inference: compared with manual clicking or pre-written scripts, freefall reads the
     screen and clicks directly from voice commands, removing step-by-step flow configuration and manual
     navigation for users who handle frequent interface operations without maintaining scripts.'
+- id: req-full-freefall-2026-12-21
+  project_slug: freefall
+  level: full
+  reviewed_at: '2026-12-21T01:42:08Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决跨应用重复点击和界面导航的负担：用户用语音让代理读屏并点击、输入、滚动，替代手动逐步操作；具体支持范围与交付稳定性仍缺公开证据，此为工作流结构推理。
+    evidence_ids:
+    - ev-a32b9bd5b4b3cd53
+    - ev-c9a163576003649f
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有产品自述与安装说明，缺少用户反馈、采用案例或重复使用证据，无法判断是否形成持续使用；关注度不能替代采用证据。
+    evidence_ids:
+    - ev-7c44ab2f7f134ff8
+    - ev-e601b4b02747746f
+  - gate: model
+    status: insufficient
+    reason: 项目为 MIT 开源且免费，未披露定价或付费路径；钱可能来自 to C 用户或 to VC 融资，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-beab6c0c0a80ca95
+    - ev-8411b7486d6a31b2
+  - gate: truth
+    status: insufficient
+    reason: 语音加屏幕操作涉及误点击与系统权限边界，公开材料未说明人工确认机制、失败处理或可核对的操作结果，交付确定性缺证据。
+    evidence_ids:
+    - ev-c9a163576003649f
+    - ev-7c44ab2f7f134ff8
+  next_validation: 收集 freefall 仓库的 issue 与 discussion，核验用户报告的实际跨应用操作场景、误点击频率及人工确认机制。
+  market: ''
+  job: macOS 用户在需要跨应用完成操作时，用语音下达指令，让代理读取屏幕内容并点击、输入、滚动界面，完成原本需要自己逐步手动点击的任务。
+  job_en: macOS users issue voice commands so an agent can read the screen and click, type, and scroll
+    through interfaces, completing tasks they would otherwise perform by manual step-by-step clicking
+    across apps.
+  pain: 跨应用操作需要反复切换窗口、记住界面路径并逐步点击，耗时且易出错；公开材料只说明产品能读屏并执行点击，未提供用户抱怨或误点击数据，痛点强度属工作流结构推理。
+  pain_en: Cross-app operations require repeated window switching, remembering interface paths, and step-by-step
+    clicking, which is time-consuming and error-prone; public materials only describe screen reading and
+    clicking, with no user complaints or misclick data, so pain intensity is a workflow-structure inference.
+  current_alternative: 手动操作界面，或使用脚本、快捷键和现有自动化工具逐条配置流程；Freefall 自身定位为 OpenAI Skydive 的开源替代。
+  current_alternative_en: Manual interface operation, or scripts, shortcuts, and existing automation tools
+    configured step by step; Freefall positions itself as an open-source alternative to OpenAI Skydive.
+  usage_reason: 推断：相较手动点击或预先编写脚本，freefall 通过语音指令直接读取屏幕并执行点击、输入和滚动，省去逐条配置流程和手动导航的步骤，适合需要频繁处理界面操作且不愿维护脚本的
+    macOS 用户。
+  usage_reason_en: 'Inference: compared with manual clicking or pre-written scripts, freefall reads the
+    screen and performs clicks, typing, and scrolling directly from voice commands, removing step-by-step
+    flow configuration and manual navigation for macOS users who handle frequent interface operations
+    without maintaining scripts.'

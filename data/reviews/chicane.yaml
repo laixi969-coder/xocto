@@ -85,3 +85,47 @@
   usage_reason_en: 'Inference: compared with blocking or forbidding access, chicane diverts agents into
     fake credentials and simulated writes, letting security teams observe agent behavior without exposing
     real systems, so enterprises that want agents to use internal APIs but fear mistakes would try it.'
+- id: req-full-chicane-2026-12-21
+  project_slug: chicane
+  level: full
+  reviewed_at: '2026-12-21T01:41:14Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 公开证据仅含 Chicane 音乐人、词典释义与赛道弯道等无关条目，未出现欺骗代理的产品说明、用户痛点或替代流程，无法还原任务与交付闭环。
+    evidence_ids:
+    - ev-5d76ef62c0f07156
+    - ev-4e09f7747f643935
+    - ev-330a717514c8fb49
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 chicane 官方仓库的 README、部署文档与 issue/discussion，确认其是否真实存在、拦截范围、部署方式及是否有企业使用记录。
+  market: ''
+  job: 企业安全工程师在自主 AI 代理可能误触生产凭证或 API 时，处理代理发出的请求，将其引向假凭证与诱饵接口，产出可观察的代理行为记录并避免真实写入。
+  job_en: Enterprise security engineers, when autonomous AI agents may touch production credentials or
+    APIs, process agent requests by diverting them to fake credentials and decoy endpoints, producing
+    observable agent behavior records while avoiding real writes.
+  pain: 公开证据中没有关于代理误操作、真实写入或数据泄露的用户痛点记录；现有材料只描述产品功能，未说明谁在什么情况下遭遇该问题。
+  pain_en: The public evidence contains no user-reported pain about agent mistakes, real writes or data
+    leaks; the materials only describe product features and do not show who encounters the problem or
+    when.
+  current_alternative: 公开证据未记录当前替代方式；无法确认团队是用防火墙、最小权限、人工审批还是直接禁止代理访问生产系统。
+  current_alternative_en: The public evidence does not record current alternatives; it cannot be confirmed
+    whether teams use firewalls, least privilege, manual approval or outright bans on agent access to
+    production systems.
+  usage_reason: 公开证据没有用户反馈或客户案例说明选择动机；从产品能力推断，它可能通过把代理请求引向假凭证与模拟写入来减少真实系统暴露，但这一因果尚未被公开事实支持。
+  usage_reason_en: No public user feedback or customer case explains the choice; inferred from product
+    capability, it may reduce exposure of real systems by diverting agent requests to fake credentials
+    and simulated writes, but this causal link is not yet supported by public facts.

@@ -369,3 +369,52 @@
     artifact specs and constraints into composable declarative layers, so platform engineers change declarations
     rather than rewrite pipelines when adding a language or constraint, and artifacts stay traceable;
     the execution engine and deployment remain unverified, so this is structural inference, not user feedback.'
+- id: req-full-open-factory-spec-2026-12-21
+  project_slug: open-factory-spec
+  level: full
+  reviewed_at: '2026-12-21T01:43:33Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多语言、多约束构建流水线难以统一描述与追溯的需求，痛点是配置分散、约束靠人工约定；公开仓库仅给出规范定位与约 1,725 星关注，痛点强度属工作流结构推理而非用户口述，执行引擎与部署方式仍缺公开说明。
+    evidence_ids:
+    - ev-3560aa6043bad346
+    - ev-dda97a6af740bf0c
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 1,435 增至 1,725，说明开发者持续关注该规范，但星标只反映关注度；公开材料没有 issue、讨论或客户案例显示目标团队已把它用于实际流水线，强场景与持续采用尚未核验。
+    evidence_ids:
+    - ev-dda97a6af740bf0c
+    - ev-3560aa6043bad346
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或商业路径；作为开放规范，钱可能来自配套执行引擎或平台服务的 to B 订阅，也可能是 to VC 的开源叙事，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-2eb4b19678a5ac9d
+  - gate: truth
+    status: insufficient
+    reason: 规范本身不承诺执行，交付是否稳定取决于执行引擎；公开材料未说明引擎实现、验证结果可复现性以及人工与安全边界，无法核对承诺能否确定性兑现。
+    evidence_ids:
+    - ev-56d80cce2295de4c
+  next_validation: 追踪该仓库的 issue、discussion 与 README 更新，确认是否有团队公开报告用该规范替代现有 CI 配置并给出可复现的构建产物。
+  market: ''
+  job: 平台工程师或 CI/CD 架构师在团队需要同时产出多语言、多约束的构建流水线时，用声明式规范描述产出物规格与约束，交由执行引擎完成构建与验证，得到可追溯的构建产物。
+  job_en: A platform engineer or CI/CD architect, when a team must produce multi-language, multi-constraint
+    build pipelines, describes artifact specs and constraints declaratively and hands them to an execution
+    engine that builds and verifies, yielding traceable build artifacts.
+  pain: 公开材料只给出规范定位，未直接记录用户抱怨；从工作流结构推断，多语言流水线通常以各仓库手写 YAML 与脚本拼装，规格、约束与验证逻辑分散，跨团队复用和追溯成本高，规范漂移后难以定位。
+  pain_en: Public materials state only the spec's positioning, not user complaints; by workflow inference,
+    multi-language pipelines are typically assembled from hand-written per-repo YAML and scripts, so specs,
+    constraints and verification logic scatter, reuse and traceability across teams cost more, and spec
+    drift is hard to locate.
+  current_alternative: 公开材料未说明用户当前做法；结构上对应的是各仓库自维护的 CI 配置（如 公开代码仓库 Actions、GitLab CI 的 YAML 与脚本）、内部平台模板或自研构建脚手架，约束与验证靠人工约定。
+  current_alternative_en: Public materials do not describe current practice; structurally the alternative
+    is per-repo CI configuration (public code repository Actions or GitLab CI YAML and scripts), internal
+    platform templates, or homegrown build scaffolding, with constraints and verification held by convention.
+  usage_reason: 推断：相较逐仓库手写配置，声明式规范把产出物规格与约束抽成可组合层，使同一份描述可被不同执行引擎复用并留下可追溯产物，减少重复编写与人工核对约束的步骤；平台工程师在需要跨语言统一构建标准时会选择它。
+  usage_reason_en: 'Inference: versus hand-writing per-repo configuration, a declarative spec lifts artifact
+    specs and constraints into a composable layer so one description can be reused across execution engines
+    and leave traceable artifacts, cutting duplicated authoring and manual constraint checks; platform
+    engineers choose it when unifying build standards across languages.'

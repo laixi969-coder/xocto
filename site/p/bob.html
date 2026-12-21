@@ -82,21 +82,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-20</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-21</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未记录任何现有替代方式；按任务结构推断，旧做法可能是人工在 Blender 等建模软件中操作，或开发者自写脚本调用渲染引擎，但无证据支持。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未说明旧做法；从任务结构推断，替代方式可能是人工在 Blender 等建模软件中操作，或由开发者自行编写脚本调用渲染引擎。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
-      <div><dt>xOcto 的判断</dt><dd><strong>解决问题，但需求刚性不足</strong>
+      <div><dt>xOcto 的判断</dt><dd><strong>问题已识别，需求强度未明</strong>
         <p>趋势是 AI 代理开始直接操作三维场景而非只生成图片，渲染与建模成为代理可调用的动作。切入可从游戏关卡、电商产品三维展示等需要批量出场景的环节进入，按场景或渲染结果收费；但代理调用 3D 工具的稳定性与美术验收标准仍是缺口。</p></dd></div>
-      <div><dt>使用理由</dt><dd>无法给出有依据的使用理由：现有证据与产品无关，既无用户反馈也无客户案例说明为何选择它；仅能从“单文件无依赖”推测可能减少环境配置，但这属于推断且缺乏任务闭环证据。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>定位 bob 项目自身的官方仓库或发布页（而非同名 HiBob、Bob&#39;s Discount Furniture 页面），收集其 README、issue 与 discussion 中代理调用建模、布光与渲染的复现记录或用户反馈。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：若 bob 真能以无依赖单文件让代理直接调用建模、布光与路径追踪动作，可省去环境配置与脚本编写；但现有证据无法确认产品实际能力或用户选择动机。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集 bob 项目自身的官方仓库 README、issue 与 discussion，确认其输入格式、代理调用方式与渲染交付记录。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
       <p>三维美术或游戏开发者在需要让 AI 代理批量生成或修改场景时，处理模型、灯光与渲染参数，产出可检查的 3D 场景或渲染图。</p>
-      <p>公开材料未提供任何用户痛点证据：现有证据全部指向 HiBob 人事系统与 Bob&#39;s Discount Furniture 家具零售，与三维建模、布光或路径追踪无关，无法确认代理操作三维场景的痛点强度。</p>
+      <p>公开证据中没有可归因到 bob 的用户痛点材料；现有证据全部指向家具零售或人力资源登录页，无法还原代理操作三维场景时具体卡在哪一步。</p>
       <strong>值得拆解</strong>
     </details>
 
@@ -104,14 +104,14 @@
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">公开事实</span><p>bob 是面向 AI 代理的 3D 建模、布光与路径追踪工具，以单个 1.08 MB、无依赖的文件交付。三维美术或游戏开发者可在需要让代理批量生成或修改场景时调用它，处理模型、灯光与渲染参数，拿到可检查的 3D 场景或渲染图；具体输入格式与交付流程仍待核验。</p></div>
-        <div><span class="field-k">工作流推理</span><p>无法给出有依据的使用理由：现有证据与产品无关，既无用户反馈也无客户案例说明为何选择它；仅能从“单文件无依赖”推测可能减少环境配置，但这属于推断且缺乏任务闭环证据。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>定位 bob 项目自身的官方仓库或发布页（而非同名 HiBob、Bob&#39;s Discount Furniture 页面），收集其 README、issue 与 discussion 中代理调用建模、布光与渲染的复现记录或用户反馈。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：若 bob 真能以无依赖单文件让代理直接调用建模、布光与路径追踪动作，可省去环境配置与脚本编写；但现有证据无法确认产品实际能力或用户选择动机。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集 bob 项目自身的官方仓库 README、issue 与 discussion，确认其输入格式、代理调用方式与渲染交付记录。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">价值</span>
-            <strong>存在反证</strong>
+            <strong>证据不足</strong>
           </div>
           <p>产品主张帮助用户完成：“bob 是面向 AI 代理的 3D 建模、布光与路径追踪工具，以单个 1.”。具体痛点强度与不采用代价尚未由用户证据核验。</p>
         </article>
@@ -157,7 +157,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-20。未发现仅限该覆盖范围。 · 2026-12-20</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-21。未发现仅限该覆盖范围。 · 2026-12-21</p>
       </div>
     </div>
   </section>
@@ -183,20 +183,25 @@
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://github.com/bndrwe/bob/releases/latest" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">bob</span>
-        <span class="row-desc">开源信息 · bob 是面向 AI 代理的 3D 建模、布光与路径追踪工具，以单个 1.08 MB、无依赖的文件交付。三维美术或游戏开发者可在需要让代理批量生成或修改场景时调用它，处理模型、灯光与渲染参数，拿到可检查的 3D 场景或渲染图；具体输入格式与交付流程仍待核验。</span>
-        <span class="row-tail">2026-12-19</span>
+      <li><a href="https://app.hibob.com/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">app.hibob.com</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
       </div></a></li>
       <li><a href="https://www.mybobs.com/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">mybobs.com</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
       </div></a></li>
-      <li><a href="https://app.hibob.com/" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">app.hibob.com</span>
+      <li><a href="https://www.mybobs.com/c/furniture" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">mybobs.com</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://github.com/bndrwe/bob/releases/latest" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">bob</span>
+        <span class="row-desc">开源信息 · bob 是面向 AI 代理的 3D 建模、布光与路径追踪工具，以单个 1.08 MB、无依赖的文件交付。三维美术或游戏开发者可在需要让代理批量生成或修改场景时调用它，处理模型、灯光与渲染参数，拿到可检查的 3D 场景或渲染图；具体输入格式与交付流程仍待核验。</span>
+        <span class="row-tail">2026-12-19</span>
       </div></a></li>
       <li><a href="https://www.mybobs.com/store" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">mybobs.com</span>
@@ -241,7 +246,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%88%9B%E4%BD%9C">
-        AI + 创作 共 497 个 →
+        AI + 创作 共 505 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -333,7 +338,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4173 个案例 · 178 份生意判断</span>
+    <span>4219 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-21</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

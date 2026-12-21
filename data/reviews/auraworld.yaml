@@ -88,3 +88,44 @@
     and runtime-configuration steps, so it would be chosen at the prototype stage when rapid playable
     validation of gameplay or narrative is needed; this causal link is not yet supported by public cases
     or user feedback.'
+- id: req-full-auraworld-2026-12-21
+  project_slug: auraworld
+  level: full
+  reviewed_at: '2026-12-21T01:41:01Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 公开材料只说明 agent 借助编码与评审能力持续改进渲染代码定义世界的视频扩散模型，未说明研究者当前的具体痛点、发生频率与不改进的代价，也无法还原输入与交付闭环，价值结构尚不能成立。
+    evidence_ids:
+    - ev-3333705b7d1f11a1
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该论文对应的官方仓库或项目页，确认是否公开了输入示例、生成结果与人工确认步骤，以还原它实际替代了哪一步渲染模型改进工作。
+  market: ''
+  job: 论文作者（研究者）在构建代码定义的世界模型时，让 agent 借助编码与评审能力持续改进渲染这些世界的视频扩散模型；具体输入格式、人工确认环节与交付边界公开材料未说明。
+  job_en: Paper authors (researchers) building code-defined world models let agents use their coding and
+    review capabilities to continually improve the video diffusion model that renders those worlds; the
+    concrete input format, human confirmation steps, and delivery boundary are not stated in public materials.
+  pain: 公开材料只说明 agent 会持续改进视频扩散模型，未说明研究者当前在改进渲染模型时遇到的具体痛点、发生频率或不改进的代价；无法从现有事实还原痛点强度。
+  pain_en: Public materials only state that agents continually improve the video diffusion model; they
+    do not describe the specific pain researchers face when improving the renderer, its frequency, or
+    the cost of not improving it, so pain intensity cannot be reconstructed from available facts.
+  current_alternative: 公开材料未说明研究者目前如何完成这一改进工作，也未说明 AuraWorld 替代了哪一步手工流程。
+  current_alternative_en: Public materials do not describe how researchers currently perform this improvement
+    work or which manual step AuraWorld replaces.
+  usage_reason: 推断：若 agent 能自动评审并迭代渲染模型，研究者可省去手工调参与反复重训的一步，因此会在迭代世界渲染质量时尝试它；但该因果缺少公开案例或用户反馈支持。
+  usage_reason_en: 'Inference: if agents can review and iterate the renderer automatically, researchers
+    could skip manual tuning and repeated retraining, so they would try it when iterating world-rendering
+    quality; this causal link lacks public case or user feedback support.'

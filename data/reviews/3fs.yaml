@@ -41,3 +41,50 @@
   usage_reason_en: 'Inference: if 3FS directly matches shared read-write needs for training data, teams
     could skip a round of in-house storage development and tuning; the material gives no performance comparison
     or deployment case, so the reason to choose it lacks a checkable result.'
+- id: req-full-3fs-2026-12-21
+  project_slug: 3fs
+  level: full
+  reviewed_at: '2026-12-21T01:40:19Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多机训练中大规模数据与检查点共享读写的问题，痛点来自训练负载的结构性需求；公开材料仅说明面向 AI 训练与推理负载、基于 SSD 与 RDMA 提供共享存储层，具体性能优势未披露，此为工作流结构推理。
+    evidence_ids:
+    - ev-57d000a3a03bdc56
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有仓库对产品定位的一句说明，没有部署案例、用户反馈或持续使用证据；其余候选证据指向同名 YouTube 账号，与分布式文件系统无关，不能作为共识依据。
+    evidence_ids:
+    - ev-57d000a3a03bdc56
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露商业路径；可能的付费方是自建训练集群的企业或云厂商，但这是判断而非已验证事实，公开材料无定价或采购记录。
+    evidence_ids:
+    - ev-57d000a3a03bdc56
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明部署复杂度、运维边界与可核对性能指标，交付确定性尚不明确；仓库说明仅提及利用 SSD 与 RDMA，未给出基准测试或部署文档。
+    evidence_ids:
+    - ev-57d000a3a03bdc56
+  next_validation: 查阅 deepseek-ai/3FS 仓库的部署文档与基准测试说明，确认其适用负载、性能指标与运维要求。
+  market: ''
+  job: AI 训练或数据平台工程师在多机训练集群上管理大规模训练数据与检查点时，需要让多台机器以高吞吐共享读写同一批文件，以完成数据加载、检查点保存与恢复。
+  job_en: AI training and data platform engineers managing large training datasets and checkpoints on
+    multi-machine clusters need many machines to share high-throughput read/write access to the same files
+    for data loading, checkpoint saving and recovery.
+  pain: 公开材料说明 3FS 面向 AI 训练与推理负载的挑战，利用 SSD 与 RDMA 提供共享存储层；据此推断，多机训练中数据读取与检查点写入易成为瓶颈，通用文件系统难以匹配吞吐需求。这是工作流结构推理，非用户口述。
+  pain_en: Public material states 3FS targets AI training and inference workload challenges, using SSDs
+    and RDMA to provide a shared storage layer; by inference, data reads and checkpoint writes become
+    bottlenecks in multi-machine training and general-purpose filesystems struggle to match throughput.
+    This is workflow-structural inference, not user testimony.
+  current_alternative: 团队通常自建或采用通用分布式存储（如对象存储、NFS 类共享存储）再针对训练负载调优；公开材料未说明 3FS 相对这些方案的具体差异。
+  current_alternative_en: Teams typically build their own or adopt general-purpose distributed storage
+    (object storage, NFS-style shared storage) and tune it for training workloads; the public material
+    does not state how 3FS differs from these options.
+  usage_reason: 推断：若 3FS 能直接匹配训练数据的共享读写需求，团队可少做一轮存储层自研与调优，并减少数据加载与检查点写入的等待；但材料未给出性能对比或部署案例，选择理由尚缺可核对结果。
+  usage_reason_en: 'Inference: if 3FS directly matches shared read-write needs for training data, teams
+    could skip a round of in-house storage development and tuning and reduce waiting on data loading and
+    checkpoint writes; however, no performance comparison or deployment case is given, so the reason to
+    choose it lacks a checkable result.'

@@ -258,3 +258,45 @@
     switching browsers or devices and reduce crossover risk; users who operate multiple platform accounts
     and value local execution are more likely to choose it. Public material gives no actual usage scenario
     or retention evidence.'
+- id: req-full-cabin-2026-12-21
+  project_slug: cabin
+  level: full
+  reviewed_at: '2026-12-21T01:41:09Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决多账户运营者同机登录多平台不串号的任务，但公开证据只有产品摘要，未记录串号造成的具体损失、发生频率或用户既有绕过行为，痛点强度无法从公开事实确认。
+    evidence_ids:
+    - ev-017abaee0256d2db
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 Cabin 的公开代码仓库 README、issue 与 discussion，核验配置文件隔离的实际实现、AI 工作流的具体动作，以及是否有用户报告串号痛点或替代旧流程。
+  market: ''
+  job: 多账户运营人员或技术型运营者在同一台设备上同时登录多个平台账号、处理运营材料时，需要让每个账号处于互不串号的独立环境，并借助 AI 辅助完成重复操作。
+  job_en: Multi-account operators or technical operators who need to stay logged into several platform
+    accounts on one device while handling operational materials need each account to run in an isolated
+    environment without cross-contamination, with AI assistance for repetitive actions.
+  pain: 公开材料只有一句产品摘要，未记录用户因账号串号、Cookie 污染或环境切换而遭受的具体损失、发生频率或后果；无法确认这是刚性痛点还是编辑者的推测。
+  pain_en: The public material is only a one-line product summary and records no specific loss, frequency,
+    or consequence users suffer from account cross-contamination, cookie pollution, or environment switching;
+    it is unclear whether this is a rigid pain or an editor's inference.
+  current_alternative: 公开材料未说明用户目前如何完成多账号隔离，例如多浏览器配置文件、虚拟机、指纹浏览器或独立设备，也未说明 Cabin 实际替代了哪一步。
+  current_alternative_en: Public materials do not show how users currently isolate multiple accounts—separate
+    browser profiles, virtual machines, fingerprint browsers, or dedicated devices—nor which step Cabin
+    actually replaces.
+  usage_reason: 推断：若 Cabin 能提供本地运行、配置文件隔离和内置 AI 动作，用户可能在需要同时维护多个平台账号且不愿依赖云端指纹浏览器时选择它；但公开材料未给出任何用户反馈或采用行为支持这一推断。
+  usage_reason_en: 'Inference: if Cabin provides local execution, profile isolation, and built-in AI actions,
+    users might choose it when maintaining several platform accounts without relying on cloud fingerprint
+    browsers; however, no public user feedback or adoption behavior supports this inference.'

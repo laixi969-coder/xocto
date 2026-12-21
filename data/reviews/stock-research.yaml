@@ -39,3 +39,46 @@
   usage_reason: 推断：代理把分散材料直接转成分析结论，减少手工汇总这一步；但结论是否可核对、是否适合真实交易决策尚缺证据。
   usage_reason_en: 'Inference: the agent turns scattered materials directly into analysis, removing manual
     aggregation; whether outputs are verifiable enough for real trading decisions lacks evidence.'
+- id: req-full-stock-research-2026-12-21
+  project_slug: stock-research
+  level: full
+  reviewed_at: '2026-12-21T01:44:47Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决投资研究中材料分散、手工汇总耗时的问题；公开说明可还原输入材料与交付形态，旧流程与不采用后果属工作流结构推理，尚无用户抱怨或案例佐证。
+    evidence_ids:
+    - ev-d9852cfa9c976832
+  - gate: consensus
+    status: insufficient
+    reason: 仓库 396 星只说明开发者关注度，未提供用户评价、客户案例或持续使用证据，无法判断目标投资者是否真正采用。
+    evidence_ids:
+    - ev-d9852cfa9c976832
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径；买方可能是个人投资者或投研团队，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-d9852cfa9c976832
+  - gate: truth
+    status: insufficient
+    reason: 未说明数据来源、计算口径与人工复核边界，分析结论能否确定性交付、错误结论的后果如何控制尚不清楚。
+    evidence_ids:
+    - ev-d9852cfa9c976832
+  next_validation: 追踪仓库 README 与文档，确认数据来源、分析口径与人工复核要求。
+  market: ''
+  job: 个人投资者在筛选股票或研究期权时，把行情、财报与期权数据交给代理技能，整理成可比较的分析结论。
+  job_en: Individual investors screening stocks or researching options hand market, financial-report and
+    options data to agent skills to produce comparable analysis.
+  pain: 公开材料只说明产品定位为股票、期权与财务研究技能，未给出用户抱怨；从任务结构推断，材料分散在多个来源，手工汇总与口径对齐耗时且易漏。
+  pain_en: Public material only states the product is a stock, options and financial research skill set
+    with no user complaints; by task structure, materials are scattered across sources, making manual
+    aggregation and definition alignment slow and error-prone.
+  current_alternative: 公开材料未描述旧流程；按任务结构推断，投资者通常用券商终端、表格与搜索引擎自行拼凑研究材料。
+  current_alternative_en: Public material does not describe the old workflow; by task structure, investors
+    typically piece research together with brokerage terminals, spreadsheets and search engines.
+  usage_reason: 推断：代理技能把分散材料直接转成分析结论，省去手工汇总这一步；但结论是否可核对、是否适合真实交易决策尚无公开证据。
+  usage_reason_en: 'Inference: the agent skills turn scattered materials directly into analysis, removing
+    manual aggregation; whether outputs are verifiable enough for real trading decisions lacks public
+    evidence.'

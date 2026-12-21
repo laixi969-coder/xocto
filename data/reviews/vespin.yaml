@@ -40,3 +40,47 @@
   usage_reason_en: 'Inference: Vespin centralizes agent conversations and outputs in a shared workspace,
     so teams need not check each terminal for progress and can review and hand off in one place; whether
     this reduces burden depends on how completely agents connect and outputs are shown.'
+- id: req-full-vespin-2026-12-21
+  project_slug: vespin
+  level: full
+  reviewed_at: '2026-12-21T01:45:04Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多代理并行时团队难以追踪任务状态与产出的需求，旧做法是逐个终端查看并手工同步，不采用会遗漏交接与审阅；此为工作流结构推理，公开材料仅有产品定位。
+    evidence_ids:
+    - ev-95c192b90c8abf1f
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有一句产品定位，没有团队采用、持续使用或用户评价证据，无法判断开发者是否已把它纳入工作流。
+    evidence_ids:
+    - ev-95c192b90c8abf1f
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、买方或收费方式；可能由开发团队按席位订阅，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-95c192b90c8abf1f
+  - gate: truth
+    status: insufficient
+    reason: 未说明代理如何接入、代码变更如何交付以及人工确认边界，承诺能否确定性交付尚不清楚。
+    evidence_ids:
+    - ev-95c192b90c8abf1f
+  next_validation: 收集 Vespin 官网文档或演示，确认编码代理的接入方式、产出交付形式及是否设有人工确认环节。
+  market: ''
+  job: 开发团队在同时运行多个编码代理处理不同任务时，打开 Vespin 集中查看每个代理的任务状态、对话记录和代码产出，并决定下一步由谁接手或审阅。
+  job_en: When a development team runs several coding agents on different tasks in parallel, it opens
+    Vespin to review each agent's task status, conversation log, and code output in one place and decide
+    who takes the next step or review.
+  pain: 多个代理分散在各自终端或会话中，团队难以追踪谁在做什么、产出在哪里，交接与审阅容易遗漏；这是基于工作流结构的推断，公开材料未提供用户抱怨或案例。
+  pain_en: Agents scattered across separate terminals or sessions make it hard for a team to track who
+    is doing what and where outputs live, so handoffs and reviews are easily missed; this is a workflow-structure
+    inference, as no user complaints or cases are published.
+  current_alternative: 开发者通常在各自终端里运行编码代理，再用聊天工具或文档手工同步进度与产出，或逐个会话翻查记录。
+  current_alternative_en: Developers typically run coding agents in their own terminals and manually sync
+    progress and outputs through chat tools or documents, or scroll through each session individually.
+  usage_reason: 推断：Vespin 把代理对话与产出放进类似 Slack 的共享工作空间，团队不必逐个终端询问进度，可在同一处审阅并交接；是否真正减少负担取决于代理接入与产出展示的完整度。
+  usage_reason_en: 'Inference: Vespin places agent conversations and outputs in a Slack-style shared workspace,
+    so teams need not poll each terminal for progress and can review and hand off in one place; whether
+    this reduces burden depends on how completely agents connect and outputs are shown.'

@@ -131,3 +131,47 @@
   usage_reason_en: 'Inference: compared with screenshot uploads, real-time voice plus click-through annotation
     lets the assistant point directly at positions on screen, removing screenshotting, describing and
     back-and-forth confirmation, which suits debugging and support where users locate things while operating.'
+- id: req-full-divemakeup-2026-12-21
+  project_slug: divemakeup
+  level: full
+  reviewed_at: '2026-12-21T01:41:40Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决调试与远程协助中描述屏幕位置费劲、截图往返打断操作的问题，旧做法是截图粘贴或人工共享屏幕，结构上成立。
+    evidence_ids:
+    - ev-170f2df5ab947206
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星标与分叉数，缺少用户评价或客户案例说明谁在什么场景持续使用。
+    evidence_ids:
+    - ev-170f2df5ab947206
+  - gate: model
+    status: insufficient
+    reason: 开源项目，自带模型密钥，付费路径未披露；可能来自企业支持或托管服务，但这是判断而非事实。
+    evidence_ids:
+    - ev-170f2df5ab947206
+  - gate: truth
+    status: supported
+    reason: 默认只读、点击穿透标注与自带密钥降低了误操作和隐私顾虑，交付边界清晰，但实际标注准确度未核验。
+    evidence_ids:
+    - ev-170f2df5ab947206
+  next_validation: 收集仓库 issue 与讨论中用户对屏幕标注准确度和实际使用场景的反馈。
+  market: ''
+  job: 开发者在调试界面或演示流程时，以及技术支持人员在远程协助时，打开 divemakeup 用语音让助手读取当前屏幕，在画面上标注位置并解释内容，完成定位与说明。
+  job_en: Developers debugging an interface or demo flow, and support staff assisting remotely, open divemakeup
+    and use voice to have the assistant read the current screen, annotate positions and explain content,
+    completing localization and explanation.
+  pain: 口头描述界面位置和问题费劲，截图上传再等回复打断操作节奏；远程协助时靠口头描述指出操作位置容易出错。
+  pain_en: Describing interface positions and problems verbally is tedious, and uploading screenshots
+    then waiting for a reply interrupts the flow of work; in remote assistance, pointing out operation
+    positions verbally is error-prone.
+  current_alternative: 截图粘贴到聊天助手、录屏讲解，或人工远程共享屏幕逐一点击。
+  current_alternative_en: Pasting screenshots into a chat assistant, recording narrated walkthroughs,
+    or manually sharing the screen and clicking through step by step.
+  usage_reason: 推断：相较截图上传，实时语音加点击穿透标注让助手直接在画面上指出位置，省去截图、描述和来回确认的步骤，适合需要边操作边定位的调试与支持场景。
+  usage_reason_en: 'Inference: compared with screenshot uploads, real-time voice plus click-through annotation
+    lets the assistant point directly at positions on screen, removing screenshotting, describing and
+    back-and-forth confirmation, which suits debugging and support where users locate things while operating.'

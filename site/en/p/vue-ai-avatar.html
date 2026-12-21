@@ -82,21 +82,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-20</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-21</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Manual avatar and profile review, reliance on user reports, or purchasing a full face-recognition and liveness SDK.</dd></div>
+      <div><dt>What it replaces</dt><dd>Manual avatar and profile review, reliance on user reports, or purchasing a full face-recognition and liveness SDK to integrate in-house.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>The trend is that fake accounts use AI-generated faces to evade manual review, pushing identity checks beyond documents to avatars and liveness. The entry point is trust-and-safety teams at social, recruiting, and dating platforms, charged per review or API call rather than as a free checker page.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: reviewers submit an avatar to the embedded detection widget and get an AI-generation and liveness judgment, skipping manual comparison and model building, so trust-and-safety teams choose it for bulk new-account review.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: compared with manual comparison or building a model in-house, reviewers submit an avatar to the embedded detector and get an AI-generation and liveness judgment, skipping manual comparison and model building, so trust-and-safety teams choose it for bulk new-account review; this holds only if accuracy and false-positive handling are adequate.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>Platform reviewers submit a user avatar to a detection widget during registration review or abuse handling to judge whether it is an AI-generated face and verify liveness, deciding account authenticity.</p>
-      <p>The public description states that many fake accounts use AI-generated faces to impersonate real people; reviewers cannot easily tell by eye and must compare avatars with profiles one by one, which is slow and error-prone.</p>
+      <p>Reviewers at social, recruiting or dating platforms submit a user avatar to the embedded FaceOnLive detector during registration review or abuse handling to get an AI-generated-face and liveness judgment for deciding account authenticity.</p>
+      <p>Public material states many fake accounts use AI-generated faces; by workflow inference, reviewers cannot easily tell AI faces by eye and must compare avatars with liveness data one by one, which is slow and error-prone.</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -104,7 +104,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>Platform reviewers handling registrations or abuse reports submit a user avatar to the embedded FaceOnLive detection widget and receive an AI-generated-face and liveness judgment to help assess account authenticity; detection accuracy and the human review workflow remain unverified.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: reviewers submit an avatar to the embedded detection widget and get an AI-generation and liveness judgment, skipping manual comparison and model building, so trust-and-safety teams choose it for bulk new-account review.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with manual comparison or building a model in-house, reviewers submit an avatar to the embedded detector and get an AI-generation and liveness judgment, skipping manual comparison and model building, so trust-and-safety teams choose it for bulk new-account review; this holds only if accuracy and false-positive handling are adequate.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -121,6 +121,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://github.com/hoangnguyen1804/vue-ai-avatar" target="_blank" rel="noopener">vue-ai-avatar · 2026-12-15 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-20</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-21</p>
       </div>
     </div>
   </section>
@@ -226,7 +229,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Business">
-        752 in AI + Business →
+        760 in AI + Business →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +321,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4173 cases · 178 business reads</span>
+    <span>4219 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-21</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

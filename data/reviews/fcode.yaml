@@ -83,3 +83,50 @@
   usage_reason: 无法判断：缺少任何与 fcode 编码代理相关的用户反馈、案例或可复现交付结果，无法说明相较旧做法减少了哪一步负担。
   usage_reason_en: 'Cannot be determined: there is no user feedback, case or reproducible delivery result
     tied to the fcode coding agent, so no reduction of burden versus existing practice can be explained.'
+- id: req-full-fcode-2026-12-21
+  project_slug: fcode
+  level: full
+  reviewed_at: '2026-12-21T01:41:59Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者在本地运行编码代理、接入外部工具并协调多代理任务的需求；公开材料显示其提供 CLI、TUI、桌面端、MCP/ACP 与 /swarm，结构推理下可减少界面切换与手工拆分任务的负担，但交付质量未核验。
+    evidence_ids:
+    - ev-8e1e544e7e9b449f
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库显示 194 个星标，说明存在开发者关注，但缺少用户反馈、客户案例或持续使用证据，无法判断是否形成稳定采用；星标只属关注度，不能解释使用动机。
+    evidence_ids:
+    - ev-8e1e544e7e9b449f
+  - gate: model
+    status: insufficient
+    reason: 开源项目可能通过托管服务、企业支持或桌面端收费，但公开材料未披露定价、付费客户或收入路径；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-8e1e544e7e9b449f
+  - gate: truth
+    status: insufficient
+    reason: 材料只说明功能与仓库星标，未提供可复现实测、任务成功率、人工确认边界或安全限制，无法核验多代理协作与工具接入能否稳定交付。
+    evidence_ids:
+    - ev-8e1e544e7e9b449f
+  next_validation: 收集 fcode 公开仓库的 issue、discussion 与发布说明，核验 /swarm 多代理任务的实际交付结果、人工确认流程与安全边界。
+  market: ''
+  job: 开发者在本地终端或桌面环境中，把代码库修改、命令执行和多代理协作任务交给编码代理，并通过 MCP、ACP 接入外部工具或代理来完成开发工作。
+  job_en: Developers assign codebase edits, command execution and multi-agent tasks to a coding agent
+    in a local terminal or desktop environment, connecting external tools or agents via MCP and ACP to
+    complete development work.
+  pain: 公开材料只说明 fcode 提供 CLI、TUI、桌面端、MCP/ACP 与 /swarm，未直接记录用户抱怨；结构推理是：编码代理若分散在编辑器、终端和外部工具中，开发者需反复切换界面、手工传递上下文并自行拆分多代理任务，配置与协调负担较高。
+  pain_en: Public material only describes fcode's CLI, TUI, desktop app, MCP/ACP and /swarm without recording
+    user complaints; the structural inference is that when coding agents are scattered across editors,
+    terminals and external tools, developers must switch interfaces, pass context by hand and split multi-agent
+    tasks themselves, adding setup and coordination burden.
+  current_alternative: 开发者通常使用现有编码代理的命令行或编辑器插件，配合脚本、终端和手工复制上下文完成多步骤任务，多代理协作则靠人工拆分与调度。
+  current_alternative_en: Developers typically use existing coding-agent CLIs or editor plugins with scripts,
+    terminals and manual context copying for multi-step tasks, splitting and scheduling multi-agent work
+    by hand.
+  usage_reason: 推断：相较在编辑器插件、终端和脚本间来回切换，fcode 把命令行、终端界面、桌面端与 MCP/ACP 工具接入放在同一运行环境，并内置 /swarm 协作，减少界面切换和手工拆分代理任务的步骤；需要本地运行并协调多代理的开发者可能因此选择它。
+  usage_reason_en: 'Inference: compared with switching among editor plugins, terminals and scripts, fcode
+    places the CLI, terminal UI, desktop app and MCP/ACP tool connections in one runtime and includes
+    /swarm collaboration, cutting interface switching and manual task splitting; developers who need local
+    execution with multi-agent coordination may choose it for that reason.'

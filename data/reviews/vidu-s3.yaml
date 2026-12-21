@@ -40,3 +40,49 @@
   usage_reason_en: 'Inference: Vidu-S3 takes a photo and voice clip directly and outputs a lip-synced
     video, removing the need for on-camera talent and filming, and revisions only require swapping the
     voice and regenerating; adoption depends on output quality and license terms.'
+- id: req-full-vidu-s3-2026-12-21
+  project_slug: vidu-s3
+  level: full
+  reviewed_at: '2026-12-21T01:45:16Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决口播视频依赖真人出镜拍摄、改稿需重录的需求与痛点；照片加语音即可成片，旧流程与不采用代价清楚。此为工作流结构推理，公开材料未记录用户抱怨。
+    evidence_ids:
+    - ev-5cfb69d3c9aba0fb
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 45 个仓库星标，属关注度信号，不能证明持续采用；公开材料无客户案例、用户评价或重复使用证据，强场景仅由产品能力推断。
+    evidence_ids:
+    - ev-5cfb69d3c9aba0fb
+  - gate: model
+    status: insufficient
+    reason: 这是非官方社区分支，公开材料未说明定价、商用许可或付费路径；钱可能来自开发者自建集成或内容团队，但属判断而非已验证事实。
+    evidence_ids:
+    - ev-5cfb69d3c9aba0fb
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明输出质量、生成时长、口型同步准确度与商用授权边界，交付确定性尚不清楚；在线演示存在但未提供可核对的成片结果。
+    evidence_ids:
+    - ev-5cfb69d3c9aba0fb
+  next_validation: 收集该分支仓库的许可证文件与在线演示的可复现输出，确认商用授权范围与成片质量。
+  market: ''
+  job: 营销或内容团队在制作产品介绍或社媒口播视频时，手头只有一张人物照片和一段配音，需要把二者合成为口型同步的说话视频，避免安排真人出镜拍摄。
+  job_en: Marketing or content teams producing product-intro or social talking-head videos who have only
+    a portrait photo and a voiceover need to combine them into a lip-synced talking video without arranging
+    on-camera filming.
+  pain: 公开材料只说明产品输入照片与语音并输出口型同步视频，未直接记录用户抱怨；从工作流结构推断，旧做法需真人出镜、拍摄、剪辑，改稿要重录，成本与周期高。
+  pain_en: Public material only describes the photo-plus-voice input and lip-synced output, with no recorded
+    user complaints; by workflow inference, the old path requires on-camera talent, filming and editing,
+    and revisions mean re-recording, which is costly and slow.
+  current_alternative: 团队通常安排真人拍摄后剪辑，或使用其他数字人视频工具逐条生成；公开材料未提供该分支与这些替代方案的对比或用户反馈。
+  current_alternative_en: Teams typically arrange live filming and editing, or use other digital-human
+    video tools to generate clips one by one; public material offers no comparison with these alternatives
+    or user feedback.
+  usage_reason: 推断：相较真人拍摄，Vidu-S3 直接接收照片和语音并输出口型同步视频，省去出镜与拍摄环节，改稿只需替换语音重新生成；是否采用取决于成片质量与许可条款，公开材料未给出用户选择证据。
+  usage_reason_en: 'Inference: versus live filming, Vidu-S3 takes a photo and voice clip directly and
+    outputs a lip-synced video, removing on-camera and filming steps, and revisions only require swapping
+    the voice and regenerating; adoption depends on output quality and license terms, and public material
+    gives no evidence of user choice.'

@@ -377,3 +377,57 @@
     translated piece against the original behavior immediately, moving the burden of post-hoc diff hunting
     to each step and reducing missed edge cases; backend teams migrating legacy services who care about
     behavioral parity would choose it (inference).
+- id: req-full-go-anything-2026-12-21
+  project_slug: go-anything
+  level: full
+  reviewed_at: '2026-12-21T01:42:25Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决存量代码库迁往 Go 时行为一致性难保证的痛点：公开说明显示工具逐段读取原代码、翻译并在每步与原始行为对比校验，边界情况仍需人工审阅。这是工作流结构推理——重写失败代价高、旧做法靠人工重写加自建测试，产品把校验嵌入每一步，交付物可确定为经一致性检查的
+      Go 版本。
+    evidence_ids:
+    - ev-2c81e96a28bd617d
+    - ev-4ab179bb80635736
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库收藏数从 500 增至 523，说明开发者社区持续关注；但收藏与关注只反映注意力，缺少 issue、discussion 或用户反馈说明目标工程师是否在真实迁移中采用并持续使用，强场景尚未被公开行为证据确认。
+    evidence_ids:
+    - ev-2c81e96a28bd617d
+    - ev-4ab179bb80635736
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或单位经济；按产品形态推断可能由使用该工具的企业工程团队或开源赞助方付费，但这是判断而非已验证事实，缺少定价页或采购记录支撑。
+    evidence_ids:
+    - ev-2c81e96a28bd617d
+  - gate: truth
+    status: insufficient
+    reason: 产品承诺每步与原始行为对比校验，但公开材料未给出可复现的迁移案例或测试结果，无法确认跨 12 种源语言的翻译质量与人工审阅边界是否稳定交付；边界情况需人工审阅的说明也提示自动化程度有限。
+    evidence_ids:
+    - ev-2c81e96a28bd617d
+    - ev-5213890c201bba69
+  next_validation: 追踪 go-anything 仓库的 issue 与 discussion，以及官网是否补充客户案例或迁移实测报告，确认是否有真实团队在存量代码库迁移中采用并报告一致性校验结果。
+  market: ''
+  job: 后端或平台工程师在需要把现有 TypeScript、Python、Java 等代码库迁往 Go（例如为降低运行时开销、统一服务栈或替换已停止维护的语言运行时）时，逐段读取原代码，翻译为 Go
+    并在每一步与原始行为对比校验，最终交付经一致性检查的 Go 版本。
+  job_en: A backend or platform engineer migrating an existing TypeScript, Python, Java or similar codebase
+    to Go (e.g. to cut runtime overhead, unify the service stack, or replace a deprecated runtime) reads
+    the original code piece by piece, translates it to Go, and checks each step against the original behaviour
+    to deliver a consistency-checked Go version.
+  pain: 跨语言重写是高风险、高成本工作：手工逐文件翻译容易漏掉边界行为，而一次性整库翻译又难以定位回归；公开材料显示产品把“每步与原始行为对比校验”作为核心动作，说明其针对的痛点正是重写过程中行为一致性难以保证、边界情况需人工兜底。
+  pain_en: 'Cross-language rewrites are high-risk and costly: manual file-by-file translation misses edge-case
+    behaviour, while one-shot whole-repo translation makes regressions hard to localise. The public description
+    makes step-by-step comparison against the original its core action, indicating the pain is guaranteeing
+    behavioural parity during a rewrite, with edge cases still needing human review.'
+  current_alternative: 当前替代方式包括人工逐文件重写、用通用 LLM 对话式翻译代码片段、以及依赖既有自动翻译工具（如各类 transpiler 或代码转换脚本）；这些方式通常缺少与原实现逐步对照的校验环节，一致性验证需另行搭建测试。
+  current_alternative_en: Current alternatives are manual file-by-file rewriting, ad-hoc LLM chat-based
+    code translation, and existing transpilers or conversion scripts; these generally lack a step-by-step
+    check against the original implementation, so parity verification has to be built separately.
+  usage_reason: 推断：相较人工重写或通用 LLM 翻译，该工具把“读取原代码—翻译—与原始行为对比”串成逐段闭环，减少工程师自行搭建对照测试和逐行核对差异的负担，因此正在做存量代码库迁移、且对行为一致性要求高的后端或平台工程师会在迁移启动阶段选择它；公开材料尚未给出用户反馈佐证这一动机。
+  usage_reason_en: 'Inference: compared with manual rewriting or generic LLM translation, the tool chains
+    read-translate-compare-against-original into a per-piece loop, reducing the burden of building comparison
+    tests and diffing behaviour by hand; backend or platform engineers migrating a legacy codebase with
+    strict parity requirements would therefore pick it at the start of a migration. Public materials do
+    not yet include user feedback confirming this motivation.'

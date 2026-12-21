@@ -122,3 +122,52 @@
   usage_reason: 缺少功能、输入输出与替代对象，无法解释用户为何会选择它；星标与分叉只反映关注度，不能作为使用理由。
   usage_reason_en: Without features, inputs and outputs, or a replaced alternative, there is no basis
     to explain why users would choose it; stars and forks reflect attention only, not usage reasons.
+- id: req-full-rattle-2026-12-21
+  project_slug: rattle
+  level: full
+  reviewed_at: '2026-12-21T01:44:00Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决系统程序员在通用程序上获得从源码到可执行字节端到端正确性保证的需求，痛点是内存安全与功能正确性证明难以覆盖机器码、环境假设不透明；仓库目标陈述足以还原任务与交付闭环，属工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-47199c6693d5e1d9
+  - gate: consensus
+    status: insufficient
+    reason: 仓库目标陈述显示开发者关注点集中在正确性与验证，但材料无 issue、讨论或用户反馈，无法判断共识卡在感知、场景还是利益环节，星标与分叉只反映关注度。
+    evidence_ids:
+    - ev-47199c6693d5e1d9
+  - gate: model
+    status: insufficient
+    reason: 这是开源仓库，公开材料未披露定价、付费方或商业交付方式；按结构推断钱可能来自 to B 的安全关键行业或 to VC 的资助，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-47199c6693d5e1d9
+  - gate: truth
+    status: insufficient
+    reason: 仓库仅陈述验证目标，未提供可复现的编译与验证实测、文档或部署说明，无法核对端到端验证承诺能否确定性交付及人工边界。
+    evidence_ids:
+    - ev-47199c6693d5e1d9
+  next_validation: 追踪 anthropics/rattle 仓库的 README、文档与 issue/discussion，确认其输入语言、验证流程、可复现示例及对目标处理器字节的验证范围。
+  market: ''
+  job: 系统程序员在编写需要内存安全与功能正确性保证的通用程序时，用 Rattle 编写 Rust 风格、依赖类型的代码，并沿编译链一路验证到目标处理器上可执行文件的字节，以完成端到端正确性证明。
+  job_en: Systems programmers writing general-purpose programs that need memory safety and functional
+    correctness guarantees use Rattle, a Rust-like dependently-typed language, to verify their code end-to-end
+    down to the executable bytes running on the target processor.
+  pain: 公开材料称其目标是默认内存安全并扩展到大型系统的功能正确性证明，并明确声明对运行环境的假设；这指向依赖类型语言与底层系统编程之间长期存在的落差——安全保证通常止步于源码层，难以覆盖到实际执行的机器码，且环境假设常被隐去。此为基于仓库目标陈述的工作流结构推理，尚无用户抱怨或案例佐证。
+  pain_en: The repository states goals of memory safety by default scaling to functional correctness proofs
+    of large systems, and explicitly stating assumptions about the environment; this points to the long-standing
+    gap between dependently-typed languages and low-level systems programming, where guarantees stop at
+    source level and rarely reach the executed machine bytes, and environment assumptions are left implicit.
+    This is workflow-structural inference from the stated goals, not user
+  current_alternative: 公开材料未列出替代对象；按结构推理，旧做法是 Rust 等语言的内存安全加测试、形式化验证工具（如依赖类型证明助手）与人工审计的组合，验证结论通常不延伸到可执行字节。
+  current_alternative_en: The public material names no alternative; by structural inference the old practice
+    is memory safety in Rust plus testing, formal verification tools such as dependently-typed proof assistants,
+    and manual audit, with guarantees typically not extending to executable bytes.
+  usage_reason: 推断：相较在 Rust 中写代码再另行做形式化证明、且证明与机器码脱节的旧做法，Rattle 把依赖类型检查与端到端验证放进同一语言与编译链，减少在源码证明与可执行字节之间手工搭桥这一步，并显式列出环境假设；需要可核对正确性保证的系统程序员会在安全关键或底层代码场景选择它。
+  usage_reason_en: 'Inference: compared with writing Rust and separately building formal proofs that stay
+    disconnected from machine code, Rattle places dependent typing and end-to-end verification in one
+    language and compilation chain, removing the manual bridging step between source-level proofs and
+    executable bytes and making environment assumptions explicit; systems programmers needing checkable
+    correctness guarantees would choose it for safety-critical or low-level code.'

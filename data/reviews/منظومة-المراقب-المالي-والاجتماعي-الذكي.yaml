@@ -41,3 +41,43 @@
   usage_reason_en: 'Inference: if it aligned financial texts with social discussion and flagged contradictions,
     analysts could skip one manual cross-check; the page shows neither that action nor a checkable result,
     so the reason to choose it cannot be confirmed.'
+- id: req-full-منظومة-المراقب-المالي-والاجتماعي-الذكي-2026-12-21
+  project_slug: منظومة-المراقب-المالي-والاجتماعي-الذكي
+  level: full
+  reviewed_at: '2026-12-21T01:45:31Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 名称指向财务与社媒信号审计，但公开页面未说明AI接收什么材料、执行哪些步骤、输出何种报告，无法还原具体任务与痛点，价值结构不能成立。
+    evidence_ids:
+    - ev-02e294e540de2c2b
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 منظومة المراقب المالي والاجتماعي الذكي 的官网定价、客户案例、公开部署文档及 issue/discussion，补足价值闸门证据。
+  market: ''
+  job: 财务或舆情分析人员在核对公开财务文本与社交媒体讨论时，需要判断两类信号是否一致；公开材料未说明具体输入材料与交付物。
+  job_en: Financial or sentiment analysts checking public financial texts against social media discussion
+    need to judge whether the two signals align; public materials do not specify the inputs or deliverables.
+  pain: 两类材料分散在不同来源，人工对照耗时且容易漏掉矛盾；这是基于名称的结构推理，页面未提供用户痛点证据。
+  pain_en: The two material types sit in different sources, so manual comparison is time-consuming and
+    can miss contradictions; this is structural inference from the name, with no user pain evidence on
+    the page.
+  current_alternative: 分析人员通常分别阅读公告、财报与社媒内容后手工比对；页面未说明它替代了哪一步。
+  current_alternative_en: Analysts typically read announcements, filings, and social media separately
+    and compare them by hand; the page does not say which step it replaces.
+  usage_reason: 推断：若它能把财务文本与社媒讨论对齐并标出矛盾，分析人员可少做一轮手工交叉核对；但当前页面未展示该动作或可核对结果，无法确认选择理由。
+  usage_reason_en: 'Inference: if it aligned financial texts with social discussion and flagged contradictions,
+    analysts could skip one manual cross-check; the page shows neither that action nor a checkable result,
+    so the reason to choose it cannot be confirmed.'

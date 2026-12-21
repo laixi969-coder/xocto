@@ -262,3 +262,46 @@
   usage_reason_en: Public evidence cannot explain why users would choose it; all available evidence points
     to a same-named restaurant or the Ancient Greek literary concept, unrelated to the product's function,
     user task, or alternatives.
+- id: req-full-nostos-2026-12-21
+  project_slug: nostos
+  level: full
+  reviewed_at: '2026-12-21T01:43:26Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 候选摘要描述了持久场景记忆能力，但所引证据均为“Nostos”词源、餐厅与荷马史诗内容，未包含任何用户任务、痛点或替代行为，无法判断需求是否成立。
+    evidence_ids:
+    - ev-186054ad4953dfd8
+    - ev-c0ebb6231ca81322
+    - ev-8c489fde08db33ed
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 nostos 官方仓库或产品页的 README、issue、discussion 与可复现实测记录，核验持久 3D 场景记忆的实际一致性及用户使用反馈。
+  market: ''
+  job: 独立游戏开发者或互动内容创作者在制作可反复探索的虚拟场景原型时，需要让场景与角色在用户离开后仍保持一致，以完成可玩原型或演示内容。
+  job_en: Indie game developers or interactive content creators building explorable virtual scene prototypes
+    need scenes and actors to remain consistent after the user leaves, so they can finish a playable prototype
+    or demo.
+  pain: 公开证据中没有用户痛点、抱怨或工作流记录；候选摘要仅描述产品能力，不能证明创作者在反复进入场景时确实遇到重建或状态不延续的负担。
+  pain_en: The public evidence contains no user pain points, complaints, or workflow records; the candidate
+    summary only describes product capabilities and cannot establish that creators actually bear a rebuild
+    or state-persistence burden when revisiting scenes.
+  current_alternative: 公开证据未记录创作者当前如何绕过该问题；候选摘要提到的游戏引擎手工搭建或生成式素材拼接属于推断，缺少可引用的替代行为证据。
+  current_alternative_en: The public evidence does not record how creators currently work around this
+    problem; manual game-engine building or stitching generative assets mentioned in the candidate summary
+    is an inference without citable alternative-behavior evidence.
+  usage_reason: 公开证据未提供用户选择 nostos 的动机或采用记录；仅凭产品能力无法判断用户为何会放弃旧做法而选择它。
+  usage_reason_en: The public evidence provides no user motivation or adoption record for choosing nostos;
+    product capabilities alone cannot establish why users would abandon existing practices for it.

@@ -126,3 +126,44 @@
   usage_reason_en: The public materials do not explain why users would choose openboard over existing
     alternatives; the candidate summary's claim that a local task store plus MCP interface removes manual
     copying is a feature description, lacking user feedback or cases showing the burden is actually reduced.
+- id: req-full-openboard-2026-12-21
+  project_slug: openboard
+  level: full
+  reviewed_at: '2026-12-21T01:43:36Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开证据全部指向教学白板软件 OpenBoard，未出现任何项目管理、CLI 或 MCP 相关事实，无法还原用户任务、痛点与替代方式，需求结构无法成立。
+    evidence_ids:
+    - ev-dcb4a1769ca79de4
+    - ev-8cf6a1ad4c2d6ff6
+    - ev-4c461398ae24bb9c
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 检索 openboard 项目管理产品的官方仓库 README、MCP 文档与开放 issue，确认其真实功能、权限边界及用户使用反馈。
+  market: ''
+  job: 开发团队在本地管理项目任务时，希望让 AI 代理通过 MCP 读取和更新任务状态，以减少手工同步看板与代理上下文的工作。
+  job_en: When managing project tasks locally, development teams want AI agents to read and update task
+    status through MCP, reducing manual syncing between boards and agent context.
+  pain: 公开证据未提供任何用户痛点、抱怨或采用行为；候选摘要所称的“手工同步看板与代理上下文”没有可引用的公开材料支持。
+  pain_en: The public evidence provides no user pain points, complaints, or adoption behavior; the claimed
+    pain of manually syncing boards and agent context is not supported by any citable public material.
+  current_alternative: 公开证据未记录开发团队当前如何完成该任务，无法确认他们使用云端看板、复制粘贴还是自定义脚本。
+  current_alternative_en: The public evidence does not record how development teams currently perform
+    this task, so it is unknown whether they use cloud boards, copy-paste, or custom scripts.
+  usage_reason: 公开证据未说明用户为何会选择该产品；现有材料全部指向教学白板软件 OpenBoard，与候选摘要描述的项目管理及 MCP 能力不一致。
+  usage_reason_en: The public evidence does not explain why users would choose this product; all available
+    materials point to the teaching whiteboard software OpenBoard, which is inconsistent with the project
+    management and MCP capabilities described in the candidate summary.

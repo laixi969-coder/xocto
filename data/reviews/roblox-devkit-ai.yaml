@@ -142,3 +142,55 @@
     Claude Code read the Studio project and Blender workflow through a local MCP server and intercepts
     risky code with a Luau safety hook before changes land, cutting copy-paste and after-the-fact manual
     review, so Roblox indie developers in rapid iteration would try it.'
+- id: req-full-roblox-devkit-ai-2026-12-21
+  project_slug: roblox-devkit-ai
+  level: full
+  reviewed_at: '2026-12-21T01:44:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 Roblox 开发者在 Studio 中迭代时让 AI 代理读取项目、生成 Luau 脚本与 Blender 资产并安全写回的需求；痛点在于工具间手工搬运与 AI 代码安全风险。这是基于工具包结构（Studio
+      MCP、Blender 工作流、Luau 安全钩子）的工作流推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-86ea53fca6661809
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 52 缓慢升至 57，仅反映关注度，缺少 issue、讨论或使用案例说明开发者是否真正采用并持续使用。
+    evidence_ids:
+    - ev-86ea53fca6661809
+    - ev-80afaae32ce48d71
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未披露定价或付费路径；买方可能是使用 Claude Code 的 Roblox 开发者或工作室，这是判断而非已验证事实，也未见赞助或商业授权信息。
+    evidence_ids:
+    - ev-86ea53fca6661809
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明生成代码能否在 Studio 中稳定运行，也未提供安全钩子的拦截记录或交付结果，承诺的确定性交付尚未核验。
+    evidence_ids:
+    - ev-86ea53fca6661809
+  next_validation: 收集该仓库的 issue、discussion 或使用案例，核对生成代码在 Roblox Studio 中的实际运行结果与 Luau 安全钩子的拦截记录。
+  market: ''
+  job: Roblox 独立开发者或小团队在 Roblox Studio 中迭代游戏时，需要让 Claude Code 读取现有 Luau 脚本与场景结构，生成可运行的脚本改动和 Blender 资产，并把这些改动安全地写回项目。
+  job_en: Roblox indie developers or small teams iterating in Roblox Studio need Claude Code to read existing
+    Luau scripts and scene structure, generate runnable script changes and Blender assets, and safely
+    write those changes back into the project.
+  pain: 公开材料显示该工具包围绕 Studio MCP、Blender 工作流与 Luau 安全检查钩子构建，说明其针对的痛点是：AI 代理难以直接读取 Studio 项目、脚本与场景资产需在 Studio
+    与 Blender 间手工搬运，且 AI 生成的 Luau 代码可能带来安全风险。这是从产品结构推断的痛点，尚无用户抱怨或案例佐证。
+  pain_en: 'The public materials show the toolkit is built around Studio MCP, Blender workflows and a
+    Luau safety hook, implying the pain it targets: AI agents cannot easily read Studio projects, scripts
+    and scene assets must be moved manually between Studio and Blender, and AI-generated Luau code may
+    carry security risk. This pain is inferred from product structure, not from user complaints or cases.'
+  current_alternative: 开发者通常手工编写和调试 Luau 脚本、在 Studio 内搭建场景，并单独用 Blender 制作资产后手动导入；若使用通用 AI 助手，则需自行复制粘贴代码并人工审查安全性。
+  current_alternative_en: Developers typically hand-write and debug Luau scripts, build scenes inside
+    Studio, and separately create assets in Blender then import them manually; if using a generic AI assistant,
+    they copy-paste code and review safety by hand.
+  usage_reason: 推断：相较手工复制粘贴与人工审查，该工具包通过本地 MCP 服务器让 Claude Code 直接读取 Studio 项目并调用 Blender 工作流，再由 Luau 安全检查钩子在写入前拦截风险代码，减少了在工具间搬运代码和逐行排查的步骤，因此正在用
+    Claude Code 做 Roblox 快速迭代的开发者会在需要代理直接操作项目时选择它。
+  usage_reason_en: 'Inference: compared with manual copy-paste and hand review, the toolkit lets Claude
+    Code read the Studio project directly via a local MCP server and invoke Blender workflows, then intercepts
+    risky code with a Luau safety hook before writing, cutting the steps of moving code between tools
+    and line-by-line checking; developers already using Claude Code for rapid Roblox iteration would choose
+    it when they need an agent to operate on the project directly.'

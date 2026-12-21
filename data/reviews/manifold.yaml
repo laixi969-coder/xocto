@@ -124,3 +124,49 @@
     time and reveal behavior, security teams could reduce manual log analysis and repeated static-rule
     tuning; however, the candidate material gives no mechanism or results, so this rationale cannot be
     stated as fact.'
+- id: req-full-manifold-2026-12-21
+  project_slug: manifold
+  level: full
+  reviewed_at: '2026-12-21T01:42:53Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决安全团队在互联网 Web 服务上识别并干扰自动化攻击流量的需求，痛点具体且不处理的代价明确；但 Chicane 的拦截机制与交付结果尚未披露，价值判断属工作流结构推理。
+    evidence_ids:
+    - ev-581ddfe0a243859f
+    - ev-5ef066d4a7c9dd38
+  - gate: consensus
+    status: insufficient
+    reason: 仅有开源发布这一条一手信号，缺少安全团队部署案例、仓库 issue 讨论或用户反馈，无法判断是否形成采用共识；其余证据为词典与数学条目，与产品无关。
+    evidence_ids:
+    - ev-581ddfe0a243859f
+  - gate: model
+    status: insufficient
+    reason: 开源项目可能通过企业版、托管服务或支持合同收费，但候选材料未披露定价、买方或付费路径，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-581ddfe0a243859f
+  - gate: truth
+    status: insufficient
+    reason: 未提供拦截效果、误报率、部署文档或安全边界，无法核验其能否确定性交付防护结果，也无法确认对正常流量的影响。
+    evidence_ids:
+    - ev-581ddfe0a243859f
+  next_validation: 收集 Chicane 官方仓库的 README、部署文档与 issue/discussion，核验其识别与干扰自动化攻击流量的机制、部署方式及公开效果数据。
+  market: ''
+  job: 安全团队在把面向互联网的 Web 服务上线或扩容时，需要处理持续涌入的自动化探测、撞库与接口滥用流量，在放行正常用户的同时识别并干扰攻击者，以保护应用与账号。
+  job_en: Security teams bringing internet-facing web services online or scaling them must handle continuous
+    automated probing, credential stuffing, and API abuse traffic—identifying and disrupting attackers
+    while letting legitimate users through—to protect applications and accounts.
+  pain: 公开材料仅确认 Manifold 开源了 Chicane 以对抗 AI 驱动的攻击；自动化流量会持续探测、撞库或滥用接口，而静态规则与人工看日志难以及时区分正常与攻击流量，误放行会带来账号被盗与接口滥用。这是基于任务结构的工作流推理，尚无用户抱怨或案例佐证。
+  pain_en: Public material only confirms Manifold open-sourced Chicane to defend against AI-powered attacks;
+    automated traffic keeps probing, credential-stuffing, or abusing endpoints, and static rules plus
+    manual log review struggle to separate legitimate from attack traffic in time, with account takeover
+    and API abuse as the cost of misses. This is workflow-structure inference, not user-reported pain.
+  current_alternative: 常见旧做法是 WAF、限流、验证码与人工日志分析；候选材料未说明 Chicane 与这些手段的具体差异，也未给出部署方式。
+  current_alternative_en: Common existing practice is WAFs, rate limiting, CAPTCHAs, and manual log analysis;
+    the candidate material does not explain how Chicane differs from these or how it is deployed.
+  usage_reason: 推断：若 Chicane 以诱饵或干扰方式让自动化攻击者消耗时间并暴露行为，安全团队可少做逐条日志排查与反复调静态规则；但机制与效果未披露，选择理由不能作为事实陈述。
+  usage_reason_en: 'Inference: if Chicane uses decoys or disruption to make automated attackers waste
+    time and reveal behavior, security teams could do less line-by-line log triage and repeated static-rule
+    tuning; however, mechanism and results are undisclosed, so this rationale cannot be stated as fact.'

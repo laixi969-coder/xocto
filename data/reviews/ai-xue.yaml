@@ -367,3 +367,53 @@
     with editable Typst source, letting teachers adapt it into school-specific handouts and students self-study
     by volume, reducing the burden of organizing content and labs from zero; no user feedback yet confirms
     this choice.'
+- id: req-full-ai-xue-2026-12-21
+  project_slug: ai-xue
+  level: full
+  reviewed_at: '2026-12-21T01:40:44Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决高中 AI 通识课缺少与课标对齐、含可动手实验的结构化教材的需求，痛点是教师需自拼讲义、学生缺系统材料；公开材料显示已交付 178 页中文上下册与 71 页英文第二册及 Typst
+      源码，属工作流结构推理，痛点强度尚无用户证据。
+    evidence_ids:
+    - ev-b08ef76e64348b60
+    - ev-316d6380a1da8d18
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏从 937 增至 974，说明社区关注度上升，但收藏不等于高中师生持续使用；公开材料缺少教师备课采用、学生自学留存或课堂部署的反馈，无法确认目标用户共识。
+    evidence_ids:
+    - ev-b08ef76e64348b60
+    - ev-316d6380a1da8d18
+  - gate: model
+    status: insufficient
+    reason: 教材以 CC BY-NC-SA 4.0 免费发布、Typst 主题与脚本为 MIT，公开材料未见定价、学校采购或捐赠收入；钱可能来自 to B 学校采购或 to VC 资助，这是判断而非已验证事实，存在依赖资助续命的风险。
+    evidence_ids:
+    - ev-b08ef76e64348b60
+  - gate: truth
+    status: supported
+    reason: 公开仓库提供可下载的 PDF 与 Typst 源码，交付物确定存在且可复现；但材料未说明实验环境依赖、教师使用门槛与内容准确性审核流程，安全与人工边界仍缺公开证据。
+    evidence_ids:
+    - ev-b08ef76e64348b60
+    - ev-316d6380a1da8d18
+  next_validation: 追踪 AI-Xue 仓库的 issue、discussion 与 release 记录，查找高中教师或学生关于备课、课堂部署或自学使用的公开反馈与案例。
+  market: ''
+  job: 高中教师备 AI 通识课时，需要把 LLM 数学基础讲成可动手的实验课；高中生自学时，需要一套与课标对齐、能直接读和练的结构化教材。
+  job_en: High school teachers preparing an AI literacy class need to turn LLM math foundations into hands-on
+    labs; students self-studying need a structured, curriculum-aligned textbook they can read and practice
+    directly.
+  pain: 公开材料显示 AI 通识课缺少与课标对齐、含可动手实验的现成教材；教师需自行拼凑讲义与实验，学生面对零散资料难以形成系统理解。这是从产品定位与教材结构作出的工作流推理，尚无用户抱怨或采用数据佐证痛点强度。
+  pain_en: Public materials indicate a lack of ready, curriculum-aligned AI literacy textbooks with hands-on
+    labs; teachers must assemble handouts and labs themselves, and students face fragmented resources.
+    This is a workflow inference from the product's positioning and structure, not user-reported pain.
+  current_alternative: 公开材料未说明教师和学生当前具体使用什么替代；从任务结构推断，旧做法可能是自行搜集零散讲义、开源教程或通用 AI 科普材料，再手工补实验。
+  current_alternative_en: Public materials do not state what teachers and students currently use; inferred
+    from the task structure, the old approach is likely gathering scattered handouts, open tutorials,
+    or general AI explainers and manually adding labs.
+  usage_reason: 推断：相较自行拼凑讲义，产品以免费 CC BY-NC-SA 4.0 发布 178 页中文上下册与 71 页英文第二册（含 20 个边界练习），并提供 Typst 源码与交互实验，教师可直接改主题和脚本、省去从零编写教材与实验的步骤，学生可直接按册自学。
+  usage_reason_en: 'Inference: compared with assembling handouts, the product freely publishes 178 pages
+    of Chinese Vol. 1–2 and a 71-page English Vol. 2 with 20 bounds exercises under CC BY-NC-SA 4.0, plus
+    Typst source and interactive labs, letting teachers adapt themes and scripts instead of writing from
+    scratch and students self-study by volume.'

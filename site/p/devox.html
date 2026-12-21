@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-20</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-21</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>研究人员手工组合脚本、扫描器与笔记工具，自行串联步骤并整理报告；公开材料未展示 devox 与这些旧做法的对比。</dd></div>
+      <div><dt>替代了什么</dt><dd>研究人员手工组合脚本、扫描器与笔记工具，自行串联步骤并整理报告；仓库本身未说明其与这些旧做法的差异。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是安全研究开始把 AI 编排进漏洞发现与验证流程；切入可从安全服务商或企业红队的重复性侦察与报告整理环节进入，按研究项目或报告交付收费，但需先确认 harness 的实际交付物。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：若 devox 能把研究步骤交给 AI 编排并沉淀为记录，可减少人工串联脚本与整理证据的环节，安全服务商和红队会在重复性研究任务中选择它；实际输入、动作与交付物尚未核验。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集 devox 仓库 README 与 issue/discussion，确认其具体输入、执行动作与交付物。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：若 devox 能把研究步骤交给 AI 编排并沉淀为记录，可省去人工串联脚本与整理证据的环节，安全服务商与红队会在重复性研究任务中选择它；仓库未披露输入、动作与交付物，此因果尚未核验。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集 devox 仓库 README、issue 与 discussion，确认其具体输入、执行动作、交付物及人工复核边界。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>安全研究人员在漏洞挖掘或渗透测试项目中，面对目标资产与测试范围，需要把侦察、验证、复现等步骤串成可追溯的流程，并整理成可复核的研究记录。</p>
-      <p>公开材料只给出“AI security-research harness”的定位，未描述具体痛点；从工作流结构推断，安全研究步骤分散、重复，发现与证据靠人工串联，容易遗漏且难以复核。</p>
+      <p>安全研究人员在漏洞挖掘或渗透测试项目中，把侦察、验证、复现等步骤交给 AI 编排执行，并将过程与发现整理成可复核的研究记录。</p>
+      <p>公开材料只给出“AI security-research harness”这一句定位，未描述具体痛点；按工作流结构推断，安全研究步骤分散、需手工串联脚本与扫描器，发现与证据的对应关系靠人工整理，复核成本高且易遗漏。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决安全研究中步骤分散、证据整理依赖人工的问题，旧做法是手工串联脚本与笔记，痛点具体；此为工作流结构推理，仓库仅给出定位与星标。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：若 devox 能把研究步骤交给 AI 编排并沉淀为记录，可减少人工串联脚本与整理证据的环节，安全服务商和红队会在重复性研究任务中选择它；实际输入、动作与交付物尚未核验。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集 devox 仓库 README 与 issue/discussion，确认其具体输入、执行动作与交付物。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决安全研究中步骤分散、证据整理依赖人工的问题，旧做法是手工串联脚本与笔记，痛点具体；但仓库仅有一句定位，输入、动作与交付物未披露，此判断为工作流结构推理。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：若 devox 能把研究步骤交给 AI 编排并沉淀为记录，可省去人工串联脚本与整理证据的环节，安全服务商与红队会在重复性研究任务中选择它；仓库未披露输入、动作与交付物，此因果尚未核验。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集 devox 仓库 README、issue 与 discussion，确认其具体输入、执行动作、交付物及人工复核边界。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,14 +113,17 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决安全研究中步骤分散、证据整理依赖人工的问题，旧做法是手工串联脚本与笔记，痛点具体；此为工作流结构推理，仓库仅给出定位与星标。</p>
+          <p>它解决安全研究中步骤分散、证据整理依赖人工的问题，旧做法是手工串联脚本与笔记，痛点具体；但仓库仅有一句定位，输入、动作与交付物未披露，此判断为工作流结构推理。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仅有仓库星标从44增至54，缺少用户反馈、issue 讨论或客户案例，无法判断安全团队是否已形成采用共识。</p>
+          <p>仅有仓库星标从44增至69，属关注度而非采用证据；缺少 issue、讨论或客户案例，无法判断安全团队是否已形成使用共识。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/fatkz/devox" target="_blank" rel="noopener">devox · 2026-12-14 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -134,7 +137,7 @@
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>未说明 harness 的具体输入、动作与交付物，无法核对承诺能否确定性交付及人工复核边界。</p>
+          <p>仓库未说明 harness 的具体输入、执行动作与交付物，无法核对承诺能否确定性交付，也未见人工复核与安全边界说明。</p>
         </article>
       </div>
     </details>
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-20。未发现仅限该覆盖范围。 · 2026-12-20</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-21。未发现仅限该覆盖范围。 · 2026-12-21</p>
       </div>
     </div>
   </section>
@@ -226,7 +229,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1235 个 →
+        AI + 开发 共 1246 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +321,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4173 个案例 · 178 份生意判断</span>
+    <span>4219 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-21</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

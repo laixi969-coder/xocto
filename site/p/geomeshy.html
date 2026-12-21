@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-20</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-21</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未描述用户现有做法；按行业常规推断，替代方式是使用 Blender/Maya 等建模软件手工制作，或使用图像/3D 生成器产出后再人工清理与导出。</dd></div>
+      <div><dt>替代了什么</dt><dd>Blender 手工建模、外包美术、图像或 3D 生成器加人工修模；公开材料未说明这些替代的实际使用比例。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势：3D 资产制作正从软件操作转向代码生成，去 GPU 化降低小团队门槛。切入：面向独立游戏工作室和 Unity/Unreal 开发者，做</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较手工建模或生成器后处理，GeoMeshy 让 AI 代理直接写出网格代码，省去打开建模软件、重拓扑和导出适配这几步，并可在无 GPU 环境运行；因此缺少美术人力或需要快速产出可导入网格的小团队/独立开发者会在原型期选择它。此为结构推理，非用户反馈事实。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 GeoMeshy 仓库的 README、issue 与 discussion，收集用户报告的引擎导入结果、网格质量反馈及是否出现付费或商业使用记录。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较生成器出图再人工修模，产品直接产出可导入引擎的 mesh 代码，省去重拓扑与 UV 修复一步；需要快速铺量原型资产、且能接受程序化风格的开发者会因此选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 GeoMeshy 仓库的 issue、discussion 与 README 更新，查找用户报告的实际导出结果、引擎兼容性与使用场景反馈。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>独立游戏开发者或小型游戏团队的美术/程序在原型期或批量制作道具、场景件时，需要把网格模型直接导入游戏引擎使用，而不是先做高模再手工重拓扑、减面、导出。</p>
-      <p>公开材料只说明产品定位为“游戏就绪、无需 Blender/GPU/图像生成器”，未提供用户抱怨或案例；从工作流结构推断，痛点在于传统 3D 资产流程中建模软件操作、重拓扑与引擎适配是重复且耗时的环节，且依赖 GPU 或图像生成器会限制无显卡环境下的产出。</p>
+      <p>独立游戏开发者或小团队美术在原型期需要一批可直接导入引擎的低复杂度道具、场景件网格时，用 AI 代理编写代码生成 mesh，替代手工建模或外包。</p>
+      <p>公开材料只说明产品定位，未给出用户抱怨；结构推理上，手工建模与外包在原型期存在等待与成本，而图像/3D 生成器产出常需重拓扑、修 UV 才能进引擎，返工负担落在美术身上。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决游戏团队在原型期快速获得可导入引擎网格的需求，痛点在于手工建模、重拓扑与引擎适配耗时且依赖 GPU；公开说明给出“AI 代理写代码、无需 Blender/GPU”的交付路径，结构上成立，但属工作流推理，缺用户痛点与交付质量证据。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较手工建模或生成器后处理，GeoMeshy 让 AI 代理直接写出网格代码，省去打开建模软件、重拓扑和导出适配这几步，并可在无 GPU 环境运行；因此缺少美术人力或需要快速产出可导入网格的小团队/独立开发者会在原型期选择它。此为结构推理，非用户反馈事实。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 GeoMeshy 仓库的 README、issue 与 discussion，收集用户报告的引擎导入结果、网格质量反馈及是否出现付费或商业使用记录。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决原型期快速获得可导入引擎网格的需求，痛点在于手工建模与外包的等待成本、生成器产出需返工；这是基于产品定位的工作流结构推理，尚无用户抱怨或案例佐证。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较生成器出图再人工修模，产品直接产出可导入引擎的 mesh 代码，省去重拓扑与 UV 修复一步；需要快速铺量原型资产、且能接受程序化风格的开发者会因此选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 GeoMeshy 仓库的 issue、discussion 与 README 更新，查找用户报告的实际导出结果、引擎兼容性与使用场景反馈。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,31 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决游戏团队在原型期快速获得可导入引擎网格的需求，痛点在于手工建模、重拓扑与引擎适配耗时且依赖 GPU；公开说明给出“AI 代理写代码、无需 Blender/GPU”的交付路径，结构上成立，但属工作流推理，缺用户痛点与交付质量证据。</p>
+          <p>它解决原型期快速获得可导入引擎网格的需求，痛点在于手工建模与外包的等待成本、生成器产出需返工；这是基于产品定位的工作流结构推理，尚无用户抱怨或案例佐证。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库星标从 191 增至 214，说明开发者社区有关注，但星标只反映关注度，不能证明目标美术/开发者持续使用或形成共识；缺 issue、讨论或用户案例说明谁在何种场景采用。</p>
+          <p>仓库星标从 204 增至 225 说明开发者社区持续关注，但星标属关注度，不能证明目标美术或团队已将其纳入工作流，也缺少 issue 或讨论中的使用反馈。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/LucasLuchetta/GeoMeshy" target="_blank" rel="noopener">GeoMeshy · 2026-12-06 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料只有开源仓库，未见定价页、许可证商业条款或付费路径；钱可能来自游戏团队 to B 或开源赞助，这是判断而非已验证事实，缺买方与单位经济证据。</p>
+          <p>公开材料未见定价页、付费客户或采购记录，开源仓库本身不说明收入来源；可能由游戏团队或工具厂商付费，但这是判断而非已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>“游戏就绪”与引擎兼容性尚无公开可复现的交付证据，缺导出格式、面数/拓扑质量说明及人工审核边界；代码生成网格能否稳定满足引擎要求仍未知。</p>
+          <p>产品宣称产出游戏就绪网格，但公开材料未提供可复现的导出结果、引擎兼容性测试或人工修正边界，交付确定性尚无法核对。</p>
         </article>
       </div>
     </details>
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-20。未发现仅限该覆盖范围。 · 2026-12-20</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-21。未发现仅限该覆盖范围。 · 2026-12-21</p>
       </div>
     </div>
   </section>
@@ -226,7 +229,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1235 个 →
+        AI + 开发 共 1246 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +321,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4173 个案例 · 178 份生意判断</span>
+    <span>4219 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-21</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

@@ -130,3 +130,48 @@
     search and deepfake detection into a single API call, cutting the step of checking each platform,
     which makes it more likely to be chosen by creators or brands who need to locate and report fake accounts
     quickly; no user feedback confirms this motive yet.'
+- id: req-full-creator-search-api-js-2026-12-21
+  project_slug: creator-search-api-js
+  level: full
+  reviewed_at: '2026-12-21T01:41:28Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决照片被盗用后难以定位假账号的问题，旧做法是逐平台手动搜索，结构上成立；但公开材料只有产品定位，痛点强度属工作流推理。
+    evidence_ids:
+    - ev-9b6dba718dcf54e0
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 48 增至 70，属关注度信号，不能证明创作者持续使用；无用户评价或采用案例。
+    evidence_ids:
+    - ev-9b6dba718dcf54e0
+    - ev-a5fc1753efc7dc34
+  - gate: model
+    status: insufficient
+    reason: 未披露定价，可能按检索次数向创作者或品牌方收费，属判断而非已验证事实。
+    evidence_ids:
+    - ev-9b6dba718dcf54e0
+  - gate: truth
+    status: insufficient
+    reason: 检索覆盖范围、误报率与举报是否被平台受理均无公开材料支持。
+    evidence_ids:
+    - ev-9b6dba718dcf54e0
+  next_validation: 收集该仓库 README 与 issue 讨论，确认检索覆盖平台、调用成本与举报流程。
+  market: ''
+  job: 创作者或品牌方在发现自己的照片被假账号盗用后，用该 Node.js 客户端调用人脸搜索与深度伪造检测组件，定位照片在哪些平台出现，以便向平台举报假账号。
+  job_en: Creators or brands whose photos are stolen by fake accounts use this Node.js client to call
+    face-search and deepfake-detection widgets, locate where the photos appear, and report the fake accounts.
+  pain: 假账号盗用照片冒充本人，逐平台人工搜索耗时且难以覆盖；公开材料只给出产品定位，未提供用户抱怨或案例，痛点强度属结构推理。
+  pain_en: Fake accounts steal photos to impersonate the person; manual searching platform by platform
+    is slow and hard to cover. Public material only states the product positioning, with no user complaints
+    or cases, so pain intensity is a structural inference.
+  current_alternative: 在各平台手动搜索、使用平台举报入口，或雇人排查。
+  current_alternative_en: Manual searching on each platform, using platform report forms, or hiring someone
+    to investigate.
+  usage_reason: 推断：相较逐平台手动搜索，它把照片检索与深度伪造检测封装成一次 API 调用，减少逐个平台查找的步骤，适合需要快速定位并举报假账号的创作者或品牌方；材料未说明检索覆盖范围，也无用户反馈。
+  usage_reason_en: 'Inference: compared with manual platform-by-platform searching, it wraps photo search
+    and deepfake detection into one API call, cutting the step of checking each platform, which suits
+    creators or brands who need to locate and report fake accounts quickly; the material does not state
+    search coverage and provides no user feedback.'

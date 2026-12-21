@@ -380,3 +380,55 @@
     and scheduling in one interface, cutting the steps of switching tools and manually recording order
     state, so an owner juggling service and payment alone would choose it when inquiry volume is high;
     this is structural reasoning from product capability, not confirmed by user feedback.'
+- id: req-full-zapflow-2026-12-21
+  project_slug: zapflow
+  level: full
+  reviewed_at: '2026-12-21T01:45:27Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决巴西小商户在 WhatsApp 里同时接待、跟单、收 Pix 与排期的需求；公开说明显示重复咨询、订单状态与收款分散在同一聊天窗口，结构推理下漏跟单与对账出错直接损失成交，且产品以
+      AI 分流、Kanban、Pix 与日程在同一界面完成交付，痛点刚性与交付闭环可确定。
+    evidence_ids:
+    - ev-03a5baf127ff5492
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从 548 缓慢升至 560，说明开发者社区持续关注，但收藏与复刻只反映关注度，不能证明目标小商户已持续使用；公开材料缺少部署案例、issue 讨论或用户评价来确认强场景与留存。
+    evidence_ids:
+    - ev-03a5baf127ff5492
+    - ev-c100cf3b295bd2b2
+  - gate: model
+    status: insufficient
+    reason: 项目标注免费开源，未披露定价、付费主体或单位经济；按判断，钱可能来自自托管商户的付费支持或托管服务，但这是推断而非已验证事实，公开材料没有采购或付费记录。
+    evidence_ids:
+    - ev-03a5baf127ff5492
+  - gate: truth
+    status: insufficient
+    reason: 产品承诺 AI 代理接住重复咨询并分流、Pix 收款与日程合并，但公开材料只有一句定位，缺少部署文档、可复现实测与人工接管边界说明，无法确认交付能否稳定发生。
+    evidence_ids:
+    - ev-03a5baf127ff5492
+  next_validation: 追踪 Zapflow 仓库的 README 部署文档与 issue/discussion，确认是否有巴西小商户实际自托管部署、替代了哪套旧流程，以及 AI 代理的人工接管边界。
+  market: ''
+  job: 巴西小商户或家庭作坊的店主在 WhatsApp 上接待询价客户时，需要把重复咨询分流、把有意向的订单推进到成交、发出 Pix 收款并安排交付日程，同时不把客户数据交给第三方 SaaS。
+  job_en: A Brazilian small merchant or home-based seller receiving inquiries on WhatsApp needs to triage
+    repetitive questions, move interested orders toward closing, send Pix payment requests and schedule
+    delivery, without handing customer data to a third-party SaaS.
+  pain: 公开材料只给出产品定位（WhatsApp 变 CRM、AI 代理接住重复咨询、Kanban 推进、Pix 与日程合并），未提供用户抱怨或案例；按工作流结构推理，小商户在单一聊天窗口里同时处理咨询、跟单与收款，重复问答占用店主时间，订单状态与收款记录散落在聊天记录中，漏跟单或对账出错会直接损失成交。
+  pain_en: Public material only states the product positioning (WhatsApp as CRM, AI agents absorbing repetitive
+    inquiries, Kanban progression, Pix and scheduling combined) with no user complaints or cases; by workflow
+    reasoning, a small merchant handling inquiries, follow-up and payment in one chat window loses owner
+    time to repetitive questions and lets order status and payment records scatter across chat history,
+    where a missed follow-up or reconciliation error costs a sale.
+  current_alternative: 公开材料未描述用户现有做法；结构上可推断的替代是纯 WhatsApp 聊天记录加手工记账、纸质或表格记录订单，或使用通用 CRM 与独立收款工具但需在多个界面间切换。
+  current_alternative_en: Public material does not describe current practice; the structurally inferable
+    alternatives are plain WhatsApp chat history plus manual bookkeeping, paper or spreadsheet order tracking,
+    or generic CRM and separate payment tools requiring switching between interfaces.
+  usage_reason: 推断：相较在聊天记录里手工翻找和另开表格记账，Zapflow 让 AI 代理先接住重复咨询并分流，把同一会话推进到 Kanban 阶段、在同一界面发出 Pix 并排期，减少店主逐条回复与跨工具搬运订单状态的步骤；数据留在自有电脑或
+    VPS 这一点，会让在意客户数据外流的巴西小商户在自建部署可行时选择它。
+  usage_reason_en: 'Inference: compared with manually scrolling chat history and keeping a separate spreadsheet,
+    Zapflow lets AI agents absorb and route repetitive inquiries, advance the same conversation through
+    Kanban stages, and issue Pix and schedule in one interface, cutting the steps of replying one by one
+    and moving order state across tools; keeping data on the owner''s own PC or VPS is what would make
+    a Brazilian small merchant who cares about customer data choose it when self-hosting is '

@@ -371,3 +371,55 @@
     sync, removing the re-login and session-rebuild step, so users who shuttle between several Muse AI
     accounts would pick it during parallel work; this motive is not yet directly confirmed by user feedback
     or cases.'
+- id: req-full-muse-desk-2026-12-21
+  project_slug: muse-desk
+  level: full
+  reviewed_at: '2026-12-21T01:43:14Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多 Muse AI 账号并行操作时反复登录、切换浏览器配置文件的摩擦；公开仓库定位为多账号桌面管理器，结构上可还原输入（登录态与会话）、动作（一键切换与同步）、交付（统一可用工作区）及不解决的后果（上下文丢失、操作中断）。此为工作流结构推理，尚无用户抱怨或案例佐证痛点强度。
+    evidence_ids:
+    - ev-deaf80a1655f4b82
+    - ev-6b6e775ee4299c0d
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从 115 升至 131，说明英文开发者社区持续关注，但收藏与关注只反映关注度，不能证明目标用户已将其留在工作流或形成强场景共识；缺少 issue、discussion
+      或用户反馈说明谁在何种场景使用。
+    evidence_ids:
+    - ev-deaf80a1655f4b82
+    - ev-6b6e775ee4299c0d
+  - gate: model
+    status: insufficient
+    reason: 公开材料无定价页、无付费或采购记录，买方可能是个人重度用户或小团队运营者，属推断而非已验证事实；开源仓库本身不构成收入路径，需观察是否出现付费分发或赞助。
+    evidence_ids:
+    - ev-deaf80a1655f4b82
+  - gate: truth
+    status: insufficient
+    reason: 仓库仅给出定位描述，未见部署文档、可复现安装说明或安全边界说明（多账号登录态存储涉及凭据安全），交付能否稳定发生尚缺公开证据。
+    evidence_ids:
+    - ev-deaf80a1655f4b82
+    - ev-6b6e775ee4299c0d
+  next_validation: 追踪 muse-desk 仓库的 README、issue 与 discussion，确认实际部署方式、多账号登录态存储的安全说明，以及用户反馈中替代了哪种旧流程。
+  market: ''
+  job: 同时运营多个 Muse AI 账号的用户（如内容运营、AI 工具重度使用者）在需要并行处理不同账号的会话与登录状态时，打开 MuseDesk 桌面端，把各账号的登录态与会话集中到一个界面，完成一键切换与状态同步，最终得到即时可用的多账号工作区。
+  job_en: Users running several Muse AI accounts (content operators, heavy AI-tool users) open the MuseDesk
+    desktop app when they need to work across accounts in parallel, consolidating each account's login
+    state and sessions into one interface to switch and sync instantly, ending with an immediately usable
+    multi-account workspace.
+  pain: 公开材料仅给出产品定位（多账号桌面管理器），未提供用户抱怨原文；从工作流结构推断，痛点是多账号需反复重新登录、在多个浏览器配置文件间切换，导致上下文丢失与操作中断。
+  pain_en: Public materials only give the product positioning (multi-account desktop manager) with no
+    user complaints quoted; inferred from workflow structure, the pain is repeated re-login and switching
+    between browser profiles, causing lost context and interrupted work.
+  current_alternative: 公开材料未直接描述旧做法；结构上可推断的替代方式是多个浏览器配置文件、无痕窗口或手动登出再登录来轮换账号。
+  current_alternative_en: Public materials do not describe the prior approach directly; the structurally
+    inferred alternative is multiple browser profiles, incognito windows, or manual logout/login to rotate
+    accounts.
+  usage_reason: 推断：相较手动切换浏览器配置文件或反复登录，MuseDesk 把各账号登录态与会话保存在同一桌面界面并支持一键切换，省去重新登录和重建会话这一步，因此需要频繁在多个 Muse
+    AI 账号间轮换的用户会在并行处理多账号任务时选择它。
+  usage_reason_en: 'Inference: versus manually switching browser profiles or re-logging in, MuseDesk keeps
+    each account''s login state and sessions in one desktop interface with one-click switching, removing
+    the re-login and session-rebuild step, so users who rotate frequently across Muse AI accounts would
+    choose it when handling multi-account tasks in parallel.'

@@ -41,3 +41,47 @@
   usage_reason_en: 'Inference: by installing via npm or loading the Web Component from a CDN and using
     the configuration tool to generate copy-paste HTML, developers can skip researching self-hosting and
     hand-writing embed code, making it suitable for those who need to display datasets on a page quickly.'
+- id: req-full-the-datasette-lite-web-component-datasette-advent-day-20-2026-12-21
+  project_slug: the-datasette-lite-web-component-datasette-advent-day-20
+  level: full
+  reviewed_at: '2026-12-21T01:45:00Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者在自有页面展示数据集时自托管流程繁琐的问题，配置工具和可复用组件直接减少部署与嵌入步骤。
+    evidence_ids:
+    - ev-6a3b9fa8453617f9
+  - gate: consensus
+    status: insufficient
+    reason: 材料只说明发布 npm 包和组件，没有下载、采用或社区使用数据，需求共识尚未量化。
+    evidence_ids:
+    - ev-6a3b9fa8453617f9
+  - gate: model
+    status: insufficient
+    reason: 开源组件未披露付费路径或商业服务，买方和收入模式不明确。
+    evidence_ids:
+    - ev-6a3b9fa8453617f9
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明 AI 功能、数据安全边界或人工确认环节，交付确定性仅覆盖组件嵌入本身。
+    evidence_ids:
+    - ev-6a3b9fa8453617f9
+  next_validation: 查看 datasette-lite npm 包的下载量、仓库 issue 或讨论，确认开发者实际采用情况以及是否出现 AI 相关集成需求。
+  market: ''
+  job: 开发者在自有网站或内部工具中需要向访问者展示自有数据集时，配置并嵌入一个浏览器端数据浏览组件，让访问者直接查看和查询数据。
+  job_en: Developers configuring and embedding a browser-based data browser when they need to display
+    their own datasets in a website or internal tool, so visitors can view and query the data directly.
+  pain: 此前在自有站点自托管 Datasette Lite 的流程缺少文档且繁琐，开发者需要自行研究配置和嵌入代码，才能让数据集在页面中可浏览。
+  pain_en: Previously, self-hosting Datasette Lite on one's own site was undocumented and convoluted,
+    forcing developers to research configuration and embed code themselves before datasets could be browsed
+    on a page.
+  current_alternative: 旧做法是自行研究并部署 Datasette Lite，或使用其他需要后端服务的数据浏览工具；候选材料称此前自托管流程缺少文档且复杂。
+  current_alternative_en: The old approach was to research and deploy Datasette Lite manually, or use
+    other data-browsing tools that require backend services; the candidate says self-hosting was previously
+    undocumented and convoluted.
+  usage_reason: 推断：开发者通过 npm 安装或 CDN 加载 Web Component，并用配置工具生成可粘贴 HTML，可省去自行研究自托管流程和手写嵌入代码的步骤，因此适合需要快速在页面展示数据集的开发者。
+  usage_reason_en: 'Inference: by installing via npm or loading the Web Component from a CDN and using
+    the configuration tool to generate copy-paste HTML, developers can skip researching self-hosting and
+    hand-writing embed code, making it suitable for those who need to display datasets on a page quickly.'

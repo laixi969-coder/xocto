@@ -127,3 +127,47 @@
   usage_reason_en: 'Inference: compared with serial manual checks, the system embeds self-tests and security
     rules into agent roles and replaces agents failing three times, cutting manual review and rework;
     small teams needing auditable delivery would choose it at project delivery.'
+- id: req-full-autonomous-software-agency-2026-12-21
+  project_slug: autonomous-software-agency
+  level: full
+  reviewed_at: '2026-12-21T01:40:58Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决小团队开发、测试与安全检查串行易漏检、代理出错无人问责的痛点，交付物是可运行项目版本，结构上成立。
+    evidence_ids:
+    - ev-7af3a48a7f7d5d42
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星标从 43 增至 55，属关注度信号，缺少用户评价或客户案例证明持续采用。
+    evidence_ids:
+    - ev-739359b3659eeebc
+    - ev-a1e0a00a3b157607
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径，买方与收费方式不明，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-7af3a48a7f7d5d42
+  - gate: truth
+    status: insufficient
+    reason: “每日交付安全项目”与自测技能数量均为自述，缺少可复现实测或部署文档验证交付确定性。
+    evidence_ids:
+    - ev-7af3a48a7f7d5d42
+  next_validation: 收集该仓库的 issue、讨论或可复现实测记录，核验代理产出是否稳定通过其宣称的安全与测试检查。
+  market: ''
+  job: 小型软件团队或外包团队在接到需求后，把需求文档、代码库与安全规则交给代理编排系统，由代理分工完成开发、自测与安全检查，交付可运行的项目版本。
+  job_en: Small software or outsourcing teams hand requirements, codebases and security rules to an agent-orchestration
+    system that splits development, self-testing and security checks to deliver a runnable project version.
+  pain: 小团队人手有限，开发、测试与安全检查常由同一批人串行完成，容易漏检；代理连续出错时缺少替换与问责机制，返工成本高。
+  pain_en: Small teams are short-staffed, so development, testing and security checks run serially through
+    the same people and get missed; when agents fail repeatedly there is no replacement or accountability
+    mechanism, raising rework cost.
+  current_alternative: 人工排期开发，或使用通用编码助手逐段生成代码后由人手工测试与审查。
+  current_alternative_en: Manual sprint planning and development, or general coding assistants generating
+    code piece by piece with humans testing and reviewing by hand.
+  usage_reason: 推断：相较人工串行检查，该系统把自测与安全规则内置到代理分工中，并对连续三次未达标的代理执行替换，减少人工逐项复核与返工；需要可审计交付的小团队会在项目交付节点选择它。
+  usage_reason_en: 'Inference: compared with serial manual checks, the system embeds self-tests and security
+    rules into agent roles and replaces agents failing three times, cutting manual review and rework;
+    small teams needing auditable delivery would choose it at project delivery.'

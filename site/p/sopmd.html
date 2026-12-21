@@ -83,30 +83,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-20</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-21</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未直接描述多 Agent 编排的现有做法；可观察的旧替代是把流程写进调度代码或框架配置，以及用通用 SOP 文档人工约束流程（ev-81b5cb4d690c039d 说明企业用 SOP 管理日常流程）。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料显示，当前替代方式是人工编写并遵循标准化流程文档（SOP 体系，ev-699d0477efb5f315），或由开发者直接在调度代码中硬编码步骤顺序与路由逻辑；材料未说明多 Agent 场景下具体采用哪种编排框架。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势：多 Agent 编排正从框架内部硬编码走向可审阅的文本契约，调试与交接成本在下降。切入：面向频繁调整 Agent 流程的中小团队做&#39;工作流即文档&#39;的托管执行层，按任务条数计费而非卖框架许可。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较把路由与超时写死在调度代码里，SOP.md 把规则外置为纯文本契约，改流程只改文档、不改调度代码，减少了改代码与重新部署这一步；需要频繁调整多 Agent 流程的开发者会在流程迭代时选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 SOP.md 项目仓库的 issue、discussion 与 README 部署示例，确认是否有开发者在真实多 Agent 流程中采用并替代了原有调度代码。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较在调度代码里硬编码步骤顺序与路由，SOP.md 把路由条件、超时衰减和交接触发点集中到一份纯文本契约中，流程变更时只需改文档而无需改调度代码，减少改流程时的代码改动与回归风险；因此需要频繁调整多 Agent 流程的开发者会在流程迭代期选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 SOP.md 的公开仓库 issue、discussion 与部署文档，确认是否有团队在真实多 Agent 流程中采用并替代了原有调度代码。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>AI 工程师或平台架构师在编排 3 个以上 AI Agent 协作处理多步任务时，用一份纯文本 SOP.md 声明每一步的路由条件、超时衰减规则与交接触发点，让各 Agent 按约定顺序交接并完成整条流程。</p>
-      <p>公开材料只证明 SOP 作为标准化流程文档被组织用于保证一致性与效率（ev-83e1e86bcd706494、ev-d6ebc2b434c20e63），并未记录多 Agent 编排的具体痛点；从产品说明推断，痛点在于流程规则散落在调度代码里，改一步路由或超时就要改代码并重新部署，且 Agent 间交接缺少显式触发条件。</p>
+      <p>AI 工程师或平台架构师在编排 3 个以上 AI Agent 协作完成多步任务时，需要把每一步的路由条件、超时衰减规则和交接触发点写成一份可读的纯文本契约，让各 Agent 按约定顺序执行，并在流程变更时只改文档而不改调度代码。</p>
+      <p>公开材料只说明 SOP 类文档能降低出错率、沉淀经验、避免结果像“盲盒”（ev-754d84d85a222b90），并未直接记录多 Agent 编排中路由条件与超时规则散落在调度代码里、改流程要改代码的具体抱怨；因此痛点强度属于工作流结构推理，而非用户口述事实。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决多 Agent 协作时流程规则与调度代码耦合、改流程需改代码的需求；公开材料证明 SOP 被组织用于保证流程一致性（ev-83e1e86bcd706494、ev-d6ebc2b434c20e63），但多 Agent 场景的痛点与不采用代价属工作流结构推理，尚无用户反馈佐证。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较把路由与超时写死在调度代码里，SOP.md 把规则外置为纯文本契约，改流程只改文档、不改调度代码，减少了改代码与重新部署这一步；需要频繁调整多 Agent 流程的开发者会在流程迭代时选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 SOP.md 项目仓库的 issue、discussion 与 README 部署示例，确认是否有开发者在真实多 Agent 流程中采用并替代了原有调度代码。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决多 Agent 协作时流程规则散落、改流程需改调度代码的需求，痛点来自流程标准化可降低出错率与结果不确定性的公开材料（ev-754d84d85a222b90、ev-699d0477efb5f315）；交付为纯文本契约加按约定执行，属工作流结构推理，尚无用户抱怨或采用证据。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较在调度代码里硬编码步骤顺序与路由，SOP.md 把路由条件、超时衰减和交接触发点集中到一份纯文本契约中，流程变更时只需改文档而无需改调度代码，减少改流程时的代码改动与回归风险；因此需要频繁调整多 Agent 流程的开发者会在流程迭代期选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 SOP.md 的公开仓库 issue、discussion 与部署文档，确认是否有团队在真实多 Agent 流程中采用并替代了原有调度代码。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -114,28 +114,28 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决多 Agent 协作时流程规则与调度代码耦合、改流程需改代码的需求；公开材料证明 SOP 被组织用于保证流程一致性（ev-83e1e86bcd706494、ev-d6ebc2b434c20e63），但多 Agent 场景的痛点与不采用代价属工作流结构推理，尚无用户反馈佐证。</p>
+          <p>它解决多 Agent 协作时流程规则散落、改流程需改调度代码的需求，痛点来自流程标准化可降低出错率与结果不确定性的公开材料（ev-754d84d85a222b90、ev-699d0477efb5f315）；交付为纯文本契约加按约定执行，属工作流结构推理，尚无用户抱怨或采用证据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料只有通用 SOP 概念与市场覆盖检索（ev-91f8638e96741475），未见针对 SOP.md 的开发者讨论、采用或持续使用证据，无法判断目标用户是否形成共识。</p>
+          <p>公开材料只有 SOP 概念类文章与市场覆盖检索（ev-4f2475c9cc178402、ev-b31a9b68b06bd7c3），未见目标开发者对 SOP.md 的讨论、收藏、部署或持续使用记录，无法判断共识卡在感知、场景还是利益环节。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料未出现定价、付费主体或采购记录，钱可能来自使用该契约的开发者团队或企业平台方，但这只是判断而非已验证事实；通用 SOP 文档被企业用于流程管理（ev-81b5cb4d690c039d）仅提示买方存在，未指向本产品。</p>
+          <p>公开材料未出现定价、付费主体或采购记录，钱可能来自使用该契约的开发者团队（to B）或开源赞助（to VC），这是判断而非已验证事实；缺少付费路径不取消真需求判定。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>未见可复现的公开部署文档、issue 或实测记录，无法核对 Agent 是否按 SOP.md 的路由与超时衰减规则确定性执行，也无法确认人工介入与安全边界如何界定。</p>
+          <p>公开材料未提供 SOP.md 的部署文档、可复现实测或 issue，无法核对超时衰减与交接触发点能否确定性执行，也未说明人工介入与安全边界。</p>
         </article>
       </div>
     </details>
@@ -158,7 +158,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-20。未发现仅限该覆盖范围。 · 2026-12-20</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-21。未发现仅限该覆盖范围。 · 2026-12-21</p>
       </div>
     </div>
   </section>
@@ -184,6 +184,21 @@
       </div>
     </div>
     <ul class="rows desk-list">
+      <li><a href="https://zhuanlan.zhihu.com/p/8011951781" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">一文搞懂什么是SOP? - 知乎 - 知乎专栏</span>
+        <span class="row-desc">用户痛点 · 通俗点说，SOP就是一本“傻瓜手册”，让你只要按步骤操作，就能把工作做好，不需要多想，更不需要重头摸索。 有了SOP，重复的工作可以流程化，复杂的问题可以简单化，结果可以标准化。 没有SOP？ 那每次的工作就像“ 盲盒 ”，谁也不知道会开出什么样的结果。 今天，咱们就来了解SOP以及如何把它用到极致，让你的工作井井有条，效率飞升。 一、为什么要有SOP？ 1. 降低出错率. SOP的最大意义就是：它能让你少出错，甚至不出错。 特别是当工作内容复杂、细节繁多的时候，SOP就像一根“安全绳”，拉着你走对每一步。 2. 提高效率. 每次重新摸索流程，不仅浪费时间，还可能弄错。 SOP让你直接按部就班操作，无需多想，工作自然高效。 3. 知识沉淀. 经验丰富的老员工走了，怎么办？</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://baike.baidu.com/item/SOP%E4%BD%93%E7%B3%BB/69300619" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">SOP体系_百度百科</span>
+        <span class="row-desc">用户痛点 · 它指一套系统化、结构化的标准化流程体系，用于规范完成特定任务或流程所需遵循的精确步骤、方法和技术要求。 SOP体系具有程序性、作业性、标准性和体系性等特征，其核心要素通常包括物料、工装夹具、设备、操作步骤、人员配置与安全因素等。</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://zhuanlan.zhihu.com/p/1942962868950655831" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">技术人常说的 SOP，到底是什么？ - 知乎</span>
+        <span class="row-desc">用户痛点 · 一、技术人常说的 SOP，到底是什么？ 1. SOP 不是 “作业指导书” 刚入职的小美曾拿着《车床操作手册》问我：“这算不算 SOP？ ” 我说不算。 SOP（Standard Operating Procedure）是 “标准作业流程”，核心是 “…</span>
+        <span class="row-tail"></span>
+      </div></a></li>
       <li><a href="https://hooosberg.com/sop/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">SOP.md</span>
         <span class="row-desc">开源信息 · 编排 3 个以上 AI Agent 协作时，开发者用 SOP.md 写一份纯文本契约，声明每一步的路由条件、超时衰减规则与交接触发点，Agent 按约定顺序执行，改流程只改文档不改调度代码。</span>
@@ -252,7 +267,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1235 个 →
+        AI + 开发 共 1246 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -344,7 +359,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4173 个案例 · 178 份生意判断</span>
+    <span>4219 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-21</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

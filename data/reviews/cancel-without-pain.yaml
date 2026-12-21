@@ -41,3 +41,49 @@
     reducing the steps of searching site by site and writing appeals from scratch, so consumers facing
     hard-to-cancel subscriptions or refund disputes may choose it; the repository provides no evidence
     of AI processing or sustained use.'
+- id: req-full-cancel-without-pain-2026-12-21
+  project_slug: cancel-without-pain
+  level: full
+  reviewed_at: '2026-12-21T01:41:09Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决消费者取消订阅和退款争议时找不到入口、不会写申诉的任务；公开仓库以 51 个直接取消链接和争议话术为交付物，说明旧做法是逐站搜索和手写，痛点与交付结构可辨，但属工作流推理。
+    evidence_ids:
+    - ev-383f0c7c77fd10a8
+  - gate: consensus
+    status: insufficient
+    reason: 仓库仅显示清单与话术的存在，未提供采用规模、重复使用或用户反馈，无法判断目标消费者是否形成稳定使用。
+    evidence_ids:
+    - ev-383f0c7c77fd10a8
+  - gate: model
+    status: insufficient
+    reason: 仓库未说明收费方式或买方，公开材料也未显示 AI 在入口检索或争议话术生成中的具体作用；这是模式缺口，不影响需求判断。
+    evidence_ids:
+    - ev-383f0c7c77fd10a8
+  - gate: truth
+    status: insufficient
+    reason: 清单和话术能否持续更新、是否覆盖真实取消流程及退款结果均未披露，交付确定性缺少公开证据。
+    evidence_ids:
+    - ev-383f0c7c77fd10a8
+  next_validation: 收集该仓库的 README、issue 与更新记录，核验 51 个取消链接的维护状态、退款话术的实际使用反馈，以及是否包含 AI 生成或处理流程。
+  market: ''
+  job: 消费者在取消订阅或申请退款时，面对被隐藏的取消入口和需要组织理由的争议流程，需要找到直接取消链接并撰写申诉说明，以完成退订或追回款项。
+  job_en: Consumers cancelling a subscription or requesting a refund, facing hidden cancellation entry
+    points and a dispute process that requires organizing reasons, need to locate direct cancellation
+    links and draft appeal statements to complete cancellation or recover payment.
+  pain: 公开仓库以“51 个直接取消链接和退款争议话术”为交付物，说明取消入口分散、争议说明需要从零组织；但材料未记录用户放弃流程的比例或具体损失金额。
+  pain_en: The public repository delivers 51 direct cancellation links and refund dispute scripts, indicating
+    that cancellation entry points are scattered and dispute statements must be composed from scratch;
+    however, the material records no rate of users abandoning the process or specific monetary loss.
+  current_alternative: 消费者通常自行搜索客服页面、翻找邮件或手动撰写申诉，缺少集中入口和现成话术；公开材料未说明是否已有同类清单被广泛使用。
+  current_alternative_en: Consumers usually search support pages, dig through emails, or write appeals
+    manually, without a centralized entry list or ready-made scripts; public materials do not show whether
+    similar lists are already widely used.
+  usage_reason: 推断：该清单把分散的取消入口和争议话术集中到一处，用户遇到难取消的订阅或退款争议时可直接跳转入口并套用话术，减少逐站搜索和从零撰写申诉的步骤；仓库未提供用户反馈或持续使用证据。
+  usage_reason_en: 'Inference: the list centralizes scattered cancellation links and dispute scripts,
+    so a consumer facing a hard-to-cancel subscription or refund dispute can jump to the entry point and
+    reuse a script, reducing site-by-site searching and writing appeals from scratch; the repository provides
+    no user feedback or sustained-use evidence.'

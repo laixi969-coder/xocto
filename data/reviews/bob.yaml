@@ -84,3 +84,46 @@
   usage_reason_en: 'No evidence-based usage reason can be given: the cited sources are unrelated to the
     product, with no user feedback or customer cases explaining adoption; only the ''single dependency-free
     file'' hints at reduced setup, which is inference without evidence of a task loop.'
+- id: req-full-bob-2026-12-21
+  project_slug: bob
+  level: full
+  reviewed_at: '2026-12-21T01:41:07Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 公开证据全部指向家具零售与人力资源登录页，没有可归因到 bob 的产品说明、用户痛点或旧替代材料，无法还原具体任务与不解决的后果。
+    evidence_ids:
+    - ev-35b69a54f271277d
+    - ev-f05bd823a2da8267
+    - ev-9d2f464ee1478bfb
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 bob 项目自身的官方仓库 README、issue 与 discussion，确认其输入格式、代理调用方式与渲染交付记录。
+  market: ''
+  job: 三维美术或游戏开发者在需要让 AI 代理批量生成或修改场景时，处理模型、灯光与渲染参数，产出可检查的 3D 场景或渲染图。
+  job_en: 3D artists or game developers who need an AI agent to batch-generate or modify scenes, processing
+    models, lighting and render settings to produce inspectable 3D scenes or renders.
+  pain: 公开证据中没有可归因到 bob 的用户痛点材料；现有证据全部指向家具零售或人力资源登录页，无法还原代理操作三维场景时具体卡在哪一步。
+  pain_en: No public evidence attributable to bob documents a user pain point; all available evidence
+    points to furniture retail or HR login pages, so the specific step where agents fail at 3D scene work
+    cannot be reconstructed.
+  current_alternative: 公开材料未说明旧做法；从任务结构推断，替代方式可能是人工在 Blender 等建模软件中操作，或由开发者自行编写脚本调用渲染引擎。
+  current_alternative_en: Public material does not state the old approach; inferred from the task structure,
+    alternatives may be manual work in modeling software such as Blender, or developers writing their
+    own scripts to call a render engine.
+  usage_reason: 推断：若 bob 真能以无依赖单文件让代理直接调用建模、布光与路径追踪动作，可省去环境配置与脚本编写；但现有证据无法确认产品实际能力或用户选择动机。
+  usage_reason_en: 'Inference: if bob truly lets agents invoke modeling, lighting and path tracing via
+    a dependency-free single file, it could remove environment setup and script writing; but current evidence
+    cannot confirm the product''s actual capability or why users would choose it.'

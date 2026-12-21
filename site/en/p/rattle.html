@@ -82,38 +82,38 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-20</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-21</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>The material does not identify any old tool, workflow, or manual practice that rattle replaces; the dictionary entry and poetry site are unrelated to the project and cannot serve as alternative evidence.</dd></div>
+      <div><dt>What it replaces</dt><dd>The public material names no alternative; by structural inference the old practice is memory safety in Rust plus testing, formal verification tools such as dependently-typed proof assistants, and manual audit, with guarantees typically not extending to executable bytes.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
-      <div><dt>xOcto&#39;s call</dt><dd><strong>Problem identified, demand strength unclear</strong>
+      <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>Trend: a major vendor&#39;s open-source repository can attract nearly nine thousand stars in two days, showing strong developer attention to Anthropic&#39;s new tooling. Entry: first establish which development or evaluation step rattle replaces, then judge whether vertical testing, auditing, or delivery services around its output are viable; do not bet on popularity alone.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Without features, inputs and outputs, or a replaced alternative, there is no basis to explain why users would choose it; stars and forks reflect attention only, not usage reasons.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: compared with writing Rust and separately building formal proofs that stay disconnected from machine code, Rattle places dependent typing and end-to-end verification in one language and compilation chain, removing the manual bridging step between source-level proofs and executable bytes and making environment assumptions explicit; systems programmers needing checkable correctness guarantees would choose it for safety-critical or low-level code.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>The candidate material only shows that Anthropic published a public code repository repository named rattle; it does not state who uses it, at what work step, on what material, or to complete what task, so the concrete job cannot be reconstructed.</p>
-      <p>The material discloses no specific pain rattle addresses and no consequence of not adopting it; the repository page only carries a generic contribution prompt, so demand strength cannot be judged.</p>
-      <strong>Worth dissecting</strong>
+      <p>Systems programmers writing general-purpose programs that need memory safety and functional correctness guarantees use Rattle, a Rust-like dependently-typed language, to verify their code end-to-end down to the executable bytes running on the target processor.</p>
+      <p>The repository states goals of memory safety by default scaling to functional correctness proofs of large systems, and explicitly stating assumptions about the environment; this points to the long-standing gap between dependently-typed languages and low-level systems programming, where guarantees stop at source level and rarely reach the executed machine bytes, and environment assumptions are left implicit. This is workflow-structural inference from the stated goals, not user</p>
+      <strong>Worth trying</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>The candidate material only shows that Anthropic published an open-source repository named rattle on 2026-12-17, with star and fork counts; its inputs, actions, and deliverables are undisclosed, so the concrete workflow and delivery remain unverified.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Without features, inputs and outputs, or a replaced alternative, there is no basis to explain why users would choose it; stars and forks reflect attention only, not usage reasons.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with writing Rust and separately building formal proofs that stay disconnected from machine code, Rattle places dependent typing and end-to-end verification in one language and compilation chain, removing the manual bridging step between source-level proofs and executable bytes and making environment assumptions explicit; systems programmers needing checkable correctness guarantees would choose it for safety-critical or low-level code.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">Value</span>
-            <strong>Insufficient evidence</strong>
+            <strong>Supported</strong>
           </div>
-          <p>The product claims to help users complete: “The candidate material only shows that Anthropic published an open-source repository named rattle on”. User evidence has not yet verified pain intensity or the cost of doing without it.</p>
+          <p>The assessment is recorded; an English explanation is pending.</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -157,7 +157,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-20</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-21</p>
       </div>
     </div>
   </section>
@@ -183,14 +183,9 @@ Public information is limited; this view will update as more evidence appears.  
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://github.com/anthropics/rattle" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">rattle</span>
-        <span class="row-desc">Open-source signal · repository stars: 25,833</span>
-        <span class="row-tail">2026-12-17</span>
-      </div></a></li>
       <li><a href="https://rattle.com/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">Rattle Poetry</span>
-        <span class="row-desc">User pain · We’re pleased to announce “When I Tell People My Sister Has Down Syndrome” by Marcia LeBeau as the $15,000 Rattle Poetry Prize winner. Deadline: January 15th. All individual works copyrighted by their authors; all rights reserved. All poems and essays are works of the imagination.</span>
+        <span class="row-desc">User pain · Featured 2026 Rattle Poetry Prize Results We’re pleased to announce “When I Tell People My Sister Has Down Syndrome” by Marcia LeBeau as the $15,000 Rattle Poetry Prize winner.</span>
         <span class="row-tail"></span>
       </div></a></li>
       <li><a href="https://www.merriam-webster.com/dictionary/rattle" target="_blank" rel="noopener"><div class="row-head desk-row">
@@ -200,8 +195,13 @@ Public information is limited; this view will update as more evidence appears.  
       </div></a></li>
       <li><a href="https://github.com/anthropics/rattle/tree/main" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">GitHub - anthropics/rattle</span>
-        <span class="row-desc">User pain · Contribute to anthropics/rattle development by creating an account on GitHub.</span>
+        <span class="row-desc">User pain · Rattle is a Rust-like, dependently-typed language with the following goals: Correctness: Rattle enables end-to-end verification of general-purpose programs, all the way down to their executable&#39;s bytes running on the target processor. It includes memory safety by default but scales up to functional correctness proofs of large systems, and it clearly states its assumptions on its environment ...</span>
         <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://github.com/anthropics/rattle" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">rattle</span>
+        <span class="row-desc">Open-source signal · repository stars: 25,833</span>
+        <span class="row-tail">2026-12-17</span>
       </div></a></li>
       <li><a href="https://rattle.togaware.com/index.html" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">Rattle: A Graphical User Interface for Data Science with R</span>
@@ -246,7 +246,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1235 in AI + Dev →
+        1246 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -338,7 +338,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4173 cases · 178 business reads</span>
+    <span>4219 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-21</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

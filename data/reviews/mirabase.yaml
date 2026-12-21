@@ -266,3 +266,56 @@
     files, extracted knowledge and memory from one Space over MCP or REST API, with sourced retrieval
     and per-Space permissions, cutting per-task material handling and repeated setup, so small teams feeding
     the same material to several agents would try it.'
+- id: req-full-mirabase-2026-12-21
+  project_slug: mirabase
+  level: full
+  reviewed_at: '2026-12-21T01:43:03Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决代理反复获取项目资料、成员间上下文不共享的问题：公开材料显示代理需版本化文件、提取知识与长期记忆，且多客户端共享同一 Space 并各有权限；据此推断旧流程需每次手动搬运资料、结果难追溯，痛点具体且交付物（带引用的上下文）可确定。
+    evidence_ids:
+    - ev-2370b22837413d21
+    - ev-2b2ad273149bd2f8
+    - ev-56c7c84fd4c80b15
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有仓库约 1,037 星与产品说明，属关注度而非采用证据；缺少用户反馈、客户案例或讨论，无法判断团队是否已把它纳入日常工作流。
+    evidence_ids:
+    - ev-47e41d9e092b0866
+    - ev-2b2ad273149bd2f8
+  - gate: model
+    status: insufficient
+    reason: 材料显示开放 API 与注册获取 API key，但未披露定价、席位或存储计费；推断可能按团队席位或用量向开发者团队收费，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-56c7c84fd4c80b15
+    - ev-bdcd76debf8ba078
+  - gate: truth
+    status: insufficient
+    reason: 材料提到 per-Space 权限与带来源检索，但未说明代理读取的确定性、版本冲突处理及人工确认边界，承诺能否稳定交付仍缺公开文档支撑。
+    evidence_ids:
+    - ev-2b2ad273149bd2f8
+    - ev-56c7c84fd4c80b15
+  next_validation: 收集 mirabase 官方文档或定价页，核验 per-Space 权限模型、代理读取与版本冲突处理方式及计费口径。
+  market: ''
+  job: 使用 Claude Code、Codex 等 AI 代理处理项目文件的团队成员，在代理需要读取共享资料时，把版本化文件、从中提取的知识和长期记忆放进同一个 Space，让代理通过 MCP 或
+    REST API 取得带引用的上下文来完成当前任务。
+  job_en: Team members running AI agents such as Claude Code or Codex on project files place versioned
+    files, extracted knowledge and long-term memory in one Space, so an agent can pull cited context over
+    MCP or REST API to finish the current task.
+  pain: 公开材料显示代理需要文件、知识提取与长期记忆三类上下文，且多个客户端要共享同一 Space 并各自持有权限；据此推断，旧做法下每次任务都要重新粘贴或上传资料，成员之间难以共用同一份上下文，代理输出也缺少可追溯来源。
+  pain_en: Public material shows agents need files, extracted knowledge and long-term memory, with multiple
+    clients sharing one Space under separate permissions; by inference, the old way forces re-pasting
+    or re-uploading material per task, members cannot share one context, and agent output lacks traceable
+    sources.
+  current_alternative: 把文件放在网盘或聊天记录里，再手动复制粘贴给代理，或为每个代理单独配置资料与提示词；部分团队也会自建向量库或脚本拼接上下文。
+  current_alternative_en: Keeping files in cloud drives or chat threads and manually pasting them to agents,
+    or configuring material and prompts separately per agent; some teams also self-build vector stores
+    or scripts to assemble context.
+  usage_reason: 推断：相较手动复制粘贴或自建拼接，mirabase 让代理通过 MCP 或 REST API 直接从共享 Space 读取版本化文件、提取知识与记忆，并返回带来源的上下文，省去每次任务前的资料搬运与重复配置，因此需要反复给多个代理喂同一批项目资料的小团队会尝试它。
+  usage_reason_en: 'Inference: compared with manual copy-paste or self-built assembly, mirabase lets agents
+    read versioned files, extracted knowledge and memory from a shared Space over MCP or REST API and
+    return cited context, removing per-task material handling and repeated setup, so small teams repeatedly
+    feeding several agents the same project material would try it.'

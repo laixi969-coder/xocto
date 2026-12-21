@@ -336,3 +336,53 @@
   usage_reason_en: 'Inference: users might clone the repo to try multiple models and bots quickly, but
     materials do not show which step it removes versus manual ordering or existing frameworks, or which
     verifiable result improves, so the reason to choose it is not established.'
+- id: req-full-ai-trading-desk-2026-12-21
+  project_slug: ai-trading-desk
+  level: full
+  reviewed_at: '2026-12-21T01:40:42Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决个人交易者与小团队把模型、机器人、MCP 服务器、提示词和风控清单拼成一条交易链路的需求；公开事实仅为仓库自述与 114→127 星增长，痛点强度属工作流结构推理，未采用代价落在真实资金上，交付链路是否跑通仍缺公开证据。
+    evidence_ids:
+    - ev-f507227a07d1dc32
+    - ev-88a81de52957f37e
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 114 增至 127 说明开发者关注度在累积，但星标只反映关注而非持续采用；公开材料没有 issue、discussion 或用户反馈说明谁在何种场景部署、替代了什么旧流程。
+    evidence_ids:
+    - ev-f507227a07d1dc32
+    - ev-88a81de52957f37e
+  - gate: model
+    status: insufficient
+    reason: 这是开源仓库，公开材料未见定价、付费主体或商业路径；可能的付费方是自建交易系统的个人或小团队，但属判断而非已验证事实，也未见融资叙事。
+    evidence_ids:
+    - ev-f507227a07d1dc32
+  - gate: truth
+    status: insufficient
+    reason: 公开材料只列出组件清单，未见部署文档、可复现运行记录或风控与人工边界的说明；从信号生成到下单能否确定性交付、安全边界如何设定均未公开。
+    evidence_ids:
+    - ev-f507227a07d1dc32
+    - ev-b5426a80528dce38
+  next_validation: 追踪该仓库的 README、部署文档与 issue/discussion，确认是否有用户公开报告实际部署、接入的券商或模型，以及风控清单在真实下单中的使用情况。
+  market: ''
+  job: 个人交易者或小型量化团队在自建 AI 交易流程时，需要把模型调用、交易机器人、MCP 服务器、提示词与风控清单拼成一条从信号到下单的链路，并自行选择模型完成部署。
+  job_en: A retail trader or small quant team assembling an AI trading workflow needs to wire model calls,
+    trading bots, MCP servers, prompts and risk checklists into one signal-to-order pipeline, choosing
+    the model themselves.
+  pain: 公开材料只说明仓库把 Grok Bots、开源机器人、MCP 服务器、技能、桌面提示词与风控清单整合在一处，未给出用户抱怨或事故记录；从结构推断，痛点是这些组件分散在不同仓库与模型接口，个人和小团队要自行拼接、对齐风控规则，出错代价直接落在真实资金上。
+  pain_en: Public material only states the repo bundles Grok Bots, open-source bots, MCP servers, skills,
+    desk prompts and risk checklists; no user complaints are published. By structural inference, the pain
+    is that these pieces live in separate repos and model APIs, so individuals and small teams must stitch
+    them together and align risk rules themselves, with errors landing on real capital.
+  current_alternative: 公开材料未描述用户现有做法；结构上可推断的替代是分别使用开源交易机器人框架、自建脚本调用模型 API、手工维护提示词与风控清单，或直接使用券商自带的下单工具。
+  current_alternative_en: Public material does not describe current practice; the structurally inferred
+    alternatives are using open-source bot frameworks separately, writing scripts against model APIs,
+    hand-maintaining prompts and risk checklists, or using broker-native order tools.
+  usage_reason: 推断：相较分散拼装，该仓库把机器人、MCP 服务器、提示词与风控清单放在同一仓库，用户可省去跨仓库找组件和对齐接口的步骤，并在一处核对风控清单；需要自选模型、自行部署的个人交易者或小团队会在搭建阶段选择它。
+  usage_reason_en: 'Inference: versus scattered assembly, the repo places bots, MCP servers, prompts and
+    risk checklists in one repository, sparing users the cross-repo search and interface alignment and
+    letting them check risk rules in one place; self-deploying retail traders or small teams choosing
+    their own model would pick it at build time.'

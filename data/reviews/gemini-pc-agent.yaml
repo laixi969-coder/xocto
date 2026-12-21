@@ -373,3 +373,55 @@
     instructions into local system commands while the local admin dashboard requires user confirmation
     for sensitive actions, removing the copy–paste–run–report loop while keeping a human approval boundary;
     PC users already using Gemini in the browser who need local file actions would therefore try it.'
+- id: req-full-gemini-pc-agent-2026-12-21
+  project_slug: gemini-pc-agent
+  level: full
+  reviewed_at: '2026-12-21T01:42:18Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决浏览器中的 Gemini 无法直接操作本地文件、脚本和应用的需求；结构推理的痛点是用户需手动复制路径、切换终端执行命令，敏感操作缺少统一确认。公开仓库说明 MCP 服务器加本地管理面板可转译指令并确认敏感操作，交付路径可确定；这是工作流推理，尚无用户抱怨或采用数据。
+    evidence_ids:
+    - ev-caf0bed112dbd73e
+    - ev-dd7dcac024e593ca
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库显示 star 从 362 增至 395，说明开发者社区持续关注；但 star 只反映关注度，不能证明目标用户已将其留在工作流或形成持续采用。缺少 issue、discussion
+      或用户反馈说明谁在何种场景使用。
+    evidence_ids:
+    - ev-caf0bed112dbd73e
+    - ev-dd7dcac024e593ca
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或收入路径；这是判断而非已验证事实：开源项目可能通过个人捐赠、企业支持或托管服务变现，但当前没有公开证据支持任何一方。
+    evidence_ids:
+    - ev-caf0bed112dbd73e
+  - gate: truth
+    status: insufficient
+    reason: 公开仓库说明敏感操作由用户确认，但缺少部署文档、可复现实测或 issue 记录来核验命令转译的稳定性、权限边界和失败处理；交付能否确定性发生尚未被公开证据验证。
+    evidence_ids:
+    - ev-caf0bed112dbd73e
+    - ev-dd7dcac024e593ca
+  next_validation: 追踪该 公开代码仓库 仓库的 issue、discussion 与 README 部署文档，确认实际部署场景、敏感操作确认机制及用户反馈。
+  market: ''
+  job: 个人电脑用户在浏览器中使用 Gemini 处理本地文件、脚本或应用时，希望 AI 能直接在本机 Windows/Linux 上执行操作，而不是只给出文字建议。
+  job_en: A PC user working with Gemini in the browser wants the AI to act directly on local Windows/Linux
+    files, scripts, or applications rather than only returning text advice.
+  pain: 公开材料只说明产品提供 MCP 服务器和本地管理面板，未直接记录用户抱怨；结构推理是：浏览器中的 Gemini 无法直接访问本地文件系统，用户需要手动复制路径、粘贴命令或切换终端，敏感操作还缺少统一确认入口。
+  pain_en: Public materials describe an MCP server and local admin dashboard but do not record user complaints;
+    the structural inference is that browser-based Gemini cannot directly access the local filesystem,
+    forcing manual path copying, command pasting, or terminal switching, while sensitive actions lack
+    a unified confirmation point.
+  current_alternative: 公开材料未说明用户现有替代方式；结构上对应的是手动在终端执行命令、复制粘贴文件路径，或使用其他本地 AI 代理工具。
+  current_alternative_en: Public materials do not state the current alternative; structurally it corresponds
+    to manually running commands in a terminal, copying and pasting file paths, or using other local AI
+    agent tools.
+  usage_reason: 推断：相较手动复制路径和切换终端，该工具通过 MCP 服务器把自然语言指令转译为本地系统命令，并在本地管理面板中对敏感操作要求用户确认，从而减少手动搬运指令的步骤并保留操作边界；需要让浏览器中的
+    Gemini 直接操作本机的用户会在这种场景下选择它。
+  usage_reason_en: 'Inference: compared with manually copying paths and switching terminals, the tool
+    translates natural-language instructions into local system commands through an MCP server and requires
+    user confirmation for sensitive actions in a local admin dashboard, reducing manual command transfer
+    while preserving an operation boundary; users who need browser-based Gemini to act on their local
+    machine would choose it in this situation.'

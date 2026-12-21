@@ -1383,3 +1383,43 @@
   usage_reason_en: 'The task is: Claims to add skills to an AI assistant, but install asks you to turn
     off antivirus and run a setup file as administrator. Public materials do not yet explain why users
     choose this product over their existing approach.'
+- id: req-full-agent-skills-collection-2026-12-21
+  project_slug: agent-skills-collection
+  level: full
+  reviewed_at: '2026-12-21T01:40:31Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“自称给 AI 助手装技能，安装却要关杀毒、用管理员权限跑安装包”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该仓库的 README、issue 与 release 说明，确认安装是否仍要求关闭杀毒与管理员权限，以及是否有用户反馈技能实际被使用。
+  market: ''
+  job: 开发者想给本地运行的 LLM 助手加装模块化技能（如文件操作、检索、工具调用），在已有 agent 上补齐能力，而不必自己从零写工具定义与提示词。
+  job_en: Developers want to bolt modular skills (file ops, retrieval, tool calls) onto a locally run
+    LLM agent to extend its capabilities without writing tool schemas and prompts from scratch.
+  pain: 公开材料只给出产品自述，没有用户抱怨、issue 或案例说明缺技能时的具体代价；唯一可核对的公开事实是安装需关闭杀毒并以管理员权限运行安装包，这本身构成安全顾虑而非痛点证据。
+  pain_en: Public material offers only the product's own description, with no user complaints, issues
+    or cases showing the cost of missing skills; the one checkable fact is that installation requires
+    disabling antivirus and running a setup file as administrator, which is a safety concern rather than
+    pain evidence.
+  current_alternative: 开发者通常直接使用官方 MCP 服务器、框架内置工具或自行编写少量工具函数，这些路径无需关闭杀毒或提权安装。
+  current_alternative_en: Developers typically use official MCP servers, framework built-in tools, or
+    write a few tool functions themselves — paths that need no antivirus disabling or elevated install.
+  usage_reason: 推断：只有在技能包覆盖官方工具未提供的特定能力且安装方式可信时，开发者才会选用；当前安装要求关闭杀毒并提权，反而增加风险，削弱了选择理由。
+  usage_reason_en: 'Inference: developers would pick it only if the skill pack covers capabilities official
+    tools lack and installs trustworthily; the current requirement to disable antivirus and elevate privileges
+    adds risk and undercuts that reason.'

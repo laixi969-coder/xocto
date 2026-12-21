@@ -361,3 +361,55 @@
     without network or uploading conversations, which is why offline or sensitive-material users would
     pick it; versus self-configured local inference tools, the app offers a direct voice/text chat entry,
     removing model and backend setup.'
+- id: req-full-tensorfold-android-2026-12-21
+  project_slug: tensorfold-android
+  level: full
+  reviewed_at: '2026-12-21T01:44:56Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决离线或隐私敏感场景下 Android 用户无法使用云端对话助手、又不愿上传敏感内容的需求；公开仓库显示引擎支持 Vulkan 本地推理，交付路径可确定。此为工作流结构推理，尚无用户抱怨或采用证据。
+    evidence_ids:
+    - ev-779a51633e1f9b21
+    - ev-8e515e8b86df117f
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有引擎仓库与官网发布说明，未见目标用户的使用反馈、讨论或持续采用记录；社区关注度不能替代采用证据，强场景是否被用户认可尚未核验。
+    evidence_ids:
+    - ev-fa54402ef03d5bf6
+    - ev-20a8f980dfd53bbe
+  - gate: model
+    status: insufficient
+    reason: App 为 AGPL-3.0、引擎为 Apache 2.0，公开材料未见定价、付费主体或单位经济；钱可能来自个人付费下载或企业授权，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-be4ae1e6fac54cf6
+    - ev-eefac6decddd9e45
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未给出手机端 Qwen4-35B 的实际运行速度、内存占用与可复现结果，也未说明安全与人工边界；交付能否在普通 Android 设备上确定发生尚缺证据。
+    evidence_ids:
+    - ev-1315c7b217d98999
+    - ev-76e11d9e229e3d0f
+  next_validation: 追踪 TensorFold 公开代码仓库 仓库的 issue、discussion 与 release notes，确认 Android 端实际部署设备、运行性能与用户反馈。
+  market: ''
+  job: Android 用户在无网络、弱网或不便把对话内容上传云端的情况下，打开 TensorFold App，用语音或文字与本地运行的 Qwen4-35B 模型对话，完成问答、写作或资料处理任务。
+  job_en: An Android user with no or weak connectivity, or who cannot upload conversation content to the
+    cloud, opens the TensorFold app and talks by voice or text to a locally running Qwen4-35B model to
+    get answers, drafting, or document help.
+  pain: 公开材料只给出产品能力（手机 GPU 本地推理、数据不出设备），未记录用户抱怨或采用行为；从工作流结构推断，痛点在于离线时无法使用云端助手、以及把敏感对话交给云端服务带来的隐私顾虑，不解决的后果是任务中断或数据外泄风险。
+  pain_en: Public materials only state product capability (on-device GPU inference, data never leaves
+    the device) and record no user complaints or adoption; by workflow inference, the pain is that cloud
+    assistants are unusable offline and that sending sensitive conversations to cloud services carries
+    privacy risk, with the consequence of interrupted tasks or data exposure.
+  current_alternative: 公开材料未说明用户当前做法；结构上可推断的替代是联网调用云端聊天服务（如通用 AI 助手 App），或在无网时放弃使用 AI、改用本地笔记与搜索。
+  current_alternative_en: Public materials do not describe current user practice; structurally inferable
+    alternatives are calling cloud chat services (general AI assistant apps) when online, or giving up
+    on AI and falling back to local notes and search when offline.
+  usage_reason: 推断：相较云端助手，产品把推理放在手机 GPU 上完成，用户无需联网即可发起对话，也无需把语音或文字上传到第三方服务器，因此处于飞行模式、弱网或处理敏感内容的 Android
+    用户会在这些情况下选择它；公开材料尚无用户反馈证实这一动机。
+  usage_reason_en: 'Inference: compared with cloud assistants, the product runs inference on the phone
+    GPU, so users can start a conversation without connectivity and without uploading voice or text to
+    a third-party server; Android users in airplane mode, on weak networks, or handling sensitive content
+    would therefore choose it in those situations, though no public user feedback yet confirms this motive.'

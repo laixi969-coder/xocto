@@ -83,59 +83,59 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-20</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-21</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>开发者通常在游戏引擎中手工搭建场景并配置资源，或先用代码生成工具产出代码再自行配置运行环境与调试。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未说明研究者目前如何完成这一改进工作，也未说明 AuraWorld 替代了哪一步手工流程。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
-      <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
+      <div><dt>xOcto 的判断</dt><dd><strong>问题已识别，需求强度未明</strong>
         <p>趋势是把代码生成从“产出文件”推进到“产出可运行环境”。切入可从独立游戏、互动叙事或教学模拟等需要快速验证场景的团队进入，按可运行场景或项目交付收费；但需先确认它是否真的替代了手工搭建场景这一步。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较手工在引擎里搭场景再配资源，AuraWorld 以 agent 直接读取代码并产出可交互世界，省去场景搭建与运行环境配置这两步，因此会在需要快速试玩验证玩法或叙事的原型阶段被选择；该因果尚无公开案例或用户反馈证实。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 AuraWorld 官方仓库的 README、示例与 issue/discussion，确认输入代码格式、生成结果示例与人工确认步骤，以核对它实际替代了哪一步场景搭建工作。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：若 agent 能自动评审并迭代渲染模型，研究者可省去手工调参与反复重训的一步，因此会在迭代世界渲染质量时尝试它；但该因果缺少公开案例或用户反馈支持。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪该论文对应的官方仓库或项目页，确认是否公开了输入示例、生成结果与人工确认步骤，以还原它实际替代了哪一步渲染模型改进工作。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>游戏或互动内容开发者在已有代码原型、需要验证玩法或叙事时，把自演化代码交给 AuraWorld，由 agent 生成或改造可交互世界，得到能直接运行、可试玩的场景。</p>
-      <p>公开材料只给出“代码到世界”的定位，未描述具体痛点；结构推理是：从代码原型到可运行场景通常要手工搭场景、配资源、调运行环境，原型验证被拖慢，而 AuraWorld 声称由 agent 承担生成与改造这一步。</p>
-      <strong>值得试用</strong>
+      <p>论文作者（研究者）在构建代码定义的世界模型时，让 agent 借助编码与评审能力持续改进渲染这些世界的视频扩散模型；具体输入格式、人工确认环节与交付边界公开材料未说明。</p>
+      <p>公开材料只说明 agent 会持续改进视频扩散模型，未说明研究者当前在改进渲染模型时遇到的具体痛点、发生频率或不改进的代价；无法从现有事实还原痛点强度。</p>
+      <strong>值得拆解</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决的是把代码原型变成可运行可交互世界的需求，痛点是手工搭场景、配资源、调运行环境拖慢原型验证；公开材料仅给出定位与仓库，未说明具体输入与交付边界，故价值结构为工作流推理而非用户口述。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较手工在引擎里搭场景再配资源，AuraWorld 以 agent 直接读取代码并产出可交互世界，省去场景搭建与运行环境配置这两步，因此会在需要快速试玩验证玩法或叙事的原型阶段被选择；该因果尚无公开案例或用户反馈证实。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 AuraWorld 官方仓库的 README、示例与 issue/discussion，确认输入代码格式、生成结果示例与人工确认步骤，以核对它实际替代了哪一步场景搭建工作。</p></div>
+        <div><span class="field-k">公开事实</span><p>AuraWorld 面向需要把代码原型变成可运行场景的开发者：它接收自演化代码，由 agent 执行生成或改造可交互世界，最终交付一个可运行的世界。具体输入格式、人工确认环节和交付边界仍待核验。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：若 agent 能自动评审并迭代渲染模型，研究者可省去手工调参与反复重训的一步，因此会在迭代世界渲染质量时尝试它；但该因果缺少公开案例或用户反馈支持。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪该论文对应的官方仓库或项目页，确认是否公开了输入示例、生成结果与人工确认步骤，以还原它实际替代了哪一步渲染模型改进工作。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">价值</span>
-            <strong>已有支持</strong>
+            <strong>证据不足</strong>
           </div>
-          <p>它解决的是把代码原型变成可运行可交互世界的需求，痛点是手工搭场景、配资源、调运行环境拖慢原型验证；公开材料仅给出定位与仓库，未说明具体输入与交付边界，故价值结构为工作流推理而非用户口述。</p>
+          <p>产品主张帮助用户完成：“AuraWorld 面向需要把代码原型变成可运行场景的开发者：它接收自演化代码，由 agent 执行生成或改造可交互世界，最终交付一个可运行的世界。具体输入格式、人工确认环节和交付边界仍待核验”。具体痛点强度与不采用代价尚未由用户证据核验。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仅有仓库 193 星这一关注度信号，可说明开发者注意到该项目，但没有 issue、讨论、下载或案例表明它已进入持续使用的工作流，共识尚未形成。</p>
+          <p>价值闸门未通过，共识闸门未进入。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>未披露定价、托管服务或商业授权，买方可能是使用该 harness 的开发者或工作室，也可能靠开源生态变现，这属于判断而非已验证事实。</p>
+          <p>价值闸门未通过，模式闸门未进入。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料未说明生成世界的确定性、失败重试、人工确认环节与安全边界，无法核对“代码到可运行世界”的承诺能否稳定交付。</p>
+          <p>价值闸门未通过，求真闸门未进入。</p>
         </article>
       </div>
     </details>
@@ -158,7 +158,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-20。未发现仅限该覆盖范围。 · 2026-12-20</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-21。未发现仅限该覆盖范围。 · 2026-12-21</p>
       </div>
     </div>
   </section>
@@ -184,6 +184,21 @@
       </div>
     </div>
     <ul class="rows desk-list">
+      <li><a href="https://auraworld.com.sg/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">auraworld.com.sg</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://arxiv.org/abs/2612.26709" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">arxiv.org</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://www.auraworld.ca/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">auraworld.ca</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
       <li><a href="https://auraworld-project.github.io/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">AuraWorld</span>
         <span class="row-desc">开源信息 · AuraWorld 面向需要把代码原型变成可运行场景的开发者：它接收自演化代码，由 agent 执行生成或改造可交互世界，最终交付一个可运行的世界。具体输入格式、人工确认环节和交付边界仍待核验。</span>
@@ -227,7 +242,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1235 个 →
+        AI + 开发 共 1246 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +334,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4173 个案例 · 178 份生意判断</span>
+    <span>4219 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-21</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

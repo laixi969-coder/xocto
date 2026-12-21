@@ -41,3 +41,50 @@
   usage_reason_en: 'Inference: it organizes specs, relationships, and verified sources into a searchable
     knowledge base and returns results through API or MCP, reducing the step of collecting and stitching
     material by hand, so it suits R&D or research teams comparing models and labs.'
+- id: req-full-pretrain-index-2026-12-21
+  project_slug: pretrain-index
+  level: full
+  reviewed_at: '2026-12-21T01:43:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决预训练规格、实验室集群与来源分散、难以比较和核验的问题，交付为可检索的结构化知识库与关系图；这是基于产品输入与交付结构的工作流推理，尚无用户抱怨或采用证据。
+    evidence_ids:
+    - ev-975c9118bc1eded2
+  - gate: consensus
+    status: insufficient
+    reason: 仓库有 884 星，说明存在公开关注，但缺少研究团队实际采用、引用或持续使用的公开证据，关注度不能证明共识或留存。
+    evidence_ids:
+    - ev-975c9118bc1eded2
+  - gate: model
+    status: insufficient
+    reason: 未披露定价或商业服务方式；买方可能是研发团队或研究机构，但这是推断而非已验证事实，公开材料也未说明 API 或 MCP 的付费路径。
+    evidence_ids:
+    - ev-975c9118bc1eded2
+  - gate: truth
+    status: insufficient
+    reason: 材料称有 1,104 条已核验来源，但未说明核验流程、更新频率和错误纠正机制，交付确定性尚不明确。
+    evidence_ids:
+    - ev-975c9118bc1eded2
+  next_validation: 收集该项目的 README、数据更新记录或仓库 issue/discussion，确认来源核验流程、更新频率及 API 或 MCP 的实际使用案例。
+  market: ''
+  job: 预训练研究人员在调研模型规格、前沿实验室集群和资料来源时，打开该 Markdown 知识库与轻量关系图，检索规格、关系边和已核验来源，并通过 REST、Scalar API 或 MCP 获取可引用的结构化资料。
+  job_en: Pretraining researchers surveying model specs, frontier lab fleets, and sources open this Markdown
+    knowledge base and lite-graph to search specs, edges, and verified sources, then retrieve citable
+    structured material via REST, Scalar API, or MCP.
+  pain: 模型规格、实验室集群和来源分散在论文、公告与网页中，研究人员需要反复查找并逐条核对引用，难以形成可比较的结构化视图；公开材料未提供用户抱怨或客户案例，此痛点判断为基于产品输入与交付结构的工作流推理。
+  pain_en: Model specs, lab fleets, and sources are scattered across papers, announcements, and web pages,
+    forcing repeated searching and citation checking and making a comparable structured view hard to build;
+    no user complaints or customer cases are public, so this pain is a workflow inference from the product's
+    inputs and delivery structure.
+  current_alternative: 手工搜索论文和公告、维护表格或笔记，并逐条核对来源链接；公开材料未记录研究人员实际采用的替代工具或行为。
+  current_alternative_en: Manually searching papers and announcements, maintaining spreadsheets or notes,
+    and checking source links one by one; public material does not record the alternatives researchers
+    actually use.
+  usage_reason: 推断：相较手工搜集与拼接，它把规格、关系边和已核验来源组织成可检索的知识库，并通过 API 或 MCP 直接返回结构化结果，减少研究人员逐条查找和核对引用这一步，因此需要快速比较模型与实验室信息的研发或研究团队会在调研时选择它。
+  usage_reason_en: 'Inference: compared with manual collection and stitching, it organizes specs, edges,
+    and verified sources into a searchable knowledge base and returns structured results directly via
+    API or MCP, reducing the step of searching and checking citations one by one, so R&D or research teams
+    comparing models and labs would choose it during surveys.'

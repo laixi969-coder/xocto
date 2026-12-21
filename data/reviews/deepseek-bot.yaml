@@ -160,3 +160,53 @@
   usage_reason_en: With no description of task orchestration or deliverables, there is no basis to explain
     which step it removes versus building a multi-agent setup in house, or which users would choose it
     in which situation.
+- id: req-full-deepseek-bot-2026-12-21
+  project_slug: deepseek-bot
+  level: full
+  reviewed_at: '2026-12-21T01:41:31Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多代理系统里多个长期机器人分工协作的需求，痛点是单代理难并行、自建需处理身份与消息路由；仓库说明提供主机器人、机器人间消息与群聊，属工作流结构推理，缺用户痛点与交付说明。
+    evidence_ids:
+    - ev-8ca1cb8f930a8a08
+    - ev-4695440df52ed60a
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星数从 230 增至 865 只反映关注度，不能证明持续采用；公开材料没有 issue、讨论或用户反馈说明开发者是否真的把它留在多代理工作流里。
+    evidence_ids:
+    - ev-8ca1cb8f930a8a08
+    - ev-4695440df52ed60a
+  - gate: model
+    status: insufficient
+    reason: 这是开源仓库，可能的付费方是使用 DeepSeek Harness 的开发者或企业，但公开材料没有定价、商业支持或采购记录，付费路径属判断而非已验证事实。
+    evidence_ids:
+    - ev-8ca1cb8f930a8a08
+  - gate: truth
+    status: insufficient
+    reason: 仓库说明未交代任务编排方式、产出交付与人工确认边界，无法判断机器人团队能否确定性交付结果，也无法核对安全与人工介入环节。
+    evidence_ids:
+    - ev-8ca1cb8f930a8a08
+    - ev-4695440df52ed60a
+  next_validation: 抓取该仓库 README 与 issue/discussion，确认它编排什么任务、产出什么交付、是否有真实业务使用记录。
+  market: ''
+  job: 在 DeepSeek Harness 上搭建多代理系统的开发者，在需要多个长期存活的机器人分工处理任务并互相传递结果时，用它组织主机器人、机器人间消息与群聊，把分散的代理串成可协作的团队。
+  job_en: Developers building multi-agent systems on DeepSeek Harness who need several long-lived bots
+    to split work and pass results to each other use it to organise main bots, bot-to-bot messages and
+    group chats into a collaborating team.
+  pain: 公开材料只说明产品提供长期运行机器人与机器人间消息、群聊，未给出用户抱怨或案例；从工作流结构推断，痛点是单代理难以并行分工，而自建多代理需自行处理机器人身份、消息路由与群聊协调，缺少现成机制时协作难以持续。
+  pain_en: Public material only states that the product offers long-lived bots, bot-to-bot messages and
+    group chats, with no user complaints or cases; by workflow inference, the pain is that a single agent
+    cannot split work in parallel, while a self-built multi-agent setup must handle bot identity, message
+    routing and group coordination itself, so collaboration is hard to sustain without ready-made mechanisms.
+  current_alternative: 公开材料未给出旧做法；结构上可推断的替代是开发者自行编写脚本或使用其他代理框架，手工实现机器人身份、消息转发与群聊调度。
+  current_alternative_en: No prior practice is given publicly; the structurally inferred alternative is
+    developers writing their own scripts or using other agent frameworks to hand-build bot identity, message
+    forwarding and group-chat scheduling.
+  usage_reason: 推断：相较自建脚本，产品把主机器人、机器人间消息与群聊作为现成机制提供，开发者不必自己实现消息路由与群聊协调这一步，因此在需要多个长期机器人持续协作时更可能选择它；公开材料尚无用户反馈证实这一动机。
+  usage_reason_en: 'Inference: versus self-built scripts, the product supplies main bots, bot-to-bot messaging
+    and group chats as ready mechanisms, so developers skip implementing message routing and group coordination
+    themselves and are more likely to choose it when several long-lived bots must keep collaborating;
+    no public user feedback yet confirms this motive.'

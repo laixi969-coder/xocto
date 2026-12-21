@@ -316,3 +316,48 @@
     AI agents write mesh code directly, skipping opening modeling software, retopology and export adaptation,
     and runs without a GPU; small teams or indie developers lacking art headcount or needing importable
     meshes fast would choose it in prototyping. This is structural reasoning, not user feedback.'
+- id: req-full-geomeshy-2026-12-21
+  project_slug: geomeshy
+  level: full
+  reviewed_at: '2026-12-21T01:42:20Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决原型期快速获得可导入引擎网格的需求，痛点在于手工建模与外包的等待成本、生成器产出需返工；这是基于产品定位的工作流结构推理，尚无用户抱怨或案例佐证。
+    evidence_ids:
+    - ev-8e6937c3a0d93bbd
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 204 增至 225 说明开发者社区持续关注，但星标属关注度，不能证明目标美术或团队已将其纳入工作流，也缺少 issue 或讨论中的使用反馈。
+    evidence_ids:
+    - ev-8e6937c3a0d93bbd
+    - ev-bd2524cb539f20e8
+  - gate: model
+    status: insufficient
+    reason: 公开材料未见定价页、付费客户或采购记录，开源仓库本身不说明收入来源；可能由游戏团队或工具厂商付费，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-8e6937c3a0d93bbd
+  - gate: truth
+    status: insufficient
+    reason: 产品宣称产出游戏就绪网格，但公开材料未提供可复现的导出结果、引擎兼容性测试或人工修正边界，交付确定性尚无法核对。
+    evidence_ids:
+    - ev-8e6937c3a0d93bbd
+  next_validation: 追踪 GeoMeshy 仓库的 issue、discussion 与 README 更新，查找用户报告的实际导出结果、引擎兼容性与使用场景反馈。
+  market: ''
+  job: 独立游戏开发者或小团队美术在原型期需要一批可直接导入引擎的低复杂度道具、场景件网格时，用 AI 代理编写代码生成 mesh，替代手工建模或外包。
+  job_en: An indie game developer or small-team artist who needs a batch of simple, engine-importable
+    prop and environment meshes during prototyping uses AI agents to write mesh code instead of modeling
+    by hand or outsourcing.
+  pain: 公开材料只说明产品定位，未给出用户抱怨；结构推理上，手工建模与外包在原型期存在等待与成本，而图像/3D 生成器产出常需重拓扑、修 UV 才能进引擎，返工负担落在美术身上。
+  pain_en: Public materials state only the product positioning, not user complaints; by structural inference,
+    hand modeling and outsourcing add wait and cost in prototyping, while image/3D generators often output
+    meshes needing retopology and UV fixes before engine import, pushing rework onto artists.
+  current_alternative: Blender 手工建模、外包美术、图像或 3D 生成器加人工修模；公开材料未说明这些替代的实际使用比例。
+  current_alternative_en: Hand modeling in Blender, outsourced art, or image/3D generators followed by
+    manual mesh cleanup; public materials do not show how widely each is used.
+  usage_reason: 推断：相较生成器出图再人工修模，产品直接产出可导入引擎的 mesh 代码，省去重拓扑与 UV 修复一步；需要快速铺量原型资产、且能接受程序化风格的开发者会因此选择它。
+  usage_reason_en: 'Inference: compared with generators that output images or meshes needing manual cleanup,
+    the product emits engine-importable mesh code directly, skipping retopology and UV repair; developers
+    who need to populate prototype assets quickly and accept a procedural look would choose it.'

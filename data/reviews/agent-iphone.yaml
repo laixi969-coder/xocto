@@ -280,3 +280,58 @@
     product reads the real device screen, taps and types directly over USB or Wi-Fi and exposes this to
     agents via CLI and an MCP server, removing the need for a dedicated macOS host and manual operation;
     developers doing end-to-end agent validation on Linux would choose it when a real-device loop is required.'
+- id: req-full-agent-iphone-2026-12-21
+  project_slug: agent-iphone
+  level: full
+  reviewed_at: '2026-12-21T01:40:24Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 Linux 上的 AI agent 操控真实 iPhone 完成读屏、点击、输入的任务；公开说明给出输入—动作—交付闭环，结构上可推断旧做法依赖 macOS/Xcode 或人工操作，不解决的后果是
+      agent 无法在真机闭环验证移动端任务。此为工作流推理，非用户口述。
+    evidence_ids:
+    - ev-dfbe5d6d45d38de1
+    - ev-f680de5f0fa4fff8
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从 209 增至 224 说明开发者社区持续关注，但收藏与关注只属规模信号，公开材料没有 issue、讨论或客户案例说明谁在何种强场景部署、替代了什么旧流程，持续采用尚未核验。
+    evidence_ids:
+    - ev-dfbe5d6d45d38de1
+    - ev-f680de5f0fa4fff8
+  - gate: model
+    status: insufficient
+    reason: 公开材料未给出定价、付费主体或收入路径；作为开源 CLI/MCP 工具，钱可能来自开发者自用、企业移动自动化团队或赞助，这是判断而非已验证事实，缺少付费与单位经济证据。
+    evidence_ids:
+    - ev-dfbe5d6d45d38de1
+  - gate: truth
+    status: insufficient
+    reason: 公开说明承诺通过 USB 或 Wi-Fi 读屏、点击、输入，但缺少可复现的部署文档、兼容设备列表与失败率数据，交付能否稳定发生以及人工与安全边界尚未核验。
+    evidence_ids:
+    - ev-dfbe5d6d45d38de1
+  next_validation: 追踪 agent-iphone 仓库的 issue 与 discussion，收集用户报告的真实部署场景、兼容设备与失败案例，以核验持续采用与交付稳定性。
+  market: ''
+  job: 在 Linux 开发机上构建或运行 AI agent 的开发者，需要让 agent 操作一台真实 iPhone（读取屏幕、点击、输入）来完成 iOS 端任务，例如在真实设备上验证 agent
+    的移动端操作能力或执行 iOS 应用内的自动化流程。
+  job_en: Developers building or running AI agents on Linux machines need an agent to operate a real iPhone
+    (read screen, tap, type) to complete iOS-side tasks, such as validating an agent's mobile operation
+    capability on a real device or executing in-app automation flows.
+  pain: 公开材料只给出产品能力，未直接记录用户抱怨；从工作流结构推断，痛点在于 iOS 端自动化长期依赖 macOS/Xcode 与 Apple 生态，Linux 上的 agent 开发者缺少直接驱动真实
+    iPhone 的通道，只能手工在设备上操作或绕道 macOS 主机，导致 agent 无法闭环验证移动端任务。
+  pain_en: Public materials state product capability rather than user complaints; inferred from workflow
+    structure, the pain is that iOS automation has long depended on macOS/Xcode and the Apple ecosystem,
+    leaving Linux-based agent developers without a direct channel to drive a real iPhone, forcing manual
+    device operation or a macOS host detour and preventing closed-loop validation of mobile tasks.
+  current_alternative: 公开材料未描述用户现有做法；结构上可推断的旧替代是 Appium/XCUITest 等依赖 macOS 与 Xcode 的 iOS 自动化栈、在 macOS
+    主机上运行 agent，或人工在真机上逐步操作。
+  current_alternative_en: Public materials do not describe current user practice; structurally inferable
+    alternatives are macOS/Xcode-dependent iOS automation stacks such as Appium/XCUITest, running the
+    agent on a macOS host, or manual step-by-step operation on the device.
+  usage_reason: 推断：相较依赖 macOS 的旧栈，产品通过 USB 或 Wi-Fi 直接连接真实 iPhone，并以 CLI 或 MCP server 暴露读屏、点击、输入动作，使 Linux
+    上的 agent 无需额外 macOS 主机即可驱动真机，减少跨主机搭建与人工代操作这一步；需要真机验证移动端 agent 的 Linux 开发者会在该场景选择它。
+  usage_reason_en: 'Inference: compared with macOS-dependent stacks, the product connects to a real iPhone
+    over USB or Wi-Fi and exposes screen-read, tap, and type actions via CLI or MCP server, letting a
+    Linux-hosted agent drive a real device without an extra macOS host, removing the cross-host setup
+    and manual operation step; Linux developers who need real-device validation of mobile agents would
+    choose it in that situation.'

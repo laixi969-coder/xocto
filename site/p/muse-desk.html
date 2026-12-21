@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-20</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-21</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未记录用户现有做法；结构上可推断的替代方式是多个浏览器配置文件、无痕窗口、手动登出再登录，或分别在不同设备上维护各账号。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未直接描述旧做法；结构上可推断的替代方式是多个浏览器配置文件、无痕窗口或手动登出再登录来轮换账号。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势：AI 产品多账号使用正从个人测试走向团队协作，账号管理成为新瓶颈。切入：面向 AI 写手与营销团队的多平台矩阵账号场景，做带权限隔离和用量统计的桌面端，按团队席位收费。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较手动切换浏览器配置文件或反复登录，MuseDesk 把各账号登录态与会话保存在桌面端并支持一键切换与状态同步，省去每次重新登录和重建会话这一步，因此需要频繁在多个 Muse AI 账号间往返的用户会在并行操作时选择它；该动机尚无用户反馈或案例直接证实。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 公开代码仓库 仓库 Uki1206/muse-desk 的 issue 与 discussion，确认是否有用户报告实际多账号使用场景、替代的旧流程及同步稳定性问题。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较手动切换浏览器配置文件或反复登录，MuseDesk 把各账号登录态与会话保存在同一桌面界面并支持一键切换，省去重新登录和重建会话这一步，因此需要频繁在多个 Muse AI 账号间轮换的用户会在并行处理多账号任务时选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 muse-desk 仓库的 README、issue 与 discussion，确认实际部署方式、多账号登录态存储的安全说明，以及用户反馈中替代了哪种旧流程。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>同时运营多个 Muse AI 账号的用户（如内容创作者、AI 工具重度使用者或小团队运营者）在需要并行处理多个账号的会话与登录状态时，打开 MuseDesk 桌面端，把各账号的登录态与会话集中到一个界面，完成一键切换与状态同步，得到即时可用的多账号工作区。</p>
-      <p>公开材料只给出产品定位（多账号桌面管理器），未提供用户抱怨原文；从任务结构推断，痛点是多账号并行时反复登录、切换浏览器配置文件、会话状态丢失带来的中断与时间损耗，且 Muse AI 本身不提供多账号统一工作区。</p>
+      <p>同时运营多个 Muse AI 账号的用户（如内容运营、AI 工具重度使用者）在需要并行处理不同账号的会话与登录状态时，打开 MuseDesk 桌面端，把各账号的登录态与会话集中到一个界面，完成一键切换与状态同步，最终得到即时可用的多账号工作区。</p>
+      <p>公开材料仅给出产品定位（多账号桌面管理器），未提供用户抱怨原文；从工作流结构推断，痛点是多账号需反复重新登录、在多个浏览器配置文件间切换，导致上下文丢失与操作中断。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决的是同时操作多个 Muse AI 账号时反复登录、切换浏览器配置文件与会话丢失的摩擦；Muse AI 自身不提供多账号统一工作区，不解决的代价是每次切换都要重建登录态。这是基于产品定位与任务结构的工作流推理，尚无用户抱怨原文佐证。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较手动切换浏览器配置文件或反复登录，MuseDesk 把各账号登录态与会话保存在桌面端并支持一键切换与状态同步，省去每次重新登录和重建会话这一步，因此需要频繁在多个 Muse AI 账号间往返的用户会在并行操作时选择它；该动机尚无用户反馈或案例直接证实。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 公开代码仓库 仓库 Uki1206/muse-desk 的 issue 与 discussion，确认是否有用户报告实际多账号使用场景、替代的旧流程及同步稳定性问题。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决多 Muse AI 账号并行操作时反复登录、切换浏览器配置文件的摩擦；公开仓库定位为多账号桌面管理器，结构上可还原输入（登录态与会话）、动作（一键切换与同步）、交付（统一可用工作区）及不解决的后果（上下文丢失、操作中断）。此为工作流结构推理，尚无用户抱怨或案例佐证痛点强度。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较手动切换浏览器配置文件或反复登录，MuseDesk 把各账号登录态与会话保存在同一桌面界面并支持一键切换，省去重新登录和重建会话这一步，因此需要频繁在多个 Muse AI 账号间轮换的用户会在并行处理多账号任务时选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 muse-desk 仓库的 README、issue 与 discussion，确认实际部署方式、多账号登录态存储的安全说明，以及用户反馈中替代了哪种旧流程。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,37 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决的是同时操作多个 Muse AI 账号时反复登录、切换浏览器配置文件与会话丢失的摩擦；Muse AI 自身不提供多账号统一工作区，不解决的代价是每次切换都要重建登录态。这是基于产品定位与任务结构的工作流推理，尚无用户抱怨原文佐证。</p>
+          <p>它解决多 Muse AI 账号并行操作时反复登录、切换浏览器配置文件的摩擦；公开仓库定位为多账号桌面管理器，结构上可还原输入（登录态与会话）、动作（一键切换与同步）、交付（统一可用工作区）及不解决的后果（上下文丢失、操作中断）。此为工作流结构推理，尚无用户抱怨或案例佐证痛点强度。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/Uki1206/muse-desk" target="_blank" rel="noopener">github.com · 2026-12-09 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库收藏数从 113 增至 126 说明开发者社区持续关注，但收藏与关注只反映关注度，不能证明目标用户已把它留在工作流或形成持续采用；缺少 issue、discussion 或用户评价说明实际使用场景。</p>
+          <p>仓库收藏数从 115 升至 131，说明英文开发者社区持续关注，但收藏与关注只反映关注度，不能证明目标用户已将其留在工作流或形成强场景共识；缺少 issue、discussion 或用户反馈说明谁在何种场景使用。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/Uki1206/muse-desk" target="_blank" rel="noopener">github.com · 2026-12-09 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料未披露定价、付费主体或收入路径；按开源桌面工具形态，钱可能来自个人用户捐赠、付费分发或团队授权，这是判断而非已验证事实，缺少定价页或采购记录。</p>
+          <p>公开材料无定价页、无付费或采购记录，买方可能是个人重度用户或小团队运营者，属推断而非已验证事实；开源仓库本身不构成收入路径，需观察是否出现付费分发或赞助。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>产品承诺一键切换与状态同步，但公开材料未提供部署文档、可复现演示或 issue 记录来验证同步是否稳定发生，也未说明多账号操作与 Muse AI 服务条款之间的安全与合规边界。</p>
+          <p>仓库仅给出定位描述，未见部署文档、可复现安装说明或安全边界说明（多账号登录态存储涉及凭据安全），交付能否稳定发生尚缺公开证据。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/Uki1206/muse-desk" target="_blank" rel="noopener">github.com · 2026-12-09 ↗</a>
+          </div>
         </article>
       </div>
     </details>
@@ -157,7 +166,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-20。未发现仅限该覆盖范围。 · 2026-12-20</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-21。未发现仅限该覆盖范围。 · 2026-12-21</p>
       </div>
     </div>
   </section>
@@ -226,7 +235,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E6%95%88%E7%8E%87">
-        AI + 效率 共 640 个 →
+        AI + 效率 共 649 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +327,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4173 个案例 · 178 份生意判断</span>
+    <span>4219 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-21</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

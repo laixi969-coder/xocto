@@ -362,3 +362,50 @@
     agent leftovers, removing the steps of checking version status entry by entry and deleting files one
     by one, so developers who frequently use coding agents and want a clean workspace choose it after
     each session.'
+- id: req-full-walle-2026-12-21
+  project_slug: walle
+  level: full
+  reviewed_at: '2026-12-21T01:45:17Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决编码代理在本地目录留下临时文件与未追踪产物、开发者需逐条检查 git 状态并手动删除的收尾痛点；不清理会拖慢收尾并带来误删或误提交风险。公开说明已能还原输入、动作与交付，属工作流结构推理，尚无用户抱怨或案例佐证。
+    evidence_ids:
+    - ev-b4d4ef23fad6d05c
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从 644 升至 654，说明开发者社区持续关注，但收藏与关注只反映关注度，不能证明目标用户已把它留在日常工作流中；缺少 issue、讨论或用户反馈说明实际使用与持续采用。
+    evidence_ids:
+    - ev-b4d4ef23fad6d05c
+    - ev-b2fb380077836788
+  - gate: model
+    status: insufficient
+    reason: 公开材料未给出定价、付费主体或分发方式，本地工具与菜单栏扩展可能走开源免费或 to B 授权，但这是判断而非已验证事实；缺少付费路径与单位经济证据。
+    evidence_ids:
+    - ev-b4d4ef23fad6d05c
+  - gate: truth
+    status: insufficient
+    reason: 清理动作涉及删除本地文件，公开材料未说明扫描范围、误删防护与人工确认边界，也缺少可复现的交付结果证据，无法确认清理能否稳定、安全地发生。
+    evidence_ids:
+    - ev-b4d4ef23fad6d05c
+  next_validation: 追踪 Walle 仓库的 README、issue 与 discussion，确认清理范围、误删防护与人工确认机制，以及是否有用户报告实际部署与替代旧流程的记录。
+  market: ''
+  job: 日常用 Claude Code、Codex 等编码代理在本地仓库工作的开发者，在代理会话结束后需要处理代理留下的临时文件、残留配置和未追踪产物，把工作区恢复到可提交、可切换分支的干净状态。
+  job_en: Developers who run coding agents such as Claude Code and Codex locally need to clean up the
+    temporary files, leftover config and untracked artifacts those agents leave behind after a session,
+    restoring the working tree to a committable, branch-switchable state.
+  pain: 编码代理会在本地目录写入大量临时文件与未追踪产物，开发者需逐条检查 git 状态并手动删除，既拖慢收尾，也容易误删或把残留提交进仓库；公开材料只给出产品说明，痛点强度属工作流结构推理。
+  pain_en: Coding agents write many temporary files and untracked artifacts into local directories, forcing
+    developers to inspect git status item by item and delete manually, which slows wrap-up and risks accidental
+    deletion or committing leftovers; the pain intensity is a workflow-structure inference from the product
+    description, not user testimony.
+  current_alternative: 目前开发者靠 git status、git clean、手动 rm 或直接忽略残留文件来收尾，没有专门针对编码代理产物的清理工具。
+  current_alternative_en: Today developers wrap up with git status, git clean, manual rm, or simply ignoring
+    the leftovers; there is no dedicated cleanup tool for coding-agent artifacts.
+  usage_reason: 推断：相较逐条检查 git 状态再手动删除，Walle 在会话结束后一次性扫描并清理代理产物，省去逐项核对与删除的步骤，并降低误删或误提交的风险；频繁使用编码代理、且在意工作区整洁的开发者会在每次会话收尾时选择它。
+  usage_reason_en: 'Inference: instead of inspecting git status item by item and deleting manually, Walle
+    scans and cleans agent artifacts in one pass after a session, removing the per-item check-and-delete
+    step and lowering the risk of accidental deletion or commits; developers who run coding agents frequently
+    and care about a clean working tree would pick it at session wrap-up.'

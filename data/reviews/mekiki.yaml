@@ -316,3 +316,51 @@
     records, and returns a verification report, collapsing per-package manual checking into one call;
     it would therefore be chosen when agents add dependencies automatically and manual checking cannot
     keep up.'
+- id: req-full-mekiki-2026-12-21
+  project_slug: mekiki
+  level: full
+  reviewed_at: '2026-12-21T01:43:01Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 agent 工作流引入 OSS 依赖前确认包名未被仿冒的需求，痛点是 slopsquatting 导致拉取恶意或错误依赖；公开仓库说明其以只读方式检索注册表并比对源码哈希与发布记录，交付路径可确定。此为工作流结构推理，尚无用户痛点或采用数据。
+    evidence_ids:
+    - ev-abcb5bb69e9251b4
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库显示约 142 至 147 个 star，说明开发者社区有初步关注，但 star 只反映关注度，不能证明目标用户持续使用或已将其留在工作流中；缺少 issue、讨论或用户反馈。
+    evidence_ids:
+    - ev-abcb5bb69e9251b4
+    - ev-31339f71eaa5936e
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或收入路径；作为开源 MCP 工具，可能的付费方是企业安全或平台团队，但这只是判断而非已验证事实，缺少采购或商业条款证据。
+    evidence_ids:
+    - ev-abcb5bb69e9251b4
+  - gate: truth
+    status: insufficient
+    reason: 公开仓库仅说明只读检索与哈希比对能力，未提供可复现的核验结果、误报漏报数据或人工与安全边界说明，交付能否稳定发生尚缺公开证据。
+    evidence_ids:
+    - ev-abcb5bb69e9251b4
+  next_validation: 追踪 mekiki 仓库的 issue、discussion 与 README 更新，确认是否有用户报告实际部署场景、替代的旧流程及核验结果。
+  market: ''
+  job: AI 工程师或全栈开发者在 agent 工作流中准备引入一个 OSS 依赖前，处理 agent 给出的包名与注册表元数据，完成包名真实性核验与源码比对，再决定是否拉取。
+  job_en: An AI engineer or full-stack developer, before adding an OSS dependency inside an agent workflow,
+    takes the package name and registry metadata produced by the agent and verifies package authenticity
+    and source integrity before deciding whether to pull it.
+  pain: 公开材料显示产品针对 slopsquatting（仿冒包名）风险；结构推理上，agent 生成的包名可能不存在或与真实包近似，人工逐个查注册表、比对发布记录与源码哈希负担重，漏检会导致拉取恶意或错误依赖。
+  pain_en: Public materials show the product targets slopsquatting risk; by structural inference, agent-generated
+    package names may be nonexistent or near-miss imitations, manual registry checks and source-hash comparison
+    are burdensome, and a missed check can pull a malicious or wrong dependency.
+  current_alternative: 公开材料未说明用户现有做法；结构推理上，替代方式是人工在 npm/PyPI 等注册表搜索包名、查看发布者与下载量、比对仓库来源，或直接信任 agent 输出后安装。
+  current_alternative_en: Public materials do not describe current user practice; by structural inference,
+    alternatives are manually searching registries such as npm/PyPI, checking publisher and download signals,
+    comparing repository provenance, or trusting agent output and installing directly.
+  usage_reason: 推断：相较人工逐个查注册表，mekiki 以 MCP 服务器、CLI 和 Agent Skill 形式接收待验证包名，自动检索注册表并比对源码哈希与发布记录，输出核验报告，把多步人工核查压缩为
+    agent 工作流内的一次调用，因此会在 agent 自动引入依赖的场景被选择。
+  usage_reason_en: 'Inference: compared with manual registry checks, mekiki accepts package names via
+    an MCP server, CLI, and Agent Skill, automatically queries registries and compares source hashes and
+    release records, and returns a verification report, collapsing multi-step manual checks into one call
+    inside the agent workflow, which is why it would be chosen when agents add dependencies automatically.'

@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-20</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-21</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>人工查看头像与资料、依赖用户举报，或采购完整的人脸识别与活体检测 SDK。</dd></div>
+      <div><dt>替代了什么</dt><dd>人工查看头像与资料、依赖用户举报，或采购完整的人脸识别与活体检测 SDK 自行集成。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是虚假账号开始用 AI 生成人脸绕过人工审核，身份核验从证件扩展到头像与活体。切入可面向社交、招聘、交友平台的信任与安全团队，按审核次数或接口调用收费，而非只做免费检测页。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：审核员把头像直接交给内嵌检测组件即可得到 AI 生成与活体判断，省去人工逐张比对和自行搭建模型的步骤，因此信任与安全团队在批量审核新账号时会选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集该仓库 README 或 FaceOnLive 官方文档中关于检测准确率、误判处理与接口计费的公开说明。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较人工逐张比对或自建模型，审核员把头像直接交给内嵌检测组件即可得到 AI 生成与活体判断，省去人工比对和模型搭建步骤，因此信任与安全团队在批量审核新账号时会选择它；是否成立取决于检测准确率与误判处理。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪该仓库 README 与 FaceOnLive 官方文档中关于检测准确率、误判处理、人工复核边界与接口计费的公开说明。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>平台审核人员在注册审核或举报处理时，把用户头像交给检测组件，判断头像是否为 AI 生成人脸并核验活体信息，以决定账号是否真实。</p>
-      <p>公开说明指出虚假账号大量使用 AI 生成人脸冒充真人；人工肉眼难以分辨，审核员需逐张比对头像与资料，耗时且易漏判。</p>
+      <p>社交、招聘或交友平台的审核人员在注册审核或举报处理时，把用户头像交给该页面内嵌的 FaceOnLive 检测组件，得到是否为 AI 生成人脸及活体判断，用于判断账号真实性。</p>
+      <p>公开材料指出许多虚假账号使用 AI 生成人脸；从工作流结构推断，审核员肉眼难以分辨 AI 人脸，需逐个比对头像与活体信息，耗时且易漏判。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决平台审核员判断头像是否为 AI 生成人脸、识别虚假账号的需求；公开说明指出虚假账号大量使用 AI 人脸，人工肉眼难辨且需逐张比对，这是工作流结构推理，尚无用户反馈佐证。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：审核员把头像直接交给内嵌检测组件即可得到 AI 生成与活体判断，省去人工逐张比对和自行搭建模型的步骤，因此信任与安全团队在批量审核新账号时会选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集该仓库 README 或 FaceOnLive 官方文档中关于检测准确率、误判处理与接口计费的公开说明。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决平台审核员判断头像是否为 AI 生成人脸、识别虚假账号的需求，痛点是 AI 人脸肉眼难辨、逐个比对耗时易漏判；旧替代是人工审核、用户举报或采购完整 SDK。此为工作流结构推理，公开材料未含用户抱怨。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较人工逐张比对或自建模型，审核员把头像直接交给内嵌检测组件即可得到 AI 生成与活体判断，省去人工比对和模型搭建步骤，因此信任与安全团队在批量审核新账号时会选择它；是否成立取决于检测准确率与误判处理。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪该仓库 README 与 FaceOnLive 官方文档中关于检测准确率、误判处理、人工复核边界与接口计费的公开说明。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,31 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决平台审核员判断头像是否为 AI 生成人脸、识别虚假账号的需求；公开说明指出虚假账号大量使用 AI 人脸，人工肉眼难辨且需逐张比对，这是工作流结构推理，尚无用户反馈佐证。</p>
+          <p>它解决平台审核员判断头像是否为 AI 生成人脸、识别虚假账号的需求，痛点是 AI 人脸肉眼难辨、逐个比对耗时易漏判；旧替代是人工审核、用户举报或采购完整 SDK。此为工作流结构推理，公开材料未含用户抱怨。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库星标从 45 增至 56 只反映开发者关注，缺少平台审核团队采用、issue 讨论或用户反馈，无法确认审核场景已形成共识。</p>
+          <p>仓库星标从 45 增至 65 只反映关注度，没有平台审核团队采用、用户反馈或讨论证据，无法确认审核场景已形成采用共识。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/hoangnguyen1804/vue-ai-avatar" target="_blank" rel="noopener">vue-ai-avatar · 2026-12-15 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>材料未说明检测能力由 FaceOnLive 提供时如何计费，也未说明平台按次付费、SDK 授权或采购的路径，买方与收费方式均未公开。</p>
+          <p>材料未说明检测能力由 FaceOnLive 提供时如何计费，也未说明平台按次付费或采购的路径；钱可能来自平台方按调用付费，但这是判断而非已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>未披露检测准确率、误判处理与人工复核边界，无法确认审核结论能否确定性交付，也无法判断安全与人工边界是否清晰。</p>
+          <p>未披露检测准确率、误判处理与人工复核边界，无法确认审核结论能否确定性交付，也无法判断误判对账号处置的影响。</p>
         </article>
       </div>
     </details>
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-20。未发现仅限该覆盖范围。 · 2026-12-20</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-21。未发现仅限该覆盖范围。 · 2026-12-21</p>
       </div>
     </div>
   </section>
@@ -226,7 +229,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%95%86%E4%B8%9A">
-        AI + 商业 共 752 个 →
+        AI + 商业 共 760 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +321,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4173 个案例 · 178 份生意判断</span>
+    <span>4219 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-21</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-20</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-21</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>手动操作界面，或使用脚本、快捷键和现有自动化工具逐条配置流程。</dd></div>
+      <div><dt>替代了什么</dt><dd>手动操作界面，或使用脚本、快捷键和现有自动化工具逐条配置流程；Freefall 自身定位为 OpenAI Skydive 的开源替代。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势：语音加屏幕的桌面代理开始以开源形式出现，模型可替换，竞争点从模型转向对真实界面的可靠操作。切入：可从客服、财务对账、电商后台等重复点击密集的岗位切入，卖按任务完成计费的操作代理，而非通用桌面助手。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较手动点击或预先编写脚本，freefall 通过语音指令直接读取屏幕并执行点击，省去逐条配置流程和手动导航的步骤，适合需要频繁处理界面操作且不愿维护脚本的用户。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集 freefall 仓库的 issue 与讨论，核验用户报告的实际操作场景、误点击频率及人工确认机制。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较手动点击或预先编写脚本，freefall 通过语音指令直接读取屏幕并执行点击、输入和滚动，省去逐条配置流程和手动导航的步骤，适合需要频繁处理界面操作且不愿维护脚本的 macOS 用户。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集 freefall 仓库的 issue 与 discussion，核验用户报告的实际跨应用操作场景、误点击频率及人工确认机制。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>macOS 用户在处理跨应用操作时，用语音下达指令，让代理读取屏幕内容并执行点击、输入和滚动，完成原本需要手动逐步操作的任务。</p>
-      <p>跨应用重复点击和界面导航耗时且易错，用户需要在多个窗口间切换并记住操作路径；公开材料只说明代理能点击、输入和滚动，未提供用户抱怨或操作耗时数据。</p>
+      <p>macOS 用户在需要跨应用完成操作时，用语音下达指令，让代理读取屏幕内容并点击、输入、滚动界面，完成原本需要自己逐步手动点击的任务。</p>
+      <p>跨应用操作需要反复切换窗口、记住界面路径并逐步点击，耗时且易出错；公开材料只说明产品能读屏并执行点击，未提供用户抱怨或误点击数据，痛点强度属工作流结构推理。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决跨应用重复点击和界面导航的负担，用户可用语音让代理读屏并点击，替代手动逐步操作；具体支持范围仍待核验。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较手动点击或预先编写脚本，freefall 通过语音指令直接读取屏幕并执行点击，省去逐条配置流程和手动导航的步骤，适合需要频繁处理界面操作且不愿维护脚本的用户。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集 freefall 仓库的 issue 与讨论，核验用户报告的实际操作场景、误点击频率及人工确认机制。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决跨应用重复点击和界面导航的负担：用户用语音让代理读屏并点击、输入、滚动，替代手动逐步操作；具体支持范围与交付稳定性仍缺公开证据，此为工作流结构推理。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较手动点击或预先编写脚本，freefall 通过语音指令直接读取屏幕并执行点击、输入和滚动，省去逐条配置流程和手动导航的步骤，适合需要频繁处理界面操作且不愿维护脚本的 macOS 用户。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集 freefall 仓库的 issue 与 discussion，核验用户报告的实际跨应用操作场景、误点击频率及人工确认机制。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,28 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决跨应用重复点击和界面导航的负担，用户可用语音让代理读屏并点击，替代手动逐步操作；具体支持范围仍待核验。</p>
+          <p>它解决跨应用重复点击和界面导航的负担：用户用语音让代理读屏并点击、输入、滚动，替代手动逐步操作；具体支持范围与交付稳定性仍缺公开证据，此为工作流结构推理。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料只有产品自述和发布页，缺少用户反馈、采用案例或持续使用证据，无法判断是否形成稳定使用习惯。</p>
+          <p>公开材料只有产品自述与安装说明，缺少用户反馈、采用案例或重复使用证据，无法判断是否形成持续使用；关注度不能替代采用证据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>官网称产品免费且开源，但未披露付费路径或买方；这是判断而非已验证事实，开源项目可能依赖捐赠或后续商业化。</p>
+          <p>项目为 MIT 开源且免费，未披露定价或付费路径；钱可能来自 to C 用户或 to VC 融资，这是判断而非已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>语音加屏幕操作涉及误点击和权限边界，公开材料未说明人工确认机制与失败处理，交付确定性待核验。</p>
+          <p>语音加屏幕操作涉及误点击与系统权限边界，公开材料未说明人工确认机制、失败处理或可核对的操作结果，交付确定性缺证据。</p>
         </article>
       </div>
     </details>
@@ -157,7 +157,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-20。未发现仅限该覆盖范围。 · 2026-12-20</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-21。未发现仅限该覆盖范围。 · 2026-12-21</p>
       </div>
     </div>
   </section>
@@ -183,23 +183,28 @@
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://github.com/walidboulanouar/freefall" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">freefall</span>
-        <span class="row-desc">开源信息 · macOS 用户在处理跨应用操作时打开 freefall，用语音下达指令，代理读取屏幕内容并执行点击，最终完成原本需要手动逐步操作的任务；具体支持哪些应用、交付是否稳定仍待核验。</span>
-        <span class="row-tail">2026-12-15</span>
-      </div></a></li>
       <li><a href="https://freefall.run/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">freefall.run</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
       </div></a></li>
-      <li><a href="http://freefall.purrsia.com/" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">freefall.purrsia.com</span>
+      <li><a href="https://freefall.sh/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">freefall.sh</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
       </div></a></li>
       <li><a href="https://github.com/walidboulanouar/freefall/releases" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">github.com</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://github.com/walidboulanouar/freefall" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">freefall</span>
+        <span class="row-desc">开源信息 · macOS 用户在处理跨应用操作时打开 freefall，用语音下达指令，代理读取屏幕内容并执行点击，最终完成原本需要手动逐步操作的任务；具体支持哪些应用、交付是否稳定仍待核验。</span>
+        <span class="row-tail">2026-12-15</span>
+      </div></a></li>
+      <li><a href="http://freefall.purrsia.com/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">freefall.purrsia.com</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
       </div></a></li>
@@ -261,7 +266,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E6%95%88%E7%8E%87">
-        AI + 效率 共 640 个 →
+        AI + 效率 共 649 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -353,7 +358,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4173 个案例 · 178 份生意判断</span>
+    <span>4219 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-21</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

@@ -83,21 +83,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-20</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-21</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Public materials do not directly describe current multi-agent orchestration practice; observable alternatives are encoding the flow in scheduling code or framework config, and using generic SOP documents to constrain processes manually (ev-81b5cb4d690c039d notes firms use SOPs to manage day-to-day processes).</dd></div>
+      <div><dt>What it replaces</dt><dd>Public materials show the current alternative is manually writing and following standardized procedure documents (SOP systems, ev-699d0477efb5f315), or developers hard-coding step order and routing logic directly in scheduler code; the materials do not specify which orchestration framework is used in multi-agent settings.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>Trend: multi-agent orchestration is shifting from hard-coded framework internals to reviewable text contracts, lowering debugging and handoff costs. Entry: offer a managed execution layer for small teams that frequently restructure agent workflows, billed per task rather than per framework license.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: compared with hard-coding routing and timeouts in scheduling code, SOP.md externalizes rules as a plain-text contract, so changing a flow means editing the document rather than the scheduler, removing the code-change-and-redeploy step; developers who iterate on multi-agent flows would choose it during flow changes.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: compared with hard-coding step order and routing in scheduler code, SOP.md concentrates routing conditions, timeout decay and handoff triggers in one plain-text contract, so flow changes require editing only the document rather than scheduler code, reducing code churn and regression risk; developers who frequently adjust multi-agent flows would therefore choose it during flow iteration.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>AI engineers or platform architects orchestrating three or more AI agents on a multi-step task write a plain-text SOP.md declaring each step&#39;s routing conditions, time-decay rules and handoff triggers, so agents execute the sequence and complete the workflow.</p>
-      <p>Public evidence only shows SOPs are used to standardize processes for consistency and efficiency (ev-83e1e86bcd706494, ev-d6ebc2b434c20e63); it does not record multi-agent orchestration pain. Inferred from the product description: routing rules live inside scheduling code, so changing one route or timeout means editing and redeploying code, and agent handoffs lack explicit triggers.</p>
+      <p>When orchestrating three or more AI agents on a multi-step task, an AI engineer or platform architect needs to write each step&#39;s routing conditions, timeout-decay rules and handoff triggers into a readable plain-text contract so agents execute in the agreed order, and flow changes require editing only the document rather than scheduler code.</p>
+      <p>Public materials only state that SOP-style documents reduce error rates, retain know-how and avoid &#39;blind box&#39; outcomes (ev-754d84d85a222b90); they do not directly record complaints that multi-agent routing conditions and timeout rules are scattered in scheduler code and that flow changes require code edits. Pain intensity is therefore a workflow-structure inference, not user-reported fact.</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -105,7 +105,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>When orchestrating 3+ cooperating AI agents, developers write a single plain-text contract in SOP.md that declares per-step routing conditions, timeout-decay rules, and handoff triggers; agents execute in the agreed sequence, and flow changes are made by editing the document, not scheduler code.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with hard-coding routing and timeouts in scheduling code, SOP.md externalizes rules as a plain-text contract, so changing a flow means editing the document rather than the scheduler, removing the code-change-and-redeploy step; developers who iterate on multi-agent flows would choose it during flow changes.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with hard-coding step order and routing in scheduler code, SOP.md concentrates routing conditions, timeout decay and handoff triggers in one plain-text contract, so flow changes require editing only the document rather than scheduler code, reducing code churn and regression risk; developers who frequently adjust multi-agent flows would therefore choose it during flow iteration.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -158,7 +158,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-20</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-21</p>
       </div>
     </div>
   </section>
@@ -184,6 +184,21 @@ Public information is limited; this view will update as more evidence appears.  
       </div>
     </div>
     <ul class="rows desk-list">
+      <li><a href="https://zhuanlan.zhihu.com/p/8011951781" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">zhuanlan.zhihu.com</span>
+        <span class="row-desc">User pain</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://baike.baidu.com/item/SOP%E4%BD%93%E7%B3%BB/69300619" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">baike.baidu.com</span>
+        <span class="row-desc">User pain</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://zhuanlan.zhihu.com/p/1942962868950655831" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">zhuanlan.zhihu.com</span>
+        <span class="row-desc">User pain</span>
+        <span class="row-tail"></span>
+      </div></a></li>
       <li><a href="https://hooosberg.com/sop/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">SOP.md</span>
         <span class="row-desc">Open-source signal · RFC 2119 plain-text workflow contract, time-decaying routing (trails.log) &amp; 7-tool MCP server for AI agents · Report DOI: 10.5281/zenodo.25184179 | repository stars: 114</span>
@@ -252,7 +267,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1235 in AI + Dev →
+        1246 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -344,7 +359,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4173 cases · 178 business reads</span>
+    <span>4219 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-21</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

@@ -253,3 +253,43 @@
   usage_reason_en: 'Inference: a local AI investigator producing an initial assessment beside the monitoring
     data could remove manual log review and sensitive-data upload; but no public evidence supports the
     product capability, so which users would choose it cannot be confirmed.'
+- id: req-full-sfd-2026-12-21
+  project_slug: sfd
+  level: full
+  reviewed_at: '2026-12-21T01:44:32Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决告警初筛需人工翻查日志、云端分析涉及数据外传的问题，但所引证据均为超流物理学与加密流支付内容，无任何产品自身材料，痛点与交付均无法从公开事实还原。
+    evidence_ids:
+    - ev-ade7de23d4836f67
+    - ev-5e674e25fc9e937b
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Superfluid Defence 官网或仓库 README、部署文档与 issue 讨论，核验本地 AI 调查员的输入格式、调查动作、输出研判与人工确认流程。
+  market: ''
+  job: 安全运维人员在收到告警后，需要读取日志与监控数据，完成初步研判并决定是否升级处置。
+  job_en: Security operations staff receiving an alert must read logs and monitoring data, complete an
+    initial assessment, and decide whether to escalate.
+  pain: 公开材料未提供任何关于告警量、人工翻查日志负担或数据外传顾虑的用户证据；现有证据均为超流物理学与加密流支付协议内容，与安全运维无关。
+  pain_en: No public evidence describes alert volume, manual log-review burden, or data-exfiltration concerns;
+    all cited evidence concerns superfluidity physics or a crypto streaming protocol, unrelated to security
+    operations.
+  current_alternative: 公开材料未记录安全团队当前如何完成告警初筛，无法确认其替代方式。
+  current_alternative_en: Public materials do not record how security teams currently triage alerts, so
+    the existing alternative cannot be established.
+  usage_reason: 无法判断：缺少产品自身的输入格式、调查动作与交付结果说明，无法说明相较旧做法减少了哪一步负担。
+  usage_reason_en: 'Cannot be determined: there is no product-specific description of inputs, investigation
+    actions, or delivered output, so no reduction in effort versus the old approach can be explained.'

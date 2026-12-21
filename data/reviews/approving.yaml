@@ -1362,3 +1362,48 @@
     a real Docker sandbox and forces a pause for Approve at critical nodes, so review happens before the
     action rather than after, with recoverable checkpoints retained; teams that want coding agents on
     real repos but must keep human sign-off would choose it for risky changes or long-running tasks.'
+- id: req-full-approving-2026-12-21
+  project_slug: approving
+  level: full
+  reviewed_at: '2026-12-21T01:41:01Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“让写代码的 AI 在隔离环境里干活，关键节点停下来等人批准才能继续”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该仓库的 issue/discussion 与部署文档，确认是否公开了沙箱隔离、审批节点配置与失败恢复的可复现实测或团队使用反馈。
+  market: ''
+  job: 使用编码 agent 的开发者或团队在让 AI 修改真实代码库时，需要把 agent 放进隔离的 Docker 沙箱执行，在关键节点暂停等待人工批准，并保留可审查、可恢复的交付产物。
+  job_en: Developers or teams using coding agents who, when letting AI modify a real codebase, need the
+    agent to run in an isolated Docker sandbox, pause at critical nodes for human approval, and leave
+    reviewable, recoverable delivery artifacts.
+  pain: 公开说明指向 agent 直接改代码库的风险与不可审查性；推断痛点是：agent 误改文件、越权执行命令或中途失败后难以回滚，人工逐条盯守又拖慢交付，不采用则要承担代码被破坏或变更不可追溯的代价。
+  pain_en: The public description points to the risk and non-reviewability of agents editing a codebase
+    directly; the inferred pain is that agents may mis-edit files, run commands beyond scope, or fail
+    mid-way with no rollback, while watching every step manually slows delivery — not adopting means risking
+    broken code or untraceable changes.
+  current_alternative: 当前做法通常是让 agent 直接在本地仓库运行并靠 git diff 事后检查，或用人工逐步确认、临时容器与脚本自行拼装沙箱和审批环节。
+  current_alternative_en: Today developers typically let the agent run directly in the local repo and
+    inspect git diff afterwards, or hand-assemble sandboxes and approval steps with manual confirmations,
+    ad-hoc containers, and scripts.
+  usage_reason: 推断：相较事后看 git diff 或手工拼沙箱，Approving 把隔离执行、结构化产物交换与关键节点人工批准做成固定流程，减少事后排查误改和手工搭审批这两步负担，因此会在让
+    agent 处理真实仓库、需要可回滚交付时被选用；尚无公开用户反馈证实。
+  usage_reason_en: 'Inference: compared with post-hoc git diff review or hand-built sandboxes, Approving
+    makes isolated execution, structured artifact exchange, and human approval at critical nodes a fixed
+    workflow, cutting the burden of post-hoc debugging of mis-edits and manual approval wiring — so it
+    would be chosen when letting agents work on real repos with recoverable delivery; no public user feedback
+    yet confirms this.'

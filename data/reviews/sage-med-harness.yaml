@@ -376,3 +376,53 @@
     as iteration signals, removing the steps of wrapping medical tools from scratch and manual round-by-round
     evaluation; medical AI engineers who must quickly stand up and keep correcting a specialty agent would
     choose it at project kickoff or during iteration.'
+- id: req-full-sage-med-harness-2026-12-21
+  project_slug: sage-med-harness
+  level: full
+  reviewed_at: '2026-12-21T01:44:23Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决医学 AI 开发者搭建专科智能体时缺少可组合能力与反馈迭代回路的需求；公开说明给出组件发现、组装、任务反馈修正的交付闭环，痛点刚性来自临床任务迭代成本，属工作流结构推理，尚无用户口述证据。
+    evidence_ids:
+    - ev-77ab8a0c0e901df0
+    - ev-3b76f95767d4912f
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从 87 升至 96 后回落至 96，说明开发者社区有持续关注，但收藏与关注不能证明目标用户已把组件库留在工作流中，缺少 issue、讨论或部署案例佐证强场景。
+    evidence_ids:
+    - ev-77ab8a0c0e901df0
+    - ev-34a7f6edafb381d7
+    - ev-3b76f95767d4912f
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或单位经济；作为开源组件生态，钱可能来自医院或医疗 AI 厂商的 to B 采购，也可能是 to VC 叙事，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-77ab8a0c0e901df0
+  - gate: truth
+    status: insufficient
+    reason: 公开说明未给出可复现的部署文档、临床任务评测结果或人工与安全边界说明，交付能否稳定发生尚缺证据；中文生态检索亦未发现相关部署记录。
+    evidence_ids:
+    - ev-77ab8a0c0e901df0
+    - ev-c5ac91ee06fe8789
+  next_validation: 追踪该项目 公开代码仓库 仓库的 issue、discussion 与 README 部署文档，确认是否有具体科室或医疗 AI 团队公开报告使用场景与替代的旧流程。
+  market: ''
+  job: 医学 AI 工程师或临床信息系统开发者在为某科室搭建专科智能体时，需要把临床任务拆成可复用能力组件，并用任务执行结果反复修正智能体行为，最终交付可部署到该科室的智能体。
+  job_en: A medical AI engineer or clinical informatics developer building a specialty agent for a department
+    must decompose clinical tasks into reusable capability components, iteratively correct agent behavior
+    using task execution results, and deliver a deployable agent for that department.
+  pain: 公开材料只说明产品提供组件发现、组装与任务反馈迭代；从工作流结构推断，痛点在于医疗智能体开发缺少可组合的现成能力与可回灌的反馈回路，开发者需自行拼装工具链并手工比对任务结果，迭代成本高且难以复用。
+  pain_en: Public materials only state that the product offers component discovery, assembly and task-feedback
+    iteration; by workflow inference, the pain is that medical agent development lacks composable ready-made
+    capabilities and a feedback loop, so developers must hand-assemble toolchains and manually compare
+    task results, making iteration costly and hard to reuse.
+  current_alternative: 公开材料未说明现有替代；结构上推断开发者目前多以通用智能体框架或自研脚本拼装医疗能力，并靠人工评测或零散日志判断迭代效果。
+  current_alternative_en: Public materials do not name current alternatives; structurally, developers
+    likely assemble medical capabilities from general agent frameworks or custom scripts and judge iteration
+    via manual evaluation or scattered logs.
+  usage_reason: 推断：相较自研拼装，产品把能力发现、组件组装与任务结果回灌做成同一闭环，减少开发者自行搭建评测与修正环节的负担，因此需要快速迭代专科智能体的团队会在搭建初期选择它。
+  usage_reason_en: 'Inference: versus hand-assembled tooling, the product folds capability discovery,
+    component assembly and task-result feedback into one loop, cutting the burden of building evaluation
+    and correction steps, so teams iterating specialty agents quickly would choose it early in development.'

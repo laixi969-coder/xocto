@@ -40,3 +40,50 @@
   usage_reason_en: 'Inference: if Lingxi 2.0 can produce results inside WPS that meet document format
     and data requirements, office workers could skip the post-generation rework step; the material gives
     no specific action or checkable result, so the reason to choose it is not yet sufficient.'
+- id: req-full-ai干活人类返工wps灵犀20盯上了打工人痛点-2-2026-12-21
+  project_slug: ai干活人类返工wps灵犀20盯上了打工人痛点-2
+  level: full
+  reviewed_at: '2026-12-21T01:40:50Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决办公人员在 WPS 中让 AI 产出可直接使用文档的需求，痛点是生成后仍需人工返工格式与内容；WPS 官网确认套件内置 AI 办公能力，任务高频且不返工代价明确，但灵犀2.0具体交付未披露，此为工作流结构推理。
+    evidence_ids:
+    - ev-27f84fd33da41676
+    - ev-e766461d7c28d702
+  - gate: consensus
+    status: insufficient
+    reason: 仅有报道标题提及“打工人痛点”，无用户反馈、客户案例或采用数据；WPS 官网只说明套件内置 AI，无法归因到灵犀2.0的具体场景共识。
+    evidence_ids:
+    - ev-27f84fd33da41676
+    - ev-4f30a1d1e6f54588
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露灵犀2.0定价或付费方式；WPS 套件用户与会员可能是付费方，但这是判断而非已验证事实，缺少可核对的收费路径。
+    evidence_ids:
+    - ev-27f84fd33da41676
+    - ev-e766461d7c28d702
+  - gate: truth
+    status: insufficient
+    reason: 未说明 AI 输出是否可核对、人工确认边界与错误处理方式；WPS 官网仅称内置 AI，无法判断灵犀2.0能否确定性交付可用文档。
+    evidence_ids:
+    - ev-27f84fd33da41676
+    - ev-c637e53e59c0eb44
+  next_validation: 追踪 WPS灵犀2.0 的官网定价、客户案例、公开部署文档及 issue/discussion。
+  market: ''
+  job: 办公人员在 WPS 中处理 Word、表格或演示材料时，让 AI 直接产出可提交的文档内容，而不必在生成后逐段改写格式、事实与结构。
+  job_en: Office workers handling Word, spreadsheet, or presentation files in WPS want AI to produce submission-ready
+    content without manually rewriting format, facts, and structure afterward.
+  pain: 报道标题点出“AI干活，人类返工”，即生成内容仍需人工修正；WPS 官网仅确认套件内置 AI 办公能力，未披露灵犀2.0具体痛点细节，痛点强度属结构推理。
+  pain_en: The report title names the pain of 'AI does the work, humans redo it' — generated content still
+    needs manual fixing; the WPS site only confirms built-in AI office capability and gives no Lingxi
+    2.0 pain details, so pain intensity is a structural inference.
+  current_alternative: 办公人员通常先用通用 AI 生成草稿，再在 WPS 中手工调整格式与内容；公开材料未说明灵犀2.0替代了其中哪一步。
+  current_alternative_en: Office workers typically draft with a general-purpose AI assistant and then
+    manually fix format and content in WPS; public material does not say which step Lingxi 2.0 replaces.
+  usage_reason: 推断：若灵犀2.0能在 WPS 文档上下文内直接产出符合格式与数据要求的结果，用户可省去“生成—复制—手工返工”这一环节，因此会在需要交付正式文档时选择它；材料未给出具体动作或可核对结果。
+  usage_reason_en: 'Inference: if Lingxi 2.0 produces results inside the WPS document context that meet
+    format and data requirements, users skip the generate-copy-rework loop and would choose it when a
+    formal document must be delivered; the material gives no specific action or checkable result.'

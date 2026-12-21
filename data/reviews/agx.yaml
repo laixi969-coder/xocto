@@ -325,3 +325,49 @@
     agx bridges Gemini Web Agent Deep Think into Antigravity subagents, exposes a private HTTPS MCP channel
     via Tailscale, and drives it from a terminal TUI, reducing quota-wait and cross-tool copying; developers
     facing quota limits and valuing private deployment would choose it in local agent workflows.'
+- id: req-full-agx-2026-12-21
+  project_slug: agx
+  level: full
+  reviewed_at: '2026-12-21T01:40:31Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者在本地多 agent 编码时上下文丢失、改动无记录、不可逆操作难叫停的痛点；作者公开陈述了该混乱与旧做法（每终端一 agent、手动回滚），属工作流结构推理，痛点刚性且交付路径可描述。
+    evidence_ids:
+    - ev-6f3a0a97cdc72475
+    - ev-0029ee5b0fc9bfd4
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有作者自述与产品定位，仓库收藏与复刻属关注度；缺少用户评价、issue 或案例证明目标开发者已持续把它留在工作流里。
+    evidence_ids:
+    - ev-6f3a0a97cdc72475
+    - ev-0029ee5b0fc9bfd4
+  - gate: model
+    status: insufficient
+    reason: 公开材料未给出定价页或付费主体，本地工作区可能走个人订阅或团队席位，这是判断而非已验证事实；无收入或采购记录。
+    evidence_ids:
+    - ev-21d3c86d51befea1
+  - gate: truth
+    status: insufficient
+    reason: 产品宣称桥接 Gemini Web Agent 实现两倍配额，但配额机制与合规边界无公开可复现证据；本地运行与人工审阅边界仅见自述，缺部署文档或实测。
+    evidence_ids:
+    - ev-6f3a0a97cdc72475
+  next_validation: 追踪 AGX 官方仓库的 README、issue 与 release 说明，核实配额桥接机制、本地部署方式及是否有用户反馈其被持续用于工单到 PR 的流程。
+  market: ''
+  job: 开发者在本地终端里同时驱动多个 AI 编码 agent 处理 Jira/Linear 工单、仓库与 PR 时，需要把 agent 的改动、理由与可撤销边界集中管理，并完成从工单到提交的闭环。
+  job_en: Developers running multiple AI coding agents locally against Jira/Linear tickets, repos and
+    PRs need the agents' changes, rationale and undo boundaries managed in one place, closing the loop
+    from ticket to commit.
+  pain: 项目作者公开自述：AI 编码 agent 变强后工作流混乱——一个终端一个 agent、没有昨日记忆、没有改动原因记录、也无法在不可逆操作前叫停；这是开发者本人陈述的痛点，非产品功能复述。
+  pain_en: 'The author publicly states the frustration: as coding agents improved, working with them felt
+    chaotic — one agent per terminal, no memory of yesterday''s work, no record of why a change was made,
+    and no clean way to stop it before an irreversible action.'
+  current_alternative: 当前替代是每个 agent 各开一个终端、靠人工记忆与聊天记录拼凑上下文，并手动在 git 中回滚；Gemini API 配额受限时还需自行搭桥接。
+  current_alternative_en: Today developers run one agent per terminal, reconstruct context from memory
+    and chat logs, and roll back manually in git; when Gemini API quota runs out they hand-roll a bridge.
+  usage_reason: 推断：AGX 把工单、仓库与 PR 放进同一本地工作区，agent 先出草稿再由人审阅决定，从而省去在多个终端间搬运上下文和事后手动回滚的步骤；受配额限制又不想暴露公网端点的开发者会因此选择它。
+  usage_reason_en: 'Inference: AGX puts tickets, repos and PRs in one local workspace where the agent
+    drafts and the human reviews before shipping, removing context-shuttling across terminals and manual
+    rollback; developers hitting quota limits who won''t expose public endpoints would choose it.'

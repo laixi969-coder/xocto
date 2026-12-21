@@ -85,3 +85,47 @@
     search and deepfake detection as embeddable Laravel components, so an agency facing misuse can run
     one query to locate sources and assist authenticity judgment, cutting the per-platform search and
     manual comparison steps.'
+- id: req-full-portfolio-guard-laravel-2026-12-21
+  project_slug: portfolio-guard-laravel
+  level: full
+  reviewed_at: '2026-12-21T01:43:52Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决模特照片被假经纪公司盗用后难以溯源与辨伪的问题，旧做法是人工反向搜图，痛点具体；交付是面部搜索与深度伪造检测结果，属结构推理。
+    evidence_ids:
+    - ev-99f2e41fb4b56a6f
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星标与分叉，无用户反馈或客户案例，场景认可度与持续使用未核验。
+    evidence_ids:
+    - ev-99f2e41fb4b56a6f
+    - ev-b36241c563541895
+  - gate: model
+    status: insufficient
+    reason: 未披露定价或收费方式，买方可能是经纪公司，但付费路径未核验。
+    evidence_ids:
+    - ev-99f2e41fb4b56a6f
+  - gate: truth
+    status: insufficient
+    reason: 未说明检测准确性与人工复核边界，交付可靠性无法核对。
+    evidence_ids:
+    - ev-99f2e41fb4b56a6f
+  next_validation: 收集该仓库的部署文档或可复现实测，确认面部搜索与深度伪造检测是否真正集成并可用。
+  market: ''
+  job: 模特或经纪公司在发现照片被假经纪公司冒用后，用该 Laravel 包接入面部搜索与深度伪造检测，查找盗图来源并判断对方是否为假经纪公司。
+  job_en: After finding their photos reused by fake agencies, models or agencies integrate this Laravel
+    package's face search and deepfake detection to locate where the photos are used and judge whether
+    the counterparty is a fake agency.
+  pain: 假经纪公司盗用模特照片招揽客户，模特与经纪公司难以追踪照片流向，也难以辨别对方真伪。
+  pain_en: Fake agencies reuse model photos to attract clients, and models and agencies struggle to trace
+    where their photos go and to tell real from fake counterparties.
+  current_alternative: 人工用搜索引擎反向搜图，或逐平台翻查账号与照片。
+  current_alternative_en: Manually running reverse-image searches or checking accounts and photos platform
+    by platform.
+  usage_reason: 推断：若该包能接入面部搜索与深度伪造检测，经纪公司可把逐平台人工翻查改为一次查询定位盗图来源并据此判断对方真伪，因此会在发现盗图时选择它。
+  usage_reason_en: 'Inference: if the package integrates face search and deepfake detection, agencies
+    could replace platform-by-platform manual checks with one query that locates the source and helps
+    judge whether the counterparty is fake, so they would choose it when misuse is found.'
