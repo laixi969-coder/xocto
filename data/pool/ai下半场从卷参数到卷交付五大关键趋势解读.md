@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE1oWTlFeVpnc25w
 summary: AI下半场：从卷参数到卷交付，五大关键趋势解读 CSDN
 first_seen: '2026-12-21T01:18:00Z'
 last_seen: '2026-12-21T01:18:00Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiZkFVX3lxTFBubC1aZlJLbW1v
 summary: 润建股份股价异动提示：AI、算力业务营收占比较低 东方财富
 first_seen: '2026-11-07T01:57:16Z'
 last_seen: '2026-12-21T01:18:00Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

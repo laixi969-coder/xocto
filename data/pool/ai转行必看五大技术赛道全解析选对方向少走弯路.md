@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE1GUUVCMjkxWHNw
 summary: AI转行必看：五大技术赛道全解析，选对方向少走弯路 CSDN
 first_seen: '2026-12-21T01:18:00Z'
 last_seen: '2026-12-21T01:18:00Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

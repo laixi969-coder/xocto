@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE1janFZNDdqNkFF
 summary: AI 行业日报深度观察：从大模型部署到 Agent 工程化的落地实践 CSDN
 first_seen: '2026-12-21T01:18:00Z'
 last_seen: '2026-12-21T01:18:00Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

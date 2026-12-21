@@ -1,0 +1,42 @@
+- id: req-initial-plugin-usage-monitor-2026-12-21
+  project_slug: plugin-usage-monitor
+  level: initial
+  reviewed_at: '2026-12-21T01:17:27Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决插件调用慢、失败和 token 异常消耗时难以定位的问题，痛点具体，交付是调用记录和问题描述。
+    evidence_ids:
+    - ev-76138d4118f5c4d9
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库关注度，缺少用户反馈或客户案例证明开发者会持续使用。
+    evidence_ids:
+    - ev-76138d4118f5c4d9
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露付费路径或商业交付方式，买方可能是使用 DSH 的团队，但这是推断。
+    evidence_ids:
+    - ev-76138d4118f5c4d9
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明监控数据如何采集、是否覆盖真实调用，也未说明问题描述能否稳定复现故障。
+    evidence_ids:
+    - ev-76138d4118f5c4d9
+  next_validation: 收集该仓库的 README、部署文档或 issue 讨论，确认监控数据来源、安装方式及实际故障排查案例。
+  market: ''
+  job: 使用 DeepSeek Harness 插件的开发者在插件变慢、失败或 LLM 调用循环时，查看调用记录并整理问题描述交给 AI 排查。
+  job_en: Developers using DeepSeek Harness plugins inspect call records and prepare issue descriptions
+    for AI diagnosis when plugins slow down, fail, or LLM calls loop.
+  pain: 插件调用分散在运行过程中，开发者难以判断是哪个插件慢、失败或反复消耗 token，排查时还要手工拼凑日志。
+  pain_en: Plugin calls are scattered across runtime activity, so developers struggle to identify which
+    plugin is slow, failing, or repeatedly burning tokens, and must manually assemble logs when debugging.
+  current_alternative: 查看终端输出、插件日志或手工翻查调用记录，再自行整理问题描述。
+  current_alternative_en: Reading terminal output, plugin logs, or manually searching call records, then
+    writing up the issue description by hand.
+  usage_reason: 推断：它把插件用量、健康状态和 LLM 调用异常集中展示，并允许复制问题信息，减少开发者逐条翻日志和手工整理上下文这一步，因此适合正在调试 DSH 插件故障的开发者。
+  usage_reason_en: 'Inference: it centralizes plugin usage, health, and abnormal LLM calls and lets developers
+    copy issue details, reducing the step of scanning logs and manually assembling context, so it suits
+    developers debugging DSH plugin failures.'

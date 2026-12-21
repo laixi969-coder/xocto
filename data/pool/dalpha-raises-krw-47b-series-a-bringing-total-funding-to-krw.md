@@ -1,6 +1,6 @@
 ---
 slug: dalpha-raises-krw-47b-series-a-bringing-total-funding-to-krw
-name: DALPHA Raises KRW 47B Series A, Bringing Total Funding to KRW 60.3B
+name: DALPHA
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMikgFBVV95cUxOMU10ZGR4ak1X
 summary: DALPHA Raises KRW 47B Series A, Bringing Total Funding to KRW 60.3B Unite.AI
 first_seen: '2026-12-21T01:18:00Z'
 last_seen: '2026-12-21T01:18:00Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# DALPHA Raises KRW 47B Series A, Bringing Total Funding to KRW 60.3B
+# DALPHA
 
 DALPHA Raises KRW 47B Series A, Bringing Total Funding to KRW 60.3B Unite.AI
 

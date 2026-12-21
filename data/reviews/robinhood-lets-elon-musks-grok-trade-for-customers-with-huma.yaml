@@ -1,0 +1,42 @@
+- id: req-initial-robinhood-lets-elon-musks-grok-trade-for-customers-with-huma-2026-12-21
+  project_slug: robinhood-lets-elon-musks-grok-trade-for-customers-with-huma
+  level: initial
+  reviewed_at: '2026-12-21T01:18:00Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决零售投资者盯盘和逐笔下单耗时的问题，AI 直接生成或执行交易动作，痛点具体。
+    evidence_ids:
+    - ev-105dbd8f2ccfda17
+  - gate: consensus
+    status: insufficient
+    reason: 仅有报道标题，缺少客户采用规模、交易量或用户反馈，无法判断共识强度。
+    evidence_ids:
+    - ev-105dbd8f2ccfda17
+  - gate: model
+    status: insufficient
+    reason: 未披露该功能的定价、收费方式或券商与模型方的分成安排。
+    evidence_ids:
+    - ev-105dbd8f2ccfda17
+  - gate: truth
+    status: challenged
+    reason: 关闭人工审批涉及误单、授权和合规边界，报道未说明风控与责任归属，交付确定性存疑。
+    evidence_ids:
+    - ev-105dbd8f2ccfda17
+  next_validation: 收集 Robinhood 官方关于 Grok 交易功能的授权范围、人工审批开关和风控说明页面。
+  market: ''
+  job: 零售投资者在券商账户中处理交易指令时，让 AI 生成或执行买卖操作，并决定是否保留人工确认。
+  job_en: Retail investors handling trade instructions in a brokerage account, letting AI generate or
+    execute orders and deciding whether to keep human confirmation.
+  pain: 手动盯盘和逐笔下单耗时，投资者希望更快响应行情；关闭人工审批后，误单和失控风险上升。
+  pain_en: Manual monitoring and order entry take time, and investors want faster reaction to markets;
+    switching off human approval raises the risk of erroneous or runaway orders.
+  current_alternative: 投资者自行在券商应用下单，或使用条件单、止损单和第三方交易信号。
+  current_alternative_en: Investors place orders themselves in brokerage apps, or use conditional orders,
+    stop-loss orders and third-party trading signals.
+  usage_reason: 推断：相较手动下单，Grok 可直接把自然语言指令转为交易动作，减少盯盘和逐笔输入；但关闭人工审批也意味着用户需接受更高误操作风险，具体授权边界尚待核验。
+  usage_reason_en: 'Inference: compared with manual order entry, Grok can turn natural-language instructions
+    into trade actions, reducing monitoring and keystroke effort; switching off human approval also means
+    accepting higher error risk, and the authorization boundary remains to be verified.'

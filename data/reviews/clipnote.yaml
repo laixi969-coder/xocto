@@ -1,0 +1,43 @@
+- id: req-initial-clipnote-2026-12-21
+  project_slug: clipnote
+  level: initial
+  reviewed_at: '2026-09-07T15:52:45Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 AI 对话随标签页关闭而丢失、结论需重新建立的问题，旧做法是手动复制到笔记或翻找历史，属于工作流推理。
+    evidence_ids:
+    - ev-129708a788e7e6cd
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品页一句说明，没有用户评价、采用或重复使用证据，无法判断是否形成稳定使用习惯。
+    evidence_ids:
+    - ev-129708a788e7e6cd
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与付费路径，买方可能是个人订阅或团队采购，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-129708a788e7e6cd
+  - gate: truth
+    status: insufficient
+    reason: 保存方式、是否支持检索与导出、以及跨平台覆盖范围均未说明，交付确定性无法核对。
+    evidence_ids:
+    - ev-129708a788e7e6cd
+  next_validation: 收集 Clipnote 官方定价页或产品文档，确认保存与检索的具体交付方式及是否收费。
+  market: ''
+  job: 使用 AI 对话助手做研究或写作的人，在关闭标签页或切换会话后，需要找回此前的对话内容与结论，以继续未完成的任务。
+  job_en: People using AI chat assistants for research or writing who need to recover earlier conversations
+    and conclusions after closing a tab or switching sessions, so they can continue unfinished work.
+  pain: AI 对话随标签页关闭而丢失，用户只能重新提问或翻找浏览器历史，之前已经得到的结论和上下文要重新建立。
+  pain_en: AI conversations disappear when the tab closes, forcing users to re-ask or dig through browser
+    history and rebuild conclusions and context they already had.
+  current_alternative: 手动复制粘贴到笔记软件、截图保存，或依赖浏览器历史与聊天平台自带的会话列表。
+  current_alternative_en: Manually copying into note apps, taking screenshots, or relying on browser history
+    and the chat platform's own conversation list.
+  usage_reason: 推断：相较手动复制粘贴，Clipnote 在对话结束时直接保存记录，省去逐段搬运和重新整理上下文这一步，因此频繁在多个 AI 会话间切换的研究与写作人群会在需要回看旧结论时选择它。
+  usage_reason_en: 'Inference: compared with manual copy-paste, Clipnote saves the record at the end of
+    a conversation, removing the step of moving text piece by piece and rebuilding context, so researchers
+    and writers who switch between many AI sessions would choose it when they need to revisit earlier
+    conclusions.'

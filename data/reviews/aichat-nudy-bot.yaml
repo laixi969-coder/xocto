@@ -1,0 +1,42 @@
+- id: req-initial-aichat-nudy-bot-2026-12-21
+  project_slug: aichat-nudy-bot
+  level: initial
+  reviewed_at: '2026-12-21T01:17:27Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决个人用户获得可定制角色陪伴的需求，痛点是想互动但缺少稳定人设与多模态入口；结构上成立，但公开材料未显示用户反馈。
+    evidence_ids:
+    - ev-82bc85c7ef419b75
+  - gate: consensus
+    status: insufficient
+    reason: 仓库有78个星标，只能说明关注度，不能证明持续使用或付费；缺少用户评价和留存证据。
+    evidence_ids:
+    - ev-82bc85c7ef419b75
+  - gate: model
+    status: insufficient
+    reason: 仓库说明为免费平台，未披露付费路径；可能面向个人订阅或创作者托管，但这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-82bc85c7ef419b75
+  - gate: truth
+    status: insufficient
+    reason: 未披露内容安全、人工边界和生成照片的交付稳定性，无法确认承诺能否确定性交付。
+    evidence_ids:
+    - ev-82bc85c7ef419b75
+  next_validation: 收集该仓库的 issue、讨论或发布说明，核验角色配置流程、内容安全边界及是否有用户持续使用反馈。
+  market: ''
+  job: 个人用户在独处或休闲时，与可自定义的虚拟角色进行文字聊天、语音消息互动并获取生成照片，完成陪伴式娱乐。
+  job_en: An individual user chats and exchanges voice messages with a customizable virtual character
+    and receives generated photos during leisure or solitude for companion-style entertainment.
+  pain: 用户希望获得可定制、可持续互动的角色陪伴，但通用聊天工具缺少稳定人设、语音和图像组合，自己搭建又需要技术门槛。
+  pain_en: Users want customizable, ongoing character companionship, but generic chat tools lack a stable
+    persona plus voice and image combination, while building one requires technical effort.
+  current_alternative: 使用通用聊天助手、角色扮演社区或现成陪伴应用，或自行拼接模型与图像工具。
+  current_alternative_en: Using generic chat assistants, role-play communities, existing companion apps,
+    or manually combining models and image tools.
+  usage_reason: 推断：相较自行拼接聊天、语音和图像工具，它把角色设定、对话和生成照片放在同一入口，减少切换工具和配置步骤，适合想快速体验定制角色的个人用户。
+  usage_reason_en: 'Inference: compared with manually combining chat, voice, and image tools, it places
+    persona setup, conversation, and photo generation in one entry point, reducing tool switching and
+    setup steps for individuals wanting to try a custom character quickly.'

@@ -21,7 +21,7 @@ canonical_url: https://qbitai.com/2026/12/518025.html
 summary: 一方客厅养一方机器人，专治买完吃灰
 first_seen: '2026-12-21T01:17:54Z'
 last_seen: '2026-12-21T01:17:54Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

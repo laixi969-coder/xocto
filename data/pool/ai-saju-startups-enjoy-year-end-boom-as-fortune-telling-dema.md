@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxQT1BIRW1OVm52
 summary: AI Saju Startups Enjoy Year-End Boom as Fortune-Telling Demand Surges 조선일보
 first_seen: '2026-12-21T01:18:00Z'
 last_seen: '2026-12-21T01:18:00Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

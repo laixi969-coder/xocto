@@ -1,0 +1,42 @@
+- id: req-initial-vespin-2026-12-21
+  project_slug: vespin
+  level: initial
+  reviewed_at: '2026-12-21T01:17:21Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多代理并行时团队难以追踪任务和产出的问题，旧做法是逐个终端查看并手工同步，结构上成立。
+    evidence_ids:
+    - ev-95c192b90c8abf1f
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 12 分和 16 条社区讨论，能说明有人关注，但没有团队采用或持续使用的证据。
+    evidence_ids:
+    - ev-95c192b90c8abf1f
+  - gate: model
+    status: insufficient
+    reason: 公开材料未说明定价、买方或收费方式，无法判断钱从哪来。
+    evidence_ids:
+    - ev-95c192b90c8abf1f
+  - gate: truth
+    status: insufficient
+    reason: 未说明代理如何接入、产出如何交付以及人工确认边界，承诺能否确定性交付尚不清楚。
+    evidence_ids:
+    - ev-95c192b90c8abf1f
+  next_validation: 收集 Vespin 官方文档或演示，确认编码代理的接入方式、产出交付形式及是否有人工确认环节。
+  market: ''
+  job: 开发团队在多个编码代理并行处理任务时，需要集中查看每个代理的对话、状态和产出，并决定下一步由谁接手。
+  job_en: When several coding agents work in parallel, development teams need to review each agent's conversation,
+    status, and output in one place and decide who takes the next step.
+  pain: 多个代理分散在终端或各自会话中，团队难以追踪谁在做什么、产出在哪里，交接和审阅容易遗漏。
+  pain_en: Agents scattered across terminals or separate sessions make it hard for teams to track who
+    is doing what and where outputs live, so handoffs and reviews are easily missed.
+  current_alternative: 开发者通常在各自终端里运行代理，再用聊天工具或文档手工同步进度和产出。
+  current_alternative_en: Developers typically run agents in their own terminals and manually sync progress
+    and outputs through chat tools or documents.
+  usage_reason: 推断：Vespin 把代理对话和产出集中到共享工作空间，团队不必逐个终端询问进度，可直接在同一处审阅并交接；是否真正减少负担取决于代理接入和产出展示的完整度。
+  usage_reason_en: 'Inference: Vespin centralizes agent conversations and outputs in a shared workspace,
+    so teams need not check each terminal for progress and can review and hand off in one place; whether
+    this reduces burden depends on how completely agents connect and outputs are shown.'

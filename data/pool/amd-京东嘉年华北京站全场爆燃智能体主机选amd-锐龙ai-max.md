@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMijwFBVV95cUxOWXQ3aHNERDdZ
 summary: AMD × 京东嘉年华北京站全场爆燃，智能体主机选AMD 锐龙AI Max 新浪网
 first_seen: '2026-12-21T01:18:00Z'
 last_seen: '2026-12-21T01:18:00Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

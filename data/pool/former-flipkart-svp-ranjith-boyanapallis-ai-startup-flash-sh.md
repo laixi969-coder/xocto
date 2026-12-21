@@ -1,6 +1,6 @@
 ---
 slug: former-flipkart-svp-ranjith-boyanapallis-ai-startup-flash-sh
-name: Former Flipkart SVP Ranjith Boyanapalli’s AI startup Flash shuts down operations
+name: Flash
 builder: ''
 category: ''
 summary_zh: ''
@@ -22,7 +22,7 @@ summary: Former Flipkart SVP Ranjith Boyanapalli’s AI startup Flash shuts down
   Times
 first_seen: '2026-12-21T01:18:00Z'
 last_seen: '2026-12-21T01:18:00Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -33,7 +33,7 @@ sightings:
   kind: news
 ---
 
-# Former Flipkart SVP Ranjith Boyanapalli’s AI startup Flash shuts down operations
+# Flash
 
 Former Flipkart SVP Ranjith Boyanapalli’s AI startup Flash shuts down operations The Economic Times
 

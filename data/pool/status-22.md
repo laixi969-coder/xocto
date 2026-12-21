@@ -21,7 +21,7 @@ canonical_url: https://twitter.com/ylecun/status/2134295429923676256
 summary: It's Time to Declaude
 first_seen: '2026-12-20T00:58:23Z'
 last_seen: '2026-12-21T01:17:21Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

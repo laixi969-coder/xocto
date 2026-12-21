@@ -1,6 +1,6 @@
 ---
 slug: alleria-ai-introduces-priorityengine-and-bsos-intelligence-i
-name: Alleria AI Introduces PriorityEngine and BSOS Intelligence Infrastructure
+name: Alleria AI
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWGYwc28zVnZN
 summary: Alleria AI Introduces PriorityEngine and BSOS Intelligence Infrastructure The Des Moines Register
 first_seen: '2026-12-21T01:18:00Z'
 last_seen: '2026-12-21T01:18:00Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# Alleria AI Introduces PriorityEngine and BSOS Intelligence Infrastructure
+# Alleria AI
 
 Alleria AI Introduces PriorityEngine and BSOS Intelligence Infrastructure The Des Moines Register
 

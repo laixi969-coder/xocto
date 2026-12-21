@@ -22,7 +22,7 @@ summary: 'Meet Noah Shinn: The 24-year-old college dropout whose viral AI assist
   Muse Fortune'
 first_seen: '2026-12-21T01:18:00Z'
 last_seen: '2026-12-21T01:18:00Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

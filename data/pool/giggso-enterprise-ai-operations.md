@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiP0FVX3lxTE94ajU3UU1nSkRn
 summary: Giggso - Enterprise AI Operations yespress.io
 first_seen: '2026-12-21T01:18:00Z'
 last_seen: '2026-12-21T01:18:00Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

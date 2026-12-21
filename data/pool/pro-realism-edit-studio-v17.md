@@ -21,7 +21,7 @@ canonical_url: https://huggingface.co/spaces/ravenrose996688/Pro-Realism-Edit-St
 summary: image editing - supports one or two input images.
 first_seen: '2026-09-06T23:05:56Z'
 last_seen: '2026-09-07T15:53:15Z'
-status: pending_filter
+status: rejected
 sources:
 - huggingface
 sightings:

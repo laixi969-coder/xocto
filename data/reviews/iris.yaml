@@ -1,0 +1,45 @@
+- id: req-initial-iris-2026-12-21
+  project_slug: iris
+  level: initial
+  reviewed_at: '2026-12-21T01:17:27Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决科研人员制作科学插图、图形摘要与信息图并检查配色可访问性的需求，痛点是手工排版耗时且配色不合规会被退回。
+    evidence_ids:
+    - ev-91409155de7e7e63
+  - gate: consensus
+    status: insufficient
+    reason: 仅有开源仓库关注度，缺少科研人员实际使用或期刊投稿场景的反馈，无法判断是否形成采用共识。
+    evidence_ids:
+    - ev-91409155de7e7e63
+  - gate: model
+    status: insufficient
+    reason: 开源免费，未披露付费路径；可能的买方是高校实验室、期刊投稿服务或科研绘图外包商，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-91409155de7e7e63
+  - gate: truth
+    status: insufficient
+    reason: 科学插图需作者确认准确性，配色检查能否达到期刊规范尚缺可复现实测与交付结果证据。
+    evidence_ids:
+    - ev-91409155de7e7e63
+  next_validation: 收集 Iris 仓库的 issue 或 discussion，以及科研人员对其生成图稿与配色检查结果的实际反馈。
+  market: ''
+  job: 科研人员在论文投稿或会议海报阶段，把实验数据、图表和图形摘要需求交给 AI 代理，生成符合期刊要求的科学插图并检查配色可访问性。
+  job_en: At paper submission or conference-poster stage, researchers hand experimental data and figure
+    or graphical-abstract needs to an AI agent to generate journal-ready scientific illustrations and
+    check color accessibility.
+  pain: 科学绘图需要在绘图软件里反复调整版式、配色与可访问性，图形摘要和信息图制作耗时且容易返工，配色不合规还会被期刊退回。
+  pain_en: Scientific figures require repeated layout, color and accessibility adjustments in plotting
+    software; graphical abstracts and infographics are time-consuming and rework-prone, and non-compliant
+    color schemes can be rejected by journals.
+  current_alternative: 研究者通常用 R、Python 绘图脚本配合 Illustrator 或 BioRender 手工排版，再自行检查配色对比度。
+  current_alternative_en: Researchers typically use R or Python plotting scripts with Illustrator or BioRender
+    for manual layout, then check color contrast themselves.
+  usage_reason: 推断：相较在绘图软件里逐步排版，Iris 让 AI 代理直接接收数据与图形摘要需求并产出图稿、同时检查配色可访问性，减少版式调整和合规返工这两步，因此赶投稿或做海报的科研人员会在时间紧时选择它。
+  usage_reason_en: 'Inference: compared with step-by-step layout in plotting software, Iris lets an AI
+    agent take data and graphical-abstract requests and return artwork while checking color accessibility,
+    cutting layout adjustment and compliance rework, so researchers under submission or poster deadlines
+    would choose it.'

@@ -2,17 +2,28 @@
 slug: chinese
 name: chinese
 builder: vedran
-category: ''
-summary_zh: ''
-inspiration: ''
-summary_en: ''
-inspiration_en: ''
+category: AI + 创作
+summary_zh: 作者自述制作了一款关于汉字三千年演变的游戏，可能面向汉字学习者或教师，通过互动方式理解字形变化；具体玩法、AI 是否参与、交付形式和发布平台均未在材料中说明，需核验。
+inspiration: 趋势：文化教育内容正尝试用游戏化互动替代静态字源讲解。切入：可从汉字教学、书法或语文课堂切入，把字形演变做成可玩的历史关卡；但需先确认 AI 在其中的具体作用与付费方。
+summary_en: The builder says they made a game about the 3,000-year evolution of Chinese characters, potentially
+  for learners or teachers to understand script changes interactively; gameplay, whether AI is involved,
+  delivery format and platform are not described and need verification.
+inspiration_en: 'Trend: cultural education content is experimenting with gamified interaction instead
+  of static etymology explanations. Entry: start from Chinese-language teaching, calligraphy or classroom
+  use, turning script evolution into playable historical levels; first confirm AI''s specific role and
+  who pays.'
 priority_review: false
 project_type: new_application
-industries: []
-industries_en: []
-jobs: []
-jobs_en: []
+industries:
+- 教育
+- 游戏
+industries_en:
+- Education
+- Gaming
+jobs:
+- 汉字学习者或教师通过互动游戏理解字形演变
+jobs_en:
+- Chinese-character learners or teachers use an interactive game to understand script evolution
 regions: []
 regions_en: []
 open_source: false
@@ -21,7 +32,7 @@ canonical_url: https://chinese.vedranb.com
 summary: I made a game about the 3k-year evolution of Chinese characters
 first_seen: '2026-11-02T01:31:06Z'
 last_seen: '2026-12-21T01:18:00Z'
-status: pending_filter
+status: watching
 sources:
 - hackernews
 - newssearch

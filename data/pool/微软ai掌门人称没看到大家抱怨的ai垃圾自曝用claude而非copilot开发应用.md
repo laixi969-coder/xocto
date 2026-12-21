@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMijAFBVV95cUxQWEotSmZJcjhn
 summary: 微软AI掌门人称没看到大家抱怨的“AI垃圾”，自曝用Claude而非Copilot开发应用 Sohu
 first_seen: '2026-12-21T01:18:00Z'
 last_seen: '2026-12-21T01:18:00Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -22,7 +22,7 @@ summary: "### Patch Changes\n\n- Updated dependencies [645ac88]\n- Updated depen
   \ @ai-sdk/provider-utils@5.0.97\n  - @ai-sdk/openai-compatible@3.0.110"
 first_seen: '2026-12-21T01:17:27Z'
 last_seen: '2026-12-21T01:17:27Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

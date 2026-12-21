@@ -1,0 +1,43 @@
+- id: req-initial-cancel-without-pain-2026-12-21
+  project_slug: cancel-without-pain
+  level: initial
+  reviewed_at: '2026-12-21T01:17:21Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决消费者取消订阅和退款争议时找不到入口、不会写申诉的具体任务，旧做法是逐站搜索和手写，痛点明确。
+    evidence_ids:
+    - ev-383f0c7c77fd10a8
+  - gate: consensus
+    status: insufficient
+    reason: 社区讨论显示有人关注，但未提供采用规模、重复使用或用户反馈，无法判断是否形成稳定使用。
+    evidence_ids:
+    - ev-383f0c7c77fd10a8
+  - gate: model
+    status: insufficient
+    reason: 仓库未说明收费方式或买方，公开材料也未显示 AI 在入口检索或争议话术生成中的具体作用。
+    evidence_ids:
+    - ev-383f0c7c77fd10a8
+  - gate: truth
+    status: insufficient
+    reason: 清单和话术能否持续更新、是否覆盖真实取消流程及退款结果均未披露，交付确定性缺少证据。
+    evidence_ids:
+    - ev-383f0c7c77fd10a8
+  next_validation: 收集该仓库的 README、issue 或更新记录，核验 51 个取消链接的维护状态、退款话术的实际使用反馈，以及是否包含 AI 生成或处理流程。
+  market: ''
+  job: 消费者在取消订阅或申请退款时，需要找到直接取消入口并撰写争议说明，以完成退订或追回款项。
+  job_en: Consumers cancelling subscriptions or requesting refunds need to locate direct cancellation
+    links and draft dispute statements to complete cancellation or recover payments.
+  pain: 取消入口常被隐藏，退款争议需要反复查找入口并组织说明，消费者容易在流程中放弃。
+  pain_en: Cancellation links are often hidden, and refund disputes require repeated searching for entry
+    points and organizing explanations, so consumers easily give up mid-process.
+  current_alternative: 消费者通常自行搜索客服页面、翻找邮件或手动撰写申诉，缺少集中入口和现成话术。
+  current_alternative_en: Consumers usually search support pages, dig through emails or write appeals
+    manually, without a centralized entry list or ready-made scripts.
+  usage_reason: 推断：该清单把分散的取消入口和争议话术集中起来，减少消费者逐站查找和从零撰写申诉的步骤，因此遇到难取消的订阅或退款争议时可能选择它；仓库未提供 AI 处理或持续使用证据。
+  usage_reason_en: 'Inference: the list centralizes scattered cancellation links and dispute scripts,
+    reducing the steps of searching site by site and writing appeals from scratch, so consumers facing
+    hard-to-cancel subscriptions or refund disputes may choose it; the repository provides no evidence
+    of AI processing or sustained use.'

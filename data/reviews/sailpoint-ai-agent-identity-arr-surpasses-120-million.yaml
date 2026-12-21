@@ -1,0 +1,42 @@
+- id: req-initial-sailpoint-ai-agent-identity-arr-surpasses-120-million-2026-12-21
+  project_slug: sailpoint-ai-agent-identity-arr-surpasses-120-million
+  level: initial
+  reviewed_at: '2026-12-21T01:18:00Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 AI 代理权限扩散和越权访问难追踪的问题，企业安全团队有明确治理任务。
+    evidence_ids:
+    - ev-96287542941d9784
+  - gate: consensus
+    status: supported
+    reason: AI 代理身份业务 ARR 超过 1.2 亿美元，说明已有企业客户持续付费采用。
+    evidence_ids:
+    - ev-96287542941d9784
+  - gate: model
+    status: supported
+    reason: ARR 数据表明存在可重复的企业订阅收入，但具体定价和合同结构未披露。
+    evidence_ids:
+    - ev-96287542941d9784
+  - gate: truth
+    status: insufficient
+    reason: 报道未说明权限回收、审计交付和人工确认边界，需核验产品能否确定性执行最小权限。
+    evidence_ids:
+    - ev-96287542941d9784
+  next_validation: 收集 SailPoint 官方关于 AI 代理身份管理的产品文档、权限回收机制和客户案例页面。
+  market: ''
+  job: 企业安全与 IT 管理员在部署 AI 代理时，管理代理身份、权限授予和访问审计，确保代理只能访问被授权的系统与数据。
+  job_en: Enterprise security and IT administrators deploying AI agents, managing agent identities, permission
+    grants and access audits so agents reach only authorized systems and data.
+  pain: AI 代理需要独立身份和权限，若沿用人工账号或宽泛授权，权限扩散和越权访问难以追踪。
+  pain_en: AI agents need their own identities and permissions; reusing human accounts or broad grants
+    makes permission sprawl and unauthorized access hard to trace.
+  current_alternative: 企业用现有身份管理、人工审批和脚本化权限配置来管理代理访问。
+  current_alternative_en: Enterprises manage agent access with existing identity management, manual approvals
+    and scripted permission configuration.
+  usage_reason: 推断：相较人工审批和脚本配置，SailPoint 把代理身份、权限授予与访问审计集中管理，减少逐项配置和事后追查的负担；已有 1.2 亿美元 ARR 表明企业愿意为此付费。
+  usage_reason_en: 'Inference: compared with manual approvals and scripted configuration, SailPoint centralizes
+    agent identity, permission grants and access audits, reducing item-by-item setup and after-the-fact
+    tracing; the $120 million ARR shows enterprises pay for it.'

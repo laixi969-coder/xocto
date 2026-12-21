@@ -21,7 +21,7 @@ canonical_url: https://qbitai.com/2026/12/518072.html
 summary: 俄罗斯方块专治顶级AI
 first_seen: '2026-12-21T01:17:54Z'
 last_seen: '2026-12-21T01:17:54Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

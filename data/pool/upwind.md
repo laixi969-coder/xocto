@@ -21,7 +21,7 @@ canonical_url: https://producthunt.com/products/upwind
 summary: Open-source Next.js runtime for Cloudflare Workers
 first_seen: '2026-12-21T01:17:21Z'
 last_seen: '2026-12-21T01:17:21Z'
-status: pending_filter
+status: rejected
 sources:
 - producthunt
 sightings:

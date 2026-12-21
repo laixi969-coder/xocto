@@ -1,0 +1,42 @@
+- id: req-initial-kb-financial-holds-employee-ai-agent-competition-applies-win-2026-12-21
+  project_slug: kb-financial-holds-employee-ai-agent-competition-applies-win
+  level: initial
+  reviewed_at: '2026-09-07T15:53:24Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决银行内部重复性材料处理依赖人工的问题，一线员工提出代理方案并落地，痛点具体；但涉及岗位与材料未披露。
+    evidence_ids:
+    - ev-1f349c52e59ac127
+  - gate: consensus
+    status: insufficient
+    reason: 仅有竞赛举办与获奖项目投入工作的报道，没有参与人数、采用范围或员工反馈，场景共识强度不明。
+    evidence_ids:
+    - ev-1f349c52e59ac127
+  - gate: model
+    status: insufficient
+    reason: 由集团内部推动，成本与收益归属在内部，公开材料未说明预算、计价或是否形成对外采购路径。
+    evidence_ids:
+    - ev-1f349c52e59ac127
+  - gate: truth
+    status: insufficient
+    reason: 未披露获奖项目的具体交付结果、人工复核边界与是否持续使用，确定性交付尚无法核对。
+    evidence_ids:
+    - ev-1f349c52e59ac127
+  next_validation: 查找KB金融集团官方新闻稿或年报中关于该竞赛获奖项目落地范围、涉及岗位与交付结果的披露。
+  market: ''
+  job: 银行一线员工在日常业务中遇到重复性材料处理环节，需要提出并落地一个能替代手工步骤的AI代理方案。
+  job_en: Frontline bank employees facing repetitive material-handling steps in daily operations need
+    to propose and deploy an AI agent that replaces manual steps.
+  pain: 银行内部流程中大量重复性材料处理依赖人工，一线员工最清楚卡点，但缺少把痛点转成可用工具的通道。
+  pain_en: Much repetitive material handling in bank processes relies on manual work; frontline staff
+    know the bottlenecks best but lack a channel to turn pain points into usable tools.
+  current_alternative: 由IT部门统一排期开发，或采购通用办公软件，一线需求往往排队等待或被通用工具覆盖不到。
+  current_alternative_en: Central IT scheduling development, or buying generic office software, with frontline
+    needs queued or left uncovered by generic tools.
+  usage_reason: 推断：竞赛机制让员工直接提交贴近自身岗位的代理方案，获奖项目再进入实际流程，减少了需求从一线传到IT再排期的中间环节，因此银行内部流程负责人会选择这种方式试点。
+  usage_reason_en: 'Inference: the competition lets employees submit agent proposals close to their own
+    roles and moves winners into real processes, cutting the handoff from frontline to IT scheduling,
+    so internal process owners would choose this route for pilots.'

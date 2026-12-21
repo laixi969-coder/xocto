@@ -21,7 +21,7 @@ canonical_url: https://github.com/Ngln01ennn/unbanned
 summary: Run Claude Code, Codex, Cline, and Cursor for $0 on free AI API tiers with automatic failover.
 first_seen: '2026-12-14T10:01:34Z'
 last_seen: '2026-12-21T01:17:27Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

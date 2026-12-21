@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMijAFBVV95cUxPR3RWR1FXeWwy
 summary: EARNINGS_CALL_TRANSCRIPT_TITLE_FORMATTED Yahoo Finance
 first_seen: '2026-11-05T02:30:34Z'
 last_seen: '2026-12-21T01:18:00Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

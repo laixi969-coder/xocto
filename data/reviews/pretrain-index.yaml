@@ -1,0 +1,43 @@
+- id: req-initial-pretrain-index-2026-12-21
+  project_slug: pretrain-index
+  level: initial
+  reviewed_at: '2026-12-21T01:17:27Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决预训练规格与来源分散、难以比较和核验的问题，交付是结构化知识库与可查询关系。
+    evidence_ids:
+    - ev-975c9118bc1eded2
+  - gate: consensus
+    status: insufficient
+    reason: 仓库关注度较高，但缺少研究团队实际采用、引用或持续使用的公开证据。
+    evidence_ids:
+    - ev-975c9118bc1eded2
+  - gate: model
+    status: insufficient
+    reason: 未披露定价或商业服务方式，买方可能是研发团队或研究机构，但这是推断。
+    evidence_ids:
+    - ev-975c9118bc1eded2
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明来源如何持续核验、数据更新频率及错误纠正机制，交付确定性尚不明确。
+    evidence_ids:
+    - ev-975c9118bc1eded2
+  next_validation: 收集该项目的 README、数据更新记录或 issue 讨论，确认来源核验流程、更新频率及 API 使用案例。
+  market: ''
+  job: 预训练研究人员在调研模型规格、实验室集群和来源时，检索知识库与关系图并核对引用。
+  job_en: Pretraining researchers search a knowledge base and graph and verify citations when surveying
+    model specs, lab fleets, and sources.
+  pain: 模型规格、实验室集群和来源分散在论文、公告与网页中，研究人员需要反复查找并核对引用，难以形成可比较的结构化视图。
+  pain_en: Model specs, lab fleets, and sources are scattered across papers, announcements, and web pages,
+    forcing researchers to repeatedly search and verify citations and making a comparable structured view
+    hard to build.
+  current_alternative: 手工搜索论文和公告、维护表格或笔记，并逐条核对来源链接。
+  current_alternative_en: Manually searching papers and announcements, maintaining spreadsheets or notes,
+    and checking source links one by one.
+  usage_reason: 推断：它把规格、关系和已核验来源组织成可检索的知识库，并通过 API 或 MCP 返回结果，减少研究人员逐条搜集和拼接资料这一步，因此适合需要快速比较模型与实验室信息的研发或研究团队。
+  usage_reason_en: 'Inference: it organizes specs, relationships, and verified sources into a searchable
+    knowledge base and returns results through API or MCP, reducing the step of collecting and stitching
+    material by hand, so it suits R&D or research teams comparing models and labs.'

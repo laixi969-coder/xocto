@@ -1,6 +1,6 @@
 ---
 slug: qbe-launches-film-and-tv-errors-and-omissions-cover-with-tru
-name: QBE launches film and TV errors and omissions cover with true occurrence wording
+name: QBE
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMi5gFBVV95cUxQelNSRTVuM2hZ
 summary: QBE launches film and TV errors and omissions cover with true occurrence wording Insurance Business
 first_seen: '2026-12-21T01:18:00Z'
 last_seen: '2026-12-21T01:18:00Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# QBE launches film and TV errors and omissions cover with true occurrence wording
+# QBE
 
 QBE launches film and TV errors and omissions cover with true occurrence wording Insurance Business
 

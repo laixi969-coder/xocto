@@ -1,0 +1,42 @@
+- id: req-initial-motionscript-2026-12-21
+  project_slug: motionscript
+  level: initial
+  reviewed_at: '2026-12-21T01:17:21Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图服务动态图形制作，但材料未说明具体输入、动作、交付及旧流程痛点，价值结构尚不能还原。
+    evidence_ids:
+    - ev-c5e2cc8d7f1d1d10
+  - gate: consensus
+    status: insufficient
+    reason: 仅有少量社区讨论，未提供用户反馈、采用案例或持续使用证据。
+    evidence_ids:
+    - ev-c5e2cc8d7f1d1d10
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价、付费路径或商业交付方式，买方与收入模式不明。
+    evidence_ids:
+    - ev-c5e2cc8d7f1d1d10
+  - gate: truth
+    status: insufficient
+    reason: 未说明 AI 代理如何调用、人工如何确认以及输出是否可编辑，交付确定性无法判断。
+    evidence_ids:
+    - ev-c5e2cc8d7f1d1d10
+  next_validation: 收集 Motionscript 官方文档或仓库 README 中的输入格式、输出工程文件、AI 代理调用方式和可复现实例。
+  market: ''
+  job: 视频编辑或营销人员在制作动态图形时，需要把脚本或素材转成可编辑动画，并让 AI 代理参与生成与修改。
+  job_en: Video editors or marketers producing motion graphics need to turn scripts or assets into editable
+    animation and let AI agents participate in generation and revision.
+  pain: 公开材料只说明项目定位，未说明旧流程中哪一步耗时、出错或需要返工，因此具体痛点尚未识别。
+  pain_en: Public materials only state the project positioning and do not identify which step in the old
+    workflow is slow, error-prone, or requires rework, so the specific pain is not yet identified.
+  current_alternative: 可能使用 After Effects、Motion 或代码化动画工具，但候选材料未说明 Motionscript 替代哪一步。
+  current_alternative_en: After Effects, Motion, or code-based animation tools may be used, but the candidate
+    materials do not say which step Motionscript replaces.
+  usage_reason: 推断：若它能让 AI 代理直接生成或修改可编辑动画工程，用户可能减少手工搭建关键帧的步骤；但公开材料未给出可核对的结果，尚不能确认选择理由。
+  usage_reason_en: 'Inference: if it lets AI agents directly generate or revise editable animation projects,
+    users may reduce manual keyframe setup; however, public materials provide no verifiable result, so
+    the reason to choose it cannot yet be confirmed.'

@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiakFVX3lxTFByMHF4M3Q4eE55
 summary: AI融资热潮下的投资人：“不迅速决策，机会就没有了” 大河财立方
 first_seen: '2026-09-07T03:34:59Z'
 last_seen: '2026-11-20T03:16:32Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

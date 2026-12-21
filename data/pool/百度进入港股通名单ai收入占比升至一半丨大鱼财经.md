@@ -1,6 +1,6 @@
 ---
 slug: 百度进入港股通名单ai收入占比升至一半丨大鱼财经
-name: 百度进入港股通名单：AI收入占比升至一半丨大鱼财经
+name: 百度
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMijwFBVV95cUxNdVJmNnBBanhQ
 summary: 百度进入港股通名单：AI收入占比升至一半丨大鱼财经 Sohu
 first_seen: '2026-09-07T01:56:04Z'
 last_seen: '2026-09-07T15:53:24Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# 百度进入港股通名单：AI收入占比升至一半丨大鱼财经
+# 百度
 
 百度进入港股通名单：AI收入占比升至一半丨大鱼财经 Sohu
 

@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiggNBVV95cUxQVXF5dnlmOFZ0
 summary: 'From Prompt to Production: Designing Furniture at the Speed of AI with Autodesk Fusion Autodesk'
 first_seen: '2026-12-21T01:18:00Z'
 last_seen: '2026-12-21T01:18:00Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

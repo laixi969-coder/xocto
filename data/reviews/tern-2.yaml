@@ -1,0 +1,37 @@
+- id: req-initial-tern-2-2026-12-21
+  project_slug: tern-2
+  level: initial
+  reviewed_at: '2026-12-21T01:17:27Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 候选只说明终端接入了工作区，未说明相较现有终端加代理组合减少了哪一步负担。
+    evidence_ids:
+    - ev-ca992407312021d2
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：价值不成立。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 未进入：价值不成立。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值不成立。
+    evidence_ids: []
+  next_validation: 官方页面或仓库文档是否说明工作区上下文的具体输入、执行动作与交付结果。
+  market: ''
+  job: 开发者在终端里切换项目时，需要把工作区上下文接入命令行以完成编码任务。
+  job_en: Developers switching projects in the terminal need workspace context wired into the command
+    line to complete coding tasks.
+  pain: 候选未说明现有终端与代理组合在哪一步造成负担。
+  pain_en: The candidate does not state which step of existing terminal-plus-agent setups causes burden.
+  current_alternative: 开发者通常用终端配合独立编码代理或编辑器内助手完成同一任务。
+  current_alternative_en: Developers typically combine a terminal with a separate coding agent or an in-editor
+    assistant for the same task.
+  usage_reason: 推断：把工作区上下文直接接入终端可能减少在窗口间复制路径和上下文的动作，但缺少具体动作与结果证据。
+  usage_reason_en: 'Inference: wiring workspace context into the terminal may reduce copying paths and
+    context between windows, but concrete actions and outcome evidence are missing.'

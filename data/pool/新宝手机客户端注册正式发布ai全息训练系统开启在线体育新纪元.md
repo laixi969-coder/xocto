@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiTkFVX3lxTE9QRGN0VHVkYWY2
 summary: 新宝手机客户端注册正式发布AI全息训练系统，开启在线体育新纪元 体坛加
 first_seen: '2026-09-06T22:56:09Z'
 last_seen: '2026-09-07T15:53:24Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

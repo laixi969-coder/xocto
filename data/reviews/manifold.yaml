@@ -79,3 +79,48 @@
   usage_reason: 无法从现有证据说明用户为何会选择 Chicane；缺少产品说明、部署方式或用户反馈来支撑采用动机。
   usage_reason_en: Existing evidence cannot explain why users would choose Chicane; product documentation,
     deployment details, or user feedback supporting adoption motivation are missing.
+- id: req-initial-manifold-2026-12-21
+  project_slug: manifold
+  level: initial
+  reviewed_at: '2026-12-21T01:17:21Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决安全团队在互联网 Web 服务上识别并干扰自动化攻击流量的需求，痛点具体；但 Chicane 的具体机制与效果尚未披露。
+    evidence_ids:
+    - ev-581ddfe0a243859f
+    - ev-5ef066d4a7c9dd38
+  - gate: consensus
+    status: insufficient
+    reason: 仅有开源发布与社区讨论热度，缺少安全团队采用、部署案例或用户反馈，无法判断共识是否形成。
+    evidence_ids:
+    - ev-581ddfe0a243859f
+  - gate: model
+    status: insufficient
+    reason: 开源项目可能通过企业版、托管服务或支持合同收费，但候选材料未披露定价、买方或付费路径。
+    evidence_ids:
+    - ev-581ddfe0a243859f
+  - gate: truth
+    status: insufficient
+    reason: 未提供拦截效果、误报率、部署文档或安全边界，无法核验其能否确定性交付防护结果。
+    evidence_ids:
+    - ev-581ddfe0a243859f
+  next_validation: 收集 Chicane 的官方仓库文档、部署说明与可复现实测结果，核验其识别和干扰自动化攻击流量的机制与效果。
+  market: ''
+  job: 安全团队在部署面向互联网的 Web 服务时，需要识别并干扰自动化攻击流量，以保护应用和账号。
+  job_en: Security teams deploying internet-facing web services need to identify and disrupt automated
+    attack traffic to protect applications and accounts.
+  pain: 自动化攻击流量会持续探测、撞库或滥用接口，安全团队若只靠人工看日志和静态规则，难以及时区分正常流量与攻击流量。
+  pain_en: Automated attack traffic continuously probes, credential-stuffs, or abuses endpoints; relying
+    on manual log review and static rules makes it hard to distinguish legitimate traffic from attacks
+    in time.
+  current_alternative: 常见替代是 WAF、限流、验证码和人工日志分析；候选材料未说明 Chicane 与这些做法的具体差异。
+  current_alternative_en: Common alternatives are WAFs, rate limiting, CAPTCHAs, and manual log analysis;
+    the candidate material does not explain how Chicane differs from these approaches.
+  usage_reason: 推断：若 Chicane 能以诱饵或干扰方式让自动化攻击者消耗时间并暴露行为，安全团队可减少逐条分析日志和反复调整静态规则的工作；但候选材料未给出机制与效果，选择理由尚不能作为事实陈述。
+  usage_reason_en: 'Inference: if Chicane can use decoys or disruption to make automated attackers waste
+    time and reveal behavior, security teams could reduce manual log analysis and repeated static-rule
+    tuning; however, the candidate material gives no mechanism or results, so this rationale cannot be
+    stated as fact.'

@@ -22,7 +22,7 @@ summary: VeriServe Advances Software Quality Through AI, Automotive Expertise an
   The Worldfolio
 first_seen: '2026-09-07T00:05:21Z'
 last_seen: '2026-09-07T15:53:24Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

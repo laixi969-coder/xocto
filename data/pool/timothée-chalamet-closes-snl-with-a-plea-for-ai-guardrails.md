@@ -22,7 +22,7 @@ summary: Timothée Chalamet ended his fourth stint hosting “Saturday NIght Liv
   to the AI industry.
 first_seen: '2026-12-21T01:17:54Z'
 last_seen: '2026-12-21T01:17:54Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMieEFVX3lxTFB4X21lck5PbWlz
 summary: 【企业动态】这家AI企业完成C轮整体融资 新浪财经
 first_seen: '2026-09-06T22:55:00Z'
 last_seen: '2026-09-07T15:53:24Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -22,7 +22,7 @@ summary: Martin Casado has gone so all-in on AI that he's building a persistent 
   and he's turned his house over to Grokbot and letting it build a "Weird Science" home.
 first_seen: '2026-12-21T01:17:54Z'
 last_seen: '2026-12-21T01:17:54Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

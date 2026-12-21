@@ -21,7 +21,7 @@ canonical_url: https://github.com/jeboldman-rgb/hyper-palace-4d
 summary: Real-time 4D walkthrough in one HTML file
 first_seen: '2026-12-21T01:17:21Z'
 last_seen: '2026-12-21T01:17:21Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

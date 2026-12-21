@@ -23,7 +23,7 @@ summary: NEPCON ASIA 2026 Shenzhen to Showcase 200+ New Product Launches and Nex
   Manufacturing Electronics Media
 first_seen: '2026-09-07T04:07:29Z'
 last_seen: '2026-09-07T15:53:24Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

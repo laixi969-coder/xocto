@@ -1,0 +1,42 @@
+- id: req-initial-xibe-2026-12-21
+  project_slug: xibe
+  level: initial
+  reviewed_at: '2026-12-21T01:17:21Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决编码代理启动慢、占内存高的问题，旧做法是忍受较重代理的等待，痛点具体。
+    evidence_ids:
+    - ev-75a8b4544590ee4f
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 5 分且无评论，没有采用或持续使用证据。
+    evidence_ids:
+    - ev-75a8b4544590ee4f
+  - gate: model
+    status: insufficient
+    reason: 开源项目，公开材料未说明定价、付费路径或商业授权方式。
+    evidence_ids:
+    - ev-75a8b4544590ee4f
+  - gate: truth
+    status: insufficient
+    reason: 未说明代码修改的准确性和人工确认边界，交付确定性尚不清楚。
+    evidence_ids:
+    - ev-75a8b4544590ee4f
+  next_validation: 收集 Xibe 仓库的 issue 与使用文档，确认代码修改任务的准确性和人工确认方式。
+  market: ''
+  job: 开发者在资源受限的机器或需要频繁调用编码代理时，用 Xibe 处理代码修改任务，希望快速启动并减少内存占用。
+  job_en: Developers on resource-constrained machines or who invoke coding agents frequently use Xibe
+    for code-editing tasks, expecting fast startup and low memory use.
+  pain: 现有编码代理启动慢、占用内存高，在低配机器或高频调用时拖慢开发节奏。
+  pain_en: Existing coding agents start slowly and use much memory, slowing development on low-spec machines
+    or under frequent invocation.
+  current_alternative: 开发者通常使用较重的编码代理或编辑器插件，忍受启动等待和内存占用。
+  current_alternative_en: Developers typically use heavier coding agents or editor plugins and tolerate
+    startup waits and memory use.
+  usage_reason: 推断：Xibe 以 47 毫秒启动和 21MB 内存运行，减少等待和资源占用，适合低配机器或高频调用场景；但仅凭性能指标不足以说明用户会持续选择它。
+  usage_reason_en: 'Inference: Xibe starts in 47 milliseconds and runs in 21MB of RAM, reducing waits
+    and resource use for low-spec machines or frequent invocation; performance metrics alone do not show
+    users will keep choosing it.'

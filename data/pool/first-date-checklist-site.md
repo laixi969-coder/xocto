@@ -24,7 +24,7 @@ summary: 'Dating Safety Notes: static HTML page. Our checklist before meeting so
   liveness across platforms for identity verificatio'
 first_seen: '2026-12-21T01:17:27Z'
 last_seen: '2026-12-21T01:17:27Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

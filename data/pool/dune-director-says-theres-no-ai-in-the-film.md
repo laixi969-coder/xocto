@@ -21,7 +21,7 @@ canonical_url: https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai
 summary: '"If it replaces human creativity, then there''s a problem."'
 first_seen: '2026-12-21T01:17:54Z'
 last_seen: '2026-12-21T01:17:54Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiREFVX3lxTE9rQnpac054R3lZ
 summary: Oren Gabay - Co-founder and CEO, OpenLM yespress.io
 first_seen: '2026-12-21T01:18:00Z'
 last_seen: '2026-12-21T01:18:00Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

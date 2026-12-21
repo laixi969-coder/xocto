@@ -1,11 +1,14 @@
 ---
 slug: ai威胁传统加密体系微软高管称关乎存亡年内两度提前后量子加密部署-2
-name: AI威胁传统加密体系，微软高管称“关乎存亡”！年内两度提前“后量子加密”部署
+name: 微软后量子加密部署
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: 微软高管称AI对传统加密体系构成存亡级威胁，并在年内两度提前后量子加密部署。该变化意味着AI应用的安全与合规成本上升，企业需在交付中纳入后量子迁移，安全能力成为AI竞争的新约束。
 inspiration: ''
-summary_en: ''
+summary_en: Microsoft executives said AI poses an existential threat to traditional encryption and moved
+  its post-quantum encryption deployment forward twice within the year. The change implies higher security
+  and compliance costs for AI applications, requiring enterprises to fold post-quantum migration into
+  delivery and making security a new constraint on AI competition.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -21,7 +24,7 @@ canonical_url: https://news.google.com/rss/articles/CBMitgFBVV95cUxPcklQc2xfNXNO
 summary: AI威胁传统加密体系，微软高管称“关乎存亡”！年内两度提前“后量子加密”部署 富途牛牛
 first_seen: '2026-12-21T01:18:00Z'
 last_seen: '2026-12-21T01:18:00Z'
-status: pending_filter
+status: market_context
 sources:
 - newssearch
 sightings:
@@ -32,7 +35,7 @@ sightings:
   kind: news
 ---
 
-# AI威胁传统加密体系，微软高管称“关乎存亡”！年内两度提前“后量子加密”部署
+# 微软后量子加密部署
 
 AI威胁传统加密体系，微软高管称“关乎存亡”！年内两度提前“后量子加密”部署 富途牛牛
 

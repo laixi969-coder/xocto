@@ -1,0 +1,42 @@
+- id: req-initial-airuncode-2026-12-21
+  project_slug: airuncode
+  level: initial
+  reviewed_at: '2026-09-07T15:52:45Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者并行运行多个本地编码代理时的任务切换和进度查看问题；旧做法是手动开多个终端，结构上成立。
+    evidence_ids:
+    - ev-427f06fe94d012cb
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品定位描述，没有用户评价、采用规模或持续使用证据，无法判断开发者是否形成稳定工作流。
+    evidence_ids:
+    - ev-427f06fe94d012cb
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、买方或收费方式；可能面向个人开发者或团队订阅，但这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-427f06fe94d012cb
+  - gate: truth
+    status: insufficient
+    reason: 未说明任务隔离、改动汇总和人工确认机制，无法核验并行代理的结果是否可靠交付。
+    evidence_ids:
+    - ev-427f06fe94d012cb
+  next_validation: 收集产品官网或文档中的任务编排、隔离环境和改动审查说明，并查找公开用户反馈。
+  market: ''
+  job: 开发者在本地同时处理多个代码任务时，需要启动、切换并查看多个编码代理的进度与结果，以完成代码修改和验证。
+  job_en: When handling multiple coding tasks locally, a developer needs to launch, switch between, and
+    review the progress and results of several coding agents to complete code changes and verification.
+  pain: 多个编码代理并行时，开发者要在终端、编辑器和不同会话间反复切换，容易漏看失败任务或混淆改动来源。
+  pain_en: With multiple coding agents running in parallel, developers repeatedly switch among terminals,
+    editors, and sessions, risking missed failures or confused change origins.
+  current_alternative: 手动开多个终端或编辑器窗口，分别运行编码代理并逐个检查输出。
+  current_alternative_en: Manually opening multiple terminal or editor windows, running coding agents
+    separately, and checking outputs one by one.
+  usage_reason: 推断：相较手动管理多个终端窗口，它把多个本地编码代理集中到一个入口，减少切换和逐个查找进度的步骤，适合同时处理多个分支或仓库的开发者。
+  usage_reason_en: 'Inference: compared with manually managing multiple terminal windows, it centralizes
+    several local coding agents in one entry point, reducing switching and progress-checking steps for
+    developers handling multiple branches or repositories.'

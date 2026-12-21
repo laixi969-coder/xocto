@@ -1,0 +1,42 @@
+- id: req-initial-hugo-senior-safety-2026-12-21
+  project_slug: hugo-senior-safety
+  level: initial
+  reviewed_at: '2026-12-21T01:17:27Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决老年人和家属收到可疑照片时难以判断是否深度伪造的问题，旧做法是肉眼判断、电话核实或口头提醒。
+    evidence_ids:
+    - ev-2c81e6006e102bc9
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库关注度，缺少用户反馈或案例说明老年人和家属是否实际使用。
+    evidence_ids:
+    - ev-2c81e6006e102bc9
+  - gate: model
+    status: insufficient
+    reason: 开源项目，公开材料未说明付费路径或服务交付方式。
+    evidence_ids:
+    - ev-2c81e6006e102bc9
+  - gate: truth
+    status: insufficient
+    reason: 检测组件的准确率和误判风险尚未核验，缺少可复现实测。
+    evidence_ids:
+    - ev-2c81e6006e102bc9
+  next_validation: 收集仓库 issue 或讨论中关于检测组件准确率和误判情况的实测记录。
+  market: ''
+  job: 老年人和家属在收到陌生人发来的照片时，需要判断照片是否经过深度伪造或盗用，以避免被骗。
+  job_en: When older adults and family members receive photos from strangers, they need to judge whether
+    the photos are deepfaked or stolen to avoid being scammed.
+  pain: 老年人难以识别深度伪造照片，家属也不具备检测工具，误信照片可能导致转账或泄露信息。
+  pain_en: Older adults struggle to identify deepfake photos, family members lack detection tools, and
+    trusting a photo can lead to transfers or information leaks.
+  current_alternative: 家属通常靠肉眼判断、打电话核实或提醒老人不要轻信。
+  current_alternative_en: Families typically rely on visual judgment, phone verification or reminding
+    older adults not to trust strangers.
+  usage_reason: 推断：hugo-senior-safety 把人脸搜索和深度伪造检测放在同一页面，并用简短步骤引导操作，减少家属寻找工具和解释流程的负担，因此收到可疑照片的家属会在核实前选择它。
+  usage_reason_en: 'Inference: hugo-senior-safety places face search and deepfake detection on one page
+    with short guided steps, reducing the burden of finding tools and explaining the process, so family
+    members receiving suspicious photos would choose it before verifying.'

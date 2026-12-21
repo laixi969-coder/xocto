@@ -1,6 +1,6 @@
 ---
 slug: 苹果siri团队正研发新一代ai智能体
-name: 苹果Siri团队正研发新一代AI智能体
+name: Siri
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiY0FVX3lxTE8wRVpTdVB1bFVy
 summary: 苹果Siri团队正研发新一代AI智能体 东方财富
 first_seen: '2026-12-21T01:18:00Z'
 last_seen: '2026-12-21T01:18:00Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# 苹果Siri团队正研发新一代AI智能体
+# Siri
 
 苹果Siri团队正研发新一代AI智能体 东方财富
 

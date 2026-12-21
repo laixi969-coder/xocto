@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMilAFBVV95cUxNX1ZVQ3d4Mlcy
 summary: Meet the legal startup generating $150 million in revenue without chasing Big Law Business Insider
 first_seen: '2026-11-10T04:08:13Z'
 last_seen: '2026-12-21T01:18:00Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

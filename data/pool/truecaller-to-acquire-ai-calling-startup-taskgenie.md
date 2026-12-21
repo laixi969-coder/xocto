@@ -1,6 +1,6 @@
 ---
 slug: truecaller-to-acquire-ai-calling-startup-taskgenie
-name: Truecaller To Acquire AI Calling Startup TaskGenie
+name: Truecaller
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMif0FVX3lxTFBFeXBfTHRQdWRP
 summary: Truecaller To Acquire AI Calling Startup TaskGenie Inc42
 first_seen: '2026-12-21T01:18:00Z'
 last_seen: '2026-12-21T01:18:00Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# Truecaller To Acquire AI Calling Startup TaskGenie
+# Truecaller
 
 Truecaller To Acquire AI Calling Startup TaskGenie Inc42
 

@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMilwFBVV95cUxOZG5XdmxqUV9P
 summary: Web3 等着 AI 带来新用户，AI 却先动摇了它的安全根基 深潮TechFlow
 first_seen: '2026-12-21T01:18:00Z'
 last_seen: '2026-12-21T01:18:00Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

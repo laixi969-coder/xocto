@@ -1,0 +1,43 @@
+- id: req-initial-tucky-2026-12-21
+  project_slug: tucky
+  level: initial
+  reviewed_at: '2026-09-07T15:52:45Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决边看边记时切换窗口和事后整理笔记的负担，但材料未说明 AI 代理具体处理什么、交付什么，价值闭环不完整。
+    evidence_ids:
+    - ev-bbca2ed44e625fe8
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品发布说明，没有用户评价、采用或留存信号，无法判断需求共识。
+    evidence_ids:
+    - ev-bbca2ed44e625fe8
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、收入或买方，商业模式未知。
+    evidence_ids:
+    - ev-bbca2ed44e625fe8
+  - gate: truth
+    status: insufficient
+    reason: 无法核验 AI 代理的输出质量、人工确认边界及交付确定性。
+    evidence_ids:
+    - ev-bbca2ed44e625fe8
+  next_validation: 收集 Tucky 官网或产品页的定价、功能演示与用户评价，以核验 AI 代理的具体动作和交付结果。
+  market: ''
+  job: 知识工作者在浏览网页或处理文档时，把笔记停靠在屏幕边缘并用内置 AI 代理整理或处理笔记内容，以完成记录与整理任务。
+  job_en: Knowledge workers dock notes to the screen edge while browsing or handling documents and use
+    the built-in AI agent to organize or process notes, completing recording and organizing tasks.
+  pain: 在浏览网页或文档时切换窗口记笔记会打断当前任务，事后整理零散笔记也费时。
+  pain_en: Switching windows to take notes while browsing or reading documents interrupts the current
+    task, and organizing scattered notes afterward is time-consuming.
+  current_alternative: 使用系统便签、独立笔记应用或浏览器侧边栏插件，手动复制粘贴并整理内容。
+  current_alternative_en: Using system sticky notes, standalone note apps or browser sidebar extensions,
+    manually copying, pasting and organizing content.
+  usage_reason: 推断：笔记常驻屏幕边缘可减少切换窗口的步骤，内置 AI 代理若能直接整理当前笔记则省去事后手工归纳；但候选未说明代理的具体动作与输出，选择理由尚不充分。
+  usage_reason_en: 'Inference: notes docked at the screen edge can cut window-switching steps, and a built-in
+    AI agent could save manual summarizing afterward if it directly processes current notes; however,
+    the candidate does not specify the agent''s actions or output, so the reason to choose it is not yet
+    established.'

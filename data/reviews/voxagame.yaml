@@ -1,0 +1,42 @@
+- id: req-initial-voxagame-2026-12-21
+  project_slug: voxagame
+  level: initial
+  reviewed_at: '2026-12-21T01:17:27Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决从想法到可玩原型需手工搭建的问题，旧流程是引擎手工制作，痛点明确。
+    evidence_ids:
+    - ev-c3d64423d219ea69
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 40 个仓库星标和 4 个分支，没有用户案例或持续使用证据。
+    evidence_ids:
+    - ev-c3d64423d219ea69
+  - gate: model
+    status: insufficient
+    reason: 开源项目，公开材料未说明定价、付费路径或商业授权方式。
+    evidence_ids:
+    - ev-c3d64423d219ea69
+  - gate: truth
+    status: insufficient
+    reason: 未说明生成游戏的可编辑程度、运行稳定性和人工确认边界，交付确定性尚不清楚。
+    evidence_ids:
+    - ev-c3d64423d219ea69
+  next_validation: 收集 VoxaGame 的仓库文档与示例输出，确认生成游戏的可编辑程度和运行稳定性。
+  market: ''
+  job: 独立开发者或教学者在需要快速做出可玩原型时，把游戏想法交给 VoxaGame，生成可运行的 2D 或 3D 游戏用于试玩或课堂演示。
+  job_en: Independent developers or educators needing a quick playable prototype hand a game idea to VoxaGame
+    to generate a runnable 2D or 3D game for playtesting or classroom demos.
+  pain: 从想法到可玩原型通常要写代码、搭场景和调资源，验证一个玩法需要数天甚至更久。
+  pain_en: Going from an idea to a playable prototype usually requires coding, scene setup, and asset
+    tuning, so validating one gameplay idea takes days or longer.
+  current_alternative: 开发者通常用游戏引擎手工搭建原型，或借助素材生成工具再自行拼装。
+  current_alternative_en: Developers typically build prototypes by hand in a game engine, or use asset-generation
+    tools and assemble the pieces themselves.
+  usage_reason: 推断：VoxaGame 把想法直接转成可运行游戏，省去手工搭建场景和拼装素材的步骤，让开发者先试玩再决定是否投入；是否成立取决于生成结果能否修改和继续开发。
+  usage_reason_en: 'Inference: VoxaGame turns an idea directly into a runnable game, skipping manual scene
+    building and asset assembly so developers can playtest before committing; whether this holds depends
+    on whether results can be edited and developed further.'

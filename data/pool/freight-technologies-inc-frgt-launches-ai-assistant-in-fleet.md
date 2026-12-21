@@ -1,6 +1,6 @@
 ---
 slug: freight-technologies-inc-frgt-launches-ai-assistant-in-fleet
-name: Freight Technologies, Inc. (FRGT) Launches AI Assistant in Fleet Rocket
+name: Freight Technologies, Inc.
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSHJ6aWtCX2lD
 summary: Freight Technologies, Inc. (FRGT) Launches AI Assistant in Fleet Rocket TradingView
 first_seen: '2026-12-21T01:18:00Z'
 last_seen: '2026-12-21T01:18:00Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# Freight Technologies, Inc. (FRGT) Launches AI Assistant in Fleet Rocket
+# Freight Technologies, Inc.
 
 Freight Technologies, Inc. (FRGT) Launches AI Assistant in Fleet Rocket TradingView
 

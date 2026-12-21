@@ -21,7 +21,7 @@ canonical_url: https://publicseminar.org/2026/12/archives-in-the-age-of-ai
 summary: Can Archives Remain Open in the Age of AI?
 first_seen: '2026-12-21T01:17:21Z'
 last_seen: '2026-12-21T01:17:21Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

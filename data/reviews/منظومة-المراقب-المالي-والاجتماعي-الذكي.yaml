@@ -1,0 +1,43 @@
+- id: req-initial-منظومة-المراقب-المالي-والاجتماعي-الذكي-2026-12-21
+  project_slug: منظومة-المراقب-المالي-والاجتماعي-الذكي
+  level: initial
+  reviewed_at: '2026-12-21T01:17:52Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 名称指向财务与社媒信号审计，但未说明输入、动作与交付，无法确认它解决的具体痛点。
+    evidence_ids:
+    - ev-02e294e540de2c2b
+  - gate: consensus
+    status: insufficient
+    reason: 仅有3个点赞，没有用户反馈、案例或使用描述，无法判断场景共识。
+    evidence_ids:
+    - ev-02e294e540de2c2b
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、买方或付费路径；开源演示空间本身不说明商业模式。
+    evidence_ids:
+    - ev-02e294e540de2c2b
+  - gate: truth
+    status: insufficient
+    reason: 未说明输出是否可核对、人工确认边界及数据来源，交付确定性无法判断。
+    evidence_ids:
+    - ev-02e294e540de2c2b
+  next_validation: 读取该演示空间的说明文件或示例输入输出，确认它处理哪些财务与社媒材料、返回何种可核对结果。
+  market: ''
+  job: 财务或舆情分析人员在核对公开财务文本与社交媒体讨论时，需要判断两类信号是否一致；具体材料与交付未披露。
+  job_en: Financial or sentiment analysts checking public financial texts against social media discussion
+    need to judge whether the two signals align; specific materials and deliverables are not disclosed.
+  pain: 两类材料分散在不同来源，人工对照耗时且容易漏掉矛盾；这是基于名称的结构推理，页面未提供用户痛点证据。
+  pain_en: The two material types sit in different sources, so manual comparison is time-consuming and
+    can miss contradictions; this is structural inference from the name, with no user pain evidence on
+    the page.
+  current_alternative: 分析人员通常分别阅读公告、财报与社媒内容后手工比对；页面未说明它替代了哪一步。
+  current_alternative_en: Analysts typically read announcements, filings, and social media separately
+    and compare them by hand; the page does not say which step it replaces.
+  usage_reason: 推断：若它能把财务文本与社媒讨论对齐并标出矛盾，分析人员可少做一轮手工交叉核对；但当前页面未展示该动作或可核对结果，无法确认选择理由。
+  usage_reason_en: 'Inference: if it aligned financial texts with social discussion and flagged contradictions,
+    analysts could skip one manual cross-check; the page shows neither that action nor a checkable result,
+    so the reason to choose it cannot be confirmed.'

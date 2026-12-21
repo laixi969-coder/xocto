@@ -1,11 +1,17 @@
 ---
 slug: research-acceleration-the-view-inside-openai-2
-name: 'Research acceleration: The view inside OpenAI'
+name: OpenAI
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: 2026 年 9 月，OpenAI 首席科学家 Jakub Pachocki 发表文章并公开内部研究团队使用编码智能体的情况，显示 2026 年智能体工程在 OpenAI 内部明显普及，研究人员人均
+  AI 支出在 7 月下旬显著上升。这表明前沿实验室正把编码智能体作为研发加速手段，可能推高 AI 研发投入并改变模型迭代节奏；但该材料仅反映 OpenAI 内部情况，不能据此推断整个行业已转向。
 inspiration: ''
-summary_en: ''
+summary_en: In September 2026, OpenAI Chief Scientist Jakub Pachocki published an essay and details on
+  how OpenAI's own research team uses coding agents, showing that agentic engineering spread markedly
+  inside OpenAI during 2026 and that AI spend per researcher rose sharply in late July. This indicates
+  frontier labs are using coding agents to accelerate research, which could raise AI R&D spending and
+  change model iteration cadence; however, the material reflects only OpenAI's internal situation and
+  does not support a claim that the whole industry has shifted.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -29,7 +35,7 @@ summary: "Research acceleration: The view inside OpenAI   \nApparently today is 
   \ ,  llms ,  coding-agents ,  november-2025-inflection ,  recursive-self-improvement"
 first_seen: '2026-09-06T23:57:40Z'
 last_seen: '2026-09-07T15:53:16Z'
-status: pending_filter
+status: market_context
 sources:
 - marketfeeds
 sightings:
@@ -40,7 +46,7 @@ sightings:
   kind: news
 ---
 
-# Research acceleration: The view inside OpenAI
+# OpenAI
 
 Research acceleration: The view inside OpenAI   
 Apparently today is RSI day at OpenAI, for Recursive Self-Improvement - I think it's their new AGI. Both this piece and the new essay  An Alien Mind  (by Chief Scientist Jakub Pachocki) talk about it, and this one doesn't even bother to expand the acronym. 

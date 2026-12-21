@@ -1,0 +1,41 @@
+- id: req-initial-stock-research-2026-12-21
+  project_slug: stock-research
+  level: initial
+  reviewed_at: '2026-12-21T01:17:27Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决投资研究中材料分散、手工汇总耗时的问题，旧流程和输入材料可以还原。
+    evidence_ids:
+    - ev-d9852cfa9c976832
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星数只说明关注度，未提供用户评价、案例或持续使用证据。
+    evidence_ids:
+    - ev-d9852cfa9c976832
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露付费路径，买方可能是个人投资者或投研团队，属于判断而非事实。
+    evidence_ids:
+    - ev-d9852cfa9c976832
+  - gate: truth
+    status: insufficient
+    reason: 未说明数据来源、计算口径与人工复核边界，分析结论能否确定性交付尚不清楚。
+    evidence_ids:
+    - ev-d9852cfa9c976832
+  next_validation: 仓库 README 或文档是否说明数据来源、分析口径与人工复核要求。
+  market: ''
+  job: 个人投资者在筛选股票或研究期权时，需要把行情、财报和期权数据整理成可比较的分析结论。
+  job_en: Individual investors screening stocks or researching options need market, financial-report and
+    options data turned into comparable analysis.
+  pain: 这些材料分散在多个来源，手工汇总和计算耗时，且容易遗漏口径差异。
+  pain_en: The materials are scattered across sources, so manual aggregation and calculation are slow
+    and prone to inconsistent definitions.
+  current_alternative: 投资者通常用券商终端、表格和搜索引擎自行拼凑研究材料。
+  current_alternative_en: Investors typically piece research together with brokerage terminals, spreadsheets
+    and search engines.
+  usage_reason: 推断：代理把分散材料直接转成分析结论，减少手工汇总这一步；但结论是否可核对、是否适合真实交易决策尚缺证据。
+  usage_reason_en: 'Inference: the agent turns scattered materials directly into analysis, removing manual
+    aggregation; whether outputs are verifiable enough for real trading decisions lacks evidence.'

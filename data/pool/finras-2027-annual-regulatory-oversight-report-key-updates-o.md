@@ -1,12 +1,15 @@
 ---
 slug: finras-2027-annual-regulatory-oversight-report-key-updates-o
-name: 'FINRA’s 2027 Annual Regulatory Oversight Report: Key Updates on AI, Extended Hours Trading and
-  Third-Party Risk'
+name: FINRA
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: FINRA 于 2026 年 12 月发布 2027 年度监管监督报告，将 AI、延长交易时段和第三方风险列为重点更新。该报告意味着使用 AI 的券商和金融科技公司需面对更明确的合规审查预期，可能提高
+  AI 应用的合规成本与交付门槛；具体监管要求仍以报告原文为准。
 inspiration: ''
-summary_en: ''
+summary_en: In December 2026, FINRA published its 2027 Annual Regulatory Oversight Report, highlighting
+  updates on AI, extended-hours trading, and third-party risk. This means broker-dealers and fintech firms
+  using AI face clearer compliance review expectations, which could raise compliance costs and delivery
+  barriers for AI applications; specific requirements remain subject to the report itself.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -23,7 +26,7 @@ summary: 'FINRA’s 2027 Annual Regulatory Oversight Report: Key Updates on AI, 
   Third-Party Risk WilmerHale'
 first_seen: '2026-12-21T01:18:00Z'
 last_seen: '2026-12-21T01:18:00Z'
-status: pending_filter
+status: market_context
 sources:
 - newssearch
 sightings:
@@ -34,7 +37,7 @@ sightings:
   kind: news
 ---
 
-# FINRA’s 2027 Annual Regulatory Oversight Report: Key Updates on AI, Extended Hours Trading and Third-Party Risk
+# FINRA
 
 FINRA’s 2027 Annual Regulatory Oversight Report: Key Updates on AI, Extended Hours Trading and Third-Party Risk WilmerHale
 

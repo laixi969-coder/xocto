@@ -3,29 +3,31 @@ slug: instinct
 name: Instinct
 builder: Spear Street Technology
 category: 通用助手
-summary_zh: 个人用户在临时要订食材、订火车票、买杂货、送花或找球场时，可通过短信或电话向 Instinct 提出需求；官网称它能像用户一样使用手机和电脑执行下单或预订。具体交付确认方式、覆盖地区与收费仍待核验。
-inspiration: 趋势是助理从聊天窗口走向短信和电话这类已有入口，替用户完成下单与预订。切入可放在高频、低客单的本地生活履约，如食材、杂货和场地预订，按成功订单收费；但电话与短信入口的通用助理已有成熟玩家，需靠具体履约覆盖和确认机制区分。
-summary_en: When an individual needs ingredients, a train ticket, groceries, flowers or a court on short
-  notice, they can ask Instinct by text or phone; the site says it can use a phone and computer the way
-  the user does to place orders or bookings. How delivery is confirmed, which regions are covered and
-  pricing remain unverified.
-inspiration_en: The trend is assistants moving from chat windows into existing entry points such as text
-  and phone to complete orders and bookings. A possible entry is high-frequency, low-ticket local fulfillment
-  such as ingredients, groceries and court bookings, charged per successful order; however, general assistants
-  on phone and text already have mature players, so differentiation requires concrete fulfillment coverage
-  and confirmation mechanisms.
+summary_zh: 个人用户在需要改约牙医或晚餐、预订餐厅、查找航班、整理并支付账单时，通过短信或电话把待办交给 Instinct；它接收这些文字或语音请求，代为执行预订、改约或付款安排，用户最终拿到已处理的预约或账单结果。官网未说明付款授权、失败处理和人工确认环节，具体流程与交付仍待核验。
+inspiration: 趋势：个人事务开始从“打开多个应用逐项操作”转向“用一条消息把待办交出去”，入口是用户已经在用的短信和电话。切入：可从高频、低风险且结果可核对的改约与预订环节进入，例如牙科诊所、餐厅或本地服务商的预约改期，按成功改约收费；付款和账单涉及授权与责任边界，不宜作为首个切口。
+summary_en: When an individual needs to reschedule a dentist or dinner appointment, book a restaurant,
+  find a flight, or sort and pay bills, they hand the to-do to Instinct by text or phone call. It receives
+  the written or spoken request and carries out the booking, rescheduling, or payment arrangement, returning
+  a handled appointment or bill. The website does not explain payment authorization, failure handling,
+  or human confirmation, so the exact workflow and delivery remain unverified.
+inspiration_en: 'Trend: personal errands are shifting from opening several apps step by step to handing
+  a to-do over in one message, with text and phone calls as the entry point. Entry: start with frequent,
+  low-risk tasks whose results can be checked, such as rescheduling and booking for dental clinics, restaurants,
+  or local service providers, charging per successful reschedule; payments and bills involve authorization
+  and liability boundaries and are a poor first wedge.'
 priority_review: true
 project_type: new_application
 industries: []
 industries_en: []
 jobs:
-- 个人用户在临时需要订食材、订火车票或找球场时，通过短信或电话把需求交给助理，完成下单或预订
-- 个人用户在需要买杂货或给朋友送花时，通过短信或电话委托助理执行购买并确认结果
+- 个人用户在需要改约牙医或晚餐、预订餐厅、查找航班、整理并支付账单时，通过短信或电话把待办交给助手，完成预订、改约或付款安排
+- 个人用户在与朋友规划行程时，把选日期、订住宿等事项交给助手，完成行程安排
 jobs_en:
-- An individual who needs ingredients, a train ticket or a court on short notice hands the request to
-  an assistant by text or phone to place the order or booking
-- An individual who needs groceries or flowers for a friend delegates the purchase by text or phone and
-  confirms the result
+- An individual with a dentist or dinner appointment to reschedule, a restaurant to book, a flight to
+  find, or bills to sort and pay texts or calls the assistant to complete the booking, rescheduling, or
+  payment arrangement
+- An individual planning a trip with friends hands date selection and accommodation booking to the assistant
+  to complete the itinerary
 regions: []
 regions_en: []
 open_source: false
@@ -34,7 +36,7 @@ canonical_url: https://instinct.com
 summary: A personal AI assistant accessed through text and phone calls.
 first_seen: '2026-08-29T03:43:29Z'
 last_seen: '2026-12-21T01:16:59Z'
-status: pending_filter
+status: watching
 sources:
 - newssearch
 - marketfeeds

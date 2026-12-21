@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMifEFVX3lxTFBJV2xXV3BvYmY3
 summary: Commercial Robotics Starts Where the Camera Stops KoreaTechDesk
 first_seen: '2026-09-07T00:24:41Z'
 last_seen: '2026-09-07T15:53:24Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

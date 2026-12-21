@@ -1,0 +1,41 @@
+- id: req-initial-helmo-2026-12-21
+  project_slug: helmo
+  level: initial
+  reviewed_at: '2026-12-21T01:17:21Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图减少查看和切换编码代理的步骤，但材料只有一句入口描述，缺少具体任务、痛点或采用证据。
+    evidence_ids:
+    - ev-124160b7ac8813c8
+  - gate: consensus
+    status: insufficient
+    reason: 未提供用户反馈、客户案例或可归因的使用数据，无法判断开发者是否形成稳定使用习惯。
+    evidence_ids:
+    - ev-124160b7ac8813c8
+  - gate: model
+    status: insufficient
+    reason: 未说明定价、付费方或收入路径，商业模式无法判断。
+    evidence_ids:
+    - ev-124160b7ac8813c8
+  - gate: truth
+    status: insufficient
+    reason: 未说明支持的编码代理、输入输出、权限边界或失败处理，无法核验承诺能否稳定交付。
+    evidence_ids:
+    - ev-124160b7ac8813c8
+  next_validation: 收集 Helmo 官方产品页或发布说明，核验其支持的编码代理、具体交互、系统兼容性及定价。
+  market: ''
+  job: Mac 开发者在编码过程中需要查看或切换多个编码代理的状态与任务。
+  job_en: Mac developers need to view or switch among multiple coding agents and their tasks during coding.
+  pain: 多个编码代理分散在不同窗口或工具中，用户可能需要反复切换才能查看状态；候选材料未提供用户抱怨或采用证据。
+  pain_en: Multiple coding agents are spread across windows or tools, and users may need to switch repeatedly
+    to check status; the candidate material provides no user complaints or adoption evidence.
+  current_alternative: 用户通常使用终端、IDE 面板、浏览器标签或菜单栏工具查看和切换编码代理。
+  current_alternative_en: Users typically use terminals, IDE panels, browser tabs, or menu-bar tools to
+    view and switch coding agents.
+  usage_reason: 推断：若 Helmo 能把编码代理集中到刘海区域并减少窗口切换，频繁使用多个代理的 Mac 开发者可能选择它；但材料未说明具体动作、支持范围或实际节省的步骤。
+  usage_reason_en: 'Inference: if Helmo can centralize coding agents in the notch and reduce window switching,
+    Mac developers who frequently use multiple agents may choose it. The material does not explain the
+    specific actions, supported scope, or steps actually saved.'

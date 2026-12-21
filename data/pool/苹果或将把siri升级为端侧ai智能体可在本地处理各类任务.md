@@ -1,6 +1,6 @@
 ---
 slug: 苹果或将把siri升级为端侧ai智能体可在本地处理各类任务
-name: 苹果或将把Siri升级为端侧AI智能体，可在本地处理各类任务
+name: Siri
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiUkFVX3lxTE5laEx0TTdWa2tw
 summary: 苹果或将把Siri升级为端侧AI智能体，可在本地处理各类任务 人工智能
 first_seen: '2026-12-21T01:18:00Z'
 last_seen: '2026-12-21T01:18:00Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# 苹果或将把Siri升级为端侧AI智能体，可在本地处理各类任务
+# Siri
 
 苹果或将把Siri升级为端侧AI智能体，可在本地处理各类任务 人工智能
 

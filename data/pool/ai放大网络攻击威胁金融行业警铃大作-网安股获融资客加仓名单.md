@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE5TUlplX3NDNmJV
 summary: AI放大网络攻击威胁！金融行业警铃大作 网安股获融资客加仓(名单) 东方财富
 first_seen: '2026-12-21T01:18:00Z'
 last_seen: '2026-12-21T01:18:00Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

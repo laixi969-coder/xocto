@@ -1,0 +1,42 @@
+- id: req-initial-vidu-s3-2026-12-21
+  project_slug: vidu-s3
+  level: initial
+  reviewed_at: '2026-12-21T01:17:27Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决口播视频依赖真人拍摄、改稿需重录的问题，照片加语音即可成片，旧流程和痛点清楚。
+    evidence_ids:
+    - ev-5cfb69d3c9aba0fb
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 45 个仓库星标，属于关注度信号，没有客户案例或持续使用证据。
+    evidence_ids:
+    - ev-5cfb69d3c9aba0fb
+  - gate: model
+    status: insufficient
+    reason: 这是非官方社区分支，公开材料未说明定价、商用许可或付费路径。
+    evidence_ids:
+    - ev-5cfb69d3c9aba0fb
+  - gate: truth
+    status: insufficient
+    reason: 未说明输出质量、生成时长和商用授权边界，交付确定性尚不清楚。
+    evidence_ids:
+    - ev-5cfb69d3c9aba0fb
+  next_validation: 收集该分支的许可证文件与在线演示输出，确认商用授权范围和成片质量。
+  market: ''
+  job: 营销或内容团队在制作口播视频时，需要把已有照片和配音合成为口型同步的说话视频，用于产品介绍或社媒内容。
+  job_en: Marketing or content teams producing talking-head videos need to combine an existing photo and
+    voiceover into a lip-synced talking video for product intros or social content.
+  pain: 传统口播视频需要真人出镜、拍摄和剪辑，周期长、成本高，改稿还要重新录制。
+  pain_en: Traditional talking-head videos require a real person on camera, filming, and editing, which
+    is slow and costly, and revisions mean re-recording.
+  current_alternative: 团队通常安排真人拍摄后剪辑，或使用其他数字人视频工具逐条生成。
+  current_alternative_en: Teams typically arrange live filming and editing, or use other digital-human
+    video tools to generate clips one by one.
+  usage_reason: 推断：Vidu-S3 直接接收照片和语音并输出口型同步视频，省去真人出镜和拍摄环节，改稿只需替换语音重新生成；是否值得采用取决于成片质量和许可条款。
+  usage_reason_en: 'Inference: Vidu-S3 takes a photo and voice clip directly and outputs a lip-synced
+    video, removing the need for on-camera talent and filming, and revisions only require swapping the
+    voice and regenerating; adoption depends on output quality and license terms.'

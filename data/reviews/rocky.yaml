@@ -1,0 +1,42 @@
+- id: req-initial-rocky-2026-12-21
+  project_slug: rocky
+  level: initial
+  reviewed_at: '2026-12-21T01:17:21Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决代码合并前审查依赖人工或通用工具、且模型与云环境不可控的问题，交付是审查意见。
+    evidence_ids:
+    - ev-004b044a03a38f86
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品定位描述，缺少用户反馈、客户案例或采用数据。
+    evidence_ids:
+    - ev-004b044a03a38f86
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、部署方式或买方，团队自带模型和云环境可能影响收费路径，但这是推断。
+    evidence_ids:
+    - ev-004b044a03a38f86
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明审查覆盖哪些代码变更、如何接入版本库，以及审查意见的准确性和人工确认边界。
+    evidence_ids:
+    - ev-004b044a03a38f86
+  next_validation: 收集 Rocky 的官方产品页或文档，确认代码审查的输入范围、版本库集成方式、部署选项和定价。
+  market: ''
+  job: 开发团队在代码合并前使用自有模型或云环境审查代码变更，发现并处理问题。
+  job_en: Development teams review code changes with their own models or cloud environments before merging
+    and address issues.
+  pain: 代码审查依赖人工或通用审查工具，团队若要求模型和云环境可控，往往需要自行搭建审查流程。
+  pain_en: Code review relies on manual work or generic review tools, and teams requiring control over
+    models and cloud environments often must build their own review workflow.
+  current_alternative: 人工代码审查、通用代码审查服务，或团队自行搭建模型调用与审查脚本。
+  current_alternative_en: Manual code review, generic code review services, or teams building their own
+    model-calling and review scripts.
+  usage_reason: 推断：它允许团队使用自有模型和云环境完成代码审查，减少自行搭建审查流程这一步，因此适合对模型或数据环境有控制要求的开发团队。
+  usage_reason_en: 'Inference: it lets teams review code with their own models and cloud environments,
+    reducing the step of building a review workflow themselves, so it suits development teams with control
+    requirements over models or data environments.'

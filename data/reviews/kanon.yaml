@@ -1,0 +1,43 @@
+- id: req-initial-kanon-2026-12-21
+  project_slug: kanon
+  level: initial
+  reviewed_at: '2026-12-21T01:17:21Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决符号化乐谱素材的生成需求，但材料只有一句描述，未说明旧流程、痛点强度与不采用的后果，价值结构尚无法还原。
+    evidence_ids:
+    - ev-917cc73ffe2281ff
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：仅有少量社区关注且无评论，没有用户反馈、客户案例或采用行为可判断共识。
+    evidence_ids:
+    - ev-917cc73ffe2281ff
+  - gate: model
+    status: insufficient
+    reason: 未进入：材料未说明买方、定价或收费方式，无法判断钱可能来自哪一方。
+    evidence_ids:
+    - ev-917cc73ffe2281ff
+  - gate: truth
+    status: insufficient
+    reason: 未进入：未说明生成结果能否确定交付、是否需要人工校验，也未说明与现有记谱软件的关系。
+    evidence_ids:
+    - ev-917cc73ffe2281ff
+  next_validation: 收集 Kanon 的官方产品页或仓库文档，核验其输入格式、生成流程与交付形式。
+  market: ''
+  job: 作曲者或音乐制作人在需要符号化乐谱素材时，输入作曲规则或参数，由系统按算法产出可编辑的符号乐谱，再人工筛选与修改。
+  job_en: Composers or music producers who need symbolic score material input composition rules or parameters,
+    receive algorithmically generated editable symbolic scores, then manually select and revise them.
+  pain: 公开材料只有一句产品描述，未说明用户原来如何手工写谱或使用现有作曲软件，也未说明不采用会失去什么，痛点强度无法判断。
+  pain_en: The public material is a single product description; it does not say how users previously wrote
+    scores by hand or used existing composition software, nor what they lose without it, so pain intensity
+    cannot be judged.
+  current_alternative: 现有替代可能是手写乐谱、通用记谱软件或既有算法作曲工具，但材料未提及任何具体替代方式。
+  current_alternative_en: Current alternatives may be handwritten scores, general notation software or
+    existing algorithmic composition tools, but the material names no specific alternative.
+  usage_reason: 推断：若它能按规则直接产出可编辑的符号乐谱，可省去从零手写或事后转谱的一步，因此需要批量乐谱素材的作曲者可能选择它；但生成质量与交付确定性均无公开证据。
+  usage_reason_en: 'Inference: if it directly produces editable symbolic scores from rules, it could save
+    the step of writing from scratch or transcribing afterward, so composers needing batch score material
+    might choose it; however, generation quality and delivery certainty have no public evidence.'

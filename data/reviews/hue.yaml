@@ -1,0 +1,43 @@
+- id: req-initial-hue-2026-12-21
+  project_slug: hue
+  level: initial
+  reviewed_at: '2026-12-21T01:17:21Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决代理接入真实邮件和协作工具前缺少安全测试环境的问题，旧做法是测试账号、手工脚本或真实环境试运行。
+    evidence_ids:
+    - ev-dfffcdbbccee6628
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品发布信息，缺少用户评价或客户案例说明开发者是否采用。
+    evidence_ids:
+    - ev-dfffcdbbccee6628
+  - gate: model
+    status: insufficient
+    reason: 公开材料未说明定价、买方或按什么计费。
+    evidence_ids:
+    - ev-dfffcdbbccee6628
+  - gate: truth
+    status: insufficient
+    reason: 模拟环境覆盖哪些工具、测试结果能否稳定复现尚未核验。
+    evidence_ids:
+    - ev-dfffcdbbccee6628
+  next_validation: 收集 Hue 官方定价页或客户案例，确认模拟环境范围与计费方式。
+  market: ''
+  job: AI 代理开发者在把代理接入真实 Gmail 或 Slack 前，需要在模拟环境中运行代理，检查它发出的邮件、消息和操作是否正确。
+  job_en: Before connecting an agent to real Gmail or Slack, AI agent developers need to run it in a simulated
+    environment and check whether its emails, messages and actions are correct.
+  pain: 在真实邮箱和协作工具中测试代理可能误发消息或改动真实数据，而手工搭建模拟环境成本高。
+  pain_en: Testing agents in real mailboxes and collaboration tools risks sending wrong messages or altering
+    real data, while building simulated environments manually is costly.
+  current_alternative: 开发者通常用测试账号、手工脚本或直接在真实工具中试运行。
+  current_alternative_en: Developers typically use test accounts, hand-written scripts or trial runs directly
+    in real tools.
+  usage_reason: 推断：Hue 提供现成的模拟 Gmail、Slack 环境，让开发者在接入真实工具前运行代理并观察动作，减少搭建模拟环境和误操作真实数据的风险，因此准备上线的代理开发者会在验收阶段选择它。
+  usage_reason_en: 'Inference: Hue provides ready-made simulated Gmail and Slack environments so developers
+    can run agents and observe actions before connecting real tools, reducing the burden of building simulations
+    and the risk of touching real data, so agent developers preparing for launch would choose it during
+    acceptance.'

@@ -67,7 +67,7 @@ summary: "雷军：小米汽车累计交付量超过 80 万辆 \n 9 月 7 日消
   \ \n （来源：极客公园）"
 first_seen: '2026-09-07T00:55:47Z'
 last_seen: '2026-09-07T15:53:16Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

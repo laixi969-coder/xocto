@@ -1,6 +1,6 @@
 ---
 slug: 产业龙头领投中科类脑完成数亿元b轮战略融资
-name: 产业龙头领投！中科类脑完成数亿元B+轮战略融资
+name: 中科类脑
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://qbitai.com/2026/09/485039.html
 summary: ''
 first_seen: '2026-09-07T04:01:09Z'
 last_seen: '2026-09-07T15:53:16Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# 产业龙头领投！中科类脑完成数亿元B+轮战略融资
+# 中科类脑
 
 _（源没给简介）_
 

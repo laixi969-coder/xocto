@@ -1,0 +1,42 @@
+- id: req-initial-deepfake-detector-api-js-2026-12-21
+  project_slug: deepfake-detector-api-js
+  level: initial
+  reviewed_at: '2026-12-21T01:17:27Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决远程身份核验中判断人像是否深度伪造的需求，误判会造成冒名开户或骗保损失，痛点具体。
+    evidence_ids:
+    - ev-d49ad2b34215fbf5
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库关注度，未见核验机构或开发者采用、评价或案例，无法判断场景共识。
+    evidence_ids:
+    - ev-d49ad2b34215fbf5
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与付费路径；检测能力来自 FaceOnLive，收费可能由上游接口方掌握，这是判断而非事实。
+    evidence_ids:
+    - ev-d49ad2b34215fbf5
+  - gate: truth
+    status: insufficient
+    reason: 未披露检测准确率、误报处理与人工复核边界，承诺能否确定性交付尚不清楚。
+    evidence_ids:
+    - ev-d49ad2b34215fbf5
+  next_validation: 收集该仓库 README 或 FaceOnLive 官方文档中关于检测准确率、误报处理与人工复核边界的公开说明。
+  market: ''
+  job: 身份核验或风控人员在远程开户、理赔等场景收到用户上传的人像照片时，需要判断照片是否为深度伪造，并取得可核对的检测结果。
+  job_en: Identity verification or risk staff receiving user-uploaded portrait photos in remote account
+    opening or claims need to judge whether the photo is a deepfake and obtain a checkable result.
+  pain: 人工目视难以识别高质量深度伪造，误判会带来冒名开户、骗保等损失；自行搭建检测模型成本高。
+  pain_en: Manual visual inspection struggles with high-quality deepfakes, and misjudgment leads to account
+    fraud or insurance fraud losses; building detection models in-house is costly.
+  current_alternative: 人工审核照片、依赖第三方身份核验服务商，或直接调用 FaceOnLive 等检测接口。
+  current_alternative_en: Manual photo review, relying on third-party identity verification vendors, or
+    calling detection APIs such as FaceOnLive directly.
+  usage_reason: 推断：相较人工目视或直接对接原始接口，该客户端把检测调用封装为 Node.js 代码，减少开发者对接第三方检测服务时的集成步骤，因此需要快速接入检测能力的开发团队会选用它。
+  usage_reason_en: 'Inference: compared with manual inspection or raw API integration, this client wraps
+    detection calls as Node.js code, reducing integration steps for developers connecting to a third-party
+    detection service, so teams needing quick detection access would choose it.'

@@ -1,0 +1,42 @@
+- id: req-initial-nounogram-2026-12-21
+  project_slug: nounogram
+  level: initial
+  reviewed_at: '2026-12-21T01:17:21Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图把游戏与儿童书写练习结合，但未说明具体书写困难、练习动作和可核对结果。
+    evidence_ids:
+    - ev-0f941d9e1df6a7bd
+  - gate: consensus
+    status: insufficient
+    reason: 仅有创建者自述和少量社区关注，没有家长反馈、使用规模或持续练习证据。
+    evidence_ids:
+    - ev-0f941d9e1df6a7bd
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、付费路径或商业交付方式，买方与收入模式不明。
+    evidence_ids:
+    - ev-0f941d9e1df6a7bd
+  - gate: truth
+    status: insufficient
+    reason: 未说明 AI 是否参与、练习结果如何确认以及家长如何判断书写改善，交付确定性无法判断。
+    evidence_ids:
+    - ev-0f941d9e1df6a7bd
+  next_validation: 收集 nounogram 官方页面中的练习流程、AI 功能说明、家长或教师反馈，以及是否提供付费或订阅。
+  market: ''
+  job: 家长在孩子练习书写时，需要安排能吸引孩子持续参与、同时训练字形或手部动作的练习材料。
+  job_en: Parents helping a child practice handwriting need engaging practice materials that also train
+    letterforms or hand movement.
+  pain: 创建者称设计目的是改善孩子书写，但未说明孩子具体遇到什么书写困难，也未说明旧练习方式为何不足。
+  pain_en: The creator says the design aims to improve a child's handwriting but does not specify the
+    child's handwriting difficulty or why existing practice methods are insufficient.
+  current_alternative: 可能使用纸质字帖、练习册或普通数织与填字游戏，但材料未说明 nounogram 替代其中哪一步。
+  current_alternative_en: Paper copybooks, workbooks, or ordinary nonogram and crossword games may be
+    used, but the materials do not say which step nounogram replaces.
+  usage_reason: 推断：若混合游戏能让孩子更愿意完成书写练习，家长可能用它替代枯燥的重复抄写；但公开材料未给出练习效果或使用反馈。
+  usage_reason_en: 'Inference: if the hybrid game makes children more willing to complete handwriting
+    practice, parents may use it instead of repetitive copying; however, public materials provide no practice
+    outcomes or user feedback.'

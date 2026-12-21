@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMi6wFBVV95cUxPaEtUMU1HOTh1
 summary: Funds flow in, but Indian voice AI startups face a reliability test Business Standard
 first_seen: '2026-12-21T01:18:00Z'
 last_seen: '2026-12-21T01:18:00Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMingFBVV95cUxNRHkySXhpb0Nq
 summary: 'AWS Innovator: Airbnb | Case Studies, Videos and Customer Stories Amazon Web Services'
 first_seen: '2026-12-21T01:18:00Z'
 last_seen: '2026-12-21T01:18:00Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -33,7 +33,7 @@ summary: 'The level of deep insight you provide is unmatched. — Susan D. K., a
   editorial control over the research and'
 first_seen: '2026-12-21T01:17:54Z'
 last_seen: '2026-12-21T01:17:54Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

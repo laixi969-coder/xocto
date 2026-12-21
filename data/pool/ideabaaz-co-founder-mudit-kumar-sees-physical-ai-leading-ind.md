@@ -22,7 +22,7 @@ summary: IdeaBaaz Co-founder Mudit Kumar Sees Physical AI Leading India’s Next
   Disrupt
 first_seen: '2026-09-07T04:46:38Z'
 last_seen: '2026-09-07T15:53:24Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

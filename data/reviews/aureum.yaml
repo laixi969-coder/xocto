@@ -1,0 +1,42 @@
+- id: req-initial-aureum-2026-12-21
+  project_slug: aureum
+  level: initial
+  reviewed_at: '2026-12-21T01:17:21Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决分析师用自然语言查询卫星数据并追踪地表变化的需求，旧做法是专业软件检索和人工比对，结构上成立。
+    evidence_ids:
+    - ev-c4b79ae4a3b77f26
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品定位描述，没有用户评价、采用规模或持续使用证据，无法判断分析人员是否形成稳定工作流。
+    evidence_ids:
+    - ev-c4b79ae4a3b77f26
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、买方或收费方式；可能面向企业按监测区域或报告收费，但这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-c4b79ae4a3b77f26
+  - gate: truth
+    status: insufficient
+    reason: 未说明卫星数据来源、结果验证和人工确认机制，无法核验观察结论能否确定性交付。
+    evidence_ids:
+    - ev-c4b79ae4a3b77f26
+  next_validation: 收集产品官网或文档中的卫星数据来源、结果验证方式和交付示例，并查找公开客户案例。
+  market: ''
+  job: 分析师在监测地表变化时，需要向卫星数据提问并追踪特定区域的实际变化，以形成可核对的观察结论。
+  job_en: When monitoring surface changes, an analyst needs to query satellite data and track actual changes
+    in a specific area to form a verifiable observation.
+  pain: 卫星影像和遥感数据门槛高，非专业用户难以快速定位变化区域，专业软件查询又需要较多操作步骤。
+  pain_en: Satellite imagery and remote-sensing data are hard to access, non-specialists struggle to locate
+    changes quickly, and specialist software queries require many steps.
+  current_alternative: 使用遥感专业软件、人工比对影像，或委托地理信息团队制作分析报告。
+  current_alternative_en: Using specialist remote-sensing software, manually comparing imagery, or commissioning
+    a geospatial team to produce analysis reports.
+  usage_reason: 推断：相较在专业软件中逐层筛选影像，它允许用户直接用自然语言描述关注区域和变化问题，减少检索与比对步骤，适合需要快速形成初步观察的分析人员。
+  usage_reason_en: 'Inference: compared with filtering imagery layer by layer in specialist software,
+    it lets users describe the area and change question in natural language, reducing retrieval and comparison
+    steps for analysts needing a quick initial observation.'

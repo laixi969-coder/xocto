@@ -21,7 +21,7 @@ canonical_url: https://sifted.eu/articles/nordics-leaderboard-data-behind-region
 summary: ''
 first_seen: '2026-09-07T05:00:27Z'
 last_seen: '2026-09-07T15:53:16Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

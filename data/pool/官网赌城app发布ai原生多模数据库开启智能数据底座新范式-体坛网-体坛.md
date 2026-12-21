@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiT0FVX3lxTE9xTVFDMFNrUUd2
 summary: 官网赌城APP发布AI原生多模数据库，开启智能数据底座新范式-体坛网_体坛+ 体坛加
 first_seen: '2026-09-07T05:15:40Z'
 last_seen: '2026-09-07T15:53:24Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

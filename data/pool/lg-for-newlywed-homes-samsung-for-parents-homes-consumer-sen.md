@@ -22,7 +22,7 @@ summary: LG for Newlywed Homes, Samsung for Parents' Homes... Consumer Sentiment
   Shifted 아시아경제
 first_seen: '2026-12-21T01:18:00Z'
 last_seen: '2026-12-21T01:18:00Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

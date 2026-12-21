@@ -21,7 +21,7 @@ canonical_url: https://qbitai.com/2026/12/518200.html
 summary: 模型与硬件的协同边界，正在被重新定义
 first_seen: '2026-12-21T01:17:54Z'
 last_seen: '2026-12-21T01:17:54Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMingFBVV95cUxQTmRRMkVWUXZk
 summary: Enterprise Asset Management Market Report 2026- 2031, By Application, Geo, Tech MarketsandMarkets
 first_seen: '2026-12-21T01:18:00Z'
 last_seen: '2026-12-21T01:18:00Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

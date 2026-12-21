@@ -1,0 +1,42 @@
+- id: req-initial-diffusersjs-2026-12-21
+  project_slug: diffusersjs
+  level: initial
+  reviewed_at: '2026-12-21T01:17:27Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决浏览器内本地生成图像、视频与音乐的需求，减少上传与排队，痛点具体。
+    evidence_ids:
+    - ev-04953bb184236ac2
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库关注度，未见创作者或开发者的采用、评价或案例，场景共识未建立。
+    evidence_ids:
+    - ev-04953bb184236ac2
+  - gate: model
+    status: insufficient
+    reason: 未披露定价或付费路径；作为非官方分支，收费模式可能依赖上游项目，这是判断而非事实。
+    evidence_ids:
+    - ev-04953bb184236ac2
+  - gate: truth
+    status: insufficient
+    reason: 未披露模型许可、输出质量与浏览器兼容性，承诺能否确定性交付尚不清楚。
+    evidence_ids:
+    - ev-04953bb184236ac2
+  next_validation: 收集该分支仓库的许可证文件与集成指南，确认所支持模型范围及商用许可条款。
+  market: ''
+  job: 内容创作者或前端开发者在浏览器中直接生成图像、视频或音乐素材时，需要运行生成模型并取得可下载的成品。
+  job_en: Content creators or front-end developers generating image, video or music assets in the browser
+    need to run generation models and obtain downloadable outputs.
+  pain: 云端生成需要上传素材并等待排队，存在隐私顾虑与调用成本；在网页内嵌入生成能力对开发者门槛较高。
+  pain_en: Cloud generation requires uploading assets and waiting in queues, raising privacy concerns
+    and API costs; embedding generation into web pages is a high barrier for developers.
+  current_alternative: 调用云端生成 API、使用桌面端本地部署工具，或直接使用在线生成网站。
+  current_alternative_en: Calling cloud generation APIs, using desktop local deployment tools, or using
+    online generation websites directly.
+  usage_reason: 推断：相较云端 API，该分支让模型在浏览器内通过 WebGPU 运行，素材无需上传服务器，减少上传与排队步骤，因此对数据不出本机有要求的创作者或网页应用开发者会选用它。
+  usage_reason_en: 'Inference: compared with cloud APIs, this fork runs models in the browser via WebGPU
+    so assets need not be uploaded to servers, cutting upload and queue steps, so creators or web app
+    developers requiring on-device data would choose it.'

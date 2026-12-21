@@ -1,6 +1,6 @@
 ---
 slug: renesas-to-acquire-aras-for-225b-to-expand-product-data-mana
-name: Renesas to Acquire Aras for $2.25B to Expand Product Data Management Business
+name: Renesas
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMixAFBVV95cUxNWTRackNhd1RE
 summary: Renesas to Acquire Aras for $2.25B to Expand Product Data Management Business HPCwire
 first_seen: '2026-12-21T01:18:00Z'
 last_seen: '2026-12-21T01:18:00Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# Renesas to Acquire Aras for $2.25B to Expand Product Data Management Business
+# Renesas
 
 Renesas to Acquire Aras for $2.25B to Expand Product Data Management Business HPCwire
 

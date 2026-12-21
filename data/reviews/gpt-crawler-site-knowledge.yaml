@@ -1,0 +1,48 @@
+- id: req-initial-gpt-crawler-site-knowledge-2026-12-21
+  project_slug: gpt-crawler-site-knowledge
+  level: initial
+  reviewed_at: '2026-12-21T01:17:27Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决把分散网站文本整理成可上传知识文件的任务，能减少逐页复制和手工清洗；这是基于功能说明的工作流推理。
+    evidence_ids:
+    - ev-6604541a6a8db698
+    - ev-ccdff21c9cb5a903
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星数只能说明关注度，不能证明用户持续采用；缺少用户反馈、案例或可归因的使用数据。
+    evidence_ids:
+    - ev-6604541a6a8db698
+    - ev-ccdff21c9cb5a903
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价、付费方或商业路径；若仅作为免费工具，收入模式仍不明确。
+    evidence_ids:
+    - ev-6604541a6a8db698
+    - ev-ccdff21c9cb5a903
+  - gate: truth
+    status: insufficient
+    reason: 未说明抓取范围、清洗规则、输出格式、权限边界或人工确认步骤，无法核验交付质量。
+    evidence_ids:
+    - ev-6604541a6a8db698
+    - ev-ccdff21c9cb5a903
+  next_validation: 收集该仓库的 README、issue 或发布说明，核验抓取范围、输出格式、清洗规则及是否有用户反馈。
+  market: ''
+  job: 开发者或知识库维护者在准备自定义 GPT 或助手时，需要把网站文本整理成可上传的知识文件。
+  job_en: Developers or knowledge-base maintainers preparing a custom GPT or assistant need to turn website
+    text into uploadable knowledge files.
+  pain: 网站内容分散在多个页面，手动复制、清理和整理成知识文件需要重复劳动；候选材料未提供用户抱怨或采用证据。
+  pain_en: Website content is spread across multiple pages, and manually copying, cleaning, and organizing
+    it into knowledge files requires repetitive work; the candidate material provides no user complaints
+    or adoption evidence.
+  current_alternative: 用户通常手动复制网页文本、使用通用爬虫或脚本抓取，再自行清洗并上传到助手。
+  current_alternative_en: Users typically copy web text manually, use generic crawlers or scripts, then
+    clean and upload the material to an assistant themselves.
+  usage_reason: 推断：若该工具能把网站文本直接整理成可上传的知识文件，用户可减少逐页复制和手工清洗的步骤，因此需要为自定义助手准备网站知识库的开发者或维护者可能选择它；材料未证明其抓取质量和持续使用。
+  usage_reason_en: 'Inference: if the tool can turn website text directly into uploadable knowledge files,
+    users can reduce page-by-page copying and manual cleaning, so developers or maintainers preparing
+    a website knowledge base for a custom assistant may choose it. The material does not prove crawl quality
+    or sustained use.'

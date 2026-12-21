@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiakFVX3lxTFB6QUV1Tmp3dTlW
 summary: 【一周连连看】AI眼镜瞄向老年群体；多家教育AI公司融资 多知网
 first_seen: '2026-12-21T01:18:00Z'
 last_seen: '2026-12-21T01:18:00Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

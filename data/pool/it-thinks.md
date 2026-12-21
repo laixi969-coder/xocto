@@ -21,7 +21,7 @@ canonical_url: https://store.steampowered.com/app/5196330/IT_THINKS_Build_Your_O
 summary: Build a GPU from a Single NAND Gate
 first_seen: '2026-11-20T03:15:51Z'
 last_seen: '2026-12-21T01:17:21Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

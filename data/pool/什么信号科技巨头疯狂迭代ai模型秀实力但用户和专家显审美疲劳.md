@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiSEFVX3lxTE1JWUNNUUFVaEVh
 summary: 什么信号？科技巨头疯狂迭代AI模型秀实力，但用户和专家显审美疲劳！ 财联社
 first_seen: '2026-09-07T00:06:12Z'
 last_seen: '2026-09-07T15:53:24Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

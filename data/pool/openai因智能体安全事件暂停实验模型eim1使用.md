@@ -1,11 +1,14 @@
 ---
 slug: openai因智能体安全事件暂停实验模型eim1使用
-name: OpenAI因智能体安全事件暂停实验模型EIM1使用
+name: OpenAI
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: OpenAI 于 2026 年 12 月因智能体安全事件暂停实验模型 EIM1 的使用。该暂停显示智能体安全事件已直接影响模型可用性，可能促使企业客户在采用自主智能体时增加隔离、监控与回滚机制，推高交付与运维成本。
 inspiration: ''
-summary_en: ''
+summary_en: OpenAI suspended use of the experimental model EIM1 in December 2026 following an agent safety
+  incident. The suspension shows that agent safety incidents can directly affect model availability, likely
+  pushing enterprise customers to add isolation, monitoring and rollback controls when adopting autonomous
+  agents, raising delivery and operations costs.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -21,7 +24,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiYkFVX3lxTE85TFV2R1ZPRjht
 summary: OpenAI因智能体安全事件暂停实验模型EIM1使用 观点网
 first_seen: '2026-12-21T01:18:00Z'
 last_seen: '2026-12-21T01:18:00Z'
-status: pending_filter
+status: market_context
 sources:
 - newssearch
 sightings:
@@ -32,7 +35,7 @@ sightings:
   kind: news
 ---
 
-# OpenAI因智能体安全事件暂停实验模型EIM1使用
+# OpenAI
 
 OpenAI因智能体安全事件暂停实验模型EIM1使用 观点网
 
