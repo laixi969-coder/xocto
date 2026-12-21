@@ -32,18 +32,18 @@ summary: 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short dr
   $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama,
   红果 & TikTok.
 first_seen: '2026-12-18T01:30:44Z'
-last_seen: '2026-12-20T00:58:27Z'
+last_seen: '2026-12-21T01:17:27Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/nexu-io/opentv
-  seen_at: '2026-12-20T00:58:27Z'
+  seen_at: '2026-12-21T01:17:27Z'
   metrics:
-    stars: 1622
-    forks: 345
-    open_issues: 38
+    stars: 1791
+    forks: 370
+    open_issues: 44
   kind: product
 ---
 

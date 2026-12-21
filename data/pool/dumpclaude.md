@@ -20,17 +20,17 @@ url: https://dumpclaude.com/
 canonical_url: https://dumpclaude.com
 summary: Cancel Claude and Keep AI Research Open
 first_seen: '2026-12-20T00:58:23Z'
-last_seen: '2026-12-20T00:58:23Z'
-status: rejected
+last_seen: '2026-12-21T01:17:21Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://dumpclaude.com/
-  seen_at: '2026-12-20T00:58:23Z'
+  seen_at: '2026-12-21T01:17:21Z'
   metrics:
-    points: 207
-    comments: 45
+    points: 277
+    comments: 63
   kind: news
 ---
 

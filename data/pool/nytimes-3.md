@@ -20,7 +20,7 @@ url: https://www.nytimes.com/2026/09/29/us/anthropic-claude-morals-ai.html
 canonical_url: https://nytimes.com/2026/09/29/us/anthropic-claude-morals-ai.html
 summary: Religious scholars met with Anthropic
 first_seen: '2026-10-04T02:34:22Z'
-last_seen: '2026-12-09T06:46:21Z'
+last_seen: '2026-12-21T01:17:21Z'
 status: pending_filter
 sources:
 - hackernews
@@ -66,6 +66,13 @@ sightings:
   metrics:
     points: 48
     comments: 75
+  kind: news
+- source: hackernews
+  url: https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html
+  seen_at: '2026-12-21T01:17:21Z'
+  metrics:
+    points: 32
+    comments: 10
   kind: news
 ---
 

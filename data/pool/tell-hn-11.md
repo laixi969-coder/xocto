@@ -20,17 +20,17 @@ url: https://news.ycombinator.com/item?id=50968353
 canonical_url: https://news.ycombinator.com/item?id=50968353
 summary: Opus 5.5 refuses to work on any “biology-adjacent” code
 first_seen: '2026-12-20T00:58:23Z'
-last_seen: '2026-12-20T00:58:23Z'
-status: rejected
+last_seen: '2026-12-21T01:17:21Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://news.ycombinator.com/item?id=50968353
-  seen_at: '2026-12-20T00:58:23Z'
+  seen_at: '2026-12-21T01:17:21Z'
   metrics:
-    points: 1022
-    comments: 350
+    points: 1829
+    comments: 542
   kind: news
 ---
 

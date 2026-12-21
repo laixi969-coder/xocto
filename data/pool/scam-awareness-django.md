@@ -35,17 +35,17 @@ summary: Romance Scam Awareness. Scammers borrow photos of real people. A quick 
   one of the cheapest checks you can make. It embeds the ai and deepfake detector widget. FaceOnLive face
   recognition and liveness across platforms for identity verification.
 first_seen: '2026-12-19T01:18:08Z'
-last_seen: '2026-12-20T00:58:27Z'
+last_seen: '2026-12-21T01:17:27Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/buildomek7777-glitch/scam-awareness-django
-  seen_at: '2026-12-20T00:58:27Z'
+  seen_at: '2026-12-21T01:17:27Z'
   metrics:
-    stars: 59
-    forks: 56
+    stars: 70
+    forks: 66
     open_issues: 0
   kind: product
 ---

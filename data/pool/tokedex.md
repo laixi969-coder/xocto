@@ -21,16 +21,16 @@ canonical_url: https://tokedex.artificialanalysis.ai
 summary: Open-source LLM gateway and router. Use any model in Claude Code, Codex or your custom agent,
   routed on Artificial Analysis benchmarks. Self-hosted, with observability, budgets and failover.
 first_seen: '2026-12-19T01:18:08Z'
-last_seen: '2026-12-20T00:58:27Z'
+last_seen: '2026-12-21T01:17:27Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://tokedex.artificialanalysis.ai/
-  seen_at: '2026-12-20T00:58:27Z'
+  seen_at: '2026-12-21T01:17:27Z'
   metrics:
-    stars: 294
+    stars: 303
     forks: 13
     open_issues: 2
   kind: product

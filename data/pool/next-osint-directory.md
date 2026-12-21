@@ -22,17 +22,17 @@ summary: next-osint-directory. A curated page of tools for verifying photos, wit
   the face search widget and ai and deepfake detector widget. FaceOnLive face recognition and liveness
   across platforms for identity verification.
 first_seen: '2026-12-19T01:18:08Z'
-last_seen: '2026-12-19T01:18:08Z'
+last_seen: '2026-12-21T01:17:27Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/cranedeluxe/next-osint-directory
-  seen_at: '2026-12-19T01:18:08Z'
+  seen_at: '2026-12-21T01:17:27Z'
   metrics:
-    stars: 48
-    forks: 46
+    stars: 68
+    forks: 66
     open_issues: 0
   kind: product
 ---

@@ -22,17 +22,17 @@ summary: stock-authenticity-nextjs (Next.js page). A quick pre-purchase check fo
   stock images. It embeds the face search widget. FaceOnLive face recognition and liveness across platforms
   for identity verification.
 first_seen: '2026-12-20T00:58:27Z'
-last_seen: '2026-12-20T00:58:27Z'
+last_seen: '2026-12-21T01:17:27Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/jenomobchody-Feri/stock-authenticity-nextjs
-  seen_at: '2026-12-20T00:58:27Z'
+  seen_at: '2026-12-21T01:17:27Z'
   metrics:
-    stars: 57
-    forks: 59
+    stars: 69
+    forks: 67
     open_issues: 0
   kind: product
 ---

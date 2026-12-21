@@ -20,17 +20,17 @@ url: https://news.ycombinator.com/item?id=50968901
 canonical_url: https://news.ycombinator.com/item?id=50968901
 summary: LinkedIn is resorting to fraud to sell premium
 first_seen: '2026-12-20T00:58:23Z'
-last_seen: '2026-12-20T00:58:23Z'
-status: rejected
+last_seen: '2026-12-21T01:17:21Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://news.ycombinator.com/item?id=50968901
-  seen_at: '2026-12-20T00:58:23Z'
+  seen_at: '2026-12-21T01:17:21Z'
   metrics:
-    points: 377
-    comments: 68
+    points: 817
+    comments: 141
   kind: news
 ---
 

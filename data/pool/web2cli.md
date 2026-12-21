@@ -35,16 +35,16 @@ canonical_url: https://github.com/warmsum/web2cli
 summary: Record any website once and compile it into a local CLI and MCP server with 0 runtime LLM tokens.
   录制一次网页操作，将任意网站编译为本地 CLI 与 MCP 工具。
 first_seen: '2026-12-20T00:58:27Z'
-last_seen: '2026-12-20T00:58:27Z'
+last_seen: '2026-12-21T01:17:27Z'
 status: queued
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/warmsum/web2cli
-  seen_at: '2026-12-20T00:58:27Z'
+  seen_at: '2026-12-21T01:17:27Z'
   metrics:
-    stars: 90
+    stars: 101
     forks: 0
     open_issues: 0
   kind: product

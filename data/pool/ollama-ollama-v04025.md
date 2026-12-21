@@ -31,16 +31,16 @@ summary: "## What's Changed\r\n* mlxrunner: draft the next block behind a lone v
   \ muse-glimmer-1.5 by @pdevine in https://github.com/ollama/ollama/pull/20680\r\n\r\n\r\n**Full Changelog**:\
   \ https://github.com/ollama/ollama/compare/v0.40.24...v0.40.25-rc0"
 first_seen: '2026-12-20T00:58:27Z'
-last_seen: '2026-12-20T00:58:27Z'
-status: watching
+last_seen: '2026-12-21T01:17:27Z'
+status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/ollama/ollama/releases/tag/v0.40.25
-  seen_at: '2026-12-20T00:58:27Z'
+  seen_at: '2026-12-21T01:17:27Z'
   metrics:
-    reactions: 12
+    reactions: 17
   kind: news
 ---
 

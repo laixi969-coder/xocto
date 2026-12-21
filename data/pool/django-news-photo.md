@@ -37,17 +37,17 @@ summary: News Photo Authenticity. Check a photo that is going around before you 
   face search widget and ai and deepfake detector widget. FaceOnLive face recognition and liveness across
   platforms for identity verification.
 first_seen: '2026-12-19T01:18:08Z'
-last_seen: '2026-12-20T00:58:27Z'
+last_seen: '2026-12-21T01:17:27Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/Glegmire1232/django-news-photo
-  seen_at: '2026-12-20T00:58:27Z'
+  seen_at: '2026-12-21T01:17:27Z'
   metrics:
-    stars: 58
-    forks: 57
+    stars: 68
+    forks: 66
     open_issues: 0
   kind: product
 ---

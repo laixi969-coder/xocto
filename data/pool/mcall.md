@@ -23,17 +23,17 @@ url: https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-ap
 canonical_url: https://mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance
 summary: License plate cameras appear to violate Pennsylvania law against surveillance
 first_seen: '2026-12-20T00:58:23Z'
-last_seen: '2026-12-20T00:58:23Z'
-status: market_context
+last_seen: '2026-12-21T01:17:21Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/
-  seen_at: '2026-12-20T00:58:23Z'
+  seen_at: '2026-12-21T01:17:21Z'
   metrics:
-    points: 126
-    comments: 29
+    points: 160
+    comments: 33
   kind: news
 ---
 

@@ -23,17 +23,17 @@ summary: shopify-docs-portal. Quick-start docs, plus live widgets to see what th
   and ai and deepfake detector widget on the page. FaceOnLive face recognition and liveness across platforms
   for identity verification.
 first_seen: '2026-12-20T00:58:27Z'
-last_seen: '2026-12-20T00:58:27Z'
+last_seen: '2026-12-21T01:17:27Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/jtrilles/shopify-docs-portal
-  seen_at: '2026-12-20T00:58:27Z'
+  seen_at: '2026-12-21T01:17:27Z'
   metrics:
-    stars: 58
-    forks: 57
+    stars: 70
+    forks: 68
     open_issues: 0
   kind: product
 ---

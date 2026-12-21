@@ -33,16 +33,16 @@ summary: 'The #1 benchmarked open-source AI memory at 99.1% LongMemEval recall. 
   sit back and relax. Handles handoffs and decision reversals, with receipts. Works in Claude Code, Codex,
   Antigravity, pi and opencode. Runs on your machine, no account, no API key.'
 first_seen: '2026-12-20T00:58:27Z'
-last_seen: '2026-12-20T00:58:27Z'
+last_seen: '2026-12-21T01:17:27Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://memhole.dev
-  seen_at: '2026-12-20T00:58:27Z'
+  seen_at: '2026-12-21T01:17:27Z'
   metrics:
-    stars: 111
+    stars: 116
     forks: 8
     open_issues: 7
   kind: product

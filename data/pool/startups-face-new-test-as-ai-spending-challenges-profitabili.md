@@ -1,0 +1,41 @@
+---
+slug: startups-face-new-test-as-ai-spending-challenges-profitabili
+name: Startups face new test as AI spending challenges profitability push
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbHM0bHpaMWlRcG5DcTVSZ3JUWGRoR1hXcmVXa1BxdFRRUm1tVDJVRTFKc3U2WWNGLWFXaS1WREFxTEZiOUcwdnBwRlF2UlFUaHZLaUZseDFYUHBEWlg2dHRKSHdSck9iRkJqZ2RSdkl4RHBoa0QycGtrT0ItVl9lVUdPZ3A0bUJveWpkU0hYLTZzOVR6OHAyNERsV0czX3d1dkJRRzZYQ3lpNHZzczZFR24tQm5PbkJiNGlVM1dUSW7SAccBQVVfeXFMT2duR2hzQ21tb0NUSzNvdHJvc1ByWUxjSFJFM3RKYmRhSTVMSXdQanJ1aFNxX1ZzSFlQZ3psaXYtOW9neWgxMS1MOGIzTjFSMVR3aFZpaUxJQkxjb0tDbUZfdTUyaVJTNnVKTEdXOEpaMG5xb1lXRTJHa1Bsbl9lQ2tEaHZITEU0ZmdVSTBpT2toazNnbDJOZnprN1ZDMHJCU21Ma295SEpnVlZQUFVRZVVPVDZSNWFXSDlua3czaU00OEc3RV9XWQ?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbHM0bHpaMWlRcG5DcTVSZ3JUWGRoR1hXcmVXa1BxdFRRUm1tVDJVRTFKc3U2WWNGLWFXaS1WREFxTEZiOUcwdnBwRlF2UlFUaHZLaUZseDFYUHBEWlg2dHRKSHdSck9iRkJqZ2RSdkl4RHBoa0QycGtrT0ItVl9lVUdPZ3A0bUJveWpkU0hYLTZzOVR6OHAyNERsV0czX3d1dkJRRzZYQ3lpNHZzczZFR24tQm5PbkJiNGlVM1dUSW7SAccBQVVfeXFMT2duR2hzQ21tb0NUSzNvdHJvc1ByWUxjSFJFM3RKYmRhSTVMSXdQanJ1aFNxX1ZzSFlQZ3psaXYtOW9neWgxMS1MOGIzTjFSMVR3aFZpaUxJQkxjb0tDbUZfdTUyaVJTNnVKTEdXOEpaMG5xb1lXRTJHa1Bsbl9lQ2tEaHZITEU0ZmdVSTBpT2toazNnbDJOZnprN1ZDMHJCU21Ma295SEpnVlZQUFVRZVVPVDZSNWFXSDlua3czaU00OEc3RV9XWQ?oc=5
+summary: Startups face new test as AI spending challenges profitability push The Financial Express
+first_seen: '2026-12-21T01:18:00Z'
+last_seen: '2026-12-21T01:18:00Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbHM0bHpaMWlRcG5DcTVSZ3JUWGRoR1hXcmVXa1BxdFRRUm1tVDJVRTFKc3U2WWNGLWFXaS1WREFxTEZiOUcwdnBwRlF2UlFUaHZLaUZseDFYUHBEWlg2dHRKSHdSck9iRkJqZ2RSdkl4RHBoa0QycGtrT0ItVl9lVUdPZ3A0bUJveWpkU0hYLTZzOVR6OHAyNERsV0czX3d1dkJRRzZYQ3lpNHZzczZFR24tQm5PbkJiNGlVM1dUSW7SAccBQVVfeXFMT2duR2hzQ21tb0NUSzNvdHJvc1ByWUxjSFJFM3RKYmRhSTVMSXdQanJ1aFNxX1ZzSFlQZ3psaXYtOW9neWgxMS1MOGIzTjFSMVR3aFZpaUxJQkxjb0tDbUZfdTUyaVJTNnVKTEdXOEpaMG5xb1lXRTJHa1Bsbl9lQ2tEaHZITEU0ZmdVSTBpT2toazNnbDJOZnprN1ZDMHJCU21Ma295SEpnVlZQUFVRZVVPVDZSNWFXSDlua3czaU00OEc3RV9XWQ?oc=5
+  seen_at: '2026-12-21T01:18:00Z'
+  metrics: {}
+  kind: news
+---
+
+# Startups face new test as AI spending challenges profitability push
+
+Startups face new test as AI spending challenges profitability push The Financial Express
+
+## 笔记
+
+

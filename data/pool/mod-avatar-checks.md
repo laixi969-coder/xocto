@@ -33,17 +33,17 @@ summary: mod-avatar-checks. A toolkit page for moderators handling sock puppets 
   embeds the face search widget and ai and deepfake detector widget. FaceOnLive face recognition and liveness
   across platforms for identity verification.
 first_seen: '2026-12-19T01:18:08Z'
-last_seen: '2026-12-20T00:58:27Z'
+last_seen: '2026-12-21T01:17:27Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/jutex123/mod-avatar-checks
-  seen_at: '2026-12-20T00:58:27Z'
+  seen_at: '2026-12-21T01:17:27Z'
   metrics:
-    stars: 58
-    forks: 59
+    stars: 68
+    forks: 71
     open_issues: 0
   kind: product
 ---

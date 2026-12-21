@@ -30,18 +30,18 @@ canonical_url: https://github.com/beyondworks/aigit
 summary: All your agents, one room. A local group chat for Claude Code, Codex, Orca, Pickle, Muse, Aside
   and ChatGPT Dots.
 first_seen: '2026-12-16T09:51:35Z'
-last_seen: '2026-12-20T00:58:27Z'
+last_seen: '2026-12-21T01:17:27Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/beyondworks/aigit
-  seen_at: '2026-12-20T00:58:27Z'
+  seen_at: '2026-12-21T01:17:27Z'
   metrics:
-    stars: 202
+    stars: 211
     forks: 20
-    open_issues: 14
+    open_issues: 15
   kind: product
 ---
 

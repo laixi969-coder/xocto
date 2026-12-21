@@ -21,16 +21,16 @@ canonical_url: https://shanflow.dev
 summary: 'Free desktop app for Claude Code, Codex and Antigravity: chat, review changes, files, terminal
   and browser in one window. macOS and Windows.'
 first_seen: '2026-12-14T10:01:34Z'
-last_seen: '2026-12-19T01:18:08Z'
+last_seen: '2026-12-21T01:17:27Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://shanflow.dev
-  seen_at: '2026-12-19T01:18:08Z'
+  seen_at: '2026-12-21T01:17:27Z'
   metrics:
-    stars: 160
+    stars: 162
     forks: 35
     open_issues: 5
   kind: product

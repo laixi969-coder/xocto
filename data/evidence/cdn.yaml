@@ -31,3 +31,21 @@
     \n\r\n```bash\r\ncli api list    --target test --json        # 这个环境能用哪些能力\r\ncli api explain <id>\
     \ --target test --json   # 能力的参数 Schema 、风险、认证方式\r\ncli api call    <id> --target test --input @request.json\
     \ --json\r\n```"
+- id: ev-bca00946d74da7fd
+  project_slug: cdn
+  url: https://www.v2ex.com/t/1266144
+  title: QuireKit 的起源跟吐槽：从 docx 互转难题到一整套编辑器生态
+  published_at: '2026-12-21T00:38:08Z'
+  collected_at: '2026-12-21T01:17:20Z'
+  source_kind: product
+  tier: independent
+  fact: "今天来谈谈做 QuireKit 这段时间的感受吧，这篇就不深入复盘某个技术了。\r\n\r\n先插入一个今天的最新发布，今天其实也发了 0.4.0，产品线更完善了，也加入了 rust 同构大军，docx\
+    \ 从底层构建到现在经历了 8 个多月，但 AI 直接迁移同构到 rust 简直太快了，组件库同构 rust 版本甚至只花了一个周末，docx 编辑器生态也迁移了 50%以上，不过也不是追着 rust\
+    \ 重构一切的热度去做的，一些策略有时候还真的不得不选。\r\n\r\n反正最近打开抖音推送全都是 rust 重写一切的调侃，不过我觉得 rust 确实好，但也不是它写的就都好，你要写面向 web\
+    \ 的，就老老实实 web，wasm 的下载跟冷加载，比 ts js 写的有时候慢多了，不过桌面端或者为 web 做增强，可以用 rust 同构，一部分无头部分增强服务端，带界面的直接让你摆脱 Electron\
+    \ 的笨重跟 tauri webview 各平台的不统一，以及某些基于 web 的性能问题。rust 虽好，还是要识别场景，还是等吴承恩用 rust 重写了西游记再全面切换吧。\r\n\r\n展示下今天的产品线，然后再开始聊聊这个产品的起源跟一些吐槽：\r\
+    \n\r\n![](<https://cdn.jsdelivr.net/gh/kingshuaishuai/ys-imgs@main/quirepub/cd609fa292e04153be64cd618c98d326.png>)\r\
+    \n\r\n## 项目起源\r\n\r\n说到起源，其实它最初就是想解决工作里遇到的在线富文本与 word 互转难题，并抛弃 wkhtmltopdf 转 pdf 带来的折磨。如果最初设计的富文本并不是从兼容\
+    \ word 格式的出发点去做的，那其实强行将其用作合同编辑器就会存在问题。\r\n\r\ndocx -> html -> editor，这条链路最难受的就是所有的格式要转换为中间格式 html，但现有体系下，做的最好的\
+    \ aspose 也没办法保证 docx -> html 不丢东西。反向转换更是魔幻，editor -> html -> word，有时候 docx 到 html 已经存在了不可逆转的内容丢失，在反向转换的时候，还会存在一些丢失与降级，此时你的文件已经变得面目全非了，拿普通富文本编辑器当\
+    \ docx 编辑器来用，就是天大的笑话。\r\n\r\n我被分页折"

@@ -40,17 +40,17 @@ summary: Is that avatar generated?. Many fake accounts use AI-generated faces. C
   and ai and deepfake detector widget on the page. FaceOnLive face recognition and liveness across platforms
   for identity verification.
 first_seen: '2026-12-19T01:18:08Z'
-last_seen: '2026-12-20T00:58:27Z'
+last_seen: '2026-12-21T01:17:27Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/FlorinBadilas/ai-avatar-nextjs
-  seen_at: '2026-12-20T00:58:27Z'
+  seen_at: '2026-12-21T01:17:27Z'
   metrics:
-    stars: 56
-    forks: 57
+    stars: 67
+    forks: 67
     open_issues: 0
   kind: product
 ---

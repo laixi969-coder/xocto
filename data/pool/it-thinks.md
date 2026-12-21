@@ -20,7 +20,7 @@ url: https://store.steampowered.com/app/5196330/IT_THINKS_Build_Your_Own_GPU/
 canonical_url: https://store.steampowered.com/app/5196330/IT_THINKS_Build_Your_Own_GPU
 summary: Build a GPU from a Single NAND Gate
 first_seen: '2026-11-20T03:15:51Z'
-last_seen: '2026-11-20T03:15:51Z'
+last_seen: '2026-12-21T01:17:21Z'
 status: pending_filter
 sources:
 - hackernews
@@ -31,6 +31,13 @@ sightings:
   metrics:
     points: 12
     comments: 0
+  kind: product
+- source: hackernews
+  url: https://store.steampowered.com/app/2961120/Shop_Crush/
+  seen_at: '2026-12-21T01:17:21Z'
+  metrics:
+    points: 6
+    comments: 2
   kind: product
 ---
 

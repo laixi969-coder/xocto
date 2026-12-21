@@ -1,0 +1,42 @@
+---
+slug: former-flipkart-svp-ranjith-boyanapallis-ai-startup-flash-sh
+name: Former Flipkart SVP Ranjith Boyanapalli’s AI startup Flash shuts down operations
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRXZLUFlzb2J4Y2wyQ0k3T3dFRDI3eGhTZVpuTnJybEJGU3F2ZkxNWUhkVHh2RVZhNFhBcHJYS3REUDdJYXhud2dyX2hoRXZyY2FuTDhvS3AwbThMODdmVUhGTmdZTGEyUXotSE5mOVdFY2Q4QzVjd3U4M2hfamNfV1FwTzMwTkZGdWxKbWM2RzhCRl90RTE2QmViTW5yd0hPdHhnRXE0SVZHRjJJWTJkMnJNUlo3REdoMWYtY1NBbjV5NmJ3OEFoQkRLN1Y5bWVDS0YwZjlnZkVpaERQMkg0X9IB5gFBVV95cUxPZ2JNbjBLakg0VFRyRHM0U0ZlVUZldmpXeUgxZGVsTTBORUgzN3BYalEweXVqUE1PZjFIbld6VzY2NHFhdjk3My0xVV91YjIwZjh1NkloWmRydTBiS0gwWDRYN2hKQWJqYWNMRjEzaVplX3VRc0pldjRwYlp1VTdvSF9BZk1zaDNZWDZvZlozcXkzdlA2X29TN2dCU3A0Y1VMSlRiQmZJN0V0Rl9rbVYtZlJiRzl4UFhuMWdOVC0xRHliVklDUjE2c2ROYzZPWndaeXkzU0dNaUd6QWVXVER6ckZZOVRFUQ?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRXZLUFlzb2J4Y2wyQ0k3T3dFRDI3eGhTZVpuTnJybEJGU3F2ZkxNWUhkVHh2RVZhNFhBcHJYS3REUDdJYXhud2dyX2hoRXZyY2FuTDhvS3AwbThMODdmVUhGTmdZTGEyUXotSE5mOVdFY2Q4QzVjd3U4M2hfamNfV1FwTzMwTkZGdWxKbWM2RzhCRl90RTE2QmViTW5yd0hPdHhnRXE0SVZHRjJJWTJkMnJNUlo3REdoMWYtY1NBbjV5NmJ3OEFoQkRLN1Y5bWVDS0YwZjlnZkVpaERQMkg0X9IB5gFBVV95cUxPZ2JNbjBLakg0VFRyRHM0U0ZlVUZldmpXeUgxZGVsTTBORUgzN3BYalEweXVqUE1PZjFIbld6VzY2NHFhdjk3My0xVV91YjIwZjh1NkloWmRydTBiS0gwWDRYN2hKQWJqYWNMRjEzaVplX3VRc0pldjRwYlp1VTdvSF9BZk1zaDNZWDZvZlozcXkzdlA2X29TN2dCU3A0Y1VMSlRiQmZJN0V0Rl9rbVYtZlJiRzl4UFhuMWdOVC0xRHliVklDUjE2c2ROYzZPWndaeXkzU0dNaUd6QWVXVER6ckZZOVRFUQ?oc=5
+summary: Former Flipkart SVP Ranjith Boyanapalli’s AI startup Flash shuts down operations The Economic
+  Times
+first_seen: '2026-12-21T01:18:00Z'
+last_seen: '2026-12-21T01:18:00Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRXZLUFlzb2J4Y2wyQ0k3T3dFRDI3eGhTZVpuTnJybEJGU3F2ZkxNWUhkVHh2RVZhNFhBcHJYS3REUDdJYXhud2dyX2hoRXZyY2FuTDhvS3AwbThMODdmVUhGTmdZTGEyUXotSE5mOVdFY2Q4QzVjd3U4M2hfamNfV1FwTzMwTkZGdWxKbWM2RzhCRl90RTE2QmViTW5yd0hPdHhnRXE0SVZHRjJJWTJkMnJNUlo3REdoMWYtY1NBbjV5NmJ3OEFoQkRLN1Y5bWVDS0YwZjlnZkVpaERQMkg0X9IB5gFBVV95cUxPZ2JNbjBLakg0VFRyRHM0U0ZlVUZldmpXeUgxZGVsTTBORUgzN3BYalEweXVqUE1PZjFIbld6VzY2NHFhdjk3My0xVV91YjIwZjh1NkloWmRydTBiS0gwWDRYN2hKQWJqYWNMRjEzaVplX3VRc0pldjRwYlp1VTdvSF9BZk1zaDNZWDZvZlozcXkzdlA2X29TN2dCU3A0Y1VMSlRiQmZJN0V0Rl9rbVYtZlJiRzl4UFhuMWdOVC0xRHliVklDUjE2c2ROYzZPWndaeXkzU0dNaUd6QWVXVER6ckZZOVRFUQ?oc=5
+  seen_at: '2026-12-21T01:18:00Z'
+  metrics: {}
+  kind: news
+---
+
+# Former Flipkart SVP Ranjith Boyanapalli’s AI startup Flash shuts down operations
+
+Former Flipkart SVP Ranjith Boyanapalli’s AI startup Flash shuts down operations The Economic Times
+
+## 笔记
+
+

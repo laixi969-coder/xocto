@@ -20,16 +20,16 @@ url: https://github.com/Chee-0806/potato-skills
 canonical_url: https://github.com/Chee-0806/potato-skills
 summary: 把土豆姐（Lauren Tan / @poteto）的 AI 协作方法论固化成 10 个可复用的 Agent Skill
 first_seen: '2026-12-19T01:18:08Z'
-last_seen: '2026-12-19T01:18:08Z'
+last_seen: '2026-12-21T01:17:27Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/Chee-0806/potato-skills
-  seen_at: '2026-12-19T01:18:08Z'
+  seen_at: '2026-12-21T01:17:27Z'
   metrics:
-    stars: 49
+    stars: 52
     forks: 2
     open_issues: 1
   kind: product

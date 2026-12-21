@@ -20,16 +20,16 @@ url: https://github.com/andrianapoplavskaya923-arch/ai-video-training
 canonical_url: https://github.com/andrianapoplavskaya923-arch/ai-video-training
 summary: Best And Realistic AI Image And Video Generators of 2026. No Signup, free lists. https://huggingface.co/nsfw-ai-generator.   https://huggingface.co/undres-ai-apps
 first_seen: '2026-12-20T00:58:27Z'
-last_seen: '2026-12-20T00:58:27Z'
+last_seen: '2026-12-21T01:17:27Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/andrianapoplavskaya923-arch/ai-video-training
-  seen_at: '2026-12-20T00:58:27Z'
+  seen_at: '2026-12-21T01:17:27Z'
   metrics:
-    stars: 377
+    stars: 372
     forks: 2
     open_issues: 0
   kind: product

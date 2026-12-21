@@ -23,17 +23,17 @@ summary: related-portraits. A research page for exploring related portraits and 
   detector widget on the page. FaceOnLive face recognition and liveness across platforms for identity
   verification.
 first_seen: '2026-12-19T01:18:08Z'
-last_seen: '2026-12-20T00:58:27Z'
+last_seen: '2026-12-21T01:17:27Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/RoguexTrucker/related-portraits
-  seen_at: '2026-12-20T00:58:27Z'
+  seen_at: '2026-12-21T01:17:27Z'
   metrics:
-    stars: 59
-    forks: 56
+    stars: 70
+    forks: 66
     open_issues: 0
   kind: product
 ---

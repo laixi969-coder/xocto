@@ -34,17 +34,17 @@ summary: Museum Online Lookup. A research page for exploring related portraits a
   the face search widget and ai and deepfake detector widget. FaceOnLive face recognition and liveness
   across platforms for identity verification.
 first_seen: '2026-12-20T00:58:27Z'
-last_seen: '2026-12-20T00:58:27Z'
+last_seen: '2026-12-21T01:17:27Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/Demro7/museum-lookup-vue
-  seen_at: '2026-12-20T00:58:27Z'
+  seen_at: '2026-12-21T01:17:27Z'
   metrics:
-    stars: 57
-    forks: 57
+    stars: 68
+    forks: 69
     open_issues: 0
   kind: product
 ---

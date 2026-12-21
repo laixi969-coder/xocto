@@ -20,17 +20,17 @@ url: https://antoinemopa.github.io/tree-2026/?m=eyJ0IjoiTWVycnkgQ2hyaXN0bWFzIEhO
 canonical_url: https://antoinemopa.github.io/tree-2026?m=eyJ0IjoiTWVycnkgQ2hyaXN0bWFzIEhOISIsImIiOiIifQ
 summary: Infinite Christmas Tree Zoom
 first_seen: '2026-12-20T00:58:23Z'
-last_seen: '2026-12-20T00:58:23Z'
+last_seen: '2026-12-21T01:17:21Z'
 status: rejected
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://antoinemopa.github.io/tree-2026/?m=eyJ0IjoiTWVycnkgQ2hyaXN0bWFzIEhOISIsImIiOiIifQ
-  seen_at: '2026-12-20T00:58:23Z'
+  seen_at: '2026-12-21T01:17:21Z'
   metrics:
-    points: 8
-    comments: 3
+    points: 17
+    comments: 10
   kind: product
 ---
 

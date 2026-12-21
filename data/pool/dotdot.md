@@ -34,18 +34,18 @@ canonical_url: https://github.com/buddyh/dotdot
 summary: Turn a 2nd-gen Amazon Echo Dot (postmarketOS/Nura) into a Wi-Fi voice satellite for ChatGPT Dot
   or any open voice AI stack — single Rust binary.
 first_seen: '2026-12-11T11:34:52Z'
-last_seen: '2026-12-19T01:18:08Z'
+last_seen: '2026-12-21T01:17:27Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/buddyh/dotdot
-  seen_at: '2026-12-19T01:18:08Z'
+  seen_at: '2026-12-21T01:17:27Z'
   metrics:
-    stars: 103
+    stars: 106
     forks: 17
-    open_issues: 2
+    open_issues: 3
   kind: product
 ---
 

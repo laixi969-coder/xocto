@@ -32,18 +32,18 @@ canonical_url: https://dreamshift.dev
 summary: Background AI agents with your tools, logins and connectors. They work until done and bring you
   only what needs you. Self-hosted, any model, web, desktop and phone apps.
 first_seen: '2026-12-19T01:18:08Z'
-last_seen: '2026-12-20T00:58:27Z'
+last_seen: '2026-12-21T01:17:27Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://dreamshift.dev
-  seen_at: '2026-12-20T00:58:27Z'
+  seen_at: '2026-12-21T01:17:27Z'
   metrics:
-    stars: 235
-    forks: 486
-    open_issues: 377
+    stars: 276
+    forks: 516
+    open_issues: 518
   kind: product
 ---
 

@@ -25,10 +25,11 @@ url: https://copperhead.sh/
 canonical_url: https://copperhead.sh
 summary: Hardware as Fast as Software
 first_seen: '2026-09-08T13:26:45Z'
-last_seen: '2026-09-08T14:34:23Z'
-status: watching
+last_seen: '2026-12-21T01:18:00Z'
+status: pending_filter
 sources:
 - hackernews
+- newssearch
 sightings:
 - source: hackernews
   url: https://copperhead.sh/
@@ -37,6 +38,11 @@ sightings:
     points: 51
     comments: 18
   kind: product
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMi_gFBVV95cUxPblV4bURmc1ZtbWVxLXhmakdKTlpQc2tjYWlRZTRpNWd5SXExVTBWYlVqM3d4cmpULVhQNEphZ285TENrMEliQ0tja3JxU3JxZEpwYmFmWWZ6c0NSaDdVM2QxTEVhWmdXN1U3VTlmS3dYWkhIdVdlVG93aUVIeW1mRjZhOGdMSnREWW1ZcUdIeUlTdGNnLVpjbVk5b1Y4bU14YWh1ZmU4Y0hrTDF4NGhVNmZOaXRiNTUtNEN3bVBFNkt5a01BQnhCYTFyOUhyR2RzcnhDOVV2RXdNSExhTlFqRjcwcEY4ZEE3ZF83V0JocnREc2k4NUY5ZWRtMFp4UQ?oc=5
+  seen_at: '2026-12-21T01:18:00Z'
+  metrics: {}
+  kind: news
 ---
 
 # Copperhead
