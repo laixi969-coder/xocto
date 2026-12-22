@@ -3,9 +3,12 @@ slug: sparkdiffusion
 name: SparkDiffusion
 builder: AlibabaResearch
 category: ''
-summary_zh: ''
+summary_zh: SparkDiffusion 是面向视频与流式音视频生成的统一加速方案，组合 RoLA、CrossDistill 与 FP8，宣称在 Wan 上最高加速 265 倍；配套的 SparkStreamer
+  可在单张 RTX 5090 上运行 33B 的 MiniMax-H3 流式视频与立体声音频生成。
 inspiration: ''
-summary_en: ''
+summary_en: SparkDiffusion is a unified acceleration approach for video and streaming audio-visual generation,
+  combining RoLA, CrossDistill, and FP8 and claiming up to 265x speedup on Wan. Its companion SparkStreamer
+  runs 33B MiniMax-H3 streaming video with stereo audio on a single RTX 5090.
 inspiration_en: ''
 priority_review: false
 project_type: open_source
@@ -23,7 +26,7 @@ summary: 'Unified acceleration for video and streaming audio-visual generation. 
   on RTX 5090.'
 first_seen: '2026-12-22T03:20:37Z'
 last_seen: '2026-12-22T03:20:37Z'
-status: pending_filter
+status: market_context
 sources:
 - github
 sightings:

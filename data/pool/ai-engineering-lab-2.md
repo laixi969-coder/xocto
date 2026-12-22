@@ -22,7 +22,7 @@ summary: AI Engineering Lab collects tutorials and example projects for learning
   real-world AI agents.
 first_seen: '2026-12-10T10:24:57Z'
 last_seen: '2026-12-22T03:20:37Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

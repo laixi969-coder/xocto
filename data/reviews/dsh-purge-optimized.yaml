@@ -1,0 +1,44 @@
+- id: req-initial-dsh-purge-optimized-2026-12-22
+  project_slug: dsh-purge-optimized
+  level: initial
+  reviewed_at: '2026-12-22T03:20:37Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决安全测试人员在本地靶场复现漏洞时，从大量 nuclei 模板和 POC/EXP 记录中筛选匹配测试用例的需求，痛点是不筛选就要手工翻找且容易漏项。
+    evidence_ids:
+    - ev-85a7a4ea2d96ed9b
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 51 个星标和 2 个分叉，属于关注度信号，没有用户反馈或采用案例说明测试人员是否持续使用。
+    evidence_ids:
+    - ev-85a7a4ea2d96ed9b
+  - gate: model
+    status: insufficient
+    reason: 开源分支未披露付费路径或商业主体，可能的收入来自安全团队内部部署或模板库订阅，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-85a7a4ea2d96ed9b
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明模板筛选结果是否准确、知识库内容是否可靠，也未说明人工确认边界，交付确定性尚不清楚。
+    evidence_ids:
+    - ev-85a7a4ea2d96ed9b
+  next_validation: 收集该仓库的 issue 与 discussion，查看是否有测试人员报告模板筛选命中率或知识库复现结果。
+  market: ''
+  job: 安全测试人员在本地靶场复现漏洞时，需要从大量 nuclei 模板和 POC/EXP 记录中筛出与目标匹配的测试用例。
+  job_en: Security testers reproducing vulnerabilities in a local range need to filter matching test cases
+    from a large set of nuclei templates and POC/EXP records.
+  pain: 上游版本缺少技能库、知识库与模板类目筛选，测试人员要手工翻找模板和记录，复现步骤零散且容易漏项。
+  pain_en: The upstream version lacks the skill library, knowledge base and template category filtering,
+    so testers manually search templates and records, leaving reproduction steps scattered and easy to
+    miss.
+  current_alternative: 直接使用上游 dsh-purge 1.1.90，或手工在 nuclei 模板目录与本地笔记中检索。
+  current_alternative_en: Using upstream dsh-purge 1.1.90 directly, or manually searching the nuclei template
+    directory and local notes.
+  usage_reason: 推断：相较手工翻找，它把模板类目筛选、翻页与恢复的知识库放在同一入口，减少在模板目录和笔记间来回切换的步骤，因此做靶场复现的安全测试人员会在需要快速定位测试用例时选择它。
+  usage_reason_en: 'Inference: compared with manual searching, it puts template category filtering, pagination
+    and the restored knowledge base in one entry point, cutting the back-and-forth between template directories
+    and notes, so testers doing range reproduction would choose it when they need to locate test cases
+    quickly.'

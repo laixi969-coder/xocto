@@ -1,0 +1,45 @@
+- id: req-initial-hospitalstorecom-reports-32-crore-revenue-launches-hospitalc-2026-12-22
+  project_slug: hospitalstorecom-reports-32-crore-revenue-launches-hospitalc
+  level: initial
+  reviewed_at: '2026-09-07T15:53:24Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图服务医院采购与供应链协同，但材料未说明 AI 具体处理什么材料、替代哪一步旧流程，价值结构无法还原。
+    evidence_ids:
+    - ev-cc3d273a5573fd9f
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：价值关证据不足，且没有客户采用、用户反馈或场景验证材料。
+    evidence_ids:
+    - ev-cc3d273a5573fd9f
+  - gate: model
+    status: insufficient
+    reason: 未进入：价值关证据不足；HospitalStore.com 的营收不能说明 HospitalCloud.ai 的付费路径。
+    evidence_ids:
+    - ev-cc3d273a5573fd9f
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值关证据不足；缺少产品功能、交付结果与人工边界说明。
+    evidence_ids:
+    - ev-cc3d273a5573fd9f
+  next_validation: 收集 HospitalCloud.ai 官方产品页或发布稿，核验其具体功能、目标客户、定价与交付方式。
+  market: ''
+  job: 医院采购与运营人员处理供应商、库存和采购订单时，需要完成采购与供应链协同。
+  job_en: Hospital procurement and operations staff handling suppliers, inventory and purchase orders
+    to complete procurement and supply-chain coordination.
+  pain: 医院采购涉及多供应商比价、库存补货和订单跟进，人工处理容易遗漏或延误；但现有材料未说明 HospitalCloud.ai 具体解决哪一步。
+  pain_en: Hospital procurement involves multi-supplier price comparison, inventory replenishment and
+    order follow-up, where manual handling can cause omissions or delays; however, the available material
+    does not specify which step HospitalCloud.ai addresses.
+  current_alternative: 医院通常通过人工询价、电话或邮件与供应商沟通，并使用 ERP 或表格管理采购订单；材料未说明 HospitalCloud.ai 如何替代这些做法。
+  current_alternative_en: Hospitals typically use manual quoting, phone or email communication with suppliers,
+    and ERP or spreadsheets to manage purchase orders; the material does not explain how HospitalCloud.ai
+    replaces these practices.
+  usage_reason: 推断：若 HospitalCloud.ai 能把采购询价、比价和订单跟进集中到云端并由 AI 处理，医院采购人员可减少逐家询价和手工汇总的负担；但产品具体动作与交付未披露，尚不能确认选择理由。
+  usage_reason_en: 'Inference: if HospitalCloud.ai centralizes procurement quoting, price comparison and
+    order follow-up in the cloud and handles them with AI, hospital procurement staff could reduce the
+    burden of supplier-by-supplier quoting and manual aggregation; however, the product''s specific actions
+    and delivery are undisclosed, so the reason to choose it cannot yet be confirmed.'

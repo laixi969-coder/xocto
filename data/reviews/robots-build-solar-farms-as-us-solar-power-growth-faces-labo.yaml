@@ -1,0 +1,43 @@
+- id: req-initial-robots-build-solar-farms-as-us-solar-power-growth-faces-labo-2026-12-22
+  project_slug: robots-build-solar-farms-as-us-solar-power-growth-faces-labo
+  level: initial
+  reviewed_at: '2026-12-22T03:21:00Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决太阳能电站施工中重型组件搬运与成排铺设的重复重体力任务，人手短缺下不采用会拖慢工期；报道给出每班次人工安装速率提升约2.5倍的公司说法。
+    evidence_ids:
+    - ev-7503caaaae9f7127
+  - gate: consensus
+    status: insufficient
+    reason: 报道显示施工方已在现场使用机器人，但未披露客户数量、重复采购或长期采用数据，采用共识仍有限。
+    evidence_ids:
+    - ev-7503caaaae9f7127
+  - gate: model
+    status: insufficient
+    reason: 买方应为太阳能电站施工承包商，但报道未披露定价、按机器人日还是按组件计费，也未说明设备销售或租赁模式。
+    evidence_ids:
+    - ev-7503caaaae9f7127
+  - gate: truth
+    status: insufficient
+    reason: 机器人只完成放置，固定仍由工人完成，人工边界清楚；但600块组件与2.5倍提升均为公司自述，缺少独立实测与安全记录。
+    evidence_ids:
+    - ev-7503caaaae9f7127
+  next_validation: 查找 Maximo Robotics 官方客户案例或部署公告，核验已签约的太阳能电站项目数量、单台机器人作业数据与计费方式。
+  market: ''
+  job: 太阳能电站施工班组在铺设光伏组件时，需要把重型面板搬运并成排放置到支架位置，再由工人固定，以在工期和人手约束下完成安装。
+  job_en: Solar-farm installation crews must lift heavy panels and place them in rows on racking before
+    workers attach them, completing installation under schedule and staffing constraints.
+  pain: 重型组件搬运和成排铺设是重复重体力工作，美国太阳能装机预计五年内翻倍，施工方面临人手短缺；不解决会拖慢工期或推高人工成本。
+  pain_en: Lifting and row-placing heavy modules is repetitive heavy labor, and US solar installations
+    are expected to double in five years while contractors face labor shortages; failing to address it
+    slows schedules or raises labor costs.
+  current_alternative: 目前主要依靠人工班组逐块搬运和铺设组件，再由工人固定；报道称机器人方案让工人集中完成固定环节。
+  current_alternative_en: Crews currently lift and place modules by hand before attaching them; the report
+    says the robot lets workers focus on attachment.
+  usage_reason: 推断：相较人工逐块搬运，机器人直接完成抓取与成排放置，减少工人搬运重型面板的体力负担，使一名操作员可配合机器人处理更多组件，因此人手紧张的施工承包商会在成排铺设环节选择它。
+  usage_reason_en: 'Inference: unlike manual lifting, the robot performs pickup and row placement itself,
+    reducing workers'' heavy-lifting burden and letting one operator support more modules, so contractors
+    facing labor shortages would choose it for row placement.'

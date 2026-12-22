@@ -1,0 +1,42 @@
+- id: req-initial-lake-browser-2026-12-22
+  project_slug: lake-browser
+  level: initial
+  reviewed_at: '2026-12-22T03:20:31Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决用户想让 AI 处理网页与个人资料、又不愿上传敏感内容的需求，旧做法是复制到云端助手或手动整理。
+    evidence_ids:
+    - ev-f07b232fd8591f25
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品发布信息，没有用户评价或采用数据说明隐私诉求是否足以驱动用户更换浏览器。
+    evidence_ids:
+    - ev-f07b232fd8591f25
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与付费方式；判断上可能面向个人用户按订阅收费，但这是推断而非已验证事实。
+    evidence_ids:
+    - ev-f07b232fd8591f25
+  - gate: truth
+    status: insufficient
+    reason: 未说明设备端模型能力、支持的任务范围与数据是否真正不出设备，交付确定性无法核对。
+    evidence_ids:
+    - ev-f07b232fd8591f25
+  next_validation: 收集 Lake Browser 的官方产品页或发布说明，核对设备端模型能力、支持的 AI 任务范围以及数据是否确实不出设备。
+  market: ''
+  job: iPhone 用户在浏览网页或整理个人资料时，希望让 AI 读取并处理内容，同时不让数据离开手机。
+  job_en: iPhone users browsing pages or organizing personal material want AI to read and process content
+    without data leaving the phone.
+  pain: 把网页或个人资料交给云端 AI 意味着上传敏感内容，用户对隐私泄露有顾虑，部分人因此干脆不用 AI 处理这类材料。
+  pain_en: Handing pages or personal material to cloud AI means uploading sensitive content; privacy concerns
+    lead some users to avoid AI for such material altogether.
+  current_alternative: 使用云端 AI 助手或浏览器插件，复制粘贴内容到聊天窗口，或干脆手动阅读整理。
+  current_alternative_en: Using cloud AI assistants or browser extensions, copying content into chat windows,
+    or simply reading and organizing manually.
+  usage_reason: 推断：相比把内容复制到云端助手，Lake Browser 在设备端直接读取页面并处理，省去复制粘贴一步，也避免敏感内容上传；处理医疗、财务等私密资料的用户更可能因此选择它。
+  usage_reason_en: 'Inference: compared with pasting content into a cloud assistant, Lake Browser reads
+    and processes pages on-device, removing the copy-paste step and avoiding uploads; users handling private
+    medical or financial material are more likely to choose it.'

@@ -21,7 +21,7 @@ canonical_url: https://github.com/caralhoa5de5-blip/Gemini-Canvas-Proxy
 summary: Free unlimited Gemini API for any OpenAI-compatible app
 first_seen: '2026-12-22T03:20:37Z'
 last_seen: '2026-12-22T03:20:37Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

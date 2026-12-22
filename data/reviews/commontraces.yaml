@@ -1,0 +1,42 @@
+- id: req-initial-commontraces-2026-12-22
+  project_slug: commontraces
+  level: initial
+  reviewed_at: '2026-12-22T03:20:31Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决真实 agent 日志分散、研究者难获取的问题，开发者上传即可贡献，痛点与任务明确。
+    evidence_ids:
+    - ev-882d8bfbc35ec331
+  - gate: consensus
+    status: insufficient
+    reason: 社区讨论热度较高，但缺少持续上传、日志被研究使用的公开证据。
+    evidence_ids:
+    - ev-882d8bfbc35ec331
+  - gate: model
+    status: insufficient
+    reason: 公开材料未说明谁付费、日志如何授权或贡献者获得什么回报。
+    evidence_ids:
+    - ev-882d8bfbc35ec331
+  - gate: truth
+    status: insufficient
+    reason: 日志脱敏、隐私合规与数据质量筛选机制未披露，交付确定性尚不明确。
+    evidence_ids:
+    - ev-882d8bfbc35ec331
+  next_validation: 收集 commontraces 官方页面或仓库中关于日志脱敏、数据授权与贡献者回报的说明。
+  market: ''
+  job: 开源模型研究者需要大量真实 agent 运行日志来训练和评测模型；agent 开发者手中有日志，但缺少便捷的贡献渠道。
+  job_en: Open-source model researchers need large volumes of real agent run logs to train and evaluate
+    models; agent developers hold logs but lack a convenient contribution channel.
+  pain: 真实 agent 轨迹分散在各开发者手中，研究者难以获取；开发者自行整理、脱敏并公开日志成本高。
+  pain_en: Real agent trajectories are scattered across developers and hard for researchers to obtain;
+    developers face high cost to organize, sanitize, and publish logs themselves.
+  current_alternative: 研究者依赖公开基准、合成数据或零散开源仓库；开发者通常不公开日志。
+  current_alternative_en: Researchers rely on public benchmarks, synthetic data, or scattered open repositories;
+    developers usually do not publish logs.
+  usage_reason: 推断：commontraces 把上传动作集中到一个入口，开发者无需自建发布流程即可贡献日志，研究者获得比合成数据更贴近真实使用的轨迹，因此会在需要真实 agent 数据时选择它。
+  usage_reason_en: 'Inference: commontraces centralizes upload into one entry point, so developers can
+    contribute logs without building a publishing pipeline, and researchers get trajectories closer to
+    real usage than synthetic data; they would choose it when real agent data is needed.'

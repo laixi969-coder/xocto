@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE5tMGZUaGhtQTRp
 summary: 微软Azure多智能体系统架构设计与落地实践 CSDN
 first_seen: '2026-12-22T03:21:08Z'
 last_seen: '2026-12-22T03:21:08Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -88,3 +88,46 @@
     could skip a round of in-house storage development and tuning and reduce waiting on data loading and
     checkpoint writes; however, no performance comparison or deployment case is given, so the reason to
     choose it lacks a checkable result.'
+- id: req-initial-3fs-2026-12-22
+  project_slug: 3fs
+  level: initial
+  reviewed_at: '2026-12-22T03:20:31Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多机训练时共享文件读写吞吐不足的问题，痛点具体且不采用会拖慢训练与检查点保存。
+    evidence_ids:
+    - ev-955d27cf668417ae
+  - gate: consensus
+    status: insufficient
+    reason: 社区讨论热度较高，但缺少部署案例或用户反馈来证明持续采用。
+    evidence_ids:
+    - ev-213d15b3b56f0915
+  - gate: model
+    status: insufficient
+    reason: 开源项目，付费路径未披露；可能来自企业部署与支持服务，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-955d27cf668417ae
+  - gate: truth
+    status: insufficient
+    reason: 部署方式与交付细节未披露，无法核验承诺能否确定性交付。
+    evidence_ids:
+    - ev-e6a4f0155f3158dd
+  next_validation: 收集 3FS 官方仓库的部署文档与 issue 讨论，核验实际部署方式与用户反馈。
+  market: ''
+  job: AI 训练或数据平台工程师在管理大规模训练数据与检查点时，需要让多台机器高效读写共享文件。
+  job_en: AI training or data platform engineers managing large-scale training data and checkpoints need
+    many machines to read and write shared files efficiently.
+  pain: 训练与推理负载对共享存储的吞吐要求高，普通文件系统或对象存储难以支撑多机并发读写，容易拖慢训练与检查点保存。
+  pain_en: Training and inference workloads demand high shared-storage throughput; ordinary file systems
+    or object storage struggle with concurrent multi-machine reads and writes, slowing training and checkpoint
+    saves.
+  current_alternative: 团队通常自行搭建 NFS、Lustre 或对象存储加缓存层，并自行调优网络与磁盘。
+  current_alternative_en: Teams typically assemble NFS, Lustre, or object storage with a caching layer
+    themselves and tune networking and disks on their own.
+  usage_reason: 推断：3FS 直接针对 AI 负载设计共享存储层，利用 SSD 与 RDMA 网络，减少团队自行拼装与调优存储栈的步骤，因此自建训练集群的团队会在检查点与数据加载成为瓶颈时选择它。
+  usage_reason_en: 'Inference: 3FS designs the shared storage layer specifically for AI workloads using
+    SSDs and RDMA networks, reducing the steps teams spend assembling and tuning a storage stack, so teams
+    running their own training clusters would choose it when checkpointing and data loading become bottlenecks.'

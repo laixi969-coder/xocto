@@ -1,0 +1,46 @@
+- id: req-initial-corpdock-2026-12-22
+  project_slug: corpdock
+  level: initial
+  reviewed_at: '2026-12-22T03:20:37Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决中小企业在现有办公 IM 中处理审批与跨系统操作的需求，痛点是缺少 AI 工程团队且担心数据出域；结构上成立，但具体业务系统覆盖未核验。
+    evidence_ids:
+    - ev-d17ec1755079d0cb
+    - ev-d6a84ecdabf73486
+  - gate: consensus
+    status: insufficient
+    reason: 公开星标从 355 增至 486，说明有开发者关注，但没有用户评价、客户案例或持续使用证据，无法判断共识是否形成。
+    evidence_ids:
+    - ev-d17ec1755079d0cb
+    - ev-d6a84ecdabf73486
+  - gate: model
+    status: insufficient
+    reason: 开源自托管模式可能通过部署服务或企业支持收费，但公开材料没有定价、付费客户或采购记录，买方与收费路径未核验。
+    evidence_ids:
+    - ev-d17ec1755079d0cb
+  - gate: truth
+    status: insufficient
+    reason: 产品提供人工审批接口，方向上贴近可控交付，但缺少实际部署案例、审批流程覆盖和结果核验材料。
+    evidence_ids:
+    - ev-d17ec1755079d0cb
+    - ev-d6a84ecdabf73486
+  next_validation: 收集 CorpDock 官方文档或仓库 issue 中的实际部署案例与审批流程示例，确认其接入的业务系统和人工审批边界。
+  market: ''
+  job: 中小企业 IT 或运营人员在飞书、钉钉、企微中处理审批、查询和跨系统操作时，把请求交给可自托管的 AI Agent，并在关键动作前人工审批后完成操作。
+  job_en: SME IT or operations staff handling approvals, lookups, and cross-system actions in Feishu,
+    DingTalk, or WeCom route requests to a self-hosted AI agent and complete key actions after human approval.
+  pain: 中小企业缺少专职 AI 工程团队，跨系统操作和审批仍靠人工在多个后台切换；直接使用公有云 Agent 又担心数据出域和权限失控。
+  pain_en: SMEs lack dedicated AI engineering teams, so cross-system actions and approvals still require
+    manual switching among backends; using public-cloud agents raises data-residency and permission-control
+    concerns.
+  current_alternative: 人工在飞书/钉钉/企微与各业务后台之间复制粘贴、逐条审批，或采购价格较高的企业级 Agent 平台。
+  current_alternative_en: Staff manually copy between Feishu/DingTalk/WeCom and business backends and
+    approve item by item, or buy expensive enterprise agent platforms.
+  usage_reason: 推断：CorpDock 把 Agent 部署在 2C4G 单机上并接入现有 IM，关键动作走人工审批，减少中小企业自建 Agent 基础设施和跨后台切换的负担，因此预算有限又要求数据留在本地的团队会优先试用。
+  usage_reason_en: 'Inference: CorpDock runs the agent on a single 2C4G machine inside existing IM and
+    routes key actions through human approval, reducing the burden of building agent infrastructure and
+    switching backends, so budget-constrained teams needing local data will try it first.'

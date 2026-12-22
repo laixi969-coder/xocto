@@ -1,0 +1,42 @@
+- id: req-initial-cj-logistics-simulates-operations-at-virtual-logistics-cente-2026-12-22
+  project_slug: cj-logistics-simulates-operations-at-virtual-logistics-cente
+  level: initial
+  reviewed_at: '2026-12-22T03:21:08Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 材料只给出虚拟物流中心模拟这一事实，未说明具体任务、痛点与旧流程，价值关暂无法判断。
+    evidence_ids:
+    - ev-be296ea1a78a0887
+  - gate: consensus
+    status: insufficient
+    reason: 没有客户采用、用户评价或使用规模数据，无法判断物流规划人员是否已形成使用共识。
+    evidence_ids:
+    - ev-be296ea1a78a0887
+  - gate: model
+    status: insufficient
+    reason: 这是 CJ Logistics 内部运营实践，未披露是否对外销售或收费，买方路径未知。
+    evidence_ids:
+    - ev-be296ea1a78a0887
+  - gate: truth
+    status: insufficient
+    reason: 未说明模拟结果的准确性、与真实运营的偏差以及人工决策边界，交付确定性无法评估。
+    evidence_ids:
+    - ev-be296ea1a78a0887
+  next_validation: CJ Logistics 官方公告或案例，说明虚拟物流中心模拟的具体输入、输出与运营优化结果。
+  market: ''
+  job: 物流中心规划人员需要在仓库建设或改造前模拟布局与作业流程，以判断设计是否可行。
+  job_en: Logistics center planners need to simulate layout and workflows before building or renovating
+    a warehouse to judge whether the design is feasible.
+  pain: 现有材料只说明 CJ Logistics 进行虚拟物流中心模拟，未说明它针对的具体痛点，如布局失误成本或运营瓶颈。
+  pain_en: The available material only says CJ Logistics runs virtual logistics center simulations and
+    does not specify the pain point, such as layout error costs or operational bottlenecks.
+  current_alternative: 物流企业通常依靠人工规划、历史数据和实地试运行来验证仓库设计，但 CJ Logistics 替代其中哪一步未被披露。
+  current_alternative_en: Logistics firms typically rely on manual planning, historical data and physical
+    trial runs to validate warehouse design, but which step CJ Logistics replaces is not disclosed.
+  usage_reason: 推断：若虚拟模拟能在建设前发现布局问题，规划人员可能选择它；但材料未说明模拟的具体动作与可核对结果。
+  usage_reason_en: 'Inference: if virtual simulation can surface layout problems before construction,
+    planners might choose it; however, the material does not describe the specific actions or verifiable
+    results.'

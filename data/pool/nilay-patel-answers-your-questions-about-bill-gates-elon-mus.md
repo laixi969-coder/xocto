@@ -31,7 +31,7 @@ summary: 'This interview has been lightly edited by length and clarity. Greg Ott
   Gates , famously of the Microsoft Corporation and the Gates Foundation. That is one of the biggest'
 first_seen: '2026-12-22T03:21:00Z'
 last_seen: '2026-12-22T03:21:00Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

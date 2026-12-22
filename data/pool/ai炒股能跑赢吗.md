@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMirgFBVV95cUxOZTNZX2t0amMy
 summary: AI炒股，能跑赢吗？ 北京日报
 first_seen: '2026-12-22T03:21:08Z'
 last_seen: '2026-12-22T03:21:08Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

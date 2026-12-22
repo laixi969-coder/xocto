@@ -21,7 +21,7 @@ canonical_url: https://ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everyw
 summary: EY study finds AI value is lost where work hasn’t been redesigned
 first_seen: '2026-12-22T03:20:31Z'
 last_seen: '2026-12-22T03:20:31Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

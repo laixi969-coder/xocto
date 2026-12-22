@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMioAFBVV95cUxPd2x3YkpDUlNP
 summary: Avoca – AI Front Office for Service Businesses, Call Booking & Customer Follow-Up quasa.io
 first_seen: '2026-12-22T03:21:08Z'
 last_seen: '2026-12-22T03:21:08Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

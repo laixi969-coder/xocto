@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiX0FVX3lxTFBkZWV0eTRzY3d6
 summary: opencode不存在？揭秘AI编程工具热词背后的真相与替代方案 CSDN
 first_seen: '2026-12-22T03:21:08Z'
 last_seen: '2026-12-22T03:21:08Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

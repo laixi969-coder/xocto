@@ -1,11 +1,14 @@
 ---
 slug: south-korea-life-insurance-association-deploys-ai-for-compla
-name: South Korea Life Insurance Association Deploys AI for Complaints, Ad Review; 17 Projects by 2027
+name: Life Insurance Association of Korea
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: 韩国寿险协会已部署 AI 用于投诉处理与广告审查，并计划到 2027 年推进 17 个项目。该变化表明保险行业机构正把 AI 引入合规与客户服务流程，可能降低人工审查与投诉响应成本并加快交付，但材料未给出成本或采用规模数据，相关影响属推断。
 inspiration: ''
-summary_en: ''
+summary_en: The Life Insurance Association of Korea has deployed AI for complaint handling and advertising
+  review, with 17 projects planned through 2027. The change shows an industry body moving AI into compliance
+  and customer-service workflows, which could lower manual review and complaint-response costs and speed
+  delivery; the material gives no cost or adoption-scale data, so those effects are inference.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -22,7 +25,7 @@ summary: South Korea Life Insurance Association Deploys AI for Complaints, Ad Re
   finance.biggo.com
 first_seen: '2026-09-07T07:36:00Z'
 last_seen: '2026-09-07T15:53:24Z'
-status: pending_filter
+status: market_context
 sources:
 - newssearch
 sightings:
@@ -33,7 +36,7 @@ sightings:
   kind: news
 ---
 
-# South Korea Life Insurance Association Deploys AI for Complaints, Ad Review; 17 Projects by 2027
+# Life Insurance Association of Korea
 
 South Korea Life Insurance Association Deploys AI for Complaints, Ad Review; 17 Projects by 2027 finance.biggo.com
 

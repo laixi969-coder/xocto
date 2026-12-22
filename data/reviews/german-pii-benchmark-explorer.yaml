@@ -1,0 +1,43 @@
+- id: req-initial-german-pii-benchmark-explorer-2026-12-22
+  project_slug: german-pii-benchmark-explorer
+  level: initial
+  reviewed_at: '2026-12-22T03:20:59Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它可能解决德语 PII 识别缺少公开评测参照的问题，但候选未说明页面输入、评估动作和交付结果，价值结构尚不完整。
+    evidence_ids:
+    - ev-c099ccac838f7d5f
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 2 个点赞，未提供用户反馈、客户案例或采用证据，无法判断谁在使用及为何使用。
+    evidence_ids:
+    - ev-c099ccac838f7d5f
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、付费方或商业路径；若面向企业合规团队，可能由 B 端采购，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-c099ccac838f7d5f
+  - gate: truth
+    status: insufficient
+    reason: 无法确认基准数据来源、评测方法、可复现性和人工复核边界，交付确定性未明。
+    evidence_ids:
+    - ev-c099ccac838f7d5f
+  next_validation: 收集该基准页面的说明文档或评测结果页，确认其数据来源、评测方法和可复现输出。
+  market: ''
+  job: 德语文本处理团队在需要评估个人身份信息识别或脱敏效果时，使用基准页面查看或比较模型表现；具体材料与交付未披露。
+  job_en: German-language text teams evaluating PII detection or redaction would use the benchmark page
+    to view or compare model performance; the materials and deliverables are not disclosed.
+  pain: 德语 PII 识别缺少公开、可比较的评测参照，团队难以判断脱敏工具是否可靠；这是基于基准页面用途的结构推理。
+  pain_en: German PII detection lacks a public, comparable evaluation reference, making it hard for teams
+    to judge whether redaction tools are reliable; this is structural inference from the benchmark page's
+    purpose.
+  current_alternative: 团队可能自行构造测试集或依赖供应商自述效果；候选未说明现有替代方式。
+  current_alternative_en: Teams may build their own test sets or rely on vendor claims; the candidate
+    does not describe current alternatives.
+  usage_reason: 若页面能提供可复现的德语 PII 评测结果，用户可据此筛选脱敏工具，减少自建测试集的负担；该判断为推断，页面实际功能仍待核验。
+  usage_reason_en: If the page provides reproducible German PII evaluation results, users could use it
+    to screen redaction tools and reduce the burden of building test sets; this is inference and the page's
+    actual function remains unverified.

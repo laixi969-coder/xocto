@@ -1,0 +1,42 @@
+- id: req-initial-清华团队等20余家机构开源ruabench覆盖73项动态任务与四类机器人本体-2026-12-22
+  project_slug: 清华团队等20余家机构开源ruabench覆盖73项动态任务与四类机器人本体
+  level: initial
+  reviewed_at: '2026-12-22T03:21:00Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决机器人操作模型缺少统一实时动态评测的问题，让研发团队能在73项任务和四类本体上比较模型。
+    evidence_ids:
+    - ev-7df94ef7f8b30908
+  - gate: consensus
+    status: insufficient
+    reason: 目前只有开源发布报道，缺少社区采用、模型提交和持续使用证据，无法判断是否成为常用基准。
+    evidence_ids:
+    - ev-7df94ef7f8b30908
+  - gate: model
+    status: insufficient
+    reason: 开源基准本身没有披露付费路径，商业化可能依赖评测服务或行业验收，但材料未说明。
+    evidence_ids:
+    - ev-7df94ef7f8b30908
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明评测是否可复现、任务是否贴近真实机器人工作，以及结果如何交付和核验。
+    evidence_ids:
+    - ev-7df94ef7f8b30908
+  next_validation: 查找RUABench开源仓库的评测文档、任务列表和社区issue，核验可复现性与实际采用情况。
+  market: ''
+  job: 机器人研发团队在训练或选型操作模型时，用统一基准在73项动态任务和四类本体上比较模型表现。
+  job_en: Robotics R&D teams training or selecting manipulation models use a unified benchmark to compare
+    models across 73 dynamic tasks and four embodiments.
+  pain: 机器人操作模型缺少统一的实时动态评测，团队难以判断模型在真实动态任务中的表现和迁移能力。
+  pain_en: Robot manipulation models lack unified real-time dynamic evaluation, making it hard for teams
+    to judge performance and transferability on real dynamic tasks.
+  current_alternative: 团队自建评测脚本、使用静态抓取基准或各自报告实验结果，横向比较困难。
+  current_alternative_en: Teams build their own evaluation scripts, use static grasping benchmarks or
+    report results separately, making cross-comparison difficult.
+  usage_reason: 推断：RUABench把73项动态任务和四类本体放进统一基准，研发团队可直接比较模型表现，减少自建评测和结果不可比的问题；适合需要选型或验收操作模型的机器人团队。
+  usage_reason_en: 'Inference: RUABench puts 73 dynamic tasks and four embodiments into one benchmark,
+    letting R&D teams compare model performance directly and reducing self-built evaluation and incomparable
+    results; suited to robotics teams selecting or accepting manipulation models.'

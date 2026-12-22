@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMipwFBVV95cUxQRUFMYWxfME5t
 summary: 'Wavestone and Cognigy: A Bet on Agentic AI Where the Market Is Heading futurumgroup.com'
 first_seen: '2026-12-22T03:21:08Z'
 last_seen: '2026-12-22T03:21:08Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMic0FVX3lxTE5QT3hfY1d1T201
 summary: 券商晨会精华：OpenAI推出Skydive加速智能体落地，国内AI商业化与国产算力训练双双突破 中金在线
 first_seen: '2026-12-22T03:21:08Z'
 last_seen: '2026-12-22T03:21:08Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

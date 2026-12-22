@@ -1,11 +1,13 @@
 ---
 slug: 原生全模态技术战略闭环智象hidreamai发布具身世界模型hidream-o1-embodied
-name: 原生全模态技术战略闭环，智象（HiDream.ai）发布具身世界模型HiDream-O1-Embodied
+name: HiDream-O1-Embodied
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: 智象（HiDream.ai）发布具身世界模型HiDream-O1-Embodied，属于模型层发布，不是独立应用；对机器人训练成本或交付的影响缺少材料支持，暂不作推断。
 inspiration: ''
-summary_en: ''
+summary_en: HiDream.ai released the embodied world model HiDream-O1-Embodied, a model-layer release rather
+  than a standalone application; materials do not support claims about its impact on robot training costs
+  or delivery.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -21,7 +23,7 @@ canonical_url: https://qbitai.com/2026/09/485056.html
 summary: ''
 first_seen: '2026-09-07T06:03:34Z'
 last_seen: '2026-09-07T15:53:16Z'
-status: pending_filter
+status: market_context
 sources:
 - marketfeeds
 sightings:
@@ -32,7 +34,7 @@ sightings:
   kind: news
 ---
 
-# 原生全模态技术战略闭环，智象（HiDream.ai）发布具身世界模型HiDream-O1-Embodied
+# HiDream-O1-Embodied
 
 _（源没给简介）_
 

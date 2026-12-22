@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiywFBVV95cUxOclg5Sy1DcUJw
 summary: 'WiseTech (ASX:WTC): ASX 100 Logistics Software Group Puts AI Into Setup Work Kalkine Media'
 first_seen: '2026-12-22T03:21:08Z'
 last_seen: '2026-12-22T03:21:08Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

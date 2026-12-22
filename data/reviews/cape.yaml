@@ -1,0 +1,42 @@
+- id: req-initial-cape-2026-12-22
+  project_slug: cape
+  level: initial
+  reviewed_at: '2026-12-22T03:20:31Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决设计师让 AI 改稿时在对话与设计文件间反复复制描述、修改难对应画布对象的问题，旧替代明确。
+    evidence_ids:
+    - ev-678328c2a90f6c1f
+  - gate: consensus
+    status: insufficient
+    reason: 只有产品页一句说明，没有用户评价、采用规模或团队案例，无法判断设计团队是否已形成使用共识。
+    evidence_ids:
+    - ev-678328c2a90f6c1f
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、席位或项目计费方式，买方可能是设计团队或代理工具使用者，均未核验。
+    evidence_ids:
+    - ev-678328c2a90f6c1f
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明代理改动如何回退、人工如何确认以及画布对象权限边界。
+    evidence_ids:
+    - ev-678328c2a90f6c1f
+  next_validation: 收集 Cape 官方文档或演示中关于代理可编辑对象范围、版本回退和人工确认流程的公开说明。
+  market: ''
+  job: 设计师在修改或评审设计稿时，与 AI 代理在同一可视化画布上协作，完成设计稿的调整与确认。
+  job_en: When revising or reviewing a design, designers collaborate with an AI agent on one visual canvas
+    to adjust and confirm the design.
+  pain: 设计师让 AI 改稿时需要在对话窗口和设计文件之间来回复制描述与结果，修改难以对应到具体画布对象。
+  pain_en: When designers ask AI to revise work, they copy descriptions and results between chat windows
+    and design files, and changes are hard to map to specific canvas objects.
+  current_alternative: 设计师目前在聊天工具里描述修改要求，再手动在设计软件中调整，或使用设计软件内置的生成功能。
+  current_alternative_en: Designers currently describe changes in chat tools and adjust manually in design
+    software, or use built-in generation features of design tools.
+  usage_reason: 推断：Cape 让代理直接在同一画布上接收设计对象并执行修改，减少设计师在对话与设计文件之间复制描述和手动重做的步骤，因此需要频繁迭代设计稿的团队会在评审和改稿环节选择它；实际可编辑范围尚未公开。
+  usage_reason_en: 'Inference: Cape lets the agent receive design objects and act on the same canvas,
+    cutting the copying of descriptions and manual rework between chat and design files, so teams iterating
+    frequently may choose it during review and revision; the actual editable scope is not public.'

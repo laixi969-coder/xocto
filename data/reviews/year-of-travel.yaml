@@ -1,0 +1,42 @@
+- id: req-initial-year-of-travel-2026-12-22
+  project_slug: year-of-travel
+  level: initial
+  reviewed_at: '2026-12-22T03:20:31Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决年末整理全年行程、手工标注地图费时且难做好看的痛点，交付是一张地球仪年度旅行图。
+    evidence_ids:
+    - ev-b9f08d401bf4223f
+  - gate: consensus
+    status: insufficient
+    reason: 候选未提供任何采用、评价或使用数据，无法判断是否形成共识。
+    evidence_ids:
+    - ev-b9f08d401bf4223f
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与付费路径，买方可能是个人旅行者或内容创作者，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-b9f08d401bf4223f
+  - gate: truth
+    status: insufficient
+    reason: 输入方式、AI 参与环节与生成结果质量均未核验，交付确定性不清楚。
+    evidence_ids:
+    - ev-b9f08d401bf4223f
+  next_validation: 收集 Year of Travel 官方产品页，核对旅行记录的输入方式、是否使用 AI 以及是否提供定价或付费选项。
+  market: ''
+  job: 旅行者在年末回顾全年行程时，把分散的旅行记录整理成一张地球仪上的年度旅行图，用于分享或留作纪念。
+  job_en: Travelers reviewing a year of trips at year-end turn scattered travel records into a globe map
+    of the year's travel for sharing or keepsake.
+  pain: 全年行程散落在机票、照片和地点记录里，手工在地图上标注、拼图既费时又难做得好看。
+  pain_en: A year of trips is scattered across flights, photos and place notes; manually marking maps
+    and assembling collages is slow and hard to make look good.
+  current_alternative: 手工在地图应用里标注地点、用拼图或设计工具排版，或直接发文字年度总结。
+  current_alternative_en: Manually marking places in map apps, laying out collages in design tools, or
+    posting a text year-end summary.
+  usage_reason: 推断：相较手工标注地图和拼图，用户只需提供旅行记录就能直接得到地球仪形式的年度图，省去排版与美化步骤，因此年末想分享行程的旅行者和博主会选择它。
+  usage_reason_en: 'Inference: compared with manually marking maps and building collages, users supply
+    travel records and directly get a globe-form year image, skipping layout and styling, so travelers
+    and bloggers wanting to share trips at year-end would choose it.'

@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMijgFBVV95cUxOdjJnb3oyRkVm
 summary: 手握950亿AI积压订单！利润率逆势飙升，戴尔(DELL.US)迎来“利润与订单齐飞” 新浪财经
 first_seen: '2026-09-07T06:50:00Z'
 last_seen: '2026-09-07T15:53:24Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

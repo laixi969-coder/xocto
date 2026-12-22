@@ -3,29 +3,33 @@ slug: artificialanalysis
 name: Artificial Analysis
 builder: Gcam
 category: AI + 开发
-summary_zh: AI 应用开发者在新模型发布时打开 Artificial Analysis 的 Optima 工具，输入自己业务场景的测试集（如特定代码任务或领域问答），平台对新模型跑自定义基准测试，输出该场景下的能力评分与排名，帮助判断是否值得切换模型。
-inspiration: 模型迭代加速后，'我的任务该用哪个模型'变成每周都需重跑的决策，自定义评测从内部脚本走向共享平台。切入：面向法律、医疗编码、金融分析等垂直场景预置行业测试集，以订阅报告形式交付，让非
-  ML 团队无需写评测代码即可完成模型切换判断。
-summary_en: When a new model releases, AI developers open Artificial Analysis's Optima tool, feed it their
-  own use-case test set, and receive a scenario-specific scored ranking to decide whether to switch. Pricing
-  and adoption details for Optima are not yet confirmed in public materials.
-inspiration_en: 'Model churn makes per-task eval a weekly decision; custom benchmarks shift from in-house
-  scripts to shared platforms. Entry: pre-package vertical test suites (legal, medical, finance) as a
-  subscription report so non-ML teams judge model switches without writing eval code.'
+summary_zh: AI 应用开发者在为具体业务选模型时打开 Artificial Analysis，把候选模型放到自己的任务样本上跑自定义评测，拿到可比较的质量与每任务成本结果，再决定上线哪个模型；公开榜单本身也提供跨模型的
+  Intelligence Index 与成本对照。
+inspiration: 趋势：模型数量与价格差持续拉大，通用榜单已不足以支撑选型，按自身任务做私有评测正在成为采购前的固定动作。切入：从垂直行业（如法律、客服、财税）的模型选型与成本核算环节进入，卖“按任务出评测报告”的结果，而非再做一个通用排行榜。
+summary_en: AI application developers choosing a model for a specific business use case open Artificial
+  Analysis to run candidate models on their own task samples and get comparable quality and cost-per-task
+  results before deciding which model to deploy; the public leaderboard also provides cross-model Intelligence
+  Index and cost comparisons.
+inspiration_en: 'Trend: as model count and price gaps keep widening, generic leaderboards no longer support
+  model selection, and private task-specific evaluation is becoming a standard pre-purchase step. Entry:
+  start from model selection and cost accounting in vertical industries such as legal, customer service,
+  and tax, selling task-based evaluation reports as an outcome rather than building another generic leaderboard.'
 priority_review: false
 project_type: new_application
 industries:
-- AI 开发
-- 软件研发
+- 软件与信息服务
+- 人工智能
 industries_en:
-- AI development
-- software engineering
+- Software and IT services
+- Artificial intelligence
 jobs:
-- 机器学习工程师
-- AI 应用开发者
+- AI 应用开发者在为具体业务挑选模型时，需要把候选模型放到自己的任务样本上比较质量与每任务成本，以决定上线哪个模型
+- AI 应用开发者在为具体业务挑选模型时，需要把候选模型放到自己的任务样本上比较质量与每任务成本，以决定上线哪个模型
 jobs_en:
-- ML engineers
-- AI application developers
+- AI application developers choosing a model for a specific business use case need to compare candidate
+  models on their own task samples by quality and cost per task before deciding which to deploy
+- AI application developers choosing a model for a specific business use case need to compare candidate
+  models on their own task samples by quality and cost per task before deciding which to deploy
 regions:
 - 全球
 regions_en:
@@ -36,7 +40,7 @@ canonical_url: https://artificialanalysis.ai/optima
 summary: Artificial Analysis tool to create custom benchmarks for any use case
 first_seen: '2026-08-13T16:28:02Z'
 last_seen: '2026-12-22T03:21:00Z'
-status: pending_filter
+status: queued
 sources:
 - hackernews
 - marketfeeds

@@ -1,0 +1,40 @@
+- id: req-initial-kb-securities-expands-ai-consumer-protection-system-across-a-2026-12-22
+  project_slug: kb-securities-expands-ai-consumer-protection-system-across-a
+  level: initial
+  reviewed_at: '2026-09-10T05:14:03Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决券商合规审核投资者适当性与风险提示的需求，痛点在于人工逐份核对易漏且需留痕。
+    evidence_ids:
+    - ev-5941945cfc3101a7
+  - gate: consensus
+    status: insufficient
+    reason: 仅有扩展公告，无采用规模、客户反馈或效果数据。
+    evidence_ids:
+    - ev-5941945cfc3101a7
+  - gate: model
+    status: insufficient
+    reason: 未披露系统供应商、采购方式或付费路径。
+    evidence_ids:
+    - ev-5941945cfc3101a7
+  - gate: truth
+    status: insufficient
+    reason: 未说明模型判断的准确率与人工复核边界。
+    evidence_ids:
+    - ev-5941945cfc3101a7
+  next_validation: 收集 KB Securities 官方公告或监管披露中该 AI 消费者保护系统的覆盖范围与效果数据。
+  market: ''
+  job: 券商合规人员在开户、交易与 Wrap 账户服务各阶段审核投资者适当性与风险提示材料。
+  job_en: Brokerage compliance staff review investor suitability and risk disclosure materials across
+    account opening, trading and wrap account servicing.
+  pain: 合规审核依赖人工逐份核对，覆盖全部业务阶段时容易遗漏，且监管要求留痕。
+  pain_en: Compliance review relies on manual document-by-document checks, which are easy to miss across
+    all business stages, while regulators require records.
+  current_alternative: 人工审核与规则引擎抽检。
+  current_alternative_en: Manual review and rule-engine spot checks.
+  usage_reason: 推断：系统在业务各阶段自动筛查材料并提示风险，减少人工逐份核对与漏检，因此合规团队会在全流程覆盖要求下选择它。
+  usage_reason_en: 'Inference: the system screens materials and flags risks at each business stage, reducing
+    manual checking and missed items, so compliance teams adopt it when full-stage coverage is required.'

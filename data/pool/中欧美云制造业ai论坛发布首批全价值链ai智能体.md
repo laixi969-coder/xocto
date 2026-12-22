@@ -1,6 +1,6 @@
 ---
 slug: 中欧美云制造业ai论坛发布首批全价值链ai智能体
-name: 中欧×美云：制造业AI论坛发布首批全价值链AI智能体
+name: 美云
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMibEFVX3lxTE95Ry1PWVB4S2tL
 summary: 中欧×美云：制造业AI论坛发布首批全价值链AI智能体 中华网
 first_seen: '2026-12-22T03:21:08Z'
 last_seen: '2026-12-22T03:21:08Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# 中欧×美云：制造业AI论坛发布首批全价值链AI智能体
+# 美云
 
 中欧×美云：制造业AI论坛发布首批全价值链AI智能体 中华网
 

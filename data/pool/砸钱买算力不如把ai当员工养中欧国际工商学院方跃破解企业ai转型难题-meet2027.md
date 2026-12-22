@@ -21,7 +21,7 @@ canonical_url: https://qbitai.com/2026/12/518444.html
 summary: “把AI当外挂换不来生产力”
 first_seen: '2026-12-22T03:21:00Z'
 last_seen: '2026-12-22T03:21:00Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

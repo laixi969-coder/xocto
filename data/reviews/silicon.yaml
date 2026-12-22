@@ -1,0 +1,41 @@
+- id: req-initial-silicon-2026-12-22
+  project_slug: silicon
+  level: initial
+  reviewed_at: '2026-12-22T03:21:08Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它解决芯片制造知识零散的问题，但属科普内容，不学也不影响工作，刚性不足。
+    evidence_ids:
+    - ev-96170a1b99191f00
+  - gate: consensus
+    status: insufficient
+    reason: 仅有少量社区讨论，无采用或付费信号，场景共识未形成。
+    evidence_ids:
+    - ev-96170a1b99191f00
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与买方，可能靠课程或赞助，属推断。
+    evidence_ids:
+    - ev-96170a1b99191f00
+  - gate: truth
+    status: insufficient
+    reason: 未说明是否含 AI 生成内容，交付确定性无法核对。
+    evidence_ids:
+    - ev-96170a1b99191f00
+  next_validation: silicon.artfish.ai 官方页面说明，确认是否含 AI 生成内容及是否有付费或课程入口。
+  market: ''
+  job: 对芯片制造好奇的工程师或学生在自学时，通过交互式指南理解 GPU 从设计到制造的过程。
+  job_en: Engineers or students curious about chipmaking use an interactive guide while self-studying
+    to understand how a GPU goes from design to manufacturing.
+  pain: 芯片制造知识门槛高、资料零散，自学时难以形成完整流程认知。
+  pain_en: Chipmaking knowledge is high-barrier and scattered, making it hard for self-learners to build
+    a coherent picture of the process.
+  current_alternative: 阅读维基百科、厂商白皮书或观看科普视频。
+  current_alternative_en: Reading Wikipedia, vendor whitepapers or watching popular-science videos.
+  usage_reason: 推断：交互式指南把零散资料串成可逐步浏览的流程，自学者在入门阶段可能选择它；但缺少 AI 成分与付费证据，需求强度未明。
+  usage_reason_en: 'Inference: the interactive guide strings scattered material into a step-by-step walkthrough,
+    so self-learners may choose it at the entry stage; but AI substance and payment evidence are missing,
+    leaving demand strength unclear.'

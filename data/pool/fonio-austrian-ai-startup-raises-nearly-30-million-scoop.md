@@ -1,6 +1,6 @@
 ---
 slug: fonio-austrian-ai-startup-raises-nearly-30-million-scoop
-name: 'Fonio: Austrian AI Startup Raises Nearly $30 Million | Scoop'
+name: Fonio
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMieEFVX3lxTE1HNTZFZlVDVWhI
 summary: 'Fonio: Austrian AI Startup Raises Nearly $30 Million | Scoop www.trendingtopics.eu'
 first_seen: '2026-12-22T03:21:08Z'
 last_seen: '2026-12-22T03:21:08Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# Fonio: Austrian AI Startup Raises Nearly $30 Million | Scoop
+# Fonio
 
 Fonio: Austrian AI Startup Raises Nearly $30 Million | Scoop www.trendingtopics.eu
 

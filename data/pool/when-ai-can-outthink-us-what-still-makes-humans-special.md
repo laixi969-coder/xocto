@@ -30,7 +30,7 @@ summary: Every football weekend, wealth washes over the campus of the University
   story that became the film Arrival ). Read full article Comments
 first_seen: '2026-12-22T03:21:00Z'
 last_seen: '2026-12-22T03:21:00Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

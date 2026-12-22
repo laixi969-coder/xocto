@@ -25,7 +25,7 @@ summary: '[Finance Talk] Efforts to Secure 4,000 Exclusive ABL Life Agents · Sa
   Centers · Shinhan Life Premium Customer Event 뉴스웍스'
 first_seen: '2026-12-22T03:21:08Z'
 last_seen: '2026-12-22T03:21:08Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

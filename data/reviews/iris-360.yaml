@@ -1,0 +1,42 @@
+- id: req-initial-iris-360-2026-12-22
+  project_slug: iris-360
+  level: initial
+  reviewed_at: '2026-12-22T03:20:59Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决房源或方案展示缺少全景图、请人拍摄成本高周期长的问题，旧流程是摄影师上门加后期拼接，痛点具体。
+    evidence_ids:
+    - ev-1630ceb0d1fc77a6
+  - gate: consensus
+    status: insufficient
+    reason: 仅有少量公开关注，没有用户评价或客户案例说明全景图是否达到可上架质量，场景共识未形成。
+    evidence_ids:
+    - ev-1630ceb0d1fc77a6
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与付费路径；判断上可能由房产中介或民宿运营者按房源付费，但这是推断而非已验证事实。
+    evidence_ids:
+    - ev-1630ceb0d1fc77a6
+  - gate: truth
+    status: insufficient
+    reason: 未说明生成分辨率、是否可嵌入看房页面及人工修图边界，交付确定性无法核对。
+    evidence_ids:
+    - ev-1630ceb0d1fc77a6
+  next_validation: 收集 iris-360 的官方说明或示例输出，核对生成全景图的分辨率、是否可直接嵌入看房页面以及是否需要人工修图。
+  market: ''
+  job: 房产经纪、民宿运营者或室内设计师在房源上线或方案确认前，需要把现场照片或文字描述变成可展示的360°全景图。
+  job_en: Real estate agents, rental operators or interior designers need site photos or text turned into
+    a presentable 360° panorama before a listing goes live or a design is approved.
+  pain: 全景看房通常要请专业拍摄团队或使用全景相机，成本高、周期长，中小房源往往只能放平面照片，买家难以远程判断空间。
+  pain_en: Panorama viewing usually requires a professional photo crew or a 360 camera, which is costly
+    and slow; small listings often show only flat photos, leaving buyers unable to judge space remotely.
+  current_alternative: 请摄影师上门拍摄并后期拼接，或用全景相机自行拍摄后手工拼接，部分人直接放弃全景、只放普通照片。
+  current_alternative_en: Hiring a photographer to shoot and stitch, or shooting with a 360 camera and
+    stitching manually; some simply skip panoramas and post ordinary photos.
+  usage_reason: 推断：相比请人上门拍摄，用户只需上传已有照片或写一段描述即可得到全景图，省去预约拍摄与后期拼接两步；对预算有限、需要快速上线的中小房源运营者更有吸引力。
+  usage_reason_en: 'Inference: instead of booking a shoot, users upload existing photos or write a prompt
+    to get a panorama, skipping scheduling and stitching; most attractive to budget-constrained operators
+    who need listings live quickly.'

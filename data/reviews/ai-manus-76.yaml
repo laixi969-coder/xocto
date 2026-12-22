@@ -1,0 +1,42 @@
+- id: req-initial-ai-manus-76-2026-12-22
+  project_slug: ai-manus-76
+  level: initial
+  reviewed_at: '2026-12-22T03:20:37Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决代理在沙箱中调用工具的需求，但候选未给出具体任务、痛点或旧流程，价值结构尚不完整。
+    evidence_ids:
+    - ev-65a62366cf538ec5
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星数，不能证明具体用户场景或持续采用。
+    evidence_ids:
+    - ev-65a62366cf538ec5
+  - gate: model
+    status: insufficient
+    reason: 开源项目，候选未说明付费方、部署方式或商业路径。
+    evidence_ids:
+    - ev-65a62366cf538ec5
+  - gate: truth
+    status: insufficient
+    reason: 未提供可复现任务、交付结果或安全边界说明，无法核对承诺能否确定发生。
+    evidence_ids:
+    - ev-65a62366cf538ec5
+  next_validation: 收集仓库 README、示例任务与 issue，确认沙箱执行的具体输入、输出和安全边界。
+  market: ''
+  job: 开发者在需要让代理在隔离环境中调用多种工具并执行操作时，用它搭建通用代理运行环境。
+  job_en: Developers building a general-purpose agent runtime that calls multiple tools and performs operations
+    in an isolated sandbox.
+  pain: 代理直接操作本机或生产环境存在安全与可复现风险，但候选未说明具体用户痛点或旧流程。
+  pain_en: Agents operating directly on local or production environments create safety and reproducibility
+    risks, but the candidate does not state a concrete user pain or prior workflow.
+  current_alternative: 可能使用通用代理框架、容器或脚本自行拼装沙箱执行环境；候选未给出可核验的替代流程。
+  current_alternative_en: Users may assemble sandboxed execution from general agent frameworks, containers,
+    or scripts; the candidate gives no verifiable alternative workflow.
+  usage_reason: 推断：需要隔离执行工具调用的开发者可能因沙箱能力选择它，但候选未说明相较旧做法减少了哪一步负担或改善了哪项可核对结果。
+  usage_reason_en: 'Inference: developers needing isolated tool execution may choose it for sandboxing,
+    but the candidate does not show which step it removes or which verifiable result it improves versus
+    current practice.'

@@ -182,3 +182,53 @@
     running and API exposure into one command, and this release adds quantized trunk import and a headless
     sign-in fix, cutting deployment and troubleshooting steps, so teams needing private deployment choose
     it when wiring models into internal applications.'
+- id: req-initial-ollama-ollama-v04025-2026-12-22
+  project_slug: ollama-ollama-v04025
+  level: initial
+  reviewed_at: '2026-12-22T03:20:37Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决私有环境部署开源模型的需求：数据不出本地，同时要能快速拉取模型并提供推理接口；无头服务器授权与量化导入是明确的旧流程痛点。
+    evidence_ids:
+    - ev-932c4436ba470ec1
+    - ev-9673ace84f030078
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有官方说明与版本发布，缺少可归因到该产品的使用规模、留存或客户采用数据，无法判断共识强度。
+    evidence_ids:
+    - ev-127fe6ecb0bcdcf6
+    - ev-9673ace84f030078
+  - gate: model
+    status: insufficient
+    reason: 产品免费开源，云端模型调用可能带来收入，但公开材料未披露定价或付费路径，买方与收费方式尚不明确。
+    evidence_ids:
+    - ev-d75cdf0cea18250b
+    - ev-932c4436ba470ec1
+  - gate: truth
+    status: supported
+    reason: 本地运行与私有部署是确定性交付，模型拉取后即可使用；安全边界在于数据留在本地，但云端模型模式需用户自行判断数据外发。
+    evidence_ids:
+    - ev-932c4436ba470ec1
+    - ev-d75cdf0cea18250b
+  next_validation: 收集 Ollama 官方定价页或云端模型计费说明，确认是否存在可核验的付费路径。
+  market: ''
+  job: 开发者在本地或私有环境部署开源模型，为内部应用提供推理接口；运维人员在无头 Linux 服务器上配置模型服务并完成登录授权。
+  job_en: Developers deploy open models locally or in private environments to serve inference APIs for
+    internal applications; operations staff configure model services and complete sign-in authorization
+    on headless Linux servers.
+  pain: 私有环境不能把数据发到外部 API，但自行编译推理引擎、处理模型格式与量化、在无头服务器上完成授权都很繁琐，容易卡在环境配置而非业务开发。
+  pain_en: Private environments cannot send data to external APIs, yet compiling inference engines, handling
+    model formats and quantization, and completing authorization on headless servers are tedious, so teams
+    get stuck on environment setup rather than application development.
+  current_alternative: 直接使用云端模型 API，或自行编译 llama.cpp 等推理引擎并手工管理模型文件与启动脚本。
+  current_alternative_en: Using cloud model APIs directly, or compiling inference engines such as llama.cpp
+    and manually managing model files and launch scripts.
+  usage_reason: 推断：相较自行编译推理引擎，Ollama 用一条拉取命令完成模型下载与运行，本次又让无头 Linux 登录不再依赖浏览器、并支持新模型的量化导入，减少了环境配置与授权环节的手工步骤，因此需要私有部署的开发者与运维人员会在搭建内部推理服务时选择它。
+  usage_reason_en: 'Inference: compared with compiling an inference engine, Ollama downloads and runs
+    a model with one pull command; this release also removes the browser dependency for headless Linux
+    sign-in and supports quantized import of a new model, cutting manual setup and authorization steps,
+    so developers and operations staff needing private deployment choose it when standing up internal
+    inference services.'

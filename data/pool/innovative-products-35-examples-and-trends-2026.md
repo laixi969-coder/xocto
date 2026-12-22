@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kYTk4blpGTUZm
 summary: 'Innovative Products: 35 Examples and Trends (2026) Shopify'
 first_seen: '2026-09-07T07:00:00Z'
 last_seen: '2026-09-10T05:14:03Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -21,7 +21,7 @@ canonical_url: https://qbitai.com/2026/09/485108.html
 summary: “在两个模型之间找到数学上的共同基础其实非常困难”
 first_seen: '2026-09-07T08:36:30Z'
 last_seen: '2026-09-07T15:53:16Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

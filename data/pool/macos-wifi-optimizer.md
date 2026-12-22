@@ -21,7 +21,7 @@ canonical_url: https://github.com/samarkandiy/MacOS-WiFi-optimizer
 summary: macOS WiFi connectivity sucks, I build an app to fix that
 first_seen: '2026-12-22T03:20:31Z'
 last_seen: '2026-12-22T03:20:31Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

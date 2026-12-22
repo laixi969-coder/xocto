@@ -22,7 +22,7 @@ summary: 'Top Tech News Today: AMEC Chips, Claret Capital Funding, Graduate Hiri
   Analytics Insight'
 first_seen: '2026-09-07T07:12:34Z'
 last_seen: '2026-09-07T15:53:24Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

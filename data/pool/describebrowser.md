@@ -21,7 +21,7 @@ canonical_url: https://describebrowser.com
 summary: A Herdr-inspired browser where everything is a customisable mod
 first_seen: '2026-12-22T03:20:31Z'
 last_seen: '2026-12-22T03:20:31Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

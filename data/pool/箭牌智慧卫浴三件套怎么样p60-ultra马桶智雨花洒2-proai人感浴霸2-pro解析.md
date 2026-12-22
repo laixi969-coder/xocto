@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiT0FVX3lxTE44S2VTQm8taDcx
 summary: 箭牌智慧卫浴三件套怎么样？P60 Ultra马桶、智雨花洒2 Pro、AI人感浴霸2 Pro解析 凤凰网
 first_seen: '2026-12-22T03:21:08Z'
 last_seen: '2026-12-22T03:21:08Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

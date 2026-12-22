@@ -1,0 +1,42 @@
+- id: req-initial-cisco-acquires-6-month-old-ai-security-startup-crimson-ray-f-2026-12-22
+  project_slug: cisco-acquires-6-month-old-ai-security-startup-crimson-ray-f
+  level: initial
+  reviewed_at: '2026-12-22T03:21:08Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 材料只给出公司类别与收购事实，未说明它解决的具体安全任务与痛点，价值关暂无法判断。
+    evidence_ids:
+    - ev-612f724f9a8f601f
+  - gate: consensus
+    status: insufficient
+    reason: 被思科收购说明有买方关注，但没有客户采用或用户评价，不能证明安全团队已形成使用共识。
+    evidence_ids:
+    - ev-612f724f9a8f601f
+  - gate: model
+    status: insufficient
+    reason: 未披露定价或收费方式；收购方是思科，但产品自身的付费路径未知。
+    evidence_ids:
+    - ev-612f724f9a8f601f
+  - gate: truth
+    status: insufficient
+    reason: 未说明检测结果的准确性、误报处理与人工复核边界，交付确定性无法评估。
+    evidence_ids:
+    - ev-612f724f9a8f601f
+  next_validation: 思科或 Splunk 官方公告中关于 Crimson Ray 产品功能、集成方式与客户使用的说明。
+  market: ''
+  job: 安全运营团队需要在大量告警与日志中识别真实威胁并决定处置顺序，但 Crimson Ray 具体承担哪一步尚不清楚。
+  job_en: Security operations teams need to identify real threats and decide response order from large
+    volumes of alerts and logs, but which step Crimson Ray handles is unclear.
+  pain: 现有材料只说明它是 AI 安全公司，未说明它针对的具体痛点，无法判断其解决的是告警噪声、日志分析还是其他环节。
+  pain_en: The available material only says it is an AI security company and does not specify the pain
+    point it targets, so it is unclear whether it addresses alert noise, log analysis or another step.
+  current_alternative: 安全团队通常使用 SIEM、EDR 等安全平台及人工分析处理告警，但 Crimson Ray 替代其中哪一步未被披露。
+  current_alternative_en: Security teams typically use SIEM, EDR and other security platforms plus manual
+    analysis to handle alerts, but which step Crimson Ray replaces is not disclosed.
+  usage_reason: 推断：若 Crimson Ray 能减少告警分诊中的人工筛选，安全运营团队可能选择它；但现有材料未提供功能细节，无法确认具体动作与结果。
+  usage_reason_en: 'Inference: if Crimson Ray reduces manual screening in alert triage, security operations
+    teams might choose it; however, the available material gives no functional detail, so the specific
+    action and result cannot be confirmed.'

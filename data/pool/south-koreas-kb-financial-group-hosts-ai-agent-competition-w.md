@@ -23,7 +23,7 @@ summary: South Korea's KB Financial Group Hosts AI Agent Competition; Woori Bank
   Contest to Secure Talent finance.biggo.com
 first_seen: '2026-09-07T07:55:00Z'
 last_seen: '2026-09-07T15:53:24Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

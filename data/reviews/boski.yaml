@@ -1,0 +1,42 @@
+- id: req-initial-boski-2026-12-22
+  project_slug: boski
+  level: initial
+  reviewed_at: '2026-12-22T03:20:31Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决消费者购物、查物流和退货分散在多个页面与客服流程中的问题，旧替代行为明确，结构上成立。
+    evidence_ids:
+    - ev-a577db11d2aeaa5b
+  - gate: consensus
+    status: insufficient
+    reason: 只有产品页一句说明，没有用户评价、采用规模或客户案例，无法判断消费者是否已形成使用共识。
+    evidence_ids:
+    - ev-a577db11d2aeaa5b
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、商家合作方式或按成交收费的路径，买方可能是消费者或零售商，但均未核验。
+    evidence_ids:
+    - ev-a577db11d2aeaa5b
+  - gate: truth
+    status: insufficient
+    reason: 代下单涉及支付授权，退货涉及商家规则，公开材料未说明人工确认与失败处理边界。
+    evidence_ids:
+    - ev-a577db11d2aeaa5b
+  next_validation: 收集 Boski 官方页面或应用商店说明中关于接入商家、支付授权和退货处理流程的公开细节。
+  market: ''
+  job: 消费者在需要购买商品、跟踪订单或办理退货时，通过聊天向 Boski 发出请求，由它代为完成购买、跟踪和退货处理。
+  job_en: When consumers need to buy an item, track an order or handle a return, they send a chat request
+    to Boski, which acts to complete the purchase, tracking and return.
+  pain: 购物、查物流和退货分散在多个商家页面与客服流程中，用户需要反复切换应用、填写表单并等待人工回复。
+  pain_en: Buying, checking logistics and returning items are spread across merchant pages and support
+    flows, forcing users to switch apps, fill forms and wait for human replies.
+  current_alternative: 用户目前自行在电商应用下单、查看物流页面，并通过商家客服或退货表单处理售后。
+  current_alternative_en: Users currently order in e-commerce apps, check logistics pages themselves,
+    and handle after-sales through merchant support or return forms.
+  usage_reason: 推断：Boski 把下单、跟踪和退货收进一次聊天指令，减少用户在多个页面间切换和重复填写信息的步骤，因此怕麻烦、希望用对话完成购物的消费者会在售后或复购时选择它；实际接入范围与履约确定性尚未公开。
+  usage_reason_en: 'Inference: Boski folds ordering, tracking and returns into one chat instruction, cutting
+    page switching and repeated form filling, so convenience-seeking shoppers may choose it for after-sales
+    or repeat purchases; actual merchant coverage and fulfillment reliability are not public.'

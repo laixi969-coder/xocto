@@ -1,0 +1,42 @@
+- id: req-initial-whatsup-2026-12-22
+  project_slug: whatsup
+  level: initial
+  reviewed_at: '2026-12-22T03:20:31Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决本地 AI agent 占用资源导致发热、用户难以定位来源的痛点，旧流程和替代方式清晰。
+    evidence_ids:
+    - ev-f41261bd70912093
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品页一句话说明，缺少采用规模、用户反馈或客户案例。
+    evidence_ids:
+    - ev-f41261bd70912093
+  - gate: model
+    status: insufficient
+    reason: 未披露定价或付费路径；可能通过订阅或团队授权收费，但这是推断。
+    evidence_ids:
+    - ev-f41261bd70912093
+  - gate: truth
+    status: insufficient
+    reason: 能否准确归因到具体 agent、支持哪些 agent 和系统版本缺少公开说明，需核验。
+    evidence_ids:
+    - ev-f41261bd70912093
+  next_validation: 收集 WhatsUp 官方页面的功能说明、支持的 AI agent 列表和定价信息。
+  market: ''
+  job: Mac 用户在电脑发热、风扇狂转时，需要找出是哪个 AI agent 或后台进程占用资源并决定是否关闭。
+  job_en: Mac users whose computer runs hot or fans spin up need to identify which AI agent or background
+    process is consuming resources and decide whether to stop it.
+  pain: 本地 AI agent 常以多个后台进程运行，用户难以判断发热来源，只能逐个排查或直接重启，影响工作连续性。
+  pain_en: Local AI agents often run as multiple background processes, making it hard to identify the
+    heat source; users must check one by one or restart, disrupting work.
+  current_alternative: 活动监视器手动排查、逐个关闭应用，或重启电脑。
+  current_alternative_en: Manual checks in Activity Monitor, closing apps one by one, or restarting the
+    computer.
+  usage_reason: 推断：WhatsUp 直接定位到具体 AI agent 的资源占用，减少在活动监视器中逐个比对进程的步骤，因此对同时运行多个本地 agent 的 Mac 用户有吸引力。
+  usage_reason_en: 'Inference: WhatsUp points directly to the resource usage of a specific AI agent, reducing
+    the step of comparing processes one by one in Activity Monitor, which appeals to Mac users running
+    multiple local agents.'

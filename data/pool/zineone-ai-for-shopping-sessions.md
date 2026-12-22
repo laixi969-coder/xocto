@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiQEFVX3lxTE85dnduNWxMRG5r
 summary: ZineOne - AI for Shopping Sessions yespress.io
 first_seen: '2026-12-22T03:21:08Z'
 last_seen: '2026-12-22T03:21:08Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

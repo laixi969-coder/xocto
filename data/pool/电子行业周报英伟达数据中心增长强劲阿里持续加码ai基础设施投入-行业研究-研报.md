@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiYkFVX3lxTE5pY2dMSFZrektx
 summary: 电子行业周报：英伟达数据中心增长强劲，阿里持续加码AI基础设施投入_行业研究_研报 证券之星
 first_seen: '2026-12-22T03:21:08Z'
 last_seen: '2026-12-22T03:21:08Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

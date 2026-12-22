@@ -1,0 +1,42 @@
+- id: req-initial-descript-expand-frame-erase-2026-12-22
+  project_slug: descript-expand-frame-erase
+  level: initial
+  reviewed_at: '2026-12-22T03:20:31Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决成片前构图偏差和画面杂物的问题，旧做法是重拍或转交专业后期，痛点具体且交付目标明确。
+    evidence_ids:
+    - ev-0f80fb860429ddb5
+  - gate: consensus
+    status: insufficient
+    reason: 仅有功能发布信息，没有用户反馈、客户案例或采用数据，尚不能判断场景共识。
+    evidence_ids:
+    - ev-0f80fb860429ddb5
+  - gate: model
+    status: insufficient
+    reason: 未披露该功能的定价、计费方式或付费路径，买方与收入模式尚不明确。
+    evidence_ids:
+    - ev-0f80fb860429ddb5
+  - gate: truth
+    status: insufficient
+    reason: 未提供擦除与扩展画面的实测结果、失败边界或人工复核要求，交付确定性待核验。
+    evidence_ids:
+    - ev-0f80fb860429ddb5
+  next_validation: 收集 Descript 官方定价页或该功能的公开演示与用户评价，核验计费方式、输出质量及人工复核边界。
+  market: ''
+  job: 视频剪辑师或内容团队在成片交付前发现构图偏差或画面杂物时，处理已有视频素材，完成重新构图和物体移除，得到可发布的成片。
+  job_en: Video editors or content teams handling existing footage before delivery reframe it and remove
+    unwanted objects to produce a publishable final cut.
+  pain: 构图偏差或画面杂物通常意味着重拍、重新布景或转交专业后期，增加时间与成本，并可能错过发布窗口。
+  pain_en: Framing errors or unwanted objects usually mean a reshoot, resetting the scene, or handing
+    off to specialist post-production, adding time and cost and risking a missed publishing window.
+  current_alternative: 重拍素材、请后期人员用专业软件逐帧修补，或直接放弃该镜头。
+  current_alternative_en: Reshooting footage, hiring post-production staff to patch frames in professional
+    software, or abandoning the shot.
+  usage_reason: 推断：Descript 把重新构图和物体擦除放进剪辑流程，用户无需导出到另一套特效软件或安排重拍，就能在发布前直接修正画面，因此赶交付的内容团队会在发现瑕疵时选择它。
+  usage_reason_en: 'Inference: Descript places reframing and object erasure inside the editing workflow,
+    so users can fix footage before publishing without exporting to separate VFX software or scheduling
+    a reshoot; content teams under delivery pressure would choose it when flaws appear.'

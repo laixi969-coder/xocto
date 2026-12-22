@@ -21,7 +21,7 @@ canonical_url: https://befaithfultoday.com/bible-study-planner
 summary: A Daily Bible Study Planner for the Faithful
 first_seen: '2026-12-22T03:20:31Z'
 last_seen: '2026-12-22T03:20:31Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

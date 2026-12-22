@@ -22,7 +22,7 @@ summary: AI Manus is a general-purpose AI Agent system that supports running var
   in a sandbox environment
 first_seen: '2026-12-22T03:20:37Z'
 last_seen: '2026-12-22T03:20:37Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

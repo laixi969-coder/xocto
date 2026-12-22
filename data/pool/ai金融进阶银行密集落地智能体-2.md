@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMieEFVX3lxTE4tM2RfV2ZkMlUx
 summary: AI金融进阶：银行密集落地智能体 新浪财经
 first_seen: '2026-09-07T08:06:00Z'
 last_seen: '2026-09-07T15:53:24Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

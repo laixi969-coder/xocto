@@ -24,7 +24,7 @@ summary: "最近做了一个面向开发者的 Sora 2 API ，适合把文本转�
   \n\r\n这是独立的第三方平台，与 OpenAI 或其他模型提供商没有隶属关系。欢迎做 AI 视频、内容生产或 API 集成的朋友交流。"
 first_seen: '2026-09-07T08:32:02Z'
 last_seen: '2026-09-07T15:52:43Z'
-status: pending_filter
+status: rejected
 sources:
 - v2ex
 sightings:

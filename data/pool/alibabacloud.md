@@ -30,7 +30,7 @@ summary: "最近调整了自己做的 reAPI 上 Wan 3.0 的价格，按视频秒
   \ 3.0 Video Prime ( https://reapi.ai/models/wan-3-0-video-prime)\r\n\r\n  Prime 的参数和标准版有些差异，接入时看各自文档。"
 first_seen: '2026-09-07T06:36:22Z'
 last_seen: '2026-09-07T15:52:43Z'
-status: pending_filter
+status: rejected
 sources:
 - v2ex
 sightings:

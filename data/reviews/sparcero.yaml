@@ -1,0 +1,42 @@
+- id: req-initial-sparcero-2026-12-22
+  project_slug: sparcero
+  level: initial
+  reviewed_at: '2026-12-22T03:20:31Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决欧洲股票行情获取成本高、接入繁琐的问题，回测与信号计算是刚性任务，旧做法是付费订阅或爬取。
+    evidence_ids:
+    - ev-f3f1b5a68977a352
+  - gate: consensus
+    status: insufficient
+    reason: 仅有社区讨论中的少量关注，没有可归因到该 API 的调用量、客户或持续使用证据。
+    evidence_ids:
+    - ev-f3f1b5a68977a352
+  - gate: model
+    status: insufficient
+    reason: 材料未说明免费数据如何覆盖成本，也未披露付费档位或企业客户，买方与收费路径尚不清晰。
+    evidence_ids:
+    - ev-f3f1b5a68977a352
+  - gate: truth
+    status: insufficient
+    reason: 未核验数据是否合规、覆盖哪些交易所与字段、更新频率及延迟，交付确定性未知。
+    evidence_ids:
+    - ev-f3f1b5a68977a352
+  next_validation: 收集 sparcero 官方 API 文档页，核验覆盖的交易所、数据字段、更新频率、延迟与免费额度限制。
+  market: ''
+  job: 量化研究员或金融数据工程师在构建欧洲股票分析模型时，需要获取欧盟与英国交易所的股价数据，以完成回测与信号计算。
+  job_en: Quantitative researchers or financial data engineers building European equity models need EU
+    and UK exchange price data to run backtests and compute signals.
+  pain: 欧洲交易所行情数据通常需要付费订阅或与多家数据商分别签约，独立开发者和小团队获取成本高、接入繁琐。
+  pain_en: European exchange market data usually requires paid subscriptions or separate contracts with
+    multiple vendors, making access costly and cumbersome for independent developers and small teams.
+  current_alternative: 向交易所或数据商购买行情订阅，或使用付费金融数据 API，部分人用爬取或延迟数据替代。
+  current_alternative_en: Buying market-data subscriptions from exchanges or vendors, using paid financial
+    data APIs, or scraping and relying on delayed data.
+  usage_reason: 推断：若该 API 确实免费提供合规的欧盟与英国行情，开发者可直接调用接口取数，省去与多家数据商签约和自建采集的步骤，因此欧洲中小量化团队和独立投研者会在需要低成本行情时选择它。
+  usage_reason_en: 'Inference: if the API truly provides compliant EU and UK prices for free, developers
+    can call it directly instead of signing with multiple vendors or building scrapers, so small European
+    quant teams and independent researchers would choose it when they need low-cost market data.'

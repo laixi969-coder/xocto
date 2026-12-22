@@ -1,11 +1,13 @@
 ---
 slug: github-43
-name: Github
+name: libjpeg-turbo
 builder: iintothewind
 category: ''
-summary_zh: ''
+summary_zh: libjpeg-turbo 是广泛使用的 JPEG 编解码开源库。本次事件不是新产品发布，而是维护者公开说明 AI 缺陷报告泛滥、下游付费流向 fork 而非上游，导致维护难以为继。
 inspiration: ''
-summary_en: ''
+summary_en: libjpeg-turbo is a widely used open-source JPEG codec library. This event is not a new product
+  launch but a maintainer's public account that AI-generated bug reports are overwhelming triage and downstream
+  funding is flowing to forks rather than upstream maintenance.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -44,7 +46,7 @@ summary: "最近在 hackernews 看到这篇文章:\r\n\r\n原文 discussion:\r\n
   \ [1]"
 first_seen: '2026-12-22T03:20:29Z'
 last_seen: '2026-12-22T03:20:29Z'
-status: pending_filter
+status: market_context
 sources:
 - v2ex
 sightings:
@@ -56,7 +58,7 @@ sightings:
   kind: product
 ---
 
-# Github
+# libjpeg-turbo
 
 最近在 hackernews 看到这篇文章:
 

@@ -27,7 +27,7 @@ summary: Most of the time, when people talk about AI, the only thing they see is
   A friend - a programmer - had used … Read the full story at The Verge.
 first_seen: '2026-12-22T03:21:00Z'
 last_seen: '2026-12-22T03:21:00Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

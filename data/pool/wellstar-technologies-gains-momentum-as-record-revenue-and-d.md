@@ -22,7 +22,7 @@ summary: WELLSTAR Technologies Gains Momentum as Record Revenue and Digital Heal
   Optimism kalkine.ca
 first_seen: '2026-12-22T03:21:08Z'
 last_seen: '2026-12-22T03:21:08Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -1,0 +1,43 @@
+- id: req-initial-luyi-2026-12-22
+  project_slug: luyi
+  level: initial
+  reviewed_at: '2026-12-22T03:20:29Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决接入多家模型 API 时反复核对地址、认证头和协议的重复劳动，痛点具体且反复发生，请求仍直连上游。
+    evidence_ids:
+    - ev-778563b2c30f61f0
+  - gate: consensus
+    status: insufficient
+    reason: 发布帖评论数为 0，尚无用户反馈或采用数据，场景是否被广泛需要未获外部印证。
+    evidence_ids:
+    - ev-778563b2c30f61f0
+  - gate: model
+    status: insufficient
+    reason: 开源 MIT 库，未披露任何付费路径或商业主体，收入来源不明。
+    evidence_ids:
+    - ev-778563b2c30f61f0
+  - gate: truth
+    status: insufficient
+    reason: 作者自述 331 个端点中部分未真机测试，目录准确性依赖社区纠错，交付确定性尚未核验。
+    evidence_ids:
+    - ev-778563b2c30f61f0
+  next_validation: 查看 routerplus 仓库的 issue 与 PR，确认是否有外部开发者报告端点错误或提交修正，以判断目录维护是否形成社区协作。
+  market: ''
+  job: 开发者在接入多家模型 API 时，需要反复核对各家的请求地址、认证头和协议格式，以完成调用代码的编写与维护。
+  job_en: Developers integrating multiple model APIs must repeatedly check each provider's request URL,
+    auth headers, and protocol format to write and maintain calling code.
+  pain: 每家供应商的 base URL 拼接方式、认证头名称、模型列表位置和计费端点各不相同，隔一段时间再回来又要重查一遍，属于碎但反复发生的负担。
+  pain_en: Each provider differs in base URL assembly, auth header names, model list location, and billing
+    endpoints, and the details must be rechecked after a gap, a fragmented but recurring burden.
+  current_alternative: 逐个翻供应商文档手写 URL 和请求头，或使用 LiteLLM、OpenRouter 这类代理网关。
+  current_alternative_en: Reading each provider's docs and hand-writing URLs and headers, or using proxy
+    gateways such as LiteLLM or OpenRouter.
+  usage_reason: 推断：相比翻文档手写，它把地址、认证头和协议类型集中成带核对状态的目录，一次调用即可取回，省去逐家查文档和记忆细节的步骤；不想引入代理网关的开发者会选它。
+  usage_reason_en: 'Inference: compared with reading docs and hand-writing, it centralizes URLs, auth
+    headers, and protocol types into a catalog with verification status, returned in one call, removing
+    per-provider doc lookups and memorization; developers who do not want a proxy gateway would choose
+    it.'

@@ -1,0 +1,42 @@
+- id: req-initial-ai圈爆火的coding-videolibtv100积分一条无限玩-2026-12-22
+  project_slug: ai圈爆火的coding-videolibtv100积分一条无限玩
+  level: initial
+  reviewed_at: '2026-12-22T03:21:00Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决商业广告和CG画面制作门槛高、依赖专业团队的问题，旧替代是外包制作或通用工具拼接，结构上成立。
+    evidence_ids:
+    - ev-b3f19cbb2d6bec10
+  - gate: consensus
+    status: insufficient
+    reason: 仅有报道称其爆火，未见创作者使用反馈或成片案例，采用强度不明。
+    evidence_ids:
+    - ev-b3f19cbb2d6bec10
+  - gate: model
+    status: supported
+    reason: 按100积分一条计费，卖成片而非席位，付费路径初步可见，但积分对应价格未披露。
+    evidence_ids:
+    - ev-b3f19cbb2d6bec10
+  - gate: truth
+    status: insufficient
+    reason: 成片质量、生成确定性与人工确认环节未说明，无法核对交付结果。
+    evidence_ids:
+    - ev-b3f19cbb2d6bec10
+  next_validation: 收集LibTV官方定价页或公开成片案例，核对100积分对应的实际价格与成片质量。
+  market: ''
+  job: 广告或短视频创作者在制作商业广告和CG感画面时，用代码生成视频素材并完成成片。
+  job_en: Ad or short-video creators use code to generate video footage and finish commercial ads and
+    CG-style visuals.
+  pain: 商业广告和CG感画面通常需要专业三维或后期团队，周期长、成本高，非专业创作者难以独立完成。
+  pain_en: Commercial ads and CG-style visuals usually require professional 3D or post-production teams,
+    taking long and costing much, so non-professional creators struggle to finish them alone.
+  current_alternative: 创作者通常外包给制作公司，或用通用视频生成工具逐段拼接。
+  current_alternative_en: Creators typically outsource to production companies or stitch clips together
+    with general video generation tools.
+  usage_reason: 推断：LibTV让不懂编程的人用代码直接生成商业级画面，省去外包沟通与逐段拼接的步骤，按条计费也让单条广告的成本可核对，因此中小广告主和独立创作者会尝试。
+  usage_reason_en: 'Inference: LibTV lets non-coders generate commercial-grade visuals with code, removing
+    outsourcing coordination and clip-by-clip stitching, while per-video billing makes single-ad cost
+    checkable, so small advertisers and independent creators would try it.'

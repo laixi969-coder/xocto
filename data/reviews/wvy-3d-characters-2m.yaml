@@ -1,0 +1,43 @@
+- id: req-initial-wvy-3d-characters-2m-2026-12-22
+  project_slug: wvy-3d-characters-2m
+  level: initial
+  reviewed_at: '2026-12-22T03:20:59Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决原型阶段缺角色素材、要等建模绑定排期的痛点，输入描述直接得到带动画 3D 文件，旧流程与交付可还原。
+    evidence_ids:
+    - ev-d635499a1eae4b4b
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 3 个点赞，没有用户评价、客户案例或使用数据，无法判断是否形成采用共识。
+    evidence_ids:
+    - ev-d635499a1eae4b4b
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、授权条款与付费路径，买方可能是游戏或动画团队，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-d635499a1eae4b4b
+  - gate: truth
+    status: insufficient
+    reason: 生成质量、可编辑性、动画是否可用均未核验，交付确定性尚不清楚。
+    evidence_ids:
+    - ev-d635499a1eae4b4b
+  next_validation: 收集该演示页的模型卡与许可说明，并复现一次生成，核对输出 3D HTML 文件的动画完整性与可编辑性。
+  market: ''
+  job: 游戏或动画团队在原型阶段需要临时角色素材时，输入角色描述，拿到可预览的带动画 3D HTML 文件，用来验证角色外观与动作是否可用。
+  job_en: Game or animation teams needing placeholder character assets during prototyping enter a character
+    description and receive a previewable animated 3D HTML file to check whether the look and motion work.
+  pain: 原型阶段角色素材往往要等建模、绑定、动画排期，小团队和独立开发者没有相应人手，只能先用静态占位图或现成素材库凑合。
+  pain_en: Prototype-stage character assets usually wait on modeling, rigging and animation schedules;
+    small teams and solo developers lack that staff and fall back on static placeholders or stock asset
+    libraries.
+  current_alternative: 手工建模与绑定、购买素材库角色，或用静态占位图代替，再自行导出和调整。
+  current_alternative_en: Hand modeling and rigging, buying stock character libraries, or using static
+    placeholders and then exporting and adjusting manually.
+  usage_reason: 推断：相较手工建模绑定或翻素材库，用户只需输入描述就能直接拿到带动画的 3D 文件，省去建模、绑定与导出这几步，因此缺人手的原型团队会在赶进度时选择它。
+  usage_reason_en: 'Inference: compared with hand modeling and rigging or browsing asset libraries, users
+    enter a description and directly receive an animated 3D file, skipping modeling, rigging and export,
+    so understaffed prototype teams would pick it when time is tight.'

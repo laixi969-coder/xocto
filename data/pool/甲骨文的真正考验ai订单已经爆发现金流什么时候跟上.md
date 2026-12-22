@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMijAFBVV95cUxOV3dQejlEazRx
 summary: 甲骨文的真正考验：AI订单已经爆发，现金流什么时候跟上？ Sohu
 first_seen: '2026-09-07T08:48:35Z'
 last_seen: '2026-09-07T15:53:24Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

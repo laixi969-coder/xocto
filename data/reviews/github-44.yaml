@@ -1,0 +1,45 @@
+- id: req-initial-github-44-2026-12-22
+  project_slug: github-44
+  level: initial
+  reviewed_at: '2026-12-22T03:20:29Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决编码 Agent 经中转站运行时凭据随上下文外泄、以及共享测试环境需分发明文密码的痛点，旧做法是正则脱敏与手动发密码，结构上成立。
+    evidence_ids:
+    - ev-fe95470cebc49387
+  - gate: consensus
+    status: insufficient
+    reason: 仅有作者在社区发帖与 4 条评论，未见独立用户反馈或团队采用案例，场景强度可判断但共识证据薄弱。
+    evidence_ids:
+    - ev-fe95470cebc49387
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径；推断可能来自企业版审计、Vault 集成或托管服务，属判断而非已验证事实。
+    evidence_ids:
+    - ev-fe95470cebc49387
+  - gate: truth
+    status: insufficient
+    reason: 承诺凭据不进请求体与磁盘、撤权 1 秒内生效，但缺少可复现实测、部署文档或安全审计材料支撑。
+    evidence_ids:
+    - ev-fe95470cebc49387
+  next_validation: 收集 Veilway 仓库的 issue、讨论区或发布说明，确认是否有独立用户报告部署结果与凭据隔离的可复现实测。
+  market: ''
+  job: 开发团队在通过第三方中转站运行编码 Agent 时，需要让 Agent 正常连接数据库和服务器，同时避免 .env、环境变量和报错日志里的密码与私钥进入请求体；以及向同事共享测试环境访问权限。
+  job_en: Development teams running coding agents through third-party relays need agents to connect to
+    databases and servers normally while keeping passwords and keys in .env files, environment variables
+    and error logs out of request bodies, and need to share test-environment access with colleagues.
+  pain: Agent 顺手读取配置文件或日志就会把数据库密码和 SSH 私钥带进请求体，凭据留在中转站日志中；靠正则脱敏并不可靠，共享测试环境时还要分发明文密码，离职后难以立即收回。
+  pain_en: An agent casually reading config files or logs pushes database passwords and SSH keys into
+    request bodies, leaving credentials in relay logs; regex redaction is unreliable, and sharing test
+    environments requires distributing plaintext passwords that are hard to revoke after offboarding.
+  current_alternative: 目前多靠正则脱敏、人工检查请求内容，或把凭据写进本机配置文件并手动发给同事，撤权靠改密码。
+  current_alternative_en: Teams currently rely on regex redaction, manual inspection of request content,
+    or writing credentials into local config files and sending them to colleagues by hand, revoking access
+    by changing passwords.
+  usage_reason: 推断：相较正则脱敏，Veilway 让凭据不落在开发机磁盘和 Agent 上下文中，Agent 仍用原生客户端连接，减少人工清理请求体与轮换密码的步骤；需要共享测试库且担心中转站留存日志的团队会因此选择它。
+  usage_reason_en: 'Inference: compared with regex redaction, Veilway keeps credentials off developer
+    disks and out of agent context while agents still use native clients, removing manual request scrubbing
+    and password rotation; teams sharing test databases that worry about relay logs would choose it.'

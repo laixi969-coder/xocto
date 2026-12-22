@@ -31,7 +31,7 @@ summary: 'Hi all, It’s the shortest day of the year in London, so we’ll keep
   Last year’s winner of Beijing’s robot half-marathon took 2 hours, 40 minutes and 42'
 first_seen: '2026-12-22T03:21:00Z'
 last_seen: '2026-12-22T03:21:00Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

@@ -1,0 +1,42 @@
+- id: req-initial-oria-2026-12-22
+  project_slug: oria
+  level: initial
+  reviewed_at: '2026-12-22T03:20:37Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多代理并行改动互相干扰、交付前审阅分散的问题，旧做法是手动建分支和逐项检查，痛点具体。
+    evidence_ids:
+    - ev-b2462f054fbab644
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库关注度，缺少用户反馈或采用案例，无法判断开发者是否已把它用于日常审阅。
+    evidence_ids:
+    - ev-b2462f054fbab644
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露付费路径，买方可能是个人开发者或团队，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-b2462f054fbab644
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明差异审阅和文件核验由代理自动完成还是人工确认，交付确定性仍待核验。
+    evidence_ids:
+    - ev-b2462f054fbab644
+  next_validation: 收集 Oria 仓库的 issue、讨论或发布说明，确认差异审阅与文件核验是自动执行还是人工确认，以及是否有用户报告实际使用。
+  market: ''
+  job: 开发者在同时推进多个代码改动时，需要让编码代理在隔离分支中执行任务，并在合并前审阅差异和核验文件。
+  job_en: Developers running several code changes at once need coding agents to work in isolated branches
+    and then review diffs and verify files before merging.
+  pain: 多个代理任务共享同一工作区会互相覆盖改动，交付前还要人工逐项检查差异和文件，容易漏看或返工。
+  pain_en: Multiple agent tasks sharing one workspace overwrite each other's changes, and pre-delivery
+    checks of diffs and files are manual, making missed issues and rework likely.
+  current_alternative: 开发者通常在单个仓库中依次运行代理，或手动创建分支和 worktree，再用 Git 差异视图和文件检查完成审阅。
+  current_alternative_en: Developers typically run agents sequentially in one repository, or manually
+    create branches and worktrees, then review with Git diff views and file checks.
+  usage_reason: 推断：Oria 把并行 worktree、差异审阅和文件核验放进同一个桌面工作台，减少手动建分支和切换窗口的步骤，并让交付前检查有固定位置；需要同时跑多个编码任务的开发者会因此选择它。
+  usage_reason_en: 'Inference: Oria puts parallel worktrees, diff review and file verification in one
+    desktop workbench, cutting manual branch setup and window switching and giving pre-delivery checks
+    a fixed place; developers running several coding tasks at once would choose it for that.'

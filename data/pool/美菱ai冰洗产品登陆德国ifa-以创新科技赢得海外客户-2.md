@@ -1,6 +1,6 @@
 ---
 slug: 美菱ai冰洗产品登陆德国ifa-以创新科技赢得海外客户-2
-name: 美菱AI冰洗产品登陆德国IFA 以创新科技赢得海外客户
+name: 美菱
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiT0FVX3lxTE5xUFQxZFEydnlB
 summary: 美菱AI冰洗产品登陆德国IFA 以创新科技赢得海外客户 凤凰网
 first_seen: '2026-09-07T05:26:48Z'
 last_seen: '2026-09-07T15:53:24Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# 美菱AI冰洗产品登陆德国IFA 以创新科技赢得海外客户
+# 美菱
 
 美菱AI冰洗产品登陆德国IFA 以创新科技赢得海外客户 凤凰网
 

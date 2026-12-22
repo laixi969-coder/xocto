@@ -1,0 +1,41 @@
+- id: req-initial-earendil-releases-pi-roam-an-open-source-agentic-operating-s-2026-12-22
+  project_slug: earendil-releases-pi-roam-an-open-source-agentic-operating-s
+  level: initial
+  reviewed_at: '2026-12-22T03:21:00Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 只有发布与融资标题，未说明解决什么任务与痛点，无法判断价值。
+    evidence_ids:
+    - ev-d3832d25fa18ce00
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：价值关证据不足，且无采用或社区使用信号。
+    evidence_ids:
+    - ev-d3832d25fa18ce00
+  - gate: model
+    status: insufficient
+    reason: 未进入：价值关证据不足，开源项目的收费路径未披露。
+    evidence_ids:
+    - ev-d3832d25fa18ce00
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值关证据不足，交付确定性与安全边界无从判断。
+    evidence_ids:
+    - ev-d3832d25fa18ce00
+  next_validation: 收集 Pi Roam 的开源仓库与文档，确认其具体任务、运行方式与交付结果。
+  market: ''
+  job: 候选材料未说明哪类开发者在什么情况下用 Pi Roam 处理什么材料、完成什么任务。
+  job_en: The candidate material does not state which developers use Pi Roam, in what situation, on what
+    materials, or for what task.
+  pain: 未说明现有智能体运行方式在部署、隔离或可靠性上的具体痛点。
+  pain_en: No specific pain point in deployment, isolation, or reliability of current agent runtimes is
+    stated.
+  current_alternative: 未说明开发者目前用脚本、容器还是其他智能体框架替代。
+  current_alternative_en: It is not stated whether developers currently use scripts, containers, or other
+    agent frameworks.
+  usage_reason: 缺少具体工作流与交付描述，无法判断开发者为何选择 Pi Roam 而非现有框架。
+  usage_reason_en: Without a concrete workflow or deliverable, it is impossible to judge why developers
+    would choose Pi Roam over existing frameworks.

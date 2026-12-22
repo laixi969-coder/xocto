@@ -3,31 +3,31 @@ slug: ollama-ollama-v04025
 name: Ollama
 builder: ollama
 category: 基础层
-summary_zh: 开发者在本地或私有服务器上部署开源模型时，用 Ollama 拉取并运行模型、通过 API 供内部应用调用；本次版本让 mlxrunner 在单次验证后预起草下一块、支持 NemoChonk
-  量化主干导入，并修复无头 Linux 登录时误开浏览器的问题。
-inspiration: 趋势：本地与私有化模型运行层正把推理加速、新模型导入和服务器部署细节做成默认能力，模型能力被抹平后，价值转向部署与运维体验。切入：面向有数据合规要求的行业（医疗、法律、金融）做私有模型部署与运维服务，按部署或托管收费，而非再做一个通用运行器。
-summary_en: Developers deploying open models locally or on private servers use Ollama to pull and run
-  models and expose an API for internal applications; this release lets mlxrunner draft the next block
-  behind a single verification, adds quantized trunk import for NemoChonk, and fixes browser launch during
-  headless Linux sign-in.
-inspiration_en: 'Trend: the local and private model runtime layer is turning inference acceleration, new-model
-  import and server deployment details into defaults; as model capability commoditizes, value shifts to
-  deployment and operations experience. Entry: offer private model deployment and operations for compliance-heavy
-  sectors such as healthcare, legal and finance, priced per deployment or managed service rather than
-  building another generic runtime.'
+summary_zh: 开发者在本地或私有环境部署开源模型时，用 Ollama 拉取模型并在终端或桌面窗口对话，也可通过 :cloud 后缀调用云端模型；运维人员在无头 Linux 服务器上配置模型服务并完成登录授权。本次版本让
+  mlxrunner 支持 Mistral 5 量化主干导入与草稿解码，并跳过无头环境打开浏览器的步骤。
+inspiration: 趋势：开源模型本地运行与私有部署的入口正在被标准化，模型导入、量化与无头服务器授权逐步变成基础设施能力。切入：面向有数据合规要求的中小团队，从“私有环境模型服务部署与运维”这一环节进入，按部署与运维服务收费，而不是再做一个聊天界面。
+summary_en: Developers deploying open models locally or in private environments use Ollama to pull models
+  and chat from a terminal or desktop window, or call cloud models via the :cloud suffix; operations staff
+  configure model services and complete sign-in on headless Linux servers. This release adds Mistral 5
+  quantized trunk import and draft decoding to mlxrunner and skips opening a browser in headless environments.
+inspiration_en: 'Trend: the entry point for running open models locally and in private deployments is
+  being standardized, with model import, quantization and headless server authorization becoming infrastructure
+  capabilities. Entry: target small and mid-sized teams with data-compliance needs, starting from private-environment
+  model service deployment and operations, charging for deployment and operations services rather than
+  building another chat interface.'
 priority_review: false
 project_type: open_source
 industries:
 - 软件与信息技术服务
 industries_en:
-- Software and IT Services
+- Software and IT services
 jobs:
 - 开发者在本地或私有环境部署开源模型，为内部应用提供推理接口
 - 运维人员在无头 Linux 服务器上配置模型服务并完成登录授权
 jobs_en:
-- Developers deploying open models locally or in private environments to serve inference APIs for internal
+- Developers deploy open models locally or in private environments to serve inference APIs for internal
   applications
-- Operations staff configuring model services and completing sign-in on headless Linux servers
+- Operations staff configure model services and complete sign-in authorization on headless Linux servers
 regions: []
 regions_en: []
 open_source: true
@@ -43,7 +43,7 @@ summary: "## What's Changed\r\n* mlxrunner: draft the next block behind a lone v
   \ https://github.com/ollama/ollama/compare/v0.40.24...v0.40.25-rc0"
 first_seen: '2026-12-20T00:58:27Z'
 last_seen: '2026-12-22T03:20:37Z'
-status: pending_filter
+status: queued
 sources:
 - github
 sightings:

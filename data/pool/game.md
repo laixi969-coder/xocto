@@ -21,7 +21,7 @@ canonical_url: https://game.commoncrawl.org
 summary: Web Crawl Platformer Game
 first_seen: '2026-11-12T02:59:38Z'
 last_seen: '2026-12-22T03:21:00Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 - marketfeeds

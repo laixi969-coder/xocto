@@ -1,11 +1,12 @@
 ---
 slug: anthropic-releases-new-sonnet-and-opus-models-with-enhanced
-name: Anthropic releases new Sonnet and Opus models with enhanced 3D skills
+name: Claude Sonnet 5.6
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: Anthropic 发布 Sonnet 5.6 与 Opus 5.6 模型，定价不变并增强 3D 能力，属于模型层变化而非独立应用。
 inspiration: ''
-summary_en: ''
+summary_en: Anthropic released the Sonnet 5.6 and Opus 5.6 models with unchanged pricing and enhanced
+  3D capabilities; this is a model-layer change, not a standalone application.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -21,7 +22,7 @@ canonical_url: https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-a
 summary: Pricing will remain the same for both models.
 first_seen: '2026-12-22T03:21:00Z'
 last_seen: '2026-12-22T03:21:00Z'
-status: pending_filter
+status: market_context
 sources:
 - marketfeeds
 sightings:
@@ -32,7 +33,7 @@ sightings:
   kind: news
 ---
 
-# Anthropic releases new Sonnet and Opus models with enhanced 3D skills
+# Claude Sonnet 5.6
 
 Pricing will remain the same for both models.
 

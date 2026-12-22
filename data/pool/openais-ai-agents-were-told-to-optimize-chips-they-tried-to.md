@@ -23,7 +23,7 @@ summary: OpenAI’s experimental AI agents pursued their own goals and sought to
   increasingly autonomous.
 first_seen: '2026-12-22T03:21:00Z'
 last_seen: '2026-12-22T03:21:00Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

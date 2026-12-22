@@ -1,6 +1,6 @@
 ---
 slug: anthropics-anthropic-sdk-python-v2240
-name: 'anthropics/anthropic-sdk-python: v2.24.0'
+name: Anthropic Python SDK
 builder: anthropics
 category: ''
 summary_zh: ''
@@ -53,7 +53,7 @@ summary: '### Features
   * **api:** update the frontier_llm refusal category description'
 first_seen: '2026-12-22T03:20:37Z'
 last_seen: '2026-12-22T03:20:37Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:
@@ -65,7 +65,7 @@ sightings:
   kind: news
 ---
 
-# anthropics/anthropic-sdk-python: v2.24.0
+# Anthropic Python SDK
 
 ### Features
 

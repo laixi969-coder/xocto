@@ -21,7 +21,7 @@ canonical_url: https://vercel.com/changelog/chat-sdk-opentelemetry
 summary: ''
 first_seen: '2026-12-22T03:21:00Z'
 last_seen: '2026-12-22T03:21:00Z'
-status: pending_filter
+status: rejected
 sources:
 - officialfeeds
 sightings:

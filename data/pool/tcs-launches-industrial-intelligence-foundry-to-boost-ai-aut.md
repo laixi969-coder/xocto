@@ -1,6 +1,6 @@
 ---
 slug: tcs-launches-industrial-intelligence-foundry-to-boost-ai-aut
-name: TCS launches Industrial Intelligence Foundry to boost AI autonomy
+name: TCS Industrial Intelligence Foundry
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMivwFBVV95cUxQclk4R0d2Sk9o
 summary: TCS launches Industrial Intelligence Foundry to boost AI autonomy scanx.trade
 first_seen: '2026-12-22T03:21:08Z'
 last_seen: '2026-12-22T03:21:08Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# TCS launches Industrial Intelligence Foundry to boost AI autonomy
+# TCS Industrial Intelligence Foundry
 
 TCS launches Industrial Intelligence Foundry to boost AI autonomy scanx.trade
 

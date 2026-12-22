@@ -23,7 +23,7 @@ summary: Google DeepMind interpretability researcher Neel Nanda resigned over co
   mechanisms risk becoming obsolete.
 first_seen: '2026-12-22T03:21:00Z'
 last_seen: '2026-12-22T03:21:00Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

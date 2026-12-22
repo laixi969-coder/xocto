@@ -22,7 +22,7 @@ summary: Here are 70 of Google's most helpful AI tips and prompts from 2026 for 
   AI Mode in Search, Google Photos, and more.
 first_seen: '2026-12-22T03:21:00Z'
 last_seen: '2026-12-22T03:21:00Z'
-status: pending_filter
+status: rejected
 sources:
 - officialfeeds
 sightings:

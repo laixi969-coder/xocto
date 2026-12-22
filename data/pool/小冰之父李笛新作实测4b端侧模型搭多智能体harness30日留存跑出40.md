@@ -21,7 +21,7 @@ canonical_url: https://qbitai.com/2026/12/518289.html
 summary: 把“人机共生社会”装进一个手机App
 first_seen: '2026-12-22T03:21:00Z'
 last_seen: '2026-12-22T03:21:00Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

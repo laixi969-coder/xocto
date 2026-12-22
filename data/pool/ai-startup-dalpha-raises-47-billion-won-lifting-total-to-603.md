@@ -1,6 +1,6 @@
 ---
 slug: ai-startup-dalpha-raises-47-billion-won-lifting-total-to-603
-name: AI Startup Dalpha Raises 47 Billion Won, Lifting Total to 60.3 Billion
+name: Dalpha
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMinwFBVV95cUxOYXd3UHBvUmRo
 summary: AI Startup Dalpha Raises 47 Billion Won, Lifting Total to 60.3 Billion Seoul Economic Daily
 first_seen: '2026-12-22T03:21:08Z'
 last_seen: '2026-12-22T03:21:08Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# AI Startup Dalpha Raises 47 Billion Won, Lifting Total to 60.3 Billion
+# Dalpha
 
 AI Startup Dalpha Raises 47 Billion Won, Lifting Total to 60.3 Billion Seoul Economic Daily
 

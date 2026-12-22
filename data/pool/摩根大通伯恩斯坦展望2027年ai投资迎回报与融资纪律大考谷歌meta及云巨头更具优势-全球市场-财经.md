@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzRE9MQ0Joakpm
 summary: 摩根大通、伯恩斯坦展望2027年：AI投资迎回报与融资纪律大考，谷歌、Meta及云巨头更具优势_全球市场_财经 证券之星
 first_seen: '2026-12-22T03:21:08Z'
 last_seen: '2026-12-22T03:21:08Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -21,7 +21,7 @@ canonical_url: https://youtube.com/watch?v=-x8V1sE9WLc
 summary: Anthropic Just Exposed the Whole AI Shitshow [video]
 first_seen: '2026-12-22T03:20:31Z'
 last_seen: '2026-12-22T03:20:31Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

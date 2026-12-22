@@ -21,7 +21,7 @@ canonical_url: https://github.com/NavyAccountant/AI-SDK-TypeScript-Toolkit
 summary: AI SDK is a provider-agnostic TypeScript toolkit for building AI-powered applications and agents.
 first_seen: '2026-12-10T10:24:57Z'
 last_seen: '2026-12-22T03:20:37Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

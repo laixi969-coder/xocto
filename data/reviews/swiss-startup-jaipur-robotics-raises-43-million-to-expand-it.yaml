@@ -1,0 +1,44 @@
+- id: req-initial-swiss-startup-jaipur-robotics-raises-43-million-to-expand-it-2026-12-22
+  project_slug: swiss-startup-jaipur-robotics-raises-43-million-to-expand-it
+  level: initial
+  reviewed_at: '2026-09-07T15:53:24Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决垃圾发电厂运行中人工监控与参数调整滞后的问题，停机与能耗后果明确；具体控制动作与交付结果未披露，属工作流推理。
+    evidence_ids:
+    - ev-0ad5671f1dcffa0d
+  - gate: consensus
+    status: insufficient
+    reason: 材料只提到扩展到更多垃圾发电厂，未给出客户名称、部署数量或运营方反馈，无法判断场景共识。
+    evidence_ids:
+    - ev-0ad5671f1dcffa0d
+  - gate: model
+    status: insufficient
+    reason: 430 万欧元融资说明有资本支持，但买方是电厂运营方还是设备商、按什么计价均未披露，付费路径不清。
+    evidence_ids:
+    - ev-0ad5671f1dcffa0d
+  - gate: truth
+    status: insufficient
+    reason: 未说明系统是只做监测建议还是直接控制设备，安全责任与人工确认边界不明，确定性交付无法核对。
+    evidence_ids:
+    - ev-0ad5671f1dcffa0d
+  next_validation: 收集 Jaipur Robotics 官网或公开客户案例，确认其 AI 操作系统在垃圾发电厂的具体控制边界、部署工厂数量与可核对的运行结果。
+  market: ''
+  job: 垃圾发电厂运营人员在焚烧与发电过程中监控设备状态、调整运行参数，以维持稳定发电并减少非计划停机。
+  job_en: Waste-to-energy plant operators monitor equipment status and adjust operating parameters during
+    incineration and power generation to keep output stable and reduce unplanned downtime.
+  pain: 这类设施依赖人工巡检与经验判断，参数调整滞后会带来停机、能耗上升与排放波动；材料未给出具体痛点数据，此为工作流推理。
+  pain_en: Such facilities rely on manual inspection and operator judgment, and delayed parameter adjustment
+    can cause downtime, higher energy use, and emission swings; the material gives no specific pain data,
+    so this is workflow inference.
+  current_alternative: 现有替代是人工巡检、分散的监控系统与设备厂商的自动化控制，材料未说明该产品具体替代其中哪一步。
+  current_alternative_en: The current alternative is manual inspection, fragmented monitoring systems,
+    and vendor automation controls; the material does not say which step the product replaces.
+  usage_reason: 推断：若系统能直接读取运行数据并给出或执行参数调整，运营人员可减少逐项巡检与事后排查的负担；但控制权限、安全边界与可核对结果未公开，选择理由尚不完整。
+  usage_reason_en: 'Inference: if the system reads operating data directly and proposes or executes parameter
+    adjustments, operators could reduce item-by-item inspection and after-the-fact troubleshooting; however,
+    control authority, safety boundaries, and verifiable results are not public, so the reason to choose
+    it is incomplete.'

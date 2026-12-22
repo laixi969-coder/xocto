@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMivgFBVV95cUxOWHZtdGhqY05u
 summary: 对话 GMGN Haze：全球 MEME 交易终端头部玩家，过去三年的思考与坚持 深潮TechFlow
 first_seen: '2026-12-22T03:21:08Z'
 last_seen: '2026-12-22T03:21:08Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

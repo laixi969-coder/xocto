@@ -32,7 +32,7 @@ summary: 'Changes since langchain-core==1.9.5
   perf(core): find `merge_lists` targets by index instead of scanning (#42504)'
 first_seen: '2026-12-22T03:20:37Z'
 last_seen: '2026-12-22T03:20:37Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

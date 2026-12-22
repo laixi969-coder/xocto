@@ -1,21 +1,33 @@
 ---
 slug: luyi
-name: Luyi
+name: routerplus
 builder: eccstartup
-category: ''
-summary_zh: ''
-inspiration: ''
-summary_en: ''
-inspiration_en: ''
+category: AI + 开发
+summary_zh: 开发者在接入新模型供应商时打开它，把供应商名和 API Key 交给 resolveConnection，取回拼好的请求地址、认证头、协议类型和示例模型；请求仍由自己的程序直连上游，也可选用统一调用层，最终拿到可直接发请求的连接配置。
+inspiration: 趋势是模型供应商数量膨胀后，接入资料的维护本身成了重复劳动，目录与核对状态可以独立于 SDK 版本更新。切入可从多供应商接入的团队工具或托管目录服务做起，按目录维护与核对收费，而非卖
+  token 差价。
+summary_en: When integrating a new model provider, a developer passes the provider name and API key to
+  resolveConnection and gets back the assembled request URL, auth headers, protocol type, and example
+  models; requests still go directly from their own program to the upstream, with an optional unified
+  call layer, yielding a connection config ready to send.
+inspiration_en: The trend is that as model providers multiply, maintaining integration details becomes
+  repetitive work, and a catalog with verification status can update independently of SDK versions. An
+  entry point is a team tool or hosted catalog service for multi-provider integration, charging for catalog
+  maintenance and verification rather than token markup.
 priority_review: false
-project_type: new_application
-industries: []
-industries_en: []
-jobs: []
-jobs_en: []
+project_type: open_source
+industries:
+- 软件开发
+industries_en:
+- Software Development
+jobs:
+- 开发者在接入多家模型 API 时，需要反复核对各家的请求地址、认证头和协议格式，以完成调用代码的编写与维护
+jobs_en:
+- Developers integrating multiple model APIs must repeatedly check each provider's request URL, auth headers,
+  and protocol format to write and maintain calling code
 regions: []
 regions_en: []
-open_source: false
+open_source: true
 url: https://luyi.science/routerplus/catalog.json
 canonical_url: https://luyi.science/routerplus/catalog.json
 summary: "最近接各种模型 API，最烦的不是调不通，是每次都要重新对一遍：base URL 后面到底拼什么、认证头叫 `Authorization` 还是 `x-api-key`、模型列表去哪拉、响应长什么样、同一个供应商的\
@@ -36,7 +48,7 @@ summary: "最近接各种模型 API，最烦的不是调不通，是每次都要
   \n\r\n版本还是 0.1.0，接口后面可能还会改。有端点写错、协议行为对不上，欢迎直接提 issue 或 PR。"
 first_seen: '2026-12-22T03:20:29Z'
 last_seen: '2026-12-22T03:20:29Z'
-status: pending_filter
+status: queued
 sources:
 - v2ex
 sightings:
@@ -48,7 +60,7 @@ sightings:
   kind: product
 ---
 
-# Luyi
+# routerplus
 
 最近接各种模型 API，最烦的不是调不通，是每次都要重新对一遍：base URL 后面到底拼什么、认证头叫 `Authorization` 还是 `x-api-key`、模型列表去哪拉、响应长什么样、同一个供应商的 coding plan 和按量计费是不是两个地址……这些事不难，就是碎。过两个月再回来看，又忘了。
 

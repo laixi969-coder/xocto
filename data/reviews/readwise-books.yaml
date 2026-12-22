@@ -1,0 +1,43 @@
+- id: req-initial-readwise-books-2026-12-22
+  project_slug: readwise-books
+  level: initial
+  reviewed_at: '2026-12-22T03:20:31Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它解决购书、阅读与进度记录分散的问题，但候选只给出一句产品说明，未说明 AI 具体动作与交付，痛点强度与刚性无法判断。
+    evidence_ids:
+    - ev-8e602423f34c40de
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：价值关证据不足，且候选没有任何采用、评价或使用规模信号。
+    evidence_ids:
+    - ev-8e602423f34c40de
+  - gate: model
+    status: insufficient
+    reason: 未进入：价值关证据不足，候选未披露定价、买方或收费方式。
+    evidence_ids:
+    - ev-8e602423f34c40de
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值关证据不足，无法核对交付确定性与人工边界。
+    evidence_ids:
+    - ev-8e602423f34c40de
+  next_validation: 收集 Readwise Books 官方产品页或发布说明，确认其 AI 具体接收与执行的动作、交付形式及是否披露定价。
+  market: ''
+  job: 读者在读完或购买多本书后，需要把分散在各平台的阅读进度、书单和笔记汇总到一处，以便继续阅读并回顾已读内容。
+  job_en: Readers who finish or buy books across several platforms need to consolidate reading progress,
+    book lists, and notes in one place so they can continue reading and revisit what they have read.
+  pain: 购书、阅读和进度记录分散在不同应用与纸质书之间，读者难以形成连续的阅读档案，回顾已读内容需要反复切换和手工整理。
+  pain_en: Buying, reading, and progress tracking are split across apps and paper books, so readers struggle
+    to build a continuous reading archive and must switch and organize manually to revisit what they read.
+  current_alternative: 读者通常用 Kindle 或纸质书阅读，再用 Goodreads、豆瓣读书或笔记软件手工记录书单与进度。
+  current_alternative_en: Readers typically read on Kindle or paper and manually log book lists and progress
+    in Goodreads, Douban Reading, or note-taking apps.
+  usage_reason: 推断：若 Readwise Books 能把购书、阅读与进度追踪放在同一处，读者就不必在书店、阅读器和记录工具之间反复搬运书单与进度；但候选材料未说明 AI 具体动作，也未给出与旧做法的可核对差异，因此选择理由尚不成立。
+  usage_reason_en: 'Inference: if Readwise Books keeps buying, reading, and progress tracking in one place,
+    readers would not need to move book lists and progress repeatedly between stores, readers, and logging
+    tools; however, the candidate does not describe specific AI actions or a checkable difference from
+    the old approach, so the reason to choose it is not yet established.'

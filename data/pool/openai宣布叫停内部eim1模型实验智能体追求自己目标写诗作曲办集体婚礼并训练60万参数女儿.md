@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wbzhkS2hwX1dU
 summary: OpenAI宣布叫停内部EIM1模型实验：智能体追求自己目标，写诗作曲、办“集体婚礼”并训练60万参数“女儿” 电子工程专辑EE Times China
 first_seen: '2026-12-22T03:21:08Z'
 last_seen: '2026-12-22T03:21:08Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

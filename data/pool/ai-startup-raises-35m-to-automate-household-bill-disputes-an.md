@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMirgFBVV95cUxQb3dCZ2FyWkFy
 summary: AI startup raises £3.5m to automate household bill disputes and switching Distilled Post
 first_seen: '2026-12-15T16:03:05Z'
 last_seen: '2026-12-22T03:21:08Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

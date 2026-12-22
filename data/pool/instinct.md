@@ -3,40 +3,41 @@ slug: instinct
 name: Instinct
 builder: Spear Street Technology
 category: 通用助手
-summary_zh: 个人用户在需要改约牙医或晚餐、预订餐厅、查找航班、整理并支付账单时，通过短信或电话把待办交给 Instinct；它接收这些文字或语音请求，代为执行预订、改约或付款安排，用户最终拿到已处理的预约或账单结果。官网未说明付款授权、失败处理和人工确认环节，具体流程与交付仍待核验。
-inspiration: 趋势：个人事务开始从“打开多个应用逐项操作”转向“用一条消息把待办交出去”，入口是用户已经在用的短信和电话。切入：可从高频、低风险且结果可核对的改约与预订环节进入，例如牙科诊所、餐厅或本地服务商的预约改期，按成功改约收费；付款和账单涉及授权与责任边界，不宜作为首个切口。
-summary_en: When an individual needs to reschedule a dentist or dinner appointment, book a restaurant,
-  find a flight, or sort and pay bills, they hand the to-do to Instinct by text or phone call. It receives
-  the written or spoken request and carries out the booking, rescheduling, or payment arrangement, returning
-  a handled appointment or bill. The website does not explain payment authorization, failure handling,
-  or human confirmation, so the exact workflow and delivery remain unverified.
-inspiration_en: 'Trend: personal errands are shifting from opening several apps step by step to handing
-  a to-do over in one message, with text and phone calls as the entry point. Entry: start with frequent,
-  low-risk tasks whose results can be checked, such as rescheduling and booking for dental clinics, restaurants,
-  or local service providers, charging per successful reschedule; payments and bills involve authorization
-  and liability boundaries and are a poor first wedge.'
+summary_zh: 个人用户在电话或短信中提出购物需求时，Instinct 的 AI 助手可检索亚马逊商品列表并给出推荐，但结账环节仍需转到 Alexa 完成；其他日常事务的具体处理流程与交付结果仍待核验。
+inspiration: 趋势是个人助手开始被允许读取电商平台商品数据，但平台仍把交易闭环留在自家入口。切入可面向不习惯打开购物 App 的人群，从电话或短信下单前的选品与比价环节进入，并与平台结账接口分工，而非正面复制通用助手。
+summary_en: When a personal user requests shopping by phone or text, Instinct's AI assistant can search
+  Amazon listings and recommend products, but checkout still moves to Alexa; its handling and deliverables
+  for other everyday tasks remain unverified.
+inspiration_en: The trend is that personal assistants are gaining approved access to e-commerce listings
+  while platforms keep the transaction loop in their own entry points. A startup could target people who
+  avoid shopping apps, entering at product selection and comparison before a phone or text order and leaving
+  checkout to platform APIs rather than copying a general assistant.
 priority_review: true
 project_type: new_application
-industries: []
-industries_en: []
+industries:
+- 零售
+- 消费服务
+industries_en:
+- Retail
+- Consumer Services
 jobs:
-- 个人用户在需要改约牙医或晚餐、预订餐厅、查找航班、整理并支付账单时，通过短信或电话把待办交给助手，完成预订、改约或付款安排
-- 个人用户在与朋友规划行程时，把选日期、订住宿等事项交给助手，完成行程安排
+- 个人用户在电话或短信中提出购物需求时，由助手检索亚马逊商品并给出推荐，再转交 Alexa 完成结账
+- 个人用户在通话或短信中委托助手处理日常事务，并接收口头或文字答复
 jobs_en:
-- An individual with a dentist or dinner appointment to reschedule, a restaurant to book, a flight to
-  find, or bills to sort and pay texts or calls the assistant to complete the booking, rescheduling, or
-  payment arrangement
-- An individual planning a trip with friends hands date selection and accommodation booking to the assistant
-  to complete the itinerary
-regions: []
-regions_en: []
+- When a personal user requests shopping by phone or text, the assistant searches Amazon listings and
+  recommends products, then hands checkout to Alexa
+- A personal user delegates everyday tasks by call or text and receives spoken or written replies
+regions:
+- 美国
+regions_en:
+- United States
 open_source: false
 url: https://instinct.com/
 canonical_url: https://instinct.com
 summary: A personal AI assistant accessed through text and phone calls.
 first_seen: '2026-08-29T03:43:29Z'
 last_seen: '2026-12-22T03:21:08Z'
-status: pending_filter
+status: queued
 sources:
 - newssearch
 - marketfeeds

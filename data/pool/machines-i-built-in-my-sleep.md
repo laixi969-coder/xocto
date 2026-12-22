@@ -31,7 +31,7 @@ summary: 'A couple days ago, I recorded a bad cellphone video of me typing on a 
   released new AI models, and all three say that AI is now helping them'
 first_seen: '2026-12-22T03:21:00Z'
 last_seen: '2026-12-22T03:21:00Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

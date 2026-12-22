@@ -1,0 +1,42 @@
+- id: req-initial-device-2026-12-22
+  project_slug: device
+  level: initial
+  reviewed_at: '2026-12-22T03:21:08Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它解决什么需求、什么痛点尚说不清：材料只给出免费开源 DAW 的定位，未描述具体工作流痛点或 AI 动作。
+    evidence_ids:
+    - ev-a46b903a533b29e8
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：价值关未成立，且没有用户采用、评价或社区讨论证据。
+    evidence_ids:
+    - ev-a46b903a533b29e8
+  - gate: model
+    status: insufficient
+    reason: 未进入：价值关未成立，材料未披露定价、付费方或收入路径。
+    evidence_ids:
+    - ev-a46b903a533b29e8
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值关未成立，无法核对交付确定性与人工边界。
+    evidence_ids:
+    - ev-a46b903a533b29e8
+  next_validation: 收集 Device 官方仓库的 README 与 issue 讨论，确认其是否包含 AI 功能、具体输入输出与用户反馈。
+  market: ''
+  job: 音乐制作人在录音或编曲阶段打开 Device，处理多轨音频与 MIDI 素材，完成混音并导出成品。
+  job_en: Music producers open Device during recording or arrangement to work with multitrack audio and
+    MIDI material, complete a mix and export a finished track.
+  pain: 候选材料只说明它是免费开源 DAW，未描述用户具体卡在哪一步，也未说明 AI 解决了什么痛点。
+  pain_en: The candidate materials only describe a free open-source DAW; they do not state which step
+    users struggle with or what pain AI addresses.
+  current_alternative: 商业 DAW 与现有免费开源 DAW 是常见替代，但候选材料未提供用户实际使用的替代方式。
+  current_alternative_en: Commercial DAWs and existing free open-source DAWs are common alternatives,
+    but the candidate materials give no evidence of what users actually use instead.
+  usage_reason: 推断：若它能在同一界面完成多轨编辑与导出，用户可能因免费和跨平台而试用；但缺少 AI 动作与交付细节，无法说明相较旧做法减少了哪一步负担。
+  usage_reason_en: 'Inference: users might try it for being free and cross-platform if it handles multitrack
+    editing and export in one interface; but without AI actions or deliverable details, it is unclear
+    which step it removes versus current practice.'

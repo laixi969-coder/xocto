@@ -1,11 +1,14 @@
 ---
 slug: amazon-ends-ban-on-outside-ai-agents-with-partnership-with-s
-name: Amazon Ends Ban On Outside AI Agents With Partnership With Startup Instinct
+name: Amazon
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: Amazon于2026年12月结束对外部AI智能体的禁令，并与初创公司Instinct达成合作。该平台政策变化意味着第三方智能体可接入Amazon生态，可能降低AI应用的分发门槛并加剧智能体平台竞争；具体接入范围与商业条款尚未披露。
 inspiration: ''
-summary_en: ''
+summary_en: In December 2026, Amazon ended its ban on outside AI agents and partnered with startup Instinct.
+  The platform policy change means third-party agents can enter Amazon's ecosystem, potentially lowering
+  distribution barriers for AI applications and intensifying competition among agent platforms; the scope
+  of access and commercial terms have not been disclosed.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -21,7 +24,7 @@ canonical_url: https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWWx0SDZoNTJt
 summary: Amazon Ends Ban On Outside AI Agents With Partnership With Startup Instinct TradingView
 first_seen: '2026-12-22T03:21:08Z'
 last_seen: '2026-12-22T03:21:08Z'
-status: pending_filter
+status: market_context
 sources:
 - newssearch
 sightings:
@@ -32,7 +35,7 @@ sightings:
   kind: news
 ---
 
-# Amazon Ends Ban On Outside AI Agents With Partnership With Startup Instinct
+# Amazon
 
 Amazon Ends Ban On Outside AI Agents With Partnership With Startup Instinct TradingView
 

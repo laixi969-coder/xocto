@@ -21,7 +21,7 @@ canonical_url: https://qbitai.com/2026/12/518477.html
 summary: 圣诞额度最高翻倍
 first_seen: '2026-12-22T03:21:00Z'
 last_seen: '2026-12-22T03:21:00Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

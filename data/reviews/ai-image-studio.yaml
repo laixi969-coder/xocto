@@ -1,0 +1,43 @@
+- id: req-initial-ai-image-studio-2026-12-22
+  project_slug: ai-image-studio
+  level: initial
+  reviewed_at: '2026-12-22T03:20:37Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决图像创作者在 ComfyUI 工作流中反复搬运提示词、参数和结果的需求，痛点具体且已有手动替代流程。
+    evidence_ids:
+    - ev-e49daa46e6c755c3
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 47 增至 52，只能说明关注度，缺少用户反馈或采用案例来证明持续使用。
+    evidence_ids:
+    - ev-e49daa46e6c755c3
+    - ev-6bd06b4633766ddf
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径，买方可能是个人创作者或工作室，但尚无公开收入证据。
+    evidence_ids:
+    - ev-e49daa46e6c755c3
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明生成结果的人工确认、失败重试和 ComfyUI 版本兼容边界，交付确定性仍待核验。
+    evidence_ids:
+    - ev-e49daa46e6c755c3
+  next_validation: 收集该仓库的 issue、讨论或 README 中的部署与使用说明，确认 ComfyUI 连接、结果交付和人工确认流程。
+  market: ''
+  job: 图像创作者在本地或云端运行 ComfyUI 生成图片时，需要把提示词、模型和生成结果在多个界面之间搬运，并完成一次可复现的出图任务。
+  job_en: Image creators running ComfyUI locally or in the cloud need to move prompts, models and generated
+    results across multiple interfaces to complete a reproducible image-generation task.
+  pain: ComfyUI 工作流配置复杂，提示词、模型和结果分散在不同界面，重复出图时容易丢失参数或反复手动搬运。
+  pain_en: ComfyUI workflows are complex, and prompts, models and results are scattered across interfaces,
+    so repeated generation easily loses parameters or requires manual copying.
+  current_alternative: 用户通常在 ComfyUI 网页界面、Colab 笔记本和本地文件夹之间手动切换，复制提示词并保存图片。
+  current_alternative_en: Users typically switch manually among the ComfyUI web interface, Colab notebooks
+    and local folders, copying prompts and saving images.
+  usage_reason: 推断：该插件把提示词、生成参数和 ComfyUI 或 Colab 执行串在一个界面里，减少在多个工具间复制粘贴和重新配置的步骤，因此需要反复出图并保留可复现记录的创作者会尝试它。
+  usage_reason_en: 'Inference: the plugin chains prompts, generation parameters and ComfyUI or Colab execution
+    in one interface, reducing copy-paste and reconfiguration across tools, so creators who repeatedly
+    generate images and need reproducible records would try it.'

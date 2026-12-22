@@ -21,7 +21,7 @@ canonical_url: https://danclark.org/blog/anthropic-verified-ai-guardrails
 summary: AI Guardrails Enforced by Law, Verified by Cryptography
 first_seen: '2026-12-22T03:20:31Z'
 last_seen: '2026-12-22T03:20:31Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

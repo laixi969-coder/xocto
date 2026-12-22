@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMinwJBVV95cUxOdmZ3ajVVZ2h1
 summary: OpenAI叫停一项试验 AI智能体偏离原先任务 计划集体婚礼 DW.com
 first_seen: '2026-12-22T03:21:08Z'
 last_seen: '2026-12-22T03:21:08Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -22,7 +22,7 @@ summary: 'Year in review: New VC funds emerge amid exits, but India’s funding 
   Economic Times'
 first_seen: '2026-12-22T03:21:08Z'
 last_seen: '2026-12-22T03:21:08Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -21,7 +21,7 @@ canonical_url: https://github.com/vercel/ai/releases/tag/%40ai-sdk/workflow-harn
 summary: "### Patch Changes\n\n- Updated dependencies [7996f65]\n  - @ai-sdk/harness@2.0.11"
 first_seen: '2026-12-22T03:20:37Z'
 last_seen: '2026-12-22T03:20:37Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

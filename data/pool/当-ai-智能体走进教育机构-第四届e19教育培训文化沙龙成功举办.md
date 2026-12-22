@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMijwFBVV95cUxNNUxpTmhtR0lB
 summary: 当 AI 智能体走进教育机构 第四届E19教育培训文化沙龙成功举办 中国江苏网
 first_seen: '2026-09-07T07:42:00Z'
 last_seen: '2026-09-07T15:53:24Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

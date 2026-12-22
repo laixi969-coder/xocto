@@ -1,0 +1,42 @@
+- id: req-initial-ai-security-fundamentals-2026-12-22
+  project_slug: ai-security-fundamentals
+  level: initial
+  reviewed_at: '2026-12-22T03:20:37Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它面向 AI 安全与治理学习，但候选未说明具体任务、痛点或旧流程，价值结构尚不完整。
+    evidence_ids:
+    - ev-3dd98642b99bf624
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星数与分叉数，不能证明具体用户场景或持续采用。
+    evidence_ids:
+    - ev-3dd98642b99bf624
+  - gate: model
+    status: insufficient
+    reason: 开源项目，候选未说明付费方、机构采购或商业路径。
+    evidence_ids:
+    - ev-3dd98642b99bf624
+  - gate: truth
+    status: insufficient
+    reason: 未提供课程内容、审计材料样例或交付结果，无法核对承诺能否确定发生。
+    evidence_ids:
+    - ev-3dd98642b99bf624
+  next_validation: 收集仓库 README、课程目录与示例材料，确认离线学习内容、交互方式和可核验交付。
+  market: ''
+  job: 安全与合规人员在离线环境下学习或查阅 AI 安全、治理、风险管理和审计材料时，用它完成学习与参考。
+  job_en: Security and compliance staff using it offline to study or reference AI security, governance,
+    risk management, and audit materials.
+  pain: AI 安全与治理材料分散且更新快，离线查阅和统一学习不便；候选未说明具体用户抱怨或旧流程。
+  pain_en: AI security and governance materials are scattered and fast-changing, making offline reference
+    and unified study inconvenient; the candidate does not state concrete user complaints or a prior workflow.
+  current_alternative: 可能使用在线课程、标准文档或内部培训材料；候选未给出可核验的替代方式。
+  current_alternative_en: Users may rely on online courses, standards documents, or internal training
+    materials; the candidate gives no verifiable alternative.
+  usage_reason: 推断：需要离线查阅的合规人员可能因独立参考应用选择它，但候选未说明相较旧材料减少了哪一步负担或改善了哪项可核对结果。
+  usage_reason_en: 'Inference: compliance staff needing offline reference may choose it as a standalone
+    app, but the candidate does not show which step it removes or which verifiable result it improves
+    versus existing materials.'

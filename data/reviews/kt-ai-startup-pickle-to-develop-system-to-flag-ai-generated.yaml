@@ -1,0 +1,40 @@
+- id: req-initial-kt-ai-startup-pickle-to-develop-system-to-flag-ai-generated-2026-12-22
+  project_slug: kt-ai-startup-pickle-to-develop-system-to-flag-ai-generated
+  level: initial
+  reviewed_at: '2026-12-22T03:21:08Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决运营商识别 AI 合成语音诈骗的需求，痛点在于用户与运营商缺少通话前的识别手段。
+    evidence_ids:
+    - ev-70f79d0e811a8798
+  - gate: consensus
+    status: insufficient
+    reason: 仅为合作开发公告，无上线、覆盖或采用数据。
+    evidence_ids:
+    - ev-70f79d0e811a8798
+  - gate: model
+    status: insufficient
+    reason: 未披露商业模式、采购方式或付费路径。
+    evidence_ids:
+    - ev-70f79d0e811a8798
+  - gate: truth
+    status: insufficient
+    reason: 未说明检测准确率、误报处理与人工复核边界。
+    evidence_ids:
+    - ev-70f79d0e811a8798
+  next_validation: 收集 KT 或 Pickle 官方公告中该系统的上线时间、覆盖范围与检测准确率数据。
+  market: ''
+  job: 电信运营商的反欺诈与安全团队在通话接入环节识别疑似 AI 合成语音并决定是否拦截或提示用户。
+  job_en: Telecom anti-fraud and security teams identify suspected AI-synthesized voice at call intake
+    and decide whether to block or warn users.
+  pain: AI 合成语音使冒充亲友或机构的诈骗更难辨认，用户与运营商缺少通话前的识别手段。
+  pain_en: AI-synthesized voice makes impersonation scams harder to spot, leaving users and carriers without
+    pre-call identification.
+  current_alternative: 用户事后举报与人工客服核查。
+  current_alternative_en: Post-hoc user reports and manual customer-service checks.
+  usage_reason: 推断：系统在通话接入时自动标记疑似合成语音，减少用户事后举报与人工核查的滞后，因此运营商会在诈骗高发场景下选择它。
+  usage_reason_en: 'Inference: the system flags suspected synthetic voice at call intake, reducing the
+    lag of post-hoc reports and manual checks, so carriers adopt it in high-fraud scenarios.'

@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhN2VyeERRUzNj
 summary: 摩根士丹利：AI举债狂潮即将迈向万亿美元大关，企业融资成本料水涨船高 TradingView
 first_seen: '2026-12-22T03:21:08Z'
 last_seen: '2026-12-22T03:21:08Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

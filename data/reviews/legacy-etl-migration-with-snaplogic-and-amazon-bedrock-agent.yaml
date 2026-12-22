@@ -1,0 +1,45 @@
+- id: req-initial-legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agent-2026-12-22
+  project_slug: legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agent
+  level: initial
+  reviewed_at: '2026-12-22T03:21:00Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决旧 ETL 集成迁移耗时12–18个月、成本数百万美元且依赖稀缺旧平台工程师的痛点，交付可运行的 SnapLogic 等价流程。
+    evidence_ids:
+    - ev-ae29c16ba9aeb0d0
+  - gate: consensus
+    status: insufficient
+    reason: 材料只给出早期客户反馈的成本和时间降幅，未披露客户数量、名称或持续采用情况，共识强度有限。
+    evidence_ids:
+    - ev-ae29c16ba9aeb0d0
+  - gate: model
+    status: insufficient
+    reason: SnapLogic 是 AWS 高级技术合作伙伴，但材料未说明 SLIM 的定价、按项目还是按流程收费，买方付费路径未公开。
+    evidence_ids:
+    - ev-ae29c16ba9aeb0d0
+  - gate: truth
+    status: supported
+    reason: 迁移目标明确为生成可测试、可文档化的 SnapLogic 流程，人工仍需确认生成结果，交付边界清楚。
+    evidence_ids:
+    - ev-ae29c16ba9aeb0d0
+  next_validation: 收集 SnapLogic 官方 SLIM 产品页或客户案例，确认其定价方式、已披露的迁移客户及交付结果。
+  market: ''
+  job: 企业数据平台工程师在替换 Informatica PowerCenter 或 IBM DataStage 时，需要分析成千上万条旧集成工作流，生成 SnapLogic 等价流程并完成测试和文档。
+  job_en: Enterprise data platform engineers replacing Informatica PowerCenter or IBM DataStage must analyze
+    thousands of legacy integration workflows, generate SnapLogic equivalents, and complete testing and
+    documentation.
+  pain: 手工迁移通常耗时12–18个月、花费数百万美元，且依赖逐年减少的旧平台工程师；不迁移则无法支撑云原生架构和 AI 应用。
+  pain_en: Manual migration typically takes 12–18 months and costs millions of dollars, relying on a shrinking
+    pool of legacy-platform engineers; not migrating leaves the enterprise unable to support cloud-native
+    architectures and AI applications.
+  current_alternative: 由熟悉旧平台的工程师手工逐条分析、重写和测试集成流程，或外包给系统集成商。
+  current_alternative_en: Engineers familiar with the legacy platform manually analyze, rewrite, and test
+    integration workflows one by one, or outsource the work to system integrators.
+  usage_reason: 推断：SLIM 让 AI 代理直接读取旧流程定义并生成、测试 SnapLogic 等价流程，减少工程师逐条阅读和重写的工作量；据早期客户反馈，迁移成本最高降低80%、时间约缩短50%，因此面临旧平台技能短缺和迁移预算压力的企业会选择它。
+  usage_reason_en: 'Inference: SLIM has AI agents read legacy workflow definitions and generate and test
+    SnapLogic equivalents, reducing engineers'' line-by-line reading and rewriting; early customer feedback
+    reports up to 80% lower migration cost and about 50% shorter time, so enterprises facing legacy-skill
+    shortages and migration budget pressure would choose it.'

@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM1oxWmFWeFBU
 summary: AI智能体成为“数字分身”，要尊重用户权益，而非替平台守住围墙 Sohu
 first_seen: '2026-09-07T08:21:00Z'
 last_seen: '2026-09-07T15:53:24Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

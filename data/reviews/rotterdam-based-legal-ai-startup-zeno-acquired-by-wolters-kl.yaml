@@ -1,0 +1,40 @@
+- id: req-initial-rotterdam-based-legal-ai-startup-zeno-acquired-by-wolters-kl-2026-12-22
+  project_slug: rotterdam-based-legal-ai-startup-zeno-acquired-by-wolters-kl
+  level: initial
+  reviewed_at: '2026-12-22T03:21:08Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 材料只给出公司名与收购对价，未说明它解决什么法律任务、痛点或替代哪一步旧流程，价值关无法判断。
+    evidence_ids:
+    - ev-a21fb1ce65e284ed
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：价值不成立前无法判断采用共识；收购本身不是用户采用证据。
+    evidence_ids:
+    - ev-a21fb1ce65e284ed
+  - gate: model
+    status: insufficient
+    reason: 未进入：价值不成立前无法判断付费模式；最高3000万欧元对价只说明买方估值。
+    evidence_ids:
+    - ev-a21fb1ce65e284ed
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值不成立前无法判断交付确定性与人工边界。
+    evidence_ids:
+    - ev-a21fb1ce65e284ed
+  next_validation: 查找 Zeno 官方产品页或 Wolters Kluwer 收购公告，核验其处理的法律文件类型、AI 执行的具体动作与交付结果。
+  market: ''
+  job: 材料未说明 Zeno 的具体使用场景；仅能推断法律从业者可能在处理法律文件时使用它，具体任务与材料待核验。
+  job_en: The material does not describe Zeno's specific use case; it can only be inferred that legal
+    practitioners may use it on legal documents, with the task and materials unverified.
+  pain: 材料未提供用户痛点或旧流程描述，无法判断它替代了哪一步人工工作。
+  pain_en: The material provides no user pain point or description of the old workflow, so it is unclear
+    which manual step it replaces.
+  current_alternative: 材料未说明现有替代方式。
+  current_alternative_en: The material does not describe current alternatives.
+  usage_reason: 材料未说明产品能力，无法解释用户为何选择它；收购对价只反映买方估值，不构成使用理由。
+  usage_reason_en: The material does not describe product capabilities, so it cannot explain why users
+    would choose it; the acquisition price reflects buyer valuation, not a usage reason.

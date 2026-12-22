@@ -1,6 +1,6 @@
 ---
 slug: ai算力厂商nscale寻求35亿美元上市前融资-智算中心
-name: AI算力厂商Nscale寻求35亿美元上市前融资-智算中心
+name: Nscale
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiYEFVX3lxTFBSZlhYeDQ1WGU1
 summary: AI算力厂商Nscale寻求35亿美元上市前融资-智算中心 至顶网
 first_seen: '2026-09-07T07:07:18Z'
 last_seen: '2026-09-07T15:53:24Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# AI算力厂商Nscale寻求35亿美元上市前融资-智算中心
+# Nscale
 
 AI算力厂商Nscale寻求35亿美元上市前融资-智算中心 至顶网
 

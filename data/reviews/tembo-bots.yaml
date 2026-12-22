@@ -1,0 +1,43 @@
+- id: req-initial-tembo-bots-2026-12-22
+  project_slug: tembo-bots
+  level: initial
+  reviewed_at: '2026-12-22T03:20:31Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 QA 回归与 on-call 值班占用工程师时间、夜间响应慢的问题，旧做法是人工轮值与手工测试。
+    evidence_ids:
+    - ev-59fb45ad66bd3608
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品页一句定位描述，没有用户评价、客户案例或采用规模证据。
+    evidence_ids:
+    - ev-59fb45ad66bd3608
+  - gate: model
+    status: insufficient
+    reason: 材料未披露定价、按岗位还是按用量收费，也未说明买方是工程负责人还是平台团队。
+    evidence_ids:
+    - ev-59fb45ad66bd3608
+  - gate: truth
+    status: insufficient
+    reason: 未说明 AI 队友如何接入代码库与告警系统、权限边界及人工确认环节，交付确定性未知。
+    evidence_ids:
+    - ev-59fb45ad66bd3608
+  next_validation: 收集 Tembo Bots 官方产品页或文档，核验其接入方式、QA 与 on-call 的具体执行流程、权限边界与定价。
+  market: ''
+  job: 工程团队在发布前或值班期间，需要让 AI 队友接手 QA 回归测试或 on-call 告警排查，处理测试用例、日志与告警信息，完成问题定位与修复建议。
+  job_en: Engineering teams before release or during on-call need AI teammates to take over QA regression
+    testing or on-call alert triage, processing test cases, logs, and alerts to locate issues and suggest
+    fixes.
+  pain: QA 回归与 on-call 值班占用工程师大量重复时间，夜间告警响应慢，小团队难以专职配置这些岗位。
+  pain_en: QA regression and on-call duty consume large amounts of repetitive engineer time, night alerts
+    are slow to respond to, and small teams cannot staff these roles full-time.
+  current_alternative: 由工程师轮值 on-call、手工执行回归测试，或使用脚本与告警平台做初步筛选。
+  current_alternative_en: Engineers rotating on-call, running regression tests manually, or using scripts
+    and alerting platforms for initial triage.
+  usage_reason: 推断：若 AI 队友能直接接手告警分诊或回归测试并给出可核对的处理结果，团队可减少工程师轮值负担与夜间响应延迟，因此小团队会在缺少专职 QA 或 on-call 人手时选择它。
+  usage_reason_en: 'Inference: if the AI teammate can directly take over alert triage or regression testing
+    and produce verifiable outcomes, teams reduce on-call burden and night response delays, so small teams
+    lacking dedicated QA or on-call staff would choose it.'

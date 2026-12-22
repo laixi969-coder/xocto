@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiYkFVX3lxTE8wMXdTZ0hIWlA1
 summary: 高速PCB产品是否已进入头部AI服务器客户合格供应商名录？超声电子回应_股市直击 证券之星
 first_seen: '2026-12-22T03:21:08Z'
 last_seen: '2026-12-22T03:21:08Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

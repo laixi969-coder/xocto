@@ -3,28 +3,29 @@ slug: muse-by-meta
 name: Muse
 builder: Meta
 category: 通用助手
-summary_zh: Meta 在智能眼镜上推出 Muse 助手测试版：佩戴者在双手不便时用语音让助手查询、记录或执行简单任务，最终拿到语音或眼镜端的结果。候选资料还提到面向企业员工的知识检索与文档汇总起草场景，但具体输入、动作与交付仍待核验。
-inspiration: 趋势是助手从手机屏幕迁到可穿戴设备，交互入口变成语音与第一视角。切入可看现场作业、巡检、零售导购等双手被占用的岗位，按设备或坐席收费；通用个人助手正面竞争已很拥挤，不宜从大众入口打。
-summary_en: 'Meta launched a beta of its Muse assistant on smart glasses: a wearer with hands occupied
-  uses voice to look up, note or perform simple tasks and gets a voice or on-glasses result. Candidate
-  material also mentions enterprise knowledge search and document drafting, but the specific inputs, actions
-  and deliverables remain unverified.'
-inspiration_en: The trend is assistants moving from phone screens to wearables, with voice and first-person
-  view as the entry point. A viable wedge is hands-busy roles such as field work, inspection and retail
-  floor staff, priced per device or seat; competing head-on as a general personal assistant is crowded,
-  so avoid the mass-market entry.
+summary_zh: Meta 的 Muse 是个人 AI 代理，会在用户处理日程与待办时主动提出建议并接手任务；新发布的 Muse Network 让用户把 Muse 与信任之人的 Muse 相连，由代理比对日历、转达信息并取回答案。具体交付形式与人工确认环节仍待核验。
+inspiration: 趋势：代理开始跨人协作，协调类任务从“人找人”转向“代理找代理”。切入：从家庭日程、小团队排期这类高频低价值协调环节进入，卖的是替人完成来回确认，而非再做一个聊天入口；Meta
+  已占通用入口，垂直场景仍有空间。
+summary_en: Meta's Muse is a personal AI agent that proactively suggests ideas and takes tasks off users'
+  plates; the new Muse Network connects a user's Muse with those of trusted people so the agents can compare
+  calendars, relay information, and fetch answers. The exact deliverables and human confirmation steps
+  remain to be verified.
+inspiration_en: 'Trend: agents are starting to coordinate across people, shifting scheduling from person-to-person
+  to agent-to-agent. Entry: start with high-frequency, low-value coordination such as family schedules
+  or small-team planning, selling completed back-and-forth confirmation rather than another chat entry
+  point; Meta owns the general entry, leaving room in vertical scenarios.'
 priority_review: true
 project_type: new_application
 industries: []
 industries_en: []
 jobs:
-- 佩戴智能眼镜的用户在双手不便操作手机时，通过语音让助手查询信息、记录事项或完成简单任务
-- 企业员工在内部知识检索与文档处理场景中，把散落资料交给助手完成汇总与起草（候选资料提及，具体流程待核验）
+- 个人用户在安排与家人或同事的会面时，让各自的 Muse 比对日历并转达信息，以完成时间协调
+- 个人用户在需要向信任的人传递问题或信息时，通过相连的 Muse 代为获取答案
 jobs_en:
-- A smart-glasses wearer with hands occupied asks the assistant by voice to look up information, note
-  items or complete simple tasks
-- Enterprise staff hand scattered materials to the assistant for summarization and drafting in internal
-  knowledge search and document work (mentioned in candidate material; specific workflow unverified)
+- Individual users scheduling meetings with family or colleagues have their Muses compare calendars and
+  relay information to coordinate times
+- Individual users needing to pass questions or information to trusted people use connected Muses to obtain
+  answers
 regions: []
 regions_en: []
 open_source: false
@@ -33,7 +34,7 @@ canonical_url: https://muse.ai
 summary: Your personal AI agent that gets things done
 first_seen: '2026-09-10T05:13:24Z'
 last_seen: '2026-12-22T03:21:00Z'
-status: pending_filter
+status: watching
 sources:
 - producthunt
 - marketfeeds

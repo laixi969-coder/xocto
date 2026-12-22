@@ -86,3 +86,50 @@
     model → score → rank' into a single input, removing the need to rewrite adapter code at every release.
     For teams tracking model updates frequently (AI product leads, ML engineers), this time saving makes
     it worth revisiting at each release window.
+- id: req-initial-artificialanalysis-2026-12-22
+  project_slug: artificialanalysis
+  level: initial
+  reviewed_at: '2026-12-22T03:21:00Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是选型时通用榜单无法反映自家任务表现、手工评测成本高的问题，任务与旧做法清晰，结构上成立。
+    evidence_ids:
+    - ev-4508c4bb0e8c837e
+    - ev-ad257abe1b2d6497
+  - gate: consensus
+    status: insufficient
+    reason: 公开讨论集中在榜单本身，自定义评测功能的使用规模与持续采用缺少可归因数据。
+    evidence_ids:
+    - ev-4508c4bb0e8c837e
+  - gate: model
+    status: insufficient
+    reason: 公开材料未说明自定义评测的定价与付费方，买方可能是企业研发团队，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-4508c4bb0e8c837e
+  - gate: truth
+    status: insufficient
+    reason: 评测结果能否稳定复现、私有测试集如何防止污染，公开材料未给出可核验说明。
+    evidence_ids:
+    - ev-4508c4bb0e8c837e
+    - ev-ad257abe1b2d6497
+  next_validation: 收集 Artificial Analysis Optima 自定义评测的官方定价页或客户案例，确认其按任务出评测结果的收费方式与使用规模。
+  market: ''
+  job: AI 应用开发者在为具体业务挑选模型时，需要把候选模型放到自己的任务样本上比较质量与每任务成本，以决定上线哪个模型。
+  job_en: AI application developers choosing a model for a specific business use case need to compare
+    candidate models on their own task samples by quality and cost per task before deciding which model
+    to deploy.
+  pain: 模型更新频繁且价格差异大，公开榜单的通用分数无法反映自家任务表现，开发者只能手工拼测试集、逐个调用模型并自行汇总成本，选型结论难以复核。
+  pain_en: Models update frequently and prices vary widely; generic public scores do not reflect performance
+    on a team's own tasks, so developers must manually assemble test sets, call each model, and tally
+    costs, making selection conclusions hard to audit.
+  current_alternative: 开发者通常自行写脚本调用多个模型、在表格里手工对比分数与价格，或直接依赖公开榜单和厂商自报数据做决定。
+  current_alternative_en: Developers typically write scripts to call multiple models, compare scores and
+    prices manually in spreadsheets, or rely directly on public leaderboards and vendor-reported figures.
+  usage_reason: 推断：相比手工拼测试集和逐个调用模型，该工具让开发者直接用自己的任务样本生成可比较的质量与每任务成本结果，省去搭建评测脚本和汇总成本的一步，因此需要在多个模型间做上线决策的团队会选用它。
+  usage_reason_en: 'Inference: compared with manually assembling test sets and calling models one by one,
+    the tool lets developers generate comparable quality and cost-per-task results from their own task
+    samples, removing the step of building evaluation scripts and tallying costs, so teams deciding among
+    multiple models for deployment would choose it.'

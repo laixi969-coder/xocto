@@ -1,0 +1,45 @@
+- id: req-initial-ai-iam-2-2026-12-22
+  project_slug: ai-iam-2
+  level: initial
+  reviewed_at: '2026-12-22T03:20:37Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决代理接入企业 API 时的身份、权限与调用审计问题；结构上能减少跨系统手工授权和排查，但具体交付仍待核验。
+    evidence_ids:
+    - ev-4a906b3280b9696e
+  - gate: consensus
+    status: insufficient
+    reason: 材料只有项目描述和仓库关注度，没有企业采用、部署案例或用户反馈，不能证明持续使用。
+    evidence_ids:
+    - ev-4a906b3280b9696e
+  - gate: model
+    status: insufficient
+    reason: 开源项目可能通过企业支持或托管服务收费，但材料未披露定价、买方或商业交付方式；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-4a906b3280b9696e
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明令牌交换、密钥管理和网关审计的实际部署方式，也未说明高风险调用的审批与人工边界。
+    evidence_ids:
+    - ev-4a906b3280b9696e
+  next_validation: 收集 AI-IAM 的官方部署文档或客户案例，核验代理身份、令牌交换、网关审计及人工审批的实际交付方式。
+  market: ''
+  job: 企业平台或安全工程师在接入 AI 代理和内部 API 时，配置身份、角色权限与网关访问规则，并审计调用。
+  job_en: Enterprise platform or security engineers configure identity, role permissions and gateway access
+    rules, then audit calls when connecting AI agents and internal APIs.
+  pain: 代理调用内部 API 时，若沿用人工账号或静态密钥，权限范围、令牌交换和调用审计难以统一管理；这是基于项目功能的结构推理。
+  pain_en: When agents call internal APIs, reusing human accounts or static keys makes permission scope,
+    token exchange and call auditing hard to manage consistently; this is structural inference from the
+    project's stated functions.
+  current_alternative: 企业可能使用现有身份提供商、API 网关和人工审批流程分别管理人类账号与代理调用；候选未说明这些替代方式的具体缺口。
+  current_alternative_en: Enterprises may use existing identity providers, API gateways and manual approval
+    processes to manage human accounts and agent calls separately; the candidate does not specify the
+    concrete gaps in these alternatives.
+  usage_reason: 推断：若项目能把代理身份、角色权限和网关调用审计放在同一套规则中，安全工程师可少做跨系统手工授权与事后排查，因此会在代理接入内部 API 时选择它；实际效果尚无客户案例支持。
+  usage_reason_en: 'Inference: if the project places agent identity, role permissions and gateway call
+    auditing under one rule set, security engineers can reduce manual cross-system authorization and after-the-fact
+    investigation, so they may choose it when connecting agents to internal APIs; actual results lack
+    customer-case support.'

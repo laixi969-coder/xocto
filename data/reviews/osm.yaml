@@ -1,0 +1,42 @@
+- id: req-initial-osm-2026-12-22
+  project_slug: osm
+  level: initial
+  reviewed_at: '2026-12-22T03:20:37Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决安全测试中命令执行耗时、代理误报和本机执行风险的问题，旧做法是手动运行并复核输出。
+    evidence_ids:
+    - ev-91cf35247525560b
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库关注度，缺少用户反馈或实际测试案例，无法判断安全研究员是否已采用。
+    evidence_ids:
+    - ev-91cf35247525560b
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露付费路径，买方可能是个人研究员或安全团队，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-91cf35247525560b
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明沙箱边界、命令授权范围以及人工确认环节，安全边界仍待核验。
+    evidence_ids:
+    - ev-91cf35247525560b
+  next_validation: 收集 osm 仓库的文档、issue 或发布说明，确认沙箱隔离方式、命令授权范围以及标记核验是否需要人工确认。
+  market: ''
+  job: 安全研究员在漏洞赏金或 CTF 中，需要让代理在沙箱里执行探测命令，并从真实输出中确认漏洞标记。
+  job_en: Security researchers in bug bounty or CTF need an agent to run probing commands in a sandbox
+    and confirm flags from real output.
+  pain: 手工执行大量探测命令并逐条核对输出耗时，代理若凭猜测报告标记会产生误报，直接在本机执行命令又有越权风险。
+  pain_en: Manually running many probing commands and checking each output is slow, agents guessing flags
+    produce false positives, and running commands directly on the host risks unauthorized access.
+  current_alternative: 研究员通常在终端手动运行扫描和利用命令，用脚本记录输出，或把命令交给通用聊天助手后自行复核。
+  current_alternative_en: Researchers typically run scanning and exploitation commands manually in a terminal,
+    log output with scripts, or hand commands to a general chat assistant and verify the results themselves.
+  usage_reason: 推断：osm 在沙箱中执行命令，并要求标记由真实输出证明，减少研究员逐条复核和误报排查的步骤；需要隔离执行且在意结果可信度的赏金或 CTF 参与者会因此选择它。
+  usage_reason_en: 'Inference: osm runs commands in a sandbox and requires flags to be proven by real
+    output, cutting manual re-checking and false-positive triage; bounty or CTF participants who need
+    isolated execution and trustworthy results would choose it for that.'

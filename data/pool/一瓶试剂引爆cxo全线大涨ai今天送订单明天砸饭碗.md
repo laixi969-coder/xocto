@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMicEFVX3lxTE00Z25vZDJOQk10
 summary: 一瓶试剂引爆CXO全线大涨！AI今天送订单，明天“砸”饭碗？ 中华网财经
 first_seen: '2026-12-22T03:21:08Z'
 last_seen: '2026-12-22T03:21:08Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

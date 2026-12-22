@@ -1,11 +1,12 @@
 ---
 slug: gpt-ada-helps-physicists-make-progress-on-decades-old-proble
-name: GPT-Ada helps physicists make progress on decades-old problems
+name: GPT-Ada
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: OpenAI披露GPT-Ada在物理预印本研究中辅助宇宙建模与标准模型模拟，属于模型科研能力展示，而非独立应用产品。
 inspiration: ''
-summary_en: ''
+summary_en: OpenAI disclosed that GPT-Ada assisted physics preprints on universe modeling and Standard
+  Model simulation, a model research-capability demonstration rather than a standalone application.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -22,7 +23,7 @@ summary: In two preprints, physicists describe how GPT-Ada helped them model an 
   and move closer to simulating the Standard Model in real time.
 first_seen: '2026-12-22T03:21:00Z'
 last_seen: '2026-12-22T03:21:00Z'
-status: pending_filter
+status: market_context
 sources:
 - officialfeeds
 sightings:
@@ -33,7 +34,7 @@ sightings:
   kind: news
 ---
 
-# GPT-Ada helps physicists make progress on decades-old problems
+# GPT-Ada
 
 In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.
 

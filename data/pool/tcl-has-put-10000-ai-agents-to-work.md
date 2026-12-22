@@ -1,6 +1,6 @@
 ---
 slug: tcl-has-put-10000-ai-agents-to-work
-name: TCL Has Put 10,000 AI Agents to Work
+name: TCL
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMigAFBVV95cUxQNGp6b1VjWkN6
 summary: TCL Has Put 10,000 AI Agents to Work AIM Media House
 first_seen: '2026-12-22T03:21:08Z'
 last_seen: '2026-12-22T03:21:08Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# TCL Has Put 10,000 AI Agents to Work
+# TCL
 
 TCL Has Put 10,000 AI Agents to Work AIM Media House
 

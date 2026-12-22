@@ -1,0 +1,41 @@
+- id: req-initial-vok-2026-12-22
+  project_slug: vok
+  level: initial
+  reviewed_at: '2026-12-22T03:20:37Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决本地多模态推理部署依赖 Python、运行时体积大的痛点，旧流程和替代方式清晰。
+    evidence_ids:
+    - ev-ddb1a341bdb50f34
+  - gate: consensus
+    status: insufficient
+    reason: 仅有开源仓库关注度，缺少采用规模、用户反馈或客户案例。
+    evidence_ids:
+    - ev-ddb1a341bdb50f34
+  - gate: model
+    status: insufficient
+    reason: 开源项目，付费路径未披露；可能通过企业支持或托管服务收费，但这是推断。
+    evidence_ids:
+    - ev-ddb1a341bdb50f34
+  - gate: truth
+    status: insufficient
+    reason: 模型覆盖范围、推理性能和交付确定性缺少公开实测，需核验。
+    evidence_ids:
+    - ev-ddb1a341bdb50f34
+  next_validation: 收集 vok 官方文档中的支持模型列表、部署步骤和性能基准，以及仓库 issue 中的实际使用反馈。
+  market: ''
+  job: 开发者在本地设备或自托管环境中部署多模态模型推理时，需要不依赖 Python 运行环境并得到可分发的小体积二进制。
+  job_en: Developers deploying multimodal model inference on local devices or self-hosted environments
+    need small distributable binaries without a Python runtime.
+  pain: 旧做法依赖 Python 环境和较重的运行时，部署到边缘设备或客户现场时配置复杂、体积大、维护成本高。
+  pain_en: The old approach depends on Python environments and heavier runtimes, making edge or on-site
+    deployment complex, large, and costly to maintain.
+  current_alternative: Python 推理框架、容器化部署，或使用云端推理 API。
+  current_alternative_en: Python inference frameworks, containerized deployment, or cloud inference APIs.
+  usage_reason: 推断：vok 以不依赖 Python 的小体积静态二进制交付推理能力，减少目标设备上的运行时安装和依赖配置步骤，因此对离线部署和边缘设备团队有吸引力。
+  usage_reason_en: 'Inference: vok delivers inference as small static binaries without a Python runtime,
+    reducing runtime installation and dependency setup on target devices, which appeals to offline and
+    edge deployment teams.'

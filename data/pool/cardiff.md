@@ -21,7 +21,7 @@ canonical_url: https://cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-mode
 summary: Japan favoured by AI models when tested on open-ended cultural questions
 first_seen: '2026-12-22T03:20:31Z'
 last_seen: '2026-12-22T03:20:31Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

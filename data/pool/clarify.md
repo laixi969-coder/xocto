@@ -3,25 +3,27 @@ slug: clarify
 name: Clarify
 builder: ''
 category: AI + 商业
-summary_zh: 候选材料仅显示 Clarify 被列入 CRM 类别的早期 AI 应用名单，未说明谁在什么工作节点打开它、AI 接收什么材料、执行什么动作以及交付什么结果，具体流程与交付仍待核验。
-inspiration: 趋势：CRM 正被按具体销售任务重做，而非只加一个聊天框。切入：可从销售跟进后补录 CRM 这一旧手工环节进入，但需先确认 Clarify 实际替代的是哪一步。
-summary_en: The candidate materials only show that Clarify was listed in an early-stage AI applications
-  list under the CRM category. They do not state who opens it at which work step, what materials the AI
-  receives, what actions it performs, or what it delivers; the specific workflow and output remain unverified.
-inspiration_en: 'Trend: CRM is being rebuilt around specific sales tasks rather than just adding a chat
-  box. Entry: start from the manual step of backfilling CRM records after sales follow-ups, but first
-  confirm which step Clarify actually replaces.'
+summary_zh: 销售团队在跟进客户、处理通话记录和潜在客户线索时打开 Clarify，它作为 AI CRM 接收通话与线索材料并整理进客户记录；具体输入、动作与最终交付仍待核验。
+inspiration: 趋势是 CRM 从记录系统转向由 AI 直接处理通话与线索的销售工作流；切入可从销售团队的通话后记录整理与线索跟进环节进入，卖点是对结果负责而非席位。
+summary_en: Sales teams open Clarify while following up with clients and handling call notes and prospect
+  leads; as an AI CRM it receives call and lead material and organizes it into customer records, though
+  the specific inputs, actions and final deliverables still need verification.
+inspiration_en: The trend is CRM shifting from a record system to a sales workflow where AI directly processes
+  calls and leads; entry can come from post-call note organization and lead follow-up for sales teams,
+  selling accountable outcomes rather than seats.
 priority_review: false
 project_type: new_application
 industries:
 - 企业软件
+- 销售与客户关系管理
 industries_en:
 - Enterprise Software
+- Sales and CRM
 jobs:
-- 销售或客户运营人员在跟进客户时整理 CRM 记录并更新商机状态
+- 销售团队在跟进客户时整理通话记录与潜在客户线索，并更新 CRM 中的客户信息
 jobs_en:
-- Sales or customer operations staff organizing CRM records and updating opportunity status while following
-  up with customers
+- Sales teams organizing call notes and prospect leads and updating customer records in the CRM while
+  following up with clients
 regions: []
 regions_en: []
 open_source: false
@@ -35,7 +37,7 @@ summary: Named to Madrona's 2026 Intelligent Applications 40 (Early stage). Near
   Paper.
 first_seen: '2026-08-31T15:00:01+00:00'
 last_seen: '2026-12-22T03:21:08Z'
-status: pending_filter
+status: watching
 sources:
 - ia40
 - newssearch

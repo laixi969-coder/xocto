@@ -1,0 +1,42 @@
+- id: req-initial-vibe-coders-take-on-stravas-80-year-in-sport-paywall-2026-12-22
+  project_slug: vibe-coders-take-on-stravas-80-year-in-sport-paywall
+  level: initial
+  reviewed_at: '2026-12-22T03:21:00Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决非订阅用户无法获得可分享年度运动回顾的问题，痛点具体且已有用户自行制作的行为。
+    evidence_ids:
+    - ev-a64334c83ad1ab94
+  - gate: consensus
+    status: insufficient
+    reason: 报道显示有用户自行制作，但缺少采用规模、留存或复购证据。
+    evidence_ids:
+    - ev-a64334c83ad1ab94
+  - gate: model
+    status: insufficient
+    reason: 未披露定价或付费路径，浏览器工具是否收费尚不明确。
+    evidence_ids:
+    - ev-a64334c83ad1ab94
+  - gate: truth
+    status: insufficient
+    reason: 未说明生成过程是否使用 AI、数据如何处理及人工确认边界。
+    evidence_ids:
+    - ev-a64334c83ad1ab94
+  next_validation: 查找 Yearbib 官方页面或公开使用说明，确认其生成方式、是否收费及数据处理方式。
+  market: ''
+  job: 运动爱好者在年末整理 Strava 导出的运动数据，制作可分享的年度回顾卡片。
+  job_en: Fitness enthusiasts organize Strava-exported activity data at year-end to create shareable annual
+    recap cards.
+  pain: Strava 的年度回顾仅向订阅用户开放，美国年费80美元；非订阅用户无法直接获得可分享的年度回顾。
+  pain_en: Strava's annual recap is available only to subscribers at $80 per year in the US; non-subscribers
+    cannot directly obtain a shareable annual recap.
+  current_alternative: 订阅 Strava 获取官方年度回顾，或手动整理运动数据并自行制作分享内容。
+  current_alternative_en: Subscribe to Strava for the official annual recap, or manually organize activity
+    data and create shareable content.
+  usage_reason: 推断：Yearbib 直接读取用户导出的 .ZIP 数据并生成回顾卡片，省去订阅费用和手动排版步骤，因此不愿订阅 Strava 但想在年末分享运动记录的用户会尝试它。
+  usage_reason_en: 'Inference: Yearbib reads the user''s exported .ZIP data and generates recap cards,
+    avoiding the subscription fee and manual layout, so users who do not want to subscribe to Strava but
+    want to share year-end activity records would try it.'

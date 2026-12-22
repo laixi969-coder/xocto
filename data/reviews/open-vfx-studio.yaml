@@ -1,0 +1,42 @@
+- id: req-initial-open-vfx-studio-2026-12-22
+  project_slug: open-vfx-studio
+  level: initial
+  reviewed_at: '2026-12-22T03:20:37Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决创作者在本地生成并剪辑视频时需上传素材、跨工具搬运和按积分付费的问题，旧做法是云端服务加手动剪辑。
+    evidence_ids:
+    - ev-dbea52e5c54c943c
+  - gate: consensus
+    status: insufficient
+    reason: 仅有开源仓库关注度，缺少用户反馈或重复使用证据，尚不能确认持续采用。
+    evidence_ids:
+    - ev-dbea52e5c54c943c
+  - gate: model
+    status: insufficient
+    reason: 开源免费，未披露付费路径；买方可能是创作者个人或小型工作室，属于判断而非已验证事实。
+    evidence_ids:
+    - ev-dbea52e5c54c943c
+  - gate: truth
+    status: insufficient
+    reason: 未说明代理剪辑的交付质量与人工确认边界，需核验实际成片效果。
+    evidence_ids:
+    - ev-dbea52e5c54c943c
+  next_validation: 仓库 README 或演示中关于代理通过 MCP 完成剪辑的可复现实测与成片示例。
+  market: ''
+  job: 独立视频创作者在本地制作短片时，处理素材与生成片段，并让 AI 代理通过 MCP 完成剪辑，交付成片。
+  job_en: Independent video creators producing short videos locally, handling footage and generated clips
+    while an AI agent edits through MCP to deliver a finished video.
+  pain: 云端生成视频按积分计费且素材需上传，剪辑软件操作繁琐，创作者要在多个工具间搬运文件。
+  pain_en: Cloud video generation charges by credits and requires uploading footage, while editing software
+    is cumbersome, forcing creators to move files across tools.
+  current_alternative: 使用云端生成服务加手动剪辑软件，或逐个运行本地模型再手工拼接。
+  current_alternative_en: Using cloud generation services plus manual editing software, or running local
+    models one by one and stitching manually.
+  usage_reason: 推断：Open-VFX-Studio 把本地模型与代理剪辑放在同一流程，减少上传素材和跨工具搬运这一步，适合在意隐私或积分成本的创作者。
+  usage_reason_en: 'Inference: Open-VFX-Studio puts local models and agent editing in one workflow, removing
+    footage upload and cross-tool file moving, which suits creators concerned about privacy or credit
+    costs.'

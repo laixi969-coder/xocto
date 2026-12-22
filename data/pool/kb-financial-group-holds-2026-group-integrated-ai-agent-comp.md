@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fZ08zbmxvQklS
 summary: KB Financial Group Holds "2026 Group Integrated AI Agent Competition" 아시아경제
 first_seen: '2026-09-07T01:01:42Z'
 last_seen: '2026-09-07T15:53:24Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

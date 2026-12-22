@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiSEFVX3lxTE9Pa3BGbU91dGJU
 summary: 这家公司用AI“逗骗子”融资近千万美元 AI反诈迎来商业化窗口期｜聚焦 财联社
 first_seen: '2026-12-22T03:21:08Z'
 last_seen: '2026-12-22T03:21:08Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

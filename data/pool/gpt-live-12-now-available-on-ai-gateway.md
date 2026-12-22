@@ -1,6 +1,6 @@
 ---
 slug: gpt-live-12-now-available-on-ai-gateway
-name: GPT-Live 1.2 now available on AI Gateway
+name: GPT-Live 1.2
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://vercel.com/changelog/gpt-live-1-2-now-available-on-ai-gat
 summary: ''
 first_seen: '2026-12-22T03:21:00Z'
 last_seen: '2026-12-22T03:21:00Z'
-status: pending_filter
+status: rejected
 sources:
 - officialfeeds
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# GPT-Live 1.2 now available on AI Gateway
+# GPT-Live 1.2
 
 _（源没给简介）_
 

@@ -46,7 +46,7 @@ summary: "让 AI 跑一个长任务，切去看别的，回来发现它十分钟
   \ MacBook 刘海旁边，有 7 天免费试用：https://alpstar.dev/notchpulse/ 。上面的配置和它不冲突，可以都留着。"
 first_seen: '2026-12-22T03:20:29Z'
 last_seen: '2026-12-22T03:20:29Z'
-status: pending_filter
+status: rejected
 sources:
 - v2ex
 sightings:

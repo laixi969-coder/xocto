@@ -1,0 +1,42 @@
+- id: req-initial-chmig-2026-12-22
+  project_slug: chmig
+  level: initial
+  reviewed_at: '2026-12-22T03:20:31Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决管理员在拿不到 WAL 时无法用常规方式迁移 Postgres 数据、只能停机导出或手工搬运的问题。
+    evidence_ids:
+    - ev-0693f28c624ac715
+  - gate: consensus
+    status: insufficient
+    reason: 仓库刚出现，社区讨论很少，没有用户反馈或采用案例，无法判断管理员是否已形成使用共识。
+    evidence_ids:
+    - ev-0693f28c624ac715
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露商业路径，买方可能是使用托管数据库的企业或云厂商，均未核验。
+    evidence_ids:
+    - ev-0693f28c624ac715
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明迁移期间的数据一致性、校验方式和失败回滚边界。
+    evidence_ids:
+    - ev-0693f28c624ac715
+  next_validation: 收集 Chmig 仓库 README 或 issue 中关于无 WAL 迁移的一致性保证、校验方式和已知限制的公开说明。
+  market: ''
+  job: 数据库管理员在无法访问 Postgres 预写日志（WAL）时，使用 Chmig 把源库数据迁移到目标数据库。
+  job_en: Database administrators use Chmig to migrate source data to a target database when they cannot
+    access Postgres write-ahead logs (WAL).
+  pain: 托管数据库或受限权限环境不开放 WAL，管理员无法用依赖日志的常规迁移方式，只能停机导出或手工搬运数据。
+  pain_en: Managed databases or restricted-permission environments do not expose WAL, so administrators
+    cannot use log-dependent migration methods and must stop the service to export or move data manually.
+  current_alternative: 管理员目前使用依赖 WAL 的逻辑复制工具，或在停机窗口内用导出导入方式迁移。
+  current_alternative_en: Administrators currently use logical replication tools that depend on WAL, or
+    export and import during a downtime window.
+  usage_reason: 推断：Chmig 在拿不到 WAL 的情况下仍执行迁移，减少管理员申请日志权限或安排长时间停机的步骤，因此使用托管 Postgres 且权限受限的团队会在换库或上云时选择它；迁移一致性与性能尚未公开。
+  usage_reason_en: 'Inference: Chmig performs migration without WAL access, cutting the need to request
+    log permissions or schedule long downtime, so teams on managed Postgres with restricted permissions
+    may choose it when switching databases or moving to cloud; consistency and performance are not public.'

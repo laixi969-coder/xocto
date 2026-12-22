@@ -1,0 +1,45 @@
+- id: req-initial-jillclimb-2026-12-22
+  project_slug: jillclimb
+  level: initial
+  reviewed_at: '2026-12-22T03:20:37Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决在嵌入式或沙箱环境中执行 JavaScript 并保存、回滚版本化状态的需求；旧做法需自行拼接引擎与快照逻辑，痛点具体。
+    evidence_ids:
+    - ev-21bc5ac400e4824a
+  - gate: consensus
+    status: insufficient
+    reason: 约 525 个星标只能说明开发者关注，不能证明已有团队把它用于生产或持续采用；缺少使用反馈与案例。
+    evidence_ids:
+    - ev-21bc5ac400e4824a
+  - gate: model
+    status: insufficient
+    reason: 开源项目可能通过嵌入授权、托管运行时或支持服务收费，但公开材料未披露定价、买方或商业路径，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-21bc5ac400e4824a
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明快照的确定性、性能、兼容性和安全边界，也未给出可复现的嵌入与恢复结果，交付确定性仍待核验。
+    evidence_ids:
+    - ev-21bc5ac400e4824a
+  next_validation: 收集 jillclimb 仓库的 README、发布说明或 issue 讨论，核验其嵌入方式、状态快照的恢复行为与性能基准。
+  market: ''
+  job: 开发者在嵌入式、沙箱或插件宿主环境中需要执行 JavaScript 脚本，并在执行前后保存或回滚可版本化的运行状态。
+  job_en: Developers in embedded, sandboxed, or plugin-host environments need to execute JavaScript scripts
+    and save or roll back versioned runtime state before and after execution.
+  pain: 现有 JavaScript 运行时往往依赖较多外部组件，状态难以版本化保存和回滚；在需要可复现执行或安全隔离的场景里，开发者要自行拼接快照与恢复逻辑。
+  pain_en: Existing JavaScript runtimes often depend on many external components and make versioned state
+    saving and rollback difficult; in scenarios needing reproducible execution or safe isolation, developers
+    must assemble snapshot and restore logic themselves.
+  current_alternative: 开发者通常使用 V8、QuickJS 等现成引擎，再自行实现状态序列化、快照或沙箱封装；也可能为规避依赖而限制脚本能力。
+  current_alternative_en: Developers typically use existing engines such as V8 or QuickJS and implement
+    state serialization, snapshots, or sandbox wrappers themselves; they may also restrict scripting to
+    avoid dependencies.
+  usage_reason: 推断：相较自行拼接引擎与快照逻辑，jillclimb 把安全 Rust 实现、无外部依赖和版本化状态快照放在同一运行时里，可能减少集成与状态恢复的工程量；需要可回滚脚本执行的嵌入式或沙箱开发者会因此试用。
+  usage_reason_en: 'Inference: compared with assembling an engine and snapshot logic separately, jillclimb
+    combines a safe Rust implementation, no external dependencies, and versioned state snapshots in one
+    runtime, potentially reducing integration and state-restoration work; embedded or sandbox developers
+    needing rollback-capable script execution would try it.'

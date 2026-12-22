@@ -910,3 +910,45 @@
     voice entry compresses lookup and note-taking into a single spoken action, skipping unlock and input
     steps, which fits hands-busy moments such as field work; whether the enterprise case can actually
     reach internal materials and produce usable drafts still lacks public evidence.'
+- id: req-initial-muse-by-meta-2026-12-22
+  project_slug: muse-by-meta
+  level: initial
+  reviewed_at: '2026-12-22T03:21:00Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多人排期与信息转达中反复确认的痛点，旧做法是人工在聊天与日历间来回，结构上成立；交付细节仍待核验。
+    evidence_ids:
+    - ev-eccbf497cdcf370a
+  - gate: consensus
+    status: insufficient
+    reason: 仅有官方发布说明，未见用户反馈或采用数据，无法判断用户是否愿意让代理代表自己与他人协调。
+    evidence_ids:
+    - ev-eccbf497cdcf370a
+  - gate: model
+    status: insufficient
+    reason: Meta 未披露 Muse Network 的定价或收费方式，买方与付费路径不明；这是判断缺口，不是需求不成立。
+    evidence_ids:
+    - ev-eccbf497cdcf370a
+  - gate: truth
+    status: insufficient
+    reason: 代理代表用户向他人转达信息涉及授权与误传风险，公开材料未说明人工确认边界与安全机制。
+    evidence_ids:
+    - ev-eccbf497cdcf370a
+  next_validation: 收集 Muse Network 官方帮助文档或发布说明中关于授权范围、人工确认步骤与可用地区的具体描述。
+  market: ''
+  job: 个人用户在安排与家人、朋友或同事的会面时，需要处理多方日历与来回确认的信息，让各自的代理完成时间比对与信息转达。
+  job_en: Individual users arranging meetings with family, friends, or colleagues must handle multiple
+    calendars and back-and-forth messages, having their agents compare times and relay information.
+  pain: 多人协调需要反复发消息、查日历、等回复，任何一方延迟都会拖住整件事；这类任务琐碎但不可省略。
+  pain_en: Coordinating among people requires repeated messaging, calendar checks, and waiting for replies;
+    any delay stalls the whole task, yet the work is too trivial to skip.
+  current_alternative: 目前主要靠即时通讯里的人工来回确认、共享日历链接，或群聊里@人询问时间。
+  current_alternative_en: Today this is mainly done through manual back-and-forth in messaging apps, shared
+    calendar links, or asking in group chats.
+  usage_reason: 推断：相比人工逐条发消息确认，相连的 Muse 可直接比对双方日历并转达问题，减少“发问—等待—再确认”的往返步骤，因此经常需要与固定几个人排期的用户会尝试它；公开材料未提供采用或留存数据。
+  usage_reason_en: 'Inference: compared with manually messaging each person, connected Muses can directly
+    compare calendars and relay questions, cutting the ask-wait-reconfirm loop, so users who regularly
+    schedule with a fixed set of people would try it; no adoption or retention data is public.'

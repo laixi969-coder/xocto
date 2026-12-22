@@ -125,3 +125,45 @@
   usage_reason_en: Materials do not explain which concrete action reduces which step's burden or improves
     which checkable result, so it is not possible to judge which users would choose it and when; the 'AI
     CRM' label alone is not a usage reason.
+- id: req-initial-clarify-2026-12-22
+  project_slug: clarify
+  level: initial
+  reviewed_at: '2026-12-22T03:21:08Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决销售通话后手工整理记录与线索并补录 CRM 的需求，痛点具体且旧流程明确；但具体交付细节仍待核验。
+    evidence_ids:
+    - ev-38a0e6121bc7fa7f
+  - gate: consensus
+    status: insufficient
+    reason: 仅有入选早期名单与一条新闻标题，缺少客户案例或使用反馈，无法判断销售团队是否已形成采用共识。
+    evidence_ids:
+    - ev-38a0e6121bc7fa7f
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、计费方式或买方，付费路径尚不明确，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-38a0e6121bc7fa7f
+  - gate: truth
+    status: insufficient
+    reason: 缺少可核验的交付结果与人工确认边界，无法确认整理后的记录是否准确可用。
+    evidence_ids:
+    - ev-38a0e6121bc7fa7f
+  next_validation: 收集 Clarify 官网的定价页或客户案例，核验其通话与线索整理的具体交付及付费方式。
+  market: ''
+  job: 销售团队在每次客户通话后，需要把通话内容与潜在客户线索整理成可跟进的客户记录并更新 CRM。
+  job_en: After each customer call, sales teams need to turn call content and prospect leads into followable
+    customer records and update the CRM.
+  pain: 通话记录与线索分散在多个工具中，销售需手工摘录、归类并录入 CRM，容易遗漏跟进事项。
+  pain_en: Call notes and leads are scattered across tools, so salespeople must manually transcribe, categorize
+    and enter them into the CRM, easily missing follow-ups.
+  current_alternative: 销售手工记笔记、事后补录 CRM，或使用通用转录工具再人工整理。
+  current_alternative_en: Salespeople take manual notes, backfill the CRM afterward, or use generic transcription
+    tools and organize the output by hand.
+  usage_reason: 推断：Clarify 直接接收通话与线索材料并整理进客户记录，减少销售在通话后手工摘录和补录 CRM 的步骤，因此需要频繁跟进客户的销售团队会在通话后选择它。
+  usage_reason_en: 'Inference: Clarify directly takes in call and lead material and organizes it into
+    customer records, cutting the manual transcription and CRM backfill after calls, so sales teams with
+    frequent follow-ups would choose it after calls.'

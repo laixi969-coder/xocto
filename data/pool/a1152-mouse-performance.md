@@ -21,7 +21,7 @@ canonical_url: https://producthunt.com/products/a1152-mouse-performance
 summary: Bring your 20-year-old wired Apple Mouse up to speed
 first_seen: '2026-12-22T03:20:31Z'
 last_seen: '2026-12-22T03:20:31Z'
-status: pending_filter
+status: rejected
 sources:
 - producthunt
 sightings:

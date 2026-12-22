@@ -21,7 +21,7 @@ canonical_url: https://sifted.eu/articles/inside-zurichs-robotics-revolution
 summary: ''
 first_seen: '2026-12-22T03:21:00Z'
 last_seen: '2026-12-22T03:21:00Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

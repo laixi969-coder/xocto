@@ -1,0 +1,42 @@
+- id: req-initial-enoki-hallucination-detector-2026-12-22
+  project_slug: enoki-hallucination-detector
+  level: initial
+  reviewed_at: '2026-09-07T15:53:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决核对 AI 生成文本时定位与证据不符片段的需求，痛点是逐句对照耗时且整篇重读容易漏掉局部错误。
+    evidence_ids:
+    - ev-645334557dbab3f7
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 2 个点赞，没有用户反馈或采用案例，无法判断审核人员是否真的用它核对文本。
+    evidence_ids:
+    - ev-645334557dbab3f7
+  - gate: model
+    status: insufficient
+    reason: 开源演示未披露付费路径，可能的收入来自审核团队按篇调用，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-645334557dbab3f7
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明定位准确率、误报情况与人工复核边界，交付确定性尚不清楚。
+    evidence_ids:
+    - ev-645334557dbab3f7
+  next_validation: 收集该演示页的说明文档或可复现实测，确认输入格式、定位准确率与误报情况。
+  market: ''
+  job: 内容审核或研究助理在核对 AI 生成文本时，需要把文本与证据材料对照，找出与证据不符的片段。
+  job_en: Content reviewers or research assistants checking AI-generated text need to compare it against
+    evidence material and find spans that contradict the evidence.
+  pain: 逐句对照证据耗时，且整篇重读容易漏掉局部错误。
+  pain_en: Comparing sentence by sentence against evidence is time-consuming, and rereading whole documents
+    easily misses localized errors.
+  current_alternative: 人工逐句比对证据，或让通用助手通读后给出笼统判断。
+  current_alternative_en: Manually comparing each sentence against evidence, or asking a general assistant
+    to read through and give a broad judgment.
+  usage_reason: 推断：相较整篇重读，它直接标出与证据不符的片段位置，减少逐句查找的步骤，因此需要逐句核对证据的审核或研究助理会在核对长文本时选择它。
+  usage_reason_en: 'Inference: compared with rereading whole documents, it marks the location of spans
+    contradicting the evidence, cutting the sentence-by-sentence search step, so reviewers or research
+    assistants needing sentence-level evidence checks would choose it for long texts.'

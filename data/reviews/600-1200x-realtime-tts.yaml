@@ -1,0 +1,41 @@
+- id: req-initial-600-1200x-realtime-tts-2026-12-22
+  project_slug: 600-1200x-realtime-tts
+  level: initial
+  reviewed_at: '2026-12-22T03:20:31Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决批量配音的成本与等待问题，旧做法是按量调用云端 TTS，痛点具体且可核对。
+    evidence_ids:
+    - ev-5ffee3894541e09c
+  - gate: consensus
+    status: insufficient
+    reason: 仅有社区讨论热度，缺少内容团队实际采用或重复使用的公开证据。
+    evidence_ids:
+    - ev-5ffee3894541e09c
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、授权与商业交付方式，买方与收费路径不明。
+    evidence_ids:
+    - ev-5ffee3894541e09c
+  - gate: truth
+    status: insufficient
+    reason: 600–1200 倍实时速度与 0.7 MB 体积为发布方自述，缺少可复现实测与音质对比。
+    evidence_ids:
+    - ev-5ffee3894541e09c
+  next_validation: 收集该工具的官方仓库或发布页，核验模型授权、导出格式与可复现的实时倍速实测结果。
+  market: ''
+  job: 内容团队在批量制作配音时，把脚本批量转成语音并检查语速与发音。
+  job_en: Content teams batch-convert scripts into voiceover audio and check pacing and pronunciation.
+  pain: 云端语音合成按字符计费，批量生成时成本高、排队等待长，长脚本还要反复重跑。
+  pain_en: Cloud text-to-speech bills per character, so bulk generation is costly and queued, and long
+    scripts must be rerun repeatedly.
+  current_alternative: 调用云端 TTS 接口或使用商业配音软件，按量付费并等待生成。
+  current_alternative_en: Calling cloud TTS APIs or using commercial voiceover software, paying per use
+    and waiting for output.
+  usage_reason: 推断：本地小模型把批量合成从按量付费和排队等待变成一次性本地跑完，内容团队在需要大量试听和重跑时更愿意选它；公开材料未给出用户反馈或付费证据。
+  usage_reason_en: 'Inference: a small local model turns bulk synthesis from metered, queued calls into
+    one local run, so content teams facing many auditions and reruns would prefer it; public materials
+    show no user feedback or payment evidence.'

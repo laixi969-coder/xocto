@@ -1,0 +1,43 @@
+- id: req-initial-hebbia-gets-the-right-answer-in-40-fewer-steps-with-gpt-63-2026-12-22
+  project_slug: hebbia-gets-the-right-answer-in-40-fewer-steps-with-gpt-63
+  level: initial
+  reviewed_at: '2026-12-22T03:21:00Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决交易团队在尽调中拼接、核对分散数字的痛点，旧做法是人工读文件与表格，交付是可追溯答案。
+    evidence_ids:
+    - ev-c24c937f4f023e98
+  - gate: consensus
+    status: insufficient
+    reason: 客户案例显示交易团队使用并减少步骤，但缺少独立用户评价与持续采用数据。
+    evidence_ids:
+    - ev-c24c937f4f023e98
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露Hebbia的定价、席位或按结果收费方式，买方付费路径尚不明确。
+    evidence_ids:
+    - ev-c24c937f4f023e98
+  - gate: truth
+    status: supported
+    reason: 案例给出少40%步骤的可核对结果，且人工仍需确认关键结论，交付边界清楚。
+    evidence_ids:
+    - ev-c24c937f4f023e98
+  next_validation: 收集Hebbia官方定价页或公开客户案例，核验其收费方式与交易团队的实际付费路径。
+  market: ''
+  job: 交易团队在尽调与估值时处理财报、合同和交易文件，提取并核对数字，形成投资判断。
+  job_en: Deal teams process financial statements, contracts, and deal documents during diligence and
+    valuation, extracting and verifying figures to form investment judgments.
+  pain: 数字分散在多份文件里，人工拼接和交叉核对耗时，且容易漏掉口径差异。
+  pain_en: Figures are scattered across documents; manual assembly and cross-checking are time-consuming
+    and prone to missing definitional differences.
+  current_alternative: 分析师用表格、搜索和人工阅读逐份拼接数字，再写备忘录。
+  current_alternative_en: Analysts use spreadsheets, search, and manual reading to piece together figures
+    document by document, then write memos.
+  usage_reason: 据客户案例，Hebbia通过检索和提取直接给出可追溯答案，使交易团队少走40%的步骤，减少拼接数字的负担，因此在高频尽调场景中会被选择；这是案例披露的结果，长期留存仍缺公开证据。
+  usage_reason_en: According to the customer case, Hebbia retrieves and extracts to deliver traceable
+    answers, cutting 40% of steps and reducing the burden of piecing together figures, so it is chosen
+    in frequent diligence work; this is a disclosed case result, while long-term retention still lacks
+    public evidence.

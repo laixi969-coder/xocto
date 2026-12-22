@@ -1,0 +1,42 @@
+- id: req-initial-cyber-security-llm-training-and-long-context-inference-at-tr-2026-12-22
+  project_slug: cyber-security-llm-training-and-long-context-inference-at-tr
+  level: initial
+  reviewed_at: '2026-12-22T03:21:00Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决安全分析师在大量遥测中区分攻击与正常活动、减少误报并加快调查的需求，痛点具体。
+    evidence_ids:
+    - ev-86d76bde4405c6ec
+  - gate: consensus
+    status: insufficient
+    reason: 仅有厂商与 AWS 联合技术文章，缺少客户采用或分析师使用反馈的公开证据。
+    evidence_ids:
+    - ev-86d76bde4405c6ec
+  - gate: model
+    status: insufficient
+    reason: 公开材料未说明该能力如何定价、由谁付费或是否作为独立产品交付。
+    evidence_ids:
+    - ev-86d76bde4405c6ec
+  - gate: truth
+    status: insufficient
+    reason: 模型在真实告警上的准确率、人工复核边界与部署方式未披露，交付确定性尚不明确。
+    evidence_ids:
+    - ev-86d76bde4405c6ec
+  next_validation: 收集 TrendAI 官方产品页或客户案例中关于该安全模型准确率、部署方式与定价的公开说明。
+  market: ''
+  job: 安全分析师在调查告警时，需要从大量端点与安全遥测中区分真实攻击与正常运维活动，并给出可评估的解释。
+  job_en: During alert investigations, security analysts must distinguish real attacks from benign operations
+    across large volumes of endpoint and security telemetry and provide explanations that can be evaluated.
+  pain: 误报消耗分析师时间并拖慢调查，漏报则延迟响应；可疑关键词或进程名既可能是攻击也可能是正常管理操作。
+  pain_en: False positives consume analyst time and slow investigations, while missed threats delay response;
+    a suspicious keyword or process name may indicate either an attack or legitimate administration.
+  current_alternative: 分析师依赖规则告警与人工排查，或使用通用大模型处理遥测，但后者成本与延迟高且难以基于证据解释。
+  current_alternative_en: Analysts rely on rule-based alerts and manual triage, or use general-purpose
+    LLMs on telemetry, which are costly, slow, and hard to ground in evidence.
+  usage_reason: 推断：TrendAI 用定制较小模型在长上下文遥测上给出基于证据的解释，减少分析师逐条核对误报的步骤，因此安全团队会在告警量大、需要控制推理成本时选择它。
+  usage_reason_en: 'Inference: TrendAI uses customized smaller models to produce evidence-grounded explanations
+    over long-context telemetry, reducing the step of manually checking each false positive; security
+    teams would choose it when alert volume is high and inference cost must be controlled.'

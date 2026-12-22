@@ -1,6 +1,6 @@
 ---
 slug: ericsson-and-kddi-join-forces-to-enhance-5g-performance-with
-name: Ericsson and KDDI Join Forces to Enhance 5G Performance with AI-Ready Massive MIMO radio
+name: Ericsson
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiugFBVV95cUxPbjVLU29MeklS
 summary: Ericsson and KDDI Join Forces to Enhance 5G Performance with AI-Ready Massive MIMO radio varindia
 first_seen: '2026-12-22T03:21:08Z'
 last_seen: '2026-12-22T03:21:08Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# Ericsson and KDDI Join Forces to Enhance 5G Performance with AI-Ready Massive MIMO radio
+# Ericsson
 
 Ericsson and KDDI Join Forces to Enhance 5G Performance with AI-Ready Massive MIMO radio varindia
 
