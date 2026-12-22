@@ -40,3 +40,46 @@
   usage_reason_en: 'Inference: py-toolbox puts face search, liveness detection and deepfake detection
     components in one toolbox, cutting tool switching and manual aggregation for the verification desk;
     media verifiers who need to screen reader photos quickly would choose it for that.'
+- id: req-full-py-toolbox-2026-12-22
+  project_slug: py-toolbox
+  level: full
+  reviewed_at: '2026-12-22T03:50:48Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决读者照片盗用或深度伪造难以人工识别、多工具切换的问题；旧做法是人工比对和分别调用工具。仓库自述为核验台在照片进入发布流程前使用的工具箱，结构上成立，但属工作流推理。
+    evidence_ids:
+    - ev-d457db485e580093
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库自述和 65 个星标，缺少核验台的使用反馈、客户案例或部署记录，无法判断是否已进入实际审核流程。
+    evidence_ids:
+    - ev-d457db485e580093
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露付费路径，买方可能是媒体机构或审核平台，这是判断而非已验证事实；仓库自述未说明商业交付方式。
+    evidence_ids:
+    - ev-d457db485e580093
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明检测组件的判定阈值、误判处理和人工确认环节，核验结果能否确定性交付仍缺公开依据。
+    evidence_ids:
+    - ev-d457db485e580093
+  next_validation: 收集 py-toolbox 仓库的 README、issue 或发布说明，确认检测组件的判定阈值、误判处理方式以及人工确认环节。
+  market: ''
+  job: 媒体核验台编辑在读者投稿照片进入发布流程前，需要核验照片中的人脸是否盗用、是否为深度伪造，并据此决定是否放行。
+  job_en: A media verification desk editor must check whether a reader-submitted photo uses a stolen face
+    or is a deepfake before the photo enters the publishing workflow, and decide whether to release it.
+  pain: 读者照片可能盗用他人身份或由深度伪造生成，人工目检难以识别；核验台若分别调用人脸搜索、活体检测和伪造检测工具，还要自行汇总结果，增加操作负担。
+  pain_en: Reader photos may use stolen identities or be deepfake-generated, which manual inspection struggles
+    to catch; if the desk calls face search, liveness detection and forgery detection tools separately,
+    it must also aggregate the results, adding operational burden.
+  current_alternative: 核验台通常人工比对照片来源，或分别使用人脸搜索和伪造检测工具，再自行汇总判断。
+  current_alternative_en: Verification desks typically compare photo sources manually, or use face search
+    and forgery detection tools separately and then combine the judgments themselves.
+  usage_reason: 推断：py-toolbox 把人脸搜索、活体检测和深度伪造检测组件放进同一工具箱，减少核验台在多个工具间切换和手工汇总的步骤；需要快速筛查读者照片的媒体核验人员会因此选择它。
+  usage_reason_en: 'Inference: py-toolbox puts face search, liveness detection and deepfake detection
+    components in one toolbox, cutting tool switching and manual aggregation for the verification desk;
+    media verifiers who need to screen reader photos quickly would choose it for that.'

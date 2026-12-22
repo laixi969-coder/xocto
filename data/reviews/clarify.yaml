@@ -167,3 +167,47 @@
   usage_reason_en: 'Inference: Clarify directly takes in call and lead material and organizes it into
     customer records, cutting the manual transcription and CRM backfill after calls, so sales teams with
     frequent follow-ups would choose it after calls.'
+- id: req-full-clarify-2026-12-22
+  project_slug: clarify
+  level: full
+  reviewed_at: '2026-12-22T03:48:07Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决销售通话后整理记录与线索并补录 CRM 的需求，痛点具体且旧流程明确；但具体输入、动作与交付细节仍待核验，属工作流结构推理。
+    evidence_ids:
+    - ev-4ebab662f85d39fd
+  - gate: consensus
+    status: insufficient
+    reason: 仅有官网自述与入选早期名单的摘要，缺少客户案例、用户反馈或公开使用数据，无法判断销售团队是否已形成采用共识。
+    evidence_ids:
+    - ev-4ebab662f85d39fd
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、计费方式或买方，付费路径尚不明确；这是判断而非已验证事实，买方不清不取消真需求判定。
+    evidence_ids:
+    - ev-4ebab662f85d39fd
+  - gate: truth
+    status: insufficient
+    reason: 缺少可核验的交付结果与人工确认边界，无法确认整理后的记录是否准确可用，也无法判断承诺能否确定性交付。
+    evidence_ids:
+    - ev-4ebab662f85d39fd
+  next_validation: 收集 Clarify 官网的定价页或客户案例，核验其通话与线索整理的具体交付、人工确认边界及付费方式。
+  market: ''
+  job: 销售代表在每次客户通话或线索跟进后，需要把通话内容与潜在客户线索整理成可跟进的客户记录，并更新 CRM 中的客户信息与下一步动作。
+  job_en: After each customer call or lead follow-up, sales reps need to turn call content and prospect
+    leads into followable customer records and update CRM customer information and next steps.
+  pain: 公开材料仅说明销售团队需处理更新、跟进与管道卫生；通话记录与线索分散、手工摘录归类并补录 CRM 的负担属于工作流结构推理，尚无用户抱怨或案例直接佐证。
+  pain_en: Public material only states that GTM teams handle updates, follow-ups and pipeline hygiene;
+    the burden of scattered call notes and leads requiring manual transcription, categorization and CRM
+    backfill is a workflow-structure inference, not yet backed by user complaints or cases.
+  current_alternative: 销售手工记笔记、事后补录 CRM，或使用通用转录工具再人工整理；这是对旧流程的结构推理，公开材料未直接描述现有替代。
+  current_alternative_en: Salespeople take manual notes and backfill the CRM afterward, or use generic
+    transcription tools and organize output by hand; this is a structural inference about the old workflow,
+    not directly described in public material.
+  usage_reason: 推断：Clarify 作为 AI CRM 直接接收通话与线索材料并整理进客户记录，减少销售在通话后手工摘录和补录 CRM 的步骤，因此需要频繁跟进客户的销售团队会在通话后选择它；尚无用户反馈证实该动机。
+  usage_reason_en: 'Inference: As an AI CRM, Clarify directly takes in call and lead material and organizes
+    it into customer records, cutting the manual transcription and CRM backfill after calls, so sales
+    teams with frequent follow-ups would choose it after calls; no user feedback yet confirms this motive.'

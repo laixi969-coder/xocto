@@ -131,3 +131,49 @@
     coding agent produce a specification and proof during generation, moving correctness checks before
     delivery and reducing the burden of tracing defects afterward; teams with high correctness demands
     that already use coding agents would choose it for critical code changes.'
+- id: req-full-pdd-kit-2026-12-22
+  project_slug: pdd-kit
+  level: full
+  reviewed_at: '2026-12-22T03:50:38Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决编码代理改动关键代码时正确性难以确认的痛点，旧做法是人工评审与补测试，关键代码出错代价高；这是基于产品定位的工作流推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-21d2efb8a510f71b
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从252增至671只反映关注度，没有用户反馈、客户案例或讨论说明团队是否真的采用，强场景是否成立仍缺证据。
+    evidence_ids:
+    - ev-21d2efb8a510f71b
+    - ev-1b06f55fb26f56d3
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未披露定价或付费方，买方可能是对正确性要求高的工程团队，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-21d2efb8a510f71b
+  - gate: truth
+    status: insufficient
+    reason: 材料只有一句定位描述，未说明支持哪些语言、证明由谁检查，承诺能否确定性交付仍不清楚。
+    evidence_ids:
+    - ev-21d2efb8a510f71b
+  next_validation: 收集该开源仓库的 README 与 issue 讨论，确认它支持的语言、证明检查方式，以及是否有团队报告在真实代码库中使用。
+  market: ''
+  job: 软件工程师在让编码代理修改支付、并发、权限等关键代码前，要求代理先写出规格并给出形式化证明，再交付可验证的代码。
+  job_en: Before letting a coding agent change critical code such as payments, concurrency, or permissions,
+    software engineers require the agent to write a specification and a formal proof, then deliver verifiable
+    code.
+  pain: 编码代理生成的代码难以确认正确性，工程师只能逐行评审或事后补测试，关键代码出错代价高；公开材料只给出产品定位，未提供用户抱怨或案例，痛点强度属工作流推理。
+  pain_en: Code produced by coding agents is hard to confirm as correct; engineers must review line by
+    line or add tests after the fact, and errors in critical code are costly. Public material gives only
+    the product positioning, with no user complaints or cases, so pain intensity is a workflow inference.
+  current_alternative: 人工代码评审、单元测试，或由工程师手工编写形式化规格与证明。
+  current_alternative_en: Manual code review, unit tests, or engineers hand-writing formal specifications
+    and proofs.
+  usage_reason: 推断：相较人工评审与事后补测试，它让编码代理在生成阶段先产出规格与证明，把正确性检查前移到交付之前，减少工程师逐行核对和返工的负担，因此对正确性要求高的团队会在关键代码改动时选择它。
+  usage_reason_en: 'Inference: compared with manual review and after-the-fact testing, it has the coding
+    agent produce a specification and proof during generation, moving correctness checks before delivery
+    and reducing line-by-line verification and rework, so teams with high correctness demands would choose
+    it for critical code changes.'

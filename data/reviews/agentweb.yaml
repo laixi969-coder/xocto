@@ -41,3 +41,43 @@
   usage_reason_en: The material does not explain which concrete step the agent removes or which checkable
     result it improves, so it is not possible to judge which users would choose it and when; the 'action
     layer' description alone is not a usage reason.
+- id: req-full-agentweb-2026-12-22
+  project_slug: agentweb
+  level: full
+  reviewed_at: '2026-12-22T03:47:13Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它可能解决已登录网页中的重复操作，但公开材料只有一句定位语，未给出具体任务、痛点、输入与交付，无法确认价值结构。
+    evidence_ids:
+    - ev-19b43796dd707b50
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 AgentWeb 官方产品页或文档，核验其具体支持的后台流程、输入输出、人工确认与权限控制。
+  market: ''
+  job: 运营或行政人员在已登录的网页后台中处理订单、表单或客户记录时，让代理执行点击、填写和提交，并核对结果。
+  job_en: Operations or administrative staff working in signed-in web back offices use an agent to click,
+    fill and submit orders, forms or customer records, then verify the result.
+  pain: 公开材料只有一句“面向已登录网页的代理动作层”，没有用户痛点、旧流程或失败后果的描述；跨后台手工复制、录入与提交可能造成重复劳动，但这只是推断，不是材料支持的事实。
+  pain_en: The only public material is the phrase 'the action layer for agents across the signed-in web';
+    it contains no user pain, legacy workflow or consequence of failure. Repetitive manual copying, entry
+    and submission across back offices is only an inference, not a fact supported by the material.
+  current_alternative: 材料未说明现有替代方式；可能包括人工在浏览器中操作、浏览器自动化脚本或通用代理，但均未由公开证据证实。
+  current_alternative_en: The material does not state current alternatives; these may include manual browser
+    work, browser automation scripts or general-purpose agents, but none is confirmed by public evidence.
+  usage_reason: 材料未说明代理通过什么具体动作减少哪一步负担或改善哪项可核对结果，仅凭“动作层”描述无法判断哪类用户会在什么情况下选择它。
+  usage_reason_en: The material does not explain which concrete step the agent removes or which checkable
+    result it improves; the 'action layer' description alone cannot establish which users would choose
+    it and when.

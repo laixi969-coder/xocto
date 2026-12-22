@@ -194,3 +194,51 @@
     the agent follows while generating code, cutting the steps developers spend correcting output; developers
     already using coding agents for games who repeatedly get unusable output would adopt it at project
     setup or when editing code.'
+- id: req-full-gamedev-craft-2026-12-22
+  project_slug: gamedev-craft
+  level: full
+  reviewed_at: '2026-12-22T03:49:12Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决游戏开发者用 AI 编码代理写游戏代码时缺少领域约束的需求，痛点是代理输出偏离游戏开发惯例需反复纠正；公开材料称指南来自真实游戏构建与发布经验，旧做法是手写提示或查文档，属工作流结构推理。
+    evidence_ids:
+    - ev-091f378f447d93f3
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 181 增至 296 只说明关注度上升，未提供用户反馈、采用规模或持续使用证据，无法判断是否已进入开发者工作流。
+    evidence_ids:
+    - ev-091f378f447d93f3
+    - ev-0b23b02f837dce42
+  - gate: model
+    status: insufficient
+    reason: 作为开源项目未披露定价、赞助或商业支持路径，买方可能是个人开发者或游戏团队，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-091f378f447d93f3
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明指南覆盖的引擎、版本、兼容性与人工审核边界，无法核验代理据此生成的代码是否可运行。
+    evidence_ids:
+    - ev-091f378f447d93f3
+  next_validation: 收集 gamedev-craft 仓库 README、issue 与 discussion，核验其技能指南覆盖的引擎、使用方式及用户反馈。
+  market: ''
+  job: 游戏开发者在用 Claude Code、Codex 等 AI 编码代理编写或修改游戏代码时，把 gamedev-craft 提供的游戏开发技能与指南交给代理，让代理按游戏开发惯例实现并交付可运行的游戏代码。
+  job_en: Game developers using AI coding agents such as Claude Code or Codex hand gamedev-craft's game
+    development skills and guidelines to the agent so it implements game code following game development
+    conventions and delivers runnable game code.
+  pain: 公开材料只说明这些指南来自“构建并发布真实游戏的经验”，未直接描述用户痛点；结构推理是：通用编码代理缺少游戏开发领域约束，容易产出不符合游戏循环、引擎惯例或可运行性要求的代码，开发者需反复纠正。
+  pain_en: The public material only says the guidelines come from lessons of building and shipping real
+    games and does not state user pain directly; the structural inference is that general coding agents
+    lack game development constraints and produce code that misses game loop, engine conventions or runnability,
+    forcing repeated correction.
+  current_alternative: 公开材料未说明现有替代方式；结构推理下的旧做法是开发者每次在提示中手写游戏开发要求，或查阅引擎文档后逐条纠正代理输出。
+  current_alternative_en: The public material does not describe current alternatives; under structural
+    inference the old practice is developers hand-writing game development requirements in each prompt
+    or consulting engine docs and correcting agent output line by line.
+  usage_reason: 推断：相较每次手写提示，gamedev-craft 把游戏开发技能与指南作为可复用材料直接提供给代理，减少开发者重复描述实现约束和逐条纠正输出的步骤，因此正在用编码代理做游戏、又缺少领域约束的用户会尝试它。
+  usage_reason_en: 'Inference: compared with hand-writing prompts each time, gamedev-craft supplies reusable
+    game development skills and guidelines directly to the agent, cutting the steps of restating implementation
+    constraints and correcting output, so developers using coding agents for games without domain constraints
+    would try it.'

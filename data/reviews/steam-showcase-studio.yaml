@@ -208,3 +208,46 @@
   usage_reason_en: 'Inference: versus manual cutout plus layout, the product merges cutout, layout, and
     export into one local workbench, removing tool-switching steps, so players wanting a quick profile
     refresh might try it; but no public feedback or case supports this motive.'
+- id: req-full-steam-showcase-studio-2026-12-22
+  project_slug: steam-showcase-studio
+  level: full
+  reviewed_at: '2026-12-22T03:51:22Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开证据只涉及 Steam 平台本身，未说明展示页制作的具体痛点、频率或不解决的后果；产品能力不能替代痛点证据，价值结构尚无法成立。
+    evidence_ids:
+    - ev-5a028b2d603ba616
+    - ev-f5fb15c1739a89df
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Steam Showcase Studio 的官方产品页、仓库 README 与 issue/discussion，核验目标用户、展示图制作流程及用户反馈。
+  market: ''
+  job: Steam 玩家在本地网页工作台中搭建个人资料展示页，AI 对动漫风格素材做角色抠图，产出可直接嵌入 Steam 资料的展示图；工具同时暴露 MCP Server 接口供外部 AI Agent
+    调用。
+  job_en: Steam players build a profile showcase page in a local web workbench, use AI to cut out anime-style
+    character art, and produce showcase images embeddable in Steam profiles; the tool also exposes an
+    MCP Server for external AI agents.
+  pain: 公开材料未说明 Steam 玩家在制作展示图时遇到的具体痛点、发生频率或不解决的后果；现有证据只涉及 Steam 平台本身，未涉及展示页制作流程。
+  pain_en: Public materials do not describe the specific pain, frequency, or consequence Steam players
+    face when making showcase images; the evidence only concerns the Steam platform itself, not the showcase-building
+    workflow.
+  current_alternative: 公开材料未说明用户目前如何制作 Steam 展示图，也未记录任何既有替代做法或 workaround。
+  current_alternative_en: Public materials do not show how users currently make Steam showcase images
+    or record any existing alternative or workaround.
+  usage_reason: 推断：若用户需要动漫风格抠图并嵌入 Steam 资料，本地工作台可省去手动抠图与排版步骤；但公开材料未说明哪类用户会在什么情况下选择它，也未提供用户反馈或案例支持。
+  usage_reason_en: 'Inference: if users need anime-style cutouts embedded in Steam profiles, a local workbench
+    could save manual cutout and layout steps; but public materials do not show which users would choose
+    it or when, and no user feedback or case supports this.'

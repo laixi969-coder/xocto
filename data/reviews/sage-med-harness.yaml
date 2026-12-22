@@ -426,3 +426,54 @@
   usage_reason_en: 'Inference: versus hand-assembled tooling, the product folds capability discovery,
     component assembly and task-result feedback into one loop, cutting the burden of building evaluation
     and correction steps, so teams iterating specialty agents quickly would choose it early in development.'
+- id: req-full-sage-med-harness-2026-12-22
+  project_slug: sage-med-harness
+  level: full
+  reviewed_at: '2026-12-22T03:51:08Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决医学 AI 工程师为科室搭建专科智能体时组件复用与任务反馈迭代的需求；公开材料仅给出定位，痛点强度属工作流结构推理，尚无用户抱怨或案例佐证，但任务、旧做法与不解决的后果可还原。
+    evidence_ids:
+    - ev-56db44104798a316
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从 91 缓慢升至 97，说明有开发者关注，但收藏属关注度而非持续采用；公开材料无 issue、讨论或部署记录，无法判断目标用户是否真正把它留在工作流里。
+    evidence_ids:
+    - ev-56db44104798a316
+    - ev-2b2d46b39c024599
+  - gate: model
+    status: insufficient
+    reason: 这是开源组件库，公开材料无定价、无客户或采购记录；付费方可能是医院信息科、医疗 AI 公司或开源赞助，属判断而非已验证事实，存在仅靠关注度而无付费路径的风险。
+    evidence_ids:
+    - ev-56db44104798a316
+  - gate: truth
+    status: insufficient
+    reason: 公开材料只有一句定位，缺少部署文档、可复现示例与临床安全边界说明，无法核对“任务反馈驱动修正”能否稳定交付，医疗场景下的人工复核与合规边界亦未披露。
+    evidence_ids:
+    - ev-56db44104798a316
+  next_validation: 追踪该仓库的 issue、discussion 与 README/部署文档，确认是否有团队在具体科室任务上实际部署并替代了自建编排与评测脚本。
+  market: ''
+  job: 医学 AI 工程师或临床信息系统开发者在为某科室搭建专科智能体时，需要把分散的模型、工具与临床任务串成可运行流程，并用真实任务执行结果反复修正智能体行为，最终交付可部署到科室的组件组合。
+  job_en: A medical AI engineer or clinical informatics developer building a specialty agent for a department
+    must wire scattered models, tools and clinical tasks into a runnable pipeline, then use real task
+    outcomes to iteratively correct agent behavior and deliver a deployable component set.
+  pain: 公开材料只给出产品定位（发现能力、组装智能体、以任务反馈改进），未提供用户抱怨或案例；从工作流结构推断，痛点是医疗智能体开发中组件复用与评测反馈回路缺失，导致每次迭代都要重写集成与评估脚本，临床任务上的错误难以被系统性发现和修正。
+  pain_en: Public materials only state the positioning (discover capabilities, build agents, improve via
+    task feedback) with no user complaints or cases; inferred from workflow structure, the pain is the
+    missing reuse and evaluation-feedback loop in medical agent development, forcing teams to rewrite
+    integration and eval scripts each iteration and leaving clinical-task errors hard to surface and fix
+    systematically.
+  current_alternative: 公开材料未说明现有替代；结构上推断开发者目前用通用 agent 框架（如 LangChain 类工具编排）加自建评测脚本、或直接调用通用大模型 API 手工拼接，医疗领域组件与反馈回路需自行搭建。
+  current_alternative_en: Public materials do not name current alternatives; structurally inferred, developers
+    today stitch generic agent frameworks (tool-orchestration libraries) with self-built eval scripts,
+    or call general LLM APIs directly, assembling medical-domain components and feedback loops by hand.
+  usage_reason: 推断：相较自建编排与评测脚本，该组件库把可发现的医疗能力组件与“任务结果→反馈→修正”回路打包，开发者可直接组装而非从零写集成与评估代码，减少每轮迭代的重复搭建；因此正在为具体科室做智能体原型、且缺少评测闭环的医学
+    AI 工程师会在迭代阶段选择它。
+  usage_reason_en: 'Inference: versus hand-built orchestration and eval scripts, the component ecosystem
+    packages discoverable medical capability components with a task-outcome-to-feedback-to-correction
+    loop, so developers assemble rather than write integration and evaluation code from scratch, cutting
+    repeated setup per iteration; medical AI engineers prototyping a department agent without an eval
+    loop would pick it during iteration.'

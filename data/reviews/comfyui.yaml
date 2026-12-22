@@ -91,3 +91,52 @@
     parameters and outputs into a repeatable workflow that runs 100% locally on owned hardware, cutting
     repeated setup, manual asset handoffs and cloud uploads, so production teams needing reproducible
     assets and local data control would consider it.'
+- id: req-full-comfyui-2026-12-22
+  project_slug: comfyui
+  level: full
+  reviewed_at: '2026-12-22T03:48:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决复杂扩散模型流程难以复现和批量执行的问题：节点图把多步骤生成组织成可重复管线，公开材料明确面向需要控制每个模型、参数和输出的视觉专业人士，价值结构成立。
+    evidence_ids:
+    - ev-072249c89bd2dbe9
+    - ev-059775d9d89ee7fc
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有产品定位与下载入口，缺少用户评价、客户案例或持续使用数据，无法确认制作团队是否已形成稳定采用；关注度不能替代采用证据。
+    evidence_ids:
+    - ev-072249c89bd2dbe9
+    - ev-059775d9d89ee7fc
+  - gate: model
+    status: insufficient
+    reason: 开源引擎免费且可本地运行，Comfy Cloud 提供浏览器 GPU 运行，但公开材料未披露云服务定价、付费客户或采购记录，收入模式尚未核验。
+    evidence_ids:
+    - ev-059775d9d89ee7fc
+    - ev-32779d4e32dc7d90
+  - gate: truth
+    status: insufficient
+    reason: 本地运行与可复现管线同素材生产目标一致，但缺少实际交付结果、人工确认边界和长期使用证据，承诺能否确定性交付仍待公开材料补充。
+    evidence_ids:
+    - ev-072249c89bd2dbe9
+    - ev-059775d9d89ee7fc
+  next_validation: 追踪 ComfyUI 官方 公开代码仓库 仓库的 release notes 与 issue 讨论，核验节点管线能否稳定复现并交付图像、视频或音频结果。
+  market: ''
+  job: 视觉内容制作人员或技术美术在需要批量生成、复现图像、视频或音频素材时，把扩散模型的多步骤流程连成节点图，在本地 Windows 或浏览器中运行并导出可重复执行的成品。
+  job_en: Visual content producers or technical artists batch-generate and reproduce image, video or audio
+    assets by wiring diffusion-model steps into a node graph, running it locally on Windows or in the
+    browser, and exporting repeatable outputs.
+  pain: 公开材料强调对每个模型、每个参数和每个输出的控制；单次提示词难以稳定复现复杂生成流程，多步骤素材生产容易依赖手工重复操作，团队也难以共享同一套参数与流程。
+  pain_en: Public materials emphasize control over every model, parameter and output; one-off prompts
+    make complex generation hard to reproduce, multi-step asset production relies on manual repetition,
+    and teams struggle to share the same parameters and workflow.
+  current_alternative: 使用脚本、通用图像生成界面或手工拼接多个模型工具，分别完成生成、参数调整和导出；Comfy Cloud 则提供无需安装的浏览器运行方式作为补充。
+  current_alternative_en: Using scripts, generic image-generation interfaces or manually chaining several
+    model tools for generation, parameter adjustment and export; Comfy Cloud offers a no-install browser
+    option as a complement.
+  usage_reason: 推断：相较脚本或单次提示词，节点图把模型步骤、参数和输出连接成可重复运行的流程，减少重复搭建和手工传递素材的步骤；需要稳定复现素材的制作团队会因此选择它。
+  usage_reason_en: 'Inference: compared with scripts or one-off prompts, a node graph connects model steps,
+    parameters and outputs into a repeatable workflow, reducing repeated setup and manual asset handoffs,
+    so production teams needing reproducible assets would choose it.'

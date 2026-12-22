@@ -82,29 +82,29 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + commercial validation · 2026-12-21</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-22</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Public materials do not state the prior workflow directly; by workflow inference, users currently rely on built-in PowerShell/cmd, WSL, or Git Bash for commands, generic web scrapers or manual copy-paste for page content, and hand-written MCP adapter scripts.</dd></div>
+      <div><dt>What it replaces</dt><dd>The implied alternative is letting Claude Code, Codex, or Cursor call the native Windows shell and generic web-fetch tools directly; materials do not show whether users previously used other MCP servers or web extractors.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>MCP is turning local tools into agent-callable endpoints, but Windows lacks a lightweight standalone bridge. Entry: package common CLI utilities and web scrapers as per-tool-pack MCP endpoints for Windows developers, priced per tool pack rather than per seat, replacing the three-step terminal-plus-script-plus-server flow.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: compared with using a system shell, a separate web scraper, and a hand-written MCP adapter, fastsh bundles command execution, web distillation, and an MCP server in one Rust .exe, removing multi-tool setup and adapter scripting on Windows and offering benchmark-checkable command speed; it targets developers running Claude Code, Codex, or Cursor on Windows who need agents to call local tools.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: compared with letting the agent call the native shell and fetch raw pages, fastsh ships as a single standalone Rust .exe offering native command execution, structured web extraction, and an MCP endpoint, cutting per-command startup overhead and raw-page context load; Windows developers running Claude Code, Codex, or Cursor who frequently execute commands or read web pages would choose it for that reason.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>Developers running AI coding agents such as Claude Code, Codex, or Cursor on Windows 10/11 use fastsh, a standalone .exe, to execute local shell commands, distill web pages into structured content, and expose MCP tool endpoints so the agent receives immediate command output and structured summaries.</p>
-      <p>Public materials position fastsh as a faster shell and MCP server for Windows with official benchmarks and an independent 24-task test; this implies friction in slow command startup, verbose web output, or tool wiring when AI agents run local commands on Windows, though no user-reported pain intensity or cost of not adopting is published.</p>
-      <strong>Investigate further</strong>
+      <p>Developers running AI coding agents such as Claude Code, Codex, or Cursor on Windows 10/11 use fastsh&#39;s command runner, web distiller, and MCP server so the agent can execute local shell commands and extract structured web content.</p>
+      <p>Public materials position fastsh as a faster shell for AI agents on Windows, with official benchmarks and an independent 24-task test; by structural inference, native Windows shell startup and agent tool-call overhead slow each agent command round, and raw web pages inflate agent context.</p>
+      <strong>Worth trying</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>A standalone Rust .exe for Windows 10/11 that runs local commands, extracts structured web content, and exposes an MCP server endpoint for AI agents. Users get instant command output, distilled summaries, and a callable tool interface. Specific interaction flows and delivery details remain to be verified.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with using a system shell, a separate web scraper, and a hand-written MCP adapter, fastsh bundles command execution, web distillation, and an MCP server in one Rust .exe, removing multi-tool setup and adapter scripting on Windows and offering benchmark-checkable command speed; it targets developers running Claude Code, Codex, or Cursor on Windows who need agents to call local tools.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with letting the agent call the native shell and fetch raw pages, fastsh ships as a single standalone Rust .exe offering native command execution, structured web extraction, and an MCP endpoint, cutting per-command startup overhead and raw-page context load; Windows developers running Claude Code, Codex, or Cursor who frequently execute commands or read web pages would choose it for that reason.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -118,9 +118,12 @@
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">Consensus</span>
-            <strong>Supported</strong>
+            <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://github.com/QwinkleTee/fastsh" target="_blank" rel="noopener">fastsh · 2026-12-06 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-21</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-22</p>
       </div>
     </div>
   </section>
@@ -241,7 +244,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1246 in AI + Dev →
+        1262 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -333,7 +336,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4220 cases · 178 business reads</span>
+    <span>4297 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-22</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

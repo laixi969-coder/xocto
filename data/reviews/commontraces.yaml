@@ -40,3 +40,49 @@
   usage_reason_en: 'Inference: commontraces centralizes upload into one entry point, so developers can
     contribute logs without building a publishing pipeline, and researchers get trajectories closer to
     real usage than synthetic data; they would choose it when real agent data is needed.'
+- id: req-full-commontraces-2026-12-22
+  project_slug: commontraces
+  level: full
+  reviewed_at: '2026-12-22T03:48:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决真实 agent 运行日志分散、研究者难以获取的需求，痛点是开发者自建脱敏与发布流程成本高；上传即贡献的交付路径清晰，属工作流结构推理，尚无用户采用证据。
+    evidence_ids:
+    - ev-882d8bfbc35ec331
+  - gate: consensus
+    status: insufficient
+    reason: 仅有官网一句上传号召，缺少持续上传量、日志被研究使用的公开记录或社区讨论，无法判断开发者是否形成贡献习惯。
+    evidence_ids:
+    - ev-882d8bfbc35ec331
+  - gate: model
+    status: insufficient
+    reason: 公开材料未说明谁付费、日志授权归属或贡献者回报；可能是研究者或机构付费、也可能是纯社区捐赠，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-882d8bfbc35ec331
+  - gate: truth
+    status: insufficient
+    reason: 日志脱敏、隐私合规与数据质量筛选机制均未披露，无法确认上传后能否确定性交付可用且合规的研究数据。
+    evidence_ids:
+    - ev-882d8bfbc35ec331
+  next_validation: 追踪 commontraces 官网或公开仓库中关于日志脱敏、数据授权与贡献者回报的说明文档。
+  market: ''
+  job: 开源模型研究者需要大量真实 agent 运行轨迹来训练与评测模型，而 agent 开发者手里有这些日志，需要一个低成本的集中上传入口把日志贡献出去。
+  job_en: Open-source model researchers need large volumes of real agent run trajectories to train and
+    evaluate models, while agent developers hold those logs and need a low-cost centralized upload entry
+    to contribute them.
+  pain: 真实 agent 轨迹分散在各开发者本地，研究者难以获取；开发者若要自行整理、脱敏并公开发布日志，需自建发布流程，成本高，因此多数日志从未流出。
+  pain_en: Real agent trajectories are scattered across developers' machines and hard for researchers
+    to obtain; developers who want to publish logs must build their own sanitizing and publishing pipeline,
+    so most logs never leave private storage.
+  current_alternative: 研究者依赖公开基准、合成数据或零散开源仓库中的少量轨迹；开发者通常不公开日志，或只在个人仓库中零星发布。
+  current_alternative_en: Researchers rely on public benchmarks, synthetic data, or a few trajectories
+    in scattered open repositories; developers usually keep logs private or publish them sporadically
+    in personal repos.
+  usage_reason: 推断：commontraces 把上传收敛为单一入口，开发者不必自建脱敏与发布流程即可贡献日志，研究者则获得比合成数据更贴近真实使用的轨迹，因此需要真实 agent 数据的研究者与愿意贡献的开发者会在该场景下选择它。
+  usage_reason_en: 'Inference: commontraces collapses contribution into a single upload entry, so developers
+    avoid building their own sanitizing and publishing pipeline, and researchers get trajectories closer
+    to real usage than synthetic data; researchers needing real agent data and developers willing to contribute
+    would choose it in that situation.'

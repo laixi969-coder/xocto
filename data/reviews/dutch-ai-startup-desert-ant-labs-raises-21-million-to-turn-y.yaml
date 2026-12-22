@@ -38,3 +38,42 @@
   usage_reason: 缺少工作流与交付描述，无法判断用户为何选择手机算力而非现有方案。
   usage_reason_en: Without a workflow or deliverable description, it is impossible to judge why users
     would choose phone compute over existing options.
+- id: req-full-dutch-ai-startup-desert-ant-labs-raises-21-million-to-turn-y-2026-12-22
+  project_slug: dutch-ai-startup-desert-ant-labs-raises-21-million-to-turn-y
+  level: full
+  reviewed_at: '2026-12-22T03:48:48Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 仅有融资标题，未说明手机算力承接什么任务、解决什么痛点、替代什么旧做法，连需求与痛点都写不出来，故判需求不成立。
+    evidence_ids:
+    - ev-6c03a5977eadc779
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Desert Ant Labs 官网或产品文档，确认手机算力具体承接的任务、输入数据、交付形态与定价。
+  market: ''
+  job: 候选材料只有融资标题，未说明谁在什么情况下、处理什么数据、用手机算力完成什么任务。
+  job_en: The candidate material is only a funding headline; it does not state who, in what situation,
+    processes what data, or completes what task with phone compute.
+  pain: 未说明现有算力方案在成本、延迟、隐私或部署上的具体痛点，无法确认用户为何难受。
+  pain_en: No specific pain point in cost, latency, privacy, or deployment of current compute options
+    is stated, so user discomfort cannot be confirmed.
+  current_alternative: 未说明用户目前用云服务器、边缘设备、本地 PC 还是其他方式替代。
+  current_alternative_en: It is not stated whether users currently rely on cloud servers, edge devices,
+    local PCs, or another alternative.
+  usage_reason: 缺少输入、动作与交付描述，无法判断用户为何选择手机算力而非现有方案；现有证据均为沙漠百科与通用 AI 站点，与该项目无关。
+  usage_reason_en: Without input, action, and deliverable descriptions, it is impossible to judge why
+    users would choose phone compute over existing options; all evidence is desert encyclopedia or generic
+    AI sites unrelated to the project.

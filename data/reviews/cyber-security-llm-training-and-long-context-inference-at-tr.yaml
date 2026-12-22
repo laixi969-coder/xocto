@@ -40,3 +40,48 @@
   usage_reason_en: 'Inference: TrendAI uses customized smaller models to produce evidence-grounded explanations
     over long-context telemetry, reducing the step of manually checking each false positive; security
     teams would choose it when alert volume is high and inference cost must be controlled.'
+- id: req-full-cyber-security-llm-training-and-long-context-inference-at-tr-2026-12-22
+  project_slug: cyber-security-llm-training-and-long-context-inference-at-tr
+  level: full
+  reviewed_at: '2026-12-22T03:48:21Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决安全分析师在大量遥测中区分攻击与正常运维、减少误报并加快调查的需求，痛点具体且不采用有漏报代价；交付为可评估的解释，属工作流结构推理。
+    evidence_ids:
+    - ev-86d76bde4405c6ec
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 TrendAI 与 AWS 联合技术文章，缺少客户采用、分析师使用反馈或持续使用的公开证据，强场景存在但共识未核验。
+    evidence_ids:
+    - ev-86d76bde4405c6ec
+  - gate: model
+    status: insufficient
+    reason: 公开材料未说明该能力如何定价、由谁付费或是否作为独立产品交付；推断买方为安全团队所属企业，属判断而非已验证事实。
+    evidence_ids:
+    - ev-86d76bde4405c6ec
+  - gate: truth
+    status: insufficient
+    reason: 模型在真实告警上的准确率、人工复核边界与部署方式未披露，承诺能否确定性交付尚不明确。
+    evidence_ids:
+    - ev-86d76bde4405c6ec
+  next_validation: 收集 TrendAI 官方产品页或客户案例中关于该安全模型准确率、部署方式与定价的公开说明。
+  market: ''
+  job: 安全分析师在调查告警时，把大量端点与安全遥测交给模型，判断活动是真实攻击还是正常运维，并得到可评估、可据以行动的解释。
+  job_en: During alert investigations, security analysts feed large volumes of endpoint and security telemetry
+    to a model to decide whether activity is a real attack or benign operations, and receive explanations
+    they can evaluate and act on.
+  pain: 误报消耗分析师时间并拖慢调查，漏报则延迟响应；可疑关键词或进程名既可能是攻击也可能是正常管理操作，通用大模型处理海量遥测还有成本与延迟问题。
+  pain_en: False positives consume analyst time and slow investigations, while missed threats delay response;
+    a suspicious keyword or process name may be either an attack or legitimate administration, and general-purpose
+    LLMs face cost and latency limits on large telemetry volumes.
+  current_alternative: 分析师依赖规则告警与人工排查，或把遥测交给通用大模型，但后者成本与延迟高、难以基于所给证据解释判断。
+  current_alternative_en: Analysts rely on rule-based alerts and manual triage, or feed telemetry to general-purpose
+    LLMs, which are costly, slow, and hard to ground in the supplied evidence.
+  usage_reason: 推断：相较逐条人工核对规则告警，定制较小模型在长上下文遥测上直接给出基于证据的判断与解释，减少分析师自行拼接上下文的步骤，因此告警量大、需控制推理成本的安全团队会在调查时选择它。
+  usage_reason_en: 'Inference: compared with manually checking each rule-based alert, customized smaller
+    models produce evidence-grounded judgments and explanations over long-context telemetry, removing
+    the step of assembling context by hand; security teams facing high alert volume and inference-cost
+    constraints would choose it during investigations.'

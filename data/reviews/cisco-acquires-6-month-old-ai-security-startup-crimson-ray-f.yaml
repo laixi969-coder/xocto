@@ -40,3 +40,44 @@
   usage_reason_en: 'Inference: if Crimson Ray reduces manual screening in alert triage, security operations
     teams might choose it; however, the available material gives no functional detail, so the specific
     action and result cannot be confirmed.'
+- id: req-full-cisco-acquires-6-month-old-ai-security-startup-crimson-ray-f-2026-12-22
+  project_slug: cisco-acquires-6-month-old-ai-security-startup-crimson-ray-f
+  level: full
+  reviewed_at: '2026-12-22T03:48:05Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 材料只给出公司类别与收购事实，未说明它接收什么安全数据、执行什么分析、交付什么结果，连具体任务与痛点都无法还原，价值关无法判断。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪思科或 Splunk 官方公告与产品文档中关于 Crimson Ray 的功能说明、集成方式与客户使用记录，确认其接收的安全数据、执行的分析动作与交付结果。
+  market: ''
+  job: 安全运营团队在告警与日志中识别真实威胁并决定处置优先级；但 Crimson Ray 具体处理哪类安全数据、执行哪一步分析，公开材料未说明。
+  job_en: Security operations teams identify real threats and decide response priority from alerts and
+    logs; but which security data Crimson Ray ingests and which analysis step it performs is not stated
+    in public materials.
+  pain: 现有证据只有“AI 安全初创公司、成立约六个月、被思科并入 Splunk”这一收购事实，未说明它针对告警噪声、日志分析还是其他环节，痛点无法从公开材料中还原。
+  pain_en: The only evidence is the acquisition fact that it is an AI security startup about six months
+    old, folded into Splunk by Cisco; it does not say whether it targets alert noise, log analysis or
+    another step, so the pain cannot be reconstructed from public materials.
+  current_alternative: 安全团队通常使用 SIEM、EDR 等平台加人工分析处理告警，但 Crimson Ray 替代其中哪一步未被披露；现有证据中的词典与颜色条目、通用 AI 助手页面均与该产品无关。
+  current_alternative_en: Security teams typically use SIEM, EDR and manual analysis to handle alerts,
+    but which step Crimson Ray replaces is not disclosed; the dictionary and color entries and generic
+    AI assistant pages in the evidence are unrelated to the product.
+  usage_reason: 无法说明。公开材料未提供任何功能细节或用户反馈，无法判断安全团队会因哪项具体动作或可核对结果选择它；被思科收购只说明买方关注，不构成使用理由。
+  usage_reason_en: Cannot be stated. Public materials give no functional detail or user feedback, so it
+    is impossible to say which concrete action or checkable result would make a security team choose it;
+    the Cisco acquisition shows buyer attention, not a usage reason.

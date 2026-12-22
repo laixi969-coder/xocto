@@ -83,21 +83,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-21</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-22</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Public materials do not describe the current alternative; structurally, teams typically maintain separate evaluation scripts per dimension or use existing single-dimension benchmarks and manually aggregate results.</dd></div>
+      <div><dt>What it replaces</dt><dd>Public material does not describe the prior workflow directly; inferred from positioning, the alternative is teams building or stitching together separate evaluation scripts and benchmarks for each of the four dimensions.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>The world-model space is shifting from single-capability demos to unified multi-task evaluation, making the evaluation layer shared infrastructure for model vendors and downstream teams; the entry point is packaging this into a per-quarter SaaS reporting service for robotics and video-generation companies rather than staying at the academic open-source tier.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: compared with maintaining multiple scripts and manually aggregating, WorldAAKit takes one candidate model through a unified entry point, runs standard test sets across four dimensions, and outputs a unified scorecard, reducing per-dimension stitching and protocol alignment; teams that need to compare multiple world models under one protocol would choose it during selection or iteration.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: instead of maintaining multiple self-built scripts, a user submits one candidate model and the toolkit runs all four standard test suites and returns a unified scorecard, removing per-dimension setup and metric alignment so cross-model comparisons are directly checkable; research teams doing model selection or iteration comparisons would choose it when they need a one-shot side-by-side comparison.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>A world-model researcher or multimodal AI engineer, when selecting, iterating on, or reporting a candidate world model, must evaluate its visual understanding, video generation, interactive response, and robotic control performance and produce a comparable scorecard.</p>
-      <p>Public materials show the toolkit covers four evaluation dimensions but do not state user pain directly; by workflow inference, these dimensions usually involve different input formats, metrics, and runtimes, so building separate scripts creates duplicated engineering, inconsistent protocols, and hard-to-compare results, leaving selection conclusions hard to reproduce or compare.</p>
+      <p>A world-model researcher or multimodal AI engineer evaluating a candidate world model for selection or iteration must assess visual understanding, video generation, interactive world response and robotic control together, then compare candidates side by side.</p>
+      <p>Public material shows the toolkit spans four very different evaluation dimensions; by inference, the old approach requires separate scripts and benchmarks per dimension, producing inconsistent metrics and costly, error-prone cross-model comparison. No public user complaints or frequency data are given.</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -105,7 +105,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>World-model teams building separate evaluation pipelines for visual understanding, video generation, interactive response, and robotic control now have a unified toolkit that runs all four dimensions on one model and outputs a comparable scorecard in a single pass.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with maintaining multiple scripts and manually aggregating, WorldAAKit takes one candidate model through a unified entry point, runs standard test sets across four dimensions, and outputs a unified scorecard, reducing per-dimension stitching and protocol alignment; teams that need to compare multiple world models under one protocol would choose it during selection or iteration.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: instead of maintaining multiple self-built scripts, a user submits one candidate model and the toolkit runs all four standard test suites and returns a unified scorecard, removing per-dimension setup and metric alignment so cross-model comparisons are directly checkable; research teams doing model selection or iteration comparisons would choose it when they need a one-shot side-by-side comparison.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -122,6 +122,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://worldaa.sii.sh.cn/" target="_blank" rel="noopener">WorldAAKit · 2026-12-08 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -158,7 +161,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-21</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-22</p>
       </div>
     </div>
   </section>
@@ -227,7 +230,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1246 in AI + Dev →
+        1262 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +322,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4220 cases · 178 business reads</span>
+    <span>4297 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-22</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

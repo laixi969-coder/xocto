@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-21</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-22</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>人工用搜索引擎反向搜图，或逐平台翻查账号与照片。</dd></div>
+      <div><dt>替代了什么</dt><dd>人工用搜索引擎反向搜图，或逐平台翻查账号与照片，再凭经验判断对方是否可信。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势：模特照片被盗用正从人工搜图转向面部搜索加深度伪造检测。切入：可从经纪公司的“盗图溯源与假机构识别”环节进入，按查询次数或年度监测收费；但需先确认该包是否真正集成了可用的检测能力。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：若该包能接入面部搜索与深度伪造检测，经纪公司可把逐平台人工翻查改为一次查询定位盗图来源并据此判断对方真伪，因此会在发现盗图时选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集该仓库的部署文档或可复现实测，确认面部搜索与深度伪造检测是否真正集成并可用。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较逐平台人工翻查，该包把面部搜索与深度伪造检测组件接入 Laravel 站点，让经纪公司用一张作品照发起查询、定位复用来源并辅助判断对方真伪，减少逐平台检索与人工比对的步骤，因此会在发现盗图时选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪该仓库的 README/部署文档与 issue、discussion，确认面部搜索与深度伪造检测组件是否已实际集成并可复现运行，以及是否出现使用者反馈或客户案例。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>模特或经纪公司在发现照片被假经纪公司冒用后，用该 Laravel 包接入面部搜索与深度伪造检测，查找盗图来源并判断对方是否为假经纪公司。</p>
-      <p>假经纪公司盗用模特照片招揽客户，模特与经纪公司难以追踪照片流向，也难以辨别对方真伪。</p>
+      <p>模特或经纪公司在发现自己的照片被陌生“经纪公司”冒用招揽客户时，需要把已发布的作品照作为输入，查清照片被哪些账号或网站使用，并判断对方是否为假经纪公司，以便投诉下架或提醒客户。</p>
+      <p>公开材料称假经纪公司会复用模特照片；对模特而言，冒用会带来身份被冒充、客户被误导和名誉受损，而照片流向分散在多个平台，人工难以逐一发现和取证。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决模特照片被假经纪公司盗用后难以溯源与辨伪的问题，旧做法是人工反向搜图，痛点具体；交付是面部搜索与深度伪造检测结果，属结构推理。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：若该包能接入面部搜索与深度伪造检测，经纪公司可把逐平台人工翻查改为一次查询定位盗图来源并据此判断对方真伪，因此会在发现盗图时选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集该仓库的部署文档或可复现实测，确认面部搜索与深度伪造检测是否真正集成并可用。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决模特照片被假经纪公司冒用后难以溯源与辨伪的问题：旧做法是人工反向搜图并逐平台翻查，冒用会误导客户并损害模特名誉，痛点具体且不处理的代价明确；此为基于仓库说明的工作流结构推理。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较逐平台人工翻查，该包把面部搜索与深度伪造检测组件接入 Laravel 站点，让经纪公司用一张作品照发起查询、定位复用来源并辅助判断对方真伪，减少逐平台检索与人工比对的步骤，因此会在发现盗图时选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪该仓库的 README/部署文档与 issue、discussion，确认面部搜索与深度伪造检测组件是否已实际集成并可复现运行，以及是否出现使用者反馈或客户案例。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,31 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决模特照片被假经纪公司盗用后难以溯源与辨伪的问题，旧做法是人工反向搜图，痛点具体；交付是面部搜索与深度伪造检测结果，属结构推理。</p>
+          <p>它解决模特照片被假经纪公司冒用后难以溯源与辨伪的问题：旧做法是人工反向搜图并逐平台翻查，冒用会误导客户并损害模特名誉，痛点具体且不处理的代价明确；此为基于仓库说明的工作流结构推理。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仅有仓库星标与分叉，无用户反馈或客户案例，场景认可度与持续使用未核验。</p>
+          <p>公开材料只有仓库说明与星标数（58→69→67），属关注度而非采用证据；没有用户反馈、客户案例或讨论，无法确认模特与经纪公司是否认可该场景。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/matheuspereiratx/portfolio-guard-laravel" target="_blank" rel="noopener">portfolio-guard-laravel · 2026-12-15 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>未披露定价或收费方式，买方可能是经纪公司，但付费路径未核验。</p>
+          <p>未披露定价或收费方式；按产品定位，付费方可能是经纪公司或模特本人，也可能依赖 FaceOnLive 等第三方组件计费，但公开材料未给出任何付费路径，属判断而非已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>未说明检测准确性与人工复核边界，交付可靠性无法核对。</p>
+          <p>仓库未说明面部搜索与深度伪造检测是否真正集成可用、准确率如何、误报时的人工复核边界，交付可靠性无法核对；中文生态检索亦未发现相关公开资料。</p>
         </article>
       </div>
     </details>
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-21。未发现仅限该覆盖范围。 · 2026-12-21</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-22。未发现仅限该覆盖范围。 · 2026-12-22</p>
       </div>
     </div>
   </section>
@@ -226,7 +229,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%95%86%E4%B8%9A">
-        AI + 商业 共 760 个 →
+        AI + 商业 共 777 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +321,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4220 个案例 · 178 份生意判断</span>
+    <span>4297 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-22</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

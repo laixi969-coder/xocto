@@ -374,3 +374,50 @@
     probability and positioning advice, removing the step of manually collecting past accepted papers
     for comparison, and it can rewrite the contribution section inside Codex/Claude/Gemini workflows;
     submitters facing a deadline and a venue trade-off would pick it.'
+- id: req-full-p-accept-2026-12-22
+  project_slug: p-accept
+  level: full
+  reviewed_at: '2026-12-22T03:50:37Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决投稿前判断录用概率与贡献定位的需求，痛点是低录用率下选错会场或表述不清的代价；公开说明给出输入摘要与贡献描述、输出校准概率与定位建议的闭环，属工作流结构推理，尚无用户痛点原话。
+    evidence_ids:
+    - ev-9c5ee400650cdf70
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 1,245 增至 1,561，说明社区关注度上升，但星标只反映关注规模，不能证明目标研究者持续使用或已将其留在投稿工作流中。
+    evidence_ids:
+    - ev-09133be5de7bc5f0
+    - ev-9c5ee400650cdf70
+  - gate: model
+    status: insufficient
+    reason: 公开材料未见定价页、付费主体或采购记录；按产品形态推断可能来自研究者个人订阅或机构采购，但这是判断而非已验证事实，付费路径尚未核验。
+    evidence_ids:
+    - ev-9c5ee400650cdf70
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未提供校准概率与实际录用结果的可复现对照，也未说明人工复核与安全边界，交付能否稳定发生尚缺公开证据。
+    evidence_ids:
+    - ev-9c5ee400650cdf70
+  next_validation: 追踪 P-Accept 仓库的 issue、discussion 与 README 更新，查找用户反馈、校准结果对照或部署说明，确认实际使用场景与交付稳定性。
+  market: ''
+  job: AI 研究者或博士生在向 ICLR、NeurIPS、ICML 等顶会投稿前，处理论文摘要与贡献描述，判断录用概率、选择投哪个会并改写贡献段定位。
+  job_en: AI researchers or PhD students, before submitting to ICLR/NeurIPS/ICML, take a paper abstract
+    and contribution statement to estimate acceptance odds, choose a venue, and rewrite the contribution
+    positioning.
+  pain: 顶会录用率低、审稿周期长，投稿前缺少可对照的录用概率与定位反馈；一旦选错会场或贡献表述不清，代价是数月审稿周期与一次投稿机会。
+  pain_en: Top-venue acceptance rates are low and review cycles long; before submission there is little
+    comparable feedback on acceptance odds or positioning, and a wrong venue or unclear contribution claim
+    costs months and a submission slot.
+  current_alternative: 公开材料未直接描述旧做法；按工作流结构推断，研究者通常依赖导师与同门口头判断、往届录用论文对照、以及通用大模型聊天式提问来估录用概率。
+  current_alternative_en: Public materials do not describe the prior workflow directly; by workflow inference,
+    researchers rely on advisor and lab-mate judgment, comparison with accepted papers, and ad-hoc LLM
+    chat prompts to gauge acceptance odds.
+  usage_reason: 推断：相较口头判断或通用聊天，产品以盲评锚定排名把摘要与贡献描述对照同行论文给出校准概率与定位建议，减少研究者自行找对照论文和反复试问的步骤，因此投稿前需要快速判断会场与贡献表述的研究者会选用它。
+  usage_reason_en: 'Inference: versus verbal judgment or generic chat, blind peer-anchored ranking compares
+    the abstract and contribution statement against peer papers to output calibrated odds and positioning
+    advice, cutting the step of manually finding comparison papers and re-prompting; researchers needing
+    a quick venue and contribution check before submission would choose it.'

@@ -40,3 +40,49 @@
   usage_reason_en: 'Inference: WhatsUp points directly to the resource usage of a specific AI agent, reducing
     the step of comparing processes one by one in Activity Monitor, which appeals to Mac users running
     multiple local agents.'
+- id: req-full-whatsup-2026-12-22
+  project_slug: whatsup
+  level: full
+  reviewed_at: '2026-12-22T03:51:56Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决本地 AI agent 占用资源导致发热、用户难以定位来源的需求；旧流程是活动监视器逐个比对或重启，不解决则持续耗电并打断工作。此为基于产品说明的工作流结构推理，非用户采用证据。
+    evidence_ids:
+    - ev-f41261bd70912093
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 公开资料 产品页一句话定位，缺少下载量、用户反馈、客户案例或开发者讨论，无法判断是否形成采用共识。
+    evidence_ids:
+    - ev-f41261bd70912093
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、授权方式或付费路径；可能面向个人 Mac 用户订阅或团队授权，但这是推断而非已验证事实。
+    evidence_ids:
+    - ev-f41261bd70912093
+  - gate: truth
+    status: insufficient
+    reason: 能否准确归因到具体 agent、支持哪些 agent 与 macOS 版本、检测方式均无公开说明，交付确定性尚未核验。
+    evidence_ids:
+    - ev-f41261bd70912093
+  next_validation: 追踪 WhatsUp 官方产品页与 公开资料 页面后续更新，收集支持的 AI agent 列表、检测方式说明、定价页及用户评价。
+  market: ''
+  job: Mac 用户在电脑发热、风扇狂转时，需要找出是哪个本地 AI agent 或后台进程在占用资源，并决定是否关闭它；开发者同时运行多个本地 agent 时，也需要定位异常耗电或高负载的来源。
+  job_en: Mac users whose machine runs hot or whose fans spin up need to identify which local AI agent
+    or background process is consuming resources and decide whether to stop it; developers running several
+    local agents at once also need to locate the source of abnormal power draw or load.
+  pain: 本地 AI agent 往往以多个后台进程运行，用户难以把发热、风扇狂转与具体 agent 对应起来，只能逐个排查或直接重启，打断正在进行的开发工作。
+  pain_en: Local AI agents often run as multiple background processes, so users cannot tie heat or fan
+    noise to a specific agent and must check processes one by one or restart, interrupting ongoing development
+    work.
+  current_alternative: 在活动监视器中手动按 CPU/能耗排序逐个比对进程、逐个关闭应用，或直接重启电脑。
+  current_alternative_en: Manually sorting processes by CPU/energy in Activity Monitor, closing apps one
+    by one, or simply restarting the machine.
+  usage_reason: 推断：相较在活动监视器中逐个比对进程名，WhatsUp 直接指出是哪个 AI agent 在占用资源，省去把进程名与 agent 对应起来的排查步骤，因此同时运行多个本地
+    agent 的 Mac 用户会在发热或高负载时选择它。
+  usage_reason_en: 'Inference: rather than comparing process names one by one in Activity Monitor, WhatsUp
+    points directly at which AI agent is consuming resources, removing the step of mapping process names
+    back to agents, so Mac users running several local agents would reach for it when the machine heats
+    up or load spikes.'

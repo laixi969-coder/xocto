@@ -41,3 +41,55 @@
     readers would not need to move book lists and progress repeatedly between stores, readers, and logging
     tools; however, the candidate does not describe specific AI actions or a checkable difference from
     the old approach, so the reason to choose it is not yet established.'
+- id: req-full-readwise-books-2026-12-22
+  project_slug: readwise-books
+  level: full
+  reviewed_at: '2026-12-22T03:50:56Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决重度读者高亮、书单与笔记散落多平台、读一遍记不住的问题；公开材料给出“读一次不足以记住”的痛点、Pocket/Instapaper 旧替代与自动汇总加间隔重复的交付闭环，属工作流结构推理，非量化验证。
+    evidence_ids:
+    - ev-bc87f99328a1a4a3
+    - ev-f3f8b42045418978
+    - ev-da91552aeb369ce3
+  - gate: consensus
+    status: supported
+    reason: 公开材料含一位自称前 Pocket/Instapaper 重度用户的明确表态，称难以想象回到旧做法，说明强场景存在；但这是单条自述，缺少采用规模与持续使用数据，故共识仅初步成立。
+    evidence_ids:
+    - ev-f3f8b42045418978
+    - ev-bfe52f710fcde063
+  - gate: model
+    status: insufficient
+    reason: 材料把 Readwise 主页标为 pricing 来源，但事实文本只描述高亮汇总与间隔重复，未披露价格、订阅档位或买方；付费路径只能推断为面向重度读者的订阅制，属判断而非已验证事实。
+    evidence_ids:
+    - ev-f39976fffa381bb6
+    - ev-b9a685962d780d8d
+  - gate: truth
+    status: insufficient
+    reason: 公开材料能说明高亮导入、搜索、标签与间隔重复的交付动作，但未给出导入成功率、同步稳定性或人工边界说明，承诺能否确定性交付缺少可核对依据。
+    evidence_ids:
+    - ev-da91552aeb369ce3
+    - ev-6f05ab4ca6978630
+  next_validation: 收集 Readwise 官方定价页与订阅档位说明，确认 Readwise Books 的收费方式与买方，并补充其导入/同步文档以核对交付确定性。
+  market: ''
+  job: 重度读者在 Kindle、纸质书、网页文章和多个笔记工具之间读完或购买多本书后，需要把分散的高亮、书单、阅读进度和笔记汇总到一处，以便继续阅读并回顾已读内容。
+  job_en: Power readers who finish or buy books across Kindle, paper, web articles, and several note tools
+    need to consolidate scattered highlights, book lists, reading progress, and notes in one place so
+    they can continue reading and revisit what they have read.
+  pain: 公开材料明确写出“读一遍不足以记住”，高亮散落在各平台、回顾时需要反复切换和手工整理，读者难以形成可检索、可复用的阅读档案。
+  pain_en: Public material states that reading something once is not enough to remember it; highlights
+    are scattered across platforms and revisiting requires repeated switching and manual organizing, so
+    readers struggle to build a searchable, reusable reading archive.
+  current_alternative: 读者通常用 Kindle 或纸质书阅读，再用 Pocket、Instapaper、Goodreads、豆瓣读书或笔记软件手工记录书单、进度与高亮。
+  current_alternative_en: Readers typically read on Kindle or paper and manually log book lists, progress,
+    and highlights in Pocket, Instapaper, Goodreads, Douban Reading, or note-taking apps.
+  usage_reason: 推断：相较在阅读器、书单站和笔记软件之间手工搬运，Readwise 把各来源高亮自动汇入一处，并用间隔重复在合适时间重新推送最佳高亮、支持即时搜索与标签关联，读者因此省去手工整理与翻找这一步；一位自称前
+    Pocket/Instapaper 重度用户表示难以想象回到旧做法，但该表述未说明具体使用频率。
+  usage_reason_en: 'Inference: instead of manually moving material between readers, book-list sites, and
+    note apps, Readwise pulls highlights from all sources into one place, resurfaces the best ones via
+    spaced repetition, and supports instant search and tag-based linking, removing the manual organizing
+    and hunting step; one self-described ex-Pocket/Instapaper power user says they cannot imagine going
+    back, though the quote does not state usage frequency.'

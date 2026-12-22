@@ -40,3 +40,46 @@
   usage_reason_en: 'Inference: Yearbib reads the user''s exported .ZIP data and generates recap cards,
     avoiding the subscription fee and manual layout, so users who do not want to subscribe to Strava but
     want to share year-end activity records would try it.'
+- id: req-full-vibe-coders-take-on-stravas-80-year-in-sport-paywall-2026-12-22
+  project_slug: vibe-coders-take-on-stravas-80-year-in-sport-paywall
+  level: full
+  reviewed_at: '2026-12-22T03:51:46Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决非订阅用户拿不到可分享年度运动回顾的需求，痛点是 Strava 把年度回顾锁在 80 美元年费后，且已有用户自行制作替代工具的行为；交付为读取导出 .ZIP 生成卡片，属工作流结构推理。
+    evidence_ids:
+    - ev-a64334c83ad1ab94
+  - gate: consensus
+    status: insufficient
+    reason: 报道只显示有用户因不满付费墙自行制作工具，缺少采用规模、留存或复购等公开数据，无法判断是否形成持续使用。
+    evidence_ids:
+    - ev-a64334c83ad1ab94
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、收费方式或买方，浏览器工具是否收费、由谁付费均不明确，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-a64334c83ad1ab94
+  - gate: truth
+    status: insufficient
+    reason: 未说明生成过程是否使用 AI、导出数据在浏览器内如何处理及人工确认边界，承诺能否确定性交付尚缺公开依据。
+    evidence_ids:
+    - ev-a64334c83ad1ab94
+  next_validation: 追踪 Yearbib 官方页面或公开使用说明，确认其生成方式、是否收费及导出数据的处理方式。
+  market: ''
+  job: 非 Strava 订阅的运动爱好者在年末导出自己的运动数据 .ZIP 文件，希望把它变成可发到社交媒体的年度回顾卡片，完成一年运动记录的展示与分享。
+  job_en: Non-subscribing Strava users export their activity data as a .ZIP at year-end and want it turned
+    into shareable annual recap cards for social media, to present and share a year of activity.
+  pain: Strava 的年度“Year in Sport”回顾只对订阅用户开放，美国年费 80 美元；非订阅用户拿不到官方回顾，只能自己想办法整理数据做分享内容。
+  pain_en: Strava's annual 'Year in Sport' recap is gated behind a subscription costing $80/year in the
+    US; non-subscribers cannot get the official recap and must find their own way to turn data into shareable
+    content.
+  current_alternative: 订阅 Strava 获取官方年度回顾，或手动整理导出的运动数据、自行排版制作分享图片。
+  current_alternative_en: Subscribe to Strava for the official recap, or manually organize exported activity
+    data and lay out shareable images by hand.
+  usage_reason: 推断：Yearbib 直接读取用户导出的 .ZIP 数据并生成回顾式卡片，省去为一次年度回顾支付订阅费以及手动排版两步负担，因此不愿订阅 Strava 但年末想分享运动记录的用户会尝试它。
+  usage_reason_en: 'Inference: Yearbib reads the user''s exported .ZIP and generates recap-style cards,
+    removing both the subscription fee for a once-a-year recap and the manual layout step, so users who
+    won''t subscribe to Strava but want to share year-end activity would try it.'

@@ -387,3 +387,51 @@
     voice while recording the screen and automatically produces a timestamped transcript, key-moment screenshots,
     and a summary, removing the step of taking each screenshot and writing each description, so developers
     who need to explain UI issues to coding agents would choose it while debugging.'
+- id: req-full-clipy-2026-12-22
+  project_slug: clipy
+  level: full
+  reviewed_at: '2026-12-22T03:48:11Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是把屏幕视觉状态交给只能读文本的编码代理这一任务，痛点是手动截图加文字描述的多步拼接与信息遗漏；仓库说明明确把“展示比书写更快”的 bug 报告、设计反馈等列为用途，结构上痛点刚性且交付可确定，但属工作流推理而非用户采用证据。
+    evidence_ids:
+    - ev-881d86e8078f9a5a
+    - ev-77ae9801a4bda230
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有仓库自述的用途清单，没有 issue、discussion、用户评价或客户案例说明谁在何种场景实际采用、替代了哪条旧流程；社区关注度不能替代持续使用证据。
+    evidence_ids:
+    - ev-881d86e8078f9a5a
+  - gate: model
+    status: insufficient
+    reason: 项目为开源录屏工具，公开材料未给出定价、付费主体或商业路径；按能力推断可能面向使用编码代理的开发者个人或团队，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-881d86e8078f9a5a
+  - gate: truth
+    status: insufficient
+    reason: 转写与关键帧能否稳定产出、代理上下文格式是否被 Claude Code、Codex、Cursor 实际消费，公开材料只有一句产品定位，缺少部署文档或可复现实测；录屏涉及屏幕内容，安全与人工边界也未说明。
+    evidence_ids:
+    - ev-881d86e8078f9a5a
+  next_validation: 追踪 clipy-recorder/clipy 仓库的 issue 与 discussion，确认是否有开发者报告在 Claude Code、Codex 或 Cursor
+    中实际使用其转写与关键帧作为上下文，以及替代了哪条旧流程。
+  market: ''
+  job: 全栈或前端开发者在用 Claude Code、Codex、Cursor 等 AI 编码代理排查界面报错或交互缺陷时，需要把屏幕上的视觉状态连同口头说明交给代理，让代理据此定位并修复问题。
+  job_en: A full-stack or frontend developer debugging a UI error or interaction defect with an AI coding
+    agent (Claude Code, Codex, Cursor) needs to hand the agent the on-screen visual state plus a spoken
+    explanation so the agent can locate and fix the issue.
+  pain: AI 编码代理只能读文本，开发者必须手动截图、裁剪、再打字描述报错位置和复现步骤，多步拼接才能凑出一份可用的上下文；描述遗漏或错位会直接导致代理改错代码。
+  pain_en: Coding agents only read text, so the developer must manually screenshot, crop, and type out
+    where the error appears and how to reproduce it, stitching several steps into one usable context;
+    a missed or misplaced detail sends the agent to fix the wrong code.
+  current_alternative: 手动截图加文字描述粘贴进代理对话，或使用通用录屏工具（如 Loom、系统录屏）后再人工整理成文字；公开材料未显示已有针对代理上下文的现成替代。
+  current_alternative_en: Manual screenshots plus typed descriptions pasted into the agent chat, or generic
+    screen recorders (Loom, OS capture) whose output must then be manually converted into text; public
+    materials show no ready-made alternative aimed at agent context.
+  usage_reason: 推断：Clipy 在录屏同时采集语音，自动产出带时间戳的转写与关键帧截图并直接作为代理上下文，省去截图、裁剪、打字描述和整理这几步，因此正在用编码代理排查界面问题的开发者会在需要把视觉状态交给代理时选择它。
+  usage_reason_en: 'Inference: Clipy captures speech while recording and automatically emits timestamped
+    transcripts plus keyframe screenshots as agent context, removing the screenshot, crop, typing, and
+    assembly steps, so developers already debugging UI issues with a coding agent would pick it when they
+    need to hand visual state to the agent.'

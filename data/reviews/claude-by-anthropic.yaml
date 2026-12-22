@@ -1025,3 +1025,45 @@
     handles code, long text, and reasoning in one continuous session, reducing tool-switching and re-pasting
     context, so developers working on complex code or long documents choose it when multi-turn revision
     is needed.'
+- id: req-full-claude-by-anthropic-2026-12-22
+  project_slug: claude-by-anthropic
+  level: full
+  reviewed_at: '2026-12-22T03:48:09Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“Anthropic 的对话助手，主攻写代码、长文和复杂推理，靠用得深来收费”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 Anthropic 官方定价页与客户案例/部署文档，确认订阅档位、企业采购路径及长上下文任务的公开交付结果。
+  market: ''
+  job: 开发者、写作者和分析人员在处理代码库、长文档或复杂推理任务时，把多文件代码、长文本或难题交给 Claude，要求它给出可运行的代码修改、结构完整的长文或分步推理结论。
+  job_en: Developers, writers and analysts hand multi-file code, long documents or hard reasoning problems
+    to Claude and expect runnable code changes, coherent long-form drafts or step-by-step conclusions.
+  pain: 公开材料只给出产品定位（写代码、长文、复杂推理），未提供用户抱怨原文；从任务结构推断，痛点是长上下文任务中人工逐段阅读、改写与调试的负担，以及通用助手在长文本和复杂推理上容易丢失上下文、给出不可用结果。
+  pain_en: Public materials give only the product positioning (coding, long writing, hard reasoning) with
+    no verbatim user complaints; inferred from task structure, the pain is the manual burden of reading,
+    rewriting and debugging long-context work, plus generic assistants losing context or returning unusable
+    output on long or hard tasks.
+  current_alternative: 旧做法是搜索引擎加人工拼接、IDE 内补全工具、通用聊天机器人，以及人工逐段审阅和调试；公开材料未说明用户具体从哪一种迁移过来。
+  current_alternative_en: The old way is search plus manual stitching, in-IDE autocomplete, general-purpose
+    chatbots, and hand review and debugging; public materials do not say which one users migrate from.
+  usage_reason: 推断：相较搜索加人工拼接或通用聊天机器人，Claude 直接接收整段代码或长文档并输出可继续编辑的修改与长文，省去用户自行切分材料、反复粘贴和逐段校对的一步；因此处理长上下文任务的开发者和写作者会在需要一次性交付完整结果时选择它。此为工作流结构推理，非用户反馈事实。
+  usage_reason_en: 'Inference: versus search-plus-manual-stitching or general chatbots, Claude takes whole
+    code or long documents and returns editable changes and long-form text, removing the step of chunking
+    material, re-pasting and proofreading piece by piece; developers and writers with long-context tasks
+    would pick it when they need a complete deliverable in one pass. This is workflow-structure reasoning,
+    not user-feedback fact.'

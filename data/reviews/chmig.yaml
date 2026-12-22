@@ -40,3 +40,48 @@
   usage_reason_en: 'Inference: Chmig performs migration without WAL access, cutting the need to request
     log permissions or schedule long downtime, so teams on managed Postgres with restricted permissions
     may choose it when switching databases or moving to cloud; consistency and performance are not public.'
+- id: req-full-chmig-2026-12-22
+  project_slug: chmig
+  level: full
+  reviewed_at: '2026-12-22T03:48:02Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决管理员在拿不到 WAL 时无法用日志依赖方式迁移 Postgres 数据、只能停机导出或手工搬运的需求；痛点刚性来自迁移窗口与切换风险，交付物是目标库中的迁移结果。此为基于能力描述的工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-0693f28c624ac715
+  - gate: consensus
+    status: insufficient
+    reason: 仓库仅有一条能力描述，没有 issue、讨论、用户反馈或采用案例，无法判断管理员是否已形成使用共识，也看不出卡在感知、场景还是利益环节。
+    evidence_ids:
+    - ev-0693f28c624ac715
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未披露定价或商业路径；买方可能是使用托管数据库的企业或云厂商，属判断而非已验证事实，公开材料中也没有付费或采购记录。
+    evidence_ids:
+    - ev-0693f28c624ac715
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明迁移期间的数据一致性、校验方式、失败回滚边界与停机窗口，无法确认承诺能否确定性交付，也未披露安全与人工介入边界。
+    evidence_ids:
+    - ev-0693f28c624ac715
+  next_validation: 收集 Chmig 仓库 README、issue 或 discussion 中关于无 WAL 迁移的一致性保证、校验方式、已知限制与部署文档的公开说明。
+  market: ''
+  job: 数据库管理员在托管 Postgres 或权限受限、拿不到预写日志（WAL）的环境下，把源库数据迁移到目标数据库并完成切换。
+  job_en: Database administrators migrate source data to a target database and complete cutover when running
+    on managed Postgres or restricted-permission environments where write-ahead logs (WAL) are not accessible.
+  pain: 公开材料只给出“无 WAL 访问迁移”这一能力描述；据此推断，依赖 WAL 的逻辑复制在拿不到日志时不可用，管理员只能安排停机导出导入或手工搬运，迁移窗口被拉长且切换风险上升。这是工作流结构推理，尚无用户抱怨或案例佐证。
+  pain_en: Public material only states the capability 'migrate Postgres without WAL access'; by inference,
+    log-dependent logical replication is unavailable without WAL, leaving administrators to schedule downtime
+    exports/imports or manual data movement, which lengthens the migration window and raises cutover risk.
+    This is workflow-structure reasoning, not user-reported pain.
+  current_alternative: 依赖 WAL 的逻辑复制工具（如 pglogical 类方案），或在停机窗口内用 pg_dump/pg_restore 导出导入，或手工搬运数据。
+  current_alternative_en: Logical replication tools that depend on WAL (pglogical-style), or pg_dump/pg_restore
+    export-import inside a downtime window, or manual data movement.
+  usage_reason: 推断：相较依赖 WAL 的复制工具，Chmig 在拿不到日志时仍能执行迁移，省去向云厂商申请日志权限或安排长时间停机的步骤，因此使用托管 Postgres、权限受限的团队在换库或上云时会选择它；一致性与性能尚未公开。
+  usage_reason_en: 'Inference: unlike WAL-dependent replication tools, Chmig performs migration without
+    log access, removing the step of requesting log permissions from the cloud provider or scheduling
+    long downtime, so teams on managed Postgres with restricted permissions may choose it when switching
+    databases or moving to cloud; consistency and performance are not public.'

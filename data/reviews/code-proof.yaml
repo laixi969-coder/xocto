@@ -318,3 +318,47 @@
     skill can run find-and-prove actions directly on real C code, it removes the manual modeling and proof-writing
     step, appealing to teams needing verifiable safety evidence; proof coverage and engineering usability
     are unverified.'
+- id: req-full-code-proof-2026-12-22
+  project_slug: code-proof
+  level: full
+  reviewed_at: '2026-12-22T03:48:11Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 C 代码缺陷检查与不存在性证明的需求，痛点是测试和人工审查难以给出可核验证明；这是基于产品说明的工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-80e7c02f2015304b
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 289 增至 532 只说明关注度上升，缺少用户反馈、采用案例或讨论证明工程师已在提交前工作流中使用它。
+    evidence_ids:
+    - ev-80e7c02f2015304b
+    - ev-a0b62173e418b160
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未披露定价、商业化路径或买方，无法判断收入来自企业支持、托管服务还是项目制验证；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-80e7c02f2015304b
+  - gate: truth
+    status: insufficient
+    reason: 缺少可复现实测、证明覆盖范围或部署文档，无法确认它对真实 C 代码库的确定性交付与人工确认边界。
+    evidence_ids:
+    - ev-80e7c02f2015304b
+  next_validation: 收集 code-proof 仓库的 issue、讨论或可复现实测记录，核验证明覆盖范围与工程可用性。
+  market: ''
+  job: 安全关键系统的软件工程师在提交 C 代码前，把待提交的 C 代码交给该工具，用 Lean 4 查找缺陷并尝试证明缺陷不存在，以完成提交前的形式化检查。
+  job_en: Software engineers on safety-critical systems hand C code to the tool before submission, using
+    Lean 4 to find bugs and attempt to prove their absence as a pre-submission formal check.
+  pain: 公开材料只说明该工具用 Lean 4 查找真实代码中的缺陷并证明其不存在；测试和人工审查难以给出“某类缺陷不存在”的可核验结论，安全关键场景的验证成本高（结构推理）。
+  pain_en: Public material only states the tool finds bugs in real code with Lean 4 and proves their absence;
+    tests and manual review struggle to produce verifiable absence proofs, making safety-critical verification
+    costly (structural inference).
+  current_alternative: 测试、静态分析工具、人工代码审查，或聘请形式化验证专家手工编写证明。
+  current_alternative_en: Testing, static analysis tools, manual code review, or hiring formal verification
+    experts to write proofs by hand.
+  usage_reason: 推断：若它能把 Lean 4 证明接入真实 C 代码检查，就减少手工编写证明和逐项审查这一步，适合需要可核验安全证据的团队；证明覆盖率和工程可用性尚未核验。
+  usage_reason_en: 'Inference: if it brings Lean 4 proofs into real C code checking, it reduces manual
+    proof writing and item-by-item review, appealing to teams needing verifiable safety evidence; proof
+    coverage and engineering usability are unverified.'

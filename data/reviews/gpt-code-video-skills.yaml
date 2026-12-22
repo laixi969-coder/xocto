@@ -432,3 +432,54 @@
     reverse prompt extraction and deconstruction, reducing the steps of writing prompts from scratch and
     adapting scripts one by one; independent developers and AI application engineers building video-generation
     features across models would therefore choose it.'
+- id: req-full-gpt-code-video-skills-2026-12-22
+  project_slug: gpt-code-video-skills
+  level: full
+  reviewed_at: '2026-12-22T03:49:24Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的需求是把视频创意或参考视频变成可运行的视频生成代码，痛点是模型只给提示词、跨模型需重写、参考视频难还原为代码；公开说明显示其以 662 个技能、10 大分类与零依赖脚本交付，属工作流结构推理，尚无用户抱怨原文佐证。
+    evidence_ids:
+    - ev-293937a3e8114c01
+    - ev-4bc432ab1d497982
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏从 1,015 升至 1,270，说明社区持续关注，但收藏与关注只反映关注度，不能证明目标开发者已把它留在工作流；公开材料缺少 issue、讨论或使用反馈来显示谁在何种场景实际调用。
+    evidence_ids:
+    - ev-293937a3e8114c01
+    - ev-4bc432ab1d497982
+  - gate: model
+    status: insufficient
+    reason: 这是开源仓库，公开材料未见定价、赞助、商业授权或企业采购记录，钱可能来自 to C 开发者捐赠或 to B 定制，但均为判断而非已验证事实；缺少付费路径证据。
+    evidence_ids:
+    - ev-293937a3e8114c01
+  - gate: truth
+    status: insufficient
+    reason: 公开说明承诺零依赖本地脚本与多模型适用，但未见可复现实测、部署文档或 issue 记录来确认脚本在 GPT、Claude、Gemini 等模型上稳定产出可运行代码，交付确定性与人工边界仍缺证据。
+    evidence_ids:
+    - ev-293937a3e8114c01
+    - ev-12f06197d8d02c0c
+  next_validation: 追踪该 公开代码仓库 仓库的 issue、discussion 与 README 更新，确认是否有开发者报告在具体模型上成功运行脚本、替代了何种旧流程，以及是否出现赞助或商业授权入口。
+  market: ''
+  job: 独立开发者或 AI 应用工程师在需要为产品演示、营销短片或内容账号批量产出视频时，把一段视频需求或一条参考视频交给 GPT、Claude、Gemini 等模型，希望模型直接产出可运行的视频生成代码，而不是只给一段描述性提示词。
+  job_en: An independent developer or AI application engineer who needs to produce demo, marketing, or
+    content videos hands a video brief or a reference video to GPT, Claude, or Gemini and expects runnable
+    video-generation code rather than a prose prompt.
+  pain: 公开材料显示该库整合 662 个纯代码视频技能并支持反推视频提示词，说明其针对的痛点是：模型默认输出难以直接运行的视频提示词，同一需求在不同模型间需反复改写，参考视频的镜头与节奏也难以还原为可执行代码；不解决则每次都要手工试错重写。此为基于产品说明的工作流结构推理，尚无用户抱怨原文。
+  pain_en: The repo bundles 662 code-only video skills and reverse prompt extraction, implying the pain
+    is that models emit prompts that do not run, the same brief must be rewritten per model, and a reference
+    video's shots and pacing are hard to turn into executable code; unsolved, each attempt is manual trial-and-error.
+    This is workflow inference from product description, not quoted user complaints.
+  current_alternative: 用户目前多靠手工向各模型反复写提示词、在对话里逐次调试生成的代码，或直接使用 Runway、可灵等成品视频工具；参考视频则靠人工观看后自行描述镜头。公开材料未给出这些替代做法的用户自述。
+  current_alternative_en: Users today hand-write and re-tune prompts per model, debug generated code inside
+    chat, or use finished-video tools such as Runway and Kling; reference videos are described by hand
+    after watching. Public materials contain no user accounts of these alternatives.
+  usage_reason: 推断：相较逐模型手写提示词，该库把 662 个技能按 10 大分类组织并配零依赖本地脚本，用户按分类选取技能即可让模型直接产出可运行代码，省去从零描述镜头与逐模型改写提示词这两步；需要跨模型复用同一视频需求、或要把参考视频拆成可执行代码的开发者会因此选择它。
+  usage_reason_en: 'Inference: instead of hand-writing prompts per model, the library organizes 662 skills
+    into 10 categories with zero-dependency local scripts, so a user picks a skill and the model emits
+    runnable code, removing the steps of describing shots from scratch and rewriting prompts per model;
+    developers who reuse one video brief across models or need a reference video turned into executable
+    code would choose it.'

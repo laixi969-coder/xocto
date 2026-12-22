@@ -415,3 +415,52 @@
     by USDT, locks a limit per billing cycle and sets expiry reminders, collapsing repeated card-swapping
     after declines and manual renewal tracking into one card-opening step, so declined non-US subscribers
     would pick it at signup or renewal; multi-account isolation and risk-control avoidance remain unverified.'
+- id: req-full-ai-video-studio-billing-guard-2026-12-22
+  project_slug: ai-video-studio-billing-guard
+  level: full
+  reviewed_at: '2026-12-22T03:47:38Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决非美区创作者订阅 Sora、Runway、Midjourney 时跨境卡被拒付、多账号连坐与忘记取消续费的问题；公开材料显示这是订阅流程的硬阻断，且产品以 USDT 充值发卡、周期锁额与到期提醒形成可确定的交付闭环，属工作流结构推理。
+    evidence_ids:
+    - ev-64bb12bc9cf7524a
+    - ev-bd390849a3e309ec
+  - gate: consensus
+    status: insufficient
+    reason: 公开证据只有带邀请码的注册页与多篇营销指南，仓库收藏数属关注度而非采用；未见目标用户持续使用、复购或付费的公开记录，共识强度无法确认。
+    evidence_ids:
+    - ev-64bb12bc9cf7524a
+    - ev-a3c2686e49a77f4b
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、开卡费或充值手续费，买方可能是个人创作者或团队采购，但付费路径与单位经济均未核验；这是模式缺口，不否定需求成立。
+    evidence_ids:
+    - ev-4dd3cf47f35838a8
+  - gate: truth
+    status: insufficient
+    reason: 多账号隔离与风控规避机制在公开材料中仍标注待核验，卡段可用性、拒付率与到期提醒是否真实生效缺少可复现证据，交付确定性尚未证实。
+    evidence_ids:
+    - ev-bd390849a3e309ec
+    - ev-6a341cdc702500ed
+  next_validation: 追踪 CoreGold 官网定价页与公开使用条款，确认开卡费、充值手续费及卡段可用性说明，并检索其公开客户案例或独立评价以核验交付确定性。
+  market: ''
+  job: 非美区的内容创作者、研究者与独立开发者，在需要订阅 Sora、Runway Gen-3、Midjourney 等仅接受美区卡结算的 AI 视频/图像工具时，用一张可完成结账的虚拟卡把订阅开通并控制续费。
+  job_en: Non-US content creators, researchers and indie developers who need to subscribe to Sora, Runway
+    Gen-3 or Midjourney — tools that only settle with US-issued cards — use a virtual card to complete
+    checkout and control renewal.
+  pain: 公开材料指向的痛点是跨境卡被风控拒付导致订阅无法开通、多账号共用一张卡时渲染任务被连坐、以及忘记取消造成续费扣款；这些是订阅流程中的直接阻断与资金损失，而非体验优化。
+  pain_en: The stated pain is that cross-border cards get declined by risk controls so subscriptions cannot
+    be opened, shared cards cause render jobs to be blocked across accounts, and forgotten cancellations
+    trigger unwanted renewals — a hard blocker and cash loss, not a UX nicety.
+  current_alternative: 公开材料未给出用户当前的替代做法；按任务结构推断，用户通常依赖亲友代付、第三方代充、其他虚拟卡服务或反复换卡重试，这些路径同样面临拒付与续费失控。
+  current_alternative_en: Public materials do not document the current workaround; by task structure,
+    users likely rely on proxy payments, third-party top-up services, other virtual card providers, or
+    repeated card-swapping — paths that carry the same decline and renewal risk.
+  usage_reason: 推断：相较代充或换卡重试，产品以 USDT 充值发卡、按订阅周期锁定额度并设到期提醒，把“结账被拒”和“忘记取消”两步负担前移到开卡与额度设置环节，因此被拒付困扰或担心续费的用户会在开通订阅前选择它。
+  usage_reason_en: 'Inference: versus proxy top-ups or card-swapping, the product issues a card funded
+    by USDT, locks a limit per billing cycle and sets expiry reminders, moving the ''declined checkout''
+    and ''forgotten cancellation'' burdens into card setup — so users blocked by declines or worried about
+    renewals would pick it before subscribing.'

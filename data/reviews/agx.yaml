@@ -371,3 +371,57 @@
   usage_reason_en: 'Inference: AGX puts tickets, repos and PRs in one local workspace where the agent
     drafts and the human reviews before shipping, removing context-shuttling across terminals and manual
     rollback; developers hitting quota limits who won''t expose public endpoints would choose it.'
+- id: req-full-agx-2026-12-22
+  project_slug: agx
+  level: full
+  reviewed_at: '2026-12-22T03:47:16Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者在本地/私有网络用编码代理完成工单到 PR 的任务，痛点是 Gemini 配额受限与单终端代理无记忆、无变更记录、无法叫停不可逆操作；作者公开自述该痛点并已构建工作区，属结构推理而非采用数据。
+    evidence_ids:
+    - ev-e513a28b8c24d61b
+    - ev-598fdfc76c67686f
+    - ev-0029ee5b0fc9bfd4
+  - gate: consensus
+    status: insufficient
+    reason: 仓库有 797 个 star 说明社区关注，但这是关注度而非持续采用；缺少 issue、讨论或用户反馈证明目标开发者已把它留在工单到 PR 的工作流中。
+    evidence_ids:
+    - ev-598fdfc76c67686f
+  - gate: model
+    status: insufficient
+    reason: 公开材料未给出定价页或付费路径，钱可能来自开发者自付或团队采购，属判断而非已验证事实；配额桥接若依赖第三方 Web 会话，单位经济与合规风险未披露。
+    evidence_ids:
+    - ev-598fdfc76c67686f
+    - ev-21d3c86d51befea1
+  - gate: truth
+    status: insufficient
+    reason: “2x 配额”的机制、Tailscale 私有通道的部署文档与可复现交付结果均未公开，人工叫停与安全边界缺少可核对证据，承诺能否确定性交付尚不明确。
+    evidence_ids:
+    - ev-598fdfc76c67686f
+    - ev-e513a28b8c24d61b
+  next_validation: 追踪 agx 仓库的 issue/discussion 与 README 部署文档，确认配额桥接机制、Tailscale MCP 配置步骤及用户报告的工单到 PR 实际交付结果。
+  market: ''
+  job: 开发者在本地或私有网络中把 Gemini Web Agent 接入 Antigravity 子代理、Tailscale 私有 HTTPS MCP 通道与终端 TUI，处理 Jira/Linear
+    工单、代码仓库与 PR，完成从工单到提交的编码任务。
+  job_en: Developers run Gemini Web Agent locally or in a private network, bridging it into Antigravity
+    subagents, a Tailscale private HTTPS MCP channel and a terminal TUI, working across Jira/Linear tickets,
+    repos and PRs to go from ticket to shipped change.
+  pain: 公开材料显示两类痛点：一是 Gemini API 配额受限，开发者想用更多 Deep Think 推理额度；二是作者自述 AI 编码代理“混乱”——单终端单代理、无昨日记忆、无变更原因记录、无法在不可逆操作前叫停。
+  pain_en: 'Public material shows two pains: Gemini API quota limits push developers to want more Deep
+    Think reasoning capacity; and the author describes AI coding agents as chaotic — one agent in one
+    terminal, no memory of yesterday''s work, no record of why a change was made, and no clean way to
+    stop it before an irreversible action.'
+  current_alternative: 当前替代是直接在单个终端里运行一个编码代理，靠人工记忆和手工记录追踪上下文与变更原因，配额用尽后等待或另购 API 额度；端点若需远程访问则自行暴露或手工配置隧道。
+  current_alternative_en: Today users run a single coding agent in one terminal, relying on human memory
+    and manual notes for context and change rationale, waiting out or buying more API quota when exhausted,
+    and hand-rolling tunnels if remote endpoints are needed.
+  usage_reason: 推断：相较单终端单代理，agx 把工单、仓库与 PR 纳入同一本地工作区并保留变更记录，让开发者在提交前可审阅草稿并叫停不可逆动作；同时通过桥接 Gemini Web Agent
+    与 Tailscale 私有 HTTPS MCP 通道，减少配额等待和手工暴露端点的步骤，因此受配额限制且在意私有部署的开发者会在处理工单到 PR 的流程中选择它。
+  usage_reason_en: 'Inference: versus a single agent in one terminal, agx keeps tickets, repos and PRs
+    in one local workspace with a change record, letting developers review drafts and halt irreversible
+    actions before shipping; bridging Gemini Web Agent over a Tailscale private HTTPS MCP channel also
+    removes quota waiting and manual endpoint exposure, so quota-constrained developers who care about
+    private deployment would pick it for ticket-to-PR work.'

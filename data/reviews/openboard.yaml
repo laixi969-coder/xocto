@@ -167,3 +167,46 @@
   usage_reason_en: The public evidence does not explain why users would choose this product; all available
     materials point to the teaching whiteboard software OpenBoard, which is inconsistent with the project
     management and MCP capabilities described in the candidate summary.
+- id: req-full-openboard-2026-12-22
+  project_slug: openboard
+  level: full
+  reviewed_at: '2026-12-22T03:50:25Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开证据全部指向教育互动白板，未出现任务看板、MCP 或 AI 代理接口的任何事实，无法还原用户任务、痛点与替代方式。
+    evidence_ids:
+    - ev-f53c8d2620344dd0
+    - ev-88f36f062beafd64
+    - ev-246f15d2437532e7
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 检索 openboard 项目仓库的 README、MCP 文档与开放 issue/discussion，确认其是否真实提供本地任务看板与 MCP 接口，并核对代理读写任务的权限与冲突处理说明。
+  market: ''
+  job: 开发团队在本地管理项目任务时，让 AI 代理通过 MCP 读取和更新任务状态，以减少手工同步看板与代理上下文的工作。
+  job_en: When managing project tasks locally, development teams let AI agents read and update task status
+    through MCP to reduce manual syncing between boards and agent context.
+  pain: 公开证据未提供任何关于任务看板与 AI 代理之间缺少接口、需要手工同步或维护上下文的用户痛点材料；现有证据全部描述教育互动白板，无法支持该痛点。
+  pain_en: The public evidence provides no material on the pain of missing interfaces between task boards
+    and AI agents, manual syncing, or context maintenance; all evidence describes an educational interactive
+    whiteboard and cannot support this pain.
+  current_alternative: 公开证据未提及开发团队当前如何把任务传给 AI 代理；现有材料只显示教育场景使用互动白板软件，无法识别该任务的替代方式。
+  current_alternative_en: The public evidence does not mention how development teams currently pass tasks
+    to AI agents; existing material only shows interactive whiteboard software used in education, so the
+    alternative for this task cannot be identified.
+  usage_reason: 公开证据未说明任何开发团队选择该产品的原因；现有材料仅支持教育工作者使用互动白板，无法解释开发团队为何会选择它。
+  usage_reason_en: The public evidence does not explain why any development team would choose this product;
+    existing material only supports educators using an interactive whiteboard and cannot explain why development
+    teams would select it.

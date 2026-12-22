@@ -305,3 +305,47 @@
   usage_reason: 公开证据未提供用户选择 nostos 的动机或采用记录；仅凭产品能力无法判断用户为何会放弃旧做法而选择它。
   usage_reason_en: The public evidence provides no user motivation or adoption record for choosing nostos;
     product capabilities alone cannot establish why users would abandon existing practices for it.
+- id: req-full-nostos-2026-12-22
+  project_slug: nostos
+  level: full
+  reviewed_at: '2026-12-22T03:50:13Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 候选摘要描述了持久场景记忆与角色持续活动，但所引证据均为“Nostos”词源、餐厅与荷马史诗条目，与产品无关，无法还原用户任务、痛点、旧替代或不采用后果，价值结构缺少公开事实支撑。
+    evidence_ids:
+    - ev-cd9436b3e6a5f34f
+    - ev-a01a6ce22f6c4bc2
+    - ev-c31f4d87c477f221
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 nostos 官方仓库或产品页的 README、issue、discussion 与可复现实测记录，核验持久 3D 场景记忆在离开后返回时的一致性表现及目标用户的实际使用反馈。
+  market: ''
+  job: 独立游戏开发者或互动内容创作者在制作可反复探索的虚拟场景原型时，需要让场景与角色状态在用户离开后仍保持一致，以完成可玩原型或演示内容。
+  job_en: Indie game developers or interactive content creators building explorable virtual scene prototypes
+    need scenes and actor states to remain consistent after the user leaves, so they can finish a playable
+    prototype or demo.
+  pain: 公开材料未提供任何用户痛点证据；候选摘要所述“生成式工具多产出一次性画面、场景无法反复进入、角色状态不延续”属于产品功能描述，不能作为用户痛点事实。
+  pain_en: No public evidence of user pain is provided; the candidate summary's claim that generative
+    tools produce one-off images and scenes cannot be re-entered is a product description, not user pain
+    evidence.
+  current_alternative: 公开材料未记录目标用户当前如何绕过该问题；候选摘要提到的“手工搭建 3D 场景、用游戏引擎逐项配置或拼接生成素材”是推断，缺少用户行为证据。
+  current_alternative_en: Public materials do not record how target users currently work around this problem;
+    the candidate summary's mention of hand-building 3D scenes, configuring items in a game engine, or
+    stitching generated assets is an inference without user-behavior evidence.
+  usage_reason: 推断：若持久 3D 场景记忆确实能让用户离开后返回仍看到一致环境、角色继续活动，则可减少重新搭建和拼接素材的步骤；但该因果链缺少用户反馈或可复现实测支持。
+  usage_reason_en: 'Inference: if persistent 3D scene memory truly lets users return to a consistent environment
+    while actors keep moving, it could reduce rebuilding and asset-stitching steps; however, this causal
+    chain lacks user feedback or reproducible testing support.'

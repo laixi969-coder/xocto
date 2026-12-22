@@ -426,3 +426,54 @@
   usage_reason_en: 'Inference: versus manual transcription plus screenshot assembly, the tool emits timestamped
     transcript, key-moment markers, and screenshots as structured Markdown in one call, removing the transcribe-locate-capture
     steps, so engineers feeding video material to agents would choose it for meeting recordings or tutorials.'
+- id: req-full-video-to-markdown-2026-12-22
+  project_slug: video-to-markdown
+  level: full
+  reviewed_at: '2026-12-22T03:51:52Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的需求是把视频转成 agent 可读的结构化 Markdown，痛点是视频模态无法被 agent 直接消费、需人工整理转录与截图；公开说明给出输入（YouTube/Loom/MP4）到交付（带时间戳转录、关键片段、截图）的闭环，属工作流结构推理，尚无用户抱怨或采用数据。
+    evidence_ids:
+    - ev-e3b9f37ebeaf8f70
+    - ev-831fca2615b3997d
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏从 458 增至 720，说明开发者社区持续关注，但收藏与关注属规模信号，不能证明目标用户已将其留在工作流或形成共识；缺少 issue、讨论或使用反馈。
+    evidence_ids:
+    - ev-e3b9f37ebeaf8f70
+    - ev-831fca2615b3997d
+  - gate: model
+    status: insufficient
+    reason: 开源免账号、由 Clipy 提供支持，公开材料未给出定价、付费主体或单位经济；钱可能来自 to B 的托管/API 或 to VC 的生态支持，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-e3b9f37ebeaf8f70
+  - gate: truth
+    status: insufficient
+    reason: 公开说明承诺输出带时间戳转录、关键片段与截图，但缺少可复现的实测、部署文档或 issue 记录来确认交付稳定性，以及转录错误、截图质量与人工边界如何处理。
+    evidence_ids:
+    - ev-3b81222551f78cc0
+  next_validation: 追踪该开源仓库的 issue 与 discussion，确认实际部署场景、转录与截图交付质量及是否出现付费或托管需求。
+  market: ''
+  job: 搭建 AI agent 视频管线的工程师，在需要让 agent 读取 YouTube 会议录像、Loom 录屏或本地 MP4 教程内容时，把视频转成带时间戳的转录文本、关键片段标记和截图组成的
+    Markdown 文件，供 agent 直接消费。
+  job_en: Engineers building AI agent video pipelines who need an agent to read YouTube meeting recordings,
+    Loom captures, or local MP4 tutorials convert the video into a Markdown file with timestamped transcript,
+    key-moment markers, and screenshots for direct agent consumption.
+  pain: 视频是 agent 无法直接读取的模态，工程师需要先拿到可检索、可定位的文本与画面证据；公开材料只给出产品能力，未提供用户抱怨或频率数据，痛点强度属工作流结构推理。
+  pain_en: Video is a modality an agent cannot read directly, so engineers first need retrievable, locatable
+    text plus visual evidence; public materials show only product capability, not user complaints or frequency,
+    so pain intensity is a workflow-structure inference.
+  current_alternative: 公开材料未说明用户现有做法；按工作流结构推理，常见替代是手动复制字幕、用通用转录工具导出文本再人工整理时间戳与截图，或让 agent 直接处理原始视频。
+  current_alternative_en: Public materials do not state the current practice; by workflow-structure inference,
+    common alternatives are manually copying captions, exporting text via generic transcription tools
+    and hand-assembling timestamps and screenshots, or feeding raw video to the agent.
+  usage_reason: 推断：相较手动转录加人工整理，该工具一次输入即输出带时间戳转录、关键片段与截图的结构化 Markdown，省去拼接字幕、对齐时间戳和单独截图的步骤，且开源免账号便于直接接入管线；需要批量把视频喂给
+    agent 的工程师会在搭建管线时选择它。
+  usage_reason_en: 'Inference: versus manual transcription and hand assembly, the tool turns one input
+    into structured Markdown with timestamped transcript, key moments, and screenshots, removing caption
+    stitching, timestamp alignment, and separate screenshot steps, and its open-source no-account form
+    fits directly into a pipeline; engineers batch-feeding video to agents would pick it when building
+    that pipeline.'

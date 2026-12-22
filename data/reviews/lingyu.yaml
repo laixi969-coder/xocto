@@ -134,3 +134,50 @@
     (~0.187 ms), removing the per-command recognition and control-targeting wait, so users with limited
     mobility or frequent repeated clicks on the same control would choose it when precise on-screen targeting
     matters; accuracy and mis-click rates are unverified.'
+- id: req-full-lingyu-2026-12-22
+  project_slug: lingyu
+  level: full
+  reviewed_at: '2026-12-22T03:49:45Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决免手或快速控制 Windows 桌面的需求，痛点是键盘鼠标对行动不便者不友好、通用语音助手延迟高且难以精确落到屏幕控件；仓库公开的本地 ASR 与像素校验动作缓存说明交付路径可确定，属工作流结构推理。
+    evidence_ids:
+    - ev-20f7c9156fc00dc0
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星标从 47 增至 57 的关注度数据，缺少用户反馈、issue 讨论或采用案例，无法证明持续使用或强场景共识。
+    evidence_ids:
+    - ev-20f7c9156fc00dc0
+    - ev-a11ff1bb2b625151
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未披露定价或付费路径；可能的买方是愿为无障碍或效率工具付费的个人与机构，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-20f7c9156fc00dc0
+  - gate: truth
+    status: insufficient
+    reason: 动作缓存的命中率、误点击风险与安全边界均未公开核验，承诺的低延迟能否稳定转化为正确桌面动作仍缺证据。
+    evidence_ids:
+    - ev-20f7c9156fc00dc0
+  next_validation: 追踪该仓库 README 与 issue/discussion 中关于支持任务范围、动作缓存命中率与误操作处理的公开说明。
+  market: ''
+  job: Windows 桌面用户在双手不便（如行动受限、正在操作其他设备）或需要快速免手操作时，对着屏幕说出指令，让系统识别语音并定位屏幕控件，完成点击、输入等桌面任务。
+  job_en: Windows desktop users who cannot easily use their hands or need fast hands-free operation speak
+    commands to the screen, letting the system recognize speech and locate on-screen controls to complete
+    clicking, typing, and other desktop tasks.
+  pain: 键盘鼠标对行动不便者不友好，重复桌面操作耗时；通用语音助手延迟高、难以精确落到屏幕上的具体控件，用户往往要反复重试或退回手动操作。
+  pain_en: Keyboard and mouse are unfriendly to users with limited mobility, and repetitive desktop operations
+    are time-consuming; general voice assistants have high latency and struggle to target specific on-screen
+    controls, forcing retries or a fallback to manual operation.
+  current_alternative: Windows 自带语音识别与辅助功能工具、宏脚本/自动化工具，或直接手动键盘鼠标操作。
+  current_alternative_en: Windows built-in speech recognition and accessibility tools, macro scripts/automation
+    tools, or manual keyboard and mouse operation.
+  usage_reason: 推断：相较通用语音助手每次都要重新识别与定位，它在本地完成语音识别并缓存已验证的动作，把“每次重新定位控件”这一步省掉，因此行动不便或高频重复点击同一控件的用户会在需要精确、低延迟点击屏幕控件时选择它；准确率与误操作率尚未核验。
+  usage_reason_en: 'Inference: unlike general voice assistants that re-recognize and re-target on every
+    command, it runs speech recognition locally and caches verified actions, removing the per-command
+    re-targeting step, so users with limited mobility or frequent repeated clicks on the same control
+    would choose it when precise, low-latency on-screen control is needed; accuracy and mis-click rates
+    are unverified.'

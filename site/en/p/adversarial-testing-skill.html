@@ -83,21 +83,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-21</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-22</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Public materials do not describe existing alternatives; by common practice, users currently rely on manual penetration testing, SAST/dependency scanners, or hand-written prompts to a single LLM code reviewer, then manually compile vulnerability reports.</dd></div>
+      <div><dt>What it replaces</dt><dd>Public materials do not describe existing alternatives; structurally these are manual penetration testing, static scanning tools, or a single AI that both reads the code and hunts for flaws.</dd></div>
       <div><dt>Business model</dt><dd>Not disclosed. MIT open source, no hosted service, no pricing page, no mention of a commercial; edition anywhere in the README.</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>The design is right; the scale is suspicious. &#34;The adversary must test blind against the source&#34; is real and I cannot fault it. But a repo with 8 commits and 0 forks calling itself battle-tested deserves a discount. For a security tool, &#34;battle-tested&#34; only counts if someone else did the battling; s…</strong>
         <p>&#34;the tester must test blind&#34; transfers to any verification product — when the verifier does not know the answer, the verification is credible. If you are building quality or security acceptance for AI products, copy this known-writer/unknowing-executor split between two agents; it is far more credible than a single agent auditing itself.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: versus a single LLM code review or manual red-teaming, the workflow splits a source-reading AI and a blind attacker AI into opposing roles, removing the step of hand-writing attack prompts and manually consolidating findings each round, and keeping the attacker free of source-code priors; small teams with limited budget needing a quick pre-release self-check would therefore choose it before launch.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: versus single-model self-review, splitting source reading and blind attack across two AIs removes the step where a model excuses flaws it already understands, and forces the attacker to reproduce paths without source knowledge; security engineers doing pre-release self-checks without budget for manual pentests would pick it.</dd></div>
       <div><dt>Evidence and risk</dt><dd>① Whether forks grow in three months — a security tool being forked means people actually run it;; stars can be bought, forks cannot; ② Whether anyone other than the author publicly uses its report formats (SARIF into the GitHub; Security Tab); ③ Run its workflow against a real project and check whe…</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>A security engineer or solo developer, before a release, feeds the product source to one AI that reads the code while a second AI attacks it blind as a hacker, using multi-round adversarial play to surface vulnerabilities and produce reproducible test cases for pre-launch security self-testing.</p>
-      <p>Public materials offer only the product description, with no user complaints or incident data; by workflow inference, small teams lack dedicated pentest budget and headcount, manual red-teaming is costly and slow, and a single AI code reviewer tends to share the author&#39;s blind spots, missing genuinely exploitable attack paths.</p>
+      <p>A security engineer or solo developer, before shipping, hands their product source to one AI to read while a second AI attacks it blind, using the adversarial exchange to surface vulnerabilities and produce reproducible attack paths.</p>
+      <p>Public materials offer only the product description and 43 repository stars, with no user complaints or cases; by workflow inference, the pain is that manual penetration testing is costly and slow, while single-model self-review rationalizes away issues once it has seen the source and misses real attack surface.</p>
       <strong>Worth dissecting</strong>
     </details>
 
@@ -105,7 +105,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>Pits two AIs against your product: one reads the source, the other attacks it blind, like a hacker.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: versus a single LLM code review or manual red-teaming, the workflow splits a source-reading AI and a blind attacker AI into opposing roles, removing the step of hand-writing attack prompts and manually consolidating findings each round, and keeping the attacker free of source-code priors; small teams with limited budget needing a quick pre-release self-check would therefore choose it before launch.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: versus single-model self-review, splitting source reading and blind attack across two AIs removes the step where a model excuses flaws it already understands, and forces the attacker to reproduce paths without source knowledge; security engineers doing pre-release self-checks without budget for manual pentests would pick it.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -299,7 +299,7 @@ in three months.</p></article></div>
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1246 in AI + Dev →
+        1262 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -391,7 +391,7 @@ in three months.</p></article></div>
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4220 cases · 178 business reads</span>
+    <span>4297 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-22</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

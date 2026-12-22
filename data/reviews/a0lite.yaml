@@ -248,3 +248,45 @@
   usage_reason_en: 'Inference: if the lightweight agent completes a defined task with fewer dependencies
     and produces reviewable output, developers may choose it under resource constraints or to cut setup;
     but no task loop is shown, so it is unclear which step burden it removes versus prior practice.'
+- id: req-full-a0lite-2026-12-22
+  project_slug: a0lite
+  level: full
+  reviewed_at: '2026-12-22T03:47:08Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 公开材料仅有“最高效 AI 代理”定位与仓库星标，未说明接收什么材料、执行哪些动作、交付什么结果，无法还原旧工作流与不采用的后果，需求与痛点均写不出来。
+    evidence_ids:
+    - ev-20a1636001821e52
+    - ev-9379f1dbd8d465dc
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集仓库 README 与 issue 中的具体任务示例、运行依赖和可复现输出，确认它接收什么输入、执行哪些动作、交付什么结果。
+  market: ''
+  job: 开发者希望在本地或受限环境中运行一个轻量代理，把代码或开发任务交给它处理并拿到可核对的结果；但公开材料没有说明它接收什么材料、执行哪些动作、交付什么产物，任务本身无法具体化。
+  job_en: Developers want to run a lightweight agent locally or in constrained environments to hand off
+    code or development tasks and get checkable results; however, public material does not state what
+    inputs it takes, what actions it performs, or what it delivers, so the task cannot be made concrete.
+  pain: 公开材料只有“最高效 AI 代理”的定位与仓库星标，没有说明通用代理在依赖、资源或配置上的具体痛点，也没有失败场景或用户抱怨，痛点无法从证据中还原。
+  pain_en: Public material offers only the positioning 'the most efficient AI agent' and repository stars;
+    it identifies no concrete pain around dependencies, resources or setup of general agents, and no failure
+    scenario or user complaint, so the pain cannot be reconstructed from evidence.
+  current_alternative: 按现有材料只能推测开发者会用通用代理框架、脚本或手工执行开发任务，但没有任何证据显示这些替代方式被实际使用或存在摩擦。
+  current_alternative_en: From current material one can only infer that developers use general agent frameworks,
+    scripts or manual execution, but no evidence shows these alternatives are actually used or cause friction.
+  usage_reason: 推断：若轻量代理能在更少依赖下完成明确任务并给出可复核输出，开发者会在资源受限或想减少配置时选择它；但材料未展示任何任务闭环，这一选择理由目前只是结构推测。
+  usage_reason_en: 'Inference: if the lightweight agent completed a defined task with fewer dependencies
+    and produced reviewable output, developers might choose it under resource constraints or to cut setup;
+    but no task loop is shown, so this rationale remains structural speculation.'

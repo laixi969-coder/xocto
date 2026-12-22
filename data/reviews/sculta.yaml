@@ -435,3 +435,57 @@
     brittle script steps, and strict-by-default manifold CSG booleans with transactional snapshots yield
     checkable geometry, which is why developers needing reliable agent-produced solid models would choose
     it.'
+- id: req-full-sculta-2026-12-22
+  project_slug: sculta
+  level: full
+  reviewed_at: '2026-12-22T03:51:08Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 AI 代理自动产出参数化 3D 实体模型的需求，痛点是 headless Blender 加 bpy 脚本体积大、布尔易出非流形且难回滚；公开仓库给出旧流程与替代动作，结构推理成立，但缺用户采用证据。
+    evidence_ids:
+    - ev-9dfe6855df92fb19
+    - ev-ee6be688f7a4296c
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只说明产品面向 AI 代理开发者并提供 MCP/CLI 集成，未给出目标用户持续使用、社区讨论或客户案例；关注度不能替代采用共识。
+    evidence_ids:
+    - ev-6c2afae2baa29e11
+    - ev-48378528fee0fc23
+  - gate: model
+    status: insufficient
+    reason: 公开页面称浏览器端可免费导出 GLB/STL/3MF/STEP/SVG，但未说明付费主体、定价或单位经济；免费开源与潜在 to B 路径并存，付费路径尚未核验。
+    evidence_ids:
+    - ev-ee6be688f7a4296c
+    - ev-3bb159629569047a
+  - gate: truth
+    status: insufficient
+    reason: 公开仓库宣称严格流形布尔与事务快照，但缺少可复现的导出结果、失败回滚演示或部署文档；交付确定性与人工安全边界尚缺公开验证。
+    evidence_ids:
+    - ev-9dfe6855df92fb19
+    - ev-ee6be688f7a4296c
+  next_validation: 追踪 Sculta 的 公开代码仓库 issue/discussion 与官方文档，查找可复现的 STEP/IGES 导出案例、流形布尔失败回滚记录及实际部署反馈。
+  market: ''
+  job: AI 代理开发者或技术美术在需要让代理自动生成可制造的参数化 3D 实体模型时，把建模指令通过 MCP/CLI 交给引擎，处理几何创建、布尔运算与导出，最终得到可交付的 STEP/IGES
+    或水密网格文件。
+  job_en: AI agent developers or technical artists who need an agent to automatically produce manufacturable
+    parametric 3D solid models pass modeling instructions through MCP/CLI to the engine, handling geometry
+    creation, boolean operations, and export to deliver STEP/IGES or watertight mesh files.
+  pain: 公开仓库说明旧方案依赖 953 MB 的 headless Blender 与脆弱的 bpy 脚本，代理执行布尔建模时易产生非流形几何且难以回滚；不解决则代理无法稳定产出可制造实体，需人工返工或放弃自动化。
+  pain_en: The public repository states the old approach relies on a 953 MB headless Blender stack and
+    brittle bpy scripting, where agent-driven boolean modeling easily produces non-manifold geometry and
+    is hard to roll back; without a fix, agents cannot reliably produce manufacturable solids and require
+    manual rework or abandon automation.
+  current_alternative: 当前替代是运行 headless Blender 并用 bpy 脚本驱动网格建模、布尔与预览，或由建模师手动操作 Blender 完成实体建模后再导出。
+  current_alternative_en: The current alternative is running headless Blender with bpy scripts to drive
+    mesh modeling, booleans, and previews, or having a modeler manually operate Blender to build solids
+    before export.
+  usage_reason: 推断：相较 headless Blender 加 bpy 脚本，Sculta 以 1.2 MB 纯 Rust 单二进制提供声明式 Sculta-Pipe、语义边/面选择器、默认严格流形
+    CSG 布尔与事务快照，减少代理脚本调试与几何修复步骤，并让失败可回滚；需要代理稳定产出可制造实体的开发者会在自动化建模管道中选择它。
+  usage_reason_en: 'Inference: compared with headless Blender plus bpy scripts, Sculta offers a 1.2 MB
+    pure-Rust single binary with declarative Sculta-Pipe, semantic edge/face selectors, strict-by-default
+    manifold CSG booleans, and transactional snapshots, reducing agent script debugging and geometry repair
+    steps while making failures rollback-able; developers needing agents to reliably produce manufacturable
+    solids would choose it for automated modeling pipelines.'

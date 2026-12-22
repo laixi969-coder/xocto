@@ -364,3 +364,55 @@
     an MCP server, CLI, and Agent Skill, automatically queries registries and compares source hashes and
     release records, and returns a verification report, collapsing multi-step manual checks into one call
     inside the agent workflow, which is why it would be chosen when agents add dependencies automatically.'
+- id: req-full-mekiki-2026-12-22
+  project_slug: mekiki
+  level: full
+  reviewed_at: '2026-12-22T03:49:57Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 agent 工作流引入 OSS 依赖前确认包名未被仿冒的需求，痛点是 slopsquatting 可能引入恶意代码且人工核对注册表负担重；公开仓库说明其以 MCP/CLI
+      检索注册表并比对哈希与发布记录，交付路径可确定，属结构推理。
+    evidence_ids:
+    - ev-b44ad65b76899668
+    - ev-9ecebf039286dfb8
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库显示收藏数从 144 增至 160，说明开发者社区有关注，但收藏与关注不能证明目标用户持续使用或形成共识；缺少 issue、讨论或客户案例说明谁在何种场景部署。
+    evidence_ids:
+    - ev-b44ad65b76899668
+    - ev-9ecebf039286dfb8
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或收入路径；作为开源 MCP 工具，钱可能来自企业安全采购、托管服务或捐赠，这是判断而非已验证事实，缺少付费证据。
+    evidence_ids:
+    - ev-b44ad65b76899668
+  - gate: truth
+    status: insufficient
+    reason: 公开仓库仅说明只读核验能力，缺少可复现的实测、部署文档或 issue 记录来确认哈希比对与发布记录核验能否稳定交付，以及人工与安全边界如何界定。
+    evidence_ids:
+    - ev-b44ad65b76899668
+    - ev-9ecebf039286dfb8
+  next_validation: 追踪 mekiki 仓库的 issue、discussion 与 README 部署文档，确认是否有用户报告在 agent 工作流中实际部署、替代了何种旧流程以及核验结果是否可复现。
+  market: ''
+  job: AI 工程师或全栈开发者在 agent 工作流中准备引入一个 OSS 依赖前，需要处理 agent 生成的包名与注册表元数据，完成包名真伪核验并决定是否拉取。
+  job_en: An AI engineer or full-stack developer, before adding an OSS dependency inside an agent workflow,
+    must process agent-generated package names and registry metadata to verify whether the package is
+    genuine and decide whether to pull it.
+  pain: 公开材料显示产品针对 slopsquatting（仿冒包名）风险；结构推理下，agent 生成的包名可能指向不存在或仿冒的注册表条目，若直接拉取会引入恶意代码，而人工逐条比对注册表与发布记录负担重且易漏。
+  pain_en: Public materials show the product targets slopsquatting risk; by structural inference, agent-generated
+    package names may point to nonexistent or impersonated registry entries, and pulling them directly
+    can introduce malicious code, while manual registry and release-record comparison is burdensome and
+    error-prone.
+  current_alternative: 公开材料未说明用户当前的具体替代流程；结构推理下，常见做法是人工在注册表页面核对包名、发布者与下载量，或依赖 agent 自身判断，缺少自动化的哈希与发布记录比对。
+  current_alternative_en: Public materials do not describe the current alternative workflow; by structural
+    inference, common practice is manually checking registry pages for name, publisher and download counts,
+    or relying on the agent's own judgment, without automated hash and release-record comparison.
+  usage_reason: 推断：相较人工逐条查注册表，mekiki 以 MCP 服务器和 CLI 接收待验证包名，自动检索注册表并比对源码哈希与发布记录，输出核验报告，把多步人工核对压缩为一次调用，因此会在
+    agent 自动引入依赖的场景下被选择。
+  usage_reason_en: 'Inference: compared with manual registry lookups, mekiki accepts package names via
+    an MCP server and CLI, automatically queries registries and compares source hashes and release records,
+    and outputs a verification report, collapsing multi-step manual checks into one call, so it would
+    be chosen in scenarios where agents add dependencies automatically.'

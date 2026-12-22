@@ -40,3 +40,50 @@
   usage_reason_en: 'Inference: ffmpeg.wasm runs transcoding inside the user''s browser, removing the source
     upload and server queue step, which appeals to web products with large uploads, privacy sensitivity,
     or a need for instant preview.'
+- id: req-full-v0130-2026-12-22
+  project_slug: v0130
+  level: full
+  reviewed_at: '2026-12-22T03:51:42Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决网页端音视频转码需上传服务器、排队等待的痛点，旧流程与替代方式清晰，交付闭环可确定，属工作流结构推理。
+    evidence_ids:
+    - ev-b3abbd71d651f4a2
+    - ev-25f5e66b49855415
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 FFmpeg 作为多媒体核心组件的公开说明，缺少 ffmpeg.wasm 自身的采用规模、用户反馈或社区讨论证据，共识强度无法判断。
+    evidence_ids:
+    - ev-cb9c0c460482855a
+    - ev-b3abbd71d651f4a2
+  - gate: model
+    status: insufficient
+    reason: 开源项目，公开材料未披露定价或付费路径；可能通过嵌入授权或托管服务收费，但这是推断而非已验证事实。
+    evidence_ids:
+    - ev-77d0e09b40e46af0
+    - ev-c57bf4e4d31e35ec
+  - gate: truth
+    status: insufficient
+    reason: 浏览器端性能、格式兼容范围与交付确定性缺少公开实测或发布说明细节，承诺能否稳定兑现尚未核验。
+    evidence_ids:
+    - ev-900120199193ec98
+    - ev-25a42a935142585f
+  next_validation: 收集 ffmpeg.wasm v0.13.0 官方发布说明中的支持格式与浏览器性能说明，以及 公开代码仓库 issue 中关于实际使用和兼容性的公开反馈。
+  market: ''
+  job: 网页应用开发者在用户上传音视频后，需要在浏览器内完成转码、裁剪或压缩，并把处理后的文件直接交还给用户。
+  job_en: Web app developers need to transcode, trim, or compress uploaded audio and video inside the
+    browser and return the processed file directly to the user.
+  pain: 公开材料显示 FFmpeg 是多媒体处理的核心组件，但网页端没有原生转码能力；旧流程要把原始素材上传服务器再排队转码，占用带宽与算力，大文件等待时间长，也扩大隐私暴露面。
+  pain_en: Public material shows FFmpeg is a core multimedia component, yet browsers have no native transcoding;
+    the old flow uploads source media to a server and queues transcoding, consuming bandwidth and compute,
+    making large files slow, and widening privacy exposure.
+  current_alternative: 服务端 FFmpeg 转码服务、云媒体处理 API，或让用户先用桌面软件处理后再上传。
+  current_alternative_en: Server-side FFmpeg transcoding, cloud media-processing APIs, or asking users
+    to process files in desktop software before uploading.
+  usage_reason: 推断：ffmpeg.wasm 把 FFmpeg 的转码动作放到用户浏览器内执行，省去原始素材上传和服务器排队这一步，因此对上传体积大、隐私敏感或希望即时预览的网页产品更有吸引力。
+  usage_reason_en: 'Inference: ffmpeg.wasm runs FFmpeg transcoding inside the user''s browser, removing
+    the source upload and server queue step, which appeals to web products with large uploads, privacy
+    sensitivity, or a need for instant preview.'

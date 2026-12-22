@@ -38,3 +38,49 @@
   usage_reason: 推断：系统在通话接入时自动标记疑似合成语音，减少用户事后举报与人工核查的滞后，因此运营商会在诈骗高发场景下选择它。
   usage_reason_en: 'Inference: the system flags suspected synthetic voice at call intake, reducing the
     lag of post-hoc reports and manual checks, so carriers adopt it in high-fraud scenarios.'
+- id: req-full-kt-ai-startup-pickle-to-develop-system-to-flag-ai-generated-2026-12-22
+  project_slug: kt-ai-startup-pickle-to-develop-system-to-flag-ai-generated
+  level: full
+  reviewed_at: '2026-12-22T03:49:40Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决运营商在通话接入时识别 AI 合成语音诈骗的需求，痛点是用户与运营商缺少通话前的识别手段；公开报道确认合作开发标记系统，但痛点与替代方式属工作流结构推理，尚无用户反馈或案例佐证。
+    evidence_ids:
+    - ev-70f79d0e811a8798
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 KT 与 Pickle 合作开发公告，未披露上线时间、覆盖范围、运营商采用规模或用户反馈，无法判断场景共识是否形成。
+    evidence_ids:
+    - ev-70f79d0e811a8798
+  - gate: model
+    status: insufficient
+    reason: 公开报道未说明该系统由 KT 自用、对外销售还是按通话量收费，采购方式与付费路径均未披露；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-70f79d0e811a8798
+  - gate: truth
+    status: insufficient
+    reason: 未披露检测准确率、误报率、拦截与提示的人工复核边界，也未说明合成语音对抗升级后的更新机制，交付确定性尚无法核对。
+    evidence_ids:
+    - ev-70f79d0e811a8798
+  next_validation: 追踪 KT 的官网定价、客户案例、公开部署文档及 issue/discussion。
+  market: ''
+  job: 电信运营商的反欺诈与安全团队在通话接入环节处理来电语音流，识别疑似 AI 合成语音并决定是否拦截或向用户提示。
+  job_en: Telecom anti-fraud and security teams process incoming call audio at call intake, identify suspected
+    AI-synthesized voice, and decide whether to block or warn the user.
+  pain: 公开报道仅确认 KT 与 Pickle 合作开发标记 AI 生成电话的系统，未直接描述用户痛点；结构推理是：AI 合成语音让冒充亲友或机构的诈骗更难辨认，而运营商在通话接入时缺少自动识别手段，用户往往在受骗后才察觉。
+  pain_en: The public report only confirms that KT and Pickle are developing a system to flag AI-generated
+    calls and does not directly describe user pain; the structural inference is that AI-synthesized voice
+    makes impersonation scams harder to spot, carriers lack automated identification at call intake, and
+    users often notice only after being defrauded.
+  current_alternative: 公开材料未说明现有替代；结构推理是运营商目前依赖用户事后举报、人工客服核查和号码黑名单等事后或静态手段，难以在通话接入时判断语音是否合成。
+  current_alternative_en: Public materials do not describe current alternatives; the structural inference
+    is that carriers rely on post-hoc user reports, manual customer-service checks, and static number
+    blacklists, which cannot judge whether voice is synthetic at call intake.
+  usage_reason: 推断：相较事后举报与人工核查，该系统在通话接入时自动标记疑似合成语音，把识别动作前移到用户接听之前，减少诈骗发生后才处理的滞后；因此运营商会在冒充亲友或机构类诈骗高发时选择它。
+  usage_reason_en: 'Inference: compared with post-hoc reports and manual checks, the system automatically
+    flags suspected synthetic voice at call intake, moving identification before the user answers and
+    reducing the lag of handling scams only after they occur; carriers would therefore choose it when
+    impersonation scams are frequent.'

@@ -82,21 +82,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-21</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-22</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Public materials do not describe current user practice; by structural inference, alternatives are manually searching registries such as npm/PyPI, checking publisher and download signals, comparing repository provenance, or trusting agent output and installing directly.</dd></div>
+      <div><dt>What it replaces</dt><dd>Public materials do not describe the current alternative workflow; by structural inference, common practice is manually checking registry pages for name, publisher and download counts, or relying on the agent&#39;s own judgment, without automated hash and release-record comparison.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>Trend: as agent stacks multiply, dependency supply-chain security shifts from edge concern to blocking step. Entry: embed OSS dependency auditing into CI/CD pipelines for small teams and solo devs, billing per audit run or team seat rather than selling the tool.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: compared with manual registry checks, mekiki accepts package names via an MCP server, CLI, and Agent Skill, automatically queries registries and compares source hashes and release records, and returns a verification report, collapsing multi-step manual checks into one call inside the agent workflow, which is why it would be chosen when agents add dependencies automatically.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: compared with manual registry lookups, mekiki accepts package names via an MCP server and CLI, automatically queries registries and compares source hashes and release records, and outputs a verification report, collapsing multi-step manual checks into one call, so it would be chosen in scenarios where agents add dependencies automatically.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>An AI engineer or full-stack developer, before adding an OSS dependency inside an agent workflow, takes the package name and registry metadata produced by the agent and verifies package authenticity and source integrity before deciding whether to pull it.</p>
-      <p>Public materials show the product targets slopsquatting risk; by structural inference, agent-generated package names may be nonexistent or near-miss imitations, manual registry checks and source-hash comparison are burdensome, and a missed check can pull a malicious or wrong dependency.</p>
+      <p>An AI engineer or full-stack developer, before adding an OSS dependency inside an agent workflow, must process agent-generated package names and registry metadata to verify whether the package is genuine and decide whether to pull it.</p>
+      <p>Public materials show the product targets slopsquatting risk; by structural inference, agent-generated package names may point to nonexistent or impersonated registry entries, and pulling them directly can introduce malicious code, while manual registry and release-record comparison is burdensome and error-prone.</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -104,7 +104,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>Before pulling an OSS dependency into an agent workflow, engineers run mekiki (MCP server / CLI) to verify the package name against registry records, source hashes, and release history, producing a human-readable audit report that confirms or flags slopsquatting.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with manual registry checks, mekiki accepts package names via an MCP server, CLI, and Agent Skill, automatically queries registries and compares source hashes and release records, and returns a verification report, collapsing multi-step manual checks into one call inside the agent workflow, which is why it would be chosen when agents add dependencies automatically.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with manual registry lookups, mekiki accepts package names via an MCP server and CLI, automatically queries registries and compares source hashes and release records, and outputs a verification report, collapsing multi-step manual checks into one call, so it would be chosen in scenarios where agents add dependencies automatically.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -114,6 +114,9 @@
             <strong>Supported</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://github.com/sahenjp/mekiki" target="_blank" rel="noopener">mekiki · 2026-12-05 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -121,6 +124,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://github.com/sahenjp/mekiki" target="_blank" rel="noopener">mekiki · 2026-12-05 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -135,6 +141,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://github.com/sahenjp/mekiki" target="_blank" rel="noopener">mekiki · 2026-12-05 ↗</a>
+          </div>
         </article>
       </div>
     </details>
@@ -157,7 +166,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-21</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-22</p>
       </div>
     </div>
   </section>
@@ -226,7 +235,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1246 in AI + Dev →
+        1262 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +327,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4220 cases · 178 business reads</span>
+    <span>4297 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-22</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

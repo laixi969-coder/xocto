@@ -320,3 +320,50 @@
     VS Code, giving developers a checkable basis before compacting or switching sessions and reducing
     wasted tokens and quality loss; this motivation is structural inference, not yet confirmed by user
     feedback.'
+- id: req-full-antigravity-context-intelligence-2-2026-12-22
+  project_slug: antigravity-context-intelligence-2
+  level: full
+  reviewed_at: '2026-12-22T03:47:45Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 Antigravity 开发者上下文膨胀与缓存未命中导致成本和质量下降的需求；旧替代是手动清空、重启会话和事后查账单，不解决则持续消耗无效 token。这是基于产品说明的工作流结构推理，公开材料尚无用户痛点反馈。
+    evidence_ids:
+    - ev-370f375fe8743807
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 Open VSX 扩展页与约 57 星的开源仓库，缺少开发者评价、issue 讨论或持续使用证据；关注度不能证明场景共识。
+    evidence_ids:
+    - ev-370f375fe8743807
+  - gate: model
+    status: insufficient
+    reason: 开源扩展未见定价页或付费路径；推断买方可能是使用 Antigravity 的团队或开发者，但公开材料没有收入、采购或赞助证据。
+    evidence_ids:
+    - ev-370f375fe8743807
+  - gate: truth
+    status: insufficient
+    reason: 上下文占用与缓存未命中数据的来源、准确性及是否依赖 Antigravity 未公开接口均未说明，承诺能否确定性交付尚缺部署文档或实测证据。
+    evidence_ids:
+    - ev-370f375fe8743807
+  next_validation: 收集该扩展的 Open VSX 页面更新、仓库 issue/discussion 或发布说明，确认上下文与缓存数据的来源、准确性及开发者实际使用反馈。
+  market: ''
+  job: 使用 Google Antigravity 的开发者在一轮对话变慢、回答质量下降或 token 费用上升时，查看上下文窗口被哪些内容占满、提示缓存为何未命中，并据此决定何时压缩上下文或切换会话。
+  job_en: Developers using Google Antigravity, when a session slows down, answer quality drops, or token
+    costs rise, inspect what fills the context window and why prompt cache misses occur, then decide when
+    to compact the context or switch sessions.
+  pain: 上下文被无关内容占满会降低回答质量，缓存未命中会推高 token 成本，而代理界面本身不解释这些原因；公开材料只给出产品功能说明，没有用户抱怨或案例直接佐证痛点强度。
+  pain_en: Context filled with irrelevant content degrades answers and cache misses raise token costs,
+    while the agent interface itself does not explain these causes; public materials only describe product
+    features and contain no user complaints or cases directly evidencing pain intensity.
+  current_alternative: 依赖代理自带的状态栏、手动清空或重启会话，以及事后查看账单；这些做法无法在会话中定位占用来源和缓存未命中原因。
+  current_alternative_en: Relying on the agent's built-in status bar, manually clearing or restarting
+    sessions, and checking bills after the fact; these do not locate what fills the context or why cache
+    misses occur during a session.
+  usage_reason: 推断：相较盲目清空会话或事后看账单，它通过侧边栏、状态栏和 VS Code 扩展直接展示上下文占用来源与缓存未命中原因，让开发者在压缩或换会话前有依据，减少无效 token
+    消耗；该因果基于产品能力与工作流结构推理，尚无用户反馈证实。
+  usage_reason_en: 'Inference: compared with blindly clearing sessions or checking bills afterward, it
+    uses a side pane, statusline, and VS Code extension to show what fills the context and why cache misses
+    occur, giving developers a basis before compacting or switching sessions and reducing wasted tokens;
+    this causal claim is a workflow inference from product capability, not yet confirmed by user feedback.'

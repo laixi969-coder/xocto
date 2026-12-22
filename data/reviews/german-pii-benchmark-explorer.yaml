@@ -41,3 +41,45 @@
   usage_reason_en: If the page provides reproducible German PII evaluation results, users could use it
     to screen redaction tools and reduce the burden of building test sets; this is inference and the page's
     actual function remains unverified.
+- id: req-full-german-pii-benchmark-explorer-2026-12-22
+  project_slug: german-pii-benchmark-explorer
+  level: full
+  reviewed_at: '2026-12-22T03:49:15Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 候选仅有一个“德语 PII 基准浏览”名称，未说明输入材料、评估动作与交付结果；所引证据均为德语学习站与维基百科词条，与 PII 评测无关，无法还原用户任务与痛点。
+    evidence_ids:
+    - ev-8fe6d2faccc74845
+    - ev-b2081359f50e5441
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该项目的官方说明页或仓库 README/评测结果页，确认其输入数据、评测方法与可复现输出；当前所引证据均为无关的德语学习与维基百科页面。
+  market: ''
+  job: 德语文本处理团队（如法律、金融、医疗合规人员）在需要评估个人身份信息识别或脱敏工具时，使用该基准页面查看或比较模型表现；但候选未披露具体输入材料、评估动作与交付结果。
+  job_en: German-language text teams (e.g., legal, financial, healthcare compliance staff) would use the
+    benchmark page to view or compare PII detection or redaction model performance; the candidate discloses
+    no specific input materials, evaluation actions, or deliverables.
+  pain: 公开材料未提供任何用户痛点证据；仅能从“基准浏览”这一名称推断德语 PII 识别缺少可比较的评测参照，但这是结构推理，且页面本身是否提供评测结果也未证实。
+  pain_en: No public evidence of user pain is provided; only the name 'benchmark explorer' suggests German
+    PII detection lacks a comparable evaluation reference, which is structural inference, and whether
+    the page actually provides evaluation results is unverified.
+  current_alternative: 候选未说明现有替代方式；按结构推理，团队可能自行构造测试集或依赖供应商自述效果，但无公开证据支持。
+  current_alternative_en: The candidate describes no current alternatives; by structural inference teams
+    may build their own test sets or rely on vendor claims, but no public evidence supports this.
+  usage_reason: 推断：若页面能提供可复现的德语 PII 评测结果，用户可据此筛选脱敏工具、减少自建测试集的负担；但页面实际功能、数据来源与输出均未披露，无法确认用户为何会选择它。
+  usage_reason_en: 'Inference: if the page offered reproducible German PII evaluation results, users could
+    screen redaction tools and reduce the burden of building test sets; however, the page''s actual function,
+    data sources, and outputs are undisclosed, so why users would choose it cannot be confirmed.'

@@ -88,3 +88,47 @@
   usage_reason_en: 'Inference: if Iris lets an AI agent take data and graphical-abstract requests and
     return artwork while checking color accessibility, it could cut layout adjustment and compliance rework,
     so researchers under deadline might choose it; no user feedback or case supports this motive.'
+- id: req-full-iris-2026-12-22
+  project_slug: iris
+  level: full
+  reviewed_at: '2026-12-22T03:49:35Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 候选摘要描述了科学插图与配色检查任务，但所引证据均为 IRIS 税务系统、IRIS 会计软件和 Iris Shaders 等同名无关项目，未提供科研绘图痛点、现有替代或采用行为，无法确认需求与痛点。
+    evidence_ids:
+    - ev-d668e360ea31703a
+    - ev-54961593d70752eb
+    - ev-171c4ecb524f197c
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 Iris 科研绘图项目的官方仓库或产品页，收集其 issue、discussion、使用文档及科研人员对生成图稿与配色检查结果的实际反馈。
+  market: ''
+  job: 科研人员在论文投稿或会议海报阶段，把实验数据、图表和图形摘要需求交给 Claude Code 或 Codex 中的 Iris 技能，生成可编辑的科学插图并检查配色可访问性。
+  job_en: At paper submission or conference-poster stage, researchers hand experimental data and figure
+    or graphical-abstract needs to Iris skills in Claude Code or Codex to generate editable scientific
+    illustrations and check color accessibility.
+  pain: 公开材料未提供科研人员对绘图耗时、版式返工或配色不合规被期刊退回的抱怨、案例或使用反馈；候选摘要中的痛点描述属于产品功能说明，不能作为用户痛点证据。
+  pain_en: The public materials provide no complaints, cases, or usage feedback from researchers about
+    plotting time, layout rework, or journal rejection over non-compliant color schemes; the pain description
+    in the candidate summary is product functionality, not user pain evidence.
+  current_alternative: 公开证据未记录科研人员当前如何完成科学插图、图形摘要和配色检查；R/Python 绘图脚本配合 Illustrator 或 BioRender 只是候选摘要中的推断，没有可引用的替代行为证据。
+  current_alternative_en: The public evidence does not record how researchers currently produce scientific
+    figures, graphical abstracts, and color checks; R/Python plotting scripts with Illustrator or BioRender
+    are only inferred in the candidate summary, with no citable alternative-behavior evidence.
+  usage_reason: 公开材料未说明用户为何会选择 Iris 而非现有绘图流程，也没有用户反馈或客户案例支持采用动机；产品能力本身不能解释用户选择。
+  usage_reason_en: The public materials do not explain why users would choose Iris over existing plotting
+    workflows, and no user feedback or customer cases support adoption motivation; product capability
+    alone cannot explain user choice.

@@ -83,30 +83,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-21</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-22</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未说明现有替代方式；按行业常规推断，用户目前依赖 NLE 或 DAW 手动铺配乐、逐帧拖拽音效、手动调整对白与音乐电平，或外包给声音设计师完成。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未说明用户当前的具体替代方式；从产品定位推断，旧做法是在 DAW 或 NLE 中手动挑选音乐、逐帧放置音效并手动调整对白与音乐电平，或依赖通用 AI 音轨生成工具。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>AI 正切入视频后期最后一公里——配乐、SFX 对齐与混音仍靠人工逐帧操作。切入：面向每周出 2–5 集的独立播客/短视频创作者，按集交付完整音轨，替代 DAW 手工或外包混音。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较手动在 NLE/DAW 中逐帧对齐与反复调平，ReelCue 以参考轨道为输入自动生成配乐、把音效对齐到画面切换点并平衡对白与音乐电平，减少逐帧拖拽和反复试听调平这两步负担，因此时间紧、需要快速产出可用音轨的剪辑师或小团队会在粗剪后选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 ReelCue 公开仓库的 issue、discussion 与 README 部署文档，确认是否有真实剪辑师或声音设计师报告逐帧对齐与电平平衡的实际交付结果及替代的旧流程。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较手动在 DAW/NLE 中逐帧对齐音效和手动平衡电平，ReelCue 通过参考轨道引导配乐、按画面切换点自动对齐音效、并自动平衡对白与音乐电平，减少逐帧放置和反复调电平的步骤；需要快速产出可用粗配音轨的视频编辑或声音设计师会在时间紧、参考风格明确时选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 ReelCue 仓库的 issue、discussion 与 README 更新，确认是否有视频编辑或声音设计师公开报告实际部署场景、替代的旧流程及交付结果。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>视频编辑或声音设计师在完成粗剪后，把成片和参考音轨交给 ReelCue，由 AI 代理生成匹配配乐、把音效逐帧对齐到画面切换点、自动平衡对白与音乐电平，输出完整音轨供人工审核后导出。</p>
-      <p>公开材料只给出产品能力，没有用户抱怨或案例；从工作流结构推断，痛点在于粗剪后配乐与音效需要逐帧手动对齐、对白与音乐电平需反复试听调整，且参考轨道与成片之间的匹配依赖人工判断，不解决则后期音轨制作耗时且一致性难保证。</p>
+      <p>视频编辑或声音设计师在完成粗剪后，把成片和参考轨道交给 ReelCue，由 AI 代理生成匹配配乐、逐帧对齐音效到画面切换点、平衡对白与音乐电平，输出完整音轨供人工审核后导出。</p>
+      <p>公开材料未直接记录用户抱怨，但产品说明指向一个具体痛点：手动为粗剪配乐、逐帧对齐音效并平衡对白与音乐电平是重复且耗时的后期工作，且对白被音乐盖住会直接影响成片可用性。这是基于工作流结构的推断。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决粗剪后配乐、音效逐帧对齐与对白音乐电平平衡的需求，痛点在于手动对齐与反复调平耗时且依赖人工判断；公开说明已给出输入（成片与参考轨道）、动作（生成配乐、对齐音效、平衡电平）与交付（完整音轨供审核导出），属工作流结构推理，尚无用户痛点或采用证据。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较手动在 NLE/DAW 中逐帧对齐与反复调平，ReelCue 以参考轨道为输入自动生成配乐、把音效对齐到画面切换点并平衡对白与音乐电平，减少逐帧拖拽和反复试听调平这两步负担，因此时间紧、需要快速产出可用音轨的剪辑师或小团队会在粗剪后选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 ReelCue 公开仓库的 issue、discussion 与 README 部署文档，确认是否有真实剪辑师或声音设计师报告逐帧对齐与电平平衡的实际交付结果及替代的旧流程。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决粗剪后配乐、逐帧对齐音效与对白/音乐电平平衡的重复后期任务；公开产品说明显示其以参考轨道引导、按切换点对齐、自动平衡电平并输出完整音轨，结构上能减少逐帧放置与反复调电平的负担，不解决的后果是对白被盖住或音画不同步。此为工作流结构推理，尚无用户抱怨或案例直接佐证痛点强度。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较手动在 DAW/NLE 中逐帧对齐音效和手动平衡电平，ReelCue 通过参考轨道引导配乐、按画面切换点自动对齐音效、并自动平衡对白与音乐电平，减少逐帧放置和反复调电平的步骤；需要快速产出可用粗配音轨的视频编辑或声音设计师会在时间紧、参考风格明确时选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 ReelCue 仓库的 issue、discussion 与 README 更新，确认是否有视频编辑或声音设计师公开报告实际部署场景、替代的旧流程及交付结果。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -114,28 +114,40 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决粗剪后配乐、音效逐帧对齐与对白音乐电平平衡的需求，痛点在于手动对齐与反复调平耗时且依赖人工判断；公开说明已给出输入（成片与参考轨道）、动作（生成配乐、对齐音效、平衡电平）与交付（完整音轨供审核导出），属工作流结构推理，尚无用户痛点或采用证据。</p>
+          <p>它解决粗剪后配乐、逐帧对齐音效与对白/音乐电平平衡的重复后期任务；公开产品说明显示其以参考轨道引导、按切换点对齐、自动平衡电平并输出完整音轨，结构上能减少逐帧放置与反复调电平的负担，不解决的后果是对白被盖住或音画不同步。此为工作流结构推理，尚无用户抱怨或案例直接佐证痛点强度。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://reelcue.cashcash.dev/" target="_blank" rel="noopener">ReelCue · 2026-12-03 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开仓库收藏数从 265 升至 277，说明开发者社区持续关注，但收藏与关注只属规模或关注度证据，不能证明视频编辑或声音设计师在真实工作流中持续采用，也缺少用户评价或客户案例。</p>
+          <p>公开仓库收藏数从 270 增至 279，说明开发者社区有持续关注，但收藏与关注属于规模/关注度证据，不能证明视频编辑或声音设计师已将其留在工作流中；缺少 issue、discussion 或用户评价说明谁在何种场景实际使用。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://reelcue.cashcash.dev/" target="_blank" rel="noopener">ReelCue · 2026-12-03 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料未披露定价、付费主体或单位经济；按产品形态推断，钱可能来自使用该 skill 的独立剪辑师或后期工作室（to B/to C），也可能来自 AI 代理平台分成，但这是判断而非已验证事实，缺少定价页与采购记录。</p>
+          <p>公开材料未披露定价、付费主体或单位经济；从产品形态推断，钱可能来自使用 Claude Code、Cursor 等代理工具的个人创作者或小型后期团队（to C/to B），但这是判断而非已验证事实，缺少定价页或采购记录。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://reelcue.cashcash.dev/" target="_blank" rel="noopener">ReelCue · 2026-12-03 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开说明承诺输出完整音轨供人工审核后导出，但缺少可复现的实测、部署文档或 issue 讨论来核验逐帧对齐精度、对白与音乐电平平衡的稳定性，以及人工审核与安全边界是否被明确界定。</p>
+          <p>公开说明称使用真实 CC0 采样并由代码编排为原生分轨、避免 AI 分轨模糊，且输出供人工审核后导出，人工边界清晰；但缺少可复现的公开实测或部署文档证明逐帧对齐与电平平衡在真实素材上能稳定交付。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://reelcue.cashcash.dev/" target="_blank" rel="noopener">ReelCue · 2026-12-03 ↗</a>
+          </div>
         </article>
       </div>
     </details>
@@ -158,7 +170,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-21。未发现仅限该覆盖范围。 · 2026-12-21</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-22。未发现仅限该覆盖范围。 · 2026-12-22</p>
       </div>
     </div>
   </section>
@@ -227,7 +239,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%88%9B%E4%BD%9C">
-        AI + 创作 共 505 个 →
+        AI + 创作 共 515 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +331,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4220 个案例 · 178 份生意判断</span>
+    <span>4297 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-22</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

@@ -82,7 +82,7 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-21</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-22</p>
       </div>
     </div>
     <dl class="decision-list">
@@ -90,22 +90,22 @@
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是逆向工程中的类型恢复从人工逐字段比对转向本地模型加代理查询；切入可从安全研究团队和固件分析场景进入，把类型库沉淀为可复用资产，但需先证明恢复准确率足以替代人工核对。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较人工逐字段比对，它在本地直接对反编译结果做类型恢复，并把已保存结构体通过 MCP 暴露给编码代理，减少手工整理与重复推断这一步；需要离线处理敏感二进制且希望代理复用类型结果的逆向团队会因此选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集该开源仓库的 issue、discussion 或可复现实测，核对类型恢复准确率与人工核对边界。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较人工逐字段比对，它在本地直接对反编译结果做类型恢复，并把已保存结构体通过 MCP 暴露给编码代理，减少手工整理和重复推断这一步；需要离线处理敏感二进制且希望代理复用类型结果的逆向团队会因此选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集该开源仓库的 issue、讨论或可复现实测，核对类型恢复准确率与人工核对边界。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
       <p>逆向工程师在 Ghidra 中分析缺少符号的 C/C++ 二进制时，需要从反编译结果恢复结构体与字段类型，并把已保存的类型定义交给编码代理继续分析。</p>
-      <p>缺少符号时，结构体布局与字段类型只能靠人工逐段比对反编译输出推断，耗时且易错；把结果交给代理还需额外整理格式。</p>
+      <p>缺少符号时，结构体布局和字段类型只能靠人工逐段比对反编译输出推断，耗时且易错；把类型结果交给代理还需额外整理格式。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决无符号二进制中结构体与字段类型恢复的需求，痛点是人工比对反编译输出耗时易错；旧做法是手工推断并整理笔记，交付物是可供工程师与代理使用的类型定义，属工作流结构推理。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较人工逐字段比对，它在本地直接对反编译结果做类型恢复，并把已保存结构体通过 MCP 暴露给编码代理，减少手工整理与重复推断这一步；需要离线处理敏感二进制且希望代理复用类型结果的逆向团队会因此选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集该开源仓库的 issue、discussion 或可复现实测，核对类型恢复准确率与人工核对边界。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决无符号二进制中结构体与字段类型恢复的痛点，旧做法是人工比对反编译输出，交付物是可供工程师和代理使用的类型定义；这是工作流结构推理。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较人工逐字段比对，它在本地直接对反编译结果做类型恢复，并把已保存结构体通过 MCP 暴露给编码代理，减少手工整理和重复推断这一步；需要离线处理敏感二进制且希望代理复用类型结果的逆向团队会因此选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集该开源仓库的 issue、讨论或可复现实测，核对类型恢复准确率与人工核对边界。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,28 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决无符号二进制中结构体与字段类型恢复的需求，痛点是人工比对反编译输出耗时易错；旧做法是手工推断并整理笔记，交付物是可供工程师与代理使用的类型定义，属工作流结构推理。</p>
+          <p>它解决无符号二进制中结构体与字段类型恢复的痛点，旧做法是人工比对反编译输出，交付物是可供工程师和代理使用的类型定义；这是工作流结构推理。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仅有仓库星标与模型页描述，缺少逆向工程师的实际使用反馈、案例或讨论，无法判断类型恢复结果是否被持续采用。</p>
+          <p>仅有仓库星标和模型页描述，缺少逆向工程师的实际使用反馈或案例，无法判断类型恢复结果是否被持续采用。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源模型可本地运行、无需 API 密钥，但公开材料未说明付费路径或商业交付方式，钱可能来自 to B 团队采购或 to VC，属判断而非已验证事实。</p>
+          <p>开源模型可本地运行、无需 API 密钥，但公开材料未说明付费路径或商业交付方式。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>类型恢复准确率、人工核对边界与 MCP 查询的实际可靠性均未在材料中给出，承诺能否确定性交付尚缺实测依据。</p>
+          <p>类型恢复准确率、人工核对边界和 MCP 查询的实际可靠性均未在材料中给出，需实测确认。</p>
         </article>
       </div>
     </details>
@@ -157,7 +157,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-21。未发现仅限该覆盖范围。 · 2026-12-21</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-22。未发现仅限该覆盖范围。 · 2026-12-22</p>
       </div>
     </div>
   </section>
@@ -226,7 +226,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1246 个 →
+        AI + 开发 共 1262 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +318,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4220 个案例 · 178 份生意判断</span>
+    <span>4297 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-22</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

@@ -38,3 +38,44 @@
   usage_reason: 材料未说明产品能力，无法解释用户为何选择它；收购对价只反映买方估值，不构成使用理由。
   usage_reason_en: The material does not describe product capabilities, so it cannot explain why users
     would choose it; the acquisition price reflects buyer valuation, not a usage reason.
+- id: req-full-rotterdam-based-legal-ai-startup-zeno-acquired-by-wolters-kl-2026-12-22
+  project_slug: rotterdam-based-legal-ai-startup-zeno-acquired-by-wolters-kl
+  level: full
+  reviewed_at: '2026-12-22T03:51:00Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 材料只给出公司名、所在地与收购对价，未说明它解决什么法律任务、痛点或替代哪一步旧流程，价值关无法判断。
+    evidence_ids:
+    - ev-4d4e5477f9f6b555
+    - ev-5f6db098a611c526
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 Zeno 的官网定价、客户案例、公开部署文档及 issue/discussion，补足价值闸门证据。
+  market: ''
+  job: 材料仅显示 Zeno 是鹿特丹的法律 AI 初创公司并被 Wolters Kluwer 收购，未说明它处理哪类法律文件、由谁在什么情况下使用、要完成什么任务，使用场景无法还原。
+  job_en: The material only shows Zeno is a Rotterdam legal AI startup acquired by Wolters Kluwer; it
+    does not say which legal documents it handles, who uses it in what situation, or what task it completes,
+    so the job cannot be reconstructed.
+  pain: 材料未提供任何用户痛点或旧流程描述，无法判断它替代了哪一步人工工作，也无法判断痛点是否刚性。
+  pain_en: The material provides no user pain point or description of the old workflow, so it is impossible
+    to tell which manual step it replaces or whether the pain is rigid.
+  current_alternative: 材料未说明现有替代方式；所列证据均为同名无关站点（Zeno of Elea、Zeno.FM）或通用 AI 站点，不能作为法律工作替代方式的依据。
+  current_alternative_en: The material does not describe current alternatives; the cited evidence consists
+    of unrelated same-name sites (Zeno of Elea, Zeno.FM) or generic AI sites, none of which documents
+    legal-work alternatives.
+  usage_reason: 材料未说明产品能力，无法解释用户为何选择它；最高3000万欧元收购对价只反映买方估值，不构成使用理由。
+  usage_reason_en: The material describes no product capability, so it cannot explain why users would
+    choose it; the acquisition price of up to €30 million reflects buyer valuation, not a usage reason.

@@ -132,3 +132,50 @@
     submit an avatar to the embedded detector and get an AI-generation and liveness judgment, skipping
     manual comparison and model building, so trust-and-safety teams choose it for bulk new-account review;
     this holds only if accuracy and false-positive handling are adequate.'
+- id: req-full-vue-ai-avatar-2026-12-22
+  project_slug: vue-ai-avatar
+  level: full
+  reviewed_at: '2026-12-22T03:51:52Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决平台审核员判断头像是否为 AI 生成人脸、识别虚假账号的需求；仓库自述虚假账号大量使用 AI 人脸，人工肉眼比对耗时易漏判。此为公开自述加工作流结构推理，尚无审核团队反馈佐证。
+    evidence_ids:
+    - ev-46e57869289c3fff
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 45 增至 65 只反映开发者关注度，缺少平台审核团队采用、issue 讨论或用户反馈，无法确认审核场景已形成共识。
+    evidence_ids:
+    - ev-46e57869289c3fff
+    - ev-fb0439ef040730a3
+  - gate: model
+    status: insufficient
+    reason: 材料未说明检测能力由 FaceOnLive 提供还是自建、按次计费还是订阅，也未说明平台采购或开发者付费路径；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-46e57869289c3fff
+  - gate: truth
+    status: insufficient
+    reason: 未披露检测准确率、误判处理与人工复核边界，无法确认审核结论能否确定性交付，也未说明活体识别在头像静态图场景下的适用性。
+    evidence_ids:
+    - ev-46e57869289c3fff
+  next_validation: 收集该仓库 README 与 FaceOnLive 官方文档中关于检测准确率、误判处理、人工复核边界及接口计费的公开说明。
+  market: ''
+  job: 平台审核人员在注册审核或举报处理时，把可疑账号的头像交给该页面内嵌的 FaceOnLive 检测组件，得到是否为 AI 生成人脸及活体判断，用于决定账号是否真实、是否需要人工复核。
+  job_en: Platform reviewers, during registration review or abuse handling, submit a suspicious account's
+    avatar to the embedded FaceOnLive detector to get an AI-generated-face and liveness judgment, then
+    decide whether the account is authentic or needs manual review.
+  pain: 公开说明称大量虚假账号使用 AI 生成人脸冒充真人；审核员肉眼难以分辨，只能逐张比对头像与资料或依赖举报，耗时且易漏判。这是仓库自述与工作流推理，尚无审核团队反馈佐证。
+  pain_en: The repository states that many fake accounts use AI-generated faces to impersonate real people;
+    reviewers cannot tell by eye and must compare avatars with profiles one by one or rely on reports,
+    which is slow and error-prone. This rests on the repo's own description plus workflow inference, not
+    reviewer feedback.
+  current_alternative: 人工查看头像与资料、依赖用户举报，或直接采购完整的人脸识别与活体检测 SDK 自行集成。
+  current_alternative_en: Manual avatar and profile review, reliance on user reports, or purchasing and
+    integrating a full face-recognition and liveness SDK directly.
+  usage_reason: 推断：相较人工逐张比对，审核员把头像提交给内嵌检测组件即可拿到 AI 生成与活体判断，省去自行搭建模型或对接完整 SDK 的步骤，因此信任与安全团队在批量审核新账号或处理举报时会选择它。
+  usage_reason_en: 'Inference: instead of manual one-by-one comparison, reviewers submit an avatar to
+    the embedded detector and receive an AI-generation and liveness judgment, skipping model building
+    or full SDK integration, so trust-and-safety teams choose it for bulk new-account review or abuse
+    handling.'

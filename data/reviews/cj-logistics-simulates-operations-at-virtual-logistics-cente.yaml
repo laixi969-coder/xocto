@@ -40,3 +40,52 @@
   usage_reason_en: 'Inference: if virtual simulation can surface layout problems before construction,
     planners might choose it; however, the material does not describe the specific actions or verifiable
     results.'
+- id: req-full-cj-logistics-simulates-operations-at-virtual-logistics-cente-2026-12-22
+  project_slug: cj-logistics-simulates-operations-at-virtual-logistics-cente
+  level: full
+  reviewed_at: '2026-12-22T03:48:05Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决仓库新建或改造前布局与作业流程难以预演的需求，痛点在于瓶颈若在建成后暴露则返工与停摆代价高；公开材料确认 CJ Logistics 以虚拟物流中心模拟运营并用于从设计到运营的优化，交付闭环可确定，但具体输入输出未披露，属工作流结构推理。
+    evidence_ids:
+    - ev-be296ea1a78a0887
+  - gate: consensus
+    status: insufficient
+    reason: 仅有报道确认 CJ Logistics 开展虚拟物流中心模拟，未见客户采用、用户评价或使用规模，无法判断规划人员与运营经理是否已形成使用共识；报道本身只说明关注度，不构成持续采用证据。
+    evidence_ids:
+    - ev-be296ea1a78a0887
+  - gate: model
+    status: insufficient
+    reason: 公开材料显示这是 CJ Logistics 内部运营实践，未披露是否对外销售、收费或由哪一方付费；买方路径未知，属判断而非已验证事实，不因此否定需求成立。
+    evidence_ids:
+    - ev-be296ea1a78a0887
+  - gate: truth
+    status: insufficient
+    reason: 未说明模拟接收哪些数据、输出何种结果、与真实运营的偏差以及人工决策边界，承诺能否确定性交付无法核对；报道仅给出优化目标，缺少可验证的交付结果。
+    evidence_ids:
+    - ev-be296ea1a78a0887
+  next_validation: 追踪 CJ Logistics 官方公告或案例页，获取虚拟物流中心模拟的输入数据、输出结果与运营优化量化结果。
+  market: ''
+  job: 物流中心规划人员在新建或改造仓库前，用虚拟物流中心模拟布局与分拣、存储作业流程，判断设计是否可行；仓储运营经理在调整分拣与存储方案前评估运营影响。
+  job_en: Logistics center planners simulate layout and picking/storage workflows in a virtual logistics
+    center before building or renovating a warehouse to judge design feasibility; warehouse operations
+    managers assess operational impact before changing picking and storage plans.
+  pain: 公开材料仅确认 CJ Logistics 在虚拟物流中心中模拟运营并用于从设计到运营的优化，未披露具体痛点；从工作流结构推断，仓库布局与作业流程一旦在建设或改造后才发现瓶颈，返工与停摆代价高，而调整分拣存储方案前缺乏可预演的验证手段。
+  pain_en: Public material only confirms CJ Logistics simulates operations in virtual logistics centers
+    to optimize from design through operations and does not disclose the specific pain point; by workflow
+    inference, layout and workflow bottlenecks discovered only after construction or renovation carry
+    high rework and downtime costs, and there is no rehearsalable way to validate picking/storage changes
+    beforehand.
+  current_alternative: 公开材料未说明 CJ Logistics 替代了哪一步；行业常见旧做法是人工规划、历史数据推算与实地试运行，但该替代关系未被披露。
+  current_alternative_en: Public material does not state which step CJ Logistics replaces; common industry
+    practice is manual planning, historical-data estimation and physical trial runs, but that substitution
+    is not disclosed.
+  usage_reason: 推断：相较人工规划与实地试运行，虚拟物流中心可在建设或改造前对布局与作业流程做可重复的预演，把瓶颈发现从施工后提前到设计阶段，减少返工与试运行成本；规划人员在新建或改造前、运营经理在调整分拣存储方案前会因此选择它。该因果为结构推理，非用户反馈事实。
+  usage_reason_en: 'Inference: compared with manual planning and physical trial runs, a virtual logistics
+    center allows repeatable rehearsal of layout and workflows before construction or renovation, moving
+    bottleneck discovery from post-build to design stage and reducing rework and trial-run cost; planners
+    before build/renovation and operations managers before picking/storage changes would choose it on
+    that basis. This causal link is structural inference, not user-feedback fact.'

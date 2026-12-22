@@ -39,3 +39,46 @@
   usage_reason_en: 'Inference: a small local model turns bulk synthesis from metered, queued calls into
     one local run, so content teams facing many auditions and reruns would prefer it; public materials
     show no user feedback or payment evidence.'
+- id: req-full-600-1200x-realtime-tts-2026-12-22
+  project_slug: 600-1200x-realtime-tts
+  level: full
+  reviewed_at: '2026-12-22T03:47:05Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决批量配音的等待与按量计费痛点：公开事实仅有“0.7 MB、蒸馏 KokoroTTS”，痛点与旧替代（云端 TTS 按字符计费、排队重跑）属工作流结构推理，交付为本地可试听音频，结构上成立。
+    evidence_ids:
+    - ev-5ffee3894541e09c
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品页自述与英文生态早期信号，缺少内容团队实际采用、重复使用或公开评价的证据，无法确认共识已形成。
+    evidence_ids:
+    - ev-5ffee3894541e09c
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、模型授权与商业交付方式，买方可能是内容团队自建或开发者集成，收费路径不明，属判断而非已验证事实。
+    evidence_ids:
+    - ev-5ffee3894541e09c
+  - gate: truth
+    status: insufficient
+    reason: 600–1200 倍实时速度与 0.7 MB 体积为发布方自述，缺少可复现实测、音质对比与导出格式说明，承诺能否确定性交付未核验。
+    evidence_ids:
+    - ev-5ffee3894541e09c
+  next_validation: 追踪该项目的官方仓库或发布页，核验模型授权、导出格式与可复现的实时倍速实测结果。
+  market: ''
+  job: 内容团队在批量制作配音时，把脚本批量转成语音并检查语速与发音。
+  job_en: Content teams batch-convert scripts into voiceover audio and check pacing and pronunciation.
+  pain: 公开材料只给出“0.7 MB、蒸馏 KokoroTTS”这一产品事实；痛点来自工作流推理：批量配音需反复试听与重跑，云端 TTS 按字符计费且排队，长脚本返工成本高。
+  pain_en: 'Public material only states the product fact ''0.7 MB, distilled KokoroTTS''; the pain is
+    inferred from workflow: bulk voiceover requires repeated auditioning and reruns, while cloud TTS bills
+    per character and queues, making long-script rework costly.'
+  current_alternative: 调用云端 TTS 接口或使用商业配音软件，按量付费并等待生成；也可用开源 KokoroTTS 原版在本地推理，但体积与速度更重。
+  current_alternative_en: Calling cloud TTS APIs or commercial voiceover software, paying per use and
+    waiting; alternatively running the original open-source KokoroTTS locally, which is heavier in size
+    and speed.
+  usage_reason: 推断：相较按量付费的云端调用，本地小模型把批量合成从排队计费变成一次性本地跑完，减少反复试听重跑的等待与费用，因此需要大量试听和重跑的内容团队会在意它；公开材料无用户反馈或付费证据。
+  usage_reason_en: 'Inference: versus metered cloud calls, a small local model turns bulk synthesis from
+    queued billing into one local run, cutting wait and cost on repeated auditions and reruns, so content
+    teams with heavy auditioning would care; public material shows no user feedback or payment evidence.'

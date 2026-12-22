@@ -344,3 +344,57 @@
     a 12-second voice sample to lock onto the target speaker and strips background speech and noise from
     the live output, removing the step of coordinating others or interrupting the task; users would choose
     it when roommates cannot stay quiet and the call or recording must continue.'
+- id: req-full-solovoice-ai-2026-12-22
+  project_slug: solovoice-ai
+  level: full
+  reviewed_at: '2026-12-22T03:51:23Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决共享空间里背景人声混入会议、录音或直播音轨的需求，痛点是不请室友安静就无法获得干净人声，不解决会导致对方听不清或需重录。公开说明给出 12 秒样本、实时分离、输出单人音轨的输入—动作—交付闭环，替代请人安静或事后剪辑；这是工作流结构推理，尚无用户抱怨或案例佐证。
+    evidence_ids:
+    - ev-5a4cc040384ae706
+    - ev-e1a4d723553e71d6
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库显示约 50 个收藏且数周内小幅增长，说明开发者社区注意到该项目，但收藏属于关注度，不能证明目标用户持续使用或形成共识；缺少 issue、讨论或用户反馈说明谁在何种场景实际采用。
+    evidence_ids:
+    - ev-5a4cc040384ae706
+    - ev-e1a4d723553e71d6
+  - gate: model
+    status: insufficient
+    reason: 公开材料未给出定价、付费主体或部署方式，钱可能来自个人订阅、团队采购或开源赞助，这是判断而非已验证事实；缺少付费路径与单位经济证据，但不反推需求不存在。
+    evidence_ids:
+    - ev-5a4cc040384ae706
+  - gate: truth
+    status: insufficient
+    reason: 产品说明承诺实时分离目标人声，但公开材料没有可复现的延迟、分离质量或误分离测试，也未说明录音样本的隐私与安全边界；交付能否稳定发生尚缺公开证据。
+    evidence_ids:
+    - ev-5a4cc040384ae706
+  next_validation: 追踪 SoloVoice-AI 仓库的 issue、discussion 与 README 更新，收集用户报告的实际使用场景、分离效果反馈与部署方式，以核验持续采用与交付稳定性。
+  market: ''
+  job: 合租学生、远程工作者或独立创作者在宿舍、合租房间或嘈杂开放工位里，需要处理自己的实时人声，将其从室友聊天、背景人声和环境噪音中分离出来，输出干净的单人音轨，用于视频会议、录音或直播，同时不必要求室友停止说话。
+  job_en: A student in shared housing, remote worker, or independent creator in a dorm, shared room, or
+    noisy open office needs to process their own live voice, isolating it from roommates' chatter, background
+    voices, and ambient noise to output a clean single-speaker track for video calls, recording, or livestreaming
+    without asking roommates to stop talking.
+  pain: 公开材料支持的核心痛点是：在共享空间里，背景人声会直接混入会议、录音或直播音轨，用户要么请室友安静、要么换地方、要么事后剪辑，都会打断任务或增加额外步骤；不解决的后果是通话对方听不清、录音不可用或需要重录。这是从产品说明与任务结构作出的推理，尚无用户抱怨或案例直接佐证。
+  pain_en: The core pain supported by public materials is that in shared spaces, background voices bleed
+    directly into call, recording, or livestream audio; users must either ask roommates to be quiet, relocate,
+    or edit afterward, all of which interrupt the task or add steps. The consequence of leaving it unsolved
+    is that call participants cannot hear clearly, recordings are unusable, or re-recording is needed.
+    This is a structural inference from the product description and task, not ye
+  current_alternative: 公开材料未列出具体替代产品，但按任务结构，现有做法包括：请室友保持安静或错开时间、使用耳机麦克风或普通降噪、换到安静房间、事后用音频软件剪辑，以及会议软件自带的背景降噪。这些做法要么依赖他人配合，要么只能压低稳态噪音，难以在室友持续说话时保留目标人声。
+  current_alternative_en: Public materials do not name specific alternatives, but by task structure the
+    current approaches include asking roommates to stay quiet or scheduling around them, using headset
+    mics or generic noise suppression, moving to a quiet room, editing audio afterward, and built-in call-app
+    noise suppression. These either depend on others' cooperation or mainly reduce steady noise, and struggle
+    to preserve the target voice while roommates keep talking.
+  usage_reason: 推断：相较请室友安静或事后剪辑，SoloVoice-AI 通过先录 12 秒人声样本建立目标说话者特征，再在实时音频流中按说话者身份分离目标人声，从而省去“要求他人配合”和“事后返工”这两步负担，并让室友可以继续说话。因此，在无法控制环境、又必须实时输出干净人声的合租学生和远程工作者，会在会议或录音前选择它。
+  usage_reason_en: 'Inference: compared with asking roommates to be quiet or editing afterward, SoloVoice-AI
+    first captures a 12-second voice sample to build a target-speaker profile, then separates the target
+    voice by speaker identity in the live audio stream, removing the need for others'' cooperation and
+    for post-hoc rework while letting roommates keep talking. Therefore students in shared housing and
+    remote workers who cannot control their environment but must output clean live voice would ch'

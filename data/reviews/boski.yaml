@@ -40,3 +40,53 @@
   usage_reason_en: 'Inference: Boski folds ordering, tracking and returns into one chat instruction, cutting
     page switching and repeated form filling, so convenience-seeking shoppers may choose it for after-sales
     or repeat purchases; actual merchant coverage and fulfillment reliability are not public.'
+- id: req-full-boski-2026-12-22
+  project_slug: boski
+  level: full
+  reviewed_at: '2026-12-22T03:48:01Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决购物、查物流和退货分散在多个商家页面与客服流程中的需求：旧做法是自行下单、查物流页、走客服或退货表单，不解决的后果是反复切换应用、重复填表与等待人工回复。公开材料仅给出产品动作，痛点强度属工作流结构推理。
+    evidence_ids:
+    - ev-48490a765d3e9cc3
+    - ev-b936523c04ee68b0
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有产品页一句说明与博客标题，没有用户评价、采用规模或客户案例，无法判断消费者是否已形成使用共识；博客中的功能发布只说明产品在迭代。
+    evidence_ids:
+    - ev-48490a765d3e9cc3
+    - ev-b936523c04ee68b0
+  - gate: model
+    status: insufficient
+    reason: 博客称 Boski 现已免费，但未披露商家合作方式或按成交收费的路径，买方可能是消费者或零售商，均未核验；免费期如何转为收入是判断而非已验证事实。
+    evidence_ids:
+    - ev-b936523c04ee68b0
+  - gate: truth
+    status: insufficient
+    reason: 代下单涉及支付授权，退货涉及商家规则，公开材料未说明人工确认、失败处理与责任边界，无法核对交付能否确定发生。
+    evidence_ids:
+    - ev-48490a765d3e9cc3
+  next_validation: 收集 Boski 官方页面或应用商店说明中关于接入商家、支付授权、退货处理流程与收费方式的公开细节。
+  market: ''
+  job: 消费者在需要买某件商品、查看订单物流或办理退货时，通过聊天向 Boski 发出文字请求，由它代为比价、下单、跟踪订单并处理退货，用户最终拿到订单进展或退货结果。
+  job_en: When a consumer needs to buy an item, check an order's delivery status or process a return,
+    they send a text request to Boski, which compares, orders, tracks and handles the return, and the
+    user ends up with order progress or a return outcome.
+  pain: 公开材料只说明 Boski 代为查找、比价、购买、跟踪和退货；从工作流结构推断，痛点是购物、查物流和退货分散在多个商家页面与客服流程中，用户要反复切换应用、填写表单并等待人工回复，价格变动也需自己盯。
+  pain_en: Public material only states that Boski finds, compares, buys, tracks and returns; by workflow
+    inference, the pain is that buying, checking logistics and returning are spread across merchant pages
+    and support flows, forcing repeated app switching, form filling and waiting for human replies, while
+    price changes must be watched manually.
+  current_alternative: 用户自行在电商应用下单、打开物流页面查询，并通过商家客服或退货表单处理售后，价格监控靠比价网站或手动刷新。
+  current_alternative_en: Users order in e-commerce apps themselves, open logistics pages to check status,
+    handle after-sales through merchant support or return forms, and monitor prices via comparison sites
+    or manual refreshing.
+  usage_reason: 推断：相较在多个商家页面间切换、重复填写信息并等待客服，Boski 把比价、下单、跟踪和退货收进一次聊天指令，省去页面切换与重复填表这几步，并可在价格变动时主动提醒；因此怕麻烦、希望用对话完成购物与售后的消费者会在复购或退货时选择它。实际接入商家范围、支付授权与履约确定性尚未公开。
+  usage_reason_en: 'Inference: compared with switching between merchant pages, refilling forms and waiting
+    for support, Boski folds comparison, ordering, tracking and returns into one chat instruction, removing
+    page switching and repeated form filling and proactively flagging price changes; convenience-seeking
+    shoppers would choose it for repeat purchases or returns. Actual merchant coverage, payment authorization
+    and fulfillment reliability are not public.'

@@ -220,3 +220,46 @@
     it removes manual script chaining and evidence organization, so security firms and red teams would
     choose it for repetitive research tasks; the repository discloses no inputs, actions, or deliverables,
     so this causal link is unverified.'
+- id: req-full-devox-2026-12-22
+  project_slug: devox
+  level: full
+  reviewed_at: '2026-12-22T03:48:32Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决安全研究步骤编排与证据整理的需求，但全部公开证据指向 Devoxx 大会与 Devox Software 咨询公司，无任何 devox 产品说明、输入或交付物，需求与痛点无法从公开事实还原。
+    evidence_ids:
+    - ev-a6700437fc957a58
+    - ev-fd35b55b921487f7
+    - ev-7531915765a4968a
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 devox 项目自身的仓库 README、官网或发布页，确认其具体输入、执行动作与交付物，并核对与 Devoxx、Devox Software 是否同名混淆。
+  market: ''
+  job: 安全研究人员在漏洞或渗透测试项目中，需要把侦察、验证与发现整理成可复核的研究记录。
+  job_en: Security researchers need to turn reconnaissance, validation, and findings into reviewable research
+    records during vulnerability or penetration-testing projects.
+  pain: 公开材料未提供任何安全研究人员关于步骤分散、证据整理或复核困难的痛点证据；现有证据全部指向 Devoxx 开发者大会与 Devox Software 咨询公司，与 AI 安全研究 harness
+    无关。
+  pain_en: No public evidence shows security researchers' pain around fragmented steps, evidence organization,
+    or review difficulty; all collected evidence points to the Devoxx developer conference and Devox Software
+    consultancy, unrelated to an AI security-research harness.
+  current_alternative: 公开材料未记录安全研究人员当前的替代做法；只能从行业常识推测为手工组合脚本、扫描器与笔记工具，但无本项目证据支持。
+  current_alternative_en: Public materials record no current alternative used by security researchers;
+    manual chaining of scripts, scanners, and note tools is only an industry assumption, unsupported by
+    project evidence.
+  usage_reason: 无法说明用户为何选择它：现有证据中没有 devox 的产品说明、输入、动作或交付物，无法与旧做法形成可核对的动作差异。
+  usage_reason_en: 'No reason for adoption can be stated: the evidence contains no devox product description,
+    inputs, actions, or deliverables, so no checkable difference from the old practice can be drawn.'

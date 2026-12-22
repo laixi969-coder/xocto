@@ -127,3 +127,45 @@
   usage_reason_en: 'Inference: if bob truly lets agents invoke modeling, lighting and path tracing via
     a dependency-free single file, it could remove environment setup and script writing; but current evidence
     cannot confirm the product''s actual capability or why users would choose it.'
+- id: req-full-bob-2026-12-22
+  project_slug: bob
+  level: full
+  reviewed_at: '2026-12-22T03:47:53Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开证据全部指向同名无关页面（HiBob 登录、维基百科消歧义、Bob's Discount Furniture），无法还原用户任务、痛点或现有替代行为，连需求与痛点都写不出来。
+    evidence_ids:
+    - ev-e3e0e6b32a8c5d86
+    - ev-6385940f26b86ae8
+    - ev-0d2aa6f158b7e670
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 定位 bob 项目自身的官方仓库或发布页（如 公开代码仓库 仓库 README、release 与 issue），确认其输入格式、代理调用方式与渲染交付流程，并收集可归因到该产品的用户反馈。
+  market: ''
+  job: 三维美术或游戏开发者在需要让 AI 代理批量生成或修改场景时，处理模型、灯光与渲染参数，产出可检查的 3D 场景或渲染图。
+  job_en: 3D artists or game developers who need an AI agent to batch-generate or modify scenes, processing
+    models, lighting and render settings to produce inspectable 3D scenes or renders.
+  pain: 公开材料未提供任何用户痛点证据：现有证据均为同名无关页面（HiBob 登录页、维基百科 Bob 消歧义页、Bob's Discount Furniture），无法确认代理无法操作三维场景或人工调参耗时是真实用户抱怨。
+  pain_en: 'No public evidence of user pain is available: all cited evidence consists of unrelated same-name
+    pages (HiBob login, Wikipedia Bob disambiguation, Bob''s Discount Furniture), so it cannot be confirmed
+    that agents being unable to operate 3D scenes or slow manual parameter tuning is a real user complaint.'
+  current_alternative: 公开材料未记录任何现有替代方式；摘要中提到的 Blender 手工操作或自写渲染脚本属于推断，没有用户行为证据支持。
+  current_alternative_en: No current alternative is documented in the public evidence; manual Blender
+    work or custom render scripts mentioned in the summary are inferences without user-behavior evidence.
+  usage_reason: 无法从公开证据说明用户为何会选择它：缺少产品文档、输入格式、交付流程或任何用户反馈，单文件无依赖的交付形式本身不足以构成选择理由。
+  usage_reason_en: 'The public evidence cannot explain why users would choose it: product documentation,
+    input formats, delivery workflow and user feedback are all absent, and a dependency-free single file
+    alone is not a sufficient reason for adoption.'

@@ -83,30 +83,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-21</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-22</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>当前替代方式包括人工逐文件重写、用通用 LLM 对话式翻译代码片段、以及依赖既有自动翻译工具（如各类 transpiler 或代码转换脚本）；这些方式通常缺少与原实现逐步对照的校验环节，一致性验证需另行搭建测试。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未说明用户当前做法；结构上常见替代是人工逐文件重写、借助通用代码生成工具或 LLM 翻译后再靠测试与人工审阅兜底。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>多语言遗留系统向 Go 单二进制收敛的趋势加速，但逐模块翻译加回归校验仍是手工活。切入：面向 SaaS 基础设施团队，把迁移打包成按模块收费的交付服务，卖结果而非工具席位。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较人工重写或通用 LLM 翻译，该工具把“读取原代码—翻译—与原始行为对比”串成逐段闭环，减少工程师自行搭建对照测试和逐行核对差异的负担，因此正在做存量代码库迁移、且对行为一致性要求高的后端或平台工程师会在迁移启动阶段选择它；公开材料尚未给出用户反馈佐证这一动机。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 go-anything 仓库的 issue 与 discussion，以及官网是否补充客户案例或迁移实测报告，确认是否有真实团队在存量代码库迁移中采用并报告一致性校验结果。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较人工重写或通用翻译后集中测试，产品在每一步翻译后立即与原始行为对比校验，把“事后发现语义偏差再回查”的负担前移到逐段环节，因此需要控制迁移回归风险的后端或平台工程师会在迁移存量代码库时选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 go-anything 公开仓库的 issue 与 discussion，收集实际迁移案例、失败边界与人工审阅记录，确认交付确定性与使用场景。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>后端或平台工程师在需要把现有 TypeScript、Python、Java 等代码库迁往 Go（例如为降低运行时开销、统一服务栈或替换已停止维护的语言运行时）时，逐段读取原代码，翻译为 Go 并在每一步与原始行为对比校验，最终交付经一致性检查的 Go 版本。</p>
-      <p>跨语言重写是高风险、高成本工作：手工逐文件翻译容易漏掉边界行为，而一次性整库翻译又难以定位回归；公开材料显示产品把“每步与原始行为对比校验”作为核心动作，说明其针对的痛点正是重写过程中行为一致性难以保证、边界情况需人工兜底。</p>
+      <p>后端或平台工程师在需要把现有 TypeScript、Python 等代码库迁往 Go 时，逐段处理原代码，完成翻译并核对行为一致性，最终交付可运行的 Go 版本。</p>
+      <p>公开材料未提供用户抱怨或案例；从工作流结构推断，跨语言重写需要逐段翻译并反复比对边界行为，手工迁移耗时且容易遗漏语义差异，不解决则迁移周期长、回归风险高。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决存量代码库迁往 Go 时行为一致性难保证的痛点：公开说明显示工具逐段读取原代码、翻译并在每步与原始行为对比校验，边界情况仍需人工审阅。这是工作流结构推理——重写失败代价高、旧做法靠人工重写加自建测试，产品把校验嵌入每一步，交付物可确定为经一致性检查的 Go 版本。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较人工重写或通用 LLM 翻译，该工具把“读取原代码—翻译—与原始行为对比”串成逐段闭环，减少工程师自行搭建对照测试和逐行核对差异的负担，因此正在做存量代码库迁移、且对行为一致性要求高的后端或平台工程师会在迁移启动阶段选择它；公开材料尚未给出用户反馈佐证这一动机。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 go-anything 仓库的 issue 与 discussion，以及官网是否补充客户案例或迁移实测报告，确认是否有真实团队在存量代码库迁移中采用并报告一致性校验结果。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决存量代码库迁往 Go 时逐段翻译并核对行为一致性的需求；公开说明支持逐段翻译、每步对比原行为、覆盖十余种源语言，结构上可还原输入—动作—交付闭环，痛点刚性来自迁移回归风险，但属工作流推理，缺用户痛点与采用证据。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较人工重写或通用翻译后集中测试，产品在每一步翻译后立即与原始行为对比校验，把“事后发现语义偏差再回查”的负担前移到逐段环节，因此需要控制迁移回归风险的后端或平台工程师会在迁移存量代码库时选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 go-anything 公开仓库的 issue 与 discussion，收集实际迁移案例、失败边界与人工审阅记录，确认交付确定性与使用场景。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -114,28 +114,37 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决存量代码库迁往 Go 时行为一致性难保证的痛点：公开说明显示工具逐段读取原代码、翻译并在每步与原始行为对比校验，边界情况仍需人工审阅。这是工作流结构推理——重写失败代价高、旧做法靠人工重写加自建测试，产品把校验嵌入每一步，交付物可确定为经一致性检查的 Go 版本。</p>
+          <p>它解决存量代码库迁往 Go 时逐段翻译并核对行为一致性的需求；公开说明支持逐段翻译、每步对比原行为、覆盖十余种源语言，结构上可还原输入—动作—交付闭环，痛点刚性来自迁移回归风险，但属工作流推理，缺用户痛点与采用证据。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://go-anything.com" target="_blank" rel="noopener">go-anything · 2026-12-02 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开仓库收藏数从 500 增至 523，说明开发者社区持续关注；但收藏与关注只反映注意力，缺少 issue、discussion 或用户反馈说明目标工程师是否在真实迁移中采用并持续使用，强场景尚未被公开行为证据确认。</p>
+          <p>公开仓库星标从 503 增至 533，说明开发者社区持续关注，但星标只反映关注度，不能证明目标工程师已把它用于实际迁移或形成持续使用；缺少 issue、讨论或客户案例说明强场景与替代旧流程。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://go-anything.com" target="_blank" rel="noopener">go-anything · 2026-12-02 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料未披露定价、付费主体或单位经济；按产品形态推断可能由使用该工具的企业工程团队或开源赞助方付费，但这是判断而非已验证事实，缺少定价页或采购记录支撑。</p>
+          <p>公开材料只有产品说明与仓库星标，未披露定价、付费主体或采购路径；可能由使用该工具的工程团队以 to B 方式付费，也可能是开源免费加托管服务，这是判断而非已验证事实，缺收入与单位经济证据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>产品承诺每步与原始行为对比校验，但公开材料未给出可复现的迁移案例或测试结果，无法确认跨 12 种源语言的翻译质量与人工审阅边界是否稳定交付；边界情况需人工审阅的说明也提示自动化程度有限。</p>
+          <p>公开说明承诺每步与原始行为对比校验并交付经一致性检查的 Go 版本，但未提供可复现的迁移结果、测试覆盖范围或人工审阅边界；边界情况仍需人工审阅，交付确定性尚缺公开验证。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://go-anything.com" target="_blank" rel="noopener">go-anything · 2026-12-02 ↗</a>
+          </div>
         </article>
       </div>
     </details>
@@ -158,7 +167,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-21。未发现仅限该覆盖范围。 · 2026-12-21</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-22。未发现仅限该覆盖范围。 · 2026-12-22</p>
       </div>
     </div>
   </section>
@@ -227,7 +236,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1246 个 →
+        AI + 开发 共 1262 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +328,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4220 个案例 · 178 份生意判断</span>
+    <span>4297 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-22</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

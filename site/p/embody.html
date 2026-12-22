@@ -83,29 +83,29 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-19</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-22</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>团队自建设备农场或使用云真机平台，再由人工逐条执行测试步骤或编写脚本驱动。</dd></div>
+      <div><dt>替代了什么</dt><dd>推断：团队自建设备农场或采购云真机平台，再由人工逐条执行测试步骤或编写脚本驱动设备。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势：AI 代理开始需要真实设备与操作系统环境，而不只是浏览器或代码沙箱，测试环节成为代理落地的第一批付费场景。切入：从移动应用 QA 团队的真机回归和机型兼容排查进入，按设备时长或测试任务计费；不要从通用云主机切入，那里已有成熟供给。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相比自建设备农场再人工驱动，它让代理通过一个 MCP 服务器直接调用真实 Mac、Linux 机器、模拟器和真机执行动作，省去逐台配置与手工操作这一步，因此需要频繁真机回归的移动 QA 团队会在版本验证时选择它。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相比自建设备农场后人工驱动，它通过一个 MCP 服务器让代理直接调用真实 Mac、模拟器与真机执行动作，省去逐台配置和手工操作这一步，因此需要频繁真机回归的移动 QA 团队会在版本验证时选择它。</dd></div>
       <div><dt>风险与下一步核验</dt><dd>收集 TestMu Embody 官方定价页或部署文档，确认按设备时长还是按测试任务计费，以及代理在真机上的权限与人工确认边界。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>移动应用测试工程师在版本提交前，需要让 AI 代理在真实 iPhone、Android 手机和模拟器上执行回归测试并拿到运行结果；QA 团队排查只在特定机型或系统版本复现的缺陷时，也需要把代理接入真实设备环境复现问题。</p>
-      <p>公开材料只描述产品能力，未给出用户抱怨；从工作流结构推断，真机与模拟器分散且配置繁琐，代理无法直接触达设备，回归和机型兼容排查依赖人工逐台操作。</p>
+      <p>移动应用测试工程师在版本提交前，需要让 AI 代理在真实 iPhone、Android 手机和模拟器上执行回归用例并拿到运行结果；QA 团队在排查只在特定机型或系统版本复现的缺陷时，需要把代理接入真实设备环境复现问题。</p>
+      <p>公开材料只说明产品提供真实 Mac、Linux、Android 模拟器与真机接入；据此推断，痛点是设备环境分散、代理无法直接触达真机，回归与机型兼容排查依赖人工逐台操作，不解决则版本验证慢且易漏掉特定机型问题。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决移动 QA 在真机与模拟器上执行回归和兼容排查的需求，痛点是设备分散、代理无法触达、人工逐台操作；公开材料给出代理经一个 MCP 服务器接入真实设备的交付形态，属工作流结构推理。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相比自建设备农场再人工驱动，它让代理通过一个 MCP 服务器直接调用真实 Mac、Linux 机器、模拟器和真机执行动作，省去逐台配置与手工操作这一步，因此需要频繁真机回归的移动 QA 团队会在版本验证时选择它。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决移动 QA 在真机与模拟器上跑回归、复现机型缺陷的需求；公开材料显示产品以单一 MCP 服务器暴露真实 Mac、Linux、Android 模拟器与真机，据此推断痛点是设备分散、代理无法触达、人工逐台操作，属工作流结构推理。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相比自建设备农场后人工驱动，它通过一个 MCP 服务器让代理直接调用真实 Mac、模拟器与真机执行动作，省去逐台配置和手工操作这一步，因此需要频繁真机回归的移动 QA 团队会在版本验证时选择它。</p></div>
         <div><span class="field-k">会改变判断的未知</span><p>收集 TestMu Embody 官方定价页或部署文档，确认按设备时长还是按测试任务计费，以及代理在真机上的权限与人工确认边界。</p></div>
       </div>
       <div class="gate-audit">
@@ -114,28 +114,37 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决移动 QA 在真机与模拟器上执行回归和兼容排查的需求，痛点是设备分散、代理无法触达、人工逐台操作；公开材料给出代理经一个 MCP 服务器接入真实设备的交付形态，属工作流结构推理。</p>
+          <p>它解决移动 QA 在真机与模拟器上跑回归、复现机型缺陷的需求；公开材料显示产品以单一 MCP 服务器暴露真实 Mac、Linux、Android 模拟器与真机，据此推断痛点是设备分散、代理无法触达、人工逐台操作，属工作流结构推理。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://www.testmuai.com/embody/" target="_blank" rel="noopener">testmuai.com · 2026-12-14 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开仓库 109 至 111 星仅说明开发者关注，缺少团队采用、重复使用或客户案例的公开证据。</p>
+          <p>公开仓库星数从 109 增至 122，仅说明开发者关注度上升，缺少团队采用、重复使用或客户案例的公开证据，无法判断是否进入持续工作流。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://www.testmuai.com/embody/" target="_blank" rel="noopener">testmuai.com · 2026-12-14 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>材料未披露定价与买方；按设备云常见路径，钱可能来自 QA 团队按设备时长或测试任务付费，这是判断而非已验证事实。</p>
+          <p>材料未披露定价页与买方；可能按设备时长或测试任务向 QA 团队收费，这是判断而非已验证事实，付费路径尚未核验。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>未说明代理在真机上的权限边界、失败重试与人工确认机制，交付确定性尚缺公开材料。</p>
+          <p>公开材料未说明代理在真机上的权限边界、失败重试与人工确认机制，交付确定性缺少可核对依据。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://www.testmuai.com/embody/" target="_blank" rel="noopener">testmuai.com · 2026-12-14 ↗</a>
+          </div>
         </article>
       </div>
     </details>
@@ -158,7 +167,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-19。未发现仅限该覆盖范围。 · 2026-12-19</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-22。未发现仅限该覆盖范围。 · 2026-12-22</p>
       </div>
     </div>
   </section>
@@ -184,20 +193,20 @@
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://www.testmuai.com/embody/" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">testmuai.com</span>
-        <span class="row-desc">开源信息 · 移动应用测试工程师在提交版本前打开它，把原本要手工在模拟器和真机上跑的回归用例交给 AI 代理；代理通过一个 MCP 服务器接入真实 Mac、Linux 机器、Android 模拟器和真机，执行操作并返回运行结果，最终由工程师确认缺陷与通过情况。具体交付格式仍待核验。</span>
-        <span class="row-tail">2026-12-14</span>
-      </div></a></li>
       <li><a href="https://www.microsoft.com/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">microsoft.com</span>
-        <span class="row-desc">现有替代方式</span>
+        <span class="row-desc">留存 / 复购</span>
         <span class="row-tail"></span>
       </div></a></li>
       <li><a href="https://m365.cloud.microsoft/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">m365.cloud.microsoft</span>
-        <span class="row-desc">现有替代方式</span>
+        <span class="row-desc">留存 / 复购</span>
         <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://www.testmuai.com/embody/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">testmuai.com</span>
+        <span class="row-desc">开源信息 · 移动应用测试工程师在提交版本前打开它，把原本要手工在模拟器和真机上跑的回归用例交给 AI 代理；代理通过一个 MCP 服务器接入真实 Mac、Linux 机器、Android 模拟器和真机，执行操作并返回运行结果，最终由工程师确认缺陷与通过情况。具体交付格式仍待核验。</span>
+        <span class="row-tail">2026-12-14</span>
       </div></a></li>
     </ul>
   </section>
@@ -237,7 +246,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1246 个 →
+        AI + 开发 共 1262 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -329,7 +338,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4220 个案例 · 178 份生意判断</span>
+    <span>4297 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-22</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

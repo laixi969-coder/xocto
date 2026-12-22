@@ -293,3 +293,45 @@
   usage_reason: 无法判断：缺少产品自身的输入格式、调查动作与交付结果说明，无法说明相较旧做法减少了哪一步负担。
   usage_reason_en: 'Cannot be determined: there is no product-specific description of inputs, investigation
     actions, or delivered output, so no reduction in effort versus the old approach can be explained.'
+- id: req-full-sfd-2026-12-22
+  project_slug: sfd
+  level: full
+  reviewed_at: '2026-12-22T03:51:12Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 摘要称本地 AI 调查员读取监控数据给出初步研判，但全部引用证据均为超流物理与 Superfluid 资金流协议，与安全告警排查无关，无法确认痛点、旧替代与交付闭环。
+    evidence_ids:
+    - ev-beed5fb47b6ab996
+    - ev-e598ceab70461f4d
+    - ev-735a7f44c3a3c093
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Superfluid Defence 官网或仓库 README、部署文档与 issue 讨论，核验本地 AI 调查员的输入格式、调查动作、输出研判与人工确认流程。
+  market: ''
+  job: 安全运维人员在收到告警后，需要读取监控日志与告警材料，完成初步研判并决定是否升级处置。
+  job_en: Security operations staff receiving an alert must read monitoring logs and alert data, complete
+    an initial assessment, and decide whether to escalate.
+  pain: 公开材料未提供任何用户痛点证据：现有证据全部指向超流物理与 Superfluid 资金流协议，与安全告警排查无关，无法确认告警量大、人工翻查日志或数据外传顾虑是否真实存在。
+  pain_en: 'No user pain evidence is available: all cited sources concern superfluidity physics or the
+    Superfluid money-streaming protocol, unrelated to alert triage, so alert volume, manual log review,
+    or data-exposure concerns cannot be confirmed.'
+  current_alternative: 公开材料未描述安全团队当前的替代做法；按行业常识可能是人工排查日志或云端安全分析工具，但这是推断，无本项目证据支持。
+  current_alternative_en: No current alternative is described in the public material; manual log review
+    or cloud security analytics is only an inference, unsupported by project evidence.
+  usage_reason: 推断：若本地 AI 调查员能直接读取监控数据并给出可复核的初步研判，可减少人工翻查日志与上传敏感数据的步骤，适合不愿外传数据的安全团队；但输入格式、调查动作与交付结果均未核验。
+  usage_reason_en: 'Inference: if a local AI investigator can read monitoring data and produce a reviewable
+    initial assessment, it would cut manual log review and sensitive-data uploads for teams unwilling
+    to send data out; input format, actions, and deliverables remain unverified.'

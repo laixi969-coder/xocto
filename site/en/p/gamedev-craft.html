@@ -83,21 +83,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-21</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-22</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>The public material does not describe current alternatives. Common practice is to prompt coding agents directly, maintain custom instruction files such as AGENTS.md/CLAUDE.md, or consult engine docs and manually fix agent output; this is not directly supported by the candidate material.</dd></div>
+      <div><dt>What it replaces</dt><dd>The public material does not describe current alternatives; under structural inference the old practice is developers hand-writing game development requirements in each prompt or consulting engine docs and correcting agent output line by line.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>The trend is packaging game development knowledge as agent-callable skill packs rather than relying only on generic coding prompts. A possible entry point is development standards for a specific engine or game genre, but it must be confirmed whether these guidelines actually improve the runnability of generated code.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: instead of hand-writing prompts each time or fixing agent output afterwards, gamedev-craft packages accumulated game development experience into reusable skills and guidelines the agent follows while generating code, cutting the steps developers spend correcting output; developers already using coding agents for games who repeatedly get unusable output would adopt it at project setup or when editing code.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: compared with hand-writing prompts each time, gamedev-craft supplies reusable game development skills and guidelines directly to the agent, cutting the steps of restating implementation constraints and correcting output, so developers using coding agents for games without domain constraints would try it.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>Game developers using AI coding agents such as Claude Code or Codex hand the agent gamedev-craft&#39;s game development skills and guidelines so the agent writes runnable game code under those constraints.</p>
-      <p>The public material only says the guidelines come from lessons of building and shipping real games; it does not directly describe how general coding agents fail at game development. Structural inference: general agents lack game-domain constraints and tend to produce non-runnable or non-idiomatic code that developers must repeatedly correct.</p>
+      <p>Game developers using AI coding agents such as Claude Code or Codex hand gamedev-craft&#39;s game development skills and guidelines to the agent so it implements game code following game development conventions and delivers runnable game code.</p>
+      <p>The public material only says the guidelines come from lessons of building and shipping real games and does not state user pain directly; the structural inference is that general coding agents lack game development constraints and produce code that misses game loop, engine conventions or runnability, forcing repeated correction.</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -105,7 +105,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>gamedev-craft targets game developers using AI coding agents: developers provide game development skills and guidelines to the agent, which then writes or modifies game code. The specific guideline content, supported engines, and deliverables still need verification.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: instead of hand-writing prompts each time or fixing agent output afterwards, gamedev-craft packages accumulated game development experience into reusable skills and guidelines the agent follows while generating code, cutting the steps developers spend correcting output; developers already using coding agents for games who repeatedly get unusable output would adopt it at project setup or when editing code.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with hand-writing prompts each time, gamedev-craft supplies reusable game development skills and guidelines directly to the agent, cutting the steps of restating implementation constraints and correcting output, so developers using coding agents for games without domain constraints would try it.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -122,6 +122,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://ndragun92.github.io/gamedev-craft/" target="_blank" rel="noopener">gamedev-craft · 2026-12-18 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -158,7 +161,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-21</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-22</p>
       </div>
     </div>
   </section>
@@ -227,7 +230,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1246 in AI + Dev →
+        1262 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +322,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4220 cases · 178 business reads</span>
+    <span>4297 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-22</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

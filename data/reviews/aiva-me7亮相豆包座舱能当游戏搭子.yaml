@@ -40,3 +40,45 @@
   usage_reason_en: 'Inference: the cockpit voice assistant invokes Doubao to play games directly, removing
     the step of pulling out and holding a phone, which suits hands-busy parking or charging moments, so
     some owners would try it.'
+- id: req-full-aiva-me7亮相豆包座舱能当游戏搭子-2026-12-22
+  project_slug: aiva-me7亮相豆包座舱能当游戏搭子
+  level: full
+  reviewed_at: '2026-12-22T03:47:41Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决停车或充电等待时的车内消磨时间需求，但所引证据均为同名无关产品与通用 AI 页面，未说明该场景痛点、旧替代行为或不采用的后果，价值结构无法从公开事实还原。
+    evidence_ids:
+    - ev-903376a3fc30732c
+    - ev-b89d80e878c0ea86
+    - ev-f19d8a13c0690486
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 AIVA ME7 的官网定价、客户案例、公开部署文档及 issue/discussion，补足价值闸门证据。
+  market: ''
+  job: 车主在停车或充电等待时，坐在车内通过座舱语音与豆包互动玩游戏，消磨等待时间。
+  job_en: While parked or charging, a car owner sits in the cabin and uses the cockpit voice assistant
+    to play games with Doubao to pass the waiting time.
+  pain: 公开材料未提供任何车主痛点证据：现有证据只涉及同名但无关的 AIVA 音乐生成与护理语音产品，以及通用 AI 助手页面，无法说明停车或充电等待时车内娱乐存在何种具体不适。
+  pain_en: 'No public evidence of owner pain exists: the cited items are unrelated AIVA music-generation
+    and nursing-voice products plus generic AI assistant pages, so they cannot show what is uncomfortable
+    about in-car entertainment while parked or charging.'
+  current_alternative: 公开材料未记录车主当前如何消磨停车或充电等待时间，手机刷视频、听音乐或玩手机游戏只是常见做法的推测，无引用支撑。
+  current_alternative_en: Public materials do not record how owners currently pass parking or charging
+    time; scrolling videos, listening to music or playing phone games is only an unsupported guess.
+  usage_reason: 推断：若座舱语音能直接发起游戏，可省去掏出并手持手机的一步，适合双手不便的等待场景；但交互流程、游戏内容与交付结果均无公开材料，无法确认用户为何会选择它。
+  usage_reason_en: 'Inference: if cockpit voice can launch games directly, it removes the step of pulling
+    out and holding a phone, which suits hands-busy waiting; but interaction flow, game content and deliverable
+    results are undocumented, so why users would choose it cannot be confirmed.'

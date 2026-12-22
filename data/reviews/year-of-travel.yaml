@@ -40,3 +40,48 @@
   usage_reason_en: 'Inference: compared with manually marking maps and building collages, users supply
     travel records and directly get a globe-form year image, skipping layout and styling, so travelers
     and bloggers wanting to share trips at year-end would choose it.'
+- id: req-full-year-of-travel-2026-12-22
+  project_slug: year-of-travel
+  level: full
+  reviewed_at: '2026-12-22T03:52:02Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决年末把分散行程整理成地球仪年度图的需求，但全部证据仅为“year”一词的词典与百科释义及一条空检索，无任何痛点、旧替代或使用行为证据，属一次性纪念拼图，缺之亦无损失。
+    evidence_ids:
+    - ev-f4daee26c25e3e23
+    - ev-6a79cfa7550939d5
+    - ev-1a8e33f89251ce9c
+    - ev-b2e9af5eba59df5f
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Year of Travel 官方产品页或仓库 README，核对旅行记录的输入方式、是否使用 AI、生成结果样例以及是否提供定价或付费选项。
+  market: ''
+  job: 旅行者在年末回顾全年行程时，把分散的机票、照片与地点记录整理成一张地球仪上的年度旅行图，用于分享或留作纪念；旅行博主在发布年度总结时用它可视化全年到访地点。
+  job_en: At year-end, travelers consolidate scattered flight tickets, photos and place notes into a globe-shaped
+    annual travel map for sharing or keepsake; travel bloggers use it to visualize the year's visited
+    places in a year-end post.
+  pain: 公开材料未提供任何用户痛点证据：现有证据全部是词典与百科对“year”一词的定义，以及一条未返回结果的检索查询，没有旅行者抱怨手工标注地图或拼图费时的记录。
+  pain_en: 'No user pain evidence is provided: all evidence consists of dictionary and encyclopedia definitions
+    of the word ''year'' plus an empty coverage query, with no record of travelers complaining that manual
+    map marking or collaging is slow.'
+  current_alternative: 候选描述称旧做法是手工在地图应用标注地点、用拼图或设计工具排版，或直接发文字年度总结，但这一替代行为同样没有公开证据支撑。
+  current_alternative_en: The candidate describes manual map marking, collage/design-tool layout, or a
+    plain text year-end summary as the old approach, but this alternative behavior is likewise unsupported
+    by any public evidence.
+  usage_reason: 推断：若产品能直接从旅行记录生成地球仪年度图，可省去排版与美化步骤；但输入方式、AI 环节与交付结果均无公开材料，无法确认用户为何会选择它而非现成地图拼图工具。
+  usage_reason_en: 'Inference: if the product could generate a globe year map directly from travel records
+    it would skip layout and styling steps, but input method, AI role and output are undocumented, so
+    it is unclear why users would pick it over existing map-collage tools.'

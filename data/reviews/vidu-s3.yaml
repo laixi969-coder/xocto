@@ -86,3 +86,50 @@
     outputs a lip-synced video, removing on-camera and filming steps, and revisions only require swapping
     the voice and regenerating; adoption depends on output quality and license terms, and public material
     gives no evidence of user choice.'
+- id: req-full-vidu-s3-2026-12-22
+  project_slug: vidu-s3
+  level: full
+  reviewed_at: '2026-12-22T03:51:49Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决口播视频依赖真人出镜、改稿需重录的问题，照片加语音即可成片；旧流程与痛点由工作流结构推理得出，公开材料未含用户反馈。
+    evidence_ids:
+    - ev-5cfb69d3c9aba0fb
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 45 增至 114，仅属关注度信号，无客户案例、评价或持续使用证据，无法判断是否进入真实工作流。
+    evidence_ids:
+    - ev-5cfb69d3c9aba0fb
+    - ev-aa5d8fd2e6c024b4
+  - gate: model
+    status: insufficient
+    reason: 这是非官方社区分支，公开材料未说明定价、商用许可或付费路径；钱可能来自开发者自建集成或企业采购，属判断而非已验证事实。
+    evidence_ids:
+    - ev-5cfb69d3c9aba0fb
+  - gate: truth
+    status: insufficient
+    reason: 未说明输出质量、生成时长、口型准确度与商用授权边界，交付确定性尚不清楚；社区分支也带来维护与合规风险。
+    evidence_ids:
+    - ev-5cfb69d3c9aba0fb
+    - ev-aa5d8fd2e6c024b4
+  next_validation: 收集该分支仓库的 LICENSE 文件、README 中的商用授权说明与在线演示输出样本，确认许可范围与成片质量。
+  market: ''
+  job: 营销或内容团队在制作产品介绍或社媒口播视频时，手头只有一张人物照片和一段配音，需要把两者合成为口型同步的说话视频，以便快速出片。
+  job_en: Marketing or content teams producing product-intro or social talking-head videos have only a
+    portrait photo and a voiceover clip, and need to combine them into a lip-synced talking video to ship
+    quickly.
+  pain: 公开材料只说明产品输入照片与语音输出口型同步视频；由此推断的痛点是传统口播需真人出镜、拍摄与剪辑，改稿要重录，成本与周期高。这是工作流结构推理，非用户口述。
+  pain_en: Public material only states the photo-plus-voice to lip-synced video capability; the inferred
+    pain is that traditional talking-head video needs on-camera talent, filming and editing, and revisions
+    require re-recording. This is workflow-structure inference, not user testimony.
+  current_alternative: 团队通常安排真人拍摄后剪辑，或使用其他数字人视频工具逐条生成；公开材料未给出该分支与这些替代方案的对比。
+  current_alternative_en: Teams typically arrange live filming and editing, or use other digital-human
+    video tools to generate clips one by one; public material gives no comparison of this fork against
+    those alternatives.
+  usage_reason: 推断：相较真人拍摄，产品直接接收照片和语音并输出口型同步视频，省去出镜与拍摄环节，改稿只需替换语音重新生成；是否采用取决于成片质量与许可条款。
+  usage_reason_en: 'Inference: versus live filming, the product takes a photo and voice clip directly
+    and outputs a lip-synced video, removing the on-camera and filming steps, and revisions only need
+    a new voice clip; adoption depends on output quality and license terms.'

@@ -42,3 +42,45 @@
   usage_reason_en: 'Inference: if HERMES-Studio lets safety engineers trial crowd and fire/smoke scenarios
     cheaply in the open, they would choose it when comparing plans; but AI''s role and deliverables are
     unspecified, so the reason is not yet established.'
+- id: req-full-hermes-studio-2026-12-22
+  project_slug: hermes-studio
+  level: full
+  reviewed_at: '2026-12-22T03:49:29Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决疏散与火烟场景的仿真评估，但公开材料只有一句项目描述，未说明 AI 参与哪一步、交付什么结果，痛点与价值闭环无法还原，需求刚性不足。
+    evidence_ids:
+    - ev-b81e99bc104030f2
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 HERMES-Studio 仓库的 README、示例场景与 issue，确认 AI 是否参与建模或结果解读，以及仿真输出能否被安全评估流程直接使用。
+  market: ''
+  job: 建筑或场馆安全工程师在评估疏散方案时，用 HERMES-Studio 搭建人群与火烟仿真场景，观察不同布局下的疏散过程；仿真研究人员用它运行离散事件实验。
+  job_en: Building or venue safety engineers evaluating evacuation plans use HERMES-Studio to build crowd
+    and fire/smoke scenarios and observe evacuation under different layouts; simulation researchers use
+    it for discrete-event experiments.
+  pain: 疏散与火烟评估通常依赖专业仿真软件或人工推演，成本高、试跑场景有限；但公开材料只有一句项目描述，未说明 HERMES-Studio 具体缓解哪一步，痛点强度无法确认。
+  pain_en: Evacuation and fire/smoke assessment usually relies on proprietary simulation software or manual
+    reasoning, which is costly and limits scenario trials; but public materials contain only a one-line
+    project description and do not say which step HERMES-Studio eases, so pain intensity is unconfirmed.
+  current_alternative: 专业疏散仿真软件、消防工程咨询或人工推演；公开材料未说明 HERMES-Studio 与这些替代方式的差异。
+  current_alternative_en: Proprietary evacuation simulation software, fire-engineering consultancies,
+    or manual reasoning; public materials do not explain how HERMES-Studio differs from these alternatives.
+  usage_reason: 推断：若 HERMES-Studio 能开源、低成本地试跑人群与火烟场景，安全工程师会在方案比选阶段选择它；但材料未说明 AI 作用、交付结果或与旧做法的具体差异，选择理由尚不成立。
+  usage_reason_en: 'Inference: if HERMES-Studio lets safety engineers trial crowd and fire/smoke scenarios
+    cheaply in the open, they would choose it when comparing plans; but materials do not specify AI''s
+    role, deliverables, or concrete differences from legacy practice, so the reason for choosing it is
+    not established.'

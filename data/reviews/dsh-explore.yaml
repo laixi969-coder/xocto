@@ -83,3 +83,44 @@
     one step, it could reduce cross-site searching and link copying; but public material shows no filtering
     quality, project sourcing, or evidence users choose it for this reason, so the usage case does not
     hold.'
+- id: req-full-dsh-explore-2026-12-22
+  project_slug: dsh-explore
+  level: full
+  reviewed_at: '2026-12-22T03:48:42Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图减少开发者寻找项目灵感时的跨站搜索，但公开材料只说明发现与灵感转化，未给出用户痛点、旧流程负担或采用行为；找灵感本身并非刚性任务，属于没有也行。
+    evidence_ids:
+    - ev-e8c69ae26d34e1fd
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 DSH Explore 仓库的 issue、discussion 或更新记录，确认是否有用户实际用它发现并复现项目，以及项目来源与筛选规则。
+  market: ''
+  job: 开发者在 DeepSeek Harness 聊天界面中寻找下一个构建方向时，浏览来自网络的 AI 项目、打开原项目查看细节，以决定要做什么。
+  job_en: Developers looking for their next build direction browse external AI projects inside the DeepSeek
+    Harness chat interface and open originals to decide what to build.
+  pain: 公开材料只说明项目发现与灵感转化，未给出任何用户抱怨、采用行为或旧流程负担的证据；项目灵感分散、需反复跳转筛选这一痛点属于编辑推断，而非公开事实。
+  pain_en: Public materials only describe project discovery and inspiration conversion; there is no user
+    complaint, adoption behavior, or evidence of burden in the old workflow. The pain of scattered inspiration
+    and repeated jumping is an editorial inference, not a public fact.
+  current_alternative: 开发者通常直接浏览 公开代码仓库 趋势榜、公开资料、公开资料 等榜单与社区讨论，再手动收藏或搜索原项目。
+  current_alternative_en: Developers typically browse public code repository trending, public reporting,
+    public reporting leaderboards and community discussions, then manually save or search for originals.
+  usage_reason: 推断：若聊天界面能直接呈现项目摘要并一键打开原项目，可减少跨站搜索和复制链接的步骤；但公开材料未说明筛选质量、引用方式或用户是否因此选择它，且“找灵感”本身并非刚性任务。
+  usage_reason_en: 'Inference: if the chat interface surfaces project summaries and opens originals directly,
+    it could reduce cross-site searching and link copying; but public materials do not show filtering
+    quality, citation, or whether users choose it for this reason, and ''finding inspiration'' is not
+    itself a rigid task.'

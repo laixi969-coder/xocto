@@ -214,3 +214,47 @@
   usage_reason_en: 'Inference: if the skills truly complete color judgment, footage review, and redubbing
     in one pass, they could reduce tool switching; but public material offers only a feature list and
     repository stars, so it cannot show which users would choose it.'
+- id: req-full-carl-design-2026-12-22
+  project_slug: carl-design
+  level: full
+  reviewed_at: '2026-12-22T03:47:59Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决视觉与影像创作者在改稿、审查和配音中跨工具切换、逐项检查的痛点，但公开材料只有功能清单与仓库星标，没有用户抱怨、返工记录或交付结果；技能横跨设计、导演、声音与 3D，更像功能拼盘，刚性不足。
+    evidence_ids:
+    - ev-8fc161479c916a34
+    - ev-f041471f64b9045e
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 carl-design 仓库的 issue、讨论或示例输出，核验成片审查与重配音技能的实际交付质量。
+  market: ''
+  job: 视觉与影像创作者在改稿、成片审查和配音环节处理海报、视频与 3D 资产，完成可交付的修改版本。
+  job_en: Visual and video creators process posters, footage, and 3D assets during revision, review, and
+    dubbing to produce deliverable versions.
+  pain: 公开材料只列出配色判断、海报改稿、导演编排、成片审查、重配音、低模与骨骼绑定等功能，没有用户抱怨、改稿返工记录或人工审片耗时的证据；这些痛点属于工作流推断，而非公开事实。
+  pain_en: Public materials only list capabilities such as color judgment, poster revision, directing,
+    footage review, redubbing, low-poly modeling, and rigging; there is no user complaint, rework record,
+    or evidence of manual review time, so the pain is a workflow inference rather than a public fact.
+  current_alternative: 创作者目前用设计软件、剪辑软件、配音工具和人工审片逐项完成配色、改稿、审查与配音；公开材料未说明 carl-design 相对这些旧做法的具体替代关系。
+  current_alternative_en: Creators currently use design software, editing software, dubbing tools, and
+    manual footage review to handle color, revision, review, and dubbing item by item; public materials
+    do not explain how carl-design specifically replaces these practices.
+  usage_reason: 推断：若这些技能能稳定输出可用的修改建议或资产版本，处理多环节改稿的后期团队可能用它减少工具切换；但公开材料没有用户反馈、客户案例或可复现实测支持这一选择，且技能横跨设计、导演、声音与
+    3D，更像功能拼盘。
+  usage_reason_en: 'Inference: if these skills reliably produce usable revision suggestions or asset versions,
+    post-production teams handling multi-step revisions might use them to reduce tool switching; however,
+    public materials contain no user feedback, customer cases, or reproducible tests supporting that choice,
+    and the skills span design, directing, audio, and 3D like a feature bundle.'

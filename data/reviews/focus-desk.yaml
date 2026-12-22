@@ -39,3 +39,43 @@
   usage_reason_en: 'Inference: it replaces manually pausing the timer with webcam-based judgment, but
     an ordinary Pomodoro timer already meets the timing need, and the privacy concerns and misjudgment
     risk of webcam checks leave most people without a must-adopt reason.'
+- id: req-full-focus-desk-2026-12-22
+  project_slug: focus-desk
+  level: full
+  reviewed_at: '2026-12-22T03:49:03Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它解决番茄钟无法发现人已离开或分心、计时与实际专注脱节的问题；但普通番茄钟已能满足计时需求，摄像头判定带来的隐私顾虑与误判风险使价值刚性不足，公开材料也无用户抱怨或绕过行为支撑。
+    evidence_ids:
+    - ev-9fc21c9b1134c067
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集该演示页的说明文档或仓库 README，确认摄像头画面是否本地处理以及专注判定的具体规则。
+  market: ''
+  job: 远程办公或自学的人在番茄钟时段内，希望确认自己是否仍坐在桌前专注，并据此决定计时是否继续，最终留下专注时段记录。
+  job_en: Remote workers or self-learners in a Pomodoro session want to confirm they are still at the
+    desk and focused, so the timer continues only when they are, and they end up with a record of focus
+    sessions.
+  pain: 普通番茄钟只按时间走，不会发现人已离开或分心，计时结果与实际专注脱节；但公开材料未显示用户对此有强烈抱怨或已采取绕过行为。
+  pain_en: An ordinary Pomodoro timer only counts time and cannot notice when the user has left or lost
+    focus, so the timer result diverges from actual focus; however, public material shows no strong user
+    complaint or existing workaround behavior.
+  current_alternative: 普通番茄钟应用、手机计时器，或靠自我提醒与事后回顾。
+  current_alternative_en: Ordinary Pomodoro apps, phone timers, or self-reminders and after-the-fact review.
+  usage_reason: 推断：它用摄像头自动判定替代手动暂停计时，减少一次手动操作；但普通番茄钟已能满足计时需求，摄像头判定带来的隐私顾虑与误判风险使多数人缺少必须采用它的理由。
+  usage_reason_en: 'Inference: it replaces manually pausing the timer with webcam-based judgment, saving
+    one manual step; but an ordinary Pomodoro timer already meets the timing need, and the privacy concerns
+    and misjudgment risk of webcam checks leave most users without a must-adopt reason.'

@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-21</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-22</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>站长目前主要靠人工查看头像、依赖 WordPress 插件市场中的通用反垃圾插件，或根本没有专门的头像真伪检查。</dd></div>
+      <div><dt>替代了什么</dt><dd>站长目前主要靠人工查看头像、依赖 WordPress 插件市场中的通用反垃圾插件，或没有专门的头像真伪检查。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势：AI 生成人脸让账号审核多出一道“头像真伪”检查，检测能力正以插件形式进入建站生态。切入：面向 WordPress 社区、论坛、会员站等已有用户体系的站长，把检测结果接到注册审核、发帖限制或人工复核队列，按站点或调用量收费，而不是只提供短代码。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相比人工逐张查看头像或安装通用反垃圾插件，短代码把检测组件直接嵌入现有 WordPress 页面，站长无需自建检测服务即可在注册或发帖环节拿到判断，因此已有用户体系、怀疑头像造假的社区站长会在该环节选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集该仓库 README、issue 与 discussion 中关于检测准确率、误判案例及 FaceOnLive 接入与计费方式的公开记录。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相比人工逐张查看头像或安装通用反垃圾插件，短代码把检测组件直接嵌入现有 WordPress 页面，站长无需自建检测服务即可在注册或发帖环节获得判断，因此已有用户体系的社区站长会在怀疑头像时选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集该仓库的 issue、讨论或 README 中关于检测准确率、误判案例与 FaceOnLive 接入方式的公开记录。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>运营 WordPress 社区或论坛的站长在用户注册或发帖环节，用短代码在页面嵌入检测组件，让版主或用户上传头像图片，判断该人脸是否为 AI 生成，以决定放行还是人工复核。</p>
-      <p>公开材料称大量虚假账号使用 AI 生成人脸；站长缺少现成的头像真伪检查手段，人工逐张查看成本高，放任则带来诈骗、刷帖与社区信任问题。</p>
+      <p>运营 WordPress 社区或论坛的站长在用户注册或发帖环节，通过短代码在页面嵌入 FaceOnLive 检测组件，让版主或用户上传头像图片，判断是否为 AI 生成人脸，以决定放行或复核。</p>
+      <p>公开仓库说明虚假账号使用 AI 生成人脸混入社区；站长缺少现成的头像真伪检测手段，人工逐张查看成本高，放任则带来诈骗、刷帖和社区信任问题。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决 WordPress 社区站长在注册或发帖环节判断头像是否为 AI 生成人脸的需求，痛点是虚假账号混入带来的诈骗与信任问题，人工审核成本高；短代码嵌入现有页面即可交付判断，属工作流结构推理。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相比人工逐张查看头像或安装通用反垃圾插件，短代码把检测组件直接嵌入现有 WordPress 页面，站长无需自建检测服务即可在注册或发帖环节拿到判断，因此已有用户体系、怀疑头像造假的社区站长会在该环节选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集该仓库 README、issue 与 discussion 中关于检测准确率、误判案例及 FaceOnLive 接入与计费方式的公开记录。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决 WordPress 社区站长判断用户头像是否为 AI 生成人脸的需求，虚假账号带来的诈骗与信任问题真实存在，检测结果可用于注册审核；这是基于公开仓库说明与工作流结构的推理，尚无用户采用数据。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相比人工逐张查看头像或安装通用反垃圾插件，短代码把检测组件直接嵌入现有 WordPress 页面，站长无需自建检测服务即可在注册或发帖环节获得判断，因此已有用户体系的社区站长会在怀疑头像时选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集该仓库的 issue、讨论或 README 中关于检测准确率、误判案例与 FaceOnLive 接入方式的公开记录。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,28 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决 WordPress 社区站长在注册或发帖环节判断头像是否为 AI 生成人脸的需求，痛点是虚假账号混入带来的诈骗与信任问题，人工审核成本高；短代码嵌入现有页面即可交付判断，属工作流结构推理。</p>
+          <p>它解决 WordPress 社区站长判断用户头像是否为 AI 生成人脸的需求，虚假账号带来的诈骗与信任问题真实存在，检测结果可用于注册审核；这是基于公开仓库说明与工作流结构的推理，尚无用户采用数据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库星标从 47 增至 66，仅反映开发者关注度；缺少站长使用反馈、安装量或客户案例，无法判断是否真正接入社区审核流程。</p>
+          <p>仓库星标从 47 增至 66 仅反映关注度，缺少站长使用反馈、安装量或客户案例，无法判断是否真的接入社区审核流程。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>检测能力来自第三方 FaceOnLive 服务，仓库未披露定价、调用额度或商业条款，站长付费路径与成本结构不明，这是判断而非已验证事实。</p>
+          <p>检测能力来自第三方 FaceOnLive 服务，仓库未披露定价、调用额度或商业条款，付费路径与成本结构不明，这是判断而非已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>未披露检测准确率、误判处理方式或人工复核边界，承诺能否确定性交付尚无法核对；仓库说明仅提及人脸识别与活体检测能力。</p>
+          <p>未披露检测准确率、误判处理方式或人工复核边界，承诺能否确定性交付尚无法核对。</p>
         </article>
       </div>
     </details>
@@ -157,7 +157,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-21。未发现仅限该覆盖范围。 · 2026-12-21</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-22。未发现仅限该覆盖范围。 · 2026-12-22</p>
       </div>
     </div>
   </section>
@@ -226,7 +226,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1246 个 →
+        AI + 开发 共 1262 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +318,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4220 个案例 · 178 份生意判断</span>
+    <span>4297 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-22</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

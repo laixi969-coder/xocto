@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 商业验证 · 2026-12-21</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-22</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未直接说明旧做法；按工作流推断，用户目前依赖 Windows 自带 PowerShell/cmd、WSL 或 Git Bash 执行命令，用通用网页抓取工具或手工复制网页内容喂给 agent，并自行编写 MCP 适配脚本。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料指向的旧做法是让 Claude Code、Codex、Cursor 等 agent 直接调用 Windows 原生 shell 与通用网页抓取工具；材料未说明用户此前是否使用其他 MCP server 或网页提取工具。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>MCP 协议正把本地工具变成 agent 可直接调用的端点，但 Windows 桌面缺少轻量独立桥。切入：面向 Windows 桌面开发者和独立软件工程师，把常用 CLI 工具和网页抓取打包为按工具包计价的 MCP 端点，替代&#39;终端+脚本+独立 server&#39;三步，按工具包而非席位收费。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较分别使用系统 shell、网页抓取工具和自写 MCP 适配，fastsh 以单个 Rust .exe 同时提供命令执行、网页蒸馏和 MCP server，省去在 Windows 上安装配置多套工具与编写适配脚本的步骤，并可通过基准测试核对命令执行速度；面向在 Windows 上运行 Claude Code、Codex、Cursor 且需要 agent 调用本地工具的开发者。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 公开代码仓库 仓库的 issue 与 discussion，收集 Windows 开发者在 Claude Code、Codex、Cursor 中实际部署 fastsh 的使用反馈与替代旧流程的记录。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较让 agent 直接调用原生 shell 和抓取整页网页，fastsh 以单个独立 Rust .exe 提供原生命令执行、网页结构化提取和 MCP 端点，减少 agent 每轮命令的启动开销与网页原文进入上下文的负担；在 Windows 上运行 Claude Code、Codex、Cursor 且频繁执行命令或读取网页的开发者会因此选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 fastsh 仓库的 issue 与 discussion，收集用户报告的实际部署场景、替代的旧流程与命令执行安全边界反馈。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>在 Windows 10/11 上使用 Claude Code、Codex 或 Cursor 等 AI 编程 agent 的开发者，在 agent 需要执行本地 shell 命令或读取网页内容时，通过 fastsh 这个独立 .exe 完成命令运行、网页结构化提取和 MCP 工具调用，拿到即时命令输出与结构化摘要。</p>
-      <p>公开材料显示 fastsh 定位为 Windows 上更快的 shell 与 MCP server，并附有官方基准和独立 24 项任务测试；据此推断，Windows 上 AI agent 调用本地命令和抓取网页时存在启动慢、输出冗长或工具接入繁琐的摩擦，但公开材料未给出用户口述的痛点强度与不采用代价。</p>
-      <strong>值得深入研究</strong>
+      <p>在 Windows 10/11 上使用 Claude Code、Codex、Cursor 等 AI 编码 agent 的开发者，在 agent 需要执行本地 shell 命令或读取网页内容时，通过 fastsh 提供的命令运行、网页结构化提取和 MCP 工具端点，让 agent 完成命令执行与信息获取任务。</p>
+      <p>公开材料显示 fastsh 定位为 Windows 上面向 AI agent 的更快 shell，并附有官方基准与独立 24 项任务测试；结构推理：Windows 原生 shell 与 agent 工具链的启动和调用开销会拖慢 agent 的每轮命令执行，网页原文直接喂给 agent 也会增加上下文负担。</p>
+      <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决 Windows 上 AI agent 执行本地命令、提取网页内容并接入 MCP 工具的需求，痛点是多工具配置与命令启动摩擦；公开材料给出官方基准与独立 24 项任务测试，交付为单个 .exe，属工作流结构推理，用户口述痛点仍缺。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较分别使用系统 shell、网页抓取工具和自写 MCP 适配，fastsh 以单个 Rust .exe 同时提供命令执行、网页蒸馏和 MCP server，省去在 Windows 上安装配置多套工具与编写适配脚本的步骤，并可通过基准测试核对命令执行速度；面向在 Windows 上运行 Claude Code、Codex、Cursor 且需要 agent 调用本地工具的开发者。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 公开代码仓库 仓库的 issue 与 discussion，收集 Windows 开发者在 Claude Code、Codex、Cursor 中实际部署 fastsh 的使用反馈与替代旧流程的记录。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决 Windows 上 AI agent 执行本地命令与读取网页时的启动开销和上下文负担：公开材料给出官方基准与独立 24 项任务测试，并明确面向 Claude Code、Codex、Cursor；旧做法是 agent 直接调用原生 shell 与通用抓取，不采用则每轮命令更慢、网页原文挤占上下文。此为工作流结构推理，尚无用户反馈佐证。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较让 agent 直接调用原生 shell 和抓取整页网页，fastsh 以单个独立 Rust .exe 提供原生命令执行、网页结构化提取和 MCP 端点，减少 agent 每轮命令的启动开销与网页原文进入上下文的负担；在 Windows 上运行 Claude Code、Codex、Cursor 且频繁执行命令或读取网页的开发者会因此选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 fastsh 仓库的 issue 与 discussion，收集用户报告的实际部署场景、替代的旧流程与命令执行安全边界反馈。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,31 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决 Windows 上 AI agent 执行本地命令、提取网页内容并接入 MCP 工具的需求，痛点是多工具配置与命令启动摩擦；公开材料给出官方基准与独立 24 项任务测试，交付为单个 .exe，属工作流结构推理，用户口述痛点仍缺。</p>
+          <p>它解决 Windows 上 AI agent 执行本地命令与读取网页时的启动开销和上下文负担：公开材料给出官方基准与独立 24 项任务测试，并明确面向 Claude Code、Codex、Cursor；旧做法是 agent 直接调用原生 shell 与通用抓取，不采用则每轮命令更慢、网页原文挤占上下文。此为工作流结构推理，尚无用户反馈佐证。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
-            <strong>已有支持</strong>
+            <strong>证据不足</strong>
           </div>
-          <p>公开代码仓库 仓库有 2,736 个 star，说明开发者社区已注意到该项目；但 star 只反映关注度，公开材料未显示持续使用、留存或用户评价，共识停留在关注层。</p>
+          <p>仓库收藏从 2,736 增至 2,777，说明开发者社区持续关注；但收藏与关注只反映注意力，公开材料没有 issue、讨论或用户反馈说明目标用户是否在真实工作流中持续使用，也未说明卡在感知、场景还是利益环节。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/QwinkleTee/fastsh" target="_blank" rel="noopener">fastsh · 2026-12-06 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料只有 公开代码仓库 仓库、发布页和 fastsh.dev 下载指南，未见定价页、付费主体或收入路径；开源免费下载是当前唯一可见分发方式，谁付钱尚不明确。</p>
+          <p>公开材料只有开源仓库与下载入口，未见定价页、付费主体或采购记录；按开源工具常见路径，钱可能来自 to B 团队支持或 to VC 融资，但这是判断而非已验证事实，单位经济与付费路径均未核验。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>fastsh.dev 提到官方基准与独立 24 项任务测试，但公开材料未给出可复现的测试方法、命令执行安全边界或人工介入规则，交付确定性尚缺公开证据。</p>
+          <p>产品承诺以独立 Rust .exe 完成命令执行、网页提取与 MCP 启动，但公开材料未提供可复现的部署文档、安装步骤细节或安全边界说明，命令执行类工具在 agent 调用下的人工确认与权限边界也未见披露，交付确定性尚缺公开证据。</p>
         </article>
       </div>
     </details>
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-21。未发现仅限该覆盖范围。 · 2026-12-21</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-22。未发现仅限该覆盖范围。 · 2026-12-22</p>
       </div>
     </div>
   </section>
@@ -241,7 +244,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1246 个 →
+        AI + 开发 共 1262 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -333,7 +336,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4220 个案例 · 178 份生意判断</span>
+    <span>4297 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-22</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

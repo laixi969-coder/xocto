@@ -40,3 +40,48 @@
   usage_reason_en: 'Inference: webxtract uses a 99 KB model to identify article regions directly, reducing
     per-site parser maintenance and manual cleanup, which appeals to teams scraping content across many
     sites.'
+- id: req-full-webxtract-2026-12-22
+  project_slug: webxtract
+  level: full
+  reviewed_at: '2026-12-22T03:51:57Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决网页正文抽取受站点结构变化影响、噪声混入的痛点，旧流程和替代方式清晰；这是基于产品说明的工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-4f181c4f755de457
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品页说明和少量社区关注，缺少采用规模、用户反馈或重复使用证据，无法确认该工作流已被广泛接受。
+    evidence_ids:
+    - ev-4f181c4f755de457
+  - gate: model
+    status: insufficient
+    reason: 未披露定价或付费路径；可能通过 API 调用或嵌入授权收费，但这是推断而非已验证事实。
+    evidence_ids:
+    - ev-4f181c4f755de457
+  - gate: truth
+    status: insufficient
+    reason: 抽取准确率、多语言覆盖和交付接口缺少公开实测，需核验 99 KB 模型在杂乱 HTML 上的实际表现。
+    evidence_ids:
+    - ev-4f181c4f755de457
+  next_validation: 收集 webxtract 官方页面或文档中的输入输出接口、准确率评测和多语言支持说明。
+  market: ''
+  job: 内容采集或数据工程师在抓取新闻、博客等杂乱 HTML 页面时，需要提取文章正文并得到干净文本，供阅读器、摘要或检索应用使用。
+  job_en: Content collection or data engineers scraping messy HTML pages such as news and blogs need to
+    extract article body text as clean text for readers, summarization, or retrieval applications.
+  pain: 公开材料只说明产品能力，未直接记录用户抱怨；从工作流结构推断，旧做法依赖站点规则或通用解析库，页面结构一变就失效，导航、广告和推荐内容混入正文，需要人工清洗。
+  pain_en: Public materials state product capability rather than user complaints; inferred from workflow
+    structure, the old approach relies on site-specific rules or generic parsers that break when page
+    structure changes, mixing navigation, ads, and recommendations into the body and requiring manual
+    cleanup.
+  current_alternative: Readability 等规则解析库、站点定制爬虫，或调用大模型逐页抽取。
+  current_alternative_en: Rule-based parsers such as Readability, site-specific crawlers, or calling large
+    models page by page.
+  usage_reason: 推断：相较维护每站点解析规则或逐页调用大模型，webxtract 用 99 KB 小模型直接判断正文区域，减少为每个站点维护解析规则和人工清洗的步骤，因此需要批量抓取多站点内容的团队会在该场景选择它。
+  usage_reason_en: 'Inference: compared with maintaining per-site parser rules or calling large models
+    page by page, webxtract uses a 99 KB model to identify article regions directly, reducing per-site
+    parser maintenance and manual cleanup, so teams scraping content across many sites would choose it
+    in that scenario.'

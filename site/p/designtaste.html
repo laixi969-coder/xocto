@@ -83,30 +83,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-21</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-22</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>开发者手动浏览 Dribbble、Behance 等灵感站，截图或收藏后以文字提示词向 AI 代理描述风格；或直接接受代理的默认输出再反复修改。</dd></div>
+      <div><dt>替代了什么</dt><dd>开发者手动浏览 Dribbble/Behance 等灵感站，截图或复制链接，再用自然语言向代理描述风格；或直接让代理自由发挥后反复调整。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势：AI 编码代理正在接管前端实现，但设计审美仍是人工瓶颈。切入：把&#39;什么好看&#39;变成代理可查询的结构化数据，从 curation 层建立壁垒；后续可扩展到移动端 UI、品牌视觉或按团队订阅提供私有设计库，卖结果而非卖 token。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较手动浏览再口头转述，designtaste 通过零认证 MCP 服务让代理直接查询经人工筛选的风格样例，并把 moodboard 与配色参考注入生成上下文，省去开发者筛选、截图和转述风格这一步，使代理拿到的参考与最终页面风格更一致；因此正在用 AI 代理搭建网站、又对视觉风格有要求的独立开发者会在生成页面前选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 designtaste 仓库的 issue 与 discussion，确认是否有开发者报告实际将 MCP 查询接入 AI 编码代理工作流、替代了手动浏览灵感站，以及查询返回的参考是否被用于生成页面。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较手动浏览再口头转述，designtaste 通过零认证 MCP 服务让代理直接查询特定风格样例并返回 moodboard 与配色参考，省去开发者截图与转述这一步，使代理上下文中的风格约束可核对；因此正在用 AI 代理搭网站、又对界面风格有要求的独立开发者会在生成前调用它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 designtaste 仓库的 issue 与 discussion，确认是否有开发者报告实际在 AI 编码代理工作流中调用 MCP 并替代手动浏览灵感站的公开记录。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>独立开发者或前端开发者在用 AI 编码代理生成网站页面时，需要把具体的设计风格、配色和版式参考注入代理上下文，让代理产出符合预期的界面，而不是自行猜测设计方向。</p>
-      <p>AI 编码代理缺乏设计判断，容易生成通用、同质化的页面；开发者若手动浏览 Dribbble 等灵感站再口头描述风格，需要反复筛选、截图和转述，且描述与视觉参考之间容易失真。</p>
+      <p>独立开发者或小团队前端开发者在用 AI 编码代理生成网站页面时，需要把“某种风格”的设计参考（配色、版式、moodboard）准确注入代理上下文，让代理产出符合预期的界面，而不是靠口头描述风格。</p>
+      <p>AI 编码代理缺乏设计判断，口头描述风格（如“现代极简”）难以稳定转化为可用的配色与版式；开发者需反复手动浏览 Dribbble 等灵感站、截图、再转述给代理，返工成本高。这是基于产品能力与旧流程的结构推理，公开材料未提供用户抱怨或频率数据。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决 AI 编码代理缺乏设计判断、生成页面同质化的问题：开发者需手动浏览灵感站再口头描述风格，筛选与转述负担重且易失真。公开材料显示产品以人工筛选参考库和零认证 MCP 服务把风格样例直接注入代理上下文，交付路径可确定；此为工作流结构推理，尚无用户痛点或采用反馈佐证。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较手动浏览再口头转述，designtaste 通过零认证 MCP 服务让代理直接查询经人工筛选的风格样例，并把 moodboard 与配色参考注入生成上下文，省去开发者筛选、截图和转述风格这一步，使代理拿到的参考与最终页面风格更一致；因此正在用 AI 代理搭建网站、又对视觉风格有要求的独立开发者会在生成页面前选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 designtaste 仓库的 issue 与 discussion，确认是否有开发者报告实际将 MCP 查询接入 AI 编码代理工作流、替代了手动浏览灵感站，以及查询返回的参考是否被用于生成页面。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决 AI 编码代理缺乏设计判断、开发者需手动浏览灵感站再口头转述风格的需求；不采用则风格约束难以稳定进入代理上下文，导致返工。公开材料显示其提供人工筛选参考库与零认证 MCP 查询，交付路径可确定；此为工作流结构推理，尚无用户痛点或采用数据。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较手动浏览再口头转述，designtaste 通过零认证 MCP 服务让代理直接查询特定风格样例并返回 moodboard 与配色参考，省去开发者截图与转述这一步，使代理上下文中的风格约束可核对；因此正在用 AI 代理搭网站、又对界面风格有要求的独立开发者会在生成前调用它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 designtaste 仓库的 issue 与 discussion，确认是否有开发者报告实际在 AI 编码代理工作流中调用 MCP 并替代手动浏览灵感站的公开记录。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -114,28 +114,34 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决 AI 编码代理缺乏设计判断、生成页面同质化的问题：开发者需手动浏览灵感站再口头描述风格，筛选与转述负担重且易失真。公开材料显示产品以人工筛选参考库和零认证 MCP 服务把风格样例直接注入代理上下文，交付路径可确定；此为工作流结构推理，尚无用户痛点或采用反馈佐证。</p>
+          <p>它解决 AI 编码代理缺乏设计判断、开发者需手动浏览灵感站再口头转述风格的需求；不采用则风格约束难以稳定进入代理上下文，导致返工。公开材料显示其提供人工筛选参考库与零认证 MCP 查询，交付路径可确定；此为工作流结构推理，尚无用户痛点或采用数据。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://designtaste.wtf" target="_blank" rel="noopener">designtaste · 2026-12-03 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库星标从 362 增至 377，说明英文开发者社区持续关注，但星标只反映关注度，不能证明目标用户已把 MCP 查询纳入日常生成流程；缺少 issue、discussion 或用户反馈说明谁在何种场景实际使用。</p>
+          <p>仓库星标从 364 增至 380，说明开发者社区持续关注，但星标只反映关注度，不能证明目标用户已将其留在工作流；缺少 issue、讨论或使用反馈说明谁在何种场景实际调用 MCP。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://designtaste.wtf" target="_blank" rel="noopener">designtaste · 2026-12-03 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料未披露定价、付费主体或收入路径；零认证开放 MCP 与开源仓库暗示可能走免费引流或 to VC 路线，但这是判断而非已验证事实，缺少付费或采购证据。</p>
+          <p>公开材料未披露定价、付费主体或收入路径；零认证开放 MCP 暗示可能走开源引流或 to VC 路线，但这是判断而非已验证事实，缺少付费或采购证据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>产品承诺代理可通过 MCP 查询风格样例并返回 moodboard 与配色参考，但公开材料未提供部署文档、可复现实测或交付结果，无法确认查询稳定性、参考质量及人工筛选边界是否可靠。</p>
+          <p>产品说明称提供零认证 MCP 与可分享 moodboard，但缺少部署文档、可复现实测或 issue 记录来确认代理调用后返回的参考能否稳定改善生成结果，人工筛选边界也未公开。</p>
         </article>
       </div>
     </details>
@@ -158,7 +164,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-21。未发现仅限该覆盖范围。 · 2026-12-21</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-22。未发现仅限该覆盖范围。 · 2026-12-22</p>
       </div>
     </div>
   </section>
@@ -227,7 +233,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1246 个 →
+        AI + 开发 共 1262 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +325,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4220 个案例 · 178 份生意判断</span>
+    <span>4297 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-22</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

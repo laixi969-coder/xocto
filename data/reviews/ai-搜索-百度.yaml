@@ -1447,3 +1447,46 @@
     digging, and writing/image output on one page, removing copy-paste and tool-switching steps, so PC
     users who must research and produce in one sitting would pick it for complex questions; this is structural
     reasoning, not user feedback.'
+- id: req-full-ai-搜索-百度-2026-12-22
+  project_slug: ai-搜索-百度
+  level: full
+  reviewed_at: '2026-12-22T03:47:39Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“把百度搜索改成对话入口，边答问题边往下挖，写作做图也在同一页”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪百度 AI 搜索官方页面与公开应用商店/社区评价，收集用户对答案准确性、引用来源与写作做图交付结果的反馈，以及是否出现会员或订阅定价。
+  market: ''
+  job: 普通用户在 PC 端遇到需要多步查证或产出的复杂问题时，把问题交给百度 AI 搜索，在同一页面内追问、阅读资料、生成文字或图片，完成从提问到成稿的任务。
+  job_en: A PC user facing a multi-step research or production question hands it to Baidu AI Search, then
+    follows up, reads sources, and drafts text or images on the same page to go from question to finished
+    output.
+  pain: 公开产品说明显示其定位为“一站式解决复杂问题”，指向传统关键词搜索需要多次改写查询、在多个结果页间跳转、再切换到写作或绘图工具才能完成任务的摩擦；但公开材料未给出用户抱怨、频率或不采用代价的直接证据，痛点强度属工作流结构推理。
+  pain_en: 'The public description positions it as a one-stop answer to complex questions, implying friction
+    in keyword search: repeated query rewrites, hopping across result pages, then switching to separate
+    writing or image tools. No direct user complaints, frequency, or cost-of-not-solving evidence is public,
+    so pain intensity is a workflow inference.'
+  current_alternative: 传统百度关键词搜索加人工翻页筛选，再切换到独立写作工具、图片生成工具或通用聊天机器人分步完成；公开材料未说明用户实际如何组合这些替代。
+  current_alternative_en: Classic Baidu keyword search with manual result scanning, then switching to
+    separate writing tools, image generators, or general chatbots to finish in steps; public materials
+    do not show how users actually combine these alternatives.
+  usage_reason: 推断：相较关键词搜索后手动跳转多页再换工具，该产品把追问、AI 阅读、写作与做图收在同一对话页，减少改写查询和跨工具切换的步骤，因此处理复杂问题的 PC 用户会在需要连续深挖并产出内容时选择它；此为结构推理，非用户反馈事实。
+  usage_reason_en: 'Inference: versus keyword search followed by manual page-hopping and tool-switching,
+    the product keeps follow-ups, AI reading, writing, and image creation in one chat page, cutting query
+    rewrites and cross-tool switches. PC users handling complex questions would choose it when they need
+    to dig further and produce output in one flow; this is structural reasoning, not user feedback.'

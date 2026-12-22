@@ -1440,3 +1440,46 @@
   usage_reason_en: 'Inference: compared with assembling docs and samples on one''s own, the book pairs
     explanation with follow-along experiments in one path, so readers need not first filter sources and
     then hunt for runnable examples; that is why they would pick it when studying agent design systematically.'
+- id: req-full-ai-agent-book-2026-12-22
+  project_slug: ai-agent-book
+  level: full
+  reviewed_at: '2026-12-22T03:47:20Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“把「AI 助手怎么设计和落地」写成开源教材，配上能跟着做的实验”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 upstream 仓库 bojieli/ai-agent-book 的 issue、discussion 与 release 记录，查看读者是否报告实验可复现、章节更新与勘误，以核验交付确定性与持续使用。
+  market: ''
+  job: 想动手做 AI Agent 的开发者或技术学习者，在缺少系统教程的情况下，需要把「AI 助手如何设计、如何落地」的零散知识整理成可跟随的教材与实验，完成从原理理解到可运行原型的任务。
+  job_en: Developers and technical learners who want to build AI agents need to turn scattered knowledge
+    about designing and shipping an AI assistant into a followable textbook plus runnable experiments,
+    moving from principles to a working prototype.
+  pain: 公开材料只给出「开源教材＋可跟着做的实验」这一产品形态，未提供用户抱怨或访谈；从工作流结构推断，痛点是 AI Agent 设计知识分散在论文、博客与零散仓库中，学习者难以判断哪些做法能真正落地，缺少可复现的动手路径。
+  pain_en: Public materials only describe the product form (open textbook plus follow-along experiments)
+    with no user complaints or interviews; by workflow inference, the pain is that AI agent design knowledge
+    is scattered across papers, blogs and ad-hoc repos, so learners cannot tell which practices actually
+    ship and lack a reproducible hands-on path.
+  current_alternative: 公开材料未说明用户当前做法；结构上可推断的旧替代是自行拼凑论文、官方文档、博客与零散开源仓库，或直接照抄示例代码试错。
+  current_alternative_en: Public materials do not state current user practice; the structurally inferred
+    alternative is piecing together papers, official docs, blogs and scattered open-source repos, or copying
+    sample code by trial and error.
+  usage_reason: 推断：相较自行拼凑资料，教材把设计原理与配套实验放在同一路径上，学习者可按章节顺序运行实验并对照原理，减少在资料筛选和示例调试上的往返；公开仓库的收藏与复刻说明开发者已注意到它，但持续使用与付费尚无证据。
+  usage_reason_en: 'Inference: versus assembling materials ad hoc, the book pairs design principles with
+    matching experiments so a learner can run each experiment in chapter order and check it against the
+    principle, cutting back-and-forth in source selection and sample debugging; repository stars and forks
+    show developer attention, but sustained use and payment are unverified.'

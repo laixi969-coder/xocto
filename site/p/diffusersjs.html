@@ -82,21 +82,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-21</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-22</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未记录该分支用户的实际替代做法；可观察的相邻事实是上游 公开模型社区 Diffusers 提供 Python 推理与微调文档，云端生成 API 与在线生成网站是行业常见做法，但均非本项目证据。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未记录该分支用户的实际替代行为；仅能从 公开模型社区 Diffusers 文档推断存在云端 API 与桌面端本地部署等通用路径，但这不是针对本项目的替代证据。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>解决问题，但需求刚性不足</strong>
         <p>趋势：生成模型正从云端 API 下沉到浏览器端本地运行。切入：从对数据不出本机有要求的创意工作室或隐私敏感行业进入，卖本地生成工作流；但当前只是非官方分支，需先确认模型许可与浏览器兼容性。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：若该分支真能让模型在浏览器内通过 WebGPU 运行，则可省去上传素材与排队调用云端 API 的步骤，对数据不出本机的创作者或需在网页内嵌入生成能力的开发者有吸引力；但公开材料未证实这一交付闭环。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集 diffusers.js 分支仓库的 README、许可证文件与集成指南，确认所支持模型范围、WebGPU 兼容性与商用许可条款。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：若该分支确能在浏览器内通过 WebGPU 运行模型，则可省去上传与排队步骤，对要求数据不出本机的创作者或网页开发者有吸引力；但缺少模型范围、输出质量与许可的公开事实，无法确认这一选择理由成立。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集 diffusers.js 分支仓库的 README、许可证文件与集成指南，确认其支持的模型范围、WebGPU 兼容性与商用许可条款。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>内容创作者或前端开发者在浏览器中生成图像、视频或音乐素材，或把生成能力嵌入网页应用时，通过 WebGPU 运行模型并取得可下载成品。</p>
-      <p>公开证据中没有该分支的用户痛点材料：所引证据均为精油香薰机零售页、公开模型社区 上游 Diffusers 文档与一条通用市场检索，未出现浏览器内生成的具体抱怨、等待或隐私诉求。</p>
+      <p>内容创作者或前端开发者在浏览器中生成图像、视频或音乐素材时，通过 WebGPU 运行生成模型并取得可下载成品；开发团队则需把生成能力嵌入网页应用。</p>
+      <p>公开证据未提供任何关于该分支用户痛点的材料：所引证据均为精油扩香器商品页、Wirecutter 评测与 公开模型社区 Diffusers 文档，与 diffusers.js 的浏览器生成任务无关，无法确认上传等待、隐私或接入门槛等痛点是否真实存在。</p>
       <strong>值得拆解</strong>
     </details>
 
@@ -104,8 +104,8 @@
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">公开事实</span><p>内容创作者或前端开发者在浏览器中生成图像、视频或音乐素材时，可通过 WebGPU 运行生成模型并取得成品；具体模型范围、输出质量与商用许可仍待核验。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：若该分支真能让模型在浏览器内通过 WebGPU 运行，则可省去上传素材与排队调用云端 API 的步骤，对数据不出本机的创作者或需在网页内嵌入生成能力的开发者有吸引力；但公开材料未证实这一交付闭环。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集 diffusers.js 分支仓库的 README、许可证文件与集成指南，确认所支持模型范围、WebGPU 兼容性与商用许可条款。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：若该分支确能在浏览器内通过 WebGPU 运行模型，则可省去上传与排队步骤，对要求数据不出本机的创作者或网页开发者有吸引力；但缺少模型范围、输出质量与许可的公开事实，无法确认这一选择理由成立。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集 diffusers.js 分支仓库的 README、许可证文件与集成指南，确认其支持的模型范围、WebGPU 兼容性与商用许可条款。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -157,7 +157,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-21。未发现仅限该覆盖范围。 · 2026-12-21</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-22。未发现仅限该覆盖范围。 · 2026-12-22</p>
       </div>
     </div>
   </section>
@@ -183,11 +183,6 @@
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://huggingface.co/spaces/Zhu-FaceOnLive/diffusers.js" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">diffusers.js</span>
-        <span class="row-desc">开源信息 · 内容创作者或前端开发者在浏览器中生成图像、视频或音乐素材时，可通过 WebGPU 运行生成模型并取得成品；具体模型范围、输出质量与商用许可仍待核验。</span>
-        <span class="row-tail">2026-12-20</span>
-      </div></a></li>
       <li><a href="https://huggingface.co/docs/diffusers/index" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">huggingface.co</span>
         <span class="row-desc">用户痛点</span>
@@ -202,6 +197,11 @@
         <span class="row-name">nytimes.com</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://huggingface.co/spaces/Zhu-FaceOnLive/diffusers.js" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">diffusers.js</span>
+        <span class="row-desc">开源信息 · 内容创作者或前端开发者在浏览器中生成图像、视频或音乐素材时，可通过 WebGPU 运行生成模型并取得成品；具体模型范围、输出质量与商用许可仍待核验。</span>
+        <span class="row-tail">2026-12-20</span>
       </div></a></li>
     </ul>
   </section>
@@ -241,7 +241,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%88%9B%E4%BD%9C">
-        AI + 创作 共 505 个 →
+        AI + 创作 共 515 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -333,7 +333,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4220 个案例 · 178 份生意判断</span>
+    <span>4297 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-22</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

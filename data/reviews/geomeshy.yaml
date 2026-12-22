@@ -361,3 +361,56 @@
   usage_reason_en: 'Inference: compared with generators that output images or meshes needing manual cleanup,
     the product emits engine-importable mesh code directly, skipping retopology and UV repair; developers
     who need to populate prototype assets quickly and accept a procedural look would choose it.'
+- id: req-full-geomeshy-2026-12-22
+  project_slug: geomeshy
+  level: full
+  reviewed_at: '2026-12-22T03:49:16Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 AI 代理在无指定工具时生成可导入引擎的 3D 网格的需求，痛点在于传统流程依赖 Blender、GPU 或图像生成服务带来的环境与工具链负担；公开说明给出代码输入、几何检查、CPU
+      渲染与 GLB/OBJ/STL 导出的确定交付闭环，属工作流结构推理，尚无用户痛点直接证据。
+    evidence_ids:
+    - ev-0287149cf2408259
+    - ev-99ebe8c5cb8cb00f
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库有 240 个收藏，说明社区关注，但缺少目标用户持续使用、部署案例或反馈证据；关注度不能证明共识或工作流留存。
+    evidence_ids:
+    - ev-ad27d2944cda8e94
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或收入路径；开源仓库本身不说明谁付钱，这是商业证据缺口，不反推需求不存在。
+    evidence_ids:
+    - ev-f26a86f1871f4c81
+  - gate: truth
+    status: insufficient
+    reason: 产品说明列出几何检查与 GLB/OBJ/STL 导出，但缺少可复现的公开测试、引擎兼容性报告或 issue 反馈来确认交付稳定性与人工边界。
+    evidence_ids:
+    - ev-0287149cf2408259
+  next_validation: 追踪 GeoMeshy 仓库的 issue、discussion 与 release 记录，查找目标用户报告的实际导出结果、引擎兼容性反馈或部署案例。
+  market: ''
+  job: 游戏开发团队中的 3D 资产制作成员或使用 AI 代理的开发者，在需要快速产出可导入引擎的静态道具、建筑、地形等网格模型时，处理由 AI 代理编写的几何代码，完成可导出为 GLB/OBJ/STL
+    的 3D 模型。
+  job_en: A 3D asset producer on a game team or a developer using AI agents, when needing to quickly produce
+    engine-importable static props, buildings, or terrain meshes, processes geometry code written by AI
+    agents to deliver 3D models exportable as GLB/OBJ/STL.
+  pain: 公开材料显示，AI 代理在无指定工具时缺少可直接生成 3D 模型的代码化路径；传统流程依赖 Blender、GPU 或图像生成服务，存在环境门槛与工具链切换负担。这是从产品说明与工作流结构推断的痛点，尚无用户抱怨或案例直接佐证。
+  pain_en: Public materials indicate that AI agents lack a code-native path to generate 3D models when
+    no specific tool is required; traditional workflows depend on Blender, GPU, or image-generation services,
+    creating environment barriers and toolchain switching. This pain is inferred from product documentation
+    and workflow structure, not directly evidenced by user complaints or cases.
+  current_alternative: 公开材料未列出具体旧工具，但产品定位明确指向替代 Blender、GPU 渲染或图像生成服务等传统 3D 资产制作方式；用户当前可能通过人工建模或图像转 3D
+    流程完成。
+  current_alternative_en: Public materials do not list specific legacy tools, but the product positioning
+    explicitly targets replacing Blender, GPU rendering, or image-generation services; users currently
+    likely rely on manual modeling or image-to-3D pipelines.
+  usage_reason: 推断：相较依赖 Blender/GPU 或图像生成器的旧流程，GeoMeshy 让 AI 代理直接编写声明式或 Rhai 几何代码，并通过内置几何检查与 CPU 渲染验证后导出
+    GLB/OBJ/STL，减少环境配置与工具切换步骤；需要无 GPU 环境或希望 AI 代理直接产出可导入网格的开发者会在快速原型或静态资产场景选择它。
+  usage_reason_en: 'Inference: Compared with legacy workflows relying on Blender/GPU or image generators,
+    GeoMeshy lets AI agents write declarative or Rhai geometry code directly, validate via built-in geometry
+    checks and CPU renders, and export GLB/OBJ/STL, reducing environment setup and tool-switching steps;
+    developers needing GPU-free environments or direct AI-agent mesh output would choose it for rapid
+    prototyping or static assets.'

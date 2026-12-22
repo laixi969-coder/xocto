@@ -612,3 +612,55 @@
     and recommend products within a phone or text conversation, reducing app switching and manual filtering;
     users needing hands-free access or unable to use shopping apps may choose it, though checkout still
     moves to Alexa.'
+- id: req-full-instinct-2026-12-22
+  project_slug: instinct
+  level: full
+  reviewed_at: '2026-12-22T03:49:34Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决用户在电话或短信中提出购物需求、由助手检索亚马逊商品并推荐的任务，减少自行打开应用搜索和筛选的步骤；结账仍转交 Alexa。这是基于产品说明的工作流结构推理，非采用数据。
+    evidence_ids:
+    - ev-c824afe56edb6c38
+    - ev-9cf070375b43d365
+  - gate: consensus
+    status: insufficient
+    reason: 报道显示早期测试者对 Instinct 能力评价积极，但未提供用户采用、留存或重复使用数据；关注与评价不能证明持续使用。
+    evidence_ids:
+    - ev-9cf070375b43d365
+    - ev-c824afe56edb6c38
+  - gate: model
+    status: insufficient
+    reason: 公开材料未说明 Instinct 的定价、付费方或收入路径；平台合作能否带来可持续收费仍不清楚，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-c824afe56edb6c38
+    - ev-9cf070375b43d365
+  - gate: truth
+    status: challenged
+    reason: 购物推荐可核验，但结账依赖 Alexa，且其他日常事务的处理流程与交付结果未披露；报道还指出广泛访问权限与安全隐私权衡，确定性交付边界不完整。
+    evidence_ids:
+    - ev-c824afe56edb6c38
+    - ev-9cf070375b43d365
+  next_validation: 收集 Instinct 官方定价页或客户案例，确认其购物推荐之外的付费路径与交付结果。
+  market: ''
+  job: 个人用户在通话中或不便操作应用时，通过短信或电话委托助手检索亚马逊商品、比较并给出推荐，再转交 Alexa 完成结账；同时委托助手处理邮件、消息、日历等日常事务并接收口头或文字答复。
+  job_en: A personal user, while on a call or unable to operate apps, delegates Amazon product search,
+    comparison and recommendation to an assistant via text or phone, then hands checkout to Alexa; the
+    user also delegates mail, messaging and calendar tasks and receives spoken or written replies.
+  pain: 用户需自行打开购物应用、输入关键词并逐项比较商品，对不熟悉应用操作或正在通话中的人构成操作负担；日常事务分散在邮件、消息、日历等多个应用，切换与手动处理成本高。
+  pain_en: Users must open shopping apps, type keywords and compare listings one by one, which burdens
+    people unfamiliar with apps or already on a call; daily tasks are scattered across mail, messaging
+    and calendar apps, making switching and manual handling costly.
+  current_alternative: 用户自行在亚马逊应用或网页搜索比较商品，或直接向 Alexa 提出购物请求；日常事务则分别打开邮件、消息、日历应用手动处理，或使用 ChatGPT、Gemini
+    等对话式助手。
+  current_alternative_en: Users search and compare products themselves in the Amazon app or website, or
+    ask Alexa directly to shop; daily tasks are handled manually by opening mail, messaging and calendar
+    apps separately, or via conversational assistants such as ChatGPT and Gemini.
+  usage_reason: 推断：相较自行打开应用搜索，Instinct 可在电话或短信对话中直接检索亚马逊商品并给出推荐，减少切换应用和逐项筛选的步骤；需要免手操作或不便使用购物应用的用户可能因此选择它，但结账仍须转交
+    Alexa。
+  usage_reason_en: 'Inference: compared with opening an app to search, Instinct retrieves Amazon listings
+    and recommends products within a phone or text conversation, reducing app switching and manual filtering;
+    users needing hands-free access or unable to use shopping apps may choose it, though checkout still
+    moves to Alexa.'

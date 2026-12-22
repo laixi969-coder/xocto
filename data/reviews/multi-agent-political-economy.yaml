@@ -433,3 +433,54 @@
     to load into an inference environment, removing the design-and-debug step for role setup and turn
     protocol; researchers who need comparable multi-party bargaining logs quickly would therefore choose
     it, though public materials contain no user feedback confirming this motive.'
+- id: req-full-multi-agent-political-economy-2026-12-22
+  project_slug: multi-agent-political-economy
+  level: full
+  reviewed_at: '2026-12-22T03:50:05Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是研究者验证多主体互动假设时需自建角色提示词与交互流程的负担；公开仓库确认提供五组预定义提示词与运行框架，属工作流结构推理而非用户口述，痛点刚性中等但交付路径可确定。
+    evidence_ids:
+    - ev-2cfe398a093c51c4
+    - ev-1d27ef4d3b9a8f46
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从 64 升至 77 仅反映关注度，不能证明目标研究者持续使用；公开材料缺少 issue、讨论或引用该框架的论文，无法确认强场景与采用深度。
+    evidence_ids:
+    - ev-2cfe398a093c51c4
+    - ev-1d27ef4d3b9a8f46
+  - gate: model
+    status: insufficient
+    reason: 这是 Anthropic 开源仓库，公开材料无定价、无付费主体；推断钱可能来自机构研究预算或 API 推理消耗，但属判断而非已验证事实，且无融资叙事。
+    evidence_ids:
+    - ev-2cfe398a093c51c4
+  - gate: truth
+    status: insufficient
+    reason: 仓库说明运行后需人工解读结果是否有效，公开材料未提供可复现的交付结果或安全边界说明，无法确认模拟输出能稳定支撑研究结论。
+    evidence_ids:
+    - ev-2cfe398a093c51c4
+    - ev-289c39cb0c5d90e0
+  next_validation: 追踪该 公开代码仓库 仓库的 issue、discussion 与 README 更新，确认是否有研究者报告实际运行场景、复现结果或引用该框架的论文。
+  market: ''
+  job: 政治经济学或博弈论研究者与 AI 实验工程师在验证多主体互动假设时，把 Anthropic 开源仓库中五组预定义角色提示词与交互流程加载进推理环境，运行模拟并取得各智能体的对话记录与策略输出，再据此判断结果是否支持假设。
+  job_en: Political-economy or game-theory researchers and AI experiment engineers testing hypotheses
+    about multi-agent interaction load the five predefined role prompts and interaction flows from Anthropic's
+    open repository into an inference environment, run the simulations, and obtain agent dialogue logs
+    and strategy outputs to judge whether the results support the hypothesis.
+  pain: 公开材料只说明仓库提供提示词与运行框架，未给出用户抱怨；从结构推断，研究者若自行搭建多角色模拟，需逐一手写角色提示词、编排交互轮次并统一记录格式，这部分前期工程会挤占本应用于假设设计与结果解读的时间，且不同实验间难以保持可比。
+  pain_en: Public materials only state that the repository supplies prompts and a harness, with no user
+    complaints. By structural inference, a researcher building a multi-role simulation from scratch must
+    hand-write each role prompt, choreograph interaction turns and standardize log formats, so setup engineering
+    crowds out hypothesis design and interpretation, and comparability across experiments is hard to keep.
+  current_alternative: 公开材料未记录用户现有做法；结构上可推断的替代是研究者自行编写多智能体提示词与调度脚本，或直接使用通用智能体框架从零配置角色与流程。
+  current_alternative_en: Public materials do not record current user practice; the structurally inferable
+    alternatives are researchers writing their own multi-agent prompts and orchestration scripts, or configuring
+    roles and flows from scratch on a general agent framework.
+  usage_reason: 推断：相较自行编写提示词与调度脚本，该仓库直接提供五组预定义角色提示词和现成交互流程，研究者可跳过角色设计与轮次编排这一步，直接进入运行与结果解读，因此需要在短时间内跑通可复现多主体实验的研究者会优先选用它。
+  usage_reason_en: 'Inference: compared with writing prompts and orchestration scripts themselves, the
+    repository supplies five predefined role prompts and ready-made interaction flows, letting researchers
+    skip role design and turn choreography and go straight to running and interpreting results, so researchers
+    who need a reproducible multi-agent experiment quickly would choose it first.'

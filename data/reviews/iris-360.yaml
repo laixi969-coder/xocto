@@ -40,3 +40,49 @@
   usage_reason_en: 'Inference: instead of booking a shoot, users upload existing photos or write a prompt
     to get a panorama, skipping scheduling and stitching; most attractive to budget-constrained operators
     who need listings live quickly.'
+- id: req-full-iris-360-2026-12-22
+  project_slug: iris-360
+  level: full
+  reviewed_at: '2026-12-22T03:49:38Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决房源或方案展示缺少全景图、请人拍摄成本高周期长的问题；旧流程是摄影师上门加后期拼接，中小房源常只能放平面照片。公开材料仅说明可从提示词或照片生成全景图，价值判断属工作流结构推理。
+    evidence_ids:
+    - ev-1630ceb0d1fc77a6
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品说明与市场覆盖检索，没有用户评价、客户案例或使用反馈说明生成的全景图是否达到可上架质量，场景共识尚未形成。
+    evidence_ids:
+    - ev-1630ceb0d1fc77a6
+    - ev-448486a1a01da10b
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与付费路径；判断上可能由房产中介或民宿运营者按房源付费，但这是推断而非已验证事实。
+    evidence_ids:
+    - ev-1630ceb0d1fc77a6
+  - gate: truth
+    status: insufficient
+    reason: 未说明生成分辨率、输出格式、是否可嵌入看房页面及人工修图边界，交付确定性无法核对。
+    evidence_ids:
+    - ev-1630ceb0d1fc77a6
+  next_validation: 追踪 iris-360 的官网定价、客户案例、公开部署文档及 issue/discussion。
+  market: ''
+  job: 房产经纪、民宿运营者或室内设计师在房源上线或方案确认前，把手机拍摄的现场照片或一段文字描述交给 iris-360，生成可展示的360°全景图，用于看房页面或客户确认。
+  job_en: Real estate agents, rental operators, or interior designers hand phone photos or a text description
+    to iris-360 before a listing goes live or a design is approved, to produce a presentable 360° panorama
+    for listing pages or client sign-off.
+  pain: 公开材料只说明产品能从提示词或照片生成全景图，未直接记录用户抱怨；结构推理上，全景看房通常需要专业拍摄团队或全景相机，成本高、周期长，中小房源往往只能放平面照片，买家难以远程判断空间。
+  pain_en: Public material only states that the product generates panoramas from prompts or photos and
+    records no user complaints; by structural inference, panorama viewing usually requires a professional
+    photo crew or a 360 camera, which is costly and slow, so small listings often show only flat photos
+    and buyers cannot judge space remotely.
+  current_alternative: 请摄影师上门拍摄并后期拼接，或用全景相机自行拍摄后手工拼接，部分运营者直接放弃全景、只放普通照片。
+  current_alternative_en: Hiring a photographer to shoot and stitch, or shooting with a 360 camera and
+    stitching manually; some operators simply skip panoramas and post ordinary photos.
+  usage_reason: 推断：相比预约拍摄与后期拼接，用户只需上传已有照片或写一段描述即可得到全景图，省去上门拍摄和手工拼接两步；预算有限、需要快速上线的中小房源运营者会在这种情况下选择它。
+  usage_reason_en: 'Inference: instead of booking a shoot and stitching afterward, users upload existing
+    photos or write a prompt to get a panorama, skipping the on-site shoot and manual stitching; budget-constrained
+    operators who need listings live quickly would choose it in that situation.'

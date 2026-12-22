@@ -83,29 +83,29 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-21</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-22</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>用户自行打开 Trip.com 或其他 OTA、比价网站手动搜索并比较，或在聊天中让 AI 给建议后再跳转网站手动查询。</dd></div>
+      <div><dt>替代了什么</dt><dd>用户自行打开 Trip.com 或其他 OTA、比价网站手动搜索，或在聊天中让 AI 给出建议后再跳转预订。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是旅行预订平台把库存检索接口开放给 AI 代理，代理成为新的流量入口。切入可从垂直行程规划或企业差旅切入，按成交或导流收费，而非自建库存。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较手动在多个页面输入条件，插件让 AI 代理直接调用 Trip.com 的酒店与航班检索接口，把候选列表带回对话中，省去用户逐页输入与跳转比价这一步，因此正在对话中规划行程、需要即时可订选项的旅行者会选择它。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：插件让 AI 代理直接调用 Trip.com 检索接口，省去用户在多个页面间手动输入和比价的步骤，因此行程规划中的旅行者会在需要即时可订选项时选择它。</dd></div>
       <div><dt>风险与下一步核验</dt><dd>收集 Trip.com 插件官方文档或仓库 README，核验其返回字段、库存实时性与是否支持直接预订。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>旅行者在规划行程时，让 AI 代理按目的地、日期等条件检索 Trip.com 的酒店与航班，拿到可比较的候选列表，以完成预订前的筛选。</p>
-      <p>公开材料只给出插件定位，未包含用户抱怨；从任务结构推断，痛点在于行程规划与预订检索割裂：用户需在多个 OTA 页面反复输入条件、逐项比价，且 AI 对话中的建议无法直接落到可检索的库存上。</p>
+      <p>旅行者在规划行程时，让 AI 代理按目的地、日期等条件检索 Trip.com 的酒店与航班，比较价格与选项，完成预订前的筛选。</p>
+      <p>公开材料只说明插件提供酒店与航班检索；痛点来自工作流推理：用户需在多个预订页面反复输入条件、逐项比价，规划与预订割裂。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决旅行者在行程规划中检索并比较酒店与航班的需求，痛点是与预订检索割裂、需手动比价；公开材料仅确认插件定位，价值判断为工作流结构推理，非用户采用证据。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较手动在多个页面输入条件，插件让 AI 代理直接调用 Trip.com 的酒店与航班检索接口，把候选列表带回对话中，省去用户逐页输入与跳转比价这一步，因此正在对话中规划行程、需要即时可订选项的旅行者会选择它。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决旅行者在行程规划中检索并比较酒店与航班的需求，痛点是与预订网站割裂、需手动比价；公开材料仅证实检索能力，价值判断为工作流结构推理。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：插件让 AI 代理直接调用 Trip.com 检索接口，省去用户在多个页面间手动输入和比价的步骤，因此行程规划中的旅行者会在需要即时可订选项时选择它。</p></div>
         <div><span class="field-k">会改变判断的未知</span><p>收集 Trip.com 插件官方文档或仓库 README，核验其返回字段、库存实时性与是否支持直接预订。</p></div>
       </div>
       <div class="gate-audit">
@@ -114,28 +114,31 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决旅行者在行程规划中检索并比较酒店与航班的需求，痛点是与预订检索割裂、需手动比价；公开材料仅确认插件定位，价值判断为工作流结构推理，非用户采用证据。</p>
+          <p>它解决旅行者在行程规划中检索并比较酒店与航班的需求，痛点是与预订网站割裂、需手动比价；公开材料仅证实检索能力，价值判断为工作流结构推理。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库星标从 121 增至 176 仅反映关注度，缺少代理调用量、预订转化或用户反馈，无法判断是否形成持续采用。</p>
+          <p>仓库星标从 121 增至 209 仅反映关注度，缺少代理调用量、预订转化或用户反馈，无法判断持续采用。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://www.trip.com" target="_blank" rel="noopener">trip-deals-plugin · 2026-12-07 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>插件由 Trip.com 发布，推断可能通过预订佣金或导流变现，但公开材料未披露定价、分成或买方；这是判断，不是已验证事实。</p>
+          <p>插件由 Trip.com 发布，可能通过预订佣金或导流变现，但公开材料未披露定价、分成或买方，属判断而非已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>未披露插件返回字段、库存实时性与预订闭环，能否确定性交付可订结果、人工确认环节如何设置均未核验。</p>
+          <p>未披露插件返回字段、库存实时性与预订闭环，能否确定性交付可订结果仍待核验。</p>
         </article>
       </div>
     </details>
@@ -158,7 +161,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-21。未发现仅限该覆盖范围。 · 2026-12-21</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-22。未发现仅限该覆盖范围。 · 2026-12-22</p>
       </div>
     </div>
   </section>
@@ -227,7 +230,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E7%94%9F%E6%B4%BB">
-        AI + 生活 共 382 个 →
+        AI + 生活 共 396 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +322,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4220 个案例 · 178 份生意判断</span>
+    <span>4297 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-22</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

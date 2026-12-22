@@ -83,38 +83,38 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-21</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-22</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Public material does not describe current practice; the structurally inferred alternatives are using open-source bot frameworks separately, writing scripts against model APIs, hand-maintaining prompts and risk checklists, or using broker-native order tools.</dd></div>
+      <div><dt>What it replaces</dt><dd>Retail traders typically use broker/exchange order interfaces, existing open-source trading bots (e.g. Freqtrade-style frameworks) or self-written scripts; public materials do not show which step this repo replaces.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
-      <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
+      <div><dt>xOcto&#39;s call</dt><dd><strong>Useful problem, weak urgency</strong>
         <p>Trend: retail traders are assembling DIY AI trading desks from open-source parts, bypassing quant-terminal lock-in; risk control stays a gap. Entry: sell daily risk-control reports per piece, targeting CJK-market retail or crypto traders.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: versus scattered assembly, the repo places bots, MCP servers, prompts and risk checklists in one repository, sparing users the cross-repo search and interface alignment and letting them check risk rules in one place; self-deploying retail traders or small teams choosing their own model would pick it at build time.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: bundling prompts, MCP servers and risk checklists in one repo may save time spent hunting for components, but nothing shows it improves signal quality, execution or risk outcomes, so it is unclear which users would pick it over existing bots.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>A retail trader or small quant team assembling an AI trading workflow needs to wire model calls, trading bots, MCP servers, prompts and risk checklists into one signal-to-order pipeline, choosing the model themselves.</p>
-      <p>Public material only states the repo bundles Grok Bots, open-source bots, MCP servers, skills, desk prompts and risk checklists; no user complaints are published. By structural inference, the pain is that these pieces live in separate repos and model APIs, so individuals and small teams must stitch them together and align risk rules themselves, with errors landing on real capital.</p>
-      <strong>Worth trying</strong>
+      <p>A retail trader or small quant team, after choosing a model themselves, assembles Grok Bots, open-source bots, MCP servers, desk prompts and risk checklists into a runnable trading desk that goes from signal generation to order placement.</p>
+      <p>Public materials only list components and never state where users get stuck or what it costs to go without it; the signal-to-order chain still has to be assembled by hand, suggesting a component bundle rather than a solved pain point.</p>
+      <strong>Worth dissecting</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>An open-source repo bundling Grok Bots, trading bots, MCP servers, desk prompts, and risk checklists for retail traders and small quant teams. Users select a model and assemble components; the full signal-to-order delivery chain remains unverified.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: versus scattered assembly, the repo places bots, MCP servers, prompts and risk checklists in one repository, sparing users the cross-repo search and interface alignment and letting them check risk rules in one place; self-deploying retail traders or small teams choosing their own model would pick it at build time.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: bundling prompts, MCP servers and risk checklists in one repo may save time spent hunting for components, but nothing shows it improves signal quality, execution or risk outcomes, so it is unclear which users would pick it over existing bots.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">Value</span>
-            <strong>Supported</strong>
+            <strong>Challenged</strong>
           </div>
-          <p>The assessment is recorded; an English explanation is pending.</p>
+          <p>The product claims to help users complete: “An open-source repo bundling Grok Bots, trading bots, MCP servers, desk prompts, and risk checklists”. User evidence has not yet verified pain intensity or the cost of doing without it.</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -158,7 +158,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-21</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-22</p>
       </div>
     </div>
   </section>
@@ -227,7 +227,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Business">
-        760 in AI + Business →
+        777 in AI + Business →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +319,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4220 cases · 178 business reads</span>
+    <span>4297 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-22</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

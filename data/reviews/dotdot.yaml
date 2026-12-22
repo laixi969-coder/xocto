@@ -374,3 +374,49 @@
     uses a single Rust binary to turn a discontinued Echo Dot into a Wi-Fi voice endpoint with swappable
     backends, removing multi-component integration and new-hardware purchase; hobbyists holding an idle
     Echo Dot who want ChatGPT or an open voice stack would choose it for this retrofit.'
+- id: req-full-dotdot-2026-12-22
+  project_slug: dotdot
+  level: full
+  reviewed_at: '2026-12-22T03:48:38Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决已停更 Echo Dot 闲置、官方语音服务不可用的问题，让用户把旧设备变成可接入 ChatGPT 或开源语音栈的语音终端；痛点源于设备停更这一公开事实，交付为单二进制刷入，属工作流结构推理，尚无用户抱怨原文。
+    evidence_ids:
+    - ev-181b3054744b41dc
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏从 100 增至 107，说明英文开发者社区持续关注，但收藏与关注不能证明目标用户已持续使用或形成强场景；中文生态未发现相关公开项目。
+    evidence_ids:
+    - ev-181b3054744b41dc
+    - ev-3f5018e72ab97a3d
+    - ev-fdb257e633cba17c
+  - gate: model
+    status: insufficient
+    reason: 这是开源单二进制项目，公开材料未见定价、付费主体或收入路径；可能由爱好者自用或社区维护，属判断而非已验证事实，商业路径尚未核验。
+    evidence_ids:
+    - ev-181b3054744b41dc
+  - gate: truth
+    status: insufficient
+    reason: 刷机与 Wi-Fi 配置仍需用户手动完成，公开材料未提供可复现的部署文档、issue 反馈或交付结果，无法确认交付能否稳定发生及安全边界。
+    evidence_ids:
+    - ev-181b3054744b41dc
+  next_validation: 追踪 dotdot 仓库的 README、issue 与 discussion，确认实际部署步骤、用户反馈与可复现的刷机交付结果。
+  market: ''
+  job: 持有已停更的 2nd-gen Echo Dot 的 AI 硬件爱好者，在设备官方服务失效或想接入自选语音 AI 后端时，把闲置音箱刷成 Wi-Fi 语音终端，完成语音输入与对话。
+  job_en: An AI hardware hobbyist holding a discontinued 2nd-gen Echo Dot, when the official service is
+    dead or they want a self-chosen voice AI backend, flashes the idle speaker into a Wi-Fi voice satellite
+    to get voice input and conversation.
+  pain: 公开材料显示该设备已停更，官方语音服务不再可用，设备沦为闲置；想用 ChatGPT 或开源语音栈又缺少现成的语音输入端点。这是从产品说明与停更事实推出的结构推理，尚无用户抱怨原文。
+  pain_en: Public materials show the device is discontinued and its official voice service is gone, leaving
+    it idle; users wanting ChatGPT or an open voice stack lack a ready voice input endpoint. This is structural
+    inference from the product description and discontinuation fact, not quoted user complaints.
+  current_alternative: 旧做法是购买新的智能音箱或 AI 语音硬件，或自行拼装树莓派等开发板加麦克风；公开材料未说明这些替代方案的具体成本与体验。
+  current_alternative_en: The old approach is buying a new smart speaker or AI voice device, or assembling
+    a Raspberry Pi plus microphone; public materials do not detail the cost or experience of these alternatives.
+  usage_reason: 推断：相较买新硬件或自拼开发板，用户只需刷入单个 Rust 二进制即可把已有 Echo Dot 变成可换后端的语音终端，省去采购与硬件组装步骤；适合已有闲置设备且愿意手动刷机的爱好者。
+  usage_reason_en: 'Inference: versus buying new hardware or assembling a board, users flash a single
+    Rust binary to turn an existing Echo Dot into a backend-swappable voice satellite, skipping purchase
+    and hardware assembly; suited to hobbyists with an idle device willing to flash manually.'

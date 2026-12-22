@@ -131,3 +131,45 @@
   usage_reason_en: 'Inference: 3FS designs the shared storage layer specifically for AI workloads using
     SSDs and RDMA networks, reducing the steps teams spend assembling and tuning a storage stack, so teams
     running their own training clusters would choose it when checkpointing and data loading become bottlenecks.'
+- id: req-full-3fs-2026-12-22
+  project_slug: 3fs
+  level: full
+  reviewed_at: '2026-12-22T03:47:04Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决多机训练共享文件读写吞吐不足的问题，但所引证据全部指向同名 YouTube 恐怖游戏创作者，与分布式文件系统无关，无法确认痛点强度与交付确定性。
+    evidence_ids:
+    - ev-d4213df2ec692553
+    - ev-b0dceb77b66cf761
+    - ev-904aef1c216a1b00
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 3FS 官方仓库（如 公开代码仓库）的 README、部署文档与 issue 讨论，核验其实际部署方式、用户反馈与交付细节。
+  market: ''
+  job: AI 训练或数据平台工程师在管理大规模训练数据与检查点时，需要让多台机器高效读写共享文件。
+  job_en: AI training or data platform engineers managing large-scale training data and checkpoints need
+    many machines to read and write shared files efficiently.
+  pain: 公开证据中没有关于该产品用户痛点的材料：所引证据全部指向同名 YouTube 恐怖游戏创作者，与分布式文件系统无关，无法确认训练负载下的读写瓶颈或用户抱怨。
+  pain_en: 'No public evidence describes user pain for this product: all cited evidence points to a same-named
+    YouTube horror-game creator, unrelated to a distributed filesystem, so training-workload read/write
+    bottlenecks or user complaints cannot be confirmed.'
+  current_alternative: 公开材料未提供该产品用户当前的替代做法；仅从任务结构看，团队通常自建 NFS、Lustre 或对象存储加缓存层，但这是推断而非证据。
+  current_alternative_en: Public materials give no evidence of what users currently substitute; structurally
+    teams typically assemble NFS, Lustre, or object storage with a caching layer, but this is inference,
+    not evidence.
+  usage_reason: 无法从公开证据说明用户为何选择它：缺少官方仓库、部署文档或用户反馈，任何选择理由都只能是推测。
+  usage_reason_en: 'No public evidence explains why users would choose it: official repository, deployment
+    docs, and user feedback are absent, so any usage reason would be speculation.'

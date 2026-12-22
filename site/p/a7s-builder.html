@@ -83,30 +83,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-21</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-22</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>使用通用 AI 编程助手逐文件生成代码，或手动搭建模板项目并自行配置 Cloudflare 与支付。</dd></div>
+      <div><dt>替代了什么</dt><dd>通用 AI 编程助手逐文件生成代码后自行拼接与部署，或手动搭建模板项目并自行配置 Cloudflare Workers、D1、R2 与支付。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是 AI 编程从补全代码走向按需求生成可部署的全栈应用，并把云平台与支付接入打包进生成流程。切入可聚焦某一垂直场景（如小型电商或预约服务）的模板化生成与托管交付，按上线项目收费，而非做通用构建器与巨头正面竞争。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较通用编程助手逐文件生成，该构建器把 Cloudflare Workers、D1、R2 与支付模块打包进生成流程，减少自行拼接基础设施和支付接入的步骤，因此想快速上线小产品的独立开发者会在需要一次性拿到可部署全栈代码时选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集该仓库的 issue 与讨论，核验生成项目的实际部署成功率及支付模块可用性。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较通用编程助手逐文件产出、仍需自行拼接基础设施与支付，该构建器把 Workers、D1、R2 与支付模块纳入同一次生成流程，减少手工配置云资源与支付接入的步骤，因此想快速上线小型付费产品的独立开发者会在起步阶段选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪该仓库的 issue 与 discussion，核验生成项目的实际部署成功率及支付模块可用性。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
       <p>独立开发者或小团队在要把一个带支付和存储的 Web 产品尽快上线时，用自然语言描述需求，由构建器生成面向 Cloudflare Workers、D1、R2 与支付模块的全栈代码，最终拿到可部署的代码。</p>
-      <p>公开材料只说明产品面向 Cloudflare 全栈与支付模块生成代码，未直接记录用户抱怨；从工作流结构推断，从零搭建前端、后端、数据库与支付接入需跨多个技术栈，对非专业开发者门槛高，对独立开发者则耗时。</p>
+      <p>公开材料只给出产品定位（面向 Cloudflare 的全栈构建器，含支付与存储），未提供用户抱怨或案例；痛点属工作流推理：从零搭前端、后端、数据库与支付接入需跨多个技术栈并自行配置云资源，对独立开发者耗时、对非专业开发者门槛高。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决从需求到可部署全栈应用需跨多个技术栈搭建的问题，旧流程是手动搭模板并配置云与支付；公开材料仅说明生成能力，痛点与刚性属工作流结构推理。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较通用编程助手逐文件生成，该构建器把 Cloudflare Workers、D1、R2 与支付模块打包进生成流程，减少自行拼接基础设施和支付接入的步骤，因此想快速上线小产品的独立开发者会在需要一次性拿到可部署全栈代码时选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集该仓库的 issue 与讨论，核验生成项目的实际部署成功率及支付模块可用性。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决把需求变成可部署全栈应用需跨多技术栈搭建的问题，痛点是手工配置云资源与支付接入耗时且门槛高；旧做法是通用编程助手逐文件生成或手搭模板。此为工作流结构推理，公开材料仅有产品定位，无用户抱怨或案例佐证。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较通用编程助手逐文件产出、仍需自行拼接基础设施与支付，该构建器把 Workers、D1、R2 与支付模块纳入同一次生成流程，减少手工配置云资源与支付接入的步骤，因此想快速上线小型付费产品的独立开发者会在起步阶段选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪该仓库的 issue 与 discussion，核验生成项目的实际部署成功率及支付模块可用性。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -114,28 +114,31 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决从需求到可部署全栈应用需跨多个技术栈搭建的问题，旧流程是手动搭模板并配置云与支付；公开材料仅说明生成能力，痛点与刚性属工作流结构推理。</p>
+          <p>它解决把需求变成可部署全栈应用需跨多技术栈搭建的问题，痛点是手工配置云资源与支付接入耗时且门槛高；旧做法是通用编程助手逐文件生成或手搭模板。此为工作流结构推理，公开材料仅有产品定位，无用户抱怨或案例佐证。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库星标从 161 增至 705 只反映关注度，缺少用户评价、案例或 issue 证明生成结果被实际部署使用。</p>
+          <p>公开证据只有仓库星标从 161 增至 781 的关注度变化，属规模与关注度信号，不能证明生成结果被实际部署或持续使用；缺少用户评价、客户案例或 issue 讨论。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://builder.a7s.ai" target="_blank" rel="noopener">a7s-builder · 2026-12-14 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源 MIT 许可但未披露托管或付费路径，钱可能来自 to B 或 to VC，这是判断而非已验证事实。</p>
+          <p>项目以 MIT 开源发布，公开材料未披露托管服务、定价或付费路径；钱可能来自开发者自用、托管订阅或企业支持，但这是判断而非已验证事实，缺少定价页与采购记录。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>生成代码能否稳定部署、支付接入是否可用未说明，交付确定性缺少公开证据。</p>
+          <p>产品宣称生成面向 Workers、D1、R2 与支付模块的代码，但公开材料未说明生成代码能否稳定部署、支付接入是否可用，交付确定性缺少可核对结果。</p>
         </article>
       </div>
     </details>
@@ -158,7 +161,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-21。未发现仅限该覆盖范围。 · 2026-12-21</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-22。未发现仅限该覆盖范围。 · 2026-12-22</p>
       </div>
     </div>
   </section>
@@ -227,7 +230,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1246 个 →
+        AI + 开发 共 1262 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +322,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4220 个案例 · 178 份生意判断</span>
+    <span>4297 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-22</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

@@ -178,3 +178,46 @@
     needed, removing the ''babysit the terminal'' step; compared with cloud agents, self-hosting keeps
     code and logins on the user''s own server, so small teams that care about data boundaries but need
     long unattended agent runs would choose it.'
+- id: req-full-dreamshift-2026-12-22
+  project_slug: dreamshift
+  level: full
+  reviewed_at: '2026-12-22T03:48:38Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开证据全部指向 Minecraft 恐怖模组 Dreamshift，介绍 Dreamspaces 与探索规则，与候选摘要所称后台 AI 代理产品完全不符，无法还原任何用户任务、痛点或替代方式。
+    evidence_ids:
+    - ev-e277694ef82dfe0f
+    - ev-63764c38983f1a29
+    - ev-e038325e1a7a8a8f
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 检索 dreamshift 官方仓库或官网，确认是否存在与 Minecraft 模组不同的后台 AI 代理产品页面、部署文档或 issue 讨论。
+  market: ''
+  job: 候选摘要声称运营或行政人员处理跨系统重复任务时，让后台代理登录工具并执行多步操作，只交回待确认结果；但公开证据中没有任何材料支持这一任务存在。
+  job_en: The candidate summary claims operations or admin staff let a background agent log into tools
+    and run multi-step actions on repetitive cross-system tasks, returning only items needing confirmation;
+    however, no public evidence supports this job.
+  pain: 公开材料未提供任何用户痛点证据；候选摘要提到的跨系统重复操作耗时、盯守代理占用注意力、凭据交给云端有顾虑，均无公开来源支撑。
+  pain_en: No public evidence of user pain is provided; the candidate summary's claims about time-consuming
+    cross-system work, attention spent supervising agents, and credential concerns with cloud agents have
+    no public source support.
+  current_alternative: 公开材料未描述任何现有替代方式；候选摘要所称人工复制粘贴或监督云端代理，均无公开来源支撑。
+  current_alternative_en: No current alternative is described in public materials; the candidate summary's
+    claims of manual copy-paste or supervised cloud agents have no public source support.
+  usage_reason: 无法从公开证据说明用户为何会选择它；现有证据全部指向一个 Minecraft 恐怖模组，与候选摘要描述的后台 AI 代理产品无关。
+  usage_reason_en: No usage reason can be derived from public evidence; all available evidence points
+    to a Minecraft horror mod, unrelated to the background AI agent product described in the candidate
+    summary.

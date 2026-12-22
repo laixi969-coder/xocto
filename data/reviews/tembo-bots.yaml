@@ -41,3 +41,45 @@
   usage_reason_en: 'Inference: if the AI teammate can directly take over alert triage or regression testing
     and produce verifiable outcomes, teams reduce on-call burden and night response delays, so small teams
     lacking dedicated QA or on-call staff would choose it.'
+- id: req-full-tembo-bots-2026-12-22
+  project_slug: tembo-bots
+  level: full
+  reviewed_at: '2026-12-22T03:51:31Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决 QA 回归与 on-call 值班占用工程师时间的问题，但公开材料只有一句“雇佣 AI 队友”的定位，未说明接入哪些代码库、如何执行测试与告警处理、交付什么结果，痛点与交付均无法从公开事实还原。
+    evidence_ids:
+    - ev-8a26e0f97f102b9c
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Tembo Bots 官方产品页或文档，核验其接入方式、QA 与 on-call 的具体执行流程、权限边界与定价。
+  market: ''
+  job: 工程团队在发布前或值班期间，希望由 AI 队友接手 QA 回归测试或 on-call 告警排查，处理测试用例、日志与告警信息，完成问题定位与修复建议。
+  job_en: Engineering teams before release or during on-call want an AI teammate to take over QA regression
+    testing or on-call alert triage, processing test cases, logs, and alerts to locate issues and suggest
+    fixes.
+  pain: 公开材料未提供任何用户痛点证据；QA 回归与 on-call 占用工程师时间、夜间响应慢只是从岗位任务推断的常见痛点，并非 Tembo Bots 公开材料所证实。
+  pain_en: No public evidence of user pain is provided; QA regression and on-call consuming engineer time
+    and slow night response are only inferred from the job description, not confirmed by Tembo Bots materials.
+  current_alternative: 公开材料未说明用户当前如何完成 QA 回归或 on-call 排查；轮值、手工测试或脚本筛选只是通用行业做法，未与 Tembo Bots 的用户行为建立关联。
+  current_alternative_en: Public materials do not describe how users currently handle QA regression or
+    on-call triage; rotation, manual testing, or script-based filtering are generic industry practices
+    not tied to Tembo Bots users.
+  usage_reason: 推断：若 AI 队友能直接接手告警分诊或回归测试并给出可核对结果，团队可减少轮值负担与夜间响应延迟；但材料未说明产品如何接入代码库、告警系统或交付结果，选择理由缺少产品侧依据。
+  usage_reason_en: 'Inference: if the AI teammate could directly take over alert triage or regression
+    testing with verifiable outcomes, teams would reduce on-call burden and night response delays; however,
+    materials do not explain how the product connects to codebases or alerting systems or what it delivers,
+    so the choice rationale lacks product-side support.'

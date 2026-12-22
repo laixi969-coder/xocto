@@ -82,59 +82,59 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-21</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-22</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>研究人员手工组合脚本、扫描器与笔记工具，自行串联步骤并整理报告；仓库本身未说明其与这些旧做法的差异。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未记录安全研究人员当前的替代做法；只能从行业常识推测为手工组合脚本、扫描器与笔记工具，但无本项目证据支持。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
-      <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
+      <div><dt>xOcto 的判断</dt><dd><strong>解决问题，但需求刚性不足</strong>
         <p>趋势是安全研究开始把 AI 编排进漏洞发现与验证流程；切入可从安全服务商或企业红队的重复性侦察与报告整理环节进入，按研究项目或报告交付收费，但需先确认 harness 的实际交付物。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：若 devox 能把研究步骤交给 AI 编排并沉淀为记录，可省去人工串联脚本与整理证据的环节，安全服务商与红队会在重复性研究任务中选择它；仓库未披露输入、动作与交付物，此因果尚未核验。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集 devox 仓库 README、issue 与 discussion，确认其具体输入、执行动作、交付物及人工复核边界。</dd></div>
+      <div><dt>使用理由</dt><dd>无法说明用户为何选择它：现有证据中没有 devox 的产品说明、输入、动作或交付物，无法与旧做法形成可核对的动作差异。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集 devox 项目自身的仓库 README、官网或发布页，确认其具体输入、执行动作与交付物，并核对与 Devoxx、Devox Software 是否同名混淆。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>安全研究人员在漏洞挖掘或渗透测试项目中，把侦察、验证、复现等步骤交给 AI 编排执行，并将过程与发现整理成可复核的研究记录。</p>
-      <p>公开材料只给出“AI security-research harness”这一句定位，未描述具体痛点；按工作流结构推断，安全研究步骤分散、需手工串联脚本与扫描器，发现与证据的对应关系靠人工整理，复核成本高且易遗漏。</p>
-      <strong>值得试用</strong>
+      <p>安全研究人员在漏洞或渗透测试项目中，需要把侦察、验证与发现整理成可复核的研究记录。</p>
+      <p>公开材料未提供任何安全研究人员关于步骤分散、证据整理或复核困难的痛点证据；现有证据全部指向 Devoxx 开发者大会与 Devox Software 咨询公司，与 AI 安全研究 harness 无关。</p>
+      <strong>值得拆解</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决安全研究中步骤分散、证据整理依赖人工的问题，旧做法是手工串联脚本与笔记，痛点具体；但仓库仅有一句定位，输入、动作与交付物未披露，此判断为工作流结构推理。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：若 devox 能把研究步骤交给 AI 编排并沉淀为记录，可省去人工串联脚本与整理证据的环节，安全服务商与红队会在重复性研究任务中选择它；仓库未披露输入、动作与交付物，此因果尚未核验。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集 devox 仓库 README、issue 与 discussion，确认其具体输入、执行动作、交付物及人工复核边界。</p></div>
+        <div><span class="field-k">公开事实</span><p>安全研究人员在开展漏洞或渗透测试研究时打开 devox，把研究任务交给 AI 编排执行，并整理成可复核的研究记录；具体输入、动作与交付物仍待核验。</p></div>
+        <div><span class="field-k">工作流推理</span><p>无法说明用户为何选择它：现有证据中没有 devox 的产品说明、输入、动作或交付物，无法与旧做法形成可核对的动作差异。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集 devox 项目自身的仓库 README、官网或发布页，确认其具体输入、执行动作与交付物，并核对与 Devoxx、Devox Software 是否同名混淆。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">价值</span>
-            <strong>已有支持</strong>
+            <strong>存在反证</strong>
           </div>
-          <p>它解决安全研究中步骤分散、证据整理依赖人工的问题，旧做法是手工串联脚本与笔记，痛点具体；但仓库仅有一句定位，输入、动作与交付物未披露，此判断为工作流结构推理。</p>
+          <p>产品主张帮助用户完成：“安全研究人员在开展漏洞或渗透测试研究时打开 devox，把研究任务交给 AI 编排执行，并整理成可复核的研究记录；具体输入、动作与交付物仍待核验”。具体痛点强度与不采用代价尚未由用户证据核验。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仅有仓库星标从44增至69，属关注度而非采用证据；缺少 issue、讨论或客户案例，无法判断安全团队是否已形成使用共识。</p>
+          <p>价值闸门未通过，共识闸门未进入。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>未披露定价、买方或收费方式；开源项目可能由安全服务商或企业红队内部采用，属推断而非已验证事实。</p>
+          <p>价值闸门未通过，模式闸门未进入。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库未说明 harness 的具体输入、执行动作与交付物，无法核对承诺能否确定性交付，也未见人工复核与安全边界说明。</p>
+          <p>价值闸门未通过，求真闸门未进入。</p>
         </article>
       </div>
     </details>
@@ -157,7 +157,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-21。未发现仅限该覆盖范围。 · 2026-12-21</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-22。未发现仅限该覆盖范围。 · 2026-12-22</p>
       </div>
     </div>
   </section>
@@ -183,6 +183,21 @@
       </div>
     </div>
     <ul class="rows desk-list">
+      <li><a href="https://devoxsoftware.com/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">devoxsoftware.com</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://devoxx.com/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">devoxx.com</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://devoxsoftware.com/about-us/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">devoxsoftware.com</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
       <li><a href="https://github.com/fatkz/devox" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">devox</span>
         <span class="row-desc">开源信息 · 安全研究人员在开展漏洞或渗透测试研究时打开 devox，把研究任务交给 AI 编排执行，并整理成可复核的研究记录；具体输入、动作与交付物仍待核验。</span>
@@ -226,7 +241,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1246 个 →
+        AI + 开发 共 1262 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +333,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4220 个案例 · 178 份生意判断</span>
+    <span>4297 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-22</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

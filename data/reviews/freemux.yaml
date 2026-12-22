@@ -379,3 +379,56 @@
     offloading simple and medium tasks to free or low-cost CLIs while keeping complex work on the paid
     tier, removing manual switching and credit budgeting; developers juggling multiple AI coding tools
     under credit pressure would choose it during daily coding.'
+- id: req-full-freemux-2026-12-22
+  project_slug: freemux
+  level: full
+  reviewed_at: '2026-12-22T03:49:07Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决付费 AI 编程额度被简单任务消耗、手动切换多个 CLI 的负担；仓库说明明确以节省高级额度为交付目标，任务与旧替代可还原。痛点是额度中断或升级成本，属结构推理，尚无用户抱怨或案例直接佐证。
+    evidence_ids:
+    - ev-968361466cfe757b
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 181 增至 194，说明社区关注度上升，但星标只反映关注，不能证明目标开发者持续使用或形成工作流共识；缺少 issue、讨论或用户反馈说明谁在何种场景采用。
+    evidence_ids:
+    - ev-968361466cfe757b
+    - ev-394589222116a057
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或收入路径；开源项目可能靠捐赠、赞助或增值服务变现，但均未证实。这是商业证据缺口，不反推需求不存在。
+    evidence_ids:
+    - ev-968361466cfe757b
+  - gate: truth
+    status: insufficient
+    reason: 仓库说明承诺自动路由简单与中等任务，但公开材料未提供可复现的部署文档、路由准确率或额度节省实测；任务分类错误时是否回退付费端、人工确认边界如何设定均未说明。
+    evidence_ids:
+    - ev-968361466cfe757b
+  next_validation: 追踪 freemux 仓库的 issue、discussion 与 README 部署文档，确认是否有开发者报告实际额度节省、路由误判处理或持续使用场景。
+  market: ''
+  job: 使用 Claude Desktop、Codex 或 Antigravity 等付费 AI 编程工具的开发者，在额度有限或按量计费的日常编码中，处理简单补全、样板代码和中等规模重构等任务，需要把低难度请求交给免费或低成本
+    CLI 工具，同时保留付费模型处理复杂任务。
+  job_en: Developers using paid AI coding tools such as Claude Desktop, Codex, or Antigravity, working
+    under limited or metered credits on routine coding tasks like simple completions, boilerplate, and
+    medium refactors, need to route low-difficulty requests to free or low-cost CLI tools while keeping
+    paid models for complex work.
+  pain: 公开仓库说明指出，简单和中等任务仍会消耗高级 IDE 额度；对重度用户而言，额度耗尽会中断编码流程或迫使其升级套餐，而手动在多个 CLI 之间切换、复制上下文和重新提示会带来额外操作负担。这是基于产品说明与工作流结构作出的推断，尚无用户抱怨或案例直接佐证。
+  pain_en: The public repository states that simple and medium tasks still consume premium IDE credits;
+    for heavy users, exhausted credits interrupt coding or force a plan upgrade, while manually switching
+    between CLIs, copying context, and re-prompting adds operational burden. This is inferred from the
+    product description and workflow structure, not yet from user complaints or cases.
+  current_alternative: 开发者目前通常手动在 Claude Desktop、Codex、Gemini CLI、OpenCode 等工具之间切换，自行判断任务难度并复制粘贴上下文；或者直接全部使用付费模型，承担更高额度消耗。公开材料未提供这些替代做法的使用频率数据。
+  current_alternative_en: Developers currently switch manually among Claude Desktop, Codex, Gemini CLI,
+    OpenCode, and similar tools, judging task difficulty themselves and copying context; or they use paid
+    models for everything and absorb higher credit consumption. Public materials provide no frequency
+    data on these alternatives.
+  usage_reason: 推断：相较手动切换，freemux 通过一个 Rust MCP 服务器把付费 IDE 变成路由器，自动将简单和中等任务分发给 OpenCode、Kilo、Gemini CLI
+    等工具，减少开发者判断任务难度、切换终端和复制上下文的步骤，从而降低高级额度消耗。额度紧张或按量计费的开发者更可能因此选择它；尚无用户反馈证实实际节省效果。
+  usage_reason_en: 'Inference: compared with manual switching, freemux uses a Rust MCP server to turn
+    the paid IDE into a router that automatically dispatches simple and medium tasks to OpenCode, Kilo,
+    Gemini CLI, and similar tools, reducing the steps of judging task difficulty, switching terminals,
+    and copying context, thereby lowering premium credit consumption. Developers with tight or metered
+    credits are more likely to choose it; no user feedback yet confirms actual savings.'

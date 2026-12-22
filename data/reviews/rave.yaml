@@ -180,3 +180,48 @@
     server and exposes an MCP interface, removing cross-service switching and letting agents read local
     data directly, so privacy-minded individuals or small teams needing agent access might choose it;
     but no public user feedback or case supports this motive.'
+- id: req-full-rave-2026-12-22
+  project_slug: rave
+  level: full
+  reviewed_at: '2026-12-22T03:50:52Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决邮件、聊天、文件分散且 AI 代理难以统一访问的问题，但公开证据全部指向同名无关产品（Rave Financial、Rave 应急通知、Rave 观影派对），没有任何 rave
+      自托管聚合产品的官方说明、用户抱怨或采用行为，痛点与刚性无法从公开事实确认。
+    evidence_ids:
+    - ev-dea7e644eedd4b9d
+    - ev-740cc21bbba40c78
+    - ev-23735d6287bf7c34
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 rave 自托管聚合产品的官方仓库 README 与部署文档，确认其真实存在、各服务接入配置、MCP 权限控制及公开 issue/discussion 中的用户反馈。
+  market: ''
+  job: 个人或小团队在自建服务器上把邮件、WhatsApp/Signal/Slack 聊天、日历、联系人、任务板、文件与笔记集中到一个可搜索收件箱，并让 AI 代理通过 MCP 读取这些数据以完成查询与整理。
+  job_en: Individuals or small teams self-hosting a server to consolidate email, WhatsApp/Signal/Slack
+    chats, calendar, contacts, task boards, files, and notes into one searchable inbox, and letting AI
+    agents read that data via MCP for queries and organization.
+  pain: 公开材料只有产品功能描述，没有任何用户抱怨、评价或案例说明邮件与聊天分散、数据不在自己手里、AI 代理难以统一访问这些痛点确实存在且足够强烈；痛点目前只能从功能反推，缺少用户侧证据。
+  pain_en: Public material contains only product feature descriptions; no user complaints, reviews, or
+    cases show that scattered email and chat, lack of data control, or AI agents' inability to access
+    data uniformly is a real and strong pain. The pain is inferred from features, not evidenced by users.
+  current_alternative: 分别使用 Gmail、Slack、WhatsApp 等云服务，或自行搭建多个自托管工具（如 Mailcow、Nextcloud、Matrix 客户端）并手动切换。
+  current_alternative_en: Using separate cloud services such as Gmail, Slack, and WhatsApp, or self-hosting
+    multiple tools (e.g., Mailcow, Nextcloud, Matrix clients) and switching between them manually.
+  usage_reason: 推断：相比在多个云服务间切换，它把邮件、聊天、文件与笔记聚合到自建服务器并暴露 MCP 接口，减少跨服务查找与数据外泄顾虑，因此重视隐私且需要代理访问数据的个人或小团队可能选择它；但公开材料未提供任何用户采用或反馈来支持这一动机。
+  usage_reason_en: 'Inference: compared with switching among multiple cloud services, it aggregates email,
+    chats, files, and notes on a self-hosted server and exposes an MCP interface, reducing cross-service
+    searching and data-leak concerns, so privacy-conscious individuals or small teams needing agent access
+    might choose it; however, public material provides no user adoption or feedback supporting this motive.'

@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-21</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-22</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未描述旧流程；按任务结构推断，学生通常查答案 App、拍照搜题或问同学老师，这些做法多给整题解答或需要等待。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未描述用户现有做法；结构推理下，学生通常查整题答案、搜索题目或等老师讲解，这些方式会离开纸面或给出整题答案。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>纸质学习场景未被屏幕端 AI 覆盖，是模型能力溢出到实体工作流的早期窗口。切入教育硬件（学习平板、电子纸）厂商，把看纸加语音提示做成 SDK 或预装应用，按学期订阅收费。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：产品通过摄像头读取纸面并接收语音，只返回该步骤的提示，省去拍照搜整题和切换设备的步骤，适合想保留思考过程的学生。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪仓库 issue 与 discussion，确认学生实际使用场景、识别准确率反馈与替代的旧流程。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：产品通过摄像头读取纸面并接收语音，只返回该步骤的提示而非整题答案，减少离开纸面查整题答案这一步；识别准确率与多步推理能力尚缺公开证据。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪仓库 README、issue 与 discussion 是否披露纸面识别准确率、多步推理表现及学生实际使用反馈。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>中学生或大学生做纸质作业、刷题卡在某一步时，用手机对准该步骤并口头提问，获得只针对这一步的提示而非整题答案。</p>
-      <p>公开材料未给出用户抱怨；从任务结构推断，卡在某一步时查答案会跳过思考、问人需等待，且离开纸面切换设备会打断解题节奏。</p>
+      <p>中学生或大学生做纸质作业、刷题卡住时，把手机对准纸面上卡住的那一步并口头提问，获得仅针对该步骤的提示，继续在纸上完成解题。</p>
+      <p>公开材料只说明产品定位为看纸面的多模态学习伙伴；痛点强度属结构推理：卡在某一步时，查整题答案或搜索会打断纸面解题节奏，且整题答案不利于自己完成下一步。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决学生卡在某一步时既要提示又不被整题答案替代的需求；公开说明可还原输入与交付，痛点强度与不采用后果属工作流结构推理，尚无用户反馈佐证。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：产品通过摄像头读取纸面并接收语音，只返回该步骤的提示，省去拍照搜整题和切换设备的步骤，适合想保留思考过程的学生。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪仓库 issue 与 discussion，确认学生实际使用场景、识别准确率反馈与替代的旧流程。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决学生做纸质作业卡在某一步时需离开纸面查整题答案的问题；输入为纸面步骤与语音，交付为该步骤提示，属工作流结构推理，痛点强度尚无用户反馈佐证。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：产品通过摄像头读取纸面并接收语音，只返回该步骤的提示而非整题答案，减少离开纸面查整题答案这一步；识别准确率与多步推理能力尚缺公开证据。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪仓库 README、issue 与 discussion 是否披露纸面识别准确率、多步推理表现及学生实际使用反馈。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,31 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决学生卡在某一步时既要提示又不被整题答案替代的需求；公开说明可还原输入与交付，痛点强度与不采用后果属工作流结构推理，尚无用户反馈佐证。</p>
+          <p>它解决学生做纸质作业卡在某一步时需离开纸面查整题答案的问题；输入为纸面步骤与语音，交付为该步骤提示，属工作流结构推理，痛点强度尚无用户反馈佐证。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库星数从 61 增至 100 只反映开发者关注度上升，未提供学生使用评价、案例或持续使用证据，不能证明目标用户已采用。</p>
+          <p>仓库星数从73升至128只说明开发者关注度上升，未提供学生评价、使用案例或持续使用证据，无法判断目标用户是否形成共识。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/zjmdong/studypal" target="_blank" rel="noopener">Studypal · 2026-12-04 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>未披露定价或付费路径；买方可能是学生、家长或学校，这是判断而非已验证事实。</p>
+          <p>开源项目未披露定价或付费路径，买方可能是学生、家长或学校，属于判断而非已验证事实；中文生态检索也未发现相关供给。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>未说明纸面识别准确率、多步推理能力与提示是否真的只给该步，交付能否稳定发生尚缺可复现公开证据。</p>
+          <p>公开材料未说明纸面识别准确率、多步推理能力与提示是否真正引导学习，交付能否稳定发生尚缺可复现证据。</p>
         </article>
       </div>
     </details>
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-21。未发现仅限该覆盖范围。 · 2026-12-21</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-22。未发现仅限该覆盖范围。 · 2026-12-22</p>
       </div>
     </div>
   </section>
@@ -226,7 +229,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E7%94%9F%E6%B4%BB">
-        AI + 生活 共 382 个 →
+        AI + 生活 共 396 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +321,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4220 个案例 · 178 份生意判断</span>
+    <span>4297 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-22</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

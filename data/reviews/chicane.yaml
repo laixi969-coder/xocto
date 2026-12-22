@@ -129,3 +129,47 @@
   usage_reason_en: No public user feedback or customer case explains the choice; inferred from product
     capability, it may reduce exposure of real systems by diverting agent requests to fake credentials
     and simulated writes, but this causal link is not yet supported by public facts.
+- id: req-full-chicane-2026-12-22
+  project_slug: chicane
+  level: full
+  reviewed_at: '2026-12-22T03:47:59Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 所引证据全部指向同名道路术语与一家密歇根餐厅，无任何该产品的功能、用户或痛点材料，无法确认需求与交付是否成立。
+    evidence_ids:
+    - ev-8b9b80eb77c3d6e5
+    - ev-51117f3100d5a5c8
+    - ev-f483ed61eed6b7ba
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 chicane 仓库的 README、issue 与 discussion，确认其实际拦截范围、部署方式与是否有企业部署记录。
+  market: ''
+  job: 企业安全工程师在自主 AI 代理可能误触生产凭证或 API 时，处理代理发出的请求，将其引向假凭证与诱饵接口，产出可观察的代理行为记录并避免真实写入。
+  job_en: Enterprise security engineers, when autonomous AI agents may touch production credentials or
+    APIs, process agent requests by diverting them to fake credentials and decoy endpoints, producing
+    observable agent behavior records while avoiding real writes.
+  pain: 公开材料中没有任何关于该产品用户痛点的证据：所引证据全部指向同名道路术语与一家密歇根餐厅，无法确认代理误写生产系统或凭证泄露的痛点是否被真实用户表达过。
+  pain_en: 'No public evidence of user pain exists for this product: every cited source refers to the
+    road term ''chicane'' or a Plymouth, MI restaurant, so it cannot be confirmed that real users have
+    voiced pain about agents writing to production or leaking credentials.'
+  current_alternative: 公开材料未提供任何替代方式证据；仅能从任务描述推断旧做法可能是防火墙拦截、最小权限或人工审批，但这属于结构推理而非已记录事实。
+  current_alternative_en: No evidence of current alternatives is provided; only an inference from the
+    task description that firewalls, least privilege or manual approval might be used, which is structural
+    reasoning rather than recorded fact.
+  usage_reason: 推断：若产品真能把代理请求引向假凭证与模拟写入，安全团队可在不暴露真实系统的前提下观察代理行为；但该能力本身未获任何公开证据支持，因此无法说明哪类用户会因此选择它。
+  usage_reason_en: 'Inference: if the product truly diverts agent requests to fake credentials and simulated
+    writes, security teams could observe agent behavior without exposing real systems; but the capability
+    itself has no public evidence, so it cannot be said which users would choose it.'

@@ -83,21 +83,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-21</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-22</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>开发者通常直接使用官方 MCP 服务器、框架内置工具或自行编写少量工具函数，这些路径无需关闭杀毒或提权安装。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未说明现有替代方式；按常识推断，用户可直接使用各 agent 框架自带的技能/插件机制或手工配置提示词，无需关闭杀毒。</dd></div>
       <div><dt>商业模式</dt><dd>未披露。 MIT 协议，没有任何付费或商业线索。</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>这不是一个「有待观察」的仓库，这是一个「假设它有毒、直到证明无害」的仓库。 证据链：</strong>
         <p>趋势是「给 AI 装技能」成了最容易骗人的话术。切入不是做技能市场，而是帮企业审第三方安装包：要关杀毒、要管理员权限的，直接判不合格。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：只有在技能包覆盖官方工具未提供的特定能力且安装方式可信时，开发者才会选用；当前安装要求关闭杀毒并提权，反而增加风险，削弱了选择理由。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较框架自带技能机制，它没有展示减少哪一步负担或改善哪项可核对结果，反而增加关杀毒与提权步骤，因此难以说明哪类用户会在什么情况下选择它。</dd></div>
       <div><dt>证据与风险</dt><dd>① Releases 里的 .exe 是否被移除，或出现与之对应的公开源码; ② README 是否移除「关闭 Windows Defender」的指引，改为可审计的安装方式; ③ 三个月后 star 是否还在增长——刷量仓库通常在失去热度后停滞</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>开发者想给本地运行的 LLM 助手加装模块化技能（如文件操作、检索、工具调用），在已有 agent 上补齐能力，而不必自己从零写工具定义与提示词。</p>
-      <p>公开材料只给出产品自述，没有用户抱怨、issue 或案例说明缺技能时的具体代价；唯一可核对的公开事实是安装需关闭杀毒并以管理员权限运行安装包，这本身构成安全顾虑而非痛点证据。</p>
+      <p>用户想给本地 LLM 助手加装模块化技能包，但公开描述显示安装需要关闭杀毒软件并以管理员权限运行安装包，任务本身是装技能，代价却是牺牲本机安全。</p>
+      <p>公开材料未记录真实用户痛点；从描述看，安装流程要求关杀毒与管理员权限，这更像把安全负担转嫁给用户，而非解决一个刚性痛点，缺少不采用的具体后果。</p>
       <strong>值得拆解</strong>
     </details>
 
@@ -105,8 +105,8 @@
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">公开事实</span><p>自称给 AI 助手装技能，安装却要关杀毒、用管理员权限跑安装包</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：只有在技能包覆盖官方工具未提供的特定能力且安装方式可信时，开发者才会选用；当前安装要求关闭杀毒并提权，反而增加风险，削弱了选择理由。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪该仓库的 README、issue 与 release 说明，确认安装是否仍要求关闭杀毒与管理员权限，以及是否有用户反馈技能实际被使用。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较框架自带技能机制，它没有展示减少哪一步负担或改善哪项可核对结果，反而增加关杀毒与提权步骤，因此难以说明哪类用户会在什么情况下选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪该项目的仓库 README、issue 与发布说明，确认安装流程是否仍要求关闭杀毒与管理员权限，以及是否有用户反馈或安全审计材料。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -264,7 +264,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1246 个 →
+        AI + 开发 共 1262 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -356,7 +356,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4220 个案例 · 178 份生意判断</span>
+    <span>4297 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-22</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

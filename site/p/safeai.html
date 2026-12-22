@@ -82,7 +82,7 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-16</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-22</p>
       </div>
     </div>
     <dl class="decision-list">
@@ -90,21 +90,21 @@
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是安全审计从按次外包的渗透测试，转向开发团队可自助触发的持续检查。切入可从中小开发团队的上线前检查或 API 变更后的回归审计进入，按次报告或按项目订阅收费；但漏洞误报和授权边界是交付能否成立的关键。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较等待外包排期或手工逐项检查，SAFEAI 把侦察、漏洞发现和修复优先级整理成一次可自助触发的流程，减少开发团队在版本更新后自行组织检查的步骤，因此缺少安全专职人员的中小团队会在上线前选择它。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较等待外包排期或手工逐项检查，SAFEAI 把侦察、漏洞发现和修复优先级整理成一次可自助触发的流程，减少开发团队在版本更新后自行组织检查与排序的步骤，因此缺少安全专职人员的中小开发团队会在上线前选择它。</dd></div>
       <div><dt>风险与下一步核验</dt><dd>收集该仓库的 issue、讨论或示例报告，核验其扫描范围、误报控制与修复报告的可复现性。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>开发团队在上线前或版本更新后，把自有 Web 应用和 API 交给外部视角的 AI 代理做侦察与漏洞发现，并拿到按优先级排序的修复清单，再由人工确认后修复。</p>
-      <p>专职渗透测试排期慢、按次收费高，开发团队自身又缺少系统化的外部攻击者视角检查，版本更新后容易漏掉明显漏洞；公开材料只给出产品定位，痛点强度属于工作流结构推理。</p>
+      <p>开发团队在上线前或版本更新后，把自有 Web 应用和 API 交给外部视角的 AI 代理做侦察与漏洞发现，并拿到按优先级排序的修复清单，供人工确认后修复。</p>
+      <p>专职渗透测试排期慢、按次收费高，开发团队自身缺少系统化的外部攻击者视角检查，版本更新后容易漏掉明显漏洞；公开材料只给出产品定位，痛点强度属工作流结构推理。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决开发团队在上线前从外部攻击者视角检查自有应用和 API、并排出修复优先级的需求；旧做法是外包渗透测试或手工扫描，痛点和交付目标清楚，但痛点强度属工作流结构推理。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较等待外包排期或手工逐项检查，SAFEAI 把侦察、漏洞发现和修复优先级整理成一次可自助触发的流程，减少开发团队在版本更新后自行组织检查的步骤，因此缺少安全专职人员的中小团队会在上线前选择它。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决开发团队在上线前从外部攻击者视角检查自有应用和 API、并排出修复优先级的需求；旧做法是外包渗透测试或手工扫描，不检查的后果是漏洞带病上线。此为工作流结构推理，公开材料仅有产品定位。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较等待外包排期或手工逐项检查，SAFEAI 把侦察、漏洞发现和修复优先级整理成一次可自助触发的流程，减少开发团队在版本更新后自行组织检查与排序的步骤，因此缺少安全专职人员的中小开发团队会在上线前选择它。</p></div>
         <div><span class="field-k">会改变判断的未知</span><p>收集该仓库的 issue、讨论或示例报告，核验其扫描范围、误报控制与修复报告的可复现性。</p></div>
       </div>
       <div class="gate-audit">
@@ -113,21 +113,21 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决开发团队在上线前从外部攻击者视角检查自有应用和 API、并排出修复优先级的需求；旧做法是外包渗透测试或手工扫描，痛点和交付目标清楚，但痛点强度属工作流结构推理。</p>
+          <p>它解决开发团队在上线前从外部攻击者视角检查自有应用和 API、并排出修复优先级的需求；旧做法是外包渗透测试或手工扫描，不检查的后果是漏洞带病上线。此为工作流结构推理，公开材料仅有产品定位。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开仓库约 122 星，只能说明有关注度，缺少用户反馈、issue 讨论或客户案例证明团队已把它用于实际审计。</p>
+          <p>公开仓库约 122–123 星，只能说明有关注度，缺少用户反馈、issue 讨论或客户案例证明团队已把它用于实际审计。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源项目未披露定价或付费路径；可能由开发团队自用或企业采购支持，但这是判断，不是已验证事实。</p>
+          <p>开源仓库未披露定价或付费路径；可能由开发团队自用或企业采购支持，这是判断，不是已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -157,7 +157,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-16。未发现仅限该覆盖范围。 · 2026-12-16</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-22。未发现仅限该覆盖范围。 · 2026-12-22</p>
       </div>
     </div>
   </section>
@@ -183,6 +183,11 @@
       </div>
     </div>
     <ul class="rows desk-list">
+      <li><a href="https://openai.com/news/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">openai.com</span>
+        <span class="row-desc">市场对照</span>
+        <span class="row-tail"></span>
+      </div></a></li>
       <li><a href="https://github.com/DanielSYN/SAFEAI" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">SAFEAI</span>
         <span class="row-desc">开源信息 · 开发团队在上线前或版本更新后，把自有 Web 应用和 API 交给 SAFEAI，由 AI 代理从外部攻击者视角执行侦察、漏洞发现，并输出按优先级排序的修复报告；报告仍需人工确认后再修复。具体扫描范围、误报控制和交付格式仍待核验。</span>
@@ -226,7 +231,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1246 个 →
+        AI + 开发 共 1262 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +323,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4220 个案例 · 178 份生意判断</span>
+    <span>4297 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-22</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

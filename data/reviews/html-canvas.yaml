@@ -86,3 +86,51 @@
     and pins feedback to specific locations for return, reducing tab switching and text-based location
     descriptions, so front-end developers who frequently review agent output would choose it when comparing
     options.'
+- id: req-full-html-canvas-2026-12-22
+  project_slug: html-canvas
+  level: full
+  reviewed_at: '2026-12-22T03:49:28Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决编码代理批量产出 HTML 原型后难以并排比较、修改位置说不清的需求；旧做法是切换标签页并手写文字反馈，指代不清会导致代理改错位置。此为基于产品定位与工作流的结构推理，尚无用户抱怨原文。
+    evidence_ids:
+    - ev-cf3d7cdf87986c86
+  - gate: consensus
+    status: insufficient
+    reason: 仓库仅有星标数（196→241）这一关注度信号，缺少 issue、讨论或用户评价说明开发者是否真的在原型评审环节采用，星标不能证明持续使用。
+    evidence_ids:
+    - ev-cf3d7cdf87986c86
+    - ev-1ef016ab7d473c55
+  - gate: model
+    status: insufficient
+    reason: 开源仓库，公开材料未说明付费路径或商业交付方式；判断上可能的付费方是使用编码代理的前端团队或工具厂商，但这是推断而非已验证事实。
+    evidence_ids:
+    - ev-cf3d7cdf87986c86
+  - gate: truth
+    status: insufficient
+    reason: 产品承诺把带位置反馈回传给编码代理，但公开材料没有可复现实测或 issue 记录证明代理能稳定接收并正确修改对应位置，交付确定性尚未核验。
+    evidence_ids:
+    - ev-cf3d7cdf87986c86
+  next_validation: 追踪 html-canvas 仓库 issue/discussion 中关于带位置反馈被编码代理接收并正确修改的实测记录，以及 README 中的安装与回传流程文档。
+  market: ''
+  job: 前端开发者在编码代理一次生成多个交互式 HTML 原型后，需要在本地并排打开这些原型、逐个点击比较交互效果，并把针对具体元素的修改意见回传给编码代理继续迭代。
+  job_en: After a coding agent produces several interactive HTML prototypes at once, a front-end developer
+    needs to open them side by side locally, click through and compare interactions, and send element-specific
+    revision notes back to the agent for another iteration.
+  pain: 公开材料只给出产品定位（本地画布并排比较、带位置钉住的反馈回传），未提供用户抱怨原文；从工作流结构推断，多个原型分散在文件或标签页中，逐一切换比较成本高，且用纯文字向代理描述“哪个位置要改”容易指代不清、导致代理改错地方。
+  pain_en: Public material only states the product positioning (side-by-side comparison on a local canvas,
+    pinned location feedback returned to the agent) with no user complaint text; inferred from workflow
+    structure, prototypes scattered across files or tabs make switching-and-comparing costly, and describing
+    'which spot to change' to an agent in plain text is ambiguous and easily leads to wrong edits.
+  current_alternative: 开发者通常在浏览器标签页间来回切换查看各原型，或截图后在聊天里手写文字描述修改位置，再让编码代理重新生成。
+  current_alternative_en: Developers typically switch back and forth between browser tabs to view each
+    prototype, or take screenshots and hand-write text descriptions of where to change things in chat
+    before asking the coding agent to regenerate.
+  usage_reason: 推断：相较切换标签页加文字描述，html-canvas 把多个原型放进同一本地画布并排呈现，并把反馈钉在具体位置回传，省去反复切换和用文字指代位置的步骤，因此一次收到多个代理产出的前端开发者在做方案比较与迭代时会选择它。
+  usage_reason_en: 'Inference: compared with tab switching plus text descriptions, html-canvas places
+    multiple prototypes on one local canvas side by side and pins feedback to specific locations for return,
+    removing repeated switching and text-based location description, so front-end developers receiving
+    several agent-generated prototypes at once would choose it when comparing options and iterating.'

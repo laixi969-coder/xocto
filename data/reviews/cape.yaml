@@ -40,3 +40,45 @@
   usage_reason_en: 'Inference: Cape lets the agent receive design objects and act on the same canvas,
     cutting the copying of descriptions and manual rework between chat and design files, so teams iterating
     frequently may choose it during review and revision; the actual editable scope is not public.'
+- id: req-full-cape-2026-12-22
+  project_slug: cape
+  level: full
+  reviewed_at: '2026-12-22T03:47:56Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开材料只有产品能力描述，未提供用户痛点、旧替代行为或不采用后果的证据，无法还原具体任务情境与刚性，价值结构尚不能成立。
+    evidence_ids:
+    - ev-06a7a58db4e2a5b3
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Cape 官方产品页或演示文档中关于代理可编辑对象范围、版本回退与人工确认流程的公开说明，并查找独立用户评价或案例以确认旧流程痛点。
+  market: ''
+  job: 设计师在修改或评审设计稿时，打开 Cape 的可视化画布，与 AI 代理在同一画布上协作，让代理接收画布中的设计对象并执行修改，最终得到可继续编辑的设计稿。
+  job_en: When revising or reviewing a design, designers open Cape's visual canvas and collaborate with
+    an AI agent on the same canvas, letting the agent receive design objects and apply changes, ending
+    with an editable design file.
+  pain: 公开材料没有提供任何用户痛点证据。候选摘要只描述了产品能力，未说明设计师在旧流程中具体卡在哪一步、不采用会失去什么，也没有用户抱怨或工作流记录。
+  pain_en: The public materials provide no user pain evidence. The candidate summary only describes product
+    capability, without stating where designers get stuck in the old workflow, what is lost by not adopting
+    it, or any user complaints or workflow records.
+  current_alternative: 公开材料未记录设计师当前如何让 AI 改稿。候选摘要提到在对话与设计文件间复制描述，但这是对产品能力的反向描述，不是可引用的旧替代行为证据。
+  current_alternative_en: The public materials do not record how designers currently get AI to revise
+    work. The candidate summary mentions copying descriptions between chat and design files, but that
+    is a reverse description of the product capability, not citable evidence of existing alternative behavior.
+  usage_reason: 无法从公开证据说明用户为什么会选择它。Cape 让代理直接操作画布对象这一动作本身是产品功能说明，缺少用户反馈、案例或可观察的旧流程来支撑选择动机。
+  usage_reason_en: Public evidence cannot explain why users would choose it. The action of letting the
+    agent operate on canvas objects is a product feature description; there is no user feedback, case,
+    or observable old workflow to support the choice motive.

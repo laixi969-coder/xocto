@@ -417,3 +417,51 @@
     takes one candidate model through a unified entry point, runs standard test sets across four dimensions,
     and outputs a unified scorecard, reducing per-dimension stitching and protocol alignment; teams that
     need to compare multiple world models under one protocol would choose it during selection or iteration.'
+- id: req-full-worldaakit-2026-12-22
+  project_slug: worldaakit
+  level: full
+  reviewed_at: '2026-12-22T03:51:58Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决世界模型选型与迭代时四维能力（视觉理解、视频生成、交互响应、机器人控制）需分别评测、结果难以横向对比的需求；痛点是重复搭建脚本与口径不一，不采用则对比成本高且易误判。此为基于产品说明的工作流结构推理，尚无用户抱怨或采用数据。
+    evidence_ids:
+    - ev-8e4cfb8a45163ce8
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库收藏数从 302 升至 494，说明社区持续关注；但收藏与关注属规模信号，不能证明目标研究员已将其纳入评测工作流或持续使用，缺少 issue、讨论或客户案例佐证。
+    evidence_ids:
+    - ev-8e4cfb8a45163ce8
+    - ev-8ce5a2f7124fcd46
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或采购路径；按开源评测工具定位推断，钱可能来自研究机构或模型厂商的赞助、托管服务或企业支持，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-8e4cfb8a45163ce8
+  - gate: truth
+    status: insufficient
+    reason: 产品说明称可自动运行四维标准测试集并输出统一评分卡，但公开材料缺少可复现的评测结果、基准版本说明与人工复核边界，交付确定性尚未被公开证据核验。
+    evidence_ids:
+    - ev-8e4cfb8a45163ce8
+  next_validation: 追踪 WorldAAKit 仓库的 issue、discussion 与发布说明，确认是否有研究团队公开报告用其完成模型对比评测及替代了哪些自建脚本。
+  market: ''
+  job: 世界模型研究员或多模态 AI 工程师在选型或迭代一个待测世界模型时，需要同时评估其视觉理解、视频生成、交互式世界响应与机器人控制四类能力，并据此横向对比多个候选模型。
+  job_en: A world-model researcher or multimodal AI engineer evaluating a candidate world model for selection
+    or iteration must assess visual understanding, video generation, interactive world response and robotic
+    control together, then compare candidates side by side.
+  pain: 公开材料显示该工具覆盖四个差异很大的评测维度，据此推断：旧做法需为每个维度分别搭建评测脚本与基准，跨维度结果口径不一，模型间横向对比成本高且易出错；公开材料未给出用户抱怨或频率数据。
+  pain_en: Public material shows the toolkit spans four very different evaluation dimensions; by inference,
+    the old approach requires separate scripts and benchmarks per dimension, producing inconsistent metrics
+    and costly, error-prone cross-model comparison. No public user complaints or frequency data are given.
+  current_alternative: 公开材料未直接描述旧流程；从产品定位推断，替代方式是团队自建或拼接多套独立评测脚本与基准（视觉理解、视频生成、交互响应、机器人控制各一套）。
+  current_alternative_en: Public material does not describe the prior workflow directly; inferred from
+    positioning, the alternative is teams building or stitching together separate evaluation scripts and
+    benchmarks for each of the four dimensions.
+  usage_reason: 推断：相较自建多套脚本，用户只需提交一个待测模型，工具自动跑完四维标准测试集并输出统一评分卡，省去逐维度搭建与对齐口径的步骤，使跨模型对比结果可直接核对；因此正在做模型选型或迭代对比的研究团队会在需要一次性横向比较时选择它。
+  usage_reason_en: 'Inference: instead of maintaining multiple self-built scripts, a user submits one
+    candidate model and the toolkit runs all four standard test suites and returns a unified scorecard,
+    removing per-dimension setup and metric alignment so cross-model comparisons are directly checkable;
+    research teams doing model selection or iteration comparisons would choose it when they need a one-shot
+    side-by-side comparison.'

@@ -82,21 +82,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-21</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-22</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Developers start local multiplayer tests manually in Roblox Studio or write their own scripts to simulate clients and DataStore faults; the public material provides no comparison data against these approaches.</dd></div>
+      <div><dt>What it replaces</dt><dd>Developers typically start tests manually in Roblox Studio or write their own scripts to simulate clients and failures; the repository provides no comparison data against these alternatives.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>The trend is game testing moving from manually opening an editor to headless, parallel automated validation. A possible entry is pre-release regression testing for Roblox studios, charged per project or test run; first confirm whether it truly covers multiplayer synchronization and DataStore failures rather than only running scripts.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: compared with manually opening Studio and running tests one by one, rbx-headless folds parallel workers, simulated clients, and DataStore fault injection into a single headless run, removing manual startup and hand-crafted fault steps and making failure scenarios repeatable; Roblox teams doing frequent multiplayer regression checks are more likely to choose it.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: compared with manually opening Studio and running tests one by one, rbx-headless folds parallel workers, simulated clients, and DataStore fault injection into a single headless test run, removing manual startup and failure-reproduction steps; Roblox teams doing frequent multiplayer regression checks are more likely to choose it.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>Before shipping a build, Roblox developers drive multiple simulated clients with Luau test scripts in a headless environment to validate multiplayer logic and DataStore failure handling and obtain reproducible test results.</p>
-      <p>The repository states it runs Luau tests without opening Studio and offers parallel workers, simulated clients, and DataStore fault injection; by inference, the old flow of manually launching Studio, spinning up clients one by one, and hand-crafting storage faults is tedious and hard to reproduce, so pre-release regression checks are prone to gaps.</p>
+      <p>Before shipping a release, Roblox developers need to run Luau test scripts and multiplayer logic code headlessly, launching multiple simulated clients in parallel and injecting DataStore faults to complete regression checks on multiplayer logic and data-store failure handling.</p>
+      <p>Public materials show tests depend on manually opening Roblox Studio, are hard to run in parallel across multiple simulated clients, and DataStore faults are not reliably reproducible; the consequence is slow, inconsistent pre-release regression checks and multiplayer or storage-failure bugs slipping into production.</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -104,7 +104,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>Before release, Roblox game developers can give rbx-headless Luau test scripts to run simulated clients in parallel without a GUI and inject DataStore faults, then receive test results; a local MCP server lets external agents call it. Test coverage and delivery details remain to be verified.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with manually opening Studio and running tests one by one, rbx-headless folds parallel workers, simulated clients, and DataStore fault injection into a single headless run, removing manual startup and hand-crafted fault steps and making failure scenarios repeatable; Roblox teams doing frequent multiplayer regression checks are more likely to choose it.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with manually opening Studio and running tests one by one, rbx-headless folds parallel workers, simulated clients, and DataStore fault injection into a single headless test run, removing manual startup and failure-reproduction steps; Roblox teams doing frequent multiplayer regression checks are more likely to choose it.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -121,6 +121,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://github.com/Intelfy-Co/rbx-headless" target="_blank" rel="noopener">rbx-headless · 2026-12-14 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-21</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-22</p>
       </div>
     </div>
   </section>
@@ -226,7 +229,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1246 in AI + Dev →
+        1262 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +321,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4220 cases · 178 business reads</span>
+    <span>4297 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-22</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

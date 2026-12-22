@@ -419,3 +419,54 @@
     the local MCP runtime, tunneling and cross-agent dispatch into one desktop client, removing the manual
     wiring and self-hosted server step, so developers using several engines who need local tools reachable
     remotely would pick it at setup time; no user feedback confirms this motive.'
+- id: req-full-local-mcp-2-2026-12-22
+  project_slug: local-mcp-2
+  level: full
+  reviewed_at: '2026-12-22T03:49:48Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多 AI 引擎各自配置 MCP、本地工具无法被远程 agent 调用、跨 agent 缺少统一调度的问题；公开定位给出本地运行时与隧道交付路径，属工作流结构推理，尚无用户抱怨或案例佐证痛点强度。
+    evidence_ids:
+    - ev-e85b466f7d80db81
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 338 增至 514 说明开发者社区持续关注，但星标只反映关注度，缺少 issue、讨论或部署记录证明目标用户已把它留在工作流中。
+    evidence_ids:
+    - ev-f189cba7f532b957
+    - ev-e85b466f7d80db81
+  - gate: model
+    status: insufficient
+    reason: 开源仓库无定价页与客户案例，付费方可能是企业开发者或开源赞助，这是判断而非已验证事实；缺少付费路径与单位经济证据。
+    evidence_ids:
+    - ev-e85b466f7d80db81
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未提供可复现的部署文档、隧道安全边界或人工介入说明，承诺的零服务器编排与智能隧道能否稳定交付尚缺证据。
+    evidence_ids:
+    - ev-e85b466f7d80db81
+  next_validation: 追踪 LocalMCP 仓库的 issue 与 discussion，确认是否有开发者在具体多 agent 场景中部署、替代了何种旧流程，以及隧道与本地运行时的安全边界说明。
+  market: ''
+  job: AI 应用开发者在本地同时接入多个 AI 引擎与本地系统工具时，需要把各引擎的 MCP 工具调用统一到一个本地运行时，并通过隧道把本地服务暴露给远程 agent，完成跨 agent 的编排任务。
+  job_en: AI application developers running several AI engines and local system tools need to unify MCP
+    tool calls into one local runtime and expose local services to remote agents via tunneling, so cross-agent
+    orchestration tasks can be completed.
+  pain: 公开材料只给出产品定位（零服务器多 agent 编排、67+ AI 引擎、本地系统 MCP 运行时、智能隧道），未提供用户抱怨或案例；从工作流结构推断，痛点是每个引擎各自配置 MCP 服务、本地工具无法被远程
+    agent 调用、多 agent 之间缺少统一调度，导致重复配置与手工拼接。
+  pain_en: Public materials only state the positioning (zero-server multi-agent orchestration, 67+ AI
+    engines, local system MCP runtime, smart tunneling) with no user complaints or cases; by workflow
+    inference, the pain is per-engine MCP configuration, local tools unreachable by remote agents, and
+    no unified dispatch across agents, forcing repeated setup and manual glue.
+  current_alternative: 公开材料未说明现有替代；按结构推断，开发者通常为每个 AI 客户端单独配置 MCP 服务、用 ngrok 等隧道工具手工暴露本地端口，并自行编写脚本串联多个
+    agent。
+  current_alternative_en: Public materials do not describe current alternatives; by structural inference,
+    developers typically configure MCP servers per AI client, manually expose local ports with tunneling
+    tools such as ngrok, and write scripts to chain multiple agents.
+  usage_reason: 推断：相较逐个客户端配置 MCP 与手工开隧道，LocalMCP 用一个本地运行时统一承载工具调用并内置隧道，减少重复配置和端口暴露的手工步骤，因此同时使用多个 AI 引擎、需要远程
+    agent 访问本地工具的开发者会在搭建编排环境时选择它。
+  usage_reason_en: 'Inference: compared with configuring MCP per client and manually opening tunnels,
+    LocalMCP carries tool calls in one local runtime with built-in tunneling, cutting repeated setup and
+    manual port exposure, so developers using several AI engines who need remote agents to reach local
+    tools would pick it when setting up an orchestration environment.'

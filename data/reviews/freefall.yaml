@@ -328,3 +328,50 @@
     screen and performs clicks, typing, and scrolling directly from voice commands, removing step-by-step
     flow configuration and manual navigation for macOS users who handle frequent interface operations
     without maintaining scripts.'
+- id: req-full-freefall-2026-12-22
+  project_slug: freefall
+  level: full
+  reviewed_at: '2026-12-22T03:49:06Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决跨应用重复点击和界面导航的负担，用户可用语音或文字让代理读屏并执行点击，替代手动逐步操作；具体支持范围与交付稳定性仍待核验。
+    evidence_ids:
+    - ev-c8ea83aca7330077
+    - ev-d94ebc658a29b1b9
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料仅说明产品能力与 MIT 开源许可，缺少用户反馈、采用案例或持续使用证据，无法判断是否形成稳定使用。
+    evidence_ids:
+    - ev-c8ea83aca7330077
+    - ev-9c6f07fa7952a332
+  - gate: model
+    status: insufficient
+    reason: 项目为免费 MIT 开源，未披露定价或付费路径，买方与收费方式尚不明确，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-03d3c45544796972
+    - ev-88eae54afe8e4dc0
+  - gate: truth
+    status: supported
+    reason: 公开材料称代理会先展示即将执行的点击与按键，并在发送、删除或付款前询问，提供了人工确认边界；但误点击频率与失败处理仍缺公开数据。
+    evidence_ids:
+    - ev-d94ebc658a29b1b9
+    - ev-b582260cb1251fb1
+  next_validation: 收集 freefall 仓库的 issue 与讨论，核验用户报告的实际操作场景、误点击频率及人工确认机制。
+  market: ''
+  job: macOS 用户在需要跨应用完成操作时，用语音或文字让代理读取屏幕并执行点击与按键，完成原本需手动逐步点击的任务。
+  job_en: macOS users issue voice or text commands so an agent reads the screen and performs clicks and
+    keystrokes, completing tasks that would otherwise require manual step-by-step clicking across apps.
+  pain: 跨应用重复点击和界面导航耗时且易错，用户需在多个窗口间切换并记住操作路径；公开材料未提供用户抱怨或误点击数据，痛点强度属结构推理。
+  pain_en: Repeated cross-app clicking and interface navigation are time-consuming and error-prone, forcing
+    users to switch windows and remember operation paths; public materials provide no user complaints
+    or misclick data, so pain intensity is a structural inference.
+  current_alternative: 手动操作界面，或使用脚本、快捷键和现有自动化工具逐条配置流程；公开材料未展示用户实际采用的替代方式。
+  current_alternative_en: Manual interface operation, or scripts, shortcuts, and existing automation tools
+    configured step by step; public materials do not show which alternatives users actually adopt.
+  usage_reason: 推断：相较手动点击或预先编写脚本，freefall 通过语音指令直接读取屏幕并执行点击，省去逐条配置流程和手动导航的步骤，适合需要频繁处理界面操作且不愿维护脚本的用户。
+  usage_reason_en: 'Inference: compared with manual clicking or pre-written scripts, freefall reads the
+    screen and clicks directly from voice commands, removing step-by-step flow configuration and manual
+    navigation for users who handle frequent interface operations without maintaining scripts.'

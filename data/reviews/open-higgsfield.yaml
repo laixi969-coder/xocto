@@ -420,3 +420,55 @@
   usage_reason_en: 'Inference: versus separate web subscriptions, it consolidates multi-model calls into
     one self-hosted workspace and lets scripts or AI agents trigger generation via CLI/MCP, removing site-switching
     and repeated uploads, so creators or small teams needing batch, programmable output would choose it.'
+- id: req-full-open-higgsfield-2026-12-22
+  project_slug: open-higgsfield
+  level: full
+  reviewed_at: '2026-12-22T03:50:23Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决创意工作者在多模型间切换、分别计费并手工搬运素材的痛点，通过统一工作区、CLI/MCP 与自托管交付图像、视频、音频素材；公开材料无用户抱怨，此为工作流结构推理，但任务、旧替代与交付闭环可还原。
+    evidence_ids:
+    - ev-915058a34d682513
+    - ev-e2bcf02c5b783d7b
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏从 305 增至 384，说明开发者社区持续关注；但收藏与关注不等于目标创作者已把它留在工作流，公开材料缺少 issue、discussion 或用户评价说明谁在何种场景持续使用。
+    evidence_ids:
+    - ev-915058a34d682513
+    - ev-6803270e3f3deb23
+  - gate: model
+    status: insufficient
+    reason: MIT 开源且可自托管，推断付费方可能是需要托管部署、GPU 资源或企业支持的团队，而非个人创作者；公开材料没有定价页、托管服务或采购记录，这是判断不是已验证事实。
+    evidence_ids:
+    - ev-915058a34d682513
+  - gate: truth
+    status: insufficient
+    reason: 产品说明列出 240 余个模型、Ads/Shorts 工作室与 CLI/MCP，但缺少部署文档、可复现实测或 issue 记录来确认生成质量、模型可用性与人工审核边界能否稳定交付。
+    evidence_ids:
+    - ev-915058a34d682513
+    - ev-e2bcf02c5b783d7b
+  next_validation: 追踪 Open-Higgsfield 仓库的 issue 与 discussion，确认是否有创作者或团队公开报告实际部署、替代的旧流程与持续使用情况。
+  market: ''
+  job: 独立创作者、视频剪辑师或营销团队在需要批量产出广告短片、社媒短视频或图像素材时，把脚本或参考素材交给多个生成模型，完成图像、视频、音频生成并导出成片或素材文件。
+  job_en: Independent creators, video editors, or marketing teams producing ad clips, short-form social
+    videos, or image assets in batches take a script or reference material through multiple generation
+    models to produce images, video, and audio and export finished clips or asset files.
+  pain: 公开材料未提供用户抱怨，以下为工作流结构推理：同一素材往往要在 Kling、Veo、FLUX、Wan 等不同平台间反复切换、分别登录计费并手工搬运文件，多模型比稿与批量出片时切换和费用管理负担重；自托管或本地
+    GPU 运行还可减少对单一云服务的依赖。
+  pain_en: 'Public materials contain no user complaints; this is workflow-structure inference: the same
+    asset often has to move across Kling, Veo, FLUX, Wan and other platforms with separate logins, billing,
+    and manual file transfers, making multi-model comparison and batch production costly to manage; self-hosting
+    or local GPU runs can also reduce dependence on a single cloud service.'
+  current_alternative: 直接使用 Higgsfield 等商业 AI 视频/图像工作室，或分别订阅 Kling、Veo、FLUX 等模型平台，再配合剪辑软件手工拼接素材；公开材料未说明用户实际采用哪种组合。
+  current_alternative_en: Using commercial AI video/image studios such as Higgsfield directly, or subscribing
+    separately to Kling, Veo, FLUX and other model platforms and manually assembling assets in editing
+    software; public materials do not show which combination users actually use.
+  usage_reason: 推断：相较逐个平台切换，产品把 240 余个模型、Ads/Shorts 工作室和 CLI/MCP 接口收进同一工作区，用户可在一次任务里调用多个模型并直接导出素材，省去跨平台登录、计费和文件搬运；需要自托管或本地
+    GPU 的创作者与团队更可能因此选择它。
+  usage_reason_en: 'Inference: compared with switching platform by platform, the product puts 240+ models,
+    Ads/Shorts studios, and CLI/MCP interfaces into one workspace so a user can call several models in
+    one task and export assets directly, removing cross-platform logins, billing, and file transfers;
+    creators and teams needing self-hosting or local GPU runs are more likely to choose it for this reason.'

@@ -576,3 +576,47 @@
   usage_reason_en: 'Inference: if book content becomes a skill callable while coding, it could remove
     repeated searching inside a PDF; but public material gives no usage scenario or retention evidence,
     so why users choose it cannot be confirmed.'
+- id: req-full-book-to-skill-2026-12-22
+  project_slug: book-to-skill
+  level: full
+  reviewed_at: '2026-12-22T03:48:01Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“工程师在学习技术书时打开它，把技术书 PDF 转成可在编码工作中调用的 Claude Code 技能，用于学习、查阅和参考；交付是转换后的技能文件，具体转换流程与效果仍待核验”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集该仓库 README 与 issue/discussion，确认 PDF 转换流程、产出技能的实际调用效果与用户反馈。
+  market: ''
+  job: 工程师在阅读技术书 PDF 时，把书中的方法、API 与示例转成可在编码会话中直接调用的 Claude Code 技能，以便在写代码时按需查阅和参考。
+  job_en: While reading a technical book PDF, an engineer converts its methods, APIs and examples into
+    a Claude Code skill callable inside a coding session, so the book can be consulted on demand while
+    writing code.
+  pain: 公开材料只给出“把 PDF 转成技能”这一动作，未说明旧流程中哪一步最费时；从工作流结构推断，痛点是技术书内容停留在 PDF 里，编码时需要切出编辑器、翻页检索、再手工把片段贴回上下文，书中的知识无法在编码现场被直接调用。
+  pain_en: Public material only states the conversion action and does not identify the slowest step of
+    the old flow; by workflow inference, the pain is that book content stays trapped in a PDF, so while
+    coding the engineer must leave the editor, search pages and paste excerpts back into context, and
+    the book's knowledge cannot be invoked in place.
+  current_alternative: 工程师在 PDF 阅读器里关键词搜索并复制片段，或把书中的要点手工整理成笔记、提示词与代码片段文档，再在编码时手动粘贴。
+  current_alternative_en: Engineers search keywords in a PDF reader and copy excerpts, or manually distill
+    the book into notes, prompts and snippet documents, then paste them into the coding session by hand.
+  usage_reason: 推断：相较在 PDF 中反复检索再手工粘贴，产品把整本书一次性转成可被 Claude Code 调用的技能，省去每次编码时切出编辑器、翻页定位和手工搬运片段这几步，使书中的方法能在提问当下被直接引用；因此正在用
+    Claude Code 工作、又需要频繁回查同一本技术书的工程师会在学习与编码交替时选择它。转换质量与调用效果尚无公开证据。
+  usage_reason_en: 'Inference: compared with repeated PDF searching and manual pasting, the product converts
+    a whole book once into a skill Claude Code can call, removing the steps of leaving the editor, locating
+    pages and hand-carrying excerpts each time, so the book''s methods can be cited at the moment of a
+    question; engineers already working in Claude Code who repeatedly revisit one technical book would
+    choose it while alternating study and coding. Conversion quality and call results have no '

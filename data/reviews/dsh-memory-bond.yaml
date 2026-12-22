@@ -186,3 +186,51 @@
     information locally in layers and retrieves it in later sessions, removing the repeated organizing
     and pasting step; developers who need project conventions to persist across sessions would choose
     it for long-running projects.'
+- id: req-full-dsh-memory-bond-2026-12-22
+  project_slug: dsh-memory-bond
+  level: full
+  reviewed_at: '2026-12-22T03:48:45Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决编码代理跨会话丢失项目约定与历史决策的问题，痛点具体，旧做法是反复粘贴提示词或手工整理说明；此为工作流结构推理，仓库说明仅证实本地分层记忆能力。
+    evidence_ids:
+    - ev-2c9dd262d481860f
+    - ev-e967ecae1e65d9fa
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有仓库说明与约45至55个星标，缺少用户反馈、采用案例或重复使用证据，星标只反映关注度，不能证明共识强度。
+    evidence_ids:
+    - ev-2c9dd262d481860f
+    - ev-1b2444eefd4380f6
+  - gate: model
+    status: insufficient
+    reason: 开源插件未披露定价或付费路径；可能的模式是开发者自用或团队支持，但这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-2c9dd262d481860f
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明记忆写入、检索准确性和人工确认边界，无法核验承诺能否稳定交付。
+    evidence_ids:
+    - ev-2c9dd262d481860f
+  next_validation: 收集该仓库的 README、issue 或 discussion，核验记忆写入与检索流程、已知失败案例及用户反馈。
+  market: ''
+  job: 开发者在 DeepSeek Harness 中跨多次会话推进同一项目时，需要让助手记住此前的项目约定、历史决策和背景资料，以便继续处理代码与任务而不必从头交代。
+  job_en: Developers advancing the same project across multiple DeepSeek Harness sessions need the assistant
+    to retain prior project conventions, past decisions and background so they can continue working on
+    code and tasks without re-explaining from scratch.
+  pain: 公开材料只说明插件提供本地分层长期记忆，未直接记录用户抱怨；按工作流结构推断，编码代理会话上下文有限，项目约定和历史决策在会话间丢失，开发者只能反复粘贴或手工整理说明，后续输出也容易偏离既有约定。
+  pain_en: Public material only describes local layered long-term memory and records no user complaints;
+    by workflow inference, coding-agent sessions have limited context, so conventions and past decisions
+    are lost between sessions, forcing repeated pasting or manual note-keeping and letting later outputs
+    drift from established conventions.
+  current_alternative: 常见旧做法是把项目说明写进提示词、维护 README 或手工复制历史对话，在每次会话开始时重新提供背景。
+  current_alternative_en: The common workaround is to put project notes in prompts, maintain a README
+    or manually copy past conversations, then re-supply them at the start of each session.
+  usage_reason: 推断：相较每次手工粘贴背景，该插件把对话信息分层保存在本地并在后续会话调用，省去重复整理与粘贴这一步；需要跨会话保持项目约定的开发者会在长周期项目中选用它。
+  usage_reason_en: 'Inference: compared with manually pasting background each time, the plugin stores
+    conversation information locally in layers and retrieves it in later sessions, removing the repeated
+    organizing and pasting step; developers who need conventions to persist across sessions would choose
+    it for long-running projects.'

@@ -237,3 +237,50 @@
     generation directly, collapsing the script-export-manual-layout chain into one agent call, so researchers
     needing multiple figure versions quickly would choose it during revision; public material gives no
     user feedback confirming this motive.'
+- id: req-full-paperdraw-2026-12-22
+  project_slug: paperdraw
+  level: full
+  reviewed_at: '2026-12-22T03:50:38Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决科研人员把实验数据转成论文图表和表格的需求，痛点是绘图脚本、表格软件与 LaTeX 排版之间反复手工切换；公开材料说明产品覆盖 Figure 1、实验图、实验表和附录，旧流程与不采用后果可由工作流结构推理还原，但缺少用户抱怨或采用证据。
+    evidence_ids:
+    - ev-34e0b8041c9e79c3
+    - ev-0590ee16f5d8b9ee
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标显示开发者关注，但没有科研团队采用、投稿使用或重复使用的公开证据；星标只属于关注度，不能证明持续采用。
+    evidence_ids:
+    - ev-92b54d69e7c942a9
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径；可能由实验室按稿件或图表服务付费，但这是推断，不是已验证事实。
+    evidence_ids:
+    - ev-b333d9806e7b311f
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明生成图表的数据准确性、期刊格式兼容性和人工校对边界；产品能力说明不能替代交付结果证据。
+    evidence_ids:
+    - ev-34e0b8041c9e79c3
+  next_validation: 收集 PaperDraw 仓库的 README、示例输出或 issue，核验它接收的数据格式、生成图表的准确性以及人工校对步骤。
+  market: ''
+  job: 撰写 LaTeX 论文的科研人员在整理实验数据、准备投稿稿件时，需要把数据转成 Figure 1、实验图、实验表和附录图表，并让这些图表能直接进入论文。
+  job_en: Researchers writing LaTeX papers need to turn experimental data into Figure 1, experiment figures,
+    experiment tables and appendix figures so the results can go directly into a submittable manuscript.
+  pain: 论文图表需要反复调整数据、样式和排版，科研人员常在绘图脚本、表格软件和 LaTeX 排版之间手工切换；公开材料只说明产品覆盖这些图表类型，未提供用户抱怨或采用数据，痛点强度属于工作流结构推理。
+  pain_en: Paper figures require repeated adjustment of data, style and layout, and researchers often
+    switch manually between plotting scripts, spreadsheet software and LaTeX typesetting; the public material
+    only states the covered figure types and gives no user complaints or adoption data, so pain intensity
+    is a workflow-structure inference.
+  current_alternative: 科研人员通常手写绘图脚本、使用表格软件或请合作者修改图表，再手工放入论文；公开材料未描述这些旧流程的具体使用情况。
+  current_alternative_en: Researchers typically write plotting scripts by hand, use spreadsheet software
+    or ask collaborators to revise figures, then place them into the paper manually; the public material
+    does not describe actual use of these old workflows.
+  usage_reason: 推断：PaperDraw 让 Claude Code、Codex 等编码代理直接操作绘图流程，把实验数据转成论文图表和表格，减少科研人员在绘图脚本与 LaTeX 排版之间手工切换的步骤；需要快速产出多版论文图表的科研人员会因此选择它。
+  usage_reason_en: 'Inference: PaperDraw lets coding agents such as Claude Code and Codex operate the
+    drawing workflow directly, turning experimental data into paper figures and tables and reducing manual
+    switching between plotting scripts and LaTeX typesetting; researchers who need multiple paper-figure
+    versions quickly would choose it.'

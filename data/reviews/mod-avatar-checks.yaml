@@ -172,3 +172,50 @@
   usage_reason_en: 'Inference: the page places avatar search and deepfake detection at the review entry,
     reducing step-by-step manual comparison; accuracy and false-positive handling are undisclosed, so
     stable improvement in review outcomes is unconfirmed.'
+- id: req-full-mod-avatar-checks-2026-12-22
+  project_slug: mod-avatar-checks
+  level: full
+  reviewed_at: '2026-12-22T03:50:00Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决版主识别马甲号与诈骗账号时头像盗用、深度伪造难判断的需求，人工比对易漏判误封；页面把检索与检测嵌入审核入口，交付动作可确定，属工作流结构推理。
+    evidence_ids:
+    - ev-f25f41afc28e1284
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星标从47增至68的关注度变化，没有版主使用反馈、审核结果或持续采用证据，无法判断强场景是否被真实采用。
+    evidence_ids:
+    - ev-f25f41afc28e1284
+    - ev-6434b475f38e0066
+  - gate: model
+    status: insufficient
+    reason: 开源工具页面未披露定价或付费路径；可能由社区平台或审核团队付费，也可能依赖FaceOnLive组件分成，均为推断而非已验证事实。
+    evidence_ids:
+    - ev-f25f41afc28e1284
+  - gate: truth
+    status: insufficient
+    reason: 检测准确性、误报处理、封禁或上报的处置输出均未公开，无法确认承诺能否稳定兑现，也未见人工复核边界说明。
+    evidence_ids:
+    - ev-f25f41afc28e1284
+  next_validation: 收集该仓库的 README、issue 或演示页面，核验头像检索范围、深度伪造检测准确性与审核处置输出。
+  market: ''
+  job: 社区版主在收到疑似马甲号或诈骗账号举报时，需要核对该账号头像是否盗用他人照片或为深度伪造，以决定封禁、放行还是上报平台。
+  job_en: Community moderators reviewing reported sock-puppet or scam accounts need to check whether the
+    avatar is a stolen photo or a deepfake before banning, clearing, or escalating the account.
+  pain: 公开材料只说明该页面面向处理马甲号和诈骗账号的版主；人工比对头像难以发现跨账号盗用与合成人脸，误判会带来漏放诈骗号或误封正常用户的双向代价（结构推理）。
+  pain_en: 'Public material only states the page targets moderators handling sock puppets and scam accounts;
+    manual avatar comparison struggles to catch cross-account reuse and synthetic faces, and misjudgment
+    carries two-sided cost: letting scam accounts through or wrongly banning legitimate users (structural
+    inference).'
+  current_alternative: 版主通常人工翻看头像、比对举报记录，或依赖平台自带的风控规则与举报队列（结构推理，公开材料未描述具体旧流程）。
+  current_alternative_en: Moderators typically eyeball avatars, cross-check report histories, or rely
+    on platform risk rules and report queues (structural inference; the public material does not describe
+    the concrete old workflow).
+  usage_reason: 推断：该页面把头像检索与深度伪造检测组件直接嵌在审核入口，版主无需离开审核流程去外部工具逐张比对，减少人工翻查这一步；但检测准确性与误报处理未公开，能否稳定改善审核结果尚不能确认。
+  usage_reason_en: 'Inference: the page embeds avatar search and deepfake detection widgets at the review
+    entry, so moderators avoid leaving the review flow to compare images in external tools, cutting the
+    manual lookup step; accuracy and false-positive handling are undisclosed, so stable improvement in
+    review outcomes is unconfirmed.'

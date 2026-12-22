@@ -130,3 +130,52 @@
     once and compiling to a local command removes per-call model decision-making, saving repeated clicking
     and token spend; operations and automation teams with frequent pulls or submissions choose it when
     page structure is relatively stable.'
+- id: req-full-web2cli-2026-12-22
+  project_slug: web2cli
+  level: full
+  reviewed_at: '2026-12-22T03:51:57Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决反复操作无接口网站时人工点击慢、AI 代理实时操作费 token 的问题，录制一次即可复用；这是基于产品说明的工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-a029c725db0387c4
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 90 增至 108 只反映关注度，缺少实际使用反馈、团队采用案例或重复使用证据，无法确认该工作流已被广泛接受。
+    evidence_ids:
+    - ev-a029c725db0387c4
+    - ev-9270816e6bf6d8f2
+  - gate: model
+    status: insufficient
+    reason: 材料未说明开源许可、商业版本或收费方式，买方与付费路径尚不明确；可能来自开发者自用或企业自动化团队，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-a029c725db0387c4
+  - gate: truth
+    status: insufficient
+    reason: 未披露录制覆盖的网站类型、页面改版后的失效处理与稳定性，交付确定性尚不明确，需核验编译产物能否稳定复现录制操作。
+    evidence_ids:
+    - ev-a029c725db0387c4
+  next_validation: 收集该仓库 README 或 issue 中关于录制覆盖范围、页面改版后失效处理与稳定性的公开说明。
+  market: ''
+  job: 运营或开发人员在需要反复从没有开放接口的网站取数或提交表单时，录制一次网页操作，生成可重复调用的本地命令或 MCP 工具，供人工脚本或 AI 代理调用。
+  job_en: Operations staff or developers who repeatedly pull data or submit forms on websites without
+    open APIs record the action once and generate a reusable local command or MCP tool for scripts or
+    AI agents.
+  pain: 公开材料只说明产品能力，未直接记录用户抱怨；从工作流结构推断，无接口网站的重复操作只能人工点击、维护爬虫脚本或让 AI 代理每次实时驱动浏览器，前两者维护成本高，后者持续消耗 token
+    且结果不稳定。
+  pain_en: Public materials state product capability rather than user complaints; inferred from workflow
+    structure, repeated operations on API-less sites require manual clicking, maintaining scraper scripts,
+    or live browser operation by an AI agent each time, with high maintenance cost or continuous token
+    spend and unstable results.
+  current_alternative: 人工重复操作网页、编写并维护爬虫或 RPA 脚本，或让 AI 代理实时驱动浏览器完成操作。
+  current_alternative_en: Manual repeated web operations, writing and maintaining scraper or RPA scripts,
+    or letting an AI agent drive the browser live.
+  usage_reason: 推断：相较每次让 AI 代理实时操作浏览器，web2cli 把录制的一次操作编译为本地 CLI 或 MCP 工具，后续调用不再经过模型实时驱动页面，省去重复点击和运行时 token
+    消耗；需要高频取数或提交的运营与自动化团队会在该场景选择它。
+  usage_reason_en: 'Inference: compared with live AI-agent browser operation each time, web2cli compiles
+    a recorded action into a local CLI or MCP tool so later calls skip model-driven page operation, saving
+    repeated clicking and runtime token spend; operations and automation teams with frequent data pulls
+    or submissions would choose it in that scenario.'

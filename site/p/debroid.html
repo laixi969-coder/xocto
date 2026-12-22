@@ -83,21 +83,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-21</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-22</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>人工在 Android Studio 或 adb logcat 中调试后把结果转述给 AI，或让代理仅凭日志与源码猜测修改。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未说明现有替代；结构上可推断的旧做法是人工在 Android Studio 或 adb logcat 中下断点、读变量，再把结果贴回给 AI 代理。</dd></div>
       <div><dt>商业模式</dt><dd>无。 Apache-2.0 开源，免费，无托管服务，无定价。作者推测另有本职工作。</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>执行质量在同期小项目里是顶尖的，但品类的商业化时机还早。</strong>
         <p>给 agent&#34;手&#34;时，优先找领域里最成熟的确定性协议（调试协议、脚本协议、CLI）， 包装成 JSON 接口，而不是自建插桩或视觉方案——复用协议省十年试错。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较人工转述调试结果，该工具把断点、变量读取与崩溃抓取暴露为终端可调用的动作，使代理无需人工介入即可获得运行时状态，因此运行自主编码代理的团队在调试安卓应用时会选择它。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较人工在 IDE 里调试再转述，产品让代理直接在终端对运行中的应用下断点并读取内存，省去人工复现与转述这一步，因此使用 AI 代理修安卓崩溃的开发者会在需要运行时证据时选择它。</dd></div>
       <div><dt>证据与风险</dt><dd>① 三个月后 stars 是否破 1000——周初的热度有没有变成持续采用; ② 是否有人把 debroid 接进真实 CI/模拟器流程并公开（博客、issue、demo）——有没有真用; ③ 是否扩展 iOS/web 调试或出托管 daemon——单平台是硬上限，突破点在这</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>AI 编码代理在终端里调试正在运行的安卓应用时，需要下断点、读取运行时变量并抓取崩溃信息，以定位并修复缺陷。</p>
-      <p>公开说明显示安卓调试依赖图形化 IDE 与设备界面，AI 代理无法直接观察运行时状态；若不能读取断点与变量，代理只能靠猜测改代码，缺陷定位反复往返。此为工作流结构推理，尚无用户抱怨或案例佐证。</p>
+      <p>使用 AI 编码代理的开发者，在终端里处理一个正在运行的安卓应用时，需要让代理自行下断点、读取运行时变量并定位崩溃，从而完成修复而不必切回图形化调试器。</p>
+      <p>公开说明只给出产品能力，未提供用户抱怨或案例；从工作流结构推断，AI 代理写代码时看不到运行中应用的堆栈与变量，只能靠日志猜测或把调试步骤交回人工，崩溃定位因此被卡住。</p>
       <strong>值得拆解</strong>
     </details>
 
@@ -105,8 +105,8 @@
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">公开事实</span><p>让写代码的 AI 在终端里调试正在运行的安卓应用：下断点、看变量、抓崩溃</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较人工转述调试结果，该工具把断点、变量读取与崩溃抓取暴露为终端可调用的动作，使代理无需人工介入即可获得运行时状态，因此运行自主编码代理的团队在调试安卓应用时会选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集 debroid 仓库 README、issue 与 discussion 中关于真机断点稳定性、支持安卓版本与安全边界的公开说明。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较人工在 IDE 里调试再转述，产品让代理直接在终端对运行中的应用下断点并读取内存，省去人工复现与转述这一步，因此使用 AI 代理修安卓崩溃的开发者会在需要运行时证据时选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 debroid 公开仓库的 issue、discussion 与 README 部署文档，确认是否有用户报告实际调试成功、失败场景及人工介入边界。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -287,7 +287,7 @@ daemon 无认证监听 localhost、暴露实时 JVM 操作能力——只能跑�
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=%E5%9F%BA%E7%A1%80%E5%B1%82">
-        基础层 共 480 个 →
+        基础层 共 488 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -379,7 +379,7 @@ daemon 无认证监听 localhost、暴露实时 JVM 操作能力——只能跑�
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4220 个案例 · 178 份生意判断</span>
+    <span>4297 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-22</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

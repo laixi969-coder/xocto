@@ -347,3 +347,47 @@
   usage_reason_en: Public materials do not explain why users would choose ael over existing practice;
     product capability descriptions cannot substitute for user choice rationale, and the verification
     engine mechanism remains unverified.
+- id: req-full-ael-2026-12-22
+  project_slug: ael
+  level: full
+  reviewed_at: '2026-12-22T03:47:11Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 候选摘要描述了架构漂移检查任务，但所引证据全部指向同名医疗机构与 FEMA 设备清单，未提供任何关于该软件产品的公开事实，无法确认需求、痛点或交付闭环。
+    evidence_ids:
+    - ev-0954cec8366c216e
+    - ev-ba1ea198e9530c26
+    - ev-5c62785e30d18f0d
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: xOcto 应重新定位 ael 软件项目的官方仓库或官网，自动收集其 README、issue/discussion 与发布说明，确认产品真实存在并记录用户场景与替代流程。
+  market: ''
+  job: 技术负责人或资深工程师在接手遗留仓库、做架构重构或团队扩张时，需要确认代码实现没有偏离既定架构与行为意图，并让这种确认可重复执行。
+  job_en: Tech leads or senior engineers taking over a legacy repository, refactoring architecture, or
+    scaling a team need to confirm that code implementation has not drifted from intended architecture
+    and behavior, in a repeatable way.
+  pain: 公开材料没有记录目标用户的具体痛点、发生频率或不采用后果；候选摘要中的“靠人读设计文档和逐文件 review”是编辑描述，不是可引用的用户证据。
+  pain_en: Public materials do not record the target users' specific pain, frequency, or consequence of
+    not solving it; the candidate summary's description of manual design-doc reading and file-by-file
+    review is editorial framing, not citable user evidence.
+  current_alternative: 公开材料未说明用户目前如何完成架构一致性检查，也未说明 ael 实际替代了哪一步旧流程。
+  current_alternative_en: Public materials do not show how users currently perform architecture-consistency
+    checks or which existing step ael actually replaces.
+  usage_reason: 无法从公开证据判断用户为何会选择 ael：现有证据均指向同名机构 American Esoteric Laboratories 和 FEMA 的 Authorized Equipment
+    List，与软件研发产品无关，无法建立产品动作与用户选择之间的因果链。
+  usage_reason_en: 'Public evidence cannot explain why users would choose ael: all cited evidence points
+    to the unrelated American Esoteric Laboratories and FEMA''s Authorized Equipment List, so no causal
+    link between product actions and user choice can be established.'

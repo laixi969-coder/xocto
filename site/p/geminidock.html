@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-21</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-22</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料指向的旧做法是手动打开 macOS Gemini.app 的 GUI 弹窗，或直接购买 Gemini API 供代理调用。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料指向的替代方式是手动操作 Gemini.app 图形界面并人工搬运结果，或直接调用 Gemini API 并承担相应费用；GeminiDock 自身则把本机 Gemini.app 任务模式封装为 CLI 与 MCP 子代理。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势：多代理协作成编码主流，本地模型调用层正从「能不能调通」转向「能不能无感嵌入代理循环」。切入：从 macOS 单端代理路由切入，按调用次数或硬件捆绑卖授权，再向 Windows/Linux 及更多代理栈扩展。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较手动开弹窗或另付 API，GeminiDock 把本机 Gemini.app 任务模式封装成零弹窗的 CLI/MCP 子代理，使主代理可直接发起调用并接收结果，省去人工切换、复制粘贴和确认步骤；需要在不增加 API 账单的情况下把 Gemini 长上下文能力接入编码代理的 macOS 开发者会因此选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 hejingzhouai/geminidock 仓库的 issue、discussion 与 README 部署文档，收集目标开发者关于实际调用场景、稳定性与替代旧流程的公开反馈。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较手动开 GUI 或另付 API 费，GeminiDock 通过后台驱动本机 Gemini.app 任务模式并以 MCP/CLI 暴露，使主代理可直接发起子任务并自动取回结果，省去弹窗确认与人工复制这一步，因此需要 Gemini 长上下文能力又希望保持代理自动化的 macOS 开发者会在多代理编码流程中选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 GeminiDock 仓库的 issue 与 discussion，收集用户报告的实际部署场景、替代的旧流程以及 Gemini.app 更新后的稳定性反馈。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>macOS 开发者在 Claude Code、Cursor 或 Codex 中运行多代理编码任务时，需要把长上下文分析或子任务交给 Gemini，并让结果自动回到当前工作流，而不中断主代理执行。</p>
-      <p>公开材料显示，过去调用 Gemini 需要手动打开 GUI 弹窗或另付 API 费用；在代理工作流中，人工切换窗口、复制粘贴和确认会打断自动化，并增加上下文搬运与费用负担。</p>
+      <p>macOS 开发者在 Claude Code、Cursor 或 Codex 中运行多步编码代理任务时，需要把长上下文分析、代码审查等子任务交给 Gemini，并让结果自动回到当前工作流，而不打断主代理执行。</p>
+      <p>公开材料显示，旧做法要么手动打开 Gemini.app 的 GUI 弹窗、人工复制粘贴结果，要么为 Gemini API 单独付费；前者打断代理自动化并增加人工确认步骤，后者增加额外成本与密钥管理负担。这是从产品说明与工作流结构推导出的痛点，尚无用户抱怨或案例直接佐证。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决的是编码代理需要 Gemini 长上下文子任务时，手动开 GUI 弹窗或另付 API 的摩擦；公开材料说明旧替代与零弹窗 MCP/CLI 交付方式，结构上成立，但痛点强度仍属工作流推理。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较手动开弹窗或另付 API，GeminiDock 把本机 Gemini.app 任务模式封装成零弹窗的 CLI/MCP 子代理，使主代理可直接发起调用并接收结果，省去人工切换、复制粘贴和确认步骤；需要在不增加 API 账单的情况下把 Gemini 长上下文能力接入编码代理的 macOS 开发者会因此选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 hejingzhouai/geminidock 仓库的 issue、discussion 与 README 部署文档，收集目标开发者关于实际调用场景、稳定性与替代旧流程的公开反馈。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决 macOS 开发者在编码代理中调用 Gemini 长上下文子任务的需求，痛点是手动 GUI 弹窗打断自动化或另付 API 费；公开说明已给出输入、后台驱动与 MCP/CLI 交付闭环，属工作流结构推理，尚无用户抱怨或案例直接佐证。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较手动开 GUI 或另付 API 费，GeminiDock 通过后台驱动本机 Gemini.app 任务模式并以 MCP/CLI 暴露，使主代理可直接发起子任务并自动取回结果，省去弹窗确认与人工复制这一步，因此需要 Gemini 长上下文能力又希望保持代理自动化的 macOS 开发者会在多代理编码流程中选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 GeminiDock 仓库的 issue 与 discussion，收集用户报告的实际部署场景、替代的旧流程以及 Gemini.app 更新后的稳定性反馈。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,37 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决的是编码代理需要 Gemini 长上下文子任务时，手动开 GUI 弹窗或另付 API 的摩擦；公开材料说明旧替代与零弹窗 MCP/CLI 交付方式，结构上成立，但痛点强度仍属工作流推理。</p>
+          <p>它解决 macOS 开发者在编码代理中调用 Gemini 长上下文子任务的需求，痛点是手动 GUI 弹窗打断自动化或另付 API 费；公开说明已给出输入、后台驱动与 MCP/CLI 交付闭环，属工作流结构推理，尚无用户抱怨或案例直接佐证。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/hejingzhouai/geminidock" target="_blank" rel="noopener">GeminiDock · 2026-12-12 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料只确认项目存在及被第三方目录收录，未提供目标开发者的使用反馈、issue 讨论或持续采用证据；关注度不能替代共识。</p>
+          <p>公开仓库显示 956 个收藏，说明开发者社区已注意到该工具，但收藏只反映关注度，缺少 issue、讨论或用户反馈证明目标用户已将其持续留在多代理工作流中。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/hejingzhouai/geminidock" target="_blank" rel="noopener">GeminiDock · 2026-12-12 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>项目为开源工具，公开材料未说明定价、付费主体或收入路径；可能由开发者自用或企业采购，但这是判断而非已验证事实。</p>
+          <p>公开材料称其为开源工具，未披露定价、付费主体或收入路径；可能由使用本机 Gemini.app 的开发者自用或企业团队采用，但这是判断而非已验证事实，缺少付费与单位经济证据。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/hejingzhouai/geminidock" target="_blank" rel="noopener">GeminiDock · 2026-12-12 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料未提供可复现的部署文档、稳定性记录或安全边界说明，无法确认后台驱动 Gemini.app 能否稳定交付及人工确认边界。</p>
+          <p>公开说明承诺零弹窗后台驱动 Gemini.app 任务模式并自动回传结果，但缺少部署文档、可复现实测或 issue 记录证明其在 Gemini.app 更新后仍能稳定交付，人工与安全边界也未公开。</p>
         </article>
       </div>
     </details>
@@ -157,7 +166,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-21。未发现仅限该覆盖范围。 · 2026-12-21</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-22。未发现仅限该覆盖范围。 · 2026-12-22</p>
       </div>
     </div>
   </section>
@@ -236,7 +245,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1246 个 →
+        AI + 开发 共 1262 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -328,7 +337,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4220 个案例 · 178 份生意判断</span>
+    <span>4297 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-22</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

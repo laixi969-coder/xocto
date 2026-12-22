@@ -82,21 +82,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-21</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-22</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>The current alternative is headless Blender with bpy scripting, or a modeler manually operating Blender for mesh modeling, booleans and preview.</dd></div>
+      <div><dt>What it replaces</dt><dd>The current alternative is running headless Blender with bpy scripts to drive mesh modeling, booleans, and previews, or having a modeler manually operate Blender to build solids before export.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>Trend: agents are shifting from image gen to parametric 3D solids; B-rep precision is a CAD/manufacturing gate. Entry: batch game assets and early industrial design, embed modeling in agent workflows via MCP, charge per valid model.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: versus headless Blender plus bpy, Sculta uses a single 1.2 MB pure-Rust binary, a declarative Sculta-Pipe language and semantic edge/face selectors so the agent writes fewer brittle script steps, and strict-by-default manifold CSG booleans with transactional snapshots yield checkable geometry, which is why developers needing reliable agent-produced solid models would choose it.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: compared with headless Blender plus bpy scripts, Sculta offers a 1.2 MB pure-Rust single binary with declarative Sculta-Pipe, semantic edge/face selectors, strict-by-default manifold CSG booleans, and transactional snapshots, reducing agent script debugging and geometry repair steps while making failures rollback-able; developers needing agents to reliably produce manufacturable solids would choose it for automated modeling pipelines.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>AI agent developers or technical artists who need an agent to generate and modify parametric 3D solid models, sending modeling instructions through MCP/CLI to produce solid geometry exportable as STEP/IGES.</p>
-      <p>The public repo states the old path relies on a 953 MB headless Blender desktop stack and brittle bpy scripting, making agent invocation heavy, scripts fragile, and boolean/mesh quality hard to guarantee.</p>
+      <p>AI agent developers or technical artists who need an agent to automatically produce manufacturable parametric 3D solid models pass modeling instructions through MCP/CLI to the engine, handling geometry creation, boolean operations, and export to deliver STEP/IGES or watertight mesh files.</p>
+      <p>The public repository states the old approach relies on a 953 MB headless Blender stack and brittle bpy scripting, where agent-driven boolean modeling easily produces non-manifold geometry and is hard to roll back; without a fix, agents cannot reliably produce manufacturable solids and require manual rework or abandon automation.</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -104,7 +104,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>Sculta is a 1.2 MB pure-Rust B-rep modeling engine for AI agents. Developers call its CLI or MCP to create and edit parametric solids, replacing headless Blender setups, and export to STEP/IGES without a GUI.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: versus headless Blender plus bpy, Sculta uses a single 1.2 MB pure-Rust binary, a declarative Sculta-Pipe language and semantic edge/face selectors so the agent writes fewer brittle script steps, and strict-by-default manifold CSG booleans with transactional snapshots yield checkable geometry, which is why developers needing reliable agent-produced solid models would choose it.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with headless Blender plus bpy scripts, Sculta offers a 1.2 MB pure-Rust single binary with declarative Sculta-Pipe, semantic edge/face selectors, strict-by-default manifold CSG booleans, and transactional snapshots, reducing agent script debugging and geometry repair steps while making failures rollback-able; developers needing agents to reliably produce manufacturable solids would choose it for automated modeling pipelines.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -157,7 +157,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-21</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-22</p>
       </div>
     </div>
   </section>
@@ -183,11 +183,6 @@ Public information is limited; this view will update as more evidence appears.  
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://github.com/wrong-nebula/sculta" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">sculta</span>
-        <span class="row-desc">Open-source signal · A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server | repository stars: 35,358</span>
-        <span class="row-tail">2026-12-03</span>
-      </div></a></li>
       <li><a href="https://sculta.org/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">Sculta — Online 3D Modeling Workbench &amp; AI Playground</span>
         <span class="row-desc">User pain · Run the open-source Sculta 3D modeling engine in your browser with an AI 3D agent and pure-Rust WASM. Export watertight GLB, STL, 3MF, STEP, and SVG free.</span>
@@ -196,6 +191,11 @@ Public information is limited; this view will update as more evidence appears.  
       <li><a href="https://sculta3d.com/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">Sculta – Online 3D Modeling Engine &amp; Model Generator</span>
         <span class="row-desc">User pain · Explore Sculta, a lightweight 3D modeling engine built for AI agents. Generate 3D artwork online and discover Rust, WASM, CLI and MCP integration.</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://github.com/wrong-nebula/sculta" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">GitHub - wrong-nebula/sculta: A 1.2 MB pure-Rust 3D modeling engine for ...</span>
+        <span class="row-desc">User pain · Sculta replaces headless Blender&#39;s 3D mesh modeling, boolean, and studio-preview workflow for AI agents with a single pure-Rust binary—trading the 953 MB desktop stack and brittle bpy scripting for a compact declarative pipe language (Sculta-Pipe), semantic edge/face selectors, strict-by-default manifold CSG booleans, transactional snapshots ...</span>
         <span class="row-tail"></span>
       </div></a></li>
     </ul>
@@ -236,7 +236,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Creative">
-        505 in AI + Creative →
+        515 in AI + Creative →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -328,7 +328,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4220 cases · 178 business reads</span>
+    <span>4297 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-22</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

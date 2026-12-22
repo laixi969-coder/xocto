@@ -43,3 +43,55 @@
   usage_reason_en: 'Inference: compared with regex redaction, Veilway keeps credentials off developer
     disks and out of agent context while agents still use native clients, removing manual request scrubbing
     and password rotation; teams sharing test databases that worry about relay logs would choose it.'
+- id: req-full-github-44-2026-12-22
+  project_slug: github-44
+  level: full
+  reviewed_at: '2026-12-22T03:49:19Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决编码 Agent 经中转站运行时凭据随上下文外泄、以及共享测试环境需分发明文密码的痛点；旧做法是正则脱敏与手动发密码，凭据一旦进请求体即不可撤回，属工作流结构推理，公开事实仅来自作者发布帖。
+    evidence_ids:
+    - ev-fe95470cebc49387
+  - gate: consensus
+    status: insufficient
+    reason: 仅有作者在 V2EX 的发布帖与少量回复，未见独立用户反馈、团队采用案例或重复使用证据；场景强度可判断，但共识与持续采用尚未核验。
+    evidence_ids:
+    - ev-fe95470cebc49387
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径；推断可能来自企业版审计、Vault 集成或托管服务，属判断而非已验证事实，公开材料中无采购或付费记录。
+    evidence_ids:
+    - ev-fe95470cebc49387
+  - gate: truth
+    status: insufficient
+    reason: 承诺凭据不进请求体与磁盘、撤权 1 秒内切断活跃连接，但缺少可复现实测、部署文档或安全审计材料支撑，交付确定性尚未被公开证据核验。
+    evidence_ids:
+    - ev-fe95470cebc49387
+  next_validation: 收集 Veilway 仓库的 issue、讨论区或发布说明，确认是否有独立用户报告部署结果与凭据隔离的可复现实测。
+  market: ''
+  job: 开发团队通过第三方中转站运行 Claude Code、Codex、Cursor 等编码 Agent 时，需要让 Agent 照常执行 psql、mysql、redis-cli、curl、ssh
+    连接测试库与服务器，同时避免 .env、环境变量和报错日志中的数据库密码与 SSH 私钥进入请求体；此外还要把配好的测试环境共享给同事并能在离职时立即撤权。
+  job_en: Development teams running coding agents such as Claude Code, Codex or Cursor through third-party
+    relays need agents to keep running psql, mysql, redis-cli, curl and ssh against test databases and
+    servers while keeping database passwords and SSH keys in .env files, environment variables and error
+    logs out of request bodies; they also need to share configured test environments with colleagues and
+    revoke access immediately on offboarding.
+  pain: Agent 顺手读取配置文件或报错日志就会把数据库密码和 SSH 私钥带进请求体，凭据留在中转站日志硬盘上；正则脱敏靠运气，共享测试环境要分发明文密码，离职后撤权只能靠改密码。
+  pain_en: An agent casually reading config files or error logs pushes database passwords and SSH keys
+    into request bodies, leaving credentials on the relay's log disk; regex redaction is a gamble, sharing
+    test environments means distributing plaintext passwords, and revoking access after offboarding means
+    rotating passwords.
+  current_alternative: 目前多靠正则脱敏、人工检查请求内容，或把凭据写进本机配置文件并手动发给同事，撤权靠改密码。
+  current_alternative_en: Teams currently rely on regex redaction, manual inspection of request content,
+    or writing credentials into local config files and sending them to colleagues by hand, revoking access
+    by changing passwords.
+  usage_reason: 推断：相较正则脱敏，Veilway 把凭据锁在本机网关内存、Agent 经 127.0.0.1 的 DPoP 隧道仍用原生客户端连接，使凭据不落在开发机磁盘和 Agent
+    上下文中，省去人工清理请求体与轮换密码的步骤；共享空间让同事无需接收明文密码即可接入，撤权可即时切断活跃连接。担心中转站留存日志、又要给同事开测试库权限的团队会因此选择它。
+  usage_reason_en: 'Inference: compared with regex redaction, Veilway keeps credentials in local gateway
+    memory and lets agents connect through a 127.0.0.1 DPoP tunnel using native clients, so credentials
+    never land on developer disks or in agent context, removing manual request scrubbing and password
+    rotation; shared spaces let colleagues connect without receiving plaintext passwords and revocation
+    can cut active connections immediately. Teams worried about relay log retention that also need to'

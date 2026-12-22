@@ -321,3 +321,57 @@
     formats and manually checking items; engineering or manufacturing teams needing fast DWG/DXF processing
     without CAD licenses may choose it. Repository star growth only indicates developer attention, not
     sustained use.'
+- id: req-full-maiyulao-cad-2026-12-22
+  project_slug: maiyulao-cad
+  level: full
+  reviewed_at: '2026-12-22T03:49:53Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决工程团队收到 DWG/DXF 后算量、审图、改图和导出的需求，痛点是依赖 CAD 许可与人工逐项核对；仓库公开了输入、动作和交付闭环，属工作流结构推理，具体精度未核验。
+    evidence_ids:
+    - ev-2e57ee145c029211
+    - ev-feecf80ee4269284
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 517 增至 680，说明开发者关注上升，但星标只反映关注度；材料没有用户评价、客户案例或持续使用证据，无法确认工程团队已将其留在工作流。
+    evidence_ids:
+    - ev-2e57ee145c029211
+    - ev-ed417bff9f39b5df
+  - gate: model
+    status: insufficient
+    reason: 仓库标注 Free、local、no upload，未披露定价、付费客户或收入路径；可能的买方是工程与制造团队或开发者，但这是判断而非已验证事实，存在免费开源难以变现的风险。
+    evidence_ids:
+    - ev-2e57ee145c029211
+    - ev-feecf80ee4269284
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明算量、审图和改图的精度、人工复核边界及错误责任，也未提供可复现实测；交付能否确定性发生尚不能确认，AI 审图结果需人工把关。
+    evidence_ids:
+    - ev-2e57ee145c029211
+    - ev-ed417bff9f39b5df
+  next_validation: 收集仓库 issue、discussion 或可复现实测，核验 DWG/DXF 算量、审图和改图结果的精度及人工复核边界。
+  market: ''
+  job: 工程或制造团队收到 DWG/DXF 图纸后，在缺少 AutoCAD 或 ODA 许可的环境中，需要读取图纸、提取材料清单与尺寸、比对版本差异，并完成算量或审图，最终输出表格、矢量 PDF 或
+    GIS 瓦片。
+  job_en: Engineering or manufacturing teams receiving DWG/DXF drawings without AutoCAD or ODA licenses
+    need to read drawings, extract bills of materials and dimensions, compare version differences, complete
+    quantity takeoff or drawing review, and output spreadsheets, vector PDFs or GIS tiles.
+  pain: 公开仓库说明该工具面向“不装 AutoCAD/天正看 DWG”“自动算量”“AI 审图查假尺寸”“DWG 批量转 PDF”等任务，指向图纸处理依赖商业 CAD 许可、格式转换和人工逐项核对的负担；但材料未提供用户抱怨或客户案例，痛点强度属于工作流结构推理。
+  pain_en: The public repository positions the tool around viewing DWG without AutoCAD/Tianzheng, automatic
+    quantity takeoff, AI drawing review for fake dimensions and batch DWG-to-PDF conversion, pointing
+    to burdens of commercial CAD licenses, format conversion and manual item-by-item checking; however,
+    no user complaints or customer cases are provided, so pain intensity is a workflow-structure inference.
+  current_alternative: 使用 AutoCAD、天正或 ODA 工具打开和测量图纸，人工统计材料与尺寸、逐项比对版本，再导出 PDF 或整理成表格；没有许可时则依赖他人转换格式或转交处理。
+  current_alternative_en: Using AutoCAD, Tianzheng or ODA tools to open and measure drawings, manually
+    counting materials and dimensions, comparing versions item by item, then exporting PDFs or compiling
+    spreadsheets; without licenses, relying on others to convert formats or hand off the work.
+  usage_reason: 推断：它通过 MCP/CLI 让 Claude Code、Cursor 等环境直接读取 DWG/DXF 并执行测量、材料清单、差异检查和 PDF 导出，减少先安装 CAD、转换格式再人工逐项核对的步骤；缺少
+    CAD 许可但需要快速处理图纸的工程或制造团队可能因此选择它。
+  usage_reason_en: 'Inference: through an MCP/CLI it lets Claude Code, Cursor and similar environments
+    read DWG/DXF directly and perform measurement, bill-of-materials extraction, difference checks and
+    PDF export, reducing the steps of installing CAD, converting formats and manually checking items;
+    engineering or manufacturing teams lacking CAD licenses but needing fast drawing processing may choose
+    it.'

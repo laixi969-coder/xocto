@@ -411,3 +411,53 @@
     iPhone GPU, so the user skips waiting for connectivity, avoids uploading material, and pays no per-token
     fee, which is why they would pick it offline or when unwilling to upload; this causal link comes from
     product capability and task structure, not user feedback.'
+- id: req-full-tensorfold-iphone-2026-12-22
+  project_slug: tensorfold-iphone
+  level: full
+  reviewed_at: '2026-12-22T03:51:32Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 iPhone 用户在无网或隐私敏感场景下进行 AI 对话的需求，痛点是云端方案需联网且数据外传；公开仓库显示已有 Metal/CUDA/Vulkan 推理引擎与本地运行定位，结构上可确定交付，属工作流推理。
+    evidence_ids:
+    - ev-dbfbdf5a218c8bbe
+    - ev-64d1d2f5f1d50025
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料仅显示开源仓库与本地运行定位，未见目标用户持续使用、社区讨论或采用规模的可归因证据，共识强度尚不明确。
+    evidence_ids:
+    - ev-dbfbdf5a218c8bbe
+    - ev-64d1d2f5f1d50025
+  - gate: model
+    status: insufficient
+    reason: 公开材料未说明付费主体、定价或单位经济；开源引擎与 AGPL 应用可能面向个人或企业，但这是判断而非已验证事实，付费路径尚未核验。
+    evidence_ids:
+    - ev-d419b3fc2f60d8ec
+    - ev-64d1d2f5f1d50025
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未提供 8 GB iPhone 上 Qwen4-35B 实际推理的可复现结果、延迟或安全边界说明，交付确定性尚缺公开验证。
+    evidence_ids:
+    - ev-dbfbdf5a218c8bbe
+    - ev-64d1d2f5f1d50025
+  next_validation: 追踪 TensorFold 公开代码仓库 仓库的 issue、discussion 与 release notes，确认 8 GB iPhone 上 Qwen4-35B
+    的实际运行报告、用户场景与部署反馈。
+  market: ''
+  job: iPhone 用户在无网络或隐私敏感场景下，打开 TensorFold 通过语音或文字与运行在 8 GB 手机 GPU 上的 Qwen4-35B 模型对话，完成推理且数据不出设备。
+  job_en: iPhone users in offline or privacy-sensitive situations open TensorFold to converse by voice
+    or text with a Qwen4-35B model running on an 8 GB phone GPU, completing inference entirely on-device
+    with data never leaving the device.
+  pain: 公开材料未记录具体用户抱怨；从产品定位与工作流结构推理，痛点在于云端对话需联网、数据上传第三方，在无网或隐私敏感场景下无法使用或存在泄露顾虑。
+  pain_en: Public materials record no specific user complaints; inferred from product positioning and
+    workflow structure, the pain is that cloud chat requires connectivity and uploads data to third parties,
+    making it unusable or privacy-risky in offline or sensitive contexts.
+  current_alternative: 公开材料未说明用户当前如何完成该任务；结构上可推断的替代是联网使用云端聊天应用，或在无网时放弃使用 AI 对话。
+  current_alternative_en: Public materials do not state how users currently complete this job; structurally
+    inferable alternatives are using cloud chat apps with connectivity, or forgoing AI conversation when
+    offline.
+  usage_reason: 推断：相较云端聊天需联网并上传数据，TensorFold 在 8 GB iPhone 本地 GPU 完成推理，省去联网与数据外传环节，使无网或隐私敏感场景下的用户能在设备上直接获得对话结果。
+  usage_reason_en: 'Inferred: compared with cloud chat that requires connectivity and uploads data, TensorFold
+    runs inference on the 8 GB iPhone GPU locally, removing the connectivity and data-egress steps so
+    users in offline or privacy-sensitive situations can get conversation results directly on-device.'

@@ -76,3 +76,45 @@
   usage_reason_en: 'Inference: wiring workspace context into the terminal may reduce copying paths and
     context between windows, but concrete inputs, actions, and delivered outcomes are missing, so why
     users would choose it cannot be confirmed.'
+- id: req-full-tern-2-2026-12-22
+  project_slug: tern-2
+  level: full
+  reviewed_at: '2026-12-22T03:51:34Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 候选仅有一句“终端接入工作区”的标语，未说明相较终端加编码代理的旧做法减少了哪一步负担，也缺少用户痛点、替代行为或交付结果证据，无法判断需求刚性。
+    evidence_ids:
+    - ev-5f5ef478b310370a
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 Stencil Labs 官方页面或 tern 仓库文档，确认工作区上下文的具体输入、执行动作与交付结果，以及是否有公开 issue、discussion 或使用说明。
+  market: ''
+  job: 开发者在终端里切换项目时，希望把当前工作区的上下文接入命令行，让 AI 在已有项目环境中执行编码任务。
+  job_en: Developers switching projects in the terminal want the current workspace context wired into
+    the command line so an AI agent can execute coding tasks inside the existing project environment.
+  pain: 候选资料只有一句产品标语，未说明现有终端加编码代理的组合在哪一步造成负担，也没有用户抱怨、workaround 或客户案例可支撑痛点强度。
+  pain_en: The candidate offers only a one-line tagline and does not state which step of the existing
+    terminal-plus-coding-agent setup causes burden; no user complaints, workarounds, or customer cases
+    support pain intensity.
+  current_alternative: 开发者通常用终端配合独立编码代理（如命令行 AI 工具）或编辑器内助手完成同一任务，并手动把项目路径与上下文带入会话。
+  current_alternative_en: Developers typically combine a terminal with a standalone coding agent (e.g.
+    CLI AI tools) or an in-editor assistant for the same task, manually bringing project paths and context
+    into the session.
+  usage_reason: 推断：若 tern 能把工作区上下文直接接入终端，可省去在窗口间复制路径、重新粘贴上下文的动作；但候选未说明它接收哪些文件、执行什么动作、交付什么结果，因此无法确认用户为何会选择它。
+  usage_reason_en: 'Inference: if tern wires workspace context directly into the terminal, it could remove
+    the step of copying paths and re-pasting context between windows; however, the candidate does not
+    state which files it takes, what actions it performs, or what it delivers, so why users would choose
+    it cannot be confirmed.'

@@ -40,3 +40,54 @@
   usage_reason_en: 'Inference: Descript places reframing and object erasure inside the editing workflow,
     so users can fix footage before publishing without exporting to separate VFX software or scheduling
     a reshoot; content teams under delivery pressure would choose it when flaws appear.'
+- id: req-full-descript-expand-frame-erase-2026-12-22
+  project_slug: descript-expand-frame-erase
+  level: full
+  reviewed_at: '2026-12-22T03:48:27Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决成片前构图偏差和画面杂物的需求，旧做法是重拍或转交专业后期，痛点具体且交付目标明确；但公开材料仅描述通用剪辑能力，未直接展示该场景的用户抱怨，属工作流结构推理。
+    evidence_ids:
+    - ev-96254208e4c2ab3f
+    - ev-ed25b220703f237f
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有产品功能说明与免费试用入口，没有用户反馈、客户案例或采用数据，无法判断剪辑师与内容团队是否已形成该场景共识。
+    evidence_ids:
+    - ev-3456bbbca262fddf
+    - ev-e0d3e9e715119f59
+  - gate: model
+    status: insufficient
+    reason: 公开页面仅写“Try it free”，未披露重新构图与物体擦除的定价、计费方式或付费路径，买方与收入模式尚不明确；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-bfffa6b1ffde1368
+    - ev-51856ee201bf06ef
+  - gate: truth
+    status: insufficient
+    reason: 未提供擦除与扩展画面的实测结果、失败边界或人工复核要求，交付确定性待核验；公开材料也未说明该功能是否贴近剪辑第一性目标。
+    evidence_ids:
+    - ev-ad9082387c28eb2f
+    - ev-823183876b1681ce
+  next_validation: 收集 Descript 官方定价页及该功能的公开演示与用户评价，核验计费方式、输出质量及人工复核边界。
+  market: ''
+  job: 视频剪辑师或内容营销团队在成片交付前处理已有素材时，发现构图偏差或画面杂物，需要在不重拍的前提下重新构图并擦除物体，导出可发布成片。
+  job_en: Video editors or content marketing teams handling existing footage before delivery, when framing
+    is off or unwanted objects appear, need to reframe and erase objects without a reshoot and export
+    a publishable cut.
+  pain: 公开材料只说明 Descript 提供剪辑、字幕、音频清理与发布一体化工具，未直接描述构图偏差或画面杂物的用户抱怨；按工作流结构推理，这类瑕疵通常意味着重拍、重新布景或转交专业后期，增加时间成本并可能错过发布窗口。
+  pain_en: Public material only describes Descript as an all-in-one capture, edit, transcribe and publish
+    tool and does not directly document user complaints about framing errors or unwanted objects; by workflow
+    inference, such flaws usually mean a reshoot, resetting the scene or handing off to specialist post-production,
+    adding time and cost and risking a missed publishing window.
+  current_alternative: 重拍素材、请后期人员用专业特效软件逐帧修补，或直接放弃该镜头；公开材料未展示 Descript 用户实际如何绕过这些旧做法。
+  current_alternative_en: Reshooting footage, hiring post-production staff to patch frames in specialist
+    VFX software, or abandoning the shot; public material does not show how Descript users actually work
+    around these old practices.
+  usage_reason: 推断：Descript 把重新构图和物体擦除放进文本式剪辑流程，用户无需导出到另一套特效软件或安排重拍，就能在发布前直接修正画面，因此赶交付的内容团队会在发现瑕疵时选择它；公开材料尚无用户反馈证实这一动机。
+  usage_reason_en: 'Inference: Descript places reframing and object erasure inside its text-based editing
+    workflow, so users can fix footage before publishing without exporting to separate VFX software or
+    scheduling a reshoot; content teams under delivery pressure would choose it when flaws appear, though
+    no public user feedback yet confirms this motive.'

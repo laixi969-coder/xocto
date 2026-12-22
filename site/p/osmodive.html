@@ -83,30 +83,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-21</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 商业验证 · 2026-12-22</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>手动操作应用、键盘快捷键、AppleScript 或 RPA 脚本，以及只输出文本建议的聊天式 AI 助手；材料未说明 osmodive 具体替代其中哪一步。</dd></div>
+      <div><dt>替代了什么</dt><dd>用户目前手动操作应用、使用键盘快捷键或脚本/RPA；公开材料将 OpenAI Skydive 列为对标替代，但未说明 osmodive 具体替代其中哪一步。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是语音代理开始直接操作桌面应用，并允许用户选择云端或本地模型。切入可从跨应用录入、重复性后台操作或客服工单处理入手，卖可审计的任务执行结果；但当前项目尚未证明具体行业场景和付费路径。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较手动逐步点击或编写脚本，用户用一句语音指令即可让代理直接执行点击、输入和滚动，省去自己定位控件和重复输入的动作；已持有 Claude、ChatGPT 订阅或本地模型的用户无需另购模型即可试用，因此会在重复性桌面操作场景下选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 osmodive 公开代码仓库 仓库的 README、Releases 说明与 issue/discussion，收集具体任务示例、权限与人工确认机制、失败处理方式及可复现实测记录。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较手动逐项点击输入，osmodive 通过语音指令让代理直接执行点击、输入和滚动，减少用户定位控件与切换窗口的步骤；已持有 Claude/ChatGPT 计划或本地模型的 macOS 用户，在需要免手动完成多步桌面操作时可能选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 osmodive 公开代码仓库 仓库的 README、issue 与 discussion，收集具体任务示例、权限与人工确认机制、失败处理方式及可复现实测结果。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>macOS 用户（早期 Windows 版本）在桌面处理跨应用的多步操作时，用语音下达指令，让代理在应用界面中点击、输入和滚动，从而完成一项具体任务，而不必自己逐步操作。</p>
-      <p>公开材料只说明代理能操作界面，未给出用户抱怨或案例；从工作流结构推断，痛点是跨应用多步操作需要反复切换窗口、手动点击和输入，且现有 AI 助手只能给建议、不能直接落到界面动作上。</p>
-      <strong>值得试用</strong>
+      <p>macOS 用户（早期 Windows 版本）在桌面处理跨应用的多步操作时，用语音下达指令，让代理在应用界面中点击、输入和滚动，完成一项具体任务。</p>
+      <p>公开材料只说明代理能操作界面，未给出用户抱怨或案例；从工作流结构推断，痛点是跨应用多步操作需要人工反复切换窗口、定位控件并逐项输入，且现有模型计划无法直接驱动桌面界面。</p>
+      <strong>值得深入研究</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决的需求是让用户用语音驱动代理在桌面应用中完成多步点击、输入与滚动；痛点在于跨应用操作需反复切换窗口和手动输入，而聊天式助手只能给建议不能执行。公开材料确认了输入（语音）、动作（点击/输入/滚动）与交付（完成界面操作）的闭环，属工作流结构推理，尚无用户反馈佐证。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较手动逐步点击或编写脚本，用户用一句语音指令即可让代理直接执行点击、输入和滚动，省去自己定位控件和重复输入的动作；已持有 Claude、ChatGPT 订阅或本地模型的用户无需另购模型即可试用，因此会在重复性桌面操作场景下选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 osmodive 公开代码仓库 仓库的 README、Releases 说明与 issue/discussion，收集具体任务示例、权限与人工确认机制、失败处理方式及可复现实测记录。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决跨应用多步桌面操作需人工逐项点击输入的需求，痛点是重复定位控件与切换窗口；公开材料确认语音驱动代理点击、输入、滚动，旧替代为手动操作、脚本或 OpenAI Skydive。这是工作流结构推理，尚无用户反馈或成功率量化验证。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较手动逐项点击输入，osmodive 通过语音指令让代理直接执行点击、输入和滚动，减少用户定位控件与切换窗口的步骤；已持有 Claude/ChatGPT 计划或本地模型的 macOS 用户，在需要免手动完成多步桌面操作时可能选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 osmodive 公开代码仓库 仓库的 README、issue 与 discussion，收集具体任务示例、权限与人工确认机制、失败处理方式及可复现实测结果。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -114,28 +114,28 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决的需求是让用户用语音驱动代理在桌面应用中完成多步点击、输入与滚动；痛点在于跨应用操作需反复切换窗口和手动输入，而聊天式助手只能给建议不能执行。公开材料确认了输入（语音）、动作（点击/输入/滚动）与交付（完成界面操作）的闭环，属工作流结构推理，尚无用户反馈佐证。</p>
+          <p>它解决跨应用多步桌面操作需人工逐项点击输入的需求，痛点是重复定位控件与切换窗口；公开材料确认语音驱动代理点击、输入、滚动，旧替代为手动操作、脚本或 OpenAI Skydive。这是工作流结构推理，尚无用户反馈或成功率量化验证。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料仅有仓库与目录页的产品描述，未出现用户评价、客户案例、issue 讨论或持续使用数据；关注度不能替代采用证据，因此场景共识尚未形成。</p>
+          <p>公开材料仅有仓库说明与聚合页转载，未提供用户评价、客户案例、下载或持续使用数据；无法判断语音桌面代理是否形成稳定使用共识，关注度不能替代采用证据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>项目为免费开源，可复用用户已有的 Claude、ChatGPT 订阅、本地模型或 API 密钥，推断成本由模型提供方承担；但公开材料未披露任何付费路径、赞助或商业交付方式，属判断而非已验证事实。</p>
+          <p>项目免费开源，可复用用户已有的 Claude/ChatGPT 计划、本地模型或 API 密钥，但未披露定价、付费路径或商业交付方式；谁付钱及能否形成可重复收入仍是判断而非已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>材料未说明代理的操作权限范围、人工确认节点、失败回滚与跨平台一致性，语音指令到界面动作的确定性交付无法核对；早期 Windows 版本也提示成熟度有限。</p>
+          <p>公开材料未说明代理操作界面的权限范围、人工确认、失败回滚和跨平台一致性；语音驱动点击输入涉及误操作风险，承诺能否确定性交付尚无法核对。</p>
         </article>
       </div>
     </details>
@@ -158,7 +158,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-21。未发现仅限该覆盖范围。 · 2026-12-21</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-22。未发现仅限该覆盖范围。 · 2026-12-22</p>
       </div>
     </div>
   </section>
@@ -184,11 +184,6 @@
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://dive.osmosync.com" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">osmodive</span>
-        <span class="row-desc">开源信息 · osmodive 是面向 macOS 的开源语音控制计算机操作代理，并提供早期 Windows 版本。用户在桌面处理多步操作时，可用语音让代理点击、输入或滚动应用界面；具体任务范围、人工确认方式和交付结果仍待核验。</span>
-        <span class="row-tail">2026-12-17</span>
-      </div></a></li>
       <li><a href="https://github.com/shreyvaughn/osmodive" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">github.com</span>
         <span class="row-desc">用户痛点</span>
@@ -198,6 +193,16 @@
         <span class="row-name">github.com</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://agentsllm.dev/skill/osmodive" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">agentsllm.dev</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://dive.osmosync.com" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">osmodive</span>
+        <span class="row-desc">开源信息 · osmodive 是面向 macOS 的开源语音控制计算机操作代理，并提供早期 Windows 版本。用户在桌面处理多步操作时，可用语音让代理点击、输入或滚动应用界面；具体任务范围、人工确认方式和交付结果仍待核验。</span>
+        <span class="row-tail">2026-12-17</span>
       </div></a></li>
       <li><a href="https://claudeers.com/osmodive" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">claudeers.com</span>
@@ -242,7 +247,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E6%95%88%E7%8E%87">
-        AI + 效率 共 650 个 →
+        AI + 效率 共 661 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -334,7 +339,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4220 个案例 · 178 份生意判断</span>
+    <span>4297 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-22</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

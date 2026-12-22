@@ -39,3 +39,46 @@
   usage_reason: 推断：Noyce 在同一对话内完成代理切换，减少重新整理上下文这一步，适合需要交叉验证或迁移编码代理的开发者。
   usage_reason_en: 'Inference: Noyce switches agents inside one chat, removing the step of reorganizing
     context, which suits developers cross-checking or migrating coding agents.'
+- id: req-full-noyce-2026-12-22
+  project_slug: noyce
+  level: full
+  reviewed_at: '2026-12-22T03:50:16Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者在编码代理间切换时上下文丢失、需重述任务的问题，旧做法是手动复制对话与文件；此为工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-82b5c93969779ebc
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库自述定位，缺少用户反馈、issue 讨论或重复使用证据，尚不能确认开发者已持续采用。
+    evidence_ids:
+    - ev-82b5c93969779ebc
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露付费路径；买方可能是开发者个人或团队，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-82b5c93969779ebc
+  - gate: truth
+    status: insufficient
+    reason: 未说明切换后上下文保留范围与交付确定性，需核验实际交接效果是否可靠。
+    evidence_ids:
+    - ev-82b5c93969779ebc
+  next_validation: 追踪 Noyce 仓库 README 与 issue 中关于切换后上下文保留范围、可复现实测及用户反馈的公开记录。
+  market: ''
+  job: 开发者在同一编码任务中需要比较或切换 Claude Code 与 Codex 时，处理已有对话与代码上下文，继续完成编码任务。
+  job_en: Developers comparing or switching between Claude Code and Codex within one task, handling existing
+    conversation and code context to continue coding.
+  pain: 公开材料仅说明产品定位为在同一对话中切换代理；据此推断，换用另一编码代理通常要重新粘贴上下文、重述任务，容易丢失此前的讨论与修改依据。
+  pain_en: Public material only states the positioning of switching agents within one chat; by inference,
+    switching coding agents usually requires re-pasting context and restating the task, risking loss of
+    prior discussion and change rationale.
+  current_alternative: 手动复制对话与文件内容到新会话，或分别维护两套代理会话。
+  current_alternative_en: Manually copying conversation and file content into a new session, or maintaining
+    two separate agent sessions.
+  usage_reason: 推断：Noyce 在同一对话内完成代理切换，减少重新整理上下文这一步，适合需要交叉验证或迁移编码代理的开发者；尚无用户反馈证实该动机。
+  usage_reason_en: 'Inference: Noyce switches agents inside one chat, removing the step of reorganizing
+    context, which suits developers cross-checking or migrating coding agents; no user feedback yet confirms
+    this motive.'

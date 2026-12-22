@@ -40,3 +40,47 @@
   usage_reason_en: 'Inference: osm runs commands in a sandbox and requires flags to be proven by real
     output, cutting manual re-checking and false-positive triage; bounty or CTF participants who need
     isolated execution and trustworthy results would choose it for that.'
+- id: req-full-osm-2026-12-22
+  project_slug: osm
+  level: full
+  reviewed_at: '2026-12-22T03:50:35Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开证据全部指向眼科诊所与包裹追踪网站，与终端安全代理无关；项目摘要虽描述沙箱执行与输出核验，但没有任何用户痛点、旧流程或替代行为记录，无法还原需求情境。
+    evidence_ids:
+    - ev-eb57966f0662e69f
+    - ev-f0fcd9334c2866c5
+    - ev-b0e915dd2df63262
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 osm 项目自身的仓库 README、发布说明与 issue/discussion，确认其实际功能、沙箱隔离方式与命令授权范围，并核对是否存在与安全研究员工作流相关的公开使用记录。
+  market: ''
+  job: 安全研究员在漏洞赏金、渗透测试或 CTF 中，需要让终端代理在隔离环境里执行探测命令，并从真实命令输出中确认漏洞标记或结果。
+  job_en: Security researchers in bug bounty, pentesting or CTF need a terminal agent to run probing commands
+    in an isolated environment and confirm flags or findings from real command output.
+  pain: 公开材料未提供任何用户痛点证据：既没有研究员对逐条复核输出、代理误报或本机执行风险的抱怨，也没有工作流描述或替代行为记录；现有证据全部指向眼科诊所与包裹追踪网站，与该项目无关。
+  pain_en: 'No public evidence of user pain exists: there is no researcher complaint about manual output
+    re-checking, agent false positives or host-execution risk, and no workflow or workaround record; all
+    collected evidence points to an eye clinic and a package-tracking site unrelated to this project.'
+  current_alternative: 公开材料未记录任何现有替代方式；按任务结构推断，研究员通常会在终端手动运行扫描与利用命令、用脚本记录输出，或把命令交给通用聊天助手后自行复核，但这一推断没有证据支持。
+  current_alternative_en: No current alternative is documented in the public material; by task structure
+    one would infer researchers run scanning and exploitation commands manually in a terminal, log output
+    with scripts, or hand commands to a general chat assistant and verify results themselves, but this
+    inference has no supporting evidence.
+  usage_reason: 无法从公开证据说明用户为何选择它：项目摘要声称沙箱执行与输出核验，但缺少文档、issue、用户反馈或案例来支撑这一因果，因此不构成使用理由。
+  usage_reason_en: 'No usage reason can be grounded in public evidence: the summary claims sandboxed execution
+    and output-verified flags, but there are no docs, issues, user feedback or cases supporting that causal
+    link, so it does not constitute a usage reason.'

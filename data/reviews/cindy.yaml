@@ -1185,3 +1185,45 @@
     task, removing the context-shuttling step; developers who must switch models mid-task for cost, capability
     or availability reasons would choose it. The 1,995 stars and 253 forks show attention only, not sustained
     use.'
+- id: req-full-cindy-2026-12-22
+  project_slug: cindy
+  level: full
+  reviewed_at: '2026-12-22T03:48:05Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“把不同家的写代码助手收进同一工作区，中途换模型，记忆和任务不丢”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 Cindy 公开代码仓库的 issue 与 discussion，以及官网部署文档，确认切换模型时记忆与任务状态的保留机制、人工确认边界与是否有企业部署或订阅定价。
+  market: ''
+  job: 开发者在同一工作区里同时使用多家写代码助手处理同一代码库，并在任务中途切换模型时保留上下文、记忆与未完成的工作。
+  job_en: Developers use coding assistants from multiple vendors in one workspace on the same codebase,
+    and switch models mid-task while keeping context, memory and unfinished work.
+  pain: 公开产品说明指向的痛点是：不同厂商的写代码助手各自持有会话与记忆，切换模型或工具时上下文和任务状态需要人工搬运，长任务容易断档。这是从产品能力反推的工作流结构推理，尚无用户抱怨或案例直接佐证。
+  pain_en: The pain implied by the product description is that each vendor's coding assistant holds its
+    own session and memory, so switching models or tools requires manually moving context and task state,
+    and long tasks break. This is a workflow-structure inference from product capability, not yet backed
+    by user complaints or cases.
+  current_alternative: 公开材料未说明用户当前的具体替代方式；从任务结构推断，常见做法是在各厂商的 IDE 插件或 CLI 之间手动复制粘贴上下文、重述任务，或干脆锁定单一模型。
+  current_alternative_en: Public materials do not state the current alternative; inferred from the task
+    structure, users typically copy-paste context and restate tasks between vendor IDE plugins or CLIs,
+    or simply lock into a single model.
+  usage_reason: 推断：相较手动在多个助手间搬运上下文，Cindy 把多家助手收进同一工作区并在切换模型时保留记忆与任务状态，省去重新粘贴上下文和重述任务这一步；需要跨模型比较输出或按任务阶段换模型的开发者会在长任务中途选择它。
+  usage_reason_en: 'Inference: compared with manually moving context between assistants, Cindy puts multiple
+    assistants in one workspace and preserves memory and task state across model switches, removing the
+    step of re-pasting context and restating the task; developers who compare outputs across models or
+    switch models by task stage would choose it mid-task.'

@@ -333,3 +333,51 @@
     Meeting-Me transcribes and translates bilingually on-device during the call, removing the upload and
     after-the-fact organizing steps, so participants who cannot share audio externally yet hold frequent
     cross-language meetings would choose it.'
+- id: req-full-meeting-me-2026-12-22
+  project_slug: meeting-me
+  level: full
+  reviewed_at: '2026-12-22T03:49:54Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决跨语言会议中实时听懂发言并留存转写的需求，痛点刚性，旧做法是云端助手或会后整理录音；交付闭环可由产品说明还原，属工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-0e564c9119bee246
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 59 增至 102，属关注度信号，不能证明场景被认可；缺少 issue、讨论或用户反馈说明实际使用与持续采用。
+    evidence_ids:
+    - ev-f5ee23e436d9f121
+    - ev-0e564c9119bee246
+  - gate: model
+    status: insufficient
+    reason: 开源免费项目，公开材料未披露定价或付费路径；可能来自本地部署服务或企业支持，属推断而非已验证事实。
+    evidence_ids:
+    - ev-0e564c9119bee246
+  - gate: truth
+    status: insufficient
+    reason: 实时翻译与转写的准确度、延迟及人工确认边界，公开材料未给出可核对结果，无法确认承诺能否确定性交付。
+    evidence_ids:
+    - ev-0e564c9119bee246
+  next_validation: 收集 Meeting-Me 仓库的 issue、讨论或发布说明，核验其本地转写与实时翻译的实测结果及部署文档。
+  market: ''
+  job: 跨语言会议的参会者在会议进行中处理对方发言的实时音频，需要即时获得可读的双语译文与转写，并能在讨论中针对已说内容提问或检索资料，以跟上会议并做出回应。
+  job_en: Participants in cross-language meetings process live speech audio during the meeting, needing
+    readable bilingual translation and transcription in real time and the ability to ask questions or
+    retrieve material about what has been said, so they can follow and respond.
+  pain: 听不懂或跟不上发言会直接打断沟通与决策；会后补听录音或人工整理笔记耗时且滞后。公开材料未提供用户抱怨，此痛点由跨语言会议任务结构推断。
+  pain_en: Failing to follow speech directly interrupts communication and decisions; reviewing recordings
+    or manually organizing notes afterwards is slow and lagging. Public material contains no user complaints;
+    this pain is inferred from the structure of the cross-language meeting task.
+  current_alternative: 使用云端会议助手或付费同传服务，或会后人工整理录音与笔记；产品自述定位为 Cluely 的免费替代，说明旧做法是付费云端助手。
+  current_alternative_en: Cloud meeting assistants or paid simultaneous interpretation services, or manually
+    organizing recordings and notes afterwards; the product describes itself as a free Cluely alternative,
+    indicating the old approach is a paid cloud assistant.
+  usage_reason: 推断：相较云端助手需上传音频并订阅，Meeting-Me 在会议进行中于本机完成转写与双语翻译，省去上传音频和会后整理录音的步骤，因此对音频不便外传、又常开跨语言会议的 macOS
+    参会者更有吸引力。
+  usage_reason_en: 'Inference: compared with cloud assistants that require audio upload and a subscription,
+    Meeting-Me transcribes and translates bilingually on-device during the meeting, removing the upload
+    and post-meeting recording cleanup steps, which appeals to macOS participants who cannot share audio
+    externally yet hold frequent cross-language meetings.'

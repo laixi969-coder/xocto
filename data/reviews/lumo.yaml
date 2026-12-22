@@ -402,3 +402,46 @@
     choose it to keep data inside the network boundary. But public evidence only supports an encrypted
     chat-assistant form, with no developer-workflow adoption or feedback showing which step it removes
     versus the old approach.'
+- id: req-full-lumo-2026-12-22
+  project_slug: lumo
+  level: full
+  reviewed_at: '2026-12-22T03:49:52Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开证据只支持 Lumo 是 Proton 的隐私优先加密聊天助手，未出现多 Agent 协作、插件扩展或私有部署的任何说明，候选摘要描述的任务与痛点缺少公开事实支撑，价值结构无法还原。
+    evidence_ids:
+    - ev-097fadac060249d9
+    - ev-44d6d1de48d4ac04
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 lumo 官网产品页与文档，确认是否公开多 Agent 协作、插件与私有部署能力说明，以及对应的定价页或客户案例。
+  market: ''
+  job: 数据敏感团队的软件工程师或 DevOps 工程师，在本机或内网处理含敏感数据的推理任务时，希望用本地模型加插件连接内部工具与数据源，搭出一套数据不出网络边界的多 Agent 协作流，并交付可运行的内网工作流。
+  job_en: Software or DevOps engineers on data-sensitive teams who, when handling sensitive-data reasoning
+    tasks on a local machine or intranet, want to wire local models plus plugins to internal tools and
+    data sources into a multi-agent workflow that never leaves the network boundary, and deliver a runnable
+    intranet workflow.
+  pain: 公开材料只说明 Lumo 是 Proton 的隐私优先 AI 助手，主打无日志与零访问加密；并未记录开发者搭建内网多 Agent 流时的具体痛点、发生频率或不采用的代价，候选摘要中的痛点描述没有对应证据。
+  pain_en: Public materials only describe Lumo as Proton's privacy-first AI assistant with no-logs and
+    zero-access encryption; they record no concrete pain, frequency, or cost of not solving the intranet
+    multi-agent workflow problem, and the candidate summary's pain claims have no supporting evidence.
+  current_alternative: 公开材料未说明开发者目前如何完成内网 Agent 编排，也未说明 Lumo 替代了什么旧做法；现有证据只显示它是一个需登录的加密聊天助手。
+  current_alternative_en: Public materials do not show how developers currently orchestrate intranet agents
+    or what Lumo replaces; the evidence only shows a sign-in-gated encrypted chat assistant.
+  usage_reason: 推断：若用户确实需要数据不出边界的推理，零访问加密与无日志政策可能成为选择理由；但公开材料未说明它如何减少搭建内网 Agent 流的某一步负担，也未说明哪类用户会因此选用。
+  usage_reason_en: 'Inference: if users truly need inference that stays inside the boundary, zero-access
+    encryption and a no-logs policy could be a reason to choose it; but public materials do not show which
+    step of building an intranet agent workflow it removes, nor which users would pick it for that.'

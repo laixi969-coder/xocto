@@ -431,3 +431,53 @@
     tests and diffing behaviour by hand; backend or platform engineers migrating a legacy codebase with
     strict parity requirements would therefore pick it at the start of a migration. Public materials do
     not yet include user feedback confirming this motivation.'
+- id: req-full-go-anything-2026-12-22
+  project_slug: go-anything
+  level: full
+  reviewed_at: '2026-12-22T03:49:20Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决存量代码库迁往 Go 时逐段翻译并核对行为一致性的需求；公开说明支持逐段翻译、每步对比原行为、覆盖十余种源语言，结构上可还原输入—动作—交付闭环，痛点刚性来自迁移回归风险，但属工作流推理，缺用户痛点与采用证据。
+    evidence_ids:
+    - ev-a2581c62eeaecf0b
+    - ev-0234651c5390785f
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库星标从 503 增至 533，说明开发者社区持续关注，但星标只反映关注度，不能证明目标工程师已把它用于实际迁移或形成持续使用；缺少 issue、讨论或客户案例说明强场景与替代旧流程。
+    evidence_ids:
+    - ev-a2581c62eeaecf0b
+    - ev-0234651c5390785f
+  - gate: model
+    status: insufficient
+    reason: 公开材料只有产品说明与仓库星标，未披露定价、付费主体或采购路径；可能由使用该工具的工程团队以 to B 方式付费，也可能是开源免费加托管服务，这是判断而非已验证事实，缺收入与单位经济证据。
+    evidence_ids:
+    - ev-a2581c62eeaecf0b
+  - gate: truth
+    status: insufficient
+    reason: 公开说明承诺每步与原始行为对比校验并交付经一致性检查的 Go 版本，但未提供可复现的迁移结果、测试覆盖范围或人工审阅边界；边界情况仍需人工审阅，交付确定性尚缺公开验证。
+    evidence_ids:
+    - ev-a2581c62eeaecf0b
+    - ev-0234651c5390785f
+  next_validation: 追踪 go-anything 公开仓库的 issue 与 discussion，收集实际迁移案例、失败边界与人工审阅记录，确认交付确定性与使用场景。
+  market: ''
+  job: 后端或平台工程师在需要把现有 TypeScript、Python 等代码库迁往 Go 时，逐段处理原代码，完成翻译并核对行为一致性，最终交付可运行的 Go 版本。
+  job_en: Backend or platform engineers migrating an existing TypeScript, Python, or other codebase to
+    Go process the source piece by piece, translate it, and verify behavioral parity to deliver a working
+    Go version.
+  pain: 公开材料未提供用户抱怨或案例；从工作流结构推断，跨语言重写需要逐段翻译并反复比对边界行为，手工迁移耗时且容易遗漏语义差异，不解决则迁移周期长、回归风险高。
+  pain_en: Public materials contain no user complaints or cases; inferred from workflow structure, cross-language
+    rewrites require piecewise translation and repeated behavioral comparison, so manual migration is
+    slow and prone to semantic gaps, leaving long migration cycles and regression risk.
+  current_alternative: 公开材料未说明用户当前做法；结构上常见替代是人工逐文件重写、借助通用代码生成工具或 LLM 翻译后再靠测试与人工审阅兜底。
+  current_alternative_en: Public materials do not describe current practice; structurally, common alternatives
+    are manual file-by-file rewriting, generic code-generation tools, or LLM translation followed by tests
+    and manual review.
+  usage_reason: 推断：相较人工重写或通用翻译后集中测试，产品在每一步翻译后立即与原始行为对比校验，把“事后发现语义偏差再回查”的负担前移到逐段环节，因此需要控制迁移回归风险的后端或平台工程师会在迁移存量代码库时选择它。
+  usage_reason_en: 'Inference: compared with manual rewriting or generic translation followed by batch
+    testing, the product checks each translated piece against the original behavior immediately, moving
+    the burden of discovering semantic drift from after-the-fact debugging to each step, so backend or
+    platform engineers controlling migration regression risk would choose it when migrating an existing
+    codebase.'

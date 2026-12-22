@@ -174,3 +174,47 @@
   usage_reason_en: 'Inference: if kelvin truly reads and writes KiCad 10 projects and passes project data
     to agents via MCP, it would remove manual export and re-entry of design data, so engineers wanting
     AI in revision work might try it; the public evidence does not show this action actually works.'
+- id: req-full-kelvin-2-2026-12-22
+  project_slug: kelvin-2
+  level: full
+  reviewed_at: '2026-12-22T03:49:39Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决硬件工程师编辑 KiCad 10 工程并让 AI 代理读取设计数据的任务，但全部引用证据都是开尔文温度单位的百科与词典条目，与 PCB 设计无关，既无痛点也无替代行为，连需求与痛点都写不出来。
+    evidence_ids:
+    - ev-7557ee4937a7115a
+    - ev-f108d119212233fc
+    - ev-7777cb10a693b069
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 抓取 kelvin 项目自身的仓库 README、release 说明与 issue/discussion，确认其实际支持的 KiCad 10 读写与 MCP 编辑动作，替换当前误配的温度单位词条证据。
+  market: ''
+  job: 硬件工程师在修改或新建电路板设计时，打开并编辑 KiCad 10 工程文件，完成原理图与版图调整并保存回原格式；或在让 AI 代理协助检查、修改设计时，通过 MCP 服务器把工程数据交给代理处理。
+  job_en: Hardware engineers open and edit KiCad 10 project files to revise schematics and layouts and
+    save back in the original format, or hand project data to an AI agent via an MCP server for review
+    and modification.
+  pain: 公开材料未提供任何用户痛点证据：现有证据全部是“开尔文”温度单位的百科与词典条目，与 PCB 设计无关，无法说明工程师在改版或 AI 辅助检查中具体卡在哪一步。
+  pain_en: 'No user-pain evidence exists in the public material: every cited source is an encyclopedia
+    or dictionary entry about the kelvin temperature unit, unrelated to PCB design, so it cannot show
+    where engineers are blocked during revision or AI-assisted review.'
+  current_alternative: 公开材料未记录任何现有替代方式；从任务结构看，工程师通常继续在 KiCad 等 EDA 软件中手工编辑，AI 辅助多停留在对话窗口并靠人工复制设计信息，但这只是推断，无引用支撑。
+  current_alternative_en: The public material records no current alternative; structurally, engineers
+    would keep editing manually in EDA tools such as KiCad with AI help confined to chat windows and design
+    data copied by hand, but this is inference without citation.
+  usage_reason: 无法给出有依据的使用理由：材料未说明 kelvin 实际能完成哪些编辑动作、MCP 服务器暴露哪些能力，也未说明相较手工编辑减少了哪一步负担，因此无法判断哪类用户会在什么情况下选择它。
+  usage_reason_en: 'No grounded usage reason can be given: the material does not state which editing actions
+    kelvin actually performs or what the MCP server exposes, nor which manual step it removes, so it is
+    impossible to say which users would choose it and when.'

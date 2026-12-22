@@ -234,3 +234,56 @@
     data is fed in the user gets a structured diagnosis in one pass, removing repeated prompt assembly
     and cross-table comparison; SEO specialists or site owners already using Claude would try it first
     during a traffic incident.'
+- id: req-full-seo-skills-2026-12-22
+  project_slug: seo-skills
+  level: full
+  reviewed_at: '2026-12-22T03:51:13Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决流量下跌时逐页排查 GSC 索引丢失与关键词诊断的需求；公开说明显示技能包覆盖审计、索引与关键词研究，痛点刚性来自排查窗口紧与手工比对负担，交付为结构化诊断结论，属工作流结构推理而非用户采用证据。
+    evidence_ids:
+    - ev-40f105e188f3340e
+  - gate: consensus
+    status: insufficient
+    reason: 仓库 star 从 246 升至 285 后回落至 281，说明社区关注存在但非持续增长；star 只反映关注度，缺少 issue、discussion 或用户反馈证明目标 SEO
+      用户实际部署并持续使用。
+    evidence_ids:
+    - ev-40f105e188f3340e
+    - ev-84598ab70b388a17
+    - ev-6946a044d9eb6e23
+  - gate: model
+    status: insufficient
+    reason: 仓库为开源技能包，仅提及可选 Ryze AI 访问，未见定价页或付费记录；钱可能来自 Ryze AI 的 to B 订阅或增值服务，这是判断而非已验证事实，缺少付费路径证据。
+    evidence_ids:
+    - ev-40f105e188f3340e
+  - gate: truth
+    status: insufficient
+    reason: 公开材料只给出功能概述，缺少部署文档、可复现实测或 issue 记录来证明审计与索引诊断能稳定交付，也未说明人工复核与安全边界。
+    evidence_ids:
+    - ev-40f105e188f3340e
+    - ev-79905fa8e6542323
+  next_validation: 追踪该仓库的 issue、discussion 与 README 更新，确认是否有 SEO 用户报告实际部署、替代的旧流程及诊断结果。
+  market: ''
+  job: SEO 专员或独立站长在站点自然流量异常下跌或索引覆盖骤降时，导出 Search Console 的索引与查询数据，逐页排查索引丢失、定位技术根因并做关键词诊断，最终形成可执行的修复清单。
+  job_en: An SEO specialist or solo site owner, when organic traffic or index coverage drops, pulls Search
+    Console index and query data, page-by-page diagnoses indexing loss and technical root causes, and
+    produces an actionable fix list.
+  pain: 公开材料只说明该技能包覆盖 GSC 审计、流量下跌、索引与关键词研究，未直接给出用户抱怨；从工作流结构推断，痛点在于 GSC 界面按维度切分、逐页比对索引状态与查询变化是重复的手工劳动，且流量下跌时排查窗口紧、漏检代价高。
+  pain_en: Public materials only state the skill pack covers GSC audits, traffic drops, indexing and keyword
+    research, with no direct user complaints; by workflow inference, the pain is that GSC splits data
+    by dimension, so page-by-page comparison of index status and query shifts is repetitive manual work,
+    and during a traffic drop the diagnosis window is tight and missed issues are costly.
+  current_alternative: 旧做法是人工在 Search Console 各报表间切换导出、用表格比对索引与查询变化，或依赖 Ahrefs、Semrush 等付费 SEO 工具的站点审计模块，再自行整理结论。
+  current_alternative_en: The old approach is manually switching between Search Console reports, exporting
+    and comparing index and query changes in spreadsheets, or relying on paid SEO suites such as Ahrefs
+    or Semrush audit modules and then writing up conclusions by hand.
+  usage_reason: 推断：相较人工逐表比对，该技能包把审计、索引检查与关键词研究固化为 Claude 可执行的固定流程，用户只需喂入站点数据即可得到结构化诊断结论，省去在多个报表间切换和自行组织排查步骤的负担；已在用
+    Claude 处理 SEO 数据、希望把重复排查步骤脚本化的 SEO 专员或独立站长会在流量异常时选择它。
+  usage_reason_en: 'Inference: versus manual report-by-report comparison, the skill pack encodes audits,
+    indexing checks and keyword research as a fixed Claude-executable workflow, so users feed in site
+    data and get a structured diagnosis, removing the burden of switching between reports and organizing
+    the diagnostic steps themselves; SEO specialists or solo site owners already using Claude on SEO data
+    who want repetitive checks scripted would pick it during a traffic anomaly.'

@@ -82,29 +82,29 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-21</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-22</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>人工审核照片、委托第三方身份核验服务商，或直接调用 FaceOnLive 等检测接口。</dd></div>
+      <div><dt>替代了什么</dt><dd>人工审核照片、采购第三方身份核验服务商，或直接调用 FaceOnLive 等检测接口并自行编写对接代码。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势：深度伪造检测正从独立演示走向可嵌入业务系统的接口组件。切入：从远程开户、保险理赔等需要核验人像的环节进入，卖检测结果而非工具；但当前仓库只是第三方接口的封装，需先确认检测准确率与责任边界。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较人工目视或直接对接原始接口，该客户端把检测调用封装为 Node.js 代码，减少开发者对接第三方检测服务时的集成步骤，因此需要快速接入检测能力的开发团队会选用它。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较人工目视或直接对接原始接口，该客户端把检测调用封装为 Node.js 代码并内嵌检测组件，减少开发者对接第三方检测服务时的集成步骤，因此需要快速接入检测能力的开发团队会在自建核验流程时选用它。</dd></div>
       <div><dt>风险与下一步核验</dt><dd>收集该仓库 README 或 FaceOnLive 官方文档中关于检测准确率、误报处理与人工复核边界的公开说明。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>身份核验或风控人员在远程开户、理赔等场景收到用户上传的人像照片时，需要判断照片是否为深度伪造并取得可核对的检测结果。</p>
-      <p>公开说明指向深度伪造检测需求；人工目视难以识别高质量伪造，误判会带来冒名开户或骗保损失，自建检测模型成本高。此为结构推理，尚无客户案例或用户反馈佐证。</p>
+      <p>身份核验或风控人员在远程开户、理赔等环节收到用户上传的人像照片时，需要判断照片是否为深度伪造并取得可核对的检测结果；同时 Node.js 开发者需要把这类检测能力接入自己的服务。</p>
+      <p>公开材料显示该仓库提供深度伪造检测与人脸搜索组件，但未给出用户痛点陈述；从任务结构推断，人工目视难以识别高质量伪造人像，误判会导致冒名开户或骗保损失，而自建检测模型成本高。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决远程身份核验中判断人像是否深度伪造的需求，误判会造成冒名开户或骗保损失，痛点具体；公开说明可还原调用检测并取得结果的闭环，属结构推理。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较人工目视或直接对接原始接口，该客户端把检测调用封装为 Node.js 代码，减少开发者对接第三方检测服务时的集成步骤，因此需要快速接入检测能力的开发团队会选用它。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决远程身份核验中判断人像是否深度伪造的需求，误判会造成冒名开户或骗保损失，痛点具体；该判断基于任务结构推理，仓库仅提供检测组件说明，无用户痛点陈述。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较人工目视或直接对接原始接口，该客户端把检测调用封装为 Node.js 代码并内嵌检测组件，减少开发者对接第三方检测服务时的集成步骤，因此需要快速接入检测能力的开发团队会在自建核验流程时选用它。</p></div>
         <div><span class="field-k">会改变判断的未知</span><p>收集该仓库 README 或 FaceOnLive 官方文档中关于检测准确率、误报处理与人工复核边界的公开说明。</p></div>
       </div>
       <div class="gate-audit">
@@ -113,21 +113,24 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决远程身份核验中判断人像是否深度伪造的需求，误判会造成冒名开户或骗保损失，痛点具体；公开说明可还原调用检测并取得结果的闭环，属结构推理。</p>
+          <p>它解决远程身份核验中判断人像是否深度伪造的需求，误判会造成冒名开户或骗保损失，痛点具体；该判断基于任务结构推理，仓库仅提供检测组件说明，无用户痛点陈述。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仅有仓库 68 个收藏等关注度信号，未见核验机构或开发者的采用、评价或案例，无法判断场景共识。</p>
+          <p>仅有仓库关注度（约 66–68 星），未见核验机构或开发者的采用、评价或案例，无法判断场景共识是否形成。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/AhmedYacine5/deepfake-detector-api-js" target="_blank" rel="noopener">deepfake-detector-api-js · 2026-12-15 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>未披露定价与付费路径；检测能力来自 FaceOnLive，收费可能由上游接口方掌握，这是判断而非事实。</p>
+          <p>未披露定价与付费路径；检测能力来自 FaceOnLive，收费可能由上游接口方掌握，这是判断而非已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-21。未发现仅限该覆盖范围。 · 2026-12-21</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-22。未发现仅限该覆盖范围。 · 2026-12-22</p>
       </div>
     </div>
   </section>
@@ -226,7 +229,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1246 个 →
+        AI + 开发 共 1262 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +321,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4220 个案例 · 178 份生意判断</span>
+    <span>4297 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-22</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

@@ -413,3 +413,52 @@
     GPU, so users can start a conversation without connectivity and without uploading voice or text to
     a third-party server; Android users in airplane mode, on weak networks, or handling sensitive content
     would therefore choose it in those situations, though no public user feedback yet confirms this motive.'
+- id: req-full-tensorfold-android-2026-12-22
+  project_slug: tensorfold-android
+  level: full
+  reviewed_at: '2026-12-22T03:51:31Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是断网或隐私敏感场景下 Android 用户仍要完成对话问答的需求，痛点在于云端对话离线不可用、敏感文本上传有顾虑；公开事实显示引擎支持 Vulkan 本地推理（ev-7070585b520aeb56、ev-52836f1ff164b1c3），交付闭环可确定，此为工作流结构推理，尚无用户抱怨或采用数据。
+    evidence_ids:
+    - ev-7070585b520aeb56
+    - ev-52836f1ff164b1c3
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有引擎仓库与发布说明（ev-7070585b520aeb56、ev-52836f1ff164b1c3），未见目标用户讨论、评价或持续使用记录；社区是否形成强场景共识无法从现有证据判断。
+    evidence_ids:
+    - ev-7070585b520aeb56
+    - ev-52836f1ff164b1c3
+  - gate: model
+    status: insufficient
+    reason: App 为 AGPL-3.0、引擎为 Apache 2.0，公开材料未见定价、付费主体或采购记录（ev-7070585b520aeb56）；钱可能来自个人订阅或企业授权，这是判断而非已验证事实，存在仅靠开源与融资叙事的风险。
+    evidence_ids:
+    - ev-7070585b520aeb56
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未给出手机端 Qwen4-35B 的实际运行速度、内存占用、机型兼容清单或安全边界说明（ev-52836f1ff164b1c3），承诺能否在普通 Android 设备上确定性交付尚缺可复现证据。
+    evidence_ids:
+    - ev-52836f1ff164b1c3
+  next_validation: 追踪 TensorFold 公开代码仓库 仓库的 issue、discussion 与 release notes，收集 Android 端机型兼容、实测速度与用户反馈的公开记录。
+  market: ''
+  job: Android 用户在无网络或不便联网的场景（如飞行、地铁、野外、涉密办公）下，打开 TensorFold App，用语音或文字与手机 GPU 本地运行的 Qwen4-35B 模型对话，完成问答、写作或资料整理，且对话内容不出设备。
+  job_en: An Android user in an offline or privacy-sensitive situation (flight, subway, field work, confidential
+    office) opens the TensorFold app and talks to a Qwen4-35B model running on the phone GPU via voice
+    or text to get answers, drafting or summarization, with conversation data never leaving the device.
+  pain: 公开材料只说明引擎支持 Metal/CUDA/Vulkan 本地推理（ev-7070585b520aeb56、ev-52836f1ff164b1c3），未记录用户抱怨；痛点属结构推理：云端对话在断网时不可用，且把敏感文本上传第三方存在泄露顾虑，用户要么放弃使用要么改用不合适的替代。
+  pain_en: 'Public materials only state the engine supports local inference on Metal/CUDA/Vulkan (ev-7070585b520aeb56,
+    ev-52836f1ff164b1c3) and record no user complaints; the pain is structural inference: cloud chat is
+    unusable offline and uploading sensitive text to a third party raises leak concerns, so users either
+    give up or fall back to poor substitutes.'
+  current_alternative: 公开材料未记录用户现有做法；结构上可推断的替代是：断网时无可用对话工具，隐私场景下改用云端聊天机器人并接受数据上传，或退回到手机自带离线词典、笔记与搜索。
+  current_alternative_en: 'Public materials do not record current user behavior; structurally inferable
+    alternatives are: no usable chat tool when offline, cloud chatbots that require uploading data in
+    privacy-sensitive cases, or falling back to built-in offline dictionaries, notes and search.'
+  usage_reason: 推断：相较云端聊天机器人，产品把推理放到手机 GPU 本地完成，用户无需联网即可发起对话，也无需把敏感文本交给第三方服务器，因此断网或处理敏感材料的 Android 用户会在这些情况下选择它；公开材料尚无用户反馈证实这一动机。
+  usage_reason_en: 'Inference: compared with cloud chatbots, the product runs inference locally on the
+    phone GPU, so users can start a conversation without a network and without handing sensitive text
+    to a third-party server; Android users who are offline or handling sensitive material would therefore
+    choose it, though no public user feedback yet confirms this motive.'

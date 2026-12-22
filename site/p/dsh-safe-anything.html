@@ -82,29 +82,29 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-20</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-22</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>开发者通常依赖代码托管平台的密钥扫描、依赖审计工具、云配置检查器或人工审查，并在多个工具间切换；公开材料未说明这些替代方式在 agent 配置检查上的覆盖情况。</dd></div>
+      <div><dt>替代了什么</dt><dd>开发者通常依赖代码托管平台的密钥扫描、依赖审计工具、云配置检查器或人工审查，并在多个工具间切换。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是 AI agent 开始接入开发环境，安全扫描从独立 CI 环节前移到 agent 配置现场；切入可做面向特定云平台或合规要求的扫描规则与修复建议，而非通用扫描器。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：若扫描能通过 MCP 工具在 DeepSeek Harness 内直接运行并返回双语面板结果，开发者可在配置 agent 的同一现场完成检查，减少切换到独立扫描工具和复制配置的步骤；公开材料未说明结果准确性或修复闭环。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：若扫描能在 DeepSeek Harness 内通过 MCP 工具直接运行并返回面板结果，开发者可在配置 agent 的同一现场完成检查，减少切换独立扫描工具和复制配置的步骤；公开材料未说明结果准确性或修复闭环。</dd></div>
       <div><dt>风险与下一步核验</dt><dd>收集 safe-anything 仓库的 issue、讨论或发布记录，确认扫描规则、误报反馈和用户实际使用情况。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>开发者在 DeepSeek Harness 中配置 AI agent 或提交代码前，用 MCP 扫描工具检查代码、密钥、移动与云配置、漏洞依赖及 agent 设置，以在提交或部署前发现并处理不安全项。</p>
-      <p>公开材料只说明产品能扫描这些对象，未提供用户抱怨或事故数据；从工作流结构推断，密钥泄露、漏洞依赖和不安全的 agent 配置若在提交或部署前未被发现，事后修复成本更高，且 agent 配置本身是新出现的检查对象。</p>
+      <p>开发者在 DeepSeek Harness 中配置 AI agent 或提交代码前，扫描代码、密钥、移动与云配置、漏洞依赖及 agent 设置，以发现并处理不安全项。</p>
+      <p>密钥泄露、漏洞依赖和不安全的 agent 配置可能在提交或部署前未被发现，事后修复成本更高；公开材料未提供用户抱怨或事故数据，痛点强度属结构推理。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决开发者在提交代码或配置 AI agent 前发现密钥、漏洞依赖和不安全设置的需求；不检查可能导致泄露或错误配置，结构上成立，但公开材料未提供用户抱怨或事故数据。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：若扫描能通过 MCP 工具在 DeepSeek Harness 内直接运行并返回双语面板结果，开发者可在配置 agent 的同一现场完成检查，减少切换到独立扫描工具和复制配置的步骤；公开材料未说明结果准确性或修复闭环。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决开发者在提交代码或配置 AI agent 前发现密钥、漏洞依赖和不安全设置的需求；不检查可能导致泄露或错误配置，结构上成立。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：若扫描能在 DeepSeek Harness 内通过 MCP 工具直接运行并返回面板结果，开发者可在配置 agent 的同一现场完成检查，减少切换独立扫描工具和复制配置的步骤；公开材料未说明结果准确性或修复闭环。</p></div>
         <div><span class="field-k">会改变判断的未知</span><p>收集 safe-anything 仓库的 issue、讨论或发布记录，确认扫描规则、误报反馈和用户实际使用情况。</p></div>
       </div>
       <div class="gate-audit">
@@ -113,21 +113,21 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决开发者在提交代码或配置 AI agent 前发现密钥、漏洞依赖和不安全设置的需求；不检查可能导致泄露或错误配置，结构上成立，但公开材料未提供用户抱怨或事故数据。</p>
+          <p>它解决开发者在提交代码或配置 AI agent 前发现密钥、漏洞依赖和不安全设置的需求；不检查可能导致泄露或错误配置，结构上成立。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库星标从 40 增至 42 只说明关注度，未提供用户反馈、安装量或持续使用证据，不能证明开发者已将其留在工作流。</p>
+          <p>40 个星标只说明关注度，未提供用户反馈、安装量或持续使用证据，不能证明开发者已将其留在工作流。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料未说明付费方或定价；作为开源插件，可能的模式是赞助、企业支持或增值规则包，但这是推断而非已验证事实。</p>
+          <p>公开材料未说明付费方或定价；作为开源插件，可能的模式是赞助、企业支持或增值规则包，但这是推断。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -157,7 +157,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-20。未发现仅限该覆盖范围。 · 2026-12-20</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-22。未发现仅限该覆盖范围。 · 2026-12-22</p>
       </div>
     </div>
   </section>
@@ -226,7 +226,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1246 个 →
+        AI + 开发 共 1262 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +318,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4220 个案例 · 178 份生意判断</span>
+    <span>4297 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-22</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

@@ -40,3 +40,49 @@
   usage_reason_en: 'Inference: compliance staff needing offline reference may choose it as a standalone
     app, but the candidate does not show which step it removes or which verifiable result it improves
     versus existing materials.'
+- id: req-full-ai-security-fundamentals-2026-12-22
+  project_slug: ai-security-fundamentals
+  level: full
+  reviewed_at: '2026-12-22T03:47:30Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决安全与合规人员在离线或隔离环境中查阅 AI 安全、治理、风险与审计材料的需求；痛点是材料分散、更新快且离线无法检索在线资源，只能手工翻 PDF。仓库公开说明其为独立离线学习与参考应用，交付形态可确定，属工作流结构推理，尚无用户抱怨或案例佐证。
+    evidence_ids:
+    - ev-3dd98642b99bf624
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库 72 星这一关注度指标，可说明存在初步兴趣，但无 issue、讨论、评价或使用记录证明具体场景下的持续采用，也未说明卡在感知、场景还是利益环节。
+    evidence_ids:
+    - ev-3dd98642b99bf624
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未披露定价、机构采购或商业路径；可能由企业安全团队自建部署或培训预算承担，但这是判断而非已验证事实，缺少付费方证据。
+    evidence_ids:
+    - ev-3dd98642b99bf624
+  - gate: truth
+    status: insufficient
+    reason: 公开材料只有一句产品定位，未提供课程目录、审计材料样例或离线交付演示，无法核对内容覆盖度与承诺能否确定发生；安全与合规内容还需核对是否标注来源与版本。
+    evidence_ids:
+    - ev-3dd98642b99bf624
+  next_validation: 追踪该仓库 README、课程目录与示例审计材料，确认离线内容覆盖范围、来源标注与可核验交付。
+  market: ''
+  job: 安全与合规人员在无法联网或不便联网的办公环境中（如隔离内网、客户现场、涉密评审），需要查阅 AI 安全、治理、风险与审计的框架条款和检查要点，以完成内部评估、审计准备或合规培训。
+  job_en: Security and compliance staff working in offline or restricted-network settings (isolated intranets,
+    client sites, classified reviews) need to consult AI security, governance, risk and audit framework
+    clauses and checkpoints to complete internal assessments, audit preparation or compliance training.
+  pain: AI 安全与治理材料分散在多个标准、指南和厂商文档中且更新频繁，离线环境下无法检索在线课程或知识库，只能靠下载 PDF 手工翻找，条款对照和审计要点整理负担重。
+  pain_en: AI security and governance material is scattered across standards, guidelines and vendor documents
+    and changes frequently; offline users cannot search online courses or knowledge bases and must manually
+    page through downloaded PDFs, making clause cross-referencing and audit checkpoint compilation burdensome.
+  current_alternative: 下载标准 PDF 与厂商白皮书后本地翻阅，或依赖在线课程、内部培训文档和搜索引擎；离线时这些在线渠道不可用。
+  current_alternative_en: Downloading standards PDFs and vendor whitepapers for local browsing, or relying
+    on online courses, internal training documents and search engines, which are unavailable offline.
+  usage_reason: 推断：相较在本地 PDF 中逐份翻找，该应用把 AI 安全、治理、风险与审计材料收进一个可离线打开的独立入口，用户无需联网即可按主题定位条款与检查要点，减少跨文档检索和整理这一步负担，因此隔离环境中的合规与审计人员会在评审准备时选择它。
+  usage_reason_en: 'Inference: versus paging through local PDFs one by one, the app consolidates AI security,
+    governance, risk and audit material into a single offline-openable entry point, letting users locate
+    clauses and checkpoints by topic without network access and removing the cross-document search and
+    compilation step, so compliance and audit staff in isolated environments would choose it when preparing
+    reviews.'

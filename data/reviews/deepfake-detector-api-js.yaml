@@ -83,3 +83,49 @@
   usage_reason_en: 'Inference: compared with manual inspection or raw API integration, this client wraps
     detection calls as Node.js code, reducing integration steps for developers connecting to a third-party
     detection service, so teams needing quick detection access would choose it.'
+- id: req-full-deepfake-detector-api-js-2026-12-22
+  project_slug: deepfake-detector-api-js
+  level: full
+  reviewed_at: '2026-12-22T03:48:27Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决远程身份核验中判断人像是否深度伪造的需求，误判会造成冒名开户或骗保损失，痛点具体；该判断基于任务结构推理，仓库仅提供检测组件说明，无用户痛点陈述。
+    evidence_ids:
+    - ev-d49ad2b34215fbf5
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库关注度（约 66–68 星），未见核验机构或开发者的采用、评价或案例，无法判断场景共识是否形成。
+    evidence_ids:
+    - ev-d49ad2b34215fbf5
+    - ev-87c2913f2731d39e
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与付费路径；检测能力来自 FaceOnLive，收费可能由上游接口方掌握，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-d49ad2b34215fbf5
+  - gate: truth
+    status: insufficient
+    reason: 未披露检测准确率、误报处理与人工复核边界，承诺能否确定性交付尚不清楚。
+    evidence_ids:
+    - ev-d49ad2b34215fbf5
+  next_validation: 收集该仓库 README 或 FaceOnLive 官方文档中关于检测准确率、误报处理与人工复核边界的公开说明。
+  market: ''
+  job: 身份核验或风控人员在远程开户、理赔等环节收到用户上传的人像照片时，需要判断照片是否为深度伪造并取得可核对的检测结果；同时 Node.js 开发者需要把这类检测能力接入自己的服务。
+  job_en: Identity-verification or risk staff receiving user-uploaded portrait photos during remote onboarding
+    or claims need to judge whether the photo is a deepfake and obtain a checkable result; Node.js developers
+    need to wire such detection into their own services.
+  pain: 公开材料显示该仓库提供深度伪造检测与人脸搜索组件，但未给出用户痛点陈述；从任务结构推断，人工目视难以识别高质量伪造人像，误判会导致冒名开户或骗保损失，而自建检测模型成本高。
+  pain_en: The repository documents deepfake detection and face-search widgets but states no user pain;
+    by task structure, manual visual review struggles with high-quality forged portraits, misjudgment
+    causes account or claims fraud losses, and building detection models in-house is costly.
+  current_alternative: 人工审核照片、采购第三方身份核验服务商，或直接调用 FaceOnLive 等检测接口并自行编写对接代码。
+  current_alternative_en: Manual photo review, buying third-party identity-verification vendors, or calling
+    detection APIs such as FaceOnLive directly and writing the integration code oneself.
+  usage_reason: 推断：相较人工目视或直接对接原始接口，该客户端把检测调用封装为 Node.js 代码并内嵌检测组件，减少开发者对接第三方检测服务时的集成步骤，因此需要快速接入检测能力的开发团队会在自建核验流程时选用它。
+  usage_reason_en: 'Inference: compared with manual inspection or raw API integration, this client wraps
+    detection calls as Node.js code and embeds the detector widget, cutting integration steps for developers
+    connecting to a third-party detection service, so teams needing quick detection access would choose
+    it when building their own verification flow.'

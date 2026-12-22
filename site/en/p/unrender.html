@@ -82,21 +82,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-21</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-22</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>The current alternative is manual modeling, texturing, and lighting in Blender from a reference photo, or 3D reconstruction/import tools; unrender explicitly does no 3D reconstruction and imports no models—every mesh, material, and light is defined in code.</dd></div>
+      <div><dt>What it replaces</dt><dd>Public materials do not directly describe the old workflow; by industry convention, the alternative is manual modeling, texturing, and lighting in Blender, or importing models from 3D reconstruction/scanning tools and then adjusting them.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>Trend: photo-to-3D is shifting from reconstruction pipelines to code generation, cutting GPU and point-cloud dependencies. Entry: game level, concept art, and e-commerce 3D teams can sell photo-to-editable-code as a per-scene deliverable.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: compared with building from scratch manually, unrender generates reviewable Blender Python code and renders in Cycles, offloading the repetitive modeling–texturing–lighting steps to code generation so users only review and fine-tune code to produce an image; 3D artists or concept designers needing fast concept validation and comfortable with a code-based workflow would choose it in that situation.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: compared with building from scratch manually, unrender generates all Blender Python code (meshes, materials, lights) and renders via Cycles, compressing step-by-step manual setup into &#39;generate code—human review and tweak—render&#39;, reducing early modeling and lighting steps. It suits 3D artists or concept designers who need a quick editable scene draft from a reference photo.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>A 3D artist or concept designer who has a reference photo and needs a quick, editable Blender scene or concept render uses unrender to turn the photo into Blender Python code and render a photorealistic image in Cycles, then reviews and fine-tunes the code before delivery.</p>
-      <p>Public materials indicate that manually modeling, texturing, and lighting a Blender scene from a reference photo takes hours; unrender&#39;s code-based delivery compresses that manual setup into generated code plus human review and fine-tuning, reducing repetitive work from photo to renderable scene.</p>
+      <p>A 3D artist, concept designer, or e-commerce 3D designer receives a reference photo and must build a renderable Blender scene from scratch (meshes, materials, lights) to produce a photorealistic image for concept art, level previs, or product visualization.</p>
+      <p>No public user complaints are available; by workflow-structure inference, manually modeling, texturing, and lighting from a photo typically takes hours of trial and error. Without automation, setup cost is high and iteration is slow, making it hard to validate multiple visual directions at the concept stage.</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -104,7 +104,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>3D artists manually model and light scenes from reference photos in Blender, taking hours. unrender converts one photo to full Blender Python code via AI (all geometry, materials, lights as code, no reconstruction), then renders photorealistic Cycles output. Human code review is still required.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with building from scratch manually, unrender generates reviewable Blender Python code and renders in Cycles, offloading the repetitive modeling–texturing–lighting steps to code generation so users only review and fine-tune code to produce an image; 3D artists or concept designers needing fast concept validation and comfortable with a code-based workflow would choose it in that situation.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with building from scratch manually, unrender generates all Blender Python code (meshes, materials, lights) and renders via Cycles, compressing step-by-step manual setup into &#39;generate code—human review and tweak—render&#39;, reducing early modeling and lighting steps. It suits 3D artists or concept designers who need a quick editable scene draft from a reference photo.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -121,6 +121,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://github.com/chingswy/unrender" target="_blank" rel="noopener">unrender · 2026-12-06 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-21</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-22</p>
       </div>
     </div>
   </section>
@@ -226,7 +229,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Creative">
-        505 in AI + Creative →
+        515 in AI + Creative →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +321,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4220 cases · 178 business reads</span>
+    <span>4297 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-22</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

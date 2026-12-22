@@ -40,3 +40,46 @@
   usage_reason_en: 'Inference: compared with editing then manually syncing, it lets the person or an AI
     agent edit design files directly in the repo and commit, removing the cross-tool transfer step, so
     small teams with a shared design system and code would choose it for interface changes.'
+- id: req-full-elyx-2026-12-22
+  project_slug: elyx
+  level: full
+  reviewed_at: '2026-12-22T03:48:51Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决设计师或前端开发者在仓库内改界面时设计改动与代码不同步的需求，痛点是跨工具手工搬运容易产生不一致；此为工作流结构推理，公开材料仅有一句产品定位。
+    evidence_ids:
+    - ev-867601a1bae45c45
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品页一句说明，没有用户反馈、采用案例或使用数据，无法判断团队是否真的把设计改动放进仓库。
+    evidence_ids:
+    - ev-867601a1bae45c45
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与买方，可能的收入来自团队席位或代理调用，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-867601a1bae45c45
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明支持的设计文件格式、代理接入方式与改动是否可回滚，交付确定性尚不清楚。
+    evidence_ids:
+    - ev-867601a1bae45c45
+  next_validation: 收集 Elyx 官方文档或定价页，确认支持的设计文件格式、AI 代理接入方式与计费单位。
+  market: ''
+  job: 设计师或前端开发者在代码仓库内修改界面时，需要让设计改动与代码保持同源，并把改动提交回仓库。
+  job_en: Designers or front-end developers editing an interface inside a code repository need design
+    changes to stay in sync with code and be committed back to the repo.
+  pain: 设计稿与代码分处两个工具，改动要手工搬运或重新实现，容易产生不一致；公开材料仅有一句产品定位，痛点强度属于工作流结构推理。
+  pain_en: Design files and code live in two tools, so changes must be manually transferred or reimplemented,
+    easily causing inconsistency; the public material is only a one-line positioning, so pain intensity
+    is a workflow-structure inference.
+  current_alternative: 在独立设计工具中改稿后手工同步到代码，或让 AI 代理在仓库外生成代码再粘贴。
+  current_alternative_en: Editing in a standalone design tool and manually syncing to code, or having
+    an AI agent generate code outside the repo and pasting it in.
+  usage_reason: 推断：相较改稿后再手工同步，它让本人或 AI 代理直接在仓库内编辑设计文件并提交，省去跨工具搬运这一步，因此设计系统与代码同源的小团队会在界面改动时选择它。
+  usage_reason_en: 'Inference: compared with editing then manually syncing, it lets the person or an AI
+    agent edit design files directly in the repo and commit, removing the cross-tool transfer step, so
+    small teams with a shared design system and code would choose it for interface changes.'

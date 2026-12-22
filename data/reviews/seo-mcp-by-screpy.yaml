@@ -39,3 +39,44 @@
   usage_reason: 推断：通过 MCP 让 AI 直接读取 SEO 数据，省去导出与粘贴环节，SEO 从业者在做排名诊断时会选择它；但数据范围与准确性尚未核验。
   usage_reason_en: 'Inference: MCP lets the AI read SEO data directly, removing the export-and-paste step,
     so SEO practitioners would choose it for ranking diagnosis; data scope and accuracy are not yet verified.'
+- id: req-full-seo-mcp-by-screpy-2026-12-22
+  project_slug: seo-mcp-by-screpy
+  level: full
+  reviewed_at: '2026-12-22T03:51:10Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 SEO 数据分散、需人工导出再分析的问题，旧流程明确，结构上成立。
+    evidence_ids:
+    - ev-2a12d3c1c1847bb3
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品发布描述，无用户评价或采用数据，尚看不出场景共识。
+    evidence_ids:
+    - ev-2a12d3c1c1847bb3
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与买方，可能按 Screpy 订阅或按站点收费，属推断。
+    evidence_ids:
+    - ev-2a12d3c1c1847bb3
+  - gate: truth
+    status: insufficient
+    reason: 未说明接入的是自有数据还是通用抓取，交付确定性无法核对。
+    evidence_ids:
+    - ev-2a12d3c1c1847bb3
+  next_validation: Screpy 官方 SEO MCP 文档或定价页，确认接入的数据范围与计费方式。
+  market: ''
+  job: SEO 从业者在排查排名下滑或规划内容时，需要把站点 SEO 数据交给 AI 助手查询并生成诊断结论。
+  job_en: SEO practitioners investigating ranking drops or planning content need to hand site SEO data
+    to an AI assistant to query and produce a diagnosis.
+  pain: SEO 数据分散在多个仪表盘，人工导出、整理再粘贴进对话，步骤繁琐且容易遗漏。
+  pain_en: SEO data is scattered across dashboards; manually exporting, organizing and pasting it into
+    a chat is tedious and error-prone.
+  current_alternative: 人工从 Screpy 等工具导出报表，再复制到表格或对话中分析。
+  current_alternative_en: Manually exporting reports from tools like Screpy and copying them into spreadsheets
+    or chats for analysis.
+  usage_reason: 推断：通过 MCP 让 AI 直接读取 SEO 数据，省去导出与粘贴环节，SEO 从业者在做排名诊断时会选择它；但数据范围与准确性尚未核验。
+  usage_reason_en: 'Inference: MCP lets the AI read SEO data directly, removing the export-and-paste step,
+    so SEO practitioners would choose it for ranking diagnosis; data scope and accuracy are not yet verified.'

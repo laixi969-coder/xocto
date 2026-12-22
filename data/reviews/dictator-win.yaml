@@ -394,3 +394,44 @@
   usage_reason: 推断：相较手动点击或脚本自动化，语音指令可减少逐步操作负担，但公开材料未给出用户反馈或案例支持这一选择动机。
   usage_reason_en: 'Inference: voice commands could reduce step-by-step manual clicking or scripting burden,
     but no public user feedback or case supports this choice motive.'
+- id: req-full-dictator-win-2026-12-22
+  project_slug: dictator-win
+  level: full
+  reviewed_at: '2026-12-22T03:48:34Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图用语音驱动本地应用、文件和 Chrome 操作，但公开证据只有产品功能描述，没有用户痛点、旧流程或采用行为，无法确认这是刚性需求还是功能拼凑。
+    evidence_ids:
+    - ev-bd9a104a9f6258b7
+    - ev-6c7c35e35cec4a60
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 Hermes 官方仓库的 issue、discussion 与发布说明，确认是否有真实用户描述被替代的旧流程、部署场景与交付结果。
+  market: ''
+  job: Windows 桌面用户在需要跨本地应用、文件和 Chrome 完成操作时，用语音说出指令，由 Hermes 代为执行，并可通过 Telegram 远程下发任务。
+  job_en: A Windows desktop user dictates instructions to have Hermes operate local apps, files and Chrome,
+    and can dispatch tasks remotely via Telegram.
+  pain: 公开材料只给出产品功能描述，没有用户抱怨、案例或旧流程记录，无法确认语音驱动桌面操作究竟缓解了哪一步摩擦、频率多高、不解决会有什么后果。
+  pain_en: Public materials only describe product features; no user complaints, cases or prior-workflow
+    records show which friction voice-driven desktop operation relieves, how often, or what happens if
+    it is left unsolved.
+  current_alternative: 公开材料未说明用户目前如何完成这类跨应用操作，也未说明 Hermes 实际替代了键盘快捷键、脚本、RPA 还是其他桌面助手。
+  current_alternative_en: Public materials do not show how users currently perform these cross-app operations,
+    nor whether Hermes replaces hotkeys, scripts, RPA or other desktop assistants.
+  usage_reason: 推断：若语音指令能减少在多个应用间切换和手动点击，用户可能选择它；但公开材料未给出可核对的交付结果或用户反馈，选择动机尚无法成立。
+  usage_reason_en: 'Inference: users might choose it if voice commands reduce app switching and manual
+    clicking, but public materials give no verifiable delivery outcome or user feedback, so the choice
+    rationale is not yet established.'

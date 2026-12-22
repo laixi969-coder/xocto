@@ -41,3 +41,52 @@
     answers, cutting 40% of steps and reducing the burden of piecing together figures, so it is chosen
     in frequent diligence work; this is a disclosed case result, while long-term retention still lacks
     public evidence.
+- id: req-full-hebbia-gets-the-right-answer-in-40-fewer-steps-with-gpt-63-2026-12-22
+  project_slug: hebbia-gets-the-right-answer-in-40-fewer-steps-with-gpt-63
+  level: full
+  reviewed_at: '2026-12-22T03:49:29Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决交易团队在尽调与估值中拼接、核对分散数字的需求，痛点是人工逐份阅读耗时且易漏口径差异；旧做法是表格加人工阅读，交付为可追溯答案。此为工作流结构推理，公开材料未含用户抱怨原文。
+    evidence_ids:
+    - ev-85008c02a919476a
+    - ev-637839cc232f9243
+  - gate: consensus
+    status: insufficient
+    reason: 官网称其被领先资产管理公司、投行、律所和财富500强使用，但未披露具体客户案例、独立用户评价或持续采用数据，强场景存在性只能由任务结构推断。
+    evidence_ids:
+    - ev-637839cc232f9243
+    - ev-85008c02a919476a
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、席位或按结果收费方式；推断买方可能是资管、投行、律所等机构，但这是判断而非已验证事实，付费路径尚不明确。
+    evidence_ids:
+    - ev-85008c02a919476a
+    - ev-637839cc232f9243
+  - gate: truth
+    status: insufficient
+    reason: 产品说明强调文档与财务数据集中处理，但未公开模型验证、误差边界或人工复核要求；候选摘要提到人工仍需确认关键结论，却无对应证据，交付确定性无法核对。
+    evidence_ids:
+    - ev-85008c02a919476a
+  next_validation: 收集 Hebbia 官网定价页或公开客户案例，核验其收费方式、交易团队的实际付费路径与交付结果。
+  market: ''
+  job: 交易团队在尽调、估值和交易文件审阅时，把财报、合同与交易材料交给系统检索、提取并核对数字，形成可追溯的投资判断依据。
+  job_en: Deal teams during diligence, valuation, and deal-document review feed financial statements,
+    contracts, and deal materials into the system to retrieve, extract, and verify figures, forming traceable
+    investment judgment.
+  pain: 数字分散在多份财报、合同和交易文件中，人工拼接与交叉核对耗时且易漏口径差异；公开材料未给出用户抱怨原文，此痛点由产品任务与旧流程结构推理得出。
+  pain_en: Figures are scattered across financial statements, contracts, and deal documents; manual assembly
+    and cross-checking are time-consuming and prone to missing definitional differences. No verbatim user
+    complaint is public; this pain is inferred from the task and legacy workflow structure.
+  current_alternative: 分析师用表格、搜索和人工逐份阅读拼接数字，再撰写备忘录；公开材料未描述具体替代工具，此为对旧流程的结构推理。
+  current_alternative_en: Analysts use spreadsheets, search, and manual document-by-document reading to
+    piece together figures, then write memos; public materials do not name specific alternative tools,
+    so this is a structural inference about the legacy workflow.
+  usage_reason: 推断：相较人工逐份拼接，Hebbia通过检索、提取并给出可追溯答案，减少拼接与核对步骤，使交易团队在尽调与估值的高频场景中更愿意选择它；公开材料未披露用户选择动机或长期留存。
+  usage_reason_en: 'Inference: compared with manual document-by-document assembly, Hebbia retrieves, extracts,
+    and returns traceable answers, reducing assembly and verification steps, so deal teams in frequent
+    diligence and valuation work would choose it; public materials do not disclose user motivation or
+    long-term retention.'

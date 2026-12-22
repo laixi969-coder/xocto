@@ -1406,3 +1406,45 @@
     steps, cutting the manual burden of table formatting and number checking — so researchers would pick
     it when rushing a paper or answering referee reproducibility requests; no public user feedback yet
     confirms this.'
+- id: req-full-applied-micro-skills-2026-12-22
+  project_slug: applied-micro-skills
+  level: full
+  reviewed_at: '2026-12-22T03:47:48Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“帮经济学研究者从拿数据、做回归到出论文表，并把数字复现出来”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该仓库的 issue、discussion 与 README 更新，查找是否有研究者报告复现审计或制表结果的实际使用反馈，以及是否出现定价或许可条款。
+  market: ''
+  job: 应用微观经济学研究者（博士生、助理教授、RA）在拿到 WRDS/Stata 数据后，需要跑事件研究或回归、生成论文级表格，并让审稿人或合作者能复现出同样的数字。
+  job_en: Applied micro researchers (PhD students, assistant professors, RAs) who, after pulling WRDS/Stata
+    data, must run event studies or regressions, produce publication-grade tables, and make the numbers
+    reproducible for referees or coauthors.
+  pain: 公开说明指向的痛点是：数据获取、回归、制表、复现审计分散在多个脚本与手工步骤中，数字对不上或表格格式返工是常见摩擦；但公开材料未给出不解决的具体代价与发生频率，属结构推理。
+  pain_en: The stated pain is that data pulls, regressions, table formatting and reproducibility auditing
+    are spread across scripts and manual steps, so mismatched numbers and table rework are recurring friction;
+    the public material gives no quantified cost or frequency, so this is structural inference.
+  current_alternative: 研究者目前通常自己写 Stata/R 脚本、手工整理 LaTeX 表格，并靠个人习惯或合作者互查来保证复现；公开材料未说明这些旧做法的具体失败率。
+  current_alternative_en: Researchers today typically hand-write Stata/R scripts, format LaTeX tables
+    manually, and rely on personal habit or coauthor spot-checks for reproducibility; public material
+    does not report how often this fails.
+  usage_reason: 推断：相较手写脚本加手工制表，该技能包把取数、回归、制表与复现审计串成可重复执行的流程，减少手工搬运数字和表格返工这一步，因此需要在投稿前反复核对结果的经济学研究者会尝试它；尚无用户反馈证实这一动机。
+  usage_reason_en: 'Inference: versus hand-written scripts plus manual table formatting, the skill pack
+    chains data pulls, regressions, table generation and reproducibility auditing into a repeatable flow,
+    removing the manual number-copying and table-rework step, so researchers who must re-check results
+    before submission would try it; no user feedback yet confirms this motive.'

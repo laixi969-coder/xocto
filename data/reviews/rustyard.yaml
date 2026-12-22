@@ -194,3 +194,53 @@
     merges search and retrieval into a single call via its open registry, REST API, and MCP server, removing
     cross-source comparison and manual download; developers replacing tools at scale or letting agents
     fetch Rust apps would choose it in that situation.'
+- id: req-full-rustyard-2026-12-22
+  project_slug: rustyard
+  level: full
+  reviewed_at: '2026-12-22T03:51:03Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 Rust 应用查找、安装和更新的需求，痛点在于应用分散且替代关系需自行比对；公开材料支持跨平台目录与安装更新入口，但审核与交付边界未披露，价值判断属工作流结构推理。
+    evidence_ids:
+    - ev-df8e2be407ad6124
+    - ev-27bfa20fc65682bc
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有项目自述和第三方目录收录，未见开发者反馈、采用案例或讨论，无法判断“用 Rust 替代现有工具”这一场景是否形成共识。
+    evidence_ids:
+    - ev-df8e2be407ad6124
+    - ev-27bfa20fc65682bc
+  - gate: model
+    status: insufficient
+    reason: 项目自述为免费开源，未披露定价、赞助、企业服务或采购路径；钱可能来自开发者捐赠或生态赞助，但这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-e4ba5c832e58f7bd
+    - ev-ff03c3fb4b1c3cc2
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明应用审核、安全验证、签名与安装失败处理，也未给出 MCP 与 REST 接口的实际交付结果，承诺能否确定性兑现无法核验。
+    evidence_ids:
+    - ev-7a51e5a01496c98d
+    - ev-27bfa20fc65682bc
+  next_validation: 收集 rustyard 官方仓库的 README、部署文档或 issue/discussion，核验应用审核与安全验证流程、安装更新机制及 MCP/REST 接口的实际交付说明。
+  market: ''
+  job: Rust 开发者在 Windows、macOS 或 Linux 上想用 Rust 编写的程序替换现有日常工具时，需要浏览 Rust 应用清单、确认它对应哪个旧工具，并完成安装和更新；AI 代理则需要在同一注册表中检索并获取应用。
+  job_en: Rust developers on Windows, macOS, or Linux who want to replace everyday tools with Rust-written
+    programs need to browse a Rust app listing, see which existing tool each app replaces, and install
+    and update it; AI agents need to search and fetch apps from the same registry.
+  pain: 公开材料只说明 Rust 应用可被浏览、安装和更新，未直接记录用户抱怨；按任务结构推断，痛点是 Rust 应用分散在仓库、个人站点和各类包管理器，用户要逐个来源确认替代关系并手工安装，代理也缺少可直接调用的检索入口。
+  pain_en: Public materials only state that Rust apps can be browsed, installed, and updated without recording
+    user complaints; inferred from the task structure, the pain is that Rust apps are scattered across
+    repositories, personal sites, and package managers, forcing users to verify replacements and install
+    manually source by source, while agents lack a directly callable search entry.
+  current_alternative: 从代码仓库、个人网站或各平台包管理器分别查找和安装，并自行判断某个 Rust 程序替代了哪个现有工具。
+  current_alternative_en: Searching and installing separately from code repositories, personal sites,
+    or platform package managers, and judging on one's own which existing tool a Rust program replaces.
+  usage_reason: 推断：相较逐个来源查找，rustyard 把“现有工具—Rust 替代品”的对应关系放进同一目录，并给出跨 Windows、macOS、Linux 的安装与更新入口，减少用户自行比对和手工安装这一步；需要批量替换工具或让代理检索应用的开发者会因此选择它。
+  usage_reason_en: 'Inference: compared with source-by-source searching, rustyard puts the existing-tool-to-Rust-alternative
+    mapping in one directory and offers install and update entry points across Windows, macOS, and Linux,
+    removing manual comparison and installation; developers replacing tools at scale or letting agents
+    search apps would choose it for that reason.'

@@ -126,3 +126,44 @@
     bugs and security leaks, developers could reduce line-by-line screening and filtering of irrelevant
     comments; however, no product documentation, user feedback, or adoption records are public, so this
     causal chain cannot be confirmed.'
+- id: req-full-nitpick-2-2026-12-22
+  project_slug: nitpick-2
+  level: full
+  reviewed_at: '2026-12-22T03:50:11Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决合并前审查漏缺陷与安全泄露的问题，但现有证据只有“nitpick”的词典释义与维基词条，没有产品说明、用户痛点或旧流程记录，无法确认需求与交付。
+    evidence_ids:
+    - ev-f5e8e7ef1686f54a
+    - ev-044b6d0fac60fac0
+    - ev-d0aee17bcdfb5f9b
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Nitpick 官方仓库的 README、issue 与 discussion，核实其审查流程、误报反馈与团队集成情况。
+  market: ''
+  job: 开发团队在合并拉取请求前，让工具扫描代码变更并标出缺陷与安全泄露，由开发者确认后修改。
+  job_en: Development teams have a tool scan code changes before merging a pull request, flag bugs and
+    security leaks, and let developers confirm and fix them.
+  pain: 公开材料未提供任何用户痛点证据：现有证据仅为“nitpick”一词的词典释义与维基百科词条，未说明人工审查耗时、漏检缺陷或安全泄露的具体情况。
+  pain_en: 'No user-pain evidence is available: the only evidence is dictionary and Wikipedia definitions
+    of the word ''nitpick'', with nothing on review time, missed bugs, or security leaks.'
+  current_alternative: 公开材料未记录任何现有替代方式；人工代码审查、静态分析工具或通用 AI 助手只是行业常识，不是本项目证据。
+  current_alternative_en: No current alternative is documented in the public evidence; manual review,
+    static analysis, or general AI assistants are industry common sense, not project evidence.
+  usage_reason: 无法从公开证据说明用户为何选择它：缺少产品文档、仓库说明、用户反馈或案例，无法核对它相较旧做法减少了哪一步负担。
+  usage_reason_en: 'The public evidence cannot explain why users would choose it: there is no product
+    documentation, repository description, user feedback, or case study to show which step it removes
+    versus existing practice.'

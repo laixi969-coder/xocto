@@ -40,3 +40,47 @@
   usage_reason_en: 'Inference: compared with pasting content into a cloud assistant, Lake Browser reads
     and processes pages on-device, removing the copy-paste step and avoiding uploads; users handling private
     medical or financial material are more likely to choose it.'
+- id: req-full-lake-browser-2026-12-22
+  project_slug: lake-browser
+  level: full
+  reviewed_at: '2026-12-22T03:49:41Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 所引证据全部是睡衣零售页、湖泊百科条目与检索覆盖查询，与设备端 AI 浏览器无关，无法还原用户任务、痛点、旧替代或不采用的后果，需求结构无从判断。
+    evidence_ids:
+    - ev-7f7c1eeb668fb312
+    - ev-ffd6c3cb2b389660
+    - ev-a84b839e448ca2e8
+    - ev-82b5336ded641c0e
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Lake Browser 的官方产品页或 App Store 页面，核对设备端模型来源、支持的 AI 任务范围、数据是否确实不出设备，以及是否披露定价。
+  market: ''
+  job: iPhone 用户在浏览网页或整理个人资料时，希望让 AI 读取页面内容并完成摘要或问答，同时不让数据离开手机。
+  job_en: iPhone users browsing pages or organizing personal material want AI to read the page and produce
+    summaries or answers without data leaving the phone.
+  pain: 公开材料没有提供任何用户痛点证据：所引证据均为睡衣零售页、湖泊百科条目与一条检索覆盖查询，未出现隐私顾虑、上传敏感内容的抱怨或放弃使用云端 AI 的行为记录。
+  pain_en: 'No user pain evidence appears in the public material: the cited items are a pajama retailer,
+    encyclopedia entries about lakes, and a search-coverage query, with no record of privacy concerns,
+    upload anxiety, or users avoiding cloud AI.'
+  current_alternative: 公开材料未记录任何现有替代方式；按产品描述推断，旧做法可能是把内容复制到云端 AI 助手或手动阅读整理，但无证据支持。
+  current_alternative_en: The public material records no existing alternative; by inference from the product
+    description the old path might be pasting content into a cloud AI assistant or reading manually, but
+    nothing supports this.
+  usage_reason: 无法给出有依据的选择理由：证据中没有产品页面、功能说明或用户反馈，无法说明它相较旧做法减少了哪一步负担或改善了哪项可核对结果。
+  usage_reason_en: 'No grounded reason to choose it can be given: the evidence contains no product page,
+    feature description, or user feedback, so it cannot be shown which step it removes or which checkable
+    result it improves.'

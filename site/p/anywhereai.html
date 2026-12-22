@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-21</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-22</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>逐个打开终端或编辑器窗口查看各代理输出，用笔记或聊天工具手工记录进度，并靠记忆决定下一步分配。</dd></div>
+      <div><dt>替代了什么</dt><dd>逐个打开终端或编辑器窗口查看各代理输出，用笔记或聊天工具手工记录进度，再自行判断下一步分配。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是编码代理从单个对话走向多代理并行，管理这些代理的进度成为新负担。切入可从需要同时维护多台机器和多个代理的独立开发者或小团队入手，卖点是跨设备的任务汇总与交接，而非再做一个编码模型。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：AnywhereAI 把本地与 SSH 代理的进度和待处理事项汇总到同一界面并跨桌面、网页、移动端访问，开发者不必逐个切换窗口核对，因此同时管理多台机器上多个代理、并行任务增多的人会在需要随时查看与分配时选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集该仓库的 issue 或 discussion，查看开发者是否报告多代理进度汇总的实际使用、交付准确性与人工确认问题。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：AnywhereAI 把多个本地与 SSH 代理的进度和待处理事项汇总到同一界面，并提供跨桌面、网页、移动端的访问，开发者不必逐个切换窗口核对状态，因此在并行代理数量增多、需要离开主机时更可能选择它；尚无用户反馈证实这一动机。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集该仓库的 issue 或 discussion，查看开发者是否报告多代理进度汇总的实际使用、准确性与人工确认问题。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>开发者在本地机器和远程服务器上同时运行 Claude Code、Codex 等多个编码代理时，需要在一个界面汇总各代理的进度与待处理事项，并决定下一步把任务交给哪个代理执行。</p>
-      <p>公开材料显示产品面向多代理并行场景；据此推断，代理分散在不同终端与 SSH 主机上，开发者需逐个切换查看输出，容易漏掉待处理事项，也难以判断哪个任务已完成、下一步该交给谁。</p>
+      <p>开发者在本地电脑与远程服务器上同时运行 Claude Code、Codex 等多个编码代理时，需要把各代理的进度与待处理事项汇总到一处，并决定下一步把任务交给哪个代理执行。</p>
+      <p>公开仓库说明产品面向 28+ 本地/SSH 编码代理的协调，可推断代理分散在不同终端与机器时，开发者需逐个切换查看输出，待处理事项容易遗漏，也难以判断哪个任务已完成、下一步该交给谁；这是工作流结构推理，尚无用户抱怨或反馈直接佐证。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决多代理并行时进度分散、待办易漏的需求，旧做法是逐个终端查看并手工记录，工作流结构成立（结构推理，非用户口述）。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：AnywhereAI 把本地与 SSH 代理的进度和待处理事项汇总到同一界面并跨桌面、网页、移动端访问，开发者不必逐个切换窗口核对，因此同时管理多台机器上多个代理、并行任务增多的人会在需要随时查看与分配时选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集该仓库的 issue 或 discussion，查看开发者是否报告多代理进度汇总的实际使用、交付准确性与人工确认问题。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决多代理并行时进度分散、待办易漏的需求，旧做法是逐个终端查看并手工记录，不采用会漏掉待处理事项；仓库说明覆盖 28+ 本地/SSH 代理与跨端访问，工作流结构成立，但属推理而非用户反馈。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：AnywhereAI 把多个本地与 SSH 代理的进度和待处理事项汇总到同一界面，并提供跨桌面、网页、移动端的访问，开发者不必逐个切换窗口核对状态，因此在并行代理数量增多、需要离开主机时更可能选择它；尚无用户反馈证实这一动机。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集该仓库的 issue 或 discussion，查看开发者是否报告多代理进度汇总的实际使用、准确性与人工确认问题。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,40 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决多代理并行时进度分散、待办易漏的需求，旧做法是逐个终端查看并手工记录，工作流结构成立（结构推理，非用户口述）。</p>
+          <p>它解决多代理并行时进度分散、待办易漏的需求，旧做法是逐个终端查看并手工记录，不采用会漏掉待处理事项；仓库说明覆盖 28+ 本地/SSH 代理与跨端访问，工作流结构成立，但属推理而非用户反馈。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/Fanzy27/AnywhereAI" target="_blank" rel="noopener">AnywhereAI · 2026-12-05 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库关注度从165升至244星，但缺少用户反馈、issue 或案例说明开发者是否真的用它管理多代理工作流，关注度不能证明持续采用。</p>
+          <p>仓库关注度从 175 升至 263 星，说明有开发者关注，但缺少 issue、讨论或用户反馈证明开发者真的用它管理多代理工作流，关注度不能替代采用证据。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/Fanzy27/AnywhereAI" target="_blank" rel="noopener">AnywhereAI · 2026-12-05 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源自托管项目，公开材料未说明付费路径或商业交付方式；钱可能来自个人开发者自用或团队自托管，这是判断而非已验证事实。</p>
+          <p>自托管开源项目，公开材料未说明付费路径或商业交付方式；可能的付费方是自建工作流的开发者或团队，这是判断而非已验证事实。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/Fanzy27/AnywhereAI" target="_blank" rel="noopener">AnywhereAI · 2026-12-05 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>尚不清楚代理任务汇总的准确性与人工确认边界，缺少可复现实测或部署文档验证交付是否确定发生。</p>
+          <p>尚不清楚代理任务汇总的准确性与人工确认边界，缺少可复现实测、部署文档或 issue 记录来核对交付是否确定发生。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/Fanzy27/AnywhereAI" target="_blank" rel="noopener">AnywhereAI · 2026-12-05 ↗</a>
+          </div>
         </article>
       </div>
     </details>
@@ -157,7 +169,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-21。未发现仅限该覆盖范围。 · 2026-12-21</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-22。未发现仅限该覆盖范围。 · 2026-12-22</p>
       </div>
     </div>
   </section>
@@ -226,7 +238,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1246 个 →
+        AI + 开发 共 1262 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +330,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4220 个案例 · 178 份生意判断</span>
+    <span>4297 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-22</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

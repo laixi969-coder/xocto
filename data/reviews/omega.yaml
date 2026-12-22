@@ -296,3 +296,44 @@
     execution into a configurable structure, teams could skip manual orchestration and recovery steps;
     however, no public evidence describes a concrete action or checkable outcome, so the reason to choose
     it cannot yet be established.'
+- id: req-full-omega-2026-12-22
+  project_slug: omega
+  level: full
+  reviewed_at: '2026-12-22T03:50:18Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 候选证据全部指向希腊字母与瑞士手表品牌，未出现任何关于多代理协作任务、痛点或替代方式的公开材料，无法还原用户任务与交付闭环。
+    evidence_ids:
+    - ev-a30ecf3367a78081
+    - ev-06747f65c9a6af93
+    - ev-1faf5de78b411594
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该开源框架的官方仓库 README、issue 与 discussion，核验其实际输入—动作—交付流程及开发者反馈。
+  market: ''
+  job: 开发团队在需要让多个 AI 代理持续协作完成长周期任务时，配置并运行代理团队。
+  job_en: Development teams configure and run agent teams when multiple AI agents must collaborate on
+    long-running tasks.
+  pain: 公开证据未提供任何关于长周期多代理协作痛点的材料；现有证据全部指向希腊字母或瑞士手表品牌，无法确认用户具体卡在哪一步。
+  pain_en: The public evidence contains no material on pain points in long-running multi-agent collaboration;
+    all cited sources concern the Greek letter or a Swiss watch brand, so the specific user bottleneck
+    cannot be confirmed.
+  current_alternative: 公开证据未记录开发团队当前如何绕过该任务，无法确认其替代方式。
+  current_alternative_en: The public evidence does not record how development teams currently work around
+    this task, so the alternative cannot be confirmed.
+  usage_reason: 公开证据未说明产品通过什么具体动作减少哪一步负担，无法判断哪类用户会在什么情况下选择它。
+  usage_reason_en: The public evidence does not explain which concrete step the product reduces or which
+    users would choose it under what circumstances.

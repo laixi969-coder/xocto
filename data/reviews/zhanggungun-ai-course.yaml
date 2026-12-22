@@ -177,3 +177,53 @@
     lessons into 8 stages and bundles scripts, subtitles, exercises, and source code, so learners no longer
     have to filter materials, decide the order, or hunt for matching code; Chinese beginners seeking a
     systematic start are therefore likely to choose it at the outset.'
+- id: req-full-zhanggungun-ai-course-2026-12-22
+  project_slug: zhanggungun-ai-course
+  level: full
+  reviewed_at: '2026-12-22T03:52:06Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决零基础中文学习者面对零散 AI 教程不知从何学起、缺少练习与源码验证理解的需求；8 阶段 107 集加讲稿、练习、源码构成可确定的输入—学习—练习闭环，属工作流结构推理，尚无学习者反馈佐证。
+    evidence_ids:
+    - ev-e330e51451992dd5
+    - ev-38334e3e83b123b3
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 40 增至 157，说明关注度在上升，但星标只反映关注而非采用；公开材料没有学习者反馈、完课率或持续使用证据，无法判断共识是否形成。
+    evidence_ids:
+    - ev-e330e51451992dd5
+    - ev-38334e3e83b123b3
+  - gate: model
+    status: insufficient
+    reason: 课程以免费开源形式发布，公开材料未说明任何收费路径；企业内训、认证或配套服务只是可能方向，属判断而非已验证事实，付费方尚不明确。
+    evidence_ids:
+    - ev-e330e51451992dd5
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明练习如何批改、源码是否可直接运行、课程是否持续更新，学习结果能否确定性交付缺少公开证据；免费开源本身不构成交付风险，但闭环末端未核验。
+    evidence_ids:
+    - ev-e330e51451992dd5
+    - ev-38334e3e83b123b3
+  next_validation: 收集该开源课程仓库的 issue 或 discussion，查看学习者对练习、源码运行和课程更新的实际反馈。
+  market: ''
+  job: 零基础中文学习者在自学 AI 时，面对提示词、知识库、自动化、智能体和编程等主题，需要按一条明确路径依次观看课程、阅读讲稿、完成练习并运行源码，以判断自己是否真正学会。
+  job_en: Chinese-speaking beginners self-studying AI need to follow a clear sequence through prompting,
+    knowledge bases, automation, agents, and programming, watching lessons, reading scripts, doing exercises,
+    and running source code to check whether they have actually learned.
+  pain: 公开材料显示课程面向零基础并覆盖 8 个阶段、107 集，说明其针对的是初学者面对零散 AI 教程时不知从何学起、缺少配套练习与源码来验证理解的问题；这是从课程结构作出的工作流推理，尚无学习者抱怨或反馈的直接证据。
+  pain_en: The public material shows a beginner-oriented course of 107 lessons across 8 stages, indicating
+    it targets beginners who do not know where to start among scattered AI tutorials and lack matching
+    exercises and source code to verify understanding; this is a workflow inference from course structure,
+    with no direct learner complaints or feedback yet.
+  current_alternative: 学习者通常自行搜索零散视频和文章、购买付费课程，或在社群中跟着他人分享的片段学习，需要自己拼凑顺序并判断哪些内容可信。
+  current_alternative_en: Learners typically search for scattered videos and articles themselves, buy
+    paid courses, or follow fragments shared in communities, having to assemble an order and judge credibility
+    on their own.
+  usage_reason: 推断：相较自行拼凑教程，该课程把 107 集内容按 8 个阶段组织，并随课提供讲稿、字幕、练习和源码，省去初学者筛选资料、安排学习顺序和另找练习材料这几步；需要系统入门且希望边学边动手的中文学习者更可能选择它。
+  usage_reason_en: 'Inference: compared with assembling tutorials themselves, the course organizes 107
+    lessons into 8 stages and ships scripts, subtitles, exercises, and source code alongside, removing
+    the steps of filtering materials, planning an order, and hunting for practice material; Chinese learners
+    seeking a systematic, hands-on introduction are more likely to choose it.'

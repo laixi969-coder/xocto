@@ -215,3 +215,51 @@
     adjustment list, removing the step of compiling reports and summarizing findings by hand; bid and
     budget changes stay manual, so it suits specialists who need fast multi-account reviews without letting
     a model touch the account.'
+- id: req-full-google-ads-skills-2026-12-22
+  project_slug: google-ads-skills
+  level: full
+  reviewed_at: '2026-12-22T03:49:20Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 摘要能还原任务（每周巡检、搜索词报告与 Smart Bidding/PMax 审计、输出建议清单），但全部证据均为 Google 官网与维基百科条目，无一条涉及该产品、用户痛点、频率或不采用代价，价值结构只能靠摘要自述，无法成立。
+    evidence_ids:
+    - ev-2ff19831b02f5547
+    - ev-a327231e9984af3b
+    - ev-0be3c8bdfd878f16
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 Ryze AI 的 Google Ads Skills 公开仓库与文档（README、issue、discussion），确认其输入输出、是否可复现交付审计清单，以及是否有用户报告替代了人工巡检流程。
+  market: ''
+  job: 代理机构投手或独立站运营在每周账户巡检时，把 Google Ads 的搜索词报告、Smart Bidding 策略与 Performance Max 结构交给 Claude 执行审计，产出按账户列出的调整建议清单，改价改投仍由人工在后台操作。
+  job_en: An agency PPC specialist or independent-site operator runs a weekly account review, feeding
+    Google Ads search-term reports, Smart Bidding settings and Performance Max structure to Claude to
+    produce a per-account list of adjustment recommendations, with bid and budget changes still executed
+    manually in the Ads UI.
+  pain: 公开证据中没有用户口述的痛点：没有搜索词报告人工筛查耗时、Smart Bidding 与 PMax 结构判断依赖资深投手、或漏检导致预算浪费的任何记录。摘要描述的是产品动作，不是用户痛感。
+  pain_en: 'No user-reported pain appears in the public evidence: nothing on the time cost of manually
+    sifting search-term reports, on Smart Bidding and PMax structure judgment depending on senior specialists,
+    or on budget waste from missed checks. The summary describes product actions, not user pain.'
+  current_alternative: 公开材料未说明现有替代方式。按工作流结构推断，投手通常直接在 Google Ads 后台、搜索词报告导出表与 Google Ads Editor 中人工巡检，或依赖代理机构内部
+    SOP 与第三方 PPC 审计工具；但没有任何证据确认这些替代行为。
+  current_alternative_en: Public materials do not describe the current alternative. By workflow inference,
+    specialists typically review accounts manually in the Google Ads UI, exported search-term reports
+    and Google Ads Editor, or rely on agency SOPs and third-party PPC audit tools; no evidence confirms
+    these behaviors.
+  usage_reason: 推断：相较人工逐条翻搜索词报告，把审计拆成结构化任务交给 Claude 可减少整理与初筛步骤，并让建议以清单形式呈现；但缺少任何用户反馈或案例说明谁在什么情况下因此选择它，动机无法写成事实。
+  usage_reason_en: 'Inference: versus manually paging through search-term reports, splitting the audit
+    into structured tasks for Claude could cut the sorting and first-pass screening steps and present
+    recommendations as a list; but no user feedback or case shows who chooses it and when, so the motive
+    cannot be stated as fact.'

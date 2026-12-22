@@ -1176,3 +1176,46 @@
     assistants from one declarative setup, removing the per-file lookup and edit step and making new-machine
     setup repeatable; developers who frequently reinstall or use several AI assistants would pick it at
     setup time.'
+- id: req-full-bootagent-2026-12-22
+  project_slug: bootagent
+  level: full
+  reviewed_at: '2026-12-22T03:48:01Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“新电脑到手，把常用的AI助手一次配好，不用再逐个改设置”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集该仓库 README、部署文档与 issue，确认初始化流程、可重复交付结果及敏感配置的处理方式。
+  market: ''
+  job: 开发者在拿到新机器或重装系统后，把常用的多个 AI 编程助手一次配置好，使其处于可用且可重复的状态，而不必逐个手改各工具专属的配置文件。
+  job_en: After getting a new machine or reinstalling the OS, a developer sets up several AI coding assistants
+    at once into a usable, repeatable state, without hand-editing each tool's own config files one by
+    one.
+  pain: 公开材料只说明要避免逐个手改工具专属配置文件；从工作流结构推断，痛点是每个 AI 助手各有配置格式与路径，新机器上要逐项查找、复制、校对，漏改或写错会导致助手不可用，且换机时这套手工步骤要重做一遍。
+  pain_en: Public material only states the goal of avoiding hand-editing each tool's config files; by
+    workflow inference, the pain is that each AI assistant has its own config format and path, so on a
+    new machine the developer must look up, copy and verify each one, and a missed or wrong entry leaves
+    the assistant unusable while the whole manual routine repeats on every machine change.
+  current_alternative: 开发者按各工具文档逐个手写或复制配置文件，或把配置放进 dotfiles 仓库手工同步，再逐台机器重新执行。
+  current_alternative_en: Developers hand-write or copy each tool's config following its docs, or keep
+    configs in a dotfiles repo synced by hand and re-run the setup on each machine.
+  usage_reason: 推断：相较逐个手改配置文件或手工同步 dotfiles，产品把多个 AI 助手的配置收敛为一次本地初始化动作，省去逐工具查找路径、复制模板和校对字段的步骤，并让同一套配置可在新机器上重复得到；因此频繁换机、重装系统或需要统一团队开发环境的开发者会在初始化阶段选择它。公开仓库的收藏与复刻只说明关注度，不构成持续使用证据。
+  usage_reason_en: 'Inference: compared with hand-editing each config file or manually syncing dotfiles,
+    the product collapses several AI assistants'' setup into one local initialization action, removing
+    the steps of looking up paths, copying templates and checking fields per tool, and making the same
+    setup reproducible on a new machine; developers who frequently switch machines, reinstall systems
+    or standardize team environments would choose it at setup time. Repository stars and forks show atte'

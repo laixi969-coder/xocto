@@ -42,3 +42,50 @@
     cache-miss reasons and quota cost, letting developers see the cause before compacting or restarting
     and reducing repeated calls from blind compaction; heavy Antigravity users who care about cost would
     choose it in long sessions.'
+- id: req-full-antigravity-context-intelligence-3-2026-12-22
+  project_slug: antigravity-context-intelligence-3
+  level: full
+  reviewed_at: '2026-12-22T03:47:44Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决长会话中上下文占用、缓存未命中与配额成本不透明的问题，开发者需据此决定压缩时机；公开材料仅给出产品能力，痛点与旧替代属工作流结构推理，不解决的代价是浪费调用。
+    evidence_ids:
+    - ev-b128ecd9bde9bab8
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 58 个星标，属于关注度信号；缺少用户反馈、客户案例或重复使用证据说明开发者是否持续将其留在工作流中。
+    evidence_ids:
+    - ev-b128ecd9bde9bab8
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径，钱可能来自开发者订阅或团队采购，这是判断而非已验证事实；缺少付费或采购记录。
+    evidence_ids:
+    - ev-b128ecd9bde9bab8
+  - gate: truth
+    status: insufficient
+    reason: 监控数据是否准确、能否稳定反映缓存未命中与配额成本，公开材料未给出可复现实测或用户验证，交付确定性尚未核验。
+    evidence_ids:
+    - ev-b128ecd9bde9bab8
+  next_validation: 收集该仓库 issue 与讨论中开发者对上下文占用、缓存未命中与成本监控准确性的反馈，以及是否出现付费或团队采用线索。
+  market: ''
+  job: 使用 Google Antigravity 编码的开发者，在长会话中处理不断增长的上下文与提示缓存，需要判断上下文被哪些内容占满、缓存为何未命中、何时压缩，以及配额与成本消耗了多少。
+  job_en: Developers coding with Google Antigravity, during long sessions with growing context and prompt
+    cache, need to judge what fills the context, why the prompt cache missed, when to compact, and how
+    much quota and cost are consumed.
+  pain: 公开材料只说明产品提供上下文占用、缓存未命中原因与配额成本视图；据此推断，长会话中上下文被占满或缓存未命中时，开发者缺少可核对依据，只能凭经验压缩或重开会话，配额与成本消耗也不透明，容易在不知情下浪费调用。
+  pain_en: Public material only states the product shows context composition, cache-miss reasons and quota
+    cost; inferred from this, when context fills or the cache misses in long sessions, developers lack
+    verifiable grounds and can only compact or restart by experience, with quota and cost opaque, easily
+    wasting calls unknowingly.
+  current_alternative: 推断：目前多依赖 Antigravity 自带的状态显示、手动估算 token，或凭经验决定何时压缩与重开会话。
+  current_alternative_en: 'Inferred: today this mostly relies on Antigravity''s built-in status display,
+    manual token estimation, or experience-based decisions on when to compact and restart sessions.'
+  usage_reason: 推断：相较手动估算，它以侧边栏、状态栏、TUI 和 VS Code 扩展直接展示上下文占用构成、缓存未命中原因与配额成本，让开发者在压缩或重开前先看清原因，减少盲目压缩造成的重复调用；重度使用
+    Antigravity 且在意成本的开发者会在长会话中选用它。
+  usage_reason_en: 'Inferred: compared with manual estimation, it shows context composition, cache-miss
+    reasons and quota cost directly via side pane, statusline, TUI and VS Code extension, letting developers
+    see the cause before compacting or restarting and reducing repeated calls from blind compaction; heavy
+    Antigravity users who care about cost would choose it in long sessions.'

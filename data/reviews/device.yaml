@@ -40,3 +40,45 @@
   usage_reason_en: 'Inference: users might try it for being free and cross-platform if it handles multitrack
     editing and export in one interface; but without AI actions or deliverable details, it is unclear
     which step it removes versus current practice.'
+- id: req-full-device-2026-12-22
+  project_slug: device
+  level: full
+  reviewed_at: '2026-12-22T03:48:30Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它解决什么需求、什么痛点尚说不清：材料只给出免费开源 DAW 的定位，未描述具体工作流痛点、旧替代或 AI 动作，无法还原输入—动作—交付闭环。
+    evidence_ids:
+    - ev-4517f005921e1bb2
+    - ev-1a8508a96c227d1a
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Device 官方仓库的 README 与 issue 讨论，确认其是否包含 AI 功能、具体输入输出与用户反馈。
+  market: ''
+  job: 音乐制作人在录音或编曲阶段打开 Device，处理多轨音频与 MIDI 素材，完成混音并导出成品。
+  job_en: Music producers open Device during recording or arrangement to work with multitrack audio and
+    MIDI material, complete a mix and export a finished track.
+  pain: 公开材料只给出“免费开源跨平台 DAW”的定位，没有描述制作人在哪一步受阻、现有工具哪里不够用，也没有任何用户抱怨或工作流卡点。
+  pain_en: The public materials only state that it is a free, open-source, cross-platform DAW; they describe
+    no step where producers get stuck, no shortfall of existing tools, and no user complaint or workflow
+    bottleneck.
+  current_alternative: 候选材料未提供用户实际使用的替代方式；按行业常识，商业 DAW 与既有免费开源 DAW 是常见选择，但这不是本项目证据。
+  current_alternative_en: The candidate materials give no evidence of what users actually use instead;
+    commercial DAWs and existing free open-source DAWs are common choices by industry convention, but
+    that is not project evidence.
+  usage_reason: 推断：若它能在同一界面完成多轨编辑与导出，用户可能因免费和跨平台而试用；但材料未说明任何具体动作或交付细节，无法指出相较旧做法减少了哪一步负担。
+  usage_reason_en: 'Inference: users might try it for being free and cross-platform if it handles multitrack
+    editing and export in one interface; but the materials describe no concrete action or deliverable,
+    so it is unclear which step it removes versus current practice.'

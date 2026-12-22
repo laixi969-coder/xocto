@@ -312,3 +312,57 @@
     and pushes the reply back into the original thread, removing the tab switch and two copy-paste steps,
     so users who follow up inside a chat window (independent developers, small-team admins) are more likely
     to choose it; no user feedback yet confirms this motive.'
+- id: req-full-connectchats-2026-12-22
+  project_slug: connectchats
+  level: full
+  reviewed_at: '2026-12-22T03:48:17Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决在已有聊天线程内直接获得 LLM 回复的需求，痛点是切出应用、复制上下文再回贴的摩擦；开源 MCP 服务器把消息转发给 Claude/ChatGPT/Gemini 并推回原线程，交付路径可确定。此为工作流结构推理，尚无用户抱怨或案例佐证痛点强度。
+    evidence_ids:
+    - ev-b5ce5260a9866474
+    - ev-e57d573cb654daeb
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从 300 升至 333 后回落至 330，说明英文开发者社区持续关注，但收藏与关注只反映注意力，公开材料没有部署记录、issue 讨论或用户反馈证明目标用户已把它留在工作流里。
+    evidence_ids:
+    - ev-b5ce5260a9866474
+    - ev-0159c1b260ccd80f
+    - ev-e57d573cb654daeb
+  - gate: model
+    status: insufficient
+    reason: 这是开源 MCP 服务器，公开材料未披露定价、托管服务或付费主体；钱可能来自自托管开发者、团队内部采购或后续商用托管，属判断而非已验证事实，缺少付费路径证据。
+    evidence_ids:
+    - ev-b5ce5260a9866474
+  - gate: truth
+    status: insufficient
+    reason: 产品承诺把消息转发给模型并推回原线程，但公开材料没有部署文档、可复现实测或安全边界说明，无法核对多平台接入的稳定性、消息权限与人工介入边界是否确定交付。
+    evidence_ids:
+    - ev-b5ce5260a9866474
+    - ev-cc980420b224bb6b
+  next_validation: 追踪 ConnectChats 公开仓库的 issue、discussion 与 README 部署文档，确认实际部署场景、所替代的旧流程及多平台接入的稳定性与权限边界。
+  market: ''
+  job: 独立开发者或小团队管理员在 WhatsApp、Telegram、Signal、Slack 等已有聊天线程里处理一段待分析或待回复的文本时，希望不离开当前窗口就得到 Claude、ChatGPT
+    或 Gemini 的回复，并把结果留在原线程中供后续协作。
+  job_en: An independent developer or small-team admin handling a piece of text inside an existing WhatsApp,
+    Telegram, Signal or Slack thread wants a Claude/ChatGPT/Gemini reply without leaving that window,
+    with the answer kept in the same thread for follow-up.
+  pain: 公开材料只说明产品把聊天消息转发给 LLM 并推回原线程；从工作流结构推断，痛点是每次求助模型都要切出聊天应用、另开浏览器标签、复制粘贴上下文再手动搬回结果，在多线程并行时上下文与结果容易散落。这是结构推理，尚无用户抱怨或案例直接佐证。
+  pain_en: Public materials only state that messages are forwarded to an LLM and replies pushed back to
+    the original thread; by workflow inference the friction is leaving the chat app, opening a browser
+    tab, copy-pasting context and manually moving the answer back, which scatters context across parallel
+    threads. This is structural inference, not user-reported pain.
+  current_alternative: 旧做法是手动在浏览器或桌面端打开 Claude、ChatGPT、Gemini 网页，复制聊天内容粘贴提问，再把回答复制回原线程；部分团队可能用 Slack 内的机器人或自建脚本，但公开材料未说明
+    ConnectChats 实际替代了哪一种。
+  current_alternative_en: The old way is manually opening Claude, ChatGPT or Gemini in a browser, copy-pasting
+    the chat text into the prompt and copying the answer back into the thread; some teams may use in-Slack
+    bots or self-built scripts, but public materials do not say which alternative ConnectChats actually
+    replaces.
+  usage_reason: 推断：相较手动复制粘贴，产品通过 MCP 服务器把聊天消息直接转发给模型并把回复推回同一线程，省去切换应用、复制上下文和回贴结果这几步，因此已在聊天窗口内处理文本的独立开发者或小团队管理员会在需要即时模型回复时选择它；公开材料尚无用户反馈证实这一动机。
+  usage_reason_en: 'Inference: versus manual copy-paste, the MCP server forwards the chat message to the
+    model and pushes the reply back into the same thread, removing app switching, context copying and
+    pasting the answer back, so developers already working inside a chat window would pick it for quick
+    model replies; no public user feedback confirms this motive yet.'

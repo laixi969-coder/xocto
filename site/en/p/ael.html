@@ -83,21 +83,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-21</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-22</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Public materials do not show how users complete this job today; the candidate summary mentions manual design-document reading and file-by-file review, but there is no citable user behavior or alternative-workflow evidence.</dd></div>
+      <div><dt>What it replaces</dt><dd>Public materials do not show how users currently perform architecture-consistency checks or which existing step ael actually replaces.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Useful problem, weak urgency</strong>
         <p>Trend: architectural drift in large codebases is becoming a team-level risk that human review can&#39;t sustain. Entry: regulated industries (fintech, healthtech) already mandate architecture docs; embedding ael&#39;s machine checks into compliance audits enables per-audit or per-repo subscription pricing, shifting cost from quarterly audits to pre-merge checks.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Public materials do not explain why users would choose ael over existing practice; product capability descriptions cannot substitute for user choice rationale, and the verification engine mechanism remains unverified.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Public evidence cannot explain why users would choose ael: all cited evidence points to the unrelated American Esoteric Laboratories and FEMA&#39;s Authorized Equipment List, so no causal link between product actions and user choice can be established.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>A tech lead or senior engineer taking over a legacy repository, refactoring architecture, or scaling a team needs to work with source code and design documents to confirm whether the code has drifted from the intended architecture and keep future changes checkable.</p>
-      <p>Public materials do not record the specific pain of this job: there is no user feedback, issue, case, or observable description of the old workflow, so the burden, frequency, or consequence of manual document reading and file-by-file review cannot be confirmed.</p>
+      <p>Tech leads or senior engineers taking over a legacy repository, refactoring architecture, or scaling a team need to confirm that code implementation has not drifted from intended architecture and behavior, in a repeatable way.</p>
+      <p>Public materials do not record the target users&#39; specific pain, frequency, or consequence of not solving it; the candidate summary&#39;s description of manual design-doc reading and file-by-file review is editorial framing, not citable user evidence.</p>
       <strong>Worth dissecting</strong>
     </details>
 
@@ -105,7 +105,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>Tech leads and senior engineers onboarding to a legacy repo or refactoring architecture previously relied on human doc review and file-by-file checks. ael takes repository source code and uses AI to generate a machine-checkable spec of intent and behavior bound to code lines, delivering an auto-detection file for architectural drift. The verification engine mechanics remain unconfirmed.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Public materials do not explain why users would choose ael over existing practice; product capability descriptions cannot substitute for user choice rationale, and the verification engine mechanism remains unverified.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Public evidence cannot explain why users would choose ael: all cited evidence points to the unrelated American Esoteric Laboratories and FEMA&#39;s Authorized Equipment List, so no causal link between product actions and user choice can be established.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -158,7 +158,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-21</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-22</p>
       </div>
     </div>
   </section>
@@ -184,15 +184,25 @@ Public information is limited; this view will update as more evidence appears.  
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://ael.sh" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">ael</span>
-        <span class="row-desc">Open-source signal · An open, machine-checked representation of a repository&#39;s intent, architecture, behavior, and reasoning, bound to source code. | repository stars: 569</span>
-        <span class="row-tail">2026-12-02</span>
-      </div></a></li>
       <li><a href="https://www.ael.com/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">Home | American Esoteric Laboratories (AEL)</span>
         <span class="row-desc">User pain · AEL provides access to laboratory testing and empowers patients to make informed decisions for themselves and their families. Visit our Cost-Saving Options page to learn about the resources available to help you manage your bills.</span>
         <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://www.ael.com/patients/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">Patients | American Esoteric Laboratories (AEL)</span>
+        <span class="row-desc">User pain · AEL delivers access to laboratory testing and empowers patients to make informed decisions for themselves and their families. Locate your nearest Patient Service Center from over 50 locations. Access our appointment booking system and choose a time that works with your schedule.</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://www.fema.gov/grants/tools/authorized-equipment-list" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">Authorized Equipment List | FEMA.gov</span>
+        <span class="row-desc">User pain · The Authorized Equipment List (AEL) is a tool for emergency managers, first responders and homeland security professionals. It contains approved equipment types allowed under FEMA’s preparedness grant programs.</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://ael.sh" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">ael</span>
+        <span class="row-desc">Open-source signal · An open, machine-checked representation of a repository&#39;s intent, architecture, behavior, and reasoning, bound to source code. | repository stars: 569</span>
+        <span class="row-tail">2026-12-02</span>
       </div></a></li>
       <li><a href="https://www.ael.com/clinicians/test-directory/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">Test Collection Manual - ael.com</span>
@@ -204,19 +214,9 @@ Public information is limited; this view will update as more evidence appears.  
         <span class="row-desc">User pain · Arkansas Early Learning (AEL) offers a FREE Infant, Toddler, and Pre-K childcare program serving 20 counties with numerous centers across the state of Arkansas. AEL is more than just daycare! We offer a variety of child and family support services in a loving, caring, and safe environment.</span>
         <span class="row-tail"></span>
       </div></a></li>
-      <li><a href="https://www.ael.com/patients/" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">Patients | American Esoteric Laboratories (AEL)</span>
-        <span class="row-desc">User pain · AEL delivers access to laboratory testing and empowers patients to make informed decisions for themselves and their families. Locate your nearest Patient Service Center from over 50 locations. Access our appointment booking system and choose a time that works with your schedule.</span>
-        <span class="row-tail"></span>
-      </div></a></li>
       <li><a href="https://ael.education/Account/Login" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">Log in - AEL</span>
         <span class="row-desc">User pain · Forgot your password? © 2026 Texas Education Agency (TEA). All Rights Reserved.</span>
-        <span class="row-tail"></span>
-      </div></a></li>
-      <li><a href="https://www.fema.gov/grants/tools/authorized-equipment-list" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">Authorized Equipment List | FEMA.gov</span>
-        <span class="row-desc">User pain · The Authorized Equipment List (AEL) is a tool for emergency managers, first responders and homeland security professionals. It contains approved equipment types allowed under FEMA’s preparedness grant programs.</span>
         <span class="row-tail"></span>
       </div></a></li>
       <li><a href="https://www.ameleague.com/" target="_blank" rel="noopener"><div class="row-head desk-row">
@@ -262,7 +262,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1246 in AI + Dev →
+        1262 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -354,7 +354,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4220 cases · 178 business reads</span>
+    <span>4297 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-22</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

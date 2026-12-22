@@ -94,3 +94,51 @@
     chains incident learning and between-attack defense testing into one step, reducing the burden of
     writing and validating rules, so security engineers needing fast post-attack coverage may choose it;
     the material does not describe input format or human confirmation.'
+- id: req-full-dynamic-immunity-2026-12-22
+  project_slug: dynamic-immunity
+  level: full
+  reviewed_at: '2026-12-22T03:48:57Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决攻击后从事件学习并测试新防御规则的需求，痛点在于下一次攻击前完成规则部署的时间压力；公开材料只有定位与星标，旧流程与交付细节缺失，价值判断属工作流结构推理。
+    evidence_ids:
+    - ev-0b97114dd5fc6573
+    - ev-c9828a0196388473
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 49 增至 58 只反映关注度，不能证明采用或持续使用；材料没有用户反馈、客户案例或 issue 讨论，无法判断共识卡在感知、场景还是利益环节。
+    evidence_ids:
+    - ev-0b97114dd5fc6573
+    - ev-c9828a0196388473
+  - gate: model
+    status: insufficient
+    reason: 材料未披露定价、收费方式或买方；按企业安全产品惯例推断可能向企业安全团队收费，但这是判断而非已验证事实，且项目仍处预发布阶段。
+    evidence_ids:
+    - ev-0b97114dd5fc6573
+  - gate: truth
+    status: challenged
+    reason: 材料未说明 AI 具体动作、测试方式、人工确认与部署交付；安全规则自动生成若缺少人工边界，承诺能否确定性兑现无法核对，存在安全风险。
+    evidence_ids:
+    - ev-0b97114dd5fc6573
+    - ev-196040d728164bdf
+  next_validation: 收集 dynamic-immunity 仓库的 README、issue 或发布说明，确认其输入格式、测试方式、人工确认环节与部署交付。
+  market: ''
+  job: 企业安全工程师在 Web 服务或 AI 代理遭遇攻击后，把事件记录交给 dynamic-immunity，让 AI 学习并测试新的防御规则，以便在下一次攻击前部署。
+  job_en: Enterprise security engineers, after an attack on web services or AI agents, feed incident records
+    into dynamic-immunity so AI can learn and test new defenses for deployment before the next attack.
+  pain: 公开材料只给出产品定位，未描述用户抱怨或旧流程耗时；从定位推断，攻击后手工复盘、编写并验证规则存在时间压力，但缺少用户侧痛点证据。
+  pain_en: Public material only gives the product positioning and no user complaints or old-workflow descriptions;
+    the time pressure of manual post-attack review, rule writing and validation is inferred, not evidenced
+    by users.
+  current_alternative: 材料未给出当前替代方式；从安全工程惯例推断，可能包括人工复盘、静态规则或现有安全产品，但这是结构推理而非公开事实。
+  current_alternative_en: The material gives no current alternative; manual review, static rules or existing
+    security products are possible by security-engineering convention, but this is structural inference,
+    not public fact.
+  usage_reason: 推断：相较人工复盘后手写规则，产品把事件学习与规则测试放在两次攻击之间完成，减少从复盘到可部署规则之间的手工环节；但材料未说明输入格式、测试方式与人工确认，具体减少哪一步仍无法核对。
+  usage_reason_en: 'Inference: versus manual review followed by hand-written rules, the product runs incident
+    learning and rule testing between attacks, cutting manual steps from review to deployable rules; however,
+    input format, testing method and human confirmation are unspecified, so the exact step reduced cannot
+    be verified.'

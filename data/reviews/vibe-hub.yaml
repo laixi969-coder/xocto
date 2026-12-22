@@ -316,3 +316,55 @@
     413 concepts into bilingual entries with interactive examples and exercises, letting users complete
     look-up, example, and practice in one place and reducing context switching, so novices would choose
     it when hitting unfamiliar terms mid-coding.'
+- id: req-full-vibe-hub-2026-12-22
+  project_slug: vibe-hub
+  level: full
+  reviewed_at: '2026-12-22T03:51:48Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 Vibe Coding 新手在写界面、前后端代码或 Git 操作时被陌生术语卡住、无法继续推进的需求；公开材料显示产品以 413 至 500 个概念的双语可视化解释、可交互示例与练习覆盖该任务，交付形态明确。痛点强度与不采用后果属工作流结构推理，尚无用户抱怨或采用行为直接佐证。
+    evidence_ids:
+    - ev-c3d3f72db59113a0
+    - ev-919e90c7a168ce4d
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库收藏数从 56 增至 62，说明社区注意到该项目，但收藏与关注只反映关注度，不能证明目标新手会持续使用或形成稳定场景；公开材料缺少用户评价、issue 讨论或使用反馈来确认共识卡在感知、场景还是利益环节。
+    evidence_ids:
+    - ev-c3d3f72db59113a0
+    - ev-f6cf00dd50d8a5ae
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或收入路径，无法判断钱来自 to C 学习者、to B 教育机构还是 to VC；这是商业证据缺口，不反推需求不存在。
+    evidence_ids:
+    - ev-c3d3f72db59113a0
+  - gate: truth
+    status: insufficient
+    reason: 产品以开源仓库形式公开，概念数量从 413 增至 500 并新增实景画廊，显示内容在持续扩充；但缺少部署文档、可复现实测或用户反馈来确认交付能否稳定发生，以及练习与示例的正确性边界。
+    evidence_ids:
+    - ev-919e90c7a168ce4d
+    - ev-f6cf00dd50d8a5ae
+  next_validation: 追踪 vibe-hub 公开仓库的 issue、discussion 与 release 记录，确认新手在何种编码场景下使用、替代了哪些查词方式，以及是否有付费或机构采用线索。
+  market: ''
+  job: 刚接触 Vibe Coding 的零基础转码者或业余编程学习者，在写界面、前后端代码或执行 Git 操作时遇到陌生术语，需要当场弄懂概念含义并继续写代码。
+  job_en: Zero-to-code career switchers and hobbyist programmers new to Vibe Coding who hit unfamiliar
+    terms while writing UI, frontend/backend code or running Git operations, and need to understand the
+    concept on the spot to keep coding.
+  pain: 公开材料显示产品面向 Vibe Coding 新手提供 413 至 500 个概念的双语可视化解释与可交互示例，说明其针对的是新手在编码过程中被术语卡住、无法继续推进的摩擦；但公开材料未给出用户抱怨、卡顿频率或不采用后果的直接证据，痛点强度属工作流结构推理。
+  pain_en: Public materials show the product offers bilingual visual explanations and interactive examples
+    for 413–500 concepts aimed at Vibe Coding beginners, indicating the friction of being blocked by unfamiliar
+    terminology mid-coding; however, no direct user complaints, frequency or consequence evidence is published,
+    so pain intensity is a workflow-structure inference.
+  current_alternative: 公开材料未直接描述用户现有做法；按任务结构推断，新手通常逐个去搜索引擎、Stack Overflow 或直接向 AI 助手提问来查术语，这些方式分散、缺少双语对照与可交互示例，且需要离开当前编码上下文。
+  current_alternative_en: Public materials do not directly describe current user behavior; by task structure,
+    beginners typically look up each term via search engines, Stack Overflow or by asking an AI assistant,
+    which is fragmented, lacks bilingual pairing and interactive examples, and pulls them out of the coding
+    context.
+  usage_reason: 推断：相较逐个搜索或问 AI，图鉴把术语解释、可交互示例与练习集中在同一入口，用户遇到陌生词时可直接定位到对应概念并动手试，减少在多个来源间跳转和反复提问的步骤，因此刚入门、术语储备不足的
+    Vibe Coding 新手会在编码受阻时选择它。
+  usage_reason_en: 'Inference: compared with searching term by term or asking an AI, the glossary concentrates
+    explanations, interactive examples and exercises in one entry, so a user hitting an unfamiliar term
+    can jump straight to the concept and try it hands-on, cutting the steps of hopping across sources
+    and re-asking; beginners with thin terminology who get blocked mid-coding would therefore choose it.'

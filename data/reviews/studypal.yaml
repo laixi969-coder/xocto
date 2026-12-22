@@ -260,3 +260,50 @@
   usage_reason_en: 'Inference: the product reads the paper via camera and takes voice input, returning
     only a step-level hint, removing the photo-search and device-switching steps, suited to students who
     want to keep the reasoning process.'
+- id: req-full-studypal-2026-12-22
+  project_slug: studypal
+  level: full
+  reviewed_at: '2026-12-22T03:51:26Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决学生做纸质作业卡在某一步时需离开纸面查整题答案的问题；输入为纸面步骤与语音，交付为该步骤提示，属工作流结构推理，痛点强度尚无用户反馈佐证。
+    evidence_ids:
+    - ev-bedacdb26f158552
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星数从73升至128只说明开发者关注度上升，未提供学生评价、使用案例或持续使用证据，无法判断目标用户是否形成共识。
+    evidence_ids:
+    - ev-bedacdb26f158552
+    - ev-b832586801739032
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径，买方可能是学生、家长或学校，属于判断而非已验证事实；中文生态检索也未发现相关供给。
+    evidence_ids:
+    - ev-bedacdb26f158552
+    - ev-2d0438541f435403
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明纸面识别准确率、多步推理能力与提示是否真正引导学习，交付能否稳定发生尚缺可复现证据。
+    evidence_ids:
+    - ev-bedacdb26f158552
+  next_validation: 追踪仓库 README、issue 与 discussion 是否披露纸面识别准确率、多步推理表现及学生实际使用反馈。
+  market: ''
+  job: 中学生或大学生做纸质作业、刷题卡住时，把手机对准纸面上卡住的那一步并口头提问，获得仅针对该步骤的提示，继续在纸上完成解题。
+  job_en: High school or university students stuck on a step of paper homework or practice problems point
+    a phone at that step and ask aloud, receiving a hint for that step so they can continue solving on
+    paper.
+  pain: 公开材料只说明产品定位为看纸面的多模态学习伙伴；痛点强度属结构推理：卡在某一步时，查整题答案或搜索会打断纸面解题节奏，且整题答案不利于自己完成下一步。
+  pain_en: 'Public materials only state the product is a paper-aware multimodal tutor; pain intensity
+    is a structural inference: when stuck on a step, looking up full answers or searching interrupts the
+    paper workflow and full answers do not help the student complete the next step themselves.'
+  current_alternative: 公开材料未描述用户现有做法；结构推理下，学生通常查整题答案、搜索题目或等老师讲解，这些方式会离开纸面或给出整题答案。
+  current_alternative_en: Public materials do not describe current practice; by structural inference,
+    students typically look up full answers, search the problem or wait for a teacher, which leaves the
+    paper or gives the whole answer.
+  usage_reason: 推断：产品通过摄像头读取纸面并接收语音，只返回该步骤的提示而非整题答案，减少离开纸面查整题答案这一步；识别准确率与多步推理能力尚缺公开证据。
+  usage_reason_en: 'Inference: the product reads the paper via camera and takes voice input, returning
+    only a step-level hint rather than the full answer, removing the step of leaving the paper to look
+    up answers; recognition accuracy and multi-step reasoning lack public evidence.'

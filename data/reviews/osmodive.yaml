@@ -92,3 +92,55 @@
     instruction lets the agent perform the clicks, typing, and scrolling, removing the need to locate
     controls and retype manually; users who already hold a Claude or ChatGPT plan or a local model can
     try it without buying another model, so they would choose it for repetitive desktop operations.'
+- id: req-full-osmodive-2026-12-22
+  project_slug: osmodive
+  level: full
+  reviewed_at: '2026-12-22T03:50:35Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决跨应用多步桌面操作需人工逐项点击输入的需求，痛点是重复定位控件与切换窗口；公开材料确认语音驱动代理点击、输入、滚动，旧替代为手动操作、脚本或 OpenAI Skydive。这是工作流结构推理，尚无用户反馈或成功率量化验证。
+    evidence_ids:
+    - ev-c06c65de2d202019
+    - ev-d30258577e5cef7a
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料仅有仓库说明与聚合页转载，未提供用户评价、客户案例、下载或持续使用数据；无法判断语音桌面代理是否形成稳定使用共识，关注度不能替代采用证据。
+    evidence_ids:
+    - ev-240d21867a3b16f3
+    - ev-7b7c2e8be1084b36
+  - gate: model
+    status: insufficient
+    reason: 项目免费开源，可复用用户已有的 Claude/ChatGPT 计划、本地模型或 API 密钥，但未披露定价、付费路径或商业交付方式；谁付钱及能否形成可重复收入仍是判断而非已验证事实。
+    evidence_ids:
+    - ev-62a5987bfc4349ef
+    - ev-effdaaea9ca22e8c
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明代理操作界面的权限范围、人工确认、失败回滚和跨平台一致性；语音驱动点击输入涉及误操作风险，承诺能否确定性交付尚无法核对。
+    evidence_ids:
+    - ev-811e2bb36bb288e1
+    - ev-dd78342d716b001f
+  next_validation: 追踪 osmodive 公开代码仓库 仓库的 README、issue 与 discussion，收集具体任务示例、权限与人工确认机制、失败处理方式及可复现实测结果。
+  market: ''
+  job: macOS 用户（早期 Windows 版本）在桌面处理跨应用的多步操作时，用语音下达指令，让代理在应用界面中点击、输入和滚动，完成一项具体任务。
+  job_en: A macOS user (with an early Windows version) handling multi-step, cross-application desktop
+    work issues a voice command so the agent clicks, types, and scrolls within application interfaces
+    to complete a specific task.
+  pain: 公开材料只说明代理能操作界面，未给出用户抱怨或案例；从工作流结构推断，痛点是跨应用多步操作需要人工反复切换窗口、定位控件并逐项输入，且现有模型计划无法直接驱动桌面界面。
+  pain_en: Public materials only state that the agent can operate interfaces and provide no user complaints
+    or cases; inferred from workflow structure, the pain is that multi-step cross-application work requires
+    repeated manual window switching, control locating, and item-by-item input, and existing model plans
+    cannot directly drive the desktop interface.
+  current_alternative: 用户目前手动操作应用、使用键盘快捷键或脚本/RPA；公开材料将 OpenAI Skydive 列为对标替代，但未说明 osmodive 具体替代其中哪一步。
+  current_alternative_en: Users currently operate applications manually, use keyboard shortcuts, or rely
+    on scripts/RPA; public materials name OpenAI Skydive as the benchmark alternative but do not specify
+    which step osmodive replaces.
+  usage_reason: 推断：相较手动逐项点击输入，osmodive 通过语音指令让代理直接执行点击、输入和滚动，减少用户定位控件与切换窗口的步骤；已持有 Claude/ChatGPT 计划或本地模型的
+    macOS 用户，在需要免手动完成多步桌面操作时可能选择它。
+  usage_reason_en: 'Inference: compared with manual item-by-item clicking and typing, osmodive lets the
+    agent directly perform clicks, typing, and scrolling from a voice command, reducing the steps of locating
+    controls and switching windows; macOS users who already hold a Claude/ChatGPT plan or local model
+    may choose it when they need hands-free completion of multi-step desktop tasks.'

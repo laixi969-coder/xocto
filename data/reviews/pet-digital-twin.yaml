@@ -334,3 +334,48 @@
   usage_reason_en: 'Inference: users might try it for the novelty of generating a pixel avatar from their
     own pet''s photo, but no public feedback or case shows which step of the old approach this reduces
     or which verifiable outcome it improves, so the choice motive remains speculative.'
+- id: req-full-pet-digital-twin-2026-12-22
+  project_slug: pet-digital-twin
+  level: full
+  reviewed_at: '2026-12-22T03:50:42Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它解决的是宠物主人把自家猫狗照片变成桌面像素动画形象、获得轻度陪伴娱乐的需求；但公开材料只有仓库功能描述与收藏数，没有用户痛点、使用频率或不采用代价的证据。从工作流结构推理，这属于可有可无的新鲜感消费，不采用没有明确损失，痛点刚性不足。
+    evidence_ids:
+    - ev-3d763193703ef282
+    - ev-a910cf30ea4f731a
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该 公开代码仓库 仓库的 README、issue 与 discussion，确认是否有真实宠物主人报告使用场景、生成效果与持续使用行为，以及是否出现定价或付费入口。
+  market: ''
+  job: 宠物主人在日常使用 Windows 电脑时，上传自家猫狗的真实照片，希望得到一个以自家宠物为原型的像素动画桌面形象，并在桌面上观察它自主活动，作为陪伴或娱乐。
+  job_en: While using a Windows PC, a pet owner uploads photos of their own cat or dog to obtain a pixel-animated
+    desktop avatar modeled on that pet, then watches it move autonomously on the desktop as companionship
+    or entertainment.
+  pain: 公开材料只说明产品能做什么，没有用户反馈、案例或行为证据表明宠物主人存在必须解决的具体痛点；从产品能力推断，它至多提供轻度陪伴或新鲜感，属于可有可无的娱乐消费，不采用也没有明确代价。
+  pain_en: Public materials only describe product capabilities; no user feedback, cases, or behavioral
+    evidence shows a concrete pain pet owners must solve. Inferred from capabilities, it offers at most
+    light companionship or novelty—optional entertainment with no clear cost of non-adoption.
+  current_alternative: 公开材料未说明用户当前如何完成同类任务；可观察的常见替代是手机相册与视频、社交平台上的宠物照片分享，以及现成的桌面宠物或像素挂件类应用，这些都不需要专门生成数字孪生。
+  current_alternative_en: Public materials do not state how users currently do this job; observable common
+    alternatives are phone photo albums and videos, sharing pet photos on social platforms, and existing
+    desktop-pet or pixel-widget apps, none of which require generating a digital twin.
+  usage_reason: 推断：相较直接看照片或使用现成桌面宠物，它通过把真实宠物照片转成像素动画并在桌面自主活动，减少用户自己制作动画的步骤，因此可能吸引想给自家宠物做个性化桌面形象的 Windows
+    用户尝试；但公开材料没有用户反馈支持这一动机，也没有证据表明会持续使用。
+  usage_reason_en: 'Inference: compared with viewing photos or using off-the-shelf desktop pets, it converts
+    real pet photos into pixel animation that lives autonomously on the desktop, sparing users from making
+    animations themselves; this may attract Windows users wanting a personalized desktop avatar of their
+    pet, but no public user feedback supports the motive or sustained use.'

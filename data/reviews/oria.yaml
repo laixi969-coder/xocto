@@ -40,3 +40,44 @@
   usage_reason_en: 'Inference: Oria puts parallel worktrees, diff review and file verification in one
     desktop workbench, cutting manual branch setup and window switching and giving pre-delivery checks
     a fixed place; developers running several coding tasks at once would choose it for that.'
+- id: req-full-oria-2026-12-22
+  project_slug: oria
+  level: full
+  reviewed_at: '2026-12-22T03:50:31Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决多代理并行改动互相干扰、交付前审阅分散的问题，但公开证据只有一句产品摘要，未给出用户痛点、旧替代行为或不采用的后果，价值结构无法从事实还原。
+    evidence_ids:
+    - ev-a259e4736c719910
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Oria 官方产品页或仓库 README、issue 与发布说明，确认任务输入方式、差异审阅与文件核验是自动还是人工确认，以及是否有用户报告实际使用。
+  market: ''
+  job: 开发者同时推进多个代码改动时，希望编码代理在隔离的 Git worktree 中并行执行任务，并在合并前审阅差异、核验文件后决定是否交付。
+  job_en: Developers pushing several code changes at once want coding agents to run in isolated Git worktrees
+    and to review diffs and verify files before deciding whether to merge.
+  pain: 公开材料只有一句产品摘要，未提供任何用户抱怨、issue、评价或案例；多代理共享工作区互相覆盖、交付前人工逐项检查易漏看等痛点属于编辑推断，尚无公开事实支撑。
+  pain_en: The only public material is a one-line product summary with no user complaints, issues, reviews
+    or cases; the pain of agents overwriting each other in a shared workspace and manual pre-delivery
+    checks missing problems is an editorial inference, not a documented fact.
+  current_alternative: 公开材料未记录开发者当前如何绕过该问题；按工作流结构推断，旧做法是在单仓库中依次运行代理，或手动创建分支与 worktree，再用 Git 差异视图和文件检查完成审阅。
+  current_alternative_en: Public material does not record how developers currently work around this; by
+    workflow inference, the old approach is running agents sequentially in one repository or manually
+    creating branches and worktrees, then reviewing with Git diff views and file checks.
+  usage_reason: 推断：若 Oria 真能把并行 worktree、差异审阅和文件核验收进同一桌面工作台，可省去手动建分支和切换窗口的步骤；但现有证据未说明其输入方式与核验流程，无法确认用户为何会选择它。
+  usage_reason_en: 'Inference: if Oria truly consolidates parallel worktrees, diff review and file verification
+    into one desktop workbench, it would save manual branch setup and window switching; but the evidence
+    does not describe its task input or verification flow, so why users would choose it cannot be confirmed.'

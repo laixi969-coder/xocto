@@ -183,3 +183,52 @@
     the selection-judgment and manual-configuration steps, so developers who just installed DSH and want
     a local model running quickly would pick it at first setup; this causal chain is structural reasoning
     without user feedback.'
+- id: req-full-dsh-hxm-bdmx-2026-12-22
+  project_slug: dsh-hxm-bdmx
+  level: full
+  reviewed_at: '2026-12-22T03:48:46Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决本地接入 DSH 时的模型选型与配置任务，痛点在于显存与兼容性判断易错、下载后跑不动需返工；公开材料已给出推荐、下载、启动、接入的交付闭环，属工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-7cff4ffab38adc92
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 40 增至 46 仅表明部分开发者关注，属关注度证据；缺少 issue、讨论或使用反馈说明是否形成持续采用共识。
+    evidence_ids:
+    - ev-7cff4ffab38adc92
+    - ev-1b6d8f43a9478d65
+  - gate: model
+    status: insufficient
+    reason: 开源插件未披露定价或商业路径，钱可能来自个人开发者自用或需要私有部署的团队采购，这是判断而非已验证事实；中文生态检索亦未发现相关供给记录。
+    evidence_ids:
+    - ev-7cff4ffab38adc92
+    - ev-b3f322e9eec7bbb3
+  - gate: truth
+    status: insufficient
+    reason: 推荐依据、硬件兼容范围、下载失败处理与接入后可核对结果均未在公开材料中说明，承诺能否确定性交付仍缺证据。
+    evidence_ids:
+    - ev-7cff4ffab38adc92
+  next_validation: 收集该仓库 README 与 release notes，核对模型推荐依据、硬件兼容范围、下载失败处理及接入后可复现结果。
+  market: ''
+  job: 开发者在本地电脑上准备接入 DeepSeek Harness 时，需要根据自己机器的显存与算力挑选可运行的本地模型，完成下载、启动并把模型接入 DSH，使本地推理可用。
+  job_en: A developer preparing to connect DeepSeek Harness on a local machine must pick a model that
+    fits the machine's VRAM and compute, download and start it, and wire it into DSH so local inference
+    works.
+  pain: 公开材料只列出推荐、下载、启动、接入四个动作，未给出旧流程的耗时或失败率；从工作流结构推断，痛点在于本地模型选型依赖对显存、量化格式与框架兼容性的判断，选错会导致下载后跑不动或接入失败，返工成本落在下载与调试环节。
+  pain_en: Public material lists only the four actions and gives no timing or failure rate; by workflow
+    inference the pain is that local model selection depends on judging VRAM, quantization format and
+    framework compatibility, and a wrong pick means a downloaded model that will not run or connect, pushing
+    rework into download and debugging.
+  current_alternative: 开发者通常手动查阅模型卡与量化版本、自行估算显存占用、从模型仓库下载文件，再按 DeepSeek Harness 文档手写本地服务地址与配置。
+  current_alternative_en: Developers typically read model cards and quantization variants by hand, estimate
+    VRAM usage themselves, download files from model repositories, and hand-write the local endpoint and
+    configuration per DeepSeek Harness docs.
+  usage_reason: 推断：相较手动查模型卡再逐项配置，该插件把配置探测、模型推荐、下载与启动合并为一次操作并直接写入 DSH 接入配置，省掉选型估算与手写连接参数两步；机器配置偏低、不想反复试错的本地部署开发者会在首次接入时选择它。
+  usage_reason_en: 'Inference: versus reading model cards and configuring step by step, the plugin folds
+    hardware probing, model recommendation, download and startup into one action and writes the DSH connection
+    config directly, removing the sizing estimate and hand-written endpoint steps; developers on modest
+    machines who want to avoid trial-and-error would pick it for first-time setup.'

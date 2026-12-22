@@ -154,3 +154,58 @@
     typing, removing step-by-step operation and scripting; developers can connect existing agents to the
     desktop via CLI/MCP without building a screen-reading execution layer. So desktop users doing frequent
     cross-app work and developers wanting agents to operate local software would choose it in '
+- id: req-full-openskydive-2026-12-22
+  project_slug: openskydive
+  level: full
+  reviewed_at: '2026-12-22T03:50:28Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决跨应用桌面操作需手动切换、复制粘贴的痛点，用语音/文字加本地视觉模型直接读屏并执行点击输入，旧流程与替代方式可还原；预览点击、先展示再执行的设计回应了误操作顾虑。此为工作流结构推理，非用户采用数据。
+    evidence_ids:
+    - ev-9e324efc83fcb245
+    - ev-d87459f4b0fbdaa2
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料仅有产品自述与“社区复刻 OpenAI Skydive”的定位，缺少用户评价、客户案例、下载或重复使用数据，无法判断是否形成持续采用；关注度不能替代采用证据。
+    evidence_ids:
+    - ev-f5011d42fc3f1a43
+    - ev-d87459f4b0fbdaa2
+  - gate: model
+    status: insufficient
+    reason: 项目为 MIT 开源、BYOK 与本地 Ollama，未披露定价或付费路径；可能来自企业内网部署、支持服务或托管版，这是判断而非已验证事实，存在开源项目无直接收入的风险。
+    evidence_ids:
+    - ev-d87459f4b0fbdaa2
+    - ev-f5011d42fc3f1a43
+  - gate: truth
+    status: insufficient
+    reason: 本地视觉模型执行点击输入存在误操作风险，材料提到预览每次点击与减少审批，但未说明权限边界、失败回退与人工确认的完整机制，交付确定性仍缺公开文档支撑。
+    evidence_ids:
+    - ev-9e324efc83fcb245
+    - ev-09ac83d13ebd2ee5
+  next_validation: 收集 openskydive 仓库的 README、issue 与 discussion，核验其实际支持的任务范围、预览/审批与权限边界说明，以及用户反馈与重复使用迹象。
+  market: ''
+  job: macOS/Windows 用户在需要跨应用操作桌面时，用语音或文字下达任务，由本地视觉模型识别屏幕并执行点击、输入，完成原本需手动切换窗口、复制粘贴的工作；开发者则通过 CLI/MCP 把
+    Codex、Claude Code 等代理接入桌面，让代理读取屏幕并执行本地任务。
+  job_en: macOS/Windows users issue voice or text commands for cross-application desktop work, with local
+    vision models reading the screen and performing clicks and typing to finish tasks that previously
+    required manual window switching and copy-paste; developers connect Codex, Claude Code and other agents
+    to desktop actions via CLI/MCP so agents can read the screen and execute local tasks.
+  pain: 跨应用重复操作需要人手动切换窗口、复制粘贴和逐项点击，步骤琐碎且易出错；把 AI 代理接到真实桌面又缺少现成的读屏与执行通道，开发者需自行拼装截图、坐标点击等工具链。
+  pain_en: Repetitive cross-app work requires manual window switching, copy-paste and item-by-item clicking,
+    which is tedious and error-prone; connecting AI agents to a real desktop lacks a ready screen-reading
+    and execution channel, forcing developers to assemble screenshot and coordinate-click toolchains themselves.
+  current_alternative: 用户目前靠手动操作、系统快捷键或 AppleScript 等脚本自动化；代理接入桌面则需自行拼装截图、坐标点击等工具链，或使用闭源云端方案（如 OpenAI
+    Skydive）。
+  current_alternative_en: Users currently rely on manual operation, system shortcuts or scripts such as
+    AppleScript; connecting agents to the desktop requires assembling screenshot and coordinate-click
+    toolchains by hand, or using closed cloud options such as OpenAI Skydive.
+  usage_reason: 推断：相较手动切换窗口或写脚本，openskydive 让用户用一句话描述目标，由本地视觉模型直接读屏并执行点击输入，省去逐步操作和脚本编写；其“预览每次点击、可先 show
+    me 再 run”的机制降低了误操作顾虑。开发者则可通过 CLI/MCP 把已有代理接到桌面，不必自建读屏执行层。因此频繁做跨应用搬运的用户和想让代理操作本地软件的开发者会在这些情况下选择它。
+  usage_reason_en: 'Inference: compared with manual window switching or writing scripts, openskydive lets
+    users state a goal in one sentence while local vision models read the screen and perform clicks and
+    typing, removing step-by-step operation and scripting; its preview-every-click and show-me-before-run
+    mechanism lowers the risk of misoperation. Developers can connect existing agents to the desktop via
+    CLI/MCP without building a screen-reading execution layer. So users doing frequent cross-ap'

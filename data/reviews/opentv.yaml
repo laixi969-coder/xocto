@@ -210,3 +210,49 @@
   usage_reason_en: 'Inference: opentv chains templates, coding agents and local or low-cost models into
     a reusable generation flow, reducing manual asset transfer between tools; teams that need to test
     multiple short-drama versions quickly would choose it.'
+- id: req-full-opentv-2026-12-22
+  project_slug: opentv
+  level: full
+  reviewed_at: '2026-12-22T03:50:30Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决短剧团队把剧本转成可发布成片时反复生成、调整和搬运素材的需求，痛点具体，旧流程依赖通用工具和人工分镜；这是基于产品说明的工作流结构推理。
+    evidence_ids:
+    - ev-0b87cebff88e090d
+    - ev-d1c034f00448792b
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 1,622 增至 2,026 显示开发者关注，但没有制作团队采用、成片交付或重复使用的公开证据。
+    evidence_ids:
+    - ev-0b87cebff88e090d
+    - ev-d41bf03ff71e0f6c
+  - gate: model
+    status: insufficient
+    reason: 开源项目本身没有披露定价或付费路径；可能由工作室按项目付费或购买模板服务，但这是推断，不是已验证事实。
+    evidence_ids:
+    - ev-0b87cebff88e090d
+  - gate: truth
+    status: insufficient
+    reason: 模板能否稳定产出可发布成片、人工审核边界和版权归属均未在材料中说明，交付确定性尚未核验。
+    evidence_ids:
+    - ev-0b87cebff88e090d
+    - ev-d1c034f00448792b
+  next_validation: 收集 opentv 仓库的 issue、讨论或示例成片，核验模板实际生成质量、人工审核步骤和用户反馈。
+  market: ''
+  job: 短剧或动态漫画制作团队在筹备竖屏短剧时，需要把剧本转成分镜、画面和剪辑素材，并交付可发布的成片工程。
+  job_en: Short-drama or motion-comic teams preparing vertical content need to turn scripts into storyboards,
+    visuals and editing assets and deliver a publishable project.
+  pain: 公开材料显示短剧制作需要反复生成和调整大量画面素材，模板复用和模型调用成本高，团队常在多个工具间手工搬运文件；但材料未提供用户对痛点的直接陈述。
+  pain_en: Public materials indicate short-drama production requires repeatedly generating and adjusting
+    many visual assets, with costly template reuse and model calls and manual file transfer between tools;
+    no direct user pain statements are provided.
+  current_alternative: 团队通常使用通用视频生成工具、剪辑软件和人工分镜，或购买 Higgsfield、LibTV 等商业模板服务。
+  current_alternative_en: Teams typically use general video-generation tools, editing software and manual
+    storyboarding, or buy commercial template services such as Higgsfield and LibTV.
+  usage_reason: 推断：opentv 把模板、编码代理和本地或低成本模型串成一次可复用的生成流程，减少团队在多个工具间手工搬运素材的步骤；需要快速试做多版短剧的团队会因此选择它。
+  usage_reason_en: 'Inference: opentv chains templates, coding agents and local or low-cost models into
+    a reusable generation flow, reducing manual asset transfer between tools; teams that need to test
+    multiple short-drama versions quickly would choose it.'

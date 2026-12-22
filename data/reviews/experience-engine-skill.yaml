@@ -316,3 +316,49 @@
   usage_reason_en: 'Inference: compared with restating principles in every prompt, the installed rule
     pack applies one set of design constraints during generation and review, reducing step-by-step corrections;
     indie teams prioritizing gameplay experience are more likely to choose it.'
+- id: req-full-experience-engine-skill-2026-12-22
+  project_slug: experience-engine-skill
+  level: full
+  reviewed_at: '2026-12-22T03:48:54Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决编码代理生成玩法或关卡代码时设计意图丢失的问题，痛点具体且不采用需反复纠正；规则包可一键安装到 40+ 代理，交付形式确定。此为工作流结构推理，公开材料无用户抱怨原文。
+    evidence_ids:
+    - ev-e2c217db163b53ab
+    - ev-84cc1535757e4e41
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 225 增至 238，仅显示关注度，不能证明设计师持续采用；公开材料缺少 issue、讨论或客户案例说明安装后的实际使用。
+    evidence_ids:
+    - ev-e2c217db163b53ab
+    - ev-84cc1535757e4e41
+  - gate: model
+    status: insufficient
+    reason: 开源免费，未披露定价或付费路径；可能由工作室为定制规则或评审服务付费，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-84cc1535757e4e41
+  - gate: truth
+    status: insufficient
+    reason: 规则包能否稳定改善代理产出、是否需人工复核，公开材料未给出可核对结果；仅有一键安装与代理兼容性说明。
+    evidence_ids:
+    - ev-e2c217db163b53ab
+  next_validation: 收集该仓库的 issue、discussion 或使用案例，核验安装后代理产出与人工复核的具体结果。
+  market: ''
+  job: 独立游戏设计师在让 Claude Code、Cursor 等编码代理生成玩法、关卡或系统代码时，把《体验引擎》的设计原则带进代理的生成与检查过程，拿到符合设计意图的代码与设计建议。
+  job_en: Indie game designers using coding agents such as Claude Code or Cursor to generate gameplay,
+    level or system code need game-design principles from Designing Games carried into the agent's generation
+    and review, so the output matches design intent.
+  pain: 编码代理默认按通用软件逻辑生成内容，设计师需反复在提示词里口头纠正或事后手改，设计意图容易在代码生成中丢失；公开材料未给出用户抱怨原文，此痛点为基于产品定位的工作流推理。
+  pain_en: Coding agents default to generic software logic, forcing designers to repeatedly correct prompts
+    or hand-edit output, so design intent is easily lost; no user complaint text is public, so this pain
+    is a workflow inference from the product positioning.
+  current_alternative: 设计师在每次提示词里临时粘贴设计原则、依赖个人评审，或直接手写和修改代码。
+  current_alternative_en: Designers paste design principles into prompts ad hoc, rely on personal review,
+    or hand-write and edit code directly.
+  usage_reason: 推断：相较每次在提示词里重述原则，安装后的规则包让代理在生成和检查时直接套用同一套设计约束，减少设计师逐条纠正的步骤；重视玩法体验的独立团队更可能选择它。
+  usage_reason_en: 'Inference: compared with restating principles in every prompt, the installed rule
+    pack applies one set of design constraints during generation and review, reducing step-by-step corrections;
+    indie teams prioritizing gameplay experience are more likely to choose it.'

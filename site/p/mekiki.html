@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-21</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-22</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未说明用户现有做法；结构推理上，替代方式是人工在 npm/PyPI 等注册表搜索包名、查看发布者与下载量、比对仓库来源，或直接信任 agent 输出后安装。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未说明用户当前的具体替代流程；结构推理下，常见做法是人工在注册表页面核对包名、发布者与下载量，或依赖 agent 自身判断，缺少自动化的哈希与发布记录比对。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势：agent 生态爆发后，依赖供应链安全从边缘问题变成阻塞项，类似 npm audit 但面向 MCP 技能层。切入：面向中小团队和独立开发者，把 OSS 依赖审计嵌入 CI/CD 管道，按审计次数或团队席位收费，而非卖工具本身。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较人工逐个查注册表，mekiki 以 MCP 服务器、CLI 和 Agent Skill 形式接收待验证包名，自动检索注册表并比对源码哈希与发布记录，输出核验报告，把多步人工核查压缩为 agent 工作流内的一次调用，因此会在 agent 自动引入依赖的场景被选择。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 mekiki 仓库的 issue、discussion 与 README 更新，确认是否有用户报告实际部署场景、替代的旧流程及核验结果。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较人工逐条查注册表，mekiki 以 MCP 服务器和 CLI 接收待验证包名，自动检索注册表并比对源码哈希与发布记录，输出核验报告，把多步人工核对压缩为一次调用，因此会在 agent 自动引入依赖的场景下被选择。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 mekiki 仓库的 issue、discussion 与 README 部署文档，确认是否有用户报告在 agent 工作流中实际部署、替代了何种旧流程以及核验结果是否可复现。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>AI 工程师或全栈开发者在 agent 工作流中准备引入一个 OSS 依赖前，处理 agent 给出的包名与注册表元数据，完成包名真实性核验与源码比对，再决定是否拉取。</p>
-      <p>公开材料显示产品针对 slopsquatting（仿冒包名）风险；结构推理上，agent 生成的包名可能不存在或与真实包近似，人工逐个查注册表、比对发布记录与源码哈希负担重，漏检会导致拉取恶意或错误依赖。</p>
+      <p>AI 工程师或全栈开发者在 agent 工作流中准备引入一个 OSS 依赖前，需要处理 agent 生成的包名与注册表元数据，完成包名真伪核验并决定是否拉取。</p>
+      <p>公开材料显示产品针对 slopsquatting（仿冒包名）风险；结构推理下，agent 生成的包名可能指向不存在或仿冒的注册表条目，若直接拉取会引入恶意代码，而人工逐条比对注册表与发布记录负担重且易漏。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决 agent 工作流引入 OSS 依赖前确认包名未被仿冒的需求，痛点是 slopsquatting 导致拉取恶意或错误依赖；公开仓库说明其以只读方式检索注册表并比对源码哈希与发布记录，交付路径可确定。此为工作流结构推理，尚无用户痛点或采用数据。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较人工逐个查注册表，mekiki 以 MCP 服务器、CLI 和 Agent Skill 形式接收待验证包名，自动检索注册表并比对源码哈希与发布记录，输出核验报告，把多步人工核查压缩为 agent 工作流内的一次调用，因此会在 agent 自动引入依赖的场景被选择。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 mekiki 仓库的 issue、discussion 与 README 更新，确认是否有用户报告实际部署场景、替代的旧流程及核验结果。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决 agent 工作流引入 OSS 依赖前确认包名未被仿冒的需求，痛点是 slopsquatting 可能引入恶意代码且人工核对注册表负担重；公开仓库说明其以 MCP/CLI 检索注册表并比对哈希与发布记录，交付路径可确定，属结构推理。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较人工逐条查注册表，mekiki 以 MCP 服务器和 CLI 接收待验证包名，自动检索注册表并比对源码哈希与发布记录，输出核验报告，把多步人工核对压缩为一次调用，因此会在 agent 自动引入依赖的场景下被选择。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 mekiki 仓库的 issue、discussion 与 README 部署文档，确认是否有用户报告在 agent 工作流中实际部署、替代了何种旧流程以及核验结果是否可复现。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,37 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决 agent 工作流引入 OSS 依赖前确认包名未被仿冒的需求，痛点是 slopsquatting 导致拉取恶意或错误依赖；公开仓库说明其以只读方式检索注册表并比对源码哈希与发布记录，交付路径可确定。此为工作流结构推理，尚无用户痛点或采用数据。</p>
+          <p>它解决 agent 工作流引入 OSS 依赖前确认包名未被仿冒的需求，痛点是 slopsquatting 可能引入恶意代码且人工核对注册表负担重；公开仓库说明其以 MCP/CLI 检索注册表并比对哈希与发布记录，交付路径可确定，属结构推理。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/sahenjp/mekiki" target="_blank" rel="noopener">mekiki · 2026-12-05 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开仓库显示约 142 至 147 个 star，说明开发者社区有初步关注，但 star 只反映关注度，不能证明目标用户持续使用或已将其留在工作流中；缺少 issue、讨论或用户反馈。</p>
+          <p>公开仓库显示收藏数从 144 增至 160，说明开发者社区有关注，但收藏与关注不能证明目标用户持续使用或形成共识；缺少 issue、讨论或客户案例说明谁在何种场景部署。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/sahenjp/mekiki" target="_blank" rel="noopener">mekiki · 2026-12-05 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料未披露定价、付费主体或收入路径；作为开源 MCP 工具，可能的付费方是企业安全或平台团队，但这只是判断而非已验证事实，缺少采购或商业条款证据。</p>
+          <p>公开材料未披露定价、付费主体或收入路径；作为开源 MCP 工具，钱可能来自企业安全采购、托管服务或捐赠，这是判断而非已验证事实，缺少付费证据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开仓库仅说明只读检索与哈希比对能力，未提供可复现的核验结果、误报漏报数据或人工与安全边界说明，交付能否稳定发生尚缺公开证据。</p>
+          <p>公开仓库仅说明只读核验能力，缺少可复现的实测、部署文档或 issue 记录来确认哈希比对与发布记录核验能否稳定交付，以及人工与安全边界如何界定。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/sahenjp/mekiki" target="_blank" rel="noopener">mekiki · 2026-12-05 ↗</a>
+          </div>
         </article>
       </div>
     </details>
@@ -157,7 +166,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-21。未发现仅限该覆盖范围。 · 2026-12-21</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-22。未发现仅限该覆盖范围。 · 2026-12-22</p>
       </div>
     </div>
   </section>
@@ -226,7 +235,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1246 个 →
+        AI + 开发 共 1262 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +327,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4220 个案例 · 178 份生意判断</span>
+    <span>4297 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-22</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

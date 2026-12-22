@@ -432,3 +432,52 @@
     communication into one executable artifact, so learners can run it and check against the role''s requirements,
     reducing the rework of ''understanding concepts but still unable to build''; engineers preparing for
     FDE interviews or newly owning customer-site projects would choose it when they need run'
+- id: req-full-fde-cookbook-2026-12-22
+  project_slug: fde-cookbook
+  level: full
+  reviewed_at: '2026-12-22T03:49:02Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 FDE 需要同时掌握 AI 系统设计、部署与客户沟通的需求，痛点是技能链分散、缺少可运行示例；公开材料显示其以 30 个配方加可运行应用交付，属工作流结构推理，尚无用户痛点自述。
+    evidence_ids:
+    - ev-bfde96568bd707d5
+    - ev-1a7393854ae997f0
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏从 320 增至 349，说明社区关注度上升，但收藏不等于持续使用或目标用户采用；公开材料缺少 issue、讨论或用户反馈来证明 FDE 从业者实际将其纳入学习或工作流。
+    evidence_ids:
+    - ev-bfde96568bd707d5
+    - ev-1a7393854ae997f0
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或收入路径；作为开源学习资源，可能通过个人品牌、咨询或课程变现，但这是判断而非已验证事实，缺少付费或采购证据。
+    evidence_ids:
+    - ev-bfde96568bd707d5
+  - gate: truth
+    status: insufficient
+    reason: 公开材料只说明每日发布配方并附带可运行应用，未提供可复现的部署文档、运行结果或安全边界说明，无法核验 30 个配方是否都能稳定交付。
+    evidence_ids:
+    - ev-bfde96568bd707d5
+    - ev-e076088dc57a9358
+  next_validation: 追踪 fde-cookbook 仓库的 issue、discussion 与 README 部署文档，确认是否有 FDE 从业者报告实际运行配方、替代旧学习流程或提出持续使用反馈。
+  market: ''
+  job: 一名准备或刚转岗为 Forward Deployed Engineer 的工程师，在客户现场需要把 AI 系统从设计落到可运行应用时，借助每日一个系统设计配方和可运行示例，补齐架构、数据管道、模型部署与客户沟通的完整技能链。
+  job_en: An engineer preparing for or newly in a Forward Deployed Engineer role, when delivering an AI
+    system on a customer site, uses daily system-design recipes and runnable apps to build the full skill
+    chain of architecture, data pipelines, model deployment, and customer communication.
+  pain: FDE 岗位要求同时具备 AI 系统设计、部署与客户沟通能力，但公开材料只表明该资源试图覆盖这些技能，尚未给出用户自述的痛点强度、发生频率或不采用的具体代价；这是基于岗位任务结构的推断。
+  pain_en: The FDE role requires AI system design, deployment, and customer-facing skills together, but
+    public materials only show the resource attempts to cover these skills and do not provide user-reported
+    pain intensity, frequency, or the cost of not adopting it; this is an inference from the job structure.
+  current_alternative: 公开材料未说明用户当前如何完成这项工作，也未说明它实际替代了什么旧流程；从岗位任务推断，替代方式可能是零散博客、通用 AI 教程或在实际项目中边做边学。
+  current_alternative_en: Public materials do not show how users currently complete this job or what old
+    workflow it replaces; inferred alternatives are scattered blog posts, generic AI tutorials, or learning
+    on the job.
+  usage_reason: 推断：相较零散教程，该资源把系统设计配方与可运行应用配对，用户可直接运行示例并对照架构与部署步骤，减少从零拼装示例和查找部署细节的负担；准备转岗或需要快速补齐 FDE 技能链的工程师可能因此选择它。
+  usage_reason_en: 'Inference: compared with scattered tutorials, the resource pairs system-design recipes
+    with runnable apps, letting users run examples and compare architecture and deployment steps, reducing
+    the burden of assembling examples and finding deployment details from scratch; engineers preparing
+    to move into FDE roles or needing to quickly build the skill chain may choose it.'

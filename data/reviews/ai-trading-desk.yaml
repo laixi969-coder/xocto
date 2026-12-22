@@ -386,3 +386,46 @@
     risk checklists in one repository, sparing users the cross-repo search and interface alignment and
     letting them check risk rules in one place; self-deploying retail traders or small teams choosing
     their own model would pick it at build time.'
+- id: req-full-ai-trading-desk-2026-12-22
+  project_slug: ai-trading-desk
+  level: full
+  reviewed_at: '2026-12-22T03:47:34Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它想解决个人交易者拼装 AI 交易台时组件分散的问题，但公开材料只有组件清单，未说明具体痛点、不采用代价或从信号到下单的交付闭环，属于功能拼凑，价值关不成立。
+    evidence_ids:
+    - ev-7c3261bad39f8d7b
+    - ev-3fc392215f7a9ab3
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该仓库的 README、issue 与 discussion，确认是否有用户报告实际部署、替代了哪套旧流程，以及信号到下单链路是否可复现。
+  market: ''
+  job: 个人交易者或小型量化团队在自行选定模型后，把 Grok Bots、开源交易机器人、MCP 服务器、桌面提示词与风控清单拼装成一套可运行的交易台，完成从信号生成到下单的流程。
+  job_en: A retail trader or small quant team, after choosing a model themselves, assembles Grok Bots,
+    open-source bots, MCP servers, desk prompts and risk checklists into a runnable trading desk that
+    goes from signal generation to order placement.
+  pain: 公开材料只给出组件清单，未说明用户在哪一步受阻、不采用会付出什么代价；从信号到下单的完整链路仍需自行拼装，说明它更像组件集合而非已解决的痛点。
+  pain_en: Public materials only list components and never state where users get stuck or what it costs
+    to go without it; the signal-to-order chain still has to be assembled by hand, suggesting a component
+    bundle rather than a solved pain point.
+  current_alternative: 个人交易者通常直接用券商或交易所自带的下单界面、现成开源交易机器人（如 Freqtrade 类框架）或自写脚本；公开材料未说明本仓库相较这些旧做法替代了哪一步。
+  current_alternative_en: Retail traders typically use broker/exchange order interfaces, existing open-source
+    trading bots (e.g. Freqtrade-style frameworks) or self-written scripts; public materials do not show
+    which step this repo replaces.
+  usage_reason: 推断：仓库把提示词、MCP 服务器与风控清单放在一处，可能减少用户四处搜集组件的时间，但未说明它如何改善信号质量、下单执行或风控结果，因此难以判断哪类用户会在什么情况下选择它而非现成机器人。
+  usage_reason_en: 'Inference: bundling prompts, MCP servers and risk checklists in one repo may save
+    time spent hunting for components, but nothing shows it improves signal quality, execution or risk
+    outcomes, so it is unclear which users would pick it over existing bots.'

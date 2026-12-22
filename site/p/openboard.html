@@ -83,21 +83,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-21</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-22</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开证据未记录开发团队当前如何完成该任务，无法确认他们使用云端看板、复制粘贴还是自定义脚本。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开证据未提及开发团队当前如何把任务传给 AI 代理；现有材料只显示教育场景使用互动白板软件，无法识别该任务的替代方式。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>解决问题，但需求刚性不足</strong>
         <p>趋势是 AI 代理开始直接读写项目任务系统，而不是只生成文本；切入可从需要本地数据合规的小型开发团队进入，把任务库做成代理可调用的本地接口，按团队部署或支持收费。</p></dd></div>
-      <div><dt>使用理由</dt><dd>公开证据未说明用户为何会选择该产品；现有材料全部指向教学白板软件 OpenBoard，与候选摘要描述的项目管理及 MCP 能力不一致。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>检索 openboard 项目管理产品的官方仓库 README、MCP 文档与开放 issue，确认其真实功能、权限边界及用户使用反馈。</dd></div>
+      <div><dt>使用理由</dt><dd>公开证据未说明任何开发团队选择该产品的原因；现有材料仅支持教育工作者使用互动白板，无法解释开发团队为何会选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>检索 openboard 项目仓库的 README、MCP 文档与开放 issue/discussion，确认其是否真实提供本地任务看板与 MCP 接口，并核对代理读写任务的权限与冲突处理说明。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>开发团队在本地管理项目任务时，希望让 AI 代理通过 MCP 读取和更新任务状态，以减少手工同步看板与代理上下文的工作。</p>
-      <p>公开证据未提供任何用户痛点、抱怨或采用行为；候选摘要所称的“手工同步看板与代理上下文”没有可引用的公开材料支持。</p>
+      <p>开发团队在本地管理项目任务时，让 AI 代理通过 MCP 读取和更新任务状态，以减少手工同步看板与代理上下文的工作。</p>
+      <p>公开证据未提供任何关于任务看板与 AI 代理之间缺少接口、需要手工同步或维护上下文的用户痛点材料；现有证据全部描述教育互动白板，无法支持该痛点。</p>
       <strong>值得拆解</strong>
     </details>
 
@@ -105,8 +105,8 @@
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">公开事实</span><p>开发团队在本地管理项目任务时，把任务看板交给 openboard，并通过其 MCP 服务器让 AI 代理读取或更新任务状态；用户最终得到本地保存的项目记录和代理可调用的任务接口，具体同步规则与权限边界仍待核验。</p></div>
-        <div><span class="field-k">工作流推理</span><p>公开证据未说明用户为何会选择该产品；现有材料全部指向教学白板软件 OpenBoard，与候选摘要描述的项目管理及 MCP 能力不一致。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>检索 openboard 项目管理产品的官方仓库 README、MCP 文档与开放 issue，确认其真实功能、权限边界及用户使用反馈。</p></div>
+        <div><span class="field-k">工作流推理</span><p>公开证据未说明任何开发团队选择该产品的原因；现有材料仅支持教育工作者使用互动白板，无法解释开发团队为何会选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>检索 openboard 项目仓库的 README、MCP 文档与开放 issue/discussion，确认其是否真实提供本地任务看板与 MCP 接口，并核对代理读写任务的权限与冲突处理说明。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -158,7 +158,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-21。未发现仅限该覆盖范围。 · 2026-12-21</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-22。未发现仅限该覆盖范围。 · 2026-12-22</p>
       </div>
     </div>
   </section>
@@ -184,23 +184,28 @@
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://igorsyrbu.github.io/openboard/" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">openboard</span>
-        <span class="row-desc">开源信息 · 开发团队在本地管理项目任务时，把任务看板交给 openboard，并通过其 MCP 服务器让 AI 代理读取或更新任务状态；用户最终得到本地保存的项目记录和代理可调用的任务接口，具体同步规则与权限边界仍待核验。</span>
-        <span class="row-tail">2026-12-04</span>
-      </div></a></li>
       <li><a href="https://openboard.ch/en" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">openboard.ch</span>
-        <span class="row-desc">用户痛点</span>
-        <span class="row-tail"></span>
-      </div></a></li>
-      <li><a href="https://openboard.ch/en/download" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">openboard.ch</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
       </div></a></li>
       <li><a href="https://www.openboard.org/en/download" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">openboard.org</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://openboard.en.softonic.com/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">openboard.en.softonic.com</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://igorsyrbu.github.io/openboard/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">openboard</span>
+        <span class="row-desc">开源信息 · 开发团队在本地管理项目任务时，把任务看板交给 openboard，并通过其 MCP 服务器让 AI 代理读取或更新任务状态；用户最终得到本地保存的项目记录和代理可调用的任务接口，具体同步规则与权限边界仍待核验。</span>
+        <span class="row-tail">2026-12-04</span>
+      </div></a></li>
+      <li><a href="https://openboard.ch/en/download" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">openboard.ch</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
       </div></a></li>
@@ -247,7 +252,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E6%95%88%E7%8E%87">
-        AI + 效率 共 650 个 →
+        AI + 效率 共 661 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -339,7 +344,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4220 个案例 · 178 份生意判断</span>
+    <span>4297 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-22</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

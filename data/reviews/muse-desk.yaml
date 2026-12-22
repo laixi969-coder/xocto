@@ -423,3 +423,50 @@
     each account''s login state and sessions in one desktop interface with one-click switching, removing
     the re-login and session-rebuild step, so users who rotate frequently across Muse AI accounts would
     choose it when handling multi-account tasks in parallel.'
+- id: req-full-muse-desk-2026-12-22
+  project_slug: muse-desk
+  level: full
+  reviewed_at: '2026-12-22T03:50:06Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多 Muse AI 账号并行操作时反复登录、切换浏览器配置文件的摩擦，痛点在于账号状态分散打断连续会话；公开仓库说明已给出输入（登录状态与会话）、动作（一键切换与同步）与交付（统一多账号工作区），据此工作流结构推理成立，但痛点强度与不采用代价仍缺用户证据。
+    evidence_ids:
+    - ev-6a1ae0991b7087eb
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从 116 升至 137 说明开发者社区持续关注，但收藏与关注只反映注意力，不能证明目标用户已把它留在日常工作流或形成稳定使用；公开材料缺少 issue、讨论或用户反馈来确认强场景。
+    evidence_ids:
+    - ev-6a1ae0991b7087eb
+    - ev-b63a02702785f138
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或收入路径；按产品形态推断可能来自个人用户或小团队的 to C 付费或开源赞助，但这是判断而非已验证事实，缺少任何付费或采购记录。
+    evidence_ids:
+    - ev-6a1ae0991b7087eb
+  - gate: truth
+    status: insufficient
+    reason: 交付能否稳定发生尚缺可复现证据：公开材料未说明多账号登录状态同步的可靠性、Muse AI 平台条款是否允许此类多账号管理，以及账号安全与人工边界如何处理。
+    evidence_ids:
+    - ev-6a1ae0991b7087eb
+  next_validation: 追踪 muse-desk 仓库的 issue 与 discussion，确认是否有用户报告实际多账号场景、替代的旧流程以及同步失败或账号安全边界问题。
+  market: ''
+  job: 同时运营多个 Muse AI 账号的个人或小团队，在需要并行处理不同账号的会话与登录状态时，打开桌面工具集中管理这些账号，完成一键切换与状态同步，拿到统一界面下即时可用的多账号工作区。
+  job_en: An individual or small team running several Muse AI accounts opens the desktop tool to manage
+    those accounts' login states and sessions in one place, switching and syncing state in one click to
+    get an immediately usable multi-account workspace.
+  pain: 公开材料只给出产品定位，未提供用户抱怨；按工作流结构推理，多账号并行时反复重新登录、切换浏览器配置文件会打断连续操作，账号状态分散导致上下文丢失，这是该工具试图消除的摩擦。
+  pain_en: Public materials give only the product positioning, not user complaints; by workflow-structure
+    inference, repeatedly re-logging in and switching browser profiles across accounts interrupts continuous
+    work and scatters account state, which is the friction the tool targets.
+  current_alternative: 公开材料未说明用户当前做法；结构上最可能的旧替代是浏览器多配置文件、无痕窗口或手动登出再登录来切换账号。
+  current_alternative_en: Public materials do not state the current practice; structurally the likely
+    alternatives are multiple browser profiles, incognito windows, or manual logout-and-login to switch
+    accounts.
+  usage_reason: 推断：相较逐个浏览器配置文件手动登录，产品把各账号登录状态与会话收进同一桌面界面并支持一键切换，省去重复登录与切换窗口这一步，因此需要频繁在多个 Muse AI 账号间往返的用户会在并行处理会话时选择它。
+  usage_reason_en: 'Inference: versus manually logging in per browser profile, the product keeps each
+    account''s login state and session in one desktop interface with one-click switching, removing the
+    re-login and window-switching step, so users who move between several Muse AI accounts would choose
+    it when handling sessions in parallel.'

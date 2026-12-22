@@ -1805,3 +1805,48 @@
     details, removing the step of tracing logs line by line and letting developers quickly locate dropped
     key information when model behavior goes wrong, so they would choose it during long-conversation debugging
     or when context nears its limit.'
+- id: req-full-dsh-context-2026-12-22
+  project_slug: dsh-context
+  level: full
+  reviewed_at: '2026-12-22T03:48:42Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决长会话中上下文被静默压缩、剪枝后关键信息丢失却无法定位的需求；不解决的后果是反复重跑或凭猜测补信息。公开材料仅给出插件功能说明，旧流程与代价属工作流结构推理，尚无用户抱怨或案例佐证。
+    evidence_ids:
+    - ev-ca3f9f957a0a3328
+  - gate: consensus
+    status: insufficient
+    reason: 可归因到本项目的公开行为证据缺失：现有证据均为同生态其他插件（dsh-workflow-canvas、dsh-damping）的仓库收藏数，不能证明 dsh-context 被目标用户持续采用。
+    evidence_ids:
+    - ev-86b06c8b3a3ab727
+    - ev-d590860303242420
+  - gate: model
+    status: insufficient
+    reason: 未见定价页、付费主体或采购记录；按插件形态推断可能走开源免费加生态分发，或由 DeepSeek Harness 用户以 to C 方式付费，但这是判断而非已验证事实。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 缺少部署文档、issue 或可复现实测来确认面板展示的上下文统计与真实压缩事件一致，也未说明对敏感上下文的本地处理与安全边界。
+    evidence_ids: []
+  next_validation: 追踪 dsh-context 自身的 npm 页面与代码仓库 issue/discussion，确认是否有用户报告用它定位到被压缩丢弃的关键信息，以及是否出现定价或赞助入口。
+  market: ''
+  job: 使用 DeepSeek Harness 跑长对话或多轮任务的开发者，在上下文被压缩、剪枝或演进后，需要查看这一轮对话里实际装了什么、丢掉了什么，以判断关键信息是否还在、下一步该补什么。
+  job_en: Developers running long or multi-turn DeepSeek Harness sessions need to inspect what the context
+    actually holds and what was dropped after compaction, pruning, or evolution, so they can tell whether
+    key facts survived and what to re-supply next.
+  pain: 上下文压缩与剪枝是静默发生的，用户只能看到结果变差或模型“忘了”关键信息，却无法定位是哪一步丢的；排查只能靠翻原始日志或重跑对话，代价高且不可核对。
+  pain_en: 'Compaction and pruning happen silently: users only notice degraded answers or a model that
+    ''forgot'' key facts, without being able to locate which step dropped them; diagnosis means digging
+    through raw logs or re-running the conversation, which is costly and unverifiable.'
+  current_alternative: 当前替代是直接阅读原始会话日志、手动估算 token 占用，或凭经验重开对话、重新粘贴关键信息；DeepSeek Harness 本身未提供上下文组成与演进的可视化面板。
+  current_alternative_en: Today users read raw session logs, estimate token usage by hand, or simply restart
+    the conversation and re-paste key facts; DeepSeek Harness itself offers no visual panel for context
+    composition and evolution.
+  usage_reason: 推断：相较翻日志，插件把上下文组成、压缩与剪枝事件直接呈现为面板和命令输出，用户在一次查看中就能定位被丢弃的片段并决定补回哪段，因此长会话调试或关键任务中途出现遗忘迹象的开发者会选用它。
+  usage_reason_en: 'Inference: instead of grepping logs, the plugin surfaces context composition plus
+    compaction and pruning events as a panel and command output, letting a user locate the dropped segment
+    in one look and decide what to re-supply; developers debugging long sessions or seeing mid-task forgetting
+    would pick it.'

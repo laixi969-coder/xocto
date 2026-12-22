@@ -43,3 +43,56 @@
     SnapLogic equivalents, reducing engineers'' line-by-line reading and rewriting; early customer feedback
     reports up to 80% lower migration cost and about 50% shorter time, so enterprises facing legacy-skill
     shortages and migration budget pressure would choose it.'
+- id: req-full-legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agent-2026-12-22
+  project_slug: legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agent
+  level: full
+  reviewed_at: '2026-12-22T03:49:44Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决旧 ETL 集成迁移耗时 12–18 个月、成本数百万美元且依赖稀缺旧平台工程师的痛点，交付可测试、可文档化的 SnapLogic 等价流程；此为基于供应商说明的工作流结构推理，尚无独立用户证据。
+    evidence_ids:
+    - ev-45158419c89c6a3a
+    - ev-1c50bc0926095f13
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料仅有供应商转述的早期客户反馈成本与时间降幅，未披露客户名称、数量或持续采用；登录页与 Designer 说明只证明产品存在，不构成采用共识。
+    evidence_ids:
+    - ev-63407f7f13c90ad8
+    - ev-45158419c89c6a3a
+  - gate: model
+    status: insufficient
+    reason: SnapLogic 为企业级集成平台并需预约演示，但公开材料未给出 SLIM 的定价、按项目还是按流程收费；买方应为迁移旧平台的企业 IT 部门，此为判断而非已验证事实。
+    evidence_ids:
+    - ev-63407f7f13c90ad8
+    - ev-1c50bc0926095f13
+  - gate: truth
+    status: supported
+    reason: 迁移目标明确为生成可测试、可文档化的 SnapLogic 流程，且人工仍需确认生成流程与测试结果，交付边界与人工复核环节清楚，未把 AI 输出当作无人确认的最终结果。
+    evidence_ids:
+    - ev-45158419c89c6a3a
+    - ev-1c50bc0926095f13
+  next_validation: 收集 SnapLogic 官方 SLIM 产品页或公开客户案例，确认其定价方式、已披露的迁移客户及交付结果。
+  market: ''
+  job: 企业数据平台工程师在把 Informatica PowerCenter 或 IBM DataStage 上的数千条旧集成工作流迁往云端时，读取旧流程定义，生成 SnapLogic 等价流程，并完成测试与文档，最终交付可运行的迁移结果。
+  job_en: Enterprise data platform engineers migrating thousands of legacy integration workflows off Informatica
+    PowerCenter or IBM DataStage to the cloud must read legacy workflow definitions, generate SnapLogic
+    equivalents, and complete testing and documentation to deliver runnable migrated pipelines.
+  pain: 公开材料称手工迁移通常耗时 12–18 个月、花费数百万美元，且依赖逐年减少的旧平台工程师；不迁移则旧集成无法支撑云原生架构与 AI 应用。这是供应商自述的痛点，尚无独立用户抱怨或案例佐证。
+  pain_en: Public material states manual migration typically takes 12–18 months and costs millions of
+    dollars while relying on a shrinking pool of legacy-platform engineers; not migrating leaves legacy
+    integrations unable to support cloud-native architectures and AI applications. This is vendor-stated
+    pain without independent user complaints or cases.
+  current_alternative: 由熟悉旧平台的工程师逐条分析、重写和测试集成流程，或外包给系统集成商；SnapLogic Designer 本身提供手工创建和管理集成工作流的工具。
+  current_alternative_en: Engineers familiar with the legacy platform manually analyze, rewrite, and test
+    integration workflows one by one, or outsource to system integrators; SnapLogic Designer itself offers
+    tools for manually creating and managing integration workflows.
+  usage_reason: 推断：相较逐条人工重写，SLIM 让 AI 代理直接读取旧流程定义并生成、测试 SnapLogic 等价流程，减少工程师逐条阅读与重写的步骤；供应商称早期客户反馈迁移成本最高降
+    80%、时间约缩短 50%，因此面临旧平台技能短缺与迁移预算压力的企业会选择它。该动机为结构推理，非用户自述。
+  usage_reason_en: 'Inference: versus line-by-line manual rewriting, SLIM has AI agents read legacy workflow
+    definitions and generate and test SnapLogic equivalents, cutting the engineer''s reading-and-rewriting
+    steps; the vendor reports early customer feedback of up to 80% lower cost and about 50% shorter time,
+    so enterprises facing legacy-skill shortages and migration budget pressure would choose it. This motive
+    is structural inference, not user testimony.'

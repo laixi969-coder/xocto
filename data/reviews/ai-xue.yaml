@@ -417,3 +417,54 @@
     of Chinese Vol. 1–2 and a 71-page English Vol. 2 with 20 bounds exercises under CC BY-NC-SA 4.0, plus
     Typst source and interactive labs, letting teachers adapt themes and scripts instead of writing from
     scratch and students self-study by volume.'
+- id: req-full-ai-xue-2026-12-22
+  project_slug: ai-xue
+  level: full
+  reviewed_at: '2026-12-22T03:47:41Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决高中 AI 通识课缺少与课标对齐、含可动手实验的结构化教材的需求；公开事实显示产品提供 178 页中文上下册、71 页英文第二册及 20 个边界练习，并开放 Typst 源码可自改。痛点刚性来自教师需自行拼凑材料、学生缺少自学路径，交付内容确定；此为工作流结构推理，尚无用户抱怨或采用数据。
+    evidence_ids:
+    - ev-352ab99288ff6695
+    - ev-9d35728abd7ed0a9
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库星标从 942 增至 988，说明开发者社区持续关注，但星标属于关注度证据，不能证明高中教师或学生实际采用、持续使用或将其留在工作流中；缺少课堂部署、使用反馈或教学案例。
+    evidence_ids:
+    - ev-352ab99288ff6695
+    - ev-9d35728abd7ed0a9
+  - gate: model
+    status: insufficient
+    reason: 产品以 CC BY-NC-SA 4.0 免费发布，Typst 主题与脚本为 MIT，公开材料未见定价、付费路径或采购记录；谁付钱（学校、教师、学生或仅靠捐赠/融资）无法从公开证据判断，这是商业证据缺口，不反推需求不存在。
+    evidence_ids:
+    - ev-352ab99288ff6695
+  - gate: truth
+    status: supported
+    reason: 公开事实显示教材以 Typst 源码与高清 PDF 形式发布，含交互实验与 20 个边界练习，内容交付可确定复现；但缺少课堂实际使用、实验环境运行与安全边界的公开验证记录，交付稳定性仅由发布形态支持。
+    evidence_ids:
+    - ev-352ab99288ff6695
+    - ev-9d35728abd7ed0a9
+  next_validation: 追踪项目仓库的 issue、discussion 与官网更新，查找高中教师课堂部署、学生使用反馈或教学案例等公开记录，以核验实际采用与持续使用。
+  market: ''
+  job: 高中教师和高中生在 AI 通识课备课或自学时，需要处理 LLM 数学基础与边界练习等材料，完成一套与课标对齐、含可动手实验的结构化教学或学习任务。
+  job_en: High school teachers and students preparing or self-studying an AI literacy course need to work
+    through LLM math foundations and boundary exercises to complete a structured, standards-aligned curriculum
+    with hands-on labs.
+  pain: 公开材料未直接记录用户抱怨；从产品定位与内容结构推断，痛点是高中 AI 通识课缺少与课标对齐、含可动手实验的现成教材，教师需自行拼凑材料，学生缺少可自学的结构化路径。
+  pain_en: Public materials do not record user complaints directly; inferred from product positioning
+    and content structure, the pain is the lack of a standards-aligned, lab-equipped textbook for high
+    school AI literacy, forcing teachers to assemble materials and leaving students without a structured
+    self-study path.
+  current_alternative: 公开材料未说明用户当前的具体替代方式；结构上可推断为教师自行搜集零散讲义、开源课程或商业教材，学生依赖网络零散教程或课堂讲义。
+  current_alternative_en: Public materials do not specify current alternatives; structurally inferred
+    as teachers assembling scattered handouts, open courses, or commercial textbooks, and students relying
+    on fragmented online tutorials or class notes.
+  usage_reason: 推断：相较自行拼凑零散材料，产品以 CC BY-NC-SA 4.0 免费提供 178 页中文上下册与 71 页英文第二册（含 20 个边界练习），并开放 Typst 源码供教师按课标改写，减少了从零编写与排版教材的步骤，因此缺少现成教材的高中教师和需要结构化自学路径的学生会在备课或自学时选择它。
+  usage_reason_en: 'Inferred: compared with assembling scattered materials, the product offers 178 pages
+    of Chinese volumes and a 71-page English Vol. 2 with 20 boundary exercises free under CC BY-NC-SA
+    4.0, plus Typst source for teachers to adapt to standards, removing the step of writing and typesetting
+    a textbook from scratch; teachers lacking ready materials and students needing a structured self-study
+    path would choose it for lesson prep or self-study.'
