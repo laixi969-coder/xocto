@@ -35,16 +35,16 @@ canonical_url: https://designtaste.wtf
 summary: Curated website design inspiration gallery, open zero-auth MCP server for AI agents, and shareable
   moodboard lists.
 first_seen: '2026-12-05T03:39:33Z'
-last_seen: '2026-12-21T01:17:27Z'
+last_seen: '2026-12-22T03:20:37Z'
 status: queued
 sources:
 - github
 sightings:
 - source: github
   url: https://designtaste.wtf
-  seen_at: '2026-12-21T01:17:27Z'
+  seen_at: '2026-12-22T03:20:37Z'
   metrics:
-    stars: 377
+    stars: 380
     forks: 40
     open_issues: 4
   kind: product

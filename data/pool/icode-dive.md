@@ -31,16 +31,16 @@ summary: 'Open-source alternative to OpenAI Skydive: voice-first, local-first co
   agent voice for Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, Cline, Amp, Qwen Code,
   Goose, OpenCode and Pi.'
 first_seen: '2026-12-16T09:51:35Z'
-last_seen: '2026-12-21T01:17:27Z'
+last_seen: '2026-12-22T03:20:37Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://icodehq.github.io/icode-dive/
-  seen_at: '2026-12-21T01:17:27Z'
+  seen_at: '2026-12-22T03:20:37Z'
   metrics:
-    stars: 569
+    stars: 590
     forks: 25
     open_issues: 3
   kind: product

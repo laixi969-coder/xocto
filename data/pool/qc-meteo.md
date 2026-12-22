@@ -33,18 +33,18 @@ canonical_url: https://meteo.weishenai.cn/weather-api
 summary: 免费中国城市天气(3577城)、全国中央气象台实时预警、ECMWF/GFS/GRAPES数值预报与ERA5历史API · 零依赖CLI(qc-meteo) / AI Skill / Remote
   MCP Server
 first_seen: '2026-12-19T01:18:08Z'
-last_seen: '2026-12-21T01:17:27Z'
+last_seen: '2026-12-22T03:20:37Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://meteo.weishenai.cn/weather-api/
-  seen_at: '2026-12-21T01:17:27Z'
+  seen_at: '2026-12-22T03:20:37Z'
   metrics:
-    stars: 191
-    forks: 4
-    open_issues: 1
+    stars: 222
+    forks: 5
+    open_issues: 0
   kind: product
 ---
 

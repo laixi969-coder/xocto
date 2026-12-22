@@ -1,0 +1,42 @@
+---
+slug: year-in-review-new-vc-funds-emerge-amid-exits-but-indias-fun
+name: 'Year in review: New VC funds emerge amid exits, but India’s funding funnel remains uneven'
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMi1gFBVV95cUxPclpnQW9LZWpsYnFZWGJzSUgwZzNtX1BrZFlGejlxRndqZEdZNWxzMG1zZXlSZkpmbllPbkU1WEhjZEFNUUg0cXRnWFFDZjR4MUJBU3JHMjR6U2RKTEdPNGl0eUNXbTdVZ0R1QWdDZlJocWJRNzdvMnlMRFItcjJWVlNqVFhtb3RvY0xEbnJ0Sm5VcndtRjNTNXF5QTJRTllJUlhRMDBFMWprREFNVUlWT1I0Z0JpbFByeGcwNnViandjNm10Z0wzVmFnZ1BFdGV6TGIzUE1B0gHbAUFVX3lxTE9FamtTeXdFTW1HUVFZOWZVUW93WkpUQXZpSTR4TE5KSGZTdnV6M3k5RnJydUxlc21sWTlTcHgzNVNjLUxaNW82Q2ZhUnl0Wnlydzcyc3hnY1ZKcHprUENsNy03MUdRWGtta2JPeWRyODRMWGxqMDBSVng2Zi0wajVOY0hpZlBZbUxPc0xtVGZOOU16UkRVUzY1QUkxZW1kanYxR2F1R1VnV2U0N3NVTXN1ZzJ2N0NVZnlXamVKMUVDa0RoZ2FobF9mckdVQWVxOEcxVE01U3B1N1dXNA?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMi1gFBVV95cUxPclpnQW9LZWpsYnFZWGJzSUgwZzNtX1BrZFlGejlxRndqZEdZNWxzMG1zZXlSZkpmbllPbkU1WEhjZEFNUUg0cXRnWFFDZjR4MUJBU3JHMjR6U2RKTEdPNGl0eUNXbTdVZ0R1QWdDZlJocWJRNzdvMnlMRFItcjJWVlNqVFhtb3RvY0xEbnJ0Sm5VcndtRjNTNXF5QTJRTllJUlhRMDBFMWprREFNVUlWT1I0Z0JpbFByeGcwNnViandjNm10Z0wzVmFnZ1BFdGV6TGIzUE1B0gHbAUFVX3lxTE9FamtTeXdFTW1HUVFZOWZVUW93WkpUQXZpSTR4TE5KSGZTdnV6M3k5RnJydUxlc21sWTlTcHgzNVNjLUxaNW82Q2ZhUnl0Wnlydzcyc3hnY1ZKcHprUENsNy03MUdRWGtta2JPeWRyODRMWGxqMDBSVng2Zi0wajVOY0hpZlBZbUxPc0xtVGZOOU16UkRVUzY1QUkxZW1kanYxR2F1R1VnV2U0N3NVTXN1ZzJ2N0NVZnlXamVKMUVDa0RoZ2FobF9mckdVQWVxOEcxVE01U3B1N1dXNA?oc=5
+summary: 'Year in review: New VC funds emerge amid exits, but India’s funding funnel remains uneven The
+  Economic Times'
+first_seen: '2026-12-22T03:21:08Z'
+last_seen: '2026-12-22T03:21:08Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMi1gFBVV95cUxPclpnQW9LZWpsYnFZWGJzSUgwZzNtX1BrZFlGejlxRndqZEdZNWxzMG1zZXlSZkpmbllPbkU1WEhjZEFNUUg0cXRnWFFDZjR4MUJBU3JHMjR6U2RKTEdPNGl0eUNXbTdVZ0R1QWdDZlJocWJRNzdvMnlMRFItcjJWVlNqVFhtb3RvY0xEbnJ0Sm5VcndtRjNTNXF5QTJRTllJUlhRMDBFMWprREFNVUlWT1I0Z0JpbFByeGcwNnViandjNm10Z0wzVmFnZ1BFdGV6TGIzUE1B0gHbAUFVX3lxTE9FamtTeXdFTW1HUVFZOWZVUW93WkpUQXZpSTR4TE5KSGZTdnV6M3k5RnJydUxlc21sWTlTcHgzNVNjLUxaNW82Q2ZhUnl0Wnlydzcyc3hnY1ZKcHprUENsNy03MUdRWGtta2JPeWRyODRMWGxqMDBSVng2Zi0wajVOY0hpZlBZbUxPc0xtVGZOOU16UkRVUzY1QUkxZW1kanYxR2F1R1VnV2U0N3NVTXN1ZzJ2N0NVZnlXamVKMUVDa0RoZ2FobF9mckdVQWVxOEcxVE01U3B1N1dXNA?oc=5
+  seen_at: '2026-12-22T03:21:08Z'
+  metrics: {}
+  kind: news
+---
+
+# Year in review: New VC funds emerge amid exits, but India’s funding funnel remains uneven
+
+Year in review: New VC funds emerge amid exits, but India’s funding funnel remains uneven The Economic Times
+
+## 笔记
+
+

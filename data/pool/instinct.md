@@ -35,8 +35,8 @@ url: https://instinct.com/
 canonical_url: https://instinct.com
 summary: A personal AI assistant accessed through text and phone calls.
 first_seen: '2026-08-29T03:43:29Z'
-last_seen: '2026-12-21T01:16:59Z'
-status: watching
+last_seen: '2026-12-22T03:21:08Z'
+status: pending_filter
 sources:
 - newssearch
 - marketfeeds
@@ -191,6 +191,21 @@ sightings:
 - source: marketfeeds
   url: https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/
   seen_at: '2026-12-15T16:02:57Z'
+  metrics: {}
+  kind: news
+- source: marketfeeds
+  url: https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/
+  seen_at: '2026-12-22T03:21:00Z'
+  metrics: {}
+  kind: news
+- source: marketfeeds
+  url: https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration
+  seen_at: '2026-12-22T03:21:00Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMirwFBVV95cUxPc2JKQTZLek1aN0JpVmpyRUQ1WDFPbVNORTNDU2dBS1lJRTByRkc5a1phdmp2X3Z6eDBxMnN5NWp2U19nZEkyN2tCWjlBOG9USExYdGhVYjlnSUpXTjVHZGg2NE1iYzVMdENmVVZaT2FxYmszZGJJMGJTM2NreTZlcnVPekJVV09oRkZzM1h4Wm40ZGlaRE8wMXdrUzNmX0thRERLZnYwNGtGTjBtay1J?oc=5
+  seen_at: '2026-12-22T03:21:08Z'
   metrics: {}
   kind: news
 ---

@@ -36,18 +36,18 @@ url: https://github.com/EL4CTEO/rust-blender-mcp
 canonical_url: https://github.com/EL4CTEO/rust-blender-mcp
 summary: Blender MCP, in Rust. 20x faster tool calls.
 first_seen: '2026-12-07T03:31:14Z'
-last_seen: '2026-12-21T01:17:27Z'
+last_seen: '2026-12-22T03:20:37Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/EL4CTEO/rust-blender-mcp
-  seen_at: '2026-12-21T01:17:27Z'
+  seen_at: '2026-12-22T03:20:37Z'
   metrics:
-    stars: 1660
-    forks: 124
-    open_issues: 4
+    stars: 1683
+    forks: 127
+    open_issues: 5
   kind: product
 ---
 

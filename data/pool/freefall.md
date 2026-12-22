@@ -29,18 +29,18 @@ canonical_url: https://github.com/walidboulanouar/freefall
 summary: 'The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for
   macOS that works with any model.'
 first_seen: '2026-12-15T16:02:26Z'
-last_seen: '2026-12-21T01:17:27Z'
+last_seen: '2026-12-22T03:20:37Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/walidboulanouar/freefall
-  seen_at: '2026-12-21T01:17:27Z'
+  seen_at: '2026-12-22T03:20:37Z'
   metrics:
-    stars: 36187
-    forks: 6159
-    open_issues: 2213
+    stars: 38736
+    forks: 6517
+    open_issues: 2341
   kind: product
 ---
 

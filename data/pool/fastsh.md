@@ -41,18 +41,18 @@ canonical_url: https://github.com/QwinkleTee/fastsh
 summary: Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone
   Rust .exe
 first_seen: '2026-12-08T07:43:07Z'
-last_seen: '2026-12-21T01:17:27Z'
+last_seen: '2026-12-22T03:20:37Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/QwinkleTee/fastsh
-  seen_at: '2026-12-21T01:17:27Z'
+  seen_at: '2026-12-22T03:20:37Z'
   metrics:
-    stars: 2736
-    forks: 188
-    open_issues: 42
+    stars: 2777
+    forks: 194
+    open_issues: 50
   kind: product
 ---
 

@@ -23,17 +23,17 @@ summary: Is that avatar generated?. Many fake accounts use AI-generated faces. C
   and ai and deepfake detector widget on the page. FaceOnLive face recognition and liveness across platforms
   for identity verification.
 first_seen: '2026-12-19T01:18:08Z'
-last_seen: '2026-12-21T01:17:27Z'
+last_seen: '2026-12-22T03:20:37Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/markamador888-lab/ai-avatar-hugo
-  seen_at: '2026-12-21T01:17:27Z'
+  seen_at: '2026-12-22T03:20:37Z'
   metrics:
-    stars: 67
-    forks: 69
+    stars: 64
+    forks: 65
     open_issues: 0
   kind: product
 ---

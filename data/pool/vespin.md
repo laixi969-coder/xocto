@@ -29,17 +29,17 @@ url: https://vespin.dev/
 canonical_url: https://vespin.dev
 summary: a Slack style workspace for coding agents
 first_seen: '2026-12-21T01:17:21Z'
-last_seen: '2026-12-21T01:17:21Z'
+last_seen: '2026-12-22T03:20:31Z'
 status: watching
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://vespin.dev/
-  seen_at: '2026-12-21T01:17:21Z'
+  seen_at: '2026-12-22T03:20:31Z'
   metrics:
-    points: 12
-    comments: 16
+    points: 15
+    comments: 17
   kind: product
 ---
 

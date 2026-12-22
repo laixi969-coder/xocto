@@ -38,16 +38,16 @@ canonical_url: https://github.com/Ryze-AI-Adgent/seo-skills
 summary: Claude skills for Google Search Console audits, traffic drops, indexing, and keyword research,
   with optional Ryze AI access.
 first_seen: '2026-12-10T10:24:57Z'
-last_seen: '2026-12-18T01:30:44Z'
+last_seen: '2026-12-22T03:20:37Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/Ryze-AI-Adgent/seo-skills
-  seen_at: '2026-12-18T01:30:44Z'
+  seen_at: '2026-12-22T03:20:37Z'
   metrics:
-    stars: 282
+    stars: 281
     forks: 0
     open_issues: 0
   kind: product

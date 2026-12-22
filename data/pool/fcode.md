@@ -31,18 +31,18 @@ canonical_url: https://ftooling.dev/fcode
 summary: Native Rust coding-agent harness — CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in
   /swarm
 first_seen: '2026-12-20T00:58:27Z'
-last_seen: '2026-12-21T01:17:27Z'
+last_seen: '2026-12-22T03:20:37Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://ftooling.dev/fcode/
-  seen_at: '2026-12-21T01:17:27Z'
+  seen_at: '2026-12-22T03:20:37Z'
   metrics:
-    stars: 194
-    forks: 3
-    open_issues: 0
+    stars: 204
+    forks: 4
+    open_issues: 11
   kind: product
 ---
 

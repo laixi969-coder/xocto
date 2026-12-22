@@ -33,16 +33,16 @@ canonical_url: https://github.com/zejazefugob456-ctrl/lingyu
 summary: Ultra-low-latency Windows AI desktop voice & vision controller. Free local SenseVoiceSmall ASR
   (~35 ms) + 0.187 ms pixel-verified action cache.
 first_seen: '2026-12-20T00:58:27Z'
-last_seen: '2026-12-21T01:17:27Z'
+last_seen: '2026-12-22T03:20:37Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/zejazefugob456-ctrl/lingyu
-  seen_at: '2026-12-21T01:17:27Z'
+  seen_at: '2026-12-22T03:20:37Z'
   metrics:
-    stars: 50
+    stars: 57
     forks: 7
     open_issues: 0
   kind: product

@@ -29,18 +29,18 @@ url: https://stencil.so/tern
 canonical_url: https://stencil.so/tern
 summary: ⌥ Terminal with the workspace wired in. Built by Stencil Labs.
 first_seen: '2026-12-21T01:17:27Z'
-last_seen: '2026-12-21T01:17:27Z'
+last_seen: '2026-12-22T03:20:37Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://stencil.so/tern
-  seen_at: '2026-12-21T01:17:27Z'
+  seen_at: '2026-12-22T03:20:37Z'
   metrics:
-    stars: 1659
-    forks: 149
-    open_issues: 71
+    stars: 2588
+    forks: 223
+    open_issues: 138
   kind: product
 ---
 

@@ -39,17 +39,17 @@ canonical_url: https://github.com/OmarFaroukDahmani/ai-avatar-wp-shortcodes
 summary: ai-avatar-wp-shortcodes. Many fake accounts use AI-generated faces. Check an avatar with the
   detector. FaceOnLive face recognition and liveness across platforms for identity verification.
 first_seen: '2026-12-19T01:18:08Z'
-last_seen: '2026-12-21T01:17:27Z'
+last_seen: '2026-12-22T03:20:37Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/OmarFaroukDahmani/ai-avatar-wp-shortcodes
-  seen_at: '2026-12-21T01:17:27Z'
+  seen_at: '2026-12-22T03:20:37Z'
   metrics:
-    stars: 66
-    forks: 69
+    stars: 63
+    forks: 67
     open_issues: 0
   kind: product
 ---

@@ -33,16 +33,16 @@ url: https://www.trip.com
 canonical_url: https://trip.com
 summary: Trip.com hotel and flight search plugin for AI agents (Agent Plugins v1)
 first_seen: '2026-12-14T10:01:34Z'
-last_seen: '2026-12-21T01:17:27Z'
+last_seen: '2026-12-22T03:20:37Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://www.trip.com
-  seen_at: '2026-12-21T01:17:27Z'
+  seen_at: '2026-12-22T03:20:37Z'
   metrics:
-    stars: 176
+    stars: 209
     forks: 11
     open_issues: 0
   kind: product

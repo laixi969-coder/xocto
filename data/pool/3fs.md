@@ -27,17 +27,17 @@ url: https://github.com/deepseek-ai/3fs
 canonical_url: https://github.com/deepseek-ai/3fs
 summary: High Performance Distributed Filesystem
 first_seen: '2026-12-21T01:17:21Z'
-last_seen: '2026-12-21T01:17:21Z'
-status: watching
+last_seen: '2026-12-22T03:20:31Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://github.com/deepseek-ai/3fs
-  seen_at: '2026-12-21T01:17:21Z'
+  seen_at: '2026-12-22T03:20:31Z'
   metrics:
-    points: 251
-    comments: 52
+    points: 295
+    comments: 64
   kind: news
 ---
 

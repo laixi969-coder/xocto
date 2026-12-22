@@ -1,0 +1,19 @@
+- id: ev-dbc3b92e1b4e8c35
+  project_slug: alpstar
+  url: https://www.v2ex.com/t/1266465
+  title: Claude Code 和 Codex 跑完自动弹 Mac 通知：两段配置，复制就能用
+  published_at: '2026-12-21T16:01:06Z'
+  collected_at: '2026-12-22T03:20:29Z'
+  source_kind: product
+  tier: independent
+  fact: "让 AI 跑一个长任务，切去看别的，回来发现它十分钟前就停在那等我授权了。这种事遇到几次之后，我给 Claude Code 和 Codex 都配了跑完提醒。下面两段配置都对过官方文档（12\
+    \ 月 20 日），在 macOS 上用系统自带的 osascript 弹通知，不用装任何东西。\r\n\r\n一、Claude Code：用 hooks\r\n\r\nClaude Code 能在特定事件发生时执行一条命令。用两个事件就够了：\r\
+    \n- Stop：Claude 回答完时触发\r\n- Notification：它需要你时触发。matcher 写 `permission_prompt` 是要你授权，`idle_prompt`\
+    \ 是已经在等你输入\r\n\r\n打开 ~/.claude/settings.json（没有就新建，对所有项目生效；只想对一个项目生效就写在项目里的 .claude/settings.json），加上：\r\
+    \n\r\n```json\r\n{\r\n  \"hooks\": {\r\n    \"Stop\": [\r\n      {\r\n        \"hooks\": [\r\n   \
+    \       {\r\n            \"type\": \"command\",\r\n            \"command\": \"osascript -e 'display\
+    \ notification \\\"Claude finished\\\" with title \\\"Claude Code\\\"'; afplay /System/Library/Sounds/Glass.aiff\"\
+    \r\n          }\r\n        ]\r\n      }\r\n    ],\r\n    \"Notification\": [\r\n      {\r\n      \
+    \  \"matcher\": \"permission_prompt\",\r\n        \"hooks\": [\r\n          {\r\n            \"type\"\
+    : \"command\",\r\n            \"command\": \"osascript -e 'display notification \\\"Claude needs your\
+    \ permission\\\" with title \\\"Claude Code\\\"'\"\r\n          }\r\n        ]"

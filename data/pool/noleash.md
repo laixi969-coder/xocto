@@ -28,17 +28,17 @@ canonical_url: https://github.com/STARMEXXX/noleash
 summary: The strongest uncensored AI your computer can run. One-command install, works offline, lives
   in your Telegram and writes posts in your voice.
 first_seen: '2026-12-13T09:40:55Z'
-last_seen: '2026-12-20T00:58:27Z'
+last_seen: '2026-12-22T03:20:37Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/STARMEXXX/noleash
-  seen_at: '2026-12-20T00:58:27Z'
+  seen_at: '2026-12-22T03:20:37Z'
   metrics:
-    stars: 66
-    forks: 21
+    stars: 67
+    forks: 22
     open_issues: 0
   kind: product
 ---

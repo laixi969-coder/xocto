@@ -39,17 +39,17 @@ summary: 'ai-image-check-hugo-site. You run a site for anyone who wants to check
   search or detector right on the page: Drop an image into the detector and get a quick read. FaceOnLive
   face recognition and liveness across platforms for identity verification.'
 first_seen: '2026-12-19T01:18:08Z'
-last_seen: '2026-12-21T01:17:27Z'
+last_seen: '2026-12-22T03:20:37Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/INFIRNALDRAGON/ai-image-check-hugo-site
-  seen_at: '2026-12-21T01:17:27Z'
+  seen_at: '2026-12-22T03:20:37Z'
   metrics:
-    stars: 68
-    forks: 71
+    stars: 66
+    forks: 70
     open_issues: 0
   kind: product
 ---

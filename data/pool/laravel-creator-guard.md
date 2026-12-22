@@ -34,16 +34,16 @@ summary: Someone is using my face. Find places your own photos appear so you can
   the face search widget and ai and deepfake detector widget on the page. FaceOnLive face recognition
   and liveness across platforms for identity verification.
 first_seen: '2026-12-19T01:18:08Z'
-last_seen: '2026-12-21T01:17:27Z'
+last_seen: '2026-12-22T03:20:37Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/Nathan-Gaudin/laravel-creator-guard
-  seen_at: '2026-12-21T01:17:27Z'
+  seen_at: '2026-12-22T03:20:37Z'
   metrics:
-    stars: 68
+    stars: 67
     forks: 68
     open_issues: 0
   kind: product

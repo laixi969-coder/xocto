@@ -37,16 +37,16 @@ summary: Iris · The art of scientific visualization. 17 open-source agent skill
   to plot data, illustrate scientific figures, design graphical abstracts and infographics, and check
   color accessibility.
 first_seen: '2026-12-21T01:17:27Z'
-last_seen: '2026-12-21T01:17:27Z'
+last_seen: '2026-12-22T03:20:37Z'
 status: queued
 sources:
 - github
 sightings:
 - source: github
   url: https://jlsteenwyk.com/iris/
-  seen_at: '2026-12-21T01:17:27Z'
+  seen_at: '2026-12-22T03:20:37Z'
   metrics:
-    stars: 195
+    stars: 240
     forks: 6
     open_issues: 0
   kind: product

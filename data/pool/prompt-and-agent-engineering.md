@@ -21,17 +21,17 @@ canonical_url: https://o2eg.github.io/prompt-and-agent-engineering
 summary: A practical guide to prompt engineering and agentic software development, from writing and evaluating
   prompts to guiding coding agents with specs, project instructions, and code review.
 first_seen: '2026-12-14T10:01:34Z'
-last_seen: '2026-12-21T01:17:27Z'
+last_seen: '2026-12-22T03:20:37Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://o2eg.github.io/prompt-and-agent-engineering/
-  seen_at: '2026-12-21T01:17:27Z'
+  seen_at: '2026-12-22T03:20:37Z'
   metrics:
-    stars: 1197
-    forks: 12
+    stars: 1275
+    forks: 14
     open_issues: 1
   kind: product
 ---

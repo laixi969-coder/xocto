@@ -31,16 +31,16 @@ canonical_url: https://github.com/PolygonSwordsmanKink/GPT-Crawler-Site-Knowledg
 summary: GPT Crawler collects website text into knowledge files that can be uploaded to a custom GPT or
   assistant.
 first_seen: '2026-12-10T10:24:57Z'
-last_seen: '2026-12-21T01:17:27Z'
+last_seen: '2026-12-22T03:20:37Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/PolygonSwordsmanKink/GPT-Crawler-Site-Knowledge
-  seen_at: '2026-12-21T01:17:27Z'
+  seen_at: '2026-12-22T03:20:37Z'
   metrics:
-    stars: 141
+    stars: 82
     forks: 0
     open_issues: 0
   kind: product

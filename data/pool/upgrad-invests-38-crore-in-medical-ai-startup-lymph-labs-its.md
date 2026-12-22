@@ -1,0 +1,41 @@
+---
+slug: upgrad-invests-38-crore-in-medical-ai-startup-lymph-labs-its
+name: upGrad invests ₹38 crore in medical AI startup Lymph Labs, its first venture investment
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMi7wFBVV95cUxOYWJ6OHRBMTViQ3ExTnFkVnJvZ1pLeHpLYTdHWTVjenRYU0hnMWVIOFlOdjRxczB2c255RUJsZk03SWFMRUo4aGJaVHhKbHFPajg0dkx1TlZCSURqd2N0bzNEZGJmeUtVdktQVEVicHkyaGdZb3JCSlZfY0tiT2Z0NDF3NV9NQTkybzVIUE80SXZRZFpCd0dSWkM1NVlIZG9xd3R1d2pYUjA0UHBRVEN0Q0FJSTRyVjlVbUprN21Nakp4cDJBLTl0TUNsdHZfSkJIaUlDZTJfYUxrcFppaDVLV25VZmtITHNfTkFZVWhPUdIB9AFBVV95cUxPMThlYTBzME13S01iTGE3Sk8zSjU0T0NYVXFGclRUd1hyNEFGVjJrZjNReEdmVm1ZOVlPbWoxZHNYQ243cGptOEtjeW0zSDhZemNITkFNb1FFNUtCYXZWdVZoVUdncHJlTW5vNTloVTJ1bGh0c0J4cU0zWTlId3BQLUVfLXhuOG9xTjAxTlJ1T3pOTGUtOHJjTE00a0hsUWxhR1dKVEtYR1poaE5DTEhrVTdMdUE5aGFyNTBNTFNyRGtxSXpjRlpfREhGeDVPRDFWbGFCaUhFaWlfeWRGMk9vWUI0bkl2MTdQQWI4cjR6RHhCSDFv?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMi7wFBVV95cUxOYWJ6OHRBMTViQ3ExTnFkVnJvZ1pLeHpLYTdHWTVjenRYU0hnMWVIOFlOdjRxczB2c255RUJsZk03SWFMRUo4aGJaVHhKbHFPajg0dkx1TlZCSURqd2N0bzNEZGJmeUtVdktQVEVicHkyaGdZb3JCSlZfY0tiT2Z0NDF3NV9NQTkybzVIUE80SXZRZFpCd0dSWkM1NVlIZG9xd3R1d2pYUjA0UHBRVEN0Q0FJSTRyVjlVbUprN21Nakp4cDJBLTl0TUNsdHZfSkJIaUlDZTJfYUxrcFppaDVLV25VZmtITHNfTkFZVWhPUdIB9AFBVV95cUxPMThlYTBzME13S01iTGE3Sk8zSjU0T0NYVXFGclRUd1hyNEFGVjJrZjNReEdmVm1ZOVlPbWoxZHNYQ243cGptOEtjeW0zSDhZemNITkFNb1FFNUtCYXZWdVZoVUdncHJlTW5vNTloVTJ1bGh0c0J4cU0zWTlId3BQLUVfLXhuOG9xTjAxTlJ1T3pOTGUtOHJjTE00a0hsUWxhR1dKVEtYR1poaE5DTEhrVTdMdUE5aGFyNTBNTFNyRGtxSXpjRlpfREhGeDVPRDFWbGFCaUhFaWlfeWRGMk9vWUI0bkl2MTdQQWI4cjR6RHhCSDFv?oc=5
+summary: upGrad invests ₹38 crore in medical AI startup Lymph Labs, its first venture investment ET Entrepreneur
+first_seen: '2026-12-22T03:21:08Z'
+last_seen: '2026-12-22T03:21:08Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMi7wFBVV95cUxOYWJ6OHRBMTViQ3ExTnFkVnJvZ1pLeHpLYTdHWTVjenRYU0hnMWVIOFlOdjRxczB2c255RUJsZk03SWFMRUo4aGJaVHhKbHFPajg0dkx1TlZCSURqd2N0bzNEZGJmeUtVdktQVEVicHkyaGdZb3JCSlZfY0tiT2Z0NDF3NV9NQTkybzVIUE80SXZRZFpCd0dSWkM1NVlIZG9xd3R1d2pYUjA0UHBRVEN0Q0FJSTRyVjlVbUprN21Nakp4cDJBLTl0TUNsdHZfSkJIaUlDZTJfYUxrcFppaDVLV25VZmtITHNfTkFZVWhPUdIB9AFBVV95cUxPMThlYTBzME13S01iTGE3Sk8zSjU0T0NYVXFGclRUd1hyNEFGVjJrZjNReEdmVm1ZOVlPbWoxZHNYQ243cGptOEtjeW0zSDhZemNITkFNb1FFNUtCYXZWdVZoVUdncHJlTW5vNTloVTJ1bGh0c0J4cU0zWTlId3BQLUVfLXhuOG9xTjAxTlJ1T3pOTGUtOHJjTE00a0hsUWxhR1dKVEtYR1poaE5DTEhrVTdMdUE5aGFyNTBNTFNyRGtxSXpjRlpfREhGeDVPRDFWbGFCaUhFaWlfeWRGMk9vWUI0bkl2MTdQQWI4cjR6RHhCSDFv?oc=5
+  seen_at: '2026-12-22T03:21:08Z'
+  metrics: {}
+  kind: news
+---
+
+# upGrad invests ₹38 crore in medical AI startup Lymph Labs, its first venture investment
+
+upGrad invests ₹38 crore in medical AI startup Lymph Labs, its first venture investment ET Entrepreneur
+
+## 笔记
+
+

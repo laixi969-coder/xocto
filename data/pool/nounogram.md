@@ -32,16 +32,16 @@ url: https://nounogram.com/
 canonical_url: https://nounogram.com
 summary: I designed a nonogram-crossword hybrid to improve my kid's handwriting
 first_seen: '2026-12-21T01:17:21Z'
-last_seen: '2026-12-21T01:17:21Z'
+last_seen: '2026-12-22T03:20:31Z'
 status: watching
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://nounogram.com/
-  seen_at: '2026-12-21T01:17:21Z'
+  seen_at: '2026-12-22T03:20:31Z'
   metrics:
-    points: 5
+    points: 7
     comments: 0
   kind: product
 ---

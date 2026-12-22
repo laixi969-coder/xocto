@@ -34,8 +34,8 @@ summary: Named to Madrona's 2026 Intelligent Applications 40 (Early stage). Near
   with Cognition, CodeRabbit, and Zed, CRM with Clarify, quote-to-cash with Roadrunner, and design with
   Paper.
 first_seen: '2026-08-31T15:00:01+00:00'
-last_seen: '2026-12-18T01:31:15Z'
-status: watching
+last_seen: '2026-12-22T03:21:08Z'
+status: pending_filter
 sources:
 - ia40
 - newssearch
@@ -50,6 +50,11 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMioAFBVV95cUxNaTVSbTdoTUhIb2RZRjJyWUZhVkltX01PTi1zRWZsUktSMGNwamVMSTRsdllzUEJBYjBLcV9kNDBVVHNXeGFQQXM1S3ZGOVU3TGo4NC0yX3FQY3p6TnRfem9TcXFkdGZYQXcxQllOa3hGOFZpbXdobERCdzk4Z1ZSTWRMUXh1emlicHJHNXNyTHBDMXQxZWM2SHR6QzBySVot?oc=5
   seen_at: '2026-12-18T01:31:15Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMilwFBVV95cUxOcVUyTXZMbE9EQnltV0xRZDVLalRlTGdTcFJ3NnZudWw4LTFtY2pKQWVQY3pvOG1hcjVRd0FGUWZUOUZTZEJORy02aXNIX1Rlc2l1cWxXelk0V2ZaTmFOR2dBeWxORWRnZkJIdmN0d1R4OXpHRnR0NTBnTEJ6QXNjeDY0VW1wRU5aV2VBWkNXSFR6M1Bvdkc4?oc=5
+  seen_at: '2026-12-22T03:21:08Z'
   metrics: {}
   kind: news
 ---

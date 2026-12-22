@@ -20,7 +20,7 @@ url: https://terrytao.wordpress.com/2026/09/11/a-severe-misalignment-of-ai-in-ma
 canonical_url: https://terrytao.wordpress.com/2026/09/11/a-severe-misalignment-of-ai-in-mathematics
 summary: A Misalignment of AI in Mathematics
 first_seen: '2026-09-11T17:30:26Z'
-last_seen: '2026-11-04T02:20:47Z'
+last_seen: '2026-12-22T03:20:31Z'
 status: pending_filter
 sources:
 - hackernews
@@ -45,6 +45,13 @@ sightings:
   metrics:
     points: 182
     comments: 152
+  kind: news
+- source: hackernews
+  url: https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/
+  seen_at: '2026-12-22T03:20:31Z'
+  metrics:
+    points: 225
+    comments: 155
   kind: news
 ---
 

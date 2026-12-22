@@ -20,7 +20,7 @@ url: https://game.commoncrawl.org/
 canonical_url: https://game.commoncrawl.org
 summary: Web Crawl Platformer Game
 first_seen: '2026-11-12T02:59:38Z'
-last_seen: '2026-12-10T10:25:40Z'
+last_seen: '2026-12-22T03:21:00Z'
 status: pending_filter
 sources:
 - hackernews
@@ -78,6 +78,11 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMilgFBVV95cUxPeE9qZlgxMTRUaG5aa0ViR0M2VnV5ajFTdElYMkpMSWI3d2hRc1JzT19kX3Bfd1ZqaVdrQk5VNDBaWmZpNERQRUs3dGxiYXMxRlFCanU4NjA3d0ZYN0YtcDIxWVdoNzhib3NJN0YyOEtzbXZBVDRmWllORlUzeHpsUVNCeTF1a041TV9ac3FPaWVEQ0EzZ3c?oc=5
   seen_at: '2026-12-10T10:25:40Z'
+  metrics: {}
+  kind: news
+- source: officialfeeds
+  url: https://openai.com/index/next-generation-game-development
+  seen_at: '2026-12-22T03:21:00Z'
   metrics: {}
   kind: news
 ---

@@ -33,18 +33,18 @@ canonical_url: https://github.com/seeyaSisyphus/cyberslots
 summary: CyberSlots — a multi-engine desktop AI agent client for Codex, Claude Code, Kimi Code, opencode,
   Oh My Pi, Pi, DSH, and Antigravity.
 first_seen: '2026-12-20T00:58:27Z'
-last_seen: '2026-12-21T01:17:27Z'
+last_seen: '2026-12-22T03:20:37Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/seeyaSisyphus/cyberslots
-  seen_at: '2026-12-21T01:17:27Z'
+  seen_at: '2026-12-22T03:20:37Z'
   metrics:
-    stars: 88
-    forks: 17
-    open_issues: 0
+    stars: 113
+    forks: 21
+    open_issues: 4
   kind: product
 ---
 

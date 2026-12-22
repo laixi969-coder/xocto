@@ -1,0 +1,41 @@
+---
+slug: kt-ai-startup-pickle-to-develop-system-to-flag-ai-generated
+name: KT, AI startup Pickle to develop system to flag AI-generated phone calls
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMixwFBVV95cUxQOG1wcHJWcGVTMURMZWxzUE0yTnhTcWNTZ2xOTVRxaDdvbHFpUkpqdzJ1S2xTRUJvRzdua3pTN0VHTHJpUkxHMFpta0ZPbTZQUGp5N19hV0d5Q2dQVW8zVDFuaDFRQnQ4cUZXQm42U3JtZS1LQlpMOFBSUmVHVFA3QnExS0NseFF4QklVTkl4SDBCcDBSOHV6Um50RzZieGwxTjFSS1lvYkVtdEFtMFFwS3NzM0E5M2xiaXlMUHByVVRHbTduZ1Zn0gHMAUFVX3lxTE1TUlFGUXJrNXZOYTdQSHhwN0xEd292bDhsNG00MHNYb0k3RXVMVkp1YmF1c1NkTkF5S20zeWZPbnJFMDE0eUU4Q29QeVh5OXd1RmQ5ODdGRGtOVERzX0E5cUNFV0I5QVQxaE9YYTFSdVd0VnVsaXZYZE1ib2NFXzVPSkZCZHBhbnpEU2t6QTIxbkg2TWxTdEw2UWFyTTVEcGppU1oycUUyTEJXN2Q3cEVqYktjbk1uSVE0b0ZWbEhuejhFM2hFTnZ4aTJxZA?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMixwFBVV95cUxQOG1wcHJWcGVTMURMZWxzUE0yTnhTcWNTZ2xOTVRxaDdvbHFpUkpqdzJ1S2xTRUJvRzdua3pTN0VHTHJpUkxHMFpta0ZPbTZQUGp5N19hV0d5Q2dQVW8zVDFuaDFRQnQ4cUZXQm42U3JtZS1LQlpMOFBSUmVHVFA3QnExS0NseFF4QklVTkl4SDBCcDBSOHV6Um50RzZieGwxTjFSS1lvYkVtdEFtMFFwS3NzM0E5M2xiaXlMUHByVVRHbTduZ1Zn0gHMAUFVX3lxTE1TUlFGUXJrNXZOYTdQSHhwN0xEd292bDhsNG00MHNYb0k3RXVMVkp1YmF1c1NkTkF5S20zeWZPbnJFMDE0eUU4Q29QeVh5OXd1RmQ5ODdGRGtOVERzX0E5cUNFV0I5QVQxaE9YYTFSdVd0VnVsaXZYZE1ib2NFXzVPSkZCZHBhbnpEU2t6QTIxbkg2TWxTdEw2UWFyTTVEcGppU1oycUUyTEJXN2Q3cEVqYktjbk1uSVE0b0ZWbEhuejhFM2hFTnZ4aTJxZA?oc=5
+summary: KT, AI startup Pickle to develop system to flag AI-generated phone calls The Korea Times
+first_seen: '2026-12-22T03:21:08Z'
+last_seen: '2026-12-22T03:21:08Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMixwFBVV95cUxQOG1wcHJWcGVTMURMZWxzUE0yTnhTcWNTZ2xOTVRxaDdvbHFpUkpqdzJ1S2xTRUJvRzdua3pTN0VHTHJpUkxHMFpta0ZPbTZQUGp5N19hV0d5Q2dQVW8zVDFuaDFRQnQ4cUZXQm42U3JtZS1LQlpMOFBSUmVHVFA3QnExS0NseFF4QklVTkl4SDBCcDBSOHV6Um50RzZieGwxTjFSS1lvYkVtdEFtMFFwS3NzM0E5M2xiaXlMUHByVVRHbTduZ1Zn0gHMAUFVX3lxTE1TUlFGUXJrNXZOYTdQSHhwN0xEd292bDhsNG00MHNYb0k3RXVMVkp1YmF1c1NkTkF5S20zeWZPbnJFMDE0eUU4Q29QeVh5OXd1RmQ5ODdGRGtOVERzX0E5cUNFV0I5QVQxaE9YYTFSdVd0VnVsaXZYZE1ib2NFXzVPSkZCZHBhbnpEU2t6QTIxbkg2TWxTdEw2UWFyTTVEcGppU1oycUUyTEJXN2Q3cEVqYktjbk1uSVE0b0ZWbEhuejhFM2hFTnZ4aTJxZA?oc=5
+  seen_at: '2026-12-22T03:21:08Z'
+  metrics: {}
+  kind: news
+---
+
+# KT, AI startup Pickle to develop system to flag AI-generated phone calls
+
+KT, AI startup Pickle to develop system to flag AI-generated phone calls The Korea Times
+
+## 笔记
+
+

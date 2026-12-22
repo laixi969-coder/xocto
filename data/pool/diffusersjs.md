@@ -36,16 +36,16 @@ canonical_url: https://huggingface.co/spaces/Zhu-FaceOnLive/diffusers.js
 summary: 'Diffusers.js: AI image, video and music generation in the browser with WebGPU. Integration guides,
   runnable examples and a live demo. Unofficial community fork.'
 first_seen: '2026-12-21T01:17:27Z'
-last_seen: '2026-12-21T01:17:27Z'
+last_seen: '2026-12-22T03:20:37Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://huggingface.co/spaces/Zhu-FaceOnLive/diffusers.js
-  seen_at: '2026-12-21T01:17:27Z'
+  seen_at: '2026-12-22T03:20:37Z'
   metrics:
-    stars: 62
+    stars: 151
     forks: 0
     open_issues: 0
   kind: product

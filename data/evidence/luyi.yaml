@@ -1,0 +1,19 @@
+- id: ev-778563b2c30f61f0
+  project_slug: luyi
+  url: https://www.v2ex.com/t/1266554
+  title: routerplus：让所有应用共享同一套模型配置
+  published_at: '2026-12-22T02:51:28Z'
+  collected_at: '2026-12-22T03:20:29Z'
+  source_kind: product
+  tier: independent
+  fact: "最近接各种模型 API，最烦的不是调不通，是每次都要重新对一遍：base URL 后面到底拼什么、认证头叫 `Authorization` 还是 `x-api-key`、模型列表去哪拉、响应长什么样、同一个供应商的\
+    \ coding plan 和按量计费是不是两个地址……这些事不难，就是碎。过两个月再回来看，又忘了。\r\n\r\n所以我把它们整理成了一个开源库：routerplus。MIT，TypeScript\
+    \ / Python / Rust 都有。\r\n\r\n它不代理请求，也不是 one-api 那种网关。最基础的一层就是一份带校验的“供应商接入资料”和几个函数：给 `provider`、`apiKey`，最多再加个\
+    \ endpoint 或参数，它把拼好的 URL、请求头、协议类型和示例模型还给你。请求从你自己的程序发给上游，不经过第三方服务器；你也可以用它带的统一调用层。\r\n\r\n```ts\r\n\
+    import { resolveConnection } from 'routerplus';\r\n\r\nconst conn = resolveConnection({\r\n  provider:\
+    \ 'deepseek',\r\n  apiKey: process.env.DEEPSEEK_API_KEY!,\r\n});\r\n\r\nconn.url;           // 请求地址\r\
+    \nconn.headers;       // 请求头\r\nconn.apiStyle;      // 该走哪种协议\r\nconn.exampleModels; // 看文档时拿来填的示例模型\r\
+    \n```\r\n\r\n目前目录里收了 48 个供应商、331 个端点，除了 chat，也有 TTS、STT、embeddings、图片、视频这些。不过数量不是重点，也不是每个都真机跑过：每一项标了\
+    \ `verified` / `partial` / `untested`，带来源链接和核对日期。没测过的就写了没测过，别把它当“全都可用”的保证。\r\n\r\n几个可能对做工具的人有用的点：\r\
+    \n\r\n- 三种语言吃同一份 snake_case JSON，共用一套测试夹具。TS 零运行时依赖，Python 只用标准库。\r\n- 目录不用跟着版本走：应用启动时 `refreshProviderCatalog()`\
+    \ 拉一下 <https://luyi.scienc"

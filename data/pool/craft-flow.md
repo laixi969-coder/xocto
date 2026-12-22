@@ -38,18 +38,18 @@ summary: AI-native creative studio for Google Antigravity. Use your Google Flow 
   and videos without an API key or Chrome extension. Edit layers, SVG text and timelines locally. Lyria
   4 music is in preview.
 first_seen: '2026-12-17T02:25:47Z'
-last_seen: '2026-12-21T01:17:27Z'
+last_seen: '2026-12-22T03:20:37Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://finiyang.com
-  seen_at: '2026-12-21T01:17:27Z'
+  seen_at: '2026-12-22T03:20:37Z'
   metrics:
-    stars: 437
-    forks: 33
-    open_issues: 6
+    stars: 454
+    forks: 38
+    open_issues: 8
   kind: product
 ---
 

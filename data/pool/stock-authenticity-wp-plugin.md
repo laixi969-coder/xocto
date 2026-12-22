@@ -22,17 +22,17 @@ summary: stock-authenticity-wp-plugin. A quick pre-purchase check for AI-generat
   This repo is a WordPress plugin for editors and buyers of stock imagery, with the face search widget
   on the page. FaceOnLive face recognition and liveness across platforms for identity verification.
 first_seen: '2026-12-19T01:18:08Z'
-last_seen: '2026-12-21T01:17:27Z'
+last_seen: '2026-12-22T03:20:37Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/llextod/stock-authenticity-wp-plugin
-  seen_at: '2026-12-21T01:17:27Z'
+  seen_at: '2026-12-22T03:20:37Z'
   metrics:
-    stars: 70
-    forks: 67
+    stars: 66
+    forks: 66
     open_issues: 0
   kind: product
 ---

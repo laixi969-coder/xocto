@@ -24,16 +24,16 @@ url: https://theconversation.com/strict-liability-the-legal-standard-several-sta
 canonical_url: https://theconversation.com/strict-liability-the-legal-standard-several-states-are-using-to-try-to-rein-in-ai-299348
 summary: The legal standard states are using to try to rein in AI
 first_seen: '2026-12-21T01:17:21Z'
-last_seen: '2026-12-21T01:17:21Z'
-status: market_context
+last_seen: '2026-12-22T03:20:31Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://theconversation.com/strict-liability-the-legal-standard-several-states-are-using-to-try-to-rein-in-ai-299348
-  seen_at: '2026-12-21T01:17:21Z'
+  seen_at: '2026-12-22T03:20:31Z'
   metrics:
-    points: 19
+    points: 32
     comments: 1
   kind: news
 ---

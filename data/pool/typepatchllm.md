@@ -32,16 +32,16 @@ canonical_url: https://huggingface.co/Elfonie/typepatch-lfm3-1.7b-v1
 summary: Recover C and C++ types locally in Ghidra. Query saved structs from your coding agent over MCP.
   No API key needed for type recovery.
 first_seen: '2026-12-16T09:51:35Z'
-last_seen: '2026-12-21T01:17:27Z'
+last_seen: '2026-12-22T03:20:37Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://huggingface.co/Elfonie/typepatch-lfm3-1.7b-v1
-  seen_at: '2026-12-21T01:17:27Z'
+  seen_at: '2026-12-22T03:20:37Z'
   metrics:
-    stars: 208
+    stars: 209
     forks: 14
     open_issues: 1
   kind: product

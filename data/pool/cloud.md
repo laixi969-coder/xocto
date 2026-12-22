@@ -23,8 +23,8 @@ summary: "这个网站注册就送 15 美元额度，用来注册 Muse 只用几
   \ 也可以直接地址栏输入这个路径:  https://cloud.browser-use.com/browser\r\n- 点击右上角 “Launch & Open” ,   这时候会弹出一个浏览器窗口,\
   \ 地址栏输入 http://muse.ai ,  \r\n- 按正常流程注册即可\r\n- 结束后记得右上角关闭这个实例，确保安全"
 first_seen: '2026-09-25T04:43:34Z'
-last_seen: '2026-12-21T01:18:00Z'
-status: rejected
+last_seen: '2026-12-22T03:21:08Z'
+status: pending_filter
 sources:
 - v2ex
 - newssearch
@@ -463,6 +463,16 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYVFYZFJRTHZ3TUtkZHVNd1dtZ0hlbnJxalpuSDBjSHFBY1JCbDlPUkJONTJuNzczYmxfUGVEcjg4NFY1dGFtODJIVTNPT1FBb09Zc1BJamhpLUt4cnE3U1VEcXNMd0JtYjExTFoyX3lrYXRiSU4ycm1hUVRibi1pU3dJbHJYaDVkWTJJWlV6S3FGeTc0SXUydjNVVVlqdUkxdjhVOXVidjlaWFlDQWF1WW4zQXR5R0sx?oc=5
   seen_at: '2026-12-21T01:18:00Z'
+  metrics: {}
+  kind: news
+- source: officialfeeds
+  url: https://vercel.com/changelog/vercel-ci-tasks-can-now-access-aws-google-cloud-and-azure-with-oidc
+  seen_at: '2026-12-22T03:21:00Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMiQkFVX3lxTE94dEZDZFc1bkctbWJGTjlFVmd2bElMX1JJNVBpbjlfeXh1SnR0bGItWld1NXFLQ004aWppSmx1S01SQQ?oc=5
+  seen_at: '2026-12-22T03:21:08Z'
   metrics: {}
   kind: news
 ---

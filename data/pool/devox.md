@@ -29,17 +29,17 @@ url: https://github.com/fatkz/devox
 canonical_url: https://github.com/fatkz/devox
 summary: 'devox: an AI security-research harness'
 first_seen: '2026-12-18T01:30:44Z'
-last_seen: '2026-12-21T01:17:27Z'
+last_seen: '2026-12-22T03:20:37Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/fatkz/devox
-  seen_at: '2026-12-21T01:17:27Z'
+  seen_at: '2026-12-22T03:20:37Z'
   metrics:
-    stars: 69
-    forks: 13
+    stars: 80
+    forks: 16
     open_issues: 0
   kind: product
 ---

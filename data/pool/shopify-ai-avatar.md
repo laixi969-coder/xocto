@@ -21,17 +21,17 @@ canonical_url: https://github.com/ewertonqweU/shopify-ai-avatar
 summary: shopify-ai-avatar (Shopify theme section). Many fake accounts use AI-generated faces. Check an
   avatar with the detector. FaceOnLive face recognition and liveness across platforms for identity verification.
 first_seen: '2026-12-19T01:18:08Z'
-last_seen: '2026-12-21T01:17:27Z'
+last_seen: '2026-12-22T03:20:37Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/ewertonqweU/shopify-ai-avatar
-  seen_at: '2026-12-21T01:17:27Z'
+  seen_at: '2026-12-22T03:20:37Z'
   metrics:
     stars: 70
-    forks: 65
+    forks: 64
     open_issues: 0
   kind: product
 ---

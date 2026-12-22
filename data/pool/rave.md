@@ -32,17 +32,17 @@ summary: All your email, chats, files and notes in one place, on your own server
   more via Matrix, calendar, contacts, task boards, files with office editors, notes, and MCP for AI agents.
   PWA and Android app. Docker or Proxmox.
 first_seen: '2026-12-19T01:18:08Z'
-last_seen: '2026-12-21T01:17:27Z'
+last_seen: '2026-12-22T03:20:37Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://rave.sensnology.se
-  seen_at: '2026-12-21T01:17:27Z'
+  seen_at: '2026-12-22T03:20:37Z'
   metrics:
-    stars: 89
-    forks: 5
+    stars: 128
+    forks: 6
     open_issues: 7
   kind: product
 ---

@@ -1,0 +1,18 @@
+- id: ev-d5d387f069bcf7fe
+  project_slug: github-43
+  url: https://www.v2ex.com/t/1266569
+  title: 读 libjpeg-turbo 作者的"关于 libjpeg-turbo 的未来"
+  published_at: '2026-12-22T03:15:31Z'
+  collected_at: '2026-12-22T03:20:29Z'
+  source_kind: product
+  tier: independent
+  fact: "最近在 hackernews 看到这篇文章:\r\n\r\n原文 discussion:\r\nhttps://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959\r\
+    \n\r\n- 安全员为了刷 KPI 抢署名抢首发, 制造大量垃圾导致真 bug 被淹没\r\n- AI 找 bug 非常快, 但是 report 啰嗦, 人类维护者需要从大量内容噪音中读到重点\r\
+    \n- 300 小时无薪劳动 vs. 25 小时/月的捐助\r\n- LLM\"借用\"的授权不兼容的代码因为版权法的原因没办法用\r\n- 下游用户(公司)宁肯付费给 AI 维护 fork 也不肯付钱给上游(libjpeg-turbo\
+    \ 维护者)做功能\r\n- 他这样的大佬居然**也**用不起 Claude (苦笑脸)\r\n\r\n所以, 这项目他维护不下去了.\r\n\r\n我的预测:\r\n\r\n大概率类似的基础组件会慢慢无人维护,\
+    \ 基石会垮掉,然后由 AI Agent 诞生无数 fork, 无所谓版权不版权的.\r\n\r\n以后慢慢, AI 接管底层组件, 应用中间层, 到操作系统, 慢慢都会被 AI 接管.\r\n\r\
+    \n\r\n大多数人类会丧失底层细节的理解和控制权,慢慢软件层将会全权由 AI 接管.\r\n\r\n人类能理解的就是 AI 给的结果, 至于过程, 将越来少有人有能力审查和理解.\r\n\r\n\
+    \r\n以下背景资料.\r\n\r\n---\r\n\r\nlibjpeg-turbo 极其有名，是全球互联网和数字设备中 JPEG 图像编解码“事实上的行业标准”和核心基础设施。 每天有数十亿人通过手机、电脑和网页间接使用它。\
+    \ [1] (https://m.36kr.com/p/2332299461123712)\r\n虽然普通用户甚至许多上层业务开发者没听过它的名字，但它的定位类似于 OpenSSL 或 zlib——属于隐藏在最底层的基石型开源项目。它利用\
+    \ SIMD 指令集将传统 libjpeg 的编解码速度提升了 2 到 6 倍，且保持了 API 兼容性。 [1] (https://www.csdn.net/detail/webblog_95900702/18375),\
+    \ [2] (https://juejin.cn/post/7473406764664225846), [3] (https://bbs.csdn.net/weixin_28835583"

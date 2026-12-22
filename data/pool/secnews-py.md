@@ -22,17 +22,17 @@ summary: secnews-py. Readers asked for hands-on tools mentioned in our coverage.
   widget and ai and deepfake detector widget. FaceOnLive face recognition and liveness on python for identity
   verification.
 first_seen: '2026-12-20T00:58:27Z'
-last_seen: '2026-12-20T00:58:27Z'
+last_seen: '2026-12-22T03:20:37Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/LoopJit/secnews-py
-  seen_at: '2026-12-20T00:58:27Z'
+  seen_at: '2026-12-22T03:20:37Z'
   metrics:
-    stars: 58
-    forks: 56
+    stars: 65
+    forks: 62
     open_issues: 0
   kind: product
 ---
