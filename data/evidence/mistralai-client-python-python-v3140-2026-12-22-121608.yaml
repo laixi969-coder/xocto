@@ -1,0 +1,53 @@
+- id: ev-ea72e7c2bd893f60
+  project_slug: mistralai-client-python-python-v3140-2026-12-22-121608
+  url: https://github.com/mistralai/client-python/releases/tag/v3.14.0
+  title: 'mistralai/client-python: python - v3.14.0 - 2026-12-22 12:16:08'
+  published_at: '2026-12-22T16:26:09Z'
+  collected_at: '2026-12-23T02:21:15Z'
+  source_kind: market_signal
+  tier: first_party
+  fact: '### API changes
+
+    #### Beta API changes
+
+
+    - Removed beta operations: `sdk.beta.observability.evaluations.runs.compare()`.
+
+    - Changed field `request` in `sdk.beta.observability.evaluations.runs.compute_statistics()` and `sdk.beta.observability.evaluations.records.search()`.
+
+    - Changed field `error` in `sdk.beta.context.search_indexes.create()`.
+
+
+    #### Added operations
+
+
+    Stable:
+
+
+    - `sdk.audio.sessions.delete()`
+
+    - `sdk.workflows.runs.stream_run_history()`
+
+
+    Beta:
+
+
+    - `sdk.beta.context.search_indexes.delete_documents_by_filter()`
+
+    - `sdk.beta.context.search_indexes.update_document()`
+
+    - `sdk.beta.billing.get_my_spending_limits()`
+
+    - `sdk.beta.api_keys.self_revoke()`
+
+
+    #### Schema changes
+
+
+    - Added request enum value `app` in `sdk.beta.service_accounts.list()`.
+
+    - Added response enum value `app` across beta service accounts (6 operations).
+
+    - Added response enum value `deactivated_by_mistral` across beta triggers (5 operations).
+
+    - Changed request field `request` in `sdk.beta.triggers.create()` and `sdk.bet'

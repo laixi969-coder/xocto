@@ -21,16 +21,16 @@ canonical_url: https://nolimitai.app/jailbreaks
 summary: 'One command jailbreaks every AI agent on your computer: Claude Code, Codex and Antigravity.
   One paste does claude.ai, ChatGPT and Grok Bot. Undo is byte for byte.'
 first_seen: '2026-12-19T01:18:08Z'
-last_seen: '2026-12-22T03:20:37Z'
+last_seen: '2026-12-23T02:21:15Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://nolimitai.app/jailbreaks
-  seen_at: '2026-12-22T03:20:37Z'
+  seen_at: '2026-12-23T02:21:15Z'
   metrics:
-    stars: 210
+    stars: 223
     forks: 41
     open_issues: 2
   kind: product

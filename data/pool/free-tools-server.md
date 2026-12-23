@@ -22,17 +22,17 @@ summary: Free Tools Landing Page. A landing page for free image tools. It embeds
   and ai and deepfake detector widget. FaceOnLive face recognition and liveness across platforms for identity
   verification.
 first_seen: '2026-12-22T03:20:37Z'
-last_seen: '2026-12-22T03:20:37Z'
+last_seen: '2026-12-23T02:21:15Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/38Muhammed/free-tools-server
-  seen_at: '2026-12-22T03:20:37Z'
+  seen_at: '2026-12-23T02:21:15Z'
   metrics:
-    stars: 66
-    forks: 69
+    stars: 64
+    forks: 68
     open_issues: 0
   kind: product
 ---

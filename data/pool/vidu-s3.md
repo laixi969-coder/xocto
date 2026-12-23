@@ -33,16 +33,16 @@ canonical_url: https://huggingface.co/spaces/Zhu-FaceOnLive/Vidu-S3-Avatar
 summary: 'Vidu S3 Avatar: turn one photo and a voice clip into a lip-synced talking video. Integration
   guides (Python, JavaScript, REST, MCP), runnable examples and a live demo. Unofficial community fork.'
 first_seen: '2026-12-21T01:17:27Z'
-last_seen: '2026-12-22T03:20:37Z'
+last_seen: '2026-12-23T02:21:15Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://huggingface.co/spaces/Zhu-FaceOnLive/Vidu-S3-Avatar
-  seen_at: '2026-12-22T03:20:37Z'
+  seen_at: '2026-12-23T02:21:15Z'
   metrics:
-    stars: 114
+    stars: 174
     forks: 0
     open_issues: 0
   kind: product

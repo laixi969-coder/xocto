@@ -1,0 +1,41 @@
+---
+slug: three-indian-educated-ai-founders-lead-us-startups-to-7bn-in
+name: Three Indian-educated AI founders lead US startups to $7bn in funding
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMi6gFBVV95cUxNMFF0Skd0RVF5QmM3OWxXOGVyMGcyZTB6RTZRU3hWaDJ4UjJ1TFVXUFo1MHN2SjZvUFcxdEY1aHNiemJRb1NqNnFmZVVBODBrYU1IbW5TVkZLTVY4V21hdUNpVWFMNzRoMFFxQWxJOWlIdHJrUFgza2ZBU21ad3lsNVlrdHRKTGRsaEstNE1RLTF1ZTMxZ1JtQ2gza0Y5X1VzWm5XMXdZS0NwLTdTUnVycFlJbmFoQUoxZFdpbmlYTjNwVG9sWEVnS25kb01leUVSQW5kdkxXcDJVU01nQlAxWkExcE05WWRfemfSAe8BQVVfeXFMTnpoQWxRZFhBZ05yeWtOZWJBWVlFOEw0MFBTVXdYUjZ2MGtpR1BSbU5RWDVzOTZ6aGdRRFI5WDhSVGlRc3E2Rmg5MXN2OHQ0Q3plOHNDSFNZZEM4QWl3eWgxQzRVNHdwRmtraS04TFYwQTNwUW9aQU5DZ2VnazdzelhCZ1FqOHd2UmVRNGdvc3ZWQm8yaENVOURTY1BvNmRPT0dDUWI0UnZiVFBaVWhZQzBYZnE1TktVYTBhVnFvQlAyVmdYUG5henlNdTNjMGVObHJaZUVSaUpxMlIwaTNIYTM1UXdYZGxuT2NXT1J3MUU?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMi6gFBVV95cUxNMFF0Skd0RVF5QmM3OWxXOGVyMGcyZTB6RTZRU3hWaDJ4UjJ1TFVXUFo1MHN2SjZvUFcxdEY1aHNiemJRb1NqNnFmZVVBODBrYU1IbW5TVkZLTVY4V21hdUNpVWFMNzRoMFFxQWxJOWlIdHJrUFgza2ZBU21ad3lsNVlrdHRKTGRsaEstNE1RLTF1ZTMxZ1JtQ2gza0Y5X1VzWm5XMXdZS0NwLTdTUnVycFlJbmFoQUoxZFdpbmlYTjNwVG9sWEVnS25kb01leUVSQW5kdkxXcDJVU01nQlAxWkExcE05WWRfemfSAe8BQVVfeXFMTnpoQWxRZFhBZ05yeWtOZWJBWVlFOEw0MFBTVXdYUjZ2MGtpR1BSbU5RWDVzOTZ6aGdRRFI5WDhSVGlRc3E2Rmg5MXN2OHQ0Q3plOHNDSFNZZEM4QWl3eWgxQzRVNHdwRmtraS04TFYwQTNwUW9aQU5DZ2VnazdzelhCZ1FqOHd2UmVRNGdvc3ZWQm8yaENVOURTY1BvNmRPT0dDUWI0UnZiVFBaVWhZQzBYZnE1TktVYTBhVnFvQlAyVmdYUG5henlNdTNjMGVObHJaZUVSaUpxMlIwaTNIYTM1UXdYZGxuT2NXT1J3MUU?oc=5
+summary: Three Indian-educated AI founders lead US startups to $7bn in funding The Times of India
+first_seen: '2026-12-23T02:21:59Z'
+last_seen: '2026-12-23T02:21:59Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMi6gFBVV95cUxNMFF0Skd0RVF5QmM3OWxXOGVyMGcyZTB6RTZRU3hWaDJ4UjJ1TFVXUFo1MHN2SjZvUFcxdEY1aHNiemJRb1NqNnFmZVVBODBrYU1IbW5TVkZLTVY4V21hdUNpVWFMNzRoMFFxQWxJOWlIdHJrUFgza2ZBU21ad3lsNVlrdHRKTGRsaEstNE1RLTF1ZTMxZ1JtQ2gza0Y5X1VzWm5XMXdZS0NwLTdTUnVycFlJbmFoQUoxZFdpbmlYTjNwVG9sWEVnS25kb01leUVSQW5kdkxXcDJVU01nQlAxWkExcE05WWRfemfSAe8BQVVfeXFMTnpoQWxRZFhBZ05yeWtOZWJBWVlFOEw0MFBTVXdYUjZ2MGtpR1BSbU5RWDVzOTZ6aGdRRFI5WDhSVGlRc3E2Rmg5MXN2OHQ0Q3plOHNDSFNZZEM4QWl3eWgxQzRVNHdwRmtraS04TFYwQTNwUW9aQU5DZ2VnazdzelhCZ1FqOHd2UmVRNGdvc3ZWQm8yaENVOURTY1BvNmRPT0dDUWI0UnZiVFBaVWhZQzBYZnE1TktVYTBhVnFvQlAyVmdYUG5henlNdTNjMGVObHJaZUVSaUpxMlIwaTNIYTM1UXdYZGxuT2NXT1J3MUU?oc=5
+  seen_at: '2026-12-23T02:21:59Z'
+  metrics: {}
+  kind: news
+---
+
+# Three Indian-educated AI founders lead US startups to $7bn in funding
+
+Three Indian-educated AI founders lead US startups to $7bn in funding The Times of India
+
+## 笔记
+
+

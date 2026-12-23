@@ -31,17 +31,17 @@ canonical_url: https://github.com/tt-a1i/html-canvas
 summary: Compare interactive HTML prototypes on a local canvas and share pinned feedback with your coding
   agent.
 first_seen: '2026-12-21T01:17:27Z'
-last_seen: '2026-12-22T03:20:37Z'
+last_seen: '2026-12-23T02:21:15Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/tt-a1i/html-canvas
-  seen_at: '2026-12-22T03:20:37Z'
+  seen_at: '2026-12-23T02:21:15Z'
   metrics:
-    stars: 241
-    forks: 17
+    stars: 284
+    forks: 20
     open_issues: 1
   kind: product
 ---

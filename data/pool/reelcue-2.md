@@ -31,18 +31,18 @@ canonical_url: https://reelcue.cashcash.dev
 summary: An AI agent skill for reference-guided video scoring, synchronized sound effects and dialogue-aware
   mixing.
 first_seen: '2026-12-11T11:34:52Z'
-last_seen: '2026-12-22T03:20:37Z'
+last_seen: '2026-12-23T02:21:15Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://reelcue.cashcash.dev/
-  seen_at: '2026-12-22T03:20:37Z'
+  seen_at: '2026-12-23T02:21:15Z'
   metrics:
     stars: 279
-    forks: 39
-    open_issues: 0
+    forks: 40
+    open_issues: 1
   kind: product
 ---
 

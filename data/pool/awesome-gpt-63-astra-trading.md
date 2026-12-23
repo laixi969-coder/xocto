@@ -21,17 +21,17 @@ canonical_url: https://x.com/RitOnchain
 summary: 'Curated AI list to trade smarter with GPT-6.3 Astra: 37 skills, 109 one-click prompts, 1,100+
   MCP servers & 1,050+ free tools.'
 first_seen: '2026-12-17T02:25:47Z'
-last_seen: '2026-12-22T03:20:37Z'
+last_seen: '2026-12-23T02:21:15Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://x.com/RitOnchain
-  seen_at: '2026-12-22T03:20:37Z'
+  seen_at: '2026-12-23T02:21:15Z'
   metrics:
-    stars: 95
-    forks: 24
+    stars: 96
+    forks: 25
     open_issues: 0
   kind: product
 ---

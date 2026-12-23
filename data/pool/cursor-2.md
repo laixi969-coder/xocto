@@ -20,16 +20,16 @@ url: https://pluto.security/blog/ai-ides-zero-click-rce/
 canonical_url: https://pluto.security/blog/ai-ides-zero-click-rce
 summary: Antigravity and Positron vulnerable to zero-click RCE on folder open
 first_seen: '2026-12-22T03:20:31Z'
-last_seen: '2026-12-22T03:20:31Z'
-status: rejected
+last_seen: '2026-12-23T02:21:10Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://pluto.security/blog/ai-ides-zero-click-rce/
-  seen_at: '2026-12-22T03:20:31Z'
+  seen_at: '2026-12-23T02:21:10Z'
   metrics:
-    points: 56
+    points: 68
     comments: 6
   kind: news
 ---

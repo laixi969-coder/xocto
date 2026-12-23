@@ -32,17 +32,17 @@ canonical_url: https://x.com/GMIDave
 summary: All-in-one AI motion graphics & 3D studio toolkit — 38 open-source video, 3D, CAD, voice & audio
   tools wired for coding agents. By @GMIDave.
 first_seen: '2026-12-19T01:18:08Z'
-last_seen: '2026-12-22T03:20:37Z'
+last_seen: '2026-12-23T02:21:15Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://x.com/GMIDave
-  seen_at: '2026-12-22T03:20:37Z'
+  seen_at: '2026-12-23T02:21:15Z'
   metrics:
-    stars: 399
-    forks: 53
+    stars: 449
+    forks: 61
     open_issues: 0
   kind: product
 ---

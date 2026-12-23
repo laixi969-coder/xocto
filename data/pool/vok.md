@@ -35,16 +35,16 @@ canonical_url: https://vok.sh
 summary: Zero-Python local LLM & multimodal (video/image/audio/3D) inference engine + self-hosted LLVM
   compiler (TypeScript syntax, 984 KiB static binaries, VokDB, live web apps). Apache-2.0.
 first_seen: '2026-12-22T03:20:37Z'
-last_seen: '2026-12-22T03:20:37Z'
+last_seen: '2026-12-23T02:21:15Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://vok.sh
-  seen_at: '2026-12-22T03:20:37Z'
+  seen_at: '2026-12-23T02:21:15Z'
   metrics:
-    stars: 40
+    stars: 41
     forks: 0
     open_issues: 3
   kind: product

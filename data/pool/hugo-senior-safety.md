@@ -33,17 +33,17 @@ summary: 'Senior Scam Prevention: Hugo shortcodes. Short, plain steps for checki
   and ai and deepfake detector widget on the page. FaceOnLive face recognition and liveness across platforms
   for identity verification.'
 first_seen: '2026-12-21T01:17:27Z'
-last_seen: '2026-12-21T01:17:27Z'
+last_seen: '2026-12-23T02:21:15Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/Domo5785/hugo-senior-safety
-  seen_at: '2026-12-21T01:17:27Z'
+  seen_at: '2026-12-23T02:21:15Z'
   metrics:
-    stars: 68
-    forks: 72
+    stars: 65
+    forks: 71
     open_issues: 0
   kind: product
 ---

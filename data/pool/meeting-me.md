@@ -32,16 +32,16 @@ canonical_url: https://github.com/Zonghang-FU/Meeting-Me/releases/latest
 summary: Tiny native macOS Swift AI meeting assistant & free Cluely alternative — near-human local real-time
   bilingual translation, GPU transcription, local Micro-RAG & live web-search Q&A.
 first_seen: '2026-12-14T10:01:34Z'
-last_seen: '2026-12-22T03:20:37Z'
+last_seen: '2026-12-23T02:21:15Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/Zonghang-FU/Meeting-Me/releases/latest
-  seen_at: '2026-12-22T03:20:37Z'
+  seen_at: '2026-12-23T02:21:15Z'
   metrics:
-    stars: 102
+    stars: 105
     forks: 11
     open_issues: 0
   kind: product

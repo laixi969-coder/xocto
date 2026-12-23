@@ -23,17 +23,17 @@ url: https://iacr.org/policy/ai_statement.html
 canonical_url: https://iacr.org/policy/ai_statement.html
 summary: IACR Board Statement on AI and the Future of Open Cryptographic Research
 first_seen: '2026-12-22T03:20:31Z'
-last_seen: '2026-12-22T03:20:31Z'
-status: market_context
+last_seen: '2026-12-23T02:21:10Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://iacr.org/policy/ai_statement.html
-  seen_at: '2026-12-22T03:20:31Z'
+  seen_at: '2026-12-23T02:21:10Z'
   metrics:
-    points: 53
-    comments: 11
+    points: 108
+    comments: 22
   kind: news
 ---
 

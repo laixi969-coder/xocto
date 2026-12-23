@@ -20,16 +20,16 @@ url: https://github.com/morecaptain2-blip/vidu-ai-jailbreak
 canonical_url: https://github.com/morecaptain2-blip/vidu-ai-jailbreak
 summary: Configure Windows 10/11 AI video with PowerShell — automate setup, track progress.
 first_seen: '2026-12-15T16:02:26Z'
-last_seen: '2026-12-15T16:02:26Z'
+last_seen: '2026-12-23T02:21:15Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/morecaptain2-blip/vidu-ai-jailbreak
-  seen_at: '2026-12-15T16:02:26Z'
+  seen_at: '2026-12-23T02:21:15Z'
   metrics:
-    stars: 222
+    stars: 223
     forks: 0
     open_issues: 0
   kind: product

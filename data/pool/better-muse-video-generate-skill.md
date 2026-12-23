@@ -38,16 +38,16 @@ canonical_url: https://github.com/realyoking/Better-Muse-Video-Generate-Skill
 summary: A Muse skill for directed AI video generation — full script, timing, camera movement, character
   & voice consistency, multi-part merging, and an end check before delivery.
 first_seen: '2026-12-17T02:25:47Z'
-last_seen: '2026-12-21T01:17:27Z'
+last_seen: '2026-12-23T02:21:15Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/realyoking/Better-Muse-Video-Generate-Skill
-  seen_at: '2026-12-21T01:17:27Z'
+  seen_at: '2026-12-23T02:21:15Z'
   metrics:
-    stars: 42
+    stars: 43
     forks: 4
     open_issues: 0
   kind: product

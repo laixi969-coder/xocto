@@ -20,8 +20,8 @@ url: https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taki
 canonical_url: https://reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19
 summary: Young people fear AI taking their jobs. Mounting evidence suggests they're right
 first_seen: '2026-12-20T00:58:23Z'
-last_seen: '2026-12-22T03:20:31Z'
-status: rejected
+last_seen: '2026-12-23T02:21:10Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
@@ -45,6 +45,13 @@ sightings:
   metrics:
     points: 190
     comments: 135
+  kind: news
+- source: hackernews
+  url: https://www.reuters.com/legal/litigation/ai-giants-seek-shape-us-rules-ahead-democratic-takeover-congress-2026-12-22/
+  seen_at: '2026-12-23T02:21:10Z'
+  metrics:
+    points: 22
+    comments: 0
   kind: news
 ---
 

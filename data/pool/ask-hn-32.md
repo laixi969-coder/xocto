@@ -20,17 +20,17 @@ url: https://news.ycombinator.com/item?id=50993690
 canonical_url: https://news.ycombinator.com/item?id=50993690
 summary: So, where is all the improvement?
 first_seen: '2026-12-22T03:20:31Z'
-last_seen: '2026-12-22T03:20:31Z'
-status: rejected
+last_seen: '2026-12-23T02:21:10Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://news.ycombinator.com/item?id=50993690
-  seen_at: '2026-12-22T03:20:31Z'
+  seen_at: '2026-12-23T02:21:10Z'
   metrics:
-    points: 296
-    comments: 377
+    points: 325
+    comments: 421
   kind: news
 ---
 

@@ -36,18 +36,18 @@ canonical_url: https://manifold.security
 summary: Open-source deception proxy for AI attackers. Divert autonomous agents into fake credentials,
   decoy APIs and simulated writes. Written in Go.
 first_seen: '2026-12-20T00:58:27Z'
-last_seen: '2026-12-22T03:20:37Z'
+last_seen: '2026-12-23T02:21:15Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://manifold.security
-  seen_at: '2026-12-22T03:20:37Z'
+  seen_at: '2026-12-23T02:21:15Z'
   metrics:
-    stars: 202
+    stars: 215
     forks: 12
-    open_issues: 2
+    open_issues: 4
   kind: product
 ---
 

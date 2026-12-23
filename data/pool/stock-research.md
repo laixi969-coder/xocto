@@ -30,16 +30,16 @@ canonical_url: https://github.com/bharinosha/stock-research
 summary: stock research — open-source AI agent skills for stock analysis, options research and financial
   research.
 first_seen: '2026-12-21T01:17:27Z'
-last_seen: '2026-12-22T03:20:37Z'
+last_seen: '2026-12-23T02:21:15Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/bharinosha/stock-research
-  seen_at: '2026-12-22T03:20:37Z'
+  seen_at: '2026-12-23T02:21:15Z'
   metrics:
-    stars: 398
+    stars: 521
     forks: 7
     open_issues: 0
   kind: product

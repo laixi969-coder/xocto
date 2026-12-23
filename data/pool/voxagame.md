@@ -32,18 +32,18 @@ url: https://voxa3d.ai/voxagame/
 canonical_url: https://voxa3d.ai/voxagame
 summary: An open-source AI game studio that turns ideas into playable 2D & 3D games.
 first_seen: '2026-12-21T01:17:27Z'
-last_seen: '2026-12-22T03:20:37Z'
+last_seen: '2026-12-23T02:21:15Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://voxa3d.ai/voxagame/
-  seen_at: '2026-12-22T03:20:37Z'
+  seen_at: '2026-12-23T02:21:15Z'
   metrics:
     stars: 44
     forks: 5
-    open_issues: 1
+    open_issues: 0
   kind: product
 ---
 

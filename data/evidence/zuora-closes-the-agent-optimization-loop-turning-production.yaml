@@ -1,0 +1,19 @@
+- id: ev-e4afe094fe4931ac
+  project_slug: zuora-closes-the-agent-optimization-loop-turning-production
+  url: https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/
+  title: 'Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon
+    Bedrock AgentCore and Amazon SageMaker AI'
+  published_at: '2026-12-22T23:26:22Z'
+  collected_at: '2026-12-23T02:21:51Z'
+  source_kind: market_signal
+  tier: first_party
+  fact: Zuora’s on-call engineers rely on an AI agent to help triage telemetry anomalies across thousands
+    of customer tenants, so the agent’s incident recall matters most. Zuora powered this agent with Claude
+    Sonnet 4.5 in production. Zuora wanted to run the same agent on Qwen3.6-27B, an open-weight model,
+    to fit its requirements for model customization. Getting there required improving the model for a
+    multi-turn, tool-using agent without human-labeled data, against a live telemetry database that changed
+    every minute. In this post, we show the three steps that Zuora took, starting with a replayable mock
+    environment built from production traces. Next, we used Amazon Bedrock AgentCore , a platform to build,
+    connect, and optimize agents at scale with any framework or model. With AgentCore optimization recommendations
+    (a capability of Amazon Bedrock AgentCore), we improved the agent’s system prompt from traces in AgentCore
+    observability, without any training. Finally, we fine-tuned the Qwen3.6-27B

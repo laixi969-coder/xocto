@@ -34,17 +34,17 @@ url: https://webxtract.taekim.dev/
 canonical_url: https://webxtract.taekim.dev
 summary: I trained a tiny 99 KB model to extract articles from messy HTML
 first_seen: '2026-12-22T03:20:31Z'
-last_seen: '2026-12-22T03:20:31Z'
+last_seen: '2026-12-23T02:21:10Z'
 status: watching
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://webxtract.taekim.dev/
-  seen_at: '2026-12-22T03:20:31Z'
+  seen_at: '2026-12-23T02:21:10Z'
   metrics:
-    points: 5
-    comments: 1
+    points: 9
+    comments: 2
   kind: product
 ---
 

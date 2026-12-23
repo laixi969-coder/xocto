@@ -11,11 +11,19 @@ inspiration_en: The trend is services switching from project quotes to spare cap
   is software teams that have a roadmap but lack design-engineering hands, billed monthly. This is a high-price
   studio, not a business that scales without limit.
 priority_review: false
+project_type: ''
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
 url: https://designshippers.com/?0
 canonical_url: https://designshippers.com
 summary: Design Engineering, as a Service
 first_seen: '2026-08-10T13:12:04Z'
-last_seen: '2026-08-11T11:08:03Z'
+last_seen: '2026-12-23T02:21:10Z'
 status: analyzed
 sources:
 - hackernews
@@ -26,6 +34,14 @@ sightings:
   metrics:
     points: 13
     comments: 12
+  kind: product
+- source: hackernews
+  url: https://www.designshippers.com/apple/#walk
+  seen_at: '2026-12-23T02:21:10Z'
+  metrics:
+    points: 50
+    comments: 7
+  kind: product
 ---
 
 # designshippers

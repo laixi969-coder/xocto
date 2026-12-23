@@ -28,18 +28,18 @@ canonical_url: https://localmcp.net
 summary: LocalMCP (本地智控) - Guarded stateless MCP server & cross-platform desktop client with smart tunneling
   and cross-agent orchestration
 first_seen: '2026-12-13T09:40:55Z'
-last_seen: '2026-12-22T03:20:37Z'
+last_seen: '2026-12-23T02:21:15Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://localmcp.net
-  seen_at: '2026-12-22T03:20:37Z'
+  seen_at: '2026-12-23T02:21:15Z'
   metrics:
-    stars: 514
-    forks: 67
-    open_issues: 3
+    stars: 536
+    forks: 68
+    open_issues: 4
   kind: product
 ---
 

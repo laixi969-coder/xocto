@@ -29,17 +29,17 @@ url: https://mesmer.tools/free-tools/tts-generator
 canonical_url: https://mesmer.tools/free-tools/tts-generator
 summary: 0.7 MB. Distilled KokoroTTS
 first_seen: '2026-12-22T03:20:31Z'
-last_seen: '2026-12-22T03:20:31Z'
+last_seen: '2026-12-23T02:21:10Z'
 status: watching
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://mesmer.tools/free-tools/tts-generator
-  seen_at: '2026-12-22T03:20:31Z'
+  seen_at: '2026-12-23T02:21:10Z'
   metrics:
-    points: 38
-    comments: 15
+    points: 234
+    comments: 53
   kind: product
 ---
 

@@ -30,17 +30,17 @@ url: https://commontraces.org/
 canonical_url: https://commontraces.org
 summary: Upload your agent logs to accelerate open-source LLM research
 first_seen: '2026-12-22T03:20:31Z'
-last_seen: '2026-12-22T03:20:31Z'
-status: watching
+last_seen: '2026-12-23T02:21:10Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://commontraces.org/
-  seen_at: '2026-12-22T03:20:31Z'
+  seen_at: '2026-12-23T02:21:10Z'
   metrics:
-    points: 505
-    comments: 60
+    points: 930
+    comments: 267
   kind: news
 ---
 

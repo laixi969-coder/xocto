@@ -33,17 +33,17 @@ summary: Our verification toolbox. The tools our desk uses before a reader's pho
   face search widget and ai and deepfake detector widget. FaceOnLive face recognition and liveness on
   python for identity verification.
 first_seen: '2026-12-22T03:20:37Z'
-last_seen: '2026-12-22T03:20:37Z'
+last_seen: '2026-12-23T02:21:15Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/Ruffly-the-Norm/py-toolbox
-  seen_at: '2026-12-22T03:20:37Z'
+  seen_at: '2026-12-23T02:21:15Z'
   metrics:
     stars: 65
-    forks: 69
+    forks: 66
     open_issues: 0
   kind: product
 ---

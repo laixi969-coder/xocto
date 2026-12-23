@@ -33,17 +33,17 @@ summary: Make AI videos for free and edit them with your own agent. Open-source 
   video, image, music and voice run on your PC, with no nodes, and your AI agent (Claude Code, Codex,
   Gemini) edits the video through MCP. Free and open source, no credits.
 first_seen: '2026-12-22T03:20:37Z'
-last_seen: '2026-12-22T03:20:37Z'
+last_seen: '2026-12-23T02:21:15Z'
 status: queued
 sources:
 - github
 sightings:
 - source: github
   url: https://openvfxstudio.com
-  seen_at: '2026-12-22T03:20:37Z'
+  seen_at: '2026-12-23T02:21:15Z'
   metrics:
     stars: 41
-    forks: 6
+    forks: 7
     open_issues: 0
   kind: product
 ---

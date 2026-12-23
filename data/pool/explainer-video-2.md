@@ -34,18 +34,18 @@ summary: Recreate the visual styles of 100+ viral YouTube 3D & animation channel
   3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex,
   Antigravity & Cursor.
 first_seen: '2026-12-14T10:01:34Z'
-last_seen: '2026-12-22T03:20:37Z'
+last_seen: '2026-12-23T02:21:15Z'
 status: queued
 sources:
 - github
 sightings:
 - source: github
   url: https://doorlessai.github.io/explainer-video/
-  seen_at: '2026-12-22T03:20:37Z'
+  seen_at: '2026-12-23T02:21:15Z'
   metrics:
-    stars: 5105
-    forks: 812
-    open_issues: 3
+    stars: 5431
+    forks: 868
+    open_issues: 5
   kind: product
 ---
 

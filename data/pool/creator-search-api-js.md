@@ -31,16 +31,16 @@ summary: creator-search-api-js (Node.js API client). Find places your own photos
   fake accounts quickly. It embeds the face search widget and ai and deepfake detector widget. FaceOnLive
   face recognition and liveness across platforms for identity verification.
 first_seen: '2026-12-19T01:18:08Z'
-last_seen: '2026-12-22T03:20:37Z'
+last_seen: '2026-12-23T02:21:15Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/JoeyJGarcia/creator-search-api-js
-  seen_at: '2026-12-22T03:20:37Z'
+  seen_at: '2026-12-23T02:21:15Z'
   metrics:
-    stars: 68
+    stars: 67
     forks: 64
     open_issues: 0
   kind: product

@@ -21,17 +21,17 @@ url: https://www.kimi.ai/blog/kimi-k3-2-flash
 canonical_url: https://kimi.ai/blog/kimi-k3-2-flash
 summary: ''
 first_seen: '2026-12-22T03:20:31Z'
-last_seen: '2026-12-22T03:20:31Z'
-status: market_context
+last_seen: '2026-12-23T02:21:10Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://www.kimi.ai/blog/kimi-k3-2-flash
-  seen_at: '2026-12-22T03:20:31Z'
+  seen_at: '2026-12-23T02:21:10Z'
   metrics:
-    points: 159
-    comments: 42
+    points: 892
+    comments: 174
   kind: news
 ---
 

@@ -31,16 +31,16 @@ canonical_url: https://github.com/zjmdong/studypal
 summary: 👆 Point at a step on paper, ask out loud, get a hint for that step. A nonintrusive multi-modal
   AI tutor · 会看纸面的无感多模态AI 学习伙伴
 first_seen: '2026-12-09T06:46:25Z'
-last_seen: '2026-12-22T03:20:37Z'
+last_seen: '2026-12-23T02:21:15Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/zjmdong/studypal
-  seen_at: '2026-12-22T03:20:37Z'
+  seen_at: '2026-12-23T02:21:15Z'
   metrics:
-    stars: 128
+    stars: 140
     forks: 4
     open_issues: 0
   kind: product

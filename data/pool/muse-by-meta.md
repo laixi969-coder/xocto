@@ -1,6 +1,6 @@
 ---
 slug: muse-by-meta
-name: Muse
+name: Meta Muse
 builder: Meta
 category: 通用助手
 summary_zh: Meta 的 Muse 是个人 AI 代理，会在用户处理日程与待办时主动提出建议并接手任务；新发布的 Muse Network 让用户把 Muse 与信任之人的 Muse 相连，由代理比对日历、转达信息并取回答案。具体交付形式与人工确认环节仍待核验。
@@ -33,8 +33,8 @@ url: https://muse.ai/
 canonical_url: https://muse.ai
 summary: Your personal AI agent that gets things done
 first_seen: '2026-09-10T05:13:24Z'
-last_seen: '2026-12-22T03:21:00Z'
-status: watching
+last_seen: '2026-12-23T02:20:40Z'
+status: pending_filter
 sources:
 - producthunt
 - marketfeeds
@@ -302,9 +302,9 @@ sightings:
   kind: news
 - source: trackedproducts
   url: https://muse.ai/
-  seen_at: '2026-11-26T04:10:04Z'
+  seen_at: '2026-12-23T02:20:40Z'
   metrics:
-    content_hash: 3acfd12921656ec1
+    content_hash: 0be3b59ef92118b1
   kind: product
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMitgFBVV95cUxORW9sQkhpQzZKTVdLYk5RYVUwcjUwZ3NFNU1maDhtTU9NRTVsUzcwMTcxd2c5THZNZjJLaWNsYkt5SEhHR1ZNYW5oV05ZVFZJV1VxTWdOYXRYTWt5bjUtT0x3NWhRLXlwUDhjT3gza01RTW1zMzZDVm91V3BpdWRBMGVjSlgySlRDcG80RkpldzJzMC1aZGlaalZCTVNLSHNIZ1ZUS2tmcXFxei1IRW5NdHRIbDVoUQ?oc=5
@@ -878,7 +878,7 @@ sightings:
   kind: news
 ---
 
-# Muse
+# Meta Muse
 
 Your personal AI agent that gets things done
 

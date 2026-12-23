@@ -21,18 +21,18 @@ canonical_url: https://github.com/JoasASantos/artex-arsenal-kit
 summary: 'Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth
   profiles and a cross-platform installer for Windows, macOS and Linux.'
 first_seen: '2026-12-22T03:20:37Z'
-last_seen: '2026-12-22T03:20:37Z'
+last_seen: '2026-12-23T02:21:15Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/JoasASantos/artex-arsenal-kit
-  seen_at: '2026-12-22T03:20:37Z'
+  seen_at: '2026-12-23T02:21:15Z'
   metrics:
-    stars: 450
-    forks: 177
-    open_issues: 0
+    stars: 643
+    forks: 253
+    open_issues: 1
   kind: product
 ---
 

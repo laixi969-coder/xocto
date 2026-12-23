@@ -32,16 +32,16 @@ canonical_url: https://github.com/Lunat0c/Dsh-Purge-Optimized
 summary: Dsh-purge 优化版（衍生分支）：在上游 1.1.90 基础上恢复技能库 23 个技能、POC/EXP 知识库与本地靶场白名单，并补齐 nuclei 模板类目筛选与翻页。Derivative
   of dsh-purge — restores the skill library, knowledge base an…
 first_seen: '2026-12-22T03:20:37Z'
-last_seen: '2026-12-22T03:20:37Z'
+last_seen: '2026-12-23T02:21:15Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/Lunat0c/Dsh-Purge-Optimized
-  seen_at: '2026-12-22T03:20:37Z'
+  seen_at: '2026-12-23T02:21:15Z'
   metrics:
-    stars: 51
+    stars: 59
     forks: 2
     open_issues: 0
   kind: product

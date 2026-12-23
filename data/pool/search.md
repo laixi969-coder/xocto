@@ -20,8 +20,8 @@ url: https://search.my-yacy-node.org/
 canonical_url: https://search.my-yacy-node.org
 summary: Peer-to-peer web search over the YaCy network
 first_seen: '2026-10-09T01:02:09Z'
-last_seen: '2026-12-22T03:21:08Z'
-status: rejected
+last_seen: '2026-12-23T02:21:59Z'
+status: pending_filter
 sources:
 - hackernews
 - newssearch
@@ -485,6 +485,26 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeFp1Y0RXbnBlejgwaHMyOWprbWZ4bzRrc2RoNmQxa3VsYm9JMEFYVVhrVXJvUUktUFFyQTliRUE0a2dxUENVU1JfNEFYRUdXcHJJeGZQbGtJNDltV0E4eEFjeGJ2V19rSTR5b1kzbXBPY1pqVHQ5b1NmV1VjNGgyVHk5ZmVXLVQ3cmFpOVhzZmtSVnc4NExaYlFRcGpWVGR1OS13ckNqdFAtWFJDXzBLSDNmS3IwckZZ?oc=5
   seen_at: '2026-12-22T03:21:08Z'
+  metrics: {}
+  kind: news
+- source: officialfeeds
+  url: https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/
+  seen_at: '2026-12-23T02:21:51Z'
+  metrics: {}
+  kind: news
+- source: marketfeeds
+  url: https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites
+  seen_at: '2026-12-23T02:21:52Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMi3AFBVV95cUxOS3pkcjJ3YU1zZkFtV3h4SDFRSG1tWFNsdEZFTS1FWWxIbDZrSzFJN0xTV083NVNsOTZxdzRsRFoxNExtZ3RmWk00WFE4bHFqNUJLRENWT3BaUWZiS05NT0lPcl84dUt5MURTaG9fd3hIMC1vOWx0bUU3NVRBWGFKRlp1WVJVeWlYM1l0cVZyemZyaTJKNU1yMHJ4SUZBUm5taG15N1hkWVhjaUxMbDYyVjJTZU15Uk5KQ1pLWmxRbVZlZjFpR3pWbWVTUWJRUDRjS1RmRjNncDhIOUNk?oc=5
+  seen_at: '2026-12-23T02:21:59Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ0lmd2tjNUFSY2NpRmkwREVsY0pBWVIzazJnNkFyQTQ3Sm1STjJ2MW5wT21Qa1dZYWdmLTB3dXRNMzFiQWJFMVhzak5OaERuSlAyTDk3UHlDMVBGSWxmcFJtLUVRc1lhWTM5bWNpX1ZVaTRwODdsMEtFeURES2Jid1h2SjFsd3VYQ1BNUl93SV83c1R6eFhpNkw1LWNJNVF2Ulpn?oc=5
+  seen_at: '2026-12-23T02:21:59Z'
   metrics: {}
   kind: news
 ---

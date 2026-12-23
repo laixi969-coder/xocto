@@ -21,17 +21,17 @@ canonical_url: https://github.com/zahT3/china
 summary: 全网百万人看过的爆款中国宣传片《China》是如何用 Claude Code 制作的？代码、提示词、工作记录和工作流全部开源，可以用自己的 agent 复刻。How 《China》, a
   viral film seen by over a million people, was made with Claude Code.
 first_seen: '2026-12-08T07:43:07Z'
-last_seen: '2026-12-22T03:20:37Z'
+last_seen: '2026-12-23T02:21:15Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/zahT3/china
-  seen_at: '2026-12-22T03:20:37Z'
+  seen_at: '2026-12-23T02:21:15Z'
   metrics:
-    stars: 661
-    forks: 86
+    stars: 663
+    forks: 88
     open_issues: 1
   kind: product
 ---

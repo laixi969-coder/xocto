@@ -1,0 +1,41 @@
+---
+slug: testmu-ai-engineers-warn-ai-generated-test-suites-mask-busin
+name: TestMu AI engineers warn AI-generated test suites mask business logic flaws
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWnRzZ2s1S21vc1JuU0xsSXhDWXZ4R0xad2I1bjhJVjdXNUlvazRmS0llUDlVVnlkU29DYnAyYk9hc1dFRDFuUGNkRVpNRUlSN21iQ1piTjBlcU5CTmM4MjVTZVNpbmJpYmZZU04xeDg0QzhYZE1EOTFrNmFGU1EtQzRFelFUcGJpS1hBRkhFcVpUaWRVc3JBTWNZc29LZGxaWVJfeHdjUks3WjZSWVlNcDhJNXpDWlNZ0gG4AUFVX3lxTE9adHNnazVLbW9zUm5TTGxJeENZdnhHTFp3YjVuOElWN1c1SW9rNGZLSWVQOVVWeWRTb0NicDJiT2FzV0VEMW5QY2RFWk1FSVI3bWJDWmJOMGVxTkJOYzgyNVNlU2luYmliZllTTjF4ODRDOFhkTUQ5MWs2YUZTUS1DNEV6UVRwYmlLWEFGSEVxWlRpZFVzckFNY1lzb0tkbFpZUl94d2NSSzdaNlJZWU1wOEk1ekNaU1k?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWnRzZ2s1S21vc1JuU0xsSXhDWXZ4R0xad2I1bjhJVjdXNUlvazRmS0llUDlVVnlkU29DYnAyYk9hc1dFRDFuUGNkRVpNRUlSN21iQ1piTjBlcU5CTmM4MjVTZVNpbmJpYmZZU04xeDg0QzhYZE1EOTFrNmFGU1EtQzRFelFUcGJpS1hBRkhFcVpUaWRVc3JBTWNZc29LZGxaWVJfeHdjUks3WjZSWVlNcDhJNXpDWlNZ0gG4AUFVX3lxTE9adHNnazVLbW9zUm5TTGxJeENZdnhHTFp3YjVuOElWN1c1SW9rNGZLSWVQOVVWeWRTb0NicDJiT2FzV0VEMW5QY2RFWk1FSVI3bWJDWmJOMGVxTkJOYzgyNVNlU2luYmliZllTTjF4ODRDOFhkTUQ5MWs2YUZTUS1DNEV6UVRwYmlLWEFGSEVxWlRpZFVzckFNY1lzb0tkbFpZUl94d2NSSzdaNlJZWU1wOEk1ekNaU1k?oc=5
+summary: TestMu AI engineers warn AI-generated test suites mask business logic flaws TechGig
+first_seen: '2026-12-23T02:21:59Z'
+last_seen: '2026-12-23T02:21:59Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWnRzZ2s1S21vc1JuU0xsSXhDWXZ4R0xad2I1bjhJVjdXNUlvazRmS0llUDlVVnlkU29DYnAyYk9hc1dFRDFuUGNkRVpNRUlSN21iQ1piTjBlcU5CTmM4MjVTZVNpbmJpYmZZU04xeDg0QzhYZE1EOTFrNmFGU1EtQzRFelFUcGJpS1hBRkhFcVpUaWRVc3JBTWNZc29LZGxaWVJfeHdjUks3WjZSWVlNcDhJNXpDWlNZ0gG4AUFVX3lxTE9adHNnazVLbW9zUm5TTGxJeENZdnhHTFp3YjVuOElWN1c1SW9rNGZLSWVQOVVWeWRTb0NicDJiT2FzV0VEMW5QY2RFWk1FSVI3bWJDWmJOMGVxTkJOYzgyNVNlU2luYmliZllTTjF4ODRDOFhkTUQ5MWs2YUZTUS1DNEV6UVRwYmlLWEFGSEVxWlRpZFVzckFNY1lzb0tkbFpZUl94d2NSSzdaNlJZWU1wOEk1ekNaU1k?oc=5
+  seen_at: '2026-12-23T02:21:59Z'
+  metrics: {}
+  kind: news
+---
+
+# TestMu AI engineers warn AI-generated test suites mask business logic flaws
+
+TestMu AI engineers warn AI-generated test suites mask business logic flaws TechGig
+
+## 笔记
+
+

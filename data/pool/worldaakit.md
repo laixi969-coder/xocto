@@ -40,16 +40,16 @@ canonical_url: https://worldaa.sii.sh.cn
 summary: WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation,
   interactive world response, and robotic control.
 first_seen: '2026-12-11T11:34:52Z'
-last_seen: '2026-12-22T03:20:37Z'
+last_seen: '2026-12-23T02:21:15Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://worldaa.sii.sh.cn/
-  seen_at: '2026-12-22T03:20:37Z'
+  seen_at: '2026-12-23T02:21:15Z'
   metrics:
-    stars: 494
+    stars: 570
     forks: 18
     open_issues: 0
   kind: product

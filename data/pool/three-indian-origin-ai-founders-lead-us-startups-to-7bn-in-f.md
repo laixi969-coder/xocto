@@ -1,0 +1,41 @@
+---
+slug: three-indian-origin-ai-founders-lead-us-startups-to-7bn-in-f
+name: Three Indian-origin AI founders lead US startups to $7bn in funding
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMi5wFBVV95cUxNWE84NkhRbVNGRTk5bl8yNFBmZHNMZVYwSDFweFJvRm9hRUxrQ29La3NFcXo3U1UwYlpaNUpYN0JqNnBwWmxJNFdTczI1MzVvTkFaZEhqUFhONC01U3V0RDlVX3YwemxYS0tuZlptTldoVnRMeXZ2bWxuNERENXpaU2lUci0wNXZmdDlNa2ZrU0ZjQVllbnZpU3BYLVZGRFNKN1R6OE9YOVdvR2otOEo2UVUzWjM4ZWFZekgtdmNMTWhjcWtkY0hieHdqZWRrNThPNlRuWGZ6MmI1UTk5WWFJSzlMUjBPQmPSAewBQVVfeXFMUEdTeGZlOGhwR3NSUkFTRTN1djIwS3dQZ3lKS2ZGRnJNVzY5TUlaZVRzbV9wNmcyS2RGc1RzbkNPWkRNcjBnWnh5WEIwa3huOTMwelk5VExvNWpHR1N0Z2tUTlEtSDVvRHBHYk9LOWJLMkp1blU2ZVRPbXBTZ1pDSHpmNDFuQ2hQTGhGZExSZDl6TkNvUFFTVWxxbGtKbDFsYmhobVJZeDdaeW1yZ0dtMHpEMTNjQVZFRjhTVDFTRXlOaTJTUVVzdUE0czUtYWpwNFFxM2NFOWxaWV9NeDFNQ0prZ2FHZ0RBNW1DRFQ?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMi5wFBVV95cUxNWE84NkhRbVNGRTk5bl8yNFBmZHNMZVYwSDFweFJvRm9hRUxrQ29La3NFcXo3U1UwYlpaNUpYN0JqNnBwWmxJNFdTczI1MzVvTkFaZEhqUFhONC01U3V0RDlVX3YwemxYS0tuZlptTldoVnRMeXZ2bWxuNERENXpaU2lUci0wNXZmdDlNa2ZrU0ZjQVllbnZpU3BYLVZGRFNKN1R6OE9YOVdvR2otOEo2UVUzWjM4ZWFZekgtdmNMTWhjcWtkY0hieHdqZWRrNThPNlRuWGZ6MmI1UTk5WWFJSzlMUjBPQmPSAewBQVVfeXFMUEdTeGZlOGhwR3NSUkFTRTN1djIwS3dQZ3lKS2ZGRnJNVzY5TUlaZVRzbV9wNmcyS2RGc1RzbkNPWkRNcjBnWnh5WEIwa3huOTMwelk5VExvNWpHR1N0Z2tUTlEtSDVvRHBHYk9LOWJLMkp1blU2ZVRPbXBTZ1pDSHpmNDFuQ2hQTGhGZExSZDl6TkNvUFFTVWxxbGtKbDFsYmhobVJZeDdaeW1yZ0dtMHpEMTNjQVZFRjhTVDFTRXlOaTJTUVVzdUE0czUtYWpwNFFxM2NFOWxaWV9NeDFNQ0prZ2FHZ0RBNW1DRFQ?oc=5
+summary: Three Indian-origin AI founders lead US startups to $7bn in funding The Times of India
+first_seen: '2026-12-23T02:21:59Z'
+last_seen: '2026-12-23T02:21:59Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMi5wFBVV95cUxNWE84NkhRbVNGRTk5bl8yNFBmZHNMZVYwSDFweFJvRm9hRUxrQ29La3NFcXo3U1UwYlpaNUpYN0JqNnBwWmxJNFdTczI1MzVvTkFaZEhqUFhONC01U3V0RDlVX3YwemxYS0tuZlptTldoVnRMeXZ2bWxuNERENXpaU2lUci0wNXZmdDlNa2ZrU0ZjQVllbnZpU3BYLVZGRFNKN1R6OE9YOVdvR2otOEo2UVUzWjM4ZWFZekgtdmNMTWhjcWtkY0hieHdqZWRrNThPNlRuWGZ6MmI1UTk5WWFJSzlMUjBPQmPSAewBQVVfeXFMUEdTeGZlOGhwR3NSUkFTRTN1djIwS3dQZ3lKS2ZGRnJNVzY5TUlaZVRzbV9wNmcyS2RGc1RzbkNPWkRNcjBnWnh5WEIwa3huOTMwelk5VExvNWpHR1N0Z2tUTlEtSDVvRHBHYk9LOWJLMkp1blU2ZVRPbXBTZ1pDSHpmNDFuQ2hQTGhGZExSZDl6TkNvUFFTVWxxbGtKbDFsYmhobVJZeDdaeW1yZ0dtMHpEMTNjQVZFRjhTVDFTRXlOaTJTUVVzdUE0czUtYWpwNFFxM2NFOWxaWV9NeDFNQ0prZ2FHZ0RBNW1DRFQ?oc=5
+  seen_at: '2026-12-23T02:21:59Z'
+  metrics: {}
+  kind: news
+---
+
+# Three Indian-origin AI founders lead US startups to $7bn in funding
+
+Three Indian-origin AI founders lead US startups to $7bn in funding The Times of India
+
+## 笔记
+
+
