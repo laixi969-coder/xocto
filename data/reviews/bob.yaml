@@ -169,3 +169,47 @@
   usage_reason_en: 'The public evidence cannot explain why users would choose it: product documentation,
     input formats, delivery workflow and user feedback are all absent, and a dependency-free single file
     alone is not a sufficient reason for adoption.'
+- id: req-full-bob-2026-12-23
+  project_slug: bob
+  level: full
+  reviewed_at: '2026-12-23T02:52:44Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图让 AI 代理直接操作三维场景并产出可检查的渲染结果，但公开证据只来自同名家具零售与人力资源登录页，未说明代理无法操作三维场景的具体痛点、旧替代行为或不采用后果，需求结构无法还原。
+    evidence_ids:
+    - ev-3a3937abc870b536
+    - ev-c999eda11833b07f
+    - ev-863d875be0743bf3
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 bob 项目官网或代码仓库的 README、issue 与 discussion，确认其输入格式、代理调用方式及是否有可复现的建模、布光与渲染记录。
+  market: ''
+  job: 三维美术或游戏开发者在需要让 AI 代理批量生成或修改场景时，处理模型、灯光与渲染参数，产出可检查的 3D 场景或渲染图。
+  job_en: 3D artists or game developers who need an AI agent to batch-generate or modify scenes, processing
+    models, lighting and render settings to produce inspectable 3D scenes or renders.
+  pain: 公开材料没有说明代理无法操作三维场景时具体卡在哪一步，也没有说明人工调整灯光与渲染参数为何耗时或难以批量重复；现有证据只来自同名家具零售与人力资源登录页，无法还原该产品的用户痛点。
+  pain_en: Public material does not specify which step blocks agents from operating 3D scenes, nor why
+    manual lighting and render adjustment is slow or hard to batch; the available evidence comes only
+    from unrelated furniture retail and HR login pages, so the product's user pain cannot be reconstructed.
+  current_alternative: 公开材料未记录三维美术或游戏开发者当前如何绕过该问题；只能从任务结构推断旧做法可能是人工在建模软件中操作或自写脚本调用渲染引擎，但这不是已观察到的替代行为。
+  current_alternative_en: Public material records no current workaround used by 3D artists or game developers;
+    one can only infer from the task structure that the old approach might be manual work in modeling
+    software or custom scripts calling a render engine, but this is not observed alternative behavior.
+  usage_reason: 推断：若 bob 真能让代理以无依赖单文件直接调用建模、布光与路径追踪动作，它可能省去环境配置与脚本编写，因此需要批量出场景的团队会在代理工作流中尝试；但公开材料没有用户反馈、客户案例或调用记录支持这一选择理由。
+  usage_reason_en: 'Inference: if bob truly lets agents invoke modeling, lighting and path tracing through
+    a dependency-free single file, it could remove environment setup and script writing, so teams needing
+    batch scene output would try it in agent workflows; however, no user feedback, customer case or invocation
+    record supports this reason for choosing it.'

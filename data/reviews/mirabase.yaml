@@ -369,3 +369,55 @@
     extracted knowledge and memory from a shared Space over MCP or the REST API and return cited context,
     removing the per-task material handling and repeated preparation, so small teams that repeatedly feed
     the same project material to several agents would try it.'
+- id: req-full-mirabase-2026-12-23
+  project_slug: mirabase
+  level: full
+  reviewed_at: '2026-12-23T02:56:02Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决代理反复获取项目资料、成员间上下文不共享的问题：公开材料显示文件、知识、记忆分散在多个客户端，Context Compiler 输出带引用且受 token 预算约束的上下文包。这是工作流结构推理，尚无用户反馈佐证痛点强度。
+    evidence_ids:
+    - ev-ec6febb0a2242e07
+    - ev-ee72fe8086351f2f
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星数从 1,037 增至 1,227 只反映关注度，不能证明团队已把它纳入工作流；缺少用户反馈、客户案例或 issue 讨论说明实际采用与持续使用。
+    evidence_ids:
+    - ev-47e41d9e092b0866
+    - ev-ec6febb0a2242e07
+  - gate: model
+    status: insufficient
+    reason: 公开材料只说明开放 API、按 Space 权限和注册获取 API key，未披露定价或付费路径；推断可能向使用代理的开发者团队按席位或用量收费，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-bdcd76debf8ba078
+    - ev-45f9e3139ceb7c78
+  - gate: truth
+    status: insufficient
+    reason: 材料提到每个代理有独立权限和带引用的检索，但未说明权限隔离如何执行、代理读取结果是否确定可复现，以及人工确认边界，交付确定性尚无法核对。
+    evidence_ids:
+    - ev-ee72fe8086351f2f
+    - ev-77221eeff90832bd
+  next_validation: 收集 mirabase 官方文档或定价页，核验按 Space 权限模型、Context Compiler 的引用与 token 预算机制及计费方式。
+  market: ''
+  job: 使用 Claude Code、Codex、Cursor 等 AI 代理处理项目文件的团队成员，在代理需要读取共享资料时，把版本化文件、知识库和长期记忆交给代理，并取得带引用、符合 token
+    预算的可用上下文。
+  job_en: Team members using AI agents such as Claude Code, Codex or Cursor on project files hand versioned
+    files, knowledge and long-term memory to the agent when it needs shared material, and expect cited,
+    token-budgeted context back.
+  pain: 公开材料显示代理需要“更好的上下文”，且文件、知识、记忆分散在不同客户端；结构推理是：代理每次任务都要重新粘贴或上传资料，成员之间难以共享同一份上下文，导致重复整理和结果不一致。
+  pain_en: Public material states agents need better context and that files, knowledge and memory are
+    spread across clients; the structural inference is that agents must re-paste or re-upload material
+    per task and members cannot share one context, causing repeated preparation and inconsistent results.
+  current_alternative: 把文件放在网盘或聊天记录里，再手动复制粘贴给代理，或为每个代理单独配置资料；公开材料未描述用户实际采用的替代方式。
+  current_alternative_en: Keeping files in cloud drives or chat threads and manually copying them to agents,
+    or configuring material separately for each agent; public material does not describe the alternatives
+    users actually adopt.
+  usage_reason: 推断：相较手动复制粘贴，mirabase 通过 MCP 或 REST API 让多个代理共享同一个 Space，并由 Context Compiler 把版本化文件、可检索知识和长期记忆编译成带引用、受
+    token 预算约束的上下文包，减少每次任务前的资料搬运和逐代理配置，因此需要反复给代理喂资料的小团队会尝试它。
+  usage_reason_en: 'Inference: compared with manual copy-paste, mirabase lets multiple agents share one
+    Space over MCP or REST API and uses the Context Compiler to turn versioned files, searchable knowledge
+    and long-term memory into one cited, token-budgeted context pack, cutting per-task material handling
+    and per-agent setup, so small teams that repeatedly feed agents would try it.'

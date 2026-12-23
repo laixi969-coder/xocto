@@ -43,3 +43,48 @@
     to text and then operating by hand; hands-busy Mac users would choose it for that reason. The range
     of actions and confirmation mechanism are undisclosed, so the actual step reduction cannot yet be
     checked.'
+- id: req-full-wingsuit-2026-12-23
+  project_slug: wingsuit
+  level: full
+  reviewed_at: '2026-12-23T02:59:33Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决双手被占用时用语音让 AI 代理操作 Mac 的任务，但所引证据全是翼装飞行装备、AI 通用定义与检索覆盖查询，无一条涉及该任务、用户痛点或现有替代行为，价值结构无法从公开事实还原。
+    evidence_ids:
+    - ev-7f0d0725576d5d16
+    - ev-36d843b88ca9b92d
+    - ev-5666bd429bfbd7f2
+    - ev-a992610c45790d9e
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 wingsuit 官方仓库 README 与 issue/discussion，确认其支持的具体语音动作、人工确认与撤销机制，以及用户实际使用反馈。
+  market: ''
+  job: Mac 用户在双手被占用或不便敲键盘时，对着电脑说出指令，让 AI 代理在本机完成打开应用、整理文件或执行命令等具体任务。
+  job_en: Mac users whose hands are busy or who cannot easily type speak commands to an AI agent that
+    performs concrete tasks on their machine, such as opening apps, organizing files or running commands.
+  pain: 公开材料未提供任何用户痛点证据：所引证据全部关于翼装飞行装备、AI 通用定义或检索覆盖查询，没有一条描述 Mac 用户语音操作电脑的抱怨、绕行做法或采用行为。
+  pain_en: 'The public evidence contains no user pain evidence: every cited item concerns wingsuit flying
+    gear, generic AI definitions or a coverage query, and none describes Mac users'' complaints, workarounds
+    or adoption around voice-driven computer control.'
+  current_alternative: 候选材料未记录用户当前如何绕过该问题；仅能从产品定位推断旧做法是手动键鼠操作、系统听写或把语音转文字后粘贴给聊天助手，但这属于推断而非公开事实。
+  current_alternative_en: The candidate materials record no current workaround; only an inference from
+    the product positioning suggests manual keyboard and mouse use, built-in dictation, or transcribing
+    speech and pasting it into a chat assistant, which is inference rather than public fact.
+  usage_reason: 推断：相较听写后仍需自己执行，wingsuit 把语音直接交给所选模型并让代理执行动作，省去转文字再手动操作的一步；但可执行动作范围、人工确认与撤销机制均未披露，无法核对实际减少的步骤，也无法确认哪类用户会因此选择它。
+  usage_reason_en: 'Inference: compared with dictating and then acting manually, wingsuit passes speech
+    straight to a chosen model and lets the agent perform the action, removing the step of transcribing
+    and then operating by hand; however, the range of actions, confirmation and undo mechanisms are undisclosed,
+    so the actual step reduction and which users would choose it cannot be checked.'

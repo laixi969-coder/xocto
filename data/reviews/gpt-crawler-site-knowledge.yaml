@@ -146,3 +146,53 @@
     manual collection and formatting steps, so developers or maintainers preparing a website knowledge
     base for a custom assistant may choose it; the material does not prove crawl quality or sustained
     use.'
+- id: req-full-gpt-crawler-site-knowledge-2026-12-23
+  project_slug: gpt-crawler-site-knowledge
+  level: full
+  reviewed_at: '2026-12-23T02:55:07Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决把分散网站文本整理成可上传知识文件的任务，痛点在于逐页复制与手工清洗的重复劳动；这是基于功能说明的工作流结构推理，材料未提供用户抱怨或采用证据。
+    evidence_ids:
+    - ev-6604541a6a8db698
+    - ev-ccdff21c9cb5a903
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星数从117到141再到77，只能说明关注度波动，不能证明用户持续采用；缺少用户反馈、案例或可归因的使用数据。
+    evidence_ids:
+    - ev-6604541a6a8db698
+    - ev-ccdff21c9cb5a903
+    - ev-a368ecfe8a3b5833
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价、付费方或商业路径；若仅作为免费工具，收入模式仍不明确，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-6604541a6a8db698
+    - ev-ccdff21c9cb5a903
+  - gate: truth
+    status: insufficient
+    reason: 未说明抓取范围、清洗规则、输出格式、权限边界或人工确认步骤，无法核验交付质量与确定性。
+    evidence_ids:
+    - ev-6604541a6a8db698
+    - ev-ccdff21c9cb5a903
+  next_validation: 收集该仓库的 README、issue 或发布说明，核验抓取范围、输出格式、清洗规则及是否有用户反馈。
+  market: ''
+  job: 开发者或知识库维护者在为自定义 GPT 或助手准备知识库时，需要把分散在网站多个页面的文本收集并整理成可直接上传的知识文件。
+  job_en: Developers or knowledge-base maintainers preparing a custom GPT or assistant need to collect
+    text spread across many website pages and organize it into knowledge files that can be uploaded directly.
+  pain: 网站内容分散在多页，逐页复制、清洗、拼接成可上传文件是重复劳动；候选材料未提供用户抱怨或采用证据，痛点强度来自工作流结构推理。
+  pain_en: Website content is spread across many pages, and copying, cleaning and stitching it into an
+    uploadable file page by page is repetitive work; the candidate material provides no user complaints
+    or adoption evidence, so pain intensity is inferred from workflow structure.
+  current_alternative: 用户通常手动复制网页文本，或用通用爬虫、脚本抓取后再自行清洗并上传到助手。
+  current_alternative_en: Users typically copy web text manually, or use generic crawlers and scripts
+    to scrape, then clean the material themselves before uploading it to an assistant.
+  usage_reason: 推断：相较手动逐页复制或自写脚本，该工具把抓取与整理合并为一步并直接产出可上传的知识文件，省去逐页复制和手工清洗环节，因此需要为自定义助手准备网站知识库的开发者或维护者会在搭建阶段选择它；材料未证明抓取质量或持续使用。
+  usage_reason_en: 'Inference: compared with manual page-by-page copying or writing a custom script, the
+    tool merges crawling and organizing into one step and outputs an uploadable knowledge file directly,
+    removing the copying and manual cleaning steps, so developers or maintainers building a website knowledge
+    base for a custom assistant would choose it at setup time; the material does not prove crawl quality
+    or sustained use.'

@@ -1,0 +1,79 @@
+{
+  "company_id": "749BC769-5511-4DA1-BD8F-163B46C7ED77",
+  "zh": {
+    "summary": "丹麦基础模型（Danish Foundation Models）是一个由丹麦高校与研究机构联合发起的开源语言模型、数据集与工具协作计划，面向丹麦语及丹麦社会、企业和公共机构的需求。",
+    "judgment": "其核心价值在于为丹麦语这一小语种补齐开放语言基础设施，但当前证据只支持“研究协作与开源供给”的判断，尚不能证明存在可持续的付费需求或商业闭环。",
+    "replaces": "替代或补充依赖英语主导的通用大模型、以及各机构自行零散采集和标注丹麦语数据的旧做法，把训练数据、模型、评测与适配集中到协作平台上。",
+    "segment": "小语种开源基础模型与语言数据基础设施（丹麦语）",
+    "product": "官网自述覆盖“完整 AI 栈”：从训练数据、模型开发到评测和真实场景适配，并公开模型、数据集与研究。其产品对象是丹麦语语言 AI 基础设施，而非单一应用；官网称有 20+ 行业用例、模型与数据 100% 开放（公司披露）。但具体模型清单、参数规模、许可证细节、文档与工具链均未在抓取文本中展开，产品边界仍不清晰。",
+    "customer": "官网将使用者描述为研究人员、产业界与公共部门，并称与丹麦企业和公共机构紧密合作开发。付费者身份未披露：开源模型与数据可免费获取，但谁为持续训练、评测与适配买单并不明确。痛点在于丹麦语在通用模型中资源不足，公共机构与企业需要本地语言能力，但需求频率与预算规模缺乏证据。",
+    "workflow": "从官网描述可还原的流程是：汇集丹麦语训练数据，开发与训练语言模型，建立评测基准，再针对真实场景做适配，最终以开放模型、数据集和工具交付给研究、产业与公共部门使用。输入是丹麦语语料与机构需求，输出是模型、基准和适配工具。具体的数据来源、标注流程、交付接口与部署方式未披露，无法判断端到端工作流的成熟度。",
+    "business_model": "已知收费方式未披露。官网强调所有模型、数据集和研究免费开放，这更像公共品或研究基础设施的供给模式，而非直接售卖。若存在收入，可能来自机构合作、项目资助或定制适配（推断，未验证）；单位经济、成本分摊与长期资金来源均无证据，不能把开源等同于免费服务或可持续商业模式。",
+    "traction": "官网自述有 20+ 行业用例、与丹麦企业和公共机构合作，并称模型与数据 100% 开放（公司披露，非审计结论）。但缺少具体客户名称、采用规模、下载量、活跃用户、留存或收入数据；融资记录中的投资方名单为空，轮次标为 Other，无法据此判断外部资本认可度。",
+    "moat": "与通用大模型相比，其差异化在于丹麦语数据、评测基准和本地机构网络，这些是通用模型难以低成本覆盖的小语种资产。但壁垒是否成立取决于数据质量与独占性、评测是否被广泛采用、以及机构合作能否转化为持续资金；开源本身降低了复制门槛，通用模型若补齐丹麦语能力也会削弱其优势。",
+    "funding_read": "融资记录显示一笔以丹麦克朗计价的资金，轮次为 Other、置信度低、投资方名单为空，只能说明存在资金支持，不能推断阶段、领投方或资金用途。下一里程碑应是公开可核验的模型与数据集发布、评测结果和机构采用案例；资金用途未知，需关注是否用于训练算力、数据治理或团队扩张。",
+    "risks": "第一，若丹麦语能力被通用模型快速补齐，开源基础设施的边际价值下降，机构合作可能停留在研究层面。第二，若缺乏明确的付费者与持续资助机制，数据维护、模型更新和评测运营难以长期维持。第三，数据许可、隐私与公共机构合规要求可能限制语料规模与交付方式。",
+    "takeaway": "小语种 AI 基础设施适合以高校与公共机构联合体方式起步，把数据、模型、评测和适配打包为开放公共品，降低单个机构的重复投入。可借鉴之处是先建立评测基准与机构网络，再谈商业化；但需尽早明确资金来源与采用指标，避免开源供给与可持续运营脱节。",
+    "watch_next": "可验证的下一指标包括：公开模型与数据集的下载或采用数据、评测基准是否被第三方引用、合作机构是否从研究转向生产部署，以及是否出现明确的资助或收费安排。还需确认融资资金的实际用途与后续轮次信息。",
+    "citations": [
+      {
+        "label": "Danish Foundation Models 官网 About 页",
+        "url": "https://foundationmodels.dk/"
+      },
+      {
+        "label": "tech.eu 融资记录",
+        "url": "https://funding.tech.eu/deals/49FA4BDA-68E1-4BC9-9510-199A7CDC802D"
+      }
+    ]
+  },
+  "en": {
+    "summary": "Danish Foundation Models is a collaborative research initiative across Danish universities and research institutions building open-source language models, datasets and tools tailored to Danish society, businesses and public institutions.",
+    "judgment": "Its core value is filling the open language-infrastructure gap for a smaller language like Danish, but the evidence supports only a research-collaboration and open-supply story, not yet a sustainable paid-demand or commercial loop.",
+    "replaces": "It substitutes for or complements English-dominated general-purpose models and fragmented, institution-by-institution Danish data collection and annotation, centralizing training data, models, evaluation and adaptation in one collaborative platform.",
+    "segment": "Small-language open foundation models and language-data infrastructure (Danish)",
+    "product": "The website describes a full AI stack: training data, model development, evaluation and real-world adaptation, with models, datasets and research made public. The product object is Danish-language AI infrastructure rather than a single application; the site claims 20+ industry use cases and 100% open models and data (company-reported). However, the retrieved text does not detail model lists, parameter sizes, license terms, documentation or tooling, so product boundaries remain unclear.",
+    "customer": "The site describes users as researchers, industry and the public sector, and says it develops in close partnership with Danish companies and public institutions. Who pays is undisclosed: open models and data are freely available, but who funds ongoing training, evaluation and adaptation is unclear. The pain point is under-resourced Danish in general models, with public institutions and businesses needing local-language capability, but demand frequency and budget scale lack evidence.",
+    "workflow": "The workflow recoverable from the site is: aggregate Danish training data, develop and train language models, build evaluation benchmarks, adapt to real-world scenarios, and deliver open models, datasets and tools to research, industry and public-sector users. Inputs are Danish corpora and institutional needs; outputs are models, benchmarks and adaptation tools. Data sources, annotation processes, delivery interfaces and deployment methods are not disclosed, so end-to-end workflow maturity cannot be judged.",
+    "business_model": "The charging model is undisclosed. The site emphasizes that all models, datasets and research are freely available, which resembles a public-good or research-infrastructure supply model rather than direct sales. Any revenue would likely come from institutional partnerships, project grants or custom adaptation (inference, unverified); unit economics, cost sharing and long-term funding sources have no evidence, and open source should not be equated with free service or a sustainable business model.",
+    "traction": "The site claims 20+ industry use cases, partnerships with Danish companies and public institutions, and 100% open models and data (company-reported, not audited). But specific customer names, adoption scale, download counts, active users, retention or revenue are missing; the funding record lists no investors and labels the round Other, so external capital validation cannot be inferred.",
+    "moat": "Compared with general-purpose models, differentiation lies in Danish data, evaluation benchmarks and a local institutional network—small-language assets general models cannot cover cheaply. Whether this is a moat depends on data quality and exclusivity, whether benchmarks are widely adopted, and whether institutional partnerships convert into sustained funding; open sourcing lowers replication barriers, and general models closing the Danish gap would erode the advantage.",
+    "funding_read": "The funding record shows a Danish-krone-denominated amount, with round type Other, low confidence and an empty investor list; it indicates funding support only and cannot establish stage, lead investor or use of funds. The next milestone should be publicly verifiable model and dataset releases, evaluation results and institutional adoption cases; use of funds is unknown, so watch whether it goes to training compute, data governance or team expansion.",
+    "risks": "First, if general models quickly close the Danish-language gap, the marginal value of open infrastructure declines and institutional partnerships may stay at the research level. Second, without a clear payer and sustained funding mechanism, data maintenance, model updates and evaluation operations are hard to sustain. Third, data licensing, privacy and public-sector compliance requirements may constrain corpus scale and delivery methods.",
+    "takeaway": "Small-language AI infrastructure suits a university-and-public-institution consortium model that packages data, models, evaluation and adaptation as an open public good, reducing duplicated investment by individual institutions. A transferable lesson is to establish benchmarks and an institutional network before discussing commercialization, but funding sources and adoption metrics should be clarified early so open supply does not drift from sustainable operations.",
+    "watch_next": "Verifiable next indicators include download or adoption data for public models and datasets, third-party citation of evaluation benchmarks, whether partner institutions move from research to production deployment, and whether explicit funding or charging arrangements emerge. The actual use of the funding and subsequent round information also need confirmation.",
+    "citations": [
+      {
+        "label": "Danish Foundation Models About page",
+        "url": "https://foundationmodels.dk/"
+      },
+      {
+        "label": "tech.eu funding record",
+        "url": "https://funding.tech.eu/deals/49FA4BDA-68E1-4BC9-9510-199A7CDC802D"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "url": "https://funding.tech.eu/deals/49FA4BDA-68E1-4BC9-9510-199A7CDC802D",
+      "kind": "funding",
+      "role": "funding",
+      "status": "retrieved",
+      "text": "Danish Foundation Models is a collaborative research initiative developing open-source AI language models, datasets and tools tailored to the needs of Danish society, businesses and public institutions.",
+      "checked_on": "2026-12-23"
+    },
+    {
+      "url": "https://foundationmodels.dk/",
+      "kind": "company_claim",
+      "role": "overview",
+      "checked_on": "2026-12-23",
+      "status": "retrieved",
+      "text": "About - Danish Foundation Models Skip to content Danish Foundation Models About English Dansk Search About News People Publications Models Datasets Danish Foundation Models About About On this page What we do Our Network News People Publications Models Datasets Building the foundation of Danish AI Language models have become critical infrastructure — but smaller languages like Danish risk being left behind. Danish Foundation Models is a collaborative effort across Danish universities and research institutions to develop, evaluate, and adapt open language AI that serves Danish society. Explore models → Browse datasets 20+ industry use cases 100% open models and data Latest News from DFM All news → Follow on LinkedIn All news → What we do ¶ National initiative, international reach Our models, benchmarks and tools contribute to the Danish, European and global open-source AI community. The full AI stack From training data and model development to evaluation and real-world adaptation, we are there in every step of the process. Built with industry Developed in close partnership with Danish companies and public institutions, so the infrastructure is relevant where it matters. Open by design All models, datasets and research are freely available to be used by researchers, industry and the public sector. Our Network ¶ DFM is a consortium of four Danish institutions working with partners across Denmark, the Nordics and Europe — from public institutions and industry to research projects building open language models for their own languages. Their involvement shapes what we build and ensures it is relevant where it counts. Back to top This site made available under a Creative Commons Attribution 4.0 license"
+    }
+  ],
+  "round_id": "49FA4BDA-68E1-4BC9-9510-199A7CDC802D",
+  "fingerprint": "c52ffbf25d0aef017518f6dd11bb5e8c110d2dcd12021daaedbf4054e6bf7917",
+  "analyzed_at": "2026-12-23T03:04:39Z",
+  "research_version": 2,
+  "research_fingerprint": "378cd0dba1e96ee082fc2e989dc99b3adaefe3486e0e576bbaf443b062153974",
+  "checked_on": "2026-12-23"
+}

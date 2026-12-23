@@ -42,3 +42,49 @@
     preparation and parsing steps per operation through warm sessions, structured UI trees and direct
     UTF-8 input, so test teams or agent developers needing high-frequency device control would choose
     it in automation scenarios.'
+- id: req-full-box-adb-2026-12-23
+  project_slug: box-adb
+  level: full
+  reviewed_at: '2026-12-23T02:52:51Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决安卓设备自动化中 ADB 调用慢、界面树非结构化、AI 代理难以稳定操作设备的痛点；旧替代是原生 ADB、Appium 或自写脚本，不解决则测试与代理流程卡在设备控制环节。这是基于项目说明的工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-2588b301b775de0e
+  - gate: consensus
+    status: insufficient
+    reason: 仓库有 101 个星标，说明开发者注意到该项目，但星标属于关注度，缺少 issue、讨论或客户案例，尚不能证明目标用户持续采用或形成共识。
+    evidence_ids:
+    - ev-2588b301b775de0e
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价、付费路径或商业交付方式；买方可能是测试团队或代理开发者，属推断而非已验证事实。
+    evidence_ids:
+    - ev-2588b301b775de0e
+  - gate: truth
+    status: insufficient
+    reason: 823 倍加速与 30 个 MCP 工具为项目自述，缺少可复现实测、真实设备兼容性与稳定性验证，交付确定性待核验。
+    evidence_ids:
+    - ev-2588b301b775de0e
+  next_validation: 收集 box-adb 仓库 issue 与讨论中关于真实设备兼容性、稳定性及加速实测的公开反馈。
+  market: ''
+  job: 移动应用测试工程师或运行安卓自动化代理的开发者，在自动化测试或 AI 代理操作安卓设备时，需要读取界面树、截图、输入文本并传输文件，以完成设备控制任务。
+  job_en: Mobile app test engineers or developers running Android automation agents need to read UI trees,
+    take screenshots, enter text and transfer files during automated testing or AI-agent device operation,
+    to complete device-control tasks.
+  pain: 公开材料自述现有 ADB 调用慢、会话冷启动、界面树非结构化，AI 代理难以稳定读取和操作设备；这些是项目方陈述，尚无用户反馈佐证，但设备控制环节卡顿会直接阻塞测试与代理流程。
+  pain_en: The project states that existing ADB calls are slow, sessions cold-start and UI trees are unstructured,
+    making it hard for AI agents to reliably read and operate devices; this is vendor-stated without user
+    feedback, but stalls at device control directly block testing and agent workflows.
+  current_alternative: 直接使用原生 ADB 命令行、Appium 或自写脚本封装设备操作。
+  current_alternative_en: Using native ADB command line, Appium, or custom scripts wrapping device operations.
+  usage_reason: 推断：相较原生 ADB 的冷启动与文本解析，box-adb 通过热会话、结构化界面树和直接 UTF-8 输入减少每次操作前的准备与解析步骤，并兼容现有 ADB server，因此需要高频设备控制的测试团队或代理开发者会在自动化场景选择它；823
+    倍加速为项目自述，尚无实测佐证。
+  usage_reason_en: 'Inference: compared with native ADB cold starts and text parsing, box-adb reduces
+    preparation and parsing steps per operation through warm sessions, structured UI trees and direct
+    UTF-8 input while working with the existing ADB server, so test teams or agent developers needing
+    high-frequency device control would choose it in automation scenarios; the 823× speedup is vendor-stated
+    and unverified.'

@@ -41,3 +41,48 @@
     on T3 Code tasks, developers can keep coding while local machines are off, so they would choose it
     for long tasks or shared team scenarios; runtime environment and quotas are undisclosed, so this causal
     link cannot be confirmed.'
+- id: req-full-t3-air-2026-12-23
+  project_slug: t3-air
+  level: full
+  reviewed_at: '2026-12-23T02:58:37Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决本地编码代理受机器在线与算力限制、长任务中断的需求；公开事实只有“Free cloud agents for T3 Code”一句定位，痛点强度与不采用后果属工作流结构推理，尚无用户抱怨或采用证据。
+    evidence_ids:
+    - ev-cee34e590a3071fb
+  - gate: consensus
+    status: insufficient
+    reason: 仅有一条产品定位，无用户反馈、讨论或采用信号；无法判断开发者是否已把云端代理视为必要环节，共识卡在场景认知与信任环节。
+    evidence_ids:
+    - ev-cee34e590a3071fb
+  - gate: model
+    status: insufficient
+    reason: 定位写明免费，但未披露配额、超额收费或企业版路径；钱可能来自 to C 开发者订阅或 to B 团队席位，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-cee34e590a3071fb
+  - gate: truth
+    status: insufficient
+    reason: 未披露运行环境、仓库接入方式与交付形式，无法核对云端代理能否确定性地产出代码改动或运行结果，也无法确认安全与人工边界。
+    evidence_ids:
+    - ev-cee34e590a3071fb
+  next_validation: 收集 T3 Air 官方产品页或文档，确认运行环境、免费配额、代码交付形式与收费方式。
+  market: ''
+  job: 使用 T3 Code 的开发者在本机不便长时间在线（关机、休眠、算力不足）时，把编码任务交给 T3 Air 的云端代理执行，并取回代码改动或运行结果。
+  job_en: Developers using T3 Code, when their local machine cannot stay online (shutdown, sleep, insufficient
+    compute), hand coding tasks to T3 Air's cloud agents and retrieve code changes or run results.
+  pain: 公开材料仅有一句定位，未直接陈述用户抱怨；结构推理：本地编码代理依赖本机持续在线与算力，长任务在机器休眠或关机时中断，开发者需守着机器或自行搭建云端环境。
+  pain_en: 'Public material is a single positioning line with no stated user complaints; structural inference:
+    local coding agents depend on the machine staying online with sufficient compute, so long tasks break
+    when it sleeps or shuts down, forcing developers to babysit the machine or build a cloud environment
+    themselves.'
+  current_alternative: 在本机运行 T3 Code 编码代理并保持机器在线，或自行租用云服务器/容器部署代理环境。
+  current_alternative_en: Running T3 Code agents locally while keeping the machine online, or renting
+    a cloud server/container and deploying the agent environment themselves.
+  usage_reason: 推断：相较自建云环境，T3 Air 若直接承接 T3 Code 任务并在云端执行，可省去配置服务器、同步仓库与维持本机在线这几步，因此会在长任务或本机不可用时被选择；运行环境与配额未披露，因果链尚未被公开事实确认。
+  usage_reason_en: 'Inference: versus self-hosting a cloud environment, if T3 Air directly takes on T3
+    Code tasks and runs them in the cloud, it removes server setup, repo syncing and keeping the local
+    machine online, so it would be chosen for long tasks or when the local machine is unavailable; runtime
+    and quotas are undisclosed, so the causal chain is not yet confirmed by public facts.'

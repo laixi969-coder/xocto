@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-22</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-23</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未记录用户当前做法；结构上可推断的替代是零散技术博客、会议演讲、厂商文档与团队内部经验，需要逐篇检索并自行整合。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未记录用户现有做法；结构上可推断的替代是分散的技术博客、会议演讲、厂商文档与团队内部经验，以及直接照搬开源示例代码。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势：LLM 应用工程正从个人博客拼凑走向团队统一 playbook。切入：做面向特定行业（医疗、法务、财税）的 LLM 落地模板，按项目交付收费而非卖手册。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较逐篇翻博客与会议资料，该手册把推理、检索、工具、agent、评估与运维放在同一套工程框架下，用户可在项目启动时一次对齐术语与设计取舍，减少跨来源比对和遗漏环节的负担；仓库星标从 83 增至 89 只说明关注度，不构成选择理由。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪该 公开代码仓库 仓库的 issue、discussion 与 README 更新，确认是否有团队报告在真实项目中按手册完成设计、替代了哪些旧做法，以及是否出现赞助或付费版本。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较逐篇翻博客与会议材料，该指南把推理、检索、工具、agent、评估与运维组织成一份统一参考，减少团队在启动阶段自行搜集与对齐口径的步骤，因此处于架构选型期的 LLM 应用工程师与技术负责人会在项目启动时选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪该 公开代码仓库 仓库的 README 目录、issue 与 discussion，确认是否有团队引用它做架构决策、报告内容错误或提出章节需求，以核对交付确定性与持续使用。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>LLM 应用工程师或技术负责人在新项目启动、需要把推理、上下文、检索、工具调用、工作流、agent、评估与运维串成一套可落地架构时，用这本工程手册作为统一参考，完成技术选型与系统设计。</p>
-      <p>公开材料只说明该手册覆盖上述主题，未给出用户抱怨；从工作流结构推断，痛点在于这些知识散落在技术博客与会议中，团队需要自行拼接、版本不一，设计决策缺少统一依据，返工与踩坑成本高。</p>
+      <p>LLM 应用工程师或技术负责人在项目启动与架构评审阶段，面对推理、上下文、检索、工具调用、agent、评估与运维等分散材料，需要形成一套可落地的系统设计参考，以确定技术选型与可靠性方案。</p>
+      <p>公开材料只给出该指南覆盖的主题范围，未提供用户抱怨或案例；从工作流结构推断，痛点是相关知识散落在技术博客与会议中，团队需自行拼凑并反复试错，缺少统一口径会拖慢设计决策并放大可靠性风险。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决的是 LLM 应用团队在项目启动时缺少统一工程参考的需求，痛点是把推理、检索、工具、agent、评估与运维知识从零散博客与会议中拼凑的负担；仓库说明覆盖这些环节，属工作流结构推理，尚无用户抱怨或采用证据。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较逐篇翻博客与会议资料，该手册把推理、检索、工具、agent、评估与运维放在同一套工程框架下，用户可在项目启动时一次对齐术语与设计取舍，减少跨来源比对和遗漏环节的负担；仓库星标从 83 增至 89 只说明关注度，不构成选择理由。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪该 公开代码仓库 仓库的 issue、discussion 与 README 更新，确认是否有团队报告在真实项目中按手册完成设计、替代了哪些旧做法，以及是否出现赞助或付费版本。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决的是 LLM 应用团队在启动与架构评审时缺少统一系统设计参考的需求，痛点是知识散落在博客与会议、需自行拼凑并反复试错。公开事实仅给出指南覆盖的主题范围，痛点强度与不采用代价属工作流结构推理，尚无用户抱怨或案例佐证。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较逐篇翻博客与会议材料，该指南把推理、检索、工具、agent、评估与运维组织成一份统一参考，减少团队在启动阶段自行搜集与对齐口径的步骤，因此处于架构选型期的 LLM 应用工程师与技术负责人会在项目启动时选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪该 公开代码仓库 仓库的 README 目录、issue 与 discussion，确认是否有团队引用它做架构决策、报告内容错误或提出章节需求，以核对交付确定性与持续使用。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,37 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决的是 LLM 应用团队在项目启动时缺少统一工程参考的需求，痛点是把推理、检索、工具、agent、评估与运维知识从零散博客与会议中拼凑的负担；仓库说明覆盖这些环节，属工作流结构推理，尚无用户抱怨或采用证据。</p>
+          <p>它解决的是 LLM 应用团队在启动与架构评审时缺少统一系统设计参考的需求，痛点是知识散落在博客与会议、需自行拼凑并反复试错。公开事实仅给出指南覆盖的主题范围，痛点强度与不采用代价属工作流结构推理，尚无用户抱怨或案例佐证。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/h9-tec/llm-application-system-design" target="_blank" rel="noopener">llm-application-system-design · 2026-12-13 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库星标从 83 缓慢增至 89，说明有开发者关注，但星标只反映关注度，不能证明目标团队持续使用或把它留在工作流中；缺少 issue、discussion 或使用反馈。</p>
+          <p>仓库收藏数从 84 缓慢升至 90，说明有开发者关注该指南，但收藏属关注度而非持续采用；公开材料没有 issue、讨论或使用反馈，无法判断目标用户是否把它留在工作流中。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/h9-tec/llm-application-system-design" target="_blank" rel="noopener">llm-application-system-design · 2026-12-13 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料未显示定价、赞助、付费课程或企业授权等任何变现路径，钱可能来自 to C 读者或 to B 团队培训，这是判断而非已验证事实；免费开源手册的付费方尚不清晰。</p>
+          <p>公开材料未披露定价、赞助、付费课程或企业授权等任何变现路径，买方可能是个人开发者、团队或赞助方，均属推断而非已验证事实；这是商业证据缺口，不反推需求不存在。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库说明列出覆盖主题，但未公开目录深度、示例代码可复现性或维护节奏，无法核对承诺的工程指导能否确定性交付，也未说明安全与人工边界。</p>
+          <p>公开材料只有仓库简介与收藏数，没有目录结构、章节内容或可复现实测，无法核对指南是否真正覆盖其宣称的推理到运维全链路，也无法判断其内容是否随模型与工具演进保持准确。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/h9-tec/llm-application-system-design" target="_blank" rel="noopener">llm-application-system-design · 2026-12-13 ↗</a>
+          </div>
         </article>
       </div>
     </details>
@@ -157,7 +166,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-22。未发现仅限该覆盖范围。 · 2026-12-22</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-23。未发现仅限该覆盖范围。 · 2026-12-23</p>
       </div>
     </div>
   </section>
@@ -226,7 +235,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1262 个 →
+        AI + 开发 共 1298 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +327,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4297 个案例 · 178 份生意判断</span>
+    <span>4399 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-23</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

@@ -40,3 +40,46 @@
   usage_reason_en: 'Inference: compared with closed commercial sniffers, an open and extensible tool lets
     engineers customize capture and analysis per device, reducing reliance on dedicated hardware; hardware
     teams debugging Bluetooth peripherals would choose it for communication faults.'
+- id: req-full-opensnout-2026-12-23
+  project_slug: opensnout
+  level: full
+  reviewed_at: '2026-12-23T02:56:51Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决蓝牙设备通信故障的抓包分析需求，痛点是故障难复现、专用嗅探硬件昂贵封闭；这是基于任务与替代方式的结构推理，AI 具体作用尚未核验。
+    evidence_ids:
+    - ev-6726685261e706d4
+  - gate: consensus
+    status: insufficient
+    reason: 仓库仅有 46 个星标，属于关注度信号；缺少工程师使用反馈、issue 讨论或客户案例，无法判断是否形成持续采用。
+    evidence_ids:
+    - ev-6726685261e706d4
+  - gate: model
+    status: insufficient
+    reason: 开源工具本身不收费，买方可能是硬件厂商或安全团队，但公开材料未披露任何付费路径或商业支持模式，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-6726685261e706d4
+  - gate: truth
+    status: insufficient
+    reason: 嗅探涉及无线通信合规与硬件兼容性，AI 分析能力、抓包覆盖范围和交付确定性均缺少公开文档或实测材料。
+    evidence_ids:
+    - ev-6726685261e706d4
+  next_validation: 收集 OpenSnout 仓库 issue 与讨论中关于抓包兼容性、AI 分析效果和实际部署场景的公开反馈。
+  market: ''
+  job: 物联网或安全工程师在排查蓝牙设备通信异常时，用嗅探工具抓取低功耗蓝牙数据包并分析，定位问题设备。
+  job_en: IoT or security engineers troubleshooting Bluetooth device communication capture BLE packets
+    with a sniffer and analyze them to locate the faulty device.
+  pain: 公开材料只给出产品定位，未提供用户抱怨或案例；从任务结构推断，蓝牙通信故障难以复现，抓包需要专用硬件与协议解析，工程师常靠日志和经验猜测。
+  pain_en: Public material gives only the product positioning, with no user complaints or cases; inferred
+    from the task structure, Bluetooth faults are hard to reproduce and packet capture needs dedicated
+    hardware and protocol parsing, so engineers often guess from logs and experience.
+  current_alternative: 商用硬件嗅探器（如 Ellisys、Nordic 抓包器）、手机抓包应用，或仅靠设备日志与经验排查。
+  current_alternative_en: Commercial hardware sniffers (e.g. Ellisys, Nordic capture dongles), phone packet-capture
+    apps, or relying on device logs and experience.
+  usage_reason: 推断：相较封闭的商用嗅探器，开源且可扩展的工具让工程师按具体设备定制抓包与解析流程，减少对专用硬件的依赖；硬件团队在排查蓝牙外设通信故障时会选择它。
+  usage_reason_en: 'Inference: compared with closed commercial sniffers, an open and extensible tool lets
+    engineers customize capture and parsing per device, reducing reliance on dedicated hardware; hardware
+    teams debugging Bluetooth peripheral faults would choose it.'

@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#f3f4f7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0f1520" media="(prefers-color-scheme: dark)">
 <title>commontraces · x-octo</title>
-<meta name="description" content="开源模型研究者或 agent 开发者打开 commontraces，上传自己 agent 的运行日志，用于加速开源大模型研究。用户最终贡献的是可被研究使用的日志数据；日志如何脱敏、如何被使用以及贡献者获得什么回报，公开材料尚未说明。">
+<meta name="description" content="agent 开发者把真实运行日志上传到 commontraces，供开源大模型研究者用于训练和评测；具体日志格式、脱敏流程和交付结果仍待核验。">
 <link rel="canonical" href="https://xocto.vercel.app/p/commontraces.html"><link rel="alternate" hreflang="zh-Hans" href="https://xocto.vercel.app/p/commontraces.html">
 <link rel="alternate" hreflang="en" href="https://xocto.vercel.app/en/p/commontraces.html">
 <link rel="alternate" hreflang="x-default" href="https://xocto.vercel.app/p/commontraces.html">
@@ -14,13 +14,13 @@
 <meta property="og:site_name" content="x-octo">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:title" content="commontraces · x-octo">
-<meta property="og:description" content="开源模型研究者或 agent 开发者打开 commontraces，上传自己 agent 的运行日志，用于加速开源大模型研究。用户最终贡献的是可被研究使用的日志数据；日志如何脱敏、如何被使用以及贡献者获得什么回报，公开材料尚未说明。">
+<meta property="og:description" content="agent 开发者把真实运行日志上传到 commontraces，供开源大模型研究者用于训练和评测；具体日志格式、脱敏流程和交付结果仍待核验。">
 <meta property="og:url" content="https://xocto.vercel.app/p/commontraces.html"><meta property="og:image" content="https://xocto.vercel.app/logo/logo-on-light.png">
 <meta property="og:image:alt" content="x-octo · AI 应用的生意判断">
 <meta name="twitter:card" content="summary">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="icon" type="image/png" href="../logo/mark-on-light.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@id": "https://xocto.vercel.app/p/commontraces.html#webpage", "@type": "WebPage", "description": "\u5f00\u6e90\u6a21\u578b\u7814\u7a76\u8005\u6216 agent \u5f00\u53d1\u8005\u6253\u5f00 commontraces\uff0c\u4e0a\u4f20\u81ea\u5df1 agent \u7684\u8fd0\u884c\u65e5\u5fd7\uff0c\u7528\u4e8e\u52a0\u901f\u5f00\u6e90\u5927\u6a21\u578b\u7814\u7a76\u3002\u7528\u6237\u6700\u7ec8\u8d21\u732e\u7684\u662f\u53ef\u88ab\u7814\u7a76\u4f7f\u7528\u7684\u65e5\u5fd7\u6570\u636e\uff1b\u65e5\u5fd7\u5982\u4f55\u8131\u654f\u3001\u5982\u4f55\u88ab\u4f7f\u7528\u4ee5\u53ca\u8d21\u732e\u8005\u83b7\u5f97\u4ec0\u4e48\u56de\u62a5\uff0c\u516c\u5f00\u6750\u6599\u5c1a\u672a\u8bf4\u660e\u3002", "inLanguage": "zh-CN", "isPartOf": {"@id": "https://xocto.vercel.app/#website"}, "name": "commontraces", "url": "https://xocto.vercel.app/p/commontraces.html"}, {"@id": "https://xocto.vercel.app/p/commontraces.html#software", "@type": "SoftwareApplication", "applicationCategory": "\u57fa\u7840\u5c42", "dateModified": "2026-12-23", "datePublished": "2026-12-22", "description": "\u5f00\u6e90\u6a21\u578b\u7814\u7a76\u8005\u6216 agent \u5f00\u53d1\u8005\u6253\u5f00 commontraces\uff0c\u4e0a\u4f20\u81ea\u5df1 agent \u7684\u8fd0\u884c\u65e5\u5fd7\uff0c\u7528\u4e8e\u52a0\u901f\u5f00\u6e90\u5927\u6a21\u578b\u7814\u7a76\u3002\u7528\u6237\u6700\u7ec8\u8d21\u732e\u7684\u662f\u53ef\u88ab\u7814\u7a76\u4f7f\u7528\u7684\u65e5\u5fd7\u6570\u636e\uff1b\u65e5\u5fd7\u5982\u4f55\u8131\u654f\u3001\u5982\u4f55\u88ab\u4f7f\u7528\u4ee5\u53ca\u8d21\u732e\u8005\u83b7\u5f97\u4ec0\u4e48\u56de\u62a5\uff0c\u516c\u5f00\u6750\u6599\u5c1a\u672a\u8bf4\u660e\u3002", "inLanguage": "zh-CN", "mainEntityOfPage": {"@id": "https://xocto.vercel.app/p/commontraces.html#webpage"}, "name": "commontraces", "url": "https://xocto.vercel.app/p/commontraces.html"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://xocto.vercel.app/", "name": "\u4eca\u65e5\u673a\u4f1a", "position": 1}, {"@type": "ListItem", "item": "https://xocto.vercel.app/products.html", "name": "\u673a\u4f1a\u5e93", "position": 2}, {"@type": "ListItem", "item": "https://xocto.vercel.app/p/commontraces.html", "name": "commontraces", "position": 3}]}]}</script><link rel="stylesheet" href="../style.css?v=5474137fbb55">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@id": "https://xocto.vercel.app/p/commontraces.html#webpage", "@type": "WebPage", "description": "agent \u5f00\u53d1\u8005\u628a\u771f\u5b9e\u8fd0\u884c\u65e5\u5fd7\u4e0a\u4f20\u5230 commontraces\uff0c\u4f9b\u5f00\u6e90\u5927\u6a21\u578b\u7814\u7a76\u8005\u7528\u4e8e\u8bad\u7ec3\u548c\u8bc4\u6d4b\uff1b\u5177\u4f53\u65e5\u5fd7\u683c\u5f0f\u3001\u8131\u654f\u6d41\u7a0b\u548c\u4ea4\u4ed8\u7ed3\u679c\u4ecd\u5f85\u6838\u9a8c\u3002", "inLanguage": "zh-CN", "isPartOf": {"@id": "https://xocto.vercel.app/#website"}, "name": "commontraces", "url": "https://xocto.vercel.app/p/commontraces.html"}, {"@id": "https://xocto.vercel.app/p/commontraces.html#software", "@type": "SoftwareApplication", "applicationCategory": "\u57fa\u7840\u5c42", "dateModified": "2026-12-23", "datePublished": "2026-12-22", "description": "agent \u5f00\u53d1\u8005\u628a\u771f\u5b9e\u8fd0\u884c\u65e5\u5fd7\u4e0a\u4f20\u5230 commontraces\uff0c\u4f9b\u5f00\u6e90\u5927\u6a21\u578b\u7814\u7a76\u8005\u7528\u4e8e\u8bad\u7ec3\u548c\u8bc4\u6d4b\uff1b\u5177\u4f53\u65e5\u5fd7\u683c\u5f0f\u3001\u8131\u654f\u6d41\u7a0b\u548c\u4ea4\u4ed8\u7ed3\u679c\u4ecd\u5f85\u6838\u9a8c\u3002", "inLanguage": "zh-CN", "mainEntityOfPage": {"@id": "https://xocto.vercel.app/p/commontraces.html#webpage"}, "name": "commontraces", "url": "https://xocto.vercel.app/p/commontraces.html"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "item": "https://xocto.vercel.app/", "name": "\u4eca\u65e5\u673a\u4f1a", "position": 1}, {"@type": "ListItem", "item": "https://xocto.vercel.app/products.html", "name": "\u673a\u4f1a\u5e93", "position": 2}, {"@type": "ListItem", "item": "https://xocto.vercel.app/p/commontraces.html", "name": "commontraces", "position": 3}]}]}</script><link rel="stylesheet" href="../style.css?v=5474137fbb55">
 <link rel="stylesheet" href="../funding.css?v=5474137fbb55">
 <script>
   (function () {
@@ -66,7 +66,7 @@
       <div class="product-title-row">
         <h1>commontraces</h1>
       </div>
-      <p class="product-lede">开源模型研究者或 agent 开发者打开 commontraces，上传自己 agent 的运行日志，用于加速开源大模型研究。用户最终贡献的是可被研究使用的日志数据；日志如何脱敏、如何被使用以及贡献者获得什么回报，公开材料尚未说明。</p>
+      <p class="product-lede">agent 开发者把真实运行日志上传到 commontraces，供开源大模型研究者用于训练和评测；具体日志格式、脱敏流程和交付结果仍待核验。</p>
       <div class="meta product-meta">
 <span class="tag sig">收费待核实</span>        <span class="tag">早期</span>
 <span class="tag">开源项目</span><span class="tag">基础层</span>      </div>
@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 工作流推理 · 2026-12-22</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 工作流推理 · 2026-12-23</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>研究者依赖公开基准、合成数据或零散开源仓库中的少量轨迹；开发者通常不公开日志，或只在个人仓库中零星发布。</dd></div>
+      <div><dt>替代了什么</dt><dd>开发者自行保存日志、在代码仓库或社区帖子中零散分享，研究者再手工收集和清洗。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
-        <p>趋势：真实 agent 运行日志正成为开源模型训练与评测的稀缺数据。切入：可从企业 agent 部署方切入，提供日志脱敏与合规上传，再以数据授权或评测服务收费；但需先确认日志质量与隐私边界。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：commontraces 把上传收敛为单一入口，开发者不必自建脱敏与发布流程即可贡献日志，研究者则获得比合成数据更贴近真实使用的轨迹，因此需要真实 agent 数据的研究者与愿意贡献的开发者会在该场景下选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 commontraces 官网或公开仓库中关于日志脱敏、数据授权与贡献者回报的说明文档。</dd></div>
+        <p>趋势是 agent 评测开始依赖真实运行轨迹，而不是只靠合成任务。切入可面向需要合规采集日志的企业 agent 团队，提供脱敏、授权和贡献计量，而不是只做公开上传入口。</p></dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较零散分享和手工清洗，commontraces 提供统一上传入口，减少研究者寻找和整理日志的步骤；愿意贡献数据的 agent 开发者会在希望支持开源研究时使用它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 commontraces 的官网定价、客户案例、公开部署文档及 issue/discussion。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>开源模型研究者需要大量真实 agent 运行轨迹来训练与评测模型，而 agent 开发者手里有这些日志，需要一个低成本的集中上传入口把日志贡献出去。</p>
-      <p>真实 agent 轨迹分散在各开发者本地，研究者难以获取；开发者若要自行整理、脱敏并公开发布日志，需自建发布流程，成本高，因此多数日志从未流出。</p>
+      <p>agent 开发者在完成真实任务后整理运行日志，上传给开源模型研究者，用于训练和评测 agent。</p>
+      <p>真实 agent 运行日志分散在各自环境，研究者难以获得多样轨迹，开发者整理和共享日志也有成本。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决真实 agent 运行日志分散、研究者难以获取的需求，痛点是开发者自建脱敏与发布流程成本高；上传即贡献的交付路径清晰，属工作流结构推理，尚无用户采用证据。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：commontraces 把上传收敛为单一入口，开发者不必自建脱敏与发布流程即可贡献日志，研究者则获得比合成数据更贴近真实使用的轨迹，因此需要真实 agent 数据的研究者与愿意贡献的开发者会在该场景下选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 commontraces 官网或公开仓库中关于日志脱敏、数据授权与贡献者回报的说明文档。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决真实 agent 日志分散、研究者难以获取多样轨迹的问题，上传日志形成可用的研究材料；这是基于产品说明与工作流的结构推理，尚无采用数据。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较零散分享和手工清洗，commontraces 提供统一上传入口，减少研究者寻找和整理日志的步骤；愿意贡献数据的 agent 开发者会在希望支持开源研究时使用它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 commontraces 的官网定价、客户案例、公开部署文档及 issue/discussion。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,34 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决真实 agent 运行日志分散、研究者难以获取的需求，痛点是开发者自建脱敏与发布流程成本高；上传即贡献的交付路径清晰，属工作流结构推理，尚无用户采用证据。</p>
+          <p>它解决真实 agent 日志分散、研究者难以获取多样轨迹的问题，上传日志形成可用的研究材料；这是基于产品说明与工作流的结构推理，尚无采用数据。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://commontraces.org/" target="_blank" rel="noopener">commontraces · 2026-12-22 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仅有官网一句上传号召，缺少持续上传量、日志被研究使用的公开记录或社区讨论，无法判断开发者是否形成贡献习惯。</p>
+          <p>社区讨论热度只能说明关注，材料没有上传量、日志质量或研究者持续使用的证据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料未说明谁付费、日志授权归属或贡献者回报；可能是研究者或机构付费、也可能是纯社区捐赠，这是判断而非已验证事实。</p>
+          <p>未披露谁为日志采集、存储或研究服务付费，开源项目的收入路径不明确。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>日志脱敏、隐私合规与数据质量筛选机制均未披露，无法确认上传后能否确定性交付可用且合规的研究数据。</p>
+          <p>日志可能包含敏感信息，材料未说明脱敏、授权、隐私边界和数据使用规则。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://commontraces.org/" target="_blank" rel="noopener">commontraces · 2026-12-22 ↗</a>
+          </div>
         </article>
       </div>
     </details>
@@ -147,7 +153,7 @@
         <p class="note">市场对照 · 跨国机会</p>
       </div>
     </div>
-    <div class="meta">        <span class="tag">开源模型研究者收集真实 agent 运行日志，用于训练与评测模型</span><span class="tag">agent 开发者整理并上传运行日志，换取对开源模型研究的贡献</span><span class="tag sig">跨国机会</span><span class="tag sig">社区热度 930</span>    </div>
+    <div class="meta">        <span class="tag">人工智能研究与开发</span><span class="tag">agent 开发者整理并上传真实运行日志，供开源模型研究者训练与评测</span><span class="tag sig">跨国机会</span><span class="tag sig">社区热度 930</span>    </div>
     <div class="product-markets">
       <div class="field">
         <span class="field-k">英文生态 · English-language market</span>
@@ -157,7 +163,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-22。未发现仅限该覆盖范围。 · 2026-12-22</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-23。未发现仅限该覆盖范围。 · 2026-12-23</p>
       </div>
     </div>
   </section>
@@ -226,7 +232,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=%E5%9F%BA%E7%A1%80%E5%B1%82">
-        基础层 共 488 个 →
+        基础层 共 498 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +324,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4297 个案例 · 178 份生意判断</span>
+    <span>4399 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-23</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

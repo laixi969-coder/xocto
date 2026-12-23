@@ -40,3 +40,53 @@
   usage_reason_en: 'Inference: if SoterAI can automatically detect and block secrets before AI tools read
     them, it removes file-by-file checking and post-incident key rotation, so security-sensitive teams
     would prefer it when adopting AI coding tools.'
+- id: req-full-soterai-2026-12-23
+  project_slug: soterai
+  level: full
+  reviewed_at: '2026-12-23T02:58:16Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 AI 工具读取代码库时 IDE 密钥外泄的需求，痛点具体、不处理的后果明确；但公开材料只有一句定位，拦截动作与交付方式未披露，价值判断属工作流结构推理。
+    evidence_ids:
+    - ev-b808628c1201568e
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 公开资料 产品定位描述，没有用户反馈、客户案例或采用数据，无法判断开发者是否已形成使用共识；中文生态检索也未发现相关讨论。
+    evidence_ids:
+    - ev-b808628c1201568e
+    - ev-cd4389ec30cf0121
+  - gate: model
+    status: insufficient
+    reason: 公开材料未说明定价、买方是个人开发者还是安全团队，也未说明按席位、按仓库还是按扫描量收费；这是判断缺口，不是已验证事实。
+    evidence_ids:
+    - ev-b808628c1201568e
+  - gate: truth
+    status: insufficient
+    reason: 未说明拦截的具体动作、接入方式、误报处理与人工确认边界，承诺能否确定性交付仍不清楚；现有证据只支持定位陈述。
+    evidence_ids:
+    - ev-b808628c1201568e
+  next_validation: 收集 SoterAI 官方文档或定价页，确认密钥拦截的具体动作、接入方式与收费对象。
+  market: ''
+  job: 开发者在把代码库接入 AI 编程助手、RAG 索引或自动化工作流之前，需要处理本地 IDE 中的密钥、令牌和敏感配置，确保这些内容不会被 AI 读取、进入提示上下文或外传。
+  job_en: Before connecting a codebase to AI coding assistants, RAG indexes, or automated workflows, developers
+    need to handle secrets, tokens, and sensitive configuration in the local IDE so they are not read
+    by AI, enter prompt context, or leak out.
+  pain: 公开定位明确指向“Keep IDE secrets from AI”，即 AI 工具读取本地文件和上下文时密钥可能进入提示或索引；一旦外泄，事后清理和轮换成本高且难以确认泄露范围。这是从产品定位与
+    AI 读取机制作出的结构推理，尚无用户抱怨或事故案例佐证。
+  pain_en: 'The public positioning explicitly targets keeping IDE secrets from AI: when AI tools read
+    local files and context, secrets can enter prompts or indexes, and after a leak the cleanup and rotation
+    cost is high while the leak scope is hard to confirm. This is structural inference from the positioning
+    and how AI reading works, not yet backed by user complaints or incident cases.'
+  current_alternative: 公开材料未描述现有替代方式；按常见开发实践推断，团队目前依赖 .gitignore、环境变量、人工检查或事后轮换密钥来规避，缺少在 AI 读取前统一拦截的一步。
+  current_alternative_en: Public materials do not describe existing alternatives; by common development
+    practice (inference), teams currently rely on .gitignore, environment variables, manual review, or
+    post-incident key rotation, with no unified interception step before AI reads the code.
+  usage_reason: 推断：相较逐文件人工排查和事后轮换密钥，若 SoterAI 能在 AI 工具读取前自动识别并拦截密钥，就省去开发者手动筛查这一步，并降低泄露后难以界定范围的风险；安全要求较高的团队在接入
+    AI 编程工具或 RAG 流程时会因此选择它。
+  usage_reason_en: 'Inference: compared with file-by-file manual checking and post-incident key rotation,
+    if SoterAI can automatically detect and block secrets before AI tools read them, it removes the manual
+    screening step and reduces the risk of an unscopeable leak; security-sensitive teams would therefore
+    choose it when adopting AI coding tools or RAG pipelines.'

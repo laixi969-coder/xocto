@@ -1227,3 +1227,46 @@
     assistants in one workspace and preserves memory and task state across model switches, removing the
     step of re-pasting context and restating the task; developers who compare outputs across models or
     switch models by task stage would choose it mid-task.'
+- id: req-full-cindy-2026-12-23
+  project_slug: cindy
+  level: full
+  reviewed_at: '2026-12-23T02:53:03Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“把不同家的写代码助手收进同一工作区，中途换模型，记忆和任务不丢”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 cindy 公开仓库的 issue/discussion 与 README 部署文档，查找跨模型切换后记忆保留的可复现实测记录或用户反馈，并留意是否出现官方定价或付费方案页。
+  market: ''
+  job: 开发者在同一任务里需要跨厂商切换写代码助手（如换模型或换工具）时，把不同家的助手收进同一工作区，处理代码与任务上下文，完成编码任务且不丢失已有记忆与进度。
+  job_en: When a developer switches coding assistants mid-task (different vendors or models), they consolidate
+    them into one workspace so code and task context carry over and the coding task finishes without losing
+    memory or progress.
+  pain: 公开材料只给出产品定位（开源、开箱即用的 AI Agent，可中途换模型且记忆与任务不丢），未提供用户抱怨或案例；从工作流结构推断，痛点是换助手时上下文、记忆与任务状态需要手工搬运或重述，导致重复劳动与中断。
+  pain_en: Public materials only state the positioning (open-source, out-of-the-box AI agent that lets
+    you switch models mid-task without losing memory or work); no user complaints or cases are given.
+    By workflow inference, the pain is that switching assistants forces manual re-transfer or restatement
+    of context, memory and task state, causing rework and interruption.
+  current_alternative: 公开材料未说明现有替代方式；结构上可推断用户目前是在各厂商助手之间手工复制粘贴上下文、重述任务，或干脆锁定单一助手不切换。
+  current_alternative_en: Public materials do not describe current alternatives; structurally one can
+    infer users manually copy-paste context and restate tasks between vendor assistants, or simply stay
+    locked to a single assistant.
+  usage_reason: 推断：相较手工搬运上下文，产品把多家助手放进同一工作区并保留记忆与任务状态，省去切换时重新粘贴与重述这一步，因此需要频繁换模型或换工具、又不想丢进度的开发者会在中途切换时选择它；此为结构推理，非用户反馈事实。
+  usage_reason_en: 'Inference: versus manually moving context, the product puts multiple assistants in
+    one workspace and preserves memory and task state, removing the re-paste and restatement step on switch;
+    developers who frequently change models or tools without wanting to lose progress would choose it
+    mid-task. This is structural reasoning, not user feedback.'

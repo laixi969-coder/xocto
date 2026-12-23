@@ -126,3 +126,45 @@
   usage_reason_en: 'Inference: if the fork truly runs models in-browser via WebGPU, it could skip upload
     and queue steps, appealing to creators or web developers needing on-device data; but with no public
     facts on model scope, output quality or licensing, this rationale cannot be confirmed.'
+- id: req-full-diffusersjs-2026-12-23
+  project_slug: diffusersjs
+  level: full
+  reviewed_at: '2026-12-23T02:53:56Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决浏览器内生成图像、视频与音乐素材的任务，但公开证据只指向上游 公开模型社区 Diffusers 库与无关的香薰扩香器页面，未提供该分支的用户痛点、旧替代行为或交付结果，价值结构无法成立。
+    evidence_ids:
+    - ev-e365300a081ce09f
+    - ev-7c83f66451c8a9c3
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 diffusers.js 分支仓库的 README、许可证文件与可运行示例，确认其支持的模型范围、WebGPU 兼容性与商用许可条款。
+  market: ''
+  job: 内容创作者或前端开发者在浏览器中生成图像、视频或音乐素材，或把生成能力嵌入网页应用时，通过 WebGPU 运行模型并取得可下载成品。
+  job_en: Content creators or front-end developers generating image, video or music assets in the browser,
+    or embedding generation into web apps, run models via WebGPU and obtain downloadable outputs.
+  pain: 公开材料未提供该分支的用户痛点证据；可引用的上游 Diffusers 说明只表明其是图像、音频与 3D 生成的模块化工具箱，不能证明浏览器内生成的具体痛点。
+  pain_en: No user-pain evidence for this fork is provided; the citable upstream Diffusers description
+    only shows a modular toolbox for image, audio and 3D generation, not a specific browser-generation
+    pain point.
+  current_alternative: 公开证据只显示上游 公开模型社区 Diffusers 库作为生成模型的通用替代；云端 API、桌面本地部署或在线生成网站均无本项目证据支持。
+  current_alternative_en: Public evidence only shows the upstream public model community Diffusers library
+    as a general alternative; cloud APIs, desktop local deployment or online generators are not supported
+    by project evidence.
+  usage_reason: 推断：若该分支确能在浏览器内通过 WebGPU 运行模型，用户可省去上传素材与等待云端排队，但现有证据未确认模型范围、输出质量或可运行示例，选择理由尚不能成立。
+  usage_reason_en: 'Inference: if the fork truly runs models in-browser via WebGPU, users could skip uploading
+    assets and cloud queues, but current evidence does not confirm model scope, output quality or runnable
+    examples, so the choice rationale is not yet established.'

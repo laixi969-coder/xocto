@@ -464,3 +464,52 @@
     by USDT, locks a limit per billing cycle and sets expiry reminders, moving the ''declined checkout''
     and ''forgotten cancellation'' burdens into card setup — so users blocked by declines or worried about
     renewals would pick it before subscribing.'
+- id: req-full-ai-video-studio-billing-guard-2026-12-23
+  project_slug: ai-video-studio-billing-guard
+  level: full
+  reviewed_at: '2026-12-23T02:52:09Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决非美区用户订阅 Sora、Runway、Midjourney 时被跨境风控拒付、多账号连坐与忘记取消续费的问题；公开页面确认 USDT 充值生成 Visa 虚拟卡可直接用于结账，属工作流结构推理，痛点刚性且交付路径可确定。
+    evidence_ids:
+    - ev-8f790e3c35d42d81
+    - ev-2c7a9d61838d6e60
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有官网自述与注册入口，未见用户评价、社区讨论或采用数据；多账号隔离与风控规避机制也未获独立来源证实，无法判断目标用户是否持续使用。
+    evidence_ids:
+    - ev-60956cae3c2b4e30
+    - ev-70c61827ac46a695
+  - gate: model
+    status: insufficient
+    reason: 官网未披露定价、开卡费或充值手续费，付费主体与单位经济均未核验；按订阅周期锁定额度与到期提醒是否收费也无公开说明，这是模式缺口而非需求不存在。
+    evidence_ids:
+    - ev-0eb869ee4eec9c1d
+  - gate: truth
+    status: insufficient
+    reason: 无需 KYC 开卡与跨境风控规避的合规边界、卡片实际可用性及额度锁定是否确定性执行，均缺可复现的公开证据；安全与人工边界尚不清晰。
+    evidence_ids:
+    - ev-8f790e3c35d42d81
+  next_validation: 追踪 CoreGold 官网定价页与帮助文档，确认开卡费、充值手续费、按订阅周期锁定额度及到期提醒的实际规则与收费方式。
+  market: ''
+  job: 非美区的内容创作者、研究者或独立开发者，在需要订阅 Sora、Runway Gen-3、Midjourney 等仅接受境外卡结算的 AI 服务时，用 USDT 充值生成一张可用于结账的 Visa
+    虚拟卡，完成订阅并控制续费。
+  job_en: Non-US content creators, researchers, or indie developers who need to subscribe to Sora, Runway
+    Gen-3, or Midjourney—services that only accept foreign cards—use a USDT-funded Visa virtual card to
+    complete checkout and control renewal charges.
+  pain: 公开材料显示，非美区用户常因跨境风控被拒而无法直接订阅这些 AI 服务；同时多账号共用一张卡可能触发连坐封禁，忘记取消则产生持续扣费。这些是订阅流程中的硬阻塞与直接金钱损失。
+  pain_en: Public materials indicate non-US users are often declined by cross-border risk controls and
+    cannot subscribe directly; shared cards across accounts risk linked bans, and forgotten cancellations
+    cause ongoing charges—hard blockers and direct monetary loss.
+  current_alternative: 公开材料未直接记录用户现有做法；结构上可推断的替代是借用他人境外卡、使用其他虚拟卡或代付服务，以及手动记录续费日期。
+  current_alternative_en: Public materials do not directly record current user behavior; structurally
+    inferable alternatives are borrowing someone else's foreign card, using other virtual card or proxy-payment
+    services, and manually tracking renewal dates.
+  usage_reason: 推断：相较借卡或代付，用户可用 USDT 直接生成一张可结账的 Visa 虚拟卡，省去寻找境外卡源和代付沟通；按订阅周期锁定额度并设到期提醒，可减少忘记取消造成的扣费。因此被风控拦截或担心续费失控的订阅者会选它。
+  usage_reason_en: 'Inference: versus borrowing a card or using a proxy payer, users can generate a checkout-ready
+    Visa card directly from USDT, skipping the search for a foreign card source and payment-agent coordination;
+    cycle-locked limits and expiry reminders reduce charges from forgotten cancellations, so blocked or
+    renewal-anxious subscribers would choose it.'

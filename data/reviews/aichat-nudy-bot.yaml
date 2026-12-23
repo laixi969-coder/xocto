@@ -86,3 +86,50 @@
     persona setup, conversation, and photo generation into one entry point, removing tool-switching and
     configuration steps, so individuals wanting to try a custom character quickly would pick it at leisure;
     public material offers no user feedback confirming this motive.'
+- id: req-full-aichat-nudy-bot-2026-12-23
+  project_slug: aichat-nudy-bot
+  level: full
+  reviewed_at: '2026-12-23T02:52:12Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决个人用户在独处或休闲时获得可定制角色陪伴的需求，痛点是通用聊天工具缺少稳定人设与语音、图像组合，自行搭建有技术门槛；这是基于产品能力与任务结构的工作流推理，公开材料尚无用户反馈佐证。
+    evidence_ids:
+    - ev-82bc85c7ef419b75
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从78增至80，只能说明开发者关注度，不能证明持续使用或采用；缺少用户评价、issue 讨论或留存证据，强场景是否成立仍无法从公开材料确认。
+    evidence_ids:
+    - ev-82bc85c7ef419b75
+    - ev-5815c09d3ea7dbfd
+  - gate: model
+    status: insufficient
+    reason: 仓库说明为免费平台，未披露定价或付费路径；钱可能来自个人订阅、创作者托管或广告，但这是判断而非已验证事实，存在只有关注度没有付费路径的风险。
+    evidence_ids:
+    - ev-82bc85c7ef419b75
+  - gate: truth
+    status: insufficient
+    reason: 未披露角色配置流程、内容安全边界、人工介入规则及生成照片的交付稳定性，无法确认承诺能否确定性交付；中文市场检索也未发现该产品的公开资料。
+    evidence_ids:
+    - ev-82bc85c7ef419b75
+    - ev-089f7441adc174ed
+  next_validation: 收集该仓库的 issue、discussion 与发布说明，核验角色配置流程、内容安全边界及是否有用户持续使用反馈。
+  market: ''
+  job: 个人用户在独处或休闲时，打开一个可自定义的虚拟角色，通过文字聊天、语音消息和生成照片与之互动，完成陪伴式娱乐。
+  job_en: An individual user, during leisure or solitude, opens a customizable virtual character and interacts
+    through text chat, voice messages, and generated photos for companion-style entertainment.
+  pain: 公开材料只说明产品提供可定制角色、文字、语音与生成照片；用户想获得稳定人设的多模态陪伴，而通用聊天助手缺少角色设定与语音、图像组合，自行搭建又有技术门槛——这是基于产品能力与任务结构作出的推断，尚无用户抱怨或反馈佐证。
+  pain_en: Public material only states the product offers customizable characters with text, voice, and
+    generated photos; the pain that generic chat assistants lack a stable persona plus voice and image
+    combination, and that self-building requires technical effort, is inferred from product capability
+    and task structure, not from user complaints or feedback.
+  current_alternative: 使用通用聊天助手、角色扮演社区或现成陪伴应用，或自行拼接对话模型与图像生成工具。
+  current_alternative_en: Using generic chat assistants, role-play communities, or existing companion
+    apps, or manually combining a chat model with image-generation tools.
+  usage_reason: 推断：相较自行拼接聊天、语音和图像工具，它把角色设定、对话与生成照片收进同一入口，减少切换工具和配置步骤，适合想快速体验定制角色的个人用户；公开材料未提供用户反馈来证实这一选择动机。
+  usage_reason_en: 'Inference: compared with manually combining chat, voice, and image tools, it places
+    persona setup, conversation, and photo generation in one entry point, reducing tool switching and
+    setup steps for individuals wanting to try a custom character quickly; no public user feedback confirms
+    this motivation.'

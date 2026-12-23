@@ -40,3 +40,50 @@
   usage_reason_en: 'Inference: compared with manual inspection, dropping an image yields a preliminary
     judgment, reducing the burden of checking each upload; platforms handling many user images would choose
     it at first-pass review.'
+- id: req-full-next-ai-image-check-2026-12-23
+  project_slug: next-ai-image-check
+  level: full
+  reviewed_at: '2026-12-23T02:56:26Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决用户上传图片是否为 AI 生成的初筛需求，痛点是人工逐张辨别慢且不可靠；仓库说明拖入图片即得快速读数并附人脸识别与活体检测，交付动作可确定，属工作流结构推理，准确率未核验。
+    evidence_ids:
+    - ev-a4ffc41a21cb10e2
+  - gate: consensus
+    status: insufficient
+    reason: 仓库仅显示 64 个星标，属关注度而非采用证据；缺少用户评价、平台接入案例或 issue 讨论，无法确认审核人员是否实际把它放进工作流。
+    evidence_ids:
+    - ev-a4ffc41a21cb10e2
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未披露定价或授权方式，付费方可能是需要审核能力的平台或第三方检测服务商，这是判断而非已验证事实；中文生态检索也未发现采购或商业记录。
+    evidence_ids:
+    - ev-a4ffc41a21cb10e2
+    - ev-9bd8685252be9b0f
+  - gate: truth
+    status: insufficient
+    reason: AI 图片检测存在误判风险，人脸识别与活体检测涉及生物特征隐私合规，公开材料未说明准确率、人工复核边界与数据处理方式，承诺能否确定性交付尚不清楚。
+    evidence_ids:
+    - ev-a4ffc41a21cb10e2
+  next_validation: 追踪该仓库 issue 与 discussion 中关于检测准确率、误判案例、部署方式与隐私处理的公开反馈。
+  market: ''
+  job: 内容审核或风控人员在收到用户上传的头像、证件照或帖子配图时，把图片拖入检测页，先拿到是否为 AI 生成的初步判断，再决定是否转人工复核或拦截。
+  job_en: Content moderation or risk staff who receive user-uploaded avatars, ID photos or post images
+    drop them into a detection page to get a preliminary AI-generated judgment before deciding whether
+    to escalate to manual review or block.
+  pain: AI 生成图片混入用户上传内容后，审核员逐张肉眼辨别既慢又不可靠，且缺少可留痕的初筛依据；公开材料只给出检测页与 FaceOnLive 人脸识别、活体检测的说明，未提供误判率或审核耗时数据，痛点强度属结构推理。
+  pain_en: Once AI-generated images mix into user uploads, reviewers cannot spot them reliably by eye
+    and lack a traceable first-pass signal; public material only describes the detector page plus FaceOnLive
+    face recognition and liveness, with no false-positive rate or review-time data, so pain intensity
+    is a structural inference.
+  current_alternative: 人工肉眼审核、直接放行，或接入第三方 AI 图片检测与人脸核验服务；仓库未说明与这些旧做法的对比结果。
+  current_alternative_en: Manual visual review, letting uploads through, or integrating third-party AI-image
+    detection and face-verification services; the repository gives no comparison against these alternatives.
+  usage_reason: 推断：相较人工逐张排查，把图片拖入页面即可得到一次初筛读数，审核员可据此决定是否进入人工复核，减少逐张肉眼判断这一步；处理大量用户上传图片的平台会在初审环节选择它，但检测准确率与误判代价尚未公开。
+  usage_reason_en: 'Inference: compared with checking each image by eye, dropping an image into the page
+    returns a first-pass reading that tells the reviewer whether to escalate, removing the manual eyeball
+    step; platforms handling many user uploads would pick it at first-pass review, though accuracy and
+    false-positive cost are not published.'

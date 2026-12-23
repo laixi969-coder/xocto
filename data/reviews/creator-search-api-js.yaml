@@ -220,3 +220,52 @@
   usage_reason_en: 'Inference: compared with manual platform-by-platform searching, it wraps photo search
     and deepfake detection into one API call, cutting the step of checking each platform, which suits
     creators or brands needing to locate and report fake accounts quickly.'
+- id: req-full-creator-search-api-js-2026-12-23
+  project_slug: creator-search-api-js
+  level: full
+  reviewed_at: '2026-12-23T02:53:37Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决照片被盗用后难以定位假账号的问题：旧做法是逐平台手动搜索并人工比对，不处理则假账号持续冒充。仓库说明提供人脸搜索与深度伪造检测组件，交付路径可确定；此为工作流结构推理，无用户反馈佐证。
+    evidence_ids:
+    - ev-9b6dba718dcf54e0
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星数从 48 升至 70 后回落至 67，属关注度信号，不能证明创作者持续使用；公开材料无 issue、讨论或客户案例说明谁在什么场景下采用。
+    evidence_ids:
+    - ev-9b6dba718dcf54e0
+    - ev-a5fc1753efc7dc34
+    - ev-6eface54aae2ae04
+  - gate: model
+    status: insufficient
+    reason: 未披露定价或计费方式，可能按检索次数向创作者或品牌方收费，也可能依赖 FaceOnLive 上游分成；这是判断而非已验证事实，缺少付费路径证据。
+    evidence_ids:
+    - ev-9b6dba718dcf54e0
+  - gate: truth
+    status: insufficient
+    reason: 检索覆盖哪些平台、误报率、深度伪造检测准确度以及举报是否被平台受理均无公开材料支持，承诺能否确定性交付尚未核验。
+    evidence_ids:
+    - ev-9b6dba718dcf54e0
+  next_validation: 收集该仓库 README 与 issue/discussion 中关于检索覆盖平台、调用成本与举报流程的公开说明，并追踪 FaceOnLive 官方定价页。
+  market: ''
+  job: 创作者或品牌方在发现自己的照片被假账号盗用后，用这个 Node.js 客户端调用人脸搜索与深度伪造检测组件，定位照片在哪些平台出现，并据此向平台举报假账号。
+  job_en: Creators or brands whose photos are stolen by fake accounts use this Node.js client to call
+    face-search and deepfake-detection widgets, locate where the photos appear, and report the fake accounts
+    to platforms.
+  pain: 假账号盗用照片冒充本人或品牌，逐平台人工搜索耗时且难以覆盖，举报前还缺少可核对的证据；公开材料只给出产品定位，未提供用户抱怨或案例，痛点强度属结构推理。
+  pain_en: Fake accounts steal photos to impersonate a person or brand; manual platform-by-platform searching
+    is slow and hard to cover, and there is little verifiable evidence to attach to a report. Public material
+    gives only the product positioning, not user complaints or cases, so pain intensity is a structural
+    inference.
+  current_alternative: 在各社交平台手动搜索姓名或图片、使用平台自带举报入口，或雇人排查；公开材料未描述这些旧做法的实际使用情况。
+  current_alternative_en: Manually searching names or images on each social platform, using platform-native
+    report forms, or hiring someone to investigate; public material does not describe actual use of these
+    alternatives.
+  usage_reason: 推断：相较逐平台手动搜索，该客户端把照片检索与深度伪造检测封装成一次 API 调用，减少逐个平台查找和人工比对的步骤，适合需要快速定位并举报假账号的创作者或品牌方；尚无用户反馈证实这一选择。
+  usage_reason_en: 'Inference: compared with manual platform-by-platform searching, the client wraps photo
+    search and deepfake detection into a single API call, cutting the steps of checking each platform
+    and comparing manually, which suits creators or brands who need to locate and report fake accounts
+    quickly; no user feedback yet confirms this choice.'

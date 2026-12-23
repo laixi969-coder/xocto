@@ -330,3 +330,53 @@
     so AI coding agents (Codex, Claude Code, Grok Bot) can read them and generate runnable code, removing
     the manual rule-to-code translation and data-pipeline setup; independent researchers or small teams
     without engineering staff would therefore pick it when rapidly testing strategies.'
+- id: req-full-quant-strategies-2026-12-23
+  project_slug: quant-strategies
+  level: full
+  reviewed_at: '2026-12-23T02:57:36Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决把公开持仓数据与策略规则转成可回测代码的需求，痛点是手工清洗与逐条翻译耗时易错；仓库打包 14 条策略与 10 个数据脚本供 AI 代理读取，结构上成立，但策略有效性未核验。
+    evidence_ids:
+    - ev-97ee3563d6518b78
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 345 增至 448，属于关注度信号，不能证明持续采用；公开材料没有用户反馈、issue 讨论或客户案例说明谁在什么场景下使用。
+    evidence_ids:
+    - ev-97ee3563d6518b78
+    - ev-3f50595ffc20d1da
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未见定价页或付费路径，买方可能是自用研究者、小型基金或 AI 编码代理用户，这是推断而非已验证事实；中文生态未发现相关供给。
+    evidence_ids:
+    - ev-97ee3563d6518b78
+    - ev-70dadfa3ae60d80d
+  - gate: truth
+    status: challenged
+    reason: 仓库宣称 AI 代理可独立工作，但未披露回测结果、数据获取方式与实盘风险边界；策略是否有效、交付能否确定发生均缺少公开证据。
+    evidence_ids:
+    - ev-97ee3563d6518b78
+  next_validation: 收集该仓库的 issue、discussion 或 README 中的回测结果与数据来源说明，核验策略代码是否可复现运行。
+  market: ''
+  job: 量化研究员或独立交易者在回测与实盘前，需要把 SEC 13F、CFTC 等公开对冲基金持仓数据与 AQR、Bridgewater、WorldQuant 等公开策略规则，转成可运行、可回测的策略代码并检验其表现。
+  job_en: Quant researchers or independent traders, before backtesting or live trading, need to turn public
+    hedge fund holdings data (SEC 13F, CFTC) and publicly described strategy rules (AQR, Bridgewater,
+    WorldQuant) into runnable, backtestable strategy code and test its performance.
+  pain: 公开持仓数据格式分散、需要清洗对齐，策略规则要逐条手工翻译成代码，回测前的数据准备与实现耗时且易出错；这是从仓库功能与任务结构作出的推断，公开材料未提供用户抱怨或反馈。
+  pain_en: Public holdings data is scattered across formats and needs cleaning and alignment, while strategy
+    rules must be hand-translated into code rule by rule, making pre-backtest data preparation and implementation
+    slow and error-prone; this is inferred from the repository's function and task structure, as no user
+    complaints or feedback are public.
+  current_alternative: 研究员通常自行下载 SEC 13F 与 CFTC 数据，用 Python 或 Excel 手工清洗，再逐条编写策略代码；仓库说明本身也表明这些公开数据与策略是既有材料。
+  current_alternative_en: Researchers typically download SEC 13F and CFTC data themselves, clean it manually
+    in Python or Excel, then write strategy code rule by rule; the repository description itself indicates
+    these public data and strategies already exist as materials.
+  usage_reason: 推断：该仓库把 14 条公开策略说明与 10 个基于 SEC 13F、CFTC 数据的脚本打包，AI 编码代理（Codex、Claude Code、Grok Bot）可直接读取并生成可运行代码，减少从规则到回测代码的手工翻译与数据脚本编写步骤，因此缺少工程人手的独立研究者或小型团队可能选择它。
+  usage_reason_en: 'Inference: the repository bundles 14 publicly described strategies with 10 scripts
+    built on SEC 13F and CFTC data, so AI coding agents (Codex, Claude Code, Grok Bot) can read them and
+    generate runnable code, cutting the manual translation from rules to backtest code and the data-script
+    writing step; independent researchers or small teams without engineering staff may therefore choose
+    it.'

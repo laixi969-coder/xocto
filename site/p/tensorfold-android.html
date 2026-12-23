@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-22</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-23</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未记录用户现有做法；结构上可推断的替代是：断网时无可用对话工具，隐私场景下改用云端聊天机器人并接受数据上传，或退回到手机自带离线词典、笔记与搜索。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未直接记录用户现有做法；按结构推断，替代方式是联网使用云端聊天应用（如通用 AI 助手），或干脆在无网时放弃使用 AI 助手。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>安卓端侧推理生态正在成型但尚无面向非技术用户的合规离线对话产品。切入：航空、野外作业、涉密办公等断网场景，打包行业模板与离线知识库，按场景订阅交付。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较云端聊天机器人，产品把推理放到手机 GPU 本地完成，用户无需联网即可发起对话，也无需把敏感文本交给第三方服务器，因此断网或处理敏感材料的 Android 用户会在这些情况下选择它；公开材料尚无用户反馈证实这一动机。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 TensorFold 公开代码仓库 仓库的 issue、discussion 与 release notes，收集 Android 端机型兼容、实测速度与用户反馈的公开记录。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较云端聊天，产品把模型权重与推理都放在手机本地，用户无需联网、无需按量付费即可对话，敏感内容不离开设备；因此断网环境或不愿上传内容的 Android 用户会在这些情况下选择它。该判断来自产品能力与任务结构，尚无用户反馈佐证。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 tensorfold-android 仓库的 issue、discussion 与 release notes，确认实际使用机型、离线对话的可复现实测结果及是否出现付费或企业支持路径。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>Android 用户在无网络或不便联网的场景（如飞行、地铁、野外、涉密办公）下，打开 TensorFold App，用语音或文字与手机 GPU 本地运行的 Qwen4-35B 模型对话，完成问答、写作或资料整理，且对话内容不出设备。</p>
-      <p>公开材料只说明引擎支持 Metal/CUDA/Vulkan 本地推理（ev-7070585b520aeb56、ev-52836f1ff164b1c3），未记录用户抱怨；痛点属结构推理：云端对话在断网时不可用，且把敏感文本上传第三方存在泄露顾虑，用户要么放弃使用要么改用不合适的替代。</p>
+      <p>Android 用户在无网络、弱网或不便把内容上传云端的场景下，打开 TensorFold App 用语音或文字与本地运行的 Qwen4-35B 模型对话，完成问答、写作或整理等任务，全程数据不出设备。</p>
+      <p>公开材料显示产品把推理放在手机 GPU（Vulkan）本地完成、不依赖网络也不按量付费；据此推断，痛点在于云端对话在断网或弱网时不可用、按 token 计费，以及把敏感内容交给第三方服务器的顾虑。公开材料未给出用户抱怨或使用频率数据。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决的是断网或隐私敏感场景下 Android 用户仍要完成对话问答的需求，痛点在于云端对话离线不可用、敏感文本上传有顾虑；公开事实显示引擎支持 Vulkan 本地推理（ev-7070585b520aeb56、ev-52836f1ff164b1c3），交付闭环可确定，此为工作流结构推理，尚无用户抱怨或采用数据。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较云端聊天机器人，产品把推理放到手机 GPU 本地完成，用户无需联网即可发起对话，也无需把敏感文本交给第三方服务器，因此断网或处理敏感材料的 Android 用户会在这些情况下选择它；公开材料尚无用户反馈证实这一动机。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 TensorFold 公开代码仓库 仓库的 issue、discussion 与 release notes，收集 Android 端机型兼容、实测速度与用户反馈的公开记录。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决的是断网或隐私敏感场景下 Android 用户仍要使用大模型对话的需求，痛点是云端对话依赖网络、按量计费且内容外传；公开仓库显示 Qwen4-35B-A3B 在手机 GPU 上本地推理、App 与引擎开源，交付路径可确定。此为工作流结构推理，尚无用户抱怨或采用数据。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较云端聊天，产品把模型权重与推理都放在手机本地，用户无需联网、无需按量付费即可对话，敏感内容不离开设备；因此断网环境或不愿上传内容的 Android 用户会在这些情况下选择它。该判断来自产品能力与任务结构，尚无用户反馈佐证。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 tensorfold-android 仓库的 issue、discussion 与 release notes，确认实际使用机型、离线对话的可复现实测结果及是否出现付费或企业支持路径。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,40 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决的是断网或隐私敏感场景下 Android 用户仍要完成对话问答的需求，痛点在于云端对话离线不可用、敏感文本上传有顾虑；公开事实显示引擎支持 Vulkan 本地推理（ev-7070585b520aeb56、ev-52836f1ff164b1c3），交付闭环可确定，此为工作流结构推理，尚无用户抱怨或采用数据。</p>
+          <p>它解决的是断网或隐私敏感场景下 Android 用户仍要使用大模型对话的需求，痛点是云端对话依赖网络、按量计费且内容外传；公开仓库显示 Qwen4-35B-A3B 在手机 GPU 上本地推理、App 与引擎开源，交付路径可确定。此为工作流结构推理，尚无用户抱怨或采用数据。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/ThinkOffApp/tensorfold-android" target="_blank" rel="noopener">github.com · 2026-12-08 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料只有引擎仓库与发布说明（ev-7070585b520aeb56、ev-52836f1ff164b1c3），未见目标用户讨论、评价或持续使用记录；社区是否形成强场景共识无法从现有证据判断。</p>
+          <p>公开仓库显示 170 个收藏，说明开发者社区注意到该项目，但收藏不等于目标用户持续使用；未见 issue、讨论或评价说明谁在何种场景实际使用、替代了什么旧流程。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/ThinkOffApp/tensorfold-android" target="_blank" rel="noopener">github.com · 2026-12-08 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>App 为 AGPL-3.0、引擎为 Apache 2.0，公开材料未见定价、付费主体或采购记录（ev-7070585b520aeb56）；钱可能来自个人订阅或企业授权，这是判断而非已验证事实，存在仅靠开源与融资叙事的风险。</p>
+          <p>App 为 AGPL-3.0、引擎为 Apache 2.0 的开源项目，未见定价页、付费主体或采购记录；钱可能来自个人捐赠、企业支持或托管服务，这是判断而非已验证事实。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/ThinkOffApp/tensorfold-android" target="_blank" rel="noopener">github.com · 2026-12-08 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料未给出手机端 Qwen4-35B 的实际运行速度、内存占用、机型兼容清单或安全边界说明（ev-52836f1ff164b1c3），承诺能否在普通 Android 设备上确定性交付尚缺可复现证据。</p>
+          <p>公开材料只说明引擎支持 Vulkan 与模型在手机 GPU 运行，未见可复现的实测、部署文档或安全边界说明，无法核对 35B 模型在具体机型上的实际交付效果。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/ThinkOffApp/tensorfold-android" target="_blank" rel="noopener">github.com · 2026-12-08 ↗</a>
+          </div>
         </article>
       </div>
     </details>
@@ -157,7 +169,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-22。未发现仅限该覆盖范围。 · 2026-12-22</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-23。未发现仅限该覆盖范围。 · 2026-12-23</p>
       </div>
     </div>
   </section>
@@ -241,7 +253,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=%E9%80%9A%E7%94%A8%E5%8A%A9%E6%89%8B">
-        通用助手 共 195 个 →
+        通用助手 共 202 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -333,7 +345,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4297 个案例 · 178 份生意判断</span>
+    <span>4399 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-23</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

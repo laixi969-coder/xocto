@@ -322,3 +322,54 @@
     server usable by both humans and AI coding agents, letting teams calibrate preferences before agents
     edit interfaces and reducing page-by-page rework; product teams with design systems would choose it
     when agents frequently modify interfaces.'
+- id: req-full-tastelab-2026-12-23
+  project_slug: tastelab
+  level: full
+  reviewed_at: '2026-12-23T02:58:39Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 AI 编码代理改界面时设计、动效和文案偏离团队规范、需要反复返工的问题；公开材料只给出 context、eval、verification 的定位，具体校准动作与交付闭环仍属工作流结构推理，尚无用户痛点或采用证据。
+    evidence_ids:
+    - ev-55bdebcf19bc0de3
+    - ev-fb803641c003094b
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有官网对 app layer、coding agents 和创意技术公司的泛化表述，没有团队采用、持续使用或开发者讨论证据；市场覆盖记录显示英文生态供给新兴、需求未知，中文生态未发现。
+    evidence_ids:
+    - ev-55bdebcf19bc0de3
+    - ev-5d7c6173bd5918e0
+  - gate: model
+    status: insufficient
+    reason: 官网未披露定价或收费方式；可能的付费方是使用设计系统的产品团队、AI 编码代理厂商或创意技术公司，这是推断而非已验证事实，存在只有融资叙事而无付费路径的风险。
+    evidence_ids:
+    - ev-c77c6269afce46b4
+    - ev-99f9b31842fa7ae9
+  - gate: truth
+    status: insufficient
+    reason: 公开材料只说明提供 context、eval 和 verification 基础设施，未展示校准流程、代理接入方式、结果可复现性或人工确认边界，无法确认承诺能否确定性交付。
+    evidence_ids:
+    - ev-55bdebcf19bc0de3
+    - ev-fb803641c003094b
+  next_validation: 追踪 tastelabs.com 的官方文档、定价页与客户案例，确认校准流程、代理接入方式、收费模式和团队实际使用记录。
+  market: ''
+  job: 产品设计师或前端工程师在让 AI 编码代理修改界面时，处理设计规范、动效参数和 UI 文案等材料，完成对代理输出的风格校准，避免页面偏离团队设计系统。
+  job_en: Product designers or frontend engineers calibrate design, motion, and UI copy when AI coding
+    agents modify interfaces, using design-system, motion, and copy materials to keep agent output aligned
+    with team style.
+  pain: 公开材料仅说明产品提供 context、eval 和 verification 基础设施以让代理输出更符合品牌的设计；代理产出与团队规范不一致、需要人工逐页修正的痛点属于工作流结构推理，尚无用户抱怨或案例直接佐证。
+  pain_en: Public material only states that the product provides context, eval, and verification infrastructure
+    so agents output more on-brand designs; the pain of agent output diverging from team standards and
+    requiring manual page-by-page fixes is a workflow inference, not directly evidenced by user complaints
+    or cases.
+  current_alternative: 团队通常靠设计规范文档、组件库、截图对比和人工代码审查约束代理输出；公开材料未描述 tastelab 用户此前具体如何绕过这一问题。
+  current_alternative_en: Teams typically constrain agent output with design-system docs, component libraries,
+    screenshot comparison, and manual code review; public material does not describe how tastelab users
+    previously worked around the problem.
+  usage_reason: 推断：tastelab 以面向人类和 AI 编码代理的 context、eval、verification 基础设施，把风格校准前置到代理改界面之前，减少事后逐页比对和返工；有设计系统的产品团队在代理频繁改界面时可能选择它。
+  usage_reason_en: 'Inference: tastelab positions context, eval, and verification infrastructure for both
+    humans and AI coding agents, moving style calibration ahead of agent edits to reduce after-the-fact
+    page comparison and rework; product teams with design systems may choose it when agents frequently
+    modify interfaces.'

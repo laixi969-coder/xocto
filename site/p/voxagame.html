@@ -83,30 +83,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-22</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-23</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>用 Unity、Godot 等游戏引擎手工搭建原型，或借助素材生成工具后自行拼装。</dd></div>
+      <div><dt>替代了什么</dt><dd>开发者通常用 Unity、Godot 等引擎手工搭建原型，或先用素材生成工具产出资源再自行拼装；教学者则多用现成模板或示例工程。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是游戏原型从手写代码转向用想法直接生成可玩版本。切入可从需要快速试玩原型的独立开发者和游戏教学场景入手，卖点是可运行原型而非素材生成；生成结果的可编辑性决定能否进入正式开发。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：VoxaGame 把想法直接转成可运行游戏，省去手工搭场景与拼装素材的步骤，让开发者先试玩再决定是否投入；是否成立取决于生成结果能否编辑并继续开发。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 VoxaGame 仓库文档与示例输出，确认生成游戏的可编辑程度、运行稳定性及是否支持继续开发。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较在引擎里手工搭场景和拼装素材，VoxaGame 把想法直接转成可运行游戏，省去从零搭建的步骤，让开发者在投入正式开发前先试玩判断玩法是否成立；该理由成立的前提是生成结果可编辑、可继续开发。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 VoxaGame 仓库的 README、示例输出与 issue/discussion，确认生成游戏的可编辑程度、运行稳定性及是否有用户反馈。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>独立开发者或教学者在需要快速验证玩法或做课堂演示时，把游戏想法输入 VoxaGame，得到可运行的 2D 或 3D 游戏用于试玩。</p>
-      <p>公开材料仅说明产品把想法转成可玩游戏；从旧流程结构推断，从想法到可玩原型需写代码、搭场景、调资源，验证一个玩法耗时数天，这是结构推理而非用户抱怨证据。</p>
+      <p>独立开发者或教学者在需要快速验证玩法或做课堂演示时，把一段游戏想法交给 VoxaGame，得到可运行的 2D 或 3D 游戏用于试玩或展示。</p>
+      <p>公开材料只说明产品把想法转成可玩游戏，未记录用户抱怨；从工作流看，从想法到可玩原型通常要写代码、搭场景、调资源，验证一个玩法需数天，这是结构推理而非用户口述。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决从游戏想法到可玩原型需手工写代码、搭场景、调资源的痛点；官网说明可将想法转为可玩 2D/3D 游戏，旧流程与不采用代价可由工作流结构推出，属结构推理而非用户采用证据。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：VoxaGame 把想法直接转成可运行游戏，省去手工搭场景与拼装素材的步骤，让开发者先试玩再决定是否投入；是否成立取决于生成结果能否编辑并继续开发。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 VoxaGame 仓库文档与示例输出，确认生成游戏的可编辑程度、运行稳定性及是否支持继续开发。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决从游戏想法到可玩原型需手工搭建的问题，痛点是从想法到可试玩需写代码、搭场景、调资源，旧流程是引擎手工制作或素材工具加自行拼装；此为工作流结构推理，公开材料未含用户抱怨。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较在引擎里手工搭场景和拼装素材，VoxaGame 把想法直接转成可运行游戏，省去从零搭建的步骤，让开发者在投入正式开发前先试玩判断玩法是否成立；该理由成立的前提是生成结果可编辑、可继续开发。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 VoxaGame 仓库的 README、示例输出与 issue/discussion，确认生成游戏的可编辑程度、运行稳定性及是否有用户反馈。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -114,28 +114,31 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决从游戏想法到可玩原型需手工写代码、搭场景、调资源的痛点；官网说明可将想法转为可玩 2D/3D 游戏，旧流程与不采用代价可由工作流结构推出，属结构推理而非用户采用证据。</p>
+          <p>它解决从游戏想法到可玩原型需手工搭建的问题，痛点是从想法到可试玩需写代码、搭场景、调资源，旧流程是引擎手工制作或素材工具加自行拼装；此为工作流结构推理，公开材料未含用户抱怨。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仅有仓库星标从 40 增至 44 的关注度数据，无用户案例、评价或持续使用证据；星标只反映关注，不能证明采用或留存。</p>
+          <p>仅有开源仓库约 40–44 个星标，属关注度而非采用证据；无用户案例、评价或持续使用记录，无法判断是否形成共识。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://voxa3d.ai/voxagame/" target="_blank" rel="noopener">VoxaGame · 2026-12-11 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源项目，公开材料未说明定价、付费路径或商业授权方式；可能通过托管服务或企业版收费，但这是推断而非已验证事实。</p>
+          <p>开源项目，公开材料未说明定价、付费路径或商业授权方式；钱可能来自开发者订阅、教育机构采购或开源赞助，这是判断而非已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>未说明生成游戏的可编辑程度、运行稳定性与人工确认边界，交付确定性缺少可核对实测，需仓库文档与示例输出确认。</p>
+          <p>公开材料未说明生成游戏的可编辑程度、运行稳定性与人工确认边界，交付确定性尚不清楚，无法核对承诺是否稳定兑现。</p>
         </article>
       </div>
     </details>
@@ -158,7 +161,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-22。未发现仅限该覆盖范围。 · 2026-12-22</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-23。未发现仅限该覆盖范围。 · 2026-12-23</p>
       </div>
     </div>
   </section>
@@ -227,7 +230,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%88%9B%E4%BD%9C">
-        AI + 创作 共 515 个 →
+        AI + 创作 共 526 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +322,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4297 个案例 · 178 份生意判断</span>
+    <span>4399 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-23</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

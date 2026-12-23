@@ -83,30 +83,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-22</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-23</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未说明用户现有做法；按工作流结构推理，常见替代是手动复制字幕、用通用转录工具导出文本再人工整理时间戳与截图，或让 agent 直接处理原始视频。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未说明现有替代方式；从任务结构推断，常见旧做法是手动复制字幕或转录、自行截取关键画面并拼装成 Markdown，或分别调用转录与截图工具再人工整合。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势：agent 多模态输入层正在成型，视频到结构化文本的预处理是高频瓶颈，未来可能按每份视频报告收费。切入：从在线教育课件批量转录、营销视频自动拆条、播客多模态摘要三个垂直场景进入，比卖通用转换工具更易找到愿意按份付费的客户。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较手动转录加人工整理，该工具一次输入即输出带时间戳转录、关键片段与截图的结构化 Markdown，省去拼接字幕、对齐时间戳和单独截图的步骤，且开源免账号便于直接接入管线；需要批量把视频喂给 agent 的工程师会在搭建管线时选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪该开源仓库的 issue 与 discussion，确认实际部署场景、转录与截图交付质量及是否出现付费或托管需求。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较手动转录、截图再拼装，该工具一次输入视频即输出带时间戳转录、关键片段与截图的单一 Markdown，省去多工具切换与人工整合步骤，因此需要把视频喂给 agent 的工程师会在搭建管线时选择它；尚无用户反馈证实该动机。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪该项目仓库的 issue 与 discussion，确认实际部署场景、替代的旧流程及转录与截图输出的可复现质量。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>搭建 AI agent 视频管线的工程师，在需要让 agent 读取 YouTube 会议录像、Loom 录屏或本地 MP4 教程内容时，把视频转成带时间戳的转录文本、关键片段标记和截图组成的 Markdown 文件，供 agent 直接消费。</p>
-      <p>视频是 agent 无法直接读取的模态，工程师需要先拿到可检索、可定位的文本与画面证据；公开材料只给出产品能力，未提供用户抱怨或频率数据，痛点强度属工作流结构推理。</p>
+      <p>搭建 AI agent 视频管线的工程师，在需要让 agent 读取 YouTube 会议录像、Loom 录屏或本地 MP4 教程内容时，把视频转成带时间戳的转录文本、关键片段标记和截图，输出一份 agent 可直接读取的 Markdown 文件。</p>
+      <p>公开材料只说明产品能力，未给出用户抱怨；从工作流结构推断，视频内容无法被 agent 直接读取，用户需先取得转录、定位关键片段并截图，再手工整理成结构化文本，否则 agent 无法基于视频内容工作。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决的需求是把视频转成 agent 可读的结构化 Markdown，痛点是视频模态无法被 agent 直接消费、需人工整理转录与截图；公开说明给出输入（YouTube/Loom/MP4）到交付（带时间戳转录、关键片段、截图）的闭环，属工作流结构推理，尚无用户抱怨或采用数据。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较手动转录加人工整理，该工具一次输入即输出带时间戳转录、关键片段与截图的结构化 Markdown，省去拼接字幕、对齐时间戳和单独截图的步骤，且开源免账号便于直接接入管线；需要批量把视频喂给 agent 的工程师会在搭建管线时选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪该开源仓库的 issue 与 discussion，确认实际部署场景、转录与截图交付质量及是否出现付费或托管需求。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决的需求是把视频内容变成 agent 可读的结构化文本，痛点是视频无法被 agent 直接读取、需人工转录截图拼装；公开说明给出输入（YouTube/Loom/MP4）到交付（带时间戳转录、关键片段、截图 Markdown）的闭环，属工作流结构推理，尚无用户痛点原话。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较手动转录、截图再拼装，该工具一次输入视频即输出带时间戳转录、关键片段与截图的单一 Markdown，省去多工具切换与人工整合步骤，因此需要把视频喂给 agent 的工程师会在搭建管线时选择它；尚无用户反馈证实该动机。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪该项目仓库的 issue 与 discussion，确认实际部署场景、替代的旧流程及转录与截图输出的可复现质量。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -114,28 +114,31 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决的需求是把视频转成 agent 可读的结构化 Markdown，痛点是视频模态无法被 agent 直接消费、需人工整理转录与截图；公开说明给出输入（YouTube/Loom/MP4）到交付（带时间戳转录、关键片段、截图）的闭环，属工作流结构推理，尚无用户抱怨或采用数据。</p>
+          <p>它解决的需求是把视频内容变成 agent 可读的结构化文本，痛点是视频无法被 agent 直接读取、需人工转录截图拼装；公开说明给出输入（YouTube/Loom/MP4）到交付（带时间戳转录、关键片段、截图 Markdown）的闭环，属工作流结构推理，尚无用户痛点原话。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库收藏从 458 增至 720，说明开发者社区持续关注，但收藏与关注属规模信号，不能证明目标用户已将其留在工作流或形成共识；缺少 issue、讨论或使用反馈。</p>
+          <p>仓库收藏数从 461 升至 771，说明开发者社区持续关注，但收藏与关注属规模信号，不能证明目标用户已将其留在工作流或持续使用；缺少 issue、讨论或用户评价佐证采用。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://arecformat.org" target="_blank" rel="noopener">video-to-markdown · 2026-12-06 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源免账号、由 Clipy 提供支持，公开材料未给出定价、付费主体或单位经济；钱可能来自 to B 的托管/API 或 to VC 的生态支持，这是判断而非已验证事实。</p>
+          <p>开源、无需账号，公开材料未披露定价、付费主体或收入路径；可能由开发者自用或企业内嵌，属判断而非已验证事实，存在仅靠关注度而无付费路径的风险。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开说明承诺输出带时间戳转录、关键片段与截图，但缺少可复现的实测、部署文档或 issue 记录来确认交付稳定性，以及转录错误、截图质量与人工边界如何处理。</p>
+          <p>公开说明承诺转录、关键片段与截图输出，但缺少可复现的实测结果、准确率或失败案例，交付确定性与人工校对边界尚未核验。</p>
         </article>
       </div>
     </details>
@@ -158,7 +161,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-22。未发现仅限该覆盖范围。 · 2026-12-22</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-23。未发现仅限该覆盖范围。 · 2026-12-23</p>
       </div>
     </div>
   </section>
@@ -227,7 +230,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1262 个 →
+        AI + 开发 共 1298 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +322,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4297 个案例 · 178 份生意判断</span>
+    <span>4399 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-23</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

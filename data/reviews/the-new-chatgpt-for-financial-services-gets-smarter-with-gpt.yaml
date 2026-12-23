@@ -40,3 +40,51 @@
   usage_reason_en: 'Inference: compared with manually moving between general assistants and terminals,
     the product puts financial search, company screening, and reasoning in one entry point, reducing retrieval
     and organization steps for analysts needing quick preliminary comparisons.'
+- id: req-full-the-new-chatgpt-for-financial-services-gets-smarter-with-gpt-2026-12-23
+  project_slug: the-new-chatgpt-for-financial-services-gets-smarter-with-gpt
+  level: full
+  reviewed_at: '2026-12-23T02:58:53Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决金融分析师筛选公司、检索金融数据并形成初步比较的需求，旧流程依赖多源手工整理，痛点具体；但公开证据仅为通用助手能力说明，属工作流结构推理。
+    evidence_ids:
+    - ev-a00bfca528c71e40
+    - ev-6633d4fca1cdb8e5
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有通用 ChatGPT 的能力描述与市场覆盖检索，未见金融从业者的采用、反馈或持续使用证据，无法判断共识是否形成。
+    evidence_ids:
+    - ev-6633d4fca1cdb8e5
+    - ev-4a9e7ff8e35a2c31
+  - gate: model
+    status: insufficient
+    reason: 未披露该金融产品的定价、付费客户或采购路径；买方可能是金融机构或分析师个人，属推断而非已验证事实。
+    evidence_ids:
+    - ev-6633d4fca1cdb8e5
+  - gate: truth
+    status: insufficient
+    reason: 金融数据源、筛选结果准确性与人工复核边界均未说明，交付能否确定性发生缺少公开证据。
+    evidence_ids:
+    - ev-a00bfca528c71e40
+  next_validation: 追踪该产品官方页面或发布说明中的定价、金融数据源与客户案例，确认付费方式与实际使用结果。
+  market: ''
+  job: 金融分析师在筛选候选公司或起草研究报告时，把财报、市场数据和公司资料交给该产品，完成公司间比较并形成初步结论，最终判断由分析师确认。
+  job_en: Financial analysts screening candidate companies or drafting research reports feed filings,
+    market data, and company materials into the product to compare companies and form preliminary conclusions,
+    with the final judgment confirmed by the analyst.
+  pain: 公开材料仅支持通用助手可读取文件并生成文档这一事实；公司筛选与金融搜索需在多源间切换、手工摘录比对，耗时且易遗漏，这一痛点是基于任务结构的工作流推理，尚无分析师抱怨或案例佐证。
+  pain_en: Public evidence only shows that a general assistant can read files and produce documents; the
+    pain of switching among sources and manually extracting and comparing data during screening is a workflow
+    inference, not yet backed by analyst complaints or cases.
+  current_alternative: 分析师使用通用聊天助手、金融终端与电子表格，自行检索、摘录并核对数据；公开材料显示通用 ChatGPT 已能读取文件并生成文档，说明这一替代路径确实存在。
+  current_alternative_en: Analysts use general chat assistants, financial terminals, and spreadsheets
+    to search, extract, and verify data themselves; public material shows general ChatGPT can already
+    read files and produce documents, confirming this alternative exists.
+  usage_reason: 推断：相较在通用助手与终端间手工搬运数据，该产品把金融搜索、公司筛选与推理放在同一入口，减少检索与整理步骤，适合需要快速形成初步比较的分析师；此为结构推理，非用户反馈。
+  usage_reason_en: 'Inference: compared with manually moving data between a general assistant and terminals,
+    the product puts financial search, company screening, and reasoning in one entry point, cutting retrieval
+    and organization steps for analysts needing quick preliminary comparisons; this is structural reasoning,
+    not user feedback.'

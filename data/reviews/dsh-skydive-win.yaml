@@ -43,3 +43,48 @@
     keeps approval beside the current work window through a persistent floating window and voice approval,
     removing window-switching steps; Windows developers who need an agent to operate desktop software
     would choose it while working across multiple windows.'
+- id: req-full-dsh-skydive-win-2026-12-23
+  project_slug: dsh-skydive-win
+  level: full
+  reviewed_at: '2026-12-23T02:54:27Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决代理操作桌面窗口时人工批准打断当前工作的痛点，旧做法是切到终端逐条确认或让代理停下等待；这是基于产品能力与任务结构的工作流推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-c7f59555a7ffeb2f
+  - gate: consensus
+    status: insufficient
+    reason: 仓库有 59 个星标，说明有关注，但没有用户反馈、issue 或采用案例证明开发者已把它用于日常批准流程，共识卡在场景验证一环。
+    evidence_ids:
+    - ev-c7f59555a7ffeb2f
+  - gate: model
+    status: insufficient
+    reason: 开源项目，可能的付费方是使用 DSH 的 Windows 团队或企业授权，但材料未披露任何收费或采购路径，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-c7f59555a7ffeb2f
+  - gate: truth
+    status: insufficient
+    reason: 系统级鼠标键盘控制与语音批准涉及权限和安全边界，材料未说明授权范围、误操作防护与人工确认机制，交付确定性仍待核验。
+    evidence_ids:
+    - ev-c7f59555a7ffeb2f
+  next_validation: 收集 dsh-skydive-win 仓库的 README 与 issue，核验系统级控制的授权范围、语音批准的安全边界以及是否有用户报告实际使用。
+  market: ''
+  job: Windows 开发者在自己其他窗口里工作时，通过常驻浮窗查看并批准 DSH 会话发起的鼠标键盘操作或窗口定位请求，让代理在人工确认后继续操作桌面。
+  job_en: Windows developers working in other windows use a persistent floating panel to view and approve
+    DSH session requests for mouse/keyboard control or window positioning, so the agent can continue operating
+    the desktop after human approval.
+  pain: 代理要操作桌面窗口或请求批准时，开发者必须切走当前窗口去处理，打断手头工作；不批准则代理停下等待，任务无法推进。
+  pain_en: When the agent needs to operate desktop windows or request approval, the developer must switch
+    away from the current window, interrupting their work; without approval the agent stalls and the task
+    cannot proceed.
+  current_alternative: 切到终端或代理窗口逐条确认请求，或让代理在无人批准时停下等待。
+  current_alternative_en: Switch to the terminal or agent window to confirm each request, or let the agent
+    stop and wait without approval.
+  usage_reason: 推断：相较切到终端逐条确认，常驻浮窗把会话与批准动作留在当前工作窗口旁，语音“允许”进一步省去点击步骤，因此需要代理操作桌面软件的 Windows 开发者会在多窗口工作时选择它。
+  usage_reason_en: 'Inference: compared with switching to the terminal to confirm each request, the persistent
+    panel keeps the session and approval beside the current work window, and voice approval removes the
+    click step; Windows developers who need an agent to operate desktop software would choose it while
+    working across multiple windows.'

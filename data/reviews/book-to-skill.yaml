@@ -620,3 +620,44 @@
     pages and hand-carrying excerpts each time, so the book''s methods can be cited at the moment of a
     question; engineers already working in Claude Code who repeatedly revisit one technical book would
     choose it while alternating study and coding. Conversion quality and call results have no '
+- id: req-full-book-to-skill-2026-12-23
+  project_slug: book-to-skill
+  level: full
+  reviewed_at: '2026-12-23T02:52:44Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图把技术书 PDF 转成编码时可调用的 Claude Code 技能，但公开材料未说明工程师查阅技术书时哪一步费时、现有替代方式是什么，也未说明不采用会失去什么，需求结构无法还原。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 book-to-skill 仓库的 README、issue 与 discussion，确认转换流程、实际使用场景、产出质量及是否有用户反馈。
+  market: ''
+  job: 工程师在学习技术书时，把技术书 PDF 转成可在编码工作中随时调用的 Claude Code 技能，用于查阅与参考。
+  job_en: Engineers convert a technical book PDF into a Claude Code skill they can call while coding,
+    for lookup and reference.
+  pain: 公开材料只说明可把 PDF 转成技能，没有说明工程师查阅技术书时具体哪一步费时、为何现有方式不够用，也没有用户抱怨或工作流记录，痛点无法还原。
+  pain_en: Public material only says a PDF can be turned into a skill and does not say which step of consulting
+    a technical book is slow or why existing methods fall short; there are no user complaints or workflow
+    records, so the pain cannot be reconstructed.
+  current_alternative: 公开材料未记录工程师当前如何查阅技术书；只能从任务结构推断旧做法可能是在 PDF 阅读器中搜索关键词或手工整理笔记，但这不是已观察到的替代行为。
+  current_alternative_en: Public material records no current way engineers consult technical books; one
+    can only infer from the task structure that the old approach might be searching keywords in a PDF
+    reader or manually organizing notes, but this is not observed alternative behavior.
+  usage_reason: 推断：若书的内容能变成编码时可直接调用的技能，可能省去在 PDF 中反复检索的步骤，因此边写代码边查书的工程师会尝试；但公开材料没有使用场景、用户反馈或留存证据，无法确认用户为何选择它。
+  usage_reason_en: 'Inference: if book content becomes a skill callable while coding, it could remove
+    repeated searching inside a PDF, so engineers who look things up while coding would try it; but public
+    material gives no usage scenario, user feedback or retention evidence, so why users choose it cannot
+    be confirmed.'

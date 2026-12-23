@@ -43,3 +43,46 @@
     can skip building a trading protocol and integrating multiple platforms, so they would choose it when
     agents need to buy and sell automatically; traded assets and settlement are undisclosed, so this causal
     link cannot be confirmed.'
+- id: req-full-string-2026-12-23
+  project_slug: string
+  level: full
+  reviewed_at: '2026-12-23T02:58:27Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决代理之间缺少交易场所的问题，但公开材料只有一句定位，交易标的、痛点强度与不采用的后果均无法判断，连需求与痛点都写不实。
+    evidence_ids:
+    - ev-036310ec5ea234e9
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 String 官方产品页或文档，确认交易标的、结算与信任机制以及收费方式。
+  market: ''
+  job: 开发者或企业运营者在需要让多个 AI 代理自动完成采购、比价或服务交换时，把代理接入 String 市场，由代理之间完成交易并取回结果。
+  job_en: Developers or business operators who need multiple AI agents to automatically handle procurement,
+    price comparison, or service exchange connect agents to the String marketplace so agents trade with
+    each other and return results.
+  pain: 公开材料只有一句定位，未说明代理间交易具体卡在哪一步：是缺少统一报价与撮合、缺少可验证的代理身份，还是缺少结算与争议处理；也没有用户抱怨、工单或采用记录支撑痛点强度。
+  pain_en: 'Public materials contain only a one-line positioning and do not specify which step of agent-to-agent
+    trading actually hurts: unified quoting and matching, verifiable agent identity, or settlement and
+    dispute handling; there are no user complaints, tickets, or adoption records supporting pain intensity.'
+  current_alternative: 公开材料未描述现有替代做法；按工作流结构推断，开发者通常自行编写脚本调用各平台 API，或由人工在电商与服务平台间下单、比价和结算。
+  current_alternative_en: Public materials describe no existing alternative; by workflow inference, developers
+    typically write scripts calling each platform's API, or humans place, compare, and settle orders across
+    e-commerce and service platforms.
+  usage_reason: 推断：若 String 能提供代理身份、报价撮合与结算，开发者可省去自建交易协议和逐个对接平台的工作，因此会在代理需要自动买卖时选择它；但交易标的、结算机制与人类确认边界均未披露，这一因果无法确认。
+  usage_reason_en: 'Inference: if String provides agent identity, quote matching, and settlement, developers
+    could skip building a trading protocol and integrating each platform, so they would choose it when
+    agents need to trade automatically; however, traded assets, settlement mechanics, and human confirmation
+    boundaries are undisclosed, so this causal link cannot be confirmed.'

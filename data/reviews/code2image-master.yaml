@@ -89,3 +89,49 @@
   usage_reason_en: 'Inference: compared with redrawing after bitmap generation, the Skill lets a coding
     agent output editable graphics directly in the conversation, removing the step of rebuilding them
     in vector software, so developers needing editable assets would choose it inside a coding agent.'
+- id: req-full-code2image-master-2026-12-23
+  project_slug: code2image-master
+  level: full
+  reviewed_at: '2026-12-23T02:53:16Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决配图需可编辑、位图难以进入代码与文档工作流的痛点，旧做法是生成后手工重绘；此为工作流结构推理，公开材料仅有产品说明与星标。
+    evidence_ids:
+    - ev-67834b2e75cdd26b
+    - ev-17677200e875dfdb
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星标从 191 增至 228 的关注度信号，缺少用户反馈、issue 讨论或采用案例说明谁在什么场景使用。
+    evidence_ids:
+    - ev-67834b2e75cdd26b
+    - ev-17677200e875dfdb
+  - gate: model
+    status: insufficient
+    reason: 开源项目未见定价或付费路径，买方可能是使用编码代理的开发者或设计团队，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-67834b2e75cdd26b
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明生成图形的可编辑程度、人工确认环节与交付格式，承诺能否确定性交付尚无法核对。
+    evidence_ids:
+    - ev-67834b2e75cdd26b
+    - ev-17677200e875dfdb
+  next_validation: 收集该仓库 README 与 issue 讨论，核对生成图形的可编辑格式、实际输入输出流程及用户反馈。
+  market: ''
+  job: 开发者在编码代理里为界面或文档制作配图时，把文字想法交给这个 Skill，由代理生成可编辑的图形素材，再直接放进代码或文档。
+  job_en: Developers making illustrations for interfaces or documents inside a coding agent hand text
+    ideas to this Skill, which produces editable graphic assets that go straight into code or docs.
+  pain: 公开材料只说明它产出“可编辑图形”，未给出用户抱怨；从工作流结构推断，通用图像生成多输出位图，改字、改色或调布局要回设计软件重做，难以进入代码与文档流程。
+  pain_en: Public material only states it produces 'editable artwork' with no user complaints; by workflow
+    inference, general image generation mostly yields bitmaps, so changing text, colors or layout means
+    redoing work in design software and does not fit code and document workflows.
+  current_alternative: 用通用图像生成工具出图后手工重绘，或由设计师在矢量软件中从零绘制。
+  current_alternative_en: Generating images with general image tools and redrawing by hand, or having
+    a designer draw from scratch in vector software.
+  usage_reason: 推断：相较位图生成后手工重绘，该 Skill 让编码代理直接产出可编辑图形，省去在矢量软件中重建的一步，因此需要可编辑素材的开发者会在编码代理内选择它。
+  usage_reason_en: 'Inference: compared with redrawing after bitmap generation, the Skill lets a coding
+    agent output editable graphics directly, removing the step of rebuilding them in vector software,
+    so developers needing editable assets would choose it inside a coding agent.'

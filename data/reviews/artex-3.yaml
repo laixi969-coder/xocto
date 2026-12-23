@@ -40,3 +40,51 @@
   usage_reason_en: 'Inference: artex lets the AI call MCP tools directly and auto-generate evidence-backed
     reports, removing the step where engineers move results between tools and write reports; self-hosting
     and model-agnosticism appeal to teams that need control over data and model choice.'
+- id: req-full-artex-3-2026-12-23
+  project_slug: artex-3
+  level: full
+  reviewed_at: '2026-12-23T02:52:38Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决授权渗透测试中工具串联与结果汇总的人工负担，仓库说明规划器拆分目标、worker 调用真实工具并写入两张关联图，交付物是带证据的发现报告；这是工作流结构推理，公开材料未给出报告样例。
+    evidence_ids:
+    - ev-8f1048c31446145c
+    - ev-87cf88cc742b302b
+  - gate: consensus
+    status: supported
+    reason: 微软安全博客记录 ARTEX 自 2026 年 7 月发布后被多个威胁行为者用于加速侦察、凭据攻击与 Web 应用利用，说明其能力已被实际使用；但这是攻击者滥用证据，不是安全团队授权测试的采用反馈。
+    evidence_ids:
+    - ev-87cf88cc742b302b
+  - gate: model
+    status: insufficient
+    reason: 仓库说明为自托管开源平台，未披露定价或采购路径；推断可能由安全团队自托管或按测试项目收费，但公开材料无付费证据，且 artexrisk.com 是无关的保险网站，不能作为定价来源。
+    evidence_ids:
+    - ev-8f1048c31446145c
+  - gate: truth
+    status: challenged
+    reason: 微软博客显示该框架已被威胁行为者滥用于侦察与凭据攻击，公开材料未说明授权范围控制、人工确认环节与安全约束，自主执行测试动作的边界与误报风险未被核验。
+    evidence_ids:
+    - ev-87cf88cc742b302b
+    - ev-8f1048c31446145c
+  next_validation: 收集 artex 仓库的 issue、讨论与发布说明，核验其授权范围控制、人工确认环节与报告样例。
+  market: ''
+  job: 安全工程师在获得授权的渗透测试项目中，对目标系统执行侦察、凭据攻击与 Web 应用利用等测试动作，并把结果整理成带证据的发现报告。
+  job_en: Security engineers run reconnaissance, credential attacks and web application exploitation against
+    target systems in authorized penetration-testing engagements, then compile evidence-backed finding
+    reports.
+  pain: 公开材料显示 ARTEX 被用于加速网络侦察、凭据攻击和 Web 应用利用的既有工作流，说明这些环节原本依赖人工串联工具；仓库说明其设计为规划器拆分目标、worker 调用真实工具并写入两张关联图，指向工具切换与结果汇总的人工负担。
+  pain_en: Public material shows ARTEX being used to accelerate existing workflows for network reconnaissance,
+    credential attacks and web application exploitation, implying these steps were previously chained
+    by hand; the repository describes a planner splitting goals into intents, workers executing real tools
+    and results written into two linked graphs, pointing to manual tool switching and result aggregation.
+  current_alternative: 安全团队通常手工组合扫描器与利用工具，再人工整理结果写成报告；部分团队使用商业渗透测试平台。
+  current_alternative_en: Security teams typically combine scanners and exploitation tools by hand and
+    write reports manually; some use commercial penetration-testing platforms.
+  usage_reason: 推断：artex 让规划器把测试目标拆成意图、由 worker 直接调用真实工具执行，并把结果写入目标知识与测试进度两张关联图，减少工程师在工具间搬运结果和手工汇总这一步；需要自托管、可换用不同模型且要控制数据与模型选择的团队会在授权测试中选择它。
+  usage_reason_en: 'Inference: artex has a planner split goals into intents, workers execute real tools,
+    and results are written into two linked graphs for target knowledge and test progress, removing the
+    step where engineers move results between tools and aggregate them by hand; teams needing self-hosting,
+    model choice and control over data and models would choose it in authorized testing.'

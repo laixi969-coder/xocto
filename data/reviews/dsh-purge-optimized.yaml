@@ -87,3 +87,50 @@
     with pagination, the restored 23 skills and the POC/EXP knowledge base behind one entry point, so
     testers avoid switching between template directories and notes to locate candidate cases by category;
     hits still require manual confirmation.'
+- id: req-full-dsh-purge-optimized-2026-12-23
+  project_slug: dsh-purge-optimized
+  level: full
+  reviewed_at: '2026-12-23T02:54:22Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决安全测试人员在本地靶场复现漏洞时从大量 nuclei 模板与 POC/EXP 记录中筛出匹配测试用例的需求，痛点是上游缺技能库与类目筛选导致手工翻找、易漏项；此为基于公开功能差异的工作流推理，尚无用户抱怨原文。
+    evidence_ids:
+    - ev-85a7a4ea2d96ed9b
+  - gate: consensus
+    status: insufficient
+    reason: 仓库仅有 51 至 59 个星标，属关注度信号；没有 issue、讨论或客户案例说明测试人员是否持续使用，也未说明卡在感知、场景还是利益环节。
+    evidence_ids:
+    - ev-85a7a4ea2d96ed9b
+    - ev-41d52ce1da9c02d5
+  - gate: model
+    status: insufficient
+    reason: 开源衍生分支未披露定价、商业主体或采购路径；可能的收入来自安全团队内部部署或模板库订阅，这是判断而非已验证事实，存在仅靠上游维护者兴趣续命的风险。
+    evidence_ids:
+    - ev-85a7a4ea2d96ed9b
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明模板筛选命中率、知识库内容可靠性，也未说明是否命中仍需人工确认的边界，交付确定性尚不清楚。
+    evidence_ids:
+    - ev-85a7a4ea2d96ed9b
+  next_validation: 收集该仓库的 issue 与 discussion，查看是否有测试人员报告模板筛选命中率或知识库复现结果。
+  market: ''
+  job: 安全测试人员在本地靶场复现漏洞时，输入目标与 nuclei 模板类目，从大量模板和 POC/EXP 记录中筛出匹配的测试用例，形成可复现的测试清单。
+  job_en: Security testers reproducing vulnerabilities in a local range enter a target and nuclei template
+    category, then filter matching test cases from a large set of templates and POC/EXP records to produce
+    a reproducible test list.
+  pain: 上游版本缺少技能库、POC/EXP 知识库与模板类目筛选，测试人员需手工翻找模板目录和零散笔记，复现步骤分散且容易漏项；这是从公开功能差异作出的工作流推理，尚无用户抱怨原文。
+  pain_en: The upstream version lacks the skill library, POC/EXP knowledge base and template category
+    filtering, so testers manually search template directories and scattered notes, leaving reproduction
+    steps fragmented and easy to miss; this is a workflow inference from the public feature gap, not a
+    quoted user complaint.
+  current_alternative: 直接使用上游 dsh-purge 1.1.90，或手工在 nuclei 模板目录与本地笔记中检索。
+  current_alternative_en: Using upstream dsh-purge 1.1.90 directly, or manually searching the nuclei template
+    directory and local notes.
+  usage_reason: 推断：相较手工翻找，它把模板类目筛选、翻页与恢复的 23 个技能和 POC/EXP 知识库放在同一入口，减少在模板目录与笔记间来回切换的步骤，因此做靶场复现的安全测试人员会在需要快速定位测试用例时选择它。
+  usage_reason_en: 'Inference: compared with manual searching, it puts template category filtering, pagination
+    and the restored 23 skills plus POC/EXP knowledge base in one entry point, cutting back-and-forth
+    between template directories and notes, so testers doing range reproduction would choose it when locating
+    test cases quickly.'

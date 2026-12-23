@@ -83,21 +83,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-22</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-23</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Public materials do not state the current alternative; inferred from the task structure, common old approaches are per-format parsing scripts plus manual annotation or generic LLM extraction, followed by manual schema and source checking.</dd></div>
+      <div><dt>What it replaces</dt><dd>Public materials do not describe current user practice; structurally, common alternatives are custom parsing scripts plus generic LLM extraction, existing ETL/knowledge-graph platforms integrated format by format, or manual entity-relation tables, which typically lack a unified provenance and schema-validation loop.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>Trend: enterprise knowledge-graph building shifts from manual expert modeling to automated multi-modal pipelines. Entry: target HWP/Office-dense Korean and East Asian enterprises, charge per delivered ontology record, avoid competing with generic NLP tooling.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: compared with per-format scripts plus manual checking, the tool offers a single CLI/HTTP/gRPC entry for multiple formats and outputs a schema-grounded ontology with provenance, reducing format-adaptation and source-tracing manual steps; data engineers needing auditable knowledge graphs would choose it when document formats are mixed and node traceability is required.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: compared with custom scripts or per-format integration, the tool accepts multiple formats through one CLI/HTTP/gRPC entry, extracts against a predefined schema and outputs a verified ontology with provenance, reducing per-file parsing and manual provenance work and making schema compliance checkable; data engineers needing traceable graphs would choose it when ingesting mixed-format documents in bulk.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>A data engineer or knowledge-graph builder, when needing to turn mixed-format enterprise documents (PDF, Office, HWP, audio/video) into a queryable knowledge graph, extracts entities and relations against a predefined schema and keeps every node traceable to its source file and page.</p>
-      <p>Public materials contain no user complaints or customer cases; as a structural inference from the product description: extracting entities and relations from mixed-format documents usually requires per-format parsing and manual schema alignment, and results are hard to trace back to source text, raising trust and review costs.</p>
+      <p>A data engineer or knowledge-graph builder who must turn mixed-format enterprise documents (PDF, Office, HWP, audio/video) into a queryable knowledge graph uses this CLI to extract entities and relations against a predefined schema while keeping each node traceable to its source file and page.</p>
+      <p>Public materials state product capabilities rather than user complaints; inferred from workflow structure, extracting entities and relations from mixed-format documents usually requires per-file parsing, schema alignment and manual provenance, and leaving it unsolved makes graph nodes hard to trace, forces repeated manual schema checks, and slows delivery across formats including audio/video.</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -105,7 +105,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>A data engineer imports mixed-format enterprise docs (PDFs, Office, HWP, audio, video) into this Rust CLI; it extracts entities and relations against a declared schema and outputs a verified ontology where every node traces back to its source file and page. Human review of schema compliance is still required.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with per-format scripts plus manual checking, the tool offers a single CLI/HTTP/gRPC entry for multiple formats and outputs a schema-grounded ontology with provenance, reducing format-adaptation and source-tracing manual steps; data engineers needing auditable knowledge graphs would choose it when document formats are mixed and node traceability is required.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with custom scripts or per-format integration, the tool accepts multiple formats through one CLI/HTTP/gRPC entry, extracts against a predefined schema and outputs a verified ontology with provenance, reducing per-file parsing and manual provenance work and making schema compliance checkable; data engineers needing traceable graphs would choose it when ingesting mixed-format documents in bulk.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -122,6 +122,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://goyodrive.com/" target="_blank" rel="noopener">ontology-anything · 2026-12-06 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -158,7 +161,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-22</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-23</p>
       </div>
     </div>
   </section>
@@ -227,7 +230,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1262 in AI + Dev →
+        1298 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +322,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4297 cases · 178 business reads</span>
+    <span>4399 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-23</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

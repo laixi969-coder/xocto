@@ -193,3 +193,55 @@
     model pipeline on-device, so users can complete a desktop action without uploading voice or screen
     content; individual users handling sensitive screen material would choose it for desktop tasks, though
     local-model accuracy and misclick risk remain unverified.'
+- id: req-full-localdive-2-2026-12-23
+  project_slug: localdive-2
+  level: full
+  reviewed_at: '2026-12-23T02:55:39Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决隐私敏感用户用语音或文字控制桌面、让电脑回答并点击控件的需求；痛点是云端助手需上传语音与屏幕内容，手动操作重复界面也耗时。公开材料确认本地优先与跨平台安装，但痛点强度属工作流结构推理，缺少用户反馈。
+    evidence_ids:
+    - ev-9338699bb2b9f967
+    - ev-8b364aeac0e120f0
+    - ev-5d10923da6a31e9d
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有产品说明、安装方式和“scripted session”演示，没有用户评价、客户案例或持续采用证据；关注度不能证明用户已把它留在工作流里。
+    evidence_ids:
+    - ev-5d10923da6a31e9d
+    - ev-8b364aeac0e120f0
+  - gate: model
+    status: insufficient
+    reason: 项目自称免费开源，未披露定价或付费路径；可能的买方是愿为隐私桌面工具付费的个人或小团队，这是判断而非已验证事实，存在仅靠开源社区维持的风险。
+    evidence_ids:
+    - ev-5d10923da6a31e9d
+    - ev-8b364aeac0e120f0
+  - gate: truth
+    status: insufficient
+    reason: 公开材料只展示脚本化会话，未说明本地模型在真实桌面任务上的准确率、误点击风险、权限边界与人工接管方式，交付确定性尚未核验。
+    evidence_ids:
+    - ev-5d10923da6a31e9d
+    - ev-9338699bb2b9f967
+  next_validation: 收集该仓库 README 与 issue 中关于本地模型支持范围、真实任务准确率、误点击处理与权限边界的公开说明。
+  market: ''
+  job: 注重隐私的 macOS、Windows 或 Linux 个人用户，在需要让电脑回答屏幕内容或点击界面控件、又不愿把语音和屏幕材料交给云端时，用语音或文字指令完成一次桌面操作。
+  job_en: Privacy-conscious macOS, Windows, or Linux users who need the computer to answer about screen
+    content or click interface controls without sending voice and screen material to the cloud use voice
+    or text commands to complete a desktop action.
+  pain: 公开材料只说明产品是本地优先的语音桌面助手；痛点属于结构推理：云端助手处理语音和屏幕内容意味着敏感材料外传，而手动逐项点击重复界面也构成负担。缺少用户抱怨或采用反馈来直接证实痛点强度。
+  pain_en: 'Public materials only describe a local-first voice desktop assistant; the pain is a structural
+    inference: cloud assistants handling voice and screen content mean sensitive material leaves the device,
+    while manually clicking through repetitive interfaces is burdensome. No user complaints or adoption
+    feedback directly confirm pain intensity.'
+  current_alternative: 云端语音助手、系统自带辅助功能、宏脚本或手动键盘鼠标操作；公开材料未提供用户实际使用这些替代方式的记录。
+  current_alternative_en: Cloud voice assistants, built-in system accessibility features, macro scripts,
+    or manual keyboard and mouse operation; public materials provide no record of users actually using
+    these alternatives.
+  usage_reason: 推断：相较云端助手，localdive 在本机用本地模型完成听、答、指、点，用户无需上传语音和屏幕内容，因此处理敏感材料的个人用户会在需要桌面操作时选择它；本地模型的实际可用性尚未核验。
+  usage_reason_en: 'Inference: compared with cloud assistants, localdive uses local models on-device to
+    listen, answer, point, and click, so users do not upload voice or screen content; individual users
+    handling sensitive materials would choose it for desktop operations, though the practical usability
+    of local models is unverified.'

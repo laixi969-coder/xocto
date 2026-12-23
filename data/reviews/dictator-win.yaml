@@ -435,3 +435,47 @@
   usage_reason_en: 'Inference: users might choose it if voice commands reduce app switching and manual
     clicking, but public materials give no verifiable delivery outcome or user feedback, so the choice
     rationale is not yet established.'
+- id: req-full-dictator-win-2026-12-23
+  project_slug: dictator-win
+  level: full
+  reviewed_at: '2026-12-23T02:53:56Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开材料仅描述语音转本地操作、Docker 沙箱与 Telegram 远程下发等产品能力，未说明用户要完成的具体任务、痛点强度、当前替代方式或不采用的后果，无法还原旧流程与交付闭环，价值结构缺少依据。
+    evidence_ids:
+    - ev-c7d94368a7ae97b4
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 Hermes 官方文档、公开代码仓库 仓库 issue/discussion 与发布说明，确认目标用户的具体任务、替代的旧流程及部署案例。
+  market: ''
+  job: Windows 桌面用户（含开发者）在需要跨本地应用、文件和 Chrome 完成操作时，通过语音说出指令，由 Hermes 将话语转为对本地应用、文件和 Chrome 的操作，在 Docker
+    沙箱内执行，也可经 Telegram 远程下发任务，最终交付为本机应用内的自动操作结果。
+  job_en: Windows desktop users (including developers) who need to operate across local apps, files, and
+    Chrome speak commands aloud; Hermes converts speech into actions on local apps, files, and Chrome,
+    executes them in a Docker sandbox, and can also receive tasks remotely via Telegram, delivering automated
+    operation results within local applications.
+  pain: 公开材料仅描述产品能力（语音转本地操作、Docker 沙箱、Telegram 远程下发），未提供用户痛点证据：未说明手动操作桌面应用、文件与 Chrome 的具体摩擦、发生频率或不采用的代价。
+  pain_en: 'Public materials only describe product capabilities (voice-to-local-operation, Docker sandbox,
+    Telegram remote dispatch) and provide no user pain evidence: they do not state the specific friction,
+    frequency, or cost of not solving manual operation of desktop apps, files, and Chrome.'
+  current_alternative: 公开材料未说明用户目前如何完成这项工作，也未说明它实际替代了什么旧做法（如手动点击、键盘快捷键、脚本或现有语音助手）。
+  current_alternative_en: Public materials do not state how users currently complete this job or what
+    existing approach it replaces (e.g., manual clicking, keyboard shortcuts, scripts, or existing voice
+    assistants).
+  usage_reason: 公开材料未说明用户相较原有做法为什么会选择它；产品能力描述本身不构成使用理由，缺少用户反馈或客户案例支持。
+  usage_reason_en: Public materials do not explain why users would choose it over their existing approach;
+    product capability descriptions alone are not a usage reason, and user feedback or customer cases
+    are lacking.

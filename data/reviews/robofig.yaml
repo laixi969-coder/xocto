@@ -308,3 +308,47 @@
   usage_reason_en: 'Inference: RoboFig auto-extracts and tags figures so researchers can search teaser
     images by topic, skipping paper-by-paper PDF browsing; however, teaser design does not require a dedicated
     gallery and papers can be completed without it, so the motivation to adopt is weak.'
+- id: req-full-robofig-2026-12-23
+  project_slug: robofig
+  level: full
+  reviewed_at: '2026-12-23T02:57:48Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它解决研究者撰写论文时参考顶会首图设计的需求，但公开材料只有自动提取与图库功能，未说明逐篇翻找的具体痛点、不采用的后果或首图设计失败的代价；首图审美参考并非刚性任务，缺少它也可用
+      PDF 浏览替代，价值强度存疑。
+    evidence_ids:
+    - ev-1d5e065064b41156
+    - ev-716fbb5f5f7880cd
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 RoboFig 仓库的 issue、discussion 或官网公开使用说明，核对研究者是否反馈检索首图的实际使用场景、提取准确率与图库覆盖范围。
+  market: ''
+  job: 机器人与图形学方向的研究生在投稿前撰写论文时，需要处理自己论文的 Figure 1 设计，参考顶会论文首图的构图与信息组织，以完成一张清晰、有吸引力的预告图。
+  job_en: Robotics and graphics graduate students preparing a submission need to design their own Figure
+    1 and reference top-venue teaser figures for composition and information layout, so they can produce
+    a clear, attractive teaser image.
+  pain: 公开材料只说明 RoboFig 能自动提取并打标签，未提供研究者逐篇翻找首图的具体抱怨、耗时或返工证据；首图设计更多依赖审美判断，缺少可核对的痛点强度。
+  pain_en: Public materials only state that RoboFig extracts and tags figures; they provide no evidence
+    of researchers' specific complaints, time cost, or rework when browsing teaser figures, and teaser
+    design relies heavily on aesthetic judgment, so pain intensity is not established.
+  current_alternative: 研究者通常直接浏览顶会论文 PDF 或项目主页，凭经验参考首图，或在 Google Scholar、arXiv 中按关键词检索论文后查看图片。
+  current_alternative_en: Researchers typically browse top-venue paper PDFs or project pages, reference
+    teaser figures from experience, or search Google Scholar and arXiv by keyword and view images.
+  usage_reason: 推断：RoboFig 把分散的首图集中成可搜索、可打标签的图库，省去逐篇打开 PDF 的步骤，因此准备投稿的研究者可能在设计 Figure 1 前用它快速找参考；但公开材料未显示用户反馈或案例支持这一选择。
+  usage_reason_en: 'Inference: RoboFig consolidates scattered teaser figures into a searchable, taggable
+    gallery, skipping the step of opening PDFs one by one, so researchers preparing submissions might
+    use it to find references before designing Figure 1; however, public materials show no user feedback
+    or cases supporting this choice.'

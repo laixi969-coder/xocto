@@ -236,3 +236,52 @@
     calls through a self-hosted sandboxed MCP server, removing the need to write bridging and isolation
     setup, so developers who value execution isolation while reusing web-side model access would choose
     it when editing code from the terminal.'
+- id: req-full-agy-at-home-2026-12-23
+  project_slug: agy-at-home
+  level: full
+  reviewed_at: '2026-12-23T02:51:24Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者在终端或编辑器里调用 Gemini 网页应用改代码、同时把工具调用限制在自建沙箱的需求；痛点具体，旧替代是手动复制网页输出或自建容器隔离，交付路径可确定。此为工作流结构推理，公开材料无用户抱怨记录。
+    evidence_ids:
+    - ev-1cd513f06f363c73
+    - ev-2c070d84e841bc45
+  - gate: consensus
+    status: insufficient
+    reason: 仓库简介与星标数（155 至 158）只说明关注度，缺少 issue、讨论或用户反馈证明开发者已形成稳定使用；星标不能解释采用动机。
+    evidence_ids:
+    - ev-1cd513f06f363c73
+    - ev-5ce067b6e4ff62b9
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径，钱可能来自自托管服务或支持收费，这是判断而非已验证事实；也未见企业采购或赞助记录。
+    evidence_ids:
+    - ev-1cd513f06f363c73
+  - gate: truth
+    status: insufficient
+    reason: 沙箱隔离与工具调用是否可靠、是否依赖 Gemini 网页端条款与登录态，公开材料未说明；缺少部署文档与可复现实测来确认承诺能确定性交付。
+    evidence_ids:
+    - ev-1cd513f06f363c73
+    - ev-2c070d84e841bc45
+  next_validation: 收集 agy-at-home 仓库 README 与 issue/discussion 中关于沙箱配置、支持任务范围、Gemini 网页端条款依赖及用户实际使用反馈的公开记录。
+  market: ''
+  job: 开发者在终端或 Zed、T3 Code 等 ACP 客户端里处理代码修改任务时，希望把 Gemini 网页应用当作可调用工具的编码代理，并让代理发起的工具调用在自己控制的沙箱 MCP 服务器中执行。
+  job_en: Developers modifying code in a terminal or ACP client such as Zed or T3 Code want to use the
+    Gemini web app as a tool-calling coding agent while routing its tool calls through a sandboxed MCP
+    server they control.
+  pain: 公开材料只给出产品定位，未记录用户抱怨；从工作流结构推断，痛点是网页端 Gemini 无法直接读写本地代码、无法调用工具，而让代理在本地或云端直接执行命令又带来越权与环境污染风险，自行搭建协议桥接与隔离配置步骤繁琐。
+  pain_en: Public materials record no user complaints; inferred from workflow structure, the pain is that
+    the Gemini web app cannot read or write local code or call tools, while letting an agent run commands
+    directly risks overreach and environment contamination, and hand-building protocol bridging plus isolation
+    is tedious.
+  current_alternative: 开发者通常使用 IDE 内置编码助手或命令行代理，或手动复制粘贴 Gemini 网页输出再自行配置容器隔离。
+  current_alternative_en: Developers typically use built-in IDE coding assistants or command-line agents,
+    or manually copy Gemini web output and configure container isolation themselves.
+  usage_reason: 推断：agy-at-home 把 Gemini 网页应用接入 ACP 客户端，并把工具调用统一路由到自建沙箱 MCP 服务器，省去开发者自行编写桥接与隔离配置的步骤，因此重视执行隔离、又想复用网页端模型能力的开发者会在需要代理改代码时选择它。
+  usage_reason_en: 'Inference: agy-at-home connects the Gemini web app to ACP clients and routes tool
+    calls through a self-hosted sandboxed MCP server, removing the need to write bridging and isolation
+    setup, so developers who value execution isolation while reusing web-side model access would choose
+    it when an agent must edit code.'

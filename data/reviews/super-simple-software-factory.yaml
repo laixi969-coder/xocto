@@ -1057,3 +1057,45 @@
   usage_reason_en: 'Inference: versus hand-prompting, the product hands call order to a deterministic
     Python graph and bounds agents to nodes, removing the step of restating steps and checking overreach
     each run, so developers repeating the same repository task would choose it for repeat runs.'
+- id: req-full-super-simple-software-factory-2026-12-23
+  project_slug: super-simple-software-factory
+  level: full
+  reviewed_at: '2026-12-23T02:58:30Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“开发者在已有代码仓库里需要把编码代理的调用顺序固定下来时打开它：由确定性 Python 掌管流程编排，编码代理作为受约束的节点执行具体步骤，最终产出可重复运行的代理加代码工作流”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该项目的公开代码仓库 README、issue 与 discussion，确认是否有开发者报告在真实仓库中重复运行该工作流、替代了何种旧做法，以及人工确认与失败处理的实际记录。
+  market: ''
+  job: 开发者在已有代码仓库中反复执行多步编码代理任务（如生成、修改、校验代码）时，需要把代理的调用顺序、输入输出和人工确认点固定下来，使同一流程可重复运行并产出可核对的代码变更。
+  job_en: Developers running multi-step coding-agent tasks inside an existing repository need to fix the
+    call order, inputs/outputs, and human checkpoints so the same workflow can be re-run and produce verifiable
+    code changes.
+  pain: 编码代理每次调用结果不稳定、步骤顺序靠人记忆或临时提示词拼凑，重复执行同一任务时难以复现，出错后难以定位是哪一步偏离；公开材料未给出频率或代价的量化数据，此判断为工作流结构推理。
+  pain_en: Coding-agent runs are non-deterministic and step order is held in memory or ad-hoc prompts,
+    so repeating a task is hard to reproduce and failures are hard to attribute; no quantified frequency
+    or cost is public, so this is workflow-structural inference.
+  current_alternative: 开发者目前用一次性提示词、手工按顺序调用代理、或把步骤写进脚本/文档自行维护；公开材料未说明这些替代方式的具体使用情况。
+  current_alternative_en: Developers currently use one-off prompts, manually sequence agent calls, or
+    maintain steps in scripts/docs themselves; public materials do not describe actual usage of these
+    alternatives.
+  usage_reason: 推断：相较手工按顺序调用代理，产品用确定性 Python 掌管流程、把代理限制为受约束节点，从而把“记住并复现步骤顺序”这一步交给代码，使同一流程可重复运行、失败可定位到具体节点；需要稳定复跑多步代理任务的开发者会在重复执行同一类任务时选择它。
+  usage_reason_en: 'Inference: versus manually sequencing agent calls, deterministic Python owns the graph
+    and bounds agents as nodes, offloading step-order recall and reproducibility to code so the same workflow
+    re-runs and failures map to a specific node; developers who repeatedly run multi-step agent tasks
+    would choose it for that repeatability.'

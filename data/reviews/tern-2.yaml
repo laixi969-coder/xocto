@@ -118,3 +118,44 @@
     the step of copying paths and re-pasting context between windows; however, the candidate does not
     state which files it takes, what actions it performs, or what it delivers, so why users would choose
     it cannot be confirmed.'
+- id: req-full-tern-2-2026-12-23
+  project_slug: tern-2
+  level: full
+  reviewed_at: '2026-12-23T02:58:47Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 候选仅有一句定位，未说明现有终端加代理组合在哪一步造成负担，也无用户抱怨或替代行为证据，痛点与交付闭环均无法还原。
+    evidence_ids:
+    - ev-234b1353a3c09089
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 Stencil Labs 官方页面或 tern 仓库文档，确认工作区上下文的具体输入、执行动作与交付结果。
+  market: ''
+  job: 开发者在终端里切换项目时，希望把当前工作区的上下文接入命令行，让 AI 在已有项目环境中执行编码任务。
+  job_en: Developers switching projects in the terminal want the current workspace context wired into
+    the command line so an AI agent can run coding tasks inside the existing project environment.
+  pain: 公开材料只有一句产品定位，未说明现有终端加编码代理的组合在哪一步造成负担，也没有用户抱怨、workaround 或客户案例支撑痛点强度。
+  pain_en: Public material offers only a one-line positioning statement; it does not identify which step
+    of the existing terminal-plus-agent setup causes burden, and no user complaints, workarounds, or customer
+    cases support pain intensity.
+  current_alternative: 开发者通常用终端配合独立编码代理或编辑器内助手完成同一任务，但候选资料未描述这一旧流程的具体摩擦点。
+  current_alternative_en: Developers typically combine a terminal with a separate coding agent or an in-editor
+    assistant for the same task, but the candidate material does not describe the concrete friction in
+    that old workflow.
+  usage_reason: 推断：把工作区上下文直接接入终端可能减少在窗口间复制路径和上下文的动作，但缺少具体输入、执行动作与交付结果的证据，无法确认用户为何会选择它。
+  usage_reason_en: 'Inference: wiring workspace context into the terminal may reduce copying paths and
+    context between windows, but evidence on concrete inputs, actions, and delivered results is missing,
+    so why users would choose it cannot be confirmed.'

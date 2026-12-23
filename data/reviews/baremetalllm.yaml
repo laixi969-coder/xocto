@@ -40,3 +40,44 @@
   usage_reason_en: 'Inference: it boots the kernel straight into model inference, skipping the step of
     porting and starting a full OS, so embedded teams validating on-device deployment would try it; no
     user feedback or performance data supports this yet.'
+- id: req-full-baremetalllm-2026-12-23
+  project_slug: baremetalllm
+  level: full
+  reviewed_at: '2026-12-23T02:52:36Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它解决的是在无操作系统手机上直接运行大模型的需求，但公开材料只展示删除系统层这一技术动作，未说明不采用会失去什么、谁在什么场景下必须这样做；现有 Android/Linux 推理已能完成任务，属于技术自嗨风险。
+    evidence_ids:
+    - ev-a692c97ce0edf1a3
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪仓库 README 与 issue 中公开的推理速度、内存占用、复现步骤及用户反馈，以核验裸机推理是否形成可确定的交付结果。
+  market: ''
+  job: 嵌入式与端侧开发者在一台 POCO F3 手机上，不经过 Linux 或 Android，直接用 Rust 内核加载并运行 Qwen3.5 模型，以验证无操作系统的本地推理路径。
+  job_en: Embedded and on-device developers want to boot a POCO F3 phone without Linux or Android and
+    load Qwen3.5 directly from a Rust kernel, to test an OS-free local inference path.
+  pain: 公开材料只说明删除了操作系统层，未给出系统层占用内存、启动时间或推理链路难以隔离的具体痛点证据；从工作流结构推断，常规端侧推理需先移植 Linux 或 Android 运行时，确实多出系统层负担。
+  pain_en: The public material only states that the OS layer was removed and gives no concrete evidence
+    of memory, boot-time, or isolation pain; by workflow inference, conventional on-device inference requires
+    porting a Linux or Android runtime first, which does add an OS-layer burden.
+  current_alternative: 现有替代是在 Android 或 Linux 上运行 llama.cpp 等推理框架，或直接调用云端 API；这些做法都保留操作系统层，但已能完成端侧推理任务。
+  current_alternative_en: Current alternatives run frameworks such as llama.cpp on Android or Linux, or
+    call cloud APIs; these keep the OS layer but already complete the on-device inference task.
+  usage_reason: 推断：它把内核直接引导到模型推理，省去移植和启动完整系统的步骤，因此做裸机部署验证的嵌入式开发者会尝试；但公开材料没有用户反馈、性能数据或采用记录，无法证明这一选择会持续发生。
+  usage_reason_en: 'Inference: it boots the kernel straight into model inference, skipping the step of
+    porting and starting a full OS, so embedded developers validating bare-metal deployment would try
+    it; but public material has no user feedback, performance data, or adoption record to show this choice
+    persists.'

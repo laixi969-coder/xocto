@@ -40,3 +40,45 @@
   usage_reason_en: 'Inference: if it can answer discussion-related questions in real time, participants
     could reduce post-meeting lookups and interruptions; however, the material does not specify inputs
     or accuracy, so the reason to choose it is not yet established.'
+- id: req-full-callmd-2026-12-23
+  project_slug: callmd
+  level: full
+  reviewed_at: '2026-12-23T02:52:49Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 仅有一句定位，未说明会中提问解决什么具体痛点、频率与不采用后果；所引证据均为浏览器拨号工具，与会议内实时问答无关，无法还原旧流程与交付。
+    evidence_ids:
+    - ev-a9ef8f612b9a803f
+    - ev-bd59cde6fd715c3b
+    - ev-17995626d62b2029
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Call.md 官网或发布页中关于输入方式（音频或文本）、实时延迟、回答准确性与定价的公开说明。
+  market: ''
+  job: 会议参与者或销售在会议进行中，针对实时讨论内容向 Call.md 提问，获取即时回答以完成会中信息核对。
+  job_en: Meeting participants or salespeople ask Call.md questions about the live discussion during a
+    meeting to get immediate answers and complete in-meeting information checks.
+  pain: 公开材料只有一句定位，未说明会中信息核对的具体痛点、发生频率或不采用后果；现有证据全部指向浏览器拨号工具，与会议内实时问答无关。
+  pain_en: Public material is a single positioning line and does not specify the pain, frequency, or cost
+    of not doing in-meeting information checks; all cited evidence concerns browser calling tools unrelated
+    to live in-meeting Q&A.
+  current_alternative: 会后查看会议纪要，或会中手动搜索资料、询问同事。
+  current_alternative_en: Reviewing meeting notes afterward, or manually searching materials and asking
+    colleagues during the meeting.
+  usage_reason: 推断：若能在会中即时回答讨论相关问题，参与者可减少会后补查与打断讨论的步骤；但材料未说明输入方式、实时性与准确率，选择理由尚不成立。
+  usage_reason_en: 'Inference: if it could answer discussion-related questions in real time, participants
+    would reduce post-meeting lookups and interruptions; however, inputs, latency, and accuracy are unspecified,
+    so the reason to choose it is not established.'

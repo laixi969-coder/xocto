@@ -210,3 +210,45 @@
   usage_reason_en: The public evidence does not explain why any development team would choose this product;
     existing material only supports educators using an interactive whiteboard and cannot explain why development
     teams would select it.
+- id: req-full-openboard-2026-12-23
+  project_slug: openboard
+  level: full
+  reviewed_at: '2026-12-23T02:56:44Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 候选描述的是本地项目看板加 MCP 代理接口，但全部公开证据均指向 OpenBoard 教学白板，未出现任务管理、MCP 或开发团队使用的任何事实，连需求与痛点都无法从公开材料还原。
+    evidence_ids:
+    - ev-001ef1e40466415c
+    - ev-bbc3e150ce0ed79b
+    - ev-540b0659b82c5104
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 检索 openboard 项目自身的 公开代码仓库 仓库、README 与 MCP 相关 issue/discussion，确认是否存在本地任务看板与 MCP 服务器，并核对权限与同步规则文档。
+  market: ''
+  job: 开发团队在本地管理项目任务时，希望让 AI 代理通过 MCP 读取和更新任务状态，以减少手工同步看板与代理上下文的工作。
+  job_en: When managing project tasks locally, development teams want AI agents to read and update task
+    status through MCP, reducing manual syncing between boards and agent context.
+  pain: 公开材料没有提供任何用户痛点证据：没有用户反馈、issue、讨论或案例说明任务看板与 AI 代理之间缺少接口会造成什么具体负担。
+  pain_en: 'The public materials provide no user pain evidence: no user feedback, issues, discussions,
+    or cases show what specific burden the lack of an interface between task boards and AI agents causes.'
+  current_alternative: 公开材料未描述开发团队当前如何把任务传给 AI 代理，也未说明他们是否使用云端看板、复制粘贴或自定义脚本。
+  current_alternative_en: The public materials do not describe how development teams currently pass tasks
+    to AI agents, nor whether they use cloud boards, copy-paste, or custom scripts.
+  usage_reason: 推断：若产品确实提供本地任务库与 MCP 接口，代理可直接读写任务，省去手工复制和脚本维护；但公开证据全部指向 OpenBoard 教学白板，无法确认该产品能力存在，因此使用理由缺少事实支撑。
+  usage_reason_en: 'Inference: if the product truly provides a local task store and MCP interface, agents
+    could read and write tasks directly, removing manual copying and script maintenance; however, all
+    public evidence points to the OpenBoard teaching whiteboard, so the product capability cannot be confirmed
+    and the usage reason lacks factual support.'

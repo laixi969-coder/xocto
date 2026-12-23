@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-22</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-23</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>核验台通常人工比对照片来源，或分别使用人脸搜索和伪造检测工具，再自行汇总判断。</dd></div>
+      <div><dt>替代了什么</dt><dd>核验台通常人工比对照片来源与人物身份，或分别使用人脸搜索、活体检测和深度伪造检测工具，再自行汇总判断；仓库本身也显示其组件来自 FaceOnLive 等外部能力，说明旧做法是拼装多个现成工具。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是媒体核验从人工目检转向组合多种检测组件，但误判和供应商依赖是主要风险。切入可从需要照片来源核验的媒体或社区审核台入手，卖法可围绕核验结果与复核记录设计。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：py-toolbox 把人脸搜索、活体检测和深度伪造检测组件放进同一工具箱，减少核验台在多个工具间切换和手工汇总的步骤；需要快速筛查读者照片的媒体核验人员会因此选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集 py-toolbox 仓库的 README、issue 或发布说明，确认检测组件的判定阈值、误判处理方式以及人工确认环节。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：py-toolbox 把人脸搜索、活体检测和 AI/深度伪造检测组件收进同一个 Python 工具箱，核验台无需在多个工具间切换并手工汇总结果，可在照片进入发布流程前一次性得到多项检测输出；需要快速筛查读者投稿照片的媒体核验人员会因此选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 py-toolbox 仓库的 README、issue 与 release notes，确认检测组件的判定阈值、误判处理方式以及人工确认环节是否公开说明。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>媒体核验台编辑在读者投稿照片进入发布流程前，需要核验照片中的人脸是否盗用、是否为深度伪造，并据此决定是否放行。</p>
-      <p>读者照片可能盗用他人身份或由深度伪造生成，人工目检难以识别；核验台若分别调用人脸搜索、活体检测和伪造检测工具，还要自行汇总结果，增加操作负担。</p>
+      <p>媒体核验台在读者投稿照片进入发布流程前，需要判断照片中的人脸是否真实、是否盗用他人身份、是否为 AI 生成或深度伪造，从而决定是否放行。</p>
+      <p>公开仓库自述这是核验台在读者照片发布前使用的工具，说明存在发布前筛查环节；盗用照片与深度伪造靠人工目检难以识别，而人脸搜索、活体检测、伪造检测分散在不同工具中，逐个调用并自行汇总会增加核验台负担。这是基于产品说明的工作流结构推理，尚无用户抱怨或案例佐证。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决读者照片盗用或深度伪造难以人工识别、多工具切换的问题；旧做法是人工比对和分别调用工具。仓库自述为核验台在照片进入发布流程前使用的工具箱，结构上成立，但属工作流推理。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：py-toolbox 把人脸搜索、活体检测和深度伪造检测组件放进同一工具箱，减少核验台在多个工具间切换和手工汇总的步骤；需要快速筛查读者照片的媒体核验人员会因此选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集 py-toolbox 仓库的 README、issue 或发布说明，确认检测组件的判定阈值、误判处理方式以及人工确认环节。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决读者照片盗用或深度伪造难以人工识别、多工具分散调用的问题；仓库自述这是核验台在读者照片发布前使用的工具，旧做法是人工比对并分别调用检测工具。属工作流结构推理，尚无用户反馈佐证。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：py-toolbox 把人脸搜索、活体检测和 AI/深度伪造检测组件收进同一个 Python 工具箱，核验台无需在多个工具间切换并手工汇总结果，可在照片进入发布流程前一次性得到多项检测输出；需要快速筛查读者投稿照片的媒体核验人员会因此选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 py-toolbox 仓库的 README、issue 与 release notes，确认检测组件的判定阈值、误判处理方式以及人工确认环节是否公开说明。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,28 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决读者照片盗用或深度伪造难以人工识别、多工具切换的问题；旧做法是人工比对和分别调用工具。仓库自述为核验台在照片进入发布流程前使用的工具箱，结构上成立，但属工作流推理。</p>
+          <p>它解决读者照片盗用或深度伪造难以人工识别、多工具分散调用的问题；仓库自述这是核验台在读者照片发布前使用的工具，旧做法是人工比对并分别调用检测工具。属工作流结构推理，尚无用户反馈佐证。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仅有仓库自述和 65 个星标，缺少核验台的使用反馈、客户案例或部署记录，无法判断是否已进入实际审核流程。</p>
+          <p>仅有仓库自述与 65 个 star 的关注度，缺少核验台的使用反馈、客户案例或 issue 讨论，无法判断它是否已进入实际审核流程；关注度不能替代采用证据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源项目未披露付费路径，买方可能是媒体机构或审核平台，这是判断而非已验证事实；仓库自述未说明商业交付方式。</p>
+          <p>开源仓库未披露定价或付费路径，买方可能是媒体机构或审核平台，这是判断而非已验证事实；仓库嵌入 FaceOnLive 组件也提示可能存在上游授权成本。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>材料未说明检测组件的判定阈值、误判处理和人工确认环节，核验结果能否确定性交付仍缺公开依据。</p>
+          <p>材料未说明检测组件的判定阈值、误判处理、活体检测对静态投稿照片的适用性以及人工确认环节，核验结果能否确定性交付仍缺公开依据。</p>
         </article>
       </div>
     </details>
@@ -157,7 +157,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-22。未发现仅限该覆盖范围。 · 2026-12-22</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-23。未发现仅限该覆盖范围。 · 2026-12-23</p>
       </div>
     </div>
   </section>
@@ -226,7 +226,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%95%86%E4%B8%9A">
-        AI + 商业 共 777 个 →
+        AI + 商业 共 791 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +318,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4297 个案例 · 178 份生意判断</span>
+    <span>4399 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-23</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

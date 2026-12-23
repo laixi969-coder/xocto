@@ -41,3 +41,45 @@
   usage_reason_en: 'Inference: teams needing self-hosting or a customized interface might choose it, but
     the public material does not explain which step it removes compared with existing chat entry points,
     so the reason to choose it is not yet established.'
+- id: req-full-matty-2026-12-23
+  project_slug: matty
+  level: full
+  reviewed_at: '2026-12-23T02:55:49Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 公开材料仅说明它是面向桌面和网页的开源聊天客户端，未说明接收什么材料、执行什么动作、交付什么结果，也未说明替代哪一步旧流程或解决什么具体痛点，无法还原用户任务与不采用的后果。
+    evidence_ids:
+    - ev-1bc83312e71c98aa
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Matty 开源仓库的 README、部署文档与 issue/discussion，确认其具体工作流、输入输出与用户反馈。
+  market: ''
+  job: 桌面或网页用户打开 Matty 与模型对话，完成问答类任务；公开材料未说明它接收哪些材料、执行什么具体动作或交付什么结果。
+  job_en: Desktop or web users open Matty to converse with models for Q&A tasks; the public material does
+    not state what materials it takes in, what concrete actions it performs, or what output it delivers.
+  pain: 公开材料只说明它是开源聊天客户端，未说明它替代哪一步旧流程、解决什么具体痛点；仅能推断开源客户端可能回应数据自持或界面定制需求，但无用户抱怨或案例支撑。
+  pain_en: The public material only states it is an open-source chat client and does not say which old
+    workflow it replaces or what specific pain it solves; one can only infer that an open-source client
+    might address data ownership or interface customization needs, with no user complaints or cases to
+    support this.
+  current_alternative: 用户通常直接使用模型厂商的网页或桌面聊天入口，或自行部署开源前端；公开材料未说明 Matty 与这些旧做法的差异。
+  current_alternative_en: Users typically use model vendors' web or desktop chat entry points directly,
+    or self-deploy open-source front ends; the public material does not explain how Matty differs from
+    these existing approaches.
+  usage_reason: 推断：需要自托管或定制界面的团队可能选择它，但公开材料未说明相较现有聊天入口减少了哪一步负担或改善了哪项可核对结果，选择理由尚不成立。
+  usage_reason_en: 'Inference: teams needing self-hosting or a customized interface might choose it, but
+    the public material does not explain which step it removes or which verifiable result it improves
+    compared with existing chat entry points, so the reason to choose it is not yet established.'

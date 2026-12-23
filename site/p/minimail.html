@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-20</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-23</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未说明用户当前做法；按结构推理，替代方式是为每个 Gmail 账号分别注册 OAuth 应用、维护令牌并编写 API 调用，或使用通用邮件客户端但缺少 Agent 直接读写接口。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未记录用户现有做法；结构上可推断的替代是开发者自行编写 Gmail API 封装、逐账号完成 OAuth 授权，或使用普通邮件客户端人工切换账号。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势：AI Agent 需要读写邮件但各平台 API 碎片化，统一的 Agent-mail 操作层正在形成。切入：从&#39;给 Agent 一个多账号邮箱操作入口&#39;入手，面向电商客服、SaaS 支持等需要多账号邮件分诊的场景，按 Agent 任务量或坐席数收费。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较逐账号搭建接口，Minimail 在单一进程中统一管理多账号并供 Agent 直接读写，省去为每个账号重复配置 OAuth 与 API 调用的步骤，因此需要让 Agent 跨多个 Gmail 账号收发邮件的开发者会在接入阶段选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 公开代码仓库 仓库 riseandignite/minimail 的 README、issue 与 discussion，确认 Agent 交互协议、部署方式及实际使用反馈。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较逐账号自建接口，Minimail 把多账号管理与 Agent 读写收进单一进程，减少每个账号重复配置 OAuth 和封装 API 的步骤，因此需要让 Agent 跨多个 Gmail 账号收发的开发者会在新增账号或搭建 Agent 邮件能力时选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 公开代码仓库.com/riseandignite/minimail 的 README、部署文档与 issue/discussion，确认多账号 OAuth 配置方式、Agent 交互协议及是否有开发者报告实际部署与替代旧流程。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>AI Agent 开发者在让 Agent 同时收发多个 Gmail 账号邮件时，需要在单一进程中完成多账号授权、读取与发送，而不必为每个账号单独搭建 OAuth 与 API 调用。</p>
-      <p>公开仓库描述确认产品定位为“gmail client for multiple accounts and ai agents”，但未提供用户抱怨或案例；按工作流结构推理，逐账号配置 OAuth 与 API 调用是重复且易错的接入负担，不解决则每个新账号都要重走授权与接口搭建。</p>
+      <p>AI Agent 开发者在需要让 Agent 同时读写多个 Gmail 账号的邮件时，要在单一进程内接入多账号并完成收发，而不是为每个账号分别搭建 OAuth 与 API 调用。</p>
+      <p>公开仓库说明该产品面向多账号与 AI Agent 的 Gmail 客户端；按工作流结构推理，逐账号配置 OAuth 与 API 调用会带来重复的授权、令牌刷新和接口封装负担，且多账号状态分散，不解决则每个新账号都要重做接入。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决 AI Agent 开发者让 Agent 跨多个 Gmail 账号收发邮件时逐账号配置 OAuth 与 API 调用的重复负担；公开仓库描述确认多账号与 Agent 定位，痛点刚性来自不解决则每个账号都要重走授权与接口搭建，属工作流结构推理，尚无用户抱怨或案例佐证。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较逐账号搭建接口，Minimail 在单一进程中统一管理多账号并供 Agent 直接读写，省去为每个账号重复配置 OAuth 与 API 调用的步骤，因此需要让 Agent 跨多个 Gmail 账号收发邮件的开发者会在接入阶段选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 公开代码仓库 仓库 riseandignite/minimail 的 README、issue 与 discussion，确认 Agent 交互协议、部署方式及实际使用反馈。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决 AI Agent 跨多个 Gmail 账号收发邮件的需求，痛点是逐账号配置 OAuth 与 API 调用的重复负担；公开仓库确认产品定位，旧流程与不采用后果为工作流结构推理，尚无用户口述或案例佐证。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较逐账号自建接口，Minimail 把多账号管理与 Agent 读写收进单一进程，减少每个账号重复配置 OAuth 和封装 API 的步骤，因此需要让 Agent 跨多个 Gmail 账号收发的开发者会在新增账号或搭建 Agent 邮件能力时选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 公开代码仓库.com/riseandignite/minimail 的 README、部署文档与 issue/discussion，确认多账号 OAuth 配置方式、Agent 交互协议及是否有开发者报告实际部署与替代旧流程。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,37 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决 AI Agent 开发者让 Agent 跨多个 Gmail 账号收发邮件时逐账号配置 OAuth 与 API 调用的重复负担；公开仓库描述确认多账号与 Agent 定位，痛点刚性来自不解决则每个账号都要重走授权与接口搭建，属工作流结构推理，尚无用户抱怨或案例佐证。</p>
+          <p>它解决 AI Agent 跨多个 Gmail 账号收发邮件的需求，痛点是逐账号配置 OAuth 与 API 调用的重复负担；公开仓库确认产品定位，旧流程与不采用后果为工作流结构推理，尚无用户口述或案例佐证。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/riseandignite/minimail" target="_blank" rel="noopener">Minimail · 2026-12-04 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开仓库显示 124 个收藏，说明开发者社区注意到该项目，但收藏只反映关注度，不能证明目标用户已持续使用或形成共识；缺少 issue、discussion 或使用反馈说明谁在何种场景采用。</p>
+          <p>公开仓库显示约 124–125 个收藏，说明开发者社区注意到该项目，但收藏只反映关注度，缺少 issue、讨论或用户反馈证明目标开发者已持续将其用于多账号 Agent 邮件工作流。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/riseandignite/minimail" target="_blank" rel="noopener">Minimail · 2026-12-04 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>项目为开源仓库，公开材料未显示定价、付费主体或商业路径；钱可能来自开发者自用、企业集成或开源赞助，这是判断而非已验证事实，缺少定价页与采购记录。</p>
+          <p>项目为开源仓库，公开材料未见定价、付费主体或商业授权路径；钱可能来自开发者自用、企业支持或托管服务，但这只是判断，不是已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库描述确认产品定位，但未公开 Agent 交互协议、部署文档或可复现实测，无法核对多账号授权与读写能否稳定交付，也未见安全与人工边界说明。</p>
+          <p>公开仓库仅给出多账号与 AI Agent 的 Gmail 客户端定位，未见部署文档、Agent 交互协议或可复现实测，无法核对多账号授权、令牌安全与收发交付能否稳定发生。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/riseandignite/minimail" target="_blank" rel="noopener">Minimail · 2026-12-04 ↗</a>
+          </div>
         </article>
       </div>
     </details>
@@ -157,7 +166,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-20。未发现仅限该覆盖范围。 · 2026-12-20</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-23。未发现仅限该覆盖范围。 · 2026-12-23</p>
       </div>
     </div>
   </section>
@@ -241,7 +250,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E6%95%88%E7%8E%87">
-        AI + 效率 共 661 个 →
+        AI + 效率 共 676 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -333,7 +342,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4297 个案例 · 178 份生意判断</span>
+    <span>4399 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-23</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

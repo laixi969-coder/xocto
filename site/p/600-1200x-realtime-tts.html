@@ -83,30 +83,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-22</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-23</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>调用云端 TTS 接口或使用商业配音软件，按量付费并等待生成；也可用开源 KokoroTTS 原版在本地推理，但体积与速度更重。</dd></div>
+      <div><dt>替代了什么</dt><dd>调用云端 TTS 接口或使用商业配音软件，按字符计费并等待生成；也可用开源 Kokoro 等本地模型自行部署。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是语音合成从云端按量调用走向可在本地批量跑的小模型，成本与延迟同时下降。切入可从播客、短视频和有声书工作室的批量配音环节进入，按成片或按分钟交付，而不是卖模型调用。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较按量付费的云端调用，本地小模型把批量合成从排队计费变成一次性本地跑完，减少反复试听重跑的等待与费用，因此需要大量试听和重跑的内容团队会在意它；公开材料无用户反馈或付费证据。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪该项目的官方仓库或发布页，核验模型授权、导出格式与可复现的实时倍速实测结果。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较按量计费的云端接口，本地小模型把“提交—排队—计费”的循环变成一次本地批量跑完，使内容团队在需要大量试听和重跑时减少等待与费用；公开材料未给出用户反馈或付费证据。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集该工具的官方仓库或发布页，核验模型授权、导出格式与可复现的实时倍速实测结果。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
       <p>内容团队在批量制作配音时，把脚本批量转成语音并检查语速与发音。</p>
-      <p>公开材料只给出“0.7 MB、蒸馏 KokoroTTS”这一产品事实；痛点来自工作流推理：批量配音需反复试听与重跑，云端 TTS 按字符计费且排队，长脚本返工成本高。</p>
+      <p>公开材料只给出“0.7 MB、蒸馏 KokoroTTS、600–1200 倍实时”这一句产品自述，没有用户抱怨或案例；痛点来自工作流推理：批量配音需反复试听与重跑，云端按量计费与排队会放大每次重跑的成本。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决批量配音的等待与按量计费痛点：公开事实仅有“0.7 MB、蒸馏 KokoroTTS”，痛点与旧替代（云端 TTS 按字符计费、排队重跑）属工作流结构推理，交付为本地可试听音频，结构上成立。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较按量付费的云端调用，本地小模型把批量合成从排队计费变成一次性本地跑完，减少反复试听重跑的等待与费用，因此需要大量试听和重跑的内容团队会在意它；公开材料无用户反馈或付费证据。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪该项目的官方仓库或发布页，核验模型授权、导出格式与可复现的实时倍速实测结果。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决批量配音的等待与重跑成本：旧做法是按量调用云端 TTS，长脚本需反复重跑。公开材料仅有“0.7 MB 蒸馏 KokoroTTS”一句自述，痛点与交付闭环属工作流结构推理，非用户口述。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较按量计费的云端接口，本地小模型把“提交—排队—计费”的循环变成一次本地批量跑完，使内容团队在需要大量试听和重跑时减少等待与费用；公开材料未给出用户反馈或付费证据。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集该工具的官方仓库或发布页，核验模型授权、导出格式与可复现的实时倍速实测结果。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -114,28 +114,28 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决批量配音的等待与按量计费痛点：公开事实仅有“0.7 MB、蒸馏 KokoroTTS”，痛点与旧替代（云端 TTS 按字符计费、排队重跑）属工作流结构推理，交付为本地可试听音频，结构上成立。</p>
+          <p>它解决批量配音的等待与重跑成本：旧做法是按量调用云端 TTS，长脚本需反复重跑。公开材料仅有“0.7 MB 蒸馏 KokoroTTS”一句自述，痛点与交付闭环属工作流结构推理，非用户口述。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仅有产品页自述与英文生态早期信号，缺少内容团队实际采用、重复使用或公开评价的证据，无法确认共识已形成。</p>
+          <p>仅有产品页自述与一次中文市场覆盖检索（未发现相关公开资料），缺少内容团队实际采用、重复使用或社区讨论的公开证据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>未披露定价、模型授权与商业交付方式，买方可能是内容团队自建或开发者集成，收费路径不明，属判断而非已验证事实。</p>
+          <p>未披露定价、模型授权与导出格式，买方可能是内容团队或开发者自部署，收费路径不明；这是判断而非已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>600–1200 倍实时速度与 0.7 MB 体积为发布方自述，缺少可复现实测、音质对比与导出格式说明，承诺能否确定性交付未核验。</p>
+          <p>600–1200 倍实时与 0.7 MB 体积均为发布方自述，缺少可复现实测、音质对比与人工校对环节说明。</p>
         </article>
       </div>
     </details>
@@ -158,7 +158,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-22。未发现仅限该覆盖范围。 · 2026-12-22</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-23。未发现仅限该覆盖范围。 · 2026-12-23</p>
       </div>
     </div>
   </section>
@@ -227,7 +227,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=%E5%9F%BA%E7%A1%80%E5%B1%82">
-        基础层 共 488 个 →
+        基础层 共 498 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +319,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4297 个案例 · 178 份生意判断</span>
+    <span>4399 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-23</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

@@ -82,29 +82,29 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-22</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-23</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>企业可能用现有身份提供商、API 网关和人工审批分别管理人类账号与代理调用；候选材料未说明这些旧做法的具体缺口。</dd></div>
+      <div><dt>替代了什么</dt><dd>企业通常用现有身份提供商、API 网关（如 APISIX）与人工审批分别管理人类账号和代理调用，代理侧常以静态密钥或共享服务账号绕过统一授权；候选材料未说明这些旧做法在代理场景下的具体缺口。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是代理进入企业系统后，权限与调用审计从开发问题变成采购问题。切入可面向需要接入内部 API 的金融、医疗或制造企业，卖可审计的代理身份与网关治理；该候选尚未展示客户部署或收费路径。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：若项目能把代理身份、角色权限和网关调用审计放进同一套规则，安全工程师在代理接入内部 API 时可少做跨系统手工授权与事后排查，因此会在该场景选择它；实际效果尚无客户案例支持。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：若项目能把代理身份、角色权限、令牌交换与网关调用审计放进同一套规则，安全工程师在代理接入内部 API 时可省去跨系统手工授权与事后逐条排查，因此会在代理需要访问内部 API 或 MCP 工具时选择它；实际效果尚无客户案例支持。</dd></div>
       <div><dt>风险与下一步核验</dt><dd>收集 AI-IAM 的官方部署文档或客户案例，核验代理身份、令牌交换、网关审计及人工审批的实际交付方式。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>企业平台或安全工程师在把 AI 代理接入内部 API 时，需要为代理配置身份、角色权限和网关访问规则，并审计每次调用。</p>
-      <p>公开项目描述显示其面向人类与 AI 代理的身份、RBAC 和网关治理；据此推断，代理若沿用人工账号或静态密钥，权限范围、令牌交换和调用审计难以统一管理，这是工作流结构推理。</p>
+      <p>企业平台或安全工程师在把 AI 代理接入内部 API 与 MCP 工具时，需要为代理签发可区分的身份、限定角色与令牌交换范围、在网关层执行访问规则，并留下可审计的调用记录。</p>
+      <p>公开材料显示项目面向人类与 AI 代理的身份、RBAC 与网关治理，并涉及 OIDC/JWT、令牌交换与 API 密钥；据此推断，代理若沿用人工账号或长期静态密钥，权限范围、令牌交换与调用审计难以统一，越权调用和事后排查成本高。这是工作流结构推理，不是用户反馈。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决代理接入企业 API 时的身份、权限与调用审计问题；结构上能减少跨系统手工授权和排查，但具体交付仍待核验。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：若项目能把代理身份、角色权限和网关调用审计放进同一套规则，安全工程师在代理接入内部 API 时可少做跨系统手工授权与事后排查，因此会在该场景选择它；实际效果尚无客户案例支持。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决代理接入内部 API 时的身份、权限与调用审计问题；公开描述覆盖 OIDC/JWT、令牌交换与网关治理，结构上可减少跨系统手工授权与事后排查，属工作流推理，具体交付未核验。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：若项目能把代理身份、角色权限、令牌交换与网关调用审计放进同一套规则，安全工程师在代理接入内部 API 时可省去跨系统手工授权与事后逐条排查，因此会在代理需要访问内部 API 或 MCP 工具时选择它；实际效果尚无客户案例支持。</p></div>
         <div><span class="field-k">会改变判断的未知</span><p>收集 AI-IAM 的官方部署文档或客户案例，核验代理身份、令牌交换、网关审计及人工审批的实际交付方式。</p></div>
       </div>
       <div class="gate-audit">
@@ -113,14 +113,17 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决代理接入企业 API 时的身份、权限与调用审计问题；结构上能减少跨系统手工授权和排查，但具体交付仍待核验。</p>
+          <p>它解决代理接入内部 API 时的身份、权限与调用审计问题；公开描述覆盖 OIDC/JWT、令牌交换与网关治理，结构上可减少跨系统手工授权与事后排查，属工作流推理，具体交付未核验。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>材料只有项目描述和仓库关注度，没有企业采用、部署案例或用户反馈，不能证明持续使用。</p>
+          <p>仅有仓库描述与星标数（839→807），属关注度而非采用证据；缺少企业部署案例、用户反馈或持续使用记录，无法判断是否进入真实工作流。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/huizhi-ai" target="_blank" rel="noopener">AI-IAM · 2026-12-16 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -134,7 +137,7 @@
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>材料未说明令牌交换、密钥管理和网关审计的实际部署方式，也未说明高风险调用的审批与人工边界。</p>
+          <p>材料未说明令牌交换、密钥管理与网关审计的实际部署方式，也未说明高风险调用的审批与人工边界，承诺能否确定性交付尚不清楚。</p>
         </article>
       </div>
     </details>
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-22。未发现仅限该覆盖范围。 · 2026-12-22</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-23。未发现仅限该覆盖范围。 · 2026-12-23</p>
       </div>
     </div>
   </section>
@@ -187,11 +190,6 @@
         <span class="row-name">AI-IAM</span>
         <span class="row-desc">开源信息 · 候选材料称其为面向人类与 AI 代理的企业身份、RBAC 和网关治理项目，涉及 OIDC/JWT、令牌交换、API 密钥及 APISIX、MCP 网关；具体部署流程、交付物和人工审批边界仍待核验。</span>
         <span class="row-tail">2026-12-16</span>
-      </div></a></li>
-      <li><a href="https://openai.com/news/" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">openai.com</span>
-        <span class="row-desc">市场对照</span>
-        <span class="row-tail"></span>
       </div></a></li>
     </ul>
   </section>
@@ -231,7 +229,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=%E5%9F%BA%E7%A1%80%E5%B1%82">
-        基础层 共 488 个 →
+        基础层 共 498 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -323,7 +321,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4297 个案例 · 178 份生意判断</span>
+    <span>4399 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-23</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

@@ -1451,3 +1451,41 @@
     across two AIs removes the step where a model excuses flaws it already understands, and forces the
     attacker to reproduce paths without source knowledge; security engineers doing pre-release self-checks
     without budget for manual pentests would pick it.'
+- id: req-full-adversarial-testing-skill-2026-12-23
+  project_slug: adversarial-testing-skill
+  level: full
+  reviewed_at: '2026-12-23T02:51:21Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图让两个 AI 对打来测产品，但公开材料只有产品说明，未说明开发者当前如何做对抗性测试、不做的代价与频率，痛点强度无法确认。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该仓库的 README、issue 与 discussion，查找用户对盲测攻击是否发现真实漏洞、以及源码读取与攻击两路结果是否可复现的公开反馈。
+  market: ''
+  job: 开发者在发布前想用两个 AI 对打来测自己的产品：一个读源码、一个盲测当黑客，以找出安全与逻辑漏洞。
+  job_en: 'Developers want to pit two AIs against their product before release: one reads the source,
+    one attacks blind like a hacker, to surface security and logic flaws.'
+  pain: 公开材料只给出产品说明，未说明开发者当前如何做对抗性测试、不做的具体代价或发生频率；痛点强度无法从公开事实确认。
+  pain_en: Public materials only describe the product; they do not show how developers currently run adversarial
+    testing, the cost of skipping it, or how often it occurs, so pain intensity is unconfirmed.
+  current_alternative: 公开材料未说明现有替代方式，如人工渗透测试、静态扫描工具或单模型代码审查。
+  current_alternative_en: Public materials do not yet show how users complete this job today or what they
+    replace.
+  usage_reason: 推断：若它能自动完成源码阅读与盲测攻击两路并行，可省去人工组织红队测试的步骤；但公开材料没有用户反馈或案例支持这一选择动机。
+  usage_reason_en: 'Inference: if it runs source-reading and blind-attack passes in parallel, it could
+    save the step of manually organizing red-team testing; but no public user feedback or case supports
+    this motivation.'

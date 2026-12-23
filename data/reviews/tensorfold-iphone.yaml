@@ -461,3 +461,50 @@
   usage_reason_en: 'Inferred: compared with cloud chat that requires connectivity and uploads data, TensorFold
     runs inference on the 8 GB iPhone GPU locally, removing the connectivity and data-egress steps so
     users in offline or privacy-sensitive situations can get conversation results directly on-device.'
+- id: req-full-tensorfold-iphone-2026-12-23
+  project_slug: tensorfold-iphone
+  level: full
+  reviewed_at: '2026-12-23T02:58:47Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 iPhone 用户在无网或隐私敏感场景下与本地大模型对话的需求，痛点是云端方案需联网上传、敏感材料有外泄顾虑且手机本地部署门槛高；公开仓库显示 8 GB iPhone 可离线跑
+      Qwen4-35B，交付闭环可确定，属工作流结构推理。
+    evidence_ids:
+    - ev-5784a1038a8fe31d
+    - ev-cf78b1d3a12b29fc
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库有 444 个收藏，说明开发者社区注意到该项目，但收藏不等于目标用户持续使用；未见 issue、讨论或用户评价说明谁在何种场景实际使用。
+    evidence_ids:
+    - ev-5784a1038a8fe31d
+  - gate: model
+    status: insufficient
+    reason: 未见定价页、付费主体或单位经济；App 为 AGPL-3.0、引擎为 Apache 2.0，钱可能来自 to C 应用内付费或 to B 授权，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-5784a1038a8fe31d
+  - gate: truth
+    status: insufficient
+    reason: 公开材料仅称 preview，未见可复现的实测数据、部署文档或安全与人工边界说明，交付能否稳定发生尚缺公开证据。
+    evidence_ids:
+    - ev-5784a1038a8fe31d
+  next_validation: 追踪 tensorfold-iphone 仓库的 issue、discussion 与 release notes，确认实际使用场景、可复现实测结果及是否出现定价或付费入口。
+  market: ''
+  job: iPhone 用户在无网络或隐私敏感场景下（如飞行途中、涉密或敏感资料处理时），用语音或文字与本地运行的 Qwen4-35B 模型对话，完成问答与文本处理，且数据不出设备。
+  job_en: An iPhone user in offline or privacy-sensitive situations (in-flight, handling sensitive material)
+    chats by voice or text with a locally running Qwen4-35B model to get answers and process text without
+    data leaving the device.
+  pain: 公开材料未记录用户抱怨，但结构推理显示：云端对话需联网并上传内容，在无网环境不可用，在敏感材料场景存在数据外泄顾虑；8 GB 手机本地跑 35B 级模型通常需自行折腾推理栈，门槛高。
+  pain_en: Public materials record no user complaints, but structural inference shows cloud chat requires
+    connectivity and uploads content, failing offline and raising leakage concerns for sensitive material;
+    running a 35B-class model locally on an 8 GB phone normally requires hand-rolling an inference stack.
+  current_alternative: 公开材料未说明用户当前做法；结构推理下旧替代为云端聊天应用（需联网、内容上传）或放弃在手机上使用本地大模型。
+  current_alternative_en: Public materials do not state current practice; under structural inference the
+    old alternatives are cloud chat apps (online, content uploaded) or forgoing local LLMs on the phone.
+  usage_reason: 推断：相较云端聊天需联网并上传内容，TensorFold 把推理放在手机 GPU 上完成，用户无需联网、无需按量付费即可对话，敏感材料不出设备；隐私敏感或网络受限的 iPhone
+    用户会因此选择它。
+  usage_reason_en: 'Inference: unlike cloud chat that needs connectivity and uploads content, TensorFold
+    runs inference on the phone GPU so users chat without network or metered fees and sensitive material
+    stays on-device; privacy-sensitive or offline iPhone users would choose it for that.'

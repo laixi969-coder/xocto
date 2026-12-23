@@ -37,3 +37,40 @@
   usage_reason: 无法判断：缺少功能说明与交付描述，无法解释相较旧做法减少了哪一步负担。
   usage_reason_en: 'Cannot be judged: without a functional description or delivery account, there is no
     basis to explain which burden it reduces compared with prior practice.'
+- id: req-full-crypto-notes-2026-12-23
+  project_slug: crypto-notes
+  level: full
+  reviewed_at: '2026-12-23T02:53:39Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 仓库仅有名称与 867 星标，没有功能说明、文档或示例，读不出用户任务、痛点与交付结果，价值关无法成立。
+    evidence_ids:
+    - ev-2d0a47d0bc64a5ae
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集该仓库的 README、发布说明或示例文件，确认其输入、动作与交付结果。
+  market: ''
+  job: 无法确认：仓库只有名称与星标数据，没有说明谁会在什么情况下打开它、处理什么材料、要完成什么任务。
+  job_en: 'Unconfirmed: the repository provides only a name and star count, with no statement of who opens
+    it, in what situation, with what material, or to complete what task.'
+  pain: 无法确认：没有功能说明、使用文档或示例，读不出它替代哪一步旧做法或解决什么具体痛点。
+  pain_en: 'Unconfirmed: with no functional description, documentation, or examples, it is impossible
+    to read which prior step it replaces or what specific pain it addresses.'
+  current_alternative: 无法确认：材料未提及任何现有替代方式或旧流程。
+  current_alternative_en: 'Unconfirmed: the material mentions no existing alternative or prior workflow.'
+  usage_reason: 无法判断：缺少输入、动作与交付描述，无法解释相较旧做法减少了哪一步负担。
+  usage_reason_en: 'Cannot be judged: without a description of inputs, actions, and deliverables, there
+    is no basis to explain which burden it reduces compared with prior practice.'

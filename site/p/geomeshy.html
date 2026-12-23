@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-22</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-23</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未列出具体旧工具，但产品定位明确指向替代 Blender、GPU 渲染或图像生成服务等传统 3D 资产制作方式；用户当前可能通过人工建模或图像转 3D 流程完成。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未列出具体替代产品，但产品定位明确指向旧做法：使用 Blender 手工建模、依赖 GPU 的 3D 生成器或图像生成服务，再由人工整理导出。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势：3D 资产制作正从软件操作转向代码生成，去 GPU 化降低小团队门槛。切入：面向独立游戏工作室和 Unity/Unreal 开发者，做</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较依赖 Blender/GPU 或图像生成器的旧流程，GeoMeshy 让 AI 代理直接编写声明式或 Rhai 几何代码，并通过内置几何检查与 CPU 渲染验证后导出 GLB/OBJ/STL，减少环境配置与工具切换步骤；需要无 GPU 环境或希望 AI 代理直接产出可导入网格的开发者会在快速原型或静态资产场景选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 GeoMeshy 仓库的 issue、discussion 与 release 记录，查找目标用户报告的实际导出结果、引擎兼容性反馈或部署案例。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较旧做法，GeoMeshy 让 AI 代理直接编写声明式或 Rhai 代码，由 Rust 几何引擎在 CPU 上完成固定视角渲染、几何检查和 GLB/OBJ/STL 导出，省去启动 Blender、配置 GPU 或调用图像生成服务再转网格的步骤；需要无 GPU 环境、由代理自主产出静态资产的团队会因此选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 GeoMeshy 仓库的 issue 与 discussion，查找用户报告的实际导出案例、引擎兼容性反馈或替代旧流程的部署记录。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>游戏开发团队中的 3D 资产制作成员或使用 AI 代理的开发者，在需要快速产出可导入引擎的静态道具、建筑、地形等网格模型时，处理由 AI 代理编写的几何代码，完成可导出为 GLB/OBJ/STL 的 3D 模型。</p>
-      <p>公开材料显示，AI 代理在无指定工具时缺少可直接生成 3D 模型的代码化路径；传统流程依赖 Blender、GPU 或图像生成服务，存在环境门槛与工具链切换负担。这是从产品说明与工作流结构推断的痛点，尚无用户抱怨或案例直接佐证。</p>
+      <p>游戏开发团队中的 3D 资产制作者或 AI 代理，在需要批量产出可直接导入引擎的静态道具、建筑、地形等网格模型且没有指定工具时，用代码生成并导出 GLB/OBJ/STL 资产。</p>
+      <p>公开材料显示，AI 代理在无指定工具时缺少可直接调用的 3D 建模路径，传统流程依赖 Blender、GPU 或图像生成服务，存在工具链重、环境门槛高、代理难以自主完成几何交付的摩擦；这是基于产品说明与工作流的结构推理，尚无用户抱怨或采用数据。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决 AI 代理在无指定工具时生成可导入引擎的 3D 网格的需求，痛点在于传统流程依赖 Blender、GPU 或图像生成服务带来的环境与工具链负担；公开说明给出代码输入、几何检查、CPU 渲染与 GLB/OBJ/STL 导出的确定交付闭环，属工作流结构推理，尚无用户痛点直接证据。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较依赖 Blender/GPU 或图像生成器的旧流程，GeoMeshy 让 AI 代理直接编写声明式或 Rhai 几何代码，并通过内置几何检查与 CPU 渲染验证后导出 GLB/OBJ/STL，减少环境配置与工具切换步骤；需要无 GPU 环境或希望 AI 代理直接产出可导入网格的开发者会在快速原型或静态资产场景选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 GeoMeshy 仓库的 issue、discussion 与 release 记录，查找目标用户报告的实际导出结果、引擎兼容性反馈或部署案例。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决 AI 代理在无指定工具时生成游戏就绪 3D 网格的需求，痛点是传统流程依赖 Blender、GPU 或图像生成服务导致代理难以自主交付；公开说明给出代码输入、CPU 渲染、几何检查与 GLB/OBJ/STL 导出的闭环，属工作流结构推理，尚无用户痛点或采用数据。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较旧做法，GeoMeshy 让 AI 代理直接编写声明式或 Rhai 代码，由 Rust 几何引擎在 CPU 上完成固定视角渲染、几何检查和 GLB/OBJ/STL 导出，省去启动 Blender、配置 GPU 或调用图像生成服务再转网格的步骤；需要无 GPU 环境、由代理自主产出静态资产的团队会因此选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 GeoMeshy 仓库的 issue 与 discussion，查找用户报告的实际导出案例、引擎兼容性反馈或替代旧流程的部署记录。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,7 +113,7 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决 AI 代理在无指定工具时生成可导入引擎的 3D 网格的需求，痛点在于传统流程依赖 Blender、GPU 或图像生成服务带来的环境与工具链负担；公开说明给出代码输入、几何检查、CPU 渲染与 GLB/OBJ/STL 导出的确定交付闭环，属工作流结构推理，尚无用户痛点直接证据。</p>
+          <p>它解决 AI 代理在无指定工具时生成游戏就绪 3D 网格的需求，痛点是传统流程依赖 Blender、GPU 或图像生成服务导致代理难以自主交付；公开说明给出代码输入、CPU 渲染、几何检查与 GLB/OBJ/STL 导出的闭环，属工作流结构推理，尚无用户痛点或采用数据。</p>
           <div class="gate-links" aria-label="需求证据档">
             <a href="https://github.com/LucasLuchetta/GeoMeshy/tree/main" target="_blank" rel="noopener">github.com ↗</a>
           </div>
@@ -123,21 +123,24 @@
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开仓库有 240 个收藏，说明社区关注，但缺少目标用户持续使用、部署案例或反馈证据；关注度不能证明共识或工作流留存。</p>
+          <p>仓库有 254 个星标，说明开发者社区注意到该项目，但星标只反映关注度，不能证明目标游戏团队已持续采用或形成共识；公开材料缺少 issue、讨论或客户案例来确认谁在何种场景使用。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/LucasLuchetta/GeoMeshy" target="_blank" rel="noopener">GeoMeshy · 2026-12-06 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料未披露定价、付费主体或收入路径；开源仓库本身不说明谁付钱，这是商业证据缺口，不反推需求不存在。</p>
+          <p>公开材料未披露定价、付费主体或收入路径；作为开源仓库，可能的模式是免费开源加商业支持或托管服务，但这是判断而非已验证事实，缺少采购或付费记录。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>产品说明列出几何检查与 GLB/OBJ/STL 导出，但缺少可复现的公开测试、引擎兼容性报告或 issue 反馈来确认交付稳定性与人工边界。</p>
+          <p>产品说明列出几何检查与 GLB/OBJ/STL 导出，但公开材料没有可复现的导出质量、引擎兼容性或人工安全边界的验证结果，交付能否稳定发生仍缺证据。</p>
         </article>
       </div>
     </details>
@@ -160,7 +163,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-22。未发现仅限该覆盖范围。 · 2026-12-22</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-23。未发现仅限该覆盖范围。 · 2026-12-23</p>
       </div>
     </div>
   </section>
@@ -234,7 +237,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1262 个 →
+        AI + 开发 共 1298 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -326,7 +329,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4297 个案例 · 178 份生意判断</span>
+    <span>4399 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-23</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

@@ -41,3 +41,49 @@
   usage_reason_en: 'Inference: if the sandbox reduces environment risk when agents execute tools, developers
     would try it in scenarios needing isolated runs; however, the material gives no tool list or verifiable
     result, so the reason to choose it is not yet established.'
+- id: req-full-ai-manus-77-2026-12-23
+  project_slug: ai-manus-77
+  level: full
+  reviewed_at: '2026-12-23T02:52:00Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决代理调用多种工具并执行操作时的隔离运行需求，痛点是代理直接操作本机或生产环境的安全与可复现风险；公开材料仅给出沙箱通用代理这一事实，价值结构属工作流推理，尚无用户抱怨或旧流程记录。
+    evidence_ids:
+    - ev-95982951241d6487
+  - gate: consensus
+    status: insufficient
+    reason: 仓库获 46 星只反映关注度，公开材料没有开发者讨论、issue 或使用反馈，无法判断具体场景是否形成共识或持续采用。
+    evidence_ids:
+    - ev-95982951241d6487
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未披露定价、付费路径或商业交付方式，买方与收费模式均未知；钱可能来自企业自建部署或托管服务，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-95982951241d6487
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明支持的工具清单、沙箱隔离边界和人工确认环节，无法判断代理操作能否被确定性限制在沙箱内并产出可复现结果。
+    evidence_ids:
+    - ev-95982951241d6487
+  next_validation: 读取 Ai-Manus 仓库 README 与部署文档，确认支持的工具清单、沙箱隔离边界和人工确认机制。
+  market: ''
+  job: 开发者在需要让 AI 代理调用多种工具并执行操作时，用它部署一个隔离的通用代理运行环境，把代理的工具调用与操作限制在沙箱内完成。
+  job_en: Developers deploying a general-purpose agent runtime that calls multiple tools and performs
+    operations inside an isolated sandbox.
+  pain: 公开材料只称其为沙箱中的通用代理系统，未给出用户抱怨或旧流程记录；从工作流结构推断，代理直接操作本机或生产环境存在误操作与不可复现风险，而逐个工具自行搭建隔离环境也会增加配置负担。
+  pain_en: Public material only calls it a general-purpose agent system in a sandbox and gives no user
+    complaints or prior-workflow records; by workflow inference, letting agents operate directly on local
+    or production environments risks mis-operation and irreproducibility, and building isolation per tool
+    adds configuration burden.
+  current_alternative: 开发者通常使用现成的代理框架或自行编写脚本调用工具，并配合容器等方式隔离；公开材料未说明本系统相较这些做法的具体差异。
+  current_alternative_en: Developers typically use existing agent frameworks or write their own scripts
+    to call tools, often with containers for isolation; the public material does not state how this system
+    differs from those approaches.
+  usage_reason: 推断：相较自行用框架和脚本拼装隔离执行，产品把工具调用与操作执行收进同一沙箱运行环境，减少开发者逐项配置隔离的步骤，并让代理操作被限制在隔离边界内；需要让代理执行有副作用操作的开发者会在这种场景选择它。
+  usage_reason_en: 'Inference: compared with assembling isolated execution from frameworks and scripts,
+    the product puts tool calls and operation execution into one sandboxed runtime, removing per-tool
+    isolation setup steps and keeping agent actions inside an isolation boundary; developers whose agents
+    perform side-effecting operations would choose it in that situation.'

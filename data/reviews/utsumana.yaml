@@ -40,3 +40,47 @@
   usage_reason_en: 'Inference: Utsumana places translation and teaching prompts in the chat input flow,
     reducing switching between translation tools and the chat window and showing explanations on the spot;
     frequent cross-language chatters who want to learn while using it would choose it.'
+- id: req-full-utsumana-2026-12-23
+  project_slug: utsumana
+  level: full
+  reviewed_at: '2026-12-23T02:59:06Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决聊天时翻译与学习分离的需求：用户遇到不会的表达要在翻译工具、词典和聊天窗口间切换，翻译后也难沉淀为学习。公开材料仅有产品定位，价值判断属工作流结构推理，教学效果与具体交互尚未核验。
+    evidence_ids:
+    - ev-fc812ca4ed98e5d5
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有 公开资料 产品定位一句话，没有用户评价、采用规模、下载或持续使用证据，无法判断学习者是否真的把它留在聊天流程中。
+    evidence_ids:
+    - ev-fc812ca4ed98e5d5
+  - gate: model
+    status: insufficient
+    reason: 可能面向个人订阅或语言学习服务收费，但公开材料未披露定价、付费方或交付方式；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-fc812ca4ed98e5d5
+  - gate: truth
+    status: insufficient
+    reason: 尚未核验翻译准确性、教学提示是否贴合聊天语境，以及用户能否在键盘内完成输入与复习；公开材料未提供部署文档或实测结果。
+    evidence_ids:
+    - ev-fc812ca4ed98e5d5
+  next_validation: 收集 Utsumana 官方产品页或应用商店说明，核验其翻译输入流程、教学提示内容与定价。
+  market: ''
+  job: 语言学习者在用外语聊天、遇到不会表达的消息时，通过 Utsumana 键盘输入或翻译消息，同时看到表达讲解，完成即时沟通并积累词汇。
+  job_en: Language learners chatting in a foreign language use the Utsumana keyboard to input or translate
+    messages while seeing expression explanations, completing immediate communication and building vocabulary.
+  pain: 公开材料只给出产品定位，未披露用户抱怨；从工作流结构推断，聊天中遇到不会的表达时，用户需在翻译工具、词典与聊天窗口间切换，翻译结果也难沉淀为学习内容。
+  pain_en: Public material gives only the product positioning, with no user complaints; inferred from
+    workflow structure, learners facing an unfamiliar expression must switch among translation tools,
+    dictionaries, and the chat window, and translations rarely become retained learning.
+  current_alternative: 用户通常把消息复制到翻译应用或词典，再返回聊天窗口输入，学习内容另行记录；这是基于常见流程的推断，公开材料未直接描述。
+  current_alternative_en: Users typically copy messages into translation apps or dictionaries, return
+    to the chat window to type, and record learning content separately; this is inferred from common workflows,
+    not directly described in public material.
+  usage_reason: 推断：Utsumana 把翻译与教学提示放进聊天输入环节，省去复制到外部翻译工具再返回的步骤，并让用户在发送前当场看到表达解释；因此高频跨语言聊天且希望边用边学的人会在聊天场景中选择它。
+  usage_reason_en: 'Inference: Utsumana places translation and teaching prompts inside the chat input
+    flow, removing the copy-to-external-translator-and-return step and showing explanations before sending;
+    frequent cross-language chatters who want to learn while using it would choose it in chat situations.'

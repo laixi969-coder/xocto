@@ -454,3 +454,45 @@
     post, comment, and trend reading with stdlib only and no login, removing credential application and
     API adaptation steps, so agent developers needing quick X data access would choose it for prototypes
     or lightweight monitoring.'
+- id: req-full-muse-xkit-2026-12-23
+  project_slug: muse-xkit
+  level: full
+  reviewed_at: '2026-12-23T02:56:19Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开材料只描述免密钥抓取 X 帖文与趋势的能力，未说明用户具体痛点、发生频率、不解决的后果或当前替代方式，无法判断需求刚性。
+    evidence_ids:
+    - ev-c2a06e9f155b775e
+    - ev-f8e783a2b8f272fb
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该工具包仓库的 README、issue 与 discussion，确认实际使用场景、替代的旧流程及用户反馈。
+  market: ''
+  job: AI agent 开发者或社交媒体监控工程师在搭建需要读取 X 帖文、评论或热搜的 agent 时，引入这个 Python 工具包，把社交数据读取模块嵌入自己的管线。
+  job_en: AI agent developers or social media monitoring engineers building an agent that needs to read
+    X posts, comments, or trends integrate this Python toolkit to embed a social data reading module into
+    their pipeline.
+  pain: 公开材料未说明用户的具体痛点、发生频率或不解决的后果；仅从产品描述可推断凭证申请与接口适配是摩擦，但缺少用户抱怨或替代行为证据。
+  pain_en: Public materials do not state the specific user pain, frequency, or consequence of leaving
+    it unsolved; credential application and API adaptation can only be inferred as friction from the product
+    description, without user complaints or alternative-behavior evidence.
+  current_alternative: 公开材料未说明用户目前如何完成这项工作、它实际替代了什么；无法确认是官方 API、第三方抓取库还是手工维护脚本。
+  current_alternative_en: Public materials do not show how users complete this job today or what it replaces;
+    it is unclear whether the alternative is the official API, third-party scraping libraries, or hand-maintained
+    scripts.
+  usage_reason: 公开材料未说明用户相较原有做法为什么会选择它；免 API 密钥与仅用标准库是产品能力描述，不是用户选择动机的证据。
+  usage_reason_en: Public materials do not explain why users would choose it over their existing approach;
+    no API key and stdlib-only are product capability descriptions, not evidence of user motivation.

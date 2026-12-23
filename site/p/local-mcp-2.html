@@ -83,30 +83,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-22</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-23</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未说明现有替代；按结构推断，开发者通常为每个 AI 客户端单独配置 MCP 服务、用 ngrok 等隧道工具手工暴露本地端口，并自行编写脚本串联多个 agent。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未直接描述替代方案；按 MCP 生态的常见做法推断，开发者会为每个引擎单独配置 MCP 服务端、用 ngrok 一类隧道暴露本地端口，或自建中转服务来串联多个 agent。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>多 agent 编排正从实验走向生产，但跨平台隧道与无状态服务端仍是空白切口；若能在企业内多工具联动这一垂直场景跑出首个付费部署，即可验证是否有人愿为编排层买单。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较逐个客户端配置 MCP 与手工开隧道，LocalMCP 用一个本地运行时统一承载工具调用并内置隧道，减少重复配置和端口暴露的手工步骤，因此同时使用多个 AI 引擎、需要远程 agent 访问本地工具的开发者会在搭建编排环境时选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 LocalMCP 仓库的 issue 与 discussion，确认是否有开发者在具体多 agent 场景中部署、替代了何种旧流程，以及隧道与本地运行时的安全边界说明。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较逐引擎配置加自建隧道，产品把本地 MCP 运行时、隧道与跨 agent 调度收进一个桌面客户端，开发者不必为每个引擎重复配置服务端或自行维护中转，因此在需要让多个引擎共用本地工具、或从远端客户端调用本地能力时会选择它；此为工作流结构推理，尚无用户反馈佐证。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 LocalMCP 仓库的 issue 与 discussion，确认是否有开发者报告具体部署场景、替代的旧流程及隧道安全边界。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>AI 应用开发者在本地同时接入多个 AI 引擎与本地系统工具时，需要把各引擎的 MCP 工具调用统一到一个本地运行时，并通过隧道把本地服务暴露给远程 agent，完成跨 agent 的编排任务。</p>
-      <p>公开材料只给出产品定位（零服务器多 agent 编排、67+ AI 引擎、本地系统 MCP 运行时、智能隧道），未提供用户抱怨或案例；从工作流结构推断，痛点是每个引擎各自配置 MCP 服务、本地工具无法被远程 agent 调用、多 agent 之间缺少统一调度，导致重复配置与手工拼接。</p>
+      <p>AI 应用开发者在本地同时接入多个 AI 引擎与本地系统工具时，需要把各引擎的 MCP 工具调用统一编排，并让远端或跨设备客户端安全访问本地运行时，以完成多智能体任务。</p>
+      <p>公开说明显示产品主打“零服务器多智能体编排、67+ AI 引擎、本地系统 MCP 运行时与智能隧道”，据此推断旧做法的痛点是：每个引擎各自配置 MCP 服务、本地工具难以被远端客户端访问、跨引擎调度需自建中转，配置与维护负担落在开发者身上；公开材料未给出用户抱怨或频率数据。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决多 AI 引擎各自配置 MCP、本地工具无法被远程 agent 调用、跨 agent 缺少统一调度的问题；公开定位给出本地运行时与隧道交付路径，属工作流结构推理，尚无用户抱怨或案例佐证痛点强度。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较逐个客户端配置 MCP 与手工开隧道，LocalMCP 用一个本地运行时统一承载工具调用并内置隧道，减少重复配置和端口暴露的手工步骤，因此同时使用多个 AI 引擎、需要远程 agent 访问本地工具的开发者会在搭建编排环境时选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 LocalMCP 仓库的 issue 与 discussion，确认是否有开发者在具体多 agent 场景中部署、替代了何种旧流程，以及隧道与本地运行时的安全边界说明。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决多引擎共用本地 MCP 工具与跨 agent 调度的需求，痛点是逐引擎配置与自建隧道的维护负担；公开说明给出零服务器编排、本地运行时与隧道三项交付动作，结构上可确定交付，但属工作流推理，无用户痛点或采用证据。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较逐引擎配置加自建隧道，产品把本地 MCP 运行时、隧道与跨 agent 调度收进一个桌面客户端，开发者不必为每个引擎重复配置服务端或自行维护中转，因此在需要让多个引擎共用本地工具、或从远端客户端调用本地能力时会选择它；此为工作流结构推理，尚无用户反馈佐证。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 LocalMCP 仓库的 issue 与 discussion，确认是否有开发者报告具体部署场景、替代的旧流程及隧道安全边界。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -114,28 +114,37 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决多 AI 引擎各自配置 MCP、本地工具无法被远程 agent 调用、跨 agent 缺少统一调度的问题；公开定位给出本地运行时与隧道交付路径，属工作流结构推理，尚无用户抱怨或案例佐证痛点强度。</p>
+          <p>它解决多引擎共用本地 MCP 工具与跨 agent 调度的需求，痛点是逐引擎配置与自建隧道的维护负担；公开说明给出零服务器编排、本地运行时与隧道三项交付动作，结构上可确定交付，但属工作流推理，无用户痛点或采用证据。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://localmcp.net" target="_blank" rel="noopener">localmcp.net · 2026-12-03 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库星标从 338 增至 514 说明开发者社区持续关注，但星标只反映关注度，缺少 issue、讨论或部署记录证明目标用户已把它留在工作流中。</p>
+          <p>仓库星标从 369 升至 536，说明开发者社区持续关注，但星标只反映关注度，不能证明目标用户已把它留在工作流；缺少 issue、讨论或使用反馈说明谁在何种场景采用。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://localmcp.net" target="_blank" rel="noopener">localmcp.net · 2026-12-03 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源仓库无定价页与客户案例，付费方可能是企业开发者或开源赞助，这是判断而非已验证事实；缺少付费路径与单位经济证据。</p>
+          <p>公开材料无定价页、无客户案例，付费方可能是开源社区中的个人开发者或企业团队，属判断而非已验证事实；仅凭开源仓库无法确认收入路径与单位经济。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://localmcp.net" target="_blank" rel="noopener">localmcp.net · 2026-12-03 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料未提供可复现的部署文档、隧道安全边界或人工介入说明，承诺的零服务器编排与智能隧道能否稳定交付尚缺证据。</p>
+          <p>公开说明承诺零服务器编排与智能隧道，但缺少部署文档、可复现实测或安全边界说明，无法核对跨引擎调度与隧道暴露本地系统时的确定性与安全约束。</p>
         </article>
       </div>
     </details>
@@ -158,7 +167,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-22。未发现仅限该覆盖范围。 · 2026-12-22</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-23。未发现仅限该覆盖范围。 · 2026-12-23</p>
       </div>
     </div>
   </section>
@@ -227,7 +236,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1262 个 →
+        AI + 开发 共 1298 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +328,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4297 个案例 · 178 份生意判断</span>
+    <span>4399 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-23</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

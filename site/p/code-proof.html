@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-22</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-23</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>测试、静态分析工具、人工代码审查，或聘请形式化验证专家手工编写证明。</dd></div>
+      <div><dt>替代了什么</dt><dd>测试、静态分析工具与人工代码审查，或聘请形式化验证专家手工编写证明。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是形式化验证从学术工具走向真实代码库的缺陷检查；切入可先服务汽车、航空、医疗设备等安全关键软件团队，按项目或验证服务收费，但需核验证明覆盖率和工程可用性。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：若它能把 Lean 4 证明接入真实 C 代码检查，就减少手工编写证明和逐项审查这一步，适合需要可核验安全证据的团队；证明覆盖率和工程可用性尚未核验。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集 code-proof 仓库的 issue、讨论或可复现实测记录，核验证明覆盖范围与工程可用性。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较手工编写 Lean 证明和逐项人工审查，该 skill 以 agent 方式在真实 C 代码上自动查找缺陷并尝试生成不存在性证明，减少手工写证明这一步；需要可核验安全证据的团队会在提交前选择它。证明覆盖率与工程可用性尚未核验。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集 code-proof 仓库的 issue、discussion 或可复现实测记录，核验 Lean 4 证明对真实 C 代码的覆盖范围与工程可用性。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>安全关键系统的软件工程师在提交 C 代码前，把待提交的 C 代码交给该工具，用 Lean 4 查找缺陷并尝试证明缺陷不存在，以完成提交前的形式化检查。</p>
-      <p>公开材料只说明该工具用 Lean 4 查找真实代码中的缺陷并证明其不存在；测试和人工审查难以给出“某类缺陷不存在”的可核验结论，安全关键场景的验证成本高（结构推理）。</p>
+      <p>安全关键系统的软件工程师在提交 C 代码前，把待提交的 C 代码交给该 agentic skill，用 Lean 4 查找缺陷并尝试证明某类缺陷不存在，以产出可核验的证明作为提交依据。</p>
+      <p>公开材料只说明该工具用 Lean 4 查找缺陷并证明其不存在；据此推断，C 代码的缺陷检查长期依赖测试、静态分析和人工审查，这些手段难以给出“某类缺陷不存在”的可核验证据，安全关键场景的验证成本高。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决 C 代码缺陷检查与不存在性证明的需求，痛点是测试和人工审查难以给出可核验证明；这是基于产品说明的工作流结构推理，尚无用户反馈佐证。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：若它能把 Lean 4 证明接入真实 C 代码检查，就减少手工编写证明和逐项审查这一步，适合需要可核验安全证据的团队；证明覆盖率和工程可用性尚未核验。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集 code-proof 仓库的 issue、讨论或可复现实测记录，核验证明覆盖范围与工程可用性。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决 C 代码缺陷检查与不存在性证明的需求，痛点是测试与人工审查难以给出可核验证明；此为基于公开能力说明的工作流结构推理，非用户采用证据。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较手工编写 Lean 证明和逐项人工审查，该 skill 以 agent 方式在真实 C 代码上自动查找缺陷并尝试生成不存在性证明，减少手工写证明这一步；需要可核验安全证据的团队会在提交前选择它。证明覆盖率与工程可用性尚未核验。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集 code-proof 仓库的 issue、discussion 或可复现实测记录，核验 Lean 4 证明对真实 C 代码的覆盖范围与工程可用性。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,40 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决 C 代码缺陷检查与不存在性证明的需求，痛点是测试和人工审查难以给出可核验证明；这是基于产品说明的工作流结构推理，尚无用户反馈佐证。</p>
+          <p>它解决 C 代码缺陷检查与不存在性证明的需求，痛点是测试与人工审查难以给出可核验证明；此为基于公开能力说明的工作流结构推理，非用户采用证据。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/facebookresearch/code-proof" target="_blank" rel="noopener">code-proof · 2026-12-09 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库星标从 289 增至 532 只说明关注度上升，缺少用户反馈、采用案例或讨论证明工程师已在提交前工作流中使用它。</p>
+          <p>仓库星标从 388 增至 535 仅说明关注度上升，缺少用户反馈、issue 讨论或采用案例证明开发者已将其纳入工作流。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/facebookresearch/code-proof" target="_blank" rel="noopener">code-proof · 2026-12-09 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源仓库未披露定价、商业化路径或买方，无法判断收入来自企业支持、托管服务还是项目制验证；这是判断，不是已验证事实。</p>
+          <p>开源仓库未披露定价、企业支持或托管服务，买方可能是安全关键行业的企业团队，但付费路径属判断而非已验证事实。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/facebookresearch/code-proof" target="_blank" rel="noopener">code-proof · 2026-12-09 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>缺少可复现实测、证明覆盖范围或部署文档，无法确认它对真实 C 代码库的确定性交付与人工确认边界。</p>
+          <p>缺少可复现实测、证明覆盖范围与部署文档，无法确认对真实 C 代码库能否确定性交付可核验证明及人工确认边界。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/facebookresearch/code-proof" target="_blank" rel="noopener">code-proof · 2026-12-09 ↗</a>
+          </div>
         </article>
       </div>
     </details>
@@ -157,7 +169,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-22。未发现仅限该覆盖范围。 · 2026-12-22</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-23。未发现仅限该覆盖范围。 · 2026-12-23</p>
       </div>
     </div>
   </section>
@@ -226,7 +238,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1262 个 →
+        AI + 开发 共 1298 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +330,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4297 个案例 · 178 份生意判断</span>
+    <span>4399 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-23</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

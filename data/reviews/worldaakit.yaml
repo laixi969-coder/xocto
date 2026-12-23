@@ -465,3 +465,50 @@
     removing per-dimension setup and metric alignment so cross-model comparisons are directly checkable;
     research teams doing model selection or iteration comparisons would choose it when they need a one-shot
     side-by-side comparison.'
+- id: req-full-worldaakit-2026-12-23
+  project_slug: worldaakit
+  level: full
+  reviewed_at: '2026-12-23T02:59:39Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决世界模型选型时四类评测分散、口径不一的需求，痛点是重复搭脚本与结果难横向比较；公开说明已给出输入、四维测试与统一评分卡的交付闭环，属工作流结构推理，尚无用户痛点原话。
+    evidence_ids:
+    - ev-396df8a02a5969c3
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库收藏从 290 增至 570，说明开发者持续关注；但收藏只反映关注度，缺少 issue、讨论或客户案例证明目标研究员已将其用于持续评测。
+    evidence_ids:
+    - ev-396df8a02a5969c3
+    - ev-11230f4d2aa896c0
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或采购路径；按开源评测工具判断，钱可能来自研究机构或企业研发预算，也可能仅靠资助，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-396df8a02a5969c3
+  - gate: truth
+    status: insufficient
+    reason: 产品说明承诺四维标准测试与统一评分卡，但公开证据未包含可复现的评测结果、基准版本或人工复核边界，交付确定性尚缺实测支撑。
+    evidence_ids:
+    - ev-396df8a02a5969c3
+  next_validation: 追踪 WorldAAKit 公开仓库的 issue、discussion 与发布说明，确认是否有研究团队报告实际用于模型选型或迭代，并核对四维评测的可复现结果。
+  market: ''
+  job: 世界模型研究员或多模态 AI 工程师在选型或迭代一个待测世界模型时，需要处理视觉理解、视频生成、交互响应和机器人控制四类评测材料，完成跨维度横向对比并输出统一评分卡。
+  job_en: World model researchers or multimodal AI engineers, when selecting or iterating on a candidate
+    world model, need to process evaluation materials across visual understanding, video generation, interactive
+    response, and robotic control, then produce a unified scorecard for cross-dimension comparison.
+  pain: 公开产品说明显示，四类评测原本需要分别搭建独立脚本；工作流推理表明，这意味着同一模型要在多套基准间重复适配输入、汇总口径不一致，选型结论难以横向比较。
+  pain_en: The public product description shows that the four evaluation dimensions originally required
+    separate scripts; workflow reasoning indicates this means the same model must be re-adapted across
+    multiple benchmarks with inconsistent aggregation, making selection conclusions hard to compare.
+  current_alternative: 公开材料未列出具体竞品，但产品说明本身指向的旧做法是为视觉理解、视频生成、交互响应和机器人控制分别维护独立评测脚本，再人工拼接结果。
+  current_alternative_en: 'Public materials do not name specific competitors, but the product description
+    itself points to the old approach: maintaining separate evaluation scripts for visual understanding,
+    video generation, interactive response, and robotic control, then manually stitching results together.'
+  usage_reason: 推断：相较分别维护多套脚本，WorldAAKit 接收一个待测模型后自动运行四个维度的标准测试集并输出统一评分卡，减少了逐套适配输入和人工汇总口径的步骤，因此需要在同一口径下横向比较多个世界模型的研究团队会在选型或迭代时选择它。
+  usage_reason_en: 'Inference: compared with maintaining multiple separate scripts, WorldAAKit takes one
+    candidate model, automatically runs standard test sets across four dimensions, and outputs a unified
+    scorecard, reducing per-benchmark input adaptation and manual aggregation; research teams that need
+    to compare multiple world models under one rubric would choose it during selection or iteration.'

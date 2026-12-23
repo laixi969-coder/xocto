@@ -40,3 +40,46 @@
   usage_reason_en: 'Inference: unlike manual shutdown or scheduled scripts, Hinode pauses automatically
     while keeping the environment, removing dependency reinstalls and idle-instance watching, so independent
     developers who repeatedly pause and resume training would choose it during debugging.'
+- id: req-full-hinode-2026-12-23
+  project_slug: hinode
+  level: full
+  reviewed_at: '2026-12-23T02:55:13Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 候选仅有一句定位，所引证据全部是铁板烧餐厅与太阳观测卫星，与 GPU 环境保留和空闲暂停无关，无法从公开事实还原用户任务、痛点与不采用后果。
+    evidence_ids:
+    - ev-94e5241e1a159826
+    - ev-9ade278c87f8d2e2
+    - ev-3c9a7e23b6acefe5
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Hinode 官方产品页与文档，核对 GPU 环境保留、空闲暂停触发条件、恢复流程与计费方式。
+  market: ''
+  job: 机器学习工程师在训练或调试模型时，需要保留已配置好的 GPU 环境并在空闲时停止计费。
+  job_en: Machine learning engineers training or debugging models need to keep a configured GPU environment
+    and stop billing when idle.
+  pain: 公开材料未提供任何关于 GPU 环境重配耗时或空闲计费浪费的用户证据；现有证据全部指向同名日式铁板烧餐厅与日本太阳观测卫星，与候选定位无关。
+  pain_en: No public evidence supports the pain of GPU environment reconfiguration or idle billing waste;
+    all collected evidence concerns a same-named teppanyaki restaurant and a Japanese solar satellite,
+    unrelated to the candidate positioning.
+  current_alternative: 公开材料未记录任何现有替代方式；只能从候选定位推测为手动开关实例、定时脚本关机或云厂商按需实例加自存镜像，但无证据支撑。
+  current_alternative_en: No current alternative is documented in the public material; only an unsupported
+    inference from the positioning suggests manual instance toggling, scheduled shutdown scripts, or on-demand
+    cloud instances with self-saved images.
+  usage_reason: 推断：若产品真能保留环境并自动暂停，可省去重装依赖与盯守空闲实例的步骤；但公开材料未提供任何产品文档、用户反馈或案例，无法确认这一因果链。
+  usage_reason_en: 'Inference: if the product truly preserves environments and auto-pauses, it would remove
+    dependency reinstalls and idle-instance watching; however, no product docs, user feedback, or cases
+    exist publicly to confirm this causal chain.'

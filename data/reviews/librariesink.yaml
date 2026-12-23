@@ -42,3 +42,45 @@
     catalog, it removes the step of typing each title and author by hand, which would attract collectors
     with large libraries and frequent duplicate purchases; the candidate material does not confirm this
     action and no user feedback supports the motive.'
+- id: req-full-librariesink-2026-12-23
+  project_slug: librariesink
+  level: full
+  reviewed_at: '2026-12-23T02:55:32Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决藏书者记不清已有书、重复购买的问题，但公开材料只有一句定位，未说明录入动作、交付形态与不采用的后果，痛点强度无法从事实判断。
+    evidence_ids:
+    - ev-5aa0a78bb63e0514
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 抓取 Libraries.ink 官网的功能说明页与定价页，确认是否提供拍照或扫码录入、AI 识别与人工校对流程，以及是否有可归因到该产品的用户评价或使用数据。
+  market: ''
+  job: 藏书者在整理家中实体书时，把书名与作者录入清单，形成可检索的个人藏书目录，并在买书或借书前查询已有藏书以避免重复购入。
+  job_en: Book owners catalog their physical books at home by entering titles and authors into a searchable
+    list, and check that list before buying or borrowing to avoid duplicates.
+  pain: 公开材料只有一句定位“你拥有的书的家”，没有任何用户抱怨、评价或行为记录；实体书多后记不清已有书、重复购买这一痛点属于结构推理，强度未被公开事实支持。
+  pain_en: The only public material is the one-line positioning 'a home for the books you own'; no user
+    complaints, reviews or behavior records exist. The pain of losing track of a large collection and
+    buying duplicates is a structural inference, not supported by public facts.
+  current_alternative: 候选材料未提供任何替代方式证据；按常识推断为纸质清单、Excel 表格、通用扫码 App 或豆瓣等平台的“已读”标记，但这些均无本项目证据引用。
+  current_alternative_en: The candidate material provides no evidence of alternatives; by common knowledge
+    these would be paper lists, Excel spreadsheets, generic barcode-scanning apps or read-status markers
+    on book platforms, but none is cited by project evidence.
+  usage_reason: 推断：若产品能把拍书架或扫条码直接转成可检索目录，就省去逐本手打书名作者这一步，藏书量大、重复购入频繁的藏书者会因此选择它；但材料未说明录入动作与交付形态，动机无用户反馈支持。
+  usage_reason_en: 'Inference: if the product turns a shelf photo or barcode scan into a searchable catalog,
+    it removes the step of typing each title and author by hand, which would attract collectors with large
+    libraries and frequent duplicate purchases; the material does not describe the input action or deliverable,
+    and no user feedback supports the motive.'

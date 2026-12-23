@@ -83,21 +83,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-22</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-23</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未记录任何现有替代方式；从任务结构看，工程师通常继续在 KiCad 等 EDA 软件中手工编辑，AI 辅助多停留在对话窗口并靠人工复制设计信息，但这只是推断，无引用支撑。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未记录用户当前如何完成同类任务。KiCad 本身是开源 EDA 工具，但材料没有说明工程师在 AI 辅助改版时是否依赖手工复制粘贴、脚本导出或其他替代方式。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>解决问题，但需求刚性不足</strong>
         <p>趋势是 AI 代理开始接入 EDA 这类专业工程软件，而不只是写代码。切入可从中小硬件团队或独立工程师的 KiCad 工程入手，卖代理辅助的检查与改版服务，而非再做一个通用 PCB 工具。</p></dd></div>
-      <div><dt>使用理由</dt><dd>无法给出有依据的使用理由：材料未说明 kelvin 实际能完成哪些编辑动作、MCP 服务器暴露哪些能力，也未说明相较手工编辑减少了哪一步负担，因此无法判断哪类用户会在什么情况下选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>抓取 kelvin 项目自身的仓库 README、release 说明与 issue/discussion，确认其实际支持的 KiCad 10 读写与 MCP 编辑动作，替换当前误配的温度单位词条证据。</dd></div>
+      <div><dt>使用理由</dt><dd>无法从公开证据判断用户为何会选择它。材料没有用户反馈、客户案例或可核对的交付结果，无法说明相较现有 KiCad 手工流程，kelvin 具体减少了哪一步负担或改善了哪项结果。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集 kelvin 官方仓库的 README、issue 与 discussion，确认 MCP 服务器实际支持的编辑动作、KiCad 10 工程读写范围及用户反馈。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>硬件工程师在修改或新建电路板设计时，打开并编辑 KiCad 10 工程文件，完成原理图与版图调整并保存回原格式；或在让 AI 代理协助检查、修改设计时，通过 MCP 服务器把工程数据交给代理处理。</p>
-      <p>公开材料未提供任何用户痛点证据：现有证据全部是“开尔文”温度单位的百科与词典条目，与 PCB 设计无关，无法说明工程师在改版或 AI 辅助检查中具体卡在哪一步。</p>
+      <p>硬件工程师在修改或新建电路板设计时，打开并编辑 KiCad 10 工程文件，完成原理图与版图调整并保存回原格式；或在让 AI 代理协助检查、修改电路板设计时，通过 MCP 服务器把工程数据交给代理处理。</p>
+      <p>公开材料未提供任何用户痛点证据。候选摘要只说明产品能读写 KiCad 10 工程并提供 MCP 服务器，属于产品能力描述，不能证明工程师在改版或 AI 辅助检查中确实遇到格式封闭、手工搬运信息等痛点。</p>
       <strong>值得拆解</strong>
     </details>
 
@@ -105,8 +105,8 @@
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">公开事实</span><p>硬件工程师在修改电路板设计时打开 kelvin，它读取并保存 KiCad 10 工程文件，让用户编辑原理图与版图；同时提供 MCP 服务器，把工程数据交给 AI 代理处理。具体编辑流程与交付结果仍待核验。</p></div>
-        <div><span class="field-k">工作流推理</span><p>无法给出有依据的使用理由：材料未说明 kelvin 实际能完成哪些编辑动作、MCP 服务器暴露哪些能力，也未说明相较手工编辑减少了哪一步负担，因此无法判断哪类用户会在什么情况下选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>抓取 kelvin 项目自身的仓库 README、release 说明与 issue/discussion，确认其实际支持的 KiCad 10 读写与 MCP 编辑动作，替换当前误配的温度单位词条证据。</p></div>
+        <div><span class="field-k">工作流推理</span><p>无法从公开证据判断用户为何会选择它。材料没有用户反馈、客户案例或可核对的交付结果，无法说明相较现有 KiCad 手工流程，kelvin 具体减少了哪一步负担或改善了哪项结果。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集 kelvin 官方仓库的 README、issue 与 discussion，确认 MCP 服务器实际支持的编辑动作、KiCad 10 工程读写范围及用户反馈。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -158,7 +158,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-22。未发现仅限该覆盖范围。 · 2026-12-22</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-23。未发现仅限该覆盖范围。 · 2026-12-23</p>
       </div>
     </div>
   </section>
@@ -184,13 +184,8 @@
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://trykelvin.app/" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">kelvin</span>
-        <span class="row-desc">开源信息 · 硬件工程师在修改电路板设计时打开 kelvin，它读取并保存 KiCad 10 工程文件，让用户编辑原理图与版图；同时提供 MCP 服务器，把工程数据交给 AI 代理处理。具体编辑流程与交付结果仍待核验。</span>
-        <span class="row-tail">2026-12-04</span>
-      </div></a></li>
-      <li><a href="https://en.wikipedia.org/wiki/Kelvin" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">en.wikipedia.org</span>
+      <li><a href="https://en.m.wikipedia.org/wiki/Kelvin" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">en.m.wikipedia.org</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
       </div></a></li>
@@ -204,8 +199,13 @@
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
       </div></a></li>
-      <li><a href="https://en.m.wikipedia.org/wiki/Kelvin" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">en.m.wikipedia.org</span>
+      <li><a href="https://trykelvin.app/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">kelvin</span>
+        <span class="row-desc">开源信息 · 硬件工程师在修改电路板设计时打开 kelvin，它读取并保存 KiCad 10 工程文件，让用户编辑原理图与版图；同时提供 MCP 服务器，把工程数据交给 AI 代理处理。具体编辑流程与交付结果仍待核验。</span>
+        <span class="row-tail">2026-12-04</span>
+      </div></a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Kelvin" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">en.wikipedia.org</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
       </div></a></li>
@@ -257,7 +257,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1262 个 →
+        AI + 开发 共 1298 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -349,7 +349,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4297 个案例 · 178 份生意判断</span>
+    <span>4399 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-23</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

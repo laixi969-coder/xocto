@@ -41,3 +41,44 @@
   usage_reason_en: 'Inference: if the product delivers reproducible agent-bypass test results and hardening
     advice, security teams could add agent-scenario checks beyond routine scans; however, the materials
     do not describe the actions or deliverable, so the reason to choose it is not yet established.'
+- id: req-full-assess-2026-12-23
+  project_slug: assess
+  level: full
+  reviewed_at: '2026-12-23T02:52:32Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决 AI 代理绕过网站防护的评估需求，但公开材料只有一句标题，未说明输入、检测动作、交付物与不评估的后果，无法确认痛点刚性与交付确定性。
+    evidence_ids:
+    - ev-dbe9b96afeab313d
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 assess 的官网定价、客户案例、公开部署文档及 issue/discussion，补足价值闸门证据。
+  market: ''
+  job: 网站安全负责人或运维人员在 AI 代理可能被用于探测、绕过站点防护时，需要判断现有 WAF、限流、人机校验等防护能否被代理绕过，并据此排出加固顺序。
+  job_en: Website security leads or operators, when AI agents may be used to probe or bypass site defenses,
+    need to judge whether existing WAF, rate limiting and bot checks can be bypassed and set hardening
+    priorities.
+  pain: 公开材料只有一句标题，未说明团队在 AI 代理场景下具体卡在哪一步、不评估会付出什么代价；现有安全测试是否已覆盖代理行为也无从判断。
+  pain_en: Public material is a single headline; it does not show which step teams are stuck on with AI
+    agents or what failing to assess costs, nor whether existing security testing already covers agent
+    behavior.
+  current_alternative: 公开材料未披露用户当前如何完成该评估，无法确认是通用渗透测试、漏洞扫描器还是人工验证。
+  current_alternative_en: Public material does not disclose how users currently perform this assessment,
+    so it is unknown whether they rely on penetration tests, scanners or manual checks.
+  usage_reason: 推断：若产品能对站点执行可复现的代理绕过测试并给出加固建议，安全团队可在常规扫描之外补上代理场景检查；但材料未说明输入、检测动作与交付物，选择理由尚不成立。
+  usage_reason_en: 'Inference: if the product ran reproducible agent-bypass tests against a site and returned
+    hardening advice, security teams could add agent-scenario checks beyond routine scans; but inputs,
+    test actions and deliverables are undisclosed, so the reason to choose it is not established.'

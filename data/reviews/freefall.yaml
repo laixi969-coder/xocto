@@ -375,3 +375,53 @@
   usage_reason_en: 'Inference: compared with manual clicking or pre-written scripts, freefall reads the
     screen and clicks directly from voice commands, removing step-by-step flow configuration and manual
     navigation for users who handle frequent interface operations without maintaining scripts.'
+- id: req-full-freefall-2026-12-23
+  project_slug: freefall
+  level: full
+  reviewed_at: '2026-12-23T02:54:51Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决跨应用重复点击与界面导航的负担：用户语音下达指令，代理读屏并规划点击按键，替代手动逐步操作；发送、删除、支付前先询问。此为工作流结构推理，具体支持的应用范围与交付稳定性尚无公开验证。
+    evidence_ids:
+    - ev-10834de4cc97923f
+    - ev-6b36a298b6036774
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料仅有产品自述与安装说明，未出现用户评价、客户案例或采用数据，无法判断是否形成持续使用；关注度不等于采用。
+    evidence_ids:
+    - ev-efafb554d8d54acc
+    - ev-6b36a298b6036774
+  - gate: model
+    status: insufficient
+    reason: 项目为 MIT 许可的免费开源软件，未披露定价或付费路径；可能的收入来自企业支持或托管服务，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-fd2e8e139289ce65
+    - ev-9d9a9d3214ef52aa
+  - gate: truth
+    status: insufficient
+    reason: 产品承诺在发送、删除、支付前询问，但公开材料未说明误点击处理、权限边界与失败恢复机制，交付确定性缺少可核对证据。
+    evidence_ids:
+    - ev-afcc2b279a9b6322
+    - ev-1b774d0713557cfc
+  next_validation: 收集 freefall 仓库的 issue 与 discussion，核验用户报告的实际跨应用操作场景、误点击频率及发送/删除/支付前确认机制的执行情况。
+  market: ''
+  job: macOS 用户在处理跨应用任务时（如把邮件内容整理进表格、在多个窗口间搬运信息），用语音或文字下达指令，让代理读取当前屏幕并规划点击与按键，完成原本需要自己逐步操作的任务。
+  job_en: macOS users handling cross-app tasks (e.g. moving email content into a spreadsheet, shuttling
+    data between windows) issue voice or text commands so an agent reads the current screen, plans clicks
+    and keystrokes, and completes work they would otherwise do step by step.
+  pain: 跨应用操作需要在多个窗口间切换、记住界面路径并重复点击，步骤繁琐且容易点错；公开材料未提供用户抱怨或误操作数据，此痛点来自对任务结构的推理。
+  pain_en: Cross-app work requires switching windows, remembering interface paths and repeating clicks,
+    which is tedious and error-prone; public materials contain no user complaints or error data, so this
+    pain is inferred from task structure.
+  current_alternative: 手动逐步点击界面，或使用快捷键、AppleScript、RPA 等自动化工具预先配置固定流程；这些方案对界面变化和一次性任务不灵活。
+  current_alternative_en: Manual step-by-step clicking, or automation tools such as shortcuts, AppleScript
+    and RPA configured in advance for fixed flows; these are inflexible when interfaces change or tasks
+    are one-off.
+  usage_reason: 推断：相较手动点击或预先编写脚本，freefall 通过读屏后直接规划点击与按键，省去逐条配置流程和手动导航的步骤；对不愿维护脚本、又常遇到一次性跨应用任务的用户，语音下达即可触发执行，且发送、删除、支付前会先询问，降低误操作顾虑。
+  usage_reason_en: 'Inference: compared with manual clicking or pre-written scripts, freefall reads the
+    screen and plans clicks and keystrokes directly, removing flow configuration and manual navigation;
+    users who avoid maintaining scripts but face one-off cross-app tasks can trigger execution by voice,
+    and the ask-before-send/delete/pay step lowers mis-click concerns.'

@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-22</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-23</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>美术手工在 Blender 中建模与摆放资产，或购买现成资产包后自行调整；公开材料未记录这些旧做法的具体使用情况。</dd></div>
+      <div><dt>替代了什么</dt><dd>美术在 Blender 中手工建模与摆放资产，或购买现成资产包后自行调整，再决定是否导入 Unreal Engine。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是 3D 场景搭建正从手工摆放资产转向“一张参考图进、可编辑场景出”的代理式流程。切入可从游戏外包与影视预演团队的环境美术环节进入，按场景或镜头交付，而不是卖通用生成工具；开源仓库本身尚无付费与采用证据。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较手工从零搭建，该工作流让 agent 直接依据参考图生成可编辑场景，减少初始摆放与建模的起步负担，因此前期概念阶段的美术可能选择它；尚无用户反馈证实这一动机。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集该仓库的 issue、讨论或可复现实测，核验从参考图生成 Blender 场景的质量与 Unreal Engine 导出可用性。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较手工从零搭建，该工作流让 AI agent 直接依据参考图在 Blender 中生成可编辑场景，减少初始摆放与建模的起步负担，因此前期概念阶段的美术可能选择它；尚无用户反馈证实这一动机。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集该仓库的 issue、discussion 或可复现实测，核验从参考图生成 Blender 场景的质量与 Unreal Engine 导出可用性。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
       <p>游戏或影视环境美术在前期概念阶段拿到一张参考图后，需要在 Blender 中搭出可继续编辑的写实 3D 场景，用于镜头预演或关卡原型，并视情况导出到 Unreal Engine 继续制作。</p>
-      <p>公开材料只说明工作流可从一张参考图生成完整写实环境；从零摆放地形、建筑与道具的耗时属于工作流结构推理，尚无用户抱怨或案例直接佐证。</p>
+      <p>公开材料只说明工作流从一张参考图生成完整写实环境；从零摆放地形、建筑与道具的耗时属于工作流结构推理，尚无用户抱怨或案例直接佐证。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决参考图到可编辑 3D 场景的起步搭建需求，痛点是从零摆放资产耗时；此为工作流结构推理，生成质量与返工量未核验。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较手工从零搭建，该工作流让 agent 直接依据参考图生成可编辑场景，减少初始摆放与建模的起步负担，因此前期概念阶段的美术可能选择它；尚无用户反馈证实这一动机。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集该仓库的 issue、讨论或可复现实测，核验从参考图生成 Blender 场景的质量与 Unreal Engine 导出可用性。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决参考图到可编辑 3D 场景的起步搭建需求，痛点是从零摆放地形、建筑与道具耗时；此为工作流结构推理，生成质量与返工量尚未核验。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较手工从零搭建，该工作流让 AI agent 直接依据参考图在 Blender 中生成可编辑场景，减少初始摆放与建模的起步负担，因此前期概念阶段的美术可能选择它；尚无用户反馈证实这一动机。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集该仓库的 issue、discussion 或可复现实测，核验从参考图生成 Blender 场景的质量与 Unreal Engine 导出可用性。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,14 +113,17 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决参考图到可编辑 3D 场景的起步搭建需求，痛点是从零摆放资产耗时；此为工作流结构推理，生成质量与返工量未核验。</p>
+          <p>它解决参考图到可编辑 3D 场景的起步搭建需求，痛点是从零摆放地形、建筑与道具耗时；此为工作流结构推理，生成质量与返工量尚未核验。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库星标从 48 增至 60，仅反映关注度；缺少 issue、讨论、用户反馈或客户案例，无法判断是否形成采用共识。</p>
+          <p>仓库星标从 53 增至 65，仅反映关注度；缺少 issue、讨论、用户反馈或客户案例，无法判断是否形成采用共识。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/UnrealSensei/sensei-environment-workflow" target="_blank" rel="noopener">sensei-environment-workflow · 2026-12-06 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -134,7 +137,7 @@
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>未披露生成场景的实测质量、人工返工量与 Unreal 导出可用性，交付确定性缺少公开证据。</p>
+          <p>未披露生成场景的实测质量、人工返工量与 Unreal Engine 导出可用性，交付确定性缺少公开证据。</p>
         </article>
       </div>
     </details>
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-22。未发现仅限该覆盖范围。 · 2026-12-22</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-23。未发现仅限该覆盖范围。 · 2026-12-23</p>
       </div>
     </div>
   </section>
@@ -226,7 +229,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%88%9B%E4%BD%9C">
-        AI + 创作 共 515 个 →
+        AI + 创作 共 526 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +321,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4297 个案例 · 178 份生意判断</span>
+    <span>4399 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-23</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

@@ -470,3 +470,55 @@
     LocalMCP carries tool calls in one local runtime with built-in tunneling, cutting repeated setup and
     manual port exposure, so developers using several AI engines who need remote agents to reach local
     tools would pick it when setting up an orchestration environment.'
+- id: req-full-local-mcp-2-2026-12-23
+  project_slug: local-mcp-2
+  level: full
+  reviewed_at: '2026-12-23T02:55:34Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多引擎共用本地 MCP 工具与跨 agent 调度的需求，痛点是逐引擎配置与自建隧道的维护负担；公开说明给出零服务器编排、本地运行时与隧道三项交付动作，结构上可确定交付，但属工作流推理，无用户痛点或采用证据。
+    evidence_ids:
+    - ev-a94c8cc245a22b85
+    - ev-977787ae049f3dc5
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 369 升至 536，说明开发者社区持续关注，但星标只反映关注度，不能证明目标用户已把它留在工作流；缺少 issue、讨论或使用反馈说明谁在何种场景采用。
+    evidence_ids:
+    - ev-26d6b5aed374c869
+    - ev-a94c8cc245a22b85
+  - gate: model
+    status: insufficient
+    reason: 公开材料无定价页、无客户案例，付费方可能是开源社区中的个人开发者或企业团队，属判断而非已验证事实；仅凭开源仓库无法确认收入路径与单位经济。
+    evidence_ids:
+    - ev-a94c8cc245a22b85
+  - gate: truth
+    status: insufficient
+    reason: 公开说明承诺零服务器编排与智能隧道，但缺少部署文档、可复现实测或安全边界说明，无法核对跨引擎调度与隧道暴露本地系统时的确定性与安全约束。
+    evidence_ids:
+    - ev-977787ae049f3dc5
+  next_validation: 追踪 LocalMCP 仓库的 issue 与 discussion，确认是否有开发者报告具体部署场景、替代的旧流程及隧道安全边界。
+  market: ''
+  job: AI 应用开发者在本地同时接入多个 AI 引擎与本地系统工具时，需要把各引擎的 MCP 工具调用统一编排，并让远端或跨设备客户端安全访问本地运行时，以完成多智能体任务。
+  job_en: AI application developers who run several AI engines alongside local system tools need to orchestrate
+    MCP tool calls across engines and let remote or cross-device clients reach the local runtime safely,
+    so multi-agent tasks can complete.
+  pain: 公开说明显示产品主打“零服务器多智能体编排、67+ AI 引擎、本地系统 MCP 运行时与智能隧道”，据此推断旧做法的痛点是：每个引擎各自配置 MCP 服务、本地工具难以被远端客户端访问、跨引擎调度需自建中转，配置与维护负担落在开发者身上；公开材料未给出用户抱怨或频率数据。
+  pain_en: 'The public description (zero-server multi-agent orchestration across 67+ AI engines, local
+    system MCP runtime, smart tunneling) implies the pain: each engine needs its own MCP setup, local
+    tools are hard to reach from remote clients, and cross-engine dispatch requires a self-built relay,
+    leaving configuration and maintenance on the developer. No public user complaints or frequency data
+    are provided.'
+  current_alternative: 公开材料未直接描述替代方案；按 MCP 生态的常见做法推断，开发者会为每个引擎单独配置 MCP 服务端、用 ngrok 一类隧道暴露本地端口，或自建中转服务来串联多个
+    agent。
+  current_alternative_en: Public materials do not describe alternatives directly; inferred from common
+    MCP practice, developers configure a separate MCP server per engine, expose local ports via tunnels
+    such as ngrok, or build their own relay to chain multiple agents.
+  usage_reason: 推断：相较逐引擎配置加自建隧道，产品把本地 MCP 运行时、隧道与跨 agent 调度收进一个桌面客户端，开发者不必为每个引擎重复配置服务端或自行维护中转，因此在需要让多个引擎共用本地工具、或从远端客户端调用本地能力时会选择它；此为工作流结构推理，尚无用户反馈佐证。
+  usage_reason_en: 'Inference: versus per-engine setup plus a self-built tunnel, the product bundles the
+    local MCP runtime, tunneling and cross-agent dispatch into one desktop client, so developers avoid
+    repeating server configuration per engine or maintaining a relay; they would choose it when several
+    engines must share local tools or remote clients must call local capabilities. This is workflow-structure
+    reasoning, not user feedback.'

@@ -483,3 +483,57 @@
     runnable code, removing the steps of describing shots from scratch and rewriting prompts per model;
     developers who reuse one video brief across models or need a reference video turned into executable
     code would choose it.'
+- id: req-full-gpt-code-video-skills-2026-12-23
+  project_slug: gpt-code-video-skills
+  level: full
+  reviewed_at: '2026-12-23T02:55:07Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决跨模型生成视频代码时提示词与依赖需逐模型适配的需求，痛点是重复编写与试错成本高；公开材料显示 662 个技能、10 大分类与零依赖脚本，交付路径可确定，属工作流结构推理。
+    evidence_ids:
+    - ev-190dfaa7dca37193
+    - ev-de40e554cb90a439
+  - gate: consensus
+    status: supported
+    reason: 仓库收藏从 1,075 持续升至 1,300，显示开发者社区持续关注；但收藏只反映关注度，缺少 issue、讨论或部署记录证明目标用户已将其留在工作流中。
+    evidence_ids:
+    - ev-190dfaa7dca37193
+    - ev-de40e554cb90a439
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或收入路径；开源技能库可能靠赞助、增值服务或 to VC 叙事变现，这是判断而非已验证事实，付费路径尚未核验。
+    evidence_ids:
+    - ev-190dfaa7dca37193
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未提供可复现的生成结果、issue 反馈或部署文档，无法确认 662 个技能跨模型调用时能否稳定交付，人工与安全边界亦未说明。
+    evidence_ids:
+    - ev-190dfaa7dca37193
+    - ev-de40e554cb90a439
+  next_validation: 追踪该 公开代码仓库 仓库的 issue、discussion 与 README 更新，确认是否有目标用户报告实际调用技能生成视频代码的结果与替代的旧流程。
+  market: ''
+  job: 独立开发者或 AI 应用工程师在需要让大模型生成可运行的视频代码时，面对不同模型（GPT、Claude、Gemini、豆包等）的提示词与代码风格差异，需要从 662 个开源视频技能中按 10
+    大分类选取并调用，以完成视频生成代码的编写与调试。
+  job_en: Independent developers or AI application engineers who need an LLM to produce runnable video-generation
+    code must select from 662 open-source video skills across 10 categories and invoke them across models
+    (GPT, Claude, Gemini, Doubao, etc.) whose prompt and code conventions differ, in order to write and
+    debug video-generation code.
+  pain: 公开材料显示该库整合了 662 个技能、10 大分类手册与零依赖本地脚本，并支持反推视频提示词与逆向拆解；由此推断，用户若逐模型手写提示词或从零拼装视频代码，需反复适配不同模型的语法与依赖，且缺少统一分类入口，试错成本高。
+  pain_en: Public materials show the library bundles 662 skills, 10 category handbooks and zero-dependency
+    local scripts, plus reverse prompt extraction and deconstruction; by inference, users hand-writing
+    prompts per model or assembling video code from scratch must repeatedly adapt to each model's syntax
+    and dependencies without a unified category entry point, raising trial-and-error cost.
+  current_alternative: 公开材料未直接描述旧做法；结构上推断，用户当前可能在各模型官方文档、零散开源仓库与个人提示词笔记之间切换，或直接向模型描述需求后反复修正生成的视频代码。
+  current_alternative_en: Public materials do not directly describe the prior workflow; structurally inferred,
+    users likely switch among each model's official docs, scattered open-source repos and personal prompt
+    notes, or describe requirements to a model and repeatedly fix the generated video code.
+  usage_reason: 推断：相较逐模型手写提示词，该库通过预置 662 个按 10 类组织的技能与零依赖本地脚本，让用户直接按分类选取并跨模型调用，减少从零编写与适配提示词、排查依赖的步骤；需要快速产出可运行视频代码的独立开发者或
+    AI 应用工程师会在原型阶段选择它。
+  usage_reason_en: 'Inference: compared with hand-writing prompts per model, the library''s 662 skills
+    organized into 10 categories plus zero-dependency local scripts let users select by category and invoke
+    across models, cutting the steps of writing and adapting prompts from scratch and troubleshooting
+    dependencies; independent developers or AI application engineers needing runnable video code quickly
+    would choose it during prototyping.'

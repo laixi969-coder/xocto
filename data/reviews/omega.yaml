@@ -337,3 +337,44 @@
   usage_reason: 公开证据未说明产品通过什么具体动作减少哪一步负担，无法判断哪类用户会在什么情况下选择它。
   usage_reason_en: The public evidence does not explain which concrete step the product reduces or which
     users would choose it under what circumstances.
+- id: req-full-omega-2026-12-23
+  project_slug: omega
+  level: full
+  reviewed_at: '2026-12-23T02:56:35Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 候选摘要称其解决多代理长周期协作，但所引证据全部指向希腊字母与手表品牌等无关实体，无法还原用户任务、痛点、旧替代或不解决的后果，连需求与痛点都写不出来。
+    evidence_ids:
+    - ev-6fd6209a8e776fba
+    - ev-ffbfb4ab83b78a6f
+    - ev-8eba78e059b3ee30
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 定位该开源框架的真实仓库地址（如 公开代码仓库 项目页），收集其 README、issue、discussion 与发布说明，核验长周期多代理运行的实际交付与用户反馈。
+  market: ''
+  job: 开发团队在需要让多个 AI 代理持续协作完成长周期任务时，配置并运行代理团队。
+  job_en: Development teams configure and run agent teams when multiple AI agents must collaborate on
+    long-running tasks.
+  pain: 公开材料未提供任何关于长周期多代理协作痛点的用户证据；现有证据均为同名无关实体（希腊字母、手表品牌），无法确认用户实际遇到的编排、监控或恢复困难。
+  pain_en: No public evidence describes user pain in long-running multi-agent collaboration; all available
+    evidence concerns unrelated entities sharing the name (Greek letter, watch brand), so actual orchestration,
+    monitoring or recovery difficulties cannot be confirmed.
+  current_alternative: 公开材料未记录任何现有替代方式；无法确认团队当前是自行编写脚本、使用通用代理框架还是其他做法。
+  current_alternative_en: No current alternative is documented in the public materials; it is unknown
+    whether teams write scripts, use generic agent frameworks or another approach.
+  usage_reason: 公开材料未提供任何用户选择该框架的理由或采用证据；无法从现有证据推断用户为何会选用它。
+  usage_reason_en: No public material offers a reason users would choose this framework or any adoption
+    evidence; why users would select it cannot be inferred from the available evidence.

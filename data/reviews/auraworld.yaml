@@ -178,3 +178,51 @@
     AuraWorld has agents rewrite the video diffusion model based on code and review, offloading the iterate-and-inspect
     loop to the harness, so developers validating world prototypes early would choose it; this causal
     link is not yet backed by public user feedback.'
+- id: req-full-auraworld-2026-12-23
+  project_slug: auraworld
+  level: full
+  reviewed_at: '2026-12-23T02:52:32Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决代码定义的世界难以快速变成可观看、可交互画面的需求，痛点是手工搭场景与调试渲染拖慢原型验证；论文说明 agent 通过编码与评审持续改进渲染该世界的视频扩散模型，属工作流结构推理，具体输入格式与交付边界仍缺公开说明。
+    evidence_ids:
+    - ev-9fcb0f52c0499237
+    - ev-4f4c419b6fdbecbc
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星数从 349 增至 353 只反映关注度，不能证明开发者已持续采用；公开材料缺少 issue、讨论或用户反馈说明谁在什么场景下实际使用。
+    evidence_ids:
+    - ev-4f4c419b6fdbecbc
+    - ev-6f88cdfe6eb5b861
+  - gate: model
+    status: insufficient
+    reason: 论文与仓库均未披露定价、付费路径或买方；开源项目可能靠托管服务或企业支持收费，但这是判断而非已验证事实，且同名的食品与旅游网站与该项目无关。
+    evidence_ids:
+    - ev-9fcb0f52c0499237
+    - ev-4f4c419b6fdbecbc
+  - gate: truth
+    status: insufficient
+    reason: 论文只说明 agent 持续改进视频扩散模型，未说明生成世界的确定性、人工确认环节与安全边界，无法判断承诺能否稳定交付。
+    evidence_ids:
+    - ev-9fcb0f52c0499237
+  next_validation: 追踪 AuraWorld 仓库的 issue、discussion 与官方演示文档，确认实际输入示例、生成结果与人工确认步骤，判断它替代了哪一步场景搭建工作。
+  market: ''
+  job: 游戏或互动内容开发者在已有代码定义的世界原型、需要验证玩法或叙事时，把代码交给 AuraWorld，由 agent 持续改进渲染该世界的视频扩散模型，最终得到可观看、可交互的世界画面。
+  job_en: Game or interactive-content developers who already have a code-defined world prototype hand
+    the code to AuraWorld, whose agents continually improve the video diffusion model rendering that world,
+    to obtain a viewable, interactive world for validating gameplay or narrative.
+  pain: 代码定义的世界要变成可观看、可交互的画面，通常需要手工搭建场景、配置资源并反复调试渲染，原型验证周期长；公开论文只说明 agent 会改进渲染模型，未量化具体省掉哪一步。
+  pain_en: Turning a code-defined world into viewable, interactive visuals usually requires manual scene
+    building, asset setup, and repeated rendering debugging, slowing prototype validation; the paper only
+    says agents improve the rendering model and does not quantify which step is removed.
+  current_alternative: 开发者通常在游戏引擎中手工搭建场景并配置资源，或使用代码生成工具后再自行配置运行环境与渲染管线。
+  current_alternative_en: Developers typically build scenes manually in a game engine and configure assets,
+    or use code-generation tools and then configure the runtime and rendering pipeline themselves.
+  usage_reason: 推断：相较手工搭建场景，AuraWorld 让 agent 直接读取代码并迭代改进渲染该世界的视频扩散模型，省去开发者逐项配置场景与渲染资源的一步，因此会在快速验证代码原型时选择它；该因果尚无公开用户案例证实。
+  usage_reason_en: 'Inference: compared with manual scene building, AuraWorld lets agents read the code
+    and iteratively improve the video diffusion model rendering that world, removing the step of hand-configuring
+    scenes and rendering assets, so developers would choose it when rapidly validating code prototypes;
+    this causal link is not yet supported by public user cases.'

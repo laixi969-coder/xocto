@@ -83,29 +83,29 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + commercial validation · 2026-12-22</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-23</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Python inference frameworks (e.g. PyTorch or Python wrappers around llama.cpp), Docker containerized deployment, or calling cloud inference APIs directly.</dd></div>
+      <div><dt>What it replaces</dt><dd>Python inference frameworks (e.g., PyTorch/ONNX Runtime ecosystem), Docker containerized deployment, or calling cloud inference APIs directly.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>The trend is local inference moving from Python ecosystems toward small distributable binaries, lowering edge deployment barriers. A wedge is industry software that processes audio, video, or image data offline, sold via deployment support or enterprise licensing; model coverage and performance must be checked first.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: vok ships inference and a local database as static binaries with zero Python and zero containers, removing runtime installation, image pulls and dependency resolution on target devices, so offline, edge or binary-distributing teams would pick it in those situations; whether this holds depends on model coverage and measured performance.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: vok delivers inference as static binaries without Python or containers, reducing interpreter installation, dependency resolution, and container runtime setup on target devices, so teams doing offline, edge, or on-site delivery would choose it when a small distributable artifact is needed; no user feedback yet confirms this choice.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>Developers deploying multimodal (image, audio, video, 3D) model inference on local devices or self-hosted servers need to package inference as small distributable static binaries without a Python runtime, and manage local data.</p>
-      <p>Public material shows the old path depends on Python environments and containers, so edge or on-site deployment requires installing runtimes, pulling images and maintaining dependencies — large and complex. This pain is inferred from the product description and workflow structure, not from user complaints or cases.</p>
-      <strong>Investigate further</strong>
+      <p>Developers deploying image, audio, video, or 3D model inference on local devices or self-hosted servers need to package model serving as small, distributable binaries without Python or containers while managing local data.</p>
+      <p>Public materials indicate the old approach relies on Python runtimes or containers, requiring interpreter, dependency, and container setup on edge devices or customer sites, which is large, multi-step, and costly to maintain; this is a structural inference from product claims and deployment form, not direct user complaints or cases.</p>
+      <strong>Worth trying</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>Developers deploying multimodal model inference on local devices can use vok, a Python-free inference engine for image, audio, video, and 3D models, paired with a self-hosted compiler and local database. The project is Apache-2.0 open source; deployment flow and delivery form still need verification.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: vok ships inference and a local database as static binaries with zero Python and zero containers, removing runtime installation, image pulls and dependency resolution on target devices, so offline, edge or binary-distributing teams would pick it in those situations; whether this holds depends on model coverage and measured performance.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: vok delivers inference as static binaries without Python or containers, reducing interpreter installation, dependency resolution, and container runtime setup on target devices, so teams doing offline, edge, or on-site delivery would choose it when a small distributable artifact is needed; no user feedback yet confirms this choice.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -115,6 +115,9 @@
             <strong>Supported</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://vok.sh" target="_blank" rel="noopener">vok · 2026-12-09 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -122,6 +125,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://vok.sh" target="_blank" rel="noopener">vok · 2026-12-09 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -129,6 +135,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://vok.sh" target="_blank" rel="noopener">vok · 2026-12-09 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -136,6 +145,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://vok.sh" target="_blank" rel="noopener">vok · 2026-12-09 ↗</a>
+          </div>
         </article>
       </div>
     </details>
@@ -158,7 +170,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-22</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-23</p>
       </div>
     </div>
   </section>
@@ -242,7 +254,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=Infrastructure">
-        488 in Infrastructure →
+        498 in Infrastructure →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -294,9 +306,9 @@ Public information is limited; this view will update as more evidence appears.  
         <span class="pager-n">vectra-core</span>
       </a>
 
-      <a class="pager-item pager-next" href="../../en/p/biodsh.html">
+      <a class="pager-item pager-next" href="../../en/p/bench-eval.html">
         <span class="pager-k">Next</span>
-        <span class="pager-n">BioDSH</span>
+        <span class="pager-n">BenchEval</span>
       </a>
     </div>
   </nav>
@@ -334,7 +346,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4297 cases · 178 business reads</span>
+    <span>4399 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-23</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

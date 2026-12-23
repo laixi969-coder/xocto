@@ -132,3 +132,47 @@
   usage_reason_en: The public materials do not explain why users would choose Iris over existing plotting
     workflows, and no user feedback or customer cases support adoption motivation; product capability
     alone cannot explain user choice.
+- id: req-full-iris-2026-12-23
+  project_slug: iris
+  level: full
+  reviewed_at: '2026-12-23T02:55:23Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开证据均为 Iris Shaders、IRIS 税务系统等同名无关项目，未包含科研绘图产品的用户任务、痛点、替代方式或采用行为，无法确认需求与痛点真实存在。
+    evidence_ids:
+    - ev-30fc089771cc0b61
+    - ev-672e34d31e0cc487
+    - ev-1aedb327fbfd1805
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 Iris 科研绘图技能的开源仓库 issue、discussion 或发布说明，确认其实际用户反馈、使用场景与交付结果。
+  market: ''
+  job: 科研人员在论文投稿或会议海报阶段，把实验数据、图表和图形摘要需求交给 Claude Code 或 Codex 中的 Iris 技能，生成可编辑的科学插图并检查配色可访问性。
+  job_en: At paper submission or conference-poster stage, researchers hand experimental data, figure and
+    graphical-abstract needs to Iris skills in Claude Code or Codex to generate editable scientific illustrations
+    and check color accessibility.
+  pain: 公开材料未提供科研人员对绘图耗时、返工或配色不合规被期刊退回的抱怨、案例或行为证据；现有证据只说明产品提供绘图与配色检查能力，不能证明该痛点真实存在或强度足够。
+  pain_en: The public evidence contains no complaints, cases or behavioral evidence from researchers about
+    plotting time, rework or journal rejection over color compliance; it only shows the product offers
+    plotting and color-check capabilities, not that the pain is real or strong.
+  current_alternative: 公开材料未记录科研人员当前如何完成科学插图、图形摘要和配色检查，无法确认其替代方式及绕过成本。
+  current_alternative_en: The public evidence does not record how researchers currently produce scientific
+    figures, graphical abstracts and color checks, so the existing alternative and workaround cost cannot
+    be confirmed.
+  usage_reason: 公开材料未提供用户反馈或客户案例说明为何选择 Iris；仅凭产品能力推断其可减少排版与配色检查步骤，但缺少用户实际选择或试用的证据。
+  usage_reason_en: No user feedback or customer case explains why users choose Iris; product capability
+    alone only supports an inference that it could reduce layout and color-check steps, without evidence
+    of actual user choice or trial.

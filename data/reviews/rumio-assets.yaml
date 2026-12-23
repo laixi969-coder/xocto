@@ -40,3 +40,50 @@
   usage_reason_en: 'Inference: if Rumio Assets can generate usable physics properties directly from an
     object, teams can skip manual item-by-item setup and tuning, suiting game or robotics teams building
     simulation scenes with many objects; the capability is not yet confirmed by public material.'
+- id: req-full-rumio-assets-2026-12-23
+  project_slug: rumio-assets
+  level: full
+  reviewed_at: '2026-12-23T02:57:48Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决仿真场景中为三维对象配置质量、摩擦、碰撞等物理属性的需求，痛点在于逐项手动设定与调试耗时易错；旧做法是引擎内手工配置或使用预置参数资产库。这是基于产品定位与工作流的结构推理，具体输入与交付格式未披露。
+    evidence_ids:
+    - ev-a1dcc5c55eb0fc00
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 公开资料 发布页的一句定位，没有用户评价、采用案例、下载或使用数据；中文生态检索也未发现相关讨论，无法判断是否形成场景共识。
+    evidence_ids:
+    - ev-a1dcc5c55eb0fc00
+    - ev-742b34e5297aed1f
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、计费方式或买方，无法判断收入来自团队订阅、按资产收费还是引擎插件分成；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-a1dcc5c55eb0fc00
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明生成结果是否兼容主流仿真引擎、物理参数是否准确可核对，也未说明人工校验边界，交付确定性无法验证。
+    evidence_ids:
+    - ev-a1dcc5c55eb0fc00
+  next_validation: 收集 Rumio Assets 官方产品页或文档，确认其输入格式、输出的物理属性字段及兼容的仿真引擎。
+  market: ''
+  job: 游戏或机器人仿真团队在搭建场景时，处理导入的三维对象模型，需要为每个对象补齐质量、摩擦、碰撞等物理属性，使对象能直接进入仿真环境运行。
+  job_en: Game or robotics simulation teams building scenes take imported 3D object models and need to
+    fill in mass, friction, and collision properties for each object so it can run directly in the simulation
+    environment.
+  pain: 公开材料只给出“生成可直接仿真的对象物理属性”一句定位，未描述用户抱怨；从工作流结构推断，物理参数需逐项手动设定与调试，对象数量多时耗时且易出错，参数不准还会导致仿真结果失真。
+  pain_en: Public material offers only the one-line positioning 'generative physics for sim-ready objects'
+    with no user complaints; by workflow inference, physics parameters must be set and tuned item by item,
+    which is slow and error-prone at scale, and inaccurate values distort simulation results.
+  current_alternative: 团队通常在仿真引擎或三维软件中手动为每个对象配置物理参数，或依赖现成资产库中已带参数的模型；公开材料未提供任何替代方案的对比证据。
+  current_alternative_en: Teams typically configure physics parameters manually per object in a simulation
+    engine or 3D software, or rely on existing asset libraries with pre-set parameters; public material
+    provides no comparison evidence against these alternatives.
+  usage_reason: 推断：若产品能根据对象直接生成可用的物理属性，团队可省去逐项手动设定与调试这一步，因此对象数量多、需批量搭建仿真场景的游戏或机器人团队会在导入新模型时选择它；该能力尚未被公开材料证实。
+  usage_reason_en: 'Inference: if the product can generate usable physics properties directly from an
+    object, teams skip the manual item-by-item setup and tuning step, so game or robotics teams building
+    scenes with many objects would choose it when importing new models; the capability is not yet confirmed
+    by public material.'

@@ -429,3 +429,45 @@
   usage_reason_en: 'Inference: bundling prompts, MCP servers and risk checklists in one repo may save
     time spent hunting for components, but nothing shows it improves signal quality, execution or risk
     outcomes, so it is unclear which users would pick it over existing bots.'
+- id: req-full-ai-trading-desk-2026-12-23
+  project_slug: ai-trading-desk
+  level: full
+  reviewed_at: '2026-12-23T02:52:06Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它想解决个人交易者自行拼装机器人、MCP 服务器与风控清单的麻烦，但公开材料只有组件清单与仓库收藏数，未说明拼装耗时、出错代价或不采用的后果，交付链路也未展示，属自嗨拼凑风险。
+    evidence_ids:
+    - ev-b5426a80528dce38
+    - ev-4e31fc5f848d34a4
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该仓库的 issue、discussion 与 README 部署文档，确认是否有交易者实际部署并跑通信号到下单链路，以及替代了哪套旧流程。
+  market: ''
+  job: 个人交易者或小型量化团队在自行选定模型后，把 Grok Bots、开源交易机器人、MCP 服务器、桌面提示词与风控清单拼装成一套可运行的交易工作台，完成从信号生成到下单的流程。
+  job_en: A retail trader or small quant team, after choosing a model themselves, assembles Grok Bots,
+    open-source bots, MCP servers, desk prompts and risk checklists into one runnable trading desk to
+    go from signal generation to order placement.
+  pain: 公开材料只说明仓库把多类组件打包在一起，未给出任何用户痛点证据：没有说明拼装这些组件原本要花多少时间、出错代价多大，也没有说明不采用会损失什么。
+  pain_en: Public materials only say the repo bundles several components; there is no user pain evidence
+    on how long assembly takes, what errors cost, or what is lost by not adopting it.
+  current_alternative: 公开材料未说明用户当前如何完成同一任务；从组件构成推断，旧做法是分别使用开源交易机器人、模型 API 与自写提示词和风控脚本，但这是结构推理而非用户陈述。
+  current_alternative_en: Public materials do not state how users do this job today; inferring from the
+    component list, the old approach is to use open-source bots, model APIs and self-written prompts and
+    risk scripts separately, but this is structural inference, not user testimony.
+  usage_reason: 推断：用户可能因不想逐个挑选和拼接机器人、MCP 服务器与风控清单而选择它，但仓库未展示从信号到下单的完整交付链路，也未说明相较旧做法减少了哪一步负担或改善了哪项可核对结果。
+  usage_reason_en: 'Inference: users might choose it to avoid picking and wiring bots, MCP servers and
+    risk checklists one by one, but the repo shows no complete signal-to-order delivery chain and no reduction
+    of a specific step or verifiable outcome versus the old approach.'

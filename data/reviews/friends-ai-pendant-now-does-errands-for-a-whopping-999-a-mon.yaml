@@ -39,3 +39,48 @@
   usage_reason_en: Compared with opening web pages and operating step by step, the pendant receives voice
     requests and browses and shops on the user's behalf, reducing manual page-opening and ordering steps;
     users needing hands-free operation or short on time would choose it, as an inference.
+- id: req-full-friends-ai-pendant-now-does-errands-for-a-whopping-999-a-mon-2026-12-23
+  project_slug: friends-ai-pendant-now-does-errands-for-a-whopping-999-a-mon
+  level: full
+  reviewed_at: '2026-12-23T02:54:53Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决佩戴者语音代办购物与查询的需求，但公开证据只有词典释义、AI 通识页与检索覆盖查询，无用户痛点、旧替代行为或不采用后果，痛点刚性无法成立。
+    evidence_ids:
+    - ev-203a278b8a3eb610
+    - ev-bad6530cf09ea1ba
+    - ev-af8496586b626230
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Friend 官方产品页或订阅定价页，确认语音代办购物与查询的具体交付流程、确认边界及公开用户评价。
+  market: ''
+  job: 佩戴 Friend 吊坠的个人在需要代办购物或查询时，通过语音提出请求，由吊坠端 AI 浏览网页并执行购物等跑腿动作，用户最终拿到代办结果并自行核对。
+  job_en: Individuals wearing the Friend pendant request shopping or lookup errands by voice; the pendant's
+    AI browses the web and performs errands such as shopping, and users receive the result and check it
+    themselves.
+  pain: 公开材料未提供任何用户痛点证据：没有用户反馈、抱怨或 workaround 记录说明佩戴者为何需要语音代办购物或查询，也没有说明不采用会失去什么。
+  pain_en: 'The public material provides no user pain evidence: no user feedback, complaints, or workaround
+    records explain why wearers need voice-driven shopping or lookup errands, nor what they lose by not
+    adopting it.'
+  current_alternative: 公开材料未记录用户当前的替代行为；仅能从通用 AI 助手页面（Gemini）推断存在手机端语音助手这一旧做法，但无证据显示用户用它处理购物代办。
+  current_alternative_en: The public material records no current user alternatives; only a general AI
+    assistant page (Gemini) hints at phone-based voice assistants as an old practice, with no evidence
+    users employ it for shopping errands.
+  usage_reason: 推断：相较自己打开网页逐步操作，吊坠通过语音接收请求并代为浏览和购物，可减少手动打开页面与下单的步骤；但该因果链缺少用户反馈或案例支持，仅为基于产品能力的结构推理。
+  usage_reason_en: 'Inference: compared with opening web pages and operating step by step, the pendant
+    receives voice requests and browses and shops on the user''s behalf, reducing manual page-opening
+    and ordering steps; however this causal chain lacks user feedback or case support and rests only on
+    product-capability reasoning.'

@@ -40,3 +40,47 @@
   usage_reason: 材料未说明相较旧做法的具体改进，无法判断哪类用户会因哪一步负担减少而选择它；融资规模不能作为使用理由。
   usage_reason_en: The material describes no concrete improvement over existing practice, so it is unclear
     which users would choose it for which reduced burden; funding size is not a usage reason.
+- id: req-full-lord-of-the-rings-inspired-earendil-raises-23-million-for-op-2026-12-23
+  project_slug: lord-of-the-rings-inspired-earendil-raises-23-million-for-op
+  level: full
+  reviewed_at: '2026-12-23T02:55:43Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 官网仅自述为增强人的能动性的公益公司，融资报道只给“开源 AI agent”方向，未说明谁在什么节点处理什么材料、交付什么结果，也无可核对的痛点或旧替代行为，连需求与痛点都写不出来。
+    evidence_ids:
+    - ev-47062da715f26d32
+    - ev-f44ef23842fd3d05
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Earendil 官方仓库或产品文档，确认其 agent 的具体输入、动作、交付物与部署方式。
+  market: ''
+  job: 公开材料未说明谁在什么工作节点使用 Earendil；仅能从融资报道推断，开发团队在需要自建或定制 AI agent 时，处理模型调用、工具接入与部署配置，交付可运行且可审计的 agent
+    流程。
+  job_en: Public material does not say who uses Earendil at which work step; only the funding report suggests
+    development teams building or customizing AI agents handle model calls, tool integration and deployment
+    configuration to deliver a runnable, auditable agent workflow.
+  pain: 材料未给出任何用户痛点：官网只自述为“以软件与开放协议增强人的能动性、弥合分歧、培育持久喜悦”的公益公司，未说明自建 agent 时哪一步难受、不解决会失去什么。
+  pain_en: 'No user pain is stated: the official site only describes a public benefit corporation crafting
+    software and open protocols to strengthen human agency, bridge division and cultivate lasting joy,
+    without naming which step of agent building hurts or what is lost if unsolved.'
+  current_alternative: 材料未提及任何现有替代方式；同类团队通常使用其他开源 agent 框架或自研脚本，此为结构推断，非公开事实。
+  current_alternative_en: The material names no current alternative; comparable teams typically use other
+    open-source agent frameworks or self-built scripts, which is a structural inference rather than a
+    public fact.
+  usage_reason: 材料未说明相较旧做法的具体改进动作，无法判断哪类用户会因哪一步负担减少而选择它；2300 万欧元融资只属关注度证据，不能作为使用理由。
+  usage_reason_en: The material describes no concrete action that reduces a step versus existing practice,
+    so it is unclear which users would choose it for which reduced burden; the €23 million raise is attention
+    evidence only and not a usage reason.

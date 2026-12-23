@@ -40,3 +40,50 @@
   usage_reason_en: 'Inference: it turns log secret checking into a single offline scan, removing the step
     of reading logs line by line; development teams that share agent logs for troubleshooting would choose
     it before committing or sending them out.'
+- id: req-full-tools-2-2026-12-23
+  project_slug: tools-2
+  level: full
+  reviewed_at: '2026-12-23T02:58:54Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决编码代理日志可能混入密钥的问题：日志用于排查或共享后泄露难以撤回，人工翻查长日志易漏，仓库级扫描器未必覆盖本地日志文件。这是基于产品说明与工作流的结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-98e962a01687b547
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有一句产品自述，没有用户评价、issue 讨论或采用数据，无法判断团队是否已把日志密钥扫描纳入共享前检查；中文生态检索也未发现相关公开讨论。
+    evidence_ids:
+    - ev-98e962a01687b547
+    - ev-9fd06b97c5888018
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与买方；推断可能由开发团队按席位或按扫描量付费，或作为开源工具免费分发，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-98e962a01687b547
+  - gate: truth
+    status: insufficient
+    reason: 检测规则、误报处理、支持的日志格式与输出形式均未说明，离线扫描能否覆盖 Cursor/Claude Code 实际日志结构无法核对，承诺的 10 秒耗时也无实测支撑。
+    evidence_ids:
+    - ev-98e962a01687b547
+  next_validation: 收集 agent-leak-scan 官方页面或仓库文档，核对检测规则、支持的日志格式、输出形式与是否提供定价。
+  market: ''
+  job: 开发团队在把 Cursor 或 Claude Code 的会话日志用于排查问题、贴进工单或对外共享之前，需要确认日志里没有混入 API 密钥、令牌等敏感信息，并据此决定是否脱敏或删除。
+  job_en: Before pasting Cursor or Claude Code session logs into tickets or sharing them for troubleshooting,
+    development teams need to confirm the logs contain no API keys or tokens, and decide whether to redact
+    or delete them.
+  pain: 编码代理日志会记录上下文、命令输出与环境变量，密钥可能随之落盘；日志一旦被贴进工单、聊天或提交到仓库，泄露难以撤回，而人工逐行翻查长日志既慢又容易漏。
+  pain_en: Coding-agent logs capture context, command output and environment variables, so secrets can
+    land on disk; once a log is pasted into a ticket, chat or committed, the leak is hard to undo, and
+    reading long logs line by line is slow and error-prone.
+  current_alternative: 团队目前靠人工翻查日志、用 grep 搜关键词，或依赖仓库级密钥扫描工具（如 gitleaks、公开代码仓库 secret scanning），但这些工具通常只覆盖代码提交，未必扫描代理日志这类本地文件。
+  current_alternative_en: Teams currently read logs by hand, grep for keywords, or rely on repository-level
+    secret scanners such as gitleaks or public code repository secret scanning, which typically cover
+    commits rather than local agent log files.
+  usage_reason: 推断：它把日志密钥检查压缩成一次约 10 秒的离线扫描，省去人工逐行翻查和临时写 grep 规则的步骤，且离线运行意味着日志不必上传到第三方；需要把代理日志外发排查的开发者会在共享前选择它。
+  usage_reason_en: 'Inference: it compresses log secret checking into a single ~10-second offline scan,
+    removing the step of reading logs line by line or writing ad-hoc grep rules, and running offline means
+    logs need not be uploaded to a third party; developers who share agent logs for troubleshooting would
+    choose it before sending them out.'

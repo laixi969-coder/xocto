@@ -40,3 +40,48 @@
   usage_reason_en: 'Inference: compared with always-on search clusters, it runs indexing and queries on
     existing R2, D1, or CDN resources, removing the step of maintaining a separate search server; developers
     needing edge deployment with large document sets may therefore choose it.'
+- id: req-full-edge-search-2026-12-23
+  project_slug: edge-search
+  level: full
+  reviewed_at: '2026-12-23T02:54:25Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决边缘应用需要全文与混合检索、又不想维护常驻搜索集群的任务，旧替代是托管搜索服务或自建检索链路；这是工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-a81fab8837a07ec8
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有项目说明和仓库关注度，缺少用户反馈、案例或重复使用证据，无法判断开发者是否已持续采用。
+    evidence_ids:
+    - ev-a81fab8837a07ec8
+  - gate: model
+    status: insufficient
+    reason: 材料列出托管服务入口，但未披露定价、计费单位或付费客户，收入路径尚不明确。
+    evidence_ids:
+    - ev-a81fab8837a07ec8
+  - gate: truth
+    status: insufficient
+    reason: 宣称支持 1 千至 1 亿以上文档，但缺少可复现实测、索引更新机制和结果质量证据，交付确定性尚未核验。
+    evidence_ids:
+    - ev-a81fab8837a07ec8
+  next_validation: 收集 edge-search 官方文档或仓库中的部署说明、索引更新机制与可复现实测结果，并核验托管服务的定价页。
+  market: ''
+  job: 开发者在 Cloudflare Workers、Node.js 或浏览器等无服务器边缘环境中，为站点或应用处理文档索引与查询请求，交付可用的全文与混合搜索接口。
+  job_en: Developers in serverless edge environments such as Cloudflare Workers, Node.js, or browsers
+    process document indexing and query requests to deliver a working full-text and hybrid search interface
+    for a site or app.
+  pain: 公开说明指向常驻搜索集群的运维负担：托管搜索服务需要额外部署与维护，而小团队在边缘运行时上自行拼接索引与查询链路工程量大。这是从产品定位与旧替代推断的痛点，尚无用户反馈直接佐证。
+  pain_en: 'The public description points to the operational burden of always-on search clusters: managed
+    search services require extra deployment and maintenance, while small teams face substantial engineering
+    work to assemble indexing and query pipelines on edge runtimes. This pain is inferred from the product
+    positioning and alternatives, not directly supported by user feedback.'
+  current_alternative: 使用 Elasticsearch 或 Algolia 等托管搜索服务，或自行在数据库与 CDN 上拼接检索逻辑。
+  current_alternative_en: Using managed search services such as Elasticsearch or Algolia, or assembling
+    search logic manually across databases and CDNs.
+  usage_reason: 推断：相较常驻搜索集群，它把索引和查询放到已有的 R2、D1 或 CDN 上执行，减少单独维护搜索服务器这一步；需要边缘部署且文档量较大的开发者可能因此选择它。
+  usage_reason_en: 'Inference: compared with always-on search clusters, it runs indexing and queries on
+    existing R2, D1, or CDN resources, removing the step of maintaining a separate search server; developers
+    needing edge deployment with large document sets may therefore choose it.'

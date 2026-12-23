@@ -349,3 +349,48 @@
   usage_reason_en: 'Inference: if persistent 3D scene memory truly lets users return to a consistent environment
     while actors keep moving, it could reduce rebuilding and asset-stitching steps; however, this causal
     chain lacks user feedback or reproducible testing support.'
+- id: req-full-nostos-2026-12-23
+  project_slug: nostos
+  level: full
+  reviewed_at: '2026-12-23T02:56:32Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 候选摘要描述了持久 3D 场景记忆与角色持续活动，但所引证据全部是希腊文学“nostos”词义或同名餐厅页面，未出现任何产品说明、用户任务、痛点或替代行为，无法确认需求与交付。
+    evidence_ids:
+    - ev-19e5c15d48dd895a
+    - ev-6319d9155723d0a9
+    - ev-a15803195796e68b
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 nostos 官方仓库或发布页的 README、issue、discussion 与可复现实测记录，核验持久 3D 场景记忆在离开后返回时的一致性表现及 Windows
+    11 单 GPU 运行条件。
+  market: ''
+  job: 独立游戏开发者或互动内容创作者在制作可反复探索的虚拟场景原型时，输入探索与交互指令，希望离开后返回仍看到一致的 3D 环境且角色持续活动，以完成可玩原型或演示内容。
+  job_en: Indie game developers or interactive content creators building explorable virtual-scene prototypes
+    input exploration and interaction commands and expect a consistent 3D environment with actors still
+    moving after they leave, so they can finish a playable prototype or demo.
+  pain: 公开材料未提供任何用户痛点证据；候选摘要只描述了产品能力，没有说明创作者在现有流程中因场景无法反复进入或角色状态不延续而承受的具体负担。
+  pain_en: The public material provides no user-pain evidence; the candidate summary only describes product
+    capabilities and does not document a concrete burden creators face when scenes cannot be re-entered
+    or actor states do not persist.
+  current_alternative: 公开材料未记录目标用户当前如何绕过该问题；候选摘要提到的“手工搭建 3D 场景、游戏引擎配置或拼接生成素材”属于编辑推断，没有用户行为或工作流证据支撑。
+  current_alternative_en: The public material records no current workaround used by target users; the
+    candidate summary's mention of hand-building 3D scenes, game-engine configuration, or stitching generated
+    assets is an editorial inference without user-behavior or workflow evidence.
+  usage_reason: 无法从公开证据判断用户为何会选择它；现有证据均与希腊文学概念或同名餐厅有关，未包含任何产品功能、用户反馈或采用行为，因此不能形成使用理由。
+  usage_reason_en: Public evidence cannot explain why users would choose it; all available evidence concerns
+    the Greek literary concept or a same-named restaurant and contains no product functionality, user
+    feedback, or adoption behavior, so no usage reason can be formed.

@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-22</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-23</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未记录用户现有做法；按常见流程推断，用户目前靠肉眼观察图片细节、反向图片搜索，或依赖社交平台自带的风控与举报机制，缺少一个可直接拖入图片的独立检测入口。</dd></div>
+      <div><dt>替代了什么</dt><dd>用户目前靠肉眼观察图片细节、反向图片搜索，或依赖平台自带的风控与举报流程；站长若要提供检测能力需自行接入第三方识别服务。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势：AI 生成图片让“这张图是不是假的”成为普通用户和内容平台的新检查动作，检测正以站点组件形式下沉到公开页面。切入：从交友、二手交易、招聘等需要判断对方照片真伪的场景进入，把检测结果接到举报、限流或人工复核动作，按检测次数收费，而不是只做一个检测页面。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较肉眼观察或反向搜图，页面把图片直接拖入检测组件即返回判断，省去用户自行寻找检测工具、比对判断标准的一步，因此运营核验站点的站长和怀疑头像真伪的普通用户会在收到可疑图片时选择它；该动机尚无用户反馈佐证。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪该仓库 README、issue 与 discussion 中关于 FaceOnLive 接入方式、检测准确率与误判案例的公开记录，并查看是否出现定价或调用额度说明。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较肉眼观察或反向搜图，页面把图片直接拖入检测组件即返回判断，省去用户自行寻找检测工具、站长自行搭建识别接口的一步，因此怀疑头像真伪的访客与想提供核验入口的站长会在需要时选择它；但检测由第三方 FaceOnLive 提供，准确率与误判边界未公开，选择理由的强度取决于该结果是否可信。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集该仓库 README、issue 与 discussion 中关于 FaceOnLive 接入方式、检测准确率与误判案例的公开记录，并核对 FaceOnLive 官方定价页的调用计费条款。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
       <p>运营图片核验站点的站长在访客怀疑某张头像或人物照片时，让访客把图片拖入页面上的检测组件，获得是否为 AI 生成或深度伪造的快速判断，以决定是否继续互动或复核。</p>
-      <p>公开材料只说明站点提供拖入即检测的入口，未给出用户抱怨或误判案例；从任务结构推断，AI 生成头像与深度伪造在社交和交易场景中增多，肉眼难以分辨，误信可能带来诈骗与信任损失，而普通用户缺少随手可用的检测入口。</p>
+      <p>公开材料只说明站点提供拖入即检的入口，未给出用户抱怨或案例；从工作流结构推断，AI 生成头像与深度伪造在社交、交友、交易场景中增多，肉眼难以分辨，误信可能带来诈骗与信任损失，而站长也缺少可嵌入的现成检测入口。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决普通用户与站长判断可疑头像是否为 AI 生成或深度伪造的需求，痛点在于肉眼难辨、误信可能带来诈骗与信任损失；仓库说明已给出拖入图片即得判断的输入—动作—交付闭环，属工作流结构推理，尚无用户抱怨或案例佐证。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较肉眼观察或反向搜图，页面把图片直接拖入检测组件即返回判断，省去用户自行寻找检测工具、比对判断标准的一步，因此运营核验站点的站长和怀疑头像真伪的普通用户会在收到可疑图片时选择它；该动机尚无用户反馈佐证。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪该仓库 README、issue 与 discussion 中关于 FaceOnLive 接入方式、检测准确率与误判案例的公开记录，并查看是否出现定价或调用额度说明。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决访客判断可疑头像是否为 AI 生成或深度伪造、站长提供核验入口的需求；痛点在于肉眼难辨、误信可能带来诈骗与信任损失。公开材料仅给出拖入即检的入口描述，价值判断属工作流结构推理，尚无用户抱怨或案例佐证。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较肉眼观察或反向搜图，页面把图片直接拖入检测组件即返回判断，省去用户自行寻找检测工具、站长自行搭建识别接口的一步，因此怀疑头像真伪的访客与想提供核验入口的站长会在需要时选择它；但检测由第三方 FaceOnLive 提供，准确率与误判边界未公开，选择理由的强度取决于该结果是否可信。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集该仓库 README、issue 与 discussion 中关于 FaceOnLive 接入方式、检测准确率与误判案例的公开记录，并核对 FaceOnLive 官方定价页的调用计费条款。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,31 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决普通用户与站长判断可疑头像是否为 AI 生成或深度伪造的需求，痛点在于肉眼难辨、误信可能带来诈骗与信任损失；仓库说明已给出拖入图片即得判断的输入—动作—交付闭环，属工作流结构推理，尚无用户抱怨或案例佐证。</p>
+          <p>它解决访客判断可疑头像是否为 AI 生成或深度伪造、站长提供核验入口的需求；痛点在于肉眼难辨、误信可能带来诈骗与信任损失。公开材料仅给出拖入即检的入口描述，价值判断属工作流结构推理，尚无用户抱怨或案例佐证。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库星数从 47 升至 68 后回落至 66，仅反映开发者关注度波动，缺少访客使用反馈、站点流量或客户案例，无法判断是否有人持续使用；中文生态检索亦未发现相关公开讨论。</p>
+          <p>仓库星数从 47 升至 68 后回落至 66，属关注度信号，不能证明访客持续使用；缺少站点流量、检测调用量、用户反馈或客户案例，无法判断是否形成稳定使用共识。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/INFIRNALDRAGON/ai-image-check-hugo-site" target="_blank" rel="noopener">ai-image-check-hugo-site · 2026-12-15 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>检测能力由第三方 FaceOnLive 提供，仓库未披露定价、调用额度或商业条款；可能的付费方是站长或检测服务转售，但这是判断而非已验证事实，成本与收入路径均不明。</p>
+          <p>检测能力来自第三方 FaceOnLive，仓库未披露定价、调用额度或商业条款；谁付费、按次计费还是站长自担成本均无公开依据，这是判断而非已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料未披露检测准确率、误判处理方式或人工复核边界，也未说明人脸搜索与深度伪造检测的区分，承诺能否确定性交付尚无法核对。</p>
+          <p>未披露检测准确率、误判处理方式或人工复核边界，拖入即得判断的承诺能否确定性交付无法核对；第三方识别服务的结果可信度是交付确定性的关键缺口。</p>
         </article>
       </div>
     </details>
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-22。未发现仅限该覆盖范围。 · 2026-12-22</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-23。未发现仅限该覆盖范围。 · 2026-12-23</p>
       </div>
     </div>
   </section>
@@ -226,7 +229,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1262 个 →
+        AI + 开发 共 1298 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +321,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4297 个案例 · 178 份生意判断</span>
+    <span>4399 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-23</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

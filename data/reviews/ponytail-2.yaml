@@ -40,3 +40,52 @@
   usage_reason_en: 'Inference: ponytail encodes a lazy-senior-developer standard as a reusable prompt
     and skill so the agent makes fewer unnecessary changes during generation, sparing developers a trimming
     review pass; teams controlling patch scope would choose it when agent edits are frequent.'
+- id: req-full-ponytail-2-2026-12-23
+  project_slug: ponytail-2
+  level: full
+  reviewed_at: '2026-12-23T02:57:17Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 AI 编码代理过度设计、补丁过大导致审查负担重的问题，以“最懒资深开发者”角色约束减少不必要改动；这是基于产品说明的工作流结构推理，尚无用户反馈佐证痛点强度。
+    evidence_ids:
+    - ev-e0b066a296c1cf93
+    - ev-2ba8a01c144afd01
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有官网与仓库自述，没有用户评价、issue 讨论或持续使用证据；官网的 53% 代码减少等数字为项目自报，缺少独立复现。
+    evidence_ids:
+    - ev-e0b066a296c1cf93
+    - ev-b4bfa839a640ab22
+  - gate: model
+    status: insufficient
+    reason: 开源提示词与技能未披露任何收费或商业路径，买方可能是个人开发者或团队，尚无付费证据；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-b4bfa839a640ab22
+    - ev-45478195f933e14d
+  - gate: truth
+    status: insufficient
+    reason: 提示词和技能能否稳定约束代理行为、减少的改动是否可核对，公开材料未提供独立实测；官网自报的 98% 风险逻辑带测试也未经第三方验证。
+    evidence_ids:
+    - ev-e0b066a296c1cf93
+    - ev-a361ecb012f0d796
+  next_validation: 收集 ponytail 仓库的 issue 或讨论区，查看开发者对代理改动范围与实际效果的反馈。
+  market: ''
+  job: 开发者在 Claude Code 或 Codex 中让 AI 代理修改代码时，需要代理在动手前判断哪些改动不必要，只写能解决问题的最少代码；技术负责人审查 AI 生成补丁时，也需要按资深开发者的取舍标准压缩改动范围。
+  job_en: Developers letting an AI agent edit code in Claude Code or Codex need the agent to judge which
+    changes are unnecessary and write only the least code that works; tech leads reviewing AI-generated
+    patches need the change scope trimmed by a senior-developer standard.
+  pain: AI 编码代理倾向生成超出需求的改动、多余抽象和冗余代码，开发者要逐行审查并事后删减，补丁越大审查负担越重、token 与时间成本越高。
+  pain_en: AI coding agents tend to produce changes beyond the requirement, extra abstractions and redundant
+    code, forcing developers to review line by line and trim afterward; larger patches mean heavier review
+    and higher token and time cost.
+  current_alternative: 在提示词里手动写“保持简单、最小改动”，逐条审查代理生成的补丁，或事后重构删减；团队也可能靠代码审查规范人工把关。
+  current_alternative_en: Manually adding keep-it-simple, minimal-change instructions to prompts, reviewing
+    agent patches line by line, or refactoring and trimming afterward; teams may also rely on manual code-review
+    conventions.
+  usage_reason: 推断：ponytail 把“最懒的资深开发者”取舍标准固化为可复用的提示词和 JavaScript 技能，代理在生成阶段就少写不必要代码，开发者因此省掉一轮删减审查；需要控制补丁范围的团队在代理改动频繁时会选择它。
+  usage_reason_en: 'Inference: ponytail encodes a lazy-senior-developer standard as a reusable prompt
+    and JavaScript skill so the agent writes fewer unnecessary changes during generation, sparing developers
+    a trimming review pass; teams controlling patch scope would choose it when agent edits are frequent.'

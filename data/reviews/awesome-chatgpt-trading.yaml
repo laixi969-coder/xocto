@@ -460,3 +460,47 @@
   usage_reason_en: 'Inference: users might try it to avoid assembling the multi-agent voting and Alpaca
     order pipeline themselves, but no user feedback or case shows that burden reduced or outcomes improved,
     so the reason to choose it is not established.'
+- id: req-full-awesome-chatgpt-trading-2026-12-23
+  project_slug: awesome-chatgpt-trading
+  level: full
+  reviewed_at: '2026-12-23T02:52:37Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图让个人交易者用多代理投票加回测生成决策日志，但公开材料只有功能说明与星标，没有用户痛点、不采用代价或旧流程证据；且最终仓位仍需人工确认，AI 交易建议对个人用户并非刚性必需，价值关存疑。
+    evidence_ids:
+    - ev-da036af8da5d8cfc
+    - ev-2aa31aa944208afc
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该仓库的 issue、discussion 与 README 更新，查找用户报告的实际部署场景、回测结果或 Alpaca 模拟/实盘使用反馈，以确认是否有人持续使用并替代旧流程。
+  market: ''
+  job: 个人量化交易者或金融专业学生在笔记本上处理行情与回测脚本，希望借助 AI 代理完成多空论证、回测并生成可核对的交易决策日志，再决定是否在 Alpaca 模拟或实盘下单。
+  job_en: An individual quant trader or finance student working on a laptop with market data and backtest
+    scripts wants AI agents to run bull/bear arguments and backtests, produce a verifiable decision log,
+    and then decide whether to place paper or live Alpaca orders.
+  pain: 公开材料只说明仓库提供多代理投票与回测流程，没有用户反馈、issue 或案例说明手动拼回测脚本和下单具体卡在哪一步、造成什么损失或频率多高；产品能力本身不能当作痛点证据。
+  pain_en: Public materials only describe the repo's multi-agent voting and backtest workflow; no user
+    feedback, issues, or cases show where manual backtest scripting and order placement actually hurt,
+    how often, or with what cost. Product capability is not pain evidence.
+  current_alternative: 公开材料未说明目标用户当前用什么替代：可能是 TradingAgents、Vibe-Trading 等上游项目、券商自带回测工具，或自己写脚本；仓库本身只是把这些现成代理串起来。
+  current_alternative_en: 'Public materials do not say what target users use today: possibly upstream
+    projects like TradingAgents or Vibe-Trading, broker backtesting tools, or self-written scripts; the
+    repo mainly wires existing agents together.'
+  usage_reason: 推断：相较手动拼脚本，仓库把多空委员会投票、回测和 Alpaca 下单串成一条流程，可能减少拼接与记录负担；但缺少用户反馈或案例证明有人因此选择它，且最终仓位仍需人工确认，选择动机未被公开证据支持。
+  usage_reason_en: 'Inference: versus hand-wiring scripts, the repo chains bull/bear voting, backtests,
+    and Alpaca orders into one flow, which could reduce glue work and logging burden; but no user feedback
+    or cases show anyone chose it for that reason, and final positions still need human confirmation,
+    so the motivation is unsupported by public evidence.'

@@ -41,3 +41,52 @@
     anomaly attribution and improvement suggestions, they remove the manual cross-system aggregation and
     comparison step and tie review conclusions to specific lines; operations staff would choose it during
     monthly reviews or recurring anomalies.'
+- id: req-full-美云智数发布11个工业智能体场景数收窄转入经营深度-b2b-2026-12-23
+  project_slug: 美云智数发布11个工业智能体场景数收窄转入经营深度-b2b
+  level: full
+  reviewed_at: '2026-12-23T02:59:47Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决制造企业月度经营复盘中跨系统数据汇总与异常归因的痛点，旧流程依赖人工导出报表比对，结构上成立；但公开材料未说明智能体读取哪些工厂数据、执行什么动作、交付何种经营结论，交付确定性仍属推理。
+    evidence_ids:
+    - ev-eb6aeb8d7e5a5e23
+    - ev-93f67d34e5e3bae8
+  - gate: consensus
+    status: insufficient
+    reason: 仅有发布报道与官网自述的行业覆盖，未给出客户名称、采用规模或用户反馈，无法判断工厂是否已接受这类智能体。
+    evidence_ids:
+    - ev-f0478972b6fc6918
+    - ev-eb6aeb8d7e5a5e23
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、计费方式或买方，无法判断按席位还是按经营结果收费；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-eb6aeb8d7e5a5e23
+  - gate: truth
+    status: insufficient
+    reason: 未说明智能体读取哪些数据、结论由谁确认、错误归因如何兜底，交付确定性无法核对。
+    evidence_ids:
+    - ev-eb6aeb8d7e5a5e23
+    - ev-93f67d34e5e3bae8
+  next_validation: 查找美云智数官方发布的11个工业智能体产品页或客户案例，核对具体场景、数据输入、交付物与定价。
+  market: ''
+  job: 制造企业的工厂经营管理人员在月度经营复盘时，处理产线、设备与成本数据，判断异常原因并形成可落到具体产线的改进措施。
+  job_en: Factory operations managers at manufacturers review monthly performance, working with production-line,
+    equipment and cost data to diagnose anomalies and define corrective actions tied to specific lines.
+  pain: 公开材料仅说明美云智数提供覆盖数据采集、供应链、品质管理的全价值链SaaS，未披露智能体读取哪些工厂数据、执行什么动作；痛点来自工作流推理：月度复盘需跨多套系统汇总产线、设备与成本数据，异常归因慢且口径不一，改进措施难追溯到具体产线。
+  pain_en: 'Public material only states that Meicloud offers full-value-chain SaaS covering data collection,
+    supply chain and quality management, without disclosing which factory data the agents read or what
+    actions they take; the pain is inferred from workflow structure: monthly reviews require aggregating
+    line, equipment and cost data across multiple systems, anomaly attribution is slow and inconsistent,
+    and corrective actions are hard to trace to specific lines.'
+  current_alternative: 经营分析人员从ERP、MES等系统导出报表，在表格中手工比对，或依赖固定报表与外部咨询完成复盘。
+  current_alternative_en: Analysts export reports from ERP and MES systems and compare them manually in
+    spreadsheets, or rely on fixed reports and external consultants to complete the review.
+  usage_reason: 推断：若智能体直接读取工厂经营数据并输出可追溯的异常归因与改进建议，可省去人工跨系统汇总与比对这一步，使复盘结论落到具体产线；工厂经营人员会在月度复盘或异常频发时选择它。
+  usage_reason_en: 'Inference: if the agents read factory operations data directly and output traceable
+    anomaly attribution and improvement suggestions, they remove the manual cross-system aggregation and
+    comparison step and tie review conclusions to specific lines; operations staff would choose it during
+    monthly reviews or recurring anomalies.'

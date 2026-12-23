@@ -39,3 +39,49 @@
   usage_reason_en: 'Inference: if Flowhow consolidates scattered process documents and experience records
     into queryable answers, employees may reduce searching and asking colleagues during handoffs or process
     lookups; current material is insufficient to confirm this causal link.'
+- id: req-full-flowhow-2026-12-23
+  project_slug: flowhow
+  level: full
+  reviewed_at: '2026-12-23T02:54:43Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决员工在交接或跨团队执行时找不到内部流程正确做法的问题；公开材料仅有“公司工作方式的上下文层”定位，痛点与交付闭环属工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-a79eb285d7aa3044
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 公开资料 产品页定位描述，无用户评价、采用、留存或重复使用证据，无法判断员工是否真的把流程查找迁移到该产品。
+    evidence_ids:
+    - ev-a79eb285d7aa3044
+  - gate: model
+    status: insufficient
+    reason: 材料未披露定价、买方或付费路径；按定位推断可能由企业按团队席位付费，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-a79eb285d7aa3044
+  - gate: truth
+    status: insufficient
+    reason: 未说明 AI 接收哪些公司材料、执行什么动作、人工确认边界与最终交付结果，无法核验承诺能否确定性兑现。
+    evidence_ids:
+    - ev-a79eb285d7aa3044
+  next_validation: 收集 Flowhow 官方产品页或演示文档，确认其接收的公司材料、AI 执行动作、人工确认步骤与最终交付结果。
+  market: ''
+  job: 公司员工在接手新职责、跨团队协作或岗位交接时，需要从分散的流程文档、聊天记录和经验笔记中找出某项内部流程的正确做法，并据此完成操作或交接。
+  job_en: Company employees taking on new responsibilities, working across teams, or handing off work
+    need to find the correct way to execute an internal process from scattered process docs, chat logs,
+    and experience notes, then act on it.
+  pain: 公开材料仅给出“公司工作方式的上下文层”定位，未直接陈述用户痛点；结构推理上，内部流程知识散落在文档库、聊天与个人经验中，员工在交接或跨团队执行时需反复翻找和询问同事，且答案随人员流动而丢失。
+  pain_en: Public material only positions it as a context layer for how a company works and states no
+    user pain directly; by structural inference, internal process knowledge is scattered across repositories,
+    chat, and personal memory, so employees repeatedly search and ask colleagues during handoffs, and
+    answers are lost when people leave.
+  current_alternative: 公司内部文档库（如 Wiki、共享盘）、聊天记录与邮件检索，以及直接向熟悉流程的同事口头询问。
+  current_alternative_en: Internal document repositories such as wikis and shared drives, searching chat
+    logs and email, and asking knowledgeable colleagues directly.
+  usage_reason: 推断：若 Flowhow 能把分散的流程文档与经验记录汇总为可查询的上下文，员工在交接或查找流程时可直接获得答案，省去逐库翻找和等待同事回复的步骤；该因果目前仅由定位描述支撑，尚无用户反馈或案例佐证。
+  usage_reason_en: 'Inference: if Flowhow consolidates scattered process documents and experience records
+    into a queryable context, employees can get answers directly during handoffs or process lookups, skipping
+    repository-by-repository searching and waiting for colleague replies; this causal link rests only
+    on the positioning statement, with no user feedback or case evidence yet.'

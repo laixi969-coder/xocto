@@ -477,3 +477,55 @@
     stitching, timestamp alignment, and separate screenshot steps, and its open-source no-account form
     fits directly into a pipeline; engineers batch-feeding video to agents would pick it when building
     that pipeline.'
+- id: req-full-video-to-markdown-2026-12-23
+  project_slug: video-to-markdown
+  level: full
+  reviewed_at: '2026-12-23T02:59:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的需求是把视频内容变成 agent 可读的结构化文本，痛点是视频无法被 agent 直接读取、需人工转录截图拼装；公开说明给出输入（YouTube/Loom/MP4）到交付（带时间戳转录、关键片段、截图
+      Markdown）的闭环，属工作流结构推理，尚无用户痛点原话。
+    evidence_ids:
+    - ev-0ed0d21b68b35eeb
+    - ev-831fca2615b3997d
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从 461 升至 771，说明开发者社区持续关注，但收藏与关注属规模信号，不能证明目标用户已将其留在工作流或持续使用；缺少 issue、讨论或用户评价佐证采用。
+    evidence_ids:
+    - ev-0ed0d21b68b35eeb
+    - ev-2afe971cd2357e4e
+  - gate: model
+    status: insufficient
+    reason: 开源、无需账号，公开材料未披露定价、付费主体或收入路径；可能由开发者自用或企业内嵌，属判断而非已验证事实，存在仅靠关注度而无付费路径的风险。
+    evidence_ids:
+    - ev-0ed0d21b68b35eeb
+  - gate: truth
+    status: insufficient
+    reason: 公开说明承诺转录、关键片段与截图输出，但缺少可复现的实测结果、准确率或失败案例，交付确定性与人工校对边界尚未核验。
+    evidence_ids:
+    - ev-0ed0d21b68b35eeb
+    - ev-831fca2615b3997d
+  next_validation: 追踪该项目仓库的 issue 与 discussion，确认实际部署场景、替代的旧流程及转录与截图输出的可复现质量。
+  market: ''
+  job: 搭建 AI agent 视频管线的工程师，在需要让 agent 读取 YouTube 会议录像、Loom 录屏或本地 MP4 教程内容时，把视频转成带时间戳的转录文本、关键片段标记和截图，输出一份
+    agent 可直接读取的 Markdown 文件。
+  job_en: Engineers building AI agent video pipelines take a YouTube meeting recording, Loom capture,
+    or local MP4 tutorial and convert it into a timestamped transcript with key moments and screenshots,
+    producing a Markdown file an agent can read directly.
+  pain: 公开材料只说明产品能力，未给出用户抱怨；从工作流结构推断，视频内容无法被 agent 直接读取，用户需先取得转录、定位关键片段并截图，再手工整理成结构化文本，否则 agent 无法基于视频内容工作。
+  pain_en: Public materials state only product capability, not user complaints; by workflow inference,
+    video content is not directly readable by agents, so users must obtain a transcript, locate key moments,
+    capture screenshots, and manually assemble structured text before an agent can work from the video.
+  current_alternative: 公开材料未说明现有替代方式；从任务结构推断，常见旧做法是手动复制字幕或转录、自行截取关键画面并拼装成 Markdown，或分别调用转录与截图工具再人工整合。
+  current_alternative_en: Public materials do not describe existing alternatives; by task structure, the
+    common old approach is manually copying captions or transcripts, capturing key frames, and assembling
+    Markdown, or calling separate transcription and screenshot tools and merging them by hand.
+  usage_reason: 推断：相较手动转录、截图再拼装，该工具一次输入视频即输出带时间戳转录、关键片段与截图的单一 Markdown，省去多工具切换与人工整合步骤，因此需要把视频喂给 agent
+    的工程师会在搭建管线时选择它；尚无用户反馈证实该动机。
+  usage_reason_en: 'Inference: versus manual transcription, screenshotting, and assembly, the tool turns
+    one video input into a single Markdown with timestamped transcript, key moments, and screenshots,
+    removing tool-switching and manual merging, so engineers feeding video to agents would choose it when
+    building a pipeline; no user feedback yet confirms this motive.'

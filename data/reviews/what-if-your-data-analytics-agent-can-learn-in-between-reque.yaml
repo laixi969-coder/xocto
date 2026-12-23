@@ -43,3 +43,49 @@
     distills lessons from query records and session logs between requests and produces context artifacts,
     removing the step of re-searching months of history each time and cutting repeated errors and retries;
     inference, data teams with large query logs would choose it for this reason.
+- id: req-full-what-if-your-data-analytics-agent-can-learn-in-between-reque-2026-12-23
+  project_slug: what-if-your-data-analytics-agent-can-learn-in-between-reque
+  level: full
+  reviewed_at: '2026-12-23T02:59:31Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决数据团队自助查询数据仓库时反复踩坑、每次重查历史的问题：公开材料称最有用的上下文散落在日常查询与会话日志中，同样的错误和重试反复出现，不解决就要持续付出重复搜索的时间与成本。
+    evidence_ids:
+    - ev-2f396517153a45e3
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只说明这是 公开代码仓库 内部自用代理及其实验效果，没有外部采用、用户反馈或持续使用证据，无法判断共识是否形成。
+    evidence_ids:
+    - ev-2f396517153a45e3
+  - gate: model
+    status: insufficient
+    reason: 未披露定价或付费路径；作为内部工具，买方与收费方式均未说明，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-2f396517153a45e3
+  - gate: truth
+    status: insufficient
+    reason: 官方称实验更准确且快三倍，但未给出可核对的评测口径、样本量与人工确认边界，交付确定性尚不能量化验证。
+    evidence_ids:
+    - ev-2f396517153a45e3
+  next_validation: 收集 Qubot 的公开评测说明或部署文档，核对学习回路带来的准确率与耗时改善口径及人工确认环节。
+  market: ''
+  job: 公开代码仓库 内部的数据分析师或业务团队在需要自助查询公司数据仓库时，把自然语言问题交给 Qubot，由它检索数据并返回查询与答案，同时复用团队日常查询和代理会话日志中积累的经验。
+  job_en: Internal public code repository data analysts or business teams self-serving the company data
+    warehouse hand natural-language questions to Qubot, which retrieves data and returns queries and answers
+    while reusing lessons accumulated in the team's everyday queries and agent session logs.
+  pain: 公开材料称，最有用的上下文并不在整理好的目录里，而散落在 Hubbers 每天写的查询和 Qubot 会话日志中，同样的错误与重试反复出现；每次提问都搜索数月历史又太慢太贵。
+  pain_en: The public post states that the most useful context lives outside the catalog, in the queries
+    Hubbers write daily and in Qubot's session logs, where the same errors and retries keep recurring;
+    searching months of history for every question is too slow and costly.
+  current_alternative: 分析师手工编写 SQL、翻查历史查询记录，或依赖整理过的数据目录与人工维护的上下文文档；Qubot 第一版即采用人工整理的上下文层。
+  current_alternative_en: Analysts hand-writing SQL, digging through past query records, or relying on
+    curated data catalogs and manually maintained context documents; Qubot's first version used a curated
+    context layer.
+  usage_reason: 相较每次重新搜索数月历史或依赖人工维护的目录，代理在请求之间自动从查询记录和会话日志中提炼经验并生成上下文产物，省去重复搜索与重试的步骤；这是基于产品能力与任务的结构推理，尚无用户反馈证实。
+  usage_reason_en: Compared with re-searching months of history each time or relying on manually maintained
+    catalogs, the agent automatically distills lessons from query records and session logs between requests
+    and produces context artifacts, removing the repeated search-and-retry step; this is structural inference
+    from product capability and task, not confirmed by user feedback.

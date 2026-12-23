@@ -40,3 +40,43 @@
   usage_reason_en: 'Inference: if Bento lets agent changes to back-end services run and be verified directly
     inside the IDE, developers might switch less between editor and terminal; but the specific actions
     and deliverables are undisclosed, so the reason to choose it is not yet established.'
+- id: req-full-bento-2-2026-12-23
+  project_slug: bento-2
+  level: full
+  reviewed_at: '2026-12-23T02:52:41Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 材料只给出“面向后端开发者的 IDE”一句，无法还原它替代哪一步旧工作、解决什么痛点；所引证据均为同名餐饮与创作者平台，与该项目无关。
+    evidence_ids:
+    - ev-216ff65fd3de8bf3
+    - ev-08c9ba643c416e8e
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: Bento 官网的产品说明或演示，确认它接收什么输入、执行什么动作、交付什么结果。
+  market: ''
+  job: 后端开发者在代理式编码环境中查看、修改并验证服务代码与运行结果。
+  job_en: Back-end developers viewing, modifying and verifying service code and runtime results in an
+    agentic coding environment.
+  pain: 公开材料只说明它是面向后端开发者的 IDE，未说明代理改动后哪一步变难、不解决会失去什么，痛点尚无法识别。
+  pain_en: Public materials only describe it as an IDE for back-end developers and do not say which step
+    becomes harder after agent changes or what is lost if unsolved, so the pain point cannot yet be identified.
+  current_alternative: 后端开发者目前使用现有 IDE 配合编码代理工具完成同类工作。
+  current_alternative_en: Back-end developers currently use existing IDEs together with coding agent tools
+    for the same work.
+  usage_reason: 推断：若 Bento 能让代理对后端服务的改动在 IDE 内直接运行和验证，开发者可能减少在编辑器与终端之间切换；但具体动作和交付未披露，选择理由尚不成立。
+  usage_reason_en: 'Inference: if Bento lets agent changes to back-end services run and be verified directly
+    inside the IDE, developers might switch less between editor and terminal; but the specific actions
+    and deliverables are undisclosed, so the reason to choose it is not yet established.'

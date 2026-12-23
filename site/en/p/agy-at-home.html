@@ -82,21 +82,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-22</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-23</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Developers typically use built-in IDE coding assistants or command-line agents, or manually copy Gemini web output back into the editor and configure container isolation themselves.</dd></div>
+      <div><dt>What it replaces</dt><dd>Developers typically use built-in IDE coding assistants or command-line agents, or manually copy Gemini web output and configure container isolation themselves.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>The trend is that coding-agent entry points are moving from single IDE plugins to a layer that plugs into any ACP client, while users demand tool calls run in sandboxes they control. A possible entry is selling self-hosted sandboxing and audit capability to teams needing isolated execution, rather than building another coding assistant.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: agy-at-home connects the Gemini web app to ACP clients and routes tool calls through a self-hosted sandboxed MCP server, removing the need to write bridging and isolation setup, so developers who value execution isolation while reusing web-side model access would choose it when editing code from the terminal.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: agy-at-home connects the Gemini web app to ACP clients and routes tool calls through a self-hosted sandboxed MCP server, removing the need to write bridging and isolation setup, so developers who value execution isolation while reusing web-side model access would choose it when an agent must edit code.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>While modifying code in a terminal or an ACP client such as Zed or T3 Code, developers want to use the Gemini web app as a tool-calling coding agent whose tool calls run inside a sandboxed MCP server they control, and receive the resulting code changes.</p>
-      <p>Public materials state only the product positioning and record no user complaints; inferred from workflow structure, the pain is that letting an agent run commands locally or in the cloud risks overreach and environment contamination, while wiring a web-side model into a terminal workflow requires hand-building protocol bridging and sandboxing.</p>
+      <p>Developers modifying code in a terminal or ACP client such as Zed or T3 Code want to use the Gemini web app as a tool-calling coding agent while routing its tool calls through a sandboxed MCP server they control.</p>
+      <p>Public materials record no user complaints; inferred from workflow structure, the pain is that the Gemini web app cannot read or write local code or call tools, while letting an agent run commands directly risks overreach and environment contamination, and hand-building protocol bridging plus isolation is tedious.</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -104,7 +104,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>When developers modify code in a terminal or editors such as T3 Code and Zed, they open agy-at-home to use the Gemini web app as a coding agent; the agent&#39;s tool calls run through a user-hosted sandboxed MCP server and return code changes. The supported task range and delivery quality remain unverified.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: agy-at-home connects the Gemini web app to ACP clients and routes tool calls through a self-hosted sandboxed MCP server, removing the need to write bridging and isolation setup, so developers who value execution isolation while reusing web-side model access would choose it when editing code from the terminal.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: agy-at-home connects the Gemini web app to ACP clients and routes tool calls through a self-hosted sandboxed MCP server, removing the need to write bridging and isolation setup, so developers who value execution isolation while reusing web-side model access would choose it when an agent must edit code.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -121,6 +121,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://github.com/Wizhill05/agy-at-home" target="_blank" rel="noopener">agy-at-home · 2026-12-08 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-22</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-23</p>
       </div>
     </div>
   </section>
@@ -183,20 +186,15 @@ Public information is limited; this view will update as more evidence appears.  
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://github.com/Wizhill05/agy-at-home" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">agy-at-home</span>
-        <span class="row-desc">Open-source signal · Use the Gemini web app as a coding agent from the terminal or any ACP client (T3 Code, Zed), with its tool calls running through your own sandboxed MCP server. | repository stars: 158</span>
-        <span class="row-tail">2026-12-08</span>
-      </div></a></li>
       <li><a href="https://gemini.google.com/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">‎Google Gemini</span>
         <span class="row-desc">Market comparison · Meet Gemini, Google’s AI assistant. Get help with writing, planning, brainstorming, and more. Experience the power of generative AI.</span>
         <span class="row-tail"></span>
       </div></a></li>
-      <li><a href="https://gemini.google/us/about/?hl=en" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">Gemini – Your AI assistant from Google</span>
-        <span class="row-desc">Market comparison · Think deeper with Gemini 4 Neon, Google&#39;s frontier model. Explore real-time conversational Gemini Live, handle daily tasks, and turn ideas into action.</span>
-        <span class="row-tail"></span>
+      <li><a href="https://github.com/Wizhill05/agy-at-home" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">agy-at-home</span>
+        <span class="row-desc">Open-source signal · Use the Gemini web app as a coding agent from the terminal or any ACP client (T3 Code, Zed), with its tool calls running through your own sandboxed MCP server. | repository stars: 158</span>
+        <span class="row-tail">2026-12-08</span>
       </div></a></li>
     </ul>
   </section>
@@ -236,7 +234,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1262 in AI + Dev →
+        1298 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -328,7 +326,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4297 cases · 178 business reads</span>
+    <span>4399 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-23</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

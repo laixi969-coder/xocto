@@ -82,29 +82,29 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-22</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-23</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>常见旧做法是把项目说明写进提示词、维护 README 或手工复制历史对话，在每次会话开始时重新提供背景。</dd></div>
+      <div><dt>替代了什么</dt><dd>目前常见做法是把项目说明写进提示词、维护 README 或手工复制历史对话，再在每次会话开始时重新提供。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势：编码代理开始把“跨会话记忆”从模型能力拆成可插拔的本地组件。切入：面向使用 DeepSeek Harness 的团队，从项目约定、历史决策这类高价值上下文入手，做可审计、可迁移的记忆层，而不是泛化的聊天记录保存。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较每次手工粘贴背景，该插件把对话信息分层保存在本地并在后续会话调用，省去重复整理与粘贴这一步；需要跨会话保持项目约定的开发者会在长周期项目中选用它。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较每次手工粘贴背景，该插件把信息分层保存在本地并在后续会话调用，减少重复整理和粘贴这一步；需要跨会话保持项目约定的开发者会在长项目中使用它。</dd></div>
       <div><dt>风险与下一步核验</dt><dd>收集该仓库的 README、issue 或 discussion，核验记忆写入与检索流程、已知失败案例及用户反馈。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>开发者在 DeepSeek Harness 中跨多次会话推进同一项目时，需要让助手记住此前的项目约定、历史决策和背景资料，以便继续处理代码与任务而不必从头交代。</p>
-      <p>公开材料只说明插件提供本地分层长期记忆，未直接记录用户抱怨；按工作流结构推断，编码代理会话上下文有限，项目约定和历史决策在会话间丢失，开发者只能反复粘贴或手工整理说明，后续输出也容易偏离既有约定。</p>
+      <p>开发者在 DeepSeek Harness 中跨多次会话处理同一项目时，需要助手记住此前的项目约定、历史决策和上下文，避免每次重新粘贴背景资料。</p>
+      <p>编码代理的会话上下文有限，项目约定和历史决策容易丢失，开发者只能反复粘贴或手工整理说明，既增加操作负担，也容易让后续输出偏离既有约定。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决编码代理跨会话丢失项目约定与历史决策的问题，痛点具体，旧做法是反复粘贴提示词或手工整理说明；此为工作流结构推理，仓库说明仅证实本地分层记忆能力。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较每次手工粘贴背景，该插件把对话信息分层保存在本地并在后续会话调用，省去重复整理与粘贴这一步；需要跨会话保持项目约定的开发者会在长周期项目中选用它。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决编码代理跨会话丢失项目约定和历史决策的问题，痛点具体，旧做法是反复粘贴提示词或手工整理说明；这是基于产品说明的工作流结构推理。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较每次手工粘贴背景，该插件把信息分层保存在本地并在后续会话调用，减少重复整理和粘贴这一步；需要跨会话保持项目约定的开发者会在长项目中使用它。</p></div>
         <div><span class="field-k">会改变判断的未知</span><p>收集该仓库的 README、issue 或 discussion，核验记忆写入与检索流程、已知失败案例及用户反馈。</p></div>
       </div>
       <div class="gate-audit">
@@ -113,14 +113,17 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决编码代理跨会话丢失项目约定与历史决策的问题，痛点具体，旧做法是反复粘贴提示词或手工整理说明；此为工作流结构推理，仓库说明仅证实本地分层记忆能力。</p>
+          <p>它解决编码代理跨会话丢失项目约定和历史决策的问题，痛点具体，旧做法是反复粘贴提示词或手工整理说明；这是基于产品说明的工作流结构推理。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料只有仓库说明与约45至55个星标，缺少用户反馈、采用案例或重复使用证据，星标只反映关注度，不能证明共识强度。</p>
+          <p>公开材料只有仓库说明和约45至57个星标，缺少用户反馈、采用案例或重复使用证据，尚不能判断共识强度。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/PersistentJZH/dsh-memory-bond" target="_blank" rel="noopener">dsh-memory-bond · 2026-12-04 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-22。未发现仅限该覆盖范围。 · 2026-12-22</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-23。未发现仅限该覆盖范围。 · 2026-12-23</p>
       </div>
     </div>
   </section>
@@ -226,7 +229,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1262 个 →
+        AI + 开发 共 1298 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +321,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4297 个案例 · 178 份生意判断</span>
+    <span>4399 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-23</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

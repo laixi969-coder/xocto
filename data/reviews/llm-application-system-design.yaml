@@ -377,3 +377,54 @@
     retrieval, tooling, agents, evaluation and operations in one engineering framework, letting a team
     align terminology and design trade-offs at kickoff and reducing cross-source comparison and missed
     steps; the star count rising from 83 to 89 shows attention only, not a reason to choose it.'
+- id: req-full-llm-application-system-design-2026-12-23
+  project_slug: llm-application-system-design
+  level: full
+  reviewed_at: '2026-12-23T02:55:37Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是 LLM 应用团队在启动与架构评审时缺少统一系统设计参考的需求，痛点是知识散落在博客与会议、需自行拼凑并反复试错。公开事实仅给出指南覆盖的主题范围，痛点强度与不采用代价属工作流结构推理，尚无用户抱怨或案例佐证。
+    evidence_ids:
+    - ev-522fb7abc4e814c5
+    - ev-190417e24cdc963c
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从 84 缓慢升至 90，说明有开发者关注该指南，但收藏属关注度而非持续采用；公开材料没有 issue、讨论或使用反馈，无法判断目标用户是否把它留在工作流中。
+    evidence_ids:
+    - ev-522fb7abc4e814c5
+    - ev-190417e24cdc963c
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、赞助、付费课程或企业授权等任何变现路径，买方可能是个人开发者、团队或赞助方，均属推断而非已验证事实；这是商业证据缺口，不反推需求不存在。
+    evidence_ids:
+    - ev-522fb7abc4e814c5
+  - gate: truth
+    status: insufficient
+    reason: 公开材料只有仓库简介与收藏数，没有目录结构、章节内容或可复现实测，无法核对指南是否真正覆盖其宣称的推理到运维全链路，也无法判断其内容是否随模型与工具演进保持准确。
+    evidence_ids:
+    - ev-522fb7abc4e814c5
+    - ev-190417e24cdc963c
+  next_validation: 追踪该 公开代码仓库 仓库的 README 目录、issue 与 discussion，确认是否有团队引用它做架构决策、报告内容错误或提出章节需求，以核对交付确定性与持续使用。
+  market: ''
+  job: LLM 应用工程师或技术负责人在项目启动与架构评审阶段，面对推理、上下文、检索、工具调用、agent、评估与运维等分散材料，需要形成一套可落地的系统设计参考，以确定技术选型与可靠性方案。
+  job_en: An LLM application engineer or tech lead at project kickoff and architecture review must turn
+    scattered material on inference, context, retrieval, tools, agents, evaluation and operations into
+    a workable system design to fix technology choices and reliability plans.
+  pain: 公开材料只给出该指南覆盖的主题范围，未提供用户抱怨或案例；从工作流结构推断，痛点是相关知识散落在技术博客与会议中，团队需自行拼凑并反复试错，缺少统一口径会拖慢设计决策并放大可靠性风险。
+  pain_en: Public material only states the guide's topic coverage, with no user complaints or cases; by
+    workflow inference, the pain is that this knowledge is scattered across blogs and talks, so teams
+    must stitch it together and retry, and the lack of a shared reference slows design decisions and raises
+    reliability risk.
+  current_alternative: 公开材料未记录用户现有做法；结构上可推断的替代是分散的技术博客、会议演讲、厂商文档与团队内部经验，以及直接照搬开源示例代码。
+  current_alternative_en: Public material does not record current user practice; the structurally inferred
+    alternatives are scattered blogs, conference talks, vendor docs, internal team lore, and copying open-source
+    sample code directly.
+  usage_reason: 推断：相较逐篇翻博客与会议材料，该指南把推理、检索、工具、agent、评估与运维组织成一份统一参考，减少团队在启动阶段自行搜集与对齐口径的步骤，因此处于架构选型期的 LLM
+    应用工程师与技术负责人会在项目启动时选择它。
+  usage_reason_en: 'Inference: versus reading blogs and talks one by one, the guide organizes inference,
+    retrieval, tools, agents, evaluation and operations into one reference, cutting the search-and-align
+    step at kickoff, so LLM engineers and tech leads in architecture selection would pick it at project
+    start.'

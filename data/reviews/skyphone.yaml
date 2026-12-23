@@ -40,3 +40,50 @@
   usage_reason_en: 'Inference: skyphone streams the phone screen to a computer-use engine and turns voice
     or text commands into taps and typing, reducing manual step-by-step operation, so users needing remote
     assistance or repetitive Android phone operations would choose it.'
+- id: req-full-skyphone-2026-12-23
+  project_slug: skyphone
+  level: full
+  reviewed_at: '2026-12-23T02:58:09Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 Android 手机远程操作和重复任务自动化的需求，痛点是手动点击输入步骤多；公开材料仅说明屏幕流式传输与命令执行能力，价值判断属于工作流结构推理，尚无用户痛点或采用证据。
+    evidence_ids:
+    - ev-cf5d701631f6c166
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有仓库简介，未提供星标、分叉、下载、issue 讨论或用户评价等可归因到该产品的关注与采用信号；skyphone.jp 是无关通话应用，不能作为共识证据。
+    evidence_ids:
+    - ev-cf5d701631f6c166
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未披露定价或商业模式，买方可能是个人开发者或移动设备运维团队，这是判断而非已验证事实；公开材料没有付费路径或采购记录。
+    evidence_ids:
+    - ev-cf5d701631f6c166
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明支持的操作范围、安全边界、人工确认机制和交付确定性；依赖 ChatGPT Skydive 实时引擎的可用性与权限边界也未披露，无法核验承诺能否稳定交付。
+    evidence_ids:
+    - ev-cf5d701631f6c166
+  next_validation: 收集 skyphone 仓库的 README、issue、release 说明或部署文档，核验支持的操作范围、安全边界、人工确认机制和部署方式。
+  market: ''
+  job: Android 用户或移动设备测试/运维人员在需要远程操作手机时，通过语音或文本命令让 AI 查看手机屏幕并执行点击、输入等操作，以完成设置、查找或重复任务。
+  job_en: Android users or mobile-device test/ops staff who need to operate a phone remotely use voice
+    or text commands to let AI view the phone screen and perform taps, typing, and other actions to complete
+    setup, lookup, or repetitive tasks.
+  pain: 公开材料仅说明产品通过 WebRTC 将手机屏幕流式传输给 ChatGPT 的 Skydive 实时计算机使用引擎并执行语音或文本命令；手机上的重复点击、输入和远程协助步骤多且难以自动化，属于从产品能力与任务结构作出的推断，尚无用户抱怨或案例直接佐证。
+  pain_en: Public material only states that the product streams the phone screen to ChatGPT's Skydive
+    realtime computer-use engine over WebRTC and executes voice or text commands; the pain of many manual
+    taps, typing, and remote-assistance steps being hard to automate is inferred from product capability
+    and task structure, with no direct user complaint or case evidence.
+  current_alternative: 用户目前手动操作手机，或使用 ADB 等命令行工具逐条执行指令；公开材料未提供这些替代方式的用户反馈或对比数据。
+  current_alternative_en: Users currently operate phones manually or use command-line tools such as ADB
+    to execute instructions one by one; public material provides no user feedback or comparison data on
+    these alternatives.
+  usage_reason: 推断：skyphone 将手机屏幕实时流式传输给计算机使用引擎，并把语音或文本命令转成点击、输入等动作，减少用户手动逐步操作，因此需要远程协助或重复操作 Android 手机的用户会选择它；尚无用户反馈或案例证实该选择动机。
+  usage_reason_en: 'Inference: skyphone streams the phone screen to a computer-use engine and turns voice
+    or text commands into taps and typing, reducing manual step-by-step operation, so users needing remote
+    assistance or repetitive Android phone operations would choose it; no user feedback or case confirms
+    this motivation.'

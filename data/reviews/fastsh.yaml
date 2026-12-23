@@ -454,3 +454,61 @@
     and an MCP endpoint, cutting per-command startup overhead and raw-page context load; Windows developers
     running Claude Code, Codex, or Cursor who frequently execute commands or read web pages would choose
     it for that reason.'
+- id: req-full-fastsh-2026-12-23
+  project_slug: fastsh
+  level: full
+  reviewed_at: '2026-12-23T02:54:36Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 Windows 上 AI 编码代理执行本地命令、提炼网页和调用 MCP 工具的需求，痛点是 Windows 缺原生类 Unix shell 导致代理经 WSL 或脚本绕行、启动慢且配置繁琐；官方基准与独立
+      24 项任务测试支持交付可确定，但痛点强度属工作流结构推理，缺用户自述。
+    evidence_ids:
+    - ev-fb2c58570c91a726
+    - ev-8d65fd9f4df2aca8
+  - gate: consensus
+    status: supported
+    reason: 公开代码仓库 仓库收藏从 2,736 增至 2,795，说明开发者社区持续关注该工具；但收藏属关注度而非持续采用，公开材料未见 issue、讨论或用户反馈说明谁在何种场景长期使用。
+    evidence_ids:
+    - ev-f71fd327e0b63c82
+    - ev-966d3be3378b0dee
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或收入路径，开源仓库与免费下载是唯一可见分发方式；这是商业证据缺口，不反推需求不存在，但无法判断钱来自个人开发者、团队采购还是赞助。
+    evidence_ids:
+    - ev-ce326b70bd27b18a
+    - ev-8d65fd9f4df2aca8
+  - gate: truth
+    status: insufficient
+    reason: 产品承诺原生 Rust .exe 的命令执行、网页提炼与 MCP server 交付，但公开材料只有基准与安装步骤，缺可复现的独立实测、失败处理与安全边界说明，无法确认交付稳定发生。
+    evidence_ids:
+    - ev-fb2c58570c91a726
+    - ev-5b1845a2ac624931
+  next_validation: 追踪 公开代码仓库 仓库的 issue 与 discussion，确认是否有开发者报告在 Windows 上以 fastsh 替代 WSL 或脚本配置 MCP 工具的实际部署与使用反馈。
+  market: ''
+  job: 在 Windows 10/11 上使用 Claude Code、Codex、Cursor 等 AI 编码代理的开发者，在代理需要执行本地 shell 命令、抓取并提炼网页内容、或把本地能力暴露为
+    MCP 工具时，打开 fastsh 这个独立 .exe，拿到命令输出、结构化网页摘要和可调用的工具端点。
+  job_en: A developer running AI coding agents (Claude Code, Codex, Cursor) on Windows 10/11 opens the
+    standalone fastsh .exe when the agent needs to run local shell commands, distill web pages, or expose
+    local capabilities as MCP tools, and receives command output, structured page summaries, and a callable
+    tool endpoint.
+  pain: 公开材料显示 fastsh 定位为 Windows 上给 AI agent 用的更快 shell，并提供官方基准与独立 24 项任务测试；结构推理上，Windows 缺少原生类 Unix
+    shell，代理调用命令与抓取网页需经 WSL 或额外脚本，带来启动延迟与配置摩擦。但公开材料未给出用户自述的痛点强度与不采用代价。
+  pain_en: Public materials position fastsh as a faster shell for AI agents on Windows and cite official
+    benchmarks plus an independent 24-task test; by structural inference, Windows lacks a native Unix-like
+    shell, so agent command execution and web fetching go through WSL or ad-hoc scripts, adding startup
+    latency and setup friction. Public materials do not include user-stated pain intensity or cost of
+    not adopting.
+  current_alternative: Windows 上通过 WSL、Git Bash 或 PowerShell 让代理执行命令，网页内容用 curl 加手工解析或现成抓取脚本，MCP 工具则自行编写并配置服务器；公开材料未说明用户实际如何组合这些替代。
+  current_alternative_en: On Windows, agents run commands through WSL, Git Bash, or PowerShell; web content
+    is fetched with curl plus manual parsing or ad-hoc scraping scripts; MCP tools are hand-written and
+    configured as servers. Public materials do not show how users actually combine these alternatives.
+  usage_reason: 推断：相较 WSL 或脚本拼接，fastsh 以单个原生 Rust .exe 同时提供命令执行、网页提炼和 MCP server，省去安装 WSL、编写抓取脚本和单独配置
+    MCP 服务器的步骤，并可能缩短代理调用命令的启动延迟；因此正在 Windows 上跑 Claude Code、Codex、Cursor 且需要本地工具调用的开发者会在配置代理环境时选择它。
+  usage_reason_en: 'Inference: compared with WSL or script stitching, fastsh ships command execution,
+    web distillation, and an MCP server in one native Rust .exe, removing the steps of installing WSL,
+    writing scraping scripts, and separately configuring an MCP server, and may cut agent command startup
+    latency; developers running Claude Code, Codex, or Cursor on Windows who need local tool calls would
+    therefore pick it when setting up an agent environment.'

@@ -40,3 +40,50 @@
   usage_reason_en: 'Inference: ox turns a text description directly into a pull request, skipping the
     developer''s reproduce-then-locate steps, so small teams with frequent bug reports and limited engineering
     capacity would choose it before bugs enter the backlog.'
+- id: req-full-ox-2026-12-23
+  project_slug: ox
+  level: full
+  reviewed_at: '2026-12-23T02:56:59Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决缺陷从文字描述到代码修复之间的复现与定位负担：报障人只能写工单，开发者需手工复现、定位再改代码，修复被排期延后。旧替代是工单加人工修改，产品以文字直接产出拉取请求，交付物可审阅，结构上成立；此为工作流推理，非用户采用证据。
+    evidence_ids:
+    - ev-b6f8fe678793d0eb
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有一句产品说明，没有用户反馈、客户案例或采用数据说明谁在用、为何留下；中文生态检索也未发现相关讨论，共识强度无法判断。
+    evidence_ids:
+    - ev-b6f8fe678793d0eb
+    - ev-5efc8585592be916
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与买方；可能是按仓库或按修复结果向研发团队收费的团队工具，这是判断而非已验证事实，公开材料中也没有付费或采购记录。
+    evidence_ids:
+    - ev-b6f8fe678793d0eb
+  - gate: truth
+    status: insufficient
+    reason: 未说明生成的拉取请求如何验证、失败如何处理、是否需人工确认以及安全边界，交付确定性无法核对；仅凭一句说明无法确认修复质量与可合并性。
+    evidence_ids:
+    - ev-b6f8fe678793d0eb
+  next_validation: 收集 ox 官方产品页或文档，查看其仓库接入方式、生成的拉取请求示例、测试验证与人工确认流程。
+  market: ''
+  job: 非工程岗位的同事（如客服、运营、销售）在使用产品时发现缺陷，用文字描述问题并提交，希望得到一份可直接审阅的代码修复，而不是只留下一条工单。
+  job_en: A non-engineering colleague (support, ops, sales) who hits a product bug describes it in text
+    and submits it, hoping to receive a reviewable code fix rather than just leaving a ticket.
+  pain: 公开材料只给出“Text a bug, get a pull request”一句说明，未披露用户抱怨；从工作流结构推断，缺陷从发现到修复要经过写工单、开发复现、定位代码、提交修改多步，报障人无法把问题推进到代码层，修复常被排期延后。
+  pain_en: Public material offers only the line 'Text a bug, get a pull request' with no user complaints;
+    inferred from workflow structure, a bug must pass through ticket writing, developer reproduction,
+    code location and a submitted change, so the reporter cannot push it to the code layer and fixes often
+    wait in the backlog.
+  current_alternative: 报障人提交工单或聊天消息，由开发者手工复现、定位并修改代码；或使用通用 AI 编程助手，但需要开发者自己描述上下文并驱动。
+  current_alternative_en: Reporters file a ticket or chat message and a developer manually reproduces,
+    locates and edits the code; or a general AI coding assistant is used, but the developer must supply
+    context and drive it.
+  usage_reason: 推断：ox 把一段文字描述直接转成拉取请求，省去开发者先复现再定位代码的步骤，因此报障频繁但工程人手有限的中小团队会在缺陷进入排期前选择它；该动机尚无用户反馈或案例佐证。
+  usage_reason_en: 'Inference: ox turns a text description directly into a pull request, skipping the
+    developer''s reproduce-then-locate steps, so small teams with frequent bug reports and limited engineering
+    capacity would choose it before bugs enter the backlog; no user feedback or case supports this motive
+    yet.'

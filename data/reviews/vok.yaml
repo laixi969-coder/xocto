@@ -87,3 +87,53 @@
     and zero containers, removing runtime installation, image pulls and dependency resolution on target
     devices, so offline, edge or binary-distributing teams would pick it in those situations; whether
     this holds depends on model coverage and measured performance.'
+- id: req-full-vok-2026-12-23
+  project_slug: vok
+  level: full
+  reviewed_at: '2026-12-23T02:59:20Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决本地多模态推理部署依赖 Python 与容器、二进制体积大的痛点；公开说明给出零 Python、静态二进制与本地数据库的交付形态，旧替代为 Python 框架、容器或云 API。这是工作流结构推理，尚无用户抱怨或案例直接佐证。
+    evidence_ids:
+    - ev-92858a6f09beb282
+    - ev-ea7427fd39e5f8d5
+  - gate: consensus
+    status: insufficient
+    reason: 仅有开源仓库 41 星与官网自述，缺少采用规模、用户反馈、客户案例或社区讨论，无法判断开发者是否已形成使用共识；关注度不能替代持续采用证据。
+    evidence_ids:
+    - ev-ea7427fd39e5f8d5
+    - ev-92858a6f09beb282
+  - gate: model
+    status: insufficient
+    reason: 项目以 Apache-2.0 开源，公开材料未披露定价、企业支持或托管服务收费；钱可能来自企业支持、托管或 to VC，但这是判断而非已验证事实，存在仅靠融资续命的风险。
+    evidence_ids:
+    - ev-92858a6f09beb282
+    - ev-ea7427fd39e5f8d5
+  - gate: truth
+    status: insufficient
+    reason: 官网宣称支持视频、图像、音频、3D 推理与 984 KiB 静态二进制，但缺少支持模型列表、性能基准、部署文档与可复现实测，承诺能否确定性交付尚未核验。
+    evidence_ids:
+    - ev-92858a6f09beb282
+    - ev-ea7427fd39e5f8d5
+  next_validation: 收集 vok 官方文档或仓库中的支持模型列表、部署步骤与性能基准，以及仓库 issue/discussion 中的实际使用反馈。
+  market: ''
+  job: 开发者在本地设备或自托管服务器上部署图像、音频、视频或 3D 模型推理时，需要把模型服务打包成不依赖 Python 和容器、可直接分发的小体积二进制，并同时管理本地数据。
+  job_en: Developers deploying image, audio, video, or 3D model inference on local devices or self-hosted
+    servers need to package model serving as small, distributable binaries without Python or containers
+    while managing local data.
+  pain: 公开材料显示旧做法依赖 Python 运行时或容器，部署到边缘设备或客户现场时需安装解释器、依赖和容器环境，体积大、配置步骤多、维护成本高；这是从产品说明与部署形态作出的结构推理，尚无用户抱怨或案例直接佐证。
+  pain_en: Public materials indicate the old approach relies on Python runtimes or containers, requiring
+    interpreter, dependency, and container setup on edge devices or customer sites, which is large, multi-step,
+    and costly to maintain; this is a structural inference from product claims and deployment form, not
+    direct user complaints or cases.
+  current_alternative: Python 推理框架（如 PyTorch/ONNX Runtime 生态）、Docker 容器化部署，或直接调用云端推理 API。
+  current_alternative_en: Python inference frameworks (e.g., PyTorch/ONNX Runtime ecosystem), Docker containerized
+    deployment, or calling cloud inference APIs directly.
+  usage_reason: 推断：vok 以不依赖 Python 和容器的静态二进制交付推理能力，减少目标设备上的解释器安装、依赖解析和容器运行时配置步骤，因此离线部署、边缘设备或客户现场交付的团队会在需要小体积可分发产物时选择它；尚无用户反馈证实这一选择。
+  usage_reason_en: 'Inference: vok delivers inference as static binaries without Python or containers,
+    reducing interpreter installation, dependency resolution, and container runtime setup on target devices,
+    so teams doing offline, edge, or on-site delivery would choose it when a small distributable artifact
+    is needed; no user feedback yet confirms this choice.'

@@ -129,3 +129,49 @@
   usage_reason_en: 'Inference: VoxaGame turns an idea directly into a runnable game, skipping manual scene
     building and asset assembly so developers can playtest before committing; whether this holds depends
     on whether results can be edited and developed further.'
+- id: req-full-voxagame-2026-12-23
+  project_slug: voxagame
+  level: full
+  reviewed_at: '2026-12-23T02:59:24Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决从游戏想法到可玩原型需手工搭建的问题，痛点是从想法到可试玩需写代码、搭场景、调资源，旧流程是引擎手工制作或素材工具加自行拼装；此为工作流结构推理，公开材料未含用户抱怨。
+    evidence_ids:
+    - ev-c3d64423d219ea69
+  - gate: consensus
+    status: insufficient
+    reason: 仅有开源仓库约 40–44 个星标，属关注度而非采用证据；无用户案例、评价或持续使用记录，无法判断是否形成共识。
+    evidence_ids:
+    - ev-c3d64423d219ea69
+    - ev-8cf0c0a2c25a3049
+  - gate: model
+    status: insufficient
+    reason: 开源项目，公开材料未说明定价、付费路径或商业授权方式；钱可能来自开发者订阅、教育机构采购或开源赞助，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-c3d64423d219ea69
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明生成游戏的可编辑程度、运行稳定性与人工确认边界，交付确定性尚不清楚，无法核对承诺是否稳定兑现。
+    evidence_ids:
+    - ev-c3d64423d219ea69
+  next_validation: 追踪 VoxaGame 仓库的 README、示例输出与 issue/discussion，确认生成游戏的可编辑程度、运行稳定性及是否有用户反馈。
+  market: ''
+  job: 独立开发者或教学者在需要快速验证玩法或做课堂演示时，把一段游戏想法交给 VoxaGame，得到可运行的 2D 或 3D 游戏用于试玩或展示。
+  job_en: Independent developers or educators who need a quick playable prototype hand a game idea to
+    VoxaGame and get a runnable 2D or 3D game for playtesting or classroom demos.
+  pain: 公开材料只说明产品把想法转成可玩游戏，未记录用户抱怨；从工作流看，从想法到可玩原型通常要写代码、搭场景、调资源，验证一个玩法需数天，这是结构推理而非用户口述。
+  pain_en: Public material only states the product turns ideas into playable games and records no user
+    complaints; by workflow inference, going from idea to playable prototype usually requires coding,
+    scene setup and asset tuning, so validating one gameplay idea takes days.
+  current_alternative: 开发者通常用 Unity、Godot 等引擎手工搭建原型，或先用素材生成工具产出资源再自行拼装；教学者则多用现成模板或示例工程。
+  current_alternative_en: Developers typically hand-build prototypes in engines such as Unity or Godot,
+    or generate assets with asset tools and assemble them manually; educators often rely on ready-made
+    templates or sample projects.
+  usage_reason: 推断：相较在引擎里手工搭场景和拼装素材，VoxaGame 把想法直接转成可运行游戏，省去从零搭建的步骤，让开发者在投入正式开发前先试玩判断玩法是否成立；该理由成立的前提是生成结果可编辑、可继续开发。
+  usage_reason_en: 'Inference: compared with hand-building scenes and assembling assets in an engine,
+    VoxaGame turns an idea directly into a runnable game, skipping the from-scratch build so developers
+    can playtest before committing to real development; this holds only if results are editable and can
+    be developed further.'

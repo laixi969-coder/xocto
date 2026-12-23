@@ -1464,3 +1464,44 @@
   usage_reason_en: 'Inference: versus built-in framework skill mechanisms, it shows no step removed or
     verifiable result improved and instead adds antivirus-disabling and privilege-escalation steps, so
     it is hard to say which users would choose it and when.'
+- id: req-full-agent-skills-collection-2026-12-23
+  project_slug: agent-skills-collection
+  level: full
+  reviewed_at: '2026-12-23T02:51:29Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“自称给 AI 助手装技能，安装却要关杀毒、用管理员权限跑安装包”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该仓库的 README、issue 与 discussion，查找安装安全说明、用户使用反馈或可复现的安装与运行记录。
+  market: ''
+  job: 开发者想给本地运行的 LLM 助手加装模块化技能，让助手能调用外部工具或执行特定任务；但公开材料只给出“装技能”的笼统说法，没有说明谁在什么工作流里、处理什么材料、要完成哪一步具体任务。
+  job_en: Developers want to add modular skills to a locally run LLM assistant so it can call external
+    tools or perform specific tasks; public materials only say 'install skills' without naming who, in
+    what workflow, with what materials, or which concrete step is completed.
+  pain: 公开材料没有用户抱怨、工作流卡点或不采用代价；唯一可核对的事实是安装要求关闭杀毒软件并以管理员权限运行安装包，这更像是产品自身引入的风险，而不是被解决的用户痛点。
+  pain_en: Public materials contain no user complaints, workflow blockers, or cost of not solving the
+    problem; the only checkable fact is that installation asks users to disable antivirus and run a setup
+    file as administrator, which is a risk introduced by the product rather than a user pain being solved.
+  current_alternative: 公开材料未说明用户目前如何给助手加技能；常见旧做法是直接写提示词、调用现成插件或手工配置工具，但该项目没有公开对比或替代关系证据。
+  current_alternative_en: Public materials do not show how users add skills today; common old approaches
+    are writing prompts, using existing plugins, or manually configuring tools, but the project offers
+    no public comparison or replacement evidence.
+  usage_reason: 推断：只有愿意承担关闭杀毒与管理员权限风险的开发者才可能试用；公开仓库的收藏与复刻只说明关注度，不能解释为什么用户会选择它而非直接写提示词或配置现成工具。
+  usage_reason_en: 'Inference: only developers willing to accept the risk of disabling antivirus and running
+    as administrator might try it; repository stars and forks show attention, not why users would choose
+    it over writing prompts or configuring existing tools.'

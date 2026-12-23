@@ -40,3 +40,45 @@
   usage_reason_en: 'Inference: if a phone could directly take over a Mac, users would skip returning to
     the computer or finding another remote tool; the material does not explain its connection method or
     AI role, so the reason to choose it is unclear.'
+- id: req-full-control-remote-desktop-2026-12-23
+  project_slug: control-remote-desktop
+  level: full
+  reviewed_at: '2026-12-23T02:53:25Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决离开 Mac 后无法操作文件与程序的任务，但公开材料只有一句定位，未说明具体动作、交付结果与不采用的后果，痛点强度无法判断。
+    evidence_ids:
+    - ev-8c85abf7b24caf62
+    - ev-ab23824ef4dc197d
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: '追踪 Control: Remote Desktop 的官网定价、客户案例、公开部署文档及 issue/discussion，补足价值闸门证据。'
+  market: ''
+  job: 远程工作者离开 Mac 后，在 iPhone、iPad、Vision Pro 或 Apple TV 上打开并操作 Mac 上的文件与程序，完成临时接管任务。
+  job_en: Remote workers away from their Mac use an iPhone, iPad, Vision Pro, or Apple TV to open and
+    operate files and programs on the Mac for temporary takeover.
+  pain: 公开材料只有一句产品定位，未说明用户在离开 Mac 时具体卡在哪一步、不接管会造成什么后果，也没有用户抱怨或工作流描述可支撑痛点强度。
+  pain_en: The public material is only a one-line positioning statement; it does not show which step users
+    are blocked at when away from the Mac, what the consequence of not taking over is, or any user complaint
+    or workflow description supporting pain intensity.
+  current_alternative: 公开材料未提及现有替代方式；按常见做法推断可能是系统屏幕共享、第三方远程桌面工具，或等回到电脑前再处理，但无证据引用。
+  current_alternative_en: The public material names no current alternative; by common practice it may
+    be built-in screen sharing, third-party remote desktop tools, or waiting until back at the computer,
+    but this is inference without evidence.
+  usage_reason: 推断：若能在手机上直接接管 Mac，可省去回到电脑前或另找远程工具的一步；但材料未说明连接方式、AI 承担的动作与交付结果，选择理由无法成立。
+  usage_reason_en: 'Inference: direct takeover from a phone could skip returning to the computer or finding
+    another remote tool; however, the material does not explain the connection method, the AI''s action,
+    or the delivered result, so the reason to choose it cannot be established.'

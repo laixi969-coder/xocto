@@ -74,3 +74,49 @@
   usage_reason_en: 'The task is: A monthly subscription for design engineers who finish the design and
     submit code, with only one request in flight at a time. Public materials do not yet explain why users
     choose this product over their existing approach.'
+- id: req-full-designshippers-2026-12-23
+  project_slug: designshippers
+  level: full
+  reviewed_at: '2026-12-23T02:53:49Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决设计到代码之间的交接损耗：小团队缺能同时做设计与编码的人，设计稿转前端需排期与返工。公开定位明确为按月一组设计工程师、一次一个需求、设计完直接提交代码，交付闭环可确定；此为工作流结构推理，尚无用户抱怨或案例佐证。
+    evidence_ids:
+    - ev-f57edf576edf982f
+  - gate: consensus
+    status: insufficient
+    reason: 唯一公开证据是官网展示 Apple 首个办公室的走查页面，属产品展示内容，不能归因为客户采用、持续使用或复购；公开材料未见客户案例、评价或使用规模。
+    evidence_ids:
+    - ev-f57edf576edf982f
+  - gate: model
+    status: insufficient
+    reason: 定位为按月订阅的设计工程服务，推断买方是创业团队或产品负责人，属 to B 判断而非已验证事实；公开材料未见定价、合同条款或单位经济数据。
+    evidence_ids:
+    - ev-f57edf576edf982f
+  - gate: truth
+    status: insufficient
+    reason: 一次只做一个需求的承诺意味着交付节奏受限，但公开材料未说明代码质量、验收标准、人工与安全边界，也无客户交付结果可核对。
+    evidence_ids:
+    - ev-f57edf576edf982f
+  next_validation: 追踪 designshippers 官网的定价页与客户案例页，确认按月订阅价格、交付周期及已公开的客户交付结果。
+  market: ''
+  job: 创业团队或产品负责人在需要把界面设计落到可运行代码时，按月雇一组设计工程师，一次只推进一个需求，由他们完成设计并直接提交代码。
+  job_en: A startup or product owner who needs interface design turned into working code hires a monthly
+    team of design engineers who take one request at a time, finish the design, and submit the code directly.
+  pain: 公开材料只给出服务定位，未展示用户抱怨；从工作流结构推断，痛点是设计与前端实现分离造成的交接损耗：设计稿交付后仍需工程排期、还原与返工，小团队缺少能同时做设计与编码的人。
+  pain_en: 'Public materials give only the service positioning, not user complaints; inferred from workflow
+    structure, the pain is handoff loss between design and front-end implementation: after design handoff,
+    engineering scheduling, pixel-fidelity work and rework remain, and small teams lack people who can
+    both design and code.'
+  current_alternative: 公开材料未说明现有替代；结构上常见做法是外包设计公司出稿后由内部或外包前端实现，或雇自由设计师与开发者分别交付，或使用设计工具加模板自行拼装。
+  current_alternative_en: Public materials do not describe current alternatives; structurally the usual
+    routes are a design agency delivering mockups that internal or outsourced front-end then implements,
+    separate freelance designer and developer engagements, or design tools plus templates assembled in-house.
+  usage_reason: 推断：相较设计稿再转交开发的旧流程，该服务由同一组设计工程师直接提交代码，省去设计到实现之间的交接与还原环节，因此缺少专职前端、又需要设计质量的小团队在赶版本时会选择它。
+  usage_reason_en: 'Inference: compared with the old flow of handing mockups to developers, the same design
+    engineers submit code directly, removing the design-to-implementation handoff and fidelity work, so
+    small teams without dedicated front-end staff that still need design quality would choose it when
+    shipping a release.'

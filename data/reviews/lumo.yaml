@@ -445,3 +445,52 @@
   usage_reason_en: 'Inference: if users truly need inference that stays inside the boundary, zero-access
     encryption and a no-logs policy could be a reason to choose it; but public materials do not show which
     step of building an intranet agent workflow it removes, nor which users would pick it for that.'
+- id: req-full-lumo-2026-12-23
+  project_slug: lumo
+  level: full
+  reviewed_at: '2026-12-23T02:55:44Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决数据敏感团队用 AI 处理内部代码、日志与配置时的外泄与合规痛点；公开材料显示 Lumo 以零访问加密、不记录对话和私有部署交付，结构上可替代公有云助手或手工脱敏，属工作流推理而非采用数据。
+    evidence_ids:
+    - ev-44d6d1de48d4ac04
+    - ev-3db19a2e210ab725
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库记录 705 个收藏，说明开发者社区已注意到该项目，但收藏属关注度信号，不能证明目标团队已持续使用或形成强场景共识。
+    evidence_ids:
+    - ev-8f44cb43994917af
+  - gate: model
+    status: insufficient
+    reason: 公开材料只有登录入口与产品说明，未见定价页、付费主体或单位经济；钱可能来自企业私有部署采购或订阅，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-c7be3f3d623a91b4
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未提供部署文档、可复现实测或客户案例，无法核对私有部署是否确定性交付、插件连接是否可靠，以及人工确认与安全边界如何落地。
+    evidence_ids:
+    - ev-3db19a2e210ab725
+  next_validation: 追踪 lumo.org.cn 仓库的 README、部署文档与 issue/discussion，确认私有部署步骤、插件连接方式及真实团队的使用反馈。
+  market: ''
+  job: 数据敏感团队的软件工程师或 DevOps 工程师，在需要把内部代码、日志或配置交给模型推理时，于本机或内网部署多 Agent 工作流，用插件连接内部工具与数据源，完成分析或自动化任务并输出可人工复核的结果。
+  job_en: Software or DevOps engineers on data-sensitive teams deploy a multi-agent workflow on local
+    machines or an intranet, connecting internal tools and data sources via plugins, to run inference
+    on internal code, logs or configs and produce human-reviewable output.
+  pain: 公开材料显示 Lumo 主打零访问加密与不记录对话，据此推断：把内部代码、日志或配置交给公有云 AI 助手会带来数据外泄与合规风险，团队因此要么放弃 AI 辅助，要么手工搬运脱敏材料，增加额外步骤与出错面。
+  pain_en: Public materials show Lumo emphasizes zero-access encryption and no-logging; by inference,
+    sending internal code, logs or configs to public cloud AI assistants creates data-leak and compliance
+    risk, so teams either forgo AI help or manually sanitize and move material, adding steps and error
+    surface.
+  current_alternative: 公开材料未记录用户现有做法；结构上可推断的替代是直接使用公有云 AI 助手（接受数据出网风险）、本地自建脚本调用模型，或完全人工处理。
+  current_alternative_en: Public materials do not record current user practice; structurally plausible
+    alternatives are public cloud AI assistants (accepting data egress risk), self-built local scripts
+    calling models, or fully manual handling.
+  usage_reason: 推断：相较把材料粘贴到公有云助手或自建脚本，Lumo 通过本地模型接收推理任务、插件连接内部数据源、私有部署使数据不出网络边界，省去脱敏与跨边界搬运这一步，因此数据敏感团队在必须用
+    AI 处理内部材料时会选择它；输出仍需人工确认。
+  usage_reason_en: 'Inference: versus pasting material into cloud assistants or writing local scripts,
+    Lumo runs inference on local models, connects internal sources via plugins, and keeps data inside
+    the network boundary, removing the sanitize-and-transfer step; that is why data-sensitive teams would
+    pick it when AI must touch internal material, with human confirmation still required.'

@@ -40,3 +40,48 @@
   usage_reason_en: 'Inference: pointing merges screenshotting, cropping, and window switching into one
     action, removing intermediate steps for sending on-screen content to AI; Mac users who often explain
     UI or errors would choose it when they do not want to screenshot manually.'
+- id: req-full-pointy-2026-12-23
+  project_slug: pointy
+  level: full
+  reviewed_at: '2026-12-23T02:57:20Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 公开证据只有词典释义、Pointy 登录页和通用 AI 介绍，没有该 Mac 产品的官方说明、演示或用户反馈；无法确认它如何截取局部、保留上下文并交付回答，需求与痛点只能停留在摘要描述，缺少可核对的产品事实。
+    evidence_ids:
+    - ev-4705f593207c97b5
+    - ev-bcca8fc7dcf348d4
+    - ev-4c9fff43104013d7
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 Pointy 的官网定价、客户案例、公开部署文档及 issue/discussion，补足价值闸门证据。
+  market: ''
+  job: Mac 用户在屏幕上看到报错、图表或文档局部时，想直接指向该处并向 Claude 或 ChatGPT 提问，获得针对该局部的解释；设计师或产品经理审阅界面截图时，也想就某个元素向 AI 提问。
+  job_en: Mac users seeing an error, chart, or document fragment on screen want to point at it and ask
+    Claude or ChatGPT for an explanation of that specific part; designers or PMs reviewing UI screenshots
+    want to ask AI about a particular element.
+  pain: 公开材料没有用户反馈或案例说明痛点；只能从任务结构推断，把屏幕局部内容交给 AI 通常需要截图、裁剪、切换窗口和粘贴，步骤多且容易丢失上下文。
+  pain_en: 'No public user feedback or case supports the pain; only structural inference: sending an on-screen
+    fragment to AI usually requires screenshotting, cropping, switching windows, and pasting, which is
+    many steps and loses context.'
+  current_alternative: 手动截图后粘贴到聊天窗口、复制文本，或直接用文字描述屏幕内容；公开材料未提供用户实际采用这些替代方式的证据。
+  current_alternative_en: Manually screenshotting and pasting into a chat window, copying text, or describing
+    the screen content in words; public materials provide no evidence of users actually adopting these
+    alternatives.
+  usage_reason: 推断：若产品能把指向动作直接转化为截取局部并附带问题发送，可省去截图、裁剪和切换窗口；但公开材料未说明截取、上下文保留和回答回填如何实现，因此无法确认用户为何会选择它。
+  usage_reason_en: 'Inference: if the product turns pointing directly into capturing a region and sending
+    it with a question, it could remove screenshotting, cropping, and window switching; but public materials
+    do not explain capture, context retention, or answer return, so why users would choose it cannot be
+    confirmed.'

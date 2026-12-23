@@ -367,3 +367,44 @@
     uses a side pane, statusline, and VS Code extension to show what fills the context and why cache misses
     occur, giving developers a basis before compacting or switching sessions and reducing wasted tokens;
     this causal claim is a workflow inference from product capability, not yet confirmed by user feedback.'
+- id: req-full-antigravity-context-intelligence-2-2026-12-23
+  project_slug: antigravity-context-intelligence-2
+  level: full
+  reviewed_at: '2026-12-23T02:52:17Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决 Antigravity 开发者看不清上下文占用与缓存未命中、难以决定何时压缩的问题；但公开证据只有产品自述，无用户抱怨、issue 或案例证明该痛点真实存在且刚性，也无数据来源说明交付是否确定。
+    evidence_ids:
+    - ev-235d6e1518d8bb44
+    - ev-d31764e7f6026bbf
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集该扩展在 Open VSX 或 公开代码仓库 的仓库页面、issue 与发布说明，确认上下文与缓存数据的来源、准确性及开发者实际使用反馈。
+  market: ''
+  job: 使用 Google Antigravity 的开发者在一轮对话变慢或费用上升时，查看上下文窗口被什么占满、提示缓存为何未命中，并决定何时压缩上下文。
+  job_en: Developers using Google Antigravity inspect what fills the context window and why prompt cache
+    misses occur when a session slows down or costs rise, and decide when to compact the context.
+  pain: 公开材料未提供任何用户抱怨、issue 或案例来证明上下文膨胀与缓存未命中确实造成可感知的变慢或成本上升；该痛点目前只存在于产品摘要的自述中。
+  pain_en: No public user complaints, issues, or cases show that context bloat and cache misses actually
+    cause noticeable slowdown or cost increases; the pain exists only in the product's own summary.
+  current_alternative: 公开材料未记录开发者当前如何绕过该问题；产品摘要提到的代理自带状态栏、手动清空会话或事后查账单均无独立来源佐证。
+  current_alternative_en: Public material does not document how developers currently work around this;
+    the built-in status bar, manual session clearing, or post-hoc bill checking mentioned in the summary
+    have no independent source.
+  usage_reason: 推断：若产品能准确指出上下文占用来源与缓存未命中原因，开发者可在压缩或换会话前有依据，减少无效 token 消耗；但数据来源与准确性未公开，选择动机尚无事实支撑。
+  usage_reason_en: 'Inference: if the product accurately identifies what fills the context and why cache
+    misses occur, developers gain a basis before compacting or switching sessions and reduce wasted tokens;
+    however, data sources and accuracy are undisclosed, so the choice motive lacks factual support.'

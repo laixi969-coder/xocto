@@ -236,3 +236,55 @@
     a judgment as soon as an image is dropped into the detector, removing the step of finding a detection
     tool and comparison criteria, so site owners running check sites and ordinary users doubting an avatar
     would choose it when a suspicious image arrives; this motive has no user-feedback support yet.'
+- id: req-full-ai-image-check-hugo-site-2026-12-23
+  project_slug: ai-image-check-hugo-site
+  level: full
+  reviewed_at: '2026-12-23T02:51:40Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决访客判断可疑头像是否为 AI 生成或深度伪造、站长提供核验入口的需求；痛点在于肉眼难辨、误信可能带来诈骗与信任损失。公开材料仅给出拖入即检的入口描述，价值判断属工作流结构推理，尚无用户抱怨或案例佐证。
+    evidence_ids:
+    - ev-b48b2b6bf192732f
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星数从 47 升至 68 后回落至 66，属关注度信号，不能证明访客持续使用；缺少站点流量、检测调用量、用户反馈或客户案例，无法判断是否形成稳定使用共识。
+    evidence_ids:
+    - ev-b48b2b6bf192732f
+    - ev-b1e9b241ae0cf1cf
+    - ev-d0a5ed14159af300
+  - gate: model
+    status: insufficient
+    reason: 检测能力来自第三方 FaceOnLive，仓库未披露定价、调用额度或商业条款；谁付费、按次计费还是站长自担成本均无公开依据，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-b48b2b6bf192732f
+  - gate: truth
+    status: insufficient
+    reason: 未披露检测准确率、误判处理方式或人工复核边界，拖入即得判断的承诺能否确定性交付无法核对；第三方识别服务的结果可信度是交付确定性的关键缺口。
+    evidence_ids:
+    - ev-b48b2b6bf192732f
+  next_validation: 收集该仓库 README、issue 与 discussion 中关于 FaceOnLive 接入方式、检测准确率与误判案例的公开记录，并核对 FaceOnLive
+    官方定价页的调用计费条款。
+  market: ''
+  job: 运营图片核验站点的站长在访客怀疑某张头像或人物照片时，让访客把图片拖入页面上的检测组件，获得是否为 AI 生成或深度伪造的快速判断，以决定是否继续互动或复核。
+  job_en: A site owner running an image-check site lets a visitor drop a suspicious avatar or portrait
+    into the on-page detection widget to get a quick read on whether it is AI-generated or a deepfake,
+    before deciding whether to continue interacting or escalate for review.
+  pain: 公开材料只说明站点提供拖入即检的入口，未给出用户抱怨或案例；从工作流结构推断，AI 生成头像与深度伪造在社交、交友、交易场景中增多，肉眼难以分辨，误信可能带来诈骗与信任损失，而站长也缺少可嵌入的现成检测入口。
+  pain_en: Public material only describes a drop-in detection entry point and offers no user complaints
+    or cases; by workflow inference, AI-generated avatars and deepfakes are spreading in social, dating
+    and transaction contexts, are hard to judge by eye, and misplaced trust can cause fraud and trust
+    loss, while site owners lack an embeddable detection entry point.
+  current_alternative: 用户目前靠肉眼观察图片细节、反向图片搜索，或依赖平台自带的风控与举报流程；站长若要提供检测能力需自行接入第三方识别服务。
+  current_alternative_en: Users currently rely on visual inspection of image details, reverse image search,
+    or platform-native risk controls and reporting flows; site owners wanting to offer detection must
+    integrate a third-party recognition service themselves.
+  usage_reason: 推断：相较肉眼观察或反向搜图，页面把图片直接拖入检测组件即返回判断，省去用户自行寻找检测工具、站长自行搭建识别接口的一步，因此怀疑头像真伪的访客与想提供核验入口的站长会在需要时选择它；但检测由第三方
+    FaceOnLive 提供，准确率与误判边界未公开，选择理由的强度取决于该结果是否可信。
+  usage_reason_en: 'Inference: compared with visual inspection or reverse image search, the page returns
+    a judgment as soon as an image is dropped into the widget, removing the step of finding a detection
+    tool for visitors and of building a recognition backend for site owners; however detection is supplied
+    by third-party FaceOnLive and accuracy or false-positive boundaries are undisclosed, so the strength
+    of this reason depends on whether that result is trustworthy.'

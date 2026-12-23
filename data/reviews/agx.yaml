@@ -425,3 +425,52 @@
     actions before shipping; bridging Gemini Web Agent over a Tailscale private HTTPS MCP channel also
     removes quota waiting and manual endpoint exposure, so quota-constrained developers who care about
     private deployment would pick it for ticket-to-PR work.'
+- id: req-full-agx-2026-12-23
+  project_slug: agx
+  level: full
+  reviewed_at: '2026-12-23T02:51:29Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者用多个 AI 编码代理处理工单、仓库与 PR 时上下文丢失、改动原因无记录、不可逆操作难停止的痛点；作者公开自述该混乱，旧做法是分终端运行加人工记忆，结构推理下交付闭环可确定。
+    evidence_ids:
+    - ev-e513a28b8c24d61b
+    - ev-21d3c86d51befea1
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库有 797 至 804 个收藏，说明开发者关注度上升；但缺少 issue、discussion 或用户评价证明目标用户已持续把它留在工作流里，关注度不能替代采用证据。
+    evidence_ids:
+    - ev-598fdfc76c67686f
+    - ev-3c38d7a142d8919e
+  - gate: model
+    status: insufficient
+    reason: 公开材料只说明 AGX 是本地编码代理工作区，未披露定价、付费主体或收入路径；这是商业证据缺口，不反推需求不存在。
+    evidence_ids:
+    - ev-21d3c86d51befea1
+  - gate: truth
+    status: insufficient
+    reason: 作者自述提供记忆、改动记录与停止机制，但缺少可复现的部署文档或实测证明这些能力在真实工单与 PR 流程中稳定交付，安全与人工边界尚未核验。
+    evidence_ids:
+    - ev-e513a28b8c24d61b
+    - ev-598fdfc76c67686f
+  next_validation: 追踪 AGX 仓库的 issue、discussion 与发布说明，查找真实用户对工单到 PR 流程的使用反馈、部署文档或可复现实测记录。
+  market: ''
+  job: 开发者在本地终端里同时运行多个 AI 编码代理处理 Jira/Linear 工单、仓库和 PR 时，需要让代理记住昨天做过什么、记录改动原因，并在不可逆操作前能停下来，最终把草稿审完并交付。
+  job_en: Developers running multiple AI coding agents in a local terminal across Jira/Linear tickets,
+    repos, and PRs need agents to remember yesterday's work, record why changes were made, and be stoppable
+    before irreversible actions, so they can review drafts and ship.
+  pain: 项目作者公开描述：AI 编码代理虽已变好，但一个代理一个终端、没有昨日记忆、没有改动原因记录、也没有在不可撤销操作前停下的干净方式，工作流混乱。这是作者自述的痛点，不是客户案例。
+  pain_en: 'The project author publicly describes AI coding agents as chaotic: one agent per terminal,
+    no memory of yesterday''s work, no record of why a change was made, and no clean way to stop before
+    an irreversible action. This is the author''s own account, not a customer case.'
+  current_alternative: 旧做法是在多个终端里分别运行编码代理，靠人工记忆和手工记录追踪改动，缺少统一的工单、仓库与 PR 上下文和可回滚的停止机制。
+  current_alternative_en: The old approach is running coding agents in separate terminals, relying on
+    human memory and manual notes to track changes, without unified ticket, repo, and PR context or a
+    stoppable rollback mechanism.
+  usage_reason: 推断：AGX 把代理指向 Jira/Linear 工单，保留跨会话记忆与改动记录，并让开发者在关键调用前审阅草稿，从而减少在多个终端间手工搬运上下文和事后追查改动原因这两步负担；需要同时处理多工单且担心代理误操作的开发者会因此选择它。
+  usage_reason_en: 'Inference: AGX points agents at Jira/Linear tickets, keeps cross-session memory and
+    change records, and lets developers review drafts before key calls, reducing the burden of manually
+    moving context between terminals and reconstructing why changes were made; developers handling multiple
+    tickets who fear agent missteps would choose it.'

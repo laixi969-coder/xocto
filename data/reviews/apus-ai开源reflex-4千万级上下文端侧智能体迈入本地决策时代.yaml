@@ -40,3 +40,46 @@
   usage_reason_en: If on-device long context runs reliably, users skip uploading and chunk stitching;
     but the candidate is only a report headline and concrete capability and deliverables are unverified,
     so this is an inference.
+- id: req-full-apus-ai开源reflex-4千万级上下文端侧智能体迈入本地决策时代-2026-12-23
+  project_slug: apus-ai开源reflex-4千万级上下文端侧智能体迈入本地决策时代
+  level: full
+  reviewed_at: '2026-12-23T02:52:28Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决隐私敏感材料不便上云时的长上下文本地决策问题，但公开证据只有报道标题与同名数学产品页面，无法确认具体任务、痛点来源与交付结果，连需求与痛点都写不实。
+    evidence_ids:
+    - ev-a498d3ae9904e3ce
+    - ev-5e44a5f3d6f4dafe
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 APUS AI 官方开源仓库（公开代码仓库 发布说明与 README）及可复现实测，核验千万级上下文的具体实现、硬件要求与交付输出。
+  market: ''
+  job: 在数据不便上传云端的设备上，让端侧智能体读取长文档或长会话并给出本地决策；但公开材料未说明谁在什么情况下处理什么材料、要交付什么结果。
+  job_en: On devices where data should not leave the machine, have an on-device agent read long documents
+    or long sessions and produce local decisions; public material does not say who does this, with what
+    material, or what output is delivered.
+  pain: 公开材料只有报道标题，未提供任何用户痛点证据；长上下文通常依赖云端、隐私材料上传受限、端侧内存不足等只是对技术约束的推测，不是被引用的用户抱怨或案例。
+  pain_en: Public material is only a report headline with no user pain evidence; cloud dependence for
+    long context, upload restrictions on sensitive material, and on-device memory limits are inferred
+    technical constraints, not cited user complaints or cases.
+  current_alternative: 公开材料未记录任何现有替代行为；可推测的旧做法是上传云端模型或分段使用短上下文本地小模型，但无证据支持。
+  current_alternative_en: Public material records no existing alternative behavior; the plausible old
+    practice is uploading to cloud models or chunking with short-context local models, but no evidence
+    supports this.
+  usage_reason: 无法说明用户为何选择它：现有证据中与 Reflex 相关的页面均为 ExploreLearning 的数学事实练习产品，与 APUS AI 端侧智能体无关，其余为 AI 通用科普页，缺少产品输入、动作与交付的任何描述。
+  usage_reason_en: 'No reason a user would choose it can be stated: the Reflex pages in evidence belong
+    to ExploreLearning''s math-fact product, unrelated to APUS AI''s on-device agent, and the rest are
+    generic AI explainers, with no description of inputs, actions, or deliverables.'

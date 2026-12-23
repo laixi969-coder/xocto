@@ -221,3 +221,50 @@
     break the proof before execution, moving safety verification into compilation; versus proof assistants,
     sub-100ms rebuilds keep verification inside the edit loop, so systems developers needing provable
     memory safety and fast binaries would pick it when writing low-level libraries.'
+- id: req-full-rattle-2026-12-23
+  project_slug: rattle
+  level: full
+  reviewed_at: '2026-12-23T02:57:36Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决通用程序端到端正确性验证的需求：默认内存安全并可扩展到大型系统功能正确性证明，痛点是不采用则安全保证止步于源码层。此为基于仓库说明的工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-e98ba3698a852f29
+  - gate: consensus
+    status: insufficient
+    reason: 仓库说明显示目标明确，但公开材料无用户反馈、issue 讨论或采用案例，无法判断共识卡在感知、场景还是利益环节；星标与分叉只反映关注度。
+    evidence_ids:
+    - ev-e98ba3698a852f29
+  - gate: model
+    status: insufficient
+    reason: 这是 Anthropic 公开的开源仓库，未见定价、付费方或商业交付路径；收入可能来自 to B 或 to VC，属判断而非已验证事实。
+    evidence_ids:
+    - ev-e98ba3698a852f29
+  - gate: truth
+    status: insufficient
+    reason: 仓库说明承诺验证到可执行字节并声明环境假设，但缺少文档、可复现实测或发布说明，无法核对承诺能否确定性交付及人工边界。
+    evidence_ids:
+    - ev-e98ba3698a852f29
+  next_validation: 收集 anthropics/rattle 仓库的 README、文档与发布说明，确认其输入、验证流程、交付物及可复现实测结果。
+  market: ''
+  job: 系统程序员在编写需要内存安全或功能正确性保证的通用程序时，用 Rattle 编写 Rust 风格代码，并沿编译链一路验证到目标处理器上可执行文件的字节，以完成端到端正确性证明。
+  job_en: Systems programmers writing general-purpose programs that need memory safety or functional-correctness
+    guarantees use Rattle to write Rust-like code and verify it end-to-end down to the executable bytes
+    running on the target processor.
+  pain: 公开材料称 Rattle 默认提供内存安全并可扩展到大型系统的功能正确性证明，并明确声明其对环境的假设；这指向现有语言中安全保证止步于源码或类型层、难以覆盖到可执行字节的缺口。此为结构推理，尚无用户抱怨或案例佐证。
+  pain_en: The public description says Rattle offers memory safety by default and scales to functional-correctness
+    proofs of large systems while stating its environmental assumptions, pointing to a gap where existing
+    languages' guarantees stop at source or type level rather than executable bytes. This is structural
+    inference; no user complaints or cases are cited.
+  current_alternative: 公开材料未列出替代对象；按结构推理，旧做法是 Rust 等语言的内存安全加测试、模糊测试，或 Coq/Lean 等形式化证明工具，二者分别止步于源码层或难以直接产出可运行程序。
+  current_alternative_en: The material names no alternative; by structural inference the old practice
+    is Rust-style memory safety plus testing/fuzzing, or proof assistants like Coq/Lean, which stop at
+    source level or struggle to produce runnable programs.
+  usage_reason: 推断：相较测试与模糊测试只能抽样覆盖运行路径、证明助手需另行抽取可执行代码，Rattle 把验证目标直接定到目标处理器上的可执行字节，使需要可核对正确性保证的系统程序员在编写安全关键程序时选择它；尚无用户反馈证实该动机。
+  usage_reason_en: 'Inference: unlike testing/fuzzing that samples execution paths or proof assistants
+    that require separate extraction to executable code, Rattle targets verification down to executable
+    bytes on the target processor, so systems programmers needing checkable correctness guarantees would
+    choose it; no user feedback confirms this motive yet.'

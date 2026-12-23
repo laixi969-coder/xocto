@@ -40,3 +40,47 @@
   usage_reason_en: 'Inference: vizbin turns binary content into observable views, helping developers locate
     repeated structures and anomalies faster and reducing byte-by-byte manual inspection; people handling
     legacy or damaged files would choose it during format analysis.'
+- id: req-full-vizbin-2026-12-23
+  project_slug: vizbin
+  level: full
+  reviewed_at: '2026-12-23T02:59:18Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决无文档格式难以观察和恢复数据的问题：开发者需逐字节猜测结构，现有十六进制编辑器与脚本替代成本高。项目说明支持可视化查看二进制并尝试恢复，价值结构成立；实际恢复能力仍待核验。
+    evidence_ids:
+    - ev-cf59e675b988c133
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有项目说明和少量社区关注，没有用户反馈、采用规模或持续使用证据，无法判断开发者是否已将其纳入格式分析工作流。
+    evidence_ids:
+    - ev-cf59e675b988c133
+  - gate: model
+    status: insufficient
+    reason: 开源项目可能通过企业支持或数据恢复服务收费，但公开材料未披露定价、付费路径或买方，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-cf59e675b988c133
+  - gate: truth
+    status: insufficient
+    reason: 尚未核验 vizbin 能否稳定识别文件结构、恢复出可用数据，以及结果是否需要人工确认；项目说明未给出可复现的恢复结果。
+    evidence_ids:
+    - ev-cf59e675b988c133
+  next_validation: 收集 vizbin 官方仓库的示例、文档和 issue，核验其可视化方式、AI 参与程度及可复现的数据恢复结果。
+  market: ''
+  job: 开发者在拿到无文档的遗留或专有二进制文件时，用 vizbin 观察字节布局、定位重复结构与异常片段，完成格式分析并尝试提取其中的数据。
+  job_en: Developers who receive undocumented legacy or proprietary binary files use vizbin to inspect
+    byte layout, locate repeated structures and anomalies, complete format analysis, and attempt to extract
+    the data.
+  pain: 无文档格式缺少结构说明，开发者只能逐字节手工检查、猜测字段边界并反复试错，恢复过程耗时且容易遗漏关键数据。
+  pain_en: Undocumented formats lack structural descriptions, forcing developers to inspect bytes manually,
+    guess field boundaries, and iterate by trial and error, making recovery slow and prone to missing
+    key data.
+  current_alternative: 开发者通常使用十六进制编辑器、临时脚本和零散解析工具，再人工比对文件结构。
+  current_alternative_en: Developers typically use hex editors, ad hoc scripts, and scattered parsing
+    tools, then compare file structures manually.
+  usage_reason: 推断：vizbin 把二进制内容转成可观察的视图，帮助开发者更快定位重复结构和异常片段，减少逐字节手工检查；因此处理遗留格式或损坏文件的人会在格式分析阶段选择它。
+  usage_reason_en: 'Inference: vizbin turns binary content into observable views, helping developers locate
+    repeated structures and anomalies faster and reducing byte-by-byte manual inspection; people handling
+    legacy or damaged files would choose it during format analysis.'

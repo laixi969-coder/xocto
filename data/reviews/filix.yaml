@@ -39,3 +39,44 @@
   usage_reason_en: 'Inference: if Filix reduces step-by-step searching and manual archiving across large
     file sets, Mac users with many files may choose it; current material is insufficient to confirm this
     causal link.'
+- id: req-full-filix-2026-12-23
+  project_slug: filix
+  level: full
+  reviewed_at: '2026-12-23T02:54:41Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 材料仅有一句“Finder 替代品”定位，未说明用户处理什么文件、哪一步痛苦、AI 执行什么动作，连需求与痛点都无法还原，故价值关不成立。
+    evidence_ids:
+    - ev-89d73ae27047792e
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 Filix 的官网定价、客户案例、公开部署文档及 issue/discussion，补足价值闸门证据。
+  market: ''
+  job: Mac 用户在本地文件数量多、层级深时，打开 Filix 处理文件夹与文件列表，完成文件定位、整理和移动归档；但公开材料未说明它处理哪些具体材料、执行哪些动作。
+  job_en: Mac users with many deeply nested local files open Filix to work through folders and file lists
+    and complete locating, organizing, and moving/archiving tasks; public material does not specify which
+    materials it handles or which actions it performs.
+  pain: 公开材料只有“Finder 替代品”一句定位，未指出 Finder 在查找、整理或移动文件时哪一步造成痛苦，也未说明 AI 改变了什么，因此无法确认痛点存在及其强度。
+  pain_en: Public material offers only the positioning line 'the Finder alternative your Mac was missing';
+    it does not identify which Finder step in locating, organizing, or moving files causes pain, nor what
+    AI changes, so the pain and its intensity cannot be confirmed.
+  current_alternative: macOS 自带的 Finder，以及可能存在的其他第三方文件管理工具；材料未描述这些旧做法在具体步骤上的负担。
+  current_alternative_en: macOS Finder and possibly other third-party file management tools; the material
+    does not describe the burden of these existing approaches at any specific step.
+  usage_reason: 推断：若 Filix 能减少在大量文件中逐层查找和手动归档的步骤，文件量大的 Mac 用户可能选择它；但当前材料未给出任何具体动作或可核对结果，这一因果无法确认。
+  usage_reason_en: 'Inference: if Filix reduces step-by-step searching and manual archiving across large
+    file sets, Mac users with many files may choose it; however, current material gives no concrete action
+    or checkable outcome, so this causal link cannot be confirmed.'

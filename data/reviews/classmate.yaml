@@ -87,3 +87,45 @@
   usage_reason_en: 'No public evidence explains why users would choose it: the desktop pet, web classroom,
     grounded notes, and review queue in the summary have no supporting official page, documentation, or
     user feedback, so no checkable causal comparison with existing practice can be made.'
+- id: req-full-classmate-2026-12-23
+  project_slug: classmate
+  level: full
+  reviewed_at: '2026-12-23T02:53:05Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决学生看课程视频时整理笔记、安排复习的具体任务；旧做法是边看边手记再手工排期，痛点明确。
+    evidence_ids:
+    - ev-041c83f022d5aa67
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库约 79 星，能说明有人关注，但没有用户反馈、issue 讨论或持续使用证据，无法判断共识是否形成。
+    evidence_ids:
+    - ev-041c83f022d5aa67
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价、付费路径或部署方式；本地优先可能降低隐私顾虑，但商业来源仍不清楚。
+    evidence_ids:
+    - ev-041c83f022d5aa67
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明笔记是否准确、复习队列如何调度，也未给出可复现的交付结果或人工确认边界。
+    evidence_ids:
+    - ev-041c83f022d5aa67
+  next_validation: 收集 ClassMate 仓库的 README、发布说明或 issue 讨论，核验视频转笔记的实际流程、复习调度方式与可复现输出。
+  market: ''
+  job: 学生在观看课程视频时，需要把讲解内容整理成可复习的笔记，并安排后续复习与专注学习。
+  job_en: Students watching course videos need to turn the lecture into reviewable notes and schedule
+    later review and focused study.
+  pain: 视频课程信息密度高，边看边记容易漏掉重点，课后还要手工整理笔记和复习计划，重复劳动明显。
+  pain_en: Video lectures are dense; taking notes while watching easily misses key points, and afterward
+    students must manually organize notes and review plans, creating repetitive work.
+  current_alternative: 学生通常用纸笔或文档边看边记，再手工整理错题和复习清单，或依赖通用聊天工具零散提问。
+  current_alternative_en: Students typically take notes by hand or in documents while watching, then manually
+    organize mistakes and review lists, or ask scattered questions to general chat tools.
+  usage_reason: 推断：ClassMate 把视频内容直接转成有依据的笔记并放入复习队列，减少看完后重新整理和排期的步骤；需要边看课边沉淀复习材料的学生会因此选择它。
+  usage_reason_en: 'Inference: ClassMate turns video content directly into grounded notes and places them
+    in a review queue, reducing the post-viewing work of reorganizing and scheduling; students who need
+    to build review material while watching would choose it for that reason.'

@@ -41,3 +41,46 @@
   usage_reason_en: 'Inference: compared with repeatedly regenerating whole images, it directly outputs
     a decomposable, relightable RGBX representation, reducing redrawing and manual alignment, so post-production
     and product-image teams needing to preserve original structure would try it.'
+- id: req-full-prism-flux-2026-12-23
+  project_slug: prism-flux
+  level: full
+  reviewed_at: '2026-12-23T02:57:24Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决已有图像换光与局部修改时需重画整图的问题，公开材料显示其输出可分解、可重打光的 RGBX 表示，属工作流结构推理，痛点具体且交付形式可确定。
+    evidence_ids:
+    - ev-88eae306b2a60a23
+  - gate: consensus
+    status: insufficient
+    reason: 仅有演示空间与少量点赞，缺少用户反馈或采用数据，无法判断后期与电商视觉场景是否形成共识。
+    evidence_ids:
+    - ev-88eae306b2a60a23
+  - gate: model
+    status: insufficient
+    reason: 开源演示未披露定价或付费路径，买方与收费方式尚不明确；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-88eae306b2a60a23
+  - gate: truth
+    status: insufficient
+    reason: RGBX 输出的格式通用性、可复现性与人工修图边界均未在材料中说明，交付能否稳定发生缺少公开证据。
+    evidence_ids:
+    - ev-88eae306b2a60a23
+  next_validation: 追踪 PRISM-Flux 的官网定价、客户案例、公开部署文档及 issue/discussion。
+  market: ''
+  job: 后期制作或电商视觉人员在已有图像需要换光、拆分图层或局部修改时，用该工具处理原图并得到可继续编辑的 RGBX 结果。
+  job_en: Post-production or e-commerce visual staff use the tool on existing images needing relighting,
+    layer separation, or local edits to obtain editable RGBX results.
+  pain: 现有生成模型通常只输出扁平图像，换光或局部修改往往要重画整张图或回到手工修图，难以保留原有结构与材质；公开材料未提供用户抱怨，此痛点为基于产品能力与任务结构的工作流推理。
+  pain_en: Existing generative models usually output flat images, so relighting or local edits often require
+    redrawing the whole image or returning to manual retouching, making it hard to preserve original structure
+    and materials; public materials provide no user complaints, so this pain is a workflow-structure inference.
+  current_alternative: 手工修图、分层重绘，或在通用图像生成模型里反复重生成再人工修补。
+  current_alternative_en: Manual retouching, layered repainting, or repeated regeneration in general image
+    models followed by manual patching.
+  usage_reason: 推断：相较反复重生成整图，它直接输出可分解、可重打光的 RGBX 表示，减少重画与人工对齐的步骤，因此需要保留原图结构的后期与商品图团队会尝试它。
+  usage_reason_en: 'Inference: compared with repeatedly regenerating whole images, it directly outputs
+    a decomposable, relightable RGBX representation, reducing redrawing and manual alignment, so post-production
+    and product-image teams needing to preserve original structure would try it.'

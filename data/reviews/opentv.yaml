@@ -256,3 +256,46 @@
   usage_reason_en: 'Inference: opentv chains templates, coding agents and local or low-cost models into
     a reusable generation flow, reducing manual asset transfer between tools; teams that need to test
     multiple short-drama versions quickly would choose it.'
+- id: req-full-opentv-2026-12-23
+  project_slug: opentv
+  level: full
+  reviewed_at: '2026-12-23T02:56:51Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 候选声称解决短剧模板生成与成片交付，但公开证据只描述一个自带播放列表的免费 IPTV 播放器，两者不对应，无法确认所声称的需求与痛点。
+    evidence_ids:
+    - ev-0130ef744fcf1af3
+    - ev-e39badc32c963b3c
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 核对 opentv 仓库 README 与发布说明，确认其实际是 IPTV 播放器还是短剧模板生成工具，并查找示例成片或 issue 反馈。
+  market: ''
+  job: 候选描述称短剧制作团队在筹备竖屏短剧时，用模板和编码代理生成分镜、画面与剪辑素材以完成可发布成片；但公开证据指向的是 IPTV 播放器，该任务无法与证据对应。
+  job_en: The candidate describes short-drama teams using templates and coding agents to generate storyboards,
+    visuals and editing assets for a publishable cut; but the public evidence points to an IPTV player,
+    so this job cannot be matched to the evidence.
+  pain: 公开材料只说明播放器需要用户自带播放列表，未提供短剧制作痛点、用户抱怨或案例；候选摘要中的生成与剪辑痛点没有任何证据支持。
+  pain_en: Public material only states the player requires a user-supplied playlist, with no short-drama
+    production pain, user complaints or cases; the generation and editing pain in the candidate summary
+    has no supporting evidence.
+  current_alternative: 公开材料显示它是与 VLC 类似的媒体播放器，用户自带播放列表；短剧制作场景的替代方式在证据中完全缺失。
+  current_alternative_en: Public material shows it is a media player comparable to VLC where users bring
+    their own playlist; alternatives for the short-drama production scenario are entirely absent from
+    the evidence.
+  usage_reason: 无法说明：证据只支持“自带播放列表的免费 IPTV 播放器”这一用途，与候选声称的短剧模板生成流程不一致，用户为何选择它完成短剧任务没有依据。
+  usage_reason_en: 'Cannot be stated: the evidence supports only a free IPTV player with a user-supplied
+    playlist, inconsistent with the claimed short-drama template generation flow, so there is no basis
+    for why users would choose it for that task.'

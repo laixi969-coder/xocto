@@ -368,3 +368,53 @@
     explanations, interactive examples and exercises in one entry, so a user hitting an unfamiliar term
     can jump straight to the concept and try it hands-on, cutting the steps of hopping across sources
     and re-asking; beginners with thin terminology who get blocked mid-coding would therefore choose it.'
+- id: req-full-vibe-hub-2026-12-23
+  project_slug: vibe-hub
+  level: full
+  reviewed_at: '2026-12-23T02:59:11Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决零基础 Vibe Coding 学习者在编码中途遇到陌生术语时无法继续的任务，痛点是查词打断流程且通用文档偏长偏英文；公开材料显示产品以 500 个概念的双语可视化解释、可交互示例与练习交付，属工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-0ea1859087510812
+    - ev-919e90c7a168ce4d
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库收藏数从 56 增至 63，说明社区有关注，但收藏与关注不能证明目标学习者持续使用或形成使用共识；缺少 issue、讨论或用户评价说明谁在何种场景反复使用。
+    evidence_ids:
+    - ev-028e009e7fb58d98
+    - ev-0ea1859087510812
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或收入路径；按产品形态推断可能走 to C 订阅、教育机构 to B 采购或开源赞助，但均为判断而非已验证事实，缺少付费与单位经济证据。
+    evidence_ids:
+    - ev-0ea1859087510812
+  - gate: truth
+    status: insufficient
+    reason: 公开材料显示概念数从 413 增至 500 并新增实景画廊，说明内容在持续扩充，但缺少可复现的交互示例实测、练习完成情况或用户反馈，无法确认交付稳定发生及人工边界。
+    evidence_ids:
+    - ev-919e90c7a168ce4d
+    - ev-0ea1859087510812
+  next_validation: 追踪 vibe-hub 公开仓库的 issue、discussion 与官网更新日志，确认是否有学习者反馈具体卡词场景、练习完成或持续使用记录。
+  market: ''
+  job: 刚接触 Vibe Coding 的零基础转码者或业余编程学习者，在写界面、前后端代码或执行 Git 操作时遇到陌生术语，需要当场弄懂概念含义并继续写代码。
+  job_en: A zero-to-code career switcher or hobbyist programmer new to Vibe Coding encounters unfamiliar
+    terms while writing UI, frontend/backend code, or running Git operations, and needs to understand
+    the concept on the spot to keep coding.
+  pain: 公开材料显示产品面向 500 个前端、后端、AI、Git 与视觉设计概念提供双语可视化解释、可交互示例与练习；据此推断，新手在术语处卡住会打断编码流程，且通用搜索返回的文档偏长、偏英文，需要额外筛选和翻译。
+  pain_en: Public materials show the product offers bilingual visual explanations, interactive examples,
+    and exercises for 500 frontend, backend, AI, Git, and visual design concepts; by inference, a beginner
+    stuck on a term has their coding flow interrupted, and generic search returns long, often English
+    documentation that needs extra filtering and translation.
+  current_alternative: 公开材料未直接描述用户现有做法；按任务结构推断，替代方式是逐个用搜索引擎或 Stack Overflow 查术语，或直接向 AI 编程助手提问，再自行拼合解释。
+  current_alternative_en: Public materials do not directly describe current user behavior; by task structure,
+    the alternative is looking up each term via search engines or Stack Overflow, or asking an AI coding
+    assistant, then piecing the explanation together.
+  usage_reason: 推断：相较逐个搜索，图鉴把术语解释、可交互示例和练习放在同一词条内，用户遇到陌生词时可直接跳到对应条目并动手试一次，省去在多个搜索结果间筛选和翻译的步骤，因此零基础学习者在编码中途卡词时更可能选择它。
+  usage_reason_en: 'Inference: compared with searching term by term, the glossary places the explanation,
+    interactive example, and exercise in one entry, so a user hitting an unfamiliar term can jump to it
+    and try it directly, skipping the filtering and translation across multiple search results; zero-to-code
+    learners are therefore more likely to choose it when blocked mid-coding.'

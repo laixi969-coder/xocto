@@ -362,3 +362,49 @@
   usage_reason_en: 'Inference: if it brings Lean 4 proofs into real C code checking, it reduces manual
     proof writing and item-by-item review, appealing to teams needing verifiable safety evidence; proof
     coverage and engineering usability are unverified.'
+- id: req-full-code-proof-2026-12-23
+  project_slug: code-proof
+  level: full
+  reviewed_at: '2026-12-23T02:53:13Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 C 代码缺陷检查与不存在性证明的需求，痛点是测试与人工审查难以给出可核验证明；此为基于公开能力说明的工作流结构推理，非用户采用证据。
+    evidence_ids:
+    - ev-86661029fed54f60
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 388 增至 535 仅说明关注度上升，缺少用户反馈、issue 讨论或采用案例证明开发者已将其纳入工作流。
+    evidence_ids:
+    - ev-e7ef21822f65c0dd
+    - ev-86661029fed54f60
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未披露定价、企业支持或托管服务，买方可能是安全关键行业的企业团队，但付费路径属判断而非已验证事实。
+    evidence_ids:
+    - ev-86661029fed54f60
+  - gate: truth
+    status: insufficient
+    reason: 缺少可复现实测、证明覆盖范围与部署文档，无法确认对真实 C 代码库能否确定性交付可核验证明及人工确认边界。
+    evidence_ids:
+    - ev-86661029fed54f60
+  next_validation: 收集 code-proof 仓库的 issue、discussion 或可复现实测记录，核验 Lean 4 证明对真实 C 代码的覆盖范围与工程可用性。
+  market: ''
+  job: 安全关键系统的软件工程师在提交 C 代码前，把待提交的 C 代码交给该 agentic skill，用 Lean 4 查找缺陷并尝试证明某类缺陷不存在，以产出可核验的证明作为提交依据。
+  job_en: Software engineers on safety-critical systems hand pre-submission C code to this agentic skill,
+    which uses Lean 4 to find bugs and attempt to prove the absence of certain bugs, producing verifiable
+    proofs as submission evidence.
+  pain: 公开材料只说明该工具用 Lean 4 查找缺陷并证明其不存在；据此推断，C 代码的缺陷检查长期依赖测试、静态分析和人工审查，这些手段难以给出“某类缺陷不存在”的可核验证据，安全关键场景的验证成本高。
+  pain_en: Public material only states the tool finds bugs with Lean 4 and proves their absence; by inference,
+    C code checking has long relied on tests, static analysis and manual review, which struggle to produce
+    verifiable evidence that a class of bugs is absent, making safety-critical verification costly.
+  current_alternative: 测试、静态分析工具与人工代码审查，或聘请形式化验证专家手工编写证明。
+  current_alternative_en: Tests, static analysis tools and manual code review, or hiring formal verification
+    experts to hand-write proofs.
+  usage_reason: 推断：相较手工编写 Lean 证明和逐项人工审查，该 skill 以 agent 方式在真实 C 代码上自动查找缺陷并尝试生成不存在性证明，减少手工写证明这一步；需要可核验安全证据的团队会在提交前选择它。证明覆盖率与工程可用性尚未核验。
+  usage_reason_en: 'Inference: compared with hand-writing Lean proofs and item-by-item manual review,
+    the skill agentically searches real C code for bugs and attempts to generate absence proofs, removing
+    the manual proof-writing step; teams needing verifiable safety evidence would choose it before submission.
+    Proof coverage and engineering usability remain unverified.'

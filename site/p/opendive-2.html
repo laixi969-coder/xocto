@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-22</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-23</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>用户目前靠手动点击输入、键盘快捷键、脚本或 RPA 完成跨应用操作；OpenDive 的公开材料未说明它具体替代其中哪一步，只说明可读取窗口、点击控件、跨应用移动并输入回复。</dd></div>
+      <div><dt>替代了什么</dt><dd>用户目前靠手动在应用间切换、键盘快捷键、脚本或 RPA 完成同样的多步界面操作；材料未说明 OpenDive 具体替代其中哪一步。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是桌面代理从聊天窗口走向直接操作应用，并以本地语音和自带模型降低使用门槛。切入可从重复性后台操作或跨应用录入入手，卖可审计的任务执行结果；但当前项目尚未证明具体行业场景和付费路径。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较手动逐步点击和切换窗口，OpenDive 通过语音停顿触发指令、由代理直接读取窗口并执行点击/输入/滚动，减少用户逐控件定位和重复输入这一步；对希望用语音快速完成跨应用小任务的 macOS 用户有吸引力，但公开材料未给出任务成功率或用户反馈。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 OpenDive 公开代码仓库 仓库的 README、issue 与 discussion，收集具体任务示例、权限与人工确认机制、失败处理方式及可复现实测结果。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较手动逐步点击和切换窗口，用户只需说出目标、停顿即发送，代理直接执行点击、输入和滚动，省去逐步定位控件与切换应用的动作；因此处理跨应用多步操作、且愿意在旁监督的用户会在这种情况下选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 OpenDive 仓库 README 与 issue/discussion 中关于权限确认、失败回滚和人工边界的说明，以及可复现的任务演示或用户反馈。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>macOS 用户在桌面处理跨应用的多步操作时（如打开文件夹、在网页或应用间切换、输入内容、滚动和拖拽），用语音下达指令，让代理代为点击、输入和滚动，完成一项具体任务。</p>
-      <p>公开材料只说明代理能操作界面，未给出用户抱怨或耗时数据；从工作流结构推断，痛点是跨应用多步操作需要反复手动切换窗口、定位控件和重复输入，且语音优先的桌面代理原型明确提示“操作真实桌面时需盯着它”，说明无人值守的可靠性仍是缺口。</p>
+      <p>macOS 用户在桌面处理跨应用的多步操作时（如打开文件夹、在网页或应用里输入、滚动、拖拽），用语音说出目标，让代理代为点击、输入和滚动，完成一项具体任务。</p>
+      <p>公开材料只说明代理能点击、输入、滚动和拖拽，并提示“它会在真实桌面上点击和输入，请看着它工作”，未给出哪类重复操作最耗时或最易出错，痛点强度属于结构推理而非用户反馈。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决跨应用多步桌面操作需反复手动切换、定位控件和重复输入的需求；公开材料说明代理可读窗口、点击、输入、滚动并跨应用移动，原型提示需盯着操作，说明可靠性痛点真实。这是工作流结构推理，非用户口述。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较手动逐步点击和切换窗口，OpenDive 通过语音停顿触发指令、由代理直接读取窗口并执行点击/输入/滚动，减少用户逐控件定位和重复输入这一步；对希望用语音快速完成跨应用小任务的 macOS 用户有吸引力，但公开材料未给出任务成功率或用户反馈。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 OpenDive 公开代码仓库 仓库的 README、issue 与 discussion，收集具体任务示例、权限与人工确认机制、失败处理方式及可复现实测结果。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决桌面多步操作需手动逐步点击、切换应用的需求，痛点是重复定位控件与跨应用切换；公开材料显示代理可打开应用、输入、滚动、拖拽，停顿即发送，属工作流结构推理，尚无用户反馈佐证痛点强度。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较手动逐步点击和切换窗口，用户只需说出目标、停顿即发送，代理直接执行点击、输入和滚动，省去逐步定位控件与切换应用的动作；因此处理跨应用多步操作、且愿意在旁监督的用户会在这种情况下选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 OpenDive 仓库 README 与 issue/discussion 中关于权限确认、失败回滚和人工边界的说明，以及可复现的任务演示或用户反馈。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,28 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决跨应用多步桌面操作需反复手动切换、定位控件和重复输入的需求；公开材料说明代理可读窗口、点击、输入、滚动并跨应用移动，原型提示需盯着操作，说明可靠性痛点真实。这是工作流结构推理，非用户口述。</p>
+          <p>它解决桌面多步操作需手动逐步点击、切换应用的需求，痛点是重复定位控件与跨应用切换；公开材料显示代理可打开应用、输入、滚动、拖拽，停顿即发送，属工作流结构推理，尚无用户反馈佐证痛点强度。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料只有产品说明和开源仓库描述，未提供用户反馈、客户案例、下载或持续使用数据；无法判断用户是否已把语音桌面代理纳入日常工作流，关注度不能替代采用证据。</p>
+          <p>公开材料仅有产品说明与仓库自述，未提供用户评价、客户案例或持续使用数据；仓库提示原型直连 Gemini Live 且需在旁监督，采用共识尚未形成。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>项目为免费开源，官网称无需 API 密钥，原型直接连接 Gemini Live；公开材料未披露定价、付费路径或商业交付方式，钱可能来自 to C 订阅或 to VC，但这是判断而非已验证事实。</p>
+          <p>材料称免费开源、无需 API 密钥，但未披露定价、付费路径或商业交付方式；钱可能来自开源赞助或后续商业版，这是判断而非已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>存在反证</strong>
           </div>
-          <p>原型明确提示代理可点击和输入真实桌面、用户需盯着它工作，说明人工监督边界存在；公开材料未说明受约束操作如何确认、失败如何回滚或任务成功率，交付确定性尚未核验。</p>
+          <p>仓库明确提示代理会在真实桌面点击和输入、需用户看着它工作，但未说明受约束操作的确认机制、失败回滚与人工边界，交付确定性无法核对。</p>
         </article>
       </div>
     </details>
@@ -157,7 +157,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-22。未发现仅限该覆盖范围。 · 2026-12-22</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-23。未发现仅限该覆盖范围。 · 2026-12-23</p>
       </div>
     </div>
   </section>
@@ -183,11 +183,6 @@
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://github.com/yang-yizhe/OpenDive" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">OpenDive</span>
-        <span class="row-desc">开源信息 · OpenDive 是面向 macOS 的开源语音优先桌面操作代理。用户在桌面处理多步操作时，可用语音下达指令，让代理点击、输入或滚动应用界面；具体任务范围、人工确认方式和交付结果仍待核验。</span>
-        <span class="row-tail">2026-12-16</span>
-      </div></a></li>
       <li><a href="https://github.com/elreco/opendive/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">github.com</span>
         <span class="row-desc">用户痛点</span>
@@ -202,6 +197,11 @@
         <span class="row-name">github.com</span>
         <span class="row-desc">用户痛点 · English · 简体中文 . . .</span>
         <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://github.com/yang-yizhe/OpenDive" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">OpenDive</span>
+        <span class="row-desc">开源信息 · OpenDive 是面向 macOS 的开源语音优先桌面操作代理。用户在桌面处理多步操作时，可用语音下达指令，让代理点击、输入或滚动应用界面；具体任务范围、人工确认方式和交付结果仍待核验。</span>
+        <span class="row-tail">2026-12-16</span>
       </div></a></li>
       <li><a href="https://opendive.io/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">opendive.io</span>
@@ -251,7 +251,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E6%95%88%E7%8E%87">
-        AI + 效率 共 661 个 →
+        AI + 效率 共 676 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -343,7 +343,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4297 个案例 · 178 份生意判断</span>
+    <span>4399 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-23</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

@@ -1449,3 +1449,46 @@
     agent in a Docker sandbox, forces a pause for human approval at critical nodes, and passes structured
     artifacts, moving error detection from post-hoc rollback to pre-execution interception; teams letting
     agents touch production-relevant code would choose it for high-risk tasks.'
+- id: req-full-approving-2026-12-23
+  project_slug: approving
+  level: full
+  reviewed_at: '2026-12-23T02:52:26Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“让写代码的 AI 在隔离环境里干活，关键节点停下来等人批准才能继续”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该仓库的 issue、discussion 与部署文档，查找团队实际部署记录、沙箱运行失败报告或人工批准节点的使用反馈，以确认交付是否稳定发生。
+  market: ''
+  job: 使用编码代理的开发者或团队在让 AI 修改真实代码库时，需要把代理放进隔离的 Docker 沙箱运行，在关键节点暂停等待人工批准，并保留可审阅、可恢复的交付产物。
+  job_en: A developer or team using coding agents who, when letting AI modify a real codebase, needs the
+    agent to run in an isolated Docker sandbox, pause for human approval at critical nodes, and leave
+    reviewable, recoverable delivery artifacts.
+  pain: 公开说明强调隔离沙箱、结构化产物与关键节点人工批准；从工作流结构推断，痛点是代理直接改仓库带来的误改与安全风险、过程不可审阅、失败后难以恢复。这是结构推理，尚无用户反馈或事故案例直接佐证。
+  pain_en: Public description stresses isolated sandboxes, structured artifacts, and human approval at
+    critical nodes; by workflow inference the pain is risk of unintended edits and security exposure when
+    agents touch real repos, unreviewable runs, and hard recovery after failure. This is structural inference
+    without user feedback or incident cases.
+  current_alternative: 开发者目前多让编码代理直接在本地或 CI 中运行，靠 git 分支、人工 diff 审阅和回滚来兜底；公开材料未说明 Approving 实际替代了其中哪一步。
+  current_alternative_en: Developers today mostly run coding agents directly in local or CI environments,
+    relying on git branches, manual diff review, and rollback as safeguards; public materials do not show
+    which step Approving actually replaces.
+  usage_reason: 推断：相较直接跑代理再靠 git 回滚，Approving 用 Docker 沙箱隔离执行并在关键节点强制人工批准，把事后排查误改变成事前拦截，因此需要让代理改动生产相关代码、又必须保留人工把关的团队会在高风险任务上选择它。
+  usage_reason_en: 'Inference: versus running agents directly and relying on git rollback, Approving isolates
+    execution in Docker sandboxes and forces human approval at critical nodes, turning after-the-fact
+    debugging of bad edits into pre-emptive interception, so teams letting agents touch production-relevant
+    code while keeping human sign-off would choose it for high-risk tasks.'

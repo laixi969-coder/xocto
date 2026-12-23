@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-22</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-23</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>用户目前多靠手工向各模型反复写提示词、在对话里逐次调试生成的代码，或直接使用 Runway、可灵等成品视频工具；参考视频则靠人工观看后自行描述镜头。公开材料未给出这些替代做法的用户自述。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未直接描述旧做法；结构上推断，用户当前可能在各模型官方文档、零散开源仓库与个人提示词笔记之间切换，或直接向模型描述需求后反复修正生成的视频代码。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>多模型视频技能标准化是趋势，但真正切入点是垂直视频场景（如短剧分镜、电商商品视频）中按结果收费的生成管线。当前该库停留在开发者工具层，尚未绑定付费场景或具体行业交付。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较逐模型手写提示词，该库把 662 个技能按 10 大分类组织并配零依赖本地脚本，用户按分类选取技能即可让模型直接产出可运行代码，省去从零描述镜头与逐模型改写提示词这两步；需要跨模型复用同一视频需求、或要把参考视频拆成可执行代码的开发者会因此选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪该 公开代码仓库 仓库的 issue、discussion 与 README 更新，确认是否有开发者报告在具体模型上成功运行脚本、替代了何种旧流程，以及是否出现赞助或商业授权入口。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较逐模型手写提示词，该库通过预置 662 个按 10 类组织的技能与零依赖本地脚本，让用户直接按分类选取并跨模型调用，减少从零编写与适配提示词、排查依赖的步骤；需要快速产出可运行视频代码的独立开发者或 AI 应用工程师会在原型阶段选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪该 公开代码仓库 仓库的 issue、discussion 与 README 更新，确认是否有目标用户报告实际调用技能生成视频代码的结果与替代的旧流程。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>独立开发者或 AI 应用工程师在需要为产品演示、营销短片或内容账号批量产出视频时，把一段视频需求或一条参考视频交给 GPT、Claude、Gemini 等模型，希望模型直接产出可运行的视频生成代码，而不是只给一段描述性提示词。</p>
-      <p>公开材料显示该库整合 662 个纯代码视频技能并支持反推视频提示词，说明其针对的痛点是：模型默认输出难以直接运行的视频提示词，同一需求在不同模型间需反复改写，参考视频的镜头与节奏也难以还原为可执行代码；不解决则每次都要手工试错重写。此为基于产品说明的工作流结构推理，尚无用户抱怨原文。</p>
+      <p>独立开发者或 AI 应用工程师在需要让大模型生成可运行的视频代码时，面对不同模型（GPT、Claude、Gemini、豆包等）的提示词与代码风格差异，需要从 662 个开源视频技能中按 10 大分类选取并调用，以完成视频生成代码的编写与调试。</p>
+      <p>公开材料显示该库整合了 662 个技能、10 大分类手册与零依赖本地脚本，并支持反推视频提示词与逆向拆解；由此推断，用户若逐模型手写提示词或从零拼装视频代码，需反复适配不同模型的语法与依赖，且缺少统一分类入口，试错成本高。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决的需求是把视频创意或参考视频变成可运行的视频生成代码，痛点是模型只给提示词、跨模型需重写、参考视频难还原为代码；公开说明显示其以 662 个技能、10 大分类与零依赖脚本交付，属工作流结构推理，尚无用户抱怨原文佐证。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较逐模型手写提示词，该库把 662 个技能按 10 大分类组织并配零依赖本地脚本，用户按分类选取技能即可让模型直接产出可运行代码，省去从零描述镜头与逐模型改写提示词这两步；需要跨模型复用同一视频需求、或要把参考视频拆成可执行代码的开发者会因此选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪该 公开代码仓库 仓库的 issue、discussion 与 README 更新，确认是否有开发者报告在具体模型上成功运行脚本、替代了何种旧流程，以及是否出现赞助或商业授权入口。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决跨模型生成视频代码时提示词与依赖需逐模型适配的需求，痛点是重复编写与试错成本高；公开材料显示 662 个技能、10 大分类与零依赖脚本，交付路径可确定，属工作流结构推理。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较逐模型手写提示词，该库通过预置 662 个按 10 类组织的技能与零依赖本地脚本，让用户直接按分类选取并跨模型调用，减少从零编写与适配提示词、排查依赖的步骤；需要快速产出可运行视频代码的独立开发者或 AI 应用工程师会在原型阶段选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪该 公开代码仓库 仓库的 issue、discussion 与 README 更新，确认是否有目标用户报告实际调用技能生成视频代码的结果与替代的旧流程。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,37 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决的需求是把视频创意或参考视频变成可运行的视频生成代码，痛点是模型只给提示词、跨模型需重写、参考视频难还原为代码；公开说明显示其以 662 个技能、10 大分类与零依赖脚本交付，属工作流结构推理，尚无用户抱怨原文佐证。</p>
+          <p>它解决跨模型生成视频代码时提示词与依赖需逐模型适配的需求，痛点是重复编写与试错成本高；公开材料显示 662 个技能、10 大分类与零依赖脚本，交付路径可确定，属工作流结构推理。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/zhenbai123/GPT-code-video-skills" target="_blank" rel="noopener">GPT-code-video-skills · 2026-12-12 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
-            <strong>证据不足</strong>
+            <strong>已有支持</strong>
           </div>
-          <p>仓库收藏从 1,015 升至 1,270，说明社区持续关注，但收藏与关注只反映关注度，不能证明目标开发者已把它留在工作流；公开材料缺少 issue、讨论或使用反馈来显示谁在何种场景实际调用。</p>
+          <p>仓库收藏从 1,075 持续升至 1,300，显示开发者社区持续关注；但收藏只反映关注度，缺少 issue、讨论或部署记录证明目标用户已将其留在工作流中。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/zhenbai123/GPT-code-video-skills" target="_blank" rel="noopener">GPT-code-video-skills · 2026-12-12 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>这是开源仓库，公开材料未见定价、赞助、商业授权或企业采购记录，钱可能来自 to C 开发者捐赠或 to B 定制，但均为判断而非已验证事实；缺少付费路径证据。</p>
+          <p>公开材料未披露定价、付费主体或收入路径；开源技能库可能靠赞助、增值服务或 to VC 叙事变现，这是判断而非已验证事实，付费路径尚未核验。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开说明承诺零依赖本地脚本与多模型适用，但未见可复现实测、部署文档或 issue 记录来确认脚本在 GPT、Claude、Gemini 等模型上稳定产出可运行代码，交付确定性与人工边界仍缺证据。</p>
+          <p>公开材料未提供可复现的生成结果、issue 反馈或部署文档，无法确认 662 个技能跨模型调用时能否稳定交付，人工与安全边界亦未说明。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/zhenbai123/GPT-code-video-skills" target="_blank" rel="noopener">GPT-code-video-skills · 2026-12-12 ↗</a>
+          </div>
         </article>
       </div>
     </details>
@@ -157,7 +166,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-22。未发现仅限该覆盖范围。 · 2026-12-22</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-23。未发现仅限该覆盖范围。 · 2026-12-23</p>
       </div>
     </div>
   </section>
@@ -226,7 +235,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%88%9B%E4%BD%9C">
-        AI + 创作 共 515 个 →
+        AI + 创作 共 526 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -273,9 +282,9 @@
     </ul>
 
     <div class="pager">
-      <a class="pager-item pager-prev" href="../p/delivery-harness.html">
+      <a class="pager-item pager-prev" href="../p/mistral-discovery.html">
         <span class="pager-k">上一个</span>
-        <span class="pager-n">delivery-harness</span>
+        <span class="pager-n">Mistral Discovery</span>
       </a>
 
       <a class="pager-item pager-next" href="../p/dictator-win.html">
@@ -318,7 +327,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4297 个案例 · 178 份生意判断</span>
+    <span>4399 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-23</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

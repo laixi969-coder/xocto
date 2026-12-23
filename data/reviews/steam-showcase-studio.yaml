@@ -251,3 +251,45 @@
   usage_reason_en: 'Inference: if users need anime-style cutouts embedded in Steam profiles, a local workbench
     could save manual cutout and layout steps; but public materials do not show which users would choose
     it or when, and no user feedback or case supports this.'
+- id: req-full-steam-showcase-studio-2026-12-23
+  project_slug: steam-showcase-studio
+  level: full
+  reviewed_at: '2026-12-23T02:58:25Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图让 Steam 玩家在本地工作台搭建展示页并用 AI 抠图，但公开证据只有 Steam 平台介绍和商店促销信息，未说明玩家痛点、频率或不解决的后果，价值结构无法从公开事实还原。
+    evidence_ids:
+    - ev-92b305056d124486
+    - ev-e74b2dc03ee40dd5
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 Steam Showcase Studio 的项目仓库、文档与 issue，确认目标用户的实际使用场景、旧替代方式和产出效果。
+  market: ''
+  job: Steam 玩家在本地网页工作台中搭建个人资料展示页，用 AI 对动漫风格素材做角色抠图，产出可嵌入 Steam 资料的展示图；工具同时暴露 MCP Server 供外部 AI Agent
+    调用。
+  job_en: Steam players build a profile showcase page in a local web workbench, use AI to cut out anime-style
+    character art, and produce showcase images embeddable in their Steam profile; the tool also exposes
+    an MCP Server for external AI agents.
+  pain: 公开材料只有 Steam 平台介绍与商店促销信息，未说明玩家搭建展示页时的具体痛点、发生频率或不解决的后果。
+  pain_en: Public materials contain only Steam platform descriptions and store sale notices; they do not
+    show the specific pain, frequency, or consequence of not solving the showcase-building task.
+  current_alternative: 公开材料未说明玩家目前如何制作 Steam 展示图，也未说明该工具实际替代了什么旧做法。
+  current_alternative_en: Public materials do not show how players currently produce Steam showcase images
+    or what existing practice this tool replaces.
+  usage_reason: 推断：若工具能在本地完成抠图并直接产出可嵌入 Steam 的展示图，可省去玩家在外部图像软件中手动抠图和调整尺寸的步骤；但公开材料未提供用户反馈或案例支持这一选择理由。
+  usage_reason_en: 'Inference: if the tool can cut out images locally and output showcase images embeddable
+    in Steam, it would remove manual cutout and resizing in external image software; however, public materials
+    provide no user feedback or cases supporting this choice.'

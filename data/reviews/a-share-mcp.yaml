@@ -277,3 +277,50 @@
     already working in Claude Code/Cursor trigger data fetches and aggregation through conversation, removing
     the page-by-page lookup and copy-paste step, so individual investors who already review inside a coding
     assistant would pick it after the close.'
+- id: req-full-a-share-mcp-2026-12-23
+  project_slug: a-share-mcp
+  level: full
+  reviewed_at: '2026-12-23T02:51:10Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决收盘后复盘需跨多个行情页汇总连板、龙虎榜、板块资金与美股映射的需求，痛点具体、旧流程明确，交付为对话中的复盘结论；此为工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-d6290f679d1d13c8
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从71升至149，说明开发者关注度上升，但缺少用户评价、issue 讨论或使用反馈证明复盘者已实际采用，关注度不能替代持续使用证据。
+    evidence_ids:
+    - ev-d6290f679d1d13c8
+    - ev-ebd79add72d3eb09
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、付费路径或数据来源授权方式，标注 Powered by 马上雷达 但商业关系不明；谁付钱只能推测为个人投资者或数据方，属判断而非已验证事实。
+    evidence_ids:
+    - ev-d6290f679d1d13c8
+  - gate: truth
+    status: insufficient
+    reason: 数据口径、更新时效与准确性未说明，复盘结论若出错会直接影响投资判断；缺少部署文档或可复现实测来核验接口返回是否可靠。
+    evidence_ids:
+    - ev-d6290f679d1d13c8
+  next_validation: 追踪该仓库 README 与 issue/discussion 中关于数据来源、更新频率和用户反馈的公开内容，核验行情数据授权与接口准确性。
+  market: ''
+  job: 个人投资者或投研人员在收盘后复盘时，把连板天梯、游资龙虎榜、板块主力资金和美股产业映射等分散行情材料交给接入 Claude Code/Cursor 的助手，整理出次日观察名单与复盘笔记。
+  job_en: After the close, individual investors or research analysts feed scattered market materials —
+    limit-up ladders, dragon-tiger lists, sector fund flows and US-industry mappings — into an assistant
+    connected via Claude Code/Cursor to produce a next-day watchlist and review notes.
+  pain: 这些数据分散在多个行情终端与网页，人工逐页翻找、复制、对照耗时，且跨市场映射关系容易遗漏；公开材料只给出功能清单，未提供用户抱怨或采用反馈，痛点强度属工作流结构推理。
+  pain_en: The data is scattered across multiple quote terminals and web pages, so manual browsing, copying
+    and cross-checking is slow and cross-market mappings are easily missed; public material only lists
+    features, with no user complaints or adoption feedback, so pain intensity is a workflow-structure
+    inference.
+  current_alternative: 使用券商行情软件、财经网站或付费数据终端手动查询，再自行整理成复盘笔记；部分用户可能用脚本抓取行情接口。
+  current_alternative_en: Manually querying brokerage quote software, financial websites or paid data
+    terminals and compiling review notes by hand; some users may script against quote APIs.
+  usage_reason: 推断：相较手动翻多个行情页，该 MCP 让编程助手直接调用接口取数并在对话中整理，省去逐页查找与复制粘贴这一步，因此已在 Claude Code/Cursor 中做复盘的个人投资者会在收盘后选择它。
+  usage_reason_en: 'Inference: compared with browsing multiple quote pages by hand, the MCP lets the coding
+    assistant call interfaces and assemble data in-conversation, removing the page-by-page lookup and
+    copy-paste step, so individual investors already reviewing inside Claude Code/Cursor would pick it
+    after the close.'

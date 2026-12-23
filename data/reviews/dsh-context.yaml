@@ -1850,3 +1850,51 @@
     compaction and pruning events as a panel and command output, letting a user locate the dropped segment
     in one look and decide what to re-supply; developers debugging long sessions or seeing mid-task forgetting
     would pick it.'
+- id: req-full-dsh-context-2026-12-23
+  project_slug: dsh-context
+  level: full
+  reviewed_at: '2026-12-23T02:54:14Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决长对话中上下文被自动压缩后用户看不见丢了什么、只能从答错反推的需求，痛点在于排查遗忘成本高且易误判为模型能力问题；这是基于产品能力与工作流的结构推理，公开材料尚无用户抱怨原文，付费方也未确认。
+    evidence_ids:
+    - ev-2a56892c457db097
+  - gate: consensus
+    status: insufficient
+    reason: 公开 npm 页面显示 DamPing 为 DeepSeek Harness 的上下文工作台插件，仓库收藏从 42 增至 74，说明开发者持续关注；但收藏数只反映关注度，未见目标用户持续使用或留存的公开证据。
+    evidence_ids:
+    - ev-ca3f9f957a0a3328
+    - ev-557de1d74cd43246
+  - gate: model
+    status: insufficient
+    reason: 公开材料未见定价、付费主体或单位经济，插件以开源形式发布；可能的付费方是使用 DeepSeek Harness 的开发者或团队，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-2a56892c457db097
+  - gate: truth
+    status: insufficient
+    reason: 产品说明列出上下文面板、浏览器与命令，但公开材料缺少可复现的部署文档、issue 或实测记录，无法确认压缩与剪枝事件展示是否准确、能否确定性交付。
+    evidence_ids:
+    - ev-2a56892c457db097
+  next_validation: 追踪 dsh-context 的 npm 页面与代码仓库 issue/discussion，查找用户关于上下文压缩后遗忘问题的实际反馈与部署记录。
+  market: ''
+  job: 使用 DeepSeek Harness 跑长对话或多轮 agent 任务的开发者，在上下文被自动压缩、剪枝或接近上限时，需要查看当前上下文由哪些消息、工具输出和系统提示组成、哪些内容被丢弃，以便判断模型为何遗忘关键信息并决定是否补回。
+  job_en: Developers running long DeepSeek Harness conversations or multi-turn agent tasks need to inspect
+    what the context currently contains—messages, tool outputs, system prompts—and what was dropped during
+    compaction or pruning, so they can diagnose why the model forgot key facts and decide whether to restore
+    them.
+  pain: 上下文压缩与剪枝是自动发生的，用户看不到被丢弃了什么，只能从模型答错或遗忘中反推，排查成本高且容易误判为模型能力问题；这是从产品能力与工作流结构推出的痛点，公开材料尚无用户抱怨原文。
+  pain_en: Compaction and pruning happen automatically and invisibly; users can only infer what was dropped
+    from wrong or forgetful answers, making diagnosis costly and easily misattributed to model capability.
+    This pain is inferred from product capability and workflow structure, not from quoted user complaints.
+  current_alternative: 当前替代是直接翻看原始对话记录、手动数 token 或凭经验猜测压缩时机，缺少对上下文组成与演进事件的结构化视图；公开材料未记录用户具体如何绕过。
+  current_alternative_en: The current alternative is scrolling raw transcripts, manually estimating token
+    counts, or guessing when compaction occurred, with no structured view of context composition and evolution
+    events; public materials do not document specific workarounds.
+  usage_reason: 推断：相较翻原始记录，插件通过 Context 面板与命令直接列出上下文组成、压缩与剪枝事件，把“从答错反推丢了什么”变成“直接看到丢了什么”，因此正在调试长对话遗忘问题的开发者会在上下文接近上限或模型突然失忆时选择它。
+  usage_reason_en: 'Inference: compared with scrolling raw transcripts, the plugin''s Context panel and
+    command directly list context composition plus compaction and pruning events, turning ''infer what
+    was lost from a wrong answer'' into ''see what was lost'', so developers debugging long-conversation
+    forgetting would choose it when context nears its limit or the model suddenly loses facts.'

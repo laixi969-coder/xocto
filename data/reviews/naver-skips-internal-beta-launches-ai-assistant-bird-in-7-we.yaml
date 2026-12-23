@@ -38,3 +38,43 @@
   usage_reason: 推断：若 Bird 能直接给出可执行答案并连接本地服务，用户可能减少筛选和跳转；当前缺少功能与结果证据。
   usage_reason_en: 'Inference: if Bird gives actionable answers and connects to local services, users
     may reduce filtering and navigation; feature and outcome evidence is missing.'
+- id: req-full-naver-skips-internal-beta-launches-ai-assistant-bird-in-7-we-2026-12-23
+  project_slug: naver-skips-internal-beta-launches-ai-assistant-bird-in-7-we
+  level: full
+  reviewed_at: '2026-12-23T02:56:22Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 仅有“跳过内部测试、7 周上线”的报道，未说明 Bird 接收什么材料、执行什么动作、交付什么结果，无法还原用户任务与痛点。
+    evidence_ids:
+    - ev-399c158d070307ea
+    - ev-27a7b73b27801960
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Naver Bird 官方产品页或发布说明，确认其输入材料、执行动作、交付结果与定价。
+  market: ''
+  job: 韩国用户在 Naver 搜索与日常信息查询中，希望把分散在搜索、地图、支付、新闻等入口的信息与下一步操作合并处理，完成一次查询或任务。
+  job_en: Korean users searching on Naver want to consolidate information and next-step actions scattered
+    across search, maps, payments and news into a single query or task.
+  pain: 公开材料只说明 Bird 跳过内部测试、7 周上线，未说明它替代或减少了哪一步筛选、跳转或操作负担，因此无法确认具体痛点。
+  pain_en: Public material only says Bird skipped internal beta and launched in seven weeks; it does not
+    identify which filtering, navigation or action burden it removes, so the specific pain is unconfirmed.
+  current_alternative: Naver 搜索与地图、Naver Pay、Naver 新闻等既有入口，以及 Gemini 等通用聊天助手。
+  current_alternative_en: Existing Naver search, maps, Naver Pay and news entry points, plus general chat
+    assistants such as Gemini.
+  usage_reason: 推断：若 Bird 能在 Naver 生态内直接给出可执行答案并衔接地图、支付等服务，用户可少做一次筛选和跳转；但公开材料未披露其输入、动作与交付结果，选择理由尚无法成立。
+  usage_reason_en: 'Inference: if Bird returns actionable answers inside the Naver ecosystem and connects
+    to maps or payments, users could skip a filtering and navigation step; however, inputs, actions and
+    deliverables are undisclosed, so the reason to choose it cannot yet be established.'

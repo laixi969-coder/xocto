@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-22</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-23</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未记录用户现有做法；结构上可推断的替代是研究者自行编写多智能体提示词与调度脚本，或直接使用通用智能体框架从零配置角色与流程。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未记录用户现有做法；结构上可推断的替代是研究者自行编写角色提示词与多轮交互脚本、用通用 LLM 对话工具手工拼接，或直接采用其他多智能体模拟框架。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>多智能体模拟正从学术玩具走向可复用的实验基础设施。切入：面向政策模拟、谈判训练或博弈论教学场景，把现成 harness 改造成按场景交付结果的垂直工具，卖给智库或高校实验室。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较自行编写提示词与调度脚本，该仓库直接提供五组预定义角色提示词和现成交互流程，研究者可跳过角色设计与轮次编排这一步，直接进入运行与结果解读，因此需要在短时间内跑通可复现多主体实验的研究者会优先选用它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪该 公开代码仓库 仓库的 issue、discussion 与 README 更新，确认是否有研究者报告实际运行场景、复现结果或引用该框架的论文。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较自行编写提示词与交互脚本，该仓库直接提供五组预定义角色提示词和现成交互流程，研究者可跳过角色设定与轮次编排的搭建步骤，直接运行并拿到统一格式的对话记录与策略输出，因此需要在短时间内复现或对比多主体政治经济情境的研究者会优先选用它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪该 公开代码仓库 仓库的 issue、discussion 与 README 更新，确认是否有研究者报告实际运行结果、复现实验或引用该框架的论文。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>政治经济学或博弈论研究者与 AI 实验工程师在验证多主体互动假设时，把 Anthropic 开源仓库中五组预定义角色提示词与交互流程加载进推理环境，运行模拟并取得各智能体的对话记录与策略输出，再据此判断结果是否支持假设。</p>
-      <p>公开材料只说明仓库提供提示词与运行框架，未给出用户抱怨；从结构推断，研究者若自行搭建多角色模拟，需逐一手写角色提示词、编排交互轮次并统一记录格式，这部分前期工程会挤占本应用于假设设计与结果解读的时间，且不同实验间难以保持可比。</p>
+      <p>政治经济学与博弈论研究者、AI 实验工程师在检验多主体策略互动假设时，把 Anthropic 开源仓库中的五组角色提示词与交互流程加载进推理环境，运行模拟并取得各智能体的对话记录与策略输出，再据此判断结果是否支持假设。</p>
+      <p>公开材料只说明仓库提供五组预定义角色提示词与交互流程，未给出用户抱怨；从工作流结构推断，研究者若自行搭建多主体实验，需逐轮设计角色设定、编排交互顺序并统一记录格式，且结果仍需人工解读有效性，这部分前期搭建与一致性成本是主要摩擦。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决的是研究者验证多主体互动假设时需自建角色提示词与交互流程的负担；公开仓库确认提供五组预定义提示词与运行框架，属工作流结构推理而非用户口述，痛点刚性中等但交付路径可确定。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较自行编写提示词与调度脚本，该仓库直接提供五组预定义角色提示词和现成交互流程，研究者可跳过角色设计与轮次编排这一步，直接进入运行与结果解读，因此需要在短时间内跑通可复现多主体实验的研究者会优先选用它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪该 公开代码仓库 仓库的 issue、discussion 与 README 更新，确认是否有研究者报告实际运行场景、复现结果或引用该框架的论文。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决的是多主体政治经济模拟实验的搭建与记录需求：研究者需自行设计角色提示词、编排交互轮次并统一日志格式，否则难以复现或对比实验。仓库公开提供五组预定义角色提示词与交互流程，交付物为对话记录与策略输出，属工作流结构推理，尚无用户痛点原话。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较自行编写提示词与交互脚本，该仓库直接提供五组预定义角色提示词和现成交互流程，研究者可跳过角色设定与轮次编排的搭建步骤，直接运行并拿到统一格式的对话记录与策略输出，因此需要在短时间内复现或对比多主体政治经济情境的研究者会优先选用它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪该 公开代码仓库 仓库的 issue、discussion 与 README 更新，确认是否有研究者报告实际运行结果、复现实验或引用该框架的论文。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,34 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决的是研究者验证多主体互动假设时需自建角色提示词与交互流程的负担；公开仓库确认提供五组预定义提示词与运行框架，属工作流结构推理而非用户口述，痛点刚性中等但交付路径可确定。</p>
+          <p>它解决的是多主体政治经济模拟实验的搭建与记录需求：研究者需自行设计角色提示词、编排交互轮次并统一日志格式，否则难以复现或对比实验。仓库公开提供五组预定义角色提示词与交互流程，交付物为对话记录与策略输出，属工作流结构推理，尚无用户痛点原话。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/anthropics/multi-agent-political-economy" target="_blank" rel="noopener">multi-agent-political-economy · 2026-12-05 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库收藏数从 64 升至 77 仅反映关注度，不能证明目标研究者持续使用；公开材料缺少 issue、讨论或引用该框架的论文，无法确认强场景与采用深度。</p>
+          <p>仓库公开记录显示收藏数从 66 增至 79，说明英文开发者社区持续关注该开源项目；但收藏与关注只反映注意力，缺少 issue、discussion 或使用反馈证明目标研究者已将其纳入实验流程。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/anthropics/multi-agent-political-economy" target="_blank" rel="noopener">multi-agent-political-economy · 2026-12-05 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>这是 Anthropic 开源仓库，公开材料无定价、无付费主体；推断钱可能来自机构研究预算或 API 推理消耗，但属判断而非已验证事实，且无融资叙事。</p>
+          <p>这是 Anthropic 开源发布的提示词与实验框架，公开材料未见定价、授权条款或付费路径；钱可能来自机构研究预算或企业 API 消耗，但属推断而非已验证事实，且无收入或采购记录。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库说明运行后需人工解读结果是否有效，公开材料未提供可复现的交付结果或安全边界说明，无法确认模拟输出能稳定支撑研究结论。</p>
+          <p>公开材料仅说明仓库含五组模拟实验的提示词与 harness，未提供可复现的运行结果、有效性评估或人工解读边界说明，交付能否稳定产出有效策略输出尚缺公开证据。</p>
         </article>
       </div>
     </details>
@@ -157,7 +163,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-22。未发现仅限该覆盖范围。 · 2026-12-22</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-23。未发现仅限该覆盖范围。 · 2026-12-23</p>
       </div>
     </div>
   </section>
@@ -226,7 +232,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1262 个 →
+        AI + 开发 共 1298 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +324,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4297 个案例 · 178 份生意判断</span>
+    <span>4399 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-23</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

@@ -41,3 +41,50 @@
   usage_reason_en: 'Inference: if Ai-Manus provides an out-of-the-box tool-calling loop inside a sandbox,
     developers can skip building isolation environments and chaining scripts, so they would choose it
     when they need to run agent tasks safely; a concrete tool list and usage feedback are currently missing.'
+- id: req-full-ai-manus-78-2026-12-23
+  project_slug: ai-manus-78
+  level: full
+  reviewed_at: '2026-12-23T02:51:48Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 AI 代理在隔离环境执行多步工具操作的需求，痛点是直接操作本机或生产环境的安全与可复现性风险；公开材料仅一句定位，交付闭环属工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-8af310e4c51301da
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 43 个星标，属于关注度信号，不能说明开发者已持续采用；缺少 issue、讨论或使用反馈等采用证据。
+    evidence_ids:
+    - ev-8af310e4c51301da
+  - gate: model
+    status: insufficient
+    reason: 开源项目，付费路径未披露；可能通过托管服务或企业支持变现，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-8af310e4c51301da
+  - gate: truth
+    status: insufficient
+    reason: 未说明沙箱隔离方式、工具权限边界与人工确认机制，交付确定性无法核对。
+    evidence_ids:
+    - ev-8af310e4c51301da
+  next_validation: 收集该仓库 README 与 issue 讨论，核对支持的工具清单、沙箱隔离方式及是否有实际使用反馈。
+  market: ''
+  job: 开发者在需要让 AI 代理执行多步工具调用（如运行代码、执行命令）时，处理代码与命令材料，希望在不污染本机或生产环境的前提下完成可复现的任务执行。
+  job_en: Developers who need an AI agent to run multi-step tool calls (executing code and commands) on
+    code and command materials, and want reproducible task execution without contaminating their local
+    machine or production environment.
+  pain: 公开材料仅说明产品定位为在沙箱环境中运行多种工具与操作的通用 AI Agent；据此推断，让代理直接操作本机或生产环境存在安全与可复现性风险，这是该场景的核心痛点，但尚无用户反馈直接佐证。
+  pain_en: Public material only states the product is a general-purpose AI agent that runs tools and operations
+    in a sandbox; by inference, letting an agent act directly on a local machine or production environment
+    carries safety and reproducibility risks, which is the core pain, though no user feedback directly
+    confirms it.
+  current_alternative: 开发者通常自行搭建容器或虚拟机，并手动串联脚本与工具调用，或使用其他通用 Agent 框架自行配置隔离层。
+  current_alternative_en: Developers typically set up containers or virtual machines themselves and manually
+    chain scripts and tool calls, or use other general agent frameworks and configure isolation layers
+    on their own.
+  usage_reason: 推断：相较自建容器并手动串联脚本，若 Ai-Manus 能开箱提供沙箱内的工具调用闭环，开发者可省去搭建隔离环境与拼接脚本的步骤，因此会在需要安全执行代理任务时选择它；目前缺少具体工具清单与使用反馈。
+  usage_reason_en: 'Inference: compared with self-built containers and manually chained scripts, if Ai-Manus
+    provides an out-of-the-box tool-calling loop inside a sandbox, developers can skip building isolation
+    and stitching scripts, so they would choose it when they need to run agent tasks safely; a concrete
+    tool list and usage feedback are currently missing.'

@@ -41,3 +41,52 @@
     Devin on mobile puts delegation, review, and merge in one entry point, removing the wait to get back
     to a desk; developers who need to handle code reviews on the go would choose it while away from a
     computer.'
+- id: req-full-cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipa-2026-12-23
+  project_slug: cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipa
+  level: full
+  reviewed_at: '2026-12-23T02:53:20Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者在离开电脑时无法推进编码任务和代码审查的痛点，移动端委派与合并形成明确交付；这是基于产品能力与旧流程的结构推理，公开材料未提供用户采用数据。
+    evidence_ids:
+    - ev-d98fa1a772d10cf1
+    - ev-8c53e2289c971781
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只说明 Devin 桌面端定位与能力评价存在争议，没有移动端采用、留存或用户反馈，无法判断开发者是否形成持续使用。
+    evidence_ids:
+    - ev-d98fa1a772d10cf1
+    - ev-8c53e2289c971781
+  - gate: model
+    status: insufficient
+    reason: 未披露移动端定价、订阅方式或企业采购路径，付费方与收入模式尚不明确；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-d98fa1a772d10cf1
+  - gate: truth
+    status: insufficient
+    reason: 移动端审查和合并涉及代码安全与权限边界，材料未说明人工确认、权限控制或审计机制，承诺能否确定性交付仍缺公开依据。
+    evidence_ids:
+    - ev-d98fa1a772d10cf1
+    - ev-8c53e2289c971781
+  next_validation: 收集 Devin 官方移动端定价页或权限与审查控制文档，确认付费方式和人工确认边界。
+  market: ''
+  job: 开发者在通勤、会议间隙或离开电脑时，用手机打开 Devin，把待办编码任务委派给 AI 代理，并查看、审查和合并拉取请求，使代码变更不因离开工位而停滞。
+  job_en: While commuting, between meetings, or away from a computer, developers open Devin on their phone
+    to delegate pending coding tasks to an AI agent and review or merge pull requests, so code changes
+    do not stall when they leave their desk.
+  pain: 编码代理和代码审查通常绑定桌面环境，离开电脑后任务排队、审查延迟，开发者必须回到工位才能推进；公开材料中 Devin 的能力评价存在争议，说明交付质量本身也是痛点的一部分。
+  pain_en: Coding agents and code review are usually tied to desktop environments, so tasks queue and
+    reviews wait until developers return to their desks; public material notes both praise and skepticism
+    about Devin's capabilities, indicating delivery quality is itself part of the pain.
+  current_alternative: 开发者回到电脑后使用桌面 IDE、代码托管平台网页或远程桌面处理任务与审查；Devin Desktop（原 Windsurf）也提供桌面端代理管理入口。
+  current_alternative_en: Developers return to a computer and use a desktop IDE, code hosting web pages,
+    or remote desktop to handle tasks and reviews; Devin Desktop (formerly Windsurf) also offers a desktop
+    command center for managing agents.
+  usage_reason: 推断：相较必须回到电脑再打开 IDE 或代码托管页面，Devin 移动端把委派、审查和合并放在同一入口，减少等待回到工位这一步；需要随时处理代码审查的开发者会在离开电脑时选择它。
+  usage_reason_en: 'Inference: compared with returning to a computer to open an IDE or code hosting page,
+    Devin on mobile puts delegation, review, and merge in one entry point, removing the wait to get back
+    to a desk; developers who need to handle code reviews on the go would choose it while away from a
+    computer.'

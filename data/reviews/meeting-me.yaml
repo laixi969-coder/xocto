@@ -381,3 +381,53 @@
     Meeting-Me transcribes and translates bilingually on-device during the meeting, removing the upload
     and post-meeting recording cleanup steps, which appeals to macOS participants who cannot share audio
     externally yet hold frequent cross-language meetings.'
+- id: req-full-meeting-me-2026-12-23
+  project_slug: meeting-me
+  level: full
+  reviewed_at: '2026-12-23T02:55:52Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决跨语言会议中实时听懂发言并留下转写的需求，痛点具体：跟不上发言影响当场回应，会后补听耗时，云端助手需上传音频并付费。旧做法是云端助手、付费同传或会后整理录音。此为工作流结构推理，公开材料仅有产品说明，无用户抱怨或采用数据。
+    evidence_ids:
+    - ev-2b0361644cc49e56
+    - ev-0e564c9119bee246
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 77 增至 102，属关注度信号，不能证明场景被认可或持续使用；公开材料缺少用户反馈、issue 讨论或采用案例，无法判断共识卡在感知、场景还是利益环节。
+    evidence_ids:
+    - ev-2b0361644cc49e56
+    - ev-0e564c9119bee246
+  - gate: model
+    status: insufficient
+    reason: 项目自述为免费 Cluely 替代，未披露定价或付费路径；钱可能来自企业本地部署支持或捐赠，属推断而非已验证事实，存在只有关注度没有付费路径的风险。
+    evidence_ids:
+    - ev-2b0361644cc49e56
+  - gate: truth
+    status: insufficient
+    reason: 实时翻译与转写的准确度、延迟、GPU 占用及人工确认边界，公开材料未给出可核对结果；仓库仅有功能描述与星标，缺少实测或部署文档支撑确定性交付。
+    evidence_ids:
+    - ev-2b0361644cc49e56
+    - ev-0e564c9119bee246
+  next_validation: 收集 Meeting-Me 仓库的 issue、discussion 与 release notes，核验本地实时翻译与转写的实测延迟、准确度及部署文档。
+  market: ''
+  job: 跨语言会议的参会者在会议进行中打开 Meeting-Me，接收会议音频，实时获得双语译文与转写，并可就讨论内容即时检索或提问，以跟上发言并留下可回看的记录。
+  job_en: Participants in cross-language meetings run Meeting-Me during the call, feeding it the meeting
+    audio to get real-time bilingual translation and transcription, and to query the discussion on the
+    spot so they can follow the speech and keep a reviewable record.
+  pain: 公开材料只给出产品说明，未提供用户抱怨；从任务结构推断，听不懂或跟不上发言会直接影响当场回应与决策，会后补听录音又耗时，而云端助手需上传音频并付费订阅。
+  pain_en: Public material offers only product descriptions, not user complaints; inferred from the task
+    structure, failing to follow speech hurts in-the-moment responses and decisions, reviewing recordings
+    afterwards is slow, and cloud assistants require uploading audio and paying subscriptions.
+  current_alternative: 云端会议助手或付费同传服务，或会后人工整理录音与笔记；仓库自述定位为 Cluely 的免费替代，说明旧做法是付费云端助手。
+  current_alternative_en: Cloud meeting assistants or paid simultaneous interpretation, or manually organizing
+    recordings and notes afterwards; the repo positions itself as a free Cluely alternative, indicating
+    the old approach is a paid cloud assistant.
+  usage_reason: 推断：相较上传音频到云端助手或会后整理录音，Meeting-Me 在会议进行中于本机完成转写与双语翻译，省去上传与事后整理两步，因此对音频不便外传、又常开跨语言会议的 macOS
+    参会者更有吸引力。
+  usage_reason_en: 'Inference: compared with uploading audio to a cloud assistant or organizing recordings
+    afterwards, Meeting-Me transcribes and translates bilingually on-device during the meeting, removing
+    the upload and post-meeting cleanup steps, which appeals to macOS participants who cannot share audio
+    externally yet hold frequent cross-language meetings.'

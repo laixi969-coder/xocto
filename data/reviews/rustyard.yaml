@@ -244,3 +244,56 @@
     mapping in one directory and offers install and update entry points across Windows, macOS, and Linux,
     removing manual comparison and installation; developers replacing tools at scale or letting agents
     search apps would choose it for that reason.'
+- id: req-full-rustyard-2026-12-23
+  project_slug: rustyard
+  level: full
+  reviewed_at: '2026-12-23T02:57:56Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 Rust 应用查找与安装缺少统一入口的需求，痛点在于来源分散、需逐个比对；官网明确按“VS Code、grep、Postman 的 Rust 替代品”组织并支持三平台安装，结构上成立，但审核与安装交付细节未公开。
+    evidence_ids:
+    - ev-8b527fad827bddf3
+    - ev-171871dceb78f382
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有产品自述与下载页，未见开发者反馈、采用案例或讨论，无法判断“按替代品找 Rust 应用”这一场景是否形成共识；rustyard.com 页面内容为占位文本，不构成证据。
+    evidence_ids:
+    - ev-8b527fad827bddf3
+    - ev-30c4beab5564fd10
+  - gate: model
+    status: insufficient
+    reason: 项目标注免费开源，未披露定价、付费路径或买方；可能的收入来自 to B 的注册表托管或 to VC 的融资，但这是判断而非已验证事实，存在仅靠融资续命的风险。
+    evidence_ids:
+    - ev-3744598fdb337033
+    - ev-5efbeed6cd600fae
+  - gate: truth
+    status: insufficient
+    reason: 公开页面只说明支持 Windows、macOS、Linux 下载，未说明应用审核、安全验证、签名或安装流程，无法核验交付是否确定发生；MCP 与 REST API 的实际可用性也缺少文档佐证。
+    evidence_ids:
+    - ev-171871dceb78f382
+    - ev-8b527fad827bddf3
+  next_validation: 收集 rustyard 官方仓库或文档中关于应用审核、安全验证与安装流程的说明，以及 MCP 服务器和 REST API 的公开使用文档。
+  market: ''
+  job: Rust 开发者在 Windows、macOS 或 Linux 上寻找 VS Code、grep、Postman 等常用工具的 Rust 替代品，并完成下载安装；AI 代理在需要调用 Rust
+    应用时，通过注册表或接口检索并获取可安装的应用。
+  job_en: Rust developers on Windows, macOS, or Linux look for Rust alternatives to tools like VS Code,
+    grep, or Postman and install them; AI agents retrieve installable Rust apps through a registry or
+    API when they need to invoke them.
+  pain: 公开材料显示 Rust 应用分散在代码仓库、个人网站和各类包管理器中，缺少按“替代某款常用工具”组织的统一入口；开发者需要逐个来源比对和手工安装，代理也难以直接检索可安装应用。这是基于任务结构的推断，公开页面未提供用户抱怨或采用数据。
+  pain_en: Public materials show Rust apps scattered across repositories, personal sites, and package
+    managers without a unified entry organized by 'alternative to a common tool'; developers must compare
+    sources and install manually, and agents cannot easily retrieve installable apps. This is inferred
+    from task structure; no user complaints or adoption data are published.
+  current_alternative: 开发者通常从 公开代码仓库 仓库、项目官网或 crates.io 等包管理器分别查找、下载并手工安装；AI 代理则依赖通用搜索或人工提供的链接。
+  current_alternative_en: Developers typically search public code repository repositories, project sites,
+    or package managers like crates.io, then download and install manually; AI agents rely on general
+    search or human-provided links.
+  usage_reason: 推断：rustyard 把“某款常用工具的 Rust 替代品”组织成可检索的注册表，并提供 REST API 与 MCP 服务器，使开发者或代理不必逐个来源比对和手工下载，而是通过一次检索直接获得可安装条目；适合需要快速替换工具或让代理自动获取
+    Rust 应用的场景。
+  usage_reason_en: 'Inference: rustyard organizes ''Rust alternatives to common tools'' into a searchable
+    registry and exposes a REST API and MCP server, so developers or agents can retrieve installable entries
+    in one search instead of comparing sources and downloading manually; suited to tool-replacement or
+    agent-driven acquisition scenarios.'

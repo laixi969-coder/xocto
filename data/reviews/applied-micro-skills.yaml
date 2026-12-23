@@ -1448,3 +1448,46 @@
     chains data pulls, regressions, table generation and reproducibility auditing into a repeatable flow,
     removing the manual number-copying and table-rework step, so researchers who must re-check results
     before submission would try it; no user feedback yet confirms this motive.'
+- id: req-full-applied-micro-skills-2026-12-23
+  project_slug: applied-micro-skills
+  level: full
+  reviewed_at: '2026-12-23T02:52:26Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“帮经济学研究者从拿数据、做回归到出论文表，并把数字复现出来”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该仓库的 issue、discussion 与 README 更新，查找研究者提交的复现失败报告、输出样例或使用反馈，以确认技能包是否被实际用于论文流程。
+  market: ''
+  job: 应用微观经济学研究者（博士生、助理教授、政策评估团队）在拿到 WRDS 或行政数据后，需要用 Stata 做事件研究、回归与稳健性检验，并把结果整理成可投稿的论文表格，同时让审稿人或合作者能复现每一个数字。
+  job_en: An applied micro researcher (PhD student, assistant professor, or policy-evaluation team) who,
+    after pulling WRDS or administrative data, must run event studies and regressions in Stata, assemble
+    publication-grade tables, and make every number reproducible for coauthors or referees.
+  pain: 公开材料显示该技能包针对的是复现审计、LLM 流水线方法、事件研究与论文表格生成；从工作流结构推断，痛点在于数据清洗与回归脚本分散、表格手工搬运易错、审稿人要求复现时难以回溯每一步，返工成本高。这是结构推理，尚无用户抱怨或案例直接佐证。
+  pain_en: Public materials show the skills target reproducibility auditing, LLM-pipeline methods, event
+    studies, and publication-grade tables; by workflow inference the pain is fragmented cleaning/regression
+    scripts, error-prone manual table assembly, and inability to trace steps when referees demand replication,
+    causing costly rework. This is structural inference, not user-reported evidence.
+  current_alternative: 研究者目前通常自己写 Stata do 文件、用 esttab/outreg2 导出表格、靠邮件和共享盘传递脚本，复现检查依赖人工比对；公开材料未说明该技能包实际替代了其中哪一步。
+  current_alternative_en: Researchers today hand-write Stata do-files, export tables with esttab/outreg2,
+    pass scripts by email or shared drive, and check replication manually; public materials do not show
+    which of these steps the skills actually replace.
+  usage_reason: 推断：相较手工写 do 文件与逐表核对，该技能包把取数、回归、出表与复现审计串成可重复调用的动作，减少表格搬运和复现排查的步骤，因此正在赶投稿或回应审稿复现要求的应用微观研究者会在需要可核对结果时选择它。
+  usage_reason_en: 'Inference: versus hand-written do-files and table-by-table checking, the skills chain
+    data pull, regression, table output, and reproducibility audit into repeatable actions, cutting manual
+    table handling and replication debugging, so applied micro researchers facing a submission or referee
+    replication request would choose it when verifiable results are needed.'

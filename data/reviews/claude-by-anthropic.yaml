@@ -1067,3 +1067,45 @@
     material, re-pasting and proofreading piece by piece; developers and writers with long-context tasks
     would pick it when they need a complete deliverable in one pass. This is workflow-structure reasoning,
     not user-feedback fact.'
+- id: req-full-claude-by-anthropic-2026-12-23
+  project_slug: claude-by-anthropic
+  level: full
+  reviewed_at: '2026-12-23T02:53:09Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“Anthropic 的对话助手，主攻写代码、长文和复杂推理，靠用得深来收费”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 Anthropic 官网 Claude 定价页与公开客户案例/部署文档，核对付费主体、计费方式与可复现的交付结果。
+  market: ''
+  job: 开发者、写作者和分析人员把一段代码、长文档或复杂问题交给 Claude，在对话中反复追问、修改，最终拿到可用的代码、文稿或推理结论。
+  job_en: Developers, writers, and analysts hand Claude a code snippet, long document, or hard problem,
+    iterate through follow-up questions and edits, and end up with usable code, prose, or a reasoned conclusion.
+  pain: 公开材料只给出产品定位（写代码、长文、复杂推理），未提供用户抱怨或案例；从任务结构推断，痛点是长上下文材料难以一次处理、多轮修改成本高、复杂推理缺少可追问的对手方，不解决的后果是返工与时间损耗。
+  pain_en: Public materials give only the product positioning (coding, long writing, hard reasoning) with
+    no user complaints or cases; inferred from task structure, the pain is that long-context material
+    is hard to handle in one pass, multi-round revision is costly, and hard reasoning lacks a counterpart
+    to interrogate, with rework and time loss as the consequence.
+  current_alternative: 公开材料未说明旧做法；按任务结构推断，替代方式是搜索引擎加人工拼接、IDE 内补全插件、以及人工逐段阅读与改写。
+  current_alternative_en: Public materials do not describe the prior workflow; inferred from task structure,
+    alternatives are search engines plus manual stitching, in-IDE autocomplete plugins, and manual paragraph-by-paragraph
+    reading and rewriting.
+  usage_reason: 推断：相较搜索加人工拼接，Claude 把长文档或代码整段作为输入并在同一对话里连续追问修改，省去在多个工具间搬运上下文和重新描述问题的一步，因此处理长材料或多轮改稿的开发者与写作者会在需要连续迭代时选择它。
+  usage_reason_en: 'Inference: versus search plus manual stitching, Claude takes a whole document or code
+    block as input and supports continuous follow-up edits in one thread, removing the step of moving
+    context between tools and re-describing the problem, so developers and writers handling long material
+    or multi-round drafts choose it when they need continuous iteration.'

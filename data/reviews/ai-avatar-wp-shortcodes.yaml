@@ -223,3 +223,50 @@
     shortcode embeds the detection widget directly into existing WordPress pages, so site owners get a
     judgment at registration or posting without building their own detection service; owners of communities
     with existing user bases would choose it when avatars look suspicious.'
+- id: req-full-ai-avatar-wp-shortcodes-2026-12-23
+  project_slug: ai-avatar-wp-shortcodes
+  level: full
+  reviewed_at: '2026-12-23T02:51:34Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 WordPress 社区站长在注册或发帖环节判断头像是否为 AI 生成人脸的需求，虚假账号带来的诈骗与信任问题真实存在，检测结果可直接用于放行或复核；这是基于仓库说明与工作流的结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-5f521a160711192e
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 47 增至 66 后回落至 61，属关注度信号；缺少站长使用反馈、安装量或客户案例，无法判断是否真正接入社区审核流程。
+    evidence_ids:
+    - ev-5f521a160711192e
+    - ev-9c6813c9ec6603e8
+    - ev-a8837f75b9829c27
+  - gate: model
+    status: insufficient
+    reason: 检测能力来自第三方 FaceOnLive 服务，仓库未披露定价、调用额度或商业条款，付费路径与成本结构不明；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-5f521a160711192e
+  - gate: truth
+    status: insufficient
+    reason: 未披露检测准确率、误判处理方式或人工复核边界，承诺能否确定性交付尚无法核对，安全与人工边界缺失。
+    evidence_ids:
+    - ev-5f521a160711192e
+  next_validation: 收集该仓库的 issue、讨论或 README 中关于检测准确率、误判案例与 FaceOnLive 接入方式的公开记录。
+  market: ''
+  job: 运营 WordPress 社区或论坛的站长在用户注册或发帖环节，通过短代码在页面嵌入检测组件，让版主或用户上传头像图片，判断该人脸是否为 AI 生成，以决定放行还是复核。
+  job_en: Site owners running WordPress communities or forums embed a detection widget via shortcode at
+    registration or posting, so moderators or users upload avatar images and judge whether the face is
+    AI-generated, deciding whether to allow or review.
+  pain: 公开仓库说明指出大量虚假账号使用 AI 生成人脸，站长缺少现成的头像真伪检测手段，人工逐张查看成本高，放任则带来诈骗、刷帖与社区信任问题。
+  pain_en: The public repository states that many fake accounts use AI-generated faces; site owners lack
+    a ready avatar-authenticity check, manual inspection is costly, and letting them through brings fraud,
+    spam, and trust problems.
+  current_alternative: 站长目前主要靠人工查看头像、依赖 WordPress 插件市场中的通用反垃圾插件，或根本没有专门的头像真伪检查环节。
+  current_alternative_en: Site owners currently rely on manual avatar inspection, generic anti-spam plugins
+    from the WordPress plugin market, or have no dedicated avatar authenticity check at all.
+  usage_reason: 推断：相比人工逐张查看头像或安装通用反垃圾插件，短代码把检测组件直接嵌入现有 WordPress 页面，站长无需自建检测服务即可在注册或发帖环节拿到判断，因此已有用户体系的社区站长会在怀疑头像时选择它。
+  usage_reason_en: 'Inference: compared with manual avatar inspection or generic anti-spam plugins, the
+    shortcode embeds the detection widget directly into existing WordPress pages, so site owners get a
+    judgment at registration or posting without building their own detection service; owners of communities
+    with existing user bases would choose it when avatars look suspicious.'

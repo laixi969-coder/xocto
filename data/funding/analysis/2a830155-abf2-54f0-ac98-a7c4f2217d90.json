@@ -1,11 +1,73 @@
 {
   "company_id": "2a830155-abf2-54f0-ac98-a7c4f2217d90",
-  "round_id": "326bd5cf-20d4-5c2b-a245-ea6c258acdc8",
-  "fingerprint": "ce8589fcef53b0c11ded5669974651a011cf2b518309da7abdb1501fe8459142",
-  "analyzed_at": "2026-10-09T04:53:21Z",
-  "checked_on": "2026-10-09",
-  "research_version": 2,
-  "research_fingerprint": "5e48f7097cd4c219e612e6e966734554ff2894543734e9668639b5d544b95eeb",
+  "zh": {
+    "summary": "Armadin 是 AI 原生网络安全平台，以 Armadin Red 的代理式攻击模块对生产环境进行持续、受控的自动化渗透测试，证明可利用风险并给出修复路径。",
+    "judgment": "其商业核心不是卖通用漏洞扫描，而是把红队攻击能力产品化为可重复、可验证的持续测试服务；能否成立取决于生产环境安全边界、误报控制与客户对持续测试的付费意愿。",
+    "replaces": "替代传统年度人工渗透测试、红队演练和基于漏洞库的 BAS 扫描，以及部分应用与 API 渗透测试外包。",
+    "segment": "AI 驱动的攻击面管理与自动化渗透测试（代理式红队 / 持续安全验证）。",
+    "product": "Armadin Red 由一个基础平台和三个攻击模块组成：Hyperattack 从互联网外部发起大规模代理攻击，寻找进入环境的每条路径；Hyperbreach 假设入侵已发生，从单个失陷端点或凭据出发寻找通往域管理员、OT 系统等目标的路径；Application Testing 覆盖黑盒、灰盒到白盒的应用与 API 渗透测试。平台还提供攻击面索引和威胁情报图谱，把暴露面与可能触达的资产及业务影响关联起来。公司称其发现的是已证明可利用的风险，并附带完整 kill chain 与修复建议。",
+    "customer": "使用者是大型企业的安全运营、红队和应用安全团队，付费者通常是 CISO 或安全预算负责人。痛点在于传统渗透测试周期长、覆盖抽样、报告落地即过时，而 AI 攻击者把发现漏洞到利用的时间压缩到分钟级。公司披露其团队曾服务 95% 的 Fortune 100 环境，但这只是团队履历，不是 Armadin 产品客户数。",
+    "workflow": "客户先划定测试范围与规则，平台对互联网暴露面和内部资产做索引与侦察，随后由数千个协调的 AI 代理并行探测、自适应链式利用，直到验证出通往敏感数据、域控、备份服务器等目标的攻击路径。交付物是带完整 kill chain 的已验证发现和优先级修复建议，可流入客户现有工单系统；修复后一键复测以证明风险关闭。Hyperbreach 则从预设的失陷端点或凭据出发，模拟内部横向移动。",
+    "business_model": "官网未披露定价、计费单位或合同结构，无法判断是按环境、按测试次数还是订阅收费。可推断其面向大型企业，销售以 demo 和定制化测试为主，单位经济取决于代理运行成本、人工红队监督比例和复测频率，但这些均为推断而非已验证事实。",
+    "traction": "公司披露已启动超过 100 万个 AI 代理、安全攻击超过 4 万个生产环境，并称 96% 以上客户被攻破；这些均为公司自述，未经审计。官网还引用与 TENEX.ai 合作的最大规模受控 Hyperattack 案例：26,000 个代理、1,300 次攻击、发现 38 条链式攻击路径。缺少公开客户案例、留存、续约和收入数据。",
+    "moat": "与通用大模型相比，壁垒在于五层安全控制、人工红队监督、真实生产环境规则、攻击链验证与修复闭环，以及团队在大型复杂环境中的攻防经验。通用模型可以生成攻击思路，但难以安全地在生产环境大规模执行并证明可利用性。壁垒能否维持取决于安全事件是否可控、误报率、复测效果和客户切换成本。",
+    "funding_read": "公司完成 B 轮融资，投资方包括 Andreessen Horowitz 和 Accel；投资方名单不等于领投名单。该轮说明资本愿意押注代理式安全验证方向，但资金用途未披露，不能推断具体投向。下一里程碑应是公开可核验的客户部署、复测效果和收入增长。",
+    "risks": "第一，代理在生产环境执行攻击若造成业务中断或数据泄露，将直接摧毁信任；第二，若发现大量无法修复或误报的路径，客户会退回传统渗透测试；第三，大型企业采购周期长、安全审查严格，销售成本可能吞噬单位经济；第四，通用模型和传统扫描厂商快速跟进会压缩差异化。",
+    "takeaway": "把攻击能力做成可重复、可验证、可复测的产品，而不是一次性报告，是安全服务产品化的关键；同时必须把安全边界和人工监督作为产品的一部分，而非事后补丁。",
+    "watch_next": "关注是否公开定价与合同模式、客户案例与复测数据、生产环境安全事件记录，以及 Hyperbreach 模块的实际采用情况。",
+    "citations": [
+      {
+        "label": "Armadin 官网",
+        "url": "https://www.armadin.com/"
+      },
+      {
+        "label": "Armadin Red 平台页",
+        "url": "https://www.armadin.com/platform"
+      },
+      {
+        "label": "Hyperattack 模块页",
+        "url": "https://www.armadin.com/platform/hyperattack"
+      },
+      {
+        "label": "Crunchbase 融资报道",
+        "url": "https://news.crunchbase.com/venture/biggest-funding-rounds-ai-cyber-real-estate-instinct/"
+      }
+    ]
+  },
+  "en": {
+    "summary": "Armadin is an AI-native cybersecurity platform whose Armadin Red agentic attack modules continuously and safely pressure-test production environments, proving exploitable risk and delivering remediation paths.",
+    "judgment": "Its commercial core is not generic vulnerability scanning but productized, repeatable red-team attack capability with verification; viability depends on production safety controls, false-positive discipline, and willingness to pay for continuous testing.",
+    "replaces": "Annual manual penetration tests, red-team exercises, library-based BAS scanning, and part of outsourced application and API pentesting.",
+    "segment": "AI-driven attack surface management and automated penetration testing (agentic red teaming / continuous security validation).",
+    "product": "Armadin Red combines a foundational platform with three attack modules: Hyperattack launches large-scale agent swarms from the internet to find every path into an environment; Hyperbreach assumes a breach has already occurred and starts from a compromised endpoint or credential to reach objectives such as domain administrator or OT systems; Application Testing covers black-box, gray-box, and white-box application and API pentesting. The platform also indexes the attack surface and uses a threat-intelligence graph to connect exposures to reachable assets and business impact. The company claims findings are proven exploitable and tied to full kill chains with remediation guidance.",
+    "customer": "Users are security operations, red-team, and application security teams at large enterprises; payers are typically CISOs or security budget owners. The pain is that traditional pentests are slow, sampled, and stale on delivery, while AI-enabled attackers compress discovery-to-exploitation time to minutes. The company states its team has worked in 95% of Fortune 100 environments, but that is team background, not Armadin product customer count.",
+    "workflow": "A customer defines scope and rules of engagement; the platform indexes internet-facing and internal assets, performs reconnaissance, then thousands of coordinated AI agents probe in parallel and adaptively chain exploits until validated paths to sensitive data, domain controllers, backup servers, or other objectives are proven. Deliverables are validated findings with complete kill chains and prioritized remediation guidance that can flow into existing ticketing systems; after remediation, one-click retesting proves the risk is closed. Hyperbreach instead starts from a specified compromised endpoint or credential and simulates internal lateral movement.",
+    "business_model": "The website discloses no pricing, billing unit, or contract structure, so it is not possible to tell whether it charges per environment, per test, or by subscription. It can be inferred that the offering targets large enterprises and is sold through demos and scoped engagements; unit economics depend on agent compute cost, human red-team oversight ratio, and retest frequency, but these are inferences, not verified facts.",
+    "traction": "The company reports more than 1 million AI agents launched, over 40,000 production environments safely attacked, and that 96%+ of customers were breached; these are company-reported and unaudited. The site also cites a largest controlled Hyperattack engagement with TENEX.ai: 26,000 agents, 1,300 attacks, and 38 chained attack paths found. Public customer cases, retention, renewal, and revenue data are missing.",
+    "moat": "Compared with general-purpose models, the moat lies in five-layer safety controls, human red-team oversight, production rules of engagement, attack-chain validation and remediation loops, and team experience in large complex environments. General models can generate attack ideas but struggle to execute safely at scale in production and prove exploitability. Durability depends on avoiding safety incidents, controlling false positives, demonstrating retest value, and raising switching costs.",
+    "funding_read": "The company raised a Series B with Andreessen Horowitz and Accel among investors; the investor list is not a lead-investor list. The round signals capital interest in agentic security validation, but use of proceeds is undisclosed and cannot be inferred. The next milestone should be publicly verifiable customer deployments, retest outcomes, and revenue growth.",
+    "risks": "First, an agent-caused outage or data leak in production would directly destroy trust; second, if findings are numerous but unactionable or false-positive-heavy, customers will revert to traditional pentesting; third, long enterprise procurement and strict security review can make sales costs overwhelm unit economics; fourth, general models and incumbent scanning vendors may quickly narrow differentiation.",
+    "takeaway": "Turning attack capability into a repeatable, verifiable, retestable product rather than a one-off report is the key to productizing security services; safety boundaries and human oversight must be part of the product, not an afterthought.",
+    "watch_next": "Watch for public pricing and contract models, customer cases and retest data, production safety incident records, and actual adoption of the Hyperbreach module.",
+    "citations": [
+      {
+        "label": "Armadin homepage",
+        "url": "https://www.armadin.com/"
+      },
+      {
+        "label": "Armadin Red platform page",
+        "url": "https://www.armadin.com/platform"
+      },
+      {
+        "label": "Hyperattack module page",
+        "url": "https://www.armadin.com/platform/hyperattack"
+      },
+      {
+        "label": "Crunchbase funding report",
+        "url": "https://news.crunchbase.com/venture/biggest-funding-rounds-ai-cyber-real-estate-instinct/"
+      }
+    ]
+  },
   "evidence": [
     {
       "url": "https://news.crunchbase.com/venture/biggest-funding-rounds-ai-cyber-real-estate-instinct/",
@@ -13,87 +75,37 @@
       "role": "funding",
       "status": "retrieved",
       "text": "raised $255.5 million in Series B funding",
-      "checked_on": "2026-10-09"
+      "checked_on": "2026-12-23"
     },
     {
       "url": "https://www.armadin.com/",
-      "kind": "retrieval_gap",
+      "kind": "company_claim",
       "role": "overview",
-      "checked_on": "2026-10-09",
-      "status": "unavailable",
-      "text": "",
-      "error": "HttpError: https://www.armadin.com/ 返回 403（请求有问题，不重试）"
-    },
-    {
-      "url": "https://www.armadin.com/platform",
-      "kind": "retrieval_gap",
-      "role": "product",
-      "checked_on": "2026-10-09",
-      "status": "unavailable",
-      "text": "",
-      "error": "HttpError: https://www.armadin.com/platform 返回 403（请求有问题，不重试）"
+      "checked_on": "2026-12-23",
+      "status": "retrieved",
+      "text": "Armadin: AI-native cybersecurity platform BREAKING Armadin announces Armadin Red expansion with Hyperbreaches READ THE NEWS Platform Armadin Red Know all paths in, all the time. Armadin Red overview Modules Hyperattack™ Every path, tested at once Hyperbreach™ See how far an insider gets Application Testing Every app and API, attacked See it run Ready to see what an attacker sees, before they do? Get Tested Solutions Resources Contact Company Get a demo Get Tested Continuous, autonomous agents built to out-attack the adversaries. LEARN WHY Armadin Red Agentic swarms to safely run real AI attacks against production environments and reduce risk. LEARN MORE AI has given attackers speed and scale they never had. The time between finding a gap and exploiting it has collapsed. Proof is where security starts. Get Tested We prove exploitable risk so you can eliminate it. Unmatched human ingenuity meets the limitless scale of agentic AI World-Class Team Work with elite red team hackers and AI system builders who have designed solutions for the harshest threat landscapes in 95% of Fortune 100 environments. learn more Agentic AI Foundation learn more The speed and scale of agentic AI keep you ahead of emerging threats, while giving you multi-modal attack capability across your entire attack surface. A five-layer safety system governs every action, with human experts in the loop. Offensive Approach learn more As AI threats escalate, you must respond with the same ferocity as the adversary. Armadin Red, the Ultimate Attacker, proves exploitable risk before an adversary reaches it. Meet the experts who have protected the world's largest, most complex environments OUR TEAM Meet the experts who have protected the world’s largest, most complex environments. LEARN MORE Kevin Mandia FOUNDER, CHIEF EXECUTIVE OFFICER Travis Lanham FOUNDER, CHIEF TECHNOLOGY OFFICER Evan Peña FOUNDER, CHIEF OFFENSIVE SECURITY OFFICER Vasu Jakkal Chief Strategy and Business Officer Barbara Massa Chief Operating Officer Brian Gumbel Chief Revenue Officer David Slater FOUNDER, CHIEF ARCHITECT Frank Verdecanna Chief Financial Officer Eric Gaither SVP OF MARKETING Chinmaya Manjunath VP OF ENGINEERING Greg Heon VP OF PRODUCT Tyler King Head of Talent trusted across industries BREAKING Armadin announces Armadin Red expansion with Hyperbreaches Read the news Platform Armadin Red Know all paths in, all the time. Armadin Red overview Modules Hyperattack™ Every path, tested at once Hyperbreach™ See how far an insider gets Application Testing Every app and API, attacked See it run Ready to see what an attacker sees, before they do? Get Tested Solutions Resources Contact Company Get a demo Get Tested BREAKING Armadin announces Armadin Red expansion with Hyperbreaches Read the news Platform Armadin Red Know all paths in, all the time. Armadin Red overview Modules Hyperattack™ Every path, tested at once Hyperbreach™ See how far an insider gets Application Testing Every app and API, attacked See it run Ready to see what an attacker sees, before they do? Get Tested Solutions Resources Contact Company Get a demo Get Tested Stay ahead of whatever threats may come. Discover where the cybersecurity landscape is shifting, and how you can stay ahead. LEARN MORE [EXPLORE] Platform Company Resources Armadin Demo Trust Center [Contact] Contact Careers [FOLLOW US] LinkedIn YouTube X Setting the standard for what it means to be secure. © Copyright 2026  - Armadin Privacy Policy Terms and Conditions"
     },
     {
       "url": "https://www.armadin.com/platform",
       "kind": "company_claim",
       "role": "product",
+      "checked_on": "2026-12-23",
       "status": "retrieved",
-      "checked_on": "2026-10-09",
-      "retrieval_method": "web",
-      "text": "            # Know all paths in, all the time.\n ## Attackers decide when it starts.\nYou decide how it ends.\n Armadin by the numbers\n443K\nAgents launched against real targets\n0\nfalse positive findings\n119s\nfastest path to domain compromise\n### Built to breach your defenses\nHow Armadin identifies actual paths to compromise\nPHASE 01\nReconnaissance\nChart the attack surface. Enumerate hosts, profile people, analyze defenses. Quietly reduce uncertainty before the first move.\nPHASE 02\nAdaptive Scouting\nPersistent and adaptive, the attacker probes in parallel, swarming weak points and learning from each attempt to craft increasingly effective attacks.\nPHASE 03\nPrecision Strike\nValidated paths become real kill chains. With defenses mapped and gaps confirmed, the attacker moves with intent—executing toward the objective with speed, accuracy, and purpose.\nSECURITY STACK /\nDEFENSIVE CONTROLS\nOBJECTIVE\nSENSITIVE DATA | DOMAIN COMPROMISE | RANSOM | HYPERVISOR | BACKUP SERVERS | WEB APP COMPROMISE\n## Human ingenuity.\nMachine speed.\n  Proven Tradecraft\nSeasoned red team methodology reinforced into autonomous agents—modeling real attacker behavior, not checklists.\n Adaptive by Design\nEvery probe, response, and pathway refines the system—learning in real time as your environment changes.\n  Execution at Scale\nTests relentlessly, learns continuously, and executes in parallel—surfacing real attack paths and validating defenses before adversaries can.\n   ### Engineered for the world’s largest and\nmost complex organizations\nArchitected, not adapted\nSecurity Expertise\n Work with the elite of the elite. Armadin red team consultants deliver unmatched offensive security and incident response for the most complex and targeted environments anywhere.\nThreat Intelligence\n Work with the elite of the elite. Armadin red team consultants deliver unmatched offensive security and incident response for the most complex and targeted environments anywhere.\nAI experience\n Work with the elite of the elite. Armadin red team consultants deliver unmatched offensive security and incident response for the most complex and targeted environments anywhere.\nSystems Engineering\n Work with the elite of the elite. Armadin red team consultants deliver unmatched offensive security and incident response for the most complex and targeted environments anywhere.\n  01\nPrecision, Not Noise\nFindings are validated, contextualized, and tied to real kill chains—eliminating false positives that waste time.\n02\nSafe by Design\nPurpose-built guardrails ensure controlled execution, scoped impact, and zero disruption to critical systems. Offensive rigor without operational risk.\n03\nEnterprise-Grade Scale\nArchitected to operate across sprawling global environments without degradation or blind spots.\n04\nActionable Remediation\nEvery validated kill chain comes with clear, prioritized guidance—enabling teams to close gaps decisively,\nnot just detect them.\n ## Autonomy and scale are quietly redefining the balance between attack and defense.\nA perspective on the forces shaping modern cybersecurity\n  EXPLORE\n     Contact\n  FOLLOW US\n   © Copyright 2026  -  Armadin\n  \n"
+      "text": "AI Cybersecurity Platform | Armadin BREAKING Armadin announces Armadin Red expansion with Hyperbreaches Read the news Platform Armadin Red Know all paths in, all the time. Armadin Red overview Modules Hyperattack™ Every path, tested at once Hyperbreach™ See how far an insider gets Application Testing Every app and API, attacked See it run Ready to see what an attacker sees, before they do? Get Tested Solutions Resources Contact Company Get a demo Get Tested [Armadin Red] Know all paths in, all the time. Armadin Red finds exploitable risk within hours and helps organizations fix these gaps within 48 hours. Try Armadin Red Attackers decide when it starts. You decide how it ends. Armadin by the numbers 1M+ AI agents launched 40,000+ production environments safely attacked 96%+ of customers breached [ARMADIN RED AT THE CORE] One platform with three attack modules. Armadin Red includes a foundational platform and three attack modules: Hyperattack, Hyperbreach, and Application Testing. They provide continuous coverage, discover potential targets, and launch attacks just like a real adversary. Attack Surface Indexing sees every internet-facing and internal asset, updating them each day as new targets appear. The intelligence graph, powered by Armadin threat intelligence, shows what each exposure could reach and what it could cost the business. MODULE 01 Hyperattack™ Hyperattacks start untrusted from the internet and find every path in. Swarms of agents breach the perimeter, then pivot through the network the way a real adversary could until they reach the crown jewels. Learn more MODULE 02 NEW Hyperbreach™ Hyperbreaches assume the breach has already happened. Starting from a single compromised endpoint or credential, they find the paths to the objective you set, such as domain administrator or OT systems. Learn more MODULE 03 Application Testing Armadin Red runs pentests from black-box to authenticated gray-box to white-box, covering the major application vulnerability classes. You get a world-class pentest in hours at a fraction of the usual cost. Learn more Built to breach your defenses. How Armadin Red identifies true paths to compromise. PHASE 01 Reconnaissance Chart your attack surface. Enumerate hosts, profile people, analyze defenses. Reduce uncertainty before your adversaries make the first move. PHASE 02 Adaptive Scouting Persistent and adaptive, Armadin Red probes in parallel, swarming weak points and learning from each attempt to craft increasingly effective attacks. PHASE 03 Precision Strike Validated paths become real kill chains. With defenses mapped and gaps confirmed, Armadin Red moves with intent toward the objective you set. SECURITY STACK / DEFENSIVE CONTROLS OBJECTIVE SENSITIVE DATA | DOMAIN COMPROMISE | RANSOM | HYPERVISOR | BACKUP SERVERS | WEB APP COMPROMISE Human Ingenuity. Machine Speed. Proven Tradecraft Armadin brings elite red team tradecraft at machine scale across every attack surface, showing every path an attacker could take and what each one could reach. Adaptive by Design Every probe, response, and pathway refines the system—learning in real time as your environment changes. Execution at Scale Armadin Red tests relentlessly and runs in parallel, surfacing real attack paths and validating defenses before an adversary reaches them. Engineered for the world’s largest and most complex organizations. Architected, not adapted. 01 Precision, Not Noise Every Armadin Red finding is proven exploitable and tied to a real kill chain, so your team never chases a false positive. 02 Safe by Design A five-layer safety system governs every action, so you can test live production with confidence. Offensive rigor without operational risk. 03 Enterprise-Grade Scale Offensive security designed to operate across sprawling global environments without degradation or blind spots. 04 Actionable Remediation Every validated kill chain comes with prioritized remediation guidance that flows into the ticketing systems your team already uses, and retesting a finding takes the push of a button. Ready to see your environment the way an attacker does? REQUEST ARMADIN RED [EXPLORE] Platform Company Resources Armadin Demo Trust Center [Contact] Contact Careers [FOLLOW US] LinkedIn YouTube X Setting the standard for what it means to be secure. © Copyright 2026  - Armadin Privacy Policy Terms and Conditions"
+    },
+    {
+      "url": "https://www.armadin.com/platform/hyperattack",
+      "kind": "company_claim",
+      "role": "product",
+      "checked_on": "2026-12-23",
+      "status": "retrieved",
+      "text": "Hyperattack | Armadin BREAKING Armadin announces Armadin Red expansion with Hyperbreaches Read the news Platform Armadin Red Know all paths in, all the time. Armadin Red overview Modules Hyperattack™ Every path, tested at once Hyperbreach™ See how far an insider gets Application Testing Every app and API, attacked See it run Ready to see what an attacker sees, before they do? Get Tested Solutions Resources Contact Company Get a demo Get Tested [ARMADIN RED - hyperattack™] Find every way in. Before they do. Thousands of coordinated AI agents, directed by elite operators, safely pressure-test every path from the Internet into your environment at once. Every exploitable path comes with a full kill chain and remediation guidance, so your team can close it before an adversary arrives. Get tested Download the Datasheet The problem Hyperattack A Hyperattack™ is a controlled, large-scale AI cyberattack, safely delivered by Armadin Red, in which thousands of coordinated autonomous agents pressure-test every path into a specified environment. Directed by elite red team operators, a Hyperattack finds, proves, and fixes each weakness before an adversary can attack it. A traditional pentest is about 80 hours of work against a scope picked months earlier. It samples part of the environment once a year, and the report is out of date the day it lands. [case study] The largest controlled Hyperattack. Armadin and TENEX.ai ran what both describe as the largest controlled live AI cyberattack on record, against a live enterprise environment. Every path came with a complete kill chain. The engagement needed no credentials or human assistance and crossed every major attack surface, from identity and cloud to endpoints and APIs. 26,000 ai agents 1,300 attacks launched 38 CHAINED ATTACK PATHS FOUND The four pillars. What separates a Hyperattack from automation you already know. Speed Minutes from first contact to compromise. Domain compromise recorded in 119 seconds. Scale Thousands of agents working in parallel: 26,000 in the largest live engagement. Adaptability Agents trained by offensive operators dynamically chain exploits to bypass defenses. Autonomy Agents plan and pursue an objective without approval for each step. THE MACHINE-SPEED GAP AI cyberattacks move at machine speed. With a Hyperattack, so does your testing. A SOC that triages in hours can’t catch an AI-powered attack that reaches the domain in 119 seconds. A Hyperattack finds that path first, at the same speed and scale, and gives your team the kill chain to cut before an adversary uses it. comparison Compare Hyperattacks with how teams test today. HYPERATTACK™ MANUAL PENTEST RED TEAM BAS Time to compromise Minutes Weeks Weeks Varies Paths explored Every path, in parallel Sampled A few, toward one objective Library only Adapts mid-attack Yes Yes, slowly Yes No Cadence Continuous Periodic Annual Scheduled Proof of exploit Yes Yes Yes Simulated Remediation verification Retest on demand Retest on request Rarely Rerun library watch and read See it run. VIDEO 08.19.26 Kill Chains and Coffee The world’s largest controlled Hyperattack engagement. It targeted over 25,000 services across 1,300 attacks and executed millions of autonomous actions. The resulting report included over 200 findings with nearly 40 validated kill chains, representing exposure of sensitive information and the company’s crown jewels. WATCH NOW BLOG 11.05.26 Why Agentic Hyperattacks Outperform Traditional Penetration Testing Read the insider take on how AI threats and agentic tools are transforming the way large enterprises are pressure-testing their environments. LEARN MORE comparison Other modules. PRODUCT Armadin Red back to the overview MODULE NEW Hyperbreach™ Learn more MODULE Application Testing Learn more FAQ Questions buyers ask What is a Hyperattack? A Hyperattack is a controlled, large-scale AI cyberattack, safely delivered by Armadin Red, in which thousands of coordinated autonomous agents pressure-test every path into a specified environment at once. Directed by elite red team operators, a Hyperattack proves which weaknesses an adversary could exploit and gives your team the kill chain and remediation guidance to close each one. How is an AI cyberattack different from a Hyperattack? A Hyperattack is a controlled large-scale AI engagement performed on behalf of a client that wants to pressure-test its own digital landscape for vulnerabilities. In contrast, an autonomous AI attack or AI cyberattack is a nefarious offensive attack launched by a threat actor with adversarial intent against a given environment. Is a Hyperattack safe to run against a live production environment? Yes. Built-in safeguards and established rules of engagement make Hyperattacks safe to run in controlled enterprise engagements. Clients determine the scoped environment and trained red team operators participate in guidance, oversight, and decision making processes as defined in the engagement agreement. How is a Hyperattack different from a pentest or assumed breach scenario? A Hyperattack is a coordinated AI agent swarm, which is a type of agentic penetration test, that has multiple advantages. Hyperattacks start untrusted from the internet and prove every path in. Hyperbreach, its companion module, assumes the breach has already happened and works from the inside. Both run in your real production environment, not a simulation. What did the largest controlled Hyperattack engagement on record find? This safely controlled engagement launched 26,000 AI agents across 1,300 attacks. It discovered 38 chained attack paths in a live enterprise environment, each with a complete kill chain representing exactly what a modern AI-enabled adversary could find and exploit. How does a Hyperattack make my defenses stronger? A Hyperattack pressure-tests every path into your environment simultaneously. The objective is to prove where you have exploitable risk. The Hyperattack identifies which attack paths and vulnerabilities are real and delivers remediation guidance. Once your team remediates, Armadin Red attacks again to prove the remediation holds. Each round of testing reduces the number of paths that could lead to complete kill chains. Run one against yourself Before someone else does. Get tested [EXPLORE] Platform Company Resources Armadin Demo Trust Center [Contact] Contact Careers [FOLLOW US] LinkedIn YouTube X Setting the standard for what it means to be secure. © Copyright 2026  - Armadin Privacy Policy Terms and Conditions"
     }
   ],
-  "editorial_method": "Primary-source review; no account or live workflow tested.",
-  "zh": {
-    "summary": "用自主代理验证企业环境中真实攻击路径的安全平台。",
-    "judgment": "价值在可复现的风险和可执行修复；零误报与零干扰宣传仍需客户环境验证。",
-    "replaces": "安全团队定期做人工红队测试，再手工汇总可利用路径和修复建议。",
-    "segment": "自主安全验证",
-    "product": "官网平台描述侦察、并行探索与验证攻击链，目标是发现真实入侵路径。HTTP 抓取被拒，本次通过公开网页核验；没有运行任何安全测试。",
-    "customer": "大型企业安全团队是目标，买方可能是安全负责人及风险管理部门。需要持续验证防御的组织更可能有反复需求，但实际客户合同与部署数未确认。",
-    "workflow": "公司描述从暴露面识别到路径验证，再给出优先修复指引。可评估交付是范围内、可复核的发现及修复后复测，使用必须有客户授权和明确环境边界。",
-    "business_model": "未检索到公开价格。企业合同或服务结合软件是商业假设；专家参与、复核时间与环境复杂度可能影响每次测试成本。",
-    "traction": "平台展示代理数量和低误报主张，均为公司披露。缺少独立测试集、客户事故对照与重复采购，不能把运行代理数当作已付费客户。",
-    "moat": "红队方法、环境反馈和可复现攻击链可能积累优势。竞争来自人工安全服务和其他自动验证工具；能否优先找到真实高价值风险比自动化规模更重要。",
-    "funding_read": "融资可支持研究和企业交付，无法替代可靠风险发现的证明。下一步看同一客户持续复测和修复闭环，避免用演示速度替代实际采购价值。",
-    "risks": "范围配置失误或过强执行可能影响生产系统；错误的低风险结论也可能造成安全盲区。应核验授权控制、复核、撤销与故障停止机制。",
-    "takeaway": "让自动发现带有可复核证据，并连接修复责任与复测。将专家知识用于缩短高价值验证流程，而不是只增加扫描量。",
-    "watch_next": "看客户环境中的发现精度、人工复核量、修复周期和重复合同。按环境与授权范围分组，不把一套测试结果推广到全部企业。",
-    "citations": [
-      {
-        "label": "Crunchbase News",
-        "url": "https://news.crunchbase.com/venture/biggest-funding-rounds-ai-cyber-real-estate-instinct/"
-      },
-      {
-        "label": "Armadin 核验资料 1",
-        "url": "https://www.armadin.com/platform"
-      }
-    ]
-  },
-  "en": {
-    "summary": "An autonomous security platform for validating real enterprise attack paths.",
-    "judgment": "Reproducible risk and actionable remediation are the value; zero-noise and zero-disruption claims require environment-specific verification.",
-    "replaces": "Periodic manual red-team engagements and manual aggregation of exploit paths and remediation.",
-    "segment": "Autonomous security validation",
-    "product": "The official platform describes reconnaissance, parallel exploration and attack-chain validation. HTTP retrieval was refused; public web material was reviewed. No security test was executed.",
-    "customer": "Large security teams are the stated audience, with security leaders plausible buyers. Recurring defense validation can create repeated demand, but customer contracts and deployment counts were not established.",
-    "workflow": "The described flow moves from attack-surface discovery to validation and prioritized remediation. A useful output is an authorized, reviewable finding plus retesting after a fix, within explicit customer scope.",
-    "business_model": "Public prices were not found. Enterprise contracts or software combined with services are hypotheses. Expert involvement, review time and environment complexity affect engagement cost.",
-    "traction": "Agent counts and low-false-positive claims are company-reported. Independent benchmarks, incident comparisons and repeat procurement were unavailable. Executed agents are not paying customers.",
-    "moat": "Tradecraft, environmental feedback and reproducible paths could accumulate advantages. Human security services and other validation tools compete; finding valuable real risks matters more than scan volume.",
-    "funding_read": "Financing supports research and delivery without validating detection quality. Repeat tests and remediation closure within the same customer are stronger milestones than demonstration speed.",
-    "risks": "Wrong scope or excessive execution can affect production; incorrect low-risk conclusions can create blind spots. Authorization, review, revocation and stopping behavior require verification.",
-    "takeaway": "Attach reviewable evidence to automated findings and connect them to remediation ownership and retesting. Use expertise to shorten valuable validation rather than merely increasing scans.",
-    "watch_next": "Watch precision, human review, repair cycles and repeat contracts by environment and authorized scope. A single engagement cannot establish performance across all enterprises.",
-    "citations": [
-      {
-        "label": "Crunchbase News",
-        "url": "https://news.crunchbase.com/venture/biggest-funding-rounds-ai-cyber-real-estate-instinct/"
-      },
-      {
-        "label": "Armadin primary material 1",
-        "url": "https://www.armadin.com/platform"
-      }
-    ]
-  }
+  "round_id": "326bd5cf-20d4-5c2b-a245-ea6c258acdc8",
+  "fingerprint": "ce8589fcef53b0c11ded5669974651a011cf2b518309da7abdb1501fe8459142",
+  "analyzed_at": "2026-12-23T03:05:28Z",
+  "research_version": 2,
+  "research_fingerprint": "4d3e86897be143ddc6b2ca1cba1129aed7b93830f776efdd903fa5a9e60457f8",
+  "checked_on": "2026-12-23"
 }

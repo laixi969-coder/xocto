@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-22</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-23</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>人工重复操作网页、编写并维护爬虫或 RPA 脚本，或让 AI 代理实时驱动浏览器完成操作。</dd></div>
+      <div><dt>替代了什么</dt><dd>人工重复点击网页、编写并维护爬虫或 RPA 脚本，或让 AI 代理实时驱动浏览器完成操作。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是 AI 代理需要稳定调用没有接口的旧网站，而每次让模型实时操作网页既慢又费 token。切入可面向电商运营、财务对账等需要重复取数的团队，把录制好的操作打包成按站点或按次收费的自动化任务。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较每次让 AI 代理实时操作浏览器，web2cli 把录制的一次操作编译为本地 CLI 或 MCP 工具，后续调用不再经过模型实时驱动页面，省去重复点击和运行时 token 消耗；需要高频取数或提交的运营与自动化团队会在该场景选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集该仓库 README 或 issue 中关于录制覆盖范围、页面改版后失效处理与稳定性的公开说明。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较每次让模型实时操作浏览器，录制一次后编译为本地命令，后续调用不再经过模型驱动页面，省去重复点击与 token 消耗；需要高频取数或提交的运营与自动化团队会在同一网站被反复操作时选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪该仓库 README 与 issue/discussion 中关于录制覆盖范围、页面改版后失效处理与稳定性的公开说明。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>运营或开发人员在需要反复从没有开放接口的网站取数或提交表单时，录制一次网页操作，生成可重复调用的本地命令或 MCP 工具，供人工脚本或 AI 代理调用。</p>
-      <p>公开材料只说明产品能力，未直接记录用户抱怨；从工作流结构推断，无接口网站的重复操作只能人工点击、维护爬虫脚本或让 AI 代理每次实时驱动浏览器，前两者维护成本高，后者持续消耗 token 且结果不稳定。</p>
+      <p>运营或自动化工程师在需要反复从某个没有开放接口的网站取数或提交表单时，录制一次网页操作，把它编译成本地 CLI 与 MCP 工具，供脚本或 AI 代理重复调用。</p>
+      <p>公开材料只说明产品能力，未直接记录用户抱怨；按工作流结构推断，无接口网站的重复操作只能靠人工点击、自写爬虫或让 AI 代理每次实时驱动浏览器，前者耗时，后者持续消耗 token 且每次结果不稳定。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决反复操作无接口网站时人工点击慢、AI 代理实时操作费 token 的问题，录制一次即可复用；这是基于产品说明的工作流结构推理，尚无用户反馈佐证。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较每次让 AI 代理实时操作浏览器，web2cli 把录制的一次操作编译为本地 CLI 或 MCP 工具，后续调用不再经过模型实时驱动页面，省去重复点击和运行时 token 消耗；需要高频取数或提交的运营与自动化团队会在该场景选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集该仓库 README 或 issue 中关于录制覆盖范围、页面改版后失效处理与稳定性的公开说明。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决反复操作无接口网站时人工点击慢、AI 代理每次实时驱动浏览器费 token 的问题，录制一次编译为本地 CLI 与 MCP 工具即可复用；这是基于产品说明的工作流结构推理，尚无用户反馈佐证痛点强度。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较每次让模型实时操作浏览器，录制一次后编译为本地命令，后续调用不再经过模型驱动页面，省去重复点击与 token 消耗；需要高频取数或提交的运营与自动化团队会在同一网站被反复操作时选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪该仓库 README 与 issue/discussion 中关于录制覆盖范围、页面改版后失效处理与稳定性的公开说明。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,31 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决反复操作无接口网站时人工点击慢、AI 代理实时操作费 token 的问题，录制一次即可复用；这是基于产品说明的工作流结构推理，尚无用户反馈佐证。</p>
+          <p>它解决反复操作无接口网站时人工点击慢、AI 代理每次实时驱动浏览器费 token 的问题，录制一次编译为本地 CLI 与 MCP 工具即可复用；这是基于产品说明的工作流结构推理，尚无用户反馈佐证痛点强度。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库星标从 90 增至 108 只反映关注度，缺少实际使用反馈、团队采用案例或重复使用证据，无法确认该工作流已被广泛接受。</p>
+          <p>仓库星标从 90 增至 117 只反映关注度，缺少 issue、讨论或客户案例说明实际采用与持续使用，无法确认该工作流已被广泛接受。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/warmsum/web2cli" target="_blank" rel="noopener">web2cli · 2026-12-10 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>材料未说明开源许可、商业版本或收费方式，买方与付费路径尚不明确；可能来自开发者自用或企业自动化团队，但这是判断而非已验证事实。</p>
+          <p>公开材料未说明开源许可、商业版本或收费方式，买方可能是自建自动化的开发者团队或企业，但付费路径属判断而非已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>未披露录制覆盖的网站类型、页面改版后的失效处理与稳定性，交付确定性尚不明确，需核验编译产物能否稳定复现录制操作。</p>
+          <p>未披露录制覆盖的网站类型、页面改版后的失效处理与稳定性，承诺的“任意网站”能否确定性交付尚不明确。</p>
         </article>
       </div>
     </details>
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-22。未发现仅限该覆盖范围。 · 2026-12-22</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-23。未发现仅限该覆盖范围。 · 2026-12-23</p>
       </div>
     </div>
   </section>
@@ -226,7 +229,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1262 个 →
+        AI + 开发 共 1298 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +321,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4297 个案例 · 178 份生意判断</span>
+    <span>4399 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-23</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

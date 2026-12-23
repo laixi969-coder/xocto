@@ -84,3 +84,48 @@
   usage_reason_en: 'No usage reason can be grounded in public evidence: the summary claims sandboxed execution
     and output-verified flags, but there are no docs, issues, user feedback or cases supporting that causal
     link, so it does not constitute a usage reason.'
+- id: req-full-osm-2026-12-23
+  project_slug: osm
+  level: full
+  reviewed_at: '2026-12-23T02:56:56Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决赏金与 CTF 中代理执行探测命令并核验标记的任务，但公开证据全部是 OSM Worldwide 物流与 Online Soccer Manager 游戏页面，无一条涉及该终端代理，痛点、旧替代与不采用后果均无公开事实支撑，价值结构无法成立。
+    evidence_ids:
+    - ev-04a0792768ab2ddd
+    - ev-adf4e141bfdb6f20
+    - ev-dfc50ffc52bacf06
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 osm 终端代理的官方仓库 README、发布说明与 issue/discussion，确认沙箱隔离方式、命令授权范围、标记核验是否需人工确认，以及是否有安全研究员的使用反馈。
+  market: ''
+  job: 安全研究员在漏洞赏金、渗透测试或 CTF 中，需要让终端代理在沙箱内执行探测命令，并从真实输出中确认漏洞标记或结果。
+  job_en: Security researchers in bug bounty, pentesting or CTF need a terminal agent to run probing commands
+    in a sandbox and confirm flags or findings from real output.
+  pain: 公开材料未提供任何用户痛点证据：没有研究员抱怨手工执行与逐条复核耗时，也没有代理误报或本机执行越权的用户陈述；摘要中的“从真实输出确认标记”只是产品能力描述，不能当作痛点事实。
+  pain_en: 'No public evidence of user pain exists: no researcher reports of slow manual execution and
+    re-checking, agent false positives, or host-execution risk; the summary''s ''confirm flags from real
+    output'' is a product capability, not pain evidence.'
+  current_alternative: 公开材料未记录安全研究员当前的替代做法；只能从任务结构推断旧做法是终端手动运行扫描与利用命令、脚本记录输出，或交给通用聊天助手后自行复核，但无引用支撑。
+  current_alternative_en: Public materials record no current alternative; only a structural inference
+    that researchers run scanning and exploitation commands manually in a terminal, log output with scripts,
+    or hand commands to a general chat assistant and re-check themselves, with no citation.
+  usage_reason: 推断：若 osm 真能在沙箱中执行命令并要求标记由真实输出证明，可减少逐条复核与误报排查；但现有证据全部指向 OSM Worldwide 物流与 Online Soccer
+    Manager 游戏，与该项目无关，无法支撑任何采用动机。
+  usage_reason_en: 'Inference: if osm truly runs commands in a sandbox and requires flags proven by real
+    output, it could cut manual re-checking and false-positive triage; but all available evidence points
+    to OSM Worldwide shipping and Online Soccer Manager, unrelated to this project, so no adoption motive
+    is supported.'

@@ -458,3 +458,55 @@
     a single CLI/HTTP/gRPC entry for multiple formats and outputs a schema-grounded ontology with provenance,
     reducing format-adaptation and source-tracing manual steps; data engineers needing auditable knowledge
     graphs would choose it when document formats are mixed and node traceability is required.'
+- id: req-full-ontology-anything-2026-12-23
+  project_slug: ontology-anything
+  level: full
+  reviewed_at: '2026-12-23T02:56:36Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决把混杂格式企业文档转成可追溯知识图谱的需求，痛点是多格式解析、schema 对齐与来源追溯的人工负担；公开说明给出输入、按 schema 抽取、带来源验证本体的交付闭环，属工作流结构推理，尚无用户痛点原话。
+    evidence_ids:
+    - ev-1177dc042b2f6425
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库收藏从 1,184 增至 1,802，说明开发者关注度上升，但收藏只属关注度证据，不能证明目标用户持续使用或形成共识；缺少 issue、讨论或客户案例说明谁在何种场景采用。
+    evidence_ids:
+    - ev-1177dc042b2f6425
+    - ev-edc4a1d3a42fc4d7
+  - gate: model
+    status: insufficient
+    reason: 公开材料未给出定价、付费主体或采购路径；作为开源 CLI，钱可能来自企业自建后的支持服务、托管版或 to VC，但这是判断而非已验证事实，缺少定价页与商业条款。
+    evidence_ids:
+    - ev-1177dc042b2f6425
+  - gate: truth
+    status: insufficient
+    reason: 公开说明承诺按 schema 输出带来源追溯的验证本体，但未提供可复现的抽取准确率、schema 合规率或人工校验边界证据；交付能否稳定发生尚缺实测或部署文档支撑。
+    evidence_ids:
+    - ev-1177dc042b2f6425
+  next_validation: 追踪该仓库的 issue、discussion 与 README/部署文档，确认是否有用户报告在具体多格式文档场景中替代旧流程并给出抽取准确率或 schema 合规结果。
+  market: ''
+  job: 数据工程师或知识图谱构建者在需要把混杂格式的企业文档（PDF、Office、HWP、音视频）整理成可查询知识图谱时，用该 CLI 按预定义 schema 抽取实体与关系，并保留每个节点到原始文件与页码的来源追溯。
+  job_en: A data engineer or knowledge-graph builder who must turn mixed-format enterprise documents (PDF,
+    Office, HWP, audio/video) into a queryable knowledge graph uses this CLI to extract entities and relations
+    against a predefined schema while keeping each node traceable to its source file and page.
+  pain: 公开材料只说明产品能力，未直接记录用户抱怨；从工作流结构推断，混杂格式文档的实体关系抽取通常需要逐份解析、对齐 schema 并人工补来源，不解决则图谱节点难以回溯、schema 合规性需反复人工校验，且多格式解析与音视频处理会拖慢交付。
+  pain_en: Public materials state product capabilities rather than user complaints; inferred from workflow
+    structure, extracting entities and relations from mixed-format documents usually requires per-file
+    parsing, schema alignment and manual provenance, and leaving it unsolved makes graph nodes hard to
+    trace, forces repeated manual schema checks, and slows delivery across formats including audio/video.
+  current_alternative: 公开材料未说明用户当前做法；结构上常见替代是自写解析脚本加通用 LLM 抽取、用现成 ETL/知识图谱平台逐格式接入，或人工整理实体关系表，这些做法通常缺少统一的来源追溯与
+    schema 校验闭环。
+  current_alternative_en: Public materials do not describe current user practice; structurally, common
+    alternatives are custom parsing scripts plus generic LLM extraction, existing ETL/knowledge-graph
+    platforms integrated format by format, or manual entity-relation tables, which typically lack a unified
+    provenance and schema-validation loop.
+  usage_reason: 推断：相较自写脚本或逐格式接入，该工具以单一 CLI/HTTP/gRPC 入口接收多种格式，按预定义 schema 抽取并输出带来源追溯的验证本体，减少逐份解析与人工补来源的步骤，并让
+    schema 合规性可核对；需要可追溯图谱的数据工程师会在多格式文档批量入库时选择它。
+  usage_reason_en: 'Inference: compared with custom scripts or per-format integration, the tool accepts
+    multiple formats through one CLI/HTTP/gRPC entry, extracts against a predefined schema and outputs
+    a verified ontology with provenance, reducing per-file parsing and manual provenance work and making
+    schema compliance checkable; data engineers needing traceable graphs would choose it when ingesting
+    mixed-format documents in bulk.'

@@ -40,3 +40,47 @@
   usage_reason_en: 'Inference: unlike prompt constraints and post-hoc log review, Flytrap blocks out-of-scope
     targets as the agent issues requests, moving review from after the fact to in-flight blocking, so
     red teams and agent security evaluators would choose it for authorized testing.'
+- id: req-full-flytrap-2026-12-23
+  project_slug: flytrap
+  level: full
+  reviewed_at: '2026-12-23T02:54:47Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 候选材料仅有一句“面向 AI 黑客代理的开源防火墙”定位，所引证据全部是维纳斯捕蝇草植物资料，与产品无关；无法从公开事实还原用户任务、痛点强度、现有替代与不采用的后果，价值结构尚不能成立。
+    evidence_ids:
+    - ev-d84e403808ed98eb
+    - ev-24ae497b3d0d17c6
+    - ev-8a83880581abe544
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Flytrap 官方仓库的 README、部署文档与 issue 讨论，核对拦截规则、部署方式及是否有安全团队报告实际使用。
+  market: ''
+  job: 安全工程师在授权范围内让 AI 代理执行渗透测试或漏洞利用任务时，需要限制代理可访问的目标并保留操作记录。
+  job_en: Security engineers letting AI agents run authorized penetration tests or exploit tasks need
+    to limit which targets the agent can reach and keep an operation log.
+  pain: 候选材料只有一句产品定位，没有公开材料说明代理越界操作造成过什么损失、现有做法哪里不够，痛点强度无法从证据中确认。
+  pain_en: The candidate material contains only a one-line positioning statement; no public evidence shows
+    what harm out-of-scope agent actions have caused or where current practice falls short, so pain intensity
+    cannot be confirmed from the evidence.
+  current_alternative: 候选材料未提供任何关于当前替代方式的公开事实，无法确认团队目前是靠人工盯终端、提示词约束还是通用防火墙与日志排查。
+  current_alternative_en: The candidate material provides no public facts about current alternatives,
+    so it cannot be confirmed whether teams rely on manual terminal watching, prompt constraints, or generic
+    firewalls and log review.
+  usage_reason: 推断：若 Flytrap 能在代理请求发出时拦截越界目标并留下记录，做红队或代理安全评估的团队可能在授权测试中选择它；但材料未说明拦截规则与部署方式，这一选择理由尚缺事实支撑。
+  usage_reason_en: 'Inference: if Flytrap can block out-of-scope targets as the agent issues requests
+    and keep a record, red teams or agent security evaluators might choose it for authorized testing;
+    however, the material does not describe blocking rules or deployment, so this rationale lacks factual
+    support.'

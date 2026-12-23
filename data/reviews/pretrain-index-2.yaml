@@ -41,3 +41,47 @@
     graph returned via API or MCP, so researchers skip manual collection and table building and get sourced
     comparisons directly; research and consulting staff who often verify pre-training specs would choose
     it.'
+- id: req-full-pretrain-index-2-2026-12-23
+  project_slug: pretrain-index-2
+  level: full
+  reviewed_at: '2026-12-23T02:57:24Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决预训练规格与集群信息分散、需手工搜集核对并整理成可引用材料的问题；公开材料显示其以 Markdown 知识库、轻量图谱和 API/MCP 交付带来源的规格，属工作流结构推理，痛点具体且交付可确定。
+    evidence_ids:
+    - ev-0459254e417f44c6
+  - gate: consensus
+    status: insufficient
+    reason: 仓库有 1,735 个星标，属于关注度信号，不能证明持续采用；公开材料没有用户反馈、客户案例或重复使用证据，场景共识尚未核验。
+    evidence_ids:
+    - ev-0459254e417f44c6
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露收费方式，买方可能是研究机构、咨询公司或模型团队，付费路径尚不明确；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-0459254e417f44c6
+  - gate: truth
+    status: insufficient
+    reason: 材料称有 1,104 个实时核验来源，但未说明核验方式与更新频率，规格数据是否准确、是否及时更新无法核对，交付确定性缺少公开证据。
+    evidence_ids:
+    - ev-0459254e417f44c6
+  next_validation: 收集 pretrain-index 仓库的 issue 或讨论区，查看用户对数据准确性、更新频率和来源核验的反馈。
+  market: ''
+  job: AI 基础设施研究员或技术分析师在评估预训练方案、撰写训练成本或算力报告时，需要查阅各实验室的集群规格与来源，并整理成可引用的对比材料。
+  job_en: AI infrastructure researchers or technical analysts evaluating pre-training options or writing
+    training-cost/compute reports need to look up lab cluster specs and sources and compile citable comparisons.
+  pain: 预训练规格与集群信息散落在论文、博客和公告中，逐条搜集、核对来源并手工整理耗时且容易过时；公开材料未提供用户抱怨或采用数据，此痛点为基于任务结构的工作流推理。
+  pain_en: Pre-training specs and cluster details are scattered across papers, blogs, and announcements,
+    so collecting, verifying, and organizing them by hand is slow and easily outdated; public materials
+    provide no user complaints or adoption data, so this pain is a workflow-structure inference.
+  current_alternative: 手动搜索论文与官方公告、维护个人表格或笔记、依赖零散博客汇总。
+  current_alternative_en: Manually searching papers and official announcements, maintaining personal spreadsheets
+    or notes, or relying on scattered blog roundups.
+  usage_reason: 推断：相较逐条搜集和手工建表，pretrain-index 把规格、集群与来源组织成可查询图谱，并通过 API 或 MCP 返回带来源的条目，减少搜集与核对步骤；需要频繁核对预训练规格的研究和咨询人员会因此选择它。
+  usage_reason_en: 'Inference: compared with manual collection and table building, pretrain-index organizes
+    specs, clusters, and sources into a queryable graph returned via API or MCP, reducing collection and
+    verification steps; research and consulting staff who frequently verify pre-training specs would choose
+    it.'

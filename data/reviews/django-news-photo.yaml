@@ -221,3 +221,50 @@
     an image invokes face search and deepfake detection widgets on one page to get an initial conclusion,
     removing the barrier of self-forensics and tool-switching, suiting quick pre-share checks and editorial
     triage.'
+- id: req-full-django-news-photo-2026-12-23
+  project_slug: django-news-photo
+  level: full
+  reviewed_at: '2026-12-23T02:54:03Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决转发前难以判断新闻照片真伪的需求，痛点是伪造图片逼真、误转有声誉风险且普通人无快速手段；旧做法是肉眼判断或依赖平台标注。仓库说明显示上传图片即可调用人脸搜索与深度伪造检测组件，交付路径可还原，属工作流结构推理，检测准确度未核验。
+    evidence_ids:
+    - ev-b733fa833459e5eb
+  - gate: consensus
+    status: insufficient
+    reason: 公开证据只有仓库星标从 49 增至 68 的关注度变化，缺少用户评价、机构采用案例或重复使用记录，无法说明谁在什么场景下持续使用。
+    evidence_ids:
+    - ev-b733fa833459e5eb
+    - ev-d2982036ea962319
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未披露定价或付费路径，检测能力依赖 FaceOnLive 等第三方组件；钱可能来自机构订阅、按次核查或组件分成，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-b733fa833459e5eb
+  - gate: truth
+    status: challenged
+    reason: 深度伪造检测本身存在误判风险，结果需人工复核；产品依赖第三方人脸识别与活体检测组件，其准确度、隐私处理与交付确定性均无公开材料支撑。
+    evidence_ids:
+    - ev-b733fa833459e5eb
+  next_validation: 收集 django-news-photo 仓库 issue 与 discussion 中用户对检测准确度、误判和组件依赖的反馈。
+  market: ''
+  job: 普通用户在社交平台看到流传的新闻照片、或事实核查编辑在核实热点图片时，把图片上传到 django-news-photo，调用内嵌的人脸搜索与深度伪造检测组件，得到初步真伪判断后再决定是否转发或采信。
+  job_en: Ordinary users who see a circulating news photo on social platforms, or fact-checking editors
+    verifying a trending image, upload it to django-news-photo, which invokes embedded face-search and
+    deepfake-detection widgets to produce a preliminary authenticity judgment before deciding to share
+    or trust it.
+  pain: AI 生成与深度伪造图片越来越逼真，转发错误信息会带来声誉与传播风险；普通用户缺少快速判断手段，编辑做初筛也要在多个取证工具间切换。
+  pain_en: AI-generated and deepfaked images are increasingly convincing, and sharing misinformation carries
+    reputational and spread risk; ordinary users lack a quick way to judge, and editors must switch among
+    multiple forensic tools for triage.
+  current_alternative: 凭肉眼判断、翻看评论区或依赖平台标注；编辑则用专业取证工具人工分析，或直接放弃核查。
+  current_alternative_en: Judging by eye, reading comment sections or relying on platform labels; editors
+    manually analyze with professional forensics tools or skip verification altogether.
+  usage_reason: 推断：相较肉眼判断或等待平台标注，上传图片即可在同一页面调用人脸搜索与深度伪造检测组件得到初步结论，省去自行取证和跨工具切换的门槛，因此转发前的普通用户和做初筛的编辑会在热点图片出现时选择它。
+  usage_reason_en: 'Inference: compared with judging by eye or waiting for platform labels, uploading
+    an image invokes face-search and deepfake-detection widgets on one page to yield a preliminary conclusion,
+    removing the barrier of self-forensics and tool switching, so pre-share users and triaging editors
+    would choose it when a trending image appears.'

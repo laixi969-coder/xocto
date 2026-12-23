@@ -221,3 +221,50 @@
   usage_reason_en: No usage reason can be derived from public evidence; all available evidence points
     to a Minecraft horror mod, unrelated to the background AI agent product described in the candidate
     summary.
+- id: req-full-dreamshift-2026-12-23
+  project_slug: dreamshift
+  level: full
+  reviewed_at: '2026-12-23T02:54:07Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决跨系统重复操作耗时、需人工盯守的问题，旧做法是人工复制粘贴或监督云端代理；自托管后台代理持续执行并只交回待确认项，结构上成立，但属工作流推理。
+    evidence_ids:
+    - ev-7b03b7030b501957
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标显示关注，但缺少用户评价、客户案例或讨论说明持续使用；公开关注不能证明代理已被留在工作流里。
+    evidence_ids:
+    - ev-7b03b7030b501957
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径；可能来自企业自托管支持或托管服务，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-7b03b7030b501957
+  - gate: truth
+    status: challenged
+    reason: 代理使用用户登录凭据执行多步操作，存在误操作与安全边界风险；公开材料未说明人工确认边界与交付确定性。
+    evidence_ids:
+    - ev-7b03b7030b501957
+  next_validation: 收集 dreamshift 仓库 issue 与讨论中用户对代理执行可靠性、人工确认边界和自托管安全性的公开反馈。
+  market: ''
+  job: 运营或行政人员在处理跨系统重复任务时，把工具登录与连接器交给自托管后台代理，由它持续执行多步操作，只把需要人工确认的结果交回；小团队负责人也可把例行数据整理与跟进交给代理，在网页或手机端查看待处理事项。
+  job_en: Operations or admin staff handling repetitive cross-system tasks hand tool logins and connectors
+    to a self-hosted background agent that runs multi-step actions and returns only items needing confirmation;
+    small-team leads can also delegate routine data cleanup and follow-ups and review pending items on
+    web or phone.
+  pain: 跨系统重复操作耗时，人工逐步执行或全程盯守代理占用注意力；把登录凭据交给云端代理又带来数据边界顾虑。公开材料只给出产品能力，未提供用户抱怨或采用数据，痛点强度属工作流结构推理。
+  pain_en: Repetitive cross-system work is time-consuming, and manually executing steps or supervising
+    an agent consumes attention; handing login credentials to a cloud agent raises data-boundary concerns.
+    Public material only states product capability, not user complaints or adoption data, so pain intensity
+    is a workflow-structure inference.
+  current_alternative: 人工在多个后台系统间复制粘贴，或使用云端代理工具逐步监督执行；公开材料未描述具体旧流程或用户反馈。
+  current_alternative_en: Manually copying and pasting across back-office systems, or supervising cloud
+    agent tools step by step; public material does not describe a specific legacy workflow or user feedback.
+  usage_reason: 推断：相较人工逐步操作或全程监督云端代理，自托管后台代理在用户自己的工具与连接器上持续执行并只交回待确认项，减少盯守步骤并缓解凭据外泄顾虑，因此重视数据边界的小团队会在跨系统例行任务中选择它。
+  usage_reason_en: 'Inference: compared with manual step-by-step work or fully supervised cloud agents,
+    a self-hosted background agent runs continuously on the user''s own tools and connectors and returns
+    only pending items, reducing monitoring steps and credential-leak concerns, so small teams that care
+    about data boundaries would choose it for routine cross-system tasks.'

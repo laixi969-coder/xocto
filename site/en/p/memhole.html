@@ -83,21 +83,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-22</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-23</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Developers typically paste context manually, keep notes, or rely on a single agent&#39;s built-in session history, which does not carry across different agents.</dd></div>
+      <div><dt>What it replaces</dt><dd>Developers typically paste context manually, keep notes or decision logs in READMEs, or rely on a single agent&#39;s built-in session history, digging through old sessions when switching agents.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>The trend is coding agents moving from single conversations to long-running multi-session collaboration, making memory and handoff a new infrastructure layer. An entry point is development teams that need decision consistency across sessions, selling local deployment and audit receipts rather than a generic memory plugin.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: memhole stores sessions locally and supports semantic and exact-word search, letting a new session retrieve prior handoffs and decision receipts, reducing manual restatement and searching old sessions; developers who frequently switch agents or restart sessions would choose it at handoff time.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: memhole indexes chats from multiple agents locally with semantic and exact-word search and records handoffs and decision reversals with receipts, letting developers pull settled decisions into a new session instead of restating context or digging through old sessions; developers who frequently switch agents or restart sessions would choose it at handoff time.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>Developers switching between coding agents such as Claude Code, Codex, pi and opencode, or starting a new session, need to carry over handoff notes and decision records so the new session inherits settled decisions without restating context or reversing prior choices.</p>
-      <p>Public materials show coding-agent sessions are isolated and developers must restate background manually; the product claims to handle handoffs and decision reversals with receipts, implying reversed decisions are hard to trace. This is inferred from product description and workflow structure, not from user complaints or cases.</p>
+      <p>When switching between coding agents (Claude Code, Codex, pi, opencode) or starting a new session, developers need prior handoff notes, settled decisions and decision reversals carried into the new session so work continues without restating context or reversing settled choices.</p>
+      <p>Coding agents lose context on every new session, forcing manual restatement; when switching agents, history is scattered across separate session stores, and reversed decisions are hard to trace back to their rationale and receipts.</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -105,7 +105,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>When developers switch between coding agents such as Claude Code and Codex or start a new session, memhole captures handoff information and decision records, stores them locally, and retrieves them in later sessions so the new session sees prior decisions and change receipts; the exact retrieval and delivery flow remains to be verified.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: memhole stores sessions locally and supports semantic and exact-word search, letting a new session retrieve prior handoffs and decision receipts, reducing manual restatement and searching old sessions; developers who frequently switch agents or restart sessions would choose it at handoff time.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: memhole indexes chats from multiple agents locally with semantic and exact-word search and records handoffs and decision reversals with receipts, letting developers pull settled decisions into a new session instead of restating context or digging through old sessions; developers who frequently switch agents or restart sessions would choose it at handoff time.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -158,7 +158,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-22</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-23</p>
       </div>
     </div>
   </section>
@@ -184,11 +184,6 @@ Public information is limited; this view will update as more evidence appears.  
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://memhole.dev" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">memhole</span>
-        <span class="row-desc">Open-source signal · The #1 benchmarked open-source AI memory at 99.1% LongMemEval recall. See mem ✓ in your footer, sit back and relax. Handles handoffs and decision reversals, with receipts. Works in Claude Code, Codex, Antigravity, pi and opencode. Runs on your machine, no account, no API key. | repository stars: 125</span>
-        <span class="row-tail">2026-12-03</span>
-      </div></a></li>
       <li><a href="https://memhole.dev/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">memhole · memory for your coding agent</span>
         <span class="row-desc">User pain · Search every Claude Code, Codex, pi and opencode chat, by meaning and by exact words. On your own machine.</span>
@@ -203,6 +198,11 @@ Public information is limited; this view will update as more evidence appears.  
         <span class="row-name">GitHub - Wayzware/memhole: Linux kernel module to de-escalate memory ...</span>
         <span class="row-desc">User pain · memhole is a Linux kernel module designed to intentionally de-escalate memory security. It allows any user-level (sudo or non-sudo) process to edit and read the memory of any process running on the system at kernel level, meaning this is dangerous to install on your machine.</span>
         <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://memhole.dev" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">memhole</span>
+        <span class="row-desc">Open-source signal · The #1 benchmarked open-source AI memory at 99.1% LongMemEval recall. See mem ✓ in your footer, sit back and relax. Handles handoffs and decision reversals, with receipts. Works in Claude Code, Codex, Antigravity, pi and opencode. Runs on your machine, no account, no API key. | repository stars: 125</span>
+        <span class="row-tail">2026-12-03</span>
       </div></a></li>
     </ul>
   </section>
@@ -242,7 +242,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1262 in AI + Dev →
+        1298 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -334,7 +334,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4297 cases · 178 business reads</span>
+    <span>4399 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-23</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

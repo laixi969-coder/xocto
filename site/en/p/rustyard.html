@@ -83,21 +83,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-22</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-23</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Searching and installing separately from code repositories, personal sites, or platform package managers, and judging on one&#39;s own which existing tool a Rust program replaces.</dd></div>
+      <div><dt>What it replaces</dt><dd>Developers typically search public code repository repositories, project sites, or package managers like crates.io, then download and install manually; AI agents rely on general search or human-provided links.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>The trend is app distribution adding interfaces for AI agents rather than only human users. A possible entry is agent-facing software registries and installation verification, priced through private registries or review services, but installation and security mechanisms must first be verified.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: compared with source-by-source searching, rustyard puts the existing-tool-to-Rust-alternative mapping in one directory and offers install and update entry points across Windows, macOS, and Linux, removing manual comparison and installation; developers replacing tools at scale or letting agents search apps would choose it for that reason.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: rustyard organizes &#39;Rust alternatives to common tools&#39; into a searchable registry and exposes a REST API and MCP server, so developers or agents can retrieve installable entries in one search instead of comparing sources and downloading manually; suited to tool-replacement or agent-driven acquisition scenarios.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>Rust developers on Windows, macOS, or Linux who want to replace everyday tools with Rust-written programs need to browse a Rust app listing, see which existing tool each app replaces, and install and update it; AI agents need to search and fetch apps from the same registry.</p>
-      <p>Public materials only state that Rust apps can be browsed, installed, and updated without recording user complaints; inferred from the task structure, the pain is that Rust apps are scattered across repositories, personal sites, and package managers, forcing users to verify replacements and install manually source by source, while agents lack a directly callable search entry.</p>
+      <p>Rust developers on Windows, macOS, or Linux look for Rust alternatives to tools like VS Code, grep, or Postman and install them; AI agents retrieve installable Rust apps through a registry or API when they need to invoke them.</p>
+      <p>Public materials show Rust apps scattered across repositories, personal sites, and package managers without a unified entry organized by &#39;alternative to a common tool&#39;; developers must compare sources and install manually, and agents cannot easily retrieve installable apps. This is inferred from task structure; no user complaints or adoption data are published.</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -105,7 +105,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>Rust developers or AI agents looking for and installing Rust apps can search and retrieve them through rustyard&#39;s open registry, REST API, or MCP server; installation flow, review process, and delivery boundaries remain unverified.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with source-by-source searching, rustyard puts the existing-tool-to-Rust-alternative mapping in one directory and offers install and update entry points across Windows, macOS, and Linux, removing manual comparison and installation; developers replacing tools at scale or letting agents search apps would choose it for that reason.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: rustyard organizes &#39;Rust alternatives to common tools&#39; into a searchable registry and exposes a REST API and MCP server, so developers or agents can retrieve installable entries in one search instead of comparing sources and downloading manually; suited to tool-replacement or agent-driven acquisition scenarios.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -158,7 +158,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-22</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-23</p>
       </div>
     </div>
   </section>
@@ -185,13 +185,18 @@ Public information is limited; this view will update as more evidence appears.  
     </div>
     <ul class="rows desk-list">
       <li><a href="https://rustyard.store/" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">rustyard</span>
-        <span class="row-desc">Open-source signal · Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry. | repository stars: 1,211</span>
-        <span class="row-tail">2026-12-14</span>
+        <span class="row-name">Rustyard: find and install Rust alternatives to the apps you use</span>
+        <span class="row-desc">User pain · Free, open-source app store for apps written in Rust. Find Rust alternatives to VS Code, grep or Postman and install them on Windows, macOS and Linux.</span>
+        <span class="row-tail"></span>
       </div></a></li>
-      <li><a href="https://claude.ai/" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">Sign in or create an account | Claude.ai</span>
-        <span class="row-desc">Market comparison · Claude is an artificial intelligence, trained by Anthropic using Constitutional AI to be safe, accurate, and secure — the trusted assistant for you to do your best work.</span>
+      <li><a href="https://rustyard.store/get/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">Download Rustyard for Windows, Mac and Linux</span>
+        <span class="row-desc">User pain · Download Rustyard, the free, open-source app store for apps written in Rust, for Windows 10 and 11, macOS 11 or later and Linux, on x64 and ARM64.</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://rustyard.com/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">Rustyard</span>
+        <span class="row-desc">User pain · Discover timeless treasures Discover timeless treasuresDiscover timeless treasuresDiscover timeless treasures</span>
         <span class="row-tail"></span>
       </div></a></li>
       <li><a href="https://github.com/rustyardorg/rustyard" target="_blank" rel="noopener"><div class="row-head desk-row">
@@ -252,7 +257,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1262 in AI + Dev →
+        1298 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -344,7 +349,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4297 cases · 178 business reads</span>
+    <span>4399 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-23</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

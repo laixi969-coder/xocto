@@ -232,3 +232,51 @@
     widgets and returns a judgment, removing the step of finding a detection tool and criteria; moderators
     reviewing unfamiliar accounts and ordinary users receiving suspicious messages would choose it when
     an avatar looks doubtful.'
+- id: req-full-ai-avatar-nextjs-2026-12-23
+  project_slug: ai-avatar-nextjs
+  level: full
+  reviewed_at: '2026-12-23T02:51:34Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决版主与普通用户判断头像是否为 AI 生成人脸的需求，公开材料称虚假账号大量使用 AI 生成人脸，肉眼难辨且人工核查成本高，不处理会带来诈骗与信任问题；检测结果可直接用于是否进一步核查。此为基于产品说明与任务结构的工作流推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-577267d65b1b0c43
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星数从 47 升至 67 后回落至 63，属关注度波动，不能证明持续采用；缺少 issue、讨论、用户反馈或客户案例，无法判断版主是否真的把它接入审核流程。
+    evidence_ids:
+    - ev-577267d65b1b0c43
+    - ev-f172b0dff92fd71d
+    - ev-66fe64a083ad1847
+  - gate: model
+    status: insufficient
+    reason: 检测能力来自第三方 FaceOnLive 服务，仓库未披露定价、调用额度或商业条款；谁付钱（版主个人、社区平台还是 FaceOnLive 侧）属推断，付费路径与成本结构未核验。
+    evidence_ids:
+    - ev-577267d65b1b0c43
+  - gate: truth
+    status: insufficient
+    reason: 未披露检测准确率、误判处理方式或人工复核边界，页面只是嵌入第三方组件，承诺能否确定性交付尚无法核对。
+    evidence_ids:
+    - ev-577267d65b1b0c43
+  next_validation: 收集该仓库的 issue、discussion 或 README 中关于检测准确率、误判案例与 FaceOnLive 接入方式的公开记录。
+  market: ''
+  job: 社区版主在审核新注册或举报账号时，把可疑头像图片交给页面上的检测组件，判断是否为 AI 生成或深度伪造人脸，以决定是否进一步核查账号；普通用户在收到陌生账号私信或好友申请时，上传对方头像快速自查。
+  job_en: Community moderators reviewing newly registered or reported accounts submit suspicious avatar
+    images to the page's detection widget to judge whether the face is AI-generated or deepfaked, deciding
+    whether to investigate further; ordinary users upload a stranger's avatar to self-check when receiving
+    a DM or friend request.
+  pain: 公开材料称大量虚假账号使用 AI 生成人脸，版主靠肉眼难以分辨，逐一人工核查成本高；放任则带来诈骗、刷量与信任问题。普通用户面对陌生账号也缺少可用的自查手段。
+  pain_en: The public material states that many fake accounts use AI-generated faces that moderators cannot
+    reliably spot by eye, making manual review costly, while letting them through brings fraud, spam,
+    and trust problems; ordinary users also lack a self-check tool for unfamiliar accounts.
+  current_alternative: 版主目前主要靠肉眼观察头像、翻查账号历史或依赖平台自带风控系统；普通用户几乎没有可用的自查手段，只能凭直觉判断。
+  current_alternative_en: Moderators currently rely on visual inspection, account history, or platform-native
+    risk systems; ordinary users have almost no self-check tool and judge by intuition.
+  usage_reason: 推断：相比肉眼逐一比对或翻查账号历史，页面把头像图片直接交给嵌入的人脸搜索与 AI/深度伪造检测组件并返回判断，省去版主自行寻找检测工具和判断标准的一步，因此审核陌生账号的版主和收到可疑私信的用户会在怀疑头像时选择它。
+  usage_reason_en: 'Inference: compared with manual visual comparison or digging through account history,
+    the page sends the avatar straight to the embedded face-search and AI/deepfake detection widgets and
+    returns a judgment, removing the step of finding a detection tool and criteria; moderators and users
+    receiving suspicious DMs would choose it when an avatar looks off.'

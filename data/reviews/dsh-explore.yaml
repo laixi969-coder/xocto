@@ -124,3 +124,43 @@
     it could reduce cross-site searching and link copying; but public materials do not show filtering
     quality, citation, or whether users choose it for this reason, and ''finding inspiration'' is not
     itself a rigid task.'
+- id: req-full-dsh-explore-2026-12-23
+  project_slug: dsh-explore
+  level: full
+  reviewed_at: '2026-12-23T02:54:16Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图减少开发者寻找项目灵感时的跨站搜索，但公开材料未说明筛选、引用或交付如何发生，且该任务并非刚性需求，痛点强度无法判断。
+    evidence_ids:
+    - ev-981fef40c553dbdd
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 DSH Explore 仓库的 issue、讨论或更新记录，确认用户是否实际用它发现并复现项目，以及项目来源与筛选规则。
+  market: ''
+  job: 开发者在寻找下一个构建方向时，在 DeepSeek Harness 聊天界面中浏览外部 AI 项目并打开原项目，以确定要做什么。
+  job_en: Developers looking for their next build browse external AI projects inside the DeepSeek Harness
+    chat interface and open originals to decide what to build.
+  pain: 项目灵感分散在多个站点，开发者需要反复跳转、筛选和判断哪些项目值得参考；但公开材料没有用户抱怨、采用行为或筛选质量说明，痛点强度无法确认。
+  pain_en: Project inspiration is scattered across sites, forcing repeated jumping, filtering, and judging
+    of what is worth referencing; public materials show no user complaints, adoption behavior, or filtering
+    quality, so pain intensity is unconfirmed.
+  current_alternative: 开发者通常直接浏览项目榜单、代码托管平台和社区讨论，再手动收藏或搜索原项目。
+  current_alternative_en: Developers typically browse project leaderboards, code hosting platforms, and
+    community discussions, then manually save or search for originals.
+  usage_reason: 推断：若聊天界面能直接呈现项目摘要并一键打开原项目，可减少跨站搜索和复制链接的步骤；但公开材料未说明筛选质量或用户是否因此选择它，且该任务并非刚性需求。
+  usage_reason_en: 'Inference: if the chat interface surfaces project summaries and opens originals directly,
+    it could reduce cross-site searching and link copying; public materials do not show filtering quality
+    or whether users choose it for this reason, and the task is not a rigid need.'

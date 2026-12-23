@@ -85,3 +85,50 @@
   usage_reason_en: 'Inference: compared with assembling execution from containers and scripts, it places
     tool calls and operations directly in a sandbox, so developers need not build the isolation layer
     and tool wiring themselves; public material does not show which specific step is removed.'
+- id: req-full-ai-manus-76-2026-12-23
+  project_slug: ai-manus-76
+  level: full
+  reviewed_at: '2026-12-23T02:52:00Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决代理调用多种工具并执行操作时的隔离运行需求，痛点是代理直接操作本机或生产环境带来的安全与可复现风险；公开材料仅给出沙箱通用代理这一事实，价值结构属工作流推理，尚无用户抱怨或旧流程记录。
+    evidence_ids:
+    - ev-65a62366cf538ec5
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星数从 41 增至 45 只反映关注度，公开材料没有开发者讨论、issue 或使用反馈，无法判断具体场景是否形成共识或持续采用。
+    evidence_ids:
+    - ev-65a62366cf538ec5
+    - ev-656d7d3246e36d89
+  - gate: model
+    status: insufficient
+    reason: 这是开源仓库，公开材料未披露定价、付费方或商业交付方式；钱可能来自企业自建部署或托管服务，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-65a62366cf538ec5
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明支持的工具清单、沙箱隔离边界与人工确认环节，无法核对代理操作是否被确定性限制在沙箱内并产出可复现结果。
+    evidence_ids:
+    - ev-65a62366cf538ec5
+  next_validation: 读取 Ai-Manus 仓库 README 与部署文档，确认支持的工具清单、沙箱隔离边界和人工确认机制。
+  market: ''
+  job: 开发者在需要让 AI 代理调用多种工具并执行文件、命令等操作时，用它搭建一个隔离的通用代理运行环境，把代理的输入、工具调用和最终产出限制在沙箱内完成。
+  job_en: Developers building a general-purpose agent runtime that calls multiple tools and performs operations
+    in an isolated sandbox, containing the agent's inputs, tool calls and outputs within that sandbox.
+  pain: 公开材料只说明产品支持在沙箱中运行多种工具和操作，未给出用户抱怨或旧流程记录；从工作流结构推断，代理直接操作本机或生产环境会带来误删、越权与不可复现的风险，而每次为不同工具重新拼装隔离环境也会增加负担。
+  pain_en: Public material only states that the product runs various tools and operations in a sandbox
+    and gives no user complaints or prior-workflow records; by workflow inference, letting agents operate
+    directly on local or production environments creates deletion, privilege and reproducibility risks,
+    and re-assembling isolation per tool adds burden.
+  current_alternative: 开发者通常用通用代理框架配合容器、虚拟机或自写脚本自行拼装沙箱执行环境；公开材料未给出可核验的替代流程对比。
+  current_alternative_en: Developers typically assemble sandboxed execution from general agent frameworks
+    plus containers, VMs or custom scripts; the public material gives no verifiable comparison with these
+    alternatives.
+  usage_reason: 推断：相较自行用容器和脚本拼装，产品把工具调用与操作执行收进同一沙箱运行环境，减少开发者逐项配置隔离与权限的步骤，并让代理操作可被限制在隔离边界内；需要让代理执行有副作用操作的开发者会在这种场景选择它。
+  usage_reason_en: 'Inference: compared with assembling containers and scripts by hand, the product puts
+    tool calls and operation execution into one sandboxed runtime, removing per-tool isolation and permission
+    setup steps and keeping agent actions inside an isolation boundary; developers whose agents perform
+    side-effecting operations would choose it in that situation.'

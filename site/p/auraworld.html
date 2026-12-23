@@ -83,30 +83,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-22</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-23</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>开发者在游戏引擎中手工搭建场景并配置资源，或先用代码生成工具产出原型再自行调试渲染与运行环境。</dd></div>
+      <div><dt>替代了什么</dt><dd>开发者通常在游戏引擎中手工搭建场景并配置资源，或使用代码生成工具后再自行配置运行环境与渲染管线。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是把代码生成从“产出文件”推进到“产出可运行环境”。切入可从独立游戏、互动叙事或教学模拟等需要快速验证场景的团队进入，按可运行场景或项目交付收费；但需先确认它是否真的替代了手工搭建场景这一步。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较手工搭建场景并逐轮调渲染，AuraWorld 让 agent 依据代码与评审结果自动改写视频扩散模型，把“改一版看一版”的迭代交给 harness，因此需要快速验证世界原型的开发者会在早期探索阶段选择它；该因果尚无公开用户反馈证实。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 AuraWorld 仓库的 issue、discussion 与 README 演示，确认输入代码示例、agent 评审与回退流程及生成结果的可复现性。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较手工搭建场景，AuraWorld 让 agent 直接读取代码并迭代改进渲染该世界的视频扩散模型，省去开发者逐项配置场景与渲染资源的一步，因此会在快速验证代码原型时选择它；该因果尚无公开用户案例证实。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 AuraWorld 仓库的 issue、discussion 与官方演示文档，确认实际输入示例、生成结果与人工确认步骤，判断它替代了哪一步场景搭建工作。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>游戏或互动内容开发者在已有代码定义的世界原型、需要验证玩法或叙事时，把代码交给 AuraWorld，由 agent 反复改写渲染模型，得到可交互、可观看的世界画面。</p>
-      <p>代码定义的世界要变成可观看、可交互的画面，通常需手工搭建场景、配置资源并反复调试渲染效果，原型验证周期长；论文只说明 agent 会持续改进视频扩散模型，未说明具体省掉哪一步人工工作。</p>
+      <p>游戏或互动内容开发者在已有代码定义的世界原型、需要验证玩法或叙事时，把代码交给 AuraWorld，由 agent 持续改进渲染该世界的视频扩散模型，最终得到可观看、可交互的世界画面。</p>
+      <p>代码定义的世界要变成可观看、可交互的画面，通常需要手工搭建场景、配置资源并反复调试渲染，原型验证周期长；公开论文只说明 agent 会改进渲染模型，未量化具体省掉哪一步。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决代码定义的世界难以快速变成可观看、可交互画面的问题，痛点是手工搭场景与反复调渲染拖慢原型验证；论文说明 agent 用编码与评审能力持续改进渲染世界的视频扩散模型，交付闭环可还原，属工作流结构推理，尚无用户反馈佐证。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较手工搭建场景并逐轮调渲染，AuraWorld 让 agent 依据代码与评审结果自动改写视频扩散模型，把“改一版看一版”的迭代交给 harness，因此需要快速验证世界原型的开发者会在早期探索阶段选择它；该因果尚无公开用户反馈证实。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 AuraWorld 仓库的 issue、discussion 与 README 演示，确认输入代码示例、agent 评审与回退流程及生成结果的可复现性。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决代码定义的世界难以快速变成可观看、可交互画面的需求，痛点是手工搭场景与调试渲染拖慢原型验证；论文说明 agent 通过编码与评审持续改进渲染该世界的视频扩散模型，属工作流结构推理，具体输入格式与交付边界仍缺公开说明。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较手工搭建场景，AuraWorld 让 agent 直接读取代码并迭代改进渲染该世界的视频扩散模型，省去开发者逐项配置场景与渲染资源的一步，因此会在快速验证代码原型时选择它；该因果尚无公开用户案例证实。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 AuraWorld 仓库的 issue、discussion 与官方演示文档，确认实际输入示例、生成结果与人工确认步骤，判断它替代了哪一步场景搭建工作。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -114,28 +114,31 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决代码定义的世界难以快速变成可观看、可交互画面的问题，痛点是手工搭场景与反复调渲染拖慢原型验证；论文说明 agent 用编码与评审能力持续改进渲染世界的视频扩散模型，交付闭环可还原，属工作流结构推理，尚无用户反馈佐证。</p>
+          <p>它解决代码定义的世界难以快速变成可观看、可交互画面的需求，痛点是手工搭场景与调试渲染拖慢原型验证；论文说明 agent 通过编码与评审持续改进渲染该世界的视频扩散模型，属工作流结构推理，具体输入格式与交付边界仍缺公开说明。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料只有论文摘要与仓库 349 星，属关注度信号；未见开发者讨论、issue 或案例说明谁在什么场景下持续使用，强场景存在但采用共识未形成。</p>
+          <p>仓库星数从 349 增至 353 只反映关注度，不能证明开发者已持续采用；公开材料缺少 issue、讨论或用户反馈说明谁在什么场景下实际使用。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://auraworld-project.github.io/" target="_blank" rel="noopener">AuraWorld · 2026-12-16 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>论文与仓库均未披露定价、托管服务或买方；开源 harness 可能靠研究合作或托管收费，这是判断而非已验证事实，付费路径尚未核验。</p>
+          <p>论文与仓库均未披露定价、付费路径或买方；开源项目可能靠托管服务或企业支持收费，但这是判断而非已验证事实，且同名的食品与旅游网站与该项目无关。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>论文称 agent 持续改进视频扩散模型，但未说明生成世界的确定性、评审失败时的回退与人工确认边界，承诺能否稳定交付仍缺公开证据。</p>
+          <p>论文只说明 agent 持续改进视频扩散模型，未说明生成世界的确定性、人工确认环节与安全边界，无法判断承诺能否稳定交付。</p>
         </article>
       </div>
     </details>
@@ -158,7 +161,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-22。未发现仅限该覆盖范围。 · 2026-12-22</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-23。未发现仅限该覆盖范围。 · 2026-12-23</p>
       </div>
     </div>
   </section>
@@ -242,7 +245,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1262 个 →
+        AI + 开发 共 1298 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -334,7 +337,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4297 个案例 · 178 份生意判断</span>
+    <span>4399 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-23</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

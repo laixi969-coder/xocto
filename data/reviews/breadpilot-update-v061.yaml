@@ -40,3 +40,45 @@
   usage_reason_en: 'Inference: if the 3D view reduces wiring errors and repeated tracing, students or
     makers would choose it during prototyping; however, the material does not specify the AI''s actions,
     so the reason to choose it is not yet established.'
+- id: req-full-breadpilot-update-v061-2026-12-23
+  project_slug: breadpilot-update-v061
+  level: full
+  reviewed_at: '2026-12-23T02:52:51Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开材料只说明它是面向 Pico 与 Arduino Uno 的 3D 电子实验室，未说明解决什么具体痛点、不采用会失去什么，也未见用户已采取的行为；相较 Fritzing、Tinkercad
+      等旧替代，价值结构无法成立。
+    evidence_ids:
+    - ev-cbe0edc9aa16f2dd
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 BreadPilot 仓库 README 与 issue 中关于 AI 具体动作、使用场景和用户反馈的公开说明。
+  market: ''
+  job: 电子工程学生或硬件创客在搭建 Pico 与 Arduino Uno 电路时，通过 3D 电子实验室查看和调整电路连接，完成原型搭建任务。
+  job_en: Electronics students or hardware makers building Pico and Arduino Uno circuits use the 3D electronics
+    lab to view and adjust circuit connections and complete prototype-building tasks.
+  pain: 公开材料只说明它是面向 Pico 与 Arduino Uno 的 3D 电子实验室，未说明接线错误、调试或学习中的具体痛点，也未说明不采用会失去什么；痛点强度无法从公开事实判断。
+  pain_en: Public material only describes it as a 3D electronics lab for Pico and Arduino Uno and does
+    not specify wiring-error, debugging or learning pain points, nor what is lost by not adopting it;
+    pain intensity cannot be judged from public facts.
+  current_alternative: 公开材料未说明用户当前如何完成这项工作；结构上可推断的旧做法是实物面包板、Fritzing 或 Tinkercad 等电路设计与仿真工具。
+  current_alternative_en: Public material does not show how users do this today; the structurally inferred
+    alternatives are physical breadboards, Fritzing, Tinkercad or similar circuit design and simulation
+    tools.
+  usage_reason: 推断：若 3D 视图能减少接线错误和反复查线，学生或创客会在原型搭建时选择它；但材料未说明 AI 的具体动作与交付结果，相较 Fritzing、Tinkercad 的旧做法减少哪一步负担尚不成立。
+  usage_reason_en: 'Inference: if the 3D view reduces wiring errors and repeated tracing, students or
+    makers would choose it during prototyping; however, the material does not specify the AI''s actions
+    or delivered result, so the step saved versus Fritzing or Tinkercad is not established.'

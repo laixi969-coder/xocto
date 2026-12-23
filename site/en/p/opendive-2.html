@@ -82,21 +82,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-22</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-23</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Users currently rely on manual clicking and typing, keyboard shortcuts, scripts, or RPA for cross-app operations; OpenDive&#39;s public materials do not say which step it replaces, only that it can read a window, click a control, move between apps, and type a reply.</dd></div>
+      <div><dt>What it replaces</dt><dd>Users currently switch between apps manually, use keyboard shortcuts, scripts or RPA for the same multi-step interface work; the materials do not say which step OpenDive replaces.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>The trend is for desktop agents to move from chat windows to directly operating applications, using local voice and bring-your-own models to lower the barrier. A possible entry is repetitive back-office operations or cross-application data entry, selling auditable task outcomes; however, the project has not yet demonstrated a specific industry scenario or payment path.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: compared with manually clicking and switching windows step by step, OpenDive uses pause-triggered voice commands and lets the agent read the window and perform clicks, typing, and scrolling, removing the step of locating each control and retyping; this appeals to macOS users wanting to finish small cross-app tasks by voice, though public materials give no task success rate or user feedback.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: instead of clicking step by step and switching windows, the user states the goal and pauses to send, and the agent performs the clicks, typing and scrolling, removing the need to locate controls and switch apps; users doing multi-step cross-app work who are willing to supervise would choose it in that situation.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>macOS users handling multi-step cross-app desktop tasks (opening folders, switching between apps or web pages, typing, scrolling, dragging) issue voice commands so an agent can click, type, and scroll on their behalf to complete a specific task.</p>
-      <p>Public materials only state that the agent can operate interfaces and give no user complaints or time data; inferred from workflow structure, the pain is that multi-step cross-app operations require repeated manual window switching, control locating, and retyping, and the prototype explicitly warns users to watch it while it works on the real desktop, indicating unattended reliability is still a gap.</p>
+      <p>A macOS user handling multi-step cross-app desktop work (opening folders, typing, scrolling, dragging in web or native apps) speaks the goal aloud and lets an agent click, type and scroll to finish a specific task.</p>
+      <p>Public materials only state the agent can click, type, scroll and drag, and warn that it clicks and types on the real desktop so users should watch it; they do not identify which repetitive operations are most costly or error-prone, so pain intensity is a structural inference, not user feedback.</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -104,7 +104,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>OpenDive is an open-source, voice-first desktop operator for macOS. When handling multi-step desktop tasks, users can issue voice commands so an agent clicks, types, or scrolls through application interfaces; the task scope, human confirmation, and delivery outcomes remain unverified.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with manually clicking and switching windows step by step, OpenDive uses pause-triggered voice commands and lets the agent read the window and perform clicks, typing, and scrolling, removing the step of locating each control and retyping; this appeals to macOS users wanting to finish small cross-app tasks by voice, though public materials give no task success rate or user feedback.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: instead of clicking step by step and switching windows, the user states the goal and pauses to send, and the agent performs the clicks, typing and scrolling, removing the need to locate controls and switch apps; users doing multi-step cross-app work who are willing to supervise would choose it in that situation.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -157,7 +157,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-22</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-23</p>
       </div>
     </div>
   </section>
@@ -183,11 +183,6 @@ Public information is limited; this view will update as more evidence appears.  
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://github.com/yang-yizhe/OpenDive" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">OpenDive</span>
-        <span class="row-desc">Open-source signal · OpenDive: 100% native Swift 6 voice-first desktop AI operator for macOS. Local voice cascade, Smart Turn endpointing, guardrailed CUA, BYOK. No Python/Electron. | repository stars: 84</span>
-        <span class="row-tail">2026-12-16</span>
-      </div></a></li>
       <li><a href="https://github.com/elreco/opendive/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">GitHub - elreco/opendive: Open source alternative to OpenAI Skydive ...</span>
         <span class="row-desc">User pain · OpenDive · AI desktop control by voice or text OpenDive is a free, open-source desktop agent for Windows, macOS and Linux. Ask it to work across the apps you already use. It can read a window, click a control, move between apps and type a reply. Simple commands run locally.</span>
@@ -202,6 +197,11 @@ Public information is limited; this view will update as more evidence appears.  
         <span class="row-name">GitHub - zicojiao/opendive: Building an open-source alternative to ...</span>
         <span class="row-desc">User pain</span>
         <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://github.com/yang-yizhe/OpenDive" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">OpenDive</span>
+        <span class="row-desc">Open-source signal · OpenDive: 100% native Swift 6 voice-first desktop AI operator for macOS. Local voice cascade, Smart Turn endpointing, guardrailed CUA, BYOK. No Python/Electron. | repository stars: 84</span>
+        <span class="row-tail">2026-12-16</span>
       </div></a></li>
       <li><a href="https://opendive.io/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">Home - OpenDive Technologies</span>
@@ -251,7 +251,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Productivity">
-        661 in AI + Productivity →
+        676 in AI + Productivity →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -343,7 +343,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4297 cases · 178 business reads</span>
+    <span>4399 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-23</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

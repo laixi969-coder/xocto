@@ -363,3 +363,54 @@
     accounts in one process and lets an agent read and write directly, removing repeated OAuth and API
     setup per account; developers wiring an agent across several Gmail accounts would choose it at integration
     time.'
+- id: req-full-minimail-2026-12-23
+  project_slug: minimail
+  level: full
+  reviewed_at: '2026-12-23T02:55:56Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 AI Agent 跨多个 Gmail 账号收发邮件的需求，痛点是逐账号配置 OAuth 与 API 调用的重复负担；公开仓库确认产品定位，旧流程与不采用后果为工作流结构推理，尚无用户口述或案例佐证。
+    evidence_ids:
+    - ev-fe3967ccbde4eed9
+    - ev-6340fd2ffc0249bb
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库显示约 124–125 个收藏，说明开发者社区注意到该项目，但收藏只反映关注度，缺少 issue、讨论或用户反馈证明目标开发者已持续将其用于多账号 Agent 邮件工作流。
+    evidence_ids:
+    - ev-fe3967ccbde4eed9
+    - ev-6340fd2ffc0249bb
+  - gate: model
+    status: insufficient
+    reason: 项目为开源仓库，公开材料未见定价、付费主体或商业授权路径；钱可能来自开发者自用、企业支持或托管服务，但这只是判断，不是已验证事实。
+    evidence_ids:
+    - ev-fe3967ccbde4eed9
+  - gate: truth
+    status: insufficient
+    reason: 公开仓库仅给出多账号与 AI Agent 的 Gmail 客户端定位，未见部署文档、Agent 交互协议或可复现实测，无法核对多账号授权、令牌安全与收发交付能否稳定发生。
+    evidence_ids:
+    - ev-fe3967ccbde4eed9
+    - ev-6340fd2ffc0249bb
+  next_validation: 追踪 公开代码仓库.com/riseandignite/minimail 的 README、部署文档与 issue/discussion，确认多账号 OAuth 配置方式、Agent
+    交互协议及是否有开发者报告实际部署与替代旧流程。
+  market: ''
+  job: AI Agent 开发者在需要让 Agent 同时读写多个 Gmail 账号的邮件时，要在单一进程内接入多账号并完成收发，而不是为每个账号分别搭建 OAuth 与 API 调用。
+  job_en: AI agent developers who need an agent to read and send across multiple Gmail accounts must connect
+    those accounts in one process and complete send/receive, instead of building OAuth and API calls per
+    account.
+  pain: 公开仓库说明该产品面向多账号与 AI Agent 的 Gmail 客户端；按工作流结构推理，逐账号配置 OAuth 与 API 调用会带来重复的授权、令牌刷新和接口封装负担，且多账号状态分散，不解决则每个新账号都要重做接入。
+  pain_en: The public repository describes a Gmail client for multiple accounts and AI agents; by workflow
+    inference, per-account OAuth and API setup creates repeated authorization, token-refresh and wrapper
+    work, and multi-account state is scattered, so each new account requires redoing integration.
+  current_alternative: 公开材料未记录用户现有做法；结构上可推断的替代是开发者自行编写 Gmail API 封装、逐账号完成 OAuth 授权，或使用普通邮件客户端人工切换账号。
+  current_alternative_en: Public materials do not record current user practice; the structurally inferred
+    alternatives are developers writing their own Gmail API wrappers, authorizing each account via OAuth,
+    or manually switching accounts in a standard mail client.
+  usage_reason: 推断：相较逐账号自建接口，Minimail 把多账号管理与 Agent 读写收进单一进程，减少每个账号重复配置 OAuth 和封装 API 的步骤，因此需要让 Agent
+    跨多个 Gmail 账号收发的开发者会在新增账号或搭建 Agent 邮件能力时选择它。
+  usage_reason_en: 'Inference: compared with building per-account integrations, Minimail puts multi-account
+    management and agent read/write into one process, removing repeated OAuth setup and API wrapping per
+    account, so developers wiring an agent to several Gmail accounts would choose it when adding accounts
+    or building email capability.'

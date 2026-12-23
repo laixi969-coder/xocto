@@ -421,3 +421,53 @@
     the abstract and contribution statement against peer papers to output calibrated odds and positioning
     advice, cutting the step of manually finding comparison papers and re-prompting; researchers needing
     a quick venue and contribution check before submission would choose it.'
+- id: req-full-p-accept-2026-12-23
+  project_slug: p-accept
+  level: full
+  reviewed_at: '2026-12-23T02:57:06Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决投稿前判断录用概率与贡献定位的需求，痛点是顶会评审不透明、选错会浪费整轮周期；公开仓库说明其以盲评锚定排名输出校准概率与定位建议，属工作流结构推理，尚无用户反馈佐证痛点强度。
+    evidence_ids:
+    - ev-93b1b0061bed1c0e
+    - ev-c3c5cab0b71bded6
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏从 1,300 增至 1,605，说明英文开发者社区持续关注，但收藏与关注不等于目标研究者已将其纳入投稿工作流，缺少 issue、讨论或使用反馈佐证强场景。
+    evidence_ids:
+    - ev-93b1b0061bed1c0e
+    - ev-c3c5cab0b71bded6
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或单位经济；按任务结构推断，付费方可能是投稿的博士生、课题组或高校科研支持预算，但这是判断而非已验证事实，且开源仓库本身不构成收入路径。
+    evidence_ids:
+    - ev-93b1b0061bed1c0e
+  - gate: truth
+    status: insufficient
+    reason: 产品承诺输出校准录用概率，但公开材料未给出校准方法、基准数据或可复现的准确率证据，交付确定性无法核对；本地 GUI 与 Agent Skill 形态说明交付路径存在，但结果可靠性未验证。
+    evidence_ids:
+    - ev-93b1b0061bed1c0e
+    - ev-afaff3ee9fa09c14
+  next_validation: 追踪 P-Accept 仓库的 README 校准方法说明、issue 与 discussion，以及公开的准确率评测或用户反馈，确认录用概率输出是否有可核对依据。
+  market: ''
+  job: AI 研究者或博士生在向 ICLR、NeurIPS、ICML 等顶会投稿前，处理论文摘要与贡献描述，判断录用概率、选择投哪个会并改写贡献段定位。
+  job_en: AI researchers or PhD students, before submitting to ICLR, NeurIPS, or ICML, feed a paper abstract
+    and contribution statement into the tool to estimate acceptance odds, choose a venue, and rewrite
+    the contribution framing.
+  pain: 顶会录用率低且评审标准不透明，投稿前难以判断论文相对同场论文的位置，贡献段写得是否贴合评审预期只能靠猜；选错会议或定位失准会浪费一整轮投稿周期。
+  pain_en: Top-venue acceptance rates are low and review criteria opaque; authors cannot tell how their
+    paper ranks against the same pool, and whether the contribution framing matches reviewer expectations
+    is guesswork. A wrong venue or mispositioned framing wastes an entire submission cycle.
+  current_alternative: 公开材料未直接描述旧流程；从任务结构推断，作者目前依赖导师与同门口头反馈、内部预审、对照往届录用论文自评，或直接投出后等 rebuttal 阶段再补救。
+  current_alternative_en: Public materials do not describe the prior workflow directly; inferred from
+    the task structure, authors rely on advisor and labmate verbal feedback, internal mock review, self-comparison
+    against accepted papers, or simply submit and fix things at rebuttal.
+  usage_reason: 推断：相较口头反馈与自评，产品把摘要和贡献描述与盲评锚定排名对照，直接给出校准后的录用概率和贡献段改写建议，省去作者自行搜集往届录用论文做基准比较这一步，并让定位判断有可核对的参照；投稿前需要快速判断投哪个会的研究者会因此选择它。
+  usage_reason_en: 'Inference: versus verbal feedback and self-assessment, the tool anchors the abstract
+    and contribution statement against blind peer rankings and returns a calibrated acceptance probability
+    plus contribution-rewriting suggestions, removing the step of manually gathering accepted papers as
+    a baseline and giving a checkable reference; researchers who need a fast venue decision before the
+    deadline would pick it.'

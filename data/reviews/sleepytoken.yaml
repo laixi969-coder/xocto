@@ -423,3 +423,47 @@
   usage_reason_en: 'Inference: it saves the step of manually kicking off agents by auto-selecting ideas,
     writing plans and generating skeletons overnight; but output quality and runnability are unverified,
     and there is no evidence users review and continue the work.'
+- id: req-full-sleepytoken-2026-12-23
+  project_slug: sleepytoken
+  level: full
+  reviewed_at: '2026-12-23T02:58:14Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它解决的是“月末配额没用完、笔记里的想法没时间做”的痛点，但公开材料只有产品说明与仓库描述，没有用户抱怨、搁置代价或已采取的绕过行为；配额过期本身不构成刚性任务，批量生成的项目骨架是否可用也未核验，属于没有也行。
+    evidence_ids:
+    - ev-cd87eea439c551e3
+    - ev-ffb3740208b500c7
+    - ev-b95bdc3cdc5b9308
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该 公开代码仓库 仓库的 issue 与 discussion，查找用户报告的实际夜间运行结果、产出可用性与失败案例，以判断批量生成是否被真正采用。
+  market: ''
+  job: 持有 Claude、Copilot 等 AI 订阅且月末配额未用尽的开发者或独立创作者，在夜间让工具读取自己的笔记与 agent 会话，把一直没动手的想法批量生成项目骨架，醒来后审查并继续开发。
+  job_en: Developers and indie creators with unused monthly AI plan allowance who want a tool to read
+    their notes and agent sessions overnight, turn neglected ideas into project skeletons, and review
+    them in the morning.
+  pain: 公开材料只说明配额会过期、想法被搁置，未给出用户抱怨、搁置造成的损失或已采取的绕过行为；按产品说明推断，痛点是“配额浪费”和“想法没时间做”，但两者都不构成刚性任务。
+  pain_en: Public materials only state that allowance expires and ideas get postponed; they show no user
+    complaints, cost of postponement, or existing workarounds. The inferred pain—wasted quota and untried
+    ideas—is not a rigid task.
+  current_alternative: 公开材料未说明用户现在如何完成这项工作；按结构推理，旧做法是白天手动挑选想法、逐个向编码 agent 下达指令，或干脆不做。
+  current_alternative_en: Public materials do not show how users do this today; by structural inference
+    the old way is manually picking an idea during the day and prompting a coding agent one by one, or
+    simply not doing it.
+  usage_reason: 推断：它把“挑选想法—写计划—调用 agent”三步合并为夜间无人值守批量执行，省去白天逐个下指令的步骤；但公开材料没有用户反馈或案例说明有人因此选择它，且“不问问题”的批量产出是否可用未核验。
+  usage_reason_en: 'Inference: it merges idea selection, planning, and agent invocation into one unattended
+    overnight batch, removing the daytime step of prompting each idea. No public user feedback or case
+    shows anyone choosing it for this reason, and whether the no-questions-asked output is usable is unverified.'

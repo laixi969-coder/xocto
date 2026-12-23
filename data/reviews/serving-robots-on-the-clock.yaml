@@ -40,3 +40,44 @@
   usage_reason_en: 'Inference: the demo serves several robots in closed loop on one GPU, reducing hardware
     spending on a separate GPU per robot, so multi-robot deployment teams would choose it when compute
     is constrained.'
+- id: req-full-serving-robots-on-the-clock-2026-12-23
+  project_slug: serving-robots-on-the-clock
+  level: full
+  reviewed_at: '2026-12-23T02:58:00Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开证据仅为词典对“serving”一词的释义，未提供任何关于多机共享 GPU、闭环控制调度或硬件成本痛点的产品事实，无法还原用户任务与旧替代，需求结构无法成立。
+    evidence_ids:
+    - ev-0a342691453f6b03
+    - ev-22189bf37bb3dcb2
+    - ev-621ca040b3a1a652
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集该项目的官方仓库说明、演示文档或部署文档，核验其是否真实支持多台服务机器人共享单块 GPU 完成闭环控制，以及支持的机器人型号、任务类型与安全边界。
+  market: ''
+  job: 机器人研发团队在部署多台服务机器人时，需要让多台机器人共享一块 GPU 并按时完成闭环控制任务，以降低硬件成本。
+  job_en: Robotics R&D teams deploying multiple service robots need to let several robots share one GPU
+    and complete closed-loop control tasks on time to reduce hardware costs.
+  pain: 公开材料未提供任何关于多机共享 GPU 的硬件成本压力、调度难度或任务超时后果的用户痛点证据；现有证据仅为词典对“serving”一词的释义，与机器人调度无关。
+  pain_en: Public materials provide no user pain evidence about hardware cost pressure, scheduling difficulty,
+    or task-timeout consequences of multi-robot GPU sharing; the only evidence is dictionary definitions
+    of the word 'serving', unrelated to robot scheduling.
+  current_alternative: 公开材料未描述团队当前如何为多台机器人分配 GPU 或调度闭环控制任务，无法确认旧替代方式。
+  current_alternative_en: Public materials do not describe how teams currently allocate GPUs or schedule
+    closed-loop control tasks across multiple robots, so the current alternative cannot be confirmed.
+  usage_reason: 公开材料未说明产品通过何种具体动作减少哪一步负担或改善哪项可核对结果，无法判断用户为何会选择它。
+  usage_reason_en: Public materials do not explain what concrete action the product takes to reduce a
+    specific burden or improve a checkable result, so why users would choose it cannot be determined.

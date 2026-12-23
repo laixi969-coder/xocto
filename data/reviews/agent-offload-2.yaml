@@ -40,3 +40,46 @@
   usage_reason_en: 'Inference: it moves low-value read, review, and edit steps out of the main session
     to local agents so the flagship cache stays intact, which is why cost-sensitive developers doing frequent
     code reading would choose it for long tasks.'
+- id: req-full-agent-offload-2-2026-12-23
+  project_slug: agent-offload-2
+  level: full
+  reviewed_at: '2026-12-23T02:51:21Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决长会话中读代码、审查和小改反复重传上下文的问题，痛点具体且已有手动切换本地工具这一旧替代行为；这是工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-a7f5f0b3e21c3d0a
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库关注度与少量 issue，缺少用户反馈或客户案例说明开发者是否真的把它留在工作流里。
+    evidence_ids:
+    - ev-a7f5f0b3e21c3d0a
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径，买方可能是使用旗舰模型的开发团队，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-a7f5f0b3e21c3d0a
+  - gate: truth
+    status: insufficient
+    reason: 机械护栏能否确定性拦住越权修改尚未核验，安全边界是这类委派工具的关键交付条件。
+    evidence_ids:
+    - ev-a7f5f0b3e21c3d0a
+  next_validation: 收集仓库 issue 与讨论中关于护栏是否拦住越权修改、以及缓存是否真的保持未中断的实测反馈。
+  market: ''
+  job: 开发者在长会话中让主模型保持上下文缓存，同时把代码阅读、审查和限定范围修改交给本地代理命令行完成。
+  job_en: Developers keep a flagship model's context cache intact during long sessions while delegating
+    code reading, review, and scoped edits to local agent CLIs.
+  pain: 长会话里每次读文件、审查或小改都要重传上下文，推高 token 成本并打断主模型的连续推理；这是从产品说明与工作流结构推出的痛点，尚无用户抱怨或案例直接佐证。
+  pain_en: In long sessions, every file read, review, or small edit resends context, raising token cost
+    and breaking the main model's continuous reasoning; this is inferred from the product description
+    and workflow structure, not from user complaints or cases.
+  current_alternative: 开发者通常把所有读写都塞进同一个主模型会话，或手动切换本地命令行工具再把结果复制回来。
+  current_alternative_en: Public materials do not yet show how users complete this job today or what they
+    replace.
+  usage_reason: 推断：它把读、审、改这类低价值步骤从主会话剥离到本地代理，主模型缓存不被打断，因此频繁读代码又在意 token 账单的开发者会在长任务中选择它。
+  usage_reason_en: 'Inference: it moves low-value read, review, and edit steps out of the main session
+    to local agents so the flagship cache stays intact, which is why cost-sensitive developers doing frequent
+    code reading would choose it for long tasks.'

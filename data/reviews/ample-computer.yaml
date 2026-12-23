@@ -42,3 +42,46 @@
     can skip manually creating cloud hosts and installing dependencies, so they would choose it when they
     need to quickly prepare a runtime environment for an agent; concrete workflow and usage feedback are
     currently missing.'
+- id: req-full-ample-computer-2026-12-23
+  project_slug: ample-computer
+  level: full
+  reviewed_at: '2026-12-23T02:52:14Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决编码代理缺少可用云端环境的需求，但公开材料只有一句定位，未说明具体动作、交付形态与不采用的后果，无法确认痛点刚性。
+    evidence_ids:
+    - ev-ebca12267ffb1857
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Ample Computer 官方产品页或文档，核对环境配置流程、隔离与权限边界及定价方式。
+  market: ''
+  job: 开发者在让编码代理执行需要独立云端环境的任务时，处理代码仓库与依赖配置材料，完成环境搭建并执行任务。
+  job_en: Developers who let a coding agent run tasks requiring an isolated cloud environment work with
+    code repositories and dependency configuration materials to set up the environment and execute the
+    task.
+  pain: 公开材料未提供任何用户痛点证据；仅从任务结构推断，编码代理执行前需要可用的云端环境，手动配置依赖与权限可能耗时且易出错。
+  pain_en: 'The public materials provide no user pain evidence; only a structural inference is possible:
+    a coding agent needs a usable cloud environment before execution, and manually configuring dependencies
+    and permissions may be time-consuming and error-prone.'
+  current_alternative: 公开材料未说明现有替代方式；按常见工作流推断，开发者可能手动创建云主机或容器并自行安装依赖、配置访问权限。
+  current_alternative_en: The public materials do not describe current alternatives; by common workflow
+    inference, developers may manually create cloud hosts or containers and install dependencies and configure
+    access permissions themselves.
+  usage_reason: 推断：若产品能让编码代理自行完成环境搭建，开发者可省去手动创建云主机与安装依赖的步骤，因此会在需要快速给代理准备运行环境时选择它；但公开材料未说明具体流程，无法核对这一因果。
+  usage_reason_en: 'Inference: if the product lets a coding agent set up the environment itself, developers
+    could skip manually creating cloud hosts and installing dependencies, so they would choose it when
+    quickly preparing a runtime environment for an agent; however, the public materials do not describe
+    the concrete workflow, so this causal link cannot be verified.'

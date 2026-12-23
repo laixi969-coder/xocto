@@ -179,3 +179,49 @@
     the embedded detector and receive an AI-generation and liveness judgment, skipping model building
     or full SDK integration, so trust-and-safety teams choose it for bulk new-account review or abuse
     handling.'
+- id: req-full-vue-ai-avatar-2026-12-23
+  project_slug: vue-ai-avatar
+  level: full
+  reviewed_at: '2026-12-23T02:59:25Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决审核员判断头像是否为 AI 生成人脸、识别虚假账号的需求；仓库自述虚假账号用 AI 人脸冒充真人，人工肉眼难辨且需逐张比对，不采用则漏判风险高。此为工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-46e57869289c3fff
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星标从 45 增至 65 的关注度变化，缺少平台审核团队采用、issue 讨论或用户评价，无法确认审核场景已形成共识。
+    evidence_ids:
+    - ev-46e57869289c3fff
+    - ev-fb0439ef040730a3
+  - gate: model
+    status: insufficient
+    reason: 材料未说明检测能力由 FaceOnLive 提供还是自研、按次计费还是订阅，也未说明平台采购或开发者付费的路径；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-46e57869289c3fff
+  - gate: truth
+    status: insufficient
+    reason: 未披露检测准确率、误判处理与人工复核边界，无法确认审核结论能否确定性交付，也未说明活体检测在头像静态图上的适用性。
+    evidence_ids:
+    - ev-46e57869289c3fff
+  next_validation: 收集该仓库 README 与 FaceOnLive 官方文档中关于检测准确率、误判处理、人工复核边界及接口计费的公开说明。
+  market: ''
+  job: 社交、招聘或交友平台的审核人员在注册审核或举报处理时，把待审账号的头像交给页面内嵌的检测组件，得到是否为 AI 生成人脸及活体判断，用于判断账号是否真实。
+  job_en: Platform reviewers at social, recruiting or dating services submit a pending account's avatar
+    to the embedded detector during registration review or abuse handling to obtain an AI-generated-face
+    and liveness judgment for deciding whether the account is real.
+  pain: 虚假账号用 AI 生成人脸冒充真人，审核员肉眼难以分辨，只能逐张比对头像与资料或等用户举报，耗时且容易漏判；这是仓库自述的痛点，尚无用户反馈佐证。
+  pain_en: Fake accounts use AI-generated faces to impersonate real people; reviewers cannot tell by eye
+    and must compare avatars with profiles one by one or wait for user reports, which is slow and error-prone.
+    This pain is asserted by the repository itself and has no user-feedback corroboration.
+  current_alternative: 人工查看头像与资料、依赖用户举报，或直接采购完整的人脸识别与活体检测 SDK 并自行集成。
+  current_alternative_en: Manual avatar and profile review, reliance on user reports, or purchasing a
+    full face-recognition and liveness SDK and integrating it in-house.
+  usage_reason: 推断：相较人工逐张比对或自建模型，审核员把头像直接交给内嵌组件即可拿到 AI 生成与活体判断，省去比对和集成步骤，因此信任与安全团队在批量审核新账号时会选择它；仓库星标增长只说明关注度，不构成采用证据。
+  usage_reason_en: 'Inference: compared with manual comparison or building a model in-house, reviewers
+    hand the avatar to the embedded widget and receive an AI-generation and liveness judgment, skipping
+    comparison and integration work, so trust-and-safety teams choose it for bulk new-account review;
+    star growth reflects attention only, not adoption.'

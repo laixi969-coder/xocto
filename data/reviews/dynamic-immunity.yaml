@@ -142,3 +142,43 @@
     learning and rule testing between attacks, cutting manual steps from review to deployable rules; however,
     input format, testing method and human confirmation are unspecified, so the exact step reduced cannot
     be verified.'
+- id: req-full-dynamic-immunity-2026-12-23
+  project_slug: dynamic-immunity
+  level: full
+  reviewed_at: '2026-12-23T02:54:27Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决攻击后手工复盘与规则测试的问题，但材料未说明具体痛点、旧流程与交付结果，价值结构无法确认。
+    evidence_ids:
+    - ev-0b97114dd5fc6573
+    - ev-196040d728164bdf
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 dynamic-immunity 仓库的 README、issue 或发布说明，确认其输入格式、测试方式、人工确认环节与部署交付。
+  market: ''
+  job: 企业安全工程师在 Web 服务或 AI 代理遭遇攻击后，把事件记录交给 AI 学习并测试新防御，以便在下一次攻击前部署规则。
+  job_en: Enterprise security engineers, after an attack on web services or AI agents, feed incident records
+    to AI to learn and test new defenses so rules can be deployed before the next attack.
+  pain: 材料未说明具体痛点；从定位推断，安全团队在攻击后手工复盘并编写规则耗时，但缺少用户抱怨或旧流程描述。
+  pain_en: The material states no specific pain; the positioning suggests manual post-attack review and
+    rule writing are slow, but there are no user complaints or old-workflow descriptions.
+  current_alternative: 材料未给出当前替代方式；可能包括人工复盘、静态规则或现有安全产品，但这是推断。
+  current_alternative_en: The material gives no current alternative; manual review, static rules, or existing
+    security products are possible, but this is inference.
+  usage_reason: 材料只说明产品会从事件中学习并测试新防御，无法说明相较旧做法减少了哪一步负担，也无法确认哪类用户会在什么情况下选择它。
+  usage_reason_en: The material only says the product learns from incidents and tests new defenses, so
+    it cannot show which step is reduced versus the old approach or which users would choose it in which
+    situation.

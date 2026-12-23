@@ -472,3 +472,54 @@
     Ads/Shorts studios, and CLI/MCP interfaces into one workspace so a user can call several models in
     one task and export assets directly, removing cross-platform logins, billing, and file transfers;
     creators and teams needing self-hosting or local GPU runs are more likely to choose it for this reason.'
+- id: req-full-open-higgsfield-2026-12-23
+  project_slug: open-higgsfield
+  level: full
+  reviewed_at: '2026-12-23T02:56:44Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多模型 AI 素材制作中跨平台切换、计费分散与输出难复现的痛点；公开说明支持 240 余模型、自托管与 CLI/MCP，结构上可确定交付素材文件，但痛点强度来自工作流推理而非用户反馈。
+    evidence_ids:
+    - ev-c5611f48a7c61dd9
+    - ev-e2bcf02c5b783d7b
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏从 314 增至 389 说明开发者关注度上升，但收藏不是持续使用；公开材料缺少 issue、讨论或部署案例来证明目标创作者已把它留在工作流中。
+    evidence_ids:
+    - ev-c5611f48a7c61dd9
+    - ev-8a6907daac38d732
+  - gate: model
+    status: insufficient
+    reason: MIT 开源且可自托管，推断付费方可能是需要托管服务、企业支持或 GPU 部署的团队，但公开材料没有定价页、商业版或采购记录，属于商业证据缺口而非需求否定。
+    evidence_ids:
+    - ev-c5611f48a7c61dd9
+  - gate: truth
+    status: insufficient
+    reason: 公开说明承诺多模型生成与 CLI/MCP 交付，但缺少可复现的部署文档、模型调用成功率或人工审核边界说明，尚不能确认成片质量与稳定交付。
+    evidence_ids:
+    - ev-c5611f48a7c61dd9
+    - ev-e2bcf02c5b783d7b
+  next_validation: 追踪 Open-Higgsfield 仓库的 issue、discussion 与部署文档，收集用户报告的实际部署场景、替代的旧流程及模型调用失败或人工审核记录。
+  market: ''
+  job: 独立创作者、营销团队或视频剪辑师在需要批量产出广告短片、短视频或图像素材时，把同一创意任务分别提交给 Kling、Veo、FLUX、Wan 等多个模型，比较结果并导出可用素材。
+  job_en: Independent creators, marketing teams, or video editors who need to batch-produce ad clips,
+    short videos, or image assets submit the same creative task to multiple models such as Kling, Veo,
+    FLUX, and Wan, compare outputs, and export usable assets.
+  pain: 公开材料显示产品聚合 240 余个模型并支持自托管，但未直接记录用户抱怨；结构推理是：多模型生成通常意味着在多个平台分别注册、充值、排队和下载，素材分散且难以复现，自托管用户还希望避免按次计费与数据外流。
+  pain_en: Public materials show the product aggregates 240+ models and supports self-hosting but do not
+    directly record user complaints; structural inference is that multi-model generation typically means
+    separate sign-ups, billing, queues, and downloads across platforms, leaving assets scattered and hard
+    to reproduce, while self-hosters also want to avoid per-call fees and data leaving their environment.
+  current_alternative: 公开材料未说明用户当前做法；可观察的旧替代是分别使用 Higgsfield、Kling、Veo、FLUX 等官方或第三方平台，或自行编写脚本调用各模型 API，再手工整理输出。
+  current_alternative_en: Public materials do not state current user practice; the observable alternatives
+    are using Higgsfield, Kling, Veo, FLUX and other official or third-party platforms separately, or
+    writing scripts to call each model API and manually organizing outputs.
+  usage_reason: 推断：相较逐个平台操作，Open-Higgsfield 把多模型调用、Ads/Shorts 工作流和 CLI/MCP 接口收进同一自托管工作区，用户可在一次任务中切换模型并保留本地输出，减少重复登录、计费与下载整理步骤；需要本地部署或程序化调用的创作者和团队更可能选择它。
+  usage_reason_en: 'Inference: compared with operating each platform separately, Open-Higgsfield consolidates
+    multi-model calls, Ads/Shorts workflows, and CLI/MCP interfaces into one self-hosted workspace, letting
+    users switch models within a task and keep outputs locally, reducing repeated login, billing, and
+    download-organizing steps; creators and teams needing local deployment or programmatic access are
+    more likely to choose it.'

@@ -40,3 +40,43 @@
   usage_reason_en: 'Inference: if it could automatically flag design deviations after an agent generates
     an interface, it would reduce manual walkthroughs; but the public material states no concrete action
     or checkable result, so the reason to choose it is not yet established.'
+- id: req-full-motionuikit-2026-12-23
+  project_slug: motionuikit
+  level: full
+  reviewed_at: '2026-12-23T02:56:08Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 公开材料仅有一句比喻式标语，无法还原具体任务、输入材料、旧流程与不解决的后果，需求与痛点均写不出来。
+    evidence_ids:
+    - ev-3760dcc8aa707a6d
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 MotionUIKit 官方产品页或文档，确认其输入材料、检查动作与交付结果。
+  market: ''
+  job: 使用 AI 代理生成界面代码的工程师，在代码产出后需要检查界面是否符合设计规范；公开材料未说明它接收什么代码或设计材料、执行什么检查、交付什么结果。
+  job_en: Engineers using AI agents to generate interface code need to check whether the output meets
+    design standards after generation; public material does not state what code or design material it
+    takes in, what checks it runs, or what it delivers.
+  pain: 公开材料只有一句比喻“AI 代理缺少设计工程师的眼光”，未说明具体缺陷、发生频率或不检查的后果，痛点强度无法判断。
+  pain_en: The only public statement is the metaphor that AI agents lack a design engineer's eye; no specific
+    defect, frequency, or consequence of not checking is stated, so pain intensity cannot be judged.
+  current_alternative: 工程师通常自行审查生成代码，或依赖设计系统文档与人工走查。
+  current_alternative_en: Engineers typically review generated code themselves, or rely on design system
+    documentation and manual walkthroughs.
+  usage_reason: 推断：若它能在代理生成界面后自动指出设计偏差，可减少人工走查；但公开材料未说明具体动作与可核对结果，选择理由尚不成立。
+  usage_reason_en: 'Inference: if it could automatically flag design deviations after an agent generates
+    an interface, it would reduce manual walkthroughs; but the public material states no concrete action
+    or checkable result, so the reason to choose it is not yet established.'

@@ -40,3 +40,46 @@
   usage_reason_en: 'Inference: if agents could exchange preferences first and then propose options, they
     would reduce back-and-forth confirmation in group chats; but the public material states no negotiation
     action or checkable result, so the reason to choose it is not yet established.'
+- id: req-full-muse-network-by-meta-2026-12-23
+  project_slug: muse-network-by-meta
+  level: full
+  reviewed_at: '2026-12-23T02:56:12Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它要解决朋友约活动时多人协调的需求，但公开材料只有一句“让代理替朋友做计划”，未说明输入偏好、协商动作与交付结果，痛点与不采用后果无法还原，连需求结构都难以成立。
+    evidence_ids:
+    - ev-e491147a9646b7c2
+    - ev-be9441bfecdf04d7
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 Muse Network by Meta 的官网定价、客户案例、公开部署文档及 issue/discussion，补足价值闸门证据。
+  market: ''
+  job: 朋友群体在约活动时，让各自的 AI 代理交换偏好并共同制定计划；公开材料未说明代理接收哪些偏好、如何协商、最终交付什么计划。
+  job_en: When a group of friends arranges an activity, each person's AI agent exchanges preferences and
+    jointly produces a plan; public material does not state which preferences agents receive, how they
+    negotiate, or what plan is delivered.
+  pain: 公开材料只给出“让代理替朋友之间做计划”一句描述，未说明多人协调中的具体痛点；约时间、约地点的反复沟通成本只是推断，缺少用户抱怨或案例支撑。
+  pain_en: Public material offers only the one-line description of agents making plans among friends and
+    states no specific pain in group coordination; repeated back-and-forth over time and place is only
+    an inference, with no user complaints or cases.
+  current_alternative: 朋友通常通过群聊反复协商，或使用日历与投票工具确定时间；这是对常见做法的推断，公开材料未记录 Muse Network 用户的实际替代行为。
+  current_alternative_en: Friends typically negotiate repeatedly in group chats or use calendar and polling
+    tools to settle on a time; this is an inference about common practice, and public material records
+    no actual alternative behavior of Muse Network users.
+  usage_reason: 推断：若代理能先交换偏好再给出候选方案，可减少群聊中的来回确认；但公开材料未说明协商动作与可核对结果，因此选择理由尚不成立。
+  usage_reason_en: 'Inference: if agents could exchange preferences first and then propose options, they
+    would reduce back-and-forth confirmation in group chats; but public material states no negotiation
+    action or checkable result, so the reason to choose it is not yet established.'

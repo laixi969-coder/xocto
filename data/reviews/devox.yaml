@@ -263,3 +263,44 @@
   usage_reason: 无法说明用户为何选择它：现有证据中没有 devox 的产品说明、输入、动作或交付物，无法与旧做法形成可核对的动作差异。
   usage_reason_en: 'No reason for adoption can be stated: the evidence contains no devox product description,
     inputs, actions, or deliverables, so no checkable difference from the old practice can be drawn.'
+- id: req-full-devox-2026-12-23
+  project_slug: devox
+  level: full
+  reviewed_at: '2026-12-23T02:53:52Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开材料仅有一句仓库自述“AI security-research harness”和80个星标，未说明具体输入、动作、交付物，也未提供安全研究人员的痛点或替代行为证据，无法还原任务闭环与不采用后果。
+    evidence_ids:
+    - ev-ad17f09d4991b6a4
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 devox 仓库 README、issue 与 discussion，确认其具体输入、执行动作、交付物及安全研究人员的使用反馈。
+  market: ''
+  job: 安全研究人员在漏洞或渗透测试项目中，需要把侦察、验证与发现整理成可复核的研究记录。
+  job_en: Security researchers need to turn reconnaissance, validation, and findings into reviewable research
+    records during vulnerability or penetration-testing projects.
+  pain: 公开材料未提供任何安全研究人员关于步骤分散、证据整理负担或复核困难的反馈；现有证据只显示仓库自述为“AI security-research harness”，无法确认具体痛点。
+  pain_en: No public material provides feedback from security researchers about fragmented steps, evidence-organization
+    burden, or review difficulty; the only evidence is the repository's self-description as an 'AI security-research
+    harness', so the specific pain cannot be confirmed.
+  current_alternative: 公开材料未描述研究人员当前如何完成同类任务，无法确认其替代方式是手工脚本、扫描器、笔记工具还是其他 AI 安全工具。
+  current_alternative_en: Public material does not describe how researchers currently perform this task,
+    so it is unknown whether the alternative is manual scripts, scanners, note-taking tools, or other
+    AI security tools.
+  usage_reason: 推断：若 devox 能把研究步骤交给 AI 编排并沉淀为可复核记录，可能减少人工串联脚本与整理证据的环节；但公开材料未说明其输入、动作与交付物，无法确认用户为何会选择它。
+  usage_reason_en: 'Inference: if devox lets AI orchestrate research steps and persist them as reviewable
+    records, it could reduce manual script chaining and evidence organization; however, public material
+    does not describe its inputs, actions, or deliverables, so why users would choose it cannot be confirmed.'

@@ -468,3 +468,53 @@
     4.0, plus Typst source for teachers to adapt to standards, removing the step of writing and typesetting
     a textbook from scratch; teachers lacking ready materials and students needing a structured self-study
     path would choose it for lesson prep or self-study.'
+- id: req-full-ai-xue-2026-12-23
+  project_slug: ai-xue
+  level: full
+  reviewed_at: '2026-12-23T02:52:11Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决高中 AI 通识课缺可动手实验的结构化教材这一需求：公开材料显示中文两册 178 页、英文第二册 71 页含 20 个边界练习，覆盖 LLM 数学基础，且 Typst 源码可自改。痛点强度与不采用代价属工作流结构推理，尚无师生反馈佐证。
+    evidence_ids:
+    - ev-ea579dd3b626b7c1
+    - ev-66334e7af94579ca
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏从 948 升至 997，说明开发者社区持续关注，但收藏属关注度而非目标师生采用；公开材料无教师部署、课堂使用或学生反馈，无法判断是否形成使用共识。
+    evidence_ids:
+    - ev-ea579dd3b626b7c1
+    - ev-66334e7af94579ca
+  - gate: model
+    status: insufficient
+    reason: 教材以 CC BY-NC-SA 4.0 免费发布、脚本 MIT，公开材料未见定价、学校采购或任何付费路径；钱可能来自 to B 学校采购或 to VC 资助，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-ea579dd3b626b7c1
+  - gate: truth
+    status: insufficient
+    reason: PDF 与 Typst 源码已公开可下载，交付物本身可核对；但实验环节能否在课堂稳定运行、是否需联网或特定环境，公开材料未给出部署说明或可复现实测。
+    evidence_ids:
+    - ev-ea579dd3b626b7c1
+    - ev-9d35728abd7ed0a9
+  next_validation: 追踪 AI-Xue 仓库的 issue、discussion 与 release 记录，确认是否有教师报告课堂部署、实验环境要求或教材被学校采用。
+  market: ''
+  job: 高中教师备 AI 通识课时，需要一份与课标对齐、含可动手实验的教材来组织课堂；高中生自学 LLM 数学基础时，需要能读懂并动手验证的结构化材料。
+  job_en: High-school teachers preparing an AI literacy course need a curriculum-aligned textbook with
+    hands-on labs to structure lessons; students self-studying LLM math foundations need structured material
+    they can read and verify by doing.
+  pain: 公开材料显示该教材以 178 页中文两册、71 页英文第二册和 20 个边界练习覆盖 LLM 数学基础，说明作者判断现有高中 AI 教材在“可动手实验 + 数学基础”上存在缺口；但公开证据未包含教师或学生的痛点陈述，痛点强度属工作流结构推理。
+  pain_en: Public material shows the book covers LLM math foundations across 178 Chinese pages and a 71-page
+    English Vol. 2 with 20 boundary exercises, implying a perceived gap in hands-on, math-grounded high-school
+    AI material; no teacher or student pain statements appear in the evidence, so pain intensity is a
+    workflow inference.
+  current_alternative: 公开材料未说明教师当前用什么替代；结构上可推断为通用 AI 科普读物、零散网课或自编讲义，这些通常缺少与课标对齐的实验环节和可修改的源文件。
+  current_alternative_en: Public material does not state what teachers use today; structurally the alternatives
+    are general AI popular-science books, scattered online courses, or self-made handouts, which typically
+    lack curriculum-aligned labs and editable source files.
+  usage_reason: 推断：相较零散网课或自编讲义，该教材把数学基础、边界练习和 Typst 源码放在同一份可自改的 CC BY-NC-SA 文档里，教师可直接改主题与脚本适配本校课时，学生可边读边做实验，省去自行拼凑材料与排版的一步。
+  usage_reason_en: 'Inference: versus scattered courses or self-made handouts, the book bundles math foundations,
+    boundary exercises, and Typst source in one editable CC BY-NC-SA document, so teachers can retheme
+    and adapt it to their schedule and students can read-and-do in one place, removing the step of assembling
+    and typesetting material themselves.'

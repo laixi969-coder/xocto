@@ -435,3 +435,54 @@
     transcripts plus keyframe screenshots as agent context, removing the screenshot, crop, typing, and
     assembly steps, so developers already debugging UI issues with a coding agent would pick it when they
     need to hand visual state to the agent.'
+- id: req-full-clipy-2026-12-23
+  project_slug: clipy
+  level: full
+  reviewed_at: '2026-12-23T02:53:11Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是开发者向 AI 编码代理传递屏幕报错与界面问题上下文的需求，痛点是手动截图加文字描述易丢失位置与操作顺序。公开材料显示 Clipy 定位“展示比写下来更快”的场景并覆盖
+      bug 报告、设计反馈等（ev-856e89bc33013c28）；据此推断交付闭环为录屏加语音自动产出带时间戳转写与关键帧，属工作流结构推理，尚无用户口述痛点证据。
+    evidence_ids:
+    - ev-856e89bc33013c28
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料仅见产品自述的使用场景清单（ev-856e89bc33013c28），未见独立用户评价、客户案例或持续采用数据；仓库收藏与复刻只反映关注度，不能证明目标开发者已把它留在调试工作流中。
+    evidence_ids:
+    - ev-856e89bc33013c28
+  - gate: model
+    status: insufficient
+    reason: 项目为开源录屏工具（ev-856e89bc33013c28），公开材料未披露定价、付费主体或单位经济；钱可能来自开发者个人订阅或团队采购，但这是判断而非已验证事实，缺少付费路径证据。
+    evidence_ids:
+    - ev-856e89bc33013c28
+  - gate: truth
+    status: insufficient
+    reason: 公开材料只给出产品定位与场景清单（ev-856e89bc33013c28），未见部署文档、可复现实测或 issue 记录来核验转写与关键帧能否稳定生成、代理是否真能据此定位问题，以及录屏涉及敏感屏幕内容时的人工与安全边界。
+    evidence_ids:
+    - ev-856e89bc33013c28
+  next_validation: 追踪 clipy-recorder/clipy 仓库的 issue、discussion 与 README 部署文档，确认是否有开发者报告实际用它向 AI 编码代理传递屏幕上下文、替代了何种旧流程，以及转写与关键帧交付是否稳定。
+  market: ''
+  job: 全栈开发者、前端工程师或 QA 工程师在使用 Claude Code、Codex、Cursor 等 AI 编码代理调试时，需要把屏幕上的报错、界面异常或交互过程连同口头说明交给代理，让代理获得可定位的上下文并继续修复。
+  job_en: Full-stack developers, frontend engineers, or QA engineers debugging with AI coding agents such
+    as Claude Code, Codex, or Cursor need to hand the agent on-screen errors, UI glitches, or interaction
+    sequences together with spoken context so the agent can locate and fix the issue.
+  pain: 公开材料显示 Clipy 面向“展示比写下来更快”的时刻，并列出 bug 报告、设计反馈、异步站会等场景（ev-856e89bc33013c28）。据此推断：向 AI 代理描述屏幕问题时，用户需反复截图、裁剪、粘贴并手写复现步骤，报错位置与操作顺序容易丢失，代理常因上下文不全而答偏。
+  pain_en: 'Public materials position Clipy for moments where showing is faster than writing it down,
+    listing bug reports, design feedback, and async standups (ev-856e89bc33013c28). Inference: describing
+    on-screen issues to an AI agent forces repeated screenshot, crop, paste, and manual reproduction steps;
+    error location and action order get lost, and the agent often answers off-target for lack of context.'
+  current_alternative: 公开材料未直接记录旧流程；按任务结构推断，当前替代是手动截图加文字描述、粘贴终端报错日志，或把录屏文件另行转写后再喂给代理，这些步骤分散且需人工拼接。
+  current_alternative_en: Public materials do not directly record the old workflow; by task structure,
+    the current alternative is manual screenshots plus written descriptions, pasting terminal error logs,
+    or separately transcribing a screen recording before feeding it to the agent—scattered steps that
+    require manual assembly.
+  usage_reason: 推断：相较手动截图加文字拼接，Clipy 在录屏同时采集语音，自动产出带时间戳的转写与关键帧截图并直接作为代理上下文（ev-856e89bc33013c28），省去裁剪、粘贴和手写复现步骤，使报错位置与操作顺序可核对。正在用
+    AI 代理调试界面或报错的开发者，在问题难以用文字说清时会选择它。
+  usage_reason_en: 'Inference: versus manual screenshot-plus-text assembly, Clipy captures speech while
+    recording and automatically produces timestamped transcripts and keyframe screenshots as agent context
+    (ev-856e89bc33013c28), removing cropping, pasting, and hand-written reproduction steps so error location
+    and action order stay checkable. Developers debugging UI or errors with AI agents would choose it
+    when the problem is hard to put into words.'

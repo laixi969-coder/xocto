@@ -366,3 +366,55 @@
     model and pushes the reply back into the same thread, removing app switching, context copying and
     pasting the answer back, so developers already working inside a chat window would pick it for quick
     model replies; no public user feedback confirms this motive yet.'
+- id: req-full-connectchats-2026-12-23
+  project_slug: connectchats
+  level: full
+  reviewed_at: '2026-12-23T02:53:25Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决在聊天线程内直接调用 LLM 的需求，痛点是切出应用、复制上下文再粘贴回复的摩擦；公开说明已给出输入（聊天消息）、动作（MCP 转发）与交付（回复回推原线程）的闭环，属工作流结构推理，非用户口述证据。
+    evidence_ids:
+    - ev-cb73ce7cee23ba3f
+    - ev-601ad033cb246d93
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 314 增至 334 说明开发者社区持续关注，但星标只反映关注度，不能证明目标用户已把它留在日常工作流；缺少 issue、discussion 或部署案例说明谁在何种强场景使用。
+    evidence_ids:
+    - ev-cb73ce7cee23ba3f
+    - ev-601ad033cb246d93
+  - gate: model
+    status: insufficient
+    reason: 这是开源 MCP 服务器，公开材料未披露定价、托管服务或付费主体；钱可能来自 to B 托管或 to VC 赞助，属判断而非已验证事实，存在只有融资或捐赠叙事的风险。
+    evidence_ids:
+    - ev-cb73ce7cee23ba3f
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明多平台接入的稳定性、消息回推的确定性交付，以及聊天内容外发给第三方 LLM 的安全与人工边界，缺少可复现的部署文档或实测记录。
+    evidence_ids:
+    - ev-cb73ce7cee23ba3f
+  next_validation: 追踪 ConnectChats 仓库的 issue、discussion 与部署文档，确认实际部署者、接入的平台与替代的旧流程，以及是否有托管或定价页面。
+  market: ''
+  job: 独立开发者或小团队管理员在 WhatsApp、Telegram、Signal、Slack 等已有聊天线程里处理一段待回复或待整理的文本时，希望不离开当前聊天窗口就调用 Claude、ChatGPT
+    或 Gemini，并把模型回复直接推回原线程。
+  job_en: An independent developer or small-team admin handling a message or text inside an existing WhatsApp,
+    Telegram, Signal or Slack thread wants to invoke Claude, ChatGPT or Gemini without leaving that thread
+    and have the model's reply pushed back into the same conversation.
+  pain: 公开材料只给出产品说明，未提供用户抱怨；从工作流结构推断，痛点是每次调用 LLM 都要切出聊天应用、另开浏览器标签页、复制上下文再粘贴回复，多平台并行时上下文与线程归属容易丢失。
+  pain_en: Public materials give only the product description, not user complaints; inferred from workflow
+    structure, the pain is that each LLM call requires leaving the chat app, opening a browser tab, copying
+    context and pasting the reply back, with context and thread attribution easily lost across multiple
+    platforms.
+  current_alternative: 当前替代是手动在浏览器打开 Claude/ChatGPT/Gemini 网页或桌面端，复制聊天内容、粘贴提问、再把结果复制回原线程；或为每个平台分别写脚本对接各平台
+    API。
+  current_alternative_en: The current alternative is manually opening Claude/ChatGPT/Gemini in a browser
+    or desktop app, copying the chat text, pasting the question, then copying the answer back into the
+    thread; or writing per-platform scripts against each platform's API.
+  usage_reason: 推断：相较手动复制粘贴，该 MCP 服务器把消息转发与回复回推合并为一次动作，省去切换应用和两次复制粘贴，并让回复留在原线程；因此已在多个聊天平台工作、且频繁需要 LLM
+    辅助的独立开发者或小团队管理员会在处理消息时选择它。
+  usage_reason_en: 'Inference: versus manual copy-paste, the MCP server merges message forwarding and
+    reply push-back into one action, removing app switching and two copy-paste steps and keeping the reply
+    in the original thread; so independent developers or small-team admins who work across several chat
+    platforms and frequently need LLM help would choose it while handling messages.'

@@ -1483,3 +1483,46 @@
     matching experiments so a learner can run each experiment in chapter order and check it against the
     principle, cutting back-and-forth in source selection and sample debugging; repository stars and forks
     show developer attention, but sustained use and payment are unverified.'
+- id: req-full-ai-agent-book-2026-12-23
+  project_slug: ai-agent-book
+  level: full
+  reviewed_at: '2026-12-23T02:51:35Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“把「AI 助手怎么设计和落地」写成开源教材，配上能跟着做的实验”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该仓库的 issue、discussion 与 release 记录，确认实验能否按文档复现、维护是否持续，以及是否出现赞助或培训等付费路径。
+  market: ''
+  job: 想动手做 AI Agent 的开发者或技术学习者，在缺少系统教材的情况下，需要一份把设计原理与可运行实验串起来的开源材料，照着做出能跑通的最小 Agent 并理解每一步为什么这样设计。
+  job_en: Developers and technical learners who want to build an AI agent need an open textbook that links
+    design principles to runnable experiments, so they can ship a working minimal agent and understand
+    why each step is designed that way.
+  pain: 公开材料只给出教材定位与实验配套，未提供用户抱怨；从工作流结构推断，痛点是 Agent 设计知识散落在论文、博客与零散示例中，学习者难以把原理与可复现代码对齐，卡在“看懂概念但跑不起来”的一步。
+  pain_en: Public materials give only the textbook positioning and paired experiments, with no user complaints;
+    by workflow inference, the pain is that agent design knowledge is scattered across papers, blogs and
+    isolated demos, so learners cannot align principles with reproducible code and stall at 'understand
+    the concept but cannot run it'.
+  current_alternative: 公开材料未说明用户此前用什么替代；结构上可推断的旧做法是零散博客、论文、官方文档示例与通用课程，需要自行拼装实验环境。
+  current_alternative_en: Public materials do not state prior alternatives; structurally the old path
+    is scattered blog posts, papers, official doc samples and generic courses, requiring learners to assemble
+    the experiment environment themselves.
+  usage_reason: 推断：相较自行拼装零散资料，教材把原理章节与配套实验放在同一仓库，学习者可直接按章节运行实验并对照讲解，省去筛选资料与搭建示例的步骤；仓库 221 个收藏、21 次复刻显示开发者已关注或试用，但持续使用与付费未核验。
+  usage_reason_en: 'Inference: versus assembling scattered material, the book pairs principle chapters
+    with experiments in one repository, so learners can run each experiment and compare it with the explanation,
+    skipping source-filtering and demo setup; 221 stars and 21 forks show developer attention or trial,
+    but sustained use and payment are unverified.'

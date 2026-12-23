@@ -83,3 +83,50 @@
   usage_reason_en: 'Inference: py-toolbox puts face search, liveness detection and deepfake detection
     components in one toolbox, cutting tool switching and manual aggregation for the verification desk;
     media verifiers who need to screen reader photos quickly would choose it for that.'
+- id: req-full-py-toolbox-2026-12-23
+  project_slug: py-toolbox
+  level: full
+  reviewed_at: '2026-12-23T02:57:31Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决读者照片盗用或深度伪造难以人工识别、多工具分散调用的问题；仓库自述这是核验台在读者照片发布前使用的工具，旧做法是人工比对并分别调用检测工具。属工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-d457db485e580093
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库自述与 65 个 star 的关注度，缺少核验台的使用反馈、客户案例或 issue 讨论，无法判断它是否已进入实际审核流程；关注度不能替代采用证据。
+    evidence_ids:
+    - ev-d457db485e580093
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未披露定价或付费路径，买方可能是媒体机构或审核平台，这是判断而非已验证事实；仓库嵌入 FaceOnLive 组件也提示可能存在上游授权成本。
+    evidence_ids:
+    - ev-d457db485e580093
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明检测组件的判定阈值、误判处理、活体检测对静态投稿照片的适用性以及人工确认环节，核验结果能否确定性交付仍缺公开依据。
+    evidence_ids:
+    - ev-d457db485e580093
+  next_validation: 追踪 py-toolbox 仓库的 README、issue 与 release notes，确认检测组件的判定阈值、误判处理方式以及人工确认环节是否公开说明。
+  market: ''
+  job: 媒体核验台在读者投稿照片进入发布流程前，需要判断照片中的人脸是否真实、是否盗用他人身份、是否为 AI 生成或深度伪造，从而决定是否放行。
+  job_en: A media verification desk must judge, before a reader-submitted photo enters the publishing
+    pipeline, whether the face is genuine, stolen from another person, or AI-generated/deepfaked, and
+    then decide whether to release it.
+  pain: 公开仓库自述这是核验台在读者照片发布前使用的工具，说明存在发布前筛查环节；盗用照片与深度伪造靠人工目检难以识别，而人脸搜索、活体检测、伪造检测分散在不同工具中，逐个调用并自行汇总会增加核验台负担。这是基于产品说明的工作流结构推理，尚无用户抱怨或案例佐证。
+  pain_en: The repository states the desk uses these tools before a reader's photo runs, implying a pre-publication
+    screening step; stolen photos and deepfakes are hard to catch by eye, and face search, liveness and
+    forgery detection live in separate tools, so calling each and aggregating results adds desk workload.
+    This is workflow-structure inference from the product description, not user-reported pain.
+  current_alternative: 核验台通常人工比对照片来源与人物身份，或分别使用人脸搜索、活体检测和深度伪造检测工具，再自行汇总判断；仓库本身也显示其组件来自 FaceOnLive 等外部能力，说明旧做法是拼装多个现成工具。
+  current_alternative_en: Desks typically compare photo sources and identities manually, or run face search,
+    liveness and deepfake detection tools separately and aggregate the judgments themselves; the repo's
+    own embedding of FaceOnLive components shows the old approach is stitching together existing tools.
+  usage_reason: 推断：py-toolbox 把人脸搜索、活体检测和 AI/深度伪造检测组件收进同一个 Python 工具箱，核验台无需在多个工具间切换并手工汇总结果，可在照片进入发布流程前一次性得到多项检测输出；需要快速筛查读者投稿照片的媒体核验人员会因此选择它。
+  usage_reason_en: 'Inference: py-toolbox bundles face search, liveness detection and AI/deepfake detection
+    into one Python toolbox, so the desk avoids switching between tools and manually aggregating results
+    and gets multiple detection outputs in one pass before a photo enters publishing; media verifiers
+    screening reader-submitted photos quickly would choose it for that.'

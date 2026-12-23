@@ -167,3 +167,47 @@
   usage_reason_en: 'The public evidence cannot explain why users would choose it: there is no product
     documentation, repository description, user feedback, or case study to show which step it removes
     versus existing practice.'
+- id: req-full-nitpick-2-2026-12-23
+  project_slug: nitpick-2
+  level: full
+  reviewed_at: '2026-12-23T02:56:27Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开证据仅有词典与维基对“nitpick”一词的释义，以及一条无结果的检索查询，没有任何产品页面、用户痛点或旧流程记录，连需求与痛点都只能复述产品自述，无法形成价值判断。
+    evidence_ids:
+    - ev-5c2aba56e134b682
+    - ev-2a251e1b820200a9
+    - ev-aa4d78ac6d003d7e
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 Nitpick 官方仓库与官网的 README、issue/discussion 及定价页，核实其审查流程、误报反馈与团队集成记录。
+  market: ''
+  job: 开发团队在合并拉取请求前，需要有人或工具审查代码变更，找出缺陷与安全泄露，再由开发者确认并修复。
+  job_en: Development teams reviewing pull requests before merge need someone or a tool to inspect the
+    code changes, surface bugs and security leaks, and have developers confirm and fix them.
+  pain: 公开材料只给出产品自述（合并前扫描变更、标出缺陷与安全泄露、零无关挑刺），没有任何用户抱怨、审查耗时或漏检事故的证据，因此痛点强度无法从公开事实确认。
+  pain_en: Public material only offers the product's own claim (scan changes before merge, flag bugs and
+    security leaks, zero nitpicks); there is no user complaint, review-time data, or missed-defect incident,
+    so pain intensity cannot be confirmed from public facts.
+  current_alternative: 公开证据未记录任何团队当前的替代做法；按行业常识推断可能是人工代码审查、静态分析工具或通用 AI 助手，但这不是本项目证据。
+  current_alternative_en: Public evidence records no team's current workaround; by industry convention
+    it would be manual code review, static analysis tools, or general AI assistants, but that is not project
+    evidence.
+  usage_reason: 推断：若产品真能在合并前自动扫描变更并只报缺陷与安全泄露，开发者可省去逐行人工筛查和过滤无关意见的步骤；但公开材料未提供任何采用、误报或集成反馈，无法确认用户为何会选择它。
+  usage_reason_en: 'Inference: if the product truly scans changes before merge and reports only bugs and
+    security leaks, developers would skip line-by-line manual screening and filtering of irrelevant comments;
+    but no adoption, false-positive, or integration feedback is public, so why users would choose it cannot
+    be confirmed.'

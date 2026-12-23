@@ -38,3 +38,45 @@
   usage_reason: 推断：若产品能直接处理实验或文献材料并给出可复核结果，科研人员可能选择它替代零散工具；当前无法确认具体动作。
   usage_reason_en: 'Inference: if it processes experimental or literature material into reviewable results,
     researchers may choose it over scattered tools; the specific action is currently unconfirmed.'
+- id: req-full-mistral-discovery-2026-12-23
+  project_slug: mistral-discovery
+  level: full
+  reviewed_at: '2026-12-23T02:55:59Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 公开材料只有“面向科学家”的定位，未说明 Discovery 接收什么材料、执行什么动作、交付什么结果，也未呈现科研人员的具体痛点或旧替代行为，无法判断需求是否刚性。
+    evidence_ids:
+    - ev-f204bad94ce5abf1
+    - ev-99dc53bf527db71f
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Mistral Discovery 官方产品页或文档，确认其输入材料、具体动作、交付物与定价。
+  market: ''
+  job: 科研人员在实验设计、数据分析与文献处理过程中，需要把实验数据、文献与假设转化为可复核的研究结论。
+  job_en: Researchers need to turn experimental data, literature and hypotheses into reviewable research
+    conclusions during experimental design, data analysis and literature processing.
+  pain: 公开材料只有“Frontier AI in the hands of scientists”一句定位，未说明 Discovery 具体缓解科研流程中的哪一步痛点，也未给出用户抱怨或工作流证据。
+  pain_en: The public material only offers the positioning line 'Frontier AI in the hands of scientists'
+    and does not specify which research-workflow pain point Discovery addresses, nor provide user complaints
+    or workflow evidence.
+  current_alternative: 通用聊天模型、统计软件与人工文献整理是科研人员当前可能使用的替代方式，但公开材料未说明 Discovery 与这些旧做法的差异。
+  current_alternative_en: General chat models, statistical software and manual literature review are plausible
+    current alternatives, but the public material does not explain how Discovery differs from these old
+    practices.
+  usage_reason: 推断：若 Discovery 能直接处理实验或文献材料并交付可复核结果，科研人员可能选择它替代零散工具；但当前材料无法确认其具体输入、动作与交付物。
+  usage_reason_en: 'Inference: if Discovery can directly process experimental or literature material into
+    reviewable results, researchers might choose it over scattered tools; however, the current material
+    cannot confirm its specific inputs, actions or deliverables.'

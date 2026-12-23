@@ -133,3 +133,51 @@
   usage_reason_en: 'Inference: versus live filming, the product takes a photo and voice clip directly
     and outputs a lip-synced video, removing the on-camera and filming steps, and revisions only need
     a new voice clip; adoption depends on output quality and license terms.'
+- id: req-full-vidu-s3-2026-12-23
+  project_slug: vidu-s3
+  level: full
+  reviewed_at: '2026-12-23T02:59:16Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决口播视频依赖真人出镜、改稿需重录的需求，照片加语音即可成片；公开材料仅说明输入输出，痛点与旧流程属工作流结构推理，非用户口述。
+    evidence_ids:
+    - ev-5cfb69d3c9aba0fb
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 45 增至 174 属关注度信号，可解释有人关注该分支，但没有客户案例、评价或持续使用证据，无法判断是否进入稳定工作流。
+    evidence_ids:
+    - ev-5cfb69d3c9aba0fb
+    - ev-e48a8cded13f3c45
+  - gate: model
+    status: insufficient
+    reason: 这是非官方社区分支，公开材料未说明定价、商用许可或付费路径；钱可能来自开发者自建集成或企业采购，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-5cfb69d3c9aba0fb
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未给出成片质量、生成时长、口型同步准确度与商用授权边界，交付能否确定性发生尚不清楚，需以实测输出与许可证文件核对。
+    evidence_ids:
+    - ev-5cfb69d3c9aba0fb
+  next_validation: 追踪该 公开模型社区 Space 仓库的许可证文件与在线演示的可复现实测输出，确认商用授权范围、口型同步质量与生成时长。
+  market: ''
+  job: 营销或内容团队在制作产品介绍或社媒口播视频时，手头只有一张人物照片和一段配音，需要把两者合成为口型同步的说话视频，避免安排真人出镜拍摄。
+  job_en: Marketing or content teams producing product-intro or social talking-head videos have only a
+    portrait photo and a voiceover clip, and need to combine them into a lip-synced talking video without
+    arranging on-camera talent or a shoot.
+  pain: 公开材料只说明产品输入输出，未记录用户抱怨；从工作流结构推断，传统口播需真人出镜、拍摄与剪辑，改稿要重录，成本与周期都压在拍摄环节。
+  pain_en: Public materials describe only inputs and outputs, not user complaints; inferred from workflow
+    structure, traditional talking-head video requires on-camera talent, filming and editing, and script
+    revisions force re-recording, so cost and lead time sit in the shoot.
+  current_alternative: 团队通常安排真人拍摄后剪辑，或使用其他数字人/口播视频工具逐条生成；公开材料未给出该分支与这些替代方案的对比数据。
+  current_alternative_en: Teams typically arrange live filming and editing, or use other digital-human
+    or talking-head tools to generate clips one by one; public materials give no comparison data against
+    these alternatives.
+  usage_reason: 推断：相较真人拍摄，产品直接以一张照片加一段语音为输入输出口型同步视频，省去约拍摄与重录环节，改稿只需替换语音重新生成；因此需要低成本、可快速改稿口播素材的营销或内容团队会在无出镜条件或高频改稿时选择它，实际采用仍取决于成片质量与许可条款。
+  usage_reason_en: 'Inference: versus live filming, the product takes one photo plus one voice clip and
+    outputs a lip-synced video, removing the shoot and re-recording steps, and revisions only require
+    swapping the voice and regenerating; marketing or content teams needing low-cost, quickly revisable
+    talking-head assets would choose it when on-camera talent is unavailable or scripts change often,
+    though adoption still depends on output quality and license terms.'

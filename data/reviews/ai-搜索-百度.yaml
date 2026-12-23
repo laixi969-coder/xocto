@@ -1490,3 +1490,44 @@
     the product keeps follow-ups, AI reading, writing, and image creation in one chat page, cutting query
     rewrites and cross-tool switches. PC users handling complex questions would choose it when they need
     to dig further and produce output in one flow; this is structural reasoning, not user feedback.'
+- id: req-full-ai-搜索-百度-2026-12-23
+  project_slug: ai-搜索-百度
+  level: full
+  reviewed_at: '2026-12-23T02:52:11Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“把百度搜索改成对话入口，边答问题边往下挖，写作做图也在同一页”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪百度 AI 搜索官方页面与更新日志，确认是否公布该功能的独立使用数据、答案引用机制或会员定价。
+  market: ''
+  job: 普通用户在百度搜索框里提出复杂问题后，需要边看答案边继续追问、并在同一页完成写作或做图，而不是在多个标签页之间来回切换。
+  job_en: Ordinary users who pose a complex question in Baidu search need to keep drilling into the answer
+    and finish writing or image work on the same page, instead of switching between tabs.
+  pain: 公开材料仅给出产品说明（对话式搜索、灵感探索、写作做图同页），未包含用户抱怨或行为证据；结构上可推断的痛点是传统关键词搜索返回链接列表，用户需自行筛选、拼接信息并跳转工具，但强度未经公开证据核验。
+  pain_en: Public material only offers product description (conversational search, inspiration exploration,
+    writing and image tools on one page) with no user complaints or behavior evidence; the structurally
+    inferred pain is that keyword search returns link lists requiring manual filtering and tool switching,
+    but intensity is unverified.
+  current_alternative: 公开材料未说明用户当前替代方式；结构上可推断为传统百度关键词搜索加多个独立 AI 工具或浏览器标签页的组合。
+  current_alternative_en: Public material does not state current alternatives; structurally these are
+    traditional Baidu keyword search combined with separate AI tools or browser tabs.
+  usage_reason: 推断：相较关键词搜索返回链接列表，该产品在搜索框内直接给出对话式答案并支持继续追问，把筛选链接、跳转写作或做图工具这几步合并到同一页面，因此需要一次性完成复杂问答与内容产出的用户会在该场景选择它。
+  usage_reason_en: 'Inference: versus keyword search returning link lists, the product answers conversationally
+    inside the search box and supports follow-up questions, merging link filtering and tool switching
+    into one page, so users who need to finish a complex question and produce content in one sitting would
+    choose it.'

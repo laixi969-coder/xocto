@@ -40,3 +40,49 @@
   usage_reason_en: 'Inference: compared with manually switching between terminals, it schedules multiple
     agents and aggregates outputs in one workbench, reducing task assignment and result collection steps,
     so teams using several coding agents would try it.'
+- id: req-full-ramulus-2026-12-23
+  project_slug: ramulus
+  level: full
+  reviewed_at: '2026-12-23T02:57:35Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多编码代理并行时需手动切换、分配任务与汇总输出的需求；公开材料仅说明可编排 18+ 代理，痛点与交付闭环属工作流结构推理，尚无用户抱怨或采用证据。
+    evidence_ids:
+    - ev-70596072a6700291
+  - gate: consensus
+    status: insufficient
+    reason: 仓库有 60 星，仅反映关注度；缺少用户反馈、讨论或团队使用案例，无法判断多代理编排场景是否形成共识。
+    evidence_ids:
+    - ev-70596072a6700291
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价、付费路径或商业主体，团队或企业是否付费及以何种方式付费均无公开依据。
+    evidence_ids:
+    - ev-70596072a6700291
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明代理间如何协作、结果如何合并与审查，也未给出安全边界，承诺能否确定性交付尚无法核对。
+    evidence_ids:
+    - ev-70596072a6700291
+  next_validation: 追踪该仓库 README 与开放 issue/discussion，核验多代理调度机制、结果汇总与审查方式，以及是否出现团队使用案例或付费/赞助信息。
+  market: ''
+  job: 开发团队或开发者在同一项目里同时让 Codex、Claude Code 等多个编码代理分别处理不同子任务时，用该工作台统一派发任务、查看各代理会话输出，并把结果汇总成可用的工作成果。
+  job_en: When a development team or developer runs several coding agents such as Codex and Claude Code
+    on different subtasks in the same project, they use the workbench to dispatch tasks, watch each agent
+    session, and aggregate outputs into usable work results.
+  pain: 公开材料只说明它编排 18+ 编码代理，未给出用户抱怨；从工作流结构推断，并行使用多个代理时开发者要在多个终端或 IDE 间切换、手工分配任务并逐份复制结果，协调与汇总成本随代理数量上升。
+  pain_en: Public material only states it orchestrates 18+ coding agents and gives no user complaints;
+    inferred from workflow structure, running several agents in parallel forces developers to switch between
+    terminals or IDEs, assign tasks by hand and copy results one by one, so coordination and aggregation
+    cost grows with agent count.
+  current_alternative: 在多个终端或 IDE 中分别启动各编码代理，手动复制任务描述与输出，再自行合并结果。
+  current_alternative_en: Launching each coding agent separately in multiple terminals or IDEs, manually
+    copying task prompts and outputs, then merging results by hand.
+  usage_reason: 推断：相较在多个终端间逐个切换并手工搬运结果，它在单一工作台内统一调度多个代理并汇总输出，省去任务分发与结果收集的重复步骤，因此同时使用多个编码代理的开发者会在并行任务场景下选择它。
+  usage_reason_en: 'Inference: compared with switching between terminals and hand-carrying results, it
+    schedules multiple agents and aggregates outputs in one workbench, removing repeated task-dispatch
+    and result-collection steps, so developers running several coding agents in parallel would choose
+    it for concurrent tasks.'

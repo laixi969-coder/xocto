@@ -43,3 +43,52 @@
     stay online and manual setup, t3code uses scan-to-pair to take over a running session within 30 seconds,
     removing the connection setup step, so developers would choose it when away from their desk but still
     watching long tasks; no user feedback yet confirms this motive.'
+- id: req-full-t3code-2026-12-23
+  project_slug: t3code
+  level: full
+  reviewed_at: '2026-12-23T02:58:37Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决编码代理长任务期间开发者离开工位就无法查看进度或继续指令的痛点，扫码接管运行中会话的交付路径清晰；这是基于产品说明与任务结构的工作流推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-2cd78376da72b0ed
+    - ev-f2b59efb0130142e
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有官网与仓库的功能描述，缺少用户反馈、issue 讨论或重复使用证据，无法判断开发者是否已形成采用共识。
+    evidence_ids:
+    - ev-2cd78376da72b0ed
+    - ev-f2b59efb0130142e
+  - gate: model
+    status: insufficient
+    reason: 官网与仓库均未披露定价或收费方式，开源项目可能的付费路径（托管云终端订阅或企业版）只是判断，不是已验证事实。
+    evidence_ids:
+    - ev-2cd78376da72b0ed
+    - ev-cc95ceba15d3a234
+  - gate: truth
+    status: insufficient
+    reason: 云端终端涉及会话接管与权限控制，官网仅提及权限模式与 FAQ，未说明自托管方式、安全边界与人工确认机制，承诺能否确定性交付尚不明确。
+    evidence_ids:
+    - ev-2cd78376da72b0ed
+    - ev-4473c728d3085435
+  next_validation: 收集 t3code 仓库的 issue 或讨论，确认部署方式、会话接管的安全边界与用户实际使用反馈。
+  market: ''
+  job: 开发者在离开工位或换到另一台设备时，用手机或任意电脑扫码配对，接管正在运行的 Claude Code / Codex 会话并继续下达编码任务。
+  job_en: Developers away from their desk or switching devices scan to pair from a phone or any computer,
+    take over a running Claude Code / Codex session, and keep issuing coding tasks.
+  pain: 编码代理执行长任务期间，开发者离开工位就无法查看进度或追加指令，只能等回到电脑前，任务可能空转或中断；公开材料未提供用户抱怨或反馈，这是基于产品能力与任务结构作出的推断。
+  pain_en: While a coding agent runs a long task, developers who leave their desk cannot check progress
+    or add instructions and must wait until back at the computer, during which the task may idle or stall;
+    public materials provide no user complaints or feedback, so this is inferred from product capability
+    and task structure.
+  current_alternative: 开发者目前多留在电脑前等待，或通过远程桌面、SSH 连接本机终端；公开材料未记录这些替代方式的实际使用情况。
+  current_alternative_en: Developers currently mostly stay at the computer waiting, or connect to the
+    local terminal via remote desktop or SSH; public materials do not record actual use of these alternatives.
+  usage_reason: 推断：相较远程桌面或 SSH 需要保持本机在线并手动配置，t3code 用扫码配对在 30 秒内接管运行中的会话，省去连接配置这一步，因此会在离开工位仍需盯住长任务时选择它；尚无用户反馈证实这一动机。
+  usage_reason_en: 'Inference: compared with remote desktop or SSH, which require the local machine to
+    stay online and manual setup, t3code uses scan-to-pair to take over a running session within 30 seconds,
+    removing the connection setup step, so developers would choose it when away from their desk but still
+    watching long tasks; no user feedback yet confirms this motive.'

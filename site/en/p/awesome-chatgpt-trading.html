@@ -82,21 +82,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-22</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-23</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Public materials do not show how users work today: likely hand-written backtest scripts, existing TradingAgents/Vibe-Trading agents, or ChatGPT conversations followed by manual Alpaca orders; the repo is an assembly entry point over those tools and the substitution is undocumented.</dd></div>
+      <div><dt>What it replaces</dt><dd>Public materials do not say what target users use today: possibly upstream projects like TradingAgents or Vibe-Trading, broker backtesting tools, or self-written scripts; the repo mainly wires existing agents together.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Useful problem, weak urgency</strong>
         <p>Signal: retail quant is shifting from hand-written strategy code to orchestrating LLM agents, with broker APIs lowering the live-execution bar. Entry: sell the prompt-to-agent-vote-to-Alpaca loop as a monthly subscription or per-trade decision report aimed at sub-$100k retail, not institutional desks.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: users might try it to avoid assembling the multi-agent voting and Alpaca order pipeline themselves, but no user feedback or case shows that burden reduced or outcomes improved, so the reason to choose it is not established.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: versus hand-wiring scripts, the repo chains bull/bear voting, backtests, and Alpaca orders into one flow, which could reduce glue work and logging burden; but no user feedback or cases show anyone chose it for that reason, and final positions still need human confirmation, so the motivation is unsupported by public evidence.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>An individual quant trader or finance student working on a laptop with market and backtest data, trying to take a strategy idea through to Alpaca paper/live orders while keeping a backtestable decision log.</p>
-      <p>Public materials only describe wiring GPT-6.3 Astra into Vibe-Trading, TradingAgents and a bull-vs-bear committee; no user complaints, failure cases or cost of not using it are shown, so pain intensity is only a structural inference from manually stitching backtest scripts and orders.</p>
+      <p>An individual quant trader or finance student working on a laptop with market data and backtest scripts wants AI agents to run bull/bear arguments and backtests, produce a verifiable decision log, and then decide whether to place paper or live Alpaca orders.</p>
+      <p>Public materials only describe the repo&#39;s multi-agent voting and backtest workflow; no user feedback, issues, or cases show where manual backtest scripting and order placement actually hurt, how often, or with what cost. Product capability is not pain evidence.</p>
       <strong>Worth dissecting</strong>
     </details>
 
@@ -104,7 +104,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>Individual quants or beginners who manually assemble backtest scripts and Alpaca order calls; the repo wires GPT-6.3 Astra into existing agent frameworks (Vibe-Trading, TradingAgents) to run a bull-vs-bear committee vote and execute paper/live trades on Alpaca, delivering a backtestable trade log that still requires human sign-off on final positions.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: users might try it to avoid assembling the multi-agent voting and Alpaca order pipeline themselves, but no user feedback or case shows that burden reduced or outcomes improved, so the reason to choose it is not established.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: versus hand-wiring scripts, the repo chains bull/bear voting, backtests, and Alpaca orders into one flow, which could reduce glue work and logging burden; but no user feedback or cases show anyone chose it for that reason, and final positions still need human confirmation, so the motivation is unsupported by public evidence.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -114,6 +114,9 @@
             <strong>Challenged</strong>
           </div>
           <p>The product claims to help users complete: “Individual quants or beginners who manually assemble backtest scripts and Alpaca order calls; the re”. User evidence has not yet verified pain intensity or the cost of doing without it.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://github.com/51bodila/awesome-chatgpt-trading" target="_blank" rel="noopener">awesome-chatgpt-trading · 2026-12-12 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-22</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-23</p>
       </div>
     </div>
   </section>
@@ -226,7 +229,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Business">
-        777 in AI + Business →
+        791 in AI + Business →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +321,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4297 cases · 178 business reads</span>
+    <span>4399 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-23</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

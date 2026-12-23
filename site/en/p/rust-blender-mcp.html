@@ -82,21 +82,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-22</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-23</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Public material does not describe the prior practice directly; structurally inferable alternatives are the original Python Blender MCP bridge, running scripts or operating manually inside Blender, and letting the AI assistant issue only a few commands at a time with manual confirmation.</dd></div>
+      <div><dt>What it replaces</dt><dd>Public material does not describe current user practice; structurally inferable alternatives are the original Python Blender MCP bridge or fully manual step-by-step operation in the Blender UI.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>MCP is becoming the standard way AI agents drive pro 3D software; the bottleneck shifts from model quality to bridge latency. Entry point: 3D outsourcing studios or game-asset pipelines charged per delivered asset, with industry-specific instruction sets as moat.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: versus the original Python bridge, rust-blender-mcp rewrites the MCP bridge in Rust and cuts per-call latency roughly 20x, reducing the wait at every step of a multi-step batch so the whole batch of modeling commands finishes in acceptable time; modelers or indie developers who need an AI to drive Blender through batch asset operations would therefore pick it for batch scenarios.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: versus the original Python bridge, the Rust rewrite cuts per-call latency roughly 20x, so an AI assistant issuing consecutive modeling commands does not wait between calls, reducing waiting and window switching in batch asset work; modelers or indie developers running batch Blender commands would pick it in multi-step scenarios.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>A 3D modeler or indie game developer working on batch assets in Blender (bulk renaming, placement, export) lets an AI assistant issue multi-step modeling commands over MCP and expects the whole batch to finish in acceptable time, instead of manually switching windows and executing each step by hand.</p>
-      <p>Public material offers only the product claim of &#39;20x faster tool calls&#39; with no user complaints or cases; by workflow-structure inference, AI-driven multi-step modeling generates many serial tool calls, so bridge latency is multiplied by call count, making batch waits unacceptable and pushing users back to manual work or abandoning AI-driven batches.</p>
+      <p>A 3D modeler or indie game developer driving Blender through an AI assistant to run multi-step modeling commands (batch generating, adjusting, exporting assets) needs each tool call to return quickly so the whole batch can complete in one continuous session.</p>
+      <p>Public material offers only the product claim of &#39;20x faster tool calls&#39; with no user complaints or cases; by workflow inference, bridge latency compounds across multi-step batch commands, stalling AI-driven modeling and forcing repeated waiting or manual switching back to Blender.</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -104,7 +104,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>rust-blender-mcp rewrites Blender&#39;s MCP bridge in Rust, cutting tool-call latency ~20x so multi-step AI-assisted 3D asset operations complete within acceptable response time. Commercial pricing undisclosed.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: versus the original Python bridge, rust-blender-mcp rewrites the MCP bridge in Rust and cuts per-call latency roughly 20x, reducing the wait at every step of a multi-step batch so the whole batch of modeling commands finishes in acceptable time; modelers or indie developers who need an AI to drive Blender through batch asset operations would therefore pick it for batch scenarios.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: versus the original Python bridge, the Rust rewrite cuts per-call latency roughly 20x, so an AI assistant issuing consecutive modeling commands does not wait between calls, reducing waiting and window switching in batch asset work; modelers or indie developers running batch Blender commands would pick it in multi-step scenarios.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -121,6 +121,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://github.com/EL4CTEO/rust-blender-mcp" target="_blank" rel="noopener">rust-blender-mcp · 2026-12-04 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-22</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-23</p>
       </div>
     </div>
   </section>
@@ -226,7 +229,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Creative">
-        515 in AI + Creative →
+        526 in AI + Creative →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -273,9 +276,9 @@ Public information is limited; this view will update as more evidence appears.  
     </ul>
 
     <div class="pager">
-      <a class="pager-item pager-prev" href="../../en/p/space-2.html">
+      <a class="pager-item pager-prev" href="../../en/p/pretrain-index-2.html">
         <span class="pager-k">Previous</span>
-        <span class="pager-n">SPACE</span>
+        <span class="pager-n">pretrain-index</span>
       </a>
 
       <a class="pager-item pager-next" href="../../en/p/chat-on-steroids.html">
@@ -318,7 +321,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4297 cases · 178 business reads</span>
+    <span>4399 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-23</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

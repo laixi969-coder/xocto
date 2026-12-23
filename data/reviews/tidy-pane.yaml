@@ -40,3 +40,48 @@
   usage_reason_en: 'Inference: it hands repetitive dragging to automatic arrangement, removing the step
     of placing windows by hand each time; Mac users who switch among many windows frequently would choose
     it when the desktop gets messy.'
+- id: req-full-tidy-pane-2026-12-23
+  project_slug: tidy-pane
+  level: full
+  reviewed_at: '2026-12-23T02:58:53Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决多窗口散乱后反复手动排列的任务，但公开证据全部是 TIDY 家政/物业、词典释义与 AI 通识页，无一条涉及该产品；痛点强度、用户已有行为与交付方式均无公开事实，价值结构无法成立。
+    evidence_ids:
+    - ev-9d5a890933ecdaeb
+    - ev-d77f91f5134cc86d
+    - ev-201b7983cc520d79
+    - ev-f4d9becb6781b8c1
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Tidy Pane 官方产品页或 Mac App Store 页面，核对窗口整理规则、触发方式、是否使用 AI 与定价信息。
+  market: ''
+  job: Mac 用户在同时打开多个窗口（如文档、浏览器、终端）工作时，需要把散乱的窗口按位置排列归位，以便继续对照或切换任务。
+  job_en: Mac users working with several open windows (documents, browser, terminal) need scattered windows
+    arranged into position so they can keep comparing or switching between tasks.
+  pain: 公开材料未提供任何用户痛点证据：没有用户反馈、抱怨或 workaround 记录，只有一句产品定位描述“Mac windows that tidy themselves”。窗口散乱是否构成刚性痛点、用户是否已为此采取行为，均无公开事实支撑。
+  pain_en: 'No public pain evidence exists: no user feedback, complaints, or documented workarounds, only
+    the positioning line ''Mac windows that tidy themselves''. Whether scattered windows are a rigid pain
+    and whether users already act on it is unsupported by public facts.'
+  current_alternative: 公开材料未记录用户当前的替代做法。按工作流结构推断，用户可能手动拖拽窗口，或使用 macOS 自带的窗口平铺/分屏与第三方窗口管理工具，但这是推理而非公开事实。
+  current_alternative_en: Public materials record no current alternative. By workflow inference, users
+    may drag windows manually or use macOS built-in tiling/split-screen and third-party window managers,
+    but this is inference, not public fact.
+  usage_reason: 推断：若产品能在窗口变乱时自动完成排列，可省去每次手动拖拽摆放的步骤，频繁在多窗口间切换的 Mac 用户会在桌面变乱时选择它；但触发方式、整理规则与是否使用 AI 均无公开说明，选择动机无法核对。
+  usage_reason_en: 'Inference: if the product auto-arranges windows when they get messy, it removes the
+    repeated manual dragging step, so Mac users switching among many windows would choose it when the
+    desktop gets cluttered; however trigger, rules, and whether AI is used are undisclosed, so the motive
+    cannot be checked.'

@@ -83,21 +83,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-22</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-23</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Public materials do not state the current practice; by workflow-structure inference, common alternatives are manually copying captions, exporting text via generic transcription tools and hand-assembling timestamps and screenshots, or feeding raw video to the agent.</dd></div>
+      <div><dt>What it replaces</dt><dd>Public materials do not describe existing alternatives; by task structure, the common old approach is manually copying captions or transcripts, capturing key frames, and assembling Markdown, or calling separate transcription and screenshot tools and merging them by hand.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>Trend: video-to-structured-text pre-processing is hardening into a standard layer of multi-modal agent stacks; per-report pricing will likely follow. Entry: bulk e-learning transcript, marketing video auto-clipping, or multi-modal podcast summaries, not a generic converter.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: versus manual transcription and hand assembly, the tool turns one input into structured Markdown with timestamped transcript, key moments, and screenshots, removing caption stitching, timestamp alignment, and separate screenshot steps, and its open-source no-account form fits directly into a pipeline; engineers batch-feeding video to agents would pick it when building that pipeline.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: versus manual transcription, screenshotting, and assembly, the tool turns one video input into a single Markdown with timestamped transcript, key moments, and screenshots, removing tool-switching and manual merging, so engineers feeding video to agents would choose it when building a pipeline; no user feedback yet confirms this motive.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>Engineers building AI agent video pipelines who need an agent to read YouTube meeting recordings, Loom captures, or local MP4 tutorials convert the video into a Markdown file with timestamped transcript, key-moment markers, and screenshots for direct agent consumption.</p>
-      <p>Video is a modality an agent cannot read directly, so engineers first need retrievable, locatable text plus visual evidence; public materials show only product capability, not user complaints or frequency, so pain intensity is a workflow-structure inference.</p>
+      <p>Engineers building AI agent video pipelines take a YouTube meeting recording, Loom capture, or local MP4 tutorial and convert it into a timestamped transcript with key moments and screenshots, producing a Markdown file an agent can read directly.</p>
+      <p>Public materials state only product capability, not user complaints; by workflow inference, video content is not directly readable by agents, so users must obtain a transcript, locate key moments, capture screenshots, and manually assemble structured text before an agent can work from the video.</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -105,7 +105,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>Engineers building AI-agent video pipelines feed YouTube recordings or local MP4 files into this open-source tool; it extracts a timestamped transcript, flags key moments, and captures frames into one Markdown file for direct agent consumption, no sign-up required.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: versus manual transcription and hand assembly, the tool turns one input into structured Markdown with timestamped transcript, key moments, and screenshots, removing caption stitching, timestamp alignment, and separate screenshot steps, and its open-source no-account form fits directly into a pipeline; engineers batch-feeding video to agents would pick it when building that pipeline.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: versus manual transcription, screenshotting, and assembly, the tool turns one video input into a single Markdown with timestamped transcript, key moments, and screenshots, removing tool-switching and manual merging, so engineers feeding video to agents would choose it when building a pipeline; no user feedback yet confirms this motive.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -122,6 +122,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://arecformat.org" target="_blank" rel="noopener">video-to-markdown · 2026-12-06 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -158,7 +161,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-22</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-23</p>
       </div>
     </div>
   </section>
@@ -227,7 +230,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1262 in AI + Dev →
+        1298 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +322,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4297 cases · 178 business reads</span>
+    <span>4399 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-23</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

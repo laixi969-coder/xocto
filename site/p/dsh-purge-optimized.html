@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-22</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-23</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>直接使用上游 dsh-purge 1.1.90，或手工在 nuclei 模板目录、本地 POC/EXP 笔记与靶场文档中检索。</dd></div>
+      <div><dt>替代了什么</dt><dd>直接使用上游 dsh-purge 1.1.90，或手工在 nuclei 模板目录与本地笔记中检索。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是安全测试的模板与知识库正被拆成可筛选、可复用的工作流组件；切入可从中小安全团队或渗透测试外包的靶场复现环节进入，按模板库或知识库订阅收费，而非卖通用扫描器。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较手工翻找，该分支把模板类目筛选与翻页、恢复的 23 个技能和 POC/EXP 知识库放在同一入口，测试人员不必在模板目录与笔记间反复切换即可按类目定位候选用例，因此做靶场复现时更可能选择它；命中仍需人工确认。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪该仓库的 issue 与 discussion，查看是否有测试人员报告模板类目筛选的命中情况或知识库复现结果。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较手工翻找，它把模板类目筛选、翻页与恢复的 23 个技能和 POC/EXP 知识库放在同一入口，减少在模板目录与笔记间来回切换的步骤，因此做靶场复现的安全测试人员会在需要快速定位测试用例时选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集该仓库的 issue 与 discussion，查看是否有测试人员报告模板筛选命中率或知识库复现结果。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>安全测试人员在本地靶场复现漏洞时，输入目标与 nuclei 模板类目，从模板库和 POC/EXP 知识库中筛出可复现的测试用例，形成一份待人工确认的测试清单。</p>
-      <p>上游 dsh-purge 1.1.90 缺少技能库、POC/EXP 知识库与模板类目筛选，测试人员只能手工在模板目录和本地笔记间翻找，复现步骤零散、容易漏项，且无法按类目翻页浏览。</p>
+      <p>安全测试人员在本地靶场复现漏洞时，输入目标与 nuclei 模板类目，从大量模板和 POC/EXP 记录中筛出匹配的测试用例，形成可复现的测试清单。</p>
+      <p>上游版本缺少技能库、POC/EXP 知识库与模板类目筛选，测试人员需手工翻找模板目录和零散笔记，复现步骤分散且容易漏项；这是从公开功能差异作出的工作流推理，尚无用户抱怨原文。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决安全测试人员在本地靶场复现漏洞时从大量 nuclei 模板与 POC/EXP 记录中筛出匹配用例的需求；痛点是上游缺技能库、知识库与类目筛选，只能手工翻找且易漏项。这是基于仓库说明的工作流结构推理，非用户采用证据。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较手工翻找，该分支把模板类目筛选与翻页、恢复的 23 个技能和 POC/EXP 知识库放在同一入口，测试人员不必在模板目录与笔记间反复切换即可按类目定位候选用例，因此做靶场复现时更可能选择它；命中仍需人工确认。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪该仓库的 issue 与 discussion，查看是否有测试人员报告模板类目筛选的命中情况或知识库复现结果。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决安全测试人员在本地靶场复现漏洞时从大量 nuclei 模板与 POC/EXP 记录中筛出匹配测试用例的需求，痛点是上游缺技能库与类目筛选导致手工翻找、易漏项；此为基于公开功能差异的工作流推理，尚无用户抱怨原文。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较手工翻找，它把模板类目筛选、翻页与恢复的 23 个技能和 POC/EXP 知识库放在同一入口，减少在模板目录与笔记间来回切换的步骤，因此做靶场复现的安全测试人员会在需要快速定位测试用例时选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集该仓库的 issue 与 discussion，查看是否有测试人员报告模板筛选命中率或知识库复现结果。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,31 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决安全测试人员在本地靶场复现漏洞时从大量 nuclei 模板与 POC/EXP 记录中筛出匹配用例的需求；痛点是上游缺技能库、知识库与类目筛选，只能手工翻找且易漏项。这是基于仓库说明的工作流结构推理，非用户采用证据。</p>
+          <p>它解决安全测试人员在本地靶场复现漏洞时从大量 nuclei 模板与 POC/EXP 记录中筛出匹配测试用例的需求，痛点是上游缺技能库与类目筛选导致手工翻找、易漏项；此为基于公开功能差异的工作流推理，尚无用户抱怨原文。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库仅显示 51 个星标，属关注度信号；没有 issue、用户反馈或客户案例说明测试人员是否持续使用该分支，也未说明强场景是否被实际采用。</p>
+          <p>仓库仅有 51 至 59 个星标，属关注度信号；没有 issue、讨论或客户案例说明测试人员是否持续使用，也未说明卡在感知、场景还是利益环节。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/Lunat0c/Dsh-Purge-Optimized" target="_blank" rel="noopener">Dsh-Purge-Optimized · 2026-12-15 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源衍生分支未披露定价、商业主体或采购路径；可能的收入来自安全团队内部部署或模板库订阅，这是判断而非已验证事实，且无付费或复购记录。</p>
+          <p>开源衍生分支未披露定价、商业主体或采购路径；可能的收入来自安全团队内部部署或模板库订阅，这是判断而非已验证事实，存在仅靠上游维护者兴趣续命的风险。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>材料未说明模板筛选结果的准确性、恢复的 23 个技能与知识库内容是否可靠，也未说明命中后的人工确认边界，交付确定性尚不清楚。</p>
+          <p>材料未说明模板筛选命中率、知识库内容可靠性，也未说明是否命中仍需人工确认的边界，交付确定性尚不清楚。</p>
         </article>
       </div>
     </details>
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-22。未发现仅限该覆盖范围。 · 2026-12-22</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-23。未发现仅限该覆盖范围。 · 2026-12-23</p>
       </div>
     </div>
   </section>
@@ -183,20 +186,25 @@
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://github.com/Lunat0c/Dsh-Purge-Optimized" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">Dsh-Purge-Optimized</span>
-        <span class="row-desc">开源信息 · 安全测试人员在本地靶场复现漏洞时打开它，输入目标与 nuclei 模板类目，由工具筛选并翻页列出匹配模板，同时调用恢复的 23 个技能和 POC/EXP 知识库给出测试用例；最终拿到可复现的测试清单，是否命中仍需人工确认。</span>
-        <span class="row-tail">2026-12-15</span>
-      </div></a></li>
       <li><a href="https://gemini.google.com/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">gemini.google.com</span>
         <span class="row-desc">市场对照</span>
         <span class="row-tail"></span>
       </div></a></li>
-      <li><a href="https://gemini.google/us/about/?hl=en" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">gemini.google</span>
+      <li><a href="https://www.sas.com/en_us/insights/analytics/what-is-artificial-intelligence.html" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">sas.com</span>
         <span class="row-desc">市场对照</span>
         <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://aws.amazon.com/what-is/artificial-intelligence/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">aws.amazon.com</span>
+        <span class="row-desc">市场对照</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://github.com/Lunat0c/Dsh-Purge-Optimized" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">Dsh-Purge-Optimized</span>
+        <span class="row-desc">开源信息 · 安全测试人员在本地靶场复现漏洞时打开它，输入目标与 nuclei 模板类目，由工具筛选并翻页列出匹配模板，同时调用恢复的 23 个技能和 POC/EXP 知识库给出测试用例；最终拿到可复现的测试清单，是否命中仍需人工确认。</span>
+        <span class="row-tail">2026-12-15</span>
       </div></a></li>
     </ul>
   </section>
@@ -236,7 +244,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1262 个 →
+        AI + 开发 共 1298 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -288,9 +296,9 @@
         <span class="pager-n">vue-ai-avatar</span>
       </a>
 
-      <a class="pager-item pager-next" href="../p/dsh-yolo.html">
+      <a class="pager-item pager-next" href="../p/dsh-skydive-win.html">
         <span class="pager-k">下一个</span>
-        <span class="pager-n">dsh-yolo</span>
+        <span class="pager-n">dsh-skydive-win</span>
       </a>
     </div>
   </nav>
@@ -328,7 +336,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4297 个案例 · 178 份生意判断</span>
+    <span>4399 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-23</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

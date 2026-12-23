@@ -350,3 +350,48 @@
   usage_reason_en: 'Inference: versus a human debugging in an IDE and relaying results, the product lets
     the agent set breakpoints and read memory in the live app from the terminal, removing the manual reproduce-and-relay
     step, so developers fixing Android crashes with an agent would pick it when runtime evidence is needed.'
+- id: req-full-debroid-2026-12-23
+  project_slug: debroid
+  level: full
+  reviewed_at: '2026-12-23T02:53:48Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“让写代码的 AI 在终端里调试正在运行的安卓应用：下断点、看变量、抓崩溃”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 debroid 公开仓库的 README、issue 与演示材料，核对它支持的安卓版本与设备范围、断点与崩溃抓取的可复现输出示例，以及是否披露定价或付费方式。
+  market: ''
+  job: 使用 AI 编码代理的安卓开发者在终端里调试正在运行的安卓应用：对运行中的进程下断点、查看变量、抓取崩溃现场，以定位缺陷。
+  job_en: 'Android developers using AI coding agents debug a live app from the terminal: set breakpoints
+    on a running process, inspect variables, and capture crash state to locate defects.'
+  pain: 公开材料只给出产品能力，未提供用户抱怨或案例；结构推理是：AI 编码代理在终端里改代码，但安卓运行时状态（内存、断点、崩溃栈）通常只在 IDE 或设备界面可见，代理无法直接读取，开发者需在
+    IDE 与终端之间来回切换并手工转述运行时信息，这一环节反复出现且不解决会拖慢定位。
+  pain_en: 'Public materials only describe product capability, with no user complaints or cases; structural
+    inference: an AI coding agent edits code in the terminal, but Android runtime state (memory, breakpoints,
+    crash stacks) is usually visible only in an IDE or on-device UI, so the agent cannot read it directly
+    and the developer must switch between IDE and terminal and manually relay runtime information—a recurring
+    step whose absence slows diagnosis.'
+  current_alternative: 开发者通常用 Android Studio 调试器或 adb/logcat 手工查看运行时状态，再把变量值、崩溃栈复制粘贴给 AI 代理；公开材料未说明 debroid
+    实际替代了哪一步。
+  current_alternative_en: Developers typically use the Android Studio debugger or adb/logcat to inspect
+    runtime state manually, then copy variable values and crash stacks into the AI agent; public materials
+    do not show which step debroid actually replaces.
+  usage_reason: 推断：若 debroid 让代理直接在终端对运行中进程下断点、读变量、抓崩溃，开发者就不必在 IDE 与终端间切换并手工转述运行时信息，因此会在用 AI 代理排查安卓运行时缺陷时选择它；实际效果与持续使用尚无公开证据。
+  usage_reason_en: 'Inference: if debroid lets the agent set breakpoints, read variables, and capture
+    crashes on a running process directly from the terminal, developers avoid switching between IDE and
+    terminal and manually relaying runtime state, so they would choose it when using an AI agent to diagnose
+    Android runtime defects; actual results and repeat use have no public evidence yet.'

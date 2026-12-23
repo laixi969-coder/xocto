@@ -40,3 +40,50 @@
   usage_reason_en: 'Inference: if validation and JSON export reduce format errors when writing prompts
     by hand, roleplay creators would try it when preparing character cards; however, the material gives
     no validation rules or user feedback, so the reason to choose it is not yet established.'
+- id: req-full-ai-character-2026-12-23
+  project_slug: ai-character
+  level: full
+  reviewed_at: '2026-12-23T02:51:42Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决角色扮演创作者把角色设定整理成可加载 JSON 提示词的需求；痛点在于手写卡片 JSON 易错字段与结构，不采用则前端加载失败或设定丢失。公开材料仅给出功能说明，价值判断为工作流结构推理，尚无用户抱怨或案例佐证。
+    evidence_ids:
+    - ev-ec8bdf4367a0532c
+  - gate: consensus
+    status: insufficient
+    reason: 仓库 175 星只反映开发者关注度，不能说明角色扮演创作者已持续采用或形成共识；材料缺少 issue、讨论或用户评价等采用侧证据。
+    evidence_ids:
+    - ev-ec8bdf4367a0532c
+  - gate: model
+    status: insufficient
+    reason: 开源 CLI 与网页预览未披露定价、付费路径或商业交付方式；钱可能来自 to C 创作者订阅或 to B 平台集成，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-ec8bdf4367a0532c
+  - gate: truth
+    status: insufficient
+    reason: 材料未展开校验规则、导出 JSON 的字段结构与目标前端兼容性，也未说明人工确认边界，承诺能否确定性交付尚无法核对。
+    evidence_ids:
+    - ev-ec8bdf4367a0532c
+  next_validation: 查看 ai-character 仓库 README 与在线预览/校验器页面，确认校验规则、导出 JSON 字段结构及与角色扮演前端的兼容说明。
+  market: ''
+  job: 角色扮演创作者（如 SillyTavern、Character.AI 等平台的卡片作者）在准备新角色时，把名字、性格、声音和场景整理成结构化角色卡，并导出可被角色扮演前端直接加载的 JSON
+    提示词。
+  job_en: Roleplay creators (e.g. card authors for SillyTavern or Character.AI-style frontends) preparing
+    a new character turn name, traits, voice and scenario into a structured character card and export
+    JSON prompts that a roleplay frontend can load directly.
+  pain: 公开材料只说明填写与导出功能，未给出用户抱怨；从工作流结构推断，手写角色卡 JSON 时字段名、嵌套结构和必填项容易写错，导致前端加载失败或角色设定丢失，创作者需要反复对照格式文档排查。
+  pain_en: The public material only describes filling and exporting and gives no user complaints; by workflow
+    inference, hand-writing character-card JSON makes field names, nesting and required keys easy to get
+    wrong, causing frontend load failures or lost character settings and forcing creators to re-check
+    format docs.
+  current_alternative: 创作者通常在文本编辑器或聊天工具里手写角色卡 JSON，或直接复制他人模板再逐字段修改，缺少字段级校验。
+  current_alternative_en: Creators typically hand-write character-card JSON in a text editor or chat tool,
+    or copy someone else's template and edit field by field, with no field-level validation.
+  usage_reason: 推断：相较手写 JSON，产品把名字、性格、声音、场景拆成表单字段并在导出前做校验，创作者不必再对照格式文档逐项核对字段名与结构，因此会在新建或批量整理角色卡时选择它；该因果基于产品能力推断，尚无用户反馈佐证。
+  usage_reason_en: 'Inference: compared with hand-writing JSON, the product splits name, traits, voice
+    and scenario into form fields and validates before export, so creators no longer cross-check field
+    names and structure against format docs; they would choose it when creating or batch-organizing character
+    cards. This causal claim is inferred from product capability, not user feedback.'

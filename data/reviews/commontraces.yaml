@@ -130,3 +130,47 @@
   usage_reason_en: 'Inference: compared with piecemeal sharing and manual cleaning, commontraces offers
     a unified upload entry that reduces the steps researchers spend finding and organizing logs; agent
     developers willing to contribute data would use it to support open-source research.'
+- id: req-full-commontraces-2026-12-23
+  project_slug: commontraces
+  level: full
+  reviewed_at: '2026-12-23T02:53:24Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决真实 agent 日志分散、研究者难以获取多样轨迹的问题，上传日志形成可用的研究材料；这是基于产品说明与工作流的结构推理，尚无采用数据。
+    evidence_ids:
+    - ev-882d8bfbc35ec331
+    - ev-05e69d1b13ad1d15
+  - gate: consensus
+    status: insufficient
+    reason: 社区讨论热度只能说明关注，材料没有上传量、日志质量或研究者持续使用的证据。
+    evidence_ids:
+    - ev-882d8bfbc35ec331
+  - gate: model
+    status: insufficient
+    reason: 未披露谁为日志采集、存储或研究服务付费，开源项目的收入路径不明确。
+    evidence_ids:
+    - ev-882d8bfbc35ec331
+  - gate: truth
+    status: insufficient
+    reason: 日志可能包含敏感信息，材料未说明脱敏、授权、隐私边界和数据使用规则。
+    evidence_ids:
+    - ev-882d8bfbc35ec331
+    - ev-05e69d1b13ad1d15
+  next_validation: 追踪 commontraces 的官网定价、客户案例、公开部署文档及 issue/discussion。
+  market: ''
+  job: agent 开发者在完成真实任务后整理运行日志，上传给开源模型研究者，用于训练和评测 agent。
+  job_en: Agent developers organize run logs after real tasks and upload them for open-source model researchers
+    to train and evaluate agents.
+  pain: 真实 agent 运行日志分散在各自环境，研究者难以获得多样轨迹，开发者整理和共享日志也有成本。
+  pain_en: Real agent run logs are scattered across separate environments, making diverse traces hard
+    for researchers to obtain and costly for developers to organize and share.
+  current_alternative: 开发者自行保存日志、在代码仓库或社区帖子中零散分享，研究者再手工收集和清洗。
+  current_alternative_en: Developers save logs themselves and share them piecemeal in repositories or
+    community posts, while researchers manually collect and clean them.
+  usage_reason: 推断：相较零散分享和手工清洗，commontraces 提供统一上传入口，减少研究者寻找和整理日志的步骤；愿意贡献数据的 agent 开发者会在希望支持开源研究时使用它。
+  usage_reason_en: 'Inference: compared with piecemeal sharing and manual cleaning, commontraces offers
+    a unified upload entry that reduces the steps researchers spend finding and organizing logs; agent
+    developers willing to contribute data would use it to support open-source research.'

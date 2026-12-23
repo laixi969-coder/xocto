@@ -82,21 +82,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-22</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-23</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>The material does not name alternatives directly; by structural inference the old practice is C/C++ with manual audit and fuzzing, or Rust&#39;s ownership checks plus testing, and proof assistants like Coq/Lean paired with a separate compiler.</dd></div>
+      <div><dt>What it replaces</dt><dd>The material names no alternative; by structural inference the old practice is Rust-style memory safety plus testing/fuzzing, or proof assistants like Coq/Lean, which stop at source level or struggle to produce runnable programs.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>Trend: a major vendor&#39;s open-source repository can attract nearly nine thousand stars in two days, showing strong developer attention to Anthropic&#39;s new tooling. Entry: first establish which development or evaluation step rattle replaces, then judge whether vertical testing, auditing, or delivery services around its output are viable; do not bet on popularity alone.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: versus manual audit and post-hoc testing, the checker actively tries to break the proof before execution, moving safety verification into compilation; versus proof assistants, sub-100ms rebuilds keep verification inside the edit loop, so systems developers needing provable memory safety and fast binaries would pick it when writing low-level libraries.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: unlike testing/fuzzing that samples execution paths or proof assistants that require separate extraction to executable code, Rattle targets verification down to executable bytes on the target processor, so systems programmers needing checkable correctness guarantees would choose it; no user feedback confirms this motive yet.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>Systems programmers or security-sensitive teams writing memory-unsafe, manually audited low-level code (compression libraries, renderers, kernel components) write it in Rattle, have a checker try to break its proof, then compile to high-performance binaries and ship, so code proves itself before it runs.</p>
-      <p>Public material stresses memory safety and &#39;code that must prove itself before it runs&#39;, contrasting with &#39;unverified versions&#39;; the inferred pain is that memory-safety defects in C/C++-class code are caught only by manual audit and after-the-fact testing, while formal verification tools are typically too slow for a daily dev loop.</p>
+      <p>Systems programmers writing general-purpose programs that need memory safety or functional-correctness guarantees use Rattle to write Rust-like code and verify it end-to-end down to the executable bytes running on the target processor.</p>
+      <p>The public description says Rattle offers memory safety by default and scales to functional-correctness proofs of large systems while stating its environmental assumptions, pointing to a gap where existing languages&#39; guarantees stop at source or type level rather than executable bytes. This is structural inference; no user complaints or cases are cited.</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -104,7 +104,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>The candidate material only shows that Anthropic published an open-source repository named rattle on 2026-12-17, with star and fork counts; its inputs, actions, and deliverables are undisclosed, so the concrete workflow and delivery remain unverified.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: versus manual audit and post-hoc testing, the checker actively tries to break the proof before execution, moving safety verification into compilation; versus proof assistants, sub-100ms rebuilds keep verification inside the edit loop, so systems developers needing provable memory safety and fast binaries would pick it when writing low-level libraries.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: unlike testing/fuzzing that samples execution paths or proof assistants that require separate extraction to executable code, Rattle targets verification down to executable bytes on the target processor, so systems programmers needing checkable correctness guarantees would choose it; no user feedback confirms this motive yet.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -157,7 +157,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-22</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-23</p>
       </div>
     </div>
   </section>
@@ -183,24 +183,29 @@ Public information is limited; this view will update as more evidence appears.  
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://github.com/anthropics/rattle" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">rattle</span>
-        <span class="row-desc">Open-source signal · repository stars: 31,576</span>
-        <span class="row-tail">2026-12-17</span>
-      </div></a></li>
       <li><a href="https://rattle.com/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">Rattle Poetry</span>
         <span class="row-desc">User pain · Featured 2026 Rattle Poetry Prize Results We’re pleased to announce “When I Tell People My Sister Has Down Syndrome” by Marcia LeBeau as the $15,000 Rattle Poetry Prize winner.</span>
         <span class="row-tail"></span>
       </div></a></li>
-      <li><a href="https://www.merriam-webster.com/dictionary/rattle" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">RATTLE Definition &amp; Meaning - Merriam-Webster</span>
-        <span class="row-desc">User pain · The meaning of RATTLE is to make a rapid succession of short sharp noises. How to use rattle in a sentence. Synonym Discussion of Rattle.</span>
-        <span class="row-tail"></span>
-      </div></a></li>
       <li><a href="https://github.com/anthropics/rattle/tree/main" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">GitHub - anthropics/rattle</span>
         <span class="row-desc">User pain · Rattle is a Rust-like, dependently-typed language with the following goals: Correctness: Rattle enables end-to-end verification of general-purpose programs, all the way down to their executable&#39;s bytes running on the target processor. It includes memory safety by default but scales up to functional correctness proofs of large systems, and it clearly states its assumptions on its environment ...</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://rattle.com/page/submissions/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">Regular Submission Guidelines - Rattle: Poetry</span>
+        <span class="row-desc">User pain · Regular Submission Guidelines Overview Rattle publishes unsolicited poetry and translations of poetry. Submissions are open year-round, always welcomed, and always free.</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://github.com/anthropics/rattle" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">rattle</span>
+        <span class="row-desc">Open-source signal · repository stars: 31,576</span>
+        <span class="row-tail">2026-12-17</span>
+      </div></a></li>
+      <li><a href="https://www.merriam-webster.com/dictionary/rattle" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">RATTLE Definition &amp; Meaning - Merriam-Webster</span>
+        <span class="row-desc">User pain · The meaning of RATTLE is to make a rapid succession of short sharp noises. How to use rattle in a sentence. Synonym Discussion of Rattle.</span>
         <span class="row-tail"></span>
       </div></a></li>
       <li><a href="https://rattle.togaware.com/index.html" target="_blank" rel="noopener"><div class="row-head desk-row">
@@ -246,7 +251,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1262 in AI + Dev →
+        1298 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -338,7 +343,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4297 cases · 178 business reads</span>
+    <span>4399 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-23</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

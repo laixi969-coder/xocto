@@ -462,3 +462,53 @@
     phone GPU, so users can start a conversation without a network and without handing sensitive text
     to a third-party server; Android users who are offline or handling sensitive material would therefore
     choose it, though no public user feedback yet confirms this motive.'
+- id: req-full-tensorfold-android-2026-12-23
+  project_slug: tensorfold-android
+  level: full
+  reviewed_at: '2026-12-23T02:58:47Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是断网或隐私敏感场景下 Android 用户仍要使用大模型对话的需求，痛点是云端对话依赖网络、按量计费且内容外传；公开仓库显示 Qwen4-35B-A3B 在手机 GPU
+      上本地推理、App 与引擎开源，交付路径可确定。此为工作流结构推理，尚无用户抱怨或采用数据。
+    evidence_ids:
+    - ev-bf8f6fb5d29dee4b
+    - ev-9be8d58924d1c1ae
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库显示 170 个收藏，说明开发者社区注意到该项目，但收藏不等于目标用户持续使用；未见 issue、讨论或评价说明谁在何种场景实际使用、替代了什么旧流程。
+    evidence_ids:
+    - ev-bf8f6fb5d29dee4b
+  - gate: model
+    status: insufficient
+    reason: App 为 AGPL-3.0、引擎为 Apache 2.0 的开源项目，未见定价页、付费主体或采购记录；钱可能来自个人捐赠、企业支持或托管服务，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-bf8f6fb5d29dee4b
+  - gate: truth
+    status: insufficient
+    reason: 公开材料只说明引擎支持 Vulkan 与模型在手机 GPU 运行，未见可复现的实测、部署文档或安全边界说明，无法核对 35B 模型在具体机型上的实际交付效果。
+    evidence_ids:
+    - ev-9be8d58924d1c1ae
+    - ev-bf8f6fb5d29dee4b
+  next_validation: 追踪 tensorfold-android 仓库的 issue、discussion 与 release notes，确认实际使用机型、离线对话的可复现实测结果及是否出现付费或企业支持路径。
+  market: ''
+  job: Android 用户在无网络、弱网或不便把内容上传云端的场景下，打开 TensorFold App 用语音或文字与本地运行的 Qwen4-35B 模型对话，完成问答、写作或整理等任务，全程数据不出设备。
+  job_en: Android users in offline, weak-network, or privacy-sensitive situations open the TensorFold
+    app to converse by voice or text with a Qwen4-35B model running locally on the phone GPU, completing
+    Q&A, drafting, or summarization tasks without data leaving the device.
+  pain: 公开材料显示产品把推理放在手机 GPU（Vulkan）本地完成、不依赖网络也不按量付费；据此推断，痛点在于云端对话在断网或弱网时不可用、按 token 计费，以及把敏感内容交给第三方服务器的顾虑。公开材料未给出用户抱怨或使用频率数据。
+  pain_en: Public materials show inference runs locally on the phone GPU via Vulkan with no network dependency
+    and no per-token billing; by inference, the pain is that cloud chat is unusable offline or on weak
+    networks, is metered per token, and requires sending sensitive content to third-party servers. Public
+    materials give no user complaints or usage-frequency data.
+  current_alternative: 公开材料未直接记录用户现有做法；按结构推断，替代方式是联网使用云端聊天应用（如通用 AI 助手），或干脆在无网时放弃使用 AI 助手。
+  current_alternative_en: Public materials do not directly record current user practice; by structural
+    inference, the alternative is using networked cloud chat apps (general AI assistants) or simply going
+    without an assistant when offline.
+  usage_reason: 推断：相较云端聊天，产品把模型权重与推理都放在手机本地，用户无需联网、无需按量付费即可对话，敏感内容不离开设备；因此断网环境或不愿上传内容的 Android 用户会在这些情况下选择它。该判断来自产品能力与任务结构，尚无用户反馈佐证。
+  usage_reason_en: 'Inference: compared with cloud chat, the product keeps model weights and inference
+    on the phone, so users can converse without network access or per-token billing and sensitive content
+    never leaves the device; Android users who are offline or unwilling to upload content would therefore
+    choose it in those situations. This rests on product capability and task structure, not user feedback.'

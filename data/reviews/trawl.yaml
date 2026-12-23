@@ -40,3 +40,47 @@
   usage_reason_en: 'Inference: it builds captcha and challenge handling into a self-hosted engine, removing
     the step of maintaining anti-scraping code in-house; data teams wanting self-deployed scraping would
     choose it when target sites block them.'
+- id: req-full-trawl-2026-12-23
+  project_slug: trawl
+  level: full
+  reviewed_at: '2026-12-23T02:58:57Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决验证码或挑战拦截导致采集中断的问题，但全部证据均为“trawl”的词典释义与维基百科捕鱼条目，没有任何产品说明、用户反馈或替代行为，无法确认痛点真实性与交付确定性。
+    evidence_ids:
+    - ev-7b9e7562f1d6a9c2
+    - ev-2e5783a5ba0a9647
+    - ev-dba233db56a98652
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 trawl 的官方仓库 README、部署文档与 issue 讨论，核对支持的挑战类型、自托管部署方式与合规说明。
+  market: ''
+  job: 数据团队在采集被验证码或挑战拦截的网页时，部署自托管抓取引擎完成页面获取并拿到可用于分析的数据。
+  job_en: When collecting pages blocked by captchas or challenges, data teams deploy a self-hosted scraping
+    engine to fetch the pages and obtain data usable for analysis.
+  pain: 公开证据中没有关于验证码拦截导致采集中断的用户反馈、issue 或案例；现有材料只解释了“trawl”一词的词典含义，无法确认痛点是否真实存在及其强度。
+  pain_en: No public evidence shows user complaints, issues, or cases about captcha blocking interrupting
+    collection; the materials only define the word 'trawl' and cannot confirm whether the pain is real
+    or how severe it is.
+  current_alternative: 公开材料未记录任何现有替代方式；按行业常识推断，团队可能用通用抓取框架自行处理反爬、采购商业抓取服务或人工获取页面，但这不是本项目证据。
+  current_alternative_en: Public materials record no current alternative; by general industry inference
+    teams may use general scraping frameworks, buy commercial scraping services, or fetch pages manually,
+    but this is not project evidence.
+  usage_reason: 推断：若产品确实把验证码与挑战处理内置到自托管引擎中，可省去团队自行维护反爬代码的步骤，需要自主部署抓取能力的数据团队会在目标站点拦截时选择它；但产品能力本身尚无公开材料佐证。
+  usage_reason_en: 'Inference: if the product truly builds captcha and challenge handling into a self-hosted
+    engine, it removes the step of maintaining anti-scraping code in-house, so data teams wanting self-deployed
+    scraping would choose it when target sites block them; however, the product capability itself is not
+    yet supported by public materials.'

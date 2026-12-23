@@ -346,3 +346,45 @@
   usage_reason_en: 'Inference: it fixes camera moves and cut points into two scenes with ready prompts
     that creators can adapt before generating, reducing blind retries; however, public materials do not
     explain how the plan connects to a generation model or show actual creator adoption.'
+- id: req-full-cpp-motion-guide-2026-12-23
+  project_slug: cpp-motion-guide
+  level: full
+  reviewed_at: '2026-12-23T02:53:31Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决 AI 视频生成前镜头运动与剪辑点难控制的问题，但公开材料只给出两个场景和 WHITEOUT 提示词的 C++ 起步项目，未说明规划如何接入生成模型、能否稳定交付可控镜头，也未提供创作者痛点或采用证据；结构上更像技术演示，刚性不足。
+    evidence_ids:
+    - ev-e4d77932461111e6
+    - ev-40302e52d68bbf13
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集该仓库的 README、issue/discussion 与发布说明，确认镜头规划如何接入具体 AI 视频生成模型，以及是否有创作者反馈实际使用。
+  market: ''
+  job: 视频创作者在调用 AI 视频生成模型前，需要先确定镜头如何运动、在哪里剪辑，再把这份规划交给生成模型出片。
+  job_en: Before calling an AI video generation model, a video creator needs to decide how the camera
+    moves and where to cut, then hand that plan to the generation model to produce footage.
+  pain: 直接写提示词生成时，镜头运动和剪辑点难以控制，往往要反复生成、挑片、重来；公开材料只说明产品试图把规划前置，未提供创作者抱怨或采用证据。
+  pain_en: When generating directly from prompts, camera moves and cut points are hard to control, forcing
+    repeated generation and selection; public materials only state that the product tries to front-load
+    planning, without creator complaints or adoption evidence.
+  current_alternative: 创作者目前多靠手写提示词、在生成工具里反复试错，或用通用剪辑软件手动排镜头；公开材料未说明该 C++ 起步项目相较这些旧做法的实际替代优势。
+  current_alternative_en: Creators currently hand-write prompts, iterate by trial and error inside generation
+    tools, or manually arrange shots in general editing software; public materials do not show how this
+    C++ starter actually improves on those alternatives.
+  usage_reason: 推断：它把镜头运动与剪辑点固化成两个场景和现成提示词，创作者可在此基础上改规划再生成，减少盲试；但公开材料未说明规划结果如何接入生成模型，也未显示创作者实际采用。
+  usage_reason_en: 'Inference: it fixes camera moves and cut points into two scenes with ready prompts
+    that creators can adapt before generating, reducing blind retries; however, public materials do not
+    explain how the plan connects to a generation model or show actual creator adoption.'

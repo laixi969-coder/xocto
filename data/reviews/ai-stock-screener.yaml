@@ -184,3 +184,50 @@
     directly by an MCP server or agent skill, removing the manual rebuild-and-export step, so independent
     investors and small research teams who repeatedly adjust factor definitions would choose it when iterating
     strategies.'
+- id: req-full-ai-stock-screener-2026-12-23
+  project_slug: ai-stock-screener
+  level: full
+  reviewed_at: '2026-12-23T02:51:58Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决自定义因子筛选美股的需求，痛点是把条件手工搭在券商筛选器或表格里难以复用与版本管理；旧流程清晰，属工作流结构推理，尚无用户口述佐证。
+    evidence_ids:
+    - ev-f414d4de10265981
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星数从160升至415只说明开发者关注度上升，没有用户反馈、issue 讨论或采用记录，无法判断是否形成使用共识。
+    evidence_ids:
+    - ev-f414d4de10265981
+    - ev-3fc2d651d62d49d2
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径，买方可能是个人投资者或小型投研团队，这是判断而非已验证事实；中文生态未发现对应供给。
+    evidence_ids:
+    - ev-f414d4de10265981
+    - ev-c8f01ceff2d9f870
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明数据来源、筛选口径与结果可复现性，YAML 策略能否确定性交付候选清单尚不清楚。
+    evidence_ids:
+    - ev-f414d4de10265981
+  next_validation: 收集该仓库 README 与 issue/discussion，确认数据来源、筛选口径及是否有用户报告实际筛选结果。
+  market: ''
+  job: 个人投资者或量化研究者在筛选美股标的时，把自定的因子条件写成 YAML 策略，交给工具或接入的 AI 代理执行筛选，拿到符合条件的候选股票清单。
+  job_en: Individual investors or quant researchers screening US equities write their own factor conditions
+    as YAML strategies, have the tool or an attached AI agent run the screen, and receive a candidate
+    stock list.
+  pain: 自选因子筛选通常要在券商筛选器或表格里手工搭条件、反复导出比对，条件一多就难以复用、版本管理和交给代理执行；公开材料只给出产品形态，痛点属工作流推理。
+  pain_en: Custom factor screening usually means hand-building conditions in broker screeners or spreadsheets
+    and repeatedly exporting to compare; once conditions multiply they are hard to reuse, version, or
+    hand to an agent. The pain is a workflow inference from the product form, not user testimony.
+  current_alternative: 券商自带筛选器、Excel 手工筛选，或自己写脚本调用行情与基本面数据接口。
+  current_alternative_en: Broker-provided screeners, manual filtering in Excel, or self-written scripts
+    calling market and fundamental data APIs.
+  usage_reason: 推断：把筛选条件写成可版本化的 YAML 策略并由 MCP 服务或代理直接执行，省去在表格里手工搭条件、导出再比对的一步，适合需要反复调整因子口径的独立投资者和小型投研团队；尚无用户反馈证实这一选择。
+  usage_reason_en: 'Inference: writing conditions as versionable YAML strategies and letting an MCP server
+    or agent execute them removes the manual step of building conditions in spreadsheets and exporting
+    to compare, which suits independent investors and small research teams who repeatedly adjust factor
+    definitions; no user feedback yet confirms this choice.'

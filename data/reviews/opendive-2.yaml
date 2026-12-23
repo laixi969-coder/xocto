@@ -147,3 +147,53 @@
     and scrolling, removing the step of locating each control and retyping; this appeals to macOS users
     wanting to finish small cross-app tasks by voice, though public materials give no task success rate
     or user feedback.'
+- id: req-full-opendive-2-2026-12-23
+  project_slug: opendive-2
+  level: full
+  reviewed_at: '2026-12-23T02:56:50Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决桌面多步操作需手动逐步点击、切换应用的需求，痛点是重复定位控件与跨应用切换；公开材料显示代理可打开应用、输入、滚动、拖拽，停顿即发送，属工作流结构推理，尚无用户反馈佐证痛点强度。
+    evidence_ids:
+    - ev-426697b263bedeb5
+    - ev-658f99ff22786a87
+    - ev-b8d07afc36734a5b
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料仅有产品说明与仓库自述，未提供用户评价、客户案例或持续使用数据；仓库提示原型直连 Gemini Live 且需在旁监督，采用共识尚未形成。
+    evidence_ids:
+    - ev-658f99ff22786a87
+    - ev-9d3b1006de6e2426
+  - gate: model
+    status: insufficient
+    reason: 材料称免费开源、无需 API 密钥，但未披露定价、付费路径或商业交付方式；钱可能来自开源赞助或后续商业版，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-2556f1458fd3ffb3
+    - ev-c4effe956797b8cc
+  - gate: truth
+    status: challenged
+    reason: 仓库明确提示代理会在真实桌面点击和输入、需用户看着它工作，但未说明受约束操作的确认机制、失败回滚与人工边界，交付确定性无法核对。
+    evidence_ids:
+    - ev-658f99ff22786a87
+    - ev-9d3b1006de6e2426
+  next_validation: 追踪 OpenDive 仓库 README 与 issue/discussion 中关于权限确认、失败回滚和人工边界的说明，以及可复现的任务演示或用户反馈。
+  market: ''
+  job: macOS 用户在桌面处理跨应用的多步操作时（如打开文件夹、在网页或应用里输入、滚动、拖拽），用语音说出目标，让代理代为点击、输入和滚动，完成一项具体任务。
+  job_en: A macOS user handling multi-step cross-app desktop work (opening folders, typing, scrolling,
+    dragging in web or native apps) speaks the goal aloud and lets an agent click, type and scroll to
+    finish a specific task.
+  pain: 公开材料只说明代理能点击、输入、滚动和拖拽，并提示“它会在真实桌面上点击和输入，请看着它工作”，未给出哪类重复操作最耗时或最易出错，痛点强度属于结构推理而非用户反馈。
+  pain_en: Public materials only state the agent can click, type, scroll and drag, and warn that it clicks
+    and types on the real desktop so users should watch it; they do not identify which repetitive operations
+    are most costly or error-prone, so pain intensity is a structural inference, not user feedback.
+  current_alternative: 用户目前靠手动在应用间切换、键盘快捷键、脚本或 RPA 完成同样的多步界面操作；材料未说明 OpenDive 具体替代其中哪一步。
+  current_alternative_en: Users currently switch between apps manually, use keyboard shortcuts, scripts
+    or RPA for the same multi-step interface work; the materials do not say which step OpenDive replaces.
+  usage_reason: 推断：相较手动逐步点击和切换窗口，用户只需说出目标、停顿即发送，代理直接执行点击、输入和滚动，省去逐步定位控件与切换应用的动作；因此处理跨应用多步操作、且愿意在旁监督的用户会在这种情况下选择它。
+  usage_reason_en: 'Inference: instead of clicking step by step and switching windows, the user states
+    the goal and pauses to send, and the agent performs the clicks, typing and scrolling, removing the
+    need to locate controls and switch apps; users doing multi-step cross-app work who are willing to
+    supervise would choose it in that situation.'

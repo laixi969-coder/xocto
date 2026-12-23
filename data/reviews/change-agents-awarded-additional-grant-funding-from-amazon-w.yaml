@@ -39,3 +39,46 @@
   usage_reason: 材料未说明产品通过什么具体动作减少哪一步负担，无法判断用户为何选择它；仅凭融资与发布消息不足以形成使用理由。
   usage_reason_en: The material does not explain which concrete step the product removes or improves,
     so why users would choose it cannot be judged; funding and launch news alone do not form a usage reason.
+- id: req-full-change-agents-awarded-additional-grant-funding-from-amazon-w-2026-12-23
+  project_slug: change-agents-awarded-additional-grant-funding-from-amazon-w
+  level: full
+  reviewed_at: '2026-12-23T02:52:50Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 只知道是代理式视频工作室，未说明处理什么素材、完成哪一步、交付什么成片，痛点与旧流程无法还原，连需求与痛点都写不具体。
+    evidence_ids:
+    - ev-fdd96f4616a34e19
+    - ev-bda4da143f4d860e
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 Change Agents 的官网定价、客户案例、公开部署文档及 issue/discussion，补足价值闸门证据。
+  market: ''
+  job: 内容团队在需要快速产出视频时，用代理式视频工作室把素材整理成成片；但公开材料未说明接收何种素材、执行哪些步骤、交付何种成片，任务链条无法还原。
+  job_en: Content teams use an agentic video studio to turn source material into finished video when they
+    need fast output; however, public material does not state what inputs it accepts, which steps it performs,
+    or what finished output it delivers, so the task chain cannot be reconstructed.
+  pain: 公开材料只给出“快速产出视频”的笼统说法，未指出视频制作中哪一步最耗时或最痛苦，也没有用户抱怨、工作流描述或客户案例支撑痛点强度。
+  pain_en: Public material offers only the vague claim of 'fast video output' and does not identify which
+    step of video production is most time-consuming or painful; there are no user complaints, workflow
+    descriptions, or customer cases supporting pain intensity.
+  current_alternative: 材料未提及现有替代方式；人工剪辑、通用视频生成工具或外包制作都只是推断，没有公开证据说明内容团队目前如何绕过这一环节。
+  current_alternative_en: The material mentions no current alternative; manual editing, general video
+    generation tools, or outsourced production are only inferences, with no public evidence of how content
+    teams currently work around this step.
+  usage_reason: 材料未说明产品通过什么具体动作减少哪一步负担或改善哪项可核对结果，仅凭 AWS 资助与发布消息无法形成使用理由；用户为何选择它目前无法判断。
+  usage_reason_en: The material does not explain which concrete step the product removes or which checkable
+    result it improves, so funding and launch news alone cannot form a usage reason; why users would choose
+    it cannot currently be judged.

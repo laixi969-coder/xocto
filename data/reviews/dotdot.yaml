@@ -420,3 +420,54 @@
   usage_reason_en: 'Inference: versus buying new hardware or assembling a board, users flash a single
     Rust binary to turn an existing Echo Dot into a backend-swappable voice satellite, skipping purchase
     and hardware assembly; suited to hobbyists with an idle device willing to flash manually.'
+- id: req-full-dotdot-2026-12-23
+  project_slug: dotdot
+  level: full
+  reviewed_at: '2026-12-23T02:54:05Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的需求是让停更的 2nd-gen Echo Dot 重新成为可接入自选语音 AI 后端的家庭语音输入点；痛点是设备被厂商语音栈锁定、闲置或需另购硬件。公开事实仅说明产品能力与停更背景，痛点刚性与不采用代价属工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-f7db953a275eec34
+    - ev-bdc5bb55ba367607
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从 100 增至 108，说明社区持续关注，但收藏与关注只反映注意力，不能证明目标用户已持续使用或形成共识；公开材料缺少 issue、讨论或部署反馈来显示谁在何种场景实际采用。
+    evidence_ids:
+    - ev-f7db953a275eec34
+    - ev-bdc5bb55ba367607
+  - gate: model
+    status: insufficient
+    reason: 这是开源单二进制项目，公开材料未见定价、赞助或商业授权信息；可能的付费方是硬件改造爱好者或语音 AI 栈厂商，但属判断而非已验证事实，缺少可核对的收入路径。
+    evidence_ids:
+    - ev-f7db953a275eec34
+  - gate: truth
+    status: insufficient
+    reason: 产品承诺把 Echo Dot 变为可换后端的语音卫星，但刷机与 Wi-Fi 配置仍需用户手动完成，公开材料未给出可复现的部署文档、成功率或安全边界说明，交付确定性尚缺证据。
+    evidence_ids:
+    - ev-f7db953a275eec34
+    - ev-bdc5bb55ba367607
+  next_validation: 追踪 dotdot 仓库的 issue 与 discussion，收集实际部署反馈、刷机成功率与所替代的旧流程，作为交付确定性与持续使用的公开证据。
+  market: ''
+  job: 持有已停更的 2nd-gen Echo Dot 的家庭语音用户或 AI 硬件爱好者，在设备被亚马逊停止支持、无法接入自选语音 AI 后端的情况下，把闲置音箱刷成 Wi-Fi 语音卫星，接入
+    ChatGPT Dot 或开源语音栈，完成家庭语音输入。
+  job_en: A home voice user or AI hardware hobbyist holding a discontinued 2nd-gen Echo Dot, whose device
+    no longer receives Amazon support and cannot reach a self-chosen voice AI backend, flashes it into
+    a Wi-Fi voice satellite for ChatGPT Dot or an open voice stack to get home voice input.
+  pain: 公开事实是 2nd-gen Echo Dot 已停更、只能走亚马逊语音服务；结构推理：用户手里的硬件因此变成无法接入自选 AI 后端的闲置设备，要么继续被锁定在厂商语音栈，要么另购新硬件。
+  pain_en: 'Public fact: the 2nd-gen Echo Dot is discontinued and tied to Amazon''s voice service. Structural
+    inference: the hardware becomes an idle device that cannot reach a self-chosen AI backend, leaving
+    users locked into the vendor stack or forced to buy new hardware.'
+  current_alternative: 公开材料未给出用户现有做法的直接证据；结构推理下的替代是继续用亚马逊原厂语音服务、另购支持自定义后端的语音硬件，或自行拼装树莓派等语音终端。
+  current_alternative_en: Public materials give no direct evidence of current user practice; the structural
+    alternatives are staying on Amazon's native voice service, buying new hardware that supports custom
+    backends, or assembling a Raspberry Pi-style voice terminal by hand.
+  usage_reason: 推断：相较自行拼装语音终端或另购硬件，dotdot 以单个 Rust 二进制把已刷 postmarketOS/Nura 的 Echo Dot 直接变成可换后端的 Wi-Fi
+    语音卫星，省去自建语音输入端的硬件与集成步骤；持有停更 Echo Dot 且想接自选 AI 栈的用户会因此选择它。
+  usage_reason_en: 'Inference: versus hand-assembling a voice terminal or buying new hardware, dotdot
+    turns an Echo Dot already running postmarketOS/Nura into a backend-swappable Wi-Fi voice satellite
+    via a single Rust binary, removing the hardware and integration steps of building a voice input endpoint;
+    users holding a discontinued Echo Dot who want a self-chosen AI stack would pick it for that reason.'

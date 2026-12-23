@@ -83,30 +83,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-22</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-23</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>团队通常用设计工具手工绘图、套用零散模板，或让 AI 输出代码后再人工修改。</dd></div>
+      <div><dt>替代了什么</dt><dd>团队通常在设计工具中手工绘图、套用零散模板，或让 AI 输出图表代码后再人工修改；公开材料未提供这些替代方式的用户反馈。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是 AI 代理开始调用本地模板库生成可编辑的出版级图表，而非只输出文本。切入可面向需要统一图表规范的内容团队或咨询报告制作方，按模板库或渲染次数收费，避免做通用绘图工具。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较让 AI 自由生成图表再人工修图，svgdiagram 用固定模板库从 JSON 本地渲染，减少样式返工和不可编辑的问题，适合需要统一图表规范的内容团队。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集 svgdiagram 的官方文档或可复现实测，核验 JSON 输入到 SVG 输出的模板覆盖与渲染质量。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较让 AI 自由生成图表再人工修图，svgdiagram 通过固定模板库从 JSON 本地渲染，减少样式返工和不可编辑的问题；需要统一图表规范的内容团队会在批量制作报告图表时选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集 svgdiagram 官方文档或可复现实测，核验 JSON 输入到 SVG 输出的模板覆盖、渲染质量与人工确认流程。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>内容或产品团队在制作报告、文档中的图表时，把结构化数据交给 AI 代理，需要得到样式统一、可编辑的 SVG 图表文件。</p>
-      <p>公开材料只说明产品提供 1,073 个 SVG 模板和本地渲染能力，未直接记录用户抱怨；结构推理是：让 AI 自由生成图表常出现样式不统一、不可编辑或需反复调整，人工重绘又耗时。</p>
+      <p>内容或产品团队在制作报告、文档或演示材料时，需要把结构化数据或图表描述交给 AI 代理，生成样式统一、可编辑的 SVG 图表并嵌入文档。</p>
+      <p>公开材料只说明产品提供 1,073 个 SVG 模板和本地渲染能力，未直接记录用户痛点；结构推理是：让 AI 自由生成图表容易出现样式不统一、不可编辑或需反复返工，人工在绘图工具中重绘又耗时。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决 AI 生成图表样式不统一、不可编辑和人工重绘的问题；公开材料显示其以 1,073 个 SVG 模板从 JSON 本地渲染，交付物明确，价值结构成立，但痛点强度属工作流推理。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较让 AI 自由生成图表再人工修图，svgdiagram 用固定模板库从 JSON 本地渲染，减少样式返工和不可编辑的问题，适合需要统一图表规范的内容团队。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集 svgdiagram 的官方文档或可复现实测，核验 JSON 输入到 SVG 输出的模板覆盖与渲染质量。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决内容团队让 AI 生成图表时样式不统一、不可编辑和人工重绘的问题；公开材料显示 1,073 个 SVG 模板及本地 JSON 渲染，交付路径可确定，但痛点强度属工作流结构推理。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较让 AI 自由生成图表再人工修图，svgdiagram 通过固定模板库从 JSON 本地渲染，减少样式返工和不可编辑的问题；需要统一图表规范的内容团队会在批量制作报告图表时选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集 svgdiagram 官方文档或可复现实测，核验 JSON 输入到 SVG 输出的模板覆盖、渲染质量与人工确认流程。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -114,28 +114,40 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决 AI 生成图表样式不统一、不可编辑和人工重绘的问题；公开材料显示其以 1,073 个 SVG 模板从 JSON 本地渲染，交付物明确，价值结构成立，但痛点强度属工作流推理。</p>
+          <p>它解决内容团队让 AI 生成图表时样式不统一、不可编辑和人工重绘的问题；公开材料显示 1,073 个 SVG 模板及本地 JSON 渲染，交付路径可确定，但痛点强度属工作流结构推理。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://svgdiagram.ai" target="_blank" rel="noopener">svgdiagram · 2026-12-15 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库星标从 87 增至 232 只反映开发者关注度，缺少内容团队或报告制作方的使用反馈、客户案例与持续采用证据，无法判断共识是否形成。</p>
+          <p>仓库星标从 87 增至 265 只说明开发者关注度上升，不能证明内容团队持续采用；缺少用户反馈、客户案例或重复使用证据。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://svgdiagram.ai" target="_blank" rel="noopener">svgdiagram · 2026-12-15 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源项目未披露模板库授权、渲染次数或订阅定价，付费路径尚不明确；可能来自 to B 团队订阅或 to C 开发者付费，这是判断而非已验证事实。</p>
+          <p>公开材料未披露模板库授权、渲染次数或订阅定价，付费路径尚不明确；可能面向使用 CLI、MCP 或 SDK 的开发者团队收费，但这是判断而非已验证事实。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://svgdiagram.ai" target="_blank" rel="noopener">svgdiagram · 2026-12-15 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>本地渲染与模板能力有说明，但缺少可复现实测验证输出质量、模板覆盖与人工确认边界，承诺能否确定性交付尚未核验。</p>
+          <p>公开材料说明本地渲染与模板能力，但缺少可复现实测验证 JSON 到 SVG 的输出质量、模板覆盖和人工确认边界。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://svgdiagram.ai" target="_blank" rel="noopener">svgdiagram · 2026-12-15 ↗</a>
+          </div>
         </article>
       </div>
     </details>
@@ -158,7 +170,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-22。未发现仅限该覆盖范围。 · 2026-12-22</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-23。未发现仅限该覆盖范围。 · 2026-12-23</p>
       </div>
     </div>
   </section>
@@ -227,7 +239,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%88%9B%E4%BD%9C">
-        AI + 创作 共 515 个 →
+        AI + 创作 共 526 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +331,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4297 个案例 · 178 份生意判断</span>
+    <span>4399 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-23</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

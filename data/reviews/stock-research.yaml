@@ -129,3 +129,50 @@
   usage_reason_en: 'Inference: the agent skills turn scattered materials directly into analysis, removing
     the manual aggregation step; whether outputs are verifiable enough for real trading decisions lacks
     public evidence.'
+- id: req-full-stock-research-2026-12-23
+  project_slug: stock-research
+  level: full
+  reviewed_at: '2026-12-23T02:58:22Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决个人投资者把行情、财报与期权材料整理成可比较结论的需求，痛点是材料分散、手工汇总耗时且口径易错；旧流程与输入材料可由公开说明还原，属工作流结构推理，尚无用户抱怨或案例佐证。
+    evidence_ids:
+    - ev-d9852cfa9c976832
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星数从 396 升至 521 只说明开发者关注度上升，未提供用户评价、客户案例或持续使用证据，无法判断是否形成稳定采用。
+    evidence_ids:
+    - ev-d9852cfa9c976832
+    - ev-dbf825369be1551e
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径，买方可能是个人投资者、投研团队或赞助方，这是判断而非已验证事实；中文生态检索亦未发现相关供给。
+    evidence_ids:
+    - ev-d9852cfa9c976832
+    - ev-4ed8cf586de1a136
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明数据来源、计算口径与人工复核边界，分析结论能否确定性交付、是否贴近投资研究的第一性目标尚不清楚。
+    evidence_ids:
+    - ev-d9852cfa9c976832
+  next_validation: 追踪该仓库 README 与文档是否披露数据来源、分析口径、人工复核要求及 issue 中的用户反馈。
+  market: ''
+  job: 个人投资者在筛选股票或研究期权时，把行情、财报与期权链等材料交给开源代理技能，得到可比较的分析结论，用于判断是否买入、持有或调整仓位。
+  job_en: Individual investors screening stocks or researching options hand market data, financial reports
+    and options chains to open-source agent skills to obtain comparable analysis for buy, hold or position
+    decisions.
+  pain: 公开材料只说明项目提供股票分析、期权研究与财务研究技能；据此推断，个人投资者需在券商终端、财报与期权链之间反复切换并手工汇总，口径不一致且耗时，但缺少用户抱怨或案例直接佐证。
+  pain_en: Public material only states the project offers stock, options and financial research skills;
+    by inference, individual investors must switch among brokerage terminals, filings and options chains
+    and aggregate by hand, with inconsistent definitions and time cost, though no user complaints or cases
+    directly confirm this.
+  current_alternative: 投资者通常用券商终端、Excel 表格、财经网站与搜索引擎自行拼凑研究材料，或直接依赖券商研报与社区观点。
+  current_alternative_en: Investors typically piece research together with brokerage terminals, spreadsheets,
+    finance sites and search engines, or rely on broker research and community commentary.
+  usage_reason: 推断：代理技能把分散的行情与财务材料直接转成结构化分析结论，减少手工汇总与口径对齐这一步；但结论是否可核对、是否适合真实交易决策尚无公开证据。
+  usage_reason_en: 'Inference: the agent skills turn scattered market and financial materials directly
+    into structured analysis, removing the manual aggregation and definition-alignment step; whether outputs
+    are verifiable enough for real trading decisions lacks public evidence.'
