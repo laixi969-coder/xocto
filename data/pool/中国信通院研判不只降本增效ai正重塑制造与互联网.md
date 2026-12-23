@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMijAFBVV95cUxOa2hhQ1JJSG9B
 summary: 中国信通院研判：不只降本增效，AI正重塑制造与互联网 21财经
 first_seen: '2026-12-23T02:21:59Z'
 last_seen: '2026-12-23T02:21:59Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

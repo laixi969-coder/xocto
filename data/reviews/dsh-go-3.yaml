@@ -1,0 +1,42 @@
+- id: req-initial-dsh-go-3-2026-12-23
+  project_slug: dsh-go-3
+  level: initial
+  reviewed_at: '2026-12-23T02:21:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决长时编码会话在开发者离开电脑后无法确认或推进的痛点，旧做法是守在电脑前或远程桌面连回整机。
+    evidence_ids:
+    - ev-150a2c2f5ca96df6
+  - gate: consensus
+    status: insufficient
+    reason: 仓库有 464 个星标，说明有关注，但没有用户反馈或采用案例证明开发者已把它用于日常会话接管。
+    evidence_ids:
+    - ev-150a2c2f5ca96df6
+  - gate: model
+    status: insufficient
+    reason: 开源项目，可能的付费方是使用 DSH 的团队或企业私有部署，但材料未披露任何收费或采购路径，这是判断而非事实。
+    evidence_ids:
+    - ev-150a2c2f5ca96df6
+  - gate: truth
+    status: insufficient
+    reason: 远程控制涉及电脑端权限与安全边界，材料未说明连接方式、鉴权与人工确认机制，交付确定性仍待核验。
+    evidence_ids:
+    - ev-150a2c2f5ca96df6
+  next_validation: 收集 dsh-go 仓库的 README 与 issue，核验远程连接方式、鉴权机制以及是否有用户报告实际接管会话的使用情况。
+  market: ''
+  job: 开发者在离开电脑时，用手机查看或接管电脑上正在运行的 DSH 编码会话，处理需要确认或继续推进的任务。
+  job_en: Developers away from their computer use a phone to view or take over a running DSH coding session
+    and handle tasks that need confirmation or continuation.
+  pain: 长时编码会话需要人工确认或继续推进时，人一旦离开电脑就被卡住，只能回到工位或放弃等待。
+  pain_en: When a long coding session needs human confirmation or continuation, leaving the computer blocks
+    progress; the developer must return to the desk or abandon the wait.
+  current_alternative: 留在电脑前等待，或远程桌面连回整台电脑再操作终端。
+  current_alternative_en: Stay at the computer and wait, or use remote desktop to connect to the whole
+    machine and operate the terminal.
+  usage_reason: 推断：相较远程桌面连回整台电脑，dsh-go 直接把手机接到 DSH 会话，减少打开整机桌面再找终端窗口的步骤，因此经常让编码代理长时间运行的开发者会在离开工位时选择它。
+  usage_reason_en: 'Inference: compared with remote desktop to the whole machine, dsh-go connects the
+    phone directly to the DSH session, removing the step of opening a full desktop and locating the terminal
+    window; developers who run coding agents for long periods would choose it when leaving their desk.'

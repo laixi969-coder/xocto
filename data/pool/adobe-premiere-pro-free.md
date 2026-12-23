@@ -23,7 +23,7 @@ summary: Adobe Premiere Pro Free is an industry-standard non-linear video editin
   advanced color grading, and professional audio mastering workflows.
 first_seen: '2026-12-23T02:21:15Z'
 last_seen: '2026-12-23T02:21:15Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

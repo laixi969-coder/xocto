@@ -1,0 +1,42 @@
+- id: req-initial-vizbin-2026-12-23
+  project_slug: vizbin
+  level: initial
+  reviewed_at: '2026-12-23T02:21:10Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决无文档格式难以观察和恢复数据的问题，价值结构成立；实际恢复能力和 AI 作用仍待核验。
+    evidence_ids:
+    - ev-cf59e675b988c133
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有项目说明和少量社区关注，没有用户反馈、采用规模或持续使用证据。
+    evidence_ids:
+    - ev-cf59e675b988c133
+  - gate: model
+    status: insufficient
+    reason: 开源项目可能通过企业支持或数据恢复服务收费，但公开材料未披露定价和付费路径。
+    evidence_ids:
+    - ev-cf59e675b988c133
+  - gate: truth
+    status: insufficient
+    reason: 尚未核验 vizbin 能否稳定识别文件结构、恢复出可用数据，以及结果是否需要人工确认。
+    evidence_ids:
+    - ev-cf59e675b988c133
+  next_validation: 收集 vizbin 官方仓库的示例、文档和 issue，核验其可视化方式、AI 参与程度及可复现的数据恢复结果。
+  market: ''
+  job: 开发者在遇到无文档文件格式时，用 vizbin 查看二进制数据并尝试恢复其中的内容，完成格式分析和数据提取。
+  job_en: Developers encountering undocumented file formats use vizbin to inspect binary data and attempt
+    to recover content, completing format analysis and data extraction.
+  pain: 无文档格式缺少结构说明，开发者需要手工检查字节、猜测字段并反复试错，恢复数据耗时且容易遗漏。
+  pain_en: Undocumented formats lack structural descriptions, so developers manually inspect bytes, guess
+    fields, and iterate by trial and error, making recovery slow and error-prone.
+  current_alternative: 开发者通常使用十六进制编辑器、脚本和零散解析工具，再人工比对文件结构。
+  current_alternative_en: Developers typically use hex editors, scripts, and ad hoc parsing tools, then
+    compare file structures manually.
+  usage_reason: 推断：vizbin 把二进制内容转成可观察的视图，帮助开发者更快定位重复结构和异常片段，减少逐字节手工检查；因此处理遗留格式或损坏文件的人会在格式分析阶段选择它。
+  usage_reason_en: 'Inference: vizbin turns binary content into observable views, helping developers locate
+    repeated structures and anomalies faster and reducing byte-by-byte manual inspection; people handling
+    legacy or damaged files would choose it during format analysis.'

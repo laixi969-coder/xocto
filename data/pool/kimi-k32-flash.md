@@ -3,10 +3,10 @@ slug: kimi-k32-flash
 name: Kimi K3.2 Flash
 builder: tocariimaa
 category: ''
-summary_zh: Kimi 发布的 K3.2 Flash 模型，属于模型能力更新；价格、上下文长度与基准表现未在材料中披露。
+summary_zh: Kimi发布K3.2 Flash模型，属于模型层更新而非独立应用产品，具体能力与定价未在材料中披露。
 inspiration: ''
-summary_en: Kimi's K3.2 Flash is a model capability update; pricing, context length and benchmark performance
-  are not disclosed in the material.
+summary_en: Kimi released the K3.2 Flash model, a model-layer update rather than a standalone application;
+  its capabilities and pricing are not disclosed in the material.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -22,7 +22,7 @@ canonical_url: https://kimi.ai/blog/kimi-k3-2-flash
 summary: ''
 first_seen: '2026-12-22T03:20:31Z'
 last_seen: '2026-12-23T02:21:10Z'
-status: pending_filter
+status: market_context
 sources:
 - hackernews
 sightings:

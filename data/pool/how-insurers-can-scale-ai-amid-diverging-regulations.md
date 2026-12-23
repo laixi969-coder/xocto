@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMimgFBVV95cUxQb3pSYmtlUzRz
 summary: How insurers can scale AI amid diverging regulations EY
 first_seen: '2026-11-22T02:15:21Z'
 last_seen: '2026-12-23T02:21:59Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

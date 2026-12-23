@@ -1,0 +1,41 @@
+- id: req-initial-humania-insurance-expands-curantai-deployment-to-life-insura-2026-12-23
+  project_slug: humania-insurance-expands-curantai-deployment-to-life-insura
+  level: initial
+  reviewed_at: '2026-12-23T02:21:59Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决保险案件材料审核的重复人工核对问题，Humania 的二次部署表明该任务有实际使用场景。
+    evidence_ids:
+    - ev-8839ba3cdf8c6118
+  - gate: consensus
+    status: insufficient
+    reason: 仅有一家保险机构的扩展部署报道，缺少更多客户或使用规模证据。
+    evidence_ids:
+    - ev-8839ba3cdf8c6118
+  - gate: model
+    status: insufficient
+    reason: 材料未披露定价、合同金额或收费方式，买方为保险机构但付费路径未核验。
+    evidence_ids:
+    - ev-8839ba3cdf8c6118
+  - gate: truth
+    status: insufficient
+    reason: 报道称残障险部署成功，但未给出可核对的结果指标或人工复核边界。
+    evidence_ids:
+    - ev-8839ba3cdf8c6118
+  next_validation: Curant.ai 或 Humania Insurance 官方发布的寿险部署案例，披露处理案件量、审核准确率或人工复核比例。
+  market: ''
+  job: 保险公司理赔与核保人员在处理残障险和寿险案件时，需要审阅大量案件材料并形成审核结论。
+  job_en: Insurance claims and underwriting staff reviewing disability and life insurance cases must examine
+    large case files and reach review conclusions.
+  pain: 案件材料多、审核环节重复，人工逐份核对耗时且易遗漏。
+  pain_en: Case files are voluminous and review steps repetitive, making manual checking slow and error-prone.
+  current_alternative: 由理赔人员人工审阅材料，或使用传统规则系统与内部流程工具。
+  current_alternative_en: Claims staff manually review materials, or use traditional rules systems and
+    internal workflow tools.
+  usage_reason: 推断：若 Curant.ai 能自动读取案件材料并给出审核建议，可减少人工逐份核对的步骤；Humania 从残障险扩展到寿险的部署行为支持其被实际采用，但具体动作与效果未披露。
+  usage_reason_en: 'Inference: if Curant.ai reads case files and proposes review outcomes it can cut manual
+    checking; Humania''s expansion from disability to life insurance supports actual adoption, though
+    specific actions and results are undisclosed.'

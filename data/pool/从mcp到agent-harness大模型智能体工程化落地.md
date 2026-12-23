@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1Q2p1UE5YZVQ3
 summary: 从MCP到Agent Harness：大模型智能体工程化落地 CSDN
 first_seen: '2026-12-23T02:21:59Z'
 last_seen: '2026-12-23T02:21:59Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

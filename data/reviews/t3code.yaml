@@ -1,0 +1,45 @@
+- id: req-initial-t3code-2026-12-23
+  project_slug: t3code
+  level: initial
+  reviewed_at: '2026-12-23T02:21:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决编码代理长任务期间开发者离开工位就无法查看进度或继续指令的痛点，扫码接管运行中会话的交付路径清晰。
+    evidence_ids:
+    - ev-46ecac70fdcb8406
+  - gate: consensus
+    status: insufficient
+    reason: 仓库 459 星、8 个分叉只反映关注度，缺少用户反馈或重复使用证据，无法判断共识。
+    evidence_ids:
+    - ev-46ecac70fdcb8406
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露任何付费路径，买方与收费方式不明。
+    evidence_ids:
+    - ev-46ecac70fdcb8406
+  - gate: truth
+    status: insufficient
+    reason: 云端终端涉及会话接管与权限，公开材料未说明安全边界与人工确认机制。
+    evidence_ids:
+    - ev-46ecac70fdcb8406
+  next_validation: 收集 t3code 仓库的 issue 或讨论，确认部署方式、会话接管的安全边界与用户实际使用反馈。
+  market: ''
+  job: 开发者在离开电脑或需要从另一台设备继续时，用手机或任意电脑扫码配对，接管正在运行的 Claude Code / Codex 会话并继续下达编码任务。
+  job_en: Developers away from their computer or needing to continue from another device scan to pair
+    with a phone or any computer, take over a running Claude Code / Codex session, and keep issuing coding
+    tasks.
+  pain: 编码代理的长任务运行期间，开发者离开工位就无法查看进度或继续指令，只能等回到电脑前，任务可能空转或中断。
+  pain_en: While a coding agent runs a long task, developers who leave their desk cannot check progress
+    or issue further instructions and must wait until back at the computer, during which the task may
+    idle or stall.
+  current_alternative: 开发者目前多留在电脑前等待，或通过远程桌面、SSH 连接本机终端。
+  current_alternative_en: Developers currently mostly stay at the computer waiting, or connect to the
+    local terminal via remote desktop or SSH.
+  usage_reason: 推断：相较远程桌面或 SSH 需要保持本机在线并手动配置，t3code 用扫码配对在 30 秒内接管运行中的会话，省去连接配置这一步，因此会在离开工位仍需盯住长任务时选择它；尚无用户反馈证实这一动机。
+  usage_reason_en: 'Inference: compared with remote desktop or SSH, which require the local machine to
+    stay online and manual setup, t3code uses scan-to-pair to take over a running session within 30 seconds,
+    removing the connection setup step, so developers would choose it when away from their desk but still
+    watching long tasks; no user feedback yet confirms this motive.'

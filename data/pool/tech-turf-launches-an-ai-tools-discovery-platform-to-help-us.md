@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMizgFBVV95cUxPaDdmc0tlU1Bm
 summary: Tech Turf Launches an AI Tools Discovery Platform to Help Users Find the Right AI Software Issuewire
 first_seen: '2026-12-23T02:21:59Z'
 last_seen: '2026-12-23T02:21:59Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

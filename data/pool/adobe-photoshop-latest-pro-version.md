@@ -23,7 +23,7 @@ summary: Adobe Photoshop Latest Pro Version is an industry-standard raster graph
   layer editing, and advanced color grading workflows.
 first_seen: '2026-12-23T02:21:15Z'
 last_seen: '2026-12-23T02:21:15Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

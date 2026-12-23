@@ -1,0 +1,43 @@
+- id: req-initial-comentr-2026-12-23
+  project_slug: comentr
+  level: initial
+  reviewed_at: '2026-12-23T02:21:10Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它解决的是上线前 XSS 审计被模型拒绝、拿不到结果的问题，痛点具体；但 Comentr 自身是否提供审计交付未说明。
+    evidence_ids:
+    - ev-e64df1519ed1209c
+  - gate: consensus
+    status: insufficient
+    reason: 仅见一条用户帖子与社区讨论，缺少采用规模或持续使用证据。
+    evidence_ids:
+    - ev-b8cc59b3e6cf0440
+    - ev-e64df1519ed1209c
+  - gate: model
+    status: insufficient
+    reason: 材料未披露定价、买方或收费方式，无法判断钱从哪来。
+    evidence_ids:
+    - ev-b8cc59b3e6cf0440
+  - gate: truth
+    status: insufficient
+    reason: 未说明审计结果如何核验、人工确认边界与责任归属。
+    evidence_ids:
+    - ev-e64df1519ed1209c
+  next_validation: 收集 Comentr 官方页面或定价页，确认其是否提供 XSS 审计交付及收费方式。
+  market: ''
+  job: 开发者在自有网站上线前，把代码交给 AI 做 XSS 安全审计，并拿到可复核的漏洞清单。
+  job_en: Developers run an XSS security audit on their own website before launch, handing code to AI
+    and receiving a reviewable vulnerability list.
+  pain: 用户称 Claude 在未获“Defense Access”时无法完成审计，说明通用模型会在高责任安全任务上拒绝交付，用户拿不到结果。
+  pain_en: A user reports Claude would not finish the audit without 'Defense Access', showing general
+    models can refuse high-liability security work and leave users without a result.
+  current_alternative: 直接向通用对话模型提问，或使用传统扫描工具与人工安全测试。
+  current_alternative_en: Asking a general chat model directly, or using traditional scanners and manual
+    security testing.
+  usage_reason: 推断：若产品能对自有网站代码执行 XSS 审计并交付漏洞清单，用户可省去被模型拒绝后自行排查的一步；但 Comentr 是否提供该交付尚无材料支持。
+  usage_reason_en: 'Inference: if a product could run an XSS audit on a user''s own site code and deliver
+    a vulnerability list, users would skip the step of manually investigating after a model refusal; the
+    material does not show Comentr provides that deliverable.'

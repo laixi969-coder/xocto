@@ -1,11 +1,20 @@
 ---
 slug: 判断用不用你的软件agent-只需-500-个-token
-name: 判断用不用你的软件，Agent 只需 500 个 Token
+name: Agentic Engine Optimization
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: Google Cloud AI 工程总监 Addy Osmani 于 2026 年 4 月提出 AEO（Agentic Engine Optimization）概念，主张为 AI
+  Agent 优化产品文档与接口可达性：在页面开头 500 个 Token 内说明产品是什么、能做什么、如何开始，控制单页 Token 预算，发布 llms.txt 与 skill.md，并提供 Markdown
+  版本。该变化意味着软件产品的“用户”正从人类扩展到 Agent，文档结构与 API 设计直接影响 Agent 能否发现并调用产品，进而影响 AI 应用的集成成本与工具选择竞争；推断：对依赖品牌与销售关系的产品构成压力，对文档清晰的产品是利好。
 inspiration: ''
-summary_en: ''
+summary_en: 'In April 2026, Google Cloud AI engineering director Addy Osmani introduced AEO (Agentic Engine
+  Optimization), arguing that product documentation and API accessibility should be optimized for AI agents:
+  answer what the product is, what it does and how to start within the first 500 tokens, cap per-page
+  token budgets, publish llms.txt and skill.md, and expose Markdown versions. The shift means software
+  products now have agents as users, so documentation structure and API design directly determine whether
+  agents can discover and call a product, affecting integration cost and tool-selection competition for
+  AI applications; inference: this pressures products that rely on brand and sales relationships while
+  favoring those with clear documentation.'
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -78,7 +87,7 @@ summary: "作者｜宇航猿  \n  编辑｜靖宇  \n   \n 现在几乎每个�
   \ \n 这大概是最近十年来，对「什么是好产品」最安静、也最深刻的一次重新定义。 \n  *头图来源：audit-ia-act.eu  \n  本文为极客公园原创文章，转载请联系极客君微信 geekparkGO"
 first_seen: '2026-09-07T10:32:48Z'
 last_seen: '2026-09-07T15:53:16Z'
-status: pending_filter
+status: market_context
 sources:
 - marketfeeds
 sightings:
@@ -89,7 +98,7 @@ sightings:
   kind: news
 ---
 
-# 判断用不用你的软件，Agent 只需 500 个 Token
+# Agentic Engine Optimization
 
 作者｜宇航猿  
   编辑｜靖宇  

@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMie0FVX3lxTE9qLUN4ck9VdzBT
 summary: 'Fintech Review 2026: AI in Banking, Insurance and Credit Startuprad.io'
 first_seen: '2026-12-23T02:21:59Z'
 last_seen: '2026-12-23T02:21:59Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

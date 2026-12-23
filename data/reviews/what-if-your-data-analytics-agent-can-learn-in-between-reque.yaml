@@ -1,0 +1,45 @@
+- id: req-initial-what-if-your-data-analytics-agent-can-learn-in-between-reque-2026-12-23
+  project_slug: what-if-your-data-analytics-agent-can-learn-in-between-reque
+  level: initial
+  reviewed_at: '2026-12-23T02:21:51Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决数据团队自助查询数据仓库时反复踩坑、每次重查历史的问题，痛点具体且不采用就要重复报错与重试。
+    evidence_ids:
+    - ev-2f396517153a45e3
+  - gate: consensus
+    status: insufficient
+    reason: 材料只说明这是公司内部自用代理，没有外部采用、用户反馈或持续使用证据。
+    evidence_ids:
+    - ev-2f396517153a45e3
+  - gate: model
+    status: insufficient
+    reason: 未披露定价或付费路径；作为内部工具，买方与收费方式均未说明，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-2f396517153a45e3
+  - gate: truth
+    status: insufficient
+    reason: 官方称实验更准确且快三倍，但未给出可核对的评测口径与人工确认边界。
+    evidence_ids:
+    - ev-2f396517153a45e3
+  next_validation: 收集该代理的公开评测说明或部署文档，核对学习回路带来的准确率与耗时改善口径及人工确认环节。
+  market: ''
+  job: 公司内部的数据分析师或业务团队在需要自助查询数据仓库时，把自然语言问题交给代理，由它检索数据并返回查询与答案，同时复用团队历史查询中积累的经验。
+  job_en: Internal data analysts or business teams self-serving a data warehouse hand natural-language
+    questions to the agent, which retrieves data and returns queries and answers while reusing lessons
+    accumulated in the team's query history.
+  pain: 数据仓库查询依赖整理好的目录与上下文，但最有用的经验散落在日常查询和代理会话日志里，每次提问都要重新搜索数月历史，成本与耗时过高，同样的错误和重试反复出现。
+  pain_en: Warehouse querying depends on curated catalogs and context, yet the most useful lessons sit
+    in everyday queries and agent session logs; searching months of history for every question is too
+    costly and slow, and the same errors and retries recur.
+  current_alternative: 由分析师手工编写 SQL、翻查历史查询记录，或依赖整理过的数据目录与人工维护的上下文文档。
+  current_alternative_en: Analysts hand-writing SQL, digging through past query records, or relying on
+    curated data catalogs and manually maintained context documents.
+  usage_reason: 相较手工翻查历史查询与目录，代理在请求之间自动从查询记录和会话日志中提炼经验并生成上下文产物，省去每次重新搜索数月历史的步骤，减少重复报错与重试；推断，已有大量查询日志的数据团队会因此选择它。
+  usage_reason_en: Compared with manually digging through past queries and catalogs, the agent automatically
+    distills lessons from query records and session logs between requests and produces context artifacts,
+    removing the step of re-searching months of history each time and cutting repeated errors and retries;
+    inference, data teams with large query logs would choose it for this reason.

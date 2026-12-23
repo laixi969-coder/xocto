@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qVTdEcTE1V2Mz
 summary: AI模型应用成本优化：企业级用户的技术选型与自研策略 Baidu AI Cloud
 first_seen: '2026-12-23T02:21:59Z'
 last_seen: '2026-12-23T02:21:59Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

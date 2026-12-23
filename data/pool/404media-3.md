@@ -1,11 +1,15 @@
 ---
 slug: 404media-3
-name: 404media
+name: Proton
 builder: cdrnsf
 category: ''
-summary_zh: ''
+summary_zh: Proton 于 2026 年 10 月宣布将围绕 AI 对员工进行“重新面试”以决定岗位去留，随后其 CEO 在 10 月底取消了这一安排。该事件显示企业在推进 AI 改造时，人员评估与组织调整方式正成为争议焦点，可能影响
+  AI 在内部流程中的采用节奏与员工接受度。
 inspiration: ''
-summary_en: ''
+summary_en: In October 2026 Proton announced it would 're-interview' staff about AI to decide who keeps
+  their jobs, and its CEO canceled the plan later that month. The episode shows that how firms assess
+  staff during AI adoption is becoming contested, which may affect the pace of internal AI adoption and
+  employee acceptance.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -21,7 +25,7 @@ canonical_url: https://404media.co/proton-to-re-interview-staff-about-ai-to-see-
 summary: Proton to 'Re-Interview' Staff About AI to See Who Gets to Keep Their Job
 first_seen: '2026-10-27T01:29:46Z'
 last_seen: '2026-12-23T02:21:10Z'
-status: pending_filter
+status: market_context
 sources:
 - hackernews
 sightings:
@@ -55,7 +59,7 @@ sightings:
   kind: news
 ---
 
-# 404media
+# Proton
 
 Proton to 'Re-Interview' Staff About AI to See Who Gets to Keep Their Job
 

@@ -21,7 +21,7 @@ canonical_url: https://github.com/ClickHouse/libcBench
 summary: A benchmark for Libc string/memory functions
 first_seen: '2026-12-23T02:21:10Z'
 last_seen: '2026-12-23T02:21:10Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

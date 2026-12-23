@@ -32,7 +32,7 @@ summary: 'I arrived in Australia this week to spend Christmas with my family. Au
   you need to prove what'
 first_seen: '2026-12-23T02:21:52Z'
 last_seen: '2026-12-23T02:21:52Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

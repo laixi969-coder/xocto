@@ -1,0 +1,42 @@
+- id: req-initial-ox-2026-12-23
+  project_slug: ox
+  level: initial
+  reviewed_at: '2026-12-23T02:21:10Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决缺陷从文字描述到代码修复之间的复现与定位负担，旧做法是工单加开发者手工修改，结构上成立。
+    evidence_ids:
+    - ev-b6f8fe678793d0eb
+  - gate: consensus
+    status: insufficient
+    reason: 只有一句产品说明，没有用户反馈、案例或采用数据说明谁在用、为何留下。
+    evidence_ids:
+    - ev-b6f8fe678793d0eb
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与买方，可能是按仓库或按修复结果收费的团队工具，这是判断而非事实。
+    evidence_ids:
+    - ev-b6f8fe678793d0eb
+  - gate: truth
+    status: insufficient
+    reason: 未说明生成的拉取请求如何验证、失败如何处理以及人工确认边界，交付确定性无法核对。
+    evidence_ids:
+    - ev-b6f8fe678793d0eb
+  next_validation: 收集 ox 官方产品页或文档，查看其仓库接入方式、生成的拉取请求示例与人工确认流程。
+  market: ''
+  job: 非工程岗位的同事在发现产品缺陷时，用文字描述问题并提交，希望得到可直接审阅的代码修复。
+  job_en: Non-engineering colleagues who spot a product bug describe it in text and submit it, hoping
+    for a reviewable code fix.
+  pain: 缺陷从发现到修复要经过写工单、开发复现、定位代码、提交修改多步，报障人无法直接推动到代码层。
+  pain_en: A bug goes through ticket writing, developer reproduction, code location and a submitted change,
+    so the reporter cannot push it to the code layer directly.
+  current_alternative: 报障人提交工单或聊天消息，由开发者手工复现并修改代码。
+  current_alternative_en: Reporters file a ticket or chat message, and a developer manually reproduces
+    the bug and edits the code.
+  usage_reason: 推断：ox 把文字描述直接转成拉取请求，省去开发者先复现再定位代码的步骤，因此报障频繁但工程人手有限的中小团队会在缺陷进入排期前选择它。
+  usage_reason_en: 'Inference: ox turns a text description directly into a pull request, skipping the
+    developer''s reproduce-then-locate steps, so small teams with frequent bug reports and limited engineering
+    capacity would choose it before bugs enter the backlog.'

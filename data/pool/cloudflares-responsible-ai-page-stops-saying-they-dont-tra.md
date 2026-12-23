@@ -1,11 +1,16 @@
 ---
 slug: cloudflares-responsible-ai-page-stops-saying-they-dont-tra
-name: Cloudflare's Responsible AI page stops saying they don't tra
+name: Cloudflare
 builder: brushfoot
 category: ''
-summary_zh: ''
+summary_zh: Cloudflare 于 2026 年 12 月修改其 Responsible AI 页面，删除了“自身不训练大语言模型、客户数据不会用于训练 LLM”的表述。这一变化意味着企业
+  AI 服务商对客户数据用于模型训练的承诺可能收紧，客户在选择 AI 平台时需重新评估数据使用条款，竞争焦点也可能转向数据治理与合规透明度。
 inspiration: ''
-summary_en: ''
+summary_en: In December 2026, Cloudflare revised its Responsible AI page, removing the statement that
+  it does not train large language models itself and that customer data is never used to train LLMs. The
+  change suggests that enterprise AI providers' commitments on using customer data for model training
+  may be tightening, requiring customers to reassess data-use terms when choosing AI platforms and potentially
+  shifting competition toward data governance and compliance transparency.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -22,7 +27,7 @@ summary: 'On December 8, the page said: &gt; What sets us apart is we do not tra
   (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. https:&#x2F;&#x2F;web.archive.org&#…'
 first_seen: '2026-12-23T02:21:10Z'
 last_seen: '2026-12-23T02:21:10Z'
-status: pending_filter
+status: market_context
 sources:
 - hackernews
 sightings:
@@ -35,7 +40,7 @@ sightings:
   kind: news
 ---
 
-# Cloudflare's Responsible AI page stops saying they don't tra
+# Cloudflare
 
 On December 8, the page said: &gt; What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. https:&#x2F;&#x2F;web.archive.org&#…
 

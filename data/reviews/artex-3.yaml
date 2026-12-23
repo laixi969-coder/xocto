@@ -1,0 +1,42 @@
+- id: req-initial-artex-3-2026-12-23
+  project_slug: artex-3
+  level: initial
+  reviewed_at: '2026-12-23T02:21:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决授权渗透测试中工具切换与报告整理的人工负担，产出带证据的发现报告，旧流程与交付物清晰。
+    evidence_ids:
+    - ev-72e9957023250763
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星数，缺少安全从业者的使用反馈或客户案例，无法判断是否被实际采用。
+    evidence_ids:
+    - ev-72e9957023250763
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露付费路径；推断可能由安全团队自托管或按测试项目收费，但无公开定价或采购证据。
+    evidence_ids:
+    - ev-72e9957023250763
+  - gate: truth
+    status: insufficient
+    reason: 自主渗透测试涉及授权边界与误报风险，公开材料未说明人工确认环节与安全约束。
+    evidence_ids:
+    - ev-72e9957023250763
+  next_validation: 收集 artex 仓库的 issue、讨论或发布说明，核验其授权范围控制、人工确认环节与报告样例。
+  market: ''
+  job: 安全工程师在获得授权的渗透测试项目中，对目标系统执行侦察、扫描与漏洞验证，并整理成带证据的发现报告。
+  job_en: Security engineers run reconnaissance, scanning and vulnerability validation against target
+    systems in authorized penetration-testing engagements, then compile evidence-backed finding reports.
+  pain: 渗透测试中的工具切换、结果汇总和报告撰写大量依赖人工，重复劳动多，且报告需要逐条附上可复核的证据。
+  pain_en: Penetration testing involves heavy manual tool switching, result aggregation and report writing,
+    and each finding needs verifiable evidence attached.
+  current_alternative: 安全团队通常手工组合扫描器与利用工具，再人工整理结果写成报告；部分团队使用商业渗透测试平台。
+  current_alternative_en: Security teams typically combine scanners and exploitation tools by hand and
+    write reports manually; some use commercial penetration-testing platforms.
+  usage_reason: 推断：artex 让 AI 直接调用 MCP 工具执行测试并自动生成带证据的报告，减少工程师在工具间搬运结果和撰写报告这一步；自托管与模型无关的特点会吸引需要控制数据与模型选择的团队。
+  usage_reason_en: 'Inference: artex lets the AI call MCP tools directly and auto-generate evidence-backed
+    reports, removing the step where engineers move results between tools and write reports; self-hosting
+    and model-agnosticism appeal to teams that need control over data and model choice.'

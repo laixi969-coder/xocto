@@ -1,6 +1,6 @@
 ---
 slug: revolut-backer-molten-ventures-hits-175m-first-close-of-grow
-name: Revolut backer Molten Ventures hits £175M first close of growth fund
+name: Molten Ventures
 builder: ''
 category: ''
 summary_zh: ''
@@ -22,7 +22,7 @@ summary: Thebacker of Revolut, which is reportedly vying to manage a £1bngovern
   on backing the UK’s most promising startups, hasannounced the £175m first close of a fund aimed at pluggi...
 first_seen: '2026-09-07T10:43:28Z'
 last_seen: '2026-09-07T15:53:16Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:
@@ -33,7 +33,7 @@ sightings:
   kind: news
 ---
 
-# Revolut backer Molten Ventures hits £175M first close of growth fund
+# Molten Ventures
 
 Thebacker of Revolut, which is reportedly vying to manage a £1bngovernment-backed fund focused on backing the UK’s most promising startups, hasannounced the £175m first close of a fund aimed at pluggi...
 

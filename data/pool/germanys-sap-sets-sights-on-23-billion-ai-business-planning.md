@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMisgFBVV95cUxQWVhIQ2ZxYnBH
 summary: Germany’s SAP Sets Sights on $2.3 Billion AI Business-Planning Startup WSJ
 first_seen: '2026-12-23T02:21:59Z'
 last_seen: '2026-12-23T02:21:59Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -1,7 +1,6 @@
 ---
 slug: chicony-electronics-reports-august-revenue-decline-secures-e
-name: Chicony Electronics Reports August Revenue Decline; Secures Exclusive Entry into U.S. Robotics Startup
-  Supply Chain
+name: Chicony Electronics
 builder: ''
 category: ''
 summary_zh: ''
@@ -23,7 +22,7 @@ summary: Chicony Electronics Reports August Revenue Decline; Secures Exclusive E
   Startup Supply Chain finance.biggo.com
 first_seen: '2026-09-07T09:26:00Z'
 last_seen: '2026-09-07T15:53:24Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -34,7 +33,7 @@ sightings:
   kind: news
 ---
 
-# Chicony Electronics Reports August Revenue Decline; Secures Exclusive Entry into U.S. Robotics Startup Supply Chain
+# Chicony Electronics
 
 Chicony Electronics Reports August Revenue Decline; Secures Exclusive Entry into U.S. Robotics Startup Supply Chain finance.biggo.com
 

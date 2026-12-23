@@ -1,0 +1,43 @@
+- id: req-initial-t3-air-2026-12-23
+  project_slug: t3-air
+  level: initial
+  reviewed_at: '2026-12-23T02:21:10Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决本地编码代理受机器在线限制的问题，但公开材料只有一句定位，无法判断痛点强度与不采用的后果。
+    evidence_ids:
+    - ev-cee34e590a3071fb
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：价值关证据不足，且无用户反馈或采用信号可判断共识。
+    evidence_ids:
+    - ev-cee34e590a3071fb
+  - gate: model
+    status: insufficient
+    reason: 未进入：价值关证据不足，且免费定位下的付费路径未披露。
+    evidence_ids:
+    - ev-cee34e590a3071fb
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值关证据不足，无法核对云端代理交付是否确定发生。
+    evidence_ids:
+    - ev-cee34e590a3071fb
+  next_validation: 收集 T3 Air 官方产品页或文档，确认运行环境、免费配额、交付形式与收费方式。
+  market: ''
+  job: 开发者在本地机器不便持续运行时，把 T3 Code 的编码任务交给 T3 Air 的云端代理执行，并取回代码改动或运行结果。
+  job_en: Developers whose local machines cannot keep running hand T3 Code coding tasks to T3 Air's cloud
+    agents and retrieve code changes or run results.
+  pain: 本地编码代理受限于机器在线时间与算力，长任务容易中断；但公开材料未说明 T3 Air 如何解决，也未提供用户抱怨或采用证据。
+  pain_en: Local coding agents are limited by machine uptime and compute, and long tasks are easily interrupted;
+    public materials do not explain how T3 Air solves this or provide user complaints or adoption evidence.
+  current_alternative: 开发者目前多在本机运行编码代理，或自行租用云服务器部署。
+  current_alternative_en: Developers currently mostly run coding agents locally or rent cloud servers
+    to deploy them themselves.
+  usage_reason: 推断：若 T3 Air 能免去自建云环境并直接承接 T3 Code 任务，开发者可在本地关机时继续推进编码，因此会在长任务或团队共享场景选择它；但运行环境与配额未披露，无法确认这一因果。
+  usage_reason_en: 'Inference: if T3 Air removes the need to build a cloud environment and directly takes
+    on T3 Code tasks, developers can keep coding while local machines are off, so they would choose it
+    for long tasks or shared team scenarios; runtime environment and quotas are undisclosed, so this causal
+    link cannot be confirmed.'

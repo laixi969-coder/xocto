@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMicEFVX3lxTE1MQVZfUUpaY1lw
 summary: 英伟达(NVDA.US)遭标普下调信用评级至AA- 股债双双承压AI融资市场恐遭连锁冲击提供者智通财经 英为财情 Investing.com
 first_seen: '2026-12-23T02:21:59Z'
 last_seen: '2026-12-23T02:21:59Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

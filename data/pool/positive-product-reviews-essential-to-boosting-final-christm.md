@@ -22,7 +22,7 @@ summary: Positive product reviews essential to boosting final Christmas sales - 
   The World's Fashion Business News
 first_seen: '2026-12-23T02:21:59Z'
 last_seen: '2026-12-23T02:21:59Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -1,11 +1,15 @@
 ---
 slug: mistral-3
-name: mistral
+name: Mistral AI
 builder: perks_12
 category: ''
-summary_zh: ''
+summary_zh: 2026年12月，Mistral AI 推出新的 Max 订阅层级，包含价值约 1800 美元的 Vibe 使用额度。该定价变化反映模型厂商通过高额度订阅套餐争夺重度开发者与团队用户，可能加剧
+  AI 应用层的订阅竞争并影响开发者使用成本结构。
 inspiration: ''
-summary_en: ''
+summary_en: In December 2026, Mistral AI launched a new Max subscription tier including roughly $1,800
+  in Vibe usage. The pricing move shows model providers competing for heavy developer and team users through
+  high-allowance subscription plans, which may intensify subscription competition in the AI application
+  layer and affect developers' cost structures.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -21,7 +25,7 @@ canonical_url: https://mistral.ai/pricing
 summary: 'Mistral launching new Max-Tier: $1.8k in Vibe usage'
 first_seen: '2026-12-23T02:21:10Z'
 last_seen: '2026-12-23T02:21:10Z'
-status: pending_filter
+status: market_context
 sources:
 - hackernews
 sightings:
@@ -34,7 +38,7 @@ sightings:
   kind: news
 ---
 
-# mistral
+# Mistral AI
 
 Mistral launching new Max-Tier: $1.8k in Vibe usage
 

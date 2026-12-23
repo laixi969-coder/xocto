@@ -21,7 +21,7 @@ canonical_url: https://vals.ai/research/hand-built-language-model
 summary: A Language Model Built by Hand
 first_seen: '2026-12-23T02:21:10Z'
 last_seen: '2026-12-23T02:21:10Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

@@ -1,0 +1,44 @@
+- id: req-initial-librariesink-2026-12-23
+  project_slug: librariesink
+  level: initial
+  reviewed_at: '2026-12-23T02:21:10Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它解决藏书者记不清已有书、重复购买的问题，但材料只有一句定位，未说明录入动作与交付，痛点强度无法判断。
+    evidence_ids:
+    - ev-ff43846384df13bc
+  - gate: consensus
+    status: insufficient
+    reason: 仅有少量社区关注，无用户评价或采用行为，无法判断是否形成使用共识。
+    evidence_ids:
+    - ev-ff43846384df13bc
+  - gate: model
+    status: insufficient
+    reason: 未披露定价或付费路径；个人藏书管理属低频需求，推断付费意愿有限，但这是判断而非事实。
+    evidence_ids:
+    - ev-ff43846384df13bc
+  - gate: truth
+    status: insufficient
+    reason: 未说明是否使用 AI 识别、识别准确率如何、人工是否需校对，交付确定性无法核对。
+    evidence_ids:
+    - ev-ff43846384df13bc
+  next_validation: 抓取 Libraries.ink 官网的功能说明页，确认是否提供拍照或扫码录入、AI 识别与人工校对流程，以及是否有定价页。
+  market: ''
+  job: 藏书者在整理家中实体书时，把书名与作者录入清单，形成可检索的个人藏书目录，并在购书前查询已有藏书。
+  job_en: Book owners catalog physical books at home by entering titles and authors into a searchable
+    list, and check the list before buying more books.
+  pain: 实体书多了以后记不清自己有哪些书，重复购买、找不到某本书；现有做法是凭记忆或手工维护表格，录入负担重。
+  pain_en: Once a physical collection grows, owners lose track of what they have, buy duplicates and cannot
+    locate a title; today they rely on memory or hand-maintained spreadsheets, which are tedious to keep
+    up.
+  current_alternative: 纸质清单、Excel 表格、通用扫码 App 或豆瓣等读书平台的“已读”标记。
+  current_alternative_en: Paper lists, Excel spreadsheets, generic barcode-scanning apps, or read-status
+    markers on book platforms.
+  usage_reason: 推断：若产品能把拍书架或扫条码直接转成可检索目录，就省去逐本手打书名作者这一步，藏书量大、重复购入频繁的藏书者会因此选择它；但候选材料未说明是否具备该动作，动机尚无用户反馈支持。
+  usage_reason_en: 'Inference: if the product turns a shelf photo or barcode scan directly into a searchable
+    catalog, it removes the step of typing each title and author by hand, which would attract collectors
+    with large libraries and frequent duplicate purchases; the candidate material does not confirm this
+    action and no user feedback supports the motive.'

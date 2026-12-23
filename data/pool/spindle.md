@@ -21,7 +21,7 @@ canonical_url: https://github.com/svviitzerland/spindle
 summary: A turntable wallpaper for macOS, written in Rust
 first_seen: '2026-12-23T02:21:10Z'
 last_seen: '2026-12-23T02:21:10Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaHRDOFZXMFM0
 summary: Generative AI Use Cases Dominating Enterprise Tech in North America Nasscom
 first_seen: '2026-09-07T10:28:37Z'
 last_seen: '2026-09-10T05:14:03Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

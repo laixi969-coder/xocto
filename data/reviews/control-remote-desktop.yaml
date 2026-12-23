@@ -1,0 +1,42 @@
+- id: req-initial-control-remote-desktop-2026-12-23
+  project_slug: control-remote-desktop
+  level: initial
+  reviewed_at: '2026-12-23T02:21:10Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它解决离开 Mac 后无法操作文件与程序的问题，但材料只有一句定位，未说明具体动作与交付。
+    evidence_ids:
+    - ev-1fb4341049e2487c
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品发布页，无采用规模、用户反馈或持续使用证据。
+    evidence_ids:
+    - ev-1fb4341049e2487c
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、买方或收费方式。
+    evidence_ids:
+    - ev-1fb4341049e2487c
+  - gate: truth
+    status: insufficient
+    reason: 未说明连接安全性、权限边界与 AI 是否参与操作。
+    evidence_ids:
+    - ev-1fb4341049e2487c
+  next_validation: '收集 Control: Remote Desktop 官方产品页或定价页，确认连接方式、AI 作用与收费。'
+  market: ''
+  job: 远程工作者在离开 Mac 时，用 iPhone 或 iPad 打开并操作 Mac 上的文件与程序。
+  job_en: Remote workers away from their Mac use an iPhone or iPad to open and operate files and programs
+    on the Mac.
+  pain: 离开电脑后无法直接操作 Mac 上的文件与程序，需要临时接管。
+  pain_en: Being away from the computer means no direct access to files and programs on the Mac, requiring
+    temporary takeover.
+  current_alternative: 使用系统自带屏幕共享、第三方远程桌面工具，或等回到电脑前再处理。
+  current_alternative_en: Using built-in screen sharing, third-party remote desktop tools, or waiting
+    until back at the computer.
+  usage_reason: 推断：若能在手机上直接接管 Mac，用户可省去回到电脑前或另找远程工具的一步；但材料未说明其连接方式与 AI 作用，选择理由尚不明确。
+  usage_reason_en: 'Inference: if a phone could directly take over a Mac, users would skip returning to
+    the computer or finding another remote tool; the material does not explain its connection method or
+    AI role, so the reason to choose it is unclear.'

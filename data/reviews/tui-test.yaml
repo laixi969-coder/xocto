@@ -1,0 +1,42 @@
+- id: req-initial-tui-test-2026-12-23
+  project_slug: tui-test
+  level: initial
+  reviewed_at: '2026-12-23T02:21:10Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决终端交互回归测试依赖人工走查、容易漏检的问题，价值结构成立；具体断言能力和交付形式仍待核验。
+    evidence_ids:
+    - ev-dce1191503a2ddd2
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有项目说明和少量社区关注，尚无采用规模、用户反馈或持续使用证据。
+    evidence_ids:
+    - ev-dce1191503a2ddd2
+  - gate: model
+    status: insufficient
+    reason: 开源项目可能通过企业支持、托管测试或维护服务收费，但公开材料未披露定价和付费路径。
+    evidence_ids:
+    - ev-dce1191503a2ddd2
+  - gate: truth
+    status: insufficient
+    reason: 项目说明支持测试目标，但尚未核验其能否稳定复现终端交互、处理失败场景并给出可核对结果。
+    evidence_ids:
+    - ev-dce1191503a2ddd2
+  next_validation: 收集 TUI-Test 官方仓库的测试示例、文档和 issue，核验其可复现的终端交互测试能力与失败报告。
+  market: ''
+  job: 开发者在修改命令行或终端工具后，用 TUI-Test 对交互流程做端到端测试，确认界面和命令行为符合预期。
+  job_en: Developers run end-to-end tests on interactive flows after changing CLI or terminal tools to
+    confirm interface and command behavior.
+  pain: 终端交互依赖人工逐项操作，回归检查容易漏掉按键、输出和状态变化；AI 代理运行环境又增加了需要稳定复现的交互路径。
+  pain_en: Terminal interactions rely on manual step-by-step checks, so regressions in keystrokes, output,
+    and state changes are easily missed; AI harnesses add more interaction paths that need stable reproduction.
+  current_alternative: 开发者通常手工运行命令、编写零散脚本或依赖通用端到端测试工具，再人工核对终端输出。
+  current_alternative_en: Developers typically run commands manually, write ad hoc scripts, or use general
+    end-to-end tools and then inspect terminal output by hand.
+  usage_reason: 推断：TUI-Test 把终端交互流程变成可重复执行的测试，减少每次改动后手工走查和逐项核对输出的步骤，因此维护 CLI、TUI 或 AI 代理运行环境的团队会在回归测试时选择它。
+  usage_reason_en: 'Inference: TUI-Test turns terminal interaction flows into repeatable tests, reducing
+    manual walkthroughs and output checks after each change, so teams maintaining CLIs, TUIs, or AI harnesses
+    would choose it for regression testing.'

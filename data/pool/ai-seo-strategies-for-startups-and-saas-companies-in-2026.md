@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMimgFBVV95cUxOV0R5WXA2dkhu
 summary: AI SEO Strategies for Startups and SaaS Companies in 2026 Nasscom
 first_seen: '2026-09-07T10:28:37Z'
 last_seen: '2026-09-07T15:53:24Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

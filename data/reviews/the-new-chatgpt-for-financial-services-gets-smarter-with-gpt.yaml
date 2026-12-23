@@ -1,0 +1,42 @@
+- id: req-initial-the-new-chatgpt-for-financial-services-gets-smarter-with-gpt-2026-12-23
+  project_slug: the-new-chatgpt-for-financial-services-gets-smarter-with-gpt
+  level: initial
+  reviewed_at: '2026-12-23T02:21:51Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决金融分析师筛选公司、检索金融数据并形成初步比较的需求，旧流程依赖多源手工整理，痛点具体。
+    evidence_ids:
+    - ev-d8fffa4778dab6f7
+  - gate: consensus
+    status: insufficient
+    reason: 官方更新说明功能增强，但未提供金融从业者的采用、反馈或持续使用证据。
+    evidence_ids:
+    - ev-d8fffa4778dab6f7
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、付费客户或采购路径；买方可能是金融机构或分析师个人，属推断。
+    evidence_ids:
+    - ev-d8fffa4778dab6f7
+  - gate: truth
+    status: insufficient
+    reason: 金融数据来源、筛选结果准确性与人工复核边界未说明，交付确定性尚缺公开证据。
+    evidence_ids:
+    - ev-d8fffa4778dab6f7
+  next_validation: 收集该产品的官方定价页或客户案例，确认金融数据来源、付费方式与实际使用结果。
+  market: ''
+  job: 金融分析师在筛选公司或撰写研究报告时，处理财报、市场数据和公司资料，完成公司比较与初步结论。
+  job_en: Financial analysts screening companies or drafting research reports process filings, market
+    data, and company materials to compare companies and form preliminary conclusions.
+  pain: 公司筛选和金融搜索需要在多个数据源间切换、手工整理与比对，耗时且容易遗漏。
+  pain_en: Company screening and financial search require switching among data sources and manually organizing
+    and comparing information, which is time-consuming and error-prone.
+  current_alternative: 分析师使用通用聊天助手、金融终端和电子表格，自行检索、摘录并核对数据。
+  current_alternative_en: Analysts use general chat assistants, financial terminals, and spreadsheets
+    to search, extract, and verify data themselves.
+  usage_reason: 推断：相较在通用助手与终端间手工搬运，该产品把金融搜索、公司筛选和推理放在同一入口，减少检索与整理步骤，适合需要快速形成初步比较的分析师。
+  usage_reason_en: 'Inference: compared with manually moving between general assistants and terminals,
+    the product puts financial search, company screening, and reasoning in one entry point, reducing retrieval
+    and organization steps for analysts needing quick preliminary comparisons.'

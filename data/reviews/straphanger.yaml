@@ -1,0 +1,44 @@
+- id: req-initial-straphanger-2026-12-23
+  project_slug: straphanger
+  level: initial
+  reviewed_at: '2026-12-23T02:21:10Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决通勤碎片时间的消遣需求，但公开材料只有一句定位，无法判断玩法、痛点强度与不采用的后果。
+    evidence_ids:
+    - ev-7bbd21d4300badce
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：价值关证据不足，且无用户反馈、分享或留存信号可判断共识。
+    evidence_ids:
+    - ev-7bbd21d4300badce
+  - gate: model
+    status: insufficient
+    reason: 未进入：价值关证据不足，且未披露定价、广告或订阅等任何付费路径。
+    evidence_ids:
+    - ev-7bbd21d4300badce
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值关证据不足，无法核对交付是否确定发生及 AI 是否参与。
+    evidence_ids:
+    - ev-7bbd21d4300badce
+  next_validation: 收集 Straphanger 官方产品页或应用商店页面，确认具体玩法、是否使用 AI 以及收费方式。
+  market: ''
+  job: 纽约地铁通勤者在每日通勤间隙打开手机，用线路或站点知识完成一局每日挑战，并拿到可分享的当日成绩。
+  job_en: NYC subway commuters open the game during daily commutes, complete a daily challenge using line
+    or station knowledge, and get a shareable daily result.
+  pain: 通勤时间碎片化且单调，现有消遣多为通用小游戏，缺少与本地地铁经验绑定的每日内容；但公开材料未说明这一痛点是否被真实用户表达过。
+  pain_en: Commute time is fragmented and monotonous, and existing pastimes are mostly generic mini-games
+    lacking daily content tied to local subway experience; public materials do not show whether real users
+    voiced this pain.
+  current_alternative: 通勤者目前用 Wordle 类每日游戏、社交媒体或短视频打发时间。
+  current_alternative_en: Commuters currently pass the time with Wordle-style daily games, social media,
+    or short videos.
+  usage_reason: 推断：若玩法确实围绕纽约地铁线路与站点设计，熟悉地铁的通勤者能凭本地经验快速上手并获得身份认同式分享，这是通用每日游戏不具备的；但玩法与 AI 参与均未披露，无法确认选择理由。
+  usage_reason_en: 'Inference: if gameplay truly centers on NYC subway lines and stations, commuters familiar
+    with the subway can start quickly from local knowledge and share an identity-affirming result, which
+    generic daily games lack; gameplay and AI involvement are undisclosed, so the reason to choose it
+    cannot be confirmed.'

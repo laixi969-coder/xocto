@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiZEFVX3lxTE4tS0JKOGxJdmo5
 summary: AI融资狂潮引爆百年私募债市! 发行额三年翻倍，科技股牛市命运已然悬于信用市场?_滚动新闻 证券之星
 first_seen: '2026-12-23T02:21:59Z'
 last_seen: '2026-12-23T02:21:59Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

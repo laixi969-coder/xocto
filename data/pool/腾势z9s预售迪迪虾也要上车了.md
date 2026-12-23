@@ -1,6 +1,6 @@
 ---
 slug: 腾势z9s预售迪迪虾也要上车了
-name: 腾势Z9S预售，迪迪虾也要上车了
+name: 腾势Z9S
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://qbitai.com/2026/12/518830.html
 summary: 纯电续航1100km
 first_seen: '2026-12-23T02:21:52Z'
 last_seen: '2026-12-23T02:21:52Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# 腾势Z9S预售，迪迪虾也要上车了
+# 腾势Z9S
 
 纯电续航1100km
 

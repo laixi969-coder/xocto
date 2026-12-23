@@ -21,7 +21,7 @@ canonical_url: https://github.com/inoion/Human-Reach-500
 summary: I checked 500 US brand websites for a way to reach a human
 first_seen: '2026-12-23T02:21:10Z'
 last_seen: '2026-12-23T02:21:10Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

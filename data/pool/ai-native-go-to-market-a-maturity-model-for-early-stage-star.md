@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiowFBVV95cUxQcjNvcEhiUklz
 summary: 'AI-Native Go-to-Market: A Maturity Model for Early-Stage Startups CXOToday.com'
 first_seen: '2026-09-07T10:01:06Z'
 last_seen: '2026-09-07T15:53:24Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

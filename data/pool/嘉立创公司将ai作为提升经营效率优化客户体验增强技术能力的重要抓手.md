@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiZkFVX3lxTE13VlVaQi1iSENP
 summary: 嘉立创：公司将AI作为提升经营效率、优化客户体验、增强技术能力的重要抓手 东方财富
 first_seen: '2026-09-07T11:00:41Z'
 last_seen: '2026-09-07T15:53:24Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

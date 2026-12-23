@@ -21,7 +21,7 @@ canonical_url: https://github.com/WebAssembly/component-model/blob/main/design/m
 summary: WebAssembly components define a canonical ABI for cross-language values
 first_seen: '2026-12-23T02:21:10Z'
 last_seen: '2026-12-23T02:21:10Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

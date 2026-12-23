@@ -1,6 +1,6 @@
 ---
 slug: openai-openai-python-v3760
-name: 'openai/openai-python: v3.76.0'
+name: openai-python
 builder: openai
 category: ''
 summary_zh: ''
@@ -29,7 +29,7 @@ summary: '## [3.76.0](https://github.com/openai/openai-python/compare/v3.75.0...
   ([11629a3](https://github.com/openai/openai-python/commit/11629a3033f0bbaaf8249eccd5c2a6c0be7eaab7))'
 first_seen: '2026-12-23T02:21:15Z'
 last_seen: '2026-12-23T02:21:15Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:
@@ -41,7 +41,7 @@ sightings:
   kind: news
 ---
 
-# openai/openai-python: v3.76.0
+# openai-python
 
 ## [3.76.0](https://github.com/openai/openai-python/compare/v3.75.0...v3.76.0) (2026-12-23)
 

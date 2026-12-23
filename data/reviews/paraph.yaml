@@ -1,0 +1,42 @@
+- id: req-initial-paraph-2026-12-23
+  project_slug: paraph
+  level: initial
+  reviewed_at: '2026-12-23T02:21:10Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 Markdown 多人协作时的覆盖与合并痛点，旧做法是 Git 合并或迁到云端文档，结构上成立。
+    evidence_ids:
+    - ev-db3f344101ca15d9
+  - gate: consensus
+    status: insufficient
+    reason: 社区讨论有 59 分、9 条评论，说明有技术读者关注，但没有反馈说明团队是否持续使用。
+    evidence_ids:
+    - ev-db3f344101ca15d9
+  - gate: model
+    status: insufficient
+    reason: 开源自托管项目，公开材料未说明托管服务或支持收费，买方可能是自部署团队，这是判断而非事实。
+    evidence_ids:
+    - ev-db3f344101ca15d9
+  - gate: truth
+    status: insufficient
+    reason: 未披露冲突处理、权限与版本恢复方式，协作交付的确定性尚无法核对。
+    evidence_ids:
+    - ev-db3f344101ca15d9
+  next_validation: 收集 Paraph 仓库的 issue 与 discussion，查看团队自托管部署后的协作反馈与冲突处理问题。
+  market: ''
+  job: 技术团队在共同维护 Markdown 文档时，需要多人同时编辑并看到彼此改动，以完成评审与定稿。
+  job_en: Technical teams co-maintaining Markdown docs need multiple people editing at once and seeing
+    each other's changes to review and finalize.
+  pain: Markdown 文档多人修改时容易互相覆盖，靠邮件或聊天传文件难以合并，云端文档工具又要求把内容放到第三方。
+  pain_en: Concurrent Markdown edits overwrite each other, passing files by email or chat is hard to merge,
+    and cloud doc tools require content to sit with a third party.
+  current_alternative: 团队用 Git 合并 Markdown 文件，或把内容搬进 Google Docs 等云端文档工具。
+  current_alternative_en: Teams merge Markdown files through Git or move content into cloud doc tools
+    such as Google Docs.
+  usage_reason: 推断：Paraph 让多人直接在同一份 Markdown 上实时编辑并自托管，省去 Git 手工合并或把内容迁到第三方云端这一步，因此对数据位置有要求的技术团队会在共同维护文档时选择它。
+  usage_reason_en: 'Inference: Paraph lets several people edit the same Markdown live on self-hosted infrastructure,
+    removing manual Git merges or migration to a third-party cloud, so technical teams with data-location
+    requirements would choose it when co-maintaining docs.'

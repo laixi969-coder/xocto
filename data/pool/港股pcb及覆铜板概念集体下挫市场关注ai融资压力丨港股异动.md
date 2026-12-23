@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiYkFVX3lxTE9MSG96eU1QTjhh
 summary: 港股PCB及覆铜板概念集体下挫，市场关注AI融资压力丨港股异动 证券之星
 first_seen: '2026-12-23T02:21:59Z'
 last_seen: '2026-12-23T02:21:59Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

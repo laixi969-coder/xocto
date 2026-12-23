@@ -1,11 +1,12 @@
 ---
 slug: 让-ai-替你和朋友的-ai-聊天微信内测小微-ai-社交功能
-name: 让 AI 替你和朋友的 AI 聊天，微信内测“小微 AI 社交”功能
+name: 微信
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: 微信内测“小微 AI 社交”功能，让 AI 代替用户与朋友的 AI 聊天。
 inspiration: ''
-summary_en: ''
+summary_en: WeChat is testing a 'Xiaowei AI social' feature that lets an AI chat with a friend's AI on
+  the user's behalf.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -21,7 +22,7 @@ canonical_url: https://news.google.com/rss/articles/CBMif0FVX3lxTE5qNE9BWVRscEZZ
 summary: 让 AI 替你和朋友的 AI 聊天，微信内测“小微 AI 社交”功能 新浪财经
 first_seen: '2026-09-07T10:25:00Z'
 last_seen: '2026-09-07T15:53:24Z'
-status: pending_filter
+status: market_context
 sources:
 - newssearch
 sightings:
@@ -32,7 +33,7 @@ sightings:
   kind: news
 ---
 
-# 让 AI 替你和朋友的 AI 聊天，微信内测“小微 AI 社交”功能
+# 微信
 
 让 AI 替你和朋友的 AI 聊天，微信内测“小微 AI 社交”功能 新浪财经
 

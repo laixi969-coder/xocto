@@ -23,7 +23,7 @@ summary: Woojin Plaimm Co., Ltd. Holds Technical Seminar for GM and Suppliers, T
   With Lightweight Injection Molding 매일경제
 first_seen: '2026-12-23T02:21:59Z'
 last_seen: '2026-12-23T02:21:59Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

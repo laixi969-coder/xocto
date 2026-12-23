@@ -1,0 +1,42 @@
+- id: req-initial-anima-gem-38b-2026-12-23
+  project_slug: anima-gem-38b
+  level: initial
+  reviewed_at: '2026-12-23T02:21:50Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它解决特定 2D 动漫画风生成的需求，但公开材料只有一句定位，生成质量与交付形态不清。
+    evidence_ids:
+    - ev-b234cb5f498288a2
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 2 个点赞，属于关注度信号，不能说明创作者已采用。
+    evidence_ids:
+    - ev-b234cb5f498288a2
+  - gate: model
+    status: insufficient
+    reason: 开源演示，付费路径未披露；可能通过托管出图或授权收费，这是判断而非事实。
+    evidence_ids:
+    - ev-b234cb5f498288a2
+  - gate: truth
+    status: insufficient
+    reason: 未说明模型授权、生成质量与人工筛选机制，交付确定性无法核对。
+    evidence_ids:
+    - ev-b234cb5f498288a2
+  next_validation: 收集该演示页的生成样例与模型卡，核对画风稳定性、授权条款及是否有创作者使用反馈。
+  market: ''
+  job: 动漫插画创作者在需要生成 2D 动漫风格图像时，输入文字描述材料，完成风格化图像生成。
+  job_en: Anime illustrators who need to generate 2D anime-style images, inputting text descriptions to
+    produce stylized images.
+  pain: 通用文生图模型难以稳定输出特定 2D 动漫画风，创作者需要反复调整提示词或手工修图。
+  pain_en: General text-to-image models struggle to reliably produce a specific 2D anime style, forcing
+    creators to repeatedly adjust prompts or retouch manually.
+  current_alternative: 创作者通常使用通用文生图工具并反复调整提示词，或委托画师手绘。
+  current_alternative_en: Creators typically use general text-to-image tools with repeated prompt adjustments,
+    or commission illustrators to draw by hand.
+  usage_reason: 推断：若 Anima-Gem-3.8B 能稳定输出 2D 动漫画风，创作者可减少反复调提示词与修图的步骤，因此会在需要快速出风格化草图时选择它；目前缺少生成样例与使用反馈。
+  usage_reason_en: 'Inference: if Anima-Gem-3.8B reliably outputs 2D anime style, creators can reduce
+    repeated prompt tuning and retouching, so they would choose it when they need quick stylized sketches;
+    generation samples and usage feedback are currently missing.'

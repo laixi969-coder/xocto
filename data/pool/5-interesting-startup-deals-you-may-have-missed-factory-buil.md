@@ -33,7 +33,7 @@ summary: This is a monthly column that runs down five interesting startup fundin
   enough to be seen from miles away, it may already be
 first_seen: '2026-12-23T02:21:52Z'
 last_seen: '2026-12-23T02:21:52Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

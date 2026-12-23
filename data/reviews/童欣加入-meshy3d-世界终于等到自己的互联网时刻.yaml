@@ -1,0 +1,42 @@
+- id: req-initial-童欣加入-meshy3d-世界终于等到自己的互联网时刻-2026-12-23
+  project_slug: 童欣加入-meshy3d-世界终于等到自己的互联网时刻
+  level: initial
+  reviewed_at: '2026-09-07T15:53:16Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 3D 美术师从零建模耗时的问题，原型与批量素材场景下旧流程是手工建模或买模型库，结构上成立。
+    evidence_ids:
+    - ev-0a372330b4c5d6cb
+  - gate: consensus
+    status: insufficient
+    reason: 报道只提到学者加入，未给出用户采用、客户案例或持续使用证据。
+    evidence_ids:
+    - ev-0a372330b4c5d6cb
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与付费路径，订阅或按模型收费只是推断。
+    evidence_ids:
+    - ev-0a372330b4c5d6cb
+  - gate: truth
+    status: insufficient
+    reason: 生成模型能否直接进入生产流程、人工返修比例如何，公开材料未说明。
+    evidence_ids:
+    - ev-0a372330b4c5d6cb
+  next_validation: 收集 Meshy 官方定价页与客户案例，确认其收费方式及生成模型在游戏或电商流程中的实际交付结果。
+  market: ''
+  job: 游戏、影视或电商的 3D 美术师在需要新模型时，把文字描述或参考图片交给 Meshy，生成 3D 模型后导入建模或引擎流程继续修改。
+  job_en: 3D artists in games, film or e-commerce give Meshy a text prompt or reference image, generate
+    a 3D model, and import it into modeling or engine pipelines for further edits.
+  pain: 手工建模一个可用 3D 模型耗时较长，原型阶段和批量素材需求下，美术产能是瓶颈。
+  pain_en: Manually modeling a usable 3D asset takes a long time, and art capacity becomes a bottleneck
+    during prototyping and bulk asset production.
+  current_alternative: 美术师手工建模、购买现成模型库，或外包给 3D 制作团队。
+  current_alternative_en: Artists model by hand, buy stock 3D asset libraries, or outsource to 3D production
+    teams.
+  usage_reason: 推断：相较从零手工建模，Meshy 用文字或图片直接生成初版模型，省去白模搭建这一步，美术师只需在生成结果上修改，因此原型阶段或素材量大的团队会优先试用。
+  usage_reason_en: 'Inference: compared with modeling from scratch, Meshy generates a first-pass model
+    directly from text or images, skipping the blockout step so artists only refine the output; teams
+    in prototyping or high-volume asset work would try it first.'

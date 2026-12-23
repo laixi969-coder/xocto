@@ -1,0 +1,40 @@
+- id: req-initial-naver-skips-internal-beta-launches-ai-assistant-bird-in-7-we-2026-12-23
+  project_slug: naver-skips-internal-beta-launches-ai-assistant-bird-in-7-we
+  level: initial
+  reviewed_at: '2026-12-23T02:21:59Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 只有上线消息，无法确认具体任务、痛点和交付。
+    evidence_ids:
+    - ev-cab7e878d8c1bc3b
+  - gate: consensus
+    status: insufficient
+    reason: 上线速度不能证明用户采用或持续使用。
+    evidence_ids:
+    - ev-cab7e878d8c1bc3b
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、买方或商业交付方式。
+    evidence_ids:
+    - ev-cab7e878d8c1bc3b
+  - gate: truth
+    status: insufficient
+    reason: 缺少功能边界、准确性和人工确认机制说明。
+    evidence_ids:
+    - ev-cab7e878d8c1bc3b
+  next_validation: 收集 Naver Bird 官方产品页或发布说明，确认功能、输入材料、交付结果与定价。
+  market: ''
+  job: 韩国用户在搜索和日常任务中，需要快速获得信息并完成下一步操作。
+  job_en: Korean users need to quickly obtain information and complete next steps during search and daily
+    tasks.
+  pain: 通用搜索需要用户自行筛选和跳转，但材料未说明 Bird 具体解决哪一步。
+  pain_en: General search requires users to filter and navigate themselves, but the material does not
+    say which step Bird addresses.
+  current_alternative: Naver 搜索、通用聊天助手和人工查找。
+  current_alternative_en: Naver search, general chat assistants and manual lookup.
+  usage_reason: 推断：若 Bird 能直接给出可执行答案并连接本地服务，用户可能减少筛选和跳转；当前缺少功能与结果证据。
+  usage_reason_en: 'Inference: if Bird gives actionable answers and connects to local services, users
+    may reduce filtering and navigation; feature and outcome evidence is missing.'

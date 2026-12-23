@@ -1,6 +1,6 @@
 ---
 slug: jfrog-partners-with-wiz-to-accelerate-ai-era-threat-remediat
-name: JFrog Partners with Wiz to Accelerate AI-Era Threat Remediation
+name: JFrog
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMitgFBVV95cUxOU2FvcnhkX3BT
 summary: JFrog Partners with Wiz to Accelerate AI-Era Threat Remediation digital terminal
 first_seen: '2026-09-07T09:12:00Z'
 last_seen: '2026-09-07T15:53:24Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# JFrog Partners with Wiz to Accelerate AI-Era Threat Remediation
+# JFrog
 
 JFrog Partners with Wiz to Accelerate AI-Era Threat Remediation digital terminal
 

@@ -1,0 +1,42 @@
+- id: req-initial-prohostings-2026-12-23
+  project_slug: prohostings
+  level: initial
+  reviewed_at: '2026-12-23T02:21:10Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决短租房东需随时回复房客咨询、漏回影响评价的问题，在 WhatsApp 内完成沟通。
+    evidence_ids:
+    - ev-a24cf16ef816dd0e
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品页简介，无用户评价或采用数据，场景共识未明。
+    evidence_ids:
+    - ev-a24cf16ef816dd0e
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与收费方式，房东付费路径尚不明确。
+    evidence_ids:
+    - ev-a24cf16ef816dd0e
+  - gate: truth
+    status: insufficient
+    reason: AI 可处理的消息范围、退款或维修等授权动作的人工边界均未说明。
+    evidence_ids:
+    - ev-a24cf16ef816dd0e
+  next_validation: 收集 Prohostings 官方定价页或客户案例，核验其接管范围、人工确认机制与收费方式。
+  market: ''
+  job: 短租房东在房客通过 WhatsApp 咨询入住、退房或房屋问题时，用该产品处理消息并得到回复或协调结果。
+  job_en: Short-term rental hosts receiving guest inquiries about check-in, check-out, or property issues
+    on WhatsApp use the product to process messages and obtain replies or coordination.
+  pain: 房客咨询分散在夜间与高峰时段，房东需随时盯消息，漏回或延迟回复会影响入住体验与评价。
+  pain_en: Guest inquiries arrive at night and during peak hours, forcing hosts to watch messages constantly;
+    missed or delayed replies hurt check-in experience and reviews.
+  current_alternative: 房东本人手动回复、雇佣人工联合房东，或使用平台内置的自动消息模板。
+  current_alternative_en: Hosts replying manually, hiring a human co-host, or using built-in automated
+    message templates on the platform.
+  usage_reason: 推断：相较人工联合房东或手动回复，它在房东已在用的 WhatsApp 里直接接收并生成回复，减少盯消息与切换应用的动作，因此房源不多、无力雇人的中小房东会尝试它。
+  usage_reason_en: 'Inference: compared with a human co-host or manual replies, it receives and generates
+    replies directly in WhatsApp that hosts already use, reducing message-watching and app-switching,
+    so small hosts who cannot afford staff would try it.'

@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiYkFVX3lxTE5BZGh0RFdfWnds
 summary: 光明云说法| 利用AI带货商品有问题谁担责？法官：应区分责任类型，不能因“AI生成”就把责任“留给AI” 光明网
 first_seen: '2026-12-23T02:21:59Z'
 last_seen: '2026-12-23T02:21:59Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

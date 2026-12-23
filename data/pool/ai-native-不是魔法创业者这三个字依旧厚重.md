@@ -35,7 +35,7 @@ summary: "上个月，我集中跑了一趟上海和深圳，也跟几位在 AI 
   \ \n 环境当然不断在变化，但变化中才体现「创业者」三个字的含金量。创业者永远值得信赖的「种族天赋」其实就是一点： 只要  你要解决的问题是真的，能专注、  活够细，  你就永远  有机会。"
 first_seen: '2026-09-07T09:29:26Z'
 last_seen: '2026-09-07T15:53:16Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

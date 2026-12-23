@@ -21,7 +21,7 @@ canonical_url: https://news.ycombinator.com/item?id=50993690
 summary: So, where is all the improvement?
 first_seen: '2026-12-22T03:20:31Z'
 last_seen: '2026-12-23T02:21:10Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

@@ -1,6 +1,6 @@
 ---
 slug: web-analytics-custom-events-now-support-up-to-64-properties
-name: Web Analytics custom events now support up to 64 properties
+name: Vercel Web Analytics
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://vercel.com/changelog/web-analytics-custom-events-now-supp
 summary: ''
 first_seen: '2026-12-23T02:21:51Z'
 last_seen: '2026-12-23T02:21:51Z'
-status: pending_filter
+status: rejected
 sources:
 - officialfeeds
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# Web Analytics custom events now support up to 64 properties
+# Vercel Web Analytics
 
 _（源没给简介）_
 

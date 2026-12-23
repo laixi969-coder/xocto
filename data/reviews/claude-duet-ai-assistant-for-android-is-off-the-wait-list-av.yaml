@@ -1,0 +1,42 @@
+- id: req-initial-claude-duet-ai-assistant-for-android-is-off-the-wait-list-av-2026-12-23
+  project_slug: claude-duet-ai-assistant-for-android-is-off-the-wait-list-av
+  level: initial
+  reviewed_at: '2026-12-23T02:21:59Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决手机用户在应用间切换、复制粘贴才能完成查询和回复的痛点，交付是草拟回复或下一步动作，结构上成立。
+    evidence_ids:
+    - ev-18a0560cf1699ecd
+  - gate: consensus
+    status: insufficient
+    reason: 报道只说明结束候补并在150个国家开放，没有用户评价或采用数据，无法判断用户是否持续使用。
+    evidence_ids:
+    - ev-18a0560cf1699ecd
+  - gate: model
+    status: insufficient
+    reason: 材料未披露定价与付费路径；作为 Anthropic 旗下产品，推断可能来自订阅或企业席位，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-18a0560cf1699ecd
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明可调用的应用范围、权限边界和人工确认环节，承诺能否确定性交付尚不清楚。
+    evidence_ids:
+    - ev-18a0560cf1699ecd
+  next_validation: 收集 Claude Duet 官方 Android 页面或帮助文档，核验其可调用的应用范围、权限与人工确认机制。
+  market: ''
+  job: Android 手机用户在通勤、外出或处理消息时，把语音、截图和文字材料交给助手，完成查询、整理并草拟回复或执行下一步操作。
+  job_en: Android users commuting, out and about or handling messages hand voice notes, screenshots and
+    text to an assistant to look things up, organize them and draft replies or carry out the next step.
+  pain: 手机上信息分散在多个应用，用户需要在应用间来回切换、复制粘贴并手动整理，才能完成一次查询或回复。
+  pain_en: Information on a phone is scattered across apps, so users must switch back and forth, copy
+    and paste and organize manually before a single lookup or reply is done.
+  current_alternative: 用户目前手动在应用间切换和复制粘贴，或使用手机自带语音助手与网页版聊天工具分别完成查询和草拟。
+  current_alternative_en: Users currently switch and copy-paste between apps by hand, or use the phone's
+    built-in voice assistant and a web chat tool separately for lookup and drafting.
+  usage_reason: 推断：相较手动切换应用，Duet 直接在手机端接收语音、截图和文字并给出下一步动作，省去复制粘贴和重新描述材料的一步；经常在手机上处理消息与日程的用户会在外出时选择它。
+  usage_reason_en: 'Inference: compared with switching apps by hand, Duet takes voice, screenshots and
+    text directly on the phone and returns the next action, removing the copy-paste and re-describing
+    step; users who often handle messages and schedules on their phone would choose it while out.'

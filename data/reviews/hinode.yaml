@@ -1,0 +1,42 @@
+- id: req-initial-hinode-2026-12-23
+  project_slug: hinode
+  level: initial
+  reviewed_at: '2026-12-23T02:21:10Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 GPU 环境重配耗时与空闲计费浪费的痛点，训练调试场景下不暂停的代价可直接核算。
+    evidence_ids:
+    - ev-70ef2cad41fb839c
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品定位一句，没有用户反馈或采用数据，尚看不出开发者是否已形成使用共识。
+    evidence_ids:
+    - ev-70ef2cad41fb839c
+  - gate: model
+    status: insufficient
+    reason: 买方可能是按用量付费的开发者或小团队，但材料未披露定价与计费方式，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-70ef2cad41fb839c
+  - gate: truth
+    status: insufficient
+    reason: 未说明暂停触发条件、恢复速度和数据保留方式，能否确定性交付尚不可核对。
+    evidence_ids:
+    - ev-70ef2cad41fb839c
+  next_validation: 收集 Hinode 官方定价页与文档，核对暂停触发条件、恢复流程和计费方式。
+  market: ''
+  job: 机器学习工程师在训练或调试模型时，需要保留已配置好的 GPU 环境并在空闲时停止计费。
+  job_en: Machine learning engineers training or debugging models need to keep a configured GPU environment
+    and stop billing when idle.
+  pain: GPU 环境配置耗时，关掉后要重装依赖；不关又按小时持续计费，空闲时段成本被浪费。
+  pain_en: GPU environments take time to configure and must be rebuilt after shutdown, while leaving them
+    on keeps hourly billing running and wastes idle cost.
+  current_alternative: 目前多靠手动开关实例、写脚本定时关机，或使用云厂商的按需实例并自行保存镜像。
+  current_alternative_en: Today teams mostly start and stop instances manually, script scheduled shutdowns,
+    or use on-demand cloud instances and save images themselves.
+  usage_reason: 推断：相比手动关机或定时脚本，Hinode 在保留环境配置的同时自动暂停，省去重装依赖和盯守空闲实例的步骤，因此频繁中断又重启训练的独立开发者会在调试阶段选择它。
+  usage_reason_en: 'Inference: unlike manual shutdown or scheduled scripts, Hinode pauses automatically
+    while keeping the environment, removing dependency reinstalls and idle-instance watching, so independent
+    developers who repeatedly pause and resume training would choose it during debugging.'

@@ -1,6 +1,6 @@
 ---
 slug: 获中国信通院权威认可无问芯穹通过token服务安全可信专项评测
-name: 获中国信通院权威认可！无问芯穹通过Token服务安全可信专项评测
+name: 无问芯穹
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://qbitai.com/2026/12/518764.html
 summary: Token 用得起，也用得放心
 first_seen: '2026-12-23T02:21:52Z'
 last_seen: '2026-12-23T02:21:52Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# 获中国信通院权威认可！无问芯穹通过Token服务安全可信专项评测
+# 无问芯穹
 
 Token 用得起，也用得放心
 

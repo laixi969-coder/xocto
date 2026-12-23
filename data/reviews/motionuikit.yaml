@@ -1,0 +1,42 @@
+- id: req-initial-motionuikit-2026-12-23
+  project_slug: motionuikit
+  level: initial
+  reviewed_at: '2026-12-23T02:21:10Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它解决什么需求、什么痛点仅有一句比喻，无法还原具体任务与旧流程。
+    evidence_ids:
+    - ev-3760dcc8aa707a6d
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：价值关证据不足，且无采用或关注数据。
+    evidence_ids:
+    - ev-3760dcc8aa707a6d
+  - gate: model
+    status: insufficient
+    reason: 未进入：价值关证据不足，买方与收费路径未披露。
+    evidence_ids:
+    - ev-3760dcc8aa707a6d
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值关证据不足，无法判断交付确定性。
+    evidence_ids:
+    - ev-3760dcc8aa707a6d
+  next_validation: 收集 MotionUIKit 官方产品页或文档，确认其输入材料、检查动作与交付结果。
+  market: ''
+  job: 使用 AI 代理开发界面的工程师在生成代码后，需要检查界面是否符合设计规范；具体材料与交付未披露。
+  job_en: Engineers using AI agents to build interfaces need to check whether generated code meets design
+    standards; specific materials and outputs are undisclosed.
+  pain: 公开材料仅称 AI 代理缺少设计工程师的视角，未说明具体缺陷或后果，痛点强度无法判断。
+  pain_en: The public material only says AI agents lack a design engineer's perspective, without stating
+    specific defects or consequences, so pain intensity cannot be judged.
+  current_alternative: 工程师通常自行审查生成代码，或依赖设计系统文档与人工走查。
+  current_alternative_en: Engineers typically review generated code themselves, or rely on design system
+    documentation and manual walkthroughs.
+  usage_reason: 推断：若它能在代理生成界面后自动指出设计偏差，可减少人工走查；但公开材料未说明具体动作与可核对结果，选择理由尚不成立。
+  usage_reason_en: 'Inference: if it could automatically flag design deviations after an agent generates
+    an interface, it would reduce manual walkthroughs; but the public material states no concrete action
+    or checkable result, so the reason to choose it is not yet established.'

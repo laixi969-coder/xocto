@@ -1,6 +1,6 @@
 ---
 slug: toyota-motor-europe-paves-the-way-to-an-ai-future-3x-faster
-name: Toyota Motor Europe Paves the Way to an AI Future 3x Faster with Snowflake AIM
+name: Toyota Motor Europe
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMijAFBVV95cUxQaDRJMlBXcEYy
 summary: Toyota Motor Europe Paves the Way to an AI Future 3x Faster with Snowflake AIM Snowflake
 first_seen: '2026-12-23T02:21:59Z'
 last_seen: '2026-12-23T02:21:59Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# Toyota Motor Europe Paves the Way to an AI Future 3x Faster with Snowflake AIM
+# Toyota Motor Europe
 
 Toyota Motor Europe Paves the Way to an AI Future 3x Faster with Snowflake AIM Snowflake
 

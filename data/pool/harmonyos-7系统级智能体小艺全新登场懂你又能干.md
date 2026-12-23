@@ -1,6 +1,6 @@
 ---
 slug: harmonyos-7系统级智能体小艺全新登场懂你又能干
-name: HarmonyOS 7系统级智能体小艺全新登场，懂你又能干
+name: HarmonyOS 7
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiVkFVX3lxTE5EckNBeVZ4OE4w
 summary: HarmonyOS 7系统级智能体小艺全新登场，懂你又能干 TOM科技
 first_seen: '2026-09-07T09:31:00Z'
 last_seen: '2026-09-07T15:53:24Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# HarmonyOS 7系统级智能体小艺全新登场，懂你又能干
+# HarmonyOS 7
 
 HarmonyOS 7系统级智能体小艺全新登场，懂你又能干 TOM科技
 

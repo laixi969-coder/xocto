@@ -1,6 +1,6 @@
 ---
 slug: hcltech-launches-amd-ai-factory-hub-in-chennai-to-accelerate
-name: HCLTech launches AMD AI Factory Hub in Chennai to accelerate enterprise AI adoption
+name: HCLTech AMD AI Factory Hub
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiswFBVV95cUxPcnJIX3JJRnpK
 summary: HCLTech launches AMD AI Factory Hub in Chennai to accelerate enterprise AI adoption varindia
 first_seen: '2026-12-23T02:21:59Z'
 last_seen: '2026-12-23T02:21:59Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# HCLTech launches AMD AI Factory Hub in Chennai to accelerate enterprise AI adoption
+# HCLTech AMD AI Factory Hub
 
 HCLTech launches AMD AI Factory Hub in Chennai to accelerate enterprise AI adoption varindia
 

@@ -23,7 +23,7 @@ summary: Meet Vignesh Rajendran, the 29-year-old Indian-origin founder who began
   biology in The Times of India
 first_seen: '2026-12-23T02:21:59Z'
 last_seen: '2026-12-23T02:21:59Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

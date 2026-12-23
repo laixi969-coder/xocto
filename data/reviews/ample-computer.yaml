@@ -1,0 +1,44 @@
+- id: req-initial-ample-computer-2026-12-23
+  project_slug: ample-computer
+  level: initial
+  reviewed_at: '2026-12-23T02:21:10Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它解决编码代理缺少可用云端环境的需求，但公开材料只有一句定位，具体动作与交付不清。
+    evidence_ids:
+    - ev-ebca12267ffb1857
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品发布页，无采用规模或用户反馈，无法判断共识。
+    evidence_ids:
+    - ev-ebca12267ffb1857
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与计费方式；可能按云资源用量或订阅收费，这是判断而非事实。
+    evidence_ids:
+    - ev-ebca12267ffb1857
+  - gate: truth
+    status: insufficient
+    reason: 未说明环境隔离、权限边界与人工确认机制，交付确定性无法核对。
+    evidence_ids:
+    - ev-ebca12267ffb1857
+  next_validation: 收集 Ample Computer 官方产品页或文档，核对环境配置流程、隔离与权限边界及定价方式。
+  market: ''
+  job: 开发者在让编码代理运行需要独立云端环境的任务时，处理代码仓库与依赖配置材料，完成环境搭建并执行任务。
+  job_en: Developers who let a coding agent run tasks that need an isolated cloud environment, working
+    with code repositories and dependency configuration materials to set up the environment and execute
+    the task.
+  pain: 编码代理执行任务前需要可用的云端环境，手动配置依赖与权限耗时且容易出错。
+  pain_en: A coding agent needs a usable cloud environment before executing tasks, and manually configuring
+    dependencies and permissions is time-consuming and error-prone.
+  current_alternative: 开发者通常手动创建云主机或容器，并自行安装依赖与配置访问权限。
+  current_alternative_en: Developers typically create cloud hosts or containers manually and install dependencies
+    and configure access permissions themselves.
+  usage_reason: 推断：若 Ample Computer 能让编码代理自行完成环境搭建，开发者可省去手动创建云主机与安装依赖的步骤，因此会在需要快速给代理准备运行环境时选择它；目前缺少具体流程与使用反馈。
+  usage_reason_en: 'Inference: if Ample Computer lets a coding agent set up the environment itself, developers
+    can skip manually creating cloud hosts and installing dependencies, so they would choose it when they
+    need to quickly prepare a runtime environment for an agent; concrete workflow and usage feedback are
+    currently missing.'

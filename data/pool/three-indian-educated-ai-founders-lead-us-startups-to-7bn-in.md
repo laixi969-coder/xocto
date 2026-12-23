@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMi6gFBVV95cUxNMFF0Skd0RVF5
 summary: Three Indian-educated AI founders lead US startups to $7bn in funding The Times of India
 first_seen: '2026-12-23T02:21:59Z'
 last_seen: '2026-12-23T02:21:59Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

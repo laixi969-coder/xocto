@@ -1,0 +1,42 @@
+- id: req-initial-flytrap-2026-12-23
+  project_slug: flytrap
+  level: initial
+  reviewed_at: '2026-12-23T02:21:10Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决代理执行攻击性任务时越权和不可追溯的痛点，授权测试场景下不拦截的代价明确。
+    evidence_ids:
+    - ev-06f992af390e38a2
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品定位一句，没有用户反馈、采用或社区讨论，尚看不出安全团队是否已形成使用共识。
+    evidence_ids:
+    - ev-06f992af390e38a2
+  - gate: model
+    status: insufficient
+    reason: 开源项目，买方可能是安全团队自建或托管服务，但材料未说明收费方式，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-06f992af390e38a2
+  - gate: truth
+    status: insufficient
+    reason: 未说明拦截规则、误报处理和人工确认边界，能否确定性阻断越界请求尚不可核对。
+    evidence_ids:
+    - ev-06f992af390e38a2
+  next_validation: 收集 Flytrap 仓库的 README 与 issue 讨论，核对拦截规则、部署方式和是否有安全团队报告实际使用。
+  market: ''
+  job: 安全工程师在授权范围内让 AI 代理执行渗透测试或漏洞利用任务时，需要限制代理能访问的目标并保留操作记录。
+  job_en: Security engineers letting AI agents run authorized penetration tests or exploit tasks need
+    to limit which targets the agent can reach and keep an operation log.
+  pain: 代理自主执行攻击性操作时可能越出授权范围或误伤生产系统，事后难以追溯是哪一步发出的请求。
+  pain_en: Autonomous agents running offensive actions may exceed authorization or hit production systems,
+    and it is hard to trace afterward which step issued a request.
+  current_alternative: 目前多靠人工盯着终端、在提示词里写限制，或用通用网络防火墙和代理日志事后排查。
+  current_alternative_en: Today teams mostly watch terminals manually, write limits into prompts, or rely
+    on generic network firewalls and proxy logs for after-the-fact review.
+  usage_reason: 推断：相比靠提示词约束和事后翻日志，Flytrap 在代理请求发出时直接拦截越界目标，把事后排查前移为执行中的阻断，因此做红队或代理安全评估的团队会在授权测试场景选择它。
+  usage_reason_en: 'Inference: unlike prompt constraints and post-hoc log review, Flytrap blocks out-of-scope
+    targets as the agent issues requests, moving review from after the fact to in-flight blocking, so
+    red teams and agent security evaluators would choose it for authorized testing.'

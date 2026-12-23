@@ -1,0 +1,42 @@
+- id: req-initial-ramulus-2026-12-23
+  project_slug: ramulus
+  level: initial
+  reviewed_at: '2026-12-23T02:21:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多编码代理并行时需手动切换、分配与汇总的问题，提供统一编排工作台。
+    evidence_ids:
+    - ev-70596072a6700291
+  - gate: consensus
+    status: insufficient
+    reason: 仓库有 60 星与 4 个开放 issue，但缺少用户反馈或采用数据，场景共识未明。
+    evidence_ids:
+    - ev-70596072a6700291
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径，团队付费方式尚不明确。
+    evidence_ids:
+    - ev-70596072a6700291
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明代理间如何协作、结果如何合并与审查，交付确定性待核验。
+    evidence_ids:
+    - ev-70596072a6700291
+  next_validation: 查看该仓库的 README 与开放 issue，核验多代理调度机制、结果汇总方式及是否有团队使用案例。
+  market: ''
+  job: 开发团队在需要同时运行多个编码代理处理不同任务时，用该工作台编排代理并得到汇总后的工作结果。
+  job_en: Development teams running multiple coding agents on different tasks simultaneously use the workbench
+    to orchestrate agents and obtain aggregated results.
+  pain: 多个编码代理并行时，开发者需在多个终端或工具间切换、手动分配任务并汇总输出，协调成本高。
+  pain_en: With multiple coding agents running in parallel, developers must switch between terminals or
+    tools, manually assign tasks, and aggregate outputs, creating high coordination cost.
+  current_alternative: 在多个终端或 IDE 中分别启动代理，手动复制任务与结果。
+  current_alternative_en: Launching agents separately in multiple terminals or IDEs and manually copying
+    tasks and results.
+  usage_reason: 推断：相较在多个终端间手动切换，它在单一工作台内统一调度多个代理并汇总输出，减少任务分配与结果收集的步骤，因此同时使用多个编码代理的团队会尝试它。
+  usage_reason_en: 'Inference: compared with manually switching between terminals, it schedules multiple
+    agents and aggregates outputs in one workbench, reducing task assignment and result collection steps,
+    so teams using several coding agents would try it.'

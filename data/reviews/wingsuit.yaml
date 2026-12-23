@@ -1,0 +1,45 @@
+- id: req-initial-wingsuit-2026-12-23
+  project_slug: wingsuit
+  level: initial
+  reviewed_at: '2026-12-23T02:21:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决双手被占用时操作电脑的需求，痛点是语音助手只能回答、不能代做，旧流程需手动点按或转文字再操作；结构上成立，属工作流推理。
+    evidence_ids:
+    - ev-66b4badc85455168
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 564 个星标，属关注度而非采用证据；没有用户反馈、案例或重复使用记录，无法判断是否形成使用共识。
+    evidence_ids:
+    - ev-66b4badc85455168
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径；可能靠托管服务、团队部署或本地模型支持收费，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-66b4badc85455168
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明代理可执行哪些操作、出错时如何确认或撤销，交付确定性无法核对；语音误识别与误操作的安全边界也未知。
+    evidence_ids:
+    - ev-66b4badc85455168
+  next_validation: 收集 wingsuit 仓库 README 与 issue 讨论，确认其支持的具体语音动作、人工确认机制及用户实际使用反馈。
+  market: ''
+  job: Mac 用户在双手被占用、不便敲键盘时，用语音让 AI 代理在本机完成打开应用、整理文件或执行命令等任务。
+  job_en: Mac users whose hands are busy or who cannot easily type use voice to have an AI agent open
+    apps, organize files or run commands on their machine.
+  pain: 旧做法是放下手头工作去点菜单、敲命令或复制粘贴到聊天窗口，步骤多且打断当前动作；语音助手通常只能回答，不能替用户完成操作。
+  pain_en: The old way is to stop what you are doing, click menus, type commands or paste into a chat
+    window, which is multi-step and interrupts the current action; voice assistants usually only answer
+    and cannot perform the operation for the user.
+  current_alternative: 手动使用键盘鼠标、系统自带听写、Siri 或把语音转文字后再粘贴给聊天助手。
+  current_alternative_en: Manual keyboard and mouse use, built-in dictation, Siri, or transcribing speech
+    and pasting it into a chat assistant.
+  usage_reason: 推断：相较听写后还要自己执行，wingsuit 把语音直接交给模型并让代理执行动作，省去“转成文字再手动操作”的一步；双手被占用的 Mac 用户会因此选择它。但可执行动作范围与确认机制未披露，实际减少多少步骤尚不能核对。
+  usage_reason_en: 'Inference: compared with dictating and then acting manually, wingsuit passes speech
+    straight to a model and lets the agent perform the action, removing the step of converting speech
+    to text and then operating by hand; hands-busy Mac users would choose it for that reason. The range
+    of actions and confirmation mechanism are undisclosed, so the actual step reduction cannot yet be
+    checked.'

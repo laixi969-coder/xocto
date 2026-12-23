@@ -1,0 +1,44 @@
+- id: req-initial-build-agentic-workflows-for-in-house-legal-teams-with-aws-qu-2026-12-23
+  project_slug: build-agentic-workflows-for-in-house-legal-teams-with-aws-qu
+  level: initial
+  reviewed_at: '2026-12-23T02:21:51Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决企业内部法务回答合同条款咨询时跨文档库、研究工具、邮件和表格找材料并起草带引用答复的需求，痛点具体且旧流程清晰。
+    evidence_ids:
+    - ev-7dd0f10a37282bbe
+  - gate: consensus
+    status: insufficient
+    reason: 材料只说明法务团队需要统一工作区，未给出采用规模、客户案例或用户反馈，共识强度无法判断。
+    evidence_ids:
+    - ev-7dd0f10a37282bbe
+  - gate: model
+    status: insufficient
+    reason: 未披露定价或计费方式；买方可能是企业法务部门，但付费路径与按什么计价均未公开，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-7dd0f10a37282bbe
+  - gate: truth
+    status: supported
+    reason: 答复要求带引用并由律师复核后才发出，人工确认边界明确，交付物可核对，贴近法务工作的第一性目标。
+    evidence_ids:
+    - ev-7dd0f10a37282bbe
+  next_validation: AWS Quick 行业目录中 Harvey 连接器的官方文档或定价页，确认计费方式与可部署范围。
+  market: ''
+  job: 企业内部法务在销售、财务、产品同事提出合同条款问题时，从文档库、研究工具、邮件和表格中找合同、读条款、查法律依据并写出带引用的答复。
+  job_en: In-house counsel, when sales, finance or product colleagues raise contract-clause questions,
+    must find contracts across document stores, research tools, email and spreadsheets, read the clauses,
+    check legal authority and write a cited reply.
+  pain: 每次答复都要跨多个工具找文件、读条款、查法源再写回复，上下文在工具切换中丢失，律师还要逐条核对引用。
+  pain_en: Each answer requires hunting files, reading clauses and checking legal sources across several
+    tools; context is lost at every handoff and lawyers must verify each citation.
+  current_alternative: 法务人员手工在文档库检索合同、用独立法律研究工具查法源、在邮件和表格中整理，再自行起草回复。
+  current_alternative_en: Legal staff manually search the document store, use a separate legal research
+    tool, compile notes in email and spreadsheets, then draft the reply themselves.
+  usage_reason: 推断：相较手工跨工具检索，代理在一次请求中完成找合同、问法律 AI、查研究来源并合并公司数据，直接产出带引用的草稿，省去律师在多个系统间搬运上下文和从零起草的步骤，因此高频处理业务咨询的企业法务会在需要可复核答复时选择它。
+  usage_reason_en: 'Inference: versus manual cross-tool searching, the agent finds contracts, queries
+    the legal AI, checks research sources and merges company data in one request to produce a cited draft,
+    removing context-shuttling and from-scratch drafting; in-house teams handling frequent business queries
+    would choose it when a reviewable answer is needed.'

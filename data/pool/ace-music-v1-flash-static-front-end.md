@@ -21,7 +21,7 @@ canonical_url: https://huggingface.co/spaces/ReyAdm/ace-music-static
 summary: Static front-end mirror of the ACE Music V1 Flash UI
 first_seen: '2026-12-23T02:21:50Z'
 last_seen: '2026-12-23T02:21:50Z'
-status: pending_filter
+status: rejected
 sources:
 - huggingface
 sightings:

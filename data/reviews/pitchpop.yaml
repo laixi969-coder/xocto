@@ -1,0 +1,42 @@
+- id: req-initial-pitchpop-2026-12-23
+  project_slug: pitchpop
+  level: initial
+  reviewed_at: '2026-12-23T02:21:10Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决自学者听不出音准偏差、纠错滞后的痛点，实时音高反馈加课程构成可确定交付的练习闭环。
+    evidence_ids:
+    - ev-fee470dfc05bd6cc
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品发现页的一条描述，没有用户评价、使用量或课程完成数据，无法判断是否形成持续练习习惯。
+    evidence_ids:
+    - ev-fee470dfc05bd6cc
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、订阅或课程收费方式，买方可能是个人学习者或声乐机构，付费路径尚不明确。
+    evidence_ids:
+    - ev-fee470dfc05bd6cc
+  - gate: truth
+    status: insufficient
+    reason: 实时音高监测能否准确区分音准问题与音色、气息问题，以及课程是否由 AI 生成，公开材料均未说明。
+    evidence_ids:
+    - ev-fee470dfc05bd6cc
+  next_validation: 收集 PitchPop 官方定价页或课程说明页，确认收费方式、课程内容来源及实时反馈的准确度说明。
+  market: ''
+  job: 业余歌手在练唱一首歌时对着麦克风演唱，需要知道哪些音偏高或偏低，并据此完成针对性练习。
+  job_en: Amateur singers practicing a song into a microphone need to see which notes are sharp or flat
+    and adjust their practice accordingly.
+  pain: 自学唱歌的人听不出自己的音准偏差，往往要等老师上课或反复听录音才能发现问题，纠错滞后且成本高。
+  pain_en: Self-taught singers cannot reliably hear their own pitch errors and often wait for a lesson
+    or repeated listening to spot them, making correction slow and costly.
+  current_alternative: 找声乐老师一对一上课、看 YouTube 教学视频、用调音器或录音软件自行比对。
+  current_alternative_en: One-on-one vocal lessons, YouTube tutorials, or manually comparing recordings
+    with a tuner or audio software.
+  usage_reason: 推断：实时音高监测把“唱完再回听找问题”变成“唱的同时看到偏差”，减少一次录音回放和人工比对；配合 98 节课程，自学者可在没有老师在场时完成纠错练习，因此会有人选择它。
+  usage_reason_en: 'Inference: real-time pitch monitoring turns post-recording review into seeing deviation
+    while singing, removing one playback-and-comparison step; with 98 lessons, self-learners can correct
+    pitch without a teacher present, which is why they would choose it.'

@@ -22,7 +22,7 @@ summary: "### Patch Changes\n\n- Updated dependencies [d2f44df]\n- Updated depen
   \ @ai-sdk/harness@2.0.12"
 first_seen: '2026-12-23T02:21:15Z'
 last_seen: '2026-12-23T02:21:15Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

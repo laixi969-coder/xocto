@@ -1,6 +1,6 @@
 ---
 slug: ai-startup-petrichor-raises-26-million-in-reportedly-record
-name: AI startup Petrichor raises €2.6 million in reportedly record-breaking Western Balkan pre-Seed round
+name: Petrichor
 builder: ''
 category: ''
 summary_zh: ''
@@ -22,7 +22,7 @@ summary: AI startup Petrichor raises €2.6 million in reportedly record-breakin
   round EU-Startups
 first_seen: '2026-12-23T02:21:59Z'
 last_seen: '2026-12-23T02:21:59Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -33,7 +33,7 @@ sightings:
   kind: news
 ---
 
-# AI startup Petrichor raises €2.6 million in reportedly record-breaking Western Balkan pre-Seed round
+# Petrichor
 
 AI startup Petrichor raises €2.6 million in reportedly record-breaking Western Balkan pre-Seed round EU-Startups
 

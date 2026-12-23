@@ -1,0 +1,42 @@
+- id: req-initial-breadpilot-update-v061-2026-12-23
+  project_slug: breadpilot-update-v061
+  level: initial
+  reviewed_at: '2026-12-23T02:21:10Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 仅知是面向 Pico 与 Arduino Uno 的 3D 电子实验室，未说明解决什么具体痛点，价值关证据不足。
+    evidence_ids:
+    - ev-cbe0edc9aa16f2dd
+  - gate: consensus
+    status: insufficient
+    reason: 仅有少量社区关注且无评论，缺少采用或反馈证据。
+    evidence_ids:
+    - ev-cbe0edc9aa16f2dd
+  - gate: model
+    status: insufficient
+    reason: 开源项目，付费路径与买方未披露，属推断。
+    evidence_ids:
+    - ev-cbe0edc9aa16f2dd
+  - gate: truth
+    status: insufficient
+    reason: AI 在其中的具体动作与交付结果未说明，无法判断承诺能否确定性交付。
+    evidence_ids:
+    - ev-cbe0edc9aa16f2dd
+  next_validation: 收集仓库 README 与 issue 中关于 AI 具体动作、使用场景和用户反馈的公开说明。
+  market: ''
+  job: 电子工程学生或硬件创客在搭建 Pico 与 Arduino Uno 电路时，通过 3D 电子实验室查看和调整电路连接，完成原型搭建任务。
+  job_en: Electronics students or hardware makers building Pico and Arduino Uno circuits use the 3D electronics
+    lab to view and adjust circuit connections and complete prototype-building tasks.
+  pain: 公开材料只说明它是 3D 电子实验室，未说明接线错误、调试或学习中的具体痛点，需求强度无法判断。
+  pain_en: Public material only describes it as a 3D electronics lab and does not specify wiring-error,
+    debugging or learning pain points, so demand strength cannot be judged.
+  current_alternative: 使用面包板实物、Fritzing 或 Tinkercad 等电路设计与仿真工具。
+  current_alternative_en: Using physical breadboards, Fritzing, Tinkercad or similar circuit design and
+    simulation tools.
+  usage_reason: 推断：若 3D 视图能减少接线错误和反复查线，学生或创客会在原型搭建时选择它；但材料未说明 AI 的具体动作，选择理由尚不成立。
+  usage_reason_en: 'Inference: if the 3D view reduces wiring errors and repeated tracing, students or
+    makers would choose it during prototyping; however, the material does not specify the AI''s actions,
+    so the reason to choose it is not yet established.'

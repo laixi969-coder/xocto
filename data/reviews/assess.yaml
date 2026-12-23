@@ -1,0 +1,43 @@
+- id: req-initial-assess-2026-12-23
+  project_slug: assess
+  level: initial
+  reviewed_at: '2026-12-23T02:21:59Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决 AI 代理绕过网站防护的评估需求，但材料只有一句标题，无法确认具体任务、交付与不采用的后果。
+    evidence_ids:
+    - ev-dbe9b96afeab313d
+  - gate: consensus
+    status: insufficient
+    reason: 仅有少量社区关注，没有用户反馈、客户案例或采用行为可说明谁在什么场景下使用。
+    evidence_ids:
+    - ev-dbe9b96afeab313d
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、买方或收费方式，无法判断钱来自安全团队、站点运营方还是其他一方。
+    evidence_ids:
+    - ev-dbe9b96afeab313d
+  - gate: truth
+    status: insufficient
+    reason: 无法核验检测是否可复现、结果是否确定，以及人工确认边界；另一条 TriHelix 报道与 assess 无明确关联。
+    evidence_ids:
+    - ev-dbe9b96afeab313d
+    - ev-b3247845790e262a
+  next_validation: 收集 assess 官方页面的产品说明、检测示例或定价页，确认其输入、检测动作与交付报告。
+  market: ''
+  job: 网站安全负责人或运维人员在 AI 代理可能被用于绕过防护时，需要判断现有站点防护是否可被绕过，并据此决定加固顺序。
+  job_en: Website security leads or operators, when AI agents may be used to bypass defenses, need to
+    judge whether current site protection can be bypassed and decide hardening priorities.
+  pain: 现有安全测试多针对传统脚本和人工攻击，团队缺少针对 AI 代理行为的评估口径，难以判断哪些防护环节先失效。
+  pain_en: Existing security testing mostly targets traditional scripts and manual attacks; teams lack
+    an assessment standard for AI agent behavior and struggle to tell which defenses fail first.
+  current_alternative: 依靠通用渗透测试、漏洞扫描器或安全团队手工验证，针对 AI 代理的专项测试较少。
+  current_alternative_en: Public materials do not yet show how users complete this job today or what they
+    replace.
+  usage_reason: 推断：若产品能给出可复现的代理绕过测试结果和加固建议，安全团队可在常规扫描之外补上代理场景的检查；但材料未说明具体动作与交付，选择理由尚不成立。
+  usage_reason_en: 'Inference: if the product delivers reproducible agent-bypass test results and hardening
+    advice, security teams could add agent-scenario checks beyond routine scans; however, the materials
+    do not describe the actions or deliverable, so the reason to choose it is not yet established.'

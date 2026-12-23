@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMi0wFBVV95cUxNd1VONXRwVHpG
 summary: SAP's Buyback Persistence Meets a Choppy Tape as AI Debate Shifts AD HOC NEWS
 first_seen: '2026-09-07T11:40:48Z'
 last_seen: '2026-09-07T15:53:24Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

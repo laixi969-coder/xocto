@@ -113,7 +113,7 @@ summary: '### API changes
   - [PyPI v3.14.0] https://pypi.org/project/mistralai/3.14.0 - .'
 first_seen: '2026-12-23T02:21:15Z'
 last_seen: '2026-12-23T02:21:15Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

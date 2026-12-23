@@ -1,6 +1,6 @@
 ---
 slug: updates-to-vercel-agent-investigations-in-observability-plus
-name: Updates to Vercel Agent Investigations in Observability Plus
+name: Vercel Agent Investigations
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://vercel.com/changelog/updates-to-vercel-agent-investigatio
 summary: ''
 first_seen: '2026-12-23T02:21:51Z'
 last_seen: '2026-12-23T02:21:51Z'
-status: pending_filter
+status: rejected
 sources:
 - officialfeeds
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# Updates to Vercel Agent Investigations in Observability Plus
+# Vercel Agent Investigations
 
 _（源没给简介）_
 

@@ -1,0 +1,40 @@
+- id: req-initial-mistral-discovery-2026-12-23
+  project_slug: mistral-discovery
+  level: initial
+  reviewed_at: '2026-12-23T02:21:10Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 只有面向科学家的定位，无法确认具体任务、痛点和交付。
+    evidence_ids:
+    - ev-429d1bd0060f5512
+  - gate: consensus
+    status: insufficient
+    reason: 社区讨论热度只能说明关注，不能证明科研人员持续采用。
+    evidence_ids:
+    - ev-429d1bd0060f5512
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、买方或按结果收费方式。
+    evidence_ids:
+    - ev-429d1bd0060f5512
+  - gate: truth
+    status: insufficient
+    reason: 缺少可复现实验、数据安全与人工复核边界说明。
+    evidence_ids:
+    - ev-429d1bd0060f5512
+  next_validation: 收集 Mistral Discovery 官方产品页或文档，确认输入材料、具体动作、交付物与定价。
+  market: ''
+  job: 科研人员在实验设计、数据分析和文献处理时，需要把材料转化为可复核的研究结论。
+  job_en: Researchers need to turn experimental design, data analysis and literature materials into reviewable
+    research conclusions.
+  pain: 科研流程涉及大量非结构化材料，人工整理和复核耗时，但现有材料未说明 Discovery 具体缓解哪一步。
+  pain_en: Research workflows involve large amounts of unstructured material and time-consuming manual
+    review, but the material does not say which step Discovery addresses.
+  current_alternative: 通用聊天模型、统计软件和人工文献整理。
+  current_alternative_en: General chat models, statistical software and manual literature review.
+  usage_reason: 推断：若产品能直接处理实验或文献材料并给出可复核结果，科研人员可能选择它替代零散工具；当前无法确认具体动作。
+  usage_reason_en: 'Inference: if it processes experimental or literature material into reviewable results,
+    researchers may choose it over scattered tools; the specific action is currently unconfirmed.'

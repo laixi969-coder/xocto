@@ -1,6 +1,6 @@
 ---
 slug: ai-智能体公司-pickle-完成-7300-万美元-a-轮融资
-name: AI 智能体公司 Pickle 完成 7300 万美元 A 轮融资
+name: Pickle
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiZkFVX3lxTE9RMmRSVHFlQ25H
 summary: AI 智能体公司 Pickle 完成 7300 万美元 A 轮融资 TradingView
 first_seen: '2026-12-23T02:21:59Z'
 last_seen: '2026-12-23T02:21:59Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# AI 智能体公司 Pickle 完成 7300 万美元 A 轮融资
+# Pickle
 
 AI 智能体公司 Pickle 完成 7300 万美元 A 轮融资 TradingView
 

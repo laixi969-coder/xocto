@@ -999,3 +999,49 @@
   usage_reason_en: 'Inference: compared with manually messaging each person, connected Muses can directly
     compare calendars and relay questions, cutting the ask-wait-reconfirm loop, so users who regularly
     schedule with a fixed set of people would try it; no adoption or retention data is public.'
+- id: req-initial-muse-by-meta-2026-12-23
+  project_slug: muse-by-meta
+  level: initial
+  reviewed_at: '2026-12-23T02:20:40Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决邮件、日历、预订和购物分散在多应用、需逐项手动处理的需求，不处理的后果是漏邮件、错过预约或日程冲突；页面功能说明支持这一任务结构，但属工作流推理。
+    evidence_ids:
+    - ev-56b6ddb7a498ef2b
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 Meta 官方介绍页，没有用户评价、采用规模或重复使用证据，无法判断用户是否已把它留在日常流程中。
+    evidence_ids:
+    - ev-56b6ddb7a498ef2b
+  - gate: model
+    status: insufficient
+    reason: 页面未披露定价、付费方式或可用地区；推断可能由 Meta 通过订阅或生态服务变现，但这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-56b6ddb7a498ef2b
+  - gate: truth
+    status: insufficient
+    reason: 页面未说明代理如何接入账户、预订或购物是否需要用户确认、失败如何处理；这些决定交付能否确定发生，目前无法核对。
+    evidence_ids:
+    - ev-56b6ddb7a498ef2b
+  next_validation: 收集 Meta Muse 官方帮助中心或发布说明中关于账户接入、执行确认与失败处理的文档，以核对代理能否确定性完成预订和购物。
+  market: ''
+  job: 个人用户在邮件堆积、需要订位购物或安排日程时，把目标交给代理，由它整理邮件、管理日历、完成预订或购物，并生成健身计划。
+  job_en: Individual users with crowded inboxes or scheduling, booking and shopping needs hand a goal
+    to the agent, which sorts email, manages calendars, completes bookings or purchases and builds fitness
+    plans.
+  pain: 这些任务分散在邮件、日历和多个预订或购物应用之间，用户需要反复切换、逐项操作并记住截止时间；不处理会错过预约、漏掉邮件或日程冲突。
+  pain_en: These tasks are scattered across email, calendars and several booking or shopping apps, forcing
+    users to switch repeatedly, act item by item and track deadlines; skipping them risks missed appointments,
+    overlooked email or schedule conflicts.
+  current_alternative: 用户目前自己操作各应用，或分别使用邮件整理、日历提醒和预订平台；部分人用通用聊天助手起草内容，但执行仍需手动完成。
+  current_alternative_en: Users currently operate each app themselves or rely separately on email sorting,
+    calendar reminders and booking platforms; some use general chat assistants to draft content but still
+    execute manually.
+  usage_reason: 推断：相较逐个打开应用手动操作，Muse 接收一个目标后直接跨邮件、日历和预订环节执行，减少用户逐项切换和重复输入的步骤；需要代处理多类日常事务、又愿意授权账户的个人用户会在这种情况下选择它。页面未说明确认机制，执行可靠性尚无法核对。
+  usage_reason_en: 'Inference: compared with opening each app and acting manually, Muse takes one goal
+    and acts across email, calendar and booking steps, cutting app switching and repeated input; individual
+    users who want several routine tasks handled and will grant account access would choose it in that
+    situation. The page does not describe confirmation, so execution reliability cannot yet be checked.'

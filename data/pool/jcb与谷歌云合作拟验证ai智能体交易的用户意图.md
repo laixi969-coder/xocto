@@ -1,11 +1,12 @@
 ---
 slug: jcb与谷歌云合作拟验证ai智能体交易的用户意图
-name: JCB与谷歌云合作，拟验证AI智能体交易的用户意图
+name: JCB
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: JCB与谷歌云拟合作验证AI智能体交易中的用户意图，属于支付平台侧的授权与风控机制变化，不是独立应用产品。
 inspiration: ''
-summary_en: ''
+summary_en: JCB and Google Cloud plan to test verifying user intent in AI-agent transactions, a payment-platform
+  authorization and risk-control change rather than a standalone application.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -21,7 +22,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiY0FVX3lxTFBkYnF5TGJ3S0oy
 summary: JCB与谷歌云合作，拟验证AI智能体交易的用户意图 移动支付网
 first_seen: '2026-12-23T02:21:59Z'
 last_seen: '2026-12-23T02:21:59Z'
-status: pending_filter
+status: market_context
 sources:
 - newssearch
 sightings:
@@ -32,7 +33,7 @@ sightings:
   kind: news
 ---
 
-# JCB与谷歌云合作，拟验证AI智能体交易的用户意图
+# JCB
 
 JCB与谷歌云合作，拟验证AI智能体交易的用户意图 移动支付网
 

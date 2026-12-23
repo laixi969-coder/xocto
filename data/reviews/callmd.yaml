@@ -1,0 +1,42 @@
+- id: req-initial-callmd-2026-12-23
+  project_slug: callmd
+  level: initial
+  reviewed_at: '2026-12-23T02:21:10Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 仅有一句定位，未说明会中提问解决什么具体痛点，价值关证据不足。
+    evidence_ids:
+    - ev-ad5de582268a51db
+  - gate: consensus
+    status: insufficient
+    reason: 发布页无关注或采用数据，缺少用户反馈。
+    evidence_ids:
+    - ev-ad5de582268a51db
+  - gate: model
+    status: insufficient
+    reason: 定价与付费路径未披露，买方可能是销售或协作团队，属推断。
+    evidence_ids:
+    - ev-ad5de582268a51db
+  - gate: truth
+    status: insufficient
+    reason: 实时性与回答准确性未说明，交付确定性待核验。
+    evidence_ids:
+    - ev-ad5de582268a51db
+  next_validation: 收集产品官网或发布页中关于输入方式、实时性、定价与用户评价的公开信息。
+  market: ''
+  job: 会议参与者或销售在会议进行中，针对实时讨论内容向 Call.md 提问，获取即时回答以完成会议中的信息核对任务。
+  job_en: Meeting participants or salespeople ask Call.md questions about live discussion during a meeting
+    to get immediate answers and complete in-meeting information-checking tasks.
+  pain: 公开材料只有一句定位，未说明会中信息核对的具体痛点与不采用后果，需求强度无法判断。
+  pain_en: Public material is a single positioning line and does not specify the pain of in-meeting information
+    checking or the cost of not using it, so demand strength cannot be judged.
+  current_alternative: 会后查看会议纪要，或会中手动搜索资料、询问同事。
+  current_alternative_en: Reviewing meeting notes afterward, or manually searching materials and asking
+    colleagues during the meeting.
+  usage_reason: 推断：若能在会中即时回答讨论相关问题，参与者可减少会后补查与打断讨论的步骤；但材料未说明输入与准确率，选择理由尚不成立。
+  usage_reason_en: 'Inference: if it can answer discussion-related questions in real time, participants
+    could reduce post-meeting lookups and interruptions; however, the material does not specify inputs
+    or accuracy, so the reason to choose it is not yet established.'

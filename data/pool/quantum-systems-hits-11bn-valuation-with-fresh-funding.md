@@ -1,6 +1,6 @@
 ---
 slug: quantum-systems-hits-11bn-valuation-with-fresh-funding
-name: Quantum Systems hits $11bn valuation with fresh funding
+name: Quantum Systems
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://sifted.eu/articles/quantum-systems-hits-11bn-valuation-wi
 summary: ''
 first_seen: '2026-12-23T02:21:52Z'
 last_seen: '2026-12-23T02:21:52Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# Quantum Systems hits $11bn valuation with fresh funding
+# Quantum Systems
 
 _（源没给简介）_
 

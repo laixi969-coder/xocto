@@ -1,6 +1,6 @@
 ---
 slug: claritev-nysectev-expands-healthcare-intelligence-offerings
-name: Claritev (NYSE:CTEV) Expands Healthcare Intelligence Offerings and Outlines 2027 Revenue Expectations
+name: Claritev
 builder: ''
 category: ''
 summary_zh: ''
@@ -22,7 +22,7 @@ summary: Claritev (NYSE:CTEV) Expands Healthcare Intelligence Offerings and Outl
   Kalkine
 first_seen: '2026-12-23T02:21:59Z'
 last_seen: '2026-12-23T02:21:59Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -33,7 +33,7 @@ sightings:
   kind: news
 ---
 
-# Claritev (NYSE:CTEV) Expands Healthcare Intelligence Offerings and Outlines 2027 Revenue Expectations
+# Claritev
 
 Claritev (NYSE:CTEV) Expands Healthcare Intelligence Offerings and Outlines 2027 Revenue Expectations Kalkine
 

@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiREFVX3lxTE9MOHgtMGNEWlMt
 summary: spiderSilk yespress.io
 first_seen: '2026-12-23T02:21:59Z'
 last_seen: '2026-12-23T02:21:59Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

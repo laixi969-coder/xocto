@@ -22,7 +22,7 @@ summary: RotoEdge Introduces AI-Powered Production Planning and Real-Time Machin
   News
 first_seen: '2026-12-23T02:21:59Z'
 last_seen: '2026-12-23T02:21:59Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

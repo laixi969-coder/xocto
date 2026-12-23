@@ -21,7 +21,7 @@ canonical_url: https://qbitai.com/2026/09/485431.html
 summary: OpenAI研究院人均带3个AI实习生
 first_seen: '2026-09-07T09:04:06Z'
 last_seen: '2026-09-07T15:53:16Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

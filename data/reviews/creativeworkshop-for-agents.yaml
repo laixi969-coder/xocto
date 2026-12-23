@@ -1,0 +1,44 @@
+- id: req-initial-creativeworkshop-for-agents-2026-12-23
+  project_slug: creativeworkshop-for-agents
+  level: initial
+  reviewed_at: '2026-12-23T02:21:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多格式创意素材分散处理、需在多个软件间切换的痛点，结构上成立；但具体处理动作与交付质量未披露。
+    evidence_ids:
+    - ev-f5d99f81ee7db93d
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 47 星和 29 分叉，30 个未关闭议题显示有讨论，但没有用户评价或采用案例说明谁在什么场景使用。
+    evidence_ids:
+    - ev-f5d99f81ee7db93d
+  - gate: model
+    status: insufficient
+    reason: 开源免费，未披露付费路径；可能通过企业支持或托管服务变现，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-f5d99f81ee7db93d
+  - gate: truth
+    status: insufficient
+    reason: 未披露具体处理能力、输出质量与人工确认边界，无法核对它是否确定性交付可用文件。
+    evidence_ids:
+    - ev-f5d99f81ee7db93d
+  next_validation: 收集该仓库的 README、议题与发布说明，核对其实际支持的格式、处理动作和输出示例。
+  market: ''
+  job: 设计师或内容制作者在需要批量处理图片、视频、音频、3D、SVG、PDF 或字体素材时，把素材交给该工具箱完成转换与处理，并取得可交付文件。
+  job_en: Designers or content producers hand image, video, audio, 3D, SVG, PDF or font assets to the
+    toolbox for conversion and processing when they need batch handling, and receive deliverable files.
+  pain: 创意素材格式多、工具分散，处理一批素材往往要在多个软件间切换并手工导出；这是基于产品覆盖多种格式的结构推理，尚无用户抱怨或案例佐证。
+  pain_en: Creative assets span many formats and tools, so processing a batch often requires switching
+    between multiple applications and exporting by hand; this is structural inference from the product's
+    multi-format coverage, with no user complaints or cases yet.
+  current_alternative: 设计师通常使用 Photoshop、ffmpeg、Blender 等桌面软件或在线转换站逐个处理素材。
+  current_alternative_en: Designers typically use desktop software such as Photoshop, ffmpeg or Blender,
+    or online conversion sites, to process assets one by one.
+  usage_reason: 推断：若该工具箱能把多格式处理集中到一次离线调用中，用户可省去在多个软件间切换和手工导出的步骤，因此需要批量处理素材的设计师或内容团队会在离线、隐私或批量场景下选择它；实际是否减少步骤仍待核验。
+  usage_reason_en: 'Inference: if the toolbox consolidates multi-format processing into one offline call,
+    users can skip switching between applications and exporting by hand, so designers or content teams
+    handling batches would choose it for offline, privacy or batch scenarios; whether it actually reduces
+    steps still needs verification.'

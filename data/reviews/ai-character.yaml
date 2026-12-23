@@ -1,0 +1,42 @@
+- id: req-initial-ai-character-2026-12-23
+  project_slug: ai-character
+  level: initial
+  reviewed_at: '2026-12-23T02:21:15Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它帮助创作者填写并导出角色卡，但材料未说明替代哪一步旧工作、解决什么具体痛点，价值结构无法还原。
+    evidence_ids:
+    - ev-ec8bdf4367a0532c
+  - gate: consensus
+    status: insufficient
+    reason: 仓库获 175 星，属于关注度信号，不能说明创作者已持续采用或形成共识。
+    evidence_ids:
+    - ev-ec8bdf4367a0532c
+  - gate: model
+    status: insufficient
+    reason: 开源工具未披露定价、付费路径或商业交付方式，买方与收费模式均未知。
+    evidence_ids:
+    - ev-ec8bdf4367a0532c
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明校验规则、导出格式的兼容性以及人工确认边界，无法判断承诺能否确定性交付。
+    evidence_ids:
+    - ev-ec8bdf4367a0532c
+  next_validation: 查看 ai-character 的在线预览与校验器页面，确认校验规则和导出 JSON 的字段结构。
+  market: ''
+  job: 角色扮演创作者在准备角色设定时，填写名字、性格、声音和场景并导出 JSON 提示词；材料未说明具体是谁、在什么情况下使用。
+  job_en: Roleplay creators preparing a character setting fill in name, traits, voice and scenario and
+    export JSON prompts; the material does not state who uses it or in what situation.
+  pain: 材料只描述了填写与导出功能，未说明此前手工编写角色提示词有什么具体困难或出错情况。
+  pain_en: The material only describes filling in and exporting and does not state any specific difficulty
+    or failure in writing character prompts by hand.
+  current_alternative: 创作者通常直接在聊天工具或文档里手写角色提示词；材料未说明本工具相较手写做法的具体差异。
+  current_alternative_en: Creators typically write character prompts by hand in chat tools or documents;
+    the material does not state how this tool differs from handwriting.
+  usage_reason: 推断：若校验和 JSON 导出能减少手写提示词时的格式错误，角色扮演创作者会在准备角色卡时试用；但现有材料未给出校验规则或用户反馈，选择理由尚不成立。
+  usage_reason_en: 'Inference: if validation and JSON export reduce format errors when writing prompts
+    by hand, roleplay creators would try it when preparing character cards; however, the material gives
+    no validation rules or user feedback, so the reason to choose it is not yet established.'

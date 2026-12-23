@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiSEFVX3lxTE9CZmg4NWFDcEYy
 summary: 外滩大会｜AI重塑金融范式：可信AI与金融智能体前沿论坛成功举办| 锚定可信底座，金融智能体从概念走向产业深落地 财联社
 first_seen: '2026-12-23T02:21:59Z'
 last_seen: '2026-12-23T02:21:59Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

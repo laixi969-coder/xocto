@@ -3,29 +3,28 @@ slug: muse-by-meta
 name: Meta Muse
 builder: Meta
 category: 通用助手
-summary_zh: Meta 的 Muse 是个人 AI 代理，会在用户处理日程与待办时主动提出建议并接手任务；新发布的 Muse Network 让用户把 Muse 与信任之人的 Muse 相连，由代理比对日历、转达信息并取回答案。具体交付形式与人工确认环节仍待核验。
-inspiration: 趋势：代理开始跨人协作，协调类任务从“人找人”转向“代理找代理”。切入：从家庭日程、小团队排期这类高频低价值协调环节进入，卖的是替人完成来回确认，而非再做一个聊天入口；Meta
-  已占通用入口，垂直场景仍有空间。
-summary_en: Meta's Muse is a personal AI agent that proactively suggests ideas and takes tasks off users'
-  plates; the new Muse Network connects a user's Muse with those of trusted people so the agents can compare
-  calendars, relay information, and fetch answers. The exact deliverables and human confirmation steps
-  remain to be verified.
-inspiration_en: 'Trend: agents are starting to coordinate across people, shifting scheduling from person-to-person
-  to agent-to-agent. Entry: start with high-frequency, low-value coordination such as family schedules
-  or small-team planning, selling completed back-and-forth confirmation rather than another chat entry
-  point; Meta owns the general entry, leaving room in vertical scenarios.'
+summary_zh: 个人用户在邮件堆积、需要订位购物或安排日程时打开 Meta Muse，把目标或任务交给代理，由它整理邮件、管理日历、预订、购物并制定健身计划；页面未说明代理具体调用哪些账户、是否需要逐步确认，以及最终交付如何核验，具体流程仍待核验。
+inspiration: 趋势：大厂把通用助手从问答推进到代用户执行邮件、日历、预订等跨应用任务，竞争焦点转向账户接入与执行确认。切入：不与 Meta 正面争夺通用入口，可从单一高摩擦流程切入，例如小商家或自由职业者的预约与改期，按完成的预约收费，并保留人工确认环节。
+summary_en: When email piles up or a user needs a booking, purchase or schedule arranged, they open Meta
+  Muse and hand it a goal or task; the agent sorts email, manages calendars, books, shops and builds fitness
+  plans. The page does not say which accounts it connects to, whether each step needs confirmation, or
+  how results are verified, so the concrete workflow remains to be checked.
+inspiration_en: 'Trend: large platforms are moving general assistants from answering questions to executing
+  cross-app tasks such as email, calendars and bookings, so competition shifts to account access and execution
+  confirmation. Entry: rather than fight Meta for the general entry point, start with one high-friction
+  flow, such as appointment booking and rescheduling for small businesses or freelancers, charging per
+  completed booking and keeping a human confirmation step.'
 priority_review: true
 project_type: new_application
 industries: []
 industries_en: []
 jobs:
-- 个人用户在安排与家人或同事的会面时，让各自的 Muse 比对日历并转达信息，以完成时间协调
-- 个人用户在需要向信任的人传递问题或信息时，通过相连的 Muse 代为获取答案
+- 个人用户在收到大量邮件或需要安排日程时，让代理整理邮件、管理日历并完成预订或购物任务
+- 个人用户在制定健身计划时，让代理根据目标生成计划
 jobs_en:
-- Individual users scheduling meetings with family or colleagues have their Muses compare calendars and
-  relay information to coordinate times
-- Individual users needing to pass questions or information to trusted people use connected Muses to obtain
-  answers
+- Individual users with crowded inboxes or scheduling needs ask the agent to sort email, manage calendars
+  and complete booking or shopping tasks
+- Individual users setting fitness goals ask the agent to generate a plan
 regions: []
 regions_en: []
 open_source: false
@@ -34,7 +33,7 @@ canonical_url: https://muse.ai
 summary: Your personal AI agent that gets things done
 first_seen: '2026-09-10T05:13:24Z'
 last_seen: '2026-12-23T02:20:40Z'
-status: pending_filter
+status: watching
 sources:
 - producthunt
 - marketfeeds

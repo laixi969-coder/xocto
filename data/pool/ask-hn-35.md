@@ -21,7 +21,7 @@ canonical_url: https://news.ycombinator.com/item?id=51002896
 summary: Where did you move to from Claude Code
 first_seen: '2026-12-23T02:21:10Z'
 last_seen: '2026-12-23T02:21:10Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

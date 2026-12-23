@@ -1,0 +1,43 @@
+- id: req-initial-spacedive-2026-12-23
+  project_slug: spacedive
+  level: initial
+  reviewed_at: '2026-12-23T02:21:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决语音操作桌面的需求，对行动不便和跨应用重复操作的用户痛点具体，结构上成立。
+    evidence_ids:
+    - ev-549f9678ef9f61d1
+  - gate: consensus
+    status: insufficient
+    reason: 只有开源仓库的星标和分叉数，没有用户反馈或使用案例，无法判断是否形成采用共识。
+    evidence_ids:
+    - ev-549f9678ef9f61d1
+  - gate: model
+    status: insufficient
+    reason: 项目自带 API 密钥，未说明任何收费或商业路径，买方和付费方式不清楚。
+    evidence_ids:
+    - ev-549f9678ef9f61d1
+  - gate: truth
+    status: insufficient
+    reason: 未说明误操作处理、权限边界和人工确认方式，桌面操作能否确定性交付仍不清楚。
+    evidence_ids:
+    - ev-549f9678ef9f61d1
+  next_validation: 查看 spacedive 仓库的 issue 与讨论，确认实际任务完成度、误操作处理和人工确认方式。
+  market: ''
+  job: macOS 用户在双手不便或需要跨应用操作时，用语音让代理查看屏幕、点击、输入、滚动并打开应用，完成原本要手动执行的操作。
+  job_en: macOS users who cannot easily use their hands or need cross-app actions use voice to have an
+    agent view the screen, click, type, scroll, and open apps, completing tasks they would otherwise do
+    manually.
+  pain: 跨应用操作需要反复切换窗口和手动点击，行动不便的用户更难完成，现有语音助手大多只能回答问题而不能操作桌面。
+  pain_en: Cross-app tasks require repeated window switching and manual clicking, which is harder for
+    users with limited mobility, and most voice assistants answer questions without operating the desktop.
+  current_alternative: 目前多靠键盘快捷键、系统辅助功能或人工逐步操作，缺少能看屏幕并执行动作的语音代理。
+  current_alternative_en: Today users rely on keyboard shortcuts, system accessibility features, or manual
+    step-by-step operation, with no voice agent that can see the screen and act.
+  usage_reason: 推断：若 spacedive 能根据语音指令直接完成点击和输入，就省去用户逐窗口手动操作的步骤，行动不便或需要免手操作的用户会优先选择它。
+  usage_reason_en: 'Inference: if spacedive can complete clicks and typing from voice commands, it removes
+    manual window-by-window operation, so users with limited mobility or needing hands-free control would
+    prefer it.'

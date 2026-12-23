@@ -21,7 +21,7 @@ canonical_url: https://producthunt.com/products/shopify
 summary: Bespoke software for every business
 first_seen: '2026-12-23T02:21:10Z'
 last_seen: '2026-12-23T02:21:10Z'
-status: pending_filter
+status: rejected
 sources:
 - producthunt
 sightings:

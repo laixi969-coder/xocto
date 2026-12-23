@@ -1,0 +1,42 @@
+- id: req-initial-serving-robots-on-the-clock-2026-12-23
+  project_slug: serving-robots-on-the-clock
+  level: initial
+  reviewed_at: '2026-12-23T02:21:50Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多台服务机器人共享单块 GPU 并按时完成闭环控制的需求，痛点是硬件成本和调度难度。
+    evidence_ids:
+    - ev-f9666ec12f4d861b
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 2 个点赞，缺少采用规模、用户反馈或持续使用证据。
+    evidence_ids:
+    - ev-f9666ec12f4d861b
+  - gate: model
+    status: insufficient
+    reason: 作为开源演示未披露商业模式，买方可能是机器人研发团队或系统集成商。
+    evidence_ids:
+    - ev-f9666ec12f4d861b
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明支持的机器人型号、任务类型、安全边界和交付确定性。
+    evidence_ids:
+    - ev-f9666ec12f4d861b
+  next_validation: 收集该开源项目的仓库说明或演示文档，核验支持的机器人型号、任务类型、安全边界和部署方式。
+  market: ''
+  job: 机器人研发团队在部署多台服务机器人时，需要让多台机器人共享一块 GPU 并按时完成闭环控制任务。
+  job_en: Robotics R&D teams deploying multiple service robots need to let several robots share one GPU
+    and complete closed-loop control tasks on time.
+  pain: 多台机器人各自占用 GPU 会抬高硬件成本，且多机同时运行时难以保证任务按时完成。
+  pain_en: Each robot occupying its own GPU raises hardware costs, and ensuring on-time task completion
+    when multiple robots run simultaneously is difficult.
+  current_alternative: 团队目前通常为每台机器人单独配置 GPU，或使用通用调度工具手动分配计算资源。
+  current_alternative_en: Teams currently typically assign a separate GPU to each robot or manually allocate
+    compute with general-purpose scheduling tools.
+  usage_reason: 推断：该演示在单块 GPU 上对多个机器人进行闭环、按时服务，减少为每台机器人单独配置 GPU 的硬件支出，因此多机器人部署团队会在算力受限时选择它。
+  usage_reason_en: 'Inference: the demo serves several robots in closed loop on one GPU, reducing hardware
+    spending on a separate GPU per robot, so multi-robot deployment teams would choose it when compute
+    is constrained.'

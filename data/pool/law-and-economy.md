@@ -21,7 +21,7 @@ canonical_url: https://law-and-economy.law.columbia.edu/content/legal-risks-pose
 summary: The Legal Risks Posed by AI Agents Accessing Bank Accounts
 first_seen: '2026-12-23T02:21:10Z'
 last_seen: '2026-12-23T02:21:10Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

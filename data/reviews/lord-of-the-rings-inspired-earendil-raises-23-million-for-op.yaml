@@ -1,0 +1,42 @@
+- id: req-initial-lord-of-the-rings-inspired-earendil-raises-23-million-for-op-2026-12-23
+  project_slug: lord-of-the-rings-inspired-earendil-raises-23-million-for-op
+  level: initial
+  reviewed_at: '2026-12-23T02:21:59Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它解决什么需求、什么痛点均未在材料中说明，仅知方向为开源 AI agent，无法还原具体任务与交付。
+    evidence_ids:
+    - ev-1cf61d8a40e698ed
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：价值关证据不足，且材料无用户采用或社区讨论信号。
+    evidence_ids:
+    - ev-1cf61d8a40e698ed
+  - gate: model
+    status: insufficient
+    reason: 未进入：价值关证据不足；仅知 2300 万欧元融资，买方与收费路径未披露。
+    evidence_ids:
+    - ev-1cf61d8a40e698ed
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值关证据不足；开源 agent 的交付确定性与人工边界均无材料支持。
+    evidence_ids:
+    - ev-1cf61d8a40e698ed
+  next_validation: 收集 Earendil 官方仓库或产品文档，确认其 agent 的具体输入、动作、交付物与部署方式。
+  market: ''
+  job: 开发团队在需要自建或定制 AI agent 时，处理模型调用、工具接入与部署配置，交付可运行且可审计的 agent 流程。
+  job_en: Development teams building or customizing AI agents handle model calls, tool integration and
+    deployment configuration to deliver a runnable, auditable agent workflow.
+  pain: 材料未说明具体痛点；从开源 agent 方向推断，团队自建时需自行处理模型接入、工具编排与部署维护，但缺少用户抱怨或替代行为的公开证据。
+  pain_en: The material names no specific pain; inferred from the open-source agent direction, teams must
+    handle model access, tool orchestration and deployment maintenance themselves, but no public evidence
+    of user complaints or workarounds is given.
+  current_alternative: 材料未提及现有替代方式；同类团队通常使用其他开源 agent 框架或自研脚本，此为推断。
+  current_alternative_en: The material names no current alternative; comparable teams typically use other
+    open-source agent frameworks or self-built scripts, which is an inference.
+  usage_reason: 材料未说明相较旧做法的具体改进，无法判断哪类用户会因哪一步负担减少而选择它；融资规模不能作为使用理由。
+  usage_reason_en: The material describes no concrete improvement over existing practice, so it is unclear
+    which users would choose it for which reduced burden; funding size is not a usage reason.

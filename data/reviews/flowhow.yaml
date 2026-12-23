@@ -1,0 +1,41 @@
+- id: req-initial-flowhow-2026-12-23
+  project_slug: flowhow
+  level: initial
+  reviewed_at: '2026-12-23T02:21:10Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 材料只给出上下文层定位，未说明具体用户任务、痛点或 AI 动作，无法确认它比现有文档库和口头询问多解决什么。
+    evidence_ids:
+    - ev-a79eb285d7aa3044
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：价值关未成立，且没有用户反馈、采用或重复使用证据。
+    evidence_ids:
+    - ev-a79eb285d7aa3044
+  - gate: model
+    status: insufficient
+    reason: 未进入：价值关未成立，材料也未披露定价、买方或付费路径。
+    evidence_ids:
+    - ev-a79eb285d7aa3044
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值关未成立，无法核验 AI 动作、人工确认边界和交付结果。
+    evidence_ids:
+    - ev-a79eb285d7aa3044
+  next_validation: 收集 Flowhow 官方产品页或演示，确认其接收的公司材料、AI 执行动作、人工确认步骤和最终交付。
+  market: ''
+  job: 公司员工在需要了解内部流程或交接工作时，处理分散的流程文档与经验记录，完成查找和复用。
+  job_en: Company employees needing to understand internal processes or hand off work process scattered
+    process documents and experience records to find and reuse them.
+  pain: 候选材料只给出“公司工作方式的上下文层”定位，未说明员工在哪个具体流程中遇到什么困难，也未说明 AI 如何改变现有做法。
+  pain_en: The candidate only positions it as a context layer for how a company works; it does not identify
+    which specific process causes difficulty or how AI changes current practice.
+  current_alternative: 公司内部文档库、聊天记录、邮件或向同事口头询问。
+  current_alternative_en: Internal document repositories, chat logs, email, or asking colleagues directly.
+  usage_reason: 推断：若 Flowhow 能把分散的流程文档和经验记录汇总成可查询答案，员工在交接或查找流程时可能减少翻找和询问同事的步骤；但当前材料不足以确认这一因果。
+  usage_reason_en: 'Inference: if Flowhow consolidates scattered process documents and experience records
+    into queryable answers, employees may reduce searching and asking colleagues during handoffs or process
+    lookups; current material is insufficient to confirm this causal link.'

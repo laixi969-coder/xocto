@@ -1,0 +1,42 @@
+- id: req-initial-bench-eval-2026-12-23
+  project_slug: bench-eval
+  level: initial
+  reviewed_at: '2026-12-23T02:21:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 LLM 应用改动后输出退化难以重复检查的问题，痛点来自输出不稳定和人工核对成本，结构上成立。
+    evidence_ids:
+    - ev-3ecc0e084c7fc86d
+  - gate: consensus
+    status: insufficient
+    reason: 仅有约 40 个星标和 2 个开放议题，没有用户反馈或团队采用案例，关注度不足以说明共识。
+    evidence_ids:
+    - ev-3ecc0e084c7fc86d
+  - gate: model
+    status: insufficient
+    reason: 开源框架本身不收费，可能的付费方是使用它的开发团队，但公开材料未说明托管、企业支持或按套件收费的路径。
+    evidence_ids:
+    - ev-3ecc0e084c7fc86d
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明断言方式、评分规则和报告形式，无法判断它能否稳定给出可核对的通过或失败结果。
+    evidence_ids:
+    - ev-3ecc0e084c7fc86d
+  next_validation: 仓库 README 与示例测试，确认断言方式、评分规则和报告输出形式。
+  market: ''
+  job: 开发者在修改提示词、切换模型或调整调用链后，用一组固定用例运行 LLM 应用，判断输出是否出现退化。
+  job_en: After changing prompts, switching models or adjusting call chains, developers run an LLM application
+    against a fixed set of cases to judge whether outputs have regressed.
+  pain: LLM 输出不稳定，改动后靠人工逐条试问难以覆盖，也难在每次提交前重复执行；回归问题往往到线上才被发现。
+  pain_en: LLM outputs are unstable; after a change, manual spot-checking is hard to cover and hard to
+    repeat before every commit, so regressions are often found only in production.
+  current_alternative: 开发者通常手工试问、写临时脚本比对输出，或使用通用评测平台跑一次性基准。
+  current_alternative_en: Developers typically spot-check manually, write ad hoc scripts to compare outputs,
+    or run one-off benchmarks on general evaluation platforms.
+  usage_reason: 推断：相较手工试问和临时脚本，BenchEval 把用例写成可重复执行的测试，在每次改动后自动给出通过或失败，减少逐条人工核对这一步，因此已有测试习惯的团队会在提交前选择它。
+  usage_reason_en: 'Inference: compared with manual spot-checks and ad hoc scripts, BenchEval turns cases
+    into repeatable tests and automatically returns pass or fail after each change, removing the step
+    of checking outputs one by one; teams with existing testing habits would choose it before commits.'

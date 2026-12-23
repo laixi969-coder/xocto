@@ -1,6 +1,6 @@
 ---
 slug: ai助手pickle融资1000亿韩元
-name: AI助手Pickle融资1000亿韩元
+name: Pickle
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiXkFVX3lxTE5pclVLR1AyY0RT
 summary: AI助手Pickle融资1000亿韩元 36Kr
 first_seen: '2026-12-23T02:21:59Z'
 last_seen: '2026-12-23T02:21:59Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# AI助手Pickle融资1000亿韩元
+# Pickle
 
 AI助手Pickle融资1000亿韩元 36Kr
 

@@ -1,0 +1,41 @@
+- id: req-initial-filix-2026-12-23
+  project_slug: filix
+  level: initial
+  reviewed_at: '2026-12-23T02:21:10Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 材料只给出 Finder 替代品定位，未说明具体用户任务、痛点或 AI 动作，无法确认它比现有文件管理方式多解决什么。
+    evidence_ids:
+    - ev-89d73ae27047792e
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：价值关未成立，且没有用户反馈、采用或重复使用证据。
+    evidence_ids:
+    - ev-89d73ae27047792e
+  - gate: model
+    status: insufficient
+    reason: 未进入：价值关未成立，材料也未披露定价或付费路径。
+    evidence_ids:
+    - ev-89d73ae27047792e
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值关未成立，无法核验 AI 动作、人工确认边界和交付结果。
+    evidence_ids:
+    - ev-89d73ae27047792e
+  next_validation: 收集 Filix 官方产品页或演示，确认其 AI 接收的文件材料、执行动作、人工确认步骤和最终交付。
+  market: ''
+  job: Mac 用户在查找、整理和移动本地文件时，处理文件夹与文件列表，完成定位和归档任务。
+  job_en: Mac users locating, organizing, and moving local files process folders and file lists to complete
+    find-and-archive tasks.
+  pain: 候选材料只说明它是 Finder 替代品，未说明现有 Finder 在哪个具体步骤造成痛苦，也未说明 AI 改变了什么。
+  pain_en: The candidate only says it is a Finder alternative; it does not identify which specific Finder
+    step causes pain or what AI changes.
+  current_alternative: macOS 自带的 Finder，以及可能存在的其他文件管理工具。
+  current_alternative_en: macOS Finder and possibly other file management tools.
+  usage_reason: 推断：若 Filix 能减少在大量文件中逐层查找和手动归档的步骤，文件量大的 Mac 用户可能选择它；但当前材料不足以确认这一因果。
+  usage_reason_en: 'Inference: if Filix reduces step-by-step searching and manual archiving across large
+    file sets, Mac users with many files may choose it; current material is insufficient to confirm this
+    causal link.'

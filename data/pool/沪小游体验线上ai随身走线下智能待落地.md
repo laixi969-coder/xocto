@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiXkFVX3lxTE5pQ2ZlLVNqWlY2
 summary: “沪小游”体验：线上AI随身走，线下智能待落地 thepaper.cn
 first_seen: '2026-09-07T11:20:00Z'
 last_seen: '2026-09-07T15:53:24Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

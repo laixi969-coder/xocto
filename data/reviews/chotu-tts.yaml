@@ -1,0 +1,41 @@
+- id: req-initial-chotu-tts-2026-12-23
+  project_slug: chotu-tts
+  level: initial
+  reviewed_at: '2026-12-23T02:21:50Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 仅知是浏览器端侧神经语音合成，未说明解决什么具体痛点，价值关证据不足。
+    evidence_ids:
+    - ev-3b3db8bba348f44a
+  - gate: consensus
+    status: insufficient
+    reason: 仅有少量点赞，缺少采用或反馈证据。
+    evidence_ids:
+    - ev-3b3db8bba348f44a
+  - gate: model
+    status: insufficient
+    reason: 开源项目，付费路径与买方未披露，属推断。
+    evidence_ids:
+    - ev-3b3db8bba348f44a
+  - gate: truth
+    status: insufficient
+    reason: 音质、语言覆盖与端侧性能未说明，交付确定性待核验。
+    evidence_ids:
+    - ev-3b3db8bba348f44a
+  next_validation: 收集项目页面或仓库中关于支持语言、音质样例与端侧性能的公开说明。
+  market: ''
+  job: 内容创作者或无障碍应用开发者在需要浏览器内语音朗读时，将文本交给 Chotu TTS 合成语音，完成端侧朗读任务。
+  job_en: Content creators or accessibility app developers needing in-browser speech readout pass text
+    to Chotu TTS to synthesize speech and complete on-device readout tasks.
+  pain: 公开材料只说明是浏览器端侧神经语音合成，未说明云端 TTS 的延迟、隐私或成本痛点，需求强度无法判断。
+  pain_en: Public material only describes on-device neural TTS in the browser and does not specify latency,
+    privacy or cost pain of cloud TTS, so demand strength cannot be judged.
+  current_alternative: 使用云端 TTS 服务或浏览器内置语音合成。
+  current_alternative_en: Using cloud TTS services or built-in browser speech synthesis.
+  usage_reason: 推断：若端侧合成能减少网络请求与隐私外传，开发者会在离线或隐私敏感场景选择它；但材料未说明音质与语言覆盖，选择理由尚不成立。
+  usage_reason_en: 'Inference: if on-device synthesis reduces network requests and data exposure, developers
+    would choose it in offline or privacy-sensitive scenarios; however, the material does not specify
+    audio quality or language coverage, so the reason to choose it is not yet established.'

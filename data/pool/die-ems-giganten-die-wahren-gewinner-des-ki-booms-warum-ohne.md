@@ -23,7 +23,7 @@ summary: 'Die EMS Giganten: Die wahren Gewinner des KI-Booms – Warum ohne Foxc
   Chip wertlos ist Xpert.Digital - Konrad Wolfenstein'
 first_seen: '2026-09-07T10:21:12Z'
 last_seen: '2026-09-07T15:53:24Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -1,6 +1,6 @@
 ---
 slug: 来酷发布五款aiot新品落地全场景ai硬件生态-最前线
-name: 来酷发布五款AIoT新品，落地全场景AI硬件生态｜最前线
+name: 来酷
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiUEFVX3lxTE13RW1lQVY1aE5N
 summary: 来酷发布五款AIoT新品，落地全场景AI硬件生态｜最前线 36Kr
 first_seen: '2026-12-23T02:21:59Z'
 last_seen: '2026-12-23T02:21:59Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# 来酷发布五款AIoT新品，落地全场景AI硬件生态｜最前线
+# 来酷
 
 来酷发布五款AIoT新品，落地全场景AI硬件生态｜最前线 36Kr
 

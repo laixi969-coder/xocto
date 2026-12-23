@@ -1,0 +1,42 @@
+- id: req-initial-antitype-2026-12-23
+  project_slug: antitype
+  level: initial
+  reviewed_at: '2026-12-23T02:21:15Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它解决无法亲自参加视频通话的需求，但公开材料只有一句定位，具体任务与交付形态不清。
+    evidence_ids:
+    - ev-76e6ba6b15c16939
+  - gate: consensus
+    status: insufficient
+    reason: 181 个星标与 34 个复刻属于关注度信号，不能说明用户已持续采用。
+    evidence_ids:
+    - ev-76e6ba6b15c16939
+  - gate: model
+    status: insufficient
+    reason: 开源项目，付费路径未披露；可能通过托管服务或企业授权收费，这是判断而非事实。
+    evidence_ids:
+    - ev-76e6ba6b15c16939
+  - gate: truth
+    status: insufficient
+    reason: 未说明身份披露、授权边界与人工确认机制，克隆体代答的合规与交付确定性无法核对。
+    evidence_ids:
+    - ev-76e6ba6b15c16939
+  next_validation: 收集该仓库 README 与 issue 讨论，核对克隆体的授权机制、身份披露方式及是否有实际使用反馈。
+  market: ''
+  job: 远程工作者在无法亲自参加视频通话时，处理通话与电脑操作材料，由 AI 克隆体代为应答并操作电脑。
+  job_en: Remote workers who cannot attend a video call in person, working with call and computer-operation
+    materials, have an AI clone answer on their behalf and operate the computer.
+  pain: 远程工作者在时间冲突或临时缺席时无法亲自参加视频通话，也难以同时操作电脑处理事务。
+  pain_en: Remote workers cannot attend video calls in person when schedules conflict or they are absent,
+    and find it hard to operate their computer at the same time.
+  current_alternative: 工作者通常改期通话、请同事代答，或使用普通会议录制与文字纪要。
+  current_alternative_en: Workers typically reschedule calls, ask a colleague to answer, or rely on ordinary
+    meeting recordings and text notes.
+  usage_reason: 推断：若 antitype 能以本人形象与声音代接通话并操作电脑，工作者可省去改期或请人代答的步骤，因此会在临时缺席例行通话时选择它；目前缺少使用反馈与授权机制说明。
+  usage_reason_en: 'Inference: if antitype can answer calls in the user''s likeness and voice while operating
+    the computer, workers can skip rescheduling or asking someone to cover, so they would choose it when
+    absent from routine calls; usage feedback and authorization details are currently missing.'

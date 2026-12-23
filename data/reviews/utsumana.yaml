@@ -1,0 +1,42 @@
+- id: req-initial-utsumana-2026-12-23
+  project_slug: utsumana
+  level: initial
+  reviewed_at: '2026-12-23T02:21:10Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决聊天时翻译与学习分离、需要反复切换工具的问题，价值结构成立；教学效果和具体交互仍待核验。
+    evidence_ids:
+    - ev-fc812ca4ed98e5d5
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有产品定位，没有用户评价、采用规模或持续使用证据。
+    evidence_ids:
+    - ev-fc812ca4ed98e5d5
+  - gate: model
+    status: insufficient
+    reason: 可能面向个人订阅或语言学习服务收费，但公开材料未披露定价、付费方或交付方式。
+    evidence_ids:
+    - ev-fc812ca4ed98e5d5
+  - gate: truth
+    status: insufficient
+    reason: 尚未核验翻译准确性、教学提示是否贴合聊天语境，以及用户能否在键盘内完成输入和复习。
+    evidence_ids:
+    - ev-fc812ca4ed98e5d5
+  next_validation: 收集 Utsumana 官方产品页或应用商店说明，核验其翻译输入流程、教学内容和定价。
+  market: ''
+  job: 语言学习者在聊天时用 Utsumana 输入或翻译消息，同时学习表达，完成即时沟通和词汇积累。
+  job_en: Language learners use Utsumana while chatting to input or translate messages, learn expressions,
+    and complete immediate communication and vocabulary building.
+  pain: 聊天时遇到不会的表达，用户要在翻译工具、词典和聊天窗口之间切换，翻译后也容易忘记，难以把即时沟通转成学习。
+  pain_en: When chat requires an unfamiliar expression, users switch among translation tools, dictionaries,
+    and the chat window, and often forget the translation instead of turning communication into learning.
+  current_alternative: 用户通常复制消息到翻译应用或词典，再返回聊天窗口输入，学习内容靠另行记录。
+  current_alternative_en: Users typically copy messages into translation apps or dictionaries, return
+    to the chat window to type, and record learning content separately.
+  usage_reason: 推断：Utsumana 把翻译和教学提示放进聊天输入环节，减少在翻译工具与聊天窗口之间切换的步骤，并让用户当场看到表达解释；因此高频跨语言聊天且希望边用边学的人会选择它。
+  usage_reason_en: 'Inference: Utsumana places translation and teaching prompts in the chat input flow,
+    reducing switching between translation tools and the chat window and showing explanations on the spot;
+    frequent cross-language chatters who want to learn while using it would choose it.'

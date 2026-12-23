@@ -1,11 +1,12 @@
 ---
 slug: anthropics-anthropic-sdk-python-v2250
-name: 'anthropics/anthropic-sdk-python: v2.25.0'
+name: Anthropic Python SDK
 builder: anthropics
 category: ''
-summary_zh: ''
+summary_zh: Anthropic 官方 Python SDK 的版本更新，面向调用 Claude API 的开发者，新增中断后续跑、超时控制与凭据管理能力。
 inspiration: ''
-summary_en: ''
+summary_en: A version update to Anthropic's official Python SDK for developers calling the Claude API,
+  adding resume-after-interruption, timeout control and credential management.
 inspiration_en: ''
 priority_review: false
 project_type: open_source
@@ -36,7 +37,7 @@ summary: "### Features\n\n* **api:** add schema_enforcement_failed to the beta s
   \ use Claude Opus 5.6 and Sonnet 5.6"
 first_seen: '2026-12-23T02:21:15Z'
 last_seen: '2026-12-23T02:21:15Z'
-status: pending_filter
+status: market_context
 sources:
 - github
 sightings:
@@ -48,7 +49,7 @@ sightings:
   kind: news
 ---
 
-# anthropics/anthropic-sdk-python: v2.25.0
+# Anthropic Python SDK
 
 ### Features
 

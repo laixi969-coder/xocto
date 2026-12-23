@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMigwFBVV95cUxQVXo3Rk1rSXg2
 summary: 'AI and Amazon: How Conversational Commerce Is Reshaping Beauty Retail BeautyMatter'
 first_seen: '2026-12-23T02:21:59Z'
 last_seen: '2026-12-23T02:21:59Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

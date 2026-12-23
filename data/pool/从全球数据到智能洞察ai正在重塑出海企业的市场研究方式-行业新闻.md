@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiZEFVX3lxTE5SNldVU1JYQkhz
 summary: 从全球数据到智能洞察：AI正在重塑出海企业的市场研究方式_行业新闻 证券之星
 first_seen: '2026-12-23T02:21:59Z'
 last_seen: '2026-12-23T02:21:59Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

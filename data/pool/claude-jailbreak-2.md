@@ -22,7 +22,7 @@ summary: A responsible educational guide to Claude, Claude Skills, agent skills,
   injection, LLM security, red teaming, and safer AI use.
 first_seen: '2026-12-23T02:21:15Z'
 last_seen: '2026-12-23T02:21:15Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

@@ -1,0 +1,42 @@
+- id: req-initial-apus-ai开源reflex-4千万级上下文端侧智能体迈入本地决策时代-2026-12-23
+  project_slug: apus-ai开源reflex-4千万级上下文端侧智能体迈入本地决策时代
+  level: initial
+  reviewed_at: '2026-12-23T02:21:59Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决隐私敏感材料无法上云时的长上下文处理问题，但仅有报道标题，无法确认具体任务与交付。
+    evidence_ids:
+    - ev-c68031d005385ed7
+  - gate: consensus
+    status: insufficient
+    reason: 仅有单一媒体报道，无采用、社区讨论或使用数据，无法判断场景共识。
+    evidence_ids:
+    - ev-c68031d005385ed7
+  - gate: model
+    status: insufficient
+    reason: 开源项目，付费路径未披露；端侧推理的算力成本与交付确定性均无材料。
+    evidence_ids:
+    - ev-c68031d005385ed7
+  - gate: truth
+    status: insufficient
+    reason: 千万级上下文与本地决策的宣称缺少可复现实测，安全与人工边界未说明。
+    evidence_ids:
+    - ev-c68031d005385ed7
+  next_validation: 查找 Reflex 4 的官方开源仓库与发布说明，核验千万级上下文的具体实现、硬件要求与可复现实测结果。
+  market: ''
+  job: 在数据不便上传云端的场景下，让端侧设备处理长文档或长会话并给出本地决策。
+  job_en: On devices where data should not go to the cloud, process long documents or long sessions and
+    produce local decisions.
+  pain: 长上下文推理通常依赖云端，隐私敏感材料上传受限；端侧算力与内存又难以承载长上下文。
+  pain_en: Long-context inference usually depends on the cloud, which is restricted for privacy-sensitive
+    material, while on-device compute and memory struggle to hold long context.
+  current_alternative: 把材料上传云端模型，或改用短上下文本地小模型分段处理。
+  current_alternative_en: Uploading material to cloud models, or using short-context local small models
+    in chunks.
+  usage_reason: 若端侧长上下文可稳定运行，用户可省去上传与分段拼接；但候选仅有报道标题，具体能力与交付未核验，此为推断。
+  usage_reason_en: If on-device long context runs reliably, users skip uploading and chunk stitching;
+    but the candidate is only a report headline and concrete capability and deliverables are unverified,
+    so this is an inference.

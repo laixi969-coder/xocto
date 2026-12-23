@@ -1,0 +1,42 @@
+- id: req-initial-opensnout-2026-12-23
+  project_slug: opensnout
+  level: initial
+  reviewed_at: '2026-12-23T02:21:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决蓝牙设备通信故障的抓包分析需求，痛点是专用嗅探硬件昂贵封闭；结构上成立，但 AI 作用未核验。
+    evidence_ids:
+    - ev-6726685261e706d4
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星标与分叉，缺少工程师使用反馈或客户案例。
+    evidence_ids:
+    - ev-6726685261e706d4
+  - gate: model
+    status: insufficient
+    reason: 开源工具本身不收费，买方可能是硬件厂商或安全团队，付费路径未披露。
+    evidence_ids:
+    - ev-6726685261e706d4
+  - gate: truth
+    status: insufficient
+    reason: 嗅探工具涉及无线通信合规，AI 分析能力与交付确定性缺少公开材料。
+    evidence_ids:
+    - ev-6726685261e706d4
+  next_validation: 收集仓库 issue 与讨论中关于抓包兼容性、AI 分析效果和实际部署场景的公开反馈。
+  market: ''
+  job: 物联网或安全工程师在排查蓝牙设备通信异常时，用嗅探工具抓取低功耗蓝牙数据包并分析，定位问题设备。
+  job_en: IoT or security engineers troubleshooting Bluetooth device communication use the sniffer to
+    capture BLE packets and analyze them to locate faulty devices.
+  pain: 蓝牙通信问题难以复现，专用嗅探硬件昂贵且封闭，工程师需要可扩展、可协作的分析工具。
+  pain_en: Bluetooth communication issues are hard to reproduce, dedicated sniffing hardware is expensive
+    and closed, and engineers need extensible, collaborative analysis tools.
+  current_alternative: 使用商用硬件嗅探器、手机抓包应用，或靠日志与经验排查。
+  current_alternative_en: Using commercial hardware sniffers, phone packet-capture apps, or relying on
+    logs and experience.
+  usage_reason: 推断：相较封闭的商用嗅探器，开源且可扩展的工具让工程师能按设备定制抓包与分析流程，减少对专用硬件的依赖；调试蓝牙外设的硬件团队会在排查通信故障时选择它。
+  usage_reason_en: 'Inference: compared with closed commercial sniffers, an open and extensible tool lets
+    engineers customize capture and analysis per device, reducing reliance on dedicated hardware; hardware
+    teams debugging Bluetooth peripherals would choose it for communication faults.'

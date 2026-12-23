@@ -21,7 +21,7 @@ canonical_url: https://vercel.com/changelog/batch-processing-now-available-on-ai
 summary: ''
 first_seen: '2026-12-23T02:21:51Z'
 last_seen: '2026-12-23T02:21:51Z'
-status: pending_filter
+status: rejected
 sources:
 - officialfeeds
 sightings:

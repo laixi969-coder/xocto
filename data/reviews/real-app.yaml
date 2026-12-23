@@ -1,0 +1,42 @@
+- id: req-initial-real-app-2026-12-23
+  project_slug: real-app
+  level: initial
+  reviewed_at: '2026-12-23T02:21:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多代理并行时难以判断谁在工作、谁等待人工确认的痛点，旧做法是逐个翻看终端会话；结构上成立，但公开材料未提供用户反馈。
+    evidence_ids:
+    - ev-b35e0d9f5fc16f77
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 40 个星标和 9 个开放议题，缺少用户评价或采用案例，无法判断开发者是否形成持续使用。
+    evidence_ids:
+    - ev-b35e0d9f5fc16f77
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露付费路径或商业主体，收入来源不明；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-b35e0d9f5fc16f77
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明代理权限边界、人工确认机制和跨设备同步的可靠性，交付确定性尚不清楚。
+    evidence_ids:
+    - ev-b35e0d9f5fc16f77
+  next_validation: 收集该仓库的 issue 与讨论，确认开发者是否实际报告多代理阻塞、跨设备回复等使用场景及问题。
+  market: ''
+  job: 开发者在同时运行多个 Claude Code 或 Codex 编码代理时，需要判断哪些代理正在工作、哪些卡住等待人工确认，并从电脑或手机及时回复。
+  job_en: Developers running multiple Claude Code or Codex coding agents need to see which agents are
+    working or blocked on human input and reply promptly from a computer or phone.
+  pain: 多个代理并行时，开发者要在多个终端或会话间来回切换，容易漏掉等待确认的代理，导致任务停摆。
+  pain_en: With several agents running in parallel, developers switch among terminals or sessions and
+    can miss an agent waiting for confirmation, stalling the task.
+  current_alternative: 开发者通常手动管理多个终端窗口或会话标签，逐个查看输出并回复。
+  current_alternative_en: Developers typically manage multiple terminal windows or session tabs manually,
+    checking output and replying one by one.
+  usage_reason: 推断：real-app 用实时地图集中标出正在工作和等待人工回应的代理，开发者无需逐个翻看会话就能定位阻塞点，并可从手机直接回复，因此适合同时运行多个代理、需要离开电脑仍能处理确认请求的开发者。
+  usage_reason_en: 'Inference: real-app''s live map centrally marks working agents and those awaiting
+    human input, so developers can locate blockers without scanning every session and reply from a phone.
+    It suits developers running several agents who need to handle confirmations while away from the computer.'

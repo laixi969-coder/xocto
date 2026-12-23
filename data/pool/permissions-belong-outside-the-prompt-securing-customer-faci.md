@@ -22,7 +22,7 @@ summary: 'Permissions belong outside the prompt: securing customer-facing AI age
   Cybersecurity Insiders'
 first_seen: '2026-12-23T02:21:59Z'
 last_seen: '2026-12-23T02:21:59Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -1,0 +1,42 @@
+- id: req-initial-tidy-pane-2026-12-23
+  project_slug: tidy-pane
+  level: initial
+  reviewed_at: '2026-12-23T02:21:10Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多窗口散乱后反复手动排列的痛点，任务具体；但自动整理的触发方式与效果尚无公开材料。
+    evidence_ids:
+    - ev-311de80b1196167a
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品定位描述，没有用户评价或采用数据，无法判断用户是否已把它纳入日常窗口管理。
+    evidence_ids:
+    - ev-311de80b1196167a
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与买方；推断可能面向个人 Mac 用户按订阅收费，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-311de80b1196167a
+  - gate: truth
+    status: insufficient
+    reason: 是否使用 AI、整理规则如何设定、能否稳定还原布局均未说明，交付确定性无法核对。
+    evidence_ids:
+    - ev-311de80b1196167a
+  next_validation: 收集 Tidy Pane 官方产品页或演示，核对窗口整理规则、触发方式与是否提供定价页。
+  market: ''
+  job: Mac 用户在同时处理多个窗口时，需要把散乱的窗口按位置整理好，以便继续对照或切换工作。
+  job_en: Mac users handling several windows at once need scattered windows arranged by position so they
+    can keep comparing or switching between tasks.
+  pain: 窗口越开越多后位置散乱，手动拖拽排列每次都要重复操作，打断当前工作。
+  pain_en: As more windows open, positions become scattered and manually dragging them into place must
+    be repeated each time, interrupting the current task.
+  current_alternative: 用户通常手动拖拽窗口，或使用系统自带的窗口平铺与分屏功能，也可能借助第三方窗口管理工具。
+  current_alternative_en: Users typically drag windows manually, use the built-in tiling and split-screen
+    features, or rely on third-party window managers.
+  usage_reason: 推断：它把重复的拖拽排列交给自动整理，省去每次手动摆放窗口的步骤；频繁在多窗口间切换的 Mac 用户会在桌面变乱时选择它。
+  usage_reason_en: 'Inference: it hands repetitive dragging to automatic arrangement, removing the step
+    of placing windows by hand each time; Mac users who switch among many windows frequently would choose
+    it when the desktop gets messy.'

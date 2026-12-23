@@ -22,7 +22,7 @@ summary: 'Awesome GPT-6.3 Astra: 473 live works + 233 video demos people built w
   Astra. Games, 3D worlds, web tools and films, every link checked, in 10 languages.'
 first_seen: '2026-12-23T02:21:15Z'
 last_seen: '2026-12-23T02:21:15Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

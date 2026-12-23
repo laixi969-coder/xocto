@@ -21,7 +21,7 @@ canonical_url: https://arkham.github.io/seiko-7009
 summary: A working Seiko 7009 mechanical watch in Elm and CAD
 first_seen: '2026-12-23T02:21:10Z'
 last_seen: '2026-12-23T02:21:10Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

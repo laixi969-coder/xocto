@@ -1,11 +1,14 @@
 ---
 slug: palo-alto-networks-paid-500m-for-thrive-backed-console-sourc
-name: Palo Alto Networks paid $500M for Thrive-backed Console, sources say
+name: Palo Alto Networks
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: 据消息人士称，Palo Alto Networks 于 2026 年 9 月以 5 亿美元收购 Thrive 投资的 Console。该交易使 AI IT 服务自动化赛道的初创竞争格局发生变化，行业观察者认为
+  Serval 成为事实上的领先者；交易金额来自消息人士，尚未获官方确认。
 inspiration: ''
-summary_en: ''
+summary_en: According to sources, Palo Alto Networks acquired Thrive-backed Console for $500 million in
+  September 2026. The deal reshapes startup competition in AI IT service automation, with industry watchers
+  viewing Serval as the de facto leader; the price comes from sources and has not been officially confirmed.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -22,7 +25,7 @@ summary: The acquisition also leaves Sequoia-backed Serval as the de facto start
   automation, industry watchers believe.
 first_seen: '2026-09-02T22:44:56Z'
 last_seen: '2026-09-04T14:24:01Z'
-status: pending_filter
+status: market_context
 sources:
 - marketfeeds
 - newssearch
@@ -39,7 +42,7 @@ sightings:
   kind: news
 ---
 
-# Palo Alto Networks paid $500M for Thrive-backed Console, sources say
+# Palo Alto Networks
 
 The acquisition also leaves Sequoia-backed Serval as the de facto startup leader in AI IT service automation, industry watchers believe.
 

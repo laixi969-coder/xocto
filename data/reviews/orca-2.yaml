@@ -1,0 +1,42 @@
+- id: req-initial-orca-2-2026-12-23
+  project_slug: orca-2
+  level: initial
+  reviewed_at: '2026-12-23T02:21:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多编码代理并行时切换终端、盯状态和离桌失联的痛点，旧做法是手工开多个终端窗口，结构上成立。
+    evidence_ids:
+    - ev-fed134cdeddf0e9d
+  - gate: consensus
+    status: insufficient
+    reason: 仓库有 512 星，说明有开发者关注，但没有用户反馈或案例说明他们为何持续使用。
+    evidence_ids:
+    - ev-fed134cdeddf0e9d
+  - gate: model
+    status: insufficient
+    reason: 开源项目，公开材料未说明付费路径或托管服务定价，买方可能是自托管团队，这是判断而非事实。
+    evidence_ids:
+    - ev-fed134cdeddf0e9d
+  - gate: truth
+    status: insufficient
+    reason: 未披露多代理并行时的资源占用、会话隔离与失败恢复方式，交付确定性尚无法核对。
+    evidence_ids:
+    - ev-fed134cdeddf0e9d
+  next_validation: 收集 orca 仓库的 issue 与 discussion，查看开发者报告的多代理并行使用场景、故障与恢复反馈。
+  market: ''
+  job: 开发者在同时推进多个编码任务时，需要并行启动多个代理会话并查看各自终端输出，以决定下一步合并或修改。
+  job_en: Developers running several coding tasks at once need to launch parallel agent sessions and inspect
+    each terminal output to decide the next merge or edit.
+  pain: 多个编码代理各自占一个终端，切换、盯状态和判断哪个会话卡住都要手工来回看，离开电脑后更难掌握进度。
+  pain_en: Each coding agent occupies its own terminal, so switching, watching status and spotting a stuck
+    session require manual back-and-forth, and progress is harder to track away from the desk.
+  current_alternative: 开发者通常开多个终端标签或 IDE 窗口，分别启动各代理并手动切换查看。
+  current_alternative_en: Developers typically open multiple terminal tabs or IDE windows, launching each
+    agent separately and switching manually to check on them.
+  usage_reason: 推断：orca 把多个代理会话收进一个并行视图并提供移动端状态查看，减少逐个终端切换和离桌后无法掌握进度这两步负担，因此同时跑多个代理的开发者会在多任务并行时选择它。
+  usage_reason_en: 'Inference: orca gathers multiple agent sessions into one parallel view with mobile
+    status checks, removing the need to switch terminal by terminal and to lose visibility when away,
+    so developers running several agents at once would choose it during parallel work.'

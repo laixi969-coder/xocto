@@ -1,0 +1,42 @@
+- id: req-initial-pointy-2026-12-23
+  project_slug: pointy
+  level: initial
+  reviewed_at: '2026-12-23T02:21:10Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决把屏幕局部内容交给 AI 时截图、裁剪、切换窗口的繁琐，指向即提问构成明确动作闭环。
+    evidence_ids:
+    - ev-0ee984e1865bf5e0
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品发现页描述，没有用户评价或使用数据，无法判断用户是否形成重复使用。
+    evidence_ids:
+    - ev-0ee984e1865bf5e0
+  - gate: model
+    status: insufficient
+    reason: 未披露定价或收费方式，且依赖 Claude 与 ChatGPT，买方是个人用户还是团队尚不明确。
+    evidence_ids:
+    - ev-0ee984e1865bf5e0
+  - gate: truth
+    status: insufficient
+    reason: 指向后如何截取内容、是否保留上下文、回答如何回填到原界面，公开材料均未说明。
+    evidence_ids:
+    - ev-0ee984e1865bf5e0
+  next_validation: 收集 Pointy 官方产品页或演示视频，确认指向后的截取方式、上下文保留和回答回填流程。
+  market: ''
+  job: Mac 用户在屏幕上看到一段报错、图表或文档内容时，需要把该内容连同问题交给 Claude 或 ChatGPT 并得到解释。
+  job_en: Mac users seeing an error, chart, or document on screen need to hand that content plus a question
+    to Claude or ChatGPT and get an explanation.
+  pain: 用户要把屏幕上的局部内容转给 AI，通常得截图、裁剪、复制、切换窗口再粘贴，步骤多且容易丢失上下文。
+  pain_en: To send a specific on-screen element to AI, users usually screenshot, crop, copy, switch windows,
+    and paste, which is many steps and loses context.
+  current_alternative: 手动截图后粘贴到聊天窗口、复制文本、或直接描述屏幕内容。
+  current_alternative_en: Manually screenshotting and pasting into a chat window, copying text, or describing
+    the screen content in words.
+  usage_reason: 推断：指向动作把截图、裁剪和切换窗口合并为一次操作，减少把屏幕局部内容转给 AI 的中间步骤；需要频繁解释界面或报错的 Mac 用户会在不想手动截图时选择它。
+  usage_reason_en: 'Inference: pointing merges screenshotting, cropping, and window switching into one
+    action, removing intermediate steps for sending on-screen content to AI; Mac users who often explain
+    UI or errors would choose it when they do not want to screenshot manually.'

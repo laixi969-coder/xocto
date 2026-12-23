@@ -21,7 +21,7 @@ canonical_url: https://qbitai.com/2026/12/518871.html
 summary: 允悲！
 first_seen: '2026-12-23T02:21:52Z'
 last_seen: '2026-12-23T02:21:52Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

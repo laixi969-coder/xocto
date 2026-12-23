@@ -1,0 +1,42 @@
+- id: req-initial-gradedesk-2026-12-23
+  project_slug: gradedesk
+  level: initial
+  reviewed_at: '2026-12-23T02:21:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决纸质作业逐份批改耗时、错题统计难、批注无法回到原卷的痛点，教师日常批改是刚性任务。
+    evidence_ids:
+    - ev-ce07d7309ef9eeff
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库关注与分叉数，属于关注度证据，没有教师反馈或学校采用案例说明是否进入日常批改。
+    evidence_ids:
+    - ev-ce07d7309ef9eeff
+  - gate: model
+    status: insufficient
+    reason: 开源项目，买方可能是学校或教辅机构，但材料未披露收费方式，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-ce07d7309ef9eeff
+  - gate: truth
+    status: insufficient
+    reason: 未说明手写识别准确率、套印对齐方式和教师复核环节，批改结果能否确定性交付尚不可核对。
+    evidence_ids:
+    - ev-ce07d7309ef9eeff
+  next_validation: 收集 GradeDesk 仓库的 README 与 issue 讨论，核对识别准确率、套印流程和是否有教师报告实际批改使用。
+  market: ''
+  job: 中小学教师在批改纸质作业时，需要逐份判分、在原卷上标注错题并汇总班级学情。
+  job_en: K-12 teachers grading paper homework need to score each sheet, mark errors on the original paper
+    and summarize class-level learning gaps.
+  pain: 纸质作业只能人工逐份批改，耗时且难以统计全班错题分布，批改结果也无法直接回到学生手里的原卷。
+  pain_en: Paper homework must be graded by hand sheet by sheet, which is slow and makes class-wide error
+    distribution hard to tally, and marks cannot easily return on the student's original sheet.
+  current_alternative: 目前靠教师手工红笔批改，或使用在线答题卡系统，但后者要求重新录入答案、无法处理原卷。
+  current_alternative_en: Today teachers mark papers by hand with red pens or use online answer-sheet
+    systems, but the latter require re-entering answers and cannot handle the original paper.
+  usage_reason: 推断：相比手工逐份批改，GradeDesk 直接识别原卷并生成可套印的红笔批注，省去教师逐题判分和誊写错题统计的步骤，因此带纸质作业的班级教师会在日常批改时选择它。
+  usage_reason_en: 'Inference: unlike hand grading sheet by sheet, GradeDesk reads the original paper
+    and produces red-pen marks ready to overlay, removing per-question scoring and manual error tallying,
+    so teachers with paper homework would choose it for routine grading.'

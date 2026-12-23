@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiUEFVX3lxTE1LR243d0l2MW51
 summary: WPS AI 破局年终总结没亮点 科技赋能职场创作 36 Kr
 first_seen: '2026-09-07T10:04:36Z'
 last_seen: '2026-09-07T15:53:24Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

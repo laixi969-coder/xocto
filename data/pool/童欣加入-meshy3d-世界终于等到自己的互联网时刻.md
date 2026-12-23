@@ -1,20 +1,39 @@
 ---
 slug: 童欣加入-meshy3d-世界终于等到自己的互联网时刻
-name: 童欣加入 Meshy，3D 世界终于等到自己的「互联网时刻」
+name: Meshy
 builder: ''
-category: ''
-summary_zh: ''
-inspiration: ''
-summary_en: ''
-inspiration_en: ''
+category: AI + 创作
+summary_zh: 游戏、影视或电商的 3D 美术师在需要新模型时，把文字描述或参考图片交给 Meshy，由 AI 生成 3D 模型，再导入建模或引擎流程继续修改；具体交付格式与人工确认环节仍待核验。
+inspiration: 趋势是 3D 内容供给正从手工建模转向生成式生产，VR 与游戏对模型量的需求长期存在。切入可从游戏原型、电商商品 3D 展示等对模型数量敏感、对精度要求可控的环节进入，按产出模型或订阅收费；但通用
+  3D 生成已有多家供给，需靠行业资产规范与后处理交付形成差异。
+summary_en: 3D artists in games, film or e-commerce hand a text prompt or reference image to Meshy, which
+  generates a 3D model to import into modeling or engine pipelines for further edits; the exact output
+  formats and human review steps remain unverified.
+inspiration_en: The trend is 3D content supply shifting from manual modeling to generative production,
+  with long-standing VR and game demand for model volume. Entry could target game prototyping or e-commerce
+  3D product display, where model quantity matters more than precision, charging per model or by subscription;
+  generic 3D generation is already crowded, so differentiation must come from industry asset standards
+  and post-processing delivery.
 priority_review: false
 project_type: new_application
-industries: []
-industries_en: []
-jobs: []
-jobs_en: []
-regions: []
-regions_en: []
+industries:
+- 游戏
+- 影视与动画
+- 电商与零售
+industries_en:
+- Gaming
+- Film and Animation
+- E-commerce and Retail
+jobs:
+- 3D 美术师在制作游戏或电商素材时，把文字或图片转成可用的 3D 模型
+- 游戏工作室在原型阶段快速产出场景与道具模型
+jobs_en:
+- 3D artists turning text or images into usable 3D models for game or e-commerce assets
+- Game studios rapidly producing scene and prop models during prototyping
+regions:
+- 全球
+regions_en:
+- Global
 open_source: false
 url: http://www.geekpark.net/news/369959
 canonical_url: https://geekpark.net/news/369959
@@ -92,7 +111,7 @@ summary: "作者｜Cynthia  \n \n  编辑｜ 郑玄  \n   \n \n  2016 年， �
   \  \n *头图来源：Meshy \n 本文为极客公园原创文章，转载请联系极客君微信 geekparkGO"
 first_seen: '2026-09-07T10:26:42Z'
 last_seen: '2026-09-07T15:53:16Z'
-status: pending_filter
+status: watching
 sources:
 - marketfeeds
 sightings:
@@ -103,7 +122,7 @@ sightings:
   kind: news
 ---
 
-# 童欣加入 Meshy，3D 世界终于等到自己的「互联网时刻」
+# Meshy
 
 作者｜Cynthia  
  

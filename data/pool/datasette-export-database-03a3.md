@@ -1,6 +1,6 @@
 ---
 slug: datasette-export-database-03a3
-name: datasette-export-database 0.3a3
+name: datasette-export-database
 builder: ''
 category: ''
 summary_zh: ''
@@ -23,7 +23,7 @@ summary: 'Release: datasette-export-database 0.3a3 Fixed a bug where exporting a
   into another project.'
 first_seen: '2026-12-23T02:21:52Z'
 last_seen: '2026-12-23T02:21:52Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:
@@ -34,7 +34,7 @@ sightings:
   kind: news
 ---
 
-# datasette-export-database 0.3a3
+# datasette-export-database
 
 Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.
 

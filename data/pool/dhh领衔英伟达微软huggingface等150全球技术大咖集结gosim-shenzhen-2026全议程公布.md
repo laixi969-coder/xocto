@@ -21,7 +21,7 @@ canonical_url: https://qbitai.com/2026/09/485154.html
 summary: 10 月 16–17 日，面向全球开发者的开源技术大会 GOSIM 将首次来到深圳，举办 GOSIM Shenzhen 2026。
 first_seen: '2026-09-07T08:51:30Z'
 last_seen: '2026-09-07T15:53:16Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

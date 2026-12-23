@@ -1,0 +1,44 @@
+- id: req-initial-cyrano-2026-12-23
+  project_slug: cyrano
+  level: initial
+  reviewed_at: '2026-12-23T02:21:10Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决父母设备出问题时子女需反复远程或电话指导的痛点，结构上成立；但具体交互与交付未披露。
+    evidence_ids:
+    - ev-9f5bd127016201ea
+  - gate: consensus
+    status: insufficient
+    reason: 社区讨论仅 11 分、0 条评论，没有用户评价或采用案例说明谁在什么场景使用。
+    evidence_ids:
+    - ev-9f5bd127016201ea
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露付费路径；可能由子女按次或订阅付费，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-9f5bd127016201ea
+  - gate: truth
+    status: insufficient
+    reason: 未披露它如何接入父母设备、能否安全执行操作以及人工确认边界，无法核对确定性交付。
+    evidence_ids:
+    - ev-9f5bd127016201ea
+  next_validation: 收集该仓库的 README 与演示材料，核对其实际交互方式、设备接入方式和输出结果。
+  market: ''
+  job: 子女在父母遇到电脑或手机操作问题时，把问题交给 cyrano 协助排查或指导，帮助父母完成操作。
+  job_en: Adult children hand a parent's computer or phone problem to cyrano for troubleshooting or guidance
+    so the parent can complete the task.
+  pain: 父母遇到设备问题时，子女常需远程或电话逐步指导，反复沟通且耗时；这是基于产品定位的结构推理，尚无用户反馈佐证。
+  pain_en: When parents hit device problems, adult children often guide them step by step by phone or
+    remote session, which is repetitive and time-consuming; this is structural inference from the product
+    positioning, with no user feedback yet.
+  current_alternative: 子女通过电话、微信视频或 TeamViewer 等远程桌面软件手工指导父母操作。
+  current_alternative_en: Adult children guide parents manually by phone, video call or remote desktop
+    software such as TeamViewer.
+  usage_reason: 推断：若 cyrano 能直接接收父母的问题并给出可执行的排查或操作指导，子女可省去逐步口述和远程接管的时间，因此会在父母频繁求助时选择它；实际交互方式与效果仍待核验。
+  usage_reason_en: 'Inference: if cyrano can take a parent''s problem directly and return actionable troubleshooting
+    or operating guidance, adult children can skip step-by-step verbal instructions and remote takeover,
+    so they would choose it when parents ask for help often; the actual interaction and results still
+    need verification.'

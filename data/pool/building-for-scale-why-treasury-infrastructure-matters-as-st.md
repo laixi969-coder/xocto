@@ -21,7 +21,7 @@ canonical_url: https://sifted.eu/articles/why-treasury-infrastructure-matters-br
 summary: ''
 first_seen: '2026-12-23T02:21:52Z'
 last_seen: '2026-12-23T02:21:52Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

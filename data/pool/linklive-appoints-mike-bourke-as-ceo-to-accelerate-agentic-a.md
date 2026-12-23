@@ -22,7 +22,7 @@ summary: LinkLive Appoints Mike Bourke as CEO to Accelerate Agentic AI-Powered C
   Regulated Industries PR Newswire
 first_seen: '2026-09-16T12:00:00Z'
 last_seen: '2026-12-23T02:21:59Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

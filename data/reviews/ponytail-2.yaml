@@ -1,0 +1,42 @@
+- id: req-initial-ponytail-2-2026-12-23
+  project_slug: ponytail-2
+  level: initial
+  reviewed_at: '2026-12-23T02:21:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 AI 编码代理过度设计、补丁过大导致审查负担重的问题，以角色约束减少不必要改动。
+    evidence_ids:
+    - ev-9b37d8658b2b3805
+  - gate: consensus
+    status: insufficient
+    reason: 仓库有 219 个星标和 7 个分叉，属于关注度信号，没有用户反馈或持续使用证据。
+    evidence_ids:
+    - ev-9b37d8658b2b3805
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露任何收费或商业路径，买方可能是个人开发者或团队，尚无付费证据。
+    evidence_ids:
+    - ev-9b37d8658b2b3805
+  - gate: truth
+    status: insufficient
+    reason: 提示词和技能能否稳定约束代理行为、减少的改动是否可核对，公开材料未提供实测结果。
+    evidence_ids:
+    - ev-9b37d8658b2b3805
+  next_validation: 收集 ponytail 仓库的 issue 或讨论区，查看开发者对代理改动范围和实际效果的反馈。
+  market: ''
+  job: 开发者在 Claude Code 或 Codex 中让代理修改代码时，需要代理先判断哪些改动不必要，避免过度设计和多余代码。
+  job_en: Developers letting an agent edit code in Claude Code or Codex need the agent to judge which
+    changes are unnecessary and avoid over-engineering.
+  pain: AI 编码代理常生成超出需求的改动和多余抽象，开发者要花时间审查和删减，补丁越大审查负担越重。
+  pain_en: AI coding agents often produce changes beyond the requirement and extra abstractions, forcing
+    developers to review and trim them; larger patches mean heavier review.
+  current_alternative: 在提示词里手动要求“保持简单”、逐条审查代理生成的补丁、或事后重构删减。
+  current_alternative_en: Manually adding keep-it-simple instructions to prompts, reviewing agent patches
+    line by line, or refactoring and trimming afterward.
+  usage_reason: 推断：ponytail 把“最懒的资深开发者”取舍标准固化为可复用的提示词和技能，代理在生成阶段就减少不必要改动，开发者因此少做一轮删减审查；需要控制补丁范围的团队会在代理改动频繁时选择它。
+  usage_reason_en: 'Inference: ponytail encodes a lazy-senior-developer standard as a reusable prompt
+    and skill so the agent makes fewer unnecessary changes during generation, sparing developers a trimming
+    review pass; teams controlling patch scope would choose it when agent edits are frequent.'

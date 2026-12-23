@@ -1,0 +1,44 @@
+- id: req-initial-artex-arsenal-kit-2026-12-23
+  project_slug: artex-arsenal-kit
+  level: initial
+  reviewed_at: '2026-12-23T02:21:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 ARTEX 部署时工具、规则与跨平台安装的手工配置负担，交付物是可直接使用的成套配置。
+    evidence_ids:
+    - ev-77c02aa54fbbf54a
+    - ev-de770669d5861f6a
+  - gate: consensus
+    status: insufficient
+    reason: 星数由 450 增至 643 仅反映关注度，缺少使用反馈或客户案例证明被实际采用。
+    evidence_ids:
+    - ev-77c02aa54fbbf54a
+    - ev-de770669d5861f6a
+  - gate: model
+    status: insufficient
+    reason: 作为 ARTEX 的配套开源套件，未披露独立付费路径；推断其价值依附于主项目。
+    evidence_ids:
+    - ev-77c02aa54fbbf54a
+  - gate: truth
+    status: challenged
+    reason: 套件包含隐蔽配置，公开材料未说明其合法使用边界与授权约束，存在被滥用的风险。
+    evidence_ids:
+    - ev-77c02aa54fbbf54a
+  next_validation: 收集 artex-arsenal-kit 仓库的 issue、讨论或文档，核验隐蔽配置的授权约束与安装器实际可用性。
+  market: ''
+  job: 安全工程师在部署自托管的 ARTEX 渗透测试系统时，需要配置工具、规则与隐蔽参数，并在不同操作系统上完成安装。
+  job_en: Security engineers deploying a self-hosted ARTEX penetration-testing system need to configure
+    tools, rules and stealth parameters and complete installation across operating systems.
+  pain: 自行拼装代理所需的工具、预设与加固规则耗时，跨平台安装步骤繁琐，配置不一致会影响测试结果。
+  pain_en: Assembling the tools, presets and hardening rules an agent needs is time-consuming, cross-platform
+    installation is tedious, and inconsistent configuration affects test results.
+  current_alternative: 用户通常按文档手工安装依赖、逐个配置工具与规则，或自行编写脚本。
+  current_alternative_en: Users typically install dependencies manually per documentation, configure tools
+    and rules one by one, or write their own scripts.
+  usage_reason: 推断：该套件把技能、工具、预设与安装器打包，用户一次安装即可获得成套配置，减少逐项手工配置和跨平台适配的步骤；需要快速搭建 ARTEX 环境的团队会选用它。
+  usage_reason_en: 'Inference: the kit bundles skills, tools, presets and an installer so users get a
+    complete configuration in one install, reducing item-by-item manual setup and cross-platform adaptation;
+    teams needing to stand up an ARTEX environment quickly would choose it.'

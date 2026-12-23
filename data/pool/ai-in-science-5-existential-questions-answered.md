@@ -32,7 +32,7 @@ summary: 'The first robot designed to perform scientific research all on its own
   But he’s paving the way. King co-organizes the Nobel Turing Challenge , an effort to program'
 first_seen: '2026-12-23T02:21:52Z'
 last_seen: '2026-12-23T02:21:52Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

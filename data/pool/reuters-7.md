@@ -21,7 +21,7 @@ canonical_url: https://reuters.com/business/world-at-work/young-people-fear-ai-i
 summary: Young people fear AI taking their jobs. Mounting evidence suggests they're right
 first_seen: '2026-12-20T00:58:23Z'
 last_seen: '2026-12-23T02:21:10Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

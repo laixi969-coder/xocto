@@ -1,6 +1,6 @@
 ---
 slug: llm-anthropic-032
-name: llm-anthropic 0.32
+name: llm-anthropic
 builder: ''
 category: ''
 summary_zh: ''
@@ -22,7 +22,7 @@ summary: 'Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-so
   , anthropic , claude'
 first_seen: '2026-12-23T02:21:52Z'
 last_seen: '2026-12-23T02:21:52Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:
@@ -33,7 +33,7 @@ sightings:
   kind: news
 ---
 
-# llm-anthropic 0.32
+# llm-anthropic
 
 Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude
 

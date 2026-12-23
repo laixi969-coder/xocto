@@ -1,0 +1,43 @@
+- id: req-initial-tastelab-2-2026-12-23
+  project_slug: tastelab-2
+  level: initial
+  reviewed_at: '2026-12-23T02:21:10Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是编码代理实现前先定界面方向的需求，方向选错会导致返工，痛点具体；但草图质量与交付形式尚无公开材料。
+    evidence_ids:
+    - ev-2e050bd587e3ca3d
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品定位描述，没有用户评价、采用或持续使用证据，无法判断团队是否已把它纳入设计评审流程。
+    evidence_ids:
+    - ev-2e050bd587e3ca3d
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与买方；推断可能由设计团队或代理工具方按席位或项目付费，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-2e050bd587e3ca3d
+  - gate: truth
+    status: insufficient
+    reason: 草图是否可直接用于实现、人工确认边界如何设定均未说明，交付确定性无法核对。
+    evidence_ids:
+    - ev-2e050bd587e3ca3d
+  next_validation: 收集 tastelab 官方产品页或演示，核对草图生成方式、导出格式与是否提供定价页。
+  market: ''
+  job: 产品经理或设计师在把界面需求交给编码代理之前，需要先确定视觉方向，避免代理直接按文字描述实现出偏离预期的界面。
+  job_en: Before handing interface requirements to a coding agent, a product manager or designer needs
+    to settle the visual direction so the agent does not implement an interface that drifts from expectations.
+  pain: 编码代理按文字描述直接实现，方向错了要返工重做；在动手前比较多个界面方案通常靠口头讨论或临时画图，缺少可比较的选项。
+  pain_en: A coding agent implements directly from text, so a wrong direction means rework; comparing
+    several interface options beforehand usually relies on verbal discussion or ad hoc sketches, with
+    few comparable choices.
+  current_alternative: 团队通常用文字需求加口头讨论定方向，或让代理先实现一版再改，也可能由设计师手工画草图。
+  current_alternative_en: Teams typically settle direction through written requirements and verbal discussion,
+    let the agent build a first version and then revise, or have a designer sketch by hand.
+  usage_reason: 推断：它把“先看多个草图再定方向”提前到实现之前，减少代理按错误方向实现后的返工；需要快速对齐视觉方向的产品团队会在启动实现前选择它。
+  usage_reason_en: 'Inference: it moves ''compare several sketches, then decide'' ahead of implementation,
+    reducing rework after an agent builds in the wrong direction; product teams needing quick visual alignment
+    would choose it before starting implementation.'

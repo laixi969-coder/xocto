@@ -1,0 +1,42 @@
+- id: req-initial-rumio-assets-2026-12-23
+  project_slug: rumio-assets
+  level: initial
+  reviewed_at: '2026-12-23T02:21:10Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它试图解决仿真场景中为三维对象配置物理属性的手工负担，旧做法是逐项手动设定；结构上成立，但具体交付未披露。
+    evidence_ids:
+    - ev-a1dcc5c55eb0fc00
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品发布页的一句定位，没有用户评价、采用案例或使用数据。
+    evidence_ids:
+    - ev-a1dcc5c55eb0fc00
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、计费方式或买方，无法判断收入来自团队订阅还是按资产收费；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-a1dcc5c55eb0fc00
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明生成结果是否兼容主流仿真引擎、物理参数是否准确，交付确定性无法核对。
+    evidence_ids:
+    - ev-a1dcc5c55eb0fc00
+  next_validation: 收集 Rumio Assets 官方产品页或文档，确认其输入格式、输出物理属性及兼容的仿真引擎。
+  market: ''
+  job: 游戏或机器人仿真团队在搭建场景时，需要为三维对象配置质量、摩擦、碰撞等物理属性，使对象能直接进入仿真环境。
+  job_en: Game or robotics simulation teams building scenes need to configure mass, friction, and collision
+    properties for 3D objects so they can enter simulation directly.
+  pain: 物理属性通常需要人工逐项设定和调试，对象数量多时耗时且容易出错。
+  pain_en: Physics properties are usually set and tuned manually item by item, which is slow and error-prone
+    when there are many objects.
+  current_alternative: 团队通常在仿真引擎或三维软件中手动为每个对象配置物理参数，或使用现成资产库中已带参数的模型。
+  current_alternative_en: Teams typically configure physics parameters manually for each object in a simulation
+    engine or 3D software, or use existing asset libraries with pre-set parameters.
+  usage_reason: 推断：若 Rumio Assets 能根据对象直接生成可用的物理属性，团队可省去逐项手动设定和调试的步骤，因此适合需要批量搭建仿真场景、对象数量多的游戏或机器人团队；该能力尚未被公开材料证实。
+  usage_reason_en: 'Inference: if Rumio Assets can generate usable physics properties directly from an
+    object, teams can skip manual item-by-item setup and tuning, suiting game or robotics teams building
+    simulation scenes with many objects; the capability is not yet confirmed by public material.'

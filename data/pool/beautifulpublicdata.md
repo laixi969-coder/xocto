@@ -21,7 +21,7 @@ canonical_url: https://beautifulpublicdata.com/places-renamed
 summary: A map of almost 40k places in the US that have been renamed
 first_seen: '2026-12-23T02:21:10Z'
 last_seen: '2026-12-23T02:21:10Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

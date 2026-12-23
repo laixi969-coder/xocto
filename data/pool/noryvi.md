@@ -21,7 +21,7 @@ canonical_url: https://github.com/codomposer/NORYVI
 summary: a low-RAM Windows web browser
 first_seen: '2026-12-23T02:21:10Z'
 last_seen: '2026-12-23T02:21:10Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

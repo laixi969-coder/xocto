@@ -1,0 +1,42 @@
+- id: req-initial-samaritan-dotsocr-studio-2026-12-23
+  project_slug: samaritan-dotsocr-studio
+  level: initial
+  reviewed_at: '2026-09-07T15:53:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决冷门文字手稿转写需求，通用 OCR 难以覆盖，人工转写成本高，价值结构成立。
+    evidence_ids:
+    - ev-cadac5feea7b0aec
+  - gate: consensus
+    status: insufficient
+    reason: 仅有少量关注，没有用户评价或机构采用记录，尚看不出谁在实际使用。
+    evidence_ids:
+    - ev-cadac5feea7b0aec
+  - gate: model
+    status: insufficient
+    reason: 未披露定价或付费路径；可能由研究机构、博物馆或项目经费付费，这是判断而非事实。
+    evidence_ids:
+    - ev-cadac5feea7b0aec
+  - gate: truth
+    status: insufficient
+    reason: 未公开识别准确率、支持的手稿类型和人工校对边界，交付确定性无法核对。
+    evidence_ids:
+    - ev-cadac5feea7b0aec
+  next_validation: 收集该演示的模型卡或仓库文档，核对撒玛利亚文识别准确率、支持的手稿类型与人工校对流程。
+  market: ''
+  job: 古籍与宗教文献研究者或档案人员需要把手稿图像中的撒玛利亚文转写为希伯来文，以便比对、引用和检索。
+  job_en: Manuscript and religious-text scholars or archivists need to transcribe Samaritan script in
+    manuscript images into Hebrew for comparison, citation and retrieval.
+  pain: 撒玛利亚文是冷门文字，通用 OCR 基本不识别，人工逐字转写耗时且需要专门知识。
+  pain_en: Samaritan is a rare script that general OCR largely cannot read, and manual character-by-character
+    transcription is slow and requires specialist knowledge.
+  current_alternative: 研究者手工转写，或使用通用 OCR 后再大量人工修正，也可能依赖少数专家协助。
+  current_alternative_en: Researchers transcribe by hand, or run general OCR and correct heavily, or rely
+    on a few specialists.
+  usage_reason: 推断：相较手工转写，该演示直接对撒玛利亚文手稿图像做识别并输出希伯来文，省去逐字录入这一步；需要处理撒玛利亚文馆藏的研究者或档案机构会先试用它，但准确率未经公开验证。
+  usage_reason_en: 'Inference: compared with manual transcription, the demo recognizes Samaritan manuscript
+    images and outputs Hebrew directly, removing the character-by-character entry step; researchers or
+    archives handling Samaritan holdings would try it first, but accuracy is not publicly verified.'

@@ -1,19 +1,28 @@
 ---
 slug: change-agents-awarded-additional-grant-funding-from-amazon-w
-name: Change Agents Awarded Additional Grant Funding from Amazon Web Services, Launches Catch-Up Agentic
-  AI Video Studio
+name: Change Agents
 builder: ''
-category: ''
-summary_zh: ''
-inspiration: ''
-summary_en: ''
-inspiration_en: ''
+category: AI + 创作
+summary_zh: Change Agents 推出 Catch-Up Agentic AI Video Studio，面向需要快速产出视频的内容团队；具体接收什么素材、执行哪些步骤、交付何种成片，现有材料未说明，流程与交付仍待核验。
+inspiration: 趋势：代理式视频制作工具开始出现，内容团队希望把素材到成片的环节交给代理。切入：可从新闻、活动或企业培训等有固定素材来源的垂直内容场景进入，卖成片而非工具；但该产品的工作流细节尚未公开，暂作观察。
+summary_en: Change Agents launched Catch-Up Agentic AI Video Studio for content teams needing fast video
+  output; what material it takes in, which steps it performs and what finished output it delivers are
+  not described in the available material, so the workflow and deliverable remain unverified.
+inspiration_en: 'Trend: agentic video production tools are emerging as content teams try to hand the material-to-finished-video
+  step to agents. Entry: start from vertical content scenarios with fixed source material such as news,
+  events or corporate training and sell finished video rather than tools; the product''s workflow details
+  are not yet public, so it stays under observation.'
 priority_review: false
 project_type: new_application
-industries: []
-industries_en: []
-jobs: []
-jobs_en: []
+industries:
+- 媒体与内容制作
+industries_en:
+- media and content production
+jobs:
+- 内容团队在需要快速产出视频时，用代理式视频工作室把素材整理成成片
+jobs_en:
+- Content teams use an agentic video studio to turn source material into finished video when they need
+  fast output
 regions: []
 regions_en: []
 open_source: false
@@ -23,7 +32,7 @@ summary: Change Agents Awarded Additional Grant Funding from Amazon Web Services
   AI Video Studio The Manila Times
 first_seen: '2026-12-23T02:21:59Z'
 last_seen: '2026-12-23T02:21:59Z'
-status: pending_filter
+status: watching
 sources:
 - newssearch
 sightings:
@@ -34,7 +43,7 @@ sightings:
   kind: news
 ---
 
-# Change Agents Awarded Additional Grant Funding from Amazon Web Services, Launches Catch-Up Agentic AI Video Studio
+# Change Agents
 
 Change Agents Awarded Additional Grant Funding from Amazon Web Services, Launches Catch-Up Agentic AI Video Studio The Manila Times
 

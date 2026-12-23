@@ -1,0 +1,42 @@
+- id: req-initial-baremetalllm-2026-12-23
+  project_slug: baremetalllm
+  level: initial
+  reviewed_at: '2026-12-23T02:21:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决受限设备上本地推理需先移植完整系统的问题，去掉系统层可减少内存与启动负担，属于结构上成立的工作流推理。
+    evidence_ids:
+    - ev-a692c97ce0edf1a3
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库关注度，没有用户反馈、采用或重复使用证据，无法判断场景共识。
+    evidence_ids:
+    - ev-a692c97ce0edf1a3
+  - gate: model
+    status: insufficient
+    reason: 未披露定价或买方，可能是设备厂商或嵌入式团队付费，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-a692c97ce0edf1a3
+  - gate: truth
+    status: insufficient
+    reason: 未给出推理速度、内存占用或稳定性数据，交付能否确定发生尚不清楚。
+    evidence_ids:
+    - ev-a692c97ce0edf1a3
+  next_validation: 收集仓库 README 或 issue 中公开的推理速度、内存占用与复现步骤，以核验裸机推理的交付确定性。
+  market: ''
+  job: 嵌入式与端侧开发者需要在没有完整操作系统的手机上，直接加载并运行大模型，以验证受限设备上的本地推理路径。
+  job_en: Embedded and on-device developers need to load and run an LLM directly on a phone without a
+    full operating system, to test local inference on constrained devices.
+  pain: 常规做法要先移植 Linux 或 Android 运行时，系统层占用内存与启动时间，也让推理链路难以隔离和复现。
+  pain_en: The usual route requires porting a Linux or Android runtime first; the OS layer consumes memory
+    and boot time and makes the inference path hard to isolate and reproduce.
+  current_alternative: 现有替代是 llama.cpp 等推理框架跑在 Android 或 Linux 上，或使用云端 API，均未去掉操作系统层。
+  current_alternative_en: Current alternatives run frameworks such as llama.cpp on Android or Linux, or
+    call cloud APIs; none removes the OS layer.
+  usage_reason: 推断：它把内核直接引导到模型推理，省去移植和启动完整系统的步骤，因此做端侧部署验证的嵌入式团队会尝试它；但尚无用户反馈或性能数据支持这一判断。
+  usage_reason_en: 'Inference: it boots the kernel straight into model inference, skipping the step of
+    porting and starting a full OS, so embedded teams validating on-device deployment would try it; no
+    user feedback or performance data supports this yet.'

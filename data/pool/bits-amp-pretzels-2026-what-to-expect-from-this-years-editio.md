@@ -22,7 +22,7 @@ summary: Returning to Munich from September 28 to 30, 2026, during the city's ic
   Bits & Pretzels will once again bring together Europe's startup ecosystem, this time under the...
 first_seen: '2026-09-07T11:40:00Z'
 last_seen: '2026-09-07T15:53:16Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

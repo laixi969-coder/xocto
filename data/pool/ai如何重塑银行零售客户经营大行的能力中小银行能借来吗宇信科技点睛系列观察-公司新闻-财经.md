@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiYEFVX3lxTFBDVE5hc0oxZnAx
 summary: AI如何重塑银行零售客户经营：大行的能力，中小银行能"借"来吗？——宇信科技"点睛"系列观察_公司新闻_财经 证券之星
 first_seen: '2026-12-23T02:21:59Z'
 last_seen: '2026-12-23T02:21:59Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

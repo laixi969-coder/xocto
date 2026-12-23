@@ -1,0 +1,46 @@
+- id: req-initial-loop-2-2026-12-23
+  project_slug: loop-2
+  level: initial
+  reviewed_at: '2026-12-23T02:21:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决编码代理额度耗尽中断任务、跨设备无法接管会话的问题，旧做法是手动切换账号与重配环境，痛点具体。
+    evidence_ids:
+    - ev-1753cf3ed82ae988
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星标与分叉数，属关注度信号，无用户评价或采用案例，不能证明持续使用。
+    evidence_ids:
+    - ev-1753cf3ed82ae988
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露收费方式；推断买方是重度使用编码代理的开发者或团队，但多账号轮换可能违反模型厂商条款，付费路径不清。
+    evidence_ids:
+    - ev-1753cf3ed82ae988
+  - gate: truth
+    status: challenged
+    reason: 多账号额度轮换可能触碰 Claude Code、Codex 等厂商的账号使用条款，存在被封禁风险，交付确定性存疑。
+    evidence_ids:
+    - ev-1753cf3ed82ae988
+  next_validation: 抓取 loop 仓库的 README 与 issue 讨论，确认账号轮换的实现方式、是否说明与模型厂商条款的合规边界，以及是否有用户报告实际使用。
+  market: ''
+  job: 使用 Claude Code、Codex 等编码代理的开发者，在某个账号额度用尽时切换到另一账号继续同一编码任务，并在多台设备上查看或接管正在运行的代理会话。
+  job_en: Developers using coding agents such as Claude Code and Codex switch to another account when
+    one quota runs out to continue the same coding task, and check or take over running agent sessions
+    from multiple devices.
+  pain: 编码代理按账号额度计费，额度用尽会中断正在进行的任务；开发者只能手动切换账号、重新配置环境，跨设备时还要重新连接会话。
+  pain_en: Coding agents are billed by per-account quota, and hitting the limit interrupts an in-progress
+    task; developers must manually switch accounts, reconfigure environments and reconnect sessions when
+    moving between devices.
+  current_alternative: 手动切换账号并重新登录、为每个账号单独开终端、用脚本或环境变量切换配置，或直接等待额度重置。
+  current_alternative_en: Manually switching accounts and logging in again, opening a separate terminal
+    per account, using scripts or environment variables to swap configuration, or simply waiting for the
+    quota to reset.
+  usage_reason: 推断：loop 把账号轮换和会话接管收进一个控制台，开发者不必在额度耗尽时手动登出、重配环境再重开会话，因此重度使用编码代理、同时持有多个账号的开发者会在长任务被限额打断时选择它；候选材料未提供用户反馈或留存数据。
+  usage_reason_en: 'Inference: loop folds account rotation and session takeover into one console, so developers
+    no longer log out, reconfigure and reopen sessions by hand when quota runs out; heavy coding-agent
+    users holding several accounts would choose it when a long task is interrupted by a limit. The candidate
+    material provides no user feedback or retention data.'

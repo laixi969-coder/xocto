@@ -1,0 +1,42 @@
+- id: req-initial-soterai-2026-12-23
+  project_slug: soterai
+  level: initial
+  reviewed_at: '2026-12-23T02:21:10Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 AI 工具读取代码库时密钥外泄的问题，痛点具体且不处理的后果明确，结构上成立。
+    evidence_ids:
+    - ev-b808628c1201568e
+  - gate: consensus
+    status: insufficient
+    reason: 只有产品定位描述，没有用户反馈、客户案例或采用数据，无法判断开发者是否已形成使用共识。
+    evidence_ids:
+    - ev-b808628c1201568e
+  - gate: model
+    status: insufficient
+    reason: 公开材料未说明定价、买方是个人开发者还是安全团队，也未说明按席位还是按仓库收费。
+    evidence_ids:
+    - ev-b808628c1201568e
+  - gate: truth
+    status: insufficient
+    reason: 未说明拦截的具体动作、误报处理和人工确认边界，承诺能否确定性交付仍不清楚。
+    evidence_ids:
+    - ev-b808628c1201568e
+  next_validation: 收集 SoterAI 官方文档或定价页，确认密钥拦截的具体动作、接入方式与收费对象。
+  market: ''
+  job: 开发者在把代码库交给 AI 编程助手、RAG 或自动化工作流之前，需要阻止 IDE 中的密钥和敏感配置被读取或外传。
+  job_en: Before handing a codebase to AI coding assistants, RAG, or automated workflows, developers need
+    to stop secrets and sensitive configuration in the IDE from being read or leaked.
+  pain: AI 工具会读取本地文件和上下文，密钥一旦进入提示或索引就可能外泄，事后清理成本高且难以确认范围。
+  pain_en: AI tools read local files and context, so a secret entering a prompt or index can leak; cleaning
+    up afterward is costly and the scope is hard to confirm.
+  current_alternative: 目前多靠 .gitignore、环境变量、人工检查或事后轮换密钥来规避，缺少在 AI 读取前统一拦截的一步。
+  current_alternative_en: Today teams mostly rely on .gitignore, environment variables, manual review,
+    or rotating keys after the fact, with no unified interception step before AI reads the code.
+  usage_reason: 推断：若 SoterAI 能在 AI 工具读取前自动识别并拦截密钥，就省去开发者逐文件排查和事后轮换的步骤，安全要求高的团队在接入 AI 编程工具时会优先选择它。
+  usage_reason_en: 'Inference: if SoterAI can automatically detect and block secrets before AI tools read
+    them, it removes file-by-file checking and post-incident key rotation, so security-sensitive teams
+    would prefer it when adopting AI coding tools.'

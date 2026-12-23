@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdXJwek5aSlZf
 summary: Tech’s Fast-Growing Startups Confront the Cost of AI-Powered Growth Bloomberg.com
 first_seen: '2026-12-23T02:21:59Z'
 last_seen: '2026-12-23T02:21:59Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

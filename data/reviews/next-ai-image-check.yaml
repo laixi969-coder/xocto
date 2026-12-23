@@ -1,0 +1,42 @@
+- id: req-initial-next-ai-image-check-2026-12-23
+  project_slug: next-ai-image-check
+  level: initial
+  reviewed_at: '2026-12-23T02:21:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决用户上传图片是否为 AI 生成的筛查需求，痛点是人工辨别成本高；结构上成立，但检测准确率未核验。
+    evidence_ids:
+    - ev-a4ffc41a21cb10e2
+  - gate: consensus
+    status: insufficient
+    reason: 星标与分叉数量接近，缺少用户评价或平台采用案例，无法确认实际使用。
+    evidence_ids:
+    - ev-a4ffc41a21cb10e2
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未披露定价，买方可能是需要审核能力的平台或第三方检测服务商，付费路径未验证。
+    evidence_ids:
+    - ev-a4ffc41a21cb10e2
+  - gate: truth
+    status: insufficient
+    reason: AI 图片检测存在误判风险，人脸识别与活体检测涉及隐私合规，公开材料未说明边界。
+    evidence_ids:
+    - ev-a4ffc41a21cb10e2
+  next_validation: 收集仓库 issue 与讨论中关于检测准确率、误判案例和部署方式的公开反馈。
+  market: ''
+  job: 内容审核或风控人员收到用户上传的图片时，把图片拖入检测页获取是否为 AI 生成的初步判断，再决定是否人工复核。
+  job_en: Content moderation or risk staff receiving user-uploaded images drop them into a detection page
+    for a preliminary AI-generated judgment before manual review.
+  pain: AI 生成图片混入用户上传内容，人工逐张辨别成本高且不可靠，平台需要快速筛查手段。
+  pain_en: AI-generated images mixed into user uploads are costly and unreliable to spot manually, so
+    platforms need a fast screening method.
+  current_alternative: 人工肉眼审核、依赖第三方检测服务，或直接放行。
+  current_alternative_en: Manual visual review, relying on third-party detection services, or letting
+    content through.
+  usage_reason: 推断：相较人工逐张辨别，拖入图片即可得到初步判断，减少审核员逐张排查的负担；需要处理大量用户上传图片的平台会在初审环节选择它。
+  usage_reason_en: 'Inference: compared with manual inspection, dropping an image yields a preliminary
+    judgment, reducing the burden of checking each upload; platforms handling many user images would choose
+    it at first-pass review.'

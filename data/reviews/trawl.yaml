@@ -1,0 +1,42 @@
+- id: req-initial-trawl-2026-12-23
+  project_slug: trawl
+  level: initial
+  reviewed_at: '2026-12-23T02:21:10Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决网页被验证码或挑战拦截导致采集中断的问题，任务具体；但绕过方式与合规边界尚无公开材料。
+    evidence_ids:
+    - ev-f19cf09eae8f8120
+  - gate: consensus
+    status: insufficient
+    reason: 仅有技术社区的一次公开讨论，没有用户反馈或采用数据，无法判断团队是否已把它用于生产采集。
+    evidence_ids:
+    - ev-f19cf09eae8f8120
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价与买方；推断可能由数据团队自托管或由服务商按抓取量收费，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-f19cf09eae8f8120
+  - gate: truth
+    status: insufficient
+    reason: 绕过验证码可能触及目标站点条款与法律边界，项目未说明合规约束，交付确定性无法核对。
+    evidence_ids:
+    - ev-f19cf09eae8f8120
+  next_validation: 收集 trawl 仓库文档与 issue 讨论，核对支持的挑战类型、部署方式与合规说明。
+  market: ''
+  job: 数据团队在采集被验证码或挑战拦截的网页时，需要完成页面获取并拿到可用于分析的数据。
+  job_en: When collecting pages blocked by captchas or challenges, data teams need to fetch the pages
+    and obtain data usable for analysis.
+  pain: 目标站点用验证码或挑战拦截自动抓取，采集流程中断，需要额外处理才能继续。
+  pain_en: Target sites block automated scraping with captchas or challenges, interrupting the collection
+    pipeline and requiring extra handling to continue.
+  current_alternative: 团队通常使用通用抓取框架自行处理反爬，或采购商业抓取服务，也可能人工获取页面。
+  current_alternative_en: Teams typically use general scraping frameworks to handle anti-scraping themselves,
+    buy commercial scraping services, or fetch pages manually.
+  usage_reason: 推断：它把验证码与挑战的处理内置到自托管引擎中，省去团队自行维护反爬处理代码的步骤；需要自主部署抓取能力的数据团队会在目标站点拦截时选择它。
+  usage_reason_en: 'Inference: it builds captcha and challenge handling into a self-hosted engine, removing
+    the step of maintaining anti-scraping code in-house; data teams wanting self-deployed scraping would
+    choose it when target sites block them.'
