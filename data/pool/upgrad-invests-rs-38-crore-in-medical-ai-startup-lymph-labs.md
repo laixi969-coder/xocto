@@ -1,0 +1,41 @@
+---
+slug: upgrad-invests-rs-38-crore-in-medical-ai-startup-lymph-labs
+name: upGrad invests Rs 38 crore in medical AI startup Lymph Labs
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMixAFBVV95cUxPLXRZdVlTUWJmUEFBY3pFU1B5YjljWEFHYTRzUWZmVG5oaUktb3RYb0NSTGpCYjFNdF9XaTcySng1WUl3X2FSRl90MkxPakZPOVZDOVRUM0hybjVVdmxTczZwUm1QRW1ZS0NLV3lrNmNuMXN2R0V6VWR4UjRnU1FaZ2ZuY0o4UlFidFVwQjYyXzdyLTB1SG04RDV1a3ZiQ09RUG1HYjA2LVZEU0l0QzBXeGRtdFVrUUtPYVE0SExyY2dZZHVz0gHKAUFVX3lxTFBHdXNtdU1ZT1Vpby14SjBfMERyd1VKYURUM0xJRDQ0czkzc0F0aHpwNWZkQk9aVEtudkFZYlRFVGRYVElVSWM2X3NBM3BlWGc5NW45dm5Ka0pwdEdPVWo1Z1JuNXhSekxCVlBQaUcxQTBoMUk4Q3RLRnJBcHFvRk8tZ1A5bkRIWWdiNnlPUlBkdG5ib2xqNGRXUE1Wc0ZnWDVsMWFzY3l5MnpJUExFNjZaT2ZqZ2JlYTJTazZSYkpCakpaSE9peTJzWUE?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMixAFBVV95cUxPLXRZdVlTUWJmUEFBY3pFU1B5YjljWEFHYTRzUWZmVG5oaUktb3RYb0NSTGpCYjFNdF9XaTcySng1WUl3X2FSRl90MkxPakZPOVZDOVRUM0hybjVVdmxTczZwUm1QRW1ZS0NLV3lrNmNuMXN2R0V6VWR4UjRnU1FaZ2ZuY0o4UlFidFVwQjYyXzdyLTB1SG04RDV1a3ZiQ09RUG1HYjA2LVZEU0l0QzBXeGRtdFVrUUtPYVE0SExyY2dZZHVz0gHKAUFVX3lxTFBHdXNtdU1ZT1Vpby14SjBfMERyd1VKYURUM0xJRDQ0czkzc0F0aHpwNWZkQk9aVEtudkFZYlRFVGRYVElVSWM2X3NBM3BlWGc5NW45dm5Ka0pwdEdPVWo1Z1JuNXhSekxCVlBQaUcxQTBoMUk4Q3RLRnJBcHFvRk8tZ1A5bkRIWWdiNnlPUlBkdG5ib2xqNGRXUE1Wc0ZnWDVsMWFzY3l5MnpJUExFNjZaT2ZqZ2JlYTJTazZSYkpCakpaSE9peTJzWUE?oc=5
+summary: upGrad invests Rs 38 crore in medical AI startup Lymph Labs The Economic Times
+first_seen: '2026-12-24T02:40:11Z'
+last_seen: '2026-12-24T02:40:11Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMixAFBVV95cUxPLXRZdVlTUWJmUEFBY3pFU1B5YjljWEFHYTRzUWZmVG5oaUktb3RYb0NSTGpCYjFNdF9XaTcySng1WUl3X2FSRl90MkxPakZPOVZDOVRUM0hybjVVdmxTczZwUm1QRW1ZS0NLV3lrNmNuMXN2R0V6VWR4UjRnU1FaZ2ZuY0o4UlFidFVwQjYyXzdyLTB1SG04RDV1a3ZiQ09RUG1HYjA2LVZEU0l0QzBXeGRtdFVrUUtPYVE0SExyY2dZZHVz0gHKAUFVX3lxTFBHdXNtdU1ZT1Vpby14SjBfMERyd1VKYURUM0xJRDQ0czkzc0F0aHpwNWZkQk9aVEtudkFZYlRFVGRYVElVSWM2X3NBM3BlWGc5NW45dm5Ka0pwdEdPVWo1Z1JuNXhSekxCVlBQaUcxQTBoMUk4Q3RLRnJBcHFvRk8tZ1A5bkRIWWdiNnlPUlBkdG5ib2xqNGRXUE1Wc0ZnWDVsMWFzY3l5MnpJUExFNjZaT2ZqZ2JlYTJTazZSYkpCakpaSE9peTJzWUE?oc=5
+  seen_at: '2026-12-24T02:40:11Z'
+  metrics: {}
+  kind: news
+---
+
+# upGrad invests Rs 38 crore in medical AI startup Lymph Labs
+
+upGrad invests Rs 38 crore in medical AI startup Lymph Labs The Economic Times
+
+## 笔记
+
+

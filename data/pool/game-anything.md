@@ -32,18 +32,18 @@ url: https://agx.cool
 canonical_url: https://agx.cool
 summary: 'Game-Anything: Play Games. Learn Anything'
 first_seen: '2026-12-07T03:31:14Z'
-last_seen: '2026-12-23T02:21:15Z'
+last_seen: '2026-12-24T02:39:28Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://agx.cool
-  seen_at: '2026-12-23T02:21:15Z'
+  seen_at: '2026-12-24T02:39:28Z'
   metrics:
-    stars: 9049
-    forks: 871
-    open_issues: 13
+    stars: 9166
+    forks: 890
+    open_issues: 17
   kind: product
 ---
 

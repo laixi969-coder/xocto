@@ -29,16 +29,16 @@ url: https://github.com/facebookresearch/code-proof
 canonical_url: https://github.com/facebookresearch/code-proof
 summary: Agentic skill that find bugs in real code with Lean 4, and prove their absence in C
 first_seen: '2026-12-16T09:51:35Z'
-last_seen: '2026-12-23T02:21:15Z'
+last_seen: '2026-12-24T02:39:28Z'
 status: queued
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/facebookresearch/code-proof
-  seen_at: '2026-12-23T02:21:15Z'
+  seen_at: '2026-12-24T02:39:28Z'
   metrics:
-    stars: 535
+    stars: 548
     forks: 37
     open_issues: 1
   kind: product

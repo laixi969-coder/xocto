@@ -36,17 +36,17 @@ canonical_url: https://kanvis-chen.github.io/kanvis-site
 summary: 'Kanvis Studio 3.0: local-first, browser-based AI video editing workbench with CapCut-aligned
   timeline and built-in SVG motion catalog.'
 first_seen: '2026-12-15T16:02:26Z'
-last_seen: '2026-12-23T02:21:15Z'
+last_seen: '2026-12-24T02:39:28Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://kanvis-chen.github.io/kanvis-site/
-  seen_at: '2026-12-23T02:21:15Z'
+  seen_at: '2026-12-24T02:39:28Z'
   metrics:
-    stars: 238
-    forks: 47
+    stars: 241
+    forks: 48
     open_issues: 0
   kind: product
 ---

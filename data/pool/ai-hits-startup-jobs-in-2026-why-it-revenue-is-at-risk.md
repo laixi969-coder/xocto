@@ -1,0 +1,41 @@
+---
+slug: ai-hits-startup-jobs-in-2026-why-it-revenue-is-at-risk
+name: AI hits startup jobs in 2026; why IT revenue is at risk
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNXZ6X1dpT1lDZkdtUDd5WFpXa1hEdEU3N1NJSmlHRGV3aE1nbmRiOHlJaE5CaWc3c19FRUwzR0s0bnBwWWx6NjFNNlo1NTMyOWJYU2d4TGlIOXRaWU43Vjl0NEFUMnZvODl0NFVoYXhwWTM3R1Zrc3lzbldLaHU0eTh1QVJDR21lNXFBOWtIRVM3VWppV2lMdy1BOFFVNFdMbkZZNnVnRzhnYnBtZjZacUJMblNCd0RNeUpvU3ZjcndDS2lUcFd1SnRmTkY4RGs4clJQOTBGY2lMUdIB3wFBVV95cUxNbGZIREUxczluNjJHOGFIenBuZHN1NXhDQ093aXY0ckNSVW9uMEpvN2tYRWJzZi1UdlBzSFRWazBJUTZLUEV1Z3ltWmJMd1gxaVpBOUI1a1l1M0Z0akZRbkN2d2JqcUFReEM4bzZUTmZhN1JoNV83UEFaZTJIYTVtOFMzWE4tLVdaa1BMZkxfSEtoRi02MlN4Y0V3ajNjcEx2WWVFYzQzN1Y5MnZvalZwLW5faTNBa3M5NmMxUDNvRWt3ZU5NUTVrdXBOS0JEZmt6S2RJVjlEbXFaV2l4cHZF?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNXZ6X1dpT1lDZkdtUDd5WFpXa1hEdEU3N1NJSmlHRGV3aE1nbmRiOHlJaE5CaWc3c19FRUwzR0s0bnBwWWx6NjFNNlo1NTMyOWJYU2d4TGlIOXRaWU43Vjl0NEFUMnZvODl0NFVoYXhwWTM3R1Zrc3lzbldLaHU0eTh1QVJDR21lNXFBOWtIRVM3VWppV2lMdy1BOFFVNFdMbkZZNnVnRzhnYnBtZjZacUJMblNCd0RNeUpvU3ZjcndDS2lUcFd1SnRmTkY4RGs4clJQOTBGY2lMUdIB3wFBVV95cUxNbGZIREUxczluNjJHOGFIenBuZHN1NXhDQ093aXY0ckNSVW9uMEpvN2tYRWJzZi1UdlBzSFRWazBJUTZLUEV1Z3ltWmJMd1gxaVpBOUI1a1l1M0Z0akZRbkN2d2JqcUFReEM4bzZUTmZhN1JoNV83UEFaZTJIYTVtOFMzWE4tLVdaa1BMZkxfSEtoRi02MlN4Y0V3ajNjcEx2WWVFYzQzN1Y5MnZvalZwLW5faTNBa3M5NmMxUDNvRWt3ZU5NUTVrdXBOS0JEZmt6S2RJVjlEbXFaV2l4cHZF?oc=5
+summary: AI hits startup jobs in 2026; why IT revenue is at risk The Economic Times
+first_seen: '2026-12-24T02:40:11Z'
+last_seen: '2026-12-24T02:40:11Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNXZ6X1dpT1lDZkdtUDd5WFpXa1hEdEU3N1NJSmlHRGV3aE1nbmRiOHlJaE5CaWc3c19FRUwzR0s0bnBwWWx6NjFNNlo1NTMyOWJYU2d4TGlIOXRaWU43Vjl0NEFUMnZvODl0NFVoYXhwWTM3R1Zrc3lzbldLaHU0eTh1QVJDR21lNXFBOWtIRVM3VWppV2lMdy1BOFFVNFdMbkZZNnVnRzhnYnBtZjZacUJMblNCd0RNeUpvU3ZjcndDS2lUcFd1SnRmTkY4RGs4clJQOTBGY2lMUdIB3wFBVV95cUxNbGZIREUxczluNjJHOGFIenBuZHN1NXhDQ093aXY0ckNSVW9uMEpvN2tYRWJzZi1UdlBzSFRWazBJUTZLUEV1Z3ltWmJMd1gxaVpBOUI1a1l1M0Z0akZRbkN2d2JqcUFReEM4bzZUTmZhN1JoNV83UEFaZTJIYTVtOFMzWE4tLVdaa1BMZkxfSEtoRi02MlN4Y0V3ajNjcEx2WWVFYzQzN1Y5MnZvalZwLW5faTNBa3M5NmMxUDNvRWt3ZU5NUTVrdXBOS0JEZmt6S2RJVjlEbXFaV2l4cHZF?oc=5
+  seen_at: '2026-12-24T02:40:11Z'
+  metrics: {}
+  kind: news
+---
+
+# AI hits startup jobs in 2026; why IT revenue is at risk
+
+AI hits startup jobs in 2026; why IT revenue is at risk The Economic Times
+
+## 笔记
+
+

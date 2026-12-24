@@ -36,17 +36,17 @@ canonical_url: https://github.com/Jonnyhlkw/muse-xkit
 summary: 'Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track
   trends & hot lists. No API key, no cookies — Python stdlib only.'
 first_seen: '2026-12-11T11:34:52Z'
-last_seen: '2026-12-23T02:21:15Z'
+last_seen: '2026-12-24T02:39:28Z'
 status: queued
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/Jonnyhlkw/muse-xkit
-  seen_at: '2026-12-23T02:21:15Z'
+  seen_at: '2026-12-24T02:39:28Z'
   metrics:
-    stars: 629
-    forks: 71
+    stars: 657
+    forks: 72
     open_issues: 2
   kind: product
 ---

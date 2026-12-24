@@ -1,0 +1,19 @@
+- id: ev-9de7fd46ab19ddb6
+  project_slug: github-46
+  url: https://www.v2ex.com/t/1267116
+  title: 我顺手打造了最好的 golang 国际化库
+  published_at: '2026-12-23T17:13:57Z'
+  collected_at: '2026-12-24T02:39:22Z'
+  source_kind: product
+  tier: independent
+  fact: "两个月前，我在用 MyGo（Go 原生桌面应用框架）、Bubble Tea 和 Bubbles（终端 UI 框架和配套组件库）开发一款纯 Go 的 Personal Agent。\r\n\
+    \r\n当时需要支持多语言，我用了一下 go-i18n，写起来确实挺难受的，就自己写了个 Go 国际化库，叫 go-intl。\r\n\r\nGitHub 地址在 [Waterkyuu/go-intl](https://github.com/Waterkyuu/go-intl)。\r\
+    \n\r\n# v0.2.0 调用更简单，内存分配更少，翻译速度更快\r\nv0.2.0 版本的 go-intl 翻译速度很快，内存占用更好，而且 API 调用很简洁，功能也更丰富，它参考了 next-intl\
+    \ 的设计。\r\n\r\n## API 对比\r\n\r\n**go-intl**\r\n\r\n```go\r\nt := catalog.Translations(\"en\", \"Inbox\"\
+    )\r\n\r\nt(\"title\")\r\n// Inbox\r\n\r\nt(\"hello\", intl.Values{\"name\": \"Ada\"})\r\n// Hello,\
+    \ Ada!\r\n\r\nt(\"count\", intl.Values{\"n\": 2})\r\n// 2 unread messages\r\n```\r\n\r\n**go-i18n**\r\
+    \n\r\n```go\r\nloc := i18n.NewLocalizer(bundle, \"en\")\r\n\r\nloc.MustLocalize(&i18n.LocalizeConfig{\r\
+    \n    MessageID: \"Inbox.title\",\r\n})\r\n\r\nloc.MustLocalize(&i18n.LocalizeConfig{\r\n    MessageID:\
+    \ \"Inbox.hello\",\r\n    TemplateData: map[string]any{\r\n        \"name\": \"Ada\",\r\n    },\r\n\
+    })\r\n\r\nloc.MustLocalize(&i18n.LocalizeConfig{\r\n    MessageID: \"Inbox.count\",\r\n    PluralCount:\
+    \ 2,\r\n})\r\n```\r\n\r\n## 功能\r\n\r\ngo-intl 支持 ICU MessageFormat。上面这个例子的翻译文件可以直接这"

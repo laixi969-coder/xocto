@@ -24,17 +24,17 @@ url: https://mistral.ai/pricing/
 canonical_url: https://mistral.ai/pricing
 summary: 'Mistral launching new Max-Tier: $1.8k in Vibe usage'
 first_seen: '2026-12-23T02:21:10Z'
-last_seen: '2026-12-23T02:21:10Z'
-status: market_context
+last_seen: '2026-12-24T02:39:24Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://mistral.ai/pricing/
-  seen_at: '2026-12-23T02:21:10Z'
+  seen_at: '2026-12-24T02:39:24Z'
   metrics:
-    points: 159
-    comments: 41
+    points: 401
+    comments: 126
   kind: news
 ---
 

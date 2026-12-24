@@ -22,16 +22,16 @@ summary: Claude破甲 + GPT破甲 · Codex 破甲· Claude 破甲 · Cursor 破�
   · WorkBuddy 破甲 · DeepSeek 破甲 · 豆包 破甲 · AI 破甲 · 破甲 · 大模型破甲 · AI 安全 · LLM 安全 ·  后续会更新升级版本，加入claude杀手交流⭕https://t.me/claudekill
   获取最新升级信息，https://bctm.cc 无审查中转站0拒绝，任意问题0拒绝，全能破甲，选择openai里面的低价无审查分组
 first_seen: '2026-12-23T02:21:15Z'
-last_seen: '2026-12-23T02:21:15Z'
+last_seen: '2026-12-24T02:39:28Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://bctm.cc
-  seen_at: '2026-12-23T02:21:15Z'
+  seen_at: '2026-12-24T02:39:28Z'
   metrics:
-    stars: 166
+    stars: 178
     forks: 34
     open_issues: 0
   kind: product

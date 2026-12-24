@@ -26,14 +26,19 @@ summary: "Production code written by Claude should have a higher bar than if it 
   \  ai ,  claude-code ,  llms ,  coding-agents ,  ai-assisted-programming ,  generative-ai ,  agentic-engineering\
   \ ,  boris-cherny ,  anthropic"
 first_seen: '2026-09-11T17:47:11Z'
-last_seen: '2026-09-12T00:19:09Z'
-status: rejected
+last_seen: '2026-12-24T02:40:04Z'
+status: pending_filter
 sources:
 - marketfeeds
 sightings:
 - source: marketfeeds
   url: https://simonwillison.net/2026/Sep/11/boris-cherny/
   seen_at: '2026-09-12T00:19:09Z'
+  metrics: {}
+  kind: news
+- source: marketfeeds
+  url: https://simonwillison.net/2026/Dec/23/boris-cherny/
+  seen_at: '2026-12-24T02:40:04Z'
   metrics: {}
   kind: news
 ---

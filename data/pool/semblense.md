@@ -38,17 +38,17 @@ url: https://semblense.ricobeck.de
 canonical_url: https://semblense.ricobeck.de
 summary: Native macOS Immich App
 first_seen: '2026-12-23T02:21:10Z'
-last_seen: '2026-12-23T02:21:10Z'
+last_seen: '2026-12-24T02:39:24Z'
 status: watching
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://semblense.ricobeck.de
-  seen_at: '2026-12-23T02:21:10Z'
+  seen_at: '2026-12-24T02:39:24Z'
   metrics:
-    points: 86
-    comments: 23
+    points: 92
+    comments: 26
   kind: product
 ---
 

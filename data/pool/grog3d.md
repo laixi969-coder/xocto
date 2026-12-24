@@ -21,16 +21,16 @@ canonical_url: https://github.com/facebookresearch/grog3d
 summary: 'Official pytorch implementation of "Grog3D: 3D Grounded Generation of Complete Scenes from Sparse
   Views"'
 first_seen: '2026-12-14T10:01:34Z'
-last_seen: '2026-12-23T02:21:15Z'
+last_seen: '2026-12-24T02:39:28Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/facebookresearch/grog3d
-  seen_at: '2026-12-23T02:21:15Z'
+  seen_at: '2026-12-24T02:39:28Z'
   metrics:
-    stars: 125
+    stars: 127
     forks: 8
     open_issues: 0
   kind: product

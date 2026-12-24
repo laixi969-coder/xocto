@@ -30,17 +30,17 @@ url: https://github.com/MuhammadShahzeb123/Unlimited-Astra
 canonical_url: https://github.com/MuhammadShahzeb123/Unlimited-Astra
 summary: 'Workspace Bridge MCP server: remote file access for one project folder'
 first_seen: '2026-12-18T01:30:44Z'
-last_seen: '2026-12-20T00:58:27Z'
+last_seen: '2026-12-24T02:39:28Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/MuhammadShahzeb123/Unlimited-Astra
-  seen_at: '2026-12-20T00:58:27Z'
+  seen_at: '2026-12-24T02:39:28Z'
   metrics:
-    stars: 92
-    forks: 13
+    stars: 91
+    forks: 14
     open_issues: 1
   kind: product
 ---

@@ -20,7 +20,7 @@ url: https://agency.makors.xyz/
 canonical_url: https://agency.makors.xyz
 summary: give your agents the computer you own
 first_seen: '2026-11-17T04:29:14Z'
-last_seen: '2026-12-11T11:35:17Z'
+last_seen: '2026-12-24T02:40:04Z'
 status: pending_filter
 sources:
 - hackernews
@@ -42,6 +42,11 @@ sightings:
 - source: marketfeeds
   url: https://tech.eu/2026/12/11/beyond-the-traditional-agency-supersons-blueprint-for-the-future-of-work/
   seen_at: '2026-12-11T11:35:17Z'
+  metrics: {}
+  kind: news
+- source: marketfeeds
+  url: https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/
+  seen_at: '2026-12-24T02:40:04Z'
   metrics: {}
   kind: news
 ---

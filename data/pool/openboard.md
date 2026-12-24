@@ -30,18 +30,18 @@ canonical_url: https://igorsyrbu.github.io/openboard
 summary: A modern local-first project manager for Mac, Windows, and Linux, with a CLI and MCP server for
   AI agents.
 first_seen: '2026-12-19T01:18:08Z'
-last_seen: '2026-12-23T02:21:15Z'
+last_seen: '2026-12-24T02:39:28Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://igorsyrbu.github.io/openboard/
-  seen_at: '2026-12-23T02:21:15Z'
+  seen_at: '2026-12-24T02:39:28Z'
   metrics:
-    stars: 1233
-    forks: 208
-    open_issues: 115
+    stars: 1299
+    forks: 212
+    open_issues: 82
   kind: product
 ---
 

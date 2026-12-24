@@ -26,16 +26,16 @@ canonical_url: https://weishuyue.github.io/SkydiveKit
 summary: An independent open-source experiment inspired by OpenAI Skydive. Rust + Tauri computer use,
   interruptible actions, stale-screen checks and a zero-key playground.
 first_seen: '2026-12-18T01:30:44Z'
-last_seen: '2026-12-23T02:21:15Z'
+last_seen: '2026-12-24T02:39:28Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://weishuyue.github.io/SkydiveKit/
-  seen_at: '2026-12-23T02:21:15Z'
+  seen_at: '2026-12-24T02:39:28Z'
   metrics:
-    stars: 85
+    stars: 90
     forks: 6
     open_issues: 0
   kind: product

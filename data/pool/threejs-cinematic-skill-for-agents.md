@@ -21,16 +21,16 @@ canonical_url: https://michaelheina.com/lab/last-autumn-on-earth
 summary: Give an AI agent a picture, get a real-time cinematic three.js scene. An open skill for Claude,
   Codex and other coding agents + a full 64 s trailer example.
 first_seen: '2026-12-10T10:24:57Z'
-last_seen: '2026-12-23T02:21:15Z'
+last_seen: '2026-12-24T02:39:28Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://www.michaelheina.com/lab/last-autumn-on-earth/
-  seen_at: '2026-12-23T02:21:15Z'
+  seen_at: '2026-12-24T02:39:28Z'
   metrics:
-    stars: 410
+    stars: 413
     forks: 53
     open_issues: 1
   kind: product

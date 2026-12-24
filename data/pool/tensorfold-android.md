@@ -31,17 +31,17 @@ canonical_url: https://github.com/ThinkOffApp/tensorfold-android
 summary: 'Offline voice and text chat on Android: Qwen4-35B-A3B runs fully on the phone''s GPU (Vulkan)
   with TensorFold. App AGPL-3.0, engine Apache 2.0.'
 first_seen: '2026-12-11T11:34:52Z'
-last_seen: '2026-12-23T02:21:15Z'
+last_seen: '2026-12-24T02:39:28Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/ThinkOffApp/tensorfold-android
-  seen_at: '2026-12-23T02:21:15Z'
+  seen_at: '2026-12-24T02:39:28Z'
   metrics:
-    stars: 170
-    forks: 14
+    stars: 171
+    forks: 15
     open_issues: 10
   kind: product
 ---

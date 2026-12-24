@@ -20,17 +20,17 @@ url: https://github.com/lone-lang/lone
 canonical_url: https://github.com/lone-lang/lone
 summary: a Freestanding Lisp for Linux
 first_seen: '2026-12-23T02:21:10Z'
-last_seen: '2026-12-23T02:21:10Z'
+last_seen: '2026-12-24T02:39:24Z'
 status: rejected
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://github.com/lone-lang/lone
-  seen_at: '2026-12-23T02:21:10Z'
+  seen_at: '2026-12-24T02:39:24Z'
   metrics:
-    points: 41
-    comments: 11
+    points: 45
+    comments: 14
   kind: product
 ---
 

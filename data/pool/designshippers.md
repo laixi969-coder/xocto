@@ -23,7 +23,7 @@ url: https://designshippers.com/?0
 canonical_url: https://designshippers.com
 summary: Design Engineering, as a Service
 first_seen: '2026-08-10T13:12:04Z'
-last_seen: '2026-12-23T02:21:10Z'
+last_seen: '2026-12-24T02:39:24Z'
 status: analyzed
 sources:
 - hackernews
@@ -37,9 +37,9 @@ sightings:
   kind: product
 - source: hackernews
   url: https://www.designshippers.com/apple/#walk
-  seen_at: '2026-12-23T02:21:10Z'
+  seen_at: '2026-12-24T02:39:24Z'
   metrics:
-    points: 50
+    points: 58
     comments: 7
   kind: product
 ---

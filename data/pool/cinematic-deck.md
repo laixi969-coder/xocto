@@ -33,17 +33,17 @@ canonical_url: https://romanticamaj.github.io/cinematic-deck
 summary: 'Claude Code & Codex skill + engine: turn any talk, lesson or slide outline into a cinematic,
   story-driven 3D film deck — one offline HTML file. Showcase: A Taiwan Blue Magpie (11-lesson AI course).'
 first_seen: '2026-12-10T10:24:57Z'
-last_seen: '2026-12-23T02:21:15Z'
+last_seen: '2026-12-24T02:39:28Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://romanticamaj.github.io/cinematic-deck/
-  seen_at: '2026-12-23T02:21:15Z'
+  seen_at: '2026-12-24T02:39:28Z'
   metrics:
-    stars: 120
-    forks: 15
+    stars: 124
+    forks: 16
     open_issues: 0
   kind: product
 ---

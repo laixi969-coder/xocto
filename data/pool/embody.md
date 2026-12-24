@@ -39,16 +39,16 @@ canonical_url: https://testmuai.com/embody
 summary: 'TestMu Embody Agent Cloud: an agent sandbox that gives AI agents real Macs with the iOS Simulator,
   Linux machines, Android emulators, and real iPhones and Android phones, through one MCP server.'
 first_seen: '2026-12-18T01:30:44Z'
-last_seen: '2026-12-23T02:21:15Z'
+last_seen: '2026-12-24T02:39:28Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://www.testmuai.com/embody/
-  seen_at: '2026-12-23T02:21:15Z'
+  seen_at: '2026-12-24T02:39:28Z'
   metrics:
-    stars: 124
+    stars: 128
     forks: 6
     open_issues: 2
   kind: product

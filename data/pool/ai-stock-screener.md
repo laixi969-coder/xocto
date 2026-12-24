@@ -31,17 +31,17 @@ url: https://yyexe.pages.dev
 canonical_url: https://yyexe.pages.dev
 summary: AI stock screener for US equities - YAML factor strategies, MCP server, agent skill. 4 core dependencies.
 first_seen: '2026-12-19T01:18:08Z'
-last_seen: '2026-12-23T02:21:15Z'
+last_seen: '2026-12-24T02:39:28Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://yyexe.pages.dev
-  seen_at: '2026-12-23T02:21:15Z'
+  seen_at: '2026-12-24T02:39:28Z'
   metrics:
-    stars: 415
-    forks: 0
+    stars: 416
+    forks: 1
     open_issues: 0
   kind: product
 ---

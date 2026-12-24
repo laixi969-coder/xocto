@@ -32,25 +32,25 @@ summary: 'AI trading agent for US stocks: a stock scanner, stock picker and pred
   Factor screening across 2,500+ tickers, risk-aware sizing, point-in-time backtests, MCP server for Claude
   Code, Cursor and Codex.'
 first_seen: '2026-12-15T16:02:26Z'
-last_seen: '2026-12-23T02:21:15Z'
+last_seen: '2026-12-24T02:39:28Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://zeeekh35k.github.io/ai-trading-agent/
-  seen_at: '2026-12-22T03:20:37Z'
+  seen_at: '2026-12-24T02:39:28Z'
   metrics:
-    stars: 294
-    forks: 0
+    stars: 295
+    forks: 1
     open_issues: 1
   kind: product
 - source: github
   url: https://zeeekh35k.github.io/skills/
-  seen_at: '2026-12-23T02:21:15Z'
+  seen_at: '2026-12-24T02:39:28Z'
   metrics:
-    stars: 491
-    forks: 10
+    stars: 492
+    forks: 11
     open_issues: 1
   kind: product
 ---

@@ -30,18 +30,18 @@ canonical_url: https://rustyard.store
 summary: Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI
   agents, a REST API and an open registry.
 first_seen: '2026-12-19T01:18:08Z'
-last_seen: '2026-12-23T02:21:15Z'
+last_seen: '2026-12-24T02:39:28Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://rustyard.store/
-  seen_at: '2026-12-23T02:21:15Z'
+  seen_at: '2026-12-24T02:39:28Z'
   metrics:
-    stars: 1211
-    forks: 109
-    open_issues: 12
+    stars: 1390
+    forks: 128
+    open_issues: 26
   kind: product
 ---
 

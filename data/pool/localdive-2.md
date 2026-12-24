@@ -34,18 +34,18 @@ summary: 'The #1 fully local, free and open source alternative to OpenAI Skydive
   and it does the task: localdive listens, answers, points and clicks with local models on macOS, Windows
   and Linux. Install with npx localdive, Homebrew or Scoop.'
 first_seen: '2026-12-20T00:58:27Z'
-last_seen: '2026-12-23T02:21:15Z'
+last_seen: '2026-12-24T02:39:28Z'
 status: queued
 sources:
 - github
 sightings:
 - source: github
   url: https://localdive.info
-  seen_at: '2026-12-23T02:21:15Z'
+  seen_at: '2026-12-24T02:39:28Z'
   metrics:
-    stars: 597
-    forks: 131
-    open_issues: 95
+    stars: 625
+    forks: 139
+    open_issues: 78
   kind: product
 ---
 

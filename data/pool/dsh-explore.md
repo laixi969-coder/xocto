@@ -29,16 +29,16 @@ canonical_url: https://dshapp.ai
 summary: DSH Explore brings standout AI projects from across the web into DeepSeek Harness. Find inspiration
   in chat, explore the originals, and turn an idea you love into your next build.
 first_seen: '2026-12-19T01:18:08Z'
-last_seen: '2026-12-23T02:21:15Z'
+last_seen: '2026-12-24T02:39:28Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://dshapp.ai/
-  seen_at: '2026-12-23T02:21:15Z'
+  seen_at: '2026-12-24T02:39:28Z'
   metrics:
-    stars: 69
+    stars: 73
     forks: 1
     open_issues: 4
   kind: product

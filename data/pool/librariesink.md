@@ -31,16 +31,16 @@ url: https://libraries.ink
 canonical_url: https://libraries.ink
 summary: a home for the books you own
 first_seen: '2026-12-23T02:21:10Z'
-last_seen: '2026-12-23T02:21:10Z'
+last_seen: '2026-12-24T02:39:24Z'
 status: watching
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://libraries.ink
-  seen_at: '2026-12-23T02:21:10Z'
+  seen_at: '2026-12-24T02:39:24Z'
   metrics:
-    points: 7
+    points: 11
     comments: 1
   kind: product
 ---

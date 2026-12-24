@@ -31,18 +31,18 @@ url: https://edyeen.github.io/GradeDesk/
 canonical_url: https://edyeen.github.io/GradeDesk
 summary: 纸羽 GradeDesk｜教师 AI 作业批改、原卷红笔套印与学情分析 · AI homework grading and print overlay
 first_seen: '2026-12-23T02:21:15Z'
-last_seen: '2026-12-23T02:21:15Z'
+last_seen: '2026-12-24T02:39:28Z'
 status: queued
 sources:
 - github
 sightings:
 - source: github
   url: https://edyeen.github.io/GradeDesk/
-  seen_at: '2026-12-23T02:21:15Z'
+  seen_at: '2026-12-24T02:39:28Z'
   metrics:
-    stars: 46
-    forks: 18
-    open_issues: 13
+    stars: 49
+    forks: 19
+    open_issues: 17
   kind: product
 ---
 

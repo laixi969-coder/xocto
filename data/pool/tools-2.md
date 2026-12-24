@@ -29,17 +29,17 @@ url: https://tools.imuxuan.com/agent-leak-scan/
 canonical_url: https://tools.imuxuan.com/agent-leak-scan
 summary: 10s offline scanner for secrets leaked into Cursor/Claude Code logs
 first_seen: '2026-12-23T02:21:10Z'
-last_seen: '2026-12-23T02:21:10Z'
+last_seen: '2026-12-24T02:39:24Z'
 status: queued
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://tools.imuxuan.com/agent-leak-scan/
-  seen_at: '2026-12-23T02:21:10Z'
+  seen_at: '2026-12-24T02:39:24Z'
   metrics:
-    points: 6
-    comments: 0
+    points: 8
+    comments: 1
   kind: product
 ---
 

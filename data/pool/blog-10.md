@@ -20,8 +20,8 @@ url: https://blog.bustikiller.com/2026/09/25/one-month-without-ai.html
 canonical_url: https://blog.bustikiller.com/2026/09/25/one-month-without-ai.html
 summary: One Month Without AI
 first_seen: '2026-09-26T10:08:21Z'
-last_seen: '2026-12-23T02:21:10Z'
-status: rejected
+last_seen: '2026-12-24T02:39:24Z'
+status: pending_filter
 sources:
 - hackernews
 - marketfeeds
@@ -207,10 +207,17 @@ sightings:
   kind: news
 - source: hackernews
   url: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/
-  seen_at: '2026-12-23T02:21:10Z'
+  seen_at: '2026-12-24T02:39:24Z'
   metrics:
-    points: 258
-    comments: 106
+    points: 480
+    comments: 250
+  kind: news
+- source: hackernews
+  url: https://blog.okturtles.org/2026/12/chelonia-bounty/
+  seen_at: '2026-12-24T02:39:24Z'
+  metrics:
+    points: 62
+    comments: 35
   kind: news
 ---
 

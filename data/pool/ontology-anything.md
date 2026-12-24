@@ -46,17 +46,17 @@ canonical_url: https://goyodrive.com
 summary: Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded
   ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.
 first_seen: '2026-12-13T09:40:55Z'
-last_seen: '2026-12-23T02:21:15Z'
+last_seen: '2026-12-24T02:39:28Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://goyodrive.com/
-  seen_at: '2026-12-23T02:21:15Z'
+  seen_at: '2026-12-24T02:39:28Z'
   metrics:
-    stars: 1802
-    forks: 202
+    stars: 1841
+    forks: 206
     open_issues: 5
   kind: product
 ---

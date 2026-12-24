@@ -31,16 +31,16 @@ summary: Official Graviola AI-agent skills for investor research, fundraising, g
   recruiting, and hiring. Connect the Graviola people-search workspace through MCP to research people,
   compare evidence, and prepare outreach.
 first_seen: '2026-12-15T16:02:26Z'
-last_seen: '2026-12-22T03:20:37Z'
+last_seen: '2026-12-24T02:39:28Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://graviola.dev/
-  seen_at: '2026-12-22T03:20:37Z'
+  seen_at: '2026-12-24T02:39:28Z'
   metrics:
-    stars: 112
+    stars: 113
     forks: 76
     open_issues: 0
   kind: product

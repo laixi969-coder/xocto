@@ -37,17 +37,17 @@ summary: 'Two paths in one repo: learn quant trading from zero, or trade now wit
   agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a
   bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.'
 first_seen: '2026-12-12T11:52:09Z'
-last_seen: '2026-12-23T02:21:15Z'
+last_seen: '2026-12-24T02:39:28Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/51bodila/awesome-chatgpt-trading
-  seen_at: '2026-12-23T02:21:15Z'
+  seen_at: '2026-12-24T02:39:28Z'
   metrics:
-    stars: 1225
-    forks: 146
+    stars: 1226
+    forks: 147
     open_issues: 6
   kind: product
 ---

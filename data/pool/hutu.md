@@ -27,7 +27,7 @@ summary: "月初的时候，看新闻说 A 国大统领认为 AI (Artificial Int
   \ [hutu.si]( https://hutu.si/) , 也欢迎收藏和提建议。\r\n\r\n附上手机版本截图。主体部分是名片的形式，这是我在 Claude Design 设计的诸多版本中选择的最为满意的，而背景近似水墨画风格的画，来自我小时候临摹的一幅画的印象，好像就叫“喜上梅梢”，现在看来，有那么点怀旧的意思吧。\r\
   \n\r\n![hutu-si-mobile-en]( https://cdn.hutusi.com/images/site/hutu-si-mobile-en.jpeg)"
 first_seen: '2026-10-26T00:24:16Z'
-last_seen: '2026-10-26T00:24:16Z'
+last_seen: '2026-12-24T02:39:22Z'
 status: pending_filter
 sources:
 - v2ex
@@ -37,6 +37,12 @@ sightings:
   seen_at: '2026-10-26T00:24:16Z'
   metrics:
     comments: 3
+  kind: product
+- source: v2ex
+  url: https://hutu.si
+  seen_at: '2026-12-24T02:39:22Z'
+  metrics:
+    comments: 2
   kind: product
 ---
 

@@ -37,16 +37,16 @@ canonical_url: https://hooosberg.com/sop
 summary: A plain-text workflow contract and bounded time-decaying routing specification for multi-step
   AI agent operations.
 first_seen: '2026-12-10T10:24:57Z'
-last_seen: '2026-12-21T01:17:27Z'
+last_seen: '2026-12-24T02:39:28Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://hooosberg.com/sop/
-  seen_at: '2026-12-21T01:17:27Z'
+  seen_at: '2026-12-24T02:39:28Z'
   metrics:
-    stars: 114
+    stars: 116
     forks: 16
     open_issues: 0
   kind: product

@@ -22,16 +22,16 @@ summary: face swap, face swap on meeting, one-click (face swap), real time face 
   face swap ai, face swap deepfake, face changer on meeting, face change, face swap with video referencing
   tool, ai webcam, webcam face swap
 first_seen: '2026-12-15T16:02:26Z'
-last_seen: '2026-12-21T01:17:27Z'
+last_seen: '2026-12-24T02:39:28Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/BioVista-ai/faceswap
-  seen_at: '2026-12-21T01:17:27Z'
+  seen_at: '2026-12-24T02:39:28Z'
   metrics:
-    stars: 238
+    stars: 240
     forks: 134
     open_issues: 0
   kind: product

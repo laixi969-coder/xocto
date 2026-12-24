@@ -20,17 +20,17 @@ url: https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/
 canonical_url: https://themarginalian.org/2026/12/20/annabel-olson-usgs
 summary: A woman who mapped the moon
 first_seen: '2026-12-23T02:21:10Z'
-last_seen: '2026-12-23T02:21:10Z'
-status: rejected
+last_seen: '2026-12-24T02:39:24Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/
-  seen_at: '2026-12-23T02:21:10Z'
+  seen_at: '2026-12-24T02:39:24Z'
   metrics:
-    points: 50
-    comments: 3
+    points: 175
+    comments: 15
   kind: news
 ---
 

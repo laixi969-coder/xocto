@@ -30,17 +30,17 @@ url: https://github.com/cyranohelp/cyrano
 canonical_url: https://github.com/cyranohelp/cyrano
 summary: Dead-simple tech support for your parents
 first_seen: '2026-12-23T02:21:10Z'
-last_seen: '2026-12-23T02:21:10Z'
+last_seen: '2026-12-24T02:39:24Z'
 status: watching
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://github.com/cyranohelp/cyrano
-  seen_at: '2026-12-23T02:21:10Z'
+  seen_at: '2026-12-24T02:39:24Z'
   metrics:
-    points: 11
-    comments: 0
+    points: 18
+    comments: 3
   kind: product
 ---
 

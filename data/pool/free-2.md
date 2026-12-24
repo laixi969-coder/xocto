@@ -20,8 +20,8 @@ url: https://seenshot.app/
 canonical_url: https://seenshot.app
 summary: Fast Screenshot App for macOS with One-Click Screenshot Sharing
 first_seen: '2026-08-31T09:56:22Z'
-last_seen: '2026-12-18T01:31:07Z'
-status: rejected
+last_seen: '2026-12-24T02:40:11Z'
+status: pending_filter
 sources:
 - hackernews
 - marketfeeds
@@ -297,6 +297,21 @@ sightings:
 - source: officialfeeds
   url: https://huggingface.co/blog/allenai/molmo3-vllm
   seen_at: '2026-12-18T01:31:07Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMihgFBVV95cUxPUlhrSEFzMWJaQl9fRTdwaS0wdEJDQWVtTDhzX0UyMGhSRFdYVl9vOEE0MHdLYnRtSzg0VXduYnNwMzdOcm95c1l5azFyRVNad1Y2RG9ZUm55NEcxb0N5ZzdNSG9ESHdjeVlWSnlwdWVNVnJDMDNXUlNwWmFFUVFiaVVWZmZUQQ?oc=5
+  seen_at: '2026-12-24T02:40:11Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yZWU3OTdVZ2NaSVZOVk1UNU5OaEtMZV9VWVR2enZFcnV2dC1lRnUwTFg3OVZtZTVScjBZbGRMUGZVc1hWRElhM01ZdjJmdFpaZGpOVEpYUnRIZWM?oc=5
+  seen_at: '2026-12-24T02:40:11Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMivwFBVV95cUxPUU45UFBhVWNKRXpQX0k5WW5MTXhmWUIxazFfSTBFLThlWXhIMjJNby1BeXFRM3JxQ29WZkRNTUdPVnN2OWZkdk4xbFc2QTVEUktVVWN3MWFzMGYxV2RSNFFTV3Nsdm90M2dleGNpaXBGWlRxSmtJUHp1bDJ6czFFelpoZ2dTVm5fdVFMYk5pbzFqdGpWUzhEb2tROTlnT1JZWVNXVTRNczZMLVhRdkJpR3ZObC1xeVJiZzd5WDZWQQ?oc=5
+  seen_at: '2026-12-24T02:40:11Z'
   metrics: {}
   kind: news
 ---

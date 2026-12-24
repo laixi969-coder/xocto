@@ -22,17 +22,17 @@ url: https://openrouter.ai/blog/announcements/verified-zdr/
 canonical_url: https://openrouter.ai/blog/announcements/verified-zdr
 summary: OpenRouter Introduces "Verified ZDR"
 first_seen: '2026-12-23T02:21:10Z'
-last_seen: '2026-12-23T02:21:10Z'
-status: market_context
+last_seen: '2026-12-24T02:39:24Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://openrouter.ai/blog/announcements/verified-zdr/
-  seen_at: '2026-12-23T02:21:10Z'
+  seen_at: '2026-12-24T02:39:24Z'
   metrics:
-    points: 349
-    comments: 160
+    points: 520
+    comments: 225
   kind: news
 ---
 
