@@ -377,3 +377,45 @@
   usage_reason_en: 'Inference: if a local AI investigator produces an initial assessment next to the monitoring
     data, it could remove manual log review and sensitive-data uploads for teams unwilling to send data
     out; however, the product''s inputs, actions, and outputs are not public and cannot be checked.'
+- id: req-full-sfd-2026-12-24
+  project_slug: sfd
+  level: full
+  reviewed_at: '2026-12-24T03:14:56Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开证据全部指向物理学超流性与区块链支付协议，与安全监控无关；材料未给出告警排查痛点、现有替代或交付闭环，无法确认需求成立。
+    evidence_ids:
+    - ev-f1e8548737dd4f42
+    - ev-bc63cbbf8f11fe4d
+    - ev-94b864a6b063627f
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Superfluid Defence 官网或仓库 README、部署文档与 issue 讨论，核验本地 AI 调查员的输入格式、调查动作、输出研判及人工确认流程。
+  market: ''
+  job: 安全运维人员在收到告警后，需要读取日志与监控数据，完成初步研判并决定是否升级处置。
+  job_en: Security operations staff receiving an alert need to read logs and monitoring data, complete
+    an initial assessment, and decide whether to escalate.
+  pain: 公开材料未提供任何安全运维人员关于告警排查负担、日志翻查耗时或数据外传顾虑的反馈、案例或行为证据；现有证据全部指向物理学中的超流性与区块链支付协议，与安全监控无关。
+  pain_en: No public evidence shows security operations staff reporting alert-triage burden, manual log
+    review time, or data-exfiltration concerns; all cited evidence concerns physics superfluidity or a
+    blockchain payment protocol, unrelated to security monitoring.
+  current_alternative: 公开材料未披露安全运维人员当前如何完成告警初筛，无法确认其替代方式（人工排查、SIEM 或云端分析工具）。
+  current_alternative_en: Public materials do not disclose how security operations staff currently perform
+    alert triage, so the alternative (manual review, SIEM, or cloud analytics) cannot be confirmed.
+  usage_reason: 无法从公开证据说明用户为何会选择它：材料未给出输入格式、调查动作、输出研判或任何使用反馈，仅有一句产品定位描述。
+  usage_reason_en: 'No public evidence explains why users would choose it: input format, investigation
+    actions, output assessment, and any usage feedback are absent; only a one-line positioning statement
+    exists.'

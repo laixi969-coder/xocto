@@ -81,3 +81,45 @@
     porting and starting a full OS, so embedded developers validating bare-metal deployment would try
     it; but public material has no user feedback, performance data, or adoption record to show this choice
     persists.'
+- id: req-full-baremetalllm-2026-12-24
+  project_slug: baremetalllm
+  level: full
+  reviewed_at: '2026-12-24T03:09:53Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它解决的是在无操作系统的手机上直接跑大模型这一技术演示任务，但公开材料只说明去掉了 Linux 与 Android，未给出内存、启动时间、推理速度或移植成本对比，也无用户抱怨或 workaround，痛点刚性无法确认，更像自嗨式技术实验。
+    evidence_ids:
+    - ev-a692c97ce0edf1a3
+    - ev-f2a0c3b9f5f23e03
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集仓库 README 或 issue 中公开的推理速度、内存占用与复现步骤，以核验裸机推理的交付确定性。
+  market: ''
+  job: 嵌入式与端侧开发者在一台 POCO F3 手机上，去掉 Linux 与 Android，用 Rust 内核直接引导并加载 Qwen3.5 模型，完成一次可复现的裸机本地推理实验。
+  job_en: Embedded and on-device developers boot a POCO F3 phone with a Rust kernel, no Linux or Android,
+    straight into Qwen3.5, to complete a reproducible bare-metal local inference experiment.
+  pain: 公开材料只说明去掉了操作系统层，未给出任何用户痛点：没有内存占用、启动时间、推理速度或移植成本的对比，也没有用户抱怨或 workaround 记录，因此无法确认存在刚性痛点。
+  pain_en: The public material only states that the OS layer was removed; it gives no memory, boot-time,
+    inference-speed or porting-cost comparison and no user complaints or workarounds, so no rigid pain
+    point is established.
+  current_alternative: 现有替代是 llama.cpp 等框架跑在 Android 或 Linux 上，或直接调用云端 API；这些做法都保留操作系统层，但公开材料未说明它们为何不够用。
+  current_alternative_en: Current alternatives run frameworks such as llama.cpp on Android or Linux, or
+    call cloud APIs; all keep the OS layer, but the public material does not say why they fall short.
+  usage_reason: 推断：它把内核直接引导到模型推理，省去移植和启动完整系统的步骤，因此做端侧部署验证的开发者可能出于好奇或实验目的尝试；但仓库仅有 star 数，无用户反馈、性能数据或采用记录，无法证明用户会持续选择它。
+  usage_reason_en: 'Inference: it boots the kernel straight into model inference, skipping the step of
+    porting and starting a full OS, so developers validating on-device deployment might try it out of
+    curiosity or for experiments; but the repo shows only star counts, with no user feedback, performance
+    data or adoption record proving continued choice.'

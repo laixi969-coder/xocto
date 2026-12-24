@@ -84,3 +84,47 @@
   usage_reason_en: 'Inference: real-app''s live map directly marks working agents and those awaiting human
     input, removing the step of scanning every session to find blockers, and lets users reply from a phone,
     so it suits developers running several agents who must handle confirmations while away from the computer.'
+- id: req-full-real-app-2026-12-24
+  project_slug: real-app
+  level: full
+  reviewed_at: '2026-12-24T03:14:35Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多代理并行时难以判断谁在工作、谁等待人工确认的痛点，旧做法是逐个翻看终端会话；结构上成立，但公开材料未提供用户反馈。
+    evidence_ids:
+    - ev-b35e0d9f5fc16f77
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 40 个星标和 9 个开放议题，缺少用户评价或采用案例，无法判断开发者是否形成持续使用。
+    evidence_ids:
+    - ev-b35e0d9f5fc16f77
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露付费路径或商业主体，收入来源不明；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-b35e0d9f5fc16f77
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明代理权限边界、人工确认机制和跨设备同步的可靠性，交付确定性尚不清楚。
+    evidence_ids:
+    - ev-b35e0d9f5fc16f77
+  next_validation: 收集该仓库的 issue 与讨论，确认开发者是否实际报告多代理阻塞、跨设备回复等使用场景及问题。
+  market: ''
+  job: 开发者在同一台机器上并行运行多个 Claude Code 或 Codex 编码代理时，需要判断哪些代理仍在工作、哪些卡在等待人工确认，并从 Mac、Windows 或 iPhone 及时回复这些请求。
+  job_en: Developers running several Claude Code or Codex coding agents in parallel need to tell which
+    agents are still working and which are blocked awaiting human confirmation, then reply to those requests
+    from a Mac, Windows PC or iPhone.
+  pain: 公开说明显示产品要处理“几十个聊天”和“谁需要你”的识别问题；结构推理上，多代理并行时开发者需在多个终端或会话间切换，容易漏掉等待确认的代理，使任务停摆。
+  pain_en: The public description targets the problem of keeping dozens of chats in order and seeing who
+    needs you; by structural inference, developers juggling parallel agents switch among terminals or
+    sessions and can miss an agent awaiting confirmation, stalling the task.
+  current_alternative: 开发者通常手动管理多个终端窗口或会话标签，逐个查看输出并回复；公开材料未描述其他替代工具。
+  current_alternative_en: Developers typically manage multiple terminal windows or session tabs manually,
+    checking output and replying one by one; the public material describes no other substitute tool.
+  usage_reason: 推断：real-app 用实时地图集中标出正在工作和等待人工回应的代理，开发者无需逐个翻看会话即可定位阻塞点，并可从手机直接回复，因此适合同时运行多个代理、需要离开电脑仍能处理确认请求的开发者。
+  usage_reason_en: 'Inference: real-app''s live map centrally marks working agents and those awaiting
+    human input, so developers can locate blockers without scanning every session and reply from a phone.
+    It suits developers running several agents who need to handle confirmations while away from the computer.'

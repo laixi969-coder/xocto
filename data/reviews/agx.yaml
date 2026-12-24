@@ -474,3 +474,60 @@
     change records, and lets developers review drafts before key calls, reducing the burden of manually
     moving context between terminals and reconstructing why changes were made; developers handling multiple
     tickets who fear agent missteps would choose it.'
+- id: req-full-agx-2026-12-24
+  project_slug: agx
+  level: full
+  reviewed_at: '2026-12-24T03:08:43Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者在本地或私有网络运行 AI 编码代理时受 Gemini API 配额限制且不愿暴露公网端点的需求；公开材料显示配额受限与终端代理缺乏记忆、变更记录和可撤销停止的痛点，产品通过桥接
+      Gemini Web Agent、Tailscale 私有 HTTPS MCP 与终端 TUI 交付，属工作流结构推理。
+    evidence_ids:
+    - ev-598fdfc76c67686f
+    - ev-83c35cf06af7010b
+    - ev-ce68f75851a70083
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库显示 797 至 808 个星标，说明社区有关注，但星标只属关注度证据，不能证明目标开发者持续使用或形成共识；缺少 issue、讨论或用户反馈说明谁在何种强场景下采用。
+    evidence_ids:
+    - ev-598fdfc76c67686f
+    - ev-3c38d7a142d8919e
+    - ev-b5c5934e00b8cb22
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价页、付费主体或收入路径；这是判断而非已验证事实，可能来自开发者自付或团队采购，但缺少公开定价与采购记录，无法确认商业闭环。
+    evidence_ids:
+    - ev-598fdfc76c67686f
+  - gate: truth
+    status: insufficient
+    reason: 产品宣称可桥接 Gemini Web Agent 并实现两倍配额，但公开材料未提供可复现的部署文档、配额机制说明或安全边界证据，交付能否稳定发生尚缺公开核验。
+    evidence_ids:
+    - ev-598fdfc76c67686f
+    - ev-83c35cf06af7010b
+  next_validation: 追踪 agx 公开 公开代码仓库 仓库的 README、部署文档与 issue/discussion，核验 Gemini Web Agent 桥接与配额机制是否可复现、谁在何种私有网络场景部署以及是否替代了手动配额与公网隧道流程。
+  market: ''
+  job: 开发者在本地或私有网络中运行 AI 编码代理时，需要把 Gemini Web Agent 接入 Antigravity 子代理、Tailscale 私有 HTTPS MCP 通道、Vertex
+    AI SDK 和终端 TUI，以便在不暴露公网端点的前提下完成编码任务并突破 Gemini API 配额限制。
+  job_en: Developers running AI coding agents locally or in private networks need to bridge Gemini Web
+    Agent into Antigravity subagents, Tailscale private HTTPS MCP channels, Vertex AI SDK, and terminal
+    TUI to complete coding tasks without exposing public endpoints and to work around Gemini API quota
+    limits.
+  pain: 公开材料显示开发者面临 Gemini API 配额限制，且不愿将本地或私有网络中的 agent 端点暴露到公网；同时 AI 编码代理在终端中缺乏记忆、变更记录和可撤销的停止机制，导致工作流混乱。
+  pain_en: Public materials show developers face Gemini API quota limits and are unwilling to expose local
+    or private-network agent endpoints to the public internet; AI coding agents in terminals also lack
+    memory, change records, and a clean way to stop before irreversible actions, causing workflow chaos.
+  current_alternative: 当前替代方式包括直接在终端中运行单个 AI 编码代理、手动管理 Gemini API 配额、自行搭建公网隧道或 MCP 端点，以及依赖 Antigravity
+    或 Vertex AI SDK 的默认配额与配置。
+  current_alternative_en: Current alternatives include running a single AI coding agent in a terminal,
+    manually managing Gemini API quotas, self-hosting public tunnels or MCP endpoints, and relying on
+    default Antigravity or Vertex AI SDK quotas and configurations.
+  usage_reason: 推断：相较手动管理配额和公网暴露，agx 通过将 Gemini Web Agent 桥接到 Antigravity 子代理、Tailscale 私有 HTTPS MCP 通道和终端
+    TUI，减少单独配置隧道与配额切换的步骤，并让开发者在私有网络中直接驱动终端完成编码任务；因此受配额限制且重视端点隐私的开发者会在本地或私有网络场景下选择它。
+  usage_reason_en: 'Inference: compared with manually managing quotas and public exposure, agx bridges
+    Gemini Web Agent into Antigravity subagents, Tailscale private HTTPS MCP channels, and terminal TUI,
+    reducing the steps of separately configuring tunnels and quota switching and letting developers drive
+    terminal coding tasks within private networks; developers facing quota limits and valuing endpoint
+    privacy would therefore choose it in local or private-network scenarios.'

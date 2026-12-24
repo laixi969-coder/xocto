@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-23</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-24</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未说明现有替代；按工作流结构推断，团队目前用各仓库自写的 CI 配置（如 公开代码仓库 Actions、Jenkinsfile）、内部模板仓库或平台团队自研的脚手架来拼装多语言流水线，规格与执行耦合在一起。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未说明用户当前做法；结构上对应的是各团队自维护的 CI 配置与脚本（如通用 CI 平台的流水线定义）、内部平台模板，或直接依赖某个厂商的软件工厂产品，规范层与执行层混在一起。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势：AI 编码代理编排正从命令式硬编码脚本走向厂商无关的声明式规范驱动，&#39;软件工厂&#39;成为独立抽象层。切入：面向需多语言多约束自动化构建的中大型工程团队，以按声明产出计费模式切入，不卖工具而卖结果。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较在每个仓库里复制粘贴 CI 配置，该规范把产出物规格与约束抽成可组合的声明层，工程师只需描述“要产出什么、受什么约束”，由执行引擎负责构建与验证，从而省去为每种语言和约束重写流水线配置这一步，并让产物可追溯；因此需要统一管理多语言构建的平台团队会在新建或整合流水线时选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪该仓库的 README、docs 目录与 issue/discussion，确认是否公开执行引擎或参考实现、部署方式及真实团队采用记录。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较在 CI 配置里直接写死构建步骤，该规范把产出物规格与约束抽成可组合的声明层，使同一份描述可交给不同执行引擎复用，减少为每种语言和约束重复编写与核对流水线定义的负担，并让构建产物可追溯；因此需要跨团队统一构建契约的平台工程师会在多语言流水线并存时选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪该仓库的 issue、discussion 与 README/文档更新，确认是否有团队公开报告用该规范替代现有 CI 配置并给出执行引擎与构建产物示例。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>平台工程师或 CI/CD 架构师在团队需要同时维护多语言、多约束的自动化构建流水线时，打开该规范，用声明式方式描述产出物规格与约束，交由执行引擎完成构建与验证，最终拿到可追溯的构建产物。</p>
-      <p>公开材料只说明它是“构建软件工厂的开放声明式规范”，未给出用户抱怨或案例；从工作流结构推断，痛点是多语言流水线中构建逻辑与约束散落在各仓库脚本里，规格不可复用、产物来源难追溯，团队每接一种语言或约束就要重写一遍流水线。</p>
+      <p>平台工程师或 CI/CD 架构师在团队需要同时维护多语言、多约束的自动化构建流水线时，打开该规范，用声明式方式描述产出物规格与约束，交由执行引擎完成构建与验证，最终得到可追溯的构建产物。</p>
+      <p>公开材料只给出规范定位，未直接陈述用户抱怨；从工作流结构推断，多语言、多约束流水线通常以各团队自写的脚本和配置拼装，规格与执行耦合，约束难以统一表达，构建结果的可追溯性依赖人工维护，跨团队复用成本高。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决多语言、多约束构建流水线中规格与执行耦合、产物难追溯的需求；公开事实仅为“开放声明式规范”的定位，痛点刚性来自工作流结构推理而非用户口述，执行引擎与部署方式尚未公开，故价值成立但把握有限。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较在每个仓库里复制粘贴 CI 配置，该规范把产出物规格与约束抽成可组合的声明层，工程师只需描述“要产出什么、受什么约束”，由执行引擎负责构建与验证，从而省去为每种语言和约束重写流水线配置这一步，并让产物可追溯；因此需要统一管理多语言构建的平台团队会在新建或整合流水线时选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪该仓库的 README、docs 目录与 issue/discussion，确认是否公开执行引擎或参考实现、部署方式及真实团队采用记录。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决多语言、多约束构建流水线中规格与执行耦合、约束难统一表达、产物难追溯的需求；公开材料仅给出规范定位，痛点与不采用代价属工作流结构推理，尚无用户抱怨或案例佐证，但任务、旧替代与交付闭环可还原。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较在 CI 配置里直接写死构建步骤，该规范把产出物规格与约束抽成可组合的声明层，使同一份描述可交给不同执行引擎复用，减少为每种语言和约束重复编写与核对流水线定义的负担，并让构建产物可追溯；因此需要跨团队统一构建契约的平台工程师会在多语言流水线并存时选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪该仓库的 issue、discussion 与 README/文档更新，确认是否有团队公开报告用该规范替代现有 CI 配置并给出执行引擎与构建产物示例。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,37 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决多语言、多约束构建流水线中规格与执行耦合、产物难追溯的需求；公开事实仅为“开放声明式规范”的定位，痛点刚性来自工作流结构推理而非用户口述，执行引擎与部署方式尚未公开，故价值成立但把握有限。</p>
+          <p>它解决多语言、多约束构建流水线中规格与执行耦合、约束难统一表达、产物难追溯的需求；公开材料仅给出规范定位，痛点与不采用代价属工作流结构推理，尚无用户抱怨或案例佐证，但任务、旧替代与交付闭环可还原。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/warpdotdev/open-factory-spec" target="_blank" rel="noopener">open-factory-spec · 2026-12-10 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库收藏数从 1,612 升至 1,785，说明开发者持续关注该规范，但收藏只反映关注度，公开材料没有 issue、讨论或部署记录显示目标团队已把它放进流水线工作流。</p>
+          <p>仓库收藏数从 1,666 增至 1,812，说明开发者持续关注，但收藏属关注度而非采用；公开材料未见 issue、讨论或部署案例说明谁在何种场景实际使用，共识卡在场景与采用证据。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/warpdotdev/open-factory-spec" target="_blank" rel="noopener">open-factory-spec · 2026-12-10 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料未披露定价、许可或商业主体，规范本身是开放格式，钱可能来自配套执行引擎或平台产品，也可能是 to VC 叙事；这是判断而非已验证事实，付费路径尚未核验。</p>
+          <p>公开材料未披露定价、付费主体或采购路径；作为开放规范，钱可能来自配套执行引擎或厂商产品（to B）或开源赞助，这是判断而非已验证事实，缺少可核对的收费入口。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开事实只确认规范存在，未公开执行引擎、参考实现或部署文档，因此“声明式规格能确定性交付可追溯构建产物”这一承诺缺少可复现证据，人工与安全边界也未说明。</p>
+          <p>规范本身是声明层，交付是否确定取决于执行引擎；公开材料未说明引擎实现、部署方式与人工安全边界，缺少可复现的构建验证记录，承诺能否稳定兑现尚不可核对。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/warpdotdev/open-factory-spec" target="_blank" rel="noopener">open-factory-spec · 2026-12-10 ↗</a>
+          </div>
         </article>
       </div>
     </details>
@@ -157,7 +166,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-23。未发现仅限该覆盖范围。 · 2026-12-23</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-24。未发现仅限该覆盖范围。 · 2026-12-24</p>
       </div>
     </div>
   </section>
@@ -226,7 +235,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1298 个 →
+        AI + 开发 共 1339 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +327,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4399 个案例 · 178 份生意判断</span>
+    <span>4501 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-24</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

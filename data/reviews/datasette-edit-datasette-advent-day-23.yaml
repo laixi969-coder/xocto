@@ -41,3 +41,48 @@
     in the browser and can optionally have AI generate cleaning operations, removing the export-and-reimport
     step while keeping the file off the cloud; operations staff and analysts who receive exported databases
     but cannot write SQL would choose it for quick cleanup.'
+- id: req-full-datasette-edit-datasette-advent-day-23-2026-12-24
+  project_slug: datasette-edit-datasette-advent-day-23
+  level: full
+  reviewed_at: '2026-12-24T03:10:48Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决拿到 SQLite 文件后修改和清理脏数据的任务，痛点是必须写 SQL 或装桌面工具，旧替代是导出表格再导回，结构上成立。
+    evidence_ids:
+    - ev-77204af567fc6903
+    - ev-4dd2e5f0a6622081
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 Datasette 项目说明与文档，没有 Datasette Edit 的用户评价、采用或重复使用数据，无法判断非技术用户是否真的会用它替代表格软件。
+    evidence_ids:
+    - ev-77204af567fc6903
+    - ev-4dd2e5f0a6622081
+  - gate: model
+    status: insufficient
+    reason: 开源项目，AI 功能由用户自付 OpenRouter 费用，没有披露任何付费或商业路径，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-77204af567fc6903
+  - gate: truth
+    status: insufficient
+    reason: AI 清理操作是否可回滚、是否需人工确认、脏数据场景下交付是否确定，材料均未说明。
+    evidence_ids:
+    - ev-4dd2e5f0a6622081
+  next_validation: 收集 Datasette Edit 仓库的 issue 与讨论，查看用户报告的实际清理场景、AI 操作确认机制及是否有人持续使用。
+  market: ''
+  job: 数据分析师或开发者拿到一份本地 SQLite 文件时，在浏览器中查看表结构、修改记录并清理脏数据，最终得到一份可直接使用的数据库文件。
+  job_en: A data analyst or developer who receives a local SQLite file opens it in the browser to inspect
+    tables, edit records and clean dirty data, ending with a usable database file.
+  pain: SQLite 文件常需写 SQL 或装桌面工具才能改，非技术用户面对脏数据只能手工导出到表格再导回，步骤繁琐且容易出错。
+  pain_en: Editing a SQLite file usually requires writing SQL or installing a desktop tool; non-technical
+    users export to spreadsheets and re-import, which is tedious and error-prone.
+  current_alternative: DB Browser for SQLite 等桌面工具、命令行 sqlite3、把表导出为 CSV 在表格软件里改完再导入。
+  current_alternative_en: Desktop tools such as DB Browser for SQLite, the sqlite3 command line, or exporting
+    tables to CSV, editing in a spreadsheet and re-importing.
+  usage_reason: 推断：相比装桌面工具或写 SQL，它在浏览器里直接打开文件并可选让 AI 生成清理操作，省去导出再导入的一步，且文件不上传云端；拿到导出数据库却不会写 SQL 的运营和分析师会在需要快速清理时选择它。
+  usage_reason_en: 'Inference: compared with installing a desktop tool or writing SQL, it opens the file
+    in the browser and can optionally have AI generate cleaning operations, removing the export-and-reimport
+    step while keeping the file off the cloud; operations staff and analysts who receive exported databases
+    but cannot write SQL would choose it for quick cleanup.'

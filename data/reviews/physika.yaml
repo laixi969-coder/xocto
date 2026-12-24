@@ -310,3 +310,49 @@
   usage_reason_en: 'Inference: compared with repeated baking in Blender, physika directly accepts physics-simulation
     tasks and generates results, potentially reducing bake waiting and rework checks; however, the repository
     provides no reproducible test, so the actual improvement is unconfirmed.'
+- id: req-full-physika-2026-12-24
+  project_slug: physika
+  level: full
+  reviewed_at: '2026-12-24T03:14:11Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决破坏镜头制作中物理烘焙等待与结果检查的问题，交付物是可直接用于镜头的模拟结果；痛点刚性来自镜头必须反复迭代，但改善幅度仅有仓库自述，属工作流结构推理。
+    evidence_ids:
+    - ev-307262b9a5a046a3
+  - gate: consensus
+    status: insufficient
+    reason: 仓库有 644 个星标，说明存在开发者关注，但未披露下载、实际使用或重复采用记录，不能证明制作人员已将其留在工作流中。
+    evidence_ids:
+    - ev-307262b9a5a046a3
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未披露收费方式；可能的付费方是制作团队或工具集成方，这是判断而非已验证事实，公开材料也没有采购或商业授权记录。
+    evidence_ids:
+    - ev-307262b9a5a046a3
+  - gate: truth
+    status: insufficient
+    reason: 仓库声称比 Blender 烘焙最高快 15 倍且更准确，但未提供可复现实测、Blender 接入文档或人工确认边界，交付确定性尚未核验。
+    evidence_ids:
+    - ev-307262b9a5a046a3
+  next_validation: 追踪 physika 仓库的 README、issue 与 discussion，收集可复现的 Blender 对比实测、接入文档和用户问题记录，以核验速度、准确性与实际使用情况。
+  market: ''
+  job: 动画或视觉特效制作人员在 Blender 中制作刚体、断裂和破坏镜头时，需要反复运行物理模拟并检查结果，以确定镜头中的物体运动与破碎形态是否可用。
+  job_en: Animation or VFX artists producing rigid-body, fracture, and destruction shots in Blender must
+    repeatedly run physics simulations and inspect results to decide whether the motion and breakage are
+    usable for the shot.
+  pain: 破坏类镜头依赖反复烘焙与检查，等待时间长、结果不对就要重调重烘；仓库自述比 Blender 烘焙最高快 15 倍且更准确，但公开材料没有用户痛点陈述或独立实测，痛点强度目前是工作流结构推理。
+  pain_en: Destruction shots depend on repeated baking and inspection; long waits and wrong results force
+    re-tuning and re-baking. The repository claims up to 15x faster and more accurate than Blender bake,
+    but public material contains no user pain statements or independent tests, so pain intensity is a
+    workflow-structure inference.
+  current_alternative: 使用 Blender 自带的刚体与断裂物理烘焙流程，由制作人员手工调整参数并反复重烘，或改用其他物理引擎再导入。
+  current_alternative_en: Using Blender's built-in rigid-body and fracture baking workflow, with artists
+    manually tuning parameters and re-baking, or switching to another physics engine and importing results.
+  usage_reason: 推断：相较在 Blender 内反复烘焙，physika 以独立物理引擎直接产出刚体、断裂与破坏模拟结果，可减少单次烘焙等待并让制作人员在镜头迭代中更快检查结果；仓库未提供可复现实测，改善幅度尚未确认。
+  usage_reason_en: 'Inference: compared with repeated baking inside Blender, physika produces rigid-body,
+    fracture, and destruction simulation results through a standalone engine, cutting per-bake waiting
+    and letting artists inspect results sooner during shot iteration; the repository provides no reproducible
+    test, so the size of the improvement is unconfirmed.'

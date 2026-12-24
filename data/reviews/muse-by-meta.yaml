@@ -1136,3 +1136,49 @@
   usage_reason_en: 'Inference: if Muse can read account information and initiate actions after user authorization,
     users can avoid one app switch and repeated input; however, users will choose it for financial tasks
     only when the connector clearly shows permissions, confirmation steps, and revocable records.'
+- id: req-full-muse-by-meta-2026-12-24
+  project_slug: muse-by-meta
+  level: full
+  reviewed_at: '2026-12-24T03:13:03Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 Coinbase 账户持有人在查询与操作时跨应用切换、重复输入的需求；金融操作对权限与确认要求高，连接器若可靠可减少步骤。此为工作流结构推理，公开材料未含用户痛点原话。
+    evidence_ids:
+    - ev-484e27f807a92492
+  - gate: consensus
+    status: insufficient
+    reason: 目前只有 Coinbase 上线连接器的公开报道，缺少用户反馈、使用规模或持续采用证据，无法判断用户是否形成稳定使用习惯。
+    evidence_ids:
+    - ev-484e27f807a92492
+  - gate: model
+    status: insufficient
+    reason: Meta 与 Coinbase 的收费、分成和连接器商业模式均未披露；可判断为平台与金融服务方的合作，但收入归属和付费方尚不明确。
+    evidence_ids:
+    - ev-484e27f807a92492
+  - gate: truth
+    status: insufficient
+    reason: 连接器具体可执行动作、权限边界、交易确认和异常处理未披露，尚不能核验其能否确定性交付金融操作。
+    evidence_ids:
+    - ev-484e27f807a92492
+  next_validation: 追踪 Meta Muse 的官网定价、客户案例、公开部署文档及 issue/discussion。
+  market: ''
+  job: 个人 Coinbase 账户持有人在日常管理资产时，通过 Meta Muse 查询余额、交易记录或发起需要确认的账户操作，以完成原本要在 Coinbase 应用内手动执行的任务。
+  job_en: Individual Coinbase account holders managing assets use Meta Muse to query balances or transaction
+    history and initiate account actions requiring confirmation, completing tasks they would otherwise
+    perform manually inside the Coinbase app.
+  pain: 公开材料未提供用户抱怨，但工作流推理显示：账户查询与操作分散在 Coinbase 应用内，用户需自行查找信息、切换应用并重复输入指令；金融操作对权限和确认要求高，错误执行代价大。
+  pain_en: Public materials contain no user complaints, but workflow reasoning indicates that account
+    queries and actions are confined to the Coinbase app, forcing users to locate information, switch
+    apps, and re-enter instructions; financial actions demand strict permissions and confirmation because
+    errors are costly.
+  current_alternative: 用户目前直接在 Coinbase 应用或网页完成查询与交易，或在通用 AI 助手中复制信息后回到 Coinbase 手动执行。
+  current_alternative_en: Users currently query and transact directly in the Coinbase app or website,
+    or copy information into a general AI assistant and then execute manually in Coinbase.
+  usage_reason: 推断：若 Muse 连接器在用户授权后直接读取账户信息并发起操作，用户可省去一次应用切换和重复输入；但只有在连接器明确展示权限范围、交易确认步骤和可撤销记录时，用户才会在金融场景选择它。
+  usage_reason_en: 'Inference: if the Muse connector reads account information and initiates actions after
+    user authorization, users avoid one app switch and repeated input; however, users will choose it for
+    financial tasks only when the connector clearly shows permission scope, confirmation steps, and revocable
+    records.'

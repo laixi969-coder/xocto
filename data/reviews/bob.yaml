@@ -213,3 +213,47 @@
     a dependency-free single file, it could remove environment setup and script writing, so teams needing
     batch scene output would try it in agent workflows; however, no user feedback, customer case or invocation
     record supports this reason for choosing it.'
+- id: req-full-bob-2026-12-24
+  project_slug: bob
+  level: full
+  reviewed_at: '2026-12-24T03:10:01Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开证据全部指向同名无关实体（HiBob 登录页、Bob 维基消歧页、Bob's Discount Furniture 家具零售），没有任何材料说明三维代理建模的用户任务、痛点或现有替代方式，连需求与痛点都无法写出。
+    evidence_ids:
+    - ev-749f1e273aa4cf1c
+    - ev-40b2b1556b4a7cad
+    - ev-7beb70c06f17a757
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 定位 bob 三维工具对应的官方仓库或发布页（如 公开代码仓库 仓库、官网或包注册页），收集其 README、issue 与 discussion 中关于代理调用建模、布光与路径追踪的实际使用记录与用户反馈。
+  market: ''
+  job: 三维美术或游戏开发者在需要让 AI 代理批量生成或修改场景时，处理模型、灯光与渲染参数，产出可检查的 3D 场景或渲染图。
+  job_en: 3D artists or game developers who need an AI agent to batch-generate or modify scenes, processing
+    models, lighting and render settings to produce inspectable 3D scenes or renders.
+  pain: 公开材料未提供任何用户痛点证据：现有证据均为 HiBob 登录页、Bob 维基消歧页和 Bob's Discount Furniture 家具零售页，与三维建模、布光或路径追踪无关，无法确认代理无法操作三维场景或人工调参耗时这一痛点是否真实存在。
+  pain_en: 'No public pain evidence is available: all cited evidence is HiBob login pages, a Wikipedia
+    disambiguation page for ''Bob'', and Bob''s Discount Furniture retail pages, none related to 3D modeling,
+    lighting or path tracing, so it cannot be confirmed whether the pain of agents being unable to operate
+    3D scenes or slow manual parameter tuning is real.'
+  current_alternative: 公开材料未记录任何现有替代方式；候选摘要提及的 Blender 手工操作或自写脚本调用渲染引擎属于推断，没有证据支持用户当前确实这样绕过问题。
+  current_alternative_en: No current alternative is documented in the public evidence; manual work in
+    Blender or custom scripts calling a render engine mentioned in the candidate summary is inference
+    without supporting evidence that users actually work around the problem this way.
+  usage_reason: 无法从公开证据说明用户为何会选择它：缺少产品官网、仓库、文档或用户反馈，无法核对单文件无依赖交付相比旧做法减少了哪一步负担或改善了哪项结果。
+  usage_reason_en: 'It cannot be explained from public evidence why users would choose it: there is no
+    product website, repository, documentation or user feedback to verify which step burden the dependency-free
+    single-file delivery removes or which outcome it improves compared with existing practice.'

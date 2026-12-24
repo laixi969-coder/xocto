@@ -510,3 +510,52 @@
     a verified ontology with provenance, reducing per-file parsing and manual provenance work and making
     schema compliance checkable; data engineers needing traceable graphs would choose it when ingesting
     mixed-format documents in bulk.'
+- id: req-full-ontology-anything-2026-12-24
+  project_slug: ontology-anything
+  level: full
+  reviewed_at: '2026-12-24T03:13:33Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决混杂格式企业文档转可审计知识图谱的需求，痛点是逐格式解析、schema 对齐与来源标注的人工负担；公开说明给出输入、按 schema 抽取、带溯源交付的闭环，属工作流结构推理，尚无用户痛点或案例证据。
+    evidence_ids:
+    - ev-07e71391a07dd4a1
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏从 1,253 增至 1,841 只说明开发者关注度上升，不能证明目标用户持续使用；公开材料缺少 issue、讨论或部署记录说明谁在何种场景采用。
+    evidence_ids:
+    - ev-f7510130d5736486
+    - ev-07e71391a07dd4a1
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或收入路径；作为开源 CLI，钱可能来自企业支持、托管服务或 to VC，这是判断而非已验证事实，缺少付费证据。
+    evidence_ids:
+    - ev-07e71391a07dd4a1
+  - gate: truth
+    status: insufficient
+    reason: 公开说明称输出经 schema 验证且带溯源，但缺少可复现的抽取准确率、schema 合规率或人工校验边界证据，交付能否稳定发生尚未核验。
+    evidence_ids:
+    - ev-07e71391a07dd4a1
+  next_validation: 追踪该仓库的 issue 与 discussion，查找用户报告的实际部署场景、抽取准确率或 schema 合规反馈，以及是否出现付费支持或托管服务的公开记录。
+  market: ''
+  job: 数据工程师或知识图谱构建者在需要把混杂格式的企业文档（PDF、Office、HWP、音视频）整理成可查询知识图谱时，将这些文件导入该 Rust CLI，按预定义 schema 抽取实体与关系，并产出每个节点可回溯到原文件与页码的验证本体。
+  job_en: A data engineer or knowledge-graph builder who needs to turn mixed-format enterprise documents
+    (PDF, Office, HWP, audio, video) into a queryable knowledge graph imports those files into this Rust
+    CLI, extracts entities and relations against a predefined schema, and produces a verified ontology
+    whose nodes trace back to the source file and page.
+  pain: 公开材料未提供用户抱怨或案例；从产品说明与工作流结构推断，混杂格式文档的实体关系抽取通常需要逐格式解析、人工对齐 schema 并手工标注来源，否则图谱节点无法回溯原文、难以审计。
+  pain_en: Public materials contain no user complaints or cases; inferred from the product description
+    and workflow structure, extracting entities and relations from mixed-format documents usually requires
+    per-format parsing, manual schema alignment, and hand-annotated provenance, without which graph nodes
+    cannot be traced to source text and are hard to audit.
+  current_alternative: 公开材料未说明用户当前做法；结构上可推断的旧替代是逐格式解析脚本加通用 LLM 抽取，再人工核对 schema 与来源，或使用通用知识图谱平台手工建模。
+  current_alternative_en: Public materials do not state how users work today; the structurally inferred
+    alternative is per-format parsing scripts plus generic LLM extraction with manual schema and provenance
+    checks, or hand-modeling in a general knowledge-graph platform.
+  usage_reason: 推断：相较逐格式脚本加人工核对，该工具以单一 CLI 统一处理多种格式，按预定义 schema 抽取并直接输出带文件与页码溯源的节点，减少格式适配和来源标注两步人工负担；需要可审计图谱的数据工程师会在文档格式混杂、来源必须可追溯时选择它。
+  usage_reason_en: 'Inference: compared with per-format scripts plus manual checks, the tool handles multiple
+    formats through one CLI, extracts against a predefined schema, and outputs nodes with file-and-page
+    provenance, removing two manual steps—format adaptation and provenance annotation; data engineers
+    needing an auditable graph would choose it when document formats are mixed and traceability is required.'

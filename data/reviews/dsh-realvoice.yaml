@@ -177,3 +177,49 @@
   usage_reason_en: 'Inference: compared with manual replay, this plugin lets AI understand audio directly
     and locate by timestamp, reducing repeated scrubbing steps, so QA or editing staff checking recording
     details would choose it.'
+- id: req-full-dsh-realvoice-2026-12-24
+  project_slug: dsh-realvoice
+  level: full
+  reviewed_at: '2026-12-24T03:11:14Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决录音核对中判断提示音次数与先后顺序的需求，人工回听耗时且易漏，纯文本 AI 无法理解音频时间关系；按时间戳回听使交付可核对，属工作流结构推理。
+    evidence_ids:
+    - ev-1f93f45d1a3f92cc
+    - ev-018ab8ef2bf909d5
+  - gate: consensus
+    status: insufficient
+    reason: 仓库关注度从 50 升至 115 星，说明有开发者关注，但未见质检或剪辑人员的采用、评价或案例，场景共识尚未建立。
+    evidence_ids:
+    - ev-1f93f45d1a3f92cc
+    - ev-3d943428712d9ece
+  - gate: model
+    status: insufficient
+    reason: 未披露定价或付费路径；作为 DeepSeek Harness 插件，收费可能依赖宿主平台或开源赞助，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-1f93f45d1a3f92cc
+  - gate: truth
+    status: insufficient
+    reason: 公开说明列出按时间戳回听、语音转文字、文字转语音和多角色配音，但未披露音频理解准确度与时间戳对齐能力，承诺能否确定性交付尚不清楚。
+    evidence_ids:
+    - ev-018ab8ef2bf909d5
+  next_validation: 收集该仓库 README、示例或 issue 中关于音频理解准确度与时间戳对齐的公开说明。
+  market: ''
+  job: 音频编辑或客服质检人员在核对一段录音或带画面的音视频材料时，需要确认两句话之间响了几声、提示音与画面变化谁先发生，并按时间戳回听确认。
+  job_en: Audio editors or customer-service QA staff checking a recording or audio-video material need
+    to confirm how many beeps occurred between two sentences and whether a prompt tone preceded a visual
+    change, then replay by timestamp to verify.
+  pain: 人工逐段回听耗时且容易漏掉提示音次数或先后顺序等细节；纯文本 AI 无法直接理解音频中的时间关系，转写后再核对又会丢失非语音事件。
+  pain_en: Manual segment-by-segment replay is time-consuming and easily misses beep counts or ordering
+    details; text-only AI cannot directly understand temporal relations in audio, and transcribing first
+    loses non-speech events.
+  current_alternative: 人工反复回听录音、在音频编辑软件中逐段拖动定位，或先转写成文字再对照核对。
+  current_alternative_en: Repeated manual replay, locating segments by scrubbing in audio editing software,
+    or transcribing to text first and then cross-checking.
+  usage_reason: 推断：相较人工逐段回听，该插件让 AI 直接分析音频并按时间戳定位，减少反复拖动进度条查找的步骤，因此需要核对录音细节的质检或剪辑人员会在处理含提示音、多角色音频时选用它。
+  usage_reason_en: 'Inference: compared with manual replay, this plugin lets AI analyze audio directly
+    and locate by timestamp, reducing repeated scrubbing steps, so QA or editing staff checking recording
+    details would choose it when handling audio with prompt tones or multiple speakers.'

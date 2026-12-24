@@ -1531,3 +1531,43 @@
     inside the search box and supports follow-up questions, merging link filtering and tool switching
     into one page, so users who need to finish a complex question and produce content in one sitting would
     choose it.'
+- id: req-full-ai-搜索-百度-2026-12-24
+  project_slug: ai-搜索-百度
+  level: full
+  reviewed_at: '2026-12-24T03:09:28Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“把百度搜索改成对话入口，边答问题边往下挖，写作做图也在同一页”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 查找百度 AI 搜索的官方定价页、产品更新日志或公开用户评价，确认付费路径、留存与交付稳定性。
+  market: ''
+  job: 普通用户在百度搜索框里处理复杂问题时，希望边问边深挖、在同一页完成写作与做图，而不必在多个工具间切换。
+  job_en: General users handling complex questions in Baidu search want to dig deeper while asking and
+    finish writing and image tasks on the same page, without switching between multiple tools.
+  pain: 公开材料仅描述产品功能，未提供用户痛点证据；从产品定位推断，痛点是传统搜索只给链接列表、复杂问题需多次检索并在写作与做图工具间切换，但发生频率与不采用代价未核验。
+  pain_en: Public materials describe only product features and provide no user pain evidence; inferred
+    from positioning, the pain is that traditional search returns link lists, forcing multiple searches
+    and tool-switching for writing and images, but frequency and cost of not adopting are unverified.
+  current_alternative: 用户通常使用传统百度搜索加多个独立工具（写作、做图、阅读），或转向其他 AI 对话产品；公开材料未说明实际替代情况。
+  current_alternative_en: Users typically use traditional Baidu search plus separate tools for writing,
+    images and reading, or turn to other AI chat products; public materials do not describe actual substitution.
+  usage_reason: 推断：相较传统搜索只返回链接列表，产品把对话式追问、写作与做图放在同一页面，减少在多个工具间切换的步骤；已有月访问 44.85M、环比 13.76% 的公开记录说明关注度，但该数字只属规模证据，不能证明用户选择原因或持续使用。
+  usage_reason_en: 'Inference: compared with traditional search returning link lists, the product puts
+    conversational follow-up, writing and image tools on one page, reducing tool-switching steps; a public
+    record of 44.85M monthly visits and 13.76% month-over-month growth shows attention, but that figure
+    is scale evidence only and cannot prove why users choose it or keep using it.'

@@ -496,3 +496,51 @@
   usage_reason: 公开材料未说明用户相较原有做法为什么会选择它；免 API 密钥与仅用标准库是产品能力描述，不是用户选择动机的证据。
   usage_reason_en: Public materials do not explain why users would choose it over their existing approach;
     no API key and stdlib-only are product capability descriptions, not evidence of user motivation.
+- id: req-full-muse-xkit-2026-12-24
+  project_slug: muse-xkit
+  level: full
+  reviewed_at: '2026-12-24T03:13:11Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 agent 开发者读取 X 帖文、评论与热搜的需求，痛点是凭证申请与接口维护负担；免密钥免 Cookie、仅标准库即可交付数据模块，属工作流结构推理，公开材料未含用户抱怨或采用数据。
+    evidence_ids:
+    - ev-f47410ee18002530
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料仅有市场覆盖检索与 Meta Muse 个人 agent 页面，未出现该工具包的仓库收藏、下载、issue 或开发者讨论，无法判断目标用户是否持续采用。
+    evidence_ids:
+    - ev-f47410ee18002530
+    - ev-c8665ecdfb48efac
+  - gate: model
+    status: insufficient
+    reason: 工具包标注免费且无定价页，公开材料未说明付费主体或收入路径；这是模式缺口，不否定需求本身。
+    evidence_ids:
+    - ev-8ef18802653f7757
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未提供可复现的抓取结果、接口稳定性说明或安全与合规边界，交付能否确定发生尚缺证据。
+    evidence_ids:
+    - ev-3199b338644a575c
+  next_validation: 追踪该工具包的公开代码仓库（README、issue、discussion 与发布记录），确认实际部署场景、抓取稳定性与是否出现付费或商业使用迹象。
+  market: ''
+  job: AI agent 开发者在搭建需要读取 X 帖文、评论或热搜的 agent 时，把 Muse XKit 作为数据读取模块接入管线，处理多语言帖文与趋势列表，完成社交内容检索与监控任务。
+  job_en: AI agent developers building agents that must read X posts, comments, or trending topics integrate
+    Muse XKit as a data-reading module in their pipeline, handling multilingual posts and trend lists
+    to complete social content retrieval and monitoring tasks.
+  pain: 公开材料未记录用户抱怨；从产品说明可作结构推理：接入 X 数据通常需要申请 API 密钥、维护 Cookie 与接口版本适配，这些凭证与维护负担会拖慢 agent 数据管线的搭建。
+  pain_en: 'Public materials record no user complaints; structural inference from the product description:
+    accessing X data typically requires applying for API keys and maintaining cookies and API-version
+    compatibility, and that credential and maintenance burden slows down building an agent data pipeline.'
+  current_alternative: 公开材料未说明用户当前做法；结构推理下的旧替代是申请 X 官方 API 密钥并自行维护凭证与接口适配，或使用需登录、需 Cookie 的第三方抓取库。
+  current_alternative_en: Public materials do not describe current user practice; the structural old alternative
+    is applying for an official X API key and maintaining credentials and API adaptation yourself, or
+    using third-party scraping libraries that require login or cookies.
+  usage_reason: 推断：相较申请密钥、维护 Cookie 与接口适配的旧做法，该工具包以仅依赖 Python 标准库、免登录免密钥的方式直接返回帖文、评论与趋势列表，省去凭证申请与维护这一步，因此需要快速接入
+    X 数据的 agent 开发者会在原型或轻量监控场景选择它。
+  usage_reason_en: 'Inference: compared with applying for keys and maintaining cookies and API adaptation,
+    the toolkit returns posts, comments, and trend lists directly using only the Python standard library
+    with no login or key, removing the credential-application and maintenance step, so agent developers
+    needing quick X data access would choose it for prototypes or lightweight monitoring.'

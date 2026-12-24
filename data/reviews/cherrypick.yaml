@@ -40,3 +40,47 @@
   usage_reason_en: 'Inference: Cherrypick converts visual references directly into AI-ready design instructions,
     reducing manual style-description writing and repeated trial-and-error, so brand design or e-commerce
     visual teams needing fast reference-to-instruction conversion would choose it at design kickoff.'
+- id: req-full-cherrypick-2026-12-24
+  project_slug: cherrypick
+  level: full
+  reviewed_at: '2026-12-24T03:10:24Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 候选摘要称其把视觉参考转成 AI 设计指令，但所引证据全部指向同名儿童磁贴品牌与餐食规划网站，无一条说明该产品的输入、动作或交付，连需求与痛点都无法从公开事实还原。
+    evidence_ids:
+    - ev-863e0b6652446aa9
+    - ev-10e31e3c3ca7a4cb
+    - ev-5fbdca8f4cba9448
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 定位 Cherrypick 设计指令产品的官方页面或仓库，收集其输入材料、示例输出与定价说明，确认该产品真实存在并核对交付内容。
+  market: ''
+  job: 设计师在拿到视觉参考图、需要让后续 AI 设计工具复现其风格时，把参考图交给 Cherrypick 转成可用的设计指令。
+  job_en: Designers who have visual reference images and need downstream AI design tools to reproduce
+    their style hand the references to Cherrypick to obtain usable design instructions.
+  pain: 公开材料未提供任何用户痛点证据；仅从任务结构推断，视觉参考难以直接变成 AI 可执行指令，设计师需手工撰写风格描述并反复试错。
+  pain_en: No public evidence of user pain is provided; inferred from task structure only, visual references
+    are hard to convert into AI-executable instructions, forcing designers to write style descriptions
+    manually and trial-and-error repeatedly.
+  current_alternative: 公开材料未记录现有替代行为；结构上设计师通常手工撰写提示词，或直接向 AI 设计工具反复试错。
+  current_alternative_en: No current alternative behavior is documented publicly; structurally, designers
+    typically write prompts manually or trial-and-error directly with AI design tools.
+  usage_reason: 推断：若产品能把参考图直接转成 AI 可用指令，可省去手工撰写风格描述和反复试错的步骤，需要快速把参考图转成指令的品牌设计或电商视觉团队会在设计启动阶段选择它；但现有材料未说明产品实际接收的材料、执行的动作和交付形式，无法确认这一因果。
+  usage_reason_en: 'Inference: if the product converts references directly into AI-ready instructions,
+    it would save manual style-description writing and repeated trial-and-error, so brand design or e-commerce
+    visual teams needing fast reference-to-instruction conversion would choose it at design kickoff; however,
+    existing materials do not describe the actual inputs, actions, or deliverables, so this causal link
+    cannot be confirmed.'

@@ -40,3 +40,46 @@
   usage_reason_en: 'Inference: if shipquest turns scattered ideas into idea judgments backed by demand
     evidence, it saves developers from manually searching and comparing each one, suiting independent
     developers about to start a project; the material does not describe its actions.'
+- id: req-full-shipquest-2026-12-24
+  project_slug: shipquest
+  level: full
+  reviewed_at: '2026-12-24T03:14:56Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决独立开发者选错方向的痛点，旧流程是凭直觉或手动检索；但具体交付未披露，判断基于工作流推理。
+    evidence_ids:
+    - ev-3f675aa3d0a65bd7
+  - gate: consensus
+    status: insufficient
+    reason: 仅有官网一句定位，无用户反馈、社区讨论或采用数据，无法判断是否形成使用共识。
+    evidence_ids:
+    - ev-3f675aa3d0a65bd7
+  - gate: model
+    status: insufficient
+    reason: 未披露定价或付费路径；可能按选题报告或订阅收费，这是判断而非事实。
+    evidence_ids:
+    - ev-3f675aa3d0a65bd7
+  - gate: truth
+    status: insufficient
+    reason: 未说明选题判断的依据来源与可核验程度，无法确认交付是否可靠。
+    evidence_ids:
+    - ev-3f675aa3d0a65bd7
+  next_validation: 收集 shipquest 官网的定价页与示例输出，核对它给出的选题判断包含哪些可核验的需求依据。
+  market: ''
+  job: 独立开发者在启动新项目前，面对零散想法，需要筛出值得投入的选题并判断需求是否成立。
+  job_en: Before starting a new project, an independent developer with scattered ideas needs to screen
+    them into a worthwhile build and judge whether demand exists.
+  pain: 构建成本下降后，选错方向意味着把时间投进没人要的产品；公开材料只给出“知道做什么很难”的定位，痛点强度属于结构推理，缺少用户抱怨或案例佐证。
+  pain_en: As building gets cheaper, picking the wrong direction means sinking time into an unwanted product;
+    the public material only states that knowing what to build is hard, so pain intensity is a structural
+    inference without user complaints or cases.
+  current_alternative: 凭直觉选题、逛社区和榜单找灵感、手动搜索需求信号。
+  current_alternative_en: Choosing by intuition, browsing communities and leaderboards for inspiration,
+    and manually searching for demand signals.
+  usage_reason: 推断：若 shipquest 能把零散想法整理成带需求依据的选题判断，就省去开发者逐个手动检索和比较的步骤，适合准备启动新项目的独立开发者；材料未说明其具体动作。
+  usage_reason_en: 'Inference: if shipquest turns scattered ideas into idea judgments backed by demand
+    evidence, it saves developers from manually searching and comparing each one, suiting independent
+    developers about to start a project; the material does not describe its actions.'

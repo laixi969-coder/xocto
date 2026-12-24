@@ -219,3 +219,46 @@
     writes, security teams could observe agent behavior without exposing real systems, so enterprises
     wanting agents on internal APIs but fearing mistakes would try it; the public evidence does not support
     this motive.'
+- id: req-full-chicane-2026-12-24
+  project_slug: chicane
+  level: full
+  reviewed_at: '2026-12-24T03:10:24Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 现有证据全部指向音乐人 Chicane、词典释义与赛道弯道，无任何产品文档、仓库或用户材料，无法确认它解决什么需求与痛点，也无法还原旧替代与不采用的后果。
+    evidence_ids:
+    - ev-ce647695b210af9a
+    - ev-c912fe3049de6733
+    - ev-e25e6783a882da98
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 chicane 的官方仓库 README、部署文档与 issue/discussion，确认其拦截范围、部署方式及是否有企业使用记录。
+  market: ''
+  job: 企业安全工程师在自主 AI 代理可能误触生产凭证或 API 时，处理代理发出的请求，将其引向假凭证与诱饵接口，产出可观察的代理行为记录并避免真实写入。
+  job_en: Enterprise security engineers, when autonomous AI agents may touch production credentials or
+    APIs, process agent requests by diverting them to fake credentials and decoy endpoints, producing
+    observable agent behavior records while avoiding real writes.
+  pain: 公开证据中没有关于代理误写生产系统或凭证泄露的用户痛点材料；现有证据均为“chicane”一词的音乐人、词典释义与赛道弯道条目，与产品无关。
+  pain_en: No public evidence describes user pain from agents writing to production or leaking credentials;
+    all collected evidence concerns the musician Chicane, dictionary definitions, or road chicanes, unrelated
+    to the product.
+  current_alternative: 公开材料未记录任何现有替代做法；只能从产品描述推测旧流程为防火墙拦截、最小权限或人工审批，但无证据支持。
+  current_alternative_en: No current alternative is documented in public materials; the old workflow of
+    firewalls, least privilege, or manual approval is only inferred from the product description, without
+    supporting evidence.
+  usage_reason: 无法从现有证据说明用户为何选择它；缺少仓库、文档或用户反馈，产品能力描述本身不能作为采用理由。
+  usage_reason_en: No evidence explains why users would choose it; repository, documentation, or user
+    feedback is absent, and the product capability description alone cannot serve as a usage reason.

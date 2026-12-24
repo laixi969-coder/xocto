@@ -534,3 +534,58 @@
     its callers, pseudocode and the byte evidence behind each answer in one call, removing the manual
     step of stitching call chains across views and making conclusions traceable; reverse engineers who
     must quickly map an unfamiliar binary while still verifying conclusions would choose it during triage.'
+- id: req-full-zword-2-2026-12-24
+  project_slug: zword-2
+  level: full
+  reviewed_at: '2026-12-24T03:16:31Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决逆向工程师分析编译后二进制时逐函数手读 Ghidra/IDA 输出、且 AI 代理缺少紧凑输出与证据溯源的痛点；不解决则分析慢、结论难核对。官方与仓库说明可还原输入—反编译—带字节溯源回答的交付闭环，属工作流结构推理，尚无用户量化数据。
+    evidence_ids:
+    - ev-4d9270cb5d00975e
+    - ev-d21863c2b0754749
+    - ev-7775dc4a32dd1f2a
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有官方页面、公开代码仓库 仓库和一篇 CSDN 介绍，能说明产品定位与接入方式，但没有目标用户持续使用、复购或社区讨论的公开证据；关注度不能替代采用证据。
+    evidence_ids:
+    - ev-d21863c2b0754749
+    - ev-7775dc4a32dd1f2a
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或收入路径；开源仓库与 MCP 服务器说明产品可被个人开发者或团队使用，但谁付钱、按什么单位收费仍是判断而非已验证事实。
+    evidence_ids:
+    - ev-d21863c2b0754749
+    - ev-fbb3722bbd49efdf
+  - gate: truth
+    status: insufficient
+    reason: 官方称数秒完成整体反编译且每条答案有原始字节依据，但公开材料没有可复现的基准测试、部署文档或人工/安全边界说明，交付确定性与误报处理尚缺公开核验。
+    evidence_ids:
+    - ev-4d9270cb5d00975e
+    - ev-d21863c2b0754749
+  next_validation: 追踪 公开代码仓库 仓库的 issue、discussion 与 release 说明，查找真实部署案例、可复现基准或用户对反编译准确性与字节溯源的使用反馈。
+  market: ''
+  job: 逆向工程师或安全研究员在分析未知编译后二进制文件时，将样本交给 zword 的 AI 代理，要求数秒内获得整体反编译结果，并针对控制流、数据结构等具体问题得到带原始字节溯源的结构化回答，以完成漏洞定位或行为理解。
+  job_en: A reverse engineer or security researcher analyzing an unknown compiled binary hands the sample
+    to zword's AI agent to obtain whole-binary decompilation in seconds and byte-traceable structured
+    answers on control flow and data structures, in order to locate vulnerabilities or understand behavior.
+  pain: 公开材料显示旧流程需要逐函数手读 Ghidra 或 IDA 输出，且 AI 代理直接消费反编译结果时缺少紧凑输出、分页返回和证据溯源；不解决则分析耗时且结论难以核对。这是基于产品说明与工作流的结构推理，尚无用户抱怨或量化耗时数据。
+  pain_en: Public materials indicate the old workflow requires manually reading Ghidra or IDA output function
+    by function, and AI agents consuming decompiled output lack compact output, pagination, and evidence
+    traceability; leaving this unsolved makes analysis slow and conclusions hard to verify. This is structural
+    inference from product descriptions and workflow, not user complaints or measured time data.
+  current_alternative: 公开材料明确指向逐函数手读 Ghidra 或 IDA 反编译输出，以及把 AI 塞进传统图形界面的做法；CSDN 文章还提到可给 Claude Code 或
+    Cursor 加上二进制分析能力。
+  current_alternative_en: Public materials point to manually reading Ghidra or IDA decompiled output function
+    by function, and to embedding AI into traditional GUIs; a CSDN article also mentions adding binary
+    analysis to Claude Code or Cursor.
+  usage_reason: 推断：相较逐函数手读 Ghidra/IDA，zword 通过一次调用返回函数、调用者、伪代码及每条答案背后的原始字节证据，减少人工翻找反编译输出和逐条核对来源的步骤；需要把二进制分析接入
+    AI 代理并核对结论的逆向工程师会因此选择它。公开材料未提供用户采用动机或留存数据。
+  usage_reason_en: 'Inference: compared with manually reading Ghidra/IDA function by function, zword returns
+    the function, its callers, pseudocode, and the original-byte evidence behind each answer in one call,
+    reducing manual navigation of decompiled output and source verification; reverse engineers who need
+    to plug binary analysis into AI agents and verify conclusions would choose it. Public materials provide
+    no user adoption motivation or retention data.'

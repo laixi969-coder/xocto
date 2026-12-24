@@ -523,3 +523,58 @@
     users switch models within a task and keep outputs locally, reducing repeated login, billing, and
     download-organizing steps; creators and teams needing local deployment or programmatic access are
     more likely to choose it.'
+- id: req-full-open-higgsfield-2026-12-24
+  project_slug: open-higgsfield
+  level: full
+  reviewed_at: '2026-12-24T03:13:43Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多模型 AI 素材制作中平台分散、切换与订阅成本高、数据需自持的需求；公开说明支持自托管与自有 GPU、240 余模型与 CLI/MCP，据此工作流推理可还原旧流程与不采用代价，属结构推理而非用户采用证据。
+    evidence_ids:
+    - ev-c817c3ffb2b42c67
+    - ev-e2bcf02c5b783d7b
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏从 319 增至 408 说明开发者关注度上升，但收藏与关注不能证明目标创作者持续使用或形成工作流共识；公开材料缺少 issue、讨论或用户反馈说明谁在何种场景部署。
+    evidence_ids:
+    - ev-c817c3ffb2b42c67
+    - ev-c8e199851be8d429
+  - gate: model
+    status: insufficient
+    reason: MIT 开源且自托管，推断付费方可能是需要托管服务、企业支持或自有 GPU 部署的团队，但公开材料未给出定价、托管方案或采购记录，属商业证据缺口而非需求不成立。
+    evidence_ids:
+    - ev-c817c3ffb2b42c67
+  - gate: truth
+    status: insufficient
+    reason: 公开说明承诺多模型统一调用与成片输出，但缺少可复现的部署文档、实测输出或 issue 记录来确认交付稳定性，以及人工审核创意质量与安全边界如何落地。
+    evidence_ids:
+    - ev-c817c3ffb2b42c67
+    - ev-e2bcf02c5b783d7b
+  next_validation: 追踪 Open-Higgsfield 仓库的 issue 与 discussion，确认实际部署者报告的多模型切换、自托管运行与成片输出结果，以及是否出现托管或付费支持需求。
+  market: ''
+  job: 独立创作者、视频剪辑师或营销团队在制作广告短片、短视频或成片素材时，需要同时调用 Kling、Veo、FLUX、Wan 等多个图像、视频、音频生成模型，在本地或自托管工作区完成素材生成、模型切换与成片输出，并保留人工审核创意质量。
+  job_en: Independent creators, video editors, or marketing teams producing ad shorts, short-form videos,
+    or footage need to call multiple image, video, and audio generation models (Kling, Veo, FLUX, Wan,
+    etc.) from a local or self-hosted workspace, switching models and producing final assets while keeping
+    human review of creative quality.
+  pain: 公开材料显示产品定位为 Higgsfield 的开源替代并支持自托管或自有 GPU，据此推断痛点在于：多模型分散在不同平台与订阅中，切换与账号管理成本高，云端按量计费与数据外流顾虑明显；不采用则需在多个站点间搬运素材、重复登录并承担持续订阅费用。
+  pain_en: Public materials position it as an open-source alternative to Higgsfield with self-hosting
+    or own-GPU support; inferred pain is that models are scattered across separate platforms and subscriptions,
+    making switching and account management costly, with cloud usage fees and data-egress concerns; without
+    it, users shuttle assets between sites, re-login repeatedly, and pay recurring subscriptions.
+  current_alternative: 公开材料未直接描述用户现有做法；按产品定位推断，旧做法是分别订阅 Higgsfield 等商业工作室或各模型官方平台，在多个网页间手动切换、下载再上传素材，或自行拼装脚本调用各模型
+    API。
+  current_alternative_en: Public materials do not directly describe current user practice; inferred from
+    positioning, the old approach is subscribing separately to Higgsfield or each model's official platform,
+    manually switching between sites and re-uploading assets, or hand-assembling scripts against each
+    model's API.
+  usage_reason: 推断：相较在多个商业平台间手动切换，它把 240 余个模型、Ads/Shorts 工作室与 CLI/MCP 接口收进一个可自托管的工作区，用户无需逐站登录和搬运素材即可在同一处切换模型并输出成片，因此在意订阅成本、数据留在自有
+    GPU 或需要脚本化批量生成的创作者与营销团队会在多模型混用时选择它。
+  usage_reason_en: 'Inference: compared with manually switching among commercial platforms, it consolidates
+    240+ models, Ads/Shorts studios, and CLI/MCP interfaces into one self-hostable workspace, so users
+    can switch models and output assets in one place without per-site logins or asset shuttling; creators
+    and marketing teams sensitive to subscription cost, wanting data on their own GPU, or needing scripted
+    batch generation would choose it when mixing multiple models.'

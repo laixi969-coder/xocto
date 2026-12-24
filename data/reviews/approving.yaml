@@ -1492,3 +1492,49 @@
     execution in Docker sandboxes and forces human approval at critical nodes, turning after-the-fact
     debugging of bad edits into pre-emptive interception, so teams letting agents touch production-relevant
     code while keeping human sign-off would choose it for high-risk tasks.'
+- id: req-full-approving-2026-12-24
+  project_slug: approving
+  level: full
+  reviewed_at: '2026-12-24T03:09:42Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“让写代码的 AI 在隔离环境里干活，关键节点停下来等人批准才能继续”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 Approving 公开仓库的 issue、discussion 与 README 部署文档，确认是否有团队报告实际接入沙箱与审批节点、以及审批阻断是否可复现。
+  market: ''
+  job: 开发团队在让编码 Agent 自主改代码时，需要把 Agent 放进隔离的 Docker 沙箱执行，并在关键节点（如合并、部署前）暂停，由人审阅结构化产物后批准才继续，从而完成可审计、可回滚的交付。
+  job_en: When letting coding agents modify code autonomously, a dev team needs the agent to run in an
+    isolated Docker sandbox and pause at critical nodes (e.g., before merge or deploy) for a human to
+    review structured artifacts and approve before continuing, producing an auditable, recoverable delivery.
+  pain: 编码 Agent 直接在本机或共享环境里跑命令、改文件，出错会污染工作区甚至破坏环境；全程无人把关时，团队无法在关键步骤介入，事后也难以追溯和恢复。公开材料只给出产品能力，未提供用户抱怨或事故数据，痛点强度属工作流结构推理。
+  pain_en: Coding agents running commands and editing files directly in a local or shared environment
+    can pollute the workspace or break the environment; with no human checkpoint, teams cannot intervene
+    at critical steps and cannot easily trace or recover afterward. Public materials show only product
+    capability, not user complaints or incident data, so pain intensity is a workflow-structure inference.
+  current_alternative: 当前常见做法是让 Agent 直接在本地终端或 IDE 中运行，靠人工盯着、事后 git diff 审查或整体回滚；或使用通用 CI 流水线做门禁，但缺少面向
+    Agent 的隔离沙箱与节点级人工批准。
+  current_alternative_en: Today teams typically let agents run directly in a local terminal or IDE, relying
+    on manual watching, post-hoc git diff review, or wholesale rollback; or they use generic CI gates,
+    which lack agent-oriented sandboxes and node-level human approval.
+  usage_reason: 推断：相较本地直跑加事后 diff 审查，Approving 把 Agent 放进 Docker 沙箱并在关键节点强制暂停、要求人批准结构化产物，减少了“先跑完再发现破坏、再回滚”的返工步骤，也让审批点可核对；因此在意代码安全与可追溯性的团队在让
+    Agent 自主执行多步任务时会选择它。
+  usage_reason_en: 'Inference: compared with running locally and reviewing diffs afterward, Approving
+    runs the agent in a Docker sandbox and forces a pause at critical nodes for human approval of structured
+    artifacts, cutting the rework of discovering damage after the fact and rolling back, and making approval
+    points checkable; teams that care about code safety and traceability would choose it when agents execute
+    multi-step tasks autonomously.'

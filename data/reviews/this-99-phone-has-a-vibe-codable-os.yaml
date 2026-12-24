@@ -40,3 +40,44 @@
   usage_reason_en: 'Inference: if AI can generate and run apps directly on the phone, developers could
     skip writing on a computer, packaging, and sideloading, getting a usable app on-device immediately;
     the material provides no generation workflow or user feedback, so this reason is unconfirmed.'
+- id: req-full-this-99-phone-has-a-vibe-codable-os-2026-12-24
+  project_slug: this-99-phone-has-a-vibe-codable-os
+  level: full
+  reviewed_at: '2026-12-24T03:15:43Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决开发者在手机上缺少所需应用、需自行用 AI 编写或改造应用的需求，但公开材料只有产品设定与售价，没有用户痛点、采用行为或旧替代证据，痛点刚性无法成立。
+    evidence_ids:
+    - ev-883a345641e06a69
+    - ev-0f32fa831c0927b8
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 VioletOS 开源仓库的 issue 与讨论，以及 The Verge 原文中关于 AI 生成应用流程和用户反馈的公开报道。
+  market: ''
+  job: 个人开发者在手机上缺少所需应用时，打开 Violet Phone 用 AI 编写或改造自定义应用，以满足自己的日常使用需求。
+  job_en: Individual developers open the Violet Phone and use AI to write or modify custom apps when a
+    needed app is missing, to meet their own daily-use needs.
+  pain: 公开材料只说明该机出厂仅预装六个应用、需要用户自行生成应用，未提供任何用户抱怨、采用行为或客户案例；痛点来自产品设定而非用户证据。
+  pain_en: Public material only states the device ships with six apps and expects users to generate their
+    own; no user complaints, adoption behavior, or customer cases are provided, so the pain comes from
+    the product premise rather than user evidence.
+  current_alternative: 在电脑上用 AI 编程工具写代码，再通过侧载或网页应用在手机上使用；该替代路径在公开材料中未被比较或评估。
+  current_alternative_en: Writing code with AI coding tools on a computer, then sideloading or using web
+    apps on the phone; this alternative is neither compared nor evaluated in the public material.
+  usage_reason: 推断：若 AI 能在手机上直接生成并运行应用，可省去电脑编写、打包、侧载步骤；但公开材料未说明生成流程、成功率或用户反馈，无法确认用户会因此选择它。
+  usage_reason_en: 'Inference: if AI could generate and run apps directly on the phone, it would skip
+    writing on a computer, packaging, and sideloading; but the material gives no generation workflow,
+    success rate, or user feedback, so the choice reason is unconfirmed.'

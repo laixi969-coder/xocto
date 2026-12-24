@@ -82,59 +82,59 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-23</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-24</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未给出用户现有做法的直接证据；结构推理下的替代是继续用亚马逊原厂语音服务、另购支持自定义后端的语音硬件，或自行拼装树莓派等语音终端。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未说明用户目前如何完成家庭语音交互，也未说明他们是否改用新硬件、手机语音助手或继续使用原设备；现有替代方式无法从证据中还原。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
-      <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
+      <div><dt>xOcto 的判断</dt><dd><strong>问题已识别，需求强度未明</strong>
         <p>趋势：语音入口正从厂商锁定走向可替换后端的开放架构。切入：面向已有旧款 Echo 硬件的智能家居改造群体，卖点是免购新机、后端自由；可延伸为旧硬件加新 AI 的再循环服务，但尚无定价或付费路径，目前仍是爱好者工具。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较自行拼装语音终端或另购硬件，dotdot 以单个 Rust 二进制把已刷 postmarketOS/Nura 的 Echo Dot 直接变成可换后端的 Wi-Fi 语音卫星，省去自建语音输入端的硬件与集成步骤；持有停更 Echo Dot 且想接自选 AI 栈的用户会因此选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 dotdot 仓库的 issue 与 discussion，收集实际部署反馈、刷机成功率与所替代的旧流程，作为交付确定性与持续使用的公开证据。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：用户可能因免购新硬件、可自由更换语音后端而选择它；但公开材料没有用户反馈或案例说明这一动机，也未说明相较旧做法具体减少了哪一步负担。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 dotdot 项目仓库的 README、issue 与 discussion，确认目标用户的实际部署场景、替代的旧流程以及刷机与 Wi-Fi 配置的公开复现记录。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>持有已停更的 2nd-gen Echo Dot 的家庭语音用户或 AI 硬件爱好者，在设备被亚马逊停止支持、无法接入自选语音 AI 后端的情况下，把闲置音箱刷成 Wi-Fi 语音卫星，接入 ChatGPT Dot 或开源语音栈，完成家庭语音输入。</p>
-      <p>公开事实是 2nd-gen Echo Dot 已停更、只能走亚马逊语音服务；结构推理：用户手里的硬件因此变成无法接入自选 AI 后端的闲置设备，要么继续被锁定在厂商语音栈，要么另购新硬件。</p>
-      <strong>值得试用</strong>
+      <p>持有已停更的第二代 Echo Dot 的家庭用户或硬件爱好者，在设备失去官方支持后，希望把它改造成可接入 ChatGPT 或开源语音 AI 栈的 Wi-Fi 语音终端，以继续使用现有硬件完成家庭语音交互。</p>
+      <p>公开材料只说明设备已停更、需要手动刷机与配置 Wi-Fi，未提供用户抱怨、使用频率或不改造的具体后果；因此痛点强度与不采用代价无法从现有证据确认。</p>
+      <strong>值得拆解</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决的需求是让停更的 2nd-gen Echo Dot 重新成为可接入自选语音 AI 后端的家庭语音输入点；痛点是设备被厂商语音栈锁定、闲置或需另购硬件。公开事实仅说明产品能力与停更背景，痛点刚性与不采用代价属工作流结构推理，尚无用户反馈佐证。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较自行拼装语音终端或另购硬件，dotdot 以单个 Rust 二进制把已刷 postmarketOS/Nura 的 Echo Dot 直接变成可换后端的 Wi-Fi 语音卫星，省去自建语音输入端的硬件与集成步骤；持有停更 Echo Dot 且想接自选 AI 栈的用户会因此选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 dotdot 仓库的 issue 与 discussion，收集实际部署反馈、刷机成功率与所替代的旧流程，作为交付确定性与持续使用的公开证据。</p></div>
+        <div><span class="field-k">公开事实</span><p>持有已停更的 2nd-gen Echo Dot 的用户，刷入本 Rust 单文件后设备变为 Wi-Fi 语音终端，可接入 ChatGPT 或开源语音 AI 栈。最终拿到免购新硬件、可自由换后端的语音输入点；刷机与 Wi-Fi 配置仍由用户手动完成。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：用户可能因免购新硬件、可自由更换语音后端而选择它；但公开材料没有用户反馈或案例说明这一动机，也未说明相较旧做法具体减少了哪一步负担。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 dotdot 项目仓库的 README、issue 与 discussion，确认目标用户的实际部署场景、替代的旧流程以及刷机与 Wi-Fi 配置的公开复现记录。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">价值</span>
-            <strong>已有支持</strong>
+            <strong>证据不足</strong>
           </div>
-          <p>它解决的需求是让停更的 2nd-gen Echo Dot 重新成为可接入自选语音 AI 后端的家庭语音输入点；痛点是设备被厂商语音栈锁定、闲置或需另购硬件。公开事实仅说明产品能力与停更背景，痛点刚性与不采用代价属工作流结构推理，尚无用户反馈佐证。</p>
+          <p>产品主张帮助用户完成：“持有已停更的 2nd-gen Echo Dot 的用户，刷入本 Rust 单文件后设备变为 Wi-Fi 语音终端，可接入 ChatGPT 或开源语音 AI 栈”。具体痛点强度与不采用代价尚未由用户证据核验。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库收藏数从 100 增至 108，说明社区持续关注，但收藏与关注只反映注意力，不能证明目标用户已持续使用或形成共识；公开材料缺少 issue、讨论或部署反馈来显示谁在何种场景实际采用。</p>
+          <p>价值闸门未通过，共识闸门未进入。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>这是开源单二进制项目，公开材料未见定价、赞助或商业授权信息；可能的付费方是硬件改造爱好者或语音 AI 栈厂商，但属判断而非已验证事实，缺少可核对的收入路径。</p>
+          <p>价值闸门未通过，模式闸门未进入。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>产品承诺把 Echo Dot 变为可换后端的语音卫星，但刷机与 Wi-Fi 配置仍需用户手动完成，公开材料未给出可复现的部署文档、成功率或安全边界说明，交付确定性尚缺证据。</p>
+          <p>价值闸门未通过，求真闸门未进入。</p>
         </article>
       </div>
     </details>
@@ -157,7 +157,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-23。未发现仅限该覆盖范围。 · 2026-12-23</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-24。未发现仅限该覆盖范围。 · 2026-12-24</p>
       </div>
     </div>
   </section>
@@ -183,6 +183,21 @@
       </div>
     </div>
     <ul class="rows desk-list">
+      <li><a href="https://dotdot.fr/en/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">dotdot.fr</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://dotdot.fr/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">dotdot.fr</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://dotdotnetworks.com/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">Portal Home | Dotdot Networks - 美国服务器专家</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
       <li><a href="https://github.com/buddyh/dotdot" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">dotdot</span>
         <span class="row-desc">开源信息 · 持有已停更的 2nd-gen Echo Dot 的用户，刷入本 Rust 单文件后设备变为 Wi-Fi 语音终端，可接入 ChatGPT 或开源语音 AI 栈。最终拿到免购新硬件、可自由换后端的语音输入点；刷机与 Wi-Fi 配置仍由用户手动完成。</span>
@@ -226,7 +241,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E7%94%9F%E6%B4%BB">
-        AI + 生活 共 405 个 →
+        AI + 生活 共 413 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +333,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4399 个案例 · 178 份生意判断</span>
+    <span>4501 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-24</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

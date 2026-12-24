@@ -1526,3 +1526,47 @@
     with experiments in one repository, so learners can run each experiment and compare it with the explanation,
     skipping source-filtering and demo setup; 221 stars and 21 forks show developer attention or trial,
     but sustained use and payment are unverified.'
+- id: req-full-ai-agent-book-2026-12-24
+  project_slug: ai-agent-book
+  level: full
+  reviewed_at: '2026-12-24T03:09:01Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“把「AI 助手怎么设计和落地」写成开源教材，配上能跟着做的实验”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 upstream 仓库 bojieli/ai-agent-book 的 issue、discussion 与 README 更新，查看实验复现反馈、勘误与版本维护记录，以核验交付是否稳定发生。
+  market: ''
+  job: 想动手搭建 AI Agent 的开发者或技术学习者，在缺少系统教材的情况下，需要按章节阅读设计原理并跟着做实验，把「AI 助手怎么设计和落地」从概念变成可运行的实现。
+  job_en: Developers or technical learners who want to build AI agents, lacking a systematic textbook,
+    need to read design principles chapter by chapter and follow runnable experiments to turn 'how to
+    design and ship an AI assistant' from concept into working implementation.
+  pain: 公开材料只给出「开源教材＋可跟着做的实验」这一形态，未提供用户抱怨或案例；从结构推断，痛点是 AI Agent 资料零散、偏概念或偏单点 demo，学习者难以把原理串成可复现的工程实践，不解决的后果是停留在调
+    API 层面、无法独立设计落地。
+  pain_en: Public materials only describe the form 'open textbook plus follow-along experiments' with
+    no user complaints or cases; by structural inference the pain is that AI agent material is scattered,
+    either conceptual or single-point demos, so learners cannot connect principles into reproducible engineering
+    practice, and the consequence is staying at the API-calling level without being able to design and
+    ship independently.
+  current_alternative: 零散博客与论文、官方 API 文档、付费课程，或直接照抄开源 demo 仓库。
+  current_alternative_en: Scattered blog posts and papers, official API docs, paid courses, or copying
+    open-source demo repositories directly.
+  usage_reason: 推断：相较零散博客和单点 demo，教材把设计原理与配套实验放在同一路径上，学习者不必自己拼凑资料、也不必从零搭实验环境，能按章节复现每一步结果；需要系统入门并动手验证的开发者会因此选择它。
+  usage_reason_en: 'Inference: compared with scattered blogs and single-point demos, the book puts design
+    principles and matching experiments on one path, so learners need not assemble material themselves
+    or build experiment setups from scratch and can reproduce each step chapter by chapter; developers
+    seeking systematic onboarding with hands-on verification would choose it.'

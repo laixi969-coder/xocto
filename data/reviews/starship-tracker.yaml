@@ -40,3 +40,48 @@
   usage_reason_en: 'Inference: it gathers position viewing and flight replay in one place, removing the
     need to switch among sources, so some enthusiasts would choose it during a test flight; but watching
     the flight does not depend on it, so the need is not rigid.'
+- id: req-full-starship-tracker-2026-12-24
+  project_slug: starship-tracker
+  level: full
+  reviewed_at: '2026-12-24T03:15:16Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它解决位置与回放信息分散的问题，但公开材料只说明星舰已发射16次、11次成功、5次失败，未显示用户抱怨或必须集中查看的刚性场景；观看试飞并不依赖它，缺少它也不影响核心体验，需求刚性不足。
+    evidence_ids:
+    - ev-2a3924c797629041
+    - ev-0d0cca826a388368
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Starship Tracker 官方产品页或仓库 README，确认其位置数据来源、更新频率以及是否提供官方直播与公开追踪页之外的独特信息。
+  market: ''
+  job: 航天爱好者在星舰试飞进行中或结束后，处理直播画面、新闻与社交媒体上的零散信息，想集中查看飞行器当前位置并回放历次飞行轨迹，以理解每次试飞发生了什么。
+  job_en: Spaceflight enthusiasts, during or after a Starship test flight, handle scattered information
+    from broadcasts, news and social media to see the vehicle's current position and replay past flight
+    trajectories in one place, so they can understand what happened on each flight.
+  pain: 公开材料只说明星舰已发射16次、11次成功、5次失败，未提供用户抱怨或工作流证据；从结构推断，位置与回放信息分散在直播、新闻和社交讨论中，需要自行拼凑，但缺少它并不妨碍观看试飞。
+  pain_en: Public material only states Starship has launched 16 times with 11 successes and 5 failures
+    and offers no user complaints or workflow evidence; structurally inferred, position and replay information
+    is scattered across broadcasts, news and social discussion and must be assembled manually, but lacking
+    it does not prevent watching a flight.
+  current_alternative: 爱好者通常观看 SpaceX 官方直播、浏览新闻与社交媒体讨论，或使用公开的飞行追踪页面；这些替代方式已覆盖观看与了解试飞的主要需求。
+  current_alternative_en: Enthusiasts typically watch SpaceX's official broadcast, browse news and social
+    media discussion, or use public flight-tracking pages; these alternatives already cover the main need
+    to watch and understand a test flight.
+  usage_reason: 推断：它把位置查看与飞行回放集中到一处，省去在多个来源间切换的步骤，因此部分爱好者可能在试飞期间试用；但观看试飞本身并不依赖它，缺少它也不影响核心体验，选择动机偏弱。
+  usage_reason_en: 'Inference: it consolidates position viewing and flight replay in one place, removing
+    the need to switch among sources, so some enthusiasts might try it during a test flight; but watching
+    the flight does not depend on it and lacking it does not affect the core experience, so the motivation
+    to choose it is weak.'

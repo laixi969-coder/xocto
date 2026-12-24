@@ -87,3 +87,52 @@
     lets several people edit the same Markdown live on self-hosted infrastructure, removing merge-conflict
     handling and content migration, so technical teams with data-location requirements that insist on
     Markdown would choose it when finalizing docs together.'
+- id: req-full-paraph-2026-12-24
+  project_slug: paraph
+  level: full
+  reviewed_at: '2026-12-24T03:14:03Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 Markdown 多人协作时的覆盖与合并痛点，旧做法是 Git 合并或迁到云端文档；自托管保留数据位置与源格式，交付闭环可确定，属工作流结构推理。
+    evidence_ids:
+    - ev-db3f344101ca15d9
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料仅有项目定位描述，未见开发者讨论、issue 或用户反馈说明团队是否实际采用并持续使用，关注度证据缺失。
+    evidence_ids:
+    - ev-db3f344101ca15d9
+    - ev-885366878d8a7a5a
+  - gate: model
+    status: insufficient
+    reason: 开源自托管项目，公开材料未说明托管服务、支持合同或收费方式；买方可能是自部署的技术团队，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-db3f344101ca15d9
+  - gate: truth
+    status: insufficient
+    reason: 未披露冲突处理、权限控制与版本恢复方式，实时协作交付的确定性无法核对；自托管部署与安全边界也缺少文档支撑。
+    evidence_ids:
+    - ev-db3f344101ca15d9
+    - ev-885366878d8a7a5a
+  next_validation: 收集 Paraph 仓库的 issue 与 discussion，查看团队自托管部署后的协作反馈、冲突处理与权限问题。
+  market: ''
+  job: 技术团队在共同维护 Markdown 文档（如 README、设计文档、运行手册）时，需要多人同时编辑并实时看到彼此改动，以完成评审与定稿。
+  job_en: Technical teams co-maintaining Markdown docs (READMEs, design docs, runbooks) need several people
+    editing at once and seeing each other's changes live, to review and finalize the document.
+  pain: 公开材料只给出产品定位，痛点属工作流结构推理：Markdown 多人修改时靠 Git 分支合并或聊天传文件，冲突与覆盖难以即时发现；改用 Google Docs 等云端工具又要把内容放到第三方，且丢失
+    Markdown 源格式。
+  pain_en: 'Public material only states the product positioning; the pain is a workflow inference: concurrent
+    Markdown edits via Git branches or chat-passed files make conflicts and overwrites hard to spot in
+    real time, while moving to cloud doc tools like Google Docs puts content with a third party and loses
+    the Markdown source format.'
+  current_alternative: 团队用 Git 分支与 PR 合并 Markdown 文件，或在聊天/邮件中传文件后手工合并；对实时性要求高的则把内容搬进 Google Docs 等云端文档工具。
+  current_alternative_en: Teams merge Markdown through Git branches and PRs, or pass files over chat/email
+    and merge by hand; those needing real-time editing move content into cloud doc tools such as Google
+    Docs.
+  usage_reason: 推断：Paraph 让多人直接在同一份 Markdown 上实时编辑并自托管，省去 Git 手工合并或把内容迁到第三方云端这一步，因此对数据存放位置有要求、又必须保留 Markdown
+    源格式的技术团队会在共同维护文档时选择它。
+  usage_reason_en: 'Inference: Paraph lets several people edit the same Markdown live on self-hosted infrastructure,
+    removing manual Git merges or migration to a third-party cloud, so technical teams with data-location
+    requirements who must keep Markdown source would choose it when co-maintaining docs.'

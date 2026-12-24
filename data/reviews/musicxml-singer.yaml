@@ -41,3 +41,52 @@
     product turns MusicXML parts directly into audible singing, removing the director''s step of self-singing
     or playing before rehearsal, so directors and teachers checking part divisions would choose it before
     rehearsal.'
+- id: req-full-musicxml-singer-2026-12-24
+  project_slug: musicxml-singer
+  level: full
+  reviewed_at: '2026-12-24T03:13:12Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决指挥和教师在排练前核对各声部听感的需求，痛点是逐声部试唱或弹奏耗时且难以单独听清；MusicXML 作为标准交换格式说明多声部文件普遍存在，结构推理成立，但音色与交付质量未核验。
+    evidence_ids:
+    - ev-aaa7314ff704c200
+    - ev-2e439f6f7f566bdb
+    - ev-4c55ac819ead2836
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有 MusicXML 格式与软件生态的通用事实，没有 MusicXML Singer 的用户反馈、采用数据或合唱群体讨论，无法判断是否形成使用共识。
+    evidence_ids:
+    - ev-2e439f6f7f566bdb
+    - ev-5cd94130428e9c66
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与付费路径；推断可能向合唱团、音乐院校或乐谱出版方按份或按席位收费，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-4c55ac819ead2836
+  - gate: truth
+    status: insufficient
+    reason: 演唱音色是否足以用于排练核对、能否确定性交付各声部及导出格式，公开材料未说明，需看官方文档或实测。
+    evidence_ids:
+    - ev-aaa7314ff704c200
+  next_validation: 收集 MusicXML Singer 官方页面上的定价、导出格式说明或合唱团使用案例，以核验交付质量与付费路径。
+  market: ''
+  job: 合唱指挥或声乐教师在排练前拿到 MusicXML 多声部乐谱，需要听到各声部旋律，以核对分声部安排和声部进行；作曲或编曲人员拿到多声部乐谱后也需要试听各声部。
+  job_en: Choir directors or vocal teachers receive a multi-part MusicXML score before rehearsal and need
+    to hear each part to check voice division and voice leading; composers or arrangers also need to audition
+    individual parts of a multi-part score.
+  pain: 只看乐谱难以判断各声部实际听感，找人试唱或自己逐声部弹奏耗时，且难以单独听清某一声部；MusicXML 已是乐谱交换的标准格式，说明这类多声部文件在协作中普遍存在。
+  pain_en: Reading a score alone makes it hard to judge how each part actually sounds; finding singers
+    or playing each part oneself is time-consuming and makes isolating one part difficult. MusicXML is
+    already the standard interchange format, so such multi-part files are common in collaboration.
+  current_alternative: 用钢琴或键盘逐声部弹奏、请团员试唱，或使用通用乐谱软件的播放功能；MusicXML 生态中已有大量支持该格式交换的软件。
+  current_alternative_en: Playing each part on piano or keyboard, asking choir members to sing it, or
+    using playback in general notation software; the MusicXML ecosystem already lists many applications
+    with interchange capability.
+  usage_reason: 推断：相较逐声部弹奏或找人试唱，产品直接把 MusicXML 中的各声部转为可听的演唱，省去指挥在排练前自行试唱或弹奏的步骤，因此需要快速核对分声部的指挥和教师会在排练前选择它。
+  usage_reason_en: 'Inference: compared with playing parts one by one or asking singers to try them, the
+    product turns MusicXML parts directly into audible singing, removing the director''s step of self-singing
+    or playing before rehearsal, so directors and teachers checking part divisions would choose it before
+    rehearsal.'

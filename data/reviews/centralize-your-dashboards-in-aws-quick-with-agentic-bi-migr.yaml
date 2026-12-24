@@ -42,3 +42,49 @@
     a plan lets an agent rebuild charts and calculated fields in batch, removing the item-by-item redo
     step and returning a list of unfinished items, so data teams with a large backlog that have already
     chosen a new platform would pick it during migration.'
+- id: req-full-centralize-your-dashboards-in-aws-quick-with-agentic-bi-migr-2026-12-24
+  project_slug: centralize-your-dashboards-in-aws-quick-with-agentic-bi-migr
+  level: full
+  reviewed_at: '2026-12-24T03:10:17Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 BI 平台迁移中逐个重建图表、计算字段和筛选器的积压问题，迁移延迟会直接影响业务看板，旧做法是手工或脚本重建；此为工作流结构推理。
+    evidence_ids:
+    - ev-2c2543a5fd91468d
+    - ev-394c9b1a52fa9cba
+  - gate: consensus
+    status: insufficient
+    reason: 材料只说明迁移工作流和手工迁移更慢，未给出采用该迁移功能的客户数量、迁移完成率或用户反馈。
+    evidence_ids:
+    - ev-2c2543a5fd91468d
+  - gate: model
+    status: insufficient
+    reason: 未披露迁移功能的定价或计费方式；买方推断为已采购 AWS Quick 的企业数据团队，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-2c2543a5fd91468d
+  - gate: truth
+    status: insufficient
+    reason: 材料称交付可用分析并附未完成项报告，但未说明重建结果的准确率、人工核对比例或失败处理方式。
+    evidence_ids:
+    - ev-2c2543a5fd91468d
+  next_validation: AWS Quick 官方文档或定价页中关于 BI 迁移功能的计费方式与迁移结果核对说明。
+  market: ''
+  job: 企业数据团队在已决定把 Tableau 或 Power BI 看板迁到 AWS Quick 时，上传原看板文件、审批迁移计划，把积压的看板重建为可用分析，并拿到未完成项清单以便核对。
+  job_en: Enterprise data teams that have decided to move Tableau or Power BI dashboards to AWS Quick
+    upload the original files, approve a migration plan, rebuild the backlog into working analyses, and
+    receive a list of unfinished items for review.
+  pain: 公开材料称手工迁移需逐个重建图表、计算字段和筛选器，工作量随看板数量线性增长，迁移延迟会让业务立刻看不到看板。
+  pain_en: Public material states that manual migration requires recreating each chart, calculated field
+    and filter one at a time, effort grows with every dashboard in the backlog, and delayed dashboards
+    are felt by the business immediately.
+  current_alternative: 由分析师或 BI 管理员手工逐个重建看板，或使用编程式迁移脚本，再人工核对差异。
+  current_alternative_en: Analysts or BI administrators rebuild dashboards by hand one at a time, or use
+    programmatic migration scripts and then manually check the differences.
+  usage_reason: 推断：相比逐个手工重建，上传文件并批准计划后由代理批量重建图表与计算字段，省去逐项重做的步骤，并直接返回未完成项报告，因此已选定新平台、看板积压多的数据团队会在迁移期选择它。
+  usage_reason_en: 'Inference: compared with rebuilding one by one by hand, uploading files and approving
+    a plan lets an agent rebuild charts and calculated fields in batch, removing the item-by-item redo
+    step and returning an unfinished-items report, so data teams with a large backlog that have already
+    chosen a new platform would pick it during migration.'

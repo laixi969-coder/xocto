@@ -408,3 +408,48 @@
     the skill agentically searches real C code for bugs and attempts to generate absence proofs, removing
     the manual proof-writing step; teams needing verifiable safety evidence would choose it before submission.
     Proof coverage and engineering usability remain unverified.'
+- id: req-full-code-proof-2026-12-24
+  project_slug: code-proof
+  level: full
+  reviewed_at: '2026-12-24T03:10:34Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 C 代码提交前缺陷检查与不存在性证明的需求，痛点是测试和人工审查难以给出可核验证明；这是基于产品说明的工作流结构推理，公开材料未直接记录用户痛点。
+    evidence_ids:
+    - ev-46cf90b6bdafbdb5
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 457 增至 535，只能说明关注度上升，缺少用户反馈、采用案例或讨论证明开发者已形成使用共识。
+    evidence_ids:
+    - ev-46cf90b6bdafbdb5
+    - ev-86661029fed54f60
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未披露定价、商业化路径或买方，无法判断收入来自企业支持、托管服务还是项目制验证；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-46cf90b6bdafbdb5
+  - gate: truth
+    status: insufficient
+    reason: 缺少可复现实测、证明覆盖范围或部署文档，无法确认它对真实 C 代码库的确定性交付与人工确认边界。
+    evidence_ids:
+    - ev-46cf90b6bdafbdb5
+  next_validation: 收集 code-proof 仓库的 issue、讨论或可复现实测记录，核验证明覆盖范围与工程可用性。
+  market: ''
+  job: 安全关键系统的软件工程师在提交 C 代码前，把待提交的 C 代码交给 code-proof，用 Lean 4 查找缺陷并尝试生成缺陷不存在的可核验证明，以完成提交前的验证。
+  job_en: Software engineers on safety-critical systems hand C code to code-proof before submission, using
+    Lean 4 to find bugs and attempt verifiable proofs of their absence as part of pre-submission verification.
+  pain: 公开材料只说明产品能力，未直接记录用户痛点；结构推理是：测试和人工审查只能抽样覆盖，难以给出某类缺陷不存在的可核验证据，而安全关键场景的验证成本高。
+  pain_en: 'Public materials state only product capability, not user-reported pain; structural inference:
+    testing and manual review sample behavior and cannot yield verifiable evidence that a class of bugs
+    is absent, while safety-critical verification is costly.'
+  current_alternative: 使用测试、静态分析工具和人工代码审查，或聘请形式化验证专家手工编写证明。
+  current_alternative_en: Using tests, static analysis tools, and manual code review, or hiring formal
+    verification experts to write proofs by hand.
+  usage_reason: 推断：相较手工编写 Lean 证明或逐项审查，它把缺陷查找与不存在性证明合并为一次 agentic 检查，减少手工证明编写这一步；需要可核验安全证据的团队会在提交前选择它，但证明覆盖率和工程可用性尚未核验。
+  usage_reason_en: 'Inference: compared with hand-writing Lean proofs or item-by-item review, it combines
+    bug finding and absence proofs into one agentic check, reducing manual proof writing; teams needing
+    verifiable safety evidence would choose it before submission, though proof coverage and engineering
+    usability remain unverified.'

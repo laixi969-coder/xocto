@@ -40,3 +40,45 @@
   usage_reason_en: 'Inference: compared with writing item by item by hand, it puts outline and quiz generation
     in one dashboard, reducing copy-and-stitch steps across documents for trainers who need a complete
     course package quickly.'
+- id: req-full-instructor-ai-2026-12-24
+  project_slug: instructor-ai
+  level: full
+  reviewed_at: '2026-12-24T03:12:26Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决培训师编写课程大纲与题库的任务，但全部引用证据只是词典对“instructor”的释义，没有痛点、旧替代或采用行为，需求强度无法从公开事实推出。
+    evidence_ids:
+    - ev-b363f7dfe4a1589c
+    - ev-45b042f0973eb425
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Instructor AI 官网或仓库中的课程生成示例、定价页与用户反馈，核验大纲和题库的实际输出质量及人工校对流程。
+  market: ''
+  job: 培训师或课程设计者在准备新课程时，把课程主题与教学目标整理成结构化大纲和配套题库，并在一个仪表盘中统一管理这些课程材料。
+  job_en: Trainers or instructional designers preparing a new course turn a topic and learning objectives
+    into a structured outline and quiz bank, then manage those materials in one dashboard.
+  pain: 公开证据中没有任何培训师或课程设计者的痛点陈述、抱怨或工作流记录；现有材料只解释“instructor”一词的含义，无法支持“大纲与题库靠手工逐条编写、分散难维护”这一痛点。
+  pain_en: No public evidence records any trainer's or instructional designer's pain, complaint or workflow;
+    the collected items only define the word 'instructor', so the claimed pain of hand-writing outlines
+    and quizzes in scattered documents is unsupported.
+  current_alternative: 公开材料未记录任何现有替代做法；Word、PPT、在线文档或通用聊天助手只是基于产品类别的推测，没有用户行为证据支撑。
+  current_alternative_en: No current alternative is documented in the public material; Word, PowerPoint,
+    online docs or general chatbots are only inferred from the product category, with no user-behavior
+    evidence behind them.
+  usage_reason: 推断：若产品真能把大纲与题库生成放在同一仪表盘，可减少在多个文档间复制拼接的步骤；但缺少任何用户反馈或案例，无法确认培训师会因此选择它。
+  usage_reason_en: 'Inference: if the product truly generates outlines and quiz banks in one dashboard,
+    it could cut copy-and-stitch steps across documents; but with no user feedback or case, it is unconfirmed
+    that trainers would choose it for that reason.'

@@ -42,3 +42,47 @@
     session traces, and human review in one workflow so answers before and after a change can be compared
     directly with a review record; by inference, teams that must control answer quality before release
     would choose it.
+- id: req-full-freeplay-ai-2026-12-24
+  project_slug: freeplay-ai
+  level: full
+  reviewed_at: '2026-12-24T03:11:35Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决提示词或模型改动后回答质量退化难以及时发现的问题，团队需要在上线前用测试用例和人工审核确认结果；这是工作流推理。
+    evidence_ids:
+    - ev-90d80618eb6af821
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有产品说明和 76 个星标，没有客户案例、用户反馈或持续使用证据，无法判断团队是否已把它纳入发布流程。
+    evidence_ids:
+    - ev-90d80618eb6af821
+  - gate: model
+    status: insufficient
+    reason: 材料未披露定价、付费客户或收入路径；开源项目可能通过托管服务收费，但这是推断，不是已验证事实。
+    evidence_ids:
+    - ev-90d80618eb6af821
+  - gate: truth
+    status: insufficient
+    reason: 回归测试和人工审核的交付方式在说明中有提及，但缺少可复现实测、部署文档或审核结果样例，无法确认评估结果是否稳定可核对。
+    evidence_ids:
+    - ev-90d80618eb6af821
+  next_validation: 收集 Freeplay AI 官方仓库的 README、部署文档或可复现的回归测试示例，核验其评估流程和交付结果。
+  market: ''
+  job: AI 产品与工程团队在修改提示词、切换模型或更新知识库后，用历史会话和测试用例检查回答是否退化，并把可疑输出交给人工复核后再上线。
+  job_en: AI product and engineering teams check whether answers regressed after changing prompts, models,
+    or knowledge bases, using historical sessions and test cases, and route suspicious outputs to human
+    review before release.
+  pain: 提示词和模型改动的影响难以靠人工逐条比对发现，线上错误往往在用户遇到后才暴露；团队缺少可重复的回归测试和审核记录。
+  pain_en: The impact of prompt and model changes is hard to catch by manual comparison, and errors often
+    surface only after users encounter them; teams lack repeatable regression tests and review records.
+  current_alternative: 团队通常用电子表格维护测试问题、手动在聊天界面重跑、截图对比回答，或临时写脚本调用模型接口。
+  current_alternative_en: Teams typically maintain test questions in spreadsheets, manually rerun them
+    in chat interfaces, compare answers by screenshot, or write ad hoc scripts against model APIs.
+  usage_reason: 相较手工重跑和截图比对，Freeplay AI 把测试用例、会话轨迹和人工审核放在同一流程中，使改动前后的回答可以直接比较并留下审核记录；推断需要在上线前控制回答质量的团队会因此选择它。
+  usage_reason_en: Compared with manual reruns and screenshot comparison, Freeplay AI puts test cases,
+    session traces, and human review in one workflow so answers before and after a change can be compared
+    directly with a review record; by inference, teams that must control answer quality before release
+    would choose it.

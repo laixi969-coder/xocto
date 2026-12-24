@@ -83,21 +83,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-23</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-24</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Public materials do not directly record the old workflow; by task structure, the current alternative is manual screenshots plus written descriptions, pasting terminal error logs, or separately transcribing a screen recording before feeding it to the agent—scattered steps that require manual assembly.</dd></div>
+      <div><dt>What it replaces</dt><dd>Manual screenshots plus typed descriptions, pasted error logs, or separately transcribing a screen recording before feeding it to the agent; Clipy&#39;s public page also lists bug reports and design feedback where showing beats writing.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>Trend: AI coding agents now anchor the dev workflow, making screen-context transfer a frequent need. Entry: own the recording-to-structured-context layer, start inside the Claude Code ecosystem, then extend to design, support, and training roles. Monetize via team seats or cloud-storage tiers.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: versus manual screenshot-plus-text assembly, Clipy captures speech while recording and automatically produces timestamped transcripts and keyframe screenshots as agent context (ev-856e89bc33013c28), removing cropping, pasting, and hand-written reproduction steps so error location and action order stay checkable. Developers debugging UI or errors with AI agents would choose it when the problem is hard to put into words.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: Clipy captures speech while recording and automatically produces timestamped transcripts and keyframe screenshots as agent context, removing the manual screenshot, crop, and frame-by-frame description steps, so developers debugging UI issues with coding agents would pick it when the dynamic sequence matters.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>Full-stack developers, frontend engineers, or QA engineers debugging with AI coding agents such as Claude Code, Codex, or Cursor need to hand the agent on-screen errors, UI glitches, or interaction sequences together with spoken context so the agent can locate and fix the issue.</p>
-      <p>Public materials position Clipy for moments where showing is faster than writing it down, listing bug reports, design feedback, and async standups (ev-856e89bc33013c28). Inference: describing on-screen issues to an AI agent forces repeated screenshot, crop, paste, and manual reproduction steps; error location and action order get lost, and the agent often answers off-target for lack of context.</p>
+      <p>A full-stack or frontend developer debugging a UI error or interaction defect inside Claude Code, Codex, or Cursor hands the on-screen symptom plus a spoken explanation to the coding agent so it can locate and fix the code.</p>
+      <p>Coding agents only read text, so developers must manually screenshot, crop, paste, and type out the sequence and UI state; this multi-step stitching is slow and easily drops key frames. Public materials give no frequency or quantified cost for this pain.</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -105,7 +105,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>When working with AI coding agents (Claude Code, Codex, Cursor), developers must show the agent what is on their screen. Clipy is an open-source screen recorder: it captures screen and voice, outputs a timestamped transcript plus key-frame screenshots directly to the agent, eliminating the manual screenshot-and-describe workflow.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: versus manual screenshot-plus-text assembly, Clipy captures speech while recording and automatically produces timestamped transcripts and keyframe screenshots as agent context (ev-856e89bc33013c28), removing cropping, pasting, and hand-written reproduction steps so error location and action order stay checkable. Developers debugging UI or errors with AI agents would choose it when the problem is hard to put into words.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: Clipy captures speech while recording and automatically produces timestamped transcripts and keyframe screenshots as agent context, removing the manual screenshot, crop, and frame-by-frame description steps, so developers debugging UI issues with coding agents would pick it when the dynamic sequence matters.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -115,13 +115,22 @@
             <strong>Supported</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://clipy.online/docs/claude-code" target="_blank" rel="noopener">claude-code-screen-recorder · 2026-12-06 ↗</a>
+            <a href="https://clipy.online" target="_blank" rel="noopener">codex-screen-recorder · 2026-12-06 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">Consensus</span>
-            <strong>Insufficient evidence</strong>
+            <strong>Supported</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://clipy.online/docs/claude-code" target="_blank" rel="noopener">claude-code-screen-recorder · 2026-12-06 ↗</a>
+            <a href="https://clipy.online" target="_blank" rel="noopener">codex-screen-recorder · 2026-12-06 ↗</a>
+            <a href="https://clipy.online/ai-watch-videos" target="_blank" rel="noopener">claude-watch-video · 2026-12-06 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -136,6 +145,10 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://clipy.online/docs/claude-code" target="_blank" rel="noopener">claude-code-screen-recorder · 2026-12-06 ↗</a>
+            <a href="https://clipy.online/ai-watch-videos" target="_blank" rel="noopener">claude-watch-video · 2026-12-06 ↗</a>
+          </div>
         </article>
       </div>
     </details>
@@ -158,7 +171,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-23</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-24</p>
       </div>
     </div>
   </section>
@@ -252,7 +265,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1298 in AI + Dev →
+        1339 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -344,7 +357,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4399 cases · 178 business reads</span>
+    <span>4501 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-24</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

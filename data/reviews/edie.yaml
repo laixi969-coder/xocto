@@ -40,3 +40,47 @@
   usage_reason_en: 'Inference: compared with dragging clips on a timeline segment by segment, describing
     editing intent in text reduces repetitive rough-cut work and gives creators an editable first version,
     suiting teams producing short videos frequently without dedicated editors.'
+- id: req-full-edie-2026-12-24
+  project_slug: edie
+  level: full
+  reviewed_at: '2026-12-24T03:11:22Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决视频粗剪中时间线操作耗时、非专业用户学习成本高的问题，但所引证据全部是 FDIC 存款保险计算器与同名电影条目，与视频剪辑无关，无法确认痛点刚性、当前替代行为或不采用的后果，价值结构缺少事实支撑。
+    evidence_ids:
+    - ev-6eca33832a580325
+    - ev-620b05e8d2e7411d
+    - ev-137adaf924b2a037
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 edie 的官网定价、客户案例、公开部署文档及 issue/discussion，补足价值闸门证据。
+  market: ''
+  job: 短视频创作者在整理素材和做粗剪时，用文字描述剪辑意图，由代理完成初版剪辑并交付可继续修改的视频。
+  job_en: Short-video creators organizing footage and making rough cuts describe editing intent in text,
+    letting an agent produce an initial edit as an editable video.
+  pain: 公开材料未提供任何关于视频剪辑痛点的证据：所引页面分别是 FDIC 存款保险计算器与同名电影条目，均不涉及剪辑工作流，因此无法确认时间线操作耗时或学习成本高等痛点是否真实存在。
+  pain_en: 'No public evidence of video-editing pain is available: the cited pages are the FDIC deposit
+    insurance calculator and a same-named film entry, neither of which concerns editing workflows, so
+    pain such as time-consuming timeline work or steep learning curves cannot be confirmed.'
+  current_alternative: 公开材料未记录创作者当前如何完成粗剪，无法确认其替代方式是剪映、Premiere 等时间线编辑器手动剪辑，还是模板化自动剪辑工具。
+  current_alternative_en: Public materials do not record how creators currently produce rough cuts, so
+    it cannot be confirmed whether they rely on manual timeline editing in CapCut or Premiere or on template-based
+    auto-editing tools.
+  usage_reason: 推断：若产品真能按文字描述完成粗剪并交付可编辑视频，创作者可省去逐段拖拽时间线的重复操作；但现有证据全部指向同名无关项目，无法核实产品能力，因此该使用理由仅为结构推断，缺少事实支撑。
+  usage_reason_en: 'Inference: if the product can truly produce a rough cut from text and deliver an editable
+    video, creators could skip repetitive segment-by-segment timeline dragging; however, all available
+    evidence points to unrelated same-named projects, so product capability cannot be verified and this
+    usage reason remains structural inference without factual support.'

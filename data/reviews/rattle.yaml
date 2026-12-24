@@ -268,3 +268,53 @@
     that require separate extraction to executable code, Rattle targets verification down to executable
     bytes on the target processor, so systems programmers needing checkable correctness guarantees would
     choose it; no user feedback confirms this motive yet.'
+- id: req-full-rattle-2026-12-24
+  project_slug: rattle
+  level: full
+  reviewed_at: '2026-12-24T03:14:35Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决通用程序端到端正确性验证的需求：仓库自述默认内存安全并可扩展到大型系统的功能正确性证明，痛点是不采用时正确性保证止步于类型系统或测试、难以覆盖到可执行字节；这是基于仓库自述的工作流结构推理，尚无用户抱怨或案例佐证。
+    evidence_ids:
+    - ev-b3d696ef25f35d16
+  - gate: consensus
+    status: insufficient
+    reason: 仓库 32,473 星显示开发者高度关注，但公开材料没有 issue、讨论或用户反馈，无法判断共识卡在感知、场景还是利益哪一环，关注度也不能证明持续采用。
+    evidence_ids:
+    - ev-5d06f0f32da0a14c
+  - gate: model
+    status: insufficient
+    reason: 仓库未披露定价、付费方或商业交付方式；作为 Anthropic 开源项目，收入可能来自 to B 或 to VC 的生态与战略投入，这是判断而非已验证事实，缺少付费路径证据。
+    evidence_ids:
+    - ev-b3d696ef25f35d16
+    - ev-5d06f0f32da0a14c
+  - gate: truth
+    status: insufficient
+    reason: 仓库仅给出目标性描述，未提供可复现的验证示例、部署文档或实测结果，无法核对端到端验证承诺能否确定性交付及其环境假设边界。
+    evidence_ids:
+    - ev-b3d696ef25f35d16
+  next_validation: 收集 anthropics/rattle 仓库的 README、文档与示例代码，确认其输入、验证动作、交付物及可复现的端到端验证实测结果。
+  market: ''
+  job: 系统程序员在编写需要内存安全或功能正确性保证的通用程序时，用 Rattle 编写 Rust 风格代码，并借助其依赖类型与端到端验证，把正确性论证一直落到目标处理器上可执行字节的层面，以完成可验证的交付。
+  job_en: Systems programmers writing general-purpose programs that need memory-safety or functional-correctness
+    guarantees use Rattle's Rust-like, dependently-typed code and end-to-end verification to carry correctness
+    arguments down to the executable bytes on the target processor, delivering verified artifacts.
+  pain: 公开仓库说明其目标是端到端验证通用程序直至目标处理器上的可执行字节，并默认提供内存安全、可扩展到大型系统的功能正确性证明；这对应的是现有语言中安全性与正确性保证往往止步于类型系统或测试、难以覆盖到机器码层面的痛点（结构推理，仓库未给出用户抱怨原文）。
+  pain_en: The repository states the goal of end-to-end verification of general-purpose programs down
+    to the executable bytes on the target processor, with memory safety by default scaling to functional-correctness
+    proofs of large systems; this addresses the pain that existing languages' safety and correctness guarantees
+    typically stop at the type system or tests rather than reaching machine code (structural inference;
+    no verbatim user complaints are published).
+  current_alternative: 公开材料未列出具体替代品；从仓库自述的定位推断，旧做法是使用 Rust 等语言的内存安全类型系统，再叠加测试、形式化验证工具或人工审查来补足正确性论证（结构推理）。
+  current_alternative_en: The public material names no specific alternative; inferred from the repository's
+    stated positioning, the old practice is using a memory-safe type system such as Rust's, then layering
+    tests, formal-verification tools, or manual review to cover correctness (structural inference).
+  usage_reason: 推断：相较在 Rust 类型系统之外再拼测试与验证工具链，Rattle 把依赖类型与端到端验证内建到语言本身，使开发者不必在语言之外单独维护一套证明流程，就能把正确性论证延伸到可执行字节；需要强正确性保证的系统程序员在编写安全关键代码时会因此选择它。
+  usage_reason_en: 'Inference: rather than bolting tests and verification tooling onto a memory-safe type
+    system like Rust''s, Rattle builds dependent types and end-to-end verification into the language itself,
+    so developers need not maintain a separate proof pipeline outside the language to extend correctness
+    arguments to executable bytes; systems programmers needing strong correctness guarantees would choose
+    it when writing safety-critical code.'

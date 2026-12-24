@@ -365,3 +365,48 @@
   usage_reason_en: 'Inference: compared with manual file-by-file edits, Sakana Code completes reading,
     editing, and checking in one command-line invocation, reducing switching and repetition; teams favoring
     an open, extensible core and plugin SDK would choose it when they need custom integrations.'
+- id: req-full-sakanacode-2026-12-24
+  project_slug: sakanacode
+  level: full
+  reviewed_at: '2026-12-24T03:14:43Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者在代码库中完成缺陷修复或功能改动的需求，痛点是多文件定位、修改与验证的手工负担；命令行代理把读取、修改与检查串成一次调用，属工作流结构推理。
+    evidence_ids:
+    - ev-e71ea3d0fc58ff7e
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 290 增至 339，显示关注度上升，但无用户反馈、案例或持续使用证据，无法判断共识是否形成。
+    evidence_ids:
+    - ev-e71ea3d0fc58ff7e
+    - ev-cf89ee340538d898
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露付费路径或商业主体收入来源，买方与收费方式无公开信息；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-e71ea3d0fc58ff7e
+  - gate: truth
+    status: insufficient
+    reason: 未提供可复现的编码任务结果或检查覆盖范围，无法核对代理交付的代码变更能否确定性通过验证。
+    evidence_ids:
+    - ev-e71ea3d0fc58ff7e
+  next_validation: 收集该仓库的 issue 与发布说明，核对编码代理在真实代码库任务中的可复现交付结果与检查覆盖范围。
+  market: ''
+  job: 开发者在本地代码库中处理缺陷修复或功能改动时，通过 Sakana Code CLI 调用编码代理读取仓库、修改代码并运行检查，交付一次可提交的代码变更。
+  job_en: Developers handling bug fixes or feature changes in a local codebase invoke the Sakana Code
+    CLI so the coding agent reads the repository, edits code, and runs checks to deliver a committable
+    change.
+  pain: 代码改动需要在多个文件间定位、编辑并验证，手工完成耗时且易漏改；公开材料未提供用户抱怨或采用数据，此痛点为基于编码任务结构的工作流推理。
+  pain_en: Code changes require locating, editing, and verifying across multiple files, which is time-consuming
+    and error-prone by hand; public materials provide no user complaints or adoption data, so this pain
+    is a workflow inference from the coding task structure.
+  current_alternative: 开发者使用现有编码代理或 IDE 助手逐文件修改并手动运行测试；候选材料未提供与这些替代品的对比数据。
+  current_alternative_en: Developers use existing coding agents or IDE assistants to edit file by file
+    and run tests manually; the candidate provides no comparative data against these alternatives.
+  usage_reason: 推断：相较手工逐文件修改，Sakana Code 通过命令行一次调用完成读取、修改与检查，减少切换与重复操作；偏好开源、可扩展核心与插件 SDK 的团队会在需要定制集成时选择它。
+  usage_reason_en: 'Inference: compared with manual file-by-file edits, Sakana Code completes reading,
+    editing, and checking in one command-line invocation, reducing switching and repetition; teams favoring
+    an open, extensible core and plugin SDK would choose it when they need custom integrations.'

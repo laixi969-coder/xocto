@@ -355,3 +355,54 @@
     the next step from a complete answer; compared with leaving the paper to look things up, it keeps
     the hint inside the current solving action. Which users would choose it is not yet supported by public
     user feedback.'
+- id: req-full-studypal-2026-12-24
+  project_slug: studypal
+  level: full
+  reviewed_at: '2026-12-24T03:15:25Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的需求是：学生在纸质作业某一步卡住时，需要只针对该步的下一步提示而非整题答案。公开说明给出输入（摄像头读纸面+语音）、动作（定位所指步骤）、交付（该步提示）的闭环；不解决的后果是学生要么看整题解析失去推演机会，要么离开纸面重新描述卡点。此为工作流结构推理，尚无用户抱怨或案例佐证痛点强度。
+    evidence_ids:
+    - ev-946387244655bab5
+    - ev-7cf5920692cdc67c
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库显示社区关注度上升（收藏数从 85 增至 157），说明开发者注意到该项目，但收藏与关注不能证明目标学生持续使用；缺少 issue、discussion、用户评价或部署记录说明谁在何种场景实际使用。
+    evidence_ids:
+    - ev-946387244655bab5
+    - ev-7cf5920692cdc67c
+  - gate: model
+    status: insufficient
+    reason: 公开材料未给出定价、付费主体或单位经济；按产品形态推断可能来自 to C 订阅或 to B 学校/机构采购，但这是判断而非已验证事实，缺少付费路径证据。
+    evidence_ids:
+    - ev-946387244655bab5
+  - gate: truth
+    status: insufficient
+    reason: 交付确定性取决于摄像头对纸面手写步骤的识别准确率与多步推理能力，公开材料未提供可复现的识别结果、错误率或人工/安全边界说明，无法确认提示是否稳定落在所指步骤上。
+    evidence_ids:
+    - ev-946387244655bab5
+    - ev-7cf5920692cdc67c
+  next_validation: 追踪 studypal 仓库的 issue、discussion 与 README/演示文档，确认是否有真实学生使用记录、纸面步骤识别准确率的公开实测或演示视频，以及是否出现定价或付费入口。
+  market: ''
+  job: 中学生或大学生在纸质作业、练习册或刷题卡上做到某一步卡住时，用手机对准该步骤并口头提问，希望在不离开纸面的情况下得到只针对这一步的下一步提示，而不是整题答案。
+  job_en: A high-school or university student stuck on a specific step of a paper worksheet or problem
+    set points a phone at that step and asks aloud, wanting a next-step hint for that step alone without
+    leaving the paper, rather than the full answer.
+  pain: 公开材料只给出产品说明，未提供用户抱怨或案例；从工作流结构推断，卡在纸面某一步时，现有做法要么翻答案/搜整题解析（直接看到答案，失去自己推演的机会），要么拍照上传到聊天式 AI 再描述“我卡在哪一步”，需要离开纸面、重新组织上下文，且常得到整题解答。
+  pain_en: Public materials give only the product description, with no user complaints or cases; by workflow
+    inference, when stuck on a paper step the student must either look up the answer/full solution (losing
+    the chance to reason it out) or photograph and upload to a chat AI and re-describe where they are
+    stuck, leaving the paper and often receiving a whole-problem solution.
+  current_alternative: 公开材料未说明用户现有做法；结构上可推断的替代是：翻看答案册或搜题 App 看整题解析、拍照上传到通用聊天式 AI 并手动描述卡点、或直接问同学/老师/家长。
+  current_alternative_en: 'Public materials do not state current practice; structurally inferable alternatives
+    are: checking an answer key or search-a-problem app for the full solution, photographing into a general
+    chat AI and manually describing the stuck point, or asking a classmate, teacher, or parent.'
+  usage_reason: 推断：相较拍照上传再打字描述卡点、或直接看整题解析，Studypal 通过“指向纸面某一步 + 口头提问”把定位和提问合并为一次动作，并只返回该步提示，减少离开纸面与重新描述上下文的步骤，也保留学生自己完成后续推理的空间；因此卡在具体步骤、又不想直接看答案的学生会在该情境下选择它。此为基于产品说明的结构推理，非用户反馈事实。
+  usage_reason_en: 'Inference: compared with photographing and typing where one is stuck, or reading a
+    full solution, Studypal merges locating the step and asking into one gesture (point at the step, ask
+    aloud) and returns only a hint for that step, cutting the steps of leaving the paper and re-describing
+    context while preserving the student''s own reasoning; students stuck on a specific step who do not
+    want the answer outright would choose it in that situation. This is structural inference from '

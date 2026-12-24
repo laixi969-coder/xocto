@@ -41,3 +41,46 @@
   usage_reason_en: Compared with hand-writing and manual review, Claude Code reads the repository, generates
     changes, and runs tests, cutting manual steps between task description and mergeable code; Anthropic
     says it writes nearly all merged code internally, though external teams' motivation is inference.
+- id: req-full-quoting-boris-cherny-2026-12-24
+  project_slug: quoting-boris-cherny
+  level: full
+  reviewed_at: '2026-12-24T03:14:30Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决工程师从任务描述到可合并代码之间的手工编写与审查负担，Anthropic 内部称其已编写接近全部合并代码，并以 lint、测试与自动审查作为护栏；这是工作流结构推理，外部采用未披露。
+    evidence_ids:
+    - ev-10cb744b4218eb22
+    - ev-6dcb3d942268c728
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只显示 Anthropic 内部采用比例接近全部合并代码，外部团队的使用规模、留存与重复使用均未披露，强场景成立但共识证据仅限单一组织。
+    evidence_ids:
+    - ev-10cb744b4218eb22
+  - gate: model
+    status: insufficient
+    reason: 材料未披露 Claude Code 的定价、席位或按量计费方式，买方与付费路径不明确；按产品形态推断可能来自 to B 团队订阅或 to C 个人订阅，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-6dcb3d942268c728
+  - gate: truth
+    status: supported
+    reason: Anthropic 以 lint 规则、测试、端到端测试、模糊测试与自动代码审查作为护栏，承诺可核对；但外部交付结果与人工确认边界未披露。
+    evidence_ids:
+    - ev-10cb744b4218eb22
+  next_validation: 收集 Claude Code 官方定价页与公开客户案例，确认外部团队的付费方式与持续使用情况。
+  market: ''
+  job: 软件工程师在提交合并前，让编码代理读取代码库与任务描述，生成改动、运行测试并参与代码审查，再由工程师确认合并。
+  job_en: Before merging, software engineers have a coding agent read the repository and task description,
+    generate changes, run tests, and take part in code review, with the engineer confirming the merge.
+  pain: 手写代码与人工审查耗时；代理产出若缺少 lint、测试与安全护栏，会留下难以维护的代码。
+  pain_en: Hand-writing code and manual review are time-consuming; agent output without lint, tests, and
+    security guardrails leaves hard-to-maintain code.
+  current_alternative: 工程师手写代码，并依赖人工代码审查、静态检查与测试套件把关。
+  current_alternative_en: Engineers hand-write code and rely on manual code review, linting, and test
+    suites for quality control.
+  usage_reason: 相较手写与人工审查，Claude Code 直接读取代码库、生成改动并运行测试，减少从任务描述到可合并代码之间的手工步骤；Anthropic 内部称其已编写接近全部合并代码，但外部团队的采用动机属推断。
+  usage_reason_en: Compared with hand-writing and manual review, Claude Code reads the repository, generates
+    changes, and runs tests, cutting manual steps between task description and mergeable code; Anthropic
+    says it writes nearly all merged code internally, though external teams' motivation is inference.

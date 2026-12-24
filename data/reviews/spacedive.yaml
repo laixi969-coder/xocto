@@ -86,3 +86,48 @@
     typing, and app launches directly from voice commands, removing step-by-step operation and window
     switching, so users with limited mobility or needing hands-free control would choose it for cross-app
     tasks.'
+- id: req-full-spacedive-2026-12-24
+  project_slug: spacedive
+  level: full
+  reviewed_at: '2026-12-24T03:15:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决语音操作桌面的需求：跨应用任务需反复切换窗口和手动点击，行动不便者更难完成，现有语音助手多只能问答。公开材料仅说明代理能看屏幕并执行动作，痛点强度与交付闭环属工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-549f9678ef9f61d1
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有开源仓库描述与约 40 个星标，星标属关注度而非持续采用；没有用户反馈、issue 讨论或使用案例，无法判断是否形成采用共识。
+    evidence_ids:
+    - ev-549f9678ef9f61d1
+    - ev-af13182b5c071f1a
+  - gate: model
+    status: insufficient
+    reason: 项目为开源、用户自带 Gemini API 密钥，公开材料未说明收费、赞助或商业路径，买方与付费方式不清楚；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-549f9678ef9f61d1
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明误操作处理、屏幕与辅助功能权限边界及人工确认方式，桌面操作能否确定性交付仍无法核对。
+    evidence_ids:
+    - ev-549f9678ef9f61d1
+  next_validation: 追踪 spacedive 仓库的 issue 与 discussion，确认实际任务完成度、误操作处理和人工确认方式。
+  market: ''
+  job: macOS 用户在双手不便或需要跨多个应用完成操作时，用语音让代理查看屏幕并执行点击、输入、滚动和打开应用，替代逐窗口手动操作。
+  job_en: macOS users who cannot easily use their hands or need to act across several apps use voice to
+    have an agent view the screen and click, type, scroll, and open apps, replacing manual window-by-window
+    operation.
+  pain: 跨应用任务需要反复切换窗口和手动点击，行动不便者更难完成；公开材料只说明代理能看屏幕并执行动作，未提供用户抱怨或采用反馈，痛点强度属结构推理。
+  pain_en: Cross-app tasks require repeated window switching and manual clicking, which is harder for
+    users with limited mobility; public material only states the agent can see the screen and act, with
+    no user complaints or adoption feedback, so pain intensity is a structural inference.
+  current_alternative: 键盘快捷键、macOS 辅助功能或人工逐步操作；公开材料未展示能看屏幕并执行动作的语音代理替代品。
+  current_alternative_en: Keyboard shortcuts, macOS accessibility features, or manual step-by-step operation;
+    public material shows no voice agent alternative that sees the screen and acts.
+  usage_reason: 推断：若 spacedive 能按语音指令直接完成点击和输入，就省去用户逐窗口手动操作的步骤，行动不便或需要免手操作的用户会在该情境下选择它；实际任务完成度尚无公开证据。
+  usage_reason_en: 'Inference: if spacedive completes clicks and typing from voice commands, it removes
+    manual window-by-window operation, so users with limited mobility or needing hands-free control would
+    choose it in that situation; actual task completion has no public evidence yet.'

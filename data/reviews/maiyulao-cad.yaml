@@ -428,3 +428,58 @@
     and batch PDF conversion inside AI coding environments such as Claude Code and Cursor, reducing the
     steps of installing CAD software, converting formats and manually checking items; engineering or manufacturing
     teams needing fast DWG/DXF processing without CAD licenses may choose it.'
+- id: req-full-maiyulao-cad-2026-12-24
+  project_slug: maiyulao-cad
+  level: full
+  reviewed_at: '2026-12-24T03:12:51Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决工程团队收到 DWG/DXF 后算量、审图、改图依赖 CAD 许可与人工逐项核对的问题；仓库公开说明可还原输入、动作与交付，属工作流结构推理，具体精度未核验。
+    evidence_ids:
+    - ev-c9540e38ee9e8ea6
+    - ev-0f934cf6a9b1ca70
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 628 增至 752，说明开发者关注上升，但这是关注度而非持续采用；材料中没有用户评价、客户案例或 issue 讨论证明工程团队已把它留在工作流里。
+    evidence_ids:
+    - ev-feecf80ee4269284
+    - ev-c9540e38ee9e8ea6
+  - gate: model
+    status: insufficient
+    reason: 仓库标注 Free、local，未披露定价、付费客户或收入路径；可能的买方是工程与制造团队或需要批量处理图纸的企业，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-0f934cf6a9b1ca70
+    - ev-c9540e38ee9e8ea6
+  - gate: truth
+    status: insufficient
+    reason: 公开说明未交代算量、审图与改图的精度、人工复核边界及错误责任，无法确认交付可确定性发生；SAS 的 AI 通识页与检索覆盖查询不构成产品级证据。
+    evidence_ids:
+    - ev-c9540e38ee9e8ea6
+    - ev-76f13ecce4f31ada
+  next_validation: 追踪仓库 issue、discussion 与 README 更新，收集可复现实测或用户反馈，核验 DWG/DXF 算量、审图与改图结果的精度及人工复核边界。
+  market: ''
+  job: 工程或制造团队收到甲方或上游发来的 DWG/DXF 图纸后，需要在没有 AutoCAD/ODA 许可的机器上读取图纸、提取材料清单与尺寸、比对版本差异，并完成算量或审图，最终交付表格、尺寸标注或矢量
+    PDF。
+  job_en: Engineering or manufacturing teams that receive DWG/DXF drawings from clients or upstream need
+    to read the drawings, extract bills of materials and dimensions, compare version differences, and
+    complete quantity takeoff or drawing review on machines without AutoCAD/ODA licenses, delivering spreadsheets,
+    dimensions or vector PDFs.
+  pain: 公开仓库说明显示，处理 DWG/DXF 通常要装 AutoCAD 或天正、依赖 ODA 转换，再人工逐项量取和核对；仓库还专门提到“查假尺寸”，说明图纸尺寸与标注不一致、算量靠人工复核是真实存在的核对负担。
+  pain_en: The public repository description shows that handling DWG/DXF usually requires installing AutoCAD
+    or Tianzheng, relying on ODA conversion, then manually measuring and checking item by item; it specifically
+    advertises detecting fake dimensions, indicating that mismatched dimensions and manual quantity verification
+    are real checking burdens.
+  current_alternative: 安装 AutoCAD、天正或 ODA 工具打开图纸，人工测量、统计材料并比对版本，再把结果整理成表格或 PDF；没有许可时则请同事代看或先转成 PDF 再人工核对。
+  current_alternative_en: Installing AutoCAD, Tianzheng or ODA tools to open drawings, manually measuring,
+    counting materials and comparing versions, then compiling results into spreadsheets or PDFs; without
+    a license, asking colleagues to open the file or converting to PDF and checking by hand.
+  usage_reason: 推断：它把 DWG/DXF 解析、测量、材料清单和差异检查做成 MCP server/CLI，直接在 Claude Code、Cursor 等环境里调用，省去先装 CAD
+    软件、转换格式再人工逐项量取的步骤；缺少 CAD 许可或需要批量处理图纸的工程与制造团队会在这种情形下选择它。
+  usage_reason_en: 'Inference: it packages DWG/DXF parsing, measurement, bill-of-materials and difference
+    checks as an MCP server/CLI callable inside Claude Code, Cursor and similar environments, removing
+    the steps of installing CAD software, converting formats and manually measuring items; engineering
+    and manufacturing teams lacking CAD licenses or needing batch drawing processing would choose it in
+    that situation.'

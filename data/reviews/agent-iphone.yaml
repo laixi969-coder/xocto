@@ -386,3 +386,54 @@
     screen reading, tapping and typing as CLI and MCP tools an agent can call from Linux, removing the
     cross-platform host and manual step, so developers building iOS-side agent automation or regression
     tests would pick it when they need a real-device loop.'
+- id: req-full-agent-iphone-2026-12-24
+  project_slug: agent-iphone
+  level: full
+  reviewed_at: '2026-12-24T03:08:34Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 Linux 上 AI agent 操作真实 iPhone 的需求：读屏、点击、输入经 CLI/MCP 暴露。公开材料仅给能力说明，痛点强度属工作流结构推理；不采用则需 macOS
+      工具链或自建桥接，交付路径可确定。
+    evidence_ids:
+    - ev-8f66968eed1fa493
+    - ev-23b16971ca65be2c
+  - gate: consensus
+    status: insufficient
+    reason: 仓库 star 从 215 增至 227，说明开发者社区持续关注，但属关注度而非采用证据；缺少 issue、discussion 或用户反馈证明目标用户已将其用于持续工作流。
+    evidence_ids:
+    - ev-8f66968eed1fa493
+    - ev-23b16971ca65be2c
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未披露定价、付费主体或单位经济；推断可能由开发者自用或企业内工具团队承担成本，这是判断而非已验证事实，付费路径尚未核验。
+    evidence_ids:
+    - ev-8f66968eed1fa493
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未提供可复现的部署文档、成功率或安全边界说明，无法确认真机操控在 USB/Wi-Fi 下能否稳定交付，以及误操作与人工接管如何处理。
+    evidence_ids:
+    - ev-8f66968eed1fa493
+    - ev-23b16971ca65be2c
+  next_validation: 追踪该 公开代码仓库 仓库的 issue 与 discussion，收集用户报告的实际使用场景、失败案例与替代旧流程的公开描述。
+  market: ''
+  job: 在 Linux 工作站上开发或运行 AI agent 的开发者，需要让 agent 操作一台真实 iPhone（读取屏幕、点击、输入），以完成 iOS 端任务或自动化流程。
+  job_en: Developers running AI agents on Linux workstations need an agent to operate a real iPhone (read
+    screen, tap, type) to complete iOS-side tasks or automation flows.
+  pain: 公开材料只说明产品能力，未给出用户抱怨；结构推理：iOS 自动化长期依赖 macOS/Xcode 或 Appium 等工具链，Linux 开发者要跨平台操作真机需额外搭桥，且 agent
+    缺少可读屏、可点击的真机接口。
+  pain_en: 'Public materials state only product capability, not user complaints; structural inference:
+    iOS automation has long depended on macOS/Xcode or Appium toolchains, so Linux developers need extra
+    bridging to drive a real device, and agents lack a screen-reading, tappable real-device interface.'
+  current_alternative: 公开材料未说明用户当前做法；结构推理：常见替代是 macOS 上的 Xcode/Appium、iOS 模拟器，或人工在真机上操作，Linux 侧则需自建桥接脚本。
+  current_alternative_en: 'Public materials do not describe current user practice; structural inference:
+    common alternatives are Xcode/Appium on macOS, iOS simulators, or manual operation on a real device,
+    with self-built bridging scripts on Linux.'
+  usage_reason: 推断：相较在 macOS 上搭 Xcode/Appium 或手写桥接脚本，它把读屏、点击、输入封装为 CLI 与 MCP 接口，Linux 侧 agent 可直接调用，省去跨平台桥接与自建脚本这一步，因此
+    Linux 上做 iOS 自动化的开发者会在需要真机而非模拟器时选择它。
+  usage_reason_en: 'Inference: versus setting up Xcode/Appium on macOS or hand-writing bridge scripts,
+    it wraps screen reading, tapping and typing into CLI and MCP interfaces that a Linux-side agent can
+    call directly, removing the cross-platform bridging step; developers automating iOS on Linux would
+    choose it when a real device rather than a simulator is required.'

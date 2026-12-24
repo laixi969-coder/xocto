@@ -40,3 +40,47 @@
   usage_reason_en: 'Inference: if Shelp reads the error in-terminal and returns a command, it removes
     the browser search and copy-paste step, suiting developers who are offline or compute-constrained
     and reluctant to send environments to the cloud; no user feedback is provided.'
+- id: req-full-shelp-2026-12-24
+  project_slug: shelp
+  level: full
+  reviewed_at: '2026-12-24T03:14:56Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决终端报错后查文档、试错的负担，旧流程明确；但具体命令与交付未披露，价值判断基于工作流推理。
+    evidence_ids:
+    - ev-452fe2169d39fbf3
+  - gate: consensus
+    status: insufficient
+    reason: 仅有开源发布与少量社区关注，无用户反馈或采用数据，无法判断是否形成使用共识。
+    evidence_ids:
+    - ev-452fe2169d39fbf3
+  - gate: model
+    status: insufficient
+    reason: 开源项目，付费路径未披露；可能来自个人开发者或团队许可，这是判断而非事实。
+    evidence_ids:
+    - ev-452fe2169d39fbf3
+  - gate: truth
+    status: insufficient
+    reason: 未说明命令执行的安全边界与人工确认机制，无法核对交付是否确定发生。
+    evidence_ids:
+    - ev-452fe2169d39fbf3
+  next_validation: 收集 Shelp 仓库 README 与 issue 讨论，核对它实际接收的输入、给出的命令以及是否要求用户确认后执行。
+  market: ''
+  job: 开发者在本地终端执行命令失败时，需要把报错输出转化为可执行的修复步骤，同时不把本地环境交给云端。
+  job_en: When a command fails in a local terminal, a developer needs the error output turned into actionable
+    fix steps without handing the local environment to the cloud.
+  pain: 公开材料仅说明 Shelp 是可在 CPU 上运行的开源 AI 终端助手，未提供开发者关于报错晦涩、切换浏览器查文档或数据外传顾虑的反馈或案例；痛点判断基于终端排错工作流的结构推理。
+  pain_en: Public materials only state that Shelp is an open-source AI terminal assistant running on CPU;
+    no developer feedback or cases report cryptic errors, browser switching, or data-exfiltration concerns.
+    The pain judgment is a structural inference from terminal debugging workflows.
+  current_alternative: 公开材料未披露开发者当前替代方式；按终端排错常见做法推断为手动搜索文档与论坛、把报错粘贴到通用聊天助手或凭经验试错。
+  current_alternative_en: Public materials do not disclose current alternatives; inferred from common
+    terminal debugging practice as manually searching docs and forums, pasting errors into a general chat
+    assistant, or trial and error.
+  usage_reason: 推断：若 Shelp 能在终端内直接读取报错并给出下一步命令，就省去切到浏览器搜索和复制粘贴这一步，适合离线或算力受限、不愿把环境交给云端的开发者；材料未给出实际使用反馈。
+  usage_reason_en: 'Inference: if Shelp reads the error in-terminal and returns the next command, it removes
+    the browser search and copy-paste step, suiting developers who are offline or compute-constrained
+    and reluctant to send environments to the cloud; no user feedback is provided.'

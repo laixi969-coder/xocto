@@ -40,3 +40,43 @@
   usage_reason_en: 'Inference: compared with copying from chat, it lets agents read and write Markdown
     in the same local workspace, reducing copy-paste and preserving change history for developers who
     value local data and auditable edits.'
+- id: req-full-jade-2026-12-24
+  project_slug: jade
+  level: full
+  reviewed_at: '2026-12-24T03:12:31Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 所引证据全部是玉石宝石学资料，与本地 Markdown 工作区无关，无法还原用户任务、痛点、旧替代或不采用的后果，价值结构无从判断。
+    evidence_ids:
+    - ev-6e20e9ff7f1c0aa0
+    - ev-449bb23c04497eab
+    - ev-483797575d7197ba
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Jade 项目官网或代码仓库的 README、issue 与讨论，核验 AI 代理读写本地 Markdown 的具体流程、冲突处理与人工确认机制。
+  market: ''
+  job: 开发者在本地维护 Markdown 笔记或文档时，让 AI 代理读取并修改同一批文件，同时保留本地存储与版本控制。
+  job_en: Developers maintaining local Markdown notes or docs let AI agents read and edit the same files
+    while keeping local storage and version control.
+  pain: 公开证据中没有关于该产品用户痛点的任何材料：所引证据全部是宝石学资料，与 Markdown 工作区无关，无法确认用户是否遇到复制粘贴或改动追踪问题。
+  pain_en: 'No public evidence describes user pain for this product: all cited evidence concerns gemstones,
+    unrelated to a Markdown workspace, so copy-paste or change-tracking pain cannot be confirmed.'
+  current_alternative: 公开材料未提供任何关于现有替代方式的信息，无法确认用户当前如何让 AI 代理处理本地 Markdown 文件。
+  current_alternative_en: Public materials provide no information on current alternatives, so how users
+    currently have AI agents handle local Markdown files cannot be confirmed.
+  usage_reason: 无法判断：证据中没有任何产品能力、用户反馈或使用行为，无法说明相较旧做法减少了哪一步负担或改善了哪项结果。
+  usage_reason_en: 'Cannot be judged: the evidence contains no product capability, user feedback, or usage
+    behavior, so no reduction in effort or improvement over the old approach can be explained.'

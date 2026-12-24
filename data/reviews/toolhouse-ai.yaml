@@ -40,3 +40,48 @@
   usage_reason_en: 'Inference: compared with writing scripts or building cloud agents, it configures tool
     calls and multi-step tasks directly on the Windows desktop, removing the local environment adaptation
     step, so developers and ops teams running repetitive local flows would try it.'
+- id: req-full-toolhouse-ai-2026-12-24
+  project_slug: toolhouse-ai
+  level: full
+  reviewed_at: '2026-12-24T03:15:47Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决跨工具重复操作需人工切换与搬运的问题，旧做法是脚本或 RPA，结构上成立；但公开材料仅有产品定位与仓库星标，痛点与交付细节属工作流推理。
+    evidence_ids:
+    - ev-d66a495044a2180f
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星标数，未见用户评价、采用案例或讨论，无法判断是否形成使用共识；星标只反映关注度，不能证明持续使用。
+    evidence_ids:
+    - ev-d66a495044a2180f
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与付费路径，开源项目可能靠托管或企业版收费，属判断而非事实；买方与收入来源均无公开证据。
+    evidence_ids:
+    - ev-d66a495044a2180f
+  - gate: truth
+    status: insufficient
+    reason: 未说明支持的工具范围、部署方式与执行结果核对机制，代理多步执行的交付确定性无法从公开材料核对。
+    evidence_ids:
+    - ev-d66a495044a2180f
+  next_validation: 查看该仓库的 README 与 issue 讨论，确认其支持的工具范围、部署方式与执行结果核对机制。
+  market: ''
+  job: 开发者和运营团队在 Windows 桌面环境中，把多个工具串成自动化流程，让代理按步骤调用工具完成跨系统的重复性任务，并得到可重复执行的结果。
+  job_en: Developers and operations teams on Windows desktops chain multiple tools into an automated flow
+    and let an agent call them step by step to complete repetitive cross-system tasks, producing repeatable
+    results.
+  pain: 公开材料只给出产品定位，未提供用户痛点证据；从任务结构推断，跨工具重复操作需要人工逐步切换和搬运数据，流程难以复用，出错后也难追溯。
+  pain_en: Public materials only give the product positioning and no user pain evidence; inferred from
+    the task structure, repetitive cross-tool actions require manual switching and data moving, flows
+    are hard to reuse, and errors are hard to trace.
+  current_alternative: 公开材料未说明现有替代方式；从工作流结构推断，用户目前多用脚本、RPA 工具或云端代理平台自行搭建，配置和维护成本较高。
+  current_alternative_en: Public materials do not describe current alternatives; inferred from the workflow
+    structure, users currently build these with scripts, RPA tools or cloud agent platforms, which carry
+    high setup and maintenance cost.
+  usage_reason: 推断：相较自行写脚本或搭云端代理，它在 Windows 桌面直接配置工具调用与多步任务，省去本地环境适配的一步，因此需要在本机跑重复流程的开发者和运营团队会尝试它。
+  usage_reason_en: 'Inference: compared with writing scripts or building cloud agents, it configures tool
+    calls and multi-step tasks directly on the Windows desktop, removing the local environment adaptation
+    step, so developers and ops teams running repetitive local flows would try it.'

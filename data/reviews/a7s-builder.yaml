@@ -378,3 +378,50 @@
     bundles Cloudflare storage, payments and growth modules into the generation flow, reducing the steps
     of stitching infrastructure and payment integration, so independent developers wanting to launch small
     products quickly would choose it when they need deployable full-stack code in one pass.'
+- id: req-full-a7s-builder-2026-12-24
+  project_slug: a7s-builder
+  level: full
+  reviewed_at: '2026-12-24T03:08:20Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决把需求变成带支付与存储的可部署全栈应用的需求，痛点是从零搭建前端、后端、数据库与支付接入跨多个技术栈、门槛高且耗时；公开材料仅给出产品定位，此为工作流结构推理，非用户口述。
+    evidence_ids:
+    - ev-90f028603d757938
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星标从 600 增至 837 的关注度证据，缺少用户评价、客户案例或部署结果证明生成代码被实际使用，强场景尚未被公开行为确认。
+    evidence_ids:
+    - ev-90f028603d757938
+    - ev-d5f67cdefb137f54
+  - gate: model
+    status: insufficient
+    reason: 项目以 MIT 开源发布，公开材料未披露托管服务、定价或付费路径，钱可能来自 to B 的托管订阅或 to VC，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-90f028603d757938
+  - gate: truth
+    status: insufficient
+    reason: 生成代码能否稳定部署到 Cloudflare、支付模块是否可用均无公开说明或实测，交付确定性缺少可核对结果，安全与人工边界也未披露。
+    evidence_ids:
+    - ev-90f028603d757938
+  next_validation: 收集该仓库的 issue 与 discussion，核验生成项目的实际部署成功率及支付模块可用性。
+  market: ''
+  job: 独立开发者或小团队在要把一个带支付、数据库和文件存储的小型 Web 产品上线时，用自然语言描述需求，由构建器生成面向 Cloudflare Workers、D1、R2 与支付模块的全栈代码，最终拿到可部署的代码。
+  job_en: Independent developers or small teams who need to launch a small web product with payments,
+    database and file storage describe requirements in natural language and get full-stack code targeting
+    Cloudflare Workers, D1, R2 and payment modules, ending with deployable code.
+  pain: 公开材料只给出产品定位，未提供用户抱怨；从工作流结构推断，痛点在于从零搭建前端、后端、数据库与支付接入要跨多个技术栈，对非专业开发者门槛高，对独立开发者则耗时。
+  pain_en: Public material gives only the product positioning, not user complaints; inferred from workflow
+    structure, the pain is that building frontend, backend, database and payment integration from scratch
+    spans multiple stacks, a high barrier for non-specialists and time-consuming for independent developers.
+  current_alternative: 使用通用 AI 编程助手逐文件生成代码，或手动搭建模板项目并自行配置 Cloudflare 与支付接入。
+  current_alternative_en: Using general AI coding assistants to generate code file by file, or manually
+    scaffolding a template project and configuring Cloudflare and payments oneself.
+  usage_reason: 推断：相较通用编程助手逐文件生成、再自行拼接基础设施，该构建器把 Cloudflare 存储、支付与增长模块打包进生成流程，减少自行配置数据库、存储与支付接入的步骤，因此想快速上线小产品的独立开发者会在需要带支付和存储的完整可部署代码时选择它。
+  usage_reason_en: 'Inference: compared with general coding assistants generating file by file and then
+    stitching infrastructure manually, this builder bundles Cloudflare storage, payments and growth modules
+    into the generation flow, cutting the steps of configuring database, storage and payment integration,
+    so independent developers launching small products would choose it when they need complete deployable
+    code with payments and storage.'

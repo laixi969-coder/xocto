@@ -83,59 +83,59 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-23</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-24</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未记录用户现有做法；结构上可推断的替代是直接使用公有云 AI 助手（接受数据出网风险）、本地自建脚本调用模型，或完全人工处理。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未说明开发者当前如何搭建内网 Agent 工作流；可观察的替代行为只是用户使用 Proton Lumo 这类隐私聊天助手，而非本地多 Agent 编排工具。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
-      <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
+      <div><dt>xOcto 的判断</dt><dd><strong>解决问题，但需求刚性不足</strong>
         <p>趋势：Agent 开发正从云端 API 转向本地与私有部署，数据主权成为硬性约束。切入：医疗、律所、政务等数据不出境场景，按私有部署实例卖 Agent 平台，结果收费而非按席位。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较把材料粘贴到公有云助手或自建脚本，Lumo 通过本地模型接收推理任务、插件连接内部数据源、私有部署使数据不出网络边界，省去脱敏与跨边界搬运这一步，因此数据敏感团队在必须用 AI 处理内部材料时会选择它；输出仍需人工确认。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 lumo.org.cn 仓库的 README、部署文档与 issue/discussion，确认私有部署步骤、插件连接方式及真实团队的使用反馈。</dd></div>
+      <div><dt>使用理由</dt><dd>公开事实只支持用户因零访问加密和无日志政策选择隐私聊天助手；候选摘要所称的本地模型、插件连接外部工具、私有部署与人工确认均无公开证据，无法解释开发者为何会选它替代现有内网编排方案。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 lumo 项目官网或代码仓库的部署文档与 issue/discussion，确认是否存在本地模型、插件连接内网工具和私有部署的可复现说明，以核对候选摘要与公开产品是否一致。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>数据敏感团队的软件工程师或 DevOps 工程师，在需要把内部代码、日志或配置交给模型推理时，于本机或内网部署多 Agent 工作流，用插件连接内部工具与数据源，完成分析或自动化任务并输出可人工复核的结果。</p>
-      <p>公开材料显示 Lumo 主打零访问加密与不记录对话，据此推断：把内部代码、日志或配置交给公有云 AI 助手会带来数据外泄与合规风险，团队因此要么放弃 AI 辅助，要么手工搬运脱敏材料，增加额外步骤与出错面。</p>
-      <strong>值得试用</strong>
+      <p>候选摘要描述的是：数据敏感团队的软件工程师或 DevOps 工程师在本机或内网处理代码、日志与内部数据时，用本地模型和插件搭建多 Agent 协作流，交付一套数据不出网络边界的 Agent 工作流。但公开证据只指向 Proton 的隐私聊天助手，未出现该工作流场景。</p>
+      <p>公开材料支持的痛点仅是用户不愿让对话被追踪或记录，因此需要零访问加密、无日志的 AI 助手；没有证据显示开发者因数据敏感而无法把 Agent 工作流接入内网工具链，也没有说明不解决该问题的具体代价。</p>
+      <strong>值得拆解</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决数据敏感团队用 AI 处理内部代码、日志与配置时的外泄与合规痛点；公开材料显示 Lumo 以零访问加密、不记录对话和私有部署交付，结构上可替代公有云助手或手工脱敏，属工作流推理而非采用数据。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较把材料粘贴到公有云助手或自建脚本，Lumo 通过本地模型接收推理任务、插件连接内部数据源、私有部署使数据不出网络边界，省去脱敏与跨边界搬运这一步，因此数据敏感团队在必须用 AI 处理内部材料时会选择它；输出仍需人工确认。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 lumo.org.cn 仓库的 README、部署文档与 issue/discussion，确认私有部署步骤、插件连接方式及真实团队的使用反馈。</p></div>
+        <div><span class="field-k">公开事实</span><p>数据敏感团队的开发者用它在本机或内网搭建多 Agent 协作流：本地模型接收推理任务，插件连接外部工具与数据源，私有部署后数据不出网络边界；交付一套可在内网运行的 Agent 工作流，输出仍需人工确认。</p></div>
+        <div><span class="field-k">工作流推理</span><p>公开事实只支持用户因零访问加密和无日志政策选择隐私聊天助手；候选摘要所称的本地模型、插件连接外部工具、私有部署与人工确认均无公开证据，无法解释开发者为何会选它替代现有内网编排方案。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 lumo 项目官网或代码仓库的部署文档与 issue/discussion，确认是否存在本地模型、插件连接内网工具和私有部署的可复现说明，以核对候选摘要与公开产品是否一致。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">价值</span>
-            <strong>已有支持</strong>
+            <strong>存在反证</strong>
           </div>
-          <p>它解决数据敏感团队用 AI 处理内部代码、日志与配置时的外泄与合规痛点；公开材料显示 Lumo 以零访问加密、不记录对话和私有部署交付，结构上可替代公有云助手或手工脱敏，属工作流推理而非采用数据。</p>
+          <p>产品主张帮助用户完成：“数据敏感团队的开发者用它在本机或内网搭建多 Agent 协作流：本地模型接收推理任务，插件连接外部工具与数据源，私有部署后数据不出网络边界；交付一套可在内网运行的 Agent 工作流，输出仍需人工确认”。具体痛点强度与不采用代价尚未由用户证据核验。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开仓库记录 705 个收藏，说明开发者社区已注意到该项目，但收藏属关注度信号，不能证明目标团队已持续使用或形成强场景共识。</p>
+          <p>价值闸门未通过，共识闸门未进入。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料只有登录入口与产品说明，未见定价页、付费主体或单位经济；钱可能来自企业私有部署采购或订阅，这是判断而非已验证事实。</p>
+          <p>价值闸门未通过，模式闸门未进入。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料未提供部署文档、可复现实测或客户案例，无法核对私有部署是否确定性交付、插件连接是否可靠，以及人工确认与安全边界如何落地。</p>
+          <p>价值闸门未通过，求真闸门未进入。</p>
         </article>
       </div>
     </details>
@@ -158,7 +158,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-23。未发现仅限该覆盖范围。 · 2026-12-23</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-24。未发现仅限该覆盖范围。 · 2026-12-24</p>
       </div>
     </div>
   </section>
@@ -184,11 +184,6 @@
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://lumo.org.cn" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">lumo</span>
-        <span class="row-desc">开源信息 · 数据敏感团队的开发者用它在本机或内网搭建多 Agent 协作流：本地模型接收推理任务，插件连接外部工具与数据源，私有部署后数据不出网络边界；交付一套可在内网运行的 Agent 工作流，输出仍需人工确认。</span>
-        <span class="row-tail">2026-12-08</span>
-      </div></a></li>
       <li><a href="https://lumo.proton.me/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">lumo.proton.me</span>
         <span class="row-desc">用户痛点</span>
@@ -203,6 +198,11 @@
         <span class="row-name">account.proton.me</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://lumo.org.cn" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">lumo</span>
+        <span class="row-desc">开源信息 · 数据敏感团队的开发者用它在本机或内网搭建多 Agent 协作流：本地模型接收推理任务，插件连接外部工具与数据源，私有部署后数据不出网络边界；交付一套可在内网运行的 Agent 工作流，输出仍需人工确认。</span>
+        <span class="row-tail">2026-12-08</span>
       </div></a></li>
     </ul>
   </section>
@@ -242,7 +242,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1298 个 →
+        AI + 开发 共 1339 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -334,7 +334,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4399 个案例 · 178 份生意判断</span>
+    <span>4501 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-24</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

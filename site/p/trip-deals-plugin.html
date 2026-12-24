@@ -83,30 +83,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-23</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-24</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>用户自行打开 Trip.com 或其他 OTA、比价网站手动搜索筛选，或先让聊天机器人给出建议再跳转预订页面。</dd></div>
+      <div><dt>替代了什么</dt><dd>用户自行打开 Trip.com、OTA 或比价网站手动搜索筛选，或在聊天中让 AI 给出建议后再跳转预订网站核对。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是旅行预订平台把库存检索接口开放给 AI 代理，代理成为新的流量入口。切入可从垂直行程规划或企业差旅切入，按成交或导流收费，而非自建库存。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较手动在 OTA 页面逐项输入与比价，插件让 AI 代理直接调用 Trip.com 的酒店与航班检索，把“描述需求—拿到候选列表”压缩为一次对话内动作，减少跨页面重输条件这一步；因此正在用 AI 代理做行程规划、需要即时可订候选的旅行者会在筛选阶段选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集 Trip.com 该插件的官方文档或仓库 README，核验返回字段、库存实时性与是否支持直接预订。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较手动在多个页面输入条件并比价，插件让 AI 代理在对话内直接调用 Trip.com 检索接口返回候选酒店与航班，省去用户逐页输入和抄录比价的步骤，因此正在用 AI 规划行程、需要即时可核对选项的旅行者会选用它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集 Trip.com 插件官方文档或仓库 README，核验返回字段、库存实时性与是否支持直接预订。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>旅行者在规划行程时，让 AI 代理按目的地、日期等条件检索 Trip.com 的酒店与航班选项并比较价格，以完成预订前的筛选。</p>
-      <p>公开材料只给出插件定位（Trip.com 酒店与航班搜索插件，Agent Plugins v1），未直接记录用户抱怨；结构推理上，行程规划与预订检索分处两套界面，用户需在聊天建议与 OTA 页面之间反复切换、重输条件并逐项比价。</p>
+      <p>旅行者在规划行程时，让 AI 代理按目的地、日期等条件检索 Trip.com 的酒店与航班，比较价格与选项，完成预订前的筛选。</p>
+      <p>公开材料只说明插件提供酒店与航班检索能力，未披露用户抱怨；从任务结构推断，痛点是行程规划与预订检索割裂，用户需在多个页面反复输入条件并逐项比价，且 AI 对话中拿不到可核对的实时选项。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决旅行者在行程规划中检索并比较酒店与航班的需求，痛点是与预订检索割裂、需手动重输条件并逐项比价；公开材料仅给出插件定位，价值判断为工作流结构推理，非用户口述。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较手动在 OTA 页面逐项输入与比价，插件让 AI 代理直接调用 Trip.com 的酒店与航班检索，把“描述需求—拿到候选列表”压缩为一次对话内动作，减少跨页面重输条件这一步；因此正在用 AI 代理做行程规划、需要即时可订候选的旅行者会在筛选阶段选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集 Trip.com 该插件的官方文档或仓库 README，核验返回字段、库存实时性与是否支持直接预订。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决旅行者在行程规划中检索并比较酒店与航班的需求；公开材料仅给出插件定位，痛点（规划与预订检索割裂、需手动逐页比价）属工作流结构推理，但任务、旧替代与不采用后果可还原，故价值结构成立。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较手动在多个页面输入条件并比价，插件让 AI 代理在对话内直接调用 Trip.com 检索接口返回候选酒店与航班，省去用户逐页输入和抄录比价的步骤，因此正在用 AI 规划行程、需要即时可核对选项的旅行者会选用它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集 Trip.com 插件官方文档或仓库 README，核验返回字段、库存实时性与是否支持直接预订。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -114,21 +114,30 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决旅行者在行程规划中检索并比较酒店与航班的需求，痛点是与预订检索割裂、需手动重输条件并逐项比价；公开材料仅给出插件定位，价值判断为工作流结构推理，非用户口述。</p>
+          <p>它解决旅行者在行程规划中检索并比较酒店与航班的需求；公开材料仅给出插件定位，痛点（规划与预订检索割裂、需手动逐页比价）属工作流结构推理，但任务、旧替代与不采用后果可还原，故价值结构成立。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://www.trip.com" target="_blank" rel="noopener">trip-deals-plugin · 2026-12-07 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库星标从 145 增至 277 只反映开发者关注度，缺少代理调用量、预订转化或用户反馈，无法判断是否被持续留在工作流中。</p>
+          <p>仓库星标从 152 增至 494 只反映开发者关注度，缺少代理调用量、预订转化或用户反馈，无法判断旅行者是否持续采用。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://www.trip.com" target="_blank" rel="noopener">trip-deals-plugin · 2026-12-07 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>插件由 Trip.com 发布，钱可能来自预订佣金或导流，属判断而非已验证事实；公开材料未披露定价、分成或结算方式。</p>
+          <p>插件由 Trip.com 发布，推断可能通过预订佣金或导流变现，但公开材料未披露定价、分成或买方，属判断而非已验证事实。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://www.trip.com" target="_blank" rel="noopener">trip-deals-plugin · 2026-12-07 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -136,6 +145,9 @@
             <strong>证据不足</strong>
           </div>
           <p>未披露插件返回字段、库存实时性与预订闭环，能否确定性交付可订结果、人工确认环节如何设置均无公开依据。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://www.trip.com" target="_blank" rel="noopener">trip-deals-plugin · 2026-12-07 ↗</a>
+          </div>
         </article>
       </div>
     </details>
@@ -158,7 +170,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-23。未发现仅限该覆盖范围。 · 2026-12-23</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-24。未发现仅限该覆盖范围。 · 2026-12-24</p>
       </div>
     </div>
   </section>
@@ -227,7 +239,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E7%94%9F%E6%B4%BB">
-        AI + 生活 共 405 个 →
+        AI + 生活 共 413 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +331,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4399 个案例 · 178 份生意判断</span>
+    <span>4501 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-24</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

@@ -453,3 +453,57 @@
     chatter in the real-time chain, removing the step of coordinating silence or relocating; students
     in shared housing and remote workers in open offices who cannot control their environment are therefore
     more likely to choose it. This motivation has no user-feedback support yet.'
+- id: req-full-solovoice-ai-2026-12-24
+  project_slug: solovoice-ai
+  level: full
+  reviewed_at: '2026-12-24T03:15:10Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决共享空间开麦时目标人声被室友聊天与键盘声淹没的需求，痛点在于普通降噪无法按说话者区分、用户只能静音或换场地；仓库说明给出 12 秒样本加实时分离的输入—动作—交付闭环，属工作流结构推理，尚无用户抱怨或案例佐证痛点强度。
+    evidence_ids:
+    - ev-8dddf35c77e13cd4
+    - ev-bbc5fd3ca699bbc8
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从 51 缓慢升至 55，说明开发者社区有持续关注，但收藏与关注只反映注意力，不能证明目标用户已把它留在通话或录制工作流中；缺少 issue、讨论或用户反馈说明谁在何种场景实际使用。
+    evidence_ids:
+    - ev-8dddf35c77e13cd4
+    - ev-bbc5fd3ca699bbc8
+  - gate: model
+    status: insufficient
+    reason: 公开材料只有开源仓库，未见定价页、许可条款或付费路径；按产品形态推断可能走 to C 订阅或 to B 授权，但这是判断而非已验证事实，缺少任何收入或采购证据。
+    evidence_ids:
+    - ev-8dddf35c77e13cd4
+  - gate: truth
+    status: insufficient
+    reason: 仓库说明承诺实时分离，但公开材料未给出延迟、分离质量指标或可复现的部署与实测记录，交付能否在真实宿舍噪声下稳定发生尚无法核对，人工与隐私边界（人声样本存储）也未说明。
+    evidence_ids:
+    - ev-8dddf35c77e13cd4
+    - ev-e1a4d723553e71d6
+  next_validation: 追踪 SoloVoice-AI 仓库的 README、issue 与 discussion，确认是否公开延迟与分离质量实测数据、部署方式及用户反馈的具体使用场景。
+  market: ''
+  job: 合租学生、远程工作者或独立创作者在宿舍、合租房或开放工位里开视频会议、录播客或直播时，需要把自己的人声从室友聊天、键盘声等背景中分离出来，交付一条可用的单人音轨，同时不必要求室友停止说话。
+  job_en: A student in shared housing, remote worker, or solo creator who must join a video call, record
+    a podcast, or livestream from a dorm, shared flat, or open office needs to deliver a usable single-speaker
+    track with their own voice separated from roommates' chatter and keyboard noise, without asking roommates
+    to stop talking.
+  pain: 公开材料只给出产品定位（宿舍与嘈杂房间的实时目标说话者分离），未提供用户抱怨或案例；从任务结构推断，痛点在于共享空间里背景人声与目标人声同频段重叠，普通降噪难以区分，用户要么被迫静音、要么打断室友、要么放弃录制，且这种干扰在每次通话或录制中反复出现。
+  pain_en: Public materials give only the product positioning (real-time target speaker isolation for
+    dorms and noisy rooms) with no user complaints or cases; inferred from task structure, the pain is
+    that in shared spaces background chatter overlaps the target voice in the same frequency band, so
+    ordinary noise suppression cannot separate them, forcing users to mute, interrupt roommates, or abandon
+    recording, and this recurs in every call or recording session.
+  current_alternative: 公开材料未说明用户现有做法；从任务结构推断，常见替代是耳机麦克风加通话软件自带降噪、物理隔音（关门、去走廊、躲进衣柜）、要求室友安静或改到夜间录制，以及事后用剪辑软件手动处理音频。
+  current_alternative_en: Public materials do not describe current user practice; inferred from task structure,
+    common alternatives are headset mics plus built-in call-app noise suppression, physical isolation
+    (closing doors, going to a hallway or closet), asking roommates to be quiet or recording at night,
+    and manual post-editing of audio.
+  usage_reason: 推断：相较旧做法，产品只需一次 12 秒人声样本即可在实时链路中按说话者身份而非仅按噪声特征过滤，省去要求室友闭嘴、换场地或事后剪辑这几步，因此共享居住或开放工位中需要频繁开麦的用户会在无法控制环境时选择它；该动机为结构推理，尚无用户反馈佐证。
+  usage_reason_en: 'Inference: versus the old approach, the product needs only a one-time 12-second voice
+    sample to filter by speaker identity rather than noise characteristics alone in the live path, removing
+    the steps of silencing roommates, relocating, or post-editing, so users who must speak often in shared
+    housing or open offices would pick it when they cannot control the environment; this motive is structural
+    reasoning, not yet backed by user feedback.'

@@ -363,3 +363,53 @@
     reads local request logs and account configs, aggregates token usage across accounts and switches
     the active session in one action, removing manual aggregation and config edits; developers running
     parallel accounts under quota pressure would choose it.'
+- id: req-full-zerog-agy-toolkit-2026-12-24
+  project_slug: zerog-agy-toolkit
+  level: full
+  reviewed_at: '2026-12-24T03:16:25Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多账号 Antigravity 开发者的配额与 token 用量核对、会话切换需求；公开说明支持本地聚合日志与账号配置并输出可核对报表，痛点与交付闭环可由工作流结构推理成立，但缺少用户抱怨或采用证据。
+    evidence_ids:
+    - ev-dfed5077641f4319
+    - ev-55a9d18a1381e43c
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从 46 增至 54，说明社区有关注，但收藏不是持续使用或强场景证据；公开材料未显示 issue、讨论或用户反馈证明目标开发者已将其留在工作流。
+    evidence_ids:
+    - ev-dfed5077641f4319
+    - ev-55a9d18a1381e43c
+  - gate: model
+    status: insufficient
+    reason: 公开材料未给出定价、付费主体或采购路径；开源工具可能由个人开发者自用或团队内部采用，但谁付钱、按何单位收费均属判断而非已验证事实。
+    evidence_ids:
+    - ev-dfed5077641f4319
+  - gate: truth
+    status: insufficient
+    reason: 公开说明列出本地运行、代理与账号切换能力，但缺少部署文档、可复现实测或安全边界说明，无法确认多账号切换与代理在真实环境中能否稳定交付。
+    evidence_ids:
+    - ev-dfed5077641f4319
+    - ev-55a9d18a1381e43c
+  next_validation: 追踪该 公开代码仓库 仓库的 issue、discussion 与 README 部署文档，收集用户报告的多账号配额核对场景、替代旧流程及可复现的安装使用记录。
+  market: ''
+  job: 使用 Google Antigravity 的 AI 应用开发者，在本地处理请求日志与账号配置，需要同时查看多个账号的配额与 token 消耗、切换活跃会话并核对用量报表，以完成日常开发中的额度管理与成本核对。
+  job_en: AI application developers using Google Antigravity, working locally with request logs and account
+    configurations, need to view quota and token consumption across multiple accounts, switch active sessions,
+    and reconcile usage reports as part of daily development quota and cost management.
+  pain: 公开材料显示产品提供配额与 token 用量看板、多账号切换和独立代理，但未直接记录用户抱怨；从工作流结构推断，多账号场景下分散查看额度、手动切换会话和汇总消耗会增加核对负担，额度耗尽或用量不清会打断开发。
+  pain_en: Public materials show quota and token analytics, multi-account switching, and a standalone
+    proxy, but do not directly record user complaints; inferred from workflow structure, checking quotas
+    across accounts, manually switching sessions, and aggregating consumption add reconciliation burden,
+    and exhausted quotas or unclear usage can interrupt development.
+  current_alternative: 公开材料未说明用户当前的具体替代方式；从产品能力推断，旧做法可能是分别登录各账号查看额度、手动切换会话，并自行从请求日志汇总 token 消耗。
+  current_alternative_en: Public materials do not specify the current alternatives; inferred from product
+    capabilities, the old approach may be logging into each account to check quotas, manually switching
+    sessions, and aggregating token consumption from request logs by hand.
+  usage_reason: 推断：相较逐账号查看和手工汇总，产品在本地聚合各账号 token 消耗并输出可核对报表，同时提供多账号切换，减少分散核对与手动切换的步骤；多账号且需控制额度的开发者会在额度紧张或需要核对用量时选择它。
+  usage_reason_en: 'Inference: compared with checking each account and aggregating manually, the product
+    locally aggregates token consumption across accounts and outputs reconcilable reports while providing
+    multi-account switching, reducing scattered checks and manual switching; developers with multiple
+    accounts who need quota control would choose it when quotas are tight or usage needs reconciliation.'

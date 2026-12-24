@@ -84,3 +84,46 @@
     engine, it removes the step of maintaining anti-scraping code in-house, so data teams wanting self-deployed
     scraping would choose it when target sites block them; however, the product capability itself is not
     yet supported by public materials.'
+- id: req-full-trawl-2026-12-24
+  project_slug: trawl
+  level: full
+  reviewed_at: '2026-12-24T03:15:52Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开证据仅为“trawl”一词的词典释义与拖网捕捞百科，与网页抓取任务无关，无法确认产品存在、用户任务或痛点，价值结构无法成立。
+    evidence_ids:
+    - ev-6a355009d6139adc
+    - ev-7f9a3acbe76fbe0a
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 trawl 项目官网、仓库 README、issue 讨论或部署文档，确认产品实际存在、支持的挑战类型与合规边界。
+  market: ''
+  job: 数据团队在采集被验证码或挑战拦截的网页时，需要自托管抓取引擎完成页面获取并拿到可用数据；但公开证据只有词典与百科对“trawl”一词的解释，无法确认该产品实际存在及其任务边界。
+  job_en: Data teams collecting pages blocked by captchas or challenges need a self-hosted scraping engine
+    to fetch pages and obtain usable data; however, public evidence only contains dictionary and encyclopedia
+    definitions of the word 'trawl', so the product's existence and task boundary cannot be confirmed.
+  pain: 公开材料未提供任何关于该产品用户痛点的证据；现有证据均为“trawl”一词的词典释义与拖网捕捞百科，与网页抓取任务无关，无法确认目标站点拦截是否构成其用户痛点。
+  pain_en: Public materials provide no evidence of user pain for this product; all evidence consists of
+    dictionary definitions and encyclopedia entries about trawling, unrelated to web scraping, so it cannot
+    be confirmed whether site blocking is a user pain point.
+  current_alternative: 公开材料未提及该产品的现有替代方式；仅能从任务描述推测团队可能使用通用抓取框架、商业抓取服务或人工获取，但无证据支持。
+  current_alternative_en: Public materials do not mention current alternatives for this product; one can
+    only infer from the task description that teams might use general scraping frameworks, commercial
+    scraping services, or manual fetching, but there is no supporting evidence.
+  usage_reason: 公开材料未提供任何用户选择该产品的理由；所有证据均为词典与百科对“trawl”一词的解释，无法说明产品通过什么动作减少哪一步负担。
+  usage_reason_en: Public materials provide no reason why users would choose this product; all evidence
+    consists of dictionary and encyclopedia definitions of 'trawl', and cannot explain what action the
+    product takes to reduce which burden.

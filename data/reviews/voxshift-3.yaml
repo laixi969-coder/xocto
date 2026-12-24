@@ -42,3 +42,52 @@
     and about 30 ms real-time conversion to reduce privacy concerns from uploading voice and subscription
     costs, and routes output through a virtual microphone into Discord or games; gamers and streamers
     needing local privacy and low latency would choose it.'
+- id: req-full-voxshift-3-2026-12-24
+  project_slug: voxshift-3
+  level: full
+  reviewed_at: '2026-12-24T03:16:12Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决直播、游戏语音中实时变声与本地声音克隆的需求，痛点是云端变声的隐私与订阅负担、专业音频软件配置门槛；虚拟麦克风可直接接入常用语音软件，交付路径清晰。此为基于产品说明的工作流结构推理，尚无用户抱怨或采用证据。
+    evidence_ids:
+    - ev-79b7354fe81635b8
+  - gate: consensus
+    status: insufficient
+    reason: 仓库 124 个星标只反映开发者关注度，不能证明主播和玩家持续采用；公开材料缺少用户评价、下载量、issue 讨论或客户案例，无法判断普通用户是否形成使用共识。
+    evidence_ids:
+    - ev-79b7354fe81635b8
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未披露定价、付费路径或商业主体；收入可能来自音色包、托管服务或企业授权，但这是推断而非已验证事实，也未见任何实际付费或采购记录。
+    evidence_ids:
+    - ev-79b7354fe81635b8
+  - gate: truth
+    status: insufficient
+    reason: 约 30 毫秒延迟、10 分钟克隆和 250 多个音色均为项目自述，缺少可复现实测、音质样本与长期稳定性证据；声音克隆还涉及授权与滥用边界，公开材料未说明防护机制。
+    evidence_ids:
+    - ev-79b7354fe81635b8
+  next_validation: 追踪该 公开代码仓库 仓库的 issue、discussion 与 release 说明，核验实时延迟、克隆音质、虚拟麦克风兼容性以及声音授权与滥用防护的实际用户反馈。
+  market: ''
+  job: 主播、游戏玩家或配音者在 Discord、游戏语音或直播中需要改变声音时，把麦克风语音实时转换成目标音色并通过虚拟麦克风送入语音软件，同时用热键播放音效；内容创作者则用自己录制的约 10 分钟音频在本地克隆音色用于配音或直播。
+  job_en: Streamers, gamers or voice actors who need a different voice in Discord, game chat or live streams
+    convert microphone speech in real time into a target voice and route it through a virtual microphone
+    into voice software, triggering sound effects by hotkey; creators also clone a voice locally from
+    about 10 minutes of their own audio for dubbing or streaming.
+  pain: 公开材料显示产品主打本地实时转换与本地克隆，可推断其针对的痛点是云端变声服务需上传语音带来的隐私顾虑、订阅成本，以及专业音频软件加虚拟声卡配置门槛高；但用户抱怨本身未在公开证据中出现，属结构推理。
+  pain_en: The public listing emphasizes local real-time conversion and local cloning, implying the pain
+    points are privacy concerns from uploading voice to cloud voice changers, subscription costs, and
+    the setup friction of professional audio software plus a virtual sound card; no user complaints appear
+    in the public evidence, so this is structural inference.
+  current_alternative: Voicemod 等云端或订阅制变声器、专业音频软件配合虚拟声卡，或直接使用原声；这些替代方式在公开证据中未被直接记录，属对同类产品的常识性对照。
+  current_alternative_en: Cloud or subscription voice changers such as Voicemod, professional audio software
+    with a virtual sound card, or simply using one's natural voice; these alternatives are not directly
+    documented in the public evidence and are a common-knowledge comparison.
+  usage_reason: 推断：相较云端订阅变声器，voxshift 在本地完成克隆与约 30 毫秒实时转换，省去上传语音这一步并避免订阅费，再通过虚拟麦克风直接进入 Discord 或游戏，因此在意语音隐私和延迟的玩家与主播会在开播或开黑前选择它；该因果基于产品能力推导，尚无用户反馈佐证。
+  usage_reason_en: 'Inference: compared with cloud subscription voice changers, voxshift clones and converts
+    locally at about 30 ms, removing the voice-upload step and subscription fee, then routes output through
+    a virtual microphone into Discord or games; gamers and streamers who care about voice privacy and
+    latency would pick it before streaming or playing. This causal chain is derived from product capability,
+    not user feedback.'

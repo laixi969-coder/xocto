@@ -86,3 +86,48 @@
     absent from routine calls; however, public materials do not explain authorization scope, identity
     disclosure or human confirmation, so the compliance and delivery certainty of clone answering cannot
     be verified, and the usage reason does not support a rigid need.'
+- id: req-full-antitype-2026-12-24
+  project_slug: antitype
+  level: full
+  reviewed_at: '2026-12-24T03:09:33Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决缺席视频通话时无人代答与操作电脑的问题，但公开材料仅有一句定位，无用户痛点、使用反馈或客户案例；从结构看改期与同事代答已低成本覆盖该任务，而克隆体以本人形象代答带来身份冒用风险，痛点刚性与不采用代价均未被公开事实支持，属自嗨式能力拼凑。
+    evidence_ids:
+    - ev-76e6ba6b15c16939
+    - ev-fb828c735700e27f
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该仓库 README 与 issue/discussion 中关于授权范围、身份披露与人工确认机制的说明，以及是否出现真实使用反馈或客户案例。
+  market: ''
+  job: 远程工作者在时间冲突或临时缺席时，让一个外观与声音像本人的 AI 克隆体接听视频通话，并代为操作电脑完成通话中的事务。
+  job_en: A remote worker who cannot attend a video call in person has an AI clone that looks and sounds
+    like them answer the call and operate their computer to handle the call's tasks.
+  pain: 公开材料只给出产品定位，未提供任何用户痛点证据；从结构上看，缺席视频通话的痛点通常由改期或请同事代答即可低成本解决，而让克隆体以本人形象代答会引入身份冒用与信任风险，痛点强度与不采用代价均未被公开事实支持。
+  pain_en: Public material offers only a positioning line and no user pain evidence; structurally, missing
+    a video call is usually solved cheaply by rescheduling or a colleague covering, while a clone answering
+    in the user's likeness introduces impersonation and trust risk, so pain intensity and cost of not
+    adopting are unsupported by public facts.
+  current_alternative: 改期通话、请同事代答、发送文字纪要或使用普通会议录制与转写工具；这些替代方式成本低且不涉及身份伪装。
+  current_alternative_en: Rescheduling the call, asking a colleague to cover, sending text notes, or using
+    ordinary meeting recording and transcription tools; these alternatives are cheap and involve no identity
+    impersonation.
+  usage_reason: 推断：只有当用户确实无法改期且通话内容高度例行、可被脚本化应答时，才可能选择克隆体代答以省去改期或请人代答的步骤；但公开材料未说明授权范围、身份披露与人工确认机制，也未给出任何使用反馈，因此该选择理由目前只是结构推测，不足以支撑刚性需求。
+  usage_reason_en: 'Inference: a user might choose a clone only when rescheduling is impossible and the
+    call is highly routine and scriptable, saving the step of rescheduling or asking someone to cover;
+    but public material discloses no authorization scope, identity disclosure, or human confirmation mechanism
+    and no usage feedback, so this rationale remains structural speculation and does not establish rigid
+    demand.'

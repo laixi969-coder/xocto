@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-23</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-24</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>当前替代是直接翻看原始对话记录、手动数 token 或凭经验猜测压缩时机，缺少对上下文组成与演进事件的结构化视图；公开材料未记录用户具体如何绕过。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未记录用户当前的替代做法；从产品定位推断，旧做法是翻看原始对话记录、手动重述关键信息，或直接重跑任务。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是人开始要看见AI的工作记忆，不然长对话会无声出错。切入是给写长文、审合同、改代码这些必须盯上下文的人做一本看得懂的账。判断：仪表盘难单独卖，可跟上下文用满了就告警绑在一起。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较翻原始记录，插件通过 Context 面板与命令直接列出上下文组成、压缩与剪枝事件，把“从答错反推丢了什么”变成“直接看到丢了什么”，因此正在调试长对话遗忘问题的开发者会在上下文接近上限或模型突然失忆时选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 dsh-context 的 npm 页面与代码仓库 issue/discussion，查找用户关于上下文压缩后遗忘问题的实际反馈与部署记录。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较翻聊天记录，插件用 Context 面板与命令直接列出上下文组成、压缩与剪枝事件，省去逐条回溯的步骤，让长会话中担心关键信息被静默丢弃的开发者能当场核对并决定是否补回。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 dsh-context 的 npm 包页面、仓库 README 与 issue/discussion，确认是否有用户报告实际部署场景、替代的旧流程及上下文统计的准确性反馈。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>使用 DeepSeek Harness 跑长对话或多轮 agent 任务的开发者，在上下文被自动压缩、剪枝或接近上限时，需要查看当前上下文由哪些消息、工具输出和系统提示组成、哪些内容被丢弃，以便判断模型为何遗忘关键信息并决定是否补回。</p>
-      <p>上下文压缩与剪枝是自动发生的，用户看不到被丢弃了什么，只能从模型答错或遗忘中反推，排查成本高且容易误判为模型能力问题；这是从产品能力与工作流结构推出的痛点，公开材料尚无用户抱怨原文。</p>
+      <p>使用 DeepSeek Harness 跑长对话或长任务的开发者，在上下文被自动压缩、剪枝或演进后，需要查看这一轮上下文里装了什么、丢掉了什么，以便判断关键信息是否还在、要不要补回。</p>
+      <p>公开材料只说明插件提供上下文统计、组成、演进与压缩剪枝事件的可视化；据此推断，旧流程下上下文被静默压缩后，用户只能靠翻聊天记录或重跑任务来猜关键信息是否丢失，代价是返工与误判。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决长对话中上下文被自动压缩后用户看不见丢了什么、只能从答错反推的需求，痛点在于排查遗忘成本高且易误判为模型能力问题；这是基于产品能力与工作流的结构推理，公开材料尚无用户抱怨原文，付费方也未确认。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较翻原始记录，插件通过 Context 面板与命令直接列出上下文组成、压缩与剪枝事件，把“从答错反推丢了什么”变成“直接看到丢了什么”，因此正在调试长对话遗忘问题的开发者会在上下文接近上限或模型突然失忆时选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 dsh-context 的 npm 页面与代码仓库 issue/discussion，查找用户关于上下文压缩后遗忘问题的实际反馈与部署记录。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决长会话中上下文被压缩后关键信息静默丢失、用户无法核对的需求；公开材料显示插件提供上下文组成、演进与压缩剪枝事件的可视化，据此推断旧做法需翻记录或重跑，属工作流结构推理，尚无用户反馈佐证。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较翻聊天记录，插件用 Context 面板与命令直接列出上下文组成、压缩与剪枝事件，省去逐条回溯的步骤，让长会话中担心关键信息被静默丢弃的开发者能当场核对并决定是否补回。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 dsh-context 的 npm 包页面、仓库 README 与 issue/discussion，确认是否有用户报告实际部署场景、替代的旧流程及上下文统计的准确性反馈。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,31 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决长对话中上下文被自动压缩后用户看不见丢了什么、只能从答错反推的需求，痛点在于排查遗忘成本高且易误判为模型能力问题；这是基于产品能力与工作流的结构推理，公开材料尚无用户抱怨原文，付费方也未确认。</p>
+          <p>它解决长会话中上下文被压缩后关键信息静默丢失、用户无法核对的需求；公开材料显示插件提供上下文组成、演进与压缩剪枝事件的可视化，据此推断旧做法需翻记录或重跑，属工作流结构推理，尚无用户反馈佐证。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开 npm 页面显示 DamPing 为 DeepSeek Harness 的上下文工作台插件，仓库收藏从 42 增至 74，说明开发者持续关注；但收藏数只反映关注度，未见目标用户持续使用或留存的公开证据。</p>
+          <p>公开材料仅有同生态插件 dsh-damping 的仓库收藏数从 47 增至 87，属关注度信号，不能归因到 dsh-context 本身，也未见目标用户持续使用或讨论证据。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://www.npmjs.com/package/dsh-damping" target="_blank" rel="noopener">npmjs.com · 2026-12-15 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料未见定价、付费主体或单位经济，插件以开源形式发布；可能的付费方是使用 DeepSeek Harness 的开发者或团队，但这是判断而非已验证事实。</p>
+          <p>公开材料未见定价、付费主体或单位经济；从插件形态推断可能由开发者个人或团队免费使用，付费路径未核验，这是模式缺口而非需求不存在。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>产品说明列出上下文面板、浏览器与命令，但公开材料缺少可复现的部署文档、issue 或实测记录，无法确认压缩与剪枝事件展示是否准确、能否确定性交付。</p>
+          <p>公开材料未提供部署文档、可复现实测或 issue 讨论，无法确认上下文统计与压缩事件展示能否确定性交付，也未说明安全与人工边界。</p>
         </article>
       </div>
     </details>
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-23。未发现仅限该覆盖范围。 · 2026-12-23</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-24。未发现仅限该覆盖范围。 · 2026-12-24</p>
       </div>
     </div>
   </section>
@@ -481,7 +484,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1298 个 →
+        AI + 开发 共 1339 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -573,7 +576,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4399 个案例 · 178 份生意判断</span>
+    <span>4501 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-24</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

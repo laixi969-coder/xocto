@@ -41,3 +41,47 @@
     the user provides and uses voice conversation and hand-drawn sketches to visualize abstract concepts,
     reducing the step of students restating textbook material to a bot; students or parents needing immediate
     explanation on a limited budget would choose it.'
+- id: req-full-yolearn-live-tutor-2026-12-24
+  project_slug: yolearn-live-tutor
+  level: full
+  reviewed_at: '2026-12-24T03:16:19Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决学生自学时缺少即时讲解与图示的问题：卡在不懂章节只能等老师或家教，通用聊天机器人不熟悉具体教材。产品以教材为输入、用语音对话和手绘讲解交付理解，属工作流结构推理，非用户采用证据。
+    evidence_ids:
+    - ev-7cdb087328b1e434
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品页一句描述，无用户评价、使用量或学校采用证据，无法判断学生是否持续使用；公开关注度不能替代采用证据。
+    evidence_ids:
+    - ev-7cdb087328b1e434
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、付费方或学校采购路径；收入可能来自家长订阅或学校授权，这是推断而非已验证事实。
+    evidence_ids:
+    - ev-7cdb087328b1e434
+  - gate: truth
+    status: insufficient
+    reason: 讲解准确性、教材格式支持、语音与手绘的实时质量均未披露，也未见对错误讲解的人工确认机制，交付确定性无法核对。
+    evidence_ids:
+    - ev-7cdb087328b1e434
+  next_validation: 收集 YoLearn Live Tutor 官网的定价页、教材支持列表与用户评价，核验讲解准确性、使用频率与付费方式。
+  market: ''
+  job: 学生在复习课本或做作业遇到不懂的章节时，把教材内容交给 AI 导师，通过语音对话和手绘讲解理解知识点。
+  job_en: Students reviewing a textbook chapter or doing homework hand textbook content to an AI tutor
+    and use voice conversation and sketched explanations to understand the material.
+  pain: 公开材料仅有一句产品描述，未直接记录用户抱怨；从任务结构推断，自学时卡在不懂的章节只能等老师或家教，或反复重读文字，通用聊天机器人不熟悉具体教材且缺少图示讲解。
+  pain_en: Public material contains only a one-line product description and no recorded user complaints;
+    inferred from task structure, students stuck on a chapter while studying alone must wait for a teacher
+    or tutor or reread text, and generic chatbots neither know the specific textbook nor explain visually.
+  current_alternative: 真人家教、学校老师答疑、通用聊天机器人，或自己看教材和网课。
+  current_alternative_en: Human tutors, school teachers answering questions, generic chatbots, or self-study
+    with textbooks and online courses.
+  usage_reason: 推断：相较通用聊天机器人，产品直接以用户提供的教材内容为输入，用语音对话和手绘讲解把抽象知识点画出来，省去学生自行转述教材的步骤；需要即时讲解且预算有限的学生或家长会在自学卡壳时选择它。
+  usage_reason_en: 'Inference: compared with generic chatbots, the product takes the user''s textbook
+    content as input and uses voice conversation plus hand-drawn sketches to visualize abstract concepts,
+    removing the step of students restating the material themselves; students or parents needing immediate
+    explanation on a limited budget would choose it when stuck in self-study.'

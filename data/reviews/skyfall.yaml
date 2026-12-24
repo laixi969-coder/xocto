@@ -40,3 +40,48 @@
   usage_reason_en: 'Inference: Skyfall reads the screen locally and proposes actions for user confirmation,
     removing the step of uploading sensitive screen content to the cloud, so macOS users handling privacy-sensitive
     material may choose it; however, the material does not explain action execution or outcome verification.'
+- id: req-full-skyfall-2026-12-24
+  project_slug: skyfall
+  level: full
+  reviewed_at: '2026-12-24T03:14:59Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 候选摘要描述了本地读取屏幕并提出动作的能力，但所引证据均为电影《Skyfall》的 IMDb、维基百科和歌曲视频页面，与产品无关；公开材料未提供用户任务、痛点、现有替代或采用行为，无法判断需求是否成立。
+    evidence_ids:
+    - ev-92759f6bbe8fb615
+    - ev-3deac1cbbeec512f
+    - ev-472897a69f924213
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Skyfall 产品官网、公开代码仓库 仓库 README 与 issue/discussion，核实其支持的应用范围、动作执行方式、结果核对机制及用户实际使用反馈。
+  market: ''
+  job: macOS 用户在屏幕上处理重复操作时，希望本地代理读取当前界面并提出下一步动作，由用户确认后执行，同时避免屏幕内容上传云端。
+  job_en: When handling repetitive on-screen tasks, macOS users want a local agent to read the current
+    interface and propose next actions for user confirmation, without uploading screen content to the
+    cloud.
+  pain: 公开材料未提供用户痛点证据；候选摘要仅描述产品能力，未说明重复操作的具体耗时、出错后果或隐私顾虑的实际发生情况。
+  pain_en: The public evidence provides no user pain evidence; the candidate summary only describes product
+    capabilities and does not document the actual time cost, error consequences, or privacy concerns of
+    repetitive operations.
+  current_alternative: 公开材料未说明用户当前如何绕过该任务，也未提供人工操作、脚本自动化或云端代理等替代方式的用户行为证据。
+  current_alternative_en: The public evidence does not describe how users currently work around this task,
+    nor does it provide behavioral evidence of manual operation, scripted automation, or cloud agents
+    as alternatives.
+  usage_reason: 推断：若本地读取屏幕并提出动作能减少上传敏感屏幕内容这一步，注重隐私的 macOS 用户可能选择它；但公开材料未说明支持的应用、动作执行方式或结果核对，无法确认用户为何会采用。
+  usage_reason_en: 'Inference: if local screen reading and action proposals remove the step of uploading
+    sensitive screen content, privacy-conscious macOS users might choose it; however, the public evidence
+    does not explain supported apps, action execution, or outcome verification, so adoption motivation
+    cannot be confirmed.'

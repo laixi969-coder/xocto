@@ -293,3 +293,51 @@
   usage_reason_en: 'Inference: if the tool can cut out images locally and output showcase images embeddable
     in Steam, it would remove manual cutout and resizing in external image software; however, public materials
     provide no user feedback or cases supporting this choice.'
+- id: req-full-steam-showcase-studio-2026-12-24
+  project_slug: steam-showcase-studio
+  level: full
+  reviewed_at: '2026-12-24T03:15:18Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它解决的是 Steam 玩家装饰个人资料页时处理动漫素材、抠图排版并产出展示图的需求，痛点可能是手动编辑与尺寸适配的摩擦；但公开证据均为 Steam 平台介绍、蒸汽物理词条和商店促销页，未记录用户抱怨、既有替代行为或不采用的后果，属于没有也行、自嗨拼凑的装饰性需求，价值关不成立。
+    evidence_ids:
+    - ev-cc62749a04728370
+    - ev-2add1964b24b0927
+    - ev-85e2630d7eed4617
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪项目仓库的 issue、discussion 与 README，确认是否有 Steam 玩家公开描述抠图排版痛点、实际替代工具及持续使用记录。
+  market: ''
+  job: Steam 玩家或二次元内容创作者在需要装饰个人资料页时，处理动漫风格角色素材，在本地网页工作台中排版并抠图，产出可嵌入 Steam 资料的展示图；外部 AI Agent 也可通过 MCP
+    接口调用该工具生成展示素材。
+  job_en: A Steam player or anime content creator, when decorating a profile page, processes anime-style
+    character assets in a local web workbench to lay out and cut out images, producing showcase graphics
+    embeddable in a Steam profile; external AI agents can also call the tool via an MCP interface to generate
+    showcase assets.
+  pain: 公开材料未记录用户抱怨或既有替代行为；从产品能力推断，痛点可能是手动用图像编辑软件抠图、排版并反复调整尺寸以适配 Steam 资料展示区，但该痛点是否刚性、发生频率及不采用的后果均无公开证据。
+  pain_en: Public materials record no user complaints or existing workaround behavior; inferred from product
+    capability, the pain may be manually cutting out images, laying out, and repeatedly resizing in image
+    editors to fit Steam profile showcase areas, but whether this pain is rigid, how often it occurs,
+    and the consequence of not solving it have no public evidence.
+  current_alternative: 公开材料未说明用户当前如何完成该任务；可推断的旧做法是使用 Photoshop、GIMP 等通用图像编辑软件或在线抠图工具手动制作展示图，但无公开证据确认这是实际替代方式。
+  current_alternative_en: Public materials do not state how users currently complete this task; an inferable
+    old approach is manually producing showcase graphics with general image editors such as Photoshop
+    or GIMP or online cutout tools, but no public evidence confirms this is the actual alternative.
+  usage_reason: 推断：相较通用图像编辑软件，该工具把抠图、排版和尺寸适配集中在本地工作台，可能减少在多个软件间切换和手动调整的步骤；但公开材料没有用户反馈或案例说明哪类用户会因此选择它，也没有留存或重复使用证据。
+  usage_reason_en: 'Inference: compared with general image editors, the tool consolidates cutout, layout,
+    and size fitting in a local workbench, potentially reducing steps of switching between tools and manual
+    adjustment; however, public materials contain no user feedback or cases showing which users would
+    choose it for this reason, nor retention or repeat-use evidence.'

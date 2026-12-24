@@ -88,3 +88,49 @@
     work, so heavy users holding several accounts might choose it; however the candidate material offers
     no user feedback, adoption or retention evidence, so this causal chain is not yet backed by public
     facts.'
+- id: req-full-loop-2-2026-12-24
+  project_slug: loop-2
+  level: full
+  reviewed_at: '2026-12-24T03:12:50Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 候选材料只有仓库简介与星标数，未给出任何用户痛点陈述、issue 或案例；多账号额度轮换与跨设备接管会话的需求强度、发生频率及不采用后果均无公开事实支撑，无法完成价值结构判断。
+    evidence_ids:
+    - ev-4ae65584fd74dd3a
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 抓取 loop 仓库的 README、issue 与 discussion，确认账号轮换的实现方式、是否说明与 Claude Code/Codex 厂商条款的合规边界，以及是否有用户报告实际使用与中断场景。
+  market: ''
+  job: 使用 Claude Code、Codex、Antigravity 等编码代理的开发者，在某个账号额度耗尽、长任务被中断时，切换到另一账号继续同一编码任务；并在离开工位后从另一台设备查看或接管正在运行的代理会话。
+  job_en: Developers using coding agents such as Claude Code, Codex and Antigravity, when one account's
+    quota runs out and a long task is interrupted, switch to another account to continue the same coding
+    task; and check or take over a running agent session from another device after leaving their desk.
+  pain: 公开材料中没有任何用户陈述、issue 或案例说明额度耗尽造成的实际中断与切换成本；候选摘要只描述了产品功能（多账号轮换、跨设备控制台），功能说明本身不能作为痛点证据，因此痛点强度与发生频率目前无法从公开事实确认。
+  pain_en: No public user statement, issue or case documents the actual interruption and switching cost
+    caused by quota exhaustion; the candidate summary only describes product features (multi-account rotation,
+    cross-device console), and feature descriptions are not pain evidence, so pain intensity and frequency
+    cannot be confirmed from public facts.
+  current_alternative: 候选材料未记录开发者当前的绕过方式；按编码代理的常见用法推断，旧做法可能是手动登出再登录另一账号、为每个账号单开终端、用环境变量或脚本切换配置，或直接等待额度重置。
+  current_alternative_en: The candidate material records no current workaround; by inference from common
+    coding-agent usage, the old practice is likely manual logout and re-login to another account, a separate
+    terminal per account, swapping config via environment variables or scripts, or simply waiting for
+    the quota to reset.
+  usage_reason: 推断：若 loop 真能把账号轮换与会话接管收进一个控制台，开发者就不必在限额打断时手动登出、重配环境再重开会话，重度使用编码代理且持有多个账号的开发者会在长任务被限额打断时选择它；但候选材料未提供任何用户反馈、采用或留存证据，该因果链尚未被公开事实支撑。
+  usage_reason_en: 'Inference: if loop truly folds account rotation and session takeover into one console,
+    developers would not have to log out, reconfigure and reopen sessions by hand when a limit interrupts
+    them, and heavy coding-agent users holding several accounts would choose it at that moment; but the
+    candidate material provides no user feedback, adoption or retention evidence, so this causal chain
+    is not yet supported by public facts.'

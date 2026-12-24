@@ -426,3 +426,53 @@
   usage_reason_en: 'Inference: instead of a PC, emulator or root, droidpod turns a spare phone into a
     remote MCP server callable by an agent with one APK, removing the setup step, so developers needing
     real-device actions would pick it when a spare Android is at hand.'
+- id: req-full-droidpod-2026-12-24
+  project_slug: droidpod
+  level: full
+  reviewed_at: '2026-12-24T03:11:05Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决代理操作真实手机时需配电脑、模拟器或 root 的痛点，旧做法是 ADB 加电脑或模拟器；产品以单 APK 在手机端运行 MCP 服务器，结构上能还原输入—动作—交付闭环，属工作流推理。
+    evidence_ids:
+    - ev-f817461769e40e54
+    - ev-9f42f65d6d875a60
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星数从 880 增至 932 只说明关注度，缺少 issue 讨论、用户反馈或客户案例说明实际采用与持续使用。
+    evidence_ids:
+    - ev-3d9f32ab626cd45e
+    - ev-8b033c3ddee858a3
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径，买方可能是开发者自付或团队采购，属推断而非已验证事实。
+    evidence_ids:
+    - ev-f817461769e40e54
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明代理可执行的具体设备动作、连接稳定性与安全边界，交付确定性无法核对。
+    evidence_ids:
+    - ev-f817461769e40e54
+    - ev-9f42f65d6d875a60
+  next_validation: 收集 droidpod 仓库的 issue 与文档，核对代理可执行的设备动作、连接稳定性及安全边界。
+  market: ''
+  job: 需要让 AI 代理操作真实手机应用的开发者，在测试或自动化场景下，把闲置 Android 手机装上 droidpod 的 APK 并接入 Claude、ChatGPT 等支持远程 MCP 的客户端，让代理在真机上完成点击、输入、回复
+    WhatsApp/KakaoTalk 消息、转发提醒等设备端任务。
+  job_en: Developers who need an AI agent to operate real phone apps install droidpod's APK on a spare
+    Android phone and connect it to remote-MCP clients such as Claude or ChatGPT, so the agent can perform
+    on-device taps, input, WhatsApp/KakaoTalk replies and alert forwarding in testing or automation scenarios.
+  pain: 公开材料显示，代理要操作真实手机通常需要电脑、模拟器或 root 权限，闲置手机难以直接成为代理的执行端；droidpod 的卖点正是“一个 APK、无 PC、无服务器、无 root”，说明旧流程的搭环境负担是它针对的痛点。
+  pain_en: Public materials indicate that letting an agent operate a real phone usually requires a PC,
+    an emulator or root access, so a spare phone is hard to turn into an execution endpoint; droidpod's
+    pitch of 'one APK, no PC, no server, no root' points to that setup burden as the pain it targets.
+  current_alternative: 用电脑连接手机加 ADB、跑模拟器，或对设备做 root 后自行搭建远程控制；也可用云手机服务。
+  current_alternative_en: Connecting a phone to a PC with ADB, running emulators, or rooting the device
+    and building remote control by hand; cloud-phone services are another option.
+  usage_reason: 推断：相比配电脑、模拟器或 root，droidpod 把 MCP 服务器直接跑在手机端，用户只需装一个 APK 并完成配对，就能让支持远程 MCP 的客户端调用真机操作，省去搭建电脑端环境这一步；手边有闲置
+    Android 且需要真机执行动作的开发者会因此选择它。
+  usage_reason_en: 'Inference: instead of a PC, emulator or root, droidpod runs the MCP server on the
+    phone itself, so users install one APK and pair it to let remote-MCP clients drive real-device actions,
+    removing the PC-side setup step; developers with a spare Android who need real-device execution would
+    choose it for that reason.'

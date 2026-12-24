@@ -41,3 +41,46 @@
   usage_reason_en: 'Inference: if Perplexity for Engineering can retrieve and organize engineering materials,
     engineers would choose it when troubleshooting technical issues; however, the candidate material does
     not explain its specific difference from general search.'
+- id: req-full-perplexity-for-engineering-2026-12-24
+  project_slug: perplexity-for-engineering
+  level: full
+  reviewed_at: '2026-12-24T03:14:04Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开材料只重复 Perplexity 通用定位“多模型 AI 工作代理”，未给出工程师排查或查资料的具体痛点、旧流程与不解决的后果；需求与痛点均无法从证据还原，仅剩泛化推测。
+    evidence_ids:
+    - ev-34149a76ac8e94e6
+    - ev-ca2479564576e111
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 Perplexity for Engineering 的官网定价、客户案例、公开部署文档及 issue/discussion，补足价值闸门证据。
+  market: ''
+  job: 工程师在排查技术问题或查阅工程资料时，需要检索并整理相关信息，以形成可用的技术判断。
+  job_en: Engineers investigating technical issues or reviewing engineering materials need to retrieve
+    and organize information to form a usable technical judgment.
+  pain: 公开材料只说明 Perplexity 是“多模型 AI 工作代理”，可研究并完成复杂工作，未提供任何工程师在排查或查资料时遇到的具体痛点、抱怨或工作流摩擦证据；痛点目前只是对工程检索场景的泛化推测。
+  pain_en: The public material only describes Perplexity as a multi-model AI work agent that can research
+    and finish complex work; it provides no specific pain point, complaint, or workflow friction reported
+    by engineers during troubleshooting or research. The pain is currently only a generic inference about
+    engineering search.
+  current_alternative: 公开材料未描述工程师当前的替代做法；从常识看可能是通用搜索引擎、内部文档搜索或通用对话助手，但这不是该项目证据支持的事实。
+  current_alternative_en: The public material does not describe engineers' current alternatives; general
+    search engines, internal document search, or general chat assistants are plausible but are not facts
+    supported by this project's evidence.
+  usage_reason: 公开材料未说明 Perplexity for Engineering 与通用 Perplexity 或通用搜索相比，在工程资料检索与整理上做了什么具体动作、减少哪一步负担，因此无法说明工程师为何会选择它。
+  usage_reason_en: The public material does not explain what specific action Perplexity for Engineering
+    takes on engineering materials compared with general Perplexity or general search, or which step of
+    burden it reduces, so it cannot explain why engineers would choose it.

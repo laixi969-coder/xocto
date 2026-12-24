@@ -40,3 +40,45 @@
   usage_reason_en: 'Inference: if the personal agent can complete document handling inside enterprise
     systems and deliver checkable results, employees could skip cross-system copy-paste; but capabilities
     are undisclosed, so the specific step it relieves versus current practice cannot be confirmed.'
+- id: req-full-genon-unveils-personal-agent-ahead-of-listing-targeting-corp-2026-12-24
+  project_slug: genon-unveils-personal-agent-ahead-of-listing-targeting-corp
+  level: full
+  reviewed_at: '2026-12-24T03:11:52Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 公开材料仅有一句“面向企业 AI 转型的个人代理”定位，未说明它处理什么材料、替代哪一步旧工作、不采用会失去什么，连需求与痛点都无法还原，故价值关不成立。
+    evidence_ids:
+    - ev-08cfa92569baabf9
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 GenON 的官网定价、客户案例、公开部署文档及 issue/discussion，补足价值闸门证据。
+  market: ''
+  job: 企业员工在日常办公中处理文档与跨系统信息，希望把重复性整理与流转交给个人代理完成；但公开材料未说明它接收哪些材料、执行哪些动作、交付什么结果。
+  job_en: Enterprise employees handling documents and cross-system information in daily office work want
+    a personal agent to take over repetitive sorting and routing; public materials do not state which
+    materials it takes in, which actions it performs, or what it delivers.
+  pain: 公开材料只有“面向企业 AI 转型的个人代理”这一句定位，未说明它替代哪一步旧工作、痛点有多刚性；只能推断企业办公中存在跨系统切换与手工整理的负担，这属于结构推理而非用户陈述。
+  pain_en: Public materials offer only the positioning 'a personal agent for corporate AI transformation'
+    and do not say which old step it replaces or how rigid the pain is; one can only infer cross-system
+    switching and manual sorting burdens, which is structural inference rather than user testimony.
+  current_alternative: 企业目前多用通用助手（如 Gemini 等）、办公套件内置 AI 或零散的单点工具处理同类文档与信息任务。
+  current_alternative_en: Enterprises currently use general assistants (e.g. Gemini), built-in office
+    suite AI, or scattered point tools for similar document and information tasks.
+  usage_reason: 推断：若该代理能在企业系统内直接完成文档处理并交付可核对结果，员工可省去跨系统复制粘贴；但产品能力、输入与交付均未披露，无法确认它相较旧做法减少了哪一步负担。
+  usage_reason_en: 'Inference: if the agent could complete document handling inside enterprise systems
+    and deliver checkable results, employees could skip cross-system copy-paste; but capabilities, inputs
+    and deliverables are undisclosed, so the specific step it relieves versus current practice cannot
+    be confirmed.'

@@ -82,7 +82,7 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-23</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-24</p>
       </div>
     </div>
     <dl class="decision-list">
@@ -90,22 +90,22 @@
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是 AI 代理开始直接操作真实移动设备，设备控制层成为代理落地的瓶颈；切入可从安卓自动化测试、移动端 QA 或设备农场运营方入手，按设备会话或测试任务收费，但需先证明稳定性与兼容性。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较原生 ADB 的冷启动与文本解析，box-adb 通过热会话、结构化界面树和直接 UTF-8 输入减少每次操作前的准备与解析步骤，并兼容现有 ADB server，因此需要高频设备控制的测试团队或代理开发者会在自动化场景选择它；823 倍加速为项目自述，尚无实测佐证。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集 box-adb 仓库 issue 与讨论中关于真实设备兼容性、稳定性及加速实测的公开反馈。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较原生 ADB 的冷启动与文本解析，box-adb 通过热会话、结构化界面树和直接 UTF-8 输入减少每次操作前的准备与解析步骤，因此需要高频设备控制的测试团队或代理开发者会在自动化场景选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集仓库 issue 与讨论中关于真实设备兼容性、稳定性及加速实测的公开反馈。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>移动应用测试工程师或运行安卓自动化代理的开发者，在自动化测试或 AI 代理操作安卓设备时，需要读取界面树、截图、输入文本并传输文件，以完成设备控制任务。</p>
-      <p>公开材料自述现有 ADB 调用慢、会话冷启动、界面树非结构化，AI 代理难以稳定读取和操作设备；这些是项目方陈述，尚无用户反馈佐证，但设备控制环节卡顿会直接阻塞测试与代理流程。</p>
+      <p>移动应用测试工程师或运行安卓自动化代理的开发者，在自动化测试或 AI 代理操作安卓设备时，通过 ADB 读取界面树、截图、输入文本并传输文件，完成设备控制任务。</p>
+      <p>公开材料显示原生 ADB 调用慢、会话冷启动、界面树非结构化，AI 代理难以稳定读取和操作设备，测试与代理流程常卡在设备控制环节。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决安卓设备自动化中 ADB 调用慢、界面树非结构化、AI 代理难以稳定操作设备的痛点；旧替代是原生 ADB、Appium 或自写脚本，不解决则测试与代理流程卡在设备控制环节。这是基于项目说明的工作流结构推理，尚无用户反馈佐证。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较原生 ADB 的冷启动与文本解析，box-adb 通过热会话、结构化界面树和直接 UTF-8 输入减少每次操作前的准备与解析步骤，并兼容现有 ADB server，因此需要高频设备控制的测试团队或代理开发者会在自动化场景选择它；823 倍加速为项目自述，尚无实测佐证。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集 box-adb 仓库 issue 与讨论中关于真实设备兼容性、稳定性及加速实测的公开反馈。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决安卓设备自动化中 ADB 调用慢、界面树非结构化、AI 代理难以稳定操作设备的痛点，旧流程与替代方式清晰，属工作流结构推理。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较原生 ADB 的冷启动与文本解析，box-adb 通过热会话、结构化界面树和直接 UTF-8 输入减少每次操作前的准备与解析步骤，因此需要高频设备控制的测试团队或代理开发者会在自动化场景选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集仓库 issue 与讨论中关于真实设备兼容性、稳定性及加速实测的公开反馈。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,28 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决安卓设备自动化中 ADB 调用慢、界面树非结构化、AI 代理难以稳定操作设备的痛点；旧替代是原生 ADB、Appium 或自写脚本，不解决则测试与代理流程卡在设备控制环节。这是基于项目说明的工作流结构推理，尚无用户反馈佐证。</p>
+          <p>它解决安卓设备自动化中 ADB 调用慢、界面树非结构化、AI 代理难以稳定操作设备的痛点，旧流程与替代方式清晰，属工作流结构推理。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库有 101 个星标，说明开发者注意到该项目，但星标属于关注度，缺少 issue、讨论或客户案例，尚不能证明目标用户持续采用或形成共识。</p>
+          <p>仅有仓库星标与分叉，缺少用户反馈或客户案例，尚不能证明持续采用。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源项目未披露定价、付费路径或商业交付方式；买方可能是测试团队或代理开发者，属推断而非已验证事实。</p>
+          <p>开源项目，付费路径与商业交付未披露，买方可能是测试团队或代理开发者，属推断。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>823 倍加速与 30 个 MCP 工具为项目自述，缺少可复现实测、真实设备兼容性与稳定性验证，交付确定性待核验。</p>
+          <p>823 倍加速为项目自述，缺少可复现实测与兼容性验证，交付确定性待核验。</p>
         </article>
       </div>
     </details>
@@ -157,7 +157,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-23。未发现仅限该覆盖范围。 · 2026-12-23</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-24。未发现仅限该覆盖范围。 · 2026-12-24</p>
       </div>
     </div>
   </section>
@@ -226,7 +226,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1298 个 →
+        AI + 开发 共 1339 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +318,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4399 个案例 · 178 份生意判断</span>
+    <span>4501 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-24</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

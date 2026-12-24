@@ -84,3 +84,46 @@
   usage_reason_en: 'Inference: compared with manually assembling assets per video, the workflow chains
     script-to-cut steps into one Agent run, reducing editing handoffs; teams needing frequent ad creatives
     would choose it when testing new concepts.'
+- id: req-full-muse-ugc-skills-2026-12-24
+  project_slug: muse-ugc-skills
+  level: full
+  reviewed_at: '2026-12-24T03:13:06Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 UGC 广告从脚本到成片的制作需求，痛点是拍摄与剪辑成本高、周期长；结构上成立，但真人感与成片质量未核验。
+    evidence_ids:
+    - ev-096974b87e14768e
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星标与分叉，缺少用户评价或客户案例证明投放团队实际采用。
+    evidence_ids:
+    - ev-096974b87e14768e
+  - gate: model
+    status: insufficient
+    reason: 开源技能包本身不收费，买方可能是使用 Muse 的营销团队或创作者，付费路径未披露。
+    evidence_ids:
+    - ev-096974b87e14768e
+  - gate: truth
+    status: insufficient
+    reason: 依赖 Muse 生成真人感视频，交付确定性与平台合规边界缺少公开材料。
+    evidence_ids:
+    - ev-096974b87e14768e
+  next_validation: 收集仓库 issue 与讨论中关于成片质量、失败案例和实际使用场景的公开反馈。
+  market: ''
+  job: 品牌营销人员或独立创作者在需要批量产出真人感 UGC 短视频时，把台词脚本交给 Agent 技能流程，由流程驱动 Muse 生成并剪辑成片，最终拿到可发布视频并人工确认。
+  job_en: Brand marketers or solo creators producing realistic UGC short videos at volume hand scripts
+    to an Agent skill workflow that drives Muse to generate and edit a publishable cut for human review.
+  pain: 公开材料只说明产品定位，未直接记录用户抱怨；从工作流结构推断，UGC 广告依赖达人拍摄或自建团队，周期长、单条成本高，脚本到成片之间还有多轮剪辑沟通。
+  pain_en: Public material states only the product positioning, not user complaints; inferred from workflow
+    structure, UGC ads rely on creator shoots or in-house teams, with long cycles, high per-video cost,
+    and multiple editing handoffs from script to final cut.
+  current_alternative: 找达人寄样拍摄、外包剪辑，或手动在视频生成工具里逐条拼素材。
+  current_alternative_en: Sending samples to creators, outsourcing editing, or manually assembling assets
+    one by one in video generation tools.
+  usage_reason: 推断：相较逐条手动拼素材，该流程把脚本到成片的多个步骤串成一次 Agent 执行，减少剪辑交接；需要高频出素材的投放团队会在测试新创意时选择它。
+  usage_reason_en: 'Inference: compared with manually assembling assets per video, the workflow chains
+    script-to-cut steps into one Agent run, reducing editing handoffs; teams needing frequent ad creatives
+    would choose it when testing new concepts.'

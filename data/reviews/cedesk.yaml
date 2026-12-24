@@ -41,3 +41,48 @@
     and conversation data on their own servers and reducing per-seat subscription spend and data-residency
     compliance burden, so support teams under cost or compliance pressure would choose it during replacement
     evaluation.'
+- id: req-full-cedesk-2026-12-24
+  project_slug: cedesk
+  level: full
+  reviewed_at: '2026-12-24T03:10:13Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决客服团队在自有服务器上处理工单与对话、替代按席位订阅客服台的需求，痛点是数据外置与订阅成本；这是基于产品定位的工作流结构推理，公开材料未说明 AI 具体动作。
+    evidence_ids:
+    - ev-f01e42c144bd8f05
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库自述其为 MIT 许可的自托管替代品，未提供采用规模、部署案例或持续使用证据，关注度不能替代采用证据。
+    evidence_ids:
+    - ev-f01e42c144bd8f05
+  - gate: model
+    status: insufficient
+    reason: 开源自托管可降低订阅支出，但材料未披露托管、部署或支持服务的收费路径，买方付费方式仍不明确，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-f01e42c144bd8f05
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明工单处理的具体动作、人工确认边界与交付结果，无法核对承诺能否确定性交付。
+    evidence_ids:
+    - ev-f01e42c144bd8f05
+  next_validation: 收集 CeDesk 仓库的 README 与 issue 讨论，确认自托管部署要求、工单处理的具体动作与人工确认边界。
+  market: ''
+  job: 客服团队负责人在需要把工单、对话记录和客户资料留在自有服务器上处理时，评估并部署一套可自托管的客服台，以替代 Zendesk 或 Intercom 的订阅方案。
+  job_en: Customer support leads evaluating a self-hosted help desk to replace Zendesk or Intercom subscriptions
+    need to process tickets, conversation records, and customer data on their own servers.
+  pain: 公开材料仅说明 CeDesk 是 MIT 许可的自托管 Zendesk/Intercom 替代品；据此推断，痛点在于订阅式客服台按席位计费且数据存放在第三方，团队在成本或数据合规压力下缺少可自托管的工单与对话系统。
+  pain_en: Public material only states CeDesk is an MIT-licensed self-hosted alternative to Zendesk and
+    Intercom; inferred pain is that subscription help desks charge per seat and hold data with a third
+    party, leaving cost- or compliance-pressured teams without a self-hosted ticketing and conversation
+    system.
+  current_alternative: 继续使用 Zendesk 或 Intercom 的付费订阅，或自行拼装开源工单系统并承担部署与维护成本。
+  current_alternative_en: Continuing paid Zendesk or Intercom subscriptions, or assembling open-source
+    ticketing systems and bearing deployment and maintenance costs.
+  usage_reason: 推断：CeDesk 以 MIT 许可提供可自托管部署，团队可把工单与对话数据留在自有服务器上，省去按席位订阅支出并减少数据外置的合规负担，因此有成本或合规压力的客服团队会在替换评估时选择它。
+  usage_reason_en: 'Inference: CeDesk offers MIT-licensed self-hosted deployment so teams can keep ticket
+    and conversation data on their own servers, avoiding per-seat subscription spend and reducing data-residency
+    compliance burden, so cost- or compliance-pressured support teams would choose it during replacement
+    evaluation.'

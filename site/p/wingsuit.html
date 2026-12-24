@@ -83,21 +83,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-23</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-24</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>候选材料未记录用户当前如何绕过该问题；仅能从产品定位推断旧做法是手动键鼠操作、系统听写或把语音转文字后粘贴给聊天助手，但这属于推断而非公开事实。</dd></div>
+      <div><dt>替代了什么</dt><dd>手动使用键盘鼠标、系统自带听写、Siri，或把语音转文字后再粘贴给聊天助手。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>解决问题，但需求刚性不足</strong>
         <p>趋势是语音入口正从“问一句答一句”走向让代理直接操作本机应用，模型可自选也降低了锁定风险。切入可放在双手被占用的具体人群，如设计、剪辑、医护记录或仓储盘点人员，先做单一高频动作的语音闭环，再按团队部署或本地模型支持收费；目前只有星标，尚无使用与付费信号。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较听写后仍需自己执行，wingsuit 把语音直接交给所选模型并让代理执行动作，省去转文字再手动操作的一步；但可执行动作范围、人工确认与撤销机制均未披露，无法核对实际减少的步骤，也无法确认哪类用户会因此选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集 wingsuit 官方仓库 README 与 issue/discussion，确认其支持的具体语音动作、人工确认与撤销机制，以及用户实际使用反馈。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较听写后仍需自己执行，wingsuit 把语音直接交给所选模型并让代理执行动作，省去“转成文字再手动操作”的一步；但可执行动作范围、确认机制与交付结果均未披露，无法核对实际减少的步骤。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集 wingsuit 官方仓库 README、release 说明与 issue/discussion，确认其支持的语音动作、人工确认机制及用户实际使用反馈。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
       <p>Mac 用户在双手被占用或不便敲键盘时，对着电脑说出指令，让 AI 代理在本机完成打开应用、整理文件或执行命令等具体任务。</p>
-      <p>公开材料未提供任何用户痛点证据：所引证据全部关于翼装飞行装备、AI 通用定义或检索覆盖查询，没有一条描述 Mac 用户语音操作电脑的抱怨、绕行做法或采用行为。</p>
+      <p>公开材料没有用户痛点证据；只能从产品说明推断，旧做法需要放下手头动作去点菜单、敲命令或把语音转成文字再粘贴给聊天助手，步骤多且打断当前动作。</p>
       <strong>值得拆解</strong>
     </details>
 
@@ -105,8 +105,8 @@
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">公开事实</span><p>Mac 用户在不便使用键盘时，可对着电脑说出指令，由 wingsuit 把语音交给所选的 Claude、OpenAI、OpenRouter 或本地模型，再由 AI 代理执行操作。最终交付是电脑上完成的具体动作或结果，但可执行哪些操作、是否需要人工确认，候选材料未说明，具体流程与交付仍待核验。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较听写后仍需自己执行，wingsuit 把语音直接交给所选模型并让代理执行动作，省去转文字再手动操作的一步；但可执行动作范围、人工确认与撤销机制均未披露，无法核对实际减少的步骤，也无法确认哪类用户会因此选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集 wingsuit 官方仓库 README 与 issue/discussion，确认其支持的具体语音动作、人工确认与撤销机制，以及用户实际使用反馈。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较听写后仍需自己执行，wingsuit 把语音直接交给所选模型并让代理执行动作，省去“转成文字再手动操作”的一步；但可执行动作范围、确认机制与交付结果均未披露，无法核对实际减少的步骤。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集 wingsuit 官方仓库 README、release 说明与 issue/discussion，确认其支持的语音动作、人工确认机制及用户实际使用反馈。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -161,7 +161,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-23。未发现仅限该覆盖范围。 · 2026-12-23</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-24。未发现仅限该覆盖范围。 · 2026-12-24</p>
       </div>
     </div>
   </section>
@@ -187,11 +187,6 @@
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://www.fyltre.ai" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">wingsuit</span>
-        <span class="row-desc">开源信息 · Mac 用户在不便使用键盘时，可对着电脑说出指令，由 wingsuit 把语音交给所选的 Claude、OpenAI、OpenRouter 或本地模型，再由 AI 代理执行操作。最终交付是电脑上完成的具体动作或结果，但可执行哪些操作、是否需要人工确认，候选材料未说明，具体流程与交付仍待核验。</span>
-        <span class="row-tail">2026-12-16</span>
-      </div></a></li>
       <li><a href="https://www.ibm.com/think/topics/artificial-intelligence" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">ibm.com</span>
         <span class="row-desc">市场对照</span>
@@ -216,6 +211,11 @@
         <span class="row-name">squirrel.ws</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://www.fyltre.ai" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">wingsuit</span>
+        <span class="row-desc">开源信息 · Mac 用户在不便使用键盘时，可对着电脑说出指令，由 wingsuit 把语音交给所选的 Claude、OpenAI、OpenRouter 或本地模型，再由 AI 代理执行操作。最终交付是电脑上完成的具体动作或结果，但可执行哪些操作、是否需要人工确认，候选材料未说明，具体流程与交付仍待核验。</span>
+        <span class="row-tail">2026-12-16</span>
       </div></a></li>
       <li><a href="https://www.redbull.com/gb-en/wingsuit-guide-function-explanation" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">redbull.com</span>
@@ -260,7 +260,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E6%95%88%E7%8E%87">
-        AI + 效率 共 676 个 →
+        AI + 效率 共 701 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -352,7 +352,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4399 个案例 · 178 份生意判断</span>
+    <span>4501 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-24</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

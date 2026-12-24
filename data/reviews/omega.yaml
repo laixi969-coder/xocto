@@ -378,3 +378,46 @@
   usage_reason: 公开材料未提供任何用户选择该框架的理由或采用证据；无法从现有证据推断用户为何会选用它。
   usage_reason_en: No public material offers a reason users would choose this framework or any adoption
     evidence; why users would select it cannot be inferred from the available evidence.
+- id: req-full-omega-2026-12-24
+  project_slug: omega
+  level: full
+  reviewed_at: '2026-12-24T03:13:33Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 公开证据全部指向希腊字母与欧米茄手表，与多代理框架无关；无法还原用户任务、痛点、旧替代与交付闭环，价值结构无法判断。
+    evidence_ids:
+    - ev-ce0fa408d480bdbe
+    - ev-b0ba9833c17b1c19
+    - ev-d535ef109bf779ea
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 omega 开源仓库的 README、issue 与 release notes，核验其代理团队配置方式、长周期运行的实际交付与可靠性反馈。
+  market: ''
+  job: 开发团队在需要让多个 AI 代理持续协作完成长周期任务时，配置并运行代理团队，最终获得代理执行结果。
+  job_en: Development teams configure and run agent teams when multiple AI agents must collaborate on
+    long-running tasks, ultimately obtaining the agents' execution results.
+  pain: 公开材料未提供任何用户痛点证据；从任务描述只能推断，长周期多代理协作可能涉及人工反复编排、监控和恢复，但该痛点是否真实存在、强度如何均无公开事实支持。
+  pain_en: Public material provides no user pain evidence; from the task description one can only infer
+    that long-running multi-agent collaboration may involve repeated manual orchestration, monitoring
+    and recovery, but whether this pain is real or how strong it is has no public factual support.
+  current_alternative: 公开材料未说明当前替代方式；从任务描述只能推断，团队可能自行编写脚本或用通用代理框架拼接多个代理并人工监控。
+  current_alternative_en: Public material does not describe current alternatives; from the task description
+    one can only infer that teams may write scripts or stitch agents together with generic agent frameworks
+    and monitor runs manually.
+  usage_reason: 公开材料未给出产品具体动作或可核对结果，无法说明相较旧做法减少了哪一步负担；选择理由目前不成立，仅为任务描述层面的推断。
+  usage_reason_en: Public material gives no specific product action or verifiable result, so it cannot
+    explain which burden is reduced compared with the old approach; the reason to choose it is not established
+    and remains an inference at the task-description level.

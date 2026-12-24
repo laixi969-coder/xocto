@@ -1,0 +1,79 @@
+{
+  "company_id": "77504CC4-19E5-4B46-9694-FFFFC56696C3",
+  "zh": {
+    "summary": "City by the Sea 开发 AI 软件，从企业现有沟通渠道中提取未决问题，按重要性排序，并在员工与 AI 代理之间分配处理。",
+    "judgment": "其核心命题是把“问题”而非“任务”作为知识工作的协调单元；商业可行性取决于能否从现有渠道稳定提取并排序问题，并让代理可靠回答可查证的部分。",
+    "replaces": "替代以任务清单为中心、由人拆解任务并跟进代理的协调方式，以及分散在聊天渠道中、无人统一排序的未决问题。",
+    "segment": "AI 工作流协调与决策支持软件",
+    "product": "公司披露其产品包括 Varða 和 Viti：Varða 是问题清单，从企业已有渠道收集未决问题、排序并分给人或代理；Viti 是负责排序的引擎，可指向公司问题或任意知识空间。官网将问题定义为知识工作的真实单元，认为任务清单会隐藏决定任务结果的未决问题。当前证据仅来自官网概览，缺少产品页、文档和定价页，因此具体输入格式、排序依据、代理能力边界和交付界面仍不明确。",
+    "customer": "使用者是需要在员工与 AI 代理之间协调判断的知识工作者和团队；付费者可能是需要提升决策可见性的公司管理层或部门负责人。痛点在于代理执行任务时人仍需反复检查、等待和跟进，而真正阻塞工作的未决问题分散在沟通渠道中。官网未披露客户类型、团队规模或使用频率，因此无法判断该痛点在高频协作场景中的付费强度。",
+    "workflow": "按官网描述，流程分三步：先读取公司已在使用的沟通渠道，提取仍未解决的问题；再让问题竞争注意力并排序，最重要的问题排在个人、团队、部门或公司清单顶部；最后将答案可查证的问题交给代理，将需要判断的问题留给人，并由人复核代理带回的结果。输入是现有渠道中的对话与问题，交付是按层级呈现的排序问题清单及人机分工。官网未说明渠道接入方式、问题去重与排序算法，也未展示代理回答的验证机制。",
+    "business_model": "输入证据未披露收费方式、价格、订阅层级或按用量计费安排。可推断其可能面向团队或企业销售软件订阅，但这是基于产品形态的推断，并非已披露事实。单位经济取决于渠道接入成本、问题提取与排序的模型调用成本，以及代理执行带来的额外推理成本；这些成本结构均未披露。",
+    "traction": "已知公司获得 Women TechEU 的资助，融资记录将其列为 Grant，投资方名单仅显示 Women TechEU。官网自述正在构建 Varða 和 Viti 两个产品，但未披露客户数量、试点、收入、留存或使用数据。资助说明资金支持，不能作为需求验证或产品胜出的证据。",
+    "moat": "与通用模型相比，其潜在差异在于把问题提取、跨渠道排序和人机分工做成持续运行的工作流，而非单次问答；与旧的任务清单流程相比，它试图让阻塞决策的问题显性化。壁垒条件包括渠道集成的深度、排序质量能否被用户认可、代理回答的可靠性，以及组织内多层级清单形成的使用惯性。当前证据不足以判断这些条件是否已建立。",
+    "funding_read": "该笔资助处于 Grant 阶段，金额以欧元记录，资金用途未披露。它说明公司获得了早期外部资金支持，但不说明产品已获市场验证。下一里程碑应是公开可验证的产品文档、渠道接入演示和真实客户案例；若资金用于产品开发，需观察 Varða 与 Viti 是否形成可交付的完整工作流。",
+    "risks": "第一，问题提取与排序若频繁误判，用户会退回人工任务管理，产品价值难以成立。第二，代理回答可查证问题的准确性不足，会迫使人复核所有结果，抵消协调收益。第三，渠道接入涉及企业沟通数据，权限、隐私与合规要求可能拖慢部署。第四，若通用助手已能完成类似问题整理，独立产品的付费理由会被削弱。",
+    "takeaway": "把协调对象从任务改为未决问题，是一种值得借鉴的产品切入口：它直接指向代理执行后人类仍需承担的判断工作。但这一命题必须用可验证的排序质量和代理可靠性来证明，而不能只靠概念叙事。",
+    "watch_next": "应关注是否出现产品文档、定价页和客户案例，以及能否验证问题提取准确率、排序被采纳比例、代理回答复核通过率和渠道接入范围。另一个关键问题是：公司是否披露 Varða 与 Viti 的实际交付形态及付费客户。",
+    "citations": [
+      {
+        "label": "City by the Sea 官网概览",
+        "url": "https://www.citybythesea.ai/"
+      },
+      {
+        "label": "融资记录",
+        "url": "https://funding.tech.eu/deals/FA509330-9ACB-4522-89AC-11A28AEFA982"
+      }
+    ]
+  },
+  "en": {
+    "summary": "City by the Sea develops AI software that extracts unresolved questions from a company's existing channels, ranks them, and splits them between people and AI agents.",
+    "judgment": "Its core proposition is to coordinate knowledge work around questions rather than tasks; commercial viability depends on reliably extracting and ranking questions from existing channels and letting agents answer the verifiable ones.",
+    "replaces": "Task-list coordination in which people break down work and babysit agents, plus unresolved questions scattered across chat channels without a shared priority order.",
+    "segment": "AI workflow coordination and decision-support software",
+    "product": "The company reports two products, Varða and Viti: Varða is the question list that gathers open questions from existing channels, ranks them, and assigns them to people or agents; Viti is the ranking engine, pointed at a company's questions or any knowledge space. The homepage frames questions as the real unit of knowledge work and argues that task lists hide the questions that determine a task's outcome. Evidence comes only from the homepage overview; product pages, documentation, and pricing are missing, so input formats, ranking criteria, agent capability boundaries, and delivery interfaces remain unclear.",
+    "customer": "Users are knowledge workers and teams coordinating judgment between employees and AI agents; payers are likely company or department leaders seeking visibility into decisions. The pain is that people still check on, wait for, and follow up with agents, while the questions blocking work are scattered across communication channels. The company discloses no customer types, team sizes, or usage frequency, so the willingness to pay for this pain in high-frequency collaboration is unverified.",
+    "workflow": "Per the homepage, the process has three steps: read the channels the company already uses and pull out questions that remain open; let questions compete for attention and rank them, with the most important at the top of personal, team, department, or company lists; then give agents the questions whose answers can be found and leave judgment calls to people, who review what agents bring back. Inputs are conversations and questions in existing channels; outputs are ranked question lists at each organizational level and a human-agent split. The site does not explain channel integration, deduplication, ranking algorithms, or how agent answers are verified.",
+    "business_model": "The input evidence discloses no pricing, subscription tiers, or usage-based billing. A team or enterprise software subscription is a plausible inference from the product shape, not a disclosed fact. Unit economics depend on channel integration costs, model costs for extraction and ranking, and additional inference costs for agent execution; none of these cost structures is disclosed.",
+    "traction": "The company is known to have received a Women TechEU grant, recorded as a Grant round, with Women TechEU as the only listed investor. The homepage says it is building Varða and Viti but discloses no customer count, pilots, revenue, retention, or usage data. A grant indicates funding support, not demand validation or product success.",
+    "moat": "Compared with general-purpose models, the potential differentiation is a continuously running workflow for question extraction, cross-channel ranking, and human-agent division of labor rather than one-off Q&A; compared with old task-list processes, it tries to surface the questions blocking decisions. Barriers would include depth of channel integration, user acceptance of ranking quality, reliability of agent answers, and habitual use of multi-level lists across an organization. Current evidence is insufficient to judge whether these barriers exist.",
+    "funding_read": "This is a Grant-stage award, recorded in euros, with no disclosed use of funds. It shows early external funding support but not market validation. The next milestone should be publicly verifiable product documentation, a channel-integration demonstration, and real customer cases; if the money funds product development, watch whether Varða and Viti become a deliverable end-to-end workflow.",
+    "risks": "First, if question extraction and ranking are frequently wrong, users will revert to manual task management and the value proposition fails. Second, if agents answer verifiable questions inaccurately, people must review everything and the coordination benefit disappears. Third, channel access involves enterprise communication data, so permissions, privacy, and compliance may slow deployment. Fourth, if general assistants can already organize questions similarly, the case for a standalone product weakens.",
+    "takeaway": "Making unresolved questions, rather than tasks, the unit of coordination is a useful product entry point because it targets the judgment work people still do after agents execute. But the proposition must be proven with verifiable ranking quality and agent reliability, not concept narrative alone.",
+    "watch_next": "Watch for product documentation, a pricing page, and customer cases, and whether the company can verify extraction accuracy, ranking acceptance, agent-answer review pass rates, and channel coverage. Another key question is whether it discloses the actual delivery form of Varða and Viti and any paying customers.",
+    "citations": [
+      {
+        "label": "City by the Sea homepage overview",
+        "url": "https://www.citybythesea.ai/"
+      },
+      {
+        "label": "Funding record",
+        "url": "https://funding.tech.eu/deals/FA509330-9ACB-4522-89AC-11A28AEFA982"
+      }
+    ]
+  },
+  "evidence": [
+    {
+      "url": "https://funding.tech.eu/deals/FA509330-9ACB-4522-89AC-11A28AEFA982",
+      "kind": "funding",
+      "role": "funding",
+      "status": "retrieved",
+      "text": "City by the Sea develops AI-powered software that helps organisations identify and prioritise unresolved questions, improve decision-making and coordinate workflows between employees and AI agents.",
+      "checked_on": "2026-12-24"
+    },
+    {
+      "url": "https://www.citybythesea.ai/",
+      "kind": "company_claim",
+      "role": "overview",
+      "checked_on": "2026-12-24",
+      "status": "retrieved",
+      "text": "City by the Sea | We prioritize questions City by the Sea City by the Sea Varða Viti Perspective Contact City by the Sea We prioritize questions . We read the channels your company already works in, pull out the questions that are still open, and rank them on one list — for the people and for the agents. Scroll for the questions this raises. Why? It lets a group of people coordinate with a group of agents. Why questions? Questions are the real unit of knowledge work. Agents are exposing this right now: they perform more and more of the tasks, and the human is left with the decisions. Why not tasks? Tasks keep the overhead we have always had. Someone breaks the work down, hands it out, and follows it up. With agents it gets worse, not better — people take the tasks and babysit their agents through them. What does a task hide? Everything that actually decides it. The reply may take twenty minutes to write. Under it sit the questions that decide what it says — and the task shows none of them. On a question list, the real work is visible. Reply to Berglind about the security audit task · 20 min Does she need the transaction logs, or is schema review enough? open Do we tell her about the logging gap now, or after we've fixed it? open Is the extra work billable, or goodwill? open How does it work? Every open question on one list, ranked — the most important one wins your attention. 01 · Gather Read the channels We read the channels your company already works in and pull out the questions that are still open. 02 · Rank Prioritize the list The questions compete for attention. What matters most sits at the top — of your list, and of the company’s. 03 · Split People and agents divide it Agents take the questions whose answers can be found. People take the ones that need judgment — and review what the agents bring back. What does a workday look like? You arrive to a ranked list of questions, prepared for you. Not ten minutes of waiting, then a round of feedback, then ten minutes more. Nobody sits babysitting an agent — and no agent sits waiting on a person. What does the company see? Itself. A person has their own list. So does the team, the department, the whole company. Each list exposes the real knowledge work at that level — what is actually being worked on. Where is the bottleneck? Not in execution. In front of it. Execution scales now — when a company needs more, it can buy more. Judgment does not scale like that. Making sense of things, making the decisions, coordinating on them: that stays with people, and almost none of our tools are about that work. To-do lists hide it. That is why we prioritize questions . What are we building? Two products, both named for finding the way. Varða varða — a cairn: stones raised along the route so travellers cross the highlands without losing the way. The question list itself — gathered from your channels, ranked, and split between the people and the agents. Explore Varða Viti viti — a lighthouse: the fixed light that tells you where you are, and what lies ahead. The engine that does the ranking — pointed at a company’s questions, or at any knowledge space: what do I need to know? Explore Viti And the name? City by the Sea — the old way of doing business: the harbour town, where the day’s work was visible from the dock and the people who knew made the calls. Get in touch City by the Sea We prioritize questions — for the people and for the agents. Products Varða Viti Company Perspective Contact © 2026 City by the Sea. Kópavogur, Iceland · Copenhagen, Denmark. contact@citybythesea.ai"
+    }
+  ],
+  "round_id": "FA509330-9ACB-4522-89AC-11A28AEFA982",
+  "fingerprint": "f109ff9e79548a96b6fd05345639b1acf8651e361efe88617b17f1217785b1f7",
+  "analyzed_at": "2026-12-24T03:21:04Z",
+  "research_version": 2,
+  "research_fingerprint": "a2d2d53c7eaae040ade54ea6501ce57c00efbe923b8786edd49f198b54261e79",
+  "checked_on": "2026-12-24"
+}

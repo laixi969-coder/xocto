@@ -226,3 +226,50 @@
     and iteratively improve the video diffusion model rendering that world, removing the step of hand-configuring
     scenes and rendering assets, so developers would choose it when rapidly validating code prototypes;
     this causal link is not yet supported by public user cases.'
+- id: req-full-auraworld-2026-12-24
+  project_slug: auraworld
+  level: full
+  reviewed_at: '2026-12-24T03:09:47Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决代码原型到可运行世界的转换需求，痛点是手工搭场景与配置渲染管线拖慢原型验证；论文说明 agent 用编码与评审能力持续改进渲染代码定义世界的视频扩散模型，交付闭环可还原，属工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-9fcb0f52c0499237
+    - ev-4f4c419b6fdbecbc
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星数从 349 增至 355 属关注度信号，不能证明开发者已持续采用；公开材料缺少 issue、讨论或使用案例说明谁在什么场景下反复使用。
+    evidence_ids:
+    - ev-4f4c419b6fdbecbc
+    - ev-adfa7f85f53254cd
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、托管服务或付费路径；开源仓库可能靠托管或服务收费，但这是判断而非事实，买方与收入来源均未在公开材料中出现。
+    evidence_ids:
+    - ev-4f4c419b6fdbecbc
+  - gate: truth
+    status: insufficient
+    reason: 论文只说明 agent 持续改进渲染模型，未说明生成世界的确定性、人工确认边界与安全限制，承诺能否稳定交付尚无法核对。
+    evidence_ids:
+    - ev-9fcb0f52c0499237
+  next_validation: 追踪 AuraWorld 官方仓库的 README、issue 与 discussion，收集输入代码示例、生成结果演示及人工确认步骤，确认它实际替代了哪一步场景搭建工作。
+  market: ''
+  job: 游戏或互动内容开发者在已有代码原型、需要验证玩法或叙事时，把代码交给 AuraWorld，由 agent 生成或改造可交互世界，得到可运行场景用于试玩与迭代。
+  job_en: Game or interactive-content developers with an existing code prototype hand it to AuraWorld
+    so agents generate or modify an interactive world, yielding a runnable scene for playtesting and iteration.
+  pain: 公开材料只说明 agent 会持续改进渲染代码定义世界的视频扩散模型；从代码到可运行场景通常要手工搭建场景、配置资源并反复调试，原型验证周期长，但 AuraWorld 具体省掉哪一步尚无用户反馈佐证。
+  pain_en: Public material only states that agents continually improve the video diffusion model rendering
+    code-defined worlds; turning code into a runnable scene normally requires manual scene building, asset
+    setup and repeated debugging, slowing prototype validation, yet which step AuraWorld removes is not
+    backed by user feedback.
+  current_alternative: 开发者通常在游戏引擎中手工搭建场景，或先用代码生成工具产出代码再自行配置运行环境与渲染管线。
+  current_alternative_en: Developers typically build scenes manually in a game engine, or use code-generation
+    tools and then configure the runtime and rendering pipeline themselves.
+  usage_reason: 推断：相较手工搭建场景，AuraWorld 让 agent 直接读取代码并驱动渲染模型生成世界，省去场景搭建与资源绑定这一步，因此会在快速验证玩法原型时被选择；该因果尚无公开案例证实。
+  usage_reason_en: 'Inference: compared with manual scene building, AuraWorld lets agents read the code
+    and drive the rendering model to generate the world, skipping scene assembly and asset binding, so
+    developers would pick it for rapid gameplay prototyping; this causal link is not yet supported by
+    public cases.'

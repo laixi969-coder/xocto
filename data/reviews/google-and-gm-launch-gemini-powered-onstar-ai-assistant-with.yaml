@@ -40,3 +40,46 @@
   usage_reason_en: 'Inference: if the assistant can directly understand driver requests and provide instructions
     without signal, it could reduce the steps of consulting manuals or waiting for human agents while
     driving; the exact scope of offline support still needs verification.'
+- id: req-full-google-and-gm-launch-gemini-powered-onstar-ai-assistant-with-2026-12-24
+  project_slug: google-and-gm-launch-gemini-powered-onstar-ai-assistant-with
+  level: full
+  reviewed_at: '2026-12-24T03:12:04Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决车主在车内或信号盲区处理车辆功能、导航或服务请求的需求，驾驶中不便查阅手册或等待人工客服是明确痛点；这是基于产品说明的工作流结构推理。
+    evidence_ids:
+    - ev-fb72dcb4263f6e4f
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 OnStar 官网的服务说明与账户、套餐页面，没有车主采用、使用反馈或持续使用证据，无法判断共识是否形成。
+    evidence_ids:
+    - ev-fb72dcb4263f6e4f
+    - ev-22cfcc1d83158f1d
+  - gate: model
+    status: insufficient
+    reason: OnStar 官网有套餐与定价比较页，但未披露该 Gemini 助手的定价、付费方或收入路径；既有订阅模式不能直接归因到新助手。
+    evidence_ids:
+    - ev-dcfec04722a775af
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明离线支持的具体范围、能力边界、人工转接条件及安全措施，交付确定性尚无法核对。
+    evidence_ids:
+    - ev-fb72dcb4263f6e4f
+  next_validation: 收集通用汽车或 OnStar 官方发布页与套餐页，核验该 Gemini 助手的离线支持范围、功能边界、人工转接条件与订阅定价。
+  market: ''
+  job: 车主在车内或信号盲区遇到车辆功能、导航或服务问题时，向 OnStar 助手提出请求，获取操作指引或服务连接。
+  job_en: Drivers in the car or in signal dead zones ask the OnStar assistant for help with vehicle functions,
+    navigation, or services and receive instructions or a service connection.
+  pain: 驾驶中或信号盲区不便查阅手册、自行排查或联系人工客服，需要快速获得操作指引或服务连接。
+  pain_en: While driving or in signal dead zones, drivers cannot easily consult manuals, troubleshoot,
+    or reach human agents and need quick instructions or a service connection.
+  current_alternative: 查阅车辆手册、使用车载菜单或联系人工客服；在信号盲区这些方式可能不可用。
+  current_alternative_en: Consulting the vehicle manual, using in-car menus, or contacting human customer
+    service; these may be unavailable in signal dead zones.
+  usage_reason: 推断：若助手能在无信号区域直接理解车主请求并给出操作指引，可减少驾驶中翻手册或等待人工客服的步骤；离线支持的具体范围仍待核验。
+  usage_reason_en: 'Inference: if the assistant can understand driver requests and give instructions without
+    signal, it reduces the steps of consulting manuals or waiting for human agents while driving; the
+    exact scope of offline support still needs verification.'

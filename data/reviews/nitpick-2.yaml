@@ -211,3 +211,45 @@
     security leaks, developers would skip line-by-line manual screening and filtering of irrelevant comments;
     but no adoption, false-positive, or integration feedback is public, so why users would choose it cannot
     be confirmed.'
+- id: req-full-nitpick-2-2026-12-24
+  project_slug: nitpick-2
+  level: full
+  reviewed_at: '2026-12-24T03:13:18Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决合并前审查耗时、易漏缺陷与安全泄露的问题，但现有证据仅为“nitpick”词典释义，没有产品说明、用户痛点或旧替代行为，无法确认需求刚性。
+    evidence_ids:
+    - ev-14a22016c1961bbe
+    - ev-57982e1db41ff1a7
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该项目的官方仓库 README、issue 与 discussion，核实其审查流程、误报反馈和团队集成记录。
+  market: ''
+  job: 开发团队在合并拉取请求前，让工具扫描代码变更并标出缺陷与安全泄露，由开发者确认后修改。
+  job_en: Development teams reviewing pull requests before merge have a tool scan code changes and flag
+    bugs and security leaks, which developers then confirm and fix.
+  pain: 公开证据中没有关于人工审查耗时、漏检缺陷或安全泄露、以及无关挑刺噪音的用户反馈或案例；现有材料只解释了“nitpick”一词的词典含义，无法支持痛点强度。
+  pain_en: No public evidence shows user-reported pain about slow manual review, missed bugs or security
+    leaks, or noisy nitpicks; the materials only define the word 'nitpick' and cannot support pain intensity.
+  current_alternative: 公开材料未记录开发团队当前如何绕过该问题；从工作流结构推断，旧做法可能是人工逐行审查、静态分析工具或通用 AI 助手，但缺少引用支持。
+  current_alternative_en: The public materials do not record how teams currently work around this; by
+    workflow inference the old approach may be manual line-by-line review, static analysis, or general
+    AI assistants, but this lacks citation support.
+  usage_reason: 推断：若工具能在合并前自动扫描变更并只标出缺陷与安全泄露，可减少开发者筛选无关意见的步骤；但公开材料没有产品能力、误报率或集成方式的证据，无法说明用户为何会选择它。
+  usage_reason_en: 'Inference: if the tool automatically scans changes before merge and flags only bugs
+    and security leaks, it could reduce the step of filtering irrelevant comments; however, public materials
+    contain no evidence of product capability, false-positive rate, or integration, so why users would
+    choose it cannot be established.'

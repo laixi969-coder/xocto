@@ -43,3 +43,55 @@
     data, removing the step of querying and manually compiling citations; inference: SaaS marketing teams
     needing a quick read on AI search visibility gaps would consult it before deciding whether to buy
     a monitoring tool.'
+- id: req-full-awesome-geo-benchmarks-2026-12-24
+  project_slug: awesome-geo-benchmarks
+  level: full
+  reviewed_at: '2026-12-24T03:09:51Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决品牌在 AI 回答中引用曝光不可见、难与竞品比较的需求，痛点是传统 SEO 工具不覆盖 AI 引用、只能手工逐条提问记录；34 品牌 6,694 条被引用 URL 与 10
+      工具矩阵构成可比较交付，属工作流结构推理。
+    evidence_ids:
+    - ev-1aa62e4e1f97ce5c
+  - gate: consensus
+    status: insufficient
+    reason: 仓库 213 星说明有开发者关注，但星标只反映关注度，缺少营销团队持续使用、复访或将其纳入工作流的公开证据，强场景尚未被行为数据确认。
+    evidence_ids:
+    - ev-1aa62e4e1f97ce5c
+  - gate: model
+    status: insufficient
+    reason: 这是开源基准与工具对比，未披露定价或付费路径；可能的买方是营销团队或代理，属推断而非已验证事实，也无融资叙事支撑，付费路径待公开材料确认。
+    evidence_ids:
+    - ev-1aa62e4e1f97ce5c
+  - gate: truth
+    status: insufficient
+    reason: 采集方法、更新频率与引用数据是否可复现均未在公开材料中说明，基准数据会随模型回答漂移，交付确定性尚不清楚。
+    evidence_ids:
+    - ev-1aa62e4e1f97ce5c
+  next_validation: 收集该仓库 README 或发布说明中关于数据采集方法、更新频率与复现脚本的公开文档。
+  market: ''
+  job: 品牌营销负责人或营销代理在评估 AI 搜索曝光时，需要查看自家品牌在 ChatGPT 与 Perplexity 回答中被引用的 URL、与竞品的差距，并据此决定内容与渠道投入；代理在向客户提案前，还需用
+    GEO 工具对比矩阵筛选监测工具。
+  job_en: Brand marketing leads or agencies assessing AI search visibility need to see which URLs of their
+    brand are cited in ChatGPT and Perplexity answers and how large the gap to competitors is, then decide
+    content and channel investment; agencies also use the GEO tool comparison matrix to shortlist monitoring
+    tools before pitching clients.
+  pain: 传统 SEO 排名工具不呈现 AI 回答中的引用来源，营销人员只能逐条向 ChatGPT、Perplexity 提问并手工记录引用，难以横向比较品牌与竞品，也难以判断内容投入是否影响 AI
+    引用。
+  pain_en: Traditional SEO ranking tools do not surface citation sources inside AI answers, so marketers
+    must query ChatGPT and Perplexity one by one and record citations by hand, making brand-versus-competitor
+    comparison and judging whether content investment affects AI citations difficult.
+  current_alternative: 手工在 ChatGPT、Perplexity 中逐条提问并截图记录，或使用不覆盖 AI 回答引用的传统 SEO 排名工具；工具选型则靠零散评测与厂商自述。
+  current_alternative_en: Manually querying ChatGPT and Perplexity and screenshotting results, or using
+    traditional SEO ranking tools that do not cover citations in AI answers; tool selection relies on
+    scattered reviews and vendor self-descriptions.
+  usage_reason: 该基准把 34 个品牌在 ChatGPT 与 Perplexity 中的 6,694 条被引用 URL 汇总为可横向比较的数据，并附 10 个 GEO 工具的对比矩阵，省去逐条提问、手工整理与零散比价的一步；推断：需要快速判断
+    AI 搜索曝光差距或筛选监测工具的 SaaS 营销团队与代理会先参考它，再决定投入或采购。
+  usage_reason_en: 'The benchmark aggregates 6,694 cited URLs for 34 brands across ChatGPT and Perplexity
+    into comparable data plus a 10-tool GEO comparison matrix, removing the step of querying one by one,
+    compiling citations manually and comparing vendors piecemeal; inference: SaaS marketing teams and
+    agencies needing a quick read on AI search visibility gaps or a tool shortlist would consult it before
+    committing spend or procurement.'

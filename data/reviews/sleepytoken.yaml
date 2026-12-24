@@ -467,3 +467,45 @@
   usage_reason_en: 'Inference: it merges idea selection, planning, and agent invocation into one unattended
     overnight batch, removing the daytime step of prompting each idea. No public user feedback or case
     shows anyone choosing it for this reason, and whether the no-questions-asked output is usable is unverified.'
+- id: req-full-sleepytoken-2026-12-24
+  project_slug: sleepytoken
+  level: full
+  reviewed_at: '2026-12-24T03:15:04Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它解决的是“配额将过期、想法没时间做”的焦虑，而非刚性工作流痛点；公开材料只有产品说明与示例回放，没有用户抱怨、频率或不采用代价，且输出质量与可运行性未核验，属于没有也行。
+    evidence_ids:
+    - ev-b95bdc3cdc5b9308
+    - ev-67b441c38b6fa5e1
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 公开代码仓库 仓库的 issue 与 discussion，查看是否有用户报告夜间生成结果被实际采用、反复运行或提出付费需求。
+  market: ''
+  job: 持有 Claude、Copilot 等 AI 订阅的开发者或独立创作者，在月末配额即将过期时，希望把笔记和 agent 会话里积压的零散想法，在夜间交给编码 agent 批量生成项目骨架，醒来后审查并继续开发。
+  job_en: Developers or indie creators with Claude/Copilot subscriptions whose monthly quota is about
+    to expire want their backlog of notes and agent-session ideas turned into project skeletons overnight
+    by coding agents, so they can review and continue in the morning.
+  pain: 公开材料只说明配额会过期、想法没时间做，未给出用户抱怨、频率或不采用的具体代价；配额过期本身是沉没成本焦虑，不是刚性工作流痛点。
+  pain_en: Public materials only say quota expires and ideas go untouched; they show no user complaints,
+    frequency, or concrete cost of not solving it. Expiring quota is sunk-cost anxiety, not a rigid workflow
+    pain.
+  current_alternative: 用户目前把想法留在笔记或 agent 会话里，有空时手动挑选并让编码 agent 执行；也可以直接放弃未用配额。
+  current_alternative_en: Users currently leave ideas in notes or agent sessions and manually pick and
+    run coding agents when they have time, or simply let unused quota lapse.
+  usage_reason: 推断：它自动挑选想法、写计划并在夜间调用 agent 生成骨架，省去用户手动筛选和启动的步骤；但公开材料未说明生成结果是否可运行、是否被用户保留，因此选择动机仅停留在“不浪费配额”的弱理由。
+  usage_reason_en: 'Inference: it auto-picks ideas, writes plans, and runs agents overnight, saving manual
+    selection and kickoff. But public materials do not show whether outputs run or are kept, so the reason
+    to choose it rests only on a weak ''don''t waste quota'' motive.'

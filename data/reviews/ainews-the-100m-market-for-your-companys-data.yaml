@@ -42,3 +42,51 @@
     teams can run it on their own codebases and inspect each trace, reducing reliance on black-box services;
     micro1, one of its largest customers, uses real runs to build training environments, showing the traces
     have verifiable value.'
+- id: req-full-ainews-the-100m-market-for-your-companys-data-2026-12-24
+  project_slug: ainews-the-100m-market-for-your-companys-data
+  level: full
+  reviewed_at: '2026-12-24T03:09:25Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者手工改代码、写测试与排查的负担，旧做法是自行编码或使用闭源代理，任务与替代清晰；这是基于产品说明与工作流的结构推理。
+    evidence_ids:
+    - ev-077fec8e29367e0f
+    - ev-73897fbfc795310b
+  - gate: consensus
+    status: supported
+    reason: 开源版本获得大量关注，且 micro1 已是其最大客户之一，说明有真实使用方而非仅热度；但公开材料未给出持续采用或留存数据。
+    evidence_ids:
+    - ev-077fec8e29367e0f
+    - ev-73897fbfc795310b
+  - gate: model
+    status: insufficient
+    reason: 收购金额与客户身份已披露，但 OpenHands 自身定价、付费规模与复购路径未在材料中说明；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-077fec8e29367e0f
+  - gate: truth
+    status: insufficient
+    reason: 编码代理的改动需人工审查，材料未说明其交付确定性与安全边界如何保证；产品说明提到可自部署与检查轨迹，但未给出量化验证。
+    evidence_ids:
+    - ev-077fec8e29367e0f
+    - ev-73897fbfc795310b
+  next_validation: 收集 OpenHands 官方定价页或企业部署文档，确认其收费方式与客户付费规模。
+  market: ''
+  job: 开发者在修复缺陷或实现需求时，把代码库与任务描述交给编码代理，由它执行修改并提交可审查的代码变更；收购方 micro1 还用它产生的真实运行记录构建训练环境与评测。
+  job_en: Developers hand a codebase and task description to a coding agent to implement fixes or features
+    and submit reviewable code changes; the acquirer micro1 also uses its real agent runs to build training
+    environments and evals.
+  pain: 手工改代码、写测试和逐项排查耗时，且改动仍需人工审查；编码代理把执行与验证步骤交给模型，减少重复劳动。
+  pain_en: Manual code edits, test writing and step-by-step debugging are time-consuming and changes still
+    need human review; a coding agent offloads execution and verification steps to the model, cutting
+    repetitive work.
+  current_alternative: 开发者自己动手改代码，或使用闭源编码代理如 Devin、Factory；OpenHands 是开源替代，可自行部署与检查运行过程。
+  current_alternative_en: Developers edit code themselves or use closed coding agents such as Devin and
+    Factory; OpenHands is the open-source alternative that can be self-deployed and inspected.
+  usage_reason: 推断：相较闭源代理，OpenHands 开源可自部署，团队能在自有代码库上运行并检查每一步轨迹，减少对黑盒服务的依赖；micro1 作为最大客户之一用其真实运行记录构建训练环境，说明运行轨迹本身有可核对价值。
+  usage_reason_en: 'Inference: unlike closed agents, OpenHands is open source and self-deployable, so
+    teams can run it on their own codebases and inspect each trace, reducing reliance on black-box services;
+    micro1, one of its largest customers, uses real runs to build training environments, showing the traces
+    have verifiable value.'

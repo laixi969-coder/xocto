@@ -133,3 +133,51 @@
     app concentrates study and reference material into one offline-openable application, reducing dependence
     on the network and multiple sources; compliance staff needing offline reference may therefore choose
     it, but the public material does not show which specific step it removes.'
+- id: req-full-ai-security-fundamentals-2026-12-24
+  project_slug: ai-security-fundamentals
+  level: full
+  reviewed_at: '2026-12-24T03:09:04Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决安全与合规人员在受限网络下学习、查阅 AI 安全治理与审计材料的需求；痛点是材料分散、更新快、在线资源不可随时访问。仓库自述为独立离线学习与参考应用，属结构推理，尚无用户抱怨或采用证据。
+    evidence_ids:
+    - ev-3dd98642b99bf624
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星数从72增至78，仅反映关注度，不能证明具体场景采用或持续使用；公开材料无用户评价、issue 讨论或客户案例说明谁在什么情况下使用。
+    evidence_ids:
+    - ev-3dd98642b99bf624
+    - ev-bd43638ee517fae4
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未披露定价、机构采购或商业路径；钱可能来自企业合规培训预算或开源赞助，这是判断而非已验证事实，公开材料无付费证据。
+    evidence_ids:
+    - ev-3dd98642b99bf624
+  - gate: truth
+    status: insufficient
+    reason: 仓库自述为离线学习与参考应用，但公开材料未提供课程目录、材料样例或交付结果，无法核对学习内容是否覆盖治理与审计承诺；离线交付形式本身可确定。
+    evidence_ids:
+    - ev-3dd98642b99bf624
+  next_validation: 追踪该 公开代码仓库 仓库的 README、课程目录、release 说明与 issue/discussion，确认离线材料覆盖范围、交互方式及是否有用户反馈或机构采用记录。
+  market: ''
+  job: 安全与合规人员在无法联网或不便联网的办公环境中，打开离线应用，学习并查阅 AI 安全、治理、风险管理与审计材料，以完成合规准备或审计前的知识准备。
+  job_en: Security and compliance staff, in environments without or with restricted internet access, open
+    an offline app to study and reference AI security, governance, risk management, and audit materials
+    while preparing for compliance or audit work.
+  pain: 公开事实仅说明它是离线学习与参考应用；痛点属结构推理：AI 安全与治理材料分散在标准、框架与培训课程中，且更新快，受限网络环境下在线课程与云端文档难以随时查阅，用户需在多个来源间切换并自行整理。
+  pain_en: 'Public facts only state it is an offline study and reference app; the pain is structural inference:
+    AI security and governance material is scattered across standards, frameworks, and training courses
+    and changes quickly, and online courses or cloud documents are hard to consult in restricted-network
+    settings, forcing users to switch sources and organize material themselves.'
+  current_alternative: 公开材料未给出可核验的替代方式；结构上用户会使用在线课程、标准与框架文档、内部培训材料或自行整理的笔记。
+  current_alternative_en: Public material gives no verifiable alternative; structurally users would rely
+    on online courses, standards and framework documents, internal training material, or self-compiled
+    notes.
+  usage_reason: 推断：相较在线课程与分散文档，离线应用把学习与查阅材料收进一个可离线打开的入口，减少联网依赖和在多个来源间切换的步骤，因此受限网络环境下的合规人员会在备考或审计准备时选择它；公开材料未说明具体交互与交付结果。
+  usage_reason_en: 'Inference: versus online courses and scattered documents, an offline app consolidates
+    study and reference material into one offline-openable entry point, removing network dependence and
+    source-switching steps, so compliance staff in restricted-network settings would choose it during
+    exam or audit preparation; public material does not describe concrete interaction or delivery results.'

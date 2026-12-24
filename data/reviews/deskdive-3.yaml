@@ -43,3 +43,56 @@
     one local tool, reducing steps spent taking screenshots, pasting context, and switching automation
     scripts; developers doing cross-platform debugging who value keeping data local are more likely to
     choose it.'
+- id: req-full-deskdive-3-2026-12-24
+  project_slug: deskdive-3
+  level: full
+  reviewed_at: '2026-12-24T03:10:57Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者调试本地界面时反复截图、复制报错、手工点击并把上下文拼给模型的负担；公开材料显示其以原生二进制提供屏幕帧流、指针键盘接管与 MCP 服务，旧替代与不采用后果可还原，属工作流结构推理。
+    evidence_ids:
+    - ev-629de9f9ea5bf8d7
+    - ev-4ef53dbf16a4daf3
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有产品说明与下载页，缺少用户反馈、客户案例或持续使用证据，无法确认开发者是否已把它留在调试工作流中，关注度不能替代采用动机。
+    evidence_ids:
+    - ev-7d0fcd1136ebbd5b
+    - ev-ad3924659a216e92
+  - gate: model
+    status: insufficient
+    reason: 项目为开源单二进制工具，公开材料未披露定价、付费路径或商业交付方式；钱可能来自开发者自付或企业支持，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-f6ee3d3214eae5e9
+    - ev-c55f7ebb16bc3494
+  - gate: truth
+    status: insufficient
+    reason: FAQ 提到光标接管安全与点击穿透浮层，但未说明接管操作的人工确认、权限边界和失败处理，承诺能否确定性交付仍缺公开依据。
+    evidence_ids:
+    - ev-4ef53dbf16a4daf3
+    - ev-266af762423b3ed5
+  next_validation: 追踪 DeskDive 官方 FAQ 或 公开代码仓库 仓库 issue/discussion 中关于屏幕接管权限、人工确认与失败处理的公开说明。
+  market: ''
+  job: 开发者在 Linux、macOS 或 Windows 上调试本地应用时，需要让自选 AI 模型或现有编码代理读取当前屏幕画面，并通过指针、键盘操作完成界面检查、问题复现或自动化任务。
+  job_en: Developers debugging a local application on Linux, macOS, or Windows need a chosen AI model
+    or existing coding agent to read the current screen and drive pointer and keyboard actions to complete
+    UI checks, reproduce issues, or automate tasks.
+  pain: 公开材料只说明产品能力，未提供用户抱怨；从工作流结构推断，旧做法需要人工截图、复制报错、逐步点击，并把上下文和操作步骤手工拼接给模型，跨平台时还要分别配置捕获与自动化工具，重复且难以连续执行。
+  pain_en: Public materials describe product capability rather than user complaints; by workflow inference,
+    the old approach requires manual screenshots, copying errors, step-by-step clicking, and hand-stitching
+    context and actions for a model, plus separate capture and automation setups per platform, making
+    it repetitive and hard to run continuously.
+  current_alternative: 开发者通常使用系统截图、浏览器或桌面自动化脚本，以及分别接入模型的本地工具，再人工拼接上下文与操作步骤；OpenAI Skydive 是公开材料点名的同类替代。
+  current_alternative_en: Developers typically use system screenshots, browser or desktop automation scripts,
+    and separate local tools connected to models, then manually stitch context and actions together; OpenAI
+    Skydive is the named comparable alternative in public materials.
+  usage_reason: 推断：相较截图加脚本的旧做法，DeskDive 以单一 16.3 MB 原生二进制提供低延迟屏幕帧流、指针键盘接管和 MCP stdio 服务，让编码代理直接读取画面并执行动作，省去截图粘贴和切换自动化脚本的步骤；重视本地运行、无需
+    CUDA 且希望自选模型的开发者更可能选择它。
+  usage_reason_en: 'Inference: compared with screenshots plus scripts, DeskDive ships as a single 16.3
+    MB native binary offering low-latency screen frames, pointer/keyboard takeover, and an MCP stdio server
+    so a coding agent can read the screen and act directly, removing screenshot-pasting and script-switching
+    steps; developers who value local execution, no CUDA requirement, and model choice are more likely
+    to pick it.'

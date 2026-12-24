@@ -159,3 +159,51 @@
   usage_reason_en: 'Inference: wiring workspace context into the terminal may reduce copying paths and
     context between windows, but evidence on concrete inputs, actions, and delivered results is missing,
     so why users would choose it cannot be confirmed.'
+- id: req-full-tern-2-2026-12-24
+  project_slug: tern-2
+  level: full
+  reviewed_at: '2026-12-24T03:15:41Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者在终端切换项目时工作区上下文与运行会话随窗口中断的需求；公开材料显示会话由守护进程跨 Mac、iOS 和浏览器标签页共享，并并列 git、SQLite、Jupyter
+      等块，结构上减少重建会话与复制上下文的负担，但缺少用户痛点与采用证据。
+    evidence_ids:
+    - ev-0f8d92613d9671ab
+    - ev-a65fe8b8bc0f37a2
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只说明产品能力与开源属性，未提供开发者讨论、采用规模或持续使用证据；英文市场覆盖仅标为 emerging，无法判断共识卡在感知、场景还是利益环节。
+    evidence_ids:
+    - ev-0f8d92613d9671ab
+  - gate: model
+    status: insufficient
+    reason: 这是判断而非已验证事实：开源终端可能通过 Stencil Labs 的企业支持、托管服务或 to VC 融资获得收入，但公开材料未给出定价、付费路径或采购记录，无法确认谁付钱。
+    evidence_ids:
+    - ev-0f8d92613d9671ab
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明守护进程会话的持久性边界、跨设备同步冲突处理、安全隔离与人工接管方式，也未提供可复现实测或部署文档，交付确定性尚无法核对。
+    evidence_ids:
+    - ev-0f8d92613d9671ab
+    - ev-a65fe8b8bc0f37a2
+  next_validation: 追踪 Stencil Labs 的 Tern 官方仓库 issue、discussion 或部署文档，核对守护进程会话的持久性边界、跨设备同步冲突处理与安全隔离说明。
+  market: ''
+  job: 开发者在 Mac、iOS 或浏览器标签页之间切换项目时，需要让 shell、编码代理和浏览器面板在关闭窗口后继续运行，并在同一工作区里处理 git、SQLite、Jupyter 等材料以完成编码任务。
+  job_en: Developers switching projects across Mac, iOS, or a browser tab need shells, coding agents,
+    and browser panes to keep running after the window closes, and to handle git, SQLite, Jupyter, and
+    related workspace materials in one place to complete coding tasks.
+  pain: 公开材料显示会话随窗口关闭而中断，跨设备共享实时会话需要额外手段；候选未提供用户抱怨或量化数据，痛点强度属于工作流结构推理。
+  pain_en: Public material shows sessions end when the window closes and live cross-device sharing requires
+    extra workarounds; no user complaints or quantitative data are provided, so pain intensity is a workflow-structure
+    inference.
+  current_alternative: 开发者通常用终端配合独立编码代理或编辑器内助手，并用 tmux、远程开发或浏览器标签页分别维持会话和上下文。
+  current_alternative_en: Developers typically combine a terminal with a separate coding agent or in-editor
+    assistant, and use tmux, remote development, or browser tabs to keep sessions and context alive separately.
+  usage_reason: 推断：tern 把 shell、omp 和浏览器面板放入守护进程并跨 Mac、iOS 与 WebGPU 标签页实时共享，减少关闭窗口后重建会话、在设备间复制路径和上下文的动作，因此频繁切换项目或设备的开发者会在需要连续会话时选择它。
+  usage_reason_en: 'Inference: tern keeps shells, omp, and browser panes in a daemon shared live across
+    Mac, iOS, and a WebGPU tab, reducing the need to rebuild sessions after closing a window and to copy
+    paths and context between devices; developers who switch projects or devices frequently would choose
+    it when they need continuous sessions.'

@@ -471,3 +471,45 @@
   usage_reason_en: 'Inference: users might choose it to avoid picking and wiring bots, MCP servers and
     risk checklists one by one, but the repo shows no complete signal-to-order delivery chain and no reduction
     of a specific step or verifiable outcome versus the old approach.'
+- id: req-full-ai-trading-desk-2026-12-24
+  project_slug: ai-trading-desk
+  level: full
+  reviewed_at: '2026-12-24T03:09:19Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图让个人交易者把模型、机器人、MCP 服务器与风控清单拼成交易链路，但公开材料只有组件清单与星标，未说明具体痛点、发生频率与不采用代价，属于功能拼盘而非可核对的用户任务。
+    evidence_ids:
+    - ev-ae209028430db5dd
+    - ev-307f4c4b278f1d73
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该仓库的 README、issue 与 discussion，确认是否有用户报告实际部署的交易链路、所用模型与风控执行方式。
+  market: ''
+  job: 个人交易者或小型量化团队在准备把 AI 信号接入实盘时，需要把模型、交易机器人、MCP 服务器、提示词与风控清单拼成一条从信号生成到下单的链路，并自行选择模型完成部署。
+  job_en: Retail traders or small quant teams preparing to connect AI signals to live trading must assemble
+    models, trading bots, MCP servers, prompts and risk checklists into a signal-to-order pipeline, choosing
+    their own model to deploy.
+  pain: 公开材料只列出组件清单，未说明用户当前在信号生成、下单执行或风控环节遇到的具体摩擦、发生频率与不采用代价；仓库描述本身不能证明痛点强度。
+  pain_en: Public materials only list components and do not show the specific friction, frequency or cost
+    of leaving the problem unsolved in signal generation, order execution or risk control; the repo description
+    alone cannot prove pain intensity.
+  current_alternative: 公开材料未说明用户目前如何完成这项工作，也未说明它实际替代了哪些旧做法（如自建脚本、现成交易平台或开源机器人）。
+  current_alternative_en: Public materials do not show how users complete this job today or which existing
+    approaches (self-built scripts, trading platforms, open-source bots) it replaces.
+  usage_reason: 推断：仓库把分散的机器人、MCP 服务器与风控清单收进一个仓库，可能减少用户逐个寻找和拼装组件的一步；但材料未说明交付链路是否完整、是否可确定运行，因此选择理由尚不成立。
+  usage_reason_en: 'Inference: bundling bots, MCP servers and risk checklists into one repo may save users
+    the step of finding and stitching components individually; but materials do not show whether the pipeline
+    is complete or reliably runnable, so the reason to choose it is not yet established.'

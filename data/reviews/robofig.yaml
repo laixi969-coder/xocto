@@ -352,3 +352,45 @@
     gallery, skipping the step of opening PDFs one by one, so researchers preparing submissions might
     use it to find references before designing Figure 1; however, public materials show no user feedback
     or cases supporting this choice.'
+- id: req-full-robofig-2026-12-24
+  project_slug: robofig
+  level: full
+  reviewed_at: '2026-12-24T03:14:39Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它解决研究者撰写论文时参考顶会首图设计的需求，但公开材料只说明首图值得研究，未证明逐篇翻找是刚性痛点或不采用会损失什么；首图参考更像可选灵感，缺少也行，故价值刚性不足。
+    evidence_ids:
+    - ev-e415392ab3c1fb1b
+    - ev-716fbb5f5f7880cd
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 RoboFig 仓库的 issue、discussion 与 README 更新，查找研究者关于首图检索、标签质量或实际使用的公开反馈，并核对图库覆盖范围与提取准确率说明。
+  market: ''
+  job: 机器人与图形学研究者撰写投稿论文时，需要处理顶会论文的 Figure 1 首图，完成“找到清晰有吸引力的首图设计参考”这一任务。
+  job_en: Robotics and graphics researchers writing a submission need to work with top-venue Figure 1
+    teaser images to find clear, attractive first-figure design references.
+  pain: 公开材料只说明首图值得研究，未提供研究者抱怨逐篇翻找、比较首图困难或首图质量影响投稿结果的证据；痛点强度无法从现有事实确认。
+  pain_en: Public materials only say first figures are worth studying; they provide no evidence that researchers
+    complain about paper-by-paper searching, difficult comparison, or first-figure quality affecting submission
+    outcomes, so pain intensity is unconfirmed.
+  current_alternative: 研究者通常直接浏览目标顶会论文 PDF 或项目主页中的首图，也可用 Google Scholar、arXiv 或会议论文集按主题检索；RoboFig 未说明相较这些旧做法减少了哪一步。
+  current_alternative_en: Researchers typically browse first figures directly in target-venue paper PDFs
+    or project pages, and can search by topic via Google Scholar, arXiv, or conference proceedings; RoboFig
+    does not state which step it removes relative to these practices.
+  usage_reason: 推断：自动提取并打标签可让研究者按主题浏览首图，省去逐篇打开 PDF 的步骤；但首图参考并非投稿必需环节，且缺少用户反馈证明该省步足以促成采用，因此选择理由偏弱。
+  usage_reason_en: 'Inference: automatic extraction and tagging could let researchers browse first figures
+    by topic without opening PDFs one by one; however, first-figure references are not a required submission
+    step and no user feedback shows this saving drives adoption, so the reason to choose it is weak.'

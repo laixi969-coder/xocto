@@ -335,3 +335,52 @@
     figures and tables directly, reducing manual switching and item-by-item adjustment between plotting
     scripts, spreadsheets and LaTeX typesetting; researchers who need multiple paper-figure versions quickly
     would choose it.'
+- id: req-full-paperdraw-2026-12-24
+  project_slug: paperdraw
+  level: full
+  reviewed_at: '2026-12-24T03:14:01Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决科研人员把实验数据转成论文图表与表格的需求，痛点是绘图脚本、表格软件与 LaTeX 排版间反复手工切换；仓库说明覆盖 Figure 1、实验图、实验表与附录，交付闭环可还原，属工作流结构推理，尚无用户抱怨或采用数据。
+    evidence_ids:
+    - ev-464a1e245b30049c
+    - ev-59753cd0cec5ddbf
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 1,054 增至 1,144，只说明开发者关注度，不能证明科研团队采用、投稿使用或重复使用；公开材料缺少用户评价、客户案例或 issue 讨论。
+    evidence_ids:
+    - ev-92b54d69e7c942a9
+    - ev-4bbf62a4ee094d89
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未披露定价或付费路径；可能由实验室按稿件或图表服务付费，但这是推断而非已验证事实。
+    evidence_ids:
+    - ev-59753cd0cec5ddbf
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明生成图表的数据准确性、期刊格式兼容性、输入格式与人工校对边界，承诺能否确定性交付仍缺公开依据。
+    evidence_ids:
+    - ev-464a1e245b30049c
+  next_validation: 收集 PaperDraw 仓库 README 与 issue/discussion 中的示例输出，核验输入数据格式、生成图表的准确性及人工校对步骤。
+  market: ''
+  job: 科研人员在撰写 LaTeX 论文时，把实验数据交给 Claude Code、Codex 等编码代理，由代理操作 PaperDraw 生成 Figure 1、实验图、实验表和附录图表，以完成可投稿稿件。
+  job_en: Researchers writing a LaTeX paper hand experimental data to coding agents such as Claude Code
+    or Codex, which operate PaperDraw to produce Figure 1, experiment figures, experiment tables and appendix
+    graphics, so the manuscript can be submitted.
+  pain: 论文图表需要反复调整数据、样式与排版，科研人员通常在绘图脚本、表格软件和 LaTeX 排版之间手工切换；公开材料只说明产品覆盖这些图表类型，未提供用户抱怨或采用数据，痛点强度属工作流结构推理。
+  pain_en: Paper figures require repeated adjustment of data, style and layout, and researchers typically
+    switch manually between plotting scripts, spreadsheet software and LaTeX typesetting; public material
+    only states which figure types the product covers, with no user complaints or adoption data, so pain
+    intensity is a workflow-structure inference.
+  current_alternative: 科研人员通常手写 matplotlib 等绘图脚本、用表格软件整理结果，再手工插入 LaTeX 稿件，或请合作者修改图表。
+  current_alternative_en: Researchers typically write plotting scripts such as matplotlib by hand, organize
+    results in spreadsheet software, then insert figures into the LaTeX manuscript manually, or ask collaborators
+    to revise them.
+  usage_reason: 推断：相较手写脚本再手工插入稿件，PaperDraw 让编码代理直接接收实验数据并输出论文图表与表格，减少在绘图脚本和排版工具之间来回切换的步骤；需要批量产出多版论文图表的科研人员会在这种情况下选择它。
+  usage_reason_en: 'Inference: compared with writing scripts and inserting figures by hand, PaperDraw
+    lets coding agents take experimental data and emit paper figures and tables directly, cutting the
+    back-and-forth between plotting scripts and typesetting tools; researchers who need many figure versions
+    for a paper would choose it in that situation.'

@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-23</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-24</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>切到终端或代理窗口逐条确认请求，或让代理在无人批准时停下等待。</dd></div>
+      <div><dt>替代了什么</dt><dd>切到终端或代理窗口逐条确认请求，或让代理在无人批准时停下等待；也可用远程桌面/其他桌面自动化工具，但同样需要人工确认。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是编码代理从只改代码走向直接操作桌面窗口，人工批准成为新的交互节点。切入可从需要代理操作桌面软件的 Windows 开发者入手，卖点是让批准动作不打断当前窗口；可考虑按席位或企业授权收费，价格未披露。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较切到终端逐条确认，常驻浮窗把会话与批准动作留在当前工作窗口旁，语音“允许”进一步省去点击步骤，因此需要代理操作桌面软件的 Windows 开发者会在多窗口工作时选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集 dsh-skydive-win 仓库的 README 与 issue，核验系统级控制的授权范围、语音批准的安全边界以及是否有用户报告实际使用。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较切到终端逐条确认，dsh-skydive-win 用常驻浮窗把会话和批准动作留在当前工作窗口旁，并以语音“允许”替代点击确认，减少切换窗口这一步；因此需要代理操作桌面软件、又不想离开当前窗口的 Windows 开发者会在多窗口工作时选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集 dsh-skydive-win 仓库的 README 与 issue/discussion，核验系统级控制的授权范围、语音批准的安全边界，以及是否有用户报告实际使用。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>Windows 开发者在自己其他窗口里工作时，通过常驻浮窗查看并批准 DSH 会话发起的鼠标键盘操作或窗口定位请求，让代理在人工确认后继续操作桌面。</p>
-      <p>代理要操作桌面窗口或请求批准时，开发者必须切走当前窗口去处理，打断手头工作；不批准则代理停下等待，任务无法推进。</p>
+      <p>Windows 开发者一边在编辑器、浏览器等其他窗口工作，一边让 DSH 代理在桌面执行鼠标键盘操作或定位窗口；当代理发出操作请求时，开发者通过常驻浮窗查看并批准，使代理继续执行。</p>
+      <p>代理操作桌面软件时，人工批准是必须的，但旧做法要求开发者切走当前窗口去终端或代理窗口逐条确认，否则代理只能停下等待，工作流被打断。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决代理操作桌面窗口时人工批准打断当前工作的痛点，旧做法是切到终端逐条确认或让代理停下等待；这是基于产品能力与任务结构的工作流推理，尚无用户反馈佐证。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较切到终端逐条确认，常驻浮窗把会话与批准动作留在当前工作窗口旁，语音“允许”进一步省去点击步骤，因此需要代理操作桌面软件的 Windows 开发者会在多窗口工作时选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集 dsh-skydive-win 仓库的 README 与 issue，核验系统级控制的授权范围、语音批准的安全边界以及是否有用户报告实际使用。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决代理操作桌面窗口时人工批准打断当前工作的需求：旧做法是切到终端逐条确认或让代理停下等待，不批准则代理无法继续，痛点刚性且交付路径（浮窗查看—批准—代理继续）可确定；此为工作流结构推理，非用户采用证据。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较切到终端逐条确认，dsh-skydive-win 用常驻浮窗把会话和批准动作留在当前工作窗口旁，并以语音“允许”替代点击确认，减少切换窗口这一步；因此需要代理操作桌面软件、又不想离开当前窗口的 Windows 开发者会在多窗口工作时选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集 dsh-skydive-win 仓库的 README 与 issue/discussion，核验系统级控制的授权范围、语音批准的安全边界，以及是否有用户报告实际使用。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,31 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决代理操作桌面窗口时人工批准打断当前工作的痛点，旧做法是切到终端逐条确认或让代理停下等待；这是基于产品能力与任务结构的工作流推理，尚无用户反馈佐证。</p>
+          <p>它解决代理操作桌面窗口时人工批准打断当前工作的需求：旧做法是切到终端逐条确认或让代理停下等待，不批准则代理无法继续，痛点刚性且交付路径（浮窗查看—批准—代理继续）可确定；此为工作流结构推理，非用户采用证据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库有 59 个星标，说明有关注，但没有用户反馈、issue 或采用案例证明开发者已把它用于日常批准流程，共识卡在场景验证一环。</p>
+          <p>仓库星标从 59 增至 98，说明有开发者关注，但公开材料没有用户反馈、issue 讨论或采用案例证明它已进入日常批准流程；关注度不能替代持续使用证据。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/lzx6133-cloud-all/dsh-skydive-win" target="_blank" rel="noopener">dsh-skydive-win · 2026-12-20 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源项目，可能的付费方是使用 DSH 的 Windows 团队或企业授权，但材料未披露任何收费或采购路径，这是判断而非已验证事实。</p>
+          <p>开源插件，可能的付费方是使用 DSH 的 Windows 团队或企业授权，但材料未披露任何收费、赞助或采购路径；这是判断而非已验证事实，不因此否定需求。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>系统级鼠标键盘控制与语音批准涉及权限和安全边界，材料未说明授权范围、误操作防护与人工确认机制，交付确定性仍待核验。</p>
+          <p>系统级鼠标键盘控制与语音“允许”涉及权限范围、误操作防护与人工确认边界，公开材料未说明授权粒度与安全机制，承诺能否确定性交付仍缺证据。</p>
         </article>
       </div>
     </details>
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-23。未发现仅限该覆盖范围。 · 2026-12-23</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-24。未发现仅限该覆盖范围。 · 2026-12-24</p>
       </div>
     </div>
   </section>
@@ -226,7 +229,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1298 个 →
+        AI + 开发 共 1339 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +321,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4399 个案例 · 178 份生意判断</span>
+    <span>4501 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-24</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

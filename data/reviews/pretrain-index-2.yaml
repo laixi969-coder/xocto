@@ -85,3 +85,47 @@
     specs, clusters, and sources into a queryable graph returned via API or MCP, reducing collection and
     verification steps; research and consulting staff who frequently verify pre-training specs would choose
     it.'
+- id: req-full-pretrain-index-2-2026-12-24
+  project_slug: pretrain-index-2
+  level: full
+  reviewed_at: '2026-12-24T03:14:20Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决预训练规格与集群信息分散、需手工搜集核对的问题，结构化图谱加来源可减少整理负担；这是基于产品说明的结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-0459254e417f44c6
+  - gate: consensus
+    status: insufficient
+    reason: 仓库有 1,735 个星标和 460 个分叉，属于关注度信号，没有用户反馈或持续使用证据。
+    evidence_ids:
+    - ev-0459254e417f44c6
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露收费方式，买方可能是研究机构、咨询公司或模型团队，付费路径尚不明确。
+    evidence_ids:
+    - ev-0459254e417f44c6
+  - gate: truth
+    status: insufficient
+    reason: 1,104 个来源的核验方式和更新频率未说明，规格数据是否准确、是否及时更新无法核对。
+    evidence_ids:
+    - ev-0459254e417f44c6
+  next_validation: 收集 pretrain-index 仓库的 issue 或讨论区，查看用户对数据准确性、更新频率和来源核验的反馈。
+  market: ''
+  job: AI 基础设施研究员在评估预训练方案时，需要查阅各实验室的集群规格和来源，并整理成可引用的对比材料。
+  job_en: AI infrastructure researchers evaluating pre-training options need to look up lab cluster specs
+    and sources and compile citable comparisons.
+  pain: 公开材料未直接描述用户痛点；结构推理是预训练规格和集群信息散落在论文、博客和公告中，研究员要逐条搜集、核对来源并手工整理，耗时且容易过时。
+  pain_en: Public materials do not directly describe user pain; structural inference is that pre-training
+    specs and cluster details are scattered across papers, blogs, and announcements, so researchers must
+    collect, verify, and organize them by hand, which is slow and easily outdated.
+  current_alternative: 手动搜索论文和官方公告、维护个人表格或笔记、依赖零散博客汇总。
+  current_alternative_en: Manually searching papers and official announcements, maintaining personal spreadsheets
+    or notes, or relying on scattered blog roundups.
+  usage_reason: 推断：pretrain-index 把规格、集群和来源组织成可查询的图谱并通过 API 或 MCP 返回，研究员不必逐条搜集和手工建表，能直接拿到带来源的对比材料；需要频繁核对预训练规格的研究和咨询人员会因此选择它。
+  usage_reason_en: 'Inference: pretrain-index organizes specs, clusters, and sources into a queryable
+    graph returned via API or MCP, so researchers skip manual collection and table building and get sourced
+    comparisons directly; research and consulting staff who often verify pre-training specs would choose
+    it.'

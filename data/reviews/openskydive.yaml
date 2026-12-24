@@ -263,3 +263,54 @@
     typing, removing step-by-step operation and scripting; its preview-every-click and show-me-before-run
     mechanism lets users check actions before approval, easing misoperation concerns. Developers can connect
     existing agents to the desktop via CLI/MCP without building a screen-reading execution '
+- id: req-full-openskydive-2026-12-24
+  project_slug: openskydive
+  level: full
+  reviewed_at: '2026-12-24T03:13:46Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决跨应用桌面操作需手动切换、复制粘贴的痛点，用语音加本地视觉模型直接执行，旧流程和替代方式可还原，属工作流推理。
+    evidence_ids:
+    - ev-7d3d3942480ebe7a
+    - ev-e38985d034a90933
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品说明与开源仓库描述，缺少用户评价、使用案例或重复使用证据，无法判断是否形成持续采用。
+    evidence_ids:
+    - ev-e38985d034a90933
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径；可能来自企业内网部署或支持服务，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-21c5c792a564212b
+  - gate: truth
+    status: insufficient
+    reason: 本地视觉模型执行点击输入存在误操作风险，材料未说明人工确认、权限边界与失败回退机制。
+    evidence_ids:
+    - ev-7d3d3942480ebe7a
+  next_validation: 收集 openskydive 仓库的 issue、讨论或 README 中的演示与权限说明，核验其实际支持的任务范围、人工确认机制与用户反馈。
+  market: ''
+  job: macOS 用户在需要跨应用操作桌面时，用语音或文字下达任务，由本地视觉模型识别屏幕并执行点击、输入等步骤，完成原本需手动切换窗口的工作；开发者则通过 CLI/MCP 把 Codex、Claude
+    Code 等代理接入桌面，让代理读取屏幕并执行本地任务。
+  job_en: macOS users issue voice or text tasks for cross-application desktop work, with local vision
+    models reading the screen and performing clicks and typing to finish tasks that previously required
+    manual window switching; developers connect Codex, Claude Code and other agents to desktop actions
+    via CLI/MCP so agents can read the screen and execute local tasks.
+  pain: 跨应用重复操作需要人手动切换窗口、复制粘贴和逐项点击，步骤琐碎且容易出错；把 AI 代理接到真实桌面又缺少现成的读屏与执行通道。
+  pain_en: Repetitive cross-app work requires manual window switching, copy-paste and item-by-item clicking,
+    which is tedious and error-prone; connecting AI agents to a real desktop lacks a ready screen-reading
+    and execution channel.
+  current_alternative: 用户目前靠手动操作、系统快捷键或 AppleScript 等脚本自动化；代理接入桌面则需自行拼装截图、坐标点击等工具链。
+  current_alternative_en: Users currently rely on manual operation, system shortcuts or scripts such as
+    AppleScript; connecting agents to the desktop requires assembling screenshot and coordinate-click
+    toolchains by hand.
+  usage_reason: 推断：相较手动切换窗口或写脚本，openskydive 让用户用一句话描述目标，由本地视觉模型直接读屏并执行点击输入，省去逐步操作和脚本编写；开发者则可通过 CLI/MCP
+    把已有代理接到桌面，不必自建读屏执行层。因此，频繁做跨应用搬运的 macOS 用户和想让代理操作本地软件的开发者会在这些情况下选择它。
+  usage_reason_en: 'Inference: compared with manual window switching or writing scripts, openskydive lets
+    users state a goal in one sentence while local vision models read the screen and perform clicks and
+    typing, removing step-by-step operation and scripting; developers can connect existing agents to the
+    desktop via CLI/MCP without building a screen-reading execution layer. So macOS users doing frequent
+    cross-app work and developers wanting agents to operate local software would choose it in th'

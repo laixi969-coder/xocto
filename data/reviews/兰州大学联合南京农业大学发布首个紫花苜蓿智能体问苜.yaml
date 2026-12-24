@@ -40,3 +40,49 @@
   usage_reason_en: 'Inference: compared with waiting for agronomy stations or using general search, a
     crop-specific agent can give targeted answers on alfalfa problems, cutting lookup and waiting steps;
     growers may choose it when facing concrete field issues.'
+- id: req-full-兰州大学联合南京农业大学发布首个紫花苜蓿智能体问苜-2026-12-24
+  project_slug: 兰州大学联合南京农业大学发布首个紫花苜蓿智能体问苜
+  level: full
+  reviewed_at: '2026-12-24T03:16:33Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决苜蓿种植户在田间获取病虫害与栽培针对性答复的需求，痛点在于知识分散、专家答复不及时；旧替代为农技站、专家电话与通用搜索。此为基于作物专用问答定位的工作流结构推理，尚无用户抱怨或案例佐证。
+    evidence_ids:
+    - ev-87535d732e575464
+  - gate: consensus
+    status: insufficient
+    reason: 仅有高校联合发布“问苜”的新闻，未见种植户或农技人员的实际使用、评价与持续采用记录，无法判断共识是否形成。
+    evidence_ids:
+    - ev-87535d732e575464
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价与买方；推断可能由合作社、农技站或高校项目采购，但这是判断而非已验证事实，付费路径仍不清晰。
+    evidence_ids:
+    - ev-87535d732e575464
+  - gate: truth
+    status: insufficient
+    reason: 发布消息未说明答案准确性、知识数据来源与人工核对边界，交付确定性无法从公开材料确认。
+    evidence_ids:
+    - ev-87535d732e575464
+  next_validation: 追踪 问苜 的官网定价、客户案例、公开部署文档及 issue/discussion。
+  market: ''
+  job: 苜蓿种植户或农技人员在田间管理阶段，面对品种选择、病虫害识别与栽培管理问题，需要把零散资料和现场情况转成可执行的种植答复。
+  job_en: Alfalfa growers or agronomists in field management need to turn scattered materials and field
+    conditions into actionable answers on variety choice, pest identification and cultivation practice.
+  pain: 公开材料仅确认“问苜”作为紫花苜蓿专用智能体发布；苜蓿病虫害与栽培知识分散在农技手册和专家经验中，田间遇到具体问题时难以及时获得针对性答复，这是基于作物专用问答定位的结构推理，尚无种植户抱怨或案例佐证。
+  pain_en: Public material only confirms the launch of Wenmu as an alfalfa-specific agent; alfalfa pest
+    and cultivation knowledge is scattered across manuals and expert experience, so timely targeted answers
+    are hard to get in the field. This is a structural inference from the crop-specific Q&A positioning,
+    with no grower complaints or cases yet.
+  current_alternative: 种植户通常依靠农技站咨询、专家电话、农技手册与通用搜索，再自行判断；公开材料未描述“问苜”发布前用户的具体绕过方式。
+  current_alternative_en: Growers typically rely on agronomy stations, expert phone calls, manuals and
+    general search, then judge for themselves; public material does not describe the specific workaround
+    before Wenmu launched.
+  usage_reason: 推断：相较等待农技站答复或翻阅手册、通用搜索，作物专用智能体可围绕苜蓿问题直接给出针对性解答，减少查找与等待步骤，种植户在田间遇到具体问题时更可能选择它；该动机尚无用户反馈支持。
+  usage_reason_en: 'Inference: compared with waiting for agronomy stations or paging through manuals and
+    general search, a crop-specific agent can give targeted answers on alfalfa problems, cutting lookup
+    and waiting steps; growers may choose it when facing concrete field issues. This motive is not yet
+    supported by user feedback.'

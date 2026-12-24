@@ -40,3 +40,49 @@
   usage_reason_en: 'Inference: if the assistant can read local files directly and reuse templates, users
     avoid repeated uploads and prompt rewriting, making it more attractive to desktop users who process
     similar documents frequently.'
+- id: req-full-mentat-ai-2026-12-24
+  project_slug: mentat-ai
+  level: full
+  reviewed_at: '2026-12-24T03:12:59Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决本地文件反复上传与提示重写的问题，痛点具体；但文件类型与模型切换细节未披露。
+    evidence_ids:
+    - ev-24712faaaf04b0f2
+  - gate: consensus
+    status: insufficient
+    reason: 仅有项目页描述和仓库关注数，没有用户反馈或采用证据。
+    evidence_ids:
+    - ev-24712faaaf04b0f2
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露付费路径或商业支持方式。
+    evidence_ids:
+    - ev-24712faaaf04b0f2
+  - gate: truth
+    status: insufficient
+    reason: 本地文件读取涉及隐私与权限边界，材料未说明如何处理。
+    evidence_ids:
+    - ev-24712faaaf04b0f2
+  next_validation: 收集 mentat-ai 仓库文档或 issue，确认其支持的文件类型、模型切换方式与本地数据处理说明。
+  market: ''
+  job: Windows 桌面用户在本地处理文档或代码时，需要让 AI 助手直接读取本地文件上下文，并用固定模板反复完成同类提问或内容整理。
+  job_en: Windows desktop users working on local documents or code need an AI assistant to read local
+    file context directly and reuse fixed templates for repeated questions or content organization.
+  pain: 公开材料只说明产品具备本地文件上下文与可复用提示模板，未披露用户抱怨；从工作流结构推断，网页聊天工具处理本地文件需反复上传或复制粘贴，常用提示每次重写，这是具体但未被用户反馈证实的负担。
+  pain_en: Public materials only state the product offers local file context and reusable prompt templates,
+    with no user complaints disclosed; by workflow inference, web chat tools require repeated uploads
+    or copy-pasting for local files and prompt rewriting each time, a concrete burden not yet confirmed
+    by user feedback.
+  current_alternative: 网页版聊天助手配合手动上传或复制粘贴文件，或本地脚本调用模型接口；这些替代方式在公开材料中未被直接描述，属结构推断。
+  current_alternative_en: Web chat assistants with manual upload or copy-paste of files, or local scripts
+    calling model APIs; these alternatives are not directly described in public materials and are inferred
+    from workflow structure.
+  usage_reason: 推断：相较网页聊天需先上传或粘贴文件、再重写提示，该产品通过直接读取本地文件上下文并调用已保存模板，省去上传与重写两步，因此频繁处理同类本地文档的 Windows 用户会在重复任务中选择它；尚无用户反馈证实该动机。
+  usage_reason_en: 'Inference: compared with web chat requiring upload or paste plus prompt rewriting,
+    the product reads local file context directly and invokes saved templates, removing the upload and
+    rewrite steps, so Windows users handling similar local documents repeatedly would choose it; no user
+    feedback yet confirms this motive.'

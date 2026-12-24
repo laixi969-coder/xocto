@@ -40,3 +40,45 @@
   usage_reason_en: 'Inference: the site consolidates records from about 170 sources in one place, removing
     the step of checking each source; however, the material does not say whether it filters by a user''s
     dependencies or assesses impact, so whether it replaces manual triage is unclear.'
+- id: req-full-singularityrecord-2026-12-24
+  project_slug: singularityrecord
+  level: full
+  reviewed_at: '2026-12-24T03:14:56Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决安全与运维人员从大量分散来源中查找 AI 服务中断、泄露和漏洞记录的需求，人工逐站巡检有漏报和耗时痛点。
+    evidence_ids:
+    - ev-514b5e8a6c66d0a9
+  - gate: consensus
+    status: insufficient
+    reason: 仅有官网一句来源数量说明，未看到安全团队持续使用或将其纳入监控流程的证据。
+    evidence_ids:
+    - ev-514b5e8a6c66d0a9
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、订阅方式或企业采购路径；可能的买方是企业安全与运维团队，但这是推断。
+    evidence_ids:
+    - ev-514b5e8a6c66d0a9
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明 AI 如何筛选和分级记录，也未说明是否提供影响判断或告警，交付确定性无法核对。
+    evidence_ids:
+    - ev-514b5e8a6c66d0a9
+  next_validation: 收集该站公开的订阅或定价页面，以及是否提供按用户依赖过滤、影响分级或告警的说明。
+  market: ''
+  job: 安全与运维人员在 AI 服务发生中断、泄露或漏洞公告时，需要从大量来源中找出与自身所用服务相关的记录，并判断是否需要处置。
+  job_en: When an AI service suffers an outage, breach or vulnerability advisory, security and operations
+    staff need to find records relevant to the services they use and decide whether action is required.
+  pain: 相关公告分散在约 170 个来源，人工逐站查看容易漏掉与自身依赖相关的条目，也难以快速判断影响范围。
+  pain_en: Relevant advisories are scattered across about 170 sources; checking each site manually risks
+    missing items tied to one's own dependencies and makes impact assessment slow.
+  current_alternative: 目前通常靠人工订阅厂商状态页、安全公告邮件和社区讨论，再自行整理成清单。
+  current_alternative_en: The current alternative is manually following vendor status pages, security
+    mailing lists and community discussions, then compiling a list by hand.
+  usage_reason: 推断：该站把约 170 个来源的记录集中到一处，用户可少做逐站巡检这一步；但材料未说明是否按用户依赖过滤或给出影响判断，因此是否足以替代人工整理仍不明确。
+  usage_reason_en: 'Inference: the site consolidates records from about 170 sources in one place, removing
+    the step of checking each source; however, the material does not say whether it filters by a user''s
+    dependencies or assesses impact, so whether it replaces manual triage is unclear.'

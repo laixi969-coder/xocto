@@ -180,3 +180,49 @@
     read the model directly and perform modeling or documentation actions, reducing switching between
     the software interface and exported files; BIM teams handling frequent model reviews or documentation
     are more likely to choose it.'
+- id: req-full-bimproxy-mcp-2026-12-24
+  project_slug: bimproxy-mcp
+  level: full
+  reviewed_at: '2026-12-24T03:09:59Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 BIM 工程师在 Revit 中读取模型、修改模型和整理文档的重复劳动，旧流程依赖手工查询与导出，结构上成立。
+    evidence_ids:
+    - ev-6181b09bf3c347de
+  - gate: consensus
+    status: insufficient
+    reason: 仅有开源仓库关注度，缺少建筑团队采用、用户反馈或客户案例，尚不能判断共识强度。
+    evidence_ids:
+    - ev-6181b09bf3c347de
+  - gate: model
+    status: insufficient
+    reason: 项目以 Apache-2.0 免费开源，未披露付费路径或商业交付方式；开源维护与商业服务如何收费尚不明确。
+    evidence_ids:
+    - ev-6181b09bf3c347de
+  - gate: truth
+    status: insufficient
+    reason: 默认匿名化是积极信号，但缺少模型修改权限、人工确认边界和实际交付结果的公开说明。
+    evidence_ids:
+    - ev-6181b09bf3c347de
+  next_validation: 收集 bimproxy-mcp 官方文档或仓库 issue 中关于 Revit 模型修改权限、人工确认流程和实际文档交付的公开说明。
+  market: ''
+  job: 建筑信息模型工程师在修改或审查 Autodesk Revit 模型时，需要让 AI 助手直接读取模型构件与参数、执行建模操作并生成审查或变更文档，以完成模型核对与交付。
+  job_en: When editing or reviewing an Autodesk Revit model, BIM engineers need an AI assistant to read
+    model components and parameters, perform modeling actions and generate review or change documentation
+    to complete model checking and delivery.
+  pain: 公开材料只说明产品可读取、建模和生成文档，未直接描述用户痛点；按工作流结构推理，Revit 模型信息分散在软件界面与导出文件中，工程师需手工查找构件、整理变更并编写文档，重复且易遗漏。
+  pain_en: Public materials only state that the product can read, model and document; by workflow inference,
+    Revit model information is scattered across the software interface and exported files, so engineers
+    manually locate components, collate changes and write documentation, which is repetitive and error-prone.
+  current_alternative: 工程师通常在 Revit 内手工查询和修改模型，再导出表格或截图整理文档，或使用脚本处理部分重复步骤。
+  current_alternative_en: Engineers typically query and edit models manually in Revit, then export tables
+    or screenshots to compile documentation, or use scripts for some repetitive steps.
+  usage_reason: 推断：相较手工查询和导出，bimproxy-mcp 让 AI 助手直接读取模型并执行建模或文档动作，减少在软件界面与导出文件之间来回切换的步骤；需要处理大量模型审查或文档整理的
+    BIM 团队更可能选择它。
+  usage_reason_en: 'Inference: compared with manual querying and exporting, bimproxy-mcp lets an AI assistant
+    read the model directly and perform modeling or documentation actions, reducing switching between
+    the software interface and exported files; BIM teams handling frequent model reviews or documentation
+    are more likely to choose it.'

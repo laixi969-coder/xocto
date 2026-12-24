@@ -465,3 +465,55 @@
     and GLB/OBJ/STL export, removing the steps of launching Blender, configuring a GPU, or calling an
     image-generation service and converting to mesh; teams needing agent-autonomous static asset production
     without GPUs would choose it.'
+- id: req-full-geomeshy-2026-12-24
+  project_slug: geomeshy
+  level: full
+  reviewed_at: '2026-12-24T03:11:56Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 AI 代理在无 Blender、无 GPU、无图像生成服务时产出可导入引擎的静态 3D 网格的需求；公开材料说明旧流程依赖这些工具，不解决则代理无法自动完成网格交付。这是基于产品输入—动作—交付闭环的工作流结构推理，尚无用户痛点或采用数据。
+    evidence_ids:
+    - ev-503862472cad32d0
+    - ev-bdf275965928ed52
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库有 254→265 星标，说明开发者社区注意到该项目，但星标只反映关注度，不能证明目标用户持续使用或形成工作流共识；缺少 issue、讨论或客户案例说明谁在何种场景采用。
+    evidence_ids:
+    - ev-f82c1197cc50f3d0
+    - ev-40d2591edf8fee09
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或收入路径；作为开源项目，可能的付费方是游戏团队、工具平台或赞助方，但这只是判断而非已验证事实，缺少采购或付费证据。
+    evidence_ids:
+    - ev-503862472cad32d0
+  - gate: truth
+    status: insufficient
+    reason: 公开说明称支持几何检查与 GLB/OBJ/STL 导出，但缺少可复现的引擎兼容性测试、网格质量结果或人工边界说明，无法确认交付能否稳定发生。
+    evidence_ids:
+    - ev-503862472cad32d0
+    - ev-bdf275965928ed52
+  next_validation: 追踪 GeoMeshy 公开代码仓库 仓库的 issue、discussion 与 release 记录，确认是否有游戏团队报告实际导入引擎的网格产出、替代的旧流程及可复现的兼容性结果。
+  market: ''
+  job: 游戏开发团队中的 3D 资产制作者或使用 AI 代理的开发者，在需要快速产出可导入引擎的静态道具、建筑、地形等网格模型且手边没有 Blender/GPU 或图像生成服务时，用代码描述并生成可直接导出的
+    GLB/OBJ/STL 网格。
+  job_en: A 3D asset producer or developer using AI agents in a game team needs to quickly produce engine-importable
+    static props, buildings, or terrain meshes when Blender, a GPU, or image-generation services are unavailable,
+    by describing and generating meshes as code with GLB/OBJ/STL export.
+  pain: 公开材料显示传统 3D 资产制作依赖 Blender、GPU 或图像生成服务，AI 代理难以直接操作这些工具；不解决则代理无法在无图形环境或受限环境中完成网格产出，需要人工介入建模或转换。
+  pain_en: Public materials show traditional 3D asset production depends on Blender, GPUs, or image-generation
+    services that AI agents cannot directly operate; without a solution, agents cannot produce meshes
+    in headless or constrained environments and require manual modeling or conversion.
+  current_alternative: 当前替代方式是人工使用 Blender 建模、调用图像/3D 生成服务，或由开发者手写脚本导出网格；公开材料未说明这些替代方式的具体使用频率与成本。
+  current_alternative_en: Current alternatives are manual modeling in Blender, calling image/3D generation
+    services, or developers hand-writing scripts to export meshes; public materials do not specify their
+    frequency or cost.
+  usage_reason: 推断：相较旧做法，GeoMeshy 让 AI 代理直接编写声明式或 Rhai 代码，由 Rust 几何引擎在 CPU 上完成固定视角渲染、几何检查并导出 GLB/OBJ/STL，省去打开
+    Blender、配置 GPU 或调用图像生成服务这一步；需要在无图形环境或由代理自动产出静态网格的开发者会因此选择它。
+  usage_reason_en: 'Inference: compared with old approaches, GeoMeshy lets AI agents write declarative
+    or Rhai code directly, with a Rust geometry engine performing fixed-view CPU renders, geometry checks,
+    and GLB/OBJ/STL export, removing the step of opening Blender, configuring a GPU, or calling image-generation
+    services; developers needing headless or agent-driven static mesh output would choose it for this
+    reason.'

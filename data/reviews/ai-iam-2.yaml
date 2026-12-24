@@ -139,3 +139,54 @@
     and gateway call auditing under one rule set, security engineers can avoid manual cross-system authorization
     and per-call after-the-fact investigation when connecting agents to internal APIs, so they would choose
     it when agents need access to internal APIs or MCP tools; actual results lack customer-case support.'
+- id: req-full-ai-iam-2-2026-12-24
+  project_slug: ai-iam-2
+  level: full
+  reviewed_at: '2026-12-24T03:08:56Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决代理接入内部 API 时的身份、权限与调用审计问题；代理复用人工账号或静态密钥会让权限范围与追责难以统一，属工作流结构推理，交付细节仍待核验。
+    evidence_ids:
+    - ev-4a906b3280b9696e
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库描述与星标数（839→807→857），属关注度而非采用证据；缺少企业部署案例、issue 讨论或用户反馈，无法证明持续使用。
+    evidence_ids:
+    - ev-4a906b3280b9696e
+    - ev-2511f39f2fe6b312
+    - ev-a43313d60fcb31c5
+  - gate: model
+    status: insufficient
+    reason: 开源项目可能通过企业支持或托管服务收费，但材料未披露定价、买方或商业交付方式；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-4a906b3280b9696e
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明令牌交换、密钥管理与网关审计的实际部署方式，也未说明高风险调用的审批与人工边界，承诺能否确定性交付尚不清楚。
+    evidence_ids:
+    - ev-4a906b3280b9696e
+  next_validation: 收集 AI-IAM 仓库的部署文档、README 与 issue/discussion，核验代理身份、令牌交换、网关审计及人工审批的实际交付方式。
+  market: ''
+  job: 企业平台或安全工程师在把 AI 代理接入内部 API 与 MCP 工具时，需要为代理分配可核验的身份、限定角色权限、配置网关访问规则，并留下可审计的调用记录。
+  job_en: Enterprise platform or security engineers, when connecting AI agents to internal APIs and MCP
+    tools, must give agents verifiable identities, scope role permissions, configure gateway access rules,
+    and keep auditable call records.
+  pain: 公开材料只给出项目定位（OIDC/JWT、令牌交换、sk_live 密钥、APISIX 与 MCP 网关），据此推断：代理若沿用人工账号或静态密钥，权限范围、令牌交换与调用审计难以统一，事后追责缺少依据；这是工作流结构推理，不是用户反馈。
+  pain_en: 'Public material only states the project''s positioning (OIDC/JWT, token exchange, sk_live
+    keys, APISIX and MCP gateway); inferred from that: if agents reuse human accounts or static keys,
+    permission scope, token exchange and call auditing are hard to unify and after-the-fact accountability
+    lacks a basis. This is workflow-structural inference, not user feedback.'
+  current_alternative: 企业通常用现有身份提供商、API 网关与人工审批分别管理人类账号和代理调用，代理身份往往靠共享密钥或人工登记；候选材料未说明这些旧做法在代理场景下的具体缺口。
+  current_alternative_en: Enterprises typically use existing identity providers, API gateways and manual
+    approvals to manage human accounts and agent calls separately, with agent identity often handled via
+    shared keys or manual registration; the candidate does not specify the concrete gaps of these practices
+    for agents.
+  usage_reason: 推断：若产品能把代理身份、角色权限与网关调用审计放进同一套规则，安全工程师在代理接入内部 API 时可省去跨系统手工授权和事后逐条排查，因此会在代理需要访问内部 API 或
+    MCP 工具时选择它；实际效果尚无客户案例支持。
+  usage_reason_en: 'Inference: if the product places agent identity, role permissions and gateway call
+    auditing under one rule set, security engineers can skip cross-system manual authorization and per-call
+    after-the-fact investigation when connecting agents to internal APIs, so they would choose it when
+    agents need access to internal APIs or MCP tools; actual results lack customer-case support.'

@@ -1270,3 +1270,49 @@
     one workspace and preserves memory and task state, removing the re-paste and restatement step on switch;
     developers who frequently change models or tools without wanting to lose progress would choose it
     mid-task. This is structural reasoning, not user feedback.'
+- id: req-full-cindy-2026-12-24
+  project_slug: cindy
+  level: full
+  reviewed_at: '2026-12-24T03:10:29Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“把不同家的写代码助手收进同一工作区，中途换模型，记忆和任务不丢”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 cindy 公开仓库的 issue/discussion 与 README 部署文档，确认跨厂商会话迁移的可复现性及是否出现商业版或定价页。
+  market: ''
+  job: 开发者在同一项目里同时使用多家写代码助手（如不同厂商的 CLI/IDE 代理）时，需要把它们的会话、记忆与任务状态收进一个工作区，并在中途切换模型或工具后继续未完成的编码任务。
+  job_en: Developers using coding assistants from several vendors on the same project need one workspace
+    that holds their sessions, memory and task state, so they can switch models or tools mid-task and
+    resume unfinished coding work.
+  pain: 公开材料只给出产品定位（开源、开箱即用的 AI Agent，把不同家写代码助手收进同一工作区、中途换模型不丢记忆和任务），未提供用户抱怨或案例；从工作流结构推断，痛点是多工具并行时上下文与任务状态分散在各家会话里，切换模型或工具需重新粘贴上下文、重述任务，且单家模型限流或能力不足时无法平滑接续。
+  pain_en: Public materials give only the positioning (an open-source, out-of-the-box agent that puts
+    multiple vendors' coding assistants in one workspace and keeps memory and tasks across model switches),
+    with no user complaints or cases; by workflow inference, the pain is that context and task state scatter
+    across each vendor's session, so switching models or tools forces re-pasting context and restating
+    the task, and a rate-limited or weaker model cannot be smoothly continued.
+  current_alternative: 公开材料未说明现有替代方式；结构上可推断的旧做法是分别在各家助手自己的会话里工作，靠手工复制粘贴上下文、维护自己的笔记或提示词文件来跨工具接续，或干脆锁定单一模型。
+  current_alternative_en: Public materials do not describe current alternatives; structurally inferable
+    old practice is working inside each vendor's own session, manually copying context and keeping personal
+    notes or prompt files to carry work across tools, or simply locking into one model.
+  usage_reason: 推断：相较手工复制上下文或锁定单一模型，产品把多家助手的会话、记忆与任务状态放在同一工作区，切换模型时无需重新粘贴上下文和重述任务，因此同时使用多家编码助手、或受限于单家限流与能力的开发者会在中途换模型时选择它；仓库
+    1,995 收藏、253 复刻只说明开发者关注，不构成持续使用证据。
+  usage_reason_en: 'Inference: versus manually copying context or locking into one model, the product
+    keeps multiple assistants'' sessions, memory and task state in one workspace so a model switch needs
+    no re-pasting or restating; developers running several coding assistants, or constrained by one vendor''s
+    rate limits and capability, would pick it when switching mid-task. The repository''s 1,995 stars and
+    253 forks show developer attention only, not sustained use.'

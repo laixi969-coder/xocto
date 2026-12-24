@@ -40,3 +40,48 @@
   usage_reason_en: 'Inference: if the assistant can be configured in natural language to run cross-tool
     steps autonomously, teams skip building rules one by one and writing scripts, making it more likely
     to be chosen when processes change often; execution reliability and tool coverage are unverified.'
+- id: req-full-superagi-2026-12-24
+  project_slug: superagi
+  level: full
+  reviewed_at: '2026-12-24T03:15:27Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决团队跨工具重复搬运数据的任务，痛点在于人工操作易漏、规则或脚本维护成本高；公开材料仅有产品定位，此为工作流结构推理，非用户口述。
+    evidence_ids:
+    - ev-864ef0dfef5d8ca8
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 89 个仓库星标，属关注度而非采用证据；无客户案例、评价或使用数据，无法判断团队是否认可其自动化效果。
+    evidence_ids:
+    - ev-864ef0dfef5d8ca8
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与付费方；可能按席位或执行量向业务团队收费，但这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-864ef0dfef5d8ca8
+  - gate: truth
+    status: insufficient
+    reason: 未核验其与同名开源项目的区别、支持的工具清单，以及自主执行出错时的人工确认与回滚机制。
+    evidence_ids:
+    - ev-864ef0dfef5d8ca8
+  next_validation: 追踪该项目的官方文档或定价页，确认支持的工具清单、执行失败时的人工确认机制与收费方式。
+  market: ''
+  job: 运营或业务团队在 CRM、表格、工单、消息工具之间反复搬运数据时，需要配置一个能跨工具执行多步流程的助手，把整条流程跑完并交付结果。
+  job_en: Operations or business teams repeatedly moving data across CRM, spreadsheets, ticketing and
+    messaging tools need to configure an assistant that executes multi-step cross-tool workflows end to
+    end and delivers the result.
+  pain: 公开材料只给出产品定位，未提供用户抱怨；按工作流结构推理，跨工具流程靠人工复制粘贴或逐条维护脚本，步骤多、易漏、工具或字段一变就要重配，出错后难以追溯。
+  pain_en: Public materials give only the product positioning, with no user complaints; by workflow inference,
+    cross-tool processes rely on manual copy-paste or hand-maintained scripts, with many steps, easy omissions,
+    and reconfiguration whenever a tool or field changes, plus poor traceability after failures.
+  current_alternative: 团队通常用 Zapier、Make 等规则式自动化按触发器逐条搭建，或由员工手工在工具间操作，复杂分支则写脚本维护。
+  current_alternative_en: Teams typically build rule-based automations trigger by trigger in Zapier or
+    Make, or have staff operate manually across tools, maintaining scripts for complex branches.
+  usage_reason: 推断：若助手能按自然语言描述配置跨工具步骤并自主执行，团队可省去逐条搭建规则和写脚本的步骤，在流程频繁变化、工具组合不固定时更可能选择它；执行可靠性与工具覆盖尚未核验。
+  usage_reason_en: 'Inference: if the assistant can be configured from a natural-language description
+    of cross-tool steps and run autonomously, teams skip building rules one by one and writing scripts,
+    making it more likely to be chosen when processes change often or tool combinations vary; execution
+    reliability and tool coverage are unverified.'

@@ -83,11 +83,11 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-23</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-24</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>安全团队通常用 Nmap、Burp Suite 等扫描与利用工具人工执行各步骤，并手工整理测试报告；公开材料未说明 decepticon 实际替代了哪一步。</dd></div>
+      <div><dt>替代了什么</dt><dd>安全团队通常用 Nmap、Burp Suite 等工具人工执行各步骤，并手工整理测试报告。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是渗透测试从人工逐项执行转向可审查的代理编排；切入可从中小企业的授权安全评估或红队报告环节进入，按项目或报告收费，但需先确认它是否真的替代了人工侦察与验证步骤。</p></dd></div>
@@ -96,15 +96,15 @@
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>安全工程师或红队成员在授权渗透测试中，把目标范围交给 decepticon 执行规划、侦察与验证，并取得可审查的证据链用于报告。</p>
-      <p>公开仓库说明 decepticon 执行侦察、利用、提权、横向移动与 C2 等攻击链；结构推理是：这些步骤在渗透测试中重复且耗时，证据需人工整理成报告，不解决会拖慢测试周期并增加报告遗漏风险。尚无用户反馈佐证。</p>
+      <p>安全工程师或红队成员在获得授权的渗透测试中，把目标范围交给 decepticon，由它执行规划、侦察、利用与验证，并产出可审查的证据链用于测试报告。</p>
+      <p>渗透测试的侦察、利用与验证步骤重复且耗时，证据整理需人工完成；这是基于产品说明的结构推理，尚无用户反馈佐证。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决渗透测试规划、侦察与验证重复耗时、证据需人工整理的痛点，结构上成立；但实际效果未披露。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决授权渗透测试中规划、侦察与验证重复耗时、证据需人工整理的痛点，结构上成立；但实际效果未披露。</p></div>
         <div><span class="field-k">工作流推理</span><p>推断：若 decepticon 能把规划、侦察与验证串成一次可审查的流程并自动留下证据链，安全工程师可省去逐项执行和手工整理证据的步骤，因此会在授权测试中需要快速产出可审查报告时选择它；实际效果仍待核验。</p></div>
         <div><span class="field-k">会改变判断的未知</span><p>收集该仓库的 README 与演示材料，核对其授权范围控制、人工确认环节和证据链输出示例。</p></div>
       </div>
@@ -114,14 +114,14 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决渗透测试规划、侦察与验证重复耗时、证据需人工整理的痛点，结构上成立；但实际效果未披露。</p>
+          <p>它解决授权渗透测试中规划、侦察与验证重复耗时、证据需人工整理的痛点，结构上成立；但实际效果未披露。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库 394 星、7 分叉、1 个未关闭议题，显示关注但缺少用户评价或客户案例说明实际使用。</p>
+          <p>仓库说明显示其定位为自主红队代理，但缺少用户评价或客户案例说明实际使用与持续采用。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -158,7 +158,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-23。未发现仅限该覆盖范围。 · 2026-12-23</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-24。未发现仅限该覆盖范围。 · 2026-12-24</p>
       </div>
     </div>
   </section>
@@ -184,23 +184,28 @@
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://biomklfasery.github.io/decepticon/" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">decepticon</span>
-        <span class="row-desc">开源信息 · 安全工程师或红队成员在授权渗透测试中打开 decepticon，把目标范围交给它执行规划、侦察与验证，最终拿到可审查的证据链用于报告；具体输入、人工确认环节和交付格式仍待核验。</span>
-        <span class="row-tail">2026-12-19</span>
+      <li><a href="https://en.wikipedia.org/wiki/Decepticon" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">en.wikipedia.org</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://tfwiki.net/wiki/Decepticon" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">tfwiki.net</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
       </div></a></li>
       <li><a href="https://github.com/BitterSecurity/Decepticon" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">github.com</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
       </div></a></li>
+      <li><a href="https://biomklfasery.github.io/decepticon/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">decepticon</span>
+        <span class="row-desc">开源信息 · 安全工程师或红队成员在授权渗透测试中打开 decepticon，把目标范围交给它执行规划、侦察与验证，最终拿到可审查的证据链用于报告；具体输入、人工确认环节和交付格式仍待核验。</span>
+        <span class="row-tail">2026-12-19</span>
+      </div></a></li>
       <li><a href="https://en.m.wikipedia.org/wiki/Decepticon" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">en.m.wikipedia.org</span>
-        <span class="row-desc">用户痛点</span>
-        <span class="row-tail"></span>
-      </div></a></li>
-      <li><a href="https://tfwiki.net/wiki/Decepticon" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">tfwiki.net</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
       </div></a></li>
@@ -247,7 +252,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1298 个 →
+        AI + 开发 共 1339 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -339,7 +344,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4399 个案例 · 178 份生意判断</span>
+    <span>4501 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-24</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

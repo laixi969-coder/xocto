@@ -309,3 +309,45 @@
   usage_reason_en: 'Inference: compared with custom scripts, SkydiveKit packages interruptible actions
     and stale-screen checks into a runnable experiment, reducing the work of building a safe demo and
     reproducible debugging environment; it suits teams validating desktop-agent reliability.'
+- id: req-full-skydivekit-2026-12-24
+  project_slug: skydivekit
+  level: full
+  reviewed_at: '2026-12-24T03:14:59Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决桌面代理误操作与调试难复现的问题，但公开材料只有功能描述与“独立实验”自述，没有用户痛点、旧流程失败或不用会失去什么的证据，痛点刚性不足。
+    evidence_ids:
+    - ev-7c6eca6530fcb252
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 SkydiveKit 仓库的 issue、discussion 与 release 说明，核验是否有开发者报告实际使用场景、误操作问题及可中断动作的复现结果。
+  market: ''
+  job: 开发电脑操作代理的工程师在调试或演示桌面任务时，处理界面截图与操作指令，需要让代理执行动作并在屏幕状态变化时安全中断。
+  job_en: Engineers building computer-use agents, while debugging or demonstrating desktop tasks, handle
+    interface screenshots and action instructions and need the agent to act and safely interrupt when
+    screen state changes.
+  pain: 公开材料只说明产品具备可中断动作与过期屏幕检查，未给出用户抱怨、误操作事故或调试复现困难的任何证据；痛点来自功能反推，而非可观察的用户行为。
+  pain_en: Public material only states that the product offers interruptible actions and stale-screen
+    checks; there is no user complaint, misclick incident, or debugging-reproducibility evidence. The
+    pain is inferred from features, not observed user behavior.
+  current_alternative: 开发者通常自写脚本、录制演示或使用通用代理框架；公开材料未说明这些旧做法在何处失败，也未说明 SkydiveKit 相对它们的具体改进。
+  current_alternative_en: Developers typically write their own scripts, record demos, or use general agent
+    frameworks; public material does not show where these fail or what SkydiveKit concretely improves.
+  usage_reason: 推断：相较自写脚本，它把可中断动作与过期屏幕检查封装为可运行实验，减少搭建安全演示环境的步骤；但项目自述为受 OpenAI Skydive 启发的独立实验，缺少用户反馈证明该负担真实存在。
+  usage_reason_en: 'Inference: compared with custom scripts, it packages interruptible actions and stale-screen
+    checks into a runnable experiment, reducing setup work for a safe demo; but the project describes
+    itself as an independent experiment inspired by OpenAI Skydive, with no user feedback showing the
+    burden is real.'

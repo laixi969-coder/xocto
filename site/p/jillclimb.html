@@ -83,30 +83,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-23</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-24</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>开发者通常嵌入 V8、QuickJS 等现成引擎，再自行实现状态序列化、快照或沙箱封装；也可能为规避依赖而限制脚本能力，或干脆不提供脚本扩展。</dd></div>
+      <div><dt>替代了什么</dt><dd>开发者通常嵌入 V8、QuickJS-ng、JavaScriptCore 或 Boa，再自行实现沙箱封装、资源预算与状态序列化；或为规避依赖与 unsafe 风险而限制脚本能力。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是脚本运行时开始把“可回滚的状态快照”和内存安全实现当作卖点，而不只是执行速度。切入可从需要可复现脚本执行的细分场景进入，例如规则引擎、自动化测试或沙箱化插件宿主；卖法可按嵌入授权或托管运行时收费，但公开材料未披露价格。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较自行拼接引擎与快照逻辑，jillclimb 把安全 Rust 实现、无外部依赖和版本化状态快照放在同一运行时里，可省去引入 C/C++ 引擎绑定与自建状态序列化这两步；需要可回滚脚本执行的嵌入式或沙箱开发者会在评估嵌入方案时选择试用它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集 jillclimb 仓库的 README、发布说明与 issue/discussion，核验其嵌入方式、状态快照的保存与恢复行为、JavaScript 兼容范围及性能基准。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较自行拼接引擎与快照逻辑，jillclimb 把 100% 安全 Rust、无外部依赖、燃料与内存预算、版本化快照放在同一运行时里，使脚本在等待中暂停后可按版本恢复，减少集成与状态恢复的工程量；需要可回滚脚本执行的嵌入式或沙箱开发者会因此试用。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 jillclimb 仓库的 README、发布说明与 issue/discussion，核验嵌入方式、版本化快照的恢复行为及与 Boa、QuickJS-ng 的基准结果。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>在嵌入式、沙箱或插件宿主环境中工作的开发者，需要把用户或第三方提供的 JavaScript 脚本嵌入自有程序执行，并在执行前后保存、回滚带版本号的运行状态，以便复现或撤销脚本对宿主状态的影响。</p>
-      <p>公开材料只说明该引擎是 100% 安全 Rust 实现、无外部依赖并支持版本化状态快照；据此推断，现有 V8、QuickJS 等引擎通常需要额外依赖与绑定层，且不原生提供可版本化的状态快照，开发者要自行拼接序列化与恢复逻辑，在需要可复现执行或安全隔离时负担较重。</p>
+      <p>在自有 Rust 进程内嵌入脚本能力的开发者，需要运行不可信 JavaScript 脚本，并在脚本等待或中断前后保存、恢复带版本号的运行状态，以便继续执行或回滚。</p>
+      <p>公开材料显示现有引擎（V8、QuickJS-ng、JavaScriptCore、Boa）在进程内运行不可信脚本时缺少无 unsafe、无外部依赖、带燃料与内存预算及版本化快照的组合；开发者需自行拼接沙箱、预算与状态序列化逻辑，脚本中断后状态难以确定性恢复。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决在嵌入式或沙箱宿主中执行 JavaScript 并保存、回滚版本化状态的需求；公开材料显示其为安全 Rust、无外部依赖且支持版本化快照，旧做法需自行拼接引擎与快照逻辑，痛点具体。此为工作流结构推理，非用户采用证据。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较自行拼接引擎与快照逻辑，jillclimb 把安全 Rust 实现、无外部依赖和版本化状态快照放在同一运行时里，可省去引入 C/C++ 引擎绑定与自建状态序列化这两步；需要可回滚脚本执行的嵌入式或沙箱开发者会在评估嵌入方案时选择试用它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集 jillclimb 仓库的 README、发布说明与 issue/discussion，核验其嵌入方式、状态快照的保存与恢复行为、JavaScript 兼容范围及性能基准。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决在自有进程内运行不可信 JavaScript 并保存、恢复版本化状态的需求；公开材料显示现有引擎缺少无 unsafe、无外部依赖、带预算与快照的组合，开发者需自行拼接沙箱与序列化逻辑，中断后状态难确定性恢复，属工作流结构推理。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较自行拼接引擎与快照逻辑，jillclimb 把 100% 安全 Rust、无外部依赖、燃料与内存预算、版本化快照放在同一运行时里，使脚本在等待中暂停后可按版本恢复，减少集成与状态恢复的工程量；需要可回滚脚本执行的嵌入式或沙箱开发者会因此试用。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 jillclimb 仓库的 README、发布说明与 issue/discussion，核验嵌入方式、版本化快照的恢复行为及与 Boa、QuickJS-ng 的基准结果。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -114,34 +114,28 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决在嵌入式或沙箱宿主中执行 JavaScript 并保存、回滚版本化状态的需求；公开材料显示其为安全 Rust、无外部依赖且支持版本化快照，旧做法需自行拼接引擎与快照逻辑，痛点具体。此为工作流结构推理，非用户采用证据。</p>
-          <div class="gate-links" aria-label="需求证据档">
-            <a href="https://github.com/openai/jillclimb/tree/main/jillclimb" target="_blank" rel="noopener">github.com ↗</a>
-          </div>
+          <p>它解决在自有进程内运行不可信 JavaScript 并保存、恢复版本化状态的需求；公开材料显示现有引擎缺少无 unsafe、无外部依赖、带预算与快照的组合，开发者需自行拼接沙箱与序列化逻辑，中断后状态难确定性恢复，属工作流结构推理。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库约 796 个星标只反映开发者关注度，不能证明已有团队在生产中使用或持续采用；公开材料缺少使用反馈、issue 讨论与客户案例，强场景尚未被外部行为确认。</p>
+          <p>公开材料只有仓库说明与独立博客的构建、暂停与基准对比，未见团队在生产中采用、持续使用或复购的证据；关注与评测不能替代采用信号。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源仓库可能通过嵌入授权、托管运行时或支持服务收费，但公开材料未披露定价、买方或商业路径；这是判断而非已验证事实，且不因此取消真需求判定。</p>
+          <p>项目为开源实验性引擎，公开材料未披露定价、买方或商业路径；可能来自嵌入授权、支持服务或托管运行时，但这是判断而非已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>材料未说明快照的确定性、性能、JavaScript 兼容范围与安全边界，也未给出可复现的嵌入与恢复结果；作为实验性引擎，承诺能否确定性交付仍缺公开证据。</p>
-          <div class="gate-links" aria-label="需求证据档">
-            <a href="https://github.com/openai/jillclimb/tree/main/jillclimb" target="_blank" rel="noopener">github.com ↗</a>
-          </div>
+          <p>材料未给出快照的确定性、跨版本兼容、性能与安全边界的可复现结果，也未说明嵌入与恢复的完整流程，交付确定性仍缺公开核验。</p>
         </article>
       </div>
     </details>
@@ -164,7 +158,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-23。未发现仅限该覆盖范围。 · 2026-12-23</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-24。未发现仅限该覆盖范围。 · 2026-12-24</p>
       </div>
     </div>
   </section>
@@ -190,15 +184,25 @@
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://jillclimb.openai.chatgpt.site/" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">jillclimb</span>
-        <span class="row-desc">开源信息 · 开发者在需要把 JavaScript 脚本嵌入自有程序、又希望避免外部依赖时，可打开 jillclimb 仓库评估这个实验性引擎；它用安全 Rust 实现脚本执行，并支持带版本的状态快照，用户最终拿到可嵌入的运行时与快照能力。具体嵌入流程、性能与交付成熟度仍待核验。</span>
-        <span class="row-tail">2026-12-17</span>
-      </div></a></li>
       <li><a href="https://github.com/openai/jillclimb" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">github.com</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://news.sulat.com/2026/12/22/jillclimb/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">news.sulat.com</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://manadgertech-webdev.blogspot.com/2026/12/openais-jillclimb-runs-untrusted.html" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">manadgertech-webdev.blogspot.com</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://jillclimb.openai.chatgpt.site/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">jillclimb</span>
+        <span class="row-desc">开源信息 · 开发者在需要把 JavaScript 脚本嵌入自有程序、又希望避免外部依赖时，可打开 jillclimb 仓库评估这个实验性引擎；它用安全 Rust 实现脚本执行，并支持带版本的状态快照，用户最终拿到可嵌入的运行时与快照能力。具体嵌入流程、性能与交付成熟度仍待核验。</span>
+        <span class="row-tail">2026-12-17</span>
       </div></a></li>
       <li><a href="https://github.com/openai/jillclimb/tree/main/jillclimb" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">github.com</span>
@@ -243,7 +247,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=%E5%9F%BA%E7%A1%80%E5%B1%82">
-        基础层 共 498 个 →
+        基础层 共 502 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -335,7 +339,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4399 个案例 · 178 份生意判断</span>
+    <span>4501 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-24</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

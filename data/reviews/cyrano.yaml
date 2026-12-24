@@ -86,3 +86,45 @@
     or operating guidance, adult children can skip step-by-step verbal instructions and remote takeover,
     so they would choose it when parents ask for help often; the actual interaction and results still
     need verification.'
+- id: req-full-cyrano-2026-12-24
+  project_slug: cyrano
+  level: full
+  reviewed_at: '2026-12-24T03:10:48Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决子女远程指导父母操作设备的需求，但公开证据全是同名电影与戏剧条目，无任何产品说明、用户痛点或替代行为，连任务与交付都还原不出。
+    evidence_ids:
+    - ev-1b1c393b3fa1aa40
+    - ev-788f0df845100c29
+    - ev-cb12cb35211e5927
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 cyrano 项目官网或仓库 README 与演示材料，核对它实际接收的问题输入、设备接入方式与输出结果。
+  market: ''
+  job: 子女在父母遇到电脑或手机操作问题时，把问题交给 cyrano 协助排查或指导，帮助父母完成操作；但公开材料未说明它接收什么材料、执行什么动作、交付什么结果。
+  job_en: Adult children hand a parent's computer or phone problem to cyrano for troubleshooting or guidance
+    so the parent can complete the task; public materials do not state what it receives, does, or delivers.
+  pain: 公开证据中没有用户反馈、抱怨或案例说明父母设备求助的具体痛点；仅有产品定位摘要，无法确认痛点强度与发生频率。
+  pain_en: No user feedback, complaints, or cases in the public evidence describe the pain of helping
+    parents with device problems; only a positioning summary exists, so pain intensity and frequency cannot
+    be confirmed.
+  current_alternative: 公开材料未记录用户当前如何绕过该问题；摘要暗示电话或远程指导，但无证据支持这是实际替代行为。
+  current_alternative_en: Public materials do not record how users currently work around this problem;
+    the summary hints at phone or remote guidance, but no evidence supports it as actual alternative behavior.
+  usage_reason: 无法说明用户为何会选择它：公开证据未披露 cyrano 的具体交互、设备接入方式或交付结果，无法与旧做法形成可核对的因果对比。
+  usage_reason_en: 'Why users would choose it cannot be explained: public evidence does not disclose cyrano''s
+    interaction, device access, or delivered result, so no verifiable causal contrast with the old approach
+    can be drawn.'

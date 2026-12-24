@@ -494,3 +494,51 @@
     Lumo runs inference on local models, connects internal sources via plugins, and keeps data inside
     the network boundary, removing the sanitize-and-transfer step; that is why data-sensitive teams would
     pick it when AI must touch internal material, with human confirmation still required.'
+- id: req-full-lumo-2026-12-24
+  project_slug: lumo
+  level: full
+  reviewed_at: '2026-12-24T03:12:50Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开证据只证明 Proton Lumo 是零访问加密、无日志的隐私聊天助手，未出现本地多 Agent 协作、插件连接内网工具或私有部署的任何事实；候选摘要描述的工作流与证据指向的产品不一致，无法据此确认开发者任务、痛点与交付闭环。
+    evidence_ids:
+    - ev-d8e91bdec3b55102
+    - ev-b43e341099dd2da5
+    - ev-2711b17e056afe9d
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 lumo 项目官网或代码仓库的部署文档与 issue/discussion，确认是否存在本地模型、插件连接内网工具和私有部署的可复现说明，以核对候选摘要与公开产品是否一致。
+  market: ''
+  job: 候选摘要描述的是：数据敏感团队的软件工程师或 DevOps 工程师在本机或内网处理代码、日志与内部数据时，用本地模型和插件搭建多 Agent 协作流，交付一套数据不出网络边界的 Agent
+    工作流。但公开证据只指向 Proton 的隐私聊天助手，未出现该工作流场景。
+  job_en: The candidate summary describes software or DevOps engineers in data-sensitive teams building
+    multi-agent workflows on local or intranet machines with local models and plugins, delivering an agent
+    workflow whose data stays inside the network boundary. The public evidence, however, only points to
+    Proton's privacy chat assistant and shows none of this workflow.
+  pain: 公开材料支持的痛点仅是用户不愿让对话被追踪或记录，因此需要零访问加密、无日志的 AI 助手；没有证据显示开发者因数据敏感而无法把 Agent 工作流接入内网工具链，也没有说明不解决该问题的具体代价。
+  pain_en: The only pain supported by public materials is that users do not want conversations tracked
+    or recorded, hence a zero-access encrypted, no-logs AI assistant. There is no evidence that developers
+    are blocked from connecting agent workflows to intranet toolchains because of data sensitivity, nor
+    any stated cost of leaving that unsolved.
+  current_alternative: 公开材料未说明开发者当前如何搭建内网 Agent 工作流；可观察的替代行为只是用户使用 Proton Lumo 这类隐私聊天助手，而非本地多 Agent 编排工具。
+  current_alternative_en: Public materials do not show how developers currently build intranet agent workflows;
+    the only observable alternative behavior is using privacy chat assistants such as Proton Lumo, not
+    local multi-agent orchestration tools.
+  usage_reason: 公开事实只支持用户因零访问加密和无日志政策选择隐私聊天助手；候选摘要所称的本地模型、插件连接外部工具、私有部署与人工确认均无公开证据，无法解释开发者为何会选它替代现有内网编排方案。
+  usage_reason_en: Public facts only support users choosing a privacy chat assistant for its zero-access
+    encryption and no-logs policy. The candidate summary's local models, plugins connecting external tools,
+    private deployment and human confirmation have no public evidence, so it cannot explain why developers
+    would choose it over existing intranet orchestration.

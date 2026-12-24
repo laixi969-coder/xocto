@@ -40,3 +40,50 @@
   usage_reason_en: 'Inference: if the assistant can directly understand driver requests and provide instructions
     or connect services, it could reduce the steps of consulting manuals or waiting for human agents while
     driving; specific capabilities still need verification.'
+- id: req-full-gm-builds-new-onstar-ai-assistant-on-google-gemini-2026-12-24
+  project_slug: gm-builds-new-onstar-ai-assistant-on-google-gemini
+  level: full
+  reviewed_at: '2026-12-24T03:12:03Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决车主在车内处理车辆功能、导航或服务请求的需求；驾驶中不便翻手册、点菜单或等人工客服是结构推理出的痛点，OnStar 现有 24/7 安全、导航与道路救援服务表明该求助场景已被付费接受，但新助手能力范围未公开。
+    evidence_ids:
+    - ev-164969344bc0f7c2
+    - ev-3f811984f5037d38
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有 OnStar 现有服务介绍与订阅计划页，没有新助手的使用反馈、采用数据或持续使用证据；现有 OnStar 用户规模不能归因到该助手。
+    evidence_ids:
+    - ev-164969344bc0f7c2
+    - ev-3f811984f5037d38
+  - gate: model
+    status: insufficient
+    reason: OnStar 计划页显示存在订阅收费，但未披露新助手是否单独定价或包含在现有计划中，付费方与收入路径无法归因到该助手。
+    evidence_ids:
+    - ev-3f811984f5037d38
+  - gate: truth
+    status: insufficient
+    reason: 未公开助手的能力边界、离线可用性、人工转接条件及驾驶场景下的安全限制，无法判断承诺能否确定性交付。
+    evidence_ids:
+    - ev-164969344bc0f7c2
+  next_validation: 收集通用汽车或 OnStar 官方发布页与订阅计划页，核验新助手的功能范围、人工转接条件、安全限制及是否单独定价。
+  market: ''
+  job: 车主在车内遇到车辆功能、导航或服务问题时，向 OnStar 助手提出请求，获取操作指引或服务连接。
+  job_en: Drivers in the car ask the OnStar assistant for help with vehicle functions, navigation, or
+    services and receive instructions or service connections.
+  pain: 公开材料显示 OnStar 提供 24/7 安全、导航与道路救援服务，说明车主在行驶中确有即时求助需求；驾驶中不便查阅手册、逐层翻车载菜单或等待人工客服，是结构推理出的痛点，尚无车主抱怨或反馈直接佐证。
+  pain_en: Public material shows OnStar offers 24/7 safety, navigation, and roadside assistance, indicating
+    drivers do need immediate help on the road; the pain of not being able to consult manuals, dig through
+    in-car menus, or wait for human agents while driving is a structural inference, not yet backed by
+    driver complaints or feedback.
+  current_alternative: 查阅车辆手册、使用车载菜单自行排查，或拨打 OnStar 人工客服/道路救援电话。
+  current_alternative_en: Consulting the vehicle manual, troubleshooting through in-car menus, or calling
+    OnStar human agents or roadside assistance.
+  usage_reason: 推断：若助手能直接理解车主的口语请求并给出操作指引或转接服务，就省去了驾驶中翻手册、逐层点菜单或排队等人工客服的步骤；OnStar 现有 24/7 服务与订阅计划说明这类求助已被付费接受，但新助手的具体能力范围尚未公开。
+  usage_reason_en: 'Inference: if the assistant can understand spoken driver requests and return instructions
+    or connect services, it removes the steps of consulting manuals, navigating menus, or waiting for
+    human agents while driving; OnStar''s existing 24/7 services and paid plans show such help is already
+    accepted, though the new assistant''s exact scope is not yet public.'

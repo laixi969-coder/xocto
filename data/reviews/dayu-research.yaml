@@ -353,3 +353,49 @@
   usage_reason_en: 'Inference: dayu-research uses data contracts to constrain inputs and sources, letting
     AI assist on structured materials and reducing manual transfer and later source tracing; investment
     researchers who repeatedly organize company documents would therefore choose it.'
+- id: req-full-dayu-research-2026-12-24
+  project_slug: dayu-research
+  level: full
+  reviewed_at: '2026-12-24T03:10:50Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决投研资料分散、手工整理耗时以及 AI 结论难追溯的问题，数据契约和 Python 工具指向可复核的研究底稿；这是基于产品说明的工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-c343f3d2b7d25509
+  - gate: consensus
+    status: insufficient
+    reason: 仓库 star 从 77 增至 91 只说明开发者关注度上升，材料没有投研人员评价、客户案例或持续使用证据，无法确认工作流共识。
+    evidence_ids:
+    - ev-c343f3d2b7d25509
+    - ev-0a65c15ac38a0bcb
+  - gate: model
+    status: insufficient
+    reason: 材料未说明定价、付费方或商业交付方式；开源仓库本身不能证明券商、基金或独立研究者会付费，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-c343f3d2b7d25509
+  - gate: truth
+    status: insufficient
+    reason: 数据契约的具体字段、数据来源、AI 分析动作和人工复核边界未在材料中展开，交付确定性仍待核验。
+    evidence_ids:
+    - ev-c343f3d2b7d25509
+  next_validation: 收集 dayu-research 仓库 README 与文档中的示例数据契约、输入数据来源和人工复核流程说明。
+  market: ''
+  job: 投资研究人员在整理某家公司的财报、公告和市场数据时，用 Python 工具与数据契约组织材料，让 AI 辅助形成带来源记录、可供同事复核的研究底稿。
+  job_en: Investment researchers organizing a company's financial statements, filings and market data
+    use Python tools and data contracts to structure materials and let AI assist in producing a source-recorded
+    research draft that colleagues can review.
+  pain: 投研材料分散在公告、财务表和市场数据中，手工整理耗时；直接让 AI 总结又难以追溯来源和计算过程，复核成本高。
+  pain_en: Research materials are scattered across filings, financial statements and market data, making
+    manual organization time-consuming; direct AI summaries are hard to trace to sources and calculations,
+    raising review costs.
+  current_alternative: 研究人员通常用电子表格、脚本和文档手工整理数据，再在聊天工具中让 AI 总结，来源和计算过程需要另行核对。
+  current_alternative_en: Researchers typically organize data manually with spreadsheets, scripts and
+    documents, then ask AI in chat tools to summarize, with sources and calculations checked separately.
+  usage_reason: 推断：dayu-research 用数据契约约束输入格式和来源记录，让 AI 在结构化材料上辅助分析，减少手工搬运数据和事后逐条追溯来源的步骤；需要反复整理公司资料并交付可复核底稿的投研人员会因此选择它。
+  usage_reason_en: 'Inference: dayu-research uses data contracts to constrain input formats and source
+    records, letting AI assist on structured materials and reducing manual data transfer and later source-by-source
+    tracing; investment researchers who repeatedly organize company documents and deliver reviewable drafts
+    would therefore choose it.'

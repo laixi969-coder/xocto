@@ -88,3 +88,48 @@
     workflow and automatically records an evidence chain, security engineers can skip step-by-step execution
     and manual evidence collation, so they would choose it when they need a reviewable report quickly
     in authorized testing; actual results still need verification.'
+- id: req-full-decepticon-2026-12-24
+  project_slug: decepticon
+  level: full
+  reviewed_at: '2026-12-24T03:10:51Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决授权渗透测试中规划、侦察与验证重复耗时、证据需人工整理的痛点，结构上成立；但实际效果未披露。
+    evidence_ids:
+    - ev-4c0822b33d43bb7d
+  - gate: consensus
+    status: insufficient
+    reason: 仓库说明显示其定位为自主红队代理，但缺少用户评价或客户案例说明实际使用与持续采用。
+    evidence_ids:
+    - ev-4c0822b33d43bb7d
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露付费路径；可能由安全团队按项目或支持服务付费，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-4c0822b33d43bb7d
+  - gate: truth
+    status: insufficient
+    reason: 未披露授权边界、人工确认环节与证据链的可审查程度，无法核对确定性交付与安全边界。
+    evidence_ids:
+    - ev-4c0822b33d43bb7d
+  next_validation: 收集该仓库的 README 与演示材料，核对其授权范围控制、人工确认环节和证据链输出示例。
+  market: ''
+  job: 安全工程师或红队成员在获得授权的渗透测试中，把目标范围交给 decepticon，由它执行规划、侦察、利用与验证，并产出可审查的证据链用于测试报告。
+  job_en: Security engineers or red-team members hand an authorized target scope to decepticon to run
+    planning, recon, exploitation and verification, and receive a reviewable evidence chain for the test
+    report.
+  pain: 渗透测试的侦察、利用与验证步骤重复且耗时，证据整理需人工完成；这是基于产品说明的结构推理，尚无用户反馈佐证。
+  pain_en: Recon, exploitation and verification in penetration testing are repetitive and time-consuming,
+    and evidence collation is manual; this is structural inference from the product description, with
+    no user feedback yet.
+  current_alternative: 安全团队通常用 Nmap、Burp Suite 等工具人工执行各步骤，并手工整理测试报告。
+  current_alternative_en: Security teams typically run each step manually with tools such as Nmap and
+    Burp Suite, and compile test reports by hand.
+  usage_reason: 推断：若 decepticon 能把规划、侦察与验证串成一次可审查的流程并自动留下证据链，安全工程师可省去逐项执行和手工整理证据的步骤，因此会在授权测试中需要快速产出可审查报告时选择它；实际效果仍待核验。
+  usage_reason_en: 'Inference: if decepticon chains planning, recon and verification into one reviewable
+    workflow and automatically records an evidence chain, security engineers can skip step-by-step execution
+    and manual evidence collation, so they would choose it when they need a reviewable report quickly
+    in authorized testing; actual results still need verification.'

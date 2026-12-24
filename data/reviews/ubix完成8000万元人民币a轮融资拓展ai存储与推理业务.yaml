@@ -41,3 +41,45 @@
     could reduce the engineering burden of tuning storage and inference clusters themselves; however,
     the material does not describe concrete actions or verifiable outcomes, so the reason to choose it
     is not yet established.'
+- id: req-full-ubix完成8000万元人民币a轮融资拓展ai存储与推理业务-2026-12-24
+  project_slug: ubix完成8000万元人民币a轮融资拓展ai存储与推理业务
+  level: full
+  reviewed_at: '2026-12-24T03:15:58Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决企业部署 AI 推理时的存储与算力供给问题，但公开材料只有融资消息与概括表述，未说明具体工作流、交付物、不采用的后果与现有替代行为，痛点强度无法判断。
+    evidence_ids:
+    - ev-77d635a6584897ba
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 UBIX 官方产品页、客户案例或部署文档，确认其 AI 存储与推理产品的具体形态、部署方式与计费方式。
+  market: ''
+  job: 企业 IT 团队在部署大模型推理时，需要为模型权重、向量数据和推理请求准备存储与算力，并保证推理服务稳定交付；但公开材料未给出具体客户、部署方式或工作流细节。
+  job_en: Enterprise IT teams deploying LLM inference must provision storage and compute for model weights,
+    vector data and inference requests while keeping inference delivery stable; public materials give
+    no customer, deployment model or workflow detail.
+  pain: 公开材料只有融资消息与“AI 存储与推理”的概括表述，未说明推理阶段存储容量、带宽、成本或合规上的具体痛点，也未给出用户抱怨或替代行为证据。
+  pain_en: Public materials contain only a funding headline and the generic phrase 'AI storage and inference';
+    they do not describe specific storage capacity, bandwidth, cost or compliance pain at inference time,
+    nor any user complaint or workaround evidence.
+  current_alternative: 公开材料未显示企业当前用什么方式承载推理存储与算力（公有云对象存储加 GPU 实例、自建集群或存储厂商通用方案均属推测，无引用支持）。
+  current_alternative_en: Public materials do not show what enterprises currently use to host inference
+    storage and compute; public cloud object storage plus GPU instances, self-built clusters or general-purpose
+    storage vendor offerings are speculation without citation.
+  usage_reason: 推断：若 UBIX 能针对推理负载优化存储与算力配比，企业可减少自行调优集群的工程负担；但现有材料未说明其具体动作、交付物或可核对结果，选择理由尚不成立。
+  usage_reason_en: 'Inference: if UBIX optimizes storage-to-compute ratios for inference workloads, enterprises
+    could reduce the engineering burden of tuning clusters themselves; however, the material describes
+    no concrete action, deliverable or verifiable outcome, so the reason to choose it is not yet established.'

@@ -83,7 +83,7 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-23</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-24</p>
       </div>
     </div>
     <dl class="decision-list">
@@ -91,21 +91,21 @@
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是 AI 编码代理开始配套语言级构建缓存与严格检查工具，而不是只生成代码。切入可从 Rust 团队的代理交付验证环节入手，按项目或团队提供可复现的构建与检查服务；开源工具本身尚未披露收费方式。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：ohmyrust 把构建缓存、严格 Clippy 检查和可验证移植封装成代理可直接调用的技能与零依赖命令行工具，减少代理反复触发完整编译和人工逐项检查的步骤，因此需要让 AI 代理稳定交付 Rust 代码的开发者会尝试它。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：ohmyrust 把构建缓存、严格 Clippy 检查和可验证移植封装成代理可直接调用的技能与零依赖 CLI，减少代理反复触发完整编译和人工逐项检查的步骤，因此需要让 AI 代理稳定交付 Rust 代码的开发者会尝试它。</dd></div>
       <div><dt>风险与下一步核验</dt><dd>收集 ohmyrust 仓库的 issue、讨论或发布说明，确认构建缓存与可验证移植的实际使用反馈和验证标准。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>Rust 开发者在让 AI 编码代理修改或移植 Rust 项目时，需要处理构建缓存、严格 Clippy 检查和编译验证，最终交付可编译且通过检查的代码。</p>
-      <p>公开材料只说明产品封装了构建缓存、快速迭代、严格 Clippy 与可验证移植；据此推断，AI 代理反复触发完整编译、Clippy 报错和移植结果难以核对会拖慢迭代，但尚无用户反馈直接证实该痛点强度。</p>
+      <p>Rust 开发者在让 AI 编码代理修改或移植 Rust 项目时，需要把项目代码交给代理，并完成构建缓存、严格 Clippy 检查与编译验证，最终交付可编译且通过检查的代码。</p>
+      <p>公开材料只说明产品提供构建缓存、快速迭代、严格 Clippy 与可验证移植；据此推断，AI 代理反复触发完整编译、Clippy 报错和移植结果难以核对会拖慢迭代，但尚无用户反馈直接证实痛点强度。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决 Rust 开发者在 AI 代理修改或移植代码时反复编译、检查与验证的痛点，输入是项目代码，动作是缓存构建、严格检查和验证移植，交付是可编译结果；此为工作流结构推理，尚无用户反馈佐证。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：ohmyrust 把构建缓存、严格 Clippy 检查和可验证移植封装成代理可直接调用的技能与零依赖命令行工具，减少代理反复触发完整编译和人工逐项检查的步骤，因此需要让 AI 代理稳定交付 Rust 代码的开发者会尝试它。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决 Rust 开发者在 AI 代理修改或移植代码时反复编译、检查与验证的痛点，输入是项目代码，动作是缓存构建、严格检查和验证移植，交付是可编译结果；这是基于产品说明的工作流结构推理，尚无用户反馈佐证。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：ohmyrust 把构建缓存、严格 Clippy 检查和可验证移植封装成代理可直接调用的技能与零依赖 CLI，减少代理反复触发完整编译和人工逐项检查的步骤，因此需要让 AI 代理稳定交付 Rust 代码的开发者会尝试它。</p></div>
         <div><span class="field-k">会改变判断的未知</span><p>收集 ohmyrust 仓库的 issue、讨论或发布说明，确认构建缓存与可验证移植的实际使用反馈和验证标准。</p></div>
       </div>
       <div class="gate-audit">
@@ -114,14 +114,17 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决 Rust 开发者在 AI 代理修改或移植代码时反复编译、检查与验证的痛点，输入是项目代码，动作是缓存构建、严格检查和验证移植，交付是可编译结果；此为工作流结构推理，尚无用户反馈佐证。</p>
+          <p>它解决 Rust 开发者在 AI 代理修改或移植代码时反复编译、检查与验证的痛点，输入是项目代码，动作是缓存构建、严格检查和验证移植，交付是可编译结果；这是基于产品说明的工作流结构推理，尚无用户反馈佐证。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库星标从 567 增至 579，显示开发者关注，但没有用户反馈、issue 或重复使用证据证明它已进入日常工作流。</p>
+          <p>仓库星标从569增至579，显示开发者关注，但没有用户反馈、issue 或重复使用证据证明已进入日常工作流；星标只属关注度证据。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://agnogad.github.io/ohmyrust/" target="_blank" rel="noopener">ohmyrust · 2026-12-06 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -158,7 +161,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-23。未发现仅限该覆盖范围。 · 2026-12-23</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-24。未发现仅限该覆盖范围。 · 2026-12-24</p>
       </div>
     </div>
   </section>
@@ -227,7 +230,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1298 个 →
+        AI + 开发 共 1339 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +322,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4399 个案例 · 178 份生意判断</span>
+    <span>4501 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-24</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

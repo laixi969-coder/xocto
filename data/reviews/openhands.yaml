@@ -41,3 +41,54 @@
   usage_reason_en: It can only be inferred that developers would choose openhands for batch changes if
     it completed multi-step repository edits in a sandbox and reduced manual switching; public material
     gives no verifiable result or user feedback.
+- id: req-full-openhands-2026-12-24
+  project_slug: openhands
+  level: full
+  reviewed_at: '2026-12-24T03:13:46Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者在本地仓库中执行多步软件变更的需求，痛点在于跨文件、跨命令的手工切换与验证负担，以及代理直接改仓库的风险；公开材料显示其以沙箱执行、仓库感知修改和任务规划交付变更，属工作流结构推理，非用户口述。
+    evidence_ids:
+    - ev-cc7a8c3173cad53c
+    - ev-b4dea238f882d58d
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料仅有产品说明与仓库描述，未提供用户反馈、客户案例或采用数据，无法判断开发者是否已形成场景共识；强场景可从任务结构推断，但缺少采用证据。
+    evidence_ids:
+    - ev-cc7a8c3173cad53c
+    - ev-1ccffa8e620e3707
+  - gate: model
+    status: insufficient
+    reason: 公开材料称可本地启动并支持企业级控制，暗示可能存在团队或企业采购路径，但未披露定价、付费方或收入；这是判断而非已验证事实，开源免费使用与商业付费的边界不清。
+    evidence_ids:
+    - ev-b4dea238f882d58d
+    - ev-c757301d5d3e2e23
+  - gate: truth
+    status: insufficient
+    reason: 公开材料描述了沙箱执行、仓库感知修改与任务规划，但未说明人工确认边界、失败回滚机制或实际交付结果，无法核对承诺能否稳定兑现。
+    evidence_ids:
+    - ev-cc7a8c3173cad53c
+    - ev-093edf58b46d2069
+  next_validation: 收集 OpenHands 仓库的 issue、discussion 或可复现实测，确认多步仓库修改的实际交付结果、沙箱执行与人工确认边界。
+  market: ''
+  job: 开发者在本地终端或桌面环境中处理代码仓库的多步修改任务（如修复 issue、生成报告并发布到 Slack、把 公开代码仓库 issue 拆解为任务）时，把变更交给 AI 编码代理执行，并检查其产出。
+  job_en: Developers handling multi-step code repository changes in a local terminal or desktop environment
+    (e.g., fixing issues, generating reports to Slack, decomposing public code repository issues into
+    tasks) delegate the changes to an AI coding agent and review its output.
+  pain: 公开材料未直接陈述用户痛点；从多步仓库修改的工作流结构推断，开发者需要在多个文件、命令和工具之间切换并手工验证，且让代理直接改动仓库存在误操作风险，需要沙箱与人工确认来降低代价。
+  pain_en: Public material does not state user pain directly; inferred from the multi-step repository-change
+    workflow, developers must switch among files, commands, and tools and verify manually, and letting
+    an agent edit the repo directly carries risk of erroneous changes, requiring sandboxing and human
+    confirmation to reduce cost.
+  current_alternative: 开发者可能使用现有编码助手、脚本或手工修改；公开材料未说明 openhands 与这些替代方式的具体差异。
+  current_alternative_en: Developers may use existing coding assistants, scripts, or manual edits; public
+    material does not explain how openhands differs from these alternatives.
+  usage_reason: 推断：相较手工逐文件修改或仅给建议的编码助手，openhands 通过沙箱执行、仓库感知修改和多步任务规划，把跨文件、跨命令的变更交给代理完成，减少开发者逐步切换与手工执行的负担；需要处理批量或跨工具变更的开发者会在这种情况下选择它。公开材料未给出可核对的交付结果或用户反馈。
+  usage_reason_en: 'Inference: compared with manual file-by-file edits or suggestion-only coding assistants,
+    openhands uses sandboxed execution, repo-aware edits, and multi-step task planning to hand cross-file,
+    cross-command changes to the agent, reducing step-by-step switching and manual execution; developers
+    handling batch or cross-tool changes would choose it in such cases. Public material gives no verifiable
+    delivery result or user feedback.'

@@ -508,3 +508,53 @@
   usage_reason_en: 'Inference: unlike cloud chat that needs connectivity and uploads content, TensorFold
     runs inference on the phone GPU so users chat without network or metered fees and sensitive material
     stays on-device; privacy-sensitive or offline iPhone users would choose it for that.'
+- id: req-full-tensorfold-iphone-2026-12-24
+  project_slug: tensorfold-iphone
+  level: full
+  reviewed_at: '2026-12-24T03:15:38Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是无网络或隐私敏感时仍要完成对话任务的需求，痛点是云端助手必须联网并上传内容；公开仓库显示产品以离线语音/文字对话在 8 GB iPhone 上运行 Qwen4-35B 为交付形态，任务、旧替代与不采用后果可由工作流结构推理说清，但缺用户抱怨或案例佐证强度。
+    evidence_ids:
+    - ev-5784a1038a8fe31d
+    - ev-11cb91e6619bce0c
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库显示 444→447 星，说明开发者社区有注意，但星标只反映关注度，不能证明目标用户持续使用；未见 issue、讨论或评价说明谁在何种场景实际采用。
+    evidence_ids:
+    - ev-5784a1038a8fe31d
+    - ev-11cb91e6619bce0c
+  - gate: model
+    status: insufficient
+    reason: App 为 AGPL-3.0、引擎为 Apache 2.0，公开材料未见定价页、付费主体或收入路径；个人消费者可能付费或靠捐赠/企业授权，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-5784a1038a8fe31d
+    - ev-3504f3baafd3fa8b
+  - gate: truth
+    status: insufficient
+    reason: 仓库标注为 preview，未见可复现的 8 GB iPhone 实测、生成速度、内存占用或安全边界说明，交付能否稳定发生尚缺公开证据。
+    evidence_ids:
+    - ev-5784a1038a8fe31d
+  next_validation: 追踪 公开代码仓库.com/ThinkOffApp/tensorfold-iphone 的 issue、discussion 与 release notes，确认是否有
+    8 GB iPhone 实测报告、用户场景反馈及付费或分发方式。
+  market: ''
+  job: iPhone 用户在无网络或隐私敏感场景下（如飞行途中、地下、涉密或不愿上传个人内容的对话），用语音或文字与本地模型对话，完成问答、草稿或整理任务，且数据不出设备。
+  job_en: An iPhone user in an offline or privacy-sensitive situation (in flight, underground, or handling
+    content they will not upload) chats by voice or text with a local model to get answers, drafts, or
+    summaries without data leaving the device.
+  pain: 云端聊天助手需要联网并把对话内容上传到第三方服务器，在无网络时不可用，在隐私敏感场景下用户不愿交出内容；公开材料未给出用户抱怨或频率数据，痛点强度属工作流结构推理。
+  pain_en: Cloud chat assistants require connectivity and upload conversation content to third-party servers,
+    so they are unusable offline and unacceptable when content is sensitive; public materials contain
+    no user complaints or frequency data, so pain intensity is a workflow-structure inference.
+  current_alternative: 联网使用云端聊天助手（ChatGPT 等）；无网络时放弃使用或改用本地笔记、离线词典等非生成式工具；部分用户在电脑上跑本地模型，但手机端缺少同等替代。
+  current_alternative_en: Using cloud chat assistants when online; giving up or falling back to non-generative
+    offline tools such as notes or dictionaries when offline; some run local models on a desktop, but
+    no equivalent exists on the phone.
+  usage_reason: 推断：相较云端助手，产品把推理放在 8 GB iPhone 的 GPU 上完成，用户无需联网、无需上传对话即可获得语音或文字回复，省去“先确认网络与隐私风险再提问”这一步；因此会在飞行、弱网或处理敏感内容时选择它。
+  usage_reason_en: 'Inference: unlike cloud assistants, inference runs on the 8 GB iPhone GPU, so the
+    user gets voice or text replies without connectivity or uploading the conversation, removing the step
+    of checking network and privacy risk before asking; that is why users would pick it in flight, weak-signal,
+    or sensitive-content situations.'

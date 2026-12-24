@@ -40,3 +40,46 @@
   usage_reason_en: 'Inference: if Lelu can block out-of-bounds actions before the agent executes them,
     teams avoid discovering problems only in post-hoc review, making it more attractive to teams with
     regulated or high-risk repositories.'
+- id: req-full-lelu-2026-12-24
+  project_slug: lelu
+  level: full
+  reviewed_at: '2026-12-24T03:12:38Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 现有证据全部指向同名无关产品（Lelu Love、Lelu 西班牙语学习），没有任何材料说明编码 Agent 护栏解决什么具体痛点、如何交付，连需求与痛点都无法从公开事实还原。
+    evidence_ids:
+    - ev-c5921dd3c5fec987
+    - ev-9a7311ce187b41c7
+    - ev-97d626f9370d9087
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Lelu 编码 Agent 护栏产品的官网、文档或仓库页面，确认其拦截规则、配置方式与审计输出，以替换当前全部指向同名无关产品的证据。
+  market: ''
+  job: 开发团队在让 Claude Code、Codex 等编码 Agent 修改代码库或执行命令前，需要设定可执行与不可执行的动作边界，并留下可追溯记录。
+  job_en: Before letting coding agents such as Claude Code or Codex modify repositories or run commands,
+    development teams need to define which actions are allowed or forbidden and keep a traceable record.
+  pain: 公开材料没有提供任何用户痛点证据：没有用户反馈、客户案例或工作流描述说明编码 Agent 越权改动或危险命令实际造成了什么损失，也没有说明团队目前如何应对。
+  pain_en: 'The public materials contain no user pain evidence: no user feedback, customer case, or workflow
+    description shows what harm coding-agent overreach or dangerous commands actually cause, nor how teams
+    currently cope.'
+  current_alternative: 公开材料未披露开发团队当前用什么方式约束编码 Agent；人工代码审查、仓库权限、提示词约束或事后日志只是常见做法，并非本项目证据。
+  current_alternative_en: The public materials do not disclose how development teams currently constrain
+    coding agents; manual review, repository permissions, prompt constraints, or post-hoc logs are common
+    practices but are not evidence for this project.
+  usage_reason: 无法从公开材料判断用户为何会选择 Lelu：现有证据全部指向同名但无关的 Lelu Love 与 Lelu 西班牙语学习产品，没有任何材料说明 Lelu 的拦截动作、配置方式或交付结果。
+  usage_reason_en: 'It cannot be determined from public materials why users would choose Lelu: all available
+    evidence points to unrelated same-name products (Lelu Love and a Spanish-learning product), and nothing
+    describes Lelu''s interception actions, configuration, or delivered output.'

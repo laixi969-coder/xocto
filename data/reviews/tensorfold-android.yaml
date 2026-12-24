@@ -512,3 +512,53 @@
     on the phone, so users can converse without network access or per-token billing and sensitive content
     never leaves the device; Android users who are offline or unwilling to upload content would therefore
     choose it in those situations. This rests on product capability and task structure, not user feedback.'
+- id: req-full-tensorfold-android-2026-12-24
+  project_slug: tensorfold-android
+  level: full
+  reviewed_at: '2026-12-24T03:15:35Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 Android 用户在离线或隐私敏感场景下用语音/文字与本地模型对话的需求，痛点是云端依赖网络且敏感内容外传；仓库说明 Qwen4-35B 在手机 GPU 上全本地推理，交付路径可确定，属工作流结构推理。
+    evidence_ids:
+    - ev-bf8f6fb5d29dee4b
+    - ev-f4442259f54e1975
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库显示约 170 个收藏，说明开发者社区注意到该项目，但收藏只反映关注度，缺少目标用户持续使用、评价或场景采用的公开证据。
+    evidence_ids:
+    - ev-bf8f6fb5d29dee4b
+    - ev-f4442259f54e1975
+  - gate: model
+    status: insufficient
+    reason: App 为 AGPL-3.0、引擎为 Apache 2.0，未见定价页、付费主体或单位经济；钱可能来自个人捐赠、企业支持或开源生态，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-bf8f6fb5d29dee4b
+    - ev-21de353f8f2822b1
+  - gate: truth
+    status: insufficient
+    reason: 仓库说明模型在手机 GPU 上全本地运行，但缺少可复现的部署文档、设备兼容列表与实测结果，无法确认交付是否稳定发生及安全边界。
+    evidence_ids:
+    - ev-bf8f6fb5d29dee4b
+    - ev-21de353f8f2822b1
+  next_validation: 追踪 公开代码仓库 仓库的 README、issue 与 discussion，收集设备兼容列表、可复现实测结果及用户报告的实际使用场景。
+  market: ''
+  job: Android 用户在无网络或隐私敏感场景下，用语音或文字与本地模型对话，完成问答、草稿或信息处理，且数据不出设备。
+  job_en: Android users in offline or privacy-sensitive situations converse by voice or text with an on-device
+    model to complete Q&A, drafting, or information tasks without data leaving the device.
+  pain: 云端对话依赖网络与账号，离线时不可用，敏感内容上传第三方有隐私顾虑；公开材料未给出用户抱怨或频率数据，痛点强度来自工作流结构推理。
+  pain_en: Cloud chat depends on connectivity and accounts, is unavailable offline, and raises privacy
+    concerns when sensitive content is uploaded; public materials lack user complaints or frequency data,
+    so pain intensity is a workflow-structure inference.
+  current_alternative: 公开材料未记录用户现有替代方式；结构上可能是不联网时放弃使用、改用本地笔记或离线工具，或仍用云端助手并承担联网与隐私代价。
+  current_alternative_en: Public materials do not record current alternatives; structurally users may
+    forgo assistance offline, use local notes or offline tools, or keep using cloud assistants while accepting
+    connectivity and privacy costs.
+  usage_reason: 推断：相较云端助手，产品把 Qwen4-35B 推理放在手机 GPU 上，用户无需联网或上传内容即可语音/文字对话，减少断网不可用和敏感内容外传的顾虑；适合离线或隐私敏感场景的
+    Android 用户。
+  usage_reason_en: 'Inference: compared with cloud assistants, the product runs Qwen4-35B inference on
+    the phone GPU, letting users chat by voice or text without connectivity or uploading content, reducing
+    offline unavailability and sensitive-data exposure concerns; suited to Android users in offline or
+    privacy-sensitive situations.'

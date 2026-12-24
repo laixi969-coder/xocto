@@ -82,7 +82,7 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-23</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-24</p>
       </div>
     </div>
     <dl class="decision-list">
@@ -90,21 +90,21 @@
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是中小企业开始把 AI Agent 放进现有办公 IM 和审批链，而不是另建入口。切入可从飞书/钉钉生态里的具体审批与查询流程做起，卖自托管部署和按流程交付，而非通用 Agent 平台。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：CorpDock 通过 2C4G 单机 Docker 部署和飞书/钉钉/企微三端融合，把 Agent 放进现有 IM 入口，关键动作走通用 HITL 审批，减少自建 Agent 基础设施和跨后台切换的负担，因此预算有限又要求数据留在本地的团队会优先试用。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：CorpDock 把 Agent 部署在 2C4G 单机并接入现有 IM，关键动作走人工审批，减少中小企业自建 Agent 基础设施和跨后台切换的负担，因此预算有限又要求数据留在本地的团队会优先试用。</dd></div>
       <div><dt>风险与下一步核验</dt><dd>收集 CorpDock 官方文档或仓库 issue 中的实际部署案例与审批流程示例，确认其接入的业务系统和人工审批边界。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>中小企业的 IT 或运营人员在飞书、钉钉、企微中收到审批、查询或跨系统操作请求时，把请求交给自托管的 AI Agent，由 Agent 调用接口执行，关键动作经人工审批后完成。</p>
-      <p>公开材料只说明产品能力，未提供用户痛点证据；结构推理：中小企业缺少专职 AI 工程团队，跨系统操作需在多个后台间人工切换，且直接使用公有云 Agent 存在数据出域与权限失控顾虑。</p>
+      <p>中小企业 IT 或运营人员在飞书、钉钉、企微里收到审批、查询或跨系统操作请求时，把请求交给自托管的 AI Agent 执行，并在关键动作前由人工审批后完成操作。</p>
+      <p>中小企业没有专职 AI 工程团队，跨系统操作和审批要在多个后台之间人工切换；直接使用公有云 Agent 又担心数据出域和权限失控。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决中小企业在现有办公 IM 中处理审批与跨系统操作的需求，痛点是缺少 AI 工程团队且担心数据出域；公开材料支持单机部署、三端融合与人工审批的交付闭环，属工作流结构推理，具体业务系统覆盖未核验。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：CorpDock 通过 2C4G 单机 Docker 部署和飞书/钉钉/企微三端融合，把 Agent 放进现有 IM 入口，关键动作走通用 HITL 审批，减少自建 Agent 基础设施和跨后台切换的负担，因此预算有限又要求数据留在本地的团队会优先试用。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决中小企业在现有办公 IM 中处理审批与跨系统操作的需求，痛点是缺少 AI 工程团队且担心数据出域；结构上成立，但具体业务系统覆盖未核验。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：CorpDock 把 Agent 部署在 2C4G 单机并接入现有 IM，关键动作走人工审批，减少中小企业自建 Agent 基础设施和跨后台切换的负担，因此预算有限又要求数据留在本地的团队会优先试用。</p></div>
         <div><span class="field-k">会改变判断的未知</span><p>收集 CorpDock 官方文档或仓库 issue 中的实际部署案例与审批流程示例，确认其接入的业务系统和人工审批边界。</p></div>
       </div>
       <div class="gate-audit">
@@ -113,14 +113,14 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决中小企业在现有办公 IM 中处理审批与跨系统操作的需求，痛点是缺少 AI 工程团队且担心数据出域；公开材料支持单机部署、三端融合与人工审批的交付闭环，属工作流结构推理，具体业务系统覆盖未核验。</p>
+          <p>它解决中小企业在现有办公 IM 中处理审批与跨系统操作的需求，痛点是缺少 AI 工程团队且担心数据出域；结构上成立，但具体业务系统覆盖未核验。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开星标从 355 增至 486，说明有开发者关注，但缺少用户评价、客户案例或持续使用证据，无法判断共识是否形成。</p>
+          <p>公开星标从 355 增至 486，说明有开发者关注，但没有用户评价、客户案例或持续使用证据，无法判断共识是否形成。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -134,7 +134,7 @@
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>产品提供通用 HITL 审批接口，方向上贴近可控交付，但缺少实际部署案例、审批流程覆盖和结果核验材料。</p>
+          <p>产品提供人工审批接口，方向上贴近可控交付，但缺少实际部署案例、审批流程覆盖和结果核验材料。</p>
         </article>
       </div>
     </details>
@@ -157,7 +157,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-23。未发现仅限该覆盖范围。 · 2026-12-23</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-24。未发现仅限该覆盖范围。 · 2026-12-24</p>
       </div>
     </div>
   </section>
@@ -226,7 +226,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E6%95%88%E7%8E%87">
-        AI + 效率 共 676 个 →
+        AI + 效率 共 701 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +318,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4399 个案例 · 178 份生意判断</span>
+    <span>4501 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-24</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

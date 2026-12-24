@@ -83,30 +83,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-23</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-24</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>用户目前可能手动操作应用、使用键盘快捷键、编写脚本或使用 RPA 工具；公开材料未说明 osmodive 具体替代其中哪一步。</dd></div>
+      <div><dt>替代了什么</dt><dd>用户目前可能手动操作应用、使用键盘快捷键、脚本或 RPA 工具；公开材料未说明 osmodive 具体替代其中哪一步。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是语音代理开始直接操作桌面应用，并允许用户选择云端或本地模型。切入可从跨应用录入、重复性后台操作或客服工单处理入手，卖可审计的任务执行结果；但当前项目尚未证明具体行业场景和付费路径。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较手动逐步点击和输入，用户用语音描述任务后，代理直接执行点击、输入和滚动，减少逐窗口切换和重复操作；已持有 Claude、ChatGPT 计划或本地模型的用户可在不新增模型订阅的情况下尝试。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 osmodive 公开代码仓库 仓库的 README、issue 与 discussion，收集具体任务示例、权限与人工确认机制、失败处理方式及可复现实测结果。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较手动逐步点击和输入，osmodive 通过语音指令让代理直接执行点击、输入和滚动，减少窗口切换与重复手工操作；已持有 Claude/ChatGPT 计划或本地模型的 macOS 用户可能因此选择它，但公开材料未给出任务成功率或用户反馈。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集 osmodive 官方仓库或发布页中的具体任务示例、权限与人工确认机制、失败处理方式及可复现实测记录。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>macOS 用户（早期 Windows 用户）在桌面处理跨应用的多步操作时，用语音下达指令，让代理在应用界面中点击、输入和滚动，完成一项具体任务。</p>
-      <p>公开材料只说明代理能操作界面，未给出用户抱怨或任务耗时数据；从工作流结构推断，跨应用多步操作需要用户反复切换窗口、手动点击和输入，语音代理可减少这部分手工负担。</p>
+      <p>macOS 用户（早期 Windows 用户）在桌面处理跨应用的多步操作时，用语音指令让代理在应用界面中点击、输入和滚动，完成一项具体任务。</p>
+      <p>公开材料只说明代理能操作界面，未给出用户抱怨或案例；结构推理：跨应用多步操作需要反复切换窗口、手动点击和输入，语音代理可减少这些手工步骤，但具体哪类任务最耗时、最易出错仍缺公开证据。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决桌面多步操作需手动点击、输入和切换窗口的需求；公开材料说明语音代理可执行这些动作，结构上能减少手工负担，但缺少具体任务痛点与交付结果证据。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较手动逐步点击和输入，用户用语音描述任务后，代理直接执行点击、输入和滚动，减少逐窗口切换和重复操作；已持有 Claude、ChatGPT 计划或本地模型的用户可在不新增模型订阅的情况下尝试。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 osmodive 公开代码仓库 仓库的 README、issue 与 discussion，收集具体任务示例、权限与人工确认机制、失败处理方式及可复现实测结果。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决桌面多步操作需反复手动点击、输入和切换窗口的需求；公开材料说明代理可语音执行点击、输入、滚动，结构推理可减少手工步骤，但具体任务痛点与交付结果仍缺用户证据。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较手动逐步点击和输入，osmodive 通过语音指令让代理直接执行点击、输入和滚动，减少窗口切换与重复手工操作；已持有 Claude/ChatGPT 计划或本地模型的 macOS 用户可能因此选择它，但公开材料未给出任务成功率或用户反馈。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集 osmodive 官方仓库或发布页中的具体任务示例、权限与人工确认机制、失败处理方式及可复现实测记录。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -114,28 +114,31 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决桌面多步操作需手动点击、输入和切换窗口的需求；公开材料说明语音代理可执行这些动作，结构上能减少手工负担，但缺少具体任务痛点与交付结果证据。</p>
+          <p>它解决桌面多步操作需反复手动点击、输入和切换窗口的需求；公开材料说明代理可语音执行点击、输入、滚动，结构推理可减少手工步骤，但具体任务痛点与交付结果仍缺用户证据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仅有开源仓库约 96 个星标和发布页描述，属于关注度证据；没有用户反馈、客户案例或持续使用数据，无法判断场景共识是否形成。</p>
+          <p>仅有开源仓库约 96 至 102 星关注度，属于规模或关注度证据；未提供用户反馈、客户案例或持续使用证据，无法判断用户是否将其留在工作流。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://dive.osmosync.com" target="_blank" rel="noopener">osmodive · 2026-12-17 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>项目免费开源，可复用用户已有的 Claude、ChatGPT 计划、本地模型或 API 密钥；公开材料未披露定价、付费路径或商业交付方式，买方与收入来源不清。</p>
+          <p>项目免费开源，可复用用户已有的 Claude/ChatGPT 计划、本地模型或 API 密钥，但未披露定价、付费路径或商业交付方式，谁付钱尚不明确。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料未说明操作权限范围、人工确认机制、失败回滚和跨平台一致性，无法判断语音代理能否确定性完成交付，安全与人工边界仍不明确。</p>
+          <p>公开材料未说明操作权限、人工确认、失败回滚和跨平台一致性，语音代理操作界面的交付确定性无法判断。</p>
         </article>
       </div>
     </details>
@@ -158,7 +161,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-23。未发现仅限该覆盖范围。 · 2026-12-23</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-24。未发现仅限该覆盖范围。 · 2026-12-24</p>
       </div>
     </div>
   </section>
@@ -247,7 +250,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E6%95%88%E7%8E%87">
-        AI + 效率 共 676 个 →
+        AI + 效率 共 701 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -339,7 +342,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4399 个案例 · 178 份生意判断</span>
+    <span>4501 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-24</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

@@ -83,30 +83,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-23</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-24</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>券商自带筛选器、Excel 手工筛选，或自己写脚本调用行情与基本面数据接口。</dd></div>
+      <div><dt>替代了什么</dt><dd>券商自带筛选器、Excel 表格手工筛选，或自己写脚本调用行情数据接口；若要让 AI 代理参与，还需自行封装工具接口。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势：选股这类旧流程正被拆成“人写规则、代理执行”的可编程环节。切入：从独立投资者和小型投研团队的自定义因子筛选入手，卖可复用的策略模板或按次出筛选结果，而非卖通用聊天；数据授权与回测可信度是壁垒所在。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：把筛选条件写成可版本化的 YAML 策略并由 MCP 服务或代理直接执行，省去在表格里手工搭条件、导出再比对的一步，适合需要反复调整因子口径的独立投资者和小型投研团队；尚无用户反馈证实这一选择。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集该仓库 README 与 issue/discussion，确认数据来源、筛选口径及是否有用户报告实际筛选结果。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较在表格或券商筛选器里手工搭条件，产品把因子条件写成可版本化的 YAML 并由 MCP server/agent skill 直接执行，省去手工搭条件、导出再比对以及自行封装代理接口的步骤，因此需要反复调整因子口径、并希望由 AI 代理直接跑筛选的独立投资者和小型投研团队会在这种情况下选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集该仓库 README 与 issue/discussion，确认数据来源、筛选口径，以及是否有用户报告实际筛选结果或集成使用情况。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
       <p>个人投资者或量化研究者在筛选美股标的时，把自定的因子条件写成 YAML 策略，交给工具或接入的 AI 代理执行筛选，拿到符合条件的候选股票清单。</p>
-      <p>自选因子筛选通常要在券商筛选器或表格里手工搭条件、反复导出比对，条件一多就难以复用、版本管理和交给代理执行；公开材料只给出产品形态，痛点属工作流推理。</p>
+      <p>公开材料只给出产品形态（YAML 因子策略、MCP server、agent skill），未记录用户抱怨；从工作流结构推断，自定因子筛选通常要在券商筛选器或表格里手工搭条件、反复导出比对，条件一多就难以复用和版本管理，且难以让 AI 代理直接调用。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决自定义因子筛选美股的需求，痛点是把条件手工搭在券商筛选器或表格里难以复用与版本管理；旧流程清晰，属工作流结构推理，尚无用户口述佐证。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：把筛选条件写成可版本化的 YAML 策略并由 MCP 服务或代理直接执行，省去在表格里手工搭条件、导出再比对的一步，适合需要反复调整因子口径的独立投资者和小型投研团队；尚无用户反馈证实这一选择。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集该仓库 README 与 issue/discussion，确认数据来源、筛选口径及是否有用户报告实际筛选结果。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决自定因子筛选美股并让 AI 代理直接执行的需求，痛点是把条件手工搭在表格或券商筛选器里难以复用、难以版本化；旧流程与交付闭环清晰，属工作流结构推理，非用户口述。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较在表格或券商筛选器里手工搭条件，产品把因子条件写成可版本化的 YAML 并由 MCP server/agent skill 直接执行，省去手工搭条件、导出再比对以及自行封装代理接口的步骤，因此需要反复调整因子口径、并希望由 AI 代理直接跑筛选的独立投资者和小型投研团队会在这种情况下选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集该仓库 README 与 issue/discussion，确认数据来源、筛选口径，以及是否有用户报告实际筛选结果或集成使用情况。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -114,28 +114,31 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决自定义因子筛选美股的需求，痛点是把条件手工搭在券商筛选器或表格里难以复用与版本管理；旧流程清晰，属工作流结构推理，尚无用户口述佐证。</p>
+          <p>它解决自定因子筛选美股并让 AI 代理直接执行的需求，痛点是把条件手工搭在表格或券商筛选器里难以复用、难以版本化；旧流程与交付闭环清晰，属工作流结构推理，非用户口述。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库星数从160升至415只说明开发者关注度上升，没有用户反馈、issue 讨论或采用记录，无法判断是否形成使用共识。</p>
+          <p>仓库星数从160升至416只说明开发者关注度上升，属规模与关注度证据；没有用户反馈、issue 讨论或采用案例，无法判断是否形成使用共识。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://yyexe.pages.dev" target="_blank" rel="noopener">ai-stock-screener · 2026-12-13 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源项目未披露定价或付费路径，买方可能是个人投资者或小型投研团队，这是判断而非已验证事实；中文生态未发现对应供给。</p>
+          <p>开源项目未披露定价或付费路径，买方可能是个人投资者、小型投研团队或通过 MCP 集成的开发者，这是判断而非已验证事实；中文生态未发现相关供给。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料未说明数据来源、筛选口径与结果可复现性，YAML 策略能否确定性交付候选清单尚不清楚。</p>
+          <p>公开材料未说明数据来源、筛选口径与结果可复现性，交付能否确定发生尚不清楚；仅凭功能描述无法核对筛选结果是否正确。</p>
         </article>
       </div>
     </details>
@@ -158,7 +161,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-23。未发现仅限该覆盖范围。 · 2026-12-23</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-24。未发现仅限该覆盖范围。 · 2026-12-24</p>
       </div>
     </div>
   </section>
@@ -227,7 +230,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%95%86%E4%B8%9A">
-        AI + 商业 共 791 个 →
+        AI + 商业 共 802 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +322,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4399 个案例 · 178 份生意判断</span>
+    <span>4501 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-24</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

@@ -1262,3 +1262,42 @@
     machine into a repeatable usable setup in one run, removing the per-file lookup and edit steps, so
     developers who frequently switch machines or manage several dev boxes would choose it at environment
     setup; the 88 stars and 5 forks only show attention, not sustained use.'
+- id: req-full-bootagent-2026-12-24
+  project_slug: bootagent
+  level: full
+  reviewed_at: '2026-12-24T03:10:12Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图减少新机器上逐个配置 AI 助手的摩擦，但公开材料未说明旧流程的具体耗时、出错后果与发生频率，痛点强度无法判断。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 查找 BootAgent 的官方部署文档与公开 issue，确认配置覆盖范围、可重复交付结果及实际使用反馈。
+  market: ''
+  job: 开发者在拿到新电脑或重装系统后，需要把常用的 AI 助手一次配置好，避免逐个手工编辑各工具专属的配置文件。
+  job_en: Developers setting up a new machine or reinstalling the OS need to configure their usual AI
+    assistants in one pass instead of hand-editing each tool's config files.
+  pain: 公开材料只说明要避免逐个改设置，没有说明手工配置具体耗时多少、出错后果或发生频率，痛点强度无法从公开事实还原。
+  pain_en: Public material only says hand-editing each tool's settings should be avoided; it does not
+    show how long manual setup takes, what errors result, or how often it occurs, so pain intensity cannot
+    be reconstructed from public facts.
+  current_alternative: 开发者按各工具文档逐个手工编辑配置文件，或使用点文件仓库、安装脚本自行拼装配置。
+  current_alternative_en: Developers hand-edit each tool's config following its docs, or assemble setup
+    via dotfiles repos and install scripts.
+  usage_reason: 推断：若 BootAgent 能把多工具配置合并为一次可重复的本地设置，可省去逐个查找和编辑配置文件的步骤；但公开材料未给出使用场景或留存证据，无法确认用户为何选择它。
+  usage_reason_en: 'Inference: if BootAgent turns multi-tool setup into one repeatable local step, it
+    could remove the need to locate and edit each config file; but public material gives no usage scenario
+    or retention evidence, so why users choose it cannot be confirmed.'

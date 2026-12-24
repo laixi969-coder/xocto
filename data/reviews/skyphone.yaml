@@ -87,3 +87,48 @@
     or text commands into taps and typing, reducing manual step-by-step operation, so users needing remote
     assistance or repetitive Android phone operations would choose it; no user feedback or case confirms
     this motivation.'
+- id: req-full-skyphone-2026-12-24
+  project_slug: skyphone
+  level: full
+  reviewed_at: '2026-12-24T03:14:59Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 Android 手机远程操作和重复任务自动化的需求，痛点是手动点击输入步骤多；公开仓库说明其通过 WebRTC 流式传输屏幕并执行语音或文本命令，结构上能减少逐步操作，但操作范围与人工确认边界尚未公开。
+    evidence_ids:
+    - ev-18fd11cb9c8efdb2
+    - ev-d9e419d8f9c35aaa
+  - gate: consensus
+    status: insufficient
+    reason: 仓库获得 988 星，显示开发者社区有明确关注，但星标只反映关注度，不能证明持续采用；公开材料缺少 issue、讨论或用户反馈来确认实际使用场景与留存。
+    evidence_ids:
+    - ev-d9e419d8f9c35aaa
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或商业模式，买方可能是个人开发者或移动设备运维团队；这是判断，不是已验证事实，公开材料没有付费路径或采购记录。
+    evidence_ids:
+    - ev-18fd11cb9c8efdb2
+    - ev-d9e419d8f9c35aaa
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明支持的操作范围、安全边界、人工确认机制和交付确定性；仓库描述只给出屏幕流式传输与命令执行，缺少部署文档或实测来核验承诺能否稳定兑现。
+    evidence_ids:
+    - ev-18fd11cb9c8efdb2
+    - ev-d9e419d8f9c35aaa
+  next_validation: 收集 skyphone 仓库的 README、issue 或发布说明，核验支持的操作范围、安全边界、人工确认机制和部署方式。
+  market: ''
+  job: Android 用户在需要远程操作手机时，通过语音或文本命令让 AI 查看手机屏幕并执行点击、输入等操作，以完成设置、查找或重复任务。
+  job_en: Android users needing remote phone operation use voice or text commands to let AI view the phone
+    screen and perform taps, typing, and other actions to complete setup, lookup, or repetitive tasks.
+  pain: 手机上的重复操作和远程协助需要用户手动点击和输入，操作步骤多且难以自动化。
+  pain_en: Repetitive phone operations and remote assistance require manual tapping and typing, involving
+    many steps and being hard to automate.
+  current_alternative: 用户目前手动操作手机，或使用 ADB 等命令行工具逐条执行指令。
+  current_alternative_en: Users currently operate phones manually or use command-line tools such as ADB
+    to execute instructions one by one.
+  usage_reason: 推断：skyphone 将手机屏幕实时流式传输给计算机使用引擎，并把语音或文本命令转成点击、输入等动作，减少用户手动逐步操作，因此需要远程协助或重复操作 Android 手机的用户会选择它。
+  usage_reason_en: 'Inference: skyphone streams the phone screen to a computer-use engine and turns voice
+    or text commands into taps and typing, reducing manual step-by-step operation, so users needing remote
+    assistance or repetitive Android phone operations would choose it.'

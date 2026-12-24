@@ -529,3 +529,54 @@
     one video input into a single Markdown with timestamped transcript, key moments, and screenshots,
     removing tool-switching and manual merging, so engineers feeding video to agents would choose it when
     building a pipeline; no user feedback yet confirms this motive.'
+- id: req-full-video-to-markdown-2026-12-24
+  project_slug: video-to-markdown
+  level: full
+  reviewed_at: '2026-12-24T03:16:10Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的需求是把视频内容转成 agent 可读的 Markdown，痛点是视频无法被 agent 直接读取、需人工转录截图；公开说明显示其输入为 YouTube/Loom/MP4、输出为带时间戳转录与截图的
+      Markdown，交付闭环可确定，属工作流结构推理。
+    evidence_ids:
+    - ev-9345827a0fa9110b
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库显示 star 数从 496 增至 790，说明开发者社区持续关注；但 star 只反映关注度，缺少 issue、discussion 或用户反馈证明目标用户已将其留在工作流中。
+    evidence_ids:
+    - ev-5bd91e3f71e8a0c8
+    - ev-9345827a0fa9110b
+  - gate: model
+    status: insufficient
+    reason: 产品为开源、无需账号，公开材料未说明付费主体、定价或商业路径；这是商业证据缺口，不反推需求不存在。
+    evidence_ids:
+    - ev-9345827a0fa9110b
+  - gate: truth
+    status: insufficient
+    reason: 公开说明描述了转录、关键片段与截图输出，但缺少可复现的部署文档或实测结果来确认交付稳定性，以及人工与安全边界。
+    evidence_ids:
+    - ev-9345827a0fa9110b
+  next_validation: 追踪该开源仓库的 issue 与 discussion，确认目标用户实际部署场景、替代的旧流程及交付稳定性反馈。
+  market: ''
+  job: 搭建 AI agent 视频管线的工程师，在需要让 agent 读取 YouTube 会议录像、Loom 录屏或本地 MP4 教程内容时，把视频转成带时间戳的转录文本、关键片段标记和截图组成的
+    Markdown 文件，供 agent 直接消费。
+  job_en: Engineers building AI agent video pipelines convert YouTube meeting recordings, Loom captures,
+    or local MP4 tutorials into a Markdown file with timestamped transcripts, key-moment markers, and
+    screenshots so the agent can read the video content directly.
+  pain: 视频内容无法被 agent 直接读取，工程师需要先手动转录、切分关键片段并截图，才能把视频信息喂给模型；公开材料未给出用户抱怨或频率数据，此痛点强度为基于产品输入—动作—交付闭环的工作流结构推理。
+  pain_en: Video content cannot be read directly by agents; engineers must manually transcribe, segment
+    key moments, and capture screenshots before feeding video information to a model. Public materials
+    provide no user complaints or frequency data, so pain intensity is a workflow-structure inference
+    from the product's input-action-delivery loop.
+  current_alternative: 公开材料未说明用户当前的具体替代方式；从任务结构推断，旧做法可能是人工转录加手动截图，或分别调用转录、截图工具再拼接成文本。
+  current_alternative_en: Public materials do not specify the current alternative; inferred from the task
+    structure, the old approach is likely manual transcription plus screenshotting, or stitching together
+    separate transcription and screenshot tools into text.
+  usage_reason: 推断：相较人工转录和手动截图，该工具把视频输入直接转成带时间戳、关键片段和截图的单一 Markdown 文件，省去多步手工整理与格式拼接，因此需要把视频内容接入 agent
+    管线的工程师会在处理会议录像或教程视频时选择它。
+  usage_reason_en: 'Inference: compared with manual transcription and screenshotting, the tool turns video
+    input directly into a single Markdown file with timestamps, key moments, and screenshots, removing
+    multi-step manual assembly and format stitching; engineers who need to feed video content into agent
+    pipelines would therefore choose it when processing meeting recordings or tutorial videos.'

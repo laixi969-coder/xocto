@@ -428,3 +428,53 @@
     retrieval, tools, agents, evaluation and operations into one reference, cutting the search-and-align
     step at kickoff, so LLM engineers and tech leads in architecture selection would pick it at project
     start.'
+- id: req-full-llm-application-system-design-2026-12-24
+  project_slug: llm-application-system-design
+  level: full
+  reviewed_at: '2026-12-24T03:12:46Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是 LLM 应用团队在项目启动时缺少统一系统设计依据的需求，痛点是架构知识散落在博客、会议与框架文档中、口径不一导致选型与评审反复比对；公开材料仅给出覆盖领域清单，故此为工作流结构推理而非用户口述，但任务、旧替代与不解决的后果可还原。
+    evidence_ids:
+    - ev-669b5184fcaaf25e
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从 85 缓慢升至 91，说明有持续关注，但收藏与关注只属规模信号，不能证明目标工程师已把它纳入日常设计流程；公开材料缺少 issue、讨论或使用反馈来显示谁在何种场景实际采用。
+    evidence_ids:
+    - ev-669b5184fcaaf25e
+    - ev-cf50378e5d627980
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、赞助、企业授权或任何付费路径，无法判断钱来自个人开发者、企业培训还是开源赞助；这是商业证据缺口，不反推需求不存在。
+    evidence_ids:
+    - ev-669b5184fcaaf25e
+  - gate: truth
+    status: insufficient
+    reason: 指南声称覆盖推理到运维的完整链路，但公开材料未提供目录结构、示例代码或可复现的落地结果，无法核对交付是否确定发生，也未说明安全与人工边界；需仓库文档与 issue 进一步确认。
+    evidence_ids:
+    - ev-669b5184fcaaf25e
+  next_validation: 追踪该 公开代码仓库 仓库的 README 目录结构、issue 与 discussion，确认是否有团队引用其章节做设计评审或报告落地结果。
+  market: ''
+  job: LLM 应用工程师或技术负责人在新项目启动、需要把推理、上下文、检索、工具调用、agent 编排、评估与运维串成一套可落地架构时，处理散落在技术博客、会议演讲与框架文档中的零散材料，要产出一份团队可共同遵循的系统设计参考。
+  job_en: An LLM application engineer or tech lead starting a new project, working through scattered blog
+    posts, conference talks and framework docs on inference, context, retrieval, tooling, agents, evaluation
+    and operations, needs one coherent system-design reference the team can follow.
+  pain: 公开材料只给出该指南覆盖的领域清单，未提供用户抱怨或案例；从工作流结构推断，痛点是同一套架构决策分散在多个来源、版本与口径不一，团队在选型与评审时需反复检索比对，缺少统一依据会导致返工与评估口径分歧。
+  pain_en: Public materials only list the guide's topic coverage and contain no user complaints or cases;
+    by workflow inference, the pain is that one architecture decision set is scattered across many sources
+    with inconsistent versions and terminology, forcing repeated searching and comparison during design
+    reviews and causing rework and divergent evaluation criteria.
+  current_alternative: 公开材料未记录用户现有做法；结构上可推断的替代是自行检索技术博客、会议演讲、框架官方文档与开源示例，或依赖团队内部零散笔记与资深成员口头经验。
+  current_alternative_en: Public materials do not record current user practice; the structurally inferable
+    alternative is self-directed searching of blog posts, conference talks, framework docs and open-source
+    examples, or relying on scattered internal notes and senior engineers' tacit knowledge.
+  usage_reason: 推断：相较逐篇检索博客与框架文档，该指南把推理、检索、工具、agent、评估与运维放进同一份结构化参考，用户可在设计评审前一次性对齐术语与取舍，减少跨来源比对与口径不一致带来的返工；正在启动
+    LLM 项目、需要统一团队设计语言的工程师会因此选择它。
+  usage_reason_en: 'Inference: compared with reading blog posts and framework docs one by one, the guide
+    places inference, retrieval, tooling, agents, evaluation and operations in one structured reference,
+    letting users align terminology and trade-offs before a design review and cutting cross-source comparison
+    and rework from inconsistent criteria; engineers starting an LLM project who need a shared design
+    vocabulary would choose it.'

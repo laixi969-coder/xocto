@@ -83,21 +83,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-23</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-24</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Teams currently read logs by hand, grep for keywords, or rely on repository-level secret scanners such as gitleaks or public code repository secret scanning, which typically cover commits rather than local agent log files.</dd></div>
+      <div><dt>What it replaces</dt><dd>Public materials do not describe current alternatives; inferred from the workflow structure, teams typically review logs by hand or rely on repository secret scanners, which may not cover files such as agent logs.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>The trend is that as coding agents enter daily development, logs and context become a new exit point for sensitive data. A way in is the security compliance step: make log scanning a fixed check before committing or sharing, charging teams per seat or per scan.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: it compresses log secret checking into a single ~10-second offline scan, removing the step of reading logs line by line or writing ad-hoc grep rules, and running offline means logs need not be uploaded to a third party; developers who share agent logs for troubleshooting would choose it before sending them out.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: it turns log secret checking into a single offline scan, removing the step of reading logs line by line; development teams that share agent logs for troubleshooting would choose it before committing or sending them out.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>Before pasting Cursor or Claude Code session logs into tickets or sharing them for troubleshooting, development teams need to confirm the logs contain no API keys or tokens, and decide whether to redact or delete them.</p>
-      <p>Coding-agent logs capture context, command output and environment variables, so secrets can land on disk; once a log is pasted into a ticket, chat or committed, the leak is hard to undo, and reading long logs line by line is slow and error-prone.</p>
+      <p>Before using Cursor or Claude Code coding-agent logs for troubleshooting or sharing them externally, development teams need to confirm the logs contain no leaked secrets or other sensitive information and handle them.</p>
+      <p>Public materials only give the product description and no user pain evidence; inferred from the task structure, coding-agent logs record context and command output, so secrets can end up written into them, and once a log is shared or committed the leak is hard to undo.</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -105,7 +105,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>Development teams open it before using or sharing Cursor or Claude Code logs for troubleshooting; it scans the logs offline for secrets and other sensitive information and returns results for manual handling, while detection rules and output format remain unverified.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: it compresses log secret checking into a single ~10-second offline scan, removing the step of reading logs line by line or writing ad-hoc grep rules, and running offline means logs need not be uploaded to a third party; developers who share agent logs for troubleshooting would choose it before sending them out.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: it turns log secret checking into a single offline scan, removing the step of reading logs line by line; development teams that share agent logs for troubleshooting would choose it before committing or sending them out.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -158,7 +158,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-23</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-24</p>
       </div>
     </div>
   </section>
@@ -227,7 +227,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1298 in AI + Dev →
+        1339 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +319,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4399 cases · 178 business reads</span>
+    <span>4501 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-24</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

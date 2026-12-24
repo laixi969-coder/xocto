@@ -395,3 +395,52 @@
     flow changes require editing only the document rather than scheduler code, reducing code churn and
     regression risk; developers who frequently adjust multi-agent flows would therefore choose it during
     flow iteration.'
+- id: req-full-sopmd-2026-12-24
+  project_slug: sopmd
+  level: full
+  reviewed_at: '2026-12-24T03:15:12Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多 Agent 协作时路由、超时与交接逻辑散落在调度代码中、改流程须改代码的痛点；纯文本契约加时间衰减路由让交付可确定。此为工作流结构推理，公开材料仅有产品说明与 116 星，无用户口述代价。
+    evidence_ids:
+    - ev-44367f7e47abf7fe
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库显示 116 星，说明开发者社区注意到该项目，但缺少 issue、discussion 或使用反馈证明目标用户已持续采用；其余 Instagram 与搜索类证据与产品无关，不能计入。
+    evidence_ids:
+    - ev-44367f7e47abf7fe
+  - gate: model
+    status: insufficient
+    reason: 公开材料未见定价、付费主体或单位经济，钱可能来自开源赞助、企业支持或 to VC，这是判断而非已验证事实；买方不清属模式缺口，不否定需求。
+    evidence_ids:
+    - ev-44367f7e47abf7fe
+  - gate: truth
+    status: insufficient
+    reason: 产品宣称 7 工具 MCP 服务器与 trails.log 时间衰减路由，但公开材料缺少部署文档、可复现示例或 issue 记录，无法核对承诺能否确定性交付及人工安全边界。
+    evidence_ids:
+    - ev-44367f7e47abf7fe
+  next_validation: 追踪 SOP.md 公开仓库的 issue、discussion 与 README 部署示例，确认是否有团队在真实多 Agent 流程中部署并替代了原有调度代码。
+  market: ''
+  job: AI 工程师或平台架构师在编排 3 个以上 AI Agent 协作处理多步任务时，用一份纯文本契约声明每一步的路由条件、超时衰减规则与交接触发点，让 Agent 按约定顺序执行，并在流程变更时只改文档而不改调度代码。
+  job_en: AI engineers or platform architects orchestrating three or more AI agents on multi-step tasks
+    write a plain-text contract declaring per-step routing conditions, time-decaying rules and handoff
+    triggers, so agents execute in the agreed order and process changes require editing the document rather
+    than the scheduling code.
+  pain: 多 Agent 协作时，路由条件、超时与交接逻辑散落在调度代码里，流程一改就要改代码并重新部署；Agent 卡住或交接失败时缺少可读的约定与衰减规则，排障和审计成本高。这是从产品说明与工作流结构推出的痛点，公开材料未给出用户口述的代价或频率。
+  pain_en: With multiple agents, routing conditions, timeouts and handoff logic are scattered across scheduling
+    code, so any process change means editing and redeploying code; when an agent stalls or a handoff
+    fails there is no readable contract or decay rule, raising debugging and audit cost. This pain is
+    inferred from the product description and workflow structure, not from user-reported cost or frequency.
+  current_alternative: 开发者目前通常把编排逻辑写进 LangGraph、CrewAI、AutoGen 等框架的代码或提示词中，或用人工在对话里逐步指挥 Agent；公开材料未记录用户实际采用哪种替代方式。
+  current_alternative_en: Developers today typically encode orchestration in framework code or prompts
+    (LangGraph, CrewAI, AutoGen) or manually steer agents turn by turn; public materials do not record
+    which alternative users actually use.
+  usage_reason: 推断：相较把路由与超时写死在调度代码里，SOP.md 让开发者用 RFC 2119 纯文本契约声明每步路由与时间衰减规则，改流程只需改文档，省去改代码与重新部署这一步；当团队需要频繁调整多
+    Agent 流程或需要可读的交接约定时，会选择它。
+  usage_reason_en: 'Inference: instead of hard-coding routing and timeouts in scheduling code, SOP.md
+    lets developers declare per-step routing and time-decay rules in an RFC 2119 plain-text contract,
+    so changing a process means editing the document and skips the code change and redeploy; teams that
+    frequently adjust multi-agent flows or need a readable handoff contract would choose it.'

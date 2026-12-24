@@ -292,3 +292,53 @@
     and guidelines as context, reducing steps spent re-explaining and correcting agent output; developers
     using AI agents for games whose output frequently deviates from game-development conventions would
     choose it in that situation.'
+- id: req-full-gamedev-craft-2026-12-24
+  project_slug: gamedev-craft
+  level: full
+  reviewed_at: '2026-12-24T03:11:46Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的需求是让 AI 编码代理按游戏开发惯例产出可运行代码，痛点是通用代理缺少游戏领域约束、需反复纠正；公开材料称指南来自真实游戏构建与发布经验，属结构推理而非用户口述，交付为可注入代理的技能与指南。
+    evidence_ids:
+    - ev-091f378f447d93f3
+    - ev-58dfaa17bb3df2d0
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 181 增至 343 只说明关注度上升，未提供用户反馈、issue 讨论或持续使用证据，无法判断开发者是否真正将其留在工作流中。
+    evidence_ids:
+    - ev-091f378f447d93f3
+    - ev-58dfaa17bb3df2d0
+  - gate: model
+    status: insufficient
+    reason: 作为开源技能包未披露定价或付费路径，收入可能来自个人开发者赞助或团队支持，这是判断而非已验证事实，公开材料无买方证据。
+    evidence_ids:
+    - ev-091f378f447d93f3
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明指南覆盖的引擎、版本、兼容性与人工审核边界，无法核验代理据此生成的游戏代码是否可运行，承诺交付的确定性尚未证实。
+    evidence_ids:
+    - ev-091f378f447d93f3
+    - ev-3ec8102f98081001
+  next_validation: 追踪 gamedev-craft 仓库的 README、issue 与 discussion，核验其技能指南覆盖的引擎与版本、使用方式及用户反馈。
+  market: ''
+  job: 游戏开发者在用 Claude Code、Codex 等 AI 编码代理编写或修改游戏代码时，把游戏开发技能与指南作为上下文交给代理，让代理按游戏开发惯例完成可运行的游戏实现。
+  job_en: Game developers using AI coding agents such as Claude Code or Codex hand the agent game-development
+    skills and guidelines as context so the agent implements runnable game code following game-development
+    conventions.
+  pain: 公开材料只说明这是“从真实游戏构建与发布中总结的经验”，未直接描述用户痛点；结构推理：通用编码代理缺少游戏开发领域约束，易在游戏循环、状态管理、引擎惯例上产出需反复纠正的代码，开发者需自行补写规则。
+  pain_en: 'The public material only says these are lessons from building and shipping real games and
+    does not state user pain directly; structural inference: general coding agents lack game-development
+    constraints and tend to produce code needing repeated correction on game loops, state management and
+    engine conventions, forcing developers to write rules themselves.'
+  current_alternative: 公开材料未说明替代方式；常见旧做法是开发者在每次提示中手写游戏开发约束、查阅引擎文档后逐条纠正代理输出，或直接接受代理的通用实现。
+  current_alternative_en: The public material does not describe alternatives; the common old practice
+    is developers hand-writing game-development constraints in each prompt, consulting engine docs to
+    correct agent output line by line, or accepting the agent's generic implementation.
+  usage_reason: 推断：相较每次手写提示约束，产品把可复用的游戏开发技能与指南直接提供给代理，减少开发者逐条重申规则和事后纠正的步骤，因此正在用编码代理做游戏原型或小项目的开发者会在需要约束代理实现时选择它。
+  usage_reason_en: 'Inference: compared with hand-writing constraints in every prompt, the product supplies
+    reusable game-development skills and guidelines directly to the agent, cutting the steps of restating
+    rules and correcting output afterwards, so developers prototyping games with coding agents would choose
+    it when they need to constrain agent implementation.'

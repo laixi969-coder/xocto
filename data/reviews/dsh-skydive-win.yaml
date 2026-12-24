@@ -88,3 +88,52 @@
     panel keeps the session and approval beside the current work window, and voice approval removes the
     click step; Windows developers who need an agent to operate desktop software would choose it while
     working across multiple windows.'
+- id: req-full-dsh-skydive-win-2026-12-24
+  project_slug: dsh-skydive-win
+  level: full
+  reviewed_at: '2026-12-24T03:11:16Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决代理操作桌面窗口时人工批准打断当前工作的需求：旧做法是切到终端逐条确认或让代理停下等待，不批准则代理无法继续，痛点刚性且交付路径（浮窗查看—批准—代理继续）可确定；此为工作流结构推理，非用户采用证据。
+    evidence_ids:
+    - ev-c7f59555a7ffeb2f
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 59 增至 98，说明有开发者关注，但公开材料没有用户反馈、issue 讨论或采用案例证明它已进入日常批准流程；关注度不能替代持续使用证据。
+    evidence_ids:
+    - ev-c7f59555a7ffeb2f
+    - ev-47aa3fa124184bc6
+  - gate: model
+    status: insufficient
+    reason: 开源插件，可能的付费方是使用 DSH 的 Windows 团队或企业授权，但材料未披露任何收费、赞助或采购路径；这是判断而非已验证事实，不因此否定需求。
+    evidence_ids:
+    - ev-c7f59555a7ffeb2f
+  - gate: truth
+    status: insufficient
+    reason: 系统级鼠标键盘控制与语音“允许”涉及权限范围、误操作防护与人工确认边界，公开材料未说明授权粒度与安全机制，承诺能否确定性交付仍缺证据。
+    evidence_ids:
+    - ev-c7f59555a7ffeb2f
+  next_validation: 收集 dsh-skydive-win 仓库的 README 与 issue/discussion，核验系统级控制的授权范围、语音批准的安全边界，以及是否有用户报告实际使用。
+  market: ''
+  job: Windows 开发者一边在编辑器、浏览器等其他窗口工作，一边让 DSH 代理在桌面执行鼠标键盘操作或定位窗口；当代理发出操作请求时，开发者通过常驻浮窗查看并批准，使代理继续执行。
+  job_en: A Windows developer working in other windows (editor, browser) lets a DSH agent operate the
+    desktop mouse/keyboard or position windows; when the agent requests an action, the developer reviews
+    and approves it in a persistent floating panel so the agent can continue.
+  pain: 代理操作桌面软件时，人工批准是必须的，但旧做法要求开发者切走当前窗口去终端或代理窗口逐条确认，否则代理只能停下等待，工作流被打断。
+  pain_en: Human approval is required before an agent acts on the desktop, but the old way forces the
+    developer to switch away from the current window to confirm each request in the terminal or agent
+    window, or the agent stalls waiting, interrupting the workflow.
+  current_alternative: 切到终端或代理窗口逐条确认请求，或让代理在无人批准时停下等待；也可用远程桌面/其他桌面自动化工具，但同样需要人工确认。
+  current_alternative_en: Switch to the terminal or agent window to confirm each request, or let the agent
+    stop and wait without approval; remote-desktop or other desktop automation tools exist but still require
+    human confirmation.
+  usage_reason: 推断：相较切到终端逐条确认，dsh-skydive-win 用常驻浮窗把会话和批准动作留在当前工作窗口旁，并以语音“允许”替代点击确认，减少切换窗口这一步；因此需要代理操作桌面软件、又不想离开当前窗口的
+    Windows 开发者会在多窗口工作时选择它。
+  usage_reason_en: 'Inference: compared with switching to the terminal to confirm each request, dsh-skydive-win
+    keeps the session and approval action beside the current work window via a persistent floating panel
+    and replaces clicking with voice approval, removing the window-switch step; Windows developers who
+    need an agent to operate desktop software without leaving their current window would choose it while
+    working across multiple windows.'

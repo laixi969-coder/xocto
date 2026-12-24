@@ -661,3 +661,42 @@
     repeated searching inside a PDF, so engineers who look things up while coding would try it; but public
     material gives no usage scenario, user feedback or retention evidence, so why users choose it cannot
     be confirmed.'
+- id: req-full-book-to-skill-2026-12-24
+  project_slug: book-to-skill
+  level: full
+  reviewed_at: '2026-12-24T03:10:12Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决技术书内容难以在编码时随时调用的问题，但公开材料未说明旧流程中哪一步费时、不采用的代价是什么，需求强度无法判断。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集该仓库 README 与 issue 中关于转换流程、实际使用场景和产出质量的公开记录。
+  market: ''
+  job: 工程师在阅读技术书 PDF 并准备在编码工作中查阅时，把书的内容转成可在 Claude Code 中调用的技能，以便在写代码时直接参考书中的方法。
+  job_en: Engineers reading a technical book PDF convert its content into a Claude Code skill so they
+    can reference the book's methods directly while coding.
+  pain: 公开材料只说明可以把 PDF 转成技能，没有说明工程师在查阅技术书时具体卡在哪一步、不解决会损失什么，痛点无法从公开事实还原。
+  pain_en: Public material only says a PDF can be turned into a skill; it does not say which step of consulting
+    a technical book is blocked or what is lost if unsolved, so the pain cannot be reconstructed from
+    public facts.
+  current_alternative: 工程师在 PDF 阅读器中搜索关键词、复制片段到笔记，或把书中的要点手工整理成文档。
+  current_alternative_en: Engineers search keywords in a PDF reader, copy passages into notes, or manually
+    organize key points into documents.
+  usage_reason: 推断：若书的内容能变成编码时可直接调用的技能，可省去在 PDF 中反复检索和手工摘录的步骤；但公开材料未给出使用场景、产出质量或留存证据，无法确认用户为何选择它。
+  usage_reason_en: 'Inference: if book content becomes a skill callable while coding, it could remove
+    repeated searching and manual excerpting in a PDF; but public material gives no usage scenario, output
+    quality or retention evidence, so why users choose it cannot be confirmed.'

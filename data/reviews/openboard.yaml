@@ -252,3 +252,46 @@
     could read and write tasks directly, removing manual copying and script maintenance; however, all
     public evidence points to the OpenBoard teaching whiteboard, so the product capability cannot be confirmed
     and the usage reason lacks factual support.'
+- id: req-full-openboard-2026-12-24
+  project_slug: openboard
+  level: full
+  reviewed_at: '2026-12-24T03:13:38Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决本地项目任务与 AI 代理之间缺少直接接口、需要手工同步的问题；价值结构成立，但实际使用反馈尚未提供。
+    evidence_ids:
+    - ev-d0c9d030a5425d84
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标和分叉显示关注度，但没有用户评价或案例说明团队是否持续使用。
+    evidence_ids:
+    - ev-d0c9d030a5425d84
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露付费路径；可能通过托管、支持或企业部署收费，但这是推断。
+    evidence_ids:
+    - ev-d0c9d030a5425d84
+  - gate: truth
+    status: insufficient
+    reason: 未说明 MCP 接口的权限控制、冲突处理和任务同步边界，交付确定性尚无法核对。
+    evidence_ids:
+    - ev-d0c9d030a5425d84
+  next_validation: 查看 openboard 仓库的 MCP 文档与开放议题，确认代理读写任务的权限、冲突处理和实际使用反馈。
+  market: ''
+  job: 开发团队在本地维护项目任务时，让 AI 代理通过 MCP 读取任务上下文并回写任务状态，从而完成代理与看板之间的双向同步。
+  job_en: When maintaining project tasks locally, development teams let AI agents read task context and
+    write back task status through MCP, completing two-way synchronization between agents and the board.
+  pain: 任务看板与 AI 代理之间缺少直接接口，团队需要手工复制任务、维护代理上下文，或把项目数据迁到云端服务；公开材料未提供用户抱怨或采用反馈，这是基于产品能力与工作流的结构推理。
+  pain_en: There is no direct interface between task boards and AI agents, so teams manually copy tasks,
+    maintain agent context, or move project data to cloud services; public materials provide no user complaints
+    or adoption feedback, so this is a structural inference from product capability and workflow.
+  current_alternative: 团队通常使用云端项目管理工具，再通过复制粘贴或自定义脚本把任务传给 AI 代理。
+  current_alternative_en: Teams typically use cloud project management tools and then pass tasks to AI
+    agents through copy-paste or custom scripts.
+  usage_reason: 推断：openboard 把任务库放在本地并提供 MCP 接口，代理可直接读取和更新任务，省去手工复制与脚本维护；重视本地数据或已在用 MCP 代理的开发团队会因此选择它。
+  usage_reason_en: 'Inference: openboard keeps the task store local and exposes an MCP interface, so agents
+    can read and update tasks directly, removing manual copying and script maintenance; development teams
+    prioritizing local data or already using MCP agents would choose it.'

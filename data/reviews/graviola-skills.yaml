@@ -177,3 +177,50 @@
     assistant calls the people-search workspace via MCP and returns compared evidence plus outreach drafts,
     removing the retrieval and aggregation steps; accuracy and review burden are unknown without user
     feedback.'
+- id: req-full-graviola-skills-2026-12-24
+  project_slug: graviola-skills
+  level: full
+  reviewed_at: '2026-12-24T03:12:11Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决投资或招聘人员检索人物资料、比对证据并准备外联的需求；痛点是人物背景分散、人工核对耗时易漏。公开材料仅给出产品能力，痛点与不采用后果属工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-7800d37781e881ca
+  - gate: consensus
+    status: insufficient
+    reason: 仅有官方项目描述与仓库星标（112→113），属关注度而非采用证据；缺少用户评价、客户案例或讨论，无法判断是否形成持续使用共识。
+    evidence_ids:
+    - ev-7800d37781e881ca
+    - ev-f44c0d564a7c8809
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、订阅或采购路径；按产品形态推断买方可能是使用 Graviola 人物搜索工作区的投资机构或招聘团队，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-7800d37781e881ca
+  - gate: truth
+    status: insufficient
+    reason: 公开描述未说明人物证据来源、比对准确性、人工确认边界与数据合规限制，交付能否确定性发生无法核验；MCP 接入本身不构成交付保证。
+    evidence_ids:
+    - ev-7800d37781e881ca
+  next_validation: 追踪 Graviola 官方文档与定价页，确认人物搜索工作区的数据来源、使用限制、人工确认流程与付费方式。
+  market: ''
+  job: 投资或招聘人员在批量筛选候选人、潜在创始人或投资人时，把分散的人物资料交给助手，通过 MCP 连接 Graviola 人物搜索工作区，检索并比对证据后产出可用的外联内容。
+  job_en: Investment or recruiting staff screening candidates, founders, or investors in bulk hand people
+    data to an assistant connected via MCP to the Graviola people-search workspace, then retrieve and
+    compare evidence to produce usable outreach material.
+  pain: 公开材料只说明产品能检索人物、比对证据并准备外联；据此推断，人物背景散落在多个来源，人工逐条检索、交叉核对并整理成外联文案耗时且易漏关键证据，这是工作流结构推理而非用户口述。
+  pain_en: Public material only states the product can research people, compare evidence, and prepare
+    outreach; inferred from that workflow, backgrounds are scattered across sources and manual cross-checking
+    plus drafting is slow and prone to missing key evidence — a workflow-structure inference, not user
+    testimony.
+  current_alternative: 人员手动在多个公开来源搜索人物资料、整理成表格或文档，再自行撰写外联邮件；公开材料未描述其他替代工具。
+  current_alternative_en: Staff manually search multiple public sources, compile spreadsheets or documents,
+    and write outreach emails themselves; public material describes no other substitute tool.
+  usage_reason: 推断：相较逐条搜索与手工整理表格，产品通过 MCP 让助手直接调用人物搜索工作区完成检索、证据比对并起草外联，省去跨来源复制与汇总这一步，因此批量筛选候选人的投资或招聘人员可能选择它；实际准确性与人工确认环节尚未核验。
+  usage_reason_en: 'Inference: versus step-by-step searching and manual spreadsheet compilation, the product
+    lets an assistant call the people-search workspace via MCP to retrieve, compare evidence, and draft
+    outreach, removing the cross-source copying and aggregation step, so investment or recruiting staff
+    screening in bulk may choose it; actual accuracy and human-confirmation steps are unverified.'

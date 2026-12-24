@@ -40,3 +40,46 @@
   usage_reason_en: 'Inference: it turns a spare phone into a magnified view in the browser, removing the
     need to buy and set up a dedicated microscope, so it would be chosen on a tight budget or for ad-hoc
     troubleshooting; actual image quality and stability have no public evidence yet.'
+- id: req-full-sparescope-2026-12-24
+  project_slug: sparescope
+  level: full
+  reviewed_at: '2026-12-24T03:15:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决电路板检查时缺少低成本放大手段的需求：专用显微镜贵且占地方，手机直拍难以稳定放大，不处理的后果是焊点缺陷难以发现。公开材料仅一句定位，痛点与交付闭环属工作流结构推理。
+    evidence_ids:
+    - ev-37ac194ca2c0f13b
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有 公开资料 上的一句产品定位，没有用户反馈、评价或采用数据，无法判断维修人员是否接受手机成像方案。
+    evidence_ids:
+    - ev-37ac194ca2c0f13b
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与买方，个人维修者与小批量工厂的付费路径均不明确；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-37ac194ca2c0f13b
+  - gate: truth
+    status: insufficient
+    reason: 未说明成像分辨率、延迟以及是否具备测量或标注能力，交付确定性无法核对。
+    evidence_ids:
+    - ev-37ac194ca2c0f13b
+  next_validation: 追踪 SpareScope 的官网定价、客户案例、公开部署文档及 issue/discussion。
+  market: ''
+  job: 电子维修人员或硬件爱好者在检查电路板焊点与元件时，用闲置手机作为摄像头，在浏览器里放大查看细节，完成焊接或故障排查。
+  job_en: Electronics repair technicians or hardware hobbyists use a spare phone as a camera to magnify
+    solder joints and components in the browser while inspecting a circuit board for soldering or troubleshooting.
+  pain: 专用显微镜价格高且占地方，用手机直接拍又难以稳定放大看清细节；公开材料只有一句产品定位，未提供维修人员的抱怨或采用反馈，痛点强度属结构推理。
+  pain_en: Dedicated microscopes are expensive and take up space, while shooting directly with a phone
+    makes it hard to magnify steadily and see details; public material is only a one-line positioning
+    with no technician complaints or adoption feedback, so pain intensity is a structural inference.
+  current_alternative: 购买台式显微镜或放大镜，或用手机拍照后放大查看。
+  current_alternative_en: Buying a desktop microscope or magnifier, or taking phone photos and zooming
+    in afterward.
+  usage_reason: 推断：它把闲置手机变成浏览器里的放大画面，省去购买和摆放专用显微镜的步骤，预算有限或临时排查的维修者会在该情境下选择它；实际成像质量与稳定性尚无公开证据。
+  usage_reason_en: 'Inference: it turns a spare phone into a magnified view in the browser, removing the
+    need to buy and set up a dedicated microscope, so budget-limited or ad-hoc troubleshooters would choose
+    it in that situation; actual image quality and stability have no public evidence yet.'

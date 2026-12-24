@@ -309,3 +309,48 @@
     svgdiagram renders locally from JSON using a fixed template library, reducing style rework and editability
     problems; content teams needing consistent chart standards would choose it when producing report charts
     in batches.'
+- id: req-full-svgdiagram-2026-12-24
+  project_slug: svgdiagram
+  level: full
+  reviewed_at: '2026-12-24T03:15:30Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 AI 生成图表样式不统一、不可编辑和人工重绘的问题；公开材料给出 1,073 个模板与本地 JSON 渲染闭环，价值结构成立，但痛点强度属工作流推理。
+    evidence_ids:
+    - ev-db5a95d338ae7a0b
+    - ev-eb4e733c03ac0141
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 114 增至 312 只反映关注度，缺少内容团队或报告制作方的使用反馈、客户案例与持续采用证据。
+    evidence_ids:
+    - ev-b30411c9c4085815
+    - ev-db5a95d338ae7a0b
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露模板库授权、渲染次数或订阅定价，钱可能来自 to B 团队订阅或 to VC 融资，但公开材料无法确认付费路径。
+    evidence_ids:
+    - ev-db5a95d338ae7a0b
+  - gate: truth
+    status: insufficient
+    reason: 本地 CLI、MCP 与 SDK 能力有说明，但缺少可复现实测验证 JSON 到 SVG 的输出质量、模板覆盖与人工确认边界。
+    evidence_ids:
+    - ev-eb4e733c03ac0141
+  next_validation: 收集 svgdiagram 官方文档或可复现实测，核验 JSON 输入到 SVG 输出的模板覆盖与渲染质量。
+  market: ''
+  job: 内容或产品团队在制作报告、文档时，把结构化数据或图表规范交给 AI 代理，需要得到样式统一、可编辑的 SVG 图表文件。
+  job_en: Content or product teams producing reports and documents hand structured data or chart specs
+    to an AI agent and need consistent, editable SVG diagram files.
+  pain: 公开材料只说明产品提供 1,073 个模板和本地渲染能力，未直接记录用户抱怨；结构推理是：让 AI 自由生成图表常出现样式不统一、不可编辑或需反复调整，人工重绘又耗时。
+  pain_en: Public materials only describe 1,073 templates and local rendering, not user complaints; the
+    structural inference is that letting AI freely generate charts often yields inconsistent, non-editable
+    output needing rework, while manual redrawing is time-consuming.
+  current_alternative: 公开材料称其为 Napkin 的开源替代；旧做法通常是设计工具手工绘图、套用零散模板，或让 AI 输出代码后人工修改。
+  current_alternative_en: Public materials call it an open-source alternative to Napkin; the old approach
+    is typically manual drawing in design tools, scattered templates, or AI-generated code edited by hand.
+  usage_reason: 推断：相较让 AI 自由生成再人工修图，svgdiagram 用固定模板库从 JSON 本地渲染，减少样式返工和不可编辑的问题，适合需要统一图表规范的内容团队。
+  usage_reason_en: 'Inference: compared with letting AI freely generate charts and then editing them,
+    svgdiagram renders locally from JSON using a fixed template library, reducing style rework and editability
+    problems; it suits content teams needing consistent chart standards.'

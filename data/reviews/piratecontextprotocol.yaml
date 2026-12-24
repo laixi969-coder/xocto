@@ -39,3 +39,44 @@
   usage_reason_en: 'Inference: versus writing plugins one by one or waiting for approval, PCP lets an
     agent open a link to reach user-controlled resources, cutting integration work and approval waits,
     so developers of self-hosted systems would use it for fast onboarding.'
+- id: req-full-piratecontextprotocol-2026-12-24
+  project_slug: piratecontextprotocol
+  level: full
+  reviewed_at: '2026-12-24T03:14:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决代理连接自有系统需插件、SDK 或厂商审批的接入痛点，旧替代是逐个写插件或等平台开放；公开说明给出链接即接入的动作与交付，属工作流结构推理。
+    evidence_ids:
+    - ev-aeaa9c9eca20139b
+  - gate: consensus
+    status: insufficient
+    reason: 有 515 星与 16 个分叉，但缺少用户评价或客户案例，无法确认持续采用；关注度不能替代采用证据。
+    evidence_ids:
+    - ev-aeaa9c9eca20139b
+  - gate: model
+    status: insufficient
+    reason: 开源免费，未披露付费路径；可能靠托管网关或审计服务收费，这是判断而非事实，公开材料未出现买方或收费方。
+    evidence_ids:
+    - ev-aeaa9c9eca20139b
+  - gate: truth
+    status: insufficient
+    reason: 以 GET 请求写入存在安全与幂等风险，权限与人工确认边界未说明，无法核对写入类承诺能否确定性交付。
+    evidence_ids:
+    - ev-aeaa9c9eca20139b
+  next_validation: 收集 PCP 官方文档或仓库 issue 中关于 GET 写入的安全与权限控制说明。
+  market: ''
+  job: 开发者在自建服务中让 AI 代理通过链接读取或写入用户自控资源，完成跨系统数据操作。
+  job_en: Developers let AI agents read or write user-controlled resources via a link in self-hosted services
+    to complete cross-system data operations.
+  pain: 让代理连接自有系统通常要写插件、SDK 或等厂商审批，接入成本高且受制于平台。
+  pain_en: Connecting agents to self-owned systems usually requires plugins, SDKs or vendor approval,
+    making integration costly and platform-dependent.
+  current_alternative: 为每个系统编写 MCP 插件或 SDK，或等待平台开放审批。
+  current_alternative_en: Writing an MCP plugin or SDK per system, or waiting for platform approval.
+  usage_reason: 推断：相较逐个写插件或等审批，PCP 让代理打开一个链接即可访问用户自控资源，减少接入开发与审批等待，因此自建内部系统的开发者会在快速接入场景选用它。
+  usage_reason_en: 'Inference: versus writing plugins one by one or waiting for approval, PCP lets an
+    agent open a link to reach user-controlled resources, cutting integration work and approval waits,
+    so developers of self-hosted systems would use it for fast onboarding.'

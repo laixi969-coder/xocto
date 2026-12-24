@@ -224,3 +224,48 @@
   usage_reason_en: 'Inference: fcode puts the CLI, terminal UI, desktop app and MCP/ACP connections in
     one runtime with built-in /swarm, reducing interface switching and manual task splitting; developers
     needing multi-agent coordination may choose it for that reason.'
+- id: req-full-fcode-2026-12-24
+  project_slug: fcode
+  level: full
+  reviewed_at: '2026-12-24T03:11:31Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开证据全部指向 Fortran 论坛与少儿编程平台，与编码代理产品无关，无法还原用户任务、痛点、旧替代或不采用的后果；候选摘要仅为功能罗列，价值结构无法成立。
+    evidence_ids:
+    - ev-da740c4b74959fcf
+    - ev-8d8d6516ed0f288c
+    - ev-12210d2fbcea50eb
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 fcode 官方仓库或官网的 README、发布说明与 issue 讨论，确认其真实产品定位、可复现的编码代理任务交付结果及人工确认流程。
+  market: ''
+  job: 开发者希望在本地终端或桌面环境中，把代码库修改、命令执行和多代理协作任务交给编码代理，并通过 MCP、ACP 接入外部工具或代理完成开发工作。
+  job_en: Developers want to hand codebase edits, command execution and multi-agent tasks to a coding
+    agent in a local terminal or desktop environment, connecting external tools or agents via MCP and
+    ACP to complete development work.
+  pain: 公开材料未提供任何用户痛点证据：没有开发者反馈、issue 讨论或客户案例说明在编辑器、终端与外部工具间切换或手工拆分多代理任务造成了何种可核对负担。
+  pain_en: 'The public materials provide no user-pain evidence: no developer feedback, issue discussion
+    or customer case shows what verifiable burden arises from switching among editors, terminals and external
+    tools or manually splitting multi-agent tasks.'
+  current_alternative: 公开材料未记录开发者当前如何完成同类任务；候选摘要仅描述 fcode 自身功能，未说明其替代的旧做法（如现有编码代理 CLI、编辑器插件或脚本）。
+  current_alternative_en: The public materials do not record how developers currently accomplish this
+    task; the candidate summary only describes fcode's own features and does not identify the prior practice
+    it replaces (e.g. existing coding-agent CLIs, editor plugins or scripts).
+  usage_reason: 推断：若 fcode 能把命令行、终端界面、桌面端与 MCP、ACP 接入放在同一运行环境并内置 /swarm 协作，需要多代理协作的开发者可能因此减少界面切换与手工拆分任务的步骤；但公开材料未提供任何采用或反馈证据支持这一动机。
+  usage_reason_en: 'Inference: if fcode places the CLI, terminal UI, desktop app and MCP/ACP connections
+    in one runtime with built-in /swarm collaboration, developers needing multi-agent coordination might
+    reduce interface switching and manual task splitting; however, no public adoption or feedback evidence
+    supports this motive.'

@@ -129,3 +129,46 @@
     output, it could cut manual re-checking and false-positive triage; but all available evidence points
     to OSM Worldwide shipping and Online Soccer Manager, unrelated to this project, so no adoption motive
     is supported.'
+- id: req-full-osm-2026-12-24
+  project_slug: osm
+  level: full
+  reviewed_at: '2026-12-24T03:13:52Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决赏金或 CTF 中代理执行探测命令并核验标记的任务，但公开证据全部指向足球经理游戏与包裹追踪，无任何安全研究员痛点、旧替代或不采用后果的材料，价值结构无法成立。
+    evidence_ids:
+    - ev-160dc4bb87c4a16a
+    - ev-6a341b52877c7081
+    - ev-4a7bea075a997914
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 osm 项目自身的公开仓库 README、发布说明与 issue/discussion，确认其是否真实存在沙箱执行、标记核验与命令授权范围，并核对官网或定价页。
+  market: ''
+  job: 安全研究员在漏洞赏金、渗透测试或 CTF 中，需要让终端代理在沙箱内执行探测命令，并从真实命令输出中确认漏洞标记或结果。
+  job_en: Security researchers in bug bounty, pentesting or CTF need a terminal agent to run probing commands
+    inside a sandbox and confirm vulnerability flags or results from real command output.
+  pain: 公开材料未提供任何用户痛点证据：没有研究员抱怨手工逐条执行探测命令耗时、代理凭猜测报告标记造成误报，或本机执行命令带来越权风险的公开记录。
+  pain_en: 'The public material contains no user pain evidence: no public record of researchers complaining
+    about slow manual command execution, agents guessing flags and producing false positives, or host
+    execution creating unauthorized-access risk.'
+  current_alternative: 公开材料未描述安全研究员当前的替代做法，例如终端手动运行扫描与利用命令、脚本记录输出，或把命令交给通用聊天助手后自行复核。
+  current_alternative_en: The public material does not describe current alternatives such as manually
+    running scanning and exploitation commands in a terminal, logging output with scripts, or handing
+    commands to a general chat assistant and verifying results oneself.
+  usage_reason: 推断：若 osm 真能在沙箱中执行命令并要求标记由真实输出证明，可减少研究员逐条复核与误报排查；但现有证据全部指向足球经理游戏与包裹追踪，无法支撑该因果链。
+  usage_reason_en: 'Inference: if osm truly runs commands in a sandbox and requires flags to be proven
+    by real output, it could cut manual re-checking and false-positive triage; but all current evidence
+    points to a soccer manager game and package tracking, so this causal chain is unsupported.'

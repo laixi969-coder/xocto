@@ -40,3 +40,50 @@
   usage_reason_en: 'Inference: compared with manual window switching or pre-written scripts, voice commands
     with streaming micro-actions reduce step-by-step clicking, and 20ms barge-in lets users stop errors
     before they occur, suiting frequent repetitive desktop operators.'
+- id: req-full-dsh-skydive-2-2026-12-24
+  project_slug: dsh-skydive-2
+  level: full
+  reviewed_at: '2026-12-24T03:11:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决跨应用重复桌面操作耗时、文本代理无法直接操作界面的需求，语音打断降低误操作代价；这是基于产品说明的工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-3c275c2be396b7db
+  - gate: consensus
+    status: insufficient
+    reason: 仓库 44 星仅反映开发者关注度，缺少用户反馈、采用案例或重复使用证据，无法判断共识强度；中文生态检索未发现相关公开资料。
+    evidence_ids:
+    - ev-3c275c2be396b7db
+    - ev-96eed8b953d2e60b
+  - gate: model
+    status: insufficient
+    reason: 开源插件未披露定价或付费路径；可能由个人开发者或企业按部署付费，这是判断而非已验证事实，公开材料无收入或采购记录。
+    evidence_ids:
+    - ev-3c275c2be396b7db
+  - gate: truth
+    status: insufficient
+    reason: 材料提到低于 1ms 安全制动，但未说明误操作边界、人工确认与失败恢复机制，交付确定性缺少可核验的文档或演示。
+    evidence_ids:
+    - ev-3c275c2be396b7db
+  next_validation: 收集该仓库的 issue、discussion 或演示记录，核验安全制动、人工确认边界及真实桌面任务中的失败恢复情况。
+  market: ''
+  job: Windows 用户在处理跨应用重复桌面任务（如多窗口间切换、重复点击与输入）时，用语音向 DeepSeek Harness 发出指令，让桌面代理执行点击、输入等微动作，并在代理偏离预期时立即打断。
+  job_en: Windows users handling repetitive cross-application desktop tasks (switching windows, repeated
+    clicks and typing) issue voice commands to DeepSeek Harness so a desktop agent performs click/type
+    micro-actions, interrupting immediately when it deviates.
+  pain: 公开材料显示产品主打流式微动作与 20ms VAD 打断，可推断其针对的痛点是：手动在多窗口间切换和重复点击耗时，纯文本代理无法直接操作界面，而语音驱动桌面操作若不能即时叫停，错误动作会带来风险。
+  pain_en: 'Public materials emphasize streaming micro-actions and 20ms VAD barge-in, implying the pain
+    addressed: manual window switching and repeated clicking is time-consuming, text-only agents cannot
+    operate the UI, and voice-driven desktop actions without instant interruption risk erroneous actions.'
+  current_alternative: 用户目前手动操作，或使用脚本、宏和通用桌面自动化工具；这些方案对自然语言指令和即时打断支持有限（推断，公开材料未给出对比评测）。
+  current_alternative_en: Users currently act manually or rely on scripts, macros and general desktop
+    automation tools, which offer limited natural-language control and instant interruption (inference;
+    no comparative evaluation in public materials).
+  usage_reason: 推断：相较手动逐步点击或预先编写脚本，语音指令配合流式微动作可省去逐步点击的负担，20ms 打断让用户能在错误动作发生前叫停，因此高频重复桌面操作者会在需要自然语言驱动且要求可随时中止的场景选择它。
+  usage_reason_en: 'Inference: compared with step-by-step manual clicking or pre-written scripts, voice
+    commands with streaming micro-actions remove the step-by-step clicking burden, and 20ms barge-in lets
+    users halt before an erroneous action lands, so frequent repetitive desktop operators would choose
+    it where natural-language control with instant abort is needed.'

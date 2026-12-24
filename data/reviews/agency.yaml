@@ -40,3 +40,46 @@
   usage_reason_en: The only description is “give your agents the computer you own,” which does not show
     which step it removes compared with existing practice or which verifiable result it improves, so user
     choice cannot be explained.
+- id: req-full-agency-2026-12-24
+  project_slug: agency
+  level: full
+  reviewed_at: '2026-12-24T03:08:29Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它可能解决本地编码代理访问自有电脑文件与工具的需求，但公开材料只有一句产品口号，未说明具体任务、痛点、不采用后果与交付闭环，价值结构无法还原。
+    evidence_ids:
+    - ev-499b2d418d627aed
+    - ev-b64e6f6ccd4bd0e2
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Agency 官方页面或文档中关于代理可访问范围、权限控制、人工确认和交付结果的说明。
+  market: ''
+  job: 开发者在本地运行编码代理时，希望让代理读取自己电脑上的文件并调用本机工具，同时把代理可执行的动作限制在可控范围内，以完成编码任务。
+  job_en: Developers running coding agents locally want the agent to read files and call tools on their
+    own machine while keeping its executable actions within a controlled scope, so the coding task can
+    be completed.
+  pain: 公开材料只有“把自有电脑交给代理”一句，未说明代理访问本机时具体卡在哪一步、权限失控或配置成本带来什么后果，痛点强度无法从证据还原。
+  pain_en: The only public description is “give your agents the computer you own”; it does not identify
+    which step is painful when an agent accesses a local machine or what permission or setup costs follow,
+    so pain intensity cannot be reconstructed from evidence.
+  current_alternative: 开发者通常使用本地终端、IDE 内置终端或编码代理自带的本地执行与沙箱功能；材料未说明 Agency 与这些做法的差异。
+  current_alternative_en: Developers typically use a local terminal, an IDE terminal, or a coding agent’s
+    built-in local execution and sandboxing; the materials do not explain how Agency differs from these
+    approaches.
+  usage_reason: 现有材料无法说明 Agency 相较本地终端或代理自带执行减少了哪一步负担或改善了哪项可核对结果，因此不能判断哪类用户会在什么情况下选择它。
+  usage_reason_en: The materials do not show which step Agency removes compared with a local terminal
+    or built-in agent execution, or which verifiable result it improves, so it is not possible to say
+    which users would choose it and when.

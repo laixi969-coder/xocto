@@ -92,3 +92,51 @@
     platform by platform, ReelFlow puts transcripts, hook analysis, 9:16 clipping, and multi-platform
     publishing into one local workbench, reducing tool switching and repeated uploads; operations teams
     producing livestream clips frequently are more likely to choose it.'
+- id: req-full-reelflow-2026-12-24
+  project_slug: reelflow
+  level: full
+  reviewed_at: '2026-12-24T03:14:38Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决直播后把长回放转成多平台短视频的需求，痛点是逐字稿、切片和发布分散且重复劳动多；仓库说明已覆盖逐字稿提取、钩子拆解、9:16 切片与多平台发布，属工作流结构推理，切片质量与发布稳定性仍待核验。
+    evidence_ids:
+    - ev-74e6dea1afa6d9dd
+    - ev-25babde99035cada
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 74 增至 132，说明关注度上升，但没有用户反馈、客户案例或持续使用证据，不能据此判断共识。
+    evidence_ids:
+    - ev-74e6dea1afa6d9dd
+    - ev-25babde99035cada
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未披露定价或付费路径；可能的买方是直播电商团队、MCN 或独立创作者，但这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-25babde99035cada
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明切片是否可直接投放、多平台发布是否稳定，以及人工确认边界；这些直接影响交付确定性。
+    evidence_ids:
+    - ev-25babde99035cada
+  next_validation: 收集 ReelFlow 仓库的 issue、讨论或发布说明，核验直播切片质量、多平台发布稳定性和人工确认流程。
+  market: ''
+  job: 短视频运营或直播团队在直播结束后，拿到长回放和逐字稿，需要挑出高光片段、改写成 9:16 短视频并发布到抖音、小红书、B站、快手、TikTok、视频号等多个平台。
+  job_en: After a livestream ends, short-video operators or livestream teams take the long replay and
+    transcript, select highlight segments, adapt them into 9:16 short videos, and publish them to Douyin,
+    Xiaohongshu, Bilibili, Kuaishou, TikTok, and WeChat Channels.
+  pain: 直播回放长、信息密度低，逐字稿提取、钩子拆解、切片和跨平台发布分散在多个工具里，运营要反复回看、手动剪辑并逐平台上传，耗时且容易漏发。
+  pain_en: Livestream replays are long and low-density; transcript extraction, hook analysis, clipping,
+    and cross-platform publishing are spread across tools, so operators repeatedly review footage, edit
+    manually, and upload platform by platform, which is time-consuming and error-prone.
+  current_alternative: 运营通常用剪辑软件手动切片、用转写工具生成字幕，再逐个平台登录上传；仓库未提供与这些替代方案的对比数据。
+  current_alternative_en: Operators typically clip manually in editing software, use transcription tools
+    for subtitles, and log in to each platform to upload separately; the repository provides no comparison
+    data against these alternatives.
+  usage_reason: 推断：相较手动回看直播、剪辑并逐平台上传，ReelFlow 把逐字稿提取、钩子拆解、9:16 高光切片和多平台发布放进同一本地工作台，减少在多个工具间切换和重复上传的步骤；需要高频产出直播切片的运营团队更可能选择它。
+  usage_reason_en: 'Inference: compared with manually reviewing livestreams, editing clips, and uploading
+    platform by platform, ReelFlow puts transcript extraction, hook analysis, 9:16 highlight clipping,
+    and multi-platform publishing into one local workbench, reducing tool switching and repeated uploads;
+    operations teams producing livestream clips frequently are more likely to choose it.'

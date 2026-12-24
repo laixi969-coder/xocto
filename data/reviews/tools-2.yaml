@@ -87,3 +87,48 @@
     removing the step of reading logs line by line or writing ad-hoc grep rules, and running offline means
     logs need not be uploaded to a third party; developers who share agent logs for troubleshooting would
     choose it before sending them out.'
+- id: req-full-tools-2-2026-12-24
+  project_slug: tools-2
+  level: full
+  reviewed_at: '2026-12-24T03:15:47Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决编码代理日志可能泄露密钥的问题，日志共享或提交后难以撤回，痛点具体且后果明确；但公开材料仅有产品描述，痛点与替代方式属工作流推理。
+    evidence_ids:
+    - ev-98e962a01687b547
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品页面描述，没有用户反馈、采用数据或公开讨论，无法判断团队是否已把它纳入提交前检查。
+    evidence_ids:
+    - ev-98e962a01687b547
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与买方；推断可能由开发团队按席位或扫描量付费，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-98e962a01687b547
+  - gate: truth
+    status: insufficient
+    reason: 检测规则、误报处理与扫描范围均未说明，离线扫描能否覆盖实际日志格式无法核对。
+    evidence_ids:
+    - ev-98e962a01687b547
+  next_validation: 收集 agent-leak-scan 官方页面或仓库文档，核对检测规则、支持的日志格式与是否提供定价。
+  market: ''
+  job: 开发团队在把 Cursor 或 Claude Code 的编码代理日志用于排查问题或对外共享之前，需要确认日志里没有混入密钥等敏感信息并处理。
+  job_en: Before using Cursor or Claude Code coding-agent logs for troubleshooting or sharing them externally,
+    development teams need to confirm the logs contain no leaked secrets or other sensitive information
+    and handle them.
+  pain: 公开材料只给出产品描述，未提供用户痛点证据；从任务结构推断，编码代理日志会记录上下文与命令输出，密钥可能随之写入，日志一旦被共享或提交，泄露难以撤回。
+  pain_en: Public materials only give the product description and no user pain evidence; inferred from
+    the task structure, coding-agent logs record context and command output, so secrets can end up written
+    into them, and once a log is shared or committed the leak is hard to undo.
+  current_alternative: 公开材料未说明现有替代方式；从工作流结构推断，团队通常靠人工翻查日志，或依赖代码仓库的密钥扫描工具，但后者未必覆盖代理日志这类文件。
+  current_alternative_en: Public materials do not describe current alternatives; inferred from the workflow
+    structure, teams typically review logs by hand or rely on repository secret scanners, which may not
+    cover files such as agent logs.
+  usage_reason: 推断：它把日志密钥检查做成一次离线扫描，省去人工逐行翻查日志的步骤；需要共享代理日志排查问题的开发团队会在提交或外发前选择它。
+  usage_reason_en: 'Inference: it turns log secret checking into a single offline scan, removing the step
+    of reading logs line by line; development teams that share agent logs for troubleshooting would choose
+    it before committing or sending them out.'

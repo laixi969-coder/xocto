@@ -89,3 +89,50 @@
     placing browsing, filtering, and export in one desktop interface and reducing step-by-step browser
     browsing and manual downloads, so Mac users with self-hosted photo libraries would choose it when
     organizing and exporting photos.'
+- id: req-full-semblense-2026-12-24
+  project_slug: semblense
+  level: full
+  reviewed_at: '2026-12-24T03:14:48Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决自建 Immich 的 Mac 用户在桌面端浏览、整理和导出家庭照片的需求，痛点是网页端操作繁琐、缺少原生客户端；这是基于产品说明的工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-0a5a3e8534ffb4be
+    - ev-fbbec3ba36c8833b
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有产品自述和“Native macOS Immich App”标签，未出现社区讨论、下载量或持续使用证据，无法判断关注是否转化为采用。
+    evidence_ids:
+    - ev-fbbec3ba36c8833b
+  - gate: model
+    status: insufficient
+    reason: 页面未披露定价、付费路径或商业模式；买方可能是自建照片库的个人用户，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-8eaf2eced927168f
+  - gate: truth
+    status: insufficient
+    reason: 材料只说明它是原生 macOS Immich 应用，未说明具体功能范围、导出与同步的交付确定性，也未提及 AI 能力或人工边界。
+    evidence_ids:
+    - ev-0a5a3e8534ffb4be
+  next_validation: 收集 semblense 官网的用户指南与发布说明，核验其具体功能范围、导出与同步的交付方式以及是否披露定价。
+  market: ''
+  job: 自建 Immich 服务器的 Mac 用户在整理家庭照片时，打开 semblense 连接自己的 Immich 服务器，处理服务器上的照片与视频，完成浏览、筛选、整理和导出，用于归档或分享。
+  job_en: Mac users running a self-hosted Immich server open semblense to connect to their Immich server
+    and work through photos and videos there, browsing, filtering, organizing and exporting them for archiving
+    or sharing.
+  pain: 公开材料只说明 Immich 以网页端为主，Mac 用户缺少原生桌面客户端；据此推断，在浏览器中逐张浏览、筛选并手动下载大量照片再转入本地应用，步骤繁琐且体验割裂。
+  pain_en: Public material only states that Immich is primarily web-based and Mac users lack a native
+    desktop client; by inference, browsing, filtering and manually downloading large photo sets in a browser
+    before moving them into a local app is cumbersome and fragmented.
+  current_alternative: 用户目前通过浏览器访问 Immich 网页端，或手动把照片下载到本地再用系统照片应用整理。
+  current_alternative_en: Users currently access Immich through a browser, or manually download photos
+    locally and organize them with the system Photos app.
+  usage_reason: 推断：semblense 作为原生 macOS 客户端直接连接 Immich 服务器，把浏览、筛选和导出放在同一个桌面窗口内完成，省去在浏览器中逐张操作和手动下载再导入本地应用的两步负担，因此自建照片库的
+    Mac 用户会在整理和导出照片时选择它。
+  usage_reason_en: 'Inference: as a native macOS client connecting directly to the Immich server, semblense
+    keeps browsing, filtering and exporting in one desktop window, removing the browser step-by-step work
+    and the manual download-then-import detour, so Mac users with self-hosted libraries would choose it
+    when organizing and exporting photos.'

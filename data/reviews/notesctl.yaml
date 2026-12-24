@@ -42,3 +42,47 @@
     Apple Notes reading, search and writing as CLI and agent-callable interfaces, removing the step of
     moving notes item by item, so heavy Apple Notes users relying on agents to organize material would
     choose it.'
+- id: req-full-notesctl-2026-12-24
+  project_slug: notesctl
+  level: full
+  reviewed_at: '2026-12-24T03:13:26Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 AI 代理无法直接访问 Apple Notes 的需求，痛点是手动复制粘贴和逐条查找；公开说明显示其以 CLI 与 MCP 接口完成读取、搜索和写入，结构推理成立。
+    evidence_ids:
+    - ev-bec5d2b67ae8025b
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库 50 星关注度，没有用户反馈、issue 或持续使用数据，尚不能判断是否形成使用共识。
+    evidence_ids:
+    - ev-bec5d2b67ae8025b
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露商业化路径；推断可能通过托管服务或团队部署收费，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-bec5d2b67ae8025b
+  - gate: truth
+    status: insufficient
+    reason: 写入权限范围、冲突处理与数据安全边界，公开材料未说明，无法确认交付的确定性。
+    evidence_ids:
+    - ev-bec5d2b67ae8025b
+  next_validation: 收集 notesctl 仓库的 issue 或讨论，以核验实际使用中的权限、写入冲突与采用情况。
+  market: ''
+  job: 使用 Apple Notes 的知识工作者在让 AI 代理整理资料时，需要从笔记库中读取、搜索并写入笔记，以完成批量检索和更新。
+  job_en: Knowledge workers using Apple Notes need to read, search and write notes in their library when
+    asking AI agents to organize material, so they can batch-retrieve and update notes.
+  pain: 笔记锁在 Apple Notes 应用内，AI 代理无法直接访问，用户只能手动复制粘贴或逐条查找，批量整理负担重。
+  pain_en: Notes are locked inside the Apple Notes app and agents cannot access them directly, so users
+    must copy-paste or search item by item, making batch organization burdensome.
+  current_alternative: 手动在 Apple Notes 中搜索和复制粘贴，或使用通用自动化脚本自行对接。
+  current_alternative_en: Manually searching and copy-pasting in Apple Notes, or writing general automation
+    scripts to connect it.
+  usage_reason: 推断：相较手动复制粘贴或自写脚本，notesctl 把 Apple Notes 的读取、搜索和写入暴露为命令行与代理可调用的接口，减少用户逐条搬运笔记的步骤，因此重度使用
+    Apple Notes 且依赖代理整理资料的用户会选择它。
+  usage_reason_en: 'Inference: compared with manual copy-paste or custom scripts, notesctl exposes Apple
+    Notes reading, search and writing as CLI and agent-callable interfaces, removing the step of moving
+    notes item by item, so heavy Apple Notes users relying on agents to organize material would choose
+    it.'

@@ -41,3 +41,50 @@
     instructions so Claude Code locates and edits frame-level segments directly, reducing segment-by-segment
     searching and trimming; editors and content teams with frequent revisions would try it, though public
     feedback on accuracy is absent.'
+- id: req-full-hyperframes-2026-12-24
+  project_slug: hyperframes
+  level: full
+  reviewed_at: '2026-12-24T03:12:21Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决按帧修改和重制视频的重复剪辑任务，痛点在于手工定位与裁剪耗时；结构上成立，但具体交付准确性未核验。
+    evidence_ids:
+    - ev-9824cec8e4612f08
+    - ev-df0041c641287ed5
+  - gate: consensus
+    status: insufficient
+    reason: 仅有约 371 个星标，属于关注度信号，缺少用户反馈或客户案例证明剪辑师已持续采用。
+    evidence_ids:
+    - ev-9824cec8e4612f08
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径；可能通过托管服务或企业支持收费，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-1cde646e37c13caa
+  - gate: truth
+    status: insufficient
+    reason: 帧级时间线指令能否稳定交付、人工复核边界如何，公开材料未说明，需核验实际编辑结果。
+    evidence_ids:
+    - ev-9824cec8e4612f08
+  next_validation: 收集 hyperframes 仓库的 issue、讨论或演示视频，核验帧级时间线指令的实际编辑准确率与人工复核流程。
+  market: ''
+  job: 视频剪辑师或内容团队在拿到已有素材、需要按帧精确修改标题、剪辑点或字幕，或重制一条参考视频时，用 Claude Code 在帧级时间线上执行修改并交付可继续编辑的成片。
+  job_en: Video editors or content teams who have existing footage and need frame-accurate changes to
+    titles, cuts, or captions—or a remake of a reference video—use Claude Code on a frame-level timeline
+    to make the edits and deliver an editable finished video.
+  pain: 公开材料显示产品主打“改到帧”的编辑，但未直接陈述用户痛点；结构推理是：在传统剪辑软件里逐段定位、裁剪、替换标题和字幕，重复改版耗时且容易改错位置。
+  pain_en: The public materials describe frame-level editing but do not state user pain directly; the
+    structural inference is that locating, trimming, and replacing titles and captions segment by segment
+    in traditional editing software makes repetitive revisions slow and error-prone.
+  current_alternative: 使用传统非线性剪辑软件手工拖时间线逐段处理，或把素材交给剪辑人员逐条修改；公开材料未提供用户实际替代行为的直接证据。
+  current_alternative_en: Manual work in traditional non-linear editing software, dragging the timeline
+    segment by segment, or handing footage to editors to revise clip by clip; public materials give no
+    direct evidence of users' actual alternatives.
+  usage_reason: 推断：相较手工拖时间线，用户可用自然语言指令让 Claude Code 直接定位并修改帧级片段，减少逐段查找和裁剪的步骤，因此需要频繁改版素材的剪辑师和内容团队会尝试它；实际准确率尚无公开反馈支持。
+  usage_reason_en: 'Inference: compared with manual timeline dragging, users can give natural-language
+    instructions so Claude Code locates and edits frame-level segments directly, reducing segment-by-segment
+    searching and trimming; editors and content teams with frequent revisions would try it, though public
+    feedback on accuracy is absent.'

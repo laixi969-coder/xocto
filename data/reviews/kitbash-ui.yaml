@@ -40,3 +40,47 @@
   usage_reason_en: 'Inference: compared with manually picking from general frameworks or scattered agent
     output, it offers a component set aimed at bulk agent-generated interfaces, reducing style patching
     and consistency work for teams producing interfaces at scale.'
+- id: req-full-kitbash-ui-2026-12-24
+  project_slug: kitbash-ui
+  level: full
+  reviewed_at: '2026-12-24T03:12:37Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 AI 代理批量生成界面时组件不统一、需反复拼凑样式的问题，旧做法是手动挑选或零散生成；此为工作流结构推理，公开材料仅有项目自述。
+    evidence_ids:
+    - ev-484afdff3cf5975c
+  - gate: consensus
+    status: insufficient
+    reason: 仅有项目自述与一条市场覆盖检索，未见用户反馈、采用数据或社区讨论，共识尚未形成。
+    evidence_ids:
+    - ev-484afdff3cf5975c
+    - ev-7deb00ead4409732
+  - gate: model
+    status: insufficient
+    reason: 开源组件库未披露付费路径，可能靠托管或企业支持收费，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-484afdff3cf5975c
+  - gate: truth
+    status: insufficient
+    reason: 未说明组件覆盖范围、与代理的集成方式及维护情况，交付确定性尚不清楚。
+    evidence_ids:
+    - ev-484afdff3cf5975c
+  next_validation: 收集 Kitbash-UI 仓库的 README 与 issue，核验组件覆盖范围、与 AI 代理的集成方式及维护活跃度。
+  market: ''
+  job: 开发者在搭建由 AI 代理批量生成界面的开发流程时，需要从组件库中取用现成 UI 组件，把代理产出的零散代码拼装成可用的页面。
+  job_en: Developers building a workflow where AI agents generate interfaces in bulk need to pull ready-made
+    UI components from a library and assemble the agents' scattered output into usable pages.
+  pain: 公开材料仅说明它是面向“软件开发工厂”的 UI 组件库；结合任务结构推断，代理批量生成界面时组件来源不统一，开发者需反复手写或拼凑样式，界面一致性难以保证。
+  pain_en: Public material only describes it as a UI component library for 'software dev factories'; by
+    workflow inference, bulk agent-generated interfaces lack a consistent component source, forcing developers
+    to hand-write or patch styles repeatedly and making consistency hard to guarantee.
+  current_alternative: 使用通用 UI 框架手动挑选组件，或让代理直接生成零散代码后自行整理。
+  current_alternative_en: Manually picking components from a general UI framework, or letting agents generate
+    scattered code and cleaning it up afterward.
+  usage_reason: 推断：相较通用框架手动挑选或代理零散生成，它提供面向代理批量生成场景的组件集合，减少拼凑样式与统一界面的步骤，适合批量产出界面的开发团队。
+  usage_reason_en: 'Inference: compared with manually picking from general frameworks or scattered agent
+    output, it offers a component set aimed at bulk agent-generated interfaces, reducing style patching
+    and consistency work for teams producing interfaces at scale.'

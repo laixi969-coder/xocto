@@ -82,7 +82,7 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-18</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-24</p>
       </div>
     </div>
     <dl class="decision-list">
@@ -90,13 +90,13 @@
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>The trend is AI agents needing disposable execution environments instead of operating directly on a developer&#39;s main system. A possible entry is temporary Windows environments for software testing, malware analysis, or installation verification, but it must show better creation speed, isolation, and cleanup reliability than existing VM tools.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: vmlab combines creation, script execution, and deletion into CLI or MCP calls, removing manual VM setup and cleanup steps, so developers who frequently verify install flows or run untrusted code are more likely to choose it; isolation strength and cleanup reliability are not yet documented publicly.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: vmlab combines creation, script execution, and deletion into CLI or MCP calls, reducing manual VM setup and cleanup. For developers who frequently verify Windows installation flows or run untrusted code, this disposable environment is less burdensome than manually maintaining snapshots.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>Developers need to spin up a disposable Windows VM on their own machine to test software, run untrusted code, or verify installation flows, then delete it after scripting.</p>
-      <p>Running tests or untrusted code directly on the host contaminates the system; manually creating, configuring, and cleaning up VMs is slow and leaves residual environments.</p>
+      <p>Developers testing software, running untrusted code, or verifying installation flows need a scriptable disposable Windows environment on their own machine that can be deleted after the task, avoiding host contamination.</p>
+      <p>Running tests or untrusted code directly on the host can contaminate the system; manually creating, configuring, and cleaning up Windows VMs is slow and can leave residual environments.</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -104,7 +104,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>Developers use vmlab to create, script, and delete disposable Windows virtual machines on their own computer for testing software or running untrusted code. It offers both a CLI and an MCP server; isolation boundaries and automated delivery still need verification.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: vmlab combines creation, script execution, and deletion into CLI or MCP calls, removing manual VM setup and cleanup steps, so developers who frequently verify install flows or run untrusted code are more likely to choose it; isolation strength and cleanup reliability are not yet documented publicly.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: vmlab combines creation, script execution, and deletion into CLI or MCP calls, reducing manual VM setup and cleanup. For developers who frequently verify Windows installation flows or run untrusted code, this disposable environment is less burdensome than manually maintaining snapshots.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -121,6 +121,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://github.com/nmetulev/vmlab" target="_blank" rel="noopener">vmlab · 2026-12-05 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-18</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-24</p>
       </div>
     </div>
   </section>
@@ -226,7 +229,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1298 in AI + Dev →
+        1339 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +321,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4399 cases · 178 business reads</span>
+    <span>4501 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-24</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

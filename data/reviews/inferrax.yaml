@@ -40,3 +40,58 @@
   usage_reason_en: 'Inference: compared with renting cloud GPUs, Inferrax uses a Rust and Metal 4.1 engine
     to fit a 95B MoE into about 23 GiB of memory, reducing reliance on cloud compute, so developers needing
     local deployment would try it; public data on actual speed and stability is absent.'
+- id: req-full-inferrax-2026-12-24
+  project_slug: inferrax
+  level: full
+  reviewed_at: '2026-12-24T03:12:28Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 Apple Silicon 本地在有限统一内存中运行 95B-A7B MoE 并对外提供推理服务的需求，痛点是显存不足与云端依赖；公开材料给出直接 mmap 检查点、约 23
+      GiB 内存和兼容服务端，交付路径可确定，但属工作流结构推理，实际性能未核验。
+    evidence_ids:
+    - ev-9f6af203ceb66aa0
+    - ev-bad28d9b3a7670ca
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只说明项目定位与能力，未提供可归因到 Inferrax 的持续采用、用户评价或客户案例；现有证据不足以判断开发者是否已把它留在工作流中。
+    evidence_ids:
+    - ev-9f6af203ceb66aa0
+    - ev-6043658cd945039e
+  - gate: model
+    status: insufficient
+    reason: 材料未披露定价、付费路径或采购记录；可能通过开源免费、托管推理或企业支持变现，但这是判断而非已验证事实，无法确认谁付钱。
+    evidence_ids:
+    - ev-9f6af203ceb66aa0
+    - ev-36eff7262dd56b54
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未给出 95B-A7B MoE 在约 23 GiB 下的实际推理速度、稳定性、支持模型范围或安全边界；产品能力声明尚缺可复现的量化验证。
+    evidence_ids:
+    - ev-9f6af203ceb66aa0
+    - ev-bad28d9b3a7670ca
+  next_validation: 收集 Inferrax 仓库的基准测试、issue 或发布说明，核验 95B-A7B MoE 在约 23 GiB 统一内存下的实际推理速度、稳定性与支持模型范围。
+  market: ''
+  job: 在 Apple Silicon 本地或边缘设备上部署大模型的开发者，需要直接读取 MLX SafeTensors 检查点，在约 23 GiB 统一内存中运行 95B-A7B MoE 模型，并通过
+    OpenAI/Anthropic 兼容服务完成推理。
+  job_en: Developers deploying large models on Apple Silicon locally or at the edge need to read MLX SafeTensors
+    checkpoints directly, run a 95B-A7B MoE model in about 23 GiB of unified memory, and serve inference
+    through an OpenAI/Anthropic-compatible server.
+  pain: 公开材料显示，运行 95B 级 MoE 通常需要大量显存或云端 GPU；本地设备内存有限，而依赖 Python、MLX 运行时或 llama.cpp 的旧路径增加部署环节。材料未提供用户抱怨或量化痛点数据，此判断为工作流结构推理。
+  pain_en: Public materials indicate that running a 95B-class MoE typically requires substantial memory
+    or cloud GPUs; local devices have limited memory, and older paths relying on Python, the MLX runtime,
+    or llama.cpp add deployment steps. No user complaints or quantified pain data are provided; this is
+    a workflow-structure inference.
+  current_alternative: 租用云端 GPU 推理，或使用 Python/MLX 运行时、llama.cpp 等现有框架在本地运行较小模型；公开材料未说明这些替代方案的具体成本或性能。
+  current_alternative_en: Renting cloud GPU inference, or using existing frameworks such as the Python/MLX
+    runtime or llama.cpp to run smaller models locally; public materials do not specify the cost or performance
+    of these alternatives.
+  usage_reason: 推断：相较租用云端 GPU 或经 Python/MLX 运行时加载模型，Inferrax 以 Rust 与 Metal 4.1 引擎直接只读 mmap MLX SafeTensors
+    检查点，省去 Python 与 MLX 运行时环节，并把 95B-A7B MoE 放进约 23 GiB 统一内存；需要本地部署且内存受限的 Apple Silicon 开发者会因此选择它。实际速度与稳定性尚无公开数据。
+  usage_reason_en: 'Inference: compared with renting cloud GPUs or loading models through the Python/MLX
+    runtime, Inferrax uses a Rust and Metal 4.1 engine to read MLX SafeTensors checkpoints directly via
+    read-only mmap, removing the Python and MLX runtime steps and fitting a 95B-A7B MoE into about 23
+    GiB of unified memory; Apple Silicon developers needing local deployment under memory constraints
+    would therefore choose it. Public data on actual speed and stability is absent.'

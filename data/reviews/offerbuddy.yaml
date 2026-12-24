@@ -40,3 +40,45 @@
   usage_reason_en: 'Inference: compared with problem drilling or asking friends, the product probes the
     user''s own resume and judges mock answers directly, removing the step of organizing a mock interview
     oneself, so technical job seekers lacking practice partners would choose it before interviews.'
+- id: req-full-offerbuddy-2026-12-24
+  project_slug: offerbuddy
+  level: full
+  reviewed_at: '2026-12-24T03:13:26Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决求职者独自准备时无人追问简历细节、缺少复盘的问题，痛点是模拟面试资源不足；公开说明显示其以简历追问、编程评判和录像复盘交付反馈，结构推理成立。
+    evidence_ids:
+    - ev-c249ae1e870c128f
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库 257 星关注度，没有用户反馈或持续使用数据，尚不能判断求职者是否形成使用共识。
+    evidence_ids:
+    - ev-c249ae1e870c128f
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价；推断可能向求职者按次或按套餐收费，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-c249ae1e870c128f
+  - gate: truth
+    status: insufficient
+    reason: 追问与评判是否贴近真实面试标准、能否确定性交付有效反馈，公开材料未说明。
+    evidence_ids:
+    - ev-c249ae1e870c128f
+  next_validation: 收集 OfferBuddy 仓库的 issue 或用户评价，以核验模拟追问与评判反馈的实际质量。
+  market: ''
+  job: 准备技术面试的求职者在面试前处理自己的简历和模拟答题，需要被追问项目细节并复盘表现。
+  job_en: Job seekers preparing for technical interviews handle their resumes and mock answers before
+    interviews and need follow-up questions on project details and a review of their performance.
+  pain: 独自准备时无人追问简历细节，也缺少对答题过程和表达的客观复盘，容易在真实面试中暴露盲点。
+  pain_en: Preparing alone means no one probes resume details and no objective review of answers and expression,
+    so blind spots surface in real interviews.
+  current_alternative: 刷题网站、找朋友模拟面试，或观看面试经验视频。
+  current_alternative_en: Problem-drilling sites, asking friends for mock interviews, or watching interview
+    experience videos.
+  usage_reason: 推断：相较刷题或找朋友模拟，OfferBuddy 直接针对个人简历追问并评判模拟答题，减少求职者自行组织模拟面试的步骤，因此缺少陪练资源的技术求职者会在面试前选择它。
+  usage_reason_en: 'Inference: compared with problem drilling or asking friends, OfferBuddy probes the
+    user''s own resume and judges mock answers directly, removing the step of organizing a mock interview
+    oneself, so technical job seekers lacking practice partners would choose it before interviews.'

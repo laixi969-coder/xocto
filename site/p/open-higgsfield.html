@@ -83,30 +83,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-23</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-24</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未说明用户当前做法；可观察的旧替代是分别使用 Higgsfield、Kling、Veo、FLUX 等官方或第三方平台，或自行编写脚本调用各模型 API，再手工整理输出。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未直接描述用户现有做法；按产品定位推断，旧做法是分别订阅 Higgsfield 等商业工作室或各模型官方平台，在多个网页间手动切换、下载再上传素材，或自行拼装脚本调用各模型 API。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>多模型聚合正从 API 调用层下沉到创意工作流层；切入点是从广告短视频和社媒素材生产环节进入，服务需要跨模态出片的营销团队，以自托管降低按次计费成本，建立结果导向的付费场景。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较逐个平台操作，Open-Higgsfield 把多模型调用、Ads/Shorts 工作流和 CLI/MCP 接口收进同一自托管工作区，用户可在一次任务中切换模型并保留本地输出，减少重复登录、计费与下载整理步骤；需要本地部署或程序化调用的创作者和团队更可能选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 Open-Higgsfield 仓库的 issue、discussion 与部署文档，收集用户报告的实际部署场景、替代的旧流程及模型调用失败或人工审核记录。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较在多个商业平台间手动切换，它把 240 余个模型、Ads/Shorts 工作室与 CLI/MCP 接口收进一个可自托管的工作区，用户无需逐站登录和搬运素材即可在同一处切换模型并输出成片，因此在意订阅成本、数据留在自有 GPU 或需要脚本化批量生成的创作者与营销团队会在多模型混用时选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 Open-Higgsfield 仓库的 issue 与 discussion，确认实际部署者报告的多模型切换、自托管运行与成片输出结果，以及是否出现托管或付费支持需求。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>独立创作者、营销团队或视频剪辑师在需要批量产出广告短片、短视频或图像素材时，把同一创意任务分别提交给 Kling、Veo、FLUX、Wan 等多个模型，比较结果并导出可用素材。</p>
-      <p>公开材料显示产品聚合 240 余个模型并支持自托管，但未直接记录用户抱怨；结构推理是：多模型生成通常意味着在多个平台分别注册、充值、排队和下载，素材分散且难以复现，自托管用户还希望避免按次计费与数据外流。</p>
+      <p>独立创作者、视频剪辑师或营销团队在制作广告短片、短视频或成片素材时，需要同时调用 Kling、Veo、FLUX、Wan 等多个图像、视频、音频生成模型，在本地或自托管工作区完成素材生成、模型切换与成片输出，并保留人工审核创意质量。</p>
+      <p>公开材料显示产品定位为 Higgsfield 的开源替代并支持自托管或自有 GPU，据此推断痛点在于：多模型分散在不同平台与订阅中，切换与账号管理成本高，云端按量计费与数据外流顾虑明显；不采用则需在多个站点间搬运素材、重复登录并承担持续订阅费用。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决多模型 AI 素材制作中跨平台切换、计费分散与输出难复现的痛点；公开说明支持 240 余模型、自托管与 CLI/MCP，结构上可确定交付素材文件，但痛点强度来自工作流推理而非用户反馈。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较逐个平台操作，Open-Higgsfield 把多模型调用、Ads/Shorts 工作流和 CLI/MCP 接口收进同一自托管工作区，用户可在一次任务中切换模型并保留本地输出，减少重复登录、计费与下载整理步骤；需要本地部署或程序化调用的创作者和团队更可能选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 Open-Higgsfield 仓库的 issue、discussion 与部署文档，收集用户报告的实际部署场景、替代的旧流程及模型调用失败或人工审核记录。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决多模型 AI 素材制作中平台分散、切换与订阅成本高、数据需自持的需求；公开说明支持自托管与自有 GPU、240 余模型与 CLI/MCP，据此工作流推理可还原旧流程与不采用代价，属结构推理而非用户采用证据。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较在多个商业平台间手动切换，它把 240 余个模型、Ads/Shorts 工作室与 CLI/MCP 接口收进一个可自托管的工作区，用户无需逐站登录和搬运素材即可在同一处切换模型并输出成片，因此在意订阅成本、数据留在自有 GPU 或需要脚本化批量生成的创作者与营销团队会在多模型混用时选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 Open-Higgsfield 仓库的 issue 与 discussion，确认实际部署者报告的多模型切换、自托管运行与成片输出结果，以及是否出现托管或付费支持需求。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -114,28 +114,31 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决多模型 AI 素材制作中跨平台切换、计费分散与输出难复现的痛点；公开说明支持 240 余模型、自托管与 CLI/MCP，结构上可确定交付素材文件，但痛点强度来自工作流推理而非用户反馈。</p>
+          <p>它解决多模型 AI 素材制作中平台分散、切换与订阅成本高、数据需自持的需求；公开说明支持自托管与自有 GPU、240 余模型与 CLI/MCP，据此工作流推理可还原旧流程与不采用代价，属结构推理而非用户采用证据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库收藏从 314 增至 389 说明开发者关注度上升，但收藏不是持续使用；公开材料缺少 issue、讨论或部署案例来证明目标创作者已把它留在工作流中。</p>
+          <p>仓库收藏从 319 增至 408 说明开发者关注度上升，但收藏与关注不能证明目标创作者持续使用或形成工作流共识；公开材料缺少 issue、讨论或用户反馈说明谁在何种场景部署。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://videorouter.sh/open-higgsfield/docs" target="_blank" rel="noopener">Open-Higgsfield · 2026-12-04 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>MIT 开源且可自托管，推断付费方可能是需要托管服务、企业支持或 GPU 部署的团队，但公开材料没有定价页、商业版或采购记录，属于商业证据缺口而非需求否定。</p>
+          <p>MIT 开源且自托管，推断付费方可能是需要托管服务、企业支持或自有 GPU 部署的团队，但公开材料未给出定价、托管方案或采购记录，属商业证据缺口而非需求不成立。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开说明承诺多模型生成与 CLI/MCP 交付，但缺少可复现的部署文档、模型调用成功率或人工审核边界说明，尚不能确认成片质量与稳定交付。</p>
+          <p>公开说明承诺多模型统一调用与成片输出，但缺少可复现的部署文档、实测输出或 issue 记录来确认交付稳定性，以及人工审核创意质量与安全边界如何落地。</p>
         </article>
       </div>
     </details>
@@ -158,7 +161,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-23。未发现仅限该覆盖范围。 · 2026-12-23</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-24。未发现仅限该覆盖范围。 · 2026-12-24</p>
       </div>
     </div>
   </section>
@@ -227,7 +230,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%88%9B%E4%BD%9C">
-        AI + 创作 共 526 个 →
+        AI + 创作 共 537 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +322,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4399 个案例 · 178 份生意判断</span>
+    <span>4501 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-24</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

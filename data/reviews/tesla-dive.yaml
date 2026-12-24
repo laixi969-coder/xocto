@@ -40,3 +40,46 @@
   usage_reason_en: 'Inference: if the car screen can directly touch- or voice-control the Mac, owners
     skip getting out or pulling out a phone to connect a remote desktop, making it more likely to be chosen
     during long waits; connection stability and voice accuracy are unverified.'
+- id: req-full-tesla-dive-2026-12-24
+  project_slug: tesla-dive
+  level: full
+  reviewed_at: '2026-12-24T03:15:46Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决停车时不下车操作车外 Mac 的需求，但公开证据只有特斯拉官网车辆与商店页面，未提供产品页、用户抱怨或替代行为；手机远程桌面已可覆盖该场景，痛点刚性与不采用后果均无法从公开事实确认，属结构推理存疑。
+    evidence_ids:
+    - ev-3e5196d5e1aee6da
+    - ev-c9230e37db8a4b21
+    - ev-deab57e881ccc892
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Tesla Dive 官方产品页或演示视频，确认其连接方式、支持的 Mac 操作与语音处理方式，并核对是否有用户评价或采用记录。
+  market: ''
+  job: 在车内等待或停车休息的特斯拉车主，希望不离开座位就查看或控制车外的 Mac，完成临时查看或操作任务。
+  job_en: Tesla owners waiting or resting in the car want to view or control a Mac outside the vehicle
+    without leaving their seat, to complete quick viewing or control tasks.
+  pain: 公开材料未提供用户抱怨或采用行为；仅从场景推断，停车时想操作 Mac 需下车或改用手机远程桌面，但该需求是否刚性、是否高频均无公开证据。
+  pain_en: Public materials provide no user complaints or adoption behavior; only inferred from the scenario,
+    operating a Mac while parked requires getting out or switching to a phone remote desktop, but whether
+    the need is rigid or frequent has no public evidence.
+  current_alternative: 车主可下车回到电脑前，或用手机远程桌面应用操作 Mac；公开材料未说明这些替代方式为何不足。
+  current_alternative_en: Owners can get out and return to the computer, or use a phone remote-desktop
+    app to operate the Mac; public materials do not explain why these alternatives are insufficient.
+  usage_reason: 推断：若车机屏幕能直接触摸或语音操作 Mac，可省去下车或掏出手机连接远程桌面的步骤；但产品能力、连接方式与语音处理均未核验，且该场景可由手机替代，选择理由不充分。
+  usage_reason_en: 'Inference: if the car screen can directly touch- or voice-control the Mac, it saves
+    getting out or pulling out a phone to connect a remote desktop; but product capability, connection
+    method and voice processing are unverified, and the scenario can be substituted by a phone, so the
+    reason to choose it is weak.'

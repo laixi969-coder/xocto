@@ -40,3 +40,45 @@
   usage_reason_en: 'Inference: Devin''s mobile app puts starting, steering, and merging in a phone interface,
     reducing the need to return to a computer to handle agent blockers; developers who are often away
     from their desks but still need to approve code changes are more likely to choose it.'
+- id: req-full-devin-for-iphone-and-ipad-2026-12-24
+  project_slug: devin-for-iphone-and-ipad
+  level: full
+  reviewed_at: '2026-12-24T03:10:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者离开电脑后难以及时引导编码代理和合并变更的问题，旧工作流明确，结构上成立。
+    evidence_ids:
+    - ev-8a6d50d9074fea2c
+  - gate: consensus
+    status: insufficient
+    reason: 目前只有发布说明，缺少用户反馈、采用规模或持续使用证据，不能确认移动端审批是否成为稳定习惯。
+    evidence_ids:
+    - ev-8a6d50d9074fea2c
+  - gate: model
+    status: insufficient
+    reason: 材料未披露移动端定价、订阅方式或企业采购路径，付费模式尚不明确。
+    evidence_ids:
+    - ev-8a6d50d9074fea2c
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明手机端合并代码的权限控制、审查步骤和失败回滚，交付确定性仍需核验。
+    evidence_ids:
+    - ev-8a6d50d9074fea2c
+  next_validation: 收集 Devin 官方移动端文档或发布说明中关于代码合并权限、审查步骤和失败回滚的说明。
+  market: ''
+  job: 开发者在离开电脑或等待构建时，用手机查看编码代理进度、补充指令并合并已完成的代码变更。
+  job_en: Developers away from their computers or waiting on builds use a phone to check coding-agent
+    progress, add instructions, and merge completed code changes.
+  pain: 编码代理任务耗时较长，开发者离开桌面后难以及时发现阻塞、补充上下文或批准合并，任务容易停在等待状态。
+  pain_en: Coding-agent tasks take time; once developers leave their desks, they struggle to catch blockers,
+    add context, or approve merges promptly, leaving tasks waiting.
+  current_alternative: 旧做法是回到电脑打开开发环境或网页控制台，或通过聊天工具接收通知后再远程操作。
+  current_alternative_en: The old approach is returning to a computer to open the development environment
+    or web console, or receiving notifications in chat tools and then operating remotely.
+  usage_reason: 推断：Devin 移动端把启动、引导和合并放在手机界面，减少开发者为了处理代理阻塞而回到电脑的步骤；经常离开工位但仍需审批代码变更的开发者更可能选择它。
+  usage_reason_en: 'Inference: Devin''s mobile app puts starting, steering, and merging in a phone interface,
+    reducing the need to return to a computer to handle agent blockers; developers who are often away
+    from their desks but still need to approve code changes are more likely to choose it.'

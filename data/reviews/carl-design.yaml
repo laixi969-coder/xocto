@@ -258,3 +258,48 @@
     post-production teams handling multi-step revisions might use them to reduce tool switching; however,
     public materials contain no user feedback, customer cases, or reproducible tests supporting that choice,
     and the skills span design, directing, audio, and 3D like a feature bundle.'
+- id: req-full-carl-design-2026-12-24
+  project_slug: carl-design
+  level: full
+  reviewed_at: '2026-12-24T03:10:13Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决改稿、审查与配音分散在多工具的问题，但公开材料只有功能清单与仓库星标，没有用户痛点、旧流程或交付结果证据；功能横跨设计、导演、配音与 3D 绑定，更像能力拼凑，刚性不足。
+    evidence_ids:
+    - ev-8fc161479c916a34
+    - ev-feac83b23cbc382e
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 carl-design 仓库的 issue、discussion 与示例输出，核验成片审查、重配音和低模绑定技能是否有可复现的交付结果及用户反馈。
+  market: ''
+  job: 视觉与影像创作者在改稿、成片审查和配音阶段，把海报、视频或 3D 素材交给 carl-design，希望拿到配色判断、导演编排建议、重配音版本或低模绑定资产。
+  job_en: Visual and video creators hand posters, footage, or 3D assets to carl-design during revision,
+    review, and dubbing to obtain color judgment, directing notes, redubbed versions, or rigged low-poly
+    assets.
+  pain: 公开材料只列出配色判断、成片审查、重配音、低模绑定等能力，没有用户抱怨、改稿返工记录或人工审片耗时的证据；痛点是从功能清单反推的，强度未被任何公开事实支持。
+  pain_en: Public material only lists capabilities such as color judgment, footage review, redubbing,
+    and rigging; there is no user complaint, rework record, or evidence of manual review cost, so the
+    pain is inferred from a feature list and its intensity is unsupported.
+  current_alternative: 创作者通常用设计软件、剪辑软件、配音工具和人工审片逐项完成这些环节；公开材料未说明 carl-design 相对这些旧做法的具体差异或替代理由。
+  current_alternative_en: Creators typically use design software, editing software, dubbing tools, and
+    manual review item by item; public material does not state how carl-design differs from or replaces
+    these practices.
+  usage_reason: 推断：若技能真能把配色判断、成片审查和重配音集中到同一入口，可减少多工具切换；但公开材料没有示例输出、使用反馈或交付结果，无法确认创作者会因此选择它，且功能横跨设计、导演、配音与
+    3D 绑定，更像能力拼盘。
+  usage_reason_en: 'Inference: if the skills truly consolidate color judgment, footage review, and redubbing
+    into one entry point, they could reduce tool switching; but with no sample outputs, user feedback,
+    or delivery results, it is unconfirmed that creators would choose it, and the span across design,
+    directing, dubbing, and rigging reads as a feature grab-bag.'

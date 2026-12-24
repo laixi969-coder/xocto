@@ -40,3 +40,46 @@
   usage_reason_en: 'Inference: if the framework builds in evaluation and tracing, TypeScript teams avoid
     assembling their own observability and test pipeline, making it more attractive to teams that need
     to validate agent behavior quickly.'
+- id: req-full-mastra-ai-2026-12-24
+  project_slug: mastra-ai
+  level: full
+  reviewed_at: '2026-12-24T03:13:02Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 TypeScript 团队构建 Agent 与 RAG 管道时缺少评估和追踪、难以定位失败的问题；痛点具体且交付形态为开源框架，但能力细节未披露，属结构推理。
+    evidence_ids:
+    - ev-a882d083f4612cfe
+  - gate: consensus
+    status: insufficient
+    reason: 仅有项目页描述和 78 个仓库关注数，没有用户反馈、案例或持续采用证据，无法判断目标开发者是否形成共识。
+    evidence_ids:
+    - ev-a882d083f4612cfe
+  - gate: model
+    status: insufficient
+    reason: 开源框架未披露付费路径、商业支持或托管服务方式，谁付钱以及单位经济均无公开材料支持。
+    evidence_ids:
+    - ev-a882d083f4612cfe
+  - gate: truth
+    status: insufficient
+    reason: 评估与追踪能否稳定复现、如何接入现有 TypeScript 项目均无材料支持，交付确定性尚未核验。
+    evidence_ids:
+    - ev-a882d083f4612cfe
+  next_validation: 收集 mastra-ai 仓库文档或 issue，确认其评估与追踪的接入方式及实际使用反馈。
+  market: ''
+  job: TypeScript 开发者在项目中构建 AI Agent 或 RAG 管道时，需要把多步工作流组织起来，并在运行后评估、追踪每一步结果以定位失败。
+  job_en: TypeScript developers building AI agents or RAG pipelines need to structure multi-step workflows
+    and evaluate and trace each run to locate failures.
+  pain: Agent 与 RAG 管道行为不稳定，缺少评估与追踪时难以定位失败原因，上线风险高；公开材料仅说明框架内置评估与追踪，未给出用户抱怨或量化痛点。
+  pain_en: Agents and RAG pipelines behave inconsistently; without evaluation and tracing it is hard to
+    locate failures, raising release risk. Public materials only state built-in evaluation and tracing,
+    with no user complaints or quantified pain.
+  current_alternative: 自行拼接多个库、手写日志与测试脚本，或使用其他语言的框架。
+  current_alternative_en: Assembling multiple libraries by hand, writing custom logging and test scripts,
+    or using frameworks in other languages.
+  usage_reason: 推断：若框架把评估与追踪内置，TypeScript 团队就不必自行搭建观测与测试链路，需要快速验证 Agent 效果的团队会更愿意采用。
+  usage_reason_en: 'Inference: if the framework builds in evaluation and tracing, TypeScript teams avoid
+    assembling their own observability and test pipeline, making it more attractive to teams that need
+    to validate agent behavior quickly.'

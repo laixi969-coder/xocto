@@ -40,3 +40,48 @@
   usage_reason_en: 'Inference: it merges key detection and file cleanup into one local scan, removing
     the need to switch tools and search folder by folder, so it would be chosen before a commit or during
     disk cleanup; there is no public evidence yet that it is wired into the commit flow.'
+- id: req-full-snugward-2026-12-24
+  project_slug: snugward
+  level: full
+  reviewed_at: '2026-12-24T03:15:05Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决提交前密钥泄露与本机文件清理两个具体任务，不处理的后果是凭证被滥用并产生费用；公开材料仅给出产品定位，痛点与交付闭环属工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-9e026ffa9f6842fd
+  - gate: consensus
+    status: insufficient
+    reason: 目前只有产品定位描述，没有用户反馈、采用数据或开发者讨论，无法判断开发者是否愿意改变现有检查习惯，也未说明强场景落在提交前还是磁盘整理。
+    evidence_ids:
+    - ev-9e026ffa9f6842fd
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与买方，可能面向个人开发者或小团队，付费路径尚不明确；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-9e026ffa9f6842fd
+  - gate: truth
+    status: insufficient
+    reason: 未说明扫描范围、是否接入版本控制或提交前钩子，以及清理动作是否可撤销，交付确定性无法核对。
+    evidence_ids:
+    - ev-9e026ffa9f6842fd
+  next_validation: 收集 Snugward 官方产品页或文档，确认其扫描范围、是否支持提交前钩子以及定价方式。
+  market: ''
+  job: 独立开发者在提交代码或上线前，用 Snugward 扫描 Mac 上的项目目录，找出疑似泄露的 API 密钥并清理无用文件，最终得到一份可处理的发现清单。
+  job_en: Before committing code or shipping, independent developers use Snugward to scan project directories
+    on their Mac for suspected leaked API keys and clear out junk files, ending with an actionable findings
+    list.
+  pain: 公开材料只给出产品定位，未提供用户抱怨或案例；从任务结构推断，密钥一旦进入仓库或公开仓库可能被滥用并产生费用，手工逐目录翻查既慢又易漏，磁盘垃圾则需另找工具处理。
+  pain_en: Public material only states the product positioning, with no user complaints or cases; inferred
+    from the task structure, a key reaching a repo or public repo can be abused and incur costs, manual
+    folder-by-folder searching is slow and error-prone, and disk junk requires a separate tool.
+  current_alternative: 开发者通常靠人工搜索、代码托管平台的密钥扫描或专门的密钥扫描工具，清理磁盘则用系统自带工具。
+  current_alternative_en: Developers typically rely on manual search, secret scanning on code hosting
+    platforms, or dedicated secret-scanning tools, and use built-in system tools to clean disks.
+  usage_reason: 推断：相较人工搜索加系统清理工具的分步做法，它把密钥查找与无用文件清理合并为一次本机扫描，省去在多个工具间切换和逐目录翻查的步骤，因此会在提交前或整理磁盘时被选择；是否真正接入提交流程尚无公开证据。
+  usage_reason_en: 'Inference: compared with manual search plus built-in cleanup tools, it merges key
+    detection and junk-file cleanup into one local scan, removing tool switching and folder-by-folder
+    searching, so it would be chosen before a commit or during disk cleanup; there is no public evidence
+    yet that it is wired into the commit flow.'

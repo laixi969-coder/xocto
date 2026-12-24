@@ -324,3 +324,50 @@
     assistant call interfaces and assemble data in-conversation, removing the page-by-page lookup and
     copy-paste step, so individual investors already reviewing inside Claude Code/Cursor would pick it
     after the close.'
+- id: req-full-a-share-mcp-2026-12-24
+  project_slug: a-share-mcp
+  level: full
+  reviewed_at: '2026-12-24T03:08:22Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决收盘后复盘需跨多个行情页汇总连板、龙虎榜与板块资金并整理次日观察名单的需求，旧流程需人工逐页翻找复制，痛点具体；此为工作流结构推理，公开材料仅有功能描述与仓库星标。
+    evidence_ids:
+    - ev-07b8645615682697
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星标从129增至150及功能描述，缺少用户评价、issue 讨论或使用反馈证明复盘者已实际采用，星标只反映关注度。
+    evidence_ids:
+    - ev-43f9a8be46edca29
+    - ev-07b8645615682697
+  - gate: model
+    status: insufficient
+    reason: 未披露定价或付费路径，数据由马上雷达提供但授权与收费方式不明；可能由个人订阅或数据方分成，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-07b8645615682697
+  - gate: truth
+    status: insufficient
+    reason: 数据口径、更新时效与准确性未说明，复盘结论若出错会直接影响投资判断，且缺少部署文档与可复现实测。
+    evidence_ids:
+    - ev-07b8645615682697
+  next_validation: 收集该仓库 README 中的数据来源与授权说明、issue/discussion 讨论及可复现实测，核验行情数据更新频率、准确性口径与用户反馈。
+  market: ''
+  job: 个人投资者在收盘后复盘时，把当日连板天梯、游资龙虎榜、板块主力资金和美股产业映射等分散行情材料交给接入 Claude Code/Cursor 的助手，由助手调用接口取数并整理成次日观察名单与复盘笔记。
+  job_en: After the close, an individual investor hands scattered market materials — limit-up ladders,
+    dragon-tiger lists, sector fund flows and US-industry mappings — to an assistant wired into Claude
+    Code/Cursor, which calls the interfaces and assembles a next-day watchlist and review notes.
+  pain: 这些数据分散在多个行情终端与网页，人工逐页翻找、复制、对照耗时，且跨市场映射关系容易漏看；公开材料只给出功能描述，未提供用户抱怨或使用反馈，痛点强度属结构推理。
+  pain_en: The data is scattered across multiple quote terminals and web pages, so manual browsing, copying
+    and cross-checking is slow and cross-market mappings are easily missed; public material only describes
+    features, with no user complaints or feedback, so pain intensity is a structural inference.
+  current_alternative: 使用券商行情软件、财经网站或付费数据终端手动查询，再自行整理成复盘笔记；部分用户也可能直接把行情文本粘贴给对话助手。
+  current_alternative_en: Manually querying brokerage quote software, financial websites or paid data
+    terminals and compiling notes by hand; some users may also paste market text directly into a chat
+    assistant.
+  usage_reason: 推断：相较手动翻多个行情页再复制粘贴，该 MCP 让助手直接调用接口取数并整理成复盘结论，省去逐页查找与搬运这一步；已在 Claude Code/Cursor 中做复盘的个人投资者会在收盘后选择它。
+  usage_reason_en: 'Inference: instead of browsing several quote pages and copy-pasting, the MCP lets
+    the assistant call interfaces and assemble the review directly, removing the page-by-page lookup and
+    transfer step; individual investors already reviewing inside Claude Code/Cursor would pick it after
+    the close.'

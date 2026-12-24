@@ -467,3 +467,49 @@
     package name via an MCP server or CLI, automatically queries the registry and compares source hashes
     and release records, and returns a verification report, collapsing multi-step manual checks into one
     call inside the agent workflow, so it is chosen when an agent proposes an unfamiliar dependency.'
+- id: req-full-mekiki-2026-12-24
+  project_slug: mekiki
+  level: full
+  reviewed_at: '2026-12-24T03:13:02Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 AI 工程师在 agent 工作流中引入 OSS 依赖前确认包名未被仿冒的需求，痛点具体；产品以 MCP 服务器和 CLI 接收包名并输出核验报告，交付形态可确定，属结构推理。
+    evidence_ids:
+    - ev-e5cdc9a0e5719c0c
+  - gate: consensus
+    status: insufficient
+    reason: 仓库关注数从 146 增至 185，说明社区注意到它，但没有用户反馈、案例或持续采用证据，无法判断目标工程师是否形成共识。
+    evidence_ids:
+    - ev-e5cdc9a0e5719c0c
+    - ev-492efff282b5765a
+  - gate: model
+    status: insufficient
+    reason: 开源 MCP 服务器与 CLI 未披露付费路径、商业支持或托管服务方式，谁付钱以及单位经济均无公开材料支持。
+    evidence_ids:
+    - ev-e5cdc9a0e5719c0c
+  - gate: truth
+    status: insufficient
+    reason: 核验报告能否稳定复现、源码哈希与发布记录比对是否可靠、人工与安全边界如何界定，均无材料支持。
+    evidence_ids:
+    - ev-e5cdc9a0e5719c0c
+  next_validation: 追踪 mekiki 仓库的 issue、discussion 与部署文档，确认谁在何种强场景部署、替代了什么旧流程。
+  market: ''
+  job: AI 工程师在 agent 工作流中引入 OSS 依赖前，需要确认包名未被仿冒（slopsquatting），处理待验证的包名与注册表记录，完成核验后再决定是否拉取。
+  job_en: AI engineers about to pull an OSS dependency inside an agent workflow need to confirm the package
+    name is not a slopsquatting imitation, verifying package names against registry records before deciding
+    to pull.
+  pain: AI 生成的包名可能指向仿冒或不存在的高相似包，直接拉取会引入恶意代码；公开材料未给出用户抱怨或量化损失，痛点强度属结构推理。
+  pain_en: AI-generated package names may point to imitation or non-existent lookalike packages, and pulling
+    them directly can introduce malicious code; public materials give no user complaints or quantified
+    loss, so pain intensity is structural inference.
+  current_alternative: 人工在注册表页面核对包名、源码哈希与发布记录，或依赖 agent 直接拉取而不做仿冒核验。
+  current_alternative_en: Manually checking package names, source hashes and release records on registry
+    pages, or letting the agent pull without any anti-slopsquatting check.
+  usage_reason: 推断：mekiki 以 MCP 服务器和 CLI 形式接收包名，自动检索注册表并比对源码哈希与发布记录，输出核验报告，省去人工逐页核对，适合在 agent 拉取依赖前需要快速确认包名真伪的工程师。
+  usage_reason_en: 'Inference: mekiki accepts package names via an MCP server and CLI, automatically queries
+    registries and compares source hashes and release records to output a verification report, removing
+    manual page-by-page checks for engineers who need to confirm package authenticity before an agent
+    pulls a dependency.'

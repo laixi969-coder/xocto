@@ -37,3 +37,47 @@
   usage_reason: 无法判断用户为何选择 Pickle，因为产品动作、交付结果和旧流程对比均未披露。
   usage_reason_en: Why users would choose Pickle cannot be judged because its actions, deliverables, and
     comparison with existing workflows are not disclosed.
+- id: req-full-pickle-raises-73-million-in-series-a-for-ai-assistant-expans-2026-12-24
+  project_slug: pickle-raises-73-million-in-series-a-for-ai-assistant-expans
+  level: full
+  reviewed_at: '2026-12-24T03:14:12Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 材料只给出 7300 万美元 A 轮融资与官网一句“AI agent that gets things done for you”，未说明目标用户、输入材料、具体任务与不采用的后果，连需求与痛点都写不出来，价值关无法判断。
+    evidence_ids:
+    - ev-53116c191df132cb
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 pickle.com 官方产品页、定价页或发布材料，确认其目标用户、输入材料、具体任务与交付结果。
+  market: ''
+  job: 候选材料只称 Pickle 是“AI agent that gets things done for you”，未说明谁在什么情况下、处理什么材料、完成什么任务；同名的 shoponpickle.com
+    是服装租赁购买站，与 AI 助手无关，无法据此还原使用场景。
+  job_en: The candidate material only calls Pickle an 'AI agent that gets things done for you' and does
+    not specify who, in what situation, handles what materials, or completes what task; the same-named
+    shoponpickle.com is a clothing rental and resale site unrelated to an AI assistant, so no usage scenario
+    can be reconstructed.
+  pain: 公开材料未给出任何用户痛点：融资报道只说明 7300 万美元 A 轮用于扩展，官网一句话未描述旧流程中的具体负担或不采用的后果，因此无法判断痛点是否存在及其刚性。
+  pain_en: 'The public material gives no user pain point: the funding report only says a $73M Series A
+    is for expansion, and the one-line official site describes no burden in the existing workflow or consequence
+    of not adopting, so the existence and rigidity of the pain cannot be judged.'
+  current_alternative: 材料未披露 Pickle 的现有替代方式；证据中的 Gemini 页面与多篇 AI 定义文章只是通用市场背景，不能说明用户今天用什么绕过该问题。
+  current_alternative_en: The material discloses no current alternative to Pickle; the Gemini page and
+    the AI definition articles in the evidence are generic market background and do not show what users
+    do today to work around the problem.
+  usage_reason: 无法判断用户为何选择 Pickle：产品动作、输入材料、交付结果与旧做法的对比均未披露，融资额与官网口号不能解释采用动机。
+  usage_reason_en: 'Why users would choose Pickle cannot be judged: its actions, input materials, deliverables,
+    and comparison with existing practice are all undisclosed, and the funding amount and site tagline
+    do not explain adoption motives.'

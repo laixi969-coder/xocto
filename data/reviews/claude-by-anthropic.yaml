@@ -1109,3 +1109,45 @@
     block as input and supports continuous follow-up edits in one thread, removing the step of moving
     context between tools and re-describing the problem, so developers and writers handling long material
     or multi-round drafts choose it when they need continuous iteration.'
+- id: req-full-claude-by-anthropic-2026-12-24
+  project_slug: claude-by-anthropic
+  level: full
+  reviewed_at: '2026-12-24T03:10:36Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“Anthropic 的对话助手，主攻写代码、长文和复杂推理，靠用得深来收费”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 Anthropic 官方定价页与公开客户案例/部署文档，确认付费主体、用量计费方式及长上下文任务的交付结果。
+  market: ''
+  job: 开发者在处理大型代码库、长文档或复杂推理任务时，把整段代码、规格说明或长文交给 Claude，要求它完成改写、调试、摘要或分步推理，并拿到可直接使用的输出。
+  job_en: Developers and knowledge workers hand whole codebases, specs, or long documents to Claude to
+    get rewrites, debugging, summaries, or step-by-step reasoning they can use directly.
+  pain: 公开材料只给出产品定位（写代码、长文、复杂推理），未提供用户抱怨或案例；从任务结构推断，痛点是长上下文材料人工通读与改写耗时、通用助手在长文和代码上容易丢失上下文，不解决的代价是返工与错误累积。
+  pain_en: Public materials give only positioning (coding, long writing, hard reasoning) with no user
+    complaints or cases; by structural inference the pain is the time cost of manually reading and rewriting
+    long-context material and context loss in generic assistants, with rework and compounding errors as
+    the cost of not solving it.
+  current_alternative: 公开材料未说明用户当前替代方式；结构上可推断为人工通读改写、通用聊天助手、IDE 内补全工具或搜索引擎拼凑答案。
+  current_alternative_en: Public materials do not state current alternatives; structurally these are manual
+    reading and rewriting, general chat assistants, in-IDE completion tools, or piecing answers together
+    from search.
+  usage_reason: 推断：相较人工通读或通用助手，Claude 通过一次性接收长代码与长文档并在同一会话内保持上下文完成改写与推理，减少分段搬运和反复重述背景的步骤，因此处理长材料的开发者和写作者会在需要连贯输出时选择它；此为工作流推理，非用户反馈事实。
+  usage_reason_en: 'Inference: versus manual reading or general assistants, Claude accepts long code and
+    documents in one pass and keeps context within a session to produce rewrites and reasoning, cutting
+    the steps of chunking material and restating background; developers and writers handling long material
+    would choose it when coherent output matters. This is workflow reasoning, not user feedback.'

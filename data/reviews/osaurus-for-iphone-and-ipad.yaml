@@ -41,3 +41,47 @@
   usage_reason_en: It can only be inferred that users would choose Osaurus when away from their computers
     if it let them start local agent tasks and receive callbacks on mobile; public material gives no specific
     action or verifiable result.
+- id: req-full-osaurus-for-iphone-and-ipad-2026-12-24
+  project_slug: osaurus-for-iphone-and-ipad
+  level: full
+  reviewed_at: '2026-12-24T03:13:49Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决移动端联系本地代理并接收回呼的任务，但公开材料只说明 Mac 端有本地代理、记忆、工具与工作流，未说明移动端具体痛点、代理动作与交付结果，价值结构无法还原。
+    evidence_ids:
+    - ev-81626fce95a38042
+    - ev-0f8320794229e1a8
+    - ev-21f7d556f8d1a4ce
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Osaurus 官方文档或 App Store 页面，确认 iPhone/iPad 端呼叫本地代理的接入方式、具体任务流程与回呼交付边界。
+  market: ''
+  job: Mac 上运行本地代理的用户在离开电脑后，用 iPhone/iPad 联系该代理并接收其回呼，以推进或获知代理任务结果。
+  job_en: A user running local agents on a Mac, once away from the computer, contacts those agents from
+    an iPhone/iPad and receives callbacks to advance or learn the outcome of agent tasks.
+  pain: 公开材料只给出“呼叫本地代理并接收回呼”的标题式描述，未说明用户在什么情境下受什么具体阻碍（如无法远程触发任务、无法获知长任务结果），痛点强度无法从公开事实还原。
+  pain_en: Public material offers only a headline description of calling local agents and receiving callbacks;
+    it does not state what specific obstacle users face (e.g., inability to trigger tasks remotely or
+    learn long-running task outcomes), so pain intensity cannot be reconstructed from public facts.
+  current_alternative: 公开材料未提及替代方式；结构上可能的旧做法是远程桌面、消息通知或回到电脑前操作，但候选证据未说明 Osaurus 与之的差异。
+  current_alternative_en: Public material names no alternative; structurally plausible old approaches
+    are remote desktop, message notifications, or returning to the computer, but the candidate evidence
+    does not explain how Osaurus differs.
+  usage_reason: 推断：若移动端能直接向本地代理发起任务并收到回呼结果，用户会在离开电脑时选择它；但公开材料未说明代理接收什么、执行哪些动作、交付什么，选择理由无法核对。
+  usage_reason_en: 'Inference: users would choose it when away from the computer if mobile could directly
+    trigger local agent tasks and receive callback results; however, public material does not state what
+    the agent receives, which actions it performs, or what it delivers, so the reason for choosing it
+    cannot be verified.'

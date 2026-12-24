@@ -504,3 +504,49 @@
     and Alpaca orders into one flow, which could reduce glue work and logging burden; but no user feedback
     or cases show anyone chose it for that reason, and final positions still need human confirmation,
     so the motivation is unsupported by public evidence.'
+- id: req-full-awesome-chatgpt-trading-2026-12-24
+  project_slug: awesome-chatgpt-trading
+  level: full
+  reviewed_at: '2026-12-24T03:09:50Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决个人量化者手动拼回测脚本与 Alpaca 下单的摩擦，但公开材料只有仓库自述，没有用户痛点、不采用代价或采用行为；GPT-6.3 Astra 等表述无法核实，结构上更像功能拼盘，刚性不足。
+    evidence_ids:
+    - ev-dd22b33740edb350
+    - ev-72d691d85c999503
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该仓库的 issue、discussion 与 README 部署文档，确认是否有用户报告实际运行回测或 Alpaca 模拟/实盘流程、替代了何种旧做法，以及 GPT-6.3
+    Astra 等能力是否可复现。
+  market: ''
+  job: 个人量化交易者或金融专业学生，在笔记本上处理行情与回测数据，希望用 AI 代理生成多空委员会投票并接入 Alpaca 模拟或实盘下单，最终由人工确认仓位。
+  job_en: An individual quant trader or finance student working on a laptop with market and backtest data
+    wants AI agents to run a bull-vs-bear committee and place paper or live orders on Alpaca, with a human
+    confirming final positions.
+  pain: 公开材料只说明需要手动拼回测脚本和 Alpaca 下单，未给出用户抱怨、不采用代价或发生频率；产品说明本身不能证明痛点刚性。
+  pain_en: Public materials only mention manually stitching backtest scripts and Alpaca orders; they provide
+    no user complaints, cost of not adopting, or frequency, and product descriptions alone cannot prove
+    rigid pain.
+  current_alternative: 仓库自述的旧做法是手动拼回测脚本并手动在 Alpaca 下单；公开材料未说明用户实际如何完成这一流程或是否已采用其他工具。
+  current_alternative_en: The repo describes the old approach as manually stitching backtest scripts and
+    placing Alpaca orders by hand; public materials do not show how users actually complete this workflow
+    or whether they use other tools.
+  usage_reason: 推断：相较手动拼脚本和下单，该仓库把多空委员会投票、回测与 Alpaca 下单串成一条代理流程，减少手工衔接；但公开材料没有用户反馈或案例证明哪类用户会因此选择它，且 GPT-6.3
+    Astra 等表述无法核实。
+  usage_reason_en: 'Inference: compared with manually stitching scripts and placing orders, the repo chains
+    bull-vs-bear voting, backtests, and Alpaca orders into one agent workflow, reducing manual handoffs;
+    however, no public user feedback or cases show which users would choose it, and claims such as GPT-6.3
+    Astra cannot be verified.'

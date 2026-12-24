@@ -82,21 +82,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-23</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-24</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未记录安全研究员当前的替代做法；只能从任务结构推断旧做法是终端手动运行扫描与利用命令、脚本记录输出，或交给通用聊天助手后自行复核，但无引用支撑。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未描述安全研究员当前的替代做法，例如终端手动运行扫描与利用命令、脚本记录输出，或把命令交给通用聊天助手后自行复核。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>解决问题，但需求刚性不足</strong>
         <p>趋势是安全测试中的命令执行与结果核验开始交给代理，但误报和越权执行是主要风险。切入可从需要沙箱隔离和输出核验的赏金或 CTF 工作流入手，卖法可围绕可复现的测试记录设计。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：若 osm 真能在沙箱中执行命令并要求标记由真实输出证明，可减少逐条复核与误报排查；但现有证据全部指向 OSM Worldwide 物流与 Online Soccer Manager 游戏，与该项目无关，无法支撑任何采用动机。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集 osm 终端代理的官方仓库 README、发布说明与 issue/discussion，确认沙箱隔离方式、命令授权范围、标记核验是否需人工确认，以及是否有安全研究员的使用反馈。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：若 osm 真能在沙箱中执行命令并要求标记由真实输出证明，可减少研究员逐条复核与误报排查；但现有证据全部指向足球经理游戏与包裹追踪，无法支撑该因果链。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集 osm 项目自身的公开仓库 README、发布说明与 issue/discussion，确认其是否真实存在沙箱执行、标记核验与命令授权范围，并核对官网或定价页。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>安全研究员在漏洞赏金、渗透测试或 CTF 中，需要让终端代理在沙箱内执行探测命令，并从真实输出中确认漏洞标记或结果。</p>
-      <p>公开材料未提供任何用户痛点证据：没有研究员抱怨手工执行与逐条复核耗时，也没有代理误报或本机执行越权的用户陈述；摘要中的“从真实输出确认标记”只是产品能力描述，不能当作痛点事实。</p>
+      <p>安全研究员在漏洞赏金、渗透测试或 CTF 中，需要让终端代理在沙箱内执行探测命令，并从真实命令输出中确认漏洞标记或结果。</p>
+      <p>公开材料未提供任何用户痛点证据：没有研究员抱怨手工逐条执行探测命令耗时、代理凭猜测报告标记造成误报，或本机执行命令带来越权风险的公开记录。</p>
       <strong>值得拆解</strong>
     </details>
 
@@ -104,8 +104,8 @@
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">公开事实</span><p>安全研究员在漏洞赏金、渗透测试或 CTF 中打开 osm，让终端代理在沙箱里执行命令，并从真实输出中确认漏洞标记；用户最终拿到经输出核验的标记或结果。具体命令范围与人工确认环节仍待核验。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：若 osm 真能在沙箱中执行命令并要求标记由真实输出证明，可减少逐条复核与误报排查；但现有证据全部指向 OSM Worldwide 物流与 Online Soccer Manager 游戏，与该项目无关，无法支撑任何采用动机。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集 osm 终端代理的官方仓库 README、发布说明与 issue/discussion，确认沙箱隔离方式、命令授权范围、标记核验是否需人工确认，以及是否有安全研究员的使用反馈。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：若 osm 真能在沙箱中执行命令并要求标记由真实输出证明，可减少研究员逐条复核与误报排查；但现有证据全部指向足球经理游戏与包裹追踪，无法支撑该因果链。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集 osm 项目自身的公开仓库 README、发布说明与 issue/discussion，确认其是否真实存在沙箱执行、标记核验与命令授权范围，并核对官网或定价页。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -157,7 +157,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-23。未发现仅限该覆盖范围。 · 2026-12-23</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-24。未发现仅限该覆盖范围。 · 2026-12-24</p>
       </div>
     </div>
   </section>
@@ -183,6 +183,21 @@
       </div>
     </div>
     <ul class="rows desk-list">
+      <li><a href="https://www.onlinesoccermanager.com/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">onlinesoccermanager.com</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://play.google.com/pc-store/games/details?id=com.gamebasics.osm" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">play.google.com</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://www.osmworldwide.com/tracking/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">osmworldwide.com</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
       <li><a href="https://github.com/Limbo0x01/osm" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">osm</span>
         <span class="row-desc">开源信息 · 安全研究员在漏洞赏金、渗透测试或 CTF 中打开 osm，让终端代理在沙箱里执行命令，并从真实输出中确认漏洞标记；用户最终拿到经输出核验的标记或结果。具体命令范围与人工确认环节仍待核验。</span>
@@ -190,11 +205,6 @@
       </div></a></li>
       <li><a href="https://www.onlinesoccermanager.com/home" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">onlinesoccermanager.com</span>
-        <span class="row-desc">用户痛点</span>
-        <span class="row-tail"></span>
-      </div></a></li>
-      <li><a href="https://www.osmworldwide.com/tracking/" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">osmworldwide.com</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
       </div></a></li>
@@ -251,7 +261,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1298 个 →
+        AI + 开发 共 1339 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -343,7 +353,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4399 个案例 · 178 份生意判断</span>
+    <span>4501 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-24</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

@@ -43,3 +43,50 @@
   usage_reason_en: 'Inference: trajectdb puts wide-attribute traces, multimodal telemetry, and evaluation
     queries in one data layer, reducing the need to build storage and retrieval scripts, so teams that
     must retain and reproduce agent traces would choose it during debugging and evaluation.'
+- id: req-full-trajectdb-2026-12-24
+  project_slug: trajectdb
+  level: full
+  reviewed_at: '2026-12-24T03:15:52Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 agent 轨迹与多模态遥测的存储、宽属性检索和评测数据构建问题，痛点具体，旧做法是日志文件加脚本；这是基于产品说明与任务结构的工作流推理，尚无用户反馈直接佐证。
+    evidence_ids:
+    - ev-8b3d8007d8a9e544
+  - gate: consensus
+    status: insufficient
+    reason: 仅有项目页与 62 个星标，缺少用户反馈、客户案例或持续采用证据，无法判断团队是否已把它留在工作流。
+    evidence_ids:
+    - ev-8b3d8007d8a9e544
+  - gate: model
+    status: insufficient
+    reason: 开源项目，付费路径未披露；可能由 agent 平台或 RL 团队为托管存储与评测服务付费，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-8b3d8007d8a9e544
+  - gate: truth
+    status: insufficient
+    reason: 项目页声称支持 2000 属性宽轨迹与 RLVR，但缺少可复现实测、部署文档或性能数据，交付确定性尚未核验。
+    evidence_ids:
+    - ev-8b3d8007d8a9e544
+  next_validation: 收集 trajectdb 仓库的 issue、discussion 或官方文档中的部署说明与可复现实测，确认宽轨迹检索和 RLVR 评测能否按描述交付。
+  market: ''
+  job: AI 应用团队在调试或评测 agent 时，把多轮对话轨迹、语音与多模态遥测写入 trajectdb，再按最多 2000 个属性检索、回放并用于 RLVR 或评测；强化学习与评测工程师需要按宽属性检索历史轨迹，以复现失败案例并构建训练或评测集。
+  job_en: AI application teams debugging or evaluating agents write multi-turn trajectories, voice, and
+    multimodal telemetry into trajectdb, then query and replay them by up to 2000 attributes for RLVR
+    or evaluation; RL and evaluation engineers need to query historical traces by wide attributes to reproduce
+    failures and build training or evaluation sets.
+  pain: 公开材料显示 agent 轨迹包含大量嵌套字段与多模态数据，普通日志或通用数据库难以按宽属性检索和回放，失败案例复现与评测集构建需要大量手工整理；这是从产品说明与任务结构推导出的痛点，尚无用户反馈直接佐证。
+  pain_en: Public materials indicate agent trajectories contain deeply nested fields and multimodal data
+    that ordinary logs or general databases struggle to query and replay by wide attributes, forcing manual
+    work to reproduce failures and build evaluation sets; this pain is inferred from product description
+    and task structure, not directly supported by user feedback.
+  current_alternative: 团队通常把轨迹写入日志文件、对象存储或通用数据库，再用脚本拼接检索与回放；部分团队使用通用可观测平台，但未必支持宽轨迹与 RLVR 评测。
+  current_alternative_en: Teams typically write traces to log files, object storage, or general databases
+    and stitch together query and replay with scripts; some use general observability platforms that may
+    not support wide traces and RLVR evaluation.
+  usage_reason: 推断：trajectdb 把宽属性轨迹、多模态遥测与评测查询放在同一数据层，减少团队自建存储与检索脚本的步骤，因此需要长期留存并复现 agent 轨迹的团队会在调试和评测阶段选择它。
+  usage_reason_en: 'Inference: trajectdb puts wide-attribute traces, multimodal telemetry, and evaluation
+    queries in one data layer, reducing the need to build storage and retrieval scripts, so teams that
+    must retain and reproduce agent traces would choose it during debugging and evaluation.'

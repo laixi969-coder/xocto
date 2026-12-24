@@ -283,3 +283,48 @@
     into one action, removing the selection-judgment and config-editing steps; developers deploying DSH
     locally who are unfamiliar with quantization/VRAM matching would choose it on first setup or when
     switching machines.'
+- id: req-full-dsh-hxm-bdmx-2026-12-24
+  project_slug: dsh-hxm-bdmx
+  level: full
+  reviewed_at: '2026-12-24T03:11:11Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者在本地接入 DeepSeek Harness 时选型与配置模型的需求，痛点在于手动比对硬件规格、下载权重并配置连接易出错；公开材料已给出推荐、下载、启动、接入的交付闭环，属工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-7cff4ffab38adc92
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 40 增至 49 仅表明部分开发者关注，缺少 issue、讨论或使用反馈说明是否形成采用共识，也未证明用户将其留在工作流中。
+    evidence_ids:
+    - ev-7cff4ffab38adc92
+    - ev-882c19eb127305c8
+  - gate: model
+    status: insufficient
+    reason: 开源插件未披露定价或商业路径，付费方可能是个人开发者或需私有部署的团队，这是判断而非已验证事实；目前仅见关注度增长，无付费或采购证据。
+    evidence_ids:
+    - ev-7cff4ffab38adc92
+  - gate: truth
+    status: insufficient
+    reason: 推荐依据、硬件兼容范围、下载失败处理及接入后可核对结果均未在公开材料中说明，承诺能否确定性交付尚无法确认。
+    evidence_ids:
+    - ev-7cff4ffab38adc92
+  next_validation: 收集该仓库 README 与发布说明，确认模型推荐依据、硬件兼容范围、下载失败处理及接入后可复现结果。
+  market: ''
+  job: 开发者在本地电脑上准备接入 DeepSeek Harness 时，需要根据本机显存与算力挑选可运行的本地模型，完成下载、启动并把模型接入 DSH，使本地推理环境可用。
+  job_en: A developer preparing to use DeepSeek Harness locally must pick a model that fits the machine's
+    VRAM and compute, then download, start, and wire it into DSH so local inference works.
+  pain: 公开材料只列出推荐、下载、启动、接入四个动作，未给出旧流程的耗时或失败率；按工作流结构推断，痛点在于手动比对硬件与模型规格、自行寻找下载源、配置启动参数与 DSH 连接，任一步出错都会导致模型跑不起来。
+  pain_en: Public material lists only recommend, download, start, and connect; by workflow inference the
+    pain is manually matching hardware to model specs, sourcing downloads, and configuring launch parameters
+    and the DSH connection, where any misstep leaves the model unusable.
+  current_alternative: 开发者手动查阅模型参数与显存需求、从模型仓库下载权重、自行编写启动脚本，再按 DSH 文档配置本地端点。
+  current_alternative_en: Developers manually check model specs against VRAM, download weights from model
+    repositories, write launch scripts, and configure a local endpoint per DSH docs.
+  usage_reason: 推断：相较手动查规格、下载和写配置，插件把硬件检测、模型推荐、下载、启动与接入合并为一次操作，省去逐项比对与配置步骤，因此配置经验不足或只想快速跑通本地模型的 DSH 用户会在首次搭建环境时选择它。
+  usage_reason_en: 'Inference: versus manual spec lookup, downloads, and config writing, the plugin folds
+    hardware detection, recommendation, download, startup, and connection into one action, removing per-step
+    comparison and configuration, so DSH users with limited setup experience or wanting a quick local
+    run would choose it for first-time setup.'

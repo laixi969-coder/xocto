@@ -40,3 +40,46 @@
   usage_reason_en: 'Inference: it lets users dictate without making sound, removing the need to leave
     the room or switch to a keyboard, so it would be chosen in quiet office or meeting settings; the actual
     mechanism and accuracy of silent dictation have no public evidence yet.'
+- id: req-full-speechless-2026-12-24
+  project_slug: speechless
+  level: full
+  reviewed_at: '2026-12-24T03:15:14Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决安静场合无法出声却需口述录入的任务，但公开证据只有一句产品定位，无用户痛点、替代行为或交付结果；静默听写能否实现亦无说明，价值结构无法从公开事实还原。
+    evidence_ids:
+    - ev-4629ee32ba08381a
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Speechless 官方产品页或演示视频，确认静默听写的实现方式、支持语言与识别准确率，并查找 Mac 应用商店评价或开发者讨论中的用户反馈。
+  market: ''
+  job: Mac 用户在图书馆、会议室或开放办公室等不便出声的场合，需要把口述内容转成可编辑文字；另一类是无法使用键盘、需长时间录入文字的用户希望用语音完成输入。
+  job_en: Mac users in libraries, meeting rooms, or open offices where speaking aloud is awkward need
+    to turn dictated content into editable text; users who cannot use a keyboard for long text entry want
+    to dictate instead.
+  pain: 公开材料只有一句产品定位，没有用户反馈、抱怨或工作流记录说明静默听写带来的具体痛点；普通语音输入需出声、手打慢只是编辑者的结构推测，缺少可引用的用户侧证据。
+  pain_en: Public material offers only a one-line positioning statement, with no user feedback, complaints,
+    or workflow records showing the concrete pain of silent dictation; that ordinary voice input requires
+    speaking aloud and typing is slow is only the editor's structural inference, lacking citable user-side
+    evidence.
+  current_alternative: 公开材料未记录用户当前的替代做法；按任务结构推断可能是键盘输入或走到无人处使用系统自带听写，但无证据支持。
+  current_alternative_en: Public material records no current user workaround; by task structure one might
+    infer typing or stepping away to use built-in dictation, but there is no supporting evidence.
+  usage_reason: 推断：若静默听写能在不出声的情况下完成口述录入，用户可省去离开现场或改用键盘的步骤，因此安静办公或会议场景的用户可能选择它；但识别机制、准确率与是否真能静默输入均无公开证据，无法确认选择理由。
+  usage_reason_en: 'Inference: if silent dictation could complete voice entry without making sound, users
+    would skip leaving the room or switching to a keyboard, so users in quiet office or meeting settings
+    might choose it; however, the recognition mechanism, accuracy, and whether silent input is even possible
+    have no public evidence, so the reason for choosing it cannot be confirmed.'

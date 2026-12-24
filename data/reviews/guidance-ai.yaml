@@ -42,3 +42,46 @@
     turns drafts into step-by-step guides and updates them when processes change, reducing rewriting and
     version-sync steps, so operations teams with frequent process changes would choose it at revision
     points.'
+- id: req-full-guidance-ai-2026-12-24
+  project_slug: guidance-ai
+  level: full
+  reviewed_at: '2026-12-24T03:12:15Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决运营团队把流程草稿转成分步指南并随流程更新，但公开证据只有 guidance 一词的词典释义，无产品说明、用户抱怨或旧流程记录，痛点与刚性无法从公开事实还原。
+    evidence_ids:
+    - ev-812aee4d93575f1a
+    - ev-3e0e9280af560064
+    - ev-44887f3d8704d159
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Guidance AI 官网或应用商店页面，确认其草稿输入格式、指南更新触发方式与人工确认环节，并查找公开用户评价或客户案例。
+  market: ''
+  job: 运营团队在编写或修订内部流程时，把散落的流程草稿整理成分步操作指南，并在流程变化后更新指南，供一线人员按步骤执行。
+  job_en: Operations teams drafting or revising internal procedures turn scattered drafts into step-by-step
+    guides and update them when processes change, so frontline staff can follow the steps.
+  pain: 公开材料未提供任何运营人员关于流程草稿整理耗时、指南过期或一线误按旧步骤操作的抱怨、案例或工作记录；现有证据全部是词典对 guidance 一词的释义与例句，与内部流程编写无关。
+  pain_en: No public material shows operations staff complaining about draft-to-guide effort, stale guides,
+    or frontline staff following outdated steps; all evidence is dictionary entries for the word 'guidance',
+    unrelated to internal procedures.
+  current_alternative: 公开材料未记录运营团队当前如何编写和修订指南（如 Word、Wiki、共享文档或人工通知），无法确认旧做法与替代行为。
+  current_alternative_en: Public material does not record how operations teams currently write and revise
+    guides (Word, wikis, shared documents, manual notification), so the existing alternative cannot be
+    confirmed.
+  usage_reason: 推断：若产品真能把草稿转成分步指南并在流程变化时更新，可减少手工改写与版本同步；但缺少产品页面、演示或用户反馈，无法说明哪类用户会在什么情况下选择它。
+  usage_reason_en: 'Inference: if the product truly converts drafts into step-by-step guides and updates
+    them on process change, it could cut manual rewriting and version syncing; but with no product page,
+    demo, or user feedback, it is unclear which users would choose it and when.'

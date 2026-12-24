@@ -42,3 +42,46 @@
     can have agents generate and modify scenes inside the engine, reducing handoffs among model export,
     manual placement, and script debugging; the specific interface is not public, so this rationale remains
     a structural inference.'
+- id: req-full-bob-2-2026-12-24
+  project_slug: bob-2
+  level: full
+  reviewed_at: '2026-12-24T03:10:02Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决 AI 代理难以直接驱动 3D 场景的问题，但公开证据全部指向同名无关主体（HiBob、维基消歧页、家具零售），没有任何材料能说明用户任务、痛点强度或现有替代行为，价值结构无法从证据还原。
+    evidence_ids:
+    - ev-440b27c4b5c7c9ae
+    - ev-6ca1ead619e77acf
+    - ev-ad4d0956cf4d76fd
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Bob 官方仓库的 README、代理接口文档与可复现实测，确认 AI 代理能驱动哪些 3D 场景操作及输出何种交付物。
+  market: ''
+  job: 游戏或 3D 应用开发者在需要让 AI 代理操作三维场景时，希望把 Bob 作为可编程引擎接入，让代理接收场景指令并生成或调整可运行的三维内容。
+  job_en: Game or 3D application developers who need an AI agent to operate a 3D scene want to plug Bob
+    in as a programmable engine so the agent can receive scene instructions and generate or adjust runnable
+    3D content.
+  pain: 公开材料未提供任何开发者痛点证据：现有证据只涉及 HiBob 登录页、Bob 维基消歧页和 Bob's Discount Furniture 家具零售页，均与 3D 引擎无关，无法说明用户当前哪里难受。
+  pain_en: 'No developer pain evidence is public: the collected evidence covers only a HiBob login page,
+    a Wikipedia disambiguation page for ''Bob'', and Bob''s Discount Furniture retail pages, none related
+    to a 3D engine, so the user''s actual pain cannot be established.'
+  current_alternative: 公开材料未显示开发者当前如何绕过该问题；只能从行业常识推测通用 3D 引擎配合人工脚本或插件，但这不是本项目证据。
+  current_alternative_en: Public material shows no current workaround; one can only speculate from industry
+    norms about general-purpose 3D engines with manual scripts or plugins, which is not project evidence.
+  usage_reason: 无法从公开证据说明用户为何选择它：产品定位仅有一句摘要，没有接口、交付物或使用反馈，选择理由只能停留在假设层面。
+  usage_reason_en: 'No public evidence explains why a user would choose it: the product is described by
+    a single summary line with no interface, deliverable, or user feedback, so any adoption rationale
+    remains hypothetical.'

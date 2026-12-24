@@ -41,3 +41,45 @@
   usage_reason_en: It can only be inferred that developers would choose omina at launch if it reduced
     manual configuration and operations; public material gives no specific action or verifiable result,
     so the reason to choose it is not yet established.
+- id: req-full-omina-2026-12-24
+  project_slug: omina
+  level: full
+  reviewed_at: '2026-12-24T03:13:33Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 公开材料仅有一句“自托管应用托管服务”定位，未说明具体痛点、产品动作与交付结果，无法还原价值闭环，价值结构无法判断。
+    evidence_ids:
+    - ev-09f3f23d48f1ed52
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 omina.sh 官方产品页与文档，确认其具体托管流程、支持的应用类型、定价与交付边界。
+  market: ''
+  job: 个人开发者或小团队在需要把自托管应用部署到服务器时，处理应用配置与运行环境，完成上线和持续托管。
+  job_en: Individual developers or small teams deploying self-hosted apps to servers, handling app configuration
+    and runtime environments to complete launch and ongoing hosting.
+  pain: 公开材料仅有一句产品定位，未说明具体痛点；从自托管场景只能推断用户可能面临服务器配置、依赖安装和持续运维负担，产品是否解决这些环节无公开事实支持。
+  pain_en: Public material contains only a one-line product positioning and states no specific pain; from
+    the self-hosting scenario one can only infer that users may face server configuration, dependency
+    installation and ongoing operations burdens, with no public factual support for whether the product
+    addresses these steps.
+  current_alternative: 公开材料未说明替代方式；从场景只能推断用户可能自行购买云服务器手工配置，或使用现有托管平台，omina 与这些方式的差异未披露。
+  current_alternative_en: Public material does not describe alternatives; from the scenario one can only
+    infer that users may buy cloud servers and configure them manually, or use existing hosting platforms,
+    and how omina differs is not disclosed.
+  usage_reason: 公开材料未给出具体动作或可核对结果，无法说明相较旧做法减少哪一步负担；选择理由目前不成立，仅为场景层面的推断。
+  usage_reason_en: Public material gives no specific action or verifiable result, so it cannot explain
+    which burden is reduced compared with the old approach; the reason to choose it is not established
+    and remains an inference at the scenario level.
