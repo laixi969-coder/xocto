@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiYkFVX3lxTFBDaVRydVU0UEV6
 summary: 海信RGB-Mini LED、激光电视斩获科技创新奖 多基色RGB技术定档CES 2027首发 证券之星
 first_seen: '2026-12-24T02:40:11Z'
 last_seen: '2026-12-24T02:40:11Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

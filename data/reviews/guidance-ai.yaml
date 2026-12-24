@@ -1,0 +1,44 @@
+- id: req-initial-guidance-ai-2026-12-24
+  project_slug: guidance-ai
+  level: initial
+  reviewed_at: '2026-12-24T02:39:28Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决运营团队把流程草稿转成分步指南并随流程变化更新的问题，旧做法和不用会造成的过期风险可还原。
+    evidence_ids:
+    - ev-9ace4e0d7457ff89
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品说明和仓库星标，缺少运营团队的实际使用反馈或客户案例，无法确认场景共识。
+    evidence_ids:
+    - ev-9ace4e0d7457ff89
+  - gate: model
+    status: insufficient
+    reason: 未披露定价和买方，可能按团队席位或流程包收费，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-9ace4e0d7457ff89
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明指南更新如何触发、人工如何确认以及错误步骤如何纠正，交付确定性仍需核验。
+    evidence_ids:
+    - ev-9ace4e0d7457ff89
+  next_validation: 收集 Guidance AI 官方页面或仓库中的演示、更新机制说明和用户反馈，确认草稿输入、指南更新与人工确认流程。
+  market: ''
+  job: 运营团队在编写或修订内部流程时，把草稿整理成分步操作指南，并在流程变化后更新指南。
+  job_en: Operations teams drafting or revising internal procedures turn drafts into step-by-step guides
+    and update them when processes change.
+  pain: 内部流程草稿往往散落在文档和口头说明中，转成分步指南耗时，流程一变旧指南就失效，一线人员容易按过期步骤操作。
+  pain_en: Internal procedure drafts are often scattered across documents and verbal explanations; converting
+    them into step-by-step guides takes time, and guides go stale when processes change, so frontline
+    staff may follow outdated steps.
+  current_alternative: 运营人员通常手工在 Word、Wiki 或共享文档中编写和修订指南，再靠人工通知更新。
+  current_alternative_en: Operations staff typically write and revise guides manually in Word, wikis,
+    or shared documents, then notify updates by hand.
+  usage_reason: 推断：相较手工改写和逐份维护，Guidance AI 直接把草稿转成分步指南并在流程变化时更新，减少重写和版本同步步骤，因此流程频繁变动的运营团队会在修订节点选择它。
+  usage_reason_en: 'Inference: compared with manual rewriting and per-document maintenance, Guidance AI
+    turns drafts into step-by-step guides and updates them when processes change, reducing rewriting and
+    version-sync steps, so operations teams with frequent process changes would choose it at revision
+    points.'

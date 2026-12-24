@@ -1,0 +1,43 @@
+- id: req-initial-omina-2026-12-24
+  project_slug: omina
+  level: initial
+  reviewed_at: '2026-12-24T02:39:24Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决自托管应用的上线与托管任务，但公开材料未说明具体痛点、AI 动作或交付结果，价值结构尚无法还原。
+    evidence_ids:
+    - ev-09f3f23d48f1ed52
+  - gate: consensus
+    status: insufficient
+    reason: 仅有少量社区关注，没有用户反馈、客户案例或采用数据，无法判断场景共识。
+    evidence_ids:
+    - ev-09f3f23d48f1ed52
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、买方或收费方式，无法判断钱可能来自个人开发者还是团队。
+    evidence_ids:
+    - ev-09f3f23d48f1ed52
+  - gate: truth
+    status: insufficient
+    reason: 未说明托管流程、人工边界和交付确定性，无法核对承诺能否稳定兑现。
+    evidence_ids:
+    - ev-09f3f23d48f1ed52
+  next_validation: 收集 omina 官方产品页或文档，确认其具体托管流程、AI 执行动作、定价与交付边界。
+  market: ''
+  job: 个人开发者或小团队在需要把自托管应用部署到服务器时，处理应用配置与运行环境，完成上线和持续托管。
+  job_en: Individual developers or small teams deploying self-hosted apps to servers, handling app configuration
+    and runtime environments to complete launch and ongoing hosting.
+  pain: 公开材料未说明具体痛点；从自托管场景推断，用户可能面临服务器配置、依赖安装和持续运维的负担，但产品是否解决这些环节尚不明确。
+  pain_en: Public material does not state a specific pain; inferred from self-hosting, users may face
+    server configuration, dependency installation, and ongoing operations burdens, but whether the product
+    addresses these steps is unclear.
+  current_alternative: 用户可能自行购买云服务器并手工配置，或使用现有托管平台；候选材料未说明 omina 与这些替代方式的具体差异。
+  current_alternative_en: Users may buy cloud servers and configure them manually, or use existing hosting
+    platforms; the candidate does not explain how omina differs from these alternatives.
+  usage_reason: 目前只能推断，若 omina 能减少手工配置和运维步骤，开发者会在上线自托管应用时选择它；但公开材料未给出具体动作或可核对结果，选择理由尚不成立。
+  usage_reason_en: It can only be inferred that developers would choose omina at launch if it reduced
+    manual configuration and operations; public material gives no specific action or verifiable result,
+    so the reason to choose it is not yet established.

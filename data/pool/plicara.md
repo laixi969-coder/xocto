@@ -21,7 +21,7 @@ canonical_url: https://plicara.ai/essays/bitter-lesson-still-upon-us
 summary: The bitter lesson is still upon us
 first_seen: '2026-12-24T02:39:24Z'
 last_seen: '2026-12-24T02:39:24Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

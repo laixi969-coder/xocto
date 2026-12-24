@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMW80c1pWYmFZ
 summary: Indian-educated founders power US AI startups to $7 billion haul rajasthan.economictimes.indiatimes.com
 first_seen: '2026-12-24T02:40:11Z'
 last_seen: '2026-12-24T02:40:11Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

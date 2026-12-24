@@ -1,0 +1,43 @@
+- id: req-initial-playwright-mcp-2026-12-24
+  project_slug: playwright-mcp
+  level: initial
+  reviewed_at: '2026-12-24T02:39:28Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决代理操作网页时需自行拼接浏览器脚本、处理页面变化和调试的痛点，旧流程是手写 Playwright 或 Selenium 脚本。
+    evidence_ids:
+    - ev-f3b515d7507192df
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 79 个星标，缺少用户反馈、客户案例或持续采用证据，无法判断开发者是否已把它留在工作流中。
+    evidence_ids:
+    - ev-f3b515d7507192df
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价、付费路径或商业主体，买方和收入模式尚不明确。
+    evidence_ids:
+    - ev-f3b515d7507192df
+  - gate: truth
+    status: insufficient
+    reason: 材料只说明浏览器控制能力，未说明代理执行失败时的重试、权限边界和人工确认机制，交付确定性待核验。
+    evidence_ids:
+    - ev-f3b515d7507192df
+  next_validation: 收集该仓库的 issue、讨论或发布说明，确认是否有开发者报告实际接入代理工作流并复现网页操作结果。
+  market: ''
+  job: 开发者在构建需要操作网页的代理工作流时，让代理完成网页导航、表单填写和截图，并检查执行结果。
+  job_en: Developers building agent workflows that operate web pages have the agent navigate pages, fill
+    forms and capture screenshots, then inspect the results.
+  pain: 代理要操作真实网页，开发者通常得自己拼接浏览器自动化脚本、处理登录态和页面变化，调试成本高。
+  pain_en: To make an agent operate real web pages, developers often have to stitch together browser automation
+    scripts and handle login state and page changes, which is costly to debug.
+  current_alternative: 开发者自行编写 Playwright 或 Selenium 脚本，或使用其他浏览器自动化工具，再手动接入代理。
+  current_alternative_en: Developers write Playwright or Selenium scripts themselves, or use other browser
+    automation tools, and then wire them into the agent manually.
+  usage_reason: 推断：该服务把浏览器控制封装成代理可调用的标准接口，开发者不必为每个代理单独编写和调试浏览器脚本，因此在需要让代理稳定操作网页时会选择它；公开材料尚未显示持续使用或付费。
+  usage_reason_en: 'Inference: the server packages browser control as a standard interface the agent can
+    call, so developers do not need to write and debug browser scripts separately for each agent, which
+    is why they would choose it when an agent must reliably operate web pages; public materials do not
+    yet show sustained use or payment.'

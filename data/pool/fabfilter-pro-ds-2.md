@@ -22,7 +22,7 @@ summary: For mixing and mastering engineers, FabFilter Pro DS is the de-esser pl
   sibilance in vocals and dialogue without dulling the highs.
 first_seen: '2026-12-24T02:39:28Z'
 last_seen: '2026-12-24T02:39:28Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

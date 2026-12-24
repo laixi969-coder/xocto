@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiYkFVX3lxTE5BUDgtRmlwRXlK
 summary: 恒大高新AI算力服务器收入放量，中瓷电子静电卡盘具备批量生产能力丨互动易掘金 证券之星
 first_seen: '2026-12-24T02:40:11Z'
 last_seen: '2026-12-24T02:40:11Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

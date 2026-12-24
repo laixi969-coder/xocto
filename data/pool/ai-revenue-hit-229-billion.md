@@ -21,7 +21,7 @@ canonical_url: https://exponentialview.co/p/ai-revenue-hit-229-billion
 summary: 'Plus: AI job losses drop, El Niño squeezes trade & the agentic tool gap++'
 first_seen: '2026-09-07T12:19:40Z'
 last_seen: '2026-09-07T15:53:16Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

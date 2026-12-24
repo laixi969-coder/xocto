@@ -22,7 +22,7 @@ summary: Saudi AI Funding Sets a Record, but Most Deals Are Still at Seed Stage 
   East
 first_seen: '2026-12-24T02:40:11Z'
 last_seen: '2026-12-24T02:40:11Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

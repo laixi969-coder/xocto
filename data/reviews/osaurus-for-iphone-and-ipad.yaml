@@ -1,0 +1,43 @@
+- id: req-initial-osaurus-for-iphone-and-ipad-2026-12-24
+  project_slug: osaurus-for-iphone-and-ipad
+  level: initial
+  reviewed_at: '2026-12-24T02:39:24Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决移动端联系本地代理并接收回呼的任务，但公开材料未说明具体痛点、AI 动作或交付结果，价值结构尚无法还原。
+    evidence_ids:
+    - ev-1834dd429ba1bca0
+  - gate: consensus
+    status: insufficient
+    reason: 没有用户反馈、客户案例或采用数据，无法判断场景共识。
+    evidence_ids:
+    - ev-1834dd429ba1bca0
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、买方或收费方式，无法判断钱可能来自个人订阅还是团队采购。
+    evidence_ids:
+    - ev-1834dd429ba1bca0
+  - gate: truth
+    status: insufficient
+    reason: 未说明本地代理的接入方式、人工边界和回呼交付的确定性，无法核对承诺能否稳定兑现。
+    evidence_ids:
+    - ev-1834dd429ba1bca0
+  next_validation: 收集 Osaurus 官方产品页或文档，确认本地代理的接入方式、具体任务流程、定价与回呼交付边界。
+  market: ''
+  job: 用户在移动设备上需要联系本地运行的代理并接收回呼时，处理代理任务与结果通知。
+  job_en: Users contacting locally running agents from mobile devices and receiving callbacks, handling
+    agent tasks and result notifications.
+  pain: 公开材料未说明具体痛点；从远程联系本地代理的场景推断，用户可能需要在离开电脑后继续发起任务或接收结果，但产品是否解决这一负担尚不明确。
+  pain_en: Public material does not state a specific pain; inferred from remotely contacting local agents,
+    users may need to start tasks or receive results after leaving their computers, but whether the product
+    addresses this burden is unclear.
+  current_alternative: 用户可能通过远程桌面、消息通知或直接在电脑前操作；候选材料未说明 Osaurus 与这些替代方式的具体差异。
+  current_alternative_en: Users may use remote desktop, message notifications, or operate directly at
+    the computer; the candidate does not explain how Osaurus differs from these alternatives.
+  usage_reason: 目前只能推断，若 Osaurus 能让用户在移动设备上发起本地代理任务并接收回呼，用户会在离开电脑时选择它；但公开材料未给出具体动作或可核对结果。
+  usage_reason_en: It can only be inferred that users would choose Osaurus when away from their computers
+    if it let them start local agent tasks and receive callbacks on mobile; public material gives no specific
+    action or verifiable result.

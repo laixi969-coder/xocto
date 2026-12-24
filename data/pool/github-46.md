@@ -92,7 +92,7 @@ summary: "两个月前，我在用 MyGo（Go 原生桌面应用框架）、Bubbl
   \ 12,180 |\r\n| 序数复数规则 | 2,645 |"
 first_seen: '2026-12-24T02:39:22Z'
 last_seen: '2026-12-24T02:39:22Z'
-status: pending_filter
+status: rejected
 sources:
 - v2ex
 sightings:

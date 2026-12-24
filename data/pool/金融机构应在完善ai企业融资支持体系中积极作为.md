@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sSFJHcjJEQ1pZ
 summary: 金融机构应在完善AI企业融资支持体系中积极作为 证券之星
 first_seen: '2026-12-24T02:40:11Z'
 last_seen: '2026-12-24T02:40:11Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

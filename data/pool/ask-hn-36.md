@@ -21,7 +21,7 @@ canonical_url: https://news.ycombinator.com/item?id=51020354
 summary: Will "AI Safety and Guardrails" ultimately lead us to a dystopia?
 first_seen: '2026-12-24T02:39:24Z'
 last_seen: '2026-12-24T02:39:24Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

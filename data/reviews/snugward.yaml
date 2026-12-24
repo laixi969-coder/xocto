@@ -1,0 +1,42 @@
+- id: req-initial-snugward-2026-12-24
+  project_slug: snugward
+  level: initial
+  reviewed_at: '2026-12-24T02:39:24Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决提交前密钥泄露和本机文件清理两个具体任务，不处理的后果是凭证被滥用，痛点真实。
+    evidence_ids:
+    - ev-9e026ffa9f6842fd
+  - gate: consensus
+    status: insufficient
+    reason: 目前只有产品定位描述，没有用户反馈或采用数据，无法判断开发者是否愿意改变现有检查习惯。
+    evidence_ids:
+    - ev-9e026ffa9f6842fd
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与买方，可能面向个人开发者或小团队，付费路径尚不明确。
+    evidence_ids:
+    - ev-9e026ffa9f6842fd
+  - gate: truth
+    status: insufficient
+    reason: 未说明扫描范围、是否接入版本控制以及清理动作是否可撤销，交付确定性无法核对。
+    evidence_ids:
+    - ev-9e026ffa9f6842fd
+  next_validation: 收集 Snugward 官方产品页或文档，确认其扫描范围、是否支持提交前钩子以及定价方式。
+  market: ''
+  job: 独立开发者在提交代码或上线前，需要检查本机项目里是否混入了 API 密钥，并顺手清理无用文件。
+  job_en: Before committing code or shipping, independent developers need to check whether API keys have
+    slipped into local projects and clear out junk files along the way.
+  pain: 密钥一旦进入代码仓库或公开仓库，就可能被滥用并产生费用；手工翻查文件既慢又容易漏。
+  pain_en: Once a key reaches a code repository or a public repo, it can be abused and incur costs; manually
+    searching files is slow and easy to miss things.
+  current_alternative: 开发者通常靠人工搜索、代码托管平台的密钥扫描或专门的密钥扫描工具，清理磁盘则用系统自带工具。
+  current_alternative_en: Developers typically rely on manual search, secret scanning on code hosting
+    platforms, or dedicated secret-scanning tools, and use built-in system tools to clean disks.
+  usage_reason: 推断：它把查找密钥和清理文件合并为一次本机扫描，省去在多个工具间切换和逐目录翻查的步骤，因此会在提交前或整理磁盘时被选择；是否真正接入提交流程尚无公开证据。
+  usage_reason_en: 'Inference: it merges key detection and file cleanup into one local scan, removing
+    the need to switch tools and search folder by folder, so it would be chosen before a commit or during
+    disk cleanup; there is no public evidence yet that it is wired into the commit flow.'

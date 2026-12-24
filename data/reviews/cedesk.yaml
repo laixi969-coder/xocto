@@ -1,0 +1,43 @@
+- id: req-initial-cedesk-2026-12-24
+  project_slug: cedesk
+  level: initial
+  reviewed_at: '2026-12-24T02:39:24Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决客服团队在自有服务器上处理工单与对话、替代按席位订阅客服台的需求，痛点是数据外置和订阅成本；现有材料未说明 AI 具体动作。
+    evidence_ids:
+    - ev-f01e42c144bd8f05
+  - gate: consensus
+    status: insufficient
+    reason: 社区讨论有 19 个赞和 24 条评论，说明有人关注，但没有采用规模或持续使用证据。
+    evidence_ids:
+    - ev-f01e42c144bd8f05
+  - gate: model
+    status: insufficient
+    reason: 开源自托管可降低订阅支出，但材料未披露托管、部署或支持服务的收费路径，买方付费方式仍不明确。
+    evidence_ids:
+    - ev-f01e42c144bd8f05
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明 AI 在工单处理中的具体动作、人工确认边界和交付结果，无法核对承诺能否确定性交付。
+    evidence_ids:
+    - ev-f01e42c144bd8f05
+  next_validation: 收集 CeDesk 仓库的 README 与 issue 讨论，确认 AI 在工单处理中的具体动作、部署要求和人工确认边界。
+  market: ''
+  job: 客服团队负责人需要在自有服务器上处理客户工单、对话记录和客户资料，并评估是否替换 Zendesk 或 Intercom 的订阅方案。
+  job_en: Customer support leads need to process tickets, conversations, and customer records on their
+    own servers and evaluate replacing Zendesk or Intercom subscriptions.
+  pain: 订阅式客服台按席位收费，数据存放在第三方，迁移和合规成本高；团队想保留工单与对话数据时缺少可自托管的替代。
+  pain_en: Subscription help desks charge per seat and keep data with a third party, raising migration
+    and compliance costs; teams wanting to retain ticket and conversation data lack a self-hosted alternative.
+  current_alternative: 继续使用 Zendesk 或 Intercom 的付费订阅，或自行拼装开源工单系统并承担部署维护。
+  current_alternative_en: Continuing paid Zendesk or Intercom subscriptions, or assembling open-source
+    ticketing systems and bearing deployment and maintenance.
+  usage_reason: 推断：CeDesk 以 MIT 许可提供可自托管部署，团队可把工单和对话数据留在自己的服务器上，减少按席位订阅支出和数据外置带来的合规负担，因此有成本或合规压力的客服团队会在替换评估时选择它。
+  usage_reason_en: 'Inference: CeDesk offers MIT-licensed self-hosted deployment, letting teams keep ticket
+    and conversation data on their own servers and reducing per-seat subscription spend and data-residency
+    compliance burden, so support teams under cost or compliance pressure would choose it during replacement
+    evaluation.'

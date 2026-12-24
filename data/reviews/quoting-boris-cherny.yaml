@@ -1,0 +1,43 @@
+- id: req-initial-quoting-boris-cherny-2026-12-24
+  project_slug: quoting-boris-cherny
+  level: initial
+  reviewed_at: '2026-12-24T02:40:04Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决工程师从任务描述到可合并代码之间的手工编写与审查负担，Anthropic 内部已将其用于绝大多数合并代码。
+    evidence_ids:
+    - ev-69c55763f022b557
+    - ev-7ca62968f99bffa7
+  - gate: consensus
+    status: supported
+    reason: Anthropic 内部采用比例从低个位数升至接近100%，说明强场景已成立；外部团队采用情况未披露。
+    evidence_ids:
+    - ev-69c55763f022b557
+  - gate: model
+    status: insufficient
+    reason: 材料未披露 Claude Code 的定价、席位或按量计费方式，买方与付费路径仍不明确。
+    evidence_ids:
+    - ev-69c55763f022b557
+  - gate: truth
+    status: supported
+    reason: Anthropic 以 lint、测试、端到端测试、模糊测试与自动审查作为护栏，承诺可核对；外部交付结果未披露。
+    evidence_ids:
+    - ev-7ca62968f99bffa7
+  next_validation: 收集 Claude Code 官方定价页与客户案例，确认外部团队的付费方式与持续使用情况。
+  market: ''
+  job: 软件工程师在提交代码合并前，需要让编码代理读取代码库与任务描述，生成改动、运行测试并完成审查，再由工程师确认合并。
+  job_en: Before merging code, software engineers need a coding agent to read the repository and task
+    description, generate changes, run tests, and complete review, with engineers confirming the merge.
+  pain: 手写代码与人工审查耗时，代理产出若缺少测试与安全护栏会留下难以维护的代码。
+  pain_en: Hand-writing and manual review are time-consuming, and agent output without tests and security
+    guardrails leaves hard-to-maintain code.
+  current_alternative: 工程师手写代码并依赖人工代码审查、静态检查与测试套件。
+  current_alternative_en: Engineers hand-write code and rely on manual code review, linting, and test
+    suites.
+  usage_reason: 相较手写与人工审查，Claude Code 直接读取代码库并生成改动、运行测试，减少从任务描述到可合并代码之间的手工步骤；Anthropic 内部称其已编写接近全部合并代码，但外部团队的采用动机仍属推断。
+  usage_reason_en: Compared with hand-writing and manual review, Claude Code reads the repository, generates
+    changes, and runs tests, cutting manual steps between task description and mergeable code; Anthropic
+    says it writes nearly all merged code internally, though external teams' motivation is inference.

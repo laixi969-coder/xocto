@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMib0FVX3lxTE9NNzlYWTNSMDli
 summary: AI版数码学习营 让千名低收入家庭学生与AI打交道 联合早报
 first_seen: '2026-09-07T12:13:29Z'
 last_seen: '2026-09-07T15:53:24Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

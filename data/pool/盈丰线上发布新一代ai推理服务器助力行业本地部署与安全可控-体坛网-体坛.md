@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiU0FVX3lxTE96dkFuZUdLMjNz
 summary: 盈丰线上发布新一代AI推理服务器助力行业本地部署与安全可控- 体坛网_体坛+ 体坛
 first_seen: '2026-09-08T03:22:35Z'
 last_seen: '2026-09-10T05:14:03Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -21,7 +21,7 @@ canonical_url: https://qbitai.com/2026/12/518952.html
 summary: 覆盖基因组、转录组、蛋白质组学等20余种细分方向。
 first_seen: '2026-12-24T02:40:04Z'
 last_seen: '2026-12-24T02:40:04Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

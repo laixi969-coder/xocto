@@ -1,0 +1,44 @@
+- id: req-initial-compose-hot-reload新增mcp服务器助ai智能体调试-2026-12-24
+  project_slug: compose-hot-reload新增mcp服务器助ai智能体调试
+  level: initial
+  reviewed_at: '2026-09-07T15:53:24Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者在修改 Compose 界面代码后反复重启应用查看效果的需求，痛点是手动重启与检查耗时并打断编码节奏，属工作流结构推理。
+    evidence_ids:
+    - ev-fc60037d66a8185d
+  - gate: consensus
+    status: insufficient
+    reason: 材料仅显示新增 MCP 服务器，未披露开发者采用、使用反馈或持续使用证据，共识强度无法判断。
+    evidence_ids:
+    - ev-fc60037d66a8185d
+  - gate: model
+    status: insufficient
+    reason: 材料未说明该开源项目的商业化或付费路径；推断可能通过企业支持或托管服务变现，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-fc60037d66a8185d
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明智能体具体执行哪些调试动作、结果如何返回以及人工确认边界，承诺能否确定性交付尚不明确。
+    evidence_ids:
+    - ev-fc60037d66a8185d
+  next_validation: 收集 Compose Hot Reload 官方文档或仓库中关于 MCP 服务器的说明，确认智能体可调用的调试动作与结果返回方式。
+  market: ''
+  job: 开发者在修改 Compose 界面代码后，需要让应用重新加载并检查界面与调试结果，以确认改动是否生效。
+  job_en: After modifying Compose UI code, developers need to reload the app and inspect UI and debugging
+    results to confirm whether changes took effect.
+  pain: 界面改动后反复重启应用、手动查看效果耗时且打断编码节奏；材料未提供具体痛点数据，此为工作流结构推理。
+  pain_en: Repeatedly restarting the app and manually checking results after UI changes is time-consuming
+    and interrupts coding flow; the material provides no specific pain data, so this is workflow-structure
+    reasoning.
+  current_alternative: 当前替代方式是开发者手动重启应用、查看日志与界面，或使用现有热重载工具人工触发。
+  current_alternative_en: The current alternative is developers manually restarting the app, checking
+    logs and UI, or manually triggering existing hot-reload tools.
+  usage_reason: 推断：相较开发者手动重启并逐项查看，接入 MCP 的智能体可直接触发热重载并读取调试结果，减少手动切换与检查步骤，因此使用 Compose 的移动端开发团队在频繁调整界面时更可能选择它；实际调试闭环尚待核验。
+  usage_reason_en: 'Inference: compared with developers manually restarting and checking item by item,
+    an agent connected via MCP can directly trigger hot reload and read debugging results, reducing manual
+    switching and checking steps, so mobile teams using Compose are more likely to choose it when frequently
+    adjusting UI; the actual debugging loop remains to be verified.'

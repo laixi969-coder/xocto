@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qb2k3MFVWSTBf
 summary: 观摩国际物流产业智能体：双入口布局与按单收费模式- B2B 亿邦动力网
 first_seen: '2026-12-24T02:40:11Z'
 last_seen: '2026-12-24T02:40:11Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

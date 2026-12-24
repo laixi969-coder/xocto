@@ -1,6 +1,6 @@
 ---
 slug: gpt-image-25-flare-and-sunburst-now-available-on-ai-gateway
-name: GPT Image 2.5 Flare and Sunburst now available on AI Gateway
+name: AI Gateway
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://vercel.com/changelog/gpt-image-2-5-flare-and-sunburst-now
 summary: ''
 first_seen: '2026-09-08T00:00:00Z'
 last_seen: '2026-09-10T05:13:54Z'
-status: pending_filter
+status: rejected
 sources:
 - officialfeeds
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# GPT Image 2.5 Flare and Sunburst now available on AI Gateway
+# AI Gateway
 
 _（源没给简介）_
 

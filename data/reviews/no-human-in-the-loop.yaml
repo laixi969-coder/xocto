@@ -1,0 +1,46 @@
+- id: req-initial-no-human-in-the-loop-2026-12-24
+  project_slug: no-human-in-the-loop
+  level: initial
+  reviewed_at: '2026-12-24T02:40:04Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决按学生进度安排每日学习并给出可核对结果的需求，痛点是个别化节奏与批改负担；报道显示学生每天实际使用，但交付质量与教师角色存在争议。
+    evidence_ids:
+    - ev-f9f970aaed18f3c4
+  - gate: consensus
+    status: insufficient
+    reason: 仅见一所高学费学校的采用与校方宣称的“2倍”学习速度，缺少独立评价、家长反馈或其他学校采用证据。
+    evidence_ids:
+    - ev-f9f970aaed18f3c4
+  - gate: model
+    status: insufficient
+    reason: 学费4万至7.5万美元归学校而非平台，平台自身定价、授权方式与买方未披露；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-f9f970aaed18f3c4
+  - gate: truth
+    status: challenged
+    reason: 报道标题指向“无人在环”，学习效果宣称缺少独立核验，人工教师边界与安全责任尚不明确。
+    evidence_ids:
+    - ev-f9f970aaed18f3c4
+  next_validation: 收集 Timeback 官方产品页或 Alpha School 公开材料，确认平台是否保留教师复核环节、交付何种学习结果以及是否向其他学校授权。
+  market: ''
+  job: 小学至高中学生在校内用笔记本电脑完成每日学习任务，由平台安排进度并给出学习结果，教师与家长据此判断学生是否学会。
+  job_en: Elementary-to-high-school students complete daily learning tasks on laptops at school, with
+    the platform scheduling progress and reporting outcomes so teachers and parents can judge whether
+    learning happened.
+  pain: 传统课堂里教师难以按每个学生的进度逐一安排练习和批改，学生快慢差异被统一节奏抹平；家长也缺少可核对的每日学习记录。
+  pain_en: In conventional classrooms teachers struggle to pace exercises and grade work for each student
+    individually, so differences in speed are flattened by a single rhythm; parents also lack a checkable
+    daily record of learning.
+  current_alternative: 传统 K-12 课堂的教师讲授加纸质作业，以及课后辅导班和练习册；部分学校使用通用学习管理系统布置作业。
+  current_alternative_en: Teacher-led K-12 classes with paper assignments, plus after-school tutoring
+    and workbooks; some schools use general learning management systems to assign homework.
+  usage_reason: 推断：相较教师统一布置纸质作业，平台按学生进度自动安排下一项任务并即时给出结果，省去教师逐份批改和排进度的步骤，因此愿意为个性化节奏付费的私立学校或家长会在日常学习中选用它；报道同时指出“无人在环”引发争议，教师复核环节是否保留尚不清楚。
+  usage_reason_en: 'Inference: compared with teachers assigning paper work uniformly, the platform automatically
+    queues each student''s next task by progress and returns results immediately, removing manual grading
+    and pacing steps, so private schools or parents paying for individualized pacing would choose it for
+    daily learning; the report also notes controversy over ''no human in the loop'', and whether teacher
+    review remains is unclear.'

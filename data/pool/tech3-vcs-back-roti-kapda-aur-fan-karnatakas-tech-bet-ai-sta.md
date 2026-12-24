@@ -22,7 +22,7 @@ summary: 'Tech3 | VCs back roti, kapda, aur fan; Karnataka’s tech bet: AI, sta
   Moneycontrol.com'
 first_seen: '2026-09-07T14:34:47Z'
 last_seen: '2026-09-07T15:53:24Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

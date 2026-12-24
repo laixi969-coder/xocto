@@ -22,7 +22,7 @@ summary: For bassists tracking rock and metal tones, Plugin Alliance Ampeg SVT 3
   tube bass amp and its driven EQ in a Windows plugin.
 first_seen: '2026-12-24T02:39:28Z'
 last_seen: '2026-12-24T02:39:28Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

@@ -1,0 +1,42 @@
+- id: req-initial-inferrax-2026-12-24
+  project_slug: inferrax
+  level: initial
+  reviewed_at: '2026-12-24T02:39:24Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决大模型在有限内存设备上本地推理的需求，痛点在于显存与云端成本；结构上成立，但实际性能未核验。
+    evidence_ids:
+    - ev-3951f4bf11624b34
+  - gate: consensus
+    status: insufficient
+    reason: 社区讨论约 309 分、90 条评论，属于关注度信号，缺少持续采用或客户案例。
+    evidence_ids:
+    - ev-3951f4bf11624b34
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径；可能通过托管推理或企业支持收费，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-3951f4bf11624b34
+  - gate: truth
+    status: insufficient
+    reason: 23 GiB 运行 95B MoE 的实际速度、稳定性和支持的模型范围未在材料中说明，需核验。
+    evidence_ids:
+    - ev-3951f4bf11624b34
+  next_validation: 收集 Inferrax 仓库的基准测试、issue 或发布说明，核验 95B MoE 在 23 GiB 下的实际推理速度与稳定性。
+  market: ''
+  job: 开发者在本地或边缘设备上部署大模型时，用 Inferrax 在有限显存中运行 95B MoE 模型并完成推理。
+  job_en: Developers deploying large models locally or on edge devices use Inferrax to run a 95B MoE model
+    within limited memory and complete inference.
+  pain: 大模型推理通常需要大量显存或云端 GPU，本地和边缘设备难以承载，带来成本、延迟和数据外传顾虑。
+  pain_en: Large-model inference usually requires substantial memory or cloud GPUs, which local and edge
+    devices struggle to provide, raising cost, latency, and data-egress concerns.
+  current_alternative: 租用云端 GPU 推理，或使用现有推理框架在本地运行较小模型。
+  current_alternative_en: Renting cloud GPU inference, or using existing inference frameworks to run smaller
+    models locally.
+  usage_reason: 推断：相较租用云端 GPU，Inferrax 通过 Rust 与 Metal 4.1 引擎把 95B MoE 压进约 23 GiB 内存，减少对云端算力的依赖，因此有本地部署需求的开发者会尝试；实际推理速度和稳定性尚无公开数据。
+  usage_reason_en: 'Inference: compared with renting cloud GPUs, Inferrax uses a Rust and Metal 4.1 engine
+    to fit a 95B MoE into about 23 GiB of memory, reducing reliance on cloud compute, so developers needing
+    local deployment would try it; public data on actual speed and stability is absent.'

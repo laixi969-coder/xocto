@@ -1,0 +1,43 @@
+- id: req-initial-pulse-browser-2026-12-24
+  project_slug: pulse-browser
+  level: initial
+  reviewed_at: '2026-12-24T02:39:24Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决浏览分心与资料留存问题，但材料未说明具体任务、旧流程和交付结果，价值结构无法还原。
+    evidence_ids:
+    - ev-406f660556ae776f
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：价值关证据不足，且没有用户反馈、采用或持续使用信号。
+    evidence_ids:
+    - ev-406f660556ae776f
+  - gate: model
+    status: insufficient
+    reason: 未进入：价值关证据不足，买方、定价和付费路径均未披露。
+    evidence_ids:
+    - ev-406f660556ae776f
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值关证据不足，无法判断产品是否贴近浏览任务的第一性目标及人工边界。
+    evidence_ids:
+    - ev-406f660556ae776f
+  next_validation: 收集 Pulse Browser 官方产品页或发布说明，确认其具体输入、执行动作、交付结果与定价。
+  market: ''
+  job: 知识工作者在浏览网页收集资料时，需要减少无关信息干扰并保留有用内容。
+  job_en: Knowledge workers browsing the web for research need to reduce irrelevant distractions and retain
+    useful material.
+  pain: 公开材料只给出“专注浏览”的定位，未说明用户在浏览中具体卡在哪一步、不采用会损失什么，痛点强度无法判断。
+  pain_en: The public material only states a focused-browsing positioning and does not identify which
+    browsing step users struggle with or what they lose without it, so pain intensity cannot be judged.
+  current_alternative: 用户目前可能依赖浏览器标签管理、阅读模式、网站屏蔽或手动收藏来减少干扰，但材料未说明 Pulse Browser 与这些做法的差异。
+  current_alternative_en: Users may currently rely on tab management, reader mode, site blockers, or manual
+    bookmarks to reduce distraction, but the material does not explain how Pulse Browser differs from
+    these approaches.
+  usage_reason: 推断：若产品能在浏览过程中自动识别并保留有用内容、减少手动整理，研究型用户可能选择它；但具体动作和可核对结果均未披露，无法形成使用理由。
+  usage_reason_en: 'Inference: research users might choose it if it automatically identifies and retains
+    useful content during browsing and reduces manual organization, but no concrete action or verifiable
+    result is disclosed, so a usage reason cannot be established.'

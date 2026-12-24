@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNXZ6X1dpT1lD
 summary: AI hits startup jobs in 2026; why IT revenue is at risk The Economic Times
 first_seen: '2026-12-24T02:40:11Z'
 last_seen: '2026-12-24T02:40:11Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -21,7 +21,7 @@ canonical_url: https://sifted.eu/articles/uk-launches-150m-north-of-england-scal
 summary: ''
 first_seen: '2026-09-07T13:25:57Z'
 last_seen: '2026-09-07T15:53:16Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

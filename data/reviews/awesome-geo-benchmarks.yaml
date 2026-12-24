@@ -1,0 +1,45 @@
+- id: req-initial-awesome-geo-benchmarks-2026-12-24
+  project_slug: awesome-geo-benchmarks
+  level: initial
+  reviewed_at: '2026-12-24T02:39:28Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决品牌在 AI 回答中引用曝光不可见、难与竞品比较的需求，痛点来自传统排名工具不覆盖 AI 引用，营销人员只能手工逐条提问。
+    evidence_ids:
+    - ev-1aa62e4e1f97ce5c
+  - gate: consensus
+    status: insufficient
+    reason: 仓库有 213 星和 47 分叉，说明有开发者关注，但没有营销团队持续使用或付费的公开证据。
+    evidence_ids:
+    - ev-1aa62e4e1f97ce5c
+  - gate: model
+    status: insufficient
+    reason: 这是开源基准与工具对比，未披露定价或付费路径；可能的买方是营销团队或代理，但属于推断而非已验证事实。
+    evidence_ids:
+    - ev-1aa62e4e1f97ce5c
+  - gate: truth
+    status: insufficient
+    reason: 采集方法、更新频率和引用数据是否可复现均未说明，交付确定性尚不清楚。
+    evidence_ids:
+    - ev-1aa62e4e1f97ce5c
+  next_validation: 收集该仓库 README 或发布说明中关于数据采集方法、更新频率与复现脚本的公开文档。
+  market: ''
+  job: 品牌营销负责人或代理在评估 AI 搜索曝光时，需要知道自家品牌在 ChatGPT 与 Perplexity 回答中被引用了哪些 URL、与竞品差距多大，并据此决定内容与渠道投入。
+  job_en: Brand marketing leads or agencies assessing AI search visibility need to know which URLs of
+    their brand are cited in ChatGPT and Perplexity answers, how large the gap to competitors is, and
+    use that to decide content and channel investment.
+  pain: 传统搜索排名工具看不到 AI 回答里的引用来源，营销人员只能手工逐条提问并记录引用，难以横向比较品牌与竞品。
+  pain_en: Traditional search ranking tools do not show citation sources inside AI answers, so marketers
+    must manually query and record citations one by one, making brand-versus-competitor comparison hard.
+  current_alternative: 手工在 ChatGPT、Perplexity 中逐条提问并截图记录，或使用传统 SEO 排名工具，后者不覆盖 AI 回答引用。
+  current_alternative_en: Manually querying ChatGPT and Perplexity and screenshotting results, or using
+    traditional SEO ranking tools that do not cover citations in AI answers.
+  usage_reason: 该基准把 34 个品牌在两类模型中的 6,694 条被引用 URL 汇总成可比较的数据，省去营销人员逐条提问和手工整理的一步；推断：需要快速判断 AI 搜索曝光差距的 SaaS
+    营销团队会先参考它，再决定是否采购监测工具。
+  usage_reason_en: 'The benchmark aggregates 6,694 cited URLs for 34 brands across two models into comparable
+    data, removing the step of querying and manually compiling citations; inference: SaaS marketing teams
+    needing a quick read on AI search visibility gaps would consult it before deciding whether to buy
+    a monitoring tool.'

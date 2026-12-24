@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMifkFVX3lxTE9Gcmw3djFzWTR3
 summary: These 5 Charts Show How AI Dominated Venture Funding And Exits In 2026 Crunchbase News
 first_seen: '2026-12-24T02:40:11Z'
 last_seen: '2026-12-24T02:40:11Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

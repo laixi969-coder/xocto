@@ -1,6 +1,6 @@
 ---
 slug: 英思嘉全新16t-npo套片产品亮相cioe-2026助推ai光互联升级
-name: 英思嘉全新1.6T NPO套片产品亮相CIOE 2026，助推AI光互联升级
+name: 英思嘉
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMid0FVX3lxTE42RjhWQTlsRC1w
 summary: 英思嘉全新1.6T NPO套片产品亮相CIOE 2026，助推AI光互联升级 iccsz.com
 first_seen: '2026-09-08T01:00:24Z'
 last_seen: '2026-09-10T05:14:03Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# 英思嘉全新1.6T NPO套片产品亮相CIOE 2026，助推AI光互联升级
+# 英思嘉
 
 英思嘉全新1.6T NPO套片产品亮相CIOE 2026，助推AI光互联升级 iccsz.com
 

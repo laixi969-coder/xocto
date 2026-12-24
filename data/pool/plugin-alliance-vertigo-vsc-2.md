@@ -23,7 +23,7 @@ summary: Vertex Mastering Software's Vertigo Vsc 2 brings the German studio's co
   control.
 first_seen: '2026-12-24T02:39:28Z'
 last_seen: '2026-12-24T02:39:28Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

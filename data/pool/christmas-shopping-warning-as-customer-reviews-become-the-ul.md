@@ -22,7 +22,7 @@ summary: Christmas shopping warning as customer reviews become the ultimate sale
   News
 first_seen: '2026-12-24T02:40:11Z'
 last_seen: '2026-12-24T02:40:11Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

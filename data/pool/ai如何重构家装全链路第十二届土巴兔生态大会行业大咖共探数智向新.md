@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMifkFVX3lxTE8wTjhqRUp6djFv
 summary: AI如何重构家装全链路？第十二届土巴兔生态大会行业大咖共探数智向新 新浪网
 first_seen: '2026-12-24T02:40:11Z'
 last_seen: '2026-12-24T02:40:11Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

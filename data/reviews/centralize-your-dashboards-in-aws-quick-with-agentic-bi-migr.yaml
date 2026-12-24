@@ -1,0 +1,44 @@
+- id: req-initial-centralize-your-dashboards-in-aws-quick-with-agentic-bi-migr-2026-12-24
+  project_slug: centralize-your-dashboards-in-aws-quick-with-agentic-bi-migr
+  level: initial
+  reviewed_at: '2026-12-24T02:40:00Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 BI 平台迁移中逐个重建图表、计算字段和筛选器的积压问题，迁移延迟会直接影响业务看板，旧做法是手工或脚本重建。
+    evidence_ids:
+    - ev-e96d0b37307f6bd9
+  - gate: consensus
+    status: insufficient
+    reason: 材料只说明迁移工作流和手工迁移更慢，未给出采用该迁移功能的客户数量、迁移完成率或用户反馈。
+    evidence_ids:
+    - ev-e96d0b37307f6bd9
+  - gate: model
+    status: insufficient
+    reason: 未披露迁移功能的定价或计费方式；买方推断为已采购 AWS Quick 的企业数据团队，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-e96d0b37307f6bd9
+  - gate: truth
+    status: insufficient
+    reason: 材料称交付可用分析并附未完成项报告，但未说明重建结果的准确率、人工核对比例或失败处理方式。
+    evidence_ids:
+    - ev-e96d0b37307f6bd9
+  next_validation: AWS Quick 官方文档或定价页中关于 BI 迁移功能的计费方式与迁移结果核对说明。
+  market: ''
+  job: 企业数据团队在决定把 Tableau 或 Power BI 看板迁到 AWS Quick 时，需要把积压的看板逐个重建为可用的分析，并确认哪些部分还没迁完。
+  job_en: Enterprise data teams that have decided to move Tableau or Power BI dashboards to AWS Quick
+    must rebuild a backlog of dashboards into working analyses and confirm what remains unfinished.
+  pain: 手工迁移要逐个重建图表、计算字段和筛选器，工作量随看板数量线性增长，迁移期间业务看不到看板会立刻受影响。
+  pain_en: Manual migration means recreating each chart, calculated field and filter one at a time; effort
+    grows with every dashboard in the backlog, and the business feels it immediately when dashboards are
+    delayed.
+  current_alternative: 由分析师或 BI 管理员手工逐个重建看板，或使用编程式迁移脚本，再人工核对差异。
+  current_alternative_en: Analysts or BI administrators rebuild dashboards by hand one at a time, or use
+    programmatic migration scripts and then manually check the differences.
+  usage_reason: 推断：相比逐个手工重建，上传文件并批准计划后由代理批量重建图表与计算字段，可省去逐项重做的步骤，并直接拿到未完成项清单，因此已决定换平台、看板积压多的数据团队会在迁移期选择它。
+  usage_reason_en: 'Inference: compared with rebuilding one by one by hand, uploading files and approving
+    a plan lets an agent rebuild charts and calculated fields in batch, removing the item-by-item redo
+    step and returning a list of unfinished items, so data teams with a large backlog that have already
+    chosen a new platform would pick it during migration.'

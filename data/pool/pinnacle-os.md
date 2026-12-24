@@ -21,7 +21,7 @@ canonical_url: https://pinnacle-os.eu
 summary: An OS for phones, written from scratch in Rust
 first_seen: '2026-12-24T02:39:24Z'
 last_seen: '2026-12-24T02:39:24Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

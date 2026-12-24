@@ -1,0 +1,42 @@
+- id: req-initial-lelu-2026-12-24
+  project_slug: lelu
+  level: initial
+  reviewed_at: '2026-12-24T02:39:24Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决编码 Agent 越权改动的风险，痛点具体；但拦截机制与交付形式未披露。
+    evidence_ids:
+    - ev-9011d77e18213d13
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品发现页的一条定位描述，没有用户反馈或采用数据。
+    evidence_ids:
+    - ev-9011d77e18213d13
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、买方或收费方式，无法判断商业路径。
+    evidence_ids:
+    - ev-9011d77e18213d13
+  - gate: truth
+    status: insufficient
+    reason: 护栏能否确定性拦截、误报如何处理均无材料支持。
+    evidence_ids:
+    - ev-9011d77e18213d13
+  next_validation: 收集 Lelu 官方文档或定价页，确认其拦截规则、配置方式与审计输出。
+  market: ''
+  job: 开发团队在让编码 Agent 修改代码库或执行命令前，需要设定可执行与不可执行的动作边界，并留下可追溯记录。
+  job_en: Before letting coding agents modify repositories or run commands, development teams need to
+    define which actions are allowed or forbidden and keep a traceable record.
+  pain: 编码 Agent 能直接改文件、跑命令，一旦越权或误操作，回滚和追责成本高；团队目前靠人工审查或口头约定约束。
+  pain_en: Coding agents can directly edit files and run commands; an overreach or mistake is costly to
+    roll back and attribute. Teams currently rely on manual review or informal conventions.
+  current_alternative: 人工代码审查、仓库权限设置、在提示词里写约束，或事后查看 Agent 日志。
+  current_alternative_en: Manual code review, repository permissions, constraints written into prompts,
+    or reviewing agent logs after the fact.
+  usage_reason: 推断：若 Lelu 能在 Agent 执行前拦截越界动作，团队就不必等事后审查才发现问题，受监管或高风险代码库的团队会更愿意在 Agent 接入前采用。
+  usage_reason_en: 'Inference: if Lelu can block out-of-bounds actions before the agent executes them,
+    teams avoid discovering problems only in post-hoc review, making it more attractive to teams with
+    regulated or high-risk repositories.'

@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMikgFBVV95cUxQazg1ZWI4V2hP
 summary: TextYess – AI CRM for Ecommerce, WhatsApp Marketing & Customer Support Quasa.io
 first_seen: '2026-12-24T02:40:11Z'
 last_seen: '2026-12-24T02:40:11Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

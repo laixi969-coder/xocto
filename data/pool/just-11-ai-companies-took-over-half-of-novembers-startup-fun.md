@@ -3,9 +3,12 @@ slug: just-11-ai-companies-took-over-half-of-novembers-startup-fun
 name: Just 11 AI companies took over half of November’s startup funding, Crunchbase finds
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: 据 Crunchbase 统计，2026 年 11 月仅 11 家 AI 公司就吸收了当月创业融资总额的一半以上。这表明资本正高度集中于少数头部 AI 企业，推断将加剧 AI 应用层初创公司的融资竞争与估值分化。
 inspiration: ''
-summary_en: ''
+summary_en: According to Crunchbase, just 11 AI companies absorbed more than half of all startup funding
+  in November 2026. This indicates capital is concentrating heavily in a handful of leading AI firms,
+  which is inferred to intensify fundraising competition and valuation divergence among AI application
+  startups.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -22,7 +25,7 @@ summary: Just 11 AI companies took over half of November’s startup funding, Cr
   Daily
 first_seen: '2026-12-24T02:40:11Z'
 last_seen: '2026-12-24T02:40:11Z'
-status: pending_filter
+status: market_context
 sources:
 - newssearch
 sightings:

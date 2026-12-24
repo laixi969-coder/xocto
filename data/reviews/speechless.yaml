@@ -1,0 +1,42 @@
+- id: req-initial-speechless-2026-12-24
+  project_slug: speechless
+  level: initial
+  reviewed_at: '2026-12-24T02:39:24Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决安静场合无法使用语音输入的问题，不处理的后果是只能手打或离开现场。
+    evidence_ids:
+    - ev-7bcfbf0509388846
+  - gate: consensus
+    status: insufficient
+    reason: 只有一句产品定位，没有用户反馈或采用数据，无法判断静默听写是否被接受。
+    evidence_ids:
+    - ev-7bcfbf0509388846
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与买方，个人订阅或团队采购的付费路径均不明确。
+    evidence_ids:
+    - ev-7bcfbf0509388846
+  - gate: truth
+    status: insufficient
+    reason: 未说明静默听写的实现方式与准确率，交付确定性无法核对。
+    evidence_ids:
+    - ev-7bcfbf0509388846
+  next_validation: 收集 Speechless 官方产品页或演示，确认静默听写的实现方式、支持语言与识别准确率。
+  market: ''
+  job: Mac 用户在图书馆、会议室或开放办公室等不便出声的场合，需要把口述内容转成文字。
+  job_en: Mac users in libraries, meeting rooms, or open offices where speaking aloud is awkward need
+    to turn dictated content into text.
+  pain: 普通语音输入需要出声，在安静场合无法使用；手打又慢，长文本录入负担重。
+  pain_en: Ordinary voice input requires speaking aloud and cannot be used in quiet settings; typing is
+    slow and burdensome for long text.
+  current_alternative: 用户通常改用键盘输入，或走到无人处再使用系统自带的语音听写。
+  current_alternative_en: Users usually fall back on typing, or step away to a private spot to use the
+    system's built-in dictation.
+  usage_reason: 推断：它让用户在不便出声时仍能口述录入，省去离开现场或改用键盘的步骤，因此会在安静办公或会议场景被选择；静默听写的实际机制与准确率尚无公开证据。
+  usage_reason_en: 'Inference: it lets users dictate without making sound, removing the need to leave
+    the room or switch to a keyboard, so it would be chosen in quiet office or meeting settings; the actual
+    mechanism and accuracy of silent dictation have no public evidence yet.'

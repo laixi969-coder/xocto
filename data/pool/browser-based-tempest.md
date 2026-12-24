@@ -21,7 +21,7 @@ canonical_url: https://github.com/TA1EEI/vhf-morse-transmitter-monitor
 summary: Transmitting VHF Morse via Monitor EMI Leakage
 first_seen: '2026-09-07T13:29:47Z'
 last_seen: '2026-09-07T15:52:45Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

@@ -1,0 +1,42 @@
+- id: req-initial-dsh-skydive-2-2026-12-24
+  project_slug: dsh-skydive-2
+  level: initial
+  reviewed_at: '2026-12-24T02:39:28Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决跨应用重复桌面操作耗时、文本代理无法直接操作界面的问题，语音打断降低误操作代价，价值结构成立。
+    evidence_ids:
+    - ev-3c275c2be396b7db
+  - gate: consensus
+    status: insufficient
+    reason: 仓库有 44 星和 5 个开放议题，说明有开发者关注，但缺少用户反馈或采用案例，尚不能判断共识强度。
+    evidence_ids:
+    - ev-3c275c2be396b7db
+  - gate: model
+    status: insufficient
+    reason: 开源插件未披露定价或付费路径；可能由个人开发者或企业按部署付费，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-3c275c2be396b7db
+  - gate: truth
+    status: insufficient
+    reason: 材料提到低于 1ms 安全制动，但未说明误操作边界、人工确认和失败恢复机制，交付确定性仍需核验。
+    evidence_ids:
+    - ev-3c275c2be396b7db
+  next_validation: 收集该仓库的 issue、讨论或演示记录，核验安全制动、人工确认边界及真实桌面任务中的失败恢复情况。
+  market: ''
+  job: Windows 用户在跨应用处理重复桌面任务时，用语音让代理完成点击、输入等操作，并在代理偏离时立即打断。
+  job_en: Windows users handling repetitive cross-application desktop tasks use voice to have an agent
+    click and type, interrupting immediately when it deviates.
+  pain: 手动在多个窗口间切换和重复点击耗时，纯文本代理又无法直接操作界面；语音操作若不能即时打断，错误动作会带来风险。
+  pain_en: Switching among windows and repeating clicks is time-consuming, while text-only agents cannot
+    operate the interface; voice control without instant interruption risks erroneous actions.
+  current_alternative: 用户目前手动操作，或使用脚本、宏和通用桌面自动化工具，但这些方案对自然语言指令和即时打断支持有限。
+  current_alternative_en: Users currently act manually or rely on scripts, macros and general desktop
+    automation tools, which offer limited natural-language control and instant interruption.
+  usage_reason: 推断：相较手动切换窗口或预先编写脚本，语音指令加流式微动作可减少逐步点击的负担，20ms 打断让用户能在错误发生前叫停，因此适合高频重复桌面操作者。
+  usage_reason_en: 'Inference: compared with manual window switching or pre-written scripts, voice commands
+    with streaming micro-actions reduce step-by-step clicking, and 20ms barge-in lets users stop errors
+    before they occur, suiting frequent repetitive desktop operators.'

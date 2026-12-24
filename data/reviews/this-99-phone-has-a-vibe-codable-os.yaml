@@ -1,0 +1,42 @@
+- id: req-initial-this-99-phone-has-a-vibe-codable-os-2026-12-24
+  project_slug: this-99-phone-has-a-vibe-codable-os
+  level: initial
+  reviewed_at: '2026-12-24T02:40:04Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者在手机上缺少所需应用、需自行用 AI 编写或改造应用的需求，旧替代是电脑编写后侧载。
+    evidence_ids:
+    - ev-4d295e2b6fd40ac9
+  - gate: consensus
+    status: insufficient
+    reason: 材料只有媒体报道，没有用户采用、评价或持续使用证据，无法判断开发者是否接受这一方式。
+    evidence_ids:
+    - ev-4d295e2b6fd40ac9
+  - gate: model
+    status: insufficient
+    reason: 已知硬件售价 99 美元，但未披露软件、AI 调用或后续服务的收费方式，买方为个人开发者是推断。
+    evidence_ids:
+    - ev-4d295e2b6fd40ac9
+  - gate: truth
+    status: insufficient
+    reason: 未说明 AI 生成应用的实际流程、成功率与安全边界，出厂仅六个应用也意味着交付可用性存疑。
+    evidence_ids:
+    - ev-4d295e2b6fd40ac9
+  next_validation: VioletOS 开源仓库中的 issue 或讨论，反映 AI 生成应用的实际可用性与用户反馈。
+  market: ''
+  job: 个人开发者在手机上缺少所需应用时，用 AI 编写或改造自定义应用，以满足自己的日常使用需求。
+  job_en: Individual developers writing or modifying custom apps with AI when a needed app is missing
+    on their phone, to meet their own daily-use needs.
+  pain: 现成应用商店无法提供个性化或小众功能，用户只能忍受或放弃；出厂仅六个应用放大了这一缺口。
+  pain_en: App stores cannot supply personalized or niche functions, leaving users to tolerate the gap
+    or go without; shipping only six apps widens this gap.
+  current_alternative: 在电脑上用 AI 编程工具写代码，再通过侧载或网页应用在手机上使用。
+  current_alternative_en: Writing code with AI coding tools on a computer, then sideloading or using web
+    apps on the phone.
+  usage_reason: 推断：若 AI 能直接在手机上生成并运行应用，开发者可省去电脑编写、打包、侧载的步骤，在设备上即时得到可用应用；现有材料未提供生成流程或用户反馈，这一理由尚未证实。
+  usage_reason_en: 'Inference: if AI can generate and run apps directly on the phone, developers could
+    skip writing on a computer, packaging, and sideloading, getting a usable app on-device immediately;
+    the material provides no generation workflow or user feedback, so this reason is unconfirmed.'

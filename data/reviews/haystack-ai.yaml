@@ -1,0 +1,42 @@
+- id: req-initial-haystack-ai-2026-12-24
+  project_slug: haystack-ai
+  level: initial
+  reviewed_at: '2026-12-24T02:39:28Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决本地文档和邮件难以用自然语言检索的问题，旧替代方式和不用时的查找负担可还原。
+    evidence_ids:
+    - ev-48d359e2afeef9b1
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品说明和仓库星标，缺少用户反馈或采用案例，无法确认检索场景的共识。
+    evidence_ids:
+    - ev-48d359e2afeef9b1
+  - gate: model
+    status: insufficient
+    reason: 未披露定价和买方，可能面向个人订阅或企业本地部署，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-48d359e2afeef9b1
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明索引范围、数据是否离开本机以及检索结果如何核对，隐私与交付确定性仍需核验。
+    evidence_ids:
+    - ev-48d359e2afeef9b1
+  next_validation: 收集 Haystack AI 官方页面或仓库中的隐私说明、索引范围文档和可复现实测结果。
+  market: ''
+  job: 个人用户在本地文档和邮件中查找信息时，用自然语言查询已索引材料，以找到相关文件或邮件。
+  job_en: Individual users searching local documents and email use plain-language queries over indexed
+    material to find relevant files or messages.
+  pain: 本地文件和邮件分散在多个目录与客户端，用户常记不清文件名或关键词，只能逐个打开或反复搜索。
+  pain_en: Local files and email are scattered across directories and clients; users often cannot recall
+    file names or keywords and must open items one by one or search repeatedly.
+  current_alternative: 用户通常依赖系统搜索、邮件客户端搜索或手动翻找文件夹。
+  current_alternative_en: Users typically rely on system search, email-client search, or manually browsing
+    folders.
+  usage_reason: 推断：相较关键词搜索，Haystack AI 允许用户用自然语言描述要找的内容，减少回忆文件名和逐个打开文件的步骤，因此本地资料多且不便上传云端的用户会尝试它。
+  usage_reason_en: 'Inference: compared with keyword search, Haystack AI lets users describe what they
+    need in plain language, reducing the need to recall file names and open files one by one, so users
+    with large local collections who cannot easily upload to the cloud would try it.'

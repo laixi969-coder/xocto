@@ -32,7 +32,7 @@ summary: Should the US regulate artificial intelligence software? And if so, to 
   its regulation since. Read full article Comments
 first_seen: '2026-12-24T02:40:04Z'
 last_seen: '2026-12-24T02:40:04Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

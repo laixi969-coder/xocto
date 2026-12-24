@@ -23,7 +23,7 @@ summary: Anthropic was once the golden child; the antithesis to OpenAI. I’ve r
   has become both a househo…
 first_seen: '2026-12-23T02:21:10Z'
 last_seen: '2026-12-24T02:39:24Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

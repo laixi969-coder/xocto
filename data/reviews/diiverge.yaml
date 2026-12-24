@@ -1,0 +1,43 @@
+- id: req-initial-diiverge-2026-12-24
+  project_slug: diiverge
+  level: initial
+  reviewed_at: '2026-09-10T05:13:24Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图把图片变成可玩冒险，但材料未说明具体生成动作、可玩程度和交付结果，价值闭环尚不完整。
+    evidence_ids:
+    - ev-fc0ad7f1c65db547
+  - gate: consensus
+    status: insufficient
+    reason: 只有产品页一句话说明，缺少用户反馈、使用规模或持续采用证据。
+    evidence_ids:
+    - ev-fc0ad7f1c65db547
+  - gate: model
+    status: insufficient
+    reason: 材料未披露定价、付费路径或买方，商业模式尚不明确。
+    evidence_ids:
+    - ev-fc0ad7f1c65db547
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明生成内容的质量控制、版权边界和人工确认方式，交付确定性仍需核验。
+    evidence_ids:
+    - ev-fc0ad7f1c65db547
+  next_validation: 收集 Diiverge 官方产品页或演示中关于输入图片、生成流程和可玩交付物的具体说明。
+  market: ''
+  job: 创作者或玩家在已有图片素材时，希望把它转成可玩的 AI 冒险内容，用于展示、分享或互动体验。
+  job_en: Creators or players with existing image assets want to turn them into playable AI adventure
+    content for display, sharing, or interactive experiences.
+  pain: 现有图片只能静态展示，若要变成可玩内容通常需要另写剧情、规则和交互逻辑；但材料未说明 Diiverge 具体替用户完成哪一步。
+  pain_en: Existing images are static; turning them into playable content usually requires writing story,
+    rules, and interaction logic separately, but the material does not say which step Diiverge actually
+    performs for users.
+  current_alternative: 旧做法可能是用游戏引擎、文字冒险模板或通用聊天模型手工搭建互动内容。
+  current_alternative_en: The old approach may be manually building interactive content with game engines,
+    text-adventure templates, or general chat models.
+  usage_reason: 推断：若 Diiverge 能直接从图片生成可玩的冒险，用户可省去编写剧情和交互规则；但材料未说明生成动作、可玩程度和交付形式，尚不能确认选择理由。
+  usage_reason_en: 'Inference: if Diiverge can generate a playable adventure directly from an image, users
+    could skip writing story and interaction rules; however, the material does not describe the generation
+    action, playability, or deliverable, so the reason to choose it cannot yet be confirmed.'

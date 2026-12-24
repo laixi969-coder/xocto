@@ -1,0 +1,42 @@
+- id: req-initial-starship-tracker-2026-12-24
+  project_slug: starship-tracker
+  level: initial
+  reviewed_at: '2026-12-24T02:39:24Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它解决信息分散的问题，但观看试飞并不依赖它，缺少它也不影响核心体验，需求刚性不足。
+    evidence_ids:
+    - ev-94286f1cdb390a76
+  - gate: consensus
+    status: insufficient
+    reason: 只有一句产品定位，没有用户反馈或采用数据，无法判断爱好者是否愿意专门使用。
+    evidence_ids:
+    - ev-94286f1cdb390a76
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与买方，爱好者订阅或广告变现的路径均不明确。
+    evidence_ids:
+    - ev-94286f1cdb390a76
+  - gate: truth
+    status: insufficient
+    reason: 未说明数据来源与更新频率，位置与回放是否准确及时无法核对。
+    evidence_ids:
+    - ev-94286f1cdb390a76
+  next_validation: 收集 Starship Tracker 官方产品页，确认其数据来源、更新频率以及是否提供公开直播之外的独特信息。
+  market: ''
+  job: 航天爱好者在星舰试飞期间，需要实时查看飞行器位置并回看历次飞行过程。
+  job_en: Spaceflight enthusiasts need to see the vehicle's position in real time during Starship test
+    flights and review past flights.
+  pain: 公开直播和新闻分散，想集中查看位置与回放需要自己拼凑信息，但缺少它也不影响观看试飞。
+  pain_en: Public broadcasts and news are scattered, so assembling position and replay information takes
+    effort, but lacking it does not prevent watching a test flight.
+  current_alternative: 爱好者通常观看官方直播、浏览新闻和社交媒体讨论，或使用公开的飞行追踪页面。
+  current_alternative_en: Enthusiasts usually watch official broadcasts, browse news and social media
+    discussion, or use public flight-tracking pages.
+  usage_reason: 推断：它把位置查看与飞行回放集中到一处，省去在多个来源间切换的步骤，因此会在试飞期间被部分爱好者选择；但观看试飞本身并不依赖它，需求刚性不足。
+  usage_reason_en: 'Inference: it gathers position viewing and flight replay in one place, removing the
+    need to switch among sources, so some enthusiasts would choose it during a test flight; but watching
+    the flight does not depend on it, so the need is not rigid.'

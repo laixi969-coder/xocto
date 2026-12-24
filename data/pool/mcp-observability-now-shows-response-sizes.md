@@ -1,6 +1,6 @@
 ---
 slug: mcp-observability-now-shows-response-sizes
-name: MCP Observability now shows response sizes
+name: MCP Observability
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://vercel.com/changelog/mcp-observability-now-shows-response
 summary: ''
 first_seen: '2026-12-24T02:40:00Z'
 last_seen: '2026-12-24T02:40:00Z'
-status: pending_filter
+status: rejected
 sources:
 - officialfeeds
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# MCP Observability now shows response sizes
+# MCP Observability
 
 _（源没给简介）_
 

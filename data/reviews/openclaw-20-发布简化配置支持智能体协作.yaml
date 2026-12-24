@@ -1,0 +1,43 @@
+- id: req-initial-openclaw-20-发布简化配置支持智能体协作-2026-12-24
+  project_slug: openclaw-20-发布简化配置支持智能体协作
+  level: initial
+  reviewed_at: '2026-09-10T05:14:03Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多智能体协作中配置与协调负担较重的问题，属于具体开发任务；这是基于产品定位的工作流推理。
+    evidence_ids:
+    - ev-d9ab57188fc34d93
+  - gate: consensus
+    status: insufficient
+    reason: 候选材料只有发布摘要，没有用户反馈、采用规模或社区讨论，无法判断开发者是否已形成采用共识。
+    evidence_ids:
+    - ev-d9ab57188fc34d93
+  - gate: model
+    status: insufficient
+    reason: 开源项目的付费路径未在材料中说明；开源本身不排除商业机会，但收入来源仍不明确。
+    evidence_ids:
+    - ev-d9ab57188fc34d93
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明简化配置的具体范围、协作交付是否确定发生，以及人工确认边界。
+    evidence_ids:
+    - ev-d9ab57188fc34d93
+  next_validation: 收集 OpenClaw 2.0 的官方发布说明或仓库文档，核验简化配置的具体范围、智能体协作的输入输出与交付方式。
+  market: ''
+  job: 开发者在搭建多智能体协作流程时，需要配置多个智能体并协调它们处理任务，以完成可运行的协作流程。
+  job_en: Developers setting up multi-agent collaboration workflows need to configure multiple agents
+    and coordinate their task handling to produce a runnable workflow.
+  pain: 多智能体协作通常需要逐个配置智能体并协调任务分工，配置和协调负担较重；这是基于产品定位的工作流推理。
+  pain_en: Multi-agent collaboration typically requires configuring agents individually and coordinating
+    task division, creating configuration and coordination burden; this is workflow reasoning based on
+    the product positioning.
+  current_alternative: 开发者可能使用通用智能体框架或自行编写脚本完成多智能体编排；候选材料未说明具体替代方案。
+  current_alternative_en: Developers may use generic agent frameworks or write scripts themselves for
+    multi-agent orchestration; the candidate material does not specify the alternatives.
+  usage_reason: 推断：若 2.0 的简化配置确实减少了逐个配置和协调智能体的步骤，开发者会在需要多智能体协作的开发场景中选择它；具体交付与效果仍待核验。
+  usage_reason_en: 'Inference: if the simplified configuration in 2.0 genuinely reduces the steps of configuring
+    and coordinating agents individually, developers would choose it in development scenarios requiring
+    multi-agent collaboration; the specific deliverables and effects still need verification.'

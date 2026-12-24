@@ -1,0 +1,42 @@
+- id: req-initial-instructor-ai-2026-12-24
+  project_slug: instructor-ai
+  level: initial
+  reviewed_at: '2026-12-24T02:39:28Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决培训师编写课程大纲与题库的重复劳动，旧做法是手工逐条编写，痛点具体且交付物明确。
+    evidence_ids:
+    - ev-a5d5adaace296be4
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 77 个星标，缺少用户评价或客户案例，无法判断培训师是否已形成采用共识。
+    evidence_ids:
+    - ev-a5d5adaace296be4
+  - gate: model
+    status: insufficient
+    reason: 公开材料未说明定价与付费方，培训机构或企业培训部门可能付费，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-a5d5adaace296be4
+  - gate: truth
+    status: insufficient
+    reason: 未披露生成大纲与题库的质量、人工校对边界及是否被重复使用，交付确定性尚不清楚。
+    evidence_ids:
+    - ev-a5d5adaace296be4
+  next_validation: 收集 Instructor AI 官方页面或仓库中的课程生成示例与用户反馈，核验大纲和题库的实际输出质量及人工校对流程。
+  market: ''
+  job: 培训师或课程设计者在准备新课程时，把课程主题和教学目标整理成结构化大纲与配套题库，并统一管理课程材料。
+  job_en: Trainers or instructional designers preparing a new course turn a topic and learning objectives
+    into a structured outline and quiz bank, then manage the materials in one place.
+  pain: 课程大纲和题库通常靠手工逐条编写，重复劳动多，且分散在不同文档里难以统一维护。
+  pain_en: Outlines and quiz banks are usually written item by item by hand, creating repetitive work
+    and scattered documents that are hard to maintain together.
+  current_alternative: 用 Word、PPT 或在线文档手工编写大纲，再单独整理题库，或使用通用聊天助手零散生成后自行拼接。
+  current_alternative_en: Writing outlines by hand in Word, PowerPoint or online docs, compiling quizzes
+    separately, or generating fragments with a general chatbot and stitching them together.
+  usage_reason: 推断：相较手工逐条编写，它把大纲与题库生成放在同一仪表盘中，减少在多个文档间复制拼接的步骤，适合需要快速产出成套课程材料的培训师。
+  usage_reason_en: 'Inference: compared with writing item by item by hand, it puts outline and quiz generation
+    in one dashboard, reducing copy-and-stitch steps across documents for trainers who need a complete
+    course package quickly.'

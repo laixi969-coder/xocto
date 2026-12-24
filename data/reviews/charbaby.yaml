@@ -1,0 +1,43 @@
+- id: req-initial-charbaby-2026-12-24
+  project_slug: charbaby
+  level: initial
+  reviewed_at: '2026-12-24T02:39:28Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决美术把角色参考图变成可导入 Blender 或 Unreal 的 3D 角色的需求，痛点是手工建模或外包耗时且云端上传有顾虑。
+    evidence_ids:
+    - ev-302396c953dfd07a
+  - gate: consensus
+    status: insufficient
+    reason: 仓库有 378 个星标和 37 次分叉，说明开发者关注，但没有用户反馈或持续使用证据。
+    evidence_ids:
+    - ev-302396c953dfd07a
+  - gate: model
+    status: insufficient
+    reason: MIT 开源且本地运行，但材料未披露收费、托管或支持服务路径，买方付费方式不明确。
+    evidence_ids:
+    - ev-302396c953dfd07a
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明生成角色的质量、人工修整量和导入后的可用性，无法核对交付结果是否稳定。
+    evidence_ids:
+    - ev-302396c953dfd07a
+  next_validation: 收集 charbaby 仓库的示例输出与 issue 讨论，核对生成角色的质量、人工修整量和导入 Blender、Unreal 后的可用性。
+  market: ''
+  job: 游戏或动画美术需要把角色参考图变成可导入 Blender 或 Unreal 的 3D 角色，并在进入制作流程前检查模型。
+  job_en: Game or animation artists need to turn character reference images into 3D characters importable
+    into Blender or Unreal and review the models before production.
+  pain: 从参考图手工建模或外包制作 3D 角色耗时长、成本高，且把素材上传到云端生成存在数据外泄顾虑。
+  pain_en: Modeling 3D characters manually from reference images or outsourcing is slow and costly, and
+    uploading assets to cloud generation raises data-leak concerns.
+  current_alternative: 美术手工建模、外包给 3D 角色制作方，或使用云端图像转 3D 服务。
+  current_alternative_en: Manual modeling by artists, outsourcing to 3D character studios, or using cloud
+    image-to-3D services.
+  usage_reason: 推断：charbaby 在本地无头运行，直接把参考图生成可导入 Blender 和 Unreal 的角色模型，减少手工建模或外包的等待与费用，并避免素材上传云端，因此有数据顾虑或预算有限的独立游戏和动画团队会在角色原型阶段选择它。
+  usage_reason_en: 'Inference: charbaby runs locally and headless, generating character models importable
+    into Blender and Unreal directly from reference images, reducing manual modeling or outsourcing wait
+    and cost while avoiding cloud uploads, so indie game and animation teams with data concerns or limited
+    budgets would choose it during character prototyping.'

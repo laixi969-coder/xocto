@@ -1,0 +1,42 @@
+- id: req-initial-google-and-gm-launch-gemini-powered-onstar-ai-assistant-with-2026-12-24
+  project_slug: google-and-gm-launch-gemini-powered-onstar-ai-assistant-with
+  level: initial
+  reviewed_at: '2026-12-24T02:40:11Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决车主在车内或信号盲区处理车辆功能、导航或服务请求的需求，驾驶中不便查阅手册或等待人工客服是明确痛点。
+    evidence_ids:
+    - ev-48bc73f7f80f5855
+  - gate: consensus
+    status: insufficient
+    reason: 仅有发布消息，没有车主采用、使用反馈或持续使用证据。
+    evidence_ids:
+    - ev-48bc73f7f80f5855
+  - gate: model
+    status: insufficient
+    reason: 未披露该助手的定价、付费方或收入路径；OnStar 既有订阅模式不能直接归因到新助手。
+    evidence_ids:
+    - ev-48bc73f7f80f5855
+  - gate: truth
+    status: insufficient
+    reason: 未说明离线支持的具体范围、能力边界、人工转接条件及安全措施。
+    evidence_ids:
+    - ev-48bc73f7f80f5855
+  next_validation: 收集通用汽车或 OnStar 官方发布页，核验离线支持的具体范围、功能边界、人工转接与订阅定价。
+  market: ''
+  job: 车主在车内或信号盲区遇到车辆功能、导航或服务问题时，向助手提出请求并获取操作指引或服务连接。
+  job_en: Drivers ask an assistant for help with vehicle functions, navigation, or services in the car
+    or in signal dead zones and receive instructions or service connections.
+  pain: 车主在驾驶中或信号盲区不便查阅手册、自行排查或联系人工客服，需要快速获得操作指引或服务连接。
+  pain_en: Drivers cannot easily consult manuals, troubleshoot, or contact human agents while driving
+    or in signal dead zones and need quick instructions or service connections.
+  current_alternative: 查阅车辆手册、使用车载菜单或联系人工客服；在信号盲区这些方式可能不可用。
+  current_alternative_en: Consulting the vehicle manual, using in-car menus, or contacting human customer
+    service; these may be unavailable in signal dead zones.
+  usage_reason: 推断：若助手能在无信号区域直接理解车主请求并给出操作指引，可减少车主在驾驶中翻手册或等待人工客服的步骤；离线支持的具体范围仍待核验。
+  usage_reason_en: 'Inference: if the assistant can directly understand driver requests and provide instructions
+    without signal, it could reduce the steps of consulting manuals or waiting for human agents while
+    driving; the exact scope of offline support still needs verification.'

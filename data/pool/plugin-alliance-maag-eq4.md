@@ -22,7 +22,7 @@ summary: Plugin Alliance Maag EQ4 is a parametric equalizer plugin for Windows D
   high-frequency boost, 5-band equalization and a transformer-coupled analog output stage.
 first_seen: '2026-12-24T02:39:28Z'
 last_seen: '2026-12-24T02:39:28Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

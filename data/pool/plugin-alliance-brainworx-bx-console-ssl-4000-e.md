@@ -22,7 +22,7 @@ summary: Plugin Alliance Brainworx bx Console SSL 4000 E; analog console channel
   desktop; EQ bands, dynamics section, bus compression. Mix engineers.
 first_seen: '2026-12-24T02:39:28Z'
 last_seen: '2026-12-24T02:39:28Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

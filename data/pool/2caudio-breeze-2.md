@@ -22,7 +22,7 @@ summary: 2CAudio Breeze 2 is a reverb plugin for music production on Windows. In
   algorithm, real-time modulation control and a preset library browser.
 first_seen: '2026-12-24T02:39:28Z'
 last_seen: '2026-12-24T02:39:28Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

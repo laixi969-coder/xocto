@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiO0FVX3lxTFB0QWdleGJJUnR0
 summary: ROC - Vision AI and Biometrics yespress.io
 first_seen: '2026-12-24T02:40:11Z'
 last_seen: '2026-12-24T02:40:11Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

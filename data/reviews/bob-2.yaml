@@ -1,0 +1,44 @@
+- id: req-initial-bob-2-2026-12-24
+  project_slug: bob-2
+  level: initial
+  reviewed_at: '2026-12-24T02:39:24Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 AI 代理难以直接驱动 3D 场景、开发者需在生成模型与引擎脚本间手工搬运的问题；旧流程和痛点可还原，但具体交付仍待核验。
+    evidence_ids:
+    - ev-8d99a4828dac866c
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有产品定位，没有开发者采用、社区讨论或客户案例，尚不能判断场景共识。
+    evidence_ids:
+    - ev-8d99a4828dac866c
+  - gate: model
+    status: insufficient
+    reason: 开源项目可能通过托管、插件或服务收费，但公开材料未披露定价、买方或商业路径。
+    evidence_ids:
+    - ev-8d99a4828dac866c
+  - gate: truth
+    status: insufficient
+    reason: 代理接口、场景生成质量和可复现交付均未公开，无法核验承诺能否稳定兑现。
+    evidence_ids:
+    - ev-8d99a4828dac866c
+  next_validation: 收集 Bob 官方仓库的 README、代理接口文档和可复现实测，确认 AI 代理能驱动哪些场景操作及输出何种交付物。
+  market: ''
+  job: 游戏或 3D 应用开发者在需要让 AI 代理操作三维场景时，用 Bob 作为可编程引擎，接收场景指令并生成或调整可运行的三维内容。
+  job_en: Game or 3D application developers who need an AI agent to operate a 3D scene use Bob as a programmable
+    engine to receive scene instructions and generate or adjust runnable 3D content.
+  pain: 现有 3D 引擎主要面向人工编辑和脚本开发，AI 代理难以直接驱动场景；开发者往往要在模型生成、引擎脚本和手工调整之间来回搬运。
+  pain_en: Existing 3D engines are mainly designed for manual editing and script development, making it
+    hard for AI agents to drive scenes directly; developers often move back and forth between model generation,
+    engine scripts, and manual adjustments.
+  current_alternative: 开发者通常用通用 3D 引擎配合人工脚本或插件，把 AI 生成的模型再手工导入、摆放和调试。
+  current_alternative_en: Developers typically use general-purpose 3D engines with manual scripts or plugins,
+    then manually import, place, and debug AI-generated models.
+  usage_reason: 推断：若 Bob 提供代理可直接调用的引擎接口，开发者可让代理在引擎内完成场景生成与修改，减少模型导出、手工摆放和脚本调试之间的搬运；具体接口能力尚未公开，因此选择理由仍属结构推断。
+  usage_reason_en: 'Inference: if Bob provides an engine interface that agents can call directly, developers
+    can have agents generate and modify scenes inside the engine, reducing handoffs among model export,
+    manual placement, and script debugging; the specific interface is not public, so this rationale remains
+    a structural inference.'

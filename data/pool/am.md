@@ -21,7 +21,7 @@ canonical_url: https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights
 summary: JP Morgan AI Tracker report [pdf]
 first_seen: '2026-12-24T02:39:24Z'
 last_seen: '2026-12-24T02:39:24Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

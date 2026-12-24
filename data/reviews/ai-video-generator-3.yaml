@@ -1,0 +1,42 @@
+- id: req-initial-ai-video-generator-3-2026-12-24
+  project_slug: ai-video-generator-3
+  level: initial
+  reviewed_at: '2026-12-24T02:39:28Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是从静态图片快速得到可审阅视频草稿的问题，旧流程需要手工剪辑。
+    evidence_ids:
+    - ev-2d1a1a723505163f
+  - gate: consensus
+    status: insufficient
+    reason: 136 个星标只反映关注度，没有用户反馈或持续使用证据。
+    evidence_ids:
+    - ev-2d1a1a723505163f
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露付费路径，买方可能是内容团队或营销机构，属于推断。
+    evidence_ids:
+    - ev-2d1a1a723505163f
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明所用模型、生成质量与交付格式，能否稳定产出可审阅片段未知。
+    evidence_ids:
+    - ev-2d1a1a723505163f
+  next_validation: 收集该仓库的 README、issue 或演示样例，确认所用模型、生成流程与输出格式是否可复现。
+  market: ''
+  job: 内容创作者或营销人员在需要快速产出短视频草稿时，用提示词和静态图片生成片段供审阅。
+  job_en: Content creators or marketers needing quick short-video drafts use prompts and still images
+    to generate clips for review.
+  pain: 从静态图片到可审阅视频片段通常需要剪辑软件和人工合成，前期草稿成本高。
+  pain_en: Turning still images into reviewable video clips usually requires editing software and manual
+    compositing, making early drafts costly.
+  current_alternative: 创作者通常用剪辑软件手工拼接图片，或使用通用视频生成工具逐段生成。
+  current_alternative_en: Creators typically stitch images by hand in editing software or generate segments
+    one by one with general video tools.
+  usage_reason: 推断：项目把提示词和静图直接转为短视频片段，用户可在审阅阶段先看动态草稿再决定是否精修，省去手工拼接图片的一步，因此需要快速出草稿的创作者会尝试。
+  usage_reason_en: 'Inference: the project turns prompts and still images directly into short clips, letting
+    users review a motion draft before deciding on refinement and skipping manual image stitching; creators
+    needing fast drafts would try it.'

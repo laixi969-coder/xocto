@@ -1,0 +1,44 @@
+- id: req-initial-seattles-inaugural-aws-quick-user-group-smarter-workdays-wit-2026-12-24
+  project_slug: seattles-inaugural-aws-quick-user-group-smarter-workdays-wit
+  level: initial
+  reviewed_at: '2026-12-24T02:40:00Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决日历、邮件与业务数据分散导致的人工汇总和内部小工具搭建负担，用户任务与旧替代方式可还原，结构上成立。
+    evidence_ids:
+    - ev-ccba0caa371e67d7
+  - gate: consensus
+    status: insufficient
+    reason: 首届用户组有120余人参加并现场构建应用，说明有实践兴趣，但缺少持续使用与留存证据。
+    evidence_ids:
+    - ev-ccba0caa371e67d7
+  - gate: model
+    status: insufficient
+    reason: 材料未披露定价、付费客户或采购路径，买方与收费方式尚不明确。
+    evidence_ids:
+    - ev-ccba0caa371e67d7
+  - gate: truth
+    status: insufficient
+    reason: 代理读取日历邮件并构建应用的能力有现场演示，但交付确定性与人工确认边界未说明。
+    evidence_ids:
+    - ev-ccba0caa371e67d7
+  next_validation: 收集 AWS Quick 官方定价页或客户案例，确认其收费方式与已部署企业的实际交付结果。
+  market: ''
+  job: 企业员工在需要汇总个人日历与邮件信息、或搭建内部小工具时，让 AI 代理检索已连接的应用与数据，完成分析、任务执行或应用构建并发布。
+  job_en: Employees who need to consolidate personal calendar and email information, or build small internal
+    tools, ask AI agents to retrieve connected apps and data and complete analysis, task execution or
+    app building and publishing.
+  pain: 日历、邮件与业务数据分散在多个应用，人工逐项翻找、汇总和搭建小工具耗时，且跨系统搬运容易遗漏。
+  pain_en: Calendars, emails and business data are scattered across apps, so manually searching, consolidating
+    and building small tools is time-consuming and cross-system copying easily misses items.
+  current_alternative: 员工手动在多个应用间切换、复制粘贴整理，或请 IT 排期开发内部小工具。
+  current_alternative_en: Employees manually switch between apps and copy-paste to organize information,
+    or ask IT to schedule development of internal tools.
+  usage_reason: 推断：相较手动切换应用与排期开发，用户用自然语言描述任务后，代理直接读取已连接的数据并产出分析结果或可运行应用，省去逐项翻找与跨系统搬运；需要快速整理个人工作信息或临时搭建内部工具的员工会因此选择它。
+  usage_reason_en: 'Inference: compared with manually switching apps and waiting for scheduled development,
+    users describe the task in natural language and agents read connected data to produce analysis or
+    a running app, removing item-by-item searching and cross-system copying; employees needing quick personal
+    work consolidation or ad hoc internal tools would choose it.'

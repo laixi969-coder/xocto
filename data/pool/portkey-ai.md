@@ -22,7 +22,7 @@ summary: Portkey AI provides an open-source gateway for developers routing LLM r
   with fallbacks and caching built in. Runs on Windows and Linux for multi-model app backends.
 first_seen: '2026-12-24T02:39:28Z'
 last_seen: '2026-12-24T02:39:28Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

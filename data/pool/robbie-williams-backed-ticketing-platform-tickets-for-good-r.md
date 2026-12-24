@@ -1,6 +1,6 @@
 ---
 slug: robbie-williams-backed-ticketing-platform-tickets-for-good-r
-name: Robbie Williams-backed ticketing platform Tickets for Good raises £3.9M
+name: Tickets for Good
 builder: ''
 category: ''
 summary_zh: ''
@@ -22,7 +22,7 @@ summary: UK ticketing platformTickets for Good has raised £3.9 million in fundi
   expansion and grow its team. The investment came from NPIF II –Mercia Equity Finance, managed by Me...
 first_seen: '2026-09-07T14:39:01Z'
 last_seen: '2026-09-07T15:53:16Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:
@@ -33,7 +33,7 @@ sightings:
   kind: news
 ---
 
-# Robbie Williams-backed ticketing platform Tickets for Good raises £3.9M
+# Tickets for Good
 
 UK ticketing platformTickets for Good has raised £3.9 million in funding to support itsinternational expansion and grow its team. The investment came from NPIF II –Mercia Equity Finance, managed by Me...
 

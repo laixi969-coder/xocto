@@ -1,0 +1,43 @@
+- id: req-initial-stack-construction-technologies-creates-new-ai-integration-f-2026-12-24
+  project_slug: stack-construction-technologies-creates-new-ai-integration-f
+  level: initial
+  reviewed_at: '2026-09-10T05:14:03Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决建筑承包商投标前从图纸量取工程量、核对报价的需求，人工读图耗时且易漏项，旧流程明确。
+    evidence_ids:
+    - ev-28f1463134ca00d4
+  - gate: consensus
+    status: insufficient
+    reason: 材料只有发布标题，没有客户采用、使用反馈或场景细节，无法判断用户是否已接受该集成。
+    evidence_ids:
+    - ev-28f1463134ca00d4
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、计费方式或买方，STACK 作为既有软件厂商可能按订阅收费，但这是判断而非事实。
+    evidence_ids:
+    - ev-28f1463134ca00d4
+  - gate: truth
+    status: insufficient
+    reason: 未说明集成接收什么材料、执行哪一步、交付什么结果，无法核对承诺能否确定性交付。
+    evidence_ids:
+    - ev-28f1463134ca00d4
+  next_validation: STACK 官方产品页或发布说明中关于该 AI 集成的功能描述与定价页。
+  market: ''
+  job: 建筑承包商在投标或施工前，处理图纸和工程量清单，量取数量并核对报价，以形成可提交的估算。
+  job_en: Construction contractors process drawings and quantity takeoffs before bidding or construction,
+    measuring quantities and checking estimates to produce a submittable estimate.
+  pain: 图纸量取和报价核对长期依赖人工逐页读图，耗时且容易漏项、错量，返工成本高。
+  pain_en: Takeoff and estimate checking have long relied on manual page-by-page drawing review, which
+    is slow and prone to missed items and quantity errors with costly rework.
+  current_alternative: 人工读图配合电子表格，或使用既有算量软件手工标注。
+  current_alternative_en: Manual drawing review with spreadsheets, or manual markup in existing takeoff
+    software.
+  usage_reason: 推断：若该集成能直接从图纸中提取数量并生成可核对的清单，承包商可省去逐页手工量取这一步，并在投标前更快发现漏项；现有材料未说明集成实际动作，因此这一选择理由尚未被证实。
+  usage_reason_en: 'Inference: if the integration extracts quantities directly from drawings and produces
+    a checkable list, contractors could skip page-by-page manual takeoff and catch omissions faster before
+    bidding; the material does not describe the integration''s actual actions, so this reason for choosing
+    it is unconfirmed.'

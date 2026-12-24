@@ -1,6 +1,6 @@
 ---
 slug: which-european-ai-startups-raised-the-most-in-2026-mistral-a
-name: Which European AI startups raised the most in 2026? Mistral AI’s €3B Series D tops the list
+name: Mistral AI
 builder: ''
 category: ''
 summary_zh: ''
@@ -22,7 +22,7 @@ summary: Which European AI startups raised the most in 2026? Mistral AI’s €3
   Funding News
 first_seen: '2026-12-24T02:40:11Z'
 last_seen: '2026-12-24T02:40:11Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -33,7 +33,7 @@ sightings:
   kind: news
 ---
 
-# Which European AI startups raised the most in 2026? Mistral AI’s €3B Series D tops the list
+# Mistral AI
 
 Which European AI startups raised the most in 2026? Mistral AI’s €3B Series D tops the list Tech Funding News
 

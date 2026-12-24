@@ -21,7 +21,7 @@ canonical_url: https://sifted.eu/articles/investors-have-poured-billions-into-th
 summary: ''
 first_seen: '2026-09-07T12:45:44Z'
 last_seen: '2026-09-07T15:53:16Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

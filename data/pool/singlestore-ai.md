@@ -22,7 +22,7 @@ summary: For data teams building AI apps, Singlestore AI is the platform that un
   and full-text search in one SQL database engine.
 first_seen: '2026-12-24T02:39:28Z'
 last_seen: '2026-12-24T02:39:28Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

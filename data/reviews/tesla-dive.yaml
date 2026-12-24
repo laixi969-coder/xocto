@@ -1,0 +1,42 @@
+- id: req-initial-tesla-dive-2026-12-24
+  project_slug: tesla-dive
+  level: initial
+  reviewed_at: '2026-12-24T02:39:24Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决车主在车内操作车外 Mac 的需求，痛点在于需下车或另用手机；属工作流推理。
+    evidence_ids:
+    - ev-c5c4c684c0593436
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品页描述，无用户评价或采用数据，无法判断车主是否认可该场景。
+    evidence_ids:
+    - ev-c5c4c684c0593436
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与付费方；可能向车主一次性或订阅收费，但这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-c5c4c684c0593436
+  - gate: truth
+    status: insufficient
+    reason: 未核验语音是否由 AI 处理、支持哪些 Mac 操作，以及连接方式与安全性。
+    evidence_ids:
+    - ev-c5c4c684c0593436
+  next_validation: 查看 Tesla Dive 官方产品页或演示视频，确认语音处理方式、支持的 Mac 操作与连接方式。
+  market: ''
+  job: 在车内等待或停车休息的特斯拉车主，需要不离开座位就操作车外的 Mac 完成查看或控制任务。
+  job_en: Tesla owners waiting or resting in the car need to operate a Mac outside the vehicle without
+    leaving their seat to view or control tasks.
+  pain: 停车时想查看或控制 Mac 需要下车或另带设备，场景受限；这是工作流推理，公开材料未提供用户抱怨。
+  pain_en: Checking or controlling a Mac while parked requires leaving the car or carrying another device,
+    limiting the scenario. This is workflow inference; public materials provide no user complaints.
+  current_alternative: 车主通常下车回到电脑前，或用手机远程桌面应用操作。
+  current_alternative_en: Owners typically get out and return to the computer, or use a phone remote-desktop
+    app.
+  usage_reason: 推断：若能在车机屏幕上直接触摸或语音操作 Mac，车主可省去下车或掏出手机连接远程桌面的步骤，在长时间停车等待时更可能选择；但连接稳定性与语音识别效果尚未核验。
+  usage_reason_en: 'Inference: if the car screen can directly touch- or voice-control the Mac, owners
+    skip getting out or pulling out a phone to connect a remote desktop, making it more likely to be chosen
+    during long waits; connection stability and voice accuracy are unverified.'

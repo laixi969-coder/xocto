@@ -22,7 +22,7 @@ summary: Plugin Alliance Ampeg SVT-VR is a tube bass amplifier emulation that mo
   SVT rig for recording and mixing.
 first_seen: '2026-12-24T02:39:28Z'
 last_seen: '2026-12-24T02:39:28Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

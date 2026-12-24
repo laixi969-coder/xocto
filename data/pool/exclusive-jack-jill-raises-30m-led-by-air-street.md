@@ -21,7 +21,7 @@ canonical_url: https://sifted.eu/articles/exclusive-jack-jill-30m
 summary: ''
 first_seen: '2026-09-07T14:21:02Z'
 last_seen: '2026-09-07T15:53:16Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

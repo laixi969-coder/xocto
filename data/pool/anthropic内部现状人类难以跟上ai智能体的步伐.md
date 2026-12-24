@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMingJBVV95cUxOcWV1TlRTZ0Q5
 summary: Anthropic内部现状：人类难以跟上AI智能体的步伐 华尔街日报中文网
 first_seen: '2026-12-24T02:40:11Z'
 last_seen: '2026-12-24T02:40:11Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

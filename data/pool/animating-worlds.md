@@ -21,7 +21,7 @@ canonical_url: https://openai.com/index/animating-worlds
 summary: A deeper preview of how artists can use AI to create and refine fully editable animations.
 first_seen: '2026-12-24T02:40:00Z'
 last_seen: '2026-12-24T02:40:00Z'
-status: pending_filter
+status: rejected
 sources:
 - officialfeeds
 sightings:

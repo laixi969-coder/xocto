@@ -1,0 +1,42 @@
+- id: req-initial-browser-use-permission-layer-for-agents-2026-12-24
+  project_slug: browser-use-permission-layer-for-agents
+  level: initial
+  reviewed_at: '2026-12-24T02:39:24Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决浏览器代理误操作和越权登录的风险，痛点直接落在真实账户与业务系统上，结构上成立。
+    evidence_ids:
+    - ev-96ec7be58bde3a18
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品页一句定位，没有用户反馈或采用数据，尚看不出哪类团队已形成使用共识。
+    evidence_ids:
+    - ev-96ec7be58bde3a18
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与买方，可能是开发者工具订阅或企业按席位采购，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-96ec7be58bde3a18
+  - gate: truth
+    status: insufficient
+    reason: 未说明拦截规则如何配置、审批由谁完成、记录能否作为审计依据，交付确定性尚不清楚。
+    evidence_ids:
+    - ev-96ec7be58bde3a18
+  next_validation: 收集该产品的官方文档或定价页，确认权限规则配置方式、审批流程与审计记录的具体交付内容。
+  market: ''
+  job: 开发者在让浏览器代理执行网页操作前，需要为点击、提交和登录等动作设定权限边界，并拿到可审计的执行记录。
+  job_en: Developers setting permission boundaries for clicks, submissions and logins before a browser
+    agent acts, and obtaining an auditable execution record.
+  pain: 浏览器代理一旦误点、误提交或越权登录，后果直接落在真实账户和业务系统上，事后难以追溯是哪一步出错。
+  pain_en: When a browser agent misclicks, submits wrongly or logs in beyond its authority, the consequences
+    hit real accounts and business systems, and it is hard to trace which step failed.
+  current_alternative: 目前多靠人工盯着代理操作、在提示词里写限制，或事后翻看截图和日志来补救。
+  current_alternative_en: Today teams mostly watch the agent manually, write restrictions into prompts,
+    or review screenshots and logs after the fact.
+  usage_reason: 推断：相比人工盯屏和提示词约束，它在动作发生前按规则拦截并要求确认，把事后追查变成事前阻断，因此需要把代理接入真实业务系统的团队会选用。
+  usage_reason_en: 'Inference: compared with manual watching and prompt constraints, it intercepts and
+    requires confirmation before an action occurs, turning after-the-fact investigation into pre-emptive
+    blocking, so teams connecting agents to real business systems would choose it.'

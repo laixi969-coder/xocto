@@ -1,11 +1,13 @@
 ---
 slug: indian-ai-startups-raised-168b-what-2027-holds
-name: 'Indian AI Startups Raised $1.68B: What 2027 Holds'
+name: Indian AI startups
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: 印度 AI 初创公司累计融资 16.8 亿美元，显示该市场已形成可观的资本供给；对 AI 应用而言，本地融资规模扩大意味着更多团队具备交付与扩张能力，但单笔规模仍小于美国市场（推断）。
 inspiration: ''
-summary_en: ''
+summary_en: Indian AI startups have raised a cumulative $1.68 billion, showing meaningful capital supply
+  in that market; for AI applications, larger local funding means more teams can deliver and scale, though
+  deal sizes remain smaller than in the US market (inference).
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -21,7 +23,7 @@ canonical_url: https://news.google.com/rss/articles/CBMikgFBVV95cUxPZl9wbzVDUWFW
 summary: 'Indian AI Startups Raised $1.68B: What 2027 Holds shattered.io'
 first_seen: '2026-12-24T02:40:11Z'
 last_seen: '2026-12-24T02:40:11Z'
-status: pending_filter
+status: market_context
 sources:
 - newssearch
 sightings:
@@ -32,7 +34,7 @@ sightings:
   kind: news
 ---
 
-# Indian AI Startups Raised $1.68B: What 2027 Holds
+# Indian AI startups
 
 Indian AI Startups Raised $1.68B: What 2027 Holds shattered.io
 

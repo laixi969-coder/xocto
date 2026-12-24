@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ2Z3TWZmcFBM
 summary: 找AI推广服务商解决新能源设备企业获客痛点全攻略 新浪网
 first_seen: '2026-12-23T02:21:59Z'
 last_seen: '2026-12-24T02:40:11Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

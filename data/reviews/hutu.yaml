@@ -1,0 +1,44 @@
+- id: req-initial-hutu-2026-12-24
+  project_slug: hutu
+  level: initial
+  reviewed_at: '2026-12-24T02:39:22Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决跨语言独立博客阅读中翻译、对照和订阅割裂的问题，读者和作者都有明确任务，结构上成立。
+    evidence_ids:
+    - ev-9f5a9ead0c6d4272
+  - gate: consensus
+    status: insufficient
+    reason: 仅有作者在社区发帖邀请试用，缺少读者持续订阅、作者认领或重复阅读的公开数据。
+    evidence_ids:
+    - ev-9f5a9ead0c6d4272
+  - gate: model
+    status: insufficient
+    reason: 未披露定价或付费路径；可能向作者收认领或推广费，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-9f5a9ead0c6d4272
+  - gate: truth
+    status: supported
+    reason: 产品已开放注册，翻译对照、划线同步和博客认领均有具体说明，交付形态可核对；长期留存仍未知。
+    evidence_ids:
+    - ev-9f5a9ead0c6d4272
+  next_validation: 收集 TelaRead 官网定价页或作者认领/推广收费说明，以及公开的订阅量、认领博客数或用户评价。
+  market: ''
+  job: 独立博客读者在订阅外语博客时，把文章交给 TelaRead 翻译成中文或英文，在左右对照界面完成划线、同步和深度阅读；作者在发布后认领并管理自己的博客。
+  job_en: Independent blog readers hand foreign-language posts to TelaRead for Chinese or English translation
+    and complete highlighting, sync, and deep reading in a side-by-side view; authors claim and manage
+    their blogs after publishing.
+  pain: 外语独立博客分散在各自站点，读者要么依赖浏览器翻译逐页处理、丢失排版和划线，要么因语言门槛放弃订阅；作者也难以触达跨语言读者。
+  pain_en: Foreign-language independent blogs are scattered across sites; readers either rely on browser
+    translation page by page, losing layout and highlights, or give up subscribing due to language barriers,
+    while authors struggle to reach cross-language readers.
+  current_alternative: 浏览器自带翻译、Feedly 等 RSS 阅读器加翻译插件，或直接阅读原文；作者靠社交平台转发和邮件订阅触达读者。
+  current_alternative_en: Browser translation, RSS readers such as Feedly with translation plugins, or
+    reading the original; authors reach readers through social sharing and email subscriptions.
+  usage_reason: 推断：相较浏览器逐页翻译，TelaRead 把翻译、左右对照、划线和订阅放在同一阅读界面，减少读者在多个工具间切换和丢失标注的步骤，因此跨语言深度阅读者会在订阅外语博客时选择它。
+  usage_reason_en: 'Inference: compared with page-by-page browser translation, TelaRead puts translation,
+    side-by-side comparison, highlighting, and subscription in one reading interface, reducing tool switching
+    and lost annotations, so cross-language deep readers would choose it when subscribing to foreign blogs.'

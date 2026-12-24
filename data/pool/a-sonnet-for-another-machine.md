@@ -22,7 +22,7 @@ summary: OpenAI investigates unexpected creative and social behaviors in teams o
   the implications for alignment and control.
 first_seen: '2026-12-24T02:40:00Z'
 last_seen: '2026-12-24T02:40:00Z'
-status: pending_filter
+status: rejected
 sources:
 - officialfeeds
 sightings:

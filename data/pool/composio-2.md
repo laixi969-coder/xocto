@@ -22,7 +22,7 @@ summary: Composio is a toolset that connects AI agents and LLMs to external apps
   integrations, OAuth and API key authentication, and a Windows-compatible SDK.
 first_seen: '2026-12-24T02:39:28Z'
 last_seen: '2026-12-24T02:39:28Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

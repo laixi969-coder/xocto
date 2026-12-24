@@ -1,0 +1,43 @@
+- id: req-initial-fxckmcp-2026-12-24
+  project_slug: fxckmcp
+  level: initial
+  reviewed_at: '2026-12-24T02:39:28Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决网页版 AI 助手无法直接访问本地文件、用户需反复上传或复制的问题，让助手读取图片、PDF、Word 和 Excel 并执行本地操作；这是工作流推理。
+    evidence_ids:
+    - ev-95d764eafbb699d4
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库有 89 个星标、11 个分叉和 2 个未关闭议题，说明有开发者关注，但没有用户反馈或持续使用证据，不能证明已进入日常工作流。
+    evidence_ids:
+    - ev-95d764eafbb699d4
+  - gate: model
+    status: insufficient
+    reason: 材料未披露定价或付费路径；开源本地工具可能通过托管、支持服务或企业版收费，但这是推断，不是已验证事实。
+    evidence_ids:
+    - ev-95d764eafbb699d4
+  - gate: truth
+    status: challenged
+    reason: 本地服务器让网页版助手操作个人电脑文件，权限范围、数据外传边界和误操作防护在材料中未说明，交付的安全边界需要核验。
+    evidence_ids:
+    - ev-95d764eafbb699d4
+  next_validation: 收集 fxckmcp 官方仓库的权限说明、安全文档或议题讨论，核验本地文件访问边界和误操作防护。
+  market: ''
+  job: 个人用户在用网页版 AI 助手处理本地电脑上的图片、PDF、Word 或 Excel 文件时，让助手读取文件并执行本地操作，而不必手动上传或复制内容。
+  job_en: Individual users working with images, PDF, Word, or Excel files on a local PC while using a
+    web AI assistant let the assistant read the files and perform local actions without manual uploads
+    or copying.
+  pain: 网页版助手看不到本地文件，用户需要反复上传、复制粘贴或切换窗口，处理多个文件时步骤繁琐，也容易遗漏版本。
+  pain_en: Web assistants cannot see local files, so users repeatedly upload, copy-paste, or switch windows;
+    handling multiple files is tedious and version mistakes are easy.
+  current_alternative: 用户通常手动上传附件、把表格内容复制到对话框，或使用桌面客户端和脚本自行连接本地文件。
+  current_alternative_en: Users typically upload attachments manually, copy spreadsheet content into the
+    chat box, or use desktop clients and scripts to connect local files themselves.
+  usage_reason: 相较手动上传和复制粘贴，fxckmcp 让网页版助手通过本地 MCP 直接读取文件并调用工具，减少逐份上传和窗口切换；推断经常处理本地文档的个人用户会因此选择它。
+  usage_reason_en: Compared with manual uploads and copy-paste, fxckmcp lets web assistants read files
+    and call tools directly through local MCP, reducing per-file uploads and window switching; by inference,
+    individual users who frequently handle local documents would choose it.

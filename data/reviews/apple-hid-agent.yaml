@@ -1,0 +1,44 @@
+- id: req-initial-apple-hid-agent-2026-12-24
+  project_slug: apple-hid-agent
+  level: initial
+  reviewed_at: '2026-12-24T02:39:28Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决真机自动化验证中脚本维护与语音、复杂触控覆盖不足的痛点，替代人工点按与 Appium 脚本，结构上成立。
+    evidence_ids:
+    - ev-06b2055d4fc71e66
+  - gate: consensus
+    status: insufficient
+    reason: 仅有开源仓库关注度，缺少测试团队采用或用户反馈，无法判断场景共识。
+    evidence_ids:
+    - ev-06b2055d4fc71e66
+  - gate: model
+    status: insufficient
+    reason: 开源项目，未披露付费路径；可能由测试团队自建或按设备时长收费，这是判断而非事实。
+    evidence_ids:
+    - ev-06b2055d4fc71e66
+  - gate: truth
+    status: insufficient
+    reason: 依赖 AirPlay 与 ESP32 硬件，交付稳定性、延迟与安全边界未见公开实测。
+    evidence_ids:
+    - ev-06b2055d4fc71e66
+  next_validation: 收集该仓库的 issue 与讨论，确认是否有测试团队报告在真机上完成回归或语音交互的可复现结果。
+  market: ''
+  job: 移动应用测试工程师在回归测试时，需要让 AI 代理在真实 iPhone 上完成点击、输入和语音交互，以复现并验证问题。
+  job_en: Mobile QA engineers during regression testing need an AI agent to tap, type and speak on a real
+    iPhone to reproduce and verify issues.
+  pain: 真机验证通常依赖人工点按或 Appium 等脚本，脚本维护成本高，且难以覆盖语音与复杂触控；不解决则回归周期长、问题复现不稳定。
+  pain_en: Real-device verification usually relies on manual tapping or scripts such as Appium, which
+    are costly to maintain and struggle with voice and complex touch; without a fix, regression cycles
+    are long and reproduction unstable.
+  current_alternative: 人工在真机上操作、Appium/XCUITest 脚本，或越狱与开发者模式下的自动化工具。
+  current_alternative_en: Manual operation on real devices, Appium/XCUITest scripts, or automation tools
+    requiring jailbreak or Developer Mode.
+  usage_reason: 推断：相较维护 Appium 脚本或人工点按，它让代理通过蓝牙 HID 直接向真机发送触控、Unicode 输入和语音，省去编写与维护设备端脚本这一步，因此需要覆盖语音与复杂触控回归的测试团队会在真机验证环节选择它。
+  usage_reason_en: 'Inference: compared with maintaining Appium scripts or manual tapping, it lets the
+    agent send touch, Unicode typing and voice to the real device over Bluetooth HID, removing the step
+    of writing and maintaining on-device scripts, so QA teams covering voice and complex-touch regressions
+    would choose it for real-device verification.'

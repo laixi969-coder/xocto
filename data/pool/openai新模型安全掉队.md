@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMif0FVX3lxTE5rT2RyWUZoR0ZT
 summary: OpenAI新模型安全“掉队” 新浪网
 first_seen: '2026-09-07T14:32:25Z'
 last_seen: '2026-09-07T15:53:24Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

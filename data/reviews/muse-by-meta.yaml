@@ -1093,3 +1093,46 @@
     and acts across email, calendar and booking steps, cutting app switching and repeated input; individual
     users who want several routine tasks handled and will grant account access would choose it in that
     situation. The page does not describe confirmation, so execution reliability cannot yet be checked.'
+- id: req-initial-muse-by-meta-2026-12-24
+  project_slug: muse-by-meta
+  level: initial
+  reviewed_at: '2026-12-24T02:40:11Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决用户在 Coinbase 账户操作中跨应用切换、重复输入和查询信息的需求；金融操作对确认与权限要求高，连接器若可靠可减少操作步骤。
+    evidence_ids:
+    - ev-02dd66e412134fe8
+  - gate: consensus
+    status: insufficient
+    reason: 目前只有 Coinbase 上线连接器的公告，缺少用户反馈、使用规模或持续采用证据，无法判断用户是否形成稳定使用习惯。
+    evidence_ids:
+    - ev-02dd66e412134fe8
+  - gate: model
+    status: insufficient
+    reason: Meta 与 Coinbase 的收费、分成和连接器商业模式均未披露；可判断为平台与金融服务方的合作，但收入归属和付费方尚不明确。
+    evidence_ids:
+    - ev-02dd66e412134fe8
+  - gate: truth
+    status: insufficient
+    reason: 连接器具体可执行动作、权限边界、交易确认和异常处理未披露，尚不能核验其能否确定性交付金融操作。
+    evidence_ids:
+    - ev-02dd66e412134fe8
+  next_validation: 收集 Coinbase 或 Meta 官方发布的 Muse 连接器说明，核验可执行动作、权限范围、交易确认流程和收费方式。
+  market: ''
+  job: 个人用户在管理 Coinbase 账户时，通过 Muse 查询或发起账户相关操作，并完成需要确认的交易或信息任务。
+  job_en: Individual users managing a Coinbase account use Muse to query or initiate account-related actions
+    and complete transactions or information tasks that require confirmation.
+  pain: 账户操作通常需要在多个应用间切换、手动查找信息并重复输入指令；若助手能直接连接账户，可减少切换和重复操作，但金融操作对权限与确认要求高。
+  pain_en: Account actions often require switching between apps, manually finding information, and re-entering
+    instructions; a connected assistant can reduce switching and repetition, but financial actions demand
+    strict permissions and confirmation.
+  current_alternative: 用户目前可直接使用 Coinbase 应用或网页完成账户操作，也可在通用助手中复制信息后再手动执行。
+  current_alternative_en: Users currently complete account actions directly in the Coinbase app or website,
+    or copy information into a general assistant and execute manually.
+  usage_reason: 推断：若 Muse 能在用户授权后直接读取账户信息并发起操作，用户可少做一次应用切换和重复输入；但只有连接器明确展示权限、确认步骤和可撤销记录时，用户才会在金融场景选择它。
+  usage_reason_en: 'Inference: if Muse can read account information and initiate actions after user authorization,
+    users can avoid one app switch and repeated input; however, users will choose it for financial tasks
+    only when the connector clearly shows permissions, confirmation steps, and revocable records.'

@@ -22,7 +22,7 @@ summary: Crewai gives developers a framework for orchestrating role-based AI age
   and crew collaboration tools, and runs on Windows for multi-agent workflow automation.
 first_seen: '2026-12-24T02:39:28Z'
 last_seen: '2026-12-24T02:39:28Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

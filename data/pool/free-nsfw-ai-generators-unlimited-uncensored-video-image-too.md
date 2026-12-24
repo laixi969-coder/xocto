@@ -21,7 +21,7 @@ canonical_url: https://github.com/Shaan-Chinnappa/free-nsfw-ai-generators-unlimi
 summary: Generate uncensored adult stills and clips from prompts; animate a selected frame.
 first_seen: '2026-12-24T02:39:28Z'
 last_seen: '2026-12-24T02:39:28Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

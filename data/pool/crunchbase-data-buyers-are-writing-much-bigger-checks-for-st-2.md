@@ -22,7 +22,7 @@ summary: 'Crunchbase Data: Buyers Are Writing Much Bigger Checks For Startups, E
   News'
 first_seen: '2026-12-24T02:40:11Z'
 last_seen: '2026-12-24T02:40:11Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

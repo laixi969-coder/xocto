@@ -32,7 +32,7 @@ summary: 'On the day that an AI system helped a mathematician prove the biggest 
   might happen to our jobs, the sense that the economy might be changing –'
 first_seen: '2026-12-24T02:40:04Z'
 last_seen: '2026-12-24T02:40:04Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

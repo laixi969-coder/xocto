@@ -1,20 +1,37 @@
 ---
 slug: hutu
-name: Hutu
+name: TelaRead
 builder: hutusi
-category: ''
-summary_zh: ''
-inspiration: ''
-summary_en: ''
-inspiration_en: ''
+category: AI + 创作
+summary_zh: 独立博客读者在订阅外语博客时，把文章交给 TelaRead 自动翻译成中文或英文，并在左右对照界面中划线、同步阅读；作者可认领博客，读者按主题发现 520 多个独立博客。
+inspiration: 趋势：独立博客与 RSS 正在被 AI 翻译重新激活，跨语言内容第一次可以低成本进入中文或英文读者视野。切入：从独立博客作者和深度阅读人群进入，做“翻译+发现+认领”的阅读器，可向作者收认领或推广费，而非向读者收订阅费。
+summary_en: Independent blog readers hand foreign-language posts to TelaRead for automatic Chinese or
+  English translation and read them side by side with highlighting and sync; authors can claim blogs,
+  and readers discover 520+ independent blogs by topic.
+inspiration_en: 'Trend: independent blogs and RSS are being revived by AI translation, letting cross-language
+  content reach Chinese or English readers at low cost. Entry: start with independent blog authors and
+  deep readers, building a translation-plus-discovery-plus-claiming reader that could charge authors for
+  claiming or promotion rather than readers for subscriptions.'
 priority_review: false
 project_type: new_application
-industries: []
-industries_en: []
-jobs: []
-jobs_en: []
-regions: []
-regions_en: []
+industries:
+- 媒体与出版
+- 内容创作
+industries_en:
+- Media and Publishing
+- Content Creation
+jobs:
+- 独立博客读者在跨语言阅读时，把外语博客文章交给 TelaRead 翻译并左右对照阅读，完成订阅与深度阅读
+- 独立博客作者在发布文章后，在 TelaRead 认领并管理自己的博客，让中文或英文读者发现并阅读译文
+jobs_en:
+- Independent blog readers hand foreign-language posts to TelaRead for translation and side-by-side reading,
+  completing subscription and deep reading
+- Independent blog authors claim and manage their blogs on TelaRead after publishing so Chinese- or English-speaking
+  readers can discover and read translations
+regions:
+- 全球
+regions_en:
+- Global
 open_source: false
 url: https://hutu.si/
 canonical_url: https://hutu.si
@@ -28,7 +45,7 @@ summary: "月初的时候，看新闻说 A 国大统领认为 AI (Artificial Int
   \n\r\n![hutu-si-mobile-en]( https://cdn.hutusi.com/images/site/hutu-si-mobile-en.jpeg)"
 first_seen: '2026-10-26T00:24:16Z'
 last_seen: '2026-12-24T02:39:22Z'
-status: pending_filter
+status: queued
 sources:
 - v2ex
 sightings:
@@ -46,7 +63,7 @@ sightings:
   kind: product
 ---
 
-# Hutu
+# TelaRead
 
 月初的时候，看新闻说 A 国大统领认为 AI (Artificial Intelligence)这个词不好，应该叫 SI (Super Intelligence)，并命令美国行政部门都改称呼。有一些商业公司跟风响应，其中最积极的当属马斯克，他将旗下的 SpaceXAI 改名成 SpaceXSI ，特斯拉的 X 账号也改名成了 Tesla SI.
 

@@ -22,7 +22,7 @@ summary: Learn Why The Bull Case For Enphase Energy (ENPH) Could Change Followin
   Simply Wall St
 first_seen: '2026-12-24T02:40:11Z'
 last_seen: '2026-12-24T02:40:11Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

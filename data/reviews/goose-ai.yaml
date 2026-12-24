@@ -1,0 +1,42 @@
+- id: req-initial-goose-ai-2026-12-24
+  project_slug: goose-ai
+  level: initial
+  reviewed_at: '2026-12-24T02:39:28Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决重复性开发任务中手动切换工具、编写脚本和逐步执行的问题，旧替代是手写脚本或通用助手，工作流结构成立。
+    evidence_ids:
+    - ev-8958d17e3191c777
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 79 个星标，缺少用户反馈、采用案例或持续使用证据，无法判断共识是否形成。
+    evidence_ids:
+    - ev-8958d17e3191c777
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价、付费路径或商业交付方式，买方与收入模式尚不明确。
+    evidence_ids:
+    - ev-8958d17e3191c777
+  - gate: truth
+    status: insufficient
+    reason: 本地代理执行任务涉及权限与人工确认边界，公开材料未说明安全约束和交付确定性。
+    evidence_ids:
+    - ev-8958d17e3191c777
+  next_validation: 收集该仓库的 issue、discussion 或官方文档，核验实际使用反馈、权限边界与交付方式。
+  market: ''
+  job: Windows 开发者在本地处理重复性开发任务时，把任务交给代理调用 MCP 工具执行，并复用 recipe 完成可重复的工作流。
+  job_en: Windows developers hand repetitive development tasks to a local agent that calls MCP tools and
+    reuses recipes to complete repeatable workflows.
+  pain: 重复性开发任务需要开发者手动切换工具、编写脚本并逐步执行，流程难以复用。
+  pain_en: Repetitive development tasks require developers to switch tools, write scripts and execute
+    steps manually, and the process is hard to reuse.
+  current_alternative: 开发者自行编写脚本、使用通用聊天助手或手动操作本地工具。
+  current_alternative_en: Developers write their own scripts, use general chat assistants or operate local
+    tools manually.
+  usage_reason: 推断：相较手写脚本，代理直接调用 MCP 工具并按 recipe 复用流程，减少逐步操作和重复配置；需要本地执行且流程可复用的 Windows 开发者会因此选择它。
+  usage_reason_en: 'Inference: compared with hand-written scripts, the agent calls MCP tools directly
+    and reuses recipes, reducing step-by-step operation and repeated setup; Windows developers needing
+    local execution and reusable workflows would choose it.'

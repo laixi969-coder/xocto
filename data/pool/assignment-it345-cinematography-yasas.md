@@ -21,7 +21,7 @@ canonical_url: https://huggingface.co/spaces/Dhanushi34153/Assignment-IT345-Cine
 summary: AI assistant specialized in filmmaking and cinematography.
 first_seen: '2026-12-24T02:39:59Z'
 last_seen: '2026-12-24T02:39:59Z'
-status: pending_filter
+status: rejected
 sources:
 - huggingface
 sightings:

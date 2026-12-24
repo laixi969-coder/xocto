@@ -1,0 +1,42 @@
+- id: req-initial-mastra-ai-2026-12-24
+  project_slug: mastra-ai
+  level: initial
+  reviewed_at: '2026-12-24T02:39:28Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 Agent 与 RAG 管道缺少评估和追踪的问题，痛点具体；但框架能力细节未披露。
+    evidence_ids:
+    - ev-a882d083f4612cfe
+  - gate: consensus
+    status: insufficient
+    reason: 仅有项目页描述和仓库关注数，没有用户反馈或采用证据。
+    evidence_ids:
+    - ev-a882d083f4612cfe
+  - gate: model
+    status: insufficient
+    reason: 开源框架未披露付费路径或商业支持方式。
+    evidence_ids:
+    - ev-a882d083f4612cfe
+  - gate: truth
+    status: insufficient
+    reason: 评估与追踪能否稳定复现、如何接入现有项目均无材料支持。
+    evidence_ids:
+    - ev-a882d083f4612cfe
+  next_validation: 收集 mastra-ai 仓库文档或 issue，确认其评估与追踪的接入方式及实际使用反馈。
+  market: ''
+  job: 开发者在 TypeScript 项目中构建 AI Agent 或 RAG 管道时，需要组织工作流并评估、追踪运行结果。
+  job_en: Developers building AI agents or RAG pipelines in TypeScript projects need to structure workflows
+    and evaluate and trace run results.
+  pain: Agent 与 RAG 管道行为不稳定，缺少评估与追踪时难以定位失败原因，上线风险高。
+  pain_en: Agents and RAG pipelines behave inconsistently; without evaluation and tracing it is hard to
+    locate failures, raising release risk.
+  current_alternative: 自行拼接多个库、手写日志与测试脚本，或使用其他语言的框架。
+  current_alternative_en: Assembling multiple libraries by hand, writing custom logging and test scripts,
+    or using frameworks in other languages.
+  usage_reason: 推断：若框架把评估与追踪内置，TypeScript 团队就不必自行搭建观测与测试链路，需要快速验证 Agent 效果的团队会更愿意采用。
+  usage_reason_en: 'Inference: if the framework builds in evaluation and tracing, TypeScript teams avoid
+    assembling their own observability and test pipeline, making it more attractive to teams that need
+    to validate agent behavior quickly.'

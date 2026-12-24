@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE56UGI4eFpBM0ZO
 summary: Liquid AI端侧Agent落地拆解：AI资讯速递与端侧部署实操指南 CSDN
 first_seen: '2026-12-24T02:40:11Z'
 last_seen: '2026-12-24T02:40:11Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

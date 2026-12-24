@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiUEFVX3lxTE81MzNuejFLeUkw
 summary: 刀锋电竞官网正式亮相：企业级AI推理平台加速行业落地- 体坛网_体坛+ 体坛加
 first_seen: '2026-09-07T11:41:42Z'
 last_seen: '2026-09-07T15:53:24Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

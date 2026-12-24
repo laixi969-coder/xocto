@@ -21,7 +21,7 @@ canonical_url: https://news.ycombinator.com/item?id=51017485
 summary: AI Labs, are there adults in the room?
 first_seen: '2026-12-24T02:39:24Z'
 last_seen: '2026-12-24T02:39:24Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

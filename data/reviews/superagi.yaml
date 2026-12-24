@@ -1,0 +1,42 @@
+- id: req-initial-superagi-2026-12-24
+  project_slug: superagi
+  level: initial
+  reviewed_at: '2026-12-24T02:39:28Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决团队跨工具重复搬运数据的任务，痛点在于人工操作易漏、脚本维护成本高；属工作流推理。
+    evidence_ids:
+    - ev-864ef0dfef5d8ca8
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 89 个星标，无客户案例或使用数据，无法判断团队是否认可其自动化效果。
+    evidence_ids:
+    - ev-864ef0dfef5d8ca8
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与付费方；可能按席位或执行量向团队收费，但这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-864ef0dfef5d8ca8
+  - gate: truth
+    status: insufficient
+    reason: 未核验其与同名开源项目的区别、支持的工具范围，以及自主执行出错时的人工确认机制。
+    evidence_ids:
+    - ev-864ef0dfef5d8ca8
+  next_validation: 查看该项目的官方文档或定价页，确认支持的工具清单、执行失败时的人工确认机制与收费方式。
+  market: ''
+  job: 运营或业务团队在多个工具之间重复搬运数据时，需要配置一个能跨工具执行步骤的助手来完成流程。
+  job_en: Operations or business teams moving data repeatedly across tools need to configure an assistant
+    that executes steps across tools to complete a workflow.
+  pain: 跨工具流程靠人工复制粘贴或写脚本维护，步骤多、易漏且改动成本高；这是工作流推理，公开材料未提供用户抱怨。
+  pain_en: Cross-tool workflows rely on manual copy-paste or maintained scripts, with many steps, easy
+    omissions and high change cost. This is workflow inference; public materials provide no user complaints.
+  current_alternative: 团队通常用 Zapier、Make 等规则式自动化，或由员工手工在工具间操作。
+  current_alternative_en: Teams typically use rule-based automation such as Zapier or Make, or have staff
+    operate manually across tools.
+  usage_reason: 推断：若助手能按自然语言配置跨工具步骤并自主执行，团队可省去逐条搭建规则和写脚本的步骤，在流程频繁变化时更可能选择；但执行可靠性与工具覆盖尚未核验。
+  usage_reason_en: 'Inference: if the assistant can be configured in natural language to run cross-tool
+    steps autonomously, teams skip building rules one by one and writing scripts, making it more likely
+    to be chosen when processes change often; execution reliability and tool coverage are unverified.'

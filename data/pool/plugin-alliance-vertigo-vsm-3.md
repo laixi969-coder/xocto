@@ -22,7 +22,7 @@ summary: Mixes and masters with vertical sound modeling, tape saturation and vin
   Windows plugin Vertigo VSM 3.
 first_seen: '2026-12-24T02:39:28Z'
 last_seen: '2026-12-24T02:39:28Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

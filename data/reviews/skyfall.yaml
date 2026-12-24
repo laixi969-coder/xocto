@@ -1,0 +1,42 @@
+- id: req-initial-skyfall-2026-12-24
+  project_slug: skyfall
+  level: initial
+  reviewed_at: '2026-12-24T02:39:28Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 macOS 用户处理屏幕重复操作时既要代理理解界面又要避免上传敏感内容的需求，隐私顾虑和手工耗时是具体痛点。
+    evidence_ids:
+    - ev-f3e7b34dc440b7d3
+  - gate: consensus
+    status: insufficient
+    reason: 开源关注度较高，但未看到用户反馈、客户案例或持续使用证据，关注度不能证明采用。
+    evidence_ids:
+    - ev-f3e7b34dc440b7d3
+  - gate: model
+    status: insufficient
+    reason: 未披露定价或商业路径；可能的买方是注重隐私的 macOS 专业用户或企业，但这是推断。
+    evidence_ids:
+    - ev-f3e7b34dc440b7d3
+  - gate: truth
+    status: insufficient
+    reason: 材料只说明本地读取屏幕并提出动作，未说明支持的应用范围、动作执行方式和结果核对，交付确定性无法判断。
+    evidence_ids:
+    - ev-f3e7b34dc440b7d3
+  next_validation: 收集该开源仓库的 issue 或讨论，查看用户报告的实际任务、动作执行方式和结果核对反馈。
+  market: ''
+  job: macOS 用户在屏幕上处理重复操作时，需要代理理解当前界面并提出下一步动作，同时避免把屏幕内容上传到云端。
+  job_en: When handling repetitive on-screen tasks, macOS users need an agent to understand the current
+    interface and propose next actions without uploading screen content to the cloud.
+  pain: 把屏幕内容交给云端代理会带来隐私顾虑，而完全手工操作重复步骤又耗时且容易出错。
+  pain_en: Sending screen content to a cloud agent raises privacy concerns, while doing repetitive steps
+    entirely by hand is slow and error-prone.
+  current_alternative: 目前通常靠人工逐步操作，或使用云端电脑操作代理和脚本自动化。
+  current_alternative_en: The current alternative is manual step-by-step operation, or cloud computer-use
+    agents and scripted automation.
+  usage_reason: 推断：Skyfall 在本机读取屏幕并提出动作，用户确认后执行，可减少把敏感屏幕内容上传云端这一步，因此处理隐私敏感材料的 macOS 用户可能选择它；但材料未说明动作执行和结果核对方式。
+  usage_reason_en: 'Inference: Skyfall reads the screen locally and proposes actions for user confirmation,
+    removing the step of uploading sensitive screen content to the cloud, so macOS users handling privacy-sensitive
+    material may choose it; however, the material does not explain action execution or outcome verification.'

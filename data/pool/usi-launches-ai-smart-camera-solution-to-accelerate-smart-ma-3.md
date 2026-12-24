@@ -1,6 +1,6 @@
 ---
 slug: usi-launches-ai-smart-camera-solution-to-accelerate-smart-ma-3
-name: USI Launches AI Smart Camera Solution to Accelerate Smart Manufacturing
+name: USI
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbmxRUGdheEo3
 summary: USI Launches AI Smart Camera Solution to Accelerate Smart Manufacturing The Manila Times
 first_seen: '2026-09-07T23:25:30Z'
 last_seen: '2026-09-10T05:14:03Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# USI Launches AI Smart Camera Solution to Accelerate Smart Manufacturing
+# USI
 
 USI Launches AI Smart Camera Solution to Accelerate Smart Manufacturing The Manila Times
 

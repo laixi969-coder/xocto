@@ -1,0 +1,42 @@
+- id: req-initial-shelp-2026-12-24
+  project_slug: shelp
+  level: initial
+  reviewed_at: '2026-12-24T02:39:24Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决终端报错后查文档、试错的负担，旧流程明确；但具体命令与交付未披露，价值判断基于工作流推理。
+    evidence_ids:
+    - ev-452fe2169d39fbf3
+  - gate: consensus
+    status: insufficient
+    reason: 仅有开源发布与少量社区关注，无用户反馈或采用数据，无法判断是否形成使用共识。
+    evidence_ids:
+    - ev-452fe2169d39fbf3
+  - gate: model
+    status: insufficient
+    reason: 开源项目，付费路径未披露；可能来自个人开发者或团队许可，这是判断而非事实。
+    evidence_ids:
+    - ev-452fe2169d39fbf3
+  - gate: truth
+    status: insufficient
+    reason: 未说明命令执行的安全边界与人工确认机制，无法核对交付是否确定发生。
+    evidence_ids:
+    - ev-452fe2169d39fbf3
+  next_validation: 收集 Shelp 仓库 README 与 issue 讨论，核对它实际接收的输入、给出的命令以及是否要求用户确认后执行。
+  market: ''
+  job: 开发者在本地终端执行命令失败时，需要把报错信息变成可执行的修复步骤，同时不把环境交给云端。
+  job_en: When a command fails in a local terminal, a developer needs the error turned into actionable
+    fix steps without handing the environment to the cloud.
+  pain: 报错信息晦涩，开发者要切到浏览器查文档或论坛，再回到终端试错，来回切换且容易贴错命令。
+  pain_en: Error messages are cryptic; developers switch to a browser to search docs or forums, then return
+    to the terminal to retry, losing context and risking wrong commands.
+  current_alternative: 手动搜索文档与论坛、复制报错到通用聊天助手，或凭经验试错。
+  current_alternative_en: Manually searching docs and forums, pasting errors into a general chat assistant,
+    or trial and error from experience.
+  usage_reason: 推断：若 Shelp 能在终端内直接读取报错并给出命令，就省去切到浏览器搜索和复制粘贴这一步，适合离线或算力受限、不愿把环境交给云端的开发者；材料未给出实际使用反馈。
+  usage_reason_en: 'Inference: if Shelp reads the error in-terminal and returns a command, it removes
+    the browser search and copy-paste step, suiting developers who are offline or compute-constrained
+    and reluctant to send environments to the cloud; no user feedback is provided.'

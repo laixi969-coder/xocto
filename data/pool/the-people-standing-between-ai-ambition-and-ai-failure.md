@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMihgFBVV95cUxOeVM0RXAtOG5v
 summary: The People Standing Between AI Ambition and AI Failure TechBullion
 first_seen: '2026-09-07T13:19:14Z'
 last_seen: '2026-09-07T15:53:24Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

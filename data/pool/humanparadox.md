@@ -21,7 +21,7 @@ canonical_url: https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-co
 summary: I do not consent to be governed by AI corporations
 first_seen: '2026-12-23T02:21:10Z'
 last_seen: '2026-12-24T02:39:24Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

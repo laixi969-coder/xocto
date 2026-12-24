@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vUGZ5ejgzWEp1
 summary: 工业AI轻量化落地指南：从模型压缩到边缘部署避开无效智能化 CSDN
 first_seen: '2026-12-24T02:40:11Z'
 last_seen: '2026-12-24T02:40:11Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

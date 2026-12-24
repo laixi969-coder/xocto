@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOFkyQXFQQWJ1
 summary: 'WiseTech (ASX:WTC): ASX 100 Logistics Software Group Turns AI Into a Growth Leg Kalkine Media'
 first_seen: '2026-12-24T02:40:11Z'
 last_seen: '2026-12-24T02:40:11Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

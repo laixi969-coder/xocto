@@ -22,7 +22,7 @@ summary: Air Music Tech Mini Grand; acoustic grand piano instrument for Windows 
   12 presets and built-in reverb, adjustable lid and mic positions. Producers and composers.
 first_seen: '2026-12-24T02:39:28Z'
 last_seen: '2026-12-24T02:39:28Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

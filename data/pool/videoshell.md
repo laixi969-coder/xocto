@@ -21,7 +21,7 @@ canonical_url: https://github.com/ParzivalHack/VideoShell
 summary: turn your terminal session into an MP4 video
 first_seen: '2026-12-24T02:39:24Z'
 last_seen: '2026-12-24T02:39:24Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

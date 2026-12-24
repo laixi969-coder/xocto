@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiXkFVX3lxTFBlYWpCZmlzNW92
 summary: 如何用AI重新理解宠物：赢咖2账号注册深耕宠物智能硬件的底层逻辑与生态布局 体坛
 first_seen: '2026-09-08T03:06:10Z'
 last_seen: '2026-09-10T05:14:03Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

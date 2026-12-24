@@ -2,17 +2,25 @@
 slug: agency
 name: Agency
 builder: bryce2010va
-category: ''
-summary_zh: ''
-inspiration: ''
-summary_en: ''
-inspiration_en: ''
+category: AI + 开发
+summary_zh: Agency 的候选页面只说明它让用户把自有电脑交给代理使用。开发者可能在本地运行编码代理时打开它，让代理读取本机文件并执行操作；具体接收哪些材料、执行哪些动作、交付什么结果以及人工确认环节，现有材料均未说明，流程仍待核验。
+inspiration: 趋势是代理从云端对话走向用户自有电脑上的文件与工具。切入可放在本地代理的权限边界与操作留痕，面向需要让代理处理本机代码库的开发者；现有材料不足以判断其具体卖法。
+summary_en: The Agency candidate page only says it lets users give their own computer to agents. A developer
+  might open it while running a coding agent locally so the agent can read local files and perform actions;
+  the materials do not specify inputs, actions, deliverables, or human confirmation, so the workflow remains
+  unverified.
+inspiration_en: The trend is agents moving from cloud chat into files and tools on users’ own computers.
+  A possible entry is permission boundaries and action logs for local agents, aimed at developers who
+  need agents to work on local codebases; the materials do not establish a specific business model.
 priority_review: false
 project_type: new_application
 industries: []
 industries_en: []
-jobs: []
-jobs_en: []
+jobs:
+- 开发者在本地运行编码代理时，需要让代理访问自己电脑上的文件与工具，并控制其可执行范围
+jobs_en:
+- Developers running coding agents locally need to let agents access files and tools on their own computer
+  while controlling what they can execute
 regions: []
 regions_en: []
 open_source: false
@@ -21,7 +29,7 @@ canonical_url: https://agency.makors.xyz
 summary: give your agents the computer you own
 first_seen: '2026-11-17T04:29:14Z'
 last_seen: '2026-12-24T02:40:04Z'
-status: pending_filter
+status: watching
 sources:
 - hackernews
 - newssearch

@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMikwFBVV95cUxNOHFoRjh1b3Rl
 summary: Pronti – AI Wardrobe Assistant, Outfit Planning & Personalized Shopping Quasa.io
 first_seen: '2026-12-24T02:40:11Z'
 last_seen: '2026-12-24T02:40:11Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1ITnVOZ29zTTlF
 summary: 早报｜微博CEO质疑Claude中文「降智」/蔚来李斌怼折叠方向盘：折叠起来干嘛/B站公布年度弹幕「懂你意思」 爱范儿
 first_seen: '2026-12-24T02:40:11Z'
 last_seen: '2026-12-24T02:40:11Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

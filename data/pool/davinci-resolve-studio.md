@@ -24,7 +24,7 @@ summary: DaVinci Resolve Studio is the commercial edition of Blackmagic Design's
   tools.
 first_seen: '2026-12-24T02:39:28Z'
 last_seen: '2026-12-24T02:39:28Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

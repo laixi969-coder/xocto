@@ -1,0 +1,42 @@
+- id: req-initial-edie-2026-12-24
+  project_slug: edie
+  level: initial
+  reviewed_at: '2026-12-24T02:39:24Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决视频粗剪中时间线操作耗时、非专业用户学习成本高的问题，文字描述可减少重复剪辑步骤，价值结构成立。
+    evidence_ids:
+    - ev-67498e33dd6c15ec
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品定位描述，没有用户评价、采用规模或社区讨论，无法判断创作者是否已形成使用共识。
+    evidence_ids:
+    - ev-67498e33dd6c15ec
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、计费单位或目标客户；可能按订阅或导出量向创作者收费，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-67498e33dd6c15ec
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明代理能处理多长素材、输出是否可编辑以及人工复核环节，剪辑结果能否稳定交付仍待核验。
+    evidence_ids:
+    - ev-67498e33dd6c15ec
+  next_validation: 收集 edie 官方演示或用户案例，核验其处理长素材的剪辑动作、输出格式与人工复核流程。
+  market: ''
+  job: 短视频创作者在整理素材和做粗剪时，用文字描述剪辑意图，让代理完成初版剪辑并交付可继续修改的视频。
+  job_en: Short-video creators organizing footage and making rough cuts describe editing intent in text,
+    letting an agent produce an initial edit as an editable video.
+  pain: 手动在时间线上逐段裁剪、拼接和调整节奏耗时，非专业剪辑者学习成本高，重复粗剪占用创作时间。
+  pain_en: Manually trimming, joining and pacing clips on a timeline is time-consuming; non-professional
+    editors face a steep learning curve, and repetitive rough cuts consume creative time.
+  current_alternative: 用户目前使用剪映、Premiere 等时间线编辑器手动剪辑，或使用模板化自动剪辑工具，但后者对自然语言意图的理解有限。
+  current_alternative_en: Users currently edit manually in timeline tools such as CapCut or Premiere,
+    or use template-based auto-editing tools whose understanding of natural-language intent is limited.
+  usage_reason: 推断：相较逐段手动拖拽时间线，文字描述剪辑意图可减少粗剪阶段的重复操作，让创作者先拿到可修改的初版，因此适合高频产出短视频、缺少专职剪辑师的团队。
+  usage_reason_en: 'Inference: compared with dragging clips on a timeline segment by segment, describing
+    editing intent in text reduces repetitive rough-cut work and gives creators an editable first version,
+    suiting teams producing short videos frequently without dedicated editors.'

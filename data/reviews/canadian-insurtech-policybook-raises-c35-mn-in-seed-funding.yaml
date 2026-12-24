@@ -1,0 +1,43 @@
+- id: req-initial-canadian-insurtech-policybook-raises-c35-mn-in-seed-funding-2026-12-24
+  project_slug: canadian-insurtech-policybook-raises-c35-mn-in-seed-funding
+  level: initial
+  reviewed_at: '2026-12-24T02:40:11Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 仅知公司属保险科技且完成种子轮，未披露产品功能、用户任务与痛点，无法判断其解决什么需求。
+    evidence_ids:
+    - ev-0c4ca398099fb3fd
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：价值关证据不足，且无客户、采用或用户反馈材料。
+    evidence_ids:
+    - ev-0c4ca398099fb3fd
+  - gate: model
+    status: insufficient
+    reason: 未进入：价值关证据不足；融资由 Diagram 领投，但买方与收费路径未披露。
+    evidence_ids:
+    - ev-0c4ca398099fb3fd
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值关证据不足，无法核对交付确定性与人工边界。
+    evidence_ids:
+    - ev-0c4ca398099fb3fd
+  next_validation: PolicyBook 官网的产品说明页或客户案例页，用以确认其服务的保险从业者类型、处理的保单材料与交付结果。
+  market: ''
+  job: 保险经纪或承保人员在处理客户保单与条款文件时，需要核对保障范围并完成报价或续保准备；这是基于公司名称与行业的推断，公开材料未说明其具体任务。
+  job_en: Insurance brokers or underwriters reviewing client policy and clause documents to check coverage
+    and prepare quotes or renewals; inferred from the company name and sector, as public material does
+    not state the task.
+  pain: 公开材料未说明痛点；按行业推断，保单条款核对依赖人工逐条比对，耗时且易漏项。
+  pain_en: Public material states no pain point; by sector inference, clause checking relies on manual
+    line-by-line comparison, which is slow and error-prone.
+  current_alternative: 公开材料未披露现有替代方式；行业常见做法是人工阅读保单或使用通用文档工具。
+  current_alternative_en: Public material discloses no current alternative; common industry practice is
+    manual policy reading or general document tools.
+  usage_reason: 公开材料未提供产品功能或用户反馈，无法说明相较旧做法减少了哪一步负担；仅能推断若其能自动提取条款并标出差异，经纪会在续保核对时选择它。
+  usage_reason_en: Public material provides no product features or user feedback to explain which step
+    it reduces versus old practice; only an inference that brokers would choose it for renewal checks
+    if it auto-extracts clauses and flags differences.

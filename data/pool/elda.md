@@ -21,7 +21,7 @@ canonical_url: https://github.com/otthe/elda
 summary: Erlang with a simpler syntax and a live-reloading shell
 first_seen: '2026-12-24T02:39:24Z'
 last_seen: '2026-12-24T02:39:24Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

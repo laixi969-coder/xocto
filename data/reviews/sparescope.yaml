@@ -1,0 +1,42 @@
+- id: req-initial-sparescope-2026-12-24
+  project_slug: sparescope
+  level: initial
+  reviewed_at: '2026-12-24T02:39:24Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决电路板检查时缺少低成本放大手段的问题，不处理的后果是焊点缺陷难以发现。
+    evidence_ids:
+    - ev-37ac194ca2c0f13b
+  - gate: consensus
+    status: insufficient
+    reason: 只有一句产品定位，没有用户反馈或采用数据，无法判断维修人员是否接受手机成像。
+    evidence_ids:
+    - ev-37ac194ca2c0f13b
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与买方，个人维修者与小批量工厂的付费路径均不明确。
+    evidence_ids:
+    - ev-37ac194ca2c0f13b
+  - gate: truth
+    status: insufficient
+    reason: 未说明成像分辨率、延迟以及是否具备测量或标注能力，交付确定性无法核对。
+    evidence_ids:
+    - ev-37ac194ca2c0f13b
+  next_validation: 收集 SpareScope 官方产品页或演示，确认其成像分辨率、延迟以及是否提供测量或标注功能。
+  market: ''
+  job: 电子维修人员在检查电路板焊点或元件时，需要用闲置手机拍摄并放大查看细节。
+  job_en: Electronics repair technicians need to capture and magnify details with a spare phone when inspecting
+    solder joints or components on a circuit board.
+  pain: 专用显微镜价格高且占地方，用手机直接拍又难以稳定放大和看清细节。
+  pain_en: Dedicated microscopes are expensive and take up space, while shooting directly with a phone
+    makes it hard to magnify steadily and see details clearly.
+  current_alternative: 维修人员通常购买台式显微镜或放大镜，或用手机拍照后放大查看。
+  current_alternative_en: Technicians usually buy a desktop microscope or magnifier, or take phone photos
+    and zoom in afterward.
+  usage_reason: 推断：它把闲置手机变成浏览器里的放大画面，省去购买和摆放专用显微镜的步骤，因此会在预算有限或临时排查时被选择；实际成像质量与稳定性尚无公开证据。
+  usage_reason_en: 'Inference: it turns a spare phone into a magnified view in the browser, removing the
+    need to buy and set up a dedicated microscope, so it would be chosen on a tight budget or for ad-hoc
+    troubleshooting; actual image quality and stability have no public evidence yet.'

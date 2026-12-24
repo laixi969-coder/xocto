@@ -21,7 +21,7 @@ canonical_url: https://vercel.com/changelog/flat-rate-cdn-is-now-ga-for-pro-team
 summary: ''
 first_seen: '2026-09-08T00:00:00Z'
 last_seen: '2026-09-10T05:13:54Z'
-status: pending_filter
+status: rejected
 sources:
 - officialfeeds
 sightings:

@@ -1,0 +1,44 @@
+- id: req-initial-enchanted-llm-2026-12-24
+  project_slug: enchanted-llm
+  level: initial
+  reviewed_at: '2026-12-24T02:39:28Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决本地模型在 Windows 上通过命令行分散管理、切换和对话门槛高的问题，桌面统一入口减少操作步骤，价值结构成立。
+    evidence_ids:
+    - ev-af9431c32839fd14
+  - gate: consensus
+    status: insufficient
+    reason: 仓库有 81 星但无开放议题，缺少用户评价或采用案例，尚不能判断开发者是否持续使用。
+    evidence_ids:
+    - ev-af9431c32839fd14
+  - gate: model
+    status: insufficient
+    reason: 开源桌面应用未披露定价或付费路径；可能由个人开发者免费使用或企业按支持服务付费，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-af9431c32839fd14
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明模型管理范围、对话数据是否留在本地以及失败处理方式，交付确定性和隐私边界仍待核验。
+    evidence_ids:
+    - ev-af9431c32839fd14
+  next_validation: 收集该仓库的 issue、讨论或发布说明，核验其模型管理范围、本地数据边界与真实使用反馈。
+  market: ''
+  job: 在 Windows 上运行本地模型的开发者在需要对话或切换模型时，通过桌面窗口连接 Ollama，管理聊天模型并完成对话。
+  job_en: Developers running local models on Windows connect to Ollama through a desktop window, manage
+    chat models and hold conversations when they need to chat or switch models.
+  pain: 本地模型通常通过命令行或分散工具管理，切换模型和发起对话需要在多个界面间操作，对不熟悉命令行的用户门槛较高。
+  pain_en: Local models are usually managed through command lines or scattered tools, so switching models
+    and starting chats requires moving among interfaces, raising the barrier for users unfamiliar with
+    the CLI.
+  current_alternative: 用户目前使用 Ollama 命令行、终端脚本或通用聊天客户端手动配置本地模型。
+  current_alternative_en: Users currently use the Ollama command line, terminal scripts or generic chat
+    clients to configure local models manually.
+  usage_reason: 推断：相较在命令行中逐个启动和切换模型，桌面窗口把连接 Ollama、管理模型和对话放在同一界面，减少配置与切换步骤，因此适合希望本地运行但不愿频繁使用命令行的 Windows
+    开发者。
+  usage_reason_en: 'Inference: compared with starting and switching models one by one in the command line,
+    a desktop window puts Ollama connection, model management and chat in one interface, reducing configuration
+    and switching steps, suiting Windows developers who want local models without frequent CLI use.'

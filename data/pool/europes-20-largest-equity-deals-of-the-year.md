@@ -21,7 +21,7 @@ canonical_url: https://sifted.eu/articles/europe-20-largest-equity-deals-2026
 summary: ''
 first_seen: '2026-12-24T02:40:04Z'
 last_seen: '2026-12-24T02:40:04Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

@@ -33,7 +33,7 @@ summary: After his son’s death, Armando Ramírez received a call from the San 
   a direct line of sight to the spot where 28-year-old
 first_seen: '2026-12-24T02:40:04Z'
 last_seen: '2026-12-24T02:40:04Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

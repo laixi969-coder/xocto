@@ -1,0 +1,43 @@
+- id: req-initial-agent-e-2026-12-24
+  project_slug: agent-e
+  level: initial
+  reviewed_at: '2026-12-24T02:39:28Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决重复桌面操作需人工守候、逐步点击和跨应用切换的问题，旧流程明确，结构上成立。
+    evidence_ids:
+    - ev-88fd048e9430997d
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 78 个星标，缺少用户反馈、案例或持续使用证据，无法判断采用共识。
+    evidence_ids:
+    - ev-88fd048e9430997d
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价、付费路径或商业交付方式，买方与收入模式尚不明确。
+    evidence_ids:
+    - ev-88fd048e9430997d
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明代理执行失败、权限边界和人工确认机制，确定性交付仍待核验。
+    evidence_ids:
+    - ev-88fd048e9430997d
+  next_validation: 收集 agent-e 仓库的 issue、讨论或演示记录，核验其桌面任务执行成功率、失败处理和人工确认机制。
+  market: ''
+  job: Windows 办公人员需要在固定时间或重复场景下操作多个桌面应用，完成导出、录入或批处理任务。
+  job_en: Windows office workers need to operate multiple desktop applications at fixed times or in repeated
+    scenarios to complete export, data-entry, or batch tasks.
+  pain: 重复桌面操作需要人工守候和逐步点击，脚本维护成本高，跨应用切换容易漏步。
+  pain_en: Repeated desktop operations require manual waiting and step-by-step clicking; scripts are costly
+    to maintain, and switching between applications easily causes missed steps.
+  current_alternative: 用户目前依赖手工操作、Windows 任务计划程序配合脚本，或传统 RPA 工具。
+  current_alternative_en: Users currently rely on manual operations, Windows Task Scheduler with scripts,
+    or traditional RPA tools.
+  usage_reason: 推断：相较手工逐步操作，agent-e 把调度、脚本和应用控制合并到一次任务配置中，减少守候和重复点击；需要稳定执行重复桌面任务的用户会因此选择它，但可靠性尚未由公开材料证明。
+  usage_reason_en: 'Inference: compared with manual step-by-step operation, agent-e combines scheduling,
+    scripts, and app control in one task configuration, reducing waiting and repeated clicking. Users
+    needing reliable recurring desktop tasks would choose it, but reliability is not yet shown by public
+    materials.'

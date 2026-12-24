@@ -1,6 +1,6 @@
 ---
 slug: palo-alto-networks拟收购terra-security布局ai攻击测试
-name: Palo Alto Networks拟收购Terra Security，布局AI攻击测试
+name: Palo Alto Networks
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMimgFBVV95cUxNTHlsUnIzTmJq
 summary: Palo Alto Networks拟收购Terra Security，布局AI攻击测试 Unite.AI
 first_seen: '2026-12-24T02:40:11Z'
 last_seen: '2026-12-24T02:40:11Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# Palo Alto Networks拟收购Terra Security，布局AI攻击测试
+# Palo Alto Networks
 
 Palo Alto Networks拟收购Terra Security，布局AI攻击测试 Unite.AI
 

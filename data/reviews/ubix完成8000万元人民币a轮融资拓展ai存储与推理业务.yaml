@@ -1,0 +1,43 @@
+- id: req-initial-ubix完成8000万元人民币a轮融资拓展ai存储与推理业务-2026-12-24
+  project_slug: ubix完成8000万元人民币a轮融资拓展ai存储与推理业务
+  level: initial
+  reviewed_at: '2026-12-24T02:40:11Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它解决企业部署 AI 推理时的存储与算力供给问题，但材料未说明具体工作流、交付物与不采用的后果，痛点强度无法判断。
+    evidence_ids:
+    - ev-497c0a6ec5bc9503
+  - gate: consensus
+    status: insufficient
+    reason: 仅有融资消息，没有客户采用、部署案例或公开使用数据，无法判断市场是否已形成共识。
+    evidence_ids:
+    - ev-497c0a6ec5bc9503
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、计费方式与买方类型，无法判断收入来自企业采购、云服务还是硬件销售。
+    evidence_ids:
+    - ev-497c0a6ec5bc9503
+  - gate: truth
+    status: insufficient
+    reason: 未说明产品形态、部署方式与安全边界，无法核对承诺能否确定性交付。
+    evidence_ids:
+    - ev-497c0a6ec5bc9503
+  next_validation: 收集 UBIX 官方产品页或客户案例，确认其存储与推理产品的具体形态、部署方式与计费方式。
+  market: ''
+  job: 企业 IT 团队在部署大模型推理时，需要为模型权重、向量数据和推理请求准备存储与算力，并保证推理服务的稳定交付。
+  job_en: Enterprise IT teams deploying LLM inference must provision storage and compute for model weights,
+    vector data and inference requests while keeping inference delivery stable.
+  pain: 推理阶段的存储容量、带宽和成本往往与训练阶段不同，企业若沿用通用云存储或自建方案，可能面临成本高、扩容慢或数据合规受限的问题。
+  pain_en: Storage capacity, bandwidth and cost at inference time differ from training; enterprises using
+    generic cloud storage or self-built setups may face high cost, slow scaling or data-residency constraints.
+  current_alternative: 企业通常使用公有云对象存储与 GPU 实例、自建服务器或采购存储厂商的通用方案来承载推理。
+  current_alternative_en: Public materials do not yet show how users complete this job today or what they
+    replace.
+  usage_reason: 推断：若 UBIX 能针对推理负载优化存储与算力配比，企业可减少自行调优存储与推理集群的工程负担；但现有材料未说明其具体动作与可核对结果，选择理由尚不成立。
+  usage_reason_en: 'Inference: if UBIX optimizes storage-to-compute ratios for inference workloads, enterprises
+    could reduce the engineering burden of tuning storage and inference clusters themselves; however,
+    the material does not describe concrete actions or verifiable outcomes, so the reason to choose it
+    is not yet established.'

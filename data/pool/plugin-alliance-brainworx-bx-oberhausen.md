@@ -22,7 +22,7 @@ summary: For mixing engineers, Plugin Alliance Brainworx bx Oberhausen is the Wi
   a vintage German tube compressor and EQ for bus and master processing.
 first_seen: '2026-12-24T02:39:28Z'
 last_seen: '2026-12-24T02:39:28Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

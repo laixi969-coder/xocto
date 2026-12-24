@@ -21,7 +21,7 @@ canonical_url: https://devin.ai/blog/neon-vs-opus
 summary: we measured what benchmarks can't tell you
 first_seen: '2026-12-24T02:39:24Z'
 last_seen: '2026-12-24T02:39:24Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

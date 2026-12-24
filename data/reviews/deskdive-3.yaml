@@ -1,0 +1,45 @@
+- id: req-initial-deskdive-3-2026-12-24
+  project_slug: deskdive-3
+  level: initial
+  reviewed_at: '2026-12-24T02:39:28Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者调试本地界面时反复截图、复制上下文和手工点击的负担，旧工作流明确，结构上成立。
+    evidence_ids:
+    - ev-0f5e103b579b2bf6
+  - gate: consensus
+    status: insufficient
+    reason: 仓库关注度较高，但缺少用户反馈、客户案例或持续使用证据，不能据此确认采用动机。
+    evidence_ids:
+    - ev-0f5e103b579b2bf6
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价、付费路径或商业交付方式，买方与收入模式尚不明确。
+    evidence_ids:
+    - ev-0f5e103b579b2bf6
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明接管操作的人工确认、权限边界和失败处理，交付确定性仍需核验。
+    evidence_ids:
+    - ev-0f5e103b579b2bf6
+  next_validation: 收集 DeskDive 官方文档或仓库 issue 中关于屏幕接管权限、人工确认和失败处理的说明。
+  market: ''
+  job: 开发者在本地调试跨平台应用时，需要让模型读取当前界面并执行点击或输入，以完成界面检查、复现问题或自动化操作。
+  job_en: Developers debugging cross-platform applications locally need a model to read the current interface
+    and perform clicks or input to complete UI checks, reproduce issues, or automate operations.
+  pain: 旧做法依赖人工截图、复制报错和逐步点击，跨平台环境还要分别配置捕获与自动化工具，调试步骤容易重复且难以交给模型连续执行。
+  pain_en: The old approach relies on manual screenshots, copying errors, and step-by-step clicking; cross-platform
+    environments also require separate capture and automation setups, making debugging repetitive and
+    hard to hand to a model for continuous execution.
+  current_alternative: 开发者通常使用系统截图、浏览器或桌面自动化脚本，以及分别接入模型的本地工具；这些方式需要人工拼接上下文和操作步骤。
+  current_alternative_en: Developers typically use system screenshots, browser or desktop automation scripts,
+    and separate local tools connected to models; these require manually stitching together context and
+    actions.
+  usage_reason: 推断：DeskDive 把屏幕捕获、模型调用和接管操作放在同一本地工具中，减少开发者在截图、粘贴上下文和切换自动化脚本之间的步骤；需要跨平台调试且重视本地数据不外传的开发者更可能选择它。
+  usage_reason_en: 'Inference: DeskDive combines screen capture, model calls, and takeover actions in
+    one local tool, reducing steps spent taking screenshots, pasting context, and switching automation
+    scripts; developers doing cross-platform debugging who value keeping data local are more likely to
+    choose it.'

@@ -22,7 +22,7 @@ summary: Deepseek CLI is a command-line client that sends prompts to the DeepSee
   responses directly in your terminal.
 first_seen: '2026-12-24T02:39:28Z'
 last_seen: '2026-12-24T02:39:28Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

@@ -22,7 +22,7 @@ summary: For mixing engineers, Plugin Alliance Brainworx bx Digital V3 is the Wi
   a stereo master into M/S bands for tonal and stereo balance.
 first_seen: '2026-12-24T02:39:28Z'
 last_seen: '2026-12-24T02:39:28Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

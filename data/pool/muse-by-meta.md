@@ -3,28 +3,30 @@ slug: muse-by-meta
 name: Meta Muse
 builder: Meta
 category: 通用助手
-summary_zh: 个人用户在邮件堆积、需要订位购物或安排日程时打开 Meta Muse，把目标或任务交给代理，由它整理邮件、管理日历、预订、购物并制定健身计划；页面未说明代理具体调用哪些账户、是否需要逐步确认，以及最终交付如何核验，具体流程仍待核验。
-inspiration: 趋势：大厂把通用助手从问答推进到代用户执行邮件、日历、预订等跨应用任务，竞争焦点转向账户接入与执行确认。切入：不与 Meta 正面争夺通用入口，可从单一高摩擦流程切入，例如小商家或自由职业者的预约与改期，按完成的预约收费，并保留人工确认环节。
-summary_en: When email piles up or a user needs a booking, purchase or schedule arranged, they open Meta
-  Muse and hand it a goal or task; the agent sorts email, manages calendars, books, shops and builds fitness
-  plans. The page does not say which accounts it connects to, whether each step needs confirmation, or
-  how results are verified, so the concrete workflow remains to be checked.
-inspiration_en: 'Trend: large platforms are moving general assistants from answering questions to executing
-  cross-app tasks such as email, calendars and bookings, so competition shifts to account access and execution
-  confirmation. Entry: rather than fight Meta for the general entry point, start with one high-friction
-  flow, such as appointment booking and rescheduling for small businesses or freelancers, charging per
-  completed booking and keeping a human confirmation step.'
+summary_zh: Meta Muse 是 Meta 推出的个人 AI 助手，用户可在日常任务中打开它处理信息并发起操作。2026年12月23日 Coinbase 为其上线连接器，使 Muse 可接入
+  Coinbase 账户相关操作；具体可执行动作、权限范围和人工确认流程仍待核验。
+inspiration: 趋势是通用助手正从回答问题转向通过连接器执行账户操作。切入可放在金融账户操作中的权限分级、交易前确认和可审计记录，而不是再做一个通用聊天入口；Meta 与 Coinbase 的具体收费和分成尚未披露。
+summary_en: Meta Muse is Meta's personal AI assistant for handling information and initiating actions
+  in everyday tasks. On December 23, 2026, Coinbase launched a connector for Muse, enabling access to
+  Coinbase account-related actions; the exact actions, permission scope, and human confirmation flow remain
+  unverified.
+inspiration_en: The trend is general assistants moving from answering questions to executing account actions
+  through connectors. A startup angle is permission tiers, pre-transaction confirmation, and auditable
+  records for financial account actions, rather than another general chat entry; Meta and Coinbase pricing
+  and revenue sharing are undisclosed.
 priority_review: true
 project_type: new_application
-industries: []
-industries_en: []
+industries:
+- 金融服务
+- 加密资产
+industries_en:
+- Financial Services
+- Crypto Assets
 jobs:
-- 个人用户在收到大量邮件或需要安排日程时，让代理整理邮件、管理日历并完成预订或购物任务
-- 个人用户在制定健身计划时，让代理根据目标生成计划
+- 个人用户在管理 Coinbase 账户时，通过 Muse 查询或发起账户相关操作，并完成需要确认的交易或信息任务
 jobs_en:
-- Individual users with crowded inboxes or scheduling needs ask the agent to sort email, manage calendars
-  and complete booking or shopping tasks
-- Individual users setting fitness goals ask the agent to generate a plan
+- Individual users managing a Coinbase account use Muse to query or initiate account-related actions and
+  complete transactions or information tasks that require confirmation
 regions: []
 regions_en: []
 open_source: false
@@ -33,7 +35,7 @@ canonical_url: https://muse.ai
 summary: Your personal AI agent that gets things done
 first_seen: '2026-09-10T05:13:24Z'
 last_seen: '2026-12-24T02:40:11Z'
-status: pending_filter
+status: watching
 sources:
 - producthunt
 - marketfeeds

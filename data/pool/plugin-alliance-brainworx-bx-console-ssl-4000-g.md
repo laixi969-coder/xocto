@@ -22,7 +22,7 @@ summary: Brainworx bx Console SSL 4000 G is an audio plugin that emulates the SS
   channel strip for tracking and mixing sessions.
 first_seen: '2026-12-24T02:39:28Z'
 last_seen: '2026-12-24T02:39:28Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

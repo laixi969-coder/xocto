@@ -1,6 +1,6 @@
 ---
 slug: introducing-flat-rate-cdn
-name: Introducing Flat Rate CDN
+name: Vercel
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://vercel.com/blog/introducing-flat-rate-cdn
 summary: ''
 first_seen: '2026-09-08T04:00:00Z'
 last_seen: '2026-09-10T05:13:54Z'
-status: pending_filter
+status: rejected
 sources:
 - officialfeeds
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# Introducing Flat Rate CDN
+# Vercel
 
 _（源没给简介）_
 

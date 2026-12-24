@@ -22,7 +22,7 @@ summary: Eightco Holdings Inc. Updates Strategic Exposure Across AI, Digital Ide
   Yellow.com
 first_seen: '2026-09-07T11:53:08Z'
 last_seen: '2026-09-10T05:14:03Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

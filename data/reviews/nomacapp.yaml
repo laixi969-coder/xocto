@@ -1,0 +1,43 @@
+- id: req-initial-nomacapp-2026-12-24
+  project_slug: nomacapp
+  level: initial
+  reviewed_at: '2026-09-07T15:52:45Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决代理改完 iOS 代码后仍需人工打包验证的断点，痛点在于构建依赖 Mac 环境，结构上成立。
+    evidence_ids:
+    - ev-f2701bd7cb94e43e
+  - gate: consensus
+    status: insufficient
+    reason: 仅有社区提及且互动很少，没有用户反馈或采用数据，尚不能判断开发者是否形成使用共识。
+    evidence_ids:
+    - ev-f2701bd7cb94e43e
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与计费方式；推断可能向 iOS 团队按构建次数或流水线时长收费，但这是判断而非事实。
+    evidence_ids:
+    - ev-f2701bd7cb94e43e
+  - gate: truth
+    status: insufficient
+    reason: 签名、分发渠道与代理触发后的失败处理是否可靠，公开材料未说明。
+    evidence_ids:
+    - ev-f2701bd7cb94e43e
+  next_validation: 收集 NoMac.App 官方文档中的构建环境、签名与分发说明，以核验流水线能否确定性交付。
+  market: ''
+  job: iOS 开发团队在 AI 代理修改代码后，需要构建、签名并分发应用，以确认改动可以打包上线。
+  job_en: After an AI agent edits code, iOS teams need to build, sign and distribute the app to confirm
+    the change can be packaged and shipped.
+  pain: iOS 构建依赖 Mac 环境，代理改完代码后仍需人工在本地或自建机器上打包验证，流程断点明显。
+  pain_en: iOS builds depend on a Mac environment, so after an agent edits code a person still has to
+    package and verify locally or on a self-hosted machine, creating a clear break in the flow.
+  current_alternative: 自建 Mac 构建机、使用通用持续集成服务，或由开发者在本地 Xcode 手动打包。
+  current_alternative_en: Self-hosted Mac build machines, general CI services, or developers manually
+    packaging in local Xcode.
+  usage_reason: 推断：相较自建 Mac 或手动打包，产品让 AI 代理直接触发 iOS 流水线，减少代理改完代码后人工切换到构建环境的步骤，因此使用代理开发且缺少构建机的团队会在提交改动后选择它。
+  usage_reason_en: 'Inference: compared with self-hosted Macs or manual packaging, the product lets AI
+    agents trigger the iOS pipeline directly, removing the step of switching to a build environment after
+    an agent edits code, so teams using agent development without build machines would choose it after
+    submitting changes.'

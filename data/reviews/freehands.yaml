@@ -1,0 +1,42 @@
+- id: req-initial-freehands-2026-12-24
+  project_slug: freehands
+  level: initial
+  reviewed_at: '2026-12-24T02:39:24Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者在本地终端运行编码代理时接入模型并控制可执行动作的需求，痛点具体，旧替代是自写脚本或IDE内置代理。
+    evidence_ids:
+    - ev-0430c6aecb02c563
+  - gate: consensus
+    status: insufficient
+    reason: 仅有社区讨论的少量关注，缺少用户反馈或持续使用证据，无法判断是否形成稳定采用。
+    evidence_ids:
+    - ev-0430c6aecb02c563
+  - gate: model
+    status: insufficient
+    reason: 开源项目，未见定价或付费路径；可能的买方是开发者或团队，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-0430c6aecb02c563
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明权限边界、命令执行的安全限制与人工确认环节，交付确定性仍待核验。
+    evidence_ids:
+    - ev-0430c6aecb02c563
+  next_validation: 收集该仓库的README与issue讨论，核验其权限控制、命令执行边界及是否有用户报告实际使用。
+  market: ''
+  job: 开发者在本地终端运行编码代理时，需要把模型接入代码模式并控制其可执行动作，以完成代码修改与命令执行任务。
+  job_en: Developers running coding agents in a local terminal need to connect models to code modes and
+    control executable actions to complete code edits and command execution.
+  pain: 编码代理要读写代码库并执行命令，直接放开权限有误改风险，手工在IDE与终端间搬运上下文又打断任务。
+  pain_en: Coding agents must read and write the codebase and run commands; granting full permissions
+    risks unintended edits, while manually moving context between IDE and terminal interrupts the task.
+  current_alternative: 开发者目前用IDE内置代理、命令行工具或自写脚本拼接模型与终端，权限和上下文需自行管理。
+  current_alternative_en: Developers currently use built-in IDE agents, command-line tools or self-written
+    scripts to wire models to the terminal, managing permissions and context themselves.
+  usage_reason: 推断：相较自写脚本，它把模型接入、代码模式与命令执行收进一个轻量运行器，减少每次手工拼接调用和切换工具的步骤，因此需要本地可控编码代理的开发者会尝试它。
+  usage_reason_en: 'Inference: compared with self-written scripts, it folds model access, code modes and
+    command execution into one lightweight runner, cutting manual wiring and tool switching, so developers
+    wanting a locally controlled coding agent will try it.'

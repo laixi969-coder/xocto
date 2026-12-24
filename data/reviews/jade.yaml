@@ -1,0 +1,42 @@
+- id: req-initial-jade-2026-12-24
+  project_slug: jade
+  level: initial
+  reviewed_at: '2026-12-24T02:39:24Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 AI 代理与本地 Markdown 文件之间的复制粘贴和改动追踪问题，旧做法明确，交付物是本地文件。
+    evidence_ids:
+    - ev-35aeae55df51dc93
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 16 个赞和 7 条评论的社区讨论，缺少用户反馈或采用数据，共识尚未形成。
+    evidence_ids:
+    - ev-35aeae55df51dc93
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露付费路径，可能靠托管或企业支持收费，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-35aeae55df51dc93
+  - gate: truth
+    status: insufficient
+    reason: 未说明代理改动的安全边界、冲突处理与人工确认机制，交付确定性尚不清楚。
+    evidence_ids:
+    - ev-35aeae55df51dc93
+  next_validation: 收集 Jade 仓库的 README、issue 或讨论，核验 AI 代理读写本地 Markdown 的具体流程、冲突处理与人工确认机制。
+  market: ''
+  job: 开发者在本地维护 Markdown 笔记或文档时，让 AI 代理读取并修改同一批文件，同时保留本地存储与版本控制。
+  job_en: Developers maintaining local Markdown notes or docs let AI agents read and edit the same files
+    while keeping local storage and version control.
+  pain: AI 代理通常在云端对话中生成内容，用户需要手动复制回本地文件，且难以追踪代理改了哪些内容。
+  pain_en: AI agents usually generate content in cloud chat, forcing users to copy it back into local
+    files and making it hard to track what the agent changed.
+  current_alternative: 在聊天窗口生成内容后手动粘贴到本地 Markdown 文件，或用脚本让代理直接改文件但缺少统一工作区。
+  current_alternative_en: Generating content in a chat window and pasting it into local Markdown files
+    by hand, or scripting agents to edit files without a unified workspace.
+  usage_reason: 推断：相较聊天后手动复制，它让代理直接在同一本地工作区读写 Markdown，减少复制粘贴并保留文件变更记录，适合重视本地数据与可审计改动的开发者。
+  usage_reason_en: 'Inference: compared with copying from chat, it lets agents read and write Markdown
+    in the same local workspace, reducing copy-paste and preserving change history for developers who
+    value local data and auditable edits.'

@@ -1,0 +1,43 @@
+- id: req-initial-supabase-vector-2026-12-24
+  project_slug: supabase-vector
+  level: initial
+  reviewed_at: '2026-12-24T02:39:28Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 AI 应用开发者把嵌入存入数据库并按相似度与元数据检索的需求，痛点在于手写索引与混合查询易错；属工作流推理。
+    evidence_ids:
+    - ev-72d556446e55249a
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 79 个星标，无用户评价、案例或采用数据，无法判断开发者是否认可其封装价值。
+    evidence_ids:
+    - ev-72d556446e55249a
+  - gate: model
+    status: insufficient
+    reason: 开源项目，付费路径未披露；可能靠托管服务或支持收费，但这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-72d556446e55249a
+  - gate: truth
+    status: insufficient
+    reason: 未核验其与 Supabase 官方 pgvector 的关系、是否只是薄封装，以及检索结果是否可靠。
+    evidence_ids:
+    - ev-72d556446e55249a
+  next_validation: 查看该仓库的 README 与代码，确认它相对 Supabase 官方 pgvector 新增了哪些封装，以及是否有可复现的混合查询示例。
+  market: ''
+  job: AI 应用开发者在构建检索增强生成应用时，需要把文档嵌入存入数据库，并按相似度与元数据条件检索出相关片段供模型使用。
+  job_en: AI application developers building retrieval-augmented generation apps need to store document
+    embeddings and retrieve relevant chunks by similarity and metadata filters for the model.
+  pain: 自建向量检索要处理索引、过滤与混合查询的组合，直接手写 SQL 容易出错且难以复用；这是工作流推理，公开材料未提供用户抱怨。
+  pain_en: Building vector retrieval by hand means handling indexing, filtering and hybrid queries together;
+    raw SQL is error-prone and hard to reuse. This is workflow inference; public materials provide no
+    user complaints.
+  current_alternative: 开发者通常直接使用 Supabase 官方 pgvector 扩展、手写 SQL，或改用 Pinecone、Weaviate 等独立向量数据库。
+  current_alternative_en: Developers typically use Supabase's official pgvector extension with hand-written
+    SQL, or switch to standalone vector databases such as Pinecone or Weaviate.
+  usage_reason: 推断：若该工具包把索引、元数据过滤与混合查询封装成可复用接口，开发者可省去手写和调试 SQL 的步骤，在已用 Postgres 的团队中更可能被选择；但封装质量与是否优于官方扩展尚未核验。
+  usage_reason_en: 'Inference: if the toolkit packages indexing, metadata filtering and hybrid queries
+    into reusable interfaces, developers skip writing and debugging SQL, making it more likely to be chosen
+    by teams already on Postgres; packaging quality versus the official extension is unverified.'

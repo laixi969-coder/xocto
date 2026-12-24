@@ -22,7 +22,7 @@ summary: For developers using AI coding agents, Cursor Rules is the rules file c
   project conventions and constraints for consistent agent output.
 first_seen: '2026-12-24T02:39:28Z'
 last_seen: '2026-12-24T02:39:28Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

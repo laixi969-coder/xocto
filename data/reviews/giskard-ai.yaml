@@ -1,0 +1,42 @@
+- id: req-initial-giskard-ai-2026-12-24
+  project_slug: giskard-ai
+  level: initial
+  reviewed_at: '2026-12-24T02:39:28Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决模型部署前偏差、性能问题和安全漏洞难以系统发现的问题，团队需要可重复的扫描结果来决定是否上线；这是工作流推理。
+    evidence_ids:
+    - ev-43a008581875e1c7
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有产品说明和 79 个星标，没有客户案例、用户反馈或持续使用证据，无法判断团队是否已把它纳入部署流程。
+    evidence_ids:
+    - ev-43a008581875e1c7
+  - gate: model
+    status: insufficient
+    reason: 材料未披露定价、付费客户或收入路径；开源项目可能通过托管服务或企业版收费，但这是推断，不是已验证事实。
+    evidence_ids:
+    - ev-43a008581875e1c7
+  - gate: truth
+    status: insufficient
+    reason: 扫描偏差、性能和安全漏洞的交付方式在说明中有提及，但缺少可复现实测、报告样例或部署文档，无法确认结果是否稳定可核对。
+    evidence_ids:
+    - ev-43a008581875e1c7
+  next_validation: 收集 Giskard AI 官方仓库的 README、扫描报告样例或可复现实测，核验其偏差与安全扫描的交付结果。
+  market: ''
+  job: 机器学习团队在模型部署前用测试数据扫描偏差、性能问题和安全漏洞，并据此决定是否上线或修复。
+  job_en: Machine learning teams scan models for bias, performance issues, and security vulnerabilities
+    with test data before deployment, and use the results to decide whether to launch or fix.
+  pain: 模型偏差、性能退化和安全漏洞往往在上线后才暴露，人工抽查难以覆盖，团队缺少可重复的部署前检查。
+  pain_en: Model bias, performance degradation, and security vulnerabilities often surface after launch;
+    manual spot checks are hard to scale, and teams lack repeatable pre-deployment checks.
+  current_alternative: 团队通常用离线评估脚本、人工抽样测试或通用安全扫描工具分别检查，结果分散且难以形成统一报告。
+  current_alternative_en: Teams typically use offline evaluation scripts, manual sample testing, or generic
+    security scanners separately, leaving results fragmented and hard to consolidate into one report.
+  usage_reason: 相较分散的脚本和人工抽查，Giskard AI 把偏差、性能和安全扫描放在同一流程中，让团队在部署前拿到集中问题清单；推断需要向业务或合规方说明模型风险的团队会因此选择它。
+  usage_reason_en: Compared with fragmented scripts and manual spot checks, Giskard AI puts bias, performance,
+    and security scans in one workflow so teams get a consolidated issue list before deployment; by inference,
+    teams that must explain model risk to business or compliance stakeholders would choose it.

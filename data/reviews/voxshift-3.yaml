@@ -1,0 +1,44 @@
+- id: req-initial-voxshift-3-2026-12-24
+  project_slug: voxshift-3
+  level: initial
+  reviewed_at: '2026-12-24T02:39:28Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决实时变声和本地声音克隆需求，痛点明确：云端订阅有延迟与隐私顾虑，专业软件配置门槛高；虚拟麦克风可直接接入常用语音软件。
+    evidence_ids:
+    - ev-79b7354fe81635b8
+  - gate: consensus
+    status: insufficient
+    reason: 仓库有 124 个星标和 19 个分叉，说明有开发者关注，但没有用户评价、下载量或持续使用证据，无法判断普通玩家和主播是否采用。
+    evidence_ids:
+    - ev-79b7354fe81635b8
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价、付费路径或商业主体；可能的收入来自音色包、托管部署或企业授权，但这是推断，不是已验证事实。
+    evidence_ids:
+    - ev-79b7354fe81635b8
+  - gate: truth
+    status: insufficient
+    reason: 约 30 毫秒延迟、10 分钟克隆和 250 多个音色均为项目自述，缺少可复现实测、音质样本和长期稳定性证据；声音克隆还涉及授权与滥用边界。
+    evidence_ids:
+    - ev-79b7354fe81635b8
+  next_validation: 收集仓库的 issue、讨论和 release 说明，核验实时延迟、克隆音质、虚拟麦克风兼容性以及声音授权与滥用防护的实际反馈。
+  market: ''
+  job: 主播、游戏玩家或配音者在 Discord、游戏语音或直播中需要改变声音时，用虚拟麦克风把实时语音转换成目标音色并播放音效。
+  job_en: Streamers, gamers or voice actors who need to change their voice in Discord, game chat or live
+    streams use a virtual microphone to convert live speech into a target voice and trigger sound effects.
+  pain: 实时变声和声音克隆过去依赖云端订阅服务或专业音频软件，存在延迟、隐私顾虑和配置门槛；用户希望本地完成并直接接入常用语音软件。
+  pain_en: Real-time voice changing and voice cloning have relied on cloud subscriptions or professional
+    audio software, with latency, privacy concerns and setup friction; users want local processing that
+    plugs directly into common voice software.
+  current_alternative: Voicemod 等云端或订阅制变声器、专业音频软件加虚拟声卡，或直接使用原声。
+  current_alternative_en: Cloud or subscription voice changers such as Voicemod, professional audio software
+    with a virtual sound card, or simply using one's natural voice.
+  usage_reason: 推断：相较云端订阅变声器，voxshift 用本地克隆和约 30 毫秒延迟的实时转换，减少上传语音的隐私顾虑和订阅成本，并可通过虚拟麦克风直接进入 Discord 或游戏；需要本地隐私和低延迟的玩家与主播会因此选择它。
+  usage_reason_en: 'Inference: compared with cloud subscription voice changers, voxshift uses local cloning
+    and about 30 ms real-time conversion to reduce privacy concerns from uploading voice and subscription
+    costs, and routes output through a virtual microphone into Discord or games; gamers and streamers
+    needing local privacy and low latency would choose it.'

@@ -1,0 +1,42 @@
+- id: req-initial-things-mcp-2026-12-24
+  project_slug: things-mcp
+  level: initial
+  reviewed_at: '2026-12-24T02:39:24Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决待办堆积时逐条归类、拆分和排期的负担，旧做法是手动编辑或复制到聊天助手再录入，结构上成立。
+    evidence_ids:
+    - ev-2073205fd4d218d2
+  - gate: consensus
+    status: insufficient
+    reason: 仅有发布说明，未见用户评价或采用数据，无法判断是否形成使用共识。
+    evidence_ids:
+    - ev-2073205fd4d218d2
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与付费路径，可能由个人订阅或工具方收费，属判断而非事实。
+    evidence_ids:
+    - ev-2073205fd4d218d2
+  - gate: truth
+    status: insufficient
+    reason: 未说明 AI 可执行的动作边界与人工确认环节，交付确定性待核验。
+    evidence_ids:
+    - ev-2073205fd4d218d2
+  next_validation: 收集 Things MCP 的官方说明或仓库文档，确认其可执行的任务动作范围与是否需要用户逐条确认。
+  market: ''
+  job: 个人用户在 Things 收件箱堆积零散待办或会议记录时，让 AI 助手读取并整理任务，完成归类、拆分与排期，拿到可执行的清单。
+  job_en: An individual with a cluttered Things inbox or scattered meeting notes asks an AI assistant
+    to read and organize tasks, classifying, splitting and scheduling them into an actionable list.
+  pain: 待办越积越多时，手动逐条归类、拆分和排期耗时且容易拖延，清单本身变成负担。
+  pain_en: As to-dos accumulate, manually classifying, splitting and scheduling each item is slow and
+    easy to postpone, so the list itself becomes a burden.
+  current_alternative: 用户目前手动在 Things 中逐条编辑，或把内容复制到通用聊天助手生成清单后再手工录入。
+  current_alternative_en: Users currently edit items one by one in Things, or paste content into a general
+    chat assistant and then manually re-enter the resulting list.
+  usage_reason: 推断：相较手动逐条编辑或复制粘贴，它让 AI 助手直接读写 Things 中的任务，省去把整理结果重新录入的一步，因此重度使用 Things 且清单常堆积的用户会在整理时选择它。
+  usage_reason_en: 'Inference: compared with manual editing or copy-paste, it lets the assistant read
+    and write tasks directly in Things, removing the step of re-entering the organized result, so heavy
+    Things users with backlogged lists would choose it when tidying up.'

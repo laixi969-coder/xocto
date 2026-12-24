@@ -21,7 +21,7 @@ canonical_url: https://vercel.com/blog/how-we-built-vercel-racing-club
 summary: ''
 first_seen: '2026-12-24T02:40:00Z'
 last_seen: '2026-12-24T02:40:00Z'
-status: pending_filter
+status: rejected
 sources:
 - officialfeeds
 sightings:

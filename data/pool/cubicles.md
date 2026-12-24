@@ -22,7 +22,7 @@ summary: A little web game that I designed 15 years ago (...) but finally got to
   (sigh). Heavily inspired by Yoshi&#x27;s Cookie, for those who remember.
 first_seen: '2026-12-24T02:39:24Z'
 last_seen: '2026-12-24T02:39:24Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

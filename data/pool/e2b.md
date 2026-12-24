@@ -21,7 +21,7 @@ canonical_url: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sand
 summary: Firecracker vs. GVisor for AI Agent Sandboxes
 first_seen: '2026-12-24T02:39:24Z'
 last_seen: '2026-12-24T02:39:24Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

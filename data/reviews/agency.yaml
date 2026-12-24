@@ -1,0 +1,42 @@
+- id: req-initial-agency-2026-12-24
+  project_slug: agency
+  level: initial
+  reviewed_at: '2026-12-24T02:40:04Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它可能解决本地代理访问自有电脑的需求，但材料未说明具体任务、痛点和不采用后果，价值结构无法还原。
+    evidence_ids:
+    - ev-f2f07b6d41782c55
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：价值结构尚不清晰，且没有可归因到 Agency 的用户采用或反馈证据。
+    evidence_ids:
+    - ev-f2f07b6d41782c55
+  - gate: model
+    status: insufficient
+    reason: 未进入：材料未说明买方、收费方式或交付边界，无法判断商业路径。
+    evidence_ids:
+    - ev-f2f07b6d41782c55
+  - gate: truth
+    status: insufficient
+    reason: 未进入：材料未说明代理可执行范围、权限控制或人工确认机制，无法核对交付是否确定发生。
+    evidence_ids:
+    - ev-f2f07b6d41782c55
+  next_validation: 收集 Agency 官方页面或文档中关于代理可访问范围、权限控制、人工确认和交付结果的说明。
+  market: ''
+  job: 开发者在本地运行编码代理时，需要让代理访问自己电脑上的文件与工具，并控制其可执行范围。
+  job_en: Developers running coding agents locally need to let agents access files and tools on their
+    own computer while controlling what they can execute.
+  pain: 候选材料未说明代理访问本机时具体卡在哪一步，也未说明不采用该产品会失去什么，因此痛点强度无法判断。
+  pain_en: The candidate materials do not identify which step is painful when an agent accesses a local
+    computer or what users lose without the product, so pain intensity cannot be judged.
+  current_alternative: 开发者可能使用本地终端、IDE 或代理自带的本地执行功能；材料未说明 Agency 与这些做法的差异。
+  current_alternative_en: Developers may use a local terminal, an IDE, or an agent’s built-in local execution;
+    the materials do not explain how Agency differs from these approaches.
+  usage_reason: 现有材料只给出“把自有电脑交给代理”这一句，无法说明它相较旧做法减少了哪一步负担或改善了哪项可核对结果，因此不能判断用户为何选择它。
+  usage_reason_en: The only description is “give your agents the computer you own,” which does not show
+    which step it removes compared with existing practice or which verifiable result it improves, so user
+    choice cannot be explained.

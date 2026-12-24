@@ -1,0 +1,45 @@
+- id: req-initial-cognizant-为-oracle-财务团队推出智能体-ai-服务-2026-12-24
+  project_slug: cognizant-为-oracle-财务团队推出智能体-ai-服务
+  level: initial
+  reviewed_at: '2026-12-24T02:40:11Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决企业财务团队在 Oracle 系统中处理对账、报表与结账等重复流程的需求，痛点是人工逐项核对负担重、返工成本高，属工作流结构推理。
+    evidence_ids:
+    - ev-86f695a7f0351600
+  - gate: consensus
+    status: insufficient
+    reason: 材料仅显示 Cognizant 推出该服务，未披露客户采用、使用反馈或持续使用证据，共识强度无法判断。
+    evidence_ids:
+    - ev-86f695a7f0351600
+  - gate: model
+    status: insufficient
+    reason: 材料未说明定价、计费方式或买方付费路径；推断可能由企业财务部门按项目或服务采购，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-86f695a7f0351600
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明智能体具体接管哪些财务步骤、交付结果如何核对以及人工确认边界，承诺能否确定性交付尚不明确。
+    evidence_ids:
+    - ev-86f695a7f0351600
+  next_validation: 收集 Cognizant 官方发布的该服务说明页或客户案例，确认智能体具体接管的财务环节、交付形式与人工确认边界。
+  market: ''
+  job: 企业财务团队在 Oracle 财务系统中处理对账、报表编制与月末结账等重复性流程时，需要完成数据整理、核对与结果确认。
+  job_en: Corporate finance teams working in Oracle finance systems need to complete data preparation,
+    reconciliation, and result verification for repetitive processes such as reconciliation, reporting,
+    and month-end close.
+  pain: 这些财务流程步骤多、重复性高，依赖人工逐项核对，出错后返工成本高；材料未提供具体痛点数据，此为工作流结构推理。
+  pain_en: These finance processes involve many repetitive steps and manual item-by-item checks, with
+    high rework cost after errors; the material provides no specific pain data, so this is workflow-structure
+    reasoning.
+  current_alternative: 当前替代方式是企业财务人员手工操作 Oracle 系统，或由 IT 服务商做定制化流程自动化与外包。
+  current_alternative_en: The current alternative is finance staff manually operating Oracle systems,
+    or IT service providers building customized process automation and outsourcing.
+  usage_reason: 推断：相较人工逐项操作或定制开发，智能体服务若能直接接管财务流程中的重复步骤并输出可核对结果，可减少人工录入与核对负担，因此财务共享中心在月末结账等高峰期更可能选择它；实际接管范围尚待核验。
+  usage_reason_en: 'Inference: compared with manual item-by-item work or custom development, an agentic
+    service that directly takes over repetitive finance steps and outputs verifiable results could reduce
+    manual entry and checking burden, so finance shared-service centers are more likely to choose it during
+    peak periods such as month-end close; the actual scope taken over remains to be verified.'

@@ -1,0 +1,43 @@
+- id: req-initial-github-45-2026-12-24
+  project_slug: github-45
+  level: initial
+  reviewed_at: '2026-12-24T02:39:22Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 AI 编程代理留下大量临时文件、报告与垃圾混杂、直接删除有误删风险的问题；归档、隔离和人工确认构成可核对的处理闭环。
+    evidence_ids:
+    - ev-24f73788582e91f8
+  - gate: consensus
+    status: insufficient
+    reason: 目前只有作者发布说明，没有用户反馈、采用规模或重复使用证据，尚不能判断其他开发者是否形成持续使用。
+    evidence_ids:
+    - ev-24f73788582e91f8
+  - gate: model
+    status: insufficient
+    reason: 项目为开源工具，未披露定价、付费路径或商业交付方式；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-24f73788582e91f8
+  - gate: truth
+    status: supported
+    reason: 清理前检查占用进程、AI 发起清理需人工确认、永久删除仅在本地界面操作，说明产品对误删风险设置了人工边界。
+    evidence_ids:
+    - ev-24f73788582e91f8
+  next_validation: 收集 DevReaper 仓库的 issue、讨论或发布记录，核验实际用户是否报告清理结果、误删防护效果及重复使用情况。
+  market: ''
+  job: 使用 AI 编程代理的开发者，在代理反复创建环境、运行实验并留下大量临时文件后，需要保留报告和指标、清理磁盘并避免误删正在使用的文件。
+  job_en: Developers using AI coding agents need to retain reports and metrics, free disk space, and avoid
+    deleting files still in use after agents repeatedly create environments and run experiments.
+  pain: 临时文件占用大量磁盘，报告和指标混在其中；直接删除可能误删正在使用的文件，不删除又会持续堆积。
+  pain_en: Temporary files consume large amounts of disk space and mix with reports and metrics; deleting
+    them directly risks removing files still in use, while leaving them causes continued buildup.
+  current_alternative: 使用 CleanMyMac、ncdu 等通用清理工具，或手动查找并删除文件。
+  current_alternative_en: Using general cleanup tools such as CleanMyMac or ncdu, or manually locating
+    and deleting files.
+  usage_reason: 相较通用清理工具，DevReaper 在清理前先归档小报告和指标，再把大块临时文件移入可还原隔离仓，并检查占用进程、要求人工确认；推断这能减少开发者逐项判断哪些文件可删的负担，并降低误删风险。
+  usage_reason_en: Compared with general cleanup tools, DevReaper first archives small reports and metrics,
+    then moves large temporary files into a restorable quarantine, checks for processes using files, and
+    requires human confirmation; this is inferred to reduce the burden of judging each file and lower
+    deletion risk.

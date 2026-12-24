@@ -1,0 +1,43 @@
+- id: req-initial-yolearn-live-tutor-2026-12-24
+  project_slug: yolearn-live-tutor
+  level: initial
+  reviewed_at: '2026-12-24T02:39:24Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决学生自学时缺少即时讲解和图示的问题，痛点明确：等老师或家教成本高，通用聊天机器人不熟悉具体教材。
+    evidence_ids:
+    - ev-7cdb087328b1e434
+  - gate: consensus
+    status: insufficient
+    reason: 只有产品页一句描述，没有用户评价、使用量或学校采用证据，无法判断学生是否持续使用。
+    evidence_ids:
+    - ev-7cdb087328b1e434
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、付费方或学校采购路径；可能的收入来自家长订阅或学校授权，但这是推断，不是已验证事实。
+    evidence_ids:
+    - ev-7cdb087328b1e434
+  - gate: truth
+    status: insufficient
+    reason: 讲解准确性、教材格式支持、语音和手绘的实时质量均未披露，也未见对错误讲解的人工确认机制。
+    evidence_ids:
+    - ev-7cdb087328b1e434
+  next_validation: 收集 YoLearn Live Tutor 的官方定价页、教材支持列表和用户评价，核验讲解准确性、使用频率与付费方式。
+  market: ''
+  job: 学生在复习课本或做作业遇到不懂的章节时，把教材内容交给 AI 导师，通过对话和手绘讲解理解知识点。
+  job_en: Students reviewing a textbook chapter or doing homework hand textbook content to an AI tutor
+    and use conversation and sketched explanations to understand the material.
+  pain: 学生自学时遇到不懂的章节，往往只能等老师或家教，或自己反复看文字；通用聊天机器人不熟悉具体教材，讲解也缺少图示。
+  pain_en: When students studying alone hit a chapter they do not understand, they often wait for a teacher
+    or tutor or reread the text; generic chatbots do not know the specific textbook and lack visual explanation.
+  current_alternative: 真人家教、学校老师答疑、通用聊天机器人，或自己看教材和网课。
+  current_alternative_en: Human tutors, school teachers answering questions, generic chatbots, or self-study
+    with textbooks and online courses.
+  usage_reason: 推断：相较通用聊天机器人，YoLearn 围绕用户提供的教材内容，用语音对话和手绘讲解把抽象知识点画出来，减少学生自己把教材内容转述给机器人的步骤；需要即时讲解且预算有限的学生或家长会因此选择它。
+  usage_reason_en: 'Inference: compared with generic chatbots, YoLearn works from the textbook content
+    the user provides and uses voice conversation and hand-drawn sketches to visualize abstract concepts,
+    reducing the step of students restating textbook material to a bot; students or parents needing immediate
+    explanation on a limited budget would choose it.'

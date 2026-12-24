@@ -22,7 +22,7 @@ summary: Vercel's AI SDK is a TypeScript toolkit for building AI applications, w
   and provider-agnostic APIs that deploy naturally to Windows-based workflows.
 first_seen: '2026-12-24T02:39:28Z'
 last_seen: '2026-12-24T02:39:28Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

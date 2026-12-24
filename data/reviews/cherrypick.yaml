@@ -1,0 +1,42 @@
+- id: req-initial-cherrypick-2026-12-24
+  project_slug: cherrypick
+  level: initial
+  reviewed_at: '2026-12-24T02:39:24Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决设计师把视觉参考转成 AI 可用设计指令的需求，痛点是手工撰写风格描述和反复试错成本高。
+    evidence_ids:
+    - ev-418836b426bd4109
+  - gate: consensus
+    status: insufficient
+    reason: 现有材料只有产品定位，没有采用规模、用户反馈或持续使用证据。
+    evidence_ids:
+    - ev-418836b426bd4109
+  - gate: model
+    status: insufficient
+    reason: 材料未披露定价或收费方式，买方付费路径不明确。
+    evidence_ids:
+    - ev-418836b426bd4109
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明生成指令的具体内容、准确性和人工确认边界，无法核对交付结果。
+    evidence_ids:
+    - ev-418836b426bd4109
+  next_validation: 收集 Cherrypick 官方产品页的示例输出与定价信息，核对生成设计指令的具体内容、准确性和收费方式。
+  market: ''
+  job: 设计师需要把视觉参考图转成可供 AI 使用的设计指令，再交给后续设计工具执行。
+  job_en: Designers need to turn visual reference images into AI-ready design instructions and hand them
+    to downstream design tools.
+  pain: 视觉参考图难以直接变成 AI 可执行的设计指令，设计师需要反复用文字描述风格和细节，沟通成本高。
+  pain_en: Visual references are hard to convert directly into AI-executable design instructions, so designers
+    repeatedly describe style and details in text at high communication cost.
+  current_alternative: 设计师手工撰写风格描述和提示词，或直接向 AI 设计工具反复试错。
+  current_alternative_en: Designers manually writing style descriptions and prompts, or repeatedly trial-and-error
+    with AI design tools.
+  usage_reason: 推断：Cherrypick 直接把视觉参考转成 AI 可用的设计指令，减少设计师手工撰写风格描述和反复试错的步骤，因此需要把参考图快速转成指令的品牌设计或电商视觉团队会在设计启动阶段选择它。
+  usage_reason_en: 'Inference: Cherrypick converts visual references directly into AI-ready design instructions,
+    reducing manual style-description writing and repeated trial-and-error, so brand design or e-commerce
+    visual teams needing fast reference-to-instruction conversion would choose it at design kickoff.'

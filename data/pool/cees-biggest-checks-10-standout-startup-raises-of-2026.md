@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMilgFBVV95cUxPRzVGbUZrdEpl
 summary: 'CEE’s biggest checks: 10 standout startup raises of 2026 EU-Startups'
 first_seen: '2026-09-07T13:07:29Z'
 last_seen: '2026-09-07T15:53:24Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

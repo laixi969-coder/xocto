@@ -22,7 +22,7 @@ summary: Air Music Tech Vacuum Pro is a vacuum tube synthesizer plugin for Windo
   tube oscillators, analog-style filtering and built-in chorus, delay and reverb effects.
 first_seen: '2026-12-24T02:39:28Z'
 last_seen: '2026-12-24T02:39:28Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

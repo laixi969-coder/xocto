@@ -1,0 +1,42 @@
+- id: req-initial-upgrad-invests-38-crore-in-medical-ai-startup-lymph-labs-to-2026-12-24
+  project_slug: upgrad-invests-38-crore-in-medical-ai-startup-lymph-labs-to
+  level: initial
+  reviewed_at: '2026-12-24T02:40:11Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 医疗影像与诊断辅助存在明确痛点，但材料未说明 Lymph Labs 解决哪一具体任务、交付什么结果，价值结构无法还原。
+    evidence_ids:
+    - ev-7b7353907e358918
+  - gate: consensus
+    status: insufficient
+    reason: 仅有投资消息，没有医院采用、临床验证或用户反馈，无法判断场景共识。
+    evidence_ids:
+    - ev-7b7353907e358918
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、买方是医院还是保险支付方，收入路径不明。
+    evidence_ids:
+    - ev-7b7353907e358918
+  - gate: truth
+    status: insufficient
+    reason: 未说明监管审批、临床验证与人工复核边界，无法核对交付确定性。
+    evidence_ids:
+    - ev-7b7353907e358918
+  next_validation: 收集 Lymph Labs 官方产品页或临床合作公告，确认其具体诊断环节、数据来源与监管状态。
+  market: ''
+  job: 医院或诊断机构在影像与检验数据量增长时，需要借助 AI 完成筛查或诊断辅助，以缓解医生阅片与判读压力。
+  job_en: Hospitals and diagnostic centers facing growing imaging and lab data volumes need AI to support
+    screening or diagnosis and ease clinician reading and interpretation pressure.
+  pain: 影像与病理判读依赖稀缺的专业医生，排队时间长、漏诊风险高；但材料未说明 Lymph Labs 具体针对哪一环节。
+  pain_en: Imaging and pathology interpretation depends on scarce specialists, causing long queues and
+    missed-diagnosis risk; the material does not specify which step Lymph Labs targets.
+  current_alternative: 机构通常依靠医生人工阅片、第三方影像中心或采购通用影像软件完成判读。
+  current_alternative_en: Public materials do not yet show how users complete this job today or what they
+    replace.
+  usage_reason: 推断：若 Lymph Labs 能对影像或病理数据自动给出筛查提示，机构可减少医生初筛的阅片量；但现有材料未披露产品动作与结果，选择理由尚不成立。
+  usage_reason_en: 'Inference: if Lymph Labs automatically flags screening findings from imaging or pathology
+    data, institutions could reduce the volume of initial reads by clinicians; however, the material discloses
+    neither product actions nor outcomes, so the reason to choose it is not yet established.'

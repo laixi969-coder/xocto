@@ -1,6 +1,6 @@
 ---
 slug: inside-anthropic-ai-agents-run-the-show-and-humans-try-to-ca
-name: Inside Anthropic, AI agents run the show and humans try to catch up
+name: Anthropic
 builder: ''
 category: ''
 summary_zh: ''
@@ -23,7 +23,7 @@ summary: Anthropic, the first publicly traded AI company, is operated by tens of
   embedded inside the frontier lab.
 first_seen: '2026-12-24T02:40:04Z'
 last_seen: '2026-12-24T02:40:04Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:
@@ -34,7 +34,7 @@ sightings:
   kind: news
 ---
 
-# Inside Anthropic, AI agents run the show and humans try to catch up
+# Anthropic
 
 Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.
 

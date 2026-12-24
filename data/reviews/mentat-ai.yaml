@@ -1,0 +1,42 @@
+- id: req-initial-mentat-ai-2026-12-24
+  project_slug: mentat-ai
+  level: initial
+  reviewed_at: '2026-12-24T02:39:28Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决本地文件反复上传与提示重写的问题，痛点具体；但文件类型与模型切换细节未披露。
+    evidence_ids:
+    - ev-24712faaaf04b0f2
+  - gate: consensus
+    status: insufficient
+    reason: 仅有项目页描述和仓库关注数，没有用户反馈或采用证据。
+    evidence_ids:
+    - ev-24712faaaf04b0f2
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露付费路径或商业支持方式。
+    evidence_ids:
+    - ev-24712faaaf04b0f2
+  - gate: truth
+    status: insufficient
+    reason: 本地文件读取涉及隐私与权限边界，材料未说明如何处理。
+    evidence_ids:
+    - ev-24712faaaf04b0f2
+  next_validation: 收集 mentat-ai 仓库文档或 issue，确认其支持的文件类型、模型切换方式与本地数据处理说明。
+  market: ''
+  job: Windows 桌面用户在本地文件上提问或整理内容时，需要让助手读取文件上下文并复用常用提示模板。
+  job_en: Windows desktop users asking questions or organizing content in local files need an assistant
+    to read file context and reuse common prompt templates.
+  pain: 在网页聊天工具里处理本地文件需要反复上传或复制粘贴，常用提示也要每次重写。
+  pain_en: Handling local files in web chat tools requires repeated uploading or copy-pasting, and common
+    prompts must be rewritten each time.
+  current_alternative: 网页版聊天助手配合手动上传文件，或本地脚本调用模型接口。
+  current_alternative_en: Web chat assistants with manual file uploads, or local scripts calling model
+    APIs.
+  usage_reason: 推断：若助手能直接读取本地文件并复用模板，用户就不必反复上传和重写提示，频繁处理同类文档的桌面用户会更愿意尝试。
+  usage_reason_en: 'Inference: if the assistant can read local files directly and reuse templates, users
+    avoid repeated uploads and prompt rewriting, making it more attractive to desktop users who process
+    similar documents frequently.'
