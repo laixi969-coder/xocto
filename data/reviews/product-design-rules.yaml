@@ -130,3 +130,48 @@
   usage_reason_en: 'Inference: compared with after-the-fact manual review, it hands design rules, component
     kits, and checks directly to the agent, constraining output during generation and reducing rework
     rounds, so product teams using coding agents for interface revamps would try it.'
+- id: req-full-product-design-rules-2026-12-25
+  project_slug: product-design-rules
+  level: full
+  reviewed_at: '2026-12-25T03:11:46Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 AI 代理重设计界面缺少设计品味、需反复返工的问题，提供规则、参考、组件套件与检查项；这是基于公开说明的工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-d8a58e0e1b7258c8
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 112 增至 229，说明有开发者关注，但缺少 issue、讨论或用户反馈，无法判断场景共识与持续采用。
+    evidence_ids:
+    - ev-d8a58e0e1b7258c8
+    - ev-e5b5773c26e93ad4
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未披露定价或付费路径，作者另提供定制工作流但收费方式不明；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-d8a58e0e1b7258c8
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明规则如何被代理执行、检查项是否可自动运行，交付确定性待核验。
+    evidence_ids:
+    - ev-d8a58e0e1b7258c8
+  next_validation: 查看该仓库的 README 与 issue，核验规则是否提供可执行的检查脚本或代理接入说明。
+  market: ''
+  job: 产品团队或独立开发者在让 AI 编码代理重做产品界面时，把设计规则、参考与组件套件交给代理，并对照检查项核验代理生成的界面是否符合设计规范。
+  job_en: Product teams or independent developers having AI coding agents redesign product interfaces
+    hand design rules, references, and component kits to the agent, then verify the generated interface
+    against checks for design compliance.
+  pain: 公开说明指出 AI 代理重设计的产品界面“没有设计品味”，团队需要反复人工返工或事后逐页审查，缺少可执行的规范与验收标准。
+  pain_en: The public description states that AI agents redesign products 'with no design taste', forcing
+    repeated manual rework or after-the-fact page-by-page review, with no executable standards or acceptance
+    criteria.
+  current_alternative: 人工编写设计规范文档、依赖设计师逐页审查，或让代理自由生成后再手工修改。
+  current_alternative_en: Manually writing design guideline documents, relying on designers to review
+    page by page, or letting agents generate freely and then hand-editing.
+  usage_reason: 推断：相较事后人工审查，它把设计规则、组件套件与检查项直接交给代理，在生成阶段就约束输出，减少返工轮次，因此使用编码代理做界面改版的产品团队会尝试它。
+  usage_reason_en: 'Inference: compared with after-the-fact manual review, it hands design rules, component
+    kits, and checks directly to the agent, constraining output during generation and reducing rework
+    rounds, so product teams using coding agents for interface revamps would try it.'

@@ -40,3 +40,45 @@
   usage_reason_en: 'Inference: Curant.ai was expanded to life insurance after a successful disability
     rollout, suggesting it reduces manual document-by-document review; the specific actions and verifiable
     results are undisclosed, so the reason remains inferred.'
+- id: req-full-humania-insurance-expands-curantai-deployment-to-life-insura-2-2026-12-25
+  project_slug: humania-insurance-expands-curantai-deployment-to-life-insura-2
+  level: full
+  reviewed_at: '2026-12-25T03:09:59Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决保险案件材料审阅与处理推进的需求，痛点在于人工逐份审阅慢、积压拖慢赔付与核保；Humania 在残障险部署后扩展至寿险，属工作流结构推理，具体输入与交付未披露。
+    evidence_ids:
+    - ev-6cf2e6aae2cc0955
+  - gate: consensus
+    status: supported
+    reason: Humania Insurance 在残障险部署取得成效后将 Curant.ai 扩展到寿险，是客户侧的实际采用与扩展信号；但公开材料未给出使用规模、留存或复购数据。
+    evidence_ids:
+    - ev-6cf2e6aae2cc0955
+  - gate: model
+    status: insufficient
+    reason: 材料未披露 Curant.ai 的定价、合同规模或付费方式，买方为保险公司但收入路径未核验。
+    evidence_ids:
+    - ev-6cf2e6aae2cc0955
+  - gate: truth
+    status: insufficient
+    reason: 未说明 AI 输出如何被人工确认、准确率或合规边界，交付确定性无法核对。
+    evidence_ids:
+    - ev-6cf2e6aae2cc0955
+  next_validation: 查找 Curant.ai 官方产品页或 Humania Insurance 的完整新闻稿，确认其处理的具体保险环节、人工确认流程与定价信息。
+  market: ''
+  job: 保险公司理赔或核保人员在处理残障险与寿险案件时，需要审阅申请材料并推进案件处理。
+  job_en: Insurer claims or underwriting staff reviewing application materials and advancing disability
+    and life insurance cases.
+  pain: 保险案件材料多、格式杂，人工逐份审阅耗时长，处理积压会拖慢赔付与核保进度。
+  pain_en: Insurance case files are numerous and varied; manual review is slow and backlogs delay payouts
+    and underwriting.
+  current_alternative: 理赔与核保人员手工审阅材料，辅以规则系统或外包处理。
+  current_alternative_en: Claims and underwriting staff manually review documents, supported by rules
+    systems or outsourced processing.
+  usage_reason: 推断：Curant.ai 在残障险部署取得成效后被扩展到寿险，说明其能减少人工逐份审阅材料的步骤；具体动作与可核对结果尚未披露，因此选择理由仍属推断。
+  usage_reason_en: 'Inference: Curant.ai was expanded to life insurance after a successful disability
+    rollout, suggesting it reduces manual document-by-document review; the specific actions and verifiable
+    results are undisclosed, so the reason remains inferred.'

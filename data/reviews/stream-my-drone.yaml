@@ -40,3 +40,48 @@
   usage_reason_en: 'Inference: compared with a computer relay, it lets the phone take the drone feed directly,
     removing the step of carrying and connecting a laptop; users doing impromptu outdoor shoots or field
     reports are more likely to choose it.'
+- id: req-full-stream-my-drone-2026-12-25
+  project_slug: stream-my-drone
+  level: full
+  reviewed_at: '2026-12-25T03:12:27Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决户外航拍直播必须带电脑中转的需求，痛点是携带与现场架设负担；旧做法是笔记本加采集卡或放弃直播。此为工作流结构推理，公开材料仅有产品说明，无用户抱怨或案例。
+    evidence_ids:
+    - ev-4bfb6905fbfb2f7a
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有产品说明和桌面直播软件等替代品信息，没有用户评价、客户案例或使用规模，无法判断采用共识；现有证据也未说明强场景是否已被验证。
+    evidence_ids:
+    - ev-4bfb6905fbfb2f7a
+  - gate: model
+    status: insufficient
+    reason: 公开材料未说明定价、付费方式或目标客户；可能向航拍爱好者或专业拍摄团队收费，但这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-4bfb6905fbfb2f7a
+  - gate: truth
+    status: insufficient
+    reason: 未说明支持的 DJI 机型、直播平台、画质与延迟，交付能否稳定发生尚不清楚；现有证据只显示桌面直播软件可多平台推流，不能证明手机直连无人机可行。
+    evidence_ids:
+    - ev-4bfb6905fbfb2f7a
+  next_validation: 追踪 Stream My Drone 的官网定价、客户案例、公开部署文档及 issue/discussion。
+  market: ''
+  job: 航拍爱好者在户外拍摄现场，手边没有电脑，需要用手机把 DJI 无人机画面直接直播到平台，完成现场分享或报道。
+  job_en: Drone hobbyists at an outdoor shoot, without a computer at hand, need to live-stream DJI drone
+    footage directly from a phone to a platform for on-site sharing or reporting.
+  pain: 公开材料仅给出产品说明，未提供用户抱怨或案例；结构推理显示，传统直播链路需要携带笔记本电脑和采集设备中转，户外携带、连接和现场架设都增加负担，临时拍摄时可能来不及架设。
+  pain_en: Public materials provide only a product description, with no user complaints or cases; structural
+    reasoning indicates that the traditional streaming chain requires carrying a laptop and capture gear
+    as a relay, adding burden to outdoor transport, connection, and on-site setup, which may be too slow
+    for impromptu shoots.
+  current_alternative: 用户携带笔记本电脑和采集卡中转无人机画面，或放弃直播、只录屏后剪辑发布；公开证据中的 Streamlabs 等桌面直播软件也以 Windows/Mac 电脑为运行环境。
+  current_alternative_en: Users carry a laptop and capture card to relay drone footage, or skip live streaming
+    and record for later editing; desktop streaming software such as Streamlabs in the public evidence
+    also runs on Windows/Mac computers.
+  usage_reason: 推断：相较电脑中转，产品让手机直接承接 DJI 无人机画面，省去携带和连接电脑这一步；户外临时拍摄、现场报道且没有电脑的用户更可能因此选择它。
+  usage_reason_en: 'Inference: compared with a computer relay, the product lets the phone take the DJI
+    drone feed directly, removing the step of carrying and connecting a laptop; users doing impromptu
+    outdoor shoots or field reports without a computer are more likely to choose it.'

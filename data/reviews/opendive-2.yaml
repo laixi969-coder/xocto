@@ -246,3 +246,51 @@
   usage_reason_en: 'Inference: compared with manually clicking and typing window by window, OpenDive uses
     voice commands to trigger an agent that reads windows, clicks controls, and types across apps, reducing
     manual switching and repetition; however, public materials provide no task success rate or user feedback.'
+- id: req-full-opendive-2-2026-12-25
+  project_slug: opendive-2
+  level: full
+  reviewed_at: '2026-12-25T03:11:10Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决跨应用多步桌面操作需反复切换窗口、定位控件和手动输入的需求；公开材料说明代理可读窗口、点击、输入并循环检查至完成，结构上能减少手动步骤，但具体任务范围与人工确认方式未披露。
+    evidence_ids:
+    - ev-455f1f8f526b59bb
+    - ev-e4c4f6cc6ac17b63
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有产品说明和开源仓库，未提供用户反馈、客户案例、下载量或持续使用证据，无法判断用户是否已将其留在工作流中。
+    evidence_ids:
+    - ev-455f1f8f526b59bb
+    - ev-f2068cf309d964e1
+  - gate: model
+    status: insufficient
+    reason: 项目为免费开源，支持自带 API 密钥或通过 ChatGPT 账号经 Codex 使用；公开材料未披露定价、付费路径或商业交付方式，谁付钱尚不明确。
+    evidence_ids:
+    - ev-8affc4a5b8b1a487
+    - ev-f2068cf309d964e1
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明受约束操作如何人工确认、失败如何回滚以及安全边界，交付确定性无法判断；需查看权限与确认机制文档。
+    evidence_ids:
+    - ev-e4c4f6cc6ac17b63
+    - ev-455f1f8f526b59bb
+  next_validation: 收集 OpenDive 仓库 README、部署文档或演示中的具体任务示例、权限与人工确认机制、失败处理方式及可复现实测。
+  market: ''
+  job: macOS 用户在桌面处理跨应用多步操作时，用语音或文字下达指令，让代理读取当前窗口、点击控件、切换应用并输入内容，直到完成一项具体任务。
+  job_en: macOS users handling multi-step cross-app desktop tasks issue voice or text commands so an agent
+    can read the current window, click controls, switch apps, and type until a specific task is completed.
+  pain: 公开材料只说明代理能操作界面，未给出用户抱怨或耗时数据；结构推理上，跨应用任务需要用户反复切换窗口、定位控件并手动输入，语音代理可减少这些手动步骤。
+  pain_en: Public materials only state that the agent can operate interfaces and provide no user complaints
+    or time data; structurally, cross-app tasks require repeated window switching, control locating, and
+    manual typing, which a voice agent can reduce.
+  current_alternative: 用户可能使用键盘快捷键、脚本、RPA 或纯手动操作应用；公开材料未说明 OpenDive 具体替代其中哪一步。
+  current_alternative_en: Users may rely on keyboard shortcuts, scripts, RPA, or purely manual app operation;
+    public materials do not specify which step OpenDive replaces.
+  usage_reason: 推断：相较手动切换窗口和逐项点击，OpenDive 通过读取窗口、点击控件、跨应用输入并循环检查直到完成，减少用户逐步操作界面的负担；需要跨应用多步操作且希望免手操作的用户可能因此选择它。
+  usage_reason_en: 'Inference: compared with manually switching windows and clicking item by item, OpenDive
+    reads the window, clicks controls, types across apps, and re-checks until done, reducing the burden
+    of step-by-step interface operation; users facing multi-step cross-app tasks who want hands-free operation
+    may choose it.'

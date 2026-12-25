@@ -83,21 +83,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-24</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-25</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未说明用户当前如何绕过该任务，也未提供人工操作、脚本自动化或云端代理等替代方式的用户行为证据。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未说明用户当前如何绕过该问题；摘要未提及人工操作、脚本自动化或云端电脑操作代理等替代方式。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>解决问题，但需求刚性不足</strong>
         <p>趋势：电脑操作代理开始把模型放到本机，以屏幕内容和隐私敏感任务为入口。切入：面向处理合同、财务或医疗等敏感屏幕材料的 macOS 专业用户，卖本地部署与审计记录，而不是通用自动化；当前只有开源关注度，尚无付费或持续使用证据。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：若本地读取屏幕并提出动作能减少上传敏感屏幕内容这一步，注重隐私的 macOS 用户可能选择它；但公开材料未说明支持的应用、动作执行方式或结果核对，无法确认用户为何会采用。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集 Skyfall 产品官网、公开代码仓库 仓库 README 与 issue/discussion，核实其支持的应用范围、动作执行方式、结果核对机制及用户实际使用反馈。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：若用户确有隐私敏感的屏幕重复操作，本地读取并确认后执行可减少上传云端这一步；但公开材料未说明具体应用场景、动作执行方式或结果核对，无法确认用户为何会选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集 Skyfall 产品官网或开源仓库的 README、issue 与 discussion，确认其支持的具体应用、动作执行方式、结果核对机制及用户实际使用反馈。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>macOS 用户在屏幕上处理重复操作时，希望本地代理读取当前界面并提出下一步动作，由用户确认后执行，同时避免屏幕内容上传云端。</p>
-      <p>公开材料未提供用户痛点证据；候选摘要仅描述产品能力，未说明重复操作的具体耗时、出错后果或隐私顾虑的实际发生情况。</p>
+      <p>macOS 用户在处理屏幕上的重复操作时，希望本地代理读取当前界面并提出下一步动作，由用户确认后执行，同时避免屏幕内容上传云端。</p>
+      <p>公开材料未提供用户痛点证据；摘要仅说明产品能力，未说明重复操作的具体耗时、出错后果或隐私顾虑的实际发生情况。</p>
       <strong>值得拆解</strong>
     </details>
 
@@ -105,8 +105,8 @@
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">公开事实</span><p>macOS 用户在需要处理屏幕上的重复操作时，可打开 Skyfall，让本地运行的代理读取当前屏幕并提出下一步动作，数据不发送到云端，动作由用户确认。资料未说明它支持哪些具体应用或任务，也未说明动作执行后的结果如何核对，具体流程与交付仍待核验。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：若本地读取屏幕并提出动作能减少上传敏感屏幕内容这一步，注重隐私的 macOS 用户可能选择它；但公开材料未说明支持的应用、动作执行方式或结果核对，无法确认用户为何会采用。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集 Skyfall 产品官网、公开代码仓库 仓库 README 与 issue/discussion，核实其支持的应用范围、动作执行方式、结果核对机制及用户实际使用反馈。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：若用户确有隐私敏感的屏幕重复操作，本地读取并确认后执行可减少上传云端这一步；但公开材料未说明具体应用场景、动作执行方式或结果核对，无法确认用户为何会选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集 Skyfall 产品官网或开源仓库的 README、issue 与 discussion，确认其支持的具体应用、动作执行方式、结果核对机制及用户实际使用反馈。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -158,7 +158,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-24。未发现仅限该覆盖范围。 · 2026-12-24</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-25。未发现仅限该覆盖范围。 · 2026-12-25</p>
       </div>
     </div>
   </section>
@@ -184,6 +184,16 @@
       </div>
     </div>
     <ul class="rows desk-list">
+      <li><a href="https://en.wikipedia.org/wiki/Skyfall" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">en.wikipedia.org</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://www.imdb.com/title/tt1074638" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">imdb.com</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
       <li><a href="https://skyfallmac.github.io/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">skyfall</span>
         <span class="row-desc">开源信息 · macOS 用户在需要处理屏幕上的重复操作时，可打开 Skyfall，让本地运行的代理读取当前屏幕并提出下一步动作，数据不发送到云端，动作由用户确认。资料未说明它支持哪些具体应用或任务，也未说明动作执行后的结果如何核对，具体流程与交付仍待核验。</span>
@@ -237,7 +247,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E6%95%88%E7%8E%87">
-        AI + 效率 共 702 个 →
+        AI + 效率 共 708 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -329,7 +339,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4502 个案例 · 178 份生意判断</span>
+    <span>4574 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-25</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

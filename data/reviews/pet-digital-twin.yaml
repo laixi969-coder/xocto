@@ -461,3 +461,46 @@
   usage_reason_en: 'Inference: users may try it out of novelty for generating a pixel avatar from their
     own pet''s photo, but public materials do not show which burden it removes or which verifiable result
     it improves versus photo sharing or existing desktop pets, so the reason to choose it remains curiosity-level.'
+- id: req-full-pet-digital-twin-2026-12-25
+  project_slug: pet-digital-twin
+  level: full
+  reviewed_at: '2026-12-25T03:11:30Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它解决的是把真实宠物照片变成桌面像素动画并自主活动的娱乐需求，但公开材料只有仓库功能描述与星标增长，没有用户痛点、使用频率或不采用代价的证据；该玩法属于没有也行，价值刚性不足。
+    evidence_ids:
+    - ev-0711973db8367326
+    - ev-829d62c18a2d272a
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该 公开代码仓库 仓库的 README、issue 与 discussion，确认是否有宠物主人报告实际使用场景、替代了哪种旧做法以及是否愿意付费。
+  market: ''
+  job: 宠物主人把自家猫狗的真实照片上传，生成像素动画形象，并在 Windows 桌面上观察一个持续自主活动的数字孪生。
+  job_en: Pet owners upload real photos of their cats or dogs to generate pixel-art animated avatars and
+    watch a continuously self-acting digital twin on the Windows desktop.
+  pain: 公开材料只说明产品能做什么，没有用户反馈、抱怨或案例说明宠物主人存在必须解决的具体痛点；把照片变成桌面像素宠物更像可选的新鲜玩法，而非刚性需求。
+  pain_en: Public materials only describe product capabilities; no user feedback, complaints, or cases
+    show a concrete pain that pet owners must solve. Turning photos into a desktop pixel pet reads as
+    an optional novelty rather than a rigid need.
+  current_alternative: 公开材料未说明用户目前如何完成这项工作；同类桌面宠物、宠物照片滤镜或壁纸应用是结构上可推断的替代，但没有证据显示用户正在主动寻找栖野来替换它们。
+  current_alternative_en: Public materials do not show how users currently do this job; desktop pet apps,
+    pet photo filters, or wallpaper tools are structurally plausible substitutes, but there is no evidence
+    users are actively seeking Qiyie to replace them.
+  usage_reason: 推断：用户可能因“自家宠物像素化并自主活动”的新鲜感而试用，但公开材料没有说明它相较现有桌面宠物或照片工具减少了哪一步负担或改善了哪项可核对结果，因此选择理由停留在好奇层面。
+  usage_reason_en: 'Inference: users might try it out of novelty for a pixelated, self-acting version
+    of their own pet, but public materials do not show which step it removes versus existing desktop pet
+    or photo tools or which checkable outcome it improves, so the reason to choose it stays at curiosity
+    level.'

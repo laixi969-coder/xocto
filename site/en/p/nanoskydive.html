@@ -82,21 +82,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-24</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-25</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Developers typically use fixed-coordinate scripts, RPA tools, or manual operation, rewriting rules or taking over when interfaces change.</dd></div>
+      <div><dt>What it replaces</dt><dd>Fixed-coordinate scripts, RPA tools, DOM or accessibility-tree automation, and direct manual operation; interface changes force rule rewrites or manual takeover.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>The trend is vision models compressing screen-reading agent capability into very little code. A possible entry is operations, testing, or robotics integration teams that repeatedly operate desktop software, charged per reproducible task or deployment support, but stable delivery must first be demonstrated.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: compared with fixed-coordinate scripts, it uses two off-the-shelf vision models to read frames and decide the next action directly, removing the step of writing and debugging rules per interface; developers who need to quickly test desktop or robot-arm automation would try it first.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: it uses two off-the-shelf vision models to read frames and emit actions directly, removing the step of writing fixed selectors or coordinate rules per interface, and at ~900 lines with no training it can be wired to a desktop or robot arm quickly; developers who want to test vision-driven automation first would try it.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>Developers who need a program to operate desktop software, web pages, or a robot arm feed in screen or camera frames, have vision models decide and execute clicks, typing, or grasp/move actions, and complete a workflow that otherwise requires step-by-step manual operation.</p>
-      <p>The public description indicates such operations rely on fixed rules or manual execution; interface changes, visual judgment, and robot-arm pose variation break fixed-coordinate scripts, forcing developers to rewrite rules per interface or take over manually.</p>
+      <p>Developers who need a program to operate desktop software, web pages, or a robot arm feed in screen or camera frames and have vision models decide and execute clicks, typing, grasping, or movement, completing workflows that otherwise require step-by-step manual operation.</p>
+      <p>Such operations usually rely on fixed-coordinate scripts, RPA rules, or manual work; when interfaces change, controls move, or visual judgment is needed, fixed rules break and developers must rewrite scripts or watch and take over manually.</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -104,7 +104,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>When developers need a program to operate a desktop, web page, or robot arm, NanoSkydive takes screen or camera frames and uses two off-the-shelf vision models plus a small loop to decide and execute clicks, input, or arm movements. It is about 900 lines and needs no training, but task success rates and human-takeover boundaries remain unverified.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with fixed-coordinate scripts, it uses two off-the-shelf vision models to read frames and decide the next action directly, removing the step of writing and debugging rules per interface; developers who need to quickly test desktop or robot-arm automation would try it first.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: it uses two off-the-shelf vision models to read frames and emit actions directly, removing the step of writing fixed selectors or coordinate rules per interface, and at ~900 lines with no training it can be wired to a desktop or robot arm quickly; developers who want to test vision-driven automation first would try it.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -135,6 +135,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://github.com/TianyuCodings/NanoSkydive" target="_blank" rel="noopener">NanoSkydive · 2026-12-16 ↗</a>
+          </div>
         </article>
       </div>
     </details>
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-24</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-25</p>
       </div>
     </div>
   </section>
@@ -226,7 +229,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1339 in AI + Dev →
+        1366 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +321,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4502 cases · 178 business reads</span>
+    <span>4574 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-25</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

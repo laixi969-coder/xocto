@@ -41,3 +41,48 @@
   usage_reason_en: 'Inference: it hands page-building prompts and interactive examples directly to coding
     agents, reducing the step of describing page structure and interaction from scratch, which suits small
     teams without front-end scheduling who need a reviewable page first.'
+- id: req-full-walk-in-skill-2026-12-25
+  project_slug: walk-in-skill
+  level: full
+  reviewed_at: '2026-12-25T03:13:02Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决营销或产品团队把页面目标变成可交互可浏览网站的需求，痛点是模板建站难做交互、设计加前端需排期；交付物为可浏览页面且需人工检查，价值结构成立，属工作流推理。
+    evidence_ids:
+    - ev-e81cf52045a35728
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有技能说明、六个开源示例和仓库关注度，没有用户反馈、客户案例或采用记录说明页面是否被实际使用，关注度不能替代持续采用证据。
+    evidence_ids:
+    - ev-e81cf52045a35728
+  - gate: model
+    status: insufficient
+    reason: 技能免费且开源，未披露谁为页面交付付费；可能的买方是营销团队或独立开发者，这是判断而非已验证事实，存在仅靠关注度而无付费路径的风险。
+    evidence_ids:
+    - ev-e81cf52045a35728
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明生成页面的可访问性、性能、维护成本及人工确认边界，交付确定性尚不清楚，需核对示例站点实际产出。
+    evidence_ids:
+    - ev-e81cf52045a35728
+  next_validation: 收集 Walk-In Skill 仓库的 issue、discussion 及六个开源示例站点的公开页面，核对生成页面的可访问性、性能与人工修改记录。
+  market: ''
+  job: 营销或产品团队在需要快速上线可交互落地页时，把页面目标交给 Claude Code、Codex 或 Cursor，由代理生成可进入浏览的网站，再由人工检查后发布。
+  job_en: Marketing or product teams hand page goals to Claude Code, Codex or Cursor to generate an explorable
+    landing page, then review it manually before publishing.
+  pain: 公开材料显示该技能面向“让代理建出可进入浏览的网站”，说明旧流程中从页面目标到可交互页面存在断点：模板建站难以做出交互，设计稿加前端开发又要排期，代理从零写页面则缺少结构与交互的参照。这是基于产品说明的工作流结构推理，尚无用户抱怨或案例佐证。
+  pain_en: 'The public description targets ''websites people walk into'', implying a gap between a page
+    brief and an interactive page: template builders struggle with interaction, design-plus-front-end
+    needs scheduling, and agents writing from scratch lack structural and interaction references. This
+    is workflow-structure inference from the product description, not user-reported pain.'
+  current_alternative: 模板建站工具、设计稿加前端开发排期，或直接让编码代理从零编写页面代码。
+  current_alternative_en: Template site builders, design mockups plus front-end development scheduling,
+    or asking a coding agent to write page code from scratch.
+  usage_reason: 推断：相较从零向代理描述页面结构与交互，该技能把构建提示词和六个可交互示例直接交给编码代理，减少描述页面骨架和交互细节的步骤，适合没有前端排期、需要先拿到可检查页面再迭代的小团队。
+  usage_reason_en: 'Inference: instead of describing page structure and interaction to an agent from scratch,
+    the skill hands build prompts and six interactive examples directly to the coding agent, cutting the
+    step of specifying page skeleton and interaction details; it suits small teams without front-end scheduling
+    who need a reviewable page first.'

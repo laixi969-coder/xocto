@@ -83,30 +83,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-24</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-25</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未说明现有替代方式；从工作流结构推断，用户目前多用脚本、RPA 工具或云端代理平台自行搭建，配置和维护成本较高。</dd></div>
+      <div><dt>替代了什么</dt><dd>旧做法是自行编写脚本、使用 RPA 工具或云端代理平台搭建流程，配置与维护成本较高，且本地 Windows 环境适配需要额外工作。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是代理平台从云端转向桌面端，直接操作本地工具与系统。切入可从 Windows 上某个具体重复流程进入，例如财务对账或运维巡检，卖点是可重复执行的流程而非通用代理框架。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较自行写脚本或搭云端代理，它在 Windows 桌面直接配置工具调用与多步任务，省去本地环境适配的一步，因此需要在本机跑重复流程的开发者和运营团队会尝试它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>查看该仓库的 README 与 issue 讨论，确认其支持的工具范围、部署方式与执行结果核对机制。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较自行写脚本或搭云端代理，它在 Windows 桌面直接配置工具调用与多步任务，省去本地环境适配这一步，因此需要在本机跑重复流程的开发者和运营团队会尝试它；公开材料未提供用户反馈佐证这一动机。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>查看该仓库的 README、部署文档与 issue/discussion，确认其支持的工具范围、Windows 本地部署方式及执行结果核对机制。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>开发者和运营团队在 Windows 桌面环境中，把多个工具串成自动化流程，让代理按步骤调用工具完成跨系统的重复性任务，并得到可重复执行的结果。</p>
-      <p>公开材料只给出产品定位，未提供用户痛点证据；从任务结构推断，跨工具重复操作需要人工逐步切换和搬运数据，流程难以复用，出错后也难追溯。</p>
+      <p>开发者和运营团队在 Windows 桌面环境中，把多个工具串成自动化流程，让代理按预设步骤调用工具完成跨系统的重复性操作，最终得到可重复执行的流程或任务结果。</p>
+      <p>公开材料只给出产品定位（工具调用、工作流自动化、多步任务执行），未直接记录用户抱怨；结构推理上，跨工具重复操作需要人工逐步切换、搬运数据，流程难复用、出错难追溯，这是该定位所指向的痛点。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决跨工具重复操作需人工切换与搬运的问题，旧做法是脚本或 RPA，结构上成立；但公开材料仅有产品定位与仓库星标，痛点与交付细节属工作流推理。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较自行写脚本或搭云端代理，它在 Windows 桌面直接配置工具调用与多步任务，省去本地环境适配的一步，因此需要在本机跑重复流程的开发者和运营团队会尝试它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>查看该仓库的 README 与 issue 讨论，确认其支持的工具范围、部署方式与执行结果核对机制。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决跨工具重复操作需人工切换与搬运数据、流程难复用的问题，旧做法是脚本、RPA 或云端代理；这是基于产品定位的工作流结构推理，公开材料未记录用户抱怨，但任务、痛点与交付闭环可还原。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较自行写脚本或搭云端代理，它在 Windows 桌面直接配置工具调用与多步任务，省去本地环境适配这一步，因此需要在本机跑重复流程的开发者和运营团队会尝试它；公开材料未提供用户反馈佐证这一动机。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>查看该仓库的 README、部署文档与 issue/discussion，确认其支持的工具范围、Windows 本地部署方式及执行结果核对机制。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -114,28 +114,31 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决跨工具重复操作需人工切换与搬运的问题，旧做法是脚本或 RPA，结构上成立；但公开材料仅有产品定位与仓库星标，痛点与交付细节属工作流推理。</p>
+          <p>它解决跨工具重复操作需人工切换与搬运数据、流程难复用的问题，旧做法是脚本、RPA 或云端代理；这是基于产品定位的工作流结构推理，公开材料未记录用户抱怨，但任务、痛点与交付闭环可还原。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仅有仓库星标数，未见用户评价、采用案例或讨论，无法判断是否形成使用共识；星标只反映关注度，不能证明持续使用。</p>
+          <p>仅有仓库星标数（88 增至 225）这一关注度指标，未见用户评价、客户案例或采用记录，无法判断是否形成使用共识；星标不能解释用户为何选择它。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://jennifersoft1.github.io/toolhouse-ai/" target="_blank" rel="noopener">toolhouse-ai · 2026-12-23 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>未披露定价与付费路径，开源项目可能靠托管或企业版收费，属判断而非事实；买方与收入来源均无公开证据。</p>
+          <p>公开材料未披露定价、付费路径或买方；开源项目可能靠托管服务或企业版收费，这是判断而非已验证事实，无法确认收入来源。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>未说明支持的工具范围、部署方式与执行结果核对机制，代理多步执行的交付确定性无法从公开材料核对。</p>
+          <p>未说明支持的工具范围、部署方式与执行结果核对机制，多步任务交付能否确定性发生、安全与人工边界如何划定均无公开依据。</p>
         </article>
       </div>
     </details>
@@ -158,7 +161,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-24。未发现仅限该覆盖范围。 · 2026-12-24</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-25。未发现仅限该覆盖范围。 · 2026-12-25</p>
       </div>
     </div>
   </section>
@@ -227,7 +230,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1339 个 →
+        AI + 开发 共 1366 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +322,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4502 个案例 · 178 份生意判断</span>
+    <span>4574 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-25</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

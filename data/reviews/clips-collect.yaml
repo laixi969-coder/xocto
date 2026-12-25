@@ -40,3 +40,45 @@
   usage_reason_en: 'Inference: it aligns chord diagrams to the video timeline so learners can follow along
     without pausing or consulting a separate chart, so viewers and makers of guitar tutorial videos would
     choose it when they need synced cues.'
+- id: req-full-clips-collect-2026-12-25
+  project_slug: clips-collect
+  level: full
+  reviewed_at: '2026-12-25T03:08:40Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 仅有一句产品说明，未给出任何用户任务记录、痛点证据或旧替代行为；痛点与不采用后果均无法从公开事实还原，价值结构目前只是功能反推。
+    evidence_ids:
+    - ev-5f989977ef050076
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Clips Collect 官网产品页与演示视频，核验其输入形式、和弦识别与时间轴同步的实际交付结果。
+  market: ''
+  job: 吉他学习者观看教学或演奏视频时，需要知道每一时刻弹的是哪个和弦以便跟练；吉他教师则要把演奏视频配上同步和弦图供学生跟练。
+  job_en: A guitar learner watching a tutorial or performance video needs to know which chord is played
+    at each moment in order to follow along; a guitar teacher wants to attach synced chord diagrams to
+    a performance video for students.
+  pain: 公开材料只有一句产品说明，没有任何用户反馈、抱怨或工作流记录支持“视频缺和弦提示导致反复暂停、凭听感辨认”这一痛点；该痛点目前只是从产品功能反推的假设。
+  pain_en: The only public material is a one-line product description; no user feedback, complaint or
+    workflow record supports the claimed pain of pausing repeatedly or identifying chords by ear, so the
+    pain is an assumption inferred from the feature.
+  current_alternative: 公开证据中没有出现任何吉他学习者或教师实际使用的替代做法（如静态和弦谱、教学视频自带和弦标注、跟练 App），无法确认旧流程是什么。
+  current_alternative_en: No public evidence shows any alternative actually used by guitar learners or
+    teachers (static chord charts, annotated tutorial videos, practice apps), so the existing workflow
+    cannot be established.
+  usage_reason: 推断：若产品能把和弦图对齐到视频时间轴，学习者可省去暂停和另查谱面这一步；但识别方式、准确度与交付形式均无公开材料，无法说明用户为何会选择它。
+  usage_reason_en: 'Inference: if the product aligns chord diagrams to the video timeline, learners skip
+    pausing and looking up charts; but recognition method, accuracy and delivery format are undisclosed,
+    so why users would choose it cannot be explained.'

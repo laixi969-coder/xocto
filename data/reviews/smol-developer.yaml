@@ -40,3 +40,47 @@
   usage_reason_en: 'Inference: compared with hand-building scaffolds, it plans and generates locally in
     one pass, reducing file-by-file creation and cloud round trips; Windows developers under code-egress
     restrictions are more likely to choose it.'
+- id: req-full-smol-developer-2026-12-25
+  project_slug: smol-developer
+  level: full
+  reviewed_at: '2026-12-25T03:12:24Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决新项目初始化时重复搭骨架、又不想把代码交给云端的痛点，旧做法是手工创建或云端生成后复制；公开说明能还原输入、动作与交付，属工作流结构推理，痛点刚性成立。
+    evidence_ids:
+    - ev-4ad4c49860516835
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星数和产品说明，没有用户评价、客户案例或重复使用证据，无法判断采用共识。
+    evidence_ids:
+    - ev-4ad4c49860516835
+  - gate: model
+    status: insufficient
+    reason: 开源项目，公开材料未说明付费路径、部署方式或商业主体；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-4ad4c49860516835
+  - gate: truth
+    status: insufficient
+    reason: 未说明生成结果如何校验、失败如何处理以及人工确认边界，交付确定性尚不清楚。
+    evidence_ids:
+    - ev-4ad4c49860516835
+  next_validation: 收集该仓库的 issue、discussion 或发布说明，核验本地生成骨架的实际输入输出、失败处理与人工确认流程。
+  market: ''
+  job: 开发者在 Windows 上启动新项目时，把需求描述交给本地编码代理，由它先规划再执行，生成项目骨架和可读代码，并避免把代码上传到云端。
+  job_en: When starting a new project on Windows, developers hand a brief to a local coding agent that
+    plans then executes to generate a project scaffold and readable code without uploading code to the
+    cloud.
+  pain: 公开材料支持新项目初始化需要重复搭建骨架，且部分开发者不愿依赖云端编码代理；但未提供用户抱怨或不采用代价的量化证据，痛点强度属于结构推理。
+  pain_en: Public materials support that new-project initialization involves repetitive scaffolding and
+    that some developers avoid cloud coding agents; however, there is no quantified user complaint or
+    cost-of-inaction evidence, so pain intensity is a structural inference.
+  current_alternative: 开发者手工创建目录、配置和样板代码，或使用云端编码助手生成后再复制回本地。
+  current_alternative_en: Developers hand-create directories, configs, and boilerplate, or use cloud coding
+    assistants and copy results back locally.
+  usage_reason: 推断：相较手工搭骨架，它把规划与生成放在本地一次完成，减少逐文件创建和云端往返；受代码外传限制的 Windows 开发者更可能因此选择它。
+  usage_reason_en: 'Inference: compared with hand-building scaffolds, it plans and generates locally in
+    one pass, reducing file-by-file creation and cloud round trips; Windows developers under code-egress
+    restrictions are more likely to choose it.'

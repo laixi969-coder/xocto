@@ -509,3 +509,46 @@
   usage_reason_en: 'Inference: it auto-picks ideas, writes plans, and runs agents overnight, saving manual
     selection and kickoff. But public materials do not show whether outputs run or are kept, so the reason
     to choose it rests only on a weak ''don''t waste quota'' motive.'
+- id: req-full-sleepytoken-2026-12-25
+  project_slug: sleepytoken
+  level: full
+  reviewed_at: '2026-12-25T03:12:24Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它解决的是把月末未用尽的 AI 配额转化为项目骨架的需求，但公开材料只说明配额会作废，未给出用户抱怨、不采用代价或频率；不用它也不会损失既有工作流，属于收益型而非刚性痛点，价值关存疑。
+    evidence_ids:
+    - ev-1a19e94a9c7b01fd
+    - ev-6e440f21da6398cc
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该 公开代码仓库 仓库的 issue、discussion 与发布说明，核验夜间批量生成的实际输出质量、失败处理与人工审查流程。
+  market: ''
+  job: 持有 Claude、Copilot 等 AI 订阅且月末配额未用尽的开发者或独立创作者，在夜间把笔记和编码会话中的想法交给已安装的编码代理，批量生成项目骨架、文档或脚本，醒来后审查并继续开发。
+  job_en: Developers or indie creators with unused monthly AI subscription quota hand their notes and
+    coding-agent sessions to installed agents overnight to batch-generate project scaffolds, docs, or
+    scripts, then review and continue development in the morning.
+  pain: 公开材料只说明订阅配额会过期作废，未提供用户抱怨、不采用代价或频率证据；把未用配额变成项目骨架属于收益型而非刚性痛点，用户不采用也不会损失既有工作流。
+  pain_en: Public materials only note that subscription quota expires unused; there is no user complaint,
+    cost-of-inaction, or frequency evidence. Converting leftover quota into scaffolds is a gain-seeking
+    rather than a must-solve pain, and skipping it does not break an existing workflow.
+  current_alternative: 用户白天在编码代理会话中按需生成代码，或让未用配额自然过期；公开材料未显示存在专门替代工具或用户已采取的绕过行为。
+  current_alternative_en: Users generate code on demand in coding-agent sessions during the day or let
+    unused quota lapse; public materials show no dedicated alternative or observed workaround behavior.
+  usage_reason: 推断：它通过夜间自动读取笔记、排序反复出现的想法并并行调用已安装代理，省去用户白天逐条发起生成和排队等待的步骤；但生成结果仍需人工审查，且公开材料未说明用户为何会持续选择它而非按需生成。
+  usage_reason_en: 'Inference: it automatically reads notes at night, ranks recurring ideas, and calls
+    installed agents in parallel, saving users from manually launching generations and waiting during
+    the day; however, outputs still need human review, and public materials do not explain why users would
+    repeatedly choose it over on-demand generation.'

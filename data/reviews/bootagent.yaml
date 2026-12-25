@@ -1301,3 +1301,46 @@
   usage_reason_en: 'Inference: if BootAgent turns multi-tool setup into one repeatable local step, it
     could remove the need to locate and edit each config file; but public material gives no usage scenario
     or retention evidence, so why users choose it cannot be confirmed.'
+- id: req-full-bootagent-2026-12-25
+  project_slug: bootagent
+  level: full
+  reviewed_at: '2026-12-25T03:08:32Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“新电脑到手，把常用的AI助手一次配好，不用再逐个改设置”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 BootAgent 公开仓库的 README/部署文档与 issue、discussion，确认其实际支持的 AI 工具清单、配置可重复性及密钥处理方式，并查看是否出现定价页或团队使用案例。
+  market: ''
+  job: 开发者或重度 AI 工具用户在换新机、重装系统或给团队统一环境时，需要把多个 AI 助手（CLI、IDE 插件、API 密钥、模型配置）一次性装好并保持可重复，而不是逐个手工改各自的配置文件。
+  job_en: Developers or heavy AI-tool users, when setting up a new machine, reinstalling an OS, or standardizing
+    a team environment, need to install and configure several AI assistants (CLI tools, IDE plugins, API
+    keys, model settings) in one repeatable pass instead of hand-editing each tool's config files.
+  pain: 公开材料显示痛点是多工具配置分散、需逐个手工编辑，换机或重装后重复劳动且容易漏配、配置不一致；这是从产品说明与工作流结构推出的痛点，尚无用户抱怨或案例直接佐证其强度与发生频率。
+  pain_en: Public materials indicate the pain is fragmented per-tool configuration requiring manual edits,
+    repeated work after a machine change or reinstall, with risk of missed or inconsistent settings; this
+    is inferred from the product description and workflow structure, with no user complaints or cases
+    yet confirming intensity or frequency.
+  current_alternative: 旧做法是逐个工具手动安装并编辑各自的配置文件，或依赖 dotfiles 仓库、脚本与手工笔记；公开材料未说明用户当前具体采用哪一种，也未说明其失败率。
+  current_alternative_en: The old approach is installing each tool manually and editing its own config
+    files, or relying on dotfiles repos, scripts and personal notes; public materials do not specify which
+    users actually use or how often it fails.
+  usage_reason: 推断：相较逐个手工改配置，BootAgent 通过一次声明式配置把新机器变成可用、可重复的 AI 助手环境，省去逐工具查找与编辑配置文件的步骤，并让重装或换机后的结果可核对；因此频繁换机、重装或需统一团队环境的开发者会在初始化阶段选择它。
+  usage_reason_en: 'Inference: compared with hand-editing each tool''s config, BootAgent turns a fresh
+    machine into a usable, repeatable AI-assistant setup from one declarative configuration, removing
+    the per-tool lookup-and-edit step and making post-reinstall results checkable; developers who frequently
+    switch machines, reinstall, or standardize team environments would choose it at setup time.'

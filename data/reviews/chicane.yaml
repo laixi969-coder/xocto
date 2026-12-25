@@ -262,3 +262,46 @@
   usage_reason: 无法从现有证据说明用户为何选择它；缺少仓库、文档或用户反馈，产品能力描述本身不能作为采用理由。
   usage_reason_en: No evidence explains why users would choose it; repository, documentation, or user
     feedback is absent, and the product capability description alone cannot serve as a usage reason.
+- id: req-full-chicane-2026-12-25
+  project_slug: chicane
+  level: full
+  reviewed_at: '2026-12-25T03:08:37Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 摘要描述了欺骗代理的设想，但全部证据指向同名音乐人、餐厅与道路术语，无任何产品说明、用户痛点或旧替代行为可引用，连需求与痛点都无法从公开事实还原。
+    evidence_ids:
+    - ev-c255e4bccf15d63b
+    - ev-a428431e375680fb
+    - ev-bd3fa033b2e7bc7b
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Manifold Security 官方仓库的 README、issue 与 discussion，确认 chicane 的实际拦截范围、部署方式与是否有企业部署记录。
+  market: ''
+  job: 企业安全工程师在自主 AI 代理可能误触生产凭证或 API 时，处理代理发出的请求，将其引向假凭证与诱饵接口，产出可观察的代理行为记录并避免真实写入。
+  job_en: Enterprise security engineers, when autonomous AI agents may touch production credentials or
+    APIs, process agent requests by diverting them to fake credentials and decoy endpoints, producing
+    observable agent behavior records while avoiding real writes.
+  pain: 公开材料未提供任何关于代理误写生产系统、凭证泄露或安全团队难以观察代理意图的用户证据；现有证据全部指向同名音乐人、同名餐厅与道路术语，无法支撑痛点强度。
+  pain_en: Public materials contain no user evidence about agents writing to production systems, credential
+    leakage, or security teams' inability to observe agent intent; all evidence points to a same-named
+    musician, restaurant, and road term, so pain intensity is unsupported.
+  current_alternative: 公开材料未说明安全团队目前如何完成这项工作，也未说明 chicane 实际替代了防火墙拦截、最小权限还是人工审批。
+  current_alternative_en: Public materials do not show how security teams complete this job today or what
+    chicane actually replaces—firewall blocking, least privilege, or manual approval.
+  usage_reason: 推断：若产品确如摘要所述把代理请求引向假凭证与模拟写入，安全团队可在不暴露真实系统的前提下观察代理行为；但该能力本身未获任何公开证据支持，无法说明哪类用户会因此选择它。
+  usage_reason_en: 'Inference: if the product truly diverts agent requests to fake credentials and simulated
+    writes, security teams could observe agent behavior without exposing real systems; but no public evidence
+    supports this capability, so which users would choose it cannot be stated.'

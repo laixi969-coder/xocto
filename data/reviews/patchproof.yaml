@@ -40,3 +40,50 @@
   usage_reason_en: 'Inference: if the tool automatically identifies defect paths not covered by regression
     tests, developers could avoid one manual test review; however, the candidate does not describe AI
     actions, output format, or false positives, so the reason to choose it is not yet established.'
+- id: req-full-patchproof-2026-12-25
+  project_slug: patchproof
+  level: full
+  reviewed_at: '2026-12-25T03:11:26Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的需求是确认回归测试是否真正覆盖缺陷，痛点是测试通过却未触及修复路径、缺陷复发时测试仍为绿色；不采用则需人工回退修复或逐条审查断言。仓库公开定位为验证回归测试的开源工具，输入为补丁与测试、交付为可核对结论，闭环在结构上成立，但属工作流推理，具体动作未公开。
+    evidence_ids:
+    - ev-95141b713db47b40
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料仅有仓库自述的开源工具定位，没有开发者采用、CI 流水线集成、issue 讨论或重复使用的公开记录；英文生态标注为早期信号，中文生态未发现相关项目，共识强度无法确认。
+    evidence_ids:
+    - ev-95141b713db47b40
+    - ev-5b2465a7c07c28cf
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或商业收费路径；可能的付费方是使用该工具的工程团队或企业，属推断而非已验证事实，公开材料也未说明是否存在托管版或支持服务。
+    evidence_ids:
+    - ev-95141b713db47b40
+  - gate: truth
+    status: insufficient
+    reason: 仓库未公开说明如何判定测试有效、是否使用 AI、误报时的人工复核边界，以及结论能否确定性复现；这些是承诺可交付的关键环节，目前缺少可核对材料。
+    evidence_ids:
+    - ev-95141b713db47b40
+  next_validation: 收集 PatchProof 仓库 README、示例输出与 issue 讨论，确认其验证回归测试的具体方法、是否使用 AI 及可复现的通过/不通过结论。
+  market: ''
+  job: 开发者在提交缺陷修复补丁后，需要确认随补丁提交的回归测试是否真的能捕获该缺陷，而不是仅仅通过运行，从而决定该测试能否作为防回归保障合入主干。
+  job_en: After submitting a defect-fix patch, a developer needs to confirm that the accompanying regression
+    test actually catches the defect rather than merely passing, so the test can serve as a real guard
+    against regressions when merged.
+  pain: 回归测试通过并不等于覆盖了缺陷：测试可能断言过弱、未触及修复路径，或与补丁不对应，导致缺陷日后复发而测试仍为绿色。公开材料只给出“验证回归测试”这一工具定位，未说明具体减少哪一步人工判断。
+  pain_en: 'A passing regression test does not mean the defect is covered: assertions may be too weak,
+    the fix path may be untouched, or the test may not correspond to the patch, so the bug can recur while
+    tests stay green. The public material only states the tool verifies regression tests and does not
+    specify which manual judgment step it removes.'
+  current_alternative: 开发者人工审查测试与补丁的对应关系、运行覆盖率工具、在代码评审中逐条核对断言，或依赖变异测试等较重手段抽查测试有效性。
+  current_alternative_en: Developers manually review test-patch correspondence, run coverage tools, check
+    assertions line by line in code review, or rely on heavier mutation testing to spot-check test effectiveness.
+  usage_reason: 推断：若 PatchProof 能针对补丁自动判定回归测试是否会在缺陷未修复时失败，开发者就可在提交前省去人工构造“回退修复看测试是否变红”的验证步骤，并得到可核对的通过/不通过结论；具体判定动作与输出形式尚未公开，因此该选择理由属结构推断。
+  usage_reason_en: 'Inference: if PatchProof can automatically determine whether a regression test would
+    fail when the fix is absent, developers can skip manually reverting the fix to check that the test
+    turns red before submitting, and get a checkable pass/fail result; the exact verification action and
+    output format are not yet public, so this reason is a structural inference.'

@@ -453,3 +453,51 @@
     models to read frames and decide the next action directly, removing the step of writing and debugging
     rules per interface; developers who need to quickly test desktop or robot-arm automation would try
     it first.'
+- id: req-full-nanoskydive-2026-12-25
+  project_slug: nanoskydive
+  level: full
+  reviewed_at: '2026-12-25T03:10:50Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决桌面、网页和机械臂重复操作需人工或脆弱脚本的问题：输入画面、模型决策、执行动作的闭环可还原，界面变化时固定规则失效的痛点刚性，交付路径明确；此为工作流结构推理，非用户采用证据。
+    evidence_ids:
+    - ev-704f8cb9bcd90c6a
+    - ev-1c1cf3278fbd51c0
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从124到198波动，说明开发者关注，但无 issue、用户反馈、客户案例或持续使用证据，无法判断是否进入真实工作流。
+    evidence_ids:
+    - ev-60db5d1ce9d27495
+    - ev-1c1cf3278fbd51c0
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径；可能通过部署支持、集成服务或企业定制收费，但这是判断而非已验证事实，买方与收入来源均未公开。
+    evidence_ids:
+    - ev-704f8cb9bcd90c6a
+  - gate: truth
+    status: insufficient
+    reason: 材料未给出任务成功率、失败恢复、人工接管边界或安全限制，视觉模型直接驱动机械臂的确定性交付仍缺公开验证。
+    evidence_ids:
+    - ev-704f8cb9bcd90c6a
+    - ev-8944ce05eab51336
+  next_validation: 追踪 NanoSkydive 仓库的 issue、discussion 与演示视频，核验桌面与机械臂任务的成功率、失败恢复和人工接管方式。
+  market: ''
+  job: 开发者在需要让程序自动操作桌面软件、网页或机械臂时，输入屏幕截图或摄像头画面，由视觉模型决定并执行点击、输入、抓取或移动动作，完成原本需要人工逐步操作的流程。
+  job_en: Developers who need a program to operate desktop software, web pages, or a robot arm feed in
+    screen or camera frames and have vision models decide and execute clicks, typing, grasping, or movement,
+    completing workflows that otherwise require step-by-step manual operation.
+  pain: 这类操作通常靠固定坐标脚本、RPA 规则或人工完成；界面改版、控件位置变化或需要视觉判断时，固定规则会失效，开发者要反复重写脚本或全程盯着手动接管。
+  pain_en: Such operations usually rely on fixed-coordinate scripts, RPA rules, or manual work; when interfaces
+    change, controls move, or visual judgment is needed, fixed rules break and developers must rewrite
+    scripts or watch and take over manually.
+  current_alternative: 固定坐标脚本、RPA 工具、基于 DOM 或无障碍树的自动化，以及直接人工操作；遇到界面变化时需要重写规则或人工接管。
+  current_alternative_en: Fixed-coordinate scripts, RPA tools, DOM or accessibility-tree automation, and
+    direct manual operation; interface changes force rule rewrites or manual takeover.
+  usage_reason: 推断：它用两个现成视觉模型直接读画面并输出动作，省去为每个界面编写固定选择器或坐标规则的一步，且约900行、无需训练即可接入桌面或机械臂；需要快速验证视觉驱动自动化的开发者会先试用它。
+  usage_reason_en: 'Inference: it uses two off-the-shelf vision models to read frames and emit actions
+    directly, removing the step of writing fixed selectors or coordinate rules per interface, and at ~900
+    lines with no training it can be wired to a desktop or robot arm quickly; developers who want to test
+    vision-driven automation first would try it.'

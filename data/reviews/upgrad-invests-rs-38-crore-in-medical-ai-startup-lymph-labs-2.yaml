@@ -39,3 +39,43 @@
   usage_reason: 材料未说明产品如何减少判读步骤或改善结果，无法判断医生为何会选择它。
   usage_reason_en: The material does not explain how the product reduces reading steps or improves outcomes,
     so why doctors would choose it cannot be judged.
+- id: req-full-upgrad-invests-rs-38-crore-in-medical-ai-startup-lymph-labs-2-2026-12-25
+  project_slug: upgrad-invests-rs-38-crore-in-medical-ai-startup-lymph-labs-2
+  level: full
+  reviewed_at: '2026-12-25T03:12:53Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 仅知其为获投医疗 AI 初创公司，未披露临床任务、输入材料、输出结果与痛点，连需求与痛点都写不出来，价值关无法判断。
+    evidence_ids:
+    - ev-2d28f170eff281a7
+    - ev-092bc7fe5d0584cf
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 Lymph Labs 官网或产品页，公开说明其临床使用场景、输入材料与输出结果。
+  market: ''
+  job: 候选材料只显示 Lymph Labs 是获 upGrad 投资的医疗 AI 初创公司；谁在哪个临床节点打开它、AI 接收什么材料、输出什么结果均未披露，无法还原具体任务。
+  job_en: The material only shows Lymph Labs is a medical AI startup backed by upGrad; who opens it at
+    which clinical step, what materials the AI receives and what it outputs are undisclosed, so no concrete
+    job can be reconstructed.
+  pain: 公开材料未说明淋巴相关检查判读的具体痛点，仅有淋巴液与淋巴细胞百分比的通用科普，无法证明存在刚性痛点。
+  pain_en: The product targets friction in this job, but public user evidence does not yet show the cost,
+    frequency, or consequence of leaving it unsolved.
+  current_alternative: 材料未披露现有替代方式，无法确认医生当前是人工判读、使用既有影像系统还是其他工具。
+  current_alternative_en: No current alternative is disclosed; it is unknown whether clinicians rely on
+    manual reading, existing imaging systems, or other tools.
+  usage_reason: 材料未说明产品通过什么动作减少哪一步负担或改善哪项可核对结果，无法判断用户为何会选择它。
+  usage_reason_en: The material does not explain which step the product reduces or which checkable outcome
+    it improves, so why users would choose it cannot be judged.

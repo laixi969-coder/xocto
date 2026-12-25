@@ -257,3 +257,43 @@
   usage_reason_en: 'It cannot be explained from public evidence why users would choose it: there is no
     product website, repository, documentation or user feedback to verify which step burden the dependency-free
     single-file delivery removes or which outcome it improves compared with existing practice.'
+- id: req-full-bob-2026-12-25
+  project_slug: bob
+  level: full
+  reviewed_at: '2026-12-25T03:08:29Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 公开材料只有产品功能描述，未说明用户要完成的具体任务、旧流程中哪一步费时、不采用会失去什么，也未给出任何用户痛点或替代行为证据，无法还原需求结构。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 bob 项目仓库的 README、issue 与 discussion，确认其输入格式、代理调用方式及是否有用户反馈或复现记录。
+  market: ''
+  job: 三维美术或游戏开发者在需要让 AI 代理批量生成或修改场景时，处理模型、灯光与渲染参数，产出可检查的 3D 场景或渲染图。
+  job_en: 3D artists or game developers who need an AI agent to batch-generate or modify scenes, processing
+    models, lighting and render settings to produce inspectable 3D scenes or renders.
+  pain: 公开材料未提供任何关于用户痛点的证据：没有说明代理无法操作三维场景造成什么具体损失，也没有说明人工调灯光与渲染参数在哪些环节耗时。
+  pain_en: 'Public material provides no evidence of user pain: it does not state what concrete loss arises
+    from agents being unable to operate 3D scenes, nor which steps of manual lighting and render adjustment
+    are slow.'
+  current_alternative: 公开材料未说明当前替代方式；无法确认用户是手工在建模软件中操作，还是自写脚本调用渲染引擎。
+  current_alternative_en: Public material does not describe the current alternative; it cannot be confirmed
+    whether users work manually in modeling software or write their own scripts to call a render engine.
+  usage_reason: 推断：若单文件无依赖能让代理直接调用建模、布光与路径追踪动作，可省去环境配置与脚本编写；但公开材料未给出使用场景、用户反馈或留存证据，无法确认用户为何选择它。
+  usage_reason_en: 'Inference: if a dependency-free single file lets agents directly invoke modeling,
+    lighting and path tracing actions, it could remove environment setup and script writing; but public
+    material gives no usage scenario, user feedback or retention evidence, so why users choose it cannot
+    be confirmed.'

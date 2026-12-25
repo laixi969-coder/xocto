@@ -542,3 +542,45 @@
     encryption and no-logs policy. The candidate summary's local models, plugins connecting external tools,
     private deployment and human confirmation have no public evidence, so it cannot explain why developers
     would choose it over existing intranet orchestration.
+- id: req-full-lumo-2026-12-25
+  project_slug: lumo
+  level: full
+  reviewed_at: '2026-12-25T03:10:27Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开材料只说明 Proton Lumo 是零访问加密、无日志的隐私优先 AI 助手，未记录开发者在内网搭建多 Agent 流的具体痛点、频率或不采用代价，价值结构无法从公开事实还原。
+    evidence_ids:
+    - ev-cab30d5d46d76efd
+    - ev-07aa815f967e973d
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 Proton 官方 Lumo 产品页与文档，确认是否提供本地模型、插件与私有部署能力，并查找公开的开发者部署案例或 issue 讨论。
+  market: ''
+  job: 数据敏感团队的开发者在本机或内网处理含敏感数据的推理任务时，用多 Agent 协作流与插件连接内部工具和数据源，交付一套数据不出网络边界的 Agent 工作流。
+  job_en: Developers on data-sensitive teams run inference tasks on sensitive data locally or on an intranet,
+    wiring multi-agent flows and plugins to internal tools and data sources to deliver an agent workflow
+    that never leaves the network boundary.
+  pain: 公开材料只说明 Proton Lumo 是零访问加密、无日志的隐私优先 AI 助手，未记录开发者在内网搭建多 Agent 流时遇到的具体痛点、发生频率或不采用的代价。
+  pain_en: Public materials only describe Proton Lumo as a zero-access encrypted, no-logs privacy-first
+    AI assistant; they record no specific pain, frequency, or cost of not solving the intranet multi-agent
+    workflow problem.
+  current_alternative: 公开材料未说明开发者目前如何完成内网 Agent 协作流，也未说明它替代了哪种旧做法。
+  current_alternative_en: Public materials do not show how developers currently build intranet agent workflows
+    or what existing approach this replaces.
+  usage_reason: 公开证据仅支持“隐私优先 AI 助手”这一通用定位，未说明相较旧做法通过什么具体动作减少哪一步负担，因此无法判断哪类用户会在什么情况下选择它（推断）。
+  usage_reason_en: Public evidence supports only a generic privacy-first assistant positioning and does
+    not show which concrete step it removes versus the old approach, so it is unclear which users would
+    choose it and when (inference).

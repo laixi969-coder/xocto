@@ -379,3 +379,50 @@
     plugin lets the AI agent call Trip.com search inside the conversation and return candidate hotels
     and flights, removing per-page re-entry and manual price copying, so travelers planning with an AI
     agent who need checkable live options would choose it.'
+- id: req-full-trip-deals-plugin-2026-12-25
+  project_slug: trip-deals-plugin
+  level: full
+  reviewed_at: '2026-12-25T03:12:51Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决旅行者在行程规划中检索并比较酒店与航班的需求，痛点是与预订网站割裂、需手动重输条件比价；公开材料仅证实插件提供检索能力，痛点与采用动机属工作流结构推理，非用户口述。
+    evidence_ids:
+    - ev-5aa6bb123ad4c66b
+    - ev-2de410d45f0874e7
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 170 增至 494 只反映开发者关注度，缺少代理调用量、预订转化或用户反馈，无法判断是否被持续留在工作流中。
+    evidence_ids:
+    - ev-5aa6bb123ad4c66b
+    - ev-2de410d45f0874e7
+  - gate: model
+    status: insufficient
+    reason: 插件由 Trip.com 发布，钱可能来自预订佣金或导流，属判断而非已验证事实；公开材料未披露定价、分成或结算方式。
+    evidence_ids:
+    - ev-2de410d45f0874e7
+  - gate: truth
+    status: insufficient
+    reason: 未披露返回字段、库存实时性与预订闭环，能否确定性交付可订结果、人工确认环节如何设置均无公开依据。
+    evidence_ids:
+    - ev-5aa6bb123ad4c66b
+    - ev-2de410d45f0874e7
+  next_validation: 收集 Trip.com 该插件的官方仓库 README 或 Agent Plugins v1 文档，核验返回字段、库存实时性与是否支持直接预订。
+  market: ''
+  job: 旅行者在规划行程时，让 AI 代理按目的地、日期等条件检索 Trip.com 的酒店与航班选项并比较价格，以完成预订前的筛选。
+  job_en: Travelers planning a trip ask an AI agent to search Trip.com hotel and flight options by destination
+    and dates, compare prices, and shortlist before booking.
+  pain: 公开材料只说明插件提供酒店与航班检索能力；痛点属结构推理：用户在多个预订页面间反复输入条件、逐项比价，行程规划与预订割裂，且 AI 对话中给出的建议无法直接落到可检索的库存上。
+  pain_en: 'Public material only states the plugin offers hotel and flight search; the pain is structural
+    inference: users re-enter conditions and compare options across booking pages, and chat suggestions
+    cannot be grounded in searchable inventory.'
+  current_alternative: 用户自行打开 Trip.com 或其他 OTA、比价网站手动搜索筛选，或在聊天中让 AI 给建议后再跳转预订网站重新输入条件。
+  current_alternative_en: Users manually search Trip.com, other OTAs or comparison sites, or ask a chatbot
+    for suggestions and then re-enter conditions on a booking site.
+  usage_reason: 推断：相较手动在多个页面输入与比价，插件让 AI 代理在对话中直接调用 Trip.com 检索并返回候选酒店与航班，省去用户逐站重输条件与逐项比对的步骤，因此正在对话中做行程筛选的旅行者会在需要即时候选清单时选择它。
+  usage_reason_en: 'Inference: instead of manually re-entering conditions and comparing across pages,
+    the plugin lets the agent call Trip.com search inside the conversation and return candidate hotels
+    and flights, removing per-site re-entry and item-by-item comparison, so travelers shortlisting in
+    a chat choose it when they need an immediate candidate list.'

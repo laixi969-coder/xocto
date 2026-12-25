@@ -86,3 +86,47 @@
     actions, IT staff handling one-off ad-hoc requests avoid writing and debugging a script first, removing
     the scripting step; teams receiving frequent ad-hoc desktop requests would choose it when a task is
     not worth scripting.'
+- id: req-full-marvin-ai-2026-12-25
+  project_slug: marvin-ai
+  level: full
+  reviewed_at: '2026-12-25T03:10:31Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 Windows 桌面重复操作需人工逐步执行的问题，痛点具体；但可执行动作范围未披露，价值判断基于工作流结构推理。
+    evidence_ids:
+    - ev-3db0ffebfb9e0768
+  - gate: consensus
+    status: insufficient
+    reason: 仅有项目页描述和仓库关注数，没有用户反馈、采用或持续使用证据，无法判断共识强度。
+    evidence_ids:
+    - ev-3db0ffebfb9e0768
+    - ev-d80d927b80f2b2a4
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露付费路径或企业采购方式，谁付钱尚不明确。
+    evidence_ids:
+    - ev-3db0ffebfb9e0768
+  - gate: truth
+    status: insufficient
+    reason: 桌面操作涉及权限与安全边界，材料未说明如何授权、控制及核验交付结果。
+    evidence_ids:
+    - ev-3db0ffebfb9e0768
+  next_validation: 收集 marvin-ai 仓库文档或 issue，确认其支持的桌面操作范围、权限控制方式与交付结果核验机制。
+  market: ''
+  job: 开发者和 IT 团队在 Windows 桌面上处理重复性操作时，用自然语言描述任务，由助手代为执行并返回结果。
+  job_en: Developers and IT teams handling repetitive operations on Windows desktops describe tasks in
+    plain language and have an assistant execute them and return results.
+  pain: 公开材料仅说明产品定位，未披露具体痛点；结构推理：桌面重复操作需人工逐步点击或编写脚本，耗时且易出错，非技术成员难以自行完成。
+  pain_en: 'Public materials only state the product positioning and disclose no specific pain; structural
+    inference: repetitive desktop operations require manual clicking or scripting, which is slow and error-prone,
+    and non-technical staff struggle to do them alone.'
+  current_alternative: 手动逐步操作、编写批处理或 PowerShell 脚本，或使用远程管理工具。
+  current_alternative_en: Manual step-by-step operations, writing batch or PowerShell scripts, or using
+    remote management tools.
+  usage_reason: 推断：若助手能把自然语言指令转成实际桌面操作，IT 人员就不必为一次性任务写脚本，处理零散请求的团队会更愿意尝试。
+  usage_reason_en: 'Inference: if the assistant can turn plain-language instructions into actual desktop
+    actions, IT staff avoid scripting one-off tasks, making it more attractive to teams handling ad-hoc
+    requests.'

@@ -83,30 +83,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-24</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-25</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>人工登录各应用后台手动触发工作流，或编写脚本调用 Pipedream API。</dd></div>
+      <div><dt>替代了什么</dt><dd>人工登录各应用后台手动触发工作流，或编写脚本调用 Pipedream API；公开材料未提供用户对旧做法的反馈。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是 AI 助手从对话走向触发既有自动化工作流。切入可面向已用 Pipedream 的中小团队，按工作流触发次数或托管部署收费，而非卖通用连接器。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较手工切换后台或写脚本，pipedream-mcp 让 AI 助手直接触发已配置工作流并调用集成与事件源，减少人工切换和脚本维护，因此已用 Pipedream 的团队会在跨应用任务中选用它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集 pipedream-mcp 仓库 README 或 issue 中关于权限范围与人工确认边界的说明。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较手工切换后台或维护脚本，该服务器让 AI 助手直接触发已配置工作流并调用集成与事件源，减少人工切换和脚本维护；已使用 Pipedream 的团队在跨应用任务中可能因此选用它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集 pipedream-mcp 仓库 README 或 issue 中关于权限范围、人工确认边界与失败处理的公开说明。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>运营或开发人员在 Windows 上让 AI 助手触发已配置的 Pipedream 工作流，处理应用集成与事件源，完成跨应用任务。</p>
-      <p>跨应用任务需要在多个后台手工切换和触发工作流，AI 助手无法直接操作既有自动化。</p>
+      <p>运营或开发人员在 Windows 上使用 AI 助手时，需要触发已配置的 Pipedream 工作流、调用应用集成与事件源并发送自定义 HTTP 请求，以完成跨应用任务。</p>
+      <p>公开材料只说明该服务器连接 AI 助手与 Pipedream 工作流；据此推断，旧流程中跨应用任务需要在多个后台手工切换触发，或由人编写脚本调用 Pipedream API，AI 助手无法直接操作既有自动化。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决 AI 助手无法直接触发既有 Pipedream 工作流的问题，痛点是跨应用任务需手工切换后台或写脚本；公开说明已给出输入、动作与交付闭环，属工作流结构推理，非用户采用证据。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较手工切换后台或写脚本，pipedream-mcp 让 AI 助手直接触发已配置工作流并调用集成与事件源，减少人工切换和脚本维护，因此已用 Pipedream 的团队会在跨应用任务中选用它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集 pipedream-mcp 仓库 README 或 issue 中关于权限范围与人工确认边界的说明。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决 AI 助手无法直接触发既有 Pipedream 工作流的问题；公开材料显示其支持触发工作流、调用应用集成与事件源及自定义 HTTP 请求，旧替代是手工切换后台或写脚本，属工作流结构推理。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较手工切换后台或维护脚本，该服务器让 AI 助手直接触发已配置工作流并调用集成与事件源，减少人工切换和脚本维护；已使用 Pipedream 的团队在跨应用任务中可能因此选用它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集 pipedream-mcp 仓库 README 或 issue 中关于权限范围、人工确认边界与失败处理的公开说明。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -114,28 +114,31 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决 AI 助手无法直接触发既有 Pipedream 工作流的问题，痛点是跨应用任务需手工切换后台或写脚本；公开说明已给出输入、动作与交付闭环，属工作流结构推理，非用户采用证据。</p>
+          <p>它解决 AI 助手无法直接触发既有 Pipedream 工作流的问题；公开材料显示其支持触发工作流、调用应用集成与事件源及自定义 HTTP 请求，旧替代是手工切换后台或写脚本，属工作流结构推理。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仅有 83 星，缺少分叉、议题、用户反馈或客户案例，无法确认持续采用；星数只反映关注度，不能解释用户为何选择它。</p>
+          <p>仓库星标从 83 增至 223 仅反映关注度，公开材料没有用户反馈、客户案例或重复使用证据，无法确认持续采用。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://diasartem381.github.io/pipedream-mcp/" target="_blank" rel="noopener">pipedream-mcp · 2026-12-23 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源免费，未披露付费路径；可能靠托管部署或按触发次数收费，这是判断而非已验证事实，买方与收费方均未在公开材料中出现。</p>
+          <p>公开材料未披露定价或付费路径；可能由已付费的 Pipedream 团队自用，或靠托管部署收费，这是判断而非已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>仅限 Windows 且依赖 Pipedream 账号，权限范围与人工确认边界未说明，无法核对承诺能否确定性交付。</p>
+          <p>公开材料仅说明连接 AI 助手与 Pipedream 工作流，未说明权限范围、人工确认边界及失败处理，交付确定性尚缺证据。</p>
         </article>
       </div>
     </details>
@@ -158,7 +161,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-24。未发现仅限该覆盖范围。 · 2026-12-24</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-25。未发现仅限该覆盖范围。 · 2026-12-25</p>
       </div>
     </div>
   </section>
@@ -227,7 +230,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1339 个 →
+        AI + 开发 共 1366 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -274,14 +277,14 @@
     </ul>
 
     <div class="pager">
-      <a class="pager-item pager-prev" href="../p/infinite-pokemon.html">
+      <a class="pager-item pager-prev" href="../p/pieces-for-developers.html">
         <span class="pager-k">上一个</span>
-        <span class="pager-n">infinite-pokemon</span>
+        <span class="pager-n">Pieces For Developers</span>
       </a>
 
-      <a class="pager-item pager-next" href="../p/wikiskill.html">
+      <a class="pager-item pager-next" href="../p/smol-developer.html">
         <span class="pager-k">下一个</span>
-        <span class="pager-n">WikiSkill</span>
+        <span class="pager-n">smol-developer</span>
       </a>
     </div>
   </nav>
@@ -319,7 +322,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4502 个案例 · 178 份生意判断</span>
+    <span>4574 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-25</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

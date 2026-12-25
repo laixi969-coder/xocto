@@ -82,29 +82,29 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-24</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-25</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>团队通常用设计规范文档、组件库、截图对比和人工代码审查约束代理输出；公开材料未提供这些替代方式的使用数据。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未描述现有替代方式；按工作流结构推断，团队通常依靠设计规范文档、组件库、截图对比和人工代码审查来约束代理输出，缺少可交互的校准环节。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势：AI 编码代理开始进入界面修改环节，团队需要把设计品味和文案规范变成代理可读取的校准步骤。切入：从有设计系统的 SaaS 团队或设计工具厂商进入，把品牌设计规范做成可交互校准服务，按团队席位或项目收费。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：tastelab 把设计、动效和 UI 文案校准做成人类与 AI 编码代理都能使用的交互式服务器，让团队在代理改界面前先校准偏好，减少事后逐页返工；有设计系统的产品团队在代理频繁改界面时会选择它。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：tastelab 把设计、动效和 UI 文案的校准做成人类与 AI 编码代理都能使用的交互式服务器，让团队在代理改界面前先校准偏好，减少事后逐页返工；有设计系统的产品团队在代理频繁改界面时会选择它。</dd></div>
       <div><dt>风险与下一步核验</dt><dd>查看 tastelab 仓库的 README、部署文档和 issue 讨论，确认校准流程、代理接入方式及是否有团队实际使用案例。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>产品设计师或前端工程师在让 AI 编码代理修改界面时，处理设计规范、动效参数和 UI 文案等材料，完成对代理产出的风格校准，避免页面偏离团队设计系统。</p>
-      <p>公开材料只说明产品面向 AI 编码代理提供上下文、评估与验证基础设施，未直接描述用户痛点；结构推理是：代理能改代码但缺少可交互的偏好校准环节，团队需靠规范文档和人工审查反复修正风格偏差。</p>
+      <p>产品设计师或前端工程师在让 AI 编码代理修改界面时，需要把团队的设计、动效和 UI 文案偏好校准成可被代理读取的约束，再让代理据此产出与团队风格一致的页面。</p>
+      <p>公开仓库简介只说明产品定位为面向人类与 AI 编码代理的交互式设计、动效和 UI 文案校准服务器；材料未包含用户抱怨或客户案例，因此“代理产出偏离团队规范、需要反复返工”是工作流结构推理，不是已核实的用户痛点。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决 AI 编码代理改界面时设计、动效和文案偏离团队规范、需反复返工的问题；公开仓库简介确认产品定位，但具体校准动作与交付闭环仍属工作流结构推理。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：tastelab 把设计、动效和 UI 文案校准做成人类与 AI 编码代理都能使用的交互式服务器，让团队在代理改界面前先校准偏好，减少事后逐页返工；有设计系统的产品团队在代理频繁改界面时会选择它。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决 AI 编码代理改界面时设计与文案偏离团队规范、需要反复返工的问题；工作流结构成立，但具体校准动作仍待核验。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：tastelab 把设计、动效和 UI 文案的校准做成人类与 AI 编码代理都能使用的交互式服务器，让团队在代理改界面前先校准偏好，减少事后逐页返工；有设计系统的产品团队在代理频繁改界面时会选择它。</p></div>
         <div><span class="field-k">会改变判断的未知</span><p>查看 tastelab 仓库的 README、部署文档和 issue 讨论，确认校准流程、代理接入方式及是否有团队实际使用案例。</p></div>
       </div>
       <div class="gate-audit">
@@ -113,28 +113,34 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决 AI 编码代理改界面时设计、动效和文案偏离团队规范、需反复返工的问题；公开仓库简介确认产品定位，但具体校准动作与交付闭环仍属工作流结构推理。</p>
+          <p>它解决 AI 编码代理改界面时设计与文案偏离团队规范、需要反复返工的问题；工作流结构成立，但具体校准动作仍待核验。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/PostHog/tastelab" target="_blank" rel="noopener">tastelab · 2026-12-09 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库有 777 星，说明开发者关注；但公开材料没有团队采用、持续使用或用户反馈，关注度不能证明共识已形成。</p>
+          <p>仓库星标从 777 增至 792，说明开发者关注度上升，但星标只反映关注，不能证明团队采用或持续使用；缺少 issue、讨论或客户案例。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/PostHog/tastelab" target="_blank" rel="noopener">tastelab · 2026-12-09 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源仓库未披露定价或商业收费方式；可能的付费方是使用设计系统的产品团队或设计工具厂商，这是推断而非已验证事实。</p>
+          <p>开源仓库未披露定价或商业收费方式；可能的付费方是使用设计系统的产品团队或设计工具厂商，这是推断，不是已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>材料只有仓库简介和星标，尚不能确认校准结果是否可复现、代理能否稳定读取，以及人工确认边界是否清晰。</p>
+          <p>材料只有仓库简介，尚不能确认校准结果是否可复现、代理能否稳定读取，以及人工确认边界。</p>
         </article>
       </div>
     </details>
@@ -157,7 +163,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-24。未发现仅限该覆盖范围。 · 2026-12-24</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-25。未发现仅限该覆盖范围。 · 2026-12-25</p>
       </div>
     </div>
   </section>
@@ -241,7 +247,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1339 个 →
+        AI + 开发 共 1366 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -333,7 +339,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4502 个案例 · 178 份生意判断</span>
+    <span>4574 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-25</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

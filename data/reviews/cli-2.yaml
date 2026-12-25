@@ -41,3 +41,54 @@
     and provides one-command MCP setup, letting creators trigger batch generation directly from existing
     scripts or coding agents and reducing item-by-item web operations and manual downloads, so teams needing
     batch assets would try it.'
+- id: req-full-cli-2-2026-12-25
+  project_slug: cli-2
+  level: full
+  reviewed_at: '2026-12-25T03:08:45Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决批量生成媒体素材时网页逐个操作、难以接入脚本和代理的痛点，旧做法是手工下载或自写接口脚本；该判断基于产品能力与任务结构推理，公开材料未含用户抱怨或案例。
+    evidence_ids:
+    - ev-75b822a42067413e
+    - ev-0e6bd755a1e5887d
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有 ImagineArt 平台面向品牌与创意团队的定位说明，缺少 CLI 的用户反馈、客户案例或持续使用证据，无法判断创作者是否已把它留在工作流里。
+    evidence_ids:
+    - ev-75b822a42067413e
+    - ev-26939474b0910f92
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露 CLI 的定价或调用计费方式，买方可能是内容团队或开发者，但付费路径尚无公开证据，属商业证据缺口而非需求不成立。
+    evidence_ids:
+    - ev-51f19670435bc4b5
+    - ev-86a8dc6a714aefce
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明生成结果的版权授权、内容审核与人工确认边界，批量生成的确定性交付仍缺少文档或可复现实测。
+    evidence_ids:
+    - ev-909c46fc2a373681
+    - ev-c34414bb179f178d
+  next_validation: 收集 ImagineArt CLI 官方文档或定价页，核验生成调用计费方式、输出授权与人工审核边界。
+  market: ''
+  job: 内容创作者在终端或 Claude Code、Cursor 等编码代理中，把批量图像、视频和音乐生成需求作为命令输入，拿到可下载的媒体素材并接入现有制作流程。
+  job_en: Content creators enter batch image, video and music generation requests as commands in the terminal
+    or coding agents such as Claude Code and Cursor, receive downloadable media assets and feed them into
+    existing production workflows.
+  pain: 公开材料只说明 ImagineArt 是面向品牌与创意团队的多模型创作平台，未提供用户抱怨；从任务结构推断，批量生成素材若在网页界面逐个操作并手工下载，难以接入脚本与代理工作流，重复劳动多。
+  pain_en: Public materials only describe ImagineArt as a multi-model creative platform for brands and
+    creative teams, with no user complaints; by task structure, batch-generating assets item by item in
+    a web interface and downloading manually is hard to integrate into scripts and agent workflows and
+    creates repetitive work.
+  current_alternative: 公开材料未说明用户当前替代方式；从任务结构推断，旧做法是在网页生成工具中逐个生成并下载，或自行编写调用生成接口的脚本。
+  current_alternative_en: Public materials do not state current alternatives; by task structure, the old
+    approach is generating and downloading one by one in web generation tools, or writing custom scripts
+    that call generation APIs.
+  usage_reason: 推断：相较网页逐个操作或自写接口脚本，ImagineArt CLI 把图像、视频和音乐生成封装成终端命令并提供一键 MCP 配置，创作者可在现有脚本或编码代理中直接触发批量生成，减少网页逐个操作和手工下载的步骤，因此需要批量素材的团队会尝试它。
+  usage_reason_en: 'Inference: compared with item-by-item web operations or custom API scripts, ImagineArt
+    CLI wraps image, video and music generation into terminal commands and provides one-command MCP setup,
+    letting creators trigger batch generation directly from existing scripts or coding agents and reducing
+    item-by-item web operations and manual downloads, so teams needing batch assets would try it.'

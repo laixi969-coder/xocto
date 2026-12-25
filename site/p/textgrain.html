@@ -82,7 +82,7 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-19</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-25</p>
       </div>
     </div>
     <dl class="decision-list">
@@ -90,21 +90,21 @@
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是模型厂商开始把生成文本的来源标记做成可公开复现的基础设施，而不是只停留在政策声明。切入可放在内容平台、新闻机构和模型部署方的合规审核环节：把水印嵌入与检测做成可审计的交付服务，但需先确认检测准确率和跨模型兼容性。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较人工审核或事后声明，textGrain 在生成阶段按熵校准嵌入水印，检测端用同一分词器、分块与密钥重建分区和代价表，使下游可以程序化核验来源，减少审核人员逐篇判断的负担；内容平台和模型部署方在需要可审计来源标记时会选择它。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较人工审核或事后声明，textGrain 在生成阶段按熵校准嵌入水印，检测端用同一分词器、上下文窗口和密钥伪随机构造重建分区与代价表，使下游可以用检测程序核验来源，减少审核人员逐篇判断的负担；内容平台和模型部署方在需要可审计来源标记时会选择它。</dd></div>
       <div><dt>风险与下一步核验</dt><dd>收集 textGrain 仓库的 README、issue 或讨论，确认检测流程、误判率、跨模型兼容性及是否有平台或机构部署案例。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>模型部署团队在生成文本时按熵校准方式嵌入水印，内容平台审核或来源核验人员在发布、审核环节用同一密钥和分词器检测文本是否带有该水印，以完成来源核验。</p>
-      <p>模型生成文本与人工文本难以区分，平台和机构缺少可复现的技术手段核验来源；仅靠人工判断或事后声明，无法在审核环节稳定识别。公开材料还显示存在专门去除 ChatGPT 水印的工具，说明来源标记本身面临被清除的风险。</p>
+      <p>模型部署团队在生成文本时嵌入可检测的来源水印，内容平台审核人员或来源核验人员在发布、审核环节处理模型生成文本时，判断文本是否带有该水印并核验来源。</p>
+      <p>模型生成文本与人工文本难以区分，平台和机构缺少可复现的技术手段核验来源；仅靠人工判断或事后声明，无法在审核环节稳定识别。公开材料还显示存在专门去除 ChatGPT 水印的免费工具，说明来源标记本身面临被清除的对抗压力。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决模型生成文本来源难核验的需求，痛点是平台审核与机构合规缺少可复现的技术标记；技术报告给出嵌入与检测共用分词器、分块和密钥的闭环，属工作流结构推理，尚无用户采用数据。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较人工审核或事后声明，textGrain 在生成阶段按熵校准嵌入水印，检测端用同一分词器、分块与密钥重建分区和代价表，使下游可以程序化核验来源，减少审核人员逐篇判断的负担；内容平台和模型部署方在需要可审计来源标记时会选择它。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决模型生成文本来源难核验的问题，痛点在于平台审核和机构合规缺少可复现的技术标记；技术报告已给出嵌入与检测的基本路径，属于工作流结构推理。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较人工审核或事后声明，textGrain 在生成阶段按熵校准嵌入水印，检测端用同一分词器、上下文窗口和密钥伪随机构造重建分区与代价表，使下游可以用检测程序核验来源，减少审核人员逐篇判断的负担；内容平台和模型部署方在需要可审计来源标记时会选择它。</p></div>
         <div><span class="field-k">会改变判断的未知</span><p>收集 textGrain 仓库的 README、issue 或讨论，确认检测流程、误判率、跨模型兼容性及是否有平台或机构部署案例。</p></div>
       </div>
       <div class="gate-audit">
@@ -113,14 +113,14 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决模型生成文本来源难核验的需求，痛点是平台审核与机构合规缺少可复现的技术标记；技术报告给出嵌入与检测共用分词器、分块和密钥的闭环，属工作流结构推理，尚无用户采用数据。</p>
+          <p>它解决模型生成文本来源难核验的问题，痛点在于平台审核和机构合规缺少可复现的技术标记；技术报告已给出嵌入与检测的基本路径，属于工作流结构推理。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料只有技术报告与论文，未见平台采用、客户案例或持续使用证据；去水印工具的存在说明需求侧有对抗行为，但不能证明共识已形成。</p>
+          <p>公开材料只有技术报告与论文，没有平台采用、客户案例或持续使用证据；免费去水印工具的存在说明对抗压力，但不能证明共识已形成。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -134,7 +134,7 @@
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>技术报告描述了检测端重建分区与代价表的机制，但参考实现能否在真实生成流程中稳定嵌入、误判率如何、是否跨模型兼容，公开材料均未给出；交付确定性尚未核验。</p>
+          <p>参考实现能否在真实生成流程中稳定嵌入、检测误判率如何、是否跨模型兼容，公开材料均未给出；交付确定性尚未核验。</p>
         </article>
       </div>
     </details>
@@ -157,7 +157,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-19。未发现仅限该覆盖范围。 · 2026-12-19</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-25。未发现仅限该覆盖范围。 · 2026-12-25</p>
       </div>
     </div>
   </section>
@@ -183,13 +183,13 @@
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://github.com/openai/textgrain" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">textGrain</span>
-        <span class="row-desc">开源信息 · 模型部署团队在生成文本时调用 textGrain 的参考实现，按熵校准方式嵌入水印；内容审核或来源核验人员随后检测文本是否带有该水印。仓库目前只提供参考实现，具体检测流程、误判率和生产交付仍待核验。</span>
-        <span class="row-tail">2026-12-08</span>
-      </div></a></li>
       <li><a href="https://arxiv.org/abs/2612.12290" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">arxiv.org</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://textgrain.si/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">textgrain.si</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
       </div></a></li>
@@ -198,10 +198,10 @@
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
       </div></a></li>
-      <li><a href="https://textgrain.si/" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">textgrain.si</span>
-        <span class="row-desc">用户痛点</span>
-        <span class="row-tail"></span>
+      <li><a href="https://github.com/openai/textgrain" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">textGrain</span>
+        <span class="row-desc">开源信息 · 模型部署团队在生成文本时调用 textGrain 的参考实现，按熵校准方式嵌入水印；内容审核或来源核验人员随后检测文本是否带有该水印。仓库目前只提供参考实现，具体检测流程、误判率和生产交付仍待核验。</span>
+        <span class="row-tail">2026-12-08</span>
       </div></a></li>
     </ul>
   </section>
@@ -241,7 +241,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=%E5%9F%BA%E7%A1%80%E5%B1%82">
-        基础层 共 502 个 →
+        基础层 共 509 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -333,7 +333,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4502 个案例 · 178 份生意判断</span>
+    <span>4574 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-25</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

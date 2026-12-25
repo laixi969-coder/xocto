@@ -419,3 +419,46 @@
   usage_reason_en: 'No public evidence explains why users would choose it: input format, investigation
     actions, output assessment, and any usage feedback are absent; only a one-line positioning statement
     exists.'
+- id: req-full-sfd-2026-12-25
+  project_slug: sfd
+  level: full
+  reviewed_at: '2026-12-25T03:12:07Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决告警初筛需人工翻查日志、云端分析涉及数据外传的痛点，但所引证据均为超流体物理讲义，与安全运维无关，无法支撑痛点刚性、替代行为与交付确定性。
+    evidence_ids:
+    - ev-4831d18179068b6c
+    - ev-c0bef6071e92104f
+    - ev-4454614e2cc53236
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Superfluid Defence 官方仓库 README 与部署文档，核验本地 AI 调查员的输入格式、调查动作、输出研判及人工确认流程。
+  market: ''
+  job: 安全运维人员在收到告警后，需要读取日志与监控数据，完成初步研判并决定是否升级处置。
+  job_en: Security operations staff receiving an alert must read logs and monitoring data, complete an
+    initial assessment, and decide whether to escalate.
+  pain: 公开材料未提供任何安全运维人员关于告警翻查负担或数据外传顾虑的表述；现有证据全部是超流体物理讲义，与告警排查无关。
+  pain_en: No public material records any security operations staff describing alert-triage burden or
+    data-egress concerns; all cited evidence is superfluidity physics lecture material unrelated to alert
+    triage.
+  current_alternative: 公开材料未描述安全团队当前的替代做法；仅能从摘要推断为人工翻查日志或云端安全分析工具，属结构推理而非事实。
+  current_alternative_en: Public material does not describe current alternatives; manual log review or
+    cloud security analytics is only inferred from the summary, not documented fact.
+  usage_reason: 推断：若本地 AI 调查员能直接读取监控数据并给出可复核的初步研判，可省去人工逐条翻查日志和上传敏感数据的步骤，适合不愿外传数据的安全团队；但输入格式、调查动作与交付结果均未公开，无法确认该因果链成立。
+  usage_reason_en: 'Inference: if a local AI investigator reads monitoring data and returns a reviewable
+    initial assessment, it would remove manual log-by-log review and sensitive-data uploads, suiting teams
+    unwilling to send data out; however input format, investigation actions and deliverable are undisclosed,
+    so the causal chain is unconfirmed.'

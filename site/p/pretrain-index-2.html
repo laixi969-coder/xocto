@@ -83,30 +83,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-24</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-25</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>手动搜索论文和官方公告、维护个人表格或笔记、依赖零散博客汇总。</dd></div>
+      <div><dt>替代了什么</dt><dd>手动检索论文与官方公告、维护个人表格或笔记、依赖零散博客汇总，或直接向模型团队询问。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是预训练算力与规格信息从零散博客和论文，转向结构化、可查询的知识库。切入可面向模型训练成本评估和算力采购研究，把规格图谱与来源核验做成订阅式数据服务；但需确认它是否只是公开资料的整理。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：pretrain-index 把规格、集群和来源组织成可查询的图谱并通过 API 或 MCP 返回，研究员不必逐条搜集和手工建表，能直接拿到带来源的对比材料；需要频繁核对预训练规格的研究和咨询人员会因此选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集 pretrain-index 仓库的 issue 或讨论区，查看用户对数据准确性、更新频率和来源核验的反馈。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较逐条检索和手工建表，pretrain-index 把 354 份规格、1,450 条关系与 1,104 个来源组织成 Markdown 知识库和轻量图谱，并通过 REST/Scalar API 与 MCP 直接返回带来源的条目，省去搜集与建表步骤；需要频繁核对预训练规格并保留引用链的研究与咨询人员会在写报告或评估方案时选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集 pretrain-index 仓库的 issue 与 discussion，查看用户对规格准确性、来源核验方式、更新频率及 API/MCP 可用性的公开反馈。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>AI 基础设施研究员在评估预训练方案时，需要查阅各实验室的集群规格和来源，并整理成可引用的对比材料。</p>
-      <p>公开材料未直接描述用户痛点；结构推理是预训练规格和集群信息散落在论文、博客和公告中，研究员要逐条搜集、核对来源并手工整理，耗时且容易过时。</p>
+      <p>AI 基础设施研究员或技术分析师在评估预训练方案、撰写训练成本或算力报告时，需要把各前沿实验室的集群规格、参数与来源链接整理成可引用的对比材料。</p>
+      <p>预训练规格与集群信息散落在论文、技术博客和官方公告中，逐条搜集、核对来源并手工建表耗时且容易过时；公开材料未提供用户抱怨或客户案例，此痛点为基于任务结构的工作流推理。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决预训练规格与集群信息分散、需手工搜集核对的问题，结构化图谱加来源可减少整理负担；这是基于产品说明的结构推理，尚无用户反馈佐证。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：pretrain-index 把规格、集群和来源组织成可查询的图谱并通过 API 或 MCP 返回，研究员不必逐条搜集和手工建表，能直接拿到带来源的对比材料；需要频繁核对预训练规格的研究和咨询人员会因此选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集 pretrain-index 仓库的 issue 或讨论区，查看用户对数据准确性、更新频率和来源核验的反馈。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决预训练规格与集群信息分散、需手工搜集核对并整理成可引用材料的需求，痛点在于逐条查证耗时且易过时；公开材料显示其以 354 份规格、1,450 条关系、1,104 个来源的图谱加 API/MCP 交付，属工作流结构推理，尚无用户反馈佐证。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较逐条检索和手工建表，pretrain-index 把 354 份规格、1,450 条关系与 1,104 个来源组织成 Markdown 知识库和轻量图谱，并通过 REST/Scalar API 与 MCP 直接返回带来源的条目，省去搜集与建表步骤；需要频繁核对预训练规格并保留引用链的研究与咨询人员会在写报告或评估方案时选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集 pretrain-index 仓库的 issue 与 discussion，查看用户对规格准确性、来源核验方式、更新频率及 API/MCP 可用性的公开反馈。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -114,28 +114,34 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决预训练规格与集群信息分散、需手工搜集核对的问题，结构化图谱加来源可减少整理负担；这是基于产品说明的结构推理，尚无用户反馈佐证。</p>
+          <p>它解决预训练规格与集群信息分散、需手工搜集核对并整理成可引用材料的需求，痛点在于逐条查证耗时且易过时；公开材料显示其以 354 份规格、1,450 条关系、1,104 个来源的图谱加 API/MCP 交付，属工作流结构推理，尚无用户反馈佐证。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://pretrainindex.org" target="_blank" rel="noopener">pretrain-index · 2026-12-20 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库有 1,735 个星标和 460 个分叉，属于关注度信号，没有用户反馈或持续使用证据。</p>
+          <p>仓库星标从 1,735 增至 1,798，属关注度信号，不能证明持续采用；公开材料没有 issue、讨论或用户评价说明研究者是否真的把它留在核对流程中。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://pretrainindex.org" target="_blank" rel="noopener">pretrain-index · 2026-12-20 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源项目未披露收费方式，买方可能是研究机构、咨询公司或模型团队，付费路径尚不明确。</p>
+          <p>开源项目未披露定价或收费方式，潜在买方可能是研究机构、咨询公司或模型团队，但这是判断而非已验证事实；仅有星标增长，没有付费或采购路径证据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>1,104 个来源的核验方式和更新频率未说明，规格数据是否准确、是否及时更新无法核对。</p>
+          <p>宣称 1,104 个来源为 live-verified，但未公开核验方法、更新频率与错误修正机制，规格数据是否准确及时无法核对；API 与 MCP 的实际可用性也缺少可复现实测。</p>
         </article>
       </div>
     </details>
@@ -158,7 +164,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-24。未发现仅限该覆盖范围。 · 2026-12-24</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-25。未发现仅限该覆盖范围。 · 2026-12-25</p>
       </div>
     </div>
   </section>
@@ -227,7 +233,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=%E5%9F%BA%E7%A1%80%E5%B1%82">
-        基础层 共 502 个 →
+        基础层 共 509 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +325,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4502 个案例 · 178 份生意判断</span>
+    <span>4574 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-25</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

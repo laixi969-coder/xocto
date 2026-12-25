@@ -142,3 +142,54 @@
     stay online and manual connection setup, t3code uses scan-to-pair to take over a running session directly,
     removing the connection setup step, so it would be chosen when away from the desk but still watching
     a long task; no user feedback yet confirms this motive.'
+- id: req-full-t3code-2026-12-25
+  project_slug: t3code
+  level: full
+  reviewed_at: '2026-12-25T03:12:37Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决编码代理长任务期间开发者离开工位就无法查看进度或继续指令的痛点，公开材料显示代理跑在本机、可从手机或任意电脑接管会话并批准下一步，交付路径清晰；此为工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-94a68ac89a9eb208
+    - ev-c7927db83f009099
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有产品说明与发布页，缺少用户评价、issue 讨论或重复使用证据，无法判断开发者是否已把它留在工作流里。
+    evidence_ids:
+    - ev-528367917bb0bf0a
+    - ev-7d3fd721d9887fd6
+  - gate: model
+    status: insufficient
+    reason: 项目为开源控制面，公开材料未披露定价、付费方或商业路径，买方与收费方式不明；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-2b0dfdbabe2c74ac
+    - ev-47f2a304035c82ed
+  - gate: truth
+    status: insufficient
+    reason: 官网提到权限模式与 FAQ，但未公开说明扫码接管会话的安全边界、人工确认机制与自托管方式，承诺能否确定性交付尚缺证据。
+    evidence_ids:
+    - ev-c7927db83f009099
+    - ev-54766e25274eaa5e
+  next_validation: 收集 t3code 仓库的 issue 与 discussion，确认扫码接管会话的权限与安全边界、自托管部署方式，以及开发者实际使用反馈。
+  market: ''
+  job: 开发者在工位启动 Claude Code / Codex 等编码代理的长任务后离开电脑，用手机或另一台电脑扫码配对，接管仍在运行的会话，查看进度并继续下达或批准下一步指令。
+  job_en: A developer starts a long-running Claude Code / Codex agent task at the desk, then leaves the
+    computer and uses a phone or another machine to scan-pair, take over the still-running session, check
+    progress, and keep issuing or approving the next steps.
+  pain: 编码代理执行长任务时，开发者一旦离开工位就无法查看进度或下达下一步，只能等回到电脑前；任务可能空转、卡在等待确认，或错过继续推进的时机。
+  pain_en: While a coding agent runs a long task, a developer who leaves the desk cannot check progress
+    or issue the next instruction and must wait until back at the computer; the task may idle, stall on
+    a pending approval, or miss the moment to keep moving.
+  current_alternative: 目前多靠留在电脑前等待，或用远程桌面、SSH 连回本机终端，需要本机保持在线并手动配置连接。
+  current_alternative_en: Today developers mostly stay at the computer waiting, or connect back to the
+    local terminal via remote desktop or SSH, which requires the local machine to stay online and manual
+    connection setup.
+  usage_reason: 推断：相较远程桌面或 SSH 需要本机在线并手动配置连接，t3code 把代理跑在本机、用扫码配对直接接管运行中的会话，省去连接配置这一步，因此会在离开工位但仍需盯住长任务或批准下一步时选择它；尚无用户反馈证实这一动机。
+  usage_reason_en: 'Inference: compared with remote desktop or SSH, which need the local machine online
+    and manual connection setup, t3code runs the agents on the local machine and uses scan-to-pair to
+    take over a running session directly, removing the connection-setup step; developers would choose
+    it when away from the desk but still needing to watch a long task or approve the next step. No user
+    feedback yet confirms this motive.'

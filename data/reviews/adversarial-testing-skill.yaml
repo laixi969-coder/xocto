@@ -1532,3 +1532,46 @@
     and blind attacking across two AIs, removing the step of hand-crafting attack scenarios and keeping
     the attacker free of source priors; security engineers doing pre-release self-checks without budget
     for full pentests would pick it.'
+- id: req-full-adversarial-testing-skill-2026-12-25
+  project_slug: adversarial-testing-skill
+  level: full
+  reviewed_at: '2026-12-25T03:07:34Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“让两个 AI 对打来测你的产品：一个读源码，一个蒙着眼当黑客”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该仓库的 issue、discussion 与 README 更新，查找可复现的漏洞发现案例、误报反馈及是否出现定价或托管服务页面。
+  market: ''
+  job: 安全工程师或独立开发者在发布前，把自家产品源码交给一个 AI 读代码、另一个 AI 在看不到源码的情况下扮演攻击者，用多轮对打找出漏洞，并据此修补后再上线。
+  job_en: A security engineer or solo developer, before shipping, hands their product source to one AI
+    that reads the code and another AI that attacks it blind, running multi-round adversarial exchanges
+    to surface vulnerabilities and patch them before release.
+  pain: 公开材料只给出产品说明与 43 个仓库收藏，没有用户抱怨或案例；从工作流结构推断，痛点在于人工渗透测试成本高、周期长，而单靠开发者自查或单一 AI 代码审查容易漏掉跨模块逻辑漏洞，不测就上线则把风险留给生产环境。
+  pain_en: Public materials offer only the product description and 43 repository stars, with no user complaints
+    or cases; inferred from workflow structure, the pain is that manual penetration testing is costly
+    and slow, self-review or a single AI code review misses cross-module logic flaws, and shipping untested
+    pushes risk into production.
+  current_alternative: 公开材料未说明用户现有做法；结构上可推断的替代是人工渗透测试与漏洞赏金、静态扫描工具、以及开发者自己让单个 AI 做代码审查或手工构造攻击用例。
+  current_alternative_en: Public materials do not describe current practice; structurally inferable alternatives
+    are manual pentests and bug bounties, static scanners, and developers prompting a single AI for code
+    review or hand-crafting attack cases.
+  usage_reason: 推断：相较人工渗透测试或单个 AI 审查，该工作流把“读源码找薄弱点”和“盲测攻击”拆给两个 AI 对打，省去人工编写攻击用例与反复切换视角的步骤，并让攻击方不受源码先验影响；安全工程师在发布前自查、预算不足以做完整渗透测试时会选择它。
+  usage_reason_en: 'Inference: versus manual pentests or a single AI review, the workflow splits code-reading
+    and blind attacking across two AIs that spar, removing the step of hand-writing attack cases and forcing
+    perspective switches, while keeping the attacker free of source-code priors; security engineers doing
+    pre-release self-checks without budget for a full pentest would pick it.'

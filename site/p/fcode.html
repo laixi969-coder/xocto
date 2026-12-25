@@ -83,59 +83,71 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-24</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-25</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未记录开发者当前如何完成同类任务；候选摘要仅描述 fcode 自身功能，未说明其替代的旧做法（如现有编码代理 CLI、编辑器插件或脚本）。</dd></div>
+      <div><dt>替代了什么</dt><dd>开发者通常使用现有编码代理的命令行或编辑器插件，配合脚本、终端和手工复制上下文完成多步骤任务，多代理协作则靠人工拆分或自建编排。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
-      <div><dt>xOcto 的判断</dt><dd><strong>解决问题，但需求刚性不足</strong>
+      <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是编码代理从单一聊天窗口转向可编排、可接入多种工具的运行环境。切入可从需要多代理分工的遗留代码迁移、批量重构或测试修复流程进入，按项目或结果收费；但通用编码代理竞争已很拥挤，需找到具体工程环节的差异。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：若 fcode 能把命令行、终端界面、桌面端与 MCP、ACP 接入放在同一运行环境并内置 /swarm 协作，需要多代理协作的开发者可能因此减少界面切换与手工拆分任务的步骤；但公开材料未提供任何采用或反馈证据支持这一动机。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集 fcode 官方仓库或官网的 README、发布说明与 issue 讨论，确认其真实产品定位、可复现的编码代理任务交付结果及人工确认流程。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：fcode 把命令行、终端界面、桌面端和 MCP、ACP 接入放在同一运行环境中，并内置 /swarm 协作，减少开发者在多个界面间切换和手工拆分代理任务的步骤；需要多代理协作或统一工具接入的开发者可能因此选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集 fcode 官方文档或公开仓库中的可复现实测、issue 讨论与发布说明，核验多代理任务的实际交付结果、人工确认流程和安全边界。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>开发者希望在本地终端或桌面环境中，把代码库修改、命令执行和多代理协作任务交给编码代理，并通过 MCP、ACP 接入外部工具或代理完成开发工作。</p>
-      <p>公开材料未提供任何用户痛点证据：没有开发者反馈、issue 讨论或客户案例说明在编辑器、终端与外部工具间切换或手工拆分多代理任务造成了何种可核对负担。</p>
-      <strong>值得拆解</strong>
+      <p>开发者在本地终端或桌面环境中，把代码库修改、命令执行和多代理协作任务交给编码代理，并通过 MCP、ACP 接入外部工具或代理完成开发工作。</p>
+      <p>公开材料只说明 fcode 提供 CLI、TUI、桌面端、MCP/ACP 接入与 /swarm，未直接记录用户抱怨；结构推理是：编码代理若分散在编辑器插件、终端和外部工具中，开发者需反复切换界面、手工复制上下文并自行拆分多代理任务，配置与协调负担较高。</p>
+      <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>开发者在本地终端或桌面打开 fcode，把代码库任务交给编码代理执行，并通过 MCP、ACP 接入外部工具或代理；它提供命令行、终端界面和桌面端，内置 /swarm 多代理协作。具体交付质量与人工确认流程仍待核验。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：若 fcode 能把命令行、终端界面、桌面端与 MCP、ACP 接入放在同一运行环境并内置 /swarm 协作，需要多代理协作的开发者可能因此减少界面切换与手工拆分任务的步骤；但公开材料未提供任何采用或反馈证据支持这一动机。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集 fcode 官方仓库或官网的 README、发布说明与 issue 讨论，确认其真实产品定位、可复现的编码代理任务交付结果及人工确认流程。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决开发者在本地运行编码代理、接入外部工具并协调多代理任务的需求；公开材料显示 CLI、TUI、桌面端、MCP/ACP 与 /swarm 已提供，旧做法需在多个界面和脚本间切换，结构上成立，但交付质量未核验。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：fcode 把命令行、终端界面、桌面端和 MCP、ACP 接入放在同一运行环境中，并内置 /swarm 协作，减少开发者在多个界面间切换和手工拆分代理任务的步骤；需要多代理协作或统一工具接入的开发者可能因此选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集 fcode 官方文档或公开仓库中的可复现实测、issue 讨论与发布说明，核验多代理任务的实际交付结果、人工确认流程和安全边界。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">价值</span>
-            <strong>存在反证</strong>
+            <strong>已有支持</strong>
           </div>
-          <p>产品主张帮助用户完成：“开发者在本地终端或桌面打开 fcode，把代码库任务交给编码代理执行，并通过 MCP、ACP 接入外部工具或代理；它提供命令行、终端界面和桌面端，内置 /swarm 多代理协作”。具体痛点强度与不采用代价尚未由用户证据核验。</p>
+          <p>它解决开发者在本地运行编码代理、接入外部工具并协调多代理任务的需求；公开材料显示 CLI、TUI、桌面端、MCP/ACP 与 /swarm 已提供，旧做法需在多个界面和脚本间切换，结构上成立，但交付质量未核验。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://ftooling.dev/fcode/" target="_blank" rel="noopener">fcode · 2026-12-18 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>价值闸门未通过，共识闸门未进入。</p>
+          <p>公开仓库有 354 个星标，说明存在开发者关注，但没有用户反馈、客户案例或持续使用证据，无法判断是否形成稳定采用；星标只属关注度，不能解释使用理由。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://ftooling.dev/fcode/" target="_blank" rel="noopener">fcode · 2026-12-18 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>价值闸门未通过，模式闸门未进入。</p>
+          <p>开源项目可能通过托管服务、企业支持或桌面端收费，但公开材料未披露定价、付费客户或收入路径；这是判断，不是已验证事实。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://ftooling.dev/fcode/" target="_blank" rel="noopener">fcode · 2026-12-18 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>价值闸门未通过，求真闸门未进入。</p>
+          <p>材料只说明功能与仓库星标，未提供可复现实测、任务成功率、人工确认边界或安全限制，无法核验多代理任务能否稳定交付。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://ftooling.dev/fcode/" target="_blank" rel="noopener">fcode · 2026-12-18 ↗</a>
+          </div>
         </article>
       </div>
     </details>
@@ -158,7 +170,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-24。未发现仅限该覆盖范围。 · 2026-12-24</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-25。未发现仅限该覆盖范围。 · 2026-12-25</p>
       </div>
     </div>
   </section>
@@ -257,7 +269,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1339 个 →
+        AI + 开发 共 1366 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -349,7 +361,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4502 个案例 · 178 份生意判断</span>
+    <span>4574 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-25</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

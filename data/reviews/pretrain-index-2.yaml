@@ -129,3 +129,54 @@
     graph returned via API or MCP, so researchers skip manual collection and table building and get sourced
     comparisons directly; research and consulting staff who often verify pre-training specs would choose
     it.'
+- id: req-full-pretrain-index-2-2026-12-25
+  project_slug: pretrain-index-2
+  level: full
+  reviewed_at: '2026-12-25T03:11:45Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决预训练规格与集群信息分散、需手工搜集核对并整理成可引用材料的需求，痛点在于逐条查证耗时且易过时；公开材料显示其以 354 份规格、1,450 条关系、1,104 个来源的图谱加
+      API/MCP 交付，属工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-0459254e417f44c6
+    - ev-d96aae6454075a48
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 1,735 增至 1,798，属关注度信号，不能证明持续采用；公开材料没有 issue、讨论或用户评价说明研究者是否真的把它留在核对流程中。
+    evidence_ids:
+    - ev-0459254e417f44c6
+    - ev-d96aae6454075a48
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或收费方式，潜在买方可能是研究机构、咨询公司或模型团队，但这是判断而非已验证事实；仅有星标增长，没有付费或采购路径证据。
+    evidence_ids:
+    - ev-0459254e417f44c6
+  - gate: truth
+    status: insufficient
+    reason: 宣称 1,104 个来源为 live-verified，但未公开核验方法、更新频率与错误修正机制，规格数据是否准确及时无法核对；API 与 MCP 的实际可用性也缺少可复现实测。
+    evidence_ids:
+    - ev-0459254e417f44c6
+    - ev-5974642d7c87666f
+  next_validation: 收集 pretrain-index 仓库的 issue 与 discussion，查看用户对规格准确性、来源核验方式、更新频率及 API/MCP 可用性的公开反馈。
+  market: ''
+  job: AI 基础设施研究员或技术分析师在评估预训练方案、撰写训练成本或算力报告时，需要把各前沿实验室的集群规格、参数与来源链接整理成可引用的对比材料。
+  job_en: AI infrastructure researchers or technical analysts evaluating pre-training options or writing
+    training-cost/compute reports need to compile frontier-lab cluster specs, parameters, and source links
+    into citable comparisons.
+  pain: 预训练规格与集群信息散落在论文、技术博客和官方公告中，逐条搜集、核对来源并手工建表耗时且容易过时；公开材料未提供用户抱怨或客户案例，此痛点为基于任务结构的工作流推理。
+  pain_en: Pre-training specs and cluster details are scattered across papers, blogs, and official announcements,
+    so collecting, verifying, and tabulating them by hand is slow and easily outdated; no user complaints
+    or customer cases are public, so this pain is a workflow-structure inference.
+  current_alternative: 手动检索论文与官方公告、维护个人表格或笔记、依赖零散博客汇总，或直接向模型团队询问。
+  current_alternative_en: Manually searching papers and official announcements, maintaining personal spreadsheets
+    or notes, relying on scattered blog roundups, or asking model teams directly.
+  usage_reason: 推断：相较逐条检索和手工建表，pretrain-index 把 354 份规格、1,450 条关系与 1,104 个来源组织成 Markdown 知识库和轻量图谱，并通过
+    REST/Scalar API 与 MCP 直接返回带来源的条目，省去搜集与建表步骤；需要频繁核对预训练规格并保留引用链的研究与咨询人员会在写报告或评估方案时选择它。
+  usage_reason_en: 'Inference: versus manual searching and spreadsheet building, pretrain-index organizes
+    354 specs, 1,450 edges, and 1,104 sources into a Markdown knowledge base and lite-graph returned via
+    REST/Scalar API and MCP, removing the collection and tabulation steps; research and consulting staff
+    who repeatedly verify pre-training specs with citation trails would choose it when writing reports
+    or evaluating options.'

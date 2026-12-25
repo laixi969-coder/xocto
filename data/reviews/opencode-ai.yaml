@@ -40,3 +40,50 @@
   usage_reason_en: 'Inference: compared with manual file-by-file edits, the agent reads the repository
     in the terminal and executes edits and script tasks, skipping file locating and copy-paste, so Windows
     desktop teams would choose it for batch edits.'
+- id: req-full-opencode-ai-2026-12-25
+  project_slug: opencode-ai
+  level: full
+  reviewed_at: '2026-12-25T03:11:04Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决仓库内跨文件修改与脚本自动化的需求，痛点是人工逐个定位与重复操作；公开材料仅给出终端、桌面与 IDE 入口，交付闭环属工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-0d3ee5cfc2aa48f4
+    - ev-78e09440dbd7e5f4
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星数 223 这一关注度指标，缺少用户评价、客户案例或重复使用证据，无法判断是否形成持续采用共识。
+    evidence_ids:
+    - ev-0d3ee5cfc2aa48f4
+  - gate: model
+    status: insufficient
+    reason: 公开材料未给出定价、付费路径或商业交付说明，买方与收费方式不明；开源仓库本身不构成收入证据。
+    evidence_ids:
+    - ev-0d3ee5cfc2aa48f4
+    - ev-18f5dcf6d6f0331b
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明编辑结果的人工确认边界、失败回滚与安全限制，承诺能否确定性交付仍不清楚。
+    evidence_ids:
+    - ev-0d3ee5cfc2aa48f4
+  next_validation: 收集该仓库 README 与发布说明，核验仓库感知编辑的交付方式、人工确认边界与失败处理。
+  market: ''
+  job: 开发与运维人员在 Windows 桌面终端里处理代码仓库时，把跨文件修改或脚本任务交给代理，由它读取仓库并执行编辑与自动化，完成一次可提交的改动。
+  job_en: Developers and DevOps staff working in a Windows desktop terminal hand cross-file edits or script
+    tasks to the agent, which reads the repository and performs repo-aware edits and automation to produce
+    a committable change.
+  pain: 公开材料只说明产品提供终端、桌面与 IDE 入口以帮助开发者写代码，未给出用户抱怨；从任务结构推断，痛点是跨文件修改需人工逐个定位、重复脚本任务需手写，且 Windows 桌面终端可用的代理选择有限。
+  pain_en: Public material only states the product offers terminal, desktop and IDE entry points to help
+    developers write code, with no user complaints; inferred from task structure, the pain is manual file-by-file
+    locating for cross-file edits, hand-writing repetitive script tasks, and limited agent options in
+    Windows desktop terminals.
+  current_alternative: 在编辑器中手动逐文件修改、自行编写脚本，或把代码复制到网页端通用编码助手再贴回仓库。
+  current_alternative_en: Manually editing files one by one in an editor, writing scripts by hand, or
+    copying code into a web-based general coding assistant and pasting it back into the repository.
+  usage_reason: 推断：相较手动逐文件修改或网页助手复制粘贴，代理在终端内直接读取仓库上下文并执行编辑与脚本任务，省去定位文件与来回粘贴的步骤，因此 Windows 桌面开发团队在批量修改场景会选择它。
+  usage_reason_en: 'Inference: compared with manual file-by-file edits or copy-paste via a web assistant,
+    the agent reads repository context in the terminal and executes edits and script tasks, skipping file
+    locating and round-trip pasting, so Windows desktop teams would choose it for batch edits.'

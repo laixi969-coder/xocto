@@ -1570,3 +1570,41 @@
     principles and matching experiments on one path, so learners need not assemble material themselves
     or build experiment setups from scratch and can reproduce each step chapter by chapter; developers
     seeking systematic onboarding with hands-on verification would choose it.'
+- id: req-full-ai-agent-book-2026-12-25
+  project_slug: ai-agent-book
+  level: full
+  reviewed_at: '2026-12-25T03:07:47Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成「把 AI 助手怎么设计和落地写成开源教材并配实验」，但产品说明不能代替用户证据，痛点强度与不采用代价尚未核验。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 公开补证：查找官方定价、客户案例或部署文档，确认谁付钱、不使用的代价及可确定交付的结果。
+  market: ''
+  job: 把「AI 助手怎么设计和落地」写成开源教材，配上能跟着做的实验；材料未说明具体是谁、在什么情况下使用。
+  job_en: An open textbook on how to design and ship an AI assistant, with experiments you can follow;
+    the material does not state who uses it or in what situation.
+  pain: 公开材料只说明教材与实验的形式，未说明学习者在设计 AI 助手时遇到的具体困难、出错情况或不解决的代价。
+  pain_en: Public materials only describe the textbook-and-experiment format and do not state any specific
+    difficulty, failure, or consequence learners face when designing an AI assistant.
+  current_alternative: 公开材料尚未说明用户目前如何完成这项工作、它实际替代了什么。
+  current_alternative_en: Public materials do not yet show how users complete this job today or what they
+    replace.
+  usage_reason: 公开代码仓库有 221 个收藏、21 次复刻，说明开发者正在关注或试用；但材料未说明教材相较现有文档或课程的具体差异，持续使用与付费仍未核验。
+  usage_reason_en: Its public repository has 221 stars and 21 forks, showing developer attention; however,
+    the material does not state how the textbook differs from existing docs or courses, and repeat use
+    and payment are not yet verified.

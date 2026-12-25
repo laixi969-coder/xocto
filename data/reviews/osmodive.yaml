@@ -244,3 +244,53 @@
     agent execute clicks, typing, and scrolling directly from voice commands, reducing window switching
     and repetitive manual work; macOS users already on Claude/ChatGPT plans or local models may choose
     it for this reason, though public materials provide no task success rate or user feedback.'
+- id: req-full-osmodive-2026-12-25
+  project_slug: osmodive
+  level: full
+  reviewed_at: '2026-12-25T03:11:18Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决桌面多步界面操作需手动点击、输入和切换窗口的需求；公开材料说明语音代理可执行点击、输入和滚动，结构上能减少重复操作负担，但具体任务范围与痛点强度尚无用户反馈佐证。
+    evidence_ids:
+    - ev-811e2bb36bb288e1
+    - ev-af6589ba1476d2b9
+  - gate: consensus
+    status: insufficient
+    reason: 仅有开源仓库约 96 至 104 星标等关注度数据，未提供用户反馈、客户案例或持续使用证据，无法判断共识是否形成。
+    evidence_ids:
+    - ev-af6589ba1476d2b9
+    - ev-9a1467c487a3528c
+  - gate: model
+    status: insufficient
+    reason: 项目免费开源，允许使用现有 Claude/ChatGPT 计划、本地模型或 API 密钥，未披露定价、付费路径或商业交付方式；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-effdaaea9ca22e8c
+    - ev-811e2bb36bb288e1
+  - gate: truth
+    status: insufficient
+    reason: 未说明操作权限、人工确认、失败回滚和跨平台一致性，交付确定性无法判断。
+    evidence_ids:
+    - ev-811e2bb36bb288e1
+    - ev-af6589ba1476d2b9
+  next_validation: 收集 osmodive 官方页面或仓库中的具体任务示例、权限与人工确认机制、失败处理方式及可复现实测。
+  market: ''
+  job: 使用 macOS（早期 Windows）的开发者或办公用户在桌面处理多步操作时，用语音让代理在应用界面中点击、输入和滚动，以完成一项具体任务。
+  job_en: macOS (and early Windows) developers or office users handling multi-step desktop operations
+    use voice to have an agent click, type, and scroll through application interfaces to complete a specific
+    task.
+  pain: 公开材料只说明代理能操作界面，未指出哪类重复操作最耗时或易错；从工作流结构推断，多步界面操作需要手动切换窗口、重复点击和输入，语音代理可减少这部分负担，但痛点强度尚无用户反馈佐证。
+  pain_en: Public materials only state that the agent can operate interfaces and do not identify which
+    repetitive operations are most time-consuming or error-prone; by workflow inference, multi-step interface
+    operations require manual window switching and repeated clicking and typing, which a voice agent could
+    reduce, but pain intensity lacks user-feedback support.
+  current_alternative: 可能使用键盘快捷键、脚本、RPA 或手动操作应用；材料未说明 osmodive 具体替代其中哪一步。
+  current_alternative_en: Keyboard shortcuts, scripts, RPA, or manual application use may be alternatives;
+    the materials do not specify which step osmodive replaces.
+  usage_reason: 推断：相较手动逐步点击和输入，语音指令让代理直接执行点击、输入和滚动，减少窗口切换与重复操作；已持有 Claude/ChatGPT 计划或本地模型的 macOS 用户可能因此选择它，但公开材料未给出任务成功率或用户反馈。
+  usage_reason_en: 'Inference: compared with manual step-by-step clicking and typing, voice commands let
+    the agent directly perform clicks, typing, and scrolling, reducing window switching and repetitive
+    operations; macOS users who already hold a Claude/ChatGPT plan or local model may choose it for this
+    reason, but public materials provide no task success rate or user feedback.'

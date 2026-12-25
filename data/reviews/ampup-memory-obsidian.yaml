@@ -40,3 +40,45 @@
   usage_reason_en: 'Inference: if it automatically organizes and retrieves notes, it could reduce manual
     searching and organizing; however, the material does not describe the concrete actions or deliverable,
     so why users would choose it cannot yet be confirmed.'
+- id: req-full-ampup-memory-obsidian-2026-12-25
+  project_slug: ampup-memory-obsidian
+  level: full
+  reviewed_at: '2026-12-25T03:08:02Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决 Obsidian 第二大脑静态化、笔记难以调用的需求，但公开材料只有一句自述，未说明 AI 接收哪些材料、执行哪些动作、交付什么结果，痛点强度与交付确定性均无法从公开事实还原。
+    evidence_ids:
+    - ev-e2aa45904b096be1
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该仓库 README 与 issue/discussion 中公开的具体工作流、输入输出示例和用户反馈，核验它如何整理和调用 Obsidian 笔记。
+  market: ''
+  job: 知识工作者在 Obsidian 中积累了大量笔记后，希望把第二大脑从静态笔记本变成可被调用、可检索和回顾的记忆库，以便在写作或决策时直接取用已有内容。
+  job_en: Knowledge workers who have accumulated many notes in Obsidian want their second brain to become
+    a callable, searchable memory store rather than a static notebook, so they can pull existing content
+    directly while writing or deciding.
+  pain: 公开材料仅有一句自述“Most Obsidian second brains are just notebooks. I tried to fix mine”，可推断笔记积累后趋于静态、需要手动整理和查找；但没有任何用户反馈、抱怨或案例说明这一痛点有多强、多频繁。
+  pain_en: The only public statement is the self-description 'Most Obsidian second brains are just notebooks.
+    I tried to fix mine', which implies notes become static and require manual organizing and searching;
+    however, no user feedback, complaint, or case shows how strong or frequent this pain is.
+  current_alternative: Obsidian 自带的搜索、标签、双链和手动文件夹整理，以及社区已有的 AI 插件与检索工具；材料未说明本产品相较这些旧做法的差异。
+  current_alternative_en: Obsidian's built-in search, tags, backlinks and manual folder organization,
+    plus existing community AI plugins and retrieval tools; the material does not describe how this product
+    differs from those alternatives.
+  usage_reason: 推断：若它能把零散笔记自动整理成可调用的记忆并减少手动搜索步骤，用户可能因此选择它；但材料未说明 AI 接收哪些材料、执行哪些动作、交付什么结果，选择理由无法成立。
+  usage_reason_en: 'Inference: users might choose it if it automatically turns scattered notes into callable
+    memory and cuts manual searching; but the material does not state what inputs the AI takes, what actions
+    it performs, or what it delivers, so the reason to choose it cannot be established.'

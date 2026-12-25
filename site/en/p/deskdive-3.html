@@ -83,29 +83,29 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-24</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + commercial validation · 2026-12-25</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Developers typically use system screenshots, browser or desktop automation scripts, and separate local tools connected to models, then manually stitch context and actions together; OpenAI Skydive is the named comparable alternative in public materials.</dd></div>
+      <div><dt>What it replaces</dt><dd>Developers typically use system screenshots, browser or desktop automation scripts, and separate local tools connected to models, then manually stitch together context and actions.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>The trend is desktop operation moving from manual clicking to model-callable local interfaces. A possible entry is software teams needing cross-platform UI testing, charging per debugging session or automation task rather than selling a generic client.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: compared with screenshots plus scripts, DeskDive ships as a single 16.3 MB native binary offering low-latency screen frames, pointer/keyboard takeover, and an MCP stdio server so a coding agent can read the screen and act directly, removing screenshot-pasting and script-switching steps; developers who value local execution, no CUDA requirement, and model choice are more likely to pick it.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: DeskDive puts screen-frame streaming, pointer/keyboard takeover, and an MCP stdio server in one native binary, so developers can let a model observe and act continuously without switching between screenshot tools, model clients, and automation scripts; developers who value keeping data local and need cross-platform debugging are more likely to choose it.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>Developers debugging a local application on Linux, macOS, or Windows need a chosen AI model or existing coding agent to read the current screen and drive pointer and keyboard actions to complete UI checks, reproduce issues, or automate tasks.</p>
-      <p>Public materials describe product capability rather than user complaints; by workflow inference, the old approach requires manual screenshots, copying errors, step-by-step clicking, and hand-stitching context and actions for a model, plus separate capture and automation setups per platform, making it repetitive and hard to run continuously.</p>
-      <strong>Worth trying</strong>
+      <p>Developers debugging a local application on Linux, macOS, or Windows need a chosen AI model or existing coding agent to read the current screen and take over pointer and keyboard input to complete UI checks, reproduce issues, or automate operations.</p>
+      <p>Public materials indicate the old approach requires manual screenshots, copying errors, step-by-step clicking, and feeding context to models separately; cross-platform setups also need separate capture and automation tooling, making steps repetitive and hard for a model to execute continuously.</p>
+      <strong>Investigate further</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>DeskDive is a native Rust desktop capture and takeover tool for Linux, macOS, and Windows that lets models such as DeepSeek and Ollama read the screen and act through MCP. Developers can use it while debugging local applications instead of manual screenshots and clicks, though the exact delivery flow and human-confirmation boundary still need verification.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with screenshots plus scripts, DeskDive ships as a single 16.3 MB native binary offering low-latency screen frames, pointer/keyboard takeover, and an MCP stdio server so a coding agent can read the screen and act directly, removing screenshot-pasting and script-switching steps; developers who value local execution, no CUDA requirement, and model choice are more likely to pick it.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: DeskDive puts screen-frame streaming, pointer/keyboard takeover, and an MCP stdio server in one native binary, so developers can let a model observe and act continuously without switching between screenshot tools, model clients, and automation scripts; developers who value keeping data local and need cross-platform debugging are more likely to choose it.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -158,7 +158,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-24</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-25</p>
       </div>
     </div>
   </section>
@@ -184,11 +184,6 @@ Public information is limited; this view will update as more evidence appears.  
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://deskdive.dev/" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">DeskDive</span>
-        <span class="row-desc">Open-source signal · Native Rust alternative to OpenAI Skydive (~14-17 MB) for Linux, macOS &amp; Windows. &lt;6 ms capture, instant takeover, zero telemetry, DeepSeek/Ollama/any model + MCP. | repository stars: 6,154</span>
-        <span class="row-tail">2026-12-15</span>
-      </div></a></li>
       <li><a href="https://deskdive.org/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">DeskDive Download — Windows, macOS &amp; Linux | Open-Source Skydive ...</span>
         <span class="row-desc">User pain · DeskDive is a native Rust open-source alternative to OpenAI Skydive. It streams screen frames plus voice or text commands to an AI model you choose, ships as a single 16.3 MB binary, and includes a click-through on-screen overlay, cursor-takeover safety and an MCP stdio server for coding agents.</span>
@@ -203,6 +198,11 @@ Public information is limited; this view will update as more evidence appears.  
         <span class="row-name">DeskDive FAQ — Models, Platforms, Safety and Downloads</span>
         <span class="row-desc">User pain · DeskDive is a native Rust open-source alternative to OpenAI Skydive. It streams screen frames plus voice or text commands to an AI model you choose, ships as a single 16.3 MB binary, and includes a click-through on-screen overlay, cursor-takeover safety and an MCP stdio server for coding agents.</span>
         <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://deskdive.dev/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">DeskDive</span>
+        <span class="row-desc">Open-source signal · Native Rust alternative to OpenAI Skydive (~14-17 MB) for Linux, macOS &amp; Windows. &lt;6 ms capture, instant takeover, zero telemetry, DeepSeek/Ollama/any model + MCP. | repository stars: 6,154</span>
+        <span class="row-tail">2026-12-15</span>
       </div></a></li>
     </ul>
   </section>
@@ -242,7 +242,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1339 in AI + Dev →
+        1366 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -334,7 +334,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4502 cases · 178 business reads</span>
+    <span>4574 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-25</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

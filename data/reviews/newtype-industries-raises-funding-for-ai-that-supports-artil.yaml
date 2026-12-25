@@ -40,3 +40,43 @@
   usage_reason_en: 'Inference: compared with manual table lookup, the system directly proposes candidate
     firing solutions, cutting step-by-step calculation and rechecking; commanders under time pressure
     are more likely to adopt it.'
+- id: req-full-newtype-industries-raises-funding-for-ai-that-supports-artil-2026-12-25
+  project_slug: newtype-industries-raises-funding-for-ai-that-supports-artil
+  level: full
+  reviewed_at: '2026-12-25T03:10:51Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决炮兵指挥官在火力任务规划中核算目标、弹药与射程数据并形成射击方案的问题，但公开材料未说明输入数据、输出方案、人工确认环节，也无痛点、旧替代或不采用后果的证据，仅凭功能描述无法确认需求刚性。
+    evidence_ids:
+    - ev-4b7864916d163b0c
+    - ev-a350a20ffe978ff7
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 NewType Industries 官网或国防采购公告中关于系统输入输出、人工确认流程、试点部署与合同金额的公开信息。
+  market: ''
+  job: 炮兵指挥官在火力任务规划时，把目标、弹药与射程等数据交给 AI 系统，形成可执行的射击方案。
+  job_en: Artillery commanders feed target, ammunition and range data into an AI system during fire-mission
+    planning to produce an executable firing solution.
+  pain: 公开材料未提供任何关于炮兵火力规划痛点的证据：没有说明人工核算耗时、出错率、时间压力或错误代价，也没有用户抱怨或案例。
+  pain_en: 'The public material provides no evidence of pain in artillery fire planning: no data on manual
+    computation time, error rates, time pressure or cost of mistakes, and no user complaints or cases.'
+  current_alternative: 材料未提及现有替代方式；按行业常识可能是人工查表、火控软件或参谋复核，但无公开证据支持。
+  current_alternative_en: The material names no current alternative; manual tables, fire-control software
+    or staff checks are plausible by industry convention but unsupported by public evidence.
+  usage_reason: 无法判断。材料未说明系统接收哪些数据、输出何种方案、人工确认环节，也未说明相较旧做法减少哪一步负担，因此无法给出用户选择它的因果解释。
+  usage_reason_en: Cannot be determined. The material does not state what data the system ingests, what
+    solution it outputs, or the human confirmation step, nor which step it removes versus the old practice,
+    so no causal reason for adoption can be given.

@@ -83,21 +83,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-24</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-25</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Developers currently rely on raw file reads by the agent, the TypeScript agy-fast (requires Node.js, higher RAM), or manually splitting agent calls.</dd></div>
+      <div><dt>What it replaces</dt><dd>Developers currently rely on raw file reads, the TypeScript agy-fast, or manually splitting agent calls; the project also positions a pure-Rust implementation with no Node.js as a differentiator.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>The trend is agent development tools optimizing call counts and token consumption. A possible entry is teams using Antigravity, charged by calls or tokens saved, but batched execution must first be shown not to reduce code-edit accuracy.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: versus file-by-file reads, agy-fast-rs batches searches, edits, reads, and checks into fewer calls and substitutes outlines/symbol slices for whole-file reads, directly cutting call counts and token use; Antigravity users watching agent run cost would pick it for long tasks or large repos, though batched-execution accuracy is not yet publicly evidenced.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: compared with file-by-file reads, agy-fast-rs batches searches, edits, reads, and checks into fewer calls, directly reducing agent round-trips and token consumption. Developers who care about Antigravity agent run costs would choose it, but batched execution accuracy is not yet shown by public materials.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>Developers using Google Antigravity (App, IDE, or agy CLI) need the coding agent to gather enough code context, edit, and verify within a single task using fewer tool calls.</p>
-      <p>Public materials state that reading raw files one by one consumes far more tokens (outlines 93% fewer, symbol slices 85% fewer than raw reads) and that searches and checks are fragmented across calls, slowing tasks and raising cost; this is vendor-reported benchmarking, not yet user-reported complaint.</p>
+      <p>Developers using Google Antigravity need the agent to search, read, edit, and check a codebase within one task instead of round-tripping file by file.</p>
+      <p>Public materials show that file-by-file agent reads generate many calls and high token consumption; the project&#39;s own benchmark reports 93% fewer tokens for outlines and 85% fewer for symbol slices than raw file reads, indicating real context and call overhead in the old flow.</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -105,7 +105,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>Developers using Google Antigravity can install agy-fast-rs when an agent needs to read and modify code; the plugin batches searches, edits, reads, and checks into fewer calls. The exact deliverables and human confirmation still need verification.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: versus file-by-file reads, agy-fast-rs batches searches, edits, reads, and checks into fewer calls and substitutes outlines/symbol slices for whole-file reads, directly cutting call counts and token use; Antigravity users watching agent run cost would pick it for long tasks or large repos, though batched-execution accuracy is not yet publicly evidenced.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with file-by-file reads, agy-fast-rs batches searches, edits, reads, and checks into fewer calls, directly reducing agent round-trips and token consumption. Developers who care about Antigravity agent run costs would choose it, but batched execution accuracy is not yet shown by public materials.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -158,7 +158,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-24</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-25</p>
       </div>
     </div>
   </section>
@@ -184,20 +184,15 @@ Public information is limited; this view will update as more evidence appears.  
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://pymodel.github.io/agy-fast-rs/" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">agy-fast-rs</span>
-        <span class="row-desc">Open-source signal · Pure-Rust MCP server and plugin for Google Antigravity (App, IDE, agy CLI). Batches searches, edits, reads and checks into fewer calls. Benchmarked: outlines use 93% fewer tokens than raw file reads, symbol slices 85% fewer; warm 4-query search 20.7x faster and 74% less RAM than the TypeScript agy-fast. No Node.js. | repository stars: 132</span>
-        <span class="row-tail">2026-12-18</span>
-      </div></a></li>
       <li><a href="https://gemini.google.com/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">‎Google Gemini</span>
         <span class="row-desc">Market comparison · Meet Gemini, Google’s AI assistant. Get help with writing, planning, brainstorming, and more. Experience the power of generative AI.</span>
         <span class="row-tail"></span>
       </div></a></li>
-      <li><a href="https://cloud.google.com/learn/what-is-artificial-intelligence" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">What is Artificial Intelligence (AI)? | Google Cloud</span>
-        <span class="row-desc">Market comparison · Artificial intelligence (AI) is a set of technologies that empowers computers to learn, reason, and perform a variety of advanced tasks in ways that used to require human intelligence, such as...</span>
-        <span class="row-tail"></span>
+      <li><a href="https://pymodel.github.io/agy-fast-rs/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">agy-fast-rs</span>
+        <span class="row-desc">Open-source signal · Pure-Rust MCP server and plugin for Google Antigravity (App, IDE, agy CLI). Batches searches, edits, reads and checks into fewer calls. Benchmarked: outlines use 93% fewer tokens than raw file reads, symbol slices 85% fewer; warm 4-query search 20.7x faster and 74% less RAM than the TypeScript agy-fast. No Node.js. | repository stars: 132</span>
+        <span class="row-tail">2026-12-18</span>
       </div></a></li>
     </ul>
   </section>
@@ -237,7 +232,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1339 in AI + Dev →
+        1366 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -329,7 +324,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4502 cases · 178 business reads</span>
+    <span>4574 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-25</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

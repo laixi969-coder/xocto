@@ -41,3 +41,49 @@
     or calls into one delegation, cutting the steps of switching interfaces and comparing item by item,
     so time-pressed consumers would choose it for shopping and booking; the material offers no user feedback
     or usage data supporting this motive.'
+- id: req-full-jd-joyai-launches-personal-ai-assistant-for-shopping-booking-2026-12-25
+  project_slug: jd-joyai-launches-personal-ai-assistant-for-shopping-booking
+  level: full
+  reviewed_at: '2026-12-25T03:10:09Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决消费者比价、预订和联系商家时需跨应用反复查询核对的痛点，旧做法是自行搜索、逐项比较并致电确认，不采用则耗时且易漏选项；此为基于产品定位的工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-bcb347f56f2b2225
+  - gate: consensus
+    status: insufficient
+    reason: 仅有发布标题与定位描述，未披露用户采用、评价或场景反馈，无法判断消费者是否已形成使用习惯；其余检索结果均为通用 AI 定义，不构成产品级共识证据。
+    evidence_ids:
+    - ev-bcb347f56f2b2225
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、收费方式或与京东零售业务的付费关系；按产品形态推断买方可能是京东零售侧或消费者订阅，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-bcb347f56f2b2225
+  - gate: truth
+    status: insufficient
+    reason: 未说明助手能否真正完成下单、预订与通话，也未披露人工确认环节与失败处理边界，交付确定性无法核对。
+    evidence_ids:
+    - ev-bcb347f56f2b2225
+  next_validation: 收集京东 JoyAI 官方产品页或应用商店说明，核对可执行的购物、预订与通话范围、人工确认环节及是否披露定价。
+  market: ''
+  job: 消费者在选购商品、安排出行或服务预约、联系商家时，把比价、查询、筛选和发起下单或预订这些步骤交给助手代办，自己只做最终确认。
+  job_en: Consumers buying products, arranging travel or service bookings, or contacting merchants delegate
+    price comparison, lookup, filtering and initiating orders or bookings to the assistant, keeping only
+    final confirmation.
+  pain: 比价、跨平台查询和反复联系商家需要切换多个应用并逐条核对，耗时且容易漏掉更优选项；公开材料只给出产品定位，未提供用户抱怨或反馈作为痛点证据。
+  pain_en: Comparing prices, querying across platforms and repeatedly contacting merchants requires switching
+    apps and checking item by item, which is slow and easy to miss better options; public material gives
+    only product positioning, with no user complaints or feedback as pain evidence.
+  current_alternative: 消费者目前自己在电商 App 内搜索筛选、在预订平台逐项比较，并自行拨打商家电话确认。
+  current_alternative_en: Consumers currently search and filter inside e-commerce apps themselves, compare
+    options one by one on booking platforms, and call merchants directly to confirm.
+  usage_reason: 推断：相较自行在多个 App 间搜索筛选再逐个致电确认，助手把查询、筛选和发起预订或通话合并为一次委托，减少界面切换与逐条比对的步骤，因此在意时间成本、需要代办琐事的消费者会在购物和预约场景选择它；材料未提供用户反馈或使用数据支持这一动机。
+  usage_reason_en: 'Inference: compared with searching and filtering across multiple apps and then calling
+    each merchant to confirm, the assistant merges lookup, filtering and initiating bookings or calls
+    into one delegation, cutting interface switching and item-by-item comparison, so time-pressed consumers
+    would choose it for shopping and booking; the material offers no user feedback or usage data supporting
+    this motive.'

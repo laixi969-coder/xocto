@@ -39,3 +39,54 @@
   usage_reason: 材料未说明产品如何减少检索或文书整理步骤，无法判断代理机构为何会选择它。
   usage_reason_en: The material does not explain how the product reduces search or document preparation
     steps, so why agencies would choose it cannot be judged.
+- id: req-full-大为fde知识产权ai落地成效显著满意度达90推荐意愿达94-2026-12-25
+  project_slug: 大为fde知识产权ai落地成效显著满意度达90推荐意愿达94
+  level: full
+  reviewed_at: '2026-12-25T03:13:17Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决代理机构在专利检索与申请文书整理中人工逐库比对、易漏检的痛点；大为检索已收录170多国1.9亿件专利，说明检索是真实高频任务。产品如何完成交付仍缺流程披露，价值判断为工作流结构推理。
+    evidence_ids:
+    - ev-93f2ecbd06a67e0b
+    - ev-193b34e68e0db9a0
+  - gate: consensus
+    status: insufficient
+    reason: 候选摘要称满意度90%、推荐意愿94%，但未披露样本量、调查口径与具体使用环节，且大为检索页面只证明数据库存在，不能证明AI功能被持续采用；缺少可归因到该产品的使用或留存证据。
+    evidence_ids:
+    - ev-93f2ecbd06a67e0b
+    - ev-193b34e68e0db9a0
+  - gate: model
+    status: insufficient
+    reason: 买方最可能是知识产权代理机构或企业IP部门，属to B订阅或按席位收费，这是判断而非已验证事实；公开材料未见定价页、采购记录或付费客户案例，付费路径未核验。
+    evidence_ids:
+    - ev-93f2ecbd06a67e0b
+  - gate: truth
+    status: insufficient
+    reason: 专利与商标申请文件具有法律效力，AI输出必须经代理人确认；公开材料未说明AI在检索结果与文书生成中的人工复核边界、错误责任归属及交付确定性。
+    evidence_ids:
+    - ev-193b34e68e0db9a0
+  next_validation: 追踪大为FDE 官网或产品页中知识产权AI的具体使用流程、输入材料与输出结果说明，以及是否披露客户案例或定价。
+  market: ''
+  job: 知识产权代理机构的专利代理人或检索分析人员，在为客户准备专利申请或答复审查意见时，需要把技术交底书、权利要求草稿或商标申请材料转化为可提交的申请文件，并完成现有技术检索与对比分析。
+  job_en: Patent agents or search analysts at IP agencies, when preparing patent applications or responding
+    to office actions for clients, must turn technical disclosures, draft claims or trademark filings
+    into submittable documents and complete prior-art search and comparison analysis.
+  pain: 公开材料显示大为检索系统收录全球170多个国家1.9亿多件专利数据，检索与文书整理依赖人工逐库比对、逐条筛选，工作量大且易漏检；候选摘要称知识产权AI落地满意度90%、推荐意愿94%，但未披露样本与口径，痛点强度目前主要来自工作流结构推理。
+  pain_en: Public material shows the Dawei search system covers 190M+ patents from 170+ countries; search
+    and document preparation rely on manual cross-database comparison and item-by-item screening, which
+    is laborious and error-prone. The candidate summary cites 90% satisfaction and 94% recommendation
+    for the IP AI deployment, but sample and methodology are undisclosed, so pain intensity rests mainly
+    on workflow-structure inference.
+  current_alternative: 代理机构目前主要依靠大为/innojoy 等专利数据库人工检索、Excel 整理对比表，再人工撰写申请文件或答复稿；部分环节可能借助通用大模型辅助起草。
+  current_alternative_en: Agencies currently rely on manual searching in patent databases such as Dawei/innojoy,
+    Excel-based comparison tables, and manual drafting of filings or responses; some steps may use general-purpose
+    LLMs for drafting assistance.
+  usage_reason: 推断：大为FDE 若能在同一专利数据库内把检索、对比分析与文书整理串成一次动作，代理人就不必在检索系统、表格和写作工具之间反复搬运材料，减少漏检与重复录入；代理机构在批量申请或答复期限紧张时会优先选择这种一体化工具。该因果为结构推理，尚无用户反馈直接证实。
+  usage_reason_en: 'Inference: if Dawei FDE chains search, comparison analysis and document preparation
+    inside the same patent database, agents avoid repeatedly moving material between search systems, spreadsheets
+    and writing tools, reducing missed hits and re-entry; agencies facing batch filings or tight response
+    deadlines would prefer such an integrated tool. This causal link is structural inference, not yet
+    confirmed by user feedback.'

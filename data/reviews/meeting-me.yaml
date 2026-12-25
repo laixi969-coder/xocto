@@ -431,3 +431,48 @@
     afterwards, Meeting-Me transcribes and translates bilingually on-device during the meeting, removing
     the upload and post-meeting cleanup steps, which appeals to macOS participants who cannot share audio
     externally yet hold frequent cross-language meetings.'
+- id: req-full-meeting-me-2026-12-25
+  project_slug: meeting-me
+  level: full
+  reviewed_at: '2026-12-25T03:10:34Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决跨语言会议中实时听懂发言与留存转写的需求，痛点具体，旧做法是云端助手或会后整理录音；这是基于产品说明的工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-3b5053b51e40cbfd
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 88 增至 106，属关注度信号，缺少用户反馈或采用案例证明场景已被认可。
+    evidence_ids:
+    - ev-3b5053b51e40cbfd
+    - ev-b214376f5e88a932
+  - gate: model
+    status: insufficient
+    reason: 开源免费项目，付费路径未披露；可能来自本地部署服务或企业支持，属推断。
+    evidence_ids:
+    - ev-3b5053b51e40cbfd
+  - gate: truth
+    status: insufficient
+    reason: 实时翻译与转写的准确度、延迟及人工确认边界，公开材料未给出可核对结果。
+    evidence_ids:
+    - ev-3b5053b51e40cbfd
+  next_validation: 收集 Meeting-Me 仓库的 issue、讨论或发布说明，核验其本地转写与实时翻译的实测结果及部署文档。
+  market: ''
+  job: 跨语言会议的参会者在会议进行中处理对方发言音频，需要实时获得可读的双语译文与转写，并能在讨论中即时就相关内容提问或检索资料。
+  job_en: Participants in cross-language meetings process the other side's speech audio during the meeting,
+    needing readable real-time bilingual translation and transcription, and the ability to ask questions
+    or retrieve material about the discussion on the spot.
+  pain: 听不懂或跟不上发言会直接影响沟通与决策，会后补听录音又耗时；云端会议助手还需上传音频并支付订阅费，对音频不便外传的参会者构成额外负担。
+  pain_en: Failing to follow speech directly hurts communication and decisions, and reviewing recordings
+    afterwards is time-consuming; cloud meeting assistants also require uploading audio and paying subscriptions,
+    an extra burden for participants who cannot share audio externally.
+  current_alternative: 使用云端会议助手或付费同传服务，或会后人工整理录音与笔记。
+  current_alternative_en: Cloud meeting assistants or paid simultaneous interpretation services, or manually
+    organizing recordings and notes after the meeting.
+  usage_reason: 推断：Meeting-Me 在会议进行中于本机完成转写与双语翻译，省去上传音频和会后整理录音的步骤，因此对音频不便外传、又常开跨语言会议的参会者更有吸引力。
+  usage_reason_en: 'Inference: Meeting-Me transcribes and translates bilingually on-device during the
+    meeting, removing the steps of uploading audio and organizing recordings afterwards, which appeals
+    to participants who cannot share audio externally yet hold frequent cross-language meetings.'

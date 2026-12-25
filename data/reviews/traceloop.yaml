@@ -83,3 +83,46 @@
   usage_reason_en: 'Inference: compared with stitching logs together, it presents prompts, tokens, and
     latency along the call chain, removing the step of reconstructing the scene log by log; LLM app teams
     needing fast production troubleshooting would consider it.'
+- id: req-full-traceloop-2026-12-25
+  project_slug: traceloop
+  level: full
+  reviewed_at: '2026-12-25T03:12:47Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决生产环境 agent 调用链难以还原输入、消耗与耗时的问题，排障痛点具体，旧做法是拼接日志；这是基于产品说明的工作流结构推理。
+    evidence_ids:
+    - ev-ebf41679a274d736
+  - gate: consensus
+    status: insufficient
+    reason: 仅有项目页与 82 至 217 个星标，缺少用户评价或客户案例，无法判断开发者是否已把它纳入排障流程。
+    evidence_ids:
+    - ev-ebf41679a274d736
+    - ev-1dc3c51f1a987e00
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、部署方式或买方，付费路径尚不明确；可能由 LLM 应用团队按席位或用量付费，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-ebf41679a274d736
+  - gate: truth
+    status: insufficient
+    reason: 追踪数据是否准确、能否稳定交付排障结果，公开材料未给出可核验细节。
+    evidence_ids:
+    - ev-ebf41679a274d736
+  next_validation: 收集该仓库的 README、部署文档与 issue 讨论，核验追踪数据的采集方式、部署形态和实际排障案例。
+  market: ''
+  job: LLM 应用开发者在生产环境排查 agent 调用异常时，处理提示词、token 用量和延迟记录，定位失败或性能问题。
+  job_en: LLM app developers investigating production agent failures work through prompt, token-usage,
+    and latency records to locate the cause.
+  pain: 生产中的 agent 调用链跨多次模型请求，出错时难以还原当时输入、消耗和耗时，排障依赖零散日志。
+  pain_en: Production agent call chains span multiple model requests, so when something fails it is hard
+    to reconstruct the inputs, consumption, and timing; troubleshooting relies on scattered logs.
+  current_alternative: 开发者通常自行拼接应用日志、模型厂商控制台和自建埋点来排查。
+  current_alternative_en: Developers typically stitch together application logs, model-provider consoles,
+    and self-built instrumentation to investigate.
+  usage_reason: 推断：相较自行拼接日志，它把提示词、token 与延迟按调用链集中呈现，减少逐条翻日志还原现场这一步，因此需要快速定位生产故障的 LLM 应用团队会考虑它。
+  usage_reason_en: 'Inference: compared with stitching logs together, it presents prompts, tokens, and
+    latency along the call chain, removing the step of reconstructing the scene log by log; LLM app teams
+    needing fast production troubleshooting would consider it.'

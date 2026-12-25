@@ -82,29 +82,29 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-24</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-25</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>使用测试、静态分析工具和人工代码审查，或聘请形式化验证专家手工编写证明。</dd></div>
+      <div><dt>替代了什么</dt><dd>测试、静态分析工具和人工代码审查，或聘请形式化验证专家手工编写证明。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是形式化验证从学术工具走向真实代码库的缺陷检查；切入可先服务汽车、航空、医疗设备等安全关键软件团队，按项目或验证服务收费，但需核验证明覆盖率和工程可用性。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较手工编写 Lean 证明或逐项审查，它把缺陷查找与不存在性证明合并为一次 agentic 检查，减少手工证明编写这一步；需要可核验安全证据的团队会在提交前选择它，但证明覆盖率和工程可用性尚未核验。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：若它能把 Lean 4 证明接入真实 C 代码检查，就减少手工编写证明和逐项审查这一步，适合需要可核验安全证据的团队；证明覆盖率和工程可用性尚未核验。</dd></div>
       <div><dt>风险与下一步核验</dt><dd>收集 code-proof 仓库的 issue、讨论或可复现实测记录，核验证明覆盖范围与工程可用性。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>安全关键系统的软件工程师在提交 C 代码前，把待提交的 C 代码交给 code-proof，用 Lean 4 查找缺陷并尝试生成缺陷不存在的可核验证明，以完成提交前的验证。</p>
-      <p>公开材料只说明产品能力，未直接记录用户痛点；结构推理是：测试和人工审查只能抽样覆盖，难以给出某类缺陷不存在的可核验证据，而安全关键场景的验证成本高。</p>
+      <p>安全关键系统的软件工程师在提交 C 代码前，处理待合入的 C 源码，用形式化工具查找缺陷并尝试生成可核验的缺陷不存在证明。</p>
+      <p>公开材料只说明产品用 Lean 4 查找缺陷并证明其不存在；测试和人工审查难以给出可核验的不存在性证明，这是从任务结构推断的痛点，尚无用户反馈直接佐证。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决 C 代码提交前缺陷检查与不存在性证明的需求，痛点是测试和人工审查难以给出可核验证明；这是基于产品说明的工作流结构推理，公开材料未直接记录用户痛点。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较手工编写 Lean 证明或逐项审查，它把缺陷查找与不存在性证明合并为一次 agentic 检查，减少手工证明编写这一步；需要可核验安全证据的团队会在提交前选择它，但证明覆盖率和工程可用性尚未核验。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决 C 代码缺陷检查与不存在性证明的需求，痛点是测试和人工审查难以给出可核验证明；这是基于任务结构的工作流推理，尚无用户反馈佐证。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：若它能把 Lean 4 证明接入真实 C 代码检查，就减少手工编写证明和逐项审查这一步，适合需要可核验安全证据的团队；证明覆盖率和工程可用性尚未核验。</p></div>
         <div><span class="field-k">会改变判断的未知</span><p>收集 code-proof 仓库的 issue、讨论或可复现实测记录，核验证明覆盖范围与工程可用性。</p></div>
       </div>
       <div class="gate-audit">
@@ -113,28 +113,31 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决 C 代码提交前缺陷检查与不存在性证明的需求，痛点是测试和人工审查难以给出可核验证明；这是基于产品说明的工作流结构推理，公开材料未直接记录用户痛点。</p>
+          <p>它解决 C 代码缺陷检查与不存在性证明的需求，痛点是测试和人工审查难以给出可核验证明；这是基于任务结构的工作流推理，尚无用户反馈佐证。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库星标从 457 增至 535，只能说明关注度上升，缺少用户反馈、采用案例或讨论证明开发者已形成使用共识。</p>
+          <p>仓库星标从 499 增至 553 只说明关注度，缺少用户反馈、采用案例或讨论证明工程师已把它用于提交前检查。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/facebookresearch/code-proof" target="_blank" rel="noopener">code-proof · 2026-12-09 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源仓库未披露定价、商业化路径或买方，无法判断收入来自企业支持、托管服务还是项目制验证；这是判断，不是已验证事实。</p>
+          <p>开源项目未披露商业化路径或买方，无法判断收入来自企业支持、托管服务还是项目制验证；这是判断，不是已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>缺少可复现实测、证明覆盖范围或部署文档，无法确认它对真实 C 代码库的确定性交付与人工确认边界。</p>
+          <p>缺少可复现实测、证明覆盖范围或部署文档，无法确认对真实代码库的确定性交付，也无法确认人工确认流程。</p>
         </article>
       </div>
     </details>
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-24。未发现仅限该覆盖范围。 · 2026-12-24</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-25。未发现仅限该覆盖范围。 · 2026-12-25</p>
       </div>
     </div>
   </section>
@@ -226,7 +229,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1339 个 →
+        AI + 开发 共 1366 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +321,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4502 个案例 · 178 份生意判断</span>
+    <span>4574 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-25</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

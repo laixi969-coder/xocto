@@ -39,3 +39,57 @@
   usage_reason: 由于功能、输入与交付均未披露，无法判断用户为何会选择它而非旧做法；停运事实本身也不构成使用理由。
   usage_reason_en: Because its functions, inputs, and deliverables are undisclosed, there is no basis
     to judge why users would choose it over prior practice; the shutdown itself is not a usage reason.
+- id: req-full-9个月正式停运腾讯龙虾qclaw为何率先倒下-2026-12-25
+  project_slug: 9个月正式停运腾讯龙虾qclaw为何率先倒下
+  level: full
+  reviewed_at: '2026-12-25T03:07:29Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的需求是离开电脑时仍能通过聊天工具指挥本机代理整理文件、处理邮件与多步任务；痛点是远程无法直接操作本机、非技术用户不会写脚本。公开页面给出输入（聊天指令）、动作（本机执行）与交付（任务完成），旧替代为远程桌面或等回工位，不采用则任务停滞。此为工作流结构推理，非用户采用证据。
+    evidence_ids:
+    - ev-dba71e996720c762
+    - ev-19b9d2f8c397599d
+    - ev-9b24c446fcbdbb41
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有产品说明与停运事实，没有用户评价、采用规模或留存数据；运营九个月后停运说明关注度未能转化为持续使用，但停运原因未披露，无法判断卡在感知、场景还是利益环节。
+    evidence_ids:
+    - ev-19b9d2f8c397599d
+    - ev-454ad30e18795769
+  - gate: model
+    status: insufficient
+    reason: 公开页面未给出定价、订阅或企业采购信息；按产品形态推断可能来自个人订阅或腾讯生态内导流，但这是判断而非已验证事实，且停运后付费路径已中断。
+    evidence_ids:
+    - ev-19b9d2f8c397599d
+    - ev-dba71e996720c762
+  - gate: truth
+    status: challenged
+    reason: 产品承诺本机执行文件整理与多步任务，但公开材料未披露权限边界、误操作回滚与人工接管机制；九个月后停运且原因未说明，交付确定性与安全边界均无法核对。
+    evidence_ids:
+    - ev-dba71e996720c762
+    - ev-9b24c446fcbdbb41
+    - ev-454ad30e18795769
+  next_validation: 追踪 QClaw 的官网定价、客户案例、公开部署文档及 issue/discussion。
+  market: ''
+  job: 个人用户在离开电脑时，通过微信、WhatsApp、Telegram 等聊天工具向本机上的 QClaw 发指令，让它整理文件、处理邮件、执行多步办公或开发任务，从而不必守在电脑前手动操作。
+  job_en: A personal user away from their computer sends instructions through WeChat, WhatsApp, or Telegram
+    to QClaw running locally, asking it to organize files, handle email, or execute multi-step office
+    and development tasks without sitting at the machine.
+  pain: 公开材料只给出产品能力，未提供用户抱怨或案例；从能力反推，痛点是远程场景下无法直接操作本机文件与桌面程序，需要手动登录、逐项点击或临时找远程桌面，且非技术用户不会写脚本。此为工作流结构推理，非用户口述。
+  pain_en: Public material gives only product capability, not user complaints or cases; inferred from
+    capability, the pain is being unable to operate local files and desktop apps while remote, forcing
+    manual login, click-by-click work, or ad-hoc remote desktop, and non-technical users cannot write
+    scripts. This is workflow-structure inference, not user testimony.
+  current_alternative: 旧做法是远程桌面或 SSH 手动操作、把文件同步到云端再处理、或直接等回到电脑前；公开材料未说明用户实际采用哪种替代，也未给出对比数据。
+  current_alternative_en: Prior practice is manual remote desktop or SSH, syncing files to the cloud first,
+    or simply waiting until back at the computer; public material does not state which alternative users
+    actually used or give comparison data.
+  usage_reason: 推断：相较远程桌面逐步点击，QClaw 把聊天窗口变成指令入口，由本机代理直接执行文件整理、邮件与多步任务，省去登录远程桌面和逐项操作；常在通勤、出差或离开工位时处理本机文件的个人用户会选择它。该因果为结构推理，无用户反馈佐证。
+  usage_reason_en: 'Inference: versus step-by-step remote desktop clicking, QClaw turns a chat window
+    into the command entry and has the local agent execute file organization, email, and multi-step tasks
+    directly, removing remote-desktop login and item-by-item operation; individual users handling local
+    files while commuting, traveling, or away from their desk would choose it. This causal link is structural
+    inference without user feedback.'

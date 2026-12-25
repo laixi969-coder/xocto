@@ -89,3 +89,48 @@
     via Model Context Protocol, removing the step of writing and debugging a script per agent, so developers
     who need an agent to operate web pages would try it first; public materials show no sustained use
     or payment yet.'
+- id: req-full-playwright-mcp-2026-12-25
+  project_slug: playwright-mcp
+  level: full
+  reviewed_at: '2026-12-25T03:11:37Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决代理操作真实网页时需自行拼接浏览器脚本、处理登录态与页面变化的痛点，旧做法是手写 Playwright 或 Selenium 脚本；这是基于产品说明的工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-f3b515d7507192df
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 79 增至 220，仅反映关注度上升，缺少用户反馈、客户案例或持续采用证据，无法判断开发者是否已把它留在工作流中。
+    evidence_ids:
+    - ev-f3b515d7507192df
+    - ev-373373e14e796914
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价、付费路径或商业主体，买方与收入模式尚不明确；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-f3b515d7507192df
+  - gate: truth
+    status: insufficient
+    reason: 材料只说明浏览器控制能力，未说明代理执行失败时的重试、权限边界和人工确认机制，交付确定性待核验。
+    evidence_ids:
+    - ev-f3b515d7507192df
+  next_validation: 收集该仓库的 issue、讨论或发布说明，确认是否有开发者报告实际接入代理工作流并复现网页操作结果。
+  market: ''
+  job: 开发者在构建需要操作真实网页的代理工作流时，把网页导航、表单填写和截图交给代理执行，并检查代理操作后的页面状态与截图结果。
+  job_en: Developers building agent workflows that must operate real web pages hand navigation, form filling
+    and screenshot capture to the agent, then inspect the resulting page state and screenshots.
+  pain: 公开材料只说明该服务把 Playwright 控制暴露为 MCP 接口；据此推断，代理要操作真实网页时，开发者需自行拼接浏览器自动化脚本、处理登录态与页面变化并调试，这是主要痛点。
+  pain_en: Public materials only state that the server exposes Playwright controls over MCP; by inference,
+    the pain is that developers must stitch together browser automation scripts, handle login state and
+    page changes, and debug them before an agent can operate real pages.
+  current_alternative: 开发者自行编写 Playwright 或 Selenium 脚本，或使用其他浏览器自动化工具，再手动接入代理工作流。
+  current_alternative_en: Developers write Playwright or Selenium scripts themselves, or use other browser
+    automation tools, and then wire them into the agent workflow manually.
+  usage_reason: 推断：该服务把浏览器控制封装成代理可通过 MCP 调用的标准接口，开发者不必为每个代理单独编写和调试浏览器脚本，因此在需要让代理稳定操作网页时会选择它；公开材料尚未显示持续使用或付费。
+  usage_reason_en: 'Inference: the server packages browser control as a standard MCP-callable interface,
+    so developers do not need to write and debug browser scripts separately for each agent, which is why
+    they would choose it when an agent must reliably operate web pages; public materials do not yet show
+    sustained use or payment.'

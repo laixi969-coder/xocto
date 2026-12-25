@@ -289,3 +289,53 @@
     pre-wires 38 open-source video, 3D, CAD, voice and audio tools for coding agents to call, so staff
     can have the agent chain export and conversion steps from one instruction, cutting repeated configuration
     and manual moving, which is why small teams would choose it for batch asset production.'
+- id: req-full-ai-motion-studio-2026-12-25
+  project_slug: ai-motion-studio
+  level: full
+  reviewed_at: '2026-12-25T03:07:50Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多工具串联制作素材的需求，痛点在于软件间手工搬运与重复配置；公开材料仅给出 38 个工具接给编码 Agent 的清单，未提供用户抱怨或案例，价值判断属工作流结构推理。
+    evidence_ids:
+    - ev-118e63801f9b411b
+    - ev-414b9725ce1d253f
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星数从 190 升至 561 属关注度信号，未见用户评价、客户案例或持续使用证据，无法判断是否已进入真实工作流。
+    evidence_ids:
+    - ev-118e63801f9b411b
+    - ev-414b9725ce1d253f
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露收费方式，买方可能是制作团队、广告公司或独立创作者，这是判断而非已验证事实，缺少付费路径证据。
+    evidence_ids:
+    - ev-118e63801f9b411b
+  - gate: truth
+    status: insufficient
+    reason: 38 个工具的实际可用性、Agent 调用方式与交付稳定性未在公开材料中说明，无法确认承诺能否确定性交付。
+    evidence_ids:
+    - ev-118e63801f9b411b
+    - ev-414b9725ce1d253f
+  next_validation: 追踪该仓库 README 与 issue/discussion，确认 38 个工具的接入方式、可实际运行的流程与交付产物。
+  market: ''
+  job: 动效与三维制作人员（含小团队、独立创作者）在用编码 Agent 生成视频、3D、CAD 或音频素材时，需要把多个开源工具串成一条可复用的制作流程，完成素材产出与格式转换。
+  job_en: Motion and 3D production staff (including small teams and solo creators) using coding agents
+    to generate video, 3D, CAD or audio assets need to chain several open-source tools into a reusable
+    production pipeline to produce and convert assets.
+  pain: 视频、3D、CAD、语音与音频工具各自独立，制作人员要在多个软件间手工导出导入、重复配置参数，一条素材流程难以复用；公开材料只给出工具清单，未提供用户抱怨或案例，痛点强度属工作流结构推理。
+  pain_en: Video, 3D, CAD, voice and audio tools are separate, so staff manually export and import between
+    programs and reconfigure parameters, making a single asset pipeline hard to reuse; public material
+    only lists the tools and gives no user complaints or cases, so pain intensity is a workflow-structure
+    inference.
+  current_alternative: 在多个专业软件间手工切换，或自己写脚本把开源工具串起来，或直接用现成的商业动效/3D 套件。
+  current_alternative_en: Manually switching among professional software, writing scripts to chain open-source
+    tools, or using off-the-shelf commercial motion/3D suites.
+  usage_reason: 推断：相较手工切换软件或自写脚本，ai-motion-studio 把 38 个开源视频、3D、CAD、语音与音频工具统一接给编码 Agent 调用，制作人员用一条指令即可让
+    Agent 串起导出、转换等步骤，减少重复配置与手工搬运，因此小团队在批量出素材时会选择它。
+  usage_reason_en: 'Inference: compared with switching software by hand or writing scripts, ai-motion-studio
+    exposes 38 open-source video, 3D, CAD, voice and audio tools to a coding agent, so staff can have
+    the agent chain export and conversion steps from one instruction, cutting repeated configuration and
+    manual moving, which is why small teams would choose it for batch asset production.'

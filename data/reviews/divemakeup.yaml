@@ -309,3 +309,52 @@
   usage_reason_en: 'Inference: compared with screenshot uploads, real-time voice plus click-through annotation
     lets the assistant point directly at positions on screen, removing screenshotting, describing and
     back-and-forth confirmation, which suits debugging and support where users locate things while operating.'
+- id: req-full-divemakeup-2026-12-25
+  project_slug: divemakeup
+  level: full
+  reviewed_at: '2026-12-25T03:09:02Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决调试与远程协助中描述屏幕位置费劲、截图往返打断操作的问题；旧做法是截图粘贴、录屏讲解或人工共享屏幕，产品以语音读取屏幕并点击穿透标注交付定位与说明，结构上成立（工作流推理）。
+    evidence_ids:
+    - ev-822a1c1e4c5bf8b5
+    - ev-5002154e858fc97e
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料仅有发布说明与第三方介绍页，缺少用户评价或客户案例说明谁在什么场景持续使用；社区报告编号显示有反馈但未披露采用规模。
+    evidence_ids:
+    - ev-822a1c1e4c5bf8b5
+    - ev-5002154e858fc97e
+  - gate: model
+    status: insufficient
+    reason: Apache-2.0 开源、用户自带模型密钥，公开材料未披露付费路径；可能来自企业支持或托管服务，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-b57f95cdb0d6a54f
+  - gate: truth
+    status: supported
+    reason: 默认只读、点击穿透标注与自带密钥降低了误操作和隐私顾虑，交付边界清晰；但实际标注准确度与跨平台稳定性未核验。
+    evidence_ids:
+    - ev-822a1c1e4c5bf8b5
+    - ev-5002154e858fc97e
+  next_validation: 收集 公开代码仓库 仓库 issue 与讨论中用户对屏幕标注准确度、跨平台稳定性及实际使用场景的反馈。
+  market: ''
+  job: 开发者在调试界面或演示流程时，打开 divemakeup 用语音让助手读取当前屏幕并在画面上标注位置、解释内容；技术支持人员在远程协助时，让助手读取屏幕内容并指出操作位置，减少口头描述。
+  job_en: Developers debugging an interface or demo flow open divemakeup and use voice to have the assistant
+    read the current screen, annotate positions and explain content; support staff use it during remote
+    assistance to have the assistant read screen content and point out where to act, reducing verbal description.
+  pain: 口头描述界面位置和问题很费劲，截图上传再等回复又打断操作节奏；远程协助时靠口头描述操作位置容易出错。
+  pain_en: Describing interface positions and problems verbally is tedious, and uploading screenshots
+    then waiting for a reply interrupts the flow of work; during remote assistance, relying on verbal
+    descriptions of where to act is error-prone.
+  current_alternative: 截图粘贴到聊天助手、录屏讲解，或人工远程共享屏幕逐一点击；也可使用闭源商业产品 Skydive。
+  current_alternative_en: Pasting screenshots into a chat assistant, recording narrated walkthroughs,
+    manually sharing the screen and clicking through step by step, or using the closed-source commercial
+    product Skydive.
+  usage_reason: 推断：相较截图上传，实时语音加点击穿透标注让助手直接在画面上指出位置，省去截图、描述和来回确认的步骤；默认只读与自带模型密钥降低了误操作和隐私顾虑，适合需要边操作边定位的调试与支持场景。
+  usage_reason_en: 'Inference: compared with screenshot uploads, real-time voice plus click-through annotation
+    lets the assistant point directly at positions on screen, removing screenshotting, describing and
+    back-and-forth confirmation; read-only defaults and BYOK reduce misoperation and privacy concerns,
+    suiting debugging and support where users locate things while operating.'

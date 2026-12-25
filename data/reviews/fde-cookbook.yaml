@@ -587,3 +587,58 @@
     skills beyond code, letting engineers preparing for or working as FDEs reproduce complete systems
     along one path and reduce the burden of figuring out architecture and deployment from scratch, so
     they would choose it before job prep or on-site deployment.'
+- id: req-full-fde-cookbook-2026-12-25
+  project_slug: fde-cookbook
+  level: full
+  reviewed_at: '2026-12-25T03:09:31Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 FDE 在客户现场把 AI 系统从设计推进到可运行部署的需求，痛点是通用教程只讲代码、缺少端到端样例与客户沟通材料；公开说明给出 30 个配方与可运行应用，交付形态可确定，但痛点强度属工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-b8675b6f2498522a
+    - ev-6f7db8da51e9d7aa
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库收藏从 340 增至 374，说明英文开发者社区持续关注；但收藏只反映关注度，缺少 issue、讨论或用户反馈证明目标 FDE 会持续使用或将其留在学习工作流中。
+    evidence_ids:
+    - ev-b8675b6f2498522a
+    - ev-6f7db8da51e9d7aa
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或收入路径；作为开源学习资源，可能的付费方是个人学习者或企业培训，但这只是判断而非已验证事实，缺少订阅、赞助或课程销售证据。
+    evidence_ids:
+    - ev-b8675b6f2498522a
+  - gate: truth
+    status: insufficient
+    reason: 公开说明承诺每日发布一个配方并附可运行应用，但现有证据只有仓库描述与收藏数，缺少部署文档、可复现实测或 issue 记录来确认 30 个应用能否稳定运行及人工边界。
+    evidence_ids:
+    - ev-b8675b6f2498522a
+    - ev-6f7db8da51e9d7aa
+  next_validation: 追踪 fde-cookbook 仓库的 issue、discussion 与 README 部署文档，确认是否有目标 FDE 报告实际运行配方、替代原有学习流程或提出付费/培训需求。
+  market: ''
+  job: 正在或准备担任 Forward Deployed Engineer 的工程师，在客户现场需要把 AI 系统从设计推进到可运行部署时，处理架构方案、数据管道、模型部署和客户沟通材料，完成一个可交付的
+    AI 系统。
+  job_en: A current or aspiring Forward Deployed Engineer, while on a customer site and moving an AI system
+    from design to a runnable deployment, works with architecture plans, data pipelines, model deployment,
+    and customer communication materials to deliver a working AI system.
+  pain: 公开材料只说明该资源覆盖架构设计、数据管道、模型部署与客户沟通，未提供用户抱怨或案例；从工作流结构推断，FDE 需要同时具备系统设计与客户现场交付能力，而通用教程通常只讲代码，不覆盖客户沟通与端到端部署，导致学习者在真实交付中缺少可参照的完整样例。
+  pain_en: Public materials only state that the resource covers architecture design, data pipelines, model
+    deployment, and customer communication, with no user complaints or cases; inferred from workflow structure,
+    FDEs need both system design and on-site delivery skills, while generic tutorials usually teach only
+    code and omit customer communication and end-to-end deployment, leaving learners without a complete
+    reference for real delivery.
+  current_alternative: 公开材料未说明用户当前如何完成这项工作；从常见做法推断，替代方式是零散阅读通用 AI 教程、官方文档和博客，再自行拼装部署流程，客户沟通部分则依赖个人经验。
+  current_alternative_en: Public materials do not state how users currently complete this job; inferred
+    from common practice, the alternative is reading scattered general AI tutorials, official docs, and
+    blogs, then assembling deployment steps on their own, with customer communication left to personal
+    experience.
+  usage_reason: 推断：相较零散教程，该资源把 30 个 AI 系统设计配方与可运行应用按日组织，并补充代码之外的客户技能，使学习者能直接对照一个可运行样例完成从设计到部署的练习，减少自行拼装流程和寻找沟通材料的步骤；因此准备进入或正在承担
+    FDE 角色、需要端到端样例的工程师会在学习或项目准备阶段选择它。
+  usage_reason_en: 'Inference: compared with scattered tutorials, the resource organizes 30 AI system
+    design recipes with runnable apps on a daily cadence and adds customer skills beyond code, letting
+    learners follow a runnable example from design to deployment and reducing the steps of assembling
+    a workflow and hunting for communication material; therefore engineers entering or already in an FDE
+    role who need an end-to-end example would choose it during learning or project preparation.'

@@ -82,21 +82,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-16</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-25</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Public materials do not record current user practice; structurally inferable alternatives are manual per-payment confirmation, giving the agent a separate small account with after-the-fact reconciliation, or relying on prompt-level constraints in the agent itself.</dd></div>
+      <div><dt>What it replaces</dt><dd>Current alternatives are mainly manual per-payment confirmation, giving the agent a separate small account, or reconciling and recovering afterward; public materials show no widely adopted on-chain spending-limit solution.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>The trend is AI agents executing payments, which requires enforceable spending boundaries. A possible entry is risk control and audit services for agent payments, though an on-chain prototype is still far from real-money use.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: compared with manual per-payment confirmation or prompt-only constraints, spendgate encodes per-payment caps, daily caps, a recipient allowlist and an expiry into the on-chain x/spendlimit module, so out-of-limit or non-allowlisted payments are blocked on-chain, removing the manual confirmation step before each payment; account owners who want unattended autonomous agent payments would choose it in that situation.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: compared with manual per-payment confirmation, spendgate&#39;s x/spendlimit module automatically blocks out-of-limit spending on-chain using per-payment cap, daily cap, recipient allowlist, and expiry, removing the manual confirmation step before each payment; account owners who want autonomous agent payments without exposing the full balance would choose it.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>An owner of a Cosmos on-chain account who delegates payments to an AI agent needs to set per-payment caps, daily caps, a recipient allowlist and an expiry so the agent can pay autonomously within those bounds without per-payment manual approval.</p>
-      <p>Public materials describe only the on-chain limit module, not user complaints; inferred from workflow structure, once an agent holds spending authority it may overspend or pay a wrong address, on-chain transfers are irreversible and hard to recover, while per-payment manual approval negates the point of autonomous agent payments.</p>
+      <p>On-chain account owners delegating payments to AI agents need to keep agent spending within a per-payment cap, daily cap, recipient allowlist, and expiry, so payments can complete without manual confirmation of each transaction.</p>
+      <p>Once an agent holds payment authority, it may overspend or pay the wrong address; on-chain transfers are irreversible and hard to recover, while manual per-payment confirmation defeats the purpose of autonomous agent payments.</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -104,7 +104,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>Account owners letting AI agents pay from their on-chain accounts use spendgate, whose on-chain module limits spending by per-payment cap, daily cap, recipient allowlist, and expiry. It is currently a local prototype; actual deployment and delivery still need verification.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with manual per-payment confirmation or prompt-only constraints, spendgate encodes per-payment caps, daily caps, a recipient allowlist and an expiry into the on-chain x/spendlimit module, so out-of-limit or non-allowlisted payments are blocked on-chain, removing the manual confirmation step before each payment; account owners who want unattended autonomous agent payments would choose it in that situation.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with manual per-payment confirmation, spendgate&#39;s x/spendlimit module automatically blocks out-of-limit spending on-chain using per-payment cap, daily cap, recipient allowlist, and expiry, removing the manual confirmation step before each payment; account owners who want autonomous agent payments without exposing the full balance would choose it.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -121,6 +121,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://github.com/proofofian/spendgate" target="_blank" rel="noopener">spendgate · 2026-12-12 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-16</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-25</p>
       </div>
     </div>
   </section>
@@ -226,7 +229,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=Infrastructure">
-        502 in Infrastructure →
+        509 in Infrastructure →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +321,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4502 cases · 178 business reads</span>
+    <span>4574 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-25</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

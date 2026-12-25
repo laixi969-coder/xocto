@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-24</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-25</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>用户目前手动操作，或使用脚本、宏和通用桌面自动化工具；这些方案对自然语言指令和即时打断支持有限（推断，公开材料未给出对比评测）。</dd></div>
+      <div><dt>替代了什么</dt><dd>用户目前手动操作，或使用脚本、宏和通用桌面自动化工具，但这些方案对自然语言指令和即时打断支持有限。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是桌面代理从“回答问题”走向“直接操作界面”，语音打断与安全制动成为可用性的关键。切入可放在客服、数据录入等重复桌面流程，先卖可审计的操作结果，而非通用助手。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较手动逐步点击或预先编写脚本，语音指令配合流式微动作可省去逐步点击的负担，20ms 打断让用户能在错误动作发生前叫停，因此高频重复桌面操作者会在需要自然语言驱动且要求可随时中止的场景选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集该仓库的 issue、discussion 或演示记录，核验安全制动、人工确认边界及真实桌面任务中的失败恢复情况。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较手动切换窗口或预先编写脚本，语音指令加流式微动作可减少逐步点击的负担，20ms 打断让用户能在错误发生前叫停，因此适合高频重复桌面操作者。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集该仓库的 issue、讨论或演示记录，核验安全制动、人工确认边界及真实桌面任务中的失败恢复情况。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>Windows 用户在处理跨应用重复桌面任务（如多窗口间切换、重复点击与输入）时，用语音向 DeepSeek Harness 发出指令，让桌面代理执行点击、输入等微动作，并在代理偏离预期时立即打断。</p>
-      <p>公开材料显示产品主打流式微动作与 20ms VAD 打断，可推断其针对的痛点是：手动在多窗口间切换和重复点击耗时，纯文本代理无法直接操作界面，而语音驱动桌面操作若不能即时叫停，错误动作会带来风险。</p>
+      <p>Windows 用户在处理跨应用重复桌面任务（如多窗口间点击、输入）时，用语音向 DeepSeek Harness 发出指令，由插件执行流式微动作，并在代理偏离时立即打断。</p>
+      <p>手动在多个窗口间切换和重复点击耗时，纯文本代理无法直接操作界面；语音操作若不能即时打断，错误动作会带来风险。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决跨应用重复桌面操作耗时、文本代理无法直接操作界面的需求，语音打断降低误操作代价；这是基于产品说明的工作流结构推理，尚无用户反馈佐证。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较手动逐步点击或预先编写脚本，语音指令配合流式微动作可省去逐步点击的负担，20ms 打断让用户能在错误动作发生前叫停，因此高频重复桌面操作者会在需要自然语言驱动且要求可随时中止的场景选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集该仓库的 issue、discussion 或演示记录，核验安全制动、人工确认边界及真实桌面任务中的失败恢复情况。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决跨应用重复桌面操作耗时、纯文本代理无法直接操作界面的问题，语音打断降低误操作代价；这是基于产品能力与旧流程的结构推理，价值结构成立。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较手动切换窗口或预先编写脚本，语音指令加流式微动作可减少逐步点击的负担，20ms 打断让用户能在错误发生前叫停，因此适合高频重复桌面操作者。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集该仓库的 issue、讨论或演示记录，核验安全制动、人工确认边界及真实桌面任务中的失败恢复情况。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,31 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决跨应用重复桌面操作耗时、文本代理无法直接操作界面的需求，语音打断降低误操作代价；这是基于产品说明的工作流结构推理，尚无用户反馈佐证。</p>
+          <p>它解决跨应用重复桌面操作耗时、纯文本代理无法直接操作界面的问题，语音打断降低误操作代价；这是基于产品能力与旧流程的结构推理，价值结构成立。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库 44 星仅反映开发者关注度，缺少用户反馈、采用案例或重复使用证据，无法判断共识强度；中文生态检索未发现相关公开资料。</p>
+          <p>仓库有 44 至 54 星标，说明有开发者关注，但缺少用户反馈、采用案例或讨论，尚不能判断共识强度。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/anfreshman/dsh-skydive" target="_blank" rel="noopener">dsh-skydive · 2026-12-17 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源插件未披露定价或付费路径；可能由个人开发者或企业按部署付费，这是判断而非已验证事实，公开材料无收入或采购记录。</p>
+          <p>开源插件未披露定价或付费路径；可能由个人开发者或企业按部署付费，但这是判断而非已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>材料提到低于 1ms 安全制动，但未说明误操作边界、人工确认与失败恢复机制，交付确定性缺少可核验的文档或演示。</p>
+          <p>材料提到低于 1ms 安全制动，但未说明误操作边界、人工确认和失败恢复机制，交付确定性仍需核验。</p>
         </article>
       </div>
     </details>
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-24。未发现仅限该覆盖范围。 · 2026-12-24</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-25。未发现仅限该覆盖范围。 · 2026-12-25</p>
       </div>
     </div>
   </section>
@@ -226,7 +229,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E6%95%88%E7%8E%87">
-        AI + 效率 共 702 个 →
+        AI + 效率 共 708 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +321,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4502 个案例 · 178 份生意判断</span>
+    <span>4574 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-25</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

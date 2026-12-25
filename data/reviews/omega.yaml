@@ -421,3 +421,44 @@
   usage_reason_en: Public material gives no specific product action or verifiable result, so it cannot
     explain which burden is reduced compared with the old approach; the reason to choose it is not established
     and remains an inference at the task-description level.
+- id: req-full-omega-2026-12-25
+  project_slug: omega
+  level: full
+  reviewed_at: '2026-12-25T03:10:59Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决多代理长周期协作的编排与监控需求，但全部引用证据均为希腊字母释义与欧米茄手表页面，未出现任何代理框架的用户痛点、旧替代行为或交付描述，需求结构无法从公开事实还原。
+    evidence_ids:
+    - ev-d18fc99bc1c21d02
+    - ev-88c0ec04117775ae
+    - ev-c4924415239521b8
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 重新采集 omega 代理框架的官方仓库 README、issue 与 discussion，核验其代理团队配置方式、长周期运行的实际交付与用户反馈。
+  market: ''
+  job: 开发团队在需要让多个 AI 代理持续协作完成长周期任务时，配置并运行代理团队，交付代理执行结果。
+  job_en: Development teams configure and run agent teams to deliver results when multiple AI agents must
+    collaborate on long-running tasks.
+  pain: 公开材料未提供任何用户痛点证据：现有证据全部指向希腊字母与欧米茄手表，未出现代理编排、监控或恢复方面的用户抱怨、案例或工作流描述。
+  pain_en: 'No user pain evidence is available: all cited sources concern the Greek letter omega and OMEGA
+    watches, with no complaints, cases or workflow descriptions about agent orchestration, monitoring
+    or recovery.'
+  current_alternative: 公开材料未记录任何现有替代方式；仅能从摘要推断团队可能自行编写脚本或拼接通用代理框架，但无证据支持。
+  current_alternative_en: No current alternative is documented; the summary only implies teams might hand-write
+    scripts or stitch generic agent frameworks, which is unsupported by evidence.
+  usage_reason: 无法说明用户为何选择它：缺少产品文档、仓库内容或用户反馈，无法核对相较旧做法减少了哪一步负担。
+  usage_reason_en: 'Why users would choose it cannot be explained: there is no product documentation,
+    repository content or user feedback to check which step it reduces versus existing practice.'

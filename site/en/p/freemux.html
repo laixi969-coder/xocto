@@ -82,21 +82,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-23</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-25</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Developers currently switch manually among Claude Desktop, Codex, Gemini CLI, and OpenCode, copy-pasting prompts between them, or upgrade paid plans and reduce usage to avoid exhausting credits.</dd></div>
+      <div><dt>What it replaces</dt><dd>Today developers switch manually among several CLI agents, write per-tool MCP and config files, or simply let the paid IDE handle everything; a related approach is a local OpenAI-compatible proxy such as FreeMux routing to OpenRouter free models.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>As AI coding tools shift to usage-based pricing, cost routing becomes a core workflow need. Entry: the pain of not wanting premium fees for simple completions. Future model: team tier charged as a share of savings.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: freemux turns the paid IDE into a router via a Rust MCP server, automatically dispatching simple and medium tasks to low-cost tools like Gemini CLI and OpenCode while keeping complex tasks on the paid tier, eliminating manual switching and copy-paste and slowing premium credit burn; heavy paid-IDE users who already have multiple free or cheap CLIs would choose it when credits run tight.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: instead of manual switching and per-tool configuration, freemux ships one ~12 MB Rust binary and a single fmx command that orchestrates 10 coding CLI agents in one terminal UI, offloading simple and medium tasks to free agents while keeping complex work on the paid side, removing switching and config steps and directly cutting premium credit burn; developers with tight credits who already run several CLI agents would choose it in that situation.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>Developers using paid AI coding tools such as Claude Desktop, Codex, or Antigravity need to route simple completions, boilerplate, and medium refactors to cheaper models while keeping complex reasoning on the paid tier, without manually switching between tools.</p>
-      <p>Paid AI IDE credits are consumed by premium models even for simple completions and medium refactors, so heavy users hit limits mid-month or are forced to upgrade; manually copying tasks across multiple CLIs and IDEs adds context loss and operational overhead.</p>
+      <p>Developers on paid AI coding tools such as Claude Desktop, Codex or Antigravity need to dispatch routine completions and medium refactors to the right CLI agent from the terminal while reserving premium credits for complex work.</p>
+      <p>Public materials indicate that simple and medium tasks consume the same premium IDE credits, while developers already run several free or low-cost CLI agents (OpenCode, Kilo, Gemini CLI) and must switch manually and configure MCP and config files per tool, creating real friction and credit exhaustion.</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -104,7 +104,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>Developers on paid AI IDEs burn premium credits on routine tasks. freemux (Rust MCP server) routes simple and medium work to free tools like Gemini CLI, keeping complex tasks on the paid model. One command, no manual switching.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: freemux turns the paid IDE into a router via a Rust MCP server, automatically dispatching simple and medium tasks to low-cost tools like Gemini CLI and OpenCode while keeping complex tasks on the paid tier, eliminating manual switching and copy-paste and slowing premium credit burn; heavy paid-IDE users who already have multiple free or cheap CLIs would choose it when credits run tight.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: instead of manual switching and per-tool configuration, freemux ships one ~12 MB Rust binary and a single fmx command that orchestrates 10 coding CLI agents in one terminal UI, offloading simple and medium tasks to free agents while keeping complex work on the paid side, removing switching and config steps and directly cutting premium credit burn; developers with tight credits who already run several CLI agents would choose it in that situation.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -157,7 +157,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-23</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-25</p>
       </div>
     </div>
   </section>
@@ -183,10 +183,20 @@ Public information is limited; this view will update as more evidence appears.  
       </div>
     </div>
     <ul class="rows desk-list">
+      <li><a href="https://github.com/0xenzyme/FreeMux" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">GitHub - 0xenzyme/FreeMux</span>
+        <span class="row-desc">User pain · FreeMux is a local OpenAI-compatible proxy for OpenRouter free models. It exposes one stable model alias, freemodel, while routing requests to currently available free upstream models.</span>
+        <span class="row-tail"></span>
+      </div></a></li>
       <li><a href="https://github.com/adam0307a/freemux" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">freemux</span>
-        <span class="row-desc">Open-source signal · Save premium AI IDE credits: turn Antigravity, Claude Desktop, or Codex into a manager that offloads simple &amp; medium tasks to OpenCode, Kilo, Gemini CLI, Claude &amp; Codex via one Rust MCP server, CLI &amp; TUI. | repository stars: 198</span>
-        <span class="row-tail">2026-12-08</span>
+        <span class="row-name">GitHub - adam0307a/freemux: Save premium AI IDE credits: turn ...</span>
+        <span class="row-desc">User pain · Download one ~12 MB Rust binary, run fmx (short for freemux tui), and orchestrate 10 coding CLI agents (OpenCode, Kilo, Claude Code, Codex, Cline, DeepSeek Harness, GitHub Copilot CLI, Devin CLI, Kiro CLI, and Antigravity CLI) from a single terminal UI — with no MCP or config files required.</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://skillsllm.com/skill/freemux" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">freemux - AI Agents on GitHub | SkillsLLM</span>
+        <span class="row-desc">User pain · freemux is an open-source ai agents skill for AI coding assistants such as Claude Code, Codex CLI, and ChatGPT, built by adam0307a. Save premium AI IDE credits: turn Antigravity, Claude Desktop, or Codex into a manager that offloads simple &amp; medium tasks to OpenCode, Kilo, Gemini CLI, Claude &amp; Codex via one Rust MCP server, CLI &amp; TUI.</span>
+        <span class="row-tail"></span>
       </div></a></li>
     </ul>
   </section>
@@ -226,7 +236,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1339 in AI + Dev →
+        1366 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +328,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4502 cases · 178 business reads</span>
+    <span>4574 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-25</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

@@ -384,3 +384,54 @@
     lets coding agents take experimental data and emit paper figures and tables directly, cutting the
     back-and-forth between plotting scripts and typesetting tools; researchers who need many figure versions
     for a paper would choose it in that situation.'
+- id: req-full-paperdraw-2026-12-25
+  project_slug: paperdraw
+  level: full
+  reviewed_at: '2026-12-25T03:11:26Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决科研人员把实验数据转成 LaTeX 论文图表与表格的需求，痛点在于绘图脚本、表格软件与排版工具间反复手工切换；公开材料显示其覆盖 Figure 1、实验图、实验表和附录，交付对象明确，属工作流结构推理。
+    evidence_ids:
+    - ev-464a1e245b30049c
+    - ev-2dd651f182379bdf
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 1,054 增至 1,165，显示开发者关注度上升，但这是关注度而非采用证据；公开材料没有科研团队实际使用、投稿或重复使用的记录，强场景仅由产品覆盖范围推断。
+    evidence_ids:
+    - ev-92b54d69e7c942a9
+    - ev-55671001829750a2
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未披露定价或付费路径；可能由实验室按稿件或图表服务付费，也可能依赖编码代理订阅，这是判断而非已验证事实，缺少公开的收费或采购记录。
+    evidence_ids:
+    - ev-464a1e245b30049c
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明输入数据格式、生成图表的数值准确性、期刊格式兼容性以及人工校对边界；编码代理自动绘图能否确定性交付可投稿图表尚未被公开文档或示例输出证实。
+    evidence_ids:
+    - ev-464a1e245b30049c
+    - ev-2dd651f182379bdf
+  next_validation: 收集 PaperDraw 仓库 README、示例输出与 issue/discussion，核验其接收的数据格式、生成图表的数值准确性与期刊格式兼容性，以及人工校对步骤。
+  market: ''
+  job: 撰写 LaTeX 论文的科研人员在实验数据已产出、需要把结果整理成可投稿稿件时，处理实验数据、LaTeX 论文正文与附录中的图表材料，完成 Figure 1、实验图、实验表和附录图表的绘制与排版。
+  job_en: Researchers writing LaTeX papers, once experimental data exists and the manuscript must become
+    submittable, process experimental data together with the paper's main text and appendix to produce
+    Figure 1, experiment figures, experiment tables and appendix figures.
+  pain: 公开材料只说明 PaperDraw 覆盖论文图表与表格，未直接记录用户抱怨；从任务结构推断，论文图表需要反复调整数据、样式与 LaTeX 排版，科研人员常在绘图脚本、表格软件和排版工具之间手工切换，且图表与正文、附录的一致性需要反复核对。
+  pain_en: Public material only states that PaperDraw covers paper figures and tables and records no user
+    complaints; inferred from the task structure, paper figures require repeated adjustment of data, style
+    and LaTeX layout, forcing researchers to switch manually between plotting scripts, spreadsheet software
+    and typesetting tools, and to re-check consistency between figures, main text and appendix.
+  current_alternative: 科研人员通常手写 matplotlib 等绘图脚本、用表格软件整理实验表，再手工把图表放入 LaTeX 论文；部分人请合作者或学生代改图表。
+  current_alternative_en: Researchers typically hand-write plotting scripts such as matplotlib, prepare
+    experiment tables in spreadsheet software, then manually place figures into the LaTeX paper; some
+    ask collaborators or students to revise figures.
+  usage_reason: 推断：相较手写绘图脚本再手工放入 LaTeX 的旧做法，PaperDraw 让 Claude Code、Codex 等编码代理直接操作图表绘制流程，把实验数据到论文图表、表格的生成交给代理执行，减少科研人员在绘图脚本与排版工具之间手工切换和逐张调整的步骤；需要在投稿前快速产出多版论文图表的科研人员会因此选择它。
+  usage_reason_en: 'Inference: compared with hand-writing plotting scripts and manually placing figures
+    into LaTeX, PaperDraw lets coding agents such as Claude Code and Codex operate the figure-drawing
+    workflow directly, handing data-to-figure and table generation to the agent and reducing manual switching
+    between plotting scripts and typesetting tools; researchers who need multiple paper-figure versions
+    before submission would choose it.'

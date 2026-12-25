@@ -40,3 +40,50 @@
   usage_reason_en: 'Inference: compared with ordering and returning repeatedly, a try-on image lets buyers
     see the dress on themselves before ordering, saving a store visit or a return; high-ticket dress buyers
     hesitating over size are more likely to use it.'
+- id: req-full-missacc-launches-ai-powered-virtual-try-on-feature-to-enhanc-2026-12-25
+  project_slug: missacc-launches-ai-powered-virtual-try-on-feature-to-enhanc
+  level: full
+  reviewed_at: '2026-12-25T03:10:39Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决线上礼服买家无法预判上身效果、买错代价高的问题；公开页面显示 Missacc 销售定制尺码、按单制作的礼服，旧替代是看模特图、多买多退或到店试穿。这是基于商品属性的结构推理，公开材料未提供买家抱怨数据。
+    evidence_ids:
+    - ev-630dded03c6ac24e
+    - ev-3c1c799052746377
+  - gate: consensus
+    status: insufficient
+    reason: 仅有发布消息与官网商品页，没有试穿使用量、转化或买家反馈，无法判断用户是否真的在结账前使用；公开关注不等于持续采用。
+    evidence_ids:
+    - ev-3c1c799052746377
+    - ev-bda20267d83bbfc8
+  - gate: model
+    status: insufficient
+    reason: 材料未说明该功能是自营收入项还是引流工具，也未披露定价或按次收费方式；钱可能来自礼服销售方，但这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-630dded03c6ac24e
+    - ev-3c1c799052746377
+  - gate: truth
+    status: insufficient
+    reason: 未说明生成效果与实物的一致性、失败处理及退货责任边界，交付确定性无法核对。
+    evidence_ids:
+    - ev-630dded03c6ac24e
+  next_validation: Missacc 官网虚拟试穿页面的使用说明与定价，或公开的试穿转化、退货率数据。
+  market: ''
+  job: 线上购买婚礼、伴娘或晚礼服的买家，在结账前上传本人照片并选择候选礼服，生成试穿效果图，以判断版型、长度和上身观感是否合适。
+  job_en: Online shoppers buying wedding, bridesmaid or evening dresses upload their own photo and select
+    a candidate dress before checkout to generate a try-on image and judge fit, length and overall appearance.
+  pain: 公开页面显示 Missacc 销售定制尺码、按单制作的礼服；这类商品单价高、版型差异大，仅凭模特图和尺码表难以预判本人上身效果，买错后退换成本高。这是基于商品属性的结构推理，公开材料未提供买家抱怨数据。
+  pain_en: Missacc's public pages show custom-size, made-to-order formal dresses; such items are high-ticket
+    and vary in cut, so model photos and size charts make it hard to predict how a dress will look on
+    oneself, and a wrong purchase is costly to return. This is structural inference from product attributes;
+    no public buyer-complaint data is provided.
+  current_alternative: 看模特图与买家秀、对照尺码表、下单多件再退货，或到线下门店试穿。
+  current_alternative_en: Studying model photos and buyer reviews, checking size charts, ordering several
+    sizes and returning extras, or trying on in physical stores.
+  usage_reason: 推断：相较反复下单退货或到店试穿，试穿图让买家在下单前直接看到本人穿上的效果，减少一次到店或一次退货；高单价礼服买家在犹豫尺码与版型时更可能选择它。
+  usage_reason_en: 'Inference: compared with ordering and returning repeatedly or visiting a store, a
+    try-on image lets buyers see the dress on themselves before ordering, saving a store visit or a return;
+    high-ticket dress buyers hesitating over size and cut are more likely to use it.'

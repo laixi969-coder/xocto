@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-24</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-25</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>使用 Blender 自带的刚体与断裂物理烘焙流程，由制作人员手工调整参数并反复重烘，或改用其他物理引擎再导入。</dd></div>
+      <div><dt>替代了什么</dt><dd>使用 Blender 自带的物理烘焙流程，或由制作人员手工调整模拟参数并反复检查结果。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是 AI 代理开始调用可验证的物理模拟，而不只生成画面。切入可放在动画与视觉特效的破坏镜头制作，先解决烘焙等待和结果检查；仓库未披露收费方式，不能据此判断商业模式。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较在 Blender 内反复烘焙，physika 以独立物理引擎直接产出刚体、断裂与破坏模拟结果，可减少单次烘焙等待并让制作人员在镜头迭代中更快检查结果；仓库未提供可复现实测，改善幅度尚未确认。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 physika 仓库的 README、issue 与 discussion，收集可复现的 Blender 对比实测、接入文档和用户问题记录，以核验速度、准确性与实际使用情况。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较在 Blender 中反复烘焙，physika 以面向 AI 代理的物理引擎直接生成刚体、断裂和破坏模拟结果，可能减少等待烘焙和手工检查的步骤；仓库未提供可复现实测，实际改善幅度尚不能确认。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集 physika 仓库中的可复现实测、接入文档或用户问题记录，以核验速度、准确性和实际使用情况。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>动画或视觉特效制作人员在 Blender 中制作刚体、断裂和破坏镜头时，需要反复运行物理模拟并检查结果，以确定镜头中的物体运动与破碎形态是否可用。</p>
-      <p>破坏类镜头依赖反复烘焙与检查，等待时间长、结果不对就要重调重烘；仓库自述比 Blender 烘焙最高快 15 倍且更准确，但公开材料没有用户痛点陈述或独立实测，痛点强度目前是工作流结构推理。</p>
+      <p>动画或视觉特效制作人员在 Blender 中制作刚体、断裂和破坏镜头时，需要反复运行物理模拟并检查结果，以确定镜头中的物体运动与破碎效果是否可用。</p>
+      <p>破坏类镜头通常需要多次调整参数并重新烘焙，等待模拟完成和检查结果会占用制作时间；仓库声称比 Blender 烘焙最高快 15 倍且更准确，但公开材料没有用户痛点陈述或独立实测。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决破坏镜头制作中物理烘焙等待与结果检查的问题，交付物是可直接用于镜头的模拟结果；痛点刚性来自镜头必须反复迭代，但改善幅度仅有仓库自述，属工作流结构推理。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较在 Blender 内反复烘焙，physika 以独立物理引擎直接产出刚体、断裂与破坏模拟结果，可减少单次烘焙等待并让制作人员在镜头迭代中更快检查结果；仓库未提供可复现实测，改善幅度尚未确认。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 physika 仓库的 README、issue 与 discussion，收集可复现的 Blender 对比实测、接入文档和用户问题记录，以核验速度、准确性与实际使用情况。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决破坏镜头制作中物理烘焙等待和结果检查的问题，直接交付模拟结果；这是基于产品说明与工作流的结构推理，实际改善幅度仍缺独立实测。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较在 Blender 中反复烘焙，physika 以面向 AI 代理的物理引擎直接生成刚体、断裂和破坏模拟结果，可能减少等待烘焙和手工检查的步骤；仓库未提供可复现实测，实际改善幅度尚不能确认。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集 physika 仓库中的可复现实测、接入文档或用户问题记录，以核验速度、准确性和实际使用情况。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,37 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决破坏镜头制作中物理烘焙等待与结果检查的问题，交付物是可直接用于镜头的模拟结果；痛点刚性来自镜头必须反复迭代，但改善幅度仅有仓库自述，属工作流结构推理。</p>
+          <p>它解决破坏镜头制作中物理烘焙等待和结果检查的问题，直接交付模拟结果；这是基于产品说明与工作流的结构推理，实际改善幅度仍缺独立实测。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/voyager-so/physika" target="_blank" rel="noopener">physika · 2026-12-16 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库有 644 个星标，说明存在开发者关注，但未披露下载、实际使用或重复采用记录，不能证明制作人员已将其留在工作流中。</p>
+          <p>仓库星标从 644 增至 653，说明存在公开关注，但未披露下载、使用或重复采用，不能证明制作人员已持续使用。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/voyager-so/physika" target="_blank" rel="noopener">physika · 2026-12-16 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源仓库未披露收费方式；可能的付费方是制作团队或工具集成方，这是判断而非已验证事实，公开材料也没有采购或商业授权记录。</p>
+          <p>开源仓库未披露收费方式；可能的买方是制作团队或工具集成方，但这是判断而非已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库声称比 Blender 烘焙最高快 15 倍且更准确，但未提供可复现实测、Blender 接入文档或人工确认边界，交付确定性尚未核验。</p>
+          <p>仓库声称最高快 15 倍且更准确，但未提供可复现实测、接入文档或人工确认边界，交付确定性仍待核验。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/voyager-so/physika" target="_blank" rel="noopener">physika · 2026-12-16 ↗</a>
+          </div>
         </article>
       </div>
     </details>
@@ -157,7 +166,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-24。未发现仅限该覆盖范围。 · 2026-12-24</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-25。未发现仅限该覆盖范围。 · 2026-12-25</p>
       </div>
     </div>
   </section>
@@ -246,7 +255,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%88%9B%E4%BD%9C">
-        AI + 创作 共 537 个 →
+        AI + 创作 共 547 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -338,7 +347,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4502 个案例 · 178 份生意判断</span>
+    <span>4574 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-25</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

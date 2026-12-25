@@ -82,21 +82,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-24</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-25</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Public materials do not specify the current alternatives; inferred from product capabilities, the old approach may be logging into each account to check quotas, manually switching sessions, and aggregating token consumption from request logs by hand.</dd></div>
+      <div><dt>What it replaces</dt><dd>Public materials do not describe current alternatives; structurally, users likely check usage per account in Antigravity&#39;s own UI, switch login sessions manually, and read the English UI or rely on browser translation.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>Trend: quota management and multi-account ops for platform AI tools are moving from hand-written scripts to productized utilities. Entry: extend the pattern to other multi-account AI platforms, charging per seat or per usage tier.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: compared with checking each account and aggregating manually, the product locally aggregates token consumption across accounts and outputs reconcilable reports while providing multi-account switching, reducing scattered checks and manual switching; developers with multiple accounts who need quota control would choose it when quotas are tight or usage needs reconciliation.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: compared with checking accounts one by one and switching manually, the tool reads local request logs and account configs to aggregate token consumption across accounts and switch the active session directly, removing the per-account login-and-check step; developers managing multiple Antigravity accounts or needing a non-English UI would choose it when reconciling quota and switching.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>AI application developers using Google Antigravity, working locally with request logs and account configurations, need to view quota and token consumption across multiple accounts, switch active sessions, and reconcile usage reports as part of daily development quota and cost management.</p>
-      <p>Public materials show quota and token analytics, multi-account switching, and a standalone proxy, but do not directly record user complaints; inferred from workflow structure, checking quotas across accounts, manually switching sessions, and aggregating consumption add reconciliation burden, and exhausted quotas or unclear usage can interrupt development.</p>
+      <p>AI application developers using Google Antigravity work locally with request logs and account configs to reconcile quota and token consumption across accounts, switch active sessions between accounts, and read the UI in their own language while doing daily coding and usage management.</p>
+      <p>Public materials only describe quota/token dashboards, multi-account switching and 12-language translation, with no user complaints or cases; inferred from workflow structure, usage spread across parallel accounts must be checked one by one, quota exhaustion or account switching interrupts coding, and non-English users work in an English UI.</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -104,7 +104,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>A local-first toolkit for Google Antigravity developers: token dashboards, multi-account switching, standalone proxy, and 12-language UI. It aggregates token consumption across accounts and outputs verifiable usage reports.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with checking each account and aggregating manually, the product locally aggregates token consumption across accounts and outputs reconcilable reports while providing multi-account switching, reducing scattered checks and manual switching; developers with multiple accounts who need quota control would choose it when quotas are tight or usage needs reconciliation.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with checking accounts one by one and switching manually, the tool reads local request logs and account configs to aggregate token consumption across accounts and switch the active session directly, removing the per-account login-and-check step; developers managing multiple Antigravity accounts or needing a non-English UI would choose it when reconciling quota and switching.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -114,6 +114,9 @@
             <strong>Supported</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://github.com/swttttt/ZeroG-AGY-Toolkit" target="_blank" rel="noopener">ZeroG-AGY-Toolkit · 2026-12-06 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -121,6 +124,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://github.com/swttttt/ZeroG-AGY-Toolkit" target="_blank" rel="noopener">ZeroG-AGY-Toolkit · 2026-12-06 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -135,6 +141,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://github.com/swttttt/ZeroG-AGY-Toolkit" target="_blank" rel="noopener">ZeroG-AGY-Toolkit · 2026-12-06 ↗</a>
+          </div>
         </article>
       </div>
     </details>
@@ -157,7 +166,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-24</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-25</p>
       </div>
     </div>
   </section>
@@ -226,7 +235,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1339 in AI + Dev →
+        1366 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +327,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4502 cases · 178 business reads</span>
+    <span>4574 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-25</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

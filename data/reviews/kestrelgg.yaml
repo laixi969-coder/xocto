@@ -43,3 +43,45 @@
     room, users could skip screen sharing and verbal answer checking. However, public materials do not
     describe AI actions, synchronization, or result delivery, so it is not yet possible to judge which
     users would choose it.'
+- id: req-full-kestrelgg-2026-12-25
+  project_slug: kestrelgg
+  level: full
+  reviewed_at: '2026-12-25T03:10:14Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决多人围绕填字竞速或协作的任务，但公开材料只有一句产品描述，未说明旧流程的具体痛点、不采用后果或交付方式，价值结构无法还原。
+    evidence_ids:
+    - ev-fb34cc2cd5a22978
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Kestrel.gg 官方产品页或帮助文档，确认多人同步、计时与结果比较的实际交付方式，以及是否披露定价或使用数据。
+  market: ''
+  job: 朋友或同学在线上聚会、社交或语言学习时，围绕同一道填字题竞速或协作解题，并在结束后比较各自完成结果。
+  job_en: Friends or classmates race or collaborate on the same crossword during online gatherings, social
+    sessions, or language learning, then compare their results afterward.
+  pain: 公开材料只给出“竞速或协作解填字”这一句产品描述，没有说明旧做法具体卡在哪一步、不采用会失去什么，也没有用户抱怨或案例；因此无法确认痛点是否真实存在、是否刚性。
+  pain_en: Public materials offer only the one-line description 'race to solve crosswords or solve co-op
+    with friends'; they do not identify which step of the old workflow is painful, what is lost without
+    the product, or any user complaint or case, so the pain's existence and rigidity cannot be confirmed.
+  current_alternative: 推断的旧做法是：多人视频通话时共享屏幕一起解填字、使用在线填字网站各自做题，或各自完成后口头对答案；候选材料未确认这些替代行为。
+  current_alternative_en: 'Inferred alternatives: sharing a screen during a group video call to solve
+    a crossword together, using online crossword sites individually, or solving separately and comparing
+    answers verbally; the candidate does not confirm these practices.'
+  usage_reason: 推断：若产品能把同一道题、计时和多人结果放进一个房间，用户可省去共享屏幕和口头对答案的步骤；但公开材料未说明同步机制、结果交付或 AI 动作，无法判断哪类用户会因此选择它。
+  usage_reason_en: 'Inference: if the product puts one puzzle, timing, and multiplayer results in a single
+    room, users could skip screen sharing and verbal answer checking. But public materials do not describe
+    synchronization, result delivery, or AI actions, so it is not possible to judge which users would
+    choose it.'

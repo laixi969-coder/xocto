@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-24</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-25</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>创作者通常用剪辑软件手工拼接图片，或使用通用视频生成工具逐段生成后再合成。</dd></div>
+      <div><dt>替代了什么</dt><dd>创作者通常用剪辑软件手工拼接图片做动态预览，或使用通用视频生成工具逐段生成后再审阅。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是视频生成从整段制作转向用提示词和静图快速出草稿。切入可从电商或本地商家的短视频素材环节进入，按成片或审阅稿收费，而不是卖通用生成工具。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：项目把提示词与静图直接转为短视频片段，用户可在审阅阶段先看动态草稿再决定是否精修，省去手工拼接图片的一步，因此需要快速出草稿的创作者会尝试。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集该仓库的 README、issue 或演示样例，确认所用模型、生成流程与输出格式是否可复现。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较手工拼接静图，项目把提示词与静图直接转为短视频片段，省去在剪辑软件里逐张排布、加转场的一步，让审阅者先看到动态草稿再决定是否精修，因此需要快速出草稿的创作者会尝试。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集该仓库 README、issue 与演示样例，确认所用模型、生成流程与输出格式是否可复现。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>内容创作者或营销人员在需要快速产出短视频草稿时，输入提示词和静态图片，生成短视频片段供审阅，再决定是否精修。</p>
-      <p>公开材料支持的任务是从静图得到可审阅片段；结构推理上，旧流程需在剪辑软件中手工拼接图片或逐段调用通用视频工具，前期草稿成本高、迭代慢。</p>
+      <p>内容创作者或营销人员在需要快速产出短视频草稿时，把提示词和静态图片交给该开源项目，生成短视频片段供审阅，再决定是否精修。</p>
+      <p>公开材料只说明项目把提示词和静图转为短视频片段；据此推断，旧流程中从静图到可审阅动态草稿需要剪辑软件手工拼接或逐段调用通用生成工具，前期草稿成本高、迭代慢。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决从静态图片快速得到可审阅视频草稿的需求，旧流程需手工剪辑拼接；这是基于产品输入—动作—交付闭环的工作流结构推理，非用户口述证据。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：项目把提示词与静图直接转为短视频片段，用户可在审阅阶段先看动态草稿再决定是否精修，省去手工拼接图片的一步，因此需要快速出草稿的创作者会尝试。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集该仓库的 README、issue 或演示样例，确认所用模型、生成流程与输出格式是否可复现。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决从静图快速得到可审阅视频草稿的需求，痛点是手工拼接静图做动态预览成本高；公开材料仅给出功能描述，旧流程与不采用后果属工作流结构推理，尚无用户反馈佐证。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较手工拼接静图，项目把提示词与静图直接转为短视频片段，省去在剪辑软件里逐张排布、加转场的一步，让审阅者先看到动态草稿再决定是否精修，因此需要快速出草稿的创作者会尝试。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集该仓库 README、issue 与演示样例，确认所用模型、生成流程与输出格式是否可复现。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,31 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决从静态图片快速得到可审阅视频草稿的需求，旧流程需手工剪辑拼接；这是基于产品输入—动作—交付闭环的工作流结构推理，非用户口述证据。</p>
+          <p>它解决从静图快速得到可审阅视频草稿的需求，痛点是手工拼接静图做动态预览成本高；公开材料仅给出功能描述，旧流程与不采用后果属工作流结构推理，尚无用户反馈佐证。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>136 个星标只反映开发者关注度，没有用户反馈、案例或持续使用证据说明谁在何种场景采用。</p>
+          <p>仓库星标从136增至137只反映关注度，公开材料没有用户评价、issue 讨论或持续使用证据，无法判断创作者是否真的把它放进草稿流程。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/ashu001-001/ai-video-generator" target="_blank" rel="noopener">ai-video-generator · 2026-12-19 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源项目未披露定价或付费路径，买方可能是内容团队或营销机构，属于推断而非已验证事实。</p>
+          <p>开源仓库未披露定价或付费路径，买方可能是内容团队、营销机构或开发者自建，这属于推断而非已验证事实；中文生态检索也未发现对应供给。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>材料未说明所用模型、生成质量与输出格式，能否稳定产出可审阅片段尚缺可复现证据。</p>
+          <p>材料未说明所用模型、生成流程、输出格式与质量，能否稳定交付可审阅片段未知；仓库描述与星标不足以证明承诺可确定性兑现。</p>
         </article>
       </div>
     </details>
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-24。未发现仅限该覆盖范围。 · 2026-12-24</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-25。未发现仅限该覆盖范围。 · 2026-12-25</p>
       </div>
     </div>
   </section>
@@ -226,7 +229,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%88%9B%E4%BD%9C">
-        AI + 创作 共 537 个 →
+        AI + 创作 共 547 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +321,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4502 个案例 · 178 份生意判断</span>
+    <span>4574 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-25</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

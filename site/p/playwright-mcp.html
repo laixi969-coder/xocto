@@ -83,30 +83,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-24</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-25</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>开发者自行编写 Playwright 或 Selenium 脚本，或使用其他浏览器自动化工具，再手动接入代理；公开材料未提供用户对该替代方式的抱怨或迁移记录。</dd></div>
+      <div><dt>替代了什么</dt><dd>开发者自行编写 Playwright 或 Selenium 脚本，或使用其他浏览器自动化工具，再手动接入代理工作流。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是代理开始直接操作浏览器，而不是只生成文本；切入可放在需要跨多个网站重复填表、取数的具体岗位，例如电商运营核对商品页或招聘人员批量录入信息，卖法可按任务结果或部署支持计费，但需先证明比人工脚本更稳定。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较手写并逐个调试浏览器脚本，该服务把 Playwright 的导航、填表、截图动作封装成代理可通过 Model Context Protocol 直接调用的接口，省去为每个代理单独编写和调试脚本这一步，因此需要让代理操作网页的开发者会先试用它；公开材料尚无持续使用或付费证据。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集该仓库的 issue、discussion 与发布说明，确认是否有开发者报告实际接入代理工作流并复现网页操作结果。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：该服务把浏览器控制封装成代理可通过 MCP 调用的标准接口，开发者不必为每个代理单独编写和调试浏览器脚本，因此在需要让代理稳定操作网页时会选择它；公开材料尚未显示持续使用或付费。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集该仓库的 issue、讨论或发布说明，确认是否有开发者报告实际接入代理工作流并复现网页操作结果。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>开发者在构建需要操作真实网页的代理工作流时，把网页导航、表单填写和截图交给代理执行，并检查代理返回的页面状态与截图以确认任务完成。</p>
-      <p>公开材料只说明该服务提供浏览器控制能力；从工作流结构推断，代理要操作真实网页，开发者需自行拼接浏览器自动化脚本、处理登录态与页面变化并逐次调试，这部分负担落在每个代理工作流上。</p>
+      <p>开发者在构建需要操作真实网页的代理工作流时，把网页导航、表单填写和截图交给代理执行，并检查代理操作后的页面状态与截图结果。</p>
+      <p>公开材料只说明该服务把 Playwright 控制暴露为 MCP 接口；据此推断，代理要操作真实网页时，开发者需自行拼接浏览器自动化脚本、处理登录态与页面变化并调试，这是主要痛点。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决代理操作真实网页时需自行拼接浏览器脚本、处理登录态与页面变化的痛点，旧做法是手写 Playwright 或 Selenium 脚本再接入代理；该判断为工作流结构推理，公开材料仅说明浏览器控制能力，无用户反馈佐证。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较手写并逐个调试浏览器脚本，该服务把 Playwright 的导航、填表、截图动作封装成代理可通过 Model Context Protocol 直接调用的接口，省去为每个代理单独编写和调试脚本这一步，因此需要让代理操作网页的开发者会先试用它；公开材料尚无持续使用或付费证据。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集该仓库的 issue、discussion 与发布说明，确认是否有开发者报告实际接入代理工作流并复现网页操作结果。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决代理操作真实网页时需自行拼接浏览器脚本、处理登录态与页面变化的痛点，旧做法是手写 Playwright 或 Selenium 脚本；这是基于产品说明的工作流结构推理，尚无用户反馈佐证。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：该服务把浏览器控制封装成代理可通过 MCP 调用的标准接口，开发者不必为每个代理单独编写和调试浏览器脚本，因此在需要让代理稳定操作网页时会选择它；公开材料尚未显示持续使用或付费。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集该仓库的 issue、讨论或发布说明，确认是否有开发者报告实际接入代理工作流并复现网页操作结果。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -114,28 +114,31 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决代理操作真实网页时需自行拼接浏览器脚本、处理登录态与页面变化的痛点，旧做法是手写 Playwright 或 Selenium 脚本再接入代理；该判断为工作流结构推理，公开材料仅说明浏览器控制能力，无用户反馈佐证。</p>
+          <p>它解决代理操作真实网页时需自行拼接浏览器脚本、处理登录态与页面变化的痛点，旧做法是手写 Playwright 或 Selenium 脚本；这是基于产品说明的工作流结构推理，尚无用户反馈佐证。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仅有仓库 79 个星标这一关注度信号，缺少 issue、讨论、用户反馈或客户案例，无法判断开发者是否已把它留在代理工作流中；星标不能证明持续采用。</p>
+          <p>仓库星标从 79 增至 220，仅反映关注度上升，缺少用户反馈、客户案例或持续采用证据，无法判断开发者是否已把它留在工作流中。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://banerjee-xin623.github.io/playwright-mcp/" target="_blank" rel="noopener">playwright-mcp · 2026-12-23 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源项目未披露定价、付费路径或商业主体，钱可能来自开发者自用或企业集成，但这是判断而非已验证事实；中文市场检索未发现相关公开资料。</p>
+          <p>开源项目未披露定价、付费路径或商业主体，买方与收入模式尚不明确；这是判断，不是已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>材料只说明导航、填表、截图能力，未说明代理执行失败时的重试、权限边界与人工确认机制，交付确定性缺少公开文档支撑。</p>
+          <p>材料只说明浏览器控制能力，未说明代理执行失败时的重试、权限边界和人工确认机制，交付确定性待核验。</p>
         </article>
       </div>
     </details>
@@ -158,7 +161,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-24。未发现仅限该覆盖范围。 · 2026-12-24</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-25。未发现仅限该覆盖范围。 · 2026-12-25</p>
       </div>
     </div>
   </section>
@@ -227,7 +230,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1339 个 →
+        AI + 开发 共 1366 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -274,9 +277,9 @@
     </ul>
 
     <div class="pager">
-      <a class="pager-item pager-prev" href="../p/marvin-ai.html">
+      <a class="pager-item pager-prev" href="../p/mcp-inspector.html">
         <span class="pager-k">上一个</span>
-        <span class="pager-n">marvin-ai</span>
+        <span class="pager-n">mcp-inspector</span>
       </a>
 
       <a class="pager-item pager-next" href="../p/guidance-ai.html">
@@ -319,7 +322,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4502 个案例 · 178 份生意判断</span>
+    <span>4574 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-25</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

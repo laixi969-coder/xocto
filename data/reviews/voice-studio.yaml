@@ -131,3 +131,50 @@
     chaptered audiobooks, and long-audio transcription on local hardware and connects to existing workflows
     through a compatible API and MCP server, reducing long-file uploads and cross-tool stitching; it suits
     production teams with privacy, batch-processing, or local-deployment needs.'
+- id: req-full-voice-studio-2026-12-25
+  project_slug: voice-studio
+  level: full
+  reviewed_at: '2026-12-25T03:13:00Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决配音、声音克隆与两小时以上长音频转写的具体任务，旧做法依赖云端按量服务或分散本地工具，存在成本、隐私与流程拼接痛点；这是基于产品定位与工作流结构的推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-cb983e15b22a1b59
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 93 增至 107，说明有开发者关注，但公开材料没有用户评价、客户案例或持续使用证据，无法判断是否形成稳定采用。
+    evidence_ids:
+    - ev-cb983e15b22a1b59
+    - ev-aa9e33a3fd8733c8
+  - gate: model
+    status: insufficient
+    reason: 开源项目可能通过本地部署、托管服务或企业支持收费，但公开材料未给出定价、付费客户或收入路径；这是判断而非已验证事实。
+    evidence_ids:
+    - ev-cb983e15b22a1b59
+  - gate: truth
+    status: insufficient
+    reason: 本地运行、兼容接口与 MCP 服务是明确能力，但长音频转写、分章有声书与声音克隆的实际质量、人工校对边界及安全限制尚无公开实测。
+    evidence_ids:
+    - ev-cb983e15b22a1b59
+  next_validation: 收集 voice-studio 仓库的 issue、discussion 或发布说明，核验长音频转写、分章有声书与声音克隆的可复现实测结果及已知限制。
+  market: ''
+  job: 视频、播客与有声书制作者在需要给素材配音、克隆音色或把两小时以上的音频转成文字稿时，把文本、音频或视频交给 voice-studio，在本机硬件上生成配音、分章有声书或文字稿，并通过兼容接口接入已有流程。
+  job_en: Video, podcast, and audiobook producers hand text, audio, or video to voice-studio to generate
+    dubbing, chaptered audiobooks, or transcripts on their own hardware when they need voice cloning or
+    transcription of 2+ hour media, and connect it to existing pipelines through a compatible API.
+  pain: 公开材料显示旧做法依赖 ElevenLabs 等云端按量服务，长音频上传带来成本与隐私顾虑；本地方案则需自行拼接语音模型、转写工具与脚本，缺少统一接口和批量处理。这是从产品定位与工作流结构推出的痛点，尚无用户抱怨或案例直接佐证。
+  pain_en: Public material shows the old path relies on metered cloud services such as ElevenLabs, where
+    uploading long audio raises cost and privacy concerns; local options require stitching together voice
+    models, transcription tools, and scripts without a unified interface or batch processing. This pain
+    is inferred from the product positioning and workflow structure, not from user complaints or cases.
+  current_alternative: 使用 ElevenLabs 等云端声音服务按量调用，或分别组合本地语音模型、转写工具与自写脚本完成配音和转写。
+  current_alternative_en: Metered cloud voice services such as ElevenLabs, or separately combining local
+    voice models, transcription tools, and self-written scripts for dubbing and transcription.
+  usage_reason: 推断：相较云端按量调用，voice-studio 把声音克隆、配音、分章有声书与长音频转写放在本机，并通过 OpenAI 兼容 REST 接口与 MCP 服务接入现有流程，减少上传长素材和跨工具拼接的步骤；对隐私、批量处理或本地部署有要求的制作团队会在处理长素材时选择它。
+  usage_reason_en: 'Inference: compared with metered cloud calls, voice-studio keeps voice cloning, dubbing,
+    chaptered audiobooks, and long-audio transcription on local hardware and plugs into existing pipelines
+    via an OpenAI-compatible REST API and MCP server, cutting long-file uploads and cross-tool stitching;
+    teams with privacy, batch, or local-deployment needs would choose it for long media.'

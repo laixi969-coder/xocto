@@ -89,3 +89,53 @@
     then opening a separate chat interface, a desktop window puts Ollama connection, model management
     and chat in one place, removing the back-and-forth between CLI and chat client, so Windows local-model
     developers who avoid frequent CLI use would pick it when chatting or switching models.'
+- id: req-full-enchanted-llm-2026-12-25
+  project_slug: enchanted-llm
+  level: full
+  reviewed_at: '2026-12-25T03:09:25Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 Windows 本地模型用户在对话与切换模型时需在终端和聊天客户端间来回操作的需求，痛点在于命令行配置分散、门槛高；公开说明显示产品以单一桌面窗口完成连接 Ollama、管理模型与对话，属工作流结构推理，价值结构成立。
+    evidence_ids:
+    - ev-af9431c32839fd14
+    - ev-709581cc34a2619b
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 81 增至 210 只反映关注度，不能证明持续使用；公开材料无用户评价、客户案例或 issue 讨论，无法判断开发者是否把它留在日常工作流中。
+    evidence_ids:
+    - ev-af9431c32839fd14
+    - ev-709581cc34a2619b
+  - gate: model
+    status: insufficient
+    reason: 开源桌面应用未披露定价或付费路径；可能由个人开发者免费使用，或企业为支持服务付费，这是判断而非已验证事实，公开材料未给出买方与收入证据。
+    evidence_ids:
+    - ev-af9431c32839fd14
+  - gate: truth
+    status: insufficient
+    reason: 公开说明未交代模型管理范围、对话数据是否留在本地、连接失败如何处理，交付确定性与隐私边界缺少可核对材料，无法确认承诺能否稳定兑现。
+    evidence_ids:
+    - ev-af9431c32839fd14
+    - ev-709581cc34a2619b
+  next_validation: 收集该仓库的 issue、discussion 与发布说明，核验模型管理范围、本地数据边界及真实使用反馈。
+  market: ''
+  job: 在 Windows 上运行本地模型的开发者，在需要与本地模型对话或对比不同模型时，打开桌面窗口连接本机 Ollama，切换聊天模型并完成对话。
+  job_en: Developers running local models on Windows open a desktop window to connect to local Ollama,
+    switch chat models and hold conversations when they need to chat with or compare local models.
+  pain: 公开材料只说明产品把连接 Ollama、管理聊天模型与对话放在同一窗口；据此推断，旧流程需在终端启动 Ollama、用命令行拉取和切换模型、再另开聊天客户端，切换与配置步骤分散，对不熟悉命令行的用户门槛较高。
+  pain_en: Public material only states the app puts Ollama connection, chat-model management and conversation
+    in one window; by inference, the old flow requires starting Ollama in a terminal, pulling and switching
+    models via CLI, then opening a separate chat client, so configuration and switching steps are scattered
+    and raise the barrier for users unfamiliar with the CLI.
+  current_alternative: Ollama 命令行配合终端脚本，或通用聊天客户端手动配置本地模型地址后对话。
+  current_alternative_en: The Ollama command line with terminal scripts, or a generic chat client manually
+    configured to point at the local model endpoint.
+  usage_reason: 推断：相较在终端逐个启动、拉取和切换模型再另开聊天客户端，桌面窗口把连接 Ollama、选择模型和对话合并在一个界面，省去在终端与聊天客户端之间来回切换的步骤，因此希望本地运行但不愿频繁敲命令的
+    Windows 开发者会在需要快速换模型对话时选择它。
+  usage_reason_en: 'Inference: compared with starting, pulling and switching models in a terminal and
+    then opening a separate chat client, the desktop window merges Ollama connection, model selection
+    and chat into one interface, removing the back-and-forth between terminal and chat client, so Windows
+    developers who want local models without frequent CLI use would pick it when quickly switching models
+    to chat.'

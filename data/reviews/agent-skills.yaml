@@ -122,3 +122,44 @@
   usage_reason_en: 'Inference: if the skill pack can be embedded directly into agents and reduce writing
     prompts from scratch, developers would try it when building creative agents; however, the material
     gives no skill content or verifiable result, so the reason to choose it is not yet established.'
+- id: req-full-agent-skills-2026-12-25
+  project_slug: agent-skills
+  level: full
+  reviewed_at: '2026-12-25T03:07:40Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图把创意任务封装为可复用代理技能，但材料未说明替代哪一步旧工作、解决什么具体痛点，价值结构无法还原。
+    evidence_ids:
+    - ev-e9f0c50749721dc4
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 读取该仓库 README 与技能目录，确认每个技能的具体输入、输出和适用任务。
+  market: ''
+  job: 开发者或创意团队在搭建 AI 代理时，希望把重复出现的创意任务封装成可调用技能；但公开材料未说明具体是谁、在什么情况下、处理什么材料、要交付什么结果。
+  job_en: Developers or creative teams building AI agents want to package recurring creative tasks into
+    callable skills; however, public materials do not specify who, in what situation, with what materials,
+    or what deliverable.
+  pain: 公开材料只称其为可复用技能集合，未说明此前由谁手工完成哪一步、耗时或出错情况，痛点无法从公开事实还原。
+  pain_en: Public materials only call it a reusable skill collection and do not state who previously did
+    which step by hand, how long it took, or how it failed, so the pain cannot be reconstructed from public
+    facts.
+  current_alternative: 开发者通常自行编写提示词或脚本，或使用现成代理框架；材料未说明本仓库相较这些做法的具体差异。
+  current_alternative_en: Developers typically write their own prompts or scripts, or use existing agent
+    frameworks; the material does not state how this repository differs from those approaches.
+  usage_reason: 推断：若技能包能直接嵌入代理并减少从零编写提示词的工作，开发者会在搭建创意类代理时试用；但现有材料未给出技能内容或可核对结果，选择理由尚不成立。
+  usage_reason_en: 'Inference: if the skill pack can be embedded directly into agents and reduce writing
+    prompts from scratch, developers would try it when building creative agents; however, the material
+    gives no skill content or verifiable result, so the reason to choose it is not yet established.'

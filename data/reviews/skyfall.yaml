@@ -85,3 +85,48 @@
     sensitive screen content, privacy-conscious macOS users might choose it; however, the public evidence
     does not explain supported apps, action execution, or outcome verification, so adoption motivation
     cannot be confirmed.'
+- id: req-full-skyfall-2026-12-25
+  project_slug: skyfall
+  level: full
+  reviewed_at: '2026-12-25T03:12:17Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 摘要仅描述本地代理读取屏幕并提出动作的产品能力，未提供用户任务、痛点强度、现有替代或采用行为；所引证据均为同名电影与歌曲，与产品无关，无法还原需求结构。
+    evidence_ids:
+    - ev-ce6dd61e5aee363d
+    - ev-af621cdc6989bd9e
+    - ev-b430a6088d5ed1f3
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Skyfall 产品官网或开源仓库的 README、issue 与 discussion，确认其支持的具体应用、动作执行方式、结果核对机制及用户实际使用反馈。
+  market: ''
+  job: macOS 用户在处理屏幕上的重复操作时，希望本地代理读取当前界面并提出下一步动作，由用户确认后执行，同时避免屏幕内容上传云端。
+  job_en: When handling repetitive on-screen tasks, macOS users want a local agent to read the current
+    interface and propose next actions for user confirmation, without uploading screen content to the
+    cloud.
+  pain: 公开材料未提供用户痛点证据；摘要仅说明产品能力，未说明重复操作的具体耗时、出错后果或隐私顾虑的实际发生情况。
+  pain_en: The public material provides no user pain evidence; the summary only describes product capability
+    and does not document the actual time cost, error consequences, or privacy concerns of repetitive
+    operations.
+  current_alternative: 公开材料未说明用户当前如何绕过该问题；摘要未提及人工操作、脚本自动化或云端电脑操作代理等替代方式。
+  current_alternative_en: The public material does not describe how users currently work around the problem;
+    the summary does not mention manual operation, scripted automation, or cloud computer-use agents as
+    alternatives.
+  usage_reason: 推断：若用户确有隐私敏感的屏幕重复操作，本地读取并确认后执行可减少上传云端这一步；但公开材料未说明具体应用场景、动作执行方式或结果核对，无法确认用户为何会选择它。
+  usage_reason_en: 'Inference: if users do have privacy-sensitive repetitive on-screen tasks, local reading
+    with confirmation before execution could remove the cloud-upload step; however, the public material
+    does not specify concrete application scenarios, action execution, or outcome verification, so why
+    users would choose it cannot be confirmed.'

@@ -83,21 +83,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-24</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-25</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Manual screenshots plus typed descriptions, pasted error logs, or separately transcribing a screen recording before feeding it to the agent; Clipy&#39;s public page also lists bug reports and design feedback where showing beats writing.</dd></div>
+      <div><dt>What it replaces</dt><dd>Manual screenshot plus typed description pasted into the chat, or a generic screen recorder exported and transcribed separately; some developers skip visual input entirely and describe the symptom in words.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>Trend: AI coding agents now anchor the dev workflow, making screen-context transfer a frequent need. Entry: own the recording-to-structured-context layer, start inside the Claude Code ecosystem, then extend to design, support, and training roles. Monetize via team seats or cloud-storage tiers.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: Clipy captures speech while recording and automatically produces timestamped transcripts and keyframe screenshots as agent context, removing the manual screenshot, crop, and frame-by-frame description steps, so developers debugging UI issues with coding agents would pick it when the dynamic sequence matters.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: Clipy captures speech while recording, auto-produces timestamped transcripts and keyframe screenshots as agent context, removing the screenshot-crop-paste-and-type-repro chain and aligning visuals with narration in time; developers who frequently report UI issues to coding agents would pick it when reproducing a bug.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>A full-stack or frontend developer debugging a UI error or interaction defect inside Claude Code, Codex, or Cursor hands the on-screen symptom plus a spoken explanation to the coding agent so it can locate and fix the code.</p>
-      <p>Coding agents only read text, so developers must manually screenshot, crop, paste, and type out the sequence and UI state; this multi-step stitching is slow and easily drops key frames. Public materials give no frequency or quantified cost for this pain.</p>
+      <p>A full-stack or frontend developer debugging a UI error or interaction defect with a coding agent (Claude Code, Codex, Cursor) needs to hand the on-screen symptom plus a spoken explanation to the agent so it can locate and fix the issue.</p>
+      <p>Agents only read text, so on-screen errors, layout breakage and interaction glitches cannot enter context directly; developers repeatedly screenshot, crop, paste and hand-write repro steps, the description drifts from the visual, and the agent misdiagnoses for lack of context.</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -105,7 +105,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>When working with AI coding agents (Claude Code, Codex, Cursor), developers must show the agent what is on their screen. Clipy is an open-source screen recorder: it captures screen and voice, outputs a timestamped transcript plus key-frame screenshots directly to the agent, eliminating the manual screenshot-and-describe workflow.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: Clipy captures speech while recording and automatically produces timestamped transcripts and keyframe screenshots as agent context, removing the manual screenshot, crop, and frame-by-frame description steps, so developers debugging UI issues with coding agents would pick it when the dynamic sequence matters.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: Clipy captures speech while recording, auto-produces timestamped transcripts and keyframe screenshots as agent context, removing the screenshot-crop-paste-and-type-repro chain and aligning visuals with narration in time; developers who frequently report UI issues to coding agents would pick it when reproducing a bug.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -119,7 +119,7 @@
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">Consensus</span>
-            <strong>Supported</strong>
+            <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
         </article>
@@ -158,7 +158,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-24</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-25</p>
       </div>
     </div>
   </section>
@@ -184,6 +184,21 @@ Public information is limited; this view will update as more evidence appears.  
       </div>
     </div>
     <ul class="rows desk-list">
+      <li><a href="https://clipy-app.com/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">Clipy - Clipboard Manager for macOS</span>
+        <span class="row-desc">User pain · Extend your clipboard with support for plain text, images, and other formats. Open the menu with a keyboard shortcut to access your clipboard history whenever you need it. Save frequently used text as snippets and paste it at any time. Clipy is open source.</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://github.com/Clipy/Clipy" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">GitHub - Clipy/Clipy: Clipboard extension app for macOS.</span>
+        <span class="row-desc">User pain · Clipboard extension app for macOS. Contribute to Clipy/Clipy development by creating an account on GitHub.</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://github.com/clipy-recorder/clipy" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">GitHub - clipy-recorder/clipy: Open-source, AI-native screen recorder ...</span>
+        <span class="row-desc">User pain · Use Clipy for bug reports, product reviews, sales demos, support and onboarding walkthroughs, design feedback, async standups and any moment where showing is faster than writing it down.</span>
+        <span class="row-tail"></span>
+      </div></a></li>
       <li><a href="https://clipy.online" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">codex-screen-recorder</span>
         <span class="row-desc">Open-source signal · Screen recorder for OpenAI Codex: show Codex your screen and talk it through, or let it watch any video. One-command setup. Open source, powered by Clipy. | repository stars: 792</span>
@@ -198,21 +213,6 @@ Public information is limited; this view will update as more evidence appears.  
         <span class="row-name">claude-watch-video</span>
         <span class="row-desc">Open-source signal · Let Claude watch videos: /watch a YouTube video, a Loom link or an MP4 in Claude Code (or Codex, Cursor) and get answers with timestamps. No account. Powered by Clipy. | repository stars: 830</span>
         <span class="row-tail">2026-12-06</span>
-      </div></a></li>
-      <li><a href="https://clipy-app.com/" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">Clipy - Clipboard Manager for macOS</span>
-        <span class="row-desc">User pain · Extend your clipboard with support for plain text, images, and other formats. Open the menu with a keyboard shortcut to access your clipboard history whenever you need it. Save frequently used text as snippets and paste it at any time. Clipy is open source.</span>
-        <span class="row-tail"></span>
-      </div></a></li>
-      <li><a href="https://github.com/Clipy/Clipy" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">GitHub - Clipy/Clipy: Clipboard extension app for macOS.</span>
-        <span class="row-desc">User pain · Clipboard extension app for macOS. Contribute to Clipy/Clipy development by creating an account on GitHub.</span>
-        <span class="row-tail"></span>
-      </div></a></li>
-      <li><a href="https://github.com/clipy-recorder/clipy" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">GitHub - clipy-recorder/clipy: Open-source, AI-native screen ...</span>
-        <span class="row-desc">User pain · Use Clipy for bug reports, product reviews, sales demos, support and onboarding walkthroughs, design feedback, async standups and any moment where showing is faster than writing it down.</span>
-        <span class="row-tail"></span>
       </div></a></li>
     </ul>
   </section>
@@ -252,7 +252,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1339 in AI + Dev →
+        1366 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -344,7 +344,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4502 cases · 178 business reads</span>
+    <span>4574 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-25</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

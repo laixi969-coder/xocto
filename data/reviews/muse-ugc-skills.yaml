@@ -127,3 +127,47 @@
   usage_reason_en: 'Inference: compared with manually assembling assets per video, the workflow chains
     script-to-cut steps into one Agent run, reducing editing handoffs; teams needing frequent ad creatives
     would choose it when testing new concepts.'
+- id: req-full-muse-ugc-skills-2026-12-25
+  project_slug: muse-ugc-skills
+  level: full
+  reviewed_at: '2026-12-25T03:10:45Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 UGC 广告从台词脚本到成片的批量制作需求，痛点是拍摄与剪辑成本高、周期长、交接多；公开仓库说明可还原输入—动作—交付闭环，属工作流结构推理，真人感与成片质量未核验。
+    evidence_ids:
+    - ev-096974b87e14768e
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 181 增至 199 只反映关注度，缺少用户评价、客户案例或 issue 讨论证明投放团队实际采用并留在工作流中。
+    evidence_ids:
+    - ev-096974b87e14768e
+    - ev-20ae88e970c07d2b
+  - gate: model
+    status: insufficient
+    reason: 开源技能包本身不收费，买方可能是使用 Muse 的营销团队或独立创作者，付费路径未披露；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-096974b87e14768e
+  - gate: truth
+    status: insufficient
+    reason: 交付依赖 Muse 生成真人感视频，成片确定性、失败率与平台合规边界缺少公开材料，人工确认环节的边界也未说明。
+    evidence_ids:
+    - ev-096974b87e14768e
+  next_validation: 收集仓库 issue 与 discussion 中关于成片质量、失败案例和实际使用场景的公开反馈。
+  market: ''
+  job: 品牌营销人员或独立创作者在需要批量产出真人感 UGC 短视频时，把台词脚本交给 Agent 技能流程，由流程驱动 Muse 生成并剪辑成片，再人工确认后发布。
+  job_en: Brand marketers or solo creators producing realistic UGC short videos at volume hand scripts
+    to an Agent skill workflow that drives Muse to generate and cut publishable videos for human review.
+  pain: UGC 广告依赖找达人寄样拍摄或自建拍摄团队，周期长、单条成本高，脚本到成片之间还有多轮剪辑沟通；公开材料未提供用户抱怨原文，此痛点为基于工作流结构的推理。
+  pain_en: UGC ads depend on hiring creators or building a filming team, with long cycles, high per-video
+    cost, and multiple editing handoffs from script to final cut; no user complaint text is public, so
+    this pain is inferred from workflow structure.
+  current_alternative: 找达人寄样拍摄、外包剪辑，或手动在视频生成工具里逐条拼素材并自行剪辑。
+  current_alternative_en: Sending samples to creators, outsourcing editing, or manually assembling assets
+    one by one in video generation tools and cutting them by hand.
+  usage_reason: 推断：相较逐条手动拼素材，该技能把脚本到成片的多个步骤串成一次 Agent 执行，减少剪辑交接与工具切换；需要高频测试新创意的投放团队会在批量出素材时选择它。
+  usage_reason_en: 'Inference: compared with manually assembling assets per video, the skill chains script-to-cut
+    steps into one Agent run, reducing editing handoffs and tool switching; teams testing many ad concepts
+    would choose it when producing creatives at volume.'

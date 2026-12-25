@@ -253,3 +253,46 @@
     and security leaks, it could reduce the step of filtering irrelevant comments; however, public materials
     contain no evidence of product capability, false-positive rate, or integration, so why users would
     choose it cannot be established.'
+- id: req-full-nitpick-2-2026-12-25
+  project_slug: nitpick-2
+  level: full
+  reviewed_at: '2026-12-25T03:10:53Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决合并前审查漏缺陷与安全泄露的问题，但公开证据只有“nitpick”词典释义，无产品文档、用户痛点或旧流程记录，无法确认痛点刚性与交付确定性。
+    evidence_ids:
+    - ev-792ff88dff688c2a
+    - ev-7e12673105b6a9d1
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Nitpick 官方仓库的 README、issue 与 discussion，核实其扫描流程、误报反馈与团队集成情况。
+  market: ''
+  job: 开发团队在合并拉取请求前，让工具扫描代码变更并标出缺陷与安全泄露，由开发者确认后修改。
+  job_en: Development teams reviewing pull requests before merge have a tool scan the diff and flag bugs
+    and security leaks, which developers confirm and fix.
+  pain: 公开材料未提供任何关于人工审查耗时、漏检缺陷或安全泄露、无关挑刺噪音的用户痛点证据；现有证据仅为“nitpick”一词的词典释义，无法支撑痛点强度。
+  pain_en: No public evidence supports user pain such as slow manual review, missed bugs or security leaks,
+    or noisy nitpicks; the only evidence is dictionary definitions of the word 'nitpick', which cannot
+    establish pain intensity.
+  current_alternative: 公开材料未记录任何现有替代方式；按工作流结构推断，团队通常依赖人工代码审查、静态分析工具或通用 AI 助手，但这是推理而非已观察到的行为。
+  current_alternative_en: No current alternative is documented in the public evidence; by workflow inference,
+    teams typically rely on manual code review, static analysis tools, or general AI assistants, but this
+    is reasoning rather than observed behavior.
+  usage_reason: 推断：若产品能在合并前自动扫描变更并只标出缺陷与安全泄露，可减少开发者逐行审查和筛选无关意见的步骤；但公开材料未提供产品文档、误报数据或用户反馈，无法确认这一因果链。
+  usage_reason_en: 'Inference: if the product automatically scans changes before merge and flags only
+    bugs and security leaks, it could reduce line-by-line review and filtering of irrelevant comments;
+    however, no product docs, false-positive data, or user feedback are public, so this causal chain is
+    unconfirmed.'

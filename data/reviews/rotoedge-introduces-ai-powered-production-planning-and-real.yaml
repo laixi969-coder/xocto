@@ -41,3 +41,51 @@
   usage_reason_en: 'Inference: if the product reads machine status directly and generates adjustable plans,
     planners can reduce manual aggregation of equipment information and rescheduling; public material
     does not yet explain data integration or plan confirmation.'
+- id: req-full-rotoedge-introduces-ai-powered-production-planning-and-real-2026-12-25
+  project_slug: rotoedge-introduces-ai-powered-production-planning-and-real
+  level: full
+  reviewed_at: '2026-12-25T03:12:03Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决生产计划员在订单与设备状态变化时手工排产、反复核对的需求，痛点刚性来自排产错误直接导致停机与交期延误；此为工作流结构推理，公开材料仅有发布标题，无用户抱怨或案例佐证。
+    evidence_ids:
+    - ev-0bb2a89a4f83881c
+    - ev-926d2f1def02c36c
+  - gate: consensus
+    status: insufficient
+    reason: 仅有两家媒体转载同一发布标题，未见客户采用、用户反馈或具体车间场景证据，无法判断共识卡在感知、场景还是利益环节。
+    evidence_ids:
+    - ev-0bb2a89a4f83881c
+    - ev-926d2f1def02c36c
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、买方或收费方式；按制造业排产软件惯例，钱可能来自工厂 IT 或生产部门预算，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-0bb2a89a4f83881c
+  - gate: truth
+    status: insufficient
+    reason: 未说明机器数据如何接入、计划由谁确认、与 ERP/MES 如何衔接，交付是否可核对无法判断；其余检索证据为通用 AI 定义，不构成产品事实。
+    evidence_ids:
+    - ev-0bb2a89a4f83881c
+    - ev-926d2f1def02c36c
+  next_validation: 收集 RotoEdge 官方产品页或完整发布稿，核验目标行业、机器数据接入方式、计划交付形式与定价。
+  market: ''
+  job: 生产计划员在订单变化或设备状态波动时，汇总订单、产能与机器状态，制定并调整可执行的生产计划。
+  job_en: When orders change or machine status fluctuates, production planners consolidate orders, capacity,
+    and machine status to create and adjust an executable production plan.
+  pain: 公开材料仅支持“AI 生产计划与实时机器智能”这一产品定位；排产依赖人工表格与经验、设备状态变化后计划滞后、调整需反复核对，属于基于排产工作流的结构推理，尚无用户抱怨或案例直接佐证。
+  pain_en: Public material only supports the positioning of AI production planning plus real-time machine
+    intelligence; that scheduling relies on manual spreadsheets and experience, that plans lag machine-status
+    changes, and that adjustments require repeated cross-checking is a workflow-structure inference, not
+    yet backed by user complaints or cases.
+  current_alternative: 人工电子表格、ERP/MES 排产模块与计划员经验；公开材料未说明 RotoEdge 相对这些旧做法的具体差异。
+  current_alternative_en: Manual spreadsheets, ERP/MES scheduling modules, and planner experience; public
+    material does not describe how RotoEdge differs from these.
+  usage_reason: 推断：若产品能直接接入机器状态并据此生成可调整的计划，计划员可省去手工汇总设备信息与重排的步骤，因此在设备状态频繁波动、订单插单多的车间更可能被选用；公开材料尚未说明数据接入与计划确认方式。
+  usage_reason_en: 'Inference: if the product ingests machine status directly and generates adjustable
+    plans, planners can skip manual aggregation of equipment data and rescheduling, so shops with frequent
+    machine-status fluctuation and rush orders are more likely to adopt it; public material does not yet
+    explain data integration or plan confirmation.'

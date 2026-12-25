@@ -478,3 +478,52 @@
     letting users align terminology and trade-offs before a design review and cutting cross-source comparison
     and rework from inconsistent criteria; engineers starting an LLM project who need a shared design
     vocabulary would choose it.'
+- id: req-full-llm-application-system-design-2026-12-25
+  project_slug: llm-application-system-design
+  level: full
+  reviewed_at: '2026-12-25T03:10:19Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的需求是让 LLM 应用团队在启动项目时获得一份覆盖推理、检索、工具、agent、评估与运维的统一工程参考；公开材料仅给出覆盖领域清单，痛点强度属工作流结构推理：知识分散在博客与会议中，团队需自行拼装且易在选型与评估上返工，不采用则重复检索与对齐成本高。
+    evidence_ids:
+    - ev-0062cb1f1c4d81d6
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库收藏数从 86 缓慢升至 93，说明有开发者关注该指南，但收藏只反映关注度，不能证明目标团队已将其纳入项目启动或架构评审流程；缺少 issue、discussion 或使用反馈说明谁在何种场景实际使用。
+    evidence_ids:
+    - ev-0062cb1f1c4d81d6
+    - ev-f08db5bcf471e061
+  - gate: model
+    status: insufficient
+    reason: 公开材料未显示定价、赞助、企业授权或任何付费路径，指南以开源仓库形式发布；可能的付费方是希望获得团队级参考或培训的企业工程团队，但这只是判断而非已验证事实，缺少收入与交付成本证据。
+    evidence_ids:
+    - ev-0062cb1f1c4d81d6
+  - gate: truth
+    status: insufficient
+    reason: 仓库描述承诺覆盖推理到运维的完整工程指南，但公开证据只有描述与收藏数，没有目录结构、章节可复现性、更新维护记录或安全与人工边界说明，无法核对交付是否稳定发生。
+    evidence_ids:
+    - ev-0062cb1f1c4d81d6
+    - ev-17d2907c10a723b9
+  next_validation: 追踪该仓库的 issue、discussion 与提交记录，确认是否有团队在项目启动或架构评审中引用该指南并说明其替代了哪些旧做法。
+  market: ''
+  job: LLM 应用工程师或技术负责人在新项目启动、需要把推理、上下文、检索、工具调用、agent 与评估运维串成可上线系统时，处理散落在技术博客、会议演讲和框架文档中的零散知识，要完成一份可落地的架构与工程决策参考。
+  job_en: An LLM application engineer or tech lead starting a new project must turn scattered blog posts,
+    conference talks and framework docs into a workable architecture and engineering decision reference
+    covering inference, context, retrieval, tools, agents, evaluation and operations.
+  pain: 公开材料只给出该指南覆盖的领域清单，未提供用户抱怨或案例；从工作流结构推断，痛点在于同一套系统设计知识分散在大量博客与会议材料中，团队需要反复检索、比对并自行拼装，选型与评估环节容易返工，且缺少统一口径供多人对齐。
+  pain_en: Public materials only list the guide's coverage areas and give no user complaints or cases;
+    by workflow inference, the pain is that system-design knowledge is scattered across many blogs and
+    talks, so teams repeatedly search, compare and stitch it together, risking rework in selection and
+    evaluation and lacking a shared reference for alignment.
+  current_alternative: 当前替代方式是直接阅读零散技术博客、会议演讲、框架官方文档与社区讨论，由工程师自行汇总成内部笔记或设计文档。
+  current_alternative_en: The current alternative is reading scattered technical blogs, conference talks,
+    framework docs and community threads, with engineers assembling their own internal notes or design
+    docs.
+  usage_reason: 推断：相较逐篇检索博客与会议材料，该指南把推理、检索、工具、agent、评估与运维放在同一份工程参考中，减少跨来源查找与拼装架构决策的步骤，因此处于项目启动或架构评审阶段的工程师与技术负责人会在需要统一口径时选择它。
+  usage_reason_en: 'Inference: compared with searching blogs and talks one by one, the guide places inference,
+    retrieval, tools, agents, evaluation and operations in one engineering reference, cutting the cross-source
+    lookup and stitching steps, so engineers and tech leads at project kickoff or architecture review
+    would choose it when they need a shared reference.'

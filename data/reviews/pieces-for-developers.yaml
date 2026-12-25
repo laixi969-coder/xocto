@@ -42,3 +42,47 @@
     IDEs and browsers, developers could avoid one manual copy-and-search step; however, the candidate
     does not describe capture scope, retrieval quality, or AI actions, so the reason to choose it is not
     yet established.'
+- id: req-full-pieces-for-developers-2026-12-25
+  project_slug: pieces-for-developers
+  level: full
+  reviewed_at: '2026-12-25T03:11:36Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决代码片段与上下文分散、需要反复查找的问题，但现有证据只有产品摘要，未说明捕获范围、检索效果与交付结果，痛点强度与价值闭环无法确认。
+    evidence_ids:
+    - ev-88f958df33dd1372
+    - ev-8e1eea39993cb181
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Pieces For Developers 官网产品页与官方文档，确认跨 IDE 与浏览器捕获的具体范围、检索方式、本地数据边界及是否披露定价。
+  market: ''
+  job: 开发者在 Windows 桌面同时使用 IDE 与浏览器时，需要把散落的代码片段、文档摘录和对话上下文留存下来，并在之后按需找回以继续当前任务。
+  job_en: Developers working across an IDE and a browser on Windows desktop need to retain scattered code
+    snippets, documentation excerpts, and conversation context, then retrieve them later to continue the
+    current task.
+  pain: 公开材料只给出产品摘要，未提供任何开发者关于片段丢失、重复查找或上下文断裂的抱怨、案例或工作流描述；痛点强度目前无法从证据中确认。
+  pain_en: The public material only provides a product summary and contains no developer complaints, cases,
+    or workflow descriptions about lost snippets, repeated searching, or broken context; pain intensity
+    cannot be confirmed from the evidence.
+  current_alternative: 公开证据未记录开发者当前如何绕过该问题；剪贴板管理器、笔记软件或书签只是常见做法的推测，没有本项目证据支持。
+  current_alternative_en: The public evidence does not record how developers currently work around this
+    problem; clipboard managers, note-taking apps, or bookmarks are only a conjecture about common practice,
+    unsupported by project evidence.
+  usage_reason: 推断：若本地捕获与长期记忆能自动保存跨 IDE 和浏览器的片段，开发者可省去手动复制与搜索；但现有证据未说明捕获范围、检索效果或 AI 动作，选择理由尚不成立。
+  usage_reason_en: 'Inference: if local capture and long-term memory automatically save snippets across
+    IDEs and browsers, developers could skip manual copying and searching; however, the evidence does
+    not describe capture scope, retrieval quality, or AI actions, so the reason to choose it is not yet
+    established.'

@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 商业验证 · 2026-12-24</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 商业验证 · 2026-12-25</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>科研人员通常手写 matplotlib 等绘图脚本、用表格软件整理结果，再手工插入 LaTeX 稿件，或请合作者修改图表。</dd></div>
+      <div><dt>替代了什么</dt><dd>科研人员通常手写 matplotlib 等绘图脚本、用表格软件整理实验表，再手工把图表放入 LaTeX 论文；部分人请合作者或学生代改图表。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是科研写作中的图表制作开始交给编码代理，数据到图形的链路被自动化。切入可从面向实验室的论文图表生成与格式校对服务做起，按稿件或图表交付收费，而不是只提供开源工具。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较手写脚本再手工插入稿件，PaperDraw 让编码代理直接接收实验数据并输出论文图表与表格，减少在绘图脚本和排版工具之间来回切换的步骤；需要批量产出多版论文图表的科研人员会在这种情况下选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集 PaperDraw 仓库 README 与 issue/discussion 中的示例输出，核验输入数据格式、生成图表的准确性及人工校对步骤。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较手写绘图脚本再手工放入 LaTeX 的旧做法，PaperDraw 让 Claude Code、Codex 等编码代理直接操作图表绘制流程，把实验数据到论文图表、表格的生成交给代理执行，减少科研人员在绘图脚本与排版工具之间手工切换和逐张调整的步骤；需要在投稿前快速产出多版论文图表的科研人员会因此选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集 PaperDraw 仓库 README、示例输出与 issue/discussion，核验其接收的数据格式、生成图表的数值准确性与期刊格式兼容性，以及人工校对步骤。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>科研人员在撰写 LaTeX 论文时，把实验数据交给 Claude Code、Codex 等编码代理，由代理操作 PaperDraw 生成 Figure 1、实验图、实验表和附录图表，以完成可投稿稿件。</p>
-      <p>论文图表需要反复调整数据、样式与排版，科研人员通常在绘图脚本、表格软件和 LaTeX 排版之间手工切换；公开材料只说明产品覆盖这些图表类型，未提供用户抱怨或采用数据，痛点强度属工作流结构推理。</p>
+      <p>撰写 LaTeX 论文的科研人员在实验数据已产出、需要把结果整理成可投稿稿件时，处理实验数据、LaTeX 论文正文与附录中的图表材料，完成 Figure 1、实验图、实验表和附录图表的绘制与排版。</p>
+      <p>公开材料只说明 PaperDraw 覆盖论文图表与表格，未直接记录用户抱怨；从任务结构推断，论文图表需要反复调整数据、样式与 LaTeX 排版，科研人员常在绘图脚本、表格软件和排版工具之间手工切换，且图表与正文、附录的一致性需要反复核对。</p>
       <strong>值得深入研究</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决科研人员把实验数据转成论文图表与表格的需求，痛点是绘图脚本、表格软件与 LaTeX 排版间反复手工切换；仓库说明覆盖 Figure 1、实验图、实验表与附录，交付闭环可还原，属工作流结构推理，尚无用户抱怨或采用数据。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较手写脚本再手工插入稿件，PaperDraw 让编码代理直接接收实验数据并输出论文图表与表格，减少在绘图脚本和排版工具之间来回切换的步骤；需要批量产出多版论文图表的科研人员会在这种情况下选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集 PaperDraw 仓库 README 与 issue/discussion 中的示例输出，核验输入数据格式、生成图表的准确性及人工校对步骤。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决科研人员把实验数据转成 LaTeX 论文图表与表格的需求，痛点在于绘图脚本、表格软件与排版工具间反复手工切换；公开材料显示其覆盖 Figure 1、实验图、实验表和附录，交付对象明确，属工作流结构推理。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较手写绘图脚本再手工放入 LaTeX 的旧做法，PaperDraw 让 Claude Code、Codex 等编码代理直接操作图表绘制流程，把实验数据到论文图表、表格的生成交给代理执行，减少科研人员在绘图脚本与排版工具之间手工切换和逐张调整的步骤；需要在投稿前快速产出多版论文图表的科研人员会因此选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集 PaperDraw 仓库 README、示例输出与 issue/discussion，核验其接收的数据格式、生成图表的数值准确性与期刊格式兼容性，以及人工校对步骤。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,31 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决科研人员把实验数据转成论文图表与表格的需求，痛点是绘图脚本、表格软件与 LaTeX 排版间反复手工切换；仓库说明覆盖 Figure 1、实验图、实验表与附录，交付闭环可还原，属工作流结构推理，尚无用户抱怨或采用数据。</p>
+          <p>它解决科研人员把实验数据转成 LaTeX 论文图表与表格的需求，痛点在于绘图脚本、表格软件与排版工具间反复手工切换；公开材料显示其覆盖 Figure 1、实验图、实验表和附录，交付对象明确，属工作流结构推理。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库星标从 1,054 增至 1,144，只说明开发者关注度，不能证明科研团队采用、投稿使用或重复使用；公开材料缺少用户评价、客户案例或 issue 讨论。</p>
+          <p>仓库星标从 1,054 增至 1,165，显示开发者关注度上升，但这是关注度而非采用证据；公开材料没有科研团队实际使用、投稿或重复使用的记录，强场景仅由产品覆盖范围推断。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/xzx34/PaperDraw" target="_blank" rel="noopener">PaperDraw · 2026-12-17 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源仓库未披露定价或付费路径；可能由实验室按稿件或图表服务付费，但这是推断而非已验证事实。</p>
+          <p>开源仓库未披露定价或付费路径；可能由实验室按稿件或图表服务付费，也可能依赖编码代理订阅，这是判断而非已验证事实，缺少公开的收费或采购记录。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>材料未说明生成图表的数据准确性、期刊格式兼容性、输入格式与人工校对边界，承诺能否确定性交付仍缺公开依据。</p>
+          <p>公开材料未说明输入数据格式、生成图表的数值准确性、期刊格式兼容性以及人工校对边界；编码代理自动绘图能否确定性交付可投稿图表尚未被公开文档或示例输出证实。</p>
         </article>
       </div>
     </details>
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-24。未发现仅限该覆盖范围。 · 2026-12-24</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-25。未发现仅限该覆盖范围。 · 2026-12-25</p>
       </div>
     </div>
   </section>
@@ -236,7 +239,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1339 个 →
+        AI + 开发 共 1366 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -328,7 +331,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4502 个案例 · 178 份生意判断</span>
+    <span>4574 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-25</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

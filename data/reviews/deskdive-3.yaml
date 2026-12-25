@@ -96,3 +96,52 @@
     so a coding agent can read the screen and act directly, removing screenshot-pasting and script-switching
     steps; developers who value local execution, no CUDA requirement, and model choice are more likely
     to pick it.'
+- id: req-full-deskdive-3-2026-12-25
+  project_slug: deskdive-3
+  level: full
+  reviewed_at: '2026-12-25T03:09:02Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者调试本地界面时反复截图、复制上下文和手工点击的负担；公开材料给出屏幕帧流、指针键盘接管与 MCP 服务，旧流程与不采用后果可还原，属工作流结构推理。
+    evidence_ids:
+    - ev-ca628b826f7ac9ac
+    - ev-e4a6b9a7dc34eef5
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有产品说明与下载页，缺少用户反馈、客户案例或持续使用证据，无法确认开发者是否已把它留在调试工作流中。
+    evidence_ids:
+    - ev-f404bdcfe5400bf4
+    - ev-c3d4ce8d0cfd1413
+  - gate: model
+    status: insufficient
+    reason: 项目为开源单二进制，公开材料未披露定价、付费路径或商业交付方式；买方可能是开发者自用或团队采购，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-5489084df89589ac
+    - ev-0fdc84aacdb123ea
+  - gate: truth
+    status: insufficient
+    reason: FAQ 提到光标接管安全与点击穿透覆盖层，但未说明人工确认、权限边界和失败处理，模型接管操作能否确定性交付仍缺公开证据。
+    evidence_ids:
+    - ev-e4a6b9a7dc34eef5
+    - ev-d9b08156ae0b19bc
+  next_validation: 收集 DeskDive 官方文档或 公开代码仓库 issue 中关于屏幕接管权限、人工确认与失败处理的说明。
+  market: ''
+  job: 开发者在 Linux、macOS 或 Windows 上调试本地应用时，需要让自选 AI 模型或现有编码代理读取当前屏幕画面，并通过指针、键盘接管完成界面检查、问题复现或自动化操作。
+  job_en: Developers debugging a local application on Linux, macOS, or Windows need a chosen AI model
+    or existing coding agent to read the current screen and take over pointer and keyboard input to complete
+    UI checks, reproduce issues, or automate operations.
+  pain: 公开材料显示旧做法需要人工截图、复制报错、逐步点击，并把上下文分别喂给模型；跨平台环境还要另配捕获与自动化工具，步骤重复且难以让模型连续执行。
+  pain_en: Public materials indicate the old approach requires manual screenshots, copying errors, step-by-step
+    clicking, and feeding context to models separately; cross-platform setups also need separate capture
+    and automation tooling, making steps repetitive and hard for a model to execute continuously.
+  current_alternative: 开发者通常使用系统截图、浏览器或桌面自动化脚本，以及分别接入模型的本地工具，再人工拼接上下文与操作步骤。
+  current_alternative_en: Developers typically use system screenshots, browser or desktop automation scripts,
+    and separate local tools connected to models, then manually stitch together context and actions.
+  usage_reason: 推断：DeskDive 以单一原生二进制把屏幕帧流、指针键盘接管和 MCP stdio 服务放在同一本地进程，开发者无需在截图工具、模型客户端和自动化脚本之间切换即可让模型连续观察并操作；重视本地数据不外传、且需要跨平台调试的开发者更可能选择它。
+  usage_reason_en: 'Inference: DeskDive puts screen-frame streaming, pointer/keyboard takeover, and an
+    MCP stdio server in one native binary, so developers can let a model observe and act continuously
+    without switching between screenshot tools, model clients, and automation scripts; developers who
+    value keeping data local and need cross-platform debugging are more likely to choose it.'

@@ -43,3 +43,48 @@
     inpainting, outpainting, or upscaling results, the plugin can reduce exporting, uploading, downloading,
     and realigning layers. Illustrators repeatedly revising one artwork would therefore choose it inside
     the canvas; public materials contain no user feedback or sustained-use evidence.'
+- id: req-full-krita-ai-diffusion-plugin-2026-12-25
+  project_slug: krita-ai-diffusion-plugin
+  level: full
+  reviewed_at: '2026-12-25T03:10:19Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决画师在草图、局部重绘和扩图时跨工具往返的需求；把生成动作放进画布可减少导出、上传和重新对齐步骤，属于工作流结构推理，公开材料未提供用户抱怨。
+    evidence_ids:
+    - ev-5006be0734d0346d
+  - gate: consensus
+    status: insufficient
+    reason: 仓库有 75 个星标，说明存在关注，但未提供用户反馈、采用规模或重复使用证据，不能据此确认持续采用。
+    evidence_ids:
+    - ev-5006be0734d0346d
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、付费方或收入路径；开源插件可能通过本地部署、团队授权或支持服务变现，但这是推断，不是已验证事实。
+    evidence_ids:
+    - ev-5006be0734d0346d
+  - gate: truth
+    status: insufficient
+    reason: 未说明模型选择、本地或云端部署、许可、维护状态及人工确认步骤，无法核对生成结果能否稳定回到画布并交付。
+    evidence_ids:
+    - ev-5006be0734d0346d
+  next_validation: 收集该仓库的 README、发布记录和 issue 讨论，确认支持的模型与部署方式、维护状态、许可条款及用户反馈。
+  market: ''
+  job: 数字画师或插画师在 Krita 中绘制草图、修改局部或扩展画面时，把画布内容交给生成式图像模型处理，再回到画布继续修整并交付插画。
+  job_en: Digital painters or illustrators working on sketches, local edits, or canvas expansion in Krita
+    send canvas content to generative image models, then return to the canvas to refine and deliver illustrations.
+  pain: 公开材料未提供用户抱怨；从工作流结构推断，画师在草图、局部重绘或扩图时需在绘画软件与独立生成工具之间导出、上传、下载并重新对齐图层，反复修改同一幅画时这一往返负担会被放大。
+  pain_en: Public materials provide no user complaints; inferred from workflow structure, artists sketching,
+    inpainting, or expanding a canvas must export from painting software to a standalone generator, upload,
+    download, and realign layers, and this round trip compounds when revising one artwork repeatedly.
+  current_alternative: 现有替代可能是把画布导出到独立生成式图像工具处理后再导回 Krita，或使用其他绘画软件内置的生成功能；候选材料未确认这些替代方式的实际使用情况。
+  current_alternative_en: Likely alternatives include exporting the canvas to a standalone generative
+    image tool and importing it back into Krita, or using generative features built into other painting
+    software; the candidate does not confirm actual use of these alternatives.
+  usage_reason: 推断：插件直接在 Krita 画布内接收草图或选区并返回局部重绘、扩图或放大结果，减少导出、上传、下载和重新对齐图层这几步，因此需要反复修改同一幅画的插画师会在画布内选择它；公开材料尚无用户反馈或持续使用证据。
+  usage_reason_en: 'Inference: by receiving sketches or selections directly in the Krita canvas and returning
+    inpainting, outpainting, or upscaling results, the plugin removes exporting, uploading, downloading,
+    and realigning layers. Illustrators repeatedly revising one artwork would therefore choose it inside
+    the canvas; public materials contain no user feedback or sustained-use evidence.'

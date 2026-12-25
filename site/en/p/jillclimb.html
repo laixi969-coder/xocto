@@ -83,21 +83,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-24</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-25</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Developers typically embed V8, QuickJS-ng, JavaScriptCore or Boa and hand-build sandbox wrappers, resource budgets and state serialization; or they restrict scripting to avoid dependency and unsafe-code risk.</dd></div>
+      <div><dt>What it replaces</dt><dd>Developers typically use V8, QuickJS-ng, Boa, or JavaScriptCore and add their own sandboxing, resource budgets, and state serialization; a reviewer has already benchmarked these engines against jillclimb.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>The trend is that script runtimes are beginning to sell rollback-capable state snapshots and memory-safe implementation, not just execution speed. A possible entry point is a narrow scenario needing reproducible script execution, such as rule engines, automated testing, or sandboxed plugin hosts; pricing could be embedding licenses or hosted runtimes, but no price is disclosed.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: compared with assembling an engine and snapshot logic separately, jillclimb puts 100% safe Rust, no external dependencies, fuel and memory budgets, and versioned snapshots in one runtime, letting a script pause mid-wait and resume by version, reducing integration and state-restoration work; embedded or sandbox developers needing rollback-capable execution would try it.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: compared with assembling an engine and snapshot logic separately, jillclimb combines safe Rust, no external dependencies, fuel and memory budgets, and versioned snapshots in one runtime, reducing sandbox-wrapper and state-restoration integration work; embedded developers needing pause-and-rollback script execution would try it.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>Developers embedding scripting into their own Rust process need to run untrusted JavaScript and save or restore versioned runtime state around waits or interruptions, so execution can resume or roll back.</p>
-      <p>Public material indicates existing engines (V8, QuickJS-ng, JavaScriptCore, Boa) lack a combined no-unsafe, dependency-free, fuel/memory-budgeted, versioned-snapshot path for running untrusted scripts in-process; developers must assemble sandboxing, budgets and state serialization themselves, and state is hard to restore deterministically after interruption.</p>
+      <p>Rust developers embedding scripting in a host process need to run untrusted JavaScript in a sandbox and save or restore versioned runtime state around waits or interruptions, so script execution can be reproduced and rolled back.</p>
+      <p>Public materials indicate existing engines require extra dependencies or unsafe code, and snapshot/restore must be built separately; for untrusted scripts, missing fuel and memory budgets or panic handling exposes the host process to risk.</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -105,7 +105,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>Developers who need to embed JavaScript scripts in their own programs while avoiding external dependencies can inspect the jillclimb repository to evaluate this experimental engine; it executes scripts in safe Rust and supports versioned state snapshots, leaving users with an embeddable runtime and snapshot capability. The embedding workflow, performance, and delivery maturity still need verification.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with assembling an engine and snapshot logic separately, jillclimb puts 100% safe Rust, no external dependencies, fuel and memory budgets, and versioned snapshots in one runtime, letting a script pause mid-wait and resume by version, reducing integration and state-restoration work; embedded or sandbox developers needing rollback-capable execution would try it.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with assembling an engine and snapshot logic separately, jillclimb combines safe Rust, no external dependencies, fuel and memory budgets, and versioned snapshots in one runtime, reducing sandbox-wrapper and state-restoration integration work; embedded developers needing pause-and-rollback script execution would try it.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -122,6 +122,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://jillclimb.openai.chatgpt.site/" target="_blank" rel="noopener">jillclimb · 2026-12-17 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -129,6 +132,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://jillclimb.openai.chatgpt.site/" target="_blank" rel="noopener">jillclimb · 2026-12-17 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -158,7 +164,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-24</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-25</p>
       </div>
     </div>
   </section>
@@ -247,7 +253,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=Infrastructure">
-        502 in Infrastructure →
+        509 in Infrastructure →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -339,7 +345,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4502 cases · 178 business reads</span>
+    <span>4574 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-25</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

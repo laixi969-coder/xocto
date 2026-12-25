@@ -531,3 +531,47 @@
     reducing the steps of separately configuring tunnels and quota switching and letting developers drive
     terminal coding tasks within private networks; developers facing quota limits and valuing endpoint
     privacy would therefore choose it in local or private-network scenarios.'
+- id: req-full-agx-2026-12-25
+  project_slug: agx
+  level: full
+  reviewed_at: '2026-12-25T03:07:42Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 产品摘要描述了配额受限与私有网络运行 agent 的任务，但所引证据均为 Argan 股票页面，与 agx 无关，无法支撑痛点强度、替代方式或不采用后果。
+    evidence_ids:
+    - ev-5f8019780dffba82
+    - ev-aeae79a6ec41ae0b
+    - ev-9e9f0f7d5cb8c1ce
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 agx 官方仓库的 README、issue 与 discussion，确认开发者实际部署场景、替代的旧流程及配额桥接机制的可复现性。
+  market: ''
+  job: 开发者在本地或私有网络中运行 AI agent 时，需要把 Gemini Web Agent 的能力接入 Antigravity 子代理、Tailscale 私有 HTTPS MCP 通道、Vertex
+    AI SDK 和终端 TUI，以在受限配额下完成 agent 操作。
+  job_en: Developers running AI agents locally or in private networks need to bridge Gemini Web Agent
+    capabilities into Antigravity subagents, Tailscale private HTTPS MCP channels, Vertex AI SDK, and
+    a terminal TUI to operate agents under quota limits.
+  pain: 公开材料仅以产品摘要声称 Gemini API 配额受限且不愿将端点暴露到公网，但未提供用户抱怨、工作流记录或客户案例来证明该痛点的强度、频率与不采用后果。
+  pain_en: Public materials only claim via product summary that Gemini API quotas are limited and endpoints
+    should not be exposed publicly, but provide no user complaints, workflow records, or customer cases
+    proving the pain's intensity, frequency, or consequence of non-adoption.
+  current_alternative: 公开材料未说明开发者目前如何绕过 Gemini 配额限制或如何安全暴露本地 MCP 端点，也未说明 agx 实际替代了哪些旧做法。
+  current_alternative_en: Public materials do not describe how developers currently work around Gemini
+    quota limits or safely expose local MCP endpoints, nor what old practices agx actually replaces.
+  usage_reason: 推断：若 agx 能通过桥接 Gemini Web Agent 与私有 HTTPS MCP 通道减少配额受限和公网暴露的负担，开发者可能选择它；但公开材料缺少用户反馈或案例支持这一选择动机。
+  usage_reason_en: 'Inference: if agx can reduce quota constraints and public exposure burden by bridging
+    Gemini Web Agent with private HTTPS MCP channels, developers might choose it; however, public materials
+    lack user feedback or cases supporting this motivation.'

@@ -83,29 +83,29 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + commercial validation · 2026-12-23</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-25</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Developers typically open multiple terminal tabs or IDE windows, launching each agent separately and switching manually to check on them, creating branches or worktrees by hand when isolation is needed.</dd></div>
+      <div><dt>What it replaces</dt><dd>Developers typically open multiple terminal tabs or IDE windows, launch each agent separately and switch manually, or hand-create git worktrees to isolate changes, tracking progress by memory and repeated window flipping.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>The trend is coding agents moving from single sessions to parallel fleets, with a scheduling and observation layer emerging. The entry point is small dev teams running several agents at once; a possible model is per-seat or hosted deployment, though no price is disclosed.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: orca gathers multiple agent sessions into one parallel view and hosts each agent&#39;s changes in an isolated git worktree, removing the terminal-by-terminal switching and manual worktree setup, while mobile status checks let developers judge whether to intervene when away; developers running several agents at once would therefore choose it during parallel work.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: orca gathers multiple agent sessions into one parallel view, isolates them in separate git worktrees so they do not overwrite each other, types instructions straight into the agent prompt or terminal, and shows per-account usage and reset times, removing the need to switch terminal by terminal, hand-create worktrees and lose visibility when away, so developers running several agents at once would choose it during parallel work.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>Developers running several coding tasks at once open orca to launch Claude Code, Codex, Gemini and Cursor CLI agents in parallel sessions on isolated git worktrees, inspect each terminal output to decide the next merge or edit, and check session status from mobile when away from the desk.</p>
-      <p>Each coding agent occupies its own terminal, so switching, watching status and spotting a stuck session require manual back-and-forth; parallel edits also risk colliding in one working tree, and progress is hard to track away from the desk.</p>
-      <strong>Investigate further</strong>
+      <p>Developers juggling several coding tasks at once open orca to run Claude Code, Codex, Gemini and Cursor CLI agents in parallel sessions across isolated git worktrees, inspect each terminal output and usage, then decide the next merge or edit; when away from the desk they check session status on mobile to decide whether to intervene.</p>
+      <p>Each coding agent occupies its own terminal or IDE window, so switching, watching status and spotting a stuck session require manual back-and-forth; agents editing the same workspace interfere with each other, progress is hard to track away from the desk, and per-account usage and reset times are not visible.</p>
+      <strong>Worth trying</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>Developers juggling several coding tasks open orca to run Claude Code, Codex, Grok and Agy agents in parallel sessions and terminals, then check session status on mobile; the deliverable is each agent&#39;s terminal output and a resumable session, while merging and acceptance remain with the developer.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: orca gathers multiple agent sessions into one parallel view and hosts each agent&#39;s changes in an isolated git worktree, removing the terminal-by-terminal switching and manual worktree setup, while mobile status checks let developers judge whether to intervene when away; developers running several agents at once would therefore choose it during parallel work.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: orca gathers multiple agent sessions into one parallel view, isolates them in separate git worktrees so they do not overwrite each other, types instructions straight into the agent prompt or terminal, and shows per-account usage and reset times, removing the need to switch terminal by terminal, hand-create worktrees and lose visibility when away, so developers running several agents at once would choose it during parallel work.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -158,7 +158,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-23</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-25</p>
       </div>
     </div>
   </section>
@@ -184,6 +184,21 @@ Public information is limited; this view will update as more evidence appears.  
       </div>
     </div>
     <ul class="rows desk-list">
+      <li><a href="https://orca.dev/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">Orca — The Agent IDE for Parallel Coding Agents</span>
+        <span class="row-desc">User pain · Orca is the open-source Agent Development Environment (ADE) for running Claude Code, Codex, Gemini, and Cursor CLI in parallel across isolated git worktrees.</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://github.com/stablyai/orca" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">GitHub - stablyai/orca: Orca lets you run a fleet of bots with your own ...</span>
+        <span class="row-desc">User pain · Orca types what you say into the agent&#39;s prompt or terminal. Usage &amp; Accounts: see how much of your agent limits you&#39;ve used and when they reset, and switch accounts without logging out.</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://orca.dev/download" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">Download Orca — Free Agent IDE for macOS, Windows &amp; Linux</span>
+        <span class="row-desc">User pain · Download Orca free for macOS (Apple Silicon &amp; Intel), Windows, Linux, iOS, and Android. Run Claude Code, Codex, and other coding agents in parallel.</span>
+        <span class="row-tail"></span>
+      </div></a></li>
       <li><a href="https://khang99kl.github.io/orca/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">orca</span>
         <span class="row-desc">Open-source signal · orca: run a fleet of bots with your own subscription — Claude Code, Codex, Grok and Agy; agent-IDE parallel sessions and terminals, mobile fleet view. | repository stars: 512</span>
@@ -197,11 +212,6 @@ Public information is limited; this view will update as more evidence appears.  
       <li><a href="https://en.wikipedia.org/wiki/Orca" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">Orca - Wikipedia</span>
         <span class="row-desc">User pain · The orca (Orcinus orca), or killer whale, is a toothed whale and the largest member of the oceanic dolphin family. The only extant species in the genus Orcinus, it is recognizable by its distinct pigmentation, being mostly black on top, white on the bottom, and having recognizable white eye patches.</span>
-        <span class="row-tail"></span>
-      </div></a></li>
-      <li><a href="https://orca.dev/" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">Orca — The Agent IDE for Parallel Coding Agents</span>
-        <span class="row-desc">User pain · Orca is the open-source Agent Development Environment (ADE) for running Claude Code, Codex, Gemini, and Cursor CLI in parallel across isolated git worktrees.</span>
         <span class="row-tail"></span>
       </div></a></li>
       <li><a href="https://www.myorca.com/" target="_blank" rel="noopener"><div class="row-head desk-row">
@@ -247,7 +257,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1339 in AI + Dev →
+        1366 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -339,7 +349,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4502 cases · 178 business reads</span>
+    <span>4574 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-25</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

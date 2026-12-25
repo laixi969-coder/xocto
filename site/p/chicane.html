@@ -83,21 +83,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-24</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-25</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未记录任何现有替代做法；只能从产品描述推测旧流程为防火墙拦截、最小权限或人工审批，但无证据支持。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未说明安全团队目前如何完成这项工作，也未说明 chicane 实际替代了防火墙拦截、最小权限还是人工审批。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
-      <div><dt>xOcto 的判断</dt><dd><strong>解决问题，但需求刚性不足</strong>
+      <div><dt>xOcto 的判断</dt><dd><strong>问题已识别，需求强度未明</strong>
         <p>趋势是自主代理进入企业系统后，安全边界从拦截人转向识别并误导机器行为。切入可从需要让代理访问内部 API 的企业安全团队进入，按代理流量或部署席位收费；但代理绕过代理层、误判诱饵等边界仍需验证。</p></dd></div>
-      <div><dt>使用理由</dt><dd>无法从现有证据说明用户为何选择它；缺少仓库、文档或用户反馈，产品能力描述本身不能作为采用理由。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集 chicane 的官方仓库 README、部署文档与 issue/discussion，确认其拦截范围、部署方式及是否有企业使用记录。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：若产品确如摘要所述把代理请求引向假凭证与模拟写入，安全团队可在不暴露真实系统的前提下观察代理行为；但该能力本身未获任何公开证据支持，无法说明哪类用户会因此选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集 Manifold Security 官方仓库的 README、issue 与 discussion，确认 chicane 的实际拦截范围、部署方式与是否有企业部署记录。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
       <p>企业安全工程师在自主 AI 代理可能误触生产凭证或 API 时，处理代理发出的请求，将其引向假凭证与诱饵接口，产出可观察的代理行为记录并避免真实写入。</p>
-      <p>公开证据中没有关于代理误写生产系统或凭证泄露的用户痛点材料；现有证据均为“chicane”一词的音乐人、词典释义与赛道弯道条目，与产品无关。</p>
+      <p>公开材料未提供任何关于代理误写生产系统、凭证泄露或安全团队难以观察代理意图的用户证据；现有证据全部指向同名音乐人、同名餐厅与道路术语，无法支撑痛点强度。</p>
       <strong>值得拆解</strong>
     </details>
 
@@ -105,14 +105,14 @@
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">公开事实</span><p>chicane 是 Manifold Security 开源的 Go 欺骗代理，面向自主 AI 代理可能误用凭证或调用 API 的场景。安全工程师部署后，它把代理请求引向假凭证、诱饵 API 与模拟写入，让团队观察代理行为而不触碰真实系统；具体部署方式与拦截范围仍待核验。</p></div>
-        <div><span class="field-k">工作流推理</span><p>无法从现有证据说明用户为何选择它；缺少仓库、文档或用户反馈，产品能力描述本身不能作为采用理由。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集 chicane 的官方仓库 README、部署文档与 issue/discussion，确认其拦截范围、部署方式及是否有企业使用记录。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：若产品确如摘要所述把代理请求引向假凭证与模拟写入，安全团队可在不暴露真实系统的前提下观察代理行为；但该能力本身未获任何公开证据支持，无法说明哪类用户会因此选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集 Manifold Security 官方仓库的 README、issue 与 discussion，确认 chicane 的实际拦截范围、部署方式与是否有企业部署记录。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">价值</span>
-            <strong>存在反证</strong>
+            <strong>证据不足</strong>
           </div>
           <p>产品主张帮助用户完成：“chicane 是 Manifold Security 开源的 Go 欺骗代理，面向自主 AI 代理可能误用凭证或调用 API 的场景”。具体痛点强度与不采用代价尚未由用户证据核验。</p>
         </article>
@@ -158,7 +158,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-24。未发现仅限该覆盖范围。 · 2026-12-24</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-25。未发现仅限该覆盖范围。 · 2026-12-25</p>
       </div>
     </div>
   </section>
@@ -184,6 +184,21 @@
       </div>
     </div>
     <ul class="rows desk-list">
+      <li><a href="https://en.wikipedia.org/wiki/Chicane" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">en.wikipedia.org</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Chicane_(musician)" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">en.wikipedia.org</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://www.chicane.com/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">chicane.com</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
       <li><a href="https://manifold.security" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">chicane</span>
         <span class="row-desc">开源信息 · chicane 是 Manifold Security 开源的 Go 欺骗代理，面向自主 AI 代理可能误用凭证或调用 API 的场景。安全工程师部署后，它把代理请求引向假凭证、诱饵 API 与模拟写入，让团队观察代理行为而不触碰真实系统；具体部署方式与拦截范围仍待核验。</span>
@@ -201,21 +216,6 @@
       </div></a></li>
       <li><a href="https://www.merriam-webster.com/dictionary/chicane" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">merriam-webster.com</span>
-        <span class="row-desc">用户痛点</span>
-        <span class="row-tail"></span>
-      </div></a></li>
-      <li><a href="https://en.wikipedia.org/wiki/Chicane" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">en.wikipedia.org</span>
-        <span class="row-desc">现有替代方式</span>
-        <span class="row-tail"></span>
-      </div></a></li>
-      <li><a href="https://en.wikipedia.org/wiki/Chicane_(musician)" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">en.wikipedia.org</span>
-        <span class="row-desc">现有替代方式</span>
-        <span class="row-tail"></span>
-      </div></a></li>
-      <li><a href="https://www.chicane.com/" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">chicane.com</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
       </div></a></li>
@@ -262,7 +262,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1339 个 →
+        AI + 开发 共 1366 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -354,7 +354,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4502 个案例 · 178 份生意判断</span>
+    <span>4574 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-25</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

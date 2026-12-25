@@ -40,3 +40,49 @@
   usage_reason_en: 'Inference: Railway Express automatically copies the cloud stack per agent, so teams
     can run and verify parallel changes without manually building and cleaning environments, which may
     attract multi-agent teams.'
+- id: req-full-railway-express-2026-12-25
+  project_slug: railway-express
+  level: full
+  reviewed_at: '2026-12-25T03:11:52Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多代理并行时环境互相干扰、手工复制环境负担重的问题，旧做法是临时环境或共用预发环境；这是基于产品说明的工作流结构推理，公开材料未直接描述用户痛点。
+    evidence_ids:
+    - ev-ba367d082a81ab0c
+    - ev-0da47bf8cb23d33a
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有 Railway 平台自身的部署与计费说明，没有团队采用、评价或并行使用案例，无法判断多代理团队是否已形成使用共识。
+    evidence_ids:
+    - ev-ba367d082a81ab0c
+    - ev-0da47bf8cb23d33a
+  - gate: model
+    status: insufficient
+    reason: Railway 按应用实际用量计费，但 Railway Express 未披露按环境、运行时长还是席位收费，买方和付费路径不明，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-0da47bf8cb23d33a
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明云栈复制的速度、隔离边界和回收机制，无法核对产品能否稳定交付每个代理的独立环境。
+    evidence_ids:
+    - ev-ba367d082a81ab0c
+  next_validation: 收集 Railway Express 官方文档或定价页，核对环境复制速度、隔离方式和计费单位。
+  market: ''
+  job: 使用编码代理的工程团队在多个代理并行修改同一代码库时，需要为每个代理准备一份独立的云栈副本，让每个改动都能在隔离环境中运行、验证并回收。
+  job_en: Engineering teams using coding agents need an isolated copy of their cloud stack per agent so
+    each parallel code change can be run, verified, and torn down independently.
+  pain: 公开材料只说明 Railway 是部署 Web 应用、服务器、数据库的全栈云，未直接描述多代理并行时的痛点；结构推理是：多个代理共用一套云环境会互相干扰，手工复制和清理环境又增加等待与运维负担。
+  pain_en: 'Public material only describes Railway as a full-stack cloud for deploying web apps, servers,
+    and databases; the pain is inferred structurally: agents sharing one cloud environment interfere with
+    each other, while manually copying and cleaning environments adds waiting and operational burden.'
+  current_alternative: 手工创建临时环境、共用预发环境，或让代理在本地运行。
+  current_alternative_en: Manually creating temporary environments, sharing a staging environment, or
+    running agents locally.
+  usage_reason: 推断：相较手工搭建和清理临时环境，Railway Express 为每个代理自动复制一份云栈，省去逐环境配置与回收的步骤，使并行改动能各自运行验证；多代理团队在需要同时验证多个改动时会因此选择它。
+  usage_reason_en: 'Inference: compared with manually building and cleaning temporary environments, Railway
+    Express automatically copies the cloud stack per agent, removing per-environment setup and teardown
+    steps so parallel changes can each be run and verified; multi-agent teams would choose it when several
+    changes need verification at once.'

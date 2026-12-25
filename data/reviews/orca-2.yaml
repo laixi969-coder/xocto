@@ -87,3 +87,58 @@
     agent''s changes in an isolated git worktree, removing the terminal-by-terminal switching and manual
     worktree setup, while mobile status checks let developers judge whether to intervene when away; developers
     running several agents at once would therefore choose it during parallel work.'
+- id: req-full-orca-2-2026-12-25
+  project_slug: orca-2
+  level: full
+  reviewed_at: '2026-12-25T03:11:21Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多编码代理并行时切换终端、盯状态、离桌失联的痛点，旧做法是手工开多个终端或 IDE 窗口并自建 worktree；orca 以隔离 worktree 并行会话、统一输入与移动端状态查看交付，属工作流结构推理。
+    evidence_ids:
+    - ev-6bbaa0e5d56d98ab
+    - ev-ec4b8fbae413aace
+    - ev-59e117d53c688e7d
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有产品说明与下载页，未见用户评价、客户案例或讨论说明开发者为何持续使用；关注度不能替代采用证据。
+    evidence_ids:
+    - ev-6bbaa0e5d56d98ab
+    - ev-59e117d53c688e7d
+  - gate: model
+    status: insufficient
+    reason: 页面标注免费下载且为开源项目，未披露付费路径或托管服务定价；买方可能是自托管团队或开源赞助，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-59e117d53c688e7d
+    - ev-6bbaa0e5d56d98ab
+  - gate: truth
+    status: insufficient
+    reason: 未披露多代理并行时的资源占用、worktree 冲突处理与失败恢复方式，交付确定性无法核对；合并与验收仍由开发者确认。
+    evidence_ids:
+    - ev-6bbaa0e5d56d98ab
+    - ev-ec4b8fbae413aace
+  next_validation: 收集 orca 仓库的 issue 与 discussion，查看开发者报告的多代理并行使用场景、worktree 冲突与故障恢复反馈。
+  market: ''
+  job: 开发者在同时推进多个编码任务时，打开 orca 把 Claude Code、Codex、Gemini、Cursor CLI 等代理放进隔离的 git worktree 并行会话中运行，逐个查看终端输出与用量，再决定下一步合并或修改；离开电脑时通过移动端查看各会话状态，判断是否需要介入。
+  job_en: Developers juggling several coding tasks at once open orca to run Claude Code, Codex, Gemini
+    and Cursor CLI agents in parallel sessions across isolated git worktrees, inspect each terminal output
+    and usage, then decide the next merge or edit; when away from the desk they check session status on
+    mobile to decide whether to intervene.
+  pain: 每个编码代理各占一个终端或 IDE 窗口，切换、盯状态、判断哪个会话卡住都要手工来回看；多个代理同时改同一工作区还会互相干扰，离开电脑后更难掌握进度，也看不到各账号的用量与重置时间。
+  pain_en: Each coding agent occupies its own terminal or IDE window, so switching, watching status and
+    spotting a stuck session require manual back-and-forth; agents editing the same workspace interfere
+    with each other, progress is hard to track away from the desk, and per-account usage and reset times
+    are not visible.
+  current_alternative: 开发者通常开多个终端标签或 IDE 窗口分别启动各代理并手动切换查看，或手工建多个 git worktree 隔离改动，再靠记忆和反复翻窗口掌握进度。
+  current_alternative_en: Developers typically open multiple terminal tabs or IDE windows, launch each
+    agent separately and switch manually, or hand-create git worktrees to isolate changes, tracking progress
+    by memory and repeated window flipping.
+  usage_reason: 推断：orca 把多个代理会话收进一个并行视图、用隔离 git worktree 避免互相覆盖，并直接向代理的 prompt 或终端输入指令、显示各账号用量与重置时间，减少逐个终端切换、手工建
+    worktree 和离桌后无法掌握进度这几步负担，因此同时跑多个代理的开发者会在多任务并行时选择它。
+  usage_reason_en: 'Inference: orca gathers multiple agent sessions into one parallel view, isolates them
+    in separate git worktrees so they do not overwrite each other, types instructions straight into the
+    agent prompt or terminal, and shows per-account usage and reset times, removing the need to switch
+    terminal by terminal, hand-create worktrees and lose visibility when away, so developers running several
+    agents at once would choose it during parallel work.'

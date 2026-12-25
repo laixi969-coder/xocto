@@ -82,21 +82,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-24</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-25</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>The repo describes the old approach as manually stitching backtest scripts and placing Alpaca orders by hand; public materials do not show how users actually complete this workflow or whether they use other tools.</dd></div>
+      <div><dt>What it replaces</dt><dd>Public materials do not state how users do this today; by industry convention individual quants write their own backtest scripts or use open-source frameworks such as TradingAgents or broker tools, but the repo does not record which step it replaces.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Useful problem, weak urgency</strong>
         <p>Signal: retail quant is shifting from hand-written strategy code to orchestrating LLM agents, with broker APIs lowering the live-execution bar. Entry: sell the prompt-to-agent-vote-to-Alpaca loop as a monthly subscription or per-trade decision report aimed at sub-$100k retail, not institutional desks.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: compared with manually stitching scripts and placing orders, the repo chains bull-vs-bear voting, backtests, and Alpaca orders into one agent workflow, reducing manual handoffs; however, no public user feedback or cases show which users would choose it, and claims such as GPT-6.3 Astra cannot be verified.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: versus hand-written backtest scripts, the repo chains a bull/bear committee vote into Alpaca order placement, saving the step of stitching several agents together; but no user feedback or case shows who would choose it for that, and the &#39;GPT-6.3 Astra as the brain&#39; auto-trading narrative is not itself a reason for adoption.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>An individual quant trader or finance student working on a laptop with market and backtest data wants AI agents to run a bull-vs-bear committee and place paper or live orders on Alpaca, with a human confirming final positions.</p>
-      <p>Public materials only mention manually stitching backtest scripts and Alpaca orders; they provide no user complaints, cost of not adopting, or frequency, and product descriptions alone cannot prove rigid pain.</p>
+      <p>An individual quant trader or finance student working on a laptop with market and strategy materials wants to run a full loop from backtest to Alpaca paper/live orders and keep a reviewable decision log.</p>
+      <p>Public materials only describe wiring Vibe-Trading, TradingAgents and GPT-6.3 Astra together; they give no user-stated pain, frequency, or cost of not solving it, and the &#39;trade now&#39; framing reads as feature stacking rather than a verifiable user problem.</p>
       <strong>Worth dissecting</strong>
     </details>
 
@@ -104,7 +104,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>Individual quants or beginners who manually assemble backtest scripts and Alpaca order calls; the repo wires GPT-6.3 Astra into existing agent frameworks (Vibe-Trading, TradingAgents) to run a bull-vs-bear committee vote and execute paper/live trades on Alpaca, delivering a backtestable trade log that still requires human sign-off on final positions.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with manually stitching scripts and placing orders, the repo chains bull-vs-bear voting, backtests, and Alpaca orders into one agent workflow, reducing manual handoffs; however, no public user feedback or cases show which users would choose it, and claims such as GPT-6.3 Astra cannot be verified.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: versus hand-written backtest scripts, the repo chains a bull/bear committee vote into Alpaca order placement, saving the step of stitching several agents together; but no user feedback or case shows who would choose it for that, and the &#39;GPT-6.3 Astra as the brain&#39; auto-trading narrative is not itself a reason for adoption.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -114,6 +114,9 @@
             <strong>Challenged</strong>
           </div>
           <p>The product claims to help users complete: “Individual quants or beginners who manually assemble backtest scripts and Alpaca order calls; the re”. User evidence has not yet verified pain intensity or the cost of doing without it.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://github.com/51bodila/awesome-chatgpt-trading" target="_blank" rel="noopener">awesome-chatgpt-trading · 2026-12-12 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-24</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-25</p>
       </div>
     </div>
   </section>
@@ -226,7 +229,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Business">
-        802 in AI + Business →
+        810 in AI + Business →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +321,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4502 cases · 178 business reads</span>
+    <span>4574 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-25</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

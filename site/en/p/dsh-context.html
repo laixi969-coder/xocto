@@ -82,21 +82,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-24</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-25</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Public materials do not record the current alternative; inferred from the product positioning, users scroll raw transcripts, manually restate key facts, or rerun the task.</dd></div>
+      <div><dt>What it replaces</dt><dd>Today users scroll raw transcripts, manually estimate token usage, or guess from memory what remains in context, with no visible record of compaction and pruning events.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>The trend is people needing to see an AI&#39;s working memory, or long chats fail silently. The entry is long writing, contracts, and code, where context must be watched, as a ledger a person can read. Judgment: a dashboard is hard to sell alone; pair it with an alert when context is full.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: instead of scrolling transcripts, the plugin&#39;s Context panel and command list context composition plus compaction and pruning events directly, removing the step-by-step backtracking so developers worried about silently dropped facts can check and decide to restore on the spot.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: instead of scrolling raw transcripts, the plugin surfaces context composition and compaction/pruning events directly in a panel and command output, removing the step of reconstructing and guessing; developers debugging long sessions or needing stable constraints would reach for it when answers go wrong.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>Developers running long DeepSeek Harness sessions need to inspect what the context currently holds and what was dropped after compaction or pruning, so they can tell whether key facts survived and whether to restore them.</p>
-      <p>Public materials only show the plugin visualizes context statistics, composition, evolution and compaction/pruning events; by inference, users previously had to scroll transcripts or rerun tasks to guess whether key facts were lost after silent compaction, costing rework and misjudgment.</p>
+      <p>Developers running long DeepSeek Harness sessions need to inspect what the context actually holds and what was dropped after compaction, pruning, or evolution, to judge whether key facts survived and why later answers drifted.</p>
+      <p>Compaction and pruning happen silently; users cannot see composition or evolution, so when a key constraint is dropped they can only reverse-engineer it from wrong answers, which is costly and easily misread as a model capability problem.</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -104,7 +104,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>See what this round of AI chat is holding and what it dropped, so key facts do not vanish quietly.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: instead of scrolling transcripts, the plugin&#39;s Context panel and command list context composition plus compaction and pruning events directly, removing the step-by-step backtracking so developers worried about silently dropped facts can check and decide to restore on the spot.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: instead of scrolling raw transcripts, the plugin surfaces context composition and compaction/pruning events directly in a panel and command output, removing the step of reconstructing and guessing; developers debugging long sessions or needing stable constraints would reach for it when answers go wrong.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -114,6 +114,9 @@
             <strong>Supported</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://www.npmjs.com/package/dsh-damping" target="_blank" rel="noopener">dsh-damping · 2026-12-15 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -121,6 +124,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://www.npmjs.com/package/dsh-damping" target="_blank" rel="noopener">dsh-damping · 2026-12-15 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -128,6 +134,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://www.npmjs.com/package/dsh-damping" target="_blank" rel="noopener">dsh-damping · 2026-12-15 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -135,6 +144,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://www.npmjs.com/package/dsh-damping" target="_blank" rel="noopener">dsh-damping · 2026-12-15 ↗</a>
+          </div>
         </article>
       </div>
     </details>
@@ -157,7 +169,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-24</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-25</p>
       </div>
     </div>
   </section>
@@ -481,7 +493,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1339 in AI + Dev →
+        1366 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -573,7 +585,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4502 cases · 178 business reads</span>
+    <span>4574 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-25</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

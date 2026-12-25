@@ -83,21 +83,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-24</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-25</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>零散博客与论文、官方 API 文档、付费课程，或直接照抄开源 demo 仓库。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料尚未说明用户目前如何完成这项工作、它实际替代了什么。</dd></div>
       <div><dt>商业模式</dt><dd>无。 纯开源，Apache-2.0，无付费内容，无企业版，作者团队也不靠它直接赚钱。</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>这是&#34;在技术快速变化期，写书的人定义词汇&#34;这个规律的教科书级案例。 市场不缺教程，缺的是坐标系；李博杰用一个公式 （Agent = LLM + 上下文 + 工具）和 Harness 工程的概念，给了整个讨论一个锚。 star 增速（16 天 1.6 万）说明这个需求是真实且普遍存在的。</strong>
         <p>在一个碎片化、快速变化的技术品类里，最大的机会不是再做 一个工具，而是做&#34;把碎片串起来的那本教材&#34;。坐标系比组件更稀缺。 写书的人定义词汇，定义词汇的人拿到注意力，注意力是后续一切变现的起点。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较零散博客和单点 demo，教材把设计原理与配套实验放在同一路径上，学习者不必自己拼凑资料、也不必从零搭实验环境，能按章节复现每一步结果；需要系统入门并动手验证的开发者会因此选择它。</dd></div>
+      <div><dt>使用理由</dt><dd>公开代码仓库有 221 个收藏、21 次复刻，说明开发者正在关注或试用；但材料未说明教材相较现有文档或课程的具体差异，持续使用与付费仍未核验。</dd></div>
       <div><dt>证据与风险</dt><dd>① 三个月后 star 是否还能维持万级——教材类仓库涨得快也凉得快; ② &#34;Harness 工程&#34;这个词是否被行业论文、职位描述、其他教材引用——词汇是否真的被接住; ③ 作者所在团队（Pine AI）是否因为这本书获得公开的融资或合作信号</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>想动手搭建 AI Agent 的开发者或技术学习者，在缺少系统教材的情况下，需要按章节阅读设计原理并跟着做实验，把「AI 助手怎么设计和落地」从概念变成可运行的实现。</p>
-      <p>公开材料只给出「开源教材＋可跟着做的实验」这一形态，未提供用户抱怨或案例；从结构推断，痛点是 AI Agent 资料零散、偏概念或偏单点 demo，学习者难以把原理串成可复现的工程实践，不解决的后果是停留在调 API 层面、无法独立设计落地。</p>
+      <p>把「AI 助手怎么设计和落地」写成开源教材，配上能跟着做的实验；材料未说明具体是谁、在什么情况下使用。</p>
+      <p>公开材料只说明教材与实验的形式，未说明学习者在设计 AI 助手时遇到的具体困难、出错情况或不解决的代价。</p>
       <strong>值得拆解</strong>
     </details>
 
@@ -105,8 +105,8 @@
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">公开事实</span><p>把「AI 助手怎么设计和落地」写成开源教材，配上能跟着做的实验</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较零散博客和单点 demo，教材把设计原理与配套实验放在同一路径上，学习者不必自己拼凑资料、也不必从零搭实验环境，能按章节复现每一步结果；需要系统入门并动手验证的开发者会因此选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 upstream 仓库 bojieli/ai-agent-book 的 issue、discussion 与 README 更新，查看实验复现反馈、勘误与版本维护记录，以核验交付是否稳定发生。</p></div>
+        <div><span class="field-k">工作流推理</span><p>公开代码仓库有 221 个收藏、21 次复刻，说明开发者正在关注或试用；但材料未说明教材相较现有文档或课程的具体差异，持续使用与付费仍未核验。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>公开补证：查找官方定价、客户案例或部署文档，确认谁付钱、不使用的代价及可确定交付的结果。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -287,7 +287,7 @@ star 数字已经证明了需求，剩下要验证的是词汇能不能被行业
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E7%94%9F%E6%B4%BB">
-        AI + 生活 共 413 个 →
+        AI + 生活 共 425 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -334,9 +334,9 @@ star 数字已经证明了需求，剩下要验证的是词汇能不能被行业
     </ul>
 
     <div class="pager">
-      <a class="pager-item pager-prev" href="../p/claudepanel.html">
+      <a class="pager-item pager-prev" href="../p/mcp-hub.html">
         <span class="pager-k">上一个</span>
-        <span class="pager-n">ClaudePanel</span>
+        <span class="pager-n">mcp-hub</span>
       </a>
 
       <a class="pager-item pager-next" href="../p/freeplay-ai.html">
@@ -379,7 +379,7 @@ star 数字已经证明了需求，剩下要验证的是词汇能不能被行业
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4502 个案例 · 178 份生意判断</span>
+    <span>4574 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-25</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

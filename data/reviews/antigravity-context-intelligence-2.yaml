@@ -451,3 +451,42 @@
     misses occur, developers gain a basis before compacting or switching sessions and reduce wasted tokens;
     however, public evidence does not explain data sources or accuracy, nor show users actually choosing
     it.'
+- id: req-full-antigravity-context-intelligence-2-2026-12-25
+  project_slug: antigravity-context-intelligence-2
+  level: full
+  reviewed_at: '2026-12-25T03:08:03Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“使用 Google Antigravity 的开发者在一轮对话变慢或费用上升时打开它，查看上下文窗口被什么占满、提示缓存为何未命中、配额与成本，并据此决定何时压缩上下文”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集该扩展的官方仓库 README、issue 与发布说明，确认上下文与缓存数据的来源、准确性，以及是否有开发者反馈其解决了真实痛点。
+  market: ''
+  job: 使用 Google Antigravity 的开发者在一轮对话变慢或费用上升时，查看上下文窗口被什么占满、提示缓存为何未命中，并决定何时压缩上下文。
+  job_en: Developers using Google Antigravity inspect what fills the context window and why prompt cache
+    misses occur when a session slows down or costs rise, and decide when to compact the context.
+  pain: 公开材料未提供任何用户抱怨、issue 或案例证明上下文膨胀与缓存未命中确实造成可感知的慢或贵；该痛点目前只是从产品功能反推的假设。
+  pain_en: No public complaint, issue, or case shows that context bloat and cache misses actually cause
+    noticeable slowness or cost; the pain is currently an assumption inferred from the product's features.
+  current_alternative: 公开材料未记录开发者当前如何绕过该问题；代理自带状态栏、手动清空或重启会话、事后查账单都只是推测，没有证据支持。
+  current_alternative_en: Public material records no current workaround; built-in status bars, manual
+    clearing or restarting sessions, and checking bills afterward are only guesses without supporting
+    evidence.
+  usage_reason: 推断：若它能准确指出上下文占用来源与缓存未命中原因，开发者可在压缩或换会话前有依据，减少无效 token 消耗；但数据来源与准确性未公开，选择理由尚不成立。
+  usage_reason_en: 'Inference: if it accurately identifies what fills the context and why cache misses
+    occur, developers gain a basis before compacting or switching sessions and reduce wasted tokens; however,
+    data sources and accuracy are undisclosed, so the reason to choose it is not yet established.'

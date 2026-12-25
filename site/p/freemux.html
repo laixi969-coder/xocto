@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-23</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-25</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>开发者目前靠手动在 Claude Desktop、Codex、Gemini CLI、OpenCode 等工具之间切换并复制粘贴提示词，或直接升级付费套餐、减少使用频率来规避额度耗尽。</dd></div>
+      <div><dt>替代了什么</dt><dd>当前做法是手动在多个 CLI 代理之间切换、为每个工具单独写 MCP 与配置文件，或干脆全部交给付费 IDE 处理；另有 FreeMux 这类本地 OpenAI 兼容代理把请求路由到 OpenRouter 免费模型。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势：AI 编程工具转向按用量计费后，成本路由成为开发者工作流的核心环节。切入：从不想为简单补全付高级费用这一具体痛点入手，做 AI IDE 工具链中间件；远期可走团队版按节省额度抽成。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：freemux 通过一个 Rust MCP 服务器把付费 IDE 变成路由器，按任务复杂度自动把简单和中等任务分发给 Gemini CLI、OpenCode 等低成本工具，复杂任务留在付费端，从而省去手动切换和复制粘贴这一步，并降低高级额度的消耗速度；重度使用付费 IDE 且同时拥有多个免费或低价 CLI 的开发者会在额度紧张时选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 freemux 仓库的 issue 与 discussion，查找用户报告的实际部署场景、路由准确性与额度节省反馈，以及 README 中的部署文档和配置示例。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较手动切换与逐个配置，freemux 用一个约 12 MB 的 Rust 二进制、一条 fmx 命令把 10 个编码 CLI 代理编排在同一终端界面，并按任务复杂度把简单/中等任务下放到免费代理、复杂任务留在付费端，从而省去切换与配置步骤并直接减少高级额度消耗；额度紧张、同时使用多个 CLI 代理的开发者会在这种情况下选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 freemux 仓库的 issue、discussion 与 README 更新，确认是否有用户报告实际额度节省、路由准确性与部署方式。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>使用 Claude Desktop、Codex 或 Antigravity 等付费 AI 编程工具的开发者，在写代码过程中遇到简单补全、样板代码和中等规模重构时，需要把这些任务交给成本更低的模型执行，同时把复杂推理保留在付费端，并避免手动切换多个工具。</p>
-      <p>付费 AI IDE 的额度按高级模型消耗，简单补全和中等重构也会占用额度，导致重度用户在月中就触及限额或被迫升级套餐；手动在多个 CLI 和 IDE 之间复制粘贴任务又增加上下文丢失和操作负担。</p>
+      <p>使用 Claude Desktop、Codex 或 Antigravity 等付费 AI 编程工具的开发者，在终端里处理日常简单补全与中等规模重构时，需要把任务分派给合适的 CLI 代理，同时把高级额度留给复杂任务。</p>
+      <p>公开材料显示，简单与中等任务同样消耗付费 IDE 的高级额度，而开发者往往同时装有 OpenCode、Kilo、Gemini CLI 等多个免费或低价 CLI 代理，需要手动切换、逐个配置 MCP 与配置文件，额度耗尽或切换成本构成实际摩擦。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决付费 AI IDE 额度被简单任务消耗、多工具手动切换的痛点；公开说明显示产品通过 MCP 路由把简单和中等任务分发给低成本 CLI，复杂任务留在付费端，交付路径可确定。这是基于产品能力与工作流的结构推理，尚无用户反馈佐证痛点强度。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：freemux 通过一个 Rust MCP 服务器把付费 IDE 变成路由器，按任务复杂度自动把简单和中等任务分发给 Gemini CLI、OpenCode 等低成本工具，复杂任务留在付费端，从而省去手动切换和复制粘贴这一步，并降低高级额度的消耗速度；重度使用付费 IDE 且同时拥有多个免费或低价 CLI 的开发者会在额度紧张时选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 freemux 仓库的 issue 与 discussion，查找用户报告的实际部署场景、路由准确性与额度节省反馈，以及 README 中的部署文档和配置示例。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决付费 AI IDE 额度被简单任务消耗、多 CLI 代理需手动切换与逐个配置的痛点；公开材料显示已有 10 个编码 CLI 代理可被单一终端编排，替代方式明确，不解决的后果是额度浪费与切换负担。此为工作流结构推理，尚无用户口述或采用数据。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较手动切换与逐个配置，freemux 用一个约 12 MB 的 Rust 二进制、一条 fmx 命令把 10 个编码 CLI 代理编排在同一终端界面，并按任务复杂度把简单/中等任务下放到免费代理、复杂任务留在付费端，从而省去切换与配置步骤并直接减少高级额度消耗；额度紧张、同时使用多个 CLI 代理的开发者会在这种情况下选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 freemux 仓库的 issue、discussion 与 README 更新，确认是否有用户报告实际额度节省、路由准确性与部署方式。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,28 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决付费 AI IDE 额度被简单任务消耗、多工具手动切换的痛点；公开说明显示产品通过 MCP 路由把简单和中等任务分发给低成本 CLI，复杂任务留在付费端，交付路径可确定。这是基于产品能力与工作流的结构推理，尚无用户反馈佐证痛点强度。</p>
+          <p>它解决付费 AI IDE 额度被简单任务消耗、多 CLI 代理需手动切换与逐个配置的痛点；公开材料显示已有 10 个编码 CLI 代理可被单一终端编排，替代方式明确，不解决的后果是额度浪费与切换负担。此为工作流结构推理，尚无用户口述或采用数据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库星标从 191 缓慢增至 195，说明开发者社区注意到该项目，但星标只反映关注度，不能证明目标用户已持续采用或将其留在工作流中；缺少 issue、discussion 或用户评价说明实际使用场景。</p>
+          <p>公开材料只有项目自述与聚合站条目，未给出可归因到 freemux 的下载量、issue 讨论或用户评价；FreeMux 条目属另一项目，不能作为本产品的采用证据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料未披露定价、付费主体或收入路径；作为开源 MCP 工具，可能的付费方是希望节省额度的开发者个人或团队，但这只是判断而非已验证事实，缺少定价页或商业条款。</p>
+          <p>项目为开源 Rust 二进制，公开材料未说明定价、付费主体或收入路径；推断可能由开发者个人自用或赞助/增值服务支撑，但这是判断而非已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>产品说明描述了路由与分发能力，但公开材料未提供可复现的部署文档、路由准确率或额度节省实测，也未说明任务误分发时的人工回退与安全边界，交付确定性尚缺公开证据。</p>
+          <p>公开材料只描述单二进制与 fmx 命令编排 10 个代理，缺少部署文档、issue 或可复现实测来证明路由判断准确、额度节省可核对，以及人工与安全边界如何划定。</p>
         </article>
       </div>
     </details>
@@ -157,7 +157,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-23。未发现仅限该覆盖范围。 · 2026-12-23</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-25。未发现仅限该覆盖范围。 · 2026-12-25</p>
       </div>
     </div>
   </section>
@@ -183,10 +183,20 @@
       </div>
     </div>
     <ul class="rows desk-list">
+      <li><a href="https://github.com/0xenzyme/FreeMux" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">github.com</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
       <li><a href="https://github.com/adam0307a/freemux" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">freemux</span>
-        <span class="row-desc">开源信息 · 使用 Claude Desktop 或 Codex 等付费 AI IDE 的开发者，日常简单补全和中等重构仍消耗高级额度。freemux 用 Rust MCP 服务器把付费 IDE 变成路由器，自动将简单任务分给 Gemini CLI、OpenCode 等免费工具，复杂任务留在付费端，终端一条命令完成分发，省去手动切换。</span>
-        <span class="row-tail">2026-12-08</span>
+        <span class="row-name">github.com</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://skillsllm.com/skill/freemux" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">skillsllm.com</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
       </div></a></li>
     </ul>
   </section>
@@ -226,7 +236,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1339 个 →
+        AI + 开发 共 1366 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +328,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4502 个案例 · 178 份生意判断</span>
+    <span>4574 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-25</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

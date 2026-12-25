@@ -1538,3 +1538,47 @@
     artifacts, cutting the rework of discovering damage after the fact and rolling back, and making approval
     points checkable; teams that care about code safety and traceability would choose it when agents execute
     multi-step tasks autonomously.'
+- id: req-full-approving-2026-12-25
+  project_slug: approving
+  level: full
+  reviewed_at: '2026-12-25T03:08:12Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“让写代码的 AI 在隔离环境里干活，关键节点停下来等人批准才能继续”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 Approving 公开仓库的 issue、discussion 与 release 记录，以及官网是否出现部署文档或定价页，以核对审批节点是否被真实团队使用及付费路径。
+  market: ''
+  job: 开发团队在让编码 Agent 修改真实代码库时，需要把 Agent 放进隔离沙箱运行，并在合并、部署等关键节点由人审阅结构化产物后决定是否放行，以完成可追溯的交付。
+  job_en: Development teams running coding agents against real repositories need the agent confined to
+    an isolated sandbox and paused at merge or deploy checkpoints so a human reviews structured artifacts
+    before release, completing an auditable delivery.
+  pain: 公开说明显示 Agent 直接在本地或 CI 中执行命令、改动文件，缺少隔离与审批节点时，错误改动或越权操作会直接落到代码库，事后难以追溯和回滚；这是从产品能力与工作流结构推出的痛点，尚无用户抱怨或事故数据佐证。
+  pain_en: The public description shows agents executing commands and editing files directly in local
+    or CI environments; without isolation and approval checkpoints, wrong or over-reaching changes land
+    in the repository and are hard to trace or roll back. This pain is inferred from product capability
+    and workflow structure, not from user complaints or incident data.
+  current_alternative: 当前常见做法是让 Agent 在本地终端或 CI 中直接运行，靠人工逐条读 diff、git 分支与 PR 评审、以及事后回滚来兜底；公开材料未说明 Approving
+    实际替代了哪一套具体流程。
+  current_alternative_en: The common current practice is running agents directly in a local terminal or
+    CI, relying on manual diff reading, git branches and PR review, and post-hoc rollback as safeguards;
+    public materials do not state which specific workflow Approving replaces.
+  usage_reason: 推断：相较人工逐条读 diff 的旧做法，Approving 把 Agent 限制在 Docker 沙箱内执行，并在关键节点强制暂停、要求人批准结构化产物后才继续，从而把“事后发现错误再回滚”前移为“放行前拦截”，减少审阅与返工负担；缺少用户反馈佐证这一选择动机。
+  usage_reason_en: 'Inference: compared with manually reading every diff, Approving confines the agent
+    to a Docker sandbox and forces a pause at critical nodes until a human approves structured artifacts,
+    moving error detection from post-hoc rollback to pre-release gating and reducing review and rework
+    burden; user feedback supporting this motivation is absent.'

@@ -193,3 +193,55 @@
     puts 100% safe Rust, no external dependencies, fuel and memory budgets, and versioned snapshots in
     one runtime, letting a script pause mid-wait and resume by version, reducing integration and state-restoration
     work; embedded or sandbox developers needing rollback-capable execution would try it.'
+- id: req-full-jillclimb-2026-12-25
+  project_slug: jillclimb
+  level: full
+  reviewed_at: '2026-12-25T03:10:10Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决在宿主进程内安全执行不可信 JavaScript 并保存、恢复版本化状态的需求；公开材料显示旧做法需自行拼接引擎、沙箱与快照逻辑，且缺少资源预算和 panic 边界会危及宿主，痛点具体。
+    evidence_ids:
+    - ev-d6b35574bdedcecb
+    - ev-f167c7ecd3fefd89
+    - ev-66258ae487542582
+  - gate: consensus
+    status: insufficient
+    reason: 仓库约 885 个星标和一篇独立构建评测说明开发者关注与可复现试用，但未披露团队在生产中持续采用、留存或客户案例，关注度不能替代采用证据。
+    evidence_ids:
+    - ev-f8a8a1b0cd68d965
+    - ev-66258ae487542582
+  - gate: model
+    status: insufficient
+    reason: 开源仓库可能通过嵌入授权、托管运行时或支持服务收费，但公开材料未披露定价、买方或商业路径；这是判断而非已验证事实，且不取消价值关结论。
+    evidence_ids:
+    - ev-d6b35574bdedcecb
+    - ev-f8a8a1b0cd68d965
+  - gate: truth
+    status: insufficient
+    reason: 公开材料提到无 unsafe、无外部依赖、燃料与内存预算及版本化快照，并有独立构建与基准评测，但未给出快照恢复的确定性、兼容性边界和可复现交付结果，交付确定性仍缺一环。
+    evidence_ids:
+    - ev-f167c7ecd3fefd89
+    - ev-66258ae487542582
+  next_validation: 追踪 jillclimb 仓库的 README、发布说明与 issue/discussion，核验嵌入方式、版本化快照的恢复行为、资源预算边界及独立基准结果。
+  market: ''
+  job: 在宿主进程内嵌入脚本能力的 Rust 开发者，需要在沙箱中执行不可信 JavaScript，并在脚本等待或中断前后保存、恢复带版本号的运行状态，以完成可复现的脚本执行与回滚。
+  job_en: Rust developers embedding scripting in a host process need to run untrusted JavaScript in a
+    sandbox and save or restore versioned runtime state around waits or interruptions, so script execution
+    can be reproduced and rolled back.
+  pain: 公开材料显示，现有引擎需要额外依赖或 unsafe 代码，且状态快照与恢复需自行实现；在不可信脚本场景中，缺少燃料与内存预算、panic 处理等边界会让宿主进程承担风险。
+  pain_en: Public materials indicate existing engines require extra dependencies or unsafe code, and snapshot/restore
+    must be built separately; for untrusted scripts, missing fuel and memory budgets or panic handling
+    exposes the host process to risk.
+  current_alternative: 开发者通常使用 V8、QuickJS-ng、Boa 或 JavaScriptCore，再自行封装沙箱、资源预算与状态序列化；也有评测者已将这些引擎与 jillclimb
+    做基准对比。
+  current_alternative_en: Developers typically use V8, QuickJS-ng, Boa, or JavaScriptCore and add their
+    own sandboxing, resource budgets, and state serialization; a reviewer has already benchmarked these
+    engines against jillclimb.
+  usage_reason: 推断：相较自行拼接引擎与快照逻辑，jillclimb 把安全 Rust、无外部依赖、燃料与内存预算、版本化快照放在同一运行时中，可减少沙箱封装和状态恢复的集成步骤；需要可暂停、可回滚脚本执行的嵌入式开发者会因此试用。
+  usage_reason_en: 'Inference: compared with assembling an engine and snapshot logic separately, jillclimb
+    combines safe Rust, no external dependencies, fuel and memory budgets, and versioned snapshots in
+    one runtime, reducing sandbox-wrapper and state-restoration integration work; embedded developers
+    needing pause-and-rollback script execution would try it.'

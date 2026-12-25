@@ -40,3 +40,55 @@
   usage_reason_en: 'Inference: compared with learning Studio or outsourcing, users only describe gameplay
     and directly get a runnable game on a phone, skipping scene building and scripting, so non-coders
     wanting to quickly test an idea would try it.'
+- id: req-full-roblox-build-2026-12-25
+  project_slug: roblox-build
+  level: full
+  reviewed_at: '2026-12-25T03:12:00Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决非程序员在手机上把一句玩法描述变成可运行游戏原型的需求，痛点是从想法到可玩作品需学 Studio 与脚本、搭场景，门槛高且手机端缺创作入口；此为工作流结构推理，公开材料仅证实
+      Roblox 是创作与分享 3D 体验的平台。
+    evidence_ids:
+    - ev-72afe3878b6e0a16
+    - ev-5ef3794296fe9715
+  - gate: consensus
+    status: insufficient
+    reason: 现有证据只有 Roblox 平台级介绍与登录页，没有 Roblox Build 的用户评价、使用量或社区讨论，无法判断非程序员是否真的把它当作创作入口；平台级关注度不能归因到该功能。
+    evidence_ids:
+    - ev-72afe3878b6e0a16
+    - ev-69806680ce436077
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露 Roblox Build 的定价或收费方式；推断钱可能来自 Roblox 平台内的虚拟商品分成或订阅，但这是判断而非已验证事实，也未见独立付费路径。
+    evidence_ids:
+    - ev-33ae43076c9226a0
+    - ev-61d830b972fc4c75
+  - gate: truth
+    status: insufficient
+    reason: 生成游戏的可玩性、可编辑程度、发布链路与安全边界均未在公开材料中说明，交付能否稳定发生无法核对；平台级创作叙事不能替代该功能的交付证据。
+    evidence_ids:
+    - ev-72afe3878b6e0a16
+    - ev-5ef3794296fe9715
+  next_validation: 收集 Roblox 官方关于 Roblox Build 的发布说明或帮助文档，核验生成范围、可编辑性与发布流程。
+  market: ''
+  job: 想在手机上做小游戏的普通用户或教师，在只有一句玩法描述、没有编程和建模条件时，把想法变成可直接运行、可分享的 Roblox 游戏原型。
+  job_en: Ordinary users or teachers who want to make a mini-game on a phone, starting from a one-sentence
+    gameplay idea with no coding or modeling setup, and ending with a directly runnable, shareable Roblox
+    game prototype.
+  pain: 公开材料只说明 Roblox 是让数百万人想象、创作并分享 3D 体验的平台，未直接描述用户痛点；结构推理是：非程序员在手机上做 Roblox 游戏需学 Studio 与脚本、搭场景，想法到可玩原型之间门槛高，且手机端缺少创作入口。
+  pain_en: 'Public material only states that Roblox is a platform where millions imagine, create and share
+    3D experiences; the pain is inferred: non-programmers on phones must learn Studio and scripting and
+    build scenes, so the gap between an idea and a playable prototype is high and phone-side creation
+    is missing.'
+  current_alternative: 自己学 Roblox Studio 写脚本并手动搭场景、找开发者外包，或用通用聊天助手生成代码后自行拼装；公开证据未提供这些替代行为的用户反馈。
+  current_alternative_en: Learning Roblox Studio and scripting and building scenes by hand, hiring a developer,
+    or using a general chatbot to generate code and assembling it manually; public evidence gives no user
+    feedback on these alternatives.
+  usage_reason: 推断：相较学 Studio 或外包，用户只需用自然语言描述玩法即可在手机端直接得到可运行游戏，省去搭场景和写脚本两步，因此不会编程但想快速验证玩法的人会在手机场景下选择它；尚无用户反馈证实该动机。
+  usage_reason_en: 'Inference: compared with learning Studio or outsourcing, users describe gameplay in
+    natural language and directly get a runnable game on a phone, skipping scene building and scripting,
+    so non-coders wanting to quickly test an idea would choose it on mobile; no user feedback yet confirms
+    this motive.'

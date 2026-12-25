@@ -433,3 +433,50 @@
   usage_reason_en: 'Inference: rather than iterating on raw prompts, it fixes camera moves and cut points
     into two scenes with ready prompts that creators can adapt before generating, cutting blind retries;
     suited to short-film and ad makers who need stable camera control.'
+- id: req-full-cpp-motion-guide-2026-12-25
+  project_slug: cpp-motion-guide
+  level: full
+  reviewed_at: '2026-12-25T03:08:54Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 AI 视频生成前镜头运动与剪辑点难控制的问题，把规划前置为可复用起点，痛点具体且交付可确定；此为工作流结构推理，公开材料未含用户抱怨。
+    evidence_ids:
+    - ev-40302e52d68bbf13
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星标从 378 增至 457，属关注度信号，未见用户反馈、案例或讨论说明创作者是否真的在生成前使用它。
+    evidence_ids:
+    - ev-40302e52d68bbf13
+    - ev-c774eda7312052bf
+  - gate: model
+    status: insufficient
+    reason: 开源起步项目，公开材料未见定价、付费或商业交付路径，买方与收费方式尚不明确，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-40302e52d68bbf13
+  - gate: truth
+    status: insufficient
+    reason: 规划结果如何衔接具体生成模型、能否稳定产出可控镜头，公开材料未说明，交付确定性仍缺一环。
+    evidence_ids:
+    - ev-40302e52d68bbf13
+  next_validation: 收集该仓库的 README 与 issue/discussion，确认镜头规划如何接入具体 AI 视频生成模型及是否有创作者反馈实际使用。
+  market: ''
+  job: 视频创作者在调用 AI 视频生成模型前，打开这个 C++ 起步项目，用两个场景和 WHITEOUT 提示词先排好镜头运动与剪辑点，再把规划结果交给生成模型出片。
+  job_en: Before calling an AI video generation model, a video creator opens this C++ starter, uses its
+    two scenes and WHITEOUT prompts to lay out camera moves and cut points, then hands that plan to the
+    generation model.
+  pain: 公开材料只说明它把镜头运动与剪辑规划前置，未给出创作者抱怨或失败案例；从工作流结构推断，直接写提示词生成时运镜与剪辑点难以控制，往往要反复生成、挑片、重来，前期缺一个可复用的规划起点。
+  pain_en: Public material only states that it front-loads camera-move and cut planning, with no creator
+    complaints or failure cases; by workflow inference, generating directly from prompts makes camera
+    moves and cut points hard to control, forcing repeated generation and selection, and early planning
+    lacks a reusable starting point.
+  current_alternative: 创作者目前多靠手写提示词在生成工具里反复试错，或用通用剪辑软件手动排镜头；公开材料未提供这些替代做法的用户自述。
+  current_alternative_en: Creators currently hand-write prompts and iterate by trial and error inside
+    generation tools, or manually arrange shots in general editing software; public material offers no
+    user accounts of these alternatives.
+  usage_reason: 推断：相较直接写提示词反复试错，它把镜头运动与剪辑点先固化成两个场景和现成提示词，创作者可在此基础上改规划再生成，减少一轮轮盲试；适合需要稳定控制运镜的短片与广告制作者。
+  usage_reason_en: 'Inference: rather than iterating on raw prompts, it fixes camera moves and cut points
+    into two scenes with ready prompts that creators can adapt before generating, cutting blind retries;
+    suited to short-film and ad makers who need stable camera control.'

@@ -41,3 +41,48 @@
     conversation and create, categorize, and schedule them in Things, removing copy-paste and per-item
     date setting, so users who often generate to-dos in conversation would choose it after meetings or
     chats.'
+- id: req-full-popular-to-do-app-things-now-works-with-chatgpt-and-claude-2026-12-25
+  project_slug: popular-to-do-app-things-now-works-with-chatgpt-and-claude
+  level: full
+  reviewed_at: '2026-12-25T03:11:40Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决待办散落在对话与会议记录中、需手动录入归类的痛点，旧流程明确，结构上成立；但公开材料仅有产品定位描述，缺少用户反馈佐证。
+    evidence_ids:
+    - ev-cfc25383ac96b2fd
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品定位与检索覆盖记录，缺少用户评价、采用数据或使用习惯证据，无法判断用户是否形成持续使用。
+    evidence_ids:
+    - ev-cfc25383ac96b2fd
+    - ev-0c47d5704ffd0d3e
+  - gate: model
+    status: insufficient
+    reason: Things 为付费应用，但接入 ChatGPT/Claude 后是否单独收费、按席位还是订阅计费未披露，买方路径待核验。
+    evidence_ids:
+    - ev-cfc25383ac96b2fd
+  - gate: truth
+    status: insufficient
+    reason: AI 创建任务与调整日程的确认机制、误操作边界未说明，交付确定性待核验。
+    evidence_ids:
+    - ev-cfc25383ac96b2fd
+  next_validation: 收集 Things 官方关于 ChatGPT/Claude 集成的说明文档或更新日志，确认可执行操作范围、用户确认机制与是否单独收费。
+  market: ''
+  job: 个人用户在聊天或整理会议记录时，让 ChatGPT 或 Claude 读取对话内容，把其中的待办、项目归属和日程写入 Things，最终得到一份已归类、已排期的任务清单。
+  job_en: Individual users, while chatting or reviewing meeting notes, have ChatGPT or Claude read the
+    conversation and write to-dos, project assignments, and schedules into Things, ending with a categorized,
+    scheduled task list.
+  pain: 待办散落在聊天、邮件和会议记录中，用户需手动复制、逐条新建并归类到 Things，容易遗漏或拖延；公开材料未提供用户抱怨或反馈，此痛点为工作流结构推理。
+  pain_en: To-dos are scattered across chats, emails, and meeting notes, forcing manual copying, per-item
+    creation, and categorization in Things, which invites omissions and delay; no user complaints or feedback
+    are public, so this pain is a workflow-structure inference.
+  current_alternative: 用户在 Things 中手动新建任务，或先用系统提醒、笔记应用记录，事后再整理归类。
+  current_alternative_en: Users manually create tasks in Things, or jot items in system reminders or note
+    apps and organize them later.
+  usage_reason: 推断：相较手动逐条录入，AI 助手可直接从对话中提取任务并在 Things 中创建、归类和排期，省去复制粘贴与逐项设置日期这一步，因此经常在对话中产生待办的用户会在整理会议或聊天后选择它。
+  usage_reason_en: 'Inference: compared with manual entry, the AI assistant extracts tasks from the conversation
+    and creates, categorizes, and schedules them in Things, removing copy-paste and per-item date setting,
+    so users who often generate to-dos in conversation would choose it after meetings or chats.'

@@ -85,3 +85,50 @@
   usage_reason_en: 'Inference: compared with writing scripts or building cloud agents, it configures tool
     calls and multi-step tasks directly on the Windows desktop, removing the local environment adaptation
     step, so developers and ops teams running repetitive local flows would try it.'
+- id: req-full-toolhouse-ai-2026-12-25
+  project_slug: toolhouse-ai
+  level: full
+  reviewed_at: '2026-12-25T03:12:48Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决跨工具重复操作需人工切换与搬运数据、流程难复用的问题，旧做法是脚本、RPA 或云端代理；这是基于产品定位的工作流结构推理，公开材料未记录用户抱怨，但任务、痛点与交付闭环可还原。
+    evidence_ids:
+    - ev-d66a495044a2180f
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星标数（88 增至 225）这一关注度指标，未见用户评价、客户案例或采用记录，无法判断是否形成使用共识；星标不能解释用户为何选择它。
+    evidence_ids:
+    - ev-d66a495044a2180f
+    - ev-289ea28bd4a0b9d1
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费路径或买方；开源项目可能靠托管服务或企业版收费，这是判断而非已验证事实，无法确认收入来源。
+    evidence_ids:
+    - ev-d66a495044a2180f
+  - gate: truth
+    status: insufficient
+    reason: 未说明支持的工具范围、部署方式与执行结果核对机制，多步任务交付能否确定性发生、安全与人工边界如何划定均无公开依据。
+    evidence_ids:
+    - ev-d66a495044a2180f
+  next_validation: 查看该仓库的 README、部署文档与 issue/discussion，确认其支持的工具范围、Windows 本地部署方式及执行结果核对机制。
+  market: ''
+  job: 开发者和运营团队在 Windows 桌面环境中，把多个工具串成自动化流程，让代理按预设步骤调用工具完成跨系统的重复性操作，最终得到可重复执行的流程或任务结果。
+  job_en: Developers and operations teams on Windows desktops chain multiple tools into an automated flow
+    and let an agent call them in steps to complete repetitive cross-system operations, ending with a
+    repeatable flow or task result.
+  pain: 公开材料只给出产品定位（工具调用、工作流自动化、多步任务执行），未直接记录用户抱怨；结构推理上，跨工具重复操作需要人工逐步切换、搬运数据，流程难复用、出错难追溯，这是该定位所指向的痛点。
+  pain_en: Public material only states the product positioning (tool calling, workflow automation, multi-step
+    execution) and records no user complaints; by structural inference, repetitive cross-tool work requires
+    manual switching and data moving, flows are hard to reuse and errors hard to trace, which is the pain
+    the positioning targets.
+  current_alternative: 旧做法是自行编写脚本、使用 RPA 工具或云端代理平台搭建流程，配置与维护成本较高，且本地 Windows 环境适配需要额外工作。
+  current_alternative_en: The old approach is writing scripts, using RPA tools or cloud agent platforms,
+    which carry high setup and maintenance cost plus extra work to adapt to a local Windows environment.
+  usage_reason: 推断：相较自行写脚本或搭云端代理，它在 Windows 桌面直接配置工具调用与多步任务，省去本地环境适配这一步，因此需要在本机跑重复流程的开发者和运营团队会尝试它；公开材料未提供用户反馈佐证这一动机。
+  usage_reason_en: 'Inference: compared with writing scripts or building cloud agents, it configures tool
+    calls and multi-step tasks directly on the Windows desktop, removing the local environment adaptation
+    step, so developers and ops teams running repetitive local flows would try it; public material offers
+    no user feedback confirming this motive.'

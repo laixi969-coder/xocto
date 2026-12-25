@@ -82,59 +82,59 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-24</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-25</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未列出具体替代品；从仓库自述的定位推断，旧做法是使用 Rust 等语言的内存安全类型系统，再叠加测试、形式化验证工具或人工审查来补足正确性论证（结构推理）。</dd></div>
+      <div><dt>替代了什么</dt><dd>材料未说明 rattle 替代的旧工具、旧流程或人工做法，也未与任何现有语言、验证工具或形式化方法作对比。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
-      <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
+      <div><dt>xOcto 的判断</dt><dd><strong>问题已识别，需求强度未明</strong>
         <p>趋势：大厂开源仓库能在两天内聚集近九千星，说明开发者对 Anthropic 的新工具链有强烈关注。切入：先核清 rattle 替代的是哪一步开发或评测旧流程，再判断能否围绕其输出做垂直的测试、审计或交付服务；目前不宜仅凭热度下注。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较在 Rust 类型系统之外再拼测试与验证工具链，Rattle 把依赖类型与端到端验证内建到语言本身，使开发者不必在语言之外单独维护一套证明流程，就能把正确性论证延伸到可执行字节；需要强正确性保证的系统程序员在编写安全关键代码时会因此选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集 anthropics/rattle 仓库的 README、文档与示例代码，确认其输入、验证动作、交付物及可复现的端到端验证实测结果。</dd></div>
+      <div><dt>使用理由</dt><dd>缺少输入、动作、交付物与替代对象，无法解释用户为何会选择它；星标与分叉只反映关注度，不能作为使用理由。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集 anthropics/rattle 仓库 README、发布说明与文档页，确认其输入、动作、交付物及所替代的旧工作流。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>系统程序员在编写需要内存安全或功能正确性保证的通用程序时，用 Rattle 编写 Rust 风格代码，并借助其依赖类型与端到端验证，把正确性论证一直落到目标处理器上可执行字节的层面，以完成可验证的交付。</p>
-      <p>公开仓库说明其目标是端到端验证通用程序直至目标处理器上的可执行字节，并默认提供内存安全、可扩展到大型系统的功能正确性证明；这对应的是现有语言中安全性与正确性保证往往止步于类型系统或测试、难以覆盖到机器码层面的痛点（结构推理，仓库未给出用户抱怨原文）。</p>
-      <strong>值得试用</strong>
+      <p>公开材料只说明 Anthropic 开源了 rattle，目标是开发高性能、通用且具备强正确性保证、可信代码库较小的程序；但未说明谁在什么工作节点、处理什么输入材料、交付什么产物，具体任务无法还原。</p>
+      <p>材料未披露具体痛点：没有说明现有语言或工具在正确性保证、性能或可信代码库规模上让哪类开发者遇到什么困难，也未说明不采用会失去什么。</p>
+      <strong>值得拆解</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决通用程序端到端正确性验证的需求：仓库自述默认内存安全并可扩展到大型系统的功能正确性证明，痛点是不采用时正确性保证止步于类型系统或测试、难以覆盖到可执行字节；这是基于仓库自述的工作流结构推理，尚无用户抱怨或案例佐证。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较在 Rust 类型系统之外再拼测试与验证工具链，Rattle 把依赖类型与端到端验证内建到语言本身，使开发者不必在语言之外单独维护一套证明流程，就能把正确性论证延伸到可执行字节；需要强正确性保证的系统程序员在编写安全关键代码时会因此选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集 anthropics/rattle 仓库的 README、文档与示例代码，确认其输入、验证动作、交付物及可复现的端到端验证实测结果。</p></div>
+        <div><span class="field-k">公开事实</span><p>候选材料只显示 Anthropic 在 2026-12-17 公开了一个名为 rattle 的开源仓库，并给出星标与分叉数；它接收什么输入、执行什么动作、交付什么结果均未披露，具体工作流和交付仍待核验。</p></div>
+        <div><span class="field-k">工作流推理</span><p>缺少输入、动作、交付物与替代对象，无法解释用户为何会选择它；星标与分叉只反映关注度，不能作为使用理由。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集 anthropics/rattle 仓库 README、发布说明与文档页，确认其输入、动作、交付物及所替代的旧工作流。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">价值</span>
-            <strong>已有支持</strong>
+            <strong>证据不足</strong>
           </div>
-          <p>它解决通用程序端到端正确性验证的需求：仓库自述默认内存安全并可扩展到大型系统的功能正确性证明，痛点是不采用时正确性保证止步于类型系统或测试、难以覆盖到可执行字节；这是基于仓库自述的工作流结构推理，尚无用户抱怨或案例佐证。</p>
+          <p>产品主张帮助用户完成：“候选材料只显示 Anthropic 在 2026-12-17 公开了一个名为 rattle 的开源仓库，并给出星标与分叉数；它接收什么输入、执行什么动作、交付什么结果均未披露，具体工作流和交付仍待核验”。具体痛点强度与不采用代价尚未由用户证据核验。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库 32,473 星显示开发者高度关注，但公开材料没有 issue、讨论或用户反馈，无法判断共识卡在感知、场景还是利益哪一环，关注度也不能证明持续采用。</p>
+          <p>价值闸门未通过，共识闸门未进入。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库未披露定价、付费方或商业交付方式；作为 Anthropic 开源项目，收入可能来自 to B 或 to VC 的生态与战略投入，这是判断而非已验证事实，缺少付费路径证据。</p>
+          <p>价值闸门未通过，模式闸门未进入。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库仅给出目标性描述，未提供可复现的验证示例、部署文档或实测结果，无法核对端到端验证承诺能否确定性交付及其环境假设边界。</p>
+          <p>价值闸门未通过，求真闸门未进入。</p>
         </article>
       </div>
     </details>
@@ -157,7 +157,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-24。未发现仅限该覆盖范围。 · 2026-12-24</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-25。未发现仅限该覆盖范围。 · 2026-12-25</p>
       </div>
     </div>
   </section>
@@ -183,11 +183,6 @@
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://github.com/anthropics/rattle" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">rattle</span>
-        <span class="row-desc">开源信息 · 候选材料只显示 Anthropic 在 2026-12-17 公开了一个名为 rattle 的开源仓库，并给出星标与分叉数；它接收什么输入、执行什么动作、交付什么结果均未披露，具体工作流和交付仍待核验。</span>
-        <span class="row-tail">2026-12-17</span>
-      </div></a></li>
       <li><a href="https://rattle.com/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">rattle.com</span>
         <span class="row-desc">用户痛点</span>
@@ -202,6 +197,11 @@
         <span class="row-name">rattle.com</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://github.com/anthropics/rattle" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">rattle</span>
+        <span class="row-desc">开源信息 · 候选材料只显示 Anthropic 在 2026-12-17 公开了一个名为 rattle 的开源仓库，并给出星标与分叉数；它接收什么输入、执行什么动作、交付什么结果均未披露，具体工作流和交付仍待核验。</span>
+        <span class="row-tail">2026-12-17</span>
       </div></a></li>
       <li><a href="https://www.merriam-webster.com/dictionary/rattle" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">merriam-webster.com</span>
@@ -251,7 +251,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1339 个 →
+        AI + 开发 共 1366 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -343,7 +343,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4502 个案例 · 178 份生意判断</span>
+    <span>4574 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-25</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

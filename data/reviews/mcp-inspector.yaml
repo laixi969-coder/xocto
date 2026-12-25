@@ -39,3 +39,46 @@
   usage_reason: 推断：相较在客户端里试错，它直接连接服务器并列出工具与资源，减少反复试用的步骤，适合开发 MCP 服务器的开发者。
   usage_reason_en: 'Inference: compared with trial and error in a client, it connects directly and lists
     tools and resources, cutting repeated attempts for developers building MCP servers.'
+- id: req-full-mcp-inspector-2026-12-25
+  project_slug: mcp-inspector
+  level: full
+  reviewed_at: '2026-12-25T03:10:34Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 MCP 服务器开发者确认工具与资源是否正确暴露的痛点；任务与交付物（连接结果、工具与资源清单）具体，属工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-1bc7228c6408a1aa
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星数这一关注度指标，没有 issue、讨论或用户反馈说明开发者是否实际用它做能力核对，无法判断采用共识。
+    evidence_ids:
+    - ev-1bc7228c6408a1aa
+  - gate: model
+    status: insufficient
+    reason: 开源调试工具，公开材料未见定价或商业授权说明；付费方可能是个人开发者或团队工具采购，属判断而非已验证事实。
+    evidence_ids:
+    - ev-1bc7228c6408a1aa
+  - gate: truth
+    status: insufficient
+    reason: 未核验其与官方 MCP 检查器的差异，也未确认工具与资源清单在各类服务器上的确定性交付。
+    evidence_ids:
+    - ev-1bc7228c6408a1aa
+  next_validation: 收集该仓库的 issue 与 discussion，确认开发者实际反馈的服务器调试与工具、资源暴露核对场景。
+  market: ''
+  job: 开发 MCP 服务器的开发者在调试阶段连接服务器，处理其暴露的工具与资源清单，完成连接与能力核对。
+  job_en: Developers building MCP servers connect to the server during debugging, handle the tools and
+    resources it exposes, and complete connection and capability checks.
+  pain: 公开材料显示服务器开发后需确认工具与资源是否正确暴露，缺少直接检查手段时只能靠日志或在客户端里逐个试错（结构推理）。
+  pain_en: Public material shows developers must confirm tools and resources are exposed correctly after
+    building a server; without direct inspection they rely on logs or trial and error in a client (structural
+    inference).
+  current_alternative: 在 AI 客户端里逐个试用工具，或查看服务器日志排查暴露问题。
+  current_alternative_en: Trying tools one by one in an AI client or reading server logs to troubleshoot
+    exposure issues.
+  usage_reason: 推断：相较在客户端里逐个试工具或翻日志，它直接连接服务器并列出工具与资源清单，把“是否暴露正确”变成一次可核对的列表，减少反复试用的步骤，适合开发 MCP 服务器的开发者。
+  usage_reason_en: 'Inference: instead of trying tools one by one in a client or reading logs, it connects
+    directly and lists tools and resources, turning ''is it exposed correctly'' into one checkable list
+    and cutting repeated attempts for developers building MCP servers.'

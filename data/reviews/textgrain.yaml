@@ -198,3 +198,54 @@
     cost table using the same tokenizer, block structure and key, enabling programmatic provenance verification
     and reducing reviewers'' per-document judgment burden; content platforms and model deployers would
     choose it when auditable provenance marks are required.'
+- id: req-full-textgrain-2026-12-25
+  project_slug: textgrain
+  level: full
+  reviewed_at: '2026-12-25T03:12:42Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决模型生成文本来源难核验的问题，痛点在于平台审核和机构合规缺少可复现的技术标记；技术报告已给出嵌入与检测的基本路径，属于工作流结构推理。
+    evidence_ids:
+    - ev-039b364c82277e14
+    - ev-751a60b3608b12a1
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有技术报告与论文，没有平台采用、客户案例或持续使用证据；免费去水印工具的存在说明对抗压力，但不能证明共识已形成。
+    evidence_ids:
+    - ev-a89bf52eb43a81c9
+    - ev-751a60b3608b12a1
+  - gate: model
+    status: insufficient
+    reason: 公开材料未说明谁付费、按什么计价或由哪类机构采购；可能的买方是内容平台、模型部署方和合规机构，但这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-039b364c82277e14
+  - gate: truth
+    status: insufficient
+    reason: 参考实现能否在真实生成流程中稳定嵌入、检测误判率如何、是否跨模型兼容，公开材料均未给出；交付确定性尚未核验。
+    evidence_ids:
+    - ev-039b364c82277e14
+    - ev-751a60b3608b12a1
+  next_validation: 收集 textGrain 仓库的 README、issue 或讨论，确认检测流程、误判率、跨模型兼容性及是否有平台或机构部署案例。
+  market: ''
+  job: 模型部署团队在生成文本时嵌入可检测的来源水印，内容平台审核人员或来源核验人员在发布、审核环节处理模型生成文本时，判断文本是否带有该水印并核验来源。
+  job_en: Model deployment teams embed a detectable provenance watermark during text generation, and content-platform
+    reviewers or provenance verifiers process model-generated text at publishing or review time to determine
+    whether it carries that watermark and verify its source.
+  pain: 模型生成文本与人工文本难以区分，平台和机构缺少可复现的技术手段核验来源；仅靠人工判断或事后声明，无法在审核环节稳定识别。公开材料还显示存在专门去除 ChatGPT 水印的免费工具，说明来源标记本身面临被清除的对抗压力。
+  pain_en: Model-generated and human-written text are hard to distinguish, and platforms and institutions
+    lack a reproducible technical way to verify provenance; manual judgment or after-the-fact declarations
+    cannot reliably identify it during review. Public material also shows free tools dedicated to removing
+    ChatGPT watermarks, indicating that provenance marks face adversarial removal pressure.
+  current_alternative: 当前替代包括平台人工审核、发布方自我声明、第三方 AI 文本检测器，以及各模型厂商各自的水印方案；这些方式在可复现性和跨模型核验上存在缺口。
+  current_alternative_en: Current alternatives include manual platform review, publisher self-declarations,
+    third-party AI-text detectors and vendor-specific watermarking schemes; these leave gaps in reproducibility
+    and cross-model verification.
+  usage_reason: 推断：相较人工审核或事后声明，textGrain 在生成阶段按熵校准嵌入水印，检测端用同一分词器、上下文窗口和密钥伪随机构造重建分区与代价表，使下游可以用检测程序核验来源，减少审核人员逐篇判断的负担；内容平台和模型部署方在需要可审计来源标记时会选择它。
+  usage_reason_en: 'Inference: compared with manual review or after-the-fact declarations, textGrain embeds
+    an entropy-calibrated watermark during generation, and the detector reconstructs the partition and
+    cost table using the same tokenizer, context window and keyed pseudorandom construction, so downstream
+    detection can verify provenance and reduce reviewers'' per-document judgment burden; content platforms
+    and model deployers would choose it when auditable provenance marks are required.'

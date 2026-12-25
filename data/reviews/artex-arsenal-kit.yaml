@@ -139,3 +139,52 @@
     into a single install action, removing item-by-item configuration and per-OS adaptation, so engineers
     who need a consistent ARTEX environment quickly would choose it; no public user feedback yet confirms
     this motive.'
+- id: req-full-artex-arsenal-kit-2026-12-25
+  project_slug: artex-arsenal-kit
+  level: full
+  reviewed_at: '2026-12-25T03:08:16Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决自托管 ARTEX 部署时工具、规则与隐蔽参数需逐项手工配置、跨平台安装繁琐的需求；公开材料显示套件以成套配置加安装器交付，属工作流结构推理，尚无用户痛点反馈。
+    evidence_ids:
+    - ev-77c02aa54fbbf54a
+    - ev-3d03038b0d77bc67
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星数由 450 增至 728 仅反映关注度，缺少 issue、讨论或用户反馈证明套件被实际安装并留在工作流中。
+    evidence_ids:
+    - ev-77c02aa54fbbf54a
+    - ev-3d03038b0d77bc67
+  - gate: model
+    status: insufficient
+    reason: 作为 ARTEX 的配套开源套件，公开材料未披露定价或付费路径；推断其价值依附于主项目，属判断而非已验证事实。
+    evidence_ids:
+    - ev-77c02aa54fbbf54a
+  - gate: truth
+    status: challenged
+    reason: 套件含隐蔽配置与加固规则，公开材料未说明授权使用边界与人工确认环节，交付效果也未经实测核验。
+    evidence_ids:
+    - ev-77c02aa54fbbf54a
+  next_validation: 收集 artex-arsenal-kit 仓库的 issue、discussion 与 README 部署文档，核验安装器实际可用性、隐蔽配置的授权约束及用户使用反馈。
+  market: ''
+  job: 安全工程师在自托管 ARTEX 渗透测试系统时，需要把技能、自定义工具、MCP 预设、加固规则与隐蔽配置装到 Windows、macOS 或 Linux 主机上，并让系统按统一配置运行。
+  job_en: Security engineers running a self-hosted ARTEX penetration-testing system need to install skills,
+    custom tools, MCP presets, hardening rules and stealth profiles on Windows, macOS or Linux hosts so
+    the system runs on a consistent configuration.
+  pain: 公开材料只说明套件打包了这些组件，未给出用户抱怨；从工作流结构推断，逐项安装依赖、手写工具与规则配置、为三种系统分别适配安装步骤，是部署阶段的主要负担，配置不一致还会让测试结果难以复现。
+  pain_en: Public material only states the kit bundles these components and gives no user complaints;
+    by workflow inference, installing dependencies one by one, hand-writing tool and rule configs and
+    adapting install steps per OS are the main deployment burden, and inconsistent configs make test results
+    hard to reproduce.
+  current_alternative: 按 ARTEX 文档手工安装依赖、逐个配置工具与规则，或自行编写安装脚本；公开材料未提供其他现成替代品的对比。
+  current_alternative_en: Installing dependencies manually per ARTEX documentation, configuring tools
+    and rules one by one, or writing one's own install scripts; public material offers no comparison with
+    other ready-made alternatives.
+  usage_reason: 推断：套件把技能、工具、预设、加固规则与跨平台安装器打包成一次安装即可获得的成套配置，省去逐项手工配置和分系统适配的步骤，因此需要快速、可重复地搭起 ARTEX 环境的安全工程师会选用它；公开材料尚无用户反馈证实这一点。
+  usage_reason_en: 'Inference: the kit bundles skills, tools, presets, hardening rules and a cross-platform
+    installer into one install, removing item-by-item manual configuration and per-OS adaptation, so security
+    engineers who need to stand up an ARTEX environment quickly and repeatably would choose it; no public
+    user feedback confirms this yet.'

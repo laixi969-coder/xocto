@@ -128,3 +128,51 @@
   usage_reason_en: 'Inference: real-app''s live map centrally marks working agents and those awaiting
     human input, so developers can locate blockers without scanning every session and reply from a phone.
     It suits developers running several agents who need to handle confirmations while away from the computer.'
+- id: req-full-real-app-2026-12-25
+  project_slug: real-app
+  level: full
+  reviewed_at: '2026-12-25T03:11:54Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多代理并行时难以判断谁在工作、谁等待人工确认的痛点，旧做法是逐个翻看终端会话；产品以实时地图集中标出阻塞点并支持跨设备回复，交付闭环可确定。此为工作流结构推理，公开材料尚无用户反馈。
+    evidence_ids:
+    - ev-b35e0d9f5fc16f77
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料仅有仓库星标从 40 增至 43 的关注度信号，缺少用户评价、采用案例或讨论，无法判断开发者是否形成持续使用；星标不能解释使用动机。
+    evidence_ids:
+    - ev-b35e0d9f5fc16f77
+    - ev-1d2653c10928f9a5
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价页、商业主体或付费路径，收入可能来自 to C 开发者订阅或 to B 团队授权，但这是判断而非已验证事实；缺少付费证据只降低把握，不否定需求。
+    evidence_ids:
+    - ev-b35e0d9f5fc16f77
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明代理权限边界、人工确认机制、跨设备同步的可靠性及安全边界，承诺能否确定性交付尚不清楚；需部署文档或 issue 佐证。
+    evidence_ids:
+    - ev-b35e0d9f5fc16f77
+  next_validation: 收集该仓库的 issue 与 discussion，确认开发者是否实际报告多代理阻塞、跨设备回复等使用场景及权限与同步问题。
+  market: ''
+  job: 开发者在同一台机器上并行运行多个 Claude Code 或 Codex 编码代理时，需要判断哪些代理正在工作、哪些卡住等待人工确认，并从 Mac、Windows 或 iPhone 及时回复这些请求，让多个任务继续推进。
+  job_en: Developers running several Claude Code or Codex coding agents in parallel need to see which
+    agents are working and which are blocked awaiting human input, then reply from a Mac, Windows PC or
+    iPhone so the tasks keep moving.
+  pain: 公开材料显示产品面向“并排运行代理、用实时地图标出谁在工作、谁需要你”的场景，据此推断：多代理并行时开发者要在多个终端或会话间来回切换，容易漏掉等待确认的代理，任务因此停摆；这一痛点来自工作流结构推理，尚无用户反馈佐证。
+  pain_en: The public description targets running agents side by side with a live map showing who is working
+    and who needs you; inferred from that workflow, developers juggling several terminals or sessions
+    can miss an agent awaiting confirmation and stall the task. This is structural inference, not user-reported
+    evidence.
+  current_alternative: 开发者通常手动管理多个终端窗口或会话标签，逐个查看输出并回复；离开电脑时无法处理确认请求，只能等回到机器前。
+  current_alternative_en: Developers typically manage multiple terminal windows or session tabs manually,
+    checking output and replying one by one, and cannot handle confirmation requests while away from the
+    machine.
+  usage_reason: 推断：相较逐个翻看终端会话，real-app 用实时地图集中标出正在工作和等待人工回应的代理，开发者无需扫描每个会话就能定位阻塞点，并可从手机直接回复，因此适合同时运行多个代理、需要离开电脑仍能处理确认请求的开发者。
+  usage_reason_en: 'Inference: instead of scanning each terminal session, real-app''s live map centrally
+    marks working agents and those awaiting human input, so developers can locate blockers without checking
+    every session and reply from a phone. It suits developers running several agents who need to handle
+    confirmations while away from the computer.'

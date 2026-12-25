@@ -86,3 +86,51 @@
     Notes reading, search and writing as CLI and agent-callable interfaces, removing the step of moving
     notes item by item, so heavy Apple Notes users relying on agents to organize material would choose
     it.'
+- id: req-full-notesctl-2026-12-25
+  project_slug: notesctl
+  level: full
+  reviewed_at: '2026-12-25T03:10:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决代理无法直接访问 Apple Notes 的需求，痛点在于手动复制粘贴和逐条查找，批量整理负担重；这是基于产品定位与任务结构的推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-bec5d2b67ae8025b
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星标从 50 增至 56 的关注度变化，没有用户反馈、issue 讨论或持续使用数据，尚不能判断是否形成使用共识。
+    evidence_ids:
+    - ev-bec5d2b67ae8025b
+    - ev-82f623d463ad2e9b
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或商业化路径；推断可能通过托管服务或团队部署收费，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-bec5d2b67ae8025b
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明写入权限范围、并发写入冲突处理与数据安全边界，承诺能否确定性交付尚无法核对。
+    evidence_ids:
+    - ev-bec5d2b67ae8025b
+  next_validation: 收集 notesctl 仓库的 issue 或 discussion，以核验实际使用中的权限范围、写入冲突处理与采用情况。
+  market: ''
+  job: 使用 Apple Notes 的重度个人用户或知识工作者，在让 Claude、Codex 等 AI 代理整理、检索或批量更新资料时，需要从笔记库中读取、搜索并写入笔记，而不必手动打开应用逐条操作。
+  job_en: Heavy Apple Notes users or knowledge workers who ask AI agents such as Claude or Codex to organize,
+    search or batch-update material need to read, search and write notes in their library without manually
+    opening the app item by item.
+  pain: 公开材料显示 Apple Notes 只能通过应用界面操作，代理无法直接访问；用户只能手动复制粘贴或逐条查找，批量整理与更新负担重。这是从产品定位与任务结构作出的推断，尚无用户抱怨或反馈佐证。
+  pain_en: Public material shows Apple Notes is only operable through the app UI and agents cannot access
+    it directly; users must copy-paste or search item by item, making batch organization and updates burdensome.
+    This is inferred from the product positioning and task structure, with no user complaints or feedback
+    yet.
+  current_alternative: 手动在 Apple Notes 中搜索、复制粘贴，或自行编写通用自动化脚本对接笔记数据。
+  current_alternative_en: Manually searching and copy-pasting in Apple Notes, or writing general automation
+    scripts to connect to the notes data.
+  usage_reason: 推断：相较手动复制粘贴或自写脚本，notesctl 把 Apple Notes 的读取、搜索和写入暴露为命令行与 MCP 接口，代理可直接调用，省去用户逐条搬运笔记的步骤；因此重度使用
+    Apple Notes 且依赖代理整理资料的用户会在批量检索或更新时选择它。
+  usage_reason_en: 'Inference: compared with manual copy-paste or custom scripts, notesctl exposes Apple
+    Notes reading, search and writing as CLI and MCP interfaces that agents can call directly, removing
+    the step of moving notes item by item; heavy Apple Notes users relying on agents to organize material
+    would therefore choose it for batch retrieval or updates.'

@@ -580,3 +580,55 @@
     input directly into a single Markdown file with timestamps, key moments, and screenshots, removing
     multi-step manual assembly and format stitching; engineers who need to feed video content into agent
     pipelines would therefore choose it when processing meeting recordings or tutorial videos.'
+- id: req-full-video-to-markdown-2026-12-25
+  project_slug: video-to-markdown
+  level: full
+  reviewed_at: '2026-12-25T03:13:00Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是把视频材料转成 agent 可读 Markdown 的需求，痛点是视频无法直接进入 agent 工作流、需人工转录截图拼接；公开说明支持输入、动作与交付闭环，属工作流结构推理，尚无用户抱怨或采用数据。
+    evidence_ids:
+    - ev-6cce315d58076539
+    - ev-7ed69d8693a57028
+  - gate: consensus
+    status: supported
+    reason: 公开仓库显示 526 至 838 个 star，说明开发者社区持续关注该工具；但 star 只代表关注度，不能证明目标用户已将其长期留在工作流，公开材料缺少 issue、讨论或使用反馈。
+    evidence_ids:
+    - ev-6cce315d58076539
+    - ev-7ed69d8693a57028
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或收入路径；开源无账号模式可能由开发者自用或企业内嵌，但这是判断而非已验证事实，缺少付费与单位经济证据。
+    evidence_ids:
+    - ev-6cce315d58076539
+  - gate: truth
+    status: insufficient
+    reason: 公开说明承诺输出带时间戳转录、关键片段和截图，但缺少可复现的部署文档、输出样例或 issue 记录来核验交付稳定性、准确率及人工与安全边界。
+    evidence_ids:
+    - ev-6cce315d58076539
+    - ev-7ed69d8693a57028
+  next_validation: 追踪该开源仓库的 issue、discussion 与 README 更新，收集真实部署场景、输出样例和用户反馈，以核验交付稳定性与持续使用。
+  market: ''
+  job: 搭建 AI agent 视频管线的工程师，在需要让 agent 读取 YouTube 会议录像、Loom 录屏或本地 MP4 教程内容时，把视频转成带时间戳的转录文本、关键片段和截图组成的
+    Markdown 文件，供 agent 直接消费。
+  job_en: Engineers building AI agent video pipelines need to turn YouTube meeting recordings, Loom captures,
+    or local MP4 tutorials into a Markdown file with timestamped transcripts, key moments, and screenshots
+    so the agent can consume it directly.
+  pain: 视频内容无法被 agent 直接读取，工程师需要先获得可检索、可引用的文本与画面证据；公开材料未提供用户抱怨或频率数据，但任务本身要求把非文本媒体转成结构化输入，否则 agent 无法处理视频材料。
+  pain_en: Video content cannot be read directly by agents, so engineers need retrievable, citable text
+    and visual evidence first. Public materials do not provide user complaints or frequency data, but
+    the task itself requires converting non-text media into structured input; otherwise the agent cannot
+    process video material.
+  current_alternative: 公开材料未说明用户当前的具体替代流程；从任务结构推断，常见旧做法是手动转录、复制字幕、截图并拼接成文本，或分别调用转录与截图工具再人工整理。
+  current_alternative_en: Public materials do not describe the current alternative workflow. Inferred
+    from the task structure, common old approaches are manual transcription, copying subtitles, taking
+    screenshots and assembling text, or calling separate transcription and screenshot tools and then organizing
+    the output by hand.
+  usage_reason: 推断：相较手动转录、截图和拼接，该工具把转录、关键片段标记和截图合并为一次 Markdown 输出，减少多工具切换与人工整理步骤；需要把视频作为 agent 输入且希望保留时间戳与画面证据的工程师会在这种场景选择它。
+  usage_reason_en: 'Inference: compared with manual transcription, screenshots, and assembly, the tool
+    combines transcription, key-moment marking, and screenshots into one Markdown output, reducing tool
+    switching and manual organization. Engineers who need video as agent input and want timestamps and
+    visual evidence preserved would choose it in this scenario.'

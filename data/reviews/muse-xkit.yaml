@@ -544,3 +544,51 @@
     the toolkit returns posts, comments, and trend lists directly using only the Python standard library
     with no login or key, removing the credential-application and maintenance step, so agent developers
     needing quick X data access would choose it for prototypes or lightweight monitoring.'
+- id: req-full-muse-xkit-2026-12-25
+  project_slug: muse-xkit
+  level: full
+  reviewed_at: '2026-12-25T03:10:47Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 AI agent 开发者读取 X 帖文、评论与热搜的需求，痛点是申请 API 密钥、维护 Cookie 与适配接口版本的摩擦；仓库公开说明免密钥、免 Cookie、仅标准库即可抓取五种语言数据，交付物是可直接嵌入管线的读取模块，属工作流结构推理，尚无用户抱怨或采用证据。
+    evidence_ids:
+    - ev-4c6f04b8dd1b082f
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库显示 673 个收藏，说明开发者社区已注意到该项目，但收藏只反映关注度，缺少 issue、discussion 或使用反馈证明目标用户持续将其留在工作流中。
+    evidence_ids:
+    - ev-4c6f04b8dd1b082f
+  - gate: model
+    status: insufficient
+    reason: 项目以免费开源形式发布，公开材料未见定价、付费主体或单位经济；可能的付费方是需托管或 SLA 的 to B 开发者，但这是判断而非已验证事实，属模式缺口而非需求不存在。
+    evidence_ids:
+    - ev-4c6f04b8dd1b082f
+  - gate: truth
+    status: insufficient
+    reason: 仓库自述免密钥抓取 X 数据，但公开材料缺少可复现的抓取结果、限流与封禁处理说明及合规边界，交付能否稳定发生尚未核验。
+    evidence_ids:
+    - ev-4c6f04b8dd1b082f
+  next_validation: 追踪 muse-xkit 仓库的 issue 与 discussion，确认开发者实际部署场景、抓取稳定性反馈及是否出现付费或托管需求。
+  market: ''
+  job: AI agent 开发者在搭建需要读取 X 帖文、评论或热搜的 agent 时，把 muse-xkit 作为数据读取模块接入管线，在无 API 密钥和 Cookie 的条件下完成多语言帖文与趋势抓取。
+  job_en: AI agent developers building agents that need X posts, comments or trends plug muse-xkit into
+    their pipeline as a data-reading module, fetching multilingual posts and trend lists without API keys
+    or cookies.
+  pain: 公开仓库说明该工具主打免 API 密钥、免 Cookie、仅用 Python 标准库，这对应开发者申请凭证、维护登录态与适配接口版本的实际摩擦；但公开材料未记录用户抱怨、发生频率或不采用的具体代价，痛点强度属工作流结构推理。
+  pain_en: The repository positions the tool as key-free, cookie-free and stdlib-only, which maps to real
+    friction in obtaining credentials, maintaining login state and adapting to API versions; however,
+    public materials record no user complaints, frequency or cost of not adopting, so pain intensity is
+    a workflow-structure inference.
+  current_alternative: 公开材料未直接描述旧做法；按任务结构推断，开发者通常使用 X 官方 API（需申请密钥与配额）、带 Cookie 的抓取脚本或第三方数据服务，并自行维护凭证与接口适配。
+  current_alternative_en: Public materials do not describe the prior approach directly; by task structure,
+    developers typically use the official X API (keys and quotas), cookie-based scrapers or third-party
+    data services, maintaining credentials and interface adapters themselves.
+  usage_reason: 推断：相较申请官方 API 密钥或维护 Cookie 脚本，该工具以标准库直接抓取五种语言的帖文与趋势，省去凭证申请与登录态维护这一步，因此需要快速给 agent 接入 X
+    数据的开发者在原型或轻量监控场景下会选择它；公开材料尚无用户反馈证实该动机。
+  usage_reason_en: 'Inference: compared with applying for official API keys or maintaining cookie scripts,
+    the tool fetches posts and trends in five languages using only the standard library, removing the
+    credential-application and login-state maintenance step, so developers needing quick X data for agents
+    would choose it in prototyping or light monitoring; no public user feedback yet confirms this motive.'

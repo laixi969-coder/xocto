@@ -43,3 +43,55 @@
     command and exposes an OpenAI-compatible API directly; this release also fixes tool-call errors and
     cache loss, reducing compatibility debugging and repeated inference. Inference: teams with data-compliance
     needs that run coding agents locally would choose it for this reason.'
+- id: req-full-ollama-ollama-v04026-2026-12-25
+  project_slug: ollama-ollama-v04026
+  level: full
+  reviewed_at: '2026-12-25T03:11:01Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者在本地运行开源模型并接入编码代理的需求，痛点是工具调用报错、编辑回复后缓存丢失和安装失败导致环境不可用，属具体工作流中的刚性障碍；此为基于版本说明与产品能力的工作流结构推理，非用户采用数据。
+    evidence_ids:
+    - ev-69000980961a74a4
+    - ev-db326822a5f8d492
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有官网产品说明与版本更新条目，没有可归因到该版本的下载量、使用规模或采用变化，无法判断共识强度；官网自述的“最私密可靠”属宣传语而非采用证据。
+    evidence_ids:
+    - ev-db326822a5f8d492
+    - ev-bfa3fbdc1bb24298
+  - gate: model
+    status: insufficient
+    reason: 官网说明本地运行免费开源，同时提供 :cloud 云端模型，暗示云端推理可能收费，但公开材料未披露价格或付费路径，收入来自云端用量还是企业支持属推断而非已验证事实。
+    evidence_ids:
+    - ev-69000980961a74a4
+    - ev-bfa3fbdc1bb24298
+  - gate: truth
+    status: supported
+    reason: 版本说明逐条列出可核对的修复项（工具调用空参数、提示缓存保留、流式输出、macOS 安装脚本），交付物是可运行的本地推理服务，承诺可复现；但缺少独立复现与长期使用证据。
+    evidence_ids:
+    - ev-69000980961a74a4
+    - ev-bfa3fbdc1bb24298
+  next_validation: 追踪 Ollama 官方定价或云端模型计费页面，以及 公开代码仓库 仓库中关于 :cloud 用量与商业支持的公开 issue/discussion，以核验付费路径。
+  market: ''
+  job: 开发者在本地或私有环境中，用 Ollama 拉取并启动开源模型，再通过 OpenAI 兼容接口把 Claude Code 等编码代理接到本地模型上，完成代码生成与工具调用任务。
+  job_en: Developers pull and start open-source models locally or in private environments with Ollama,
+    then connect coding agents such as Claude Code to the local model through an OpenAI-compatible API
+    to complete code generation and tool-calling tasks.
+  pain: 公开版本说明显示，本地模型接入编码代理时会出现工具调用参数为空即报错、编辑回复后提示缓存丢失导致重复推理、长回复流式输出慢，以及 macOS 安装脚本失败后服务无法启动等问题，直接让本地编码代理工作流中断。
+  pain_en: The public release notes show that connecting local models to coding agents triggers errors
+    on empty tool-call arguments, prompt-cache loss after editing a reply that forces recomputation, slow
+    streaming of long responses, and a macOS install script that fails to launch the service, each breaking
+    the local coding-agent workflow.
+  current_alternative: 开发者自行用 llama.cpp、vLLM 等推理框架搭建服务并手写 OpenAI 兼容层，或直接调用云端模型 API 以绕开本地部署。
+  current_alternative_en: Developers build services themselves on inference frameworks such as llama.cpp
+    or vLLM with hand-written OpenAI-compatible layers, or call cloud model APIs directly to avoid local
+    deployment.
+  usage_reason: 相较自行搭建推理服务，Ollama 用安装一个应用、拉取模型的方式直接暴露 OpenAI 兼容接口，本次版本又修复了工具调用报错、编辑回复后的缓存丢失和 macOS 启动失败，减少了开发者排查兼容性与重复推理的步骤；推断有数据合规要求、需在本地跑编码代理的团队会因此选择它。
+  usage_reason_en: 'Compared with building an inference service by hand, Ollama installs as one app, pulls
+    a model, and exposes an OpenAI-compatible API directly; this release also fixes tool-call errors,
+    cache loss after editing a reply, and macOS launch failures, cutting compatibility debugging and repeated
+    inference. Inference: teams with data-compliance needs that run coding agents locally would choose
+    it for this reason.'

@@ -82,3 +82,46 @@
   usage_reason_en: 'Inference: compared with keyword search, Haystack AI lets users describe what they
     need in plain language, reducing the need to recall file names and open files one by one, so users
     with large local collections who cannot easily upload to the cloud would try it.'
+- id: req-full-haystack-ai-2026-12-25
+  project_slug: haystack-ai
+  level: full
+  reviewed_at: '2026-12-25T03:09:59Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开证据全部指向求职匹配、军事物流零件检索和新闻播放三个同名无关产品，没有任何材料说明本地文档与邮件检索的任务、痛点或交付方式，连需求与痛点都无法写出。
+    evidence_ids:
+    - ev-61cc379333d47410
+    - ev-28c963554391399d
+    - ev-7e4e0f523f96c33f
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 定位 Haystack AI 桌面搜索产品的官方页面或仓库，收集其索引范围、隐私说明与可复现实测结果。
+  market: ''
+  job: 个人用户在本地文档和邮件中查找信息时，用自然语言查询已索引材料，以找到相关文件或邮件。
+  job_en: Individual users searching local documents and email use plain-language queries over indexed
+    material to find relevant files or messages.
+  pain: 公开材料未提供任何关于本地文件或邮件检索痛点的用户证据；现有证据全部指向求职匹配、军事物流零件检索和新闻播放三个同名产品，无法确认该产品对应的痛点。
+  pain_en: No public evidence describes pain around local document or email search; all cited evidence
+    points to three unrelated same-name products (job matching, military logistics parts search, news
+    streaming), so the pain for this product cannot be confirmed.
+  current_alternative: 公开材料未说明该产品用户当前如何查找本地文件或邮件；系统搜索、邮件客户端搜索或手动翻找文件夹仅为常见做法，并非来自该项目证据。
+  current_alternative_en: Public material does not state how this product's users currently search local
+    files or email; system search, email-client search, or manual folder browsing are common practices
+    but are not supported by this project's evidence.
+  usage_reason: 无法判断。所有证据均属于同名但无关的产品，没有任何材料说明 Haystack AI 通过什么具体动作减少哪一步查找负担，因此无法解释用户为何会选择它。
+  usage_reason_en: Cannot be determined. All evidence belongs to unrelated same-name products, and no
+    material explains what specific action Haystack AI takes to reduce a search step, so why users would
+    choose it cannot be explained.

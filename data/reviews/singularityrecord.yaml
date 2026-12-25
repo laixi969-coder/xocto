@@ -82,3 +82,52 @@
   usage_reason_en: 'Inference: the site consolidates records from about 170 sources in one place, removing
     the step of checking each source; however, the material does not say whether it filters by a user''s
     dependencies or assesses impact, so whether it replaces manual triage is unclear.'
+- id: req-full-singularityrecord-2026-12-25
+  project_slug: singularityrecord
+  level: full
+  reviewed_at: '2026-12-25T03:12:17Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决安全与运维人员跟踪 AI 服务中断、泄露、CVE 与能力变化的需求；公开事实仅说明该站从约 170 个来源记录这些事件，据此推断人工逐站巡检耗时且易漏报，属工作流结构推理而非用户采用证据。
+    evidence_ids:
+    - ev-514b5e8a6c66d0a9
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有站点自述从约 170 个来源记录事件，未见安全团队持续使用、订阅或将其纳入监控流程的证据；中文生态检索也未发现相关讨论。
+    evidence_ids:
+    - ev-514b5e8a6c66d0a9
+    - ev-082b8fb33a215e51
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、订阅方式或企业采购路径；可能的付费方是企业安全与运维团队或安全情报订阅者，但这是推断，不是已验证事实。
+    evidence_ids:
+    - ev-514b5e8a6c66d0a9
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明 AI 如何筛选、去重或分级记录，也未说明交付是原始链接列表还是带影响判断的简报，承诺能否确定性交付无法核对。
+    evidence_ids:
+    - ev-514b5e8a6c66d0a9
+  next_validation: 追踪 singularityrecord.com 的公开页面，确认是否提供订阅/定价、按依赖过滤或影响分级说明，以及是否公开示例条目或告警交付形式。
+  market: ''
+  job: 安全与运维人员在评估或运行依赖第三方 AI 服务（模型 API、托管推理、AI 平台）的系统时，需要持续掌握这些服务的中断、数据泄露、CVE 与能力变化，并判断是否波及自身系统。
+  job_en: Security and operations staff running systems that depend on third-party AI services (model
+    APIs, hosted inference, AI platforms) need to keep track of outages, breaches, CVEs and capability
+    changes affecting those services and decide whether their own systems are impacted.
+  pain: 公开材料只说明该站从约 170 个来源记录 AI 中断、泄露、CVE 与能力变化；据此推断，这些公告分散在厂商状态页、安全公告与社区渠道，逐处巡检耗时且容易漏掉与自身依赖相关的条目，影响判断也慢。
+  pain_en: Public material only states the site logs AI outages, breaches, CVEs and capability changes
+    from about 170 sources; inferred from this, such advisories are scattered across vendor status pages,
+    security advisories and community channels, so checking each one is slow, risks missing items tied
+    to one's own dependencies, and delays impact assessment.
+  current_alternative: 推断：目前多靠人工订阅厂商状态页、安全公告邮件列表和社区讨论，再自行汇总成清单；材料未给出用户实际采用的替代行为证据。
+  current_alternative_en: 'Inferred: today this is typically done by manually following vendor status
+    pages, security mailing lists and community discussions, then compiling a list by hand; the material
+    provides no evidence of actual user workarounds.'
+  usage_reason: 推断：该站把约 170 个来源的记录集中到一处，用户可省去逐站巡检这一步；但材料未说明是否按用户依赖过滤、去重或给出影响分级，因此它能否替代人工整理仍不明确，只有需要快速扫一遍
+    AI 服务风险动态的安全与运维人员才可能因此选择它。
+  usage_reason_en: 'Inferred: the site consolidates records from about 170 sources in one place, removing
+    the step of checking each source; however, the material does not say whether it filters by a user''s
+    dependencies, deduplicates or grades impact, so whether it replaces manual triage is unclear, and
+    only security/ops staff who need a quick sweep of AI service risk news would likely choose it.'

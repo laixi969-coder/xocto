@@ -83,3 +83,50 @@
   usage_reason_en: 'Inference: the project turns prompts and still images directly into short clips, letting
     users review a motion draft before deciding on refinement and skipping manual image stitching; creators
     needing fast drafts would try it.'
+- id: req-full-ai-video-generator-3-2026-12-25
+  project_slug: ai-video-generator-3
+  level: full
+  reviewed_at: '2026-12-25T03:07:55Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决从静图快速得到可审阅视频草稿的需求，痛点是手工拼接静图做动态预览成本高；公开材料仅给出功能描述，旧流程与不采用后果属工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-2d1a1a723505163f
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从136增至137只反映关注度，公开材料没有用户评价、issue 讨论或持续使用证据，无法判断创作者是否真的把它放进草稿流程。
+    evidence_ids:
+    - ev-2d1a1a723505163f
+    - ev-de61fffb7afdcc11
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未披露定价或付费路径，买方可能是内容团队、营销机构或开发者自建，这属于推断而非已验证事实；中文生态检索也未发现对应供给。
+    evidence_ids:
+    - ev-2d1a1a723505163f
+    - ev-9bba7dba2cb3fe28
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明所用模型、生成流程、输出格式与质量，能否稳定交付可审阅片段未知；仓库描述与星标不足以证明承诺可确定性兑现。
+    evidence_ids:
+    - ev-2d1a1a723505163f
+  next_validation: 收集该仓库 README、issue 与演示样例，确认所用模型、生成流程与输出格式是否可复现。
+  market: ''
+  job: 内容创作者或营销人员在需要快速产出短视频草稿时，把提示词和静态图片交给该开源项目，生成短视频片段供审阅，再决定是否精修。
+  job_en: Content creators or marketers needing quick short-video drafts feed prompts and still images
+    into this open-source project to generate short clips for review before deciding whether to refine
+    them.
+  pain: 公开材料只说明项目把提示词和静图转为短视频片段；据此推断，旧流程中从静图到可审阅动态草稿需要剪辑软件手工拼接或逐段调用通用生成工具，前期草稿成本高、迭代慢。
+  pain_en: Public material only states that the project turns prompts and stills into short clips; by
+    inference, the old path from stills to a reviewable motion draft requires manual stitching in editing
+    software or segment-by-segment use of general generators, making early drafts costly and slow to iterate.
+  current_alternative: 创作者通常用剪辑软件手工拼接图片做动态预览，或使用通用视频生成工具逐段生成后再审阅。
+  current_alternative_en: Creators typically stitch images by hand in editing software for motion previews,
+    or generate segments one by one with general video tools and then review.
+  usage_reason: 推断：相较手工拼接静图，项目把提示词与静图直接转为短视频片段，省去在剪辑软件里逐张排布、加转场的一步，让审阅者先看到动态草稿再决定是否精修，因此需要快速出草稿的创作者会尝试。
+  usage_reason_en: 'Inference: compared with hand-stitching stills, the project turns prompts and still
+    images directly into short clips, skipping the step of laying out images and adding transitions in
+    editing software so reviewers see a motion draft before deciding on refinement; creators needing fast
+    drafts would try it.'

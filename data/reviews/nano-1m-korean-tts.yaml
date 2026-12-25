@@ -40,3 +40,43 @@
   usage_reason_en: 'Inference: compared with human recording, users can submit text and get a listenable
     clip first, skipping scheduling and recording, so small-batch Korean dubbing buyers would trial it
     to judge voice usability.'
+- id: req-full-nano-1m-korean-tts-2026-12-25
+  project_slug: nano-1m-korean-tts
+  level: full
+  reviewed_at: '2026-12-25T03:10:48Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决韩语配音试听与改稿需求，但所引证据全部是 GNU nano 文本编辑器与“nano”词缀百科，与语音合成无关，痛点、替代方式与交付均无公开事实支撑。
+    evidence_ids:
+    - ev-2b8b7def720da4bd
+    - ev-fb162bab8a417baf
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 Nano 1M Korean TTS 的官网定价、客户案例、公开部署文档及 issue/discussion，补足价值闸门证据。
+  market: ''
+  job: 内容制作人员在为韩语视频、课程或本地化素材配音时，把韩语文本交给该演示页合成语音，以取得可试听的韩语语音片段。
+  job_en: Content producers dubbing Korean video, courses or localized material submit Korean text to
+    the demo page to obtain a listenable Korean speech clip.
+  pain: 公开材料未提供任何关于韩语配音痛点的证据：所引来源均为 GNU nano 文本编辑器与“nano”词缀的百科条目，与语音合成无关，无法确认小批量配音成本高或非英语音色有限。
+  pain_en: 'No public evidence supports any Korean dubbing pain point: the cited sources are the GNU nano
+    text editor and a Wikipedia entry on the ''nano'' prefix, unrelated to speech synthesis, so high small-batch
+    dubbing cost or limited non-English voices cannot be confirmed.'
+  current_alternative: 公开材料未记录任何现有替代方式；真人配音、通用云语音服务等说法均无证据支撑，仅为推测。
+  current_alternative_en: No current alternative is documented in the public material; human voice actors
+    or generic cloud speech services are unsupported speculation.
+  usage_reason: 无法判断：缺少该演示页本身的产品说明、输入输出与音色控制信息，无法说明相较旧做法减少了哪一步负担，因此不能给出用户选择它的因果理由。
+  usage_reason_en: 'Cannot be determined: there is no product description, input/output spec or voice-control
+    information for the demo page, so no causal reason for choosing it over an old workflow can be given.'

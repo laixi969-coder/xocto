@@ -84,3 +84,46 @@
   usage_reason_en: 'Inference: if opentv''s templates and coding agents combine storyboarding and generation
     into an adaptable workflow, teams would choose it for low-cost pilots and batch adaptation; public
     material gives no verifiable quality or delivery result.'
+- id: req-full-opentv-2-2026-12-25
+  project_slug: opentv-2
+  level: full
+  reviewed_at: '2026-12-25T03:11:13Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决短剧团队快速产出可改编剧集的任务，模板和代理工作流可能减少分镜与生成步骤；这是工作流推理，公开材料未给出用户痛点原话。
+    evidence_ids:
+    - ev-b3fb37dfc1312d06
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有产品自述，没有用户反馈、客户案例或持续采用数据，无法判断制作团队是否形成场景共识。
+    evidence_ids:
+    - ev-b3fb37dfc1312d06
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径，无法判断钱可能来自制作团队采购、平台分成还是个人订阅。
+    evidence_ids:
+    - ev-b3fb37dfc1312d06
+  - gate: truth
+    status: insufficient
+    reason: 未说明模板生成的实际质量、人工确认边界和可发布交付结果，无法核对承诺能否稳定兑现。
+    evidence_ids:
+    - ev-b3fb37dfc1312d06
+  next_validation: 收集 opentv 仓库的 issue、讨论或可复现实测，确认模板工作流的实际产出质量与人工确认边界。
+  market: ''
+  job: 短剧或动态漫画制作团队在需要快速产出可改编剧集时，处理模板、分镜和生成流程，完成可发布的短剧内容。
+  job_en: Short-drama or motion-comic production teams needing to quickly produce adaptable episodes,
+    handling templates, storyboards, and generation workflows to complete publishable short-drama content.
+  pain: 公开材料未直接描述用户痛点；从短剧制作场景推断，团队需要在有限时间内完成分镜、素材和生成流程，手工制作可能拖慢试播和批量改编。
+  pain_en: Public material does not directly describe user pain; inferred from short-drama production,
+    teams need to complete storyboards, assets, and generation workflows within limited time, and manual
+    production may slow pilots and batch adaptation.
+  current_alternative: 团队可能使用手工分镜、通用视频生成工具或现有短剧制作软件；候选材料未说明 opentv 与这些替代方式的具体差异。
+  current_alternative_en: Teams may use manual storyboarding, general video-generation tools, or existing
+    short-drama production software; the candidate does not explain how opentv differs from these alternatives.
+  usage_reason: 推断：若 opentv 的模板和编码代理能把分镜与生成流程合并为可改编工作流，团队在低成本试播和批量改编时会选择它；但公开材料未给出可核对的质量或交付结果。
+  usage_reason_en: 'Inference: if opentv''s templates and coding agents combine storyboarding and generation
+    into an adaptable workflow, teams would choose it for low-cost pilots and batch adaptation; public
+    material gives no verifiable quality or delivery result.'

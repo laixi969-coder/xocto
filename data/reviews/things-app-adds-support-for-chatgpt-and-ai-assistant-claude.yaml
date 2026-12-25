@@ -40,3 +40,46 @@
   usage_reason_en: 'Inference: the assistant receives task descriptions and writes them into Things, removing
     copy-paste and one-by-one entry between a chat tool and the task app, so individuals who frequently
     organize to-dos would choose it at the capture step.'
+- id: req-full-things-app-adds-support-for-chatgpt-and-ai-assistant-claude-2026-12-25
+  project_slug: things-app-adds-support-for-chatgpt-and-ai-assistant-claude
+  level: full
+  reviewed_at: '2026-12-25T03:12:43Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决把零散事项拆成任务并录入清单的需求，痛点是手工逐条录入重复且易漏；公开材料仅确认 Things 为个人任务管理应用，交付闭环属工作流结构推理。
+    evidence_ids:
+    - ev-6e0548bc0e77ad5a
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有 Things 官网的产品定位，未找到该 ChatGPT/Claude 集成的用户反馈、采用数据或使用场景描述，无法判断是否被实际使用。
+    evidence_ids:
+    - ev-6e0548bc0e77ad5a
+  - gate: model
+    status: insufficient
+    reason: Things 为付费应用，但公开材料未披露该集成是否单独收费或包含在现有购买中，买方路径属推断而非已验证事实。
+    evidence_ids:
+    - ev-6e0548bc0e77ad5a
+  - gate: truth
+    status: insufficient
+    reason: 助手写入任务后是否需要人工确认、出错如何处理、与 Things 第一性目标是否一致，公开材料均未说明，交付确定性无法核对。
+    evidence_ids:
+    - ev-6e0548bc0e77ad5a
+  next_validation: Things 官方发布说明或帮助文档中关于 ChatGPT/Claude 集成的操作流程、人工确认机制与收费方式。
+  market: ''
+  job: 个人用户在整理待办时，把会议记录、邮件或聊天里的零散事项交给 ChatGPT 或 Claude 拆解成具体任务，并写入 Things 形成可执行清单。
+  job_en: Individual users, while organizing to-dos, hand scattered items from notes, emails or chats
+    to ChatGPT or Claude to break into concrete tasks and write them into Things as an actionable list.
+  pain: 公开材料只确认 Things 是个人任务管理应用，未直接描述用户痛点；结构推理：把零散描述手工拆条并逐条录入，重复且易漏，是录入环节的主要负担。
+  pain_en: 'Public material only confirms Things is a personal task manager and does not state user pain
+    directly; structural inference: manually splitting scattered descriptions and entering them one by
+    one is repetitive and error-prone at the capture step.'
+  current_alternative: 用户在 Things 中手工新建任务，或先在聊天工具里让助手整理再复制粘贴；公开材料未记录这一替代行为。
+  current_alternative_en: Users create tasks by hand in Things, or ask an assistant in a chat tool to
+    organize them and then copy-paste; public material does not document this alternative behavior.
+  usage_reason: 推断：助手直接接收任务描述并写入 Things，省去在聊天工具与任务应用之间复制粘贴和逐条录入的步骤，因此频繁整理待办的个人用户会在录入环节选择它。
+  usage_reason_en: 'Inference: the assistant receives task descriptions and writes them into Things, removing
+    copy-paste and one-by-one entry between a chat tool and the task app, so individuals who frequently
+    organize to-dos would choose it at the capture step.'

@@ -1151,3 +1151,45 @@
     documents in one pass and keeps context within a session to produce rewrites and reasoning, cutting
     the steps of chunking material and restating background; developers and writers handling long material
     would choose it when coherent output matters. This is workflow reasoning, not user feedback.'
+- id: req-full-claude-by-anthropic-2026-12-25
+  project_slug: claude-by-anthropic
+  level: full
+  reviewed_at: '2026-12-25T03:08:45Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“Anthropic 的对话助手，主攻写代码、长文和复杂推理，靠用得深来收费”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Anthropic 官方定价页与客户案例页，核验按用量计费的档位、付费主体及公开披露的交付结果。
+  market: ''
+  job: 开发者、写作者和分析人员在需要处理代码库、长文档或复杂推理任务时，把代码片段、报错日志、长文草稿或分析问题交给对话助手，要求它给出可用的代码修改、文稿或推理结论。
+  job_en: Developers, writers and analysts hand code snippets, error logs, long drafts or hard reasoning
+    problems to a chat assistant when they need usable code changes, finished text or a reasoned conclusion.
+  pain: 公开材料只给出产品定位（写代码、长文、复杂推理），未提供用户抱怨或案例；从任务结构推断，这类工作若靠人工逐行排查、逐段改写或自行推演，耗时长且容易遗漏，但痛点强度与不采用代价尚无公开用户证据。
+  pain_en: Public materials only state the product positioning (coding, long writing, hard reasoning)
+    with no user complaints or cases; by task structure, doing this work manually line by line or paragraph
+    by paragraph is slow and error-prone, but pain intensity and cost of not adopting lack public user
+    evidence.
+  current_alternative: 公开材料未说明用户当前替代方式；从任务结构推断，旧做法是搜索引擎查资料、IDE 自带补全、人工逐段改写或自行推演，这些替代在长上下文与复杂推理上需要大量人工拼接。
+  current_alternative_en: Public materials do not state current alternatives; by task structure, the old
+    approach is search engines, IDE autocomplete, manual rewriting or self-reasoning, which require heavy
+    manual stitching for long context and hard reasoning.
+  usage_reason: 推断：相较搜索加人工拼接的旧做法，产品把长上下文材料一次性交给模型并直接产出可用的代码修改或文稿，减少资料检索、逐段改写和反复试错的步骤，因此需要处理长文档或复杂代码的开发者与写作者会在遇到超出补全能力的任务时选择它。
+  usage_reason_en: 'Inference: compared with searching and stitching manually, the product takes long-context
+    material in one pass and returns usable code changes or drafts, cutting retrieval, paragraph-by-paragraph
+    rewriting and trial-and-error, so developers and writers facing tasks beyond autocomplete would choose
+    it.'

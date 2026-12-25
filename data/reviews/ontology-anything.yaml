@@ -559,3 +559,54 @@
     formats through one CLI, extracts against a predefined schema, and outputs nodes with file-and-page
     provenance, removing two manual steps—format adaptation and provenance annotation; data engineers
     needing an auditable graph would choose it when document formats are mixed and traceability is required.'
+- id: req-full-ontology-anything-2026-12-25
+  project_slug: ontology-anything
+  level: full
+  reviewed_at: '2026-12-25T03:11:05Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决把混杂格式企业文档转成可审计知识图谱的需求，痛点是人工逐份阅读建图与出处核对成本高、无来源追溯的图谱难以复用；公开说明给出多格式输入、schema 约束与来源追溯的交付闭环，属工作流结构推理，尚无用户抱怨或频率数据。
+    evidence_ids:
+    - ev-5d82f8fb5a32307c
+    - ev-a8501556cbbdfebc
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏从 1,345 增至 1,872，说明开发者持续关注，但收藏属关注度而非采用；公开材料没有部署案例、issue 讨论或用户反馈，无法判断目标用户是否在真实工作流中持续使用。
+    evidence_ids:
+    - ev-5d82f8fb5a32307c
+    - ev-a8501556cbbdfebc
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、许可或付费主体；按开源 CLI/HTTP 引擎形态推断，钱可能来自企业自建部署或托管服务，但这是判断而非已验证事实，缺少采购与收入证据。
+    evidence_ids:
+    - ev-5d82f8fb5a32307c
+  - gate: truth
+    status: insufficient
+    reason: 说明称输出为“verified”本体且人工仍需校验 schema 合规性，但公开材料没有可复现的抽取准确率、来源追溯正确性或安全边界说明，交付能否稳定发生尚未核验。
+    evidence_ids:
+    - ev-5d82f8fb5a32307c
+  next_validation: 追踪该仓库的 issue、discussion 与 README 部署文档，确认是否有团队在真实文档集上部署、替代了何种旧流程，以及抽取准确率与来源追溯的可复现结果。
+  market: ''
+  job: 数据工程师或知识图谱构建者在需要把混杂格式的企业文档（PDF、Office、HWP、扫描件、音视频）转成可查询知识图谱时，用该 CLI/HTTP 引擎按预定义 schema 抽取实体与关系，交付每个节点都能回溯到原文件与页码的本体。
+  job_en: A data engineer or knowledge-graph builder who must turn mixed-format enterprise documents (PDF,
+    Office, HWP, scans, audio/video) into a queryable graph runs this CLI/HTTP engine to extract entities
+    and relations against a predefined schema and deliver an ontology where every node traces back to
+    its source file and page.
+  pain: 公开说明显示输入格式横跨文本、PDF、Office、HWP、图像与音视频，且要求 schema 约束与来源追溯；这类材料靠人工逐份阅读建图，实体对齐与出处核对是主要负担，抽取结果无法回溯原文时图谱难以被审计和复用。此为工作流结构推理，公开材料未给出用户抱怨或频率数据。
+  pain_en: The public description shows inputs spanning text, PDF, Office, HWP, images and audio/video,
+    with schema grounding and provenance required; building such a graph by hand means reading each document,
+    aligning entities and checking citations, and a graph whose nodes cannot be traced back to the source
+    is hard to audit or reuse. This is workflow-structural inference; no user complaints or frequency
+    data are public.
+  current_alternative: 公开材料未描述用户现有做法；按任务结构推断，旧路径是人工阅读后手工建图，或通用 LLM 抽取脚本加自写解析与校验代码，来源追溯通常需另行维护。
+  current_alternative_en: Public materials do not describe current practice; by task structure the old
+    path is manual reading and hand-built graphs, or generic LLM extraction scripts plus self-written
+    parsing and validation code, with provenance maintained separately.
+  usage_reason: 推断：相较手工建图或自写抽取脚本，该工具把多格式解析、按 schema 抽取和来源标注合并为一次 CLI/HTTP 调用，省去逐份阅读与自建解析校验代码，并直接产出可回溯到文件与页码的节点，因此需要审计级知识图谱的数据工程师会在批量文档入库时选择它。
+  usage_reason_en: 'Inference: versus hand-built graphs or self-written extraction scripts, the tool folds
+    multi-format parsing, schema-constrained extraction and provenance tagging into one CLI/HTTP call,
+    removing per-document reading and custom parsing/validation code and emitting nodes traceable to file
+    and page, so data engineers needing an auditable graph would pick it for batch ingestion.'

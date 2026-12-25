@@ -83,7 +83,7 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-24</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-25</p>
       </div>
     </div>
     <dl class="decision-list">
@@ -96,15 +96,15 @@
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>AI 应用团队在调试或评测 agent 时，把多轮对话轨迹、语音与多模态遥测写入 trajectdb，再按最多 2000 个属性检索、回放并用于 RLVR 或评测；强化学习与评测工程师需要按宽属性检索历史轨迹，以复现失败案例并构建训练或评测集。</p>
-      <p>公开材料显示 agent 轨迹包含大量嵌套字段与多模态数据，普通日志或通用数据库难以按宽属性检索和回放，失败案例复现与评测集构建需要大量手工整理；这是从产品说明与任务结构推导出的痛点，尚无用户反馈直接佐证。</p>
+      <p>AI 应用团队在调试或评测 agent 时，需要保存并回放多轮轨迹、语音与多模态遥测数据；强化学习与评测工程师需要按宽属性检索历史轨迹，以复现失败案例并构建训练或评测集。</p>
+      <p>agent 轨迹包含大量嵌套字段与多模态数据，普通日志或通用数据库难以按宽属性检索和回放，失败案例复现与评测集构建需要大量手工整理。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决 agent 轨迹与多模态遥测的存储、宽属性检索和评测数据构建问题，痛点具体，旧做法是日志文件加脚本；这是基于产品说明与任务结构的工作流推理，尚无用户反馈直接佐证。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决 agent 轨迹与多模态遥测的存储、宽属性检索和评测数据构建问题，痛点具体，旧做法是日志文件加脚本；这是基于产品说明的工作流结构推理。</p></div>
         <div><span class="field-k">工作流推理</span><p>推断：trajectdb 把宽属性轨迹、多模态遥测与评测查询放在同一数据层，减少团队自建存储与检索脚本的步骤，因此需要长期留存并复现 agent 轨迹的团队会在调试和评测阶段选择它。</p></div>
         <div><span class="field-k">会改变判断的未知</span><p>收集 trajectdb 仓库的 issue、discussion 或官方文档中的部署说明与可复现实测，确认宽轨迹检索和 RLVR 评测能否按描述交付。</p></div>
       </div>
@@ -114,14 +114,17 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决 agent 轨迹与多模态遥测的存储、宽属性检索和评测数据构建问题，痛点具体，旧做法是日志文件加脚本；这是基于产品说明与任务结构的工作流推理，尚无用户反馈直接佐证。</p>
+          <p>它解决 agent 轨迹与多模态遥测的存储、宽属性检索和评测数据构建问题，痛点具体，旧做法是日志文件加脚本；这是基于产品说明的工作流结构推理。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仅有项目页与 62 个星标，缺少用户反馈、客户案例或持续采用证据，无法判断团队是否已把它留在工作流。</p>
+          <p>仅有项目页与 62 至 117 个星标，缺少用户反馈、客户案例或持续采用证据，无法判断团队是否已把它留在工作流。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://future-agi.github.io/trajectdb/" target="_blank" rel="noopener">trajectdb · 2026-12-14 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -158,7 +161,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-24。未发现仅限该覆盖范围。 · 2026-12-24</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-25。未发现仅限该覆盖范围。 · 2026-12-25</p>
       </div>
     </div>
   </section>
@@ -227,7 +230,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=%E5%9F%BA%E7%A1%80%E5%B1%82">
-        基础层 共 502 个 →
+        基础层 共 509 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +322,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4502 个案例 · 178 份生意判断</span>
+    <span>4574 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-25</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

@@ -84,3 +84,49 @@
     uses a local index to locate files and a plugin task runner to execute scripts directly, reducing
     manual path finding and repeated command entry. Developers needing cross-project search and batch
     scripts would choose it.'
+- id: req-full-agent-os-2026-12-25
+  project_slug: agent-os
+  level: full
+  reviewed_at: '2026-12-25T03:07:41Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决本地项目文件分散、跨项目查找和脚本任务缺少统一入口的问题；公开材料说明其具备本地文件索引与插件式任务运行器，旧流程与不采用后果可由工作流结构推理还原，但缺少用户痛点反馈。
+    evidence_ids:
+    - ev-62721a8f9bd91c61
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 83 增至 222 仅反映关注度，缺少用户反馈、案例或持续使用证据，无法判断采用共识。
+    evidence_ids:
+    - ev-62721a8f9bd91c61
+    - ev-61c48944dce35058
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价、付费路径或商业交付方式，买方与收入模式尚不明确；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-62721a8f9bd91c61
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明索引准确性、插件执行失败处理和人工确认机制，确定性交付仍待核验。
+    evidence_ids:
+    - ev-62721a8f9bd91c61
+  next_validation: 收集 agent-os 仓库的 issue、讨论或演示记录，核验本地索引准确性、插件任务执行结果和失败处理机制。
+  market: ''
+  job: Windows 开发者在多个本地项目间查找文件、定位代码并运行脚本化任务时，希望把检索和执行放在同一工作区完成。
+  job_en: Windows developers searching files and locating code across local projects and running scripted
+    tasks want search and execution in one workspace.
+  pain: 公开材料仅说明产品结合本地文件索引与插件式任务运行器，未直接记录用户痛点；结构推理认为，本地文件分散，跨项目查找依赖手工路径和终端命令，脚本任务缺少统一入口，切换成本高。
+  pain_en: 'Public materials only describe a local file index combined with a plugin-based task runner;
+    they do not directly record user pain. Structural inference: local files are scattered, cross-project
+    search relies on manual paths and terminal commands, scripted tasks lack a unified entry point, and
+    switching costs are high.'
+  current_alternative: 开发者目前使用 IDE 搜索、终端脚本、文件管理器或自建批处理脚本。
+  current_alternative_en: Developers currently use IDE search, terminal scripts, file managers, or self-built
+    batch scripts.
+  usage_reason: 推断：相较在 IDE、终端和文件管理器间切换，agent-os 用本地索引定位文件并由插件任务运行器直接执行脚本，减少手工找路径和重复输入命令；需要跨项目检索与批量脚本的开发者会因此选择它。
+  usage_reason_en: 'Inference: compared with switching among an IDE, terminal, and file manager, agent-os
+    uses a local index to locate files and a plugin task runner to execute scripts directly, reducing
+    manual path finding and repeated command entry. Developers needing cross-project search and batch
+    scripts would choose it.'

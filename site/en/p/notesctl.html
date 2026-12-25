@@ -82,21 +82,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-24</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-25</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Manually searching and copy-pasting in Apple Notes, or writing general automation scripts to connect it.</dd></div>
+      <div><dt>What it replaces</dt><dd>Manually searching and copy-pasting in Apple Notes, or writing general automation scripts to connect to the notes data.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>Trend: personal note libraries are becoming objects AI agents can directly read and write. Entry: start with heavy Apple Notes users doing note retrieval and batch organization, possibly charging by subscription or team deployment, to solve the step where agents cannot access local notes.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: compared with manual copy-paste or custom scripts, notesctl exposes Apple Notes reading, search and writing as CLI and agent-callable interfaces, removing the step of moving notes item by item, so heavy Apple Notes users relying on agents to organize material would choose it.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: compared with manual copy-paste or custom scripts, notesctl exposes Apple Notes reading, search and writing as CLI and MCP interfaces that agents can call directly, removing the step of moving notes item by item; heavy Apple Notes users relying on agents to organize material would therefore choose it for batch retrieval or updates.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>Knowledge workers using Apple Notes need to read, search and write notes in their library when asking AI agents to organize material, so they can batch-retrieve and update notes.</p>
-      <p>Notes are locked inside the Apple Notes app and agents cannot access them directly, so users must copy-paste or search item by item, making batch organization burdensome.</p>
+      <p>Heavy Apple Notes users or knowledge workers who ask AI agents such as Claude or Codex to organize, search or batch-update material need to read, search and write notes in their library without manually opening the app item by item.</p>
+      <p>Public material shows Apple Notes is only operable through the app UI and agents cannot access it directly; users must copy-paste or search item by item, making batch organization and updates burdensome. This is inferred from the product positioning and task structure, with no user complaints or feedback yet.</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -104,7 +104,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>When individual Apple Notes users ask an AI agent to organize material, notesctl takes read, search or write commands and performs them on notes, delivering returned note content and write results in the terminal or agent; permission scope and conflict handling remain unverified.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with manual copy-paste or custom scripts, notesctl exposes Apple Notes reading, search and writing as CLI and agent-callable interfaces, removing the step of moving notes item by item, so heavy Apple Notes users relying on agents to organize material would choose it.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with manual copy-paste or custom scripts, notesctl exposes Apple Notes reading, search and writing as CLI and MCP interfaces that agents can call directly, removing the step of moving notes item by item; heavy Apple Notes users relying on agents to organize material would therefore choose it for batch retrieval or updates.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -121,6 +121,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://github.com/viticci/notesctl" target="_blank" rel="noopener">notesctl · 2026-12-19 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-24</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-25</p>
       </div>
     </div>
   </section>
@@ -226,7 +229,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Productivity">
-        702 in AI + Productivity →
+        708 in AI + Productivity →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +321,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4502 cases · 178 business reads</span>
+    <span>4574 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-25</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

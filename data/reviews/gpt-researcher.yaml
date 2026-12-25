@@ -83,3 +83,47 @@
   usage_reason_en: 'Inference: compared with manual page-by-page searching, the tool runs multi-step searches
     and compiles a cited report, reducing screening and organizing steps; researchers or analysts needing
     traceable sources would choose it.'
+- id: req-full-gpt-researcher-2026-12-25
+  project_slug: gpt-researcher
+  level: full
+  reviewed_at: '2026-12-25T03:09:50Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决调研中反复搜索、筛选网页并手工整理引用的需求，痛点在于耗时且易漏来源；旧替代是人工搜索或通用助手。此为工作流结构推理，非用户口述。
+    evidence_ids:
+    - ev-d5e3871d9dc15419
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星标从 86 增至 224 的关注度信号，缺少用户反馈、采用案例或持续使用证据，无法判断共识是否形成。
+    evidence_ids:
+    - ev-d5e3871d9dc15419
+    - ev-3e2bc3d3dbc5aa60
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价、付费路径或商业交付方式，买方与收入模式尚不明确；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-d5e3871d9dc15419
+  - gate: truth
+    status: insufficient
+    reason: 报告引用是否准确、来源是否可核验以及人工确认边界，公开材料未说明，承诺能否确定性交付仍缺证据。
+    evidence_ids:
+    - ev-d5e3871d9dc15419
+  next_validation: 收集该仓库的 issue、discussion 或官方文档，核验引用准确性、实际使用反馈与交付方式。
+  market: ''
+  job: 研究人员或分析师在需要就某个主题快速形成带引用的调研报告时，输入主题，由工具执行多步网页搜索并把发现整理成带引用的报告。
+  job_en: Researchers or analysts who need a cited research report on a topic quickly enter the topic,
+    and the tool runs multi-step web searches and compiles findings into a cited report.
+  pain: 公开材料只说明产品能力，未直接记录用户抱怨；从工作流结构推断，调研需反复搜索、筛选网页并手工整理引用，耗时且易遗漏来源。
+  pain_en: Public material states only product capability, not user complaints; inferred from workflow
+    structure, research requires repeated searching, screening pages and manually organizing citations,
+    which is time-consuming and prone to missing sources.
+  current_alternative: 人工逐页搜索并复制整理，或使用通用聊天助手生成引用不完整、难以追溯的摘要。
+  current_alternative_en: Manual page-by-page searching and copying, or general chat assistants producing
+    summaries with incomplete, hard-to-trace citations.
+  usage_reason: 推断：相较人工逐页搜索，工具自动执行多步搜索并汇总带引用报告，减少筛选与整理步骤；需要可追溯来源的研究人员或分析师会因此选择它。
+  usage_reason_en: 'Inference: compared with manual page-by-page searching, the tool runs multi-step searches
+    and compiles a cited report, reducing screening and organizing steps; researchers or analysts needing
+    traceable sources would choose it.'

@@ -38,3 +38,54 @@
   usage_reason: 材料未说明相较现有方式的具体改进，无法判断用户为何选择它。
   usage_reason_en: The material does not explain any concrete improvement over existing methods, so why
     users would choose it cannot be judged.
+- id: req-full-genads-ads-generator-2026-12-25
+  project_slug: genads-ads-generator
+  level: full
+  reviewed_at: '2026-12-25T03:09:46Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决餐厅等小商家在营业中持续产出多平台广告素材的需求，痛点是无暇拍摄剪辑与逐平台发布；官网明确“from a prompt”生成视觉与促销并原生自动发布，交付闭环可确定，属工作流结构推理，缺用户抱怨证据。
+    evidence_ids:
+    - ev-6b1f32b1cd187981
+    - ev-f48573a1766880cc
+  - gate: consensus
+    status: insufficient
+    reason: 官网与餐厅落地页说明生成并自动发布到五个平台，但无用户评价、客户案例或采用数据，无法判断商家是否认可该场景；公开关注度不能替代持续采用证据。
+    evidence_ids:
+    - ev-f48573a1766880cc
+    - ev-7528cc0d492ed77a
+  - gate: model
+    status: insufficient
+    reason: 推断买方为餐厅等小商家或广告主，按订阅或按量付费；但证据中标注为 pricing 的条目仍是产品描述，未披露价格、套餐或付费记录，属判断而非已验证事实。
+    evidence_ids:
+    - ev-72360ea1801efa98
+    - ev-0ea28568794a6536
+  - gate: truth
+    status: insufficient
+    reason: 产品承诺从提示词生成图片视频并每日自动发布，但无生成质量、平台账号授权、内容审核与人工兜底说明，也无留存或复购数据，交付确定性尚未核验。
+    evidence_ids:
+    - ev-2f6d07da652b84ff
+    - ev-497ced3a8fd88a39
+  next_validation: 追踪 GenAds 官网定价页与餐厅客户案例/公开评价，核验是否披露套餐价格、实际使用商家及自动发布后的留存或复购数据。
+  market: ''
+  job: 餐厅等本地小商家在营业间隙需要持续更新社媒广告时，用一句提示词生成菜品视觉、每日特价和活动促销素材，并原生发布到 TikTok、Instagram、Facebook、Pinterest 和
+    YouTube Shorts。
+  job_en: Local businesses such as restaurants, while running service, use a prompt to generate food visuals,
+    daily specials and event promos, then publish them natively to TikTok, Instagram, Facebook, Pinterest
+    and YouTube Shorts.
+  pain: 公开页面明确面向餐厅，强调“while you handle service”，即商家在营业中无暇持续产出多平台广告素材；但材料未给出用户抱怨或案例，痛点强度属工作流结构推理。
+  pain_en: The public page targets restaurants and stresses 'while you handle service', implying owners
+    lack time to keep producing multi-platform ad assets during operations; no user complaints or cases
+    are given, so pain intensity is a workflow inference.
+  current_alternative: 公开材料未说明旧做法；按任务结构推断，替代方式是商家自行拍摄剪辑、请代运营或使用通用 AI 文案/图像工具后手动逐平台发布。
+  current_alternative_en: The public material does not state prior practice; by task structure, alternatives
+    are self-shooting and editing, hiring an agency, or using generic AI copy/image tools and posting
+    manually per platform.
+  usage_reason: 推断：相较手动逐平台制作与发布，产品把“提示词→生成图片/视频→原生自动发布”合并为一步，省去拍摄剪辑和逐平台上传的环节，因此无专职营销人员的餐厅在营业间隙更可能选择它；尚无用户反馈证实。
+  usage_reason_en: 'Inference: versus manual per-platform creation and posting, the product collapses
+    prompt → generated image/video → native auto-post into one step, removing shooting, editing and per-platform
+    upload, so restaurants without dedicated marketers are more likely to choose it; no user feedback
+    confirms this.'

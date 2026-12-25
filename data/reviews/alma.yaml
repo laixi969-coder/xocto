@@ -39,3 +39,45 @@
   usage_reason: 推断：它把 herdr 的代理会话集中到跨平台图形客户端，减少在终端和设备间切换查看的步骤，因此多设备开发者会尝试。
   usage_reason_en: 'Inference: it centralizes herdr agent sessions in a cross-platform GUI client, reducing
     switching among terminals and devices to check them, so multi-device developers may try it.'
+- id: req-full-alma-2026-12-25
+  project_slug: alma
+  level: full
+  reviewed_at: '2026-12-25T03:08:06Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开证据全部指向同名医疗与教育产品，未出现 herdr 客户端、AI 代理会话或开发者痛点材料，无法确认需求与交付。
+    evidence_ids:
+    - ev-35904cf88ad30b9f
+    - ev-81a7b7d16d74de25
+    - ev-e90cc6c54a9843a6
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 定位 alma 客户端对应的 herdr 官方仓库或官网，收集 README、issue 讨论与跨平台会话管理示例，确认产品身份及用户反馈。
+  market: ''
+  job: 开发者在多个设备上运行和查看 AI 代理任务时，通过 alma 客户端连接 herdr，以管理代理会话和结果。
+  job_en: Developers running and reviewing AI agent tasks across devices connect to herdr through the
+    alma client to manage agent sessions and results.
+  pain: 公开材料未提供任何关于 AI 代理任务分散、切换环境或会话上下文丢失的用户痛点证据；现有证据均指向同名医疗与教育产品。
+  pain_en: Public materials provide no user-pain evidence about scattered AI agent tasks, environment
+    switching, or lost session context; all existing evidence points to unrelated same-name healthcare
+    and education products.
+  current_alternative: 公开材料未说明开发者当前如何查看或管理 herdr 代理会话，无法确认旧替代方式。
+  current_alternative_en: Public materials do not describe how developers currently view or manage herdr
+    agent sessions, so the existing alternative cannot be confirmed.
+  usage_reason: 公开材料未展示 alma 客户端的具体动作、交付结果或用户反馈，无法解释开发者为何会选择它而非现有终端或原生工具。
+  usage_reason_en: Public materials show no concrete actions, delivered results, or user feedback for
+    the alma client, so it is not possible to explain why developers would choose it over existing terminals
+    or native tools.

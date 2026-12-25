@@ -40,3 +40,46 @@
   usage_reason_en: 'Inference: PlainReq stores requests as .http files in the repository, so developers
     can send them from the editor and review them with commits, reducing switching to a standalone client
     and manual syncing.'
+- id: req-full-plainreq-2026-12-25
+  project_slug: plainreq
+  level: full
+  reviewed_at: '2026-12-25T03:11:42Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决接口请求与代码分离、难以随代码审阅和复用的需求，痛点是独立客户端与代码库割裂；旧替代是 Postman 或 curl。此为基于产品定位的结构推理。
+    evidence_ids:
+    - ev-cc090e1b6de6b893
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品发布信息，没有用户评价、采用规模或团队使用案例，无法确认持续采用。
+    evidence_ids:
+    - ev-cc090e1b6de6b893
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、付费方式或买方，无法判断收入来自个人订阅还是团队采购。
+    evidence_ids:
+    - ev-cc090e1b6de6b893
+  - gate: truth
+    status: insufficient
+    reason: 未说明请求执行、环境变量和响应核对能否稳定交付，也缺少与现有编辑器插件的差异证据。
+    evidence_ids:
+    - ev-cc090e1b6de6b893
+  next_validation: 收集 PlainReq 官方文档或定价页，核对其支持的请求类型、环境变量与团队协作方式。
+  market: ''
+  job: 后端开发者在 VS Code 或 Cursor 中修改接口时，需要编写、发送并核对 API 请求，同时让请求定义随代码一起被审阅和复用。
+  job_en: Backend developers changing APIs in VS Code or Cursor need to write, send, and check API requests
+    while keeping request definitions reviewable and reusable with the code.
+  pain: 公开材料仅说明产品定位为本地 Git 原生 .http 客户端；接口请求与代码分离、修改后难以同步审阅、团队复用需重新配置，是结构推理出的痛点。
+  pain_en: Public material only states the product is a local Git-native .http client; requests detached
+    from code, hard to review after changes, and requiring reconfiguration for team reuse are structurally
+    inferred pains.
+  current_alternative: Postman 等独立 API 客户端、curl 命令，或编辑器插件中的临时请求脚本。
+  current_alternative_en: Standalone API clients such as Postman, curl commands, or ad hoc request scripts
+    in editor plugins.
+  usage_reason: 推断：PlainReq 把请求保存为代码库内的 .http 文件，开发者改接口时可在编辑器中发送并随提交审阅，减少在独立客户端与代码之间切换和手工同步的步骤。
+  usage_reason_en: 'Inference: PlainReq stores requests as .http files in the repository, so developers
+    can send them from the editor and review them with commits, reducing switching to a standalone client
+    and manual syncing.'

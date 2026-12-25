@@ -89,3 +89,50 @@
     a Python framework, so developers need not orchestrate multi-turn conversations from scratch and can
     hand requirements to the framework to generate app code; small teams needing fast prototype validation
     would therefore choose it in early development.'
+- id: req-full-chatdev-2026-12-25
+  project_slug: chatdev
+  level: full
+  reviewed_at: '2026-12-25T03:08:35Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者把应用需求拆成角色任务并交给智能体协作实现的需求，痛点是手工编排多轮对话和任务分解耗时；公开材料仅说明框架能力，价值判断属工作流结构推理。
+    evidence_ids:
+    - ev-9ea5b9c299f7668b
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 82 增至 227，说明开发者关注度上升，但星标只属关注度证据，缺少采用规模、持续使用或用户反馈。
+    evidence_ids:
+    - ev-9ea5b9c299f7668b
+    - ev-913d71dab6482d4c
+  - gate: model
+    status: insufficient
+    reason: 开源框架未披露收费、商业服务或企业支持路径，买方付费方式不明确；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-9ea5b9c299f7668b
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明生成代码的质量、人工介入程度和交付可靠性，无法核对承诺能否确定性交付。
+    evidence_ids:
+    - ev-9ea5b9c299f7668b
+  next_validation: 收集 chatdev 仓库的示例项目与 issue 讨论，核对生成代码的质量、人工介入程度和交付可靠性。
+  market: ''
+  job: 开发者在需要把应用需求拆成多个角色任务并交给智能体协作实现时，用 chatdev 编排任务分解和聊天链工作流，最终拿到可运行的应用代码。
+  job_en: Developers who need to split an app requirement into role-based tasks for agents to implement
+    collaboratively use chatdev to orchestrate task decomposition and chat-chain workflows, aiming to
+    obtain runnable application code.
+  pain: 公开材料只说明框架提供角色化智能体团队、聊天链工作流与任务分解，未记录用户抱怨；从工作流结构推断，从需求到可运行应用需拆解任务、分配角色并串联多轮对话，单人手工编排耗时且易遗漏环节。
+  pain_en: Public material only describes the framework's role-based agent teams, chat-chain workflows
+    and task decomposition, with no recorded user complaints; inferred from workflow structure, going
+    from requirements to a runnable app requires decomposing tasks, assigning roles and chaining multi-turn
+    conversations, which is time-consuming and error-prone when orchestrated manually.
+  current_alternative: 开发者用通用编码助手逐段写代码，或手工设计并维护多智能体对话流程。
+  current_alternative_en: Developers write code piece by piece with generic coding assistants, or manually
+    design and maintain multi-agent conversation flows.
+  usage_reason: 推断：chatdev 把角色化智能体团队、聊天链工作流和任务分解封装成 Python 框架，开发者不必从零编排多轮对话，可直接把需求交给框架生成应用代码，因此需要快速验证原型的小团队会在早期开发阶段选择它。
+  usage_reason_en: 'Inference: chatdev packages role-based agent teams, chat-chain workflows and task
+    decomposition into a Python framework, so developers need not orchestrate multi-turn conversations
+    from scratch and can hand requirements to the framework to generate app code; small teams needing
+    fast prototype validation would choose it in early development.'

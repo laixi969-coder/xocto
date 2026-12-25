@@ -85,3 +85,47 @@
     adaptation, griptape puts agents, workflows, and local-model execution into one Python structure,
     cutting environment adaptation and pipeline organization steps, so developers needing local runs and
     reusable structure would try it.'
+- id: req-full-griptape-2026-12-25
+  project_slug: griptape
+  level: full
+  reviewed_at: '2026-12-25T03:09:53Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者在 Windows 上构建本地模型代理和工作流时重复拼接环境与流程的问题；公开材料仅说明多模型多代理编排能力，痛点与旧替代方式属工作流结构推理，非用户口述。
+    evidence_ids:
+    - ev-922805bc8bfb9669
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品说明，缺少开发者讨论、采用案例或重复使用证据，无法判断共识强度；公开关注度不能替代持续采用证据。
+    evidence_ids:
+    - ev-922805bc8bfb9669
+  - gate: model
+    status: insufficient
+    reason: 开源框架的付费路径未披露，可能来自企业支持、托管服务或内部采用，这是判断而非已验证事实；公开材料未给出定价或采购记录。
+    evidence_ids:
+    - ev-fd0ad70f59eadb95
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明本地模型支持范围、Windows 运行细节、交付确定性和安全边界，需核验实际运行与维护情况。
+    evidence_ids:
+    - ev-922805bc8bfb9669
+  next_validation: 收集 griptape 官方文档或仓库 issue 中关于 Windows 本地模型运行、安装步骤和实际使用反馈的公开记录。
+  market: ''
+  job: 开发者在 Windows 上搭建需要调用本地模型的 AI 代理或工作流时，用 Python 编写并组织模块化流程，最终得到可运行的代理或工作流代码。
+  job_en: Developers building AI agents or workflows that call local models on Windows write and organize
+    modular Python code to produce a runnable agent or workflow.
+  pain: 公开材料只说明 Griptape 面向多模型、多代理的安全专业工作流编排，未直接描述用户痛点；结构推理是：本地模型接入、代理编排与 Windows 运行环境需开发者自行拼接，重复处理模型调用、流程组织和环境适配。
+  pain_en: The public material only states that Griptape orchestrates multiple AI models and agents in
+    secure professional workflows and does not directly describe user pain; the structural inference is
+    that local model access, agent orchestration, and the Windows runtime must be stitched together by
+    developers, repeatedly handling model calls, pipeline structure, and environment adaptation.
+  current_alternative: 开发者通常直接用 LangChain、LlamaIndex 等框架或自行编写脚本，再单独处理本地模型和 Windows 环境。
+  current_alternative_en: Developers typically use frameworks such as LangChain or LlamaIndex, or write
+    scripts themselves, then handle local models and the Windows environment separately.
+  usage_reason: 推断：相较自行拼接脚本，Griptape 把多模型、多代理编排放进同一套 Python 结构，减少流程组织与环境适配步骤，因此需要本地运行且希望复用流程结构的开发者会尝试它。
+  usage_reason_en: 'Inference: compared with stitching scripts together, Griptape puts multi-model, multi-agent
+    orchestration into one Python structure, reducing pipeline organization and environment adaptation
+    steps, so developers who need local runs and reusable structure would try it.'

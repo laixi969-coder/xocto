@@ -86,3 +86,49 @@
     trace logs, session replay, and regression tests in one platform, removing the steps of stitching
     logs and repeatedly reproducing failures; teams with live agents would choose it when investigating
     anomalies.'
+- id: req-full-agentops-2026-12-25
+  project_slug: agentops
+  level: full
+  reviewed_at: '2026-12-25T03:07:38Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决已上线代理失败难复现、日志分散和回归测试缺失的问题；公开材料说明代理部署后需追踪决策、检测异常并处理运行失败，旧流程明确，属工作流结构推理。
+    evidence_ids:
+    - ev-e09c21a632face1b
+    - ev-4efecf05596ce099
+  - gate: consensus
+    status: insufficient
+    reason: 仅有开源仓库 231 个星标与行业材料对 AgentOps 概念的定义，缺少用户反馈、客户案例或持续使用证据，无法判断采用共识。
+    evidence_ids:
+    - ev-255a491bd29d24c0
+    - ev-4efecf05596ce099
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费路径或商业交付方式；按产品形态推断买方可能是使用代理的工程团队，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-255a491bd29d24c0
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明追踪数据完整性、回放准确性和回归测试覆盖范围，承诺能否确定性交付仍缺少可核对的公开依据。
+    evidence_ids:
+    - ev-e09c21a632face1b
+  next_validation: 收集 agentops 仓库的 issue、discussion 或演示记录，核验追踪日志完整性、会话回放准确性和回归测试覆盖范围。
+  market: ''
+  job: ML 工程师和 AI 产品团队在已上线代理出现失败或行为异常时，需要处理多步运行产生的追踪日志与会话记录，完成定位失败环节、复现问题并验证修复不引入回归。
+  job_en: ML engineers and AI product teams, when a deployed agent fails or behaves abnormally, must work
+    through multi-step trace logs and session records to locate the failing step, reproduce the issue,
+    and verify a fix introduces no regressions.
+  pain: 公开材料指出代理部署后需要追踪决策、检测异常并处理运行中系统的失败；代理链路长、步骤多，失败难以复现，缺少统一日志与回归测试时调试依赖人工猜测。
+  pain_en: Public materials state that deployed agents require tracing decisions, detecting anomalies,
+    and resolving failures in running systems; long multi-step chains make failures hard to reproduce,
+    and without unified logs and regression tests debugging relies on manual guessing.
+  current_alternative: 团队目前依赖自建日志、手工复现、零散脚本或通用监控工具来拼凑代理运行过程。
+  current_alternative_en: Teams currently rely on self-built logs, manual reproduction, ad hoc scripts,
+    or general monitoring tools to piece together agent runs.
+  usage_reason: 推断：相较自建日志和手工复现，agentops 把追踪日志、会话回放和回归测试放在同一平台，减少拼接日志与重复复现失败这两步负担；已上线代理的团队在排查异常时会因此选择它。
+  usage_reason_en: 'Inference: compared with self-built logs and manual reproduction, agentops puts trace
+    logs, session replay, and regression tests in one platform, cutting the log-stitching and repeated-reproduction
+    steps; teams with live agents would choose it when investigating anomalies.'

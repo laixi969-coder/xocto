@@ -41,3 +41,50 @@
     usable speed, memory-constrained developers could run models locally that would otherwise not fit;
     however, the candidate provides no performance or stability results, so the reason to choose it is
     not yet established.'
+- id: req-full-phollama-2026-12-25
+  project_slug: phollama
+  level: full
+  reviewed_at: '2026-12-25T03:11:30Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决本地内存不足时无法加载大型 MoE 模型的问题：权重超出 RAM 会导致加载失败或频繁交换拖慢推理，开发者只能加内存或上云。Phollama 以零交换运行和兼容 OpenAI/Anthropic/MCP
+      接口给出可确定的交付路径；此为工作流结构推理，尚无性能实测。
+    evidence_ids:
+    - ev-7cec5b6fc8fdc592
+  - gate: consensus
+    status: insufficient
+    reason: 仓库 55 个星标仅反映关注度，不能证明持续采用或集成；缺少 issue、讨论或用户反馈说明开发者是否真的在内存受限场景下使用它。
+    evidence_ids:
+    - ev-7cec5b6fc8fdc592
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未披露定价或商业收费路径；需要本地部署的团队或企业可能是买方，但这是推断而非已验证事实，也无 to VC 之外的付费证据。
+    evidence_ids:
+    - ev-7cec5b6fc8fdc592
+  - gate: truth
+    status: challenged
+    reason: “零交换运行超出内存的 MoE 模型”是强承诺，但仓库未提供基准测试、内存占用或稳定性数据，无法确认该承诺能否确定性交付，也未说明安全与人工边界。
+    evidence_ids:
+    - ev-7cec5b6fc8fdc592
+  next_validation: 收集 Phollama 仓库的 README 基准测试、release notes 与 issue/discussion，核验其在内存不足时运行大型 MoE 模型的速度、内存占用与稳定性，以及是否有用户报告实际采用。
+  market: ''
+  job: 本地内存受限的开发者，在需要运行超出内存容量的大型 MoE 模型文件（GGUF、SafeTensors、MLX 4-bit）时，启动本地推理服务并通过 OpenAI/Anthropic/MCP
+    接口调用模型，完成本地推理任务。
+  job_en: Memory-constrained developers start a local inference server for large MoE model files (GGUF,
+    SafeTensors, MLX 4-bit) that exceed RAM, and call the model through OpenAI/Anthropic/MCP interfaces
+    to complete local inference tasks.
+  pain: 大型 MoE 模型权重超出本机内存，直接加载会失败或触发频繁磁盘交换导致推理极慢；开发者要么放弃本地运行，要么被迫加内存或改用云端。
+  pain_en: Large MoE model weights exceed local RAM, so loading fails or triggers heavy disk swapping
+    and very slow inference; developers must abandon local runs, buy more RAM, or move to the cloud.
+  current_alternative: 使用 Ollama、llama.cpp 等本地推理工具（受内存限制），或增加内存、改用云端推理 API。
+  current_alternative_en: Using local inference tools such as Ollama or llama.cpp (still RAM-bound), adding
+    memory, or switching to cloud inference APIs.
+  usage_reason: 推断：相较 Ollama/llama.cpp 在内存不足时依赖交换或直接失败，Phollama 以单二进制 C++20 服务宣称零交换运行超出内存的 MoE 模型，并兼容
+    OpenAI/Anthropic/MCP 接口，使内存受限的开发者无需加内存或上云即可在本地跑起原本放不下的模型；该因果链基于产品能力与任务结构推理，尚无性能实测佐证。
+  usage_reason_en: 'Inference: unlike Ollama/llama.cpp, which swap or fail when RAM is short, Phollama
+    claims zero-swap execution of MoE models beyond RAM in a single C++20 binary with OpenAI/Anthropic/MCP
+    compatibility, letting memory-constrained developers run models locally without adding RAM or moving
+    to the cloud; this causal chain is structural reasoning from product capability, not measured performance.'

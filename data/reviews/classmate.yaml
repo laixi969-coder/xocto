@@ -174,3 +174,44 @@
   usage_reason_en: 'Inference: ClassMate turns video content directly into grounded notes and places them
     in a review queue, reducing the post-viewing work of reorganizing and scheduling; students who need
     to build review material while watching would choose it for that reason.'
+- id: req-full-classmate-2026-12-25
+  project_slug: classmate
+  level: full
+  reviewed_at: '2026-12-25T03:08:37Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 公开证据只描述产品功能，未提供学生痛点、旧替代行为或不采用后果；无法确认需求强度与交付确定性。
+    evidence_ids:
+    - ev-4bcbb78ba0ae9706
+    - ev-5d69d1bf80cc447f
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 ClassMate 的官网定价、客户案例、公开部署文档及 issue/discussion，补足价值闸门证据。
+  market: ''
+  job: 学生观看课程视频时，把讲解内容整理成可复习的笔记，并安排后续复习与专注学习。
+  job_en: Students watching course videos need to turn lecture content into reviewable notes and schedule
+    later review and focused study.
+  pain: 公开证据中没有学生关于视频笔记或复习排期的痛点陈述；现有材料只描述产品功能，无法确认用户实际遇到的困难。
+  pain_en: The public evidence contains no student statements about pain in video note-taking or review
+    scheduling; the materials only describe product features, so the actual user difficulty cannot be
+    confirmed.
+  current_alternative: 公开证据未记录学生当前如何记笔记或安排复习，无法确认旧替代方式。
+  current_alternative_en: The public evidence does not record how students currently take notes or schedule
+    review, so the existing alternative cannot be confirmed.
+  usage_reason: 推断：若产品能把视频内容转成有依据的笔记并进入复习队列，可能减少课后重新整理和排期的步骤；但公开材料未说明具体动作与可核对结果，选择理由尚不明确。
+  usage_reason_en: 'Inference: if the product turns video content into grounded notes and a review queue,
+    it could reduce post-viewing reorganizing and scheduling; however, the public materials do not specify
+    the concrete action or verifiable result, so the reason to choose it remains unclear.'

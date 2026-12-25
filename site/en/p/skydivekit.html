@@ -83,21 +83,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-24</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-25</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Developers typically write their own scripts, record demos, or use general agent frameworks; public material does not show where these fail or what SkydiveKit concretely improves.</dd></div>
+      <div><dt>What it replaces</dt><dd>Developers typically write their own scripts, record demos, or rely on general agent frameworks, lacking a ready-made experiment environment with interruptible actions and stale-screen checks.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Useful problem, weak urgency</strong>
         <p>The trend is that computer-use agents are turning interruptible execution and screen-state validation into baseline capabilities. A possible entry is teams that need safe demos or tests of desktop automation, selling a reproducible test and demo environment rather than a general-purpose agent.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: compared with custom scripts, it packages interruptible actions and stale-screen checks into a runnable experiment, reducing setup work for a safe demo; but the project describes itself as an independent experiment inspired by OpenAI Skydive, with no user feedback showing the burden is real.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: compared with custom scripts, SkydiveKit packages interruptible actions and stale-screen checks into a runnable experiment, reducing the work of building a safe demo and reproducible debugging environment; it suits teams validating desktop-agent reliability.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
       <p>Engineers building computer-use agents, while debugging or demonstrating desktop tasks, handle interface screenshots and action instructions and need the agent to act and safely interrupt when screen state changes.</p>
-      <p>Public material only states that the product offers interruptible actions and stale-screen checks; there is no user complaint, misclick incident, or debugging-reproducibility evidence. The pain is inferred from features, not observed user behavior.</p>
+      <p>If a desktop agent keeps clicking after the screen has changed, it can cause wrong actions; interrupt and recovery behavior is also hard to reproduce during debugging.</p>
       <strong>Worth dissecting</strong>
     </details>
 
@@ -105,7 +105,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>Developers open SkydiveKit when debugging or demonstrating computer-use agents; after receiving an instruction, it executes interruptible interface actions through Rust and Tauri, checks for stale screen state, and returns the action result. The exact deliverable and human-confirmation flow still need verification.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with custom scripts, it packages interruptible actions and stale-screen checks into a runnable experiment, reducing setup work for a safe demo; but the project describes itself as an independent experiment inspired by OpenAI Skydive, with no user feedback showing the burden is real.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with custom scripts, SkydiveKit packages interruptible actions and stale-screen checks into a runnable experiment, reducing the work of building a safe demo and reproducible debugging environment; it suits teams validating desktop-agent reliability.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -158,7 +158,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-24</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-25</p>
       </div>
     </div>
   </section>
@@ -227,7 +227,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=AI%20%2B%20Dev">
-        1339 in AI + Dev →
+        1366 in AI + Dev →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +319,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4502 cases · 178 business reads</span>
+    <span>4574 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-25</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

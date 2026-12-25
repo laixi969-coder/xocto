@@ -129,3 +129,53 @@
   usage_reason_en: 'Inference: if Perplexity for Engineering combines search, source citations, and organization
     in one query, engineers could reduce cross-tool copying and compilation; however, the candidate material
     does not explain how it differs from general Perplexity, so the reason to choose it is not yet sufficient.'
+- id: req-full-perplexity-for-engineering-2026-12-25
+  project_slug: perplexity-for-engineering
+  level: full
+  reviewed_at: '2026-12-25T03:11:29Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决工程师排查问题、查阅资料时检索与整理信息的需求，痛点在于资料分散、需人工比对来源；公开材料仅证明通用检索与引用能力，工程专用流程未披露，价值判断为工作流结构推理。
+    evidence_ids:
+    - ev-a704291fc8c6af6b
+    - ev-72347a9c8da1a51d
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有 Perplexity 通用产品说明与社交端入口，未见工程团队采用、重复使用或客户案例，无法判断工程场景是否形成共识。
+    evidence_ids:
+    - ev-69b4029ef361ee0c
+    - ev-72347a9c8da1a51d
+  - gate: model
+    status: insufficient
+    reason: 材料未披露工程版定价、计费方式或买方；Perplexity 通用订阅存在，但工程版是否单独收费、由个人还是团队付费均未知，属判断而非已验证事实。
+    evidence_ids:
+    - ev-2ad43f3dc7d6ffff
+    - ev-2e0369e1b74f5de2
+  - gate: truth
+    status: insufficient
+    reason: 材料仅称其为多模型工作代理，未提供工程场景的输入材料、交付物或人工确认边界，无法核验能否稳定产出可复核的技术判断。
+    evidence_ids:
+    - ev-6138fcd0c2ed7fff
+    - ev-94c4a4e4e3deb683
+  next_validation: 追踪 Perplexity 官方工程版页面或文档，收集其功能说明、定价与客户案例，确认与通用 Perplexity 的工程工作流差异。
+  market: ''
+  job: 工程师在排查线上故障或评估技术方案时，面对分散在官方文档、论坛帖、issue 与代码库中的资料，需要检索、比对并整理出可复核的技术判断。
+  job_en: When troubleshooting a production issue or evaluating a technical option, engineers must search,
+    compare, and organize material scattered across official docs, forum threads, issues, and code repositories
+    into a reviewable technical judgment.
+  pain: 公开材料只说明 Perplexity 能实时检索开放网络并给出带引用的简洁答案，未提供工程师的抱怨或案例；痛点属结构推理：资料分散在多处，人工检索后仍需筛选、比对版本与来源，才能形成可复核结论。
+  pain_en: 'Public material only states that Perplexity researches the open web in real time and returns
+    concise cited answers; no engineer complaints or cases are provided. The pain is structural inference:
+    material is scattered, and after manual search engineers still must filter and compare versions and
+    sources to reach a reviewable conclusion.'
+  current_alternative: 工程师通常分别使用通用搜索引擎、内部文档搜索、issue 追踪器和聊天助手查找，再手工汇总与核对来源。
+  current_alternative_en: Engineers typically search general web engines, internal documentation search,
+    issue trackers, and chat assistants separately, then compile and cross-check sources by hand.
+  usage_reason: 推断：相较逐站检索再手工汇总，Perplexity 在一次问答中完成多模型路由检索并附上引用来源，工程师可少做跨工具复制与来源回溯；但材料未说明工程专用流程，选择理由仅基于通用能力。
+  usage_reason_en: 'Inference: compared with searching site by site and compiling by hand, Perplexity
+    routes queries across models and returns cited answers in one pass, reducing cross-tool copying and
+    source tracing; however, no engineering-specific workflow is disclosed, so the reason to choose it
+    rests on general capability.'

@@ -83,30 +83,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-24</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 商业验证 · 2026-12-25</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未描述用户现有做法；结构上推断开发者目前多留在电脑前等待，或通过远程桌面、SSH 连接本机终端来查看和续接会话。</dd></div>
+      <div><dt>替代了什么</dt><dd>目前多靠留在电脑前等待，或用远程桌面、SSH 连回本机终端，需要本机保持在线并手动配置连接。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势：编码代理会话正从单机终端变成可跨设备接管的远程会话。切入：面向需要离开工位仍要盯住长任务的开发者，做会话接管、权限与审计；但 t3code 是开源项目，需先确认其部署方式与安全边界，再判断是否有付费空间。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较远程桌面或 SSH 需要本机保持在线并手动配置连接，t3code 以扫码配对直接接管运行中的会话，省去连接配置这一步，因此会在离开工位但仍需盯住长任务时被选择；尚无用户反馈证实这一动机。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集 t3code 仓库的 issue 与 discussion，确认部署方式、会话接管的安全边界与开发者实际使用反馈。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较远程桌面或 SSH 需要本机在线并手动配置连接，t3code 把代理跑在本机、用扫码配对直接接管运行中的会话，省去连接配置这一步，因此会在离开工位但仍需盯住长任务或批准下一步时选择它；尚无用户反馈证实这一动机。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集 t3code 仓库的 issue 与 discussion，确认扫码接管会话的权限与安全边界、自托管部署方式，以及开发者实际使用反馈。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>开发者在编码代理（Claude Code、Codex 等）执行长任务期间离开工位，或需要在另一台电脑上继续时，用手机或任意电脑扫码配对，接管正在运行的会话并继续下达编码任务。</p>
-      <p>公开材料显示产品定位为跨设备控制编码代理；据此推断，长任务运行期间开发者离开工位就无法查看进度或追加指令，只能等回到电脑前，任务可能空转或中断。</p>
-      <strong>值得试用</strong>
+      <p>开发者在工位启动 Claude Code / Codex 等编码代理的长任务后离开电脑，用手机或另一台电脑扫码配对，接管仍在运行的会话，查看进度并继续下达或批准下一步指令。</p>
+      <p>编码代理执行长任务时，开发者一旦离开工位就无法查看进度或下达下一步，只能等回到电脑前；任务可能空转、卡在等待确认，或错过继续推进的时机。</p>
+      <strong>值得深入研究</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决编码代理长任务期间离开工位就无法查看进度或继续指令的痛点，扫码接管运行中会话的交付路径清晰；此为基于产品说明的工作流结构推理，尚无用户反馈佐证。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较远程桌面或 SSH 需要本机保持在线并手动配置连接，t3code 以扫码配对直接接管运行中的会话，省去连接配置这一步，因此会在离开工位但仍需盯住长任务时被选择；尚无用户反馈证实这一动机。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集 t3code 仓库的 issue 与 discussion，确认部署方式、会话接管的安全边界与开发者实际使用反馈。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决编码代理长任务期间开发者离开工位就无法查看进度或继续指令的痛点，公开材料显示代理跑在本机、可从手机或任意电脑接管会话并批准下一步，交付路径清晰；此为工作流结构推理，尚无用户反馈佐证。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较远程桌面或 SSH 需要本机在线并手动配置连接，t3code 把代理跑在本机、用扫码配对直接接管运行中的会话，省去连接配置这一步，因此会在离开工位但仍需盯住长任务或批准下一步时选择它；尚无用户反馈证实这一动机。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集 t3code 仓库的 issue 与 discussion，确认扫码接管会话的权限与安全边界、自托管部署方式，以及开发者实际使用反馈。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -114,28 +114,28 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决编码代理长任务期间离开工位就无法查看进度或继续指令的痛点，扫码接管运行中会话的交付路径清晰；此为基于产品说明的工作流结构推理，尚无用户反馈佐证。</p>
+          <p>它解决编码代理长任务期间开发者离开工位就无法查看进度或继续指令的痛点，公开材料显示代理跑在本机、可从手机或任意电脑接管会话并批准下一步，交付路径清晰；此为工作流结构推理，尚无用户反馈佐证。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料只有产品定位与发布页描述，缺少用户评价、issue 讨论或重复使用证据，无法判断开发者是否已形成采用共识。</p>
+          <p>公开材料只有产品说明与发布页，缺少用户评价、issue 讨论或重复使用证据，无法判断开发者是否已把它留在工作流里。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>项目为开源控制平面，公开材料未披露定价、付费路径或买方；这是判断而非已验证事实，收入可能来自 to C 开发者订阅或 to B 团队授权。</p>
+          <p>项目为开源控制面，公开材料未披露定价、付费方或商业路径，买方与收费方式不明；这是判断，不是已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>云端终端接管运行中会话涉及权限与安全边界，公开材料仅提及权限模式与 FAQ，未说明自托管方式、会话隔离与人工确认机制。</p>
+          <p>官网提到权限模式与 FAQ，但未公开说明扫码接管会话的安全边界、人工确认机制与自托管方式，承诺能否确定性交付尚缺证据。</p>
         </article>
       </div>
     </details>
@@ -158,7 +158,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-24。未发现仅限该覆盖范围。 · 2026-12-24</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-25。未发现仅限该覆盖范围。 · 2026-12-25</p>
       </div>
     </div>
   </section>
@@ -184,11 +184,6 @@
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://bharinosha.github.io/deepseek-harness-pojia/" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">bharinosha.github.io</span>
-        <span class="row-desc">开源信息 · t3code 让开发者用手机或任意电脑控制 Claude Code / Codex：通过云端终端和扫码配对，在 30 秒内接管正在运行的编码会话并继续下达任务。公开材料未说明自托管方式、安全边界与收费模式。</span>
-        <span class="row-tail">2026-12-24</span>
-      </div></a></li>
       <li><a href="https://github.com/pingdotgg/t3code" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">github.com</span>
         <span class="row-desc">用户痛点</span>
@@ -203,6 +198,11 @@
         <span class="row-name">github.com</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://bharinosha.github.io/deepseek-harness-pojia/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">bharinosha.github.io</span>
+        <span class="row-desc">开源信息 · t3code 让开发者用手机或任意电脑控制 Claude Code / Codex：通过云端终端和扫码配对，在 30 秒内接管正在运行的编码会话并继续下达任务。公开材料未说明自托管方式、安全边界与收费模式。</span>
+        <span class="row-tail">2026-12-24</span>
       </div></a></li>
       <li><a href="https://bharinosha.github.io/t3code/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">t3code</span>
@@ -247,7 +247,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1339 个 →
+        AI + 开发 共 1366 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -339,7 +339,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4502 个案例 · 178 份生意判断</span>
+    <span>4574 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-25</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

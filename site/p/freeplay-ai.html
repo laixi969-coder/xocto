@@ -83,59 +83,59 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-24</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-25</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>团队通常用电子表格维护测试问题、手动在聊天界面重跑、截图对比回答，或临时写脚本调用模型接口。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未记录该产品用户当前的替代做法；仅能从任务结构推断团队可能用电子表格维护测试问题、手动重跑对话或临时写脚本调用模型接口，但这是推理而非公开事实。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
-      <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
+      <div><dt>xOcto 的判断</dt><dd><strong>解决问题，但需求刚性不足</strong>
         <p>趋势是 LLM 应用从“能跑”进入“可回归、可审计”的工程阶段，评估正从一次性试玩变成发布前的固定关卡。切入可从客服、金融合规等对错误回答代价高的垂直场景做起，把行业测试集和人工复核流程打包成按项目或按评估次数收费的服务，而不是再做一个通用提示词调试台。</p></dd></div>
-      <div><dt>使用理由</dt><dd>相较手工重跑和截图比对，Freeplay AI 把测试用例、会话轨迹和人工审核放在同一流程中，使改动前后的回答可以直接比较并留下审核记录；推断需要在上线前控制回答质量的团队会因此选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集 Freeplay AI 官方仓库的 README、部署文档或可复现的回归测试示例，核验其评估流程和交付结果。</dd></div>
+      <div><dt>使用理由</dt><dd>无法从公开证据说明用户为何选择它：所有引用页面均与 LLM 评估无关，产品说明仅来自候选摘要，缺少可归因的功能文档、案例或反馈，因此选择动机无法成立。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>定位 Freeplay AI 的官方产品域名与仓库，收集其 README、评估流程文档或可复现的回归测试示例，以替换当前全部指向同名游戏与服装站的证据。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>AI 产品与工程团队在修改提示词、切换模型或更新知识库后，用历史会话和测试用例检查回答是否退化，并把可疑输出交给人工复核后再上线。</p>
-      <p>提示词和模型改动的影响难以靠人工逐条比对发现，线上错误往往在用户遇到后才暴露；团队缺少可重复的回归测试和审核记录。</p>
-      <strong>值得试用</strong>
+      <p>AI 产品与工程团队在修改提示词、切换模型或更新知识库后，用历史会话和测试用例检查回答是否退化，并把可疑输出交给人工复核。</p>
+      <p>公开材料中没有可归因到该产品的用户痛点证据：所引页面均为同名游戏站、服装订阅站或手游发行商，未出现任何关于提示词回归、人工比对或审核负担的表述。</p>
+      <strong>值得拆解</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决提示词或模型改动后回答质量退化难以及时发现的问题，团队需要在上线前用测试用例和人工审核确认结果；这是工作流推理。</p></div>
-        <div><span class="field-k">工作流推理</span><p>相较手工重跑和截图比对，Freeplay AI 把测试用例、会话轨迹和人工审核放在同一流程中，使改动前后的回答可以直接比较并留下审核记录；推断需要在上线前控制回答质量的团队会因此选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集 Freeplay AI 官方仓库的 README、部署文档或可复现的回归测试示例，核验其评估流程和交付结果。</p></div>
+        <div><span class="field-k">公开事实</span><p>AI 产品与工程团队在修改提示词或模型配置后，需要判断新版本是否让已有回答变差。Freeplay AI 接收测试用例和历史会话轨迹，运行回归测试并组织人工审核，最终给出可比较的评估结果；具体交付形式和人工确认环节仍待核验。</p></div>
+        <div><span class="field-k">工作流推理</span><p>无法从公开证据说明用户为何选择它：所有引用页面均与 LLM 评估无关，产品说明仅来自候选摘要，缺少可归因的功能文档、案例或反馈，因此选择动机无法成立。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>定位 Freeplay AI 的官方产品域名与仓库，收集其 README、评估流程文档或可复现的回归测试示例，以替换当前全部指向同名游戏与服装站的证据。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">价值</span>
-            <strong>已有支持</strong>
+            <strong>存在反证</strong>
           </div>
-          <p>它解决提示词或模型改动后回答质量退化难以及时发现的问题，团队需要在上线前用测试用例和人工审核确认结果；这是工作流推理。</p>
+          <p>产品主张帮助用户完成：“AI 产品与工程团队在修改提示词或模型配置后，需要判断新版本是否让已有回答变差”。具体痛点强度与不采用代价尚未由用户证据核验。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料只有产品说明和 76 个星标，没有客户案例、用户反馈或持续使用证据，无法判断团队是否已把它纳入发布流程。</p>
+          <p>价值闸门未通过，共识闸门未进入。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>材料未披露定价、付费客户或收入路径；开源项目可能通过托管服务收费，但这是推断，不是已验证事实。</p>
+          <p>价值闸门未通过，模式闸门未进入。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>回归测试和人工审核的交付方式在说明中有提及，但缺少可复现实测、部署文档或审核结果样例，无法确认评估结果是否稳定可核对。</p>
+          <p>价值闸门未通过，求真闸门未进入。</p>
         </article>
       </div>
     </details>
@@ -158,7 +158,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-24。未发现仅限该覆盖范围。 · 2026-12-24</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-25。未发现仅限该覆盖范围。 · 2026-12-25</p>
       </div>
     </div>
   </section>
@@ -184,6 +184,21 @@
       </div>
     </div>
     <ul class="rows desk-list">
+      <li><a href="https://freeplay.io/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">freeplay.io</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://freeplay.games/auth/login" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">freeplay.games</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://www.thefreeplay.com/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">thefreeplay.com</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
       <li><a href="https://jennifersantoso.github.io/freeplay-ai/" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">jennifersantoso.github.io</span>
         <span class="row-desc">开源信息 · AI 产品与工程团队在修改提示词或模型配置后，需要判断新版本是否让已有回答变差。Freeplay AI 接收测试用例和历史会话轨迹，运行回归测试并组织人工审核，最终给出可比较的评估结果；具体交付形式和人工确认环节仍待核验。</span>
@@ -227,7 +242,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1339 个 →
+        AI + 开发 共 1366 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +334,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4502 个案例 · 178 份生意判断</span>
+    <span>4574 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-25</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

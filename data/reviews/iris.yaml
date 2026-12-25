@@ -222,3 +222,46 @@
     artwork while checking color accessibility, researchers under submission or poster deadlines might
     choose it to cut layout adjustment and compliance rework; however, no user feedback or case currently
     supports this causal chain.'
+- id: req-full-iris-2026-12-25
+  project_slug: iris
+  level: full
+  reviewed_at: '2026-12-25T03:10:06Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 候选摘要描述了科研绘图与配色检查任务，但全部公开证据均为同名政府系统（税务申报、事件报告），与科研插图无关，无法还原旧流程、痛点或不采用的后果。
+    evidence_ids:
+    - ev-b7bca1e9826bb14a
+    - ev-567d4553b7a1f17e
+    - ev-4b38ba51cc978737
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Iris 开源仓库的 README、issue 或 discussion，以及科研人员对其生成图稿与配色检查结果的实际反馈。
+  market: ''
+  job: 科研人员在论文投稿或会议海报阶段，把实验数据、图表和图形摘要需求交给 Claude Code 或 Codex 中的 Iris 技能，生成可编辑的科学插图并检查配色可访问性。
+  job_en: At paper submission or conference-poster stage, researchers hand experimental data, figures
+    and graphical-abstract needs to Iris skills in Claude Code or Codex to generate editable scientific
+    illustrations and check color accessibility.
+  pain: 公开材料未提供科研人员对绘图耗时、配色不合规被期刊退回或图形摘要返工的痛点证据；现有证据均为同名政府系统（税务申报、事件报告），与科研绘图无关。
+  pain_en: Public materials provide no evidence of researcher pain around plotting time, journal rejection
+    for non-compliant color schemes, or graphical-abstract rework; all evidence concerns unrelated government
+    systems named IRIS (tax filing, incident reporting).
+  current_alternative: 公开材料未记录科研人员当前如何绕过该任务；候选摘要仅描述产品能力，未说明旧替代方式。
+  current_alternative_en: Public materials do not record how researchers currently work around this task;
+    the candidate summary describes product capabilities only and names no existing alternative.
+  usage_reason: 推断：若 Iris 能让 AI 代理直接接收数据与图形摘要需求并产出图稿、同时检查配色可访问性，可减少在绘图软件中逐步排版和合规返工；但缺少用户反馈或案例支持这一选择动机。
+  usage_reason_en: 'Inference: if Iris lets an AI agent take data and graphical-abstract requests and
+    return artwork while checking color accessibility, it could cut step-by-step layout and compliance
+    rework; however, no user feedback or case supports this choice motive.'

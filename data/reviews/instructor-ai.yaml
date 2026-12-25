@@ -82,3 +82,45 @@
   usage_reason_en: 'Inference: if the product truly generates outlines and quiz banks in one dashboard,
     it could cut copy-and-stitch steps across documents; but with no user feedback or case, it is unconfirmed
     that trainers would choose it for that reason.'
+- id: req-full-instructor-ai-2026-12-25
+  project_slug: instructor-ai
+  level: full
+  reviewed_at: '2026-12-25T03:10:06Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决培训师编写课程大纲与题库的任务，但公开证据仅为“instructor”一词的词典释义，未提供任何用户痛点、现有替代行为或使用场景材料，无法判断需求是否真实存在。
+    evidence_ids:
+    - ev-3dc57cb55c2e856d
+    - ev-e8f1f942e96cf4b7
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Instructor AI 官方产品页面或仓库中的课程生成示例、用户评价与定价信息，核验大纲和题库的实际输出质量及人工校对流程。
+  market: ''
+  job: 培训师或课程设计者在准备新课程时，把课程主题和教学目标整理成结构化大纲与配套题库，并统一管理课程材料。
+  job_en: Trainers or instructional designers preparing a new course turn a topic and learning objectives
+    into a structured outline and quiz bank, then manage the materials in one place.
+  pain: 公开材料未提供任何关于课程编写痛点、用户抱怨或现有替代行为的证据；现有证据仅为“instructor”一词的词典释义，无法支持“手工逐条编写大纲与题库重复劳动多”这一痛点描述。
+  pain_en: No public evidence supports the claimed pain of repetitive manual outline and quiz writing;
+    the only evidence is dictionary definitions of the word 'instructor', which cannot substantiate any
+    user pain.
+  current_alternative: 公开材料未记录培训师当前如何编写大纲与题库，无法确认其替代方式（如 Word、PPT、通用聊天助手等）是否真实存在或被使用。
+  current_alternative_en: Public materials do not document how trainers currently produce outlines and
+    quiz banks, so the claimed alternatives (Word, PowerPoint, general chatbots) cannot be confirmed as
+    actual practice.
+  usage_reason: 由于没有任何关于产品实际能力、用户反馈或使用场景的公开证据，无法说明用户为何会选择它而非现有做法；产品摘要中的功能描述本身不构成使用理由。
+  usage_reason_en: With no public evidence of product capability, user feedback, or usage scenarios, there
+    is no basis to explain why users would choose it over current practice; the product summary's feature
+    description alone is not a usage reason.

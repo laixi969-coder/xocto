@@ -519,3 +519,50 @@
     turns a topic name directly into a playable level, so the user does not have to design exercises or
     convert explanations into questions and instead tests understanding immediately while playing; students
     facing abstract concepts without practice material who accept gamified study would choose it.'
+- id: req-full-game-anything-2026-12-25
+  project_slug: game-anything
+  level: full
+  reviewed_at: '2026-12-25T03:09:42Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决自学者把抽象概念转成可操作练习的需求，痛点是教材与视频难以检验理解、缺少现成练习；公开事实仅有“Play Games. Learn Anything”定位与仓库收藏，未给用户抱怨，故价值成立属工作流结构推理，非用户采用证据。
+    evidence_ids:
+    - ev-3a5b002bf43f3876
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏从 8,552 增至 9,307，说明开发者社区持续关注，但收藏属关注度而非目标学习者采用；公开材料无学习者使用反馈、留存或场景描述，无法判断共识卡在感知还是场景。
+    evidence_ids:
+    - ev-3a5b002bf43f3876
+    - ev-f75ccfd9286a8b83
+  - gate: model
+    status: insufficient
+    reason: 公开材料无定价页、付费主体或收入路径；按开源项目形态推断，钱可能来自 to C 订阅、to B 教育机构授权或 to VC 融资，但均为判断而非已验证事实，存在仅靠融资续命的风险。
+    evidence_ids:
+    - ev-3a5b002bf43f3876
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明生成关卡的形式、生成逻辑与最终交付物，也无部署文档或可复现实测；关卡能否稳定生成、内容是否正确、是否需人工审核边界均缺公开证据。
+    evidence_ids:
+    - ev-3a5b002bf43f3876
+  next_validation: 追踪 Game-Anything 仓库的 README、issue 与 discussion，确认生成关卡的实际形态、学习者使用反馈与部署方式。
+  market: ''
+  job: 备考学生或职业自学者在自学抽象概念（如算法、统计、语法规则）时，打开 Game-Anything 输入主题名称，由 AI 生成一个可交互关卡，通过闯关把概念变成可操作的任务来理解。
+  job_en: An exam-prep student or professional self-learner studying an abstract concept (algorithms,
+    statistics, grammar rules) opens Game-Anything, enters the topic name, and gets an AI-generated interactive
+    level to grasp the concept by playing through it.
+  pain: 公开材料只给出产品定位“Play Games. Learn Anything”与仓库收藏数，未提供用户抱怨或案例；从任务结构推断，痛点是抽象概念靠阅读教材或看视频难以形成可操作理解，自学者缺少把概念转成练习的现成材料，需要自己找题或手工设计练习。
+  pain_en: Public materials only give the tagline and star counts, with no user complaints or cases; inferred
+    from task structure, the pain is that abstract concepts are hard to internalize from reading or video,
+    and self-learners lack ready-made exercises, having to hunt for problems or hand-design practice.
+  current_alternative: 公开材料未说明现有替代；按常见自学路径推断，用户目前依赖教材、视频课程、题库刷题，或让通用聊天机器人解释概念，这些方式都不把概念转成可交互的闯关任务。
+  current_alternative_en: Public materials do not describe current alternatives; inferred from common
+    self-study paths, users rely on textbooks, video courses, problem banks, or a general chatbot explaining
+    the concept, none of which turn it into an interactive level.
+  usage_reason: 推断：相较读教材或刷题库，产品把“输入主题”直接变成可玩的关卡，省去用户自己找题、设计练习的步骤，并把理解结果变成可核对的闯关成败；因此想快速检验自己是否真懂某概念的自学者会在备考或入门新主题时选择它。
+  usage_reason_en: 'Inference: versus reading textbooks or drilling problem banks, the product turns a
+    topic name directly into a playable level, removing the step of finding or designing exercises and
+    making comprehension checkable through pass/fail; self-learners wanting to test whether they truly
+    grasp a concept would choose it when prepping for exams or starting a new topic.'

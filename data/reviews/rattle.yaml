@@ -318,3 +318,44 @@
     so developers need not maintain a separate proof pipeline outside the language to extend correctness
     arguments to executable bytes; systems programmers needing strong correctness guarantees would choose
     it when writing safety-critical code.'
+- id: req-full-rattle-2026-12-25
+  project_slug: rattle
+  level: full
+  reviewed_at: '2026-12-25T03:11:53Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 材料只给出“高性能、强正确性保证、小可信代码库”的目标表述，未说明谁在什么工作节点处理什么输入、交付什么产物，也未说明旧流程痛点与不采用后果，任务与痛点均无法还原。
+    evidence_ids:
+    - ev-d2caf3cd494518f5
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 anthropics/rattle 仓库 README、发布说明与文档页，确认其输入、动作、交付物及所替代的旧工作流。
+  market: ''
+  job: 公开材料只说明 Anthropic 开源了 rattle，目标是开发高性能、通用且具备强正确性保证、可信代码库较小的程序；但未说明谁在什么工作节点、处理什么输入材料、交付什么产物，具体任务无法还原。
+  job_en: Public material only states that Anthropic open-sourced rattle to enable high-performance, general-purpose
+    programs with strong correctness guarantees and a small trusted codebase; it does not say who uses
+    it, at what work step, on what input material, or what output is delivered, so the concrete task cannot
+    be reconstructed.
+  pain: 材料未披露具体痛点：没有说明现有语言或工具在正确性保证、性能或可信代码库规模上让哪类开发者遇到什么困难，也未说明不采用会失去什么。
+  pain_en: 'The material discloses no specific pain: it does not say which developers hit what difficulty
+    with existing languages or tools regarding correctness guarantees, performance, or trusted-codebase
+    size, nor what is lost without it.'
+  current_alternative: 材料未说明 rattle 替代的旧工具、旧流程或人工做法，也未与任何现有语言、验证工具或形式化方法作对比。
+  current_alternative_en: The material does not identify the old tool, workflow, or manual practice that
+    rattle replaces, nor compare it with any existing language, verification tool, or formal method.
+  usage_reason: 缺少输入、动作、交付物与替代对象，无法解释用户为何会选择它；星标与分叉只反映关注度，不能作为使用理由。
+  usage_reason_en: Without inputs, actions, deliverables, or a replaced alternative, there is no basis
+    to explain why users would choose it; stars and forks reflect attention only, not usage reasons.

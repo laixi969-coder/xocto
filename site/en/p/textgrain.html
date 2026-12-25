@@ -82,7 +82,7 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-19</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-25</p>
       </div>
     </div>
     <dl class="decision-list">
@@ -90,13 +90,13 @@
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>The trend is that model vendors are turning provenance marking of generated text into publicly reproducible infrastructure rather than policy statements alone. An entry point is compliance review for content platforms, newsrooms and model deployers: offer auditable watermark embedding and detection as a delivered service, after confirming detection accuracy and cross-model compatibility.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: compared with manual review or after-the-fact declarations, textGrain embeds an entropy-calibrated watermark during generation, and the detector reconstructs the partition and cost table using the same tokenizer, block structure and key, enabling programmatic provenance verification and reducing reviewers&#39; per-document judgment burden; content platforms and model deployers would choose it when auditable provenance marks are required.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: compared with manual review or after-the-fact declarations, textGrain embeds an entropy-calibrated watermark during generation, and the detector reconstructs the partition and cost table using the same tokenizer, context window and keyed pseudorandom construction, so downstream detection can verify provenance and reduce reviewers&#39; per-document judgment burden; content platforms and model deployers would choose it when auditable provenance marks are required.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>Model deployment teams embed an entropy-calibrated watermark during text generation, and content-platform reviewers or provenance verifiers use the same key and tokenizer to detect whether text carries the watermark during publishing or review.</p>
-      <p>Model-generated and human-written text are hard to distinguish, and platforms and institutions lack a reproducible technical way to verify provenance; manual judgment or after-the-fact declarations cannot reliably identify it during review. Public material also shows dedicated ChatGPT watermark-removal tools, indicating provenance marks face removal risk.</p>
+      <p>Model deployment teams embed a detectable provenance watermark during text generation, and content-platform reviewers or provenance verifiers process model-generated text at publishing or review time to determine whether it carries that watermark and verify its source.</p>
+      <p>Model-generated and human-written text are hard to distinguish, and platforms and institutions lack a reproducible technical way to verify provenance; manual judgment or after-the-fact declarations cannot reliably identify it during review. Public material also shows free tools dedicated to removing ChatGPT watermarks, indicating that provenance marks face adversarial removal pressure.</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -104,7 +104,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>Model deployment teams call textGrain&#39;s reference implementation to embed an entropy-calibrated watermark while generating text; content reviewers or provenance verifiers then test whether the text carries that watermark. The repository currently offers only a reference implementation, and the detection workflow, error rates and production delivery remain unverified.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with manual review or after-the-fact declarations, textGrain embeds an entropy-calibrated watermark during generation, and the detector reconstructs the partition and cost table using the same tokenizer, block structure and key, enabling programmatic provenance verification and reducing reviewers&#39; per-document judgment burden; content platforms and model deployers would choose it when auditable provenance marks are required.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: compared with manual review or after-the-fact declarations, textGrain embeds an entropy-calibrated watermark during generation, and the detector reconstructs the partition and cost table using the same tokenizer, context window and keyed pseudorandom construction, so downstream detection can verify provenance and reduce reviewers&#39; per-document judgment burden; content platforms and model deployers would choose it when auditable provenance marks are required.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -157,7 +157,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-19</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-25</p>
       </div>
     </div>
   </section>
@@ -183,14 +183,14 @@ Public information is limited; this view will update as more evidence appears.  
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://github.com/openai/textgrain" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">textgrain</span>
-        <span class="row-desc">Open-source signal · Python reference implementation of &#34;textGrain: Entropy-Calibrated Watermarking for Language Model Text.&#34; | repository stars: 57</span>
-        <span class="row-tail">2026-12-08</span>
-      </div></a></li>
       <li><a href="https://arxiv.org/abs/2612.12290" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">[2612.12290] textGrain: Entropy-Calibrated Watermarking for Language ...</span>
         <span class="row-desc">User pain · We introduce textGrain, an unbiased watermarking method that balances detection power and generation diversity through a continuously adjustable budget for entropy reduction. The method is entropy-calibrated by specifying the allowable entropy reduction at each token position as a fraction of the original next-token sampling entropy.</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://textgrain.si/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">ChatGPT Watermark Remover - Remove ChatGPT Watermark Free</span>
+        <span class="row-desc">User pain · Free ChatGPT watermark remover. Paste text to remove hidden characters, odd spaces, Markdown symbols and long dashes from ChatGPT text in one click.</span>
         <span class="row-tail"></span>
       </div></a></li>
       <li><a href="https://cdn.openai.com/pdf/e9508624-d767-41b6-a26d-e34ca798ada6/textgrain-entropy-calibrated-watermarking-for-language-model-text.pdf" target="_blank" rel="noopener"><div class="row-head desk-row">
@@ -198,10 +198,10 @@ Public information is limited; this view will update as more evidence appears.  
         <span class="row-desc">User pain · The textGrain detector uses the same tokenizer, block and column counts, context-window rule, and keyed pseudorandom construction as generation. At each scored position, the key and observed context window reconstruct the partition, cost table, and selected column. The token identifies its block and hence the relevant cost.</span>
         <span class="row-tail"></span>
       </div></a></li>
-      <li><a href="https://textgrain.si/" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">ChatGPT Watermark Remover - Remove ChatGPT Watermark Free</span>
-        <span class="row-desc">User pain · Free ChatGPT watermark remover. Paste text to remove hidden characters, odd spaces, Markdown symbols and long dashes from ChatGPT text in one click.</span>
-        <span class="row-tail"></span>
+      <li><a href="https://github.com/openai/textgrain" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">textgrain</span>
+        <span class="row-desc">Open-source signal · Python reference implementation of &#34;textGrain: Entropy-Calibrated Watermarking for Language Model Text.&#34; | repository stars: 57</span>
+        <span class="row-tail">2026-12-08</span>
       </div></a></li>
     </ul>
   </section>
@@ -241,7 +241,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=Infrastructure">
-        502 in Infrastructure →
+        509 in Infrastructure →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -333,7 +333,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4502 cases · 178 business reads</span>
+    <span>4574 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-25</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

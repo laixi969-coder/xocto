@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-24</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-25</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未直接描述旧做法；按学术投稿常规推断，研究者依赖导师与同门口头意见、往届录用论文对照、以及 ChatGPT 等通用大模型泛泛评估，缺少锚定真实审稿分布的校准反馈。</dd></div>
+      <div><dt>替代了什么</dt><dd>凭导师与同门口头意见、往届审稿意见、社区经验帖，或直接把摘要丢给通用大模型问“能中吗”，缺少锚定真实评审分布的对照。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势：顶会投稿自评正从导师经验走向工具化，零样本迁移到建筑等邻域说明方法可跨学科复用。切入：面向医疗、法律等垂直领域做审稿模拟与定位工具，按生成一份投稿前 checklist 收费，而非卖席位。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较口头意见与通用大模型泛评，产品以盲评锚定排名把摘要与贡献描述对照真实审稿锚点，直接给出录用概率与定位建议，并把这一步嵌入 Codex/Claude/Gemini 的写作流程，减少研究者自行搜集往届论文并主观比对的一步；投稿截止前需要快速校准定位的研究者会因此选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 P-Accept 仓库的 issue、discussion 与 README 更新，查找用户反馈、校准方法说明或投稿场景的实际使用记录。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较通用大模型泛泛点评，它用盲评锚定排名把摘要与真实评审样本对照，直接给出可比较的录用概率与定位建议，并可在 Codex/Claude/Gemini 工作流内调用，省去作者自行搜集往届评审、反复口头征询的步骤；投稿截止前需要快速定会场与改贡献段的作者会因此选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 P-Accept 仓库的 issue、discussion 与 README 更新，查找用户反馈、与真实录用结果的校准评测或部署说明，以确认实际使用场景与概率输出的可靠性。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>AI 研究者或博士生在向 ICLR、NeurIPS、ICML 等顶会投稿前，处理论文摘要与贡献描述，判断该投哪个会、录用概率大致如何、贡献段如何改写以匹配会议口味。</p>
-      <p>顶会录用率低、审稿口味差异大，投稿前缺少可对照的定位反馈；选错会议或贡献表述不匹配意味着数月工作与一次投稿机会的损失。公开材料只给出产品能力，痛点强度属工作流结构推理。</p>
+      <p>AI 研究者或博士生在向 ICLR、NeurIPS、ICML 等顶会投稿前，把论文摘要与贡献描述输入本地 Web GUI 或 Agent Skill，判断该投哪个会、录用概率大致如何、贡献段如何改写。</p>
+      <p>顶会录用率低、审稿噪声大，投稿前缺少可对照的定位参考；选错会场或贡献表述不清会浪费一整轮投稿周期，而作者往往只能凭导师、同门或往届审稿经验主观判断。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决投稿前判断投哪个会、录用概率与贡献段如何改写的需求，痛点是顶会低录用率下定位反馈稀缺、选错会代价高；公开材料给出摘要与贡献描述输入、盲评锚定排名、概率与定位建议的交付闭环，属工作流结构推理，尚无用户痛点原话。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较口头意见与通用大模型泛评，产品以盲评锚定排名把摘要与贡献描述对照真实审稿锚点，直接给出录用概率与定位建议，并把这一步嵌入 Codex/Claude/Gemini 的写作流程，减少研究者自行搜集往届论文并主观比对的一步；投稿截止前需要快速校准定位的研究者会因此选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 P-Accept 仓库的 issue、discussion 与 README 更新，查找用户反馈、校准方法说明或投稿场景的实际使用记录。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决投稿前判断会场与贡献定位的需求：顶会录用率低、审稿噪声大，选错会场或贡献表述不清会浪费整轮投稿周期。公开仓库显示其以盲评锚定排名输出校准录用概率与定位建议，并可作为 Agent Skill 嵌入工作流，交付路径可确定；此为工作流结构推理，尚无用户反馈佐证痛点强度。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较通用大模型泛泛点评，它用盲评锚定排名把摘要与真实评审样本对照，直接给出可比较的录用概率与定位建议，并可在 Codex/Claude/Gemini 工作流内调用，省去作者自行搜集往届评审、反复口头征询的步骤；投稿截止前需要快速定会场与改贡献段的作者会因此选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 P-Accept 仓库的 issue、discussion 与 README 更新，查找用户反馈、与真实录用结果的校准评测或部署说明，以确认实际使用场景与概率输出的可靠性。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,40 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决投稿前判断投哪个会、录用概率与贡献段如何改写的需求，痛点是顶会低录用率下定位反馈稀缺、选错会代价高；公开材料给出摘要与贡献描述输入、盲评锚定排名、概率与定位建议的交付闭环，属工作流结构推理，尚无用户痛点原话。</p>
+          <p>它解决投稿前判断会场与贡献定位的需求：顶会录用率低、审稿噪声大，选错会场或贡献表述不清会浪费整轮投稿周期。公开仓库显示其以盲评锚定排名输出校准录用概率与定位建议，并可作为 Agent Skill 嵌入工作流，交付路径可确定；此为工作流结构推理，尚无用户反馈佐证痛点强度。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/mikutyan4/P-Accept" target="_blank" rel="noopener">P-Accept · 2026-12-08 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库收藏从 1,366 增至 1,645，说明社区关注度上升，但收藏只反映关注而非持续使用；缺少 issue、讨论或用户反馈说明谁在投稿场景中实际采用、替代了什么旧流程。</p>
+          <p>仓库收藏数从 1,427 增至 1,696，说明社区持续关注，但收藏与关注只属规模信号，不能证明目标研究者已把它留在投稿工作流中；缺少 issue、讨论或用户反馈说明实际使用场景与持续采用。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/mikutyan4/P-Accept" target="_blank" rel="noopener">P-Accept · 2026-12-08 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料未给出定价、付费主体或收入路径；按产品形态推断可能来自研究者个人订阅或机构/实验室采购，但这是判断而非已验证事实，缺少付费与单位经济证据。</p>
+          <p>公开材料未披露定价、付费主体或单位经济；按产品形态推断，付费方可能是投稿的博士生与研究者个人，或实验室与高校采购，但这是判断而非已验证事实，也未见任何收入或采购记录。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/mikutyan4/P-Accept" target="_blank" rel="noopener">P-Accept · 2026-12-08 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>产品承诺校准录用概率，但公开材料未提供校准方法、基准数据或可复现的预测准确度证据，也未说明人工复核边界；交付能否稳定发生尚缺公开验证。</p>
+          <p>“校准录用概率”的准确性缺少可复现的公开验证，仓库未展示与真实录用结果的对照或评测数据；本地 GUI 与 Agent Skill 的交付形态在说明中可见，但概率输出是否可靠、人工边界如何界定仍无公开证据。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/mikutyan4/P-Accept" target="_blank" rel="noopener">P-Accept · 2026-12-08 ↗</a>
+          </div>
         </article>
       </div>
     </details>
@@ -157,7 +169,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-24。未发现仅限该覆盖范围。 · 2026-12-24</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-25。未发现仅限该覆盖范围。 · 2026-12-25</p>
       </div>
     </div>
   </section>
@@ -226,7 +238,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1339 个 →
+        AI + 开发 共 1366 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -278,9 +290,9 @@
         <span class="pager-n">chat-on-steroids</span>
       </a>
 
-      <a class="pager-item pager-next" href="../p/comentr.html">
+      <a class="pager-item pager-next" href="../p/alma.html">
         <span class="pager-k">下一个</span>
-        <span class="pager-n">Comentr</span>
+        <span class="pager-n">alma</span>
       </a>
     </div>
   </nav>
@@ -318,7 +330,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4502 个案例 · 178 份生意判断</span>
+    <span>4574 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-25</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

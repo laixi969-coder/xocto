@@ -87,3 +87,47 @@
     commands with streaming micro-actions remove the step-by-step clicking burden, and 20ms barge-in lets
     users halt before an erroneous action lands, so frequent repetitive desktop operators would choose
     it where natural-language control with instant abort is needed.'
+- id: req-full-dsh-skydive-2-2026-12-25
+  project_slug: dsh-skydive-2
+  level: full
+  reviewed_at: '2026-12-25T03:09:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决跨应用重复桌面操作耗时、纯文本代理无法直接操作界面的问题，语音打断降低误操作代价；这是基于产品能力与旧流程的结构推理，价值结构成立。
+    evidence_ids:
+    - ev-3c275c2be396b7db
+  - gate: consensus
+    status: insufficient
+    reason: 仓库有 44 至 54 星标，说明有开发者关注，但缺少用户反馈、采用案例或讨论，尚不能判断共识强度。
+    evidence_ids:
+    - ev-3c275c2be396b7db
+    - ev-ec2d0c1a3a5b8c9d
+  - gate: model
+    status: insufficient
+    reason: 开源插件未披露定价或付费路径；可能由个人开发者或企业按部署付费，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-3c275c2be396b7db
+  - gate: truth
+    status: insufficient
+    reason: 材料提到低于 1ms 安全制动，但未说明误操作边界、人工确认和失败恢复机制，交付确定性仍需核验。
+    evidence_ids:
+    - ev-3c275c2be396b7db
+  next_validation: 收集该仓库的 issue、讨论或演示记录，核验安全制动、人工确认边界及真实桌面任务中的失败恢复情况。
+  market: ''
+  job: Windows 用户在处理跨应用重复桌面任务（如多窗口间点击、输入）时，用语音向 DeepSeek Harness 发出指令，由插件执行流式微动作，并在代理偏离时立即打断。
+  job_en: Windows users handling repetitive cross-application desktop tasks (clicking and typing across
+    windows) issue voice commands to DeepSeek Harness, which executes streaming micro-actions and can
+    be interrupted immediately when the agent deviates.
+  pain: 手动在多个窗口间切换和重复点击耗时，纯文本代理无法直接操作界面；语音操作若不能即时打断，错误动作会带来风险。
+  pain_en: Switching among windows and repeating clicks is time-consuming, while text-only agents cannot
+    operate the interface; voice control without instant interruption risks erroneous actions.
+  current_alternative: 用户目前手动操作，或使用脚本、宏和通用桌面自动化工具，但这些方案对自然语言指令和即时打断支持有限。
+  current_alternative_en: Users currently act manually or rely on scripts, macros and general desktop
+    automation tools, which offer limited natural-language control and instant interruption.
+  usage_reason: 推断：相较手动切换窗口或预先编写脚本，语音指令加流式微动作可减少逐步点击的负担，20ms 打断让用户能在错误发生前叫停，因此适合高频重复桌面操作者。
+  usage_reason_en: 'Inference: compared with manual window switching or pre-written scripts, voice commands
+    with streaming micro-actions reduce step-by-step clicking, and 20ms barge-in lets users stop errors
+    before they occur, suiting frequent repetitive desktop operators.'

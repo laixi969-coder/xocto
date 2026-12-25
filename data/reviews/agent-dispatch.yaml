@@ -84,3 +84,48 @@
   usage_reason_en: 'Inference: compared with inspecting logs service by service, agent-dispatch routes
     requests locally and repairs broken tool calls and SSE streams, reducing request diagnosis and manual
     repair; developers running coding agents across models would choose it when requests fail.'
+- id: req-full-agent-dispatch-2026-12-25
+  project_slug: agent-dispatch
+  level: full
+  reviewed_at: '2026-12-25T03:07:34Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决编码代理跨模型服务时的请求路由与工具调用、SSE 流损坏问题，开发者需要修复请求才能继续任务；这是基于公开功能说明的工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-72d0638b54680c74
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 329 增至 390，说明存在关注，但没有用户反馈、案例或重复使用证据，不能证明持续采用。
+    evidence_ids:
+    - ev-72d0638b54680c74
+    - ev-bb9e2fe34dfac789
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未披露付费路径或买方；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-72d0638b54680c74
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明修复失败时的处理方式、请求记录保留范围或人工确认边界，交付确定性仍待核验。
+    evidence_ids:
+    - ev-72d0638b54680c74
+  next_validation: 收集 agent-dispatch 仓库的 issue、讨论或文档，核对工具调用与 SSE 修复的失败处理、请求记录范围和人工确认方式。
+  market: ''
+  job: 开发者在本地运行编码代理时，把发往 OpenAI、Anthropic、Gemini 等模型服务的请求交给 agent-dispatch 路由，并在工具调用或 SSE 流损坏时修复请求、查看本地请求记录，以继续完成编码任务。
+  job_en: Developers running coding agents locally route requests to OpenAI, Anthropic, Gemini and other
+    model services through agent-dispatch, repairing broken tool calls or SSE streams and inspecting local
+    request records so the coding task can continue.
+  pain: 公开仓库说明编码代理跨模型服务时会出现工具调用与 SSE 流损坏；若不定位并修复，代理任务会中断。材料未提供用户抱怨或故障频率数据，痛点强度来自工作流结构推理。
+  pain_en: The public repository states that coding agents running across model services encounter broken
+    tool calls and SSE streams; without locating and repairing them, the agent task stops. No user complaints
+    or failure-frequency data are provided, so pain intensity is a workflow-structure inference.
+  current_alternative: 开发者可能直接修改代理配置、逐个服务排查日志，或使用通用代理网关；公开材料未说明这些做法的具体成本。
+  current_alternative_en: Developers may edit agent configuration, inspect logs service by service, or
+    use a general proxy gateway; the public materials do not specify the cost of these approaches.
+  usage_reason: 推断：相较逐个服务排查日志，agent-dispatch 在本地统一路由请求并修复损坏的工具调用与 SSE 流，减少定位和手工修补请求的步骤，因此跨模型运行编码代理的开发者会在请求失败时选择它。
+  usage_reason_en: 'Inference: compared with inspecting logs service by service, agent-dispatch routes
+    requests locally and repairs broken tool calls and SSE streams, reducing request diagnosis and manual
+    repair; developers running coding agents across models would choose it when requests fail.'

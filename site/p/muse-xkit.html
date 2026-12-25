@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-24</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-25</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未说明用户当前做法；结构推理下的旧替代是申请 X 官方 API 密钥并自行维护凭证与接口适配，或使用需登录、需 Cookie 的第三方抓取库。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未直接描述旧做法；按任务结构推断，开发者通常使用 X 官方 API（需申请密钥与配额）、带 Cookie 的抓取脚本或第三方数据服务，并自行维护凭证与接口适配。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势：AI agent 对社媒数据的实时需求正超过官方 API 供给能力，免凭证读取层成为基础设施缺口。切入：面向做舆情监控与竞品追踪的中小团队，把多语言 X 数据接入做成按条数计费的 SaaS 数据管道，避开与大厂数据平台正面竞争。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较申请密钥、维护 Cookie 与接口适配的旧做法，该工具包以仅依赖 Python 标准库、免登录免密钥的方式直接返回帖文、评论与趋势列表，省去凭证申请与维护这一步，因此需要快速接入 X 数据的 agent 开发者会在原型或轻量监控场景选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪该工具包的公开代码仓库（README、issue、discussion 与发布记录），确认实际部署场景、抓取稳定性与是否出现付费或商业使用迹象。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较申请官方 API 密钥或维护 Cookie 脚本，该工具以标准库直接抓取五种语言的帖文与趋势，省去凭证申请与登录态维护这一步，因此需要快速给 agent 接入 X 数据的开发者在原型或轻量监控场景下会选择它；公开材料尚无用户反馈证实该动机。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 muse-xkit 仓库的 issue 与 discussion，确认开发者实际部署场景、抓取稳定性反馈及是否出现付费或托管需求。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>AI agent 开发者在搭建需要读取 X 帖文、评论或热搜的 agent 时，把 Muse XKit 作为数据读取模块接入管线，处理多语言帖文与趋势列表，完成社交内容检索与监控任务。</p>
-      <p>公开材料未记录用户抱怨；从产品说明可作结构推理：接入 X 数据通常需要申请 API 密钥、维护 Cookie 与接口版本适配，这些凭证与维护负担会拖慢 agent 数据管线的搭建。</p>
+      <p>AI agent 开发者在搭建需要读取 X 帖文、评论或热搜的 agent 时，把 muse-xkit 作为数据读取模块接入管线，在无 API 密钥和 Cookie 的条件下完成多语言帖文与趋势抓取。</p>
+      <p>公开仓库说明该工具主打免 API 密钥、免 Cookie、仅用 Python 标准库，这对应开发者申请凭证、维护登录态与适配接口版本的实际摩擦；但公开材料未记录用户抱怨、发生频率或不采用的具体代价，痛点强度属工作流结构推理。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决 agent 开发者读取 X 帖文、评论与热搜的需求，痛点是凭证申请与接口维护负担；免密钥免 Cookie、仅标准库即可交付数据模块，属工作流结构推理，公开材料未含用户抱怨或采用数据。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较申请密钥、维护 Cookie 与接口适配的旧做法，该工具包以仅依赖 Python 标准库、免登录免密钥的方式直接返回帖文、评论与趋势列表，省去凭证申请与维护这一步，因此需要快速接入 X 数据的 agent 开发者会在原型或轻量监控场景选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪该工具包的公开代码仓库（README、issue、discussion 与发布记录），确认实际部署场景、抓取稳定性与是否出现付费或商业使用迹象。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决 AI agent 开发者读取 X 帖文、评论与热搜的需求，痛点是申请 API 密钥、维护 Cookie 与适配接口版本的摩擦；仓库公开说明免密钥、免 Cookie、仅标准库即可抓取五种语言数据，交付物是可直接嵌入管线的读取模块，属工作流结构推理，尚无用户抱怨或采用证据。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较申请官方 API 密钥或维护 Cookie 脚本，该工具以标准库直接抓取五种语言的帖文与趋势，省去凭证申请与登录态维护这一步，因此需要快速给 agent 接入 X 数据的开发者在原型或轻量监控场景下会选择它；公开材料尚无用户反馈证实该动机。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 muse-xkit 仓库的 issue 与 discussion，确认开发者实际部署场景、抓取稳定性反馈及是否出现付费或托管需求。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,40 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决 agent 开发者读取 X 帖文、评论与热搜的需求，痛点是凭证申请与接口维护负担；免密钥免 Cookie、仅标准库即可交付数据模块，属工作流结构推理，公开材料未含用户抱怨或采用数据。</p>
+          <p>它解决 AI agent 开发者读取 X 帖文、评论与热搜的需求，痛点是申请 API 密钥、维护 Cookie 与适配接口版本的摩擦；仓库公开说明免密钥、免 Cookie、仅标准库即可抓取五种语言数据，交付物是可直接嵌入管线的读取模块，属工作流结构推理，尚无用户抱怨或采用证据。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/Jonnyhlkw/muse-xkit" target="_blank" rel="noopener">github.com · 2026-12-10 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料仅有市场覆盖检索与 Meta Muse 个人 agent 页面，未出现该工具包的仓库收藏、下载、issue 或开发者讨论，无法判断目标用户是否持续采用。</p>
+          <p>公开仓库显示 673 个收藏，说明开发者社区已注意到该项目，但收藏只反映关注度，缺少 issue、discussion 或使用反馈证明目标用户持续将其留在工作流中。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/Jonnyhlkw/muse-xkit" target="_blank" rel="noopener">github.com · 2026-12-10 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>工具包标注免费且无定价页，公开材料未说明付费主体或收入路径；这是模式缺口，不否定需求本身。</p>
+          <p>项目以免费开源形式发布，公开材料未见定价、付费主体或单位经济；可能的付费方是需托管或 SLA 的 to B 开发者，但这是判断而非已验证事实，属模式缺口而非需求不存在。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/Jonnyhlkw/muse-xkit" target="_blank" rel="noopener">github.com · 2026-12-10 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料未提供可复现的抓取结果、接口稳定性说明或安全与合规边界，交付能否确定发生尚缺证据。</p>
+          <p>仓库自述免密钥抓取 X 数据，但公开材料缺少可复现的抓取结果、限流与封禁处理说明及合规边界，交付能否稳定发生尚未核验。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/Jonnyhlkw/muse-xkit" target="_blank" rel="noopener">github.com · 2026-12-10 ↗</a>
+          </div>
         </article>
       </div>
     </details>
@@ -157,7 +169,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-24。未发现仅限该覆盖范围。 · 2026-12-24</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-25。未发现仅限该覆盖范围。 · 2026-12-25</p>
       </div>
     </div>
   </section>
@@ -256,7 +268,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1339 个 →
+        AI + 开发 共 1366 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -348,7 +360,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4502 个案例 · 178 份生意判断</span>
+    <span>4574 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-25</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

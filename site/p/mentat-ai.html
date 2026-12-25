@@ -83,30 +83,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-24</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-25</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>网页版聊天助手配合手动上传或复制粘贴文件，或本地脚本调用模型接口；这些替代方式在公开材料中未被直接描述，属结构推断。</dd></div>
+      <div><dt>替代了什么</dt><dd>网页版聊天助手配合手动上传或复制粘贴文件，或本地脚本调用模型接口；公开材料未提供用户实际替代行为的直接证据。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是桌面端助手开始接入本地文件上下文。切入可面向需要反复处理同类文档的岗位，把提示模板做成可共享的岗位流程，而非通用聊天窗口。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较网页聊天需先上传或粘贴文件、再重写提示，该产品通过直接读取本地文件上下文并调用已保存模板，省去上传与重写两步，因此频繁处理同类本地文档的 Windows 用户会在重复任务中选择它；尚无用户反馈证实该动机。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集 mentat-ai 仓库文档或 issue，确认其支持的文件类型、模型切换方式与本地数据处理说明。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较网页聊天工具，产品把“上传/粘贴文件”和“重写提示”两步合并为直接读取本地文件并调用已存模板，减少每份文件的重复操作，因此频繁处理同类本地文档的桌面用户会在该场景下选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集 mentat-ai 仓库 README、issue 与 discussion，确认支持的文件类型、模型切换方式、本地数据处理与隐私说明，以及是否有用户反馈或付费/授权信息。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>Windows 桌面用户在本地处理文档或代码时，需要让 AI 助手直接读取本地文件上下文，并用固定模板反复完成同类提问或内容整理。</p>
-      <p>公开材料只说明产品具备本地文件上下文与可复用提示模板，未披露用户抱怨；从工作流结构推断，网页聊天工具处理本地文件需反复上传或复制粘贴，常用提示每次重写，这是具体但未被用户反馈证实的负担。</p>
+      <p>Windows 桌面用户在处理本地文档（如合同、报告、代码文件）时，需要让助手直接读取文件内容并基于上下文提问或整理，同时反复使用同一套提示模板完成同类任务。</p>
+      <p>公开材料只说明产品具备本地文件上下文与可复用模板；据此推断，旧做法中用户需把文件反复上传或复制粘贴到网页聊天工具，常用提示每次重写，处理多份同类文件时重复劳动明显。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决本地文件反复上传与提示重写的问题，痛点具体；但文件类型与模型切换细节未披露。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较网页聊天需先上传或粘贴文件、再重写提示，该产品通过直接读取本地文件上下文并调用已保存模板，省去上传与重写两步，因此频繁处理同类本地文档的 Windows 用户会在重复任务中选择它；尚无用户反馈证实该动机。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集 mentat-ai 仓库文档或 issue，确认其支持的文件类型、模型切换方式与本地数据处理说明。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决桌面用户在本地文件上提问时反复上传/粘贴与重写提示的痛点；公开材料确认产品具备本地文件上下文与可复用模板，交付路径可还原，但文件类型与结果保存方式未披露，属工作流结构推理。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较网页聊天工具，产品把“上传/粘贴文件”和“重写提示”两步合并为直接读取本地文件并调用已存模板，减少每份文件的重复操作，因此频繁处理同类本地文档的桌面用户会在该场景下选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集 mentat-ai 仓库 README、issue 与 discussion，确认支持的文件类型、模型切换方式、本地数据处理与隐私说明，以及是否有用户反馈或付费/授权信息。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -114,28 +114,31 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决本地文件反复上传与提示重写的问题，痛点具体；但文件类型与模型切换细节未披露。</p>
+          <p>它解决桌面用户在本地文件上提问时反复上传/粘贴与重写提示的痛点；公开材料确认产品具备本地文件上下文与可复用模板，交付路径可还原，但文件类型与结果保存方式未披露，属工作流结构推理。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仅有项目页描述和仓库关注数，没有用户反馈或采用证据。</p>
+          <p>仅有项目页功能描述与仓库关注数（83→217），关注度不等于采用；缺少用户反馈、issue 讨论或客户案例证明场景共识。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://emre-liang.github.io/mentat-ai/" target="_blank" rel="noopener">mentat-ai · 2026-12-23 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源项目未披露付费路径或商业支持方式。</p>
+          <p>开源项目未披露定价、付费路径或商业支持方式；可能来自 to C 个人订阅或 to B 授权，但这是判断而非已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>本地文件读取涉及隐私与权限边界，材料未说明如何处理。</p>
+          <p>本地文件读取涉及隐私与权限边界，公开材料未说明数据处理方式、模型切换细节或人工边界，承诺能否确定性交付尚缺依据。</p>
         </article>
       </div>
     </details>
@@ -158,7 +161,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-24。未发现仅限该覆盖范围。 · 2026-12-24</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-25。未发现仅限该覆盖范围。 · 2026-12-25</p>
       </div>
     </div>
   </section>
@@ -227,7 +230,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=%E9%80%9A%E7%94%A8%E5%8A%A9%E6%89%8B">
-        通用助手 共 204 个 →
+        通用助手 共 206 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +322,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4502 个案例 · 178 份生意判断</span>
+    <span>4574 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-25</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

@@ -40,3 +40,51 @@
   usage_reason_en: 'Inference: compared with manually relaying work across terminals, the product puts
     different agents in one group chat and orchestrates them by SOP, reducing context transfer and result
     consolidation for teams already using multiple coding agents.'
+- id: req-full-lokospace-ai-desktop-2026-12-25
+  project_slug: lokospace-ai-desktop
+  level: full
+  reviewed_at: '2026-12-25T03:10:26Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多个编码智能体分散在各自终端、上下文需人工搬运、改动与讨论难以汇总的痛点；旧做法是手工切换终端并复制输出到文档或评审记录。公开说明已给出输入（多个智能体）、动作（群聊与 SOP
+      编排）和交付（汇总改动与讨论），属工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-86d0813c298806a1
+  - gate: consensus
+    status: insufficient
+    reason: 仓库 911 星只说明开发者关注度，不能证明持续采用；公开材料缺少 issue、讨论或用户反馈说明团队是否真的把多智能体群聊留在日常编码流程中。
+    evidence_ids:
+    - ev-86d0813c298806a1
+  - gate: model
+    status: insufficient
+    reason: 材料提到插件商业化与企业 FDE 方案，但未披露定价、付费客户或采购记录；钱可能来自开发者订阅、插件分成或企业 FDE 服务，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-86d0813c298806a1
+  - gate: truth
+    status: insufficient
+    reason: 群聊编排能否稳定复现、多智能体同时改代码时的人工确认与冲突边界如何设置，公开材料未给出可核验细节，交付确定性尚不清楚。
+    evidence_ids:
+    - ev-86d0813c298806a1
+  next_validation: 收集该仓库的 issue、discussion 与发布说明，核验多智能体群聊编排的实际使用反馈、人工确认边界及插件商业化路径。
+  market: ''
+  job: 已同时使用 Claude Code、Codex、DeepSeek Harness 等编码智能体的开发团队，在需要多个智能体处理同一代码任务时，把它们接入同一桌面群聊，按编排步骤执行并汇总代码改动与讨论结论。
+  job_en: Development teams already running Claude Code, Codex and DeepSeek Harness on the same code task
+    bring those agents into one desktop group chat, run orchestrated steps and consolidate the resulting
+    code changes and discussion.
+  pain: 公开材料只说明产品把多个智能体放进群聊并按 SOP 编排；由此推断，旧流程中每个智能体各占一个终端或会话，上下文需人工复制转述，谁改了什么难以追踪，多智能体并行时汇总成本高。这是工作流结构推理，尚无用户抱怨或案例佐证。
+  pain_en: Public material only states that the product puts multiple agents into a group chat with SOP
+    orchestration; by inference, the old flow keeps each agent in its own terminal or session, forcing
+    manual context copying and relaying and making it hard to track who changed what. This is workflow-structure
+    reasoning, not user-reported pain.
+  current_alternative: 开发者通常在多个终端或聊天窗口间手工切换，复制提示词与输出，再用文档或代码评审记录汇总；也可用单一智能体串行完成全部步骤。
+  current_alternative_en: Developers typically switch manually among terminals or chat windows, copy prompts
+    and outputs, then consolidate in documents or code review records; alternatively a single agent runs
+    all steps serially.
+  usage_reason: 推断：相较手工在多个终端间转述，产品把不同智能体放进同一群聊并按 SOP 编排步骤，省去上下文搬运与结果汇总环节，因此已同时使用多个编码智能体、需要交叉讨论同一代码任务的团队会在该场景选择它。
+  usage_reason_en: 'Inference: compared with manually relaying work across terminals, the product places
+    different agents in one group chat and orchestrates steps by SOP, removing context transfer and result
+    consolidation, so teams already running multiple coding agents on one code task would choose it in
+    that situation.'

@@ -40,3 +40,52 @@
   usage_reason: 无法判断：材料未说明产品通过什么具体动作减少哪一步负担，因此不能给出选择理由。
   usage_reason_en: 'Cannot be judged: the material does not state what concrete action reduces which step
     of burden, so no reason to choose it can be given.'
+- id: req-full-21st-2026-12-25
+  project_slug: 21st
+  level: full
+  reviewed_at: '2026-12-25T03:07:28Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决前端工程师让编码代理生成界面时，团队设计规范与组件偏好无法传给代理、产出需人工逐项核对的需求；痛点刚性在于代理默认不懂既有设计体系，不解决就要返工。公开材料仅一句定位，交付闭环属工作流结构推理，非用户采用证据。
+    evidence_ids:
+    - ev-8092c7b87744538c
+  - gate: consensus
+    status: insufficient
+    reason: 仅有一条产品定位，无采用、评价或场景信号；其余标注为痛点、替代、客户案例、定价、留存的证据均指向无关的 Instagram 地点页，不能支撑共识判断。
+    evidence_ids:
+    - ev-8092c7b87744538c
+    - ev-7517520c815b2f03
+  - gate: model
+    status: insufficient
+    reason: 材料未披露定价、买方或收费方式；按产品形态推断可能面向使用编码代理的前端团队按席位或订阅收费，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-8092c7b87744538c
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明产品接收什么设计规范材料、对编码代理执行什么动作、产出什么交付物，以及人工如何确认结果，交付确定性无法核对。
+    evidence_ids:
+    - ev-8092c7b87744538c
+  next_validation: 收集 21st 官方产品页或文档，确认它接收的设计规范材料、对编码代理执行的具体动作与最终交付物。
+  market: ''
+  job: 前端工程师在让编码代理生成界面时，需要把团队的设计规范、组件偏好和既有设计体系交给代理，并核对生成结果是否符合规范，才能把产出并入真实项目。
+  job_en: Front-end engineers, when having a coding agent generate UI, need to hand the agent the team's
+    design standards, component preferences and existing design system, then check whether the output
+    conforms before merging it into a real project.
+  pain: 公开材料只有一句定位，未直接描述失败点；按工作流结构推理，编码代理默认不了解团队组件库与设计规范，生成结果常需逐项对照规范返工，核对与修正落在工程师身上。这是推理，不是用户口述。
+  pain_en: The public material is a single positioning line and names no failure point; by workflow inference,
+    a coding agent does not know the team's component library or design standards by default, so output
+    must be checked item by item and reworked, with the burden falling on the engineer. This is inference,
+    not user testimony.
+  current_alternative: 材料未披露现有替代方式；按常见做法推断，团队可能靠提示词、设计文档、组件库文档或人工审查来约束代理产出，但这不是候选披露的事实。
+  current_alternative_en: The material names no current alternative; by common practice, teams may rely
+    on prompts, design docs, component-library documentation or manual review to constrain agent output,
+    but this is not a fact disclosed by the candidate.
+  usage_reason: 推断：相较把规范写进提示词或事后人工审查，产品把团队设计规范与组件偏好作为材料交给编码代理，使代理在生成阶段就按既有设计体系产出，减少工程师逐项对照规范返工的那一步；团队已有组件库与设计规范、且用代理生成界面的前端工程师会在这种情况下选择它。
+  usage_reason_en: 'Inference: rather than pasting standards into prompts or reviewing output afterwards,
+    the product hands the team''s design standards and component preferences to the coding agent so it
+    generates within the existing design system, removing the step of item-by-item conformance rework;
+    front-end engineers whose teams already have a component library and design standards and who use
+    agents for UI would choose it in that situation.'

@@ -471,3 +471,52 @@
     agents read over MCP or REST, removing per-task material handling and letting multiple clients share
     one Space with per-client permissions; small teams repeatedly feeding the same project material to
     several agents would try it.'
+- id: req-full-mirabase-2026-12-25
+  project_slug: mirabase
+  level: full
+  reviewed_at: '2026-12-25T03:10:38Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决代理反复获取项目资料、成员间上下文不共享的问题：公开材料显示代理需要精确上下文，而文件、知识与记忆分散；按工作流推理，不解决会导致每次任务重复搬运资料、结果不一致。交付物是带引用的上下文包，结构上可确定。
+    evidence_ids:
+    - ev-ec6febb0a2242e07
+    - ev-77221eeff90832bd
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星数从 1,037 增至 1,494 只反映关注度，不能证明团队已把它纳入工作流；缺少用户反馈、客户案例或公开使用数据说明谁在持续使用。
+    evidence_ids:
+    - ev-47e41d9e092b0866
+    - ev-0bf4332fa9820957
+  - gate: model
+    status: insufficient
+    reason: 公开材料只提到注册获取 API key，未披露定价、席位或存储计费；推断可能按团队席位或用量向 to B 收费，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-77221eeff90832bd
+  - gate: truth
+    status: insufficient
+    reason: 材料提到按 Space 的权限与带引用的检索，但未说明代理读取的确定性、人工确认边界与权限失效后的行为，承诺能否稳定交付仍缺公开文档支撑。
+    evidence_ids:
+    - ev-77221eeff90832bd
+    - ev-ec6febb0a2242e07
+  next_validation: 收集 mirabase 官方文档或定价页，核验按 Space 的权限模型、代理读取的确定性以及计费方式。
+  market: ''
+  job: 使用 Claude Code、Codex、Cursor 等 AI 代理处理项目文件的团队成员，在代理需要读取共享资料时，把版本化文件、可检索知识和长期记忆放进同一个 Space，让代理按任务取得带引用的上下文。
+  job_en: Team members running AI agents such as Claude Code, Codex or Cursor on project files place versioned
+    files, searchable knowledge and long-term memory in one Space so each agent receives cited, task-specific
+    context when it needs shared material.
+  pain: 公开材料显示代理需要精确上下文，而文件、知识与记忆分散在不同工具中；按工作流推理，成员每次任务前要重新挑选、粘贴或上传资料，不同代理之间也难以共享同一份上下文，导致重复整理和结果不一致。
+  pain_en: Public material states agents need precise context while files, knowledge and memory sit in
+    separate tools; by workflow inference, members must re-select, paste or upload material before each
+    task and cannot share one context across agents, causing repeated preparation and inconsistent results.
+  current_alternative: 把文件放在网盘或聊天记录里，再手动复制粘贴给代理；或为每个代理单独配置资料与记忆，缺少跨代理共享的版本化来源。
+  current_alternative_en: Keeping files in cloud drives or chat threads and manually copying them to agents,
+    or configuring material and memory separately for each agent without a shared versioned source.
+  usage_reason: 推断：相较手动复制粘贴，mirabase 的 Context Compiler 把版本化文件、可检索知识和长期记忆编译成每任务一份带引用、受 token 预算约束的上下文包，并由一个
+    Space 同时服务多个 MCP 客户端，减少每次任务前的资料搬运与重复配置，因此反复给代理喂资料的小团队会尝试它。
+  usage_reason_en: 'Inference: compared with manual copy-paste, mirabase''s Context Compiler turns versioned
+    files, searchable knowledge and long-term memory into one cited, token-budgeted context pack per task,
+    and one Space serves multiple MCP clients, cutting per-task material handling and duplicate setup,
+    so small teams that repeatedly feed agents would try it.'

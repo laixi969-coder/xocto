@@ -133,3 +133,48 @@
     environment for parallel execution, Mac developers running agents in batches might choose it when
     local tasks pile up to reduce sequential startup and waiting; however, public materials do not specify
     supported agent types, scheduling method, or delivery results, so this causal chain cannot be confirmed.'
+- id: req-full-locals-2026-12-25
+  project_slug: locals
+  level: full
+  reviewed_at: '2026-12-25T03:10:23Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 公开证据全部指向杰克逊维尔的酒吧 Locals'，与 Mac 上并行运行 AI 代理的产品无关；现有材料只有一句产品摘要，既无用户痛点、旧替代行为，也无交付闭环，无法还原具体任务与不解决的后果。
+    evidence_ids:
+    - ev-524540bf7de3f526
+    - ev-2f39ade0d1e6a2fd
+    - ev-33bf0ed5d734c913
+    - ev-b9e9f31149cb7743
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Locals 产品官网或代码仓库的 README、部署文档与可复现实测，核验其并行调度方式、支持的代理类型及“最高快 3 倍”的测试条件。
+  market: ''
+  job: 开发者在 Mac 上同时运行多个 AI 代理时，需要把多个代理任务放入同一本地环境，调度本地算力并等待任务完成。
+  job_en: Developers running multiple AI agents on a Mac need to place several agent tasks in one local
+    environment, schedule local compute, and wait for them to finish.
+  pain: 公开材料只有一句产品摘要，未提供任何用户抱怨、工作流描述或采用行为；多个代理串行运行会拉长等待、本地算力可能闲置或争抢，这只是从摘要推断的痛点，尚无公开事实支撑。
+  pain_en: Public material contains only a one-line product summary, with no user complaints, workflow
+    descriptions, or adoption behavior; the pain that serial agent runs lengthen waiting and local compute
+    sits idle or is contended is inferred from the summary, not supported by public facts.
+  current_alternative: 公开材料未记录开发者当前如何绕过该问题；按任务结构推测可能是手动开多个终端、串行运行代理或使用云端代理服务，但无证据确认。
+  current_alternative_en: Public material records no current workaround; by task structure one might guess
+    manually opening multiple terminals, running agents serially, or using cloud agent services, but no
+    evidence confirms this.
+  usage_reason: 推断：若 Locals 真能把多个代理任务放进同一本地调度环境并行执行，就能减少逐个启动和等待的步骤，需要批量跑代理的 Mac 开发者会在本地任务积压时选择它；但公开材料未给出任何用户反馈、案例或使用数据，无法确认这一因果。
+  usage_reason_en: 'Inference: if Locals truly places multiple agent tasks in one local scheduling environment
+    for parallel execution, it would cut sequential startup and waiting, so Mac developers running agents
+    in batches would choose it when local tasks pile up; however, public material offers no user feedback,
+    cases, or usage data to confirm this causal link.'

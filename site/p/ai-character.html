@@ -83,59 +83,59 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-23</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-25</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>创作者通常在文本编辑器或聊天工具里手写角色卡 JSON，或直接复制他人模板再逐字段修改，缺少字段级校验。</dd></div>
+      <div><dt>替代了什么</dt><dd>创作者通常直接在聊天工具或文档里手写角色提示词；材料未说明本工具相较手写做法的具体差异。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
-      <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
+      <div><dt>xOcto 的判断</dt><dd><strong>问题已识别，需求强度未明</strong>
         <p>趋势是角色扮演提示词从散落文本变成结构化、可校验的角色卡。切入可放在角色扮演社区或互动内容工作室，把角色卡做成可复用资产；但现有材料看不出谁付费、替代了哪一步旧流程。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较手写 JSON，产品把名字、性格、声音、场景拆成表单字段并在导出前做校验，创作者不必再对照格式文档逐项核对字段名与结构，因此会在新建或批量整理角色卡时选择它；该因果基于产品能力推断，尚无用户反馈佐证。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>查看 ai-character 仓库 README 与在线预览/校验器页面，确认校验规则、导出 JSON 字段结构及与角色扮演前端的兼容说明。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：若校验和 JSON 导出能减少手写提示词时的格式错误，角色扮演创作者会在准备角色卡时试用；但现有材料未给出校验规则或用户反馈，选择理由尚不成立。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 ai-character 的官网定价、客户案例、公开部署文档及 issue/discussion，补足价值闸门证据。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>角色扮演创作者（如 SillyTavern、Character.AI 等平台的卡片作者）在准备新角色时，把名字、性格、声音和场景整理成结构化角色卡，并导出可被角色扮演前端直接加载的 JSON 提示词。</p>
-      <p>公开材料只说明填写与导出功能，未给出用户抱怨；从工作流结构推断，手写角色卡 JSON 时字段名、嵌套结构和必填项容易写错，导致前端加载失败或角色设定丢失，创作者需要反复对照格式文档排查。</p>
-      <strong>值得试用</strong>
+      <p>角色扮演创作者在准备角色设定时，填写名字、性格、声音和场景并导出 JSON 提示词；材料未说明具体是谁、在什么情况下使用。</p>
+      <p>材料只描述了填写与导出功能，未说明此前手工编写角色提示词有什么具体困难或出错情况。</p>
+      <strong>值得拆解</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决角色扮演创作者把角色设定整理成可加载 JSON 提示词的需求；痛点在于手写卡片 JSON 易错字段与结构，不采用则前端加载失败或设定丢失。公开材料仅给出功能说明，价值判断为工作流结构推理，尚无用户抱怨或案例佐证。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较手写 JSON，产品把名字、性格、声音、场景拆成表单字段并在导出前做校验，创作者不必再对照格式文档逐项核对字段名与结构，因此会在新建或批量整理角色卡时选择它；该因果基于产品能力推断，尚无用户反馈佐证。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>查看 ai-character 仓库 README 与在线预览/校验器页面，确认校验规则、导出 JSON 字段结构及与角色扮演前端的兼容说明。</p></div>
+        <div><span class="field-k">公开事实</span><p>ai-character 让角色扮演创作者填写角色卡的名字、性格、声音和场景，经校验后导出 JSON 提示词；具体校验规则和导出格式在现有材料中未展开，仍需核验。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：若校验和 JSON 导出能减少手写提示词时的格式错误，角色扮演创作者会在准备角色卡时试用；但现有材料未给出校验规则或用户反馈，选择理由尚不成立。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 ai-character 的官网定价、客户案例、公开部署文档及 issue/discussion，补足价值闸门证据。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">价值</span>
-            <strong>已有支持</strong>
+            <strong>证据不足</strong>
           </div>
-          <p>它解决角色扮演创作者把角色设定整理成可加载 JSON 提示词的需求；痛点在于手写卡片 JSON 易错字段与结构，不采用则前端加载失败或设定丢失。公开材料仅给出功能说明，价值判断为工作流结构推理，尚无用户抱怨或案例佐证。</p>
+          <p>产品主张帮助用户完成：“ai-character 让角色扮演创作者填写角色卡的名字、性格、声音和场景，经校验后导出 JSON 提示词；具体校验规则和导出格式在现有材料中未展开，仍需核验”。具体痛点强度与不采用代价尚未由用户证据核验。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库 175 星只反映开发者关注度，不能说明角色扮演创作者已持续采用或形成共识；材料缺少 issue、讨论或用户评价等采用侧证据。</p>
+          <p>价值闸门未通过，共识闸门未进入。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源 CLI 与网页预览未披露定价、付费路径或商业交付方式；钱可能来自 to C 创作者订阅或 to B 平台集成，但这是判断而非已验证事实。</p>
+          <p>价值闸门未通过，模式闸门未进入。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>材料未展开校验规则、导出 JSON 的字段结构与目标前端兼容性，也未说明人工确认边界，承诺能否确定性交付尚无法核对。</p>
+          <p>价值闸门未通过，求真闸门未进入。</p>
         </article>
       </div>
     </details>
@@ -158,7 +158,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-23。未发现仅限该覆盖范围。 · 2026-12-23</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-25。未发现仅限该覆盖范围。 · 2026-12-25</p>
       </div>
     </div>
   </section>
@@ -227,7 +227,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%88%9B%E4%BD%9C">
-        AI + 创作 共 537 个 →
+        AI + 创作 共 547 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +319,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4502 个案例 · 178 份生意判断</span>
+    <span>4574 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-25</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

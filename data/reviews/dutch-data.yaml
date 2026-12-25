@@ -41,3 +41,54 @@
   usage_reason_en: 'Inference: compared with manual site-by-site searching, it packages multiple official
     sources as agent-callable interfaces, reducing cross-site lookup and format conversion steps, which
     suits analysts who frequently cite Dutch official data.'
+- id: req-full-dutch-data-2026-12-25
+  project_slug: dutch-data
+  level: full
+  reviewed_at: '2026-12-25T03:09:18Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决荷兰官方数据分散、需逐站检索并保证可引用来源的需求，痛点是跨站查找与来源核对耗时；仓库列出 CBS、Rechtspraak、Tweede Kamer 等七类官方源并以 MCP/CLI
+      交付，属工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-758283f96ca72d05
+  - gate: consensus
+    status: insufficient
+    reason: 仓库有 134 个星标，说明开发者关注度存在，但星标只反映关注而非持续采用；缺少 issue、讨论或用户评价说明谁在什么场景下反复调用，强场景尚未被公开行为证实。
+    evidence_ids:
+    - ev-758283f96ca72d05
+  - gate: model
+    status: insufficient
+    reason: 项目以开源仓库形式发布，未见定价页、赞助或商业授权信息；钱可能来自 to B 研究机构或 to VC 赞助，这是判断而非已验证事实，付费路径尚未公开。
+    evidence_ids:
+    - ev-758283f96ca72d05
+  - gate: truth
+    status: insufficient
+    reason: 仓库描述未披露各数据源的更新频率、覆盖范围、引用格式与错误处理，无法核对交付是否确定发生；中文生态检索也未发现相关材料，交付确定性缺少公开依据。
+    evidence_ids:
+    - ev-758283f96ca72d05
+    - ev-07b42b3f2f2e059f
+  next_validation: 追踪 dutch-data 仓库的 README、issue 与 discussion，收集真实检索案例、各数据源覆盖范围与更新频率说明，以及用户对引用准确性的反馈。
+  market: ''
+  job: 研究荷兰公共政策、司法或统计数据的分析师在撰写报告需要引用官方来源时，通过 MCP 服务器、CLI 或 Claude 技能检索 CBS、Rechtspraak、Tweede Kamer、Rijkswaterstaat
+    等荷兰官方数据，并整理成可引用的结果。
+  job_en: Analysts researching Dutch public policy, judicial, or statistical data use the MCP server,
+    CLI, or Claude skills to retrieve CBS, Rechtspraak, Tweede Kamer, Rijkswaterstaat and other official
+    Dutch data and organize citable results when writing reports that need official sources.
+  pain: 荷兰官方数据分散在 CBS、Politie、Tweede Kamer、Rechtspraak、wetten、Rijkswaterstaat、data.overheid.nl 等多个站点，入口与格式不一，手工逐站检索、下载、核对来源耗时且容易漏引；这是基于仓库所列数据源结构的工作流推理，尚无用户抱怨或案例直接佐证。
+  pain_en: Official Dutch data is scattered across CBS, Politie, Tweede Kamer, Rechtspraak, wetten, Rijkswaterstaat
+    and data.overheid.nl with inconsistent entry points and formats, so manual site-by-site retrieval,
+    download and source checking is slow and prone to missed citations; this is a workflow inference from
+    the listed sources, not yet backed by user complaints or cases.
+  current_alternative: 分析师逐个访问各政府网站手工搜索和下载，或直接让通用 LLM 凭记忆作答，再自行核对来源并复制进文档。
+  current_alternative_en: Analysts manually search and download from each government site one by one,
+    or let a general LLM answer from memory and then verify sources and copy into documents themselves.
+  usage_reason: 推断：相较逐站手工检索，它把多个官方数据源封装为代理可直接调用的 MCP 工具与 CLI，使检索动作发生在生成答案的同一流程内，省去跨站查找、格式转换和事后补引来源的步骤；因此需要频繁引用荷兰官方数据、且已在用
+    Claude 等代理工具的分析师会在写作时选择它。
+  usage_reason_en: 'Inference: compared with manual site-by-site searching, it wraps multiple official
+    sources as agent-callable MCP tools and a CLI so retrieval happens inside the same flow that produces
+    the answer, removing cross-site lookup, format conversion and after-the-fact citation hunting; analysts
+    who frequently cite Dutch official data and already use agent tools like Claude would choose it while
+    drafting.'

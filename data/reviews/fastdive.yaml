@@ -41,3 +41,54 @@
     to understand the current interface and executes actions directly, sparing users from locating elements
     and clicking step by step, so Mac users unfamiliar with scripting would choose it for repetitive desktop
     tasks; real reliability is not published.'
+- id: req-full-fastdive-2026-12-25
+  project_slug: fastdive
+  level: full
+  reviewed_at: '2026-12-25T03:09:26Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决重复性桌面操作需手动定位与点击的痛点，公开材料显示产品会读取屏幕并代为点击、打字、绘制，且发送、支付、删除前会询问；这是工作流结构推理，具体场景与可靠性未细化。
+    evidence_ids:
+    - ev-2395f206ea983993
+    - ev-d36ddc9bf8ca9071
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 公开资料 发布页与 公开代码仓库 仓库说明，无采用规模、用户评价或持续使用证据；公开关注不等于用户已将其留在工作流。
+    evidence_ids:
+    - ev-2395f206ea983993
+    - ev-5354498c4362349d
+  - gate: model
+    status: insufficient
+    reason: 公开材料称产品免费开源、运行在用户自有的 Claude Code 或 Claude、Google、OpenAI 模型上，未见付费路径；买方可能是个人 Mac 用户，也可能是通过 chert.dev
+      托管服务的用户，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-d36ddc9bf8ca9071
+    - ev-5354498c4362349d
+  - gate: truth
+    status: insufficient
+    reason: 屏幕读取与代操作涉及权限与误操作风险，公开材料仅说明发送、支付、删除前会询问，未披露支持的应用范围、权限要求与操作结果确认方式。
+    evidence_ids:
+    - ev-2395f206ea983993
+    - ev-d36ddc9bf8ca9071
+  next_validation: 追踪 Fastdive 官方产品页与 公开代码仓库 仓库的 README、issue 和 release 说明，核验支持的应用范围、屏幕读取权限要求与操作结果确认方式。
+  market: ''
+  job: Mac 用户在屏幕上处理表格、文档或网页时，用语音说出想做的事，让助手读取当前屏幕内容并代为点击、填写、绘制，完成重复性桌面操作。
+  job_en: Mac users working on spreadsheets, documents, or web pages speak what they want done, and an
+    assistant reads the current screen and performs clicks, typing, and drawing to complete repetitive
+    desktop tasks.
+  pain: 公开材料只说明产品会听、看屏幕、点击打字并回话，未直接陈述用户痛点；从工作流结构推断，痛点是重复性桌面操作需手动切换窗口、定位按钮、逐项填写，且不熟悉脚本的用户无法用宏自动化。
+  pain_en: Public materials only describe that the product listens, sees the screen, clicks and types,
+    and talks back, without stating user pain directly; inferred from workflow structure, the pain is
+    that repetitive desktop work requires manually switching windows, locating buttons, and filling fields
+    step by step, and users unfamiliar with scripting cannot automate it with macros.
+  current_alternative: 用户目前手动操作，或使用快捷键、宏脚本、系统自带自动化工具；公开材料未提及任何现有替代方案的用户反馈。
+  current_alternative_en: Users currently operate manually or rely on shortcuts, macro scripts, and built-in
+    automation tools; public materials contain no user feedback on existing alternatives.
+  usage_reason: 推断：相较手动逐步点击或自行编写宏脚本，Fastdive 通过读取屏幕内容理解当前界面并直接执行动作，省去用户定位元素和逐步点击的负担，因此不熟悉脚本的 Mac 用户会在重复桌面任务中选择它；实际可靠性未公开。
+  usage_reason_en: 'Inference: compared with clicking step by step manually or writing macros, Fastdive
+    reads the screen to understand the current interface and executes actions directly, sparing users
+    from locating elements and clicking step by step, so Mac users unfamiliar with scripting would choose
+    it for repetitive desktop tasks; actual reliability is not published.'

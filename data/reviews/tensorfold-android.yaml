@@ -562,3 +562,49 @@
     the phone GPU, letting users chat by voice or text without connectivity or uploading content, reducing
     offline unavailability and sensitive-data exposure concerns; suited to Android users in offline or
     privacy-sensitive situations.'
+- id: req-full-tensorfold-android-2026-12-25
+  project_slug: tensorfold-android
+  level: full
+  reviewed_at: '2026-12-25T03:12:39Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 Android 用户在断网或隐私敏感场景下无法安全使用 AI 对话的需求；公开材料显示 TensorFold 引擎可在本地 GPU 推理，结构上能交付离线对话，但 Android
+      端痛点与不采用代价尚无用户材料直接佐证。
+    evidence_ids:
+    - ev-e4d870459e484075
+    - ev-7fa91510ecdf8054
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只显示 TensorFold 是面向 Mac、GPU 和集群的开源推理引擎，未提供 Android 端下载、使用或持续采用数据，无法判断目标用户是否形成共识。
+    evidence_ids:
+    - ev-7fa91510ecdf8054
+    - ev-071d9642717882cf
+  - gate: model
+    status: insufficient
+    reason: 公开材料未说明 Android App 的定价、付费主体或收入路径；引擎开源不等于 App 有商业模式，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-7fa91510ecdf8054
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未提供 Android 端 Vulkan 推理的可复现结果、模型体积与手机兼容性说明，也未说明安全与人工边界，交付确定性尚缺证据。
+    evidence_ids:
+    - ev-e4d870459e484075
+  next_validation: 追踪 TensorFold 公开代码仓库 仓库的 Android 端发布说明、issue 与 discussion，确认 Vulkan 推理在具体机型上的可复现结果及用户实际使用反馈。
+  market: ''
+  job: Android 用户在无网络或不便联网、且对话内容涉及隐私时，用语音或文字向手机本地模型提问，完成即时问答或文本处理，而不把内容发到云端。
+  job_en: Android users in offline or privacy-sensitive situations use voice or text to query an on-device
+    model for immediate Q&A or text tasks without sending content to the cloud.
+  pain: 公开材料只说明 TensorFold 引擎可在 Apple Silicon、NVIDIA、AMD GPU 上本地推理，未直接记录 Android 用户的具体痛点；结构推理是：云端对话在断网时不可用，隐私内容上传有顾虑，按量计费也构成负担。
+  pain_en: 'Public materials only state that the TensorFold engine runs locally on Apple Silicon, NVIDIA
+    and AMD GPUs and do not directly document Android user pain; structural inference: cloud chat is unavailable
+    offline, uploading private content raises concerns, and metered billing adds cost.'
+  current_alternative: 公开材料未记录 Android 用户当前替代方式；结构推理是：用户通常使用云端聊天应用，或在断网时放弃使用 AI 对话。
+  current_alternative_en: 'Public materials do not record current Android alternatives; structural inference:
+    users typically rely on cloud chat apps or forgo AI conversation when offline.'
+  usage_reason: 推断：相较云端聊天，TensorFold 把模型推理放在手机 GPU 本地完成，用户无需联网即可对话，内容不出设备，因此断网或处理隐私材料时会选择它；公开材料尚无用户反馈证实这一选择。
+  usage_reason_en: 'Inference: compared with cloud chat, TensorFold runs inference locally on the phone
+    GPU, so users can converse without a network and content stays on-device; users would choose it offline
+    or when handling private material, but public materials lack user feedback confirming this.'

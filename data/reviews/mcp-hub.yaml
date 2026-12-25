@@ -40,3 +40,45 @@
   usage_reason_en: 'Inference: compared with editing config in each client, it connects servers and shows
     tool lists in one window, reducing repeated configuration and cross-client checking for local developers
     using several AI clients.'
+- id: req-full-mcp-hub-2026-12-25
+  project_slug: mcp-hub
+  level: full
+  reviewed_at: '2026-12-25T03:10:34Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多 AI 客户端下 MCP 服务器配置分散、工具清单需逐个核对的痛点；任务与交付物（统一连接、集中工具清单）具体，属工作流结构推理，尚无用户反馈佐证。
+    evidence_ids:
+    - ev-f2bb3a7822ebf513
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星数这一关注度指标，没有 issue、讨论或用户反馈说明多客户端用户是否实际采用，无法判断采用共识。
+    evidence_ids:
+    - ev-f2bb3a7822ebf513
+  - gate: model
+    status: insufficient
+    reason: 开源桌面应用，公开材料未见定价或商业授权说明；付费方可能是个人开发者或团队工具采购，属判断而非已验证事实。
+    evidence_ids:
+    - ev-f2bb3a7822ebf513
+  - gate: truth
+    status: insufficient
+    reason: 未核验其与各 AI 客户端自带配置界面的差异，也未确认集中工具管理在多客户端环境下能否确定性交付。
+    evidence_ids:
+    - ev-f2bb3a7822ebf513
+  next_validation: 收集该仓库的 issue 与 discussion，确认用户实际反馈的多客户端配置重复与工具清单核对场景。
+  market: ''
+  job: 本地同时使用多个 AI 客户端的开发者在接入多个 MCP 服务器时，处理各客户端的服务器配置与工具清单，完成统一连接与工具管理。
+  job_en: Developers running several AI clients locally handle MCP server configuration and tool listings
+    across clients to complete unified connection and tool management.
+  pain: 公开材料显示每个 AI 客户端各自配置 MCP 服务器，工具清单分散，切换客户端时需重复配置并逐个核对（结构推理）。
+  pain_en: Public material shows each AI client configures MCP servers separately, tool lists are scattered,
+    and switching clients requires repeated configuration and one-by-one checking (structural inference).
+  current_alternative: 在每个 AI 客户端里分别手工编辑配置文件，逐个核对已连接的工具。
+  current_alternative_en: Manually editing config files in each AI client separately and checking connected
+    tools one by one.
+  usage_reason: 推断：相较逐个客户端改配置再核对工具，它在一个桌面窗口里集中连接服务器并展示各服务器工具清单，减少重复配置与跨客户端切换核对的步骤，适合同时使用多个 AI 客户端的本地开发者。
+  usage_reason_en: 'Inference: instead of editing config in each client and checking tools one by one,
+    it connects servers and shows each server''s tool list in one desktop window, cutting repeated configuration
+    and cross-client checking for local developers using several AI clients.'

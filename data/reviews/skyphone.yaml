@@ -132,3 +132,53 @@
   usage_reason_en: 'Inference: skyphone streams the phone screen to a computer-use engine and turns voice
     or text commands into taps and typing, reducing manual step-by-step operation, so users needing remote
     assistance or repetitive Android phone operations would choose it.'
+- id: req-full-skyphone-2026-12-25
+  project_slug: skyphone
+  level: full
+  reviewed_at: '2026-12-25T03:12:19Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 Android 手机远程操作和重复任务自动化的需求，痛点是手动点击输入步骤多；公开仓库说明其通过 WebRTC 流式传输屏幕并执行语音或文本命令，交付闭环可还原，但这是工作流结构推理，尚无用户痛点或采用证据。
+    evidence_ids:
+    - ev-f7ab213f3e486ae0
+    - ev-d9e419d8f9c35aaa
+  - gate: consensus
+    status: insufficient
+    reason: 仓库获得 988 至 1,092 星，显示开发者社区有明确关注，但星标只属关注度证据，不能证明持续采用或工作流留存；公开材料缺少 issue、讨论或用户反馈来确认场景共识。
+    evidence_ids:
+    - ev-d9e419d8f9c35aaa
+    - ev-014c4922d04b71d1
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或商业模式，买方可能是个人开发者或移动设备运维团队，这是判断而非已验证事实；公开材料没有付费路径或采购记录。
+    evidence_ids:
+    - ev-f7ab213f3e486ae0
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明支持的操作范围、安全边界、人工确认机制和交付确定性；公开仓库仅描述屏幕流式传输与命令执行，无法核验承诺能否稳定交付。
+    evidence_ids:
+    - ev-f7ab213f3e486ae0
+    - ev-d9e419d8f9c35aaa
+  next_validation: 收集 skyphone 仓库的 README、issue 或发布说明，核验支持的操作范围、安全边界、人工确认机制和部署方式。
+  market: ''
+  job: Android 用户或移动设备测试运维人员在需要远程操作手机时，通过语音或文本命令让 AI 查看手机屏幕并执行点击、输入等操作，以完成设置、查找或重复任务。
+  job_en: Android users or mobile device test/ops staff needing remote phone operation use voice or text
+    commands to let AI view the phone screen and perform taps, typing, and other actions to complete setup,
+    lookup, or repetitive tasks.
+  pain: 公开材料仅说明 skyphone 能流式传输屏幕并执行命令，未提供用户抱怨或案例；从工作流结构推断，手机上的重复点击输入和远程协助需要逐步手动操作，步骤多且难以自动化。
+  pain_en: Public materials only describe skyphone's screen streaming and command execution, with no user
+    complaints or cases; inferred from workflow structure, repetitive tapping/typing and remote assistance
+    require manual step-by-step operation, involving many steps and being hard to automate.
+  current_alternative: 用户目前手动操作手机，或使用 ADB 等命令行工具逐条执行指令；公开材料未展示 skyphone 用户实际采用的替代行为。
+  current_alternative_en: Users currently operate phones manually or use command-line tools such as ADB
+    to execute instructions one by one; public materials do not show actual adoption behavior of skyphone
+    users.
+  usage_reason: 推断：相较手动逐步操作或逐条 ADB 指令，skyphone 将手机屏幕实时流式传输给计算机使用引擎，并把语音或文本命令转成点击、输入等动作，减少用户手动逐步操作，因此需要远程协助或重复操作
+    Android 手机的用户会选择它。
+  usage_reason_en: 'Inference: compared with manual step-by-step operation or one-by-one ADB commands,
+    skyphone streams the phone screen to a computer-use engine and turns voice or text commands into taps
+    and typing, reducing manual step-by-step operation, so users needing remote assistance or repetitive
+    Android phone operations would choose it.'

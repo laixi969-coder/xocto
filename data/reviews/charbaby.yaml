@@ -94,3 +94,53 @@
     and other targets, removing manual modeling or outsourcing wait and cost while avoiding cloud uploads;
     indie game and animation teams with data concerns or limited budgets would therefore choose it during
     character prototyping.'
+- id: req-full-charbaby-2026-12-25
+  project_slug: charbaby
+  level: full
+  reviewed_at: '2026-12-25T03:08:34Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决美术把角色参考照片变成带骨骼贴图、可导入 Blender/Unreal 的写实 3D 角色的需求；痛点是手工建模或外包耗时费钱、云端上传有数据顾虑。公开材料给出输入、确定性阶段与输出目标，属工作流结构推理，尚无用户抱怨或采用数据。
+    evidence_ids:
+    - ev-3945b569ae2d4d29
+    - ev-eb3199b21e7c689b
+    - ev-e98e1d6b212b053d
+  - gate: consensus
+    status: insufficient
+    reason: 仓库有 406 个星标，说明开发者关注，但星标只属关注度；材料没有用户反馈、客户案例或持续使用证据，无法判断美术是否真的把它留在角色制作流程里。
+    evidence_ids:
+    - ev-8181dcbb658091e1
+  - gate: model
+    status: insufficient
+    reason: MIT 开源、本地无头运行且基础网格 CC0，但材料未披露收费、托管、支持服务或企业采购路径；钱可能来自 to B 定制或 to VC，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-3945b569ae2d4d29
+    - ev-eb3199b21e7c689b
+  - gate: truth
+    status: insufficient
+    reason: 材料列出 ingest→base→fit_face→skin→hair→eval 的确定性阶段和 Blender/Unreal 输出目标，但未说明生成角色的写实质量、人工修整量及导入后的可用性，交付结果能否稳定核对仍缺证据。
+    evidence_ids:
+    - ev-eb3199b21e7c689b
+    - ev-e98e1d6b212b053d
+  next_validation: 收集 charbaby 仓库的示例输出、issue 与 discussion，核对生成角色的写实质量、人工修整量以及导入 Blender、Unreal 后的可用性。
+  market: ''
+  job: 游戏或动画美术在拿到角色参考照片（正面、四分之三侧、侧面、背面及可选眼部特写）后，需要把照片变成带骨骼和贴图、可导入 Blender 或 Unreal 的写实 3D 角色，并在进入正式制作前检查模型。
+  job_en: Game or animation artists who have character reference photos (front, three-quarter, profile,
+    back, optional eye close-ups) need to turn them into rigged, textured, realistic 3D characters importable
+    into Blender or Unreal, and review the model before production.
+  pain: 公开材料未直接记录用户抱怨；从工作流结构推断，从参考图手工建模、绑定、贴图或外包制作写实角色周期长、成本高，且把角色素材上传云端生成存在数据外泄顾虑。
+  pain_en: Public materials do not record user complaints directly; inferred from workflow structure,
+    manually modeling, rigging, and texturing realistic characters from reference photos or outsourcing
+    is slow and costly, and uploading character assets to cloud generation raises data-leak concerns.
+  current_alternative: 美术手工建模与绑定、外包给 3D 角色制作方，或使用云端图像转 3D 服务。
+  current_alternative_en: Manual modeling and rigging by artists, outsourcing to 3D character studios,
+    or using cloud image-to-3D services.
+  usage_reason: 推断：charbaby 在本地无头运行，按 ingest→base→fit_face→skin→hair→eval 的确定性阶段直接把参考照片生成带骨骼和贴图的角色并输出到
+    Blender/Unreal，省去手工建模或外包的等待与费用，也避免素材上传云端；因此有数据顾虑或预算有限的独立游戏、动画团队会在角色原型阶段选择它。
+  usage_reason_en: 'Inference: charbaby runs locally and headless, using deterministic stages (ingest→base→fit_face→skin→hair→eval)
+    to turn reference photos directly into rigged, textured characters exported to Blender/Unreal, removing
+    manual modeling or outsourcing wait and cost while avoiding cloud uploads; indie game and animation
+    teams with data concerns or limited budgets would therefore choose it during character prototyping.'

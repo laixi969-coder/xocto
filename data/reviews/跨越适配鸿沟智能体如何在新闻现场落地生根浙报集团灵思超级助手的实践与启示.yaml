@@ -42,3 +42,49 @@
   usage_reason_en: 'Inference: the agent takes on-site material and assembles a draft, cutting the step
     of building a piece from scratch so reporters only verify facts and wording; deadline-pressed reporters
     would choose it at the on-site organization stage.'
+- id: req-full-跨越适配鸿沟智能体如何在新闻现场落地生根浙报集团灵思超级助手的实践与启示-2026-12-25
+  project_slug: 跨越适配鸿沟智能体如何在新闻现场落地生根浙报集团灵思超级助手的实践与启示
+  level: full
+  reviewed_at: '2026-12-25T03:13:17Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决记者把现场采访记录整理成可发布稿件的需求，痛点是截稿前手工拼稿易遗漏、耗时；公开报道显示浙报集团已在新闻现场试用该助手，属工作流结构推理，尚无记者自述痛点数据。
+    evidence_ids:
+    - ev-181bd5fa908cd6af
+    - ev-8b72a1b636b0d447
+  - gate: consensus
+    status: insufficient
+    reason: 报道只讨论智能体在新闻现场的适配问题，未给出记者采用规模、持续使用或留存证据，无法判断共识是否形成。
+    evidence_ids:
+    - ev-181bd5fa908cd6af
+    - ev-8b72a1b636b0d447
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、付费方或采购方式；按媒体机构内部工具推断可能由浙报集团自建自用，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-181bd5fa908cd6af
+  - gate: truth
+    status: insufficient
+    reason: 未说明事实核对由谁完成、错误如何拦截、稿件交付形态如何确定，承诺能否确定性交付仍缺公开材料。
+    evidence_ids:
+    - ev-8b72a1b636b0d447
+  next_validation: 追踪浙报集团或灵思超级助手的官方产品页、部署说明或公开案例，确认其输入材料格式、交付形态与人工事实核对边界。
+  market: ''
+  job: 记者在新闻现场采集采访记录与现场信息后，需要把这些零散材料整理成可发布的稿件初稿，并核对事实与表述后发稿。
+  job_en: After gathering interview notes and on-site information, reporters need to turn scattered material
+    into a publishable draft and verify facts and wording before filing.
+  pain: 现场素材零散、截稿时间紧，记者需在有限时间内手工拼稿，容易遗漏要点或误写表述；公开报道只呈现了落地适配的讨论，未给出记者自述的痛点数据。
+  pain_en: On-site material is scattered and deadlines are tight, so reporters must assemble drafts by
+    hand under time pressure, risking missed points or misstatements; the public coverage only discusses
+    deployment fit and gives no reporter-reported pain data.
+  current_alternative: 记者手工整理笔记、套用稿件模板写作，或借助通用写作助手生成初稿后再人工核对事实。
+  current_alternative_en: Reporters manually organize notes, write from templates, or use generic writing
+    assistants to generate drafts and then verify facts by hand.
+  usage_reason: 推断：相较从零拼稿，智能体直接接收现场材料并整理成初稿，省去记者逐段组织素材的步骤，记者只需核对事实与表述，因此赶截稿的记者会在现场整理环节选择它。
+  usage_reason_en: 'Inference: rather than building a piece from scratch, the agent takes on-site material
+    and assembles a draft, removing the step of organizing material paragraph by paragraph so reporters
+    only verify facts and wording; deadline-pressed reporters would choose it at the on-site organization
+    stage.'

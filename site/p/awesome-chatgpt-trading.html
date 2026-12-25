@@ -82,21 +82,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-24</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-25</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>仓库自述的旧做法是手动拼回测脚本并手动在 Alpaca 下单；公开材料未说明用户实际如何完成这一流程或是否已采用其他工具。</dd></div>
+      <div><dt>替代了什么</dt><dd>公开材料未说明用户当前如何完成该任务；按行业常识，个人量化者通常自行编写回测脚本、使用 TradingAgents 等开源框架或券商自带工具，但仓库未记录它实际替代了哪一步。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>解决问题，但需求刚性不足</strong>
         <p>趋势：散户量化正从手写策略代码转向用自然语言指挥多代理协作，券商 API 把实盘门槛拉低。切入：面向资产 10 万美金以下的散户做&#34;自然语言→多代理投票→Alpaca 执行&#34;的按月订阅或按份决策报告收费，避开机构量化正面竞争。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较手动拼脚本和下单，该仓库把多空委员会投票、回测与 Alpaca 下单串成一条代理流程，减少手工衔接；但公开材料没有用户反馈或案例证明哪类用户会因此选择它，且 GPT-6.3 Astra 等表述无法核实。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪该仓库的 issue、discussion 与 README 部署文档，确认是否有用户报告实际运行回测或 Alpaca 模拟/实盘流程、替代了何种旧做法，以及 GPT-6.3 Astra 等能力是否可复现。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较手写回测脚本，仓库把多空委员会投票与 Alpaca 下单串成一条流水线，省去拼接多个代理的步骤；但缺少用户反馈或案例说明谁会因此选择它，且“GPT-6.3 Astra 作为大脑”的自动交易叙事本身不构成采用理由。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪该仓库的 issue、discussion 与 README 更新，确认是否有用户报告实际部署、替代了哪一步旧流程，以及是否公开回测或实盘结果与人工确认边界。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>个人量化交易者或金融专业学生，在笔记本上处理行情与回测数据，希望用 AI 代理生成多空委员会投票并接入 Alpaca 模拟或实盘下单，最终由人工确认仓位。</p>
-      <p>公开材料只说明需要手动拼回测脚本和 Alpaca 下单，未给出用户抱怨、不采用代价或发生频率；产品说明本身不能证明痛点刚性。</p>
+      <p>个人量化交易者或金融专业学生在笔记本上处理行情与策略材料，想完成从回测到 Alpaca 模拟/实盘下单的完整交易决策流程，并保留一份可回看的决策日志。</p>
+      <p>公开材料只说明仓库把 Vibe-Trading、TradingAgents 等代理与 GPT-6.3 Astra 拼在一起，未给出用户自述的痛点、发生频率或不采用的具体代价；把多空委员会投票与自动下单包装成“交易现在”更像功能堆叠，而非可核对的用户问题。</p>
       <strong>值得拆解</strong>
     </details>
 
@@ -104,8 +104,8 @@
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">公开事实</span><p>个人量化交易者或想从零学起的新手，在笔记本上手动拼回测脚本和 Alpaca 下单；该仓库把 GPT-6.3 Astra 接入 Vibe-Trading、TradingAgents 等现成代理，自动完成多空委员会投票与 Alpaca 模拟/实盘下单，交付一份可回测的交易决策日志，人工仍需确认最终仓位。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较手动拼脚本和下单，该仓库把多空委员会投票、回测与 Alpaca 下单串成一条代理流程，减少手工衔接；但公开材料没有用户反馈或案例证明哪类用户会因此选择它，且 GPT-6.3 Astra 等表述无法核实。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪该仓库的 issue、discussion 与 README 部署文档，确认是否有用户报告实际运行回测或 Alpaca 模拟/实盘流程、替代了何种旧做法，以及 GPT-6.3 Astra 等能力是否可复现。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较手写回测脚本，仓库把多空委员会投票与 Alpaca 下单串成一条流水线，省去拼接多个代理的步骤；但缺少用户反馈或案例说明谁会因此选择它，且“GPT-6.3 Astra 作为大脑”的自动交易叙事本身不构成采用理由。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪该仓库的 issue、discussion 与 README 更新，确认是否有用户报告实际部署、替代了哪一步旧流程，以及是否公开回测或实盘结果与人工确认边界。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -114,6 +114,9 @@
             <strong>存在反证</strong>
           </div>
           <p>产品主张帮助用户完成：“个人量化交易者或想从零学起的新手，在笔记本上手动拼回测脚本和 Alpaca 下单；该仓库把 GPT-6.”。具体痛点强度与不采用代价尚未由用户证据核验。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/51bodila/awesome-chatgpt-trading" target="_blank" rel="noopener">awesome-chatgpt-trading · 2026-12-12 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-24。未发现仅限该覆盖范围。 · 2026-12-24</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-25。未发现仅限该覆盖范围。 · 2026-12-25</p>
       </div>
     </div>
   </section>
@@ -226,7 +229,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%95%86%E4%B8%9A">
-        AI + 商业 共 802 个 →
+        AI + 商业 共 810 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +321,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4502 个案例 · 178 份生意判断</span>
+    <span>4574 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-25</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

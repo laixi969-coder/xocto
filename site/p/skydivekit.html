@@ -83,21 +83,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-24</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-25</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>开发者通常自写脚本、录制演示或使用通用代理框架；公开材料未说明这些旧做法在何处失败，也未说明 SkydiveKit 相对它们的具体改进。</dd></div>
+      <div><dt>替代了什么</dt><dd>开发者通常自行编写脚本、录制演示或依赖通用代理框架，缺少可中断动作与过期屏幕检查的现成实验环境。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>解决问题，但需求刚性不足</strong>
         <p>趋势是电脑操作代理开始把可中断执行和屏幕状态校验做成基础能力。切入可面向需要安全演示或测试桌面自动化的开发团队，先卖可复现的测试与演示环境，而非通用代理。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较自写脚本，它把可中断动作与过期屏幕检查封装为可运行实验，减少搭建安全演示环境的步骤；但项目自述为受 OpenAI Skydive 启发的独立实验，缺少用户反馈证明该负担真实存在。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 SkydiveKit 仓库的 issue、discussion 与 release 说明，核验是否有开发者报告实际使用场景、误操作问题及可中断动作的复现结果。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较自写脚本，SkydiveKit 把可中断动作和过期屏幕检查封装为可运行实验，减少搭建安全演示与复现调试环境的步骤，适合需要验证桌面代理可靠性的开发团队。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 SkydiveKit 仓库的 issue、discussion 与发布说明，确认是否有开发者报告实际使用场景、复现结果或持续采用。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
       <p>开发电脑操作代理的工程师在调试或演示桌面任务时，处理界面截图与操作指令，需要让代理执行动作并在屏幕状态变化时安全中断。</p>
-      <p>公开材料只说明产品具备可中断动作与过期屏幕检查，未给出用户抱怨、误操作事故或调试复现困难的任何证据；痛点来自功能反推，而非可观察的用户行为。</p>
+      <p>桌面代理若在屏幕已变化后继续点击，可能造成误操作；调试时中断与恢复过程也难复现。</p>
       <strong>值得拆解</strong>
     </details>
 
@@ -105,8 +105,8 @@
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">公开事实</span><p>开发者在调试或演示电脑操作代理时打开 SkydiveKit，输入操作指令后，它通过 Rust 与 Tauri 执行可中断的界面动作，并在屏幕状态过期时检查，最终给出操作结果；具体交付与人工确认流程仍待核验。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较自写脚本，它把可中断动作与过期屏幕检查封装为可运行实验，减少搭建安全演示环境的步骤；但项目自述为受 OpenAI Skydive 启发的独立实验，缺少用户反馈证明该负担真实存在。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 SkydiveKit 仓库的 issue、discussion 与 release 说明，核验是否有开发者报告实际使用场景、误操作问题及可中断动作的复现结果。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较自写脚本，SkydiveKit 把可中断动作和过期屏幕检查封装为可运行实验，减少搭建安全演示与复现调试环境的步骤，适合需要验证桌面代理可靠性的开发团队。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 SkydiveKit 仓库的 issue、discussion 与发布说明，确认是否有开发者报告实际使用场景、复现结果或持续采用。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -158,7 +158,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-24。未发现仅限该覆盖范围。 · 2026-12-24</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-25。未发现仅限该覆盖范围。 · 2026-12-25</p>
       </div>
     </div>
   </section>
@@ -227,7 +227,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1339 个 →
+        AI + 开发 共 1366 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +319,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4502 个案例 · 178 份生意判断</span>
+    <span>4574 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-25</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

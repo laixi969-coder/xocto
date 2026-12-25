@@ -399,3 +399,53 @@
     records, letting AI assist on structured materials and reducing manual data transfer and later source-by-source
     tracing; investment researchers who repeatedly organize company documents and deliver reviewable drafts
     would therefore choose it.'
+- id: req-full-dayu-research-2026-12-25
+  project_slug: dayu-research
+  level: full
+  reviewed_at: '2026-12-25T03:08:58Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决投研资料分散、手工整理耗时以及 AI 结论难追溯的问题，数据契约与 Python 工具指向可复核的研究底稿；此为工作流结构推理，公开材料仅有仓库定位与星标，无用户抱怨或采用记录。
+    evidence_ids:
+    - ev-8758531311c9a645
+    - ev-efb4b1bd409c7564
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 83 增至 99 只说明开发者关注，材料中没有投研人员评价、客户案例或持续使用证据，无法确认该工作流已形成共识。
+    evidence_ids:
+    - ev-8758531311c9a645
+    - ev-efb4b1bd409c7564
+  - gate: model
+    status: insufficient
+    reason: 材料未披露定价、付费方或商业交付方式；开源仓库本身不能证明券商、基金或独立研究者会付费，买方归属属判断而非已验证事实。
+    evidence_ids:
+    - ev-8758531311c9a645
+  - gate: truth
+    status: insufficient
+    reason: 数据契约的具体字段、输入数据来源、AI 分析动作与人工复核边界均未在公开材料中展开，交付能否确定性发生仍缺少可核对依据。
+    evidence_ids:
+    - ev-8758531311c9a645
+    - ev-efb4b1bd409c7564
+  next_validation: 收集 dayu-research 仓库 README 与文档中的示例数据契约、输入数据来源和人工复核流程说明。
+  market: ''
+  job: 投资研究人员在整理某家公司的财报、公告与市场数据时，用 Python 工具和数据契约把材料结构化，再让 AI 辅助产出带来源记录、可供同事复核的研究底稿。
+  job_en: Investment researchers organizing a company's financials, filings and market data use Python
+    tools and data contracts to structure the material, then let AI assist in producing a source-traceable
+    research draft that colleagues can review.
+  pain: 公开材料只给出仓库定位（AI 辅助投研协议、Python 工具与数据契约），未记录用户抱怨；从工作流结构推断，投研材料分散在公告、财报与行情数据中，手工搬运耗时，而 AI 直接生成的结论缺少来源与计算过程，复核成本高。
+  pain_en: Public material only states the repository's positioning (AI-assisted investment research protocols,
+    Python tools and data contracts) with no recorded user complaints; inferred from workflow structure,
+    research inputs are scattered across filings, statements and market data, manual transfer is slow,
+    and AI conclusions lack source and calculation trails, making review costly.
+  current_alternative: 研究人员通常用电子表格、自写脚本和文档手工整理数据，再在聊天工具里让 AI 总结，来源与计算过程需另行核对（推断，公开材料未描述现有替代）。
+  current_alternative_en: Researchers typically organize data manually with spreadsheets, self-written
+    scripts and documents, then ask AI in chat tools to summarize, checking sources and calculations separately
+    (inference; public material does not describe current alternatives).
+  usage_reason: 推断：相较表格加聊天工具的旧做法，数据契约把输入字段与来源固定下来，AI 在结构化材料上生成结论时来源可回溯，减少事后逐条核对出处这一步；需要反复整理多家公司资料并交付可复核底稿的投研人员会因此选择它。
+  usage_reason_en: 'Inference: compared with spreadsheets plus chat tools, data contracts fix input fields
+    and sources so AI conclusions on structured material remain traceable, removing the step of checking
+    each source afterwards; researchers who repeatedly organize multi-company materials and deliver reviewable
+    drafts would therefore choose it.'

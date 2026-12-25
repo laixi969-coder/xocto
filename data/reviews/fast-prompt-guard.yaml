@@ -40,3 +40,48 @@
   usage_reason_en: 'Inference: compared with cloud moderation APIs, a local 1.15 MB model can screen within
     the request path, removing a network round trip and per-call fees, so latency-sensitive developers
     would choose it at the input gate; accuracy is not yet published.'
+- id: req-full-fast-prompt-guard-2026-12-25
+  project_slug: fast-prompt-guard
+  level: full
+  reviewed_at: '2026-12-25T03:09:21Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决提示注入筛查需求，痛点是大模型应用的安全风险与云端审核的延迟成本；公开材料给出本地 1.15 MB 模型与 0.15 毫秒运行宣称，结构上可还原输入—检测—拦截闭环，但准确率与误报率未公开，属工作流推理。
+    evidence_ids:
+    - ev-32b43ea4eccef9e9
+  - gate: consensus
+    status: insufficient
+    reason: 仅有项目发布页与市场覆盖查询，缺少采用规模、持续使用或开发者讨论证据；公开关注不能证明已进入工作流。
+    evidence_ids:
+    - ev-32b43ea4eccef9e9
+    - ev-f515fccef225fb1a
+  - gate: model
+    status: insufficient
+    reason: 开源项目，未见定价或商业交付路径；买方可能是自建应用的企业开发者，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-32b43ea4eccef9e9
+  - gate: truth
+    status: insufficient
+    reason: 宣称的 0.15 毫秒与检测效果缺少公开基准、误报数据和部署文档，安全边界与确定性交付未核验。
+    evidence_ids:
+    - ev-32b43ea4eccef9e9
+  next_validation: 收集该仓库公开的基准测试、部署文档或 issue 讨论，核验检测准确率、误报率与 0.15 毫秒运行条件。
+  market: ''
+  job: 应用开发者在把用户输入送入大模型前，需要判断文本是否包含提示注入并决定是否拦截，尤其适用于客服或内部工具的低延迟对话链路。
+  job_en: Application developers need to judge whether user input contains prompt injection before sending
+    it to an LLM and decide whether to block it, especially in low-latency chat pipelines for customer
+    service or internal tools.
+  pain: 提示注入可绕过系统指令，而调用云端审核模型会增加延迟与成本，低延迟对话链路难以承受；公开材料只给出模型体积与运行时间宣称，未提供准确率与误报率。
+  pain_en: Prompt injection can bypass system instructions, while calling cloud moderation models adds
+    latency and cost that low-latency chat pipelines can hardly bear; public material gives only model
+    size and runtime claims, not accuracy or false-positive rates.
+  current_alternative: 开发者目前多用云端审核 API、规则关键词过滤，或自行编写提示词约束。
+  current_alternative_en: Developers currently rely on cloud moderation APIs, keyword rules, or self-written
+    prompt constraints.
+  usage_reason: 推断：相较云端审核 API，本地 1.15 MB 模型可在请求链路内直接完成检测，省去一次网络往返与按量费用，因此对延迟敏感的应用开发者会在输入入口选择它；准确率尚未公开。
+  usage_reason_en: 'Inference: compared with cloud moderation APIs, a local 1.15 MB model can screen within
+    the request path, removing a network round trip and per-call fees, so latency-sensitive developers
+    would choose it at the input gate; accuracy is not yet published.'

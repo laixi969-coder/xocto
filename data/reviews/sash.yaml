@@ -40,3 +40,48 @@
   usage_reason_en: 'Inference: compared with agents calling the system shell directly, Sash standardizes
     argument handling, reuses command output and does encoding-aware search, reducing manual debugging
     after encoding or argument failures, so Windows agent users would adopt it.'
+- id: req-full-sash-2026-12-25
+  project_slug: sash
+  level: full
+  reviewed_at: '2026-12-25T03:12:10Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 项目简介描述了参数处理、输出复用与编码感知搜索，但全部引用证据均为词典、维基等无关条目，未提供任何用户痛点、旧替代行为或失败后果的公开事实，无法确认需求刚性。
+    evidence_ids:
+    - ev-aea38b86e33df14c
+    - ev-855d1996e7ef975b
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Sash 官方仓库的 README、issue 与 discussion，核验 Windows 上代理执行命令失败的具体案例及 Sash 的实际接入方式。
+  market: ''
+  job: 在 Windows 上使用 AI 编码代理的开发者，在代理需要执行命令、搜索代码并验证编辑结果时，处理命令行参数、输出编码与重复调用，让代理拿到可靠的执行与搜索结果。
+  job_en: Developers using AI coding agents on Windows who, when the agent must run commands, search code
+    and verify edits, handle command-line arguments, output encoding and repeated calls so the agent receives
+    reliable execution and search results.
+  pain: 公开材料只有项目简介，未提供任何用户反馈、issue 或案例说明 Windows 下代理执行命令因参数处理、输出编码或重复调用而失败的具体情形与频率；痛点目前只是从功能描述反推的假设。
+  pain_en: The only public material is a project summary; no user feedback, issues or cases document how
+    often or how severely Windows agent command execution fails due to argument handling, output encoding
+    or repeated calls. The pain is currently a hypothesis inferred from feature descriptions.
+  current_alternative: 公开材料未记录开发者当前如何绕过该问题；从功能描述只能推测旧做法是让代理直接调用系统 shell 与搜索工具，或由开发者手动运行命令并把结果贴回对话。
+  current_alternative_en: Public material does not record how developers currently work around this; from
+    the feature description one can only infer that the old approach is letting agents call the system
+    shell and search tools directly, or developers manually running commands and pasting results back
+    into the conversation.
+  usage_reason: 推断：若代理直接调用系统 shell 会因参数与编码问题失败，Sash 统一处理参数、复用命令输出并做编码感知搜索，可减少人工排查失败命令的步骤；但缺少用户反馈或实测，无法确认这一因果是否成立。
+  usage_reason_en: 'Inference: if agents calling the system shell directly fail on argument and encoding
+    issues, Sash''s standardized argument handling, output reuse and encoding-aware search could reduce
+    manual debugging of failed commands; but without user feedback or reproducible tests this causal link
+    is unconfirmed.'

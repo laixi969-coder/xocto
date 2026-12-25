@@ -83,29 +83,29 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-24</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-25</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>团队目前依赖自建日志、手工复现、零散脚本或通用监控工具来拼凑代理运行记录。</dd></div>
+      <div><dt>替代了什么</dt><dd>团队目前依赖自建日志、手工复现、零散脚本或通用监控工具来拼凑代理运行过程。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是代理进入生产后，调试与回归测试成为独立环节；切入可面向已上线代理的 AI 产品团队，按追踪量或测试套件收费，但需先证明能稳定复现失败。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较自建日志和手工复现，agentops 把追踪日志、会话回放和回归测试放在同一平台，减少拼接日志和重复复现失败这两步负担；已上线代理的团队在排查异常时会因此选择它。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较自建日志和手工复现，agentops 把追踪日志、会话回放和回归测试放在同一平台，减少拼接日志与重复复现失败这两步负担；已上线代理的团队在排查异常时会因此选择它。</dd></div>
       <div><dt>风险与下一步核验</dt><dd>收集 agentops 仓库的 issue、discussion 或演示记录，核验追踪日志完整性、会话回放准确性和回归测试覆盖范围。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>ML 工程师和 AI 产品团队在已上线代理出现失败或行为异常时，处理多步运行产生的追踪日志与会话记录，要完成定位失败环节、复现问题并防止回归的任务。</p>
-      <p>公开材料指出代理部署后需要追踪决策、检测异常并处理运行中故障；代理链路长、步骤多，失败难以复现，缺少统一日志与回归测试时调试只能靠人工猜测。</p>
+      <p>ML 工程师和 AI 产品团队在已上线代理出现失败或行为异常时，需要处理多步运行产生的追踪日志与会话记录，完成定位失败环节、复现问题并验证修复不引入回归。</p>
+      <p>公开材料指出代理部署后需要追踪决策、检测异常并处理运行中系统的失败；代理链路长、步骤多，失败难以复现，缺少统一日志与回归测试时调试依赖人工猜测。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决代理运行失败难复现、日志分散和回归测试缺失的问题：公开材料说明部署后需追踪决策、检测异常并处理运行中故障，旧流程为自建日志与手工复现，结构上成立（工作流推理）。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较自建日志和手工复现，agentops 把追踪日志、会话回放和回归测试放在同一平台，减少拼接日志和重复复现失败这两步负担；已上线代理的团队在排查异常时会因此选择它。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决已上线代理失败难复现、日志分散和回归测试缺失的问题；公开材料说明代理部署后需追踪决策、检测异常并处理运行失败，旧流程明确，属工作流结构推理。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较自建日志和手工复现，agentops 把追踪日志、会话回放和回归测试放在同一平台，减少拼接日志与重复复现失败这两步负担；已上线代理的团队在排查异常时会因此选择它。</p></div>
         <div><span class="field-k">会改变判断的未知</span><p>收集 agentops 仓库的 issue、discussion 或演示记录，核验追踪日志完整性、会话回放准确性和回归测试覆盖范围。</p></div>
       </div>
       <div class="gate-audit">
@@ -114,9 +114,9 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决代理运行失败难复现、日志分散和回归测试缺失的问题：公开材料说明部署后需追踪决策、检测异常并处理运行中故障，旧流程为自建日志与手工复现，结构上成立（工作流推理）。</p>
+          <p>它解决已上线代理失败难复现、日志分散和回归测试缺失的问题；公开材料说明代理部署后需追踪决策、检测异常并处理运行失败，旧流程明确，属工作流结构推理。</p>
           <div class="gate-links" aria-label="需求证据档">
-            <a href="https://airbyte.com/agentic-data/ai-agent-lifecycle" target="_blank" rel="noopener">airbyte.com ↗</a>
+            <a href="https://airbyte.com/agentic-data/ai-operations-agents-workflow-use-cases-tooling" target="_blank" rel="noopener">airbyte.com ↗</a>
           </div>
         </article>
         <article class="gate-row">
@@ -124,21 +124,28 @@
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仅有仓库 82 个星标这一关注度信号，缺少用户反馈、客户案例或持续使用证据，无法判断是否形成采用共识。</p>
+          <p>仅有开源仓库 231 个星标与行业材料对 AgentOps 概念的定义，缺少用户反馈、客户案例或持续使用证据，无法判断采用共识。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://deploynet2003.github.io/agentops/" target="_blank" rel="noopener">agentops · 2026-12-23 ↗</a>
+            <a href="https://airbyte.com/agentic-data/ai-operations-agents-workflow-use-cases-tooling" target="_blank" rel="noopener">airbyte.com ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源项目未披露定价、付费路径或商业交付方式，买方与收入模式尚不明确，这是判断而非已验证事实。</p>
+          <p>公开材料未披露定价、付费路径或商业交付方式；按产品形态推断买方可能是使用代理的工程团队，但这是判断而非已验证事实。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://deploynet2003.github.io/agentops/" target="_blank" rel="noopener">agentops · 2026-12-23 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>材料未说明追踪数据完整性、回放准确性和回归测试覆盖范围，承诺能否确定性交付仍缺公开证据。</p>
+          <p>材料未说明追踪数据完整性、回放准确性和回归测试覆盖范围，承诺能否确定性交付仍缺少可核对的公开依据。</p>
         </article>
       </div>
     </details>
@@ -161,7 +168,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-24。未发现仅限该覆盖范围。 · 2026-12-24</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-25。未发现仅限该覆盖范围。 · 2026-12-25</p>
       </div>
     </div>
   </section>
@@ -240,7 +247,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1339 个 →
+        AI + 开发 共 1366 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -332,7 +339,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4502 个案例 · 178 份生意判断</span>
+    <span>4574 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-25</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

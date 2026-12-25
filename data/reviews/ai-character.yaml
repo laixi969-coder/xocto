@@ -87,3 +87,42 @@
     and scenario into form fields and validates before export, so creators no longer cross-check field
     names and structure against format docs; they would choose it when creating or batch-organizing character
     cards. This causal claim is inferred from product capability, not user feedback.'
+- id: req-full-ai-character-2026-12-25
+  project_slug: ai-character
+  level: full
+  reviewed_at: '2026-12-25T03:07:47Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它帮助创作者填写并导出角色卡，但材料未说明替代哪一步旧工作、解决什么具体痛点，价值结构无法还原。
+    evidence_ids:
+    - ev-ec8bdf4367a0532c
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 ai-character 的官网定价、客户案例、公开部署文档及 issue/discussion，补足价值闸门证据。
+  market: ''
+  job: 角色扮演创作者在准备角色设定时，填写名字、性格、声音和场景并导出 JSON 提示词；材料未说明具体是谁、在什么情况下使用。
+  job_en: Roleplay creators preparing a character setting fill in name, traits, voice and scenario and
+    export JSON prompts; the material does not state who uses it or in what situation.
+  pain: 材料只描述了填写与导出功能，未说明此前手工编写角色提示词有什么具体困难或出错情况。
+  pain_en: The material only describes filling in and exporting and does not state any specific difficulty
+    or failure in writing character prompts by hand.
+  current_alternative: 创作者通常直接在聊天工具或文档里手写角色提示词；材料未说明本工具相较手写做法的具体差异。
+  current_alternative_en: Creators typically write character prompts by hand in chat tools or documents;
+    the material does not state how this tool differs from handwriting.
+  usage_reason: 推断：若校验和 JSON 导出能减少手写提示词时的格式错误，角色扮演创作者会在准备角色卡时试用；但现有材料未给出校验规则或用户反馈，选择理由尚不成立。
+  usage_reason_en: 'Inference: if validation and JSON export reduce format errors when writing prompts
+    by hand, roleplay creators would try it when preparing character cards; however, the material gives
+    no validation rules or user feedback, so the reason to choose it is not yet established.'

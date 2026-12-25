@@ -83,30 +83,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 商业验证 · 2026-12-24</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 商业验证 · 2026-12-25</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>把文件放在网盘或聊天记录里，再手动复制粘贴给代理；或为每个代理单独配置资料、各自维护记忆。</dd></div>
+      <div><dt>替代了什么</dt><dd>把文件放在网盘或聊天记录里，再手动复制粘贴给代理；或为每个代理单独配置资料与记忆，缺少跨代理共享的版本化来源。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是代理开始需要跨会话、跨成员共享的上下文，文件存储正被改造成代理的记忆入口。切入可从已有大量项目文档的咨询、设计或研发团队入手，卖“代理可读的项目记忆”而非网盘席位；价格未披露。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较手动复制粘贴，mirabase 的 Context Compiler 把版本化文件、可检索知识和长期记忆编译成一份带引用、受 token 预算约束的上下文包，代理通过 MCP 或 REST API 直接读取，省去每次任务前的资料搬运，并让多个客户端共享同一 Space 且各自持有权限；因此反复给多个代理喂同一批项目资料的小团队会尝试它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集 mirabase 官方文档或定价页，核验 Space 权限模型、Context Compiler 的引用与 token 预算机制及计费方式。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较手动复制粘贴，mirabase 的 Context Compiler 把版本化文件、可检索知识和长期记忆编译成每任务一份带引用、受 token 预算约束的上下文包，并由一个 Space 同时服务多个 MCP 客户端，减少每次任务前的资料搬运与重复配置，因此反复给代理喂资料的小团队会尝试它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集 mirabase 官方文档或定价页，核验按 Space 的权限模型、代理读取的确定性以及计费方式。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>使用 Claude Code、Codex、Cursor 等代理处理项目文件的团队成员，在代理需要读取共享资料时，把版本化文件、抽取出的知识和长期记忆放进同一个 Space，让代理按任务取得带引用的上下文。</p>
-      <p>公开材料显示代理需要“精确上下文”，且文件、知识、记忆分散在不同客户端；据此推断，成员每次任务都要重新粘贴或上传资料，多个代理之间难以共享同一份上下文，结果不一致且难以追溯来源。</p>
+      <p>使用 Claude Code、Codex、Cursor 等 AI 代理处理项目文件的团队成员，在代理需要读取共享资料时，把版本化文件、可检索知识和长期记忆放进同一个 Space，让代理按任务取得带引用的上下文。</p>
+      <p>公开材料显示代理需要精确上下文，而文件、知识与记忆分散在不同工具中；按工作流推理，成员每次任务前要重新挑选、粘贴或上传资料，不同代理之间也难以共享同一份上下文，导致重复整理和结果不一致。</p>
       <strong>值得深入研究</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决代理反复获取项目资料、成员与多个代理间上下文不共享的问题：公开材料显示文件、知识与记忆分散在不同客户端，需按任务编译成带引用上下文；旧流程是手动复制粘贴或逐代理配置，不采用则重复搬运且结果难追溯。此为工作流结构推理。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较手动复制粘贴，mirabase 的 Context Compiler 把版本化文件、可检索知识和长期记忆编译成一份带引用、受 token 预算约束的上下文包，代理通过 MCP 或 REST API 直接读取，省去每次任务前的资料搬运，并让多个客户端共享同一 Space 且各自持有权限；因此反复给多个代理喂同一批项目资料的小团队会尝试它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集 mirabase 官方文档或定价页，核验 Space 权限模型、Context Compiler 的引用与 token 预算机制及计费方式。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决代理反复获取项目资料、成员间上下文不共享的问题：公开材料显示代理需要精确上下文，而文件、知识与记忆分散；按工作流推理，不解决会导致每次任务重复搬运资料、结果不一致。交付物是带引用的上下文包，结构上可确定。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较手动复制粘贴，mirabase 的 Context Compiler 把版本化文件、可检索知识和长期记忆编译成每任务一份带引用、受 token 预算约束的上下文包，并由一个 Space 同时服务多个 MCP 客户端，减少每次任务前的资料搬运与重复配置，因此反复给代理喂资料的小团队会尝试它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集 mirabase 官方文档或定价页，核验按 Space 的权限模型、代理读取的确定性以及计费方式。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -114,28 +114,31 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决代理反复获取项目资料、成员与多个代理间上下文不共享的问题：公开材料显示文件、知识与记忆分散在不同客户端，需按任务编译成带引用上下文；旧流程是手动复制粘贴或逐代理配置，不采用则重复搬运且结果难追溯。此为工作流结构推理。</p>
+          <p>它解决代理反复获取项目资料、成员间上下文不共享的问题：公开材料显示代理需要精确上下文，而文件、知识与记忆分散；按工作流推理，不解决会导致每次任务重复搬运资料、结果不一致。交付物是带引用的上下文包，结构上可确定。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库星数从 1,037 增至 1,303 只反映关注度，不能证明团队已把它纳入工作流；缺少用户反馈、客户案例或重复使用证据，无法判断共识是否形成。</p>
+          <p>仓库星数从 1,037 增至 1,494 只反映关注度，不能证明团队已把它纳入工作流；缺少用户反馈、客户案例或公开使用数据说明谁在持续使用。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://mirabase.io" target="_blank" rel="noopener">mirabase · 2026-12-07 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料只提到注册获取 API key，未披露定价或付费路径；推断可能按团队席位、存储或 API 用量向 to B 开发者收费，但这是判断而非已验证事实。</p>
+          <p>公开材料只提到注册获取 API key，未披露定价、席位或存储计费；推断可能按团队席位或用量向 to B 收费，但这是判断而非已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>材料提到按 Space 的权限与带引用上下文，但未说明权限模型细节、代理读取的确定性以及人工确认边界，承诺能否稳定交付仍缺公开文档支撑。</p>
+          <p>材料提到按 Space 的权限与带引用的检索，但未说明代理读取的确定性、人工确认边界与权限失效后的行为，承诺能否稳定交付仍缺公开文档支撑。</p>
         </article>
       </div>
     </details>
@@ -158,7 +161,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-24。未发现仅限该覆盖范围。 · 2026-12-24</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-25。未发现仅限该覆盖范围。 · 2026-12-25</p>
       </div>
     </div>
   </section>
@@ -242,7 +245,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E6%95%88%E7%8E%87">
-        AI + 效率 共 702 个 →
+        AI + 效率 共 708 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -334,7 +337,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4502 个案例 · 178 份生意判断</span>
+    <span>4574 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-25</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

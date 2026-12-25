@@ -1227,3 +1227,48 @@
     Muse read account information and trigger actions directly, cutting copy-paste and repeated clicks;
     attractive to users who want a query or trade done in one sentence, but adoption depends on whether
     permissions and confirmation are reliable.'
+- id: req-full-muse-by-meta-2026-12-25
+  project_slug: muse-by-meta
+  level: full
+  reviewed_at: '2026-12-25T03:10:42Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决用户在账户查询与跨应用操作中手动切换、复制信息的负担，但所引证据仅为 Meta 公司介绍、账户登录说明、仿生手臂报道与 AI 定义百科，未出现任何用户痛点、旧替代行为或采用反馈，需求强度无法从公开事实确认。
+    evidence_ids:
+    - ev-566a2f1597c6de2b
+    - ev-1c0eaeb02881bd1b
+    - ev-76bfd733524b873f
+    - ev-e69f644621a7ee23
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Coinbase 或 Meta 官方关于 Muse 连接器的产品公告与权限说明文档，确认可执行动作范围、人工确认环节及用户使用反馈。
+  market: ''
+  job: 个人用户在需要查看或操作 Coinbase 账户时，让 Muse 通过连接器读取账户信息并执行交易相关动作；在跨应用处理日常事务时，让 Muse 调用已接入的第三方服务完成操作。
+  job_en: Individual users ask Muse to read Coinbase account information and perform trading-related actions
+    via the connector, and have Muse call connected third-party services to complete everyday tasks across
+    apps.
+  pain: 公开材料未提供任何用户痛点证据：现有证据只有 Meta 公司介绍、Meta Account 登录说明、仿生手臂报道、AI 定义类百科与检索查询页，均未描述用户在账户查询或跨应用操作中遇到的具体困难。
+  pain_en: 'No user pain evidence is present: the cited material consists only of Meta corporate pages,
+    Meta Account login copy, a bionic-arm story, generic AI definitions and search-query pages, none describing
+    concrete difficulties users face in account queries or cross-app actions.'
+  current_alternative: 公开材料未记录用户当前的替代做法；按任务结构推断，用户可能直接在 Coinbase 应用内手动操作，或把问题交给通用聊天助手获取说明后自行执行，但这一替代行为没有公开证据支撑。
+  current_alternative_en: The public material records no current workaround; by task structure one can
+    infer users act manually inside the Coinbase app or ask a general chat assistant for guidance and
+    then execute themselves, but this alternative behavior is not evidenced publicly.
+  usage_reason: 推断：若连接器能直接读取账户信息并触发动作，可省去切换应用与复制信息的步骤；但公开材料未说明可执行动作范围、权限边界与人工确认环节，无法判断用户为何会选择它。
+  usage_reason_en: 'Inference: if the connector can read account data and trigger actions directly, it
+    would remove app-switching and copy-paste steps; however the public material does not state the action
+    scope, permission boundaries or human confirmation, so why users would choose it cannot be established.'

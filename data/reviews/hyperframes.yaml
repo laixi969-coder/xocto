@@ -88,3 +88,48 @@
     instructions so Claude Code locates and edits frame-level segments directly, reducing segment-by-segment
     searching and trimming; editors and content teams with frequent revisions would try it, though public
     feedback on accuracy is absent.'
+- id: req-full-hyperframes-2026-12-25
+  project_slug: hyperframes
+  level: full
+  reviewed_at: '2026-12-25T03:10:02Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决按帧修改和重制视频的重复剪辑任务，痛点在于手工定位与裁剪耗时；结构上成立，但具体交付准确性未核验。
+    evidence_ids:
+    - ev-d12cf255e3cb6dde
+    - ev-715aa532566d2789
+  - gate: consensus
+    status: insufficient
+    reason: 仅有约 371 个星标，属于关注度信号，缺少用户反馈或客户案例证明剪辑师已持续采用。
+    evidence_ids:
+    - ev-9bb12c460fa9bdb8
+  - gate: model
+    status: supported
+    reason: 公开定价页显示免费计划含 HyperFrames agent，Pro 每月 25 美元并提供 25,000 credits 及更多视频、图像、语音和音乐模型，说明存在可核验的订阅付费路径。
+    evidence_ids:
+    - ev-9bb12c460fa9bdb8
+    - ev-0becc27d46df2952
+  - gate: truth
+    status: insufficient
+    reason: 帧级时间线指令能否稳定交付、人工复核边界如何，公开材料未说明，需核验实际编辑结果。
+    evidence_ids:
+    - ev-d12cf255e3cb6dde
+  next_validation: 收集 hyperframes 仓库的 issue、讨论或演示视频，核验帧级时间线指令的实际编辑准确率与人工复核流程。
+  market: ''
+  job: 视频剪辑师或内容团队在需要按帧精确修改、重制已有视频素材时，用 Claude Code 在时间线上处理素材并交付成片。
+  job_en: Video editors or content teams use Claude Code on a timeline to modify or remake existing footage
+    frame-accurately and deliver a finished video.
+  pain: 按帧修改和重制视频通常要在剪辑软件里逐段定位、手动裁剪和替换，重复素材改版耗时且容易出错。
+  pain_en: Frame-accurate edits and remakes usually require locating segments, trimming, and replacing
+    them manually in editing software; repetitive revisions are time-consuming and error-prone.
+  current_alternative: 使用传统非线性剪辑软件手工操作，或把素材交给剪辑人员逐条处理。
+  current_alternative_en: Manual work in traditional non-linear editing software, or handing footage to
+    editors to process clip by clip.
+  usage_reason: 推断：相较手工拖时间线，用户可用自然语言指令让 Claude Code 直接定位并修改帧级片段，减少逐段查找和裁剪的步骤，因此需要频繁改版素材的剪辑师和内容团队会尝试它；实际准确率尚无公开反馈支持。
+  usage_reason_en: 'Inference: compared with manual timeline dragging, users can give natural-language
+    instructions so Claude Code locates and edits frame-level segments directly, reducing segment-by-segment
+    searching and trimming; editors and content teams with frequent revisions would try it, though public
+    feedback on accuracy is absent.'

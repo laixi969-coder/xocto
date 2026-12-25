@@ -40,3 +40,46 @@
   usage_reason_en: 'Inference: if Sahi automatically aggregates account-permission relationships and flags
     anomalous access, security teams can skip per-system export and comparison and receive a review list
     directly on permission changes or alerts; public materials do not yet confirm this capability.'
+- id: req-full-coforge-partners-with-vobis-arc-to-launch-ai-identity-securi-2026-12-25
+  project_slug: coforge-partners-with-vobis-arc-to-launch-ai-identity-securi
+  level: full
+  reviewed_at: '2026-12-25T03:08:51Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决账号权限扩张后的身份访问风险核查，但公开材料未说明输入数据、执行动作与交付结果；现有证据指向同名目标检测库与股票交易应用，均与身份安全无关，痛点与交付无法还原。
+    evidence_ids:
+    - ev-cf47a00be28a0c8e
+    - ev-3d166304c80ecb02
+    - ev-0856f44fa99a5dc9
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Coforge 与 Vobis Arc 关于 Sahi 的官方发布稿或产品页，确认其输入数据、执行动作、交付报告与部署方式。
+  market: ''
+  job: 企业安全团队在员工与第三方账号权限扩张时，核查身份访问风险并处理告警。
+  job_en: Enterprise security teams reviewing identity access risk and handling alerts as employee and
+    third-party account permissions expand.
+  pain: 公开材料未提供任何关于该产品痛点的证据：现有证据中同名条目分别指向目标检测库 SAHI 与印度股票交易应用 Sahi，均与身份安全无关，无法确认权限核查的具体痛点。
+  pain_en: 'No public evidence describes this product''s pain point: the same-named entries point to an
+    object-detection library (SAHI) and an Indian stock-trading app (Sahi), neither related to identity
+    security, so the specific review pain cannot be confirmed.'
+  current_alternative: 公开材料未说明该产品对应的现有替代方式；身份治理领域通常依赖人工导出权限清单比对或传统 IGA 规则报表，但这属于行业常识推断，非本项目证据。
+  current_alternative_en: Public materials do not state the current alternative for this product; identity
+    governance typically relies on manual permission-list comparison or rule-based IGA reports, but that
+    is industry inference, not project evidence.
+  usage_reason: 无法给出有依据的使用理由：公告仅称以 AI 处理身份安全任务，未说明接收哪些数据、执行哪些动作、交付何种报告或处置结果，因此无法解释相较旧做法减少了哪一步负担。
+  usage_reason_en: 'No grounded usage reason can be given: the announcement only says AI handles identity
+    security tasks, without stating inputs, actions, or delivered reports/outcomes, so it cannot explain
+    which step burden is reduced versus the old approach.'

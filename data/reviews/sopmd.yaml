@@ -444,3 +444,56 @@
     lets developers declare per-step routing and time-decay rules in an RFC 2119 plain-text contract,
     so changing a process means editing the document and skips the code change and redeploy; teams that
     frequently adjust multi-agent flows or need a readable handoff contract would choose it.'
+- id: req-full-sopmd-2026-12-25
+  project_slug: sopmd
+  level: full
+  reviewed_at: '2026-12-25T03:12:23Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多 Agent 协作时流程契约散落在调度代码与提示词中的维护痛点：改流程要改代码并重测，超时与交接缺少统一约定。公开材料证实 SOP 是组织保证流程一致性的既有做法，据此推断把契约外置为纯文本可减少改代码这一步，属工作流结构推理。
+    evidence_ids:
+    - ev-44d4889547b81b18
+    - ev-0f8f8623ac58cb7e
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有 SOP 通用概念与流程管理实践，未见针对 SOP.md 的开发者讨论、采用或持续使用记录；市场覆盖显示英文生态供给新兴、需求未知，中文生态未发现，无法判断目标用户是否形成共识。
+    evidence_ids:
+    - ev-bc374662332d0520
+    - ev-927bd59d025fe1db
+  - gate: model
+    status: insufficient
+    reason: 未见定价页、付费主体或采购记录，钱可能来自使用该规范的开发团队或平台方，但这只是判断而非已验证事实；公开材料也未说明单位经济与可重复交付路径。
+    evidence_ids:
+    - ev-064702eb48d07374
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未提供 SOP.md 的部署文档、可复现实测或 issue 记录，无法核对 Agent 是否按契约确定性执行、超时衰减规则是否生效，以及人工与安全边界如何界定。
+    evidence_ids:
+    - ev-0c348df31aa1559f
+  next_validation: 追踪 SOP.md 项目仓库的 README、issue 与 discussion，确认是否有团队公开描述部署场景、替代的旧调度方式及可复现的执行结果。
+  market: ''
+  job: AI 工程师或平台架构师在编排 3 个以上 AI Agent 协作处理多步任务时，用一份纯文本 SOP.md 声明每一步的路由条件、超时衰减规则与交接触发点，让各 Agent 按约定顺序执行，并在流程变更时只改文档而不改调度代码。
+  job_en: When orchestrating three or more AI agents on a multi-step task, an AI engineer or platform
+    architect writes a plain-text SOP.md declaring each step's routing conditions, timeout-decay rules
+    and handoff triggers, so agents execute in the agreed order and process changes require editing the
+    document rather than the scheduling code.
+  pain: 多 Agent 协作时，步骤顺序、交接条件与超时处理通常散落在调度代码和提示词里，流程一改就要改代码并重新测试，且超时或卡住时缺少统一的衰减与交接约定，导致编排难以维护、行为不可预期。
+  pain_en: With multiple agents, step order, handoff conditions and timeout handling are scattered across
+    scheduling code and prompts; any process change forces code edits and retesting, and there is no shared
+    convention for decay or handoff when a step stalls, making orchestration hard to maintain and behavior
+    unpredictable.
+  current_alternative: 当前替代方式是把编排逻辑硬编码在调度代码或框架配置中，或把步骤说明写进提示词与团队文档；公开材料显示 SOP 本身是组织用来保证流程一致性的既有做法，但尚未说明开发者如何把它与
+    Agent 调度衔接。
+  current_alternative_en: Today the orchestration logic is hard-coded in scheduling code or framework
+    config, or step instructions live in prompts and team docs; public materials show SOPs are an established
+    way organizations ensure process consistency, but do not yet show how developers connect them to agent
+    scheduling.
+  usage_reason: 推断：相较把路由与超时规则写进调度代码，SOP.md 把契约外置为纯文本，改流程时只需改文档而无需改调度代码，并显式声明超时衰减与交接触发点，因此需要频繁调整多 Agent
+    流程的团队会在流程迭代时选择它。
+  usage_reason_en: 'Inference: compared with embedding routing and timeout rules in scheduling code, SOP.md
+    externalizes the contract as plain text, so a process change means editing the document instead of
+    the scheduler, and timeout decay and handoff triggers are declared explicitly; teams that frequently
+    revise multi-agent flows would therefore choose it during process iteration.'

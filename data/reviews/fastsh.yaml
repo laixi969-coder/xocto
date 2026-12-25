@@ -571,3 +571,57 @@
     steps to install and configure multiple components and potentially reducing per-call startup latency
     for agents; developers setting up AI coding agent toolchains on Windows would choose it when they
     need low-latency local commands and web tools.'
+- id: req-full-fastsh-2026-12-25
+  project_slug: fastsh
+  level: full
+  reviewed_at: '2026-12-25T03:09:29Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 Windows 开发者快速执行本地命令、提取网页关键信息并为 AI agent 暴露工具接口的需求；公开材料只给出产品定位，痛点强度与不采用代价属工作流结构推理，尚无用户抱怨或案例佐证。
+    evidence_ids:
+    - ev-f71fd327e0b63c82
+  - gate: consensus
+    status: insufficient
+    reason: 仓库收藏数从 2,736 增至 2,832，说明社区关注度上升，但收藏只反映关注，不能证明目标用户持续使用或形成共识；缺少 issue、讨论或用户反馈说明谁在什么场景采用。
+    evidence_ids:
+    - ev-f71fd327e0b63c82
+    - ev-f35814150102468c
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露定价、付费主体或收入路径；作为开源独立 .exe，钱可能来自 to B 授权、to C 捐赠或 to VC 融资，这是判断而非已验证事实，缺少付费证据。
+    evidence_ids:
+    - ev-2b832a7a2903da2c
+  - gate: truth
+    status: insufficient
+    reason: 公开材料只有产品定位与发布页，缺少部署文档、可复现实测或 issue，无法确认命令执行、网页提取与 MCP 启动能否稳定交付，以及安全与人工边界如何界定。
+    evidence_ids:
+    - ev-2b832a7a2903da2c
+    - ev-f71fd327e0b63c82
+  next_validation: 追踪 fastsh 仓库的 issue 与 discussion，确认目标用户在何种场景部署、替代了哪条旧流程，以及命令执行与 MCP 接口的交付是否稳定。
+  market: ''
+  job: Windows 10/11 上的开发者或运维人员在需要快速执行本地 shell 命令、把网页内容整理成结构化摘要，或为 AI agent 提供本地工具接口时，打开一个独立 Rust .exe，输入命令或
+    URL，获得命令输出、网页摘要或 MCP 工具端点。
+  job_en: A Windows 10/11 developer or ops engineer who needs to run local shell commands quickly, distill
+    web pages into structured summaries, or expose local tools to an AI agent opens a standalone Rust
+    .exe, supplies a command or URL, and receives command output, a structured summary, or an MCP tool
+    endpoint.
+  pain: 公开材料只给出产品定位，未提供用户抱怨或案例；从工作流结构推断，Windows 上执行命令通常要切换终端或 PowerShell 窗口，网页信息要人工复制筛选，给 AI agent 接本地工具还要额外配置服务，这些步骤带来上下文切换和手工整理负担。
+  pain_en: Public materials give only the product positioning, with no user complaints or cases; inferred
+    from workflow structure, running commands on Windows usually means switching terminal or PowerShell
+    windows, web information must be copied and filtered by hand, and exposing local tools to an AI agent
+    requires extra service setup, creating context-switching and manual-organization burden.
+  current_alternative: 公开材料未说明用户当前的具体替代方式；按常见做法推断，用户会用 Windows Terminal/PowerShell 执行命令、用浏览器加复制粘贴或阅读器提取网页内容、用自建脚本或现成
+    MCP server 为 agent 接工具。
+  current_alternative_en: Public materials do not state the current alternatives; by common practice,
+    users would run commands in Windows Terminal/PowerShell, extract web content via browser copy-paste
+    or readers, and wire agent tools through self-built scripts or existing MCP servers.
+  usage_reason: 推断：相较分别打开终端、浏览器和自建 MCP 服务，fastsh 用一个独立 .exe 把命令执行、网页结构化提取和 MCP server 启动收进同一入口，减少在多个工具间切换和手工整理网页的步骤，因此需要频繁在
+    Windows 上跑命令或给 agent 接本地工具的开发者会在这些场景选择它；尚无用户反馈证实这一动机。
+  usage_reason_en: 'Inference: compared with opening a terminal, a browser, and a self-built MCP service
+    separately, fastsh folds command execution, structured web extraction, and MCP server startup into
+    one standalone .exe, cutting tool switching and manual web cleanup, so developers who frequently run
+    commands on Windows or wire local tools to agents would choose it in those situations; no user feedback
+    yet confirms this motive.'

@@ -84,3 +84,49 @@
   usage_reason_en: 'Inference: if the toolkit packages indexing, metadata filtering and hybrid queries
     into reusable interfaces, developers skip writing and debugging SQL, making it more likely to be chosen
     by teams already on Postgres; packaging quality versus the official extension is unverified.'
+- id: req-full-supabase-vector-2026-12-25
+  project_slug: supabase-vector
+  level: full
+  reviewed_at: '2026-12-25T03:12:27Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 AI 应用开发者把嵌入存入数据库并按相似度与元数据检索的需求，痛点在于手写索引与混合查询易错；属工作流推理。
+    evidence_ids:
+    - ev-72d556446e55249a
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 79 升至 219 的星标，无用户评价、案例或采用数据，无法判断开发者是否认可其封装价值。
+    evidence_ids:
+    - ev-72d556446e55249a
+    - ev-f4fa78e79b1314a5
+  - gate: model
+    status: insufficient
+    reason: 开源项目，付费路径未披露；可能靠托管服务或支持收费，但这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-72d556446e55249a
+  - gate: truth
+    status: insufficient
+    reason: 未核验其与 Supabase 官方 pgvector 的关系、是否只是薄封装，以及检索结果是否可靠。
+    evidence_ids:
+    - ev-72d556446e55249a
+  next_validation: 查看该仓库的 README 与代码，确认它相对 Supabase 官方 pgvector 新增了哪些封装，以及是否有可复现的混合查询示例。
+  market: ''
+  job: AI 应用开发者在搭建检索增强生成应用时，把文档切块后的嵌入写入数据库，并按相似度加元数据条件（如租户、文档类型、时间）检索出相关片段，交给模型生成答案。
+  job_en: AI application developers building retrieval-augmented generation apps need to store chunk embeddings
+    and retrieve relevant chunks by similarity plus metadata filters (tenant, doc type, date) to feed
+    the model.
+  pain: 公开材料只给出功能描述，没有用户抱怨；从工作流结构推断，痛点是索引参数、过滤条件与混合检索要一起调，手写 SQL 易错且难复用，检索质量差会直接导致模型答错。
+  pain_en: Public materials give only feature descriptions, no user complaints; by workflow inference
+    the pain is that index parameters, filters and hybrid retrieval must be tuned together, hand-written
+    SQL is error-prone and hard to reuse, and poor retrieval directly causes wrong model answers.
+  current_alternative: 开发者通常直接用 Supabase 官方 pgvector 扩展手写 SQL，或改用 Pinecone、Weaviate 等独立向量数据库，或自建检索脚本。
+  current_alternative_en: Developers typically hand-write SQL on Supabase's official pgvector extension,
+    switch to standalone vector databases such as Pinecone or Weaviate, or maintain their own retrieval
+    scripts.
+  usage_reason: 推断：若该工具包把索引、元数据过滤与混合查询封装成可复用接口，开发者可省去手写和调试 SQL 的步骤，在已用 Postgres 的团队中更可能被选择；封装质量与是否优于官方扩展尚未核验。
+  usage_reason_en: 'Inference: if the toolkit packages indexing, metadata filtering and hybrid queries
+    into reusable interfaces, developers skip writing and debugging SQL, making it more likely to be chosen
+    by teams already on Postgres; packaging quality versus the official extension is unverified.'

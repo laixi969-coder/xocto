@@ -40,3 +40,47 @@
   usage_reason_en: 'Inference: compared with flight trackers that only show delay status, this product
     explains weather and other factors as the cause, reducing the steps of cross-checking multiple sources,
     so business travelers would choose it during delays; explanation accuracy is not published.'
+- id: req-full-flights-by-the-weather-channel-2026-12-25
+  project_slug: flights-by-the-weather-channel
+  level: full
+  reviewed_at: '2026-12-25T03:09:37Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决旅客在延误时不知原因、难以决策的痛点：仅看延误状态无法判断改签或联系航空公司，需自行比对天气与航班信息。这是基于产品说明与旧流程的结构推理，公开证据未提供用户抱怨或采用数据。
+    evidence_ids:
+    - ev-51ea9ea65ff387c5
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品发布信息，无采用规模、用户反馈或持续使用证据；公开关注不能证明旅客已将其留在延误处理流程中。
+    evidence_ids:
+    - ev-51ea9ea65ff387c5
+  - gate: model
+    status: insufficient
+    reason: 未见定价与付费路径，买方可能是个人旅客或差旅管理方；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-51ea9ea65ff387c5
+  - gate: truth
+    status: insufficient
+    reason: 延误原因解释的准确性与数据来源未公开，是否使用 AI 亦未说明；无法核对承诺能否确定性交付。
+    evidence_ids:
+    - ev-51ea9ea65ff387c5
+  next_validation: 追踪 Flights by The Weather Channel 的官网定价、客户案例、公开部署文档及 issue/discussion。
+  market: ''
+  job: 旅客在航班延误或出发前，需要知道延误原因与天气影响，以判断是否改签、联系航空公司或调整行程。
+  job_en: Travelers facing a delayed flight or preparing to depart need to know the cause of delay and
+    weather impact to decide whether to rebook, contact the airline, or adjust their itinerary.
+  pain: 公开材料只支持“仅看到延误状态不足以判断应对方式”这一结构推理：旅客需自行比对天气与航班信息，公开证据未提供用户抱怨或采用数据。
+  pain_en: 'Public materials only support a structural inference that delay status alone is insufficient
+    for deciding a response: travelers must cross-check weather and flight information, and no user complaints
+    or adoption data are provided.'
+  current_alternative: 旅客目前查看航空公司通知、机场大屏或第三方航班追踪应用；公开证据中的 Expedia、Google Flights 与 AA 页面均为订票入口，未展示延误原因解释。
+  current_alternative_en: Travelers currently check airline notices, airport screens, or third-party flight-tracking
+    apps; the Expedia, Google Flights, and AA pages in the public evidence are booking entry points and
+    do not show delay-cause explanations.
+  usage_reason: 推断：相较只显示延误状态的航班追踪应用，该产品把天气等因素解释为延误原因，减少旅客自行比对多个来源的步骤，因此商务旅客会在延误时选择它；解释准确性未公开。
+  usage_reason_en: 'Inference: compared with flight trackers that only show delay status, this product
+    explains weather and other factors as the cause, reducing the steps of cross-checking multiple sources,
+    so business travelers would choose it during delays; explanation accuracy is not published.'

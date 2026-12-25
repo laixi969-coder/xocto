@@ -483,3 +483,57 @@
     tasks on the paid tier, eliminating manual switching and copy-paste and slowing premium credit burn;
     heavy paid-IDE users who already have multiple free or cheap CLIs would choose it when credits run
     tight.'
+- id: req-full-freemux-2026-12-25
+  project_slug: freemux
+  level: full
+  reviewed_at: '2026-12-25T03:09:38Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决付费 AI IDE 额度被简单任务消耗、多 CLI 代理需手动切换与逐个配置的痛点；公开材料显示已有 10 个编码 CLI 代理可被单一终端编排，替代方式明确，不解决的后果是额度浪费与切换负担。此为工作流结构推理，尚无用户口述或采用数据。
+    evidence_ids:
+    - ev-f7a128b38e4a8222
+    - ev-d53c0a05d5885b6f
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有项目自述与聚合站条目，未给出可归因到 freemux 的下载量、issue 讨论或用户评价；FreeMux 条目属另一项目，不能作为本产品的采用证据。
+    evidence_ids:
+    - ev-d53c0a05d5885b6f
+    - ev-e942978411bb3de1
+  - gate: model
+    status: insufficient
+    reason: 项目为开源 Rust 二进制，公开材料未说明定价、付费主体或收入路径；推断可能由开发者个人自用或赞助/增值服务支撑，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-f7a128b38e4a8222
+  - gate: truth
+    status: insufficient
+    reason: 公开材料只描述单二进制与 fmx 命令编排 10 个代理，缺少部署文档、issue 或可复现实测来证明路由判断准确、额度节省可核对，以及人工与安全边界如何划定。
+    evidence_ids:
+    - ev-f7a128b38e4a8222
+    - ev-d53c0a05d5885b6f
+  next_validation: 追踪 freemux 仓库的 issue、discussion 与 README 更新，确认是否有用户报告实际额度节省、路由准确性与部署方式。
+  market: ''
+  job: 使用 Claude Desktop、Codex 或 Antigravity 等付费 AI 编程工具的开发者，在终端里处理日常简单补全与中等规模重构时，需要把任务分派给合适的 CLI 代理，同时把高级额度留给复杂任务。
+  job_en: Developers on paid AI coding tools such as Claude Desktop, Codex or Antigravity need to dispatch
+    routine completions and medium refactors to the right CLI agent from the terminal while reserving
+    premium credits for complex work.
+  pain: 公开材料显示，简单与中等任务同样消耗付费 IDE 的高级额度，而开发者往往同时装有 OpenCode、Kilo、Gemini CLI 等多个免费或低价 CLI 代理，需要手动切换、逐个配置
+    MCP 与配置文件，额度耗尽或切换成本构成实际摩擦。
+  pain_en: Public materials indicate that simple and medium tasks consume the same premium IDE credits,
+    while developers already run several free or low-cost CLI agents (OpenCode, Kilo, Gemini CLI) and
+    must switch manually and configure MCP and config files per tool, creating real friction and credit
+    exhaustion.
+  current_alternative: 当前做法是手动在多个 CLI 代理之间切换、为每个工具单独写 MCP 与配置文件，或干脆全部交给付费 IDE 处理；另有 FreeMux 这类本地 OpenAI
+    兼容代理把请求路由到 OpenRouter 免费模型。
+  current_alternative_en: Today developers switch manually among several CLI agents, write per-tool MCP
+    and config files, or simply let the paid IDE handle everything; a related approach is a local OpenAI-compatible
+    proxy such as FreeMux routing to OpenRouter free models.
+  usage_reason: 推断：相较手动切换与逐个配置，freemux 用一个约 12 MB 的 Rust 二进制、一条 fmx 命令把 10 个编码 CLI 代理编排在同一终端界面，并按任务复杂度把简单/中等任务下放到免费代理、复杂任务留在付费端，从而省去切换与配置步骤并直接减少高级额度消耗；额度紧张、同时使用多个
+    CLI 代理的开发者会在这种情况下选择它。
+  usage_reason_en: 'Inference: instead of manual switching and per-tool configuration, freemux ships one
+    ~12 MB Rust binary and a single fmx command that orchestrates 10 coding CLI agents in one terminal
+    UI, offloading simple and medium tasks to free agents while keeping complex work on the paid side,
+    removing switching and config steps and directly cutting premium credit burn; developers with tight
+    credits who already run several CLI agents would choose it in that situation.'

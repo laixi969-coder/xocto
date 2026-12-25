@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-16</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-25</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>公开材料未记录用户现有做法；结构上可推断的替代是人工逐笔确认每笔付款、给代理单独开一个小额账户并事后对账，或依赖代理自身的提示词约束。</dd></div>
+      <div><dt>替代了什么</dt><dd>目前主要靠人工逐笔确认、给代理单独开一个小额账户、或事后对账与追回；公开材料未显示已有被广泛采用的链上支出限额方案。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是 AI 代理开始执行支付，需要可执行的支出边界；切入可从代理支付的风控与审计服务做起，但链上原型离真实资金场景仍有距离。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较人工逐笔确认或仅靠提示词约束，spendgate 把单笔上限、每日上限、收款白名单和到期时间写进链上 x/spendlimit 模块，由链上执行拦截超限或非白名单付款，省去每笔付款前的人工确认环节；需要让代理在无人值守下自主付款的账户所有者会在这种场景选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 spendgate 仓库的部署文档、测试与审计说明及 issue/discussion，核验 x/spendlimit 模块能否在真实 Cosmos 链上运行并拦截超限支出。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较人工逐笔确认，spendgate 通过 x/spendlimit 模块在链上按单笔上限、每日上限、收款白名单和到期时间自动拦截超限支出，省去每笔付款前的人工确认环节；需要让代理自主付款又不想放开全部余额的账户所有者会选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 spendgate 仓库的部署文档、测试结果与 issue/discussion，核验 x/spendlimit 模块能否在真实链上环境运行并防绕过。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>持有 Cosmos 链上账户的所有者在授权 AI 代理代为付款时，需要为代理设定单笔上限、每日上限、收款白名单和到期时间，使代理能在边界内自主完成付款而不必逐笔人工确认。</p>
-      <p>公开材料只说明产品提供链上限额模块，未包含用户抱怨；从工作流结构推断，代理一旦持有账户支出权限，可能超额付款或付给错误地址，链上转账不可逆、事后追回困难，而逐笔人工确认又抵消了代理自主付款的意义。</p>
+      <p>链上账户所有者在让 AI 代理代为付款时，需要把代理的支出限定在单笔上限、每日上限、收款白名单和到期时间之内，从而在不逐笔人工确认的情况下完成付款。</p>
+      <p>代理一旦获得账户付款权限，可能超额付款或付给错误地址，链上转账不可逆、事后追回困难；若改为人工逐笔确认，又会让代理自主付款失去意义。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决代理代付时的支出边界问题：代理持有账户权限后可能超额或付错地址，链上转账不可逆、追回困难，而逐笔人工确认抵消自主付款价值；链上模块按单笔、每日、白名单和到期拦截，属工作流结构推理，公开材料无用户抱怨或采用数据。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较人工逐笔确认或仅靠提示词约束，spendgate 把单笔上限、每日上限、收款白名单和到期时间写进链上 x/spendlimit 模块，由链上执行拦截超限或非白名单付款，省去每笔付款前的人工确认环节；需要让代理在无人值守下自主付款的账户所有者会在这种场景选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 spendgate 仓库的部署文档、测试与审计说明及 issue/discussion，核验 x/spendlimit 模块能否在真实 Cosmos 链上运行并拦截超限支出。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决代理代付时的支出边界问题：代理获得账户权限后可能超额或付错地址，链上转账不可逆；人工逐笔确认成本高。公开仓库显示 x/spendlimit 模块按单笔、每日、白名单和到期规则在链上拦截，交付闭环可确定，属工作流结构推理。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较人工逐笔确认，spendgate 通过 x/spendlimit 模块在链上按单笔上限、每日上限、收款白名单和到期时间自动拦截超限支出，省去每笔付款前的人工确认环节；需要让代理自主付款又不想放开全部余额的账户所有者会选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 spendgate 仓库的部署文档、测试结果与 issue/discussion，核验 x/spendlimit 模块能否在真实链上环境运行并防绕过。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,31 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决代理代付时的支出边界问题：代理持有账户权限后可能超额或付错地址，链上转账不可逆、追回困难，而逐笔人工确认抵消自主付款价值；链上模块按单笔、每日、白名单和到期拦截，属工作流结构推理，公开材料无用户抱怨或采用数据。</p>
+          <p>它解决代理代付时的支出边界问题：代理获得账户权限后可能超额或付错地址，链上转账不可逆；人工逐笔确认成本高。公开仓库显示 x/spendlimit 模块按单笔、每日、白名单和到期规则在链上拦截，交付闭环可确定，属工作流结构推理。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仅有开源仓库约 64–65 星关注度，属关注度而非采用证据；未见真实账户或代理接入、部署案例或开发者讨论，无法判断强场景是否已被用户接受。</p>
+          <p>仅有开源仓库 64–66 星的关注度，属于关注度而非采用证据；未见真实账户或代理使用该模块的记录，也未见开发者讨论或 issue 反馈，强场景尚未被公开行为确认。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/proofofian/spendgate" target="_blank" rel="noopener">spendgate · 2026-12-12 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料仅描述本地原型与自定义模块，未见定价、收费方式或商业交付路径；谁付钱（账户所有者、代理平台或协议方）只能推测，属判断而非已验证事实。</p>
+          <p>公开材料仅描述本地原型与开源仓库，未见定价、收费模块或商业交付路径；钱可能来自链上账户所有者或集成该模块的 Cosmos 链方，但这是判断而非已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>本地原型尚未证明可部署到真实资金场景，公开材料未说明规则绕过风险、模块审计或与代理调用链的集成方式，承诺能否确定性交付仍缺证据。</p>
+          <p>仓库自述为本地原型，未见测试结果、部署文档或安全审计；链上限额模块能否在真实资金场景下防绕过、每日重置与到期逻辑是否可靠均未公开，确定性交付尚未核验。</p>
         </article>
       </div>
     </details>
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-16。未发现仅限该覆盖范围。 · 2026-12-16</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-25。未发现仅限该覆盖范围。 · 2026-12-25</p>
       </div>
     </div>
   </section>
@@ -226,7 +229,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=%E5%9F%BA%E7%A1%80%E5%B1%82">
-        基础层 共 502 个 →
+        基础层 共 509 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +321,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4502 个案例 · 178 份生意判断</span>
+    <span>4574 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-25</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

@@ -90,3 +90,50 @@
     x/spendlimit module, so out-of-limit or non-allowlisted payments are blocked on-chain, removing the
     manual confirmation step before each payment; account owners who want unattended autonomous agent
     payments would choose it in that situation.'
+- id: req-full-spendgate-2026-12-25
+  project_slug: spendgate
+  level: full
+  reviewed_at: '2026-12-25T03:12:26Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决代理代付时的支出边界问题：代理获得账户权限后可能超额或付错地址，链上转账不可逆；人工逐笔确认成本高。公开仓库显示 x/spendlimit 模块按单笔、每日、白名单和到期规则在链上拦截，交付闭环可确定，属工作流结构推理。
+    evidence_ids:
+    - ev-6bfd53ed02891174
+  - gate: consensus
+    status: insufficient
+    reason: 仅有开源仓库 64–66 星的关注度，属于关注度而非采用证据；未见真实账户或代理使用该模块的记录，也未见开发者讨论或 issue 反馈，强场景尚未被公开行为确认。
+    evidence_ids:
+    - ev-6bfd53ed02891174
+    - ev-c15fc8d8f8836469
+  - gate: model
+    status: insufficient
+    reason: 公开材料仅描述本地原型与开源仓库，未见定价、收费模块或商业交付路径；钱可能来自链上账户所有者或集成该模块的 Cosmos 链方，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-6bfd53ed02891174
+  - gate: truth
+    status: insufficient
+    reason: 仓库自述为本地原型，未见测试结果、部署文档或安全审计；链上限额模块能否在真实资金场景下防绕过、每日重置与到期逻辑是否可靠均未公开，确定性交付尚未核验。
+    evidence_ids:
+    - ev-6bfd53ed02891174
+  next_validation: 追踪 spendgate 仓库的部署文档、测试结果与 issue/discussion，核验 x/spendlimit 模块能否在真实链上环境运行并防绕过。
+  market: ''
+  job: 链上账户所有者在让 AI 代理代为付款时，需要把代理的支出限定在单笔上限、每日上限、收款白名单和到期时间之内，从而在不逐笔人工确认的情况下完成付款。
+  job_en: On-chain account owners delegating payments to AI agents need to keep agent spending within
+    a per-payment cap, daily cap, recipient allowlist, and expiry, so payments can complete without manual
+    confirmation of each transaction.
+  pain: 代理一旦获得账户付款权限，可能超额付款或付给错误地址，链上转账不可逆、事后追回困难；若改为人工逐笔确认，又会让代理自主付款失去意义。
+  pain_en: Once an agent holds payment authority, it may overspend or pay the wrong address; on-chain
+    transfers are irreversible and hard to recover, while manual per-payment confirmation defeats the
+    purpose of autonomous agent payments.
+  current_alternative: 目前主要靠人工逐笔确认、给代理单独开一个小额账户、或事后对账与追回；公开材料未显示已有被广泛采用的链上支出限额方案。
+  current_alternative_en: Current alternatives are mainly manual per-payment confirmation, giving the
+    agent a separate small account, or reconciling and recovering afterward; public materials show no
+    widely adopted on-chain spending-limit solution.
+  usage_reason: 推断：相较人工逐笔确认，spendgate 通过 x/spendlimit 模块在链上按单笔上限、每日上限、收款白名单和到期时间自动拦截超限支出，省去每笔付款前的人工确认环节；需要让代理自主付款又不想放开全部余额的账户所有者会选择它。
+  usage_reason_en: 'Inference: compared with manual per-payment confirmation, spendgate''s x/spendlimit
+    module automatically blocks out-of-limit spending on-chain using per-payment cap, daily cap, recipient
+    allowlist, and expiry, removing the manual confirmation step before each payment; account owners who
+    want autonomous agent payments without exposing the full balance would choose it.'

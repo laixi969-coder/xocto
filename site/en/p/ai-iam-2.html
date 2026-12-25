@@ -82,21 +82,21 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>Why this would be needed</h2>
-        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-24</p>
+        <p class="note">Start inside the user&#39;s day · Public facts + observable behavior · 2026-12-25</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>What it replaces</dt><dd>Enterprises typically use existing identity providers, API gateways and manual approvals to manage human accounts and agent calls separately, with agent identity often handled via shared keys or manual registration; the candidate does not specify the concrete gaps of these practices for agents.</dd></div>
+      <div><dt>What it replaces</dt><dd>Enterprises typically use existing identity providers, API gateways and manual approval flows to manage human accounts and agent calls separately, with agent identity often bypassed via shared keys or manual registration; the candidate does not specify the concrete gaps of these old practices in agent scenarios.</dd></div>
       <div><dt>Business model</dt><dd>Pricing unverified</dd></div>
       <div><dt>xOcto&#39;s call</dt><dd><strong>Demand is evidenced</strong>
         <p>The trend is that once agents enter enterprise systems, permissions and call auditing become a procurement issue rather than only a development issue. A possible entry is auditable agent identity and gateway governance for finance, healthcare or manufacturing firms connecting internal APIs; this candidate has not yet shown customer deployments or a charging path.</p></dd></div>
-      <div><dt>Reason to use it</dt><dd>Inference: if the product places agent identity, role permissions and gateway call auditing under one rule set, security engineers can skip cross-system manual authorization and per-call after-the-fact investigation when connecting agents to internal APIs, so they would choose it when agents need access to internal APIs or MCP tools; actual results lack customer-case support.</dd></div>
+      <div><dt>Reason to use it</dt><dd>Inference: if the product consolidates agent identity, role permissions and gateway call auditing into one rule set, security engineers need not hand-authorize across systems or stitch logs after the fact when connecting agents to internal APIs, so they would choose it when agents need auditable permission boundaries; actual results lack customer-case or user-feedback support.</dd></div>
       <div><dt>Risks and next steps</dt><dd>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</dd></div>
     </dl>
     <details class="use-case">
       <summary>If this is your job</summary>
-      <p>Enterprise platform or security engineers, when connecting AI agents to internal APIs and MCP tools, must give agents verifiable identities, scope role permissions, configure gateway access rules, and keep auditable call records.</p>
-      <p>Public material only states the project&#39;s positioning (OIDC/JWT, token exchange, sk_live keys, APISIX and MCP gateway); inferred from that: if agents reuse human accounts or static keys, permission scope, token exchange and call auditing are hard to unify and after-the-fact accountability lacks a basis. This is workflow-structural inference, not user feedback.</p>
+      <p>Enterprise platform or security engineers, when connecting AI agents to internal APIs and MCP tools, must give agents distinguishable identities and role permissions, configure gateway access rules, and keep traceable call audit records.</p>
+      <p>Public material only states the project&#39;s positioning (OIDC/JWT, token exchange, sk_live keys, APISIX and MCP gateway); inferred from it: if agents call internal APIs with human accounts or static keys, permission scope is hard to narrow, token exchange lacks a single entry point, and audit trails scatter, making it hard to trace which agent did what with which permission.</p>
       <strong>Worth trying</strong>
     </details>
 
@@ -104,7 +104,7 @@
       <summary>What this judgment rests on</summary>
       <div class="product-evidence-grid">
         <div><span class="field-k">Public fact</span><p>The candidate describes an enterprise identity, RBAC and gateway governance project for humans and AI agents, involving OIDC/JWT, token exchange, API keys, APISIX and MCP gateways. Its deployment workflow, deliverables and human-approval boundary still need verification.</p></div>
-        <div><span class="field-k">Workflow reasoning</span><p>Inference: if the product places agent identity, role permissions and gateway call auditing under one rule set, security engineers can skip cross-system manual authorization and per-call after-the-fact investigation when connecting agents to internal APIs, so they would choose it when agents need access to internal APIs or MCP tools; actual results lack customer-case support.</p></div>
+        <div><span class="field-k">Workflow reasoning</span><p>Inference: if the product consolidates agent identity, role permissions and gateway call auditing into one rule set, security engineers need not hand-authorize across systems or stitch logs after the fact when connecting agents to internal APIs, so they would choose it when agents need auditable permission boundaries; actual results lack customer-case or user-feedback support.</p></div>
         <div><span class="field-k">The unknown that could change the call</span><p>Find a customer using this product repeatedly. Ask what they replaced, how often they use it and who pays.</p></div>
       </div>
       <div class="gate-audit">
@@ -121,6 +121,9 @@
             <strong>Insufficient evidence</strong>
           </div>
           <p>The assessment is recorded; an English explanation is pending.</p>
+          <div class="gate-links" aria-label="Evidence confidence">
+            <a href="https://github.com/huizhi-ai" target="_blank" rel="noopener">AI-IAM · 2026-12-16 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">Chinese ecosystem · CN</span>
         <p>Local supply: Not found in covered sources<br>Demand evidence: Not yet verified</p>
-        <p class="note">Public coverage has been recorded for this market. · 2026-12-24</p>
+        <p class="note">Public coverage has been recorded for this market. · 2026-12-25</p>
       </div>
     </div>
   </section>
@@ -226,7 +229,7 @@ Public information is limited; this view will update as more evidence appears.  
     <div class="sec-head desk-sec">
       <div><h2>Similar products</h2></div>
       <a class="note onward-all" href="../../en/products.html#c=Infrastructure">
-        502 in Infrastructure →
+        509 in Infrastructure →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +321,7 @@ Public information is limited; this view will update as more evidence appears.  
   <footer>
     <span>x-octo · Business judgment on AI products</span>
     <span>·</span>
-    <span>4502 cases · 178 business reads</span>
+    <span>4574 cases · 178 business reads</span>
     <span class="gen">Data through 2026-12-25</span>
     <span>·</span>
     <a href="../../en/reports.html">Calls archive</a>

@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-24</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-25</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>使用 ElevenLabs 等云端声音服务，或分别组合本地语音模型、转写工具和脚本完成配音与转写。</dd></div>
+      <div><dt>替代了什么</dt><dd>使用 ElevenLabs 等云端声音服务按量调用，或分别组合本地语音模型、转写工具与自写脚本完成配音和转写。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是声音生成从云端订阅转向本地运行与可编程接口，隐私和长音频处理成为卖点。切入可面向有声书、播客后期和课程制作团队，按项目或按音频时长提供本地部署与批量处理服务；公开材料尚未显示付费与持续使用。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较云端按量调用，voice-studio 把声音克隆、配音、分章有声书和长音频转写放在本机，并通过兼容接口与 MCP 服务接入现有流程，减少上传长素材和跨工具拼接的步骤；适合对隐私、批量处理或本地部署有要求的制作团队。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集 voice-studio 仓库的 issue、讨论或发布说明，核验长音频转写、分章有声书和声音克隆的可复现实测结果及已知限制。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：相较云端按量调用，voice-studio 把声音克隆、配音、分章有声书与长音频转写放在本机，并通过 OpenAI 兼容 REST 接口与 MCP 服务接入现有流程，减少上传长素材和跨工具拼接的步骤；对隐私、批量处理或本地部署有要求的制作团队会在处理长素材时选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集 voice-studio 仓库的 issue、discussion 或发布说明，核验长音频转写、分章有声书与声音克隆的可复现实测结果及已知限制。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>视频、播客或有声书制作者在需要配音、克隆音色或转写长音频时，把文本、音频或视频交给 voice-studio，在本机硬件上生成配音、分章有声书或文字稿。</p>
-      <p>云端声音服务按量计费，长音频上传和隐私顾虑会增加成本与流程负担；本地工具往往缺少统一接口和批量处理能力。</p>
+      <p>视频、播客与有声书制作者在需要给素材配音、克隆音色或把两小时以上的音频转成文字稿时，把文本、音频或视频交给 voice-studio，在本机硬件上生成配音、分章有声书或文字稿，并通过兼容接口接入已有流程。</p>
+      <p>公开材料显示旧做法依赖 ElevenLabs 等云端按量服务，长音频上传带来成本与隐私顾虑；本地方案则需自行拼接语音模型、转写工具与脚本，缺少统一接口和批量处理。这是从产品定位与工作流结构推出的痛点，尚无用户抱怨或案例直接佐证。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决配音、声音克隆和长音频转写的具体任务，旧做法依赖云端按量服务或分散的本地工具，存在成本、隐私和流程拼接痛点；公开说明支持本地处理与接口调用，属工作流结构推理。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较云端按量调用，voice-studio 把声音克隆、配音、分章有声书和长音频转写放在本机，并通过兼容接口与 MCP 服务接入现有流程，减少上传长素材和跨工具拼接的步骤；适合对隐私、批量处理或本地部署有要求的制作团队。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集 voice-studio 仓库的 issue、讨论或发布说明，核验长音频转写、分章有声书和声音克隆的可复现实测结果及已知限制。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决配音、声音克隆与两小时以上长音频转写的具体任务，旧做法依赖云端按量服务或分散本地工具，存在成本、隐私与流程拼接痛点；这是基于产品定位与工作流结构的推理，尚无用户反馈佐证。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：相较云端按量调用，voice-studio 把声音克隆、配音、分章有声书与长音频转写放在本机，并通过 OpenAI 兼容 REST 接口与 MCP 服务接入现有流程，减少上传长素材和跨工具拼接的步骤；对隐私、批量处理或本地部署有要求的制作团队会在处理长素材时选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集 voice-studio 仓库的 issue、discussion 或发布说明，核验长音频转写、分章有声书与声音克隆的可复现实测结果及已知限制。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,31 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决配音、声音克隆和长音频转写的具体任务，旧做法依赖云端按量服务或分散的本地工具，存在成本、隐私和流程拼接痛点；公开说明支持本地处理与接口调用，属工作流结构推理。</p>
+          <p>它解决配音、声音克隆与两小时以上长音频转写的具体任务，旧做法依赖云端按量服务或分散本地工具，存在成本、隐私与流程拼接痛点；这是基于产品定位与工作流结构的推理，尚无用户反馈佐证。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>仓库星标从 93 增至 101，说明有开发者关注；但没有用户评价、客户案例或持续使用证据，不能证明形成稳定采用。</p>
+          <p>仓库星标从 93 增至 107，说明有开发者关注，但公开材料没有用户评价、客户案例或持续使用证据，无法判断是否形成稳定采用。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/nasa8x/voice-studio" target="_blank" rel="noopener">voice-studio · 2026-12-14 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>开源项目可能通过本地部署、托管服务或企业支持收费，但公开材料未给出定价、付费客户或收入路径，这是判断而非已验证事实。</p>
+          <p>开源项目可能通过本地部署、托管服务或企业支持收费，但公开材料未给出定价、付费客户或收入路径；这是判断而非已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>本地运行和兼容接口是明确能力，但长音频转写、分章有声书和声音克隆的实际质量、人工校对边界及安全限制尚无公开实测。</p>
+          <p>本地运行、兼容接口与 MCP 服务是明确能力，但长音频转写、分章有声书与声音克隆的实际质量、人工校对边界及安全限制尚无公开实测。</p>
         </article>
       </div>
     </details>
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-24。未发现仅限该覆盖范围。 · 2026-12-24</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-25。未发现仅限该覆盖范围。 · 2026-12-25</p>
       </div>
     </div>
   </section>
@@ -226,7 +229,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%88%9B%E4%BD%9C">
-        AI + 创作 共 537 个 →
+        AI + 创作 共 547 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +321,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4502 个案例 · 178 份生意判断</span>
+    <span>4574 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-25</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

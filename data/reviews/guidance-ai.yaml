@@ -85,3 +85,46 @@
   usage_reason_en: 'Inference: if the product truly converts drafts into step-by-step guides and updates
     them on process change, it could cut manual rewriting and version syncing; but with no product page,
     demo, or user feedback, it is unclear which users would choose it and when.'
+- id: req-full-guidance-ai-2026-12-25
+  project_slug: guidance-ai
+  level: full
+  reviewed_at: '2026-12-25T03:09:56Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决运营团队把流程草稿转成分步指南并随流程更新，但公开证据只有词典释义与一条检索查询，没有用户痛点、旧流程或不用会造成的后果，需求强度无法判断。
+    evidence_ids:
+    - ev-ef8d4d6e1dadcd90
+    - ev-e9f8b833ce038027
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 Guidance AI 官网或 Windows 应用商店页面的产品说明、演示与定价，确认草稿输入格式、指南更新触发方式及人工确认环节。
+  market: ''
+  job: 运营团队在编写或修订内部流程时，把散落的流程草稿整理成分步操作指南，并在流程变化后更新指南，供一线人员照做。
+  job_en: Operations teams drafting or revising internal procedures turn scattered drafts into step-by-step
+    guides and update them when processes change, so frontline staff can follow them.
+  pain: 公开材料只有一句产品摘要，没有任何用户抱怨、客户案例或旧流程描述，无法确认草稿转指南耗时、指南过期导致误操作等痛点是否真实存在及其强度。
+  pain_en: The only public material is a one-line product summary; there are no user complaints, customer
+    cases, or descriptions of the old workflow, so it cannot be confirmed that converting drafts to guides
+    is costly or that stale guides cause real errors.
+  current_alternative: 摘要未说明运营团队现在用什么方式编写和更新指南，Word、Wiki 或共享文档只是常见做法，并非本项目证据支持的替代行为。
+  current_alternative_en: The summary does not say how operations teams currently write and update guides;
+    Word, wikis, or shared documents are common practice but are not alternative behaviors supported by
+    this project's evidence.
+  usage_reason: 推断：若产品真能把草稿直接转成分步指南并在流程变化时同步更新，可省去手工改写和逐份通知的步骤；但输入格式、更新触发与人工确认均未披露，选择理由目前无法落到可核对的动作上。
+  usage_reason_en: 'Inference: if the product truly converts drafts into step guides and syncs updates
+    when processes change, it would save manual rewriting and per-document notification; but input format,
+    update triggers, and human confirmation are undisclosed, so the reason to choose it cannot yet be
+    tied to a checkable action.'

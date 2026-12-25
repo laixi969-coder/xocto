@@ -271,3 +271,51 @@
     script, pacing, and camera requirements into generation instructions at once, merges segments, and
     runs a pre-delivery check, cutting repeated regeneration and per-segment review; teams needing recurring
     characters in short dramas and ads would likely choose it (inference).
+- id: req-full-better-muse-video-generate-skill-2026-12-25
+  project_slug: better-muse-video-generate-skill
+  level: full
+  reviewed_at: '2026-12-25T03:08:27Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多段 AI 视频角色与声音不一致、需反复重生成和手工拼接的痛点，交付物是连贯成片；旧流程与不采用的后果可由公开说明加工作流推理还原，属结构推理而非用户采用证据。
+    evidence_ids:
+    - ev-73e3e770cae95b0c
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 43 升至 50 属关注度信号，缺少用户评价、客户案例或讨论说明团队是否真的采用并留在工作流中。
+    evidence_ids:
+    - ev-73e3e770cae95b0c
+    - ev-db0bbe2120a9adc0
+  - gate: model
+    status: insufficient
+    reason: 开源免费，未披露付费路径；可能由内容团队自用或按成片收费，这是判断而非已验证事实，中文生态亦未发现相关供给记录。
+    evidence_ids:
+    - ev-73e3e770cae95b0c
+    - ev-2636cb4729dab9c2
+  - gate: truth
+    status: insufficient
+    reason: 终检与角色声音一致性效果缺少可复现实测和交付结果证据，人工复核边界也未说明，承诺能否确定性交付尚未核验。
+    evidence_ids:
+    - ev-73e3e770cae95b0c
+  next_validation: 收集该仓库的 issue、discussion 或可复现实测，核对多段合并后角色与声音一致性的实际交付结果。
+  market: ''
+  job: 短视频与营销内容团队在需要多段生成、且角色与声音必须前后一致时，用该技能处理完整脚本、时间节奏与镜头运动要求，驱动 Muse 分段生成、合并多段并在交付前终检，拿到一条连贯成片。
+  job_en: Short-video and marketing teams use the skill when multi-segment generation must keep characters
+    and voices consistent, processing full scripts, timing, and camera-movement requirements to drive
+    Muse segment generation, merge parts, and run a pre-delivery check for one coherent cut.
+  pain: 公开说明显示该技能针对多段生成中的角色与声音一致性、时间节奏与镜头运动控制；结构推理上，单条 AI 视频易出，但多段拼接时角色长相、声音与节奏常对不上，团队需反复重生成、手工剪辑并逐段核对，交付前还要人工检查遗漏。
+  pain_en: The public description targets character and voice consistency, timing, and camera-movement
+    control across segments; by structural inference, single AI clips are easy but across segments characters,
+    voices, and pacing drift, forcing repeated regeneration, hand-editing, per-segment checks, and a manual
+    pre-delivery review.
+  current_alternative: 目前多靠人工在生成工具里逐段写提示词、反复重生成，再用剪辑软件拼接并人工核对角色与声音是否一致。
+  current_alternative_en: Today teams mostly write prompts segment by segment in generation tools, regenerate
+    repeatedly, then stitch in editing software and manually check character and voice consistency.
+  usage_reason: 相较逐段手写提示词再手工拼接，该技能把脚本、节奏和镜头要求一次性转成生成指令，并自动合并多段、在交付前做终检，减少反复重生成和逐段核对这两步负担；推断需要角色连续出镜的短剧与广告团队会因此选择它。
+  usage_reason_en: Compared with writing prompts per segment and stitching by hand, the skill converts
+    script, pacing, and camera requirements into generation instructions at once, merges segments, and
+    runs a pre-delivery check, cutting repeated regeneration and per-segment review; teams needing recurring
+    characters in short dramas and ads would likely choose it (inference).

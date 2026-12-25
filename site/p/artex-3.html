@@ -83,30 +83,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 商业验证 · 2026-12-24</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-25</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>安全团队通常手工组合扫描器与利用工具，再人工汇总结果撰写报告；部分团队使用商业渗透测试平台。</dd></div>
+      <div><dt>替代了什么</dt><dd>安全团队通常手工串联扫描器与利用工具，再把输出人工整理成报告；部分团队采购商业渗透测试平台或外包给第三方测试团队。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是渗透测试的侦察、扫描与报告整理开始由代理串联执行；切入可放在授权范围内的中小企业安全评估，按次交付带证据的测试报告，但需先解决误报与越权边界。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：artex 的 planner 把目标拆成意图、worker 调用真实工具执行，并把结果写回目标知识与测试进度两张关联图，从而省去工程师在工具间搬运结果和手工串联步骤的负担；需要自托管、可换模型且要控制数据流向的授权测试团队会因此选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集 artex 仓库的 issue、讨论或发布说明，核验其授权范围控制、人工确认环节与报告样例。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：artex 的 planner 把目标拆成意图、worker 调用真实工具执行，并把结果写回目标知识与测试进度两张关联图，每条发现可附带捕获的请求与响应，从而省去工程师在工具间搬运结果、手工拼装证据链这一步；需要自托管、可换模型且要留存可复核证据的安全团队会在授权测试中选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 artex 仓库的 issue、discussion 与发布说明，核验授权范围控制、人工确认环节与报告样例。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>安全工程师在获得授权的渗透测试项目中，面对目标网络与 Web 应用，需要完成侦察、凭据攻击与漏洞利用验证，并把每一步结果整理成带证据的发现报告。</p>
-      <p>公开威胁报告显示攻击者已用 ARTEX 以机器速度自动化侦察到数据外泄的多个阶段，说明人工逐工具执行与结果汇总的速度跟不上；同时报告要求逐条附可复核证据，人工整理负担重。</p>
-      <strong>值得深入研究</strong>
+      <p>安全工程师在获得授权的渗透测试项目中，面对目标网络与 Web 应用，需要完成侦察、凭据攻击与漏洞验证，并把每条发现连同可复核的请求/响应证据整理成报告交付客户或内部整改。</p>
+      <p>公开材料显示攻击方已用 ARTEX 加速侦察、凭据攻击与 Web 应用利用，说明这类工作链条长、工具切换多、结果汇总与证据留存靠人工；不解决则测试周期长、发现难以复核、报告撰写占用大量工时。</p>
+      <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决授权渗透测试中工具切换、结果汇总与带证据报告撰写的人工负担；公开威胁报告显示攻击者已用其自动化侦察到外泄多阶段，旧流程与交付物清晰，属工作流结构推理。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：artex 的 planner 把目标拆成意图、worker 调用真实工具执行，并把结果写回目标知识与测试进度两张关联图，从而省去工程师在工具间搬运结果和手工串联步骤的负担；需要自托管、可换模型且要控制数据流向的授权测试团队会因此选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集 artex 仓库的 issue、讨论或发布说明，核验其授权范围控制、人工确认环节与报告样例。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决授权渗透测试中工具串联、结果汇总与证据留存的人工负担，交付带请求/响应证据的发现报告；微软披露攻击方已用其加速侦察、凭据攻击与 Web 利用，说明该工作链条真实存在且被实际使用，属工作流结构推理。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：artex 的 planner 把目标拆成意图、worker 调用真实工具执行，并把结果写回目标知识与测试进度两张关联图，每条发现可附带捕获的请求与响应，从而省去工程师在工具间搬运结果、手工拼装证据链这一步；需要自托管、可换模型且要留存可复核证据的安全团队会在授权测试中选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 artex 仓库的 issue、discussion 与发布说明，核验授权范围控制、人工确认环节与报告样例。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -114,28 +114,28 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决授权渗透测试中工具切换、结果汇总与带证据报告撰写的人工负担；公开威胁报告显示攻击者已用其自动化侦察到外泄多阶段，旧流程与交付物清晰，属工作流结构推理。</p>
+          <p>它解决授权渗透测试中工具串联、结果汇总与证据留存的人工负担，交付带请求/响应证据的发现报告；微软披露攻击方已用其加速侦察、凭据攻击与 Web 利用，说明该工作链条真实存在且被实际使用，属工作流结构推理。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料只显示威胁行为者滥用该框架加速既有工作流，缺少安全从业者的使用反馈、客户案例或持续采用证据，无法判断防御侧是否已将其纳入工作流。</p>
+          <p>公开材料只有仓库自述与微软对攻击方滥用的威胁报告，缺少安全从业者的使用反馈、客户案例或部署记录，无法判断授权测试场景下是否被实际采用。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>项目为开源自托管，未披露定价或采购路径；推断可能由安全团队自托管或按测试项目收费，但无公开付费证据，属判断而非已验证事实。</p>
+          <p>项目为自托管开源形态，未披露定价或采购路径；推断可能由安全团队自建或按测试项目收费，但无公开付费证据，且攻击方滥用说明存在被用于未授权用途的风险。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
-            <strong>存在反证</strong>
+            <strong>证据不足</strong>
           </div>
-          <p>自主渗透测试涉及授权边界与误报风险，公开材料未说明人工确认环节、范围控制与安全约束，承诺能否确定性交付仍存缺口。</p>
+          <p>自主渗透测试涉及授权边界与误报风险，仓库说明强调证据可复核，但公开材料未说明人工确认环节、范围限制与安全约束，承诺能否确定性交付仍缺依据。</p>
         </article>
       </div>
     </details>
@@ -158,7 +158,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-24。未发现仅限该覆盖范围。 · 2026-12-24</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-25。未发现仅限该覆盖范围。 · 2026-12-25</p>
       </div>
     </div>
   </section>
@@ -184,11 +184,6 @@
       </div>
     </div>
     <ul class="rows desk-list">
-      <li><a href="https://vunokfertoas.github.io/artex/" target="_blank" rel="noopener"><div class="row-head desk-row">
-        <span class="row-name">artex</span>
-        <span class="row-desc">开源信息 · 安全工程师在获得授权的渗透测试中打开 artex，由 AI 调用 MCP 工具对目标系统执行测试动作，最终产出带证据的发现报告；系统可自托管、可换用不同模型，具体测试流程与报告质量仍待核验。</span>
-        <span class="row-tail">2026-12-19</span>
-      </div></a></li>
       <li><a href="https://github.com/BaaRai/ARTEX" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">github.com</span>
         <span class="row-desc">用户痛点</span>
@@ -198,6 +193,16 @@
         <span class="row-name">microsoft.com</span>
         <span class="row-desc">用户痛点</span>
         <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">microsoft.com</span>
+        <span class="row-desc">用户痛点</span>
+        <span class="row-tail"></span>
+      </div></a></li>
+      <li><a href="https://vunokfertoas.github.io/artex/" target="_blank" rel="noopener"><div class="row-head desk-row">
+        <span class="row-name">artex</span>
+        <span class="row-desc">开源信息 · 安全工程师在获得授权的渗透测试中打开 artex，由 AI 调用 MCP 工具对目标系统执行测试动作，最终产出带证据的发现报告；系统可自托管、可换用不同模型，具体测试流程与报告质量仍待核验。</span>
+        <span class="row-tail">2026-12-19</span>
       </div></a></li>
       <li><a href="https://www.ic3.gov/CSA/2026/261113.pdf" target="_blank" rel="noopener"><div class="row-head desk-row">
         <span class="row-name">ic3.gov</span>
@@ -247,7 +252,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1339 个 →
+        AI + 开发 共 1366 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -339,7 +344,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4502 个案例 · 178 份生意判断</span>
+    <span>4574 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-25</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

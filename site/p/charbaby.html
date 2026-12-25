@@ -83,7 +83,7 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-24</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-25</p>
       </div>
     </div>
     <dl class="decision-list">
@@ -91,22 +91,22 @@
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是 3D 角色制作从手工建模和外包转向本地图像生成，美术希望数据不出本机。切入可从独立游戏和小型动画团队做起，按角色数量或批量生成收费，卖本地部署与导入 Blender、Unreal 的流程服务，而不是通用 3D 生成器。</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：charbaby 在本地无头运行，按 ingest→base→fit_face→skin→hair→eval 的确定性阶段直接从参考照片生成带绑定和贴图的角色，并输出到 Blender、Unreal 等目标格式，省去手工建模或外包的等待与费用，也避免素材上传云端；因此有数据顾虑或预算有限的独立游戏和动画团队会在角色原型阶段选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>收集 charbaby 仓库的示例输出与 issue 讨论，核对生成角色的质量、人工修整量和导入 Blender、Unreal 后的可用性。</dd></div>
+      <div><dt>使用理由</dt><dd>推断：charbaby 在本地无头运行，按 ingest→base→fit_face→skin→hair→eval 的确定性阶段直接把参考照片生成带骨骼和贴图的角色并输出到 Blender/Unreal，省去手工建模或外包的等待与费用，也避免素材上传云端；因此有数据顾虑或预算有限的独立游戏、动画团队会在角色原型阶段选择它。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>收集 charbaby 仓库的示例输出、issue 与 discussion，核对生成角色的写实质量、人工修整量以及导入 Blender、Unreal 后的可用性。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>游戏或动画美术在拿到角色参考照片（正面、四分之三侧、侧面、背面及可选眼部特写）后，需要把照片变成带绑定和贴图的写实 3D 角色，并导入 Blender、Unreal 或 Three.js/WebGPU 进入制作流程。</p>
-      <p>从参考图手工建模、绑定和贴图耗时长、成本高，外包则存在排期和沟通成本；把角色素材上传到云端生成服务又带来数据外泄顾虑。公开材料未提供用户抱怨或采用数据，此痛点为基于工作流结构的推理。</p>
+      <p>游戏或动画美术在拿到角色参考照片（正面、四分之三侧、侧面、背面及可选眼部特写）后，需要把照片变成带骨骼和贴图、可导入 Blender 或 Unreal 的写实 3D 角色，并在进入正式制作前检查模型。</p>
+      <p>公开材料未直接记录用户抱怨；从工作流结构推断，从参考图手工建模、绑定、贴图或外包制作写实角色周期长、成本高，且把角色素材上传云端生成存在数据外泄顾虑。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决美术把角色参考照片变成可导入 Blender 或 Unreal 的带绑定贴图 3D 角色的需求，痛点是手工建模或外包耗时费钱、云端上传有顾虑；本地无头确定性流水线可确定交付，属工作流结构推理。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：charbaby 在本地无头运行，按 ingest→base→fit_face→skin→hair→eval 的确定性阶段直接从参考照片生成带绑定和贴图的角色，并输出到 Blender、Unreal 等目标格式，省去手工建模或外包的等待与费用，也避免素材上传云端；因此有数据顾虑或预算有限的独立游戏和动画团队会在角色原型阶段选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>收集 charbaby 仓库的示例输出与 issue 讨论，核对生成角色的质量、人工修整量和导入 Blender、Unreal 后的可用性。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决美术把角色参考照片变成带骨骼贴图、可导入 Blender/Unreal 的写实 3D 角色的需求；痛点是手工建模或外包耗时费钱、云端上传有数据顾虑。公开材料给出输入、确定性阶段与输出目标，属工作流结构推理，尚无用户抱怨或采用数据。</p></div>
+        <div><span class="field-k">工作流推理</span><p>推断：charbaby 在本地无头运行，按 ingest→base→fit_face→skin→hair→eval 的确定性阶段直接把参考照片生成带骨骼和贴图的角色并输出到 Blender/Unreal，省去手工建模或外包的等待与费用，也避免素材上传云端；因此有数据顾虑或预算有限的独立游戏、动画团队会在角色原型阶段选择它。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>收集 charbaby 仓库的示例输出、issue 与 discussion，核对生成角色的写实质量、人工修整量以及导入 Blender、Unreal 后的可用性。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -114,28 +114,31 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决美术把角色参考照片变成可导入 Blender 或 Unreal 的带绑定贴图 3D 角色的需求，痛点是手工建模或外包耗时费钱、云端上传有顾虑；本地无头确定性流水线可确定交付，属工作流结构推理。</p>
+          <p>它解决美术把角色参考照片变成带骨骼贴图、可导入 Blender/Unreal 的写实 3D 角色的需求；痛点是手工建模或外包耗时费钱、云端上传有数据顾虑。公开材料给出输入、确定性阶段与输出目标，属工作流结构推理，尚无用户抱怨或采用数据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料只有产品说明与仓库描述，没有用户反馈、客户案例或持续使用证据，无法判断美术是否已把它留在工作流中。</p>
+          <p>仓库有 406 个星标，说明开发者关注，但星标只属关注度；材料没有用户反馈、客户案例或持续使用证据，无法判断美术是否真的把它留在角色制作流程里。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://directedgames.com/tools/charbaby/" target="_blank" rel="noopener">charbaby · 2026-12-15 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>MIT 开源、本地运行且基础网格 CC0，但材料未披露收费、托管或支持服务路径，买方付费方式不明确；这是判断，不是已验证事实。</p>
+          <p>MIT 开源、本地无头运行且基础网格 CC0，但材料未披露收费、托管、支持服务或企业采购路径；钱可能来自 to B 定制或 to VC，这是判断而非已验证事实。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>材料未说明生成角色的质量、人工修整量和导入 Blender、Unreal 后的可用性，无法核对交付结果是否稳定。</p>
+          <p>材料列出 ingest→base→fit_face→skin→hair→eval 的确定性阶段和 Blender/Unreal 输出目标，但未说明生成角色的写实质量、人工修整量及导入后的可用性，交付结果能否稳定核对仍缺证据。</p>
         </article>
       </div>
     </details>
@@ -158,7 +161,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-24。未发现仅限该覆盖范围。 · 2026-12-24</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-25。未发现仅限该覆盖范围。 · 2026-12-25</p>
       </div>
     </div>
   </section>
@@ -237,7 +240,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%88%9B%E4%BD%9C">
-        AI + 创作 共 537 个 →
+        AI + 创作 共 547 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -329,7 +332,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4502 个案例 · 178 份生意判断</span>
+    <span>4574 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-25</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

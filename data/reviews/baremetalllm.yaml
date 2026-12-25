@@ -123,3 +123,45 @@
     porting and starting a full OS, so developers validating on-device deployment might try it out of
     curiosity or for experiments; but the repo shows only star counts, with no user feedback, performance
     data or adoption record proving continued choice.'
+- id: req-full-baremetalllm-2026-12-25
+  project_slug: baremetalllm
+  level: full
+  reviewed_at: '2026-12-25T03:08:24Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它解决的是在无操作系统手机上直接跑大模型推理的实验需求，但公开材料只有仓库自述，没有性能、内存或启动对比，也未说明旧做法具体失败在哪；去掉系统层更像技术演示，缺少刚性痛点与不采用的后果，属于自嗨拼凑风险。
+    evidence_ids:
+    - ev-a692c97ce0edf1a3
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪仓库 README 与 issue 中公开的推理速度、内存占用、复现步骤及用户反馈，以判断裸机推理是否带来可核对的结果改善。
+  market: ''
+  job: 嵌入式与端侧开发者在一台 POCO F3 手机上，不经过 Linux 或 Android，直接加载 Qwen3.5 模型并完成一次本地推理，以验证裸机推理路径是否可行。
+  job_en: Embedded and on-device developers want to load Qwen3.5 and complete a local inference run directly
+    on a POCO F3 phone without Linux or Android, to test whether a bare-metal inference path is feasible.
+  pain: 公开材料只说明去掉了操作系统层，没有给出内存占用、启动时间或推理速度的对比，因此“系统层是负担”这一痛点目前是推断而非被证实的用户抱怨；仓库描述本身是产品能力，不是痛点证据。
+  pain_en: The public material only states that the OS layer was removed; it gives no memory, boot-time
+    or inference-speed comparison, so the claim that the OS layer is a burden is an inference rather than
+    a documented user complaint. The repository description is a product capability, not pain evidence.
+  current_alternative: 现有替代是在 Android 或 Linux 上用 llama.cpp 等框架跑本地模型，或直接调用云端 API；这些做法都保留操作系统层，但公开材料未说明它们在该任务上具体失败在哪里。
+  current_alternative_en: Current alternatives run local models via frameworks such as llama.cpp on Android
+    or Linux, or call cloud APIs; all keep the OS layer, but the public material does not show where they
+    fail at this task.
+  usage_reason: 推断：它把 Rust 内核直接引导进模型推理，省去移植和启动完整系统的步骤，因此做端侧部署验证的开发者可能尝试；但仓库只有星标增长，没有用户反馈、性能数据或重复使用证据，无法确认这一选择会持续发生。
+  usage_reason_en: 'Inference: it boots a Rust kernel straight into model inference, skipping the step
+    of porting and starting a full OS, so developers validating on-device deployment might try it; but
+    the repository shows only star growth, with no user feedback, performance data or repeat-use evidence,
+    so sustained adoption cannot be confirmed.'

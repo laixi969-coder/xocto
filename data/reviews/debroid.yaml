@@ -395,3 +395,47 @@
     crashes on a running process directly from the terminal, developers avoid switching between IDE and
     terminal and manually relaying runtime state, so they would choose it when using an AI agent to diagnose
     Android runtime defects; actual results and repeat use have no public evidence yet.'
+- id: req-full-debroid-2026-12-25
+  project_slug: debroid
+  level: full
+  reviewed_at: '2026-12-25T03:09:00Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图帮助用户完成：“让写代码的 AI 在终端里调试正在运行的安卓应用：下断点、看变量、抓崩溃”。付钱的人、不采用代价和发生频率尚未核验，不等于没有这个需求。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪 debroid 公开仓库的 issue、discussion 与 README 更新，查找真实用户反馈、可复现调试演示或兼容性说明，以核对交付稳定性与持续使用情况。
+  market: ''
+  job: 当开发者让 AI 编码代理修改或排查一个正在运行的安卓应用时，代理需要在终端里对活进程下断点、读取运行时变量、捕获崩溃堆栈，以定位并修复缺陷，而不是只靠静态读代码猜测。
+  job_en: When a developer has an AI coding agent modify or troubleshoot a running Android app, the agent
+    must set breakpoints, read runtime variables, and capture crash stacks in the live process from the
+    terminal in order to locate and fix the defect, rather than guessing from static code reading.
+  pain: 公开材料只给出产品能力描述，未提供用户抱怨或案例；从工作流结构推断，AI 代理在终端里改安卓代码时拿不到运行时状态，只能靠日志打印或人工在 Android Studio 里复现，缺陷定位要来回切换工具、反复加日志重编译，这是推断而非已核实的用户陈述。
+  pain_en: Public materials give only product capability descriptions, with no user complaints or cases;
+    by workflow inference, an AI agent editing Android code in a terminal lacks runtime state and must
+    fall back on log prints or a human reproducing in Android Studio, forcing tool switching and repeated
+    log-and-rebuild cycles to locate a defect. This is inference, not a verified user statement.
+  current_alternative: 旧做法是人工在 Android Studio 或 adb 里下断点、看 logcat，或让代理在代码中插入日志后重新编译安装；公开材料未说明这些替代方式的具体使用情况。
+  current_alternative_en: The old approach is a human setting breakpoints and reading logcat in Android
+    Studio or adb, or having the agent insert log statements and rebuild and reinstall; public materials
+    do not describe actual use of these alternatives.
+  usage_reason: 推断：相较插日志重编译或人工在 IDE 里复现，该产品让代理直接在终端对活进程下断点并读取变量，省去改代码、重编译、重装和人工转述运行时状态这几步，因此让 AI 代理独立排查安卓缺陷的开发者会在需要运行时证据时选择它；尚无用户反馈证实这一动机。
+  usage_reason_en: 'Inference: compared with inserting logs and rebuilding or a human reproducing in an
+    IDE, the product lets the agent set breakpoints and read variables in the live process directly from
+    the terminal, removing the edit-rebuild-reinstall loop and manual relay of runtime state; developers
+    having an AI agent debug Android defects independently would choose it when runtime evidence is needed.
+    No user feedback confirms this motive yet.'

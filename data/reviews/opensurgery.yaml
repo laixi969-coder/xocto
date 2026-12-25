@@ -41,3 +41,55 @@
     trainees could familiarize themselves with the procedure without physical equipment; however, the
     candidate does not describe AI actions, scoring, or training outcomes, so the reason to choose it
     is not yet established.'
+- id: req-full-opensurgery-2026-12-25
+  project_slug: opensurgery
+  level: full
+  reviewed_at: '2026-12-25T03:11:15Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决手术步骤练习机会受限的需求：学员需在正式上台前熟悉腹腔解剖与胆囊切除流程，而实体模拟器、动物实验与观摩受设备排期约束。官网公开说明可在浏览器探索腹腔解剖并尝试模拟腹腔镜胆囊切除，输入、动作与交付闭环可还原，属工作流结构推理；未说明反馈与训练效果，故把握有限。
+    evidence_ids:
+    - ev-4c9c01528a60a16e
+    - ev-7ec0ed5a05150ffa
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有官网对浏览器模拟胆囊切除体验的说明，未见学员采用、课程采购、重复练习或公开评价，无法判断场景共识是否形成；关注度与访问量也不能替代持续使用证据。
+    evidence_ids:
+    - ev-4c9c01528a60a16e
+    - ev-01f1fd8a16267dc7
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、收费方式或买方；按产品面向医学生与培训学员推断，钱可能来自医学院、医院培训部门采购或学员个人订阅，但这是判断而非已验证事实，公开材料没有付费路径证据。
+    evidence_ids:
+    - ev-da196637af91d602
+    - ev-4c9c01528a60a16e
+  - gate: truth
+    status: insufficient
+    reason: 官网只说明浏览器内模拟腹腔镜胆囊切除，未说明操作评分、错误反馈、训练效果验证，也未界定医疗培训中的安全与人工监督边界；交付能否确定发生尚缺公开依据。
+    evidence_ids:
+    - ev-4c9c01528a60a16e
+    - ev-7ec0ed5a05150ffa
+  next_validation: 追踪 OpenSurgery 官网或演示页面是否公开操作评分与反馈机制、训练效果说明，以及面向医学院或医院培训的课程采购或客户案例。
+  market: ''
+  job: 医学生或外科培训学员在缺少实体模拟器或手术室排期的情况下，通过浏览器处理腹腔解剖与模拟腹腔镜胆囊切除场景，完成从解剖识别到手术步骤的操作流程。
+  job_en: Medical students or surgical trainees, when physical simulators or operating-room slots are
+    unavailable, use a browser to work through abdominal anatomy and a simulated laparoscopic cholecystectomy
+    scenario, completing the flow from anatomy recognition to procedure steps.
+  pain: 公开材料只说明产品提供浏览器内的腹腔解剖探索与模拟胆囊切除体验，未直接陈述用户痛点；按工作流结构推理，手术步骤训练依赖实体模拟器、动物实验或手术观摩，受设备、场地与排期限制，学员在正式上台前缺少可反复进入的步骤熟悉机会。
+  pain_en: The public material only states that the product offers browser-based abdominal anatomy exploration
+    and a simulated cholecystectomy; it does not state user pain directly. By workflow-structure inference,
+    surgical step training depends on physical simulators, animal labs, or observation, which are constrained
+    by equipment, space, and scheduling, leaving trainees without repeatable pre-operative step familiarization.
+  current_alternative: 医学院与医院的实体腹腔镜模拟器、动物实验、手术室观摩，以及手术视频学习；这些方式要么占用稀缺设备与排期，要么只能被动观看而无法亲手操作步骤。
+  current_alternative_en: Physical laparoscopic simulators, animal labs, and operating-room observation
+    at medical schools and hospitals, plus surgical video learning; these either consume scarce equipment
+    and scheduling or remain passive viewing without hands-on step practice.
+  usage_reason: 推断：相较等待实体模拟器排期或只看手术视频，产品把腹腔解剖探索与胆囊切除步骤放进浏览器，学员打开页面即可反复进入同一手术场景并亲手推进操作，省去预约设备与到场这一步负担；因此缺少设备时段、需要在观摩或上台前先熟悉步骤顺序的医学生与培训学员会在这种情况下选择它。
+  usage_reason_en: 'Inference: compared with waiting for simulator slots or only watching surgical videos,
+    the product puts abdominal anatomy exploration and cholecystectomy steps in a browser, so a trainee
+    can open the page, re-enter the same surgical scenario, and advance the procedure hands-on, removing
+    the burden of booking equipment and traveling on site; therefore medical students and trainees lacking
+    device time who need to familiarize themselves with step order before observation or live'

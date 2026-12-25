@@ -84,3 +84,49 @@
     and security scans on the model and test data in one workflow and outputs a consolidated issue list,
     removing the step of stitching together multiple checks and reports; by inference, teams that must
     explain model risk to business or compliance stakeholders would choose it.
+- id: req-full-giskard-ai-2026-12-25
+  project_slug: giskard-ai
+  level: full
+  reviewed_at: '2026-12-25T03:09:46Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决模型部署前偏差、性能与安全漏洞难以系统发现的问题，团队需要可重复的扫描结果来决定上线或修复；公开材料仅有产品定位，此判断为工作流结构推理。
+    evidence_ids:
+    - ev-43a008581875e1c7
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有产品说明与仓库星标（79 增至 220），星标属关注度而非采用证据，缺少客户案例、用户反馈或部署流程中的持续使用记录。
+    evidence_ids:
+    - ev-43a008581875e1c7
+    - ev-96897eb1a7db8cfd
+  - gate: model
+    status: insufficient
+    reason: 材料未披露定价、付费客户或收入路径；开源项目可能通过托管服务或企业版收费，但这是推断而非已验证事实，买方与付费方式仍不清。
+    evidence_ids:
+    - ev-43a008581875e1c7
+  - gate: truth
+    status: insufficient
+    reason: 说明提到扫描偏差、性能和安全漏洞，但缺少可复现实测、报告样例或部署文档，无法确认扫描结果是否稳定、可核对并支撑上线决策。
+    evidence_ids:
+    - ev-43a008581875e1c7
+  next_validation: 收集 Giskard AI 官方仓库的 README、扫描报告样例或可复现实测，核验其偏差与安全扫描的交付结果。
+  market: ''
+  job: 机器学习团队在模型上线前，用测试数据对模型做偏差、性能与安全扫描，并据此决定是否上线或先修复。
+  job_en: Machine learning teams scan a model with test data for bias, performance issues, and security
+    vulnerabilities before deployment, then decide whether to ship or fix it first.
+  pain: 偏差、性能退化和安全漏洞常在部署后才暴露，人工抽查覆盖有限，团队缺少可重复、可留痕的部署前检查；公开材料只给出产品定位，痛点强度属工作流结构推理。
+  pain_en: Bias, performance degradation, and security flaws often surface only after deployment; manual
+    spot checks cover little, and teams lack a repeatable, auditable pre-deployment check. The public
+    material only states the product positioning, so pain intensity is a workflow inference.
+  current_alternative: 团队通常用离线评估脚本、人工抽样测试和通用安全扫描工具分别检查，结果分散，难以汇总成一份上线前的问题清单。
+  current_alternative_en: Teams typically run offline evaluation scripts, manual sample testing, and generic
+    security scanners separately, leaving results fragmented and hard to consolidate into one pre-launch
+    issue list.
+  usage_reason: 相较分散脚本与人工抽查，Giskard AI 把偏差、性能和安全扫描放进同一流程，直接产出集中问题清单，省去团队自行拼装多套检查与汇总报告的步骤；推断需要向业务或合规方说明模型风险的团队会因此选择它。
+  usage_reason_en: Compared with fragmented scripts and manual spot checks, Giskard AI runs bias, performance,
+    and security scans in one workflow and returns a consolidated issue list, removing the step of stitching
+    together multiple checks and reports; by inference, teams that must explain model risk to business
+    or compliance stakeholders would choose it.

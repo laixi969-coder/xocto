@@ -394,3 +394,52 @@
   usage_reason_en: 'Inference: automatic extraction and tagging could let researchers browse first figures
     by topic without opening PDFs one by one; however, first-figure references are not a required submission
     step and no user feedback shows this saving drives adoption, so the reason to choose it is weak.'
+- id: req-full-robofig-2026-12-25
+  project_slug: robofig
+  level: full
+  reviewed_at: '2026-12-25T03:11:58Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决研究者撰写论文时难以系统参考顶会首图设计的问题：首图分散在各出版平台、无法按主题检索，只能逐篇翻 PDF。RoboFig 自动抽取并打标签形成可检索图库，交付物确定；此为工作流结构推理，非用户采用证据。
+    evidence_ids:
+    - ev-3a90911f4be7ab58
+    - ev-dd3dd6decf388e0b
+  - gate: consensus
+    status: insufficient
+    reason: 仓库 star 数在 278 至 309 间小幅波动，属关注度而非持续使用证据；公开材料没有研究者使用反馈、案例或检索行为数据，无法确认它已进入投稿工作流。
+    evidence_ids:
+    - ev-3a90911f4be7ab58
+    - ev-dd3dd6decf388e0b
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径；可能的买方是投稿研究者个人、课题组或科研绘图服务商，这是判断而非已验证事实，公开材料无采购或付费记录。
+    evidence_ids:
+    - ev-3a90911f4be7ab58
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明图库覆盖的会议范围、抽取准确率与标签质量，也未说明版权与引用边界；能否稳定产出可用参考图集尚缺公开核验。
+    evidence_ids:
+    - ev-3a90911f4be7ab58
+    - ev-716fbb5f5f7880cd
+  next_validation: 追踪 RoboFig 仓库的 issue/discussion 与官网图库页面，核对是否出现研究者使用反馈、图库覆盖会议与抽取准确率的公开说明。
+  market: ''
+  job: 机器人与图形学方向的研究生在投稿前撰写论文时，需要处理自己论文的 Figure 1 设计，参考顶会论文首图的构图与信息组织，完成一张清晰、有吸引力的预告图。
+  job_en: Robotics and graphics graduate researchers preparing a submission need to design their own Figure
+    1, referencing top-venue teaser figures' composition and information layout to produce a clear, attractive
+    teaser image.
+  pain: 顶会论文分散在各出版平台，首图无法按主题检索；研究者只能逐篇打开 PDF 翻找，难以系统比较什么样的首图清晰、有吸引力，也缺少可直接喂给 AI 绘图工具的参考池。
+  pain_en: Top-venue papers are scattered across publishing platforms and teaser figures are not searchable
+    by topic; researchers must open PDFs one by one and cannot systematically compare what makes a first
+    figure clear and attractive, nor assemble a reference pool for AI-assisted figure generation.
+  current_alternative: 逐篇浏览论文 PDF 或 arXiv 页面截图收集首图，或凭个人经验与同组师兄师姐的旧图自行设计。
+  current_alternative_en: Browsing paper PDFs or arXiv pages one by one to screenshot teaser figures,
+    or designing from personal experience and labmates' past figures.
+  usage_reason: 推断：RoboFig 自动从顶会论文中抽取 Figure 1 并打标签，研究者可按主题检索首图，省去逐篇翻 PDF 截图这一步，因此准备投稿、需要快速比较首图设计的研究者会在动笔设计
+    Figure 1 前使用它。
+  usage_reason_en: 'Inference: RoboFig automatically extracts and tags Figure 1 from top-venue papers
+    so researchers can search teaser figures by topic, removing the step of opening PDFs one by one to
+    screenshot them; researchers preparing a submission who need to compare teaser designs would use it
+    before drafting their Figure 1.'

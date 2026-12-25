@@ -83,3 +83,46 @@
   usage_reason_en: 'Inference: compared with scrolling or writing custom rules, it removes the AI Overview
     block directly, cutting the skip step on every search for users who need to check original sources
     quickly.'
+- id: req-full-just-the-links-2026-12-25
+  project_slug: just-the-links
+  level: full
+  reviewed_at: '2026-12-25T03:10:11Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决搜索结果页 AI 摘要遮挡原始链接、核对来源不便的问题，旧做法是手动滚动或换引擎；这是基于产品定位与工作流的结构推理，公开材料未提供用户抱怨或采用数据。
+    evidence_ids:
+    - ev-f338d0df7a4c27f4
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 66 个星标和 11 个未关闭议题，缺少用户反馈或采用数据，共识尚未形成。
+    evidence_ids:
+    - ev-f338d0df7a4c27f4
+  - gate: model
+    status: insufficient
+    reason: 由 EFF 发布的免费工具，未披露付费路径，可能靠捐赠或机构支持，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-f338d0df7a4c27f4
+  - gate: truth
+    status: insufficient
+    reason: 未说明拦截方式、对搜索结果页改版的适配与维护情况，交付确定性尚不清楚。
+    evidence_ids:
+    - ev-f338d0df7a4c27f4
+  next_validation: 收集 Just the Links 仓库的 README 与 issue，核验其拦截方式、支持的浏览器与搜索结果页改版后的维护情况。
+  market: ''
+  job: 普通搜索用户在浏览器中查看搜索结果时，希望屏蔽页面顶部的 AI Overview 摘要，直接看到原始链接列表，以便自行核对来源。
+  job_en: Everyday search users viewing results in a browser want to block the AI Overview summary at
+    the top of the page and see the original link list directly so they can check sources themselves.
+  pain: AI Overview 摘要占据结果页顶部，用户难以直接看到原始链接，核对信息来源变得麻烦；公开材料未提供用户抱怨或采用数据，此痛点来自产品定位与工作流结构推理。
+  pain_en: AI Overview summaries occupy the top of results pages, making original links hard to see and
+    source checking cumbersome; public materials provide no user complaints or adoption data, so this
+    pain is inferred from the product positioning and workflow structure.
+  current_alternative: 手动向下滚动跳过摘要，或更换搜索引擎、使用广告拦截插件自行配置规则。
+  current_alternative_en: Scrolling past the summary by hand, switching search engines, or configuring
+    ad-blocker rules manually.
+  usage_reason: 推断：相较手动滚动或自行配置规则，它直接移除 AI Overview 区块，减少每次搜索都要跳过摘要的步骤，适合需要快速核对原始来源的用户。
+  usage_reason_en: 'Inference: compared with scrolling or writing custom rules, it removes the AI Overview
+    block directly, cutting the skip step on every search for users who need to check original sources
+    quickly.'

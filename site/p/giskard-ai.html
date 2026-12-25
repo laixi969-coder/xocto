@@ -83,29 +83,29 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-24</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-25</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>团队通常分别用离线评估脚本、人工抽样测试和通用安全扫描工具检查，结果分散，难以汇总成一份上线决策依据。</dd></div>
+      <div><dt>替代了什么</dt><dd>团队通常用离线评估脚本、人工抽样测试和通用安全扫描工具分别检查，结果分散，难以汇总成一份上线前的问题清单。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势是模型上线前的质量与安全审查正在从人工抽查变成可重复的自动化扫描，尤其在受监管行业。切入可从金融风控、医疗辅助诊断等对偏差和漏洞有明确审查要求的场景做起，把行业测试集、合规报告和修复建议打包成按模型或按次收费的服务，而不是做通用模型测试工具。</p></dd></div>
-      <div><dt>使用理由</dt><dd>相较分散脚本与人工抽查，Giskard AI 用同一流程对模型和测试数据执行偏差、性能与安全扫描并输出集中问题清单，省去团队自行拼装多套检查与汇总结果的步骤；推断需要向业务或合规方说明模型风险的团队会因此选择它。</dd></div>
+      <div><dt>使用理由</dt><dd>相较分散脚本与人工抽查，Giskard AI 把偏差、性能和安全扫描放进同一流程，直接产出集中问题清单，省去团队自行拼装多套检查与汇总报告的步骤；推断需要向业务或合规方说明模型风险的团队会因此选择它。</dd></div>
       <div><dt>风险与下一步核验</dt><dd>收集 Giskard AI 官方仓库的 README、扫描报告样例或可复现实测，核验其偏差与安全扫描的交付结果。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
       <p>机器学习团队在模型上线前，用测试数据对模型做偏差、性能与安全扫描，并据此决定是否上线或先修复。</p>
-      <p>模型偏差、性能退化和安全漏洞常在部署后才暴露，人工抽查难以覆盖全部输入组合，团队缺少可重复、可留痕的部署前检查。</p>
+      <p>偏差、性能退化和安全漏洞常在部署后才暴露，人工抽查覆盖有限，团队缺少可重复、可留痕的部署前检查；公开材料只给出产品定位，痛点强度属工作流结构推理。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决模型上线前偏差、性能与安全缺陷难以系统发现的问题，团队需要可重复的扫描结果来决定上线或修复；公开材料仅给出产品说明，此判断为工作流结构推理。</p></div>
-        <div><span class="field-k">工作流推理</span><p>相较分散脚本与人工抽查，Giskard AI 用同一流程对模型和测试数据执行偏差、性能与安全扫描并输出集中问题清单，省去团队自行拼装多套检查与汇总结果的步骤；推断需要向业务或合规方说明模型风险的团队会因此选择它。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决模型部署前偏差、性能与安全漏洞难以系统发现的问题，团队需要可重复的扫描结果来决定上线或修复；公开材料仅有产品定位，此判断为工作流结构推理。</p></div>
+        <div><span class="field-k">工作流推理</span><p>相较分散脚本与人工抽查，Giskard AI 把偏差、性能和安全扫描放进同一流程，直接产出集中问题清单，省去团队自行拼装多套检查与汇总报告的步骤；推断需要向业务或合规方说明模型风险的团队会因此选择它。</p></div>
         <div><span class="field-k">会改变判断的未知</span><p>收集 Giskard AI 官方仓库的 README、扫描报告样例或可复现实测，核验其偏差与安全扫描的交付结果。</p></div>
       </div>
       <div class="gate-audit">
@@ -114,28 +114,31 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决模型上线前偏差、性能与安全缺陷难以系统发现的问题，团队需要可重复的扫描结果来决定上线或修复；公开材料仅给出产品说明，此判断为工作流结构推理。</p>
+          <p>它解决模型部署前偏差、性能与安全漏洞难以系统发现的问题，团队需要可重复的扫描结果来决定上线或修复；公开材料仅有产品定位，此判断为工作流结构推理。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料只有产品说明和 79 个仓库星标，星标属关注度而非采用证据，缺少客户案例、用户反馈或持续使用记录，无法判断团队是否已将其纳入部署流程。</p>
+          <p>公开材料只有产品说明与仓库星标（79 增至 220），星标属关注度而非采用证据，缺少客户案例、用户反馈或部署流程中的持续使用记录。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://chaokapoor750.github.io/giskard-ai/" target="_blank" rel="noopener">chaokapoor750.github.io · 2026-12-23 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>材料未披露定价、付费客户或收入路径；开源项目可能通过托管服务或企业版收费，但这是推断而非已验证事实，买方与付费方式仍不清楚。</p>
+          <p>材料未披露定价、付费客户或收入路径；开源项目可能通过托管服务或企业版收费，但这是推断而非已验证事实，买方与付费方式仍不清。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>说明提到扫描偏差、性能与安全漏洞，但缺少可复现实测、报告样例或部署文档，无法确认扫描结果是否稳定、可核对，以及人工确认环节如何界定。</p>
+          <p>说明提到扫描偏差、性能和安全漏洞，但缺少可复现实测、报告样例或部署文档，无法确认扫描结果是否稳定、可核对并支撑上线决策。</p>
         </article>
       </div>
     </details>
@@ -158,7 +161,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-24。未发现仅限该覆盖范围。 · 2026-12-24</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-25。未发现仅限该覆盖范围。 · 2026-12-25</p>
       </div>
     </div>
   </section>
@@ -227,7 +230,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%BC%80%E5%8F%91">
-        AI + 开发 共 1339 个 →
+        AI + 开发 共 1366 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -319,7 +322,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4502 个案例 · 178 份生意判断</span>
+    <span>4574 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-25</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

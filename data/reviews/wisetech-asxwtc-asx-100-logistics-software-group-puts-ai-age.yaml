@@ -39,3 +39,44 @@
   usage_reason: 材料未说明代理如何减少录入或查询步骤，无法判断操作员为何会选择它。
   usage_reason_en: The material does not explain how the agents reduce entry or query steps, so why operators
     would choose them cannot be judged.
+- id: req-full-wisetech-asxwtc-asx-100-logistics-software-group-puts-ai-age-2026-12-25
+  project_slug: wisetech-asxwtc-asx-100-logistics-software-group-puts-ai-age
+  level: full
+  reviewed_at: '2026-12-25T03:13:05Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 仅知 WiseTech 在 CargoWise 中引入 AI 代理，未披露代理接收的单证、执行动作与交付结果，无法还原旧流程与不采用后果，需求与痛点均缺公开事实支撑。
+    evidence_ids:
+    - ev-2df5323ba8ecbff4
+    - ev-d45ca2465880f3a0
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: WiseTech Global 官方公告或 CargoWise 产品文档中关于 AI 代理功能、输入单证与交付流程的说明。
+  market: ''
+  job: 货代操作员在处理货运订单与单证时，借助 CargoWise 中的 AI 代理完成数据录入或查询，减少手工操作。
+  job_en: Freight forwarder operators use AI agents in CargoWise to enter or query data while handling
+    shipment orders and documents, reducing manual work.
+  pain: 公开材料只说明 WiseTech 在 CargoWise 中引入 AI 代理，未披露代理处理哪些单证、替代哪一步人工、出错后果如何，痛点只能从“减少手工操作”的候选描述推断，缺少用户侧证据。
+  pain_en: Public material only states that WiseTech introduced AI agents into CargoWise; it does not
+    disclose which documents the agents handle, which manual step they replace, or the cost of errors,
+    so the pain is inferred from the candidate description rather than user-side evidence.
+  current_alternative: 材料未披露现有替代方式；按工作流结构推断，操作员目前应在 CargoWise 中手工录入或查询订单与单证数据，但无公开事实确认。
+  current_alternative_en: The material discloses no current alternative; by workflow inference, operators
+    likely enter or query order and document data manually in CargoWise, but no public fact confirms this.
+  usage_reason: 材料未说明代理通过什么具体动作减少录入或查询步骤，也未给出可核对的结果改善，因此无法判断操作员为何会选择它；这属于推断缺口而非已证实动机。
+  usage_reason_en: The material does not explain which concrete action reduces entry or query steps, nor
+    any verifiable outcome improvement, so why operators would choose it cannot be judged; this is an
+    inference gap, not a confirmed motive.

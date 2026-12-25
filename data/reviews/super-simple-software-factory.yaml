@@ -1139,3 +1139,43 @@
   usage_reason_en: 'Inference: if deterministic Python orchestration reduces manual re-sequencing of agent
     steps and inconsistent reruns, developers would choose it when repeating the same multi-step agent
     workflow; public materials give no evidence of user motivation.'
+- id: req-full-super-simple-software-factory-2026-12-25
+  project_slug: super-simple-software-factory
+  level: full
+  reviewed_at: '2026-12-25T03:12:30Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决的需求是把编码代理调用顺序固定为可重复流程，但公开材料只有产品说明，没有用户痛点、频率或不采用代价的证据，连旧替代方式也未说明，无法判断需求是否刚性。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 追踪该项目自身的公开仓库 README、issue 与 discussion，确认是否有开发者报告代理调用顺序漂移的具体场景及采用记录。
+  market: ''
+  job: 开发者在已有代码仓库中，需要把编码代理的调用顺序固定为可重复运行的流程时，用确定性 Python 编排图、把编码代理作为受约束节点执行具体步骤，最终交付可重复的代理加代码工作流。
+  job_en: 'Developers working in an existing repository need to fix the order of coding-agent calls into
+    a repeatable pipeline: deterministic Python owns the orchestration graph, coding agents act as bounded
+    nodes, and the deliverable is a repeatable agents-plus-code workflow.'
+  pain: 公开材料只有产品说明，未出现用户对代理调用顺序不稳定、结果不可复现的具体抱怨或代价描述；痛点强度、发生频率与不采用的后果均无公开证据。
+  pain_en: Public materials contain only product description; no user complaints or cost statements about
+    unstable agent call ordering or non-reproducible results are shown, so pain intensity, frequency and
+    consequence of leaving it unsolved are unsupported.
+  current_alternative: 公开材料未说明开发者目前如何完成这项工作，也未说明它实际替代了什么旧做法（如手写脚本、CI 编排或直接对话式调用代理）。
+  current_alternative_en: Public materials do not show how developers do this job today or what the product
+    replaces, such as hand-written scripts, CI orchestration, or direct conversational agent calls.
+  usage_reason: 推断：相较手工按顺序调用代理或依赖代理自行规划，确定性 Python 图把步骤顺序与边界固定下来，减少每次重跑时的顺序漂移；但公开材料没有用户反馈或案例支持这一选择动机。
+  usage_reason_en: 'Inference: versus manually sequencing agent calls or letting the agent plan freely,
+    a deterministic Python graph fixes step order and boundaries, reducing drift on each rerun; but no
+    public user feedback or case supports this motivation.'

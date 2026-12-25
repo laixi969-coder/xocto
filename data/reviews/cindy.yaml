@@ -1316,3 +1316,42 @@
     no re-pasting or restating; developers running several coding assistants, or constrained by one vendor''s
     rate limits and capability, would pick it when switching mid-task. The repository''s 1,995 stars and
     253 forks show developer attention only, not sustained use.'
+- id: req-full-cindy-2026-12-25
+  project_slug: cindy
+  level: full
+  reviewed_at: '2026-12-25T03:08:37Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 仅有一句产品标语，无任何可引用的公开证据说明用户任务中的痛点、发生频率或不采用代价，无法从公开事实还原需求结构。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 cindy 官方仓库的 README、定价页与 issue/discussion，确认多助手切换时上下文保留的实际交付方式与是否有用户使用记录。
+  market: ''
+  job: 开发者在同一工作区里使用多家厂商的写代码助手，并在任务中途切换模型，同时保持记忆与任务上下文不丢失。
+  job_en: Developers use coding assistants from multiple vendors in one workspace and switch models mid-task
+    while keeping memory and task context intact.
+  pain: 公开材料只有一句产品标语，未说明切换模型时丢失上下文的具体代价、发生频率或后果，痛点强度无用户证据支撑。
+  pain_en: Public materials offer only a one-line tagline and do not show the cost, frequency, or consequence
+    of losing context when switching models; pain intensity has no user evidence.
+  current_alternative: 公开材料未说明开发者目前如何完成这项工作，也未说明它实际替代了什么旧做法。
+  current_alternative_en: Public materials do not show how developers complete this job today or what
+    old practice it replaces.
+  usage_reason: 推断：若产品能把多家助手收进同一工作区并在换模型时保留记忆与任务，开发者可省去手动复制上下文与重开会话的步骤；但该能力与用户动机均无公开证据，无法确认哪类用户会因此选择它。
+  usage_reason_en: 'Inference: if the product truly unifies multiple assistants in one workspace and preserves
+    memory and tasks across model switches, developers could skip manually copying context and reopening
+    sessions; but neither the capability nor user motivation has public evidence, so which users would
+    choose it is unconfirmed.'

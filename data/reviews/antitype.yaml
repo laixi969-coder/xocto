@@ -131,3 +131,46 @@
     but public material discloses no authorization scope, identity disclosure, or human confirmation mechanism
     and no usage feedback, so this rationale remains structural speculation and does not establish rigid
     demand.'
+- id: req-full-antitype-2026-12-25
+  project_slug: antitype
+  level: full
+  reviewed_at: '2026-12-25T03:08:07Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决远程工作者缺席视频通话时无法亲自应答并操作电脑的问题，但公开材料只有一句定位，未说明具体任务、不采用的后果与交付形态，痛点强度无法从事实还原。
+    evidence_ids:
+    - ev-595227bbff596e80
+  - gate: consensus
+    status: insufficient
+    reason: 价值闸门未通过，共识闸门未进入。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 价值闸门未通过，模式闸门未进入。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 价值闸门未通过，求真闸门未进入。
+    evidence_ids: []
+  next_validation: 收集 antitype 官网或仓库 README 与 issue 讨论，核对克隆体的授权范围、身份披露方式、人工确认环节及是否有实际使用反馈。
+  market: ''
+  job: 远程工作者在时间冲突或临时缺席时，处理视频通话与电脑操作材料，由外观和声音像本人的 AI 克隆体代为接听通话并操作电脑，完成应答与操作结果交付。
+  job_en: Remote workers facing schedule conflicts or temporary absence, working with video-call and computer-operation
+    materials, have an AI clone that looks and sounds like them answer the call and operate the computer,
+    delivering the response and operation results.
+  pain: 公开材料只有一句产品定位，未说明用户在通话中具体卡在哪一步、缺席造成什么可核对的损失，也未说明克隆体代答为何比改期或请同事代答更可接受；痛点强度目前无法从公开事实还原。
+  pain_en: Public material offers only a one-line positioning; it does not show which step of the call
+    users are stuck on, what verifiable loss absence causes, or why a clone answering is more acceptable
+    than rescheduling or asking a colleague. Pain intensity cannot be reconstructed from public facts.
+  current_alternative: 公开材料未记录用户当前的实际替代行为；按常见工作流推断，可能是改期通话、请同事代答，或使用会议录制与文字纪要，但这些均无本项目证据支持。
+  current_alternative_en: Public material records no actual current workaround; by common workflow inference
+    it may be rescheduling, asking a colleague to cover, or relying on meeting recordings and text notes,
+    but none of these is supported by project evidence.
+  usage_reason: 推断：若克隆体能以本人形象与声音代接通话并操作电脑，用户可省去改期或请人代答的步骤，因此可能在临时缺席例行通话时选择它；但公开材料未说明授权范围、身份披露与人工确认环节，选择动机缺少事实支撑。
+  usage_reason_en: 'Inference: if the clone can answer calls in the user''s likeness and voice while operating
+    the computer, users could skip rescheduling or asking someone to cover, so they might choose it when
+    absent from routine calls; however, public material does not describe authorization scope, identity
+    disclosure, or human confirmation, so the choice motive lacks factual support.'

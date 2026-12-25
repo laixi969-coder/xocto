@@ -41,3 +41,48 @@
   usage_reason_en: 'Inference: the toolkit wraps remote xcodebuild, simulators, and USB device operations
     as interfaces coding agents can call, reducing switching between Linux and Mac and manual build steps
     for cross-platform teams without Macs; reliability lacks public feedback.'
+- id: req-full-iosmux-2026-12-25
+  project_slug: iosmux
+  level: full
+  reviewed_at: '2026-12-25T03:10:06Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 Linux 团队无法直接构建和测试 iOS 应用、需额外维护 Mac 环境的问题；旧流程明确且代价高，交付物（构建、测试、发布）可确定。这是基于平台依赖的结构推理，公开材料未提供用户抱怨原文。
+    evidence_ids:
+    - ev-cd8021d434fede35
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 117 个星标，缺少团队采用案例或用户反馈，无法判断是否进入持续工作流；星标只反映关注度，不证明采用共识。
+    evidence_ids:
+    - ev-cd8021d434fede35
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径；团队订阅或托管服务均属推断，公开材料无付费方信息。
+    evidence_ids:
+    - ev-cd8021d434fede35
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明远程构建与设备操作的稳定性、支持范围及失败处理方式，交付确定性尚不清楚。
+    evidence_ids:
+    - ev-cd8021d434fede35
+  next_validation: 收集该仓库 README 与 issue 中关于远程 xcodebuild、设备连接稳定性和实际使用反馈的公开记录。
+  market: ''
+  job: 在 Linux 上工作的移动开发团队，需要让编码代理完成 iOS 应用的构建、模拟器测试、设备操作和发布。
+  job_en: Mobile development teams working on Linux need coding agents to build iOS apps, run simulator
+    tests, operate devices, and ship.
+  pain: iOS 构建与设备测试依赖 macOS 和 Xcode，Linux 环境无法直接完成，团队需额外维护 Mac 机器或手动切换；这是基于工具定位与平台依赖的结构推理，公开材料未提供用户抱怨原文。
+  pain_en: iOS builds and device testing depend on macOS and Xcode, which Linux environments cannot run
+    directly, forcing teams to maintain Mac machines or switch manually; this is a structural inference
+    from the tool's positioning and platform dependency, not from user complaints.
+  current_alternative: 团队通常维护 Mac 构建机或使用云端 Mac 服务，并手动执行 xcodebuild 与设备测试；这是基于 iOS 开发平台约束的推断，公开材料未记录具体替代流程。
+  current_alternative_en: Teams typically maintain Mac build machines or use cloud Mac services and run
+    xcodebuild and device tests manually; this is inferred from iOS platform constraints, not documented
+    in public materials.
+  usage_reason: 推断：该工具把远程 xcodebuild、模拟器和 USB 设备操作封装为编码代理可调用的接口，减少在 Linux 与 Mac 之间切换和手动执行构建的步骤，适合没有 Mac
+    的跨平台团队；可靠性尚无公开反馈。
+  usage_reason_en: 'Inference: the toolkit wraps remote xcodebuild, simulators, and USB device operations
+    as interfaces coding agents can call, reducing switching between Linux and Mac and manual build steps
+    for cross-platform teams without Macs; reliability lacks public feedback.'

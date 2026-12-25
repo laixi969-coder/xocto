@@ -342,3 +342,51 @@
     reusable game-development skills and guidelines directly to the agent, cutting the steps of restating
     rules and correcting output afterwards, so developers prototyping games with coding agents would choose
     it when they need to constrain agent implementation.'
+- id: req-full-gamedev-craft-2026-12-25
+  project_slug: gamedev-craft
+  level: full
+  reviewed_at: '2026-12-25T03:09:41Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决游戏开发者用 AI 编码代理写游戏代码时缺少领域约束、需反复纠正输出的需求；公开材料称技能来自真实游戏构建与发布经验，属工作流结构推理，指南内容与效果未披露。
+    evidence_ids:
+    - ev-9ca28f80a06b75ae
+    - ev-b74fdc2d1b0082f9
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标从 229 增至 360 只说明关注度上升，未提供用户反馈、采用规模或持续使用证据，无法判断共识是否形成。
+    evidence_ids:
+    - ev-9ca28f80a06b75ae
+    - ev-b74fdc2d1b0082f9
+  - gate: model
+    status: insufficient
+    reason: 作为开源项目未披露定价、付费路径或买方，收入可能来自个人开发者、游戏团队或企业支持，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-b74fdc2d1b0082f9
+  - gate: truth
+    status: insufficient
+    reason: 未说明指南覆盖的引擎、版本、兼容性与人工审核边界，无法核验代理据此生成的游戏代码是否可运行。
+    evidence_ids:
+    - ev-9ca28f80a06b75ae
+  next_validation: 收集 gamedev-craft 仓库 README、issue 与 discussion，核验其技能覆盖的引擎与版本、使用方式及用户反馈。
+  market: ''
+  job: 游戏开发者在用 Claude Code、Codex 等 AI 编码代理编写或修改游戏代码时，把一套游戏开发技能与指南交给代理，让代理按游戏开发约束完成实现并产出可运行的游戏代码。
+  job_en: Game developers using AI coding agents such as Claude Code or Codex hand the agent a set of
+    game development skills and guidelines so it implements game code under game-development constraints
+    and produces runnable game code.
+  pain: 公开材料只说明该套技能来自“构建并发布真实游戏的经验”，未直接描述通用编码代理在游戏开发中的具体失败；结构推理上，通用代理缺少游戏开发领域约束，开发者需反复纠正其实现。
+  pain_en: The public material only says the skills come from lessons of building and shipping real games
+    and does not directly describe specific failures of general coding agents; by structural inference,
+    general agents lack game-development constraints, forcing developers to repeatedly correct their output.
+  current_alternative: 公开材料未说明现有替代方式；常见做法是直接向编码代理写提示或查阅游戏开发文档，但这一点未获候选资料支持。
+  current_alternative_en: The public material does not describe current alternatives; directly prompting
+    coding agents or consulting game development documentation is common, but this is not supported by
+    the candidate material.
+  usage_reason: 推断：相较每次手写提示，产品把游戏开发经验固化为代理可加载的技能与指南，减少开发者逐次重述实现约束和纠正代理输出的步骤，因此使用 Claude Code、Codex 做游戏原型的开发者会在需要约束代理实现时选择它。
+  usage_reason_en: 'Inference: instead of rewriting prompts each time, the product packages game-development
+    experience into skills and guidelines the agent can load, cutting the steps developers spend restating
+    constraints and correcting agent output; developers prototyping games with Claude Code or Codex would
+    choose it when they need to constrain agent implementation.'

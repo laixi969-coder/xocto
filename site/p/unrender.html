@@ -82,30 +82,30 @@
     <div class="sec-head desk-sec">
       <div>
         <h2>它为什么会被需要</h2>
-        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-24</p>
+        <p class="note">从用户的一天开始 · 公开事实 + 可观察行为 · 2026-12-25</p>
       </div>
     </div>
     <dl class="decision-list">
-      <div><dt>替代了什么</dt><dd>当前替代方式是 3D 美术在 Blender 中按参考照片手动建模、调材质、布光；公开材料未说明是否还使用其他 AI 生成工具或 3D 重建流程。</dd></div>
+      <div><dt>替代了什么</dt><dd>3D 美术在 Blender 中按参考照片手动建模、调材质、布光；或使用 3D 重建/导入模型工具。unrender 明确不做 3D 重建、不导入模型，全部以代码定义。</dd></div>
       <div><dt>商业模式</dt><dd>收费待核实</dd></div>
       <div><dt>xOcto 的判断</dt><dd><strong>需求有依据</strong>
         <p>趋势：参考图到 3D 场景的自动化正从重建路线转向代码生成，减少对 GPU 和点云数据的依赖。切入：游戏关卡、影视概念设计、电商 3D 展示等需要快速出场景的环节，可把</p></dd></div>
-      <div><dt>使用理由</dt><dd>推断：相较从零手动搭建，unrender 把照片直接转成包含网格、材质和灯光的 Blender Python 代码，省去逐项手动建模与布光的前期步骤；需要快速从参考图得到可渲染场景、且愿意审查代码的 3D 美术或概念设计师会在早期概念阶段选择它。</dd></div>
-      <div><dt>风险与下一步核验</dt><dd>追踪 unrender 仓库的 issue、discussion 与 README 更新，寻找用户报告的实际使用场景、渲染结果对比或失败案例，以核验交付稳定性与持续使用。</dd></div>
+      <div><dt>使用理由</dt><dd>相较手动从零建模，unrender 直接生成包含网格、材质、灯光的 Blender Python 代码并调用 Cycles 渲染，省去从空白场景逐步搭建的步骤；代码可审查微调，适合需要快速出概念图或可编辑场景的 3D 美术。这是基于产品能力的推断，尚无用户反馈证实。</dd></div>
+      <div><dt>风险与下一步核验</dt><dd>追踪 unrender 仓库的 issue、discussion 与 README 更新，确认是否有 3D 美术公开报告实际使用场景、渲染结果与人工微调工作量。</dd></div>
     </dl>
     <details class="use-case">
       <summary>如果你正在做这项工作</summary>
-      <p>3D 美术或概念设计师在拿到一张参考照片、需要快速产出可渲染的三维场景或物体时，用 unrender 把照片转成 Blender Python 代码，再经人工审查微调后由 Cycles 渲染出照片级画面。</p>
-      <p>公开材料显示，按参考照片在 Blender 中手动建模、调材质、布光通常耗时数小时起；不采用自动化时，前期搭建成本高，且难以快速迭代多个参考方案。</p>
+      <p>3D 美术或概念设计师在拿到一张参考照片、需要快速产出可编辑的 Blender 场景或照片级渲染图时，用 unrender 把照片转成 Blender Python 代码并渲染出图，再人工审查微调。</p>
+      <p>按参考照片在 Blender 中手动建模、调材质、布光通常耗时数小时起，且从零搭建场景的重复劳动重；公开材料未给出具体耗时或频率数据，这是基于工作流结构的推断。</p>
       <strong>值得试用</strong>
     </details>
 
     <details class="product-evidence" open>
       <summary>我们凭什么这样判断</summary>
       <div class="product-evidence-grid">
-        <div><span class="field-k">公开事实</span><p>它解决的是 3D 美术按参考照片在 Blender 中手动建模、调材质、布光耗时数小时起的需求与痛点；公开说明显示产品以照片为输入、生成全部 Blender Python 代码并经 Cycles 渲染，交付路径可确定。这是基于工作流结构的推理，尚无用户采用数据。</p></div>
-        <div><span class="field-k">工作流推理</span><p>推断：相较从零手动搭建，unrender 把照片直接转成包含网格、材质和灯光的 Blender Python 代码，省去逐项手动建模与布光的前期步骤；需要快速从参考图得到可渲染场景、且愿意审查代码的 3D 美术或概念设计师会在早期概念阶段选择它。</p></div>
-        <div><span class="field-k">会改变判断的未知</span><p>追踪 unrender 仓库的 issue、discussion 与 README 更新，寻找用户报告的实际使用场景、渲染结果对比或失败案例，以核验交付稳定性与持续使用。</p></div>
+        <div><span class="field-k">公开事实</span><p>它解决 3D 美术按参考照片在 Blender 中手动建模、调材质、布光耗时数小时起的需求与痛点；公开说明显示产品以代码生成网格、材质、灯光并渲染，交付路径可确定，属工作流结构推理，尚无用户耗时或采用数据。</p></div>
+        <div><span class="field-k">工作流推理</span><p>相较手动从零建模，unrender 直接生成包含网格、材质、灯光的 Blender Python 代码并调用 Cycles 渲染，省去从空白场景逐步搭建的步骤；代码可审查微调，适合需要快速出概念图或可编辑场景的 3D 美术。这是基于产品能力的推断，尚无用户反馈证实。</p></div>
+        <div><span class="field-k">会改变判断的未知</span><p>追踪 unrender 仓库的 issue、discussion 与 README 更新，确认是否有 3D 美术公开报告实际使用场景、渲染结果与人工微调工作量。</p></div>
       </div>
       <div class="gate-audit">
         <article class="gate-row">
@@ -113,28 +113,31 @@
             <span class="field-k">价值</span>
             <strong>已有支持</strong>
           </div>
-          <p>它解决的是 3D 美术按参考照片在 Blender 中手动建模、调材质、布光耗时数小时起的需求与痛点；公开说明显示产品以照片为输入、生成全部 Blender Python 代码并经 Cycles 渲染，交付路径可确定。这是基于工作流结构的推理，尚无用户采用数据。</p>
+          <p>它解决 3D 美术按参考照片在 Blender 中手动建模、调材质、布光耗时数小时起的需求与痛点；公开说明显示产品以代码生成网格、材质、灯光并渲染，交付路径可确定，属工作流结构推理，尚无用户耗时或采用数据。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">共识</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开仓库显示 269 至 281 个收藏，说明社区注意到该项目，但收藏数只反映关注度，不能证明目标 3D 美术持续使用或形成工作流共识；缺少 issue、讨论或用户反馈。</p>
+          <p>仓库收藏数从 272 增至 285，说明社区关注度上升，但收藏只反映关注，不能证明目标 3D 美术持续使用或形成共识；缺少 issue、讨论或用户案例说明谁在何种场景采用。</p>
+          <div class="gate-links" aria-label="需求证据档">
+            <a href="https://github.com/chingswy/unrender" target="_blank" rel="noopener">unrender · 2026-12-06 ↗</a>
+          </div>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">模式</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开材料未披露定价、付费主体或收入路径；作为开源 agent skill，可能的付费方是使用 Blender 的 3D 美术个人或工作室，但这只是判断，不是已验证事实。</p>
+          <p>公开材料未披露定价、付费主体或收入路径；作为开源 agent skill，钱可能来自 to B 工具集成或 to VC 融资，但这是判断而非已验证事实，缺少定价页或采购记录。</p>
         </article>
         <article class="gate-row">
           <div class="gate-head">
             <span class="field-k">求真</span>
             <strong>证据不足</strong>
           </div>
-          <p>公开说明承认代码仍需人工审查微调后再出图，但缺少可复现的渲染结果、失败率或人工边界说明，无法确认照片到照片级渲染的交付稳定性。</p>
+          <p>产品说明称代码仍需人工审查微调后再出图，但缺少可复现的渲染结果、失败率或人工边界文档，无法确认照片到照片级渲染的交付稳定性。</p>
         </article>
       </div>
     </details>
@@ -157,7 +160,7 @@
       <div class="field">
         <span class="field-k">中文生态 · CN</span>
         <p>本地供给：在已覆盖来源中未发现<br>需求证据：尚未核验</p>
-        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-24。未发现仅限该覆盖范围。 · 2026-12-24</p>
+        <p class="note">中文生态相关行业与具体工作的公开资料覆盖；检索日期 2026-12-25。未发现仅限该覆盖范围。 · 2026-12-25</p>
       </div>
     </div>
   </section>
@@ -226,7 +229,7 @@
     <div class="sec-head desk-sec">
       <div><h2>同类产品</h2></div>
       <a class="note onward-all" href="../products.html#c=AI%20%2B%20%E5%88%9B%E4%BD%9C">
-        AI + 创作 共 537 个 →
+        AI + 创作 共 547 个 →
       </a>
     </div>
     <ul class="rows desk-list">
@@ -318,7 +321,7 @@
   <footer>
     <span>x-octo · AI 应用的生意判断</span>
     <span>·</span>
-    <span>4502 个案例 · 178 份生意判断</span>
+    <span>4574 个案例 · 178 份生意判断</span>
     <span class="gen">数据截至 2026-12-25</span>
     <span>·</span>
     <a href="../reports.html">判断档案</a>

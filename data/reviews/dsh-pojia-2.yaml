@@ -40,3 +40,46 @@
   usage_reason_en: 'Inference: compared with manual searching, it centralizes prompts and offers status
     diagnostics and one-click rollback, reducing the steps to locate a broken version and restore it,
     which suits DSH users who switch modes frequently.'
+- id: req-full-dsh-pojia-2-2026-12-25
+  project_slug: dsh-pojia-2
+  level: full
+  reviewed_at: '2026-12-25T03:09:13Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决提示词切换后失效、出错难恢复的需求，回滚与诊断对应可核对结果；这是基于产品动作与旧流程的结构推理，公开材料未给出用户反馈或失败率数据。
+    evidence_ids:
+    - ev-6a5268911cb1f905
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 61 个仓库星标与自测声明，属关注度与自述，缺少用户反馈或重复使用证据，无法判断是否形成稳定采用共识。
+    evidence_ids:
+    - ev-6a5268911cb1f905
+  - gate: model
+    status: insufficient
+    reason: 项目免费开源，未披露付费路径或商业交付方式；付费方可能是个人开发者或团队，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-6a5268911cb1f905
+  - gate: truth
+    status: insufficient
+    reason: 自测 100% 通过不等于真实环境可确定性回滚，缺少部署文档、适配范围说明与可复现实测记录。
+    evidence_ids:
+    - ev-6a5268911cb1f905
+  next_validation: 收集该仓库 issue、讨论或发布说明中的真实使用反馈与回滚实测记录，确认适配范围与回滚可复现性。
+  market: ''
+  job: 使用 DSH 的开发者或提示词维护者在切换模式、排查提示词失效时，需要管理多套提示词、运行状态诊断，并把配置回滚到可用版本。
+  job_en: Developers or prompt maintainers using DSH must manage multiple prompt sets, run status diagnostics,
+    and roll back to a working version when switching modes or diagnosing prompt failures.
+  pain: 公开材料称其解决提示词管理、多模式适配与状态诊断、一键回滚，推断痛点在提示词分散、切换模式后失效、出错时难以定位并恢复上一版。
+  pain_en: Public material says it handles prompt management, multi-mode adaptation, status diagnostics,
+    and one-click rollback; the inferred pain is scattered prompts that break after mode switches and
+    are hard to diagnose or restore.
+  current_alternative: 手工复制提示词、在聊天记录中翻找旧版本，或自行维护零散文件来保存可用配置。
+  current_alternative_en: Manually copying prompts, searching chat history for old versions, or maintaining
+    scattered files to keep working configurations.
+  usage_reason: 推断：相较手工翻找，它把提示词集中管理并提供状态诊断与一键回滚，减少定位失效版本和手工恢复的步骤；频繁切换模式、需要快速回到可用配置的 DSH 用户会在排查失效时选择它。
+  usage_reason_en: 'Inference: versus manual searching, it centralizes prompts and offers status diagnostics
+    and one-click rollback, cutting the steps to locate a broken version and restore it; DSH users who
+    switch modes often and need to return to a working config would pick it when troubleshooting.'
