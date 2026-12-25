@@ -1,0 +1,42 @@
+- id: req-initial-coforge-partners-with-vobis-arc-to-launch-ai-identity-securi-2026-12-25
+  project_slug: coforge-partners-with-vobis-arc-to-launch-ai-identity-securi
+  level: initial
+  reviewed_at: '2026-12-25T02:42:25Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决企业账号权限扩张后核查身份访问风险的需求，痛点在于人工跨系统比对权限耗时且易漏；具体交付形态尚未披露。
+    evidence_ids:
+    - ev-d588653a630456b2
+  - gate: consensus
+    status: insufficient
+    reason: 仅有合作发布公告，未见客户采用、部署案例或安全团队反馈，场景共识无法确认。
+    evidence_ids:
+    - ev-d588653a630456b2
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、计费方式或买方，无法判断收入来自企业订阅还是项目制交付。
+    evidence_ids:
+    - ev-d588653a630456b2
+  - gate: truth
+    status: insufficient
+    reason: 公告未说明 AI 具体执行哪些核查动作、误报如何处理及人工确认边界，交付确定性无法核对。
+    evidence_ids:
+    - ev-d588653a630456b2
+  next_validation: 收集 Sahi 的官方产品页或发布稿，确认其具体功能、部署方式与定价。
+  market: ''
+  job: 企业安全团队在员工与第三方账号权限扩张时，需要核查身份访问风险并处理告警。
+  job_en: Enterprise security teams reviewing identity access risk and handling alerts as employee and
+    third-party account permissions expand.
+  pain: 权限分散在多个系统，人工逐条核对访问关系耗时且容易漏掉越权账号。
+  pain_en: Permissions are spread across many systems, so manual review of access relationships is slow
+    and easily misses over-privileged accounts.
+  current_alternative: 由安全人员导出权限清单人工比对，或依赖传统身份治理平台的规则报表。
+  current_alternative_en: Security staff export permission lists for manual comparison, or rely on rule-based
+    reports from traditional identity governance platforms.
+  usage_reason: 推断：若 Sahi 能自动汇总账号与权限关系并标出异常访问，安全团队可省去逐系统导出比对这一步，在权限变更或告警时直接拿到待核查清单；该能力尚未由公开材料证实。
+  usage_reason_en: 'Inference: if Sahi automatically aggregates account-permission relationships and flags
+    anomalous access, security teams can skip per-system export and comparison and receive a review list
+    directly on permission changes or alerts; public materials do not yet confirm this capability.'

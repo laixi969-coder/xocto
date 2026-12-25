@@ -1,0 +1,41 @@
+- id: req-initial-wisetech-asxwtc-asx-100-logistics-software-group-puts-ai-age-2026-12-25
+  project_slug: wisetech-asxwtc-asx-100-logistics-software-group-puts-ai-age
+  level: initial
+  reviewed_at: '2026-12-25T02:42:25Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 仅知在 CargoWise 中引入 AI 代理，未说明具体任务与痛点，价值关无法判断。
+    evidence_ids:
+    - ev-b02456f5de1cc385
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：价值关证据不足，且无客户采用或反馈信息。
+    evidence_ids:
+    - ev-b02456f5de1cc385
+  - gate: model
+    status: insufficient
+    reason: 未进入：价值关证据不足；买方可能为使用 CargoWise 的货代企业，但材料未说明。
+    evidence_ids:
+    - ev-b02456f5de1cc385
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值关证据不足；代理出错时的人工确认边界未披露。
+    evidence_ids:
+    - ev-b02456f5de1cc385
+  next_validation: WiseTech Global 官方公告或 CargoWise 产品文档中关于 AI 代理功能与使用流程的说明。
+  market: ''
+  job: 货代操作员在处理货运订单和单证时，借助 CargoWise 中的 AI 代理完成数据录入或查询，减少手工操作。
+  job_en: Freight forwarder operators use AI agents in CargoWise to enter or query data while handling
+    shipment orders and documents, reducing manual work.
+  pain: 材料未说明代理解决的具体痛点，仅能推断货运单证录入与查询可能依赖人工。
+  pain_en: The material does not state the specific pain the agents address; it can only be inferred that
+    freight document entry and query may rely on manual work.
+  current_alternative: 材料未披露现有替代方式，可能为操作员在 CargoWise 中手工录入。
+  current_alternative_en: The material does not disclose current alternatives, which may be operators
+    entering data manually in CargoWise.
+  usage_reason: 材料未说明代理如何减少录入或查询步骤，无法判断操作员为何会选择它。
+  usage_reason_en: The material does not explain how the agents reduce entry or query steps, so why operators
+    would choose them cannot be judged.

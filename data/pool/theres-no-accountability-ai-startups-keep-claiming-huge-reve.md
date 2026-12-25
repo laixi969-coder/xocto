@@ -23,7 +23,7 @@ summary: '''There''s no accountability'': AI startups keep claiming huge revenue
   getting ''murky.'' Business Insider'
 first_seen: '2026-09-08T09:00:00Z'
 last_seen: '2026-09-10T05:14:03Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

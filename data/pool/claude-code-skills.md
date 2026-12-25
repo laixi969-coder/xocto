@@ -22,7 +22,7 @@ summary: For developers using Claude Code, Claude Code Skills is a skill pack th
   workflows to the coding agent.
 first_seen: '2026-12-25T02:35:37Z'
 last_seen: '2026-12-25T02:35:37Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

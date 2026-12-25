@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE1HRzVSMjJMV0xx
 summary: 大厂集体关停Agent：AI智能体开始淘汰赛 ThePaper.cn
 first_seen: '2026-12-25T02:42:25Z'
 last_seen: '2026-12-25T02:42:25Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

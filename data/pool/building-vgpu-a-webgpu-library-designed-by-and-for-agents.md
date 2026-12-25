@@ -21,7 +21,7 @@ canonical_url: https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-b
 summary: ''
 first_seen: '2026-12-25T02:36:00Z'
 last_seen: '2026-12-25T02:36:00Z'
-status: pending_filter
+status: rejected
 sources:
 - officialfeeds
 sightings:

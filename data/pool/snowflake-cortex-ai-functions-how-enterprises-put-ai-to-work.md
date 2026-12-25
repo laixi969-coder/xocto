@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMimgFBVV95cUxQMUpFVXEycTJX
 summary: 'Snowflake Cortex AI Functions: How Enterprises Put AI to Work at Scale in 2026 Snowflake'
 first_seen: '2026-12-25T02:42:25Z'
 last_seen: '2026-12-25T02:42:25Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

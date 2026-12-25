@@ -1,0 +1,42 @@
+- id: req-initial-mcp-cli-2026-12-25
+  project_slug: mcp-cli
+  level: initial
+  reviewed_at: '2026-12-25T02:35:37Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 Windows 开发者接入和排查 MCP 服务器时配置分散、缺少命令行诊断手段的痛点，任务具体。
+    evidence_ids:
+    - ev-b83e4931573bf370
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星数，无用户反馈或使用记录，无法判断是否形成采用共识。
+    evidence_ids:
+    - ev-b83e4931573bf370
+  - gate: model
+    status: insufficient
+    reason: 开源项目，未见付费路径或商业模式的公开说明。
+    evidence_ids:
+    - ev-b83e4931573bf370
+  - gate: truth
+    status: insufficient
+    reason: 未核验其与官方 MCP 检查工具的差异，也未确认配置编辑的确定性交付。
+    evidence_ids:
+    - ev-b83e4931573bf370
+  next_validation: 收集该仓库的 issue 与讨论，确认用户实际反馈的连接失败与配置排查场景。
+  market: ''
+  job: Windows 开发者在接入或排查 MCP 服务器时，处理服务器配置与工具清单，完成连接与调试。
+  job_en: Windows developers connecting to or troubleshooting MCP servers handle server configuration
+    and tool listings to complete connection and debugging.
+  pain: MCP 服务器配置分散在 JSON 文件中，连接失败或工具未暴露时缺少命令行排查手段，需反复手工改配置。
+  pain_en: MCP server configuration is scattered across JSON files, and when connections fail or tools
+    are not exposed there is no command-line way to diagnose, forcing repeated manual edits.
+  current_alternative: 手工编辑 JSON 配置文件，配合各 AI 客户端自带的连接界面或日志排查。
+  current_alternative_en: Manually editing JSON config files and relying on each AI client's built-in
+    connection UI or logs for troubleshooting.
+  usage_reason: 推断：相较手工改配置再重启客户端，它把连接、查看工具清单和改配置放在同一命令行里，减少来回切换与重启的步骤，适合频繁调试 MCP 服务器的 Windows 开发者。
+  usage_reason_en: 'Inference: compared with editing config and restarting the client, it puts connecting,
+    listing tools, and editing config in one command line, cutting switching and restarts for Windows
+    developers who debug MCP servers often.'

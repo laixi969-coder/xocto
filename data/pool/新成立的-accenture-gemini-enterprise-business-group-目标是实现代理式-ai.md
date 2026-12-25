@@ -1,6 +1,6 @@
 ---
 slug: 新成立的-accenture-gemini-enterprise-business-group-目标是实现代理式-ai
-name: 新成立的 Accenture Gemini Enterprise Business Group 目标是实现代理式 AI 的规模化
+name: Accenture Gemini Enterprise Business Group
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ29NaGVRSlI4
 summary: 新成立的 Accenture Gemini Enterprise Business Group 目标是实现代理式 AI 的规模化 Unite.AI
 first_seen: '2026-09-08T16:30:36Z'
 last_seen: '2026-09-10T05:14:03Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# 新成立的 Accenture Gemini Enterprise Business Group 目标是实现代理式 AI 的规模化
+# Accenture Gemini Enterprise Business Group
 
 新成立的 Accenture Gemini Enterprise Business Group 目标是实现代理式 AI 的规模化 Unite.AI
 

@@ -1,0 +1,44 @@
+- id: req-initial-rabbit-r1-gets-a-rebirth-with-os3-software-overhaul-2026-12-25
+  project_slug: rabbit-r1-gets-a-rebirth-with-os3-software-overhaul
+  level: initial
+  reviewed_at: '2026-12-25T02:36:00Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它试图解决移动场景下需掏出手机逐应用操作才能完成查询与事务的痛点，旧流程明确，结构上成立。
+    evidence_ids:
+    - ev-2817e062d08e7e7c
+  - gate: consensus
+    status: challenged
+    reason: R1 2024年发布时评价不佳，OS3 能否改变用户认知与采用尚无反馈证据。
+    evidence_ids:
+    - ev-2817e062d08e7e7c
+  - gate: model
+    status: insufficient
+    reason: 硬件销售与 OS3 订阅的付费路径未在材料中说明，买方与收费方式待核验。
+    evidence_ids:
+    - ev-2817e062d08e7e7c
+  - gate: truth
+    status: insufficient
+    reason: 代理可执行的具体任务范围、失败处理与人工确认边界未披露，交付确定性待核验。
+    evidence_ids:
+    - ev-2817e062d08e7e7c
+  next_validation: 收集 Rabbit 官方 OS3 发布说明或支持文档，确认 R1 上代理可执行的任务范围、失败处理与订阅收费方式。
+  market: ''
+  job: 随身携带 R1 的用户在出行或办事时，让设备上的代理查询信息并执行跨应用操作，完成原本需掏出手机逐步操作的任务。
+  job_en: Users carrying the R1 while traveling or running errands ask its on-device agent to look up
+    information and perform cross-app actions, completing tasks that previously required step-by-step
+    phone use.
+  pain: 在移动场景中，用户需掏出手机、切换多个应用逐步操作才能完成查询或下单，过程繁琐且打断当前活动。
+  pain_en: In mobile settings, users must pull out a phone and switch across multiple apps step by step
+    to complete a lookup or order, a cumbersome process that interrupts what they are doing.
+  current_alternative: 用户使用智能手机上的语音助手或手动操作应用完成同类任务。
+  current_alternative_en: Users rely on smartphone voice assistants or manually operate apps to complete
+    similar tasks.
+  usage_reason: 推断：相较在手机上逐应用操作，R1 上的代理可在一个入口接收指令并代为执行跨应用动作，省去切换应用与逐步点击，因此需要免手持、快速完成事务的出行或现场用户会尝试它。
+  usage_reason_en: 'Inference: compared with operating apps one by one on a phone, the agent on the R1
+    can take an instruction at one entry point and execute cross-app actions, removing app switching and
+    step-by-step tapping, so travelers or field users needing hands-free, quick task completion would
+    try it.'

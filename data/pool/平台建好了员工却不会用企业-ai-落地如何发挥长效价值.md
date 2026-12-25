@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiXkFVX3lxTE1FeUhaMS1sY0VB
 summary: 平台建好了，员工却不会用？企业 AI 落地如何发挥长效价值？ InfoQ.cn
 first_seen: '2026-12-25T02:42:25Z'
 last_seen: '2026-12-25T02:42:25Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

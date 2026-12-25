@@ -1,6 +1,6 @@
 ---
 slug: 首获全国大奖江铃用ai智能体重构汽车智造
-name: 首获全国大奖！江铃用AI智能体重构汽车智造
+name: 江铃
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zekl2Yk00dXMw
 summary: 首获全国大奖！江铃用AI智能体重构汽车智造 央广网
 first_seen: '2026-12-25T02:42:25Z'
 last_seen: '2026-12-25T02:42:25Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# 首获全国大奖！江铃用AI智能体重构汽车智造
+# 江铃
 
 首获全国大奖！江铃用AI智能体重构汽车智造 央广网
 

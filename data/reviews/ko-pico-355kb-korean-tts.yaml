@@ -1,0 +1,45 @@
+- id: req-initial-ko-pico-355kb-korean-tts-2026-12-25
+  project_slug: ko-pico-355kb-korean-tts
+  level: initial
+  reviewed_at: '2026-12-25T02:35:59Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决韩语文本转语音的任务，但材料未说明旧流程的具体痛点、不采用后果或 355KB 体积带来的可核对改善。
+    evidence_ids:
+    - ev-4dd84ad060063a29
+  - gate: consensus
+    status: insufficient
+    reason: 只有演示名称和少量关注，未提供用户反馈、采用规模或重复使用证据，无法判断韩语轻量语音合成是否形成共识。
+    evidence_ids:
+    - ev-4dd84ad060063a29
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、许可或付费路径；开源模型可能通过托管、定制或支持服务变现，但这是推断，不是已验证事实。
+    evidence_ids:
+    - ev-4dd84ad060063a29
+  - gate: truth
+    status: insufficient
+    reason: 未说明音质、输入格式、部署方式、商用许可或输出稳定性，无法核对模型能否确定性交付可用语音。
+    evidence_ids:
+    - ev-4dd84ad060063a29
+  next_validation: 收集 Ko-Pico 355KB Korean TTS 的模型卡或演示页文档，确认音质样例、输入输出格式、部署方式与许可条款。
+  market: ''
+  job: 韩语内容制作或教学人员在需要把韩语文本转成语音时，使用轻量语音合成模型生成可播放音频，用于配音、朗读或语言学习材料。
+  job_en: Korean content producers or educators needing speech from Korean text use a lightweight speech-synthesis
+    model to generate playable audio for dubbing, narration, or language-learning materials.
+  pain: 公开材料未说明现有韩语语音合成在成本、部署、音质或延迟上的具体痛点，也未说明 355KB 体积解决了哪一步负担；仅凭模型名称无法确认需求强度。
+  pain_en: Public materials do not identify a specific pain in cost, deployment, quality, or latency for
+    existing Korean speech synthesis, nor which burden the 355KB size removes; the model name alone cannot
+    establish demand strength.
+  current_alternative: 现有替代可能是云端韩语语音合成服务、通用多语言语音模型或人工配音；候选材料未确认这些替代方式及其不足。
+  current_alternative_en: Likely alternatives include cloud Korean speech-synthesis services, general
+    multilingual speech models, or human voice recording; the candidate does not confirm these alternatives
+    or their shortcomings.
+  usage_reason: 推断：若该模型能在本地以很小体积生成可用的韩语语音，内容制作者可省去上传文本到云端或等待远程合成的步骤；但公开材料未提供音质、许可、部署文档或用户反馈，无法判断谁会因此选择它。
+  usage_reason_en: 'Inference: if the model can generate usable Korean speech locally in a very small
+    package, content producers could skip uploading text to the cloud or waiting for remote synthesis.
+    However, public materials provide no quality, licensing, deployment documentation, or user feedback,
+    so it is unclear who would choose it.'

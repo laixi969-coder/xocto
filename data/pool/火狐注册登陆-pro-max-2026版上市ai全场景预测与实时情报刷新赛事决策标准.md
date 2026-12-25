@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE8zV3NyTjFHTVNY
 summary: 火狐注册登陆 Pro Max 2026版上市，AI全场景预测与实时情报刷新赛事决策标准 体坛
 first_seen: '2026-09-08T07:57:24Z'
 last_seen: '2026-09-10T05:14:03Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

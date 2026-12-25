@@ -23,7 +23,7 @@ summary: A French entrepreneur who started with $0 built an AI startup into a $2
   12 months; h The Times of India
 first_seen: '2026-12-25T02:42:25Z'
 last_seen: '2026-12-25T02:42:25Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

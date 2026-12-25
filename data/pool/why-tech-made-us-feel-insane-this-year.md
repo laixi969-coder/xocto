@@ -22,7 +22,7 @@ summary: The eccentricities of the tech industry are getting a little less amusi
   as AI becomes more ubiquitous offline.
 first_seen: '2026-12-25T02:36:00Z'
 last_seen: '2026-12-25T02:36:00Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

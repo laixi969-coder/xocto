@@ -1,6 +1,6 @@
 ---
 slug: 影驰发布ai智能体主机xtr-station系列与ent系列共计三款
-name: 影驰发布AI智能体主机：XTR Station系列与ENT系列，共计三款
+name: 影驰 AI 智能体主机
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiTkFVX3lxTE5MZ3c0TnpBUTg2
 summary: 影驰发布AI智能体主机：XTR Station系列与ENT系列，共计三款 超能网
 first_seen: '2026-12-25T02:42:25Z'
 last_seen: '2026-12-25T02:42:25Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# 影驰发布AI智能体主机：XTR Station系列与ENT系列，共计三款
+# 影驰 AI 智能体主机
 
 影驰发布AI智能体主机：XTR Station系列与ENT系列，共计三款 超能网
 

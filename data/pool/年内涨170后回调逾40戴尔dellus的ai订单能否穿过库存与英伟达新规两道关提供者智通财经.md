@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMicEFVX3lxTE5wQ0ZCemdjYmJ1
 summary: 年内涨170%后回调逾40%：戴尔(DELL.US)的AI订单能否穿过库存与英伟达新规两道关提供者智通财经 英为财情 Investing.com
 first_seen: '2026-12-25T02:42:25Z'
 last_seen: '2026-12-25T02:42:25Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

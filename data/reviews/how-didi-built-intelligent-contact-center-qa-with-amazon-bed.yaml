@@ -1,0 +1,42 @@
+- id: req-initial-how-didi-built-intelligent-contact-center-qa-with-amazon-bed-2026-12-25
+  project_slug: how-didi-built-intelligent-contact-center-qa-with-amazon-bed
+  level: initial
+  reviewed_at: '2026-09-10T05:13:54Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多语种客服质检中意图核验不准、合规评分不可追溯、趋势汇总耗时的痛点，旧流程是外购黑盒工具加人工抽样。
+    evidence_ids:
+    - ev-434018fc25843a9e
+  - gate: consensus
+    status: supported
+    reason: 滴滴已在西语和葡语客服中实际部署并替换旧工具，属于企业内部采用，但公开材料未给出质检团队规模或持续使用数据。
+    evidence_ids:
+    - ev-434018fc25843a9e
+  - gate: model
+    status: insufficient
+    reason: 这是滴滴自建自用系统，公开材料未说明是否对外销售、定价或由谁付费，商业模式尚不清晰。
+    evidence_ids:
+    - ev-434018fc25843a9e
+  - gate: truth
+    status: supported
+    reason: 准确率、合规评分和趋势分析时长是可核对的结果指标，且质检员仍保留人工确认环节，交付边界清楚。
+    evidence_ids:
+    - ev-434018fc25843a9e
+  next_validation: 查找滴滴或 AWS 是否发布该质检系统的对外产品页、定价或客户案例，以确认其是否作为可售服务交付。
+  market: ''
+  job: 客服质检主管在每日抽检多语种通话录音时，需要判断坐席是否识别对客户意图、是否遵守合规话术，并汇总客户声音趋势。
+  job_en: A contact-center QA lead reviewing daily multilingual call recordings must judge whether agents
+    identified the right intent, followed compliance scripts, and summarize Voice of Customer trends.
+  pain: 旧做法依赖不透明的第三方质检工具，意图核验准确率仅 38%，合规评分难以追溯，趋势分析要花数小时，质检员无法信任结果。
+  pain_en: The old opaque third-party tool verified intent at only 38% accuracy, compliance scores were
+    hard to trace, and trend analysis took hours, so reviewers could not trust the output.
+  current_alternative: 外购黑盒质检软件加人工抽样听录音，趋势靠人工汇总。
+  current_alternative_en: Purchased black-box QA software plus manual sampling of recordings, with trends
+    compiled by hand.
+  usage_reason: 自建系统把意图核验准确率提到 86%、合规评分超过 90%，趋势分析从数小时缩到数分钟，质检员不必再逐条听录音核对，因此多语种客服团队会为可追溯的评分选择它（推断）。
+  usage_reason_en: The self-built system raises intent accuracy to 86% and compliance scoring above 90%
+    and cuts trend analysis from hours to minutes, so reviewers no longer re-listen to every call; multilingual
+    support teams would choose it for traceable scores (inference).

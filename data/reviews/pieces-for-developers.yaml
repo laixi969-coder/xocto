@@ -1,0 +1,44 @@
+- id: req-initial-pieces-for-developers-2026-12-25
+  project_slug: pieces-for-developers
+  level: initial
+  reviewed_at: '2026-12-25T02:35:37Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决代码片段和上下文分散的问题，但材料未说明捕获范围、检索效果和最终交付，价值闭环不清。
+    evidence_ids:
+    - ev-9f51779fdb9ef83d
+  - gate: consensus
+    status: insufficient
+    reason: 页面有 223 个星标，只能说明关注度，没有开发者持续使用或团队采用的公开证据。
+    evidence_ids:
+    - ev-9f51779fdb9ef83d
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露商业收费路径；工程团队或企业可能是买方，但属于推断。
+    evidence_ids:
+    - ev-9f51779fdb9ef83d
+  - gate: truth
+    status: insufficient
+    reason: 未说明本地捕获的隐私边界、长期记忆的准确性，以及 AI 对话输出是否需要人工确认。
+    evidence_ids:
+    - ev-9f51779fdb9ef83d
+  next_validation: 收集 Pieces For Developers 官方文档或演示，确认其跨 IDE 与浏览器捕获的具体范围、检索效果及本地数据边界。
+  market: ''
+  job: 开发者在 Windows 桌面处理 IDE 与浏览器中的代码片段和上下文，捕获材料并通过对话与长期记忆找回工作内容。
+  job_en: Developers handle code snippets and context from IDEs and browsers on Windows desktop, capturing
+    material and retrieving work through chat and long-term memory.
+  pain: 代码片段和上下文分散在 IDE、浏览器与聊天记录中，开发者需要反复查找和整理；候选未说明 Pieces For Developers 具体减少哪一步。
+  pain_en: Code snippets and context are scattered across IDEs, browsers, and chat logs, forcing developers
+    to repeatedly search and organize them; the candidate does not specify which step Pieces For Developers
+    reduces.
+  current_alternative: 开发者使用剪贴板管理器、笔记软件、书签或手动复制到文档中保存代码片段。
+  current_alternative_en: Developers use clipboard managers, note-taking apps, bookmarks, or manually
+    copy snippets into documents.
+  usage_reason: 推断：若本地捕获和长期记忆能自动保存跨 IDE 与浏览器的片段，开发者可少做一次手动复制和搜索；但候选未说明捕获范围、检索效果或 AI 动作，选择理由尚不成立。
+  usage_reason_en: 'Inference: if local capture and long-term memory automatically save snippets across
+    IDEs and browsers, developers could avoid one manual copy-and-search step; however, the candidate
+    does not describe capture scope, retrieval quality, or AI actions, so the reason to choose it is not
+    yet established.'

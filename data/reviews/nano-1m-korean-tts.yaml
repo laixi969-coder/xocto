@@ -1,0 +1,42 @@
+- id: req-initial-nano-1m-korean-tts-2026-12-25
+  project_slug: nano-1m-korean-tts
+  level: initial
+  reviewed_at: '2026-12-25T02:35:59Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决韩语配音的试听与改稿需求，痛点是小批量非英语配音成本高；结构上成立，但具体交付与音色控制未核验。
+    evidence_ids:
+    - ev-f6d69f2951b1d0cb
+  - gate: consensus
+    status: insufficient
+    reason: 仅有演示页与少量点赞，缺少用户反馈或客户案例，无法判断是否形成使用共识。
+    evidence_ids:
+    - ev-f6d69f2951b1d0cb
+  - gate: model
+    status: insufficient
+    reason: 未见定价、付费路径或商业交付说明，买方与收费方式尚不明确。
+    evidence_ids:
+    - ev-f6d69f2951b1d0cb
+  - gate: truth
+    status: insufficient
+    reason: 演示页未说明输入格式、音色控制与人工确认边界，承诺能否确定性交付仍不清楚。
+    evidence_ids:
+    - ev-f6d69f2951b1d0cb
+  next_validation: 收集该演示页的模型卡或说明文档，核验输入格式、音色控制与输出交付方式。
+  market: ''
+  job: 内容制作人员在为韩语视频、课程或本地化素材配音时，把韩语文本交给该演示页合成语音，以取得可试听的韩语语音片段。
+  job_en: Content producers dubbing Korean video, courses or localized material submit Korean text to
+    the demo page to obtain a listenable Korean speech clip.
+  pain: 韩语配音此前依赖真人录音或通用语音服务，小批量、多版本的试听与改稿成本高，非英语语种的可用音色也有限。
+  pain_en: Korean voiceover previously relied on human recording or generic speech services, making small-batch,
+    multi-version previews and revisions costly, with limited usable voices for non-English languages.
+  current_alternative: 真人配音员录音、通用云语音合成服务，或直接用英语语音替代。
+  current_alternative_en: Human voice actors, generic cloud speech synthesis services, or substituting
+    English voices.
+  usage_reason: 推断：相较真人录音，用户把文本直接交给模型即可先拿到可试听片段，省去排期与录音环节，因此小批量韩语配音需求方会先试用它判断音色是否可用。
+  usage_reason_en: 'Inference: compared with human recording, users can submit text and get a listenable
+    clip first, skipping scheduling and recording, so small-batch Korean dubbing buyers would trial it
+    to judge voice usability.'

@@ -1,0 +1,42 @@
+- id: req-initial-zapier-mcp-2026-12-25
+  project_slug: zapier-mcp
+  level: initial
+  reviewed_at: '2026-12-25T02:35:37Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决跨应用操作需要在多个工具间切换或逐个配置助手工具的问题，把动作发现和执行集中到一个端点，价值结构成立。
+    evidence_ids:
+    - ev-18d7d168ea3a01fe
+  - gate: consensus
+    status: insufficient
+    reason: 仓库有 217 星，但材料没有用户反馈、客户案例或重复使用证据说明助手是否实际执行跨应用任务。
+    evidence_ids:
+    - ev-18d7d168ea3a01fe
+  - gate: model
+    status: insufficient
+    reason: 项目开源且未披露定价；可能的付费方是使用 Zapier 的团队或自动化服务商，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-18d7d168ea3a01fe
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明动作执行权限、失败处理、审计和人工确认边界，交付确定性尚不清楚。
+    evidence_ids:
+    - ev-18d7d168ea3a01fe
+  next_validation: 收集 zapier-mcp 仓库的 issue、讨论或部署文档，核对动作执行权限、失败处理和人工确认机制。
+  market: ''
+  job: 运营或行政人员在需要跨多个已连接应用执行重复操作时，让 AI 助手通过单一端点发现并运行 Zapier 动作，完成跨应用任务。
+  job_en: Operations or administrative staff performing repetitive actions across connected apps ask an
+    AI assistant to discover and run Zapier actions from a single endpoint to complete cross-app tasks.
+  pain: 跨应用操作需要在多个工具间切换，或为每个应用单独配置助手工具；重复动作占用人工时间，配置和维护也有负担。
+  pain_en: Cross-app operations require switching among tools or configuring a separate assistant tool
+    for each app; repetitive actions consume staff time, and setup and maintenance add burden.
+  current_alternative: 在 Zapier 中手工搭建自动化流程，或为每个应用单独接入助手工具。
+  current_alternative_en: Manually building automation flows in Zapier, or connecting a separate assistant
+    tool for each app.
+  usage_reason: 推断：它让 AI 助手通过一个端点发现并运行 Zapier 已连接应用的动作，减少逐个应用配置工具的步骤，适合已使用 Zapier 且想让助手执行跨应用操作的团队。
+  usage_reason_en: 'Inference: it lets AI assistants discover and run actions in apps already connected
+    to Zapier through one endpoint, reducing the step of configuring tools app by app, which suits teams
+    already using Zapier that want an assistant to perform cross-app actions.'

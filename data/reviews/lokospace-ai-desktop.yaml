@@ -1,0 +1,42 @@
+- id: req-initial-lokospace-ai-desktop-2026-12-25
+  project_slug: lokospace-ai-desktop
+  level: initial
+  reviewed_at: '2026-12-25T02:35:37Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多个编码智能体分散协作、上下文搬运和结果汇总的痛点，旧做法是手工切换终端与文档记录。
+    evidence_ids:
+    - ev-86d0813c298806a1
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库有 911 星和 109 次分叉，说明开发者关注，但缺少用户反馈或客户案例证明持续采用。
+    evidence_ids:
+    - ev-86d0813c298806a1
+  - gate: model
+    status: insufficient
+    reason: 材料提到插件商业化与企业 FDE 方案，但未披露定价、付费客户或收入路径，买方和收费方式尚不明确。
+    evidence_ids:
+    - ev-86d0813c298806a1
+  - gate: truth
+    status: insufficient
+    reason: 群聊编排和插件交付能否稳定复现、人工确认边界如何设置，公开材料未给出可核验细节。
+    evidence_ids:
+    - ev-86d0813c298806a1
+  next_validation: 收集该仓库的 issue、discussion 或发布说明，核验多智能体群聊编排的实际使用反馈与交付边界。
+  market: ''
+  job: 开发团队在需要多个编码智能体协作处理同一代码任务时，把不同智能体接入群聊并编排执行步骤，最终汇总代码改动与讨论结果。
+  job_en: Development teams coordinating multiple coding agents on the same code task by bringing them
+    into a group chat, orchestrating steps and consolidating code changes and discussion.
+  pain: 多个编码智能体分散在不同终端或会话中，团队需要手工复制上下文、转述结果并追踪谁改了什么，协作过程难以审计。
+  pain_en: Multiple coding agents are scattered across terminals or sessions, forcing teams to manually
+    copy context, relay results and track who changed what, making collaboration hard to audit.
+  current_alternative: 开发者通常在多个终端或聊天窗口之间手工切换，复制提示词和输出，再用文档或代码评审记录汇总。
+  current_alternative_en: Developers typically switch manually among terminals or chat windows, copy prompts
+    and outputs, then consolidate them in documents or code review records.
+  usage_reason: 推断：相较手工在多个终端间转述，产品把不同智能体放进同一群聊并按 SOP 编排，减少上下文搬运和结果汇总步骤，适合已同时使用多个编码智能体的团队。
+  usage_reason_en: 'Inference: compared with manually relaying work across terminals, the product puts
+    different agents in one group chat and orchestrates them by SOP, reducing context transfer and result
+    consolidation for teams already using multiple coding agents.'

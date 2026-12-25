@@ -23,7 +23,7 @@ summary: Cyngn Announces Organizational Realignment to Accelerate Enterprise Gro
   Investing News Network
 first_seen: '2026-09-08T12:38:16Z'
 last_seen: '2026-09-10T05:14:03Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

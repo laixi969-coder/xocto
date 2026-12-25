@@ -1,0 +1,43 @@
+- id: req-initial-ai-startup-cognition-raises-2-billion-at-a-48-billion-value-2026-12-25
+  project_slug: ai-startup-cognition-raises-2-billion-at-a-48-billion-value
+  level: initial
+  reviewed_at: '2026-09-10T05:14:03Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决工程师逐行定位与修改代码的重复负担，交付可审查的代码变更，旧流程与不采用的后果清晰。
+    evidence_ids:
+    - ev-9f5709be64c91561
+  - gate: consensus
+    status: insufficient
+    reason: 融资与估值只反映资本关注，材料未提供客户采用、留存或复购数据。
+    evidence_ids:
+    - ev-9f5709be64c91561
+  - gate: model
+    status: insufficient
+    reason: 材料未披露定价、席位或按结果收费方式，买方与付费路径尚不明确。
+    evidence_ids:
+    - ev-9f5709be64c91561
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明代理变更的审查边界、失败处理与交付确定性。
+    evidence_ids:
+    - ev-9f5709be64c91561
+  next_validation: 收集Cognition官方定价页或客户案例，确认其收费方式与代理交付代码变更的实际采用情况。
+  market: ''
+  job: 软件工程师在修复缺陷或实现需求时，把工单描述与代码库交给AI代理，由代理定位问题、修改代码并提交可审查的变更。
+  job_en: Software engineers hand ticket descriptions and codebases to an AI agent, which locates the
+    issue, edits code, and submits reviewable changes when fixing defects or implementing requirements.
+  pain: 工程师需要逐行阅读代码、定位问题并编写修改，重复性缺陷修复占用大量时间，且改动需要人工审查才能合并。
+  pain_en: Engineers must read code line by line, locate issues, and write fixes; repetitive defect repair
+    consumes much time, and changes require human review before merging.
+  current_alternative: 工程师手工排查与修改代码，或使用代码补全工具逐段生成建议后自行整合。
+  current_alternative_en: Engineers manually investigate and edit code, or use code-completion tools that
+    suggest fragments they must integrate themselves.
+  usage_reason: 推断：相较逐段补全，代理直接接收工单并提交完整变更，把“定位—修改—提交”合并为一次可审查的交付，减少工程师在整合零散建议上的步骤；团队在缺陷积压或需求明确时更可能选择它。
+  usage_reason_en: 'Inference: compared with fragment-level completion, the agent takes a ticket and submits
+    a complete change, merging locate-edit-submit into one reviewable delivery and reducing the work of
+    integrating scattered suggestions; teams with a defect backlog or clear requirements are more likely
+    to choose it.'

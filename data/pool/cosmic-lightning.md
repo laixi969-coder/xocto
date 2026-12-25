@@ -21,7 +21,7 @@ canonical_url: https://huggingface.co/spaces/hotheadhacker/cosmic-lightning
 summary: Chat with Cosmic Lightning, a small 1.7B model
 first_seen: '2026-12-25T02:35:59Z'
 last_seen: '2026-12-25T02:35:59Z'
-status: pending_filter
+status: rejected
 sources:
 - huggingface
 sightings:

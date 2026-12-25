@@ -21,7 +21,7 @@ canonical_url: https://mackgrenfell.com/berlin-wall
 summary: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti
 first_seen: '2026-12-25T02:35:33Z'
 last_seen: '2026-12-25T02:35:33Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

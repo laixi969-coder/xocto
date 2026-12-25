@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMinAFBVV95cUxOVW9jRmdSR24z
 summary: Patricia AI – Virtual Interior Designer, 3D Floor Planning & Homeware Shopping Quasa.io
 first_seen: '2026-12-25T02:42:25Z'
 last_seen: '2026-12-25T02:42:25Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

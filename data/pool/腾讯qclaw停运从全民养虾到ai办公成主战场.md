@@ -1,6 +1,6 @@
 ---
 slug: 腾讯qclaw停运从全民养虾到ai办公成主战场
-name: 腾讯QClaw停运：从“全民养虾”到AI办公成主战场
+name: 腾讯QClaw
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiVEFVX3lxTFBiRlVfNFdsTFNw
 summary: 腾讯QClaw停运：从“全民养虾”到AI办公成主战场 Forbes China
 first_seen: '2026-12-25T02:42:25Z'
 last_seen: '2026-12-25T02:42:25Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# 腾讯QClaw停运：从“全民养虾”到AI办公成主战场
+# 腾讯QClaw
 
 腾讯QClaw停运：从“全民养虾”到AI办公成主战场 Forbes China
 

@@ -22,7 +22,7 @@ summary: Make Mcp; MCP server toolkit for the Windows desktop; tool schema gener
   and resource routing. Developers building Model Context Protocol integrations.
 first_seen: '2026-12-25T02:35:37Z'
 last_seen: '2026-12-25T02:35:37Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

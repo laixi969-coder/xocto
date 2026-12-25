@@ -1,0 +1,41 @@
+- id: req-initial-mcp-inspector-2026-12-25
+  project_slug: mcp-inspector
+  level: initial
+  reviewed_at: '2026-12-25T02:35:37Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 MCP 服务器开发者确认工具与资源是否正确暴露的痛点，任务具体。
+    evidence_ids:
+    - ev-1bc7228c6408a1aa
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星数，无用户反馈或使用记录，无法判断是否形成采用共识。
+    evidence_ids:
+    - ev-1bc7228c6408a1aa
+  - gate: model
+    status: insufficient
+    reason: 开源项目，未见付费路径或商业模式的公开说明。
+    evidence_ids:
+    - ev-1bc7228c6408a1aa
+  - gate: truth
+    status: insufficient
+    reason: 未核验其与官方 MCP 检查器的差异，也未确认检查结果的确定性交付。
+    evidence_ids:
+    - ev-1bc7228c6408a1aa
+  next_validation: 收集该仓库的 issue 与讨论，确认用户实际反馈的服务器调试与能力核对场景。
+  market: ''
+  job: 开发者在调试 MCP 服务器时，处理服务器暴露的工具与资源清单，完成连接与能力核对。
+  job_en: Developers debugging MCP servers handle the tools and resources a server exposes to complete
+    connection and capability checks.
+  pain: MCP 服务器开发后需确认工具与资源是否正确暴露，缺少直观的检查手段时只能靠日志或客户端试错。
+  pain_en: After building an MCP server, developers must confirm tools and resources are exposed correctly;
+    without a direct inspection tool they rely on logs or trial and error in clients.
+  current_alternative: 在 AI 客户端里逐个试用工具，或查看服务器日志排查暴露问题。
+  current_alternative_en: Trying tools one by one in an AI client or reading server logs to troubleshoot
+    exposure issues.
+  usage_reason: 推断：相较在客户端里试错，它直接连接服务器并列出工具与资源，减少反复试用的步骤，适合开发 MCP 服务器的开发者。
+  usage_reason_en: 'Inference: compared with trial and error in a client, it connects directly and lists
+    tools and resources, cutting repeated attempts for developers building MCP servers.'

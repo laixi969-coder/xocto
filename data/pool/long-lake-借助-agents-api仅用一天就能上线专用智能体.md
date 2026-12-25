@@ -1,6 +1,6 @@
 ---
 slug: long-lake-借助-agents-api仅用一天就能上线专用智能体
-name: Long Lake 借助 Agents API，仅用一天就能上线专用智能体
+name: Long Lake
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMigwFBVV95cUxPbU9oWTNrdjJs
 summary: Long Lake 借助 Agents API，仅用一天就能上线专用智能体 OpenAI
 first_seen: '2026-12-25T02:42:25Z'
 last_seen: '2026-12-25T02:42:25Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# Long Lake 借助 Agents API，仅用一天就能上线专用智能体
+# Long Lake
 
 Long Lake 借助 Agents API，仅用一天就能上线专用智能体 OpenAI
 

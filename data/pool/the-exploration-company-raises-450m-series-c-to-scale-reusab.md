@@ -24,7 +24,7 @@ summary: European space company The Exploration Company (TEC) has raised $450 mi
   B...
 first_seen: '2026-09-08T12:34:00Z'
 last_seen: '2026-09-10T05:13:56Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

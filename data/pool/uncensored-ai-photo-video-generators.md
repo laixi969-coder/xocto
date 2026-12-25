@@ -22,7 +22,7 @@ summary: 'Completely uncensored AI image & video generator for adults (18+) with
   Choose the best generator here: https://aicompaniondesk.com'
 first_seen: '2026-12-25T02:35:37Z'
 last_seen: '2026-12-25T02:35:37Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

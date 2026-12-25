@@ -21,7 +21,7 @@ canonical_url: https://youtube.com/watch?v=HmhwPYU-k7U
 summary: IGN featured our trailer [video]
 first_seen: '2026-12-25T02:35:33Z'
 last_seen: '2026-12-25T02:35:33Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

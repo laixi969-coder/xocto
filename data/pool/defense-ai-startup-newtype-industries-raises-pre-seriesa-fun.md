@@ -1,6 +1,6 @@
 ---
 slug: defense-ai-startup-newtype-industries-raises-pre-seriesa-fun
-name: Defense AI Startup NewType Industries Raises Pre-SeriesA Funding from Strong Ventures
+name: NewType Industries
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiU0FVX3lxTFBVYzVaVzk2REtG
 summary: Defense AI Startup NewType Industries Raises Pre-SeriesA Funding from Strong Ventures Wowtale
 first_seen: '2026-12-25T02:42:25Z'
 last_seen: '2026-12-25T02:42:25Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# Defense AI Startup NewType Industries Raises Pre-SeriesA Funding from Strong Ventures
+# NewType Industries
 
 Defense AI Startup NewType Industries Raises Pre-SeriesA Funding from Strong Ventures Wowtale
 

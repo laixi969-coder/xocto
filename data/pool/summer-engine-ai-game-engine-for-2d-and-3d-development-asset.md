@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMipgFBVV95cUxQWXpUMjFkVklu
 summary: Summer Engine – AI Game Engine for 2D and 3D Development, Asset Creation & Publishing Quasa.io
 first_seen: '2026-12-25T02:42:25Z'
 last_seen: '2026-12-25T02:42:25Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

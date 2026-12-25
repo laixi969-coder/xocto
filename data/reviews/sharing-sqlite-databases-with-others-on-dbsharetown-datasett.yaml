@@ -1,0 +1,42 @@
+- id: req-initial-sharing-sqlite-databases-with-others-on-dbsharetown-datasett-2026-12-25
+  project_slug: sharing-sqlite-databases-with-others-on-dbsharetown-datasett
+  level: initial
+  reviewed_at: '2026-12-25T02:36:00Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 SQLite 数据库分享时接收方需安装工具、发布者需自行托管的问题，旧流程明确。
+    evidence_ids:
+    - ev-3e926119ba8004e7
+  - gate: consensus
+    status: insufficient
+    reason: 仅有项目介绍和演示视频，未见用户采用、反馈或重复使用证据。
+    evidence_ids:
+    - ev-3e926119ba8004e7
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、付费方或服务边界，收入路径不明。
+    evidence_ids:
+    - ev-3e926119ba8004e7
+  - gate: truth
+    status: insufficient
+    reason: 未说明数据库权限、更新、删除和长期可用性，交付确定性待核验。
+    evidence_ids:
+    - ev-3e926119ba8004e7
+  next_validation: 收集 dbshare.town 官方文档或仓库说明，核验发布流程、权限控制、更新删除机制及是否提供付费服务。
+  market: ''
+  job: 数据分析师或开发者在需要把 SQLite 数据库交给协作者查看时，发布数据库并让对方在浏览器中打开。
+  job_en: When analysts or developers need to hand a SQLite database to collaborators for viewing, they
+    publish it and let recipients open it in a browser.
+  pain: 直接发送数据库文件需要对方安装工具，自建共享服务又要处理托管和分发。
+  pain_en: Sending a database file requires recipients to install tools, while self-hosting a sharing
+    service requires handling hosting and distribution.
+  current_alternative: 通过邮件或网盘发送文件，或自建服务器和 Datasette 实例。
+  current_alternative_en: Sending files by email or cloud storage, or self-hosting a server and Datasette
+    instance.
+  usage_reason: 推断：dbshare.town 把发布动作交给 AT Protocol 分发，并用 Datasette Lite 在浏览器查看，发布者可少做文件托管和接收方安装工具这两步；公开材料未说明权限与更新机制。
+  usage_reason_en: 'Inference: dbshare.town delegates distribution to the AT Protocol and uses Datasette
+    Lite for browser viewing, reducing file hosting and recipient tool installation; public material does
+    not explain permissions or update mechanisms.'

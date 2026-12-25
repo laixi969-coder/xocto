@@ -1,0 +1,43 @@
+- id: req-initial-rotoedge-introduces-ai-powered-production-planning-and-real-2026-12-25
+  project_slug: rotoedge-introduces-ai-powered-production-planning-and-real
+  level: initial
+  reviewed_at: '2026-12-25T02:42:25Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决生产计划员在订单与设备状态变化时手工排产、反复核对的问题，旧流程和痛点可识别。
+    evidence_ids:
+    - ev-0bb2a89a4f83881c
+  - gate: consensus
+    status: insufficient
+    reason: 仅有发布标题，未见客户采用、用户反馈或具体场景证据。
+    evidence_ids:
+    - ev-0bb2a89a4f83881c
+    - ev-926d2f1def02c36c
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、买方或收费方式，无法判断收入路径。
+    evidence_ids:
+    - ev-0bb2a89a4f83881c
+  - gate: truth
+    status: insufficient
+    reason: 未说明机器数据如何接入、计划由谁确认及交付是否可核对。
+    evidence_ids:
+    - ev-0bb2a89a4f83881c
+    - ev-926d2f1def02c36c
+  next_validation: 收集 RotoEdge 官方产品页或发布稿，核验其目标行业、机器数据接入方式、计划交付形式与定价。
+  market: ''
+  job: 生产计划员在订单变化或设备状态波动时，处理订单、产能与机器状态，制定并调整可执行的生产计划。
+  job_en: When orders change or machine status fluctuates, production planners process orders, capacity,
+    and machine status to create and adjust an executable production plan.
+  pain: 排产依赖人工表格和经验，设备状态变化后计划容易滞后，调整需要反复核对。
+  pain_en: Scheduling relies on manual spreadsheets and experience; plans lag behind machine-status changes
+    and adjustments require repeated cross-checking.
+  current_alternative: 人工电子表格、ERP 排产模块或计划员经验。
+  current_alternative_en: Manual spreadsheets, ERP scheduling modules, or planner experience.
+  usage_reason: 推断：若产品能直接读取机器状态并生成可调整的计划，计划员可减少手工汇总设备信息与重排的步骤；公开材料尚未说明数据接入和计划确认方式。
+  usage_reason_en: 'Inference: if the product reads machine status directly and generates adjustable plans,
+    planners can reduce manual aggregation of equipment information and rescheduling; public material
+    does not yet explain data integration or plan confirmation.'

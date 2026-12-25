@@ -1,0 +1,45 @@
+- id: req-initial-kestrelgg-2026-12-25
+  project_slug: kestrelgg
+  level: initial
+  reviewed_at: '2026-12-25T02:35:33Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决多人围绕填字竞速或协作的任务，但材料未说明旧流程的具体痛点、不采用后果或 AI 动作，价值结构尚不完整。
+    evidence_ids:
+    - ev-4a5f8ca19979b8c3
+  - gate: consensus
+    status: insufficient
+    reason: 只有一条社区讨论记录，未提供用户反馈、采用规模或重复使用证据，无法判断多人填字场景是否形成共识。
+    evidence_ids:
+    - ev-4a5f8ca19979b8c3
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、付费方或收入路径；多人游戏可能面向个人订阅或活动组织者，但这是推断，不是已验证事实。
+    evidence_ids:
+    - ev-4a5f8ca19979b8c3
+  - gate: truth
+    status: insufficient
+    reason: 未说明 AI 是否参与出题、提示或判分，也未说明多人同步和结果比较能否确定性交付，无法核对承诺。
+    evidence_ids:
+    - ev-4a5f8ca19979b8c3
+  next_validation: 收集 Kestrel.gg 官方产品页或帮助文档，确认 AI 的具体动作、多人同步与结果交付方式，以及是否披露定价或使用数据。
+  market: ''
+  job: 朋友或同学在线上聚会、社交或语言学习时，围绕填字题目竞速或协作解题，并比较完成结果。
+  job_en: Friends or classmates race or collaborate on crossword puzzles during online gatherings, social
+    sessions, or language learning, then compare results.
+  pain: 公开材料只说明可竞速或协作解填字，未说明旧做法具体卡在哪一步，也未说明不采用会失去什么；多人同步、计时和结果比较是否比现有填字应用更省事尚不清楚。
+  pain_en: Public materials only say users can race or collaborate on crosswords; they do not identify
+    which step of the old workflow is painful or what is lost without the product. Whether synchronized
+    play, timing, and result comparison are easier than existing crossword apps is unclear.
+  current_alternative: 现有替代可能是多人视频通话时共享屏幕解填字、使用在线填字网站，或各自完成后口头比较；候选材料未确认这些旧做法。
+  current_alternative_en: Likely alternatives include sharing a screen during a group video call to solve
+    crosswords, using online crossword sites, or solving separately and comparing verbally; the candidate
+    does not confirm these practices.
+  usage_reason: 推断：若 Kestrel.gg 能把同一道题、计时和多人结果放在一个房间内，用户可省去共享屏幕和口头对答案的步骤；但公开材料未说明 AI 动作、同步机制或结果交付，尚不足以判断哪类用户会因此选择它。
+  usage_reason_en: 'Inference: if Kestrel.gg places one puzzle, timing, and multiplayer results in a single
+    room, users could skip screen sharing and verbal answer checking. However, public materials do not
+    describe AI actions, synchronization, or result delivery, so it is not yet possible to judge which
+    users would choose it.'

@@ -1,0 +1,43 @@
+- id: req-initial-popular-to-do-app-things-now-works-with-chatgpt-and-claude-2026-12-25
+  project_slug: popular-to-do-app-things-now-works-with-chatgpt-and-claude
+  level: initial
+  reviewed_at: '2026-12-25T02:36:00Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决待办散落在对话与会议记录中、需手动录入归类的痛点，旧流程明确，结构上成立。
+    evidence_ids:
+    - ev-1701600e0a71e378
+  - gate: consensus
+    status: insufficient
+    reason: 仅有发布报道，缺少用户反馈或采用数据，尚不能判断用户是否形成使用习惯。
+    evidence_ids:
+    - ev-1701600e0a71e378
+  - gate: model
+    status: insufficient
+    reason: Things 为付费应用，但接入后是否单独收费、按席位还是订阅计费未披露，买方路径待核验。
+    evidence_ids:
+    - ev-1701600e0a71e378
+  - gate: truth
+    status: insufficient
+    reason: AI 创建任务与改日程的确认机制、误操作边界未说明，交付确定性待核验。
+    evidence_ids:
+    - ev-1701600e0a71e378
+  next_validation: 收集 Things 官方关于 ChatGPT/Claude 集成的说明文档或更新日志，确认可执行操作范围、用户确认机制与是否单独收费。
+  market: ''
+  job: 个人用户在聊天或整理会议记录时，让 AI 助手把对话中的待办、项目和日程写入 Things，完成归类与排期。
+  job_en: Individual users, while chatting or reviewing meeting notes, ask an AI assistant to write to-dos,
+    projects, and schedules from the conversation into Things, completing categorization and scheduling.
+  pain: 待办散落在聊天、邮件和会议记录里，用户需要手动复制、逐条录入并归类到 Things，容易遗漏或拖延。
+  pain_en: To-dos are scattered across chats, emails, and meeting notes, forcing users to manually copy,
+    enter, and categorize each item in Things, which invites omissions and delay.
+  current_alternative: 用户手动在 Things 中新建任务，或使用系统提醒、笔记应用记录后再整理。
+  current_alternative_en: Users manually create tasks in Things, or jot items in system reminders or note
+    apps and organize them later.
+  usage_reason: 推断：相较手动逐条录入，AI 助手可直接从对话中提取任务并在 Things 中创建、归类和排期，省去复制粘贴与逐项设置日期这一步，因此经常在对话中产生待办的用户会在整理会议或聊天后选择它。
+  usage_reason_en: 'Inference: compared with manual entry, the AI assistant can extract tasks from the
+    conversation and create, categorize, and schedule them in Things, removing copy-paste and per-item
+    date setting, so users who often generate to-dos in conversation would choose it after meetings or
+    chats.'

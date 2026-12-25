@@ -1,0 +1,42 @@
+- id: req-initial-sash-2026-12-25
+  project_slug: sash
+  level: initial
+  reviewed_at: '2026-12-25T02:35:37Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 Windows 上 AI 编码代理执行命令、搜索和验证编辑时的参数与编码问题，痛点是代理调用失败后需人工排查。
+    evidence_ids:
+    - ev-dbc407bb810e453e
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星标与简介，缺少 issue、讨论或用户反馈，无法判断开发者是否实际接入代理工作流。
+    evidence_ids:
+    - ev-dbc407bb810e453e
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露任何收费或商业路径；推断可能靠企业支持或托管服务变现，但这是判断而非事实。
+    evidence_ids:
+    - ev-dbc407bb810e453e
+  - gate: truth
+    status: insufficient
+    reason: 缺少可复现实测或部署文档，无法核验其在真实代理任务中减少失败的效果。
+    evidence_ids:
+    - ev-dbc407bb810e453e
+  next_validation: 收集 Sash 仓库的 issue、讨论或 README 中的使用示例，核验其在 Windows 代理任务中的实际效果。
+  market: ''
+  job: 在 Windows 上使用 AI 编码代理的开发者，需要代理执行命令、搜索代码并验证编辑结果时，处理命令行输出与编码问题。
+  job_en: Developers using AI coding agents on Windows who need the agent to run commands, search code
+    and verify edits while handling command output and encoding issues.
+  pain: Windows 下代理执行命令常因参数处理、输出编码和重复调用而出错或低效，开发者需要手动排查代理失败的命令。
+  pain_en: On Windows, agent command execution often fails or is inefficient due to argument handling,
+    output encoding and repeated calls, forcing developers to manually debug failed agent commands.
+  current_alternative: 让代理直接调用系统 shell 和搜索工具，或开发者手动运行命令并把结果贴回对话。
+  current_alternative_en: Letting agents call the system shell and search tools directly, or developers
+    manually running commands and pasting results back into the conversation.
+  usage_reason: 推断：相比代理直接调用系统 shell，Sash 统一处理参数、复用命令输出并做编码感知搜索，减少代理因编码或参数错误失败后人工排查的步骤，因此 Windows 上的代理使用者会选用。
+  usage_reason_en: 'Inference: compared with agents calling the system shell directly, Sash standardizes
+    argument handling, reuses command output and does encoding-aware search, reducing manual debugging
+    after encoding or argument failures, so Windows agent users would adopt it.'

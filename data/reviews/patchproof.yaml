@@ -1,0 +1,42 @@
+- id: req-initial-patchproof-2026-12-25
+  project_slug: patchproof
+  level: initial
+  reviewed_at: '2026-12-25T02:35:33Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决回归测试是否有效的问题，但材料未说明输入、验证动作和可核对输出，价值闭环不清。
+    evidence_ids:
+    - ev-95141b713db47b40
+  - gate: consensus
+    status: insufficient
+    reason: 仅有少量社区讨论，没有开发者采用、流水线集成或重复使用的公开证据。
+    evidence_ids:
+    - ev-95141b713db47b40
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露商业收费路径；开发团队或企业可能是买方，但属于推断。
+    evidence_ids:
+    - ev-95141b713db47b40
+  - gate: truth
+    status: insufficient
+    reason: 未说明是否使用 AI、如何判定测试有效，以及误报时的人工复核边界。
+    evidence_ids:
+    - ev-95141b713db47b40
+  next_validation: 收集 PatchProof 仓库 README、示例输出或 issue 讨论，确认其验证回归测试的具体方法、AI 参与方式及可复现结果。
+  market: ''
+  job: 开发者在提交代码修复后，处理回归测试与补丁，验证测试是否真正覆盖缺陷并给出可核对结果。
+  job_en: Developers handle regression tests and patches after submitting a code fix, verifying whether
+    the tests truly cover the defect and produce a checkable result.
+  pain: 回归测试可能通过却未覆盖缺陷，开发者需要额外判断测试是否有效；候选未说明 PatchProof 具体减少哪一步。
+  pain_en: Regression tests may pass without covering the defect, forcing developers to judge test effectiveness
+    separately; the candidate does not specify which step PatchProof reduces.
+  current_alternative: 开发者人工审查测试、运行测试覆盖率工具，或在代码评审中检查补丁与测试的对应关系。
+  current_alternative_en: Developers manually review tests, run coverage tools, or check patch-test correspondence
+    during code review.
+  usage_reason: 推断：若工具能自动指出回归测试未覆盖的缺陷路径，开发者可少做一次人工测试审查；但候选未说明 AI 动作、输出形式或误报情况，选择理由尚不成立。
+  usage_reason_en: 'Inference: if the tool automatically identifies defect paths not covered by regression
+    tests, developers could avoid one manual test review; however, the candidate does not describe AI
+    actions, output format, or false positives, so the reason to choose it is not yet established.'

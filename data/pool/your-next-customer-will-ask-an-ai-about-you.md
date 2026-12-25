@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMickFVX3lxTE9yckpTbXFyU3Jk
 summary: Your Next Customer Will Ask an AI About You Unite.AI
 first_seen: '2026-09-08T12:14:44Z'
 last_seen: '2026-09-10T05:14:03Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

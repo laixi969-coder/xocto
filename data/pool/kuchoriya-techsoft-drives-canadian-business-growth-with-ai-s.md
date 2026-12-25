@@ -23,7 +23,7 @@ summary: Kuchoriya TechSoft drives Canadian business growth with AI, software an
   accelerate growth in 2027 EIN News
 first_seen: '2026-12-23T02:21:59Z'
 last_seen: '2026-12-25T02:42:25Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

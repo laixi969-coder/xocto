@@ -22,7 +22,7 @@ summary: AI-powered image generator for creating adult-oriented digital artwork.
   Customize prompts, explore artistic styles, and bring creative ideas to life.
 first_seen: '2026-12-25T02:35:37Z'
 last_seen: '2026-12-25T02:35:37Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

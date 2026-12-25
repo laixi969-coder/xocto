@@ -21,7 +21,7 @@ canonical_url: https://news.ycombinator.com/item?id=51039208
 summary: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?
 first_seen: '2026-12-25T02:35:33Z'
 last_seen: '2026-12-25T02:35:33Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMipwFBVV95cUxPNzYxN0dVRzlS
 summary: NXP创新技术峰会聚焦可信赖实体AI 支持工业及车用部署 DIGITIMES
 first_seen: '2026-12-25T02:42:25Z'
 last_seen: '2026-12-25T02:42:25Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

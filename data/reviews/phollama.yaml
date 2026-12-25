@@ -1,0 +1,43 @@
+- id: req-initial-phollama-2026-12-25
+  project_slug: phollama
+  level: initial
+  reviewed_at: '2026-12-25T02:35:37Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决本地内存不足时运行大型模型的问题，但材料未给出速度、稳定性或可核对结果，价值闭环不清。
+    evidence_ids:
+    - ev-7cec5b6fc8fdc592
+  - gate: consensus
+    status: insufficient
+    reason: 仓库有 55 个星标和 2 个分叉，只能说明关注度，不能证明持续采用或集成。
+    evidence_ids:
+    - ev-7cec5b6fc8fdc592
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露商业收费路径；需要本地部署的团队或企业可能是买方，但属于推断。
+    evidence_ids:
+    - ev-7cec5b6fc8fdc592
+  - gate: truth
+    status: insufficient
+    reason: 未提供可复现的基准测试、内存占用或稳定性数据，无法确认“零交换”承诺能否确定性交付。
+    evidence_ids:
+    - ev-7cec5b6fc8fdc592
+  next_validation: 收集 Phollama 仓库的基准测试、issue 或发布说明，核验其在内存不足时运行大型 MoE 模型的速度、内存占用与稳定性。
+  market: ''
+  job: 开发者在本地机器内存不足时，处理大型 MoE 模型文件，启动推理服务并运行模型。
+  job_en: Developers handle large MoE model files when local memory is insufficient, start an inference
+    server, and run the model.
+  pain: 大型模型可能超出本地内存，导致无法加载或运行缓慢；候选未说明 Phollama 相比现有方案具体改善哪一步。
+  pain_en: Large models may exceed local memory, preventing loading or slowing execution; the candidate
+    does not specify which step Phollama improves over existing options.
+  current_alternative: 使用 Ollama、llama.cpp 等本地推理工具，或增加内存、改用云端推理。
+  current_alternative_en: Using local inference tools such as Ollama or llama.cpp, adding memory, or switching
+    to cloud inference.
+  usage_reason: 推断：若零交换运行能避免频繁磁盘交换并保持可用速度，内存受限的开发者可在本地运行原本放不下的模型；但候选未给出性能或稳定性结果，选择理由尚不成立。
+  usage_reason_en: 'Inference: if zero-swap operation avoids frequent disk swapping while maintaining
+    usable speed, memory-constrained developers could run models locally that would otherwise not fit;
+    however, the candidate provides no performance or stability results, so the reason to choose it is
+    not yet established.'

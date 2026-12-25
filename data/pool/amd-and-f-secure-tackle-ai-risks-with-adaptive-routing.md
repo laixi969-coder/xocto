@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMia0FVX3lxTE5HNHVIcmFqNWZa
 summary: AMD and F-Secure Tackle AI Risks with Adaptive Routing blockchain.news
 first_seen: '2026-09-08T09:45:43Z'
 last_seen: '2026-09-10T05:14:03Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -1,0 +1,42 @@
+- id: req-initial-headhunter-ai-job-search-agent-2026-12-25
+  project_slug: headhunter-ai-job-search-agent
+  level: initial
+  reviewed_at: '2026-12-25T02:35:37Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决求职者逐条筛选职位、重复写求职信和手动记录进度的任务，旧做法耗时且易漏投，价值结构成立。
+    evidence_ids:
+    - ev-bd90d0a9bc1bc916
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星标，缺少求职者使用反馈或案例，无法判断是否形成持续使用。
+    evidence_ids:
+    - ev-bd90d0a9bc1bc916
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径；求职者自用或按结果收费均属推断。
+    evidence_ids:
+    - ev-bd90d0a9bc1bc916
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明支持哪些招聘平台、投递是否需人工确认，以及如何应对平台反自动化限制。
+    evidence_ids:
+    - ev-bd90d0a9bc1bc916
+  next_validation: 收集该仓库 README 与 issue 中关于支持平台、投递确认方式和用户反馈的公开记录。
+  market: ''
+  job: 求职者在投递前，需要从多个招聘平台的职位中筛出匹配岗位，并针对每个岗位改写求职信、记录申请状态。
+  job_en: Before applying, job seekers must filter matching roles across multiple job platforms, tailor
+    a cover letter for each, and record application status.
+  pain: 逐条阅读职位、判断匹配度并手写求职信耗时且重复，容易漏投或投递质量参差。
+  pain_en: Reading each listing, judging fit, and writing cover letters by hand is repetitive and time-consuming,
+    leading to missed or uneven applications.
+  current_alternative: 求职者通常手动在招聘网站搜索筛选，用模板或通用求职信批量投递，并用表格记录进度。
+  current_alternative_en: Job seekers typically search and filter manually on job sites, send template
+    or generic cover letters in bulk, and track progress in spreadsheets.
+  usage_reason: 推断：该代理把职位筛选、求职信改写和进度记录合并为一次动作，减少逐条阅读与重复写作的步骤，适合同时投递大量岗位的求职者；但投递质量与平台限制尚无公开反馈。
+  usage_reason_en: 'Inference: the agent combines role filtering, cover-letter tailoring, and progress
+    tracking into one action, cutting repeated reading and writing for seekers applying to many roles;
+    application quality and platform limits lack public feedback.'

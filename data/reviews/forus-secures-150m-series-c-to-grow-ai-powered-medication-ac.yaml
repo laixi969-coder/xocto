@@ -1,0 +1,42 @@
+- id: req-initial-forus-secures-150m-series-c-to-grow-ai-powered-medication-ac-2026-12-25
+  project_slug: forus-secures-150m-series-c-to-grow-ai-powered-medication-ac
+  level: initial
+  reviewed_at: '2026-09-10T05:14:03Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决处方药获取与配药协调需求，痛点是流程分散、人工核对多，旧做法是患者和药房电话协调。
+    evidence_ids:
+    - ev-ab93549b633ce182
+  - gate: consensus
+    status: insufficient
+    reason: 1.5 亿美元 C 轮融资说明资本关注，但没有公开采用规模或患者、药房使用反馈。
+    evidence_ids:
+    - ev-ab93549b633ce182
+  - gate: model
+    status: insufficient
+    reason: 融资规模不能证明付费路径；买方可能是药房、支付方或患者，但公开材料未说明收费方式。
+    evidence_ids:
+    - ev-ab93549b633ce182
+  - gate: truth
+    status: insufficient
+    reason: 用药获取涉及医疗安全与合规，材料未提供 AI 具体动作、人工复核边界或交付结果。
+    evidence_ids:
+    - ev-ab93549b633ce182
+  next_validation: 收集 Forus 官方产品页或客户案例，核验其 AI 在用药获取流程中的具体动作、人工复核边界与收费方式。
+  market: ''
+  job: 患者或药房工作人员在获取处方药时，需要处理用药可及性与配药流程，完成药品获取。
+  job_en: Patients or pharmacy staff need to handle medication access and dispensing workflows to obtain
+    prescription drugs.
+  pain: 处方药获取涉及资格、库存、保险与配药协调，流程分散会增加患者等待和药房人工负担。
+  pain_en: Prescription drug access involves eligibility, inventory, insurance, and dispensing coordination;
+    fragmented steps increase patient wait times and pharmacy manual burden.
+  current_alternative: 患者通常自行联系药房、保险公司或医生，药房则依赖人工电话与系统核对完成配药。
+  current_alternative_en: Patients typically contact pharmacies, insurers, or doctors themselves, while
+    pharmacies rely on manual calls and system checks to complete dispensing.
+  usage_reason: 推断：Forus 若用 AI 自动核对用药资格与配药信息，可减少患者和药房在电话与系统间来回确认的步骤；需要处理复杂处方药获取流程的患者或药房会在人工协调成本高时选择它。
+  usage_reason_en: 'Inference: if Forus uses AI to automatically verify medication eligibility and dispensing
+    information, it can reduce back-and-forth calls and system checks for patients and pharmacies; patients
+    or pharmacies handling complex prescription access would choose it when manual coordination is costly.'

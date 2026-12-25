@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pUmFyeVpycUdB
 summary: 23 AI agent examples for real-world projects Hostinger
 first_seen: '2026-12-02T17:29:11Z'
 last_seen: '2026-12-25T02:42:25Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

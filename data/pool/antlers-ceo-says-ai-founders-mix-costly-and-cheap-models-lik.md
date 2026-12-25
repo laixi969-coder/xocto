@@ -22,7 +22,7 @@ summary: Antler’s CEO says AI founders mix costly and cheap models like a ‘B
   H&M’ Fortune
 first_seen: '2026-12-25T02:42:25Z'
 last_seen: '2026-12-25T02:42:25Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

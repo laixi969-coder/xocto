@@ -21,7 +21,7 @@ canonical_url: https://github.com/pg83/str
 summary: fast, Z3-verified x86-64 string library in a custom SIMD DSL
 first_seen: '2026-12-25T02:35:33Z'
 last_seen: '2026-12-25T02:35:33Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

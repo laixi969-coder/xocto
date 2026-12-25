@@ -1,0 +1,42 @@
+- id: req-initial-clips-collect-2026-12-25
+  project_slug: clips-collect
+  level: initial
+  reviewed_at: '2026-12-25T02:35:33Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决吉他学习者跟练时找不到当前和弦的需求，痛点是反复暂停与另查谱面打断练习，旧做法是凭听感辨认或对照静态谱。
+    evidence_ids:
+    - ev-3362e3148c264fb9
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品一句话说明，没有用户评价、使用规模或客户案例，无法判断是否有人持续使用。
+    evidence_ids:
+    - ev-3362e3148c264fb9
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与付费方式；判断上可能来自吉他教师或课程方的订阅或按视频收费，但这是推断。
+    evidence_ids:
+    - ev-3362e3148c264fb9
+  - gate: truth
+    status: insufficient
+    reason: 和弦识别准确度、同步精度和输出形式均未公开，交付能否稳定发生尚不明确。
+    evidence_ids:
+    - ev-3362e3148c264fb9
+  next_validation: 查找该产品的官方定价页或演示视频，核验和弦识别准确度与同步精度。
+  market: ''
+  job: 吉他学习者观看教学或演奏视频时，需要知道每个时刻弹的是哪个和弦，以便跟练。
+  job_en: A guitar learner watching a tutorial or performance video needs to know which chord is played
+    at each moment in order to follow along.
+  pain: 视频里没有和弦提示，学习者要反复暂停、凭听感辨认或另查谱面，跟练被打断。
+  pain_en: Videos carry no chord cues, so learners repeatedly pause, identify chords by ear or look up
+    charts elsewhere, breaking the practice flow.
+  current_alternative: 暂停视频后凭听感辨认和弦，或另找静态和弦谱对照。
+  current_alternative_en: Pausing the video to identify chords by ear, or consulting a separate static
+    chord chart.
+  usage_reason: 推断：它把和弦图直接对齐到视频时间轴，学习者不必暂停和另查谱面即可跟练，因此吉他教学视频的观看者和制作者会在需要同步提示时选择它。
+  usage_reason_en: 'Inference: it aligns chord diagrams to the video timeline so learners can follow along
+    without pausing or consulting a separate chart, so viewers and makers of guitar tutorial videos would
+    choose it when they need synced cues.'

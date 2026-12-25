@@ -1,0 +1,45 @@
+- id: req-initial-ollama-ollama-v04026-2026-12-25
+  project_slug: ollama-ollama-v04026
+  level: initial
+  reviewed_at: '2026-12-25T02:35:37Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者在本地运行开源模型并接入编码代理的需求，痛点是工具调用报错、缓存丢失和安装失败导致环境不可用，属于具体工作流中的刚性障碍。
+    evidence_ids:
+    - ev-e28cf5a1a6ccf2d2
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有版本更新说明和少量反应数，没有可归因到该版本的使用规模或采用变化，无法判断共识强度。
+    evidence_ids:
+    - ev-e28cf5a1a6ccf2d2
+  - gate: model
+    status: insufficient
+    reason: 开源项目本身没有披露定价或付费路径；可能的收入来自企业私有部署与支持服务，这是推断而非已验证事实。
+    evidence_ids:
+    - ev-e28cf5a1a6ccf2d2
+  - gate: truth
+    status: supported
+    reason: 版本说明列出具体修复项，交付物是可运行的本地推理服务，承诺可核对；但缺少独立复现与长期使用证据。
+    evidence_ids:
+    - ev-e28cf5a1a6ccf2d2
+  next_validation: 收集 Ollama 官方文档或发布说明中关于企业私有部署与商业支持的页面，以核验其付费路径。
+  market: ''
+  job: 开发者在本地或私有环境运行开源模型，并通过 OpenAI 兼容接口接入 Claude Code 等编码代理，完成代码生成与工具调用任务。
+  job_en: Developers run open-source models locally or in private environments and connect them through
+    an OpenAI-compatible API to coding agents such as Claude Code for code generation and tool-calling
+    tasks.
+  pain: 本地模型接入编码代理时，工具调用参数为空会报错、编辑回复后提示缓存丢失导致重复计算、长回复流式输出慢，安装脚本失败还会让环境直接不可用。
+  pain_en: When local models are connected to coding agents, empty tool-call arguments cause errors, prompt
+    cache loss after editing a reply forces recomputation, long streaming responses are slow, and a failing
+    install script leaves the environment unusable.
+  current_alternative: 开发者自行用 llama.cpp、vLLM 等推理框架搭建服务并手写兼容层，或直接调用云端模型 API 绕过本地部署。
+  current_alternative_en: Developers build services themselves on inference frameworks such as llama.cpp
+    or vLLM with hand-written compatibility layers, or call cloud model APIs directly to avoid local deployment.
+  usage_reason: 相较自行搭建推理服务，Ollama 用一条命令启动模型并直接提供 OpenAI 兼容接口，本次版本又修复了工具调用报错和缓存丢失，减少开发者排查兼容性问题与重复推理的负担；推断有数据合规要求、需要本地跑编码代理的团队会因此选择它。
+  usage_reason_en: 'Compared with building an inference service by hand, Ollama starts a model with one
+    command and exposes an OpenAI-compatible API directly; this release also fixes tool-call errors and
+    cache loss, reducing compatibility debugging and repeated inference. Inference: teams with data-compliance
+    needs that run coding agents locally would choose it for this reason.'

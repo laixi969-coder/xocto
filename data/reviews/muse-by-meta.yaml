@@ -1182,3 +1182,48 @@
     user authorization, users avoid one app switch and repeated input; however, users will choose it for
     financial tasks only when the connector clearly shows permission scope, confirmation steps, and revocable
     records.'
+- id: req-initial-muse-by-meta-2026-12-25
+  project_slug: muse-by-meta
+  level: initial
+  reviewed_at: '2026-12-25T02:42:25Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决用户在账户查询与交易中跨应用手动操作、复制信息的负担，助手从给建议变为可执行动作，痛点具体且交付可核对。
+    evidence_ids:
+    - ev-bec9725afa68d43e
+  - gate: consensus
+    status: insufficient
+    reason: 目前仅有 Coinbase 单方上线连接器的公告，缺少用户采用、使用频率或第三方接入数量的公开证据。
+    evidence_ids:
+    - ev-bec9725afa68d43e
+  - gate: model
+    status: insufficient
+    reason: 公开材料未披露 Muse 的定价、连接器收费方式或 Coinbase 与 Meta 之间的分成安排，买方与付费路径不明。
+    evidence_ids:
+    - ev-bec9725afa68d43e
+  - gate: truth
+    status: insufficient
+    reason: 金融账户操作涉及权限边界、交易确认与安全责任，公开材料未说明人工确认环节与失败处理，交付确定性未核验。
+    evidence_ids:
+    - ev-bec9725afa68d43e
+  next_validation: 收集 Coinbase 或 Meta 官方关于 Muse 连接器的权限说明与交易确认流程文档，确认可执行动作范围与人工确认环节。
+  market: ''
+  job: 个人用户在需要查看或操作 Coinbase 账户时，让 Muse 通过连接器读取账户信息并执行交易相关动作；在跨应用处理日常事务时，让 Muse 调用已接入的第三方服务完成操作。
+  job_en: Individual users asking Muse to read Coinbase account information and perform trading-related
+    actions via the connector, and having Muse call connected third-party services to complete everyday
+    tasks across apps.
+  pain: 用户需要在多个应用间切换、手动复制信息并逐步操作，才能完成一次账户查询或交易动作；助手若不能直接调用服务，就仍停留在给建议而非办事。
+  pain_en: Users must switch between apps, copy information manually and take step-by-step actions to
+    complete an account query or trade; an assistant that cannot call services stays at giving advice
+    rather than doing the work.
+  current_alternative: 用户目前直接在 Coinbase 应用内手动操作，或把问题复制给通用聊天助手获取说明后再自行执行。
+  current_alternative_en: Users currently operate manually inside the Coinbase app, or paste questions
+    into a general chat assistant for guidance and then execute the steps themselves.
+  usage_reason: 推断：相较手动切换应用并逐步操作，连接器让 Muse 直接读取账户信息并触发动作，减少复制信息与重复点击的步骤；对希望用一句话完成查询或交易的用户有吸引力，但权限与确认机制是否可靠决定其是否被采用。
+  usage_reason_en: 'Inference: compared with switching apps and acting step by step, the connector lets
+    Muse read account information and trigger actions directly, cutting copy-paste and repeated clicks;
+    attractive to users who want a query or trade done in one sentence, but adoption depends on whether
+    permissions and confirmation are reliable.'

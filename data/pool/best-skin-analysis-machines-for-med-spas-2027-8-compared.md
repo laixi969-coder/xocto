@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiogFBVV95cUxQNDJmTm9pUmJ2
 summary: 'Best Skin Analysis Machines for Med Spas (2027): 8 Compared www.perfectcorp.com'
 first_seen: '2026-12-25T02:42:25Z'
 last_seen: '2026-12-25T02:42:25Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

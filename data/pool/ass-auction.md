@@ -21,7 +21,7 @@ canonical_url: https://producthunt.com/products/ass-auction
 summary: Brands outbid each other to put their logo on my ass
 first_seen: '2026-09-08T08:30:13Z'
 last_seen: '2026-09-10T05:13:24Z'
-status: pending_filter
+status: rejected
 sources:
 - producthunt
 sightings:

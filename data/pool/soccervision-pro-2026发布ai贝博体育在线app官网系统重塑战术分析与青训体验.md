@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Mc1ZNWmRheUxz
 summary: SoccerVision Pro 2026发布：AI贝博体育在线APP官网系统重塑战术分析与青训体验 体坛
 first_seen: '2026-09-08T13:28:18Z'
 last_seen: '2026-09-10T05:14:03Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

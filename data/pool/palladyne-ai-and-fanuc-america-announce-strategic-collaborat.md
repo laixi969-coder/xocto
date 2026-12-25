@@ -1,6 +1,6 @@
 ---
 slug: palladyne-ai-and-fanuc-america-announce-strategic-collaborat
-name: Palladyne AI and FANUC America Announce Strategic Collaboration to Advance Intelligent Robotic Automation
+name: Palladyne AI
 builder: ''
 category: ''
 summary_zh: ''
@@ -22,7 +22,7 @@ summary: Palladyne AI and FANUC America Announce Strategic Collaboration to Adva
   Automation Business Wire
 first_seen: '2026-09-08T11:00:00Z'
 last_seen: '2026-09-10T05:14:03Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -33,7 +33,7 @@ sightings:
   kind: news
 ---
 
-# Palladyne AI and FANUC America Announce Strategic Collaboration to Advance Intelligent Robotic Automation
+# Palladyne AI
 
 Palladyne AI and FANUC America Announce Strategic Collaboration to Advance Intelligent Robotic Automation Business Wire
 

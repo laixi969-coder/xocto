@@ -1,0 +1,42 @@
+- id: req-initial-things-app-adds-support-for-chatgpt-and-ai-assistant-claude-2026-12-25
+  project_slug: things-app-adds-support-for-chatgpt-and-ai-assistant-claude
+  level: initial
+  reviewed_at: '2026-12-25T02:42:25Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决把零散事项拆成任务并录入清单的需求，痛点是手工逐条录入重复且易漏；具体交互仍待核验。
+    evidence_ids:
+    - ev-874c5fb667d2b098
+  - gate: consensus
+    status: insufficient
+    reason: 仅有测试版发布报道，没有用户反馈或采用数据说明该集成是否被实际使用。
+    evidence_ids:
+    - ev-874c5fb667d2b098
+  - gate: model
+    status: insufficient
+    reason: Things 为付费应用，但材料未披露该集成是否单独收费或包含在现有订阅中。
+    evidence_ids:
+    - ev-874c5fb667d2b098
+  - gate: truth
+    status: insufficient
+    reason: 助手写入任务后是否需要人工确认、出错如何处理，材料均未说明。
+    evidence_ids:
+    - ev-874c5fb667d2b098
+  next_validation: Things 官方发布说明或帮助文档中关于 ChatGPT/Claude 集成的操作流程与确认机制。
+  market: ''
+  job: 个人用户在整理待办事项时，把零散的任务描述交给助手拆解并写入 Things，形成可执行的任务清单。
+  job_en: Individual users hand scattered task descriptions to an assistant while organizing to-dos, then
+    write the results into Things as an actionable task list.
+  pain: 把会议记录、邮件或聊天里的零散事项手工拆成任务并逐条录入，重复且容易遗漏。
+  pain_en: Manually breaking scattered items from notes, emails or chats into tasks and entering them
+    one by one is repetitive and error-prone.
+  current_alternative: 用户目前手工在 Things 中新建任务，或先在其他聊天工具里让助手整理再复制粘贴。
+  current_alternative_en: Users currently create tasks by hand in Things, or ask an assistant in another
+    chat tool to organize them and then copy-paste.
+  usage_reason: 推断：助手直接接收任务描述并写入 Things，省去在聊天工具与任务应用之间复制粘贴和逐条录入的步骤，因此频繁整理待办的个人用户会在录入环节选择它。
+  usage_reason_en: 'Inference: the assistant receives task descriptions and writes them into Things, removing
+    copy-paste and one-by-one entry between a chat tool and the task app, so individuals who frequently
+    organize to-dos would choose it at the capture step.'

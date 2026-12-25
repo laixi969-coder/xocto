@@ -1,0 +1,42 @@
+- id: req-initial-blooddb-2026-12-25
+  project_slug: blooddb
+  level: initial
+  reviewed_at: '2026-12-25T02:35:37Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决代理记忆和本地数据难以回滚、对比与合并的痛点，旧做法是手工备份或复制文件，结构上成立。
+    evidence_ids:
+    - ev-bc21636cb89d9cbc
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 76 个星标和 5 个分叉，缺少用户反馈或客户案例，无法判断开发者是否持续采用。
+    evidence_ids:
+    - ev-bc21636cb89d9cbc
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露付费路径或商业主体，买方可能是开发团队或企业，但尚无定价或采购证据。
+    evidence_ids:
+    - ev-bc21636cb89d9cbc
+  - gate: truth
+    status: insufficient
+    reason: 单文件版本化与合并能否在真实代理记忆规模下确定性交付，缺少文档、实测或 issue 证据。
+    evidence_ids:
+    - ev-bc21636cb89d9cbc
+  next_validation: 收集 BloodDB 仓库的 README、issue 或 discussion，核验分支合并与向量检索在真实代理记忆数据上的可复现实测。
+  market: ''
+  job: 开发者在调试 AI 代理时，需要回滚或对比代理记忆与本地数据的不同版本，并合并并行修改。
+  job_en: Developers debugging AI agents need to roll back or compare versions of agent memory and local
+    data and merge parallel edits.
+  pain: 代理记忆和本地数据一旦被修改就难以追溯，回滚和并行修改合并通常靠手工备份或复制文件，容易丢失状态。
+  pain_en: Once agent memory and local data are modified they are hard to trace, and rollbacks and merges
+    of parallel edits usually rely on manual backups or file copies, which easily lose state.
+  current_alternative: 手工复制文件、导出数据库快照，或依赖通用版本控制工具管理二进制数据。
+  current_alternative_en: Manual file copies, exported database snapshots, or general version control
+    tools managing binary data.
+  usage_reason: 推断：BloodDB 把分支、三方合并和向量检索放进单文件数据库，开发者可直接对比和合并代理记忆版本，减少手工备份与重建索引的步骤，因此需要审计和回滚代理状态的团队会尝试它。
+  usage_reason_en: 'Inference: BloodDB puts branches, three-way merge and vector search into a single-file
+    database, letting developers directly compare and merge agent memory versions and reducing manual
+    backup and index-rebuild steps, so teams needing to audit and roll back agent state would try it.'

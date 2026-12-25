@@ -1,0 +1,43 @@
+- id: req-initial-walk-in-skill-2026-12-25
+  project_slug: walk-in-skill
+  level: initial
+  reviewed_at: '2026-12-25T02:35:37Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决营销或产品团队制作可交互落地页时依赖模板和前端排期的问题，交付物是可浏览页面，价值结构成立。
+    evidence_ids:
+    - ev-e81cf52045a35728
+  - gate: consensus
+    status: insufficient
+    reason: 公开材料只有技能说明、六个示例和仓库关注度，没有用户反馈或客户案例说明页面是否被实际采用。
+    evidence_ids:
+    - ev-e81cf52045a35728
+  - gate: model
+    status: insufficient
+    reason: 技能免费且开源，未披露谁为页面交付付费；可能的买方是营销团队或独立站卖家，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-e81cf52045a35728
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明生成页面的可访问性、性能、维护和人工确认边界，交付确定性尚不清楚。
+    evidence_ids:
+    - ev-e81cf52045a35728
+  next_validation: 收集 Walk-In Skill 仓库的 issue、讨论或示例站点公开页面，核对生成页面的可访问性、性能与人工修改记录。
+  market: ''
+  job: 营销或产品团队在需要制作可交互落地页时，把页面目标交给编码代理，生成可进入浏览的网站并人工检查。
+  job_en: Marketing or product teams hand page goals to a coding agent to generate an explorable landing
+    page, then review it manually.
+  pain: 传统建站需要在模板、设计工具和开发之间来回切换，交互页面往往还要排开发资源；从需求到可浏览页面存在等待和返工。
+  pain_en: Traditional site building requires switching among templates, design tools and developers,
+    and interactive pages often wait for engineering resources; getting from brief to browsable page involves
+    waiting and rework.
+  current_alternative: 使用模板建站工具、设计稿加前端开发，或让编码代理从零写页面。
+  current_alternative_en: Template site builders, design mockups plus front-end development, or asking
+    a coding agent to write pages from scratch.
+  usage_reason: 推断：它把页面构建提示词和可交互示例直接交给编码代理，减少从零描述页面结构和交互的步骤，适合没有前端排期的小团队先做出可检查的页面。
+  usage_reason_en: 'Inference: it hands page-building prompts and interactive examples directly to coding
+    agents, reducing the step of describing page structure and interaction from scratch, which suits small
+    teams without front-end scheduling who need a reviewable page first.'

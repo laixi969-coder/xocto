@@ -33,7 +33,7 @@ summary: 'Last August, Louis Hyman, a professor of history at Johns Hopkins Univ
   a convenient ploy'
 first_seen: '2026-12-25T02:36:00Z'
 last_seen: '2026-12-25T02:36:00Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

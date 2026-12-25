@@ -1,0 +1,41 @@
+- id: req-initial-alma-2026-12-25
+  project_slug: alma
+  level: initial
+  reviewed_at: '2026-12-25T02:35:37Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多设备查看和管理 AI 代理会话的需求，痛点具体，交付是跨平台图形客户端。
+    evidence_ids:
+    - ev-cd2034f432038e46
+  - gate: consensus
+    status: insufficient
+    reason: 仓库有1689个星标，说明关注度较高，但没有用户反馈或采用案例证明开发者已持续使用。
+    evidence_ids:
+    - ev-cd2034f432038e46
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露商业版本、定价或付费路径，买方和收费模式尚不明确。
+    evidence_ids:
+    - ev-cd2034f432038e46
+  - gate: truth
+    status: insufficient
+    reason: 材料未展示任务编排、权限控制、结果交付和人工确认边界，交付确定性仍待核验。
+    evidence_ids:
+    - ev-cd2034f432038e46
+  next_validation: 收集仓库 README 和 issue 讨论中的跨平台会话管理示例、权限说明与用户反馈，核验客户端能否稳定交付可操作的代理会话结果。
+  market: ''
+  job: 开发者在多个设备上运行和查看 AI 代理任务时，通过 alma 客户端连接 herdr，以管理代理会话和结果。
+  job_en: Developers running and reviewing AI agent tasks across devices connect to herdr through the
+    alma client to manage agent sessions and results.
+  pain: AI 代理任务分散在不同终端和设备上，开发者需要切换环境查看状态和结果，容易丢失会话上下文。
+  pain_en: AI agent tasks are scattered across terminals and devices, so developers switch environments
+    to check status and results and can lose session context.
+  current_alternative: 开发者通常直接在终端、浏览器标签或各平台原生工具中分别查看代理会话。
+  current_alternative_en: Developers typically check agent sessions separately in terminals, browser tabs,
+    or platform-native tools.
+  usage_reason: 推断：它把 herdr 的代理会话集中到跨平台图形客户端，减少在终端和设备间切换查看的步骤，因此多设备开发者会尝试。
+  usage_reason_en: 'Inference: it centralizes herdr agent sessions in a cross-platform GUI client, reducing
+    switching among terminals and devices to check them, so multi-device developers may try it.'

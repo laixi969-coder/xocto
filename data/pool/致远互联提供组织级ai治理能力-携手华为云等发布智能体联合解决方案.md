@@ -1,6 +1,6 @@
 ---
 slug: 致远互联提供组织级ai治理能力-携手华为云等发布智能体联合解决方案
-name: 致远互联提供组织级AI治理能力 携手华为云等发布智能体联合解决方案
+name: 致远互联
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LS0RQN2xZMVJ4
 summary: 致远互联提供组织级AI治理能力 携手华为云等发布智能体联合解决方案 东方财富
 first_seen: '2026-12-25T02:42:25Z'
 last_seen: '2026-12-25T02:42:25Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# 致远互联提供组织级AI治理能力 携手华为云等发布智能体联合解决方案
+# 致远互联
 
 致远互联提供组织级AI治理能力 携手华为云等发布智能体联合解决方案 东方财富
 

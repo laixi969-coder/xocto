@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMidkFVX3lxTFB3U0RRLTRkNGRO
 summary: 从“看起来很惊喜”到“好用” 看医疗AI如何跨越“最后一公里” 数字中国建设峰会
 first_seen: '2026-12-25T02:42:25Z'
 last_seen: '2026-12-25T02:42:25Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

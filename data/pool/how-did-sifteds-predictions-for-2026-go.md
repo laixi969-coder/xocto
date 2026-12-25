@@ -21,7 +21,7 @@ canonical_url: https://sifted.eu/articles/european-tech-predictions-for-2026-rev
 summary: ''
 first_seen: '2026-12-25T02:36:00Z'
 last_seen: '2026-12-25T02:36:00Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

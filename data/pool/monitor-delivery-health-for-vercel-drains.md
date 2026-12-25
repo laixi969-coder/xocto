@@ -1,6 +1,6 @@
 ---
 slug: monitor-delivery-health-for-vercel-drains
-name: Monitor delivery health for Vercel Drains
+name: Vercel Drains
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://vercel.com/changelog/monitor-delivery-health-for-vercel-d
 summary: ''
 first_seen: '2026-12-25T02:36:00Z'
 last_seen: '2026-12-25T02:36:00Z'
-status: pending_filter
+status: rejected
 sources:
 - officialfeeds
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# Monitor delivery health for Vercel Drains
+# Vercel Drains
 
 _（源没给简介）_
 

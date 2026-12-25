@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiSEFVX3lxTE1aT05vdnYySTZK
 summary: AI支付时代重新争夺用户入口，工行试水“支付隔离卡”，能带来哪些收益？ 财联社
 first_seen: '2026-12-25T02:42:25Z'
 last_seen: '2026-12-25T02:42:25Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiU0FVX3lxTE1FRHVvUlB2QU05
 summary: 澳门新银河app官方下载网址正式发布：面向行业场景的AI基础设施新范式- 体坛网_体坛+ 体坛
 first_seen: '2026-09-08T11:48:51Z'
 last_seen: '2026-09-10T05:14:03Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -1,11 +1,15 @@
 ---
 slug: palo-alto-networks-to-acquire-terra-security-to-tackle-ai-se
-name: Palo Alto Networks to acquire Terra Security to tackle AI security threats
+name: Palo Alto Networks
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: 2026年12月23日，Palo Alto Networks 宣布收购 Terra Security，并称该交易将帮助组织在 AI 攻击者利用安全漏洞之前完成修补。这是安全厂商通过并购补齐
+  AI 威胁应对能力的行业整合事件，不是独立产品发布。
 inspiration: ''
-summary_en: ''
+summary_en: On December 23, 2026, Palo Alto Networks announced it would acquire Terra Security, saying
+  the deal will help organizations patch security flaws before AI attackers can exploit them. This is
+  a security-vendor consolidation event aimed at adding AI-threat response capability, not an independent
+  product launch.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -22,7 +26,7 @@ summary: Palo Alto Networks said the purchase will help organizations patch secu
   can exploit them.
 first_seen: '2026-12-25T02:36:00Z'
 last_seen: '2026-12-25T02:36:00Z'
-status: pending_filter
+status: market_context
 sources:
 - marketfeeds
 sightings:
@@ -33,7 +37,7 @@ sightings:
   kind: news
 ---
 
-# Palo Alto Networks to acquire Terra Security to tackle AI security threats
+# Palo Alto Networks
 
 Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.
 

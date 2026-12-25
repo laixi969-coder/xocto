@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMieEFVX3lxTE5kcDdicVByOWxL
 summary: AI家电破解生活真实痛点 柏林IFA展上长虹向世界输出中国方案 新浪财经
 first_seen: '2026-09-08T08:04:00Z'
 last_seen: '2026-09-10T05:14:03Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

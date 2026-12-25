@@ -1,0 +1,44 @@
+- id: req-initial-the-death-of-human-code-review-greptile-ceo-daksh-gupta-2026-12-25
+  project_slug: the-death-of-human-code-review-greptile-ceo-daksh-gupta
+  level: initial
+  reviewed_at: '2026-12-25T02:36:00Z'
+  verdict: true_demand
+  signal_level: 需求信号明确
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决合并前代码缺陷检查的需求，痛点是人工审查慢且漏检、审查器误报会被代理放大；客户自行搭出审查—修复—复查闭环，说明旧流程确有负担。
+    evidence_ids:
+    - ev-e7ab3ef39ccc5afa
+  - gate: consensus
+    status: supported
+    reason: 访谈披露 2024 年底审查机器人已占 API 用量大部分，且客户主动把审查器接回编码代理，显示场景已被真实采用；但缺少留存与复购数据。
+    evidence_ids:
+    - ev-e7ab3ef39ccc5afa
+  - gate: model
+    status: insufficient
+    reason: 材料未披露定价、计费方式或买方结构，只能判断开发团队是使用者，付费路径与按什么计价仍未知。
+    evidence_ids:
+    - ev-e7ab3ef39ccc5afa
+  - gate: truth
+    status: insufficient
+    reason: CEO 自述审查器可能出错、是否放行取决于是否涉及计费逻辑，说明人工边界存在；但缺少误报率、漏检率等可核对交付结果。
+    evidence_ids:
+    - ev-e7ab3ef39ccc5afa
+  next_validation: 收集 Greptile 官方定价页或客户案例，确认其计费方式与审查结果的误报、漏检等可核对指标。
+  market: ''
+  job: 开发团队在合并 PR 前，需要有人逐行检查代码差异是否引入缺陷，尤其是涉及计费等高风险逻辑的改动。
+  job_en: Before merging a PR, development teams need someone to check code diffs line by line for introduced
+    defects, especially in high-risk logic such as billing.
+  pain: 人工审查慢且容易漏掉缺陷；而审查器若误报，编码代理会照单全收地改写本来正确的代码，误报成本被放大。
+  pain_en: Human review is slow and misses defects; when a reviewer false-positives, coding agents dutifully
+    rewrite working code, amplifying the cost of false alarms.
+  current_alternative: 由同事人工审阅 PR，或依赖编码代理自带的检查；访谈显示客户此前已自行把 Greptile 接回编码代理搭出闭环。
+  current_alternative_en: Colleagues reviewing PRs manually, or relying on coding agents' built-in checks;
+    the interview shows customers had already wired Greptile back into coding agents themselves to build
+    the loop.
+  usage_reason: 相较人工逐行审阅，Greptile 直接读取 diff 并标出缺陷，再由代理推送修复并复查，省去人工发现与转述缺陷的环节；推断对误报敏感、改动涉及计费逻辑的团队会在合并前选择它。
+  usage_reason_en: Compared with manual line-by-line review, Greptile reads the diff and flags defects,
+    then an agent pushes a fix and it rechecks, removing the step of a human spotting and relaying defects;
+    inferred that teams sensitive to false positives and touching billing logic would choose it before
+    merge.

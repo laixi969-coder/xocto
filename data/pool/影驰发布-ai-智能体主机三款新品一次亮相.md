@@ -1,6 +1,6 @@
 ---
 slug: 影驰发布-ai-智能体主机三款新品一次亮相
-name: 影驰发布 AI 智能体主机，三款新品一次亮相！
+name: 影驰 AI 智能体主机
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiZkFVX3lxTE85V1p0WVZkZ05F
 summary: 影驰发布 AI 智能体主机，三款新品一次亮相！ 三易生活
 first_seen: '2026-12-25T02:42:25Z'
 last_seen: '2026-12-25T02:42:25Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# 影驰发布 AI 智能体主机，三款新品一次亮相！
+# 影驰 AI 智能体主机
 
 影驰发布 AI 智能体主机，三款新品一次亮相！ 三易生活
 

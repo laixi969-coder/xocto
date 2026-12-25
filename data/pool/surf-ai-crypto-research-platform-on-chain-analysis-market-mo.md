@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMilgFBVV95cUxQTzBWd3FMY1Q3
 summary: Surf AI – Crypto Research Platform, On-Chain Analysis & Market Monitoring Quasa.io
 first_seen: '2026-12-25T02:42:25Z'
 last_seen: '2026-12-25T02:42:25Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

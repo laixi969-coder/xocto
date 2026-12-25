@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiUkFVX3lxTFB3ZmpZYmlQc251
 summary: 把实验室“搬”进考古现场：Anyty（艾尼提）产品全面赋能文博考古发展建设 www.icloudnews.net
 first_seen: '2026-12-25T02:42:25Z'
 last_seen: '2026-12-25T02:42:25Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

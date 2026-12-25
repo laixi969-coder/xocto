@@ -28,7 +28,7 @@ summary: 'When Claude Code launched in February 2025, Claude wrote a low single-
   , boris-cherny , ai , llms , ai-assisted-programming'
 first_seen: '2026-12-25T02:36:00Z'
 last_seen: '2026-12-25T02:36:00Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

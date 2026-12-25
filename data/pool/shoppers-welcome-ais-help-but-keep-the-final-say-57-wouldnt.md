@@ -1,12 +1,14 @@
 ---
 slug: shoppers-welcome-ais-help-but-keep-the-final-say-57-wouldnt
-name: 'Shoppers Welcome AI’s Help but Keep the Final Say: 57% Wouldn''t Let It Spend Without Approval,
-  Remesh Study Finds'
+name: Remesh
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: Remesh 于 2026 年 12 月发布的研究显示，57% 的购物者不会允许 AI 未经批准就进行消费。该结果说明消费者对 AI 代理自主执行交易仍持保留态度，AI 购物与代理支付类应用在采用上需要保留人工确认环节，交付设计需以审批机制为前提。
 inspiration: ''
-summary_en: ''
+summary_en: A Remesh study published in December 2026 found that 57% of shoppers would not let AI spend
+  without approval. The finding indicates consumers remain cautious about AI agents executing transactions
+  autonomously, so AI shopping and agentic payment applications need human confirmation in their adoption
+  and delivery design.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -23,7 +25,7 @@ summary: 'Shoppers Welcome AI’s Help but Keep the Final Say: 57% Wouldn''t Let
   Remesh Study Finds Palm Beach Daily News'
 first_seen: '2026-12-25T02:42:25Z'
 last_seen: '2026-12-25T02:42:25Z'
-status: pending_filter
+status: market_context
 sources:
 - newssearch
 sightings:
@@ -34,7 +36,7 @@ sightings:
   kind: news
 ---
 
-# Shoppers Welcome AI’s Help but Keep the Final Say: 57% Wouldn't Let It Spend Without Approval, Remesh Study Finds
+# Remesh
 
 Shoppers Welcome AI’s Help but Keep the Final Say: 57% Wouldn't Let It Spend Without Approval, Remesh Study Finds Palm Beach Daily News
 

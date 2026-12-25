@@ -21,7 +21,7 @@ canonical_url: https://news.ycombinator.com/item?id=51028081
 summary: How are you staying sane with Agentic coding?
 first_seen: '2026-12-24T02:39:24Z'
 last_seen: '2026-12-25T02:35:33Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

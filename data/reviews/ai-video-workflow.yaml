@@ -1,0 +1,42 @@
+- id: req-initial-ai-video-workflow-2026-12-25
+  project_slug: ai-video-workflow
+  level: initial
+  reviewed_at: '2026-12-25T02:35:37Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决视频项目启动时反复向 AI 助手交代背景和制作要求的需求，痛点具体，交付物是结构化项目包。
+    evidence_ids:
+    - ev-fa88aca0c85b802f
+  - gate: consensus
+    status: insufficient
+    reason: 仓库有84个星标，说明有一定关注，但没有用户反馈或采用案例证明创作者已持续使用。
+    evidence_ids:
+    - ev-fa88aca0c85b802f
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露付费路径或商业交付方式，买方和收费模式尚不明确。
+    evidence_ids:
+    - ev-fa88aca0c85b802f
+  - gate: truth
+    status: insufficient
+    reason: 材料只说明生成项目包，未展示实际视频制作流程、输出质量或人工确认边界。
+    evidence_ids:
+    - ev-fa88aca0c85b802f
+  next_validation: 收集仓库 README 中的完整工作流示例、输出样例和 issue 讨论，核验项目包能否稳定转化为可执行的视频制作步骤。
+  market: ''
+  job: 独立视频创作者或小型内容团队在启动新视频项目时，把脚本、分镜和制作要求整理成项目包交给 AI 助手，以推进前期策划。
+  job_en: Independent video creators or small content teams package scripts, storyboards, and production
+    requirements for an AI assistant when starting a new video project, to advance pre-production planning.
+  pain: 视频前期策划需要在多个对话和文档间反复交代项目背景、风格和约束，容易遗漏或重复输入。
+  pain_en: Video pre-production requires restating project context, style, and constraints across chats
+    and documents, which is easy to omit or repeat.
+  current_alternative: 创作者通常手动编写提示词、复制粘贴项目说明，或把资料分散放在笔记和聊天记录中。
+  current_alternative_en: Creators typically write prompts by hand, copy and paste project briefs, or
+    keep materials scattered across notes and chat history.
+  usage_reason: 推断：它把项目背景、脚本和制作要求一次整理成可移植的项目包，减少每次向助手重复交代需求的步骤，因此需要频繁启动新项目的创作者会尝试。
+  usage_reason_en: 'Inference: it assembles project context, scripts, and production requirements into
+    one portable package, reducing the need to restate the brief to an assistant each time, so creators
+    who frequently start new projects may try it.'

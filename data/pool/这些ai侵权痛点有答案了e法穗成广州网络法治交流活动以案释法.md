@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiigFBVV95cUxNbzRmbGpGV043
 summary: 这些AI侵权痛点有答案了！“E法穗成”广州网络法治交流活动以案释法 广州日报新花城
 first_seen: '2026-12-25T02:42:25Z'
 last_seen: '2026-12-25T02:42:25Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

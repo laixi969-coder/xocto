@@ -21,7 +21,7 @@ canonical_url: https://xda-developers.com/google-rushed-replace-cryptographic-si
 summary: Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning
 first_seen: '2026-12-06T03:15:58Z'
 last_seen: '2026-12-25T02:35:33Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

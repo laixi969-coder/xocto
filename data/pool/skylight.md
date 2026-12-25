@@ -21,7 +21,7 @@ canonical_url: https://producthunt.com/products/skylight-5
 summary: The best open source dynamic island for Windows, Mac & Linux
 first_seen: '2026-12-25T02:35:33Z'
 last_seen: '2026-12-25T02:35:33Z'
-status: pending_filter
+status: rejected
 sources:
 - producthunt
 sightings:

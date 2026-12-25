@@ -21,7 +21,7 @@ canonical_url: https://semafor.com/article/12/23/2026/open-source-ai-backers-are
 summary: Open-source AI backers are organizing for a Washington fight
 first_seen: '2026-12-25T02:35:33Z'
 last_seen: '2026-12-25T02:35:33Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

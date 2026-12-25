@@ -1,0 +1,42 @@
+- id: req-initial-alderson-2026-12-25
+  project_slug: alderson
+  level: initial
+  reviewed_at: '2026-12-25T02:35:37Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 AI 代理和云服务多来源遥测的安全检测需求，痛点具体，交付是流式异常识别。
+    evidence_ids:
+    - ev-a106f2167ff50838
+  - gate: consensus
+    status: insufficient
+    reason: 仓库有158个星标，说明有开发者关注，但没有部署案例或用户反馈证明安全团队已采用。
+    evidence_ids:
+    - ev-a106f2167ff50838
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露商业版本、定价或付费路径，买方和收费模式尚不明确。
+    evidence_ids:
+    - ev-a106f2167ff50838
+  - gate: truth
+    status: insufficient
+    reason: 材料未展示检测规则、误报处理、告警交付和人工处置边界，交付确定性仍待核验。
+    evidence_ids:
+    - ev-a106f2167ff50838
+  next_validation: 收集仓库 README 和部署文档中的检测规则、告警输出与人工处置说明，核验边车能否稳定交付可操作的安全结果。
+  market: ''
+  job: 安全工程师或平台团队在部署 AI 代理和云服务时，把 Envoy、CloudTrail、主机及代理遥测送入自托管边车，以识别异常行为。
+  job_en: Security engineers or platform teams feed Envoy, CloudTrail, host, and agent telemetry into
+    a self-hosted sidecar when deploying AI agents and cloud services, to identify anomalous behavior.
+  pain: AI 代理和云服务产生多来源遥测，安全团队需要及时检测异常，同时避免把敏感数据外发给第三方。
+  pain_en: AI agents and cloud services generate multi-source telemetry, and security teams need timely
+    anomaly detection without sending sensitive data to third parties.
+  current_alternative: 团队通常依赖云厂商日志服务、通用 SIEM 或自建规则脚本，跨来源关联和本地部署需要额外集成。
+  current_alternative_en: Teams typically rely on cloud logging services, general SIEM tools, or custom
+    rule scripts, requiring extra integration for cross-source correlation and local deployment.
+  usage_reason: 推断：它把多来源遥测的流式检测放在自托管边车中，减少把数据外发和拼接多个日志工具的步骤，因此对数据驻留有要求的安全团队会尝试。
+  usage_reason_en: 'Inference: it places streaming detection for multi-source telemetry in a self-hosted
+    sidecar, reducing data egress and the need to stitch together multiple logging tools, so security
+    teams with data-residency requirements may try it.'

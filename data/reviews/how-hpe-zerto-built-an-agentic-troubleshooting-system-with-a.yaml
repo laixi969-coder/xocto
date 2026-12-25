@@ -1,0 +1,42 @@
+- id: req-initial-how-hpe-zerto-built-an-agentic-troubleshooting-system-with-a-2026-12-25
+  project_slug: how-hpe-zerto-built-an-agentic-troubleshooting-system-with-a
+  level: initial
+  reviewed_at: '2026-09-10T05:13:54Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决灾备故障时跨系统定位根因的需求，痛点在于实时数据分散、依赖资深工程师手工比对，不采用则排障慢且易漏线索。
+    evidence_ids:
+    - ev-2c1b50e8b9e339fe
+  - gate: consensus
+    status: insufficient
+    reason: 仅有厂商技术博客介绍架构与部署方式，没有客户采用规模、使用反馈或持续使用证据。
+    evidence_ids:
+    - ev-2c1b50e8b9e339fe
+  - gate: model
+    status: insufficient
+    reason: 材料未说明该系统是否对外售卖、如何计价或由谁付费，目前看是 HPE Zerto 自建能力。
+    evidence_ids:
+    - ev-2c1b50e8b9e339fe
+  - gate: truth
+    status: insufficient
+    reason: 未披露排障准确率、人工确认边界或安全约束，交付确定性无法核对。
+    evidence_ids:
+    - ev-2c1b50e8b9e339fe
+  next_validation: 查找 HPE Zerto 官方产品页或发布说明，确认该智能体排障能力是否作为可购买功能对外提供及其定价方式。
+  market: ''
+  job: 灾难恢复运维工程师在故障或演练期间，面对实时灾备数据与日志，需要定位根因并决定恢复动作。
+  job_en: DR operations engineers diagnosing root causes and deciding recovery actions from live DR data
+    and logs during incidents or drills.
+  pain: 灾备数据分散且实时变化，排障依赖资深工程师跨系统手工比对，定位慢且容易漏掉关联线索。
+  pain_en: DR data is scattered and changes in real time; diagnosis relies on senior engineers manually
+    cross-checking systems, which is slow and misses correlated clues.
+  current_alternative: 工程师手工查日志、翻文档、跨系统比对，或依赖厂商支持工单。
+  current_alternative_en: Engineers manually read logs, consult documentation, cross-check systems, or
+    open vendor support tickets.
+  usage_reason: 推断：智能体直接在本地实时灾备数据上分工检索并汇总线索，减少工程师逐系统翻查和人工关联的步骤，因此对数据不能出域、排障人手紧张的灾备团队更有吸引力。
+  usage_reason_en: 'Inference: agents retrieve and consolidate clues directly over live on-premises DR
+    data, cutting the manual cross-system lookup and correlation steps, which appeals to DR teams with
+    strict data-residency rules and thin staffing.'

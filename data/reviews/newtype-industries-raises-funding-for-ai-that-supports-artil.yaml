@@ -1,0 +1,42 @@
+- id: req-initial-newtype-industries-raises-funding-for-ai-that-supports-artil-2026-12-25
+  project_slug: newtype-industries-raises-funding-for-ai-that-supports-artil
+  level: initial
+  reviewed_at: '2026-12-25T02:42:25Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决炮兵指挥官在时间压力下核算火力参数、形成射击方案的问题，旧做法是人工查表与参谋复核。
+    evidence_ids:
+    - ev-cb8d71f14576ef82
+  - gate: consensus
+    status: insufficient
+    reason: 仅有融资报道，没有军方采用、试点或部署信息，无法判断是否进入实际指挥流程。
+    evidence_ids:
+    - ev-cb8d71f14576ef82
+  - gate: model
+    status: insufficient
+    reason: 买方应为军方采购，但材料未披露合同、金额或采购路径，融资不等于收入。
+    evidence_ids:
+    - ev-cb8d71f14576ef82
+  - gate: truth
+    status: insufficient
+    reason: 未说明方案准确性验证、人工否决机制与安全边界，交付确定性无法核对。
+    evidence_ids:
+    - ev-cb8d71f14576ef82
+  next_validation: NewType Industries 官网或国防采购公告中关于试点部署、合同金额与系统验证方式的公开信息。
+  market: ''
+  job: 炮兵指挥官在火力任务规划时，处理目标、弹药与射程数据，形成可执行的射击方案。
+  job_en: Artillery commanders process target, ammunition and range data during fire-mission planning
+    to produce an executable firing solution.
+  pain: 火力计算涉及多组参数且时间压力大，人工核算慢且易出错，错误代价高。
+  pain_en: Fire calculation involves many parameters under time pressure; manual computation is slow and
+    error-prone, and mistakes are costly.
+  current_alternative: 人工查表与计算、既有火控软件，或由参谋人员反复核对。
+  current_alternative_en: Manual tables and calculation, existing fire-control software, or repeated checks
+    by staff officers.
+  usage_reason: 推断：相较人工查表核算，系统直接给出候选射击方案，减少逐项计算与复核的步骤；在时间紧迫的火力任务中，指挥官更可能采用。
+  usage_reason_en: 'Inference: compared with manual table lookup, the system directly proposes candidate
+    firing solutions, cutting step-by-step calculation and rechecking; commanders under time pressure
+    are more likely to adopt it.'

@@ -1,6 +1,6 @@
 ---
 slug: nitro-v3-on-vercel
-name: Nitro v3 on Vercel
+name: Nitro v3
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://vercel.com/blog/nitro-v3-on-vercel
 summary: ''
 first_seen: '2026-12-25T02:36:00Z'
 last_seen: '2026-12-25T02:36:00Z'
-status: pending_filter
+status: rejected
 sources:
 - officialfeeds
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# Nitro v3 on Vercel
+# Nitro v3
 
 _（源没给简介）_
 

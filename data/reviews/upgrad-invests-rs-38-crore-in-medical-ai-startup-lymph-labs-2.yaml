@@ -1,0 +1,41 @@
+- id: req-initial-upgrad-invests-rs-38-crore-in-medical-ai-startup-lymph-labs-2-2026-12-25
+  project_slug: upgrad-invests-rs-38-crore-in-medical-ai-startup-lymph-labs-2
+  level: initial
+  reviewed_at: '2026-12-25T02:42:25Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 仅知其为医疗 AI 初创公司，未说明解决什么临床任务与痛点，价值关无法判断。
+    evidence_ids:
+    - ev-b94d359fa1dfaa5c
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：价值关证据不足，且仅有融资报道，无采用或客户信息。
+    evidence_ids:
+    - ev-b94d359fa1dfaa5c
+  - gate: model
+    status: insufficient
+    reason: 未进入：价值关证据不足；买方可能是医院或诊所，但材料未说明。
+    evidence_ids:
+    - ev-b94d359fa1dfaa5c
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值关证据不足；医疗场景的监管与人工边界均未披露。
+    evidence_ids:
+    - ev-b94d359fa1dfaa5c
+  next_validation: Lymph Labs 官网或产品页，说明其临床使用场景、输入材料与输出结果。
+  market: ''
+  job: 临床医生在评估患者淋巴相关检查结果时，借助 Lymph Labs 的工具整理影像或检验材料，形成辅助判断的参考。
+  job_en: Clinicians reviewing lymph-related test results use Lymph Labs' tool to organize imaging or
+    lab materials into a reference for their assessment.
+  pain: 材料未说明淋巴相关检查判读的具体痛点，仅能推断影像或检验结果的人工判读可能耗时。
+  pain_en: The material does not state the specific pain in reading lymph-related tests; it can only be
+    inferred that manual reading of imaging or lab results may be time-consuming.
+  current_alternative: 材料未披露现有替代方式，可能为医生人工判读或既有影像系统。
+  current_alternative_en: The material does not disclose current alternatives, which may be manual reading
+    by doctors or existing imaging systems.
+  usage_reason: 材料未说明产品如何减少判读步骤或改善结果，无法判断医生为何会选择它。
+  usage_reason_en: The material does not explain how the product reduces reading steps or improves outcomes,
+    so why doctors would choose it cannot be judged.

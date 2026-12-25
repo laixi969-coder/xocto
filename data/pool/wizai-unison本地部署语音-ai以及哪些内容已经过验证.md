@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeEYwNFFrTjN6
 summary: WIZ.AI Unison：本地部署语音 AI，以及哪些内容已经过验证 OrcaRouter
 first_seen: '2026-12-25T02:42:25Z'
 last_seen: '2026-12-25T02:42:25Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

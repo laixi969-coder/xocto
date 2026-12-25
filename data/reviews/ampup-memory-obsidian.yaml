@@ -1,0 +1,42 @@
+- id: req-initial-ampup-memory-obsidian-2026-12-25
+  project_slug: ampup-memory-obsidian
+  level: initial
+  reviewed_at: '2026-12-25T02:35:33Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它试图解决 Obsidian 第二大脑静态化的问题，但材料未说明 AI 具体接收什么、执行什么动作、交付什么结果。
+    evidence_ids:
+    - ev-e2aa45904b096be1
+  - gate: consensus
+    status: insufficient
+    reason: 社区讨论只有5个积分、0条评论，没有用户反馈或采用案例。
+    evidence_ids:
+    - ev-e2aa45904b096be1
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露付费路径或商业交付方式，买方和收费模式尚不明确。
+    evidence_ids:
+    - ev-e2aa45904b096be1
+  - gate: truth
+    status: insufficient
+    reason: 材料未展示具体工作流、输出质量和人工确认边界，交付确定性无法判断。
+    evidence_ids:
+    - ev-e2aa45904b096be1
+  next_validation: 收集仓库 README 中的具体工作流、输入输出示例和 issue 讨论，核验它如何整理和调用 Obsidian 笔记。
+  market: ''
+  job: 知识工作者在 Obsidian 中积累笔记后，使用 ampup-memory-obsidian 整理和调用第二大脑内容，以完成检索或回顾。
+  job_en: Knowledge workers who have accumulated notes in Obsidian use ampup-memory-obsidian to organize
+    and retrieve second-brain content for search or review.
+  pain: Obsidian 笔记积累后容易变成静态笔记本，用户需要手动整理和查找，难以直接调用已有内容。
+  pain_en: Obsidian notes can become a static notebook, requiring manual organizing and searching and
+    making accumulated content hard to call up directly.
+  current_alternative: 用户通常依赖 Obsidian 搜索、标签、双链或手动整理文件夹来查找笔记。
+  current_alternative_en: Users typically rely on Obsidian search, tags, backlinks, or manual folder organization
+    to find notes.
+  usage_reason: 推断：如果它能自动整理和调用笔记，可减少手动搜索和整理步骤；但现有材料未说明具体动作和交付，尚不能确认用户为何选择它。
+  usage_reason_en: 'Inference: if it automatically organizes and retrieves notes, it could reduce manual
+    searching and organizing; however, the material does not describe the concrete actions or deliverable,
+    so why users would choose it cannot yet be confirmed.'

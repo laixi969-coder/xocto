@@ -21,7 +21,7 @@ canonical_url: https://gpumart.com/listings
 summary: Is the booming of 2nd hand GPU market a sign that AI demand is stalling?
 first_seen: '2026-12-24T02:39:24Z'
 last_seen: '2026-12-25T02:35:33Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

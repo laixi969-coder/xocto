@@ -21,7 +21,7 @@ canonical_url: https://megachef.ai
 summary: Share Your AI Projects
 first_seen: '2026-12-25T02:35:33Z'
 last_seen: '2026-12-25T02:35:33Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

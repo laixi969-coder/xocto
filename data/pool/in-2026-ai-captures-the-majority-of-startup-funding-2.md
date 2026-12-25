@@ -1,11 +1,13 @@
 ---
 slug: in-2026-ai-captures-the-majority-of-startup-funding-2
-name: In 2026, AI Captures the Majority of Startup Funding
+name: 2026 年 AI 初创融资占比
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: 2026 年 AI 初创企业获得初创融资总额的多数份额，资本进一步向 AI 领域集中；这意味着非 AI 初创的融资竞争加剧，而 AI 应用公司的资金供给相对充裕（推断）。
 inspiration: ''
-summary_en: ''
+summary_en: In 2026, AI startups captured the majority of total startup funding, concentrating capital
+  further in AI; this implies intensified funding competition for non-AI startups and relatively ample
+  capital for AI application companies (inference).
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -21,7 +23,7 @@ canonical_url: https://news.google.com/rss/articles/CBMijgFBVV95cUxPX2YwRkF1clE1
 summary: In 2026, AI Captures the Majority of Startup Funding Brief IA
 first_seen: '2026-12-25T02:42:25Z'
 last_seen: '2026-12-25T02:42:25Z'
-status: pending_filter
+status: market_context
 sources:
 - newssearch
 sightings:
@@ -32,7 +34,7 @@ sightings:
   kind: news
 ---
 
-# In 2026, AI Captures the Majority of Startup Funding
+# 2026 年 AI 初创融资占比
 
 In 2026, AI Captures the Majority of Startup Funding Brief IA
 

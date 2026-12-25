@@ -1,11 +1,13 @@
 ---
 slug: from-six-months-to-one-week-how-greenway-health-redesigned-i
-name: 'From Six Months to One Week: How Greenway Health Redesigned Its Entire SDLC Around AI'
+name: Greenway Health
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: Greenway Health 于 2026 年 12 月披露围绕 AI 重构软件开发生命周期，将交付周期从六个月缩短到一周；这是医疗 IT 企业的内部开发流程变化，不是独立产品发布。
 inspiration: ''
-summary_en: ''
+summary_en: In December 2026, Greenway Health disclosed redesigning its software development lifecycle
+  around AI, shortening delivery from six months to one week; this is an internal development process
+  change at a healthcare IT company, not an independent product launch.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -22,7 +24,7 @@ summary: 'From Six Months to One Week: How Greenway Health Redesigned Its Entire
   IT Today'
 first_seen: '2026-12-25T02:42:25Z'
 last_seen: '2026-12-25T02:42:25Z'
-status: pending_filter
+status: market_context
 sources:
 - newssearch
 sightings:
@@ -33,7 +35,7 @@ sightings:
   kind: news
 ---
 
-# From Six Months to One Week: How Greenway Health Redesigned Its Entire SDLC Around AI
+# Greenway Health
 
 From Six Months to One Week: How Greenway Health Redesigned Its Entire SDLC Around AI Healthcare IT Today
 

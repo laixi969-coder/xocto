@@ -84,3 +84,48 @@
   usage_reason_en: The public material does not explain what specific action Perplexity for Engineering
     takes on engineering materials compared with general Perplexity or general search, or which step of
     burden it reduces, so it cannot explain why engineers would choose it.
+- id: req-initial-perplexity-for-engineering-2026-12-25
+  project_slug: perplexity-for-engineering
+  level: initial
+  reviewed_at: '2026-12-25T02:35:33Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决工程师排查问题、查阅资料时检索与整理信息的需求，痛点在于资料分散且需人工比对；但工程专用流程尚未披露。
+    evidence_ids:
+    - ev-2fd325a7ee379dbf
+    - ev-09917a9bd43a4728
+  - gate: consensus
+    status: insufficient
+    reason: 社区讨论显示一定关注，但没有工程团队采用、重复使用或客户案例证据，无法判断场景共识。
+    evidence_ids:
+    - ev-09917a9bd43a4728
+  - gate: model
+    status: insufficient
+    reason: 未披露工程版定价、计费方式或买方，无法判断付费路径；Perplexity 已有通用订阅，但工程版是否单独收费未知。
+    evidence_ids:
+    - ev-2d6ac4f8829b15ad
+    - ev-09917a9bd43a4728
+  - gate: truth
+    status: insufficient
+    reason: 工程版页面未提供具体功能、交付物或人工确认边界，无法核验其能否稳定产出可复核的技术判断。
+    evidence_ids:
+    - ev-09917a9bd43a4728
+  next_validation: 收集 Perplexity for Engineering 官方页面的功能说明、定价或客户案例，确认其与通用 Perplexity 的工程工作流差异。
+  market: ''
+  job: 工程师在排查技术问题或查阅工程资料时，需要检索并整理相关信息，以形成可用的技术判断。
+  job_en: Engineers troubleshooting technical issues or reviewing engineering materials need to search
+    and organize information to form usable technical judgments.
+  pain: 工程资料分散在文档、论坛和代码库中，人工检索后还要筛选、比对和整理，才能得到可复核的结论。
+  pain_en: Engineering materials are scattered across documentation, forums, and code repositories; after
+    manual search, engineers still must filter, compare, and organize them into reviewable conclusions.
+  current_alternative: 工程师通常用通用搜索引擎、内部文档搜索和聊天助手分别查找，再手工汇总。
+  current_alternative_en: Engineers typically search general web engines, internal documentation search,
+    and chat assistants separately, then compile results by hand.
+  usage_reason: 推断：若 Perplexity for Engineering 能把检索、来源引用和整理合并到一次问答中，工程师可少做跨工具复制与汇总；但候选材料未说明其与通用 Perplexity
+    的具体差异，选择理由尚不充分。
+  usage_reason_en: 'Inference: if Perplexity for Engineering combines search, source citations, and organization
+    in one query, engineers could reduce cross-tool copying and compilation; however, the candidate material
+    does not explain how it differs from general Perplexity, so the reason to choose it is not yet sufficient.'

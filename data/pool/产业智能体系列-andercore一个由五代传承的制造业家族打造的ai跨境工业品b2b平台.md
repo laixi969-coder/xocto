@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mM2RCREhUZ2JZ
 summary: 产业智能体系列 | Andercore：一个由五代传承的制造业家族打造的AI跨境工业品B2B平台 亿邦动力网
 first_seen: '2026-12-25T02:42:25Z'
 last_seen: '2026-12-25T02:42:25Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

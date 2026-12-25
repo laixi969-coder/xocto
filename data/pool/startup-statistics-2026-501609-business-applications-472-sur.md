@@ -23,7 +23,7 @@ summary: 'Startup Statistics 2026: 501,609 Business Applications, 47.2% Survival
   Funding SQ Magazine'
 first_seen: '2026-12-25T02:42:25Z'
 last_seen: '2026-12-25T02:42:25Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -1,6 +1,6 @@
 ---
 slug: odyssey-adds-new-models-to-ai-one-ai-one-milled-putter-lineu
-name: Odyssey adds new models to Ai-One, Ai-One Milled putter lineups
+name: Odyssey Ai-One
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMilAFBVV95cUxNbklRSElLODZJ
 summary: Odyssey adds new models to Ai-One, Ai-One Milled putter lineups golfwrx.com
 first_seen: '2026-09-08T14:34:24Z'
 last_seen: '2026-09-10T05:14:03Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# Odyssey adds new models to Ai-One, Ai-One Milled putter lineups
+# Odyssey Ai-One
 
 Odyssey adds new models to Ai-One, Ai-One Milled putter lineups golfwrx.com
 

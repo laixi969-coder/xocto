@@ -1,0 +1,42 @@
+- id: req-initial-roblox-build-2026-12-25
+  project_slug: roblox-build
+  level: initial
+  reviewed_at: '2026-12-25T02:35:33Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决非程序员在手机上把游戏想法变成可玩原型的需求，痛点是从想法到可运行作品的技术门槛高，旧做法是学 Studio 或外包。
+    evidence_ids:
+    - ev-97a73da8c635144d
+  - gate: consensus
+    status: insufficient
+    reason: 仅有官方发布描述，缺少用户评价、使用量或社区讨论，无法判断非程序员是否真的把它当作创作入口。
+    evidence_ids:
+    - ev-97a73da8c635144d
+  - gate: model
+    status: insufficient
+    reason: 未披露定价或收费方式；推断可能通过 Roblox 平台内的虚拟商品或订阅变现，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-97a73da8c635144d
+  - gate: truth
+    status: insufficient
+    reason: 生成游戏的可玩性、可编辑程度和发布链路未说明，交付是否稳定可核对仍缺证据。
+    evidence_ids:
+    - ev-97a73da8c635144d
+  next_validation: 收集 Roblox 官方关于 Roblox Build 的发布说明或帮助文档，核验生成范围、可编辑性与发布流程。
+  market: ''
+  job: 想在手机上做一款小游戏的普通用户或教师，用一句话描述玩法，拿到可直接运行的游戏原型。
+  job_en: Ordinary users or teachers who want to make a mini-game on a phone describe gameplay in one
+    sentence and receive a directly runnable game prototype.
+  pain: 过去做 Roblox 游戏需要学习 Studio 和脚本，非程序员在手机上几乎无法起步，想法到可玩原型之间隔着很高的技术门槛。
+  pain_en: Making a Roblox game previously required learning Studio and scripting; non-programmers could
+    barely start on a phone, with a high technical barrier between an idea and a playable prototype.
+  current_alternative: 自己学 Roblox Studio 写脚本、找开发者外包，或使用通用聊天助手生成代码再手动搭建。
+  current_alternative_en: Learning Roblox Studio and scripting, hiring a developer, or using a general
+    chatbot to generate code and assembling it manually.
+  usage_reason: 推断：相比学 Studio 或外包，用户只需描述玩法即可在手机端直接得到可运行游戏，省去搭建场景和写脚本的步骤，因此不会编程但想快速验证玩法的人会尝试。
+  usage_reason_en: 'Inference: compared with learning Studio or outsourcing, users only describe gameplay
+    and directly get a runnable game on a phone, skipping scene building and scripting, so non-coders
+    wanting to quickly test an idea would try it.'

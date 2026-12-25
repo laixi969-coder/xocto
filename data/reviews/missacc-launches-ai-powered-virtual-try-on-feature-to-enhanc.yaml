@@ -1,0 +1,42 @@
+- id: req-initial-missacc-launches-ai-powered-virtual-try-on-feature-to-enhanc-2026-12-25
+  project_slug: missacc-launches-ai-powered-virtual-try-on-feature-to-enhanc
+  level: initial
+  reviewed_at: '2026-12-25T02:42:25Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决线上礼服买家无法预判上身效果、买错代价高的问题，旧替代是看模特图、多买多退或到店试穿。
+    evidence_ids:
+    - ev-7d9e586cfb242769
+  - gate: consensus
+    status: insufficient
+    reason: 仅有发布消息，没有试穿使用量、转化或买家反馈，无法判断用户是否真的在结账前使用。
+    evidence_ids:
+    - ev-7d9e586cfb242769
+  - gate: model
+    status: insufficient
+    reason: 材料未说明该功能是自营收入项还是引流工具，也未披露定价或按次收费方式。
+    evidence_ids:
+    - ev-7d9e586cfb242769
+  - gate: truth
+    status: insufficient
+    reason: 未说明生成效果与实物的一致性、失败处理及退货责任边界，交付确定性无法核对。
+    evidence_ids:
+    - ev-7d9e586cfb242769
+  next_validation: Missacc 官网虚拟试穿页面的使用说明与定价，或公开的试穿转化、退货率数据。
+  market: ''
+  job: 线上礼服买家在结账前，用自己的照片对候选礼服做试穿，判断版型、长度和上身观感是否合适。
+  job_en: Online dress shoppers try candidate dresses on their own photos before checkout to judge fit,
+    length and overall appearance.
+  pain: 礼服单价高、版型差异大，仅凭模特图和尺码表难以判断上身效果，买错后退换成本高。
+  pain_en: Formal dresses are expensive and vary in cut; model photos and size charts make it hard to
+    judge fit, and a wrong purchase is costly to return.
+  current_alternative: 看模特图与买家秀、对照尺码表、下单多件再退货，或到线下门店试穿。
+  current_alternative_en: Studying model photos and buyer reviews, checking size charts, ordering several
+    sizes and returning extras, or trying on in physical stores.
+  usage_reason: 推断：相较反复下单退货，试穿图让买家在下单前直接看到本人穿上的效果，减少一次到店或一次退货；高单价礼服买家在犹豫尺码时更可能选择它。
+  usage_reason_en: 'Inference: compared with ordering and returning repeatedly, a try-on image lets buyers
+    see the dress on themselves before ordering, saving a store visit or a return; high-ticket dress buyers
+    hesitating over size are more likely to use it.'

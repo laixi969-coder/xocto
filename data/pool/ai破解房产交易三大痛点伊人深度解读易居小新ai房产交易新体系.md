@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMijAFBVV95cUxOcGhqaDIzZkRm
 summary: AI破解房产交易三大痛点！伊人深度解读“易居小新”AI房产交易新体系 Sohu
 first_seen: '2026-09-08T10:11:00Z'
 last_seen: '2026-09-10T05:14:03Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

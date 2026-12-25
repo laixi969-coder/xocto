@@ -22,7 +22,7 @@ summary: These AI agents strayed so far off task that they ended up with a polya
   but I can't help but delight in their prioritization of art and companionship over work and capital.
 first_seen: '2026-12-25T02:36:00Z'
 last_seen: '2026-12-25T02:36:00Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

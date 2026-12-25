@@ -1,0 +1,42 @@
+- id: req-initial-21st-2026-12-25
+  project_slug: 21st
+  level: initial
+  reviewed_at: '2026-12-25T02:35:33Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 只有一句定位，未说明代理生成界面时的具体失败点、现有绕过方式与不采用的后果，需求与痛点尚无法还原。
+    evidence_ids:
+    - ev-8092c7b87744538c
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：价值关证据不足，且无任何采用、评价或场景信号可判断共识。
+    evidence_ids:
+    - ev-8092c7b87744538c
+  - gate: model
+    status: insufficient
+    reason: 未进入：价值关证据不足，材料未披露定价、买方或收费方式。
+    evidence_ids:
+    - ev-8092c7b87744538c
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值关证据不足，无法判断交付是否确定发生及人工确认边界。
+    evidence_ids:
+    - ev-8092c7b87744538c
+  next_validation: 收集 21st 官方产品页或文档，确认它接收的设计规范材料、对编码代理执行的具体动作与最终交付物。
+  market: ''
+  job: 前端工程师让编码代理生成界面时，需要把团队设计规范与组件偏好传给代理，并核对产出是否符合规范。
+  job_en: Front-end engineers need to pass team design standards and component preferences to a coding
+    agent when it generates UI, then check whether the output conforms.
+  pain: 公开材料只有一句定位，未说明代理生成界面时具体哪里出错、用户现在如何绕过，痛点强度无法从材料判断。
+  pain_en: The public material is a single positioning line and does not say where agent-generated UI
+    actually fails or how users work around it, so pain intensity cannot be judged from the material.
+  current_alternative: 材料未提及现有替代方式；按常见做法推断，团队可能靠提示词、设计文档或人工审查来约束代理产出，但这不是候选披露的事实。
+  current_alternative_en: The material names no current alternative; by common practice, teams may rely
+    on prompts, design docs, or manual review to constrain agent output, but this is not a fact disclosed
+    by the candidate.
+  usage_reason: 无法判断：材料未说明产品通过什么具体动作减少哪一步负担，因此不能给出选择理由。
+  usage_reason_en: 'Cannot be judged: the material does not state what concrete action reduces which step
+    of burden, so no reason to choose it can be given.'

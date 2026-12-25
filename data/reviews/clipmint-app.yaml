@@ -1,0 +1,41 @@
+- id: req-initial-clipmint-app-2026-12-25
+  project_slug: clipmint-app
+  level: initial
+  reviewed_at: '2026-12-25T02:35:37Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决长视频切成带字幕竖版短片的需求，痛点是逐段手工裁切与加字幕耗时且需剪辑技能，旧做法是人工剪辑或付费切条服务。
+    evidence_ids:
+    - ev-7569a64309c3c2f9
+  - gate: consensus
+    status: insufficient
+    reason: 仅有开源仓库的关注与分叉数，缺少用户评价或客户案例说明谁在实际使用，关注度不能证明持续采用。
+    evidence_ids:
+    - ev-7569a64309c3c2f9
+  - gate: model
+    status: insufficient
+    reason: 开源免费，未披露付费路径；判断上可能来自内容团队订阅或按成片收费，但这是推断而非已验证事实。
+    evidence_ids:
+    - ev-7569a64309c3c2f9
+  - gate: truth
+    status: insufficient
+    reason: 片段挑选质量、字幕准确度和导出规格未公开核验，交付是否稳定尚不明确。
+    evidence_ids:
+    - ev-7569a64309c3c2f9
+  next_validation: 收集该开源仓库的 issue 与讨论，查看用户对片段挑选质量、字幕准确度和导出规格的实际反馈。
+  market: ''
+  job: 播客、访谈或课程的主理人拿到一段长录像后，需要挑出可传播的片段并做成带字幕的竖版短片发布到社交平台。
+  job_en: A podcast, interview or course owner takes a long recording and must pick shareable moments
+    and produce captioned vertical clips for social platforms.
+  pain: 手工在剪辑软件里逐段定位、裁切、加字幕和改画幅，一段长视频往往要花数小时，且需要剪辑技能。
+  pain_en: Manually locating, cutting, captioning and reframing each segment in an editing suite can take
+    hours per long video and requires editing skill.
+  current_alternative: 人工剪辑软件逐段处理，或使用付费的自动切条服务。
+  current_alternative_en: Manual editing software segment by segment, or paid automatic clipping services.
+  usage_reason: 推断：它把定位片段、加字幕和改竖版画幅合并为一次输入长视频后的自动输出，省去逐段手工裁切与字幕录入，因此没有剪辑人手的播客和课程主理人会在需要批量产出短片时选择它。
+  usage_reason_en: 'Inference: it merges segment selection, captioning and vertical reframing into one
+    automatic output from a single long-video input, removing manual cutting and caption entry, so podcast
+    and course owners without editing staff would choose it when they need clips in volume.'

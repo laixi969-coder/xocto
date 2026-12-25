@@ -1,0 +1,43 @@
+- id: req-initial-cli-2-2026-12-25
+  project_slug: cli-2
+  level: initial
+  reviewed_at: '2026-12-25T02:35:37Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决批量生成媒体素材时网页逐个操作、难以接入脚本和代理的痛点，旧做法是手工下载或自写接口脚本。
+    evidence_ids:
+    - ev-002b8b9914c30018
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 64 个星标和 13 个分叉，缺少用户反馈或客户案例，无法判断创作者是否持续使用。
+    evidence_ids:
+    - ev-002b8b9914c30018
+  - gate: model
+    status: insufficient
+    reason: 未披露 CLI 的定价或调用计费方式，买方可能是内容团队或开发者，但付费路径尚无公开证据。
+    evidence_ids:
+    - ev-002b8b9914c30018
+  - gate: truth
+    status: insufficient
+    reason: 生成结果的版权、审核和人工确认边界未说明，批量生成的确定性交付仍缺少文档或实测。
+    evidence_ids:
+    - ev-002b8b9914c30018
+  next_validation: 收集 ImagineArt CLI 官方文档或定价页，核验生成调用计费方式、输出授权与人工审核边界。
+  market: ''
+  job: 内容创作者在终端或编码代理中批量生成图像、视频和音乐素材，并把结果接入现有制作流程。
+  job_en: Content creators batch-generate image, video and music assets from the terminal or a coding
+    agent and feed the results into existing production workflows.
+  pain: 批量生成媒体素材通常要在网页界面逐个操作或手工下载，难以接入脚本和代理工作流，重复劳动多。
+  pain_en: Batch-generating media assets usually requires operating a web interface item by item or downloading
+    manually, making it hard to integrate into scripts and agent workflows and creating repetitive work.
+  current_alternative: 在网页生成工具中逐个生成并下载，或自行编写调用生成接口的脚本。
+  current_alternative_en: Generating and downloading one by one in web generation tools, or writing custom
+    scripts that call generation APIs.
+  usage_reason: 推断：ImagineArt CLI 把图像、视频和音乐生成封装成终端命令并提供一键 MCP 配置，创作者可在现有脚本或编码代理中直接触发批量生成，减少网页逐个操作和手工下载的步骤，因此需要批量素材的团队会尝试它。
+  usage_reason_en: 'Inference: ImagineArt CLI wraps image, video and music generation into terminal commands
+    and provides one-command MCP setup, letting creators trigger batch generation directly from existing
+    scripts or coding agents and reducing item-by-item web operations and manual downloads, so teams needing
+    batch assets would try it.'

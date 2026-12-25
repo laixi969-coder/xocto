@@ -1,6 +1,6 @@
 ---
 slug: lg-uplus-launches-in-car-ai-assistant
-name: LG Uplus Launches In-Car AI Assistant
+name: LG Uplus
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UajRyTHR5akgz
 summary: LG Uplus Launches In-Car AI Assistant www.thelec.net
 first_seen: '2026-12-25T02:42:25Z'
 last_seen: '2026-12-25T02:42:25Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# LG Uplus Launches In-Car AI Assistant
+# LG Uplus
 
 LG Uplus Launches In-Car AI Assistant www.thelec.net
 

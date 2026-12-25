@@ -1,0 +1,42 @@
+- id: req-initial-mcp-hub-2026-12-25
+  project_slug: mcp-hub
+  level: initial
+  reviewed_at: '2026-12-25T02:35:37Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多 AI 客户端下 MCP 服务器配置分散、工具清单需逐个核对的痛点，任务具体。
+    evidence_ids:
+    - ev-f2bb3a7822ebf513
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星数，无用户反馈或使用记录，无法判断是否形成采用共识。
+    evidence_ids:
+    - ev-f2bb3a7822ebf513
+  - gate: model
+    status: insufficient
+    reason: 开源项目，未见付费路径或商业模式的公开说明。
+    evidence_ids:
+    - ev-f2bb3a7822ebf513
+  - gate: truth
+    status: insufficient
+    reason: 未核验其与各 AI 客户端自带配置界面的差异，也未确认工具管理的确定性交付。
+    evidence_ids:
+    - ev-f2bb3a7822ebf513
+  next_validation: 收集该仓库的 issue 与讨论，确认用户实际反馈的多客户端配置与工具管理场景。
+  market: ''
+  job: 开发者在本地同时使用多个 AI 客户端时，处理多个 MCP 服务器的连接与工具清单，完成统一管理。
+  job_en: Developers using multiple AI clients locally handle connections and tool listings for several
+    MCP servers to manage them in one place.
+  pain: 每个 AI 客户端各自配置 MCP 服务器，工具清单分散，切换客户端时需重复配置和核对。
+  pain_en: Each AI client configures MCP servers separately, tool lists are scattered, and switching clients
+    requires repeated configuration and checking.
+  current_alternative: 在每个 AI 客户端里分别手工编辑配置文件，逐个核对已连接的工具。
+  current_alternative_en: Manually editing config files in each AI client separately and checking connected
+    tools one by one.
+  usage_reason: 推断：相较逐个客户端改配置，它在一个窗口里集中连接服务器并展示工具清单，减少重复配置与切换核对，适合同时用多个 AI 客户端的本地开发者。
+  usage_reason_en: 'Inference: compared with editing config in each client, it connects servers and shows
+    tool lists in one window, reducing repeated configuration and cross-client checking for local developers
+    using several AI clients.'

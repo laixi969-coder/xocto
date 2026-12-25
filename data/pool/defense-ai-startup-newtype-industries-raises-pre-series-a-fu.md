@@ -1,6 +1,6 @@
 ---
 slug: defense-ai-startup-newtype-industries-raises-pre-series-a-fu
-name: Defense AI Startup Newtype Industries Raises Pre-Series A Funding
+name: Newtype Industries
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiogFBVV95cUxQUUZFRTdhMDcz
 summary: Defense AI Startup Newtype Industries Raises Pre-Series A Funding Seoul Economic Daily
 first_seen: '2026-12-25T02:42:25Z'
 last_seen: '2026-12-25T02:42:25Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# Defense AI Startup Newtype Industries Raises Pre-Series A Funding
+# Newtype Industries
 
 Defense AI Startup Newtype Industries Raises Pre-Series A Funding Seoul Economic Daily
 

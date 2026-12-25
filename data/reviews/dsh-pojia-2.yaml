@@ -1,0 +1,42 @@
+- id: req-initial-dsh-pojia-2-2026-12-25
+  project_slug: dsh-pojia-2
+  level: initial
+  reviewed_at: '2026-12-25T02:35:37Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决提示词切换后失效、出错难恢复的具体痛点，回滚和诊断对应可核对结果。
+    evidence_ids:
+    - ev-6a5268911cb1f905
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星标和自测声明，缺少用户反馈或重复使用证据，无法判断是否形成稳定采用。
+    evidence_ids:
+    - ev-6a5268911cb1f905
+  - gate: model
+    status: insufficient
+    reason: 项目免费开源，未披露付费路径或商业交付方式；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-6a5268911cb1f905
+  - gate: truth
+    status: insufficient
+    reason: 自测通过不等于真实环境可确定性回滚，缺少部署文档和可复现实测。
+    evidence_ids:
+    - ev-6a5268911cb1f905
+  next_validation: 收集仓库 issue、讨论或发布说明中的真实使用反馈与回滚实测记录。
+  market: ''
+  job: 使用 DSH 的开发者或提示词维护者在切换模式、排查提示词失效时，管理多套提示词并回滚到可用版本。
+  job_en: Developers or prompt maintainers using DSH manage multiple prompt sets and roll back to a working
+    version when switching modes or diagnosing prompt failures.
+  pain: 提示词分散在文本或对话中，切换模式后容易失效，出错时难以定位并恢复上一版。
+  pain_en: Prompts are scattered across text or conversations, often break after mode switches, and are
+    hard to diagnose or restore to a previous version.
+  current_alternative: 手工复制提示词、在聊天记录中翻找旧版本，或自行维护零散文件。
+  current_alternative_en: Manually copying prompts, searching chat history for old versions, or maintaining
+    scattered files.
+  usage_reason: 推断：相较手工翻找，它把提示词集中管理并提供状态诊断与一键回滚，减少定位失效版本和手工恢复的步骤，适合频繁切换模式的 DSH 用户。
+  usage_reason_en: 'Inference: compared with manual searching, it centralizes prompts and offers status
+    diagnostics and one-click rollback, reducing the steps to locate a broken version and restore it,
+    which suits DSH users who switch modes frequently.'

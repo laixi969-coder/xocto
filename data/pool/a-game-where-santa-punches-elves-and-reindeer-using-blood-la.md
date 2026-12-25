@@ -23,7 +23,7 @@ summary: I made a free game (and code on github) where Santa fights against elve
   and dodge. It was made…
 first_seen: '2026-12-25T02:35:33Z'
 last_seen: '2026-12-25T02:35:33Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

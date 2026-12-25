@@ -1,0 +1,46 @@
+- id: req-initial-agentaudit-2026-12-25
+  project_slug: agentaudit
+  level: initial
+  reviewed_at: '2026-12-25T02:35:37Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者在打开陌生仓库或接入 MCP 服务器前无法确认是否存在自动运行任务、恶意代码与过度权限的问题，不检查就可能直接执行；属工作流推理。
+    evidence_ids:
+    - ev-4a192219ea293545
+  - gate: consensus
+    status: insufficient
+    reason: 247 星只反映关注度，没有用户评价、issue 讨论或重复使用证据，无法判断是否形成共识。
+    evidence_ids:
+    - ev-4a192219ea293545
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价、付费方或商业路径，钱可能来自企业安全采购或开源赞助，这是判断而非事实。
+    evidence_ids:
+    - ev-4a192219ea293545
+  - gate: truth
+    status: insufficient
+    reason: 只读扫描与人工决定是否使用符合安全边界，但材料未说明扫描覆盖范围、误报率与交付确定性。
+    evidence_ids:
+    - ev-4a192219ea293545
+  next_validation: 收集 agentaudit 仓库的 issue 与讨论，查看用户报告的扫描覆盖范围、误报情况与实际使用场景。
+  market: ''
+  job: 开发者在克隆或打开陌生仓库、接入第三方 MCP 服务器之前，需要检查其中是否存在自动运行任务、恶意代码、过度权限或泄露密钥，再决定是否使用。
+  job_en: Before cloning or opening an unfamiliar repository or connecting a third-party MCP server, developers
+    need to check for auto-run tasks, malware, excessive permissions, or exposed keys before deciding
+    to use it.
+  pain: 仓库与 MCP 服务器可能带有隐藏的自动运行任务、钩子或过度权限，一旦打开或接入就会执行，事后清理代价高；这是工作流推理，材料未给出用户抱怨。
+  pain_en: Repositories and MCP servers may carry hidden auto-run tasks, hooks, or excessive permissions
+    that execute on open or connection, making after-the-fact cleanup costly; this is workflow reasoning,
+    as the material gives no user complaints.
+  current_alternative: 材料未提及现有替代方式；按常见做法推断，开发者可能靠人工浏览仓库文件、依赖扫描工具或直接信任来源，但这不是候选披露的事实。
+  current_alternative_en: The material names no current alternative; by common practice, developers may
+    manually browse repository files, use dependency scanners, or simply trust the source, but this is
+    not a fact disclosed by the candidate.
+  usage_reason: 推断：相较人工逐个翻看仓库文件，它在打开前一次性只读扫描自动运行任务、钩子、权限与密钥，把“先运行再发现”变成“先看结果再决定”，因此接入陌生仓库或 MCP 服务器的开发者会在使用前选择它。
+  usage_reason_en: 'Inference: compared with manually reading repository files one by one, it performs
+    a single read-only scan for auto-run tasks, hooks, permissions, and keys before opening, turning run-then-discover
+    into review-then-decide, so developers connecting unfamiliar repositories or MCP servers would choose
+    it beforehand.'

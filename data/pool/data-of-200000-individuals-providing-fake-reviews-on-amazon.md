@@ -1,11 +1,15 @@
 ---
 slug: data-of-200000-individuals-providing-fake-reviews-on-amazon
-name: Data of 200,000 individuals providing fake reviews on Amazon products leaked
+name: Amazon
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: 2026年12月，约20万名在 Amazon 上提供虚假评论的个人数据被泄露。该事件暴露了电商评论造假链条的数据安全与治理缺口，可能推动平台加强评论真实性审核和身份验证，进而影响依赖评论数据的商家运营与
+  AI 内容审核工具的采用。
 inspiration: ''
-summary_en: ''
+summary_en: In December 2026, data on roughly 200,000 individuals who provided fake reviews on Amazon
+  was leaked. The incident exposes data-security and governance gaps in e-commerce review fraud, and could
+  push platforms to tighten review-authenticity checks and identity verification, affecting merchants
+  that rely on review data and the adoption of AI content-moderation tools.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -21,7 +25,7 @@ canonical_url: https://news.google.com/rss/articles/CBMivgJBVV95cUxNalZ5TEY0Q1BZ
 summary: Data of 200,000 individuals providing fake reviews on Amazon products leaked TechPana
 first_seen: '2026-12-25T02:42:25Z'
 last_seen: '2026-12-25T02:42:25Z'
-status: pending_filter
+status: market_context
 sources:
 - newssearch
 sightings:
@@ -32,7 +36,7 @@ sightings:
   kind: news
 ---
 
-# Data of 200,000 individuals providing fake reviews on Amazon products leaked
+# Amazon
 
 Data of 200,000 individuals providing fake reviews on Amazon products leaked TechPana
 

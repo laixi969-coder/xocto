@@ -1,0 +1,42 @@
+- id: req-initial-prieco-2026-12-25
+  project_slug: prieco
+  level: initial
+  reviewed_at: '2026-12-25T02:35:33Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决搜索服务停用后站点搜索失效的问题，旧做法是继续依赖原服务或自建搜索系统。
+    evidence_ids:
+    - ev-1b4b8abc58a1853a
+  - gate: consensus
+    status: insufficient
+    reason: 仅有社区发布和少量互动，没有迁移案例或采用规模。
+    evidence_ids:
+    - ev-1b4b8abc58a1853a
+  - gate: model
+    status: insufficient
+    reason: 未披露索引托管、查询收费或买方，免费索引之后的付费路径不明。
+    evidence_ids:
+    - ev-1b4b8abc58a1853a
+  - gate: truth
+    status: insufficient
+    reason: 未说明索引覆盖范围、更新频率和查询接口，无法核对能否稳定替代原服务。
+    evidence_ids:
+    - ev-1b4b8abc58a1853a
+  next_validation: 收集 prieco 官方文档或定价页，核对索引构建方式、查询接口和更新机制。
+  market: ''
+  job: 依赖 Google Custom Search 的开发者或站点运营者在服务结束后，需要为自己的网站或应用重建可查询的搜索索引。
+  job_en: Developers or site operators relying on Google Custom Search need to rebuild a queryable search
+    index for their site or app after the service ends.
+  pain: 原有搜索服务停用后，站点搜索会失效，重新搭建抓取、索引和查询链路需要额外工程投入。
+  pain_en: When the existing search service shuts down, site search breaks, and rebuilding crawling, indexing,
+    and querying requires extra engineering effort.
+  current_alternative: 继续使用 Google Custom Search 直到停服，或自行搭建 Elasticsearch 等搜索系统。
+  current_alternative_en: Continuing with Google Custom Search until shutdown, or self-hosting search
+    systems such as Elasticsearch.
+  usage_reason: 推断：prieco 提供可直接构建的免费索引，让依赖方跳过从零抓取和建索引的步骤，在服务结束后较快恢复站点搜索，因此中小站点运营者可能选择它。
+  usage_reason_en: 'Inference: prieco offers a free index to build on, letting dependents skip crawling
+    and indexing from scratch and restore site search sooner after shutdown, which may attract small site
+    operators.'

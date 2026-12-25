@@ -23,7 +23,7 @@ summary: Awesome Tested Design Skills for Claude Code, Cursor & Codex — 807+ o
   daily with live video previews & publicly excluded duds.
 first_seen: '2026-12-25T02:35:37Z'
 last_seen: '2026-12-25T02:35:37Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

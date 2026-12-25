@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiZkFVX3lxTE1RYWlobXdZZ1BQ
 summary: AI制药带火“卖铲人”！基因测序迎景气周期 多股获融资加仓(名单) 东方财富
 first_seen: '2026-12-25T02:42:25Z'
 last_seen: '2026-12-25T02:42:25Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
