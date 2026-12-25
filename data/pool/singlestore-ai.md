@@ -21,16 +21,16 @@ canonical_url: https://laual1994.github.io/singlestore-ai
 summary: For data teams building AI apps, Singlestore AI is the platform that unifies vector, relational,
   and full-text search in one SQL database engine.
 first_seen: '2026-12-24T02:39:28Z'
-last_seen: '2026-12-24T02:39:28Z'
+last_seen: '2026-12-25T02:35:37Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://laual1994.github.io/singlestore-ai/
-  seen_at: '2026-12-24T02:39:28Z'
+  seen_at: '2026-12-25T02:35:37Z'
   metrics:
-    stars: 82
+    stars: 220
     forks: 0
     open_issues: 0
   kind: product

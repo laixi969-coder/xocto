@@ -21,16 +21,16 @@ canonical_url: https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab
 summary: AI Engineering Lab collects tutorials and example projects for learning about LLMs, RAG, and
   real-world AI agents.
 first_seen: '2026-12-10T10:24:57Z'
-last_seen: '2026-12-23T02:21:15Z'
+last_seen: '2026-12-25T02:35:37Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab
-  seen_at: '2026-12-23T02:21:15Z'
+  seen_at: '2026-12-25T02:35:37Z'
   metrics:
-    stars: 81
+    stars: 79
     forks: 3
     open_issues: 0
   kind: product

@@ -28,17 +28,17 @@ url: https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering
 canonical_url: https://perplexity.ai/hub/blog/introducing-perplexity-for-engineering
 summary: ''
 first_seen: '2026-12-24T02:39:24Z'
-last_seen: '2026-12-24T02:39:24Z'
-status: watching
+last_seen: '2026-12-25T02:35:33Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering
-  seen_at: '2026-12-24T02:39:24Z'
+  seen_at: '2026-12-25T02:35:33Z'
   metrics:
-    points: 52
-    comments: 27
+    points: 92
+    comments: 39
   kind: news
 ---
 

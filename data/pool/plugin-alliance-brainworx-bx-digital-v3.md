@@ -21,16 +21,16 @@ canonical_url: https://repogreybear1994.github.io/plugin-alliance-brainworx-bx-d
 summary: For mixing engineers, Plugin Alliance Brainworx bx Digital V3 is the Windows plugin that splits
   a stereo master into M/S bands for tonal and stereo balance.
 first_seen: '2026-12-24T02:39:28Z'
-last_seen: '2026-12-24T02:39:28Z'
+last_seen: '2026-12-25T02:35:37Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://repogreybear1994.github.io/plugin-alliance-brainworx-bx-digital-v3/
-  seen_at: '2026-12-24T02:39:28Z'
+  seen_at: '2026-12-25T02:35:37Z'
   metrics:
-    stars: 83
+    stars: 212
     forks: 0
     open_issues: 0
   kind: product

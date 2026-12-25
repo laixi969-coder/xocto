@@ -35,17 +35,17 @@ summary: 'Free, open source alternative to OpenAI Skydive for Mac. Talk and AI c
   for you: a voice-controlled computer-use agent for macOS on your Claude plan, ChatGPT plan, local model
   (Ollama, LM Studio) or API key. Early Windows version.'
 first_seen: '2026-12-21T01:17:27Z'
-last_seen: '2026-12-24T02:39:28Z'
+last_seen: '2026-12-25T02:35:37Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://dive.osmosync.com
-  seen_at: '2026-12-24T02:39:28Z'
+  seen_at: '2026-12-25T02:35:37Z'
   metrics:
-    stars: 102
-    forks: 38
+    stars: 104
+    forks: 39
     open_issues: 3
   kind: product
 ---

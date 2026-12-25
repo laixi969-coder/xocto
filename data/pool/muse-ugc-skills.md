@@ -35,18 +35,18 @@ canonical_url: https://github.com/Frio99/muse-ugc-skills
 summary: Agent Skills that walk you from script to final cut for realistic AI UGC videos made with Muse.
   用 Muse 做真人感 AI UGC 视频，Agent 带你从台词脚本做到成片。
 first_seen: '2026-12-23T02:21:15Z'
-last_seen: '2026-12-24T02:39:28Z'
+last_seen: '2026-12-25T02:35:37Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/Frio99/muse-ugc-skills
-  seen_at: '2026-12-24T02:39:28Z'
+  seen_at: '2026-12-25T02:35:37Z'
   metrics:
-    stars: 192
-    forks: 32
-    open_issues: 2
+    stars: 199
+    forks: 37
+    open_issues: 3
   kind: product
 ---
 

@@ -35,17 +35,17 @@ canonical_url: https://priyankavergadia.substack.com
 summary: 'How to become a top 1% Forward Deployed Engineer: 30 AI system design recipes with runnable
   apps (one a day, 1-30 December), plus the customer skills code won''t teach you.'
 first_seen: '2026-12-13T09:40:55Z'
-last_seen: '2026-12-24T02:39:28Z'
+last_seen: '2026-12-25T02:35:37Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://priyankavergadia.substack.com
-  seen_at: '2026-12-24T02:39:28Z'
+  seen_at: '2026-12-25T02:35:37Z'
   metrics:
-    stars: 365
-    forks: 103
+    stars: 374
+    forks: 106
     open_issues: 8
   kind: product
 ---

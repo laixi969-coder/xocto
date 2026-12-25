@@ -20,17 +20,17 @@ url: https://www.adriankrebs.ch/hn-lab-sentiment/
 canonical_url: https://adriankrebs.ch/hn-lab-sentiment
 summary: Tracking HN sentiment on AI labs and their models
 first_seen: '2026-12-24T02:39:24Z'
-last_seen: '2026-12-24T02:39:24Z'
+last_seen: '2026-12-25T02:35:33Z'
 status: rejected
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://www.adriankrebs.ch/hn-lab-sentiment/
-  seen_at: '2026-12-24T02:39:24Z'
+  seen_at: '2026-12-25T02:35:33Z'
   metrics:
-    points: 356
-    comments: 170
+    points: 486
+    comments: 241
   kind: product
 ---
 

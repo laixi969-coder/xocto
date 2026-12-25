@@ -32,18 +32,18 @@ canonical_url: https://github.com/dkssudgo112/dynamic-immunity
 summary: AI-assisted runtime defense for web services, AI agents, and enterprise systems. Learns from
   incidents and tests new defenses between attacks. Pre-release.
 first_seen: '2026-12-14T10:01:34Z'
-last_seen: '2026-12-24T02:39:28Z'
+last_seen: '2026-12-25T02:35:37Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/dkssudgo112/dynamic-immunity
-  seen_at: '2026-12-24T02:39:28Z'
+  seen_at: '2026-12-25T02:35:37Z'
   metrics:
-    stars: 80
-    forks: 9
-    open_issues: 0
+    stars: 83
+    forks: 14
+    open_issues: 1
   kind: product
 ---
 

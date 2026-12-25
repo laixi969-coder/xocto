@@ -33,16 +33,16 @@ canonical_url: https://github.com/yang-yizhe/OpenDive
 summary: 'OpenDive: 100% native Swift 6 voice-first desktop AI operator for macOS. Local voice cascade,
   Smart Turn endpointing, guardrailed CUA, BYOK. No Python/Electron.'
 first_seen: '2026-12-21T01:17:27Z'
-last_seen: '2026-12-24T02:39:28Z'
+last_seen: '2026-12-25T02:35:37Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/yang-yizhe/OpenDive
-  seen_at: '2026-12-24T02:39:28Z'
+  seen_at: '2026-12-25T02:35:37Z'
   metrics:
-    stars: 105
+    stars: 97
     forks: 8
     open_issues: 0
   kind: product

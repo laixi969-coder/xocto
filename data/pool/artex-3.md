@@ -31,16 +31,16 @@ canonical_url: https://vunokfertoas.github.io/artex
 summary: 'artex: an AI autonomous penetration-testing system — self-hosted, model-agnostic, MCP tool ecosystem,
   evidence-driven finding reports, one-click Docker deploy.'
 first_seen: '2026-12-23T02:21:15Z'
-last_seen: '2026-12-24T02:39:28Z'
+last_seen: '2026-12-25T02:35:37Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://vunokfertoas.github.io/artex/
-  seen_at: '2026-12-24T02:39:28Z'
+  seen_at: '2026-12-25T02:35:37Z'
   metrics:
-    stars: 512
+    stars: 511
     forks: 11
     open_issues: 1
   kind: product

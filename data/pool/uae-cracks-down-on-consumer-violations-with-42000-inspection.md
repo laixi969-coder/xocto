@@ -1,0 +1,41 @@
+---
+slug: uae-cracks-down-on-consumer-violations-with-42000-inspection
+name: UAE cracks down on consumer violations with 42,000 inspections and 1,080 warnings
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMitwFBVV95cUxOY2x1UWJVaFFNdUJhRXZjSXRORmxxZ1VfVEZaSGloYW1MZlNrNDZ0OUk5M3kxZEs5VFZQMThGdFVndVJFSXFRSnEtVXFhZ3EwZlRLRFp3WTZFa2tQN1AtS29Ha2N2cVN1ZkVGR2tUUHI1Zl9OTFFGczVwNHRpVmU3MGdZdmQwX25KOURrSEVwWENENjdpalNsbHJtdUdyeEpwZ2dpZHpsWlVIMGVHZzMxbFU2RzU3WTjSAccBQVVfeXFMTi1PWUdNNm54RVhnS2hXTFhaWDJiR0VHWkFSN2p6SUpYZjJpeGMxaVI2ckhjZVhQekZDa1l3Q1piT0V6X2JkYU4xRklHSExoaGVpSlFBRGRiM0JHVkpXbXNwS2RBMVFjWGV2aHRDc0FmeVo3WEc1dVFqSWN5ZE1ZM2hsWFhBVUQzUVNSbm9ZTGxPTWhObEItM19VdnI4Ti1mS3l4Qzk2TUNxQU05ZWtmc0dyUUtqT2k3VzYtQzVlQ3dZS1BtYXJmWQ?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMitwFBVV95cUxOY2x1UWJVaFFNdUJhRXZjSXRORmxxZ1VfVEZaSGloYW1MZlNrNDZ0OUk5M3kxZEs5VFZQMThGdFVndVJFSXFRSnEtVXFhZ3EwZlRLRFp3WTZFa2tQN1AtS29Ha2N2cVN1ZkVGR2tUUHI1Zl9OTFFGczVwNHRpVmU3MGdZdmQwX25KOURrSEVwWENENjdpalNsbHJtdUdyeEpwZ2dpZHpsWlVIMGVHZzMxbFU2RzU3WTjSAccBQVVfeXFMTi1PWUdNNm54RVhnS2hXTFhaWDJiR0VHWkFSN2p6SUpYZjJpeGMxaVI2ckhjZVhQekZDa1l3Q1piT0V6X2JkYU4xRklHSExoaGVpSlFBRGRiM0JHVkpXbXNwS2RBMVFjWGV2aHRDc0FmeVo3WEc1dVFqSWN5ZE1ZM2hsWFhBVUQzUVNSbm9ZTGxPTWhObEItM19VdnI4Ti1mS3l4Qzk2TUNxQU05ZWtmc0dyUUtqT2k3VzYtQzVlQ3dZS1BtYXJmWQ?oc=5
+summary: UAE cracks down on consumer violations with 42,000 inspections and 1,080 warnings Gulf News
+first_seen: '2026-12-25T02:42:25Z'
+last_seen: '2026-12-25T02:42:25Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMitwFBVV95cUxOY2x1UWJVaFFNdUJhRXZjSXRORmxxZ1VfVEZaSGloYW1MZlNrNDZ0OUk5M3kxZEs5VFZQMThGdFVndVJFSXFRSnEtVXFhZ3EwZlRLRFp3WTZFa2tQN1AtS29Ha2N2cVN1ZkVGR2tUUHI1Zl9OTFFGczVwNHRpVmU3MGdZdmQwX25KOURrSEVwWENENjdpalNsbHJtdUdyeEpwZ2dpZHpsWlVIMGVHZzMxbFU2RzU3WTjSAccBQVVfeXFMTi1PWUdNNm54RVhnS2hXTFhaWDJiR0VHWkFSN2p6SUpYZjJpeGMxaVI2ckhjZVhQekZDa1l3Q1piT0V6X2JkYU4xRklHSExoaGVpSlFBRGRiM0JHVkpXbXNwS2RBMVFjWGV2aHRDc0FmeVo3WEc1dVFqSWN5ZE1ZM2hsWFhBVUQzUVNSbm9ZTGxPTWhObEItM19VdnI4Ti1mS3l4Qzk2TUNxQU05ZWtmc0dyUUtqT2k3VzYtQzVlQ3dZS1BtYXJmWQ?oc=5
+  seen_at: '2026-12-25T02:42:25Z'
+  metrics: {}
+  kind: news
+---
+
+# UAE cracks down on consumer violations with 42,000 inspections and 1,080 warnings
+
+UAE cracks down on consumer violations with 42,000 inspections and 1,080 warnings Gulf News
+
+## 笔记
+
+

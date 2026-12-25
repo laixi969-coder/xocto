@@ -25,17 +25,17 @@ canonical_url: https://hawerjamon.github.io/ai-character
 summary: Design an ai character card (name, traits, voice, scenario) and export roleplay prompts with
   the AI Character CLI. Try the live card preview, validator and JSON export.
 first_seen: '2026-12-23T02:21:15Z'
-last_seen: '2026-12-23T02:21:15Z'
+last_seen: '2026-12-25T02:35:37Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://hawerjamon.github.io/ai-character/
-  seen_at: '2026-12-23T02:21:15Z'
+  seen_at: '2026-12-25T02:35:37Z'
   metrics:
-    stars: 175
-    forks: 7
+    stars: 176
+    forks: 8
     open_issues: 1
   kind: product
 ---

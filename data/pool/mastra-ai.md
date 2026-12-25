@@ -30,16 +30,16 @@ canonical_url: https://l0ud-fox03.github.io/mastra-ai
 summary: Mastra AI is an open source TypeScript framework developers use to build AI agents, workflows,
   and RAG pipelines with built-in evaluation and tracing.
 first_seen: '2026-12-24T02:39:28Z'
-last_seen: '2026-12-24T02:39:28Z'
+last_seen: '2026-12-25T02:35:37Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://l0ud-fox03.github.io/mastra-ai/
-  seen_at: '2026-12-24T02:39:28Z'
+  seen_at: '2026-12-25T02:35:37Z'
   metrics:
-    stars: 78
+    stars: 214
     forks: 0
     open_issues: 0
   kind: product

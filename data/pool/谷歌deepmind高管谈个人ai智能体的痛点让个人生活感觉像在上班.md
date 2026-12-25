@@ -20,14 +20,19 @@ url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1QNl9FSFF6VlpWcmczOEItTG
 canonical_url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1QNl9FSFF6VlpWcmczOEItTGwzM29zbXJfeEs1MlBXSVZ2bVdYdzVCekMwWG04Z2RoYzNRQ0dOTWt5TFVEcU03NExBMGkzdFpDMEotalJqVkJhT0tt?oc=5
 summary: 谷歌DeepMind高管谈个人AI智能体的痛点：让个人生活感觉像在上班 Moomoo
 first_seen: '2026-12-24T02:40:11Z'
-last_seen: '2026-12-24T02:40:11Z'
-status: rejected
+last_seen: '2026-12-25T02:42:25Z'
+status: pending_filter
 sources:
 - newssearch
 sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1QNl9FSFF6VlpWcmczOEItTGwzM29zbXJfeEs1MlBXSVZ2bVdYdzVCekMwWG04Z2RoYzNRQ0dOTWt5TFVEcU03NExBMGkzdFpDMEotalJqVkJhT0tt?oc=5
   seen_at: '2026-12-24T02:40:11Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMiVEFVX3lxTE9OelBJQ3FMR1RtUkhwQk55UnFMYzY2VXVVUlFwSlJld3hybnRIXzgxM0s2VldDLVMteXFCS24tQ2RxRU5oVjdDUzgycEc3MkhuMzdSWg?oc=5
+  seen_at: '2026-12-25T02:42:25Z'
   metrics: {}
   kind: news
 ---

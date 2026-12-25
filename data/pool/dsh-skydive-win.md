@@ -32,16 +32,16 @@ url: https://github.com/lzx6133-cloud-all/dsh-skydive-win
 canonical_url: https://github.com/lzx6133-cloud-all/dsh-skydive-win
 summary: SkyDive Panel — DSH 桌面浮窗插件：常驻小窗里的独立会话，系统级鼠标键盘 + 窗口定位 + 语音「允许」，Windows 专用
 first_seen: '2026-12-23T02:21:15Z'
-last_seen: '2026-12-24T02:39:28Z'
+last_seen: '2026-12-25T02:35:37Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/lzx6133-cloud-all/dsh-skydive-win
-  seen_at: '2026-12-24T02:39:28Z'
+  seen_at: '2026-12-25T02:35:37Z'
   metrics:
-    stars: 98
+    stars: 119
     forks: 0
     open_issues: 0
   kind: product

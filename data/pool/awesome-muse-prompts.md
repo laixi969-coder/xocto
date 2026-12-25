@@ -21,17 +21,17 @@ canonical_url: https://museaigen.com/gallery
 summary: Curated Muse Image & Muse Video AI prompts with visual previews, sources, structured JSON dataset,
   and one-click online generation.
 first_seen: '2026-12-15T16:02:26Z'
-last_seen: '2026-12-24T02:39:28Z'
+last_seen: '2026-12-25T02:35:37Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://museaigen.com/gallery
-  seen_at: '2026-12-24T02:39:28Z'
+  seen_at: '2026-12-25T02:35:37Z'
   metrics:
-    stars: 1549
-    forks: 214
+    stars: 1602
+    forks: 219
     open_issues: 0
   kind: product
 ---

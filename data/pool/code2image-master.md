@@ -35,16 +35,16 @@ canonical_url: https://x.com/donghao_zhou/status/2132531977576390748
 summary: A powerful toolkit packaged as a Skill that lets coding agents turn your ideas into hight-quality,
   editable artwork.
 first_seen: '2026-12-21T01:17:27Z'
-last_seen: '2026-12-24T02:39:28Z'
+last_seen: '2026-12-25T02:35:37Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://x.com/donghao_zhou/status/2132531977576390748
-  seen_at: '2026-12-24T02:39:28Z'
+  seen_at: '2026-12-25T02:35:37Z'
   metrics:
-    stars: 262
+    stars: 272
     forks: 18
     open_issues: 0
   kind: product

@@ -30,16 +30,16 @@ canonical_url: https://diasartem381.github.io/pipedream-mcp
 summary: Pipedream Mcp is a server that connects AI assistants to Pipedream workflows on Windows. Supports
   workflow triggering, app integrations and event sources, plus custom HTTP requests.
 first_seen: '2026-12-24T02:39:28Z'
-last_seen: '2026-12-24T02:39:28Z'
+last_seen: '2026-12-25T02:35:37Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://diasartem381.github.io/pipedream-mcp/
-  seen_at: '2026-12-24T02:39:28Z'
+  seen_at: '2026-12-25T02:35:37Z'
   metrics:
-    stars: 83
+    stars: 223
     forks: 0
     open_issues: 0
   kind: product

@@ -21,16 +21,16 @@ canonical_url: https://github.com/IA-pour-adultes/ai-best-video-tool
 summary: Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation,
   and millions already using it daily. Try now and grab your free credits - https://tinyurl.com/ai-hot-git
 first_seen: '2026-12-17T02:25:47Z'
-last_seen: '2026-12-23T02:21:15Z'
+last_seen: '2026-12-25T02:35:37Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/IA-pour-adultes/ai-best-video-tool
-  seen_at: '2026-12-23T02:21:15Z'
+  seen_at: '2026-12-25T02:35:37Z'
   metrics:
-    stars: 1938
+    stars: 1936
     forks: 0
     open_issues: 1
   kind: product

@@ -33,18 +33,18 @@ canonical_url: https://agnogad.github.io/ohmyrust
 summary: AI coding agent skill & zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy
   lints, GPU GUI (rune), and verified porting.
 first_seen: '2026-12-08T07:43:07Z'
-last_seen: '2026-12-24T02:39:28Z'
+last_seen: '2026-12-25T02:35:37Z'
 status: queued
 sources:
 - github
 sightings:
 - source: github
   url: https://agnogad.github.io/ohmyrust/
-  seen_at: '2026-12-24T02:39:28Z'
+  seen_at: '2026-12-25T02:35:37Z'
   metrics:
-    stars: 578
-    forks: 45
-    open_issues: 18
+    stars: 579
+    forks: 44
+    open_issues: 20
   kind: product
 ---
 

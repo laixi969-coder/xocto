@@ -28,16 +28,16 @@ url: https://auraworld-project.github.io/
 canonical_url: https://auraworld-project.github.io
 summary: '🌍 AuraWorld: An Agent Harness for Self-Evolving Code to World'
 first_seen: '2026-12-20T00:58:27Z'
-last_seen: '2026-12-24T02:39:28Z'
+last_seen: '2026-12-25T02:35:37Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://auraworld-project.github.io/
-  seen_at: '2026-12-24T02:39:28Z'
+  seen_at: '2026-12-25T02:35:37Z'
   metrics:
-    stars: 355
+    stars: 354
     forks: 56
     open_issues: 0
   kind: product

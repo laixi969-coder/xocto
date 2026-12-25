@@ -38,17 +38,17 @@ summary: Give AI native multi-touch, Unicode typing and two-way voice calls on r
   AirPlay + ESP32-S3 Bluetooth HID on Linux. MCP, Web KVM and Gemini Live. No iOS app, jailbreak or Developer
   Mode required.
 first_seen: '2026-12-24T02:39:28Z'
-last_seen: '2026-12-24T02:39:28Z'
+last_seen: '2026-12-25T02:35:37Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://chenshaorong0118.github.io/apple-hid-agent/
-  seen_at: '2026-12-24T02:39:28Z'
+  seen_at: '2026-12-25T02:35:37Z'
   metrics:
-    stars: 75
-    forks: 14
+    stars: 81
+    forks: 15
     open_issues: 5
   kind: product
 ---

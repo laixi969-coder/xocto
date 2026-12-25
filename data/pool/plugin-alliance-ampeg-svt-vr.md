@@ -21,16 +21,16 @@ canonical_url: https://mervesaputra.github.io/plugin-alliance-ampeg-svt-vr
 summary: Plugin Alliance Ampeg SVT-VR is a tube bass amplifier emulation that models the classic Ampeg
   SVT rig for recording and mixing.
 first_seen: '2026-12-24T02:39:28Z'
-last_seen: '2026-12-24T02:39:28Z'
+last_seen: '2026-12-25T02:35:37Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://mervesaputra.github.io/plugin-alliance-ampeg-svt-vr/
-  seen_at: '2026-12-24T02:39:28Z'
+  seen_at: '2026-12-25T02:35:37Z'
   metrics:
-    stars: 82
+    stars: 226
     forks: 0
     open_issues: 0
   kind: product

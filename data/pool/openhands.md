@@ -30,16 +30,16 @@ canonical_url: https://adelcetin.github.io/openhands
 summary: Openhands; open-source AI coding agent for terminal and desktop workflows; sandboxed execution,
   repo-aware edits and multi-step task planning. Developers automating software changes.
 first_seen: '2026-12-24T02:39:28Z'
-last_seen: '2026-12-24T02:39:28Z'
+last_seen: '2026-12-25T02:35:37Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://adelcetin.github.io/openhands/
-  seen_at: '2026-12-24T02:39:28Z'
+  seen_at: '2026-12-25T02:35:37Z'
   metrics:
-    stars: 80
+    stars: 216
     forks: 0
     open_issues: 0
   kind: product

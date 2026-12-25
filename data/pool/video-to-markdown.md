@@ -36,17 +36,17 @@ canonical_url: https://arecformat.org
 summary: 'Convert any video to Markdown for AI agents: YouTube, Loom or MP4 to a timestamped transcript,
   key moments and screenshots. Open source, no account. Powered by Clipy.'
 first_seen: '2026-12-12T11:52:09Z'
-last_seen: '2026-12-24T02:39:28Z'
+last_seen: '2026-12-25T02:35:37Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://arecformat.org
-  seen_at: '2026-12-24T02:39:28Z'
+  seen_at: '2026-12-25T02:35:37Z'
   metrics:
-    stars: 790
-    forks: 632
+    stars: 838
+    forks: 660
     open_issues: 18
   kind: product
 ---

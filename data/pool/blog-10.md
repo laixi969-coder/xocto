@@ -20,8 +20,8 @@ url: https://blog.bustikiller.com/2026/09/25/one-month-without-ai.html
 canonical_url: https://blog.bustikiller.com/2026/09/25/one-month-without-ai.html
 summary: One Month Without AI
 first_seen: '2026-09-26T10:08:21Z'
-last_seen: '2026-12-24T02:39:24Z'
-status: rejected
+last_seen: '2026-12-25T02:35:33Z'
+status: pending_filter
 sources:
 - hackernews
 - marketfeeds
@@ -214,10 +214,10 @@ sightings:
   kind: news
 - source: hackernews
   url: https://blog.okturtles.org/2026/12/chelonia-bounty/
-  seen_at: '2026-12-24T02:39:24Z'
+  seen_at: '2026-12-25T02:35:33Z'
   metrics:
-    points: 62
-    comments: 35
+    points: 64
+    comments: 36
   kind: news
 ---
 

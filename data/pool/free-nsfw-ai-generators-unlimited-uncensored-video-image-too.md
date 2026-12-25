@@ -20,16 +20,16 @@ url: https://github.com/Shaan-Chinnappa/free-nsfw-ai-generators-unlimited-uncens
 canonical_url: https://github.com/Shaan-Chinnappa/free-nsfw-ai-generators-unlimited-uncensored-video-image-tools
 summary: Generate uncensored adult stills and clips from prompts; animate a selected frame.
 first_seen: '2026-12-24T02:39:28Z'
-last_seen: '2026-12-24T02:39:28Z'
+last_seen: '2026-12-25T02:35:37Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/Shaan-Chinnappa/free-nsfw-ai-generators-unlimited-uncensored-video-image-tools
-  seen_at: '2026-12-24T02:39:28Z'
+  seen_at: '2026-12-25T02:35:37Z'
   metrics:
-    stars: 137
+    stars: 138
     forks: 1
     open_issues: 0
   kind: product

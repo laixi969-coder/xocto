@@ -30,8 +30,8 @@ url: https://apps.microsoft.com/detail/9mt89hd9s6sm?hl=en-US&gl=US
 canonical_url: https://apps.microsoft.com/detail/9mt89hd9s6sm?gl=US&hl=en-US
 summary: Find images by what they show, AI-rename them, and sort them easily
 first_seen: '2026-08-17T11:05:51Z'
-last_seen: '2026-12-22T03:21:00Z'
-status: rejected
+last_seen: '2026-12-25T02:42:25Z'
+status: pending_filter
 sources:
 - hackernews
 - marketfeeds
@@ -302,6 +302,11 @@ sightings:
 - source: marketfeeds
   url: https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/
   seen_at: '2026-12-22T03:21:00Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMiZkFVX3lxTE9HTnlGd3p2NEo1cUdPajZfb2xNS19nZEhHR1k2TXBpbFcwM05WcXhKWmE4MXBNNkgwTmFqZXdSOHE0WFhGaFBwWTFxRHdnZmpENzNQR3hZY0NUdTloV09IaVYxd19iUQ?oc=5
+  seen_at: '2026-12-25T02:42:25Z'
   metrics: {}
   kind: news
 ---

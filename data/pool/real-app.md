@@ -34,16 +34,16 @@ summary: The open-source agentic IDE for Claude Code and Codex. Run agents side 
   Map who is working and who needs you, and answer from your Mac, Windows PC or iPhone. Spaces keep dozens
   of chats in order; AJournal gives your agents notes they can read.
 first_seen: '2026-12-23T02:21:15Z'
-last_seen: '2026-12-24T02:39:28Z'
+last_seen: '2026-12-25T02:35:37Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://real-agents.dev/
-  seen_at: '2026-12-24T02:39:28Z'
+  seen_at: '2026-12-25T02:35:37Z'
   metrics:
-    stars: 42
+    stars: 43
     forks: 2
     open_issues: 9
   kind: product

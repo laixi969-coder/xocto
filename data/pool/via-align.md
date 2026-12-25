@@ -33,17 +33,17 @@ url: https://github.com/anthropics/via-align
 canonical_url: https://github.com/anthropics/via-align
 summary: Fast search and alignment of protein structures.
 first_seen: '2026-12-18T01:30:44Z'
-last_seen: '2026-12-23T02:21:15Z'
+last_seen: '2026-12-25T02:35:37Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/anthropics/via-align
-  seen_at: '2026-12-23T02:21:15Z'
+  seen_at: '2026-12-25T02:35:37Z'
   metrics:
-    stars: 73
-    forks: 13
+    stars: 75
+    forks: 14
     open_issues: 0
   kind: product
 ---

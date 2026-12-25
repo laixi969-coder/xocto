@@ -20,8 +20,8 @@ url: https://www.theatlantic.com/ideas/2026/10/ai-regulation-transhumanism-oliga
 canonical_url: https://theatlantic.com/ideas/2026/10/ai-regulation-transhumanism-oligarchs/689013
 summary: Big Tech Oligarchs Have a Terrible Plan for Humanity
 first_seen: '2026-10-20T01:06:26Z'
-last_seen: '2026-12-23T02:21:10Z'
-status: rejected
+last_seen: '2026-12-25T02:35:33Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
@@ -52,6 +52,13 @@ sightings:
   metrics:
     points: 50
     comments: 6
+  kind: news
+- source: hackernews
+  url: https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/
+  seen_at: '2026-12-25T02:35:33Z'
+  metrics:
+    points: 45
+    comments: 22
   kind: news
 ---
 

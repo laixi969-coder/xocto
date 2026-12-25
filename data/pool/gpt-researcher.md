@@ -28,16 +28,16 @@ canonical_url: https://greencorefast.github.io/gpt-researcher
 summary: Gpt Researcher is an AI research tool that runs multi-step web searches and compiles findings
   into a cited report.
 first_seen: '2026-12-24T02:39:28Z'
-last_seen: '2026-12-24T02:39:28Z'
+last_seen: '2026-12-25T02:35:37Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://greencorefast.github.io/gpt-researcher/
-  seen_at: '2026-12-24T02:39:28Z'
+  seen_at: '2026-12-25T02:35:37Z'
   metrics:
-    stars: 86
+    stars: 224
     forks: 0
     open_issues: 0
   kind: product

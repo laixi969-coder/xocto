@@ -20,17 +20,17 @@ url: https://devin.ai/blog/neon-vs-opus
 canonical_url: https://devin.ai/blog/neon-vs-opus
 summary: we measured what benchmarks can't tell you
 first_seen: '2026-12-24T02:39:24Z'
-last_seen: '2026-12-24T02:39:24Z'
-status: rejected
+last_seen: '2026-12-25T02:35:33Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://devin.ai/blog/neon-vs-opus
-  seen_at: '2026-12-24T02:39:24Z'
+  seen_at: '2026-12-25T02:35:33Z'
   metrics:
-    points: 115
-    comments: 41
+    points: 532
+    comments: 194
   kind: news
 ---
 

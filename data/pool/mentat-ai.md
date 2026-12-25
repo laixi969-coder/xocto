@@ -28,16 +28,16 @@ canonical_url: https://emre-liang.github.io/mentat-ai
 summary: Mentat AI is an AI assistant app that runs on Windows desktops. Includes multi-model chat, local
   file context and reusable prompt templates.
 first_seen: '2026-12-24T02:39:28Z'
-last_seen: '2026-12-24T02:39:28Z'
+last_seen: '2026-12-25T02:35:37Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://emre-liang.github.io/mentat-ai/
-  seen_at: '2026-12-24T02:39:28Z'
+  seen_at: '2026-12-25T02:35:37Z'
   metrics:
-    stars: 83
+    stars: 217
     forks: 0
     open_issues: 0
   kind: product

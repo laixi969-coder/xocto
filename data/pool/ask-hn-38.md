@@ -20,17 +20,17 @@ url: https://news.ycombinator.com/item?id=51028081
 canonical_url: https://news.ycombinator.com/item?id=51028081
 summary: How are you staying sane with Agentic coding?
 first_seen: '2026-12-24T02:39:24Z'
-last_seen: '2026-12-24T02:39:24Z'
-status: rejected
+last_seen: '2026-12-25T02:35:33Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://news.ycombinator.com/item?id=51028081
-  seen_at: '2026-12-24T02:39:24Z'
+  seen_at: '2026-12-25T02:35:33Z'
   metrics:
-    points: 31
-    comments: 23
+    points: 41
+    comments: 38
   kind: news
 ---
 

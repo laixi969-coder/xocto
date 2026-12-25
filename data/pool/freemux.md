@@ -37,16 +37,16 @@ summary: 'Save premium AI IDE credits: turn Antigravity, Claude Desktop, or Code
   offloads simple & medium tasks to OpenCode, Kilo, Gemini CLI, Claude & Codex via one Rust MCP server,
   CLI & TUI.'
 first_seen: '2026-12-11T11:34:52Z'
-last_seen: '2026-12-23T02:21:15Z'
+last_seen: '2026-12-25T02:35:37Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/adam0307a/freemux
-  seen_at: '2026-12-23T02:21:15Z'
+  seen_at: '2026-12-25T02:35:37Z'
   metrics:
-    stars: 195
+    stars: 198
     forks: 24
     open_issues: 0
   kind: product

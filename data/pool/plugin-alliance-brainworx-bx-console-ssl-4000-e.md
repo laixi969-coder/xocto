@@ -21,16 +21,16 @@ canonical_url: https://muratmartins56.github.io/plugin-alliance-brainworx-bx-con
 summary: Plugin Alliance Brainworx bx Console SSL 4000 E; analog console channel strip emulation for Windows
   desktop; EQ bands, dynamics section, bus compression. Mix engineers.
 first_seen: '2026-12-24T02:39:28Z'
-last_seen: '2026-12-24T02:39:28Z'
+last_seen: '2026-12-25T02:35:37Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://muratmartins56.github.io/plugin-alliance-brainworx-bx-console-ssl-4000-e/
-  seen_at: '2026-12-24T02:39:28Z'
+  seen_at: '2026-12-25T02:35:37Z'
   metrics:
-    stars: 80
+    stars: 224
     forks: 0
     open_issues: 0
   kind: product

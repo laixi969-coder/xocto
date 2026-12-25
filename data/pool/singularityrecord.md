@@ -36,16 +36,16 @@ url: https://singularityrecord.com
 canonical_url: https://singularityrecord.com
 summary: I log AI outages, breaches, CVEs, capability, etc. from 170 sources
 first_seen: '2026-12-24T02:39:24Z'
-last_seen: '2026-12-24T02:39:24Z'
+last_seen: '2026-12-25T02:35:33Z'
 status: watching
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://singularityrecord.com
-  seen_at: '2026-12-24T02:39:24Z'
+  seen_at: '2026-12-25T02:35:33Z'
   metrics:
-    points: 8
+    points: 10
     comments: 2
   kind: product
 ---
