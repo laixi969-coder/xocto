@@ -30,16 +30,16 @@ canonical_url: https://oldfast1998.github.io/superagi
 summary: Superagi is an AI agent platform that lets teams build and run autonomous assistants to automate
   workflows across tools.
 first_seen: '2026-12-24T02:39:28Z'
-last_seen: '2026-12-25T02:35:37Z'
+last_seen: '2026-12-26T02:21:08Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://oldfast1998.github.io/superagi/
-  seen_at: '2026-12-25T02:35:37Z'
+  seen_at: '2026-12-26T02:21:08Z'
   metrics:
-    stars: 215
+    stars: 267
     forks: 0
     open_issues: 0
   kind: product

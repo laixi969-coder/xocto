@@ -21,16 +21,16 @@ canonical_url: https://aishaa2345.github.io/2caudio-breeze-2
 summary: 2CAudio Breeze 2 is a reverb plugin for music production on Windows. Includes dual-engine reverb
   algorithm, real-time modulation control and a preset library browser.
 first_seen: '2026-12-24T02:39:28Z'
-last_seen: '2026-12-25T02:35:37Z'
+last_seen: '2026-12-26T02:21:08Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://aishaa2345.github.io/2caudio-breeze-2/
-  seen_at: '2026-12-25T02:35:37Z'
+  seen_at: '2026-12-26T02:21:08Z'
   metrics:
-    stars: 221
+    stars: 272
     forks: 0
     open_issues: 0
   kind: product

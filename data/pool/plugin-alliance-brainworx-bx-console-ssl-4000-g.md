@@ -21,16 +21,16 @@ canonical_url: https://labs-pro.github.io/plugin-alliance-brainworx-bx-console-s
 summary: Brainworx bx Console SSL 4000 G is an audio plugin that emulates the SSL 4000 G mixing console's
   channel strip for tracking and mixing sessions.
 first_seen: '2026-12-24T02:39:28Z'
-last_seen: '2026-12-25T02:35:37Z'
+last_seen: '2026-12-26T02:21:08Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://labs-pro.github.io/plugin-alliance-brainworx-bx-console-ssl-4000-g/
-  seen_at: '2026-12-25T02:35:37Z'
+  seen_at: '2026-12-26T02:21:08Z'
   metrics:
-    stars: 225
+    stars: 262
     forks: 0
     open_issues: 0
   kind: product

@@ -36,18 +36,18 @@ canonical_url: https://loglane.dev
 summary: Open-source, OpenTelemetry-native observability built for agents. Logs, traces and metrics on
   your own Cloudflare account, with an MCP server, alerts and dashboards.
 first_seen: '2026-12-25T02:35:37Z'
-last_seen: '2026-12-25T02:35:37Z'
+last_seen: '2026-12-26T02:21:08Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://loglane.dev
-  seen_at: '2026-12-25T02:35:37Z'
+  seen_at: '2026-12-26T02:21:08Z'
   metrics:
-    stars: 153
-    forks: 8
-    open_issues: 2
+    stars: 169
+    forks: 9
+    open_issues: 3
   kind: product
 ---
 

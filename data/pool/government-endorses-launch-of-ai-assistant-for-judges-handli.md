@@ -1,0 +1,41 @@
+---
+slug: government-endorses-launch-of-ai-assistant-for-judges-handli
+name: Government endorses launch of AI assistant for judges handling traffic violation cases
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMizAFBVV95cUxPVmIyV2gzenlwMU1rSlNJcEtlN20xT2dPdGxyT0pUcTNabmlFSTFfa1FRQmU5aEowc1pvc3pkb3BfTWN3TlZ1eEVKN0pzUWdOWmprSlNwTS0xVk1qWlFjTTNUbHh5TzJFZmdOYnFwRWZfZ0ZsZ2ZyekVYNU9YY2VOR2RjTGxMUFJiOXhqZDNVTThaVVJOU3VCLVFSTHZUM0RZcWZHaHVQRF9OZUxvSUVjRlhsQ0gyaHV5UFJaSDZkb1VHNlZYMGF5el9OeXHSAdIBQVVfeXFMT2dzMGpWOTZMZUR2eTZ3bTNMVXlvSmxieDRZSVYzNVVnUzlXYnBGbFVkdkdDSnp4X3BWaXIyUTd5eE9TU3BLQnBEcmtLY3ZBZjRGOFh0VXE2aG1CZms3REdGVDJiWXFheWJQTzFpSExVR3FZYllvNDcwSVJRYjEyM3ZJYVduUFY5TVlDUzVxMzRhcTJJVXh0cEE3aG04NGJ1Snd2c2hQM25qNURLUnhhcWE4eFdwdHRGbjRIbXUyU1pZb0t3dnhmSHY3S1Y2LVBjRTZn?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMizAFBVV95cUxPVmIyV2gzenlwMU1rSlNJcEtlN20xT2dPdGxyT0pUcTNabmlFSTFfa1FRQmU5aEowc1pvc3pkb3BfTWN3TlZ1eEVKN0pzUWdOWmprSlNwTS0xVk1qWlFjTTNUbHh5TzJFZmdOYnFwRWZfZ0ZsZ2ZyekVYNU9YY2VOR2RjTGxMUFJiOXhqZDNVTThaVVJOU3VCLVFSTHZUM0RZcWZHaHVQRF9OZUxvSUVjRlhsQ0gyaHV5UFJaSDZkb1VHNlZYMGF5el9OeXHSAdIBQVVfeXFMT2dzMGpWOTZMZUR2eTZ3bTNMVXlvSmxieDRZSVYzNVVnUzlXYnBGbFVkdkdDSnp4X3BWaXIyUTd5eE9TU3BLQnBEcmtLY3ZBZjRGOFh0VXE2aG1CZms3REdGVDJiWXFheWJQTzFpSExVR3FZYllvNDcwSVJRYjEyM3ZJYVduUFY5TVlDUzVxMzRhcTJJVXh0cEE3aG04NGJ1Snd2c2hQM25qNURLUnhhcWE4eFdwdHRGbjRIbXUyU1pZb0t3dnhmSHY3S1Y2LVBjRTZn?oc=5
+summary: Government endorses launch of AI assistant for judges handling traffic violation cases Ukranews
+first_seen: '2026-12-26T02:21:38Z'
+last_seen: '2026-12-26T02:21:38Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMizAFBVV95cUxPVmIyV2gzenlwMU1rSlNJcEtlN20xT2dPdGxyT0pUcTNabmlFSTFfa1FRQmU5aEowc1pvc3pkb3BfTWN3TlZ1eEVKN0pzUWdOWmprSlNwTS0xVk1qWlFjTTNUbHh5TzJFZmdOYnFwRWZfZ0ZsZ2ZyekVYNU9YY2VOR2RjTGxMUFJiOXhqZDNVTThaVVJOU3VCLVFSTHZUM0RZcWZHaHVQRF9OZUxvSUVjRlhsQ0gyaHV5UFJaSDZkb1VHNlZYMGF5el9OeXHSAdIBQVVfeXFMT2dzMGpWOTZMZUR2eTZ3bTNMVXlvSmxieDRZSVYzNVVnUzlXYnBGbFVkdkdDSnp4X3BWaXIyUTd5eE9TU3BLQnBEcmtLY3ZBZjRGOFh0VXE2aG1CZms3REdGVDJiWXFheWJQTzFpSExVR3FZYllvNDcwSVJRYjEyM3ZJYVduUFY5TVlDUzVxMzRhcTJJVXh0cEE3aG04NGJ1Snd2c2hQM25qNURLUnhhcWE4eFdwdHRGbjRIbXUyU1pZb0t3dnhmSHY3S1Y2LVBjRTZn?oc=5
+  seen_at: '2026-12-26T02:21:38Z'
+  metrics: {}
+  kind: news
+---
+
+# Government endorses launch of AI assistant for judges handling traffic violation cases
+
+Government endorses launch of AI assistant for judges handling traffic violation cases Ukranews
+
+## 笔记
+
+

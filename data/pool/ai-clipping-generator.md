@@ -34,16 +34,16 @@ url: https://github.com/OwariKunai/ai-clipping-generator
 canonical_url: https://github.com/OwariKunai/ai-clipping-generator
 summary: AI Clipping Generator scans YouTube videos for highlights and renders vertical shorts.
 first_seen: '2026-12-14T10:01:34Z'
-last_seen: '2026-12-25T02:35:37Z'
+last_seen: '2026-12-26T02:21:08Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/OwariKunai/ai-clipping-generator
-  seen_at: '2026-12-25T02:35:37Z'
+  seen_at: '2026-12-26T02:21:08Z'
   metrics:
-    stars: 113
+    stars: 115
     forks: 0
     open_issues: 0
   kind: product

@@ -34,18 +34,18 @@ summary: Project Blueprint — portable Agent Skill (SKILL.md) for OpenCode, Cla
   & Copilot. Generates 14 project docs, AGENTS.md, a 21-doc vibe coding pack, phased plan, and security
   gates before code is written.
 first_seen: '2026-12-18T01:30:44Z'
-last_seen: '2026-12-25T02:35:37Z'
+last_seen: '2026-12-26T02:21:08Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://zeemaicee.github.io/project-blueprint/
-  seen_at: '2026-12-25T02:35:37Z'
+  seen_at: '2026-12-26T02:21:08Z'
   metrics:
     stars: 131
-    forks: 15
-    open_issues: 1
+    forks: 16
+    open_issues: 2
   kind: product
 ---
 

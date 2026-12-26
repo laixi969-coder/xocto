@@ -21,14 +21,19 @@ canonical_url: https://news.google.com/rss/articles/CBMiswFBVV95cUxQY091RDBGTm5B
 summary: Saudi AI Funding Sets a Record, but Most Deals Are Still at Seed Stage or Earlier PCMag Middle
   East
 first_seen: '2026-12-24T02:40:11Z'
-last_seen: '2026-12-24T02:40:11Z'
-status: rejected
+last_seen: '2026-12-26T02:21:38Z'
+status: pending_filter
 sources:
 - newssearch
 sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMiswFBVV95cUxQY091RDBGTm5BZGljTlNkdVdUbWJQOWxHdWZrejVxekdrMHdWeFMwdkFvYkNieXNZcE1UX1dZcHNKbC16cERiSjNGcEwxQXNzcmV6RXhPQzV5dUsxcEJKZ2g1WXU4aDRaMjh0Q3p6ajFvSW5hMkhnLS03cjBmUmN0b0xKOTd4S3FvaFJ2UWRQTXg1Ukt2dHJ2U1ZkNGtNazl2ZDVYdlF4X3dBd2Zpa2RfajJrQQ?oc=5
   seen_at: '2026-12-24T02:40:11Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMisgFBVV95cUxNTWZrUXBPM09lLTNIcWRXRF83bVo0YzFHRHJQSFFpMlVLdXo3MVdIbUtTM0VlZmxSOWFDZW5EZXIyTHZoY0lGbmRDT25QbDRmVWJndDcwc3hxWTdZa3UwUzNua0NtTldTVHVOQjh6WlpiSjlPMEkyZ2hUTG1WSC1WWlV5cEFXVVNkYzdhdXRWcy1vNDJEbkZLNG1TMWZWa0NkV3lNRW8tMk4tS09EWkxZalZn?oc=5
+  seen_at: '2026-12-26T02:21:38Z'
   metrics: {}
   kind: news
 ---

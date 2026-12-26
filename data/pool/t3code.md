@@ -31,24 +31,24 @@ canonical_url: https://bharinosha.github.io/t3code
 summary: 't3code: control Claude Code / Codex from your phone or any computer — cloud terminal + scan-to-pair,
   take over a running session in 30 seconds.'
 first_seen: '2026-12-23T02:21:15Z'
-last_seen: '2026-12-25T02:35:37Z'
+last_seen: '2026-12-26T02:21:08Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://bharinosha.github.io/t3code/
-  seen_at: '2026-12-24T02:39:28Z'
+  seen_at: '2026-12-26T02:21:08Z'
   metrics:
-    stars: 460
+    stars: 536
     forks: 9
     open_issues: 0
   kind: product
 - source: github
   url: https://bharinosha.github.io/deepseek-harness-pojia/
-  seen_at: '2026-12-25T02:35:37Z'
+  seen_at: '2026-12-26T02:21:08Z'
   metrics:
-    stars: 253
+    stars: 351
     forks: 8
     open_issues: 0
   kind: product

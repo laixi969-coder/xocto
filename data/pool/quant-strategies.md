@@ -32,17 +32,17 @@ summary: 'The quant playbook your AI runs: a GPT-6.3 Astra agent that works the 
   AQR, Bridgewater & WorldQuant published, 10 bots on SEC 13F & CFTC hedge fund data and 10 desks. Codex,
   Claude Code & Grok Bot.'
 first_seen: '2026-12-17T02:25:47Z'
-last_seen: '2026-12-25T02:35:37Z'
+last_seen: '2026-12-26T02:21:08Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/Carm1ne6/quant-strategies
-  seen_at: '2026-12-25T02:35:37Z'
+  seen_at: '2026-12-26T02:21:08Z'
   metrics:
-    stars: 475
-    forks: 76
+    stars: 485
+    forks: 79
     open_issues: 0
   kind: product
 ---

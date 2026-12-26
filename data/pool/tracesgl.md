@@ -24,16 +24,16 @@ url: https://github.com/openai/traces.gl
 canonical_url: https://github.com/openai/traces.gl
 summary: ''
 first_seen: '2026-12-10T10:24:57Z'
-last_seen: '2026-12-10T10:24:57Z'
+last_seen: '2026-12-26T02:21:08Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/openai/traces.gl
-  seen_at: '2026-12-10T10:24:57Z'
+  seen_at: '2026-12-26T02:21:08Z'
   metrics:
-    stars: 1
+    stars: 2
     forks: 0
     open_issues: 0
   kind: product

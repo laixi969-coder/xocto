@@ -39,16 +39,16 @@ summary: Krita AI Diffusion Plugin integrates generative AI image models directl
   and illustrators use it to generate reference layers, refine brushwork with ControlNet guidance, and
   run local or cloud diffusion backends seamlessly.
 first_seen: '2026-12-25T02:35:37Z'
-last_seen: '2026-12-25T02:35:37Z'
+last_seen: '2026-12-26T02:21:08Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/doomcliffsunkist54/krita-ai-diffusion-plugin
-  seen_at: '2026-12-25T02:35:37Z'
+  seen_at: '2026-12-26T02:21:08Z'
   metrics:
-    stars: 75
+    stars: 96
     forks: 0
     open_issues: 0
   kind: product

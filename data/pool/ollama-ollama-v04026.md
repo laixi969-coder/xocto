@@ -41,16 +41,16 @@ summary: "## What's Changed\r\n\r\n* More reliable tool calling with Muse Glimme
   \n\r\n## New Contributors\r\n* @BeauDevCode made their first contribution in https://github.com/ollama/ollama/pull/16640\r\
   \n\r\n**Full Changelog**: https://github.com/ollama/ollama/compare/v0.40.25...v0.40.26"
 first_seen: '2026-12-25T02:35:37Z'
-last_seen: '2026-12-25T02:35:37Z'
-status: queued
+last_seen: '2026-12-26T02:21:08Z'
+status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/ollama/ollama/releases/tag/v0.40.26
-  seen_at: '2026-12-25T02:35:37Z'
+  seen_at: '2026-12-26T02:21:08Z'
   metrics:
-    reactions: 5
+    reactions: 11
   kind: news
 ---
 

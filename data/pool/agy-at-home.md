@@ -32,17 +32,17 @@ canonical_url: https://github.com/Wizhill05/agy-at-home
 summary: Use the Gemini web app as a coding agent from the terminal or any ACP client (T3 Code, Zed),
   with its tool calls running through your own sandboxed MCP server.
 first_seen: '2026-12-19T01:18:08Z'
-last_seen: '2026-12-25T02:35:37Z'
+last_seen: '2026-12-26T02:21:08Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/Wizhill05/agy-at-home
-  seen_at: '2026-12-25T02:35:37Z'
+  seen_at: '2026-12-26T02:21:08Z'
   metrics:
-    stars: 160
-    forks: 26
+    stars: 161
+    forks: 27
     open_issues: 1
   kind: product
 ---

@@ -21,17 +21,17 @@ canonical_url: https://github.com/cvhris144/uncensored-ai-photo-video-generators
 summary: 'Completely uncensored AI image & video generator for adults (18+) with natural voice and text.
   Choose the best generator here: https://aicompaniondesk.com'
 first_seen: '2026-12-25T02:35:37Z'
-last_seen: '2026-12-25T02:35:37Z'
+last_seen: '2026-12-26T02:21:08Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/cvhris144/uncensored-ai-photo-video-generators
-  seen_at: '2026-12-25T02:35:37Z'
+  seen_at: '2026-12-26T02:21:08Z'
   metrics:
-    stars: 2084
-    forks: 4
+    stars: 2592
+    forks: 8
     open_issues: 0
   kind: product
 ---

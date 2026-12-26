@@ -21,16 +21,16 @@ canonical_url: https://github.com/kiteretsu903/codex-please-stop-overdefending
 summary: 997-word AGENTS.md / CLAUDE.md prompt stopping harmful over-defensive code across GPT-6.3 Astra,
   GPT-6.1 Sol, and Claude Opus 5.5 (proved on benchmark)
 first_seen: '2026-12-16T09:51:35Z'
-last_seen: '2026-12-25T02:35:37Z'
+last_seen: '2026-12-26T02:21:08Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/kiteretsu903/codex-please-stop-overdefending
-  seen_at: '2026-12-25T02:35:37Z'
+  seen_at: '2026-12-26T02:21:08Z'
   metrics:
-    stars: 202
+    stars: 224
     forks: 0
     open_issues: 0
   kind: product

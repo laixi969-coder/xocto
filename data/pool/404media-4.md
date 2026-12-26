@@ -20,17 +20,17 @@ url: https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-adv
 canonical_url: https://404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell
 summary: Meta Has Created a Circular Dead Internet of AI Advertising Hell
 first_seen: '2026-12-25T02:35:33Z'
-last_seen: '2026-12-25T02:35:33Z'
-status: rejected
+last_seen: '2026-12-26T02:21:03Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/
-  seen_at: '2026-12-25T02:35:33Z'
+  seen_at: '2026-12-26T02:21:03Z'
   metrics:
-    points: 61
-    comments: 18
+    points: 77
+    comments: 22
   kind: news
 ---
 

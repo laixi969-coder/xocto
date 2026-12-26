@@ -36,18 +36,18 @@ summary: 🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short dr
   $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama,
   红果 & TikTok.
 first_seen: '2026-12-24T02:39:28Z'
-last_seen: '2026-12-25T02:35:37Z'
+last_seen: '2026-12-26T02:21:08Z'
 status: queued
 sources:
 - github
 sightings:
 - source: github
   url: https://open-design.ai/studio/short-drama
-  seen_at: '2026-12-25T02:35:37Z'
+  seen_at: '2026-12-26T02:21:08Z'
   metrics:
-    stars: 2474
-    forks: 488
-    open_issues: 22
+    stars: 2555
+    forks: 504
+    open_issues: 35
   kind: product
 ---
 

@@ -32,18 +32,18 @@ canonical_url: https://future-agi.github.io/trajectdb
 summary: Petabyte-scale Rust database for AI agent trajectories, voice/multimodal telemetry, 2000-attr
   wide traces, cognitive memory, MCP, and RLVR/evals.
 first_seen: '2026-12-24T02:39:28Z'
-last_seen: '2026-12-25T02:35:37Z'
+last_seen: '2026-12-26T02:21:08Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://future-agi.github.io/trajectdb/
-  seen_at: '2026-12-25T02:35:37Z'
+  seen_at: '2026-12-26T02:21:08Z'
   metrics:
-    stars: 117
-    forks: 13
-    open_issues: 67
+    stars: 181
+    forks: 15
+    open_issues: 80
   kind: product
 ---
 

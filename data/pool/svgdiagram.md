@@ -26,17 +26,17 @@ canonical_url: https://svgdiagram.ai
 summary: 1,073 publication-grade SVG diagram templates your AI agent can render locally from JSON. CLI,
   stdio MCP server, Agent Skill, and JS SDK.
 first_seen: '2026-12-18T01:30:44Z'
-last_seen: '2026-12-25T02:35:37Z'
+last_seen: '2026-12-26T02:21:08Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://svgdiagram.ai
-  seen_at: '2026-12-25T02:35:37Z'
+  seen_at: '2026-12-26T02:21:08Z'
   metrics:
-    stars: 323
-    forks: 21
+    stars: 331
+    forks: 22
     open_issues: 2
   kind: product
 ---

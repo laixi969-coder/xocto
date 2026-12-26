@@ -36,16 +36,16 @@ url: https://nanfeng081.github.io/ShiJieMath/
 canonical_url: https://nanfeng081.github.io/ShiJieMath
 summary: 免费、离线、无广告的高中数学互动教材（2027 安徽高考），附可用 AI 复刻任意学科的创作套件
 first_seen: '2026-12-17T02:25:47Z'
-last_seen: '2026-12-25T02:35:37Z'
+last_seen: '2026-12-26T02:21:08Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://nanfeng081.github.io/ShiJieMath/
-  seen_at: '2026-12-25T02:35:37Z'
+  seen_at: '2026-12-26T02:21:08Z'
   metrics:
-    stars: 182
+    stars: 185
     forks: 22
     open_issues: 0
   kind: product

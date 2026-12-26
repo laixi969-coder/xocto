@@ -35,17 +35,17 @@ canonical_url: https://github.com/corpdock-ai/corpdock
 summary: CorpDock (企坞) — 面向中小企业的轻量开源企业级 AI Agent 工作台｜2C4G 单机 Docker 3分钟部署 · 飞书/钉钉/企微三端融合 · 多模型/Ollama
   · 79% KV缓存 · 10接口可插拔 · 通用HITL审批 | Self-Hosted Enterprise AI Agent
 first_seen: '2026-12-21T01:17:27Z'
-last_seen: '2026-12-25T02:35:37Z'
+last_seen: '2026-12-26T02:21:08Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/corpdock-ai/corpdock
-  seen_at: '2026-12-25T02:35:37Z'
+  seen_at: '2026-12-26T02:21:08Z'
   metrics:
-    stars: 627
-    forks: 92
+    stars: 687
+    forks: 100
     open_issues: 10
   kind: product
 ---

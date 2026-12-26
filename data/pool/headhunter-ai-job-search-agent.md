@@ -30,16 +30,16 @@ summary: HeadHunter AI Job Search Agent automates resume matching, vacancy disco
   letter submissions across job platforms. Job seekers use it to filter relevant roles, streamline applications,
   and track hiring pipeline updates through an AI-powered assistant.
 first_seen: '2026-12-25T02:35:37Z'
-last_seen: '2026-12-25T02:35:37Z'
+last_seen: '2026-12-26T02:21:08Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/sommons-1589/headhunter-ai-job-search-agent
-  seen_at: '2026-12-25T02:35:37Z'
+  seen_at: '2026-12-26T02:21:08Z'
   metrics:
-    stars: 88
+    stars: 107
     forks: 0
     open_issues: 0
   kind: product

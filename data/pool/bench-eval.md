@@ -31,16 +31,16 @@ canonical_url: https://x.com/whoisugoski
 summary: BenchEval is a simple-to-use, open-source LLM evaluation framework, for evaluating large-language
   model systems. It is similar to Pytest but specialized for unit testing LLM apps.
 first_seen: '2026-12-23T02:21:15Z'
-last_seen: '2026-12-25T02:35:37Z'
+last_seen: '2026-12-26T02:21:08Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://x.com/whoisugoski
-  seen_at: '2026-12-25T02:35:37Z'
+  seen_at: '2026-12-26T02:21:08Z'
   metrics:
-    stars: 42
+    stars: 44
     forks: 0
     open_issues: 3
   kind: product

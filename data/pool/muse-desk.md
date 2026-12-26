@@ -30,16 +30,16 @@ url: https://github.com/Uki1206/muse-desk
 canonical_url: https://github.com/Uki1206/muse-desk
 summary: MuseDesk — Clean multi-account desktop manager for Muse AI
 first_seen: '2026-12-12T11:52:09Z'
-last_seen: '2026-12-25T02:35:37Z'
+last_seen: '2026-12-26T02:21:08Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/Uki1206/muse-desk
-  seen_at: '2026-12-25T02:35:37Z'
+  seen_at: '2026-12-26T02:21:08Z'
   metrics:
-    stars: 146
+    stars: 149
     forks: 25
     open_issues: 1
   kind: product

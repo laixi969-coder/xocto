@@ -20,17 +20,17 @@ url: https://thewalrus.ca/ai-psychosis/
 canonical_url: https://thewalrus.ca/ai-psychosis
 summary: I'm an AI Researcher. I Had AI Psychosis
 first_seen: '2026-12-25T02:35:33Z'
-last_seen: '2026-12-25T02:35:33Z'
-status: rejected
+last_seen: '2026-12-26T02:21:03Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://thewalrus.ca/ai-psychosis/
-  seen_at: '2026-12-25T02:35:33Z'
+  seen_at: '2026-12-26T02:21:03Z'
   metrics:
-    points: 48
-    comments: 48
+    points: 51
+    comments: 50
   kind: news
 ---
 

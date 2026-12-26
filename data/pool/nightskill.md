@@ -34,17 +34,17 @@ canonical_url: https://melih-unsal.github.io/nightskill
 summary: Turn any web or desktop app, even one with no API, into tested MCP tools and Agent Skills for
   Claude Code, Codex, Gemini CLI or any MCP client. Learns the app once in a sandbox, no Docker needed.
 first_seen: '2026-12-19T01:18:08Z'
-last_seen: '2026-12-25T02:35:37Z'
+last_seen: '2026-12-26T02:21:08Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://melih-unsal.github.io/nightskill/
-  seen_at: '2026-12-25T02:35:37Z'
+  seen_at: '2026-12-26T02:21:08Z'
   metrics:
-    stars: 85
-    forks: 12
+    stars: 86
+    forks: 13
     open_issues: 0
   kind: product
 ---

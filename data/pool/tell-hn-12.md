@@ -20,16 +20,16 @@ url: https://news.ycombinator.com/item?id=51042923
 canonical_url: https://news.ycombinator.com/item?id=51042923
 summary: Merry Christmas
 first_seen: '2026-12-25T02:35:33Z'
-last_seen: '2026-12-25T02:35:33Z'
-status: rejected
+last_seen: '2026-12-26T02:21:03Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://news.ycombinator.com/item?id=51042923
-  seen_at: '2026-12-25T02:35:33Z'
+  seen_at: '2026-12-26T02:21:03Z'
   metrics:
-    points: 122
+    points: 128
     comments: 3
   kind: news
 ---

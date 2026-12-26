@@ -39,16 +39,16 @@ summary: The Open-Source, Local-First Alternative to ElevenLabs. Clone voices, d
   dub videos, produce chaptered audiobooks, transcribe 2+ hour media, and run any Hugging Face voice model
   privately on your own hardware — with an OpenAI-compatible REST API and native MCP server built in.
 first_seen: '2026-12-23T02:21:15Z'
-last_seen: '2026-12-25T02:35:37Z'
+last_seen: '2026-12-26T02:21:08Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/nasa8x/voice-studio
-  seen_at: '2026-12-25T02:35:37Z'
+  seen_at: '2026-12-26T02:21:08Z'
   metrics:
-    stars: 107
+    stars: 109
     forks: 53
     open_issues: 1
   kind: product

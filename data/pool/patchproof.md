@@ -29,17 +29,17 @@ url: https://github.com/JayadityaVetsa/PatchProof
 canonical_url: https://github.com/JayadityaVetsa/PatchProof
 summary: an open-source tool for verifying regression tests
 first_seen: '2026-12-25T02:35:33Z'
-last_seen: '2026-12-25T02:35:33Z'
+last_seen: '2026-12-26T02:21:03Z'
 status: watching
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://github.com/JayadityaVetsa/PatchProof
-  seen_at: '2026-12-25T02:35:33Z'
+  seen_at: '2026-12-26T02:21:03Z'
   metrics:
-    points: 5
-    comments: 1
+    points: 6
+    comments: 3
   kind: product
 ---
 

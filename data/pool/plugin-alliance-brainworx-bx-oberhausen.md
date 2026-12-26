@@ -21,16 +21,16 @@ canonical_url: https://halldivya.github.io/plugin-alliance-brainworx-bx-oberhaus
 summary: For mixing engineers, Plugin Alliance Brainworx bx Oberhausen is the Windows plugin that recreates
   a vintage German tube compressor and EQ for bus and master processing.
 first_seen: '2026-12-24T02:39:28Z'
-last_seen: '2026-12-25T02:35:37Z'
+last_seen: '2026-12-26T02:21:08Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://halldivya.github.io/plugin-alliance-brainworx-bx-oberhausen/
-  seen_at: '2026-12-25T02:35:37Z'
+  seen_at: '2026-12-26T02:21:08Z'
   metrics:
-    stars: 220
+    stars: 268
     forks: 0
     open_issues: 0
   kind: product

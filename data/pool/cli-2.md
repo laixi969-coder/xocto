@@ -30,16 +30,16 @@ canonical_url: https://imagine.art/mcp/cli
 summary: 'Official ImagineArt CLI: AI image, video and music generation from your terminal, plus one-command
   MCP setup for Claude Code, Cursor and Codex.'
 first_seen: '2026-12-25T02:35:37Z'
-last_seen: '2026-12-25T02:35:37Z'
+last_seen: '2026-12-26T02:21:08Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://www.imagine.art/mcp/cli
-  seen_at: '2026-12-25T02:35:37Z'
+  seen_at: '2026-12-26T02:21:08Z'
   metrics:
-    stars: 64
+    stars: 73
     forks: 13
     open_issues: 1
   kind: product

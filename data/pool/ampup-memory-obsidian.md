@@ -35,17 +35,17 @@ url: https://github.com/A79-ai/ampup-memory-obsidian
 canonical_url: https://github.com/A79-ai/ampup-memory-obsidian
 summary: Most Obsidian second brains are just notebooks. I tried to fix mine
 first_seen: '2026-12-25T02:35:33Z'
-last_seen: '2026-12-25T02:35:33Z'
+last_seen: '2026-12-26T02:21:03Z'
 status: watching
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://github.com/A79-ai/ampup-memory-obsidian
-  seen_at: '2026-12-25T02:35:33Z'
+  seen_at: '2026-12-26T02:21:03Z'
   metrics:
     points: 5
-    comments: 0
+    comments: 1
   kind: product
 ---
 

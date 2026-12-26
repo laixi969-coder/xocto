@@ -31,17 +31,17 @@ url: https://github.com/anthod0/fast-prompt-guard
 canonical_url: https://github.com/anthod0/fast-prompt-guard
 summary: A 1.15 MB prompt injection model in TypeScript that runs in 0.15ms
 first_seen: '2026-12-25T02:35:33Z'
-last_seen: '2026-12-25T02:35:33Z'
+last_seen: '2026-12-26T02:21:03Z'
 status: watching
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://github.com/anthod0/fast-prompt-guard
-  seen_at: '2026-12-25T02:35:33Z'
+  seen_at: '2026-12-26T02:21:03Z'
   metrics:
-    points: 11
-    comments: 2
+    points: 15
+    comments: 3
   kind: product
 ---
 

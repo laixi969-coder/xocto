@@ -28,18 +28,18 @@ canonical_url: https://github.com/anfreshman/dsh-skydive
 summary: ⚡ Ultra-fast Skydive-style Windows desktop computer-use & transparent voice pet plugin for DeepSeek
   Harness (thinking OFF, streaming micro-actions, 20ms VAD barge-in, <1ms safety brake)
 first_seen: '2026-12-24T02:39:28Z'
-last_seen: '2026-12-25T02:35:37Z'
+last_seen: '2026-12-26T02:21:08Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/anfreshman/dsh-skydive
-  seen_at: '2026-12-25T02:35:37Z'
+  seen_at: '2026-12-26T02:21:08Z'
   metrics:
-    stars: 54
-    forks: 2
-    open_issues: 2
+    stars: 72
+    forks: 3
+    open_issues: 4
   kind: product
 ---
 

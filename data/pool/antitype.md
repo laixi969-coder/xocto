@@ -30,18 +30,18 @@ canonical_url: https://github.com/dominikbraun/antitype
 summary: Spawn a live AI clone of yourself that looks and sounds like you, uses your computer, and answers
   video calls.
 first_seen: '2026-12-23T02:21:15Z'
-last_seen: '2026-12-25T02:35:37Z'
+last_seen: '2026-12-26T02:21:08Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/dominikbraun/antitype
-  seen_at: '2026-12-25T02:35:37Z'
+  seen_at: '2026-12-26T02:21:08Z'
   metrics:
-    stars: 239
-    forks: 48
-    open_issues: 0
+    stars: 268
+    forks: 55
+    open_issues: 1
   kind: product
 ---
 

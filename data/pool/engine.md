@@ -30,8 +30,8 @@ url: https://engine.tastelabs.com/
 canonical_url: https://engine.tastelabs.com
 summary: The Brand API, a taste tool for agents
 first_seen: '2026-09-15T18:45:31Z'
-last_seen: '2026-12-16T09:52:14Z'
-status: rejected
+last_seen: '2026-12-26T02:21:38Z'
+status: pending_filter
 sources:
 - hackernews
 - newssearch
@@ -143,6 +143,11 @@ sightings:
 - source: newssearch
   url: https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NbWZBQnBxUnlaVjJ3RkcxUmhKWTZIanQ2VUY0TFplaFZFOUNKSGQwSTRkSHZYUG5oQXpLcllFR2tMX2hPTFRtWkh0Y2tNSzZVVjcyNEVPODVQYjlPV2N2VUozUU4?oc=5
   seen_at: '2026-12-16T09:52:14Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdUpLcnkwU2FYUkNKZUtLS0ZWOEVvWFNlR2NRV0MzNkZPMGlRRWJNcFhlQko0RHlPNy1fMzVlTmU4X2Qzc2tXYTRBZWVVOHZLLUNHbGFaay1RbHZGRndRUnlIMXZ1bllHY1JueEJzNF9INVFGMWd6b2NKbHlyZWNsYjJKWVdKLVp6b0owOFYwTjF4bDlzZU5LODQ5VUV1MEx5UXZTVW5IM0RnbHhYYnpsU2o4dUNHa1dENkJxeEJGbU43eGllWXRaQ0VRd3lkMHI0YlNtT1RR?oc=5
+  seen_at: '2026-12-26T02:21:38Z'
   metrics: {}
   kind: news
 ---

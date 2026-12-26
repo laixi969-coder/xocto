@@ -21,16 +21,16 @@ canonical_url: https://github.com/PentagonHunterSpike/GPT-Crawler-Knowledge
 summary: GPT Crawler turns website content from one or more URLs into knowledge files for custom GPTs
   and assistants.
 first_seen: '2026-12-10T10:24:57Z'
-last_seen: '2026-12-10T10:24:57Z'
+last_seen: '2026-12-26T02:21:08Z'
 status: pending_filter
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/PentagonHunterSpike/GPT-Crawler-Knowledge
-  seen_at: '2026-12-10T10:24:57Z'
+  seen_at: '2026-12-26T02:21:08Z'
   metrics:
-    stars: 116
+    stars: 75
     forks: 0
     open_issues: 0
   kind: product

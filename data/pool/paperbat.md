@@ -35,18 +35,18 @@ canonical_url: https://github.com/TargetZero1/paperbat/releases/latest
 summary: Free, 100% offline Adobe Acrobat alternative in pure Rust. For only 4.6 MB Desktop PDF Studio
   (Tauri 2 + Leptos WASM), 30-command CLI & 22-tool sandboxed MCP server.
 first_seen: '2026-12-24T02:39:28Z'
-last_seen: '2026-12-25T02:35:37Z'
+last_seen: '2026-12-26T02:21:08Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/TargetZero1/paperbat/releases/latest
-  seen_at: '2026-12-25T02:35:37Z'
+  seen_at: '2026-12-26T02:21:08Z'
   metrics:
-    stars: 380
-    forks: 27
-    open_issues: 4
+    stars: 587
+    forks: 48
+    open_issues: 2
   kind: product
 ---
 

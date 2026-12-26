@@ -20,17 +20,17 @@ url: https://calif.io/research/airdrop
 canonical_url: https://calif.io/research/airdrop
 summary: A full 0-click AirDrop chain from a TLS bug
 first_seen: '2026-12-25T02:35:33Z'
-last_seen: '2026-12-25T02:35:33Z'
-status: rejected
+last_seen: '2026-12-26T02:21:03Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://calif.io/research/airdrop
-  seen_at: '2026-12-25T02:35:33Z'
+  seen_at: '2026-12-26T02:21:03Z'
   metrics:
-    points: 150
-    comments: 39
+    points: 437
+    comments: 133
   kind: news
 ---
 

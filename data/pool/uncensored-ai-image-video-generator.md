@@ -21,33 +21,33 @@ canonical_url: https://dchai.in/g/github.com/sn
 summary: 'Uncensored AI image & video generator for adults (18+). Design a realistic or anime character,
   then get photos and short videos of them right in the chat. No GPU, no setup. Start free: https://dchai.in/g/github.com/sn'
 first_seen: '2026-12-18T01:30:44Z'
-last_seen: '2026-12-25T02:35:37Z'
+last_seen: '2026-12-26T02:21:08Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://dchai.in/g/github.com/sn
-  seen_at: '2026-12-25T02:35:37Z'
+  seen_at: '2026-12-26T02:21:08Z'
   metrics:
     stars: 2362
-    forks: 3
+    forks: 4
     open_issues: 2
   kind: product
 - source: github
   url: https://dchai.in/g/github.com/tn
-  seen_at: '2026-12-25T02:35:37Z'
+  seen_at: '2026-12-26T02:21:08Z'
   metrics:
-    stars: 949
+    stars: 951
     forks: 2
     open_issues: 0
   kind: product
 - source: github
   url: https://dchai.in/g/github.com/ss
-  seen_at: '2026-12-25T02:35:37Z'
+  seen_at: '2026-12-26T02:21:08Z'
   metrics:
-    stars: 1929
-    forks: 8
+    stars: 1932
+    forks: 7
     open_issues: 0
   kind: product
 ---

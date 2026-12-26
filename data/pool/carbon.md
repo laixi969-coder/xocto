@@ -36,7 +36,7 @@ url: https://carbon.ms/self-hosted
 canonical_url: https://carbon.ms/self-hosted
 summary: An open-source manufacturing ERP/MES/QMS
 first_seen: '2026-09-24T00:45:17Z'
-last_seen: '2026-12-08T07:43:35Z'
+last_seen: '2026-12-26T02:21:38Z'
 status: pending_filter
 sources:
 - hackernews
@@ -111,6 +111,11 @@ sightings:
 - source: officialfeeds
   url: https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore/
   seen_at: '2026-12-08T07:43:35Z'
+  metrics: {}
+  kind: news
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMihwFBVV95cUxOa01jRHpWckt0VzdES1cyZFRsOGRDRVllR1lPeWJaVGF0LTY5QkVBZXNTcWRMbm5Pc1ZEUlp6UXJOTXZKMW5WcGhwbktRZ1dGQ3VxTTBKcVgwSENEZHRNNFBjMTJ6Q05LWUZDN1IxZ2ZmXzJEejFGM1pWQmRRaHZlclJ4UGpEUEU?oc=5
+  seen_at: '2026-12-26T02:21:38Z'
   metrics: {}
   kind: news
 ---

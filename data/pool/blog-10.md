@@ -20,8 +20,8 @@ url: https://blog.bustikiller.com/2026/09/25/one-month-without-ai.html
 canonical_url: https://blog.bustikiller.com/2026/09/25/one-month-without-ai.html
 summary: One Month Without AI
 first_seen: '2026-09-26T10:08:21Z'
-last_seen: '2026-12-25T02:35:33Z'
-status: rejected
+last_seen: '2026-12-26T02:21:03Z'
+status: pending_filter
 sources:
 - hackernews
 - marketfeeds
@@ -218,6 +218,13 @@ sightings:
   metrics:
     points: 64
     comments: 36
+  kind: news
+- source: hackernews
+  url: https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a
+  seen_at: '2026-12-26T02:21:03Z'
+  metrics:
+    points: 69
+    comments: 13
   kind: news
 ---
 
