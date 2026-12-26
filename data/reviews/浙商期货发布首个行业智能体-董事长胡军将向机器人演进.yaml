@@ -1,0 +1,44 @@
+- id: req-initial-浙商期货发布首个行业智能体-董事长胡军将向机器人演进-2026-12-26
+  project_slug: 浙商期货发布首个行业智能体-董事长胡军将向机器人演进
+  level: initial
+  reviewed_at: '2026-12-26T02:21:38Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它可能服务实体企业的期货套保与客户服务，但报道未说明具体任务、输入、动作和交付，无法确认解决什么痛点。
+    evidence_ids:
+    - ev-274e4da7e6c38279
+  - gate: consensus
+    status: insufficient
+    reason: 仅有发布报道，未见客户采用、使用反馈或重复使用证据，无法判断场景共识。
+    evidence_ids:
+    - ev-274e4da7e6c38279
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、收费方式或买方，无法判断收入来自期货公司内部降本还是向企业客户收费。
+    evidence_ids:
+    - ev-274e4da7e6c38279
+  - gate: truth
+    status: insufficient
+    reason: 未说明智能体输出是否需人工复核、是否涉及投资建议合规边界，交付确定性无法核验。
+    evidence_ids:
+    - ev-274e4da7e6c38279
+  next_validation: 收集浙商期货官方发布的TradeMate产品说明或客户案例，确认其具体输入、动作、交付物及人工复核边界。
+  market: ''
+  job: 期货公司客户经理在服务实体企业客户时，处理行情、套保需求与研究报告，形成可解释的客户服务建议。
+  job_en: Futures firm relationship managers serving real-economy corporate clients process market data,
+    hedging needs, and research reports to produce explainable client service recommendations.
+  pain: 报道未说明该智能体解决哪一步人工负担，无法确认痛点强度；期货公司服务实体企业时通常需要人工整合行情、研究与客户需求，这是结构推理而非已披露事实。
+  pain_en: The report does not state which manual burden the agent addresses, so pain intensity cannot
+    be confirmed; futures firms serving corporate clients typically need staff to integrate market data,
+    research, and client needs, which is structural inference rather than disclosed fact.
+  current_alternative: 报道未披露现有替代方式；按行业常见做法推断，可能由研究员、客户经理或现有交易与资讯系统人工完成。
+  current_alternative_en: The report does not disclose the current alternative; by common industry practice,
+    it may be handled manually by researchers, relationship managers, or existing trading and information
+    systems.
+  usage_reason: 目前只能确认浙商期货发布了首个行业智能体，无法确认它相较旧做法减少了哪一步负担或改善了哪项可核对结果，因此不能判断哪类用户会在什么情况下选择它。
+  usage_reason_en: Only the launch of Zheshang Futures' first industry agent is confirmed; it is not possible
+    to confirm which step it reduces compared with existing practice or which verifiable result it improves,
+    so it cannot be determined which users would choose it and when.

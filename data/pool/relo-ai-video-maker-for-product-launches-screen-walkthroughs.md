@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMipAFBVV95cUxONF9DeGJWTnJQ
 summary: Relo – AI Video Maker for Product Launches, Screen Walkthroughs & Chat-Based Editing quasa.io
 first_seen: '2026-12-26T02:21:38Z'
 last_seen: '2026-12-26T02:21:38Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -1,0 +1,45 @@
+- id: req-initial-qotion-2026-12-26
+  project_slug: qotion
+  level: initial
+  reviewed_at: '2026-12-26T02:21:08Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决自托管知识库与 AI 代理接入割裂的问题，团队需要同时保留文档协作和代理可读可操作，旧做法是托管知识库或自行拼接接口。
+    evidence_ids:
+    - ev-aa42a1892b4c59aa
+  - gate: consensus
+    status: insufficient
+    reason: 147个星标和28个分叉说明开发者关注，但没有用户反馈、客户案例或持续使用证据，强场景尚未被公开验证。
+    evidence_ids:
+    - ev-aa42a1892b4c59aa
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径，可能通过托管服务、企业支持或捐赠变现，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-aa42a1892b4c59aa
+  - gate: truth
+    status: insufficient
+    reason: 未说明 AI 代理可执行的具体动作、权限边界和人工确认机制，交付确定性与安全边界仍不明确。
+    evidence_ids:
+    - ev-aa42a1892b4c59aa
+  next_validation: 收集 qotion 仓库文档或发布说明中关于 MCP 服务器权限、代理可执行动作和人工确认机制的公开描述。
+  market: ''
+  job: 需要自托管知识库的团队在整理项目文档和数据库时，希望让 AI 代理读取并操作这些内容，同时保留实时协作。
+  job_en: Teams needing a self-hosted knowledge base want AI agents to read and operate on project documents
+    and databases while retaining live co-editing.
+  pain: 团队若使用托管型知识库，数据需放在第三方；若自行搭建文档系统，又缺少数据库、实时协作和代理接入，导致文档与代理工作流割裂。
+  pain_en: Teams using hosted knowledge bases must place data with a third party; teams building their
+    own document systems lack databases, live co-editing, and agent access, splitting documents from agent
+    workflows.
+  current_alternative: 团队通常使用 Notion 等托管知识库，或自行组合文档工具、数据库和脚本接口来接入 AI 代理。
+  current_alternative_en: Teams typically use hosted knowledge bases such as Notion, or combine document
+    tools, databases, and scripted interfaces to connect AI agents.
+  usage_reason: 推断：qotion 把自托管文档、数据库、实时协作和 MCP 服务器放在同一部署中，团队无需分别维护文档系统与代理接口，因此对数据主权敏感且需要代理访问项目资料的团队会选择它；公开材料尚未提供用户反馈或客户案例验证这一动机。
+  usage_reason_en: 'Inference: qotion places self-hosted documents, databases, live co-editing, and an
+    MCP server in one deployment, so teams do not need to maintain separate document systems and agent
+    interfaces; teams sensitive to data sovereignty that need agents to access project material would
+    therefore choose it. Public material does not yet provide user feedback or customer cases verifying
+    this motivation.'

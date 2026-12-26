@@ -1,12 +1,16 @@
 ---
 slug: judges-will-get-an-ai-assistant-traffic-violation-cases-will
-name: 'Judges will get an AI assistant: traffic violation cases will be handled without going to court,
-  using Diia'
+name: Diia
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: 乌克兰宣布法官将获得 AI 助手，交通违法案件将通过 Diia 在不开庭的情况下处理。该变化意味着司法流程中的 AI 辅助从试点走向具体案件类型，可能降低此类案件的审理成本与处理时间；但材料未给出上线时间、覆盖范围或准确率数据，对整体司法
+  AI 采用的影响仍属推断。
 inspiration: ''
-summary_en: ''
+summary_en: Ukraine announced that judges will receive an AI assistant and that traffic violation cases
+  will be handled through Diia without going to court. The change means AI assistance in judicial workflows
+  is moving into a specific case category, which could lower handling costs and time for such cases; however,
+  the material gives no launch date, coverage or accuracy data, so any broader effect on judicial AI adoption
+  remains an inference.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -23,7 +27,7 @@ summary: 'Judges will get an AI assistant: traffic violation cases will be handl
   using Diia Українські Національні Новини (УНН)'
 first_seen: '2026-12-26T02:21:38Z'
 last_seen: '2026-12-26T02:21:38Z'
-status: pending_filter
+status: market_context
 sources:
 - newssearch
 sightings:
@@ -34,7 +38,7 @@ sightings:
   kind: news
 ---
 
-# Judges will get an AI assistant: traffic violation cases will be handled without going to court, using Diia
+# Diia
 
 Judges will get an AI assistant: traffic violation cases will be handled without going to court, using Diia Українські Національні Новини (УНН)
 

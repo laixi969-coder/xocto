@@ -95,3 +95,51 @@
     cache loss after editing a reply, and macOS launch failures, cutting compatibility debugging and repeated
     inference. Inference: teams with data-compliance needs that run coding agents locally would choose
     it for this reason.'
+- id: req-initial-ollama-ollama-v04026-2026-12-26
+  project_slug: ollama-ollama-v04026
+  level: initial
+  reviewed_at: '2026-12-26T02:21:08Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者在私有环境运行开源模型并接入编码代理时，工具调用报错、缓存失效和流式输出慢的具体痛点，旧做法是手工拼接接口。
+    evidence_ids:
+    - ev-61ce3923adc2bf1c
+    - ev-92422269199f6fef
+  - gate: consensus
+    status: insufficient
+    reason: 仅有发布说明与官网自述，缺少开发者社区对本次修复的实际反馈或采用数据，无法判断共识是否形成。
+    evidence_ids:
+    - ev-61ce3923adc2bf1c
+    - ev-b60ee2673b66b921
+  - gate: model
+    status: insufficient
+    reason: 开源免费，官网提到云端模型但未披露定价；付费路径可能是企业私有部署或云模型用量，属推断而非已验证事实。
+    evidence_ids:
+    - ev-22880879d7c872c8
+    - ev-b60ee2673b66b921
+  - gate: truth
+    status: supported
+    reason: 发布说明列明具体修复项，官网说明本地运行与 OpenAI 兼容接口，交付内容可核对；但未披露持续使用或留存数据。
+    evidence_ids:
+    - ev-61ce3923adc2bf1c
+    - ev-92422269199f6fef
+  next_validation: 收集 Ollama 仓库中与本次工具调用、提示缓存修复相关的 issue 讨论与用户反馈，确认开发者是否实际采用该版本。
+  market: ''
+  job: 开发者在本地或私有环境运行开源模型，并通过 OpenAI 兼容接口接入 Claude Code 等编码代理，完成代码生成与工具调用任务。
+  job_en: Developers run open models locally or in private environments and connect them via OpenAI-compatible
+    APIs to coding agents such as Claude Code to complete code generation and tool-calling tasks.
+  pain: 本地模型接入编码代理时，工具调用参数为空会报错、编辑回复后缓存失效导致重复计算、长回复流式输出慢，都会打断开发者的编码循环。
+  pain_en: When local models are wired into coding agents, empty tool-call arguments throw errors, cache
+    invalidation after editing a reply forces recomputation, and slow streaming of long responses interrupts
+    the developer's coding loop.
+  current_alternative: 开发者此前多直接调用云端模型 API，或自行用脚本拼接本地模型与代理接口，遇到工具调用和缓存问题需手工排查。
+  current_alternative_en: Developers previously called cloud model APIs directly or hand-wired local models
+    to agent interfaces with scripts, debugging tool-call and caching issues manually.
+  usage_reason: 推断：相较手工拼接本地模型与代理接口，Ollama 在本次版本中直接修复空参数工具调用报错、保留编辑后的提示缓存并加快长回复流式输出，减少了开发者排查接口故障和重复计算的那一步，因此有数据合规要求、需在私有环境跑编码代理的团队会选它。
+  usage_reason_en: 'Inference: compared with hand-wiring local models to agent interfaces, this Ollama
+    release directly fixes empty-argument tool-call errors, retains the prompt cache after edits, and
+    speeds up long-response streaming, removing the step of debugging interface failures and recomputation;
+    teams with data-compliance needs running coding agents privately would choose it.'

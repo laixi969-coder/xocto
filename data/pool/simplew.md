@@ -21,7 +21,7 @@ canonical_url: https://simplew.net
 summary: Lightweight C# Web Server with optional addons
 first_seen: '2026-09-08T21:16:25Z'
 last_seen: '2026-09-10T05:13:24Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

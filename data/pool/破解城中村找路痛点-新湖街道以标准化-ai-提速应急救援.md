@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiTEFVX3lxTFBpbDRUbF94RHlf
 summary: 破解城中村找路痛点 新湖街道以标准化 + AI 提速应急救援 凤凰网
 first_seen: '2026-12-26T02:21:38Z'
 last_seen: '2026-12-26T02:21:38Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

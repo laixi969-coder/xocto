@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE5ZaWlrN1FYbkx0
 summary: 快速了解！三星应用商店或将引入AI生成应用概览功能 凤凰网
 first_seen: '2026-12-26T02:21:38Z'
 last_seen: '2026-12-26T02:21:38Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

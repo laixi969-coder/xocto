@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiYkFVX3lxTE5TTTFBbzNRNXEx
 summary: 网络安全事件敲响警钟，这家CDN龙头盈利质量与成长属性或面临重估丨机构调研 证券之星
 first_seen: '2026-12-26T02:21:38Z'
 last_seen: '2026-12-26T02:21:38Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

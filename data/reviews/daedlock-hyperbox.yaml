@@ -1,0 +1,41 @@
+- id: req-initial-daedlock-hyperbox-2026-12-26
+  project_slug: daedlock-hyperbox
+  level: initial
+  reviewed_at: '2026-12-26T02:21:03Z'
+  verdict: pseudo_demand
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: challenged
+    reason: 它解决邮件客户端响应慢的问题，但材料未说明 AI 能力，需求强度与差异化未明。
+    evidence_ids:
+    - ev-6b5e1b16664f2883
+  - gate: consensus
+    status: insufficient
+    reason: 仅有社区讨论热度，缺少用户采用或留存证据。
+    evidence_ids:
+    - ev-6b5e1b16664f2883
+  - gate: model
+    status: insufficient
+    reason: 开源项目，付费路径未在材料中说明。
+    evidence_ids:
+    - ev-6b5e1b16664f2883
+  - gate: truth
+    status: insufficient
+    reason: 速度优势与交付稳定性缺少可核对数据。
+    evidence_ids:
+    - ev-6b5e1b16664f2883
+  next_validation: 查看 Hyperbox 仓库的 README 与 issue，确认是否具备 AI 功能及用户反馈中的速度与稳定性表现。
+  market: ''
+  job: 个人用户在桌面端处理大量邮件时，使用 Hyperbox 快速收发与检索邮件。
+  job_en: Individual users handling large volumes of email on desktop use Hyperbox to send, receive and
+    search mail quickly.
+  pain: 现有邮件客户端在大量邮件下可能响应慢，用户希望更快地收发与检索。
+  pain_en: Existing email clients may respond slowly with large mailboxes, and users want faster sending,
+    receiving and search.
+  current_alternative: 用户目前使用系统自带或主流桌面邮件客户端处理邮件。
+  current_alternative_en: Users currently use built-in or mainstream desktop email clients to handle mail.
+  usage_reason: 推断：相较现有客户端，Hyperbox 以速度作为卖点，可能减少加载与检索等待，因此对邮件量大、在意响应速度的用户有吸引力；但材料未说明 AI 能力，需求强度未明。
+  usage_reason_en: 'Inference: compared with existing clients, Hyperbox markets speed, which may cut loading
+    and search waits and appeal to users with large mailboxes; the material does not describe AI capabilities,
+    so demand strength is unclear.'

@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMilwFBVV95cUxQdk56cTNPQVRj
 summary: Hedge funds have halved their chip bet, Morgan Stanley data shows Startup Fortune
 first_seen: '2026-12-26T02:21:38Z'
 last_seen: '2026-12-26T02:21:38Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMizAFBVV95cUxPVmIyV2gzenlw
 summary: Government endorses launch of AI assistant for judges handling traffic violation cases Ukranews
 first_seen: '2026-12-26T02:21:38Z'
 last_seen: '2026-12-26T02:21:38Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

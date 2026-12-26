@@ -21,7 +21,7 @@ canonical_url: https://pipnote.app
 summary: Share a reminder they can't peek at until it arrives
 first_seen: '2026-09-08T19:48:25Z'
 last_seen: '2026-09-10T05:13:24Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

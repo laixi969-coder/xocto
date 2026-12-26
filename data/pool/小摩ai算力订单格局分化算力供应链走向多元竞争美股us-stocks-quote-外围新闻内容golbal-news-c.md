@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiigFBVV95cUxNRmNjT2dUOGRT
 summary: 小摩：AI算力订单格局分化算力供应链走向多元竞争美股US Stocks Quote - 外围新闻内容Golbal News Content AASTOCKS.com
 first_seen: '2026-12-26T02:21:38Z'
 last_seen: '2026-12-26T02:21:38Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

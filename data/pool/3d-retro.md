@@ -21,7 +21,7 @@ canonical_url: https://3d-retro.com/experiments/vortex
 summary: Browser viz of OpenAI's "spaghetti" Navier–Stokes vortex (illustration)
 first_seen: '2026-09-08T20:28:33Z'
 last_seen: '2026-09-10T05:13:24Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

@@ -1,0 +1,42 @@
+- id: req-initial-dormer-2026-12-26
+  project_slug: dormer
+  level: initial
+  reviewed_at: '2026-12-26T02:21:08Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图提供确定性渲染，但公开材料未说明具体用户任务、旧流程痛点或不采用后果，且未显示 AI 环节。
+    evidence_ids:
+    - ev-c25eea3babb338dd
+  - gate: consensus
+    status: insufficient
+    reason: 410个星标和20个分叉只反映关注度，没有用户反馈、客户案例或持续采用证据。
+    evidence_ids:
+    - ev-c25eea3babb338dd
+  - gate: model
+    status: insufficient
+    reason: 公开材料未说明付费方、定价或商业路径；作为开源引擎，可能的模式是开发者采用或商业支持，但这是推断。
+    evidence_ids:
+    - ev-c25eea3babb338dd
+  - gate: truth
+    status: insufficient
+    reason: 未说明确定性渲染的适用范围、平台限制和与 WebKit 视图及硬件媒体的兼容边界，交付确定性尚无法判断。
+    evidence_ids:
+    - ev-c25eea3babb338dd
+  next_validation: 收集该项目的公开文档或仓库议题，核验其确定性渲染的适用范围、平台限制以及是否包含 AI 能力。
+  market: ''
+  job: macOS 应用开发者在需要可重复的界面或媒体渲染结果时，用该引擎处理 WebKit 视图和硬件媒体并取得确定性输出。
+  job_en: macOS app developers use the engine to process WebKit views and hardware media and obtain deterministic
+    output when they need repeatable interface or media rendering.
+  pain: 公开材料只说明引擎具有确定性渲染能力，没有说明现有渲染流程的具体痛点或结果不一致造成的后果。
+  pain_en: Public material only states that the engine provides deterministic rendering; it does not identify
+    a specific pain in existing rendering workflows or the consequences of inconsistent results.
+  current_alternative: 公开材料未列出替代方案；按常见做法，开发者可能使用系统 WebKit 或现有渲染工具，但这一点属于推断。
+  current_alternative_en: Public material lists no alternatives; by common practice developers may use
+    system WebKit or existing rendering tools, but this is inference.
+  usage_reason: 推断：若确定性输出能减少渲染结果比对和复现的负担，需要稳定复现界面或媒体输出的 macOS 开发团队可能选择它；公开材料未给出对比结果。
+  usage_reason_en: 'Inference: if deterministic output reduces the burden of comparing and reproducing
+    rendering results, macOS development teams needing stable reproduction may choose it; public material
+    gives no comparison results.'

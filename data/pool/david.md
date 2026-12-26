@@ -21,7 +21,7 @@ canonical_url: https://david.alvarezrosa.com
 summary: I hid an easter egg on my homepage
 first_seen: '2026-11-30T03:27:17Z'
 last_seen: '2026-12-26T02:21:38Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 - newssearch

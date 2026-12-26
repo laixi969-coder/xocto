@@ -1,0 +1,42 @@
+- id: req-initial-datalogic-deploys-smart-shopping-devices-in-italian-hypermar-2026-12-26
+  project_slug: datalogic-deploys-smart-shopping-devices-in-italian-hypermar
+  level: initial
+  reviewed_at: '2026-12-26T02:21:38Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图服务店内购物任务，但材料未说明具体痛点、AI 动作或交付结果，价值结构无法还原。
+    evidence_ids:
+    - ev-b8daab85b2db54d1
+  - gate: consensus
+    status: insufficient
+    reason: 仅有一家超市的部署事实，缺少顾客反馈、使用规模或重复使用证据。
+    evidence_ids:
+    - ev-b8daab85b2db54d1
+  - gate: model
+    status: insufficient
+    reason: 材料未说明设备由谁采购、如何收费，或部署是否形成可重复交付。
+    evidence_ids:
+    - ev-b8daab85b2db54d1
+  - gate: truth
+    status: insufficient
+    reason: 无法核验设备是否真正处理商品信息、是否具备 AI 能力，以及顾客是否完成预期任务。
+    evidence_ids:
+    - ev-b8daab85b2db54d1
+  next_validation: 收集 Datalogic 官方或该意大利超市发布的设备型号、功能说明与门店使用结果，确认其 AI 动作和购物交付。
+  market: ''
+  job: 超市顾客在店内选购商品时，使用智能购物设备处理商品信息并完成购物任务；具体流程仍待核验。
+  job_en: Shoppers in a hypermarket use smart shopping devices to process product information and complete
+    shopping tasks; the exact workflow remains to be verified.
+  pain: 候选材料未说明顾客遇到的具体痛点，也未说明设备替代了人工导购、纸质清单还是固定收银台中的哪一步。
+  pain_en: 'The candidate material does not identify the shopper''s specific pain point or which step
+    the devices replace: staff assistance, paper lists, or fixed checkout.'
+  current_alternative: 候选材料未提供旧流程或替代方式，无法确认顾客此前如何完成同一购物任务。
+  current_alternative_en: The candidate material provides no prior workflow or alternative, so it is unclear
+    how shoppers previously completed the same task.
+  usage_reason: 仅能确认设备已在门店部署；由于缺少功能、使用反馈和结果数据，无法判断顾客为何选择它，也无法判断它相较旧做法减少了哪一步负担。
+  usage_reason_en: Only the in-store deployment is confirmed. Without functionality, user feedback, or
+    outcome data, it is impossible to determine why shoppers would choose the devices or which burden
+    they reduce compared with prior practice.

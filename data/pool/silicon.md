@@ -3,27 +3,30 @@ slug: silicon
 name: silicon
 builder: yenniejun111
 category: AI + 生活
-summary_zh: 对芯片制造好奇的工程师或学生在自学时，打开这个交互式指南，逐步浏览 GPU 从设计到制造的流程，最终获得对制造环节的理解；是否含 AI 生成内容及具体交互形式仍待核验。
-inspiration: 趋势是硬科技知识被做成可交互的科普内容。切入可从半导体或工程教育入手，面向学生与转行工程师做付费课程或企业培训；但需先确认它是否真有 AI 成分与持续内容供给。
-summary_en: Engineers or students curious about chipmaking open this interactive guide while self-studying,
-  stepping through how a GPU goes from design to manufacturing to gain an understanding of the process;
-  whether it uses AI-generated content and its exact interaction form still need verification.
-inspiration_en: The trend is hard-tech knowledge turned into interactive explainers. An entry point is
-  semiconductor or engineering education, selling courses or corporate training to students and career-switchers;
-  first confirm whether it truly has an AI component and sustained content supply.
+summary_zh: 对芯片制造好奇的工程师或学生在自学时打开这份交互式指南，逐步查看 GPU 从设计到制造的过程，以理解各环节如何衔接；材料未说明 AI 具体接收什么输入、执行什么动作，也未说明最终交付形式，具体流程仍待核验。
+inspiration: 趋势是芯片制造知识正被做成可逐步操作的交互式学习材料，而不是静态文章。切入可从半导体教育或职业培训进入，把复杂工艺拆成可检查的步骤；但该候选未披露 AI 环节与收费方式，需先确认它是否真的由
+  AI 生成或驱动，以及谁为学习结果付费。
+summary_en: Engineers or students curious about chipmaking open this interactive guide while self-studying
+  and step through how a GPU goes from design to manufacturing to understand how the stages connect. The
+  material does not specify what input AI receives, what action it performs, or the final deliverable,
+  so the concrete workflow remains unverified.
+inspiration_en: The trend is that chipmaking knowledge is being turned into step-by-step interactive learning
+  material rather than static articles. A possible entry is semiconductor education or vocational training,
+  breaking complex processes into checkable steps; however, the candidate discloses neither an AI component
+  nor pricing, so it is unclear whether AI generates or drives the guide and who pays for learning outcomes.
 priority_review: false
 project_type: new_application
 industries:
 - 教育
 - 半导体
 industries_en:
-- education
-- semiconductors
+- Education
+- Semiconductors
 jobs:
-- 对芯片制造好奇的工程师或学生在自学时，通过交互式指南理解 GPU 从设计到制造的过程
+- 自学芯片制造的工程师或学生，在阅读 GPU 设计与制造材料时，通过交互式指南逐步理解从设计到制造的过程
 jobs_en:
-- Engineers or students curious about chipmaking use an interactive guide while self-studying to understand
-  how a GPU goes from design to manufacturing
+- Engineers or students self-studying chipmaking who step through an interactive guide to understand how
+  a GPU goes from design to manufacturing
 regions: []
 regions_en: []
 open_source: false
@@ -32,7 +35,7 @@ canonical_url: https://silicon.artfish.ai
 summary: An interactive guide to how GPUs are made
 first_seen: '2026-12-14T10:00:27Z'
 last_seen: '2026-12-26T02:21:38Z'
-status: pending_filter
+status: watching
 sources:
 - hackernews
 - newssearch

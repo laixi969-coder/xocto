@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMinwFBVV95cUxQdVNOeFZOQmNu
 summary: Cooklist – AI Grocery Shopping Platform, Meal Planning & Automated Cart Building Quasa.io
 first_seen: '2026-12-26T02:21:38Z'
 last_seen: '2026-12-26T02:21:38Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

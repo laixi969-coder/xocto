@@ -21,7 +21,7 @@ canonical_url: https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf
 summary: locked my account 48h later, and refused any refund [pdf]
 first_seen: '2026-12-25T02:35:33Z'
 last_seen: '2026-12-26T02:21:03Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

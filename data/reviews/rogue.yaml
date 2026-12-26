@@ -1,0 +1,44 @@
+- id: req-initial-rogue-2026-12-26
+  project_slug: rogue
+  level: initial
+  reviewed_at: '2026-12-26T02:21:03Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开放权重模型行为难以定向、可审计修改的问题，痛点来自拒绝向量易被绕过和微调成本高，属于工作流推理。
+    evidence_ids:
+    - ev-92867a199dbc6b38
+  - gate: consensus
+    status: insufficient
+    reason: 仅有社区讨论热度，缺少用户反馈或客户案例说明谁在什么场景下采用。
+    evidence_ids:
+    - ev-92867a199dbc6b38
+  - gate: model
+    status: insufficient
+    reason: 开源项目，未披露定价或付费路径；可能通过托管服务或企业支持变现，这是判断而非事实。
+    evidence_ids:
+    - ev-92867a199dbc6b38
+  - gate: truth
+    status: insufficient
+    reason: 未提供编辑效果、副作用评估或安全边界说明，承诺能否确定性交付尚不清楚。
+    evidence_ids:
+    - ev-92867a199dbc6b38
+  next_validation: 收集 Rogue 仓库的 README、issue 与讨论，核验其编辑方法的效果评测、副作用说明及是否有部署方公开使用案例。
+  market: ''
+  job: 模型开发者或部署方需要让开放权重模型在特定场景下改变行为（如减少某类输出、调整语气）时，处理模型权重与行为数据，完成定向修改并确认没有破坏其他能力。
+  job_en: When model developers or deployers need an open-weight model to behave differently in a specific
+    setting (e.g., suppress certain outputs, adjust tone), they process weights and behavior data to make
+    targeted edits and confirm other capabilities are intact.
+  pain: 现有做法依赖拒绝向量或提示词约束，容易被绕过、增加推理开销，且难以审计修改是否生效；手工微调又需要大量标注数据和算力。
+  pain_en: Current practice relies on refusal vectors or prompt constraints, which are easy to bypass,
+    add inference overhead and are hard to audit; manual fine-tuning needs large labeled data and compute.
+  current_alternative: 使用拒绝向量、系统提示词约束，或自行收集数据做全量微调。
+  current_alternative_en: Using refusal vectors, system-prompt constraints, or collecting data for full
+    fine-tuning.
+  usage_reason: 推断：Rogue 直接编辑权重而非叠加拒绝向量，可能减少推理时的额外约束与绕过风险，并让修改可被检查；需要可控、可审计模型行为的部署方会在合规或品牌语气调整时选择它，但效果与副作用尚无公开评测支持。
+  usage_reason_en: 'Inference: by editing weights directly instead of layering a refusal vector, Rogue
+    may reduce inference-time constraints and bypass risk and make edits inspectable; deployers needing
+    controllable, auditable model behavior would choose it for compliance or tone adjustments, but public
+    evaluation of effects and side effects is lacking.'

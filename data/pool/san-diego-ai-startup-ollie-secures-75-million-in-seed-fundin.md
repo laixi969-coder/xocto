@@ -1,6 +1,6 @@
 ---
 slug: san-diego-ai-startup-ollie-secures-75-million-in-seed-fundin
-name: San Diego AI startup Ollie secures $7.5 million in seed funding
+name: Ollie
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMitAFBVV95cUxOSkEzTmtBYTJj
 summary: San Diego AI startup Ollie secures $7.5 million in seed funding The American Bazaar
 first_seen: '2026-09-08T22:22:21Z'
 last_seen: '2026-09-10T05:14:03Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# San Diego AI startup Ollie secures $7.5 million in seed funding
+# Ollie
 
 San Diego AI startup Ollie secures $7.5 million in seed funding The American Bazaar
 

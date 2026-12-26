@@ -1,18 +1,33 @@
 ---
 slug: langgenius-dify-v1211
-name: 'langgenius/dify: v1.21.1'
+name: Dify
 builder: langgenius
-category: ''
-summary_zh: ''
-inspiration: ''
-summary_en: ''
-inspiration_en: ''
+category: AI + 开发
+summary_zh: 企业应用开发者在搭建内部 AI 应用时打开 Dify，用语音或文字描述需求，由 Point and Talk 直接改工作流画布，也可从 Claude Code 或 Codex 构建并测试应用，并为每个接入的
+  MCP agent 限定可访问范围；最终拿到可运行的工作流，部署时仍需人工确认 worker 升级顺序。
+inspiration: 趋势：AI 应用搭建正从拖拽画布转向用自然语言或编码代理直接改工作流，并把 agent 权限收进平台治理。切入：面向有内部系统集成需求的中型企业，从“需求描述到可运行工作流”的交付环节进入，卖部署与权限治理服务，而非再做一个通用搭建器。
+summary_en: 'Enterprise app developers open Dify to build internal AI apps: Point and Talk turns spoken
+  or typed requests into workflow-canvas edits, apps can also be built and tested from Claude Code or
+  Codex, and each connected MCP agent''s access can be scoped. The deliverable is a runnable workflow;
+  operators still confirm worker upgrade order during deployment.'
+inspiration_en: 'Trend: building AI apps is shifting from drag-and-drop canvases to natural-language or
+  coding-agent edits, with agent permissions folded into platform governance. Entry: target mid-size firms
+  integrating internal systems, starting at the requirement-to-runnable-workflow handoff and selling deployment
+  and permission governance rather than another generic builder.'
 priority_review: false
 project_type: open_source
-industries: []
-industries_en: []
-jobs: []
-jobs_en: []
+industries:
+- 软件与信息技术服务
+industries_en:
+- Software and IT services
+jobs:
+- 企业应用开发者在搭建内部 AI 应用时，把语音或文字需求转成工作流画布修改并测试交付
+- 平台运维人员在滚动部署时按升级顺序处理 Celery worker 与 Redis 内存问题
+jobs_en:
+- Enterprise app developers turn spoken or typed requirements into workflow-canvas edits and test the
+  resulting AI app
+- Platform operators follow the worker upgrade order during rolling deployments to handle Celery and Redis
+  memory issues
 regions: []
 regions_en: []
 open_source: true
@@ -200,7 +215,7 @@ summary: "**Dify 1.21.1 lets you build and test apps from Claude Code or Codex a
   \ public URL."
 first_seen: '2026-12-26T02:21:08Z'
 last_seen: '2026-12-26T02:21:08Z'
-status: pending_filter
+status: queued
 sources:
 - github
 sightings:
@@ -212,7 +227,7 @@ sightings:
   kind: news
 ---
 
-# langgenius/dify: v1.21.1
+# Dify
 
 **Dify 1.21.1 lets you build and test apps from Claude Code or Codex and choose what each connected MCP agent can access.** Point and Talk turns a spoken or typed request into edits on your workflow canvas. Studio opens faster, and long-running Celery workers get a fix for a Redis memory leak. If you run a rolling deployment, review the worker upgrade order before you start.
 

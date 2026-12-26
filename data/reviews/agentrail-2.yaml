@@ -1,0 +1,42 @@
+- id: req-initial-agentrail-2-2026-12-26
+  project_slug: agentrail-2
+  level: initial
+  reviewed_at: '2026-12-26T02:21:08Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决代理能否发现并使用产品的问题，痛点在于团队看不到代理卡点；属工作流推理。
+    evidence_ids:
+    - ev-dd0b55ce3310e722
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库关注度，缺少客户案例或用户反馈证明团队已把它用于日常检查。
+    evidence_ids:
+    - ev-dd0b55ce3310e722
+  - gate: model
+    status: insufficient
+    reason: 开源项目，未披露定价或付费路径；买方可能是 SaaS 增长团队，属推断。
+    evidence_ids:
+    - ev-dd0b55ce3310e722
+  - gate: truth
+    status: insufficient
+    reason: 未说明检测方式与结果可信度，代理卡点判断是否准确、人工如何确认均未核验。
+    evidence_ids:
+    - ev-dd0b55ce3310e722
+  next_validation: 收集该开源仓库的 issue、讨论或官方文档，确认其检测代理卡点的具体方式与输出报告形态。
+  market: ''
+  job: 产品与增长团队在 AI 代理成为新入口时，检查代理能否发现、选择并完成产品关键操作，定位卡点并修复。
+  job_en: Product and growth teams checking whether AI agents can discover, choose, and complete key product
+    actions, then locating and fixing where agents get stuck.
+  pain: 现有分析工具面向人类点击路径，团队看不到代理在哪一步放弃或误选，只能靠猜测改页面。
+  pain_en: Existing analytics target human click paths, so teams cannot see where agents abandon or mis-select
+    and must guess at page changes.
+  current_alternative: 人工用多个代理反复试用产品、查看服务器日志，或依赖通用网站分析工具。
+  current_alternative_en: Manually running several agents against the product, reading server logs, or
+    relying on generic web analytics.
+  usage_reason: 推断：它把代理的发现与操作过程集中呈现并标出卡点，团队可直接针对失败步骤修改，而不必逐个代理手工复现；面向已出现代理访问的 SaaS 与电商团队。
+  usage_reason_en: 'Inference: it consolidates agent discovery and action traces and flags failure points,
+    so teams can fix the failing step directly instead of reproducing it agent by agent; aimed at SaaS
+    and e-commerce teams already seeing agent visits.'

@@ -21,7 +21,7 @@ canonical_url: https://vercel.com/changelog/deployment-step-now-10-faster
 summary: ''
 first_seen: '2026-09-08T22:00:00Z'
 last_seen: '2026-09-10T05:13:54Z'
-status: pending_filter
+status: rejected
 sources:
 - officialfeeds
 sightings:

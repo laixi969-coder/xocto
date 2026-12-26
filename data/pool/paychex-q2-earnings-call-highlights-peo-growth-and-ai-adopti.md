@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiugFBVV95cUxQQnA3d1FCWVhr
 summary: Paychex Q2 Earnings Call Highlights PEO Growth and AI Adoption TradingView
 first_seen: '2026-12-24T02:40:11Z'
 last_seen: '2026-12-26T02:21:38Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

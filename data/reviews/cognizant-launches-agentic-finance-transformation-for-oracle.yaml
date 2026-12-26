@@ -1,0 +1,42 @@
+- id: req-initial-cognizant-launches-agentic-finance-transformation-for-oracle-2026-12-26
+  project_slug: cognizant-launches-agentic-finance-transformation-for-oracle
+  level: initial
+  reviewed_at: '2026-12-26T02:21:38Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决财务对账与报表的重复手工操作，属于具体企业流程任务。
+    evidence_ids:
+    - ev-4998b6042731663e
+  - gate: consensus
+    status: insufficient
+    reason: 仅有发布消息，缺少客户采用或部署案例。
+    evidence_ids:
+    - ev-4998b6042731663e
+  - gate: model
+    status: insufficient
+    reason: 企业服务付费路径可能存在，但定价与合同模式未披露。
+    evidence_ids:
+    - ev-4998b6042731663e
+  - gate: truth
+    status: insufficient
+    reason: 代理在财务流程中的准确性、审计与人工确认边界未说明。
+    evidence_ids:
+    - ev-4998b6042731663e
+  next_validation: 收集 Cognizant 官方对该方案的说明页或客户案例，核对具体财务流程、定价与人工审核边界。
+  market: ''
+  job: 企业财务团队在 Oracle 财务系统中处理对账、报表等重复流程时，借助代理完成部分操作并核对结果。
+  job_en: Corporate finance teams use agents to handle repetitive reconciliation and reporting steps in
+    Oracle finance systems and verify results.
+  pain: 财务对账与报表流程重复且耗时，人工核对易出错，团队希望减少手工操作。
+  pain_en: Finance reconciliation and reporting are repetitive and time-consuming, manual checks are error-prone,
+    and teams want to reduce manual work.
+  current_alternative: 团队目前依靠财务人员手工在 Oracle 中操作，或使用传统自动化脚本处理固定流程。
+  current_alternative_en: Teams currently rely on finance staff operating Oracle manually or traditional
+    automation scripts for fixed processes.
+  usage_reason: 推断：相较手工操作，代理能直接执行对账等步骤并产出结果，减少逐项录入与核对负担，因此处理高频重复财务流程的团队会尝试。
+  usage_reason_en: 'Inference: compared with manual work, agents can execute reconciliation steps and
+    produce results directly, cutting item-by-item entry and checking, so teams handling high-frequency
+    finance processes will try it.'

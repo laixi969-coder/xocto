@@ -21,7 +21,7 @@ canonical_url: https://inceptionlabs.ai/blog/introducing-mercury-2-5
 summary: ''
 first_seen: '2026-09-08T20:14:52Z'
 last_seen: '2026-09-10T05:13:24Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

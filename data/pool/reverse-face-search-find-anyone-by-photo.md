@@ -21,7 +21,7 @@ canonical_url: https://huggingface.co/spaces/ajoga1710/Face-Search-Online
 summary: Free reverse face search — find anyone by photo
 first_seen: '2026-12-26T02:21:29Z'
 last_seen: '2026-12-26T02:21:29Z'
-status: pending_filter
+status: rejected
 sources:
 - huggingface
 sightings:

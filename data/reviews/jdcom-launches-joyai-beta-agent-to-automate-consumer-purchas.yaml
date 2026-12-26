@@ -1,0 +1,42 @@
+- id: req-initial-jdcom-launches-joyai-beta-agent-to-automate-consumer-purchas-2026-12-26
+  project_slug: jdcom-launches-joyai-beta-agent-to-automate-consumer-purchas
+  level: initial
+  reviewed_at: '2026-12-26T02:21:38Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决消费者购物时反复筛选、比价和下单的繁琐任务，痛点来自购物流程本身；自动化范围与人工确认机制尚未披露。
+    evidence_ids:
+    - ev-7884af8779f70029
+  - gate: consensus
+    status: insufficient
+    reason: 目前只有发布消息，没有用户采用、使用反馈或持续使用数据，无法判断消费者是否接受代理代为购买。
+    evidence_ids:
+    - ev-7884af8779f70029
+  - gate: model
+    status: insufficient
+    reason: 由京东平台自建，可能通过交易佣金或平台服务变现，但材料未披露定价、收费方式或买方。
+    evidence_ids:
+    - ev-7884af8779f70029
+  - gate: truth
+    status: insufficient
+    reason: 代理能否确定性完成下单、如何处理支付与退货、人工确认边界均未说明，交付可靠性尚无法核对。
+    evidence_ids:
+    - ev-7884af8779f70029
+  next_validation: 收集京东官方关于 JoyAI 代理的发布说明或帮助文档，核对可自动化的购买环节、人工确认与支付边界。
+  market: ''
+  job: 消费者在京东购物时，把商品筛选、比价和下单交给代理处理，并确认最终购买结果。
+  job_en: Consumers shopping on JD.com delegate product screening, price comparison and ordering to an
+    agent, then confirm the final purchase.
+  pain: 购物需要在多个商品页之间反复筛选、比价和填写订单，步骤繁琐且容易漏掉更优选项；这是从购物任务结构作出的推断。
+  pain_en: Shopping requires repeatedly screening product pages, comparing prices and filling orders,
+    which is tedious and easy to miss better options; this is an inference from the task structure.
+  current_alternative: 消费者目前主要依靠平台搜索、筛选器、评价和优惠券页面自行完成比价与下单。
+  current_alternative_en: Consumers currently rely on platform search, filters, reviews and coupon pages
+    to compare and order themselves.
+  usage_reason: 推断：代理直接接收购物需求并代为执行筛选、比价和下单，减少消费者逐页浏览和填写订单的步骤，因此追求省时或高复购的消费者可能选择它；实际采用动机尚无用户反馈支持。
+  usage_reason_en: 'Inference: the agent receives a shopping request and performs screening, comparison
+    and ordering, reducing page-by-page browsing and order entry, so time-sensitive or high-repurchase
+    consumers may choose it; actual adoption motives lack user feedback.'

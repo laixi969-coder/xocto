@@ -22,7 +22,7 @@ summary: TanStack AI is a type-safe TypeScript SDK for building provider-agnosti
   and multimodal applications.
 first_seen: '2026-12-10T10:24:57Z'
 last_seen: '2026-12-26T02:21:08Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

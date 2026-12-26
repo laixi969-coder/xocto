@@ -1,0 +1,45 @@
+- id: req-initial-reva-2026-12-26
+  project_slug: reva
+  level: initial
+  reviewed_at: '2026-12-26T02:21:08Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决陌生二进制分析中工具切换、样本执行风险和人工整理耗时的问题，目标是让研究人员在隔离环境中获得可复核的分析发现。
+    evidence_ids:
+    - ev-fc2b5f7cedb4417f
+  - gate: consensus
+    status: insufficient
+    reason: 仓库有 49 个星标和 12 个分叉，说明开发者关注，但没有用户反馈、部署案例或持续使用证据，不能证明已进入安全工作流。
+    evidence_ids:
+    - ev-fc2b5f7cedb4417f
+  - gate: model
+    status: insufficient
+    reason: 作为开源项目，可能通过企业支持、托管部署或安全服务收费，但材料未披露任何定价或付费路径；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-fc2b5f7cedb4417f
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明沙箱隔离强度、AI 分析结果的准确率、证据留存方式和人工确认边界，无法确认安全承诺能否确定性交付。
+    evidence_ids:
+    - ev-fc2b5f7cedb4417f
+  next_validation: 收集 reva 仓库文档或公开演示中的沙箱隔离说明、分析报告样例和人工复核流程，核验其安全边界与交付结果。
+  market: ''
+  job: 安全研究人员在收到来源不明的二进制样本时，把文件交给自托管工作台，由 AI 分析员在逐文件沙箱中辅助检查并整理发现，供人工复核。
+  job_en: When security researchers receive binaries of unknown origin, they submit files to a self-hosted
+    workbench, where an AI analyst assists inspection in a per-file sandbox and organizes findings for
+    human review.
+  pain: 逆向分析需要反复切换反汇编、调试和脚本工具，陌生样本还可能带来执行风险；人工整理分析过程耗时且容易遗漏。
+  pain_en: Reverse engineering requires repeatedly switching among disassembly, debugging, and scripting
+    tools, while unfamiliar samples may pose execution risks; manually organizing the analysis is time-consuming
+    and error-prone.
+  current_alternative: 研究人员通常使用 IDA、Ghidra、调试器和自写脚本，在隔离虚拟机中手工分析并记录结果。
+  current_alternative_en: Researchers typically use IDA, Ghidra, debuggers, and custom scripts, manually
+    analyzing samples in isolated virtual machines and recording results.
+  usage_reason: 推断：若 reva 能把样本隔离、工具调用和 AI 分析整理放进同一工作台，研究人员可减少在多个工具间切换和手工汇总的步骤；重视自托管与样本隔离的安全团队会因此选择它。当前材料未证明分析准确率或人工复核流程。
+  usage_reason_en: 'Inference: if reva combines sample isolation, tool invocation, and AI-assisted analysis
+    in one workbench, researchers can reduce tool switching and manual aggregation; security teams valuing
+    self-hosting and sample isolation would choose it. Current materials do not prove analysis accuracy
+    or the human-review workflow.'

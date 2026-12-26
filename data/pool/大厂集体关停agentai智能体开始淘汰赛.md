@@ -3,9 +3,12 @@ slug: 大厂集体关停agentai智能体开始淘汰赛
 name: 大厂集体关停Agent：AI智能体开始淘汰赛
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: 2026年12月，多家大型科技公司被报道集体关停其AI智能体（Agent）产品，智能体赛道进入淘汰阶段。这意味着智能体应用的竞争从功能堆叠转向留存与商业闭环，交付方需面对更严格的成本与效果验证。
 inspiration: ''
-summary_en: ''
+summary_en: In December 2026, several major technology companies were reported to be shutting down their
+  AI agent products, marking an elimination phase for the agent segment. This implies that competition
+  in agent applications is shifting from feature accumulation to retention and commercial viability, with
+  vendors facing stricter scrutiny of cost and results.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -21,7 +24,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE1HRzVSMjJMV0xx
 summary: 大厂集体关停Agent：AI智能体开始淘汰赛 ThePaper.cn
 first_seen: '2026-12-25T02:42:25Z'
 last_seen: '2026-12-26T02:21:38Z'
-status: pending_filter
+status: market_context
 sources:
 - newssearch
 sightings:

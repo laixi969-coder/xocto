@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMinwFBVV95cUxNb2ZsLWlsNERQ
 summary: Pixley AI – Family Cartoon Maker, Custom Characters & Parent-Guided Storytelling Quasa.io
 first_seen: '2026-12-26T02:21:38Z'
 last_seen: '2026-12-26T02:21:38Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

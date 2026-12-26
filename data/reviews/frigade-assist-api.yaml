@@ -1,0 +1,44 @@
+- id: req-initial-frigade-assist-api-2026-12-26
+  project_slug: frigade-assist-api
+  level: initial
+  reviewed_at: '2026-09-10T05:13:24Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决新功能上线后用户找不到入口、激活率低的问题，旧替代是静态引导工具与人工客服。
+    evidence_ids:
+    - ev-ce7ac3cba113812b
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品页一句说明，没有客户案例、使用规模或效果数据，无法判断产品团队是否已采用。
+    evidence_ids:
+    - ev-ce7ac3cba113812b
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与计费方式；推断买方是 SaaS 产品团队，可能按席位或引导次数收费，但无公开证据。
+    evidence_ids:
+    - ev-ce7ac3cba113812b
+  - gate: truth
+    status: insufficient
+    reason: AI 代理指出点击位置依赖对界面元素的准确识别，公开材料未说明识别方式、失败处理与人工兜底，交付确定性无法核对。
+    evidence_ids:
+    - ev-ce7ac3cba113812b
+  next_validation: 收集 Frigade 官方文档或定价页中关于 Assist API 的触发方式、界面识别机制与计费方式的公开说明。
+  market: ''
+  job: 产品团队在用户首次使用新功能时，通过 AI 代理向用户展示应点击的位置，帮助其完成上手操作。
+  job_en: Product teams guiding first-time users through a new feature by having an AI agent show where
+    to click so they can complete onboarding.
+  pain: 新功能上线后用户找不到入口或不知道下一步，导致激活率低、支持工单增加，产品团队需要反复制作教程和弹窗。
+  pain_en: After a feature launch users cannot find the entry point or the next step, lowering activation
+    and raising support tickets, while product teams repeatedly build tutorials and popups.
+  current_alternative: 产品团队通常使用静态引导工具、帮助文档、弹窗提示或客服人工解答来引导用户。
+  current_alternative_en: Product teams typically rely on static onboarding tools, help docs, popup tips
+    or manual support replies to guide users.
+  usage_reason: 推断：产品让 AI 代理直接在界面上指出点击位置，省去产品团队为每个新功能单独配置引导步骤和文案的工作，也让用户不必离开当前页面去查文档，因此对频繁上线新功能的 SaaS
+    团队有吸引力；实际效果与采用尚无公开证据。
+  usage_reason_en: 'Inference: the product has an AI agent point out click targets directly in the interface,
+    removing the work of configuring guidance steps and copy for each new feature and sparing users from
+    leaving the page to read docs, which appeals to SaaS teams shipping features often; public outcome
+    and adoption evidence is absent.'

@@ -1,0 +1,42 @@
+- id: req-initial-cognition-ai-raises-2-billion-at-48-billion-valuation-2026-12-26
+  project_slug: cognition-ai-raises-2-billion-at-48-billion-valuation
+  level: initial
+  reviewed_at: '2026-09-10T05:14:03Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决需求到代码转换的重复劳动，属于具体开发任务，痛点明确。
+    evidence_ids:
+    - ev-42b63b4d31221a23
+  - gate: consensus
+    status: insufficient
+    reason: 仅有融资报道，缺少客户采用、留存或收入数据。
+    evidence_ids:
+    - ev-42b63b4d31221a23
+  - gate: model
+    status: insufficient
+    reason: 融资说明资本方看好，但企业付费路径与定价未在材料中披露。
+    evidence_ids:
+    - ev-42b63b4d31221a23
+  - gate: truth
+    status: insufficient
+    reason: 编码代理的交付质量与人工审核边界未在材料中说明。
+    evidence_ids:
+    - ev-42b63b4d31221a23
+  next_validation: 收集 Cognition AI 官方定价页或客户案例，核对编码代理的付费方式与交付结果。
+  market: ''
+  job: 软件团队在需要把需求或缺陷描述转成可运行代码时，使用编码代理完成实现并提交改动。
+  job_en: Software teams use a coding agent to turn requirements or bug reports into runnable code and
+    submit changes.
+  pain: 人工编码与调试耗时，需求到代码的转换存在重复劳动，团队希望缩短交付周期。
+  pain_en: Manual coding and debugging are time-consuming, and converting requirements into code involves
+    repetitive work that teams want to shorten.
+  current_alternative: 团队目前依靠开发者手工编码，或使用通用代码补全工具逐段编写。
+  current_alternative_en: Teams currently rely on developers coding by hand or using general code-completion
+    tools to write code piece by piece.
+  usage_reason: 推断：相较逐段补全，编码代理能接收需求描述并直接产出可运行改动，减少从需求到代码的转换步骤，因此需要快速交付的软件团队会尝试。
+  usage_reason_en: 'Inference: compared with piecemeal completion, a coding agent accepts a requirement
+    description and produces runnable changes directly, cutting the requirement-to-code steps, so software
+    teams needing fast delivery will try it.'

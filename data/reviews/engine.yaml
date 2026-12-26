@@ -80,3 +80,40 @@
   usage_reason: 公开材料未给出任何采用证据或用户反馈，无法说明用户为何会选择它，也无法与旧做法形成可核对的因果比较。
   usage_reason_en: Public material provides no adoption evidence or user feedback, so why users would
     choose it, and how it compares with the old approach, cannot be stated.
+- id: req-initial-engine-2026-12-26
+  project_slug: engine
+  level: initial
+  reviewed_at: '2026-12-26T02:21:38Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决品牌规范交给智能体并核对输出的需求，但候选只有一句描述，无法还原输入、动作与交付，痛点强度不明。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：缺少任何用户采用、评价或场景证据，无法判断共识卡在哪一环。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 未进入：未披露定价、买方或收费方式，无法判断钱从哪来。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 未进入：无法核对承诺能否确定性交付，也看不到人工确认边界。
+    evidence_ids: []
+  next_validation: 收集 engine 官方站点上的产品说明、定价页或客户案例，确认其输入、输出与收费方式。
+  market: ''
+  job: 品牌团队在让智能体批量生成营销素材时，需要把品牌规范交给智能体，并核对产出是否符合规范。
+  job_en: Brand teams using agents to generate marketing assets at scale need to hand over brand guidelines
+    and verify outputs comply.
+  pain: 智能体生成的内容常偏离品牌规范，人工逐条核对耗时；但候选未说明具体痛点与现有替代。
+  pain_en: Agent-generated content often drifts from brand guidelines and manual checking is slow; the
+    candidate does not describe the specific pain or current alternatives.
+  current_alternative: 品牌手册加人工审核，或把规范写进提示词；候选未提供对比证据。
+  current_alternative_en: Brand books plus manual review, or guidelines pasted into prompts; the candidate
+    offers no comparison evidence.
+  usage_reason: 推断：若 engine 能把品牌规范作为结构化输入交给智能体并返回合规检查结果，品牌团队可省去逐条人工比对；该因果尚未被材料证实。
+  usage_reason_en: 'Inference: if engine supplies brand guidelines as structured input to agents and returns
+    compliance checks, brand teams could skip manual line-by-line comparison; this causal link is unconfirmed.'

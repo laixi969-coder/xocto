@@ -1,0 +1,44 @@
+- id: req-initial-microsprite-2026-12-26
+  project_slug: microsprite
+  level: initial
+  reviewed_at: '2026-12-26T02:21:03Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决独立游戏开发者制作像素素材后还需手工切图、整理并导入引擎的重复工作，价值结构成立。
+    evidence_ids:
+    - ev-832b9eef175289a1
+  - gate: consensus
+    status: insufficient
+    reason: 社区讨论有48个积分和13条评论，说明存在关注，但缺少用户案例或持续使用证据，不能证明采用共识。
+    evidence_ids:
+    - ev-832b9eef175289a1
+  - gate: model
+    status: insufficient
+    reason: 材料未披露定价、付费方式或客户，买方和收入路径尚不明确。
+    evidence_ids:
+    - ev-832b9eef175289a1
+  - gate: truth
+    status: insufficient
+    reason: 材料只说明支持 Godot、Phaser 导出和 MCP，未说明 AI 的具体动作、导出结果及人工确认边界。
+    evidence_ids:
+    - ev-832b9eef175289a1
+  next_validation: 收集 Microsprite 官方文档或演示，核验 MCP 接口实际执行的编辑动作、Godot 与 Phaser 导出格式及人工确认步骤。
+  market: ''
+  job: 独立游戏开发者在制作像素角色或场景素材时，需要在编辑器中完成像素画，并把素材导出到 Godot 或 Phaser 项目。
+  job_en: Indie game developers making pixel-art characters or scenes need to edit the artwork and export
+    assets into Godot or Phaser projects.
+  pain: 像素素材在通用绘图工具中编辑后，往往还要手工切图、命名、整理目录并导入引擎，重复步骤多且容易出错。
+  pain_en: After editing pixel assets in general drawing tools, developers often must manually slice,
+    name, organize and import them into the engine, creating repetitive and error-prone steps.
+  current_alternative: 开发者可能使用通用像素画工具或绘图软件编辑，再手工导出并导入 Godot 或 Phaser；材料未说明具体旧工具。
+  current_alternative_en: Developers may edit in general pixel-art or drawing tools and then manually
+    export and import into Godot or Phaser; the material does not name the specific old tools.
+  usage_reason: 推断：相较在通用绘图工具中编辑后再手工切图和导入引擎，Microsprite 把像素画编辑与 Godot、Phaser 导出放在同一流程中，减少素材整理和导入步骤；MCP
+    接口还可能让 AI 代理直接参与素材处理，但具体动作未披露。
+  usage_reason_en: 'Inference: compared with editing in general drawing tools and then manually slicing
+    and importing into an engine, Microsprite combines pixel-art editing with Godot and Phaser export,
+    reducing asset-organization and import steps; its MCP interface may also let AI agents participate
+    in asset processing, though the exact actions are undisclosed.'

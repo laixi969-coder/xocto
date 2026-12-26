@@ -1,0 +1,41 @@
+- id: req-initial-clickup-full-bajaren-2026-12-26
+  project_slug: clickup-full-bajaren
+  level: initial
+  reviewed_at: '2026-12-26T02:21:08Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决团队让 AI 助手直接读写 ClickUp 任务的需求，痛点是在界面与助手间手工搬运任务信息。
+    evidence_ids:
+    - ev-8cfb4bd677af785d
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星标，缺少用户反馈或采用案例，无法判断是否形成使用共识。
+    evidence_ids:
+    - ev-8cfb4bd677af785d
+  - gate: model
+    status: insufficient
+    reason: 开源连接器，未见定价或付费路径，商业模式未明。
+    evidence_ids:
+    - ev-8cfb4bd677af785d
+  - gate: truth
+    status: insufficient
+    reason: 未见部署文档或可复现实测，权限与安全边界未核验。
+    evidence_ids:
+    - ev-8cfb4bd677af785d
+  next_validation: 收集该仓库的 README 与 issue 讨论，核验其支持的 ClickUp API 操作范围与用户反馈。
+  market: ''
+  job: 团队在 ClickUp 中管理任务时，需要让 AI 助手读取并操作任务数据。
+  job_en: Teams managing tasks in ClickUp need an AI assistant to read and operate on task data.
+  pain: 在 ClickUp 界面与 AI 助手之间手工复制任务信息、再回填操作，步骤繁琐。
+  pain_en: Manually copying task information between the ClickUp UI and an AI assistant, then writing
+    operations back, is tedious.
+  current_alternative: 手工在 ClickUp 中查询与更新任务，或使用 ClickUp 自带自动化规则。
+  current_alternative_en: Manually querying and updating tasks in ClickUp, or using ClickUp's built-in
+    automation rules.
+  usage_reason: 推断：它让 AI 助手直接调用 ClickUp API 读写任务，省去人工复制任务信息与回填操作的一步，适合已用 AI 助手处理项目任务的团队。
+  usage_reason_en: 'Inference: it lets the AI assistant call the ClickUp API directly to read and write
+    tasks, removing the manual copy-and-write-back step, which suits teams already using an AI assistant
+    for project tasks.'

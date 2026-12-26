@@ -21,7 +21,7 @@ canonical_url: https://jairajdevadiga.com/ai-is-an-anti-tool
 summary: AI Is an Anti-Tool
 first_seen: '2026-12-26T02:21:03Z'
 last_seen: '2026-12-26T02:21:03Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

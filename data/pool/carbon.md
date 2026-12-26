@@ -3,32 +3,26 @@ slug: carbon
 name: Carbon
 builder: barbinbrad
 category: AI + 商业
-summary_zh: 工厂的生产与质量人员原本用纸质工单或分散表格记录排产、工单流转和质检结果，Carbon 把制造执行、质量管理和企业资源计划放进同一套可自托管的系统，由工厂自己部署并录入生产数据，最终得到可追溯的工单与质检记录；材料未说明
-  AI 具体介入哪一步，具体流程与交付仍待核验。
-inspiration: 趋势是制造业的 ERP/MES 这类重资产软件开始出现可自托管的开源替代，中小工厂不必先付高额授权费。切入可以放在某一类离散制造工厂的质检与工单追溯环节，用自托管降低数据外流顾虑，再按部署与运维服务收费；材料未披露价格，不能预设。
-summary_en: Plant production and quality staff previously logged scheduling, work-order flow and inspection
-  results on paper or scattered spreadsheets; Carbon puts manufacturing execution, quality management
-  and ERP into one self-hostable system that the factory deploys and feeds with production data, yielding
-  traceable work orders and inspection records. The material does not say which step AI performs, so the
-  concrete workflow and deliverable still need verification.
-inspiration_en: The trend is that heavy industrial software such as ERP/MES is getting self-hostable open-source
-  alternatives, so smaller factories need not pay large licence fees first. An entry point is the inspection
-  and work-order traceability step of one type of discrete manufacturer, using self-hosting to ease data-residency
-  concerns and charging for deployment and operations services; no price is disclosed, so none should
-  be assumed.
+summary_zh: 候选将其描述为开源的制造业 ERP/MES/QMS，但现有材料未说明谁在哪个生产节点打开它、AI 接收什么材料、执行什么动作、交付什么结果，具体流程与交付仍待核验。
+inspiration: 趋势：制造业把排产、工单与质检记录搬进同一套系统，是 AI 进入工厂旧流程的入口。切入：从中小工厂的质量追溯与工单闭环切入，先卖可核对的合规记录，而非通用助手；该项目的实际能力与收费方式尚无材料支撑。
+summary_en: The candidate describes an open-source manufacturing ERP/MES/QMS, but the materials do not
+  show who opens it at which production step, what the AI receives, what action it performs, or what it
+  delivers; the concrete workflow and output remain unverified.
+inspiration_en: 'Trend: consolidating scheduling, work orders, and inspection records into one system
+  is the entry point for AI into factory workflows. Entry: start with quality traceability and work-order
+  closure at small and mid-size plants, selling verifiable compliance records rather than a general assistant;
+  this project''s actual capability and pricing are unsupported by the materials.'
 priority_review: false
 project_type: open_source
 industries:
 - 制造业
-- 工业软件
 industries_en:
 - Manufacturing
-- Industrial software
 jobs:
-- 工厂生产与质量管理人员在车间排产、工单流转和质检记录环节处理纸质或表格工单，需要把生产与质量数据统一到一套可追溯的系统里
+- 工厂生产与质量管理人员在排产、工单执行和质检记录环节处理生产与质量数据，完成合规追溯
 jobs_en:
-- Plant production and quality staff handling paper or spreadsheet work orders for scheduling, work-order
-  flow and inspection records, who need production and quality data unified in one traceable system
+- Factory production and quality staff handle production and quality records during scheduling, work-order
+  execution, and inspection to complete compliance traceability
 regions: []
 regions_en: []
 open_source: true
@@ -37,7 +31,7 @@ canonical_url: https://carbon.ms/self-hosted
 summary: An open-source manufacturing ERP/MES/QMS
 first_seen: '2026-09-24T00:45:17Z'
 last_seen: '2026-12-26T02:21:38Z'
-status: pending_filter
+status: watching
 sources:
 - hackernews
 - officialfeeds

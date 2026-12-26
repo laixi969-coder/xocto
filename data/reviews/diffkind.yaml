@@ -1,0 +1,41 @@
+- id: req-initial-diffkind-2026-12-26
+  project_slug: diffkind
+  level: initial
+  reviewed_at: '2026-12-26T02:21:03Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发团队在第三方 API 变更后定位失效调用并修复代码的需求，痛点明确。
+    evidence_ids:
+    - ev-54349474b763c75e
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品发布说明，缺少用户反馈、采用规模或客户案例，无法判断共识。
+    evidence_ids:
+    - ev-54349474b763c75e
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、付费路径或买方，无法判断商业模式。
+    evidence_ids:
+    - ev-54349474b763c75e
+  - gate: truth
+    status: insufficient
+    reason: 未披露检测机制、支持的 API 类型和草稿 PR 的准确率，交付确定性无法核验。
+    evidence_ids:
+    - ev-54349474b763c75e
+  next_validation: 收集 Diffkind 官方页面或演示中的检测机制、支持的 API 类型与草稿 PR 示例。
+  market: ''
+  job: 开发团队在第三方 API 变更后定位失效的 API 调用，并修复受影响的代码。
+  job_en: Development teams locating broken API calls and fixing affected code after third-party API changes.
+  pain: 第三方 API 变更后，失效调用可能分散在代码库中，人工排查耗时且容易遗漏，导致线上故障。
+  pain_en: After third-party API changes, broken calls may be scattered across the codebase; manual investigation
+    is time-consuming and error-prone, causing production failures.
+  current_alternative: 现有替代是阅读 API 变更日志、运行测试、手工搜索调用点并提交修复 PR。
+  current_alternative_en: Current alternatives are reading API changelogs, running tests, manually searching
+    call sites, and submitting fix PRs.
+  usage_reason: 推断：通过自动捕获失效调用并生成草稿 PR，团队可减少手工搜索和编写修复的步骤，适合依赖大量外部 API、变更频繁的团队在 API 升级时使用。
+  usage_reason_en: 'Inference: by automatically catching broken calls and generating draft PRs, teams
+    can reduce manual searching and fix-writing steps, suitable for teams depending on many external APIs
+    with frequent changes during API upgrades.'

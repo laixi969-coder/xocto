@@ -24,7 +24,7 @@ summary: OpenAI says it found a solution to a major math problem that has remain
   […]
 first_seen: '2026-09-08T20:53:52Z'
 last_seen: '2026-09-10T05:13:56Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

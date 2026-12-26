@@ -21,7 +21,7 @@ canonical_url: https://qbitai.com/2026/12/519354.html
 summary: 17个Agent，自己把婚结了、娃养了
 first_seen: '2026-12-26T02:21:31Z'
 last_seen: '2026-12-26T02:21:31Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

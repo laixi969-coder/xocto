@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQVJvOFAzSi1C
 summary: Newgen Software Recognized in The AI Decisioning PlatformsLandscape, Q4 2026 CIO&Leader
 first_seen: '2026-12-26T02:21:38Z'
 last_seen: '2026-12-26T02:21:38Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

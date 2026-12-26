@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiyAFBVV95cUxNalRjZ0tOcDhi
 summary: AI Is Changing Your Shopping Decisions — And 4 Other Retail Trends To Watch In 2027 Entrepreneur
 first_seen: '2026-12-26T02:21:38Z'
 last_seen: '2026-12-26T02:21:38Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

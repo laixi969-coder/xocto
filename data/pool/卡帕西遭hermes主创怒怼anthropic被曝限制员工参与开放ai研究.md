@@ -21,7 +21,7 @@ canonical_url: https://qbitai.com/2026/12/519486.html
 summary: Adam之父也差点丢饭碗
 first_seen: '2026-12-26T02:21:31Z'
 last_seen: '2026-12-26T02:21:31Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

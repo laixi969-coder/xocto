@@ -1,0 +1,42 @@
+- id: req-initial-语音coding爽飞豆包输入法超进化免跳转支持中英混打工位气声也能识别-2026-12-26
+  project_slug: 语音coding爽飞豆包输入法超进化免跳转支持中英混打工位气声也能识别
+  level: initial
+  reviewed_at: '2026-12-26T02:21:31Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决工位语音输入中英混排与低声说话识别差、需切换应用的问题，痛点具体。
+    evidence_ids:
+    - ev-1fe0776ac9138236
+  - gate: consensus
+    status: insufficient
+    reason: 仅有更新报道，未披露用户规模、评价或采用行为，无法判断使用共识。
+    evidence_ids:
+    - ev-1fe0776ac9138236
+  - gate: model
+    status: insufficient
+    reason: 未披露定价或付费路径，输入法可能靠生态导流而非直接收费，属推断。
+    evidence_ids:
+    - ev-1fe0776ac9138236
+  - gate: truth
+    status: insufficient
+    reason: 未给出识别准确率与隐私处理方式，交付确定性无法核验。
+    evidence_ids:
+    - ev-1fe0776ac9138236
+  next_validation: 查找豆包输入法官方更新说明或应用商店页面，核验中英混打与气声识别的准确率及隐私处理。
+  market: ''
+  job: 开发者在工位用语音口述代码或中英混排内容时，需要免跳转地得到可用的文字或代码文本。
+  job_en: Developers dictating code or mixed Chinese-English content at a workstation need usable text
+    or code without switching apps.
+  pain: 中英混打与低声说话时，传统输入法识别差、需频繁切换应用和手动修正。
+  pain_en: With mixed Chinese-English typing and whispered speech, traditional input methods recognize
+    poorly and require frequent app switching and manual correction.
+  current_alternative: 用户目前用传统输入法或通用语音转写工具，再手动切换应用并修正文本。
+  current_alternative_en: Users currently rely on traditional input methods or general transcription tools,
+    then manually switch apps and correct text.
+  usage_reason: 推断：若免跳转与中英混打、气声识别确实可用，开发者可省去切换应用和逐字修正这一步，因此在工位口述场景会选择它；材料未提供用户反馈。
+  usage_reason_en: 'Inference: if no-jump input, mixed-language typing, and whispered recognition work,
+    developers can skip app switching and character-by-character correction, so they would choose it for
+    workstation dictation; the material provides no user feedback.'

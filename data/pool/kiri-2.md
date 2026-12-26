@@ -21,7 +21,7 @@ canonical_url: https://github.com/ErikHellman/kiri
 summary: macOS text editor with SSH, GB files, and live Markdown preview
 first_seen: '2026-12-26T02:21:03Z'
 last_seen: '2026-12-26T02:21:03Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

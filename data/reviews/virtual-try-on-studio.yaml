@@ -1,0 +1,40 @@
+- id: req-initial-virtual-try-on-studio-2026-12-26
+  project_slug: virtual-try-on-studio
+  level: initial
+  reviewed_at: '2026-12-26T02:21:29Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决试穿图需模特实拍、成本高的问题，旧流程明确，结构上成立。
+    evidence_ids:
+    - ev-eb27b6adddda752a
+  - gate: consensus
+    status: insufficient
+    reason: 仅有8个点赞，无卖家采用案例或评价，使用共识未形成。
+    evidence_ids:
+    - ev-eb27b6adddda752a
+  - gate: model
+    status: insufficient
+    reason: 免费演示页未披露付费路径或商业主体，变现方式不明。
+    evidence_ids:
+    - ev-eb27b6adddda752a
+  - gate: truth
+    status: insufficient
+    reason: 生成质量、商用许可和API稳定性均未核验，交付确定性未知。
+    evidence_ids:
+    - ev-eb27b6adddda752a
+  next_validation: 收集该演示页的公开生成样例或API文档，核验试穿效果与商用许可。
+  market: ''
+  job: 服装电商运营或独立站卖家在上新和制作详情页时，用人物照片和服装图生成试穿效果图。
+  job_en: Apparel e-commerce operators or independent store sellers generate try-on visuals from person
+    photos and garment images before launch and for product pages.
+  pain: 试穿图通常要请模特拍摄或后期合成，上新周期长、单款成本高。
+  pain_en: Try-on images usually require model shoots or manual compositing, making launch cycles long
+    and per-style costs high.
+  current_alternative: 模特实拍、外包修图或使用商业虚拟试穿服务。
+  current_alternative_en: Model photo shoots, outsourced retouching, or commercial virtual try-on services.
+  usage_reason: 推断：相比实拍或外包修图，上传人物照和服装图即可生成试穿图，省去约模特和拍摄环节，适合上新频繁的中小卖家。
+  usage_reason_en: 'Inference: versus shoots or outsourced retouching, uploading a person photo and garment
+    image generates try-on visuals without booking models, suiting small sellers with frequent launches.'

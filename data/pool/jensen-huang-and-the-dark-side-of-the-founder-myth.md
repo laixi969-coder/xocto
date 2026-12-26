@@ -27,7 +27,7 @@ summary: It was such a transparently bad idea to put Jensen Huang back in charge
   a founder. Nvidia, founded in 1993, actually … Read the full story at The Verge.
 first_seen: '2026-12-26T02:21:31Z'
 last_seen: '2026-12-26T02:21:31Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

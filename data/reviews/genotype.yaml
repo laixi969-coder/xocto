@@ -1,0 +1,43 @@
+- id: req-initial-genotype-2026-12-26
+  project_slug: genotype
+  level: initial
+  reviewed_at: '2026-09-10T05:13:24Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图减少多语言实现的重复维护，但材料未说明具体旧流程、生成质量或验证方式，价值强度尚不明确。
+    evidence_ids:
+    - ev-a2aff198db039a15
+  - gate: consensus
+    status: insufficient
+    reason: 仅有少量社区关注，没有采用、用户反馈或持续使用证据。
+    evidence_ids:
+    - ev-a2aff198db039a15
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、付费路径或开源维护模式，无法判断商业交付方式。
+    evidence_ids:
+    - ev-a2aff198db039a15
+  - gate: truth
+    status: insufficient
+    reason: 未说明生成代码的测试、人工确认和安全边界，确定性交付仍不清楚。
+    evidence_ids:
+    - ev-a2aff198db039a15
+  next_validation: 收集 Genotype 官方文档中的编译示例、生成代码测试流程和已知限制，以核验其交付质量。
+  market: ''
+  job: 开发者在需要同时维护 TypeScript、Rust 和 Python 实现时，用 Genotype 编写一份源码并生成各语言代码，以减少多语言实现之间的重复工作。
+  job_en: Developers maintaining TypeScript, Rust, and Python implementations write one Genotype source
+    and generate code for each language, reducing duplicated work across implementations.
+  pain: 同一逻辑在多种语言中重复实现，容易出现行为不一致和同步维护负担；但候选材料没有说明 Genotype 相比现有跨语言方案具体减少了哪一步。
+  pain_en: The same logic implemented in several languages can drift and create synchronization work,
+    but the candidate material does not explain which step Genotype reduces compared with existing cross-language
+    approaches.
+  current_alternative: 开发者通常分别维护各语言实现，或使用代码生成器、跨语言接口工具和人工移植。
+  current_alternative_en: Developers typically maintain separate implementations or use code generators,
+    cross-language interface tools, and manual porting.
+  usage_reason: 推断：如果 Genotype 能稳定生成可读且可测试的目标语言代码，维护多语言实现的团队可能用它替代手工同步；目前材料只给出编译目标，尚不足以确认这一选择理由。
+  usage_reason_en: 'Inference: if Genotype reliably produces readable, testable target-language code,
+    teams maintaining multiple implementations may use it instead of manual synchronization; the material
+    only states the compilation targets and does not yet establish that reason.'

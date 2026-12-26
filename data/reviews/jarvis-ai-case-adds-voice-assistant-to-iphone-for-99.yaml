@@ -1,0 +1,43 @@
+- id: req-initial-jarvis-ai-case-adds-voice-assistant-to-iphone-for-99-2026-12-26
+  project_slug: jarvis-ai-case-adds-voice-assistant-to-iphone-for-99
+  level: initial
+  reviewed_at: '2026-12-26T02:21:38Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决双手不便时操作手机的需求，但材料未说明语音助手具体接收什么、执行什么、交付什么，痛点强度与替代价值无法判断。
+    evidence_ids:
+    - ev-1caf05819282db0f
+  - gate: consensus
+    status: insufficient
+    reason: 仅有一篇报道提到售价，没有用户评价、采用或复购信息，无法判断用户是否愿意为外置语音入口付费。
+    evidence_ids:
+    - ev-1caf05819282db0f
+  - gate: model
+    status: insufficient
+    reason: 99 美元硬件售价是公开事实，但成本结构、渠道、订阅或后续收费路径均未披露，买方与收入模式不清。
+    evidence_ids:
+    - ev-1caf05819282db0f
+  - gate: truth
+    status: insufficient
+    reason: 未说明语音识别与响应由手机还是手机壳完成、隐私如何处理、指令出错时如何确认，交付确定性无法核验。
+    evidence_ids:
+    - ev-1caf05819282db0f
+  next_validation: 收集 Jarvis AI case 官方产品页或规格说明，核验其语音链路、支持指令、隐私处理与交付方式。
+  market: ''
+  job: iPhone 用户在开车、骑行或双手被占用时，通过手机壳上的语音助手处理消息、查询和日常指令。
+  job_en: iPhone users handling messages, lookups and everyday commands by voice through the case while
+    driving, cycling or with their hands occupied.
+  pain: 双手不便时掏手机、解锁、打开应用再操作，步骤多且不安全；现有材料未说明该手机壳具体减少了哪一步。
+  pain_en: When hands are busy, taking out the phone, unlocking it, opening an app and operating it takes
+    many steps and is unsafe; the available material does not say which step the case actually removes.
+  current_alternative: iPhone 自带的 Siri、AirPods 语音唤醒，或车载语音系统。
+  current_alternative_en: iPhone's built-in Siri, AirPods voice wake-up, or in-car voice systems.
+  usage_reason: 推断：若手机壳能免解锁直接唤醒语音助手并完成指令，可省去掏手机和解锁两步，适合开车或双手占用时使用；但现有材料未披露语音链路、响应方式和实际交付，无法确认其相对 Siri
+    的具体改善。
+  usage_reason_en: 'Inference: if the case can wake the voice assistant and complete commands without
+    unlocking, it saves the steps of taking out and unlocking the phone, which suits driving or hands-busy
+    moments; however, the material does not disclose the voice pipeline, response method or actual delivery,
+    so the concrete improvement over Siri cannot be confirmed.'

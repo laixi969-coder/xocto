@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ZejNnOFpmVzNB
 summary: 'Freysa AI Crypto Review: FAI Token, Agent Stack & Governance (2026) CoinSpot.io'
 first_seen: '2026-09-08T19:02:03Z'
 last_seen: '2026-09-10T05:14:03Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -1,0 +1,41 @@
+- id: req-initial-atlas-3-2026-12-26
+  project_slug: atlas-3
+  level: initial
+  reviewed_at: '2026-12-26T02:21:03Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图在设备端提供维基百科与 AI 查询，但未说明具体用户任务、痛点与旧流程，价值结构尚无法还原。
+    evidence_ids:
+    - ev-8003bc1e08e18a52
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：价值关证据不足，且没有用户反馈或采用信号可判断共识。
+    evidence_ids:
+    - ev-8003bc1e08e18a52
+  - gate: model
+    status: insufficient
+    reason: 未进入：价值关证据不足，买方与收费路径均未披露。
+    evidence_ids:
+    - ev-8003bc1e08e18a52
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值关证据不足，设备端回答质量与离线交付确定性无法核验。
+    evidence_ids:
+    - ev-8003bc1e08e18a52
+  next_validation: 收集 Atlas 应用商店页面的用户评价或官方说明，确认离线查询的实际回答质量与支持范围。
+  market: ''
+  job: 用户在无网络或不便联网时，用设备端维基百科与设备端 AI 查询资料并获取回答。
+  job_en: Users without network access or preferring offline use query on-device Wikipedia and on-device
+    AI to retrieve information and answers.
+  pain: 公开材料只说明设备端维基百科与设备端 AI，未说明离线查询的具体痛点或旧流程。
+  pain_en: Public materials only mention on-device Wikipedia and on-device AI, without specifying the
+    pain point or prior workflow for offline lookup.
+  current_alternative: 用户可能使用在线搜索或预下载的离线百科，但候选未提供替代方式对比。
+  current_alternative_en: Users may use online search or pre-downloaded offline encyclopedias, but the
+    candidate offers no comparison of alternatives.
+  usage_reason: 推断：若设备端 AI 能在无网络时直接回答维基百科内容相关问题，离线学习或旅行用户可能选择它；具体改善哪项结果尚无材料支持。
+  usage_reason_en: 'Inference: if on-device AI can answer questions about Wikipedia content without a
+    network, offline learners or travelers may choose it; which outcome it improves is not yet supported.'

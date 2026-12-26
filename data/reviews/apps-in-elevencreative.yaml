@@ -1,0 +1,41 @@
+- id: req-initial-apps-in-elevencreative-2026-12-26
+  project_slug: apps-in-elevencreative
+  level: initial
+  reviewed_at: '2026-12-26T02:21:03Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图把重复创意工作转成一键工具，但未说明具体任务、痛点与旧流程，价值结构尚无法还原。
+    evidence_ids:
+    - ev-0333de141de916dc
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：价值关证据不足，且没有用户反馈或采用信号可判断共识。
+    evidence_ids:
+    - ev-0333de141de916dc
+  - gate: model
+    status: insufficient
+    reason: 未进入：价值关证据不足，买方与收费路径均未披露。
+    evidence_ids:
+    - ev-0333de141de916dc
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值关证据不足，一键工具的交付确定性无法核验。
+    evidence_ids:
+    - ev-0333de141de916dc
+  next_validation: 收集 ElevenCreative 官方文档或定价页，确认 Apps 的具体输入、执行动作与交付格式。
+  market: ''
+  job: 内容团队在反复制作同类音频或视频素材时，把重复创意流程封装成一键工具并批量产出。
+  job_en: Content teams repeatedly producing similar audio or video assets package the repeated creative
+    workflow into a one-click tool for batch output.
+  pain: 公开材料只说重复创意工作，未说明具体重复环节、耗时或出错代价。
+  pain_en: Public materials only mention repeated creative work, without specifying the repeated steps,
+    time cost, or error cost.
+  current_alternative: 团队可能每次手动重跑生成流程或使用模板，但候选未提供替代方式对比。
+  current_alternative_en: Teams may manually rerun generation workflows or use templates each time, but
+    the candidate offers no comparison of alternatives.
+  usage_reason: 推断：若一键工具能省去每次重新配置生成步骤，批量产出同类素材的团队可能选择它；具体减少哪一步负担尚无材料支持。
+  usage_reason_en: 'Inference: if one-click tools remove the need to reconfigure generation steps each
+    time, teams batch-producing similar assets may choose it; which burden it reduces is not yet supported.'

@@ -1,0 +1,42 @@
+- id: req-initial-ravens-2026-12-26
+  project_slug: ravens
+  level: initial
+  reviewed_at: '2026-12-26T02:21:03Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决跨 AI 任务迁移，但公开材料未说明具体痛点、旧替代方式和切换代价，价值结构尚无法还原。
+    evidence_ids:
+    - ev-56a70125dd9a2b99
+  - gate: consensus
+    status: insufficient
+    reason: 社区仅6个赞和6条评论，关注度有限，也没有用户反馈或持续使用证据。
+    evidence_ids:
+    - ev-56a70125dd9a2b99
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、付费路径或买方，无法判断商业模式。
+    evidence_ids:
+    - ev-56a70125dd9a2b99
+  - gate: truth
+    status: insufficient
+    reason: 未说明上下文如何转换、哪些信息会丢失以及用户如何确认迁移结果，交付确定性不明确。
+    evidence_ids:
+    - ev-56a70125dd9a2b99
+  next_validation: 收集 Ravens 官方页面或文档中关于任务迁移输入、上下文转换方式和输出结果的公开说明。
+  market: ''
+  job: 使用多个 AI 助手的用户在切换工具时，需要把已开始的任务和上下文带到另一个 AI 中继续完成。
+  job_en: Users of multiple AI assistants need to carry a started task and its context into another AI
+    to continue when switching tools.
+  pain: 公开材料未说明切换 AI 时具体丢失什么、重复劳动有多严重，也未说明用户目前如何绕过。
+  pain_en: Public material does not specify what is lost when switching AIs, how severe the repeated work
+    is, or how users currently work around it.
+  current_alternative: 公开材料未说明用户目前是复制粘贴对话、重新描述任务，还是使用其他工具迁移上下文。
+  current_alternative_en: Public material does not describe whether users currently copy and paste conversations,
+    restate tasks, or use other tools to migrate context.
+  usage_reason: 公开材料只说明可在一个 AI 中开始任务并在另一个 AI 中继续，未说明它减少了复制粘贴或重新描述中的哪一步，也未说明传递后的结果是否可核对，因此无法判断用户为何选择它。
+  usage_reason_en: Public material only states that a task can be started in one AI and continued in another;
+    it does not explain which copy-paste or restatement step is reduced or whether the transferred result
+    is verifiable, so the reason users would choose it cannot be determined.

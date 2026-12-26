@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1RE5SRXc1ZHNf
 summary: 国产智能体框架发布重大更新：插件化架构如何引领AI开发新范式？ Baidu AI Cloud
 first_seen: '2026-12-26T02:21:38Z'
 last_seen: '2026-12-26T02:21:38Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

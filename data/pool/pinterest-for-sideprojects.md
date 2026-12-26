@@ -23,7 +23,7 @@ summary: I wanted to have a place where I can see all the amazing things people 
   I would like to h…
 first_seen: '2026-12-26T02:21:03Z'
 last_seen: '2026-12-26T02:21:03Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

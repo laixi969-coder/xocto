@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMilwJBVV95cUxPRm5qMHNnXzVW
 summary: Open Maker：Claude 3D Builds 的开源替代方案已发布 3Druck.com
 first_seen: '2026-12-26T02:21:38Z'
 last_seen: '2026-12-26T02:21:38Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

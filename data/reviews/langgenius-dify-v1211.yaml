@@ -1,0 +1,45 @@
+- id: req-initial-langgenius-dify-v1211-2026-12-26
+  project_slug: langgenius-dify-v1211
+  level: initial
+  reviewed_at: '2026-12-26T02:21:08Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决内部 AI 应用搭建中需求到工作流的手工配置负担，以及多 agent 接入的权限边界问题；旧做法是逐节点拖拽和人工约定权限。
+    evidence_ids:
+    - ev-47ebdce458abd6a8
+  - gate: consensus
+    status: insufficient
+    reason: 发布说明只描述功能，未给出采用规模、客户案例或用户反馈，无法判断团队是否已把它留在日常搭建流程中。
+    evidence_ids:
+    - ev-47ebdce458abd6a8
+  - gate: model
+    status: insufficient
+    reason: 开源项目，商业路径可能是企业版或托管服务，但本次材料未披露定价、付费客户或收入，买方与收费方式仍属推断。
+    evidence_ids:
+    - ev-47ebdce458abd6a8
+  - gate: truth
+    status: supported
+    reason: 交付物是可运行的工作流与应用，且发布说明明确提示滚动部署需人工确认 worker 升级顺序，人工边界清楚。
+    evidence_ids:
+    - ev-47ebdce458abd6a8
+  next_validation: 收集 Dify 官方定价页或企业版客户案例，确认付费方与收费方式。
+  market: ''
+  job: 企业应用开发者在搭建内部 AI 应用时，把业务方口述或文字描述的需求转成工作流画布上的具体修改，并测试、部署成可运行应用。
+  job_en: Enterprise app developers turn requirements dictated or written by business teams into concrete
+    workflow-canvas edits, then test and deploy a runnable AI app.
+  pain: 旧做法要在画布上逐节点手工配置，需求变更时反复点选；接入多个 MCP agent 后权限边界不清，长时运行 worker 的内存泄漏也会拖垮部署。
+  pain_en: The old way means configuring nodes by hand on the canvas and re-clicking on every requirement
+    change; with multiple MCP agents the permission boundary is unclear, and a memory leak in long-running
+    workers can undermine deployments.
+  current_alternative: 手工拖拽搭建工作流，或直接用编码代理写代码再自行部署；权限靠人工约定，内存问题靠运维排查。
+  current_alternative_en: Hand-dragging workflows, or having a coding agent write code and deploying it
+    manually; permissions are agreed informally and memory issues are diagnosed by operators.
+  usage_reason: 推断：相较逐节点手工配置，Point and Talk 把口述需求直接落成画布修改，减少从需求到可运行工作流之间的手工点选；按 agent 限定访问范围则让多 agent
+    接入时的权限确认有据可查，因此需要快速迭代内部应用并管控 agent 权限的团队会选它。
+  usage_reason_en: 'Inference: versus node-by-node manual configuration, Point and Talk turns dictated
+    requirements directly into canvas edits, cutting manual clicking between requirement and runnable
+    workflow; scoping each agent''s access makes permission checks traceable when several agents connect,
+    so teams iterating internal apps under agent-permission control would choose it.'

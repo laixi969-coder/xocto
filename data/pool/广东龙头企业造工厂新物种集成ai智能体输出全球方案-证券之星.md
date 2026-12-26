@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiXkFVX3lxTFAzaU9KUWU4NkRf
 summary: 广东龙头企业造工厂“新物种”：集成AI智能体，输出全球方案-证券之星 证券之星
 first_seen: '2026-12-26T02:21:38Z'
 last_seen: '2026-12-26T02:21:38Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -1,6 +1,6 @@
 ---
 slug: how-i-build-and-release-datasette-plugins-datasette-advent-d
-name: How I build and release Datasette plugins (Datasette Advent Day 25)
+name: datasette-sparklines
 builder: ''
 category: ''
 summary_zh: ''
@@ -25,7 +25,7 @@ summary: 'How I build and release Datasette plugins (Datasette Advent Day 25) My
   Lite . Tags: youtube , datasette'
 first_seen: '2026-12-26T02:21:31Z'
 last_seen: '2026-12-26T02:21:31Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:
@@ -36,7 +36,7 @@ sightings:
   kind: news
 ---
 
-# How I build and release Datasette plugins (Datasette Advent Day 25)
+# datasette-sparklines
 
 How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in Datasette Lite . Tags: youtube , datasette
 

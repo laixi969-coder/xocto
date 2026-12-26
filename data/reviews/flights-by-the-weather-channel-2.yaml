@@ -1,0 +1,43 @@
+- id: req-initial-flights-by-the-weather-channel-2-2026-12-26
+  project_slug: flights-by-the-weather-channel-2
+  level: initial
+  reviewed_at: '2026-12-26T02:21:03Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决旅客在延误时不知道原因、难以决定改签或接机安排的问题，痛点具体且旧替代需要跨应用拼凑。
+    evidence_ids:
+    - ev-df9160ce6bab5f2a
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品页一句说明，没有用户评价、使用规模或场景案例，无法判断旅客是否已形成使用习惯。
+    evidence_ids:
+    - ev-df9160ce6bab5f2a
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、付费方或与天气数据方的合作方式；推断可能由航空公司、机场或订阅用户付费，但无公开证据。
+    evidence_ids:
+    - ev-df9160ce6bab5f2a
+  - gate: truth
+    status: insufficient
+    reason: 延误原因解释依赖天气与航班数据的准确性和时效，公开材料未说明数据来源与覆盖范围，交付确定性无法核对。
+    evidence_ids:
+    - ev-df9160ce6bab5f2a
+  next_validation: 收集该产品官方页面或应用商店说明中关于天气与航班数据来源、覆盖机场及延误原因解释方式的公开信息。
+  market: ''
+  job: 旅客在航班延误时查看天气与航班信息，判断延误原因并决定是否改签或调整接机安排。
+  job_en: Travelers check weather and flight information when a flight is delayed, to understand the cause
+    and decide whether to rebook or adjust airport pickup plans.
+  pain: 现有航班应用通常只显示延误时长，旅客不知道是天气、流量还是其他原因，难以判断延误会不会继续扩大，也无法据此决定改签或通知接机人。
+  pain_en: Existing flight apps usually show only the delay duration; travelers do not know whether weather,
+    traffic or another cause is responsible, so they cannot judge whether the delay will grow or decide
+    on rebooking and notifying pickup contacts.
+  current_alternative: 旅客通常在航空公司应用、机场大屏和天气应用之间来回切换，自行拼凑延误原因，或直接打电话询问航空公司。
+  current_alternative_en: Travelers typically switch among airline apps, airport displays and weather
+    apps to piece together the cause, or call the airline directly.
+  usage_reason: 推断：产品把航班状态与天气数据合并成一句原因说明，省去旅客在多个应用间比对和自行推断的步骤，因此对需要快速决定改签或接机安排的旅客有吸引力；实际采用与留存尚无公开证据。
+  usage_reason_en: 'Inference: the product merges flight status and weather data into a cause explanation,
+    removing the step of cross-checking multiple apps and inferring the reason, which appeals to travelers
+    who must quickly decide on rebooking or pickup; public adoption and retention evidence is absent.'

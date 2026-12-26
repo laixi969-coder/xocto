@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMicEFVX3lxTE9JcVFoZ2FnMVZk
 summary: 'Alexa vs. Google vs. Siri: Picking a Voice Platform and Smart Speaker The New York Times'
 first_seen: '2026-12-26T02:21:38Z'
 last_seen: '2026-12-26T02:21:38Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

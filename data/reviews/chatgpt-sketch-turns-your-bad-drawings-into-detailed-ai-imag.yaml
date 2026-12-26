@@ -1,0 +1,42 @@
+- id: req-initial-chatgpt-sketch-turns-your-bad-drawings-into-detailed-ai-imag-2026-12-26
+  project_slug: chatgpt-sketch-turns-your-bad-drawings-into-detailed-ai-imag
+  level: initial
+  reviewed_at: '2026-09-10T05:13:56Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决纯文字提示难以表达构图的问题，草图输入减少描述与返工，属于具体创作任务。
+    evidence_ids:
+    - ev-ac009a233b611e93
+  - gate: consensus
+    status: insufficient
+    reason: 仅有发布报道，缺少用户采用、留存或付费的公开证据。
+    evidence_ids:
+    - ev-ac009a233b611e93
+  - gate: model
+    status: insufficient
+    reason: ChatGPT 订阅是可能的付费路径，但 Sketch 是否单独计费未披露。
+    evidence_ids:
+    - ev-ac009a233b611e93
+  - gate: truth
+    status: insufficient
+    reason: 生成结果是否稳定符合草图构图、人工确认边界如何，公开材料未说明。
+    evidence_ids:
+    - ev-ac009a233b611e93
+  next_validation: 收集 OpenAI 官方对 Sketch 的说明页或用户实测，核对草图到成图的构图还原度与是否单独计费。
+  market: ''
+  job: 营销人员或设计师在只有模糊构图想法时，在 ChatGPT 里画草图并描述画面，让模型生成可用的配图初稿。
+  job_en: Marketers or designers with only a rough layout idea draw a sketch in ChatGPT and describe the
+    scene so the model produces a usable image draft.
+  pain: 纯文字提示难以准确表达构图和版式，反复改提示词成本高；草图能直接传达空间关系，减少来回沟通。
+  pain_en: Text-only prompts poorly convey composition and layout, and iterating on prompts is costly;
+    a sketch communicates spatial relations directly and cuts back-and-forth.
+  current_alternative: 用户目前用长段文字描述画面、反复调整提示词，或先手绘再交给设计师重画。
+  current_alternative_en: Users currently write long text descriptions, repeatedly tune prompts, or hand-draw
+    and then ask a designer to redraw.
+  usage_reason: 推断：相较反复改提示词，Sketch 让用户用一笔草图直接给出构图，减少描述与返工步骤，因此需要快速出构图稿的营销和设计人员会优先尝试。
+  usage_reason_en: 'Inference: compared with repeatedly tuning prompts, Sketch lets users convey composition
+    with a quick doodle, cutting description and rework steps, so marketers and designers needing fast
+    layout drafts will try it first.'

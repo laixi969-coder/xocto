@@ -21,7 +21,7 @@ canonical_url: https://github.com/curioswitch/ru-re2
 summary: RE2-compatible regex library for Rust, Python, C++
 first_seen: '2026-12-26T02:21:03Z'
 last_seen: '2026-12-26T02:21:03Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiT0FVX3lxTE9FanpDVUlRSnVJ
 summary: 一边做空AI板块，一边买入博通！大空头伯里押注英伟达主导地位松动-市场参考 金十数据
 first_seen: '2026-12-26T02:21:38Z'
 last_seen: '2026-12-26T02:21:38Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

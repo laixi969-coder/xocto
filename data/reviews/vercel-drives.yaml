@@ -1,0 +1,43 @@
+- id: req-initial-vercel-drives-2026-12-26
+  project_slug: vercel-drives
+  level: initial
+  reviewed_at: '2026-12-26T02:21:03Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 agent 跨会话保留文件时需先搭沙箱或自建存储的配置负担，属于具体开发任务。
+    evidence_ids:
+    - ev-bd2b2bbe45229372
+  - gate: consensus
+    status: insufficient
+    reason: 仅有发布信息，没有采用、客户或持续使用证据。
+    evidence_ids:
+    - ev-bd2b2bbe45229372
+  - gate: model
+    status: insufficient
+    reason: 未披露定价；可能按存储用量向开发者或企业收费，这是判断而非事实。
+    evidence_ids:
+    - ev-bd2b2bbe45229372
+  - gate: truth
+    status: insufficient
+    reason: 未核验其权限控制、数据持久性与交付确定性，且依赖 Vercel 平台。
+    evidence_ids:
+    - ev-bd2b2bbe45229372
+  next_validation: 收集 Vercel Drives 的官方文档与定价页，确认其存储接口、权限控制与计费方式。
+  market: ''
+  job: 开发者在构建需要跨会话保留文件的 AI agent 时，需要让 agent 读写持久存储，而不必先搭建沙箱环境。
+  job_en: Developers building AI agents that must retain files across sessions need agents to read and
+    write persistent storage without first setting up a sandbox.
+  pain: agent 默认运行在临时环境里，文件随会话消失；要保留文件就得先搭沙箱或自建存储，增加配置负担。
+  pain_en: Agents run in ephemeral environments by default and lose files when a session ends; retaining
+    files requires setting up a sandbox or building storage, adding configuration burden.
+  current_alternative: 开发者目前通常为 agent 搭建沙箱环境，或自行接入对象存储并编写读写逻辑。
+  current_alternative_en: Developers currently set up sandbox environments for agents or integrate object
+    storage and write read-write logic themselves.
+  usage_reason: 推断：若 Vercel Drives 能让 agent 直接读写持久存储而跳过沙箱搭建，开发者就不必为每个 agent 单独配置存储与读写代码，在需要跨会话保留文件的场景下会选择它；具体接口与权限控制未核验。
+  usage_reason_en: 'Inference: if Vercel Drives lets agents read and write persistent storage directly
+    without building a sandbox, developers no longer need to configure storage and read-write code per
+    agent, so they would choose it when files must persist across sessions; interfaces and permission
+    controls are unverified.'

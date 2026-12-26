@@ -1,0 +1,42 @@
+- id: req-initial-neutrino2-pascal-cuda-2026-12-26
+  project_slug: neutrino2-pascal-cuda
+  level: initial
+  reviewed_at: '2026-12-26T02:21:03Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决旧 Pascal GPU 用户无法直接运行 Neutrino-2 的兼容问题，价值结构成立。
+    evidence_ids:
+    - ev-326e50c935d86a91
+  - gate: consensus
+    status: insufficient
+    reason: 社区讨论仅有5个积分和0条评论，缺少用户反馈或采用证据，无法判断共识。
+    evidence_ids:
+    - ev-326e50c935d86a91
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露付费路径、维护模式或商业主体，收入来源不明确。
+    evidence_ids:
+    - ev-326e50c935d86a91
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明支持的 Pascal 显卡型号、运行性能、稳定性或人工确认边界，交付确定性不足。
+    evidence_ids:
+    - ev-326e50c935d86a91
+  next_validation: 收集 neutrino2-pascal-cuda 仓库的 README、issue 或发布说明，核验支持的 Pascal 显卡、运行步骤和性能结果。
+  market: ''
+  job: 拥有 Pascal 架构 GPU 的开发者在本地部署 Neutrino-2 时，需要通过 CUDA 让模型在现有显卡上运行。
+  job_en: Developers with Pascal-architecture GPUs need to run Neutrino-2 on their existing cards through
+    CUDA when deploying it locally.
+  pain: 新模型通常优先适配较新的 GPU 架构，旧显卡用户可能无法直接运行，需要自行处理兼容性和部署步骤。
+  pain_en: New models usually prioritize newer GPU architectures, so users with older cards may be unable
+    to run them directly and must handle compatibility and setup themselves.
+  current_alternative: 开发者可能自行修改推理代码、寻找社区补丁或放弃本地运行；材料未说明具体替代方案。
+  current_alternative_en: Developers may modify inference code themselves, look for community patches
+    or give up on local running; the material does not describe the specific alternatives.
+  usage_reason: 推断：相较自行排查 Pascal GPU 与 Neutrino-2 的兼容问题，该项目提供现成的 CUDA 运行适配，减少环境配置和代码修改步骤；但性能与稳定性尚未披露。
+  usage_reason_en: 'Inference: compared with troubleshooting Pascal GPU compatibility with Neutrino-2
+    themselves, this project offers a ready CUDA adaptation, reducing environment setup and code changes;
+    performance and stability are not yet disclosed.'

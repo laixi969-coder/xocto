@@ -1,0 +1,41 @@
+- id: req-initial-claude-code-cli-2026-12-26
+  project_slug: claude-code-cli
+  level: initial
+  reviewed_at: '2026-12-26T02:21:08Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者在终端内完成文件编辑与 git 任务的需求，痛点是在聊天界面与本地仓库间手工搬运改动。
+    evidence_ids:
+    - ev-e5a09104a31be983
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星标，缺少用户反馈或采用案例，无法判断是否形成使用共识。
+    evidence_ids:
+    - ev-e5a09104a31be983
+  - gate: model
+    status: insufficient
+    reason: 开源项目，未见定价或付费路径，商业模式未明。
+    evidence_ids:
+    - ev-e5a09104a31be983
+  - gate: truth
+    status: insufficient
+    reason: 未见部署文档或可复现实测，交付确定性与安全边界未核验。
+    evidence_ids:
+    - ev-e5a09104a31be983
+  next_validation: 收集该仓库的 README 与 issue 讨论，核验其实际支持的终端操作范围与用户反馈。
+  market: ''
+  job: 开发者在终端中处理代码文件修改与 git 操作时，需要让编码代理直接执行这些任务。
+  job_en: Developers need a coding agent to directly perform file edits and git operations from the terminal.
+  pain: 在终端与编辑器之间来回切换、手工复制代理输出再执行命令，增加操作步骤。
+  pain_en: Switching between terminal and editor and manually copying agent output to run commands adds
+    steps.
+  current_alternative: 在 IDE 插件或网页聊天中运行编码代理，再手工把改动落到本地仓库。
+  current_alternative_en: Running the coding agent in an IDE plugin or web chat, then manually applying
+    changes to the local repository.
+  usage_reason: 推断：它把编码代理直接放进终端，省去在聊天界面与本地仓库之间复制粘贴改动的一步，适合习惯命令行、需要脚本化调用代理的开发者。
+  usage_reason_en: 'Inference: it places the coding agent directly in the terminal, removing the copy-paste
+    step between chat UI and local repository, which suits developers who work in the command line and
+    need scripted agent invocation.'

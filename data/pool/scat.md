@@ -21,7 +21,7 @@ canonical_url: https://scat.greg.technology
 summary: Forever
 first_seen: '2026-12-26T02:21:03Z'
 last_seen: '2026-12-26T02:21:03Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

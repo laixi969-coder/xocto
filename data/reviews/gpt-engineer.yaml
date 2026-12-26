@@ -1,0 +1,43 @@
+- id: req-initial-gpt-engineer-2026-12-26
+  project_slug: gpt-engineer
+  level: initial
+  reviewed_at: '2026-12-26T02:21:08Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图把自然语言需求转为可运行代码，但材料未说明具体旧流程、失败处理或交付质量，价值强度尚不明确。
+    evidence_ids:
+    - ev-f1d0b11193a930dc
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库关注度，没有用户采用、反馈或持续使用证据。
+    evidence_ids:
+    - ev-f1d0b11193a930dc
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、付费路径或维护模式，商业交付方式不清楚。
+    evidence_ids:
+    - ev-f1d0b11193a930dc
+  - gate: truth
+    status: insufficient
+    reason: 未说明测试、人工确认、安全边界和构建失败后的处理，确定性交付仍不清楚。
+    evidence_ids:
+    - ev-f1d0b11193a930dc
+  next_validation: 收集项目文档或公开演示中的构建示例、测试流程和失败处理说明，以核验可运行代码的交付质量。
+  market: ''
+  job: 开发者在需要从自然语言需求快速得到可运行代码时，用 gpt-engineer 输入软件描述并运行构建循环，以获得代码和构建结果。
+  job_en: Developers who need runnable code from a natural-language requirement use gpt-engineer to enter
+    a software description and run the build loop, obtaining code and build results.
+  pain: 从需求描述到可运行代码需要编写、调试和反复构建；材料未说明该工具相比现有代码助手具体减少了哪一步，也未说明失败时如何处理。
+  pain_en: Turning a requirement into runnable code requires writing, debugging, and repeated builds;
+    the material does not explain which step the tool reduces compared with existing coding assistants
+    or how failures are handled.
+  current_alternative: 开发者通常使用通用代码助手、脚手架工具或手工编写并运行构建。
+  current_alternative_en: Developers typically use general coding assistants, scaffolding tools, or manual
+    coding and builds.
+  usage_reason: 推断：如果它能从需求直接产出可运行代码并自动执行构建，开发者可减少手工搭建和反复运行构建的步骤；目前材料未给出生成质量或验证结果。
+  usage_reason_en: 'Inference: if it can produce runnable code from a requirement and execute the build
+    automatically, developers could reduce manual setup and repeated build steps; the material provides
+    no generation quality or validation results.'

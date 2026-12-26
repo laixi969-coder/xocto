@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ZXzNReUxJb044
 summary: 2027从单一机器人迈向“AI智能体团队”：企业多Agent客服协同架构与主流平台选型推荐 通信世界网
 first_seen: '2026-12-26T02:21:38Z'
 last_seen: '2026-12-26T02:21:38Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

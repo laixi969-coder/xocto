@@ -1,0 +1,41 @@
+- id: req-initial-heymint-2026-12-26
+  project_slug: heymint
+  level: initial
+  reviewed_at: '2026-12-26T02:21:03Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它提供 Mac 刘海语音入口，但材料未说明具体任务、旧流程或可核对结果，价值强度尚不明确。
+    evidence_ids:
+    - ev-f93297df77dfaa20
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品页描述，没有采用、用户反馈或持续使用证据。
+    evidence_ids:
+    - ev-f93297df77dfaa20
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、付费路径或维护模式，商业交付方式不清楚。
+    evidence_ids:
+    - ev-f93297df77dfaa20
+  - gate: truth
+    status: insufficient
+    reason: 未说明语音识别准确性、权限、隐私和人工确认边界，确定性交付仍不清楚。
+    evidence_ids:
+    - ev-f93297df77dfaa20
+  next_validation: 收集 HeyMint 官方演示或文档中可执行动作、返回结果和权限说明，以核验其具体工作流。
+  market: ''
+  job: Mac 用户在处理桌面任务时，通过 HeyMint 的语音入口发出指令，以完成语音交互任务；具体可执行动作和交付结果仍待核验。
+  job_en: Mac users handling desktop tasks use HeyMint's voice entry to issue commands and complete voice-interaction
+    tasks; the specific actions and outputs remain to be checked.
+  pain: 材料只说明语音助手位于刘海区域，未说明它替代了哪一步旧操作或解决了什么具体痛点。
+  pain_en: The material only states that the voice assistant lives in the notch and does not explain which
+    old step it replaces or what specific pain it solves.
+  current_alternative: Mac 用户通常使用系统语音助手、独立语音应用或键盘快捷方式。
+  current_alternative_en: Mac users typically use the system voice assistant, standalone voice apps, or
+    keyboard shortcuts.
+  usage_reason: 推断：如果刘海入口能减少切换应用并完成明确任务，用户可能选择它；目前材料没有说明可执行动作或结果，无法确认这一理由。
+  usage_reason_en: 'Inference: if the notch entry reduces app switching and completes a clear task, users
+    might choose it; the material does not describe actions or results, so this reason cannot be confirmed.'

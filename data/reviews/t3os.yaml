@@ -1,0 +1,44 @@
+- id: req-initial-t3os-2026-12-26
+  project_slug: t3os
+  level: initial
+  reviewed_at: '2026-12-26T02:21:08Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多 agent 同机运行时文件、进程与权限边界靠手工配置、出错难追溯的痛点，属于具体运行任务。
+    evidence_ids:
+    - ev-aafbe29b1d51267a
+  - gate: consensus
+    status: insufficient
+    reason: 仓库有 738 星和 39 个未关闭 issue，说明有开发者关注，但没有采用或持续使用证据。
+    evidence_ids:
+    - ev-aafbe29b1d51267a
+  - gate: model
+    status: insufficient
+    reason: 开源项目，付费路径未披露；可能来自企业支持或托管服务，这是判断而非事实。
+    evidence_ids:
+    - ev-aafbe29b1d51267a
+  - gate: truth
+    status: challenged
+    reason: 作者自述为不稳定的早期 alpha，能否确定性交付隔离与权限管理尚未核验。
+    evidence_ids:
+    - ev-aafbe29b1d51267a
+  next_validation: 收集 t3os 仓库的 issue 与讨论，确认其实际接管哪些系统操作、是否已有可复现的隔离与权限管理演示。
+  market: ''
+  job: 开发者在本地或服务器上同时运行多个 AI agent 时，需要为它们分配文件、进程和权限，并避免互相干扰或越权操作。
+  job_en: Developers running several AI agents locally or on servers need to allocate files, processes
+    and permissions to them and prevent interference or overreach.
+  pain: 多个 agent 共享同一台机器时，文件、进程和权限边界靠手工配置，出错后难以追溯和回滚。
+  pain_en: When several agents share one machine, file, process and permission boundaries are configured
+    by hand, and errors are hard to trace or roll back.
+  current_alternative: 开发者目前通常用容器、虚拟机或手工脚本为 agent 隔离环境，并自行管理权限。
+  current_alternative_en: Developers currently isolate agents with containers, virtual machines or hand-written
+    scripts and manage permissions themselves.
+  usage_reason: 推断：若 t3os 能把 agent 的文件、进程和权限收进一个统一环境，开发者就不必为每个 agent 单独搭容器和写隔离脚本，在需要同时运行多个 agent 并审计其操作时会选择它；目前仍是早期
+    alpha，交付确定性未核验。
+  usage_reason_en: 'Inference: if t3os can put agent files, processes and permissions into one environment,
+    developers no longer need to build a container and isolation script per agent, so they would choose
+    it when running and auditing multiple agents; it is still an early alpha and delivery reliability
+    is unverified.'

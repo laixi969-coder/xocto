@@ -41,3 +41,43 @@
   usage_reason_en: If self-hosting removes commercial MES licence fees and keeps production data in-house,
     factories concerned about data residency and budget may choose it; but the material gives no concrete
     AI action, deployment case or user feedback, so this causal link remains an inference.
+- id: req-initial-carbon-2026-12-26
+  project_slug: carbon
+  level: initial
+  reviewed_at: '2026-12-26T02:21:38Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它解决什么需求、什么痛点均无材料支撑，仅有开源制造业 ERP/MES/QMS 一句描述，无法还原旧流程与交付。
+    evidence_ids: []
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：价值关证据不足，且所附证据均指向同名其他对象，无该项目的采用或关注信号。
+    evidence_ids:
+    - ev-e87b351982251e8a
+    - ev-f385fdffba28ce5e
+  - gate: model
+    status: insufficient
+    reason: 未进入：价值关证据不足，材料未披露买方、定价或收费方式。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值关证据不足，材料未说明交付是否确定发生及人工确认边界。
+    evidence_ids: []
+  next_validation: 收集该开源项目的仓库说明与发布记录，确认其实际模块、AI 功能与部署方式。
+  market: ''
+  job: 工厂生产与质量管理人员在排产、工单执行和质检记录环节处理生产与质量数据，完成合规追溯；这是从候选描述推断的任务，材料未给出具体流程。
+  job_en: Factory production and quality staff handle production and quality records during scheduling,
+    work-order execution, and inspection to complete compliance traceability; this task is inferred from
+    the candidate description, and no concrete workflow is given.
+  pain: 材料未提供任何用户痛点、抱怨或旧流程耗时，无法确认该软件解决的具体困难。
+  pain_en: The materials provide no user pain points, complaints, or time spent on the old workflow, so
+    the specific difficulty the software addresses cannot be confirmed.
+  current_alternative: 材料未说明工厂目前用什么方式完成排产、工单与质检记录，无法确认替代对象。
+  current_alternative_en: The materials do not state how factories currently handle scheduling, work orders,
+    and inspection records, so the alternative being replaced cannot be confirmed.
+  usage_reason: 材料未说明该软件相较旧做法的具体动作与可核对结果，无法判断哪类用户会在什么情况下选择它。
+  usage_reason_en: The materials do not describe what the software does differently from the old practice
+    or any verifiable result, so it is unclear which users would choose it and when.

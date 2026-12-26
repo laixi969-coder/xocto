@@ -21,7 +21,7 @@ canonical_url: https://github.com/QuackEditor/Quack
 summary: A free, tiny, fast code editor. Vim/Emacs modes. Written in Go
 first_seen: '2026-12-26T02:21:03Z'
 last_seen: '2026-12-26T02:21:03Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

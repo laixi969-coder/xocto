@@ -1,0 +1,47 @@
+- id: req-initial-gpt-crawler-knowledge-2026-12-26
+  project_slug: gpt-crawler-knowledge
+  level: initial
+  reviewed_at: '2026-12-26T02:21:08Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它解决网站资料转知识文件的整理任务，但材料未说明旧流程、抓取质量或更新负担，价值强度尚不明确。
+    evidence_ids:
+    - ev-9fff1c534e55f354
+    - ev-8f684878337cebd3
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库关注度，且两次记录中的星数不同，没有用户采用或持续使用证据。
+    evidence_ids:
+    - ev-9fff1c534e55f354
+    - ev-8f684878337cebd3
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、付费路径或维护模式，商业交付方式不清楚。
+    evidence_ids:
+    - ev-9fff1c534e55f354
+    - ev-8f684878337cebd3
+  - gate: truth
+    status: insufficient
+    reason: 未说明抓取权限、内容准确性、更新机制和人工校对边界，确定性交付仍不清楚。
+    evidence_ids:
+    - ev-9fff1c534e55f354
+    - ev-8f684878337cebd3
+  next_validation: 收集仓库文档或 issue 中关于抓取范围、输出格式、更新机制和已知限制的公开说明。
+  market: ''
+  job: 企业知识库维护者在需要把官网或产品文档交给自定义 GPT 和助手时，用 GPT-Crawler-Knowledge 抓取一个或多个网址并生成知识文件，以便后续上传或配置。
+  job_en: Knowledge-base maintainers preparing website or product documentation for custom GPTs and assistants
+    use GPT-Crawler-Knowledge to crawl one or more URLs and generate knowledge files for later upload
+    or configuration.
+  pain: 网站内容分散在多个页面，手工复制、整理和更新知识文件耗时且容易遗漏；材料未说明该工具如何解决更新与准确性。
+  pain_en: Website content is spread across pages, making manual copying, organizing, and updating knowledge
+    files slow and error-prone; the material does not explain how the tool handles updates or accuracy.
+  current_alternative: 维护者通常手工复制网页内容、使用通用爬虫或文档导出工具，再整理成上传文件。
+  current_alternative_en: Maintainers typically copy web content manually or use general crawlers and
+    document-export tools before preparing upload files.
+  usage_reason: 推断：如果它能稳定抓取指定网址并输出可直接使用的知识文件，维护者可省去逐页复制和格式整理；目前材料只描述输入与输出，尚未证明其准确性或更新能力。
+  usage_reason_en: 'Inference: if it reliably crawls specified URLs and outputs usable knowledge files,
+    maintainers could avoid page-by-page copying and formatting; the material only describes input and
+    output and does not establish accuracy or update capability.'

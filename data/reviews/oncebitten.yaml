@@ -1,0 +1,42 @@
+- id: req-initial-oncebitten-2026-12-26
+  project_slug: oncebitten
+  level: initial
+  reviewed_at: '2026-12-26T02:21:03Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决智能体反复犯同类错误、纠错经验无法沉淀的问题，旧做法是手工翻日志和重贴提示，痛点具体。
+    evidence_ids:
+    - ev-7da0a2f92de907eb
+  - gate: consensus
+    status: insufficient
+    reason: 社区讨论仅 5 分、3 条评论，没有用户反馈或采用案例说明开发者已形成使用共识。
+    evidence_ids:
+    - ev-7da0a2f92de907eb
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露托管服务、企业版或收费方式，买方可能是自建团队，但付费路径尚未出现。
+    evidence_ids:
+    - ev-7da0a2f92de907eb
+  - gate: truth
+    status: insufficient
+    reason: 材料只有一句定位，未说明错误如何被记录、如何被后续任务调用，也未给出可核对的纠错效果。
+    evidence_ids:
+    - ev-7da0a2f92de907eb
+  next_validation: 收集 Oncebitten 仓库 README 或 issue 中的使用示例与纠错前后对比，确认记录能否被后续任务稳定调用。
+  market: ''
+  job: 开发者在调试智能体时，需要把运行中出现的错误和人工纠正整理成可复用记录，让后续任务少犯同类错误并交付更稳定的执行结果。
+  job_en: Developers debugging agents need to turn runtime errors and human corrections into reusable
+    records so later tasks repeat fewer mistakes and deliver more stable results.
+  pain: 智能体每次运行都从零开始，同类错误反复出现，开发者只能手工翻日志、重写提示或逐条纠正，纠错经验无法沉淀。
+  pain_en: Agents start from scratch on every run and repeat the same errors, forcing developers to manually
+    scan logs, rewrite prompts, or correct item by item, with no way to retain correction experience.
+  current_alternative: 手工维护提示词、错误日志和聊天记录，或在每次任务前重新粘贴纠正说明。
+  current_alternative_en: Manually maintaining prompts, error logs, and chat transcripts, or re-pasting
+    correction notes before each task.
+  usage_reason: 推断：若 Oncebitten 能把错误与纠正自动转成后续可调用的记录，开发者就不必每次手工翻日志和重贴说明，因此在智能体反复出错的调试阶段会尝试使用。
+  usage_reason_en: 'Inference: if Oncebitten can automatically turn errors and corrections into records
+    callable later, developers no longer need to manually scan logs and re-paste notes each time, so they
+    would try it during debugging when an agent repeatedly fails.'

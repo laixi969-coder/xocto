@@ -21,7 +21,7 @@ canonical_url: https://news.ycombinator.com/item?id=51042923
 summary: Merry Christmas
 first_seen: '2026-12-25T02:35:33Z'
 last_seen: '2026-12-26T02:21:03Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

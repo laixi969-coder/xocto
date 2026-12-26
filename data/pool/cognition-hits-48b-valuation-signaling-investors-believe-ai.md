@@ -23,7 +23,7 @@ summary: Cognition hits $48B valuation, signaling investors believe AI coding is
   market TechCrunch
 first_seen: '2026-09-08T21:04:06Z'
 last_seen: '2026-09-10T05:14:03Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

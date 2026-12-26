@@ -1,6 +1,6 @@
 ---
 slug: ai-startup-petrichor-raised-26-mn-in-pre-seed-funding
-name: AI startup Petrichor raised €2.6 mn in pre-seed funding
+name: Petrichor
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiigFBVV95cUxQQ2ppeVRZTVlo
 summary: AI startup Petrichor raised €2.6 mn in pre-seed funding Beinsure
 first_seen: '2026-12-26T02:21:38Z'
 last_seen: '2026-12-26T02:21:38Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# AI startup Petrichor raised €2.6 mn in pre-seed funding
+# Petrichor
 
 AI startup Petrichor raised €2.6 mn in pre-seed funding Beinsure
 

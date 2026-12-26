@@ -1,0 +1,42 @@
+- id: req-initial-comilla-2026-12-26
+  project_slug: comilla
+  level: initial
+  reviewed_at: '2026-12-26T02:21:03Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决无法使用键盘或语音输入者在电脑上输入文字的需求，痛点明确，属于无障碍输入场景。
+    evidence_ids:
+    - ev-aa790e85be5d8824
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品发布说明，缺少用户反馈、采用规模或社区讨论，无法判断共识。
+    evidence_ids:
+    - ev-aa790e85be5d8824
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、付费路径或买方，无法判断商业模式。
+    evidence_ids:
+    - ev-aa790e85be5d8824
+  - gate: truth
+    status: insufficient
+    reason: 未披露识别准确率、延迟和隐私处理方式，交付确定性无法核验。
+    evidence_ids:
+    - ev-aa790e85be5d8824
+  next_validation: 收集 Comilla 官方页面或演示视频中的识别准确率、延迟与隐私处理说明。
+  market: ''
+  job: 无法使用键盘或语音输入的人在 Mac 上输入文字，完成日常电脑操作。
+  job_en: People who cannot use a keyboard or voice input typing text on a Mac to complete daily computer
+    tasks.
+  pain: 键盘和语音输入都不可用时，用户难以在电脑上输入文字，日常操作受阻。
+  pain_en: When neither keyboard nor voice input is usable, users struggle to enter text on a computer,
+    blocking daily tasks.
+  current_alternative: 现有替代包括屏幕键盘、眼动或头部追踪输入、外接辅助设备，通常需要额外硬件或配置。
+  current_alternative_en: Current alternatives include on-screen keyboards, eye or head tracking, and
+    external assistive devices, often requiring extra hardware or setup.
+  usage_reason: 推断：若嘴唇动作识别准确，用户无需麦克风或额外硬件即可输入文字，减少对键盘和语音的依赖，适合肢体障碍者在安静或无法发声的场景使用。
+  usage_reason_en: 'Inference: if lip-movement recognition is accurate, users can enter text without a
+    microphone or extra hardware, reducing reliance on keyboards and voice, suitable for people with motor
+    impairments in quiet or non-speaking settings.'

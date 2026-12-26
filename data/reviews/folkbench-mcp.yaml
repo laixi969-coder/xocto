@@ -1,0 +1,46 @@
+- id: req-initial-folkbench-mcp-2026-12-26
+  project_slug: folkbench-mcp
+  level: initial
+  reviewed_at: '2026-12-26T02:21:08Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者选择 API 中转站时无法判断稳定性、降智和真实成本的问题，旧替代是社群口碑与自行测试。
+    evidence_ids:
+    - ev-a3df850a42a32535
+  - gate: consensus
+    status: insufficient
+    reason: 仓库有 214 星和 22 个分叉，说明有一定关注，但没有用户评价或持续使用证据，关注度不能证明采用。
+    evidence_ids:
+    - ev-a3df850a42a32535
+  - gate: model
+    status: insufficient
+    reason: 未披露定价或付费路径；推断可能向中转站收取收录或推广费，或向开发者提供付费监测，但均无公开证据。
+    evidence_ids:
+    - ev-a3df850a42a32535
+  - gate: truth
+    status: challenged
+    reason: 测评数据若由中转站自报或存在商业合作，排名可信度会受损；公开材料未说明数据采集与更新机制。
+    evidence_ids:
+    - ev-a3df850a42a32535
+  next_validation: 收集该开源仓库的 README 或 issue 讨论中关于测评数据采集方式、更新频率及是否接受中转站付费收录的公开说明。
+  market: ''
+  job: 开发者在 Claude Code、Cursor 等工具中选择 AI API 中转站时，查询各中转站的可用率、首字延迟、降智记录和按 Token 用量估算的价格。
+  job_en: Developers choosing an AI API relay when using Claude Code or Cursor, checking each relay's
+    availability, time-to-first-token, degradation records and token-based price estimates.
+  pain: 中转站质量参差不齐，开发者难以判断哪家稳定、是否降智、实际费用多少，往往只能靠社群口碑或逐个试用，选错会导致调用失败或成本失控。
+  pain_en: Relay quality varies widely; developers struggle to judge which is stable, whether it degrades
+    model output and what it actually costs, often relying on community hearsay or trial and error, and
+    a wrong choice causes failed calls or runaway costs.
+  current_alternative: 开发者通常在社群讨论、论坛帖子和零散的价格表中查找中转站评价，或自行写脚本测试可用率与延迟。
+  current_alternative_en: Developers typically search community discussions, forum posts and scattered
+    price sheets for relay reviews, or write their own scripts to test availability and latency.
+  usage_reason: 推断：产品把可用率、延迟、降智记录和按 Token 估算的费用集中到开发者已有的编码工具内查询，省去在多个社群帖和表格间比对、自行写测试脚本的步骤，因此对频繁切换中转站或控制
+    API 成本的开发者有吸引力；测评数据是否独立采集尚无公开证据。
+  usage_reason_en: 'Inference: the product consolidates availability, latency, degradation records and
+    token-based cost estimates into a query inside the developer''s existing coding tool, removing the
+    step of comparing scattered forum posts and spreadsheets or writing test scripts, which appeals to
+    developers who switch relays often or manage API costs; whether benchmark data is independently collected
+    is not publicly evidenced.'

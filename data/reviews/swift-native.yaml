@@ -1,0 +1,43 @@
+- id: req-initial-swift-native-2026-12-26
+  project_slug: swift-native
+  level: initial
+  reviewed_at: '2026-12-26T02:21:03Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图减少双端移动开发的重复实现，但公开材料只有一句功能描述，无法确认 AI 参与、输入输出和交付边界。
+    evidence_ids:
+    - ev-46158d3df7f5dc84
+  - gate: consensus
+    status: insufficient
+    reason: 41 个讨论积分和 13 条评论只说明早期关注，不能证明开发者已持续采用。
+    evidence_ids:
+    - ev-46158d3df7f5dc84
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露维护模式、付费路径或服务边界，商业交付方式不明。
+    evidence_ids:
+    - ev-46158d3df7f5dc84
+  - gate: truth
+    status: insufficient
+    reason: 缺少可复现的构建示例、平台兼容说明和用户反馈，无法核对热重载与双端交付是否稳定。
+    evidence_ids:
+    - ev-46158d3df7f5dc84
+  next_validation: 收集该仓库 README 中的可复现构建示例、平台兼容说明及 issue/discussion 中的实际使用反馈。
+  market: ''
+  job: 移动应用开发者在同时维护 iOS 与 Android 版本时，用 Swift 编写界面并借助热重载反复调整。
+  job_en: Mobile app developers write interfaces in Swift and iterate with hot reload while maintaining
+    both iOS and Android versions.
+  pain: 双端应用通常需要维护两套代码或引入跨平台框架，改动后还要重新构建查看效果；这是基于项目用途的结构推理。
+  pain_en: Dual-platform apps usually require maintaining two codebases or adopting a cross-platform framework,
+    and changes need rebuilding to inspect results; this is structural inference from the project's stated
+    purpose.
+  current_alternative: 开发者通常分别使用 Swift/SwiftUI 与 Kotlin/Jetpack Compose，或采用 Flutter、React Native 等跨平台框架。
+  current_alternative_en: Developers typically use Swift/SwiftUI and Kotlin/Jetpack Compose separately,
+    or adopt cross-platform frameworks such as Flutter and React Native.
+  usage_reason: 推断：若 Swift Native 能让同一套 Swift 代码在两端运行并即时预览改动，开发者可减少双端重复实现和重建等待；但公开材料未展示 AI 能力、兼容范围或实际使用反馈。
+  usage_reason_en: 'Inference: if Swift Native lets the same Swift code run on both platforms with instant
+    previews, developers could reduce duplicate implementation and rebuild waits; however, public material
+    shows no AI capability, compatibility scope, or usage feedback.'

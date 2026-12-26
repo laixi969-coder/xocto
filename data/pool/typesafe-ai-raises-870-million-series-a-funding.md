@@ -1,6 +1,6 @@
 ---
 slug: typesafe-ai-raises-870-million-series-a-funding
-name: TypeSafe AI raises $870 million Series A funding
+name: TypeSafe AI
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMihgFBVV95cUxOR21tM1BwdGkz
 summary: TypeSafe AI raises $870 million Series A funding Startup Fortune
 first_seen: '2026-12-26T02:21:38Z'
 last_seen: '2026-12-26T02:21:38Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# TypeSafe AI raises $870 million Series A funding
+# TypeSafe AI
 
 TypeSafe AI raises $870 million Series A funding Startup Fortune
 

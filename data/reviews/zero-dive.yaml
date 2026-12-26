@@ -1,0 +1,42 @@
+- id: req-initial-zero-dive-2026-12-26
+  project_slug: zero-dive
+  level: initial
+  reviewed_at: '2026-12-26T02:21:08Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决行动不便或双手被占用时操作电脑困难的问题，旧流程明确，结构上成立。
+    evidence_ids:
+    - ev-3ea16e51f6321d15
+  - gate: consensus
+    status: insufficient
+    reason: 75个星标仅反映关注度，无用户评价或采用案例，使用共识未形成。
+    evidence_ids:
+    - ev-3ea16e51f6321d15
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露付费路径或商业主体，变现方式不明。
+    evidence_ids:
+    - ev-3ea16e51f6321d15
+  - gate: truth
+    status: insufficient
+    reason: 支持的指令范围、准确率和隐私处理均未核验，交付确定性未知。
+    evidence_ids:
+    - ev-3ea16e51f6321d15
+  next_validation: 收集该仓库的公开issue或演示文档，核验支持的指令范围与准确率。
+  market: ''
+  job: 行动不便或双手被占用的用户在操作Windows电脑时，用语音指令完成打开应用、输入文字等任务。
+  job_en: Users with limited mobility or occupied hands complete tasks such as opening apps or typing
+    on a Windows PC via voice commands.
+  pain: 键盘鼠标操作对行动不便者门槛高，双手被占用时切换窗口和输入也很麻烦。
+  pain_en: Keyboard and mouse use is hard for users with limited mobility, and switching windows or typing
+    is awkward when hands are occupied.
+  current_alternative: 系统自带语音输入、固定语音指令工具或请人代操作。
+  current_alternative_en: Built-in voice typing, fixed voice-command tools, or asking someone else to
+    operate the PC.
+  usage_reason: 推断：相比固定指令工具，由AI模型理解自然语言并执行操作，用户不必记住命令词，适合行动不便或双手被占用时使用。
+  usage_reason_en: 'Inference: versus fixed-command tools, an AI model interprets natural language and
+    executes actions, so users need not memorize command phrases, suiting limited-mobility or hands-occupied
+    situations.'

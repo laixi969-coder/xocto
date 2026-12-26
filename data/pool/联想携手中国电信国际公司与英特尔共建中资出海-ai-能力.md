@@ -1,6 +1,6 @@
 ---
 slug: 联想携手中国电信国际公司与英特尔共建中资出海-ai-能力
-name: 联想携手中国电信国际公司与英特尔，共建中资出海 AI 能力
+name: 联想
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jb1BXeVh3bFpl
 summary: 联想携手中国电信国际公司与英特尔，共建中资出海 AI 能力 www.icloudnews.net
 first_seen: '2026-12-26T02:21:38Z'
 last_seen: '2026-12-26T02:21:38Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# 联想携手中国电信国际公司与英特尔，共建中资出海 AI 能力
+# 联想
 
 联想携手中国电信国际公司与英特尔，共建中资出海 AI 能力 www.icloudnews.net
 

@@ -21,7 +21,7 @@ canonical_url: https://github.com/kevindestian0-byte/AI-Voice-Assistant-Collecti
 summary: Ai Voice assistant. Jarvis, Horny anime girls, anime boys, Trump etc.
 first_seen: '2026-12-26T02:21:08Z'
 last_seen: '2026-12-26T02:21:08Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

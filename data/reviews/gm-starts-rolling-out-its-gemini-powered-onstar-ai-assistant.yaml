@@ -1,0 +1,42 @@
+- id: req-initial-gm-starts-rolling-out-its-gemini-powered-onstar-ai-assistant-2026-12-26
+  project_slug: gm-starts-rolling-out-its-gemini-powered-onstar-ai-assistant
+  level: initial
+  reviewed_at: '2026-12-26T02:21:38Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图服务车内信息与操作任务，但材料未说明具体痛点、可执行动作或交付结果，价值结构无法还原。
+    evidence_ids:
+    - ev-6b3231198315b2e7
+  - gate: consensus
+    status: insufficient
+    reason: 仅有一款车型开始推送的事实，缺少车主反馈、使用规模或重复使用证据。
+    evidence_ids:
+    - ev-6b3231198315b2e7
+  - gate: model
+    status: insufficient
+    reason: 材料未说明助手是否随车销售、是否单独订阅，或由谁承担持续服务成本。
+    evidence_ids:
+    - ev-6b3231198315b2e7
+  - gate: truth
+    status: insufficient
+    reason: 无法核验助手实际能处理哪些车辆信息、执行哪些操作，以及车主是否完成预期任务。
+    evidence_ids:
+    - ev-6b3231198315b2e7
+  next_validation: 收集通用汽车或 OnStar 官方发布的助手功能清单、可用地区与车主使用反馈，确认其可执行任务和交付结果。
+  market: ''
+  job: 凯迪拉克 LYRIQ 车主在车内需要处理车辆信息或操作请求时，通过 OnStar AI Assistant 完成对话式任务；具体可执行任务仍待核验。
+  job_en: Cadillac LYRIQ owners use the OnStar AI Assistant to handle vehicle information or operation
+    requests through conversation while in the car; the specific executable tasks remain to be verified.
+  pain: 候选材料未说明车主遇到的具体痛点，也未说明助手替代了物理按键、车载菜单还是人工客服中的哪一步。
+  pain_en: 'The candidate material does not identify the owner''s specific pain point or which step the
+    assistant replaces: physical buttons, in-car menus, or human customer service.'
+  current_alternative: 候选材料未提供旧流程或替代方式，无法确认车主此前如何完成同一车内任务。
+  current_alternative_en: The candidate material provides no prior workflow or alternative, so it is unclear
+    how owners previously completed the same in-car task.
+  usage_reason: 仅能确认助手开始向一款车型推送；由于缺少可执行任务、车主反馈和结果数据，无法判断车主为何选择它，也无法判断它相较旧做法减少了哪一步负担。
+  usage_reason_en: Only the rollout to one vehicle model is confirmed. Without executable tasks, owner
+    feedback, or outcome data, it is impossible to determine why owners would choose the assistant or
+    which burden it reduces compared with prior practice.

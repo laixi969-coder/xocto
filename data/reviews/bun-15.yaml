@@ -1,0 +1,45 @@
+- id: req-initial-bun-15-2026-12-26
+  project_slug: bun-15
+  level: initial
+  reviewed_at: '2026-12-26T02:21:03Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决向目标机器分发脚本工具时需预装运行时、依赖版本易错配的痛点，交付物是可直接运行的二进制，旧流程与不采用后果清晰。
+    evidence_ids:
+    - ev-1a9842c1048c8599
+  - gate: consensus
+    status: insufficient
+    reason: 仅有发布信息，未见开发者采用、下载或社区讨论数据，无法判断共识是否形成。
+    evidence_ids:
+    - ev-1a9842c1048c8599
+  - gate: model
+    status: insufficient
+    reason: 开源运行时本身不直接收费，商业路径可能来自托管、企业支持或周边服务，公开材料未说明。
+    evidence_ids:
+    - ev-1a9842c1048c8599
+  - gate: truth
+    status: insufficient
+    reason: 编译产物能否稳定跨平台运行、与旧工具链的兼容性及人工边界均无公开实测，交付确定性尚未核验。
+    evidence_ids:
+    - ev-1a9842c1048c8599
+  next_validation: 收集 Bun 1.5 官方文档中关于编译为原生可执行文件的平台支持、限制与发布说明，以核验交付确定性。
+  market: ''
+  job: 后端与工具链开发者在向客户或内网分发命令行工具、脚本服务时，把 TypeScript/JavaScript 源码编译成原生可执行文件，交付可直接运行的二进制。
+  job_en: Backend and toolchain developers compiling TypeScript/JavaScript source into native executables
+    when distributing CLI tools or script services to customers or internal networks, delivering a directly
+    runnable binary.
+  pain: 旧做法要求目标机器预装 Node 或 Bun 运行时并管理依赖版本，分发脚本工具时容易因环境差异失败，增加安装与排障负担。
+  pain_en: The old approach requires the target machine to preinstall a Node or Bun runtime and manage
+    dependency versions, so distributing script tools often fails on environment differences and adds
+    installation and troubleshooting burden.
+  current_alternative: 使用 Node 加打包器、pkg 类工具，或要求用户自行安装运行时后运行脚本。
+  current_alternative_en: Using Node with a bundler, pkg-style tools, or asking users to install a runtime
+    and then run the script.
+  usage_reason: 推断：相较要求目标机器安装运行时，Bun 1.5 直接把源码编译为原生可执行文件，省去目标端安装运行时与对齐依赖版本这一步，因此需要向外部或内网分发 CLI 工具的开发者会在交付环节选择它。
+  usage_reason_en: 'Inference: compared with requiring a runtime on the target machine, Bun 1.5 compiles
+    source directly into a native executable, removing the step of installing a runtime and aligning dependency
+    versions, so developers distributing CLI tools externally or internally would choose it at delivery
+    time.'

@@ -3,26 +3,25 @@ slug: engine
 name: engine
 builder: merybenavente
 category: AI + 商业
-summary_zh: 品牌或营销团队在让 agent 批量产出文案、图片等物料时，把品牌规范交给 engine，由它以 API 形式向 agent 提供风格约束，使产出更贴近既有品牌调性；具体输入格式与交付形态仍待核验。
-inspiration: 趋势是品牌规范正从设计手册变成 agent 可调用的接口。切入可考虑为连锁餐饮、地产营销等有强视觉规范的行业做品牌约束层，按调用量或按品牌授权收费，而不是做通用设计工具。
-summary_en: When brand or marketing teams have agents mass-produce copy and images, they hand brand guidelines
-  to engine, which exposes style constraints to agents through an API so output stays closer to the existing
-  brand voice; the exact input format and deliverable still need verification.
-inspiration_en: The trend is that brand guidelines are turning from design manuals into interfaces agents
-  can call. A wedge is a brand-constraint layer for verticals with strict visual rules such as chain restaurants
-  or real-estate marketing, charged by calls or brand license rather than sold as a generic design tool.
+summary_zh: 品牌团队在让智能体生成营销素材时，可尝试把品牌规范交给 engine，由智能体按规范产出内容并核对是否符合品牌要求；具体输入、动作与交付仍待核验。
+inspiration: 趋势是品牌规范开始以 API 形式供给智能体，而不只是给人看的品牌手册。切入可从品牌资产审核这一环节进入，卖“生成后是否符合规范”的检查结果，而非再做一个生成工具。
+summary_en: When brand teams have agents generate marketing assets, they could hand brand guidelines to
+  engine so agents produce content to spec and check compliance; the exact inputs, actions, and deliverables
+  remain unverified.
+inspiration_en: 'The trend is brand guidelines being supplied to agents as an API rather than a human-only
+  brand book. A wedge is brand-asset review: sell the compliance check on generated output, not another
+  generation tool.'
 priority_review: false
 project_type: new_application
 industries:
-- 品牌与营销服务
+- 营销与品牌
 industries_en:
-- Brand and marketing services
+- Marketing and Branding
 jobs:
-- 品牌设计师
-- 营销内容负责人
+- 品牌团队在智能体生成营销素材时，需要把品牌规范交给智能体并核对输出是否符合规范
 jobs_en:
-- Brand designers
-- Marketing content leads
+- Brand teams need to hand brand guidelines to agents generating marketing assets and check whether outputs
+  comply
 regions: []
 regions_en: []
 open_source: false
@@ -31,7 +30,7 @@ canonical_url: https://engine.tastelabs.com
 summary: The Brand API, a taste tool for agents
 first_seen: '2026-09-15T18:45:31Z'
 last_seen: '2026-12-26T02:21:38Z'
-status: pending_filter
+status: watching
 sources:
 - hackernews
 - newssearch

@@ -21,7 +21,7 @@ canonical_url: https://mathstodon.xyz/@tao/117237320796901560
 summary: Open math problems being non-renewably mined by AI
 first_seen: '2026-09-08T21:00:52Z'
 last_seen: '2026-09-10T05:13:24Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

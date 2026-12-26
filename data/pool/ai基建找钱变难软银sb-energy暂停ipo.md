@@ -1,6 +1,6 @@
 ---
 slug: ai基建找钱变难软银sb-energy暂停ipo
-name: AI基建‘找钱’变难！软银SB Energy暂停IPO
+name: SB Energy
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiS0FVX3lxTE1GZ1ZrMXRiUnVt
 summary: AI基建‘找钱’变难！软银SB Energy暂停IPO 格隆汇
 first_seen: '2026-12-26T02:21:38Z'
 last_seen: '2026-12-26T02:21:38Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# AI基建‘找钱’变难！软银SB Energy暂停IPO
+# SB Energy
 
 AI基建‘找钱’变难！软银SB Energy暂停IPO 格隆汇
 

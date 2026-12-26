@@ -1,0 +1,42 @@
+- id: req-initial-cursor-project-rules-2026-12-26
+  project_slug: cursor-project-rules
+  level: initial
+  reviewed_at: '2026-12-26T02:21:08Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发团队在多个 Cursor 工作区之间统一和共享编码规则的需求，痛点明确。
+    evidence_ids:
+    - ev-423be095eae62ab5
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星标数，缺少用户反馈、issue 讨论或团队采用案例，无法判断共识。
+    evidence_ids:
+    - ev-423be095eae62ab5
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露付费路径或商业主体，无法判断商业模式。
+    evidence_ids:
+    - ev-423be095eae62ab5
+  - gate: truth
+    status: insufficient
+    reason: 未披露规则内容、版本管理实现和共享机制细节，交付确定性无法核验。
+    evidence_ids:
+    - ev-423be095eae62ab5
+  next_validation: 收集该仓库的 README、issue 讨论或发布记录，核验规则版本与团队共享的实际实现。
+  market: ''
+  job: 开发团队在多个 Cursor 工作区之间统一和共享编码规则，保证不同项目遵循一致的开发规范。
+  job_en: Development teams standardizing and sharing coding rules across multiple Cursor workspaces so
+    different projects follow consistent development conventions.
+  pain: 团队成员各自维护 Cursor 规则，规则分散、版本不一致，跨工作区共享需要手工复制，容易产生规范漂移。
+  pain_en: Team members maintain Cursor rules separately, rules are scattered and version-inconsistent,
+    and sharing across workspaces requires manual copying, causing convention drift.
+  current_alternative: 现有替代是手工复制规则文件、在仓库中维护文档，或依赖个人提示词，缺少版本和共享机制。
+  current_alternative_en: Current alternatives are manually copying rule files, maintaining documentation
+    in repositories, or relying on personal prompts, lacking versioning and sharing mechanisms.
+  usage_reason: 推断：通过项目范围、规则版本和跨工作区共享，团队可减少手工复制和规则不一致，适合多项目协作的开发团队在统一编码规范时使用。
+  usage_reason_en: 'Inference: through project scoping, rule versioning, and cross-workspace sharing,
+    teams can reduce manual copying and rule inconsistency, suitable for multi-project development teams
+    standardizing coding conventions.'

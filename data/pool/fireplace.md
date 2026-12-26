@@ -21,7 +21,7 @@ canonical_url: https://fireplace.by.dai.studio
 summary: A relaxing fireplace in your browser. Happy Holidays from DAI Studio.
 first_seen: '2026-12-26T02:21:03Z'
 last_seen: '2026-12-26T02:21:03Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

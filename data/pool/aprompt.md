@@ -21,7 +21,7 @@ canonical_url: https://aprompt.org
 summary: 500 free AI photo prompts for Gemini and ChatGPT
 first_seen: '2026-12-26T02:21:03Z'
 last_seen: '2026-12-26T02:21:03Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

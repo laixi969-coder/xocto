@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMieEFVX3lxTE9YUlNMbzZQZ08w
 summary: How Target Is Going All In on AI-Driven Shopping Progressive Grocer
 first_seen: '2026-09-08T18:35:39Z'
 last_seen: '2026-09-10T05:14:03Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

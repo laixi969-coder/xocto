@@ -1,0 +1,42 @@
+- id: req-initial-pixelart-2026-12-26
+  project_slug: pixelart
+  level: initial
+  reviewed_at: '2026-12-26T02:21:03Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图服务像素风游戏原型制作，但公开材料未说明具体痛点、旧流程和不采用后果，价值结构尚无法还原。
+    evidence_ids:
+    - ev-79d7e1f08e49c6d7
+  - gate: consensus
+    status: insufficient
+    reason: 社区有76个赞和52条评论，只能说明关注度，不能证明持续采用或强场景。
+    evidence_ids:
+    - ev-79d7e1f08e49c6d7
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、付费路径或买方，开源项目可能依赖捐赠或服务，但这是推断而非已验证事实。
+    evidence_ids:
+    - ev-79d7e1f08e49c6d7
+  - gate: truth
+    status: insufficient
+    reason: 未说明 AI 在流程中的具体动作、人工确认边界和交付确定性，无法判断承诺能否稳定兑现。
+    evidence_ids:
+    - ev-79d7e1f08e49c6d7
+  next_validation: 收集 pixelart 官方页面或仓库 README 中关于输入、AI 动作、输出交付和人工确认步骤的说明。
+  market: ''
+  job: 独立游戏开发者在制作像素风游戏时，需要处理像素素材与游戏逻辑，并完成可运行的游戏原型。
+  job_en: Indie game developers working on pixel-art games need to handle pixel assets and game logic
+    to produce a runnable game prototype.
+  pain: 公开材料未说明像素素材制作、关卡搭建或代码编写中哪一步存在具体痛点，也未说明不采用该工具的后果。
+  pain_en: Public material does not identify a concrete pain point in pixel asset creation, level building,
+    or code writing, nor the consequence of not using the tool.
+  current_alternative: 公开材料未说明开发者目前使用什么工具或手工流程完成同一任务。
+  current_alternative_en: Public material does not describe the tools or manual workflow developers currently
+    use for the same task.
+  usage_reason: 公开材料只说明它是开源像素艺术游戏工具，未说明相较现有做法减少了哪一步负担或改善了哪项可核对结果，因此无法判断用户为何选择它。
+  usage_reason_en: Public material only describes it as an open-source pixel-art game harness and does
+    not explain which step it reduces or which verifiable result it improves compared with current practice,
+    so the reason users would choose it cannot be determined.

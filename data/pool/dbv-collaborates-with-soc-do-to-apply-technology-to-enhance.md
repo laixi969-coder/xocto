@@ -22,7 +22,7 @@ summary: DBV collaborates with Soc Do to apply technology to enhance the insuran
   Vietnam.vn
 first_seen: '2026-12-26T02:21:38Z'
 last_seen: '2026-12-26T02:21:38Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

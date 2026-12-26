@@ -84,3 +84,47 @@
     walkthrough, self-learners may choose it at the entry stage to reduce the burden of assembling material
     themselves; however, whether the product exists, its interaction form and content sources have no
     public evidence, so the reason for choosing it cannot be confirmed.'
+- id: req-initial-silicon-2026-12-26
+  project_slug: silicon
+  level: initial
+  reviewed_at: '2026-12-26T02:21:38Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决芯片制造知识难自学的问题，但材料未说明 AI 具体接收什么、执行什么动作，也未说明交付结果，价值结构尚不完整。
+    evidence_ids:
+    - ev-4d577d043a661b6d
+    - ev-3d34423c1158596e
+  - gate: consensus
+    status: insufficient
+    reason: 仅有少量社区关注，没有用户反馈、采用或持续使用证据，无法判断学习者是否形成共识。
+    evidence_ids:
+    - ev-4d577d043a661b6d
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、付费方或收费方式；教育场景可能由个人、学校或企业培训付费，但这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-4d577d043a661b6d
+  - gate: truth
+    status: insufficient
+    reason: 未说明 AI 生成内容是否准确、交互步骤是否可核对，也未说明人工审核边界，交付确定性无法判断。
+    evidence_ids:
+    - ev-4d577d043a661b6d
+    - ev-3d34423c1158596e
+  next_validation: 收集 silicon 官方页面或仓库中的功能说明与演示，确认 AI 在交互指南中的具体输入、动作和交付形式。
+  market: ''
+  job: 对芯片制造好奇的工程师或学生在自学时，通过交互式指南逐步理解 GPU 从设计到制造的过程。
+  job_en: Engineers or students curious about chipmaking use an interactive guide while self-studying
+    to understand how a GPU goes from design to manufacturing.
+  pain: 芯片制造流程环节多、术语密集，静态文章难以把设计与制造之间的衔接讲清楚；候选材料未提供用户抱怨或采用行为。
+  pain_en: Chipmaking involves many stages and dense terminology, and static articles struggle to explain
+    how design connects to manufacturing; the candidate provides no user complaints or adoption behavior.
+  current_alternative: 阅读教材、技术博客、厂商白皮书或观看课程视频，自行拼接 GPU 设计与制造知识。
+  current_alternative_en: Reading textbooks, technical blogs, vendor white papers, or course videos and
+    piecing together GPU design and manufacturing knowledge on their own.
+  usage_reason: 推断：交互式逐步展示可能减少读者在静态资料间来回查找和自行拼接流程的负担，因此自学者可能选择它；但材料未说明 AI 具体动作，也未提供使用反馈，无法确认这一优势。
+  usage_reason_en: 'Inference: step-by-step interactive presentation may reduce the burden of cross-referencing
+    static materials and reconstructing the process, so self-learners might choose it; however, the material
+    does not specify AI actions or provide user feedback, so this advantage is unconfirmed.'

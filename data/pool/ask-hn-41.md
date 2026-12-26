@@ -21,7 +21,7 @@ canonical_url: https://news.ycombinator.com/item?id=51048140
 summary: Is it possible to rewrite legacy project with AI?
 first_seen: '2026-12-26T02:21:03Z'
 last_seen: '2026-12-26T02:21:03Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

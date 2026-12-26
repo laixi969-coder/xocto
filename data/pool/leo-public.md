@@ -21,7 +21,7 @@ canonical_url: https://github.com/cr0sh/leo-public
 summary: '"Full Weights" DeepSeek v4.1 Flash, 2x M5 Ultra 256GB, Tensor Parallel'
 first_seen: '2026-12-26T02:21:03Z'
 last_seen: '2026-12-26T02:21:03Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

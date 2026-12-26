@@ -21,7 +21,7 @@ canonical_url: https://bbc.com/news/live/c6x2z0yy32ejt
 summary: Flights cancelled at UK airports due to ATC issue
 first_seen: '2026-09-08T18:26:27Z'
 last_seen: '2026-09-10T05:13:24Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

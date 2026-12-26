@@ -1,0 +1,42 @@
+- id: req-initial-mailctl-2026-12-26
+  project_slug: mailctl
+  level: initial
+  reviewed_at: '2026-12-26T02:21:08Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 macOS 用户批量处理 Apple Mail 时难以脚本化、需手工复制整理并担心误发的需求，价值结构成立。
+    evidence_ids:
+    - ev-a10c9f88c29d1ab9
+  - gate: consensus
+    status: insufficient
+    reason: 仅有41个星标和项目介绍，缺少用户反馈、使用案例或重复使用证据，无法判断采用共识。
+    evidence_ids:
+    - ev-a10c9f88c29d1ab9
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露付费路径、部署方式或维护者收入模式，买方与收费方式尚不明确。
+    evidence_ids:
+    - ev-a10c9f88c29d1ab9
+  - gate: truth
+    status: supported
+    reason: 材料明确工具不发送邮件，只读取、搜索、整理和保存草稿，人工保留最终发送边界，交付边界较清楚。
+    evidence_ids:
+    - ev-a10c9f88c29d1ab9
+  next_validation: 收集 mailctl 仓库的 issue、讨论或使用文档，核验其实际支持的邮件整理动作、输出格式和用户反馈。
+  market: ''
+  job: macOS 用户在终端或 AI 应用中处理大量 Apple Mail 邮件时，需要检索、整理并保存草稿，同时避免误发。
+  job_en: macOS users handling large volumes of Apple Mail messages from Terminal or AI apps need to search,
+    organize and save drafts while avoiding accidental sending.
+  pain: Apple Mail 的图形界面不适合批量脚本化处理，用户往往要在邮件客户端、终端和 AI 应用之间来回切换，手工复制邮件内容并重新整理。
+  pain_en: Apple Mail's graphical interface is poorly suited to batch scripting, forcing users to switch
+    among the mail client, Terminal and AI apps, manually copying messages and reorganizing them.
+  current_alternative: 用户目前可能手工在 Apple Mail 中搜索和归档，或通过导出邮件、复制文本到其他工具再处理；具体替代流程未在材料中说明。
+  current_alternative_en: Users may currently search and archive manually in Apple Mail, or export messages
+    and copy text into other tools; the exact alternative workflow is not described in the material.
+  usage_reason: 推断：相较手工在 Apple Mail 中逐封检索、整理和起草，mailctl 让终端或 AI 应用直接对邮件执行读取、搜索、整理和保存草稿动作，减少复制粘贴与切换窗口的步骤；不发送的设计也降低了误发风险。
+  usage_reason_en: 'Inference: compared with manually searching, organizing and drafting message by message
+    in Apple Mail, mailctl lets Terminal or AI apps directly read, search, organize and save drafts, reducing
+    copy-paste and window-switching steps; its no-send design also lowers accidental-send risk.'

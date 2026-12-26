@@ -1,0 +1,43 @@
+- id: req-initial-skills-6-2026-12-26
+  project_slug: skills-6
+  level: initial
+  reviewed_at: '2026-12-26T02:21:08Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决编码代理指令复用问题，但公开材料只有一句用途和星标，无法还原具体任务、输入与交付，价值结构尚不成立。
+    evidence_ids:
+    - ev-b8ba79801b30e5ab
+  - gate: consensus
+    status: insufficient
+    reason: 477 个星标只能说明关注度，不能证明开发者已持续采用或形成共识。
+    evidence_ids:
+    - ev-b8ba79801b30e5ab
+  - gate: model
+    status: insufficient
+    reason: 开源仓库未披露维护者、付费路径或服务边界，无法判断商业交付模式。
+    evidence_ids:
+    - ev-b8ba79801b30e5ab
+  - gate: truth
+    status: insufficient
+    reason: 缺少具体 skills 内容、使用说明和用户反馈，无法核对承诺能否确定性交付。
+    evidence_ids:
+    - ev-b8ba79801b30e5ab
+  next_validation: 收集该仓库 README 中的具体 skills 清单、使用说明及 issue/discussion 中的实际使用反馈。
+  market: ''
+  job: 开发者在为编码代理配置可复用任务指令时，整理并复用提示词与操作步骤。
+  job_en: Developers organize and reuse prompts and operating steps when configuring reusable task instructions
+    for coding agents.
+  pain: 编码代理的指令常散落在个人提示词和临时脚本中，重复配置和版本不一致会增加维护负担；这是基于仓库用途的结构推理。
+  pain_en: Instructions for coding agents often sit in personal prompts and ad hoc scripts, so repeated
+    configuration and inconsistent versions add maintenance burden; this is structural inference from
+    the repository's stated purpose.
+  current_alternative: 开发者通常自行维护提示词文件、复制示例或依赖代理内置能力。
+  current_alternative_en: Developers typically maintain prompt files themselves, copy examples, or rely
+    on built-in agent capabilities.
+  usage_reason: 推断：若仓库提供可直接复用的任务步骤，开发者可少写一遍配置并减少不同项目间的指令漂移；但公开材料未展示具体任务、交付或使用反馈，尚不能确认选择理由。
+  usage_reason_en: 'Inference: if the repository provides directly reusable task steps, developers could
+    avoid rewriting configuration and reduce instruction drift across projects; however, public material
+    shows no specific tasks, deliverables, or usage feedback, so the reason to choose it is unconfirmed.'

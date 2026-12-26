@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiS0FVX3lxTE1neDVLcWZHU2N4
 summary: 明升在线平台安卓版全面激活身份智能，新一代AI产品矩阵正式上线-体坛网_体坛+ 体坛
 first_seen: '2026-09-08T18:49:15Z'
 last_seen: '2026-09-10T05:14:03Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

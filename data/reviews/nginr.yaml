@@ -1,0 +1,44 @@
+- id: req-initial-nginr-2026-12-26
+  project_slug: nginr
+  level: initial
+  reviewed_at: '2026-12-26T02:21:08Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决部署服务与接入模型接口时分别维护代理和网关的配置负担，旧做法是 nginx/Caddy 加手工拼接，痛点具体。
+    evidence_ids:
+    - ev-8d9c9b89a469501f
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 48 个星标和一句产品定位，没有用户反馈、部署案例或社区讨论能说明运维人员已形成采用共识。
+    evidence_ids:
+    - ev-8d9c9b89a469501f
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露托管服务、企业支持或收费方式，买方可能是自建团队，但付费路径尚未出现。
+    evidence_ids:
+    - ev-8d9c9b89a469501f
+  - gate: truth
+    status: insufficient
+    reason: 材料未说明 AI 网关规则如何配置、是否支持主流模型协议，也未给出与 nginx/Caddy 的实测对比，交付确定性未核验。
+    evidence_ids:
+    - ev-8d9c9b89a469501f
+  next_validation: 收集 nginr 官方文档或仓库 README 中的 AI 网关配置示例与 nginx/Caddy 对比基准，确认其实际交付能力。
+  market: ''
+  job: 运维工程师在部署 Web 服务或接入多个模型接口时，需要配置反向代理、负载均衡和网关规则，把请求稳定转发到不同后端并交付可运行的流量入口。
+  job_en: Operations engineers deploying web services or connecting multiple model endpoints need to configure
+    reverse proxy, load balancing, and gateway rules to forward requests reliably to different backends
+    and deliver a working traffic entry point.
+  pain: 现有 nginx 配置繁琐，Caddy 对 AI 网关场景支持有限，团队往往要分别维护代理和模型调用治理，增加配置与排错负担。
+  pain_en: Existing nginx configuration is cumbersome and Caddy has limited support for AI gateway scenarios,
+    so teams often maintain proxy and model-call governance separately, adding configuration and troubleshooting
+    burden.
+  current_alternative: 使用 nginx、Caddy 或云厂商网关分别承担反向代理和模型调用管理，再手工拼接配置。
+  current_alternative_en: Using nginx, Caddy, or cloud vendor gateways separately for reverse proxy and
+    model-call management, then stitching configurations together manually.
+  usage_reason: 推断：若 nginr 能用一份配置同时完成代理转发和模型网关规则，运维人员可少维护一套组件、少做一次配置对齐，因此在已有 nginx/Caddy 部署且需要接入模型接口时会选择试用。
+  usage_reason_en: 'Inference: if nginr can handle proxy forwarding and model gateway rules in one configuration,
+    operations staff can maintain one fewer component and avoid one configuration-alignment step, so they
+    would try it when already running nginx/Caddy and needing to connect model endpoints.'

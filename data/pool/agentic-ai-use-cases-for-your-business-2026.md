@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiXkFVX3lxTE1FQnRDemFSU1Z5
 summary: Agentic AI Use Cases for Your Business (2026) Shopify
 first_seen: '2026-09-08T22:42:47Z'
 last_seen: '2026-09-10T05:14:03Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

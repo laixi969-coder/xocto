@@ -1,6 +1,6 @@
 ---
 slug: mysky-9b-v2安静型-9b-全双工桌面智能体
-name: MySky-9B-v2：安静型 9B 全双工桌面智能体
+name: MySky-9B-v2
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMib0FVX3lxTE81N2xCUExTOTd4
 summary: MySky-9B-v2：安静型 9B 全双工桌面智能体 OrcaRouter
 first_seen: '2026-12-26T02:21:38Z'
 last_seen: '2026-12-26T02:21:38Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# MySky-9B-v2：安静型 9B 全双工桌面智能体
+# MySky-9B-v2
 
 MySky-9B-v2：安静型 9B 全双工桌面智能体 OrcaRouter
 

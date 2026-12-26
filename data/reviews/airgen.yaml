@@ -1,0 +1,42 @@
+- id: req-initial-airgen-2026-12-26
+  project_slug: airgen
+  level: initial
+  reviewed_at: '2026-12-26T02:21:03Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图让代理团队在自有云中执行多步任务，但未说明具体用户任务、痛点与不采用的后果，价值结构尚无法还原。
+    evidence_ids:
+    - ev-426092476b8a0c56
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：价值关证据不足，且没有用户反馈或采用信号可判断共识。
+    evidence_ids:
+    - ev-426092476b8a0c56
+  - gate: model
+    status: insufficient
+    reason: 未进入：价值关证据不足，买方与收费路径均未披露。
+    evidence_ids:
+    - ev-426092476b8a0c56
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值关证据不足，自我改进与自有云部署的确定性交付无法核验。
+    evidence_ids:
+    - ev-426092476b8a0c56
+  next_validation: 收集 Airgen 官方文档或定价页，确认其具体任务输入、代理执行动作与交付结果。
+  market: ''
+  job: 工程团队在自有云环境中处理代码或运维材料，让多代理完成多步任务并交付可运行结果。
+  job_en: Engineering teams process code or operations materials in their own cloud, having multiple agents
+    complete multi-step tasks and deliver runnable results.
+  pain: 公开材料只说明代理团队与自有云部署，未说明具体痛点、旧流程或失败代价。
+  pain_en: Public materials only mention agent teams and self-hosted cloud deployment, without specifying
+    the pain point, prior workflow, or cost of failure.
+  current_alternative: 工程团队可能使用托管式代理平台或自行编排脚本，但候选未提供替代方式对比。
+  current_alternative_en: Teams may use hosted agent platforms or self-orchestrated scripts, but the candidate
+    offers no comparison of alternatives.
+  usage_reason: 推断：若代理能在自有云内完成多步任务并减少人工编排，数据合规要求高的团队可能选择它；但具体减少哪一步负担尚无材料支持。
+  usage_reason_en: 'Inference: if agents can complete multi-step tasks inside the customer''s cloud and
+    reduce manual orchestration, teams with strict data compliance may choose it; which burden it reduces
+    is not yet supported.'

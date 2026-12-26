@@ -1,0 +1,42 @@
+- id: req-initial-chotu-tts-2-2026-12-26
+  project_slug: chotu-tts-2
+  level: initial
+  reviewed_at: '2026-12-26T02:21:29Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它解决浏览器内离线文本转语音的需求，痛点真实存在，但公开材料只有体积与运行方式，未说明音质、语言与交付结果，价值强度无法判断。
+    evidence_ids:
+    - ev-948cfc96cd539195
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 4 个点赞，属于关注度信号，不能说明开发者已采用或持续使用。
+    evidence_ids:
+    - ev-948cfc96cd539195
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、授权方式或付费路径；开源模型可能通过托管服务或商业授权变现，这是判断而非事实。
+    evidence_ids:
+    - ev-948cfc96cd539195
+  - gate: truth
+    status: insufficient
+    reason: 未说明模型来源、许可证、是否可商用及浏览器内实测表现，承诺能否确定性交付尚不清楚。
+    evidence_ids:
+    - ev-948cfc96cd539195
+  next_validation: 收集该项目的模型卡或仓库 README，核验许可证、支持语言、音质样例与浏览器内实测延迟。
+  market: ''
+  job: 网页或应用开发者希望在浏览器内把文本转成语音，用于离线播报、无障碍朗读或低带宽内容分发。
+  job_en: Web or app developers want to turn text into speech inside the browser for offline narration,
+    accessibility reading or low-bandwidth content delivery.
+  pain: 调用云端语音合成需要联网、按量付费并上传文本，离线或隐私敏感场景难以满足；本地大模型又难以在浏览器中加载。
+  pain_en: Cloud speech synthesis requires connectivity, per-use payment and uploading text, which fails
+    offline or privacy-sensitive cases; large local models are hard to load in a browser.
+  current_alternative: 使用云端 TTS 接口，或依赖浏览器自带语音、系统语音包等本地方案。
+  current_alternative_en: Using cloud TTS APIs, or relying on built-in browser voices and system speech
+    packs as local options.
+  usage_reason: 推断：约 1MB 的体积若能在浏览器内直接运行，可省去联网调用与文本上传这一步，适合离线或隐私敏感场景；但音质、语言覆盖与延迟尚未公开，是否值得替换现有方案仍不明确。
+  usage_reason_en: 'Inference: if a roughly 1MB model truly runs in the browser, it removes the network
+    call and text upload step, suiting offline or privacy-sensitive cases; quality, language coverage
+    and latency are undisclosed, so whether it beats current options is unclear.'

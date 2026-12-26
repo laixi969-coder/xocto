@@ -21,7 +21,7 @@ canonical_url: https://perplexity.ai/hub/blog/how-perplexity-made-sessions-faste
 summary: How Perplexity made sessions faster
 first_seen: '2026-12-26T02:21:03Z'
 last_seen: '2026-12-26T02:21:03Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

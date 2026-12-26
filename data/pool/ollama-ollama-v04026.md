@@ -3,17 +3,16 @@ slug: ollama-ollama-v04026
 name: Ollama
 builder: ollama
 category: 基础层
-summary_zh: 开发者在本地或私有环境运行开源模型时，通过 Ollama 启动模型并暴露 OpenAI 兼容接口，把 Claude Code 等编码代理接到本地模型上；本次版本让工具调用更可靠、编辑回复后仍保留提示缓存，并修复
-  macOS 安装后无法启动的问题，最终拿到可用的本地推理服务。
-inspiration: 趋势：本地推理层正在把“模型可跑”推进到“代理可稳定调用”，工具调用可靠性和提示缓存成为竞争点。切入：面向有数据合规要求的软件团队，把本地模型与编码代理的接入、缓存和故障恢复打包成可交付的私有部署方案，按部署或支持收费。
-summary_en: Developers running open-source models locally or in private environments use Ollama to launch
-  models and expose an OpenAI-compatible API, connecting coding agents such as Claude Code to local models.
-  This release makes tool calling more reliable, keeps the prompt cache after a reply is edited, and fixes
-  the macOS install script failing to launch, yielding a usable local inference service.
-inspiration_en: 'Trend: the local inference layer is moving from ''the model runs'' to ''agents can call
-  it reliably'', with tool-calling reliability and prompt caching becoming competitive points. Entry:
-  for software teams with data-compliance requirements, package local-model-to-coding-agent integration,
-  caching and failure recovery into a deliverable private deployment sold by deployment or support.'
+summary_zh: 开发者在本地或私有环境运行开源模型时，用 Ollama 拉取模型并通过 OpenAI 兼容接口接入 Claude Code 等编码代理；本次版本让工具调用更可靠、编辑回复后保留提示缓存、长回复流式输出更快，最终拿到可用的代码生成与工具调用结果。
+inspiration: 趋势：本地模型运行层正从“能跑起来”转向“能稳定接入编码代理”，工具调用与缓存细节决定它能否留在开发工作流里。切入：面向有数据合规要求的软件团队，卖私有部署的模型运行与代理接入方案，而不是再做一个通用聊天入口。
+summary_en: Developers running open models locally or in private environments use Ollama to pull models
+  and connect them through OpenAI-compatible APIs to coding agents such as Claude Code; this release makes
+  tool calling more reliable, keeps the prompt cache after a reply is edited, and streams long responses
+  faster, so users get usable code generation and tool-call results.
+inspiration_en: 'Trend: the local model runtime layer is moving from ''it runs'' to ''it plugs reliably
+  into coding agents'', where tool-calling and caching details decide whether it stays in the developer
+  workflow. Entry: sell private-deployment model runtime and agent connectivity to software teams with
+  data-compliance needs, rather than building another general chat entry point.'
 priority_review: false
 project_type: open_source
 industries:
@@ -25,8 +24,8 @@ industries_en:
 jobs:
 - 开发者在本地或私有环境运行开源模型，并通过 OpenAI 兼容接口接入 Claude Code 等编码代理，完成代码生成与工具调用任务
 jobs_en:
-- Developers run open-source models locally or in private environments and connect them through an OpenAI-compatible
-  API to coding agents such as Claude Code for code generation and tool-calling tasks
+- Developers running open models locally or in private environments and connecting them through OpenAI-compatible
+  APIs to coding agents such as Claude Code for code generation and tool-calling tasks
 regions: []
 regions_en: []
 open_source: true
@@ -42,7 +41,7 @@ summary: "## What's Changed\r\n\r\n* More reliable tool calling with Muse Glimme
   \n\r\n**Full Changelog**: https://github.com/ollama/ollama/compare/v0.40.25...v0.40.26"
 first_seen: '2026-12-25T02:35:37Z'
 last_seen: '2026-12-26T02:21:08Z'
-status: pending_filter
+status: queued
 sources:
 - github
 sightings:
