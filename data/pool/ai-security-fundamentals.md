@@ -32,17 +32,17 @@ canonical_url: https://github.com/darrylmacleod/ai-security-fundamentals
 summary: A standalone, offline study and reference app for securing, governing, risk-managing and auditing
   AI.
 first_seen: '2026-12-22T03:20:37Z'
-last_seen: '2026-12-24T02:39:28Z'
+last_seen: '2026-12-27T01:31:09Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/darrylmacleod/ai-security-fundamentals
-  seen_at: '2026-12-24T02:39:28Z'
+  seen_at: '2026-12-27T01:31:09Z'
   metrics:
     stars: 78
-    forks: 14
+    forks: 17
     open_issues: 0
   kind: product
 ---

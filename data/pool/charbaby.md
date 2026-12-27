@@ -36,17 +36,17 @@ canonical_url: https://directedgames.com/tools/charbaby
 summary: Local, headless image-to-3D realistic character creation engine for Three.js/WebGPU, Blender,
   and Unreal. MIT.
 first_seen: '2026-12-24T02:39:28Z'
-last_seen: '2026-12-26T02:21:08Z'
+last_seen: '2026-12-27T01:31:09Z'
 status: queued
 sources:
 - github
 sightings:
 - source: github
   url: https://directedgames.com/tools/charbaby/
-  seen_at: '2026-12-26T02:21:08Z'
+  seen_at: '2026-12-27T01:31:09Z'
   metrics:
-    stars: 417
-    forks: 40
+    stars: 428
+    forks: 41
     open_issues: 1
   kind: product
 ---

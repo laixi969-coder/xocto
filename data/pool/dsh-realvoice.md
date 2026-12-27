@@ -35,16 +35,16 @@ url: https://github.com/fourzkw/dsh-realvoice
 canonical_url: https://github.com/fourzkw/dsh-realvoice
 summary: RealVoice · 真声让 DeepSeek Harness（DSH）里的 AI 更好地理解音频。两句话之间响了几声？提示音和画面变化哪个在先？直接问 AI，按时间戳回听核对。
 first_seen: '2026-12-21T01:17:27Z'
-last_seen: '2026-12-26T02:21:08Z'
+last_seen: '2026-12-27T01:31:09Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/fourzkw/dsh-realvoice
-  seen_at: '2026-12-26T02:21:08Z'
+  seen_at: '2026-12-27T01:31:09Z'
   metrics:
-    stars: 150
+    stars: 163
     forks: 0
     open_issues: 0
   kind: product

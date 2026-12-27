@@ -29,16 +29,16 @@ canonical_url: https://chauhanfatih.github.io/cursor-project-rules
 summary: Cursor Project Rules; reusable AI coding rule sets for Cursor; project scoping, rule versioning,
   team sharing across workspaces.
 first_seen: '2026-12-26T02:21:08Z'
-last_seen: '2026-12-26T02:21:08Z'
+last_seen: '2026-12-27T01:31:09Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://chauhanfatih.github.io/cursor-project-rules/
-  seen_at: '2026-12-26T02:21:08Z'
+  seen_at: '2026-12-27T01:31:09Z'
   metrics:
-    stars: 272
+    stars: 410
     forks: 0
     open_issues: 0
   kind: product

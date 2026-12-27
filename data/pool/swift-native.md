@@ -29,17 +29,17 @@ url: https://github.com/cl3m/swift-native
 canonical_url: https://github.com/cl3m/swift-native
 summary: iOS and Android apps in Swift with hot reload
 first_seen: '2026-12-26T02:21:03Z'
-last_seen: '2026-12-26T02:21:03Z'
+last_seen: '2026-12-27T01:30:38Z'
 status: watching
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://github.com/cl3m/swift-native
-  seen_at: '2026-12-26T02:21:03Z'
+  seen_at: '2026-12-27T01:30:38Z'
   metrics:
-    points: 41
-    comments: 13
+    points: 44
+    comments: 14
   kind: product
 ---
 

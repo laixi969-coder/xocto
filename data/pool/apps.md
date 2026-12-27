@@ -30,7 +30,7 @@ url: https://apps.microsoft.com/detail/9mt89hd9s6sm?hl=en-US&gl=US
 canonical_url: https://apps.microsoft.com/detail/9mt89hd9s6sm?gl=US&hl=en-US
 summary: Find images by what they show, AI-rename them, and sort them easily
 first_seen: '2026-08-17T11:05:51Z'
-last_seen: '2026-12-25T02:42:25Z'
+last_seen: '2026-12-27T01:30:38Z'
 status: rejected
 sources:
 - hackernews
@@ -309,6 +309,13 @@ sightings:
   seen_at: '2026-12-25T02:42:25Z'
   metrics: {}
   kind: news
+- source: hackernews
+  url: https://apps.microsoft.com/detail/9nhbn8pj63ff?hl=en-US&gl=US
+  seen_at: '2026-12-27T01:30:38Z'
+  metrics:
+    points: 5
+    comments: 0
+  kind: product
 ---
 
 # apps

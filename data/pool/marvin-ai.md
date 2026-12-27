@@ -30,16 +30,16 @@ canonical_url: https://mariowatson09.github.io/marvin-ai
 summary: For developers and IT teams automating desktop workflows, Marvin AI is the Windows assistant
   that answers questions and runs tasks from plain-language prompts.
 first_seen: '2026-12-24T02:39:28Z'
-last_seen: '2026-12-26T02:21:08Z'
+last_seen: '2026-12-27T01:31:09Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://mariowatson09.github.io/marvin-ai/
-  seen_at: '2026-12-26T02:21:08Z'
+  seen_at: '2026-12-27T01:31:09Z'
   metrics:
-    stars: 266
+    stars: 410
     forks: 0
     open_issues: 0
   kind: product

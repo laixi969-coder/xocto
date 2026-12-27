@@ -30,18 +30,18 @@ canonical_url: https://github.com/githubnext/pdd-kit
 summary: PDD Kit makes formal verification practical for software engineers by giving coding agents the
   skills and tools to specify, prove, and ship verified software.
 first_seen: '2026-12-20T00:58:27Z'
-last_seen: '2026-12-26T02:21:08Z'
+last_seen: '2026-12-27T01:31:09Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/githubnext/pdd-kit
-  seen_at: '2026-12-26T02:21:08Z'
+  seen_at: '2026-12-27T01:31:09Z'
   metrics:
-    stars: 1074
-    forks: 63
-    open_issues: 15
+    stars: 1134
+    forks: 68
+    open_issues: 12
   kind: product
 ---
 

@@ -20,17 +20,17 @@ url: https://news.ycombinator.com/item?id=51050528
 canonical_url: https://news.ycombinator.com/item?id=51050528
 summary: Does Anthropic use opted-out Claude traces to build RL environments?
 first_seen: '2026-12-26T02:21:03Z'
-last_seen: '2026-12-26T02:21:03Z'
-status: rejected
+last_seen: '2026-12-27T01:30:38Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://news.ycombinator.com/item?id=51050528
-  seen_at: '2026-12-26T02:21:03Z'
+  seen_at: '2026-12-27T01:30:38Z'
   metrics:
-    points: 260
-    comments: 173
+    points: 348
+    comments: 239
   kind: news
 ---
 

@@ -30,18 +30,18 @@ summary: 'Pure-Rust MCP server and plugin for Google Antigravity (App, IDE, agy 
   symbol slices 85% fewer; warm 4-query search 20.7x faster and 74% less RAM than the TypeScript agy-fast.
   No Node.js.'
 first_seen: '2026-12-24T02:39:28Z'
-last_seen: '2026-12-26T02:21:08Z'
+last_seen: '2026-12-27T01:31:09Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://pymodel.github.io/agy-fast-rs/
-  seen_at: '2026-12-26T02:21:08Z'
+  seen_at: '2026-12-27T01:31:09Z'
   metrics:
-    stars: 132
+    stars: 133
     forks: 5
-    open_issues: 1
+    open_issues: 0
   kind: product
 ---
 

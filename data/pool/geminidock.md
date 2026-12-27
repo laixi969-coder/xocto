@@ -40,18 +40,18 @@ canonical_url: https://github.com/hejingzhouai/geminidock
 summary: GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude
   Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI
 first_seen: '2026-12-12T11:52:09Z'
-last_seen: '2026-12-26T02:21:08Z'
+last_seen: '2026-12-27T01:31:09Z'
 status: queued
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/hejingzhouai/geminidock
-  seen_at: '2026-12-26T02:21:08Z'
+  seen_at: '2026-12-27T01:31:09Z'
   metrics:
-    stars: 1014
-    forks: 131
-    open_issues: 3
+    stars: 1075
+    forks: 139
+    open_issues: 6
   kind: product
 ---
 

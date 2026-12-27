@@ -33,17 +33,17 @@ url: https://github.com/daedlock/hyperbox
 canonical_url: https://github.com/daedlock/hyperbox
 summary: Hyper fast email client. Linux, macOS and Windows
 first_seen: '2026-12-26T02:21:03Z'
-last_seen: '2026-12-26T02:21:03Z'
-status: watching
+last_seen: '2026-12-27T01:30:38Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://github.com/daedlock/hyperbox
-  seen_at: '2026-12-26T02:21:03Z'
+  seen_at: '2026-12-27T01:30:38Z'
   metrics:
-    points: 123
-    comments: 57
+    points: 217
+    comments: 152
   kind: news
 ---
 

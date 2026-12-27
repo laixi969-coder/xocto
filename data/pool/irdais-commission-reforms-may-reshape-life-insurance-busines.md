@@ -1,0 +1,42 @@
+---
+slug: irdais-commission-reforms-may-reshape-life-insurance-busines
+name: 'IRDAI''s commission reforms may reshape life insurance business model: Kotak Life CEO Balasubramanian'
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSWhpb2JlWHRhX2pqSXVSRUJPTHFTYUt0cG1oUUpvRDVUSzFHWDRtb3Y2SnZfUUNCR2s2ek82bGxRSlRjV3RlQzZPM2xlX2U0VDRCdW9oQWNqamJtSzk4Y2NFUFVEbS1JMU9pMXNvSkZMSWVtdTAxZU1jTkx1dURiclUtcGxua1kwSDg4WVVNWXlMU0hvRzdoUzhlS0VZNHdaMDVDLXhJRzFneHkzV1ltYmhXRWJEcWZ6TGF0ZkE1ZXZqVHU4SWxXZ3hlaTAzdmJvRTR1SUVFV3h5ZG9pR3U1YktVSFF0UdIB8wFBVV95cUxOd09kUDRTYTJUTW91aTlzeW5wSktZQ0NPTVF1QmhXX1hSaHZwMnpwZVhaTDJ6NVhmLUg5U2dJbzdBbGtxYlpxR1libnBMUGZwMzhTUUo4MmZIQ1F3eWphR1FmcldJY0EwbXVQWkJvd1puYzV5eURFemQ4UzB0M2taR290VDJQdTU5eGJVWlhISDdMZjNaUFI5RG5wVUlfLU16cU1jX3lZbFRtaEo3S0kyWDNNZkY0Zi1pbU92UVFvQWgycFJTYnVsNnlTVFdmY0xFdm9rQ2M4bmZSYk94dVVUM25YVDBhdkxVSTltWWZ4WllyS2M?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSWhpb2JlWHRhX2pqSXVSRUJPTHFTYUt0cG1oUUpvRDVUSzFHWDRtb3Y2SnZfUUNCR2s2ek82bGxRSlRjV3RlQzZPM2xlX2U0VDRCdW9oQWNqamJtSzk4Y2NFUFVEbS1JMU9pMXNvSkZMSWVtdTAxZU1jTkx1dURiclUtcGxua1kwSDg4WVVNWXlMU0hvRzdoUzhlS0VZNHdaMDVDLXhJRzFneHkzV1ltYmhXRWJEcWZ6TGF0ZkE1ZXZqVHU4SWxXZ3hlaTAzdmJvRTR1SUVFV3h5ZG9pR3U1YktVSFF0UdIB8wFBVV95cUxOd09kUDRTYTJUTW91aTlzeW5wSktZQ0NPTVF1QmhXX1hSaHZwMnpwZVhaTDJ6NVhmLUg5U2dJbzdBbGtxYlpxR1libnBMUGZwMzhTUUo4MmZIQ1F3eWphR1FmcldJY0EwbXVQWkJvd1puYzV5eURFemQ4UzB0M2taR290VDJQdTU5eGJVWlhISDdMZjNaUFI5RG5wVUlfLU16cU1jX3lZbFRtaEo3S0kyWDNNZkY0Zi1pbU92UVFvQWgycFJTYnVsNnlTVFdmY0xFdm9rQ2M4bmZSYk94dVVUM25YVDBhdkxVSTltWWZ4WllyS2M?oc=5
+summary: 'IRDAI''s commission reforms may reshape life insurance business model: Kotak Life CEO Balasubramanian
+  Fortune India'
+first_seen: '2026-12-27T01:31:37Z'
+last_seen: '2026-12-27T01:31:37Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSWhpb2JlWHRhX2pqSXVSRUJPTHFTYUt0cG1oUUpvRDVUSzFHWDRtb3Y2SnZfUUNCR2s2ek82bGxRSlRjV3RlQzZPM2xlX2U0VDRCdW9oQWNqamJtSzk4Y2NFUFVEbS1JMU9pMXNvSkZMSWVtdTAxZU1jTkx1dURiclUtcGxua1kwSDg4WVVNWXlMU0hvRzdoUzhlS0VZNHdaMDVDLXhJRzFneHkzV1ltYmhXRWJEcWZ6TGF0ZkE1ZXZqVHU4SWxXZ3hlaTAzdmJvRTR1SUVFV3h5ZG9pR3U1YktVSFF0UdIB8wFBVV95cUxOd09kUDRTYTJUTW91aTlzeW5wSktZQ0NPTVF1QmhXX1hSaHZwMnpwZVhaTDJ6NVhmLUg5U2dJbzdBbGtxYlpxR1libnBMUGZwMzhTUUo4MmZIQ1F3eWphR1FmcldJY0EwbXVQWkJvd1puYzV5eURFemQ4UzB0M2taR290VDJQdTU5eGJVWlhISDdMZjNaUFI5RG5wVUlfLU16cU1jX3lZbFRtaEo3S0kyWDNNZkY0Zi1pbU92UVFvQWgycFJTYnVsNnlTVFdmY0xFdm9rQ2M4bmZSYk94dVVUM25YVDBhdkxVSTltWWZ4WllyS2M?oc=5
+  seen_at: '2026-12-27T01:31:37Z'
+  metrics: {}
+  kind: news
+---
+
+# IRDAI's commission reforms may reshape life insurance business model: Kotak Life CEO Balasubramanian
+
+IRDAI's commission reforms may reshape life insurance business model: Kotak Life CEO Balasubramanian Fortune India
+
+## 笔记
+
+

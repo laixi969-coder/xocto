@@ -29,18 +29,18 @@ url: https://github.com/gwevans/skills
 canonical_url: https://github.com/gwevans/skills
 summary: Skills for coding agents
 first_seen: '2026-12-26T02:21:08Z'
-last_seen: '2026-12-26T02:21:08Z'
+last_seen: '2026-12-27T01:31:09Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/gwevans/skills
-  seen_at: '2026-12-26T02:21:08Z'
+  seen_at: '2026-12-27T01:31:09Z'
   metrics:
-    stars: 477
-    forks: 17
-    open_issues: 1
+    stars: 699
+    forks: 26
+    open_issues: 3
   kind: product
 ---
 

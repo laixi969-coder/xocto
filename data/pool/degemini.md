@@ -30,16 +30,16 @@ canonical_url: https://doesthings.github.io/degemini
 summary: Remove Gemini & AI Overviews from Google Search, Gmail, Docs, Sheets, Slides and Drive. Free,
   open-source extension for Chrome and Firefox. No tracking.
 first_seen: '2026-12-15T16:02:26Z'
-last_seen: '2026-12-24T02:39:28Z'
+last_seen: '2026-12-27T01:31:09Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://doesthings.github.io/degemini/
-  seen_at: '2026-12-24T02:39:28Z'
+  seen_at: '2026-12-27T01:31:09Z'
   metrics:
-    stars: 49
+    stars: 50
     forks: 9
     open_issues: 4
   kind: product

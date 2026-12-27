@@ -30,16 +30,16 @@ url: https://github.com/PostHog/tastelab
 canonical_url: https://github.com/PostHog/tastelab
 summary: Interactive design, motion, and UI copy calibration server for humans and AI coding agents
 first_seen: '2026-12-17T02:25:47Z'
-last_seen: '2026-12-26T02:21:08Z'
+last_seen: '2026-12-27T01:31:09Z'
 status: queued
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/PostHog/tastelab
-  seen_at: '2026-12-26T02:21:08Z'
+  seen_at: '2026-12-27T01:31:09Z'
   metrics:
-    stars: 797
+    stars: 801
     forks: 23
     open_issues: 3
   kind: product

@@ -28,16 +28,16 @@ canonical_url: https://jyotisidorov.github.io/haystack-ai
 summary: Haystack AI is a desktop search tool that indexes your local documents and email so you can find
   anything with a plain-language query.
 first_seen: '2026-12-24T02:39:28Z'
-last_seen: '2026-12-26T02:21:08Z'
+last_seen: '2026-12-27T01:31:09Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://jyotisidorov.github.io/haystack-ai/
-  seen_at: '2026-12-26T02:21:08Z'
+  seen_at: '2026-12-27T01:31:09Z'
   metrics:
-    stars: 264
+    stars: 413
     forks: 0
     open_issues: 0
   kind: product

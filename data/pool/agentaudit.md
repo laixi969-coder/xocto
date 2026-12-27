@@ -33,17 +33,17 @@ canonical_url: https://github.com/abdelrahmanwesamgad/agentaudit
 summary: 'Check a repo before you open it: hidden auto-run tasks, disguised malware, hooks, risky MCP
   servers, agent permissions, exposed keys. Read-only. Rust, no dependencies.'
 first_seen: '2026-12-25T02:35:37Z'
-last_seen: '2026-12-26T02:21:08Z'
+last_seen: '2026-12-27T01:31:09Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/abdelrahmanwesamgad/agentaudit
-  seen_at: '2026-12-26T02:21:08Z'
+  seen_at: '2026-12-27T01:31:09Z'
   metrics:
-    stars: 252
-    forks: 22
+    stars: 257
+    forks: 23
     open_issues: 0
   kind: product
 ---

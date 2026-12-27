@@ -32,18 +32,18 @@ canonical_url: https://svviitzerland.github.io/nginr
 summary: Fast as nginx. Easy as Caddy. Secure for web and AI. A web server, reverse proxy, load balancer
   and AI gateway in Rust.
 first_seen: '2026-12-26T02:21:08Z'
-last_seen: '2026-12-26T02:21:08Z'
+last_seen: '2026-12-27T01:31:09Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://svviitzerland.github.io/nginr/
-  seen_at: '2026-12-26T02:21:08Z'
+  seen_at: '2026-12-27T01:31:09Z'
   metrics:
-    stars: 48
+    stars: 52
     forks: 0
-    open_issues: 1
+    open_issues: 0
   kind: product
 ---
 

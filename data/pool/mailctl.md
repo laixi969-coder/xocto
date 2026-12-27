@@ -29,18 +29,18 @@ canonical_url: https://macstories.net
 summary: 'Apple Mail from Terminal and AI apps on macOS: read, search, organize, and save drafts. Never
   sends.'
 first_seen: '2026-12-26T02:21:08Z'
-last_seen: '2026-12-26T02:21:08Z'
+last_seen: '2026-12-27T01:31:09Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://www.macstories.net
-  seen_at: '2026-12-26T02:21:08Z'
+  seen_at: '2026-12-27T01:31:09Z'
   metrics:
-    stars: 41
+    stars: 42
     forks: 4
-    open_issues: 1
+    open_issues: 4
   kind: product
 ---
 

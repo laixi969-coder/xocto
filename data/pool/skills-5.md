@@ -38,17 +38,17 @@ summary: Agent skills for BUBU Brain memory, BUBU DATA over MCP, and PIA-mRNA sk
   package includes a SKILL.md, task-specific references and a versioned integrity file. Browse the public
   catalog and request the next skill.
 first_seen: '2026-12-25T02:35:37Z'
-last_seen: '2026-12-25T02:35:37Z'
+last_seen: '2026-12-27T01:31:09Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://bubu-brain.com
-  seen_at: '2026-12-25T02:35:37Z'
+  seen_at: '2026-12-27T01:31:09Z'
   metrics:
-    stars: 359
-    forks: 15
+    stars: 351
+    forks: 12
     open_issues: 0
   kind: product
 ---

@@ -20,17 +20,17 @@ url: https://github.com/context-dot-dev/blood-browser
 canonical_url: https://github.com/context-dot-dev/blood-browser
 summary: I built a browser from scratch in blood
 first_seen: '2026-12-26T02:21:03Z'
-last_seen: '2026-12-26T02:21:03Z'
+last_seen: '2026-12-27T01:30:38Z'
 status: rejected
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://github.com/context-dot-dev/blood-browser
-  seen_at: '2026-12-26T02:21:03Z'
+  seen_at: '2026-12-27T01:30:38Z'
   metrics:
-    points: 7
-    comments: 1
+    points: 11
+    comments: 2
   kind: product
 ---
 

@@ -21,16 +21,16 @@ canonical_url: https://moreiramarilyn.github.io/cursor-rules
 summary: For developers using AI coding agents, Cursor Rules is the rules file collection that encodes
   project conventions and constraints for consistent agent output.
 first_seen: '2026-12-24T02:39:28Z'
-last_seen: '2026-12-26T02:21:08Z'
+last_seen: '2026-12-27T01:31:09Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://moreiramarilyn.github.io/cursor-rules/
-  seen_at: '2026-12-26T02:21:08Z'
+  seen_at: '2026-12-27T01:31:09Z'
   metrics:
-    stars: 261
+    stars: 410
     forks: 0
     open_issues: 0
   kind: product

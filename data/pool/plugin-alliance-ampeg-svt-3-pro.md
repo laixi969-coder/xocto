@@ -21,16 +21,16 @@ canonical_url: https://codefastbuild2000.github.io/plugin-alliance-ampeg-svt-3-p
 summary: For bassists tracking rock and metal tones, Plugin Alliance Ampeg SVT 3 Pro emulates the classic
   tube bass amp and its driven EQ in a Windows plugin.
 first_seen: '2026-12-24T02:39:28Z'
-last_seen: '2026-12-26T02:21:08Z'
+last_seen: '2026-12-27T01:31:09Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://codefastbuild2000.github.io/plugin-alliance-ampeg-svt-3-pro/
-  seen_at: '2026-12-26T02:21:08Z'
+  seen_at: '2026-12-27T01:31:09Z'
   metrics:
-    stars: 264
+    stars: 415
     forks: 0
     open_issues: 0
   kind: product

@@ -31,17 +31,17 @@ url: https://github.com/italianconcerto/roguelm
 canonical_url: https://github.com/italianconcerto/roguelm
 summary: Edit open-weight language models without using a refusal vector
 first_seen: '2026-12-26T02:21:03Z'
-last_seen: '2026-12-26T02:21:03Z'
+last_seen: '2026-12-27T01:30:38Z'
 status: watching
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://github.com/italianconcerto/roguelm
-  seen_at: '2026-12-26T02:21:03Z'
+  seen_at: '2026-12-27T01:30:38Z'
   metrics:
-    points: 67
-    comments: 9
+    points: 91
+    comments: 13
   kind: product
 ---
 

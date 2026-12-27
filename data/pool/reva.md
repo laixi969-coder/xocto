@@ -32,17 +32,17 @@ canonical_url: https://github.com/EynaExp/reva
 summary: REVA — Reverse Anything. Self-hosted reverse engineering workbench with an AI analyst, a per-file
   sandbox and MCP toolchain.
 first_seen: '2026-12-26T02:21:08Z'
-last_seen: '2026-12-26T02:21:08Z'
+last_seen: '2026-12-27T01:31:09Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/EynaExp/reva#readme
-  seen_at: '2026-12-26T02:21:08Z'
+  seen_at: '2026-12-27T01:31:09Z'
   metrics:
-    stars: 49
-    forks: 12
+    stars: 110
+    forks: 20
     open_issues: 0
   kind: product
 ---

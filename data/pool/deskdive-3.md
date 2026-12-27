@@ -29,18 +29,18 @@ canonical_url: https://deskdive.dev
 summary: Native Rust alternative to OpenAI Skydive (~14-17 MB) for Linux, macOS & Windows. <6 ms capture,
   instant takeover, zero telemetry, DeepSeek/Ollama/any model + MCP.
 first_seen: '2026-12-24T02:39:28Z'
-last_seen: '2026-12-26T02:21:08Z'
+last_seen: '2026-12-27T01:31:09Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://deskdive.dev/
-  seen_at: '2026-12-26T02:21:08Z'
+  seen_at: '2026-12-27T01:31:09Z'
   metrics:
-    stars: 6366
-    forks: 725
-    open_issues: 46
+    stars: 6537
+    forks: 744
+    open_issues: 50
   kind: product
 ---
 

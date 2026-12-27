@@ -38,18 +38,18 @@ canonical_url: https://builder.a7s.ai
 summary: Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare
   Workers, D1, R2, payments & a7S growth. (MIT)
 first_seen: '2026-12-17T02:25:47Z'
-last_seen: '2026-12-26T02:21:08Z'
+last_seen: '2026-12-27T01:31:09Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://builder.a7s.ai
-  seen_at: '2026-12-26T02:21:08Z'
+  seen_at: '2026-12-27T01:31:09Z'
   metrics:
-    stars: 882
-    forks: 388
-    open_issues: 5
+    stars: 889
+    forks: 392
+    open_issues: 4
   kind: product
 ---
 

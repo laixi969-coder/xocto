@@ -30,16 +30,16 @@ canonical_url: https://alekseevgrigory.github.io/mcp-inspector
 summary: Mcp Inspector is a debugging tool that connects to MCP servers and shows the tools and resources
   each one exposes.
 first_seen: '2026-12-25T02:35:37Z'
-last_seen: '2026-12-26T02:21:08Z'
+last_seen: '2026-12-27T01:31:09Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://alekseevgrigory.github.io/mcp-inspector/
-  seen_at: '2026-12-26T02:21:08Z'
+  seen_at: '2026-12-27T01:31:09Z'
   metrics:
-    stars: 268
+    stars: 411
     forks: 0
     open_issues: 0
   kind: product

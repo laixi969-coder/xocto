@@ -21,16 +21,16 @@ canonical_url: https://lori-luo137.github.io/plugin-alliance-maag-eq4
 summary: Plugin Alliance Maag EQ4 is a parametric equalizer plugin for Windows DAWs. Includes Air Band
   high-frequency boost, 5-band equalization and a transformer-coupled analog output stage.
 first_seen: '2026-12-24T02:39:28Z'
-last_seen: '2026-12-26T02:21:08Z'
+last_seen: '2026-12-27T01:31:09Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://lori-luo137.github.io/plugin-alliance-maag-eq4/
-  seen_at: '2026-12-26T02:21:08Z'
+  seen_at: '2026-12-27T01:31:09Z'
   metrics:
-    stars: 269
+    stars: 408
     forks: 0
     open_issues: 0
   kind: product

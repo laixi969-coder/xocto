@@ -34,17 +34,17 @@ url: https://rejigged.app/
 canonical_url: https://rejigged.app
 summary: New Designs from Technic sets you already own
 first_seen: '2026-12-26T02:21:03Z'
-last_seen: '2026-12-26T02:21:03Z'
+last_seen: '2026-12-27T01:30:38Z'
 status: watching
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://rejigged.app/
-  seen_at: '2026-12-26T02:21:03Z'
+  seen_at: '2026-12-27T01:30:38Z'
   metrics:
-    points: 70
-    comments: 19
+    points: 88
+    comments: 23
   kind: product
 ---
 

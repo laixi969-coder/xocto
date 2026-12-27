@@ -39,8 +39,8 @@ url: https://artificialanalysis.ai/optima
 canonical_url: https://artificialanalysis.ai/optima
 summary: Artificial Analysis tool to create custom benchmarks for any use case
 first_seen: '2026-08-13T16:28:02Z'
-last_seen: '2026-12-22T03:21:00Z'
-status: queued
+last_seen: '2026-12-27T01:30:38Z'
+status: pending_filter
 sources:
 - hackernews
 - marketfeeds
@@ -157,6 +157,13 @@ sightings:
   url: https://simonwillison.net/2026/Dec/21/artificial-analysis/
   seen_at: '2026-12-22T03:21:00Z'
   metrics: {}
+  kind: news
+- source: hackernews
+  url: https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6
+  seen_at: '2026-12-27T01:30:38Z'
+  metrics:
+    points: 91
+    comments: 106
   kind: news
 ---
 

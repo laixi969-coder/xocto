@@ -32,7 +32,7 @@ summary: 'AI trading agent for US stocks: a stock scanner, stock picker and pred
   Factor screening across 2,500+ tickers, risk-aware sizing, point-in-time backtests, MCP server for Claude
   Code, Cursor and Codex.'
 first_seen: '2026-12-15T16:02:26Z'
-last_seen: '2026-12-26T02:21:08Z'
+last_seen: '2026-12-27T01:31:09Z'
 status: watching
 sources:
 - github
@@ -55,10 +55,10 @@ sightings:
   kind: product
 - source: github
   url: https://zeeekh35k.github.io/deepseek-pojia/
-  seen_at: '2026-12-26T02:21:08Z'
+  seen_at: '2026-12-27T01:31:09Z'
   metrics:
-    stars: 667
-    forks: 11
+    stars: 687
+    forks: 13
     open_issues: 2
   kind: product
 ---

@@ -21,16 +21,16 @@ canonical_url: https://bonganichavez19.github.io/plugin-alliance-vertigo-vsm-3
 summary: Mixes and masters with vertical sound modeling, tape saturation and vintage character in the
   Windows plugin Vertigo VSM 3.
 first_seen: '2026-12-24T02:39:28Z'
-last_seen: '2026-12-26T02:21:08Z'
+last_seen: '2026-12-27T01:31:09Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://bonganichavez19.github.io/plugin-alliance-vertigo-vsm-3/
-  seen_at: '2026-12-26T02:21:08Z'
+  seen_at: '2026-12-27T01:31:09Z'
   metrics:
-    stars: 264
+    stars: 415
     forks: 0
     open_issues: 0
   kind: product

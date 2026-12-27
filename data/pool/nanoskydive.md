@@ -37,16 +37,16 @@ canonical_url: https://github.com/TianyuCodings/NanoSkydive
 summary: 'A nano Skydive for macOS and Linux: two off-the-shelf vision models and one tiny loop that drive
   your desktop, a web page or a robot arm. ~900 lines, no app, no training.'
 first_seen: '2026-12-16T09:51:35Z'
-last_seen: '2026-12-26T02:21:08Z'
+last_seen: '2026-12-27T01:31:09Z'
 status: queued
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/TianyuCodings/NanoSkydive
-  seen_at: '2026-12-26T02:21:08Z'
+  seen_at: '2026-12-27T01:31:09Z'
   metrics:
-    stars: 152
+    stars: 161
     forks: 8
     open_issues: 0
   kind: product

@@ -21,16 +21,16 @@ canonical_url: https://omkartei98.github.io/fabfilter-pro-ds
 summary: For mixing and mastering engineers, FabFilter Pro DS is the de-esser plugin that tames harsh
   sibilance in vocals and dialogue without dulling the highs.
 first_seen: '2026-12-24T02:39:28Z'
-last_seen: '2026-12-26T02:21:08Z'
+last_seen: '2026-12-27T01:31:09Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://omkartei98.github.io/fabfilter-pro-ds/
-  seen_at: '2026-12-26T02:21:08Z'
+  seen_at: '2026-12-27T01:31:09Z'
   metrics:
-    stars: 270
+    stars: 411
     forks: 0
     open_issues: 0
   kind: product

@@ -27,16 +27,16 @@ url: http://www.eff.org/jtl
 canonical_url: https://eff.org/jtl
 summary: Just the Links – EFF's AI Overview Blocker
 first_seen: '2026-12-24T02:39:28Z'
-last_seen: '2026-12-26T02:21:08Z'
+last_seen: '2026-12-27T01:31:09Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: http://www.eff.org/jtl
-  seen_at: '2026-12-26T02:21:08Z'
+  seen_at: '2026-12-27T01:31:09Z'
   metrics:
-    stars: 85
+    stars: 87
     forks: 2
     open_issues: 12
   kind: product

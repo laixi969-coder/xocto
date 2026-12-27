@@ -21,16 +21,16 @@ canonical_url: https://disoto78.github.io/deepseek-cli
 summary: Deepseek CLI is a command-line client that sends prompts to the DeepSeek API and prints the model
   responses directly in your terminal.
 first_seen: '2026-12-24T02:39:28Z'
-last_seen: '2026-12-26T02:21:08Z'
+last_seen: '2026-12-27T01:31:09Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://disoto78.github.io/deepseek-cli/
-  seen_at: '2026-12-26T02:21:08Z'
+  seen_at: '2026-12-27T01:31:09Z'
   metrics:
-    stars: 271
+    stars: 410
     forks: 0
     open_issues: 0
   kind: product

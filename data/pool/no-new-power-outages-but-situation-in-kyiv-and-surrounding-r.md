@@ -1,0 +1,42 @@
+---
+slug: no-new-power-outages-but-situation-in-kyiv-and-surrounding-r
+name: No new power outages, but situation in Kyiv and surrounding region remains difficult - Ukrenergo
+builder: ''
+category: ''
+summary_zh: ''
+inspiration: ''
+summary_en: ''
+inspiration_en: ''
+priority_review: false
+project_type: new_application
+industries: []
+industries_en: []
+jobs: []
+jobs_en: []
+regions: []
+regions_en: []
+open_source: false
+url: https://news.google.com/rss/articles/CBMizwFBVV95cUxQc3hLanRzX29wWW1ZdVVkZk83cEtyaTFDMEhrRGhmdXRMeXZybktoZUx0NjUwVEFTb043UjBXb0ZBakdvY1M3R2E0dkpaNXVpRDR3MDM2Y2U2VE1zSnVmNzlwY2JITksxY3E2eHcxSEN6TFRYZDBQN25DZEZFNW1fMnpYXzJkN2FJdjlFaTZjX0kzbEl0azhpdEJzX0tOM05yR2lrWkxPX1V2TUlVaW82bUJCZTY3b2IzeFFBbmJDMlNBV3RmQktFb2ZaMU82YWvSAdQBQVVfeXFMT1hINUJMYkhGQjk0aUttVk16eFVJSEY1enpoQnVGWEFJT29OTmc2SWpMd01Ya2VId0doc3VFUF9iZ3B5aFBJNnJYUGNLZ0ZNMjdmdFFJYUxkajFJWGdJbGliSUtDcUUwbzZ3Q0lQNWFRSldaTGV4RFlEbHB5RmpOVDY3ZmVPTllOdnpQUnRaOF9TQlRJQnVMZUEzWUFiVHI3UUk2VWVnR1BaWXlHU1pndVBteE5TU2d3NmNlcG9KZUNvcl8xdklEbkJkbC1RT0xvcTNiTzM?oc=5
+canonical_url: https://news.google.com/rss/articles/CBMizwFBVV95cUxQc3hLanRzX29wWW1ZdVVkZk83cEtyaTFDMEhrRGhmdXRMeXZybktoZUx0NjUwVEFTb043UjBXb0ZBakdvY1M3R2E0dkpaNXVpRDR3MDM2Y2U2VE1zSnVmNzlwY2JITksxY3E2eHcxSEN6TFRYZDBQN25DZEZFNW1fMnpYXzJkN2FJdjlFaTZjX0kzbEl0azhpdEJzX0tOM05yR2lrWkxPX1V2TUlVaW82bUJCZTY3b2IzeFFBbmJDMlNBV3RmQktFb2ZaMU82YWvSAdQBQVVfeXFMT1hINUJMYkhGQjk0aUttVk16eFVJSEY1enpoQnVGWEFJT29OTmc2SWpMd01Ya2VId0doc3VFUF9iZ3B5aFBJNnJYUGNLZ0ZNMjdmdFFJYUxkajFJWGdJbGliSUtDcUUwbzZ3Q0lQNWFRSldaTGV4RFlEbHB5RmpOVDY3ZmVPTllOdnpQUnRaOF9TQlRJQnVMZUEzWUFiVHI3UUk2VWVnR1BaWXlHU1pndVBteE5TU2d3NmNlcG9KZUNvcl8xdklEbkJkbC1RT0xvcTNiTzM?oc=5
+summary: No new power outages, but situation in Kyiv and surrounding region remains difficult - Ukrenergo
+  Ukranews
+first_seen: '2026-12-27T01:31:37Z'
+last_seen: '2026-12-27T01:31:37Z'
+status: pending_filter
+sources:
+- newssearch
+sightings:
+- source: newssearch
+  url: https://news.google.com/rss/articles/CBMizwFBVV95cUxQc3hLanRzX29wWW1ZdVVkZk83cEtyaTFDMEhrRGhmdXRMeXZybktoZUx0NjUwVEFTb043UjBXb0ZBakdvY1M3R2E0dkpaNXVpRDR3MDM2Y2U2VE1zSnVmNzlwY2JITksxY3E2eHcxSEN6TFRYZDBQN25DZEZFNW1fMnpYXzJkN2FJdjlFaTZjX0kzbEl0azhpdEJzX0tOM05yR2lrWkxPX1V2TUlVaW82bUJCZTY3b2IzeFFBbmJDMlNBV3RmQktFb2ZaMU82YWvSAdQBQVVfeXFMT1hINUJMYkhGQjk0aUttVk16eFVJSEY1enpoQnVGWEFJT29OTmc2SWpMd01Ya2VId0doc3VFUF9iZ3B5aFBJNnJYUGNLZ0ZNMjdmdFFJYUxkajFJWGdJbGliSUtDcUUwbzZ3Q0lQNWFRSldaTGV4RFlEbHB5RmpOVDY3ZmVPTllOdnpQUnRaOF9TQlRJQnVMZUEzWUFiVHI3UUk2VWVnR1BaWXlHU1pndVBteE5TU2d3NmNlcG9KZUNvcl8xdklEbkJkbC1RT0xvcTNiTzM?oc=5
+  seen_at: '2026-12-27T01:31:37Z'
+  metrics: {}
+  kind: news
+---
+
+# No new power outages, but situation in Kyiv and surrounding region remains difficult - Ukrenergo
+
+No new power outages, but situation in Kyiv and surrounding region remains difficult - Ukrenergo Ukranews
+
+## 笔记
+
+

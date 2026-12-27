@@ -36,17 +36,17 @@ canonical_url: https://github.com/mizunoreisuke/AI-Video-Workflow
 summary: A portable prompt-driven video production workflow that generates personalized project packages
   for AI assistants like ChatGPT and Claude.
 first_seen: '2026-12-25T02:35:37Z'
-last_seen: '2026-12-26T02:21:08Z'
+last_seen: '2026-12-27T01:31:09Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/mizunoreisuke/AI-Video-Workflow
-  seen_at: '2026-12-26T02:21:08Z'
+  seen_at: '2026-12-27T01:31:09Z'
   metrics:
-    stars: 139
-    forks: 23
+    stars: 160
+    forks: 26
     open_issues: 0
   kind: product
 ---

@@ -21,16 +21,16 @@ canonical_url: https://kuznetsovmegan.github.io/air-music-tech-vacuum-pro
 summary: Air Music Tech Vacuum Pro is a vacuum tube synthesizer plugin for Windows DAWs. Includes dual
   tube oscillators, analog-style filtering and built-in chorus, delay and reverb effects.
 first_seen: '2026-12-24T02:39:28Z'
-last_seen: '2026-12-26T02:21:08Z'
+last_seen: '2026-12-27T01:31:09Z'
 status: rejected
 sources:
 - github
 sightings:
 - source: github
   url: https://kuznetsovmegan.github.io/air-music-tech-vacuum-pro/
-  seen_at: '2026-12-26T02:21:08Z'
+  seen_at: '2026-12-27T01:31:09Z'
   metrics:
-    stars: 265
+    stars: 409
     forks: 0
     open_issues: 0
   kind: product

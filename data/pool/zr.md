@@ -20,17 +20,17 @@ url: https://github.com/ryanseys/zr
 canonical_url: https://github.com/ryanseys/zr
 summary: Ruby compiler written in Ruby
 first_seen: '2026-12-26T02:21:03Z'
-last_seen: '2026-12-26T02:21:03Z'
+last_seen: '2026-12-27T01:30:38Z'
 status: rejected
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://github.com/ryanseys/zr
-  seen_at: '2026-12-26T02:21:03Z'
+  seen_at: '2026-12-27T01:30:38Z'
   metrics:
-    points: 15
-    comments: 2
+    points: 20
+    comments: 3
   kind: product
 ---
 

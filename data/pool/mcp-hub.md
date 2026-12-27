@@ -30,16 +30,16 @@ canonical_url: https://nugroho-jose.github.io/mcp-hub
 summary: Mcp Hub is a local desktop app that connects AI clients to Model Context Protocol servers and
   manages their tools from one window.
 first_seen: '2026-12-25T02:35:37Z'
-last_seen: '2026-12-26T02:21:08Z'
+last_seen: '2026-12-27T01:31:09Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://nugroho-jose.github.io/mcp-hub/
-  seen_at: '2026-12-26T02:21:08Z'
+  seen_at: '2026-12-27T01:31:09Z'
   metrics:
-    stars: 269
+    stars: 419
     forks: 0
     open_issues: 0
   kind: product

@@ -29,17 +29,17 @@ url: https://microsprite.com/
 canonical_url: https://microsprite.com
 summary: Pixel art editor with Godot/Phaser export and MCP
 first_seen: '2026-12-26T02:21:03Z'
-last_seen: '2026-12-26T02:21:03Z'
+last_seen: '2026-12-27T01:30:38Z'
 status: queued
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://microsprite.com/
-  seen_at: '2026-12-26T02:21:03Z'
+  seen_at: '2026-12-27T01:30:38Z'
   metrics:
-    points: 48
-    comments: 13
+    points: 52
+    comments: 14
   kind: product
 ---
 

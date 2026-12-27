@@ -20,17 +20,17 @@ url: https://developers.googleblog.com/how-google-builds-a-data-center-supply-ch
 canonical_url: https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp
 summary: How Google builds a data center supply chain AI platform with ADK and MCP
 first_seen: '2026-12-26T02:21:03Z'
-last_seen: '2026-12-26T02:21:03Z'
-status: rejected
+last_seen: '2026-12-27T01:30:38Z'
+status: pending_filter
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/
-  seen_at: '2026-12-26T02:21:03Z'
+  seen_at: '2026-12-27T01:30:38Z'
   metrics:
-    points: 49
-    comments: 2
+    points: 80
+    comments: 9
   kind: news
 ---
 

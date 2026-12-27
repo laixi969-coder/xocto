@@ -33,18 +33,18 @@ canonical_url: https://github.com/viticci/notesctl
 summary: An Apple Notes CLI and MCP server for power users and AI agents. Read, search, and write notes
   from Terminal, Claude, Codex, Grok Build, and ChatGPT. (Not affiliated with Apple.)
 first_seen: '2026-12-24T02:39:28Z'
-last_seen: '2026-12-26T02:21:08Z'
+last_seen: '2026-12-27T01:31:09Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://github.com/viticci/notesctl
-  seen_at: '2026-12-26T02:21:08Z'
+  seen_at: '2026-12-27T01:31:09Z'
   metrics:
-    stars: 60
+    stars: 64
     forks: 5
-    open_issues: 1
+    open_issues: 2
   kind: product
 ---
 

@@ -27,16 +27,16 @@ url: https://apps.apple.com/at/app/atlas-library/id6849308820
 canonical_url: https://apps.apple.com/at/app/atlas-library/id6849308820
 summary: on-device Wikipedia and on-device AI
 first_seen: '2026-12-26T02:21:03Z'
-last_seen: '2026-12-26T02:21:03Z'
+last_seen: '2026-12-27T01:30:38Z'
 status: watching
 sources:
 - hackernews
 sightings:
 - source: hackernews
   url: https://apps.apple.com/at/app/atlas-library/id6849308820
-  seen_at: '2026-12-26T02:21:03Z'
+  seen_at: '2026-12-27T01:30:38Z'
   metrics:
-    points: 6
+    points: 11
     comments: 1
   kind: product
 ---

@@ -30,16 +30,16 @@ canonical_url: https://osen556.github.io/smol-developer
 summary: Smol Developer is a local coding agent built for developers who want AI-generated project scaffolding
   without a cloud dependency, with plan-then-execute workflows and readable output on Windows.
 first_seen: '2026-12-25T02:35:37Z'
-last_seen: '2026-12-26T02:21:08Z'
+last_seen: '2026-12-27T01:31:09Z'
 status: watching
 sources:
 - github
 sightings:
 - source: github
   url: https://osen556.github.io/smol-developer/
-  seen_at: '2026-12-26T02:21:08Z'
+  seen_at: '2026-12-27T01:31:09Z'
   metrics:
-    stars: 263
+    stars: 407
     forks: 0
     open_issues: 0
   kind: product
