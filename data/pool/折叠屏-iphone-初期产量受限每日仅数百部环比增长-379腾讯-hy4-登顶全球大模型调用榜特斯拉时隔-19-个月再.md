@@ -1,11 +1,12 @@
 ---
 slug: 折叠屏-iphone-初期产量受限每日仅数百部环比增长-379腾讯-hy4-登顶全球大模型调用榜特斯拉时隔-19-个月再
-name: 折叠屏 iPhone 初期产量受限，每日仅数百部；环比增长 379%，腾讯 HY4 登顶全球大模型调用榜；特斯拉时隔 19 个月再降价｜极客早知道
+name: ChatGPT Images 2.5
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: OpenAI 于 2026 年 9 月 9 日发布图像生成模型 ChatGPT Images 2.5，延迟最多降低 50%，并新增草图参考、模板库与图片内评论标注。
 inspiration: ''
-summary_en: ''
+summary_en: OpenAI released the image-generation model ChatGPT Images 2.5 on September 9, 2026, cutting
+  latency by up to 50% and adding sketch reference, a template library and in-image comment annotation.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -83,7 +84,7 @@ summary: "消息称苹果折叠屏 iPhone 初期产量受限，每日仅数百�
   \ 9 月最后一个周六，2026 财年尚未完成完整披露。本次统计覆盖库克作为 CEO 在 2011 财年至 2025 财年完整 15 个财年内的薪酬。（来源：界面新闻）"
 first_seen: '2026-09-09T00:37:42Z'
 last_seen: '2026-09-10T05:13:56Z'
-status: pending_filter
+status: market_context
 sources:
 - marketfeeds
 sightings:
@@ -94,7 +95,7 @@ sightings:
   kind: news
 ---
 
-# 折叠屏 iPhone 初期产量受限，每日仅数百部；环比增长 379%，腾讯 HY4 登顶全球大模型调用榜；特斯拉时隔 19 个月再降价｜极客早知道
+# ChatGPT Images 2.5
 
 消息称苹果折叠屏 iPhone 初期产量受限，每日仅数百部 
  9 月 8 日，据日经中文网报道，根据多位知情人士指出，市场期待已久的首部苹果折叠 iPhone，由于苹果极为严格的质量管控标准，初期生产量每天仅有「数百部」，而苹果及其供货商正全力加快产量爬坡。 

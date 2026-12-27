@@ -3,44 +3,38 @@ slug: typecom
 name: Type.com
 builder: Fletcher Richman
 category: AI + 开发
-summary_zh: 非技术团队成员在处理文档、表格或调研材料时，把任务交给云端 Claude 或 Codex 运行，原本各自持有会话、产出散落在个人账号里；Type.com 试图把这些会话与产出放进同一个共享工作区，让同事看到同一份过程与结果，团队负责人再据此合并结论、确认最终交付。具体共享粒度、权限与交付形态仍待核验。
-inspiration: 趋势是编码代理的会话正在变成团队资产，谁掌握共享与评审层，谁就掌握代理产出的分发。切入可以从咨询、法务、审计这类多人协作写交付物的团队开始，按“一份可评审的交付”收费，而不是按席位卖工具；但前提是共享会话的权限与审计能力真的成立。
-summary_en: When non-technical team members hand documents, spreadsheets or research material to cloud
-  Claude or Codex, each session and output currently stays in a personal account; Type.com tries to put
-  those sessions and outputs into one shared workspace so colleagues see the same process and result,
-  and team leads can merge conclusions and confirm the final deliverable. The exact sharing granularity,
-  permissions and delivery format still need verification.
-inspiration_en: The trend is that coding-agent sessions are becoming team assets, so whoever owns the
-  sharing and review layer owns distribution of agent output. An entry point is teams in consulting, legal
-  or audit that co-author deliverables, charging per reviewable deliverable rather than per seat; this
-  only holds if session permissions and auditability are real.
+summary_zh: 候选资料把 Type.com 描述为供团队与 Claude、Codex 共用的共享工作区：成员把文档、表格或调研材料交给云端模型运行，并共享同一份会话与产出；团队负责人评审草稿时合并多人并行的会话记录并确认最终交付。具体输入格式、权限与交付流程仍待核验。
+inspiration: 趋势是 AI 编程与通用代理从个人终端走向团队共享会话，评审与合并成为新的瓶颈。切入可从需要多人并行处理文档、表格和调研材料的非技术团队入手，卖共享会话与可追溯交付，而非再做一个聊天入口；定价与计费方式尚未披露。
+summary_en: The candidate material describes Type.com as a shared workspace where teams run documents,
+  spreadsheets or research materials through cloud Claude or Codex and share the same session and outputs;
+  team leads merge parallel session records when reviewing drafts and confirm the final deliverable. Input
+  formats, permissions and the delivery flow still need verification.
+inspiration_en: The trend is AI coding and general agents moving from personal terminals into shared team
+  sessions, making review and merging the new bottleneck. A possible entry is non-technical teams that
+  need several people to work on documents, spreadsheets and research in parallel, selling shared sessions
+  and traceable deliverables rather than another chat entry point; pricing and billing are not disclosed.
 priority_review: false
 project_type: new_application
 industries:
 - 软件与互联网服务
-- 专业服务
 industries_en:
-- Software and internet services
-- Professional services
+- Software and Internet Services
 jobs:
 - 非技术团队成员把文档、表格或调研材料交给云端 Claude 或 Codex 运行，并与同事共享同一份会话与产出
 - 团队负责人评审 AI 生成的草稿时，合并多人并行的会话记录并确认最终交付
 jobs_en:
-- Non-technical team members hand documents, spreadsheets or research material to cloud Claude or Codex
-  and share the same session and output with colleagues
-- Team leads reviewing AI-generated drafts merge parallel session records from several people and confirm
-  the final deliverable
-regions:
-- 北美
-regions_en:
-- North America
+- Non-technical team members hand documents, spreadsheets or research materials to cloud Claude or Codex
+  and share the same session and outputs with colleagues
+- Team leads review AI-generated drafts by merging parallel session records and confirming the final deliverable
+regions: []
+regions_en: []
 open_source: false
 url: https://www.producthunt.com/products/type-com
 canonical_url: https://producthunt.com/products/type-com
 summary: A shared workspace for Claude, Codex, and your team
 first_seen: '2026-09-09T03:54:10Z'
 last_seen: '2026-09-26T00:37:52Z'
-status: pending_filter
+status: watching
 sources:
 - producthunt
 - hackernews

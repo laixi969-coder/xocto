@@ -25,7 +25,7 @@ summary: When a startup raises millions of dollars, attracts lakhs of users and 
   with such achievements found themselves struggling to stay in b Instagram
 first_seen: '2026-12-27T01:31:37Z'
 last_seen: '2026-12-27T01:31:37Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

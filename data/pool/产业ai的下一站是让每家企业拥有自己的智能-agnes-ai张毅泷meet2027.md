@@ -21,7 +21,7 @@ canonical_url: https://qbitai.com/2026/12/519504.html
 summary: 产业AI走向去中心化
 first_seen: '2026-12-27T01:31:31Z'
 last_seen: '2026-12-27T01:31:31Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

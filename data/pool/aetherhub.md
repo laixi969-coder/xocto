@@ -22,7 +22,7 @@ summary: Cross-platform AI compute orchestrator, universal multi-engine model de
   vLLM), unified OpenAI/Anthropic/Responses /v1 gateway, and local MCP server.
 first_seen: '2026-12-27T01:31:09Z'
 last_seen: '2026-12-27T01:31:09Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

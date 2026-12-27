@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ER1VMUjBXLUNp
 summary: AI商业化困局：免费模式难以为继，超级用户成破局关键 Baidu AI Cloud
 first_seen: '2026-12-27T01:31:37Z'
 last_seen: '2026-12-27T01:31:37Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

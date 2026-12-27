@@ -1,0 +1,43 @@
+- id: req-initial-veloxml-deploy-2026-12-27
+  project_slug: veloxml-deploy
+  level: initial
+  reviewed_at: '2026-09-10T05:13:24Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决按需运行开源大模型时闲置实例持续计费的问题，旧做法是常驻 GPU 或调用托管 API，痛点具体且可核对。
+    evidence_ids:
+    - ev-f73325f33243bc3f
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 7 分、5 条评论的社区讨论，没有用户反馈或采用案例说明谁在使用、是否持续使用。
+    evidence_ids:
+    - ev-f73325f33243bc3f
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径；可能的买方是自托管团队，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-f73325f33243bc3f
+  - gate: truth
+    status: insufficient
+    reason: 缩容到零后的冷启动延迟、支持的模型范围与真实计费节省均未在材料中给出，交付确定性待核验。
+    evidence_ids:
+    - ev-f73325f33243bc3f
+  next_validation: 收集该仓库 README 与 issue 中关于缩容到零冷启动延迟、支持模型范围及实际计费对比的公开说明。
+  market: ''
+  job: 需要在 AWS 上按需运行开源大模型的工程师，处理模型权重、实例规格与扩缩容配置，目标是让推理环境在无人使用时停止计费。
+  job_en: Engineers who need to run open-source LLMs on demand on AWS handle model weights, instance sizing
+    and scaling configuration so inference environments stop billing when unused.
+  pain: 常驻 GPU 实例在无请求时仍持续计费，而手工搭建缩容到零的部署链路需要处理容器、负载均衡与冷启动，步骤繁琐且容易出错。
+  pain_en: Always-on GPU instances keep billing without requests, while hand-building a scale-to-zero
+    deployment path involves containers, load balancing and cold starts, which is tedious and error-prone.
+  current_alternative: 直接调用托管模型 API，或长期保留一台 GPU 实例并手工维护部署脚本。
+  current_alternative_en: Calling hosted model APIs directly, or keeping a GPU instance running long-term
+    with hand-maintained deployment scripts.
+  usage_reason: 推断：相较常驻实例，它在无请求时自动缩容到零，减少闲置计费这一具体负担；相较托管 API，它保留模型与数据的自托管控制权。因此有间歇性推理需求且在意成本或数据边界的团队会在自建时选择它。
+  usage_reason_en: 'Inference: compared with always-on instances, it scales to zero when idle, removing
+    the specific burden of idle billing; compared with hosted APIs, it keeps self-hosted control over
+    models and data. Teams with intermittent inference needs that care about cost or data boundaries would
+    choose it when self-hosting.'

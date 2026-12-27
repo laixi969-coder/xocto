@@ -1,0 +1,43 @@
+- id: req-initial-google-flow发布新智能体可制作长达60秒的视频-2026-12-27
+  project_slug: google-flow发布新智能体可制作长达60秒的视频
+  level: initial
+  reviewed_at: '2026-12-27T01:31:37Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决的是把创意变成可投放完整视频的需求，痛点是短片段需人工拼接；报道未说明交付质量，属工作流推理。
+    evidence_ids:
+    - ev-1c27e6f3a76957c1
+  - gate: consensus
+    status: insufficient
+    reason: 仅有发布报道，没有用户采用、评价或持续使用证据，强场景是否成立尚不清楚。
+    evidence_ids:
+    - ev-1c27e6f3a76957c1
+  - gate: model
+    status: insufficient
+    reason: 报道未披露定价、计费方式或买方，无法判断钱从哪来；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-1c27e6f3a76957c1
+  - gate: truth
+    status: insufficient
+    reason: 报道未说明智能体的输入、步骤与交付形式，能否稳定产出60秒连贯视频无法核对。
+    evidence_ids:
+    - ev-1c27e6f3a76957c1
+  next_validation: Google Flow 官方产品页或发布说明中关于该智能体的输入、操作步骤、交付形式与定价的公开描述。
+  market: ''
+  job: 营销人员和视频创作者在需要投放素材或长片段视频时，把脚本或创意交给智能体，生成最长60秒的视频，再人工筛选和修改。
+  job_en: Marketers and video creators needing ad assets or longer clips hand a script or concept to the
+    agent to generate videos up to 60 seconds, then manually review and revise.
+  pain: 现有生成工具多产出几秒的片段，要拼成可投放的完整视频，仍需人工反复拼接、补镜头和调整，耗时且难以保证连贯。
+  pain_en: Existing generation tools mostly produce clips of a few seconds; assembling a complete, usable
+    video still requires repeated manual stitching, extra shots, and adjustments, which is time-consuming
+    and hard to keep coherent.
+  current_alternative: 用户目前用短片段生成工具逐段生成，再在剪辑软件里手动拼接，或外包给剪辑师完成。
+  current_alternative_en: Users currently generate short clips one by one with clip tools, then stitch
+    them manually in editing software, or outsource assembly to an editor.
+  usage_reason: 推断：若智能体能一次完成最长60秒的连贯视频，用户可省去逐段生成和手动拼接这一步，因此需要批量投放素材的营销人员会在赶素材时选择它；报道未说明实际交付质量。
+  usage_reason_en: 'Inference: if the agent can produce a coherent video up to 60 seconds in one pass,
+    users skip generating clip by clip and stitching manually, so marketers needing bulk ad assets would
+    choose it under deadline; the report does not describe actual output quality.'

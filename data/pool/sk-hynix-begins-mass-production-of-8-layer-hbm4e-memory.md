@@ -1,11 +1,12 @@
 ---
 slug: sk-hynix-begins-mass-production-of-8-layer-hbm4e-memory
-name: SK hynix begins mass production of 8-layer HBM4E memory
+name: SK hynix
 builder: ''
 category: ''
-summary_zh: ''
+summary_zh: SK hynix 宣布 8 层 HBM4E 进入量产，属于 AI 算力供应链的硬件供给变化，不是独立应用产品。
 inspiration: ''
-summary_en: ''
+summary_en: SK hynix announced mass production of 8-layer HBM4E, a hardware supply change in the AI compute
+  chain rather than a standalone application.
 inspiration_en: ''
 priority_review: false
 project_type: new_application
@@ -21,7 +22,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiekFVX3lxTE1XcUVVVnhtUUpk
 summary: SK hynix begins mass production of 8-layer HBM4E memory Chosunbiz
 first_seen: '2026-12-27T01:31:37Z'
 last_seen: '2026-12-27T01:31:37Z'
-status: pending_filter
+status: market_context
 sources:
 - newssearch
 sightings:
@@ -32,7 +33,7 @@ sightings:
   kind: news
 ---
 
-# SK hynix begins mass production of 8-layer HBM4E memory
+# SK hynix
 
 SK hynix begins mass production of 8-layer HBM4E memory Chosunbiz
 

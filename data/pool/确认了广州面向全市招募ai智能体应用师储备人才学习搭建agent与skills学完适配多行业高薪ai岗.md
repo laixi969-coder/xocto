@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMif0FVX3lxTE9aM0hiWkIwRFl4
 summary: 确认了，广州面向全市招募AI智能体应用师储备人才：学习搭建Agent与Skills，学完适配多行业高薪AI岗 新浪网
 first_seen: '2026-12-27T01:31:37Z'
 last_seen: '2026-12-27T01:31:37Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

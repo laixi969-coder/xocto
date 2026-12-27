@@ -1,0 +1,44 @@
+- id: req-initial-imagine-blender-plugin-2026-12-27
+  project_slug: imagine-blender-plugin
+  level: initial
+  reviewed_at: '2026-12-27T01:31:09Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 3D 美术师在 Blender 中制作材质、天空和道具时需在外部工具与软件间往返导入调整的痛点，旧流程明确。
+    evidence_ids:
+    - ev-ea6065ef1ebeccf1
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库约 50 星和 6 次分叉，属于关注度信号，缺少用户评价或客户案例证明场景已被采用。
+    evidence_ids:
+    - ev-ea6065ef1ebeccf1
+  - gate: model
+    status: insufficient
+    reason: 公开材料未说明定价、生成额度或付费路径；推断可能由 ImagineArt 按生成量或订阅收费，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-ea6065ef1ebeccf1
+  - gate: truth
+    status: insufficient
+    reason: 未披露生成结果能否直接用于生产、授权条款及人工确认边界，交付确定性尚不清楚。
+    evidence_ids:
+    - ev-ea6065ef1ebeccf1
+  next_validation: 收集该仓库的 issue、release 说明或官方文档，核验生成结果质量、授权条款与是否支持直接用于生产场景。
+  market: ''
+  job: 3D 美术师在 Blender 中搭建场景时，需要为场景制作材质、天空、道具模型和音效，并把它们放进正确位置。
+  job_en: 3D artists building scenes in Blender need to produce materials, skies, prop models and sound
+    effects and place them correctly in the scene.
+  pain: 现有做法要在外部生成工具和 Blender 之间反复切换、下载、导入并手动调整，素材与场景上下文脱节，往返步骤多。
+  pain_en: The current approach requires switching between external generators and Blender, downloading,
+    importing and manually adjusting assets, with assets disconnected from scene context and many round
+    trips.
+  current_alternative: 使用独立图像或 3D 生成网站、素材库，再手动导入 Blender 调整；或由美术师手工建模和绘制材质。
+  current_alternative_en: Using standalone image or 3D generation sites and asset libraries, then importing
+    into Blender manually; or artists modeling and painting materials by hand.
+  usage_reason: 推断：插件把生成动作放进 Blender 内，并允许外部 AI 应用通过 MCP 调用，减少导出、下载、导入和重新对齐场景这一步负担，因此需要快速产出场景素材的 3D 美术师会在迭代阶段选择它；实际生成质量与是否被持续使用尚无公开证据。
+  usage_reason_en: 'Inference: by placing generation inside Blender and letting external AI apps call
+    it via MCP, the plugin removes the export, download, import and re-align step, so 3D artists needing
+    fast scene assets would choose it during iteration; actual output quality and sustained use have no
+    public evidence yet.'

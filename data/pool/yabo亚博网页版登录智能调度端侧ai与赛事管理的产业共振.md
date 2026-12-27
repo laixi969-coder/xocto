@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiSEFVX3lxTFBDdWgzZFlOUDRC
 summary: YABO亚博网页版登录智能调度：端侧AI与赛事管理的产业共振 体坛
 first_seen: '2026-09-09T01:03:34Z'
 last_seen: '2026-09-10T05:14:03Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMipAFBVV95cUxQcENzdWdienN2
 summary: India physical AI market projected to reach $8.8 bn by 2030 TechGig
 first_seen: '2026-12-27T01:31:37Z'
 last_seen: '2026-12-27T01:31:37Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

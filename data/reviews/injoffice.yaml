@@ -1,0 +1,43 @@
+- id: req-initial-injoffice-2026-12-27
+  project_slug: injoffice
+  level: initial
+  reviewed_at: '2026-09-10T05:13:24Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决办公材料交给 AI 后仍需手工整理和排版的问题，但材料未说明具体输入、动作与交付，痛点强度无法判断。
+    evidence_ids:
+    - ev-4c4f1f42874996d9
+  - gate: consensus
+    status: insufficient
+    reason: 仅有少量社区讨论，没有用户反馈、客户案例或持续采用证据，无法判断共识卡在哪一环。
+    evidence_ids:
+    - ev-4c4f1f42874996d9
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价、付费路径或部署方式，买方与收入来源均不明确。
+    evidence_ids:
+    - ev-4c4f1f42874996d9
+  - gate: truth
+    status: insufficient
+    reason: 无法核验它是否真的产出可编辑文件、是否保留人工确认边界，以及是否贴近办公工作的第一性目标。
+    evidence_ids:
+    - ev-4c4f1f42874996d9
+  next_validation: 收集该仓库的 README、演示或发布说明，确认 AI 接收的输入、执行的动作和最终交付的可编辑文件形态。
+  market: ''
+  job: 办公人员在撰写文档、整理表格或制作演示时，需要把已有材料交给 AI 处理并得到可编辑的办公文件。
+  job_en: Office workers drafting documents, organizing spreadsheets, or preparing presentations need
+    to hand existing materials to AI and receive editable office files.
+  pain: 材料未说明具体痛点；从定位推断，旧做法是在 Office 或 Google Docs 中手工排版、整理和生成内容，再另开 AI 工具复制粘贴。
+  pain_en: The material does not state a specific pain point; inferred from the positioning, the old approach
+    is manual formatting, organization, and content generation in Office or Google Docs, then copying
+    and pasting into a separate AI tool.
+  current_alternative: Microsoft Office、Google Workspace 及其内置 AI 功能，或通用聊天助手加手工复制粘贴。
+  current_alternative_en: Microsoft Office, Google Workspace and their built-in AI features, or general
+    chat assistants plus manual copy-paste.
+  usage_reason: 推断：若它能把 AI 处理直接落到可编辑的文档、表格或演示文件中，用户可省去在聊天工具与办公套件之间复制粘贴和重新排版的步骤；但材料未证明这一闭环存在。
+  usage_reason_en: 'Inference: if it can apply AI processing directly to editable documents, spreadsheets,
+    or presentations, users could skip copying between chat tools and office suites and reformatting;
+    however, the material does not prove this loop exists.'

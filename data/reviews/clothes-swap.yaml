@@ -1,0 +1,42 @@
+- id: req-initial-clothes-swap-2026-12-27
+  project_slug: clothes-swap
+  level: initial
+  reviewed_at: '2026-12-27T01:30:38Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决线上试穿不可见的问题，但公开材料只有一句功能描述，未说明具体用户、旧流程和采用证据。
+    evidence_ids:
+    - ev-2912cd5dcab89729
+  - gate: consensus
+    status: insufficient
+    reason: 仅有少量社区关注和一条评论，无法判断用户是否因试穿需求选择它。
+    evidence_ids:
+    - ev-2912cd5dcab89729
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、商家合作或付费路径；面向消费者或服装品牌收费均属推断。
+    evidence_ids:
+    - ev-2912cd5dcab89729
+  - gate: truth
+    status: insufficient
+    reason: 未说明换装结果的真实度、失败处理和隐私边界，无法判断交付是否确定。
+    evidence_ids:
+    - ev-2912cd5dcab89729
+  next_validation: 收集 Clothes Swap 官网的定价页或商家合作页，确认其收费对象、换装输出样例与隐私处理说明。
+  market: ''
+  job: 消费者在网购或整理衣橱时上传人物与服装图片，希望预览换装效果后再决定购买或搭配。
+  job_en: Consumers shopping online or organizing a wardrobe upload photos of a person and clothing to
+    preview a swap before deciding on a purchase or outfit.
+  pain: 线上买衣服看不到上身效果，退换货成本高；公开材料未提供用户抱怨、退货数据或采用行为。
+  pain_en: Online shoppers cannot see how clothes look on their body, and returns are costly; the public
+    material provides no user complaints, return data, or adoption behavior.
+  current_alternative: 看模特图、到店试穿、购买后试穿再退货，或使用其他虚拟试衣应用。
+  current_alternative_en: Viewing model photos, trying on in stores, buying and returning after trying
+    on, or using other virtual try-on apps.
+  usage_reason: 推断：若浏览器端生成足够逼真且图片不上传，用户可在下单前看到换装效果，减少一次到店或退货；但公开材料未说明生成质量、耗时和隐私承诺是否可核验。
+  usage_reason_en: 'Inference: if browser-side generation is realistic enough and images are not uploaded,
+    users can see a swap before ordering and avoid a store visit or return. However, the public material
+    does not show whether quality, latency, and privacy claims are verifiable.'

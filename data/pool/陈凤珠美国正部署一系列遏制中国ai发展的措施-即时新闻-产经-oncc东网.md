@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMikwFBVV95cUxQemt0Z1g0Yks4
 summary: 陈凤珠：美国正部署一系列遏制中国AI发展的措施｜即时新闻｜产经｜on.cc东网 on.cc東網
 first_seen: '2026-12-27T01:31:37Z'
 last_seen: '2026-12-27T01:31:37Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

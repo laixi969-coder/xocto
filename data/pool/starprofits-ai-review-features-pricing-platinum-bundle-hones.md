@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMi9AFBVV95cUxOTHU0b012OHVB
 summary: 'StarProfits AI Review : Features, Pricing, Platinum Bundle & Honest Verdict The Arab Tribune'
 first_seen: '2026-12-27T01:31:37Z'
 last_seen: '2026-12-27T01:31:37Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

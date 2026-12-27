@@ -1,0 +1,42 @@
+- id: req-initial-homeassistant-espscreen-2026-12-27
+  project_slug: homeassistant-espscreen
+  level: initial
+  reviewed_at: '2026-12-27T01:30:38Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决智能家居用户把 Home Assistant 控制放到本地触摸屏上的需求，痛点是不想每次掏手机，且自写界面门槛高。
+    evidence_ids:
+    - ev-e7e0d8cd2e767d72
+  - gate: consensus
+    status: insufficient
+    reason: 社区讨论热度说明有人关注，但没有采用、复购或长期使用证据。
+    evidence_ids:
+    - ev-e7e0d8cd2e767d72
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露付费路径，可能的收入来自成品面板或安装服务，这是推断。
+    evidence_ids:
+    - ev-e7e0d8cd2e767d72
+  - gate: truth
+    status: insufficient
+    reason: 未核验实际支持的屏幕型号、配置复杂度与交付稳定性，也未见用户反馈。
+    evidence_ids:
+    - ev-e7e0d8cd2e767d72
+  next_validation: 收集项目仓库的 issue 与讨论，核对实际支持的屏幕型号、配置步骤和用户反馈。
+  market: ''
+  job: 智能家居用户在家中用 ESP32 触摸屏控制 Home Assistant 设备时，需要把开关、温控等操作做成可触摸的本地面板。
+  job_en: Smart-home users controlling Home Assistant devices from an ESP32 touch screen need a local
+    touch panel for switches, climate and other controls.
+  pain: 手机 App 控制需要解锁、打开应用再找设备，墙面开关又无法显示状态；自己用 ESPHome 与 LVGL 写界面门槛高。
+  pain_en: Phone-app control requires unlocking, opening an app and finding a device, while wall switches
+    cannot show state; writing ESPHome and LVGL interfaces yourself is hard.
+  current_alternative: 继续用手机 App、普通墙面开关，或自行拼装 ESPHome 配置与现成屏幕固件。
+  current_alternative_en: Continue with phone apps and ordinary wall switches, or assemble ESPHome configurations
+    and existing screen firmware yourself.
+  usage_reason: 推断：它把屏幕界面配置封装成可复用的项目，用户不必从零写 LVGL 布局，就能在墙面得到常亮、可触摸的设备控制面板，因此愿意折腾智能家居的用户会在装修或改造时选择它。
+  usage_reason_en: 'Inference: it packages screen-interface configuration into a reusable project, so
+    users avoid writing LVGL layouts from scratch and get an always-on touch control panel on the wall;
+    tinkerers would choose it during renovation or retrofits.'

@@ -1,0 +1,42 @@
+- id: req-initial-musetalk-15-minimal-2026-12-27
+  project_slug: musetalk-15-minimal
+  level: initial
+  reviewed_at: '2026-12-27T01:31:30Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决无真人出镜时制作口播视频的痛点，旧做法是重拍或手工对口型，结构上成立。
+    evidence_ids:
+    - ev-7e7cdab4a68dc8d9
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 3 个点赞，没有用户评价或采用记录，无法判断使用共识。
+    evidence_ids:
+    - ev-7e7cdab4a68dc8d9
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、算力成本或付费路径，买方与收费方式不明。
+    evidence_ids:
+    - ev-7e7cdab4a68dc8d9
+  - gate: truth
+    status: insufficient
+    reason: 候选资料无功能说明，输出质量、时长与人工确认环节无法核对。
+    evidence_ids:
+    - ev-7e7cdab4a68dc8d9
+  next_validation: 收集该演示空间的官方说明或可复现实测，确认输入格式、输出时长与口型同步质量。
+  market: ''
+  job: 内容创作者或培训制作者在只有人物照片和录音时，需要合成一段人物开口说话的视频。
+  job_en: A content creator or training producer with only a portrait and a recording needs to synthesize
+    a video of the person speaking.
+  pain: 没有真人出镜时，口播视频要么重拍，要么用剪辑软件手工对口型，成本高且不自然。
+  pain_en: Without a live presenter, talking-head video means reshooting or manually lip-syncing in editing
+    software, which is costly and unnatural.
+  current_alternative: 重新拍摄真人出镜，或使用其他数字人平台，或在剪辑软件里手工对齐口型。
+  current_alternative_en: Reshooting with a live presenter, using other digital-human platforms, or manually
+    aligning lips in editing software.
+  usage_reason: 推断：相较重拍或手工对口型，用户只需提供人物图和音频即可得到开口视频，省去拍摄与逐帧对齐，因此缺出镜人力的课程或培训团队会先试用。
+  usage_reason_en: 'Inference: compared with reshooting or manual lip-sync, users supply a portrait and
+    audio and get a talking video, skipping filming and frame alignment, so course or training teams without
+    presenters would try it first.'

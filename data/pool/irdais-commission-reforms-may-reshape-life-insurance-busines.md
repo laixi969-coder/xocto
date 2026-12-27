@@ -22,7 +22,7 @@ summary: 'IRDAI''s commission reforms may reshape life insurance business model:
   Fortune India'
 first_seen: '2026-12-27T01:31:37Z'
 last_seen: '2026-12-27T01:31:37Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

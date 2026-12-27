@@ -21,7 +21,7 @@ canonical_url: https://qbitai.com/2026/12/519593.html
 summary: Claude此前就被质疑故意搞砸AI研究
 first_seen: '2026-12-27T01:31:31Z'
 last_seen: '2026-12-27T01:31:31Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

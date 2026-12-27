@@ -1,0 +1,42 @@
+- id: req-initial-google-flow-agent-2026-12-27
+  project_slug: google-flow-agent
+  level: initial
+  reviewed_at: '2026-12-27T01:30:38Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决快速产出带配音和音乐的短视频的需求，痛点在于多工具拼接和外包成本。
+    evidence_ids:
+    - ev-2d08b71e2e4b4a68
+  - gate: consensus
+    status: insufficient
+    reason: 仅有发布描述，没有用户评价、采用规模或重复使用证据。
+    evidence_ids:
+    - ev-2d08b71e2e4b4a68
+  - gate: model
+    status: insufficient
+    reason: 公开材料未说明定价、付费方或收入路径。
+    evidence_ids:
+    - ev-2d08b71e2e4b4a68
+  - gate: truth
+    status: insufficient
+    reason: 成片质量、可编辑程度和版权归属均未在材料中说明。
+    evidence_ids:
+    - ev-2d08b71e2e4b4a68
+  next_validation: 收集 Google Flow 官方定价页或产品文档，确认收费方式、成片可编辑性与版权条款。
+  market: ''
+  job: 营销人员或小商家需要一条 60 秒短视频时，在对话中描述内容，由代理生成画面、配音和音乐，拿到可发布的成片。
+  job_en: Marketers or small businesses needing a 60-second short video describe it in chat and receive
+    a publishable clip with visuals, voice and music.
+  pain: 短视频制作需要分别处理脚本、画面、配音和音乐，外包或剪辑耗时且成本高。
+  pain_en: Short video production requires handling script, visuals, voice and music separately, making
+    outsourcing or editing slow and costly.
+  current_alternative: 视频剪辑软件、外包制作或分别使用多个生成工具拼接。
+  current_alternative_en: Video editing software, outsourced production or stitching together several
+    generation tools.
+  usage_reason: 推断：Flow Agent 在一次对话中完成画面、配音和音乐，省去在多个工具间拼接的步骤，因此需要批量产出短视频的营销人员可能选择它；成片质量与可编辑性尚无公开证据。
+  usage_reason_en: 'Inference: Flow Agent completes visuals, voice and music in one chat, removing the
+    step of stitching multiple tools, so marketers producing short videos in volume may choose it; output
+    quality and editability lack public evidence.'

@@ -1,0 +1,41 @@
+- id: req-initial-nyc-overworld-2026-12-27
+  project_slug: nyc-overworld
+  level: initial
+  reviewed_at: '2026-12-27T01:30:38Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它解决浏览器内漫游曼哈顿的需求，但材料未说明 AI 参与哪一步，也未说明交付是导览、路线还是纯场景，痛点强度不明。
+    evidence_ids:
+    - ev-116e78db19d2a5fb
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 12 分、6 条评论的社区讨论，属于关注度信号，不能证明持续采用或强场景。
+    evidence_ids:
+    - ev-116e78db19d2a5fb
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、付费方或商业模式，无法判断钱来自游客、文旅机构还是广告。
+    evidence_ids:
+    - ev-116e78db19d2a5fb
+  - gate: truth
+    status: insufficient
+    reason: 未说明 AI 生成或导览的确定性交付，也未说明人工边界，无法核对承诺能否稳定兑现。
+    evidence_ids:
+    - ev-116e78db19d2a5fb
+  next_validation: 收集 NYC Overworld 官方页面或项目说明，确认 AI 在场景生成、导览或路线规划中的具体作用与交付形式。
+  market: ''
+  job: 城市游客或本地居民在出行前或闲暇时，通过浏览器漫游曼哈顿街区，预览路线或进行虚拟游览。
+  job_en: City visitors or residents roam Manhattan blocks in a browser before a trip or in leisure time
+    to preview routes or take a virtual tour.
+  pain: 地图和视频只能平面展示街区，难以获得连续的空间感；但候选材料未说明这一痛点有多强，也未说明 AI 解决了哪一步。
+  pain_en: Maps and videos show neighborhoods flatly and poorly convey continuous spatial sense, but the
+    candidate material does not show how strong this pain is or which step AI addresses.
+  current_alternative: 街景地图、旅游视频、游戏化城市模型或实地走访。
+  current_alternative_en: Street-view maps, travel videos, game-like city models, or visiting in person.
+  usage_reason: 推断：若漫游体验足够流畅，用户可在浏览器中连续走过街区，减少在平面地图与视频之间切换的负担；但 AI 作用与交付未明，尚不能判断用户为何选择它而非街景地图。
+  usage_reason_en: 'Inference: if roaming is smooth enough, users can walk continuously through blocks
+    in a browser, reducing switching between flat maps and videos; however, AI''s role and deliverable
+    are unclear, so why users would choose it over street-view maps cannot yet be judged.'

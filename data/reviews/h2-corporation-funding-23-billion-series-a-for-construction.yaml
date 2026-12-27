@@ -1,0 +1,42 @@
+- id: req-initial-h2-corporation-funding-23-billion-series-a-for-construction-2026-12-27
+  project_slug: h2-corporation-funding-23-billion-series-a-for-construction
+  level: initial
+  reviewed_at: '2026-12-27T01:31:37Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决建筑项目施工前图纸、工程量与预算核对的需求，漏项和变更会造成返工与超支，旧流程依赖人工比对。
+    evidence_ids:
+    - ev-dbe56d829cb346b9
+  - gate: consensus
+    status: insufficient
+    reason: 仅有融资报道，没有客户采用、用户反馈或重复使用证据，无法判断行业共识。
+    evidence_ids:
+    - ev-dbe56d829cb346b9
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、买方和收费方式；建筑企业或项目方可能付费，但这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-dbe56d829cb346b9
+  - gate: truth
+    status: insufficient
+    reason: 未披露产品如何读取图纸、核对工程量及人工确认边界，交付确定性无法核验。
+    evidence_ids:
+    - ev-dbe56d829cb346b9
+  next_validation: 收集 H2 Corporation 官方产品页或客户案例，核验其建筑 AI 的具体输入、交付物与人工确认流程。
+  market: ''
+  job: 建筑项目团队在施工前处理图纸、工程量清单和预算，核对成本与进度，避免漏项和超支。
+  job_en: Construction project teams process drawings, bills of quantities and budgets before construction
+    to check cost and schedule and avoid omissions and overruns.
+  pain: 图纸与工程量核对依赖人工逐项比对，漏项和变更容易造成返工与超支。
+  pain_en: Drawing and quantity checks rely on manual item-by-item comparison, and omissions or changes
+    easily cause rework and overruns.
+  current_alternative: 造价工程师和项目团队用表格、图纸人工核对，或外包给造价咨询公司。
+  current_alternative_en: Cost engineers and project teams check tables and drawings manually, or outsource
+    to cost consulting firms.
+  usage_reason: 推断：若 AI 能直接读取图纸与清单并标出差异，可减少人工逐项比对和复核的步骤，因此施工前需要快速审核预算的团队会尝试；产品实际能力尚未核验。
+  usage_reason_en: 'Inference: if AI can read drawings and bills directly and flag discrepancies, it reduces
+    manual item-by-item comparison and review, so teams needing fast pre-construction budget checks would
+    try it; actual capability is unverified.'

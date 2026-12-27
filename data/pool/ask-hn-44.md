@@ -21,7 +21,7 @@ canonical_url: https://news.ycombinator.com/item?id=51053043
 summary: How to use left over tokens of LLM subscriptions
 first_seen: '2026-12-27T01:30:38Z'
 last_seen: '2026-12-27T01:30:38Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

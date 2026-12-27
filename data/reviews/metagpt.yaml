@@ -1,0 +1,44 @@
+- id: req-initial-metagpt-2026-12-27
+  project_slug: metagpt
+  level: initial
+  reviewed_at: '2026-12-27T01:31:09Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它解决一句话需求转为设计文档和代码初稿的需求，但公开材料未说明生成质量、人工确认边界或旧流程中的哪一步负担，价值结构尚不完整。
+    evidence_ids:
+    - ev-7a904dcca5bf4363
+  - gate: consensus
+    status: insufficient
+    reason: 仅有仓库星标和项目介绍，没有用户反馈、客户案例或持续采用证据；星标只说明关注度，不能证明团队已将其留在工作流。
+    evidence_ids:
+    - ev-7a904dcca5bf4363
+  - gate: model
+    status: insufficient
+    reason: 开源框架可能通过团队部署、支持服务或托管版本收费，但公开材料未给出定价、买方或付费路径；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-7a904dcca5bf4363
+  - gate: truth
+    status: insufficient
+    reason: 公开材料未说明生成代码的测试与核验方式、人工确认边界或安全措施，无法核验其是否贴近软件开发的第一性目标。
+    evidence_ids:
+    - ev-7a904dcca5bf4363
+  next_validation: 收集 MetaGPT 仓库 README、发布说明或 issue 讨论，核验其生成流程、输出核验方式与人工确认边界。
+  market: ''
+  job: 软件开发团队在收到一句话需求后，需要将其整理为设计文档和代码时，使用角色化智能体协作完成初稿。
+  job_en: Software development teams receiving a one-line requirement use role-based agents to collaborate
+    on a first draft of design documents and code.
+  pain: 一句话需求到设计文档和代码之间需要拆解、分工与反复沟通；但公开材料没有说明 MetaGPT 具体减少了哪一步负担或改善了哪项可核对结果。
+  pain_en: Turning a one-line requirement into design documents and code requires breakdown, division
+    of work, and repeated communication; however, the public material does not specify which step MetaGPT
+    reduces or which verifiable result it improves.
+  current_alternative: 由产品经理、架构师和开发者手工拆解需求、编写设计文档和代码，或使用通用编程助手逐段生成。
+  current_alternative_en: Product managers, architects, and developers manually break down requirements
+    and write design documents and code, or use general coding assistants to generate sections.
+  usage_reason: 推断：希望从一句话需求快速得到设计文档和代码初稿的团队可能选择它；但公开材料未说明生成质量、人工确认流程或相较旧做法的具体改进，无法确认选择理由。
+  usage_reason_en: 'Inference: teams seeking a quick design-document and code draft from a one-line requirement
+    may choose it; however, the public material does not describe output quality, the human-confirmation
+    process, or specific improvements over existing practice, so the reason for choosing it cannot be
+    confirmed.'

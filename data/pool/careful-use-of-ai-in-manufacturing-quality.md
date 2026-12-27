@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMijAFBVV95cUxPRVktVm9Rb2pZ
 summary: Careful Use of AI in Manufacturing Quality Quality Magazine
 first_seen: '2026-09-09T04:00:00Z'
 last_seen: '2026-09-10T05:14:03Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

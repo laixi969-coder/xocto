@@ -21,7 +21,7 @@ canonical_url: https://muv.io/hammer
 summary: De-stress by breaking glassware
 first_seen: '2026-12-27T01:30:38Z'
 last_seen: '2026-12-27T01:30:38Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

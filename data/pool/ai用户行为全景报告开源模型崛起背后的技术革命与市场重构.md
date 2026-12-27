@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KX19rSVdETlYt
 summary: AI用户行为全景报告：开源模型崛起背后的技术革命与市场重构 Baidu AI Cloud
 first_seen: '2026-12-27T01:31:37Z'
 last_seen: '2026-12-27T01:31:37Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

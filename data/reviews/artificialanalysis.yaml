@@ -182,3 +182,43 @@
     the tool lets developers generate comparable quality and cost-per-task results from their own task
     samples, removing the step of building evaluation scripts and tallying costs, so teams deciding among
     multiple models for deployment would choose it.'
+- id: req-initial-artificialanalysis-2026-12-27
+  project_slug: artificialanalysis
+  level: initial
+  reviewed_at: '2026-12-27T01:30:38Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决团队用自有业务样本判断模型是否适配的需求，公开榜单无法覆盖私有任务，痛点具体。
+    evidence_ids:
+    - ev-a7df700c7592a55f
+  - gate: consensus
+    status: insufficient
+    reason: 社区讨论热度较高，但未提供客户案例或团队持续使用评测结果的证据。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与付费方式，买方可能是企业评测团队，但收入路径尚未核验。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 自定义基准的输入格式、评分口径和人工复核边界未在材料中说明，交付确定性待核验。
+    evidence_ids:
+    - ev-a7df700c7592a55f
+  next_validation: 收集 Artificial Analysis Optima 的官方产品页或文档，核验自定义基准的输入格式、评分口径与定价方式。
+  market: ''
+  job: AI 应用团队在选型或上线前，用自有业务样本搭建评测集，比较候选模型并决定采用哪一个。
+  job_en: AI application teams build evaluation sets from their own business samples to compare candidate
+    models and decide which to adopt before selection or launch.
+  pain: 公开榜单的分数无法反映团队自己的任务、数据分布和失败模式，团队只能靠零散试用或手工整理样例来判断模型是否可用。
+  pain_en: Public leaderboard scores do not reflect a team's own tasks, data distribution and failure
+    modes, so teams rely on ad hoc trials or manually assembled examples to judge whether a model is usable.
+  current_alternative: 查阅公开榜单、在聊天界面里手动试几个样例，或由工程师临时写脚本跑一批测试。
+  current_alternative_en: Checking public leaderboards, manually trying a few examples in chat interfaces,
+    or having engineers write ad hoc scripts to run a batch of tests.
+  usage_reason: 推断：相比手工试样例，Optima 让团队直接用自己的用例生成基准并横向比较候选模型，减少整理样例和逐项记录结果的步骤，因此需要在上线前做模型选型的团队会尝试它。
+  usage_reason_en: 'Inference: compared with manual sample testing, Optima lets teams generate benchmarks
+    from their own use cases and compare candidate models side by side, reducing the steps of assembling
+    examples and recording results item by item, so teams doing pre-launch model selection would try it.'

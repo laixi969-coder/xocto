@@ -1,0 +1,42 @@
+- id: req-initial-terppilot-2026-12-27
+  project_slug: terppilot
+  level: initial
+  reviewed_at: '2026-12-27T01:31:09Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决免手操作时跨应用执行指令的需求，旧替代只能打字或请人代操作，结构上成立。
+    evidence_ids:
+    - ev-7a33ea73bb1db18c
+  - gate: consensus
+    status: insufficient
+    reason: 约 595 个星标与 78 个分叉只反映关注度，缺少用户反馈说明是否持续使用。
+    evidence_ids:
+    - ev-7a33ea73bb1db18c
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径，买方与收费方式不明，这是判断而非事实。
+    evidence_ids:
+    - ev-7a33ea73bb1db18c
+  - gate: truth
+    status: insufficient
+    reason: 未披露语音识别准确率、支持的应用范围与误操作防护，交付确定性无法核对。
+    evidence_ids:
+    - ev-7a33ea73bb1db18c
+  next_validation: 收集该开源仓库的 issue 与讨论，查看用户报告的语音识别准确率、支持的应用范围与误操作情况。
+  market: ''
+  job: Windows 桌面用户在不方便使用键鼠时，需要通过语音指令打开并操作已安装的应用来完成日常任务。
+  job_en: Windows desktop users who cannot easily use keyboard and mouse need to open and operate installed
+    applications by voice to complete everyday tasks.
+  pain: 手被占用或行动不便时，切换窗口、点击菜单、输入文字都要靠键鼠，操作中断且费力。
+  pain_en: When hands are occupied or mobility is limited, switching windows, clicking menus, and typing
+    all require keyboard and mouse, interrupting work and costing effort.
+  current_alternative: 使用系统自带语音输入或语音控制，或请他人代操作，多数只能完成文字输入而无法跨应用执行动作。
+  current_alternative_en: Using built-in voice typing or voice control, or asking someone else to operate
+    the machine; most only handle text input and cannot act across applications.
+  usage_reason: 推断：相较系统语音输入只能打字，它把语音指令直接转成对已安装应用的调用，省去用户手动切换窗口和点击菜单的步骤，因此行动不便或双手被占用的用户会在免手操作场景选择它。
+  usage_reason_en: 'Inference: compared with built-in voice typing that only enters text, it turns spoken
+    commands directly into calls on installed applications, removing manual window switching and menu
+    clicking, so users with limited mobility or occupied hands would choose it for hands-free operation.'

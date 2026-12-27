@@ -22,7 +22,7 @@ summary: For developers who want a local AI coding agent, Devika runs on Windows
   tasks into steps it plans, writes, and executes on your machine.
 first_seen: '2026-12-27T01:31:09Z'
 last_seen: '2026-12-27T01:31:09Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

@@ -1,6 +1,6 @@
 ---
 slug: strong-by-form-raises-58m-to-take-on-concrete-with-less-wood
-name: Strong by Form raises €5.8M to take on concrete with less wood
+name: Strong by Form
 builder: ''
 category: ''
 summary_zh: ''
@@ -22,7 +22,7 @@ summary: Strong by Form, a deeptech company reimagining wood as a high-performan
   €5.8 million Series A round.  Founded in Chile, Strong by Form is headquartered in Madrid and also operat...
 first_seen: '2026-09-09T04:00:00Z'
 last_seen: '2026-09-10T05:13:56Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:
@@ -33,7 +33,7 @@ sightings:
   kind: news
 ---
 
-# Strong by Form raises €5.8M to take on concrete with less wood
+# Strong by Form
 
 Strong by Form, a deeptech company reimagining wood as a high-performance material, has raised €5.8 million Series A round.  Founded in Chile, Strong by Form is headquartered in Madrid and also operat...
 

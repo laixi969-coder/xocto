@@ -1,0 +1,42 @@
+- id: req-initial-outmarket-grows-revenue-10x-in-2026-raises-more-than-50-mill-2026-12-27
+  project_slug: outmarket-grows-revenue-10x-in-2026-raises-more-than-50-mill
+  level: initial
+  reviewed_at: '2026-12-27T01:31:37Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决营销团队投放前配置与素材制作、上线后效果核对的需求，人工反复调整会造成预算浪费。
+    evidence_ids:
+    - ev-f9ead916f9ad7a38
+  - gate: consensus
+    status: insufficient
+    reason: 仅有收入增长与融资报道，没有客户案例或用户反馈，无法判断持续采用。
+    evidence_ids:
+    - ev-f9ead916f9ad7a38
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与收费方式；品牌方或营销团队可能付费，但这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-f9ead916f9ad7a38
+  - gate: truth
+    status: insufficient
+    reason: 未披露 AI 具体接收什么、执行什么动作及人工确认边界，交付确定性无法核验。
+    evidence_ids:
+    - ev-f9ead916f9ad7a38
+  next_validation: 收集 Outmarket 官方产品页或客户案例，核验其 AI 投放流程的输入、交付物与人工确认环节。
+  market: ''
+  job: 营销团队在投放前处理受众数据与活动素材，生成并优化投放方案，上线后核对效果并调整预算。
+  job_en: Marketing teams process audience data and campaign assets before launch to generate and optimize
+    campaign plans, then check performance and adjust budgets.
+  pain: 投放配置与素材制作依赖人工反复调整，效果核对滞后，预算容易浪费。
+  pain_en: Campaign setup and asset production rely on repeated manual adjustment, performance checks
+    lag, and budgets are easily wasted.
+  current_alternative: 营销团队用广告平台后台、表格和人工经验配置投放，或外包给代理公司。
+  current_alternative_en: Marketing teams configure campaigns in ad platform dashboards, spreadsheets
+    and manual experience, or outsource to agencies.
+  usage_reason: 推断：若 AI 能直接读取受众数据与素材并生成投放方案，可减少人工配置和反复调整的步骤，因此需要快速上线并控制预算的营销团队会尝试；产品实际能力尚未核验。
+  usage_reason_en: 'Inference: if AI can read audience data and assets directly and generate campaign
+    plans, it reduces manual setup and repeated adjustment, so marketing teams needing fast launch and
+    budget control would try it; actual capability is unverified.'

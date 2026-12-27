@@ -22,7 +22,7 @@ summary: AI could transform Canadian startups in 2027, but six financial warning
   survival Digital Journal
 first_seen: '2026-12-27T01:31:37Z'
 last_seen: '2026-12-27T01:31:37Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

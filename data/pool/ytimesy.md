@@ -21,7 +21,7 @@ canonical_url: https://ytimesy.com/blog/bash-only
 summary: Bash is the only tool a coding agent needs
 first_seen: '2026-12-26T02:21:03Z'
 last_seen: '2026-12-27T01:30:38Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

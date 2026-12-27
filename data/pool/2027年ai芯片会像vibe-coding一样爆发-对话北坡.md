@@ -21,7 +21,7 @@ canonical_url: https://qbitai.com/2026/12/519644.html
 summary: 探讨AI在芯片设计全链路的应用、数据壁垒及行业竞争格局。
 first_seen: '2026-12-27T01:31:31Z'
 last_seen: '2026-12-27T01:31:31Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

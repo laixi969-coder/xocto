@@ -1,0 +1,46 @@
+- id: req-initial-autogen-2026-12-27
+  project_slug: autogen
+  level: initial
+  reviewed_at: '2026-12-27T01:31:09Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多智能体流程靠手写胶水代码拼接、改动需同步多处的痛点，工作流图加自动执行的结构能还原旧流程，属工作流推理。
+    evidence_ids:
+    - ev-4a73d34282a1e670
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 408 星，无用户评价、案例或重复使用证据，无法判断开发者是否已把它留在工作流中。
+    evidence_ids:
+    - ev-4a73d34282a1e670
+  - gate: model
+    status: insufficient
+    reason: 开源项目，未披露定价、赞助或商业交付路径；与微软同名项目的关系也未说明，买方与收费方式不明。
+    evidence_ids:
+    - ev-4a73d34282a1e670
+  - gate: truth
+    status: insufficient
+    reason: 自动执行生成代码的安全边界、沙箱与人工确认环节未在材料中说明，交付确定性无法核对。
+    evidence_ids:
+    - ev-4a73d34282a1e670
+  next_validation: 收集该仓库的 README 与 issue/discussion，确认其与微软 AutoGen 的关系、执行沙箱与人工确认机制，以及是否有真实用户报告使用。
+  market: ''
+  job: Windows 上的开发者在需要把多个模型调用串成可复用流程时，用 autogen 编排智能体对话与工作流图，并让生成的代码自动执行，交付一个可运行的多智能体流程。
+  job_en: Developers on Windows who need to chain multiple model calls into a reusable flow use autogen
+    to orchestrate agent conversations and workflow graphs and let generated code execute automatically,
+    delivering a runnable multi-agent flow.
+  pain: 多智能体流程目前多靠手写胶水代码和脚本拼接，状态传递、重试与执行环境都要自己搭，改一次流程就要改多处代码。
+  pain_en: Multi-agent flows are mostly stitched together with hand-written glue code and scripts; state
+    passing, retries, and execution environments must be built by hand, and changing a flow means editing
+    code in many places.
+  current_alternative: 开发者自己写 Python 脚本调用模型 API，或用 LangChain 等框架手工拼装流程，再在本地手动运行。
+  current_alternative_en: Developers write Python scripts calling model APIs themselves, or hand-assemble
+    flows with frameworks such as LangChain, then run them locally by hand.
+  usage_reason: 推断：相较手写脚本，autogen 把对话框架和工作流图作为配置对象，并直接执行生成的代码，减少把流程改动同步到多处脚本的负担；需要频繁调整多智能体流程的 Windows
+    开发者会因此选择它。
+  usage_reason_en: 'Inference: compared with hand-written scripts, autogen treats conversation frameworks
+    and workflow graphs as configuration objects and directly executes generated code, reducing the burden
+    of syncing flow changes across multiple scripts; Windows developers who frequently adjust multi-agent
+    flows would choose it for this reason.'

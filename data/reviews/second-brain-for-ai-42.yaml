@@ -1,0 +1,42 @@
+- id: req-initial-second-brain-for-ai-42-2026-12-27
+  project_slug: second-brain-for-ai-42
+  level: initial
+  reviewed_at: '2026-12-27T01:30:38Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决跨工具切换时上下文丢失、需要重新解释的问题，旧做法是手动复制粘贴或重述，属于工作流推理。
+    evidence_ids:
+    - ev-6551bd88c3e1efcf
+  - gate: consensus
+    status: insufficient
+    reason: 仅有发布说明，没有用户反馈、采用或持续使用证据，无法判断是否形成共识。
+    evidence_ids:
+    - ev-6551bd88c3e1efcf
+  - gate: model
+    status: insufficient
+    reason: 开源项目，付费路径未披露；可能靠托管或团队版收费，这是判断而非事实。
+    evidence_ids:
+    - ev-6551bd88c3e1efcf
+  - gate: truth
+    status: insufficient
+    reason: 记忆如何写入、检索和同步，以及是否真的跨三个工具生效，材料均未说明，交付确定性未核验。
+    evidence_ids:
+    - ev-6551bd88c3e1efcf
+  next_validation: 该开源仓库的 README 与 issue 讨论，确认记忆写入、检索和跨 Claude、ChatGPT、Cursor 同步的实际机制与用户反馈。
+  market: ''
+  job: 同时使用 Claude、ChatGPT 和 Cursor 的个人用户，在切换工具继续同一项目时，需要把此前对话中的背景和决定带过去，避免重新解释上下文。
+  job_en: Individual users who work across Claude, ChatGPT and Cursor need to carry prior context and
+    decisions into the next tool when continuing the same project, avoiding re-explaining background.
+  pain: 每个工具各自保存对话，换工具就要重新粘贴背景、重述决定，重复劳动且容易遗漏。
+  pain_en: Each tool keeps its own conversation history, so switching means re-pasting background and
+    restating decisions, which is repetitive and error-prone.
+  current_alternative: 手动复制粘贴历史对话、维护一份笔记或文档，或干脆在新工具里从头说明。
+  current_alternative_en: Manually copying past conversations, keeping a notes file or document, or simply
+    re-explaining from scratch in the new tool.
+  usage_reason: 推断：若这套记忆能自动把此前对话中的背景带入下一个工具，用户就省去手动复制和重述这一步，因此跨工具连续做同一项目的人会尝试它；实际写入与检索效果尚无公开证据。
+  usage_reason_en: 'Inference: if this memory automatically carries prior context into the next tool,
+    users skip manual copying and restating, so people continuing one project across tools would try it;
+    actual write and retrieval quality has no public evidence yet.'

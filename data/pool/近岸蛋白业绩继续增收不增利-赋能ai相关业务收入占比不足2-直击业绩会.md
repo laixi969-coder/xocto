@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMieEFVX3lxTE5SczdtdkF2OFlu
 summary: 近岸蛋白业绩继续增收不增利 赋能AI相关业务收入占比不足2% |直击业绩会 新浪财经
 first_seen: '2026-11-28T03:55:57Z'
 last_seen: '2026-12-27T01:31:37Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

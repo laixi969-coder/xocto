@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJVVhIRG1MNGJY
 summary: AI大模型应用市场格局分析：用户规模、付费模式与差异化竞争 Baidu AI Cloud
 first_seen: '2026-12-27T01:31:37Z'
 last_seen: '2026-12-27T01:31:37Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

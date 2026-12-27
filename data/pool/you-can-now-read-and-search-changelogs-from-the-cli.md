@@ -1,6 +1,6 @@
 ---
 slug: you-can-now-read-and-search-changelogs-from-the-cli
-name: You can now read and search changelogs from the CLI
+name: Vercel CLI
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://vercel.com/changelog/you-can-now-read-and-search-changelo
 summary: ''
 first_seen: '2026-09-09T00:00:00Z'
 last_seen: '2026-09-10T05:13:54Z'
-status: pending_filter
+status: rejected
 sources:
 - officialfeeds
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# You can now read and search changelogs from the CLI
+# Vercel CLI
 
 _（源没给简介）_
 

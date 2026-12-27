@@ -1,0 +1,42 @@
+- id: req-initial-google-stitch-skills-2026-12-27
+  project_slug: google-stitch-skills
+  level: initial
+  reviewed_at: '2026-12-27T01:30:38Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决在编码流程中快速获得界面设计稿的需求，痛点在于设计与编码之间的交接。
+    evidence_ids:
+    - ev-a8d622cf3dc426de
+  - gate: consensus
+    status: insufficient
+    reason: 仅有发布描述，没有用户评价、采用规模或重复使用证据。
+    evidence_ids:
+    - ev-a8d622cf3dc426de
+  - gate: model
+    status: insufficient
+    reason: 公开材料未说明定价、付费方或收入路径。
+    evidence_ids:
+    - ev-a8d622cf3dc426de
+  - gate: truth
+    status: insufficient
+    reason: 调用方式、交付格式和是否开源均未在材料中说明。
+    evidence_ids:
+    - ev-a8d622cf3dc426de
+  next_validation: 收集 Google Stitch Skills 的官方文档或代码仓库，确认调用方式、交付格式与开源许可。
+  market: ''
+  job: 产品经理或前端开发在编码代理中描述界面需求时，由代理调用 Stitch 生成界面设计稿，再交给开发实现。
+  job_en: Product managers or front-end developers describing interface needs to a coding agent have it
+    call Stitch to generate UI designs before implementation.
+  pain: 界面设计稿与编码流程分离，需求到设计再到实现需要多次交接。
+  pain_en: UI design is separated from the coding workflow, requiring multiple handoffs from requirements
+    to design to implementation.
+  current_alternative: 设计师手工出稿、独立设计工具或直接在代码中手写界面。
+  current_alternative_en: Designers producing mockups manually, standalone design tools or hand-coding
+    interfaces directly.
+  usage_reason: 推断：代理在编码流程中直接调用 Stitch 生成设计稿，省去在设计与编码工具间切换和交接的步骤，因此需要快速出界面稿的开发团队可能选择它；实际效果尚无公开证据。
+  usage_reason_en: 'Inference: The agent calls Stitch within the coding workflow to generate designs,
+    removing switching and handoffs between design and coding tools, so teams needing quick UI drafts
+    may choose it; actual results lack public evidence.'

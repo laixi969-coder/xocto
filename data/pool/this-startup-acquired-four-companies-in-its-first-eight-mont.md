@@ -21,7 +21,7 @@ canonical_url: https://sifted.eu/articles/limetax-pre-seed-fundraise
 summary: ''
 first_seen: '2026-09-09T05:00:00Z'
 last_seen: '2026-09-10T05:13:56Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

@@ -1,0 +1,42 @@
+- id: req-initial-savrion-2026-12-27
+  project_slug: savrion
+  level: initial
+  reviewed_at: '2026-12-27T01:31:09Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多编码代理分散运行时的切换与对照负担，旧流程是分别开终端再手工比较；结构上成立，但未披露具体审查动作。
+    evidence_ids:
+    - ev-60676bb0ff09ee6b
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标和分叉只说明关注度，不能证明开发者已持续并排使用多个代理。
+    evidence_ids:
+    - ev-60676bb0ff09ee6b
+  - gate: model
+    status: insufficient
+    reason: 项目免费开源，候选未披露付费路径；可能依赖企业支持或托管服务，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-60676bb0ff09ee6b
+  - gate: truth
+    status: insufficient
+    reason: 并排运行贴近多代理任务，但候选未说明各代理的隔离、权限、失败处理和结果确认机制。
+    evidence_ids:
+    - ev-60676bb0ff09ee6b
+  next_validation: 收集 savrion 官方文档或仓库 issue 中关于多代理隔离、权限和结果确认流程的公开说明。
+  market: ''
+  job: 开发者在同一桌面处理多个编码代理任务时，并排查看 Claude Code、Codex 等代理的输出，再比较并决定采用哪项改动。
+  job_en: Developers handling multiple coding-agent tasks in one desktop compare outputs from Claude Code,
+    Codex, and other agents side by side before deciding which changes to adopt.
+  pain: 多个代理分散在不同窗口或终端中，开发者需要反复切换并手工对照输出，容易漏看差异。
+  pain_en: Agents spread across windows or terminals force repeated switching and manual output comparison,
+    making differences easy to miss.
+  current_alternative: 开发者分别打开多个终端或窗口运行代理，再手工复制、对照和选择结果。
+  current_alternative_en: Developers open separate terminals or windows for each agent, then manually
+    copy, compare, and select results.
+  usage_reason: 推断：相较在多个终端间切换并手工对照，savrion 把多个代理输出放在同一桌面并排展示，减少窗口切换和结果搬运；同时使用多个编码代理的开发者会在比较改动时选择它。
+  usage_reason_en: 'Inference: compared with switching among terminals and comparing manually, savrion
+    places multiple agent outputs side by side in one desktop, reducing window switching and result transfer;
+    developers using several coding agents would choose it when comparing changes.'

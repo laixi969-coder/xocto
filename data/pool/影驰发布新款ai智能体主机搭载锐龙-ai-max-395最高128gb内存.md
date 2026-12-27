@@ -1,6 +1,6 @@
 ---
 slug: 影驰发布新款ai智能体主机搭载锐龙-ai-max-395最高128gb内存
-name: 影驰发布新款AI智能体主机：搭载锐龙 AI Max+ 395、最高128GB内存
+name: 影驰 AI 智能体主机
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiWEFVX3lxTE9mSUxtWk1tNDB0
 summary: 影驰发布新款AI智能体主机：搭载锐龙 AI Max+ 395、最高128GB内存 驱动之家
 first_seen: '2026-12-27T01:31:37Z'
 last_seen: '2026-12-27T01:31:37Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# 影驰发布新款AI智能体主机：搭载锐龙 AI Max+ 395、最高128GB内存
+# 影驰 AI 智能体主机
 
 影驰发布新款AI智能体主机：搭载锐龙 AI Max+ 395、最高128GB内存 驱动之家
 

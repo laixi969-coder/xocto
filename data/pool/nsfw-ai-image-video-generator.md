@@ -23,7 +23,7 @@ summary: '2026 reviews and comparisons of AI companions, NSFW chat, and AI image
   right service. Full guides: https://aicompaniondesk.com/'
 first_seen: '2026-12-27T01:31:09Z'
 last_seen: '2026-12-27T01:31:09Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

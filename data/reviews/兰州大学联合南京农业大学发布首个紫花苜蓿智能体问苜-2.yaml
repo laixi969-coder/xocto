@@ -1,0 +1,41 @@
+- id: req-initial-兰州大学联合南京农业大学发布首个紫花苜蓿智能体问苜-2-2026-12-27
+  project_slug: 兰州大学联合南京农业大学发布首个紫花苜蓿智能体问苜-2
+  level: initial
+  reviewed_at: '2026-12-27T01:31:37Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决苜蓿种植户遇到病虫害、栽培问题时缺少针对性答案的痛点，旧做法是查手册或问农技站，结构上成立。
+    evidence_ids:
+    - ev-79c2dce971b0518b
+  - gate: consensus
+    status: insufficient
+    reason: 仅有高校发布报道，未见种植户使用反馈或采用规模，场景是否被接受尚不清楚。
+    evidence_ids:
+    - ev-79c2dce971b0518b
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、付费方或服务方式，高校项目可能面向公益推广，商业模式不明。
+    evidence_ids:
+    - ev-79c2dce971b0518b
+  - gate: truth
+    status: insufficient
+    reason: 未说明回答依据的数据来源与准确性边界，农业建议出错代价高，交付确定性待核验。
+    evidence_ids:
+    - ev-79c2dce971b0518b
+  next_validation: 查找“问苜”官方介绍页或高校新闻稿，确认其知识来源、使用方式与是否公开提供服务。
+  market: ''
+  job: 苜蓿种植户或农技人员在田间遇到病虫害、栽培或品种问题时，向智能体提问并获取种植建议。
+  job_en: Alfalfa growers or agronomists ask the agent about pests, cultivation or varieties when issues
+    arise in the field.
+  pain: 苜蓿种植问题分散在教材、农技站和零散经验中，种植户遇到具体问题时难以快速找到针对性答案。
+  pain_en: Alfalfa growing knowledge is scattered across textbooks, extension stations and informal experience,
+    so growers struggle to find targeted answers quickly.
+  current_alternative: 查阅农技手册、咨询当地农技站或向有经验的种植户请教。
+  current_alternative_en: Consulting agronomy manuals, local extension stations or experienced growers.
+  usage_reason: 推断：相比翻手册或等人回复，智能体可针对具体问题即时给出建议，减少查找与等待；但回答是否可靠、是否被种植户重复使用尚无公开证据。
+  usage_reason_en: 'Inference: compared with manuals or waiting for replies, the agent can answer specific
+    questions instantly, cutting search and waiting; reliability and repeat use by growers lack public
+    evidence.'

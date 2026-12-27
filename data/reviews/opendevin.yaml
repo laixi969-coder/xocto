@@ -1,0 +1,42 @@
+- id: req-initial-opendevin-2026-12-27
+  project_slug: opendevin
+  level: initial
+  reviewed_at: '2026-12-27T01:31:09Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决开发者在终端中串联多步编码任务的负担，沙箱执行回应安全顾虑；结构上成立，但具体任务类型与交付未披露。
+    evidence_ids:
+    - ev-199f279809e94f00
+  - gate: consensus
+    status: insufficient
+    reason: 408 星属于关注度信号，不能证明持续采用；缺少用户反馈或客户案例。
+    evidence_ids:
+    - ev-199f279809e94f00
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露付费路径或商业主体，钱可能来自企业支持或托管服务，这是判断而非事实。
+    evidence_ids:
+    - ev-199f279809e94f00
+  - gate: truth
+    status: insufficient
+    reason: 沙箱执行是明确承诺，但未说明人工确认边界与失败处理，交付确定性仍待核验。
+    evidence_ids:
+    - ev-199f279809e94f00
+  next_validation: 收集 opendevin 仓库的 issue、讨论或发布说明，确认实际使用反馈、任务类型与人工确认边界。
+  market: ''
+  job: 开发者在终端中处理多步编码任务时，把任务交给代理，由其在沙箱内执行代码并返回结果。
+  job_en: When handling multi-step coding tasks in the terminal, developers hand the task to an agent
+    that executes code in a sandbox and returns results.
+  pain: 多步编码任务需要反复切换文件、运行命令和检查结果，手工串联步骤负担重；沙箱执行也关系到安全。
+  pain_en: Multi-step coding tasks require repeated switching among files, running commands, and checking
+    results, making manual chaining burdensome; sandboxed execution also matters for safety.
+  current_alternative: 开发者手工在终端执行命令，或使用 IDE 内的代码补全与单步助手。
+  current_alternative_en: Developers manually run commands in the terminal or use in-IDE code completion
+    and single-step assistants.
+  usage_reason: 推断：代理把多步任务在沙箱中连续执行，减少开发者逐步输入命令和切换工具的负担；需要终端内自动化且关注执行隔离的开发者会因此选择它。
+  usage_reason_en: 'Inference: the agent executes multi-step tasks continuously in a sandbox, reducing
+    the burden of entering commands step by step and switching tools; developers who need terminal automation
+    and care about execution isolation would choose it.'

@@ -23,7 +23,7 @@ summary: 10 Emerging AI Companies to Watch in 2027, From DeepSeek's $15 Billion 
   Paris Lab International Business Times Australia
 first_seen: '2026-12-27T01:31:37Z'
 last_seen: '2026-12-27T01:31:37Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

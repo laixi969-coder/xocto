@@ -21,7 +21,7 @@ canonical_url: https://sifted.eu/articles/dach-cee-the-data-behind-the-regions-f
 summary: ''
 first_seen: '2026-09-09T05:00:39Z'
 last_seen: '2026-09-10T05:13:56Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

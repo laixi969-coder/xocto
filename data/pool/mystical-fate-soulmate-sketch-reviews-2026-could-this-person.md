@@ -23,7 +23,7 @@ summary: 'Mystical Fate Soulmate Sketch Reviews 2026: Could This Personalized AI
   Experience You''ve Been Looking For? Newswire.com'
 first_seen: '2026-09-09T01:40:00Z'
 last_seen: '2026-09-10T05:14:03Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

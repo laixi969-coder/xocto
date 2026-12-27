@@ -1,0 +1,42 @@
+- id: req-initial-cloudnc-secures-20-million-to-accelerate-ai-driven-cnc-manuf-2026-12-27
+  project_slug: cloudnc-secures-20-million-to-accelerate-ai-driven-cnc-manuf
+  level: initial
+  reviewed_at: '2026-09-12T00:19:17Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决图纸到加工程序的转换需求，痛点是手工编程慢且依赖稀缺的熟练编程员，旧流程明确。
+    evidence_ids:
+    - ev-e52b5a0172848046
+  - gate: consensus
+    status: insufficient
+    reason: 仅有融资报道，未见客户采用、付费或持续使用的公开证据。
+    evidence_ids:
+    - ev-e52b5a0172848046
+  - gate: model
+    status: insufficient
+    reason: 融资报道未说明买方、定价或收费方式，商业模式无法判断。
+    evidence_ids:
+    - ev-e52b5a0172848046
+  - gate: truth
+    status: insufficient
+    reason: 未披露 AI 生成程序是否需人工复核、能否确定性交付，以及安全边界。
+    evidence_ids:
+    - ev-e52b5a0172848046
+  next_validation: 收集 CloudNC 官方产品页或客户案例，核验其 AI 从图纸到加工程序的具体输入、交付物与人工复核边界。
+  market: ''
+  job: CNC 加工厂工艺工程师在接到客户零件图纸后，需要把图纸转成可上机的加工程序并安排刀具与工时，以完成报价和排产。
+  job_en: CNC shop process engineers receive customer part drawings and must convert them into machine-ready
+    programs, tooling and cycle-time estimates for quoting and scheduling.
+  pain: 图纸到加工程序依赖资深编程员手工完成，报价和排产因此变慢，且熟练编程员稀缺。
+  pain_en: Converting drawings into machine programs relies on senior programmers working by hand, slowing
+    quoting and scheduling, and skilled programmers are scarce.
+  current_alternative: 由编程员使用 CAM 软件手工编程，或外包给外部编程服务。
+  current_alternative_en: Programmers write programs manually in CAM software, or the work is outsourced
+    to external programming services.
+  usage_reason: 推断：若 CloudNC 能直接从图纸生成可上机的程序与工时估算，加工厂可减少手工编程这一步，从而更快给出报价并排产；具体交付边界仍待核验。
+  usage_reason_en: 'Inference: if CloudNC can generate machine-ready programs and cycle-time estimates
+    directly from drawings, shops can skip manual programming and quote and schedule faster; the exact
+    delivery boundary remains to be verified.'

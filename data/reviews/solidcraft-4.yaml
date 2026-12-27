@@ -1,0 +1,43 @@
+- id: req-initial-solidcraft-4-2026-12-27
+  project_slug: solidcraft-4
+  level: initial
+  reviewed_at: '2026-12-27T01:30:38Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决零件改版时手工重建几何的负担，旧流程是桌面 CAD 手工建模或自写脚本，结构上成立。
+    evidence_ids:
+    - ev-7b5bb37329a1abb0
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品页一句定位，无用户评价、案例或采用数据，尚不能判断场景是否被接受。
+    evidence_ids:
+    - ev-7b5bb37329a1abb0
+  - gate: model
+    status: insufficient
+    reason: 开源项目，付费路径未披露；可能来自企业定制或托管服务，属推断。
+    evidence_ids:
+    - ev-7b5bb37329a1abb0
+  - gate: truth
+    status: insufficient
+    reason: 几何精度、导出格式与人工确认边界均未说明，交付确定性无法核对。
+    evidence_ids:
+    - ev-7b5bb37329a1abb0
+  next_validation: 收集 SolidCraft 仓库的 README 与 issue，核对支持的 CAD 输入输出格式、几何精度说明及用户反馈。
+  market: ''
+  job: 机械工程师或产品设计师在零件需要改版或打样时，把设计意图交给编码代理生成或调整 3D CAD 几何，再人工核对尺寸与装配。
+  job_en: Mechanical engineers or product designers hand design intent to a coding agent to generate or
+    adjust 3D CAD geometry when a part needs revision or prototyping, then manually verify dimensions
+    and fit.
+  pain: 传统 CAD 改版依赖手工点选建模，重复性参数调整耗时且易出错；让编码代理直接产出几何可减少手工重建步骤。
+  pain_en: Traditional CAD revision relies on manual point-and-click modeling; repetitive parametric changes
+    are slow and error-prone, and letting a coding agent produce geometry can cut manual rebuilding.
+  current_alternative: 工程师在桌面 CAD 软件中手工建模，或用脚本接口自行编写参数化脚本。
+  current_alternative_en: Engineers model by hand in desktop CAD software, or write parametric scripts
+    themselves against scripting APIs.
+  usage_reason: 推断：相较手工建模或自写脚本，它让编码代理直接接收设计意图并产出可检查的几何，减少从意图到模型之间的手工重建步骤，因此需要频繁改版的工程师会在改版环节选择它。
+  usage_reason_en: 'Inference: versus manual modeling or self-written scripts, it lets a coding agent
+    take design intent directly and produce inspectable geometry, cutting the manual rebuild between intent
+    and model, so engineers with frequent revisions would choose it at the revision step.'

@@ -1,0 +1,44 @@
+- id: req-initial-swe-agent-2026-12-27
+  project_slug: swe-agent
+  level: initial
+  reviewed_at: '2026-12-27T01:31:09Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 issue 积压时人工定位、修改、测试并提交补丁的重复劳动，旧流程明确，结构上成立。
+    evidence_ids:
+    - ev-c399000beb9d79de
+  - gate: consensus
+    status: insufficient
+    reason: 仅有约 413 个星标的关注度，缺少用户反馈或客户案例说明团队是否真的采用。
+    evidence_ids:
+    - ev-c399000beb9d79de
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价或付费路径，买方与收费方式不明，这是判断而非事实。
+    evidence_ids:
+    - ev-c399000beb9d79de
+  - gate: truth
+    status: insufficient
+    reason: 未披露测试通过率、合并率与人工评审返工情况，交付确定性尚无法核对。
+    evidence_ids:
+    - ev-c399000beb9d79de
+  next_validation: 收集该开源仓库的 issue 与讨论，查看维护者或用户报告的测试通过率、pull request 合并率与评审返工情况。
+  market: ''
+  job: 软件团队在收到缺陷报告或功能 issue 后，需要有人定位代码、修改并跑测试，最终提交可评审的 pull request。
+  job_en: Software teams receiving a bug report or feature issue need someone to locate the code, make
+    the change, run tests, and submit a reviewable pull request.
+  pain: 修复小缺陷需要开发者切换上下文、读代码、改代码、跑测试再写说明，重复且耗时，积压的 issue 常被拖延。
+  pain_en: Fixing small defects requires developers to switch context, read code, edit it, run tests,
+    and write a description; the work is repetitive and slow, and backlogged issues often stall.
+  current_alternative: 由开发者手工修复，或使用通用代码助手在编辑器里逐段生成补丁，再由人整理成 pull request。
+  current_alternative_en: Developers fix issues by hand, or use general coding assistants to generate
+    patches piece by piece in the editor, then assemble a pull request manually.
+  usage_reason: 推断：相较手工修复或逐段生成补丁，它把读 issue、改代码、跑测试、开 pull request 串成一次动作，省去开发者整理补丁与提交说明的步骤，因此积压 issue
+    多、人手紧的团队会在小缺陷场景选择它。
+  usage_reason_en: 'Inference: compared with manual fixes or piecemeal patch generation, it chains issue
+    reading, code editing, test runs, and pull request creation into one action, removing the step of
+    assembling patches and descriptions, so teams with issue backlogs and tight staffing would choose
+    it for small defects.'

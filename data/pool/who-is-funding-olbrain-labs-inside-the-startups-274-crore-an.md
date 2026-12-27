@@ -1,6 +1,6 @@
 ---
 slug: who-is-funding-olbrain-labs-inside-the-startups-274-crore-an
-name: Who Is Funding Olbrain Labs? Inside The Startup's ₹2.74 Crore Angel Raise
+name: Olbrain Labs
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMidEFVX3lxTFBQMjZpZDNtMHZW
 summary: Who Is Funding Olbrain Labs? Inside The Startup's ₹2.74 Crore Angel Raise Sahyadri Startups
 first_seen: '2026-12-27T01:31:37Z'
 last_seen: '2026-12-27T01:31:37Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# Who Is Funding Olbrain Labs? Inside The Startup's ₹2.74 Crore Angel Raise
+# Olbrain Labs
 
 Who Is Funding Olbrain Labs? Inside The Startup's ₹2.74 Crore Angel Raise Sahyadri Startups
 

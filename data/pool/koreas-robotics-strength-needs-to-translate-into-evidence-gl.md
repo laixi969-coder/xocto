@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMifEFVX3lxTFBEVlRkWDA4ajRZ
 summary: Korea’s Robotics Strength Needs to Translate Into Evidence Global Buyers Can Compare KoreaTechDesk
 first_seen: '2026-12-27T01:31:37Z'
 last_seen: '2026-12-27T01:31:37Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

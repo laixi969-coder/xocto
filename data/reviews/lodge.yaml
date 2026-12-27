@@ -1,0 +1,41 @@
+- id: req-initial-lodge-2026-12-27
+  project_slug: lodge
+  level: initial
+  reviewed_at: '2026-12-27T01:30:38Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图替代商业数据平台，但材料未说明旧流程、痛点强度与不采用的后果。
+    evidence_ids:
+    - ev-b35aa91b3dce1b92
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：价值关证据不足，且仅有少量社区关注，不能说明持续采用。
+    evidence_ids:
+    - ev-b35aa91b3dce1b92
+  - gate: model
+    status: insufficient
+    reason: 未进入：价值关证据不足，材料未说明买方与付费路径。
+    evidence_ids:
+    - ev-b35aa91b3dce1b92
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值关证据不足，材料未说明 AI 动作与交付是否确定发生。
+    evidence_ids:
+    - ev-b35aa91b3dce1b92
+  next_validation: 收集 Lodge 仓库 README 或文档中关于部署方式、AI 功能与交付结果的说明。
+  market: ''
+  job: 数据平台工程师在需要自建数据集成与分析平台时，部署并配置 Lodge 以替代商业数据平台。
+  job_en: Data platform engineers deploy and configure Lodge to replace a commercial data platform when
+    building their own data integration and analytics stack.
+  pain: 候选材料只说明它是 Palantir Foundry 的开源替代，未说明用户原来在哪一步受阻，也未说明不采用会失去什么。
+  pain_en: The candidate only says it is an open-source alternative to Palantir Foundry; it does not say
+    where users are blocked or what they lose without it.
+  current_alternative: 候选材料未列出旧做法；按定位推断，用户可能使用 Palantir Foundry 或其他商业数据平台，但这一点没有材料支持。
+  current_alternative_en: The candidate lists no prior practice; by positioning, users may use Palantir
+    Foundry or other commercial data platforms, but this is unsupported.
+  usage_reason: 材料未说明相较商业平台减少了哪一步负担，也未说明 AI 的具体动作，因此无法判断用户为何选择它。
+  usage_reason_en: The material does not explain which step is reduced versus commercial platforms or
+    what AI specifically does, so why users would choose it cannot be judged.

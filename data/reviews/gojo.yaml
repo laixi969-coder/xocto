@@ -1,0 +1,42 @@
+- id: req-initial-gojo-2026-12-27
+  project_slug: gojo
+  level: initial
+  reviewed_at: '2026-09-11T00:10:31Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决口述转文字并插入当前应用的需求，痛点在于打字慢、切换应用打断流程和云端隐私顾虑。
+    evidence_ids:
+    - ev-7af42a8d5470be06
+  - gate: consensus
+    status: insufficient
+    reason: 仅有产品发布描述，没有用户评价、采用规模或重复使用证据。
+    evidence_ids:
+    - ev-7af42a8d5470be06
+  - gate: model
+    status: insufficient
+    reason: 公开材料未说明定价、付费方或收入路径，订阅或按量收费只是推断。
+    evidence_ids:
+    - ev-7af42a8d5470be06
+  - gate: truth
+    status: insufficient
+    reason: 本地转写的准确率、隐私承诺和人工校对边界均未在材料中说明。
+    evidence_ids:
+    - ev-7af42a8d5470be06
+  next_validation: 收集 Gojo 官方定价页或产品文档，确认收费方式、本地转写准确率与隐私处理说明。
+  market: ''
+  job: Mac 用户在写邮件、记会议或输入长段文字时，需要把口述内容变成可直接插入当前应用的文字。
+  job_en: Mac users writing emails, taking meeting notes or entering long text need spoken content turned
+    into text inserted into the current app.
+  pain: 手动打字慢，切换独立听写应用会打断当前窗口，云端听写又带来隐私顾虑。
+  pain_en: Typing is slow, switching to a separate dictation app interrupts the current window, and cloud
+    dictation raises privacy concerns.
+  current_alternative: 系统自带听写、独立听写应用或云端语音转写服务。
+  current_alternative_en: Built-in system dictation, standalone dictation apps or cloud transcription
+    services.
+  usage_reason: 推断：Gojo 在刘海区域就地完成本地转写并插入当前应用，省去切换窗口和上传音频的步骤，因此注重隐私、频繁口述的 Mac 用户可能选择它；实际准确率与留存尚无公开证据。
+  usage_reason_en: 'Inference: Gojo transcribes locally in the notch and inserts text into the current
+    app, removing window switching and audio uploads, so privacy-conscious frequent dictators may choose
+    it; accuracy and retention lack public evidence.'

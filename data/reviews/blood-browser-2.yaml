@@ -1,0 +1,45 @@
+- id: req-initial-blood-browser-2-2026-12-27
+  project_slug: blood-browser-2
+  level: initial
+  reviewed_at: '2026-12-27T01:31:09Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决 AI 代理与自动化测试需要可编程浏览器执行层的需求，痛点在于重型运行时部署与多协议适配；结构上成立，但稳定性未核验。
+    evidence_ids:
+    - ev-d21f12dbb7ef08ba
+  - gate: consensus
+    status: insufficient
+    reason: 公开仓库约 2,124 星显示开发者关注，但缺少用户反馈、采用案例或重复使用证据，关注度不能证明持续采用。
+    evidence_ids:
+    - ev-d21f12dbb7ef08ba
+  - gate: model
+    status: insufficient
+    reason: 开源项目尚未披露付费路径或商业主体，可能依赖赞助或企业支持，这是判断而非已验证事实。
+    evidence_ids:
+    - ev-d21f12dbb7ef08ba
+  - gate: truth
+    status: insufficient
+    reason: 单文件宣称兼容多种协议，但缺少可复现实测与安全边界说明，交付确定性仍待核验。
+    evidence_ids:
+    - ev-d21f12dbb7ef08ba
+  next_validation: 收集该仓库的 issue、讨论与发布说明，核验渲染兼容性、稳定性及是否有企业采用或赞助记录。
+  market: ''
+  job: 开发者在为 AI 代理搭建网页抓取或自动化测试流程时，需要渲染页面、截图并接入浏览器控制接口，以完成数据采集或端到端验证任务。
+  job_en: Developers building web scraping or automated testing pipelines for AI agents need to render
+    pages, capture screenshots and connect browser control interfaces to complete data collection or end-to-end
+    verification tasks.
+  pain: 现有无头浏览器多依赖 Chromium 等重型运行时，部署体积大、启动慢，且把渲染、截图与多种自动化协议拼在一起需要额外适配。
+  pain_en: Existing headless browsers mostly depend on heavy runtimes such as Chromium, with large deployment
+    footprints and slow startup, and combining rendering, screenshots and multiple automation protocols
+    requires extra adaptation.
+  current_alternative: 开发者通常使用 Playwright、Puppeteer 或 Selenium 驱动 Chromium，再自行封装截图与 MCP 接入。
+  current_alternative_en: Developers typically drive Chromium through Playwright, Puppeteer or Selenium,
+    then wrap screenshots and MCP integration themselves.
+  usage_reason: 推断：若其单文件实现能稳定渲染并兼容现有协议，团队可省去安装重型浏览器运行时和逐层适配的步骤，在需要轻量部署或嵌入代理流程时选择它；目前缺少兼容性与稳定性实测。
+  usage_reason_en: 'Inference: if its single-file implementation renders reliably and stays compatible
+    with existing protocols, teams could skip installing a heavy browser runtime and adapting each layer,
+    choosing it when lightweight deployment or embedding in agent pipelines matters; compatibility and
+    stability tests are still missing.'

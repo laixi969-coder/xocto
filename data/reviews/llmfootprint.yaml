@@ -1,0 +1,41 @@
+- id: req-initial-llmfootprint-2026-12-27
+  project_slug: llmfootprint
+  level: initial
+  reviewed_at: '2026-09-10T05:13:24Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图估算 AI 使用的碳排放，但材料未说明旧核算流程、痛点强度与不估算的后果。
+    evidence_ids:
+    - ev-7b692ecfde7bb594
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：价值关证据不足，且仅有少量社区关注，不能说明持续采用。
+    evidence_ids:
+    - ev-7b692ecfde7bb594
+  - gate: model
+    status: insufficient
+    reason: 未进入：价值关证据不足，材料未说明买方与付费路径。
+    evidence_ids:
+    - ev-7b692ecfde7bb594
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值关证据不足，材料未说明估算依据与结果是否可核对。
+    evidence_ids:
+    - ev-7b692ecfde7bb594
+  next_validation: 收集 llmfootprint 官方页面中关于估算方法、输入数据与结果精度的说明。
+  market: ''
+  job: 企业可持续发展负责人在编制 AI 使用相关的碳排放披露材料时，估算模型调用的二氧化碳足迹。
+  job_en: Corporate sustainability leads estimate the CO2 footprint of model calls when preparing AI-related
+    carbon disclosure materials.
+  pain: 候选材料只说明可估算 AI 二氧化碳足迹，未说明企业当前如何核算、哪一步困难，也未说明不估算的后果。
+  pain_en: The candidate only says it estimates AI CO2 footprint; it does not describe how companies currently
+    account for it, where the difficulty lies, or the consequences of not estimating.
+  current_alternative: 候选材料未列出旧做法；按任务推断，企业可能使用通用碳核算表格或供应商数据，但这一点没有材料支持。
+  current_alternative_en: The candidate lists no prior practice; by task, companies may use generic carbon
+    spreadsheets or supplier data, but this is unsupported.
+  usage_reason: 材料未说明估算依据与结果精度，无法判断相较旧做法减少了哪一步负担，也无法判断哪类用户会因此选择它。
+  usage_reason_en: The material does not explain the estimation basis or accuracy, so it cannot show which
+    step is reduced versus prior practice or which users would choose it.

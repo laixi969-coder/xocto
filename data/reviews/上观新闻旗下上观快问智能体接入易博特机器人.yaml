@@ -1,0 +1,40 @@
+- id: req-initial-上观新闻旗下上观快问智能体接入易博特机器人-2026-12-27
+  project_slug: 上观新闻旗下上观快问智能体接入易博特机器人
+  level: initial
+  reviewed_at: '2026-12-27T01:31:37Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决新闻内容问答需求，但材料未说明具体痛点与不采用后果，价值结构无法还原。
+    evidence_ids:
+    - ev-dd380755497e5d72
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：价值关证据不足，且无采用或关注数据。
+    evidence_ids:
+    - ev-dd380755497e5d72
+  - gate: model
+    status: insufficient
+    reason: 未进入：价值关证据不足，买方与收费路径均未披露。
+    evidence_ids:
+    - ev-dd380755497e5d72
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值关证据不足，交付是否确定发生无法判断。
+    evidence_ids:
+    - ev-dd380755497e5d72
+  next_validation: 上观新闻或易博特机器人官方页面关于上观快问接入后的功能说明与使用场景描述。
+  market: ''
+  job: 新闻编辑或读者在查阅新闻线索时，向智能体提问并获取基于新闻内容的回答。
+  job_en: News editors or readers ask an agent questions about news leads and receive answers grounded
+    in news content.
+  pain: 材料未说明原有查阅或问答流程的具体痛点，也未说明不采用会失去什么。
+  pain_en: The material does not state the specific pain of the prior lookup or Q&A process, nor what
+    is lost without adoption.
+  current_alternative: 材料未提及现有替代方式，可能为站内搜索或人工查阅，属推断。
+  current_alternative_en: No current alternative is mentioned; in-site search or manual lookup is an inference.
+  usage_reason: 材料只显示接入机器人这一动作，未说明相较旧做法减少了哪一步负担，无法判断用户为何选择。
+  usage_reason_en: The material only shows the robot integration and does not explain which step burden
+    is reduced versus the old practice, so user choice cannot be judged.

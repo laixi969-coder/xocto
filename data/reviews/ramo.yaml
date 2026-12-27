@@ -1,0 +1,42 @@
+- id: req-initial-ramo-2026-12-27
+  project_slug: ramo
+  level: initial
+  reviewed_at: '2026-12-27T01:31:09Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决导图内容手工录入及跨工具搬运的问题，旧流程是手工编辑或复制到在线工具再整理；结构上成立，但智能体具体动作未披露。
+    evidence_ids:
+    - ev-02819943fdb8aa8e
+  - gate: consensus
+    status: insufficient
+    reason: 仓库星标和分叉只说明关注度，不能证明用户已把智能体导图流程留在日常工作中。
+    evidence_ids:
+    - ev-02819943fdb8aa8e
+  - gate: model
+    status: insufficient
+    reason: 项目免费开源，候选未披露托管、企业支持或其他付费路径；这是判断，不是已验证事实。
+    evidence_ids:
+    - ev-02819943fdb8aa8e
+  - gate: truth
+    status: insufficient
+    reason: 离线编辑和 MCP 连接贴近文件控制需求，但候选未说明智能体修改后的确认、回滚和格式兼容机制。
+    evidence_ids:
+    - ev-02819943fdb8aa8e
+  next_validation: 收集 ramo 官方文档或仓库 issue 中关于 MCP 智能体读写、修改确认和 .xmind 兼容性的公开说明。
+  market: ''
+  job: 需要整理会议或项目思路的用户在离线编辑 .xmind 导图时，让 AI 智能体读取或修改导图内容，再人工确认结构。
+  job_en: Users organizing meeting or project ideas while editing .xmind maps offline let an AI agent
+    read or modify the map, then confirm the structure manually.
+  pain: 导图内容需要手工录入和调整，跨工具让智能体处理时还要处理登录、联网和文件格式问题。
+  pain_en: Map content must be entered and adjusted manually, and using agents across tools raises account,
+    connectivity, and file-format friction.
+  current_alternative: 用户手工编辑 .xmind 文件，或把内容复制到在线 AI 工具生成后再手工整理回导图。
+  current_alternative_en: Users edit .xmind files manually, or copy content into online AI tools and manually
+    reorganize the output back into a map.
+  usage_reason: 推断：相较复制到在线工具再手工整理，ramo 通过 MCP 让智能体直接接触导图文件，减少内容搬运和格式转换；重视离线与文件控制权的用户会在整理导图时选择它。
+  usage_reason_en: 'Inference: compared with copying into online tools and reorganizing manually, ramo
+    lets agents work with the map file via MCP, reducing content transfer and format conversion; users
+    valuing offline access and file control would choose it for map organization.'

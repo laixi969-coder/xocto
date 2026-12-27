@@ -21,7 +21,7 @@ canonical_url: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2
 summary: I Built a Ruby Compiler
 first_seen: '2026-12-26T02:21:03Z'
 last_seen: '2026-12-27T01:30:38Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

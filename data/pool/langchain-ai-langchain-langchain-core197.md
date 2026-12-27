@@ -1,6 +1,6 @@
 ---
 slug: langchain-ai-langchain-langchain-core197
-name: 'langchain-ai/langchain: langchain-core==1.9.7'
+name: langchain-core
 builder: langchain-ai
 category: ''
 summary_zh: ''
@@ -30,7 +30,7 @@ summary: 'Changes since langchain-core==1.9.6
   chore(core): bump mypy to 2.5 (#42538)'
 first_seen: '2026-12-27T01:31:09Z'
 last_seen: '2026-12-27T01:31:09Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:
@@ -42,7 +42,7 @@ sightings:
   kind: news
 ---
 
-# langchain-ai/langchain: langchain-core==1.9.7
+# langchain-core
 
 Changes since langchain-core==1.9.6
 

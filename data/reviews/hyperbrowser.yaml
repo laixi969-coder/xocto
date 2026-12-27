@@ -1,0 +1,42 @@
+- id: req-initial-hyperbrowser-2026-12-27
+  project_slug: hyperbrowser
+  level: initial
+  reviewed_at: '2026-12-27T01:31:09Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决网页智能体访问受限网站时浏览器会话、验证码与代理难以稳定运行的问题，属于具体开发任务。
+    evidence_ids:
+    - ev-cfe840e7c1ee9eac
+  - gate: consensus
+    status: insufficient
+    reason: 417 个星标只说明开发者关注，没有采用、留存或付费证据。
+    evidence_ids:
+    - ev-cfe840e7c1ee9eac
+  - gate: model
+    status: insufficient
+    reason: 未披露定价与计费方式，可能的收入来自按会话或任务收费，这是推断。
+    evidence_ids:
+    - ev-cfe840e7c1ee9eac
+  - gate: truth
+    status: insufficient
+    reason: 未核验验证码处理的实际成功率、代理质量与合规边界，也未见客户案例。
+    evidence_ids:
+    - ev-cfe840e7c1ee9eac
+  next_validation: 收集项目仓库的 issue 与文档，核对验证码处理成功率、代理覆盖范围及是否提供公开定价。
+  market: ''
+  job: 开发网页智能体的工程师在让代理访问需要登录或反爬的网站时，需要稳定运行浏览器会话并处理验证码与代理。
+  job_en: Engineers building web agents need stable browser sessions plus CAPTCHA and proxy handling when
+    agents visit sites with login or anti-bot checks.
+  pain: 自建无头浏览器要处理会话保持、验证码和代理轮换，代理与验证码服务还要分别采购和拼接。
+  pain_en: Self-hosting headless browsers requires handling session persistence, CAPTCHAs and proxy rotation,
+    and proxy and CAPTCHA services must be bought and stitched together separately.
+  current_alternative: 自行部署 Playwright 或 Puppeteer，再分别接入代理与验证码服务。
+  current_alternative_en: Deploy Playwright or Puppeteer yourself and separately integrate proxy and CAPTCHA
+    services.
+  usage_reason: 推断：它把浏览器会话、验证码处理与代理轮换合到一个云端入口，工程师不必分别维护三套服务，因此在代理需要稳定访问受限网站时会选择它。
+  usage_reason_en: 'Inference: it combines browser sessions, CAPTCHA handling and proxy rotation behind
+    one cloud entry point, so engineers avoid maintaining three separate services and would choose it
+    when agents need reliable access to restricted sites.'

@@ -21,7 +21,7 @@ canonical_url: https://github.com/addisonhuddy/kite
 summary: Single-binary Zig Kafka CLI for shell pipelines and AI agents
 first_seen: '2026-12-27T01:30:38Z'
 last_seen: '2026-12-27T01:30:38Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

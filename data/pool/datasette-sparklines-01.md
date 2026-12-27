@@ -1,6 +1,6 @@
 ---
 slug: datasette-sparklines-01
-name: datasette-sparklines 0.1
+name: datasette-sparklines
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://simonwillison.net/2026/Dec/25/datasette-sparklines
 summary: 'Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette'
 first_seen: '2026-12-27T01:31:31Z'
 last_seen: '2026-12-27T01:31:31Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# datasette-sparklines 0.1
+# datasette-sparklines
 
 Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette
 

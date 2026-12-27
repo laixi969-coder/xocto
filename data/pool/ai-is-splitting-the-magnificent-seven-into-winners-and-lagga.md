@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiY0FVX3lxTE1uX2VFZVQ0Vm9C
 summary: AI Is Splitting the Magnificent Seven Into Winners and Laggards, Says Lo Toney BeInCrypto
 first_seen: '2026-09-09T04:44:00Z'
 last_seen: '2026-09-10T05:14:03Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

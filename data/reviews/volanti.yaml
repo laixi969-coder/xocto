@@ -1,0 +1,42 @@
+- id: req-initial-volanti-2026-12-27
+  project_slug: volanti
+  level: initial
+  reviewed_at: '2026-09-10T05:13:24Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决光纤 FPV 无人机无法被射频侦测发现的问题，旧做法是雷达或人工警戒，痛点具体且不采用有安全后果。
+    evidence_ids:
+    - ev-854b8237a667165c
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 16 分、无评论的社区讨论，没有部署案例或用户反馈说明实际采用情况。
+    evidence_ids:
+    - ev-854b8237a667165c
+  - gate: model
+    status: insufficient
+    reason: 开源项目未披露定价；可能的买方是安防或国防采购方，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-854b8237a667165c
+  - gate: truth
+    status: insufficient
+    reason: 探测距离、误报率、所需传感器硬件与真实环境表现均未在材料中给出，交付确定性待核验。
+    evidence_ids:
+    - ev-854b8237a667165c
+  next_validation: 收集该仓库 README 与 issue 中关于探测距离、误报率、传感器硬件要求及实测环境的公开说明。
+  market: ''
+  job: 负责设施或阵地防护的安防人员，在光纤 FPV 无人机不依赖无线电信号的情况下，处理现场声音信号，目标是提前发现接近的无人机并触发告警。
+  job_en: Security personnel protecting facilities or positions handle on-site acoustic signals to detect
+    approaching fibre-optic FPV drones early and trigger alerts, since these drones do not rely on radio
+    signals.
+  pain: 光纤 FPV 无人机不发射可被无线电侦测的信号，传统射频探测手段失效，而雷达等设备昂贵且部署门槛高。
+  pain_en: Fibre-optic FPV drones emit no radio signal that radio detection can catch, so conventional
+    RF detection fails, while radar and similar equipment are expensive and hard to deploy.
+  current_alternative: 依赖无线电侦测设备、雷达或人工目视与听觉警戒。
+  current_alternative_en: Relying on radio detection equipment, radar, or manual visual and auditory watch.
+  usage_reason: 推断：相较射频侦测，它用声学信号识别不发射无线电的无人机，补上射频手段的盲区；相较雷达，声学传感器成本更低、部署更简单。因此预算有限且需要补盲的设施防护方会考虑它。
+  usage_reason_en: 'Inference: compared with RF detection, it uses acoustic signals to identify drones
+    that emit no radio, covering an RF blind spot; compared with radar, acoustic sensors are cheaper and
+    simpler to deploy. Facility defenders with limited budgets and blind spots would consider it.'

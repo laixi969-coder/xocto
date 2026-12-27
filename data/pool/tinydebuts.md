@@ -21,7 +21,7 @@ canonical_url: https://tinydebuts.com
 summary: A directory of product launches by indie developers
 first_seen: '2026-12-27T01:30:38Z'
 last_seen: '2026-12-27T01:30:38Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

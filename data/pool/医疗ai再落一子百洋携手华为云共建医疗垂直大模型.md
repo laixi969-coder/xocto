@@ -1,6 +1,6 @@
 ---
 slug: 医疗ai再落一子百洋携手华为云共建医疗垂直大模型
-name: 医疗AI再落一子！百洋携手华为云共建医疗垂直大模型
+name: 百洋医药
 builder: ''
 category: ''
 summary_zh: ''
@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiSkFVX3lxTE14QmIwVkxQMF9q
 summary: 医疗AI再落一子！百洋携手华为云共建医疗垂直大模型 凤凰网青岛
 first_seen: '2026-12-27T01:31:37Z'
 last_seen: '2026-12-27T01:31:37Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:
@@ -32,7 +32,7 @@ sightings:
   kind: news
 ---
 
-# 医疗AI再落一子！百洋携手华为云共建医疗垂直大模型
+# 百洋医药
 
 医疗AI再落一子！百洋携手华为云共建医疗垂直大模型 凤凰网青岛
 

@@ -21,7 +21,7 @@ canonical_url: https://twitter.com/hilbertspaess/status/2097476196791709843
 summary: OpenAI and Anthropic
 first_seen: '2026-09-09T01:32:49Z'
 last_seen: '2026-09-10T05:13:24Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

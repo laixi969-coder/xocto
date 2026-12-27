@@ -1,0 +1,41 @@
+- id: req-initial-kova-board-2026-12-27
+  project_slug: kova-board
+  level: initial
+  reviewed_at: '2026-12-27T01:30:38Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它解决什么需求、什么痛点尚说不清，材料只给出工具形态，未说明旧流程与不采用的后果。
+    evidence_ids:
+    - ev-ce84d91503cd9c4e
+  - gate: consensus
+    status: insufficient
+    reason: 未进入：价值关证据不足，且仅有少量社区关注，不能说明持续采用。
+    evidence_ids:
+    - ev-ce84d91503cd9c4e
+  - gate: model
+    status: insufficient
+    reason: 未进入：价值关证据不足，材料未说明买方与付费路径。
+    evidence_ids:
+    - ev-ce84d91503cd9c4e
+  - gate: truth
+    status: insufficient
+    reason: 未进入：价值关证据不足，材料未说明 AI 动作与交付是否确定发生。
+    evidence_ids:
+    - ev-ce84d91503cd9c4e
+  next_validation: 收集 Kova Board 官方产品页或文档中关于 AI 功能、输入材料与交付结果的说明。
+  market: ''
+  job: 项目负责人在本地整理任务卡片、排期和概念草图，形成可共享的项目计划。
+  job_en: Project leads organize task cards, schedules, and concept sketches locally into a shareable
+    project plan.
+  pain: 候选材料只说明本地优先的看板、甘特图和概念板，未说明用户原来在哪一步受阻，也未说明不采用会失去什么。
+  pain_en: The candidate only describes local-first Kanban, Gantt, and concept boards; it does not say
+    where users are blocked or what they lose without it.
+  current_alternative: 候选材料未列出旧做法；按产品形态推断，用户可能使用云端看板或表格工具，但这一点没有材料支持。
+  current_alternative_en: The candidate lists no prior practice; by product shape, users may use cloud
+    boards or spreadsheets, but this is unsupported.
+  usage_reason: 材料未说明相较旧做法减少了哪一步负担，也未说明 AI 的具体动作，因此无法判断用户为何选择它。
+  usage_reason_en: The material does not explain which step is reduced versus prior practice or what AI
+    specifically does, so why users would choose it cannot be judged.

@@ -21,7 +21,7 @@ canonical_url: https://cnn.com/2026/12/25/world/pope-leo-christmas-message-ai-in
 summary: 'Pope Leo''s Christmas message: ''Wake-up call'' needed on AI'
 first_seen: '2026-12-27T01:30:38Z'
 last_seen: '2026-12-27T01:30:38Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

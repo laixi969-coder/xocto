@@ -22,7 +22,7 @@ summary: 'Yale management professor: American companies must protect ‘open-wei
   capture Fortune'
 first_seen: '2026-12-27T01:31:37Z'
 last_seen: '2026-12-27T01:31:37Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

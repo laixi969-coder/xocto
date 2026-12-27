@@ -1,0 +1,43 @@
+- id: req-initial-generate-operational-aibom-2026-12-27
+  project_slug: generate-operational-aibom
+  level: initial
+  reviewed_at: '2026-09-10T05:13:24Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决上线前 AI 组件盘点与留证的需求，痛点明确，旧做法是手工表格或临时补写文档。
+    evidence_ids:
+    - ev-1b29ea5fbf985c6c
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 5 分、0 条评论的社区讨论，未见用户反馈或客户案例，无法判断采用意愿。
+    evidence_ids:
+    - ev-1b29ea5fbf985c6c
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、买方或收费方式；合规团队可能付费，但这是判断而非已验证事实。
+    evidence_ids:
+    - ev-1b29ea5fbf985c6c
+  - gate: truth
+    status: insufficient
+    reason: 清单格式、覆盖范围与人工确认环节未说明，交付确定性尚无法核对。
+    evidence_ids:
+    - ev-1b29ea5fbf985c6c
+  next_validation: 收集该动作的官方说明页或仓库文档，核对其输入格式、输出清单样例与人工确认步骤。
+  market: ''
+  job: 安全与合规工程师在模型或 AI 功能上线前，处理代码仓库与依赖配置，生成 AI 组件清单，用于内部审计或监管申报。
+  job_en: Security and compliance engineers process code repositories and dependency configurations before
+    a model or AI feature launches, generating an AI component inventory for internal audit or regulatory
+    filing.
+  pain: AI 组件与依赖分散在多个仓库和配置中，人工盘点耗时且容易遗漏，审计时难以给出可追溯的证据。
+  pain_en: AI components and dependencies are scattered across repositories and configurations, so manual
+    inventory is slow and error-prone, and traceable evidence is hard to produce during audits.
+  current_alternative: 目前多由工程师手工整理表格或文档，或在发布前临时补写清单。
+  current_alternative_en: Today this is mostly done by engineers maintaining spreadsheets or documents
+    by hand, or writing the inventory ad hoc before release.
+  usage_reason: 推断：相较手工盘点，该动作在流水线中自动读取仓库与依赖配置并产出清单，减少逐项核对和临时补写文档的负担，因此需要在上线前留证的合规团队会在发布流程中选用它。
+  usage_reason_en: 'Inference: compared with manual inventory, the action reads repositories and dependency
+    configurations in the pipeline and produces the list, reducing item-by-item checking and last-minute
+    documentation, so compliance teams needing pre-launch evidence would adopt it in the release flow.'

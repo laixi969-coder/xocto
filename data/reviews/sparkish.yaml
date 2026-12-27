@@ -1,0 +1,42 @@
+- id: req-initial-sparkish-2026-12-27
+  project_slug: sparkish
+  level: initial
+  reviewed_at: '2026-12-27T01:30:38Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决本地 AI 设备管理依赖命令行、反复输入指令的负担，旧流程是终端操作，结构上成立。
+    evidence_ids:
+    - ev-73cd6160971601de
+  - gate: consensus
+    status: insufficient
+    reason: 社区讨论仅 7 分 1 条评论，无用户反馈或采用数据，场景接受度未明。
+    evidence_ids:
+    - ev-73cd6160971601de
+  - gate: model
+    status: insufficient
+    reason: 开源项目，未披露定价或付费路径；可能来自设备用户或团队订阅，属推断。
+    evidence_ids:
+    - ev-73cd6160971601de
+  - gate: truth
+    status: insufficient
+    reason: 可执行的操作、权限范围与交付结果未说明，交付确定性无法核对。
+    evidence_ids:
+    - ev-73cd6160971601de
+  next_validation: 收集 Sparkish 仓库的 README 与 issue，核对它实际支持的控制操作、权限范围及用户反馈。
+  market: ''
+  job: 拥有 DGX Spark 设备的开发者在 Mac 上查看和控制该设备的运行状态与任务，替代逐条输入命令行指令。
+  job_en: Developers who own a DGX Spark device view and control its running state and jobs from a Mac,
+    replacing typing command-line instructions one by one.
+  pain: 本地 AI 设备的管理依赖命令行，查看状态和启停任务需要反复输入指令，操作负担高且不易核对。
+  pain_en: Managing local AI devices relies on the command line; checking status and starting or stopping
+    jobs requires repeated commands, which is burdensome and hard to verify.
+  current_alternative: 开发者通过 SSH 或终端逐条输入命令行指令管理设备。
+  current_alternative_en: Developers manage the device by typing command-line instructions one by one
+    over SSH or a terminal.
+  usage_reason: 推断：相较终端逐条输入指令，它把设备状态与任务操作集中到 Mac 原生界面，减少反复输入和记忆命令的步骤，因此拥有 DGX Spark 的开发者会在日常管理时选择它。
+  usage_reason_en: 'Inference: versus typing commands in a terminal, it consolidates device status and
+    job operations into a Mac-native interface, cutting repeated typing and command recall, so DGX Spark
+    owners would choose it for routine management.'

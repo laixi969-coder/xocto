@@ -1,0 +1,42 @@
+- id: req-initial-chatporteur-2026-12-27
+  project_slug: chatporteur
+  level: initial
+  reviewed_at: '2026-12-27T01:30:38Z'
+  verdict: needs_validation
+  signal_level: 需求存疑
+  gates:
+  - gate: value
+    status: insufficient
+    reason: 它试图解决本地 Mac 上无云端 API 的文本推理需求，但公开材料只有速度数据，未说明具体任务、旧流程和用户痛点。
+    evidence_ids:
+    - ev-beedf42c2997a4d8
+  - gate: consensus
+    status: insufficient
+    reason: 仅有少量社区关注且无评论，无法判断用户是否因具体场景选择它。
+    evidence_ids:
+    - ev-beedf42c2997a4d8
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、付费路径或部署服务；开源项目可能靠支持服务变现，但这是推断。
+    evidence_ids:
+    - ev-beedf42c2997a4d8
+  - gate: truth
+    status: insufficient
+    reason: 未说明模型输出质量、隐私边界和人工确认方式，无法判断交付是否确定。
+    evidence_ids:
+    - ev-beedf42c2997a4d8
+  next_validation: 收集 chatporteur 仓库 README 与 issue，确认其具体输入输出流程、支持的本地模型及用户反馈。
+  market: ''
+  job: 开发者在无云端 API 的 Mac 上处理对话或文本任务，希望用本地模型完成推理并控制数据外流。
+  job_en: Developers running dialogue or text tasks on a local Mac without a cloud API, using a local
+    model for inference while keeping data on-device.
+  pain: 云端 API 需要联网、按量计费，且文本会离开本机；公开材料未说明用户具体抱怨或采用行为。
+  pain_en: Cloud APIs require connectivity, charge per use, and send text off the device; the public material
+    does not describe specific user complaints or adoption behavior.
+  current_alternative: 调用云端模型 API，或在本地使用 Ollama、LM Studio 等推理工具。
+  current_alternative_en: Calling cloud model APIs, or using local inference tools such as Ollama and
+    LM Studio.
+  usage_reason: 推断：若用户必须在离线或数据不出本机的条件下处理文本，本地运行模型可省去上传与联网调用；但公开材料只给出速度，未说明相较现有本地工具减少了哪一步负担。
+  usage_reason_en: 'Inference: if users must process text offline or without data leaving the device,
+    local model execution avoids uploads and network calls. However, the public material only reports
+    speed and does not show which step it reduces compared with existing local tools.'

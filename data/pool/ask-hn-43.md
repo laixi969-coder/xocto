@@ -21,7 +21,7 @@ canonical_url: https://news.ycombinator.com/item?id=51060903
 summary: When was last time AI answered you honestly "I Don't know"
 first_seen: '2026-12-27T01:30:38Z'
 last_seen: '2026-12-27T01:30:38Z'
-status: pending_filter
+status: rejected
 sources:
 - hackernews
 sightings:

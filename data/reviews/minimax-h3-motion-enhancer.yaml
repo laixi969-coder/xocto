@@ -1,0 +1,42 @@
+- id: req-initial-minimax-h3-motion-enhancer-2026-12-27
+  project_slug: minimax-h3-motion-enhancer
+  level: initial
+  reviewed_at: '2026-12-27T01:31:30Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决静图无法直接用于投放或分镜的痛点，旧做法是手工关键帧或外包，结构上成立。
+    evidence_ids:
+    - ev-67e3bea4bebfd19f
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 2 个点赞，没有用户评价或采用记录，无法判断是否形成使用共识。
+    evidence_ids:
+    - ev-67e3bea4bebfd19f
+  - gate: model
+    status: insufficient
+    reason: 演示空间未披露定价、调用成本或付费路径，买方与收费方式不明。
+    evidence_ids:
+    - ev-67e3bea4bebfd19f
+  - gate: truth
+    status: insufficient
+    reason: 未说明输出时长、分辨率与人工确认环节，交付确定性无法核对。
+    evidence_ids:
+    - ev-67e3bea4bebfd19f
+  next_validation: 收集该演示空间的官方说明或可复现实测，确认输入格式、输出时长与分辨率。
+  market: ''
+  job: 营销人员或动画创作者在只有一张产品静图或分镜静帧时，需要把它变成可用的短动态素材。
+  job_en: A marketer or animation creator with only a product still or storyboard frame needs to turn
+    it into a usable short motion asset.
+  pain: 静图无法直接投放或用于动态分镜，补运动通常要进剪辑或动画软件手工做关键帧，耗时且需要技能。
+  pain_en: A still cannot be used directly in campaigns or motion storyboards; adding motion usually means
+    manual keyframing in editing or animation software, which is slow and skill-intensive.
+  current_alternative: 在 After Effects 等软件里手工做关键帧，或外包给动效师，或使用其他图生视频工具。
+  current_alternative_en: Manual keyframing in tools like After Effects, outsourcing to a motion designer,
+    or using other image-to-video tools.
+  usage_reason: 推断：相较手工关键帧，用户只需上传静图即可得到带运动的片段，省去逐帧调整这一步，因此缺动效人手的营销或内容团队会先试用。
+  usage_reason_en: 'Inference: compared with manual keyframing, users upload a still and get a moving
+    clip, skipping frame-by-frame adjustment, so marketing or content teams without motion staff would
+    try it first.'

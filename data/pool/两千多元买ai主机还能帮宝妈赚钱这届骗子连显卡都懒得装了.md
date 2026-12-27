@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMiYEFVX3lxTFAyVk9ycENLNEVI
 summary: 两千多元买“AI主机”还能帮宝妈赚钱？这届骗子连显卡都懒得装了 ThePaper.cn
 first_seen: '2026-12-27T01:31:37Z'
 last_seen: '2026-12-27T01:31:37Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

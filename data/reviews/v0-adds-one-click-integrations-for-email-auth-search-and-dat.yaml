@@ -1,0 +1,43 @@
+- id: req-initial-v0-adds-one-click-integrations-for-email-auth-search-and-dat-2026-12-27
+  project_slug: v0-adds-one-click-integrations-for-email-auth-search-and-dat
+  level: initial
+  reviewed_at: '2026-09-10T05:13:54Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决生成界面后仍需手工接入认证、邮件和数据库的断点，让原型能走到可运行应用，痛点具体。
+    evidence_ids:
+    - ev-b7c8940b8711b3a6
+  - gate: consensus
+    status: insufficient
+    reason: 材料只有官方更新说明，没有用户反馈或采用数据，无法判断开发者是否已形成使用习惯。
+    evidence_ids:
+    - ev-b7c8940b8711b3a6
+  - gate: model
+    status: insufficient
+    reason: 未披露集成是否收费、按什么计价，买方可能是使用 Vercel 的开发者或团队，但付费路径未核验。
+    evidence_ids:
+    - ev-b7c8940b8711b3a6
+  - gate: truth
+    status: insufficient
+    reason: 一键集成能否稳定交付可运行应用、人工仍需确认哪些环节，材料未说明。
+    evidence_ids:
+    - ev-b7c8940b8711b3a6
+  next_validation: 收集 v0 官方文档或定价页中关于这些一键集成的计费方式与部署交付说明。
+  market: ''
+  job: 独立开发者或小团队在 v0 生成前端界面后，需要把邮件、登录认证、搜索和数据库接上，才能交付一个可运行的应用。
+  job_en: After v0 generates a frontend interface, solo developers or small teams need to connect email,
+    login auth, search, and databases to deliver a running application.
+  pain: 界面生成后，认证、邮件和数据库仍需分别注册服务、配置密钥与接线，这一步常让原型停在演示阶段。
+  pain_en: After the interface is generated, auth, email, and databases still require separately signing
+    up for services, configuring keys, and wiring them together, which often leaves prototypes stuck at
+    the demo stage.
+  current_alternative: 开发者手动在多个服务商注册、复制密钥、按文档接线，或请后端同事协助。
+  current_alternative_en: Developers manually sign up with multiple providers, copy keys, wire services
+    per documentation, or ask a backend colleague for help.
+  usage_reason: 推断：一键集成把注册服务、配置密钥和接线合并为产品内动作，减少原型到可运行应用之间的手工步骤，因此需要快速上线的小团队会在生成界面后选择它。
+  usage_reason_en: 'Inference: one-click integrations merge service signup, key configuration, and wiring
+    into an in-product action, reducing manual steps between prototype and running app, so small teams
+    needing fast launch would choose it after generating the interface.'

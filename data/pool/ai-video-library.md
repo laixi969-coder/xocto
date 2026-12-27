@@ -22,7 +22,7 @@ summary: Open collection of 490+ live HTML/CSS/GSAP captions, animations, themes
   SFX, and AI instrumental music built for AI video workflows.
 first_seen: '2026-12-27T01:31:09Z'
 last_seen: '2026-12-27T01:31:09Z'
-status: pending_filter
+status: rejected
 sources:
 - github
 sightings:

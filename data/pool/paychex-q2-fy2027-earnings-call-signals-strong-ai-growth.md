@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVjAzdE9mREkx
 summary: Paychex Q2 FY2027 Earnings Call Signals Strong AI Growth The Globe and Mail
 first_seen: '2026-12-27T01:31:37Z'
 last_seen: '2026-12-27T01:31:37Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

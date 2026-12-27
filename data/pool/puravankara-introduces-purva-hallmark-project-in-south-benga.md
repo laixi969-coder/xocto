@@ -21,7 +21,7 @@ canonical_url: https://news.google.com/rss/articles/CBMirwFBVV95cUxNUUUyMzluQTVW
 summary: Puravankara Introduces Purva Hallmark Project In South Bengaluru Valued At ₹800 Crore Sahi
 first_seen: '2026-12-27T01:31:37Z'
 last_seen: '2026-12-27T01:31:37Z'
-status: pending_filter
+status: rejected
 sources:
 - newssearch
 sightings:

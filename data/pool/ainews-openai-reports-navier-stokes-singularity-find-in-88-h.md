@@ -23,7 +23,7 @@ summary: Overshadowing Cognition's $48B Series E, Mistral's $24B Series D, Meta'
   Image 2.5. The most jam packed, feel the AGI day in the history of AI.
 first_seen: '2026-09-09T05:04:51Z'
 last_seen: '2026-09-10T05:13:56Z'
-status: pending_filter
+status: rejected
 sources:
 - marketfeeds
 sightings:

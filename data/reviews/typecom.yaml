@@ -84,3 +84,45 @@
     on the same session, it removes exporting, forwarding and context alignment, which is why teams reviewing
     AI drafts together would pick it; however no public material yet proves sharing granularity, permission
     control or retention.'
+- id: req-initial-typecom-2026-12-27
+  project_slug: typecom
+  level: initial
+  reviewed_at: '2026-09-26T00:37:52Z'
+  verdict: true_demand
+  signal_level: 初步成立
+  gates:
+  - gate: value
+    status: supported
+    reason: 它解决多人并行使用 AI 后会话分散、评审需手工拼接的问题，旧流程是各自运行再复制到共享文档；结构上成立，但属工作流推理。
+    evidence_ids:
+    - ev-8661114397fb633d
+  - gate: consensus
+    status: insufficient
+    reason: 仅有 43 分、48 条评论的社区讨论，能说明关注度，不能证明团队已持续采用或形成共识。
+    evidence_ids: []
+  - gate: model
+    status: insufficient
+    reason: 未披露定价、计费方式或买方，无法判断收入来自团队订阅还是按用量收费；这是判断缺口，不是需求不成立。
+    evidence_ids: []
+  - gate: truth
+    status: insufficient
+    reason: 共享会话的权限、数据隔离与最终交付确认机制均未说明，承诺能否确定性交付仍不清楚。
+    evidence_ids:
+    - ev-8661114397fb633d
+  next_validation: 收集 Type.com 官方定价页或部署文档，确认共享会话的权限、数据隔离与计费方式。
+  market: ''
+  job: 非技术团队成员把文档、表格或调研材料交给云端 Claude 或 Codex 运行，并与同事共享同一份会话与产出；团队负责人评审 AI 生成的草稿时，合并多人并行的会话记录并确认最终交付。
+  job_en: Non-technical team members hand documents, spreadsheets or research materials to cloud Claude
+    or Codex and share the same session and outputs with colleagues; team leads review AI-generated drafts
+    by merging parallel session records and confirming the final deliverable.
+  pain: AI 会话通常留在个人账号或终端里，同事看不到过程，负责人评审时要在多份记录之间手工拼接，难以确认哪一版是最终交付。
+  pain_en: AI sessions usually stay in personal accounts or terminals, so colleagues cannot see the process,
+    and reviewers must manually stitch multiple records together without a clear final deliverable.
+  current_alternative: 成员各自在本地或网页端运行 Claude、Codex，再把结果复制到共享文档或聊天群，由负责人人工比对和合并。
+  current_alternative_en: Members run Claude or Codex locally or in the browser, then paste results into
+    shared documents or chat groups for the lead to compare and merge by hand.
+  usage_reason: 推断：共享工作区让多人直接在同一份会话与产出上协作，负责人无需再跨账号收集和拼接记录，因此需要并行处理材料并统一评审的团队会选择它；尚无用户反馈或客户案例支持这一动机。
+  usage_reason_en: 'Inference: a shared workspace lets several people collaborate on the same session
+    and outputs, so the lead no longer collects and stitches records across accounts; teams that process
+    materials in parallel and need one review point would choose it. No user feedback or customer case
+    supports this motivation yet.'
